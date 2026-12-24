@@ -70683,6 +70683,7 @@
     "CategoryTheory.Limits.HasCokernels"
    ],
    "uses_linked": [
+    "Quiver",
     "CategoryTheory.Category",
     "CategoryTheory.Functor",
     "CategoryTheory.NatTrans"
@@ -70719,6 +70720,7 @@
    ],
    "uses_linked": [
     "CategoryTheory.Category",
+    "Quiver",
     "CategoryTheory.Functor",
     "CategoryTheory.NatTrans",
     "CategoryTheory.Abelian",
@@ -70729,6 +70731,8 @@
     "CategoryTheory.Abelian.ofCoimageImageComparisonIsIso",
     "Lattice",
     "DistribLattice",
+    "Quiver.IsThin",
+    "Quiver.opposite",
     "CategoryTheory.yonedaLemma",
     "CategoryTheory.yonedaEquiv",
     "iSup",
@@ -70915,6 +70919,7 @@
    ],
    "uses_linked": [
     "CategoryTheory.Category",
+    "Quiver",
     "CategoryTheory.Functor",
     "CategoryTheory.NatTrans",
     "CategoryTheory.Adjunction",
@@ -70949,6 +70954,7 @@
     "CategoryTheory.CategoryStruct.id"
    ],
    "uses_linked": [
+    "Quiver",
     "CategoryTheory.NatTrans",
     "CategoryTheory.Functor",
     "CategoryTheory.Category"
@@ -70980,6 +70986,7 @@
    ],
    "uses_linked": [
     "CategoryTheory.Category",
+    "Quiver",
     "CategoryTheory.Adjunction",
     "CategoryTheory.NatTrans",
     "CategoryTheory.Functor"
@@ -71024,6 +71031,7 @@
    ],
    "uses_linked": [
     "CategoryTheory.Adjunction",
+    "Quiver",
     "CategoryTheory.NatTrans",
     "CategoryTheory.Functor",
     "CategoryTheory.Category",
@@ -71070,6 +71078,7 @@
    ],
    "uses_linked": [
     "CategoryTheory.Adjunction",
+    "Quiver",
     "CategoryTheory.NatTrans",
     "CategoryTheory.Functor",
     "CategoryTheory.Category",
@@ -71088,7 +71097,9 @@
     "CategoryTheory.CategoryStruct.comp",
     "CategoryTheory.CategoryStruct.id"
    ],
-   "uses_linked": []
+   "uses_linked": [
+    "Quiver"
+   ]
   },
   "CategoryTheory.Functor": {
    "axioms": [],
@@ -71104,6 +71115,7 @@
     "CategoryTheory.CategoryStruct.comp"
    ],
    "uses_linked": [
+    "Quiver",
     "CategoryTheory.Category"
    ]
   },
@@ -71125,8 +71137,10 @@
    ],
    "uses_linked": [
     "CategoryTheory.Category",
+    "Quiver",
     "CategoryTheory.Functor",
-    "CategoryTheory.NatTrans"
+    "CategoryTheory.NatTrans",
+    "Quiver.IsThin"
    ]
   },
   "CategoryTheory.GlueData.ι": {
@@ -71152,8 +71166,10 @@
    ],
    "uses_linked": [
     "CategoryTheory.Category",
+    "Quiver",
     "CategoryTheory.Functor",
     "CategoryTheory.NatTrans",
+    "Quiver.IsThin",
     "CategoryTheory.GlueData.glued"
    ]
   },
@@ -71187,6 +71203,7 @@
     "CategoryTheory.Sieve.arrows"
    ],
    "uses_linked": [
+    "Quiver",
     "CategoryTheory.Category",
     "CompleteLattice",
     "BoundedOrder",
@@ -71229,6 +71246,7 @@
    ],
    "uses_linked": [
     "CategoryTheory.Category",
+    "Quiver",
     "CategoryTheory.Functor",
     "CategoryTheory.NatTrans"
    ]
@@ -71280,6 +71298,7 @@
    ],
    "uses_linked": [
     "CategoryTheory.Category",
+    "Quiver",
     "CategoryTheory.Functor",
     "CategoryTheory.NatTrans"
    ]
@@ -71309,6 +71328,7 @@
     "CategoryTheory.CategoryStruct.id"
    ],
    "uses_linked": [
+    "Quiver",
     "CategoryTheory.NatTrans",
     "CategoryTheory.Functor",
     "CategoryTheory.Category"
@@ -71336,6 +71356,7 @@
     "CategoryTheory.monadicCreatesColimitOfPreservesColimit"
    ],
    "uses_linked": [
+    "Quiver",
     "CategoryTheory.Category",
     "CategoryTheory.Functor",
     "CategoryTheory.NatTrans",
@@ -71373,6 +71394,7 @@
    ],
    "uses_linked": [
     "CategoryTheory.Adjunction",
+    "Quiver",
     "CategoryTheory.NatTrans",
     "CategoryTheory.Functor",
     "CategoryTheory.Category",
@@ -71397,7 +71419,284 @@
    ],
    "uses_linked": [
     "CategoryTheory.Functor",
+    "Quiver",
     "CategoryTheory.Category"
+   ]
+  },
+  "CategoryTheory.Paths": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [],
+   "uses_linked": []
+  },
+  "CategoryTheory.Paths.categoryPaths": {
+   "axioms": [
+    "propext"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "Quiver",
+    "CategoryTheory.Category",
+    "CategoryTheory.Paths",
+    "Quiver.Path",
+    "Quiver.Path.comp"
+   ],
+   "uses_linked": [
+    "Quiver.Path.comp_assoc",
+    "Quiver",
+    "Quiver.Path",
+    "Quiver.Path.comp",
+    "CategoryTheory.Paths",
+    "Quiver.Path.nil_comp",
+    "CategoryTheory.Category"
+   ]
+  },
+  "CategoryTheory.Paths.lift": {
+   "axioms": [
+    "propext"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "Quiver",
+    "CategoryTheory.Category",
+    "Prefunctor",
+    "CategoryTheory.CategoryStruct.toQuiver",
+    "CategoryTheory.Category.toCategoryStruct",
+    "CategoryTheory.Functor",
+    "CategoryTheory.Paths",
+    "CategoryTheory.Paths.categoryPaths",
+    "Prefunctor.obj",
+    "Quiver.Hom",
+    "Quiver.Path",
+    "CategoryTheory.CategoryStruct.id",
+    "CategoryTheory.CategoryStruct.comp",
+    "Prefunctor.map"
+   ],
+   "uses_linked": [
+    "CategoryTheory.Category",
+    "Quiver",
+    "Quiver.Path",
+    "Quiver.Path.comp",
+    "Prefunctor",
+    "CategoryTheory.Paths.categoryPaths",
+    "Quiver.Path.comp_assoc",
+    "CategoryTheory.Paths",
+    "Quiver.Path.nil_comp",
+    "CategoryTheory.Functor"
+   ]
+  },
+  "CategoryTheory.Paths.lift_cons": {
+   "axioms": [
+    "propext"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "CategoryTheory.Category",
+    "Prefunctor",
+    "CategoryTheory.CategoryStruct.toQuiver",
+    "CategoryTheory.Category.toCategoryStruct",
+    "Quiver.Path",
+    "Quiver.Hom",
+    "Eq",
+    "CategoryTheory.Functor.obj",
+    "CategoryTheory.Paths",
+    "CategoryTheory.Paths.categoryPaths",
+    "CategoryTheory.Paths.lift",
+    "CategoryTheory.Functor.map",
+    "CategoryTheory.CategoryStruct.comp",
+    "Prefunctor.obj",
+    "Prefunctor.map",
+    "rfl"
+   ],
+   "uses_linked": [
+    "Quiver",
+    "Quiver.Path",
+    "CategoryTheory.Functor",
+    "CategoryTheory.Category",
+    "CategoryTheory.Paths.lift",
+    "Quiver.Path.comp",
+    "Prefunctor",
+    "CategoryTheory.Paths.categoryPaths",
+    "Quiver.Path.comp_assoc",
+    "CategoryTheory.Paths",
+    "Quiver.Path.nil_comp"
+   ]
+  },
+  "CategoryTheory.Paths.lift_nil": {
+   "axioms": [
+    "propext"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "CategoryTheory.Category",
+    "Prefunctor",
+    "CategoryTheory.CategoryStruct.toQuiver",
+    "CategoryTheory.Category.toCategoryStruct",
+    "Eq",
+    "Quiver.Hom",
+    "CategoryTheory.Functor.obj",
+    "CategoryTheory.Paths",
+    "CategoryTheory.Paths.categoryPaths",
+    "CategoryTheory.Paths.lift",
+    "CategoryTheory.Functor.map",
+    "CategoryTheory.CategoryStruct.id",
+    "Prefunctor.obj",
+    "rfl"
+   ],
+   "uses_linked": [
+    "Quiver.Path",
+    "Quiver",
+    "CategoryTheory.Functor",
+    "CategoryTheory.Category",
+    "CategoryTheory.Paths.lift",
+    "Quiver.Path.comp",
+    "Prefunctor",
+    "CategoryTheory.Paths.categoryPaths",
+    "Quiver.Path.comp_assoc",
+    "CategoryTheory.Paths",
+    "Quiver.Path.nil_comp"
+   ]
+  },
+  "CategoryTheory.Paths.lift_spec": {
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "CategoryTheory.Category",
+    "Prefunctor",
+    "CategoryTheory.CategoryStruct.toQuiver",
+    "CategoryTheory.Category.toCategoryStruct",
+    "Eq",
+    "Prefunctor.comp",
+    "CategoryTheory.Paths",
+    "CategoryTheory.Paths.categoryPaths",
+    "CategoryTheory.Paths.of",
+    "CategoryTheory.Functor.toPrefunctor",
+    "CategoryTheory.Paths.lift",
+    "Prefunctor.ext",
+    "Prefunctor.obj",
+    "Quiver.Hom",
+    "Prefunctor.casesOn",
+    "Prefunctor.map",
+    "Eq.recOn",
+    "Eq.symm",
+    "id",
+    "of_eq_true",
+    "CategoryTheory.CategoryStruct.comp",
+    "CategoryTheory.CategoryStruct.id",
+    "Eq.trans",
+    "True",
+    "congrFun'",
+    "congrArg",
+    "CategoryTheory.Category.id_comp",
+    "eq_self"
+   ],
+   "uses_linked": [
+    "CategoryTheory.Category",
+    "Quiver",
+    "Prefunctor",
+    "CategoryTheory.Paths.lift",
+    "Quiver.Path",
+    "Quiver.Path.comp",
+    "CategoryTheory.Paths.categoryPaths",
+    "Quiver.Path.comp_assoc",
+    "CategoryTheory.Paths",
+    "Quiver.Path.nil_comp",
+    "CategoryTheory.Functor",
+    "CategoryTheory.Paths.of",
+    "Prefunctor.comp"
+   ]
+  },
+  "CategoryTheory.Paths.lift_unique": {
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "CategoryTheory.Category",
+    "Prefunctor",
+    "CategoryTheory.CategoryStruct.toQuiver",
+    "CategoryTheory.Category.toCategoryStruct",
+    "CategoryTheory.Functor",
+    "CategoryTheory.Paths",
+    "CategoryTheory.Paths.categoryPaths",
+    "Eq",
+    "Prefunctor.comp",
+    "CategoryTheory.Paths.of",
+    "CategoryTheory.Functor.toPrefunctor",
+    "CategoryTheory.Paths.lift",
+    "Eq.ndrec",
+    "CategoryTheory.Functor.ext",
+    "CategoryTheory.Functor.obj",
+    "Quiver.Hom",
+    "id",
+    "CategoryTheory.Functor.map",
+    "CategoryTheory.CategoryStruct.comp",
+    "CategoryTheory.eqToHom",
+    "Eq.symm",
+    "CategoryTheory.CategoryStruct.id",
+    "Quiver.Path",
+    "Quiver.Hom.toPath",
+    "Eq.mpr",
+    "congrArg",
+    "Eq.trans",
+    "CategoryTheory.Category.comp_id",
+    "CategoryTheory.Functor.map_id",
+    "CategoryTheory.Category.id_comp",
+    "eq_of_heq",
+    "Eq.casesOn",
+    "HEq",
+    "CategoryTheory.Functor.map_comp",
+    "Eq.mp"
+   ],
+   "uses_linked": [
+    "CategoryTheory.Functor",
+    "Quiver",
+    "CategoryTheory.Category",
+    "Quiver.Path",
+    "CategoryTheory.Paths.lift",
+    "Quiver.Path.comp",
+    "Prefunctor",
+    "CategoryTheory.Paths.categoryPaths",
+    "Quiver.Path.comp_assoc",
+    "CategoryTheory.Paths",
+    "Quiver.Path.nil_comp",
+    "CategoryTheory.Paths.of",
+    "Prefunctor.comp"
+   ]
+  },
+  "CategoryTheory.Paths.of": {
+   "axioms": [
+    "propext"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "Quiver",
+    "Prefunctor",
+    "CategoryTheory.Paths",
+    "CategoryTheory.CategoryStruct.toQuiver",
+    "CategoryTheory.Category.toCategoryStruct",
+    "CategoryTheory.Paths.categoryPaths",
+    "Quiver.Hom",
+    "Quiver.Hom.toPath"
+   ],
+   "uses_linked": [
+    "Quiver.Path",
+    "Quiver",
+    "CategoryTheory.Paths.categoryPaths",
+    "Quiver.Path.comp_assoc",
+    "Quiver.Path.comp",
+    "CategoryTheory.Paths",
+    "Quiver.Path.nil_comp",
+    "CategoryTheory.Category",
+    "Prefunctor"
    ]
   },
   "CategoryTheory.coyonedaEquiv": {
@@ -71432,9 +71731,185 @@
     "CategoryTheory.Functor.map"
    ],
    "uses_linked": [
+    "Quiver",
     "CategoryTheory.Category",
     "CategoryTheory.Functor",
+    "CategoryTheory.NatTrans",
+    "Quiver.opposite"
+   ]
+  },
+  "CategoryTheory.pathComposition": {
+   "axioms": [
+    "propext"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "CategoryTheory.Category",
+    "CategoryTheory.Functor",
+    "CategoryTheory.Paths",
+    "CategoryTheory.Paths.categoryPaths",
+    "CategoryTheory.CategoryStruct.toQuiver",
+    "CategoryTheory.Category.toCategoryStruct",
+    "Quiver.Hom",
+    "CategoryTheory.composePath"
+   ],
+   "uses_linked": [
+    "CategoryTheory.Category",
+    "Quiver",
+    "Quiver.Path",
+    "Quiver.Path.comp",
+    "CategoryTheory.Paths.categoryPaths",
+    "Quiver.Path.comp_assoc",
+    "CategoryTheory.Paths",
+    "Quiver.Path.nil_comp",
+    "CategoryTheory.Functor"
+   ]
+  },
+  "CategoryTheory.pathsHomRel": {
+   "axioms": [
+    "propext"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "CategoryTheory.Category",
+    "HomRel",
+    "CategoryTheory.Paths",
+    "CategoryTheory.CategoryStruct.toQuiver",
+    "CategoryTheory.Category.toCategoryStruct",
+    "CategoryTheory.Paths.categoryPaths",
+    "Quiver.Hom",
+    "Eq",
+    "CategoryTheory.Functor.obj",
+    "CategoryTheory.pathComposition",
+    "CategoryTheory.Functor.map"
+   ],
+   "uses_linked": [
+    "CategoryTheory.Functor",
+    "Quiver",
+    "CategoryTheory.Category",
+    "CategoryTheory.pathComposition",
+    "Quiver.Path",
+    "Quiver.Path.comp",
+    "CategoryTheory.Paths.categoryPaths",
+    "Quiver.Path.comp_assoc",
+    "CategoryTheory.Paths",
+    "Quiver.Path.nil_comp"
+   ]
+  },
+  "CategoryTheory.quotientPathsEquiv": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "CategoryTheory.Category",
+    "CategoryTheory.Equivalence",
+    "CategoryTheory.Quotient",
+    "CategoryTheory.Paths",
+    "CategoryTheory.Paths.categoryPaths",
+    "CategoryTheory.CategoryStruct.toQuiver",
+    "CategoryTheory.Category.toCategoryStruct",
+    "CategoryTheory.pathsHomRel",
+    "CategoryTheory.Quotient.category",
+    "CategoryTheory.quotientPathsTo",
+    "CategoryTheory.toQuotientPaths",
+    "CategoryTheory.NatIso.ofComponents",
+    "CategoryTheory.Functor.id",
+    "CategoryTheory.Functor.comp",
+    "CategoryTheory.Quotient.casesOn",
+    "Eq",
+    "CategoryTheory.Iso",
+    "CategoryTheory.Functor.obj",
+    "Eq.ndrec",
+    "CategoryTheory.Iso.refl",
+    "Quiver.Hom"
+   ],
+   "uses_linked": [
+    "CategoryTheory.Category",
+    "Quiver",
+    "CategoryTheory.pathComposition",
+    "Quiver.Path",
+    "Quiver.Path.comp",
+    "CategoryTheory.Paths.categoryPaths",
+    "Quiver.Path.comp_assoc",
+    "CategoryTheory.Paths",
+    "Quiver.Path.nil_comp",
+    "CategoryTheory.Functor",
+    "CategoryTheory.quotientPathsTo",
+    "CategoryTheory.pathsHomRel",
+    "CategoryTheory.toQuotientPaths",
     "CategoryTheory.NatTrans"
+   ]
+  },
+  "CategoryTheory.quotientPathsTo": {
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "CategoryTheory.Category",
+    "CategoryTheory.Functor",
+    "CategoryTheory.Quotient",
+    "CategoryTheory.Paths",
+    "CategoryTheory.Paths.categoryPaths",
+    "CategoryTheory.CategoryStruct.toQuiver",
+    "CategoryTheory.Category.toCategoryStruct",
+    "CategoryTheory.pathsHomRel",
+    "CategoryTheory.Quotient.category",
+    "CategoryTheory.Quotient.lift",
+    "CategoryTheory.pathComposition",
+    "Quiver.Hom"
+   ],
+   "uses_linked": [
+    "Quiver",
+    "CategoryTheory.pathComposition",
+    "CategoryTheory.Category",
+    "Quiver.Path",
+    "Quiver.Path.comp",
+    "CategoryTheory.Paths.categoryPaths",
+    "Quiver.Path.comp_assoc",
+    "CategoryTheory.Paths",
+    "Quiver.Path.nil_comp",
+    "CategoryTheory.Functor",
+    "CategoryTheory.pathsHomRel"
+   ]
+  },
+  "CategoryTheory.toQuotientPaths": {
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "CategoryTheory.Category",
+    "CategoryTheory.Functor",
+    "CategoryTheory.Quotient",
+    "CategoryTheory.Paths",
+    "CategoryTheory.Paths.categoryPaths",
+    "CategoryTheory.CategoryStruct.toQuiver",
+    "CategoryTheory.Category.toCategoryStruct",
+    "CategoryTheory.pathsHomRel",
+    "CategoryTheory.Quotient.category",
+    "Quiver.Hom",
+    "CategoryTheory.Quotient.as",
+    "CategoryTheory.HomRel.CompClosure",
+    "Quiver.Hom.toPath"
+   ],
+   "uses_linked": [
+    "CategoryTheory.Category",
+    "Quiver",
+    "Quiver.Path",
+    "Quiver.Path.comp",
+    "CategoryTheory.Paths.categoryPaths",
+    "Quiver.Path.comp_assoc",
+    "CategoryTheory.Paths",
+    "Quiver.Path.nil_comp",
+    "CategoryTheory.pathComposition",
+    "CategoryTheory.Functor",
+    "CategoryTheory.pathsHomRel"
    ]
   },
   "CategoryTheory.yonedaEquiv": {
@@ -71470,8 +71945,10 @@
     "Quiver.Hom.op"
    ],
    "uses_linked": [
+    "Quiver",
     "CategoryTheory.Category",
     "CategoryTheory.Functor",
+    "Quiver.opposite",
     "CategoryTheory.NatTrans"
    ]
   },
@@ -71516,8 +71993,10 @@
    ],
    "uses_linked": [
     "CategoryTheory.Category",
+    "Quiver",
     "CategoryTheory.NatTrans",
     "CategoryTheory.Functor",
+    "Quiver.opposite",
     "CategoryTheory.yonedaEquiv"
    ]
   },
@@ -79298,6 +79777,7 @@
     "dense_iff_inter_open",
     "Ultrafilter.extend",
     "CategoryTheory.Category",
+    "Quiver",
     "CompactSpace",
     "IsCompact",
     "continuous_ultrafilter_extend",
@@ -79750,6 +80230,7 @@
     "isClosed_property",
     "closure_mono",
     "dense_iff_closure_eq",
+    "Quiver",
     "continuous_id",
     "CategoryTheory.Category",
     "CompactSpace",
@@ -214869,6 +215350,606 @@
     "DirectedOn"
    ]
   },
+  "Digraph": {
+   "axioms": [],
+   "lean_kind": "inductive",
+   "uses": [],
+   "uses_linked": []
+  },
+  "Digraph.IsSubgraph": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Digraph",
+    "Digraph.Adj"
+   ],
+   "uses_linked": [
+    "Digraph"
+   ]
+  },
+  "Digraph.compl_adj": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "uses": [
+    "Digraph",
+    "Iff",
+    "Digraph.Adj",
+    "Compl.compl",
+    "Digraph.instCompl",
+    "Not",
+    "Iff.rfl"
+   ],
+   "uses_linked": [
+    "Digraph"
+   ]
+  },
+  "Digraph.completeAtomicBooleanAlgebra": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "CompleteAtomicBooleanAlgebra",
+    "Digraph",
+    "DistribLattice.toLattice",
+    "Digraph.distribLattice",
+    "Digraph.supSet",
+    "Digraph.infSet",
+    "Preorder.toLE",
+    "PartialOrder.toPreorder",
+    "SemilatticeSup.toPartialOrder",
+    "Lattice.toSemilatticeSup",
+    "Digraph.completeDigraph",
+    "Digraph.Adj",
+    "trivial",
+    "Digraph.emptyDigraph",
+    "Digraph.instCompl",
+    "Digraph.sdiff",
+    "Max.max",
+    "SemilatticeSup.toMax",
+    "Compl.compl"
+   ],
+   "uses_linked": [
+    "Digraph.iSup_adj",
+    "Digraph",
+    "iSup",
+    "Digraph.iInf_adj",
+    "DistribLattice",
+    "Lattice",
+    "Digraph.IsSubgraph",
+    "CompleteLattice",
+    "BoundedOrder",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra",
+    "BooleanAlgebra",
+    "GeneralizedHeytingAlgebra.toDistribLattice",
+    "Digraph.emptyDigraph",
+    "Digraph.completeDigraph"
+   ]
+  },
+  "Digraph.completeDigraph": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "Digraph",
+    "Top.top",
+    "Pi.instTopForall",
+    "BooleanAlgebra.toTop",
+    "Prop.instBooleanAlgebra"
+   ],
+   "uses_linked": [
+    "GeneralizedHeytingAlgebra",
+    "Lattice",
+    "BoundedOrder",
+    "DistribLattice",
+    "HeytingAlgebra",
+    "BooleanAlgebra",
+    "GeneralizedHeytingAlgebra.toDistribLattice",
+    "Digraph"
+   ]
+  },
+  "Digraph.completeDigraph_eq_top": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Eq",
+    "Digraph",
+    "Digraph.completeDigraph",
+    "Top.top",
+    "BooleanAlgebra.toTop",
+    "CompleteBooleanAlgebra.toBooleanAlgebra",
+    "CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra",
+    "Digraph.completeAtomicBooleanAlgebra",
+    "rfl"
+   ],
+   "uses_linked": [
+    "Digraph.completeDigraph",
+    "GeneralizedHeytingAlgebra",
+    "Lattice",
+    "BoundedOrder",
+    "DistribLattice",
+    "HeytingAlgebra",
+    "BooleanAlgebra",
+    "GeneralizedHeytingAlgebra.toDistribLattice",
+    "Digraph",
+    "Digraph.completeAtomicBooleanAlgebra",
+    "Digraph.iSup_adj",
+    "iSup",
+    "Digraph.iInf_adj",
+    "Digraph.IsSubgraph",
+    "CompleteLattice",
+    "Digraph.emptyDigraph"
+   ]
+  },
+  "Digraph.emptyDigraph": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Digraph",
+    "False"
+   ],
+   "uses_linked": [
+    "Digraph"
+   ]
+  },
+  "Digraph.emptyDigraph_eq_bot": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Eq",
+    "Digraph",
+    "Digraph.emptyDigraph",
+    "Bot.bot",
+    "BooleanAlgebra.toBot",
+    "CompleteBooleanAlgebra.toBooleanAlgebra",
+    "CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra",
+    "Digraph.completeAtomicBooleanAlgebra",
+    "rfl"
+   ],
+   "uses_linked": [
+    "Digraph.emptyDigraph",
+    "Digraph",
+    "Digraph.completeAtomicBooleanAlgebra",
+    "Digraph.iSup_adj",
+    "iSup",
+    "Digraph.iInf_adj",
+    "DistribLattice",
+    "Lattice",
+    "Digraph.IsSubgraph",
+    "CompleteLattice",
+    "BoundedOrder",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra",
+    "BooleanAlgebra",
+    "GeneralizedHeytingAlgebra.toDistribLattice",
+    "Digraph.completeDigraph"
+   ]
+  },
+  "Digraph.iInf_adj": {
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Digraph",
+    "Iff",
+    "Digraph.Adj",
+    "iInf",
+    "Digraph.infSet",
+    "of_eq_true",
+    "Eq.trans",
+    "True",
+    "congrFun'",
+    "congrArg",
+    "InfSet.sInf",
+    "Set.range",
+    "Membership.mem",
+    "Set",
+    "Set.instMembership",
+    "Eq",
+    "forall_congr",
+    "Exists",
+    "implies_congr",
+    "iff_self"
+   ],
+   "uses_linked": [
+    "Digraph"
+   ]
+  },
+  "Digraph.iSup_adj": {
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Digraph",
+    "Iff",
+    "Digraph.Adj",
+    "iSup",
+    "Digraph.supSet",
+    "Exists",
+    "of_eq_true",
+    "Eq.trans",
+    "True",
+    "congrFun'",
+    "congrArg",
+    "SupSet.sSup",
+    "Set.range",
+    "And",
+    "Membership.mem",
+    "Set",
+    "Set.instMembership",
+    "Eq",
+    "funext",
+    "iff_self"
+   ],
+   "uses_linked": [
+    "Digraph",
+    "iSup"
+   ]
+  },
+  "Digraph.toSimpleGraphInclusive": {
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "Digraph",
+    "SimpleGraph",
+    "SimpleGraph.fromRel",
+    "Digraph.Adj"
+   ],
+   "uses_linked": [
+    "Digraph",
+    "SimpleGraph"
+   ]
+  },
+  "Digraph.toSimpleGraphInclusive_bot": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Eq",
+    "SimpleGraph",
+    "Digraph.toSimpleGraphInclusive",
+    "Bot.bot",
+    "Digraph",
+    "BooleanAlgebra.toBot",
+    "CompleteBooleanAlgebra.toBooleanAlgebra",
+    "CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra",
+    "Digraph.completeAtomicBooleanAlgebra",
+    "SimpleGraph.completeAtomicBooleanAlgebra",
+    "SimpleGraph.ext",
+    "funext",
+    "SimpleGraph.Adj",
+    "Ne",
+    "Or",
+    "Digraph.Adj",
+    "Or.casesOn",
+    "False.elim",
+    "False.casesOn",
+    "False"
+   ],
+   "uses_linked": [
+    "Digraph",
+    "Digraph.completeAtomicBooleanAlgebra",
+    "Digraph.iSup_adj",
+    "iSup",
+    "Digraph.iInf_adj",
+    "DistribLattice",
+    "Lattice",
+    "Digraph.IsSubgraph",
+    "CompleteLattice",
+    "BoundedOrder",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra",
+    "BooleanAlgebra",
+    "GeneralizedHeytingAlgebra.toDistribLattice",
+    "Digraph.emptyDigraph",
+    "Digraph.completeDigraph",
+    "Digraph.toSimpleGraphInclusive",
+    "SimpleGraph",
+    "BddAbove",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "Order.Frame"
+   ]
+  },
+  "Digraph.toSimpleGraphInclusive_mono": {
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Monotone",
+    "Digraph",
+    "SimpleGraph",
+    "PartialOrder.toPreorder",
+    "Digraph.instPartialOrder",
+    "SimpleGraph.instPartialOrder",
+    "Digraph.toSimpleGraphInclusive",
+    "LE.le",
+    "Preorder.toLE",
+    "SimpleGraph.Adj",
+    "Ne",
+    "Or",
+    "Digraph.Adj",
+    "And.left",
+    "Or.imp",
+    "And.right"
+   ],
+   "uses_linked": [
+    "Digraph",
+    "Digraph.toSimpleGraphInclusive",
+    "SimpleGraph",
+    "Digraph.IsSubgraph"
+   ]
+  },
+  "Digraph.toSimpleGraphInclusive_top": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Eq",
+    "SimpleGraph",
+    "Digraph.toSimpleGraphInclusive",
+    "Top.top",
+    "Digraph",
+    "BooleanAlgebra.toTop",
+    "CompleteBooleanAlgebra.toBooleanAlgebra",
+    "CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra",
+    "Digraph.completeAtomicBooleanAlgebra",
+    "SimpleGraph.completeAtomicBooleanAlgebra",
+    "SimpleGraph.ext",
+    "funext",
+    "SimpleGraph.Adj",
+    "And.left",
+    "Ne",
+    "Or",
+    "Digraph.Adj",
+    "SimpleGraph.Adj.ne",
+    "trivial"
+   ],
+   "uses_linked": [
+    "SimpleGraph",
+    "Digraph",
+    "iSup",
+    "Lattice",
+    "DistribLattice",
+    "CompleteLattice",
+    "BoundedOrder",
+    "BddAbove",
+    "BooleanAlgebra",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra",
+    "GeneralizedHeytingAlgebra.toDistribLattice",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "Order.Frame",
+    "Digraph.completeAtomicBooleanAlgebra",
+    "Digraph.iSup_adj",
+    "Digraph.iInf_adj",
+    "Digraph.IsSubgraph",
+    "Digraph.emptyDigraph",
+    "Digraph.completeDigraph",
+    "Digraph.toSimpleGraphInclusive"
+   ]
+  },
+  "Digraph.toSimpleGraphStrict": {
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "Digraph",
+    "SimpleGraph",
+    "And",
+    "Ne",
+    "Digraph.Adj"
+   ],
+   "uses_linked": [
+    "Digraph",
+    "SimpleGraph"
+   ]
+  },
+  "Digraph.toSimpleGraphStrict_bot": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Eq",
+    "SimpleGraph",
+    "Digraph.toSimpleGraphStrict",
+    "Bot.bot",
+    "Digraph",
+    "BooleanAlgebra.toBot",
+    "CompleteBooleanAlgebra.toBooleanAlgebra",
+    "CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra",
+    "Digraph.completeAtomicBooleanAlgebra",
+    "SimpleGraph.completeAtomicBooleanAlgebra",
+    "SimpleGraph.ext",
+    "funext",
+    "SimpleGraph.Adj",
+    "Ne",
+    "And",
+    "Digraph.Adj",
+    "And.casesOn",
+    "False.elim",
+    "False.casesOn",
+    "False"
+   ],
+   "uses_linked": [
+    "Digraph",
+    "Digraph.completeAtomicBooleanAlgebra",
+    "Digraph.iSup_adj",
+    "iSup",
+    "Digraph.iInf_adj",
+    "DistribLattice",
+    "Lattice",
+    "Digraph.IsSubgraph",
+    "CompleteLattice",
+    "BoundedOrder",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra",
+    "BooleanAlgebra",
+    "GeneralizedHeytingAlgebra.toDistribLattice",
+    "Digraph.emptyDigraph",
+    "Digraph.completeDigraph",
+    "Digraph.toSimpleGraphStrict",
+    "SimpleGraph",
+    "BddAbove",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "Order.Frame"
+   ]
+  },
+  "Digraph.toSimpleGraphStrict_mono": {
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Monotone",
+    "Digraph",
+    "SimpleGraph",
+    "PartialOrder.toPreorder",
+    "Digraph.instPartialOrder",
+    "SimpleGraph.instPartialOrder",
+    "Digraph.toSimpleGraphStrict",
+    "LE.le",
+    "Preorder.toLE",
+    "SimpleGraph.Adj",
+    "Ne",
+    "And",
+    "Digraph.Adj",
+    "And.left",
+    "And.right"
+   ],
+   "uses_linked": [
+    "Digraph",
+    "Digraph.toSimpleGraphStrict",
+    "SimpleGraph",
+    "Digraph.IsSubgraph"
+   ]
+  },
+  "Digraph.toSimpleGraphStrict_subgraph_toSimpleGraphInclusive": {
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Digraph",
+    "LE.le",
+    "SimpleGraph",
+    "SimpleGraph.instLE",
+    "Digraph.toSimpleGraphStrict",
+    "Digraph.toSimpleGraphInclusive",
+    "SimpleGraph.Adj",
+    "Ne",
+    "Or",
+    "Digraph.Adj",
+    "And.left",
+    "And",
+    "And.right"
+   ],
+   "uses_linked": [
+    "Digraph",
+    "Digraph.toSimpleGraphStrict",
+    "SimpleGraph",
+    "Digraph.toSimpleGraphInclusive"
+   ]
+  },
+  "Digraph.toSimpleGraphStrict_top": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Eq",
+    "SimpleGraph",
+    "Digraph.toSimpleGraphStrict",
+    "Top.top",
+    "Digraph",
+    "BooleanAlgebra.toTop",
+    "CompleteBooleanAlgebra.toBooleanAlgebra",
+    "CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra",
+    "Digraph.completeAtomicBooleanAlgebra",
+    "SimpleGraph.completeAtomicBooleanAlgebra",
+    "SimpleGraph.ext",
+    "funext",
+    "SimpleGraph.Adj",
+    "And.left",
+    "Ne",
+    "And",
+    "Digraph.Adj",
+    "SimpleGraph.Adj.ne",
+    "trivial"
+   ],
+   "uses_linked": [
+    "SimpleGraph",
+    "Digraph",
+    "iSup",
+    "Lattice",
+    "DistribLattice",
+    "CompleteLattice",
+    "BoundedOrder",
+    "BddAbove",
+    "BooleanAlgebra",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra",
+    "GeneralizedHeytingAlgebra.toDistribLattice",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "Order.Frame",
+    "Digraph.completeAtomicBooleanAlgebra",
+    "Digraph.iSup_adj",
+    "Digraph.iInf_adj",
+    "Digraph.IsSubgraph",
+    "Digraph.emptyDigraph",
+    "Digraph.completeDigraph",
+    "Digraph.toSimpleGraphStrict"
+   ]
+  },
   "Dilation": {
    "axioms": [
     "propext",
@@ -257140,7 +258221,9 @@
    "uses_linked": [
     "Lattice",
     "DistribLattice",
+    "Quiver",
     "CategoryTheory.Category",
+    "Quiver.opposite",
     "CategoryTheory.Functor",
     "CategoryTheory.NatTrans",
     "CategoryTheory.Adjunction",
@@ -268547,7 +269630,9 @@
     "Finset.all_card_le_biUnion_card_iff_exists_injective",
     "Lattice",
     "DistribLattice",
+    "Quiver",
     "CategoryTheory.Category",
+    "Quiver.opposite",
     "CategoryTheory.Functor",
     "CategoryTheory.NatTrans",
     "CategoryTheory.Adjunction",
@@ -268735,7 +269820,9 @@
     "Finset.all_card_le_biUnion_card_iff_exists_injective",
     "Lattice",
     "DistribLattice",
+    "Quiver",
     "CategoryTheory.Category",
+    "Quiver.opposite",
     "CategoryTheory.Functor",
     "CategoryTheory.NatTrans",
     "CategoryTheory.Adjunction",
@@ -316313,6 +317400,2568 @@
     "DistribLattice"
    ]
   },
+  "Graph": {
+   "axioms": [],
+   "lean_kind": "inductive",
+   "uses": [
+    "Set",
+    "Membership.mem",
+    "Set.instMembership",
+    "Std.Symm",
+    "Or",
+    "Eq",
+    "autoParam",
+    "Iff",
+    "Exists"
+   ],
+   "uses_linked": []
+  },
+  "Graph.Adj": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Graph",
+    "Exists",
+    "Graph.IsLink"
+   ],
+   "uses_linked": [
+    "Graph"
+   ]
+  },
+  "Graph.Compatible": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Graph",
+    "Membership.mem",
+    "Set",
+    "Set.instMembership",
+    "Graph.edgeSet",
+    "Iff",
+    "Graph.IsLink"
+   ],
+   "uses_linked": [
+    "Graph"
+   ]
+  },
+  "Graph.Compatible.edgeSet_inf": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "Graph.Compatible",
+    "Eq",
+    "Set",
+    "Graph.edgeSet",
+    "Min.min",
+    "SemilatticeInf.toMin",
+    "Graph.instSemilatticeInf",
+    "Set.instMin",
+    "Eq.mpr",
+    "And",
+    "Membership.mem",
+    "Set.instMembership",
+    "Iff",
+    "Graph.IsLink",
+    "id",
+    "congrArg",
+    "Graph.edgeSet_inf",
+    "le_antisymm",
+    "SemilatticeInf.toPartialOrder",
+    "Lattice.toSemilatticeInf",
+    "GeneralizedCoheytingAlgebra.toLattice",
+    "CoheytingAlgebra.toGeneralizedCoheytingAlgebra",
+    "BiheytingAlgebra.toCoheytingAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "Set.instBooleanAlgebra",
+    "And.left",
+    "Graph.Compatible.isLink_congr",
+    "And.right"
+   ],
+   "uses_linked": [
+    "Graph.Compatible",
+    "Graph",
+    "Lattice",
+    "DistribLattice",
+    "BoundedOrder",
+    "BooleanAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra",
+    "Graph.edgeSet_inf",
+    "Graph.IsSubgraph"
+   ]
+  },
+  "Graph.Compatible.le_iff": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "Graph.Compatible",
+    "Iff",
+    "LE.le",
+    "Preorder.toLE",
+    "PartialOrder.toPreorder",
+    "Graph.instPartialOrder",
+    "And",
+    "Set",
+    "Set.instLE",
+    "Graph.vertexSet",
+    "Graph.edgeSet",
+    "Iff.trans",
+    "Graph.le_iff_compatible_subset_subset",
+    "And.casesOn"
+   ],
+   "uses_linked": [
+    "Graph.le_iff_compatible_subset_subset",
+    "Graph",
+    "Graph.IsSubgraph",
+    "Graph.Compatible",
+    "Lattice",
+    "DistribLattice",
+    "BoundedOrder",
+    "BooleanAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra",
+    "Graph.Compatible.of_le_le"
+   ]
+  },
+  "Graph.Compatible.of_le_le": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "LE.le",
+    "Preorder.toLE",
+    "PartialOrder.toPreorder",
+    "Graph.instPartialOrder",
+    "Graph.Compatible",
+    "Membership.mem",
+    "Set",
+    "Set.instMembership",
+    "Graph.edgeSet",
+    "Iff.trans",
+    "Graph.IsLink",
+    "Graph.IsSubgraph.isLink_iff",
+    "Iff.symm"
+   ],
+   "uses_linked": [
+    "Graph",
+    "Graph.IsSubgraph",
+    "Lattice",
+    "DistribLattice",
+    "BoundedOrder",
+    "BooleanAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra",
+    "Graph.Compatible"
+   ]
+  },
+  "Graph.Inc": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Graph",
+    "Exists",
+    "Graph.IsLink"
+   ],
+   "uses_linked": [
+    "Graph"
+   ]
+  },
+  "Graph.IsBond": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Graph",
+    "Set",
+    "Minimal",
+    "Set.instLE",
+    "And",
+    "Graph.IsEdgeCut",
+    "Set.Nonempty"
+   ],
+   "uses_linked": [
+    "Graph.IsEdgeCut",
+    "Graph.edgeCut",
+    "Graph",
+    "Minimal"
+   ]
+  },
+  "Graph.IsBond.isBridge_deleteEdges": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "Set",
+    "Membership.mem",
+    "Set.instMembership",
+    "Graph.IsBond",
+    "Graph.IsBridge",
+    "Graph.deleteEdges",
+    "SDiff.sdiff",
+    "Set.instSDiff",
+    "Singleton.singleton",
+    "Set.instSingletonSet",
+    "Graph.IsEdgeCut",
+    "Min.min",
+    "Set.instMin",
+    "Graph.edgeSet",
+    "Graph.IsEdgeCut.inter_edgeSet_of_le",
+    "Graph.deleteEdges_le",
+    "And.left",
+    "Set.Nonempty",
+    "Minimal.prop",
+    "Set.instLE",
+    "And",
+    "id",
+    "Eq.mp",
+    "congrArg",
+    "Eq.trans",
+    "GeneralizedBooleanAlgebra.toSDiff",
+    "BooleanAlgebra.toGeneralizedBooleanAlgebra",
+    "Set.instBooleanAlgebra",
+    "SemilatticeInf.toMin",
+    "Lattice.toSemilatticeInf",
+    "GeneralizedCoheytingAlgebra.toLattice",
+    "GeneralizedBooleanAlgebra.toGeneralizedCoheytingAlgebra",
+    "sdiff_sdiff_right_self",
+    "inf_of_le_right",
+    "of_eq_true",
+    "LE.le",
+    "True",
+    "eq_true",
+    "Iff.mpr",
+    "Eq",
+    "Set.inter_eq_right",
+    "Set.sdiff_subset",
+    "Set.inter_eq_left",
+    "Graph.IsBond.subset",
+    "Set.inter_sdiff_distrib_left",
+    "Set.inter_comm",
+    "Graph.edgeSet_deleteEdges"
+   ],
+   "uses_linked": [
+    "Graph.deleteEdges",
+    "Graph",
+    "Graph.restrict",
+    "Lattice",
+    "DistribLattice",
+    "BoundedOrder",
+    "BooleanAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra",
+    "Minimal",
+    "Graph.IsEdgeCut",
+    "Graph.edgeCut",
+    "Graph.IsBond",
+    "Graph.IsBridge",
+    "Graph.IsSubgraph",
+    "Graph.restrict_edgeSet_sdiff_eq_deleteEdges",
+    "Graph.IsEdgeCut.inter_edgeSet_of_le",
+    "Graph.IsSubgraph.edgeCut_eq_inter"
+   ]
+  },
+  "Graph.IsBond.of_isClosedSubgraph": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "Set",
+    "Graph.IsClosedSubgraph",
+    "Graph.IsBond",
+    "And",
+    "Graph.IsEdgeCut",
+    "Set.Nonempty",
+    "LE.le",
+    "Set.instLE",
+    "Graph.IsEdgeCut.of_isClosedSubgraph",
+    "Graph.IsBond.isEdgeCut",
+    "Graph.IsBond.nonempty",
+    "Membership.mem",
+    "Set.instMembership",
+    "LE.le.trans",
+    "PartialOrder.toPreorder",
+    "SemilatticeInf.toPartialOrder",
+    "Lattice.toSemilatticeInf",
+    "GeneralizedCoheytingAlgebra.toLattice",
+    "CoheytingAlgebra.toGeneralizedCoheytingAlgebra",
+    "BiheytingAlgebra.toCoheytingAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "Set.instBooleanAlgebra",
+    "Min.min",
+    "Set.instMin",
+    "Graph.edgeSet",
+    "And.right",
+    "Graph.IsEdgeCut.inter_edgeSet_of_le",
+    "Graph.IsInducedSubgraph.le",
+    "Graph.IsClosedSubgraph.isInducedSubgraph",
+    "Graph.IsBond.subset",
+    "Set.inter_subset_right"
+   ],
+   "uses_linked": [
+    "Lattice",
+    "DistribLattice",
+    "Minimal",
+    "Graph.IsEdgeCut",
+    "Graph.edgeCut",
+    "Graph",
+    "Graph.IsBond",
+    "Graph.IsClosedSubgraph",
+    "Graph.Inc",
+    "Graph.IsInducedSubgraph",
+    "Graph.IsSubgraph",
+    "Graph.IsEdgeCut.inter_edgeSet_of_le",
+    "Graph.IsSubgraph.edgeCut_eq_inter",
+    "BoundedOrder",
+    "BooleanAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra",
+    "Graph.IsEdgeCut.of_isClosedSubgraph"
+   ]
+  },
+  "Graph.IsBridge": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Graph",
+    "Graph.IsEdgeCut",
+    "Singleton.singleton",
+    "Set",
+    "Set.instSingletonSet"
+   ],
+   "uses_linked": [
+    "Graph.IsEdgeCut",
+    "Graph.edgeCut",
+    "Graph"
+   ]
+  },
+  "Graph.IsBridge.anti_of_mem": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "LE.le",
+    "Preorder.toLE",
+    "PartialOrder.toPreorder",
+    "Graph.instPartialOrder",
+    "Membership.mem",
+    "Set",
+    "Set.instMembership",
+    "Graph.edgeSet",
+    "Graph.IsBridge",
+    "Graph.IsEdgeCut.anti_of_subset",
+    "Singleton.singleton",
+    "Set.instSingletonSet",
+    "Iff.mpr",
+    "Set.instLE",
+    "Set.singleton_subset_iff"
+   ],
+   "uses_linked": [
+    "Lattice",
+    "DistribLattice",
+    "Graph.IsEdgeCut.inter_edgeSet_of_le",
+    "Graph.IsSubgraph.edgeCut_eq_inter",
+    "Graph",
+    "Graph.IsSubgraph",
+    "BoundedOrder",
+    "BooleanAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra",
+    "Graph.edgeCut",
+    "Graph.IsEdgeCut",
+    "Graph.IsBridge"
+   ]
+  },
+  "Graph.IsClosedSubgraph": {
+   "axioms": [],
+   "lean_kind": "inductive",
+   "uses": [
+    "Graph",
+    "Graph.IsInducedSubgraph",
+    "Graph.Inc",
+    "Membership.mem",
+    "Set",
+    "Set.instMembership",
+    "Graph.vertexSet",
+    "Graph.edgeSet"
+   ],
+   "uses_linked": [
+    "Graph",
+    "Graph.Inc",
+    "Graph.IsInducedSubgraph",
+    "Graph.IsSubgraph"
+   ]
+  },
+  "Graph.IsClosedSubgraph.isBridge_iff": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "Membership.mem",
+    "Set",
+    "Set.instMembership",
+    "Graph.edgeSet",
+    "Graph.IsClosedSubgraph",
+    "Iff",
+    "Graph.IsBridge",
+    "Graph.IsBridge.anti_of_mem",
+    "Graph.IsInducedSubgraph.le",
+    "Graph.IsClosedSubgraph.isInducedSubgraph",
+    "Graph.IsBridge.of_isClosedSubgraph"
+   ],
+   "uses_linked": [
+    "Graph.IsBridge",
+    "Graph.IsEdgeCut",
+    "Graph.edgeCut",
+    "Graph",
+    "Graph.IsEdgeCut.of_isClosedSubgraph",
+    "Graph.Inc",
+    "Graph.IsClosedSubgraph",
+    "Graph.IsInducedSubgraph",
+    "Graph.IsSubgraph",
+    "Lattice",
+    "DistribLattice",
+    "Graph.IsBridge.anti_of_mem",
+    "Graph.IsEdgeCut.inter_edgeSet_of_le",
+    "Graph.IsSubgraph.edgeCut_eq_inter",
+    "BoundedOrder",
+    "BooleanAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra"
+   ]
+  },
+  "Graph.IsClosedSubgraph.mem_tfae_of_isLink": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "Graph.IsLink",
+    "Graph.IsClosedSubgraph",
+    "List.TFAE",
+    "Membership.mem",
+    "Set",
+    "Set.instMembership",
+    "Graph.vertexSet",
+    "Graph.edgeSet",
+    "Iff.mp",
+    "Graph.IsClosedSubgraph.mem_iff_of_isLink",
+    "Graph.IsLink.edge_mem",
+    "Iff.mpr",
+    "Graph.IsClosedSubgraph.isLink_congr",
+    "Graph.IsLink.symm",
+    "Graph.IsLink.left_mem",
+    "Graph.IsInducedSubgraph.le",
+    "Graph.IsClosedSubgraph.isInducedSubgraph",
+    "List.tfae_of_cycle"
+   ],
+   "uses_linked": [
+    "Graph.IsClosedSubgraph",
+    "Graph",
+    "Graph.Inc",
+    "Graph.IsInducedSubgraph",
+    "Graph.IsSubgraph",
+    "Lattice",
+    "DistribLattice",
+    "BoundedOrder",
+    "BooleanAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra",
+    "Graph.Compatible.of_le_le",
+    "Graph.Compatible"
+   ]
+  },
+  "Graph.IsEdgeCut": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Graph",
+    "Set",
+    "Exists",
+    "Eq",
+    "Graph.edgeCut"
+   ],
+   "uses_linked": [
+    "Graph.edgeCut",
+    "Graph"
+   ]
+  },
+  "Graph.IsEdgeCut.inter_edgeSet_of_le": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "Set",
+    "LE.le",
+    "Preorder.toLE",
+    "PartialOrder.toPreorder",
+    "Graph.instPartialOrder",
+    "Graph.IsEdgeCut",
+    "Min.min",
+    "Set.instMin",
+    "Graph.edgeSet",
+    "Exists.casesOn",
+    "Eq",
+    "Graph.edgeCut",
+    "Eq.ndrec",
+    "Graph.IsSubgraph.edgeCut_eq_inter"
+   ],
+   "uses_linked": [
+    "Graph.IsSubgraph.edgeCut_eq_inter",
+    "Graph",
+    "Graph.IsSubgraph",
+    "Lattice",
+    "DistribLattice",
+    "BoundedOrder",
+    "BooleanAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra",
+    "Graph.edgeCut",
+    "Graph.IsEdgeCut"
+   ]
+  },
+  "Graph.IsEdgeCut.of_isClosedSubgraph": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "Set",
+    "Graph.IsClosedSubgraph",
+    "Graph.IsEdgeCut",
+    "Exists.casesOn",
+    "And",
+    "LE.le",
+    "Set.instLE",
+    "Graph.vertexSet",
+    "Eq",
+    "Graph.edgeCut",
+    "Exists",
+    "Graph.IsEdgeCut.exists_edgeCut",
+    "And.casesOn",
+    "Eq.ndrec",
+    "Set.ext",
+    "Classical.byCases",
+    "Membership.mem",
+    "Set.instMembership",
+    "Graph.edgeSet",
+    "Iff",
+    "Graph.IsLink",
+    "Graph.exists_isLink_of_mem_edgeSet",
+    "Eq.mpr",
+    "Or",
+    "Not",
+    "id",
+    "congrArg",
+    "Graph.IsLink.mem_edgeCut_iff",
+    "Graph.IsSubgraph.isLink_mono",
+    "Graph.IsInducedSubgraph.le",
+    "Graph.IsClosedSubgraph.isInducedSubgraph",
+    "Iff.rfl",
+    "iff_of_false",
+    "False",
+    "Graph.IsClosedSubgraph.closed",
+    "Graph.IsLink.inc_left",
+    "Graph.edgeCut_subset_edgeSet"
+   ],
+   "uses_linked": [
+    "Graph",
+    "Graph.edgeCut",
+    "Graph.Inc",
+    "Graph.IsClosedSubgraph",
+    "Graph.IsInducedSubgraph",
+    "Graph.IsSubgraph",
+    "Lattice",
+    "DistribLattice",
+    "Graph.IsEdgeCut"
+   ]
+  },
+  "Graph.IsEdgeCut.right_of_symmDiff": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "Set",
+    "Graph.IsEdgeCut",
+    "symmDiff",
+    "Set.instMax",
+    "Set.instSDiff",
+    "Eq.mp",
+    "congrArg",
+    "symmDiff_symmDiff_cancel_left",
+    "BooleanAlgebra.toGeneralizedBooleanAlgebra",
+    "Set.instBooleanAlgebra",
+    "Graph.IsEdgeCut.symmDiff"
+   ],
+   "uses_linked": [
+    "Graph.IsEdgeCut.symmDiff",
+    "Graph.edgeCut_symmDiff",
+    "Graph",
+    "Graph.IsSubgraph",
+    "Lattice",
+    "DistribLattice",
+    "BoundedOrder",
+    "BooleanAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra",
+    "Graph.edgeCut",
+    "Graph.IsEdgeCut"
+   ]
+  },
+  "Graph.IsEdgeCut.symmDiff": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "Set",
+    "Graph.IsEdgeCut",
+    "symmDiff",
+    "Set.instMax",
+    "Set.instSDiff",
+    "Exists.casesOn",
+    "Eq",
+    "Graph.edgeCut",
+    "Eq.ndrec",
+    "Graph.edgeCut_symmDiff"
+   ],
+   "uses_linked": [
+    "Graph.edgeCut_symmDiff",
+    "Graph",
+    "Graph.IsSubgraph",
+    "Lattice",
+    "DistribLattice",
+    "BoundedOrder",
+    "BooleanAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra",
+    "Graph.edgeCut",
+    "Graph.IsEdgeCut"
+   ]
+  },
+  "Graph.IsInducedSubgraph": {
+   "axioms": [],
+   "lean_kind": "inductive",
+   "uses": [
+    "Graph",
+    "Graph.IsSubgraph",
+    "Graph.IsLink",
+    "Membership.mem",
+    "Set",
+    "Set.instMembership",
+    "Graph.vertexSet"
+   ],
+   "uses_linked": [
+    "Graph",
+    "Graph.IsSubgraph"
+   ]
+  },
+  "Graph.IsInducedSubgraph.not_isClosedSubgraph_iff_exists_adj": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "Graph.IsInducedSubgraph",
+    "Iff",
+    "Not",
+    "Graph.IsClosedSubgraph",
+    "Exists",
+    "And",
+    "Graph.Adj",
+    "Membership.mem",
+    "Set",
+    "Set.instMembership",
+    "Graph.vertexSet",
+    "Mathlib.Tactic.Contrapose.contrapose_iff₂",
+    "Eq.mpr",
+    "id",
+    "Eq",
+    "congrArg",
+    "Eq.trans",
+    "binderNameHint",
+    "forall_congr",
+    "Mathlib.Tactic.Push.not_and_eq",
+    "implies_congr",
+    "Iff.symm",
+    "Graph.Inc",
+    "Graph.edgeSet",
+    "Graph.IsLink",
+    "Graph.IsLink.edge_mem",
+    "Graph.IsInducedSubgraph.isLink_of_mem_mem",
+    "Iff.mp",
+    "Graph.IsClosedSubgraph.mem_iff_of_adj"
+   ],
+   "uses_linked": [
+    "Graph",
+    "Graph.Inc",
+    "Graph.IsClosedSubgraph",
+    "Graph.IsInducedSubgraph",
+    "Graph.IsSubgraph",
+    "Graph.Compatible.of_le_le",
+    "Lattice",
+    "DistribLattice",
+    "BoundedOrder",
+    "BooleanAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra",
+    "Graph.Compatible",
+    "Graph.Adj"
+   ]
+  },
+  "Graph.IsLink.eq": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "Graph.Simple",
+    "Graph.IsLink",
+    "Eq",
+    "Graph.Simple.eq_of_isLink"
+   ],
+   "uses_linked": [
+    "Graph.Simple",
+    "Graph",
+    "Graph.IsLoopAt"
+   ]
+  },
+  "Graph.IsLoopAt": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Graph",
+    "Graph.IsLink"
+   ],
+   "uses_linked": [
+    "Graph"
+   ]
+  },
+  "Graph.IsSpanningSubgraph": {
+   "axioms": [],
+   "lean_kind": "inductive",
+   "uses": [
+    "Graph",
+    "Graph.IsSubgraph",
+    "Eq",
+    "Set",
+    "Graph.vertexSet"
+   ],
+   "uses_linked": [
+    "Graph",
+    "Graph.IsSubgraph"
+   ]
+  },
+  "Graph.IsSpanningSubgraph.map": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "Graph.IsSpanningSubgraph",
+    "Graph.map",
+    "Graph.IsSubgraph",
+    "Graph.IsSubgraph.map",
+    "Graph.IsSpanningSubgraph.le",
+    "of_eq_true",
+    "Eq",
+    "Set",
+    "Graph.vertexSet",
+    "Eq.trans",
+    "Set.image",
+    "True",
+    "congr",
+    "congrArg",
+    "Graph.vertexSet_map",
+    "Graph.IsSpanningSubgraph.vertexSet_eq",
+    "eq_self"
+   ],
+   "uses_linked": [
+    "Graph.IsSpanningSubgraph",
+    "Graph",
+    "Graph.IsSubgraph",
+    "Graph.map",
+    "Graph.IsSubgraph.map",
+    "Lattice",
+    "DistribLattice",
+    "BoundedOrder",
+    "BooleanAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra"
+   ]
+  },
+  "Graph.IsSubgraph": {
+   "axioms": [],
+   "lean_kind": "inductive",
+   "uses": [
+    "Graph",
+    "autoParam",
+    "LE.le",
+    "Set",
+    "Set.instLE",
+    "Graph.vertexSet",
+    "Graph.IsLink"
+   ],
+   "uses_linked": [
+    "Graph"
+   ]
+  },
+  "Graph.IsSubgraph.edgeCut_eq_inter": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "Set",
+    "LE.le",
+    "Preorder.toLE",
+    "PartialOrder.toPreorder",
+    "Graph.instPartialOrder",
+    "Eq",
+    "Graph.edgeCut",
+    "Min.min",
+    "Set.instMin",
+    "Graph.edgeSet"
+   ],
+   "uses_linked": [
+    "Graph",
+    "Graph.IsSubgraph",
+    "Lattice",
+    "DistribLattice",
+    "BoundedOrder",
+    "BooleanAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra",
+    "Graph.edgeCut"
+   ]
+  },
+  "Graph.IsSubgraph.map": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "LE.le",
+    "Preorder.toLE",
+    "PartialOrder.toPreorder",
+    "Graph.instPartialOrder",
+    "Graph.map",
+    "Relation.map_mono",
+    "Graph.IsLink",
+    "Graph.IsSubgraph.isLink_mono"
+   ],
+   "uses_linked": [
+    "Graph.IsSubgraph",
+    "Graph",
+    "Graph.map",
+    "Lattice",
+    "DistribLattice",
+    "BoundedOrder",
+    "BooleanAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra"
+   ]
+  },
+  "Graph.Loopless.anti": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "Graph.Loopless",
+    "LE.le",
+    "Preorder.toLE",
+    "PartialOrder.toPreorder",
+    "Graph.instPartialOrder",
+    "Eq.mpr",
+    "Graph.Adj",
+    "Ne",
+    "id",
+    "Eq",
+    "congrArg",
+    "Graph.loopless_iff_forall_ne_of_adj",
+    "Eq.mp",
+    "Graph.Adj.mono"
+   ],
+   "uses_linked": [
+    "Graph.IsSubgraph",
+    "Graph",
+    "Lattice",
+    "DistribLattice",
+    "BoundedOrder",
+    "BooleanAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra",
+    "Graph.Adj",
+    "Graph.IsLoopAt"
+   ]
+  },
+  "Graph.Simple": {
+   "axioms": [],
+   "lean_kind": "inductive",
+   "uses": [
+    "Graph",
+    "Graph.Loopless",
+    "Graph.IsLink",
+    "Eq"
+   ],
+   "uses_linked": [
+    "Graph",
+    "Graph.IsLoopAt"
+   ]
+  },
+  "Graph.Simple.anti": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "Graph.Simple",
+    "LE.le",
+    "Preorder.toLE",
+    "PartialOrder.toPreorder",
+    "Graph.instPartialOrder",
+    "of_eq_true",
+    "Not",
+    "Graph.IsLoopAt",
+    "Eq.trans",
+    "False",
+    "True",
+    "congrArg",
+    "Graph.Loopless.anti",
+    "Graph.Simple.toLoopless",
+    "not_false_eq_true",
+    "Graph.IsLink",
+    "Graph.IsLink.eq",
+    "Graph.IsLink.mono"
+   ],
+   "uses_linked": [
+    "Graph.IsSubgraph",
+    "Graph",
+    "Lattice",
+    "DistribLattice",
+    "BoundedOrder",
+    "BooleanAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra",
+    "Graph.IsLink.eq",
+    "Graph.Simple",
+    "Graph.IsLoopAt",
+    "Graph.Loopless.anti",
+    "Graph.Adj"
+   ]
+  },
+  "Graph.banana": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "Set",
+    "Graph",
+    "Insert.insert",
+    "Set.instInsert",
+    "Singleton.singleton",
+    "Set.instSingletonSet",
+    "And",
+    "Membership.mem",
+    "Set.instMembership",
+    "Or",
+    "Eq"
+   ],
+   "uses_linked": [
+    "Graph"
+   ]
+  },
+  "Graph.bouquet": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "Set",
+    "Graph",
+    "Graph.banana"
+   ],
+   "uses_linked": [
+    "Graph.banana",
+    "Graph"
+   ]
+  },
+  "Graph.deleteEdges": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "Graph",
+    "Set",
+    "Graph.copy",
+    "Graph.restrict",
+    "SDiff.sdiff",
+    "Set.instSDiff",
+    "Graph.edgeSet",
+    "Graph.vertexSet",
+    "And",
+    "Graph.IsLink",
+    "Not",
+    "Membership.mem",
+    "Set.instMembership"
+   ],
+   "uses_linked": [
+    "Graph",
+    "Graph.restrict",
+    "Lattice",
+    "DistribLattice",
+    "BoundedOrder",
+    "BooleanAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra"
+   ]
+  },
+  "Graph.deleteEdges_deleteEdges": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "Set",
+    "Eq",
+    "Graph.deleteEdges",
+    "Max.max",
+    "Set.instMax",
+    "Eq.mpr",
+    "Graph.restrict",
+    "Min.min",
+    "Set.instMin",
+    "Compl.compl",
+    "Set.instCompl",
+    "Graph.edgeSet",
+    "id",
+    "congr",
+    "congrArg",
+    "Eq.trans",
+    "SDiff.sdiff",
+    "Set.instSDiff",
+    "congrFun'",
+    "Set.sdiff_eq_compl_inter",
+    "Graph.restrict_inter_edgeSet",
+    "Graph.edgeSet_restrict",
+    "Graph.restrict_restrict",
+    "Set.compl_union",
+    "Eq.symm",
+    "Set.inter_comm",
+    "Set.inter_assoc",
+    "Set.inter_self"
+   ],
+   "uses_linked": [
+    "Lattice",
+    "DistribLattice",
+    "BoundedOrder",
+    "BooleanAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra",
+    "compl_sup",
+    "sup_himp_distrib",
+    "le_himp_iff",
+    "himp_bot",
+    "Graph.restrict_restrict",
+    "Graph.restrict",
+    "Graph",
+    "Graph.IsSubgraph",
+    "Graph.Compatible.of_le_le",
+    "Graph.Compatible",
+    "Graph.Compatible.le_iff",
+    "Graph.le_iff_compatible_subset_subset",
+    "Graph.restrict_edgeSet_sdiff_eq_deleteEdges",
+    "Graph.deleteEdges"
+   ]
+  },
+  "Graph.deleteEdges_empty": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "Eq",
+    "Graph.deleteEdges",
+    "EmptyCollection.emptyCollection",
+    "Set",
+    "Set.instEmptyCollection",
+    "of_eq_true",
+    "Eq.trans",
+    "True",
+    "congrFun'",
+    "congrArg",
+    "Graph.restrict",
+    "SDiff.sdiff",
+    "Set.instSDiff",
+    "Graph.edgeSet",
+    "Set.sdiff_empty",
+    "Graph.restrict_self",
+    "eq_self"
+   ],
+   "uses_linked": [
+    "Graph.restrict",
+    "Graph",
+    "Lattice",
+    "DistribLattice",
+    "BoundedOrder",
+    "BooleanAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra",
+    "Graph.IsSubgraph",
+    "Graph.Compatible.of_le_le",
+    "Graph.Compatible",
+    "Graph.Compatible.le_iff",
+    "Graph.le_iff_compatible_subset_subset",
+    "Graph.restrict_edgeSet_sdiff_eq_deleteEdges",
+    "Graph.deleteEdges"
+   ]
+  },
+  "Graph.deleteEdges_mono_left": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "LE.le",
+    "Preorder.toLE",
+    "PartialOrder.toPreorder",
+    "Graph.instPartialOrder",
+    "Set",
+    "Graph.deleteEdges",
+    "Eq.mpr",
+    "Graph.restrict",
+    "SDiff.sdiff",
+    "Set.instSDiff",
+    "Graph.edgeSet",
+    "id",
+    "Eq",
+    "congr",
+    "congrArg",
+    "LE.le.trans",
+    "Graph.restrict_mono_left",
+    "Graph.restrict_mono_right",
+    "Set.sdiff_subset_sdiff_left",
+    "Graph.IsSubgraph.edgeSet_mono"
+   ],
+   "uses_linked": [
+    "Graph.IsSubgraph",
+    "Graph",
+    "Lattice",
+    "DistribLattice",
+    "BoundedOrder",
+    "BooleanAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra",
+    "Graph.restrict_mono_right",
+    "Graph.restrict",
+    "Graph.restrict_mono_left",
+    "Graph.Compatible.of_le_le",
+    "Graph.Compatible",
+    "Graph.Compatible.le_iff",
+    "Graph.le_iff_compatible_subset_subset",
+    "Graph.restrict_edgeSet_sdiff_eq_deleteEdges",
+    "Graph.deleteEdges"
+   ]
+  },
+  "Graph.deleteVerts": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "Graph",
+    "Set",
+    "Graph.induce",
+    "SDiff.sdiff",
+    "Set.instSDiff",
+    "Graph.vertexSet"
+   ],
+   "uses_linked": [
+    "Graph",
+    "Graph.induce"
+   ]
+  },
+  "Graph.edgeCut": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Graph",
+    "Set",
+    "Exists",
+    "And",
+    "Graph.IsLink",
+    "Membership.mem",
+    "Set.instMembership",
+    "Not"
+   ],
+   "uses_linked": [
+    "Graph"
+   ]
+  },
+  "Graph.edgeCut_eq_empty_iff": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "Set",
+    "LE.le",
+    "Set.instLE",
+    "Graph.vertexSet",
+    "Iff",
+    "Eq",
+    "Graph.edgeCut",
+    "EmptyCollection.emptyCollection",
+    "Set.instEmptyCollection",
+    "Graph.IsClosedSubgraph",
+    "Graph.induce",
+    "Graph.IsClosedSubgraph.mk'",
+    "Graph.induce_le",
+    "Graph.Inc",
+    "Membership.mem",
+    "Set.instMembership",
+    "Graph.edgeSet",
+    "Graph.IsLink",
+    "Eq.mpr",
+    "Exists",
+    "And",
+    "id",
+    "congrArg",
+    "Graph.edgeSet_induce",
+    "Mathlib.Tactic.Contrapose.contrapose₁",
+    "Not",
+    "Set.Nonempty",
+    "implies_congr",
+    "Ne"
+   ],
+   "uses_linked": [
+    "Graph",
+    "Graph.Inc",
+    "Graph.IsClosedSubgraph",
+    "Graph.IsInducedSubgraph",
+    "Graph.IsSubgraph",
+    "Graph.Compatible.of_le_le",
+    "Lattice",
+    "DistribLattice",
+    "BoundedOrder",
+    "BooleanAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra",
+    "Graph.Compatible",
+    "Graph.induce",
+    "Graph.edgeCut"
+   ]
+  },
+  "Graph.edgeCut_symmDiff": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "Set",
+    "Eq",
+    "Graph.edgeCut",
+    "symmDiff",
+    "Set.instMax",
+    "Set.instSDiff",
+    "Set.ext",
+    "Classical.byCases",
+    "Membership.mem",
+    "Set.instMembership",
+    "Graph.edgeSet",
+    "Iff",
+    "Exists.casesOn",
+    "Exists",
+    "Graph.IsLink",
+    "Graph.exists_isLink_of_mem_edgeSet",
+    "Not"
+   ],
+   "uses_linked": [
+    "Graph",
+    "Graph.IsSubgraph",
+    "Lattice",
+    "DistribLattice",
+    "BoundedOrder",
+    "BooleanAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra",
+    "Graph.edgeCut"
+   ]
+  },
+  "Graph.edgeCut_vertexSet_diff": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "Set",
+    "Eq",
+    "Graph.edgeCut",
+    "SDiff.sdiff",
+    "Set.instSDiff",
+    "Graph.vertexSet"
+   ],
+   "uses_linked": [
+    "Graph",
+    "Graph.edgeCut"
+   ]
+  },
+  "Graph.edgeSet_inf": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "Eq",
+    "Set",
+    "Graph.edgeSet",
+    "Min.min",
+    "SemilatticeInf.toMin",
+    "Graph.instSemilatticeInf",
+    "And",
+    "Membership.mem",
+    "Set.instMembership",
+    "Set.instMin",
+    "Iff",
+    "Graph.IsLink",
+    "rfl"
+   ],
+   "uses_linked": [
+    "Graph.IsSubgraph",
+    "Graph",
+    "Lattice",
+    "DistribLattice",
+    "BoundedOrder",
+    "BooleanAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra"
+   ]
+  },
+  "Graph.eq_bouquet_iff": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "Iff",
+    "Eq",
+    "Graph.bouquet",
+    "Graph.edgeSet",
+    "Set",
+    "Graph.vertexSet",
+    "Singleton.singleton",
+    "Set.instSingletonSet",
+    "Graph.vertexSet_bouquet",
+    "Eq.symm",
+    "Graph.eq_bouquet_of_subsingleton",
+    "of_eq_true",
+    "Membership.mem",
+    "Set.instMembership",
+    "Eq.trans",
+    "True",
+    "congrFun'",
+    "congrArg",
+    "eq_self",
+    "Set.Subsingleton"
+   ],
+   "uses_linked": [
+    "Graph",
+    "Graph.Inc",
+    "Graph.banana",
+    "Graph.bouquet",
+    "Graph.ext_inc"
+   ]
+  },
+  "Graph.ext_inc": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "Eq",
+    "Set",
+    "Graph.vertexSet",
+    "Iff",
+    "Graph.Inc",
+    "Graph.ext",
+    "Eq.mpr",
+    "Graph.IsLink",
+    "And",
+    "Or",
+    "id",
+    "congr",
+    "congrArg",
+    "of_eq_true",
+    "Eq.trans",
+    "True",
+    "congrFun'",
+    "forall_congr",
+    "implies_congr",
+    "iff_self"
+   ],
+   "uses_linked": [
+    "Graph",
+    "Graph.Inc"
+   ]
+  },
+  "Graph.induce": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "Graph",
+    "Set",
+    "And",
+    "Graph.IsLink",
+    "Membership.mem",
+    "Set.instMembership",
+    "Exists"
+   ],
+   "uses_linked": [
+    "Graph"
+   ]
+  },
+  "Graph.induce_vertexSet": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "Eq",
+    "Graph.induce",
+    "Graph.vertexSet",
+    "Graph.Compatible.ext",
+    "rfl",
+    "Set",
+    "Set.ext",
+    "Graph.edgeSet",
+    "Membership.mem",
+    "Set.instMembership",
+    "And",
+    "Graph.IsLink",
+    "Graph.IsLink.edge_mem",
+    "And.left",
+    "Exists.casesOn",
+    "Exists",
+    "Graph.exists_isLink_of_mem_edgeSet",
+    "Graph.IsLink.left_mem",
+    "Graph.IsLink.right_mem",
+    "Graph.Compatible.of_le_le",
+    "of_eq_true",
+    "LE.le",
+    "Preorder.toLE",
+    "PartialOrder.toPreorder",
+    "Graph.instPartialOrder",
+    "Eq.trans",
+    "Set.instLE",
+    "True",
+    "instReflLe",
+    "SemilatticeInf.toPartialOrder",
+    "Lattice.toSemilatticeInf",
+    "GeneralizedCoheytingAlgebra.toLattice",
+    "CoheytingAlgebra.toGeneralizedCoheytingAlgebra",
+    "BiheytingAlgebra.toCoheytingAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "Set.instBooleanAlgebra"
+   ],
+   "uses_linked": [
+    "Lattice",
+    "DistribLattice",
+    "BoundedOrder",
+    "BooleanAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra",
+    "Graph",
+    "Graph.induce",
+    "Graph.IsSubgraph",
+    "Graph.Compatible.of_le_le",
+    "Graph.Compatible",
+    "Graph.Compatible.le_iff",
+    "Graph.le_iff_compatible_subset_subset"
+   ]
+  },
+  "Graph.inf_isLink": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "Iff",
+    "Graph.IsLink",
+    "Min.min",
+    "SemilatticeInf.toMin",
+    "Graph.instSemilatticeInf",
+    "And",
+    "Iff.rfl"
+   ],
+   "uses_linked": [
+    "Graph.IsSubgraph",
+    "Graph",
+    "Lattice",
+    "DistribLattice",
+    "BoundedOrder",
+    "BooleanAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra"
+   ]
+  },
+  "Graph.isBond_singleton_iff_isBridge": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "Iff",
+    "Graph.IsBond",
+    "Singleton.singleton",
+    "Set",
+    "Set.instSingletonSet",
+    "Graph.IsBridge",
+    "Graph.IsBond.isEdgeCut",
+    "And",
+    "Graph.IsEdgeCut",
+    "Set.Nonempty",
+    "LE.le",
+    "Set.instLE",
+    "of_eq_true",
+    "Or.casesOn",
+    "Eq",
+    "EmptyCollection.emptyCollection",
+    "Set.instEmptyCollection",
+    "Or",
+    "Iff.mp",
+    "Set.subset_singleton_iff_eq",
+    "Eq.ndrec",
+    "False.elim",
+    "Eq.mp",
+    "False",
+    "Eq.trans",
+    "congrArg",
+    "and_false",
+    "Eq.symm"
+   ],
+   "uses_linked": [
+    "Lattice",
+    "DistribLattice",
+    "Graph.IsEdgeCut",
+    "Graph.edgeCut",
+    "Graph",
+    "Minimal",
+    "Graph.IsBond",
+    "Graph.IsBridge"
+   ]
+  },
+  "Graph.le_iff_compatible_subset_subset": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "Iff",
+    "LE.le",
+    "Preorder.toLE",
+    "PartialOrder.toPreorder",
+    "Graph.instPartialOrder",
+    "And",
+    "Graph.Compatible",
+    "Set",
+    "Set.instLE",
+    "Graph.vertexSet",
+    "Graph.edgeSet",
+    "Graph.Compatible.of_le",
+    "Graph.IsSubgraph.vertexSet_mono",
+    "Graph.IsSubgraph.edgeSet_mono",
+    "Graph.IsLink",
+    "Iff.mp",
+    "Graph.IsLink.edge_mem"
+   ],
+   "uses_linked": [
+    "Graph",
+    "Graph.IsSubgraph",
+    "Graph.Compatible",
+    "Lattice",
+    "DistribLattice",
+    "BoundedOrder",
+    "BooleanAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra",
+    "Graph.Compatible.of_le_le"
+   ]
+  },
+  "Graph.map": {
+   "axioms": [
+    "propext"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "Graph",
+    "Set.image",
+    "Graph.vertexSet",
+    "Relation.Map",
+    "Graph.IsLink",
+    "Graph.edgeSet"
+   ],
+   "uses_linked": [
+    "Graph"
+   ]
+  },
+  "Graph.map_adj": {
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "Iff",
+    "Graph.Adj",
+    "Graph.map",
+    "Relation.Map",
+    "Eq.mpr",
+    "Exists",
+    "And",
+    "Graph.IsLink",
+    "Eq",
+    "id",
+    "congr",
+    "congrArg",
+    "funext",
+    "Eq.trans",
+    "Graph.map_isLink",
+    "Exists.casesOn",
+    "And.casesOn"
+   ],
+   "uses_linked": [
+    "Graph.map",
+    "Graph",
+    "Graph.Adj"
+   ]
+  },
+  "Graph.map_id": {
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "Eq",
+    "Graph.map",
+    "id",
+    "Graph.ext",
+    "Set.ext",
+    "Graph.vertexSet",
+    "of_eq_true",
+    "Iff",
+    "Membership.mem",
+    "Set",
+    "Set.instMembership",
+    "Eq.trans",
+    "True",
+    "congrFun'",
+    "congrArg",
+    "Set.image",
+    "Graph.vertexSet_map",
+    "Set.image_congr",
+    "Set.image_id'",
+    "iff_self",
+    "Graph.IsLink",
+    "Relation.Map",
+    "Graph.map_isLink",
+    "Relation.map_id_id"
+   ],
+   "uses_linked": [
+    "Graph.map",
+    "Graph"
+   ]
+  },
+  "Graph.map_inc": {
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "Iff",
+    "Graph.Inc",
+    "Graph.map",
+    "Exists",
+    "And",
+    "Eq",
+    "Eq.mpr",
+    "Graph.IsLink",
+    "id",
+    "congrFun'",
+    "congrArg",
+    "funext",
+    "Eq.trans",
+    "Relation.Map",
+    "Graph.map_isLink",
+    "Exists.casesOn",
+    "And.casesOn",
+    "Eq.symm",
+    "rfl"
+   ],
+   "uses_linked": [
+    "Graph.map",
+    "Graph",
+    "Graph.Inc"
+   ]
+  },
+  "Graph.map_map": {
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "Eq",
+    "Graph.map",
+    "Function.comp",
+    "Graph.ext",
+    "Set.ext",
+    "Graph.vertexSet",
+    "of_eq_true",
+    "Iff",
+    "Membership.mem",
+    "Set",
+    "Set.instMembership",
+    "Eq.trans",
+    "Exists",
+    "And",
+    "True",
+    "congr",
+    "congrArg",
+    "Set.image",
+    "congrFun'",
+    "Graph.vertexSet_map",
+    "funext",
+    "Set.image_congr",
+    "iff_self",
+    "Graph.IsLink",
+    "Relation.Map",
+    "Graph.map_isLink",
+    "Exists.elim",
+    "And.elim",
+    "Eq.ndrec",
+    "rfl",
+    "eq_self",
+    "and_true"
+   ],
+   "uses_linked": [
+    "Graph.map",
+    "Graph"
+   ]
+  },
+  "Graph.noEdge": {
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "Set",
+    "Graph",
+    "False",
+    "EmptyCollection.emptyCollection",
+    "Set.instEmptyCollection"
+   ],
+   "uses_linked": [
+    "Graph"
+   ]
+  },
+  "Graph.ofSimpleGraph": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "SimpleGraph",
+    "Graph",
+    "Sym2",
+    "Set.univ",
+    "And",
+    "Eq",
+    "Sym2.mk",
+    "Membership.mem",
+    "Set",
+    "Set.instMembership",
+    "SimpleGraph.edgeSet"
+   ],
+   "uses_linked": [
+    "SimpleGraph",
+    "iSup",
+    "Lattice",
+    "DistribLattice",
+    "BoundedOrder",
+    "BooleanAlgebra",
+    "CompleteLattice",
+    "IsChain",
+    "SimpleGraph.edgeSet",
+    "Graph"
+   ]
+  },
+  "Graph.restrict": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "Graph",
+    "Set",
+    "Graph.vertexSet",
+    "And",
+    "Membership.mem",
+    "Set.instMembership",
+    "Graph.IsLink",
+    "Min.min",
+    "Set.instMin",
+    "Graph.edgeSet"
+   ],
+   "uses_linked": [
+    "Graph"
+   ]
+  },
+  "Graph.restrict_edgeSet_sdiff_eq_deleteEdges": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "Set",
+    "Eq",
+    "Graph.restrict",
+    "SDiff.sdiff",
+    "Set.instSDiff",
+    "Graph.edgeSet",
+    "Graph.deleteEdges",
+    "Eq.symm",
+    "Graph.copy",
+    "Graph.vertexSet",
+    "And",
+    "Graph.IsLink",
+    "Not",
+    "Membership.mem",
+    "Set.instMembership",
+    "Graph.copy_eq"
+   ],
+   "uses_linked": [
+    "Graph",
+    "Graph.restrict",
+    "Lattice",
+    "DistribLattice",
+    "BoundedOrder",
+    "BooleanAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra",
+    "Graph.deleteEdges"
+   ]
+  },
+  "Graph.restrict_eq_deleteEdges": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "Set",
+    "Eq",
+    "Graph.restrict",
+    "Graph.deleteEdges",
+    "SDiff.sdiff",
+    "Set.instSDiff",
+    "Graph.edgeSet",
+    "Graph.Compatible.ext",
+    "rfl",
+    "Graph.vertexSet",
+    "of_eq_true",
+    "Eq.trans",
+    "Min.min",
+    "Set.instMin",
+    "SemilatticeInf.toMin",
+    "Lattice.toSemilatticeInf",
+    "GeneralizedCoheytingAlgebra.toLattice",
+    "GeneralizedBooleanAlgebra.toGeneralizedCoheytingAlgebra",
+    "BooleanAlgebra.toGeneralizedBooleanAlgebra",
+    "Set.instBooleanAlgebra",
+    "True",
+    "congr",
+    "congrArg",
+    "Graph.edgeSet_restrict",
+    "Graph.edgeSet_deleteEdges",
+    "sdiff_sdiff_right_self",
+    "eq_self",
+    "Graph.Compatible.of_le_le",
+    "Graph.restrict_le",
+    "Graph.deleteEdges_le"
+   ],
+   "uses_linked": [
+    "Graph.restrict",
+    "Graph",
+    "Lattice",
+    "DistribLattice",
+    "BoundedOrder",
+    "BooleanAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra",
+    "Graph.IsSubgraph",
+    "Graph.restrict_edgeSet_sdiff_eq_deleteEdges",
+    "Graph.deleteEdges",
+    "Graph.Compatible.of_le_le",
+    "Graph.Compatible",
+    "Graph.Compatible.le_iff",
+    "Graph.le_iff_compatible_subset_subset"
+   ]
+  },
+  "Graph.restrict_eq_self_iff": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "Set",
+    "Iff",
+    "Eq",
+    "Graph.restrict",
+    "LE.le",
+    "Set.instLE",
+    "Graph.edgeSet",
+    "Eq.mp",
+    "Preorder.toLE",
+    "PartialOrder.toPreorder",
+    "SemilatticeInf.toPartialOrder",
+    "Lattice.toSemilatticeInf",
+    "GeneralizedCoheytingAlgebra.toLattice",
+    "CoheytingAlgebra.toGeneralizedCoheytingAlgebra",
+    "BiheytingAlgebra.toCoheytingAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "Set.instBooleanAlgebra",
+    "Eq.trans",
+    "And",
+    "Min.min",
+    "Set.instMin",
+    "congrArg",
+    "Graph.edgeSet_restrict",
+    "True",
+    "congrFun'",
+    "instReflLe",
+    "true_and",
+    "Graph.IsSubgraph.edgeSet_mono",
+    "Eq.ge",
+    "Graph.instPartialOrder",
+    "Graph.Compatible.ext",
+    "of_eq_true",
+    "Graph.vertexSet",
+    "Graph.vertexSet_restrict",
+    "eq_self",
+    "Eq.mpr",
+    "id",
+    "Graph.Compatible.of_le",
+    "Graph.restrict_le"
+   ],
+   "uses_linked": [
+    "Graph.restrict",
+    "Graph",
+    "Lattice",
+    "DistribLattice",
+    "BoundedOrder",
+    "BooleanAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra",
+    "Graph.IsSubgraph",
+    "Graph.Compatible.of_le_le",
+    "Graph.Compatible",
+    "Graph.Compatible.le_iff",
+    "Graph.le_iff_compatible_subset_subset"
+   ]
+  },
+  "Graph.restrict_mono_left": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "LE.le",
+    "Preorder.toLE",
+    "PartialOrder.toPreorder",
+    "Graph.instPartialOrder",
+    "Set",
+    "Graph.restrict",
+    "Iff.mpr",
+    "And",
+    "Set.instLE",
+    "Graph.vertexSet",
+    "Graph.edgeSet",
+    "Graph.Compatible.le_iff",
+    "Graph.Compatible.of_le_le",
+    "LE.le.trans",
+    "Graph.restrict_le",
+    "of_eq_true",
+    "Eq.mpr",
+    "id",
+    "Eq",
+    "congr",
+    "congrArg",
+    "Graph.vertexSet_restrict",
+    "Graph.IsSubgraph.vertexSet_mono",
+    "Eq.trans",
+    "SemilatticeInf.toPartialOrder",
+    "Lattice.toSemilatticeInf",
+    "GeneralizedCoheytingAlgebra.toLattice",
+    "CoheytingAlgebra.toGeneralizedCoheytingAlgebra",
+    "BiheytingAlgebra.toCoheytingAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "Set.instBooleanAlgebra",
+    "Min.min",
+    "Set.instMin",
+    "True",
+    "Graph.edgeSet_restrict",
+    "eq_true",
+    "Set.inter_subset_left",
+    "Graph.IsSubgraph.edgeSet_mono",
+    "and_self"
+   ],
+   "uses_linked": [
+    "Graph.IsSubgraph",
+    "Graph",
+    "Lattice",
+    "DistribLattice",
+    "BoundedOrder",
+    "BooleanAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra",
+    "Graph.restrict",
+    "Graph.Compatible.of_le_le",
+    "Graph.Compatible",
+    "Graph.Compatible.le_iff",
+    "Graph.le_iff_compatible_subset_subset"
+   ]
+  },
+  "Graph.restrict_mono_right": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Set",
+    "Graph",
+    "LE.le",
+    "Set.instLE",
+    "Preorder.toLE",
+    "PartialOrder.toPreorder",
+    "Graph.instPartialOrder",
+    "Graph.restrict",
+    "subset_rfl",
+    "Set.instUsesSetNotationForOrder",
+    "SemilatticeInf.toPartialOrder",
+    "Lattice.toSemilatticeInf",
+    "GeneralizedCoheytingAlgebra.toLattice",
+    "CoheytingAlgebra.toGeneralizedCoheytingAlgebra",
+    "BiheytingAlgebra.toCoheytingAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "Set.instBooleanAlgebra",
+    "Graph.vertexSet",
+    "Graph.IsLink",
+    "Membership.mem",
+    "Set.instMembership",
+    "And.left",
+    "And.right"
+   ],
+   "uses_linked": [
+    "Graph",
+    "Lattice",
+    "DistribLattice",
+    "BoundedOrder",
+    "BooleanAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra",
+    "Graph.restrict",
+    "Graph.IsSubgraph"
+   ]
+  },
+  "Graph.restrict_restrict": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "Set",
+    "Eq",
+    "Graph.restrict",
+    "Min.min",
+    "Set.instMin",
+    "Graph.Compatible.ext",
+    "of_eq_true",
+    "Graph.vertexSet",
+    "Eq.trans",
+    "True",
+    "congr",
+    "congrArg",
+    "Graph.vertexSet_restrict",
+    "eq_self",
+    "Eq.mpr",
+    "Graph.edgeSet",
+    "id",
+    "Graph.edgeSet_restrict",
+    "congrFun'",
+    "Eq.symm",
+    "Set.inter_assoc",
+    "Set.inter_comm",
+    "Graph.Compatible.of_le_le",
+    "LE.le.trans",
+    "PartialOrder.toPreorder",
+    "Graph.instPartialOrder",
+    "Graph.restrict_le",
+    "GE.ge",
+    "Preorder.toLE",
+    "LE.le"
+   ],
+   "uses_linked": [
+    "Graph.restrict",
+    "Graph",
+    "Lattice",
+    "DistribLattice",
+    "BoundedOrder",
+    "BooleanAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra",
+    "Graph.IsSubgraph",
+    "Graph.Compatible.of_le_le",
+    "Graph.Compatible",
+    "Graph.Compatible.le_iff",
+    "Graph.le_iff_compatible_subset_subset"
+   ]
+  },
+  "Graph.toSimpleGraph": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "Graph",
+    "SimpleGraph",
+    "Set.Elem",
+    "Graph.vertexSet",
+    "And",
+    "Ne",
+    "Graph.Adj",
+    "Subtype.val",
+    "Membership.mem",
+    "Set",
+    "Set.instMembership"
+   ],
+   "uses_linked": [
+    "Graph.Adj",
+    "Graph",
+    "SimpleGraph"
+   ]
+  },
+  "Graph.toSimpleGraphOfSimpleGraphIso": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "SimpleGraph",
+    "SimpleGraph.Iso",
+    "Set.Elem",
+    "Graph.vertexSet",
+    "Sym2",
+    "Graph.ofSimpleGraph",
+    "Graph.toSimpleGraph",
+    "SimpleGraph.Adj",
+    "Equiv.Set.univ"
+   ],
+   "uses_linked": [
+    "Graph.Adj",
+    "Graph",
+    "Graph.toSimpleGraph",
+    "SimpleGraph",
+    "Graph.ofSimpleGraph",
+    "iSup",
+    "Lattice",
+    "DistribLattice",
+    "BoundedOrder",
+    "BooleanAlgebra",
+    "CompleteLattice",
+    "IsChain",
+    "SimpleGraph.edgeSet",
+    "SimpleGraph.Iso"
+   ]
+  },
+  "Graph.toSimpleGraph_mono": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "Graph.IsSpanningSubgraph",
+    "LE.le",
+    "SimpleGraph",
+    "Set.Elem",
+    "Graph.vertexSet",
+    "SimpleGraph.instLE",
+    "Graph.toSimpleGraph",
+    "Set",
+    "Eq",
+    "Eq.symm",
+    "Graph.IsSpanningSubgraph.vertexSet_eq",
+    "SimpleGraph.Adj",
+    "Membership.mem",
+    "Set.instMembership",
+    "Std.Symm",
+    "Or",
+    "Iff",
+    "Exists",
+    "And.casesOn",
+    "Ne",
+    "Graph.Adj",
+    "Subtype.val",
+    "And",
+    "Graph.toSimpleGraph_adj",
+    "Graph.IsSpanningSubgraph.casesOn",
+    "Graph.IsSubgraph",
+    "of_eq_true",
+    "Eq.trans",
+    "True",
+    "congr",
+    "congrArg",
+    "Not",
+    "False",
+    "eq_false",
+    "not_false_eq_true",
+    "eq_true",
+    "Graph.Adj.mono",
+    "and_self"
+   ],
+   "uses_linked": [
+    "Graph.IsSubgraph",
+    "Graph",
+    "Lattice",
+    "DistribLattice",
+    "BoundedOrder",
+    "BooleanAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra",
+    "Graph.Adj",
+    "Graph.IsSpanningSubgraph",
+    "Graph.toSimpleGraph",
+    "SimpleGraph"
+   ]
+  },
+  "Graph.vertexSet_inf": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Graph",
+    "Eq",
+    "Set",
+    "Graph.vertexSet",
+    "Min.min",
+    "SemilatticeInf.toMin",
+    "Graph.instSemilatticeInf",
+    "Set.instMin",
+    "rfl"
+   ],
+   "uses_linked": [
+    "Graph.IsSubgraph",
+    "Graph",
+    "Lattice",
+    "DistribLattice",
+    "BoundedOrder",
+    "BooleanAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra"
+   ]
+  },
   "GromovHausdorff.GHSpace": {
    "axioms": [
     "propext",
@@ -341859,6 +345508,393 @@
     "TopologicalSpace",
     "Continuous.comp",
     "continuous_def"
+   ]
+  },
+  "Hypergraph": {
+   "axioms": [],
+   "lean_kind": "inductive",
+   "uses": [
+    "Set",
+    "Membership.mem",
+    "Set.instMembership",
+    "LE.le",
+    "Set.instLE"
+   ],
+   "uses_linked": []
+  },
+  "Hypergraph.Adj": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Hypergraph",
+    "Exists",
+    "Set",
+    "And",
+    "Membership.mem",
+    "Set.instMembership",
+    "Hypergraph.edgeSet"
+   ],
+   "uses_linked": [
+    "Hypergraph"
+   ]
+  },
+  "Hypergraph.EAdj": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Hypergraph",
+    "Set",
+    "And",
+    "Membership.mem",
+    "Set.instMembership",
+    "Hypergraph.edgeSet",
+    "Exists"
+   ],
+   "uses_linked": [
+    "Hypergraph"
+   ]
+  },
+  "Hypergraph.IsComplete": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Hypergraph",
+    "Set",
+    "LE.le",
+    "Set.instLE",
+    "Hypergraph.vertexSet",
+    "Membership.mem",
+    "Set.instMembership",
+    "Hypergraph.edgeSet"
+   ],
+   "uses_linked": [
+    "Hypergraph"
+   ]
+  },
+  "Hypergraph.IsComplete.completeOn": {
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Set",
+    "Hypergraph.IsComplete",
+    "Hypergraph.completeOn",
+    "LE.le",
+    "Set.instLE",
+    "Hypergraph.vertexSet"
+   ],
+   "uses_linked": [
+    "Hypergraph.completeOn",
+    "Hypergraph",
+    "Hypergraph.IsComplete"
+   ]
+  },
+  "Hypergraph.IsComplete.isNonempty": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "uses": [
+    "Hypergraph",
+    "Hypergraph.IsComplete",
+    "Hypergraph.IsNonempty",
+    "Set.Nonempty",
+    "Hypergraph.vertexSet",
+    "Set",
+    "Hypergraph.edgeSet",
+    "Membership.mem",
+    "Set.instMembership",
+    "EmptyCollection.emptyCollection",
+    "Set.instEmptyCollection",
+    "Set.empty_subset"
+   ],
+   "uses_linked": [
+    "Hypergraph",
+    "Hypergraph.IsComplete"
+   ]
+  },
+  "Hypergraph.IsComplete.not_isTrivial": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Hypergraph",
+    "Hypergraph.IsComplete",
+    "Not",
+    "Hypergraph.IsTrivial",
+    "Hypergraph.IsTrivial.notMem_edgeSet",
+    "EmptyCollection.emptyCollection",
+    "Set",
+    "Set.instEmptyCollection",
+    "Set.empty_subset",
+    "Hypergraph.vertexSet"
+   ],
+   "uses_linked": [
+    "Hypergraph",
+    "Hypergraph.IsTrivial",
+    "Hypergraph.IsComplete"
+   ]
+  },
+  "Hypergraph.IsIsolated": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Hypergraph",
+    "Set",
+    "Membership.mem",
+    "Set.instMembership",
+    "Hypergraph.edgeSet",
+    "Not"
+   ],
+   "uses_linked": [
+    "Hypergraph"
+   ]
+  },
+  "Hypergraph.IsLinear": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Hypergraph",
+    "Set.Pairwise",
+    "Set",
+    "Hypergraph.edgeSet",
+    "Set.Subsingleton",
+    "Min.min",
+    "Set.instMin"
+   ],
+   "uses_linked": [
+    "Hypergraph"
+   ]
+  },
+  "Hypergraph.IsLoop": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Hypergraph",
+    "Set",
+    "And",
+    "Membership.mem",
+    "Set.instMembership",
+    "Hypergraph.edgeSet",
+    "Exists",
+    "Eq",
+    "Singleton.singleton",
+    "Set.instSingletonSet"
+   ],
+   "uses_linked": [
+    "Hypergraph"
+   ]
+  },
+  "Hypergraph.IsTrivial": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Hypergraph",
+    "And",
+    "Set.Nonempty",
+    "Hypergraph.vertexSet",
+    "Eq",
+    "Set",
+    "Hypergraph.edgeSet",
+    "EmptyCollection.emptyCollection",
+    "Set.instEmptyCollection"
+   ],
+   "uses_linked": [
+    "Hypergraph"
+   ]
+  },
+  "Hypergraph.IsTrivial.isLinear": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Hypergraph",
+    "Hypergraph.IsTrivial",
+    "Hypergraph.IsLinear",
+    "Set",
+    "Membership.mem",
+    "Set.instMembership",
+    "Hypergraph.edgeSet",
+    "False.elim",
+    "Ne",
+    "Set.Subsingleton",
+    "Min.min",
+    "Set.instMin",
+    "Hypergraph.IsTrivial.notMem_edgeSet"
+   ],
+   "uses_linked": [
+    "Hypergraph.IsTrivial",
+    "Hypergraph",
+    "Hypergraph.IsLinear"
+   ]
+  },
+  "Hypergraph.IsTrivial.trivialOn": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Set",
+    "Set.Nonempty",
+    "Hypergraph.IsTrivial",
+    "Hypergraph.trivialOn"
+   ],
+   "uses_linked": [
+    "Hypergraph.IsTrivial",
+    "Hypergraph",
+    "Hypergraph.trivialOn"
+   ]
+  },
+  "Hypergraph.completeOn": {
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "Set",
+    "Hypergraph",
+    "Set.powerset"
+   ],
+   "uses_linked": [
+    "Hypergraph"
+   ]
+  },
+  "Hypergraph.image": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "Hypergraph",
+    "Set.image",
+    "Hypergraph.vertexSet",
+    "Set",
+    "Hypergraph.edgeSet"
+   ],
+   "uses_linked": [
+    "Hypergraph"
+   ]
+  },
+  "Hypergraph.image_image": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Hypergraph",
+    "Eq",
+    "Hypergraph.image",
+    "Function.comp",
+    "Hypergraph.ext",
+    "Set.ext",
+    "Hypergraph.vertexSet",
+    "of_eq_true",
+    "Iff",
+    "Membership.mem",
+    "Set",
+    "Set.instMembership",
+    "Eq.trans",
+    "Exists",
+    "And",
+    "True",
+    "congr",
+    "congrArg",
+    "Set.image",
+    "congrFun'",
+    "Hypergraph.image_vertexSet",
+    "Set.image_image",
+    "Set.image_congr",
+    "iff_self",
+    "Hypergraph.edgeSet",
+    "Hypergraph.image_edgeSet"
+   ],
+   "uses_linked": [
+    "Hypergraph.image",
+    "Hypergraph"
+   ]
+  },
+  "Hypergraph.sUnion_edgeSet_eq_vertexSet_iff_all_vertex_not_isolated": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Hypergraph",
+    "Iff",
+    "Eq",
+    "Set",
+    "Set.sUnion",
+    "Hypergraph.edgeSet",
+    "Hypergraph.vertexSet",
+    "Membership.mem",
+    "Set.instMembership",
+    "Not",
+    "Hypergraph.IsIsolated"
+   ],
+   "uses_linked": [
+    "Hypergraph",
+    "Hypergraph.IsIsolated"
+   ]
+  },
+  "Hypergraph.sUnion_edgeSet_subset_vertexSet": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Hypergraph",
+    "LE.le",
+    "Set",
+    "Set.instLE",
+    "Set.sUnion",
+    "Hypergraph.edgeSet",
+    "Hypergraph.vertexSet",
+    "Iff.mp",
+    "Set.powerset",
+    "Set.subset_powerset_iff",
+    "Hypergraph.edgeSet_subset_powerset_vertexSet"
+   ],
+   "uses_linked": [
+    "Hypergraph",
+    "iSup",
+    "Lattice",
+    "DistribLattice",
+    "BoundedOrder",
+    "BooleanAlgebra",
+    "CompleteLattice"
+   ]
+  },
+  "Hypergraph.trivialOn": {
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "Set",
+    "Hypergraph",
+    "EmptyCollection.emptyCollection",
+    "Set.instEmptyCollection"
+   ],
+   "uses_linked": [
+    "Hypergraph"
    ]
   },
   "Hyperreal": {
@@ -538501,6 +542537,331 @@
    ],
    "uses_linked": []
   },
+  "Matrix.IsIrreducible": {
+   "axioms": [
+    "propext"
+   ],
+   "lean_kind": "inductive",
+   "uses": [
+    "Ring",
+    "LinearOrder",
+    "Matrix",
+    "LE.le",
+    "Preorder.toLE",
+    "PartialOrder.toPreorder",
+    "SemilatticeInf.toPartialOrder",
+    "Lattice.toSemilatticeInf",
+    "DistribLattice.toLattice",
+    "instDistribLatticeOfLinearOrder",
+    "OfNat.ofNat",
+    "Zero.toOfNat0",
+    "MulZeroClass.toZero",
+    "instMulZeroClassOfSemiring",
+    "Ring.toSemiring",
+    "Quiver.IsSStronglyConnected",
+    "Matrix.toQuiver"
+   ],
+   "uses_linked": [
+    "Matrix.toQuiver",
+    "Lattice",
+    "DistribLattice",
+    "Quiver",
+    "Quiver.IsSStronglyConnected",
+    "Quiver.Path.length",
+    "Quiver.Path"
+   ]
+  },
+  "Matrix.IsIrreducible.exists_pos": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Ring",
+    "LinearOrder",
+    "Matrix",
+    "Nontrivial",
+    "Matrix.IsIrreducible",
+    "Exists",
+    "LT.lt",
+    "Preorder.toLT",
+    "PartialOrder.toPreorder",
+    "SemilatticeInf.toPartialOrder",
+    "Lattice.toSemilatticeInf",
+    "DistribLattice.toLattice",
+    "instDistribLatticeOfLinearOrder",
+    "OfNat.ofNat",
+    "Zero.toOfNat0",
+    "MulZeroClass.toZero",
+    "instMulZeroClassOfSemiring",
+    "Ring.toSemiring",
+    "Quiver",
+    "Matrix.toQuiver",
+    "Classical.byContradiction",
+    "Not",
+    "IsEmpty",
+    "Quiver.Hom",
+    "PLift.down",
+    "Exists.casesOn",
+    "Ne",
+    "False",
+    "exists_pair_ne",
+    "Quiver.Path",
+    "Nat",
+    "instLTNat",
+    "instOfNatNat",
+    "Quiver.Path.length",
+    "Matrix.IsIrreducible.connected",
+    "LE.le",
+    "instLENat",
+    "Nat.succ_le_of_lt",
+    "And",
+    "Eq",
+    "Quiver.Path.comp",
+    "Quiver.Path.exists_eq_comp_of_le_length",
+    "of_eq_true",
+    "Eq.trans",
+    "True",
+    "congrFun'",
+    "congrArg",
+    "Nat.instMulZeroClass",
+    "Nat.instOne",
+    "Nat.instNeZeroSucc",
+    "not_false_eq_true",
+    "Iff.mp",
+    "Quiver.Path.length_ne_zero_iff_eq_cons",
+    "Eq.ndrec",
+    "Eq.casesOn",
+    "HEq",
+    "Quiver.Path.eq_of_length_zero",
+    "id",
+    "Eq.mp",
+    "eq_self",
+    "IsEmpty.false",
+    "Eq.symm"
+   ],
+   "uses_linked": [
+    "Quiver",
+    "Quiver.Path",
+    "Quiver.Path.length",
+    "Matrix.toQuiver",
+    "Lattice",
+    "DistribLattice",
+    "Quiver.Path.comp",
+    "Matrix.IsIrreducible",
+    "Quiver.IsSStronglyConnected"
+   ]
+  },
+  "Matrix.IsIrreducible.transpose": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Ring",
+    "LinearOrder",
+    "Matrix",
+    "Matrix.IsIrreducible",
+    "Matrix.transpose",
+    "LE.le",
+    "Preorder.toLE",
+    "PartialOrder.toPreorder",
+    "SemilatticeInf.toPartialOrder",
+    "Lattice.toSemilatticeInf",
+    "DistribLattice.toLattice",
+    "instDistribLatticeOfLinearOrder",
+    "OfNat.ofNat",
+    "Zero.toOfNat0",
+    "MulZeroClass.toZero",
+    "instMulZeroClassOfSemiring",
+    "Ring.toSemiring",
+    "id",
+    "Matrix.IsIrreducible.nonneg",
+    "Quiver",
+    "Matrix.toQuiver",
+    "Exists.casesOn",
+    "Quiver.Path",
+    "LT.lt",
+    "Nat",
+    "instLTNat",
+    "instOfNatNat",
+    "Quiver.Path.length",
+    "Exists",
+    "Matrix.IsIrreducible.connected",
+    "Quiver.Path.casesOn",
+    "Eq",
+    "HEq",
+    "Eq.ndrec",
+    "False.elim",
+    "Eq.mp",
+    "False",
+    "Nat.instPreorder",
+    "Eq.symm",
+    "eq_of_heq",
+    "Quiver.Hom",
+    "Matrix.transposePath",
+    "of_eq_true",
+    "Eq.trans",
+    "Or",
+    "Preorder.toLT",
+    "Nat.instPartialOrder",
+    "AddZero.toZero",
+    "AddZeroClass.toAddZero",
+    "AddMonoid.toAddZeroClass",
+    "AddCommMonoid.toAddMonoid",
+    "Nat.instAddCommMonoid",
+    "Quiver.Path.comp",
+    "Quiver.Hom.toPath",
+    "True",
+    "HAdd.hAdd",
+    "instHAdd",
+    "instAddNat",
+    "congrArg",
+    "Matrix.transposePath.eq_1",
+    "Quiver.Path.length_comp",
+    "Nat.instCanonicallyOrderedAdd",
+    "congrFun'",
+    "Nat.instOne",
+    "Nat.instZeroLEOneClass",
+    "Nat.instNeZeroSucc",
+    "true_or"
+   ],
+   "uses_linked": [
+    "Quiver.Path.length_comp",
+    "Quiver",
+    "Quiver.Path",
+    "Quiver.Path.comp",
+    "Quiver.Path.length",
+    "Lattice",
+    "DistribLattice",
+    "Matrix.toQuiver",
+    "Matrix.IsIrreducible",
+    "Quiver.IsSStronglyConnected"
+   ]
+  },
+  "Matrix.IsPrimitive": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "inductive",
+   "uses": [
+    "Ring",
+    "LinearOrder",
+    "Fintype",
+    "DecidableEq",
+    "Matrix",
+    "LE.le",
+    "Preorder.toLE",
+    "PartialOrder.toPreorder",
+    "SemilatticeInf.toPartialOrder",
+    "Lattice.toSemilatticeInf",
+    "DistribLattice.toLattice",
+    "instDistribLatticeOfLinearOrder",
+    "OfNat.ofNat",
+    "Zero.toOfNat0",
+    "MulZeroClass.toZero",
+    "instMulZeroClassOfSemiring",
+    "Ring.toSemiring",
+    "Exists",
+    "Nat",
+    "And",
+    "GT.gt",
+    "instLTNat",
+    "instOfNatNat",
+    "LT.lt",
+    "Preorder.toLT",
+    "HPow.hPow",
+    "instHPow",
+    "NPow.toPow",
+    "Monoid.toNPow",
+    "Semiring.toMonoid",
+    "Matrix.semiring"
+   ],
+   "uses_linked": [
+    "Lattice",
+    "DistribLattice"
+   ]
+  },
+  "Matrix.IsPrimitive.isIrreducible": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Ring",
+    "LinearOrder",
+    "Matrix",
+    "Fintype",
+    "IsOrderedRing",
+    "Ring.toSemiring",
+    "SemilatticeInf.toPartialOrder",
+    "Lattice.toSemilatticeInf",
+    "DistribLattice.toLattice",
+    "instDistribLatticeOfLinearOrder",
+    "PosMulStrictMono",
+    "Distrib.toMul",
+    "instDistribOfSemiring",
+    "MulZeroClass.toZero",
+    "instMulZeroClassOfSemiring",
+    "PartialOrder.toPreorder",
+    "Nontrivial",
+    "DecidableEq",
+    "Matrix.IsPrimitive",
+    "Matrix.IsIrreducible",
+    "Matrix.IsPrimitive.casesOn",
+    "LE.le",
+    "Preorder.toLE",
+    "OfNat.ofNat",
+    "Zero.toOfNat0",
+    "Exists",
+    "Nat",
+    "And",
+    "GT.gt",
+    "instLTNat",
+    "instOfNatNat",
+    "LT.lt",
+    "Preorder.toLT",
+    "HPow.hPow",
+    "instHPow",
+    "NPow.toPow",
+    "Monoid.toNPow",
+    "Semiring.toMonoid",
+    "Matrix.semiring",
+    "Exists.casesOn",
+    "And.casesOn",
+    "Eq.mpr",
+    "id",
+    "Eq",
+    "congrArg",
+    "Matrix.isIrreducible_iff_exists_pow_pos",
+    "funext",
+    "congrFun'",
+    "Eq.mp",
+    "of_eq_true",
+    "eq_true"
+   ],
+   "uses_linked": [
+    "Matrix.isIrreducible_iff_exists_pow_pos",
+    "Matrix.IsIrreducible",
+    "Matrix.toQuiver",
+    "Lattice",
+    "DistribLattice",
+    "Quiver",
+    "Quiver.IsSStronglyConnected",
+    "Quiver.Path.length",
+    "Quiver.Path",
+    "Matrix.pow_apply_pos_iff_nonempty_path",
+    "Matrix.IsPrimitive"
+   ]
+  },
   "Matrix.PosSemidef": {
    "axioms": [
     "propext",
@@ -539358,6 +543719,170 @@
     "IsTopologicalGroup"
    ]
   },
+  "Matrix.isIrreducible_iff_exists_pow_pos": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Ring",
+    "LinearOrder",
+    "Matrix",
+    "Fintype",
+    "IsOrderedRing",
+    "Ring.toSemiring",
+    "SemilatticeInf.toPartialOrder",
+    "Lattice.toSemilatticeInf",
+    "DistribLattice.toLattice",
+    "instDistribLatticeOfLinearOrder",
+    "PosMulStrictMono",
+    "Distrib.toMul",
+    "instDistribOfSemiring",
+    "MulZeroClass.toZero",
+    "instMulZeroClassOfSemiring",
+    "PartialOrder.toPreorder",
+    "Nontrivial",
+    "DecidableEq",
+    "LE.le",
+    "Preorder.toLE",
+    "OfNat.ofNat",
+    "Zero.toOfNat0",
+    "Iff",
+    "Matrix.IsIrreducible",
+    "Exists",
+    "Nat",
+    "And",
+    "GT.gt",
+    "instLTNat",
+    "instOfNatNat",
+    "LT.lt",
+    "Preorder.toLT",
+    "HPow.hPow",
+    "instHPow",
+    "NPow.toPow",
+    "Monoid.toNPow",
+    "Semiring.toMonoid",
+    "Matrix.semiring",
+    "Quiver",
+    "Matrix.toQuiver",
+    "Exists.casesOn",
+    "Quiver.Path",
+    "Quiver.Path.length",
+    "Matrix.IsIrreducible.connected",
+    "Nonempty",
+    "Subtype",
+    "Eq",
+    "rfl",
+    "Iff.mpr",
+    "Matrix.pow_apply_pos_iff_nonempty_path",
+    "Eq.mpr",
+    "id",
+    "And.casesOn",
+    "Nonempty.casesOn",
+    "Iff.mp",
+    "Subtype.casesOn",
+    "Eq.ndrec"
+   ],
+   "uses_linked": [
+    "Matrix.IsIrreducible",
+    "Matrix.toQuiver",
+    "Lattice",
+    "DistribLattice",
+    "Quiver",
+    "Quiver.IsSStronglyConnected",
+    "Quiver.Path.length",
+    "Quiver.Path",
+    "Matrix.pow_apply_pos_iff_nonempty_path"
+   ]
+  },
+  "Matrix.isIrreducible_transpose_iff": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Ring",
+    "LinearOrder",
+    "Matrix",
+    "Iff",
+    "Matrix.IsIrreducible",
+    "Matrix.transpose",
+    "dite",
+    "LE.le",
+    "Preorder.toLE",
+    "PartialOrder.toPreorder",
+    "SemilatticeInf.toPartialOrder",
+    "Lattice.toSemilatticeInf",
+    "DistribLattice.toLattice",
+    "instDistribLatticeOfLinearOrder",
+    "OfNat.ofNat",
+    "Zero.toOfNat0",
+    "MulZeroClass.toZero",
+    "instMulZeroClassOfSemiring",
+    "Ring.toSemiring",
+    "Classical.propDecidable",
+    "id",
+    "Matrix.IsIrreducible.transpose",
+    "Not",
+    "Eq.mpr",
+    "And",
+    "Quiver.IsSStronglyConnected",
+    "Matrix.toQuiver",
+    "Eq",
+    "congrArg",
+    "Matrix.isIrreducible_iff",
+    "Exists",
+    "Quiver.Path",
+    "Nat",
+    "Quiver.Path.length",
+    "Nat.instMulZeroClass",
+    "Eq.trans",
+    "LT.lt",
+    "instLTNat",
+    "instOfNatNat",
+    "implies_congr",
+    "funext",
+    "forall_congr",
+    "Preorder.toLT",
+    "LinearOrder.toPartialOrder",
+    "Nat.instLinearOrder",
+    "Nat.instPartialOrder",
+    "instIsBotZeroClass",
+    "AddMonoid.toAddZeroClass",
+    "Nat.instAddMonoid",
+    "Nat.instCanonicallyOrderedAdd",
+    "False.elim",
+    "Eq.mp",
+    "False",
+    "True",
+    "eq_true",
+    "implies_true",
+    "not_true_eq_false",
+    "of_eq_true",
+    "implies_congr_ctx",
+    "IsEmpty",
+    "congr",
+    "eq_false",
+    "iff_self"
+   ],
+   "uses_linked": [
+    "Quiver.IsSStronglyConnected",
+    "Quiver.Path.length",
+    "Quiver",
+    "Quiver.Path",
+    "Matrix.IsIrreducible",
+    "Matrix.toQuiver",
+    "Lattice",
+    "DistribLattice",
+    "Matrix.IsIrreducible.transpose",
+    "Quiver.Path.length_comp",
+    "Quiver.Path.comp"
+   ]
+  },
   "Matrix.mem_unitaryGroup_iff": {
    "axioms": [
     "propext",
@@ -539556,6 +544081,134 @@
     "Lattice",
     "DistribLattice",
     "unitary"
+   ]
+  },
+  "Matrix.pow_apply_pos_iff_nonempty_path": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Ring",
+    "LinearOrder",
+    "Matrix",
+    "Fintype",
+    "IsOrderedRing",
+    "Ring.toSemiring",
+    "SemilatticeInf.toPartialOrder",
+    "Lattice.toSemilatticeInf",
+    "DistribLattice.toLattice",
+    "instDistribLatticeOfLinearOrder",
+    "PosMulStrictMono",
+    "Distrib.toMul",
+    "instDistribOfSemiring",
+    "MulZeroClass.toZero",
+    "instMulZeroClassOfSemiring",
+    "PartialOrder.toPreorder",
+    "Nontrivial",
+    "DecidableEq",
+    "LE.le",
+    "Preorder.toLE",
+    "OfNat.ofNat",
+    "Zero.toOfNat0",
+    "Nat",
+    "Iff",
+    "LT.lt",
+    "Preorder.toLT",
+    "HPow.hPow",
+    "instHPow",
+    "NPow.toPow",
+    "Monoid.toNPow",
+    "Semiring.toMonoid",
+    "Matrix.semiring",
+    "Nonempty",
+    "Subtype",
+    "Quiver.Path",
+    "Matrix.toQuiver",
+    "Eq",
+    "Quiver.Path.length",
+    "Quiver",
+    "Nat.recAux",
+    "instOfNatNat",
+    "Or.casesOn",
+    "Ne",
+    "Or",
+    "eq_or_ne",
+    "Eq.ndrec",
+    "rfl",
+    "False.elim",
+    "Eq.mp",
+    "False",
+    "Eq.trans",
+    "AddZero.toZero",
+    "AddZeroClass.toAddZero",
+    "AddMonoid.toAddZeroClass",
+    "AddMonoidWithOne.toAddMonoid",
+    "AddCommMonoidWithOne.toAddMonoidWithOne",
+    "NonAssocSemiring.toAddCommMonoidWithOne",
+    "Semiring.toNonAssocSemiring",
+    "congrArg",
+    "One.toOfNat1",
+    "MulOne.toOne",
+    "MulOneClass.toMulOne",
+    "Monoid.toMulOneClass",
+    "pow_zero",
+    "Matrix.one_apply_ne",
+    "AddMonoidWithOne.toOne",
+    "of_eq_true",
+    "Not",
+    "True",
+    "eq_false",
+    "not_false_eq_true",
+    "congrFun'",
+    "Quiver.Path.eq_of_length_zero",
+    "Matrix.one_apply_eq",
+    "IsOrderedRing.toZeroLEOneClass",
+    "NeZero.one",
+    "instMulZeroOneClassOfSemiring",
+    "Eq.mpr",
+    "HAdd.hAdd",
+    "instHAdd"
+   ],
+   "uses_linked": [
+    "Quiver",
+    "Quiver.Path",
+    "Lattice",
+    "DistribLattice",
+    "Quiver.Path.length",
+    "Matrix.toQuiver"
+   ]
+  },
+  "Matrix.toQuiver": {
+   "axioms": [
+    "propext"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "Ring",
+    "LinearOrder",
+    "Matrix",
+    "Quiver",
+    "PLift",
+    "LT.lt",
+    "Preorder.toLT",
+    "PartialOrder.toPreorder",
+    "SemilatticeInf.toPartialOrder",
+    "Lattice.toSemilatticeInf",
+    "DistribLattice.toLattice",
+    "instDistribLatticeOfLinearOrder",
+    "OfNat.ofNat",
+    "Zero.toOfNat0",
+    "MulZeroClass.toZero",
+    "instMulZeroClassOfSemiring",
+    "Ring.toSemiring"
+   ],
+   "uses_linked": [
+    "Lattice",
+    "DistribLattice",
+    "Quiver"
    ]
   },
   "Matrix.topologicalRing": {
@@ -753666,6 +758319,733 @@
     "IsPreconnected"
    ]
   },
+  "Prefunctor": {
+   "axioms": [],
+   "lean_kind": "inductive",
+   "uses": [
+    "Quiver",
+    "Quiver.Hom"
+   ],
+   "uses_linked": [
+    "Quiver"
+   ]
+  },
+  "Prefunctor.IsCovering": {
+   "axioms": [],
+   "lean_kind": "inductive",
+   "uses": [
+    "Quiver",
+    "Prefunctor",
+    "Function.Bijective",
+    "Quiver.Star",
+    "Prefunctor.obj",
+    "Prefunctor.star",
+    "Quiver.Costar",
+    "Prefunctor.costar"
+   ],
+   "uses_linked": [
+    "Prefunctor.costar",
+    "Prefunctor",
+    "Quiver",
+    "Quiver.Costar",
+    "Prefunctor.star",
+    "Quiver.Star"
+   ]
+  },
+  "Prefunctor.IsCovering.comp": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Prefunctor",
+    "Prefunctor.IsCovering",
+    "Prefunctor.comp",
+    "Function.Bijective.comp",
+    "Quiver.Star",
+    "Prefunctor.obj",
+    "Prefunctor.star",
+    "Prefunctor.IsCovering.star_bijective",
+    "Quiver.Costar",
+    "Prefunctor.costar",
+    "Prefunctor.IsCovering.costar_bijective"
+   ],
+   "uses_linked": [
+    "Prefunctor.IsCovering",
+    "Prefunctor.costar",
+    "Prefunctor",
+    "Quiver",
+    "Quiver.Costar",
+    "Prefunctor.star",
+    "Quiver.Star",
+    "Prefunctor.comp"
+   ]
+  },
+  "Prefunctor.IsCovering.map_injective": {
+   "axioms": [
+    "propext"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Prefunctor",
+    "Prefunctor.IsCovering",
+    "Function.Injective",
+    "Quiver.Hom",
+    "Prefunctor.obj",
+    "Prefunctor.map",
+    "Eq",
+    "Quiver.Star",
+    "Prefunctor.star",
+    "Quiver.Star.mk",
+    "Eq.mpr",
+    "id",
+    "Eq.trans",
+    "Sigma",
+    "And",
+    "HEq",
+    "Sigma.mk.injEq",
+    "True",
+    "congr",
+    "congrArg",
+    "eq_self",
+    "heq_eq_eq",
+    "true_and",
+    "Eq.mp",
+    "And.left",
+    "Function.Surjective",
+    "Prefunctor.IsCovering.star_bijective"
+   ],
+   "uses_linked": [
+    "Prefunctor.IsCovering",
+    "Prefunctor.costar",
+    "Prefunctor",
+    "Quiver",
+    "Quiver.Costar",
+    "Prefunctor.star",
+    "Quiver.Star"
+   ]
+  },
+  "Prefunctor.IsCovering.of_comp_left": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Prefunctor",
+    "Prefunctor.IsCovering",
+    "Prefunctor.comp",
+    "Function.Surjective",
+    "Prefunctor.obj",
+    "Exists.casesOn",
+    "Eq",
+    "Exists",
+    "Function.Bijective",
+    "Quiver.Star",
+    "Prefunctor.star",
+    "Eq.ndrec",
+    "Iff.mp",
+    "Function.comp",
+    "Function.Bijective.of_comp_iff",
+    "Prefunctor.IsCovering.star_bijective",
+    "Quiver.Costar",
+    "Prefunctor.costar",
+    "Prefunctor.IsCovering.costar_bijective"
+   ],
+   "uses_linked": [
+    "Prefunctor.IsCovering",
+    "Prefunctor.costar",
+    "Prefunctor",
+    "Quiver",
+    "Quiver.Costar",
+    "Prefunctor.star",
+    "Quiver.Star",
+    "Prefunctor.comp"
+   ]
+  },
+  "Prefunctor.IsCovering.of_comp_right": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Prefunctor",
+    "Prefunctor.IsCovering",
+    "Prefunctor.comp",
+    "Iff.mp",
+    "Function.Bijective",
+    "Quiver.Star",
+    "Prefunctor.obj",
+    "Function.comp",
+    "Prefunctor.star",
+    "Function.Bijective.of_comp_iff'",
+    "Prefunctor.IsCovering.star_bijective",
+    "Quiver.Costar",
+    "Prefunctor.costar",
+    "Prefunctor.IsCovering.costar_bijective"
+   ],
+   "uses_linked": [
+    "Prefunctor.IsCovering",
+    "Prefunctor.costar",
+    "Prefunctor",
+    "Quiver",
+    "Quiver.Costar",
+    "Prefunctor.star",
+    "Quiver.Star",
+    "Prefunctor.comp"
+   ]
+  },
+  "Prefunctor.IsCovering.pathStar_bijective": {
+   "axioms": [
+    "propext"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Prefunctor",
+    "Prefunctor.IsCovering",
+    "Function.Bijective",
+    "Quiver.PathStar",
+    "Prefunctor.obj",
+    "Prefunctor.pathStar",
+    "Prefunctor.pathStar_bijective",
+    "Prefunctor.IsCovering.star_bijective"
+   ],
+   "uses_linked": [
+    "Prefunctor.IsCovering",
+    "Prefunctor.costar",
+    "Prefunctor",
+    "Quiver",
+    "Quiver.Costar",
+    "Prefunctor.star",
+    "Quiver.Star",
+    "Prefunctor.pathStar_surjective",
+    "Quiver.Path",
+    "Prefunctor.mapPath",
+    "Prefunctor.pathStar",
+    "Prefunctor.pathStar_injective"
+   ]
+  },
+  "Prefunctor.IsCovering.symmetrify": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Prefunctor",
+    "Prefunctor.IsCovering",
+    "Quiver.Symmetrify",
+    "Quiver.symmetrifyQuiver",
+    "Prefunctor.symmetrify",
+    "of_eq_true",
+    "Function.Bijective",
+    "Quiver.Star",
+    "Prefunctor.obj",
+    "Prefunctor.star",
+    "Eq.trans",
+    "Sum",
+    "Quiver.Costar",
+    "Function.comp",
+    "Sum.map",
+    "Prefunctor.costar",
+    "DFunLike.coe",
+    "Equiv",
+    "EquivLike.toFunLike",
+    "Quiver.Symmetrify.of",
+    "Equiv.instEquivLike",
+    "Quiver.symmetrifyStar",
+    "True",
+    "Equiv.symm",
+    "congrArg",
+    "Prefunctor.symmetrifyStar",
+    "And",
+    "congr",
+    "eq_true",
+    "Prefunctor.IsCovering.star_bijective",
+    "Prefunctor.IsCovering.costar_bijective",
+    "and_self",
+    "Quiver.symmetrifyCostar",
+    "Prefunctor.symmetrifyCostar"
+   ],
+   "uses_linked": [
+    "Quiver",
+    "Quiver.Star",
+    "Prefunctor.symmetrify",
+    "Prefunctor",
+    "Quiver.Symmetrify",
+    "Quiver.Costar",
+    "Prefunctor.star",
+    "Quiver.Symmetrify.of",
+    "Prefunctor.costar",
+    "Prefunctor.IsCovering"
+   ]
+  },
+  "Prefunctor.MapReverse": {
+   "axioms": [],
+   "lean_kind": "inductive",
+   "uses": [
+    "Quiver",
+    "Quiver.HasReverse",
+    "Prefunctor",
+    "Quiver.Hom",
+    "Eq",
+    "Prefunctor.obj",
+    "Prefunctor.map",
+    "Quiver.reverse"
+   ],
+   "uses_linked": [
+    "Quiver",
+    "Prefunctor"
+   ]
+  },
+  "Prefunctor.comp": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Quiver",
+    "Prefunctor",
+    "Prefunctor.obj",
+    "Quiver.Hom",
+    "Prefunctor.map"
+   ],
+   "uses_linked": [
+    "Prefunctor",
+    "Quiver"
+   ]
+  },
+  "Prefunctor.comp_assoc": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Prefunctor",
+    "Eq",
+    "Prefunctor.comp",
+    "rfl"
+   ],
+   "uses_linked": [
+    "Prefunctor.comp",
+    "Prefunctor",
+    "Quiver"
+   ]
+  },
+  "Prefunctor.comp_id": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Prefunctor",
+    "Eq",
+    "Prefunctor.comp",
+    "Prefunctor.id",
+    "rfl"
+   ],
+   "uses_linked": [
+    "Prefunctor.id",
+    "Quiver",
+    "Prefunctor",
+    "Prefunctor.comp"
+   ]
+  },
+  "Prefunctor.costar": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Quiver",
+    "Prefunctor",
+    "Quiver.Costar",
+    "Prefunctor.obj",
+    "Quiver.Costar.mk",
+    "Sigma.fst",
+    "Quiver.Hom",
+    "Prefunctor.map",
+    "Sigma.snd"
+   ],
+   "uses_linked": [
+    "Prefunctor",
+    "Quiver",
+    "Quiver.Costar"
+   ]
+  },
+  "Prefunctor.id": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Quiver",
+    "Prefunctor",
+    "Quiver.Hom"
+   ],
+   "uses_linked": [
+    "Quiver",
+    "Prefunctor"
+   ]
+  },
+  "Prefunctor.id_comp": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Prefunctor",
+    "Eq",
+    "Prefunctor.comp",
+    "Prefunctor.id",
+    "rfl"
+   ],
+   "uses_linked": [
+    "Prefunctor.id",
+    "Quiver",
+    "Prefunctor",
+    "Prefunctor.comp"
+   ]
+  },
+  "Prefunctor.isCovering_of_bijective_costar": {
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Prefunctor",
+    "Quiver.HasInvolutiveReverse",
+    "Prefunctor.MapReverse",
+    "Quiver.HasInvolutiveReverse.toHasReverse",
+    "Function.Bijective",
+    "Quiver.Costar",
+    "Prefunctor.obj",
+    "Prefunctor.costar",
+    "Prefunctor.IsCovering",
+    "Iff.mp",
+    "Quiver.Star",
+    "Prefunctor.star",
+    "Prefunctor.bijective_costar_iff_bijective_star"
+   ],
+   "uses_linked": [
+    "Quiver.HasInvolutiveReverse",
+    "Quiver",
+    "Prefunctor.MapReverse",
+    "Prefunctor",
+    "Quiver.Star",
+    "Quiver.Costar",
+    "Prefunctor.star",
+    "Prefunctor.costar",
+    "Prefunctor.IsCovering"
+   ]
+  },
+  "Prefunctor.isCovering_of_bijective_star": {
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Prefunctor",
+    "Quiver.HasInvolutiveReverse",
+    "Prefunctor.MapReverse",
+    "Quiver.HasInvolutiveReverse.toHasReverse",
+    "Function.Bijective",
+    "Quiver.Star",
+    "Prefunctor.obj",
+    "Prefunctor.star",
+    "Prefunctor.IsCovering",
+    "Iff.mpr",
+    "Quiver.Costar",
+    "Prefunctor.costar",
+    "Prefunctor.bijective_costar_iff_bijective_star"
+   ],
+   "uses_linked": [
+    "Quiver.HasInvolutiveReverse",
+    "Quiver",
+    "Prefunctor.MapReverse",
+    "Prefunctor",
+    "Quiver.Star",
+    "Quiver.Costar",
+    "Prefunctor.star",
+    "Prefunctor.costar",
+    "Prefunctor.IsCovering"
+   ]
+  },
+  "Prefunctor.mapPath": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Quiver",
+    "Prefunctor",
+    "Quiver.Path",
+    "Prefunctor.obj",
+    "Quiver.Path.brecOn"
+   ],
+   "uses_linked": [
+    "Prefunctor",
+    "Quiver",
+    "Quiver.Path"
+   ]
+  },
+  "Prefunctor.mapPath_comp": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Prefunctor",
+    "Quiver.Path",
+    "Eq",
+    "Prefunctor.obj",
+    "Prefunctor.mapPath",
+    "Quiver.Path.comp",
+    "Quiver.Path.brecOn"
+   ],
+   "uses_linked": [
+    "Prefunctor",
+    "Quiver",
+    "Quiver.Path",
+    "Quiver.Path.comp",
+    "Prefunctor.mapPath"
+   ]
+  },
+  "Prefunctor.mapPath_comp_apply": {
+   "axioms": [
+    "propext"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Prefunctor",
+    "Quiver.Path",
+    "Eq",
+    "Prefunctor.obj",
+    "Prefunctor.comp",
+    "Prefunctor.mapPath",
+    "Quiver.Hom",
+    "of_eq_true",
+    "Prefunctor.map",
+    "Eq.trans",
+    "True",
+    "congrFun'",
+    "congrArg",
+    "eq_self"
+   ],
+   "uses_linked": [
+    "Prefunctor",
+    "Quiver",
+    "Quiver.Path",
+    "Prefunctor.mapPath",
+    "Prefunctor.comp"
+   ]
+  },
+  "Prefunctor.mapPath_cons": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Prefunctor",
+    "Quiver.Path",
+    "Quiver.Hom",
+    "Eq",
+    "Prefunctor.obj",
+    "Prefunctor.mapPath",
+    "Prefunctor.map",
+    "rfl"
+   ],
+   "uses_linked": [
+    "Quiver",
+    "Quiver.Path",
+    "Prefunctor.mapPath",
+    "Prefunctor"
+   ]
+  },
+  "Prefunctor.mapPath_nil": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Prefunctor",
+    "Eq",
+    "Quiver.Path",
+    "Prefunctor.obj",
+    "Prefunctor.mapPath",
+    "rfl"
+   ],
+   "uses_linked": [
+    "Quiver.Path",
+    "Quiver",
+    "Prefunctor.mapPath",
+    "Prefunctor"
+   ]
+  },
+  "Prefunctor.pathStar": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Quiver",
+    "Prefunctor",
+    "Quiver.PathStar",
+    "Prefunctor.obj",
+    "Quiver.PathStar.mk",
+    "Sigma.fst",
+    "Quiver.Path",
+    "Prefunctor.mapPath",
+    "Sigma.snd"
+   ],
+   "uses_linked": [
+    "Prefunctor.mapPath",
+    "Prefunctor",
+    "Quiver",
+    "Quiver.Path"
+   ]
+  },
+  "Prefunctor.pathStar_injective": {
+   "axioms": [
+    "propext"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Prefunctor",
+    "Function.Injective",
+    "Quiver.Star",
+    "Prefunctor.obj",
+    "Prefunctor.star",
+    "Quiver.PathStar",
+    "Prefunctor.pathStar",
+    "id",
+    "Sigma.casesOn",
+    "Quiver.Path",
+    "Eq",
+    "Sigma.fst",
+    "Prefunctor.mapPath",
+    "Sigma.snd",
+    "Quiver.Path.casesOn",
+    "HEq",
+    "Eq.ndrec",
+    "Eq.symm",
+    "eq_of_heq",
+    "Quiver.Hom",
+    "False.elim",
+    "And.casesOn",
+    "Prefunctor.map",
+    "And",
+    "False",
+    "Eq.mp",
+    "Quiver.Path.nil_ne_cons",
+    "Quiver.Path.cast",
+    "rfl",
+    "Quiver.Hom.cast",
+    "congrArg",
+    "Quiver.Path.cast_cons",
+    "Quiver.Path.eq_cast_iff_heq",
+    "Quiver.Path.cons_ne_nil",
+    "Quiver.Path.cast_eq_iff_heq",
+    "Quiver.Path.obj_eq_of_cons_eq_cons",
+    "Quiver.Path.cast_rfl_rfl",
+    "Quiver.Path.heq_of_cons_eq_cons",
+    "HEq.trans",
+    "HEq.symm",
+    "Quiver.Hom.cast_heq",
+    "Quiver.Path.hom_heq_of_cons_eq_cons",
+    "Eq.mpr",
+    "Eq.casesOn",
+    "Sigma",
+    "Sigma.mk.noConfusion"
+   ],
+   "uses_linked": [
+    "Quiver",
+    "Quiver.Path",
+    "Prefunctor",
+    "Prefunctor.mapPath",
+    "Prefunctor.pathStar",
+    "Prefunctor.star",
+    "Quiver.Star"
+   ]
+  },
+  "Prefunctor.pathStar_surjective": {
+   "axioms": [
+    "propext"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Prefunctor",
+    "Function.Surjective",
+    "Quiver.Star",
+    "Prefunctor.obj",
+    "Prefunctor.star",
+    "Quiver.PathStar",
+    "Prefunctor.pathStar",
+    "id",
+    "Sigma.casesOn",
+    "Quiver.Path",
+    "Exists",
+    "Eq",
+    "Sigma.fst",
+    "Prefunctor.mapPath",
+    "Sigma.snd",
+    "of_eq_true",
+    "eq_self",
+    "Quiver.Hom",
+    "Exists.casesOn",
+    "Eq.casesOn",
+    "Sigma",
+    "HEq",
+    "Sigma.mk.noConfusion",
+    "Eq.ndrec",
+    "And.casesOn",
+    "Prefunctor.map",
+    "And",
+    "Eq.mp",
+    "heq_eq_eq",
+    "Eq.symm",
+    "eq_of_heq"
+   ],
+   "uses_linked": [
+    "Prefunctor",
+    "Quiver",
+    "Quiver.Path",
+    "Prefunctor.mapPath",
+    "Prefunctor.pathStar",
+    "Prefunctor.star",
+    "Quiver.Star"
+   ]
+  },
+  "Prefunctor.star": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Quiver",
+    "Prefunctor",
+    "Quiver.Star",
+    "Prefunctor.obj",
+    "Quiver.Star.mk",
+    "Sigma.fst",
+    "Quiver.Hom",
+    "Prefunctor.map",
+    "Sigma.snd"
+   ],
+   "uses_linked": [
+    "Prefunctor",
+    "Quiver",
+    "Quiver.Star"
+   ]
+  },
+  "Prefunctor.symmetrify": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Quiver",
+    "Prefunctor",
+    "Quiver.Symmetrify",
+    "Quiver.symmetrifyQuiver",
+    "Prefunctor.obj",
+    "Sum.map",
+    "Quiver.Hom",
+    "Prefunctor.map"
+   ],
+   "uses_linked": [
+    "Prefunctor",
+    "Quiver",
+    "Quiver.Symmetrify"
+   ]
+  },
   "PreirreducibleSpace": {
    "axioms": [],
    "lean_kind": "inductive",
@@ -761804,6 +767184,7 @@
     "Profinite.isIso_asLimitCone_lift"
    ],
    "uses_linked": [
+    "Quiver",
     "CategoryTheory.Category",
     "DiscreteQuotient.exists_of_compat",
     "DiscreteQuotient.proj_isQuotientMap",
@@ -764849,6 +770230,1871 @@
     "TopologicalSpace",
     "IsIrreducible",
     "IsPreirreducible"
+   ]
+  },
+  "Quiver": {
+   "axioms": [],
+   "lean_kind": "inductive",
+   "uses": [],
+   "uses_linked": []
+  },
+  "Quiver.Arborescence": {
+   "axioms": [],
+   "lean_kind": "inductive",
+   "uses": [
+    "Quiver",
+    "Unique",
+    "Quiver.Path"
+   ],
+   "uses_linked": [
+    "Quiver.Path",
+    "Quiver"
+   ]
+  },
+  "Quiver.Costar": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Quiver",
+    "Sigma",
+    "Quiver.Hom"
+   ],
+   "uses_linked": [
+    "Quiver"
+   ]
+  },
+  "Quiver.HasInvolutiveReverse": {
+   "axioms": [],
+   "lean_kind": "inductive",
+   "uses": [
+    "Quiver",
+    "Quiver.HasReverse",
+    "Quiver.Hom",
+    "Eq",
+    "Quiver.reverse"
+   ],
+   "uses_linked": [
+    "Quiver"
+   ]
+  },
+  "Quiver.IsSStronglyConnected": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Quiver",
+    "Exists",
+    "Quiver.Path",
+    "LT.lt",
+    "Nat",
+    "instLTNat",
+    "OfNat.ofNat",
+    "instOfNatNat",
+    "Quiver.Path.length"
+   ],
+   "uses_linked": [
+    "Quiver.Path.length",
+    "Quiver",
+    "Quiver.Path"
+   ]
+  },
+  "Quiver.IsSStronglyConnected.exists_pos_cycle": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Quiver.IsSStronglyConnected",
+    "Exists",
+    "Quiver.Path",
+    "LT.lt",
+    "Nat",
+    "instLTNat",
+    "OfNat.ofNat",
+    "instOfNatNat",
+    "Quiver.Path.length"
+   ],
+   "uses_linked": [
+    "Quiver.IsSStronglyConnected",
+    "Quiver.Path.length",
+    "Quiver",
+    "Quiver.Path"
+   ]
+  },
+  "Quiver.IsSStronglyConnected.isStronglyConnected": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Quiver.IsSStronglyConnected",
+    "Quiver.IsStronglyConnected",
+    "Exists.casesOn",
+    "Quiver.Path",
+    "LT.lt",
+    "Nat",
+    "instLTNat",
+    "OfNat.ofNat",
+    "instOfNatNat",
+    "Quiver.Path.length",
+    "Exists",
+    "Nonempty"
+   ],
+   "uses_linked": [
+    "Quiver.Path.length",
+    "Quiver",
+    "Quiver.Path",
+    "Quiver.IsSStronglyConnected",
+    "Quiver.IsStronglyConnected"
+   ]
+  },
+  "Quiver.IsStronglyConnected": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Quiver",
+    "Nonempty",
+    "Quiver.Path"
+   ],
+   "uses_linked": [
+    "Quiver.Path",
+    "Quiver"
+   ]
+  },
+  "Quiver.IsStronglyConnected.isSStronglyConnected_of_hom": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Quiver.IsStronglyConnected",
+    "Quiver.Hom",
+    "Quiver.IsSStronglyConnected",
+    "Nonempty.casesOn",
+    "Quiver.Path",
+    "Nonempty",
+    "Exists",
+    "LT.lt",
+    "Nat",
+    "instLTNat",
+    "OfNat.ofNat",
+    "instOfNatNat",
+    "Quiver.Path.length",
+    "Quiver.Path.comp",
+    "Quiver.Hom.toPath",
+    "Eq.mpr",
+    "HAdd.hAdd",
+    "instHAdd",
+    "instAddNat",
+    "id",
+    "Eq",
+    "congrArg",
+    "Eq.trans",
+    "Quiver.Path.length_comp",
+    "Nat.add_comm",
+    "Nat.add_assoc",
+    "Eq.mp",
+    "Nat.succ_pos"
+   ],
+   "uses_linked": [
+    "Quiver.Path.length_comp",
+    "Quiver",
+    "Quiver.Path",
+    "Quiver.Path.comp",
+    "Quiver.Path.length",
+    "Quiver.IsStronglyConnected",
+    "Quiver.IsSStronglyConnected"
+   ]
+  },
+  "Quiver.IsStronglyConnected.isStronglyConnected_symmetrify": {
+   "axioms": [
+    "Classical.choice"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Quiver.IsStronglyConnected",
+    "Quiver.Symmetrify",
+    "Quiver.symmetrifyQuiver",
+    "Nonempty.casesOn",
+    "Quiver.Path",
+    "Nonempty",
+    "Quiver.Hom",
+    "Nonempty.some"
+   ],
+   "uses_linked": [
+    "Quiver",
+    "Quiver.Path",
+    "Quiver.Symmetrify",
+    "Quiver.IsStronglyConnected"
+   ]
+  },
+  "Quiver.IsThin": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Quiver",
+    "Subsingleton",
+    "Quiver.Hom"
+   ],
+   "uses_linked": [
+    "Quiver"
+   ]
+  },
+  "Quiver.Path": {
+   "axioms": [],
+   "lean_kind": "inductive",
+   "uses": [
+    "Quiver",
+    "Quiver.Hom"
+   ],
+   "uses_linked": [
+    "Quiver"
+   ]
+  },
+  "Quiver.Path.addWeight": {
+   "axioms": [
+    "propext"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "Quiver",
+    "AddMonoid",
+    "Quiver.Hom",
+    "Quiver.Path",
+    "PSigma"
+   ],
+   "uses_linked": [
+    "Quiver",
+    "Quiver.Path"
+   ]
+  },
+  "Quiver.Path.comp": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Quiver",
+    "Quiver.Path",
+    "Quiver.Path.brecOn"
+   ],
+   "uses_linked": [
+    "Quiver",
+    "Quiver.Path"
+   ]
+  },
+  "Quiver.Path.comp_assoc": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Quiver.Path",
+    "Eq",
+    "Quiver.Path.comp",
+    "Quiver.Path.brecOn"
+   ],
+   "uses_linked": [
+    "Quiver",
+    "Quiver.Path",
+    "Quiver.Path.comp"
+   ]
+  },
+  "Quiver.Path.comp_eq_nil_iff": {
+   "axioms": [
+    "propext"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Quiver.Path",
+    "Iff",
+    "Eq",
+    "Quiver.Path.comp",
+    "And",
+    "Nat",
+    "Quiver.Path.length",
+    "OfNat.ofNat",
+    "instOfNatNat",
+    "Quiver.Path.nil_of_comp_eq_nil_left",
+    "Quiver.Path.nil_of_comp_eq_nil_right",
+    "Eq.mpr",
+    "id",
+    "congrFun'",
+    "congrArg",
+    "Quiver.Path.nil_comp",
+    "Iff.mp",
+    "Quiver.Path.length_eq_zero_iff",
+    "Quiver.Hom",
+    "False.elim",
+    "Eq.mp",
+    "False",
+    "Eq.trans",
+    "HAdd.hAdd",
+    "instHAdd",
+    "instAddNat",
+    "AddZero.toZero",
+    "AddZeroClass.toAddZero",
+    "AddMonoid.toAddZeroClass",
+    "Nat.instAddMonoid",
+    "Nat.instOne",
+    "Nat.instNeZeroSucc",
+    "and_false"
+   ],
+   "uses_linked": [
+    "Quiver",
+    "Quiver.Path",
+    "Quiver.Path.length",
+    "Quiver.Path.nil_comp",
+    "Quiver.Path.comp",
+    "Quiver.Path.length_comp"
+   ]
+  },
+  "Quiver.Path.comp_inj": {
+   "axioms": [
+    "propext"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Quiver.Path",
+    "Eq",
+    "Nat",
+    "Quiver.Path.length",
+    "Iff",
+    "Quiver.Path.comp",
+    "And",
+    "Quiver.Path.casesOn",
+    "HEq",
+    "Eq.ndrec",
+    "rfl",
+    "Eq.symm",
+    "eq_of_heq",
+    "Quiver.Hom",
+    "Eq.casesOn",
+    "False.elim",
+    "noConfusion_of_Nat",
+    "Nat.ctorIdx",
+    "Nat.add",
+    "And.casesOn",
+    "Nat.succ.inj",
+    "HEq.eq",
+    "And.left",
+    "And.right",
+    "Eq.mpr",
+    "id",
+    "congrArg",
+    "Eq.mp",
+    "Quiver.Path.cons.injEq"
+   ],
+   "uses_linked": [
+    "Quiver",
+    "Quiver.Path",
+    "Quiver.Path.comp",
+    "Quiver.Path.length"
+   ]
+  },
+  "Quiver.Path.comp_inj'": {
+   "axioms": [
+    "propext"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Quiver.Path",
+    "Eq",
+    "Nat",
+    "Quiver.Path.length",
+    "Iff",
+    "Quiver.Path.comp",
+    "And",
+    "Iff.mp",
+    "Quiver.Path.comp_inj",
+    "Nat.add_left_cancel",
+    "Eq.mpr",
+    "HAdd.hAdd",
+    "instHAdd",
+    "instAddNat",
+    "id",
+    "Eq.mp",
+    "Eq.trans",
+    "congr",
+    "congrArg",
+    "Quiver.Path.length_comp",
+    "congrFun'",
+    "congr_arg",
+    "And.casesOn",
+    "Eq.ndrec"
+   ],
+   "uses_linked": [
+    "Quiver.Path.length_comp",
+    "Quiver",
+    "Quiver.Path",
+    "Quiver.Path.comp",
+    "Quiver.Path.length",
+    "Quiver.Path.comp_inj"
+   ]
+  },
+  "Quiver.Path.comp_inj_left": {
+   "axioms": [
+    "propext"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Quiver.Path",
+    "Iff",
+    "Eq",
+    "Quiver.Path.comp",
+    "Function.Injective.eq_iff",
+    "Quiver.Path.comp_injective_left"
+   ],
+   "uses_linked": [
+    "Quiver.Path.length",
+    "Quiver",
+    "Quiver.Path",
+    "Quiver.Path.comp_inj",
+    "Quiver.Path.comp"
+   ]
+  },
+  "Quiver.Path.comp_inj_right": {
+   "axioms": [
+    "propext"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Quiver.Path",
+    "Iff",
+    "Eq",
+    "Quiver.Path.comp",
+    "Function.Injective.eq_iff",
+    "Quiver.Path.comp_injective_right"
+   ],
+   "uses_linked": [
+    "Quiver.Path.length",
+    "Quiver",
+    "Quiver.Path",
+    "Quiver.Path.comp_inj'",
+    "Quiver.Path.length_comp",
+    "Quiver.Path.comp",
+    "Quiver.Path.comp_inj"
+   ]
+  },
+  "Quiver.Path.comp_nil": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Quiver.Path",
+    "Eq",
+    "Quiver.Path.comp",
+    "rfl"
+   ],
+   "uses_linked": [
+    "Quiver.Path",
+    "Quiver",
+    "Quiver.Path.comp"
+   ]
+  },
+  "Quiver.Path.exists_eq_comp_and_length_eq_of_lt_length": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Quiver.Path",
+    "Nat",
+    "LT.lt",
+    "instLTNat",
+    "List.length",
+    "Quiver.Path.vertices",
+    "Exists",
+    "And",
+    "Eq",
+    "Quiver.Path.comp",
+    "Quiver.Path.length",
+    "GetElem.getElem",
+    "List",
+    "List.instGetElemNatLtLength",
+    "LE.le",
+    "instLENat",
+    "Nat.le_of_lt_succ",
+    "Eq.mp",
+    "HAdd.hAdd",
+    "instHAdd",
+    "instAddNat",
+    "OfNat.ofNat",
+    "instOfNatNat",
+    "congrArg",
+    "Quiver.Path.vertices_length",
+    "Exists.casesOn",
+    "Quiver.Path.exists_eq_comp_of_le_length",
+    "And.casesOn",
+    "Eq.ndrec",
+    "rfl",
+    "of_eq_true",
+    "Eq.trans",
+    "True",
+    "HSub.hSub",
+    "instHSub",
+    "instSubNat",
+    "List.dropLast",
+    "congrFun'",
+    "List.length_dropLast",
+    "add_tsub_cancel_right",
+    "Nat.instPartialOrder",
+    "Nat.instAddCommSemigroup",
+    "Nat.instOrderedSub",
+    "IsLeftCancelAdd.addLeftReflectLE_of_addLeftReflectLT",
+    "AddCommMagma.toAdd",
+    "AddCommSemigroup.toAddCommMagma",
+    "AddLeftCancelSemigroup.toIsLeftCancelAdd",
+    "AddLeftCancelMonoid.toAddLeftCancelSemigroup",
+    "AddCancelCommMonoid.toAddLeftCancelMonoid",
+    "Nat.instAddCancelCommMonoid",
+    "contravariant_lt_of_covariant_le",
+    "Nat.instLinearOrder",
+    "IsOrderedAddMonoid.toAddLeftMono",
+    "Nat.instAddCommMonoid",
+    "Nat.instPreorder",
+    "Nat.instIsOrderedAddMonoid",
+    "instReflLe",
+    "HAppend.hAppend",
+    "instHAppendOfAppend",
+    "List.instAppend",
+    "Quiver.Path.vertices_comp",
+    "GetElem.getElem.congr_simp",
+    "List.getElem_append_right",
+    "Nat.sub_self",
+    "Quiver.Path.getElem_vertices_zero",
+    "eq_self",
+    "Eq.symm"
+   ],
+   "uses_linked": [
+    "Quiver",
+    "Quiver.Path",
+    "Quiver.Path.length",
+    "Quiver.Path.vertices",
+    "Quiver.Path.comp"
+   ]
+  },
+  "Quiver.Path.exists_eq_comp_and_notMem_tail_of_mem_vertices": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Quiver.Path",
+    "Membership.mem",
+    "List",
+    "List.instMembership",
+    "Quiver.Path.vertices",
+    "Exists",
+    "And",
+    "Eq",
+    "Quiver.Path.comp",
+    "Not",
+    "List.tail",
+    "Eq.mp",
+    "Eq.trans",
+    "Or",
+    "False",
+    "congrArg",
+    "or_false",
+    "Eq.ndrec",
+    "of_eq_true",
+    "eq_self",
+    "True",
+    "not_false_eq_true",
+    "Quiver.Hom",
+    "Quiver.Path.end",
+    "id",
+    "Iff.mp",
+    "Quiver.Path.mem_vertices_cons",
+    "Ne",
+    "Exists.casesOn",
+    "And.casesOn",
+    "congrFun'",
+    "Or.casesOn",
+    "dite",
+    "Classical.propDecidable"
+   ],
+   "uses_linked": [
+    "Quiver",
+    "Quiver.Path",
+    "Quiver.Path.vertices",
+    "Quiver.Path.comp"
+   ]
+  },
+  "Quiver.Path.exists_mem_notMem_hom_path_path_of_notMem_mem": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Quiver.Path",
+    "Set",
+    "Membership.mem",
+    "Set.instMembership",
+    "Not",
+    "Exists",
+    "And",
+    "Quiver.Hom",
+    "Eq",
+    "Quiver.Path.comp",
+    "Quiver.Hom.toPath",
+    "Compl.compl",
+    "Set.instCompl",
+    "Eq.mpr",
+    "id",
+    "Eq.trans",
+    "congrArg",
+    "Exists.casesOn",
+    "Quiver.Path.exists_notMem_mem_hom_path_path_of_notMem_mem",
+    "And.casesOn",
+    "Eq.mp"
+   ],
+   "uses_linked": [
+    "Quiver.Path.exists_notMem_mem_hom_path_path_of_notMem_mem",
+    "Quiver.Path",
+    "Quiver",
+    "Quiver.Path.length",
+    "Quiver.Path.comp"
+   ]
+  },
+  "Quiver.Path.exists_notMem_mem_hom_path_path_of_notMem_mem": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Quiver.Path",
+    "Set",
+    "Not",
+    "Membership.mem",
+    "Set.instMembership",
+    "Exists",
+    "And",
+    "Quiver.Hom",
+    "Eq",
+    "Quiver.Path.comp",
+    "Quiver.Hom.toPath",
+    "Nat.recAux",
+    "Nat",
+    "Quiver.Path.length",
+    "OfNat.ofNat",
+    "instOfNatNat",
+    "Eq.ndrec",
+    "False.elim",
+    "Quiver.Path.eq_of_length_zero",
+    "HAdd.hAdd",
+    "instHAdd",
+    "instAddNat",
+    "LT.lt",
+    "instLTNat",
+    "of_eq_true",
+    "Eq.trans",
+    "Zero.toOfNat0",
+    "AddZero.toZero",
+    "AddZeroClass.toAddZero",
+    "AddMonoid.toAddZeroClass",
+    "Nat.instAddMonoid",
+    "True",
+    "congrArg",
+    "IsRightCancelAdd.addRightStrictMono_of_addRightMono",
+    "AddZero.toAdd",
+    "instIsRightCancelAddOfAddRightReflectLE",
+    "Nat.instPartialOrder",
+    "addRightReflectLE_of_addLeftReflectLE",
+    "Nat.instAddCommSemigroup",
+    "Preorder.toLE",
+    "PartialOrder.toPreorder",
+    "IsLeftCancelAdd.addLeftReflectLE_of_addLeftReflectLT",
+    "AddCommMagma.toAdd",
+    "AddCommSemigroup.toAddCommMagma",
+    "AddLeftCancelSemigroup.toIsLeftCancelAdd",
+    "AddLeftCancelMonoid.toAddLeftCancelSemigroup",
+    "AddCancelCommMonoid.toAddLeftCancelMonoid",
+    "Nat.instAddCancelCommMonoid",
+    "contravariant_lt_of_covariant_le",
+    "Nat.instLinearOrder",
+    "IsOrderedAddMonoid.toAddLeftMono",
+    "Nat.instAddCommMonoid",
+    "Nat.instPreorder",
+    "Nat.instIsOrderedAddMonoid",
+    "IsOrderedAddMonoid.toAddRightMono",
+    "Function.swap",
+    "Preorder.toLT",
+    "AddCommMonoid.toAddMonoid",
+    "Or",
+    "Nat.instCanonicallyOrderedAdd",
+    "Nat.instOne",
+    "Nat.instZeroLEOneClass",
+    "Nat.instNeZeroSucc",
+    "or_true",
+    "Exists.casesOn",
+    "Iff.mp",
+    "Ne",
+    "Quiver.Path.length_ne_zero_iff_eq_cons",
+    "LT.lt.ne'",
+    "dite",
+    "Classical.propDecidable",
+    "congrFun'",
+    "id",
+    "Eq.mp",
+    "eq_self",
+    "And.casesOn",
+    "Eq.symm"
+   ],
+   "uses_linked": [
+    "Quiver.Path",
+    "Quiver",
+    "Quiver.Path.length",
+    "Quiver.Path.comp"
+   ]
+  },
+  "Quiver.Path.length": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Quiver",
+    "Quiver.Path",
+    "Nat",
+    "Quiver.Path.brecOn"
+   ],
+   "uses_linked": [
+    "Quiver",
+    "Quiver.Path"
+   ]
+  },
+  "Quiver.Path.length_comp": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Quiver.Path",
+    "Eq",
+    "Nat",
+    "Quiver.Path.length",
+    "Quiver.Path.comp",
+    "HAdd.hAdd",
+    "instHAdd",
+    "instAddNat",
+    "Quiver.Path.brecOn"
+   ],
+   "uses_linked": [
+    "Quiver",
+    "Quiver.Path",
+    "Quiver.Path.comp",
+    "Quiver.Path.length"
+   ]
+  },
+  "Quiver.Path.nil_comp": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Quiver.Path",
+    "Eq",
+    "Quiver.Path.comp",
+    "Quiver.Path.brecOn"
+   ],
+   "uses_linked": [
+    "Quiver",
+    "Quiver.Path",
+    "Quiver.Path.comp"
+   ]
+  },
+  "Quiver.Path.vertices": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Quiver",
+    "Quiver.Path",
+    "List",
+    "Quiver.Path.brecOn"
+   ],
+   "uses_linked": [
+    "Quiver.Path",
+    "Quiver"
+   ]
+  },
+  "Quiver.Path.weight": {
+   "axioms": [
+    "propext"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "Quiver",
+    "Monoid",
+    "Quiver.Hom",
+    "Quiver.Path",
+    "PSigma"
+   ],
+   "uses_linked": [
+    "Quiver",
+    "Quiver.Path"
+   ]
+  },
+  "Quiver.Path.weight_comp": {
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Monoid",
+    "Quiver.Hom",
+    "Quiver.Path",
+    "Eq",
+    "Quiver.Path.weight",
+    "Quiver.Path.comp",
+    "HMul.hMul",
+    "instHMul",
+    "MulOne.toMul",
+    "MulOneClass.toMulOne",
+    "Monoid.toMulOneClass",
+    "of_eq_true",
+    "Eq.trans",
+    "True",
+    "congrArg",
+    "OfNat.ofNat",
+    "One.toOfNat1",
+    "MulOne.toOne",
+    "Quiver.Path.weight_nil",
+    "mul_one",
+    "eq_self",
+    "Semigroup.toMul",
+    "Monoid.toSemigroup",
+    "congr",
+    "Quiver.Path.weight_cons",
+    "congrFun'",
+    "mul_assoc"
+   ],
+   "uses_linked": [
+    "Quiver",
+    "Quiver.Path",
+    "Quiver.Path.weight",
+    "Quiver.Path.comp"
+   ]
+  },
+  "Quiver.Path.weight_nonneg": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Semiring",
+    "LinearOrder",
+    "IsStrictOrderedRing",
+    "SemilatticeInf.toPartialOrder",
+    "Lattice.toSemilatticeInf",
+    "DistribLattice.toLattice",
+    "instDistribLatticeOfLinearOrder",
+    "Quiver.Hom",
+    "LE.le",
+    "Preorder.toLE",
+    "PartialOrder.toPreorder",
+    "OfNat.ofNat",
+    "Zero.toOfNat0",
+    "MulZeroClass.toZero",
+    "instMulZeroClassOfSemiring",
+    "Quiver.Path",
+    "Quiver.Path.weight",
+    "Semiring.toMonoid",
+    "of_eq_true",
+    "Eq.trans",
+    "One.toOfNat1",
+    "MulOne.toOne",
+    "MulOneClass.toMulOne",
+    "Monoid.toMulOneClass",
+    "True",
+    "congrArg",
+    "Quiver.Path.weight_nil",
+    "IsStrictOrderedRing.toZeroLEOneClass",
+    "Eq.mpr",
+    "HMul.hMul",
+    "instHMul",
+    "MulOne.toMul",
+    "id",
+    "Eq",
+    "Quiver.Path.weight_cons",
+    "mul_nonneg",
+    "IsOrderedRing.toPosMulMono",
+    "IsStrictOrderedRing.toIsOrderedRing"
+   ],
+   "uses_linked": [
+    "Quiver",
+    "Quiver.Path",
+    "Quiver.Path.weight",
+    "Lattice",
+    "DistribLattice"
+   ]
+  },
+  "Quiver.Path.weight_pos": {
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Semiring",
+    "LinearOrder",
+    "IsStrictOrderedRing",
+    "SemilatticeInf.toPartialOrder",
+    "Lattice.toSemilatticeInf",
+    "DistribLattice.toLattice",
+    "instDistribLatticeOfLinearOrder",
+    "Quiver.Hom",
+    "LT.lt",
+    "Preorder.toLT",
+    "PartialOrder.toPreorder",
+    "OfNat.ofNat",
+    "Zero.toOfNat0",
+    "MulZeroClass.toZero",
+    "instMulZeroClassOfSemiring",
+    "Quiver.Path",
+    "Quiver.Path.weight",
+    "Semiring.toMonoid",
+    "of_eq_true",
+    "Eq.trans",
+    "One.toOfNat1",
+    "MulOne.toOne",
+    "MulOneClass.toMulOne",
+    "Monoid.toMulOneClass",
+    "True",
+    "congrArg",
+    "Quiver.Path.weight_nil",
+    "IsStrictOrderedRing.toZeroLEOneClass",
+    "NeZero.one",
+    "instMulZeroOneClassOfSemiring",
+    "IsStrictOrderedRing.toNontrivial",
+    "Eq.mpr",
+    "HMul.hMul",
+    "instHMul",
+    "MulOne.toMul",
+    "id",
+    "Eq",
+    "Quiver.Path.weight_cons",
+    "mul_pos",
+    "IsStrictOrderedRing.toPosMulStrictMono"
+   ],
+   "uses_linked": [
+    "Quiver",
+    "Quiver.Path",
+    "Quiver.Path.weight",
+    "Lattice",
+    "DistribLattice"
+   ]
+  },
+  "Quiver.Push": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [],
+   "uses_linked": []
+  },
+  "Quiver.Push.lift": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Quiver",
+    "Prefunctor",
+    "Eq",
+    "Prefunctor.obj",
+    "Quiver.Push",
+    "Quiver.instPush",
+    "Quiver.PushQuiver",
+    "Quiver.Hom",
+    "Eq.mpr",
+    "Prefunctor.map"
+   ],
+   "uses_linked": [
+    "Prefunctor",
+    "Quiver",
+    "Quiver.Push"
+   ]
+  },
+  "Quiver.Push.lift_comp": {
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Prefunctor",
+    "Eq",
+    "Prefunctor.obj",
+    "Prefunctor.comp",
+    "Quiver.Push",
+    "Quiver.instPush",
+    "Quiver.Push.of",
+    "Quiver.Push.lift",
+    "Prefunctor.ext",
+    "Eq.mpr",
+    "id",
+    "congrFun'",
+    "congrArg",
+    "Prefunctor.comp_obj",
+    "Eq.symm",
+    "Quiver.Hom",
+    "Prefunctor.map",
+    "Eq.recOn",
+    "Prefunctor.comp_map",
+    "eq_of_heq",
+    "HEq.trans",
+    "cast",
+    "cast_heq",
+    "of_eq_true",
+    "HEq",
+    "Eq.trans",
+    "True",
+    "heq_eq_eq",
+    "eq_self"
+   ],
+   "uses_linked": [
+    "Quiver",
+    "Prefunctor",
+    "Prefunctor.comp",
+    "Quiver.Push.lift",
+    "Quiver.Push",
+    "Quiver.Push.of"
+   ]
+  },
+  "Quiver.Push.lift_obj": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Prefunctor",
+    "Eq",
+    "Prefunctor.obj",
+    "Quiver.Push",
+    "Quiver.instPush",
+    "Quiver.Push.lift",
+    "rfl"
+   ],
+   "uses_linked": [
+    "Quiver.Push.lift",
+    "Prefunctor",
+    "Quiver",
+    "Quiver.Push"
+   ]
+  },
+  "Quiver.Push.lift_unique": {
+   "axioms": [
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Prefunctor",
+    "Eq",
+    "Prefunctor.obj",
+    "Quiver.Push",
+    "Quiver.instPush",
+    "Prefunctor.comp",
+    "Quiver.Push.of",
+    "Quiver.Push.lift",
+    "id",
+    "Prefunctor.ext",
+    "Quiver.PushQuiver",
+    "Quiver.Hom",
+    "Eq.mpr",
+    "Prefunctor.map",
+    "congrArg",
+    "Quiver.PushQuiver.casesOn",
+    "HEq",
+    "Eq.recOn",
+    "Eq.symm",
+    "Eq.ndrec",
+    "Eq.mpr.congr_simp",
+    "Prefunctor.comp_map",
+    "eq_of_heq"
+   ],
+   "uses_linked": [
+    "Prefunctor.comp",
+    "Prefunctor",
+    "Quiver",
+    "Quiver.Push.lift",
+    "Quiver.Push",
+    "Quiver.Push.of"
+   ]
+  },
+  "Quiver.Push.of": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Quiver",
+    "Prefunctor",
+    "Quiver.Push",
+    "Quiver.instPush",
+    "Quiver.Hom"
+   ],
+   "uses_linked": [
+    "Quiver",
+    "Quiver.Push",
+    "Prefunctor"
+   ]
+  },
+  "Quiver.Reachable": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Quiver",
+    "Nonempty",
+    "Quiver.Path"
+   ],
+   "uses_linked": [
+    "Quiver.Path",
+    "Quiver"
+   ]
+  },
+  "Quiver.Reachable.refl": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Quiver.Reachable",
+    "Quiver.Path"
+   ],
+   "uses_linked": [
+    "Quiver.Path",
+    "Quiver",
+    "Quiver.Reachable"
+   ]
+  },
+  "Quiver.Reachable.trans": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Quiver.Reachable",
+    "Quiver.Reachable.elim",
+    "Quiver.Path",
+    "Quiver.Path.comp"
+   ],
+   "uses_linked": [
+    "Quiver.Path.comp",
+    "Quiver",
+    "Quiver.Path",
+    "Quiver.Reachable"
+   ]
+  },
+  "Quiver.RootedConnected": {
+   "axioms": [],
+   "lean_kind": "inductive",
+   "uses": [
+    "Quiver",
+    "Nonempty",
+    "Quiver.Path"
+   ],
+   "uses_linked": [
+    "Quiver.Path",
+    "Quiver"
+   ]
+  },
+  "Quiver.SchreierGraph": {
+   "axioms": [],
+   "lean_kind": "inductive",
+   "uses": [
+    "SMul"
+   ],
+   "uses_linked": []
+  },
+  "Quiver.SchreierGraph.labelling": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "SMul",
+    "Prefunctor",
+    "Quiver.SchreierGraph",
+    "Quiver.SchreierGraph.schreierGraphQuiver",
+    "Quiver.SingleObj",
+    "Quiver.SingleObj.inst",
+    "Quiver.SingleObj.star",
+    "Quiver.Hom",
+    "Subtype.val",
+    "Eq",
+    "HSMul.hSMul",
+    "instHSMul",
+    "Quiver.SchreierGraph.schreierGraphSMul"
+   ],
+   "uses_linked": [
+    "Quiver.SchreierGraph",
+    "Quiver",
+    "Quiver.SingleObj",
+    "Prefunctor"
+   ]
+  },
+  "Quiver.SchreierGraph.labelling_isCovering": {
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Group",
+    "MulAction",
+    "DivInvMonoid.toMonoid",
+    "Group.toDivInvMonoid",
+    "Prefunctor.IsCovering",
+    "Quiver.SchreierGraph",
+    "SemigroupAction.toSMul",
+    "Monoid.toSemigroup",
+    "MulAction.toSemigroupAction",
+    "Quiver.SchreierGraph.schreierGraphQuiver",
+    "Quiver.SingleObj",
+    "Quiver.SingleObj.inst",
+    "Quiver.SchreierGraph.labelling",
+    "Equiv.bijective",
+    "Quiver.Star",
+    "Quiver.SingleObj.star",
+    "Quiver.SchreierGraph.labellingStarEquiv",
+    "Quiver.Costar",
+    "Quiver.SchreierGraph.labellingCostarEquiv"
+   ],
+   "uses_linked": [
+    "Quiver.SchreierGraph",
+    "Quiver.SingleObj",
+    "Quiver",
+    "Quiver.Costar",
+    "Quiver.SchreierGraph.labelling",
+    "Prefunctor",
+    "Prefunctor.costar",
+    "Quiver.Star",
+    "Prefunctor.star",
+    "Prefunctor.IsCovering"
+   ]
+  },
+  "Quiver.SchreierGraph.map_smul_of_comp_labelling_eq": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "uses": [
+    "Group",
+    "MulAction",
+    "DivInvMonoid.toMonoid",
+    "Group.toDivInvMonoid",
+    "Prefunctor",
+    "Quiver.SchreierGraph",
+    "SemigroupAction.toSMul",
+    "Monoid.toSemigroup",
+    "MulAction.toSemigroupAction",
+    "Quiver.SchreierGraph.schreierGraphQuiver",
+    "Eq",
+    "Quiver.SingleObj",
+    "Quiver.SingleObj.inst",
+    "Prefunctor.comp",
+    "Quiver.SchreierGraph.labelling",
+    "Prefunctor.obj",
+    "HSMul.hSMul",
+    "instHSMul",
+    "Quiver.SchreierGraph.schreierGraphSMul",
+    "Quiver.Hom",
+    "rfl",
+    "Subtype.val",
+    "Prefunctor.map",
+    "Subtype.property",
+    "Eq.mpr",
+    "id",
+    "congrArg",
+    "Eq.mp",
+    "congr",
+    "Eq.trans",
+    "Prefunctor.comp_map",
+    "Quiver.SchreierGraph.labelling_map",
+    "Eq.symm"
+   ],
+   "uses_linked": [
+    "Quiver.SchreierGraph.labelling",
+    "Quiver.SchreierGraph",
+    "Quiver",
+    "Quiver.SingleObj",
+    "Prefunctor",
+    "Prefunctor.comp"
+   ]
+  },
+  "Quiver.SchreierGraph.reachable_iff": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Group",
+    "MulAction",
+    "DivInvMonoid.toMonoid",
+    "Group.toDivInvMonoid",
+    "Quiver.SchreierGraph",
+    "SemigroupAction.toSMul",
+    "Monoid.toSemigroup",
+    "MulAction.toSemigroupAction",
+    "Iff",
+    "Quiver.Reachable",
+    "Quiver.Symmetrify",
+    "Quiver.symmetrifyQuiver",
+    "Quiver.SchreierGraph.schreierGraphQuiver",
+    "Prefunctor.obj",
+    "Quiver.Symmetrify.of",
+    "Exists",
+    "And",
+    "Membership.mem",
+    "Subgroup",
+    "SetLike.instMembership",
+    "Subgroup.instSetLike",
+    "Subgroup.closure",
+    "Set.range",
+    "Eq",
+    "HSMul.hSMul",
+    "instHSMul",
+    "Quiver.SchreierGraph.schreierGraphSMul",
+    "Quiver.Path",
+    "Quiver.SchreierGraph.exists_mem_closure_of_path",
+    "Exists.casesOn",
+    "And.casesOn",
+    "Eq.ndrec",
+    "Quiver.SchreierGraph.reachable_of_mem_closure"
+   ],
+   "uses_linked": [
+    "Quiver.SchreierGraph",
+    "Quiver",
+    "Quiver.Path",
+    "Quiver.Symmetrify.of",
+    "Quiver.Symmetrify",
+    "Prefunctor",
+    "BoundedOrder",
+    "CompleteLattice",
+    "Lattice",
+    "iSup",
+    "DistribLattice",
+    "BooleanAlgebra",
+    "Quiver.Reachable"
+   ]
+  },
+  "Quiver.SingleObj": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Unit"
+   ],
+   "uses_linked": []
+  },
+  "Quiver.SingleObj.pathEquivList": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Equiv",
+    "Quiver.Path",
+    "Quiver.SingleObj",
+    "Quiver.SingleObj.inst",
+    "Quiver.SingleObj.star",
+    "List",
+    "Quiver.SingleObj.pathToList",
+    "Quiver.SingleObj.listToPath",
+    "Quiver.SingleObj.pathToList_listToPath"
+   ],
+   "uses_linked": [
+    "Quiver",
+    "Quiver.Path",
+    "Quiver.SingleObj"
+   ]
+  },
+  "Quiver.Star": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Quiver",
+    "Sigma",
+    "Quiver.Hom"
+   ],
+   "uses_linked": [
+    "Quiver"
+   ]
+  },
+  "Quiver.StronglyConnectedComponent": {
+   "axioms": [
+    "Classical.choice"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "Quiver",
+    "Quotient",
+    "Quiver.stronglyConnectedSetoid"
+   ],
+   "uses_linked": [
+    "Quiver.Path.comp",
+    "Quiver",
+    "Quiver.Path"
+   ]
+  },
+  "Quiver.StronglyConnectedComponent.eq": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Iff",
+    "Eq",
+    "Quiver.StronglyConnectedComponent",
+    "Quiver.StronglyConnectedComponent.mk",
+    "And",
+    "Nonempty",
+    "Quiver.Path",
+    "Quotient.eq''",
+    "Quiver.stronglyConnectedSetoid"
+   ],
+   "uses_linked": [
+    "Quiver.Path.comp",
+    "Quiver",
+    "Quiver.Path",
+    "Quiver.StronglyConnectedComponent"
+   ]
+  },
+  "Quiver.Symmetrify": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [],
+   "uses_linked": []
+  },
+  "Quiver.Symmetrify.lift": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Quiver",
+    "Quiver.HasReverse",
+    "Prefunctor",
+    "Quiver.Symmetrify",
+    "Quiver.symmetrifyQuiver",
+    "Prefunctor.obj",
+    "Quiver.Hom",
+    "Quiver.Symmetrify.lift.match_1",
+    "Prefunctor.map",
+    "Quiver.reverse"
+   ],
+   "uses_linked": [
+    "Quiver",
+    "Prefunctor",
+    "Quiver.Symmetrify"
+   ]
+  },
+  "Quiver.Symmetrify.lift_reverse": {
+   "axioms": [],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Quiver.HasInvolutiveReverse",
+    "Prefunctor",
+    "Quiver.Symmetrify",
+    "Quiver.Hom",
+    "Quiver.symmetrifyQuiver",
+    "Eq",
+    "Prefunctor.obj",
+    "Quiver.Symmetrify.lift",
+    "Quiver.HasInvolutiveReverse.toHasReverse",
+    "Prefunctor.map",
+    "Quiver.reverse",
+    "Quiver.instHasReverseSymmetrify",
+    "id",
+    "Sum.casesOn",
+    "Sum",
+    "Quiver.Symmetrify.lift.match_1",
+    "Sum.swap",
+    "Eq.ndrec",
+    "Eq.symm",
+    "Eq.mpr",
+    "congrArg",
+    "Quiver.reverse_reverse"
+   ],
+   "uses_linked": [
+    "Quiver.HasInvolutiveReverse",
+    "Quiver",
+    "Quiver.Symmetrify",
+    "Prefunctor",
+    "Quiver.Symmetrify.lift"
+   ]
+  },
+  "Quiver.Symmetrify.lift_spec": {
+   "axioms": [
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Quiver.HasReverse",
+    "Prefunctor",
+    "Eq",
+    "Prefunctor.comp",
+    "Quiver.Symmetrify",
+    "Quiver.symmetrifyQuiver",
+    "Quiver.Symmetrify.of",
+    "Quiver.Symmetrify.lift",
+    "Prefunctor.ext",
+    "Prefunctor.obj",
+    "Quiver.Hom",
+    "Prefunctor.map"
+   ],
+   "uses_linked": [
+    "Prefunctor",
+    "Quiver",
+    "Quiver.Symmetrify.lift",
+    "Quiver.Symmetrify",
+    "Quiver.Symmetrify.of",
+    "Prefunctor.comp"
+   ]
+  },
+  "Quiver.Symmetrify.lift_unique": {
+   "axioms": [
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Quiver.HasReverse",
+    "Prefunctor",
+    "Quiver.Symmetrify",
+    "Quiver.symmetrifyQuiver",
+    "Eq",
+    "Prefunctor.comp",
+    "Quiver.Symmetrify.of",
+    "Quiver.Hom",
+    "Prefunctor.obj",
+    "Prefunctor.map",
+    "Quiver.reverse",
+    "Quiver.instHasReverseSymmetrify",
+    "Quiver.Symmetrify.lift",
+    "Eq.ndrec",
+    "Prefunctor.ext",
+    "Sum.casesOn",
+    "Sum",
+    "Eq.recOn",
+    "Eq.symm"
+   ],
+   "uses_linked": [
+    "Prefunctor",
+    "Quiver",
+    "Quiver.Symmetrify.lift",
+    "Quiver.Symmetrify",
+    "Quiver.Symmetrify.of",
+    "Prefunctor.comp"
+   ]
+  },
+  "Quiver.Symmetrify.of": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Quiver",
+    "Prefunctor",
+    "Quiver.Symmetrify",
+    "Quiver.symmetrifyQuiver",
+    "id",
+    "Quiver.Hom"
+   ],
+   "uses_linked": [
+    "Quiver",
+    "Quiver.Symmetrify",
+    "Prefunctor"
+   ]
+  },
+  "Quiver.Total": {
+   "axioms": [],
+   "lean_kind": "inductive",
+   "uses": [
+    "Quiver",
+    "Quiver.Hom"
+   ],
+   "uses_linked": [
+    "Quiver"
+   ]
+  },
+  "Quiver.WeaklyConnectedComponent": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Quiver",
+    "Quotient",
+    "Quiver.zigzagSetoid"
+   ],
+   "uses_linked": [
+    "Quiver.Path.comp",
+    "Quiver",
+    "Quiver.Path",
+    "Quiver.Symmetrify"
+   ]
+  },
+  "Quiver.WeaklyConnectedComponent.eq": {
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Iff",
+    "Eq",
+    "Quiver.WeaklyConnectedComponent",
+    "Quiver.WeaklyConnectedComponent.mk",
+    "Nonempty",
+    "Quiver.Path",
+    "Quiver.Symmetrify",
+    "Quiver.symmetrifyQuiver",
+    "Quotient.eq''",
+    "Quiver.zigzagSetoid"
+   ],
+   "uses_linked": [
+    "Quiver.Path.comp",
+    "Quiver",
+    "Quiver.Path",
+    "Quiver.Symmetrify",
+    "Quiver.WeaklyConnectedComponent"
+   ]
+  },
+  "Quiver.arborescenceMk": {
+   "axioms": [
+    "Classical.choice"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "Quiver",
+    "Nat",
+    "Quiver.Hom",
+    "LT.lt",
+    "instLTNat",
+    "And",
+    "Eq",
+    "HEq",
+    "Or",
+    "Exists",
+    "Nonempty",
+    "Quiver.Arborescence",
+    "Quiver.Path",
+    "Classical.inhabited_of_nonempty"
+   ],
+   "uses_linked": [
+    "Quiver",
+    "Quiver.Path",
+    "Quiver.Arborescence"
+   ]
+  },
+  "Quiver.geodesicArborescence": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "Quiver",
+    "Quiver.RootedConnected",
+    "Quiver.Arborescence",
+    "WideSubquiver.toType",
+    "Quiver.geodesicSubtree",
+    "WideSubquiver.quiver",
+    "Quiver.arborescenceMk",
+    "Quiver.Path.length",
+    "Quiver.shortestPath"
+   ],
+   "uses_linked": [
+    "Quiver",
+    "Quiver.Path",
+    "WideSubquiver",
+    "Quiver.shortestPath",
+    "Quiver.RootedConnected",
+    "Quiver.Path.length",
+    "Quiver.geodesicSubtree",
+    "Quiver.shortest_path_spec",
+    "Quiver.arborescenceMk",
+    "Quiver.Arborescence"
+   ]
+  },
+  "Quiver.geodesicSubtree": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "Quiver",
+    "Quiver.RootedConnected",
+    "WideSubquiver",
+    "Quiver.Hom",
+    "Exists",
+    "Quiver.Path",
+    "Eq",
+    "Quiver.shortestPath"
+   ],
+   "uses_linked": [
+    "Quiver",
+    "Quiver.Path",
+    "Quiver.shortestPath",
+    "Quiver.RootedConnected",
+    "Quiver.Path.length",
+    "WideSubquiver"
+   ]
+  },
+  "Quiver.opposite": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Quiver",
+    "Opposite",
+    "Quiver.Hom",
+    "Opposite.unop"
+   ],
+   "uses_linked": [
+    "Quiver"
+   ]
+  },
+  "Quiver.root": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Quiver",
+    "Quiver.Arborescence",
+    "Quiver.Arborescence.root"
+   ],
+   "uses_linked": [
+    "Quiver.Arborescence",
+    "Quiver.Path",
+    "Quiver"
+   ]
+  },
+  "Quiver.shortestPath": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "Quiver",
+    "Quiver.RootedConnected",
+    "Quiver.Path",
+    "WellFounded.min",
+    "WellFoundedRelation.rel",
+    "measure",
+    "Quiver.Path.length",
+    "Set.univ"
+   ],
+   "uses_linked": [
+    "Quiver.RootedConnected",
+    "Quiver.Path",
+    "Quiver",
+    "Quiver.Path.length"
+   ]
+  },
+  "Quiver.shortest_path_spec": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Quiver.RootedConnected",
+    "Quiver.Path",
+    "LE.le",
+    "Nat",
+    "instLENat",
+    "Quiver.Path.length",
+    "Quiver.shortestPath",
+    "Iff.mp",
+    "Not",
+    "LT.lt",
+    "Preorder.toLT",
+    "PartialOrder.toPreorder",
+    "LinearOrder.toPartialOrder",
+    "Nat.instLinearOrder",
+    "Preorder.toLE",
+    "not_lt",
+    "WellFounded.not_lt_min",
+    "WellFoundedRelation.rel",
+    "measure",
+    "WellFoundedRelation.wf",
+    "Set.univ",
+    "trivial"
+   ],
+   "uses_linked": [
+    "Quiver.shortestPath",
+    "Quiver.RootedConnected",
+    "Quiver.Path",
+    "Quiver",
+    "Quiver.Path.length"
+   ]
+  },
+  "Quiver.stronglyConnectedComponent_singleton_iff": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Quiver",
+    "Iff",
+    "Eq",
+    "Quiver.StronglyConnectedComponent",
+    "Quiver.StronglyConnectedComponent.mk",
+    "Ne",
+    "Not",
+    "And",
+    "Nonempty",
+    "Quiver.Path",
+    "And.casesOn",
+    "False",
+    "Quiver.stronglyConnectedComponent_eq_of_path",
+    "Eq.casesOn",
+    "HEq",
+    "Eq.ndrec",
+    "absurd",
+    "Classical.byContradiction",
+    "Quiver.exists_path_of_stronglyConnectedComponent_eq"
+   ],
+   "uses_linked": [
+    "Quiver.StronglyConnectedComponent.eq",
+    "Quiver.Path.comp",
+    "Quiver",
+    "Quiver.Path",
+    "Quiver.StronglyConnectedComponent"
+   ]
+  },
+  "Quiver.wideSubquiverEquivSetTotal": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Quiver",
+    "Equiv",
+    "WideSubquiver",
+    "Set",
+    "Quiver.Total",
+    "Membership.mem",
+    "Quiver.Hom",
+    "Quiver.Total.left",
+    "Quiver.Total.right",
+    "Set.instMembership",
+    "Quiver.Total.hom"
+   ],
+   "uses_linked": [
+    "Quiver.Total",
+    "Quiver",
+    "WideSubquiver"
    ]
   },
   "Quotient.compactSpace": {
@@ -848231,7 +855477,9 @@
     "Cardinal.le_mk_iff_exists_set",
     "ENat.card",
     "Finset.all_card_le_biUnion_card_iff_exists_injective",
+    "Quiver",
     "CategoryTheory.Category",
+    "Quiver.opposite",
     "CategoryTheory.Functor",
     "CategoryTheory.NatTrans",
     "CategoryTheory.Adjunction",
@@ -848483,7 +855731,9 @@
     "Cardinal.le_mk_iff_exists_set",
     "ENat.card",
     "Finset.all_card_le_biUnion_card_iff_exists_injective",
+    "Quiver",
     "CategoryTheory.Category",
+    "Quiver.opposite",
     "CategoryTheory.Functor",
     "CategoryTheory.NatTrans",
     "CategoryTheory.Adjunction",
@@ -853229,6 +860479,7 @@
     "SimpleGraph.Walk.IsTrail",
     "SimpleGraph.Walk.edges",
     "SimpleGraph.Walk.bypass_isPath",
+    "Quiver",
     "CategoryTheory.Category",
     "IsCompl",
     "BooleanAlgebra.toBiheytingAlgebra",
@@ -853244,6 +860495,7 @@
     "iSup",
     "CompleteLattice",
     "IsChain",
+    "Quiver.opposite",
     "CategoryTheory.Functor",
     "SimpleGraph.neighborSet",
     "Order.Frame",
@@ -853461,6 +860713,8 @@
     "CompleteLattice",
     "IsChain",
     "SimpleGraph.Subgraph",
+    "Quiver.opposite",
+    "Quiver",
     "CategoryTheory.Category",
     "SimpleGraph.Hom",
     "CategoryTheory.Functor",
@@ -928485,6 +935739,8 @@
    ],
    "uses_linked": [
     "CategoryTheory.Category",
+    "Quiver",
+    "Quiver.IsThin",
     "CategoryTheory.Functor",
     "CategoryTheory.NatTrans",
     "TopologicalSpace",
@@ -928555,6 +935811,7 @@
     "TopologicalSpace.Opens",
     "IsOpen",
     "TopologicalSpace",
+    "Quiver",
     "Continuous",
     "Continuous.comp",
     "continuous_def",
@@ -928678,6 +935935,7 @@
     "TopologicalSpace.Opens",
     "IsOpen",
     "TopologicalSpace",
+    "Quiver",
     "Continuous",
     "Continuous.comp",
     "continuous_def",
@@ -928778,6 +936036,7 @@
     "TopologicalSpace.Opens.inclusion'"
    ],
    "uses_linked": [
+    "Quiver",
     "TopologicalSpace",
     "Continuous",
     "IsOpen",
@@ -928842,6 +936101,7 @@
     "Filter.HasBasis.tendsto_right_iff",
     "Filter.HasBasis.ge_iff",
     "CategoryTheory.Functor",
+    "Quiver.IsThin",
     "CategoryTheory.NatTrans",
     "TopCat.GlueData.ofOpenSubsets",
     "isOpen_empty",
@@ -928915,6 +936175,7 @@
     "TopCat.GlueData.fromOpenSubsetsGlue_isOpenMap"
    ],
    "uses_linked": [
+    "Quiver",
     "TopologicalSpace",
     "Continuous",
     "IsOpen",
@@ -928980,6 +936241,7 @@
     "Filter.HasBasis.tendsto_right_iff",
     "Filter.HasBasis.ge_iff",
     "CategoryTheory.Functor",
+    "Quiver.IsThin",
     "CategoryTheory.NatTrans",
     "TopCat.GlueData.ofOpenSubsets",
     "isOpen_empty",
@@ -929113,9 +936375,11 @@
    ],
    "uses_linked": [
     "CategoryTheory.Category",
+    "Quiver",
     "CategoryTheory.Functor",
     "CategoryTheory.NatTrans",
     "CategoryTheory.GlueData.ι",
+    "Quiver.IsThin",
     "CategoryTheory.GlueData.glued",
     "TopologicalSpace",
     "Continuous",
@@ -929264,6 +936528,7 @@
    ],
    "uses_linked": [
     "CategoryTheory.Category",
+    "Quiver",
     "CategoryTheory.Functor",
     "CategoryTheory.NatTrans",
     "isOpen_iSup_iff",
@@ -929311,6 +936576,7 @@
     "Homeomorph.isOpen_preimage",
     "Topology.IsCoinducing.isOpen_preimage",
     "CategoryTheory.GlueData.ι",
+    "Quiver.IsThin",
     "CategoryTheory.GlueData.glued",
     "TopCat.GlueData",
     "Topology.IsOpenEmbedding",
@@ -929375,6 +936641,7 @@
     "instTopologicalSpaceSubtype",
     "Continuous.comp",
     "TopologicalSpace.Opens",
+    "Quiver",
     "continuous_id",
     "CategoryTheory.Category",
     "Topology.IsEmbedding.subtypeVal",
@@ -929431,6 +936698,7 @@
     "TopologicalSpace.generateFrom",
     "instTopologicalSpaceProd",
     "continuous_snd",
+    "Quiver.IsThin",
     "CategoryTheory.NatTrans",
     "continuous_bot",
     "CategoryTheory.Adjunction",
@@ -929487,6 +936755,7 @@
     "TopCat.GlueData.fromOpenSubsetsGlue_isOpenMap"
    ],
    "uses_linked": [
+    "Quiver",
     "TopologicalSpace",
     "Continuous",
     "IsOpen",
@@ -929552,6 +936821,7 @@
     "Filter.HasBasis.tendsto_right_iff",
     "Filter.HasBasis.ge_iff",
     "CategoryTheory.Functor",
+    "Quiver.IsThin",
     "CategoryTheory.NatTrans",
     "TopCat.GlueData.ofOpenSubsets",
     "isOpen_empty",
@@ -929686,6 +936956,7 @@
     "BooleanAlgebra",
     "CompleteLattice",
     "TopCat.GlueData.ι_fromOpenSubsetsGlue",
+    "Quiver",
     "TopologicalSpace",
     "Continuous",
     "IsOpen",
@@ -929744,6 +937015,7 @@
     "Filter.HasBasis.tendsto_right_iff",
     "Filter.HasBasis.ge_iff",
     "CategoryTheory.Functor",
+    "Quiver.IsThin",
     "CategoryTheory.NatTrans",
     "TopCat.GlueData.ofOpenSubsets",
     "isOpen_empty",
@@ -929868,6 +937140,8 @@
    ],
    "uses_linked": [
     "CategoryTheory.Category",
+    "Quiver",
+    "Quiver.IsThin",
     "CategoryTheory.Functor",
     "CategoryTheory.NatTrans",
     "Continuous",
@@ -930008,9 +937282,11 @@
    ],
    "uses_linked": [
     "CategoryTheory.Category",
+    "Quiver",
     "CategoryTheory.Functor",
     "CategoryTheory.NatTrans",
     "CategoryTheory.GlueData.ι",
+    "Quiver.IsThin",
     "CategoryTheory.GlueData.glued",
     "Relation.EqvGen.equivalence",
     "continuous_top",
@@ -930109,6 +937385,7 @@
     "CategoryTheory.Limits.Multicoequalizer.π_desc"
    ],
    "uses_linked": [
+    "Quiver",
     "TopologicalSpace",
     "Continuous",
     "IsOpen",
@@ -930173,6 +937450,7 @@
     "Filter.HasBasis.tendsto_right_iff",
     "Filter.HasBasis.ge_iff",
     "CategoryTheory.Functor",
+    "Quiver.IsThin",
     "CategoryTheory.NatTrans",
     "TopCat.GlueData.ofOpenSubsets",
     "isOpen_empty",
@@ -930254,11 +937532,13 @@
     "IsOpen",
     "TopologicalSpace",
     "Continuous",
+    "Quiver",
     "Continuous.comp",
     "continuous_def",
     "continuous_id",
     "CategoryTheory.Category",
     "TopCat.GlueData",
+    "Quiver.IsThin",
     "CategoryTheory.Functor",
     "CategoryTheory.NatTrans",
     "Topology.IsOpenEmbedding",
@@ -930419,6 +937699,8 @@
    ],
    "uses_linked": [
     "CategoryTheory.Category",
+    "Quiver",
+    "Quiver.IsThin",
     "CategoryTheory.Functor",
     "CategoryTheory.NatTrans",
     "Lattice",
@@ -1016918,6 +1024200,18 @@
     "Infinite.natEmbedding"
    ]
   },
+  "WideSubquiver": {
+   "axioms": [],
+   "lean_kind": "def",
+   "uses": [
+    "Quiver",
+    "Set",
+    "Quiver.Hom"
+   ],
+   "uses_linked": [
+    "Quiver"
+   ]
+  },
   "WithConstructibleTopology": {
    "axioms": [
     "propext",
@@ -1032746,6 +1040040,7 @@
     "orderIsoSpecializationWithUpperSetTopology"
    ],
    "uses_linked": [
+    "Quiver",
     "TopologicalSpace",
     "IsUpperSet",
     "Topology.upperSet",
