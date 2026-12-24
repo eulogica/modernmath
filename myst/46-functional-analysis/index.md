@@ -94,12 +94,16 @@ of the set of points at which the range of the derivative contains a given vecto
 [commutative C\*-algebras and the functional calculus](#sec-commutative) and
 [positivity](#sec-positivity) to [ideals and quotients](#sec-ideals) and to
 [hereditary subalgebras, $\sigma$-unital algebras, and the comparison of
-projections and positive elements](#sec-hereditary-subalgebras);
-it treats [von Neumann algebras and the density theorems](#sec-von-neumann),
+projections and positive elements](#sec-hereditary-subalgebras). Four pages treat
+[the unitary group](#sec-unitary-group-cstar),
+[projections and the extreme points of the unit ball](#sec-projections-extreme-points),
+[Hilbert C\*-modules](#sec-hilbert-cstar-modules), and
+[matrices over a C\*-algebra](#sec-matrices-over-cstar-algebras). The sub-area then treats [von Neumann algebras and the density theorems](#sec-von-neumann),
 [irreducible representations](#sec-representations), and
 [states and the Gelfand–Naimark theorem](#sec-states). The theory of von Neumann algebras
 continues with [the spectral theorem and the Borel functional
 calculus](#sec-spectral-theorem),
+[normal elements of C\*-algebras and commutation](#sec-normal-elements),
 [normal functionals and the
 predual
 ([](#sec-normal-functionals)), the characterisation of
@@ -118,7 +122,8 @@ them the hyperfinite factor of type II$_1$](#sec-factors). The
 pages then treat [compact operators](#sec-compact-operators),
 [symmetric operator ideals, with Lipschitz embeddings of their unit balls into Hilbert space](#sec-symmetric-operator-ideals),
 [AF algebras](#sec-af-algebras), [multiplier algebras and extensions](#sec-multipliers),
-[completely positive maps](#sec-completely-positive), [tensor products](#sec-tensor-products),
+[completely positive maps](#sec-completely-positive),
+[positive linear maps and their norms](#sec-positive-linear-maps), [tensor products](#sec-tensor-products),
 and [Cuntz algebras](#sec-cuntz-algebras). The primitive ideal space and the classes of
 C*-algebras defined by their irreducible representations ([](#sec-primitive-ideal-space)) lead
 to [the Pedersen ideal and prime and simple
@@ -148,7 +153,7 @@ treats the C*-algebras and factors that are not isomorphic to their opposite alg
 unitaries. The page after it describes AF algebras, their ideals, their type, and their
 $K_0$-groups by the paths in directed graphs ([](#sec-graph-models-af)). The structure of
 homogeneous algebras, the topology of the primitive ideal space of a separable C*-algebra, and
-Hilbert modules ([](#sec-homogeneous-algebras)) lead to the Fell and Pedersen ranks of
+Morita equivalence ([](#sec-homogeneous-algebras)) lead to the Fell and Pedersen ranks of
 preliminary algebras ([](#sec-spectral-ranks)), and to their joint classification with the
 automorphism length ([](#sec-dynamical-lengths-preliminary-algebras)). Matrix bundles and their classification by nonabelian Čech
 cohomology, prestacks and stacks, and the primitive ideal space of an extension
@@ -250,7 +255,8 @@ states and representations {cite:p}`Segal1947`. Kaplansky studied C*-algebras by
 ideals in 1951 {cite:p}`Kaplansky1951Structure`. In 1961 Fell introduced continuous trace
 {cite:p}`Fell1961`, and Glimm characterised the algebras of type I {cite:p}`Glimm1961`. Kadison
 and Sakai proved in 1966 that the derivations of von Neumann algebras are inner
-{cite:p}`Kadison1966, Sakai1966`. Busby classified extensions in 1968 {cite:p}`Busby1968`.
+{cite:p}`Kadison1966, Sakai1966`. Busby classified extensions in 1968 {cite:p}`Busby1968`,
+and Paschke set out the theory of Hilbert C*-modules in 1973 {cite:p}`Paschke1973`.
 Bratteli introduced AF algebras in 1972 {cite:p}`Bratteli1972`, which Elliott classified in 1976
 {cite:p}`Elliott1976`, and Cuntz the algebras that bear Cuntz's name in 1977
 {cite:p}`Cuntz1977`. Renault described Cartan pairs by twisted groupoids in 2008
