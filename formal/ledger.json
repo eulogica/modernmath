@@ -16568,6 +16568,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Cube.boundary",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
+  "kind": "def",
+  "line": 59,
+  "labels": [
+   "def:homotopy-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "DFA",
   "source": "mathlib",
   "file": "Mathlib/Computability/DFA.lean",
@@ -20519,6 +20532,84 @@
   "line": 117,
   "labels": [
    "thm:extended-real-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EckmannHilton.commGroup",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/EckmannHilton.lean",
+  "kind": "abbrev",
+  "line": 100,
+  "labels": [
+   "thm:eckmann-hilton"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EckmannHilton.commMonoid",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/EckmannHilton.lean",
+  "kind": "abbrev",
+  "line": 89,
+  "labels": [
+   "thm:eckmann-hilton"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EckmannHilton.mul",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/EckmannHilton.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "thm:eckmann-hilton"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EckmannHilton.mul_assoc",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/EckmannHilton.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "thm:eckmann-hilton"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EckmannHilton.mul_comm",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/EckmannHilton.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "thm:eckmann-hilton"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EckmannHilton.one",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/EckmannHilton.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "thm:eckmann-hilton"
   ],
   "sha256": null,
   "group": 2,
@@ -33250,7 +33341,8 @@
   "kind": "def",
   "line": 79,
   "labels": [
-   "def:homotopy-groups"
+   "def:homotopy-groups",
+   "prop:homotopy-groups-functorial"
   ],
   "sha256": null,
   "group": 2,
@@ -33472,6 +33564,214 @@
   "line": 73,
   "labels": [
    "prop:heyting-adjunction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GenLoop",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
+  "kind": "def",
+  "line": 97,
+  "labels": [
+   "def:loop-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GenLoop.Homotopic",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
+  "kind": "def",
+  "line": 233,
+  "labels": [
+   "def:homotopy-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GenLoop.congr",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
+  "kind": "def",
+  "line": 160,
+  "labels": [
+   "prop:loop-space-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GenLoop.const",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
+  "kind": "def",
+  "line": 145,
+  "labels": [
+   "def:loop-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GenLoop.fromLoop",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
+  "kind": "def",
+  "line": 286,
+  "labels": [
+   "thm:iterated-loop-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GenLoop.fromLoop_symm_toLoop",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
+  "kind": "theorem",
+  "line": 432,
+  "labels": [
+   "thm:iterated-loop-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GenLoop.fromLoop_trans_toLoop",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
+  "kind": "theorem",
+  "line": 428,
+  "labels": [
+   "thm:iterated-loop-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GenLoop.genLoopGenLoopEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
+  "kind": "def",
+  "line": 219,
+  "labels": [
+   "thm:iterated-loop-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GenLoop.homotopicFrom",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
+  "kind": "theorem",
+  "line": 377,
+  "labels": [
+   "prop:homotopy-classes-loop-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GenLoop.homotopicTo",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
+  "kind": "theorem",
+  "line": 348,
+  "labels": [
+   "prop:homotopy-classes-loop-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GenLoop.instContinuousEval",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
+  "kind": "instance",
+  "line": 124,
+  "labels": [
+   "prop:loop-space-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GenLoop.loopHomeo",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
+  "kind": "def",
+  "line": 313,
+  "labels": [
+   "thm:iterated-loop-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GenLoop.symmAt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
+  "kind": "def",
+  "line": 416,
+  "labels": [
+   "def:loop-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GenLoop.toLoop",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
+  "kind": "def",
+  "line": 266,
+  "labels": [
+   "thm:iterated-loop-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GenLoop.transAt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
+  "kind": "def",
+  "line": 401,
+  "labels": [
+   "def:loop-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GenLoop.transAt_distrib",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
+  "kind": "theorem",
+  "line": 420,
+  "labels": [
+   "prop:loop-space-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -34746,6 +35046,32 @@
   "line": 284,
   "labels": [
    "lem:gdelta-closed-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HSpaces.lean",
+  "kind": "class",
+  "line": 65,
+  "labels": [
+   "def:h-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HSpace.prod",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HSpaces.lean",
+  "kind": "instance",
+  "line": 79,
+  "labels": [
+   "prop:h-space-constructions"
   ],
   "sha256": null,
   "group": 2,
@@ -36197,6 +36523,189 @@
   "line": 114,
   "labels": [
    "prop:homeomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyGroup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
+  "kind": "def",
+  "line": 441,
+  "labels": [
+   "def:homotopy-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyGroup.Pi",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
+  "kind": "abbrev",
+  "line": 460,
+  "labels": [
+   "def:homotopy-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyGroup.auxGroup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
+  "kind": "abbrev",
+  "line": 556,
+  "labels": [
+   "thm:homotopy-group-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyGroup.auxGroup_indep",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
+  "kind": "theorem",
+  "line": 564,
+  "labels": [
+   "thm:homotopy-group-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyGroup.commGroup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
+  "kind": "instance",
+  "line": 606,
+  "labels": [
+   "thm:homotopy-group-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyGroup.group",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
+  "kind": "instance",
+  "line": 550,
+  "labels": [
+   "def:homotopy-groups",
+   "thm:homotopy-group-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyGroup.homotopyGroupOfUniqueMulEquivFundamentalGroup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
+  "kind": "def",
+  "line": 618,
+  "labels": [
+   "thm:homotopy-group-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyGroup.inv_spec",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
+  "kind": "theorem",
+  "line": 598,
+  "labels": [
+   "thm:homotopy-group-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyGroup.mul_spec",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
+  "kind": "theorem",
+  "line": 590,
+  "labels": [
+   "thm:homotopy-group-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyGroup.one_def",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
+  "kind": "theorem",
+  "line": 586,
+  "labels": [
+   "thm:homotopy-group-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyGroup.pi0EquivZerothHomotopy",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
+  "kind": "def",
+  "line": 491,
+  "labels": [
+   "prop:homotopy-classes-loop-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyGroup.pi1MulEquivFundamentalGroup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
+  "kind": "def",
+  "line": 628,
+  "labels": [
+   "thm:homotopy-group-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyGroup.symmAt_indep",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
+  "kind": "theorem",
+  "line": 579,
+  "labels": [
+   "thm:homotopy-group-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyGroup.transAt_indep",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
+  "kind": "theorem",
+  "line": 573,
+  "labels": [
+   "thm:homotopy-group-structure"
   ],
   "sha256": null,
   "group": 2,
@@ -45629,6 +46138,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsTopologicalGroup.hSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HSpaces.lean",
+  "kind": "instance",
+  "line": 133,
+  "labels": [
+   "prop:h-space-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsTopologicalGroup.isOpenMap_iff_nhds_one",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Neighborhood.lean",
@@ -45650,6 +46172,19 @@
   "line": 670,
   "labels": [
    "def:group-uniformities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsTopologicalGroup.one_eq_hSpace_e",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HSpaces.lean",
+  "kind": "theorem",
+  "line": 137,
+  "labels": [
+   "prop:h-space-constructions"
   ],
   "sha256": null,
   "group": 2,
@@ -45703,6 +46238,19 @@
   "line": 428,
   "labels": [
    "prop:separation-axioms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsTopologicalGroup.toHSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HSpaces.lean",
+  "kind": "def",
+  "line": 125,
+  "labels": [
+   "prop:h-space-constructions"
   ],
   "sha256": null,
   "group": 2,
@@ -51264,6 +51812,19 @@
   "line": 75,
   "labels": [
    "prop:locally-path-connected-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LoopSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
+  "kind": "abbrev",
+  "line": 86,
+  "labels": [
+   "def:loop-space"
   ],
   "sha256": null,
   "group": 2,
@@ -69966,6 +70527,149 @@
   "line": 115,
   "labels": [
    "prop:path-homotopy-laws"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Path.continuous_delayReflLeft",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HSpaces.lean",
+  "kind": "theorem",
+  "line": 229,
+  "labels": [
+   "thm:loop-space-h-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Path.continuous_delayReflRight",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HSpaces.lean",
+  "kind": "theorem",
+  "line": 206,
+  "labels": [
+   "thm:loop-space-h-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Path.continuous_symm",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Path.lean",
+  "kind": "theorem",
+  "line": 425,
+  "labels": [
+   "prop:loop-space-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Path.continuous_trans",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Path.lean",
+  "kind": "theorem",
+  "line": 461,
+  "labels": [
+   "prop:loop-space-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Path.continuous_uncurry_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Path.lean",
+  "kind": "theorem",
+  "line": 188,
+  "labels": [
+   "prop:loop-space-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Path.delayReflLeft",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HSpaces.lean",
+  "kind": "def",
+  "line": 226,
+  "labels": [
+   "thm:loop-space-h-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Path.delayReflLeft_one",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HSpaces.lean",
+  "kind": "theorem",
+  "line": 237,
+  "labels": [
+   "thm:loop-space-h-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Path.delayReflLeft_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HSpaces.lean",
+  "kind": "theorem",
+  "line": 234,
+  "labels": [
+   "thm:loop-space-h-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Path.delayReflRight",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HSpaces.lean",
+  "kind": "def",
+  "line": 198,
+  "labels": [
+   "thm:loop-space-h-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Path.delayReflRight_one",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HSpaces.lean",
+  "kind": "theorem",
+  "line": 220,
+  "labels": [
+   "thm:loop-space-h-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Path.delayReflRight_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HSpaces.lean",
+  "kind": "theorem",
+  "line": 211,
+  "labels": [
+   "thm:loop-space-h-group"
   ],
   "sha256": null,
   "group": 2,
@@ -106199,6 +106903,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "genLoopEquivOfUnique",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
+  "kind": "def",
+  "line": 495,
+  "labels": [
+   "def:loop-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "genLoopHomeoOfIsEmpty",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
+  "kind": "def",
+  "line": 466,
+  "labels": [
+   "def:loop-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "generalized_tube_lemma",
   "source": "mathlib",
   "file": "Mathlib/Topology/Compactness/Compact.lean",
@@ -106584,6 +107314,33 @@
   "line": 98,
   "labels": [
    "prop:null-homotopic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "homotopyGroupEquivFundamentalGroup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
+  "kind": "def",
+  "line": 453,
+  "labels": [
+   "prop:homotopy-classes-loop-spaces",
+   "thm:homotopy-group-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "homotopyGroupEquivZerothHomotopyOfIsEmpty",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
+  "kind": "def",
+  "line": 474,
+  "labels": [
+   "prop:homotopy-classes-loop-spaces"
   ],
   "sha256": null,
   "group": 2,
