@@ -229,7 +229,7 @@ extension theorem for bounded functions on closed subsets of normal Hausdorff sp
 28, p. 293 of {cite}`Urysohn1925`), and notes that the existence of the separating functions in
 turn implies normality (Section 28, p. 295 of {cite}`Urysohn1925`). In the same volume Urysohn
 used these functions to metrise the normal spaces with a countable base
-{cite:p}`Urysohn1925Metrisation`. Tychonoff observed in 1930 that normal Hausdorff spaces are
+{cite:p}`Urysohn1925a`. Tychonoff observed in 1930 that normal Hausdorff spaces are
 completely regular (p. 545 of {cite}`Tychonoff1930`).
 
 In 1936 Vedenissoff determined when the function of Urysohn's lemma can be chosen to take the
