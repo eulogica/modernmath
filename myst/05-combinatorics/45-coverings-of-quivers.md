@@ -100,8 +100,8 @@ cycles.
 
 Let $r$ be a vertex of a quiver $Q$, and let $P$ be the arborescence of the paths that begin at $r$ ({prf:ref}`ex-arborescences`). The
 morphism $P\to Q$ that maps a path to its end and the arrow $(p,a)$ to $a$ is bijective on the stars. It is not a covering in general,
-because the root of $P$ is not the target of an arrow. The root is the target of no arrow, but $r$ can be the target of arrows of $Q$. So
-the condition on the stars does not imply the condition on the costars if there are no reversals.
+because the root of $P$ is the target of no arrow, but $r$ can be the target of arrows of $Q$. So the condition on the stars does not
+imply the condition on the costars if there are no reversals.
 :::
 
 :::{prf:definition} Schreier graph
