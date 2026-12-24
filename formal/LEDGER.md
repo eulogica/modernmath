@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 92 | 92 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 8205 | 93 | 0 | 8298 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 8387 | 93 | 0 | 8480 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -2619,6 +2619,14 @@ group.
 | `IncidenceAlgebra.zeta` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean`, line 333 | `def:order-zeta-function` | Mathlib |  |
 | `IncidenceAlgebra.zeta_mul_mu` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean`, line 494 | `thm:order-moebius-function` | Mathlib |  |
 | `IncidenceAlgebra.zeta_mul_zeta` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean`, line 343 | `prop:zeta-function-counting` | Mathlib |  |
+| `IndepMatroid` | Mathlib | structure | `Mathlib/Combinatorics/Matroid/IndepAxioms.lean`, line 127 | `thm:matroid-independence-axioms` | Mathlib |  |
+| `IndepMatroid.matroid` | Mathlib | def | `Mathlib/Combinatorics/Matroid/IndepAxioms.lean`, line 142 | `thm:matroid-independence-axioms` | Mathlib |  |
+| `IndepMatroid.matroid_indep_iff` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/IndepAxioms.lean`, line 169 | `thm:matroid-independence-axioms` | Mathlib |  |
+| `IndepMatroid.ofFinitaryCardAugment` | Mathlib | def | `Mathlib/Combinatorics/Matroid/IndepAxioms.lean`, line 216 | `thm:matroid-finitary-axioms` | Mathlib |  |
+| `IndepMatroid.ofFinitaryCardAugment_finitary` | Mathlib | instance | `Mathlib/Combinatorics/Matroid/IndepAxioms.lean`, line 288 | `thm:matroid-finitary-axioms` | Mathlib |  |
+| `IndepMatroid.ofFinitaryCardAugment_indep` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/IndepAxioms.lean`, line 283 | `thm:matroid-finitary-axioms` | Mathlib |  |
+| `IndepMatroid.ofFinite` | Mathlib | def | `Mathlib/Combinatorics/Matroid/IndepAxioms.lean`, line 389 | `cor:matroid-finite-axioms` | Mathlib |  |
+| `IndepMatroid.ofFinite_indep` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/IndepAxioms.lean`, line 410 | `cor:matroid-finite-axioms` | Mathlib |  |
 | `IndiscreteTopology` | Mathlib | class | `Mathlib/Topology/Order.lean`, line 247 | `def:finer-topology` | Mathlib |  |
 | `IndiscreteTopology.isOpen_iff` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 275 | `prop:discrete-indiscrete` | Mathlib |  |
 | `IndiscreteTopology.nhds_eq` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 727 | `prop:discrete-indiscrete` | Mathlib |  |
@@ -3733,6 +3741,180 @@ group.
 | `Matrix.orthogonalGroup` | Mathlib | abbrev | `Mathlib/LinearAlgebra/UnitaryGroup.lean`, line 319 | `def:unitary-matrix` | Mathlib |  |
 | `Matrix.topologicalRing` | Mathlib | instance | `Mathlib/Topology/Instances/Matrix.lean`, line 169 | `def:matrix-groups` | Mathlib |  |
 | `Matrix.unitaryGroup` | Mathlib | abbrev | `Mathlib/LinearAlgebra/UnitaryGroup.lean`, line 105 | `def:unitary-matrix` | Mathlib |  |
+| `Matroid` | Mathlib | structure | `Mathlib/Combinatorics/Matroid/Basic.lean`, line 192 | `def:matroid` | Mathlib |  |
+| `Matroid.Coindep` | Mathlib | abbrev | `Mathlib/Combinatorics/Matroid/Dual.lean`, line 220 | `def:matroid-dual` | Mathlib |  |
+| `Matroid.Dep` | Mathlib | def | `Mathlib/Combinatorics/Matroid/Basic.lean`, line 529 | `def:matroid` | Mathlib |  |
+| `Matroid.Dep.exists_isCircuit_subset` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Circuit.lean`, line 316 | `cor:matroid-dependent-circuit` | Mathlib |  |
+| `Matroid.ExchangeProperty` | Mathlib | def | `Mathlib/Combinatorics/Matroid/Basic.lean`, line 174 | `def:matroid` | Mathlib |  |
+| `Matroid.ExchangeProperty.antichain` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/Basic.lean`, line 279 | `lem:matroid-base-differences` | Mathlib |  |
+| `Matroid.ExchangeProperty.encard_isBase_eq` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/Basic.lean`, line 315 | `lem:matroid-base-differences` | Mathlib |  |
+| `Matroid.ExchangeProperty.encard_sdiff_eq` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/Basic.lean`, line 307 | `lem:matroid-base-differences` | Mathlib |  |
+| `Matroid.ExistsMaximalSubsetProperty` | Mathlib | def | `Mathlib/Combinatorics/Matroid/Basic.lean`, line 179 | `def:matroid` | Mathlib |  |
+| `Matroid.Finitary` | Mathlib | class | `Mathlib/Combinatorics/Matroid/Basic.lean`, line 756 | `def:matroid-finite-rank`, `thm:matroid-finitary-axioms` | Mathlib |  |
+| `Matroid.Finitary.sigma` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Sum.lean`, line 139 | `thm:matroid-direct-sum` | Mathlib |  |
+| `Matroid.Finite` | Mathlib | class | `Mathlib/Combinatorics/Matroid/Basic.lean`, line 222 | `def:matroid-finite-rank` | Mathlib |  |
+| `Matroid.Indep.augment` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/Minor/Restrict.lean`, line 461 | `cor:matroid-augmentation`, `thm:matroid-finitary-axioms` | Mathlib |  |
+| `Matroid.Indep.closure_iInter_eq_biInter_closure_of_forall_subset` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Closure.lean`, line 518 | `prop:matroid-closure-intersection` | Mathlib |  |
+| `Matroid.Indep.contract_indep_iff` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Minor/Contract.lean`, line 144 | `thm:matroid-contraction` | Mathlib |  |
+| `Matroid.Indep.contract_isBase_iff` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Minor/Contract.lean`, line 134 | `thm:matroid-contraction` | Mathlib |  |
+| `Matroid.Indep.disjoint_loops` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Loop.lean`, line 144 | `prop:matroid-loops-independence` | Mathlib |  |
+| `Matroid.Indep.encard_le_eRank` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Rank/ENat.lean`, line 251 | `prop:matroid-finite-rank-finitary` | Mathlib |  |
+| `Matroid.Indep.encard_le_eRk_of_subset` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Rank/ENat.lean`, line 248 | `prop:matroid-rank-basic` | Mathlib |  |
+| `Matroid.Indep.exists_insert_of_not_isBase` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/Basic.lean`, line 695 | `prop:matroid-independent-sets` | Mathlib |  |
+| `Matroid.Indep.exists_insert_of_not_maximal` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/Basic.lean`, line 707 | `thm:matroid-independence-axioms` | Mathlib |  |
+| `Matroid.Indep.exists_isBase_subset_union_isBase` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/Basic.lean`, line 1084 | `prop:matroid-independent-sets` | Mathlib |  |
+| `Matroid.Indep.fundCircuit_isCircuit` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Circuit.lean`, line 251 | `prop:fundamental-circuit` | Mathlib |  |
+| `Matroid.Indep.mem_closure_iff` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Closure.lean`, line 368 | `def:matroid-closure`, `prop:matroid-closure-basis` | Mathlib |  |
+| `Matroid.Indep.mem_fundCircuit_iff` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Circuit.lean`, line 262 | `prop:fundamental-circuit`, `prop:fundamental-cocircuit` | Mathlib |  |
+| `Matroid.Indep.subset` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/Basic.lean`, line 588 | `prop:matroid-independent-sets` | Mathlib |  |
+| `Matroid.Indep.subset_isBasis_of_subset` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/Basic.lean`, line 949 | `prop:matroid-basis-of-set` | Mathlib |  |
+| `Matroid.Indep.union_isBasis_union_of_contract_isBasis` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Minor/Contract.lean`, line 185 | `thm:matroid-contraction` | Mathlib |  |
+| `Matroid.InvariantCardinalRank` | Mathlib | class | `Mathlib/Combinatorics/Matroid/Rank/Cardinal.lean`, line 202 | `thm:matroid-cardinal-rank` | Mathlib |  |
+| `Matroid.IsBase.encard_eq_eRank` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Rank/ENat.lean`, line 91 | `def:matroid-rank` | Mathlib |  |
+| `Matroid.IsBase.encard_sdiff_comm` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/Basic.lean`, line 415 | `cor:matroid-augmentation` | Mathlib |  |
+| `Matroid.IsBase.exchange_isBase_of_indep'` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/Basic.lean`, line 677 | `prop:fundamental-cocircuit`, `prop:matroid-independent-sets` | Mathlib |  |
+| `Matroid.IsBase.inter_isBasis_iff_compl_inter_isBasis_dual` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/Dual.lean`, line 198 | `prop:matroid-dual` | Mathlib |  |
+| `Matroid.IsBase.mem_fundCocircuit_iff_mem_fundCircuit` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Circuit.lean`, line 739 | `prop:fundamental-cocircuit` | Mathlib |  |
+| `Matroid.IsBasis` | Mathlib | def | `Mathlib/Combinatorics/Matroid/Basic.lean`, line 826 | `def:matroid-basis-of-set` | Mathlib |  |
+| `Matroid.IsBasis.cardinalMk_eq` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/Rank/Cardinal.lean`, line 229 | `thm:matroid-cardinal-rank` | Mathlib |  |
+| `Matroid.IsBasis.cardinalMk_eq_cRk` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/Rank/Cardinal.lean`, line 268 | `thm:matroid-cardinal-rank` | Mathlib |  |
+| `Matroid.IsBasis.closure_eq_closure` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Closure.lean`, line 347 | `def:matroid-closure`, `prop:matroid-closure-basis` | Mathlib |  |
+| `Matroid.IsBasis.contract_eq_contract_delete` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Minor/Contract.lean`, line 173 | `thm:matroid-contraction` | Mathlib |  |
+| `Matroid.IsBasis.contract_indep_iff` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Minor/Contract.lean`, line 260 | `thm:matroid-contraction` | Mathlib |  |
+| `Matroid.IsBasis.contract_isBasis_union_union` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Minor/Contract.lean`, line 243 | `thm:matroid-contraction` | Mathlib |  |
+| `Matroid.IsBasis.encard_eq_eRk` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Rank/ENat.lean`, line 98 | `def:matroid-rank` | Mathlib |  |
+| `Matroid.IsBasis.encard_eq_encard` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/Minor/Restrict.lean`, line 457 | `cor:matroid-augmentation` | Mathlib |  |
+| `Matroid.IsBasis.exists_isBase` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/Basic.lean`, line 990 | `prop:matroid-basis-of-set` | Mathlib |  |
+| `Matroid.IsBasis.exists_isBasis_inter_eq_of_superset` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/Basic.lean`, line 974 | `prop:matroid-basis-of-set` | Mathlib |  |
+| `Matroid.IsBasis.isBasis_closure_right` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Closure.lean`, line 365 | `prop:matroid-closure-basis` | Mathlib |  |
+| `Matroid.IsCircuit` | Mathlib | def | `Mathlib/Combinatorics/Matroid/Circuit.lean`, line 61 | `def:matroid-circuit` | Mathlib |  |
+| `Matroid.IsCircuit.contract_dep_of_not_subset` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Minor/Contract.lean`, line 482 | `prop:matroid-circuits-minors` | Mathlib |  |
+| `Matroid.IsCircuit.elimination` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Circuit.lean`, line 506 | `cor:matroid-circuit-elimination` | Mathlib |  |
+| `Matroid.IsCircuit.eq_fundCircuit_of_subset` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Circuit.lean`, line 277 | `prop:fundamental-circuit`, `prop:fundamental-cocircuit` | Mathlib |  |
+| `Matroid.IsCircuit.exists_subset_isCircuit_of_contract` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Minor/Contract.lean`, line 498 | `prop:matroid-circuits-minors` | Mathlib |  |
+| `Matroid.IsCircuit.inter_isCocircuit_ne_singleton` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Circuit.lean`, line 644 | `prop:circuit-cocircuit` | Mathlib |  |
+| `Matroid.IsCircuit.mem_closure_sdiff_singleton_of_mem` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Circuit.lean`, line 363 | `prop:matroid-closure-circuits` | Mathlib |  |
+| `Matroid.IsCircuit.strong_elimination` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Circuit.lean`, line 494 | `cor:matroid-circuit-elimination` | Mathlib |  |
+| `Matroid.IsCircuit.strong_multi_elimination` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Circuit.lean`, line 448 | `thm:matroid-circuit-elimination` | Mathlib |  |
+| `Matroid.IsCircuit.strong_multi_elimination_set` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Circuit.lean`, line 474 | `thm:matroid-circuit-elimination` | Mathlib |  |
+| `Matroid.IsCocircuit` | Mathlib | abbrev | `Mathlib/Combinatorics/Matroid/Circuit.lean`, line 569 | `def:matroid-cocircuit` | Mathlib |  |
+| `Matroid.IsColoop` | Mathlib | def | `Mathlib/Combinatorics/Matroid/Loop.lean`, line 467 | `def:matroid-loop` | Mathlib |  |
+| `Matroid.IsFlat` | Mathlib | structure | `Mathlib/Combinatorics/Matroid/Closure.lean`, line 94 | `def:matroid-flat` | Mathlib |  |
+| `Matroid.IsFlat.iInter` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Closure.lean`, line 103 | `prop:matroid-flats` | Mathlib |  |
+| `Matroid.IsFlat.loops_subset` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Loop.lean`, line 129 | `prop:matroid-loops` | Mathlib |  |
+| `Matroid.IsLoop` | Mathlib | def | `Mathlib/Combinatorics/Matroid/Loop.lean`, line 73 | `def:matroid-loop` | Mathlib |  |
+| `Matroid.IsMinor` | Mathlib | def | `Mathlib/Combinatorics/Matroid/Minor/Order.lean`, line 47 | `def:matroid-minor` | Mathlib |  |
+| `Matroid.IsMinor.antisymm` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Minor/Order.lean`, line 88 | `prop:matroid-minor-order` | Mathlib |  |
+| `Matroid.IsMinor.exists_eq_contract_delete_disjoint` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Minor/Order.lean`, line 56 | `def:matroid-minor` | Mathlib |  |
+| `Matroid.IsMinor.refl` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Minor/Order.lean`, line 75 | `prop:matroid-minor-order` | Mathlib |  |
+| `Matroid.IsMinor.trans` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Minor/Order.lean`, line 77 | `prop:matroid-minor-order` | Mathlib |  |
+| `Matroid.IsNonloop` | Mathlib | structure | `Mathlib/Combinatorics/Matroid/Loop.lean`, line 274 | `def:matroid-loop` | Mathlib |  |
+| `Matroid.IsNonloop.closure_eq_closure_iff_eq_or_dep` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Loop.lean`, line 399 | `prop:matroid-parallel` | Mathlib |  |
+| `Matroid.IsNonloop.closure_eq_closure_iff_isCircuit_of_ne` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Loop.lean`, line 386 | `prop:matroid-parallel` | Mathlib |  |
+| `Matroid.IsRkFinite.closure_eq_closure_of_subset_of_eRk_ge_eRk` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Rank/ENat.lean`, line 396 | `prop:matroid-rank-independence` | Mathlib |  |
+| `Matroid.IsRkFinite.union` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Rank/Finite.lean`, line 147 | `prop:matroid-rank-independence` | Mathlib |  |
+| `Matroid.RankFinite` | Mathlib | class | `Mathlib/Combinatorics/Matroid/Basic.lean`, line 250 | `def:matroid-finite-rank` | Mathlib |  |
+| `Matroid.Spanning` | Mathlib | structure | `Mathlib/Combinatorics/Matroid/Closure.lean`, line 829 | `def:matroid-spanning-set` | Mathlib |  |
+| `Matroid.cRk` | Mathlib | def | `Mathlib/Combinatorics/Matroid/Rank/Cardinal.lean`, line 85 | `thm:matroid-cardinal-rank` | Mathlib |  |
+| `Matroid.cRk_inter_add_cRk_union_le` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/Rank/Cardinal.lean`, line 298 | `thm:matroid-cardinal-rank` | Mathlib |  |
+| `Matroid.closure` | Mathlib | def | `Mathlib/Combinatorics/Matroid/Closure.lean`, line 135 | `def:matroid-closure` | Mathlib |  |
+| `Matroid.closure_closure` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Closure.lean`, line 203 | `thm:matroid-closure-properties` | Mathlib |  |
+| `Matroid.closure_def'` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Closure.lean`, line 140 | `prop:matroid-flats` | Mathlib |  |
+| `Matroid.closure_exchange` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Closure.lean`, line 772 | `thm:matroid-closure-properties` | Mathlib |  |
+| `Matroid.closure_insert_eq_of_mem_closure` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Closure.lean`, line 309 | `prop:matroid-rank-basic` | Mathlib |  |
+| `Matroid.closure_subset_closure` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Closure.lean`, line 196 | `thm:matroid-closure-properties` | Mathlib |  |
+| `Matroid.coindep_iff_exists` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/Dual.lean`, line 239 | `prop:matroid-dual` | Mathlib |  |
+| `Matroid.coindep_iff_subset_compl_isBase` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/Dual.lean`, line 243 | `prop:matroid-dual` | Mathlib |  |
+| `Matroid.comap` | Mathlib | def | `Mathlib/Combinatorics/Matroid/Map.lean`, line 119 | `thm:matroid-preimage` | Mathlib |  |
+| `Matroid.comap_finitary` | Mathlib | instance | `Mathlib/Combinatorics/Matroid/Map.lean`, line 221 | `thm:matroid-preimage` | Mathlib |  |
+| `Matroid.comap_indep_iff` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Map.lean`, line 161 | `thm:matroid-preimage` | Mathlib |  |
+| `Matroid.comap_isBasis_iff` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Map.lean`, line 189 | `thm:matroid-preimage` | Mathlib |  |
+| `Matroid.contract` | Mathlib | def | `Mathlib/Combinatorics/Matroid/Minor/Contract.lean`, line 62 | `def:matroid-deletion-contraction` | Mathlib |  |
+| `Matroid.contract_closure_eq` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Minor/Contract.lean`, line 425 | `prop:matroid-closure-minors` | Mathlib |  |
+| `Matroid.contract_contract` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Minor/Contract.lean`, line 83 | `prop:matroid-deletion-contraction` | Mathlib |  |
+| `Matroid.contract_delete_comm` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Minor/Contract.lean`, line 555 | `prop:matroid-deletion-contraction`, `prop:matroid-minor-order` | Mathlib |  |
+| `Matroid.contract_eq_delete_of_subset_coloops` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Minor/Contract.lean`, line 367 | `prop:matroid-loops-contraction` | Mathlib |  |
+| `Matroid.contract_eq_delete_of_subset_loops` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Minor/Contract.lean`, line 364 | `prop:matroid-loops-contraction` | Mathlib |  |
+| `Matroid.contract_finitary` | Mathlib | instance | `Mathlib/Combinatorics/Matroid/Minor/Contract.lean`, line 351 | `prop:matroid-minors-finitary` | Mathlib |  |
+| `Matroid.contract_rankFinite` | Mathlib | instance | `Mathlib/Combinatorics/Matroid/Minor/Contract.lean`, line 347 | `prop:matroid-minors-finitary` | Mathlib |  |
+| `Matroid.delete` | Mathlib | def | `Mathlib/Combinatorics/Matroid/Minor/Delete.lean`, line 51 | `def:matroid-deletion-contraction` | Mathlib |  |
+| `Matroid.delete_closure_eq_of_disjoint` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Minor/Delete.lean`, line 240 | `prop:matroid-closure-minors` | Mathlib |  |
+| `Matroid.delete_delete` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Minor/Delete.lean`, line 91 | `prop:matroid-deletion-contraction` | Mathlib |  |
+| `Matroid.delete_finitary` | Mathlib | instance | `Mathlib/Combinatorics/Matroid/Minor/Delete.lean`, line 255 | `prop:matroid-minors-finitary` | Mathlib |  |
+| `Matroid.delete_isCircuit_iff` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Minor/Delete.lean`, line 219 | `prop:matroid-circuits-minors` | Mathlib |  |
+| `Matroid.delete_rankFinite` | Mathlib | instance | `Mathlib/Combinatorics/Matroid/Minor/Delete.lean`, line 261 | `prop:matroid-minors-finitary` | Mathlib |  |
+| `Matroid.disjointSigma` | Mathlib | def | `Mathlib/Combinatorics/Matroid/Sum.lean`, line 199 | `thm:matroid-direct-sum` | Mathlib |  |
+| `Matroid.disjointSigma_indep_iff` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Sum.lean`, line 207 | `thm:matroid-direct-sum` | Mathlib |  |
+| `Matroid.disjointSigma_isBase_iff` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Sum.lean`, line 212 | `thm:matroid-direct-sum` | Mathlib |  |
+| `Matroid.disjointSigma_isBasis_iff` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Sum.lean`, line 217 | `thm:matroid-direct-sum` | Mathlib |  |
+| `Matroid.dual` | Mathlib | def | `Mathlib/Combinatorics/Matroid/Dual.lean`, line 109 | `def:matroid-dual`, `thm:matroid-dual` | Mathlib |  |
+| `Matroid.dual_contract` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Minor/Contract.lean`, line 76 | `prop:matroid-deletion-contraction` | Mathlib |  |
+| `Matroid.dual_contract_delete` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Minor/Contract.lean`, line 89 | `prop:matroid-minor-order` | Mathlib |  |
+| `Matroid.dual_delete` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Minor/Contract.lean`, line 72 | `prop:matroid-deletion-contraction` | Mathlib |  |
+| `Matroid.dual_dual` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/Dual.lean`, line 154 | `prop:matroid-dual` | Mathlib |  |
+| `Matroid.dual_isBase_iff` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/Dual.lean`, line 135 | `def:matroid-dual`, `thm:matroid-dual` | Mathlib |  |
+| `Matroid.eRank` | Mathlib | def | `Mathlib/Combinatorics/Matroid/Rank/ENat.lean`, line 75 | `def:matroid-rank` | Mathlib |  |
+| `Matroid.eRank_add_eRank_dual` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Rank/ENat.lean`, line 658 | `thm:matroid-dual-rank` | Mathlib |  |
+| `Matroid.eRk` | Mathlib | def | `Mathlib/Combinatorics/Matroid/Rank/ENat.lean`, line 79 | `def:matroid-rank` | Mathlib |  |
+| `Matroid.eRk_closure_eq` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Rank/ENat.lean`, line 167 | `prop:matroid-rank-basic` | Mathlib |  |
+| `Matroid.eRk_dual_add_eRank` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Rank/ENat.lean`, line 641 | `thm:matroid-dual-rank` | Mathlib |  |
+| `Matroid.eRk_insert_eq_add_one` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Rank/ENat.lean`, line 413 | `prop:matroid-rank-basic` | Mathlib |  |
+| `Matroid.eRk_inter_add_eRk_union_le` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Rank/ENat.lean`, line 273 | `thm:matroid-rank-submodular` | Mathlib |  |
+| `Matroid.eRk_le_encard` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Rank/ENat.lean`, line 212 | `prop:matroid-rank-basic` | Mathlib |  |
+| `Matroid.eRk_mono` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Rank/ENat.lean`, line 220 | `prop:matroid-rank-basic` | Mathlib |  |
+| `Matroid.empty_indep` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/Basic.lean`, line 598 | `prop:matroid-independent-sets` | Mathlib |  |
+| `Matroid.existsMaximalSubsetProperty_indep` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/Basic.lean`, line 779 | `thm:matroid-independence-axioms` | Mathlib |  |
+| `Matroid.exists_isBasis` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/Basic.lean`, line 959 | `prop:matroid-basis-of-set` | Mathlib |  |
+| `Matroid.exists_mem_finite_closure_of_mem_closure` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Circuit.lean`, line 537 | `prop:matroid-finitary-circuits` | Mathlib |  |
+| `Matroid.ext_closure` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Closure.lean`, line 817 | `prop:matroid-independent-closure` | Mathlib |  |
+| `Matroid.ext_indep` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/Basic.lean`, line 731 | `thm:matroid-independence-axioms` | Mathlib |  |
+| `Matroid.ext_isCircuit` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Circuit.lean`, line 384 | `cor:matroid-dependent-circuit` | Mathlib |  |
+| `Matroid.finitary_iff_forall_isCircuit_finite` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Circuit.lean`, line 528 | `prop:matroid-finitary-circuits` | Mathlib |  |
+| `Matroid.finitary_of_rankFinite` | Mathlib | instance | `Mathlib/Combinatorics/Matroid/Basic.lean`, line 768 | `prop:matroid-finite-rank-finitary` | Mathlib |  |
+| `Matroid.fundCircuit` | Mathlib | def | `Mathlib/Combinatorics/Matroid/Circuit.lean`, line 211 | `prop:fundamental-circuit` | Mathlib |  |
+| `Matroid.fundCocircuit` | Mathlib | def | `Mathlib/Combinatorics/Matroid/Circuit.lean`, line 690 | `prop:fundamental-cocircuit` | Mathlib |  |
+| `Matroid.fundCocircuit_inter_eq` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Circuit.lean`, line 705 | `prop:fundamental-cocircuit` | Mathlib |  |
+| `Matroid.fundCocircuit_isCocircuit` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Circuit.lean`, line 692 | `prop:fundamental-cocircuit` | Mathlib |  |
+| `Matroid.ground_isFlat` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Closure.lean`, line 100 | `prop:matroid-flats` | Mathlib |  |
+| `Matroid.indep_iff` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/Basic.lean`, line 533 | `def:matroid`, `prop:matroid-independent-sets` | Mathlib |  |
+| `Matroid.indep_iff_eRk_eq_encard_of_finite` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Rank/ENat.lean`, line 441 | `prop:matroid-rank-independence` | Mathlib |  |
+| `Matroid.indep_iff_forall_notMem_closure_sdiff` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Closure.lean`, line 607 | `prop:matroid-independent-closure` | Mathlib |  |
+| `Matroid.indep_iff_forall_subset_not_isCircuit` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Circuit.lean`, line 340 | `cor:matroid-dependent-circuit` | Mathlib |  |
+| `Matroid.invariantCardinalRank_of_finitary` | Mathlib | instance | `Mathlib/Combinatorics/Matroid/Rank/Cardinal.lean`, line 314 | `thm:matroid-cardinal-rank` | Mathlib |  |
+| `Matroid.isBase_iff_indep_closure_eq` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Closure.lean`, line 444 | `prop:matroid-spanning-sets` | Mathlib |  |
+| `Matroid.isBase_iff_maximal_indep` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/Basic.lean`, line 627 | `prop:matroid-independent-sets`, `thm:matroid-independence-axioms` | Mathlib |  |
+| `Matroid.isBase_iff_minimal_spanning` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/Closure.lean`, line 963 | `prop:matroid-spanning-sets` | Mathlib |  |
+| `Matroid.isBase_restrict_iff` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/Minor/Restrict.lean`, line 155 | `cor:matroid-augmentation`, `thm:matroid-restriction` | Mathlib |  |
+| `Matroid.isBasis_iff_indep_subset_closure` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Closure.lean`, line 430 | `prop:matroid-closure-basis` | Mathlib |  |
+| `Matroid.isCircuit_iff_forall_ssubset` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Circuit.lean`, line 105 | `def:matroid-circuit` | Mathlib |  |
+| `Matroid.isCocircuit_iff_minimal` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Circuit.lean`, line 594 | `prop:matroid-cocircuits` | Mathlib |  |
+| `Matroid.isCocircuit_iff_minimal_compl_nonspanning` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Circuit.lean`, line 605 | `prop:matroid-cocircuits` | Mathlib |  |
+| `Matroid.isColoop_tfae` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Loop.lean`, line 508 | `prop:matroid-coloops` | Mathlib |  |
+| `Matroid.isFlat_closure` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Closure.lean`, line 184 | `prop:matroid-flats` | Mathlib |  |
+| `Matroid.isFlat_iff_closure_eq` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Closure.lean`, line 187 | `def:matroid-flat` | Mathlib |  |
+| `Matroid.isLoop_tfae` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Loop.lean`, line 83 | `prop:matroid-loops` | Mathlib |  |
+| `Matroid.loops` | Mathlib | def | `Mathlib/Combinatorics/Matroid/Loop.lean`, line 66 | `prop:matroid-loops` | Mathlib |  |
+| `Matroid.mem_closure_iff_exists_isCircuit` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Circuit.lean`, line 377 | `prop:matroid-closure-circuits` | Mathlib |  |
+| `Matroid.ofExistsFiniteIsBase` | Mathlib | def | `Mathlib/Combinatorics/Matroid/IndepAxioms.lean`, line 497 | `cor:matroid-finite-axioms` | Mathlib |  |
+| `Matroid.ofExistsFiniteIsBase_isBase` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/IndepAxioms.lean`, line 512 | `cor:matroid-finite-axioms` | Mathlib |  |
+| `Matroid.ofExistsFiniteIsBase_rankFinite` | Mathlib | instance | `Mathlib/Combinatorics/Matroid/IndepAxioms.lean`, line 516 | `cor:matroid-finite-axioms` | Mathlib |  |
+| `Matroid.ofIsBaseOfFinite` | Mathlib | def | `Mathlib/Combinatorics/Matroid/IndepAxioms.lean`, line 524 | `cor:matroid-finite-axioms` | Mathlib |  |
+| `Matroid.ofIsBaseOfFinite_isBase` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/IndepAxioms.lean`, line 538 | `cor:matroid-finite-axioms` | Mathlib |  |
+| `Matroid.rankFinite_of_finite` | Mathlib | instance | `Mathlib/Combinatorics/Matroid/Basic.lean`, line 254 | `prop:matroid-finite-rank-finitary` | Mathlib |  |
+| `Matroid.restrict` | Mathlib | def | `Mathlib/Combinatorics/Matroid/Minor/Restrict.lean`, line 122 | `def:matroid-restriction`, `thm:matroid-restriction` | Mathlib |  |
+| `Matroid.restrict_finitary` | Mathlib | instance | `Mathlib/Combinatorics/Matroid/Minor/Restrict.lean`, line 172 | `thm:matroid-restriction` | Mathlib |  |
+| `Matroid.restrict_indep_iff` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/Minor/Restrict.lean`, line 127 | `thm:matroid-restriction` | Mathlib |  |
+| `Matroid.restrict_rankFinite` | Mathlib | instance | `Mathlib/Combinatorics/Matroid/Minor/Restrict.lean`, line 168 | `thm:matroid-restriction` | Mathlib |  |
+| `Matroid.sdiff_indep_iff_indep_of_subset_coloops` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Loop.lean`, line 724 | `prop:matroid-loops-independence` | Mathlib |  |
+| `Matroid.sigma` | Mathlib | def | `Mathlib/Combinatorics/Matroid/Sum.lean`, line 58 | `thm:matroid-direct-sum` | Mathlib |  |
+| `Matroid.spanning_iff_closure_eq` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Closure.lean`, line 835 | `def:matroid-spanning-set` | Mathlib |  |
+| `Matroid.spanning_iff_compl_coindep` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Closure.lean`, line 899 | `prop:matroid-spanning-sets` | Mathlib |  |
+| `Matroid.spanning_iff_eRk_le` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Rank/ENat.lean`, line 574 | `prop:matroid-rank-independence` | Mathlib |  |
+| `Matroid.spanning_iff_exists_isBase_subset` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Closure.lean`, line 888 | `prop:matroid-spanning-sets` | Mathlib |  |
+| `Matroid.subset_closure` | Mathlib | lemma | `Mathlib/Combinatorics/Matroid/Closure.lean`, line 176 | `thm:matroid-closure-properties` | Mathlib |  |
+| `Matroid.uniqueBaseOn` | Mathlib | def | `Mathlib/Combinatorics/Matroid/Constructions.lean`, line 206 | `prop:matroid-one-base` | Mathlib |  |
+| `Matroid.uniqueBaseOn_indep_iff` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/Constructions.lean`, line 222 | `prop:matroid-one-base` | Mathlib |  |
+| `Matroid.uniqueBaseOn_isBase_iff` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/Constructions.lean`, line 211 | `prop:matroid-one-base` | Mathlib |  |
 | `Measurable` | Mathlib | def | `Mathlib/MeasureTheory/MeasurableSpace/Defs.lean`, line 492 | `def:borel-sets` | Mathlib |  |
 | `Measurable.exists_continuous` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 332 | `thm:borel-continuous` | Mathlib |  |
 | `Measurable.map_measurableSpace_eq` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 562 | `thm:borel-surjection` | Mathlib |  |

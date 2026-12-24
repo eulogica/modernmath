@@ -1,5 +1,5 @@
 ---
-description: "Combinatorics, the area 05-XX of MSC2020 in ModernMath, with double counting, inclusion–exclusion, derangements, Stirling, Bell, Catalan, and Schröder numbers, compositions and partitions of integers, graphs, their degrees, paths, cycles, and connectedness, Eulerian trails, trees, distances in graphs, cliques, colourings, matchings, Tutte's theorem, extremal graph theory, Turán's theorem, Szemerédi's regularity lemma, Kőnig's infinity lemma, Hindman's theorem, the Hales–Jewett theorem, Hall's marriage theorem, the pigeonhole principle, and extremal set theory."
+description: "Combinatorics, the area 05-XX of MSC2020 in ModernMath, with double counting, inclusion–exclusion, derangements, Stirling, Bell, Catalan, and Schröder numbers, compositions and partitions of integers, matroids, graphs, their degrees, paths, cycles, and connectedness, Eulerian trails, trees, distances in graphs, cliques, colourings, matchings, Tutte's theorem, extremal graph theory, Turán's theorem, Szemerédi's regularity lemma, Kőnig's infinity lemma, Hindman's theorem, the Hales–Jewett theorem, Hall's marriage theorem, the pigeonhole principle, and extremal set theory."
 ---
 
 (sec-about-combinatorics)=
@@ -12,7 +12,10 @@ Mathematics Subject Classification. Its pages treat, in the sub-area 05Axx Enume
 sets, [Catalan numbers](#sec-catalan-numbers) with binary trees and Dyck words,
 [Schröder numbers](#sec-schroeder-numbers), [compositions of integers](#sec-integer-compositions),
 [partitions of integers](#sec-integer-partitions) with Euler's theorem and Glaisher's theorem, and
-[Euler's pentagonal number theorem](#sec-pentagonal-number-theorem); in the sub-area 05Cxx Graph theory,
+[Euler's pentagonal number theorem](#sec-pentagonal-number-theorem);; in the sub-area 05Bxx Designs and configurations,
+[matroids](#sec-matroids) on finite and infinite sets, their [duality and minors](#sec-matroid-duality-minors),
+[closures and flats](#sec-matroid-closure), [circuits](#sec-matroid-circuits), the [rank function](#sec-matroid-rank), and
+[loops, preimages, and direct sums](#sec-matroid-loops-sums); in the sub-area 05Cxx Graph theory,
 [graphs and the degrees](#sec-graphs-and-degrees) of their vertices,
 [walks, paths, and cycles](#sec-walks-paths-cycles) with Kőnig's characterisation of bipartite graphs,
 [connected graphs](#sec-connected-graphs) and bridges, [Eulerian trails](#sec-eulerian-trails),
@@ -62,6 +65,10 @@ paper that was printed in 1761 {cite:p}`Segner1761`. The theory of partitions of
 1753 {cite:p}`Euler1753Partitione`. More is said on the pages about [derangements](#sec-derangements),
 [Stirling numbers](#sec-stirling-numbers), [Catalan numbers](#sec-catalan-numbers), and
 [partitions of integers](#sec-integer-partitions).
+
+Matroids were introduced by Whitney in 1935 (Section 1 of {cite}`Oxley2003`). The form of the theory for infinite sets on which
+the pages of this area rest is due to Higgs, Oxley, and Bruhn, Diestel, Kriesell, Pendavingh, and Wollan (Introduction of
+{cite}`BruhnEtAl2013`). More is said on the page about [matroids](#sec-matroids).
 
 The oldest theorem on graphs in this area is Euler's theorem on the bridges of Königsberg, printed in
 1741 {cite:p}`Euler1741`. It was proved completely by Hierholzer in 1873 {cite:p}`Hierholzer1873`. Trees

@@ -1,0 +1,214 @@
+\section{The rank function of a matroid}\label{sec:matroid-rank}
+
+The rank of a subset of a matroid is the size of its bases. It generalises the dimension of the subspace that is spanned by a set of
+vectors. This page contains the main properties of the rank function, in particular its submodularity, the rank function of the dual
+matroid, and a rank function for finitary matroids whose values are cardinals. The conventions are those of Page~\ref{sec:matroids}. So
+the size $|X|$ of a set is an element of $\mathbb N\cup\{\infty\}$, except in Theorem~\ref{thm:matroid-cardinal-rank} and
+Remark~\ref{rem:matroid-base-cardinality}.
+
+This page contains the following statements.
+\begin{itemize}
+\item Definition~\ref{def:matroid-rank}: the rank function.
+\item Proposition~\ref{prop:matroid-rank-basic}: the first properties of the rank function.
+\item Theorem~\ref{thm:matroid-rank-submodular}: the rank function is submodular.
+\item Proposition~\ref{prop:matroid-rank-independence}: independent sets, closures, and spanning sets in terms of ranks.
+\item Theorem~\ref{thm:matroid-dual-rank}: the rank function of the dual matroid.
+\item Remark~\ref{rem:matroid-rank-minors}: ranks in minors.
+\item Example~\ref{ex:matroid-rank}: ranks in matroids of vectors and in cycle matroids.
+\item Theorem~\ref{thm:matroid-cardinal-rank}: the cardinalities of the bases of finitary matroids.
+\item Remark~\ref{rem:matroid-base-cardinality}: the cardinalities of bases in general.
+\end{itemize}
+
+\begin{definition}[Rank function]\label{def:matroid-rank}
+\uses{def:matroid-basis-of-set, cor:matroid-augmentation}
+Let $M$ be a matroid on $E$ and let $X\subseteq E$. The \emph{rank} $r(X)\in\mathbb N\cup\{\infty\}$ of $X$ is the size $|I|$ of a basis
+$I$ of $X$. By Corollary~\ref{cor:matroid-augmentation} it does not depend on the choice of the basis. The \emph{rank} of $M$ is
+$r(M)=r(E)$, the size of the bases of $M$.
+\end{definition}
+
+If there are several matroids, we write $r_M(X)$. A matroid has finite rank in the sense of Definition~\ref{def:matroid-finite-rank} if
+and only if $r(M)<\infty$.
+
+\begin{proposition}[First properties of the rank]\label{prop:matroid-rank-basic}
+\uses{def:matroid-rank, def:matroid-closure}
+Let $M$ be a matroid on $E$, let $X\subseteq Y\subseteq E$, and let $e\in E$.
+\begin{enumerate}
+\item If $I$ is an independent subset of $X$, then $|I|\leq r(X)$. So $r(X)$ is the largest size of an independent subset of $X$.
+\item We have $r(X)\leq|X|$ and $r(X)\leq r(Y)$.
+\item We have $r(\operatorname{cl}(X))=r(X)$.
+\item If $e\in\operatorname{cl}(X)$, then $r(X\cup\{e\})=r(X)$. If $e\notin\operatorname{cl}(X)$, then $r(X\cup\{e\})=r(X)+1$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:matroid-basis-of-set, prop:matroid-closure-basis}
+(1) By Proposition~\ref{prop:matroid-basis-of-set} the set $I$ is contained in a basis of $X$. (2) This follows from (1), applied to a
+basis of $X$. (3) By Proposition~\ref{prop:matroid-closure-basis} a basis of $X$ is also a basis of $\operatorname{cl}(X)$.
+
+(4) Let $I$ be a basis of $X$. If $e\in\operatorname{cl}(X)$, then $X\subseteq X\cup\{e\}\subseteq\operatorname{cl}(X)$, and the three
+ranks are equal by (2) and (3). If $e\notin\operatorname{cl}(X)$, then $e\notin X$ and $I\cup\{e\}$ is independent. Since $I$ is a basis
+of $X$, the set $I\cup\{e\}$ is a basis of $X\cup\{e\}$, and it has the size $|I|+1$.
+\end{proof}
+
+\begin{theorem}[Submodularity of the rank]\label{thm:matroid-rank-submodular}
+\uses{def:matroid-rank}
+\origin{\cite[Theorem~10.2]{Schrijver2017}}
+Let $M$ be a matroid on $E$. For all $X,Y\subseteq E$ we have
+\[
+r(X\cap Y)+r(X\cup Y)\leq r(X)+r(Y).
+\]
+\end{theorem}
+
+\begin{proof}
+\uses{prop:matroid-rank-basic, prop:matroid-basis-of-set, prop:matroid-closure-basis, thm:matroid-closure-properties}
+Let $I$ be a basis of $X\cap Y$. By Proposition~\ref{prop:matroid-basis-of-set} there are a basis $I_X$ of $X$ and a basis $I_Y$ of $Y$
+that contain $I$. By Proposition~\ref{prop:matroid-closure-basis} we have
+$X\cup Y\subseteq\operatorname{cl}(I_X)\cup\operatorname{cl}(I_Y)\subseteq\operatorname{cl}(I_X\cup I_Y)$. So
+Proposition~\ref{prop:matroid-rank-basic} gives
+\[
+r(X\cup Y)\leq r(\operatorname{cl}(I_X\cup I_Y))=r(I_X\cup I_Y)\leq|I_X\cup I_Y|.
+\]
+Moreover, $r(X\cap Y)=|I|\leq|I_X\cap I_Y|$. Therefore
+\[
+r(X\cap Y)+r(X\cup Y)\leq|I_X\cap I_Y|+|I_X\cup I_Y|=|I_X|+|I_Y|=r(X)+r(Y).
+\]
+\end{proof}
+
+\begin{proposition}[Independence, closure, and rank]\label{prop:matroid-rank-independence}
+\uses{def:matroid-rank, def:matroid-spanning-set}
+Let $M$ be a matroid on $E$ and let $X\subseteq Y\subseteq E$.
+\begin{enumerate}
+\item If $X$ is finite, then $X$ is independent if and only if $r(X)=|X|$.
+\item If $r(X)=r(Y)<\infty$, then $\operatorname{cl}(X)=\operatorname{cl}(Y)$.
+\item If $M$ has finite rank, then $X$ is spanning if and only if $r(X)=r(M)$.
+\item If $Z\subseteq E$ and the ranks $r(X)$ and $r(Z)$ are finite, then $r(X\cup Z)$ is finite.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:matroid-basis-of-set, prop:matroid-closure-basis, prop:matroid-rank-basic, thm:matroid-rank-submodular}
+(1) An independent set is a basis of itself. Conversely, if $I$ is a basis of $X$ and $|I|=|X|$, then $I=X$ because $X$ is finite.
+
+(2) By Proposition~\ref{prop:matroid-basis-of-set} there are a basis $I$ of $X$ and a basis $J$ of $Y$ with $I\subseteq J$. Since
+$|I|=|J|$ is finite, we have $I=J$. So $\operatorname{cl}(X)=\operatorname{cl}(I)=\operatorname{cl}(Y)$ by
+Proposition~\ref{prop:matroid-closure-basis}.
+
+(3) If $\operatorname{cl}(X)=E$, then $r(X)=r(E)$ by Proposition~\ref{prop:matroid-rank-basic}. The converse is (2) for $Y=E$.
+
+(4) This follows from Theorem~\ref{thm:matroid-rank-submodular}.
+\end{proof}
+
+In (2) and (3) the ranks have to be finite. For example, if all subsets of an infinite set $E$ are independent, then a subset
+$X=E\setminus\{e\}$ has the same rank $\infty$ as $E$, but it is not spanning.
+
+\begin{theorem}[Rank function of the dual matroid]\label{thm:matroid-dual-rank}
+\uses{def:matroid-rank, def:matroid-dual}
+\origin{\cite[Theorem~10.3]{Schrijver2017}}
+Let $M$ be a matroid on $E$, and let $r^*$ be the rank function of the dual matroid $M^*$. For all $X\subseteq E$ we have
+\[
+r^*(X)+r(M)=r(E\setminus X)+|X|.
+\]
+In particular, $r(M)+r(M^*)=|E|$.
+\end{theorem}
+
+\begin{proof}
+\uses{prop:matroid-dual, prop:matroid-basis-of-set}
+Let $I$ be a basis of $X$ in $M^*$. By Proposition~\ref{prop:matroid-basis-of-set} there is a base $E\setminus B$ of $M^*$ with
+$(E\setminus B)\cap X=I$, where $B$ is a base of $M$. So $I=X\setminus B$. By Proposition~\ref{prop:matroid-dual}~(3) the set
+$B\cap(E\setminus X)=B\setminus X$ is a basis of $E\setminus X$ in $M$. Therefore
+\[
+r^*(X)+r(M)=|X\setminus B|+|B|=|X\setminus B|+|X\cap B|+|B\setminus X|=|X|+r(E\setminus X).
+\]
+The second part is the case $X=E$, because $r(\emptyset)=0$.
+\end{proof}
+
+If $r(M)$ is finite, this is a formula for $r^*(X)$. If $r(M)=\infty$, the equation contains no information on $r^*(X)$ for infinite sets
+$X$.
+
+\begin{remark}[Ranks in minors]\label{rem:matroid-rank-minors}
+\uses{def:matroid-rank, def:matroid-deletion-contraction, thm:matroid-contraction}
+\origin{\cite[Exercise~10.8]{Schrijver2017} for finite matroids}
+Let $M$ be a matroid on $E$, let $C\subseteq E$, and let $X\subseteq E\setminus C$. The bases of $X$ in $M\setminus C$ are the bases of
+$X$ in $M$, so $r_{M\setminus C}(X)=r_M(X)$. If $J$ is a basis of $C$ in $M$ and $I$ is a basis of $X$ in $M/C$, then $I\cup J$ is a basis
+of $X\cup C$ in $M$ by Theorem~\ref{thm:matroid-contraction}. So
+\[
+r_{M/C}(X)+r_M(C)=r_M(X\cup C).
+\]
+\end{remark}
+
+\begin{example}[Vectors and graphs]\label{ex:matroid-rank}
+\uses{ex:vector-matroid, ex:cycle-matroid, thm:spanning-trees, thm:forest-number-of-edges, thm:matroid-dual-rank}
+Let $M$ be the matroid of a family $(v_e)_{e\in E}$ of vectors (Example~\ref{ex:vector-matroid}). If $r(X)$ is finite, it is the dimension
+of the subspace that is spanned by the vectors $v_e$ with $e\in X$.
+
+Let $M$ be the cycle matroid of a finite graph with the vertex set $V$ (Example~\ref{ex:cycle-matroid}), and let $X$ be a set of edges. A
+basis of $X$ is the edge set of a maximal forest in $(V,X)$. If $c(X)$ is the number of components of the graph $(V,X)$, then
+$r(X)=|V|-c(X)$ by Theorems~\ref{thm:spanning-trees} and~\ref{thm:forest-number-of-edges}. By Theorem~\ref{thm:matroid-dual-rank} the rank
+of $X$ in the bond matroid is $|X|-c(E\setminus X)+c(E)$.
+\end{example}
+
+For finitary matroids there is a finer notion of rank, in which infinite sets of different cardinalities are distinguished.
+
+\begin{theorem}[Cardinal rank of finitary matroids]\label{thm:matroid-cardinal-rank}
+\uses{def:matroid-basis-of-set, def:matroid-finite-rank}
+Let $M$ be a finitary matroid on $E$. If $I$ and $J$ are bases of the same subset of $E$, then there is a bijection from $I$ to $J$. For
+$X\subseteq E$ let $\varrho(X)$ be the cardinality of the bases of $X$. Then
+\[
+\varrho(X\cap Y)+\varrho(X\cup Y)\leq\varrho(X)+\varrho(Y)
+\]
+for all $X,Y\subseteq E$.
+\end{theorem}
+
+\begin{proof}
+\uses{cor:matroid-augmentation, prop:fundamental-circuit, prop:matroid-finitary-circuits, prop:matroid-independent-sets, thm:matroid-restriction, prop:matroid-basis-of-set, prop:matroid-closure-basis, thm:matroid-closure-properties, thm:cardinal-absorption}
+Let $I$ and $J$ be bases of a set $X$. If one of the sets $I\setminus J$ and $J\setminus I$ is finite, then they have the same number of
+elements by Corollary~\ref{cor:matroid-augmentation}. Suppose that both sets are infinite. For every $a\in J\setminus I$ the set
+$I\cup\{a\}$ is dependent. The fundamental circuit $C(a,I)$ of Proposition~\ref{prop:fundamental-circuit} is finite by
+Proposition~\ref{prop:matroid-finitary-circuits}. Let $U$ be the union of the finite sets $C(a,I)\setminus\{a\}\subseteq I$ for
+$a\in J\setminus I$. We show that $I\setminus J\subseteq U$. If this is not true, then $I_0=(I\cap J)\cup U$ is a proper subset of $I$, so
+it is not a basis of $X$. By Proposition~\ref{prop:matroid-independent-sets}, applied to the matroid $M|X$ of
+Theorem~\ref{thm:matroid-restriction}, there is an element $a\in J\setminus I_0$ such that $I_0\cup\{a\}$ is independent. Then $a\notin I$
+because $I\cap J\subseteq I_0$. But $I_0\cup\{a\}$ contains the circuit $C(a,I)$, which is a contradiction.
+
+So $I\setminus J$ is contained in a union of finite sets that is indexed by the infinite set $J\setminus I$. By
+Theorem~\ref{thm:cardinal-absorption} the cardinality of $I\setminus J$ is at most the cardinality of $J\setminus I$. By symmetry the two
+cardinalities are equal. We add the cardinality of $I\cap J$ and find that $I$ and $J$ have the same cardinality.
+
+For the proof of the inequality let $I$ be a basis of $X\cap Y$, and let $I_X\supseteq I$ and $I_Y\supseteq I$ be bases of $X$ and $Y$.
+Let $K$ be a basis of $I_X\cup I_Y$. We have $I_X\cup I_Y\subseteq X\cup Y\subseteq\operatorname{cl}(I_X\cup I_Y)=\operatorname{cl}(K)$,
+so $K$ is a basis of $X\cup Y$ by Proposition~\ref{prop:matroid-closure-basis}. Therefore $\varrho(X\cup Y)$ is at most the cardinality of
+$I_X\cup I_Y$, and $\varrho(X\cap Y)$ is at most the cardinality of $I_X\cap I_Y$. The sum of the cardinalities of the union and of the
+intersection is $\varrho(X)+\varrho(Y)$.
+\end{proof}
+
+For the matroid of all vectors of a vector space, the first part of the theorem says that all bases of a vector space have the same
+cardinality.
+
+\begin{remark}[Cardinalities of bases]\label{rem:matroid-base-cardinality}
+\uses{def:matroid, thm:matroid-cardinal-rank}
+\origin{\cite[Section~1]{BowlerGeschke2016}}
+Without the assumption that $M$ is finitary, the first part of Theorem~\ref{thm:matroid-cardinal-rank} cannot be decided on the basis of
+the usual axioms ZFC of set theory. If the generalised continuum hypothesis holds, then any two bases of a matroid have the same
+cardinality. On the other hand, it is consistent with ZFC that there is a matroid that has two bases of different cardinalities. Therefore
+the general rank function has only the values in $\mathbb N\cup\{\infty\}$.
+\end{remark}
+
+\history
+
+The rank function is one of the notions by which finite matroids can be described. If a nonempty family of subsets of a finite set $E$
+contains with every set all its subsets, then it is the family of independent sets of a matroid if and only if the function that assigns
+to every $X\subseteq E$ the largest size of a member of the family in $X$ satisfies the inequality of
+Theorem~\ref{thm:matroid-rank-submodular} \cite[Theorem~10.2]{Schrijver2017}. For infinite matroids Bruhn, Diestel, Kriesell, Pendavingh,
+and Wollan use a relative rank function instead, whose value at a pair $B\subseteq A$ is $|I\setminus J|$ for a basis $J$ of $B$ and a
+basis $I$ of $A$ that contains $J$, and they give axioms for these functions \cite[Section~1.5 and Theorem~4.5]{BruhnEtAl2013}.
+
+Higgs proved in 1969 that the generalised continuum hypothesis implies that any two bases of a matroid have the same cardinality. Bowler
+and Geschke proved that this cannot be proved in ZFC alone. They used a weak form of Martin's axiom to construct a matroid that is equal
+to its dual matroid and has two bases of different cardinalities \cite[Section~1]{BowlerGeschke2016}.
+
+% formalisation-note
+
+The results of this page are formalised in Mathlib in the folder \texttt{Mathlib/Combinatorics/Matroid/Rank}, in the files
+\texttt{ENat.lean} and \texttt{Finite.lean} by Peter Nelson and in the file \texttt{Cardinal.lean} by Peter Nelson and Junyan Xu. The
+class \texttt{InvariantCardinalRank} contains there the matroids in which any two bases of the same set have the same cardinality, and
+Theorem~\ref{thm:matroid-cardinal-rank} says that finitary matroids belong to it.

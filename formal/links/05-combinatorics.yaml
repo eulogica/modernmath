@@ -2064,3 +2064,461 @@ thm:pentagonal-number-theorem-analytic:
       The element x is in a complete normed commutative ring and has a norm less than 1. The sum and the
       product converge there for every order of the terms.
     checked: 2026-12-23
+
+# 35 Matroids
+
+def:matroid:
+  - decl: [Matroid, Matroid.Dep, Matroid.ExchangeProperty, Matroid.ExistsMaximalSubsetProperty, Matroid.indep_iff]
+    match: definition
+    note: >-
+      The ground set is a subset E of a type, and the bases are subsets of E. The independent sets are the
+      field Indep of the structure, and the last declaration says that they are the subsets of the bases.
+    checked: 2026-12-24
+
+lem:matroid-base-differences:
+  - decl: [Matroid.ExchangeProperty.antichain, Matroid.ExchangeProperty.encard_sdiff_eq, Matroid.ExchangeProperty.encard_isBase_eq]
+    match: same
+    note: >-
+      The declarations are the three parts. The size of a set is a natural number or infinity.
+    checked: 2026-12-24
+
+prop:matroid-independent-sets:
+  - decl: [Matroid.empty_indep, Matroid.Indep.subset, Matroid.indep_iff, Matroid.isBase_iff_maximal_indep, Matroid.Indep.exists_insert_of_not_isBase, Matroid.Indep.exists_isBase_subset_union_isBase, Matroid.IsBase.exchange_isBase_of_indep']
+    match: same
+    note: >-
+      The first two declarations are (1), the next two are (2), and the other ones are (3), (4), and (5).
+    checked: 2026-12-24
+
+thm:matroid-independence-axioms:
+  - decl: [IndepMatroid, IndepMatroid.matroid, IndepMatroid.matroid_indep_iff, Matroid.Indep.exists_insert_of_not_maximal, Matroid.existsMaximalSubsetProperty_indep, Matroid.isBase_iff_maximal_indep, Matroid.ext_indep]
+    match: same
+    note: >-
+      A set of subsets with the four conditions is an IndepMatroid, and the second declaration is its
+      matroid. The two declarations after the third one say that the independent sets of a matroid have
+      the properties (3) and (4). The last declaration is the uniqueness.
+    checked: 2026-12-24
+
+def:matroid-finite-rank:
+  - decl: [Matroid.Finite, Matroid.RankFinite, Matroid.Finitary]
+    match: definition
+    note: >-
+      The class RankFinite demands that there is a finite base. The rank itself is Matroid.eRank.
+    checked: 2026-12-24
+
+prop:matroid-finite-rank-finitary:
+  - decl: [Matroid.rankFinite_of_finite, Matroid.Indep.encard_le_eRank, Matroid.finitary_of_rankFinite]
+    match: same
+    note: >-
+      The declarations are the three statements in the same order.
+    checked: 2026-12-24
+
+def:matroid-basis-of-set:
+  - decl: Matroid.IsBasis
+    match: definition
+    note: >-
+      The definition contains the condition that X is a subset of the ground set.
+    checked: 2026-12-24
+
+prop:matroid-basis-of-set:
+  - decl: [Matroid.Indep.subset_isBasis_of_subset, Matroid.exists_isBasis, Matroid.IsBasis.exists_isBasis_inter_eq_of_superset, Matroid.IsBasis.exists_isBase]
+    match: partial
+    note: >-
+      The first two declarations are (1), and the other ones are (2). Mathlib does not contain (3) in this
+      form.
+    checked: 2026-12-24
+
+thm:matroid-restriction:
+  - decl: [Matroid.restrict, Matroid.restrict_indep_iff, Matroid.isBase_restrict_iff, Matroid.restrict_finitary, Matroid.restrict_rankFinite]
+    match: same
+    note: >-
+      The restriction is also defined for sets X that are not contained in the ground set.
+    checked: 2026-12-24
+
+def:matroid-restriction:
+  - decl: Matroid.restrict
+    match: definition
+    note: >-
+      Mathlib writes the restriction with an arrow in the place of the vertical line.
+    checked: 2026-12-24
+
+cor:matroid-augmentation:
+  - decl: [Matroid.IsBasis.encard_eq_encard, Matroid.IsBase.encard_sdiff_comm, Matroid.isBase_restrict_iff, Matroid.Indep.augment]
+    match: same
+    note: >-
+      The first declaration is the equality of the sizes in (1). The equality of the sizes of the
+      differences is the second declaration for the restriction of M to X, whose bases are the bases of X.
+      The last declaration is (2).
+    checked: 2026-12-24
+
+thm:matroid-finitary-axioms:
+  - decl: [IndepMatroid.ofFinitaryCardAugment, IndepMatroid.ofFinitaryCardAugment_indep, IndepMatroid.ofFinitaryCardAugment_finitary, Matroid.Finitary, Matroid.Indep.augment]
+    match: same
+    note: >-
+      The first three declarations say that the conditions are sufficient. The last two contain the
+      conditions (3) and (4) for the independent sets of a finitary matroid.
+    checked: 2026-12-24
+
+cor:matroid-finite-axioms:
+  - decl: [IndepMatroid.ofFinite, IndepMatroid.ofFinite_indep, Matroid.ofExistsFiniteIsBase, Matroid.ofExistsFiniteIsBase_isBase, Matroid.ofExistsFiniteIsBase_rankFinite, Matroid.ofIsBaseOfFinite, Matroid.ofIsBaseOfFinite_isBase]
+    match: same
+    note: >-
+      The first two declarations are the construction of the matroid in (1). The other ones are (2). That
+      the conditions are necessary is part of the definition of a matroid and of Matroid.Indep.augment.
+    checked: 2026-12-24
+
+prop:matroid-one-base:
+  - decl: [Matroid.uniqueBaseOn, Matroid.uniqueBaseOn_isBase_iff, Matroid.uniqueBaseOn_indep_iff]
+    match: same
+    note: >-
+      The cases in which the base is the ground set or the empty set are Matroid.freeOn and
+      Matroid.loopyOn.
+    checked: 2026-12-24
+
+# 36 Duality and minors of matroids
+
+thm:matroid-dual:
+  - decl: [Matroid.dual, Matroid.dual_isBase_iff]
+    match: same
+    note: >-
+      The first declaration is the matroid, and the second one describes its bases.
+    checked: 2026-12-24
+
+def:matroid-dual:
+  - decl: [Matroid.dual, Matroid.dual_isBase_iff, Matroid.Coindep]
+    match: definition
+    note: >-
+      The definition of the dual matroid is by its independent sets. The second declaration describes its
+      bases.
+    checked: 2026-12-24
+
+prop:matroid-dual:
+  - decl: [Matroid.dual_dual, Matroid.coindep_iff_exists, Matroid.coindep_iff_subset_compl_isBase, Matroid.IsBase.inter_isBasis_iff_compl_inter_isBasis_dual]
+    match: same
+    note: >-
+      The first declaration is (1), the next two are (2), and the last one is (3).
+    checked: 2026-12-24
+
+def:matroid-deletion-contraction:
+  - decl: [Matroid.delete, Matroid.contract]
+    match: definition
+    note: >-
+      The definitions are the same as here. The sets that are deleted or contracted need not be contained
+      in the ground set.
+    checked: 2026-12-24
+
+thm:matroid-contraction:
+  - decl: [Matroid.IsBasis.contract_indep_iff, Matroid.Indep.contract_isBase_iff, Matroid.IsBasis.contract_eq_contract_delete, Matroid.Indep.union_isBasis_union_of_contract_isBasis, Matroid.IsBasis.contract_isBasis_union_union, Matroid.Indep.contract_indep_iff]
+    match: partial
+    note: >-
+      The first declaration is (2). Mathlib contains (1) and (3) for the contraction of an independent
+      set, in the second, the fourth, and the fifth declaration. The third declaration reduces the
+      contraction of C to the contraction of a basis of C. The last declaration is the special case at the
+      end.
+    checked: 2026-12-24
+
+prop:matroid-deletion-contraction:
+  - decl: [Matroid.dual_delete, Matroid.dual_contract, Matroid.delete_delete, Matroid.contract_contract, Matroid.contract_delete_comm]
+    match: same
+    note: >-
+      The first two declarations are (1), the next two are (2), and the last one is (3).
+    checked: 2026-12-24
+
+def:matroid-minor:
+  - decl: [Matroid.IsMinor, Matroid.IsMinor.exists_eq_contract_delete_disjoint]
+    match: definition
+    note: >-
+      The definition does not contain the condition that C and D are disjoint subsets of the ground set.
+      The second declaration says that they can always be chosen in this way.
+    checked: 2026-12-24
+
+prop:matroid-minor-order:
+  - decl: [Matroid.IsMinor.refl, Matroid.IsMinor.trans, Matroid.IsMinor.antisymm, Matroid.dual_contract_delete, Matroid.contract_delete_comm]
+    match: same
+    note: >-
+      The first three declarations are (1). The last two give the equation in (2), and the second sentence
+      of (2) follows from it.
+    checked: 2026-12-24
+
+prop:matroid-minors-finitary:
+  - decl: [Matroid.contract_finitary, Matroid.delete_finitary, Matroid.contract_rankFinite, Matroid.delete_rankFinite]
+    match: same
+    note: >-
+      The declarations are for the contraction and for the deletion separately.
+    checked: 2026-12-24
+
+# 37 The closure operator of a matroid
+
+def:matroid-closure:
+  - decl: [Matroid.closure, Matroid.Indep.mem_closure_iff, Matroid.IsBasis.closure_eq_closure]
+    match: definition
+    note: >-
+      Mathlib defines the closure as the intersection of the flats that contain X. The other two
+      declarations describe it by a basis of X as on this page.
+    checked: 2026-12-24
+
+prop:matroid-closure-basis:
+  - decl: [Matroid.Indep.mem_closure_iff, Matroid.IsBasis.closure_eq_closure, Matroid.IsBasis.isBasis_closure_right, Matroid.isBasis_iff_indep_subset_closure]
+    match: same
+    note: >-
+      The first three declarations are (1), and the last one is (2).
+    checked: 2026-12-24
+
+thm:matroid-closure-properties:
+  - decl: [Matroid.subset_closure, Matroid.closure_subset_closure, Matroid.closure_closure, Matroid.closure_exchange]
+    match: same
+    note: >-
+      The declarations are the four parts in the same order.
+    checked: 2026-12-24
+
+prop:matroid-independent-closure:
+  - decl: [Matroid.indep_iff_forall_notMem_closure_sdiff, Matroid.ext_closure]
+    match: same
+    note: >-
+      The second declaration says that two matroids with the same closure operator are equal.
+    checked: 2026-12-24
+
+def:matroid-flat:
+  - decl: [Matroid.IsFlat, Matroid.isFlat_iff_closure_eq]
+    match: definition
+    note: >-
+      Mathlib defines flats by bases: a set F is a flat if every set X that has a common basis with F is
+      contained in F. The second declaration is the definition of this page.
+    checked: 2026-12-24
+
+prop:matroid-flats:
+  - decl: [Matroid.ground_isFlat, Matroid.IsFlat.iInter, Matroid.isFlat_closure, Matroid.closure_def']
+    match: same
+    note: >-
+      The first two declarations are (1), and the last two are (2).
+    checked: 2026-12-24
+
+def:matroid-spanning-set:
+  - decl: [Matroid.Spanning, Matroid.spanning_iff_closure_eq]
+    match: definition
+    note: >-
+      The second declaration is the condition of this page for a subset of the ground set.
+    checked: 2026-12-24
+
+prop:matroid-spanning-sets:
+  - decl: [Matroid.spanning_iff_exists_isBase_subset, Matroid.spanning_iff_compl_coindep, Matroid.isBase_iff_indep_closure_eq, Matroid.isBase_iff_minimal_spanning]
+    match: same
+    note: >-
+      The first two declarations are (1), and the last two are (2).
+    checked: 2026-12-24
+
+prop:matroid-closure-intersection:
+  - decl: Matroid.Indep.closure_iInter_eq_biInter_closure_of_forall_subset
+    match: same
+    note: >-
+      The declaration is for a nonempty family of subsets of an independent set.
+    checked: 2026-12-24
+
+prop:matroid-closure-minors:
+  - decl: [Matroid.delete_closure_eq_of_disjoint, Matroid.contract_closure_eq]
+    match: same
+    note: >-
+      The second declaration is also true for sets X that are not disjoint from C.
+    checked: 2026-12-24
+
+# 38 Circuits and cocircuits of a matroid
+
+def:matroid-circuit:
+  - decl: [Matroid.IsCircuit, Matroid.isCircuit_iff_forall_ssubset]
+    match: definition
+    note: >-
+      A circuit is a minimal dependent set. The second declaration is the same condition with proper
+      subsets.
+    checked: 2026-12-24
+
+prop:fundamental-circuit:
+  - decl: [Matroid.fundCircuit, Matroid.Indep.fundCircuit_isCircuit, Matroid.IsCircuit.eq_fundCircuit_of_subset, Matroid.Indep.mem_fundCircuit_iff]
+    match: same
+    note: >-
+      The condition that I together with e is dependent is written there with the closure of I. The third
+      declaration is the uniqueness.
+    checked: 2026-12-24
+
+cor:matroid-dependent-circuit:
+  - decl: [Matroid.Dep.exists_isCircuit_subset, Matroid.indep_iff_forall_subset_not_isCircuit, Matroid.ext_isCircuit]
+    match: same
+    note: >-
+      The declarations are the three statements in the same order.
+    checked: 2026-12-24
+
+prop:matroid-closure-circuits:
+  - decl: [Matroid.mem_closure_iff_exists_isCircuit, Matroid.IsCircuit.mem_closure_sdiff_singleton_of_mem]
+    match: same
+    note: >-
+      The declarations are the two statements in the same order.
+    checked: 2026-12-24
+
+thm:matroid-circuit-elimination:
+  - decl: [Matroid.IsCircuit.strong_multi_elimination, Matroid.IsCircuit.strong_multi_elimination_set]
+    match: same
+    note: >-
+      The first declaration is for a family of elements and circuits, and the second one is for a set of
+      elements and a set of circuits.
+    checked: 2026-12-24
+
+cor:matroid-circuit-elimination:
+  - decl: [Matroid.IsCircuit.strong_elimination, Matroid.IsCircuit.elimination]
+    match: same
+    note: >-
+      The declarations are the two parts. The second one does not need that e is in both circuits.
+    checked: 2026-12-24
+
+prop:matroid-finitary-circuits:
+  - decl: [Matroid.finitary_iff_forall_isCircuit_finite, Matroid.exists_mem_finite_closure_of_mem_closure]
+    match: same
+    note: >-
+      The finite set of the second declaration is also independent.
+    checked: 2026-12-24
+
+def:matroid-cocircuit:
+  - decl: Matroid.IsCocircuit
+    match: definition
+    note: >-
+      The definition is the same as here.
+    checked: 2026-12-24
+
+prop:matroid-cocircuits:
+  - decl: [Matroid.isCocircuit_iff_minimal, Matroid.isCocircuit_iff_minimal_compl_nonspanning]
+    match: same
+    note: >-
+      In the second declaration the set K is minimal among the sets whose complements are not spanning.
+    checked: 2026-12-24
+
+prop:circuit-cocircuit:
+  - decl: Matroid.IsCircuit.inter_isCocircuit_ne_singleton
+    match: same
+    note: >-
+      The declaration is the same statement.
+    checked: 2026-12-24
+
+prop:fundamental-cocircuit:
+  - decl: [Matroid.fundCocircuit, Matroid.fundCocircuit_isCocircuit, Matroid.fundCocircuit_inter_eq, Matroid.IsCircuit.eq_fundCircuit_of_subset, Matroid.IsBase.mem_fundCocircuit_iff_mem_fundCircuit, Matroid.Indep.mem_fundCircuit_iff, Matroid.IsBase.exchange_isBase_of_indep']
+    match: same
+    note: >-
+      The fundamental cocircuit is defined as a fundamental circuit of the dual matroid. So the uniqueness
+      is the fourth declaration for the dual matroid. The fifth declaration is the equivalence of (1) and
+      (2), and the last two give the equivalence of (2) and (3).
+    checked: 2026-12-24
+
+prop:matroid-circuits-minors:
+  - decl: [Matroid.delete_isCircuit_iff, Matroid.IsCircuit.contract_dep_of_not_subset, Matroid.IsCircuit.exists_subset_isCircuit_of_contract]
+    match: same
+    note: >-
+      The declarations are the three parts in the same order. The last statement follows from (2) and (3).
+    checked: 2026-12-24
+
+# 39 The rank function of a matroid
+
+def:matroid-rank:
+  - decl: [Matroid.eRk, Matroid.eRank, Matroid.IsBasis.encard_eq_eRk, Matroid.IsBase.encard_eq_eRank]
+    match: definition
+    note: >-
+      The values are natural numbers or infinity. The rank of M is defined by the sizes of the bases.
+    checked: 2026-12-24
+
+prop:matroid-rank-basic:
+  - decl: [Matroid.Indep.encard_le_eRk_of_subset, Matroid.eRk_le_encard, Matroid.eRk_mono, Matroid.eRk_closure_eq, Matroid.closure_insert_eq_of_mem_closure, Matroid.eRk_insert_eq_add_one]
+    match: same
+    note: >-
+      The first declaration is (1), the next two are (2), and the fourth one is (3). By the fifth
+      declaration and (3) the rank does not change if an element of the closure is added, and the last
+      declaration is the second case of (4).
+    checked: 2026-12-24
+
+thm:matroid-rank-submodular:
+  - decl: Matroid.eRk_inter_add_eRk_union_le
+    match: same
+    note: >-
+      The declaration is the same inequality.
+    checked: 2026-12-24
+
+prop:matroid-rank-independence:
+  - decl: [Matroid.indep_iff_eRk_eq_encard_of_finite, Matroid.IsRkFinite.closure_eq_closure_of_subset_of_eRk_ge_eRk, Matroid.spanning_iff_eRk_le, Matroid.IsRkFinite.union]
+    match: same
+    note: >-
+      The declarations are the four parts in the same order. The condition that the rank of X is finite is
+      Matroid.IsRkFinite.
+    checked: 2026-12-24
+
+thm:matroid-dual-rank:
+  - decl: [Matroid.eRk_dual_add_eRank, Matroid.eRank_add_eRank_dual]
+    match: same
+    note: >-
+      The second declaration is the case in which X is the ground set.
+    checked: 2026-12-24
+
+thm:matroid-cardinal-rank:
+  - decl: [Matroid.InvariantCardinalRank, Matroid.invariantCardinalRank_of_finitary, Matroid.IsBasis.cardinalMk_eq, Matroid.cRk, Matroid.IsBasis.cardinalMk_eq_cRk, Matroid.cRk_inter_add_cRk_union_le]
+    match: same
+    note: >-
+      The class in the first declaration contains the matroids in which the first part of the theorem is
+      true, and the second declaration says that finitary matroids belong to it. The rank cRk is defined
+      for all matroids as the supremum of the cardinalities of the bases of a set.
+    checked: 2026-12-24
+
+# 40 Loops, preimages, and direct sums of matroids
+
+def:matroid-loop:
+  - decl: [Matroid.IsLoop, Matroid.IsColoop, Matroid.IsNonloop]
+    match: definition
+    note: >-
+      Mathlib has no name for parallel elements.
+    checked: 2026-12-24
+
+prop:matroid-loops:
+  - decl: [Matroid.isLoop_tfae, Matroid.loops, Matroid.IsFlat.loops_subset]
+    match: same
+    note: >-
+      The first declaration is the equivalence of the conditions. The set of the loops is defined as the
+      closure of the empty set.
+    checked: 2026-12-24
+
+prop:matroid-coloops:
+  - decl: Matroid.isColoop_tfae
+    match: same
+    note: >-
+      The declaration contains all six conditions.
+    checked: 2026-12-24
+
+prop:matroid-parallel:
+  - decl: [Matroid.IsNonloop.closure_eq_closure_iff_isCircuit_of_ne, Matroid.IsNonloop.closure_eq_closure_iff_eq_or_dep]
+    match: same
+    note: >-
+      The first declaration is the equivalence of (2) and (3). The second one is the equivalence of (2)
+      and the definition of parallel elements, where e and f may be equal.
+    checked: 2026-12-24
+
+prop:matroid-loops-independence:
+  - decl: [Matroid.Indep.disjoint_loops, Matroid.sdiff_indep_iff_indep_of_subset_coloops]
+    match: same
+    note: >-
+      The first declaration says that an independent set contains no loop. The second one says that
+      coloops can be removed from a set without a change of its independence or dependence.
+    checked: 2026-12-24
+
+prop:matroid-loops-contraction:
+  - decl: [Matroid.contract_eq_delete_of_subset_loops, Matroid.contract_eq_delete_of_subset_coloops]
+    match: same
+    note: >-
+      The declarations are the two cases.
+    checked: 2026-12-24
+
+thm:matroid-preimage:
+  - decl: [Matroid.comap, Matroid.comap_indep_iff, Matroid.comap_isBasis_iff, Matroid.comap_finitary]
+    match: general
+    note: >-
+      The map is defined on a type, and the ground set of the preimage is the preimage of the ground set
+      of N. The uniqueness is Matroid.ext_indep.
+    checked: 2026-12-24
+
+thm:matroid-direct-sum:
+  - decl: [Matroid.disjointSigma, Matroid.disjointSigma_indep_iff, Matroid.disjointSigma_isBase_iff, Matroid.disjointSigma_isBasis_iff, Matroid.sigma, Matroid.Finitary.sigma]
+    match: same
+    note: >-
+      The first four declarations are for matroids on pairwise disjoint sets. The last two are the direct
+      sum on the disjoint union of arbitrary sets and the statement on finitary matroids for it.
+    checked: 2026-12-24
