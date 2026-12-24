@@ -139,7 +139,7 @@ injective, then $\pi(a)\leq\pi(b)$ implies $a\leq b$.
 \end{proposition}
 
 \begin{proof}
-\uses{cor:square-root, thm:astar-a-positive, cor:positive-decomposition, thm:homomorphisms}
+\uses{cor:square-root, thm:astar-a-positive, cor:order-conjugation, cor:positive-decomposition, thm:homomorphisms}
 If $a\leq b$, then $b-a=c^*c$ for some $c\in A$, so $\pi(b)-\pi(a)=\pi(c)^*\pi(c)\geq0$ by Theorem~\ref{thm:astar-a-positive}. Let $\pi$
 be injective and $\pi(d)\geq0$ for $d=b-a$. Let $d=d_+-d_-$ as in Corollary~\ref{cor:positive-decomposition}. Then
 \[
@@ -209,10 +209,13 @@ preserves the unit, and it is its own inverse, but it is not multiplicative for 
 Russo and Dye deduced from their theorem on the unit ball that the norm of a linear map on a C*-algebra with unit is the supremum of the
 norms of its values at the unitary elements, and that a map which preserves the unit is positive if and only if its norm is $1$
 \cite[Corollary~1]{RussoDye1966}. They note that one direction was well known, and that for commutative algebras the other one follows
-from the results of Stinespring. The proof given here that such a map of norm $1$ is positive uses an idea that, according to Blackadar,
-appeared first in the paper of Kadison on isometries \cite{Kadison1951}, \cite[II.6.9.4]{Blackadar2006}. Blackadar credits the inequality
-of Theorem~\ref{thm:kadison-schwarz} for $2$-positive maps to Choi, in a paper of 1974, and derives it for completely positive maps from
-the theorem of Stinespring \cite[II.6.9.14]{Blackadar2006}. The corollary on isomorphisms is stated there for bijections that preserve the
+from the results of Stinespring. The proof given here that such a map of norm $1$ is positive is the argument of Kadison, who used it in a
+paper of 1951 for maps that preserve the unit and the norms of the normal elements \cite[Lemma~8 and the proof of Theorem~7]{Kadison1951}.
+For functionals on an algebra with unit, both directions of Corollary~\ref{cor:positive-functional-norm} are in the book of Blackadar,
+which also contains the formula with an approximate unit for the norm of a positive functional \cite[II.6.2.5]{Blackadar2006}. That this
+formula implies positivity is deduced here from the case with a unit. Blackadar credits the inequality of
+Theorem~\ref{thm:kadison-schwarz} for $2$-positive maps to Choi, in a paper of 1974, and derives it for completely positive maps from the
+theorem of Stinespring \cite[II.6.9.14]{Blackadar2006}. The corollary on isomorphisms is stated there for bijections that preserve the
 order of the matrices of all sizes, with the remark that size two is enough \cite[II.6.9.16 and~II.6.9.17]{Blackadar2006}.
 
 % formalisation-note

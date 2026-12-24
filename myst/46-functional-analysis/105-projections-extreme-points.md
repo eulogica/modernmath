@@ -240,7 +240,8 @@ factor they are the unitary elements (Corollary 3 of {cite}`Kadison1951`). The t
 unit is in the book of Sakai (Proposition 1.6.1 of {cite}`Sakai1971`), which also contains the other results on extreme points for algebras
 without unit. Takesaki proves this theorem and {prf:ref}`thm-extreme-unit-ball` together (Theorem I.10.2 of {cite}`Takesaki1979`), and so
 does Blackadar (II.3.2.19 of {cite}`Blackadar2006`). The facts on projections and partial isometries are taken from the book of Rørdam, Larsen,
-and Laustsen (Section 2.2 of {cite}`RordamLarsenLaustsen2000`). Every element of the unit ball of a C*-algebra with unit is a limit of convex
+and Laustsen (Section 2.2 of {cite}`RordamLarsenLaustsen2000`). Blackadar states the formula for the norm of a sum for two positive elements
+with product $0$ (II.3.1.13 of {cite}`Blackadar2006`). Every element of the unit ball of a C*-algebra with unit is a limit of convex
 combinations of unitary elements, by the theorem of Russo and Dye ([](#sec-von-neumann)).
 
 % formalisation-note

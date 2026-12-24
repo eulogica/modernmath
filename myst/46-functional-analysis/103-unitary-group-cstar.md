@@ -284,11 +284,13 @@ If $\gamma$ is a path from $u$ to $v$ in $G$, then $\omega\circ\gamma$ is a path
 % history
 
 The statements on paths, on the component of the unit, on images, and on invertible elements follow Section 2.1 of the book of Rørdam,
-Larsen, and Laustsen on K-theory {cite:p}`RordamLarsenLaustsen2000`. There the unitary groups of the algebras $M_n(A)$, for all $n$, are used
-to define the group $K_1(A)$ (Definition 8.1.3 of {cite}`RordamLarsenLaustsen2000`). {prf:ref}`cor-four-unitaries` is in the books of
-Sakai (Proposition 1.4.5 of {cite}`Sakai1971`) and Takesaki (Proposition I.4.9 of {cite}`Takesaki1979`). Blackadar notes that the two unitary
-elements of {prf:ref}`prop-self-adjoint-contraction-unitary` are exponentials (II.3.2.23 of {cite}`Blackadar2006`). The history of the
-convex combinations of unitary elements is told on [](#sec-von-neumann), which contains the theorem of Russo and Dye.
+Larsen, and Laustsen on K-theory {cite:p}`RordamLarsenLaustsen2000`. There the group $K_1(A)$ of a C*-algebra $A$ is defined by the unitary
+groups of the algebras $M_n(\widetilde{A})$, for all $n$, where $\widetilde{A}$ is the algebra with a unit adjoined
+(Definition 8.1.3 of {cite}`RordamLarsenLaustsen2000`). If $A$ has a unit, the unitary groups of the algebras $M_n(A)$ give the same group
+(Proposition 8.1.6 of {cite}`RordamLarsenLaustsen2000`). {prf:ref}`cor-four-unitaries` is in the books of Sakai
+(Proposition 1.4.5 of {cite}`Sakai1971`) and Takesaki (Proposition I.4.9 of {cite}`Takesaki1979`). Blackadar notes that the two unitary elements of
+{prf:ref}`prop-self-adjoint-contraction-unitary` are exponentials (II.3.2.23 of {cite}`Blackadar2006`). The history of the convex
+combinations of unitary elements is told on [](#sec-von-neumann), which contains the theorem of Russo and Dye.
 
 % formalisation-note
 
