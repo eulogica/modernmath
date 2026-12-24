@@ -1,12 +1,13 @@
 ---
-description: "Topological groups are groups with continuous multiplication and inversion: definition, the circle group and other examples, neighbourhoods of the identity."
+description: "A topological group has continuous multiplication and inversion. See the circle group, further examples, and how neighbourhoods of the identity determine the topology."
 ---
 
 (sec-topological-groups)=
 # Topological groups
 
-A *topological group* is a group with a topology for which the multiplication
-$(x,y)\mapsto xy$ and the inversion $x\mapsto x^{-1}$ are continuous
+A *topological group* is a group equipped with a topology in which
+multiplication and inversion are continuous. Multiplication must be
+continuous as a function of both inputs together
 ({prf:ref}`def-topological-group`).
 
 An example is the circle group $\mathbb{S}=\{z\in\mathbb{C}:|z|=1\}$, with the
@@ -14,7 +15,8 @@ multiplication of complex numbers and the topology of the plane. For
 $z,w,z',w'\in\mathbb{S}$ we have $|zw-z'w'|\leq|z-z'|+|w-w'|$, so multiplication
 is continuous; and $z^{-1}=\overline{z}$, so inversion is an isometry. The
 additive groups $\mathbb{R}^n$ and the general linear groups are further examples
-({prf:ref}`ex-topological-groups`).
+({prf:ref}`ex-topological-groups`). The circle group is also the
+[unitary group](#sec-unitary-duals) $U(1)$, the one-dimensional case.
 
 This page contains:
 
