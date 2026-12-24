@@ -6,8 +6,8 @@
  "certified": [
   {
    "decl": "ModernMath.not_isSmooth_of_isGenericallyErgodic",
-   "statement": "{X : Type*} [TopologicalSpace X] [PolishSpace X] [MeasurableSpace X] [BorelSpace X] [Nonempty X] (E : Setoid X) (hE : IsGenericallyErgodic E) (hclass : ∀ x, {y | E x y} ∉ residual X) : ¬ E.IsSmooth",
-   "statement_sha256": "29487e8c236755247dbd5324eefc3c443dccc13819db34c0c672af8cfb917894",
+   "statement": "{X : Type*} [t : TopologicalSpace X] [PolishSpace X] [Nonempty X] (E : Setoid X) (hE : @IsGenericallyErgodic X t (borel X) E) (hclass : ∀ x, {y | E x y} ∉ residual X) : ¬ @Setoid.IsSmooth X (borel X) E",
+   "statement_sha256": "c14399e1480a6a51ecb63cd7cd593b3f399aab76bb8840edc335288ea334c221",
    "reviewed": null
   }
  ],
@@ -43,16 +43,16 @@
  },
  "reviewed": false,
  "sources": {
-  "formal/lean/ModernMath/Statements/MathematicalLogic/BorelReducibility.lean": "977d79febddf30352d826d12cbd815bb086067077b785408695a7a25d33eb0b5",
-  "formal/lean/ModernMath/Proofs/MathematicalLogic/BorelReducibility.lean": "2866ee85305821908a5688b54f8c0a558c45f298d9a2ba69b8a4abee9ce24da0",
+  "formal/lean/ModernMath/Statements/MathematicalLogic/BorelReducibility.lean": "e7ee9dcf831ef2b5acba8eca41e1a31cc77821b32ab373790c6f89dba4b8b0ed",
+  "formal/lean/ModernMath/Proofs/MathematicalLogic/BorelReducibility.lean": "7ee3f7e5ebf6cedea44e3505c66d7ec636d2836af3294daea8cb558679db0a0c",
   "formal/lean/comparator/03-mathematical-logic/09-borel-reducibility.json": "029d88dc2e7f3e1e293af05e0f1ec37d250328c1dc25edec1307f3fc5aeab0c0",
   "formal/lean/ModernMath/Defs/FunctionalAnalysis/BairePrinciples.lean": "f646db96054c67760663bbef4c527eb95eb6b8a47449dcc0b2443ff528bb5d9f",
-  "formal/lean/ModernMath/Defs/MathematicalLogic/BorelReducibility.lean": "e2c5a304863484ffebf560870bdfc8a2e6cfbe57df758df1beba630674a6e7aa",
+  "formal/lean/ModernMath/Defs/MathematicalLogic/BorelReducibility.lean": "ffe281a45d02c9220e405e5d847ac4b87e28c06913506d1aa1393e4eb1356e12",
   "formal/lean/ModernMath/Defs/MathematicalLogic/OrdinalNotations.lean": "c02d9541c002e2fb0478bef0c2d86e4d29e3cb3b1be1e1b462796c9f81ce2696"
  },
  "toolchain": "leanprover/lean4:v4.37.0-rc1",
  "mathlib": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
- "modernmath": "0e137ac6769e3e6b06a64e1aa5799f7993a8b061",
- "run": "https://github.com/eulogica/modernmath/actions/runs/51604421428",
- "issued": "2026-12-24T14:36:08Z"
+ "modernmath": "7ecc1b13e791ed66887173d45d43a08219f50d04",
+ "run": "https://github.com/eulogica/modernmath/actions/runs/51649242889",
+ "issued": "2026-12-24T19:12:19Z"
 }
