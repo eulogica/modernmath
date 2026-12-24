@@ -119,7 +119,7 @@ $|V(H)|$ is the sum of the numbers of vertices of the components.
 
 \begin{lemma}[Vertices that are adjacent to all the others]\label{lem:universal-vertices-matching}
 \uses{def:graph-matching, def:connected-graph, def:subgraph}
-\origin{\cite[proof of Theorem~2.2.1]{Diestel2025}}
+\origin{\cite[p.~271]{Lovasz1975}; \cite[proof of Theorem~2.2.1]{Diestel2025}}
 Let $G$ be a finite graph with an even number of vertices, and let $S$ be the set of the vertices of $G$ that
 are adjacent to every other vertex. Suppose that every component of $G-S$ is a complete graph and that
 $q(G-S)\leq|S|$. Then $G$ has a perfect matching.
@@ -149,6 +149,7 @@ where $q(G-S)$ is the number of the components of $G-S$ with an odd number of ve
 
 \begin{proof}
 \uses{prop:matching-vertices, lem:universal-vertices-matching, prop:two-perfect-matchings, prop:matching-exchange, prop:graph-distance}
+\source{\cite[proof of Theorem~2.2.1]{Diestel2025}; \cite[pp.~270--271]{Lovasz1975}}
 Let $M$ be a perfect matching of $G$, let $S\subseteq V(G)$, and let $C$ be an odd component of $G-S$. The
 elements of $M$ that are edges of $C$ cover an even number of vertices, by
 Proposition~\ref{prop:matching-vertices}. So there is a vertex $v_C$ of $C$ such that the other end $s_C$ of the
@@ -219,8 +220,8 @@ the graph cannot be disconnected by removing fewer than $d-1$ vertices, and note
 theorem \cite[p.~108 and Corollary of Theorem~V, p.~111]{Tutte1947}. Tutte's proof used Pfaffians, and several
 other proofs have been found since \cite[Chapter~3, Section~3.1]{HandbookCombinatorics1995}. The proof given
 here follows the one in Diestel's book, which is based on a proof of Lovász of 1975 \cite[Chapter~2,
-notes]{Diestel2025}. Its last step, which starts from the edges in which two perfect matchings differ, is the
-one of the proof in Mathlib.
+notes]{Diestel2025}, \cite[pp.~270--271]{Lovasz1975}. Its last step, which starts from the edges in which two
+perfect matchings differ, is the one of the proof in Mathlib, and it is also the last step of Lovász's proof.
 
 For bipartite graphs there is a stronger result. Kőnig proved in 1931 that in a finite bipartite graph the
 largest number of edges of a matching is the vertex cover number \cite[Theorem~2.1.1]{Diestel2025}. In every

@@ -137,9 +137,9 @@ argument is close to Weil's; the same place contains the second part of
 
 A related notion does not need local compactness. In 1946 Arens studied, in connection with
 topologies on sets of maps, the spaces with a sequence of compact sets such that every compact
-set is contained in one of them ({cite}`Arens1946Topology`; Exercise 3.4.E of
-{cite}`Engelking1989`). They are called hemicompact. By {prf:ref}`prop-compact-exhaustions` a
-space with an exhaustion by compact sets is hemicompact, and for locally compact Hausdorff
+set is contained in one of them, and called them hemicompact (p. 486 of
+{cite}`Arens1946Topology`; Exercise 3.4.E of {cite}`Engelking1989`). By
+{prf:ref}`prop-compact-exhaustions` a space with an exhaustion by compact sets is hemicompact, and for locally compact Hausdorff
 spaces the two properties are equivalent to $\sigma$-compactness and to the Lindelöf property
 (Exercise 3.8.C(b) of {cite}`Engelking1989`).
 

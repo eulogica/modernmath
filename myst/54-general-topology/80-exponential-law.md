@@ -251,9 +251,12 @@ metrizable space $Y$ is locally compact if $C(Y,\mathbb{R})$ has a topology with
 property: for every space $X$, a map $X\to C(Y,\mathbb{R})$ is continuous if and only if its
 uncurried map is continuous (Theorem 3, p. 430 of {cite}`Fox1945`). Hurewicz had asked Fox for a
 topology with this property for spaces that are not locally compact (p. 429 of {cite}`Fox1945`).
-In 1946 Arens proved that a completely regular space $Y$ is locally compact if there is a coarsest
-topology on $C(Y,[0,1])$ for which the evaluation map is continuous (Theorem 6.2 of
-{cite}`ArensDugundji1951`; {cite}`Arens1946Topology`).
+In 1946 Arens proved that every topology on $C(Y,Z)$ for which the evaluation map is continuous is
+finer than the compact-open topology, and that the evaluation map is continuous for the
+compact-open topology if $Y$ is a locally compact Hausdorff space (Theorem 2, p. 482 of
+{cite}`Arens1946Topology`). Conversely, a completely regular space $Y$ is locally compact if there
+is a coarsest topology on $C(Y,[0,1])$ for which the evaluation map is continuous (Theorem 3, p.
+483 of {cite}`Arens1946Topology`; Theorem 6.2 of {cite}`ArensDugundji1951`).
 
 Jackson proved in 1952 that $\Lambda$ is an embedding for Hausdorff spaces $X$ and $Y$, and a
 homeomorphism if in addition $Y$ is locally compact (Theorem 1.1 and Corollary 1.3, p. 327 of
@@ -264,7 +267,8 @@ case in which one of the spaces is a CW complex and the other one is a compact H
 
 Arens and Dugundji call a topology on $C(Y,Z)$ *proper* if the curried map of every continuous map
 is continuous, and *admissible* if the evaluation map is continuous (Section 2 of
-{cite}`ArensDugundji1951`). Engelking uses these terms too (Section 2.6 of {cite}`Engelking1989`).
+{cite}`ArensDugundji1951`). The second term is already in Arens's paper of 1946 (p. 482 of
+{cite}`Arens1946Topology`). Engelking uses both terms (Section 2.6 of {cite}`Engelking1989`).
 Kelley calls an admissible topology *jointly continuous* (Chapter 7, p. 223 of
 {cite}`Kelley1975`).
 
@@ -272,7 +276,10 @@ Kelley calls an admissible topology *jointly continuous* (Chapter 7, p. 223 of
 compact Hausdorff spaces $T$ (notes to Section 3.3 of {cite}`Engelking1989`;
 {cite}`Whitehead1948`). In 1968 Michael showed that a regular space $T$ is locally compact if the
 product of $\mathrm{id}_T$ with every quotient map is a quotient map (Problem 3.12.14(b) of
-{cite}`Engelking1989`; {cite}`Michael1968`).
+{cite}`Engelking1989`; {cite}`Michael1968`). Day and Kelly found in 1970 a condition on the open
+sets of $T$ that is necessary and sufficient for this property of the products, for all spaces $T$.
+It holds if every point of $T$ has arbitrarily small compact neighbourhoods, and for regular spaces
+it is equivalent to this (Theorem 3, p. 554, and Proposition 5, p. 555 of {cite}`DayKelly1970`).
 
 The page follows Bourbaki (Chapter X, §3, no. 4 of {cite}`Bourbaki1989b`) and Engelking
 (Section 3.4 of {cite}`Engelking1989`), who treat Hausdorff spaces $X$ and locally compact

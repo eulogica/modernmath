@@ -244,9 +244,10 @@ related bornological spaces, to Mackey and Bourbaki (Chapter 6, introduction of
 
 Topologies on spaces of operators weaker than that of the norm were studied by von Neumann in
 1929, on Hilbert space {cite:p}`vonNeumann1929Algebra`. Arens considered topologies on sets of
-continuous maps in 1946 {cite:p}`Arens1946Topology`. The topologies of uniform convergence on
-the members of a family of sets are presented in this generality in the treatise of Bourbaki
-(Chapter III, §3 of {cite}`Bourbaki1987TVS`).
+continuous maps in 1946, in particular the topology of uniform convergence on compact sets
+(Section 12 and Corollary 9.1, p. 489 of {cite}`Arens1946Topology`). The topologies of uniform
+convergence on the members of a family of sets are presented in this generality in the treatise
+of Bourbaki (Chapter III, §3 of {cite}`Bourbaki1987TVS`).
 
 Montel studied normal families of holomorphic functions, in which every sequence has a
 subsequence that converges or diverges uniformly, in a paper of 1912 {cite:p}`Montel1912`. The
@@ -256,7 +257,9 @@ spaces are named after it (Chapter IV, Supplement, (2) of {cite}`RobertsonRobert
 Theorem 14.6 of {cite}`Treves1967`). {prf:ref}`prop-heine-borel-normed` is Riesz's theorem of
 1916 on the compactness of the unit ball {cite:p}`Riesz1916`. Rudin proves more generally that a
 topological vector space with the Heine–Borel property in which $0$ has a bounded neighbourhood
-is finite-dimensional (Theorem 1.23 of {cite}`Rudin1991`).
+is finite-dimensional (Theorem 1.23 of {cite}`Rudin1991`). For real Hausdorff spaces that are
+locally compact this was shown by Hyers in 1938, with a reference to Riesz for the end of the
+proof (Theorem 4 and Corollary 3, pp. 78–79 of {cite}`Hyers1938`).
 
 The text follows the books of Osborne {cite:p}`Osborne2014` and Bourbaki
 {cite:p}`Bourbaki1987TVS` for barrelled spaces and topologies on spaces of operators, with
