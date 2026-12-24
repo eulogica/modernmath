@@ -11,3 +11,87 @@ thm:hahn:
       says that the coefficients at γ can be taken in the rational span of the
       rib R_γ.
     checked: 2026-11-29
+
+# 08 Incidence algebras and Möbius inversion
+
+def:locally-finite-order:
+  - decl: LocallyFiniteOrder
+    match: definition
+    note: >-
+      The structure contains the finite intervals as data.
+    checked: 2026-12-23
+
+def:incidence-algebra:
+  - decl: [IncidenceAlgebra, IncidenceAlgebra.mul_apply, IncidenceAlgebra.one_apply]
+    match: definition
+    note: >-
+      The last two declarations are the product and the identity.
+    checked: 2026-12-23
+
+prop:incidence-algebra:
+  - decl: [IncidenceAlgebra.instRing, IncidenceAlgebra.algebraRight]
+    match: general
+    note: >-
+      The ring structure exists for every ring of coefficients, and the set may have a preorder. The
+      second declaration is the structure of an algebra.
+    checked: 2026-12-23
+
+def:order-zeta-function:
+  - decl: IncidenceAlgebra.zeta
+    match: definition
+    note: >-
+      The value is 0 for elements a and b without a ≤ b.
+    checked: 2026-12-23
+
+prop:zeta-function-counting:
+  - decl: IncidenceAlgebra.zeta_mul_zeta
+    match: partial
+    note: >-
+      The declaration is (1). Mathlib does not contain (2).
+    checked: 2026-12-23
+
+def:order-moebius-function:
+  - decl: [IncidenceAlgebra.mu, IncidenceAlgebra.mu_apply, IncidenceAlgebra.mu_eq_neg_sum_Ico_of_ne]
+    match: definition
+    note: >-
+      The definition is by the same recursion, with values in the ring of coefficients.
+    checked: 2026-12-23
+
+thm:order-moebius-function:
+  - decl: [IncidenceAlgebra.mu_mul_zeta, IncidenceAlgebra.zeta_mul_mu, IncidenceAlgebra.sum_Icc_mu_right, IncidenceAlgebra.sum_Icc_mu_left, IncidenceAlgebra.mu_eq_neg_sum_Ioc_of_ne]
+    match: same
+    note: >-
+      The first two declarations are the equations in the incidence algebra, the next two are the sums,
+      and the last one is the last equation.
+    checked: 2026-12-23
+
+prop:moebius-function-dual:
+  - decl: [IncidenceAlgebra.mu_toDual, IncidenceAlgebra.eulerChar_orderDual]
+    match: same
+    note: >-
+      The second declaration is the special case of the least and the greatest element.
+    checked: 2026-12-23
+
+thm:order-moebius-inversion:
+  - decl: [IncidenceAlgebra.moebius_inversion_bot, IncidenceAlgebra.moebius_inversion_top]
+    match: partial
+    note: >-
+      The declarations are the direction from the sums to the inversion formula in (1) and in (2). The
+      first one is for sets with a least element, and the second one is for sets with a greatest element.
+    checked: 2026-12-23
+
+thm:moebius-function-product:
+  - decl: [IncidenceAlgebra.mu_prod_mu, IncidenceAlgebra.eulerChar_prod]
+    match: same
+    note: >-
+      The product of functions in the first declaration is IncidenceAlgebra.prod. The second declaration
+      is the special case of the least and the greatest element.
+    checked: 2026-12-23
+
+ex:moebius-inversion:
+  - decl: ArithmeticFunction.sum_eq_iff_sum_mul_moebius_eq
+    match: partial
+    note: >-
+      The declaration is the third formula. The Möbius function of number theory is defined there without
+      ordered sets.
+    checked: 2026-12-23

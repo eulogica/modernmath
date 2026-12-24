@@ -73,6 +73,9 @@ stem	primary	secondary	note
 05-combinatorics/29-bell-numbers	05A18	11B73 05A15	Bell and Stirling numbers (11B73); the exponential generating function (05A15)
 05-combinatorics/30-catalan-numbers	05A15	05A10 05C05	the formula with binomial coefficients (05A10); binary trees (05C05)
 05-combinatorics/31-schroeder-numbers	05A15		
+05-combinatorics/32-integer-compositions	05A17	05A15	the number of compositions (05A15)
+05-combinatorics/33-integer-partitions	05A17	11P81 05A15	Euler's theorem on odd and distinct parts (11P81); generating functions (05A15)
+05-combinatorics/34-pentagonal-number-theorem	05A17	11P81 05A15	Euler's recurrence for the numbers of partitions (11P81); the expansion of an infinite product (05A15)
 05-combinatorics/01-koenig-infinity-lemma	05C63	05C15 03E05 06A07	rays in infinite, locally finite graphs (05C63); colourings of countable graphs (05C15); trees of finite sequences (03E05); the version for ordered sets (06A07)
 05-combinatorics/02-hindman-theorem	05D10	11B75 54D80 22A15	finite sums of integers (11B75); proof by idempotent ultrafilters (54D80, 22A15)
 05-combinatorics/03-hales-jewett-theorem	05D10	11B25 91A46	van der Waerden's theorem on arithmetic progressions (11B25); noughts and crosses in many dimensions (91A46)
@@ -97,6 +100,7 @@ stem	primary	secondary	note
 05-combinatorics/22-zarankiewicz-problem	05C35		
 05-combinatorics/23-szemeredi-regularity-lemma	05C35	05C42	the edge density (05C42)
 05-combinatorics/24-triangle-removal-lemma	05C35	05C42	the edge density (05C42)
+06-order/08-incidence-algebras	06A07	06A11 05A19 11A25	an algebra of functions on a partially ordered set (06A11); the principle of inclusion and exclusion (05A19); Möbius inversion for the divisors of an integer (11A25)
 06-order/01-partially-ordered-groups	06F15	20F60	
 06-order/02-bi-orderable-groups	06F15	20F60	
 06-order/03-archimedean-groups	06F15	06F20	Hölder: Archimedean groups are abelian

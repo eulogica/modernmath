@@ -1908,3 +1908,159 @@ thm:schroeder-functional-equation:
     note: >-
       The first declaration is the power series, and the second one is the equation.
     checked: 2026-12-23
+
+# 32 Compositions of integers
+
+def:integer-composition:
+  - decl: [Composition, Composition.length, Composition.sizeUpTo]
+    match: definition
+    note: >-
+      A composition is a list of positive natural numbers with the sum n. The other two declarations are
+      the number of parts and the partial sums.
+    checked: 2026-12-23
+
+prop:composition-blocks:
+  - decl: [Composition.sizeUpTo_zero, Composition.sizeUpTo_length, Composition.sizeUpTo_strict_mono, Composition.length_le, Composition.embedding, Composition.disjoint_range, Composition.mem_range_embedding]
+    match: same
+    note: >-
+      The first four declarations are (1). The set B_i is the range of the embedding of a set with a_i
+      elements into the set of the first n natural numbers, which begins with 0, and the last two
+      declarations are (2).
+    checked: 2026-12-23
+
+thm:compositions-subsets:
+  - decl: [CompositionAsSet, compositionEquiv, compositionAsSetEquiv, Composition.toCompositionAsSet_boundaries, Composition.card_boundaries_eq_succ_length]
+    match: same
+    note: >-
+      The bijection is the composition of the second and the third declaration. A composition as a set is
+      the set of its partial sums, which contains 0 and n. The last declaration says that this set has one
+      element more than the composition has parts.
+    checked: 2026-12-23
+
+thm:number-of-compositions:
+  - decl: composition_card
+    match: same
+    note: >-
+      The subtraction n - 1 is that of natural numbers. So the formula is also true for n = 0.
+    checked: 2026-12-23
+
+prop:composition-extreme:
+  - decl: [Composition.ones, Composition.eq_ones_iff_length, Composition.single, Composition.eq_single_iff_length]
+    match: same
+    note: >-
+      The composition with the parts 1 is Composition.ones n, and the composition with one part is
+      Composition.single n.
+    checked: 2026-12-23
+
+prop:composition-join-reverse:
+  - decl: [Composition.append, Composition.reverse, Composition.reverse_involutive, Composition.reverse_append]
+    match: same
+    note: >-
+      The first two declarations contain the proofs that the sequences are compositions. In the last one
+      both sides are compositions of numbers that are equal but not equal by definition, and the
+      declaration Composition.cast takes account of this.
+    checked: 2026-12-23
+
+prop:splitting-words:
+  - decl: [List.splitWrtComposition, List.flatten_splitWrtComposition, List.map_length_splitWrtComposition, List.splitWrtComposition_flatten]
+    match: same
+    note: >-
+      A word is a list. The second and the third declaration are the existence in (1). The last one is the
+      uniqueness in (1) and the second part of (2).
+    checked: 2026-12-23
+
+# 33 Partitions of integers
+
+def:integer-partition:
+  - decl: Nat.Partition
+    match: definition
+    note: >-
+      A partition is a multiset of positive natural numbers with the sum n.
+    checked: 2026-12-23
+
+prop:partitions-compositions:
+  - decl: [Nat.Partition.ofComposition, Nat.Partition.ofComposition_surj]
+    match: same
+    note: >-
+      Mathlib derives from this that the type Nat.Partition n is finite.
+    checked: 2026-12-23
+
+prop:partition-remove-part:
+  - decl: Nat.Partition.partitionWithPartEquiv
+    match: same
+    note: >-
+      The declaration is the bijection.
+    checked: 2026-12-23
+
+thm:partition-weights:
+  - decl: [Nat.Partition.genFun, Nat.Partition.coeff_genFun, Nat.Partition.hasProd_genFun, Nat.Partition.genFun_eq_tprod]
+    match: general
+    note: >-
+      The coefficients are in a commutative semiring with a topology. The infinite product is taken in the
+      topology of the convergence of all coefficients. With the discrete topology this is the product of
+      the page.
+    checked: 2026-12-23
+
+thm:restricted-partitions:
+  - decl: [Nat.Partition.restricted, Nat.Partition.hasProd_powerSeriesMk_card_restricted, Nat.Partition.countRestricted, Nat.Partition.hasProd_powerSeriesMk_card_countRestricted]
+    match: same
+    note: >-
+      The first two declarations are (1), where the factors are written as the series 1 + x^i + x^(2i) +
+      ..., and the last two are (2).
+    checked: 2026-12-23
+
+cor:partition-generating-function:
+  - decl: Nat.Partition.hasProd_powerSeriesMk_card_restricted
+    match: general
+    note: >-
+      The corollary is the case in which every part is allowed.
+    checked: 2026-12-23
+
+thm:glaisher:
+  - decl: Nat.Partition.card_restricted_eq_card_countRestricted
+    match: same
+    note: >-
+      The proof in Mathlib compares the generating functions.
+    checked: 2026-12-23
+
+cor:euler-odd-distinct:
+  - decl: [Nat.Partition.odds, Nat.Partition.distincts, Nat.Partition.card_odds_eq_card_distincts]
+    match: same
+    note: >-
+      The first two declarations are the sets of the partitions into odd parts and into distinct parts.
+    checked: 2026-12-23
+
+# 34 Euler's pentagonal number theorem
+
+def:pentagonal-number:
+  - decl: [pentagonal, two_mul_natCast_pentagonal]
+    match: definition
+    note: >-
+      The numbers are defined for all integers k, as natural numbers. The second declaration is the
+      formula without a quotient.
+    checked: 2026-12-23
+
+prop:pentagonal-numbers:
+  - decl: [pentagonal_lt_pentagonal_neg, pentagonal_neg_lt_pentagonal_add_one, pentagonal_injective]
+    match: same
+    note: >-
+      The first two declarations are the inequalities.
+    checked: 2026-12-23
+
+thm:pentagonal-number-theorem:
+  - decl: [PowerSeries.pentagonalSeries, PowerSeries.WithPiTopology.hasSum_pentagonalSeries, PowerSeries.coeff_prod_one_sub_X_pow_eventually_eq, PowerSeries.WithPiTopology.hasProd_one_sub_X_pow]
+    match: same
+    note: >-
+      The first declaration is the power series on the right-hand side, and the second one writes it as a
+      sum over the integers. The third one says that each coefficient of the finite products is constant
+      from some point on, and the last one is the theorem for the topology of the convergence of all
+      coefficients.
+    checked: 2026-12-23
+
+thm:pentagonal-number-theorem-analytic:
+  - decl: [eulerFunction, hasSum_eulerFunction_pentagonal, hasProd_eulerFunction, eulerFunction_eq_tprod]
+    match: general
+    note: >-
+      The element x is in a complete normed commutative ring and has a norm less than 1. The sum and the
+      product converge there for every order of the terms.
+    checked: 2026-12-23

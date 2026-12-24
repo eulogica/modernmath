@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 92 | 92 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 8125 | 93 | 0 | 8218 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 8205 | 93 | 0 | 8298 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -253,6 +253,7 @@ group.
 | `ArchimedeanClass.stdPart_mul` | Mathlib | theorem | `Mathlib/Algebra/Order/Ring/StandardPart.lean`, line 360 | `prop:standard-part-rules` | Mathlib |  |
 | `ArchimedeanClass.stdPart_neg` | Mathlib | theorem | `Mathlib/Algebra/Order/Ring/StandardPart.lean`, line 314 | `prop:standard-part-rules` | Mathlib |  |
 | `ArchimedeanClass.stdPart_nonneg` | Mathlib | theorem | `Mathlib/Algebra/Order/Ring/StandardPart.lean`, line 401 | `prop:standard-part-rules` | Mathlib |  |
+| `ArithmeticFunction.sum_eq_iff_sum_mul_moebius_eq` | Mathlib | theorem | `Mathlib/NumberTheory/ArithmeticFunction/Moebius.lean`, line 265 | `ex:moebius-inversion` | Mathlib |  |
 | `ArzelaAscoli.compactSpace_of_closed_inducing'` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Ascoli.lean`, line 421 | `thm:arzela-ascoli` | Mathlib |  |
 | `ArzelaAscoli.compactSpace_of_isClosedEmbedding` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Ascoli.lean`, line 456 | `thm:arzela-ascoli` | Mathlib |  |
 | `ArzelaAscoli.isCompact_closure_of_isClosedEmbedding` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Ascoli.lean`, line 474 | `thm:arzela-ascoli` | Mathlib |  |
@@ -779,6 +780,27 @@ group.
 | `Complex.orthonormalBasisOneI` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 860 | `ex:finite-orthonormal-bases` | Mathlib |  |
 | `Complex.subfield_eq_of_closed` | Mathlib | theorem | `Mathlib/Topology/Instances/Complex.lean`, line 32 | `thm:closed-subfields-complex` | Mathlib |  |
 | `Complex.uniformContinuous_ringHom_eq_id_or_conj` | Mathlib | theorem | `Mathlib/Topology/Instances/Complex.lean`, line 56 | `thm:closed-subfields-complex` | Mathlib |  |
+| `Composition` | Mathlib | structure | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 101 | `def:integer-composition` | Mathlib |  |
+| `Composition.append` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 604 | `prop:composition-join-reverse` | Mathlib |  |
+| `Composition.card_boundaries_eq_succ_length` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 272 | `thm:compositions-subsets` | Mathlib |  |
+| `Composition.disjoint_range` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 371 | `prop:composition-blocks` | Mathlib |  |
+| `Composition.embedding` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 294 | `prop:composition-blocks` | Mathlib |  |
+| `Composition.eq_ones_iff_length` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 503 | `prop:composition-extreme` | Mathlib |  |
+| `Composition.eq_single_iff_length` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 551 | `prop:composition-extreme` | Mathlib |  |
+| `Composition.length` | Mathlib | abbrev | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 147 | `def:integer-composition` | Mathlib |  |
+| `Composition.length_le` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 194 | `prop:composition-blocks` | Mathlib |  |
+| `Composition.mem_range_embedding` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 386 | `prop:composition-blocks` | Mathlib |  |
+| `Composition.ones` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 457 | `prop:composition-extreme` | Mathlib |  |
+| `Composition.reverse` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 614 | `prop:composition-join-reverse` | Mathlib |  |
+| `Composition.reverse_append` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 647 | `prop:composition-join-reverse` | Mathlib |  |
+| `Composition.reverse_involutive` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 623 | `prop:composition-join-reverse` | Mathlib |  |
+| `Composition.single` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 528 | `prop:composition-extreme` | Mathlib |  |
+| `Composition.sizeUpTo` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 217 | `def:integer-composition` | Mathlib |  |
+| `Composition.sizeUpTo_length` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 229 | `prop:composition-blocks` | Mathlib |  |
+| `Composition.sizeUpTo_strict_mono` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 245 | `prop:composition-blocks` | Mathlib |  |
+| `Composition.sizeUpTo_zero` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 221 | `prop:composition-blocks` | Mathlib |  |
+| `Composition.toCompositionAsSet_boundaries` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 1015 | `thm:compositions-subsets` | Mathlib |  |
+| `CompositionAsSet` | Mathlib | structure | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 118 | `thm:compositions-subsets` | Mathlib |  |
 | `Computability.Encoding` | Mathlib | structure | `Mathlib/Computability/Encoding.lean`, line 38 | `def:encoding-words` | Mathlib |  |
 | `Computability.Encoding.card_le_aleph0` | Mathlib | theorem | `Mathlib/Computability/Encoding.lean`, line 183 | `prop:encodings-examples` | Mathlib |  |
 | `Computability.Encoding.encode_injective` | Mathlib | theorem | `Mathlib/Computability/Encoding.lean`, line 48 | `def:encoding-words` | Mathlib |  |
@@ -2576,6 +2598,27 @@ group.
 | `Hyperreal.tendsto_ofSeq` | Mathlib | theorem | `Mathlib/Analysis/Real/Hyperreal.lean`, line 264 | `prop:hyperreal-limits` | Mathlib |  |
 | `Ideal.toCharacterSpace` | Mathlib | def | `Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean`, line 84 | `thm:characters` | Mathlib |  |
 | `Ideal.toCharacterSpace_apply_eq_zero_of_mem` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean`, line 90 | `thm:characters` | Mathlib |  |
+| `IncidenceAlgebra` | Mathlib | structure | `Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean`, line 80 | `def:incidence-algebra` | Mathlib |  |
+| `IncidenceAlgebra.algebraRight` | Mathlib | instance | `Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean`, line 291 | `prop:incidence-algebra` | Mathlib |  |
+| `IncidenceAlgebra.eulerChar_orderDual` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean`, line 530 | `prop:moebius-function-dual` | Mathlib |  |
+| `IncidenceAlgebra.eulerChar_prod` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean`, line 656 | `thm:moebius-function-product` | Mathlib |  |
+| `IncidenceAlgebra.instRing` | Mathlib | instance | `Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean`, line 242 | `prop:incidence-algebra` | Mathlib |  |
+| `IncidenceAlgebra.moebius_inversion_bot` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean`, line 576 | `thm:order-moebius-inversion` | Mathlib |  |
+| `IncidenceAlgebra.moebius_inversion_top` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean`, line 540 | `thm:order-moebius-inversion` | Mathlib |  |
+| `IncidenceAlgebra.mu` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean`, line 372 | `def:order-moebius-function` | Mathlib |  |
+| `IncidenceAlgebra.mu_apply` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean`, line 383 | `def:order-moebius-function` | Mathlib |  |
+| `IncidenceAlgebra.mu_eq_neg_sum_Ico_of_ne` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean`, line 388 | `def:order-moebius-function` | Mathlib |  |
+| `IncidenceAlgebra.mu_eq_neg_sum_Ioc_of_ne` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean`, line 491 | `thm:order-moebius-function` | Mathlib |  |
+| `IncidenceAlgebra.mu_mul_zeta` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean`, line 470 | `thm:order-moebius-function` | Mathlib |  |
+| `IncidenceAlgebra.mu_prod_mu` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean`, line 650 | `thm:moebius-function-product` | Mathlib |  |
+| `IncidenceAlgebra.mu_toDual` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean`, line 506 | `prop:moebius-function-dual` | Mathlib |  |
+| `IncidenceAlgebra.mul_apply` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean`, line 212 | `def:incidence-algebra` | Mathlib |  |
+| `IncidenceAlgebra.one_apply` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean`, line 197 | `def:incidence-algebra` | Mathlib |  |
+| `IncidenceAlgebra.sum_Icc_mu_left` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean`, line 497 | `thm:order-moebius-function` | Mathlib |  |
+| `IncidenceAlgebra.sum_Icc_mu_right` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean`, line 400 | `thm:order-moebius-function` | Mathlib |  |
+| `IncidenceAlgebra.zeta` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean`, line 333 | `def:order-zeta-function` | Mathlib |  |
+| `IncidenceAlgebra.zeta_mul_mu` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean`, line 494 | `thm:order-moebius-function` | Mathlib |  |
+| `IncidenceAlgebra.zeta_mul_zeta` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean`, line 343 | `prop:zeta-function-counting` | Mathlib |  |
 | `IndiscreteTopology` | Mathlib | class | `Mathlib/Topology/Order.lean`, line 247 | `def:finer-topology` | Mathlib |  |
 | `IndiscreteTopology.isOpen_iff` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 275 | `prop:discrete-indiscrete` | Mathlib |  |
 | `IndiscreteTopology.nhds_eq` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 727 | `prop:discrete-indiscrete` | Mathlib |  |
@@ -3577,6 +3620,10 @@ group.
 | `LipschitzWith.uniformContinuous` | Mathlib | theorem | `Mathlib/Topology/EMetricSpace/Lipschitz.lean`, line 186 | `prop:lipschitz-maps` | Mathlib |  |
 | `LipschitzWith.uniformEquicontinuous` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/UniformConvergence.lean`, line 94 | `ex:equicontinuous` | Mathlib |  |
 | `LipschitzWith.weaken` | Mathlib | theorem | `Mathlib/Topology/EMetricSpace/Lipschitz.lean`, line 170 | `prop:lipschitz-maps` | Mathlib |  |
+| `List.flatten_splitWrtComposition` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 793 | `prop:splitting-words` | Mathlib |  |
+| `List.map_length_splitWrtComposition` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 737 | `prop:splitting-words` | Mathlib |  |
+| `List.splitWrtComposition` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 707 | `prop:splitting-words` | Mathlib |  |
+| `List.splitWrtComposition_flatten` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 800 | `prop:splitting-words` | Mathlib |  |
 | `Lists` | Mathlib | def | `Mathlib/SetTheory/Lists.lean`, line 69 | `def:hereditarily-finite-list` | Mathlib |  |
 | `Lists'.mem_def` | Mathlib | theorem | `Mathlib/SetTheory/Lists.lean`, line 147 | `prop:hereditarily-finite-lists` | Mathlib |  |
 | `Lists'.mem_equiv_left` | Mathlib | theorem | `Mathlib/SetTheory/Lists.lean`, line 400 | `prop:hereditarily-finite-lists` | Mathlib |  |
@@ -3618,6 +3665,7 @@ group.
 | `LocallyFinite.prod_left` | Mathlib | theorem | `Mathlib/Topology/LocallyFinite.lean`, line 190 | `prop:locally-finite-families` | Mathlib |  |
 | `LocallyFinite.prod_right` | Mathlib | theorem | `Mathlib/Topology/LocallyFinite.lean`, line 187 | `prop:locally-finite-families` | Mathlib |  |
 | `LocallyFinite.subset` | Mathlib | theorem | `Mathlib/Topology/LocallyFinite.lean`, line 43 | `prop:locally-finite-families` | Mathlib |  |
+| `LocallyFiniteOrder` | Mathlib | class | `Mathlib/Order/Interval/Finset/Defs.lean`, line 108 | `def:locally-finite-order` | Mathlib |  |
 | `LocallyFiniteSupport` | Mathlib | def | `Mathlib/Topology/LocallyFinsupp.lean`, line 93 | `def:locally-finite-support` | Mathlib |  |
 | `LocallyFiniteSupport.finite_inter_support_of_isCompact` | Mathlib | lemma | `Mathlib/Topology/LocallyFinsupp.lean`, line 108 | `prop:locally-finite-support` | Mathlib |  |
 | `LocallyFiniteSupport.iff_locallyFinite_support` | Mathlib | lemma | `Mathlib/Topology/LocallyFinsupp.lean`, line 96 | `def:locally-finite-support` | Mathlib |  |
@@ -4081,6 +4129,22 @@ group.
 | `NONote.repr_mul` | Mathlib | theorem | `Mathlib/SetTheory/Ordinal/Notation.lean`, line 1231 | `thm:ordinal-notation-arithmetic` | Mathlib |  |
 | `NONote.repr_opow` | Mathlib | theorem | `Mathlib/SetTheory/Ordinal/Notation.lean`, line 1238 | `thm:ordinal-notation-arithmetic` | Mathlib |  |
 | `NONote.repr_sub` | Mathlib | theorem | `Mathlib/SetTheory/Ordinal/Notation.lean`, line 1224 | `thm:ordinal-notation-arithmetic` | Mathlib |  |
+| `Nat.Partition` | Mathlib | structure | `Mathlib/Combinatorics/Enumerative/Partition/Basic.lean`, line 52 | `def:integer-partition` | Mathlib |  |
+| `Nat.Partition.card_odds_eq_card_distincts` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Partition/Glaisher.lean`, line 161 | `cor:euler-odd-distinct` | Mathlib |  |
+| `Nat.Partition.card_restricted_eq_card_countRestricted` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Partition/Glaisher.lean`, line 156 | `thm:glaisher` | Mathlib |  |
+| `Nat.Partition.coeff_genFun` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/Partition/GenFun.lean`, line 60 | `thm:partition-weights` | Mathlib |  |
+| `Nat.Partition.countRestricted` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Partition/Basic.lean`, line 209 | `thm:restricted-partitions` | Mathlib |  |
+| `Nat.Partition.distincts` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Partition/Basic.lean`, line 218 | `cor:euler-odd-distinct` | Mathlib |  |
+| `Nat.Partition.genFun` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Partition/GenFun.lean`, line 56 | `thm:partition-weights` | Mathlib |  |
+| `Nat.Partition.genFun_eq_tprod` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Partition/GenFun.lean`, line 193 | `thm:partition-weights` | Mathlib |  |
+| `Nat.Partition.hasProd_genFun` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Partition/GenFun.lean`, line 170 | `thm:partition-weights` | Mathlib |  |
+| `Nat.Partition.hasProd_powerSeriesMk_card_countRestricted` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Partition/Glaisher.lean`, line 83 | `thm:restricted-partitions` | Mathlib |  |
+| `Nat.Partition.hasProd_powerSeriesMk_card_restricted` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Partition/Glaisher.lean`, line 52 | `cor:partition-generating-function`, `thm:restricted-partitions` | Mathlib |  |
+| `Nat.Partition.odds` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Partition/Basic.lean`, line 214 | `cor:euler-odd-distinct` | Mathlib |  |
+| `Nat.Partition.ofComposition` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Partition/Basic.lean`, line 71 | `prop:partitions-compositions` | Mathlib |  |
+| `Nat.Partition.ofComposition_surj` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Partition/Basic.lean`, line 76 | `prop:partitions-compositions` | Mathlib |  |
+| `Nat.Partition.partitionWithPartEquiv` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Partition/Basic.lean`, line 233 | `prop:partition-remove-part` | Mathlib |  |
+| `Nat.Partition.restricted` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Partition/Basic.lean`, line 205 | `thm:restricted-partitions` | Mathlib |  |
 | `Nat.Partrec` | Mathlib | inductive | `Mathlib/Computability/Partrec.lean`, line 157 | `def:partial-recursive` | Mathlib |  |
 | `Nat.Partrec'` | Mathlib | inductive | `Mathlib/Computability/PartrecBasis.lean`, line 32 | `def:partial-recursive`, `prop:search-total-functions` | Mathlib |  |
 | `Nat.Partrec'.part_iff` | Mathlib | theorem | `Mathlib/Computability/PartrecBasis.lean`, line 151 | `def:partial-recursive`, `prop:search-total-functions`, `thm:partial-recursive-sequence-functions` | Mathlib |  |
@@ -4971,10 +5035,14 @@ group.
 | `PolynormableSpace` | Mathlib | class | `Mathlib/Analysis/LocallyConvex/WithSeminorms.lean`, line 309 | `def:seminorm-topology` | Mathlib |  |
 | `PolynormableSpace.banach_steinhaus` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Barrelled.lean`, line 192 | `thm:barrelled-banach-steinhaus` | Mathlib |  |
 | `PolynormableSpace.withSeminorms` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/WithSeminorms.lean`, line 320 | `thm:locally-convex-seminorms` | Mathlib |  |
+| `PowerSeries.WithPiTopology.hasProd_one_sub_X_pow` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Pentagonal/PowerSeries.lean`, line 183 | `thm:pentagonal-number-theorem` | Mathlib |  |
+| `PowerSeries.WithPiTopology.hasSum_pentagonalSeries` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Pentagonal/PowerSeries.lean`, line 113 | `thm:pentagonal-number-theorem` | Mathlib |  |
 | `PowerSeries.catalanSeries` | Mathlib | def | `Mathlib/RingTheory/PowerSeries/Catalan.lean`, line 39 | `thm:catalan-generating-function` | Mathlib |  |
 | `PowerSeries.catalanSeries_sq_mul_X_add_one` | Mathlib | theorem | `Mathlib/RingTheory/PowerSeries/Catalan.lean`, line 50 | `thm:catalan-generating-function` | Mathlib |  |
+| `PowerSeries.coeff_prod_one_sub_X_pow_eventually_eq` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Pentagonal/PowerSeries.lean`, line 169 | `thm:pentagonal-number-theorem` | Mathlib |  |
 | `PowerSeries.largeSchroderSeries` | Mathlib | def | `Mathlib/RingTheory/PowerSeries/Schroder.lean`, line 41 | `thm:schroeder-functional-equation` | Mathlib |  |
 | `PowerSeries.largeSchroderSeries_eq_one_add_X_mul_largeSchroderSeries_add_X_mul_largeSchroderSeries_sq` | Mathlib | theorem | `Mathlib/RingTheory/PowerSeries/Schroder.lean`, line 100 | `thm:schroeder-functional-equation` | Mathlib |  |
+| `PowerSeries.pentagonalSeries` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Pentagonal/PowerSeries.lean`, line 81 | `thm:pentagonal-number-theorem` | Mathlib |  |
 | `PreInnerProductSpace.Core` | Mathlib | structure | `Mathlib/Analysis/InnerProductSpace/Defs.lean`, line 143 | `def:hilbert-space` | Mathlib |  |
 | `PreStoneCech` | Mathlib | def | `Mathlib/Topology/Compactification/StoneCech.lean`, line 230 | `def:stone-cech-compactification` | Mathlib |  |
 | `PreconnectedSpace` | Mathlib | class | `Mathlib/Topology/Connected/Basic.lean`, line 694 | `def:connected-space` | Mathlib |  |
@@ -7187,6 +7255,9 @@ group.
 | `completelyRegularSpace_iff_exists_uniformSpace` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Uniformizable.lean`, line 119 | `def:uniformisable-space`, `thm:uniformisable-spaces` | Mathlib |  |
 | `completelyRegularSpace_iff_isInducing_stoneCechUnit` | Mathlib | lemma | `Mathlib/Topology/Separation/CompletelyRegular.lean`, line 191 | `thm:stone-cech-embedding` | Mathlib |  |
 | `completelyRegularSpace_induced` | Mathlib | lemma | `Mathlib/Topology/Separation/CompletelyRegular.lean`, line 125 | `prop:completely-regular` | Mathlib |  |
+| `compositionAsSetEquiv` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 818 | `thm:compositions-subsets` | Mathlib |  |
+| `compositionEquiv` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 1020 | `thm:compositions-subsets` | Mathlib |  |
+| `composition_card` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 1033 | `thm:number-of-compositions` | Mathlib |  |
 | `computable₂_ack` | Mathlib | theorem | `Mathlib/Computability/Ackermann.lean`, line 387 | `prop:ackermann-computable` | Mathlib |  |
 | `congruent_iff_dist_eq` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Congruence.lean`, line 152 | `def:congruent-families` | Mathlib |  |
 | `connectedComponent` | Mathlib | def | `Mathlib/Topology/Connected/Basic.lean`, line 492 | `def:connected-component` | Mathlib |  |
@@ -7356,6 +7427,8 @@ group.
 | `equicontinuous_of_equicontinuousAt_one` | Mathlib | theorem | `Mathlib/Topology/Algebra/Equicontinuity.lean`, line 26 | `prop:equicontinuous-homomorphisms` | Mathlib |  |
 | `equivalence_of_manyOneEquiv` | Mathlib | theorem | `Mathlib/Computability/Reduce.lean`, line 152 | `prop:many-one-preorder` | Mathlib |  |
 | `equivalence_of_oneOneEquiv` | Mathlib | theorem | `Mathlib/Computability/Reduce.lean`, line 169 | `prop:many-one-preorder` | Mathlib |  |
+| `eulerFunction` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Pentagonal/EulerFunction.lean`, line 88 | `thm:pentagonal-number-theorem-analytic` | Mathlib |  |
+| `eulerFunction_eq_tprod` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Pentagonal/EulerFunction.lean`, line 134 | `thm:pentagonal-number-theorem-analytic` | Mathlib |  |
 | `eventually_mem_nhds_iff` | Mathlib | theorem | `Mathlib/Topology/Neighborhoods.lean`, line 143 | `prop:neighbourhood-axioms` | Mathlib |  |
 | `eventually_residual` | Mathlib | theorem | `Mathlib/Topology/Baire/Lemmas.lean`, line 187 | `prop:baire-comeagre` | Mathlib |  |
 | `eventually_residual_irrational` | Mathlib | theorem | `Mathlib/Topology/Instances/Irrational.lean`, line 55 | `prop:irrational-numbers-gdelta` | Mathlib |  |
@@ -7462,8 +7535,10 @@ group.
 | `hallMatchingsOn` | Mathlib | def | `Mathlib/Combinatorics/Hall/Basic.lean`, line 59 | `def:distinct-representatives` | Mathlib |  |
 | `hasBasis_nhds_closure` | Mathlib | theorem | `Mathlib/Topology/Separation/Regular.lean`, line 186 | `thm:regular-criteria` | Mathlib |  |
 | `hasCardinalLT_iUnion` | Mathlib | lemma | `Mathlib/SetTheory/Cardinal/HasCardinalLT.lean`, line 176 | `prop:regular-singular-cardinals` | Mathlib |  |
+| `hasProd_eulerFunction` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Pentagonal/EulerFunction.lean`, line 151 | `thm:pentagonal-number-theorem-analytic` | Mathlib |  |
 | `hasSeparatingCovers_iff_separatedNhds` | Mathlib | theorem | `Mathlib/Topology/Separation/SeparatedNhds.lean`, line 62 | `lem:separating-sequences` | Mathlib |  |
 | `hasSmallInductiveDimensionLT_zero_iff` | Mathlib | theorem | `Mathlib/Topology/InductiveDimension/Classes.lean`, line 67 | `prop:ind-basic` | Mathlib |  |
+| `hasSum_eulerFunction_pentagonal` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Pentagonal/EulerFunction.lean`, line 114 | `thm:pentagonal-number-theorem-analytic` | Mathlib |  |
 | `himp_bot` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 536 | `def:heyting-algebra` | Mathlib |  |
 | `himp_eq` | Mathlib | theorem | `Mathlib/Order/BooleanAlgebra/Basic.lean`, line 431 | `prop:heyting-examples`, `thm:boolean-heyting` | Mathlib |  |
 | `himp_eq_sSup` | Mathlib | theorem | `Mathlib/Order/CompleteBooleanAlgebra.lean`, line 455 | `thm:frame-heyting` | Mathlib |  |
@@ -7963,6 +8038,10 @@ group.
 | `pathComponent_prod` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 663 | `prop:path-components` | Mathlib |  |
 | `pathComponent_subset_component` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 328 | `prop:path-components` | Mathlib |  |
 | `pathConnectedSpace_iff_connectedSpace` | Mathlib | theorem | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 125 | `thm:locally-path-connected-components` | Mathlib |  |
+| `pentagonal` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Pentagonal/Basic.lean`, line 33 | `def:pentagonal-number` | Mathlib |  |
+| `pentagonal_injective` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Pentagonal/Basic.lean`, line 50 | `prop:pentagonal-numbers` | Mathlib |  |
+| `pentagonal_lt_pentagonal_neg` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Pentagonal/Basic.lean`, line 59 | `prop:pentagonal-numbers` | Mathlib |  |
+| `pentagonal_neg_lt_pentagonal_add_one` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Pentagonal/Basic.lean`, line 62 | `prop:pentagonal-numbers` | Mathlib |  |
 | `perfectSpace_iff_forall_not_isolated` | Mathlib | theorem | `Mathlib/Topology/Perfect.lean`, line 279 | `def:perfect-set` | Mathlib |  |
 | `perfect_iff_eq_derivedSet` | Mathlib | lemma | `Mathlib/Topology/DerivedSet.lean`, line 113 | `prop:derived-sets` | Mathlib |  |
 | `perfectlyNormalSpace_iff_forall_isClosed_preimage_zero` | Mathlib | theorem | `Mathlib/Topology/Separation/PerfectlyNormal.lean`, line 32 | `thm:perfectly-normal-zero-sets` | Mathlib |  |
@@ -8186,6 +8265,7 @@ group.
 | `totallySeparatedSpace_iff_exists_isClopen` | Mathlib | theorem | `Mathlib/Topology/Connected/TotallyDisconnected.lean`, line 235 | `def:totally-separated`, `prop:ultrametric-topology` | Mathlib |  |
 | `totallySeparatedSpace_of_t0_of_basis_clopen` | Mathlib | theorem | `Mathlib/Topology/Connected/TotallyDisconnected.lean`, line 389 | `prop:totally-separated-spaces` | Mathlib |  |
 | `tsum_geometric_le_of_norm_lt_one` | Mathlib | theorem | `Mathlib/Analysis/SpecificLimits/Normed.lean`, line 430 | `prop:neumann-series` | Mathlib |  |
+| `two_mul_natCast_pentagonal` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Pentagonal/Basic.lean`, line 43 | `def:pentagonal-number` | Mathlib |  |
 | `ultrafilterBasis` | Mathlib | def | `Mathlib/Topology/Compactification/StoneCech.lean`, line 54 | `def:ultrafilter-space` | Mathlib |  |
 | `ultrafilterBasis_is_basis` | Mathlib | theorem | `Mathlib/Topology/Compactification/StoneCech.lean`, line 62 | `def:ultrafilter-space` | Mathlib |  |
 | `ultrafilter_comap_pure_nhds` | Mathlib | theorem | `Mathlib/Topology/Compactification/StoneCech.lean`, line 123 | `prop:ultrafilter-space` | Mathlib |  |

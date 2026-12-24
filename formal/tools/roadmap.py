@@ -97,7 +97,7 @@ TOPIC = {
     "03Cxx": "math.LO", "03Dxx": "math.LO", "03Exx": "math.LO", "03Fxx": "math.LO",
     "03Gxx": "math.LO", "03Hxx": "math.LO",
     "05Axx": "math.CO", "05Cxx": "math.CO", "05Dxx": "math.CO",
-    "06Fxx": "math.RA",
+    "06Axx": "math.CO", "06Fxx": "math.RA",
     "11Bxx": "math.NT",
     "12Dxx": "math.AC", "12Jxx": "math.AC",
     "16Dxx": "math.RA", "16Exx": "math.RA", "16Kxx": "math.RA", "16Nxx": "math.RA",

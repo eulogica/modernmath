@@ -1,21 +1,23 @@
 ---
-description: "Order, lattices, and ordered algebraic structures, including partially ordered and lattice-ordered groups, ordered rings, and lattice-ordered rings."
+description: "Order, lattices, and ordered algebraic structures, including the Möbius function of a partially ordered set, partially ordered and lattice-ordered groups, ordered rings, and lattice-ordered rings."
 ---
 
 (sec-about-order)=
 # Order, lattices, ordered algebraic structures
 
 This area of [ModernMath](#sec-modernmath) is the area 06-XX of MSC2020, the
-Mathematics Subject Classification. Its pages treat ordered algebraic
-structures, in the sub-area 06Fxx Ordered structures: partially ordered,
-bi-ordered, and lattice-ordered groups, ordered rings, and lattice-ordered rings.
+Mathematics Subject Classification. Its pages treat, in the sub-area 06Axx Ordered
+sets, the Möbius function of a partially ordered set and, in the sub-area 06Fxx Ordered structures,
+partially ordered, bi-ordered, and lattice-ordered groups, ordered rings, and lattice-ordered rings.
 Permanent tags assigned in this area begin with A; items that already had a
 tag keep it.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/06-XX/) shows the area
-with its sub-areas and subjects. *06Fxx Ordered structures* runs from
+with its sub-areas and subjects. *06Axx Ordered sets* contains
+[incidence algebras and Möbius inversion](#sec-incidence-algebras).
+*06Fxx Ordered structures* runs from
 [partially ordered groups](#sec-po-groups) through
 [bi-orderable groups](#sec-bi-orderable),
 [Archimedean groups](#sec-archimedean), and
@@ -24,6 +26,8 @@ with its sub-areas and subjects. *06Fxx Ordered structures* runs from
 [ordered rings](#sec-ordered-rings) and
 [lattice-ordered rings](#sec-l-rings).
 
+Partial orders, chains, and Zorn's lemma are on the page about
+[ordinals](#sec-ordinals), in the area Mathematical logic and foundations.
 The one-sided orders on groups, [left-orderable groups](#sec-left-orderable)
 and what follows them, are in the area
 [Group theory and generalizations](#sec-about-group-theory);
@@ -73,8 +77,12 @@ chains {cite:p}`Holland1963`. The orders of fields had been treated by Artin and
 1927 {cite:p}`ArtinSchreier1927`, and lattice-ordered rings by Birkhoff and Pierce in 1956
 {cite:p}`BirkhoffPierce1956`.
 
-Fuchs collected the subject in a book of 1963 {cite:p}`Fuchs1963`, which also records who proved
-what, and on which most pages of this area rest. The pages on groups follow the later books
+The Möbius function of a partially ordered set was found by Weisner in 1935, and Rota's paper of
+1964 began its systematic use in combinatorics (Notes to Chapter 3 of {cite}`Stanley2012`). More is
+said on the page about [incidence algebras](#sec-incidence-algebras).
+
+Fuchs collected the theory of ordered algebraic structures in a book of 1963 {cite:p}`Fuchs1963`,
+which also records who proved what, and on which most pages of this area rest. The pages on groups follow the later books
 of Glass {cite:p}`Glass1999`, on partially ordered groups, and of Clay and Rolfsen
 {cite:p}`ClayRolfsen2016`, on ordered groups and their role in topology, as well. The set $G^+$
 is defined as in the books of Fuchs and Glass. Fuchs does not assume rings to be associative

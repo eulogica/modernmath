@@ -1,5 +1,5 @@
 ---
-description: "Combinatorics, the area 05-XX of MSC2020 in ModernMath, with double counting, inclusion–exclusion, derangements, Stirling, Bell, Catalan, and Schröder numbers, graphs, their degrees, paths, cycles, and connectedness, Eulerian trails, trees, distances in graphs, cliques, colourings, matchings, Tutte's theorem, extremal graph theory, Turán's theorem, Szemerédi's regularity lemma, Kőnig's infinity lemma, Hindman's theorem, the Hales–Jewett theorem, Hall's marriage theorem, the pigeonhole principle, and extremal set theory."
+description: "Combinatorics, the area 05-XX of MSC2020 in ModernMath, with double counting, inclusion–exclusion, derangements, Stirling, Bell, Catalan, and Schröder numbers, compositions and partitions of integers, graphs, their degrees, paths, cycles, and connectedness, Eulerian trails, trees, distances in graphs, cliques, colourings, matchings, Tutte's theorem, extremal graph theory, Turán's theorem, Szemerédi's regularity lemma, Kőnig's infinity lemma, Hindman's theorem, the Hales–Jewett theorem, Hall's marriage theorem, the pigeonhole principle, and extremal set theory."
 ---
 
 (sec-about-combinatorics)=
@@ -9,8 +9,10 @@ This area of [ModernMath](#sec-modernmath) is the area 05-XX of MSC2020, the
 Mathematics Subject Classification. Its pages treat, in the sub-area 05Axx Enumerative combinatorics,
 [double counting](#sec-double-counting), the [inclusion–exclusion principle](#sec-inclusion-exclusion),
 [derangements](#sec-derangements), [Stirling numbers](#sec-stirling-numbers), [Bell numbers](#sec-bell-numbers) and partitions of
-sets, [Catalan numbers](#sec-catalan-numbers) with binary trees and Dyck words, and
-[Schröder numbers](#sec-schroeder-numbers); in the sub-area 05Cxx Graph theory,
+sets, [Catalan numbers](#sec-catalan-numbers) with binary trees and Dyck words,
+[Schröder numbers](#sec-schroeder-numbers), [compositions of integers](#sec-integer-compositions),
+[partitions of integers](#sec-integer-partitions) with Euler's theorem and Glaisher's theorem, and
+[Euler's pentagonal number theorem](#sec-pentagonal-number-theorem); in the sub-area 05Cxx Graph theory,
 [graphs and the degrees](#sec-graphs-and-degrees) of their vertices,
 [walks, paths, and cycles](#sec-walks-paths-cycles) with Kőnig's characterisation of bipartite graphs,
 [connected graphs](#sec-connected-graphs) and bridges, [Eulerian trails](#sec-eulerian-trails),
@@ -39,6 +41,8 @@ the [tree of ModernMath](https://modernmath.com/msc/05-XX/) shows the area
 with its sub-areas and subjects. The graphs with loops and multiple edges and the trees on which groups act are treated in
 [groups acting on trees](#sec-groups-acting-on-trees), in the area of group theory, and trees of
 finite sequences in [sequence spaces](#sec-sequence-spaces), in the area of general topology. The
+[Möbius function of a partially ordered set](#sec-incidence-algebras), which generalises the principle of
+inclusion and exclusion, is treated in the area of ordered sets. The
 [semigroups of ultrafilters](#sec-ultrafilter-semigroups) that are used for Hindman's theorem are
 treated in the area of topological groups.
 
@@ -54,8 +58,10 @@ treated in the area of topological groups.
 Some of the oldest results of this area are about counting. Montmort found the chances in a game of cards in 1713, and with them the
 numbers of derangements {cite:p}`Montmort1713`. Stirling introduced the numbers that bear his name in 1730 (Section 2 of {cite}`Boyadzhiev2012`).
 Euler found a formula for the Catalan numbers in 1751 (Section 2 of {cite}`Pak2015`), and Segner proved their recurrence in a
-paper that was printed in 1761 {cite:p}`Segner1761`. More is said on the pages about [derangements](#sec-derangements),
-[Stirling numbers](#sec-stirling-numbers), and [Catalan numbers](#sec-catalan-numbers).
+paper that was printed in 1761 {cite:p}`Segner1761`. The theory of partitions of integers begins with Euler as well, whose paper on them was printed in
+1753 {cite:p}`Euler1753Partitione`. More is said on the pages about [derangements](#sec-derangements),
+[Stirling numbers](#sec-stirling-numbers), [Catalan numbers](#sec-catalan-numbers), and
+[partitions of integers](#sec-integer-partitions).
 
 The oldest theorem on graphs in this area is Euler's theorem on the bridges of Königsberg, printed in
 1741 {cite:p}`Euler1741`. It was proved completely by Hierholzer in 1873 {cite:p}`Hierholzer1873`. Trees
