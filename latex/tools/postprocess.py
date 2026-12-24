@@ -43,6 +43,7 @@ import re
 import shutil
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 from bs4 import BeautifulSoup
@@ -281,6 +282,7 @@ NOT_STATEMENTS = HEADINGS | {"Figure", "Table", "Equation", "Item"}
 TREE_SKIP = NOT_STATEMENTS | {"Remark", "Example"}
 LONGEST_LIST = 12  # longer lists of links after a statement end with a link to its tag page
 MAX_TREE = 120
+DRAW_LIMIT = 30 * 60  # seconds that Graphviz gets for one drawing (draw)
 
 
 def read_tags():
@@ -706,6 +708,22 @@ def page_foot(stem, main_text, works, changed):
     main_text.append(foot)
 
 
+def draw(dot, what, limit=DRAW_LIMIT):
+    """What Graphviz makes of the graph `dot`: the finished process, with the SVG in its
+    `stdout`. A drawing that is not ready after `limit` seconds ends the build with a message
+    that names it. A drawing that takes more than ten seconds is reported in the log."""
+    start = time.monotonic()
+    try:
+        drawn = subprocess.run(["dot", "-Tsvg"], input=dot, capture_output=True, text=True, encoding="utf-8",
+                               timeout=limit)
+    except subprocess.TimeoutExpired:
+        sys.exit(f"error: Graphviz had not finished {what} after {limit} seconds")
+    seconds = time.monotonic() - start
+    if seconds > 10:
+        print(f"Graphviz drew {what} in {seconds:.0f} seconds", flush=True)
+    return drawn
+
+
 def extract_dot():
     page = (SITE / "dep_graph_document.html").read_text(encoding="utf-8")
     m = re.search(r"renderDot\(`(.*?)`\)", page, re.S)
@@ -874,7 +892,7 @@ def proof_tree_svg(root, items, uses, cites, bib, name_of, tag_prefix="", bib_pr
         lines.append(f'"{u}" -> "{v}"{" [style=dashed]" if u.startswith("cite:") else ""};')
     lines.append("}")
     dot = "\n".join(lines)
-    drawn = subprocess.run(["dot", "-Tsvg"], input=dot, capture_output=True, text=True, encoding="utf-8")
+    drawn = draw(dot, f"the proof tree of {root}")
     if drawn.returncode != 0:
         print(f"warning: no proof tree for {root}: {drawn.stderr.strip()}", file=sys.stderr)
         return None
@@ -1763,8 +1781,7 @@ def main():
             here = u in rests_on_all(v)
             lines.append(f'"{u}" -> "{v}"{"" if here else " [style=dashed]"};')
         lines.append("}")
-        drawn = subprocess.run(["dot", "-Tsvg"], input="\n".join(lines), capture_output=True, text=True,
-                               encoding="utf-8")
+        drawn = draw("\n".join(lines), "the graph of the formalisations")
         if drawn.returncode == 0:
             nodes += frag(
                 '<h2>How the formalisations depend on each other</h2>'
@@ -1855,8 +1872,9 @@ def main():
         dot = re.sub(r'"([^"]+)"\s*\[label=[^\]]*\]', relabel, dot)
         dot = dot.replace("graph [bgcolor=transparent];",
                           "graph [bgcolor=transparent, rankdir=TB, nodesep=0.25, ranksep=0.45];")
-        svg = subprocess.run(["dot", "-Tsvg"], input=dot, capture_output=True, text=True, encoding="utf-8",
-                             check=True).stdout
+        drawn = draw(dot, "the dependency graph")
+        drawn.check_returncode()
+        svg = drawn.stdout
         svg = svg[svg.find("<svg"):]
         soup = copy.deepcopy(pages["index.html"])
         legend = "".join(f'<span><i style="background:{c}"></i>{k}</span>'
