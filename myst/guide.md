@@ -119,7 +119,7 @@ never do.
 
 ## The areas
 
-The pages of ModernMath lie in fifteen areas of MSC2020, which come in the
+The pages of ModernMath lie in seventeen areas of MSC2020, which come in the
 order of MSC2020. Each area opens with an introduction that describes its
 pages and fixes its conventions.
 
@@ -291,7 +291,11 @@ groups.
 [Algebraic topology](#sec-about-algebraic-topology) treats the Borsuk–Ulam theorem and its
 version for free actions of finite groups, equivariant CW complexes, infinite loop spaces
 and their maps to finite complexes, homotopy equivalences and contractible spaces, homotopy groups, with the
-contractibility of the unitary group of a Hilbert space, the fundamental groupoid, and simply connected spaces.
+contractibility of the unitary group of a Hilbert space, the fundamental groupoid, simply connected spaces, loop
+spaces, H-spaces, and the fundamental group of the circle with winding numbers.
+
+[Manifolds and cell complexes](#sec-about-manifolds-and-cell-complexes) treats covering maps, with the lifting of paths, homotopies,
+and maps, the action of the fundamental group on the fibres, the homotopy groups of covering spaces, and deck transformations.
 
 Each area can be read on its own, and their subjects meet. Many of the groups
 whose universal minimal flows are computed in Dynamical systems and ergodic
@@ -301,7 +305,7 @@ The pages on descriptive set theory rely on those on Polish groups for these
 groups and their actions, and study the orbit equivalence relations of the
 actions under Borel reducibility.
 
-Twenty-nine other areas of MSC2020 open with an introduction that lists the folders
+Twenty-eight other areas of MSC2020 open with an introduction that lists the folders
 and files of Mathlib on their subjects, by sub-area and subject:
 [Commutative
 algebra](#sec-about-commutative-algebra), [Algebraic

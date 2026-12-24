@@ -1,4 +1,5 @@
 ---
+subtitle: Mathematics Encyclopaedia
 description: A living encyclopaedia of modern mathematics, with linked definitions, theorems, proofs, and a subject index based on the Mathematics Subject Classification.
 thumbnail: ../images/modernmath/art/social-card.jpg
 # The map of the areas runs into the right margin (tools/site_map.py).
@@ -19,8 +20,7 @@ site:
 :class: mm-hero mm-hero-dark
 ```
 
-*A living, hypertextual encyclopaedia of modern mathematics. Editor:
-[LogicArtificialis](https://logicartificialis.org).*
+*Editor: [LogicArtificialis](https://logicartificialis.org).*
 
 % search-of-modernmath
 
@@ -67,7 +67,7 @@ flags, and the graphs, and describes each area.
 
 ModernMath is organised as a tree. Its root is this page. The children of the
 root are the areas of the Mathematics Subject Classification, MSC2020; the
-children of an area are its sub-areas, and theirs are its subjects. Fifteen areas
+children of an area are its sub-areas, and theirs are its subjects. Seventeen areas
 hold pages so far; they are listed above, under "Browse by subject", and
 the [guide](guide.md) describes them.
 Each page of ModernMath is placed under the subject of its primary MSC2020

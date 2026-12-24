@@ -145,6 +145,7 @@ formal/lean/
     Statements/<Area>/<Entry>.lean     the page's results stated (with sorry), reviewed by people
     Proofs/<Area>/<Entry>.lean         the same results, proved, word for word the same statements
   Extract.lean                       reads Mathlib and ModernMath for the site (extended)
+  scripts/                           the checks of the library (formal/README.md)
   comparator/<area>/<entry>.json     what `lake comparator` checks for the page: the proved theorems
 ```
 
@@ -229,9 +230,10 @@ ModernMath builds on Mathlib and Tau Ceti, not beside them.
   imports and the link move to Mathlib, as Tau Ceti itself adopts Mathlib's design and
   deletes its own when Mathlib's lands.
 * **The dependency on Mathlib.** `formal/lean/lakefile.toml` requires Mathlib at the commit pinned
-  in `formal/sources.yaml` (the two must stay equal), and `lake-manifest.json` records
-  the versions resolved. The workflows download Mathlib's compiled files
-  (`lake exe cache get`) instead of compiling Mathlib.
+  in `formal/sources.yaml` (the two must stay equal), and `lake-manifest.json`, which is
+  committed, records the versions resolved: the workflows build these, and
+  `formal/tools/check.py` fails when the three disagree. The workflows download Mathlib's
+  compiled files (`lake exe cache get`) instead of compiling Mathlib.
 * **Imports.** Each file imports only the Mathlib modules it needs, as Mathlib's own
   files do: a file proposed to Mathlib cannot `import Mathlib`, and narrow imports
   keep builds fast.
@@ -262,9 +264,11 @@ ModernMath builds on Mathlib and Tau Ceti, not beside them.
   Lean version are those of that Tau Ceti commit (recorded there as `mathlib` and
   `lean`), so that the two libraries are compiled against the same Mathlib.
   Files import individual Tau Ceti modules: Tau Ceti's root module re-exports
-  nothing, by design. Tau Ceti publishes no compiled files of its own, so the
-  workflows compile the Tau Ceti modules that are imported (with their own imports);
-  narrow imports keep this short.
+  nothing, by design. Tau Ceti publishes the compiled files of its dated snapshots, and
+  the pin is one of them, so the workflows download them (`lake cache get`, with the
+  service named in `lakefile.toml`). The job that issues the certificates does not: it
+  compiles the Tau Ceti modules that are imported (with their own imports), so that a
+  certificate rests on no compiled files but Mathlib's; narrow imports keep this short.
 * **Tau Ceti's code on the sites.** A statement linked to Tau Ceti shows its code like
   Mathlib's, with the file's notice ("The Tau Ceti contributors") and the Apache
   License; the formalisation page says that Tau Ceti is written by AI contributors.
@@ -276,9 +280,10 @@ ModernMath builds on Mathlib and Tau Ceti, not beside them.
 * **Moving to newer versions.** One pull request moves Tau Ceti (once it is imported)
   and Mathlib together: it chooses a Tau Ceti commit, takes the Mathlib commit and the
   Lean version from its manifest, changes them in `sources.yaml`, `lakefile.toml` and
-  `lean-toolchain`, runs `lake update`, rebuilds, repairs what the changes broke
-  (renamed declarations, changed statements), runs `locate.py` again for both
-  libraries, and reads again every link whose declaration changed (formal/README.md).
+  `lean-toolchain`, runs `lake update`, commits the new `lake-manifest.json`, rebuilds,
+  repairs what the changes broke (renamed declarations, changed statements), runs
+  `locate.py` again for both libraries, and reads again every link whose declaration
+  changed (formal/README.md).
   Certificates issued at the old commits become `stale` until the workflow issues new
   ones. Moving often, for instance every month, keeps each move small and keeps the
   code close to what Mathlib would accept.
@@ -308,8 +313,9 @@ line:
 * **Mathlib's standards**: its naming conventions, style guide and documentation
   guidelines; a docstring for every definition and main theorem; statements in the
   generality that is natural for them, since Mathlib prefers the general form; no
-  `sorry` and no added axioms in proved code. The workflow runs Mathlib's linters on
-  the library, so that a file needs no rewriting for style when it is proposed.
+  `sorry` and no added axioms in proved code. The workflow runs Mathlib's linters and Tau
+  Ceti's audits on the library (formal/README.md, "The checks of the Lean code"), so that a
+  file needs no rewriting for style when it is proposed.
 * **The layout for upstreaming**: `ForMathlib/`, above, mirrors Mathlib's folders and
   depends only on Mathlib, so that a file moves to Mathlib without changes to its
   imports.
@@ -653,7 +659,8 @@ rendered by a small widget on both sites.
    their own.
 6. **Mathlib's standards.** Every Lean file has Mathlib's copyright header and a module
    docstring, and follows Mathlib's naming conventions, style and documentation
-   guidelines; the workflow runs Mathlib's linters. What may go to Mathlib lives in
+   guidelines; the workflow runs Mathlib's linters and Tau Ceti's audits, and warnings are
+   errors. What may go to Mathlib lives in
    `ForMathlib/` and depends only on Mathlib.
 7. **Mathlib first, then Tau Ceti.** Lean code and links come from Mathlib when it has
    them, otherwise from Tau Ceti; only what neither has is written for ModernMath.

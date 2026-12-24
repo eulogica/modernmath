@@ -240,9 +240,10 @@ spaces up to homotopy equivalence. In 1935 Hurewicz started his work on homotopy
 remark that the set of the continuous maps $X\to Y$ should itself be seen as a topological space.
 Its components are, in the most important cases, the classes of maps that can be deformed into one
 another, which he calls Brouwer's classes (p. 112 of {cite}`Hurewicz1935`). This is the point of
-view of {prf:ref}`prop-homotopies-paths-of-maps`. For compact metrizable $X$ of finite dimension
-and connected, locally contractible $Y$, Hurewicz states that the space of maps is locally
-contractible, so that its components are path-connected (Section 1 of {cite}`Hurewicz1935`).
+view of {prf:ref}`prop-homotopies-paths-of-maps`. For metrizable separable spaces $X$ and $Y$ such
+that $X$ is compact and of finite dimension and $Y$ is connected and locally contractible,
+Hurewicz states that the space of maps is locally contractible, so that its components are
+path-connected (Section 1 of {cite}`Hurewicz1935`).
 
 The homotopy type was defined by Hurewicz in 1936, for compact spaces and with the definition that
 is used here (Section 7 of {cite}`Hurewicz1936`). He noted that all contractible spaces have the

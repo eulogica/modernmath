@@ -3,17 +3,22 @@ an allowed match and a check date, and every linked declaration was located at t
 pinned commit (formal/data/), or, for ModernMath's own code, exists in formal/lean; and
 every record of formal/upstream.yaml names a file or declaration of formal/lean, a stage,
 and a link where the stage needs one; and ModernMath holds no copy of another library's
-code (copy_problems); and no note shows raw TeX to readers (raw_tex). Run by the build
-workflow.
+code (copy_problems); and no note shows raw TeX to readers (raw_tex); and the files of
+formal/lean/ModernMath keep the rules of lean_guards.py on options, metaprogramming and
+imports, and its Lake project has the pins of formal/sources.yaml (pin_problems). Run by
+the build workflow.
 
     python3 formal/tools/check.py
 """
+import json
 import re
 import sys
+import tomllib
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import formal  # noqa: E402
+import lean_guards  # noqa: E402
 import ledger  # noqa: E402
 
 sys.path.insert(0, str(formal.ROOT / "latex" / "tools"))
@@ -37,6 +42,27 @@ def copy_problems(data):
     if (formal.FORMAL / "vendor" / "mathlib").exists():
         out.append("formal/vendor/mathlib holds files copied from Mathlib: link to them at the "
                    "pinned commit instead (formal/README.md)")
+    return out
+
+
+def pin_problems(sources, lean=ledger.LEAN):
+    """Where the Lake project formal/lean pins other commits of Mathlib and Tau Ceti, or
+    another Lean, than sources.yaml. The workflows build what lake-manifest.json says, and
+    Lake only warns when it disagrees with lakefile.toml."""
+    out = []
+    required = tomllib.loads((lean / "lakefile.toml").read_text(encoding="utf-8"))["require"]
+    locked = json.loads((lean / "lake-manifest.json").read_text(encoding="utf-8"))["packages"]
+    for source, package in (("mathlib", "mathlib"), ("tauceti", "TauCeti")):
+        pin = sources[source]["commit"]
+        for name, packages in (("lakefile.toml", required), ("lake-manifest.json", locked)):
+            rev = next((p.get("rev") for p in packages if p["name"] == package), None)
+            if rev != pin:
+                out.append(f"formal/lean/{name} has {package} at {rev}, sources.yaml pins {pin}: "
+                           "change the pins together, then run lake update in formal/lean")
+    toolchain = (lean / "lean-toolchain").read_text(encoding="utf-8").strip()
+    if toolchain != sources["mathlib"]["lean"]:
+        out.append(f"formal/lean/lean-toolchain is {toolchain}, sources.yaml has "
+                   f"{sources['mathlib']['lean']}")
     return out
 
 
@@ -140,6 +166,8 @@ def main():
                     if d not in native_decls:
                         problems.append(f"{where}: {d} is not a declaration of formal/lean/ModernMath")
     problems += upstream_problems(native)
+    problems += lean_guards.problems()
+    problems += pin_problems(sources)
     for p in problems:
         print(p)
     if problems:
