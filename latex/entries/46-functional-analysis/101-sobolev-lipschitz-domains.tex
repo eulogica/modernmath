@@ -1,7 +1,7 @@
 \section{Sobolev spaces on Lipschitz domains}\label{sec:sobolev-lipschitz-domains}
 
 The Poincaré inequality, the Sobolev inequalities, and the compact embeddings of Pages~\ref{sec:sobolev-spaces}, \ref{sec:sobolev-inequalities}, and~\ref{sec:morrey-inequality} hold for the functions in $W^{1,p}_0(\Omega)$ on every bounded open set $\Omega$, because these
-functions extend by zero to $\mathbb{R}^n$. For the functions in $W^{1,p}(\Omega)$, whose boundary values are arbitrary, the corresponding statements fail on some bounded open sets. They hold if $\Omega$ is bounded and its boundary is locally the graph of a Lipschitz function. The reason is
+functions extend by zero to $\mathbb{R}^n$. For the functions in $W^{1,p}(\Omega)$, whose boundary values are arbitrary, the corresponding statements fail on some bounded open sets. They hold if $\Omega$ is bounded and, near each of its boundary points, is the region on one side of the graph of a Lipschitz function; for the Poincaré inequality, in which a mean value is subtracted, $\Omega$ must also be connected. The reason is
 that every function in $W^{1,p}(\Omega)$ is then the restriction of a function in $W^{1,p}(\mathbb{R}^n)$, and the extension can be chosen by a bounded linear operator.
 
 This page contains:
@@ -21,7 +21,7 @@ definition of weak derivatives shows that $u\circ T$ is weakly differentiable on
 
 \begin{definition}[Lipschitz domain]\label{def:lipschitz-domain}
 \uses{def:lipschitz-map}
-\origin{\cite[no.~1, p.~285]{Gagliardo1957}; \cite[Definition~2.4]{LambertiProvenzano2020}; see also \cite[Section~6.2]{GilbargTrudinger2001}}
+\origin{\cite[no.~1, p.~285]{Gagliardo1957} (for bounded sets); \cite[Definition~2.4]{LambertiProvenzano2020} (for bounded connected sets); see also \cite[Section~6.2]{GilbargTrudinger2001}}
 Let $U\subseteq\mathbb{R}^n$ be an open set and $a\in\partial U$. A \emph{Lipschitz chart} of $U$ at $a$ consists of a rigid motion $T$ with $T(0)=a$, a $K$-Lipschitz function $\gamma\colon\mathbb{R}^{n-1}\to\mathbb{R}$ with $\gamma(0)=0$, and numbers $r,h>0$ with $Kr<h$, such that
 \[
 \begin{aligned}
@@ -47,6 +47,7 @@ Let $U$ be a Lipschitz domain in $\mathbb{R}^n$.
 \end{proposition}
 
 \begin{proof}
+\uses{prop:locally-connected-criteria}
 (1) As $\gamma$ is continuous, the points $x\in Z$ with $x_n>\gamma(x')$ and those with $x_n<\gamma(x')$ form two open sets. The first is contained in $T^{-1}(U)$, and the second is disjoint from it. A point $x\in Z$ with $x_n=\gamma(x')$ does not belong to $T^{-1}(U)$, and it is the limit of the points
 $x+te_n$ of $T^{-1}(U)$ for $t\downarrow0$.
 
@@ -57,7 +58,7 @@ $\overline U$ and that $\partial U\subseteq\partial V$. Conversely $\partial V=\
 with $c=|\{x\in B(0,1):x_n>K|x'|\}|>0$.
 
 (4) The cylinders of the charts are open, so finitely many of them cover the compact set $\partial U$. Let $N=T(Z)$ be the cylinder of a Lipschitz chart. We show that $U\cap N$ is connected. For $|x'|<r$ we have $|\gamma(x')|\le Kr<h$. Two points of $T^{-1}(U)\cap Z$ are joined by vertical segments in this
-set to points of the same height $t$ with $Kr<t<h$, and these are joined by a horizontal segment in it. Now let $C$ be a connected component of $U$. We may assume that $U$ is not connected. The components of an open subset of $\mathbb{R}^n$ are open, and so $C$ is open, not empty, and different from $\mathbb{R}^n$. Hence $C$ has a
+set to points of the same height $t$ with $Kr<t<h$, and these are joined by a horizontal segment in it. Now let $C$ be a connected component of $U$. We may assume that $U$ is not connected. The components of an open subset of $\mathbb{R}^n$ are open (Proposition~\ref{prop:locally-connected-criteria}), and so $C$ is open, not empty, and different from $\mathbb{R}^n$. Hence $C$ has a
 boundary point $a$. If $a$ belonged to $U$, the component of $U$ that contains $a$ would be open and would meet $C$, so it would be equal to $C$, but $a\notin C$ because $C$ is open. So $a\in\partial U$, and $a$ belongs to one of the finitely many cylinders $N$. This $N$ meets $C$, and $C$ contains the connected set
 $U\cap N$. As different components are disjoint, there are at most as many components as cylinders.
 \end{proof}
@@ -78,7 +79,7 @@ Lipschitz domain. For the gradient of $\gamma$ is bounded on $\{|x'|<r/2\}$, so 
 \end{example}
 
 \begin{example}[Open sets that are not Lipschitz domains]\label{ex:not-lipschitz-domains}
-\uses{def:lipschitz-domain, prop:lipschitz-domain-properties, def:sobolev-space, prop:weak-derivative-properties}
+\uses{def:lipschitz-domain, prop:lipschitz-domain-properties, def:sobolev-space, thm:sobolev-space-banach, prop:weak-derivative-properties}
 Let $n=2$.
 \begin{enumerate}
 \item Let $D=B(0,1)\setminus([0,1)\times\{0\})$ be the \emph{slit disc}. The interior of its closure is $B(0,1)$, so $D$ is not a Lipschitz domain by Proposition~\ref{prop:lipschitz-domain-properties}(2). Let $\eta$ be an infinitely differentiable function on $\mathbb{R}$ with $\eta(t)=0$ for $t\le\frac14$ and $\eta(t)=1$ for
@@ -87,7 +88,7 @@ function $v\in W^{1,1}(B(0,1))$. Suppose that it is, and let $\varphi\ge0$ be a 
 \[
 0=-\int_{B(0,1)}\varphi\,\partial_2v\,dx=\int_{B(0,1)}v\,\partial_2\varphi\,dx=-2\int_{\mathbb{R}}\varphi(x_1,0)\,dx_1<0,
 \]
-a contradiction. So for no $p$ is $u$ the restriction to $D$ of a function in $W^{1,p}(\mathbb{R}^2)$. Moreover $u$ is not a limit in $W^{1,p}(D)$ of restrictions of test functions $\varphi_k$ on $\mathbb{R}^2$. For $B(0,1)\setminus D$ is a null set, so such a sequence $(\varphi_k)$ would converge in $W^{1,p}(B(0,1))$ to a function that is equal to $u$
+a contradiction. So for no $p$ is $u$ the restriction to $D$ of a function in $W^{1,p}(\mathbb{R}^2)$. Moreover $u$ is not a limit in $W^{1,p}(D)$ of restrictions of test functions $\varphi_k$ on $\mathbb{R}^2$. For $B(0,1)\setminus D$ is a null set, so such a sequence $(\varphi_k)$ would converge in the Banach space $W^{1,p}(B(0,1))$ (Theorem~\ref{thm:sobolev-space-banach}) to a function that is equal to $u$
 almost everywhere.
 \item Let $U=\{x\in\mathbb{R}^2:x_2>\sqrt{|x_1|}\}$. The boundary of $U$ is the graph of a continuous function. But
 \[
@@ -111,7 +112,7 @@ On a bounded Lipschitz domain in the plane the functions in $W^{1,2}$ belong to 
 
 \begin{lemma}[Smooth partitions of unity]\label{lem:smooth-partition-of-unity}
 \uses{def:compact-space}
-\origin{\cite[Lemma~9.3]{Brezis2011}}
+\origin{\cite[Lemma~9.3]{Brezis2011} (without proof)}
 Let $L\subseteq\mathbb{R}^n$ be a compact set and $N_1,\dots,N_m\subseteq\mathbb{R}^n$ open sets with $L\subseteq N_1\cup\dots\cup N_m$. There are test functions $\zeta_1,\dots,\zeta_m$ on $\mathbb{R}^n$ with values in $[0,1]$ such that $\zeta_j$ is a test function on $N_j$ for every $j$, $\sum_j\zeta_j\le1$ on $\mathbb{R}^n$, and $\sum_j\zeta_j=1$ on a neighbourhood of $L$.
 \end{lemma}
 
@@ -145,7 +146,7 @@ which is the claim, as the extended functions vanish on $U\setminus N$.
 
 \begin{lemma}[Flattening of a graph]\label{lem:graph-flattening}
 \uses{def:sobolev-space, def:lipschitz-map}
-\origin{\cite[p.~287]{Gagliardo1957} (for bi-Lipschitz maps, without proof)}
+\origin{\cite[(7.19) and Problem~7.5]{GilbargTrudinger2001} (the formulas, for locally bi-Lipschitz maps, as an exercise); \cite[Proposition~9.6]{Brezis2011} (for maps of class $C^1$); \cite[p.~287]{Gagliardo1957} (for bi-Lipschitz maps and $p<\infty$, without the formulas and without proof)}
 Let $\gamma\colon\mathbb{R}^{n-1}\to\mathbb{R}$ be a $K$-Lipschitz function and $\Phi(x)=(x',x_n+\gamma(x'))$. Then $\Phi$ is a homeomorphism of $\mathbb{R}^n$ that preserves Lebesgue measure, and it maps $H$ onto $\{x\in\mathbb{R}^n:x_n>\gamma(x')\}$. Let $U\subseteq\mathbb{R}^n$ be open and $1\le p\le\infty$. The map $u\mapsto u\circ\Phi$ is a
 linear bijection of $W^{1,p}(\Phi(U))$ onto $W^{1,p}(U)$, and for $u\in W^{1,p}(\Phi(U))$ we have
 \[
@@ -177,7 +178,7 @@ This proves the formulas. They give $|\nabla(u\circ\Phi)|\le|\nabla u|\circ\Phi+
 
 \begin{lemma}[Extension by reflection]\label{lem:reflection-extension}
 \uses{def:sobolev-space}
-\origin{\cite[Lemma~9.2 and p.~275]{Brezis2011}; \cite[Section~7.12, p.~170]{GilbargTrudinger2001}}
+\origin{\cite[Lemma~9.2 and p.~275]{Brezis2011}; \cite[(7.56), p.~170]{GilbargTrudinger2001} (for $p<\infty$)}
 Let $1\le p\le\infty$. For a function $u$ on $H$ let $Ru$ be the function on $\mathbb{R}^n$ with $(Ru)(x)=u(x',|x_n|)$ for $x_n\ne0$. If $u\in W^{1,p}(H)$, then $Ru\in W^{1,p}(\mathbb{R}^n)$, with
 \[
 \partial_i(Ru)=R(\partial_iu)\quad(i<n),\qquad\partial_n(Ru)(x)=\operatorname{sgn}(x_n)\,R(\partial_nu)(x),
@@ -209,7 +210,7 @@ Let $i=n$. We have $\chi(x',0)=0$, so there is a constant $M$ with $|\chi(x)|\le
 
 \begin{theorem}[Extension of Sobolev functions]\label{thm:sobolev-extension}
 \uses{def:lipschitz-domain, def:sobolev-space}
-\origin{\cite[Theorem~7.25]{GilbargTrudinger2001}; \cite[Theorem~9.7]{Brezis2011} (for boundaries of class $C^1$)}
+\origin{\cite[Theorem~7.25]{GilbargTrudinger2001} (for connected $\Omega$ and $p<\infty$, without the $L^p$ estimate and item (3)); \cite[Theorem~9.7]{Brezis2011} (for boundaries of class $C^1$, without item (3)); \cite[Theorem~8.1]{DenyLions1954} (for $n\ge3$, $p=2$, and boundaries of class $C^1$)}
 Let $\Omega$ be a bounded Lipschitz domain, and let $W$ be an open set that contains $\overline\Omega$. There are a linear map $E\colon W^{1,1}(\Omega)\to W^{1,1}(\mathbb{R}^n)$, a compact set $L\subseteq W$, and a constant $C$ such that the following hold for all $u\in W^{1,1}(\Omega)$.
 \begin{enumerate}
 \item We have $Eu=u$ almost everywhere on $\Omega$ and $Eu=0$ almost everywhere on $\mathbb{R}^n\setminus L$.
@@ -246,7 +247,7 @@ compact subset $L_j$ of $Z_j$. So $v_j\circ\Phi_j$ extends to a continuous funct
 
 \begin{corollary}[Density of functions smooth up to the boundary]\label{cor:density-smooth-functions-lipschitz}
 \uses{def:lipschitz-domain, def:sobolev-space}
-\origin{\cite[Theorem~7.25]{GilbargTrudinger2001}; \cite[Corollary~9.8]{Brezis2011} (for boundaries of class $C^1$)}
+\origin{\cite[Theorem~7.25 and Problem~7.11]{GilbargTrudinger2001} (for connected $\Omega$); \cite[Corollary~9.8]{Brezis2011} (for boundaries of class $C^1$)}
 Let $\Omega$ be a bounded Lipschitz domain and $1\le p<\infty$. The restrictions to $\Omega$ of the test functions on $\mathbb{R}^n$ are dense in $W^{1,p}(\Omega)$.
 \end{corollary}
 
@@ -261,7 +262,7 @@ By Example~\ref{ex:not-lipschitz-domains}(1) the theorem and the corollary do no
 
 \begin{theorem}[Embeddings on Lipschitz domains]\label{thm:sobolev-embeddings-lipschitz}
 \uses{def:lipschitz-domain, def:sobolev-space, def:sobolev-conjugate-exponent, def:holder-map}
-\origin{\cite[Theorem~7.26]{GilbargTrudinger2001}; \cite[Corollary~9.14]{Brezis2011} (for boundaries of class $C^1$)}
+\origin{\cite[Theorem~7.26]{GilbargTrudinger2001} (for connected $\Omega$, $p\ne n$, and $p<\infty$); \cite[Corollary~9.14]{Brezis2011} (for boundaries of class $C^1$)}
 Let $\Omega$ be a bounded Lipschitz domain and $1\le p\le\infty$. There is a constant $C$ such that the following hold for all $u\in W^{1,p}(\Omega)$.
 \begin{enumerate}
 \item If $p<n$ and $1\le q\le p^*$, or if $p=n$ and $1\le q<\infty$, then $u\in L^q(\Omega)$ and $\|u\|_q\le C\,\|u\|_{1,p}$, where $C$ depends also on $q$.
@@ -274,14 +275,14 @@ In particular $W^{1,\infty}(\Omega)$ consists of the functions that are equal al
 \end{theorem}
 
 \begin{proof}
-\uses{thm:sobolev-extension, cor:sobolev-embeddings, thm:morrey-inequality, thm:sobolev-lipschitz, thm:lp-spaces}
-Let $E$ be the extension operator of Theorem~\ref{thm:sobolev-extension} with $W=\mathbb{R}^n$. (1) For $q\ge p$ the claim follows from Corollary~\ref{cor:sobolev-embeddings}(1), applied to $Eu$. For $q<p$ we use Hölder's inequality (Theorem~\ref{thm:lp-spaces}) and $|\Omega|<\infty$. (2) Apply Theorem~\ref{thm:morrey-inequality}(3) to $Eu$. The last claim follows from (2) for
+\uses{thm:sobolev-extension, cor:sobolev-embeddings, thm:sobolev-one-variable, thm:morrey-inequality, thm:sobolev-lipschitz, thm:lp-spaces}
+Let $E$ be the extension operator of Theorem~\ref{thm:sobolev-extension} with $W=\mathbb{R}^n$. (1) For $n=p=1$ Theorem~\ref{thm:sobolev-one-variable}(3) with $I=\mathbb{R}$ and $\ell=1$ gives $|Eu|\le2\,\|Eu\|_{1,1}$ almost everywhere, and the claim follows because $|\Omega|<\infty$. Let $n\ge2$. For $q\ge p$ the claim follows from Corollary~\ref{cor:sobolev-embeddings}(1), applied to $Eu$. For $q<p$ we use Hölder's inequality (Theorem~\ref{thm:lp-spaces}) and $|\Omega|<\infty$. (2) Apply Theorem~\ref{thm:morrey-inequality}(3) to $Eu$. The last claim follows from (2) for
 $p=\infty$ and from Theorem~\ref{thm:sobolev-lipschitz}(2), because a Lipschitz function on a bounded set is bounded.
 \end{proof}
 
 \begin{theorem}[Compact embeddings on Lipschitz domains]\label{thm:rellich-kondrachov-lipschitz}
 \uses{def:lipschitz-domain, def:sobolev-space, def:sobolev-conjugate-exponent, def:compact-operator}
-\origin{\cite[Theorem~7.26]{GilbargTrudinger2001}; \cite[Theorem~9.16]{Brezis2011} (for boundaries of class $C^1$)}
+\origin{\cite[Theorem~7.26]{GilbargTrudinger2001} (for connected $\Omega$, $p\ne n$, and $p<\infty$); \cite[Theorem~9.16]{Brezis2011} (for boundaries of class $C^1$, without the last claim of (2))}
 Let $\Omega$ be a bounded Lipschitz domain and $1\le p\le\infty$.
 \begin{enumerate}
 \item If $p<n$ and $1\le q<p^*$, or if $p\ge n$ and $1\le q<\infty$, then the inclusion of $W^{1,p}(\Omega)$ in $L^q(\Omega)$ is a compact operator.
@@ -294,10 +295,11 @@ In particular the inclusion of $W^{1,p}(\Omega)$ in $L^p(\Omega)$ is a compact o
 \end{theorem}
 
 \begin{proof}
-\uses{thm:sobolev-extension, prop:sobolev-zero-boundary, thm:sobolev-compact-embeddings, cor:morrey-compact-embedding, thm:sobolev-embeddings-lipschitz}
+\uses{thm:sobolev-extension, prop:sobolev-zero-boundary, thm:sobolev-compact-embeddings, thm:rellich-kondrachov, thm:sobolev-one-variable, cor:morrey-compact-embedding, thm:sobolev-embeddings-lipschitz}
 Let $W$ be an open ball that contains $\overline\Omega$, and let $E$ be the extension operator of Theorem~\ref{thm:sobolev-extension} for $W$. Let $p<\infty$. By Proposition~\ref{prop:sobolev-zero-boundary}(2) the restriction to $W$ of $Eu$ belongs to $W^{1,p}_0(W)$, so $E$ gives a bounded linear operator $W^{1,p}(\Omega)\to W^{1,p}_0(W)$.
 
-For $p\le n$ item (1) follows from Theorem~\ref{thm:sobolev-compact-embeddings} for $W$, because the restriction to $\Omega$ is a bounded operator $L^q(W)\to L^q(\Omega)$. Let $p>n$. If $p<\infty$, the first claim of (2) follows from Corollary~\ref{cor:morrey-compact-embedding} for $W$. If $p=\infty$, it follows from the case $p=n+1$, as $\Omega$ is bounded.
+For $p\le n$ and $n\ge2$ item (1) follows from Theorem~\ref{thm:sobolev-compact-embeddings} for $W$, because the restriction to $\Omega$ is a bounded operator $L^q(W)\to L^q(\Omega)$. Let $n=p=1$, and let $(u_k)$ be a bounded sequence in $W^{1,1}(\Omega)$. By Theorem~\ref{thm:rellich-kondrachov} for $W$ a subsequence of $(Eu_k)$ converges in $L^1(W)$ to a function $v$. By
+Theorem~\ref{thm:sobolev-one-variable}(3) the functions $|Eu_k|$ have a common bound $M$, so $|v|\le M$ almost everywhere, and $\|u_k-v\|_q^q\le(2M)^{q-1}\,\|u_k-v\|_1$ on $\Omega$. So the subsequence converges in $L^q(\Omega)$. Let $p>n$. If $p<\infty$, the first claim of (2) follows from Corollary~\ref{cor:morrey-compact-embedding} for $W$. If $p=\infty$, it follows from the case $p=n+1$, as $\Omega$ is bounded.
 Uniform convergence on $\Omega$ implies convergence in $L^q(\Omega)$ for all $q$, so (1) holds for $p>n$ too.
 
 For the second claim of (2) let $\alpha=1-n/p$ and $w_k=u_k-u$, and let $M$ be a bound of the norms $\|u_k\|_{1,p}$. By Theorem~\ref{thm:sobolev-embeddings-lipschitz}(2) we have $|u_k(x)-u_k(y)|\le CM|x-y|^\alpha$, and the same holds for the limit $u$. Therefore
@@ -312,7 +314,7 @@ The last claim is contained in (1) for $p<\infty$, because $p<p^*$ for $p<n$, an
 
 \begin{theorem}[Poincaré--Wirtinger inequality on Lipschitz domains]\label{thm:poincare-wirtinger-lipschitz}
 \uses{def:lipschitz-domain, def:sobolev-space, def:connected-space}
-\origin{\cite[Chapter~9, Comments, Item~A]{Brezis2011} (for boundaries of class $C^1$ and $S=\Omega$); see also \cite[Theorems~5.3 and~6.1]{DenyLions1954}}
+\origin{\cite[Chapter~9, Comments, 3.A, p.~312]{Brezis2011} (for boundaries of class $C^1$ and $S=\Omega$, without proof); \cite[Problem~7.12]{GilbargTrudinger2001} (for $p<n$ and $S=\Omega$, as an exercise); see also \cite[Theorems~5.3 and~6.1]{DenyLions1954}}
 Let $\Omega$ be a bounded connected Lipschitz domain, let $S\subseteq\Omega$ be a measurable set with $|S|>0$, and let $1\le p\le\infty$. There is a constant $C$ such that
 \[
 \|u-u_S\|_p\le C\,\|\nabla u\|_p\qquad\text{for all }u\in W^{1,p}(\Omega),\text{ where }u_S=\frac1{|S|}\int_Su\,dx.
@@ -320,9 +322,9 @@ Let $\Omega$ be a bounded connected Lipschitz domain, let $S\subseteq\Omega$ be 
 \end{theorem}
 
 \begin{proof}
-\uses{thm:rellich-kondrachov-lipschitz, prop:weak-derivative-properties, cor:zero-weak-gradient}
+\uses{thm:rellich-kondrachov-lipschitz, thm:lp-spaces, prop:weak-derivative-properties, cor:zero-weak-gradient}
 Suppose that there is no such constant. Then there are functions $v_k\in W^{1,p}(\Omega)$ for $k\ge1$ with $(v_k)_S=0$, $\|v_k\|_p=1$, and $\|\nabla v_k\|_p\le\frac1k$: we subtract from a function its mean over $S$ and divide by the norm. By Theorem~\ref{thm:rellich-kondrachov-lipschitz} we may pass to a subsequence that converges in $L^p(\Omega)$ to a
-function $v$. Then $\|v\|_p=1$. As $\Omega$ is bounded, the sequence converges in $L^1(\Omega)$ too, so $v_S=0$. By Proposition~\ref{prop:weak-derivative-properties}(4) the function $v$ is weakly differentiable with $\nabla v=0$, and so it is equal to a constant almost everywhere (Corollary~\ref{cor:zero-weak-gradient}). As $v_S=0$, this constant is $0$, which
+function $v$. Then $\|v\|_p=1$. As $\Omega$ is bounded, the sequence converges in $L^1(\Omega)$ too, by Hölder's inequality (Theorem~\ref{thm:lp-spaces}), so $v_S=0$. By Proposition~\ref{prop:weak-derivative-properties}(4) the function $v$ is weakly differentiable with $\nabla v=0$, and so it is equal to a constant almost everywhere (Corollary~\ref{cor:zero-weak-gradient}). As $v_S=0$, this constant is $0$, which
 contradicts $\|v\|_p=1$.
 \end{proof}
 
@@ -349,18 +351,18 @@ $c\in\mathbb{R}$ one of the numbers $|c|$ and $|1-c|$ is at least $\frac12$, so 
 \]
 tends to $\infty$ for $k\to\infty$.
 
-So $\Omega$ is not a Lipschitz domain. The proof of Theorem~\ref{thm:poincare-wirtinger-lipschitz} uses only that $\Omega$ is bounded and connected and that the inclusion of $W^{1,p}(\Omega)$ in $L^p(\Omega)$ is a compact operator. So this inclusion is not compact for the set $\Omega$ considered here.
+So $\Omega$ is not a Lipschitz domain. The proof of Theorem~\ref{thm:poincare-wirtinger-lipschitz} uses only that $\Omega$ is bounded and connected and that the inclusion of $W^{1,p}(\Omega)$ in $L^p(\Omega)$ is a compact operator. So for $1\le p<\infty$ this inclusion is not compact for the set $\Omega$ considered here.
 \end{example}
 
 \history
 
-Rellich proved his theorem on convergence in mean in 1930 for functions on plane domains bounded by finitely many piecewise smooth curves without cusps \cite{Rellich1930}. In 1954 Deny and Lions asked for which connected open sets $\Omega$ every distribution whose first derivatives belong to $L^2(\Omega)$ belongs to $L^2(\Omega)$ itself. They called the sets
-of finite measure with this property Nikodym sets, they characterised them by the inequality of Theorem~\ref{thm:poincare-wirtinger-lipschitz} for $p=2$ and $S=\Omega$, which they named after Poincaré, and they proved, by an argument that they adapted from Sobolev, that bounded connected open sets with a cone condition have a stronger property if $n\ge3$. They
-remarked that the answer to the question can be negative, and they referred for this to the book of Courant and Hilbert and to a paper of Nikodym \cite{DenyLions1954}.
+Rellich proved his theorem on convergence in mean in 1930 for functions on plane domains bounded by finitely many piecewise smooth curves without cusps \cite{Rellich1930}. In 1954 Deny and Lions asked, for $n\ge3$, for which open sets $\Omega$ every distribution whose first derivatives belong to $L^2(\Omega)$ belongs to $L^q(\Omega)$, where $1/q=1/2-1/n$, if one may subtract a constant when $\Omega$ has infinite measure.
+They remarked that the answer can be negative, and they referred for this to the book of Courant and Hilbert and to a paper of Nikodym. The connected open sets of finite measure for which these distributions belong to $L^2(\Omega)$ they called Nikodym sets. They characterised them by the inequality of Theorem~\ref{thm:poincare-wirtinger-lipschitz} for $p=2$ and $S=\Omega$, which they named after Poincaré, and they proved, by an argument that they adapted from Sobolev, that for bounded connected open sets with a cone condition the answer to their question is positive. For connected open sets with this property and with a
+boundary of class $C^1$ they constructed an extension operator by reflection \cite{DenyLions1954}.
 
 In 1957 Gagliardo considered bounded open sets whose boundary is the graph of a Lipschitz function near each of its points, and he used, as a known fact, that bi-Lipschitz maps carry Sobolev functions to Sobolev functions \cite{Gagliardo1957}. In the survey of Lamberti and Provenzano the definition is given with finitely many cuboids in the place of the cylinders
 \cite{LambertiProvenzano2020}. Gilbarg and Trudinger define domains of class $C^{0,1}$ by the condition that the boundary can be flattened locally by bi-Lipschitz maps, and they remark that this holds if the boundary is locally the graph of a Lipschitz function. For these domains they prove the extension theorem, and they deduce the embeddings from
-it; for domains with a smoother boundary they treat derivatives of higher order in the same way \cite{GilbargTrudinger2001}. Brezis proves the extension theorem, the density theorem, and the embeddings for boundaries of class $C^1$, and he states the Poincaré--Wirtinger inequality for them \cite{Brezis2011}.
+it; they prove the extension theorem also for derivatives of higher order, on domains with a smoother boundary, and they get the embeddings of higher order by iteration \cite{GilbargTrudinger2001}. Brezis proves the extension theorem, the density theorem, and the embeddings for boundaries of class $C^1$, and he states the Poincaré--Wirtinger inequality for them \cite{Brezis2011}.
 
 The proof of the extension theorem on this page is that of these two books, with a partition of unity, flattening, and reflection. As the boundary is a graph, it can be flattened by a map that preserves Lebesgue measure, and this makes the change of variables elementary.
 

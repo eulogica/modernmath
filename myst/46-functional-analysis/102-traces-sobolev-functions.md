@@ -2,7 +2,7 @@
 # Traces of Sobolev functions
 
 A function in $W^{1,p}(\Omega)$ is defined up to equality almost everywhere, and the boundary of a Lipschitz domain is a null set. So the values of such a function on the boundary are not given by a restriction. But for $1\le p<\infty$ and a bounded Lipschitz domain $\Omega$ the $L^p$ norm of the boundary values of a smooth function is
-bounded by its norm in $W^{1,p}(\Omega)$. Hence the restriction of smooth functions to $\partial\Omega$ extends to a bounded linear operator on $W^{1,p}(\Omega)$, whose values are the traces. The functions with trace zero are those in $W^{1,p}_0(\Omega)$. So the boundary condition of the Dirichlet problem ([](#sec-dirichlet-problem))
+at most a constant times its norm in $W^{1,p}(\Omega)$. Hence the restriction of smooth functions to $\partial\Omega$ extends to a bounded linear operator on $W^{1,p}(\Omega)$, whose values are the traces. The functions with trace zero are those in $W^{1,p}_0(\Omega)$. So the boundary condition of the Dirichlet problem ([](#sec-dirichlet-problem))
 is a condition on traces.
 
 This page contains:
@@ -50,7 +50,7 @@ If $1<p<\infty$, these formulas hold also with a function $v\in W^{1,p'}(H)$ in 
 
 :::{prf:proof}
 The restrictions to $H$ of the test functions on $\mathbb{R}^n$ are dense in $W^{1,p}(H)$. For if $u\in W^{1,p}(H)$, the reflection $Ru\in W^{1,p}(\mathbb{R}^n)$ of {prf:ref}`lem-reflection-extension` is a limit in $W^{1,p}(\mathbb{R}^n)$ of test functions ({prf:ref}`prop-sobolev-zero-boundary`(3)), and $Ru=u$ on $H$. The right-hand side of the inequality
-in {prf:ref}`lem-half-space-trace-inequality` is at most $(p-1)\|\varphi\|_{1,p}^p+\|\varphi\|_{1,p}^p=p\,\|\varphi\|_{1,p}^p$, with the norm of $W^{1,p}(H)$. So $\varphi\mapsto\varphi(\cdot,0)$ is well defined on the restrictions and extends to $W^{1,p}(H)$ in exactly one way as a bounded operator, and this has norm at most $p^{1/p}$.
+in {prf:ref}`lem-half-space-trace-inequality` is at most $(p-1)\|\varphi\|_{1,p}^p+\|\varphi\|_{1,p}^p=p\,\|\varphi\|_{1,p}^p$, with the norm of $W^{1,p}(H)$. So $\varphi\mapsto\varphi(\cdot,0)$ is well defined on the restrictions and extends to $W^{1,p}(H)$ in exactly one way as a bounded operator, because $L^p(\mathbb{R}^{n-1})$ is complete ({prf:ref}`thm-lp-spaces`), and this has norm at most $p^{1/p}$.
 
 For two test functions $\varphi$ and $\psi$ on $\mathbb{R}^n$ the fundamental theorem of calculus on the lines parallel to the $i$-th axis gives
 $$
@@ -124,10 +124,10 @@ $$
 and this is $(*)$, because $A$ is orthogonal.
 
 *Uniqueness.* Let $N$ be any open set, and let $(\sigma,\nu)$ and $(\sigma',\nu')$ be pairs of a Borel measure on $\partial\Omega\cap N$ that is finite on compact sets and a Borel map to the unit sphere such that the divergence formula holds for all $F$ with compact support contained in $N$. Then $\int F\cdot\nu\,d\sigma=\int F\cdot\nu'\,d\sigma'$ for these $F$. By
-approximation ({prf:ref}`lem-mollification`) this holds for all continuous $F$ with compact support contained in $N$. Let $\lambda=\sigma+\sigma'$, and let $\varrho$ and $\varrho'$ be the densities of $\sigma$ and $\sigma'$ with respect to $\lambda$. Then $\varrho\nu=\varrho'\nu'$ holds $\lambda$-almost everywhere. Taking norms we get $\varrho=\varrho'$ $\lambda$-almost
+approximation ({prf:ref}`lem-mollification`) this holds for all continuous $F$ with compact support contained in $N$. Let $\lambda=\sigma+\sigma'$, and let $\varrho$ and $\varrho'$ be the densities of $\sigma$ and $\sigma'$ with respect to $\lambda$, which exist by the Radon–Nikodým theorem. Then $\varrho\nu=\varrho'\nu'$ holds $\lambda$-almost everywhere. Taking norms we get $\varrho=\varrho'$ $\lambda$-almost
 everywhere, so $\sigma=\sigma'$, and $\nu=\nu'$ $\sigma$-almost everywhere.
 
-*Existence.* There are countably many Lipschitz charts whose cylinders $N_1,N_2,\dots$ cover $\partial\Omega$. By uniqueness the pairs $(\sigma_{N_j},\nu_{N_j})$ and $(\sigma_{N_k},\nu_{N_k})$ agree on $\partial\Omega\cap N_j\cap N_k$. So there is exactly one Borel measure $\sigma$ on $\partial\Omega$ whose restriction to every $\partial\Omega\cap N_j$ is $\sigma_{N_j}$, and there is a
+*Existence.* There are countably many Lipschitz charts whose cylinders $N_1,N_2,\dots$ cover $\partial\Omega$ ({prf:ref}`thm-second-countable-lindelof`). By uniqueness the pairs $(\sigma_{N_j},\nu_{N_j})$ and $(\sigma_{N_k},\nu_{N_k})$ agree on $\partial\Omega\cap N_j\cap N_k$. So there is exactly one Borel measure $\sigma$ on $\partial\Omega$ whose restriction to every $\partial\Omega\cap N_j$ is $\sigma_{N_j}$, and there is a
 Borel map $\nu$ that is equal to $\nu_{N_j}$ $\sigma$-almost everywhere on $\partial\Omega\cap N_j$ for every $j$. A compact subset of $\partial\Omega$ is covered by finitely many of the sets $N_j$, so $\sigma$ is finite on it. Let $F$ be continuously differentiable with compact support $M$. The compact set $M\cap\overline\Omega$ is covered by $\Omega$ and
 finitely many of the sets $N_j$, say $N_1,\dots,N_m$. Let $\zeta_0,\dots,\zeta_m$ be test functions as in {prf:ref}`lem-smooth-partition-of-unity` for this compact set and the open sets $\Omega,N_1,\dots,N_m$. On $\overline\Omega$ we have $F=\sum_j\zeta_jF$, and $\zeta_0F$ has compact support contained in $\Omega$, so $\int_\Omega\operatorname{div}(\zeta_0F)\,dx=0$. For $j\ge1$
 we apply $(*)$ to $\zeta_jF$. The sum of these equations is the divergence formula.
@@ -138,7 +138,7 @@ Finally, (1) follows from $(*)$ and the uniqueness on the cylinder of the chart,
 :::{prf:definition} Surface measure, outward unit normal
 :label: def-surface-measure
 
-Let $\Omega$ be a Lipschitz domain. The measure $\sigma$ of {prf:ref}`prop-surface-measure` is the *surface measure* of $\partial\Omega$, and $\nu(x)$ is the *outward unit normal* of $\Omega$ at $x\in\partial\Omega$. We write $L^p(\partial\Omega)$ for the space $L^p$ of the measure $\sigma$.
+Let $\Omega$ be a Lipschitz domain. The measure $\sigma$ of {prf:ref}`prop-surface-measure` is the *surface measure* of $\partial\Omega$, and the map $\nu$, which is determined $\sigma$-almost everywhere, is the *outward unit normal* of $\Omega$. We write $L^p(\partial\Omega)$ for the space $L^p$ of the measure $\sigma$.
 :::
 
 If $\Omega$ is bounded, then $\sigma(\partial\Omega)<\infty$. For $\Omega=H$ the surface measure is Lebesgue measure on $\mathbb{R}^{n-1}$, and $\nu=-e_n$. The surface measure is equal to the $(n-1)$-dimensional Hausdorff measure on $\partial\Omega$, if this is normalised so that it agrees with Lebesgue measure on $\mathbb{R}^{n-1}$; this follows from the area
@@ -171,7 +171,7 @@ c\int_{\partial\Omega}g\,d\sigma&\le\int_{\partial\Omega}gF\cdot\nu\,d\sigma=\in
 &\le M\int_\Omega\bigl((\varphi^2+\delta^2)^{p/2}+p\,(\varphi^2+\delta^2)^{(p-1)/2}\,|\nabla\varphi|\bigr)\,dx.
 \end{aligned}
 $$
-As $\Omega$ is bounded, we may let $\delta\to0$. With Hölder's inequality we get
+As $\Omega$ is bounded, we may let $\delta\to0$. With Hölder's inequality ({prf:ref}`thm-lp-spaces`) we get
 $$
 \begin{aligned}
 c\int_{\partial\Omega}|\varphi|^p\,d\sigma&\le M\int_\Omega\bigl(|\varphi|^p+p\,|\varphi|^{p-1}\,|\nabla\varphi|\bigr)\,dx\\
@@ -180,7 +180,7 @@ c\int_{\partial\Omega}|\varphi|^p\,d\sigma&\le M\int_\Omega\bigl(|\varphi|^p+p\,
 $$
 where the norms on the right are those of $\Omega$.
 
-*Conclusion.* By this inequality the restriction of $\varphi$ to $\partial\Omega$ depends only on the restriction of $\varphi$ to $\Omega$, and $\varphi\mapsto\varphi|_{\partial\Omega}$ is a bounded linear operator on a subspace of $W^{1,p}(\Omega)$, which is dense by {prf:ref}`cor-density-smooth-functions-lipschitz`. It extends in exactly one way to a bounded
+*Conclusion.* By this inequality the restriction of $\varphi$ to $\partial\Omega$ depends only on the restriction of $\varphi$ to $\Omega$, and $\varphi\mapsto\varphi|_{\partial\Omega}$ is a bounded linear operator on a subspace of $W^{1,p}(\Omega)$, which is dense by {prf:ref}`cor-density-smooth-functions-lipschitz`. As $L^p(\partial\Omega)$ is complete, it extends in exactly one way to a bounded
 linear operator on $W^{1,p}(\Omega)$.
 :::
 
@@ -220,7 +220,7 @@ $$
 :::
 
 :::{prf:proof}
-If $u$ is the restriction of a test function $\psi$ on $\mathbb{R}^n$, the first formula is the divergence formula ({prf:ref}`prop-surface-measure`) for $F=\psi\varphi e_i$. By Hölder's inequality and {prf:ref}`thm-trace-theorem` both sides are continuous in $u$ for the norm of $W^{1,p}(\Omega)$, so the first formula follows from {prf:ref}`cor-density-smooth-functions-lipschitz`. If $1<p<\infty$,
+If $u$ is the restriction of a test function $\psi$ on $\mathbb{R}^n$, the first formula is the divergence formula ({prf:ref}`prop-surface-measure`) for $F=\psi\varphi e_i$. By Hölder's inequality ({prf:ref}`thm-lp-spaces`) and {prf:ref}`thm-trace-theorem` both sides are continuous in $u$ for the norm of $W^{1,p}(\Omega)$, so the first formula follows from {prf:ref}`cor-density-smooth-functions-lipschitz`. If $1<p<\infty$,
 then $p'<\infty$, and we approximate $v$ in $W^{1,p'}(\Omega)$ by restrictions of test functions.
 :::
 
@@ -228,7 +228,7 @@ then $p'<\infty$, and we approximate $v$ in $W^{1,p'}(\Omega)$ by restrictions o
 :label: ex-trace-limits
 
 1. Functions in $L^p(\Omega)$ have no trace. Let $\Omega$ be a nonempty bounded Lipschitz domain, let $1\le p<\infty$, and let $u_k(x)=\max(0,1-k\operatorname{dist}(x,\partial\Omega))$ for $k\ge1$. This is a Lipschitz function with values in $[0,1]$ that is equal to $1$ on $\partial\Omega$. The measure of $\{x\in\Omega:\operatorname{dist}(x,\partial\Omega)<1/k\}$ tends to $0$,
-   so $\|u_k\|_p\to0$. But the norm of $Tu_k=1$ in $L^p(\partial\Omega)$ is $\sigma(\partial\Omega)^{1/p}>0$. So the trace operator does not extend to a continuous operator on $L^p(\Omega)$.
+   so $\|u_k\|_p\to0$. But the norm of $Tu_k=1$ in $L^p(\partial\Omega)$ is $\sigma(\partial\Omega)^{1/p}>0$ ({prf:ref}`prop-surface-measure`(2)). So the trace operator does not extend to a continuous operator on $L^p(\Omega)$.
 1. Traces need not be continuous or bounded. Let $n=2$, let $\Omega=B(0,1)$ be the unit disc, let $a\in\partial\Omega$, and let $u(x)=\log\log(4/|x-a|)$ for $x\in\Omega$. By {prf:ref}`ex-log-log-sobolev`(1) this function belongs to $W^{1,2}(B(a,1)\cap\Omega)$. Outside $B(a,\frac12)$ it is bounded with bounded derivatives, so $u\in W^{1,2}(\Omega)$. Let $\zeta$ be infinitely
    differentiable on $\mathbb{R}^2$ and equal to $0$ near $a$. The function $\zeta u$ is continuous on $\overline\Omega$, so $\zeta\,Tu=T(\zeta u)=\zeta u$ on $\partial\Omega$ by {prf:ref}`prop-trace-properties`. Hence $(Tu)(x)=\log\log(4/|x-a|)$ for almost all $x\in\partial\Omega$. This function is not bounded, and $u$ is not equal almost everywhere to a function on $\overline\Omega$
    that is continuous at $a$.
@@ -355,29 +355,37 @@ The proof uses only that $Tu=0$ $\sigma$-almost everywhere on $\Gamma$. So the i
 % history
 
 Hadamard showed in 1906 for the disc that a continuous function on the boundary need not be the
-boundary value of a function with a finite Dirichlet integral {cite:p}`Hadamard1906`. Gagliardo
-described in 1957 what was then known about the converse problem, to characterise the functions on
-the boundary that are traces of functions in $W^{1,p}(\Omega)$. For $p=2$ it had been solved by
-Aronszajn, by Slobodetskij and Babich, and by Prodi. For the other exponents there were sufficient
+boundary value of a function with a finite Dirichlet integral {cite:p}`Hadamard1906`. In 1954 Deny
+and Lions proved, for $p=2$, $n\ge3$, and boundaries of class $C^1$, that the restriction of
+continuous functions to the boundary extends to a continuous linear operator, whose values are
+locally integrable on the boundary with the exponent $2(n-1)/(n-2)$, and they stated that the
+functions with trace zero are the limits of test functions {cite:p}`DenyLions1954`.
+
+Gagliardo described in 1957 what was then known about the converse problem, to characterise the
+functions on the boundary that are traces of functions in $W^{1,p}(\Omega)$. For $p=2$ it had been
+solved by Aronszajn, by Slobodetskij and Babich, and by Prodi. For $p>1$ there were sufficient
 conditions and necessary conditions, by Miranda and by Nikol'skij, and Stampacchia had shown that
 the traces are integrable on the boundary. Gagliardo took it as known that the trace can be
 defined as a limit along suitable lines through the points of the boundary, or as the value of the
 continuous linear operator that restricts continuous functions to the boundary, and he referred
-for this to Morrey, Stampacchia, and Prodi and to a joint paper of Deny and Lions. He
-characterised the traces for $p>1$ by the summability of difference quotients, and he proved that
-for $p=1$ every integrable function on the boundary is a trace. His open sets are the bounded
-Lipschitz domains of this page {cite:p}`Gagliardo1957`.
+for this to Morrey, Stampacchia, and Prodi and to the paper of Deny and Lions. He characterised
+the traces for $p>1$ by the summability of difference quotients, and he proved that for $p=1$
+every integrable function on the boundary is a trace. His open sets are the bounded Lipschitz
+domains of this page {cite:p}`Gagliardo1957`.
 
 Showalter proves the trace theorem and the description of its kernel for $p=2$ and boundaries of
 class $C^1$, by flattening the boundary {cite:p}`Showalter1994`. In the survey of Lamberti and
 Provenzano both are stated for bounded domains with Lipschitz boundary and derivatives of all
-orders, with references to the book of Nečas for the proofs {cite:p}`LambertiProvenzano2020`.
-Brezis proves the trace inequality for the half-space, the criterion for continuous functions that
-vanish on the boundary, and the criterion by extension by zero, and he states the trace theorem
-and Green's formula without complete proofs {cite:p}`Brezis2011`. The chain rule is also in the
-book of Gilbarg and Trudinger {cite:p}`GilbargTrudinger2001`. In the proofs on this page the
-surface measure is defined by the divergence formula, and the trace inequality follows from this
-formula for a vector field that points out of the domain along the whole boundary.
+orders, with a reference to the book of Nečas for the proof of the first
+{cite:p}`LambertiProvenzano2020`. Brezis proves the trace inequality for the half-space, the
+criterion for continuous functions that vanish on the boundary, and the criterion by extension by
+zero, and he states the trace theorem and Green's formula without complete proofs
+{cite:p}`Brezis2011`. The chain rule is also in the book of Gilbarg and Trudinger
+{cite:p}`GilbargTrudinger2001`. Bauer, Pauly, and Schomburg state the Poincaré–Friedrichs
+inequality for $p=2$ and bounded domains in $\mathbb{R}^3$, as a consequence of the compact
+embedding {cite:p}`BauerPaulySchomburg2016`. In the proofs on this page the surface measure is
+defined by the divergence formula, and the trace inequality follows from this formula for a vector
+field that points out of the domain along the whole boundary.
 
 % formalisation-note
 

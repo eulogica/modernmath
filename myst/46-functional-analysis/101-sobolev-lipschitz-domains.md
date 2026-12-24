@@ -2,7 +2,7 @@
 # Sobolev spaces on Lipschitz domains
 
 The Poincaré inequality, the Sobolev inequalities, and the compact embeddings of [](#sec-sobolev-spaces), [](#sec-sobolev-inequalities), and [](#sec-morrey-inequality) hold for the functions in $W^{1,p}_0(\Omega)$ on every bounded open set $\Omega$, because these
-functions extend by zero to $\mathbb{R}^n$. For the functions in $W^{1,p}(\Omega)$, whose boundary values are arbitrary, the corresponding statements fail on some bounded open sets. They hold if $\Omega$ is bounded and its boundary is locally the graph of a Lipschitz function. The reason is
+functions extend by zero to $\mathbb{R}^n$. For the functions in $W^{1,p}(\Omega)$, whose boundary values are arbitrary, the corresponding statements fail on some bounded open sets. They hold if $\Omega$ is bounded and, near each of its boundary points, is the region on one side of the graph of a Lipschitz function; for the Poincaré inequality, in which a mean value is subtracted, $\Omega$ must also be connected. The reason is
 that every function in $W^{1,p}(\Omega)$ is then the restriction of a function in $W^{1,p}(\mathbb{R}^n)$, and the extension can be chosen by a bounded linear operator.
 
 This page contains:
@@ -57,7 +57,7 @@ $\overline U$ and that $\partial U\subseteq\partial V$. Conversely $\partial V=\
 with $c=|\{x\in B(0,1):x_n>K|x'|\}|>0$.
 
 (4) The cylinders of the charts are open, so finitely many of them cover the compact set $\partial U$. Let $N=T(Z)$ be the cylinder of a Lipschitz chart. We show that $U\cap N$ is connected. For $|x'|<r$ we have $|\gamma(x')|\le Kr<h$. Two points of $T^{-1}(U)\cap Z$ are joined by vertical segments in this
-set to points of the same height $t$ with $Kr<t<h$, and these are joined by a horizontal segment in it. Now let $C$ be a connected component of $U$. We may assume that $U$ is not connected. The components of an open subset of $\mathbb{R}^n$ are open, and so $C$ is open, not empty, and different from $\mathbb{R}^n$. Hence $C$ has a
+set to points of the same height $t$ with $Kr<t<h$, and these are joined by a horizontal segment in it. Now let $C$ be a connected component of $U$. We may assume that $U$ is not connected. The components of an open subset of $\mathbb{R}^n$ are open ({prf:ref}`prop-locally-connected-criteria`), and so $C$ is open, not empty, and different from $\mathbb{R}^n$. Hence $C$ has a
 boundary point $a$. If $a$ belonged to $U$, the component of $U$ that contains $a$ would be open and would meet $C$, so it would be equal to $C$, but $a\notin C$ because $C$ is open. So $a\in\partial U$, and $a$ belongs to one of the finitely many cylinders $N$. This $N$ meets $C$, and $C$ contains the connected set
 $U\cap N$. As different components are disjoint, there are at most as many components as cylinders.
 :::
@@ -88,7 +88,7 @@ Let $n=2$.
    $$
    0=-\int_{B(0,1)}\varphi\,\partial_2v\,dx=\int_{B(0,1)}v\,\partial_2\varphi\,dx=-2\int_{\mathbb{R}}\varphi(x_1,0)\,dx_1<0,
    $$
-   a contradiction. So for no $p$ is $u$ the restriction to $D$ of a function in $W^{1,p}(\mathbb{R}^2)$. Moreover $u$ is not a limit in $W^{1,p}(D)$ of restrictions of test functions $\varphi_k$ on $\mathbb{R}^2$. For $B(0,1)\setminus D$ is a null set, so such a sequence $(\varphi_k)$ would converge in $W^{1,p}(B(0,1))$ to a function that is equal to $u$
+   a contradiction. So for no $p$ is $u$ the restriction to $D$ of a function in $W^{1,p}(\mathbb{R}^2)$. Moreover $u$ is not a limit in $W^{1,p}(D)$ of restrictions of test functions $\varphi_k$ on $\mathbb{R}^2$. For $B(0,1)\setminus D$ is a null set, so such a sequence $(\varphi_k)$ would converge in the Banach space $W^{1,p}(B(0,1))$ ({prf:ref}`thm-sobolev-space-banach`) to a function that is equal to $u$
    almost everywhere.
 1. Let $U=\{x\in\mathbb{R}^2:x_2>\sqrt{|x_1|}\}$. The boundary of $U$ is the graph of a continuous function. But
    $$
@@ -270,7 +270,7 @@ In particular $W^{1,\infty}(\Omega)$ consists of the functions that are equal al
 :::
 
 :::{prf:proof}
-Let $E$ be the extension operator of {prf:ref}`thm-sobolev-extension` with $W=\mathbb{R}^n$. (1) For $q\ge p$ the claim follows from {prf:ref}`cor-sobolev-embeddings`(1), applied to $Eu$. For $q<p$ we use Hölder's inequality ({prf:ref}`thm-lp-spaces`) and $|\Omega|<\infty$. (2) Apply {prf:ref}`thm-morrey-inequality`(3) to $Eu$. The last claim follows from (2) for
+Let $E$ be the extension operator of {prf:ref}`thm-sobolev-extension` with $W=\mathbb{R}^n$. (1) For $n=p=1$ {prf:ref}`thm-sobolev-one-variable`(3) with $I=\mathbb{R}$ and $\ell=1$ gives $|Eu|\le2\,\|Eu\|_{1,1}$ almost everywhere, and the claim follows because $|\Omega|<\infty$. Let $n\ge2$. For $q\ge p$ the claim follows from {prf:ref}`cor-sobolev-embeddings`(1), applied to $Eu$. For $q<p$ we use Hölder's inequality ({prf:ref}`thm-lp-spaces`) and $|\Omega|<\infty$. (2) Apply {prf:ref}`thm-morrey-inequality`(3) to $Eu$. The last claim follows from (2) for
 $p=\infty$ and from {prf:ref}`thm-sobolev-lipschitz`(2), because a Lipschitz function on a bounded set is bounded.
 :::
 
@@ -291,7 +291,8 @@ In particular the inclusion of $W^{1,p}(\Omega)$ in $L^p(\Omega)$ is a compact o
 :::{prf:proof}
 Let $W$ be an open ball that contains $\overline\Omega$, and let $E$ be the extension operator of {prf:ref}`thm-sobolev-extension` for $W$. Let $p<\infty$. By {prf:ref}`prop-sobolev-zero-boundary`(2) the restriction to $W$ of $Eu$ belongs to $W^{1,p}_0(W)$, so $E$ gives a bounded linear operator $W^{1,p}(\Omega)\to W^{1,p}_0(W)$.
 
-For $p\le n$ item (1) follows from {prf:ref}`thm-sobolev-compact-embeddings` for $W$, because the restriction to $\Omega$ is a bounded operator $L^q(W)\to L^q(\Omega)$. Let $p>n$. If $p<\infty$, the first claim of (2) follows from {prf:ref}`cor-morrey-compact-embedding` for $W$. If $p=\infty$, it follows from the case $p=n+1$, as $\Omega$ is bounded.
+For $p\le n$ and $n\ge2$ item (1) follows from {prf:ref}`thm-sobolev-compact-embeddings` for $W$, because the restriction to $\Omega$ is a bounded operator $L^q(W)\to L^q(\Omega)$. Let $n=p=1$, and let $(u_k)$ be a bounded sequence in $W^{1,1}(\Omega)$. By {prf:ref}`thm-rellich-kondrachov` for $W$ a subsequence of $(Eu_k)$ converges in $L^1(W)$ to a function $v$. By
+{prf:ref}`thm-sobolev-one-variable`(3) the functions $|Eu_k|$ have a common bound $M$, so $|v|\le M$ almost everywhere, and $\|u_k-v\|_q^q\le(2M)^{q-1}\,\|u_k-v\|_1$ on $\Omega$. So the subsequence converges in $L^q(\Omega)$. Let $p>n$. If $p<\infty$, the first claim of (2) follows from {prf:ref}`cor-morrey-compact-embedding` for $W$. If $p=\infty$, it follows from the case $p=n+1$, as $\Omega$ is bounded.
 Uniform convergence on $\Omega$ implies convergence in $L^q(\Omega)$ for all $q$, so (1) holds for $p>n$ too.
 
 For the second claim of (2) let $\alpha=1-n/p$ and $w_k=u_k-u$, and let $M$ be a bound of the norms $\|u_k\|_{1,p}$. By {prf:ref}`thm-sobolev-embeddings-lipschitz`(2) we have $|u_k(x)-u_k(y)|\le CM|x-y|^\alpha$, and the same holds for the limit $u$. Therefore
@@ -315,7 +316,7 @@ $$
 
 :::{prf:proof}
 Suppose that there is no such constant. Then there are functions $v_k\in W^{1,p}(\Omega)$ for $k\ge1$ with $(v_k)_S=0$, $\|v_k\|_p=1$, and $\|\nabla v_k\|_p\le\frac1k$: we subtract from a function its mean over $S$ and divide by the norm. By {prf:ref}`thm-rellich-kondrachov-lipschitz` we may pass to a subsequence that converges in $L^p(\Omega)$ to a
-function $v$. Then $\|v\|_p=1$. As $\Omega$ is bounded, the sequence converges in $L^1(\Omega)$ too, so $v_S=0$. By {prf:ref}`prop-weak-derivative-properties`(4) the function $v$ is weakly differentiable with $\nabla v=0$, and so it is equal to a constant almost everywhere ({prf:ref}`cor-zero-weak-gradient`). As $v_S=0$, this constant is $0$, which
+function $v$. Then $\|v\|_p=1$. As $\Omega$ is bounded, the sequence converges in $L^1(\Omega)$ too, by Hölder's inequality ({prf:ref}`thm-lp-spaces`), so $v_S=0$. By {prf:ref}`prop-weak-derivative-properties`(4) the function $v$ is weakly differentiable with $\nabla v=0$, and so it is equal to a constant almost everywhere ({prf:ref}`cor-zero-weak-gradient`). As $v_S=0$, this constant is $0$, which
 contradicts $\|v\|_p=1$.
 :::
 
@@ -343,21 +344,24 @@ $$
 $$
 tends to $\infty$ for $k\to\infty$.
 
-So $\Omega$ is not a Lipschitz domain. The proof of {prf:ref}`thm-poincare-wirtinger-lipschitz` uses only that $\Omega$ is bounded and connected and that the inclusion of $W^{1,p}(\Omega)$ in $L^p(\Omega)$ is a compact operator. So this inclusion is not compact for the set $\Omega$ considered here.
+So $\Omega$ is not a Lipschitz domain. The proof of {prf:ref}`thm-poincare-wirtinger-lipschitz` uses only that $\Omega$ is bounded and connected and that the inclusion of $W^{1,p}(\Omega)$ in $L^p(\Omega)$ is a compact operator. So for $1\le p<\infty$ this inclusion is not compact for the set $\Omega$ considered here.
 :::
 
 % history
 
 Rellich proved his theorem on convergence in mean in 1930 for functions on plane domains bounded
 by finitely many piecewise smooth curves without cusps {cite:p}`Rellich1930`. In 1954 Deny and
-Lions asked for which connected open sets $\Omega$ every distribution whose first derivatives
-belong to $L^2(\Omega)$ belongs to $L^2(\Omega)$ itself. They called the sets of finite measure
-with this property Nikodym sets, they characterised them by the inequality of
+Lions asked, for $n\ge3$, for which open sets $\Omega$ every distribution whose first derivatives
+belong to $L^2(\Omega)$ belongs to $L^q(\Omega)$, where $1/q=1/2-1/n$, if one may subtract a
+constant when $\Omega$ has infinite measure. They remarked that the answer can be negative, and
+they referred for this to the book of Courant and Hilbert and to a paper of Nikodym. The connected
+open sets of finite measure for which these distributions belong to $L^2(\Omega)$ they called
+Nikodym sets. They characterised them by the inequality of
 {prf:ref}`thm-poincare-wirtinger-lipschitz` for $p=2$ and $S=\Omega$, which they named after
-Poincaré, and they proved, by an argument that they adapted from Sobolev, that bounded connected
-open sets with a cone condition have a stronger property if $n\ge3$. They remarked that the answer
-to the question can be negative, and they referred for this to the book of Courant and Hilbert and
-to a paper of Nikodym {cite:p}`DenyLions1954`.
+Poincaré, and they proved, by an argument that they adapted from Sobolev, that for bounded
+connected open sets with a cone condition the answer to their question is positive. For connected
+open sets with this property and with a boundary of class $C^1$ they constructed an extension
+operator by reflection {cite:p}`DenyLions1954`.
 
 In 1957 Gagliardo considered bounded open sets whose boundary is the graph of a Lipschitz function
 near each of its points, and he used, as a known fact, that bi-Lipschitz maps carry Sobolev
@@ -366,10 +370,11 @@ the definition is given with finitely many cuboids in the place of the cylinders
 {cite:p}`LambertiProvenzano2020`. Gilbarg and Trudinger define domains of class $C^{0,1}$ by the
 condition that the boundary can be flattened locally by bi-Lipschitz maps, and they remark that
 this holds if the boundary is locally the graph of a Lipschitz function. For these domains they
-prove the extension theorem, and they deduce the embeddings from it; for domains with a smoother
-boundary they treat derivatives of higher order in the same way {cite:p}`GilbargTrudinger2001`.
-Brezis proves the extension theorem, the density theorem, and the embeddings for boundaries of
-class $C^1$, and he states the Poincaré–Wirtinger inequality for them {cite:p}`Brezis2011`.
+prove the extension theorem, and they deduce the embeddings from it; they prove the extension
+theorem also for derivatives of higher order, on domains with a smoother boundary, and they get
+the embeddings of higher order by iteration {cite:p}`GilbargTrudinger2001`. Brezis proves the
+extension theorem, the density theorem, and the embeddings for boundaries of class $C^1$, and he
+states the Poincaré–Wirtinger inequality for them {cite:p}`Brezis2011`.
 
 The proof of the extension theorem on this page is that of these two books, with a partition of
 unity, flattening, and reflection. As the boundary is a graph, it can be flattened by a map that
