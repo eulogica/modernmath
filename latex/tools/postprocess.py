@@ -745,7 +745,8 @@ def skip_optional_arg(body):
 
 
 def result_cites(text):
-    """(key, locator) of each citation of a numbered result of another work, not of pointers."""
+    """(key, locator) of each citation of a numbered result of another work, not of pointers.
+    The locators are plain text, since the proof trees show them as they are."""
     out = []
     for m in CITE_RE.finditer(text):
         loc = " ".join(m.group(1).replace("~", " ").split())
@@ -757,7 +758,7 @@ def result_cites(text):
             continue
         for key in m.group(2).split(","):
             if key.strip():
-                out.append((key.strip(), loc))
+                out.append((key.strip(), site_map.locator(loc)))
     return out
 
 

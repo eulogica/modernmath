@@ -75,9 +75,14 @@ def literature(text):
     for m in LITERATURE.finditer(text):
         inner = balanced(text, m.end())[0]
         for c in re.finditer(r"\\cite(?:\[((?:[^\[\]]|\[[^\]]*\])*)\])?\{([^}]*)\}", inner):
-            out += [(k.strip(), plain(re.sub(r"\\S(?![A-Za-z])\s*", "§", " ".join((c.group(1) or "").split()))))
-                    for k in c.group(2).split(",") if k.strip()]
+            out += [(k.strip(), locator(c.group(1))) for k in c.group(2).split(",") if k.strip()]
     return list(dict.fromkeys(out))
+
+
+def locator(tex):
+    """The locator of a citation, the [...] of \\cite[...]{...}, as plain text:
+    "Chapter I, §2, pp. 5–7"."""
+    return plain(re.sub(r"\\S(?![A-Za-z])\s*", "§", " ".join((tex or "").split())))
 
 
 def balanced(text, i):
