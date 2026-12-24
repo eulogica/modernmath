@@ -218,7 +218,7 @@ to its dual matroid and has two bases of different cardinalities (Section 1 of {
 
 % formalisation-note
 
-The results of this page are formalised in Mathlib in the folder `Mathlib/Combinatorics/Matroid/Rank`, in the files
+The folder `Mathlib/Combinatorics/Matroid/Rank` contains formal proofs of the results of this page. They are in the files
 `ENat.lean` and `Finite.lean` by Peter Nelson and in the file `Cardinal.lean` by Peter Nelson and Junyan Xu. The
-class `InvariantCardinalRank` contains there the matroids in which any two bases of the same set have the same cardinality, and
+matroids in which any two bases of the same set have the same cardinality are the class `InvariantCardinalRank` there, and
 {prf:ref}`thm-matroid-cardinal-rank` says that finitary matroids belong to it.

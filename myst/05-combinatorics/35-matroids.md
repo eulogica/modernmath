@@ -389,7 +389,7 @@ definition of this page and {prf:ref}`thm-matroid-independence-axioms` are taken
 
 % formalisation-note
 
-The results of this page are formalised in Mathlib by Peter Nelson in the folder `Mathlib/Combinatorics/Matroid`, in the files
+Peter Nelson formalised the results of this page in Mathlib. They are in the folder `Mathlib/Combinatorics/Matroid`, in the files
 `Basic.lean`, `IndepAxioms.lean`, `Constructions.lean`, and `Minor/Restrict.lean`. The ground set of a matroid
 is there a subset of a type, and the independent sets are part of the structure, together with the proof that they are the subsets of the
 bases.

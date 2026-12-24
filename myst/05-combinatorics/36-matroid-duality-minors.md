@@ -228,6 +228,6 @@ the page about [matroids](#sec-matroids) the restriction is treated without dual
 
 % formalisation-note
 
-The results of this page are formalised in Mathlib by Peter Nelson in the folder `Mathlib/Combinatorics/Matroid`, in the files
-`Dual.lean`, `Minor/Delete.lean`, `Minor/Contract.lean`, and `Minor/Order.lean`. Deletion and contraction are
-defined there for all sets, also for sets that are not contained in the ground set.
+Peter Nelson formalised the results of this page in Mathlib. They are in the files `Dual.lean`, `Minor/Delete.lean`,
+`Minor/Contract.lean`, and `Minor/Order.lean` of the folder `Mathlib/Combinatorics/Matroid`. Deletion and contraction
+are defined there for all sets, also for sets that are not contained in the ground set.
