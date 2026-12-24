@@ -64,6 +64,15 @@ class MathlibMapTest(unittest.TestCase):
         with mock.patch.object(Path, "read_text", return_value=text):
             return mathlib.read(self.tree.classes)
 
+    def test_titles_have_the_marks_of_each_version(self):
+        for code, myst, tex in (
+                ("46E35", "of \u201csmooth\u201d functions", "of ``smooth'' functions"),
+                ("54D25", "\u201c$P$-minimal\u201d", "``\\(P\\)-minimal''"),
+                ("54D10", "($T_0$\u2013$T_3$, etc.)", "(\\(T_0\\)--\\(T_3\\), etc.)")):
+            title = self.tree.title(code)
+            self.assertIn(myst, mathlib.myst_title(title))
+            self.assertIn(tex, mathlib.tex_title(title))
+
     def test_a_path_is_not_listed_under_a_class_and_its_ancestor(self):
         for ancestor in ("13-XX", "13Axx"):
             with self.subTest(ancestor=ancestor), self.assertRaises(SystemExit):
