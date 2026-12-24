@@ -214,7 +214,7 @@ these spaces a subject of their own in the thesis of 1922 {cite:p}`Banach1922` a
 of 1932 {cite:p}`Banach1932`. Hahn proved the extension theorem in 1927 {cite:p}`Hahn1927`, and
 Banach found it again two years later {cite:p}`Banach1929`. General topological vector spaces
 were defined by Kolmogorov in 1934 and by von Neumann in 1935
-{cite:p}`Kolmogorov1934, vonNeumann1935Complete`. In 1940 Alaoglu published the theorem on the
+(p. 29 of {cite}`Kolmogorov1934`; {cite}`vonNeumann1935Complete`). In 1940 Alaoglu published the theorem on the
 compactness of the dual ball {cite:p}`Alaoglu1940`, and Krein and Milman the one on extreme
 points {cite:p}`KreinMilman1940`. Hu studied boundedness in general topological spaces in 1949
 {cite:p}`Hu1949`. Choquet announced the theory of integral representations by
