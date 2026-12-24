@@ -193,8 +193,9 @@ applications in mechanics, in free boundary problems, and in optimal control. Th
 contractions on this page is the one in the book of Brezis {cite:p}`Brezis2011`, who also deduces
 the Lax–Milgram theorem from it.
 
-The weak form of the Euler–Lagrange equation for integral functionals is derived from the first
-variation in the lecture notes of Cristoferi and Sonner {cite:p}`CristoferiSonner2023`.
+Showalter characterises the minimum points of convex functionals on convex subsets of Hilbert spaces
+by the inequality of {prf:ref}`thm-first-variation`(2) {cite:p}`Showalter1994`. The weak form of the
+Euler–Lagrange equation for integral functionals is derived from the first variation in the lecture notes of Cristoferi and Sonner {cite:p}`CristoferiSonner2023`.
 
 % formalisation-note
 

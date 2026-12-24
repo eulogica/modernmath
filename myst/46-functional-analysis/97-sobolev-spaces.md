@@ -345,7 +345,8 @@ mollification and the theorem of Arzelà. The weak compactness of sequences with
 boundary values and bounded gradients is a step in the proof of the existence of minima in the
 lecture notes of Cristoferi and Sonner {cite:p}`CristoferiSonner2023`. The definitions and proofs
 on this page follow the book of Brezis {cite:p}`Brezis2011` and the lecture notes of Hunter
-{cite:p}`Hunter2014`.
+{cite:p}`Hunter2014`. Showalter proves the Poincaré inequality for $p=2$ with the same constant, by
+means of the divergence theorem {cite:p}`Showalter1994`.
 
 % formalisation-note
 

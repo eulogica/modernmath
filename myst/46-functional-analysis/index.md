@@ -73,7 +73,10 @@ homomorphisms](#sec-projective-banach-lattices).
 *46Cxx Inner product spaces and their generalizations, Hilbert spaces* treats
 [Hilbert spaces](#sec-hilbert-spaces). *46Exx Linear function spaces and their duals* treats
 [reproducing kernel Hilbert spaces and their kernels](#sec-reproducing-kernels), and
-[Sobolev spaces](#sec-sobolev-spaces) of functions with weak derivatives.
+[Sobolev spaces](#sec-sobolev-spaces) of functions with weak derivatives, with their
+embeddings into [Lebesgue spaces](#sec-sobolev-inequalities) and into
+[spaces of continuous functions](#sec-morrey-inequality) and the
+[borderline case](#sec-trudinger-inequality) between them.
 *46Gxx Measures, integration, derivative, holomorphy (all
 involving infinite-dimensional spaces)* treats
 [the derivatives of
