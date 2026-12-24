@@ -3427,12 +3427,14 @@ cor:end-components-infinite:
   - decl: SimpleGraph.end_componentCompl_infinite
     match: same
     note: >-
-      That a finite graph has no ends is an instance without a name in the same file.
+      In Mathlib the vertices form a type in the lowest universe. That a finite graph has no ends is an
+      instance without a name in the same file.
     checked: 2026-12-24
 
 thm:existence-of-ends:
   - decl: SimpleGraph.nonempty_ends_of_infinite
     match: partial
     note: >-
-      The last sentence: an infinite, connected, and locally finite graph has an end.
+      The last sentence: an infinite, connected, and locally finite graph has an end. In Mathlib the
+      vertices form a type in the lowest universe.
     checked: 2026-12-24

@@ -10,7 +10,7 @@ The page starts with estimates for the powers of a finite subset of a group. The
 :::{prf:theorem} Powers of finite sets
 :label: thm-powers-of-finite-sets
 
-Let $A$ be a finite subset of a group $G$ with $1\in A$, and let $n\ge0$ be an integer.
+Let $A$ be a finite subset of a group $G$ with $1\in A$, and let $n\ge0$ be an integer. The set $A^n$ is the product set of $n$ copies of $A$ ({prf:ref}`def-sumset`), and $A^0=\{1\}$.
 
 1. If $A^n\ne\langle A\rangle$, then $A^n$ is a proper subset of $A^{n+1}$.
 1. If $\langle A\rangle$ is infinite, then $|A^n|<|A^{n+1}|$ and $|A^n|\ge n+1$.
