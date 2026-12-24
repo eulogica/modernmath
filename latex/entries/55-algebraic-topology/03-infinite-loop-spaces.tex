@@ -45,6 +45,7 @@ $C\times Q\to Z$ is continuous by Theorem~\ref{thm:compact-open-curry}(ii). So t
 
 \begin{definition}[Infinite loop space]\label{def:infinite-loop-space}
 \uses{def:pointed-mapping-space, def:homotopy-groups}
+\source{see also \cite[Definition~1.28, p.~24]{BoardmanVogt1973}}
 Two topological spaces $X$ and $X'$ are \emph{weakly equivalent} if there are spaces $X=W_0,W_1,\dots,W_r=X'$ and, for every $i$ with $1\leq i\leq r$, a weak homotopy equivalence $W_{i-1}\to W_i$ or $W_i\to W_{i-1}$. An \emph{infinite loop space} is a
 pointed space $X_0$ for which there are pointed spaces $X_1,X_2,\dots$ and weak homotopy equivalences $X_i\to\Omega X_{i+1}$ for all $i\geq0$ that preserve base points.
 \end{definition}
@@ -53,14 +54,14 @@ Weakly equivalent spaces have isomorphic homotopy groups. The results below are 
 
 \begin{theorem}[Classical groups]\label{thm:classical-groups-infinite-loop}
 \uses{def:infinite-loop-space, def:final-topology, def:n-connected-space}
-\origin{\cite{Bott1959}; \cite{BoardmanVogt1973}}
+\origin{\cite{Bott1959}; \cite[(6.39)(c), (d), and~(g), p.~213]{BoardmanVogt1973}}
 Let $G$ be one of the groups $SU(\infty)=\bigcup_nSU(n)$, $SO(\infty)=\bigcup_nSO(n)$, and $Sp(\infty)=\bigcup_nSp(n)$ with the final topology. Then $G$ is path-connected and weakly equivalent to an infinite loop space. The groups $SU(\infty)$ and $Sp(\infty)$ are simply connected,
 and the fundamental group of $SO(\infty)$ has two elements. The theorem is given here without proof.
 \end{theorem}
 
 \begin{theorem}[Abelian topological groups]\label{thm:abelian-groups-infinite-loop}
 \uses{def:infinite-loop-space, def:topological-group}
-\origin{\cite{Segal1974}}
+\origin{\cite{Segal1974}; see also \cite[p.~VII and Proposition~1.29, p.~24]{BoardmanVogt1973}}
 Every path-connected abelian topological group is weakly equivalent to an infinite loop space. The theorem is given here without proof.
 \end{theorem}
 
@@ -203,7 +204,10 @@ For $p=2$ and the sphere $X=S^k$ with $ax=-x$, Theorem~\ref{thm:orbit-coincidenc
 
 \history
 
-Bott proved in 1959 that the homotopy groups of the infinite classical groups are periodic \cite{Bott1959}. The structure of an infinite loop space on these groups is treated in the lecture notes of Boardman and Vogt of 1973 \cite{BoardmanVogt1973}. Segal studied in 1974 generalisations of the notion of an abelian topological group that lead to infinite loop spaces
+Bott proved in 1959 that the homotopy groups of the infinite classical groups are periodic \cite{Bott1959}. The structure of an infinite loop space on these groups is treated in the lecture notes of Boardman and Vogt of 1973, where it comes from the direct sum of matrices \cite[Theorem~6.38 and~(6.39), pp.~211--213]{BoardmanVogt1973}. They had announced their results in 1968, and they report that several other authors, among them Segal
+and Beck, soon found other proofs \cite[pp.~V--VI]{BoardmanVogt1973}. In their definition of an infinite loop space the maps $X_i\to\Omega X_{i+1}$ of Definition~\ref{def:infinite-loop-space} are homotopy equivalences \cite[Definition~1.28, p.~24]{BoardmanVogt1973}.
+
+Boardman and Vogt attribute to Milgram, in a paper of 1967, the theorem that a connected abelian monoid has the weak homotopy type of an infinite loop space \cite[p.~VII and Proposition~1.29, p.~24]{BoardmanVogt1973}; Theorem~\ref{thm:abelian-groups-infinite-loop} is its analogue for groups. We have not seen Milgram's paper. Segal studied in 1974 generalisations of the notion of an abelian topological group that lead to infinite loop spaces
 \cite{Segal1974}. Nilpotent spaces are the subject of a book of Hilton, Mislin, and Roitberg \cite{HiltonMislinRoitberg1975}; the action of the fundamental group on the homotopy groups is described here as in the book of tom Dieck \cite{tomDieck2008}. Sullivan introduced the profinite completion of a space \cite{Sullivan1974}.
 
 Miller proved in 1984 that the space of pointed maps from the classifying space of a finite group to a finite CW complex is weakly contractible \cite{Miller1984}. Zabrodsky deduced results on maps from spaces with finitely many homotopy groups \cite{Zabrodsky1987}, and McGibbon proved the theorem on maps from infinite loop spaces in 1996 \cite{McGibbon1996}. Lemma~\ref{lem:zabrodsky} is a version of a lemma of

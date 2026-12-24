@@ -218,6 +218,7 @@ The metric bornology of a metric space has a countable base by Example~\ref{ex:b
 
 \begin{corollary}[Compatible proper metrics]\label{cor:compatible-proper-metric}
 \uses{def:metrizable-space, def:proper-metric-space, ex:bornologies, def:locally-compact-space, def:sigma-compact, def:compact-space}
+\origin{\cite[p.~567 and Theorem~1, p.~568]{WilliamsonJanos1987} for the equivalence of (1) and (3)}
 Let $X$ be a metrizable topological space. The following are equivalent.
 \begin{enumerate}
 \item There is a compatible metric on $X$ for which $X$ is a proper metric space.
@@ -317,6 +318,10 @@ $\|xy\|\le\|x\|\,\|y\|$ for all $x,y\in R$. If $\|x\|\le r$ for all $x\in A$ and
 Hu wrote in 1949 that Alexander had introduced the notion of boundedness into general topology in 1939, as a part of the definition of a topological space, and that nobody had taken it up since. Hu separated the two notions: a \emph{universe} is a topological space together with a family of bounded sets that is closed under subsets and finite unions \cite[Introduction and Section~1]{Hu1949}. It is not required there that the sets $\{x\}$ are bounded, so some statements of Hu's paper have the additional hypothesis that
 every point has a bounded neighbourhood. The paper shows that the bornology of a metrizable universe has the two properties in Theorem~\ref{thm:metrizable-bornologies}, constructs characteristic functions, and proves that a normal universe with these properties, with bounded neighbourhoods, and with a countable base of the topology is isomorphic to a subset of a Hilbert space with its bounded sets \cite[Theorems~10.2, 13.2, and~13.3]{Hu1949}. Vroegrijk states the characterisation for metrizable spaces
 in the form of Theorem~\ref{thm:metrizable-bornologies}, and attributes it to Hu \cite[Section~1]{Vroegrijk2009}.
+
+Williamson and Janos call a metric for which every closed bounded set is compact a Heine--Borel metric. They proved in 1987 that every $\sigma$-compact, locally compact, metrizable space has a compatible metric of this kind, and remarked that the converse is obvious; they attribute the theorem to Vaughan, in a paper of 1937, which we have not seen
+\cite[p.~567 and Theorem~1, p.~568]{WilliamsonJanos1987}. If the given metric is complete, the new one can be chosen to coincide with it near every point \cite[Theorem~2, p.~568]{WilliamsonJanos1987}. Condition~(2) of Corollary~\ref{cor:compatible-proper-metric}, on the compact bornology, is not in their paper; the corollary is derived here from
+Theorem~\ref{thm:metrizable-bornologies}.
 
 In functional analysis the bounded sets of a topological vector space were defined by von Neumann in 1935, and convergence with respect to bounded sets has been studied systematically by Mackey since 1942 \cite[Sections~1:3 and~1:4]{HogbeNlend1977}. The book of Hogbe-Nlend treats bornological vector spaces, in which the addition and the multiplication by scalars are bornologous, and duality theories based on them. Group bornologies, and their relation to coarse structures and uniformities, are surveyed by Protasov
 \cite{Protasov2018}.

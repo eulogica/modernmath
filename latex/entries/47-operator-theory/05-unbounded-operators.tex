@@ -40,7 +40,8 @@ a normed space or of a product of normed spaces, $\overline{A}$ is its closure.
 
 \begin{definition}[Partially defined operator]\label{def:partially-defined-operator}
 \uses{def:normed-space}
-\source{\cite[Section~4.1]{Weidmann1980}; \cite[Definitions~1.1 and~1.2]{Schmudgen2012}}
+\source{\cite[Section~4.1]{Weidmann1980}; \cite[Definitions~1.1 and~1.2]{Schmudgen2012};
+  see also \cite[Section~VIII.1, pp.~249--250]{ReedSimon1980}}
 Let $X$ and $Y$ be vector spaces over $\mathbb{F}$. A \emph{partially defined
 operator} $T$ from $X$ to $Y$ is a pair of a subspace $D(T)$ of $X$, the
 \emph{domain} of $T$, and a linear map $T\colon D(T)\to Y$; two partially defined
@@ -174,7 +175,8 @@ range is $D(T)$, and it is injective.
 \begin{definition}[Closed and closable operators, closure]\label{def:closed-operator}
 \uses{def:partially-defined-operator, prop:partially-defined-graph}
 \source{\cite[Section~5.1]{Weidmann1980};
-  \cite[Definition~1.3 and Proposition~1.5]{Schmudgen2012}}
+  \cite[Definition~1.3 and Proposition~1.5]{Schmudgen2012};
+  see also \cite[Section~VIII.1, p.~250]{ReedSimon1980}}
 Let $X$ and $Y$ be normed spaces over $\mathbb{F}$, and give $X\times Y$ the product
 topology, which is the topology of the norm $\|(x,y)\|=\max\{\|x\|,\|y\|\}$. A
 partially defined operator $T$ from $X$ to $Y$ is \emph{closed} if its graph $G(T)$
@@ -192,7 +194,8 @@ bounded.
 \begin{proposition}[Closable operators and closures]\label{prop:operator-closure}
 \uses{def:closed-operator}
 \source{\cite[Section~5.1 and Theorem~5.4(a)]{Weidmann1980};
-  \cite[Propositions~1.4 and~1.5]{Schmudgen2012}}
+  \cite[Propositions~1.4 and~1.5]{Schmudgen2012};
+  see also \cite[Section~VIII.1, pp.~250--251]{ReedSimon1980}}
 Let $X$ and $Y$ be normed spaces over $\mathbb{F}$, and let $T$ and $S$ be partially
 defined operators from $X$ to $Y$.
 \begin{enumerate}
@@ -243,7 +246,8 @@ is a closed extension of $T$, then $R$ is closable by (2), and $T$ is closable b
 
 \begin{definition}[Core]\label{def:core}
 \uses{def:closed-operator}
-\source{\cite[Section~5.1]{Weidmann1980}; \cite[Definition~1.5]{Schmudgen2012}}
+\source{\cite[Section~5.1]{Weidmann1980}; \cite[Definition~1.5]{Schmudgen2012};
+  see also \cite[Section~VIII.2, p.~256]{ReedSimon1980}}
 Let $X$ and $Y$ be normed spaces over $\mathbb{F}$ and $T$ a closed partially defined
 operator from $X$ to $Y$. A subspace $D$ of $D(T)$ is a \emph{core} of $T$ if the
 restriction $T|_D$ is closable and $\overline{T|_D}=T$, that is, if
@@ -312,7 +316,8 @@ $\langle Sy,x\rangle=\langle y,Tx\rangle$, so $T$ is then a formal adjoint of $S
 
 \begin{definition}[Adjoint of a densely defined operator]\label{def:unbounded-adjoint}
 \uses{def:formal-adjoint, prop:cauchy-schwarz}
-\source{\cite[Section~4.4]{Weidmann1980}; \cite[Definition~1.6]{Schmudgen2012}}
+\source{\cite[Section~4.4]{Weidmann1980}; \cite[Definition~1.6]{Schmudgen2012};
+  see also \cite[Section~VIII.1, p.~252]{ReedSimon1980}}
 Let $H$ and $K$ be Hilbert spaces over $\mathbb{F}$ and $T$ a densely defined
 partially defined operator from $H$ to $K$. The \emph{adjoint} $T^*$ of $T$ is the
 partially defined operator from $K$ to $H$ with domain
@@ -378,7 +383,8 @@ $x\in D(T)$, so $y\in D(T^*)$ and $T^*y=Sy$. Hence $S\subseteq T^*$.
 \begin{theorem}[The graph of the adjoint]\label{thm:unbounded-adjoint-closed}
 \uses{def:unbounded-adjoint, def:closed-operator, def:orthonormal-basis}
 \source{\cite[Theorems~4.16 and~5.3]{Weidmann1980};
-  \cite[Lemma~1.10 and Proposition~1.6]{Schmudgen2012}}
+  \cite[Lemma~1.10 and Proposition~1.6]{Schmudgen2012};
+  see also \cite[Theorem~VIII.1 and its proof, pp.~252--253]{ReedSimon1980}}
 Let $H$ and $K$ be Hilbert spaces over $\mathbb{F}$ and $T$ a densely defined
 partially defined operator from $H$ to $K$. Let $K\oplus_2H$ be the inner product
 space $K\times H$ with the inner product
@@ -418,7 +424,8 @@ product topology, and $T^*$ is closed (Definition~\ref{def:closed-operator}).
 
 \begin{definition}[Symmetric and self-adjoint operators]\label{def:unbounded-self-adjoint}
 \uses{def:formal-adjoint, def:unbounded-adjoint}
-\source{\cite[Section~4.4]{Weidmann1980}; \cite[Definitions~3.1 and~3.5]{Schmudgen2012}}
+\source{\cite[Section~4.4]{Weidmann1980}; \cite[Definitions~3.1 and~3.5]{Schmudgen2012};
+  see also \cite[Section~VIII.2, p.~255]{ReedSimon1980}}
 Let $H$ be a Hilbert space over $\mathbb{F}$ and $T$ a densely defined partially
 defined operator on $H$. The operator $T$ is \emph{symmetric} if
 $\langle Tx,y\rangle=\langle x,Ty\rangle$ for all $x,y\in D(T)$, that is, if $T$ is a
@@ -431,7 +438,8 @@ whole of $H$.
 \begin{proposition}[Symmetric operators]\label{prop:symmetric-operators}
 \uses{def:unbounded-self-adjoint, def:closed-operator}
 \source{\cite[Section~4.4 and Theorem~5.4(b)]{Weidmann1980};
-  \cite[Section~3.1]{Schmudgen2012}}
+  \cite[Section~3.1]{Schmudgen2012};
+  see also \cite[Section~VIII.2, p.~255]{ReedSimon1980}}
 Let $H$ be a Hilbert space over $\mathbb{F}$ and $T$ a densely defined partially
 defined operator on $H$.
 \begin{enumerate}
@@ -517,7 +525,8 @@ the pioneering works on unbounded symmetric and self-adjoint operators
 
 The method of graphs, on which this page rests, is due to von Neumann, in a paper of 1932 on
 adjoint operators \cite{vonNeumann1932Adjungierte}; see the notes of Rudin
-\cite[Appendix~B]{Rudin1991} and Schm\"udgen \cite[Section~3.6]{Schmudgen2012}. In particular the
+\cite[Appendix~B]{Rudin1991}, Reed and Simon \cite[Notes to Section~VIII.1, p.~305]{ReedSimon1980},
+and Schm\"udgen \cite[Section~3.6]{Schmudgen2012}. In particular the
 adjoint is found from the orthogonal complement of a graph, as in
 Theorem~\ref{thm:unbounded-adjoint-closed}.
 
@@ -527,7 +536,11 @@ closed operators, closures, and cores are stated here for normed spaces. In the 
 Weidmann an operator is Hermitian if it satisfies the identity of
 Definition~\ref{def:unbounded-self-adjoint}, and symmetric if it is also densely defined
 \cite[Section~4.4]{Weidmann1980}; Schm\"udgen calls it symmetric in both cases
-\cite[Definition~3.1]{Schmudgen2012}.
+\cite[Definition~3.1]{Schmudgen2012}. Closures, adjoints, and symmetric and self-adjoint operators are
+treated also in the book of Reed and Simon, for operators on one Hilbert space
+\cite[Sections~VIII.1 and~VIII.2]{ReedSimon1980}. They call an operator closable if it has a closed
+extension, which is equivalent to Definition~\ref{def:closed-operator} by
+Proposition~\ref{prop:operator-closure}, and symmetric operators are for them densely defined.
 
 % formalisation-note
 
