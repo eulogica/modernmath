@@ -33,7 +33,7 @@ Let $X$ and $Y$ be topological spaces and $x,y,z\in X$.
 :::
 
 :::{prf:proof}
-Parts (1), (3), and (5) are special cases of {prf:ref}`prop-homotopy-operations`(1)–(3), with $A=\{0,1\}$. For (5) apply {prf:ref}`prop-homotopy-operations`(2) to the projections for one direction, and {prf:ref}`prop-homotopy-operations`(3) for the other.
+The maps in (2) and (3) are paths by {prf:ref}`prop-paths`. Parts (1), (3), and (5) are special cases of {prf:ref}`prop-homotopy-operations`(1)–(3), with $A=\{0,1\}$. For (5) apply {prf:ref}`prop-homotopy-operations`(2) to the projections for one direction, and {prf:ref}`prop-homotopy-operations`(3) for the other.
 
 (2) Let $h$ and $k$ be homotopies relative to $\{0,1\}$ from $\gamma$ to $\gamma'$ and from $\delta$ to $\delta'$. Let $m(s,t)=h(2s,t)$ for $0\le s\le\frac12$ and $m(s,t)=k(2s-1,t)$ for $\frac12\le s\le1$. The two formulas give $y$ for $s=\frac12$, so $m$ is well defined, and it is continuous by {prf:ref}`prop-pasting`. It is a homotopy relative to $\{0,1\}$ from $\gamma\cdot\delta$ to $\gamma'\cdot\delta'$. The map $(s,t)\mapsto h(1-s,t)$ is a homotopy relative to $\{0,1\}$ from $\overline{\gamma}$ to $\overline{\gamma'}$.
 

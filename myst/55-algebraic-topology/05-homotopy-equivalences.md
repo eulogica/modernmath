@@ -108,7 +108,7 @@ Let $X$, $Y$, and $Z$ be topological spaces.
 
 (2) If $h$ is a homotopy between the two maps and $x\in X$, then $t\mapsto h(x,t)$ is a path from $y$ to $y'$ ({prf:ref}`prop-product-sections`(3)). If $\gamma$ is a path from $y$ to $y'$, then $(x,t)\mapsto\gamma(t)$ is a homotopy.
 
-(3) Every map with values in $Y$ is continuous. So for maps $f,g\colon X\to Y$ the map that is $f(x)$ at $(x,0)$ and $g(x)$ at $(x,t)$ for $t>0$ is a homotopy from $f$ to $g$.
+(3) Every map with values in $Y$ is continuous ({prf:ref}`prop-continuity-comparison`(3)). So for maps $f,g\colon X\to Y$ the map that is $f(x)$ at $(x,0)$ and $g(x)$ at $(x,t)$ for $t>0$ is a homotopy from $f$ to $g$.
 :::
 
 :::{prf:theorem} Characterisations of contractible spaces

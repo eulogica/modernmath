@@ -106,12 +106,12 @@ Let $X$, $Y$, and $Z$ be topological spaces.
 \end{proposition}
 
 \begin{proof}
-\uses{prop:homotopy-operations, prop:product-sections}
+\uses{prop:homotopy-operations, prop:product-sections, prop:continuity-comparison}
 (1) If $f$ is homotopic to the constant map $c$, then $g\circ f$ is homotopic to $g\circ c$ and $f\circ k$ is homotopic to $c\circ k$ (Proposition~\ref{prop:homotopy-operations}(2)), and the maps $g\circ c$ and $c\circ k$ are constant.
 
 (2) If $h$ is a homotopy between the two maps and $x\in X$, then $t\mapsto h(x,t)$ is a path from $y$ to $y'$ (Proposition~\ref{prop:product-sections}(3)). If $\gamma$ is a path from $y$ to $y'$, then $(x,t)\mapsto\gamma(t)$ is a homotopy.
 
-(3) Every map with values in $Y$ is continuous. So for maps $f,g\colon X\to Y$ the map that is $f(x)$ at $(x,0)$ and $g(x)$ at $(x,t)$ for $t>0$ is a homotopy from $f$ to $g$.
+(3) Every map with values in $Y$ is continuous (Proposition~\ref{prop:continuity-comparison}(3)). So for maps $f,g\colon X\to Y$ the map that is $f(x)$ at $(x,0)$ and $g(x)$ at $(x,t)$ for $t>0$ is a homotopy from $f$ to $g$.
 \end{proof}
 
 \begin{theorem}[Characterisations of contractible spaces]\label{thm:contractible-characterisations}
