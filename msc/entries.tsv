@@ -76,6 +76,12 @@ stem	primary	secondary	note
 05-combinatorics/32-integer-compositions	05A17	05A15	the number of compositions (05A15)
 05-combinatorics/33-integer-partitions	05A17	11P81 05A15	Euler's theorem on odd and distinct parts (11P81); generating functions (05A15)
 05-combinatorics/34-pentagonal-number-theorem	05A17	11P81 05A15	Euler's recurrence for the numbers of partitions (11P81); the expansion of an infinite product (05A15)
+05-combinatorics/35-matroids	05B35	05C05	the cycle matroid of a graph (05C05)
+05-combinatorics/36-matroid-duality-minors	05B35		
+05-combinatorics/37-matroid-closure	05B35	06A15	closure operators (06A15)
+05-combinatorics/38-matroid-circuits	05B35	05C38	the cycles of a graph (05C38)
+05-combinatorics/39-matroid-rank	05B35	03E35	the cardinalities of bases in models of set theory (03E35)
+05-combinatorics/40-matroid-loops-sums	05B35		
 05-combinatorics/01-koenig-infinity-lemma	05C63	05C15 03E05 06A07	rays in infinite, locally finite graphs (05C63); colourings of countable graphs (05C15); trees of finite sequences (03E05); the version for ordered sets (06A07)
 05-combinatorics/02-hindman-theorem	05D10	11B75 54D80 22A15	finite sums of integers (11B75); proof by idempotent ultrafilters (54D80, 22A15)
 05-combinatorics/03-hales-jewett-theorem	05D10	11B25 91A46	van der Waerden's theorem on arithmetic progressions (11B25); noughts and crosses in many dimensions (91A46)
