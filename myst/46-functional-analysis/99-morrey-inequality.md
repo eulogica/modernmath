@@ -10,7 +10,7 @@ whatever the exponent $p$.
 
 This page contains:
 
-* bounds of a function by integrals of its gradient against a power of the distance ({prf:ref}`lem-riesz-potential-bounds` and {prf:ref}`lem-potential-mean-value`), and the Poincaré–Wirtinger inequality for the distance of a function from its mean ({prf:ref}`thm-poincare-wirtinger-inequality`);
+* bounds for the integrals of a function against a power of the distance ({prf:ref}`lem-riesz-potential-bounds`), a bound of this kind for the distance of a function from its mean ({prf:ref}`lem-potential-mean-value`), and the Poincaré–Wirtinger inequality ({prf:ref}`thm-poincare-wirtinger-inequality`);
 * Morrey's Dirichlet growth theorem ({prf:ref}`thm-morrey-dirichlet-growth`) and Morrey's inequality ({prf:ref}`thm-morrey-inequality`), with its consequences for $W^{1,p}_0(\Omega)$ ({prf:ref}`cor-morrey-zero-boundary` and {prf:ref}`cor-morrey-compact-embedding`);
 * the functions with bounded gradient, which are the Lipschitz functions if $\Omega$ is convex ({prf:ref}`thm-sobolev-lipschitz`), and the functions of one variable ({prf:ref}`thm-sobolev-one-variable`).
 
@@ -48,7 +48,7 @@ So we have to show that $\|If\|_{L^q(E)}\le M^{1/r}\|f\|_{L^p(E)}$. If $q=\infty
 $$
 hf=\bigl(h^rf^p\bigr)^{1/q}\,\bigl(h^r\bigr)^{1-1/p}\,\bigl(f^p\bigr)^{\delta},
 $$
-where $h$ stands for $h(x-y)$ and $f$ for $f(y)$, because $\frac rq+r(1-\frac1p)=r(1-\delta)=1$ and $\frac pq+p\delta=1$. The exponents $\frac1q$, $1-\frac1p$, and $\delta$ have sum $1$, so Hölder's inequality gives
+where $h$ stands for $h(x-y)$ and $f$ for $f(y)$, because $\frac rq+r(1-\frac1p)=r(1-\delta)=1$ and $\frac pq+p\delta=1$. The numbers $\frac1q$, $1-\frac1p$, and $\delta$ have sum $1$, so Hölder's inequality for three functions, which follows from the one for two, gives
 $$
 If(x)^q\le\int_Eh(x-y)^rf(y)^p\,dy\cdot M^{q(1-1/p)}\cdot\|f\|_{L^p(E)}^{pq\delta}.
 $$
@@ -68,7 +68,10 @@ $$
 *Step 1: $u$ is the restriction of a test function on $\mathbb{R}^n$.* Let $x\in\Omega$, and let $V$ be equal to $|\nabla u|$ on $\Omega$ and to $0$ elsewhere. For $y\in\Omega$ with $y\ne x$ the segment from $x$ to $y$ lies in $\Omega$. With $\omega=(y-x)/|y-x|$ we get $|u(x)-u(y)|\le\int_0^{\infty}V(x+\varrho\omega)\,d\varrho$. We
 integrate over $y\in S$, enlarge the domain of integration to $B(x,d)$, which contains $\Omega$ up to a null set, and use polar coordinates $y=x+r\omega$ with $0<r<d$ and $|\omega|=1$:
 $$
-|S|\,|u(x)-u_S|\le\int_{|\omega|=1}\int_0^d\Bigl(\int_0^\infty V(x+\varrho\omega)\,d\varrho\Bigr)r^{n-1}\,dr\,d\omega=\frac{d^n}n\int_{|\omega|=1}\int_0^\infty V(x+\varrho\omega)\,d\varrho\,d\omega.
+\begin{aligned}
+|S|\,|u(x)-u_S|&\le\int_{|\omega|=1}\int_0^d\Bigl(\int_0^\infty V(x+\varrho\omega)\,d\varrho\Bigr)r^{n-1}\,dr\,d\omega\\
+&=\frac{d^n}n\int_{|\omega|=1}\int_0^\infty V(x+\varrho\omega)\,d\varrho\,d\omega.
+\end{aligned}
 $$
 The last double integral is $\int_\Omega|x-y|^{1-n}|\nabla u(y)|\,dy$, again by polar coordinates.
 
@@ -104,7 +107,7 @@ Let $\Omega$ be connected, and let $u$ be a weakly differentiable function on $\
 :::
 
 :::{prf:proof}
-Let $B$ be an open ball whose closure is contained in $\Omega$. Then $u\in W^{1,1}(B)$, and {prf:ref}`thm-poincare-wirtinger-inequality` gives $u=u_B$ almost everywhere on $B$. For $c\in\mathbb{R}$ let $\Omega_c$ be the union of the balls of this kind with $u_B=c$. The sets $\Omega_c$ are open and cover $\Omega$. If two balls $B$
+Let $B$ be an open ball whose closure is contained in $\Omega$. Then $u\in W^{1,1}(B)$ ({prf:ref}`prop-weak-derivative-properties`(1)), and {prf:ref}`thm-poincare-wirtinger-inequality` gives $u=u_B$ almost everywhere on $B$. For $c\in\mathbb{R}$ let $\Omega_c$ be the union of the balls of this kind with $u_B=c$. The sets $\Omega_c$ are open and cover $\Omega$. If two balls $B$
 and $B'$ meet, then $B\cap B'$ has positive measure, so $u_B=u_{B'}$; hence the sets $\Omega_c$ are pairwise disjoint. As $\Omega$ is connected, $\Omega=\Omega_c$ for some $c$. Countably many of the balls cover $\Omega$, so $u=c$ almost everywhere.
 :::
 
@@ -123,7 +126,10 @@ Then $u$ has a continuous representative $\tilde u$ on $\Omega$, and there is a 
 :::{prf:proof}
 For $\overline B(x,r)\subseteq\Omega$ we have $u\in W^{1,1}(B(x,r))$. Let $m(x,r)$ be the mean of $u$ over $B(x,r)$. If $B(y,s)\subseteq B(x,r)$ and $s\ge r/2$, {prf:ref}`thm-poincare-wirtinger-inequality` with $p=1$ gives
 $$
-|m(y,s)-m(x,r)|\le\frac1{\omega_ns^n}\int_{B(x,r)}|u-m(x,r)|\,dz\le\frac{2^n}{\omega_nr^n}\,2^{n+1}r\,M\,r^{n-1+\alpha}=K\,r^\alpha\qquad\text{with }K=\frac{2^{2n+1}M}{\omega_n}.
+\begin{aligned}
+|m(y,s)-m(x,r)|&\le\frac1{\omega_ns^n}\int_{B(x,r)}|u-m(x,r)|\,dz\\
+&\le\frac{2^n}{\omega_nr^n}\,2^{n+1}r\,M\,r^{n-1+\alpha}=K\,r^\alpha\qquad\text{with }K=\frac{2^{2n+1}M}{\omega_n}.
+\end{aligned}
 $$
 For $y=x$ and $0<s\le r$ we choose an integer $j\ge0$ with $2^{-j-1}r<s\le2^{-j}r$, and we go from $r$ to $s$ through the radii $2^{-1}r,\dots,2^{-j}r$. This gives
 $$
@@ -133,7 +139,10 @@ So the limit $\tilde u(x)=\lim_{s\to0}m(x,s)$ exists for every $x\in\Omega$, and
 
 Let $x\ne y$ be points of $\Omega$ with $\varrho=|x-y|$ and $\overline B(x,2\varrho)\subseteq\Omega$. Then $B(y,\varrho)\subseteq B(x,2\varrho)$, and
 $$
-|\tilde u(x)-\tilde u(y)|\le|\tilde u(x)-m(x,2\varrho)|+|m(x,2\varrho)-m(y,\varrho)|+|m(y,\varrho)-\tilde u(y)|\le\bigl(2^\alpha K_1+2^\alpha K+K_1\bigr)\varrho^\alpha.
+\begin{aligned}
+|\tilde u(x)-\tilde u(y)|&\le|\tilde u(x)-m(x,2\varrho)|+|m(x,2\varrho)-m(y,\varrho)|+|m(y,\varrho)-\tilde u(y)|\\
+&\le\bigl(2^\alpha K_1+2^\alpha K+K_1\bigr)\varrho^\alpha.
+\end{aligned}
 $$
 This is the inequality of the theorem, and it shows that $\tilde u$ is continuous.
 
@@ -209,7 +218,7 @@ For $p=\infty$ the exponent in Morrey's inequality is $1$. On convex sets the be
 
 1. Let $\Omega$ be convex, and let $u$ be a weakly differentiable function on $\Omega$ with $L=\|\nabla u\|_\infty<\infty$. Then $u$ is equal almost everywhere to an $L$-Lipschitz function on $\Omega$.
 1. Let $u\colon\Omega\to\mathbb{R}$ be $L$-Lipschitz, where $\Omega$ need not be convex. Then $u$ is weakly differentiable on $\Omega$, and $|\nabla u|\le L$ almost everywhere.
-1. If $\Omega$ is convex, a function belongs to $W^{1,\infty}(\Omega)$ if and only if it is equal almost everywhere to a bounded Lipschitz function on $\Omega$, and $\|\nabla u\|_\infty$ is the least Lipschitz constant of this function.
+1. If $\Omega$ is convex, a function $u$ belongs to $W^{1,\infty}(\Omega)$ if and only if it is equal almost everywhere to a bounded Lipschitz function $v$ on $\Omega$, and then $\|\nabla u\|_\infty$ is the least Lipschitz constant of $v$.
 
 :::
 
@@ -251,10 +260,13 @@ Let $n=1$, let $I\subseteq\mathbb{R}$ be an open interval with closure $\overlin
 :::{prf:proof}
 (1) Let $\varphi$ be a test function on $I$, and let $[a,b]\subseteq I$ be a compact interval that contains its support. Then $\int_a^b\varphi'(x)\,dx=0$ and $\int_t^b\varphi'(x)\,dx=-\varphi(t)$ for $a\le t\le b$. So
 $$
-\int_Iu\varphi'\,dx=\int_a^b\Bigl(u(a)+\int_a^xg(t)\,dt\Bigr)\varphi'(x)\,dx=\int_a^bg(t)\int_t^b\varphi'(x)\,dx\,dt=-\int_Ig\varphi\,dt.
+\begin{aligned}
+\int_Iu\varphi'\,dx&=\int_a^b\Bigl(u(a)+\int_a^xg(t)\,dt\Bigr)\varphi'(x)\,dx\\
+&=\int_a^bg(t)\int_t^b\varphi'(x)\,dx\,dt=-\int_Ig\varphi\,dt.
+\end{aligned}
 $$
 
-(2) Let $c\in I$. By Hölder's inequality $u'$ is integrable on the bounded subintervals of $I$, so $v(x)=\int_c^xu'(t)\,dt$ is defined and continuous for $x\in\overline I$. By (1) it is weakly differentiable on $I$ with $v'=u'$. So $u-v$ has weak derivative $0$, and it is equal to a constant almost everywhere
+(2) Let $c\in I$. By Hölder's inequality $u'$ is integrable on the bounded subintervals of $I$, so $v(x)=\int_c^xu'(t)\,dt$ is defined and continuous for $x\in\overline I$. By (1) it is weakly differentiable on $I$ with $v'=u'$. So $u-v$ has weak derivative $0$ ({prf:ref}`prop-weak-derivative-properties`(1)), and it is equal to a constant almost everywhere
 ({prf:ref}`cor-zero-weak-gradient`). This gives the continuous representative and the first formula. The second one follows by Hölder's inequality.
 
 (3) Let $J\subseteq I$ be an open interval of length $\ell$ whose closure contains $x$. For $y\in J$ we have $|u(x)|\le|u(y)|+\ell^{1-1/p}\|u'\|_p$ by (2). We take the mean over $y\in J$, and $\frac1\ell\int_J|u|\,dy\le\ell^{-1/p}\|u\|_p$ by Hölder's inequality.

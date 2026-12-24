@@ -61,20 +61,21 @@ $1\le i\le n$ let $\hat x_i\in\mathbb{R}^{n-1}$ be the point that is obtained fr
 
 Let $f_1,\dots,f_n\colon\mathbb{R}^{n-1}\to[0,\infty)$ be measurable functions. Then
 $$
-\int_{\mathbb{R}^n}\prod_{i=1}^nf_i(\hat x_i)\,dx\le\prod_{i=1}^n\Bigl(\int_{\mathbb{R}^{n-1}}f_i(y)^{n-1}\,dy\Bigr)^{1/(n-1)}.
+\int_{\mathbb{R}^n}\prod_{i=1}^nf_i(\hat x_i)\,dx\le\prod_{i=1}^n\Bigl(\int_{\mathbb{R}^{n-1}}f_i(y)^{n-1}\,dy\Bigr)^{1/(n-1)},
 $$
+where $0\cdot\infty=0$ on the right-hand side.
 :::
 
 :::{prf:proof}
 We use induction on $n$. For $n=2$ the left-hand side is $\iint f_1(x_2)f_2(x_1)\,dx_1dx_2$, and both sides are equal. Suppose that the inequality holds for some $n\ge2$, and let $f_1,\dots,f_{n+1}$ be measurable functions $\mathbb{R}^n\to[0,\infty)$. If one of the integrals
 $\int f_i^n\,dy$ is $0$, then $f_i=0$ almost everywhere, and both sides vanish. So we may assume that all of them are positive, and also that they are finite. Let $n'=n/(n-1)$.
 
-We write the points of $\mathbb{R}^{n+1}$ as $(x,t)$ with $x\in\mathbb{R}^n$ and $t\in\mathbb{R}$. The function $f_{n+1}$ depends only on $x$, and the function $f_i$ with $i\le n$ depends on $(\hat x_i,t)$. For fixed $t$ Hölder's inequality with the exponents $n$ and $n'$ gives
+We write the points of $\mathbb{R}^{n+1}$ as $(x,t)$ with $x\in\mathbb{R}^n$ and $t\in\mathbb{R}$. The function $f_{n+1}$ depends only on $x$, and the function $f_i$ with $i\le n$ depends on $(\hat x_i,t)$. For almost all $t$ Hölder's inequality ({prf:ref}`thm-lp-spaces`(1)) with the exponents $n$ and $n'$ gives
 $$
 \int_{\mathbb{R}^n}f_{n+1}(x)\prod_{i=1}^nf_i(\hat x_i,t)\,dx\le\|f_{n+1}\|_n\Bigl(\int_{\mathbb{R}^n}\prod_{i=1}^nf_i(\hat x_i,t)^{n'}\,dx\Bigr)^{1/n'}.
 $$
 The inductive hypothesis for the functions $f_i(\cdot,t)^{n'}$ bounds the last integral by the product of the numbers $\bigl(\int_{\mathbb{R}^{n-1}}f_i(y,t)^n\,dy\bigr)^{1/(n-1)}$, because $n'(n-1)=n$. As $1/n'=(n-1)/n$, the right-hand side of the display is at most
-$\|f_{n+1}\|_n\prod_{i=1}^ng_i(t)$ with $g_i(t)=\bigl(\int_{\mathbb{R}^{n-1}}f_i(y,t)^n\,dy\bigr)^{1/n}$. We integrate over $t$ and apply Hölder's inequality to the $n$ functions $g_1,\dots,g_n$ with all exponents equal to $n$. Since $\int_{\mathbb{R}}g_i(t)^n\,dt=\|f_i\|_n^n$, this gives the inequality for $n+1$.
+$\|f_{n+1}\|_n\prod_{i=1}^ng_i(t)$ with $g_i(t)=\bigl(\int_{\mathbb{R}^{n-1}}f_i(y,t)^n\,dy\bigr)^{1/n}$. We integrate over $t$ and apply Hölder's inequality to the $n$ functions $g_1,\dots,g_n$ with all exponents equal to $n$; the inequality for several functions follows by induction from the one for two. Since $\int_{\mathbb{R}}g_i(t)^n\,dt=\|f_i\|_n^n$, this gives the inequality for $n+1$.
 :::
 
 :::{prf:theorem} Gagliardo–Nirenberg–Sobolev inequality
@@ -101,7 +102,10 @@ because $\sum_i|\partial_iu|\le\sqrt n\,|\nabla u|$ by the Cauchy–Schwarz ineq
 
 *Step 2: $1<p<n$, for a test function $u\ne0$ on $\Omega$.* Let $\gamma=(n-1)p/(n-p)$. As $\gamma>1$, the function $|u|^\gamma$ is continuously differentiable with $|\nabla|u|^\gamma|=\gamma|u|^{\gamma-1}|\nabla u|$. Step 1 and Hölder's inequality give
 $$
-\Bigl(\int|u|^{\gamma n/(n-1)}\,dx\Bigr)^{(n-1)/n}\le\frac\gamma{2\sqrt n}\int|u|^{\gamma-1}|\nabla u|\,dx\le\frac\gamma{2\sqrt n}\Bigl(\int|u|^{(\gamma-1)p'}\,dx\Bigr)^{1/p'}\|\nabla u\|_p.
+\begin{aligned}
+\Bigl(\int|u|^{\gamma n/(n-1)}\,dx\Bigr)^{(n-1)/n}&\le\frac\gamma{2\sqrt n}\int|u|^{\gamma-1}|\nabla u|\,dx\\
+&\le\frac\gamma{2\sqrt n}\Bigl(\int|u|^{(\gamma-1)p'}\,dx\Bigr)^{1/p'}\|\nabla u\|_p.
+\end{aligned}
 $$
 Here $\gamma n/(n-1)=np/(n-p)=p^*$. Also $\gamma-1=n(p-1)/(n-p)$, so $(\gamma-1)p'=p^*$. As $u\ne0$, the integral of $|u|^{p^*}$ is positive and finite, and we can divide by its power $1/p'$. Since $(n-1)/n-1/p'=1/p-1/n=1/p^*$, the result is $\|u\|_{p^*}\le S\|\nabla u\|_p$.
 
@@ -109,7 +113,7 @@ Here $\gamma n/(n-1)=np/(n-p)=p^*$. Also $\gamma-1=n(p-1)/(n-p)$, so $(\gamma-1)
 subsequence of $(u_k)$ converges to $u$ almost everywhere. So the inequality for $u_k$ gives the one for $u$ in the limit. The last claim follows from $W^{1,p}_0(\mathbb{R}^n)=W^{1,p}(\mathbb{R}^n)$ ({prf:ref}`prop-sobolev-zero-boundary`(3)).
 :::
 
-The theorem holds only for functions with boundary values zero: a constant function on a bounded set has gradient zero.
+Without the condition on the boundary values the inequality can fail: a constant function other than $0$ on a bounded set has gradient zero.
 
 ## Interpolation inequalities
 
@@ -132,7 +136,7 @@ The theorem holds only for functions with boundary values zero: a constant funct
 :::{prf:proof}
 (1) By Hölder's inequality $\|u\|_q\le\|u\|_{p^*}^\theta\|u\|_r^{1-\theta}$, and {prf:ref}`thm-gagliardo-nirenberg-sobolev` bounds the first factor.
 
-(2) Let $u\ne0$ be a test function on $\Omega$, let $n'=n/(n-1)$ and $G=\|\nabla u\|_n$, and let $\Phi(s)=\int|u|^s\,dx$ for $s\ge1$. For $s\ge1$ let $\sigma=1+s/n'$. The function $|u|^\sigma$ is continuously differentiable with compact support, so it belongs to $W^{1,1}(\mathbb{R}^n)$.
+(2) Let $u\ne0$ be a test function on $\Omega$, let $n'=n/(n-1)$ and $G=\|\nabla u\|_n$, and let $\Phi(s)=\int|u|^s\,dx$ for $s\ge1$. For $s\ge1$ let $\sigma=1+s/n'$. The function $|u|^\sigma$ is continuously differentiable with compact support, so it belongs to $W^{1,1}(\mathbb{R}^n)$ ({prf:ref}`prop-weak-derivative-properties`(2)).
 {prf:ref}`thm-gagliardo-nirenberg-sobolev` with $p=1$ and Hölder's inequality with the exponents $n'$ and $n$ give
 $$
 \Phi(\sigma n')^{1/n'}=\bigl\||u|^\sigma\bigr\|_{n'}\le\frac\sigma{2\sqrt n}\int|u|^{s/n'}|\nabla u|\,dx\le\frac\sigma{2\sqrt n}\,\Phi(s)^{1/n'}\,G.
@@ -152,7 +156,7 @@ For $n\le r\le q<\infty$ this holds for $s=r$ and for $s=q$, and the inequality 
 :label: cor-ladyzhenskaya-inequality
 
 1. Let $n=2$. Every $u\in W^{1,2}_0(\Omega)$ belongs to $L^4(\Omega)$, and $\|u\|_4^2\le\|u\|_2\,\|\nabla u\|_2$.
-1. Let $n=3$. Every $u\in W^{1,2}_0(\Omega)$ belongs to $L^4(\Omega)$, and $\|u\|_4\le C\,\|u\|_2^{1/4}\,\|\nabla u\|_2^{3/4}$ with $C=(2/\sqrt3)^{3/4}$.
+1. Let $n=3$ and $C=(2/\sqrt3)^{3/4}$. Every $u\in W^{1,2}_0(\Omega)$ belongs to $L^4(\Omega)$, and $\|u\|_4\le C\,\|u\|_2^{1/4}\,\|\nabla u\|_2^{3/4}$.
 
 :::
 
@@ -182,7 +186,7 @@ $\|\nabla u\|_p$ and $\|u\|_p$ are at most $\|u\|_{1,p}$. For $\Omega=\mathbb{R}
 (2) By Hölder's inequality $\|u\|_q\le|\Omega|^{1/q-1/p^*}\|u\|_{p^*}$, and {prf:ref}`thm-gagliardo-nirenberg-sobolev` applies.
 
 (3) Let $\zeta$ be a test function on $\Omega$ that is equal to $1$ on $\Omega'$ and satisfies $0\le\zeta\le1$. For $u\in W^{1,p}(\Omega)$ the function $\zeta u$ belongs to $W^{1,p}(\Omega)$ with $\nabla(\zeta u)=\zeta\nabla u+u\nabla\zeta$, and it vanishes outside the support of $\zeta$. So it belongs to
-$W^{1,p}_0(\Omega)$ ({prf:ref}`prop-sobolev-zero-boundary`(2)), and its norm in $W^{1,p}(\Omega)$ is at most $(2+\sup|\nabla\zeta|)\|u\|_{1,p}$. Now (1) applies to $\zeta u$, which is equal to $u$ on $\Omega'$.
+$W^{1,p}_0(\Omega)$ ({prf:ref}`prop-weak-derivative-properties`(3) and {prf:ref}`prop-sobolev-zero-boundary`(2)), and its norm in $W^{1,p}(\Omega)$ is at most $(2+\sup|\nabla\zeta|)\|u\|_{1,p}$. Now (1) applies to $\zeta u$, which is equal to $u$ on $\Omega'$.
 :::
 
 :::{prf:theorem} Compact embeddings into $L^q$
@@ -195,12 +199,13 @@ Let $\Omega$ be bounded, and let $1\le p<n$ and $1\le q<p^*$, or let $p=n$ and $
 Let $m=p^*$ if $p<n$, and let $m$ be a real number with $m>q$ and $m\ge n$ if $p=n$. Let $(u_k)$ be a bounded sequence in $W^{1,p}_0(\Omega)$. By {prf:ref}`thm-rellich-kondrachov` a subsequence $(u_{k_j})$ converges in $L^p(\Omega)$, and hence in $L^1(\Omega)$, because $\Omega$ has finite measure. By
 {prf:ref}`cor-sobolev-embeddings`(1) the sequence is bounded in $L^m(\Omega)$. As $1\le q<m$, there is $\theta\in[0,1)$ with $\frac1q=(1-\theta)+\frac\theta m$, and Hölder's inequality gives $\|u_{k_i}-u_{k_j}\|_q\le\|u_{k_i}-u_{k_j}\|_1^{1-\theta}\,\|u_{k_i}-u_{k_j}\|_m^\theta$. The first factor tends to $0$ as
 $i,j\to\infty$, and the second one is bounded. So $(u_{k_j})$ is a Cauchy sequence in $L^q(\Omega)$.
+Hence every sequence in the image of the unit ball has a Cauchy subsequence. So this image is totally bounded ({prf:ref}`thm-totally-bounded-criteria`), and its closure in the complete space $L^q(\Omega)$ is compact ({prf:ref}`cor-compact-closure-complete`).
 :::
 
 :::{prf:proposition} Embeddings that are not compact
 :label: prop-sobolev-embeddings-not-compact
 
-1. Let $1\le p<n$. The inclusion of $W^{1,p}_0(\Omega)$ in $L^{p^*}(\Omega)$ is not a compact operator.
+1. Let $1\le p<n$. The inclusion of $W^{1,p}_0(\Omega)$ in $L^{p^*}(\Omega)$, which is given by {prf:ref}`thm-gagliardo-nirenberg-sobolev`, is not a compact operator.
 1. Let $1\le p<\infty$ and $1\le q\le\infty$, and suppose that $\Omega$ contains infinitely many pairwise disjoint open balls of the same radius. Then there are a bounded sequence $(u_k)$ in $W^{1,p}_0(\Omega)$ and a number $c>0$ such that $u_k\in L^q(\Omega)$ and $\|u_k-u_l\|_q\ge c$ for all $k\ne l$. So the inclusion of
    $W^{1,p}_0(\Omega)$ in $L^q(\Omega)$ is not a compact operator when it is defined, and in particular $W^{1,p}(\mathbb{R}^n)$ is not compactly embedded in $L^p(\mathbb{R}^n)$.
 
@@ -220,12 +225,12 @@ has no subsequence that converges in $L^q(\Omega)$. The last claim follows from 
 
 % history
 
-In 1938 Sobolev proved that functions of $n$ variables whose derivatives of order $l$ are
-integrable to a power $p>1$ on bounded regions, with $lp<n$, are integrable there to the power $q$
-given by $1/q=1/p-l/n$ {cite:p}`Sobolev1938`. He represented a function by integrals of its
-derivatives against powers of the distance, and estimated these by a generalisation of an integral
-inequality of F. Riesz. For $p=1$ his method gave only the exponents below the limiting one, and
-he remarked that examples show that the exponent cannot be raised.
+In 1938 Sobolev proved that functions on $\mathbb{R}^n$ whose derivatives up to the order $l$ are
+integrable to a power $p>1$ on every bounded region, with $lp<n$, are integrable on every bounded
+region to the power $q$ given by $1/q=1/p-l/n$ {cite:p}`Sobolev1938`. He represented a function by
+integrals of its derivatives against powers of the distance, and estimated these by a
+generalisation of an integral inequality of F. Riesz. For $p=1$ his method gave only the exponents
+below the limiting one, and he remarked that examples show that the exponent cannot be raised.
 
 The limiting exponent for $p=1$ was reached twenty years later by Gagliardo and by Nirenberg, with
 a more elementary method: it integrates along lines parallel to the axes, and combines the

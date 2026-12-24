@@ -2,7 +2,7 @@
 # Trudinger's inequality
 
 Let $n\ge2$. A function in $W^{1,p}(\mathbb{R}^n)$ is continuous if $p>n$ ({prf:ref}`thm-morrey-inequality`), and it belongs to $L^{np/(n-p)}(\mathbb{R}^n)$ if $p<n$ ({prf:ref}`thm-gagliardo-nirenberg-sobolev`). In the borderline case $p=n$ it belongs to $L^q(\mathbb{R}^n)$ for all finite $q\ge n$ ({prf:ref}`cor-sobolev-embeddings`), but it
-need not be bounded. This page shows how large such a function can be. On sets of finite measure not only the powers of $|u|$ are integrable, but also $\exp(c|u|^{n/(n-1)})$, and the exponent $n/(n-1)$ is the best possible one. Also, the deviations of $u$ from its means over balls are bounded in the mean.
+need not be bounded. This page shows how large such a function can be. If $u$ has boundary values zero on an open set of finite measure, not only the powers of $|u|$ are integrable there, but also $\exp(c|u|^{n/(n-1)})$ for all $c>0$, and the exponent $n/(n-1)$ is the best possible one. Also, the deviations of $u$ from its means over balls are bounded in the mean.
 
 This page contains:
 
@@ -45,14 +45,17 @@ which tends to $0$. So {prf:ref}`prop-weak-derivative-properties`(2) and (4) giv
 
 Let $n\ge2$.
 
-1. On $B=B(0,1)$ let $u(x)=\log\log(4/|x|)$. This is $g(|x|)$ for $g(r)=\log\log(4/r)$ with $g'(r)=-1/(r\log(4/r))$, and the substitution $s=\log(4/r)$ gives
+1. On $B=B(0,1)$ let $u(x)=\log\log(4/|x|)$. This is $g(|x|)$ for $g(r)=\log\log(4/r)$ with $g'(r)=-1/(r\log(4/r))$, and $|g'(r)|\,r^{n-1}\le r^{n-2}/\log4$ is bounded. So {prf:ref}`lem-radial-weak-derivative` applies, and with $\varrho\to1$ and the substitution $s=\log(4/r)$ it gives
    $$
    \int_B|\nabla u|^n\,dx=n\omega_n\int_0^1\frac{dr}{r\,(\log(4/r))^n}=n\omega_n\int_{\log4}^\infty\frac{ds}{s^n}<\infty.
    $$
    As $0\le u\le\log(4/|x|)$ and all powers of the logarithm are integrable on $B$, we have $u\in W^{1,n}(B)$. But $u(x)\to\infty$ as $x\to0$.
-1. On $B(0,\frac12)$ let $u_a(x)=(\log(1/|x|))^a$ with $0<a<1-\frac1n$. The substitution $s=\log(1/r)$ gives
+1. On $B(0,\frac12)$ let $u_a(x)=(\log(1/|x|))^a$ with $0<a<1-\frac1n$. The lemma applies as in (1), because $a(\log(1/r))^{a-1}r^{n-2}$ is bounded for $r<\frac12$, and the substitution $s=\log(1/r)$ gives
    $$
-   \int_{B(0,1/2)}|\nabla u_a|^n\,dx=n\omega_n\int_0^{1/2}\frac{a^n}{r}\Bigl(\log\frac1r\Bigr)^{-n(1-a)}dr=n\omega_na^n\int_{\log2}^\infty s^{-n(1-a)}\,ds<\infty,
+   \begin{aligned}
+   \int_{B(0,1/2)}|\nabla u_a|^n\,dx&=n\omega_n\int_0^{1/2}\frac{a^n}{r}\Bigl(\log\frac1r\Bigr)^{-n(1-a)}dr\\
+   &=n\omega_na^n\int_{\log2}^\infty s^{-n(1-a)}\,ds<\infty,
+   \end{aligned}
    $$
    because $n(1-a)>1$. The powers of $u_a$ are integrable as in (1), so $u_a\in W^{1,n}(B(0,\frac12))$, and $u_a(x)\to\infty$ as $x\to0$.
 
@@ -96,7 +99,7 @@ As $|\Omega|<\infty$, we have $W^{1,p}_0(\Omega)\subseteq W^{1,1}_0(\Omega)$ by 
 $q=p$, and the third one is the case $p=n$, in which $1-\delta=\frac1{n'}+\frac1q$ and $\frac1n-\delta=\frac1q$.
 :::
 
-The first inequality includes the boundedness of $u$ for $p>n$, with $q=\infty$. For $p<n$ and $q<p^*$ it gives explicit constants for {prf:ref}`cor-sobolev-embeddings`(2), but they tend to $\infty$ as $q\to p^*$. For $p=n$ the constant grows like $q^{1/n'}$, and this is what is needed to sum the exponential series:
+The first inequality includes the boundedness of $u$ for $p>n$, with $q=\infty$. For $p<n$ and $p\le q<p^*$ it gives another constant in the inequality of {prf:ref}`cor-sobolev-embeddings`(2), and this one tends to $\infty$ as $q\to p^*$. For $p=n$ the constant grows like $q^{1/n'}$, and this is what is needed to sum the exponential series:
 
 :::{prf:theorem} Trudinger's inequality
 :label: thm-trudinger-inequality
@@ -153,7 +156,10 @@ Let $n\ge2$, $s>n/(n-1)$, and $B=B(0,\frac12)$. There is a function $u\in W^{1,n
 :::{prf:proof}
 As $\frac1s<\frac1{n'}=1-\frac1n$, there is a number $a$ with $\frac1s<a<1-\frac1n$. Let $u=\zeta u_a$ as in {prf:ref}`ex-log-log-sobolev`, and let $0<\varrho<\frac12$ be such that $\zeta=1$ on $B(0,\varrho)$. With $t=\log(1/r)$ we get
 $$
-\int_B\exp(\lambda|u|^s)\,dx\ge n\omega_n\int_0^\varrho\exp\Bigl(\lambda\Bigl(\log\frac1r\Bigr)^{as}\Bigr)r^{n-1}\,dr=n\omega_n\int_{\log(1/\varrho)}^\infty\exp(\lambda t^{as}-nt)\,dt=\infty,
+\begin{aligned}
+\int_B\exp(\lambda|u|^s)\,dx&\ge n\omega_n\int_0^\varrho\exp\Bigl(\lambda\Bigl(\log\frac1r\Bigr)^{as}\Bigr)r^{n-1}\,dr\\
+&=n\omega_n\int_{\log(1/\varrho)}^\infty\exp(\lambda t^{as}-nt)\,dt=\infty,
+\end{aligned}
 $$
 because $as>1$.
 :::
@@ -216,7 +222,10 @@ We divide by $|B|=\omega_nR^n$. As $|\nabla u|^n$ is integrable on $\mathbb{R}^n
 The function $f(x)=\log|x|$ on $\mathbb{R}^n$ is not essentially bounded, but $f\in\mathrm{BMO}(\mathbb{R}^n)$ with $\|f\|_{\mathrm{BMO}}\le2\cdot3^n$. We use {prf:ref}`prop-bmo-properties`(1) for a ball $B=B(z,R)$. If $|z|\ge2R$, then $\frac12|z|\le|x|\le\frac32|z|$ for $x\in B$, so
 $\bigl|\log|x|-\log|z|\bigr|\le\log2$ on $B$, and the mean oscillation is at most $2\log2$. If $|z|<2R$, then $B\subseteq B(0,3R)$, and with $c=\log(3R)$ we get
 $$
-\frac2{|B|}\int_B\bigl|\log|x|-c\bigr|\,dx\le\frac2{\omega_nR^n}\int_{B(0,3R)}\log\frac{3R}{|x|}\,dx=2\cdot3^n\,n\int_0^1r^{n-1}\log\frac1r\,dr=\frac{2\cdot3^n}n.
+\begin{aligned}
+\frac2{|B|}\int_B\bigl|\log|x|-c\bigr|\,dx&\le\frac2{\omega_nR^n}\int_{B(0,3R)}\log\frac{3R}{|x|}\,dx\\
+&=2\cdot3^n\,n\int_0^1r^{n-1}\log\frac1r\,dr=\frac{2\cdot3^n}n.
+\end{aligned}
 $$
 The mean oscillation of $f$ on $B(0,r)$ does not depend on $r$, because $\log|rx|=\log r+\log|x|$, and it is positive, because $f$ is not constant on $B(0,1)$. So it does not tend to $0$ as $r\to0$, in contrast to the functions in {prf:ref}`thm-sobolev-bmo`. In fact $|\nabla f|=1/|x|$ is not in $L^n$ near $0$.
 :::
@@ -238,13 +247,14 @@ on this page follows this book.
 John and Nirenberg proved that functions of bounded mean oscillation are exponentially integrable
 on balls; Gilbarg and Trudinger prove a form of their theorem for functions whose gradients
 satisfy a growth condition {cite:p}`GilbargTrudinger2001`. Fefferman and Stein identified the
-space of these functions with the dual of the Hardy space $H^1$, as Bourdaud recalls in his study
-of its subspaces, whose definition of $\mathrm{BMO}$ is used here {cite:p}`Bourdaud2002`. The
-unbounded functions in {prf:ref}`ex-log-log-sobolev` are taken, with small changes, from the
-lecture notes of Hunter {cite:p}`Hunter2014` and the book of Brezis {cite:p}`Brezis2011`.
+space of these functions, modulo the constant functions, with the dual of the Hardy space $H^1$,
+as Bourdaud recalls in his study of its subspaces, whose definition of $\mathrm{BMO}$ is used here
+{cite:p}`Bourdaud2002`. The unbounded functions in {prf:ref}`ex-log-log-sobolev` are taken, with
+small changes, from the lecture notes of Hunter {cite:p}`Hunter2014` and the book of Brezis
+{cite:p}`Brezis2011`.
 
 % formalisation-note
 
 The results of this page are formalised in Tau Ceti for the most part. In the folder `TauCeti/Analysis/Sobolev` the function $\log\log(4/|x|)$ is in `Local/LogLogExample.lean`, the bound by the potential of the gradient in `Poincare/Potential.lean`, the inequality on sets of finite measure in `FiniteMeasure.lean`, Trudinger's inequality in `Trudinger.lean`, and the
 mean oscillation of Sobolev functions in `W1p/BoundedMeanOscillation.lean`. The functions of bounded mean oscillation are defined in `TauCeti/MeasureTheory/Function/BoundedMeanOscillation.lean`, and the logarithm is in the file `Log.lean` of the folder of the same name. These files are by the Tau Ceti contributors. Radial functions as in
-{prf:ref}`lem-radial-weak-derivative` and {prf:ref}`prop-trudinger-exponent` are not formalised there in the form given here, and the integrability of $\exp(\lambda|u|^{n/(n-1)})$ for all $\lambda$ is formalised only for $\exp(\lambda|u|)$.
+{prf:ref}`lem-radial-weak-derivative` and {prf:ref}`prop-trudinger-exponent` are not formalised there in the form given here, and of {prf:ref}`cor-trudinger-all-multiples` only the integrability of $\exp(\lambda|u|)$ on compact sets is formalised.
