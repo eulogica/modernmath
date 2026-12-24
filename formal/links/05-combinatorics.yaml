@@ -3095,3 +3095,298 @@ prop:linear-hypergraph:
     note: >-
       The statement is the same as here.
     checked: 2026-12-24
+
+# 50 Incidence systems and block designs
+
+def:incidence-system:
+  - decl: [IncidenceSystem, IncidenceSystem.IsSimple, IncidenceSystem.IsUniform]
+    match: definition
+    note: >-
+      The set X is a set of elements of a type, and the family of the blocks is indexed by a type. The
+      last declaration says that every block has k elements, where an infinite set counts as a set with 0
+      elements. So infinite blocks are allowed there for k = 0.
+    checked: 2026-12-24
+
+def:incidence-system-hypergraph:
+  - decl: [IncidenceSystem.toHypergraph, IncidenceSystem.ofHypergraph]
+    match: definition
+    note: >-
+      The index type of the incidence system of a hypergraph is the type of all sets of vertices, and the
+      set of the indices is the set of the edges.
+    checked: 2026-12-24
+
+prop:incidence-system-basic:
+  - decl: [IncidenceSystem.biUnion_block_subset, IncidenceSystem.IsUniform.finite_block, IncidenceSystem.IsUniform.nonempty_block, IncidenceSystem.IsSimple.ofHypergraph, IncidenceSystem.toHypergraph_ofHypergraph]
+    match: same
+    note: >-
+      The first declaration is (1), the next two are (2), and the last two are (3).
+    checked: 2026-12-24
+
+ex:incidence-systems:
+  - decl: [IncidenceSystem.discrete, IncidenceSystem.indiscrete, IncidenceSystem.IsSimple.discrete, IncidenceSystem.IsSimple.indiscrete, IncidenceSystem.IsUniform.discrete, IncidenceSystem.IsUniform.indiscrete]
+    match: same
+    note: >-
+      The first two declarations are the two incidence systems, and the other ones are their properties.
+    checked: 2026-12-24
+
+prop:incidence-count:
+  - decl: [Configuration.lineCount, Configuration.pointCount, Configuration.sum_lineCount_eq_sum_pointCount]
+    match: same
+    note: >-
+      The statement is formulated in Mathlib for a relation between a finite type of points and a finite
+      type of lines. The lines are the indices of the blocks here.
+    checked: 2026-12-24
+
+# 51 Projective planes
+
+def:configuration:
+  - decl: [Configuration.Nondegenerate, Configuration.HasLines, Configuration.HasPoints, Configuration.lineCount, Configuration.pointCount, Configuration.Dual]
+    match: definition
+    note: >-
+      The lines are elements of a type, and the relation is a membership relation between the points and
+      the lines. The declarations HasLines and HasPoints contain a chosen line through any two points and
+      a chosen point on any two lines, and they contain the condition that the configuration is
+      nondegenerate.
+    checked: 2026-12-24
+
+prop:configuration-dual:
+  - decl: [Configuration.Dual.Nondegenerate, Configuration.Dual.hasLines, Configuration.Dual.hasPoints, Configuration.HasLines.existsUnique_line, Configuration.HasPoints.existsUnique_point]
+    match: same
+    note: >-
+      The first declaration is (1), the next two are (2) for nondegenerate configurations, and the last
+      two are (3).
+    checked: 2026-12-24
+
+lem:configuration-injection:
+  - decl: Configuration.Nondegenerate.exists_injective_of_card_le
+    match: same
+    note: >-
+      The statement is the same as here.
+    checked: 2026-12-24
+
+lem:configuration-count:
+  - decl: [Configuration.HasLines.pointCount_le_lineCount, Configuration.HasPoints.lineCount_le_pointCount]
+    match: same
+    note: >-
+      The two declarations are (1) and (2). In Mathlib the number of the elements of an infinite set is 0.
+      So the declarations do not say that the other number is finite, but this is a part of the proofs.
+    checked: 2026-12-24
+
+thm:de-bruijn-erdos-lines:
+  - decl: [Configuration.HasLines.card_le, Configuration.HasPoints.card_le, Configuration.HasLines.exists_bijective_of_card_eq, Configuration.HasLines.lineCount_eq_pointCount, Configuration.HasLines.hasPoints, Configuration.HasPoints.lineCount_eq_pointCount, Configuration.HasPoints.hasLines]
+    match: same
+    note: >-
+      The first two declarations are (1) and (2), the next three are (3), and the last two are (4).
+    checked: 2026-12-24
+
+def:projective-plane:
+  - decl: Configuration.ProjectivePlane
+    match: definition
+    note: >-
+      The declaration contains the second condition of the proposition on equivalent conditions, in place
+      of the condition that there are four points such that no line passes through three of them.
+    checked: 2026-12-24
+
+cor:projective-plane-dual:
+  - decl: Configuration.ProjectivePlane.Dual.order
+    match: same
+    note: >-
+      The declaration says that the dual of a finite projective plane has the same order. The dual of any
+      projective plane is a projective plane by an instance without a name in the same file, which follows
+      the definition of a projective plane and is used in this declaration.
+    checked: 2026-12-24
+
+prop:projective-plane-regular:
+  - decl: [Configuration.ProjectivePlane.card_points_eq_card_lines, Configuration.ProjectivePlane.lineCount_eq_lineCount, Configuration.ProjectivePlane.pointCount_eq_pointCount, Configuration.ProjectivePlane.lineCount_eq_pointCount]
+    match: same
+    note: >-
+      The first declaration is the equality of the numbers of points and lines. The other ones say that
+      all the numbers of lines through a point and of points on a line are equal.
+    checked: 2026-12-24
+
+def:projective-plane-order:
+  - decl: [Configuration.ProjectivePlane.order, Configuration.ProjectivePlane.lineCount_eq, Configuration.ProjectivePlane.pointCount_eq]
+    match: definition
+    note: >-
+      The order is defined as the number of the lines through a chosen point minus 1. The other two
+      declarations say that it has the property that defines it here.
+    checked: 2026-12-24
+
+thm:projective-plane-order:
+  - decl: [Configuration.ProjectivePlane.one_lt_order, Configuration.ProjectivePlane.card_points, Configuration.ProjectivePlane.card_lines, Configuration.ProjectivePlane.Dual.order]
+    match: same
+    note: >-
+      The declarations are the statements of the theorem in the same order.
+    checked: 2026-12-24
+
+thm:projective-plane-field:
+  - decl: [Configuration.ofField.mem_iff, Configuration.ofField.eq_or_eq_of_orthogonal, Configuration.ofField.crossProduct_eq_zero_of_dotProduct_eq_zero]
+    match: partial
+    note: >-
+      The first declaration is the relation between the points and the lines, and the second one says that
+      two points on two lines are equal or the lines are equal. The projective plane is an instance
+      without a name in the same file, which follows these declarations. The order of the plane over a
+      finite field is not in this file.
+    checked: 2026-12-24
+
+# 52 Tiles and tilings
+
+def:prototile:
+  - decl: [DiscreteTiling.Prototile, DiscreteTiling.Protoset]
+    match: definition
+    note: >-
+      The symmetries are given as a subgroup of the stabiliser. The indices of a protoset are the elements
+      of a type.
+    checked: 2026-12-24
+
+def:placed-tile:
+  - decl: [DiscreteTiling.PlacedTile, DiscreteTiling.PlacedTile.coeSet]
+    match: definition
+    note: >-
+      The second element of a placed tile is an element of the quotient of the group by the image of the
+      group of symmetries. The second declaration is the set of points.
+    checked: 2026-12-24
+
+prop:placed-tile-equality:
+  - decl: [DiscreteTiling.PlacedTile.ext_iff_of_exists, DiscreteTiling.PlacedTile.ext_iff_of_preimage, DiscreteTiling.PlacedTile.coe_nonempty_iff, DiscreteTiling.PlacedTile.coe_finite_iff]
+    match: same
+    note: >-
+      The first two declarations are forms of (1), and the last two are (2).
+    checked: 2026-12-24
+
+prop:placed-tile-action:
+  - decl: [DiscreteTiling.PlacedTile.smul_mk_mk, DiscreteTiling.PlacedTile.smul_index, DiscreteTiling.PlacedTile.coe_smul, DiscreteTiling.PlacedTile.smul_mem_smul_iff, DiscreteTiling.PlacedTile.mem_smul_iff_smul_inv_mem, DiscreteTiling.PlacedTile.mem_inv_smul_iff_smul_mem]
+    match: same
+    note: >-
+      The first two declarations describe the action, which is given by instances without names in the
+      same file. The third one is (1), the fourth one is (2), and the last two are (3).
+    checked: 2026-12-24
+
+# 53 Young diagrams
+
+def:young-diagram:
+  - decl: [YoungDiagram, YoungDiagram.card, YoungDiagram.cells_subset_iff]
+    match: definition
+    note: >-
+      A Young diagram is a finite set of cells that is a lower set in the product order. The last
+      declaration says that the order is the inclusion.
+    checked: 2026-12-24
+
+prop:young-lattice:
+  - decl: [YoungDiagram.cells_sup, YoungDiagram.cells_inf, YoungDiagram.cells_bot]
+    match: partial
+    note: >-
+      The declarations say that the join is the union, that the meet is the intersection, and that the
+      least element is the empty diagram. The structure of a distributive lattice is an instance without a
+      name in the same file. Mathlib does not contain the statement that there is no greatest element.
+    checked: 2026-12-24
+
+def:young-transpose:
+  - decl: YoungDiagram.transpose
+    match: definition
+    note: >-
+      The definition is the same as here.
+    checked: 2026-12-24
+
+prop:young-transpose:
+  - decl: [YoungDiagram.transpose_transpose, YoungDiagram.card_transpose, YoungDiagram.transpose_le_iff, YoungDiagram.transposeOrderIso]
+    match: same
+    note: >-
+      The first two declarations are (1), the third one is (2), and the last one is the automorphism of
+      the ordered set.
+    checked: 2026-12-24
+
+def:row-lengths:
+  - decl: [YoungDiagram.rowLen, YoungDiagram.colLen, YoungDiagram.rowLen_eq_card, YoungDiagram.colLen_eq_card]
+    match: definition
+    note: >-
+      The length of the row i is defined as the smallest j such that (i, j) is not a cell. The last two
+      declarations say that it is the number of the cells.
+    checked: 2026-12-24
+
+prop:row-lengths:
+  - decl: [YoungDiagram.mem_iff_lt_rowLen, YoungDiagram.rowLen_transpose, YoungDiagram.colLen_transpose, YoungDiagram.mem_iff_lt_colLen, YoungDiagram.rowLen_anti, YoungDiagram.colLen_anti, YoungDiagram.sum_rowLens_eq_card]
+    match: same
+    note: >-
+      The first declaration is (1), the next three are (2), and the next two are (3). The last one is (4)
+      for the rows, and the statement for the columns follows with the transpose.
+    checked: 2026-12-24
+
+thm:young-diagrams-sequences:
+  - decl: [YoungDiagram.rowLens, YoungDiagram.equivListRowLens, YoungDiagram.ofRowLens, YoungDiagram.rowLen_ofRowLens, YoungDiagram.length_rowLens, YoungDiagram.sum_rowLens_eq_card]
+    match: same
+    note: >-
+      The first declaration is the sequence, and the second one is the bijection. Its inverse is described
+      by the next two. The last two are the number and the sum of the terms.
+    checked: 2026-12-24
+
+cor:young-diagrams-partitions:
+  - decl: [YoungDiagram.equivPartition, YoungDiagram.toPartition, YoungDiagram.ofPartition]
+    match: same
+    note: >-
+      The first declaration is the bijection, and the other two are the two maps.
+    checked: 2026-12-24
+
+def:conjugate-partition:
+  - decl: Nat.Partition.conjugate
+    match: definition
+    note: >-
+      The definition is the same as here. Self-conjugate partitions have no name in Mathlib.
+    checked: 2026-12-24
+
+prop:conjugate-partition:
+  - decl: Nat.Partition.conjugate_conjugate
+    match: partial
+    note: >-
+      The declaration is the first statement. Mathlib does not contain the description of the parts.
+    checked: 2026-12-24
+
+# 54 Semistandard Young tableaux
+
+def:semistandard-tableau:
+  - decl: [SemistandardYoungTableau, SemistandardYoungTableau.row_weak, SemistandardYoungTableau.col_strict, SemistandardYoungTableau.zeros]
+    match: definition
+    note: >-
+      A tableau is a function on all pairs of natural numbers, which is 0 outside the diagram. The entries
+      are natural numbers, and 0 is allowed.
+    checked: 2026-12-24
+
+prop:semistandard-monotone:
+  - decl: [SemistandardYoungTableau.row_weak_of_le, SemistandardYoungTableau.col_weak, SemistandardYoungTableau.col_strict]
+    match: same
+    note: >-
+      The first two declarations together are the first statement, and the last one gives the second
+      statement.
+    checked: 2026-12-24
+
+prop:highest-weight-tableau:
+  - decl: [SemistandardYoungTableau.highestWeight, SemistandardYoungTableau.highestWeight_apply]
+    match: partial
+    note: >-
+      The declarations are the first statement. Mathlib does not contain the comparison with the other
+      tableaux.
+    checked: 2026-12-24
+
+# 55 The combinatorial Nullstellensatz
+
+lem:polynomial-vanishing-grid:
+  - decl: MvPolynomial.eq_zero_of_eval_zero_at_prod_finset
+    match: same
+    note: >-
+      The variables are indexed by a finite type.
+    checked: 2026-12-24
+
+thm:combinatorial-nullstellensatz-ideal:
+  - decl: MvPolynomial.combinatorial_nullstellensatz_exists_linearCombination
+    match: same
+    note: >-
+      The variables are indexed by a finite type. The bound is stated for the degree of the product of g_i
+      and h_i, which is the sum of the two degrees if h_i is not 0.
+    checked: 2026-12-24
+
+thm:combinatorial-nullstellensatz:
+  - decl: MvPolynomial.combinatorial_nullstellensatz_exists_eval_ne_zero
+    match: same
+    note: >-
+      The variables are indexed by a finite type.
+    checked: 2026-12-24

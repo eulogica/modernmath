@@ -5970,6 +5970,302 @@
    "start": 76,
    "kind": "instance"
   },
+  "Configuration.Dual": {
+   "file": "Mathlib/Combinatorics/Configuration.lean",
+   "module": "Mathlib.Combinatorics.Configuration",
+   "line": 50,
+   "end": 51,
+   "start": 49,
+   "kind": "def"
+  },
+  "Configuration.Dual.Nondegenerate": {
+   "file": "Mathlib/Combinatorics/Configuration.lean",
+   "module": "Mathlib.Combinatorics.Configuration",
+   "line": 96,
+   "end": 99,
+   "start": 96,
+   "kind": "instance"
+  },
+  "Configuration.Dual.hasLines": {
+   "file": "Mathlib/Combinatorics/Configuration.lean",
+   "module": "Mathlib.Combinatorics.Configuration",
+   "line": 101,
+   "end": 104,
+   "start": 101,
+   "kind": "instance"
+  },
+  "Configuration.Dual.hasPoints": {
+   "file": "Mathlib/Combinatorics/Configuration.lean",
+   "module": "Mathlib.Combinatorics.Configuration",
+   "line": 106,
+   "end": 109,
+   "start": 106,
+   "kind": "instance"
+  },
+  "Configuration.HasLines": {
+   "file": "Mathlib/Combinatorics/Configuration.lean",
+   "module": "Mathlib.Combinatorics.Configuration",
+   "line": 85,
+   "end": 88,
+   "start": 84,
+   "kind": "class"
+  },
+  "Configuration.HasLines.card_le": {
+   "file": "Mathlib/Combinatorics/Configuration.lean",
+   "module": "Mathlib.Combinatorics.Configuration",
+   "line": 217,
+   "end": 237,
+   "start": 216,
+   "kind": "theorem"
+  },
+  "Configuration.HasLines.existsUnique_line": {
+   "file": "Mathlib/Combinatorics/Configuration.lean",
+   "module": "Mathlib.Combinatorics.Configuration",
+   "line": 116,
+   "end": 118,
+   "start": 116,
+   "kind": "theorem"
+  },
+  "Configuration.HasLines.exists_bijective_of_card_eq": {
+   "file": "Mathlib/Combinatorics/Configuration.lean",
+   "module": "Mathlib.Combinatorics.Configuration",
+   "line": 246,
+   "end": 252,
+   "start": 246,
+   "kind": "theorem"
+  },
+  "Configuration.HasLines.hasPoints": {
+   "file": "Mathlib/Combinatorics/Configuration.lean",
+   "module": "Mathlib.Combinatorics.Configuration",
+   "line": 288,
+   "end": 318,
+   "start": 285,
+   "kind": "def"
+  },
+  "Configuration.HasLines.lineCount_eq_pointCount": {
+   "file": "Mathlib/Combinatorics/Configuration.lean",
+   "module": "Mathlib.Combinatorics.Configuration",
+   "line": 254,
+   "end": 278,
+   "start": 254,
+   "kind": "theorem"
+  },
+  "Configuration.HasLines.pointCount_le_lineCount": {
+   "file": "Mathlib/Combinatorics/Configuration.lean",
+   "module": "Mathlib.Combinatorics.Configuration",
+   "line": 195,
+   "end": 208,
+   "start": 195,
+   "kind": "theorem"
+  },
+  "Configuration.HasPoints": {
+   "file": "Mathlib/Combinatorics/Configuration.lean",
+   "module": "Mathlib.Combinatorics.Configuration",
+   "line": 79,
+   "end": 82,
+   "start": 78,
+   "kind": "class"
+  },
+  "Configuration.HasPoints.card_le": {
+   "file": "Mathlib/Combinatorics/Configuration.lean",
+   "module": "Mathlib.Combinatorics.Configuration",
+   "line": 240,
+   "end": 242,
+   "start": 239,
+   "kind": "theorem"
+  },
+  "Configuration.HasPoints.existsUnique_point": {
+   "file": "Mathlib/Combinatorics/Configuration.lean",
+   "module": "Mathlib.Combinatorics.Configuration",
+   "line": 111,
+   "end": 114,
+   "start": 111,
+   "kind": "theorem"
+  },
+  "Configuration.HasPoints.hasLines": {
+   "file": "Mathlib/Combinatorics/Configuration.lean",
+   "module": "Mathlib.Combinatorics.Configuration",
+   "line": 323,
+   "end": 328,
+   "start": 320,
+   "kind": "def"
+  },
+  "Configuration.HasPoints.lineCount_eq_pointCount": {
+   "file": "Mathlib/Combinatorics/Configuration.lean",
+   "module": "Mathlib.Combinatorics.Configuration",
+   "line": 280,
+   "end": 283,
+   "start": 280,
+   "kind": "theorem"
+  },
+  "Configuration.HasPoints.lineCount_le_pointCount": {
+   "file": "Mathlib/Combinatorics/Configuration.lean",
+   "module": "Mathlib.Combinatorics.Configuration",
+   "line": 210,
+   "end": 212,
+   "start": 210,
+   "kind": "theorem"
+  },
+  "Configuration.Nondegenerate": {
+   "file": "Mathlib/Combinatorics/Configuration.lean",
+   "module": "Mathlib.Combinatorics.Configuration",
+   "line": 73,
+   "end": 76,
+   "start": 66,
+   "kind": "class"
+  },
+  "Configuration.Nondegenerate.exists_injective_of_card_le": {
+   "file": "Mathlib/Combinatorics/Configuration.lean",
+   "module": "Mathlib.Combinatorics.Configuration",
+   "line": 124,
+   "end": 165,
+   "start": 122,
+   "kind": "theorem"
+  },
+  "Configuration.ProjectivePlane": {
+   "file": "Mathlib/Combinatorics/Configuration.lean",
+   "module": "Mathlib.Combinatorics.Configuration",
+   "line": 335,
+   "end": 338,
+   "start": 332,
+   "kind": "class"
+  },
+  "Configuration.ProjectivePlane.Dual.order": {
+   "file": "Mathlib/Combinatorics/Configuration.lean",
+   "module": "Mathlib.Combinatorics.Configuration",
+   "line": 397,
+   "end": 398,
+   "start": 397,
+   "kind": "theorem"
+  },
+  "Configuration.ProjectivePlane.card_lines": {
+   "file": "Mathlib/Combinatorics/Configuration.lean",
+   "module": "Mathlib.Combinatorics.Configuration",
+   "line": 467,
+   "end": 468,
+   "start": 467,
+   "kind": "theorem"
+  },
+  "Configuration.ProjectivePlane.card_points": {
+   "file": "Mathlib/Combinatorics/Configuration.lean",
+   "module": "Mathlib.Combinatorics.Configuration",
+   "line": 439,
+   "end": 465,
+   "start": 439,
+   "kind": "theorem"
+  },
+  "Configuration.ProjectivePlane.card_points_eq_card_lines": {
+   "file": "Mathlib/Combinatorics/Configuration.lean",
+   "module": "Mathlib.Combinatorics.Configuration",
+   "line": 355,
+   "end": 356,
+   "start": 355,
+   "kind": "theorem"
+  },
+  "Configuration.ProjectivePlane.lineCount_eq": {
+   "file": "Mathlib/Combinatorics/Configuration.lean",
+   "module": "Mathlib.Combinatorics.Configuration",
+   "line": 402,
+   "end": 407,
+   "start": 402,
+   "kind": "theorem"
+  },
+  "Configuration.ProjectivePlane.lineCount_eq_lineCount": {
+   "file": "Mathlib/Combinatorics/Configuration.lean",
+   "module": "Mathlib.Combinatorics.Configuration",
+   "line": 360,
+   "end": 377,
+   "start": 360,
+   "kind": "theorem"
+  },
+  "Configuration.ProjectivePlane.lineCount_eq_pointCount": {
+   "file": "Mathlib/Combinatorics/Configuration.lean",
+   "module": "Mathlib.Combinatorics.Configuration",
+   "line": 387,
+   "end": 393,
+   "start": 387,
+   "kind": "theorem"
+  },
+  "Configuration.ProjectivePlane.one_lt_order": {
+   "file": "Mathlib/Combinatorics/Configuration.lean",
+   "module": "Mathlib.Combinatorics.Configuration",
+   "line": 416,
+   "end": 425,
+   "start": 416,
+   "kind": "theorem"
+  },
+  "Configuration.ProjectivePlane.order": {
+   "file": "Mathlib/Combinatorics/Configuration.lean",
+   "module": "Mathlib.Combinatorics.Configuration",
+   "line": 352,
+   "end": 353,
+   "start": 350,
+   "kind": "def"
+  },
+  "Configuration.ProjectivePlane.pointCount_eq": {
+   "file": "Mathlib/Combinatorics/Configuration.lean",
+   "module": "Mathlib.Combinatorics.Configuration",
+   "line": 411,
+   "end": 412,
+   "start": 411,
+   "kind": "theorem"
+  },
+  "Configuration.ProjectivePlane.pointCount_eq_pointCount": {
+   "file": "Mathlib/Combinatorics/Configuration.lean",
+   "module": "Mathlib.Combinatorics.Configuration",
+   "line": 381,
+   "end": 383,
+   "start": 381,
+   "kind": "theorem"
+  },
+  "Configuration.lineCount": {
+   "file": "Mathlib/Combinatorics/Configuration.lean",
+   "module": "Mathlib.Combinatorics.Configuration",
+   "line": 171,
+   "end": 172,
+   "start": 170,
+   "kind": "def"
+  },
+  "Configuration.ofField.crossProduct_eq_zero_of_dotProduct_eq_zero": {
+   "file": "Mathlib/Combinatorics/Configuration.lean",
+   "module": "Mathlib.Combinatorics.Configuration",
+   "line": 487,
+   "end": 500,
+   "start": 486,
+   "kind": "lemma"
+  },
+  "Configuration.ofField.eq_or_eq_of_orthogonal": {
+   "file": "Mathlib/Combinatorics/Configuration.lean",
+   "module": "Mathlib.Combinatorics.Configuration",
+   "line": 502,
+   "end": 510,
+   "start": 502,
+   "kind": "lemma"
+  },
+  "Configuration.ofField.mem_iff": {
+   "file": "Mathlib/Combinatorics/Configuration.lean",
+   "module": "Mathlib.Combinatorics.Configuration",
+   "line": 483,
+   "end": 484,
+   "start": 483,
+   "kind": "lemma"
+  },
+  "Configuration.pointCount": {
+   "file": "Mathlib/Combinatorics/Configuration.lean",
+   "module": "Mathlib.Combinatorics.Configuration",
+   "line": 177,
+   "end": 178,
+   "start": 176,
+   "kind": "def"
+  },
+  "Configuration.sum_lineCount_eq_sum_pointCount": {
+   "file": "Mathlib/Combinatorics/Configuration.lean",
+   "module": "Mathlib.Combinatorics.Configuration",
+   "line": 182,
+   "end": 191,
+   "start": 182,
+   "kind": "theorem"
+  },
   "Congruent": {
    "file": "Mathlib/Topology/MetricSpace/Congruence.lean",
    "module": "Mathlib.Topology.MetricSpace.Congruence",
@@ -10326,6 +10622,118 @@
    "end": 121,
    "start": 120,
    "kind": "theorem"
+  },
+  "DiscreteTiling.PlacedTile": {
+   "file": "Mathlib/Combinatorics/Tiling/Tile.lean",
+   "module": "Mathlib.Combinatorics.Tiling.Tile",
+   "line": 142,
+   "end": 146,
+   "start": 139,
+   "kind": "structure"
+  },
+  "DiscreteTiling.PlacedTile.coeSet": {
+   "file": "Mathlib/Combinatorics/Tiling/Tile.lean",
+   "module": "Mathlib.Combinatorics.Tiling.Tile",
+   "line": 196,
+   "end": 201,
+   "start": 194,
+   "kind": "def"
+  },
+  "DiscreteTiling.PlacedTile.coe_finite_iff": {
+   "file": "Mathlib/Combinatorics/Tiling/Tile.lean",
+   "module": "Mathlib.Combinatorics.Tiling.Tile",
+   "line": 226,
+   "end": 231,
+   "start": 226,
+   "kind": "lemma"
+  },
+  "DiscreteTiling.PlacedTile.coe_nonempty_iff": {
+   "file": "Mathlib/Combinatorics/Tiling/Tile.lean",
+   "module": "Mathlib.Combinatorics.Tiling.Tile",
+   "line": 215,
+   "end": 220,
+   "start": 215,
+   "kind": "lemma"
+  },
+  "DiscreteTiling.PlacedTile.coe_smul": {
+   "file": "Mathlib/Combinatorics/Tiling/Tile.lean",
+   "module": "Mathlib.Combinatorics.Tiling.Tile",
+   "line": 253,
+   "end": 256,
+   "start": 253,
+   "kind": "lemma"
+  },
+  "DiscreteTiling.PlacedTile.ext_iff_of_exists": {
+   "file": "Mathlib/Combinatorics/Tiling/Tile.lean",
+   "module": "Mathlib.Combinatorics.Tiling.Tile",
+   "line": 162,
+   "end": 175,
+   "start": 160,
+   "kind": "lemma"
+  },
+  "DiscreteTiling.PlacedTile.ext_iff_of_preimage": {
+   "file": "Mathlib/Combinatorics/Tiling/Tile.lean",
+   "module": "Mathlib.Combinatorics.Tiling.Tile",
+   "line": 179,
+   "end": 192,
+   "start": 177,
+   "kind": "lemma"
+  },
+  "DiscreteTiling.PlacedTile.mem_inv_smul_iff_smul_mem": {
+   "file": "Mathlib/Combinatorics/Tiling/Tile.lean",
+   "module": "Mathlib.Combinatorics.Tiling.Tile",
+   "line": 274,
+   "end": 276,
+   "start": 274,
+   "kind": "lemma"
+  },
+  "DiscreteTiling.PlacedTile.mem_smul_iff_smul_inv_mem": {
+   "file": "Mathlib/Combinatorics/Tiling/Tile.lean",
+   "module": "Mathlib.Combinatorics.Tiling.Tile",
+   "line": 270,
+   "end": 272,
+   "start": 270,
+   "kind": "lemma"
+  },
+  "DiscreteTiling.PlacedTile.smul_index": {
+   "file": "Mathlib/Combinatorics/Tiling/Tile.lean",
+   "module": "Mathlib.Combinatorics.Tiling.Tile",
+   "line": 248,
+   "end": 250,
+   "start": 248,
+   "kind": "lemma"
+  },
+  "DiscreteTiling.PlacedTile.smul_mem_smul_iff": {
+   "file": "Mathlib/Combinatorics/Tiling/Tile.lean",
+   "module": "Mathlib.Combinatorics.Tiling.Tile",
+   "line": 267,
+   "end": 268,
+   "start": 267,
+   "kind": "lemma"
+  },
+  "DiscreteTiling.PlacedTile.smul_mk_mk": {
+   "file": "Mathlib/Combinatorics/Tiling/Tile.lean",
+   "module": "Mathlib.Combinatorics.Tiling.Tile",
+   "line": 244,
+   "end": 244,
+   "start": 244,
+   "kind": "lemma"
+  },
+  "DiscreteTiling.Protoset": {
+   "file": "Mathlib/Combinatorics/Tiling/Tile.lean",
+   "module": "Mathlib.Combinatorics.Tiling.Tile",
+   "line": 110,
+   "end": 113,
+   "start": 107,
+   "kind": "structure"
+  },
+  "DiscreteTiling.Prototile": {
+   "file": "Mathlib/Combinatorics/Tiling/Tile.lean",
+   "module": "Mathlib.Combinatorics.Tiling.Tile",
+   "line": 79,
+   "end": 85,
+   "start": 76,
+   "kind": "structure"
   },
   "DiscreteTopology": {
    "file": "Mathlib/Topology/Order.lean",
@@ -21765,6 +22173,134 @@
    "end": 348,
    "start": 343,
    "kind": "lemma"
+  },
+  "IncidenceSystem": {
+   "file": "Mathlib/Combinatorics/Design/Defs.lean",
+   "module": "Mathlib.Combinatorics.Design.Defs",
+   "line": 52,
+   "end": 60,
+   "start": 49,
+   "kind": "structure"
+  },
+  "IncidenceSystem.IsSimple": {
+   "file": "Mathlib/Combinatorics/Design/Defs.lean",
+   "module": "Mathlib.Combinatorics.Design.Defs",
+   "line": 115,
+   "end": 116,
+   "start": 113,
+   "kind": "class"
+  },
+  "IncidenceSystem.IsSimple.discrete": {
+   "file": "Mathlib/Combinatorics/Design/Defs.lean",
+   "module": "Mathlib.Combinatorics.Design.Defs",
+   "line": 122,
+   "end": 122,
+   "start": 121,
+   "kind": "theorem"
+  },
+  "IncidenceSystem.IsSimple.indiscrete": {
+   "file": "Mathlib/Combinatorics/Design/Defs.lean",
+   "module": "Mathlib.Combinatorics.Design.Defs",
+   "line": 125,
+   "end": 125,
+   "start": 124,
+   "kind": "theorem"
+  },
+  "IncidenceSystem.IsSimple.ofHypergraph": {
+   "file": "Mathlib/Combinatorics/Design/Defs.lean",
+   "module": "Mathlib.Combinatorics.Design.Defs",
+   "line": 119,
+   "end": 119,
+   "start": 118,
+   "kind": "theorem"
+  },
+  "IncidenceSystem.IsUniform": {
+   "file": "Mathlib/Combinatorics/Design/Defs.lean",
+   "module": "Mathlib.Combinatorics.Design.Defs",
+   "line": 129,
+   "end": 130,
+   "start": 127,
+   "kind": "structure"
+  },
+  "IncidenceSystem.IsUniform.discrete": {
+   "file": "Mathlib/Combinatorics/Design/Defs.lean",
+   "module": "Mathlib.Combinatorics.Design.Defs",
+   "line": 135,
+   "end": 136,
+   "start": 134,
+   "kind": "theorem"
+  },
+  "IncidenceSystem.IsUniform.finite_block": {
+   "file": "Mathlib/Combinatorics/Design/Defs.lean",
+   "module": "Mathlib.Combinatorics.Design.Defs",
+   "line": 148,
+   "end": 151,
+   "start": 148,
+   "kind": "theorem"
+  },
+  "IncidenceSystem.IsUniform.indiscrete": {
+   "file": "Mathlib/Combinatorics/Design/Defs.lean",
+   "module": "Mathlib.Combinatorics.Design.Defs",
+   "line": 139,
+   "end": 141,
+   "start": 138,
+   "kind": "theorem"
+  },
+  "IncidenceSystem.IsUniform.nonempty_block": {
+   "file": "Mathlib/Combinatorics/Design/Defs.lean",
+   "module": "Mathlib.Combinatorics.Design.Defs",
+   "line": 143,
+   "end": 146,
+   "start": 143,
+   "kind": "theorem"
+  },
+  "IncidenceSystem.biUnion_block_subset": {
+   "file": "Mathlib/Combinatorics/Design/Defs.lean",
+   "module": "Mathlib.Combinatorics.Design.Defs",
+   "line": 71,
+   "end": 73,
+   "start": 71,
+   "kind": "theorem"
+  },
+  "IncidenceSystem.discrete": {
+   "file": "Mathlib/Combinatorics/Design/Defs.lean",
+   "module": "Mathlib.Combinatorics.Design.Defs",
+   "line": 101,
+   "end": 104,
+   "start": 99,
+   "kind": "def"
+  },
+  "IncidenceSystem.indiscrete": {
+   "file": "Mathlib/Combinatorics/Design/Defs.lean",
+   "module": "Mathlib.Combinatorics.Design.Defs",
+   "line": 108,
+   "end": 111,
+   "start": 106,
+   "kind": "def"
+  },
+  "IncidenceSystem.ofHypergraph": {
+   "file": "Mathlib/Combinatorics/Design/Defs.lean",
+   "module": "Mathlib.Combinatorics.Design.Defs",
+   "line": 81,
+   "end": 85,
+   "start": 79,
+   "kind": "def"
+  },
+  "IncidenceSystem.toHypergraph": {
+   "file": "Mathlib/Combinatorics/Design/Defs.lean",
+   "module": "Mathlib.Combinatorics.Design.Defs",
+   "line": 90,
+   "end": 93,
+   "start": 87,
+   "kind": "def"
+  },
+  "IncidenceSystem.toHypergraph_ofHypergraph": {
+   "file": "Mathlib/Combinatorics/Design/Defs.lean",
+   "module": "Mathlib.Combinatorics.Design.Defs",
+   "line": 96,
+   "end": 97,
+   "start": 95,
+   "kind": "theorem"
   },
   "IndepMatroid": {
    "file": "Mathlib/Combinatorics/Matroid/IndepAxioms.lean",
@@ -35380,6 +35916,30 @@
    "start": 164,
    "kind": "theorem"
   },
+  "MvPolynomial.combinatorial_nullstellensatz_exists_eval_ne_zero": {
+   "file": "Mathlib/Combinatorics/Nullstellensatz.lean",
+   "module": "Mathlib.Combinatorics.Nullstellensatz",
+   "line": 235,
+   "end": 272,
+   "start": 228,
+   "kind": "theorem"
+  },
+  "MvPolynomial.combinatorial_nullstellensatz_exists_linearCombination": {
+   "file": "Mathlib/Combinatorics/Nullstellensatz.lean",
+   "module": "Mathlib.Combinatorics.Nullstellensatz",
+   "line": 200,
+   "end": 226,
+   "start": 191,
+   "kind": "theorem"
+  },
+  "MvPolynomial.eq_zero_of_eval_zero_at_prod_finset": {
+   "file": "Mathlib/Combinatorics/Nullstellensatz.lean",
+   "module": "Mathlib.Combinatorics.Nullstellensatz",
+   "line": 62,
+   "end": 136,
+   "start": 61,
+   "kind": "theorem"
+  },
   "NFA": {
    "file": "Mathlib/Computability/NFA.lean",
    "module": "Mathlib.Computability.NFA",
@@ -35646,6 +36206,22 @@
    "end": 62,
    "start": 59,
    "kind": "lemma"
+  },
+  "Nat.Partition.conjugate": {
+   "file": "Mathlib/Combinatorics/Enumerative/Partition/YoungDiagram.lean",
+   "module": "Mathlib.Combinatorics.Enumerative.Partition.YoungDiagram",
+   "line": 78,
+   "end": 79,
+   "start": 77,
+   "kind": "def"
+  },
+  "Nat.Partition.conjugate_conjugate": {
+   "file": "Mathlib/Combinatorics/Enumerative/Partition/YoungDiagram.lean",
+   "module": "Mathlib.Combinatorics.Enumerative.Partition.YoungDiagram",
+   "line": 83,
+   "end": 85,
+   "start": 81,
+   "kind": "theorem"
   },
   "Nat.Partition.countRestricted": {
    "file": "Mathlib/Combinatorics/Enumerative/Partition/Basic.lean",
@@ -46737,6 +47313,70 @@
    "end": 158,
    "start": 155,
    "kind": "lemma"
+  },
+  "SemistandardYoungTableau": {
+   "file": "Mathlib/Combinatorics/Young/SemistandardTableau.lean",
+   "module": "Mathlib.Combinatorics.Young.SemistandardTableau",
+   "line": 55,
+   "end": 63,
+   "start": 49,
+   "kind": "structure"
+  },
+  "SemistandardYoungTableau.col_strict": {
+   "file": "Mathlib/Combinatorics/Young/SemistandardTableau.lean",
+   "module": "Mathlib.Combinatorics.Young.SemistandardTableau",
+   "line": 109,
+   "end": 111,
+   "start": 109,
+   "kind": "theorem"
+  },
+  "SemistandardYoungTableau.col_weak": {
+   "file": "Mathlib/Combinatorics/Young/SemistandardTableau.lean",
+   "module": "Mathlib.Combinatorics.Young.SemistandardTableau",
+   "line": 123,
+   "end": 127,
+   "start": 123,
+   "kind": "theorem"
+  },
+  "SemistandardYoungTableau.highestWeight": {
+   "file": "Mathlib/Combinatorics/Young/SemistandardTableau.lean",
+   "module": "Mathlib.Combinatorics.Young.SemistandardTableau",
+   "line": 130,
+   "end": 136,
+   "start": 129,
+   "kind": "def"
+  },
+  "SemistandardYoungTableau.highestWeight_apply": {
+   "file": "Mathlib/Combinatorics/Young/SemistandardTableau.lean",
+   "module": "Mathlib.Combinatorics.Young.SemistandardTableau",
+   "line": 139,
+   "end": 141,
+   "start": 138,
+   "kind": "theorem"
+  },
+  "SemistandardYoungTableau.row_weak": {
+   "file": "Mathlib/Combinatorics/Young/SemistandardTableau.lean",
+   "module": "Mathlib.Combinatorics.Young.SemistandardTableau",
+   "line": 105,
+   "end": 107,
+   "start": 105,
+   "kind": "theorem"
+  },
+  "SemistandardYoungTableau.row_weak_of_le": {
+   "file": "Mathlib/Combinatorics/Young/SemistandardTableau.lean",
+   "module": "Mathlib.Combinatorics.Young.SemistandardTableau",
+   "line": 117,
+   "end": 121,
+   "start": 117,
+   "kind": "theorem"
+  },
+  "SemistandardYoungTableau.zeros": {
+   "file": "Mathlib/Combinatorics/Young/SemistandardTableau.lean",
+   "module": "Mathlib.Combinatorics.Young.SemistandardTableau",
+   "line": 113,
+   "end": 115,
+   "start": 113,
+   "kind": "theorem"
   },
   "SeparableWeaklyLocallyCompactGroup.sigmaCompactSpace": {
    "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
@@ -59562,6 +60202,246 @@
    "line": 532,
    "end": 536,
    "start": 530,
+   "kind": "theorem"
+  },
+  "YoungDiagram": {
+   "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+   "module": "Mathlib.Combinatorics.Young.YoungDiagram",
+   "line": 66,
+   "end": 70,
+   "start": 59,
+   "kind": "structure"
+  },
+  "YoungDiagram.card": {
+   "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+   "module": "Mathlib.Combinatorics.Young.YoungDiagram",
+   "line": 180,
+   "end": 181,
+   "start": 179,
+   "kind": "abbrev"
+  },
+  "YoungDiagram.card_transpose": {
+   "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+   "module": "Mathlib.Combinatorics.Young.YoungDiagram",
+   "line": 239,
+   "end": 240,
+   "start": 238,
+   "kind": "lemma"
+  },
+  "YoungDiagram.cells_bot": {
+   "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+   "module": "Mathlib.Combinatorics.Young.YoungDiagram",
+   "line": 159,
+   "end": 160,
+   "start": 158,
+   "kind": "theorem"
+  },
+  "YoungDiagram.cells_inf": {
+   "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+   "module": "Mathlib.Combinatorics.Young.YoungDiagram",
+   "line": 135,
+   "end": 136,
+   "start": 134,
+   "kind": "theorem"
+  },
+  "YoungDiagram.cells_subset_iff": {
+   "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+   "module": "Mathlib.Combinatorics.Young.YoungDiagram",
+   "line": 101,
+   "end": 102,
+   "start": 100,
+   "kind": "theorem"
+  },
+  "YoungDiagram.cells_sup": {
+   "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+   "module": "Mathlib.Combinatorics.Young.YoungDiagram",
+   "line": 116,
+   "end": 117,
+   "start": 115,
+   "kind": "theorem"
+  },
+  "YoungDiagram.colLen": {
+   "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+   "module": "Mathlib.Combinatorics.Young.YoungDiagram",
+   "line": 326,
+   "end": 327,
+   "start": 325,
+   "kind": "def"
+  },
+  "YoungDiagram.colLen_anti": {
+   "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+   "module": "Mathlib.Combinatorics.Young.YoungDiagram",
+   "line": 352,
+   "end": 353,
+   "start": 351,
+   "kind": "theorem"
+  },
+  "YoungDiagram.colLen_eq_card": {
+   "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+   "module": "Mathlib.Combinatorics.Young.YoungDiagram",
+   "line": 348,
+   "end": 349,
+   "start": 348,
+   "kind": "theorem"
+  },
+  "YoungDiagram.colLen_transpose": {
+   "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+   "module": "Mathlib.Combinatorics.Young.YoungDiagram",
+   "line": 330,
+   "end": 331,
+   "start": 329,
+   "kind": "theorem"
+  },
+  "YoungDiagram.equivListRowLens": {
+   "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+   "module": "Mathlib.Combinatorics.Young.YoungDiagram",
+   "line": 476,
+   "end": 480,
+   "start": 473,
+   "kind": "def"
+  },
+  "YoungDiagram.equivPartition": {
+   "file": "Mathlib/Combinatorics/Enumerative/Partition/YoungDiagram.lean",
+   "module": "Mathlib.Combinatorics.Enumerative.Partition.YoungDiagram",
+   "line": 67,
+   "end": 71,
+   "start": 66,
+   "kind": "def"
+  },
+  "YoungDiagram.length_rowLens": {
+   "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+   "module": "Mathlib.Combinatorics.Young.YoungDiagram",
+   "line": 376,
+   "end": 377,
+   "start": 375,
+   "kind": "theorem"
+  },
+  "YoungDiagram.mem_iff_lt_colLen": {
+   "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+   "module": "Mathlib.Combinatorics.Young.YoungDiagram",
+   "line": 337,
+   "end": 339,
+   "start": 337,
+   "kind": "theorem"
+  },
+  "YoungDiagram.mem_iff_lt_rowLen": {
+   "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+   "module": "Mathlib.Combinatorics.Young.YoungDiagram",
+   "line": 281,
+   "end": 284,
+   "start": 281,
+   "kind": "theorem"
+  },
+  "YoungDiagram.ofPartition": {
+   "file": "Mathlib/Combinatorics/Enumerative/Partition/YoungDiagram.lean",
+   "module": "Mathlib.Combinatorics.Enumerative.Partition.YoungDiagram",
+   "line": 38,
+   "end": 41,
+   "start": 37,
+   "kind": "def"
+  },
+  "YoungDiagram.ofRowLens": {
+   "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+   "module": "Mathlib.Combinatorics.Young.YoungDiagram",
+   "line": 430,
+   "end": 443,
+   "start": 429,
+   "kind": "def"
+  },
+  "YoungDiagram.rowLen": {
+   "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+   "module": "Mathlib.Combinatorics.Young.YoungDiagram",
+   "line": 278,
+   "end": 279,
+   "start": 277,
+   "kind": "def"
+  },
+  "YoungDiagram.rowLen_anti": {
+   "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+   "module": "Mathlib.Combinatorics.Young.YoungDiagram",
+   "line": 297,
+   "end": 301,
+   "start": 296,
+   "kind": "theorem"
+  },
+  "YoungDiagram.rowLen_eq_card": {
+   "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+   "module": "Mathlib.Combinatorics.Young.YoungDiagram",
+   "line": 293,
+   "end": 294,
+   "start": 293,
+   "kind": "theorem"
+  },
+  "YoungDiagram.rowLen_ofRowLens": {
+   "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+   "module": "Mathlib.Combinatorics.Young.YoungDiagram",
+   "line": 457,
+   "end": 459,
+   "start": 456,
+   "kind": "theorem"
+  },
+  "YoungDiagram.rowLen_transpose": {
+   "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+   "module": "Mathlib.Combinatorics.Young.YoungDiagram",
+   "line": 334,
+   "end": 335,
+   "start": 333,
+   "kind": "theorem"
+  },
+  "YoungDiagram.rowLens": {
+   "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+   "module": "Mathlib.Combinatorics.Young.YoungDiagram",
+   "line": 368,
+   "end": 369,
+   "start": 367,
+   "kind": "def"
+  },
+  "YoungDiagram.sum_rowLens_eq_card": {
+   "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+   "module": "Mathlib.Combinatorics.Young.YoungDiagram",
+   "line": 388,
+   "end": 398,
+   "start": 387,
+   "kind": "lemma"
+  },
+  "YoungDiagram.toPartition": {
+   "file": "Mathlib/Combinatorics/Enumerative/Partition/YoungDiagram.lean",
+   "module": "Mathlib.Combinatorics.Enumerative.Partition.YoungDiagram",
+   "line": 32,
+   "end": 35,
+   "start": 31,
+   "kind": "def"
+  },
+  "YoungDiagram.transpose": {
+   "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+   "module": "Mathlib.Combinatorics.Young.YoungDiagram",
+   "line": 186,
+   "end": 192,
+   "start": 185,
+   "kind": "def"
+  },
+  "YoungDiagram.transposeOrderIso": {
+   "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+   "module": "Mathlib.Combinatorics.Young.YoungDiagram",
+   "line": 235,
+   "end": 236,
+   "start": 233,
+   "kind": "def"
+  },
+  "YoungDiagram.transpose_le_iff": {
+   "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+   "module": "Mathlib.Combinatorics.Young.YoungDiagram",
+   "line": 222,
+   "end": 227,
+   "start": 221,
+   "kind": "theorem"
+  },
+  "YoungDiagram.transpose_transpose": {
+   "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+   "module": "Mathlib.Combinatorics.Young.YoungDiagram",
+   "line": 199,
+   "end": 201,
+   "start": 198,
    "kind": "theorem"
   },
   "ZFClass": {
