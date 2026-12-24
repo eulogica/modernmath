@@ -20259,6 +20259,70 @@
    "start": 343,
    "kind": "lemma"
   },
+  "IndepMatroid": {
+   "file": "Mathlib/Combinatorics/Matroid/IndepAxioms.lean",
+   "module": "Mathlib.Combinatorics.Matroid.IndepAxioms",
+   "line": 127,
+   "end": 137,
+   "start": 101,
+   "kind": "structure"
+  },
+  "IndepMatroid.matroid": {
+   "file": "Mathlib/Combinatorics/Matroid/IndepAxioms.lean",
+   "module": "Mathlib.Combinatorics.Matroid.IndepAxioms",
+   "line": 142,
+   "end": 167,
+   "start": 141,
+   "kind": "def"
+  },
+  "IndepMatroid.matroid_indep_iff": {
+   "file": "Mathlib/Combinatorics/Matroid/IndepAxioms.lean",
+   "module": "Mathlib.Combinatorics.Matroid.IndepAxioms",
+   "line": 169,
+   "end": 170,
+   "start": 169,
+   "kind": "theorem"
+  },
+  "IndepMatroid.ofFinitaryCardAugment": {
+   "file": "Mathlib/Combinatorics/Matroid/IndepAxioms.lean",
+   "module": "Mathlib.Combinatorics.Matroid.IndepAxioms",
+   "line": 216,
+   "end": 281,
+   "start": 214,
+   "kind": "def"
+  },
+  "IndepMatroid.ofFinitaryCardAugment_finitary": {
+   "file": "Mathlib/Combinatorics/Matroid/IndepAxioms.lean",
+   "module": "Mathlib.Combinatorics.Matroid.IndepAxioms",
+   "line": 288,
+   "end": 292,
+   "start": 288,
+   "kind": "instance"
+  },
+  "IndepMatroid.ofFinitaryCardAugment_indep": {
+   "file": "Mathlib/Combinatorics/Matroid/IndepAxioms.lean",
+   "module": "Mathlib.Combinatorics.Matroid.IndepAxioms",
+   "line": 283,
+   "end": 286,
+   "start": 283,
+   "kind": "theorem"
+  },
+  "IndepMatroid.ofFinite": {
+   "file": "Mathlib/Combinatorics/Matroid/IndepAxioms.lean",
+   "module": "Mathlib.Combinatorics.Matroid.IndepAxioms",
+   "line": 389,
+   "end": 404,
+   "start": 387,
+   "kind": "def"
+  },
+  "IndepMatroid.ofFinite_indep": {
+   "file": "Mathlib/Combinatorics/Matroid/IndepAxioms.lean",
+   "module": "Mathlib.Combinatorics.Matroid.IndepAxioms",
+   "line": 410,
+   "end": 412,
+   "start": 410,
+   "kind": "theorem"
+  },
   "IndiscreteTopology": {
    "file": "Mathlib/Topology/Order.lean",
    "module": "Mathlib.Topology.Order",
@@ -29305,6 +29369,1398 @@
    "end": 106,
    "start": 102,
    "kind": "abbrev"
+  },
+  "Matroid": {
+   "file": "Mathlib/Combinatorics/Matroid/Basic.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Basic",
+   "line": 192,
+   "end": 210,
+   "start": 182,
+   "kind": "structure"
+  },
+  "Matroid.Coindep": {
+   "file": "Mathlib/Combinatorics/Matroid/Dual.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Dual",
+   "line": 220,
+   "end": 220,
+   "start": 218,
+   "kind": "abbrev"
+  },
+  "Matroid.Dep": {
+   "file": "Mathlib/Combinatorics/Matroid/Basic.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Basic",
+   "line": 529,
+   "end": 529,
+   "start": 528,
+   "kind": "def"
+  },
+  "Matroid.Dep.exists_isCircuit_subset": {
+   "file": "Mathlib/Combinatorics/Matroid/Circuit.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Circuit",
+   "line": 316,
+   "end": 321,
+   "start": 316,
+   "kind": "lemma"
+  },
+  "Matroid.ExchangeProperty": {
+   "file": "Mathlib/Combinatorics/Matroid/Basic.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Basic",
+   "line": 174,
+   "end": 175,
+   "start": 171,
+   "kind": "def"
+  },
+  "Matroid.ExchangeProperty.antichain": {
+   "file": "Mathlib/Combinatorics/Matroid/Basic.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Basic",
+   "line": 279,
+   "end": 282,
+   "start": 278,
+   "kind": "theorem"
+  },
+  "Matroid.ExchangeProperty.encard_isBase_eq": {
+   "file": "Mathlib/Combinatorics/Matroid/Basic.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Basic",
+   "line": 315,
+   "end": 318,
+   "start": 313,
+   "kind": "theorem"
+  },
+  "Matroid.ExchangeProperty.encard_sdiff_eq": {
+   "file": "Mathlib/Combinatorics/Matroid/Basic.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Basic",
+   "line": 307,
+   "end": 309,
+   "start": 305,
+   "kind": "theorem"
+  },
+  "Matroid.ExistsMaximalSubsetProperty": {
+   "file": "Mathlib/Combinatorics/Matroid/Basic.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Basic",
+   "line": 179,
+   "end": 180,
+   "start": 177,
+   "kind": "def"
+  },
+  "Matroid.Finitary": {
+   "file": "Mathlib/Combinatorics/Matroid/Basic.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Basic",
+   "line": 756,
+   "end": 758,
+   "start": 754,
+   "kind": "class"
+  },
+  "Matroid.Finitary.sigma": {
+   "file": "Mathlib/Combinatorics/Matroid/Sum.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Sum",
+   "line": 139,
+   "end": 146,
+   "start": 139,
+   "kind": "lemma"
+  },
+  "Matroid.Finite": {
+   "file": "Mathlib/Combinatorics/Matroid/Basic.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Basic",
+   "line": 222,
+   "end": 224,
+   "start": 221,
+   "kind": "class"
+  },
+  "Matroid.Indep.augment": {
+   "file": "Mathlib/Combinatorics/Matroid/Minor/Restrict.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Minor.Restrict",
+   "line": 461,
+   "end": 470,
+   "start": 460,
+   "kind": "theorem"
+  },
+  "Matroid.Indep.closure_iInter_eq_biInter_closure_of_forall_subset": {
+   "file": "Mathlib/Combinatorics/Matroid/Closure.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Closure",
+   "line": 518,
+   "end": 520,
+   "start": 518,
+   "kind": "lemma"
+  },
+  "Matroid.Indep.contract_indep_iff": {
+   "file": "Mathlib/Combinatorics/Matroid/Minor/Contract.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Minor.Contract",
+   "line": 144,
+   "end": 150,
+   "start": 144,
+   "kind": "lemma"
+  },
+  "Matroid.Indep.contract_isBase_iff": {
+   "file": "Mathlib/Combinatorics/Matroid/Minor/Contract.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Minor.Contract",
+   "line": 134,
+   "end": 142,
+   "start": 134,
+   "kind": "lemma"
+  },
+  "Matroid.Indep.disjoint_loops": {
+   "file": "Mathlib/Combinatorics/Matroid/Loop.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Loop",
+   "line": 144,
+   "end": 147,
+   "start": 144,
+   "kind": "lemma"
+  },
+  "Matroid.Indep.encard_le_eRank": {
+   "file": "Mathlib/Combinatorics/Matroid/Rank/ENat.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Rank.ENat",
+   "line": 251,
+   "end": 253,
+   "start": 251,
+   "kind": "lemma"
+  },
+  "Matroid.Indep.encard_le_eRk_of_subset": {
+   "file": "Mathlib/Combinatorics/Matroid/Rank/ENat.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Rank.ENat",
+   "line": 248,
+   "end": 249,
+   "start": 248,
+   "kind": "lemma"
+  },
+  "Matroid.Indep.exists_insert_of_not_isBase": {
+   "file": "Mathlib/Combinatorics/Matroid/Basic.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Basic",
+   "line": 695,
+   "end": 703,
+   "start": 695,
+   "kind": "theorem"
+  },
+  "Matroid.Indep.exists_insert_of_not_maximal": {
+   "file": "Mathlib/Combinatorics/Matroid/Basic.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Basic",
+   "line": 707,
+   "end": 714,
+   "start": 705,
+   "kind": "theorem"
+  },
+  "Matroid.Indep.exists_isBase_subset_union_isBase": {
+   "file": "Mathlib/Combinatorics/Matroid/Basic.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Basic",
+   "line": 1084,
+   "end": 1087,
+   "start": 1084,
+   "kind": "theorem"
+  },
+  "Matroid.Indep.fundCircuit_isCircuit": {
+   "file": "Mathlib/Combinatorics/Matroid/Circuit.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Circuit",
+   "line": 251,
+   "end": 260,
+   "start": 251,
+   "kind": "lemma"
+  },
+  "Matroid.Indep.mem_closure_iff": {
+   "file": "Mathlib/Combinatorics/Matroid/Closure.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Closure",
+   "line": 368,
+   "end": 370,
+   "start": 368,
+   "kind": "lemma"
+  },
+  "Matroid.Indep.mem_fundCircuit_iff": {
+   "file": "Mathlib/Combinatorics/Matroid/Circuit.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Circuit",
+   "line": 262,
+   "end": 270,
+   "start": 262,
+   "kind": "lemma"
+  },
+  "Matroid.Indep.subset": {
+   "file": "Mathlib/Combinatorics/Matroid/Basic.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Basic",
+   "line": 588,
+   "end": 590,
+   "start": 588,
+   "kind": "theorem"
+  },
+  "Matroid.Indep.subset_isBasis_of_subset": {
+   "file": "Mathlib/Combinatorics/Matroid/Basic.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Basic",
+   "line": 949,
+   "end": 952,
+   "start": 949,
+   "kind": "theorem"
+  },
+  "Matroid.Indep.union_isBasis_union_of_contract_isBasis": {
+   "file": "Mathlib/Combinatorics/Matroid/Minor/Contract.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Minor.Contract",
+   "line": 185,
+   "end": 194,
+   "start": 185,
+   "kind": "lemma"
+  },
+  "Matroid.InvariantCardinalRank": {
+   "file": "Mathlib/Combinatorics/Matroid/Rank/Cardinal.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Rank.Cardinal",
+   "line": 202,
+   "end": 204,
+   "start": 198,
+   "kind": "class"
+  },
+  "Matroid.IsBase.encard_eq_eRank": {
+   "file": "Mathlib/Combinatorics/Matroid/Rank/ENat.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Rank.ENat",
+   "line": 91,
+   "end": 93,
+   "start": 91,
+   "kind": "lemma"
+  },
+  "Matroid.IsBase.encard_sdiff_comm": {
+   "file": "Mathlib/Combinatorics/Matroid/Basic.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Basic",
+   "line": 415,
+   "end": 417,
+   "start": 415,
+   "kind": "theorem"
+  },
+  "Matroid.IsBase.exchange_isBase_of_indep'": {
+   "file": "Mathlib/Combinatorics/Matroid/Basic.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Basic",
+   "line": 677,
+   "end": 681,
+   "start": 677,
+   "kind": "theorem"
+  },
+  "Matroid.IsBase.inter_isBasis_iff_compl_inter_isBasis_dual": {
+   "file": "Mathlib/Combinatorics/Matroid/Dual.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Dual",
+   "line": 198,
+   "end": 203,
+   "start": 198,
+   "kind": "theorem"
+  },
+  "Matroid.IsBase.mem_fundCocircuit_iff_mem_fundCircuit": {
+   "file": "Mathlib/Combinatorics/Matroid/Circuit.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Circuit",
+   "line": 739,
+   "end": 769,
+   "start": 734,
+   "kind": "lemma"
+  },
+  "Matroid.IsBasis": {
+   "file": "Mathlib/Combinatorics/Matroid/Basic.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Basic",
+   "line": 826,
+   "end": 827,
+   "start": 824,
+   "kind": "def"
+  },
+  "Matroid.IsBasis.cardinalMk_eq": {
+   "file": "Mathlib/Combinatorics/Matroid/Rank/Cardinal.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Rank.Cardinal",
+   "line": 229,
+   "end": 234,
+   "start": 229,
+   "kind": "theorem"
+  },
+  "Matroid.IsBasis.cardinalMk_eq_cRk": {
+   "file": "Mathlib/Combinatorics/Matroid/Rank/Cardinal.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Rank.Cardinal",
+   "line": 268,
+   "end": 269,
+   "start": 268,
+   "kind": "theorem"
+  },
+  "Matroid.IsBasis.closure_eq_closure": {
+   "file": "Mathlib/Combinatorics/Matroid/Closure.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Closure",
+   "line": 347,
+   "end": 351,
+   "start": 347,
+   "kind": "lemma"
+  },
+  "Matroid.IsBasis.contract_eq_contract_delete": {
+   "file": "Mathlib/Combinatorics/Matroid/Minor/Contract.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Minor.Contract",
+   "line": 173,
+   "end": 183,
+   "start": 172,
+   "kind": "lemma"
+  },
+  "Matroid.IsBasis.contract_indep_iff": {
+   "file": "Mathlib/Combinatorics/Matroid/Minor/Contract.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Minor.Contract",
+   "line": 260,
+   "end": 262,
+   "start": 260,
+   "kind": "lemma"
+  },
+  "Matroid.IsBasis.contract_isBasis_union_union": {
+   "file": "Mathlib/Combinatorics/Matroid/Minor/Contract.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Minor.Contract",
+   "line": 243,
+   "end": 247,
+   "start": 243,
+   "kind": "lemma"
+  },
+  "Matroid.IsBasis.encard_eq_eRk": {
+   "file": "Mathlib/Combinatorics/Matroid/Rank/ENat.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Rank.ENat",
+   "line": 98,
+   "end": 99,
+   "start": 98,
+   "kind": "lemma"
+  },
+  "Matroid.IsBasis.encard_eq_encard": {
+   "file": "Mathlib/Combinatorics/Matroid/Minor/Restrict.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Minor.Restrict",
+   "line": 457,
+   "end": 458,
+   "start": 457,
+   "kind": "theorem"
+  },
+  "Matroid.IsBasis.exists_isBase": {
+   "file": "Mathlib/Combinatorics/Matroid/Basic.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Basic",
+   "line": 990,
+   "end": 994,
+   "start": 990,
+   "kind": "theorem"
+  },
+  "Matroid.IsBasis.exists_isBasis_inter_eq_of_superset": {
+   "file": "Mathlib/Combinatorics/Matroid/Basic.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Basic",
+   "line": 974,
+   "end": 978,
+   "start": 974,
+   "kind": "theorem"
+  },
+  "Matroid.IsBasis.isBasis_closure_right": {
+   "file": "Mathlib/Combinatorics/Matroid/Closure.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Closure",
+   "line": 365,
+   "end": 366,
+   "start": 365,
+   "kind": "lemma"
+  },
+  "Matroid.IsCircuit": {
+   "file": "Mathlib/Combinatorics/Matroid/Circuit.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Circuit",
+   "line": 61,
+   "end": 61,
+   "start": 60,
+   "kind": "def"
+  },
+  "Matroid.IsCircuit.contract_dep_of_not_subset": {
+   "file": "Mathlib/Combinatorics/Matroid/Minor/Contract.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Minor.Contract",
+   "line": 482,
+   "end": 487,
+   "start": 482,
+   "kind": "lemma"
+  },
+  "Matroid.IsCircuit.elimination": {
+   "file": "Mathlib/Combinatorics/Matroid/Circuit.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Circuit",
+   "line": 506,
+   "end": 515,
+   "start": 501,
+   "kind": "lemma"
+  },
+  "Matroid.IsCircuit.eq_fundCircuit_of_subset": {
+   "file": "Mathlib/Combinatorics/Matroid/Circuit.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Circuit",
+   "line": 277,
+   "end": 290,
+   "start": 276,
+   "kind": "lemma"
+  },
+  "Matroid.IsCircuit.exists_subset_isCircuit_of_contract": {
+   "file": "Mathlib/Combinatorics/Matroid/Minor/Contract.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Minor.Contract",
+   "line": 498,
+   "end": 512,
+   "start": 497,
+   "kind": "lemma"
+  },
+  "Matroid.IsCircuit.inter_isCocircuit_ne_singleton": {
+   "file": "Mathlib/Combinatorics/Matroid/Circuit.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Circuit",
+   "line": 644,
+   "end": 659,
+   "start": 643,
+   "kind": "lemma"
+  },
+  "Matroid.IsCircuit.mem_closure_sdiff_singleton_of_mem": {
+   "file": "Mathlib/Combinatorics/Matroid/Circuit.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Circuit",
+   "line": 363,
+   "end": 365,
+   "start": 363,
+   "kind": "lemma"
+  },
+  "Matroid.IsCircuit.strong_elimination": {
+   "file": "Mathlib/Combinatorics/Matroid/Circuit.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Circuit",
+   "line": 494,
+   "end": 499,
+   "start": 492,
+   "kind": "lemma"
+  },
+  "Matroid.IsCircuit.strong_multi_elimination": {
+   "file": "Mathlib/Combinatorics/Matroid/Circuit.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Circuit",
+   "line": 448,
+   "end": 470,
+   "start": 438,
+   "kind": "lemma"
+  },
+  "Matroid.IsCircuit.strong_multi_elimination_set": {
+   "file": "Mathlib/Combinatorics/Matroid/Circuit.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Circuit",
+   "line": 474,
+   "end": 490,
+   "start": 472,
+   "kind": "lemma"
+  },
+  "Matroid.IsCocircuit": {
+   "file": "Mathlib/Combinatorics/Matroid/Circuit.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Circuit",
+   "line": 569,
+   "end": 569,
+   "start": 567,
+   "kind": "abbrev"
+  },
+  "Matroid.IsColoop": {
+   "file": "Mathlib/Combinatorics/Matroid/Loop.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Loop",
+   "line": 467,
+   "end": 467,
+   "start": 465,
+   "kind": "def"
+  },
+  "Matroid.IsFlat": {
+   "file": "Mathlib/Combinatorics/Matroid/Closure.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Closure",
+   "line": 94,
+   "end": 96,
+   "start": 92,
+   "kind": "structure"
+  },
+  "Matroid.IsFlat.iInter": {
+   "file": "Mathlib/Combinatorics/Matroid/Closure.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Closure",
+   "line": 103,
+   "end": 110,
+   "start": 103,
+   "kind": "lemma"
+  },
+  "Matroid.IsFlat.loops_subset": {
+   "file": "Mathlib/Combinatorics/Matroid/Loop.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Loop",
+   "line": 129,
+   "end": 130,
+   "start": 129,
+   "kind": "lemma"
+  },
+  "Matroid.IsLoop": {
+   "file": "Mathlib/Combinatorics/Matroid/Loop.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Loop",
+   "line": 73,
+   "end": 73,
+   "start": 72,
+   "kind": "def"
+  },
+  "Matroid.IsMinor": {
+   "file": "Mathlib/Combinatorics/Matroid/Minor/Order.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Minor.Order",
+   "line": 47,
+   "end": 47,
+   "start": 43,
+   "kind": "def"
+  },
+  "Matroid.IsMinor.antisymm": {
+   "file": "Mathlib/Combinatorics/Matroid/Minor/Order.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Minor.Order",
+   "line": 88,
+   "end": 89,
+   "start": 88,
+   "kind": "lemma"
+  },
+  "Matroid.IsMinor.exists_eq_contract_delete_disjoint": {
+   "file": "Mathlib/Combinatorics/Matroid/Minor/Order.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Minor.Order",
+   "line": 56,
+   "end": 61,
+   "start": 56,
+   "kind": "lemma"
+  },
+  "Matroid.IsMinor.refl": {
+   "file": "Mathlib/Combinatorics/Matroid/Minor/Order.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Minor.Order",
+   "line": 75,
+   "end": 75,
+   "start": 75,
+   "kind": "lemma"
+  },
+  "Matroid.IsMinor.trans": {
+   "file": "Mathlib/Combinatorics/Matroid/Minor/Order.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Minor.Order",
+   "line": 77,
+   "end": 80,
+   "start": 77,
+   "kind": "lemma"
+  },
+  "Matroid.IsNonloop": {
+   "file": "Mathlib/Combinatorics/Matroid/Loop.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Loop",
+   "line": 274,
+   "end": 276,
+   "start": 272,
+   "kind": "structure"
+  },
+  "Matroid.IsNonloop.closure_eq_closure_iff_eq_or_dep": {
+   "file": "Mathlib/Combinatorics/Matroid/Loop.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Loop",
+   "line": 399,
+   "end": 409,
+   "start": 399,
+   "kind": "lemma"
+  },
+  "Matroid.IsNonloop.closure_eq_closure_iff_isCircuit_of_ne": {
+   "file": "Mathlib/Combinatorics/Matroid/Loop.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Loop",
+   "line": 386,
+   "end": 397,
+   "start": 385,
+   "kind": "lemma"
+  },
+  "Matroid.IsRkFinite.closure_eq_closure_of_subset_of_eRk_ge_eRk": {
+   "file": "Mathlib/Combinatorics/Matroid/Rank/ENat.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Rank.ENat",
+   "line": 396,
+   "end": 404,
+   "start": 394,
+   "kind": "lemma"
+  },
+  "Matroid.IsRkFinite.union": {
+   "file": "Mathlib/Combinatorics/Matroid/Rank/Finite.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Rank.Finite",
+   "line": 147,
+   "end": 154,
+   "start": 147,
+   "kind": "lemma"
+  },
+  "Matroid.RankFinite": {
+   "file": "Mathlib/Combinatorics/Matroid/Basic.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Basic",
+   "line": 250,
+   "end": 252,
+   "start": 249,
+   "kind": "class"
+  },
+  "Matroid.Spanning": {
+   "file": "Mathlib/Combinatorics/Matroid/Closure.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Closure",
+   "line": 829,
+   "end": 831,
+   "start": 826,
+   "kind": "structure"
+  },
+  "Matroid.cRk": {
+   "file": "Mathlib/Combinatorics/Matroid/Rank/Cardinal.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Rank.Cardinal",
+   "line": 85,
+   "end": 85,
+   "start": 83,
+   "kind": "def"
+  },
+  "Matroid.cRk_inter_add_cRk_union_le": {
+   "file": "Mathlib/Combinatorics/Matroid/Rank/Cardinal.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Rank.Cardinal",
+   "line": 298,
+   "end": 307,
+   "start": 297,
+   "kind": "theorem"
+  },
+  "Matroid.closure": {
+   "file": "Mathlib/Combinatorics/Matroid/Closure.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Closure",
+   "line": 135,
+   "end": 135,
+   "start": 133,
+   "kind": "def"
+  },
+  "Matroid.closure_closure": {
+   "file": "Mathlib/Combinatorics/Matroid/Closure.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Closure",
+   "line": 203,
+   "end": 205,
+   "start": 203,
+   "kind": "lemma"
+  },
+  "Matroid.closure_def'": {
+   "file": "Mathlib/Combinatorics/Matroid/Closure.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Closure",
+   "line": 140,
+   "end": 142,
+   "start": 140,
+   "kind": "lemma"
+  },
+  "Matroid.closure_exchange": {
+   "file": "Mathlib/Combinatorics/Matroid/Closure.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Closure",
+   "line": 772,
+   "end": 775,
+   "start": 772,
+   "kind": "lemma"
+  },
+  "Matroid.closure_insert_eq_of_mem_closure": {
+   "file": "Mathlib/Combinatorics/Matroid/Closure.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Closure",
+   "line": 309,
+   "end": 311,
+   "start": 309,
+   "kind": "lemma"
+  },
+  "Matroid.closure_subset_closure": {
+   "file": "Mathlib/Combinatorics/Matroid/Closure.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Closure",
+   "line": 196,
+   "end": 198,
+   "start": 195,
+   "kind": "lemma"
+  },
+  "Matroid.coindep_iff_exists": {
+   "file": "Mathlib/Combinatorics/Matroid/Dual.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Dual",
+   "line": 239,
+   "end": 241,
+   "start": 239,
+   "kind": "theorem"
+  },
+  "Matroid.coindep_iff_subset_compl_isBase": {
+   "file": "Mathlib/Combinatorics/Matroid/Dual.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Dual",
+   "line": 243,
+   "end": 246,
+   "start": 243,
+   "kind": "theorem"
+  },
+  "Matroid.comap": {
+   "file": "Mathlib/Combinatorics/Matroid/Map.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Map",
+   "line": 119,
+   "end": 159,
+   "start": 115,
+   "kind": "def"
+  },
+  "Matroid.comap_finitary": {
+   "file": "Mathlib/Combinatorics/Matroid/Map.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Map",
+   "line": 221,
+   "end": 229,
+   "start": 221,
+   "kind": "instance"
+  },
+  "Matroid.comap_indep_iff": {
+   "file": "Mathlib/Combinatorics/Matroid/Map.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Map",
+   "line": 161,
+   "end": 161,
+   "start": 161,
+   "kind": "lemma"
+  },
+  "Matroid.comap_isBasis_iff": {
+   "file": "Mathlib/Combinatorics/Matroid/Map.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Map",
+   "line": 189,
+   "end": 208,
+   "start": 189,
+   "kind": "lemma"
+  },
+  "Matroid.contract": {
+   "file": "Mathlib/Combinatorics/Matroid/Minor/Contract.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Minor.Contract",
+   "line": 62,
+   "end": 62,
+   "start": 58,
+   "kind": "def"
+  },
+  "Matroid.contract_closure_eq": {
+   "file": "Mathlib/Combinatorics/Matroid/Minor/Contract.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Minor.Contract",
+   "line": 425,
+   "end": 433,
+   "start": 424,
+   "kind": "lemma"
+  },
+  "Matroid.contract_contract": {
+   "file": "Mathlib/Combinatorics/Matroid/Minor/Contract.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Minor.Contract",
+   "line": 83,
+   "end": 84,
+   "start": 82,
+   "kind": "lemma"
+  },
+  "Matroid.contract_delete_comm": {
+   "file": "Mathlib/Combinatorics/Matroid/Minor/Contract.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Minor.Contract",
+   "line": 555,
+   "end": 561,
+   "start": 554,
+   "kind": "lemma"
+  },
+  "Matroid.contract_eq_delete_of_subset_coloops": {
+   "file": "Mathlib/Combinatorics/Matroid/Minor/Contract.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Minor.Contract",
+   "line": 367,
+   "end": 368,
+   "start": 367,
+   "kind": "lemma"
+  },
+  "Matroid.contract_eq_delete_of_subset_loops": {
+   "file": "Mathlib/Combinatorics/Matroid/Minor/Contract.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Minor.Contract",
+   "line": 364,
+   "end": 365,
+   "start": 364,
+   "kind": "lemma"
+  },
+  "Matroid.contract_finitary": {
+   "file": "Mathlib/Combinatorics/Matroid/Minor/Contract.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Minor.Contract",
+   "line": 351,
+   "end": 360,
+   "start": 351,
+   "kind": "instance"
+  },
+  "Matroid.contract_rankFinite": {
+   "file": "Mathlib/Combinatorics/Matroid/Minor/Contract.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Minor.Contract",
+   "line": 347,
+   "end": 349,
+   "start": 347,
+   "kind": "instance"
+  },
+  "Matroid.delete": {
+   "file": "Mathlib/Combinatorics/Matroid/Minor/Delete.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Minor.Delete",
+   "line": 51,
+   "end": 51,
+   "start": 49,
+   "kind": "def"
+  },
+  "Matroid.delete_closure_eq_of_disjoint": {
+   "file": "Mathlib/Combinatorics/Matroid/Minor/Delete.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Minor.Delete",
+   "line": 240,
+   "end": 242,
+   "start": 240,
+   "kind": "lemma"
+  },
+  "Matroid.delete_delete": {
+   "file": "Mathlib/Combinatorics/Matroid/Minor/Delete.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Minor.Delete",
+   "line": 91,
+   "end": 94,
+   "start": 90,
+   "kind": "lemma"
+  },
+  "Matroid.delete_finitary": {
+   "file": "Mathlib/Combinatorics/Matroid/Minor/Delete.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Minor.Delete",
+   "line": 255,
+   "end": 256,
+   "start": 255,
+   "kind": "instance"
+  },
+  "Matroid.delete_isCircuit_iff": {
+   "file": "Mathlib/Combinatorics/Matroid/Minor/Delete.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Minor.Delete",
+   "line": 219,
+   "end": 223,
+   "start": 218,
+   "kind": "lemma"
+  },
+  "Matroid.delete_rankFinite": {
+   "file": "Mathlib/Combinatorics/Matroid/Minor/Delete.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Minor.Delete",
+   "line": 261,
+   "end": 262,
+   "start": 261,
+   "kind": "instance"
+  },
+  "Matroid.disjointSigma": {
+   "file": "Mathlib/Combinatorics/Matroid/Sum.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Sum",
+   "line": 199,
+   "end": 202,
+   "start": 197,
+   "kind": "def"
+  },
+  "Matroid.disjointSigma_indep_iff": {
+   "file": "Mathlib/Combinatorics/Matroid/Sum.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Sum",
+   "line": 207,
+   "end": 210,
+   "start": 207,
+   "kind": "lemma"
+  },
+  "Matroid.disjointSigma_isBase_iff": {
+   "file": "Mathlib/Combinatorics/Matroid/Sum.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Sum",
+   "line": 212,
+   "end": 215,
+   "start": 212,
+   "kind": "lemma"
+  },
+  "Matroid.disjointSigma_isBasis_iff": {
+   "file": "Mathlib/Combinatorics/Matroid/Sum.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Sum",
+   "line": 217,
+   "end": 220,
+   "start": 217,
+   "kind": "lemma"
+  },
+  "Matroid.dual": {
+   "file": "Mathlib/Combinatorics/Matroid/Dual.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Dual",
+   "line": 109,
+   "end": 109,
+   "start": 108,
+   "kind": "def"
+  },
+  "Matroid.dual_contract": {
+   "file": "Mathlib/Combinatorics/Matroid/Minor/Contract.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Minor.Contract",
+   "line": 76,
+   "end": 77,
+   "start": 75,
+   "kind": "lemma"
+  },
+  "Matroid.dual_contract_delete": {
+   "file": "Mathlib/Combinatorics/Matroid/Minor/Contract.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Minor.Contract",
+   "line": 89,
+   "end": 90,
+   "start": 89,
+   "kind": "lemma"
+  },
+  "Matroid.dual_delete": {
+   "file": "Mathlib/Combinatorics/Matroid/Minor/Contract.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Minor.Contract",
+   "line": 72,
+   "end": 73,
+   "start": 71,
+   "kind": "lemma"
+  },
+  "Matroid.dual_dual": {
+   "file": "Mathlib/Combinatorics/Matroid/Dual.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Dual",
+   "line": 154,
+   "end": 156,
+   "start": 154,
+   "kind": "theorem"
+  },
+  "Matroid.dual_isBase_iff": {
+   "file": "Mathlib/Combinatorics/Matroid/Dual.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Dual",
+   "line": 135,
+   "end": 139,
+   "start": 135,
+   "kind": "theorem"
+  },
+  "Matroid.eRank": {
+   "file": "Mathlib/Combinatorics/Matroid/Rank/ENat.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Rank.ENat",
+   "line": 75,
+   "end": 75,
+   "start": 73,
+   "kind": "def"
+  },
+  "Matroid.eRank_add_eRank_dual": {
+   "file": "Mathlib/Combinatorics/Matroid/Rank/ENat.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Rank.ENat",
+   "line": 658,
+   "end": 661,
+   "start": 657,
+   "kind": "lemma"
+  },
+  "Matroid.eRk": {
+   "file": "Mathlib/Combinatorics/Matroid/Rank/ENat.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Rank.ENat",
+   "line": 79,
+   "end": 79,
+   "start": 77,
+   "kind": "def"
+  },
+  "Matroid.eRk_closure_eq": {
+   "file": "Mathlib/Combinatorics/Matroid/Rank/ENat.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Rank.ENat",
+   "line": 167,
+   "end": 169,
+   "start": 166,
+   "kind": "lemma"
+  },
+  "Matroid.eRk_dual_add_eRank": {
+   "file": "Mathlib/Combinatorics/Matroid/Rank/ENat.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Rank.ENat",
+   "line": 641,
+   "end": 650,
+   "start": 640,
+   "kind": "lemma"
+  },
+  "Matroid.eRk_insert_eq_add_one": {
+   "file": "Mathlib/Combinatorics/Matroid/Rank/ENat.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Rank.ENat",
+   "line": 413,
+   "end": 417,
+   "start": 413,
+   "kind": "lemma"
+  },
+  "Matroid.eRk_inter_add_eRk_union_le": {
+   "file": "Mathlib/Combinatorics/Matroid/Rank/ENat.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Rank.ENat",
+   "line": 273,
+   "end": 282,
+   "start": 272,
+   "kind": "lemma"
+  },
+  "Matroid.eRk_le_encard": {
+   "file": "Mathlib/Combinatorics/Matroid/Rank/ENat.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Rank.ENat",
+   "line": 212,
+   "end": 215,
+   "start": 212,
+   "kind": "lemma"
+  },
+  "Matroid.eRk_mono": {
+   "file": "Mathlib/Combinatorics/Matroid/Rank/ENat.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Rank.ENat",
+   "line": 220,
+   "end": 225,
+   "start": 220,
+   "kind": "lemma"
+  },
+  "Matroid.empty_indep": {
+   "file": "Mathlib/Combinatorics/Matroid/Basic.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Basic",
+   "line": 598,
+   "end": 599,
+   "start": 598,
+   "kind": "theorem"
+  },
+  "Matroid.existsMaximalSubsetProperty_indep": {
+   "file": "Mathlib/Combinatorics/Matroid/Basic.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Basic",
+   "line": 779,
+   "end": 781,
+   "start": 778,
+   "kind": "theorem"
+  },
+  "Matroid.exists_isBasis": {
+   "file": "Mathlib/Combinatorics/Matroid/Basic.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Basic",
+   "line": 959,
+   "end": 962,
+   "start": 959,
+   "kind": "theorem"
+  },
+  "Matroid.exists_mem_finite_closure_of_mem_closure": {
+   "file": "Mathlib/Combinatorics/Matroid/Circuit.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Circuit",
+   "line": 537,
+   "end": 545,
+   "start": 535,
+   "kind": "lemma"
+  },
+  "Matroid.ext_closure": {
+   "file": "Mathlib/Combinatorics/Matroid/Closure.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Closure",
+   "line": 817,
+   "end": 819,
+   "start": 817,
+   "kind": "lemma"
+  },
+  "Matroid.ext_indep": {
+   "file": "Mathlib/Combinatorics/Matroid/Basic.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Basic",
+   "line": 731,
+   "end": 739,
+   "start": 731,
+   "kind": "theorem"
+  },
+  "Matroid.ext_isCircuit": {
+   "file": "Mathlib/Combinatorics/Matroid/Circuit.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Circuit",
+   "line": 384,
+   "end": 391,
+   "start": 384,
+   "kind": "lemma"
+  },
+  "Matroid.finitary_iff_forall_isCircuit_finite": {
+   "file": "Mathlib/Combinatorics/Matroid/Circuit.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Circuit",
+   "line": 528,
+   "end": 533,
+   "start": 528,
+   "kind": "lemma"
+  },
+  "Matroid.finitary_of_rankFinite": {
+   "file": "Mathlib/Combinatorics/Matroid/Basic.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Basic",
+   "line": 768,
+   "end": 776,
+   "start": 768,
+   "kind": "instance"
+  },
+  "Matroid.fundCircuit": {
+   "file": "Mathlib/Combinatorics/Matroid/Circuit.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Circuit",
+   "line": 211,
+   "end": 212,
+   "start": 206,
+   "kind": "def"
+  },
+  "Matroid.fundCocircuit": {
+   "file": "Mathlib/Combinatorics/Matroid/Circuit.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Circuit",
+   "line": 690,
+   "end": 690,
+   "start": 686,
+   "kind": "def"
+  },
+  "Matroid.fundCocircuit_inter_eq": {
+   "file": "Mathlib/Combinatorics/Matroid/Circuit.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Circuit",
+   "line": 705,
+   "end": 709,
+   "start": 705,
+   "kind": "lemma"
+  },
+  "Matroid.fundCocircuit_isCocircuit": {
+   "file": "Mathlib/Combinatorics/Matroid/Circuit.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Circuit",
+   "line": 692,
+   "end": 696,
+   "start": 692,
+   "kind": "lemma"
+  },
+  "Matroid.ground_isFlat": {
+   "file": "Mathlib/Combinatorics/Matroid/Closure.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Closure",
+   "line": 100,
+   "end": 101,
+   "start": 100,
+   "kind": "lemma"
+  },
+  "Matroid.indep_iff": {
+   "file": "Mathlib/Combinatorics/Matroid/Basic.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Basic",
+   "line": 533,
+   "end": 534,
+   "start": 533,
+   "kind": "theorem"
+  },
+  "Matroid.indep_iff_eRk_eq_encard_of_finite": {
+   "file": "Mathlib/Combinatorics/Matroid/Rank/ENat.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Rank.ENat",
+   "line": 441,
+   "end": 446,
+   "start": 441,
+   "kind": "lemma"
+  },
+  "Matroid.indep_iff_forall_notMem_closure_sdiff": {
+   "file": "Mathlib/Combinatorics/Matroid/Closure.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Closure",
+   "line": 607,
+   "end": 615,
+   "start": 607,
+   "kind": "lemma"
+  },
+  "Matroid.indep_iff_forall_subset_not_isCircuit": {
+   "file": "Mathlib/Combinatorics/Matroid/Circuit.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Circuit",
+   "line": 340,
+   "end": 342,
+   "start": 340,
+   "kind": "lemma"
+  },
+  "Matroid.invariantCardinalRank_of_finitary": {
+   "file": "Mathlib/Combinatorics/Matroid/Rank/Cardinal.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Rank.Cardinal",
+   "line": 314,
+   "end": 343,
+   "start": 313,
+   "kind": "instance"
+  },
+  "Matroid.isBase_iff_indep_closure_eq": {
+   "file": "Mathlib/Combinatorics/Matroid/Closure.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Closure",
+   "line": 444,
+   "end": 447,
+   "start": 444,
+   "kind": "lemma"
+  },
+  "Matroid.isBase_iff_maximal_indep": {
+   "file": "Mathlib/Combinatorics/Matroid/Basic.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Basic",
+   "line": 627,
+   "end": 631,
+   "start": 627,
+   "kind": "theorem"
+  },
+  "Matroid.isBase_iff_minimal_spanning": {
+   "file": "Mathlib/Combinatorics/Matroid/Closure.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Closure",
+   "line": 963,
+   "end": 967,
+   "start": 963,
+   "kind": "theorem"
+  },
+  "Matroid.isBase_restrict_iff": {
+   "file": "Mathlib/Combinatorics/Matroid/Minor/Restrict.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Minor.Restrict",
+   "line": 155,
+   "end": 157,
+   "start": 155,
+   "kind": "theorem"
+  },
+  "Matroid.isBasis_iff_indep_subset_closure": {
+   "file": "Mathlib/Combinatorics/Matroid/Closure.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Closure",
+   "line": 430,
+   "end": 432,
+   "start": 430,
+   "kind": "lemma"
+  },
+  "Matroid.isCircuit_iff_forall_ssubset": {
+   "file": "Mathlib/Combinatorics/Matroid/Circuit.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Circuit",
+   "line": 105,
+   "end": 108,
+   "start": 105,
+   "kind": "lemma"
+  },
+  "Matroid.isCocircuit_iff_minimal": {
+   "file": "Mathlib/Combinatorics/Matroid/Circuit.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Circuit",
+   "line": 594,
+   "end": 602,
+   "start": 593,
+   "kind": "lemma"
+  },
+  "Matroid.isCocircuit_iff_minimal_compl_nonspanning": {
+   "file": "Mathlib/Combinatorics/Matroid/Circuit.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Circuit",
+   "line": 605,
+   "end": 610,
+   "start": 604,
+   "kind": "lemma"
+  },
+  "Matroid.isColoop_tfae": {
+   "file": "Mathlib/Combinatorics/Matroid/Loop.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Loop",
+   "line": 508,
+   "end": 541,
+   "start": 508,
+   "kind": "lemma"
+  },
+  "Matroid.isFlat_closure": {
+   "file": "Mathlib/Combinatorics/Matroid/Closure.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Closure",
+   "line": 184,
+   "end": 185,
+   "start": 184,
+   "kind": "lemma"
+  },
+  "Matroid.isFlat_iff_closure_eq": {
+   "file": "Mathlib/Combinatorics/Matroid/Closure.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Closure",
+   "line": 187,
+   "end": 187,
+   "start": 187,
+   "kind": "lemma"
+  },
+  "Matroid.isLoop_tfae": {
+   "file": "Mathlib/Combinatorics/Matroid/Loop.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Loop",
+   "line": 83,
+   "end": 99,
+   "start": 83,
+   "kind": "lemma"
+  },
+  "Matroid.loops": {
+   "file": "Mathlib/Combinatorics/Matroid/Loop.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Loop",
+   "line": 66,
+   "end": 66,
+   "start": 65,
+   "kind": "def"
+  },
+  "Matroid.mem_closure_iff_exists_isCircuit": {
+   "file": "Mathlib/Combinatorics/Matroid/Circuit.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Circuit",
+   "line": 377,
+   "end": 380,
+   "start": 377,
+   "kind": "lemma"
+  },
+  "Matroid.ofExistsFiniteIsBase": {
+   "file": "Mathlib/Combinatorics/Matroid/IndepAxioms.lean",
+   "module": "Mathlib.Combinatorics.Matroid.IndepAxioms",
+   "line": 497,
+   "end": 510,
+   "start": 496,
+   "kind": "def"
+  },
+  "Matroid.ofExistsFiniteIsBase_isBase": {
+   "file": "Mathlib/Combinatorics/Matroid/IndepAxioms.lean",
+   "module": "Mathlib.Combinatorics.Matroid.IndepAxioms",
+   "line": 512,
+   "end": 514,
+   "start": 512,
+   "kind": "theorem"
+  },
+  "Matroid.ofExistsFiniteIsBase_rankFinite": {
+   "file": "Mathlib/Combinatorics/Matroid/IndepAxioms.lean",
+   "module": "Mathlib.Combinatorics.Matroid.IndepAxioms",
+   "line": 516,
+   "end": 520,
+   "start": 516,
+   "kind": "instance"
+  },
+  "Matroid.ofIsBaseOfFinite": {
+   "file": "Mathlib/Combinatorics/Matroid/IndepAxioms.lean",
+   "module": "Mathlib.Combinatorics.Matroid.IndepAxioms",
+   "line": 524,
+   "end": 532,
+   "start": 522,
+   "kind": "def"
+  },
+  "Matroid.ofIsBaseOfFinite_isBase": {
+   "file": "Mathlib/Combinatorics/Matroid/IndepAxioms.lean",
+   "module": "Mathlib.Combinatorics.Matroid.IndepAxioms",
+   "line": 538,
+   "end": 540,
+   "start": 538,
+   "kind": "theorem"
+  },
+  "Matroid.rankFinite_of_finite": {
+   "file": "Mathlib/Combinatorics/Matroid/Basic.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Basic",
+   "line": 254,
+   "end": 255,
+   "start": 254,
+   "kind": "instance"
+  },
+  "Matroid.restrict": {
+   "file": "Mathlib/Combinatorics/Matroid/Minor/Restrict.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Minor.Restrict",
+   "line": 122,
+   "end": 122,
+   "start": 119,
+   "kind": "def"
+  },
+  "Matroid.restrict_finitary": {
+   "file": "Mathlib/Combinatorics/Matroid/Minor/Restrict.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Minor.Restrict",
+   "line": 172,
+   "end": 177,
+   "start": 172,
+   "kind": "instance"
+  },
+  "Matroid.restrict_indep_iff": {
+   "file": "Mathlib/Combinatorics/Matroid/Minor/Restrict.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Minor.Restrict",
+   "line": 127,
+   "end": 127,
+   "start": 127,
+   "kind": "theorem"
+  },
+  "Matroid.restrict_rankFinite": {
+   "file": "Mathlib/Combinatorics/Matroid/Minor/Restrict.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Minor.Restrict",
+   "line": 168,
+   "end": 170,
+   "start": 168,
+   "kind": "instance"
+  },
+  "Matroid.sdiff_indep_iff_indep_of_subset_coloops": {
+   "file": "Mathlib/Combinatorics/Matroid/Loop.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Loop",
+   "line": 724,
+   "end": 727,
+   "start": 724,
+   "kind": "lemma"
+  },
+  "Matroid.sigma": {
+   "file": "Mathlib/Combinatorics/Matroid/Sum.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Sum",
+   "line": 58,
+   "end": 106,
+   "start": 57,
+   "kind": "def"
+  },
+  "Matroid.spanning_iff_closure_eq": {
+   "file": "Mathlib/Combinatorics/Matroid/Closure.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Closure",
+   "line": 835,
+   "end": 837,
+   "start": 835,
+   "kind": "lemma"
+  },
+  "Matroid.spanning_iff_compl_coindep": {
+   "file": "Mathlib/Combinatorics/Matroid/Closure.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Closure",
+   "line": 899,
+   "end": 901,
+   "start": 899,
+   "kind": "lemma"
+  },
+  "Matroid.spanning_iff_eRk_le": {
+   "file": "Mathlib/Combinatorics/Matroid/Rank/ENat.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Rank.ENat",
+   "line": 574,
+   "end": 576,
+   "start": 574,
+   "kind": "lemma"
+  },
+  "Matroid.spanning_iff_exists_isBase_subset": {
+   "file": "Mathlib/Combinatorics/Matroid/Closure.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Closure",
+   "line": 888,
+   "end": 890,
+   "start": 888,
+   "kind": "lemma"
+  },
+  "Matroid.subset_closure": {
+   "file": "Mathlib/Combinatorics/Matroid/Closure.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Closure",
+   "line": 176,
+   "end": 178,
+   "start": 176,
+   "kind": "lemma"
+  },
+  "Matroid.uniqueBaseOn": {
+   "file": "Mathlib/Combinatorics/Matroid/Constructions.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Constructions",
+   "line": 206,
+   "end": 206,
+   "start": 204,
+   "kind": "def"
+  },
+  "Matroid.uniqueBaseOn_indep_iff": {
+   "file": "Mathlib/Combinatorics/Matroid/Constructions.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Constructions",
+   "line": 222,
+   "end": 224,
+   "start": 222,
+   "kind": "theorem"
+  },
+  "Matroid.uniqueBaseOn_isBase_iff": {
+   "file": "Mathlib/Combinatorics/Matroid/Constructions.lean",
+   "module": "Mathlib.Combinatorics.Matroid.Constructions",
+   "line": 211,
+   "end": 212,
+   "start": 211,
+   "kind": "theorem"
   },
   "Measurable": {
    "file": "Mathlib/MeasureTheory/MeasurableSpace/Defs.lean",
