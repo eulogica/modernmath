@@ -1174,8 +1174,11 @@ Inner product spaces that need not be complete, Hilbert sums, and orthogonal fam
 subspaces are treated in the chapter on Hilbert spaces of Bourbaki (Chapter V of
 {cite}`Bourbaki1987TVS`), whose prehilbertian spaces carry what is called here a semi-inner
 product, and orthogonal projections also in the books of Rudin (Chapter 12 of {cite}`Rudin1991`)
-and Weidmann (Chapter 4 of {cite}`Weidmann1980`). The inner products of Bourbaki and Weidmann
-are linear in the second variable and conjugate linear in the first.
+and Weidmann (Chapter 4 of {cite}`Weidmann1980`). Many of the results on Hilbert spaces are also
+in the book of Reed and Simon, for complex scalars (Sections II.1 to II.4 of
+{cite}`ReedSimon1980`); an orthonormal basis is there a maximal orthonormal set, as in
+{prf:ref}`thm-orthonormal-basis-characterisation`. The inner products of Bourbaki, Weidmann, and
+Reed and Simon are linear in the second variable and conjugate linear in the first.
 
 % formalisation-note
 

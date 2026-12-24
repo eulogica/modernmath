@@ -326,8 +326,10 @@ and 1937 (notes to Section 8.1 of {cite}`Engelking1989`).
 
 Bourbaki gave the first systematic exposition of the theory in 1940 {cite:p}`Bourbaki1940`. In the
 same year Tukey published an account in terms of coverings, with axioms that are easier to use
-than those of Weil's note ({cite}`Tukey1940`; notes to Section 8.1 of {cite}`Engelking1989`). In
-1948 Bourbaki described uniformities by families of pseudometrics ({cite}`Bourbaki1948`; notes to
+than those of Weil's note (Chapter VI, §2, p. 55 of {cite}`Tukey1940`; notes to Section 8.1 of
+{cite}`Engelking1989`). Tukey used open coverings, where Weil's memoir has neighbourhoods of the
+diagonal, and credited the majority of the results to Weil (Chapter VI, §10, pp. 69–70 of
+{cite}`Tukey1940`). In 1948 Bourbaki described uniformities by families of pseudometrics ({cite}`Bourbaki1948`; notes to
 Section 8.1 of {cite}`Engelking1989`).
 
 The text follows Bourbaki (Chapter II, §§1–2 of {cite}`Bourbaki1989`), where a uniformity is a

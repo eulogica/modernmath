@@ -320,6 +320,15 @@ the topology is isomorphic to a subset of a Hilbert space with its bounded sets 
 the form of {prf:ref}`thm-metrizable-bornologies`, and attributes it to Hu (Section 1 of
 {cite}`Vroegrijk2009`).
 
+Williamson and Janos call a metric for which every closed bounded set is compact a Heine–Borel
+metric. They proved in 1987 that every $\sigma$-compact, locally compact, metrizable space has a
+compatible metric of this kind, and remarked that the converse is obvious; they attribute the
+theorem to Vaughan, in a paper of 1937, which we have not seen (p. 567 and Theorem 1, p. 568 of
+{cite}`WilliamsonJanos1987`). If the given metric is complete, the new one can be chosen to
+coincide with it near every point (Theorem 2, p. 568 of {cite}`WilliamsonJanos1987`). Condition (2)
+of {prf:ref}`cor-compatible-proper-metric`, on the compact bornology, is not in their paper; the
+corollary is derived here from {prf:ref}`thm-metrizable-bornologies`.
+
 In functional analysis the bounded sets of a topological vector space were defined by von Neumann
 in 1935, and convergence with respect to bounded sets has been studied systematically by Mackey
 since 1942 (Sections 1:3 and 1:4 of {cite}`HogbeNlend1977`). The book of Hogbe-Nlend treats

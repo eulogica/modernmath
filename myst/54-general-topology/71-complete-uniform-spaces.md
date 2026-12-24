@@ -338,7 +338,9 @@ of {prf:ref}`thm-compact-uniform` {cite:p}`Weil1936`. The proof is in the memoir
 with the theorem on closed subspaces of complete spaces ({cite}`Weil1937`; notes to Section 8.3 of
 {cite}`Engelking1989`). The theorems on products of complete spaces and of totally bounded spaces
 were proved by Bourbaki in 1940 ({cite}`Bourbaki1940`; notes to Section 8.3 of
-{cite}`Engelking1989`). Cauchy filters use the filters that Cartan had introduced in 1937
+{cite}`Engelking1989`). In a book of the same year Tukey stated both for Hausdorff uniform spaces,
+and left the proofs to the reader (Chapter VII, 3.3 and 3.4, pp. 73–74 of {cite}`Tukey1940`).
+Cauchy filters use the filters that Cartan had introduced in 1937
 {cite:p}`Cartan1937`.
 
 The text follows Bourbaki (Chapter II, §§3–4 of {cite}`Bourbaki1989`), with Kelley (Chapter 6 of
