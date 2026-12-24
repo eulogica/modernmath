@@ -122,7 +122,7 @@ class SEOHeadTagsTest(unittest.TestCase):
                 self.assertEqual([item["position"] for item in items], list(range(1, 6)))
                 self.assertEqual(items[-1]["item"], url)
                 home = Head(front)
-                self.assertEqual(home.meta("property", "og:description"), [head_tags.SUBTITLE])
+                self.assertEqual(home.meta("property", "og:description"), [head_tags.DESCRIPTION])
                 self.assertEqual(home.breadcrumbs, [])
                 before = [p.read_bytes() for p in (front, article)]
                 with redirect_stdout(io.StringIO()) as log:

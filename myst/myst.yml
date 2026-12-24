@@ -5,7 +5,7 @@
 version: 1
 project:
   title: ModernMath
-  subtitle: A living, hypertextual encyclopaedia of modern mathematics
+  subtitle: Mathematics Encyclopaedia
   authors:
     - name: LogicArtificialis
   # Of the text and the figures; README.md says what it does not cover.

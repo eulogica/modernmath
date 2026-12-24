@@ -13,7 +13,8 @@ gives every MyST page:
   page (images/modernmath/art/social-card.jpg, its `thumbnail`); with its size and
   description;
 * twitter:card (summary_large_image), og:type, og:site_name, og:url, og:description
-  (the page's `description` if it has one, otherwise the subtitle of ModernMath), and
+  (the page's `description` if it has one, otherwise that of ModernMath in
+  latex/tools/layout.py), and
   <meta name="description"> where the page has a description. An entry without a
   `description` in its front matter gets the first sentence of its opening (opening_of);
 * on the front page, its title in the browser tab, with a script that keeps it: the theme
@@ -40,7 +41,7 @@ With --rest, run once the whole site is built (after the search is written), it 
 every other page (the LaTeX version and its tag pages, the search, the dependency
 graphs, the atlas, the proof trees and the pages of the tree at /msc/) the same tags
 for link previews: og:title (its browser-tab title), og:description (the "How to cite"
-line of a tag page, the page's own description, or the subtitle; in Unicode, never
+line of a tag page, the page's own description, or that of ModernMath; in Unicode, never
 TeX), og:image (the card of the page's area where it has one: from the source file of
 a LaTeX page or tag page, the code of a class at /msc/, or the graph's area; otherwise
 the social card), og:url, a canonical link where the page has none, and the
@@ -77,7 +78,7 @@ from site_map import SYMBOLS, WRAPPERS, untex  # noqa: E402  (latex/tools/site_m
 AREAS = {folder[3:]: (folder[:2], title) for folder, title, _ in layout.PARTS}
 ORIGIN = "https://modernmath.com"
 HOME_TITLE = "ModernMath · Mathematics Encyclopaedia"
-SUBTITLE = "A living, hypertextual encyclopaedia of modern mathematics."
+DESCRIPTION = layout.DESCRIPTION + "."
 CARD_ALT = ("The emblem of ModernMath, a navy serif M entwined with a green leafy stem, "
             "beside its name and subtitle.")
 MARK = "<!-- head_tags.py -->"
@@ -315,8 +316,8 @@ def area_of(relative, text):
 
 
 def description_of(head, text):
-    """A tag page's "How to cite" line, else the page's own description, else the
-    subtitle; in Unicode, and the subtitle if TeX would be left in it."""
+    """A tag page's "How to cite" line, else the page's own description, else that
+    of ModernMath; in Unicode, and that of ModernMath if TeX would be left in it."""
     m = CITE.search(text)
     if m:
         found = untex(html.unescape(re.sub(r"<[^>]+>", "", m.group(1))))
@@ -324,7 +325,7 @@ def description_of(head, text):
         m = re.search(r'<meta name="description" content="([^"]*)"', head)
         found = html.unescape(m.group(1)) if m else ""
     found = " ".join(found.split())
-    return found if found and not TEX.search(found) else SUBTITLE
+    return found if found and not TEX.search(found) else DESCRIPTION
 
 
 HUB_DESCRIPTIONS = {
@@ -443,7 +444,7 @@ def main():
         # Newer versions of mystmd already emit og:description from front matter.
         # Keep exactly one, with the same authoritative description as above.
         head = strip_meta(head, "property", "og:description")
-        tags += [meta("property", "og:description", description or SUBTITLE),
+        tags += [meta("property", "og:description", description or DESCRIPTION),
                  meta("property", "og:type", "website"),
                  meta("property", "og:site_name", "ModernMath"),
                  meta("property", "og:url", url),

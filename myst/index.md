@@ -1,4 +1,5 @@
 ---
+subtitle: Mathematics Encyclopaedia
 description: A living encyclopaedia of modern mathematics, with linked definitions, theorems, proofs, and a subject index based on the Mathematics Subject Classification.
 thumbnail: ../images/modernmath/art/social-card.jpg
 # The map of the areas runs into the right margin (tools/site_map.py).
@@ -19,8 +20,7 @@ site:
 :class: mm-hero mm-hero-dark
 ```
 
-*A living, hypertextual encyclopaedia of modern mathematics. Editor:
-[LogicArtificialis](https://logicartificialis.org).*
+*Editor: [LogicArtificialis](https://logicartificialis.org).*
 
 % search-of-modernmath
 
