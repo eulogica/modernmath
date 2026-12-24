@@ -6,6 +6,7 @@ Authors: Martino Lupini
 module
 
 public import ModernMath.Defs.MathematicalLogic.BorelReducibility
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 public import Mathlib.Topology.MetricSpace.Polish
 public import TauCeti.SetTheory.Descriptive.BorelReducibility
 
@@ -20,15 +21,15 @@ person reads against the entry; `ModernMath.Proofs.MathematicalLogic.BorelReduci
 proves the same statements, and `lake comparator` checks that it proves exactly these
 (`formal/lean/comparator/03-mathematical-logic/09-borel-reducibility.json`).
 
-The equivalence relations of the entry are `Setoid`s, and its smooth relations are Tau
-Ceti's `Setoid.IsSmooth`: Borel reducible to equality on `ℕ → Bool`, that is, on `2^ℕ`
-(`def:smooth`). A Polish space carries its Borel σ-algebra (`[BorelSpace X]`).
+The entry uses the Borel σ-algebra of the Polish space `X`. We pass `borel X` explicitly
+both to `IsGenericallyErgodic`, which tests invariant Borel sets, and to `Setoid.IsSmooth`,
+which asks for a Borel reduction to equality on `ℕ → Bool` (the entry's `2^ℕ`).
 
 ## Main statements
 
 * `ModernMath.not_isSmooth_of_isGenericallyErgodic`: `prop:generically-ergodic-not-smooth`.
 
-Written with the assistance of an AI model (Claude, by Anthropic).
+Written with the assistance of Claude (Anthropic) and ChatGPT (OpenAI).
 -/
 
 public section
@@ -38,12 +39,13 @@ open Topology
 namespace ModernMath
 
 /-- **Generically ergodic relations are not smooth** (ModernMath,
-`prop:generically-ergodic-not-smooth`): an equivalence relation on a nonempty Polish space
-that is generically ergodic and has no comeagre class is not smooth. -/
-theorem not_isSmooth_of_isGenericallyErgodic {X : Type*} [TopologicalSpace X] [PolishSpace X]
-    [MeasurableSpace X] [BorelSpace X] [Nonempty X] (E : Setoid X)
-    (hE : IsGenericallyErgodic E) (hclass : ∀ x, {y | E x y} ∉ residual X) :
-    ¬ E.IsSmooth :=
+`prop:generically-ergodic-not-smooth`): on a nonempty Polish space, if every invariant
+Borel set is meagre or comeagre and no class is comeagre, there is no Borel reduction to
+equality on Cantor space. -/
+theorem not_isSmooth_of_isGenericallyErgodic {X : Type*} [t : TopologicalSpace X] [PolishSpace X]
+    [Nonempty X] (E : Setoid X) (hE : @IsGenericallyErgodic X t (borel X) E)
+    (hclass : ∀ x, {y | E x y} ∉ residual X) :
+    ¬ @Setoid.IsSmooth X (borel X) E :=
   sorry
 
 end ModernMath

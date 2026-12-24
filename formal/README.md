@@ -225,9 +225,12 @@ a `local macro`, no import of a whole library, and no import of a proof file by 
 file or the reverse. These too are Tau Ceti's rules, but for the last two, which are those of
 LEAN-PLAN.md. An exception is a change of these files, in a pull request that the editor
 approves, not a line in a Lean file. For the environment linters it is a line of
-`lean/scripts/nolints.json`, as in Mathlib. There is one:
-`not_isSmooth_of_isGenericallyErgodic` assumes `[BorelSpace X]`, which its proof does not
-use, so that it speaks of the Borel sets, as its page does.
+`lean/scripts/nolints.json`, as in Mathlib. The list is empty.
+
+For tag 9300, `IsGenericallyErgodic.not_isSmooth` works on a nonempty Baire space with
+any measurable structure. The comparator checks `not_isSmooth_of_isGenericallyErgodic`,
+the specialisation to a nonempty Polish space. Both predicates use `borel X` explicitly,
+so the statement tests invariant Borel sets and excludes Borel reductions.
 
 Tau Ceti has further checks that need its own repository or its reviewers: the limits on the
 size of a pull request, and the review by AI models of what a statement says. Whether a Lean
