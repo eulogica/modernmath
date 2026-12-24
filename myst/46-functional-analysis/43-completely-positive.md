@@ -12,7 +12,7 @@ extension theorem.
 :label: def-completely-positive
 
 For a C*-algebra $A$, the algebra $M_n(A)$ of $n\times n$ matrices with
-entries in $A$ is a C*-algebra. A linear map $u\colon A\to B$ between
+entries in $A$ is a C*-algebra ({prf:ref}`thm-matrices-cstar-algebra`). A linear map $u\colon A\to B$ between
 C*-algebras is *positive* if $u(A_+)\subseteq B_+$, and
 *completely positive* if for every $n$ the map
 $u_n\colon M_n(A)\to M_n(B)$, $[a_{ij}]\mapsto[u(a_{ij})]$, is positive.
