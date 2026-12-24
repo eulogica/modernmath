@@ -35942,6 +35942,22 @@
    "start": 890,
    "kind": "theorem"
   },
+  "MeasureTheory.eLpNorm_le_eLpNorm_fderiv_of_eq": {
+   "file": "Mathlib/Analysis/FunctionalSpaces/SobolevInequality.lean",
+   "module": "Mathlib.Analysis.FunctionalSpaces.SobolevInequality",
+   "line": 602,
+   "end": 641,
+   "start": 594,
+   "kind": "theorem"
+  },
+  "MeasureTheory.eLpNorm_le_eLpNorm_fderiv_one": {
+   "file": "Mathlib/Analysis/FunctionalSpaces/SobolevInequality.lean",
+   "module": "Mathlib.Analysis.FunctionalSpaces.SobolevInequality",
+   "line": 440,
+   "end": 449,
+   "start": 436,
+   "kind": "theorem"
+  },
   "MeasureTheory.embeddingReal": {
    "file": "Mathlib/MeasureTheory/Constructions/Polish/EmbeddingReal.lean",
    "module": "Mathlib.MeasureTheory.Constructions.Polish.EmbeddingReal",
@@ -35980,6 +35996,22 @@
    "line": 903,
    "end": 914,
    "start": 902,
+   "kind": "theorem"
+  },
+  "MeasureTheory.lintegral_mul_prod_lintegral_pow_le": {
+   "file": "Mathlib/Analysis/FunctionalSpaces/SobolevInequality.lean",
+   "module": "Mathlib.Analysis.FunctionalSpaces.SobolevInequality",
+   "line": 260,
+   "end": 269,
+   "start": 247,
+   "kind": "theorem"
+  },
+  "MeasureTheory.lintegral_prod_lintegral_pow_le": {
+   "file": "Mathlib/Analysis/FunctionalSpaces/SobolevInequality.lean",
+   "module": "Mathlib.Analysis.FunctionalSpaces.SobolevInequality",
+   "line": 273,
+   "end": 288,
+   "start": 271,
    "kind": "theorem"
   },
   "MeasureTheory.measurableEmbedding_embeddingReal": {

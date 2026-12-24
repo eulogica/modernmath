@@ -819,6 +819,14 @@
    "start": 257,
    "kind": "def"
   },
+  "TauCeti.MemBMO": {
+   "file": "TauCeti/MeasureTheory/Function/BoundedMeanOscillation.lean",
+   "module": "TauCeti.MeasureTheory.Function.BoundedMeanOscillation",
+   "line": 217,
+   "end": 218,
+   "start": 215,
+   "kind": "def"
+  },
   "TauCeti.PDE.IsWeakSolutionDirichlet": {
    "file": "TauCeti/Analysis/PDE/DirichletProblem.lean",
    "module": "TauCeti.Analysis.PDE.DirichletProblem",
@@ -1147,12 +1155,52 @@
    "start": 397,
    "kind": "abbrev"
   },
+  "TauCeti.W1p.abs_intervalRepresentativeL_sub_le": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/Interval/Representative.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.Interval.Representative",
+   "line": 280,
+   "end": 301,
+   "start": 277,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.ae_norm_gradient_le_of_lipschitzOnWith": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/Lipschitz.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.Lipschitz",
+   "line": 124,
+   "end": 131,
+   "start": 121,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.bmoSeminorm_value_le": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/BoundedMeanOscillation.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.BoundedMeanOscillation",
+   "line": 197,
+   "end": 204,
+   "start": 193,
+   "kind": "theorem"
+  },
   "TauCeti.W1p.const_notMem_w1p0Submodule": {
    "file": "TauCeti/Analysis/Sobolev/Poincare/W1p0.lean",
    "module": "TauCeti.Analysis.Sobolev.Poincare.W1p0",
    "line": 144,
    "end": 153,
    "start": 141,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.continuousOn_preciseRepresentative": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/InteriorMorrey.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.InteriorMorrey",
+   "line": 211,
+   "end": 228,
+   "start": 208,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.dist_preciseRepresentative_le_of_setIntegral_norm_gradient_le": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/DirichletGrowth.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.DirichletGrowth",
+   "line": 132,
+   "end": 158,
+   "start": 124,
    "kind": "theorem"
   },
   "TauCeti.W1p.eLpNorm_value_comp_add_sub_value_le_mul_enorm_gradient": {
@@ -1163,12 +1211,196 @@
    "start": 122,
    "kind": "theorem"
   },
+  "TauCeti.W1p.eLpNorm_value_four_le_of_finrank_eq_three": {
+   "file": "TauCeti/Analysis/Sobolev/GagliardoNirenberg/L2.lean",
+   "module": "TauCeti.Analysis.Sobolev.GagliardoNirenberg.L2",
+   "line": 334,
+   "end": 343,
+   "start": 330,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.eLpNorm_value_four_sq_le_of_finrank_eq_two": {
+   "file": "TauCeti/Analysis/Sobolev/Ladyzhenskaya/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.Ladyzhenskaya.Basic",
+   "line": 227,
+   "end": 240,
+   "start": 225,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.eLpNorm_value_le_max_mul_enorm": {
+   "file": "TauCeti/Analysis/Sobolev/Embedding.lean",
+   "module": "TauCeti.Analysis.Sobolev.Embedding",
+   "line": 745,
+   "end": 758,
+   "start": 738,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.eLpNorm_value_le_mul_enorm_gradient_of_isBounded": {
+   "file": "TauCeti/Analysis/Sobolev/Embedding.lean",
+   "module": "TauCeti.Analysis.Sobolev.Embedding",
+   "line": 543,
+   "end": 561,
+   "start": 529,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.eLpNorm_value_le_mul_enorm_value_rpow_mul_enorm_gradient_rpow": {
+   "file": "TauCeti/Analysis/Sobolev/GagliardoNirenberg/L2.lean",
+   "module": "TauCeti.Analysis.Sobolev.GagliardoNirenberg.L2",
+   "line": 310,
+   "end": 328,
+   "start": 302,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.eLpNorm_value_le_mul_enorm_value_rpow_mul_enorm_gradient_rpow_of_finrank_eq_two": {
+   "file": "TauCeti/Analysis/Sobolev/GagliardoNirenberg/Planar.lean",
+   "module": "TauCeti.Analysis.Sobolev.GagliardoNirenberg.Planar",
+   "line": 324,
+   "end": 332,
+   "start": 317,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.eLpNorm_value_le_mul_measure_rpow_mul_enorm_gradient": {
+   "file": "TauCeti/Analysis/Sobolev/Trudinger.lean",
+   "module": "TauCeti.Analysis.Sobolev.Trudinger",
+   "line": 409,
+   "end": 432,
+   "start": 402,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.eLpNorm_value_le_mul_measure_rpow_mul_enorm_gradient_of_lt": {
+   "file": "TauCeti/Analysis/Sobolev/FiniteMeasure.lean",
+   "module": "TauCeti.Analysis.Sobolev.FiniteMeasure",
+   "line": 167,
+   "end": 191,
+   "start": 160,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.eLpNorm_value_le_sobolevConst_mul_enorm_gradient": {
+   "file": "TauCeti/Analysis/Sobolev/Embedding.lean",
+   "module": "TauCeti.Analysis.Sobolev.Embedding",
+   "line": 491,
+   "end": 509,
+   "start": 485,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.eLpNorm_value_sub_setAverage_le_of_convex": {
+   "file": "TauCeti/Analysis/Sobolev/Poincare/Wirtinger/W1p.lean",
+   "module": "TauCeti.Analysis.Sobolev.Poincare.Wirtinger.W1p",
+   "line": 325,
+   "end": 370,
+   "start": 320,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.eLpNorm_value_sub_setAverage_le_of_eq_ball": {
+   "file": "TauCeti/Analysis/Sobolev/Poincare/Wirtinger/W1p.lean",
+   "module": "TauCeti.Analysis.Sobolev.Poincare.Wirtinger.W1p",
+   "line": 487,
+   "end": 506,
+   "start": 482,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.exists_dist_preciseRepresentative_le": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/InteriorMorrey.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.InteriorMorrey",
+   "line": 138,
+   "end": 186,
+   "start": 132,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.exists_eLpNorm_value_le_of_isCompact_closure": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/SobolevEmbedding.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.SobolevEmbedding",
+   "line": 239,
+   "end": 254,
+   "start": 235,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.exists_forall_holderOnWith_preciseRepresentative_of_isCompact": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/InteriorMorrey.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.InteriorMorrey",
+   "line": 350,
+   "end": 384,
+   "start": 346,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.exists_forall_norm_preciseRepresentative_le_of_isCompact": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/InteriorMorrey.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.InteriorMorrey",
+   "line": 315,
+   "end": 344,
+   "start": 312,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.exists_isCompactOperator_holder_of_isLipschitzDomain": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Morrey.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Morrey",
+   "line": 316,
+   "end": 323,
+   "start": 312,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.exists_isCompactOperator_of_isLipschitzDomain": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/RellichKondrachov.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.RellichKondrachov",
+   "line": 236,
+   "end": 257,
+   "start": 230,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.exists_seq_norm_ofTestFunctionₗ_le_and_le_norm_testFunctionLp_sub_of_pairwise_disjoint": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/DisjointBalls.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.DisjointBalls",
+   "line": 90,
+   "end": 130,
+   "start": 86,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.exists_sobolevEmbeddingL_of_inv_sub_inv_le": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/SobolevEmbedding.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.SobolevEmbedding",
+   "line": 364,
+   "end": 370,
+   "start": 362,
+   "kind": "theorem"
+  },
   "TauCeti.W1p.exists_tendsto_value_subseq_of_sub_mem_w1p0Submodule": {
    "file": "TauCeti/Analysis/Sobolev/RellichKondrachov.lean",
    "module": "TauCeti.Analysis.Sobolev.RellichKondrachov",
    "line": 166,
    "end": 195,
    "start": 162,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.exists_value_ae_eq_const_of_gradient_eq_zero": {
+   "file": "TauCeti/Analysis/Sobolev/Poincare/Wirtinger/W1p.lean",
+   "module": "TauCeti.Analysis.Sobolev.Poincare.Wirtinger.W1p",
+   "line": 612,
+   "end": 615,
+   "start": 609,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.exists_value_gradient_ae_eq_of_lipschitzOnWith": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/Lipschitz.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.Lipschitz",
+   "line": 67,
+   "end": 81,
+   "start": 64,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.holderOnWith_preciseRepresentative_of_setIntegral_norm_gradient_le": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/DirichletGrowth.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.DirichletGrowth",
+   "line": 168,
+   "end": 185,
+   "start": 160,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.holderWith_preciseRepresentative_of_setIntegral_norm_gradient_le": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/DirichletGrowth.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.DirichletGrowth",
+   "line": 191,
+   "end": 203,
+   "start": 187,
    "kind": "theorem"
   },
   "TauCeti.W1p.inner_eq_inner_value_add_inner_gradient": {
@@ -1179,12 +1411,92 @@
    "start": 682,
    "kind": "theorem"
   },
+  "TauCeti.W1p.integrableOn_exp_mul_abs_value": {
+   "file": "TauCeti/Analysis/Sobolev/Trudinger.lean",
+   "module": "TauCeti.Analysis.Sobolev.Trudinger",
+   "line": 473,
+   "end": 537,
+   "start": 465,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.integral_gradient_eq_intervalRepresentativeL_sub": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/Interval/Representative.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.Interval.Representative",
+   "line": 225,
+   "end": 234,
+   "start": 223,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.intervalRepresentativeL": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/Interval/Representative.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.Interval.Representative",
+   "line": 136,
+   "end": 138,
+   "start": 134,
+   "kind": "def"
+  },
+  "TauCeti.W1p.lipschitzOnWith_preciseRepresentative_of_convex": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/Convex.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.Convex",
+   "line": 246,
+   "end": 250,
+   "start": 243,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.lipschitzRepresentativeL": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/LipschitzRepresentative.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.LipschitzRepresentative",
+   "line": 184,
+   "end": 203,
+   "start": 180,
+   "kind": "def"
+  },
+  "TauCeti.W1p.lipschitzWith_lipschitzRepresentativeL": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/LipschitzRepresentative.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.LipschitzRepresentative",
+   "line": 228,
+   "end": 230,
+   "start": 226,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.memBMO_value": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/BoundedMeanOscillation.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.BoundedMeanOscillation",
+   "line": 212,
+   "end": 230,
+   "start": 206,
+   "kind": "theorem"
+  },
   "TauCeti.W1p.mem_w1p0Submodule_of_isCompact": {
    "file": "TauCeti/Analysis/Sobolev/W1p/CompactSupport.lean",
    "module": "TauCeti.Analysis.Sobolev.W1p.CompactSupport",
    "line": 154,
    "end": 214,
    "start": 148,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.morreyEmbedding": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/HolderEmbedding.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.HolderEmbedding",
+   "line": 180,
+   "end": 183,
+   "start": 177,
+   "kind": "def"
+  },
+  "TauCeti.W1p.norm_intervalRepresentativeL_le": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/Interval/Representative.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.Interval.Representative",
+   "line": 191,
+   "end": 196,
+   "start": 189,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.norm_sobolevEmbeddingTopL_le": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/SobolevEmbedding.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.SobolevEmbedding",
+   "line": 125,
+   "end": 130,
+   "start": 122,
    "kind": "theorem"
   },
   "TauCeti.W1p.norm_sq_eq_norm_value_sq_add_norm_gradient_sq": {
@@ -1219,6 +1531,38 @@
    "start": 101,
    "kind": "theorem"
   },
+  "TauCeti.W1p.setLAverage_enorm_value_sub_setAverage_ball_le": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/BoundedMeanOscillation.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.BoundedMeanOscillation",
+   "line": 160,
+   "end": 191,
+   "start": 152,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.setLIntegral_exp_abs_value_div_rpow_le": {
+   "file": "TauCeti/Analysis/Sobolev/Trudinger.lean",
+   "module": "TauCeti.Analysis.Sobolev.Trudinger",
+   "line": 442,
+   "end": 463,
+   "start": 434,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.value_ae_eq_intervalRepresentativeL": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/Interval/Representative.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.Interval.Representative",
+   "line": 142,
+   "end": 146,
+   "start": 140,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.value_ae_eq_morreyEmbedding": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/HolderEmbedding.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.HolderEmbedding",
+   "line": 199,
+   "end": 203,
+   "start": 198,
+   "kind": "theorem"
+  },
   "TauCeti.W1p0": {
    "file": "TauCeti/Analysis/Sobolev/W1p/Zero.lean",
    "module": "TauCeti.Analysis.Sobolev.W1p.Zero",
@@ -1226,6 +1570,22 @@
    "end": 328,
    "start": 326,
    "kind": "abbrev"
+  },
+  "TauCeti.W1p0.exists_holderWith_morreyEmbedding": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/HolderEmbedding.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.HolderEmbedding",
+   "line": 328,
+   "end": 345,
+   "start": 324,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p0.exists_norm_morreyEmbedding_apply_le": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/HolderEmbedding.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.HolderEmbedding",
+   "line": 351,
+   "end": 361,
+   "start": 347,
+   "kind": "theorem"
   },
   "TauCeti.W1p0.gradient_extendByZeroL_ae": {
    "file": "TauCeti/Analysis/Sobolev/W1p/Extension.lean",
@@ -1243,6 +1603,30 @@
    "start": 134,
    "kind": "theorem"
   },
+  "TauCeti.W1p0.lpEmbeddingL": {
+   "file": "TauCeti/Analysis/Sobolev/Embedding.lean",
+   "module": "TauCeti.Analysis.Sobolev.Embedding",
+   "line": 772,
+   "end": 778,
+   "start": 768,
+   "kind": "def"
+  },
+  "TauCeti.W1p0.morreyEmbedding": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/HolderEmbedding.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.HolderEmbedding",
+   "line": 261,
+   "end": 264,
+   "start": 256,
+   "kind": "def"
+  },
+  "TauCeti.W1p0.morreyEmbedding_apply_of_notMem": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/HolderEmbedding.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.HolderEmbedding",
+   "line": 303,
+   "end": 322,
+   "start": 300,
+   "kind": "theorem"
+  },
   "TauCeti.W1p0.norm_extendByZeroL": {
    "file": "TauCeti/Analysis/Sobolev/W1p/Extension.lean",
    "module": "TauCeti.Analysis.Sobolev.W1p.Extension",
@@ -1250,6 +1634,38 @@
    "end": 277,
    "start": 272,
    "kind": "theorem"
+  },
+  "TauCeti.W1p0.not_isCompactOperator_of_apply_eq_of_pairwise_disjoint": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/DisjointBalls.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.DisjointBalls",
+   "line": 136,
+   "end": 155,
+   "start": 132,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p0.not_isCompactOperator_sobolevEmbeddingL": {
+   "file": "TauCeti/Analysis/Sobolev/Wkp/Concentration.lean",
+   "module": "TauCeti.Analysis.Sobolev.Wkp.Concentration",
+   "line": 492,
+   "end": 508,
+   "start": 487,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p0.planarLpEmbeddingL": {
+   "file": "TauCeti/Analysis/Sobolev/GagliardoNirenberg/Planar.lean",
+   "module": "TauCeti.Analysis.Sobolev.GagliardoNirenberg.Planar",
+   "line": 359,
+   "end": 364,
+   "start": 355,
+   "kind": "def"
+  },
+  "TauCeti.W1p0.sobolevEmbeddingL": {
+   "file": "TauCeti/Analysis/Sobolev/Embedding.lean",
+   "module": "TauCeti.Analysis.Sobolev.Embedding",
+   "line": 676,
+   "end": 684,
+   "start": 669,
+   "kind": "def"
   },
   "TauCeti.W1p0.value_extendByZeroL_ae": {
    "file": "TauCeti/Analysis/Sobolev/W1p/Extension.lean",
@@ -1267,6 +1683,70 @@
    "start": 187,
    "kind": "theorem"
   },
+  "TauCeti.bmoSeminorm": {
+   "file": "TauCeti/MeasureTheory/Function/BoundedMeanOscillation.lean",
+   "module": "TauCeti.MeasureTheory.Function.BoundedMeanOscillation",
+   "line": 117,
+   "end": 118,
+   "start": 112,
+   "kind": "def"
+  },
+  "TauCeti.bmoSeminorm_add_le": {
+   "file": "TauCeti/MeasureTheory/Function/BoundedMeanOscillation.lean",
+   "module": "TauCeti.MeasureTheory.Function.BoundedMeanOscillation",
+   "line": 187,
+   "end": 192,
+   "start": 186,
+   "kind": "theorem"
+  },
+  "TauCeti.bmoSeminorm_comp_add_right": {
+   "file": "TauCeti/MeasureTheory/Function/BoundedMeanOscillation.lean",
+   "module": "TauCeti.MeasureTheory.Function.BoundedMeanOscillation",
+   "line": 652,
+   "end": 658,
+   "start": 650,
+   "kind": "theorem"
+  },
+  "TauCeti.bmoSeminorm_comp_smul": {
+   "file": "TauCeti/MeasureTheory/Function/BoundedMeanOscillation.lean",
+   "module": "TauCeti.MeasureTheory.Function.BoundedMeanOscillation",
+   "line": 681,
+   "end": 691,
+   "start": 678,
+   "kind": "theorem"
+  },
+  "TauCeti.bmoSeminorm_const_smul": {
+   "file": "TauCeti/MeasureTheory/Function/BoundedMeanOscillation.lean",
+   "module": "TauCeti.MeasureTheory.Function.BoundedMeanOscillation",
+   "line": 175,
+   "end": 179,
+   "start": 173,
+   "kind": "theorem"
+  },
+  "TauCeti.bmoSeminorm_eq_zero_iff": {
+   "file": "TauCeti/MeasureTheory/Function/BoundedMeanOscillation.lean",
+   "module": "TauCeti.MeasureTheory.Function.BoundedMeanOscillation",
+   "line": 268,
+   "end": 302,
+   "start": 266,
+   "kind": "theorem"
+  },
+  "TauCeti.bmoSeminorm_le_two_mul_eLpNorm_top": {
+   "file": "TauCeti/MeasureTheory/Function/BoundedMeanOscillation.lean",
+   "module": "TauCeti.MeasureTheory.Function.BoundedMeanOscillation",
+   "line": 201,
+   "end": 211,
+   "start": 200,
+   "kind": "theorem"
+  },
+  "TauCeti.bmoSeminorm_log_norm_le": {
+   "file": "TauCeti/MeasureTheory/Function/BoundedMeanOscillation/Log.lean",
+   "module": "TauCeti.MeasureTheory.Function.BoundedMeanOscillation.Log",
+   "line": 261,
+   "end": 276,
+   "start": 259,
+   "kind": "theorem"
+  },
   "TauCeti.countable_infEquivAt_nat_iff_iso": {
    "file": "TauCeti/ModelTheory/BackAndForth/Karp.lean",
    "module": "TauCeti.ModelTheory.BackAndForth.Karp",
@@ -1282,6 +1762,38 @@
    "end": 87,
    "start": 84,
    "kind": "def"
+  },
+  "TauCeti.enorm_le_lintegral_enorm_fderiv_mul_enorm_sub_rpow": {
+   "file": "TauCeti/Analysis/Sobolev/Poincare/Potential.lean",
+   "module": "TauCeti.Analysis.Sobolev.Poincare.Potential",
+   "line": 267,
+   "end": 316,
+   "start": 261,
+   "kind": "theorem"
+  },
+  "TauCeti.enorm_sub_setAverage_le_of_convex": {
+   "file": "TauCeti/Analysis/Sobolev/Poincare/Potential.lean",
+   "module": "TauCeti.Analysis.Sobolev.Poincare.Potential",
+   "line": 252,
+   "end": 259,
+   "start": 248,
+   "kind": "theorem"
+  },
+  "TauCeti.enorm_sub_setAverage_le_of_starConvex": {
+   "file": "TauCeti/Analysis/Sobolev/Poincare/Potential.lean",
+   "module": "TauCeti.Analysis.Sobolev.Poincare.Potential",
+   "line": 228,
+   "end": 246,
+   "start": 223,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_eLpNorm_le_mul_eLpNorm_rpow_mul_eLpNorm_rpow_of_hasWeakFDerivOn": {
+   "file": "TauCeti/Analysis/Sobolev/GagliardoNirenberg/Holder.lean",
+   "module": "TauCeti.Analysis.Sobolev.GagliardoNirenberg.Holder",
+   "line": 73,
+   "end": 94,
+   "start": 59,
+   "kind": "theorem"
   },
   "TauCeti.exists_hasWeakLineDerivOn_and_norm_le_of_tendsto": {
    "file": "TauCeti/Analysis/Sobolev/WeakDeriv/WeakLimit.lean",
@@ -1331,6 +1843,14 @@
    "start": 93,
    "kind": "theorem"
   },
+  "TauCeti.exists_w1p_value_eq_log_log_not_memLp_top": {
+   "file": "TauCeti/Analysis/Sobolev/Local/LogLogExample.lean",
+   "module": "TauCeti.Analysis.Sobolev.Local.LogLogExample",
+   "line": 348,
+   "end": 369,
+   "start": 343,
+   "kind": "theorem"
+  },
   "TauCeti.hasBoundedSublevelsOn_iff_forall_exists_le_of_le_norm": {
    "file": "TauCeti/Analysis/Variational/BoundedSublevels.lean",
    "module": "TauCeti.Analysis.Variational.BoundedSublevels",
@@ -1361,6 +1881,14 @@
    "line": 350,
    "end": 353,
    "start": 349,
+   "kind": "theorem"
+  },
+  "TauCeti.hasWeakFDerivOn_logLogInterior": {
+   "file": "TauCeti/Analysis/Sobolev/Local/LogLogExample.lean",
+   "module": "TauCeti.Analysis.Sobolev.Local.LogLogExample",
+   "line": 317,
+   "end": 331,
+   "start": 314,
    "kind": "theorem"
   },
   "TauCeti.hasWeakFDerivOn_of_tendsto_lintegral_enorm_sub": {
@@ -1435,6 +1963,22 @@
    "start": 158,
    "kind": "theorem"
   },
+  "TauCeti.memBMO_log_norm": {
+   "file": "TauCeti/MeasureTheory/Function/BoundedMeanOscillation/Log.lean",
+   "module": "TauCeti.MeasureTheory.Function.BoundedMeanOscillation.Log",
+   "line": 280,
+   "end": 281,
+   "start": 278,
+   "kind": "theorem"
+  },
+  "TauCeti.memLp_fderiv_logLogInterior": {
+   "file": "TauCeti/Analysis/Sobolev/Local/LogLogExample.lean",
+   "module": "TauCeti.Analysis.Sobolev.Local.LogLogExample",
+   "line": 237,
+   "end": 268,
+   "start": 234,
+   "kind": "theorem"
+  },
   "TauCeti.mycielski": {
    "file": "TauCeti/Topology/Baire/Mycielski.lean",
    "module": "TauCeti.Topology.Baire.Mycielski",
@@ -1467,6 +2011,14 @@
    "start": 164,
    "kind": "theorem"
   },
+  "TauCeti.not_continuousAt_of_ae_eq_logLogInterior": {
+   "file": "TauCeti/Analysis/Sobolev/Local/LogLogExample.lean",
+   "module": "TauCeti.Analysis.Sobolev.Local.LogLogExample",
+   "line": 142,
+   "end": 146,
+   "start": 140,
+   "kind": "theorem"
+  },
   "TauCeti.not_exists_eLpNorm_le_const_mul_eLpNorm_fderiv": {
    "file": "TauCeti/Analysis/Sobolev/Poincare/WholeSpace.lean",
    "module": "TauCeti.Analysis.Sobolev.Poincare.WholeSpace",
@@ -1491,6 +2043,22 @@
    "start": 205,
    "kind": "theorem"
   },
+  "TauCeti.not_memLp_top_log_norm": {
+   "file": "TauCeti/MeasureTheory/Function/BoundedMeanOscillation/Log.lean",
+   "module": "TauCeti.MeasureTheory.Function.BoundedMeanOscillation.Log",
+   "line": 149,
+   "end": 151,
+   "start": 146,
+   "kind": "theorem"
+  },
+  "TauCeti.ofReal_le_setLAverage_enorm_log_norm_sub_setAverage_ball_zero": {
+   "file": "TauCeti/MeasureTheory/Function/BoundedMeanOscillation/Log.lean",
+   "module": "TauCeti.MeasureTheory.Function.BoundedMeanOscillation.Log",
+   "line": 318,
+   "end": 327,
+   "start": 315,
+   "kind": "theorem"
+  },
   "TauCeti.realize_scottSentence_iff": {
    "file": "TauCeti/ModelTheory/Scott/Isomorphism.lean",
    "module": "TauCeti.ModelTheory.Scott.Isomorphism",
@@ -1505,6 +2073,38 @@
    "line": 92,
    "end": 106,
    "start": 86,
+   "kind": "theorem"
+  },
+  "TauCeti.setLAverage_enorm_log_norm_sub_setAverage_ball_zero_eq": {
+   "file": "TauCeti/MeasureTheory/Function/BoundedMeanOscillation/Log.lean",
+   "module": "TauCeti.MeasureTheory.Function.BoundedMeanOscillation.Log",
+   "line": 334,
+   "end": 350,
+   "start": 329,
+   "kind": "theorem"
+  },
+  "TauCeti.setLAverage_enorm_sub_setAverage_le": {
+   "file": "TauCeti/MeasureTheory/Integral/Average/Oscillation.lean",
+   "module": "TauCeti.MeasureTheory.Integral.Average.Oscillation",
+   "line": 111,
+   "end": 132,
+   "start": 109,
+   "kind": "theorem"
+  },
+  "TauCeti.setLIntegral_mul_enorm_sub_rpow_one_sub_finrank_le": {
+   "file": "TauCeti/Analysis/Sobolev/Morrey/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.Morrey.Basic",
+   "line": 104,
+   "end": 136,
+   "start": 100,
+   "kind": "theorem"
+  },
+  "TauCeti.tendsto_logLogInterior": {
+   "file": "TauCeti/Analysis/Sobolev/Local/LogLogExample.lean",
+   "module": "TauCeti.Analysis.Sobolev.Local.LogLogExample",
+   "line": 136,
+   "end": 138,
+   "start": 135,
    "kind": "theorem"
   },
   "TauCeti.tendsto_normedBumpLp": {

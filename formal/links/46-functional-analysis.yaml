@@ -2993,6 +2993,272 @@ cor:rellich-boundary-values:
       (2) and (3) are not stated.
     checked: 2026-12-24
 
+lem:products-omitting-variables:
+  - decl: [MeasureTheory.lintegral_prod_lintegral_pow_le, MeasureTheory.lintegral_mul_prod_lintegral_pow_le]
+    match: partial
+    note: >-
+      The case that the proof of the Sobolev inequality uses: the i-th
+      function is the integral over the i-th variable of one function f of all
+      variables, raised to the power 1/(n-1). It is stated for products of
+      σ-finite measure spaces. The second declaration has a parameter for the
+      exponent.
+    checked: 2026-12-24
+
+thm:gagliardo-nirenberg-sobolev:
+  - decl: [MeasureTheory.eLpNorm_le_eLpNorm_fderiv_of_eq, MeasureTheory.eLpNorm_le_eLpNorm_fderiv_one]
+    match: partial
+    note: >-
+      The inequality for continuously differentiable functions with compact
+      support on a finite-dimensional real normed space, with values in a
+      finite-dimensional normed space and with another constant. The second
+      declaration is the case p = 1.
+    checked: 2026-12-24
+  - decl: [TauCeti.W1p.eLpNorm_value_le_sobolevConst_mul_enorm_gradient, TauCeti.W1p0.sobolevEmbeddingL, TauCeti.W1p.norm_sobolevEmbeddingTopL_le]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the inequality for the closure of the test functions, with
+      another constant that depends only on n and p. The second is the
+      inclusion of this closure in L^q(Ω), where q = p*, as a continuous
+      linear map. The third is the inequality for all of W¹ᵖ(ℝⁿ).
+    checked: 2026-12-24
+
+thm:gagliardo-nirenberg-interpolation:
+  - decl: [TauCeti.W1p.eLpNorm_value_le_mul_enorm_value_rpow_mul_enorm_gradient_rpow, TauCeti.W1p.eLpNorm_value_le_mul_enorm_value_rpow_mul_enorm_gradient_rpow_of_finrank_eq_two, TauCeti.exists_eLpNorm_le_mul_eLpNorm_rpow_mul_eLpNorm_rpow_of_hasWeakFDerivOn]
+    source: tauceti
+    match: partial
+    note: >-
+      The case p = r = 2. The first is item (1) for n ≥ 3, and the second is
+      item (2) for n = 2. The third treats both cases for functions on the
+      whole space with values in a real inner product space.
+    checked: 2026-12-24
+
+cor:ladyzhenskaya-inequality:
+  - decl: [TauCeti.W1p.eLpNorm_value_four_sq_le_of_finrank_eq_two, TauCeti.W1p.eLpNorm_value_four_le_of_finrank_eq_three]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is item (1) for Ω = ℝ², with the constant 1; the general case
+      follows by extension by zero. The second is item (2) for all open sets,
+      with another constant.
+    checked: 2026-12-24
+
+cor:sobolev-embeddings:
+  - decl: [TauCeti.W1p0.lpEmbeddingL, TauCeti.W1p.eLpNorm_value_le_max_mul_enorm, TauCeti.W1p0.planarLpEmbeddingL, TauCeti.W1p.eLpNorm_value_le_mul_enorm_gradient_of_isBounded, TauCeti.W1p.exists_eLpNorm_value_le_of_isCompact_closure, TauCeti.W1p.exists_sobolevEmbeddingL_of_inv_sub_inv_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are item (1) for p < n, and the third is the case p = n =
+      2. The fourth is item (2) for bounded sets, with another constant. The
+      last two are item (3); the last one includes p = n and all exponents q
+      with 1/p - 1/q ≤ 1/n.
+    checked: 2026-12-24
+
+thm:sobolev-compact-embeddings:
+  - decl: [TauCeti.W1p.exists_isCompactOperator_of_isLipschitzDomain]
+    source: tauceti
+    match: partial
+    note: >-
+      The compact inclusion of all of W¹ᵖ(Ω) in L^q(Ω) for a bounded Lipschitz
+      domain Ω and 1/p - 1/q < 1/n, where p > n is allowed. The theorem of
+      this page needs no condition on the boundary, but it treats only the
+      closure of the test functions.
+    checked: 2026-12-24
+
+prop:sobolev-embeddings-not-compact:
+  - decl: [TauCeti.W1p0.not_isCompactOperator_sobolevEmbeddingL, TauCeti.W1p.exists_seq_norm_ofTestFunctionₗ_le_and_le_norm_testFunctionLp_sub_of_pairwise_disjoint, TauCeti.W1p0.not_isCompactOperator_of_apply_eq_of_pairwise_disjoint]
+    source: tauceti
+    match: general
+    note: >-
+      The first is item (1), for nonempty Ω. The second is the sequence of
+      item (2), and the third says that no continuous linear map from the
+      closure of the test functions to L^q(Ω) that is the identity on test
+      functions is compact. The exponent p = ∞ is allowed.
+    checked: 2026-12-24
+
+lem:riesz-potential-bounds:
+  - decl: [TauCeti.setLIntegral_mul_enorm_sub_rpow_one_sub_finrank_le]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2) for q = ∞ and p > n, for a set that is contained in a ball
+      around x, with a constant that depends on the radius of this ball.
+    checked: 2026-12-24
+
+lem:potential-mean-value:
+  - decl: [TauCeti.enorm_sub_setAverage_le_of_convex, TauCeti.enorm_sub_setAverage_le_of_starConvex]
+    source: tauceti
+    match: partial
+    note: >-
+      The inequality at every point for continuously differentiable functions,
+      with values in a Banach space. In the second declaration the set is only
+      star-shaped about x.
+    checked: 2026-12-24
+
+thm:poincare-wirtinger-inequality:
+  - decl: [TauCeti.W1p.eLpNorm_value_sub_setAverage_le_of_convex, TauCeti.W1p.eLpNorm_value_sub_setAverage_le_of_eq_ball]
+    source: tauceti
+    match: same
+    note: >-
+      With the same constants. The second is the case of a ball.
+    checked: 2026-12-24
+
+cor:zero-weak-gradient:
+  - decl: [TauCeti.W1p.exists_value_ae_eq_const_of_gradient_eq_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      For functions in W¹ᵖ(Ω) with 1 ≤ p ≤ ∞; the function of this page is
+      only weakly differentiable on Ω.
+    checked: 2026-12-24
+
+thm:morrey-dirichlet-growth:
+  - decl: [TauCeti.W1p.dist_preciseRepresentative_le_of_setIntegral_norm_gradient_le, TauCeti.W1p.holderOnWith_preciseRepresentative_of_setIntegral_norm_gradient_le, TauCeti.W1p.holderWith_preciseRepresentative_of_setIntegral_norm_gradient_le]
+    source: tauceti
+    match: partial
+    note: >-
+      For functions in W¹ᵖ(Ω) with 1 ≤ p ≤ ∞, with an explicit constant. The
+      representative is the limit of the means over small balls, as in the
+      proof. The growth condition is needed only at the points x and y. The
+      last two are versions for a set K and for the whole space.
+    checked: 2026-12-24
+
+thm:morrey-inequality:
+  - decl: [TauCeti.W1p.exists_dist_preciseRepresentative_le, TauCeti.W1p.continuousOn_preciseRepresentative, TauCeti.W1p.exists_forall_holderOnWith_preciseRepresentative_of_isCompact, TauCeti.W1p.exists_forall_norm_preciseRepresentative_le_of_isCompact, TauCeti.W1p.morreyEmbedding, TauCeti.W1p.value_ae_eq_morreyEmbedding]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are item (1) and the continuity, and the next two are item
+      (2). The last two are the continuous linear map from W¹ᵖ(ℝⁿ) to the
+      space of bounded Hölder functions in item (3), for p < ∞. The bound of
+      the differences by the gradient alone and the limit at infinity in item
+      (3) are not part of these declarations.
+    checked: 2026-12-24
+
+cor:morrey-zero-boundary:
+  - decl: [TauCeti.W1p0.morreyEmbedding, TauCeti.W1p0.exists_holderWith_morreyEmbedding, TauCeti.W1p0.morreyEmbedding_apply_of_notMem, TauCeti.W1p0.exists_norm_morreyEmbedding_apply_le]
+    source: tauceti
+    match: same
+    note: >-
+      The first is the continuous representative of the extension by zero. The
+      others are the inequality, the zeros outside Ω, and the bound by a power
+      of the distance from any point outside Ω.
+    checked: 2026-12-24
+
+cor:morrey-compact-embedding:
+  - decl: [TauCeti.W1p.exists_isCompactOperator_holder_of_isLipschitzDomain]
+    source: tauceti
+    match: partial
+    note: >-
+      The compact inclusion of all of W¹ᵖ(Ω) in the Hölder functions of each
+      exponent smaller than 1 - n/p on the closure of a bounded Lipschitz
+      domain Ω. The corollary of this page needs no condition on the boundary,
+      but it treats only the closure of the test functions.
+    checked: 2026-12-24
+
+thm:sobolev-lipschitz:
+  - decl: [TauCeti.W1p.lipschitzOnWith_preciseRepresentative_of_convex, TauCeti.W1p.lipschitzRepresentativeL, TauCeti.W1p.lipschitzWith_lipschitzRepresentativeL, TauCeti.W1p.exists_value_gradient_ae_eq_of_lipschitzOnWith, TauCeti.W1p.ae_norm_gradient_le_of_lipschitzOnWith]
+    source: tauceti
+    match: partial
+    note: >-
+      The first three are item (1) for functions in W¹ᵖ(Ω), and the second and
+      third give the Lipschitz function on the closure of Ω. The last two are
+      item (2) for bounded functions on sets of finite measure and for
+      functions in W¹ᵖ(Ω).
+    checked: 2026-12-24
+
+thm:sobolev-one-variable:
+  - decl: [TauCeti.W1p.intervalRepresentativeL, TauCeti.W1p.value_ae_eq_intervalRepresentativeL, TauCeti.W1p.integral_gradient_eq_intervalRepresentativeL_sub, TauCeti.W1p.abs_intervalRepresentativeL_sub_le, TauCeti.W1p.norm_intervalRepresentativeL_le]
+    source: tauceti
+    match: partial
+    note: >-
+      Items (2) and (3) for bounded intervals, in item (3) with the length of
+      the interval as ℓ. Item (1) is not part of these declarations.
+    checked: 2026-12-24
+
+ex:log-log-sobolev:
+  - decl: [TauCeti.hasWeakFDerivOn_logLogInterior, TauCeti.memLp_fderiv_logLogInterior, TauCeti.tendsto_logLogInterior, TauCeti.exists_w1p_value_eq_log_log_not_memLp_top, TauCeti.not_continuousAt_of_ae_eq_logLogInterior]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) and the function on the whole space that is obtained from it by
+      a cut-off. The function of item (2) is not treated.
+    checked: 2026-12-24
+
+lem:potential-representation:
+  - decl: [TauCeti.enorm_le_lintegral_enorm_fderiv_mul_enorm_sub_rpow]
+    source: tauceti
+    match: partial
+    note: >-
+      The inequality at every point for continuously differentiable functions
+      with compact support.
+    checked: 2026-12-24
+
+thm:sobolev-finite-measure:
+  - decl: [TauCeti.W1p.eLpNorm_value_le_mul_measure_rpow_mul_enorm_gradient_of_lt, TauCeti.W1p.eLpNorm_value_le_mul_measure_rpow_mul_enorm_gradient]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the first inequality for q < ∞, with the same constant, and
+      the second is the case p = n. The case q = ∞ is not included.
+    checked: 2026-12-24
+
+thm:trudinger-inequality:
+  - decl: [TauCeti.W1p.setLIntegral_exp_abs_value_div_rpow_le]
+    source: tauceti
+    match: same
+    note: >-
+      In homogeneous form, for |u| divided by c₁‖∇u‖ₙ. The constant c₁ is the
+      same, and c₂ is e(nⁿ + 5).
+    checked: 2026-12-24
+
+cor:trudinger-all-multiples:
+  - decl: [TauCeti.W1p.integrableOn_exp_mul_abs_value]
+    source: tauceti
+    match: partial
+    note: >-
+      The last claim of item (2), that exp(λ|u|) is integrable on K.
+    checked: 2026-12-24
+
+def:bounded-mean-oscillation:
+  - decl: [TauCeti.bmoSeminorm, TauCeti.MemBMO]
+    source: tauceti
+    match: definition
+    note: >-
+      For functions on a metric space with a measure, with values in a normed
+      space. The first is the supremum of the mean oscillations, which can be
+      ∞.
+    checked: 2026-12-24
+
+prop:bmo-properties:
+  - decl: [TauCeti.bmoSeminorm_add_le, TauCeti.bmoSeminorm_const_smul, TauCeti.bmoSeminorm_eq_zero_iff, TauCeti.bmoSeminorm_le_two_mul_eLpNorm_top, TauCeti.bmoSeminorm_comp_add_right, TauCeti.bmoSeminorm_comp_smul, TauCeti.setLAverage_enorm_sub_setAverage_le]
+    source: tauceti
+    match: same
+    note: >-
+      The first three are item (2), the fourth is item (3), and the next two
+      give item (4). The last one is item (1).
+    checked: 2026-12-24
+
+thm:sobolev-bmo:
+  - decl: [TauCeti.W1p.setLAverage_enorm_value_sub_setAverage_ball_le, TauCeti.W1p.bmoSeminorm_value_le, TauCeti.W1p.memBMO_value]
+    source: tauceti
+    match: partial
+    note: >-
+      The inequality, with the same constant and also for the balls in an open
+      set Ω, and the bound of the seminorm, for functions in W¹ⁿ. The limit
+      for small radii is not part of these declarations. The last one holds
+      for all exponents p ≥ n.
+    checked: 2026-12-24
+
+ex:log-bmo:
+  - decl: [TauCeti.bmoSeminorm_log_norm_le, TauCeti.memBMO_log_norm, TauCeti.not_memLp_top_log_norm, TauCeti.setLAverage_enorm_log_norm_sub_setAverage_ball_zero_eq, TauCeti.ofReal_le_setLAverage_enorm_log_norm_sub_setAverage_ball_zero]
+    source: tauceti
+    match: same
+    note: >-
+      On every finite-dimensional real normed space. The last one is a lower
+      bound for the mean oscillation on the balls around 0.
+    checked: 2026-12-24
+
 # 103 The unitary group of a C*-algebra
 
 def:unitary-group-cstar:

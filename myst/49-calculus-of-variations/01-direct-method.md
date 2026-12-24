@@ -268,8 +268,19 @@ and that there is a minimum among the functions with given values at the end poi
 showing that the functions of a minimising sequence are equally absolutely continuous
 {cite:p}`Tonelli1934`.
 
+Morrey studied integrals of functions with several components in 1952. He replaced convexity by a
+weaker condition, quasi-convexity, which he showed to be necessary for lower semicontinuity, and he
+proved under further assumptions that there is a minimum among the functions with given boundary
+values if the growth exponent of the integrand is larger than the number of variables
+{cite:p}`Morrey1952`. Eisen proved in 1979 that the integral of $f(x,y(x),u(x))$ is lower
+semicontinuous for the convergence of $y$ in measure and the weak convergence of $u$ in $L^1$, for
+functions $f$ that are measurable in $x$, continuous in $y$, convex in $u$, and bounded below by an
+integrable function of $x$; this strengthens a theorem of Berkovitz {cite:p}`Eisen1979`. The lower
+semicontinuity in {prf:ref}`thm-convex-integrands` is a special case.
+
 The form of the method for convex functionals on reflexive spaces is in the book of Brezis
-{cite:p}`Brezis2011`. The theorem on integral functionals, its proof, and the examples of
+{cite:p}`Brezis2011`, and Showalter gives it for lower semicontinuous functionals on convex subsets
+of Hilbert spaces {cite:p}`Showalter1994`. The theorem on integral functionals, its proof, and the examples of
 Weierstrass and Bolza follow the lecture notes of Cristoferi and Sonner
 {cite:p}`CristoferiSonner2023`, where the integrand is assumed to be continuously differentiable.
 
