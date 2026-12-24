@@ -341,8 +341,11 @@ piecewise smooth curves without cusps; the form of his proof was suggested by Fr
 {cite:p}`Rellich1930`. The compact inclusion of $W^{1,p}_0(\Omega)$ in $L^q(\Omega)$ for bounded
 $\Omega$, $p<n$, and $q<np/(n-p)$ is called the Kondrachov compactness theorem in the book of
 Gilbarg and Trudinger {cite:p}`GilbargTrudinger2001`, and it is proved there, as here, by
-mollification and the theorem of Arzelà. The definitions and proofs on this page follow the book
-of Brezis {cite:p}`Brezis2011` and the lecture notes of Hunter {cite:p}`Hunter2014`.
+mollification and the theorem of Arzelà. The weak compactness of sequences with prescribed
+boundary values and bounded gradients is a step in the proof of the existence of minima in the
+lecture notes of Cristoferi and Sonner {cite:p}`CristoferiSonner2023`. The definitions and proofs
+on this page follow the book of Brezis {cite:p}`Brezis2011` and the lecture notes of Hunter
+{cite:p}`Hunter2014`.
 
 % formalisation-note
 

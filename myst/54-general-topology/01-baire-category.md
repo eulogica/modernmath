@@ -1,3 +1,7 @@
+---
+description: "A meagre set is contained in a countable union of nowhere dense sets. Definitions and properties of meagre and comeagre sets and Baire spaces."
+---
+
 (sec-baire-category)=
 # Baire category
 

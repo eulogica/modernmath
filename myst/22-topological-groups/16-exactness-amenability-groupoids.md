@@ -1314,7 +1314,7 @@ weak-$*$ continuity of $\nu_z$. This argument places no
 metric requirement on $Z$. The support is contained in
 the closed pullback of the compact projection of
 $\operatorname{supp} f_i$ inside $Z\times G$, and is compact.
-Tonelli gives fibre masses at most one; their convergence
+Tonelli's theorem gives fibre masses at most one; their convergence
 to one is uniform since $Y$ is compact. Equivariance gives
 
 $$
@@ -3013,7 +3013,7 @@ Cyclic reduction only shortens an arbitrary
 reduced relation. Consequently the marked
 groups converge to $F_d$.
 
-For a selected walk, Tonelli and quotient return
+For a selected walk, Tonelli's theorem and quotient return
 probabilities give
 
 $$
