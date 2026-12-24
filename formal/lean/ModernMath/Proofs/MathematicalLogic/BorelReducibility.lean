@@ -6,6 +6,7 @@ Authors: Martino Lupini
 module
 
 public import ModernMath.Defs.MathematicalLogic.BorelReducibility
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 public import Mathlib.Topology.Baire.CompleteMetrizable
 public import Mathlib.Topology.MetricSpace.Polish
 public import TauCeti.SetTheory.Descriptive.BorelReducibility
@@ -16,21 +17,20 @@ public import TauCeti.SetTheory.Descriptive.GenericErgodicity
 
 Proofs of statements of `ModernMath.Statements.MathematicalLogic.BorelReducibility`, the
 statement file of the ModernMath entry *Borel reducibility*
-(`03-mathematical-logic/09-borel-reducibility`). Each theorem here repeats its statement
+(`03-mathematical-logic/09-borel-reducibility`). Each tagged theorem repeats its statement
 there word for word, so that `lake comparator` can check that it proves exactly that
 statement (`formal/lean/comparator/03-mathematical-logic/09-borel-reducibility.json`).
 This file does not import the statement file, as the comparison requires.
 
 ## Implementation notes
 
-The proof follows the entry. Tau Ceti proves the case in which every class is meagre
-(`Setoid.not_countablySeparated_quotient_of_isMeagre_or_mem_residual`), with smoothness as
-countable separation of the quotient (`Setoid.isSmooth_iff_countablySeparated`). The
-remaining step is that of the entry: the classes of a smooth relation are Borel
-(`Setoid.IsSmooth.measurableSet_setOf`), so, being invariant and not comeagre, they are
-meagre.
+The auxiliary theorem works on a nonempty Baire space with any measurable structure.
+Smoothness makes the graph measurable, hence its sections are measurable. Each class
+is therefore meagre by generic ergodicity and the exclusion of comeagre classes.
+Tau Ceti then rules out countable separation of the quotient, contradicting smoothness.
+The tagged theorem specialises both predicates to the Borel σ-algebra of a Polish space.
 
-Written with the assistance of an AI model (Claude, by Anthropic).
+Written with the assistance of Claude (Anthropic) and ChatGPT (OpenAI).
 -/
 
 public section
@@ -39,15 +39,13 @@ open Topology
 
 namespace ModernMath
 
-/-- **Generically ergodic relations are not smooth** (ModernMath,
-`prop:generically-ergodic-not-smooth`): an equivalence relation on a nonempty Polish space
-that is generically ergodic and has no comeagre class is not smooth. -/
-theorem not_isSmooth_of_isGenericallyErgodic {X : Type*} [TopologicalSpace X] [PolishSpace X]
-    [MeasurableSpace X] [BorelSpace X] [Nonempty X] (E : Setoid X)
-    (hE : IsGenericallyErgodic E) (hclass : ∀ x, {y | E x y} ∉ residual X) :
-    ¬ E.IsSmooth := by
+/-- On a nonempty Baire space with any measurable structure, a generically ergodic
+relation with no comeagre class admits no measurable reduction to equality on Cantor space. -/
+theorem IsGenericallyErgodic.not_isSmooth {X : Type*} [TopologicalSpace X] [BaireSpace X]
+    [MeasurableSpace X] [Nonempty X] {E : Setoid X} (hE : IsGenericallyErgodic E)
+    (hclass : ∀ x, {y | E x y} ∉ residual X) : ¬ E.IsSmooth := by
   intro hsmooth
-  -- The classes of a smooth relation are Borel, and they are invariant, so each is meagre.
+  -- Each class is an invariant measurable section of the graph.
   have hmeagre : ∀ x, IsMeagre {y | E x y} := by
     intro x
     have hm : MeasurableSet {y | E x y} :=
@@ -63,5 +61,15 @@ theorem not_isSmooth_of_isGenericallyErgodic {X : Type*} [TopologicalSpace X] [P
   change Quotient.mk E y ∈ s
   rw [← hxy']
   exact hx
+
+/-- **Generically ergodic relations are not smooth** (ModernMath,
+`prop:generically-ergodic-not-smooth`): on a nonempty Polish space, if every invariant
+Borel set is meagre or comeagre and no class is comeagre, there is no Borel reduction to
+equality on Cantor space. -/
+theorem not_isSmooth_of_isGenericallyErgodic {X : Type*} [t : TopologicalSpace X] [PolishSpace X]
+    [Nonempty X] (E : Setoid X) (hE : @IsGenericallyErgodic X t (borel X) E)
+    (hclass : ∀ x, {y | E x y} ∉ residual X) :
+    ¬ @Setoid.IsSmooth X (borel X) E :=
+  @IsGenericallyErgodic.not_isSmooth X t inferInstance (borel X) inferInstance E hE hclass
 
 end ModernMath

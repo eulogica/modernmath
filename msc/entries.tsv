@@ -234,6 +234,7 @@ stem	primary	secondary	note
 26-real-functions/01-topology-of-the-line	26A03	54F65 54D35 12J99 22B05	subspaces of the line (54F65); the one-point compactification of the rational numbers (54D35); closed subfields of the complex numbers (12J99); subgroups of the line (22B05)
 26-real-functions/02-extended-real-numbers	26A03	40A05 54F05 54E35	limits superior of sequences (40A05); order topologies (54F05); extended pseudometrics (54E35)
 30-complex-variable/01-riemann-surfaces	30F20	03E15 32Q99	conformal equivalence under Borel reducibility, as Hjorth and Kechris
+35-partial-differential-equations/01-dirichlet-problem	35J25	35J20 35D30 35A15	Dirichlet's principle (35J20, 35A15); weak solutions (35D30)
 37-dynamical-systems/01-measure-preserving-classification	37A35	37A20 03E15	conjugacy and orbit equivalence under Borel reducibility
 37-dynamical-systems/02-flows	37B05	54H15	
 37-dynamical-systems/03-minimal-flows	37B05		
@@ -303,6 +304,7 @@ stem	primary	secondary	note
 46-functional-analysis/20-hilbert-spaces	46C05		
 46-functional-analysis/84-finite-dimensional-inner-product-spaces	46C05	15A63 15B10	orthonormal bases, unitary and orthogonal matrices (15B10)
 46-functional-analysis/83-reproducing-kernels	46E22	46C05	
+46-functional-analysis/97-sobolev-spaces	46E35	46B50 35A23	Sobolev spaces of first order; the Rellich–Kondrachov theorem (46B50); the Poincaré inequality (35A23)
 46-functional-analysis/64-bilipschitz-derivatives	46G05	03E15 46T20	
 46-functional-analysis/21-banach-algebras	46H05	46J05 47A10	
 46-functional-analysis/90-spectra-in-algebras	46H05	16U60 15A18	
@@ -356,7 +358,8 @@ stem	primary	secondary	note
 46-functional-analysis/56-dynamical-spectra-af	46L40	46L57 46L35 22A22 03E15	
 46-functional-analysis/88-fractional-dynamical-lengths-af	46L40	46L57 46L35 46E15 03E15	
 46-functional-analysis/57-homogeneous-algebras	46L05	46L08 46L35 54E52	
-46-functional-analysis/58-spectral-ranks	46L40	46L05 46L35 46L57 03E15 54H05 54G12	
+46-functional-analysis/58-spectral-ranks	46L05	46L35 46L40 54G12	
+46-functional-analysis/89-dynamical-lengths-preliminary-algebras	46L40	46L57 46L35 03E15 54H05	
 46-functional-analysis/59-matrix-bundles	46L05	46L35 55R15 18F20	
 46-functional-analysis/60-recursive-classification	46L35	46L05 18F20	
 46-functional-analysis/61-operator-algebra-classification	46L35	46L40 46L36 03E15	Borel complexity of isomorphism of separable operator algebras
@@ -366,6 +369,8 @@ stem	primary	secondary	note
 47-operator-theory/03-compact-operators	47B07	47A10 47A53	the Riesz theory of compact operators and the Fredholm alternative; their spectrum (47A10)
 47-operator-theory/04-hilbert-space-operators	47B02	47A05 47B15 47B65 47A35 46C05	
 47-operator-theory/05-unbounded-operators	47B25	47A05 46C05	partially defined operators; after the bounded ones, which it uses
+49-calculus-of-variations/01-direct-method	49J45	49J27 49J10 46B10	minima of functionals on reflexive Banach spaces (49J27, 46B10); integral functionals (49J10)
+49-calculus-of-variations/02-variational-inequalities	49J40	49K27 46C05	the first variation at a minimum on a convex set (49K27); projections in Hilbert spaces (46C05)
 54-general-topology/08-topological-spaces	54A05		open and closed sets, neighbourhoods, interior, closure, frontier and dense sets
 54-general-topology/09-filter-convergence	54A20		limits and cluster points of filters, maps, sequences and nets
 54-general-topology/10-comparison-of-topologies	54A10		finer and coarser topologies, generated topologies, the lattice of topologies, discrete and indiscrete spaces
@@ -477,6 +482,10 @@ stem	primary	secondary	note
 55-algebraic-topology/08-loop-spaces	55Q05	55P35 54C35	loop spaces (55P35); spaces of continuous maps (54C35)
 55-algebraic-topology/09-h-spaces	55P45	55P35 55Q05 22A05	loop spaces (55P35); homotopy groups (55Q05); topological groups (22A05)
 55-algebraic-topology/10-fundamental-group-of-the-circle	55Q52	55M20 55M25 57M10	fixed points (55M20); degree and winding number (55M25); covering spaces (57M10)
+55-algebraic-topology/11-fibre-bundles	55R10	55R05 57M10	fibre spaces (55R05); covering spaces (57M10)
+55-algebraic-topology/12-constructions-of-fibre-bundles	55R10	55R05 55R15	fibre spaces (55R05); classification of fibre bundles (55R15)
+55-algebraic-topology/13-vector-bundles	55R25	46M20 57R22	methods of algebraic topology in functional analysis (46M20); topology of vector bundles (57R22)
+55-algebraic-topology/14-constructions-of-vector-bundles	55R25	46M20 57R22	methods of algebraic topology in functional analysis (46M20); topology of vector bundles (57R22)
 57-manifolds-and-cell-complexes/01-covering-maps	57M10	54C10	local homeomorphisms and proper maps (54C10)
 57-manifolds-and-cell-complexes/02-covering-lifts	57M10	55Q05 55R05	homotopy groups (55Q05); lifting of homotopies in fibre spaces (55R05)
 57-manifolds-and-cell-complexes/03-deck-transformations	57M10	55Q52 57S30	fundamental groups of projective spaces (55Q52); discontinuous groups of transformations (57S30)

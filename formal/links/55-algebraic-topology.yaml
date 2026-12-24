@@ -530,3 +530,324 @@ thm:fundamental-group-circle:
     note: >-
       The first assertion of part (2).
     checked: 2026-12-24
+
+def:local-trivialisation:
+  - decl: [Bundle.Trivialization, Bundle.Trivialization.sourceHomeomorphBaseSetProd, Bundle.Trivialization.restrOpen]
+    match: definition
+    note: >-
+      The structure contains the open set U, which is called the base set, and an open partial
+      homeomorphism from E to the product of B and F whose source is the inverse image of U. The second
+      declaration is the homeomorphism of the definition, and the third is the restriction to a smaller
+      open set.
+    checked: 2026-12-24
+  - decl: [IsHomeomorphicTrivialFiberBundle]
+    match: partial
+    note: >-
+      The notion of a map that is trivial with fibre F.
+    checked: 2026-12-24
+
+def:fibre-bundle:
+  - decl: [FiberBundle]
+    match: definition
+    note: >-
+      In Mathlib the fibres are a family of topological spaces, the total space is the type of pairs that
+      consist of a point b of B and an element of the fibre over b, and the inclusions of the fibres are
+      required to be inducing maps. A set of local trivialisations and the choice of one of them at every
+      point of B are part of the structure.
+    checked: 2026-12-24
+
+prop:fibre-bundle-projection:
+  - decl: [FiberBundle.continuous_proj, FiberBundle.isOpenMap_proj, FiberBundle.surjective_proj, FiberBundle.isQuotientMap_proj]
+    match: partial
+    note: >-
+      Part (1).
+    checked: 2026-12-24
+  - decl: [Bundle.Trivialization.preimageSingletonHomeomorph, FiberBundle.homeomorphAt, FiberBundle.t0Space, FiberBundle.t1Space, FiberBundle.t2Space, FiberBundle.t3Space]
+    match: partial
+    note: >-
+      Part (2). The homeomorphism in the second declaration comes from the chosen local trivialisation at b.
+    checked: 2026-12-24
+  - decl: [FiberBundle.totalSpaceMk_isClosedEmbedding]
+    match: partial
+    note: >-
+      Part (3): the inclusion of the fibre in the total space is a closed embedding.
+    checked: 2026-12-24
+  - decl: [FiberBundle.isCoveringMap, IsFiberBundle.isCoveringMap]
+    match: partial
+    note: >-
+      The first assertion of part (5). The second declaration is about a map that has local
+      trivialisations at all points of the base.
+    checked: 2026-12-24
+
+prop:fibre-bundle-continuity:
+  - decl: [Bundle.Trivialization.tendsto_nhds_iff, FiberBundle.continuousAt_totalSpace, FiberBundle.continuousWithinAt_totalSpace]
+    match: partial
+    note: >-
+      Part (1). The first declaration is the assertion for limits along a filter and an arbitrary local
+      trivialisation. The other two use the chosen local trivialisation at the image of the point.
+    checked: 2026-12-24
+  - decl: [FiberBundle.continuousAt_section, FiberBundle.continuousWithinAt_section]
+    match: partial
+    note: >-
+      Part (2), for the chosen local trivialisation at the point.
+    checked: 2026-12-24
+  - decl: [Bundle.Trivialization.continuousAt_of_comp_right]
+    match: partial
+    note: >-
+      Part (3), one direction, at a point: if the composite of g and the inverse of h is continuous at the
+      image of a point, then g is continuous at this point.
+    checked: 2026-12-24
+
+prop:coordinate-changes:
+  - decl: [Bundle.Trivialization.coordChange, Bundle.Trivialization.coordChange_same, Bundle.Trivialization.coordChange_coordChange, Bundle.Trivialization.coordChange_apply_snd, Bundle.Trivialization.continuous_coordChange, Bundle.Trivialization.coordChangeHomeomorph]
+    match: partial
+    note: >-
+      The coordinate change at a point b, the identities (i) and (ii), and the homeomorphism of F. The
+      continuity is that for a fixed point b.
+    checked: 2026-12-24
+
+lem:gluing-trivialisations:
+  - decl: [Bundle.Trivialization.piecewise, Bundle.Trivialization.piecewiseLe, Bundle.Trivialization.disjointUnion]
+    match: partial
+    note: >-
+      The first declaration glues two local trivialisations that agree over the frontier of a set. The
+      second is the case in which B is linearly ordered and the sets A and A' meet in one point. The third
+      is the case of two disjoint open sets.
+    checked: 2026-12-24
+
+thm:bundles-over-intervals:
+  - decl: [FiberBundle.exists_trivialization_Icc_subset]
+    match: partial
+    note: >-
+      Part (1), for a conditionally complete linear order with the order topology.
+    checked: 2026-12-24
+
+def:pullback-bundle:
+  - decl: [Bundle.Pullback, Pullback.TotalSpace.topologicalSpace, Bundle.Pullback.lift, FiberBundle.Prod.topologicalSpace]
+    match: partial
+    note: >-
+      The pullback and the fibre product of families of fibres, with the topologies on their total spaces.
+      The topology of the pullback is the coarsest one for which the projection and the canonical map are
+      continuous. The restriction to a set is treated in Mathlib as the restriction of a map to an inverse image.
+    checked: 2026-12-24
+
+prop:pullback-bundles:
+  - decl: [inducing_pullbackTotalSpaceEmbedding, Pullback.continuous_proj, Pullback.continuous_lift]
+    match: partial
+    note: >-
+      The map from the pullback to the product of the new base and E is an inducing map. This is the
+      first assertion of part (1).
+    checked: 2026-12-24
+  - decl: [Bundle.Trivialization.pullback, FiberBundle.pullback]
+    match: partial
+    note: >-
+      Part (3), for nonempty fibres.
+    checked: 2026-12-24
+  - decl: [Bundle.Trivialization.restrictPreimage]
+    match: partial
+    note: >-
+      The restriction of a local trivialisation over U to a set A that meets U, as in the second assertion of part (5).
+    checked: 2026-12-24
+
+prop:products-of-fibre-bundles:
+  - decl: [Bundle.Trivialization.prod, FiberBundle.prod]
+    match: partial
+    note: >-
+      The first two assertions of part (2).
+    checked: 2026-12-24
+  - decl: [Bundle.Trivialization.compHomeomorph, Bundle.Trivialization.homeomorphComp, Bundle.Trivialization.transFiberHomeomorph]
+    match: partial
+    note: >-
+      Part (3), for one local trivialisation and one homeomorphism at a time.
+    checked: 2026-12-24
+
+def:system-of-coordinate-changes:
+  - decl: [FiberBundleCore]
+    match: definition
+    note: >-
+      In Mathlib the coordinate changes are maps on all of B and F, with conditions only over the
+      intersections, and an index i with b in the i-th set is chosen for every point b of B.
+    checked: 2026-12-24
+
+thm:bundle-from-coordinate-changes:
+  - decl: [FiberBundleCore.fiberBundle, FiberBundleCore.localTriv, FiberBundleCore.toTopologicalSpace]
+    match: partial
+    note: >-
+      Part (1). In Mathlib every fibre is F, and the total space is the product set with the topology that
+      is generated by the open sets of the local trivialisations.
+    checked: 2026-12-24
+
+prop:sections-from-coordinate-changes:
+  - decl: [FiberBundleCore.continuous_const_section]
+    match: partial
+    note: >-
+      Part (2), for the fibre bundle that is constructed from the coordinate changes.
+    checked: 2026-12-24
+
+thm:topology-from-trivialisations:
+  - decl: [FiberPrebundle, FiberPrebundle.totalSpaceTopology, FiberPrebundle.trivializationOfMemPretrivializationAtlas, FiberPrebundle.toFiberBundle]
+    match: partial
+    note: >-
+      The existence in part (1), with part (3) as a condition of the structure: in Mathlib the fibres have
+      topologies, and the inclusions of the fibres followed by the local trivialisations are inducing maps.
+    checked: 2026-12-24
+  - decl: [FiberPrebundle.continuousOn_of_comp_right]
+    match: partial
+    note: >-
+      Part (2), the assertion that g is continuous, for an open set A.
+    checked: 2026-12-24
+
+lem:operator-norm-continuity:
+  - decl: [Continuous.clm_comp, Continuous.clm_apply]
+    match: general
+    note: >-
+      Part (1), over an arbitrary nontrivially normed field.
+    checked: 2026-12-24
+  - decl: [continuous_clm_apply]
+    match: general
+    note: >-
+      Part (2), over a complete nontrivially normed field. The declaration states an equivalence.
+    checked: 2026-12-24
+  - decl: [ContinuousLinearEquiv.isOpen, contDiffAt_map_inverse, ContinuousLinearEquiv.ofBijective]
+    match: general
+    note: >-
+      Part (3), for the identity map of the space of operators in the place of S. The second declaration
+      says that the inversion is a smooth function near every invertible operator, so it is continuous
+      there, and the third contains the fact that a bijective operator is invertible.
+    checked: 2026-12-24
+
+def:vector-bundle:
+  - decl: [Bundle.Trivialization.IsLinear, VectorBundle, Bundle.Trivial.vectorBundle]
+    match: definition
+    note: >-
+      The class VectorBundle is a property of a fibre bundle whose fibres are vector spaces: the elements
+      of its atlas are linear, and the coordinate changes are continuous for the operator norm. The
+      scalars form a nontrivially normed field. The last declaration is the product bundle. The rank and
+      the compatibility of a local trivialisation with an atlas have no names in Mathlib.
+    checked: 2026-12-24
+
+prop:linear-coordinate-changes:
+  - decl: [Bundle.Trivialization.coordChangeL, Bundle.Trivialization.coe_coordChangeL', Bundle.Trivialization.mk_coordChangeL]
+    match: partial
+    note: >-
+      Part (1). In Mathlib the coordinate change at a point outside the intersection of the two open sets
+      is the identity map.
+    checked: 2026-12-24
+
+prop:vector-bundle-fibres:
+  - decl: [Bundle.Trivialization.continuousLinearEquivAt, VectorBundle.continuousLinearEquivAt, VectorBundle.completeSpace]
+    match: partial
+    note: >-
+      Part (1): the linear homeomorphism of a fibre onto F, and the completeness of the fibres.
+    checked: 2026-12-24
+  - decl: [VectorBundle.finrank_eq, VectorBundle.finiteDimensional]
+    match: partial
+    note: >-
+      Part (2).
+    checked: 2026-12-24
+  - decl: [Bundle.zeroSection, Bundle.Trivialization.continuous_zeroSection]
+    match: partial
+    note: >-
+      The zero section of part (4).
+    checked: 2026-12-24
+
+thm:vector-bundle-from-trivialisations:
+  - decl: [VectorPrebundle, VectorPrebundle.toFiberBundle, VectorPrebundle.toVectorBundle, VectorPrebundle.totalSpaceTopology]
+    match: partial
+    note: >-
+      The existence of the topology. In Mathlib the fibres have topologies, and the inclusions of the
+      fibres followed by the local trivialisations are inducing maps.
+    checked: 2026-12-24
+
+thm:vector-bundle-from-coordinate-changes:
+  - decl: [VectorBundleCore, VectorBundleCore.fiberBundle, VectorBundleCore.vectorBundle, VectorBundleCore.localTriv, VectorBundleCore.localTriv_coordChange_eq]
+    match: partial
+    note: >-
+      The existence. In Mathlib every fibre is F, and an index i with b in the i-th set is chosen for
+      every point b of B. The last declaration says that the bundle has the given coordinate changes.
+    checked: 2026-12-24
+
+prop:pullback-vector-bundles:
+  - decl: [Bundle.Trivialization.pullback_linear, VectorBundle.pullback]
+    match: partial
+    note: >-
+      Part (1). The formula for the coordinate changes is in the proof of the second declaration.
+    checked: 2026-12-24
+
+def:direct-sum-vector-bundles:
+  - decl: [VectorBundle.prod]
+    match: definition
+    note: >-
+      The direct sum of two families of vector spaces with the topology of the fibre product on its total
+      space. The norm on the product of the two model fibres is the maximum of the norms.
+    checked: 2026-12-24
+
+prop:direct-sums-vector-bundles:
+  - decl: [Bundle.Trivialization.prod.isLinear, VectorBundle.prod, Bundle.Trivialization.coordChangeL_prod]
+    match: partial
+    note: >-
+      Part (1).
+    checked: 2026-12-24
+
+thm:bundle-of-linear-maps:
+  - decl: [Bundle.ContinuousLinearMap.vectorPrebundle, Bundle.ContinuousLinearMap.vectorBundle, Bundle.Pretrivialization.continuousLinearMapCoordChange_apply]
+    match: partial
+    note: >-
+      Part (1) without the uniqueness of the topology, also for semilinear maps.
+    checked: 2026-12-24
+  - decl: [continuousAt_hom_bundle, Continuous.clm_bundle_apply]
+    match: partial
+    note: >-
+      The first declaration is the criterion that is used for part (2): a map to the bundle of linear maps
+      is continuous at a point if and only if its projection and its expression in the local
+      trivialisations are. The second declaration is the evaluation in part (3), for continuous families
+      of linear maps and of vectors.
+    checked: 2026-12-24
+
+def:dual-vector-bundle:
+  - decl: [Bundle.ContinuousLinearMap.topologicalSpaceTotalSpace, Bundle.ContinuousLinearMap.vectorBundle]
+    match: definition
+    note: >-
+      The bundle of linear maps. The dual bundle is the case in which the second bundle is the product
+      bundle with the field as its fibre. It has no name of its own in Mathlib.
+    checked: 2026-12-24
+
+prop:bundle-of-alternating-maps:
+  - decl: [Bundle.ContinuousAlternatingMap.vectorPrebundle, Bundle.ContinuousAlternatingMap.instVectorBundle, Bundle.Pretrivialization.continuousAlternatingMapCoordChange_apply]
+    match: partial
+    note: >-
+      Part (1) without the uniqueness of the topology, for a finite index set in the place of the numbers
+      from 1 to k.
+    checked: 2026-12-24
+
+def:riemannian-metric-vector-bundle:
+  - decl: [Bundle.ContinuousRiemannianMetric, IsContinuousRiemannianBundle]
+    match: definition
+    note: >-
+      In the first structure, condition (i) says that the unit ball of the inner product on a fibre is
+      bounded in the topology of the fibre, and condition (ii) says that the inner products form a
+      continuous section of the bundle of linear maps from E to its dual bundle. The second declaration is
+      the same condition for fibres that are given as inner product spaces.
+    checked: 2026-12-24
+
+prop:riemannian-metric-continuity:
+  - decl: [Continuous.inner_bundle, ContinuousAt.inner_bundle]
+    match: partial
+    note: >-
+      Part (2), for two continuous maps from a topological space to E with the same projection to B.
+    checked: 2026-12-24
+
+prop:riemannian-metric-comparison:
+  - decl: [eventually_norm_symmL_trivializationAt_self_comp_lt, eventually_norm_symmL_trivializationAt_comp_self_lt]
+    match: general
+    note: >-
+      Part (1). The norms of the linear homeomorphism from the fibre over b onto the fibre over b_0 that
+      is given by h, and of its inverse, are less than r for all b near b_0. In Mathlib h is the element of
+      the atlas that is chosen for b_0 in the structure of a fibre bundle, and every element of the atlas
+      over an open set that contains b_0 can be chosen.
+    checked: 2026-12-24
+  - decl: [eventually_norm_trivializationAt_lt, eventually_norm_symmL_trivializationAt_lt]
+    match: general
+    note: >-
+      Part (2), with two constants.
+    checked: 2026-12-24

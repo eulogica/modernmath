@@ -1,5 +1,5 @@
 ---
-description: "Classical Banach sequence spaces c₀ and ℓᵖ: their subspaces and complemented subspaces, Pitt's theorem, the Schur property of ℓ¹, and the complementation of c₀."
+description: "Classical sequence spaces c₀, ℓᵖ, and ℓ∞: definitions and examples, complemented subspaces, Pitt's theorem, and the Schur property of ℓ¹."
 ---
 
 (sec-sequence-spaces-structure)=
@@ -7,15 +7,26 @@ description: "Classical Banach sequence spaces c₀ and ℓᵖ: their subspaces 
 
 A classical sequence space is a normed space whose elements are scalar
 sequences. In $c_0$ the terms tend to zero, in $\ell^p$ ($1\leq p<\infty$)
-their absolute
-$p$th powers have a finite sum, and in $\ell^\infty$ the terms are bounded
-({prf:ref}`ex-sequence-spaces`). These are examples of Banach spaces ([](#sec-normed-spaces)).
+the sum of their absolute $p$th powers is finite, and in $\ell^\infty$ the
+terms are bounded ({prf:ref}`ex-sequence-spaces`). These are examples of Banach
+spaces ([](#sec-normed-spaces)).
 
-The spaces $c_0$ and $\ell^p$, $1\leq p<\infty$, are the simplest infinite-dimensional Banach
-spaces, and the techniques of [](#sec-schauder-bases) determine their subspaces and complemented
-subspaces quite precisely. This page collects these results, together with the special
-properties of $\ell^1$ and $\ell^\infty$ and the theorems on the complementation of $c_0$ in
-$\ell^\infty$ and in separable spaces.
+For example, the sequence $(1,0,0,\dots)$ belongs to all these spaces, but
+$(1,1,1,\dots)$ belongs to $\ell^\infty$, not to $c_0$ or any $\ell^p$
+with $p<\infty$. The different conditions on the sequences lead to different
+structures of the spaces.
+
+The spaces $c_0$ and $\ell^p$, $1\leq p<\infty$, are basic infinite-dimensional
+Banach spaces, and the techniques of [](#sec-schauder-bases) determine their
+subspaces and complemented subspaces quite precisely.
+
+This page contains:
+
+- {prf:ref}`prop-sequence-space-subspaces`, {prf:ref}`thm-pitt`: subspaces and Pitt's theorem;
+- {prf:ref}`def-prime-space`, {prf:ref}`thm-pelczynski-decomposition`, {prf:ref}`thm-pelczynski-prime`: prime spaces and the decomposition method;
+- {prf:ref}`prop-ell1`, {prf:ref}`prop-ell-infinity-injective`: special properties of $\ell^1$ and $\ell^\infty$;
+- {prf:ref}`thm-phillips-sobczyk`, {prf:ref}`thm-sobczyk`: complementation of $c_0$;
+- {prf:ref}`rem-complemented-subspace-problem`: the complemented subspace problem.
 
 :::{prf:proposition}
 :label: prop-sequence-space-subspaces

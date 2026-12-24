@@ -296,10 +296,9 @@ search of the site lead readers to it. Read it before writing. In short:
 * **A page stays under 2 MB on the web**, the part that Google reads: a MyST file under
   250 KB, split by topic before 330 KB (`wc -c myst/<area>/<entry>.md`; the page is about
   six times the file). Never add to a page that is over the limit: put the new material
-  on a page of its own topic. On 23 December 2026 one page is over it, 58 of
-  `46-functional-analysis`, and three are close to it, 51, 54, and 73 of the same area
-  (54 and 73, and 56 and 88, are the halves of split pages: see
-  `legacy/split-pages.tsv`).
+  on a page of its own topic. On 24 December 2026 no page is over it, and three are
+  close to it, 51, 54, and 73 of `46-functional-analysis` (54 and 73, 56 and 88, and 58
+  and 89, are the halves of split pages: see `legacy/split-pages.tsv`).
 * The title is the usual name of the topic; the first sentence says what the topic is and
   makes sense alone, in plain text of at most 300 characters, or the front matter has a
   `description`; named results carry their name, on one line.
@@ -801,8 +800,11 @@ way upstream").
   --base`); if a MyST statement has no LaTeX twin or
   the proofs of a page are not in the LaTeX order (`myst/tools/site_map.py`);
   or if raw TeX shows anywhere on the built site, such as maths in a MyST page
-  title or a stray `\label` in a MyST file, or a `\ref` shows as "??"
-  (`latex/tools/check_site.py`).
+  title or a stray `\label` in a MyST file, a `\ref` shows as "??", or a formula of the
+  LaTeX site has a command or an environment that MathJax does not know, or a command
+  inside `\text{...}`, which it shows as it is written (`latex/tools/check_site.py`; the
+  names that it knows are in `latex/tools/mathjax_names.py`, and `mend_formulas` in
+  `latex/tools/postprocess.py` rewrites the ones that are right in the source).
 * The dependency graph of each area (`/depgraph/<area>/`) is written by
   `latex/tools/depgraph.py` from the same `\uses` lists as the proof trees, with the
   links implied by others removed; the same step zips the Obsidian vaults of
