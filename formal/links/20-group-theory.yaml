@@ -13,3 +13,208 @@ prop:profinite-closed-intersection:
       such a basis: the cosets of the open normal subgroups, which are open and
       closed.
     checked: 2026-12-15
+
+# Batch C1 of the import of topology and geometric group theory from Mathlib (issue 247, 24 December 2026):
+# generators and relations, Cayley graphs and word metrics, and growth of groups.
+
+def:generating-set:
+  - decl: [Group.Generators, Group.Generators.wordProd, Group.Generators.wordProd_surjective, Group.FG, Group.rank]
+    match: definition
+    note: >-
+      In Mathlib a generating family is indexed by a type, and a word is a list of pairs that consist of
+      an index and of a Boolean value, where the value true stands for the exponent 1. A subset X
+      corresponds to the family of its elements. The product of a word is the value of wordProd. Group.FG
+      says that a group is finitely generated, and Group.rank is the least number of generators.
+    checked: 2026-12-24
+
+prop:finitely-generated-extensions:
+  - decl: [Group.fg_of_surjective, Group.rank_le_of_surjective]
+    match: partial
+    note: >-
+      Part (1), for the image of a group under a surjective homomorphism.
+    checked: 2026-12-24
+
+thm:schreier-lemma:
+  - decl: [Subgroup.closure_mul_image_eq, Subgroup.closure_mul_image_mul_eq_top, Subgroup.closure_mul_image_eq_top]
+    match: same
+    note: >-
+      In Mathlib the set R is a right complement of H, and the element of R in the coset of g is
+      hR.toRightFun g. The second declaration is the main step of the proof, and the third one states the
+      result inside the group H.
+    checked: 2026-12-24
+
+cor:finite-index-generators:
+  - decl: [Subgroup.fg_of_index_ne_zero, Subgroup.rank_le_index_mul_rank, Subgroup.exists_finset_card_le_mul]
+    match: partial
+    note: >-
+      A subgroup of finite index in a finitely generated group is finitely generated, and the first bound.
+      The converse and the second bound are not in Mathlib.
+    checked: 2026-12-24
+
+def:finitely-presented-group:
+  - decl: [Group.Presentation, Group.IsFinitelyPresented, Subgroup.IsFinitelyNormallyGenerated, Group.Presentation.isFinitelyPresented_iff_exists_finite_presentation, Group.Presentation.presentedGroupEquiv]
+    match: definition
+    note: >-
+      In Mathlib a presentation consists of a generating family and of a set of relators in the free group
+      on the index type. A group is defined to be finitely presented if there is a surjective homomorphism
+      onto it from a free group of finite rank whose kernel is the normal closure of a finite set. The
+      fourth declaration says that this holds if and only if the group has a finite presentation, and the
+      last one identifies the group with the quotient of the free group by the normal closure of the
+      relators.
+    checked: 2026-12-24
+
+thm:von-dyck:
+  - decl: [PresentedGroup.closure_rels_subset_ker, PresentedGroup.toGroup, PresentedGroup.toGroup.of, PresentedGroup.toGroup.unique]
+    match: partial
+    note: >-
+      The existence and the uniqueness of the homomorphism, for the quotient of the free group by the
+      normal closure of the relators. The converse and the description of the image are not stated in
+      these declarations.
+    checked: 2026-12-24
+
+prop:finitely-presented-permanence:
+  - decl: [Group.IsFinitelyPresented.of_surjective, Group.IsFinitelyPresented.quotient]
+    match: partial
+    note: >-
+      Part (2), the direction in which the normal subgroup is assumed to be finitely normally generated.
+      The first declaration is for a surjective homomorphism with such a kernel. Part (1) and the
+      direction of part (4) in which the two factors are assumed to be finitely presented are instances
+      without a name in the same file.
+    checked: 2026-12-24
+
+thm:schur-centre:
+  - decl: [MonoidHom.transferCenterPow, MonoidHom.transferCenterPow_apply]
+    match: partial
+    note: >-
+      The first assertion of part (1).
+    checked: 2026-12-24
+  - decl: Subgroup.card_commutator_dvd_index_center_pow
+    match: partial
+    note: >-
+      The last assertion of part (2), for a group with finitely many commutators.
+    checked: 2026-12-24
+
+thm:finitely-many-commutators:
+  - decl: [Subgroup.card_commutator_le_of_finite_commutatorSet, Subgroup.cardCommutatorBound]
+    match: same
+    note: >-
+      The bound is the value of the second declaration at the number of commutators. That the commutator
+      subgroup is finite is an instance without a name in the same file.
+    checked: 2026-12-24
+
+def:word-length:
+  - decl: [Group.Generators.wordLength, Group.Generators.IsGeodesic, Group.Generators.groupNorm, Group.Generators.normedGroup]
+    match: definition
+    note: >-
+      For a generating family instead of a subset (see the definition of a generating set). In Mathlib the
+      word metric is the distance of a normed group whose norm is the word length.
+    checked: 2026-12-24
+
+prop:word-length:
+  - decl: [Group.Generators.exists_isGeodesic, Group.Generators.wordLength_le_iff, Group.Generators.wordLength_eq_zero_iff]
+    match: partial
+    note: >-
+      Part (1), in full.
+    checked: 2026-12-24
+  - decl: [Group.Generators.wordLength_inv, Group.Generators.wordLength_mul_le]
+    match: partial
+    note: >-
+      Part (2), in full.
+    checked: 2026-12-24
+  - decl: [Group.Generators.normedGroup, NormedGroup.to_isIsometricSMul]
+    match: partial
+    note: >-
+      Part (3), in full. The second declaration says that the distance of every normed group is invariant under
+      multiplication from the left.
+    checked: 2026-12-24
+
+def:cayley-graph:
+  - decl: [SimpleGraph.mulCayley, SimpleGraph.mulCayley_adj]
+    match: definition
+    note: >-
+      In Mathlib the Cayley graph is defined for a subset of a set with a multiplication. The second
+      declaration gives the description of adjacency that is used here.
+    checked: 2026-12-24
+
+prop:cayley-graph-properties:
+  - decl: [SimpleGraph.mulCayley_union, SimpleGraph.mulCayley_inv, SimpleGraph.mulCayley_insert_one, SimpleGraph.mulCayley_erase_one, SimpleGraph.mulCayley_empty, SimpleGraph.mulCayley_univ]
+    match: partial
+    note: >-
+      Part (1), in full.
+    checked: 2026-12-24
+  - decl: SimpleGraph.mulCayley_adj_mul_iff_right
+    match: partial
+    note: >-
+      Part (2), in greater generality: for a semigroup with left cancellation, multiplication from the left
+      preserves adjacency in both directions. In a group this multiplication is a bijection.
+    checked: 2026-12-24
+
+prop:gromov-product:
+  - decl: [Metric.gromovProduct_nonneg, Metric.gromovProduct_le_dist_left, Metric.gromovProduct_le_dist_right, Metric.gromovProduct_comm, Metric.gromovProduct_self, Metric.gromovProduct_self_left, Metric.gromovProduct_self_right]
+    match: partial
+    note: >-
+      Part (1), in full, for pseudometric spaces. In Mathlib the base point is the first argument.
+    checked: 2026-12-24
+  - decl: [Metric.gromovProduct_add_gromovProduct₁₂, Metric.gromovProduct_add_gromovProduct₁₃]
+    match: partial
+    note: >-
+      Part (2), in full, for pseudometric spaces.
+    checked: 2026-12-24
+
+thm:powers-of-finite-sets:
+  - decl: [Finset.pow_ssubset_pow_succ_of_pow_ne_closure, Finset.pow_right_strictMonoOn]
+    match: same
+    note: >-
+      Part (1). Mathlib assumes in addition that A has at least two elements. If A = {1}, then all powers
+      of A are equal to the subgroup that A generates, and there is nothing to prove.
+    checked: 2026-12-24
+  - decl: [Finset.pow_right_strictMono, Finset.add_one_le_card_pow]
+    match: same
+    note: >-
+      Part (2).
+    checked: 2026-12-24
+  - decl: Finset.card_pow_quotient_mul_pow_inter_subgroup_le
+    match: same
+    note: >-
+      Part (3). Mathlib does not assume that A contains 1.
+    checked: 2026-12-24
+  - decl: Finset.le_card_quotient_mul_sq_inter_subgroup
+    match: same
+    note: >-
+      Part (4). Mathlib does not assume that A contains 1.
+    checked: 2026-12-24
+
+lem:fekete:
+  - decl: [Submultiplicative.tendsto_lim, Submultiplicative.lim, Submultiplicative.lim_le_rpow]
+    match: same
+    note: >-
+      In Mathlib the sequence starts with the index 0, and the limit is defined as the infimum of the
+      roots with a positive index. A sequence that starts with the index 1 is extended by the value 1 at
+      0.
+    checked: 2026-12-24
+
+# Statements of older pages.
+
+thm:schreier:
+  - decl: Subgroup.isFreeGroupOfIsFreeGroup
+    match: partial
+    note: >-
+      The first sentence. The declaration is an instance that says that a subgroup of a free group is free.
+      In Mathlib the proof uses groupoids and spanning trees, and not actions on trees.
+    checked: 2026-12-24
+
+def:word-metric:
+  - decl: [Group.Generators.normedGroup, Group.Generators.wordLength]
+    match: definition
+    note: >-
+      The word metric, for a generating family that need not be finite. The second declaration is the word
+      length, and the distance of the normed group is the word metric. That the word metric is the
+      distance in the Cayley graph is not proved in Mathlib, and quasi-isometric groups are not defined there.
+    checked: 2026-12-24
+
+def:gromov-hyperbolic:
+  - decl: Metric.gromovProduct
+    match: partial
+    note: >-
+      The Gromov product only, for pseudometric spaces. In Mathlib the base point is the first argument.
+    checked: 2026-12-24

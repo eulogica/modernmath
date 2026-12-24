@@ -2418,8 +2418,8 @@ thm:gagliardo-nirenberg-sobolev:
     note: >-
       The first is the inequality for the closure of the test functions, with
       another constant that depends only on n and p. The second is the
-      inclusion of this closure in Lᑫ(Ω) for q = p* as a continuous linear
-      map. The third is the inequality for all of W¹ᵖ(ℝⁿ).
+      inclusion of this closure in L^q(Ω), where q = p*, as a continuous
+      linear map. The third is the inequality for all of W¹ᵖ(ℝⁿ).
     checked: 2026-12-24
 
 thm:gagliardo-nirenberg-interpolation:
