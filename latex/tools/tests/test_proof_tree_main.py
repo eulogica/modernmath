@@ -2,6 +2,7 @@
 
 Run with ``python3 -m unittest discover -s latex/tools/tests -p 'test_*.py'``.
 """
+import json
 import sys
 import tempfile
 import unittest
@@ -17,6 +18,21 @@ import proof_tree_page  # noqa: E402
 
 def item(tag, kind="Theorem"):
     return {"tag": tag, "page": "sec-test.html", "kind": kind, "num": "1", "title": ""}
+
+
+class OverviewPage(unittest.TestCase):
+    def test_graph_data_is_separate_from_the_crawlable_overview(self):
+        with tempfile.TemporaryDirectory() as folder:
+            out = Path(folder) / "proof-tree" / "index.html"
+            count = proof_tree_page.write(out, {}, {}, {}, {}, {}, {}, {}, Path(folder), {})
+            markup = out.read_text(encoding="utf-8")
+            data = json.loads(out.with_name("graph.json").read_text(encoding="utf-8"))
+        self.assertEqual(count, (0, 0, 0))
+        self.assertEqual(data["nodes"], [])
+        self.assertEqual(data["edges"], [])
+        self.assertIn("<h1>Proof tree of the encyclopaedia</h1>", markup)
+        self.assertIn("fetch('./graph.json')", markup)
+        self.assertNotIn('id="pt-data"', markup)
 
 
 class MainResultCaptions(unittest.TestCase):

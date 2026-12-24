@@ -161,10 +161,12 @@ def write(out_file, items, uses_stmt, uses_proof, cites, bib_links, pages, locs,
             n["main"] = True
     nodes += list(ext.values())
     data = dict(title="Proof tree of the encyclopaedia", nodes=nodes, edges=edges)
-    page = VIEWER.replace("__DATA__", json.dumps(data, ensure_ascii=False).replace("</", "<\\/"))
     out_file = Path(out_file)
     out_file.parent.mkdir(parents=True, exist_ok=True)
-    out_file.write_text(page, encoding="utf-8", newline="\n")
+    out_file.with_name("graph.json").write_text(
+        json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8",
+    )
+    out_file.write_text(VIEWER, encoding="utf-8", newline="\n")
     if trees:
         main_file = out_file.parent / "main" / "index.html"
         drawn = write_main(main_file, [n for n in nodes if n["main"]], items, uses_stmt, uses_proof,
@@ -319,7 +321,7 @@ details{margin-top:12px}summary{cursor:pointer;font:500 14px system-ui,sans-seri
 @media(prefers-reduced-motion:no-preference){.n rect,.e{transition:opacity .15s,stroke .15s,fill .15s}}
 </style></head><body>
 <nav><a href="../">ModernMath</a><a href="../latex/">LaTeX version</a><a href="main/">Proof trees of the main results</a><a href="../latex/graph.html">Dependency graph</a></nav>
-<header><div><h1 id="ttl"></h1><p class="sub" id="sub"></p></div><div class="counts" id="counts"></div></header>
+<header><div><h1>Proof tree of the encyclopaedia</h1><p class="sub">The dependency graph of the whole encyclopaedia: every statement and what it rests on, with the cited results, results of other works that the statements and proofs cite with a precise locator. An arrow runs from an item to each statement whose statement or proof uses it, as declared in the LaTeX sources. Main results, the theorems nothing else uses, sit at the top. The proof tree of a statement is the part of the graph that lies below it: select the statement and choose “Show what it rests on”. The page is rebuilt at every update.</p></div><div class="counts" id="counts"></div></header>
 <div class="bar"><input type="search" id="q" placeholder="Search ModernMath (/)" aria-label="Search ModernMath: statements, pages, areas, and classes of MSC2020">
 <label class="tg"><input type="checkbox" id="t-def"> Definitions</label><label class="tg"><input type="checkbox" id="t-aside"> Remarks and examples</label>
 <label class="tg"><input type="checkbox" id="t-ext" checked> Cited results</label><label class="tg"><input type="checkbox" id="t-all"> Implied edges</label>
@@ -330,21 +332,27 @@ details{margin-top:12px}summary{cursor:pointer;font:500 14px system-ui,sans-seri
 <marker id="arw-u" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0.5 L9.5,5 L0,9.5 Z"/></marker></defs><g id="vp"><g id="eg"></g><g id="ng"></g></g></svg>
 <div class="legend"><span><i class="m"></i>main result</span><span><i></i>result</span><span><i class="d"></i>definition</span><span><i class="x"></i>cited result</span><span><i class="o"></i>conjecture</span><span><s></s>used in a proof</span><span><s class="st"></s>used in a statement</span><span><i class="st c"></i>certified by a proof assistant</span><span><i class="st p"></i>published</span><span><i class="st o"></i>only in preprints</span><span><i class="lean"></i>definition formalised in Lean</span></div>
 <div class="zoom"><button class="btn" id="zi" type="button" aria-label="Zoom in">+</button><button class="btn" id="zo" type="button" aria-label="Zoom out">−</button><button class="btn" id="zf" type="button">Fit</button></div></div>
-<aside id="panel" aria-live="polite"></aside></main>
+<aside id="panel" aria-live="polite"><p class="empty">Loading the proof tree…</p></aside></main>
 <section class="below" id="below"></section>
 <script>
 window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']],processEnvironments:true},svg:{fontCache:'global'},startup:{typeset:false,pageReady(){return MathJax.startup.defaultPageReady().then(()=>{const el=document.getElementById('panel');if(el)return MathJax.typesetPromise([el])})}},options:{enableMenu:false}};
 </script>
-<script id="pt-data" type="application/json">__DATA__</script>
 <script src="../search/search.js"></script>
-<script>{
-const D=JSON.parse(document.getElementById('pt-data').textContent);
+<script type="module">
+const panelElement = document.getElementById('panel');
+let D;
+try {
+  const response = await fetch('./graph.json');
+  if (!response.ok) throw new Error(`Proof tree data returned ${response.status}`);
+  D = await response.json();
+} catch (error) {
+  panelElement.textContent = 'The interactive proof tree could not load. Try reloading the page, or browse the proof trees of the main results.';
+  throw error;
+}
 const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const N=new Map(D.nodes.map(n=>[n.id,n]));
 const S={def:false,aside:false,ext:true,all:false,focus:null,sel:null,k:1,x:0,y:0};
 const nRes=D.nodes.filter(n=>n.fam==='result').length,nDef=D.nodes.filter(n=>n.fam==='definition').length,nExt=D.nodes.filter(n=>n.fam==='external').length;
-$('#ttl').textContent=D.title;
-$('#sub').textContent='The dependency graph of the whole encyclopaedia: every statement and what it rests on, with the cited results, results of other works that the statements and proofs cite with a precise locator. An arrow runs from an item to each statement whose statement or proof uses it, as declared in the LaTeX sources. Main results, the theorems nothing else uses, sit at the top. The proof tree of a statement is the part of the graph that lies below it: select the statement and choose “Show what it rests on”. The page is rebuilt at every update.';
 const mains=D.nodes.filter(n=>n.main);
 $('#counts').innerHTML=[[mains.length,'main results'],[nRes,'results'],[nDef,'definitions'],[nExt,'cited results'],[D.edges.length,'dependencies']].map(([v,l])=>`<div><b>${v}</b>${l}</div>`).join('');
 const users={},deps={};for(const e of D.edges){(users[e.s]??=[]).push(e);(deps[e.t]??=[]).push(e)}
@@ -485,7 +493,7 @@ function below(){
 let lastW=0;new ResizeObserver(()=>{const w=$('#map').getBoundingClientRect().width;if(LY&&Math.abs(w-lastW)>40){lastW=w;fit(true)}}).observe($('#map'));
 const h0=location.hash;draw();below();try{if(h0)history.replaceState(null,'',h0)}catch(e){}if(!fromHash())panel();
 window.addEventListener('hashchange',fromHash);
-}</script>
+</script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js" async></script>
 </body></html>'''
 

@@ -58,6 +58,28 @@ class FixtureTree:
 
 
 class SEOHeadTagsTest(unittest.TestCase):
+    def test_topic_hubs_get_descriptions_without_overwriting_existing_copy(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            front = root / "index.html"
+            front.write_text(
+                '<head><meta property="og:image" content="/images/modernmath/art/social-card.jpg"/></head>',
+                encoding="utf-8",
+            )
+            for relative in head_tags.HUB_DESCRIPTIONS:
+                page = root / relative
+                page.parent.mkdir(parents=True)
+                existing = '<meta name="description" content="Existing copy"/>' if relative.startswith("latex/") else ""
+                page.write_text(f"<head><title>Test</title>{existing}</head>", encoding="utf-8")
+            with patch.object(head_tags, "area_cards", return_value={}):
+                head_tags.other_pages(root)
+            for relative, description in head_tags.HUB_DESCRIPTIONS.items():
+                if relative.startswith("latex/"):
+                    description = "Existing copy"
+                result = Head(root / relative)
+                self.assertEqual(result.meta("name", "description"), [description])
+                self.assertEqual(result.meta("property", "og:description"), [description])
+
     def test_existing_mystmd_descriptions_are_replaced_without_duplicates(self):
         description = "Maschke's theorem & group algebras"
         with tempfile.TemporaryDirectory() as directory:

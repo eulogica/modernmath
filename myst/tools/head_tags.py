@@ -327,6 +327,14 @@ def description_of(head, text):
     return found if found and not TEX.search(found) else SUBTITLE
 
 
+HUB_DESCRIPTIONS = {
+    "depgraph/index.html": "Browse ModernMath dependency graphs by subject and see how pages connect across the encyclopaedia.",
+    "latex/index.html": "Read the LaTeX edition of ModernMath, with definitions, theorems, proofs, and permanent tags for citation.",
+    "msc/index.html": "Browse ModernMath by Mathematics Subject Classification (MSC2020), from broad areas to individual topics and pages.",
+    "proof-tree/index.html": "Explore the ModernMath proof tree and trace the definitions, theorems, and cited results each statement depends on.",
+}
+
+
 def other_pages(site):
     """Link previews for every page of the site that mystmd did not build."""
     front = (site / "index.html").read_text(encoding="utf-8")
@@ -355,7 +363,12 @@ def other_pages(site):
         title = re.search(r"<title>(.*?)</title>", head, re.S)
         if title:
             tags.append(meta("property", "og:title", " ".join(html.unescape(title.group(1)).split())))
-        tags += [meta("property", "og:description", description_of(head, text)),
+        description = description_of(head, text)
+        hub_description = HUB_DESCRIPTIONS.get(relative.as_posix())
+        if hub_description and strip_meta(head, "name", "description") == head:
+            description = hub_description
+            tags.append(meta("name", "description", description))
+        tags += [meta("property", "og:description", description),
                  meta("property", "og:image", image),
                  meta("property", "og:image:width", "1200"),
                  meta("property", "og:image:height", "630"),
