@@ -72,7 +72,8 @@ and
 homomorphisms](#sec-projective-banach-lattices).
 *46Cxx Inner product spaces and their generalizations, Hilbert spaces* treats
 [Hilbert spaces](#sec-hilbert-spaces). *46Exx Linear function spaces and their duals* treats
-[reproducing kernel Hilbert spaces and their kernels](#sec-reproducing-kernels).
+[reproducing kernel Hilbert spaces and their kernels](#sec-reproducing-kernels), and
+[Sobolev spaces](#sec-sobolev-spaces) of functions with weak derivatives.
 *46Gxx Measures, integration, derivative, holomorphy (all
 involving infinite-dimensional spaces)* treats
 [the derivatives of
@@ -140,8 +141,8 @@ unitaries. The page after it describes AF algebras, their ideals, their type, an
 $K_0$-groups by the paths in directed graphs ([](#sec-graph-models-af)). The structure of
 homogeneous algebras, the topology of the primitive ideal space of a separable C*-algebra, and
 Hilbert modules ([](#sec-homogeneous-algebras)) lead to the Fell and Pedersen ranks of
-preliminary algebras and their joint classification with the automorphism length
-([](#sec-spectral-ranks)). Matrix bundles and their classification by nonabelian Čech
+preliminary algebras ([](#sec-spectral-ranks)), and to their joint classification with the
+automorphism length ([](#sec-dynamical-lengths-preliminary-algebras)). Matrix bundles and their classification by nonabelian Čech
 cohomology, prestacks and stacks, and the primitive ideal space of an extension
 ([](#sec-matrix-bundles)) lead to the exact classification of the separable preliminary algebras
 with a prescribed weighted spectrum, by recursion along a canonical filtration and by admissible

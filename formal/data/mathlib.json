@@ -9516,6 +9516,14 @@
    "start": 33,
    "kind": "theorem"
   },
+  "ConvexOn": {
+   "file": "Mathlib/Analysis/Convex/Function.lean",
+   "module": "Mathlib.Analysis.Convex.Function",
+   "line": 57,
+   "end": 59,
+   "start": 56,
+   "kind": "def"
+  },
   "Countable.LindelofSpace": {
    "file": "Mathlib/Topology/Compactness/Lindelof.lean",
    "module": "Mathlib.Topology.Compactness.Lindelof",
@@ -21076,12 +21084,28 @@
    "start": 92,
    "kind": "theorem"
   },
+  "HasCompactSupport.contDiff_convolution_left": {
+   "file": "Mathlib/Analysis/Calculus/ContDiff/Convolution.lean",
+   "module": "Mathlib.Analysis.Calculus.ContDiff.Convolution",
+   "line": 430,
+   "end": 434,
+   "start": 430,
+   "kind": "theorem"
+  },
   "HasCompactSupport.eq_zero_or_locallyCompactSpace_of_group": {
    "file": "Mathlib/Topology/Algebra/Group/Pointwise.lean",
    "module": "Mathlib.Topology.Algebra.Group.Pointwise",
    "line": 510,
    "end": 514,
    "start": 505,
+   "kind": "theorem"
+  },
+  "HasCompactSupport.hasFDerivAt_convolution_left": {
+   "file": "Mathlib/Analysis/Calculus/ContDiff/Convolution.lean",
+   "module": "Mathlib.Analysis.Calculus.ContDiff.Convolution",
+   "line": 94,
+   "end": 98,
+   "start": 94,
    "kind": "theorem"
   },
   "HasCountableSeparatingOn": {
@@ -26867,6 +26891,14 @@
    "wikidata": [
     "Q213363"
    ]
+  },
+  "IsOpen.ae_eq_zero_of_integral_contDiff_smul_eq_zero": {
+   "file": "Mathlib/Analysis/Distribution/AEEqOfIntegralContDiff.lean",
+   "module": "Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff",
+   "line": 209,
+   "end": 215,
+   "start": 206,
+   "kind": "theorem"
   },
   "IsOpen.analyticSet_image": {
    "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
@@ -46266,6 +46298,14 @@
     "004X"
    ]
   },
+  "QuasiconvexOn": {
+   "file": "Mathlib/Analysis/Convex/Quasiconvex.lean",
+   "module": "Mathlib.Analysis.Convex.Quasiconvex",
+   "line": 49,
+   "end": 50,
+   "start": 47,
+   "kind": "def"
+  },
   "Quiver": {
    "file": "Mathlib/Combinatorics/Quiver/Basic.lean",
    "module": "Mathlib.Combinatorics.Quiver.Basic",
@@ -52952,6 +52992,22 @@
    "end": 35,
    "start": 29,
    "kind": "def"
+  },
+  "StrictConvexOn": {
+   "file": "Mathlib/Analysis/Convex/Function.lean",
+   "module": "Mathlib.Analysis.Convex.Function",
+   "line": 67,
+   "end": 69,
+   "start": 66,
+   "kind": "def"
+  },
+  "StrictConvexOn.eq_of_isMinOn": {
+   "file": "Mathlib/Analysis/Convex/Function.lean",
+   "module": "Mathlib.Analysis.Convex.Function",
+   "line": 1105,
+   "end": 1114,
+   "start": 1104,
+   "kind": "lemma"
   },
   "StrictMono": {
    "file": "Mathlib/Order/Monotone/Defs.lean",

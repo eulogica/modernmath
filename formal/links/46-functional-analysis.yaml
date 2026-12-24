@@ -2214,3 +2214,180 @@ ex:bounded-multiplications:
       The property of the multiplication, and the claim on powers. That seminormed rings and the
       nonnegative real numbers have the property is shown by instances without a name.
     checked: 2026-12-23
+
+def:weak-derivative:
+  - decl: [TauCeti.HasWeakLineDerivOn, TauCeti.HasWeakFDerivOn]
+    source: tauceti
+    match: definition
+    note: >-
+      HasWeakLineDerivOn μ Ω u g v says that u and g are locally integrable on
+      the open set Ω and that g is the weak derivative of u in the direction
+      v, by the formula of this page with the derivative of φ in the direction
+      v. The functions may take values in a real Banach space, and μ is a
+      measure on a normed space; here μ is Lebesgue measure on ℝⁿ.
+      HasWeakFDerivOn μ Ω u U asks this for U x v in all directions v, so it
+      says that u is weakly differentiable; the linear functional U x
+      corresponds to the weak gradient at x.
+    checked: 2026-12-24
+
+lem:mollification:
+  - decl: [HasCompactSupport.contDiff_convolution_left, HasCompactSupport.hasFDerivAt_convolution_left]
+    match: partial
+    note: >-
+      The first statement of item (1): the convolution of a function of class
+      Cⁿ with compact support, n ≤ ∞, and a locally integrable function is of
+      class Cⁿ, and its derivative is the convolution with the derivative.
+    checked: 2026-12-24
+  - decl: [TauCeti.normedBumpLp, TauCeti.normedBumpLp_ae_eq_convolution, TauCeti.norm_normedBumpLp_le_one, TauCeti.tendsto_normedBumpLp]
+    source: tauceti
+    match: partial
+    note: >-
+      normedBumpLp is the convolution with a normalised smooth bump function,
+      as an operator on Lᵖ of a finite-dimensional space for p < ∞. The second
+      declaration identifies it with the convolution, the third is the first
+      inequality of item (2), and the last is item (3), for all families of
+      bumps whose supports shrink to 0. The kernels are the normalised bumps
+      of Mathlib, which are nonnegative with integral 1, not the dilations of
+      one kernel.
+    checked: 2026-12-24
+
+lem:fundamental-lemma-calculus-variations:
+  - decl: [IsOpen.ae_eq_zero_of_integral_contDiff_smul_eq_zero]
+    match: general
+    note: >-
+      For a locally integrable function on an open subset of a
+      finite-dimensional real normed space with a locally finite measure, with
+      values in a real Banach space. The test functions are the smooth
+      functions whose compact support lies in the open set.
+    checked: 2026-12-24
+
+prop:weak-derivative-properties:
+  - decl: [TauCeti.HasWeakFDerivOn.ae_eq, TauCeti.HasWeakFDerivOn.add, TauCeti.HasWeakFDerivOn.const_smul, TauCeti.HasWeakFDerivOn.mono, ContDiffOn.hasWeakFDerivOn_fderiv, TauCeti.HasWeakFDerivOn.contDiffOn_smul, TauCeti.hasWeakFDerivOn_of_tendsto_lintegral_enorm_sub, TauCeti.HasWeakFDerivOn.fderiv_convolution_right]
+    source: tauceti
+    match: partial
+    note: >-
+      The first four are item (1): uniqueness almost everywhere, sums, scalar
+      multiples, and restrictions. The next two are items (2) and (3). Item
+      (4) is proved for convergence in L¹(Ω) instead of convergence in L¹(K)
+      for every compact set K. The last is item (5), for the convolution with
+      any smooth function with compact support.
+    checked: 2026-12-24
+
+def:sobolev-space:
+  - decl: [TauCeti.W1p, TauCeti.W1p.norm_sq_eq_norm_value_sq_add_norm_gradient_sq, TauCeti.W1p.inner_eq_inner_value_add_inner_gradient]
+    source: tauceti
+    match: definition
+    note: >-
+      W1p mu Omega p is the space of the pairs (u, ∇u) in Lᵖ(Ω) in which ∇u is
+      the weak gradient of u, with the norm of Lᵖ for the Euclidean norm of
+      the pair, which is the norm of this page. It is defined for a
+      finite-dimensional real inner product space with a Haar measure. The two
+      theorems give the norm and the inner product for p = 2.
+    checked: 2026-12-24
+
+thm:sobolev-space-banach:
+  - decl: [TauCeti.w1pSubmodule]
+    source: tauceti
+    match: partial
+    note: >-
+      Tau Ceti defines the set of the pairs (u, ∇u) as a closed subspace of
+      the space Lᵖ of pairs. The definition includes the proof that it is
+      closed, so W1p is complete for 1 ≤ p ≤ ∞. Separability and reflexivity
+      are not included.
+    checked: 2026-12-24
+
+prop:sobolev-weak-limits:
+  - decl: [TauCeti.hasWeakLineDerivOn_of_tendsto_inner_toLp, TauCeti.exists_hasWeakLineDerivOn_and_norm_le_of_tendsto]
+    source: tauceti
+    match: partial
+    note: >-
+      For p = 2, for the derivative in one direction, and for functions that
+      converge in the norm of L²(Ω). The first says that a weak limit of the
+      weak derivatives is the weak derivative of the limit. The second gives,
+      for bounded weak derivatives, a weak derivative of the limit with the
+      same bound.
+    checked: 2026-12-24
+
+def:sobolev-zero-boundary:
+  - decl: [TauCeti.w1p0Submodule, TauCeti.W1p0]
+    source: tauceti
+    match: definition
+    note: >-
+      w1p0Submodule is the closure of the test functions in W1p, as a closed
+      subspace, and W1p0 is this subspace as a space. That u has the boundary
+      values of g is written u - g ∈ w1p0Submodule. Tau Ceti uses the
+      definition for p = ∞ too.
+    checked: 2026-12-24
+
+prop:sobolev-zero-boundary:
+  - decl: [TauCeti.W1p0.norm_extendByZeroL, TauCeti.W1p0.value_extendByZeroL_ae, TauCeti.W1p0.gradient_extendByZeroL_ae, TauCeti.W1p.mem_w1p0Submodule_of_isCompact, TauCeti.w1p0Submodule_top_eq_top]
+    source: tauceti
+    match: partial
+    note: >-
+      The first three are item (1), for the extension by zero to any larger
+      open set. The next two are items (2) and (3). Item (4) is not stated;
+      Tau Ceti's definition of the subspace includes that it is closed for the
+      norm.
+    checked: 2026-12-24
+
+thm:poincare-inequality:
+  - decl: [TauCeti.W1p.norm_value_le_mul_norm_gradient_of_subset_slab, TauCeti.W1p.norm_value_le_mul_norm_gradient_of_subset_ball]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the inequality for hyperplanes orthogonal to a coordinate
+      axis, a ≤ xᵢ ≤ b on Ω, with the constant b - a; a rotation gives the
+      other directions. It contains the case of a bounded set. The second is
+      the inequality with the constant 2R for a subset of a ball of radius R.
+    checked: 2026-12-24
+
+cor:poincare-boundary-values:
+  - decl: [TauCeti.W1p.norm_sq_le_mul_norm_gradient_sq_of_norm_value_le, TauCeti.W1p.const_notMem_w1p0Submodule]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the inequality for p = 2 in item (1), for any function u
+      with ‖u‖₂ ≤ P ‖∇u‖₂, with the constant P² + 1. The second is item (3).
+      Item (2) is not stated.
+    checked: 2026-12-24
+
+ex:poincare-whole-space:
+  - decl: [TauCeti.not_exists_eLpNorm_le_const_mul_eLpNorm_fderiv_euclideanSpace, TauCeti.not_exists_eLpNorm_le_const_mul_eLpNorm_fderiv]
+    source: tauceti
+    match: general
+    note: >-
+      No constant works even for the functions with compact support that have
+      a prescribed degree of smoothness, for the exponents p > 0 including ∞.
+      The second is for a finite-dimensional real normed space.
+    checked: 2026-12-24
+
+prop:sobolev-translations:
+  - decl: [TauCeti.W1p.eLpNorm_value_comp_add_sub_value_le_mul_enorm_gradient]
+    source: tauceti
+    match: partial
+    note: >-
+      The first inequality, for functions in the closure of the test
+      functions, which is all of W¹ᵖ(ℝⁿ) for p < ∞ by
+      Proposition~\ref{prop:sobolev-zero-boundary}. The second inequality is
+      not stated.
+    checked: 2026-12-24
+
+thm:rellich-kondrachov:
+  - decl: [TauCeti.W1p0.isCompactOperator_valueL]
+    source: tauceti
+    match: same
+    note: >-
+      valueL is the inclusion of the space W1p0 in Lᵖ(Ω). The theorem holds
+      for a bounded open subset of a finite-dimensional real inner product
+      space.
+    checked: 2026-12-24
+
+cor:rellich-boundary-values:
+  - decl: [TauCeti.W1p.exists_tendsto_value_subseq_of_sub_mem_w1p0Submodule]
+    source: tauceti
+    match: partial
+    note: >-
+      The convergence of a subsequence in Lᵖ(Ω) in item (1). The boundary
+      values may vary: they are functions gₖ that converge in W¹ᵖ(Ω). Items
+      (2) and (3) are not stated.
+    checked: 2026-12-24

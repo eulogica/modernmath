@@ -35,6 +35,22 @@
    "start": 221,
    "kind": "theorem"
   },
+  "Bornology.IsBounded.hasBoundedSublevelsOn": {
+   "file": "TauCeti/Analysis/Variational/BoundedSublevels.lean",
+   "module": "TauCeti.Analysis.Variational.BoundedSublevels",
+   "line": 45,
+   "end": 47,
+   "start": 44,
+   "kind": "theorem"
+  },
+  "ContDiffOn.hasWeakFDerivOn_fderiv": {
+   "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.WeakDeriv.Basic",
+   "line": 990,
+   "end": 995,
+   "start": 988,
+   "kind": "theorem"
+  },
   "ContinuousLinearMap.IsFredholm.add_of_isCompactOperator": {
    "file": "TauCeti/Analysis/Fredholm/CompactPerturbation.lean",
    "module": "TauCeti.Analysis.Fredholm.CompactPerturbation",
@@ -49,6 +65,62 @@
    "line": 109,
    "end": 129,
    "start": 104,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.continuous_quadraticEnergy": {
+   "file": "TauCeti/Analysis/Variational/QuadraticEnergy.lean",
+   "module": "TauCeti.Analysis.Variational.QuadraticEnergy",
+   "line": 191,
+   "end": 192,
+   "start": 188,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.convexOn_quadraticEnergy_of_sub_nonneg": {
+   "file": "TauCeti/Analysis/Variational/QuadraticEnergy.lean",
+   "module": "TauCeti.Analysis.Variational.QuadraticEnergy",
+   "line": 409,
+   "end": 416,
+   "start": 407,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.existsUnique_isMinOn_quadraticEnergy_of_isClosed_convex": {
+   "file": "TauCeti/Analysis/Variational/QuadraticEnergy.lean",
+   "module": "TauCeti.Analysis.Variational.QuadraticEnergy",
+   "line": 948,
+   "end": 964,
+   "start": 944,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.existsUnique_vadd_forall_apply_eq_of_isClosed_of_coercive": {
+   "file": "TauCeti/Analysis/Variational/QuadraticEnergy.lean",
+   "module": "TauCeti.Analysis.Variational.QuadraticEnergy",
+   "line": 983,
+   "end": 998,
+   "start": 980,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.hasBoundedSublevelsOn_quadraticEnergy_of_sub_coercive": {
+   "file": "TauCeti/Analysis/Variational/QuadraticEnergy.lean",
+   "module": "TauCeti.Analysis.Variational.QuadraticEnergy",
+   "line": 724,
+   "end": 754,
+   "start": 721,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.hasBoundedSublevelsOn_quadraticEnergy_vadd": {
+   "file": "TauCeti/Analysis/Variational/QuadraticEnergy.lean",
+   "module": "TauCeti.Analysis.Variational.QuadraticEnergy",
+   "line": 759,
+   "end": 764,
+   "start": 756,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.hasFDerivAt_quadraticEnergy": {
+   "file": "TauCeti/Analysis/Variational/QuadraticEnergy.lean",
+   "module": "TauCeti.Analysis.Variational.QuadraticEnergy",
+   "line": 897,
+   "end": 900,
+   "start": 895,
    "kind": "theorem"
   },
   "ContinuousLinearMap.index": {
@@ -83,12 +155,124 @@
    "start": 62,
    "kind": "theorem"
   },
+  "ContinuousLinearMap.isMinOn_quadraticEnergy_iff_of_convex": {
+   "file": "TauCeti/Analysis/Variational/QuadraticEnergy.lean",
+   "module": "TauCeti.Analysis.Variational.QuadraticEnergy",
+   "line": 567,
+   "end": 576,
+   "start": 565,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.isMinOn_quadraticEnergy_vadd_iff": {
+   "file": "TauCeti/Analysis/Variational/QuadraticEnergy.lean",
+   "module": "TauCeti.Analysis.Variational.QuadraticEnergy",
+   "line": 580,
+   "end": 589,
+   "start": 578,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.lowerSemicontinuousOn_quadraticEnergy_comp_toWeakSpace_symm": {
+   "file": "TauCeti/Analysis/Variational/QuadraticEnergy.lean",
+   "module": "TauCeti.Analysis.Variational.QuadraticEnergy",
+   "line": 427,
+   "end": 435,
+   "start": 424,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.lowerSemicontinuous_comp_norm_comp_toWeakSpace_symm": {
+   "file": "TauCeti/Analysis/LocallyConvex/WeakSpace/Norm.lean",
+   "module": "TauCeti.Analysis.LocallyConvex.WeakSpace.Norm",
+   "line": 53,
+   "end": 70,
+   "start": 50,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.lowerSemicontinuous_norm_sq_comp_toWeakSpace_symm": {
+   "file": "TauCeti/Analysis/LocallyConvex/WeakSpace/Norm.lean",
+   "module": "TauCeti.Analysis.LocallyConvex.WeakSpace.Norm",
+   "line": 74,
+   "end": 77,
+   "start": 72,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.mul_norm_sub_sq_le_quadraticEnergy_sub_of_isLocalMinOn_convex": {
+   "file": "TauCeti/Analysis/Variational/QuadraticEnergy.lean",
+   "module": "TauCeti.Analysis.Variational.QuadraticEnergy",
+   "line": 637,
+   "end": 643,
+   "start": 634,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.norm_sub_sq_le_quadraticEnergy_sub_div_of_isLocalMinOn_vadd": {
+   "file": "TauCeti/Analysis/Variational/QuadraticEnergy.lean",
+   "module": "TauCeti.Analysis.Variational.QuadraticEnergy",
+   "line": 658,
+   "end": 668,
+   "start": 655,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.quadraticEnergy": {
+   "file": "TauCeti/Analysis/Variational/QuadraticEnergy.lean",
+   "module": "TauCeti.Analysis.Variational.QuadraticEnergy",
+   "line": 116,
+   "end": 117,
+   "start": 113,
+   "kind": "def"
+  },
+  "ContinuousLinearMap.quadraticEnergy_add": {
+   "file": "TauCeti/Analysis/Variational/QuadraticEnergy.lean",
+   "module": "TauCeti.Analysis.Variational.QuadraticEnergy",
+   "line": 219,
+   "end": 224,
+   "start": 218,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.quadraticEnergy_combo_add_mul_sub": {
+   "file": "TauCeti/Analysis/Variational/QuadraticEnergy.lean",
+   "module": "TauCeti.Analysis.Variational.QuadraticEnergy",
+   "line": 374,
+   "end": 386,
+   "start": 371,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.tendsto_of_tendsto_quadraticEnergy_convex": {
+   "file": "TauCeti/Analysis/Variational/QuadraticEnergy.lean",
+   "module": "TauCeti.Analysis.Variational.QuadraticEnergy",
+   "line": 673,
+   "end": 684,
+   "start": 670,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.tendsto_of_tendsto_quadraticEnergy_vadd": {
+   "file": "TauCeti/Analysis/Variational/QuadraticEnergy.lean",
+   "module": "TauCeti.Analysis.Variational.QuadraticEnergy",
+   "line": 688,
+   "end": 699,
+   "start": 686,
+   "kind": "theorem"
+  },
   "ContinuousOn.index_eq_of_isPreconnected": {
    "file": "TauCeti/Analysis/Fredholm/ContinuousFamily.lean",
    "module": "TauCeti.Analysis.Fredholm.ContinuousFamily",
    "line": 76,
    "end": 82,
    "start": 74,
+   "kind": "theorem"
+  },
+  "ConvexOn.isMinOn_iff_forall_apply_sub_nonneg": {
+   "file": "TauCeti/Analysis/Variational/FirstVariation.lean",
+   "module": "TauCeti.Analysis.Variational.FirstVariation",
+   "line": 82,
+   "end": 86,
+   "start": 79,
+   "kind": "theorem"
+  },
+  "ConvexOn.isMinOn_of_hasFDerivWithinAt_of_forall_apply_sub_nonneg": {
+   "file": "TauCeti/Analysis/Variational/FirstVariation.lean",
+   "module": "TauCeti.Analysis.Variational.FirstVariation",
+   "line": 74,
+   "end": 77,
+   "start": 71,
    "kind": "theorem"
   },
   "FirstOrder.Language.BoundedFormulaInf": {
@@ -153,6 +337,30 @@
    "line": 95,
    "end": 102,
    "start": 93,
+   "kind": "theorem"
+  },
+  "IsLocalMinOn.hasFDerivWithinAt_apply_eq_zero_of_mem_direction": {
+   "file": "TauCeti/Analysis/Variational/FirstVariation.lean",
+   "module": "TauCeti.Analysis.Variational.FirstVariation",
+   "line": 54,
+   "end": 61,
+   "start": 51,
+   "kind": "theorem"
+  },
+  "IsLocalMinOn.hasFDerivWithinAt_apply_sub_nonneg": {
+   "file": "TauCeti/Analysis/Variational/FirstVariation.lean",
+   "module": "TauCeti.Analysis.Variational.FirstVariation",
+   "line": 66,
+   "end": 69,
+   "start": 63,
+   "kind": "theorem"
+  },
+  "IsLocalMinOn.nonneg_of_hasDerivWithinAt_add_smul_sub": {
+   "file": "TauCeti/Analysis/Variational/FirstVariation.lean",
+   "module": "TauCeti.Analysis.Variational.FirstVariation",
+   "line": 91,
+   "end": 105,
+   "start": 88,
    "kind": "theorem"
   },
   "LinearMap.HasFiniteRange.isCompactOperator": {
@@ -233,6 +441,38 @@
    "line": 93,
    "end": 97,
    "start": 92,
+   "kind": "theorem"
+  },
+  "QuasiconvexOn.exists_isMinOn_of_isClosed": {
+   "file": "TauCeti/Analysis/Variational/DirectMethod.lean",
+   "module": "TauCeti.Analysis.Variational.DirectMethod",
+   "line": 138,
+   "end": 144,
+   "start": 135,
+   "kind": "theorem"
+  },
+  "QuasiconvexOn.le_liminf_of_tendsto_weak": {
+   "file": "TauCeti/Analysis/LocallyConvex/WeakSpace/Liminf.lean",
+   "module": "TauCeti.Analysis.LocallyConvex.WeakSpace.Liminf",
+   "line": 84,
+   "end": 90,
+   "start": 79,
+   "kind": "theorem"
+  },
+  "QuasiconvexOn.lowerSemicontinuousOn_comp_toWeakSpace_symm": {
+   "file": "TauCeti/Analysis/LocallyConvex/WeakSpace/Basic.lean",
+   "module": "TauCeti.Analysis.LocallyConvex.WeakSpace.Basic",
+   "line": 66,
+   "end": 82,
+   "start": 63,
+   "kind": "theorem"
+  },
+  "QuasiconvexOn.lowerSemicontinuous_comp_toWeakSpace_symm": {
+   "file": "TauCeti/Analysis/LocallyConvex/WeakSpace/Basic.lean",
+   "module": "TauCeti.Analysis.LocallyConvex.WeakSpace.Basic",
+   "line": 86,
+   "end": 91,
+   "start": 84,
    "kind": "theorem"
   },
   "SeminormFamily.frechetSeminorm": {
@@ -459,6 +699,262 @@
    "start": 49,
    "kind": "theorem"
   },
+  "TauCeti.HasBoundedSublevelsOn": {
+   "file": "TauCeti/Analysis/Variational/BoundedSublevels.lean",
+   "module": "TauCeti.Analysis.Variational.BoundedSublevels",
+   "line": 34,
+   "end": 36,
+   "start": 33,
+   "kind": "def"
+  },
+  "TauCeti.HasBoundedSublevelsOn.add_right_of_bddBelow": {
+   "file": "TauCeti/Analysis/Variational/BoundedSublevels.lean",
+   "module": "TauCeti.Analysis.Variational.BoundedSublevels",
+   "line": 89,
+   "end": 95,
+   "start": 88,
+   "kind": "theorem"
+  },
+  "TauCeti.HasBoundedSublevelsOn.const_mul": {
+   "file": "TauCeti/Analysis/Variational/BoundedSublevels.lean",
+   "module": "TauCeti.Analysis.Variational.BoundedSublevels",
+   "line": 98,
+   "end": 102,
+   "start": 97,
+   "kind": "theorem"
+  },
+  "TauCeti.HasBoundedSublevelsOn.isBounded_minimizers": {
+   "file": "TauCeti/Analysis/Variational/BoundedSublevels.lean",
+   "module": "TauCeti.Analysis.Variational.BoundedSublevels",
+   "line": 160,
+   "end": 165,
+   "start": 159,
+   "kind": "theorem"
+  },
+  "TauCeti.HasBoundedSublevelsOn.isBounded_range_of_tendsto": {
+   "file": "TauCeti/Analysis/Variational/BoundedSublevels.lean",
+   "module": "TauCeti.Analysis.Variational.BoundedSublevels",
+   "line": 153,
+   "end": 157,
+   "start": 151,
+   "kind": "theorem"
+  },
+  "TauCeti.HasBoundedSublevelsOn.mono": {
+   "file": "TauCeti/Analysis/Variational/BoundedSublevels.lean",
+   "module": "TauCeti.Analysis.Variational.BoundedSublevels",
+   "line": 79,
+   "end": 81,
+   "start": 78,
+   "kind": "theorem"
+  },
+  "TauCeti.HasBoundedSublevelsOn.of_le": {
+   "file": "TauCeti/Analysis/Variational/BoundedSublevels.lean",
+   "module": "TauCeti.Analysis.Variational.BoundedSublevels",
+   "line": 84,
+   "end": 86,
+   "start": 83,
+   "kind": "theorem"
+  },
+  "TauCeti.HasWeakFDerivOn": {
+   "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.WeakDeriv.Basic",
+   "line": 319,
+   "end": 320,
+   "start": 312,
+   "kind": "def"
+  },
+  "TauCeti.HasWeakFDerivOn.add": {
+   "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.WeakDeriv.Basic",
+   "line": 660,
+   "end": 662,
+   "start": 659,
+   "kind": "theorem"
+  },
+  "TauCeti.HasWeakFDerivOn.ae_eq": {
+   "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.WeakDeriv.Basic",
+   "line": 1111,
+   "end": 1117,
+   "start": 1106,
+   "kind": "theorem"
+  },
+  "TauCeti.HasWeakFDerivOn.const_smul": {
+   "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.WeakDeriv.Basic",
+   "line": 453,
+   "end": 456,
+   "start": 452,
+   "kind": "theorem"
+  },
+  "TauCeti.HasWeakFDerivOn.contDiffOn_smul": {
+   "file": "TauCeti/Analysis/Sobolev/Leibniz.lean",
+   "module": "TauCeti.Analysis.Sobolev.Leibniz",
+   "line": 193,
+   "end": 201,
+   "start": 191,
+   "kind": "theorem"
+  },
+  "TauCeti.HasWeakFDerivOn.fderiv_convolution_right": {
+   "file": "TauCeti/Analysis/Sobolev/Mollification/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.Mollification.Basic",
+   "line": 156,
+   "end": 162,
+   "start": 154,
+   "kind": "theorem"
+  },
+  "TauCeti.HasWeakFDerivOn.mono": {
+   "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.WeakDeriv.Basic",
+   "line": 360,
+   "end": 361,
+   "start": 359,
+   "kind": "theorem"
+  },
+  "TauCeti.HasWeakLineDerivOn": {
+   "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.WeakDeriv.Basic",
+   "line": 280,
+   "end": 282,
+   "start": 257,
+   "kind": "def"
+  },
+  "TauCeti.PDE.IsWeakSolutionDirichlet": {
+   "file": "TauCeti/Analysis/PDE/DirichletProblem.lean",
+   "module": "TauCeti.Analysis.PDE.DirichletProblem",
+   "line": 272,
+   "end": 276,
+   "start": 263,
+   "kind": "def"
+  },
+  "TauCeti.PDE.UniformlyEllipticOn": {
+   "file": "TauCeti/Analysis/PDE/Ellipticity/Basic.lean",
+   "module": "TauCeti.Analysis.PDE.Ellipticity.Basic",
+   "line": 97,
+   "end": 102,
+   "start": 91,
+   "kind": "def"
+  },
+  "TauCeti.PDE.UniformlyEllipticOn.existsUnique_isWeakSolutionDirichlet_of_subset_slab": {
+   "file": "TauCeti/Analysis/PDE/DirichletProblem/Poincare.lean",
+   "module": "TauCeti.Analysis.PDE.DirichletProblem.Poincare",
+   "line": 86,
+   "end": 112,
+   "start": 79,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.UniformlyEllipticOn.garding_energyFormH1_self_of_mass_lower_bound": {
+   "file": "TauCeti/Analysis/PDE/EnergyForm/Garding.lean",
+   "module": "TauCeti.Analysis.PDE.EnergyForm.Garding",
+   "line": 195,
+   "end": 208,
+   "start": 192,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.UniformlyEllipticOn.isCoercive_energyFormH1L0_of_mass_lower_bound": {
+   "file": "TauCeti/Analysis/PDE/DirichletProblem.lean",
+   "module": "TauCeti.Analysis.PDE.DirichletProblem",
+   "line": 875,
+   "end": 901,
+   "start": 870,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.UniformlyEllipticOn.mul_norm_sq_le_energyFormH1_self_of_subset_slab": {
+   "file": "TauCeti/Analysis/PDE/EnergyForm/Poincare.lean",
+   "module": "TauCeti.Analysis.PDE.EnergyForm.Poincare",
+   "line": 73,
+   "end": 87,
+   "start": 65,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.UniformlyEllipticOn.norm_energyFormH1_le": {
+   "file": "TauCeti/Analysis/PDE/EnergyForm/Sobolev.lean",
+   "module": "TauCeti.Analysis.PDE.EnergyForm.Sobolev",
+   "line": 1161,
+   "end": 1168,
+   "start": 1151,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.energyFormH1": {
+   "file": "TauCeti/Analysis/PDE/EnergyForm/Sobolev.lean",
+   "module": "TauCeti.Analysis.PDE.EnergyForm.Sobolev",
+   "line": 466,
+   "end": 469,
+   "start": 459,
+   "kind": "def"
+  },
+  "TauCeti.PDE.energyFormH1_self_div_two_le_of_forall_energyFormH1_eq": {
+   "file": "TauCeti/Analysis/PDE/DirichletProblem.lean",
+   "module": "TauCeti.Analysis.PDE.DirichletProblem",
+   "line": 850,
+   "end": 868,
+   "start": 839,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.existsUnique_isWeakSolutionDirichlet_laplacian_of_subset_ball": {
+   "file": "TauCeti/Analysis/PDE/DirichletProblem/Poincare.lean",
+   "module": "TauCeti.Analysis.PDE.DirichletProblem.Poincare",
+   "line": 246,
+   "end": 254,
+   "start": 239,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.existsUnique_sub_mem_w1p0Submodule_forall_energyFormH1_eq": {
+   "file": "TauCeti/Analysis/PDE/DirichletProblem.lean",
+   "module": "TauCeti.Analysis.PDE.DirichletProblem",
+   "line": 738,
+   "end": 747,
+   "start": 727,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_isWeakSolutionDirichlet_laplacian_of_contDiffOn": {
+   "file": "TauCeti/Analysis/PDE/ClassicalSolution.lean",
+   "module": "TauCeti.Analysis.PDE.ClassicalSolution",
+   "line": 248,
+   "end": 281,
+   "start": 243,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.isCompactOperator_dirichletSolutionOperator": {
+   "file": "TauCeti/Analysis/PDE/Spectrum/Basic.lean",
+   "module": "TauCeti.Analysis.PDE.Spectrum.Basic",
+   "line": 185,
+   "end": 191,
+   "start": 184,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.isWeakSolutionDirichlet_iff_forall_testFunction": {
+   "file": "TauCeti/Analysis/PDE/DirichletProblem.lean",
+   "module": "TauCeti.Analysis.PDE.DirichletProblem",
+   "line": 410,
+   "end": 418,
+   "start": 406,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.isWeakSolutionDirichlet_one_zero_zero_iff_forall_neg_setIntegral_laplacian_mul_eq": {
+   "file": "TauCeti/Analysis/PDE/WeakLaplacian.lean",
+   "module": "TauCeti.Analysis.PDE.WeakLaplacian",
+   "line": 118,
+   "end": 125,
+   "start": 114,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.norm_sub_le_of_sub_mem_w1p0Submodule_of_forall_energyFormH1_eq": {
+   "file": "TauCeti/Analysis/PDE/DirichletProblem.lean",
+   "module": "TauCeti.Analysis.PDE.DirichletProblem",
+   "line": 817,
+   "end": 837,
+   "start": 807,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.not_isCoercive_energyFormH1L0_top": {
+   "file": "TauCeti/Analysis/PDE/EnergyForm/Poincare.lean",
+   "module": "TauCeti.Analysis.PDE.EnergyForm.Poincare",
+   "line": 134,
+   "end": 177,
+   "start": 126,
+   "kind": "theorem"
+  },
   "TauCeti.RelationalConfiguration": {
    "file": "TauCeti/ModelTheory/RelationalConfiguration/Basic.lean",
    "module": "TauCeti.ModelTheory.RelationalConfiguration.Basic",
@@ -603,6 +1099,166 @@
    "start": 98,
    "kind": "theorem"
   },
+  "TauCeti.SeqLowerSemicontinuousOn": {
+   "file": "TauCeti/Topology/Semicontinuity/Sequences.lean",
+   "module": "TauCeti.Topology.Semicontinuity.Sequences",
+   "line": 70,
+   "end": 71,
+   "start": 68,
+   "kind": "def"
+  },
+  "TauCeti.VariationalChecks.continuous_neg_norm": {
+   "file": "TauCeti/Examples/Analysis/Variational/WeakLowerSemicontinuity.lean",
+   "module": "TauCeti.Examples.Analysis.Variational.WeakLowerSemicontinuity",
+   "line": 122,
+   "end": 123,
+   "start": 121,
+   "kind": "theorem"
+  },
+  "TauCeti.VariationalChecks.not_hasBoundedSublevelsOn_sq_sub_pow_four": {
+   "file": "TauCeti/Examples/Analysis/Variational/WeakLowerSemicontinuity.lean",
+   "module": "TauCeti.Examples.Analysis.Variational.WeakLowerSemicontinuity",
+   "line": 59,
+   "end": 69,
+   "start": 58,
+   "kind": "theorem"
+  },
+  "TauCeti.VariationalChecks.not_seqLowerSemicontinuous_neg_norm_comp_toWeakSpace_symm": {
+   "file": "TauCeti/Examples/Analysis/Variational/WeakLowerSemicontinuity.lean",
+   "module": "TauCeti.Examples.Analysis.Variational.WeakLowerSemicontinuity",
+   "line": 127,
+   "end": 131,
+   "start": 125,
+   "kind": "theorem"
+  },
+  "TauCeti.VariationalChecks.not_seqLowerSemicontinuous_neg_norm_sq_comp_toWeakSpace_symm": {
+   "file": "TauCeti/Examples/Analysis/Variational/WeakLowerSemicontinuity.lean",
+   "module": "TauCeti.Examples.Analysis.Variational.WeakLowerSemicontinuity",
+   "line": 149,
+   "end": 153,
+   "start": 148,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.Basic",
+   "line": 399,
+   "end": 400,
+   "start": 397,
+   "kind": "abbrev"
+  },
+  "TauCeti.W1p.const_notMem_w1p0Submodule": {
+   "file": "TauCeti/Analysis/Sobolev/Poincare/W1p0.lean",
+   "module": "TauCeti.Analysis.Sobolev.Poincare.W1p0",
+   "line": 144,
+   "end": 153,
+   "start": 141,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.eLpNorm_value_comp_add_sub_value_le_mul_enorm_gradient": {
+   "file": "TauCeti/Analysis/Sobolev/Translation.lean",
+   "module": "TauCeti.Analysis.Sobolev.Translation",
+   "line": 133,
+   "end": 162,
+   "start": 122,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.exists_tendsto_value_subseq_of_sub_mem_w1p0Submodule": {
+   "file": "TauCeti/Analysis/Sobolev/RellichKondrachov.lean",
+   "module": "TauCeti.Analysis.Sobolev.RellichKondrachov",
+   "line": 166,
+   "end": 195,
+   "start": 162,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.inner_eq_inner_value_add_inner_gradient": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.Basic",
+   "line": 685,
+   "end": 690,
+   "start": 682,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.mem_w1p0Submodule_of_isCompact": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/CompactSupport.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.CompactSupport",
+   "line": 154,
+   "end": 214,
+   "start": 148,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.norm_sq_eq_norm_value_sq_add_norm_gradient_sq": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.Basic",
+   "line": 678,
+   "end": 680,
+   "start": 677,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.norm_sq_le_mul_norm_gradient_sq_of_norm_value_le": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.Basic",
+   "line": 694,
+   "end": 701,
+   "start": 692,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.norm_value_le_mul_norm_gradient_of_subset_ball": {
+   "file": "TauCeti/Analysis/Sobolev/Poincare/W1p0.lean",
+   "module": "TauCeti.Analysis.Sobolev.Poincare.W1p0",
+   "line": 127,
+   "end": 139,
+   "start": 122,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.norm_value_le_mul_norm_gradient_of_subset_slab": {
+   "file": "TauCeti/Analysis/Sobolev/Poincare/W1p0.lean",
+   "module": "TauCeti.Analysis.Sobolev.Poincare.W1p0",
+   "line": 107,
+   "end": 120,
+   "start": 101,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p0": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/Zero.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.Zero",
+   "line": 327,
+   "end": 328,
+   "start": 326,
+   "kind": "abbrev"
+  },
+  "TauCeti.W1p0.gradient_extendByZeroL_ae": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/Extension.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.Extension",
+   "line": 408,
+   "end": 412,
+   "start": 406,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p0.isCompactOperator_valueL": {
+   "file": "TauCeti/Analysis/Sobolev/RellichKondrachov.lean",
+   "module": "TauCeti.Analysis.Sobolev.RellichKondrachov",
+   "line": 139,
+   "end": 160,
+   "start": 134,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p0.norm_extendByZeroL": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/Extension.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.Extension",
+   "line": 275,
+   "end": 277,
+   "start": 272,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p0.value_extendByZeroL_ae": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/Extension.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.Extension",
+   "line": 390,
+   "end": 394,
+   "start": 388,
+   "kind": "theorem"
+  },
   "TauCeti.analyticSet_graph_iff_measurable": {
    "file": "TauCeti/MeasureTheory/Constructions/Polish/Graph.lean",
    "module": "TauCeti.MeasureTheory.Constructions.Polish.Graph",
@@ -627,12 +1283,100 @@
    "start": 84,
    "kind": "def"
   },
+  "TauCeti.exists_hasWeakLineDerivOn_and_norm_le_of_tendsto": {
+   "file": "TauCeti/Analysis/Sobolev/WeakDeriv/WeakLimit.lean",
+   "module": "TauCeti.Analysis.Sobolev.WeakDeriv.WeakLimit",
+   "line": 135,
+   "end": 162,
+   "start": 130,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_isMinOn_of_isSeqClosed_of_isBounded_sublevel": {
+   "file": "TauCeti/Analysis/Variational/MinimizingSequence.lean",
+   "module": "TauCeti.Analysis.Variational.MinimizingSequence",
+   "line": 282,
+   "end": 290,
+   "start": 279,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_isMinOn_of_weak_closed": {
+   "file": "TauCeti/Analysis/Variational/DirectMethod.lean",
+   "module": "TauCeti.Analysis.Variational.DirectMethod",
+   "line": 92,
+   "end": 100,
+   "start": 90,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_isMinOn_of_weak_closed_of_isBounded_sublevel": {
+   "file": "TauCeti/Analysis/Variational/DirectMethod.lean",
+   "module": "TauCeti.Analysis.Variational.DirectMethod",
+   "line": 73,
+   "end": 88,
+   "start": 71,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_subseq_tendsto_toWeakSpace_isMinOn_of_seqLowerSemicontinuousOn": {
+   "file": "TauCeti/Analysis/Variational/MinimizingSequence.lean",
+   "module": "TauCeti.Analysis.Variational.MinimizingSequence",
+   "line": 136,
+   "end": 152,
+   "start": 134,
+   "kind": "theorem"
+  },
   "TauCeti.exists_tendsto_sum_smul_of_tendsto_weak": {
    "file": "TauCeti/Analysis/LocallyConvex/Mazur.lean",
    "module": "TauCeti.Analysis.LocallyConvex.Mazur",
    "line": 97,
    "end": 105,
    "start": 93,
+   "kind": "theorem"
+  },
+  "TauCeti.hasBoundedSublevelsOn_iff_forall_exists_le_of_le_norm": {
+   "file": "TauCeti/Analysis/Variational/BoundedSublevels.lean",
+   "module": "TauCeti.Analysis.Variational.BoundedSublevels",
+   "line": 336,
+   "end": 342,
+   "start": 334,
+   "kind": "theorem"
+  },
+  "TauCeti.hasBoundedSublevelsOn_iff_seq": {
+   "file": "TauCeti/Analysis/Variational/BoundedSublevels.lean",
+   "module": "TauCeti.Analysis.Variational.BoundedSublevels",
+   "line": 310,
+   "end": 325,
+   "start": 308,
+   "kind": "theorem"
+  },
+  "TauCeti.hasBoundedSublevelsOn_iff_tendsto": {
+   "file": "TauCeti/Analysis/Variational/BoundedSublevels.lean",
+   "module": "TauCeti.Analysis.Variational.BoundedSublevels",
+   "line": 60,
+   "end": 67,
+   "start": 58,
+   "kind": "theorem"
+  },
+  "TauCeti.hasBoundedSublevelsOn_norm_pow": {
+   "file": "TauCeti/Analysis/Variational/BoundedSublevels.lean",
+   "module": "TauCeti.Analysis.Variational.BoundedSublevels",
+   "line": 350,
+   "end": 353,
+   "start": 349,
+   "kind": "theorem"
+  },
+  "TauCeti.hasWeakFDerivOn_of_tendsto_lintegral_enorm_sub": {
+   "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Limit.lean",
+   "module": "TauCeti.Analysis.Sobolev.WeakDeriv.Limit",
+   "line": 89,
+   "end": 114,
+   "start": 86,
+   "kind": "theorem"
+  },
+  "TauCeti.hasWeakLineDerivOn_of_tendsto_inner_toLp": {
+   "file": "TauCeti/Analysis/Sobolev/WeakDeriv/WeakLimit.lean",
+   "module": "TauCeti.Analysis.Sobolev.WeakDeriv.WeakLimit",
+   "line": 89,
+   "end": 128,
+   "start": 86,
    "kind": "theorem"
   },
   "TauCeti.instSeparatingDualOfLocallyConvexSpace": {
@@ -642,6 +1386,14 @@
    "end": 67,
    "start": 61,
    "kind": "instance"
+  },
+  "TauCeti.isCompact_toWeakSpace_minimizers_of_isBounded": {
+   "file": "TauCeti/Analysis/Variational/DirectMethod.lean",
+   "module": "TauCeti.Analysis.Variational.DirectMethod",
+   "line": 104,
+   "end": 114,
+   "start": 102,
+   "kind": "theorem"
   },
   "TauCeti.isFredholm_iff_exists_isCompactOperator_comp_sub_one": {
    "file": "TauCeti/Analysis/Fredholm/CompactPerturbation.lean",
@@ -667,6 +1419,14 @@
    "start": 110,
    "kind": "theorem"
   },
+  "TauCeti.lowerSemicontinuous_norm_rpow_comp_toWeakSpace_symm": {
+   "file": "TauCeti/Analysis/LocallyConvex/WeakSpace/Norm.lean",
+   "module": "TauCeti.Analysis.LocallyConvex.WeakSpace.Norm",
+   "line": 93,
+   "end": 97,
+   "start": 91,
+   "kind": "theorem"
+  },
   "TauCeti.measurableSet_graph_iff_measurable": {
    "file": "TauCeti/MeasureTheory/Constructions/Polish/Graph.lean",
    "module": "TauCeti.MeasureTheory.Constructions.Polish.Graph",
@@ -681,6 +1441,46 @@
    "line": 166,
    "end": 203,
    "start": 162,
+   "kind": "theorem"
+  },
+  "TauCeti.norm_normedBumpLp_le_one": {
+   "file": "TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean",
+   "module": "TauCeti.MeasureTheory.Function.Lp.ApproximateIdentity.Basic",
+   "line": 182,
+   "end": 185,
+   "start": 180,
+   "kind": "theorem"
+  },
+  "TauCeti.normedBumpLp": {
+   "file": "TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean",
+   "module": "TauCeti.MeasureTheory.Function.Lp.ApproximateIdentity.Basic",
+   "line": 139,
+   "end": 141,
+   "start": 126,
+   "kind": "def"
+  },
+  "TauCeti.normedBumpLp_ae_eq_convolution": {
+   "file": "TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean",
+   "module": "TauCeti.MeasureTheory.Function.Lp.ApproximateIdentity.Basic",
+   "line": 166,
+   "end": 170,
+   "start": 164,
+   "kind": "theorem"
+  },
+  "TauCeti.not_exists_eLpNorm_le_const_mul_eLpNorm_fderiv": {
+   "file": "TauCeti/Analysis/Sobolev/Poincare/WholeSpace.lean",
+   "module": "TauCeti.Analysis.Sobolev.Poincare.WholeSpace",
+   "line": 96,
+   "end": 122,
+   "start": 88,
+   "kind": "theorem"
+  },
+  "TauCeti.not_exists_eLpNorm_le_const_mul_eLpNorm_fderiv_euclideanSpace": {
+   "file": "TauCeti/Analysis/Sobolev/Poincare/WholeSpace.lean",
+   "module": "TauCeti.Analysis.Sobolev.Poincare.WholeSpace",
+   "line": 126,
+   "end": 130,
+   "start": 124,
    "kind": "theorem"
   },
   "TauCeti.not_isSmooth_eZero": {
@@ -707,12 +1507,52 @@
    "start": 86,
    "kind": "theorem"
   },
+  "TauCeti.tendsto_normedBumpLp": {
+   "file": "TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean",
+   "module": "TauCeti.MeasureTheory.Function.Lp.ApproximateIdentity.Basic",
+   "line": 212,
+   "end": 218,
+   "start": 204,
+   "kind": "theorem"
+  },
+  "TauCeti.tendsto_toWeakSpace_of_seqLowerSemicontinuousOn_of_unique_isMinOn": {
+   "file": "TauCeti/Analysis/Variational/MinimizingSequence.lean",
+   "module": "TauCeti.Analysis.Variational.MinimizingSequence",
+   "line": 226,
+   "end": 241,
+   "start": 224,
+   "kind": "theorem"
+  },
   "TauCeti.vitaliRel": {
    "file": "TauCeti/SetTheory/Descriptive/Vitali.lean",
    "module": "TauCeti.SetTheory.Descriptive.Vitali",
    "line": 76,
    "end": 77,
    "start": 73,
+   "kind": "def"
+  },
+  "TauCeti.w1p0Submodule": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/Zero.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.Zero",
+   "line": 246,
+   "end": 248,
+   "start": 243,
+   "kind": "def"
+  },
+  "TauCeti.w1p0Submodule_top_eq_top": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/Density.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.Density",
+   "line": 303,
+   "end": 304,
+   "start": 299,
+   "kind": "theorem"
+  },
+  "TauCeti.w1pSubmodule": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.Basic",
+   "line": 354,
+   "end": 357,
+   "start": 349,
    "kind": "def"
   },
   "WeakDual.isCompact_polar_of_mem_nhds": {
