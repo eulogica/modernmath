@@ -51,7 +51,7 @@ The condition in (4) holds if a group acts freely and properly discontinuously o
 :::{prf:proposition} Homomorphisms with a discrete kernel
 :label: prop-discrete-kernel-covering
 
-Let $E$ be a topological group.
+Let $E$ be a topological group. The spaces of cosets have the quotient topology ({prf:ref}`def-quotient-space`).
 
 1. Let $\Gamma$ be a discrete subgroup of $E$. The projection of $E$ onto the space $E/\Gamma$ of left cosets is a quotient covering map with the group $\Gamma$, which acts on $E$ by $(\gamma,x)\mapsto x\gamma^{-1}$. The projection of $E$ onto the space $\Gamma\backslash E$ of right cosets is a quotient covering map with the group $\Gamma$, which acts by $(\gamma,x)\mapsto\gamma x$.
 1. Let $f\colon E\to H$ be a homomorphism to a topological group $H$, and let $N$ be its kernel. The map $f$ is a surjective covering map if and only if it is a quotient map and $N$ is discrete. In this case $f$ is a quotient covering map with the group $N$, which acts on $E$ by $(n,x)\mapsto nx$.

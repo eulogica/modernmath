@@ -49,9 +49,9 @@ Let a group $G$ act by homeomorphisms on a topological space $E$, and let $p\col
 The condition in (4) holds if a group acts freely and properly discontinuously on a locally compact Hausdorff space (Theorem~\ref{thm:properly-discontinuous-covering}), and also if a finite group acts freely on a Hausdorff space (Theorem~\ref{thm:covering-homotopy}).
 
 \begin{proposition}[Homomorphisms with a discrete kernel]\label{prop:discrete-kernel-covering}
-\uses{def:quotient-covering-map, def:covering-map, def:topological-group, def:quotient-map}
+\uses{def:quotient-covering-map, def:covering-map, def:topological-group, def:quotient-map, def:quotient-space}
 \origin{\cite[Chapter~2, Section~1, Example~6]{Spanier1966}; \cite[Examples~14.1.13 and~14.1.14]{tomDieck2008}}
-Let $E$ be a topological group.
+Let $E$ be a topological group. The spaces of cosets have the quotient topology (Definition~\ref{def:quotient-space}).
 \begin{enumerate}
 \item Let $\Gamma$ be a discrete subgroup of $E$. The projection of $E$ onto the space $E/\Gamma$ of left cosets is a quotient covering map with the group $\Gamma$, which acts on $E$ by $(\gamma,x)\mapsto x\gamma^{-1}$. The projection of $E$ onto the space $\Gamma\backslash E$ of right cosets is a quotient covering map with the group $\Gamma$, which acts by $(\gamma,x)\mapsto\gamma x$.
 \item Let $f\colon E\to H$ be a homomorphism to a topological group $H$, and let $N$ be its kernel. The map $f$ is a surjective covering map if and only if it is a quotient map and $N$ is discrete. In this case $f$ is a quotient covering map with the group $N$, which acts on $E$ by $(n,x)\mapsto nx$.
