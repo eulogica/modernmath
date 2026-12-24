@@ -39,9 +39,7 @@ jobs:
 
       - name: Get Mathlib at the pinned commit, with its compiled files
         working-directory: formal/lean
-        run: |
-          lake update
-          lake exe cache get
+        run: lake exe cache get
 
       - name: Read the declarations
         working-directory: formal/lean
@@ -66,8 +64,8 @@ jobs:
             formal/lean/lake-manifest.json
 
   # A job of its own, so that a failure in one library does not hold back the data of the
-  # other. Tau Ceti publishes no compiled files: the modules that hold the linked
-  # declarations are compiled here, with their imports.
+  # other. Tau Ceti's root module imports nothing: the modules that hold the linked
+  # declarations are built one by one, from Tau Ceti's compiled files when they are there.
   extract-tauceti:
     runs-on: ubuntu-latest
     timeout-minutes: 120
@@ -85,13 +83,14 @@ jobs:
           pip install pyyaml
           python3 formal/tools/lean_data.py input tauceti
 
-      - name: Get Mathlib, with its compiled files, and Tau Ceti at the pinned commits
+      - name: Get Mathlib and Tau Ceti at the pinned commits, with their compiled files
         working-directory: formal/lean
         run: |
-          lake update
           lake exe cache get
+          lake cache get --package=TauCeti --service=TauCetiProject-TauCeti-trusted --mappings-only \
+            || echo "::warning::No compiled files of Tau Ceti: compiling the modules that are linked."
 
-      - name: Compile the Tau Ceti modules
+      - name: Build the Tau Ceti modules
         working-directory: formal/lean
         run: lake build $(sed -n 's/^import \(TauCeti\..*\)/\1/p' ExtractTauCeti.lean)
 

@@ -890,6 +890,7 @@ theorem fastGrowing_four_lt :
       fastGrowing_lt_fastGrowingε₀ _ (by rw [hω]; decide)
     exact ⟨h1 ▸ h2, h1 ▸ h2.trans h3⟩
   · exact ⟨fastGrowing_lt_fastGrowing 4 (by rw [hc]; exact max_le (by omega) h4) _ hlt,
-      fastGrowing_lt_fastGrowingε₀ 4 (by rw [hc, hh]; exact max_le (by omega) (max_le h4 (by omega)))⟩
+      fastGrowing_lt_fastGrowingε₀ 4
+        (by rw [hc, hh]; exact max_le (by omega) (max_le h4 (by omega)))⟩
 
 end ModernMath.ONote

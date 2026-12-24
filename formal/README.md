@@ -188,6 +188,51 @@ field that the format requires, or when it says that the code is unchecked altho
 `reviews.yaml` records a review of ModernMath's own code. An area that gains Lean code needs
 its arXiv category in `ARXIV` in the script.
 
+## The checks of the Lean code
+
+ModernMath's own Lean code is held to the standards that Mathlib and Tau Ceti enforce on
+theirs, so that it can be proposed to either. The job `lean-library` of
+`.github/workflows/certify.yml` runs the checks at every change to `lean/`, and no
+certificate is issued for a library that fails them. To run them on your own machine, in a
+checkout of ModernMath with [Lean](https://lean-lang.org/install/) installed:
+
+    cd formal/lean && lake exe cache get
+    lake cache get --package=TauCeti --service=TauCetiProject-TauCeti-trusted --mappings-only
+    bash scripts/check.sh
+
+The first command downloads Mathlib's compiled files, and the second the index of Tau
+Ceti's, from which Lake then takes those that it needs. `lean/scripts/check.sh` makes these
+checks, and reports all that fail:
+
+1. **The build**, with Mathlib's standard set of linters and every warning an error, as in
+   Tau Ceti (`lean/lakefile.toml`). A proof with `sorry` does not build. The statement files
+   are a library of their own, `ModernMathStatements`, where `sorry` gives no warning. A file
+   has at most 1250 lines, Tau Ceti's limit for a new file.
+2. **The audit**, `lean/scripts/Audit.lean`, reads the compiled library: every file has
+   Mathlib's copyright header and opts into the module system; the definition and proof files
+   can be imported together, declare no name twice, and rest on no axiom beyond `propext`,
+   `Classical.choice` and `Quot.sound`; in the statement files only a theorem may rest on
+   `sorry`, never a definition.
+3. **Mathlib's environment linters** (`runLinter`, from Batteries), on every file: missing
+   docstrings of definitions, simp lemmas that cannot apply, unused arguments, and the rest
+   of the default set.
+4. **Mathlib's text linters** (`lint-style`): Windows line endings, Unicode characters outside
+   Mathlib's list, a space before a semicolon, and the names of the files.
+
+`tools/check.py` adds the rules that can be read from the source (`tools/lean_guards.py`), and
+so also runs in the build of the site: no `set_option`, no `nolint`, no metaprogramming except
+a `local macro`, no import of a whole library, and no import of a proof file by a statement
+file or the reverse. These too are Tau Ceti's rules, but for the last two, which are those of
+LEAN-PLAN.md. An exception is a change of these files, in a pull request that the editor
+approves, not a line in a Lean file. For the environment linters it is a line of
+`lean/scripts/nolints.json`, as in Mathlib. There is one:
+`not_isSmooth_of_isGenericallyErgodic` assumes `[BorelSpace X]`, which its proof does not
+use, so that it speaks of the Borel sets, as its page does.
+
+Tau Ceti has further checks that need its own repository or its reviewers: the limits on the
+size of a pull request, and the review by AI models of what a statement says. Whether a Lean
+statement says what its page says is for a person to judge ("The ledger").
+
 ## The way upstream
 
 ModernMath's own Lean code is written to be proposed, after revision, to Mathlib or to
@@ -215,7 +260,9 @@ checks the records, and `LEDGER.md` shows the stage of every declaration.
 ## Moving to a newer Mathlib
 
 Change the commit (and the Lean version, from Mathlib's `lean-toolchain`) in
-`sources.yaml` and in `lean/lakefile.toml` and `lean/lean-toolchain`. Run
+`sources.yaml` and in `lean/lakefile.toml` and `lean/lean-toolchain`, then run
+`lake update` in `lean/` and commit the new `lean/lake-manifest.json`: the workflows build
+the commits that it names, and `tools/check.py` fails when these files disagree. Run
 `tools/locate.py` and the workflow again. Then read again every link whose
 declaration has changed or moved, and update its `checked` date.
 
@@ -241,14 +288,16 @@ Both sites then link to its documentation and to its source at that commit, as f
 Mathlib.
 What Lean says about the linked declarations (kind, axioms, dependencies:
 `data/tauceti-lean.json`) is read as for Mathlib, by `lean/Extract.lean`, in a job of its own
-of the same workflow (`extract-tauceti` in `.github/workflows/formal.yml`). Tau Ceti
-publishes no compiled files and its root module imports nothing, so the job compiles and
-imports the modules that `data/tauceti.json` gives for the linked declarations: run
-`tools/locate.py` first, or it stops. To do the same on your own machine, in the Lake
-project `lean/`, which requires Tau Ceti and Mathlib at the pinned commits:
+of the same workflow (`extract-tauceti` in `.github/workflows/formal.yml`). Tau Ceti's root
+module imports nothing, so the job builds and imports the modules that `data/tauceti.json`
+gives for the linked declarations: run `tools/locate.py` first, or it stops. It downloads
+their compiled files, which Tau Ceti publishes for its dated snapshots, such as the commit
+pinned here; for another commit, Lake compiles them. To do the same on your own machine,
+in the Lake project `lean/`, which requires Tau Ceti and Mathlib at the pinned commits:
 
     python3 formal/tools/lean_data.py input tauceti   # lean/decls.txt, lean/ExtractTauCeti.lean
     cd formal/lean && lake exe cache get
+    lake cache get --package=TauCeti --service=TauCetiProject-TauCeti-trusted --mappings-only
     lake build $(sed -n 's/^import \(TauCeti\..*\)/\1/p' ExtractTauCeti.lean)
     lake env lean ExtractTauCeti.lean                 # lean/out.json
     cd ../.. && python3 formal/tools/lean_data.py output tauceti
