@@ -87,12 +87,16 @@ so it is not superreflexive.
 % history
 
 Reflexivity cannot be read off from the finite-dimensional subspaces of a space. James isolated
-the part of it that can, in papers of 1972 that go back to a lecture of 1967. There James
-introduced finite representability, the finite tree property, and superreflexivity
-({cite}`James1972SelfDual`; {cite}`James1972SuperReflexive`); see Section 11.1 of
-{cite}`AlbiacKalton2006`. James defines finite representability for all normed spaces
-(Definition 1 of {cite}`James1972SuperReflexive`), Albiac and Kalton for infinite-dimensional
-Banach spaces (Definition 11.1.1 of {cite}`AlbiacKalton2006`). This continued the work of 1964 on uniformly non-square spaces
+the part of it that can, in two papers of 1972. The first, in the proceedings of a symposium of
+1967, is the origin of finite representability and has results on the finite tree property
+{cite:p}`James1972SelfDual`; see Section 11.9 of {cite}`Pisier2016`, Section 11.1 of
+{cite}`AlbiacKalton2006`, and p. 281 of {cite}`Enflo1972`. The second defines the superreflexive
+spaces (Definition 3 of {cite}`James1972SuperReflexive`), and proves directly that
+superreflexivity is invariant under isomorphisms and that a space is superreflexive if and only
+if its dual is (Theorem 2 of {cite}`James1972SuperReflexive`). It defines finite
+representability for all normed spaces (Definition 1 of {cite}`James1972SuperReflexive`), Albiac
+and Kalton for infinite-dimensional Banach spaces (Definition 11.1.1 of
+{cite}`AlbiacKalton2006`). This continued the work of 1964 on uniformly non-square spaces
 {cite:p}`James1964NonSquare`. James showed that a uniformly non-square space does not have the
 finite tree property, and that a space isomorphic to a uniformly convex or to a uniformly
 non-square space is superreflexive, and asked whether the converses hold; see statement (1) and
@@ -101,11 +105,11 @@ p. 287 of {cite}`Enflo1972` and Section 11.9 of {cite}`Pisier2016`.
 Enflo answered in 1972 by constructing an equivalent uniformly convex norm on every space
 without the finite tree property (Main Theorem of {cite}`Enflo1972`). Together with the results
 of James this gives the equivalence of (1) to (4) and (6) in {prf:ref}`thm-enflo-renorming`, and
-it shows that superreflexivity passes to the dual. Condition (5) comes from a theorem of Asplund
-of 1967 on averaging two norms {cite:p}`Asplund1967`. Pisier gave another proof in 1975, by
-inequalities for martingales, and showed that the norm can be chosen with modulus of convexity
-of power type {cite:p}`Pisier1975`; see Chapter VIII, Notes and Remarks, p. 143 of
-{cite}`Diestel1984`. Albiac and Kalton credit the renorming to Enflo and Pisier together
+with it another proof that superreflexivity passes to the dual. Condition (5) comes from a
+theorem of Asplund of 1967 on averaging two norms {cite:p}`Asplund1967`. Pisier gave another
+proof in 1975, by inequalities for martingales, and showed that the norm can be chosen with
+modulus of convexity of power type {cite:p}`Pisier1975`; see Chapter VIII, Notes and Remarks, p.
+143 of {cite}`Diestel1984`. Albiac and Kalton credit the renorming to Enflo and Pisier together
 (Problem 11.6 of {cite}`AlbiacKalton2006`).
 
 James had conjectured in 1964 that a space is reflexive if for some $n$ its subspaces stay

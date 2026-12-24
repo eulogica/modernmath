@@ -1,5 +1,5 @@
 ---
-description: "Combinatorics, the area 05-XX of MSC2020 in ModernMath, with double counting, inclusion–exclusion, derangements, Stirling, Bell, Catalan, and Schröder numbers, compositions and partitions of integers, Young diagrams, matroids, block designs, projective planes, tilings, graphs, their degrees, paths, cycles, and connectedness, Eulerian trails, trees, distances in graphs, cliques, colourings, matchings, Tutte's theorem, extremal graph theory, Turán's theorem, Szemerédi's regularity lemma, quivers, directed graphs, multigraphs, hypergraphs, Kőnig's infinity lemma, Hindman's theorem, the Hales–Jewett theorem, Hall's marriage theorem, the pigeonhole principle, extremal set theory, the combinatorial Nullstellensatz, and semistandard Young tableaux."
+description: "Combinatorics, the area 05-XX of MSC2020 in ModernMath, with double counting, inclusion–exclusion, derangements, Stirling, Bell, Catalan, and Schröder numbers, compositions and partitions of integers, Young diagrams, matroids, block designs, projective planes, tilings, graphs, their degrees, paths, cycles, and connectedness, Eulerian trails, trees, distances in graphs, cliques, colourings, matchings, Tutte's theorem, extremal graph theory, Turán's theorem, Szemerédi's regularity lemma, quivers, directed graphs, multigraphs, hypergraphs, Kőnig's infinity lemma, ends of graphs, Hindman's theorem, the Hales–Jewett theorem, Hall's marriage theorem, the pigeonhole principle, extremal set theory, the combinatorial Nullstellensatz, and semistandard Young tableaux."
 ---
 
 (sec-about-combinatorics)=
@@ -31,9 +31,9 @@ extremal graph theory with [Turán's theorem](#sec-turan-theorem), the
 [paths and free categories](#sec-paths-in-quivers), [connected and strongly connected quivers](#sec-connected-quivers),
 [arborescences](#sec-arborescences), [coverings of quivers and Schreier graphs](#sec-coverings-of-quivers), the
 [digraphs of nonnegative matrices](#sec-digraphs-of-matrices), [multigraphs](#sec-multigraphs),
-[edge cuts and bonds](#sec-edge-cuts-and-bonds), [hypergraphs](#sec-hypergraphs), and
+[edge cuts and bonds](#sec-edge-cuts-and-bonds), [hypergraphs](#sec-hypergraphs),
 [Kőnig's infinity lemma](#sec-koenig-infinity-lemma) for graphs, ordered
-sets, trees, and sequences of finite sets; in the sub-area 05Dxx Extremal combinatorics,
+sets, trees, and sequences of finite sets, and the [ends of infinite graphs](#sec-graph-ends); in the sub-area 05Dxx Extremal combinatorics,
 [Hindman's theorem](#sec-hindman-theorem) on finite sums and products,
 the [Hales–Jewett theorem](#sec-hales-jewett-theorem) with van der Waerden's theorem on arithmetic
 progressions, [Hall's marriage theorem](#sec-hall-marriage-theorem) with Rado's selection
@@ -111,7 +111,9 @@ applications to determinants and to set theory {cite:p}`Koenig1916`. The infinit
 passes from the finite to the infinite, appeared in a paper of 1926 {cite:p}`Koenig1926` and is
 the subject of one of 1927, which applies it to covering theorems, to the colouring of infinite
 maps, to lines of descent, and to games such as chess {cite:p}`Koenig1927`. Its history is told in
-[](#sec-koenig-infinity-lemma).
+[](#sec-koenig-infinity-lemma). Freudenthal studied the ends of countable, locally finite graphs in 1944
+{cite:p}`Freudenthal1944`, and Halin those of arbitrary graphs in 1964 {cite:p}`Halin1964`; more is said in
+[](#sec-graph-ends).
 
 Hall's marriage theorem was found by Philip Hall in 1935 for finitely many sets (Theorem 1 of
 {cite}`Hall1935`). In 1927 van der Waerden proved his theorem on arithmetic progressions

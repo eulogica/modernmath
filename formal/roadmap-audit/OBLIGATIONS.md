@@ -14,7 +14,8 @@ has 45 sub-areas, 274 roadmaps and 3,101 sections. Its written *Needs* still agr
 the source graph: 8,158 dependencies, none omitted, none to a later layer, and no cycle.
 Tau Ceti's reader finds the same 7,282 edges as ModernMath's. A1, B2 and the counts in
 D1 give the figures of that check. A2, A3 and B1 were unchanged, and the other items were
-not rechecked. A1, B1, C1 and C2 have since been closed.
+not rechecked. A1, B1, C1 and C2 have since been closed, and B2 was rechecked on
+24 December 2026.
 
 ## A. Layer ordering
 
@@ -121,7 +122,47 @@ sub-area now exports with its default name.
 **B2. Names already used in TauCetiRoadmap** (checkout `a47988c`): `BanachAlgebras` (in
 the Polish trial, and in the corpus), `LocallyCompactAbelianGroups` (a sub-area name)
 and `InfinitaryLogic` (in `Completed/`). `--tauceti-roadmap` reports them as problems
-(exit 1). *To close:* rename them before submission.
+(exit 1).
+
+*Rechecked on 24 December 2026*, on `main` at `0cf881d5` and TauCetiRoadmap at `d31479d`.
+The same three names are taken. `UnboundedOperators` is taken too, but all 17 statements of
+that entry are supplied, so the exporter leaves it out. The audit's advice was to rename
+all three before submission. A new name is the remedy only where the subject is new to Tau
+Ceti. Where it is not, a renamed roadmap would propose the same results twice.
+
+- `BanachAlgebras`: the same subject, so not to be renamed. Mathlib supplies eight of the
+  ten statements. The other two, on the maximal ideal space and the Gelfand transform, have
+  only `partial` links. Their non-unital case is a target of Tau Ceti's own `BanachAlgebras`
+  (§3.1). *To close:* link the two statements once Tau Ceti proves them.
+  The exporter then leaves the entry out. Until then every export that contains it reports
+  the name, the Polish trial with `--with-dependencies --strict` included.
+- `LocallyCompactAbelianGroups` is the default name of the sub-area 22Bxx, which exports
+  three entries.
+  - `PontryaginDuality`: the same subject, so not to be proposed. The dual group is in
+    Mathlib, and the duality theorem is a target of Tau Ceti's `VonNeumannAlgebras`
+    (§11.12), used by its `LocallyCompactAbelianGroups` (§1.1). None of the six statements
+    has a link yet.
+  - `CategoriesAbelianGroups`: new in part. Tau Ceti's roadmap does not treat these groups
+    as quasi-abelian categories, but its §1.6 (duality of exact sequences) and §2.3
+    (injectivity and projectivity) overlap the entry.
+  - `CircleGroup`: not compared statement by statement. Nine of its ten statements have
+    links to Mathlib, all but one of them `partial`. That an element of infinite order
+    generates a dense subgroup (`thm:circle-dense-subgroups`) is a case of Kronecker's
+    theorem, a target of Tau Ceti's `LocallyCompactAbelianGroups` (§3.3).
+
+  *To close:* when one of the last two entries is proposed, propose it as a sub-roadmap of
+  Tau Ceti's `LocallyCompactAbelianGroups`, or give 22Bxx a name of its own, in the table
+  `NAME` or with `--name`. Tau Ceti uses neither entry's name.
+- `InfinitaryLogic`: a different subject, so to be renamed. Tau Ceti's completed roadmap of
+  that name is on Scott analysis. Its other roadmaps have part of the entry as targets:
+  the invariant Borel classes and the embedding of Borel S∞-spaces
+  (`CountableStructureSpaces` and its Part II, §4.2), and fragments
+  (`InfinitaryModelExistence`, §1.2, which defines them differently from Gao, and which the
+  entry's roadmap should cite). No roadmap was found on the topology of a fragment, atomic
+  models, the Miller–Suzuki theorem or the characterisation of smooth isomorphism. *To
+  close:* give the entry another name. `InvariantBorelClasses`, from its title, is free. The
+  exporter takes an entry's name from its file, and has no table for entries as `NAME` is
+  for sub-areas.
 
 At the audit `CompactOperators` was one of them. `main` now holds an entry on compact
 operators in both functional analysis and operator theory, and the exporter separates two

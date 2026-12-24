@@ -18,8 +18,9 @@ the change was pushed to PR #243 as two commits (see "After the audit" below).
 | `TAUCETI-PIN.md` | Written after the audit: the axioms of the Tau Ceti declarations (C1) and their check at the Tau Ceti commit of TauCetiRoadmap (C2), declaration by declaration |
 
 The first four files are the audit's own, byte for byte, except that `OBLIGATIONS.md` now
-records a recheck on `main` and the closing of B1, and that its items C1 and C2 were brought
-up to date and closed on 21 December 2026 (`TAUCETI-PIN.md`).
+records a recheck on `main` and the closing of A1 and B1, that its items C1 and C2 were brought
+up to date and closed on 21 December 2026 (`TAUCETI-PIN.md`), and that B2 was rechecked on
+24 December 2026.
 
 ## What is in the archive only
 
@@ -125,4 +126,6 @@ is used in TauCetiRoadmap. And the Tau Ceti pin, `860c6c9` in ModernMath against
 `f98bd9c3c` in TauCetiRoadmap (C2): ModernMath now pins `f98bd9c3c` too
 (`TAUCETI-PIN.md`). Third, the entries with no section (A1): the exporter leaves them
 out, and its report lists them under `left_out`. The others remain open, among them the
-names already used in TauCetiRoadmap, such as BanachAlgebras (B2).
+names already used in TauCetiRoadmap (B2). Of these only InfinitaryLogic is a different
+subject and needs a new name. BanachAlgebras and the duality entry of
+LocallyCompactAbelianGroups treat what Tau Ceti has or plans.

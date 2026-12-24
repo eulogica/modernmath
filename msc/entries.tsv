@@ -87,6 +87,7 @@ stem	primary	secondary	note
 05-combinatorics/51-projective-planes	05B25	51E15 51A05	finite projective planes (51E15); configurations of points and lines (51A05)
 05-combinatorics/52-tiles-and-tilings	05B45	52C22	tilings in the discrete setting and the extension theorem (52C22)
 05-combinatorics/01-koenig-infinity-lemma	05C63	05C15 03E05 06A07	rays in infinite, locally finite graphs (05C63); colourings of countable graphs (05C15); trees of finite sequences (03E05); the version for ordered sets (06A07)
+05-combinatorics/56-ends-of-graphs	05C63	05C05 05C40	the ends of trees (05C05); the components outside a finite set of vertices (05C40)
 05-combinatorics/02-hindman-theorem	05D10	11B75 54D80 22A15	finite sums of integers (11B75); proof by idempotent ultrafilters (54D80, 22A15)
 05-combinatorics/03-hales-jewett-theorem	05D10	11B25 91A46	van der Waerden's theorem on arithmetic progressions (11B25); noughts and crosses in many dimensions (91A46)
 05-combinatorics/04-hall-marriage-theorem	05D15	05C70 05C15 05C63	matchings in bipartite graphs (05C70); the De Bruijn-Erdős theorem on colourings of infinite graphs (05C15, 05C63)
@@ -200,6 +201,9 @@ stem	primary	secondary	note
 20-group-theory/12-acylindrically-hyperbolic-groups	20F67	20F65 20E07	acylindrical hyperbolicity, hyperbolically embedded subgroups, malnormal embeddings
 20-group-theory/13-finitely-generated-groups	20F05	03E15 20F65 20F67 20E08 20F06	isomorphism, commensurability, virtual isomorphism and quasi-isometry under Borel reducibility
 20-group-theory/14-countable-abelian-groups	20K15	20K10 20K20 03E15	Ulm and Baer invariants, finite rank, Borel completeness
+20-group-theory/15-generators-and-relations	20F05	20E07 20F24	Schreier's lemma, finite presentability, groups with finitely many commutators
+20-group-theory/16-cayley-graphs	20F65	05C25 20F05	word length and word metrics, Cayley graphs, the Gromov product
+20-group-theory/17-growth-of-groups	20F69	20F65 20F05	growth functions, Fekete's lemma, exponential and polynomial growth
 22-topological-groups/01-topological-groups	22A05	54H11	
 22-topological-groups/02-subgroups-quotients-products	22A05	54H11	
 22-topological-groups/03-separation	22A05	54H11 54D10	
@@ -482,3 +486,4 @@ stem	primary	secondary	note
 57-manifolds-and-cell-complexes/01-covering-maps	57M10	54C10	local homeomorphisms and proper maps (54C10)
 57-manifolds-and-cell-complexes/02-covering-lifts	57M10	55Q05 55R05	homotopy groups (55Q05); lifting of homotopies in fibre spaces (55R05)
 57-manifolds-and-cell-complexes/03-deck-transformations	57M10	55Q52 57S30	fundamental groups of projective spaces (55Q52); discontinuous groups of transformations (57S30)
+57-manifolds-and-cell-complexes/04-relative-cw-complexes	57Q05	54B17 57M15	adjunction spaces (54B17); relations of low-dimensional topology with graph theory (57M15)

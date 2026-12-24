@@ -286,8 +286,9 @@ that a continuous function separates completely (Theorem 1, p. 421 of {cite}`Hew
 44A and p. 321 of {cite}`Willard1970`). He also showed that the theorem fails in its original
 form for every completely regular space that is not compact (Theorem 3, p. 423 of
 {cite}`Hewitt1947`; Exercise 3.2.K of {cite}`Engelking1989`). In 1959 de Branges gave a proof
-with measures and the Krein–Milman theorem, which is the one in Conway's book (Theorem V.8.1 of
-{cite}`Conway1985`; {cite}`deBranges1959`).
+with measures and the Krein–Milman theorem, for the complex-valued functions that vanish at
+infinity on a locally compact Hausdorff space (pp. 822–824 of {cite}`deBranges1959`). It is the
+one in Conway's book (Theorem V.8.1 of {cite}`Conway1985`).
 
 The page follows Bourbaki (Chapter X, §4 of {cite}`Bourbaki1989b`), Engelking (Section 3.2 of
 {cite}`Engelking1989`), and Rudin (Theorems 7.26 to 7.33 of {cite}`Rudin1976`). Kelley calls the
