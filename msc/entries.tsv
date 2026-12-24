@@ -305,6 +305,9 @@ stem	primary	secondary	note
 46-functional-analysis/84-finite-dimensional-inner-product-spaces	46C05	15A63 15B10	orthonormal bases, unitary and orthogonal matrices (15B10)
 46-functional-analysis/83-reproducing-kernels	46E22	46C05	
 46-functional-analysis/97-sobolev-spaces	46E35	46B50 35A23	Sobolev spaces of first order; the Rellich–Kondrachov theorem (46B50); the Poincaré inequality (35A23)
+46-functional-analysis/98-sobolev-inequalities	46E35	26D10 46B50	embeddings of Sobolev spaces into Lebesgue spaces; inequalities with derivatives (26D10); compact embeddings (46B50)
+46-functional-analysis/99-morrey-inequality	46E35	26B35 26D10	continuity of Sobolev functions; Hölder and Lipschitz functions (26B35); inequalities with derivatives (26D10)
+46-functional-analysis/100-trudinger-inequality	46E35	26D10 46E30 42B35	the borderline case of the embeddings; inequalities with derivatives (26D10); exponential integrability (46E30); bounded mean oscillation (42B35)
 46-functional-analysis/64-bilipschitz-derivatives	46G05	03E15 46T20	
 46-functional-analysis/21-banach-algebras	46H05	46J05 47A10	
 46-functional-analysis/22-cstar-algebras	46L05		
