@@ -41,8 +41,8 @@ Let $X$ be a topological space, $x\in X$, and $n\ge0$.
 \end{proposition}
 
 \begin{proof}
-\uses{thm:compact-open-curry, prop:subspace-maps, prop:locally-compact-r1, prop:continuous-composition, prop:product-continuity, prop:pasting, def:compact-open-topology, thm:compact-to-hausdorff, prop:quotient-universal, prop:compact-sets}
-(1) The map $g$ is continuous if and only if it is continuous as a map into the space of all continuous maps $[0,1]^n\to X$ with the compact-open topology (Proposition~\ref{prop:subspace-maps}(1)). The cube is a compact Hausdorff space, so it is locally compact (Proposition~\ref{prop:locally-compact-r1}), and the first assertion is Theorem~\ref{thm:compact-open-curry}(2). The second is the case in which $g$ is the identity map.
+\uses{thm:compact-open-curry, prop:subspace-maps, thm:heine-borel, prop:locally-compact-r1, prop:continuous-composition, prop:product-continuity, prop:pasting, def:compact-open-topology, thm:compact-to-hausdorff, prop:quotient-universal, prop:compact-sets}
+(1) The map $g$ is continuous if and only if it is continuous as a map into the space of all continuous maps $[0,1]^n\to X$ with the compact-open topology (Proposition~\ref{prop:subspace-maps}(1)). The cube is a compact Hausdorff space (Theorem~\ref{thm:heine-borel}(3)), so it is locally compact (Proposition~\ref{prop:locally-compact-r1}), and the first assertion is Theorem~\ref{thm:compact-open-curry}(2). The second is the case in which $g$ is the identity map.
 
 (2) By (1) it suffices that the maps $(\alpha,s)\mapsto f(\alpha(s))$ and $(\alpha,s)\mapsto\alpha(\varphi(s))$ are continuous. They are composites of continuous maps, since the evaluation map is continuous (Propositions~\ref{prop:continuous-composition} and~\ref{prop:product-continuity}).
 

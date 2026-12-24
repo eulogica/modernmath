@@ -42,7 +42,7 @@ Let $X$ be a topological space, $x\in X$, and $n\ge0$.
 :::
 
 :::{prf:proof}
-(1) The map $g$ is continuous if and only if it is continuous as a map into the space of all continuous maps $[0,1]^n\to X$ with the compact-open topology ({prf:ref}`prop-subspace-maps`(1)). The cube is a compact Hausdorff space, so it is locally compact ({prf:ref}`prop-locally-compact-r1`), and the first assertion is {prf:ref}`thm-compact-open-curry`(2). The second is the case in which $g$ is the identity map.
+(1) The map $g$ is continuous if and only if it is continuous as a map into the space of all continuous maps $[0,1]^n\to X$ with the compact-open topology ({prf:ref}`prop-subspace-maps`(1)). The cube is a compact Hausdorff space ({prf:ref}`thm-heine-borel`(3)), so it is locally compact ({prf:ref}`prop-locally-compact-r1`), and the first assertion is {prf:ref}`thm-compact-open-curry`(2). The second is the case in which $g$ is the identity map.
 
 (2) By (1) it suffices that the maps $(\alpha,s)\mapsto f(\alpha(s))$ and $(\alpha,s)\mapsto\alpha(\varphi(s))$ are continuous. They are composites of continuous maps, since the evaluation map is continuous ({prf:ref}`prop-continuous-composition` and {prf:ref}`prop-product-continuity`).
 
