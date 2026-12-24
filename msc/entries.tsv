@@ -304,7 +304,7 @@ stem	primary	secondary	note
 46-functional-analysis/20-hilbert-spaces	46C05		
 46-functional-analysis/84-finite-dimensional-inner-product-spaces	46C05	15A63 15B10	orthonormal bases, unitary and orthogonal matrices (15B10)
 46-functional-analysis/83-reproducing-kernels	46E22	46C05	
-46-functional-analysis/90-sobolev-spaces	46E35	46B50 35A23	Sobolev spaces of first order; the Rellich–Kondrachov theorem (46B50); the Poincaré inequality (35A23)
+46-functional-analysis/97-sobolev-spaces	46E35	46B50 35A23	Sobolev spaces of first order; the Rellich–Kondrachov theorem (46B50); the Poincaré inequality (35A23)
 46-functional-analysis/64-bilipschitz-derivatives	46G05	03E15 46T20	
 46-functional-analysis/21-banach-algebras	46H05	46J05 47A10	
 46-functional-analysis/22-cstar-algebras	46L05		
