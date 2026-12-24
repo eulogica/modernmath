@@ -138,20 +138,34 @@ from $f$ to a constant map, and as in the proof of {prf:ref}`prop-extension-over
 :::{prf:theorem} Coverings
 :label: thm-covering-homotopy
 
-Let $p\colon E\to B$ be a covering map, let $e\in E$, and let $b=p(e)$. Parts (i) and (ii) are given here without proof.
+Let $p\colon E\to B$ be a covering map, let $e\in E$, and let $b=p(e)$.
 
 1. For every path $\gamma\colon[0,1]\to B$ with $\gamma(0)=b$ there is exactly one path $\tilde\gamma\colon[0,1]\to E$ with
    $\tilde\gamma(0)=e$ and $p\circ\tilde\gamma=\gamma$. If two paths in $B$ that start at $b$ are homotopic relative to $\{0,1\}$, the
    corresponding paths in $E$ have the same end point.
 2. The homomorphism $p_*\colon\pi_n(E,e)\to\pi_n(B,b)$ is injective for $n=1$ and bijective for $n\geq2$. If $E$ is path-connected and $p$ is
-   the projection onto the orbit space of a free action of a finite group $G$ on a Hausdorff space, then $p_*\pi_1(E,e)$ is a normal subgroup of
-   $\pi_1(B,b)$, and $\pi_1(B,b)/p_*\pi_1(E,e)$ is isomorphic to $G$.
+   the projection onto the orbit space of a free action of a finite group $G$ by homeomorphisms of a Hausdorff space, then $p_*\pi_1(E,e)$ is a normal
+   subgroup of $\pi_1(B,b)$, and $\pi_1(B,b)/p_*\pi_1(E,e)$ is isomorphic to $G$.
 3. If a finite group $G$ acts freely and by homeomorphisms on a Hausdorff space $E$, the projection $E\to E/G$ is a covering map.
 :::
 
 :::{prf:proof}
+Part (i) is {prf:ref}`thm-path-lifting`(1) and {prf:ref}`prop-lifts-of-homotopic-maps`(2). The first assertion of part (ii) is
+{prf:ref}`thm-covering-fundamental-group`(1) and (2).
 
-*Proof of (iii).* Let $x\in E$. The points $gx$ with $g\in G$ are distinct, so they have pairwise disjoint open neighbourhoods $U_g$. The set
+Now let $E$ be path-connected, let $p$ be the projection onto the orbit space of a free action of a finite group $G$ by homeomorphisms of $E$, and let
+$\pi=\pi_1(B,b)$. The fibre of $p$ over $b$ is the orbit of $e$. So for every $\alpha\in\pi$ there is exactly one element $\varphi(\alpha)$ of $G$ with
+$e\cdot\alpha=\varphi(\alpha)e$, where $e\cdot\alpha$ is defined as in {prf:ref}`def-monodromy`. If $\Gamma$ is a lift of a loop with the initial point
+$e$ and $g\in G$, then $g\Gamma$ is a lift of the same loop with the initial point $ge$. Therefore $(ge)\cdot\alpha=g(e\cdot\alpha)$ for every
+$\alpha\in\pi$, and
+$$
+e\cdot(\alpha\beta)=(e\cdot\alpha)\cdot\beta=(\varphi(\alpha)e)\cdot\beta=\varphi(\alpha)(e\cdot\beta)=\varphi(\alpha)\varphi(\beta)e\qquad(\alpha,\beta\in\pi)
+$$
+by {prf:ref}`thm-monodromy-functor`(1). So $\varphi$ is a homomorphism. It is surjective by {prf:ref}`thm-monodromy-functor`(3), because $E$ is path-connected.
+Its kernel is the stabiliser of $e$, which is $p_*\pi_1(E,e)$ ({prf:ref}`thm-covering-fundamental-group`(3)). This proves part (ii).
+
+For part (iii) let $x\in E$. The points $gx$ with $g\in G$ are distinct, so they have pairwise disjoint open neighbourhoods $U_g$
+({prf:ref}`prop-hausdorff-finite-sets`(1)). The set
 $U=\bigcap_{g\in G}g^{-1}U_g$ is an open neighbourhood of $x$ with $gU\subseteq U_g$ for every $g$, so its translates are pairwise disjoint. The
 projection $p$ is open, since $p^{-1}(p(V))=\bigcup_ggV$ for every open $V$. So $p(U)$ is open, its inverse image is the disjoint union of
 the open sets $gU$, and $p$ maps each of them homeomorphically onto $p(U)$.

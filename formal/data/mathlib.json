@@ -4611,6 +4611,14 @@
    "start": 770,
    "kind": "theorem"
   },
+  "Circle.isCoveringMap_exp": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Complex.Circle",
+   "line": 455,
+   "end": 455,
+   "start": 455,
+   "kind": "theorem"
+  },
   "Circle.isPathConnected_compl_singleton": {
    "file": "Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean",
    "module": "Mathlib.Analysis.SpecialFunctions.Complex.Circle",
@@ -4618,6 +4626,14 @@
    "end": 318,
    "start": 305,
    "kind": "lemma"
+  },
+  "Circle.isQuotientCoveringMap_zpow": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Complex.Circle",
+   "line": 498,
+   "end": 511,
+   "start": 498,
+   "kind": "theorem"
   },
   "Circle.not_isPreconnected_compl_pair": {
    "file": "Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean",
@@ -5431,6 +5447,30 @@
    "wikidata": [
     "Q192760"
    ]
+  },
+  "Complex.isCoveringMapOn_exp": {
+   "file": "Mathlib/Analysis/Complex/CoveringMap.lean",
+   "module": "Mathlib.Analysis.Complex.CoveringMap",
+   "line": 50,
+   "end": 51,
+   "start": 50,
+   "kind": "theorem"
+  },
+  "Complex.isCoveringMap_exp": {
+   "file": "Mathlib/Analysis/Complex/CoveringMap.lean",
+   "module": "Mathlib.Analysis.Complex.CoveringMap",
+   "line": 47,
+   "end": 48,
+   "start": 46,
+   "kind": "theorem"
+  },
+  "Complex.isQuotientCoveringMap_npow": {
+   "file": "Mathlib/Analysis/Complex/CoveringMap.lean",
+   "module": "Mathlib.Analysis.Complex.CoveringMap",
+   "line": 124,
+   "end": 126,
+   "start": 124,
+   "kind": "theorem"
   },
   "Complex.isometryOfOrthonormal": {
    "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
@@ -23899,6 +23939,22 @@
    "start": 543,
    "kind": "theorem"
   },
+  "IsClosedMap.isCoveringMapOn_of_isLocalHomeomorphOn": {
+   "file": "Mathlib/Topology/Covering/Basic.lean",
+   "module": "Mathlib.Topology.Covering.Basic",
+   "line": 561,
+   "end": 568,
+   "start": 558,
+   "kind": "theorem"
+  },
+  "IsClosedMap.isEvenlyCovered_of_openPartialHomeomorph": {
+   "file": "Mathlib/Topology/Covering/Basic.lean",
+   "module": "Mathlib.Topology.Covering.Basic",
+   "line": 512,
+   "end": 556,
+   "start": 509,
+   "kind": "theorem"
+  },
   "IsClosedMap.isQuotientMap": {
    "file": "Mathlib/Topology/Maps/Basic.lean",
    "module": "Mathlib.Topology.Maps.Basic",
@@ -24884,6 +24940,374 @@
    "start": 288,
    "kind": "def"
   },
+  "IsCoveringMap.coe_monodromy_mk": {
+   "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+   "module": "Mathlib.Topology.Homotopy.Lifting",
+   "line": 402,
+   "end": 405,
+   "start": 402,
+   "kind": "theorem"
+  },
+  "IsCoveringMap.comp_homeomorph": {
+   "file": "Mathlib/Topology/Covering/Basic.lean",
+   "module": "Mathlib.Topology.Covering.Basic",
+   "line": 391,
+   "end": 393,
+   "start": 391,
+   "kind": "theorem"
+  },
+  "IsCoveringMap.comp_subtypeVal_pathComponent_surjective": {
+   "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+   "module": "Mathlib.Topology.Homotopy.Lifting",
+   "line": 295,
+   "end": 305,
+   "start": 295,
+   "kind": "theorem"
+  },
+  "IsCoveringMap.const_of_comp": {
+   "file": "Mathlib/Topology/Covering/Basic.lean",
+   "module": "Mathlib.Topology.Covering.Basic",
+   "line": 374,
+   "end": 376,
+   "start": 374,
+   "kind": "theorem"
+  },
+  "IsCoveringMap.continuous": {
+   "file": "Mathlib/Topology/Covering/Basic.lean",
+   "module": "Mathlib.Topology.Covering.Basic",
+   "line": 339,
+   "end": 340,
+   "start": 339,
+   "kind": "theorem"
+  },
+  "IsCoveringMap.eq_liftHomotopy_iff": {
+   "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+   "module": "Mathlib.Topology.Homotopy.Lifting",
+   "line": 330,
+   "end": 336,
+   "start": 330,
+   "kind": "lemma"
+  },
+  "IsCoveringMap.eq_liftPath_iff": {
+   "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+   "module": "Mathlib.Topology.Homotopy.Lifting",
+   "line": 267,
+   "end": 272,
+   "start": 267,
+   "kind": "lemma"
+  },
+  "IsCoveringMap.eq_of_comp_eq": {
+   "file": "Mathlib/Topology/Covering/Basic.lean",
+   "module": "Mathlib.Topology.Covering.Basic",
+   "line": 370,
+   "end": 372,
+   "start": 369,
+   "kind": "theorem"
+  },
+  "IsCoveringMap.existsUnique_continuousMap_lifts": {
+   "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+   "module": "Mathlib.Topology.Homotopy.Lifting",
+   "line": 501,
+   "end": 515,
+   "start": 498,
+   "kind": "theorem"
+  },
+  "IsCoveringMap.existsUnique_continuousMap_lifts_of_range_le": {
+   "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+   "module": "Mathlib.Topology.Homotopy.Lifting",
+   "line": 522,
+   "end": 544,
+   "start": 518,
+   "kind": "theorem"
+  },
+  "IsCoveringMap.exists_path_lifts": {
+   "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+   "module": "Mathlib.Topology.Homotopy.Lifting",
+   "line": 220,
+   "end": 258,
+   "start": 219,
+   "kind": "theorem"
+  },
+  "IsCoveringMap.homeomorph_comp": {
+   "file": "Mathlib/Topology/Covering/Basic.lean",
+   "module": "Mathlib.Topology.Covering.Basic",
+   "line": 395,
+   "end": 397,
+   "start": 395,
+   "kind": "theorem"
+  },
+  "IsCoveringMap.homotopicRel_iff_comp": {
+   "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+   "module": "Mathlib.Topology.Homotopy.Lifting",
+   "line": 373,
+   "end": 376,
+   "start": 370,
+   "kind": "theorem"
+  },
+  "IsCoveringMap.homotopicRel_liftPath": {
+   "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+   "module": "Mathlib.Topology.Homotopy.Lifting",
+   "line": 378,
+   "end": 382,
+   "start": 378,
+   "kind": "theorem"
+  },
+  "IsCoveringMap.injective_path_homotopic_map": {
+   "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+   "module": "Mathlib.Topology.Homotopy.Lifting",
+   "line": 488,
+   "end": 496,
+   "start": 486,
+   "kind": "lemma"
+  },
+  "IsCoveringMap.isLocalHomeomorph": {
+   "file": "Mathlib/Topology/Covering/Basic.lean",
+   "module": "Mathlib.Topology.Covering.Basic",
+   "line": 342,
+   "end": 343,
+   "start": 342,
+   "kind": "theorem"
+  },
+  "IsCoveringMap.isOpenMap": {
+   "file": "Mathlib/Topology/Covering/Basic.lean",
+   "module": "Mathlib.Topology.Covering.Basic",
+   "line": 345,
+   "end": 346,
+   "start": 345,
+   "kind": "theorem"
+  },
+  "IsCoveringMap.isQuotientMap": {
+   "file": "Mathlib/Topology/Covering/Basic.lean",
+   "module": "Mathlib.Topology.Covering.Basic",
+   "line": 348,
+   "end": 349,
+   "start": 348,
+   "kind": "theorem"
+  },
+  "IsCoveringMap.isSeparatedMap": {
+   "file": "Mathlib/Topology/Covering/Basic.lean",
+   "module": "Mathlib.Topology.Covering.Basic",
+   "line": 351,
+   "end": 365,
+   "start": 351,
+   "kind": "theorem"
+  },
+  "IsCoveringMap.liftHomotopy": {
+   "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+   "module": "Mathlib.Topology.Homotopy.Lifting",
+   "line": 316,
+   "end": 322,
+   "start": 312,
+   "kind": "def"
+  },
+  "IsCoveringMap.liftHomotopy_lifts": {
+   "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+   "module": "Mathlib.Topology.Homotopy.Lifting",
+   "line": 324,
+   "end": 325,
+   "start": 324,
+   "kind": "lemma"
+  },
+  "IsCoveringMap.liftHomotopy_zero": {
+   "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+   "module": "Mathlib.Topology.Homotopy.Lifting",
+   "line": 327,
+   "end": 327,
+   "start": 327,
+   "kind": "lemma"
+  },
+  "IsCoveringMap.liftPath": {
+   "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+   "module": "Mathlib.Topology.Homotopy.Lifting",
+   "line": 261,
+   "end": 261,
+   "start": 260,
+   "kind": "def"
+  },
+  "IsCoveringMap.liftPath_apply_one_eq_of_homotopicRel": {
+   "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+   "module": "Mathlib.Topology.Homotopy.Lifting",
+   "line": 386,
+   "end": 390,
+   "start": 384,
+   "kind": "theorem"
+  },
+  "IsCoveringMap.liftPath_const": {
+   "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+   "module": "Mathlib.Topology.Homotopy.Lifting",
+   "line": 279,
+   "end": 280,
+   "start": 279,
+   "kind": "lemma"
+  },
+  "IsCoveringMap.liftPath_trans": {
+   "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+   "module": "Mathlib.Topology.Homotopy.Lifting",
+   "line": 282,
+   "end": 293,
+   "start": 282,
+   "kind": "lemma"
+  },
+  "IsCoveringMap.map_liftPathQuotient": {
+   "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+   "module": "Mathlib.Topology.Homotopy.Lifting",
+   "line": 428,
+   "end": 434,
+   "start": 428,
+   "kind": "theorem"
+  },
+  "IsCoveringMap.monodromy": {
+   "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+   "module": "Mathlib.Topology.Homotopy.Lifting",
+   "line": 395,
+   "end": 400,
+   "start": 392,
+   "kind": "def"
+  },
+  "IsCoveringMap.monodromyFunctor": {
+   "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+   "module": "Mathlib.Topology.Homotopy.Lifting",
+   "line": 476,
+   "end": 480,
+   "start": 474,
+   "kind": "def"
+  },
+  "IsCoveringMap.monodromyPerm": {
+   "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+   "module": "Mathlib.Topology.Homotopy.Lifting",
+   "line": 466,
+   "end": 468,
+   "start": 465,
+   "kind": "def"
+  },
+  "IsCoveringMap.monodromy_bijective": {
+   "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+   "module": "Mathlib.Topology.Homotopy.Lifting",
+   "line": 482,
+   "end": 484,
+   "start": 482,
+   "kind": "theorem"
+  },
+  "IsCoveringMap.monodromy_eq_of_map_eq": {
+   "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+   "module": "Mathlib.Topology.Homotopy.Lifting",
+   "line": 442,
+   "end": 447,
+   "start": 442,
+   "kind": "theorem"
+  },
+  "IsCoveringMap.monodromy_map": {
+   "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+   "module": "Mathlib.Topology.Homotopy.Lifting",
+   "line": 436,
+   "end": 439,
+   "start": 436,
+   "kind": "theorem"
+  },
+  "IsCoveringMap.monodromy_refl": {
+   "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+   "module": "Mathlib.Topology.Homotopy.Lifting",
+   "line": 449,
+   "end": 450,
+   "start": 449,
+   "kind": "theorem"
+  },
+  "IsCoveringMap.monodromy_trans_apply": {
+   "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+   "module": "Mathlib.Topology.Homotopy.Lifting",
+   "line": 452,
+   "end": 456,
+   "start": 452,
+   "kind": "theorem"
+  },
+  "IsCoveringMap.of_discreteTopology": {
+   "file": "Mathlib/Topology/Covering/Basic.lean",
+   "module": "Mathlib.Topology.Covering.Basic",
+   "line": 316,
+   "end": 322,
+   "start": 316,
+   "kind": "theorem"
+  },
+  "IsCoveringMap.restrictPreimage": {
+   "file": "Mathlib/Topology/Covering/Basic.lean",
+   "module": "Mathlib.Topology.Covering.Basic",
+   "line": 387,
+   "end": 389,
+   "start": 387,
+   "kind": "theorem"
+  },
+  "IsCoveringMapOn": {
+   "file": "Mathlib/Topology/Covering/Basic.lean",
+   "module": "Mathlib.Topology.Covering.Basic",
+   "line": 200,
+   "end": 201,
+   "start": 198,
+   "kind": "def"
+  },
+  "IsCoveringMapOn.comp_homeomorph": {
+   "file": "Mathlib/Topology/Covering/Basic.lean",
+   "module": "Mathlib.Topology.Covering.Basic",
+   "line": 268,
+   "end": 270,
+   "start": 268,
+   "kind": "theorem"
+  },
+  "IsCoveringMapOn.existsUnique_continuousMap_lifts": {
+   "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+   "module": "Mathlib.Topology.Homotopy.Lifting",
+   "line": 559,
+   "end": 577,
+   "start": 550,
+   "kind": "theorem"
+  },
+  "IsCoveringMapOn.homeomorph_comp": {
+   "file": "Mathlib/Topology/Covering/Basic.lean",
+   "module": "Mathlib.Topology.Covering.Basic",
+   "line": 277,
+   "end": 279,
+   "start": 277,
+   "kind": "theorem"
+  },
+  "IsCoveringMapOn.isCoveringMap_restrictPreimage": {
+   "file": "Mathlib/Topology/Covering/Basic.lean",
+   "module": "Mathlib.Topology.Covering.Basic",
+   "line": 301,
+   "end": 303,
+   "start": 301,
+   "kind": "theorem"
+  },
+  "IsCoveringMapOn.isLocalHomeomorphOn": {
+   "file": "Mathlib/Topology/Covering/Basic.lean",
+   "module": "Mathlib.Topology.Covering.Basic",
+   "line": 238,
+   "end": 262,
+   "start": 238,
+   "kind": "theorem"
+  },
+  "IsCoveringMapOn.of_isCoveringMap_restrictPreimage": {
+   "file": "Mathlib/Topology/Covering/Basic.lean",
+   "module": "Mathlib.Topology.Covering.Basic",
+   "line": 305,
+   "end": 307,
+   "start": 305,
+   "kind": "theorem"
+  },
+  "IsCoveringMapOn.of_isLocalHomeomorphOn": {
+   "file": "Mathlib/Topology/Covering/Basic.lean",
+   "module": "Mathlib.Topology.Covering.Basic",
+   "line": 591,
+   "end": 598,
+   "start": 584,
+   "kind": "theorem"
+  },
+  "IsCoveringMapOn.restrictPreimage": {
+   "file": "Mathlib/Topology/Covering/Basic.lean",
+   "module": "Mathlib.Topology.Covering.Basic",
+   "line": 264,
+   "end": 266,
+   "start": 264,
+   "kind": "theorem"
+  },
   "IsDenseEmbedding": {
    "file": "Mathlib/Topology/DenseEmbedding.lean",
    "module": "Mathlib.Topology.DenseEmbedding",
@@ -25130,6 +25554,46 @@
    "line": 565,
    "end": 568,
    "start": 564,
+   "kind": "theorem"
+  },
+  "IsEvenlyCovered": {
+   "file": "Mathlib/Topology/Covering/Basic.lean",
+   "module": "Mathlib.Topology.Covering.Basic",
+   "line": 39,
+   "end": 41,
+   "start": 33,
+   "kind": "def"
+  },
+  "IsEvenlyCovered.discreteTopology_fiber": {
+   "file": "Mathlib/Topology/Covering/Basic.lean",
+   "module": "Mathlib.Topology.Covering.Basic",
+   "line": 59,
+   "end": 60,
+   "start": 59,
+   "kind": "theorem"
+  },
+  "IsEvenlyCovered.fiberHomeomorph": {
+   "file": "Mathlib/Topology/Covering/Basic.lean",
+   "module": "Mathlib.Topology.Covering.Basic",
+   "line": 48,
+   "end": 57,
+   "start": 47,
+   "kind": "def"
+  },
+  "IsEvenlyCovered.of_trivialization": {
+   "file": "Mathlib/Topology/Covering/Basic.lean",
+   "module": "Mathlib.Topology.Covering.Basic",
+   "line": 119,
+   "end": 132,
+   "start": 119,
+   "kind": "theorem"
+  },
+  "IsEvenlyCovered.to_isEvenlyCovered_preimage": {
+   "file": "Mathlib/Topology/Covering/Basic.lean",
+   "module": "Mathlib.Topology.Covering.Basic",
+   "line": 115,
+   "end": 117,
+   "start": 115,
    "kind": "theorem"
   },
   "IsGenericPoint": {
@@ -25675,6 +26139,14 @@
    "start": 234,
    "kind": "theorem"
   },
+  "IsLocalHomeomorph.continuous_lift": {
+   "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+   "module": "Mathlib.Topology.Homotopy.Lifting",
+   "line": 126,
+   "end": 135,
+   "start": 126,
+   "kind": "theorem"
+  },
   "IsLocalHomeomorph.discreteTopology_iff_of_surjective": {
    "file": "Mathlib/Topology/IsLocalHomeomorph.lean",
    "module": "Mathlib.Topology.IsLocalHomeomorph",
@@ -25689,6 +26161,22 @@
    "line": 197,
    "end": 200,
    "start": 197,
+   "kind": "theorem"
+  },
+  "IsLocalHomeomorph.existsUnique_continuousMap_lifts": {
+   "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+   "module": "Mathlib.Topology.Homotopy.Lifting",
+   "line": 171,
+   "end": 207,
+   "start": 166,
+   "kind": "theorem"
+  },
+  "IsLocalHomeomorph.exists_lift_nhds": {
+   "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+   "module": "Mathlib.Topology.Homotopy.Lifting",
+   "line": 47,
+   "end": 121,
+   "start": 39,
    "kind": "theorem"
   },
   "IsLocalHomeomorph.isLocallyInjective": {
@@ -25745,6 +26233,14 @@
    "line": 213,
    "end": 216,
    "start": 210,
+   "kind": "theorem"
+  },
+  "IsLocalHomeomorph.monodromy_theorem": {
+   "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+   "module": "Mathlib.Topology.Homotopy.Lifting",
+   "line": 153,
+   "end": 162,
+   "start": 137,
    "kind": "theorem"
   },
   "IsLocalHomeomorph.of_comp": {
@@ -27157,6 +27653,22 @@
    "start": 36,
    "kind": "def"
   },
+  "IsQuotientCoveringMap.fundamentalGroupToMulOpposite": {
+   "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+   "module": "Mathlib.Topology.Homotopy.Lifting",
+   "line": 650,
+   "end": 660,
+   "start": 646,
+   "kind": "def"
+  },
+  "IsQuotientCoveringMap.fundamentalGroupToMulOpposite_surjective": {
+   "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+   "module": "Mathlib.Topology.Homotopy.Lifting",
+   "line": 716,
+   "end": 731,
+   "start": 716,
+   "kind": "theorem"
+  },
   "IsQuotientCoveringMap.isCoveringMap": {
    "file": "Mathlib/Topology/Covering/Quotient.lean",
    "module": "Mathlib.Topology.Covering.Quotient",
@@ -27164,6 +27676,22 @@
    "end": 237,
    "start": 226,
    "kind": "lemma"
+  },
+  "IsQuotientCoveringMap.ker_fundamentalGroupToMulOpposite": {
+   "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+   "module": "Mathlib.Topology.Homotopy.Lifting",
+   "line": 712,
+   "end": 714,
+   "start": 712,
+   "kind": "theorem"
+  },
+  "IsQuotientCoveringMap.ker_monodromyPerm": {
+   "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+   "module": "Mathlib.Topology.Homotopy.Lifting",
+   "line": 623,
+   "end": 634,
+   "start": 623,
+   "kind": "theorem"
   },
   "IsRegularCardinalOrder": {
    "file": "Mathlib/SetTheory/Cardinal/Cofinality/Enum.lean",
@@ -27582,6 +28110,22 @@
    "line": 115,
    "end": 119,
    "start": 115,
+   "kind": "theorem"
+  },
+  "IsSeparatedMap.const_of_comp": {
+   "file": "Mathlib/Topology/SeparatedMap.lean",
+   "module": "Mathlib.Topology.SeparatedMap",
+   "line": 215,
+   "end": 217,
+   "start": 215,
+   "kind": "theorem"
+  },
+  "IsSeparatedMap.eq_of_comp_eq": {
+   "file": "Mathlib/Topology/SeparatedMap.lean",
+   "module": "Mathlib.Topology.SeparatedMap",
+   "line": 202,
+   "end": 206,
+   "start": 200,
    "kind": "theorem"
   },
   "IsSeparatedMap.isClosed_eqLocus": {
@@ -44078,6 +44622,14 @@
    "end": 93,
    "start": 92,
    "kind": "def"
+  },
+  "Polynomial.isCoveringMapOn_eval": {
+   "file": "Mathlib/Analysis/Complex/CoveringMap.lean",
+   "module": "Mathlib.Analysis.Complex.CoveringMap",
+   "line": 61,
+   "end": 68,
+   "start": 61,
+   "kind": "theorem"
   },
   "PolynormableSpace": {
    "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
@@ -66832,6 +67384,38 @@
    "start": 86,
    "kind": "theorem"
   },
+  "isCoveringMapOn_npow": {
+   "file": "Mathlib/Analysis/Complex/CoveringMap.lean",
+   "module": "Mathlib.Analysis.Complex.CoveringMap",
+   "line": 70,
+   "end": 75,
+   "start": 70,
+   "kind": "theorem"
+  },
+  "isCoveringMapOn_zpow": {
+   "file": "Mathlib/Analysis/Complex/CoveringMap.lean",
+   "module": "Mathlib.Analysis.Complex.CoveringMap",
+   "line": 96,
+   "end": 104,
+   "start": 96,
+   "kind": "theorem"
+  },
+  "isCoveringMap_npow": {
+   "file": "Mathlib/Analysis/Complex/CoveringMap.lean",
+   "module": "Mathlib.Analysis.Complex.CoveringMap",
+   "line": 78,
+   "end": 84,
+   "start": 77,
+   "kind": "theorem"
+  },
+  "isCoveringMap_zpow": {
+   "file": "Mathlib/Analysis/Complex/CoveringMap.lean",
+   "module": "Mathlib.Analysis.Complex.CoveringMap",
+   "line": 87,
+   "end": 94,
+   "start": 86,
+   "kind": "theorem"
+  },
   "isDenseEmbedding_pure": {
    "file": "Mathlib/Topology/Compactification/StoneCech.lean",
    "module": "Mathlib.Topology.Compactification.StoneCech",
@@ -67154,6 +67738,14 @@
    "end": 204,
    "start": 197,
    "kind": "theorem"
+  },
+  "isLocalHomeomorph_iff_isCoveringMap": {
+   "file": "Mathlib/Topology/Covering/Basic.lean",
+   "module": "Mathlib.Topology.Covering.Basic",
+   "line": 604,
+   "end": 614,
+   "start": 603,
+   "kind": "lemma"
   },
   "isLocalHomeomorph_iff_isOpenEmbedding_restrict": {
    "file": "Mathlib/Topology/IsLocalHomeomorph.lean",
