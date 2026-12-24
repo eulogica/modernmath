@@ -1,19 +1,25 @@
 ---
-description: "Calculus of variations and optimal control; optimization, the area 49-XX of MSC2020 in ModernMath: its sub-areas and subjects, and the folders and files of Mathlib on them."
+description: "Calculus of variations and optimal control, the area 49-XX of MSC2020 in ModernMath: the direct method for the existence of minima, weak lower semicontinuity, integral functionals on Sobolev spaces, and variational inequalities."
 ---
 
 (sec-about-calculus-of-variations)=
 # Calculus of variations and optimal control; optimization
 
 This area of [ModernMath](#sec-modernmath) is the area 49-XX of MSC2020, the
-Mathematics Subject Classification. Permanent tags assigned in this area begin
+Mathematics Subject Classification. Its pages treat, in the
+sub-area 49Jxx Existence theories in calculus of variations and optimal control, [the direct method](#sec-direct-method), by which functionals on
+Banach spaces and integrals on Sobolev spaces are shown to have minima, and [variational inequalities](#sec-variational-inequalities), the
+conditions that the minima satisfy. Permanent tags assigned in this area begin
 with Z9.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/49-XX/) shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed at the foot of the page.
+with its sub-areas and subjects. The functions among which one
+minimises belong to [Sobolev spaces](#sec-sobolev-spaces), in the area of functional analysis, and the results are applied to
+elliptic equations in [](#sec-dirichlet-problem), in the area of partial differential equations.
+
+**Conventions.** Vector spaces are real, and functionals may take the value $\infty$, but not the value $-\infty$.
 
 ```{toctree}
 :maxdepth: 1
@@ -21,6 +27,13 @@ subjects are listed at the foot of the page.
 
 [0-9]*
 ```
+
+% history
+
+The existence of minima was first studied for Dirichlet's principle, which Hilbert proved for potential functions on Riemann surfaces in a memoir of 1901,
+reprinted in 1904 {cite:p}`Hilbert1904`. Tonelli based the calculus of variations for functions of one variable on the semicontinuity of the integrals
+{cite:p}`Tonelli1934`. Stampacchia's theorem on variational inequalities, which he applied to elliptic equations in 1965 {cite:p}`Stampacchia1965`, was the starting point
+of the theory of these inequalities according to Brezis {cite:p}`Brezis2011`. Each page gives its own history.
 
 % formalisation-note
 
