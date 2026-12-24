@@ -168,7 +168,12 @@ jobs:
           python3 tools/light_pages.py "$GITHUB_WORKSPACE/_site"
           rm -rf _build
 
+      # The step takes 30 to 45 minutes. On 24 December 2026 it hung on main for two hours
+      # without output, and no newer build of main can start before the running one ends.
+      # With the limit such a build fails and the next one starts; without one, GitHub
+      # stops a build only after six hours.
       - name: Build LaTeX version (website and PDF) at /latex/
+        timeout-minutes: 75
         run: ./latex/build.sh "$PWD/_site/latex"
 
       - name: Forward the addresses of the former wikis
