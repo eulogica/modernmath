@@ -371,6 +371,14 @@
    "start": 50,
    "kind": "theorem"
   },
+  "LipschitzWith.isLipschitzDomainWith_normalEpigraph": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Epigraph.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Epigraph",
+   "line": 43,
+   "end": 68,
+   "start": 42,
+   "kind": "theorem"
+  },
   "MeasurableSet.exists_nat_bool_injection_of_not_countable": {
    "file": "TauCeti/MeasureTheory/Constructions/Polish/Perfect.lean",
    "module": "TauCeti.MeasureTheory.Constructions.Polish.Perfect",
@@ -489,6 +497,134 @@
    "line": 60,
    "end": 73,
    "start": 57,
+   "kind": "theorem"
+  },
+  "Set.IsLipschitzChart": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Basic",
+   "line": 204,
+   "end": 214,
+   "start": 200,
+   "kind": "structure"
+  },
+  "Set.IsLipschitzChart.exists_ball_subset_inter_ball": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/MeasureDensity.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.MeasureDensity",
+   "line": 115,
+   "end": 156,
+   "start": 111,
+   "kind": "theorem"
+  },
+  "Set.IsLipschitzChart.image_frontier_inter_normalCylinder": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Basic",
+   "line": 239,
+   "end": 243,
+   "start": 238,
+   "kind": "theorem"
+  },
+  "Set.IsLipschitzChartWith.lintegral_frontier_inter_eq": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/SurfaceMeasure.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.SurfaceMeasure",
+   "line": 338,
+   "end": 348,
+   "start": 335,
+   "kind": "theorem"
+  },
+  "Set.IsLipschitzDomain": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Basic",
+   "line": 441,
+   "end": 443,
+   "start": 437,
+   "kind": "def"
+  },
+  "Set.IsLipschitzDomain.compl_closure": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Basic",
+   "line": 490,
+   "end": 494,
+   "start": 489,
+   "kind": "theorem"
+  },
+  "Set.IsLipschitzDomain.euclideanHausdorffMeasure_frontier_inter_lt_top": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/SurfaceMeasure.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.SurfaceMeasure",
+   "line": 266,
+   "end": 286,
+   "start": 263,
+   "kind": "theorem"
+  },
+  "Set.IsLipschitzDomain.euclideanHausdorffMeasure_frontier_inter_ne_zero": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/SurfaceMeasure.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.SurfaceMeasure",
+   "line": 364,
+   "end": 376,
+   "start": 360,
+   "kind": "theorem"
+  },
+  "Set.IsLipschitzDomain.euclideanHausdorffMeasure_frontier_lt_top": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/SurfaceMeasure.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.SurfaceMeasure",
+   "line": 290,
+   "end": 302,
+   "start": 288,
+   "kind": "theorem"
+  },
+  "Set.IsLipschitzDomain.exists_finite_cover": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Basic",
+   "line": 520,
+   "end": 536,
+   "start": 518,
+   "kind": "theorem"
+  },
+  "Set.IsLipschitzDomain.exists_pos_mul_measure_ball_le_measure_ball_inter": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/MeasureDensity.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.MeasureDensity",
+   "line": 242,
+   "end": 254,
+   "start": 238,
+   "kind": "theorem"
+  },
+  "Set.IsLipschitzDomain.exists_pos_mul_measure_ball_le_measure_ball_sdiff_closure": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/MeasureDensity.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.MeasureDensity",
+   "line": 274,
+   "end": 282,
+   "start": 270,
+   "kind": "theorem"
+  },
+  "Set.IsLipschitzDomain.finite_connectedComponents": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/ConnectedComponents.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.ConnectedComponents",
+   "line": 139,
+   "end": 142,
+   "start": 137,
+   "kind": "theorem"
+  },
+  "Set.IsLipschitzDomain.finite_connectedComponents_of_isBounded": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/ConnectedComponents.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.ConnectedComponents",
+   "line": 146,
+   "end": 148,
+   "start": 144,
+   "kind": "theorem"
+  },
+  "Set.IsLipschitzDomain.frontier_closure": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Basic",
+   "line": 515,
+   "end": 516,
+   "start": 514,
+   "kind": "theorem"
+  },
+  "Set.IsLipschitzDomain.interior_closure": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Basic",
+   "line": 497,
+   "end": 508,
+   "start": 496,
    "kind": "theorem"
   },
   "Set.smul_vaughtTransform": {
@@ -793,6 +929,14 @@
    "line": 193,
    "end": 201,
    "start": 191,
+   "kind": "theorem"
+  },
+  "TauCeti.HasWeakFDerivOn.contDiff_comp_of_lipschitzWith": {
+   "file": "TauCeti/Analysis/Sobolev/WeakDeriv/ChainRule.lean",
+   "module": "TauCeti.Analysis.Sobolev.WeakDeriv.ChainRule",
+   "line": 288,
+   "end": 292,
+   "start": 284,
    "kind": "theorem"
   },
   "TauCeti.HasWeakFDerivOn.fderiv_convolution_right": {
@@ -1179,6 +1323,14 @@
    "start": 193,
    "kind": "theorem"
   },
+  "TauCeti.W1p.compGraphFlatteningEquivL": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/Shear.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.Shear",
+   "line": 256,
+   "end": 261,
+   "start": 251,
+   "kind": "def"
+  },
   "TauCeti.W1p.const_notMem_w1p0Submodule": {
    "file": "TauCeti/Analysis/Sobolev/Poincare/W1p0.lean",
    "module": "TauCeti.Analysis.Sobolev.Poincare.W1p0",
@@ -1193,6 +1345,22 @@
    "line": 211,
    "end": 228,
    "start": 208,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.denseRange_restrictL_ofTestFunctionₗ_normalHalfSpace": {
+   "file": "TauCeti/Analysis/Sobolev/Trace/Extension.lean",
+   "module": "TauCeti.Analysis.Sobolev.Trace.Extension",
+   "line": 291,
+   "end": 295,
+   "start": 288,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.denseRange_restrictL_ofTestFunctionₗ_top_of_isLipschitzDomain": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Trace/Intrinsic.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Intrinsic",
+   "line": 268,
+   "end": 277,
+   "start": 264,
    "kind": "theorem"
   },
   "TauCeti.W1p.dist_preciseRepresentative_le_of_setIntegral_norm_gradient_le": {
@@ -1299,6 +1467,22 @@
    "start": 482,
    "kind": "theorem"
   },
+  "TauCeti.W1p.eq_frontierTraceOfIsLipschitzDomain": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Trace/Intrinsic.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Intrinsic",
+   "line": 357,
+   "end": 370,
+   "start": 354,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.exists_continuousOn_frontierTraceOfIsLipschitzDomain_ae_eq": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Morrey.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Morrey",
+   "line": 343,
+   "end": 352,
+   "start": 337,
+   "kind": "theorem"
+  },
   "TauCeti.W1p.exists_dist_preciseRepresentative_le": {
    "file": "TauCeti/Analysis/Sobolev/W1p/InteriorMorrey.lean",
    "module": "TauCeti.Analysis.Sobolev.W1p.InteriorMorrey",
@@ -1313,6 +1497,46 @@
    "line": 239,
    "end": 254,
    "start": 235,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.exists_eLpNorm_value_le_of_isLipschitzDomain": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/SobolevEmbedding.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.SobolevEmbedding",
+   "line": 224,
+   "end": 237,
+   "start": 219,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.exists_eLpNorm_value_le_of_subcritical_gain_of_isLipschitzDomain": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/SobolevEmbedding.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.SobolevEmbedding",
+   "line": 271,
+   "end": 279,
+   "start": 265,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.exists_eLpNorm_value_sub_setAverage_le_of_isLipschitzDomain": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/RellichKondrachov.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.RellichKondrachov",
+   "line": 190,
+   "end": 200,
+   "start": 184,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.exists_extensionL_of_isLipschitzDomain": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/GlobalExtension.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.GlobalExtension",
+   "line": 360,
+   "end": 382,
+   "start": 355,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.exists_forall_ae_eq_not_lipschitzOnWith_slitUnitDisc": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/SlitDisc.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.SlitDisc",
+   "line": 175,
+   "end": 191,
+   "start": 168,
    "kind": "theorem"
   },
   "TauCeti.W1p.exists_forall_holderOnWith_preciseRepresentative_of_isCompact": {
@@ -1331,6 +1555,14 @@
    "start": 312,
    "kind": "theorem"
   },
+  "TauCeti.W1p.exists_frontierTrace_of_isLipschitzDomain": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Trace/Intrinsic.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Intrinsic",
+   "line": 285,
+   "end": 300,
+   "start": 279,
+   "kind": "theorem"
+  },
   "TauCeti.W1p.exists_isCompactOperator_holder_of_isLipschitzDomain": {
    "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Morrey.lean",
    "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Morrey",
@@ -1345,6 +1577,38 @@
    "line": 236,
    "end": 257,
    "start": 230,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.exists_lipschitzWith_ae_eq_of_isLipschitzDomain": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Trace/Infinity.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Infinity",
+   "line": 465,
+   "end": 471,
+   "start": 461,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.exists_logLogTraceExample": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/LogLogTraceExample.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.LogLogTraceExample",
+   "line": 203,
+   "end": 214,
+   "start": 199,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.exists_morreyEmbeddingL_of_isLipschitzDomain": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Morrey.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Morrey",
+   "line": 298,
+   "end": 310,
+   "start": 292,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.exists_norm_value_le_mul_norm_gradient_of_mem_w1pVanishingOnSubmodule": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/BoundaryPart.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.BoundaryPart",
+   "line": 226,
+   "end": 245,
+   "start": 222,
    "kind": "theorem"
   },
   "TauCeti.W1p.exists_seq_norm_ofTestFunctionₗ_le_and_le_norm_testFunctionLp_sub_of_pairwise_disjoint": {
@@ -1385,6 +1649,110 @@
    "line": 67,
    "end": 81,
    "start": 64,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.extendByReflectionL": {
+   "file": "TauCeti/Analysis/Sobolev/Trace/Extension.lean",
+   "module": "TauCeti.Analysis.Sobolev.Trace.Extension",
+   "line": 202,
+   "end": 209,
+   "start": 197,
+   "kind": "def"
+  },
+  "TauCeti.W1p.extendByZeroₗᵢ_mem_w1pSubmodule_iff_halfSpaceTrace_eq_zero": {
+   "file": "TauCeti/Analysis/Sobolev/Trace/IntegrationByParts.lean",
+   "module": "TauCeti.Analysis.Sobolev.Trace.IntegrationByParts",
+   "line": 285,
+   "end": 293,
+   "start": 281,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.frontierTraceOfIsLipschitzDomain": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Trace/Intrinsic.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Intrinsic",
+   "line": 309,
+   "end": 313,
+   "start": 302,
+   "kind": "def"
+  },
+  "TauCeti.W1p.frontierTraceOfIsLipschitzDomain_ae_eq_of_continuousOn": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Trace/Intrinsic.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Intrinsic",
+   "line": 316,
+   "end": 322,
+   "start": 315,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.frontierTraceOfIsLipschitzDomain_ae_eq_of_value_ae_eq": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Trace/Exponent.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Exponent",
+   "line": 100,
+   "end": 108,
+   "start": 96,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.frontierTraceOfIsLipschitzDomain_ae_eq_zero_of_mem_w1pVanishingOnSubmodule": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/BoundaryPart.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.BoundaryPart",
+   "line": 475,
+   "end": 483,
+   "start": 469,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.frontierTraceOfIsLipschitzDomain_contDiffSMul_ae": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Trace/Intrinsic.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Intrinsic",
+   "line": 327,
+   "end": 338,
+   "start": 325,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.gradient_compGraphFlatteningEquivL_ae": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/Shear.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.Shear",
+   "line": 275,
+   "end": 289,
+   "start": 272,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.gradient_extendByReflectionL_ae": {
+   "file": "TauCeti/Analysis/Sobolev/Trace/Extension.lean",
+   "module": "TauCeti.Analysis.Sobolev.Trace.Extension",
+   "line": 259,
+   "end": 272,
+   "start": 256,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.gradient_localizeL_ae": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/Localization.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.Localization",
+   "line": 127,
+   "end": 136,
+   "start": 126,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.halfSpaceTrace": {
+   "file": "TauCeti/Analysis/Sobolev/Trace/Extension.lean",
+   "module": "TauCeti.Analysis.Sobolev.Trace.Extension",
+   "line": 330,
+   "end": 333,
+   "start": 327,
+   "kind": "def"
+  },
+  "TauCeti.W1p.halfSpaceTrace_restrictL": {
+   "file": "TauCeti/Analysis/Sobolev/Trace/Extension.lean",
+   "module": "TauCeti.Analysis.Sobolev.Trace.Extension",
+   "line": 382,
+   "end": 392,
+   "start": 379,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.hasWeakFDerivOn_comp": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/ChainRule.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.ChainRule",
+   "line": 277,
+   "end": 282,
+   "start": 273,
    "kind": "theorem"
   },
   "TauCeti.W1p.holderOnWith_preciseRepresentative_of_setIntegral_norm_gradient_le": {
@@ -1435,6 +1803,30 @@
    "start": 134,
    "kind": "def"
   },
+  "TauCeti.W1p.isCompactOperator_value_of_isLipschitzDomain": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/RellichKondrachov.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.RellichKondrachov",
+   "line": 159,
+   "end": 182,
+   "start": 154,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.ker_frontierTraceOfIsLipschitzDomain": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Trace/Intrinsic.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Intrinsic",
+   "line": 341,
+   "end": 345,
+   "start": 340,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.ker_halfSpaceTrace": {
+   "file": "TauCeti/Analysis/Sobolev/Trace/Kernel.lean",
+   "module": "TauCeti.Analysis.Sobolev.Trace.Kernel",
+   "line": 243,
+   "end": 248,
+   "start": 240,
+   "kind": "theorem"
+  },
   "TauCeti.W1p.lipschitzOnWith_preciseRepresentative_of_convex": {
    "file": "TauCeti/Analysis/Sobolev/W1p/Convex.lean",
    "module": "TauCeti.Analysis.Sobolev.W1p.Convex",
@@ -1459,12 +1851,36 @@
    "start": 226,
    "kind": "theorem"
   },
+  "TauCeti.W1p.localizeL": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/Localization.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.Localization",
+   "line": 92,
+   "end": 103,
+   "start": 89,
+   "kind": "def"
+  },
   "TauCeti.W1p.memBMO_value": {
    "file": "TauCeti/Analysis/Sobolev/W1p/BoundedMeanOscillation.lean",
    "module": "TauCeti.Analysis.Sobolev.W1p.BoundedMeanOscillation",
    "line": 212,
    "end": 230,
    "start": 206,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.mem_w1p0Submodule_iff_frontierTraceOfIsLipschitzDomain_eq_zero": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Trace/Intrinsic.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Intrinsic",
+   "line": 348,
+   "end": 352,
+   "start": 347,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.mem_w1p0Submodule_of_continuousOn_closure": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/VanishingBoundary.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.VanishingBoundary",
+   "line": 153,
+   "end": 168,
+   "start": 149,
    "kind": "theorem"
   },
   "TauCeti.W1p.mem_w1p0Submodule_of_isCompact": {
@@ -1475,6 +1891,14 @@
    "start": 148,
    "kind": "theorem"
   },
+  "TauCeti.W1p.mem_w1pVanishingOnSubmodule_iff_frontierTrace_ae_eq_zero_of_disjoint_closure": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/BoundaryPart.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.BoundaryPart",
+   "line": 372,
+   "end": 383,
+   "start": 367,
+   "kind": "theorem"
+  },
   "TauCeti.W1p.morreyEmbedding": {
    "file": "TauCeti/Analysis/Sobolev/W1p/HolderEmbedding.lean",
    "module": "TauCeti.Analysis.Sobolev.W1p.HolderEmbedding",
@@ -1482,6 +1906,14 @@
    "end": 183,
    "start": 177,
    "kind": "def"
+  },
+  "TauCeti.W1p.norm_compGraphFlatteningEquivL_le": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/Shear.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.Shear",
+   "line": 292,
+   "end": 297,
+   "start": 291,
+   "kind": "theorem"
   },
   "TauCeti.W1p.norm_intervalRepresentativeL_le": {
    "file": "TauCeti/Analysis/Sobolev/W1p/Interval/Representative.lean",
@@ -1531,6 +1963,46 @@
    "start": 101,
    "kind": "theorem"
   },
+  "TauCeti.W1p.opNorm_extendByReflectionL_le": {
+   "file": "TauCeti/Analysis/Sobolev/Trace/Extension.lean",
+   "module": "TauCeti.Analysis.Sobolev.Trace.Extension",
+   "line": 314,
+   "end": 316,
+   "start": 313,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.opNorm_halfSpaceTrace_le": {
+   "file": "TauCeti/Analysis/Sobolev/Trace/Extension.lean",
+   "module": "TauCeti.Analysis.Sobolev.Trace.Extension",
+   "line": 361,
+   "end": 363,
+   "start": 359,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.restrictL_extendByReflectionL": {
+   "file": "TauCeti/Analysis/Sobolev/Trace/Extension.lean",
+   "module": "TauCeti.Analysis.Sobolev.Trace.Extension",
+   "line": 275,
+   "end": 286,
+   "start": 274,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.setIntegral_directionalProductIntegrand_normalHalfSpace": {
+   "file": "TauCeti/Analysis/Sobolev/Trace/Green.lean",
+   "module": "TauCeti.Analysis.Sobolev.Trace.Green",
+   "line": 97,
+   "end": 149,
+   "start": 95,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.setIntegral_fderiv_mul_value_add_mul_inner_gradient": {
+   "file": "TauCeti/Analysis/Sobolev/Trace/IntegrationByParts.lean",
+   "module": "TauCeti.Analysis.Sobolev.Trace.IntegrationByParts",
+   "line": 169,
+   "end": 178,
+   "start": 160,
+   "kind": "theorem"
+  },
   "TauCeti.W1p.setLAverage_enorm_value_sub_setAverage_ball_le": {
    "file": "TauCeti/Analysis/Sobolev/W1p/BoundedMeanOscillation.lean",
    "module": "TauCeti.Analysis.Sobolev.W1p.BoundedMeanOscillation",
@@ -1547,6 +2019,14 @@
    "start": 434,
    "kind": "theorem"
   },
+  "TauCeti.W1p.sub_mem_w1p0Submodule_iff_eqOn_frontier_of_isLipschitzDomain": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Trace/Intrinsic.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Intrinsic",
+   "line": 378,
+   "end": 392,
+   "start": 372,
+   "kind": "theorem"
+  },
   "TauCeti.W1p.value_ae_eq_intervalRepresentativeL": {
    "file": "TauCeti/Analysis/Sobolev/W1p/Interval/Representative.lean",
    "module": "TauCeti.Analysis.Sobolev.W1p.Interval.Representative",
@@ -1561,6 +2041,30 @@
    "line": 199,
    "end": 203,
    "start": 198,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.value_compGraphFlatteningEquivL_ae": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/Shear.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.Shear",
+   "line": 264,
+   "end": 270,
+   "start": 263,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.value_extendByReflectionL_ae": {
+   "file": "TauCeti/Analysis/Sobolev/Trace/Extension.lean",
+   "module": "TauCeti.Analysis.Sobolev.Trace.Extension",
+   "line": 241,
+   "end": 254,
+   "start": 239,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.value_localizeL_ae": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/Localization.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.Localization",
+   "line": 116,
+   "end": 124,
+   "start": 115,
    "kind": "theorem"
   },
   "TauCeti.W1p0": {
@@ -1747,6 +2251,14 @@
    "start": 259,
    "kind": "theorem"
   },
+  "TauCeti.coe_w1pVanishingOnSubmodule": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/BoundaryPart.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.BoundaryPart",
+   "line": 133,
+   "end": 155,
+   "start": 131,
+   "kind": "theorem"
+  },
   "TauCeti.countable_infEquivAt_nat_iff_iso": {
    "file": "TauCeti/ModelTheory/BackAndForth/Karp.lean",
    "module": "TauCeti.ModelTheory.BackAndForth.Karp",
@@ -1915,12 +2427,36 @@
    "start": 61,
    "kind": "instance"
   },
+  "TauCeti.integral_hyperplane_norm_rpow_le_integral_halfSpace": {
+   "file": "TauCeti/Analysis/Sobolev/Trace/Hyperplane.lean",
+   "module": "TauCeti.Analysis.Sobolev.Trace.Hyperplane",
+   "line": 124,
+   "end": 156,
+   "start": 120,
+   "kind": "theorem"
+  },
+  "TauCeti.isBounded_roomsAndPassages": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/RoomsAndPassages.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Examples.RoomsAndPassages",
+   "line": 206,
+   "end": 208,
+   "start": 205,
+   "kind": "theorem"
+  },
   "TauCeti.isCompact_toWeakSpace_minimizers_of_isBounded": {
    "file": "TauCeti/Analysis/Variational/DirectMethod.lean",
    "module": "TauCeti.Analysis.Variational.DirectMethod",
    "line": 104,
    "end": 114,
    "start": 102,
+   "kind": "theorem"
+  },
+  "TauCeti.isConnected_roomsAndPassages": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/RoomsAndPassages.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Examples.RoomsAndPassages",
+   "line": 212,
+   "end": 235,
+   "start": 210,
    "kind": "theorem"
   },
   "TauCeti.isFredholm_iff_exists_isCompactOperator_comp_sub_one": {
@@ -1945,6 +2481,38 @@
    "line": 111,
    "end": 115,
    "start": 110,
+   "kind": "theorem"
+  },
+  "TauCeti.isLipschitzDomainWith_normalHalfSpace": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Epigraph.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Epigraph",
+   "line": 71,
+   "end": 77,
+   "start": 70,
+   "kind": "theorem"
+  },
+  "TauCeti.isLipschitzDomainWith_openUnitSquare": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/Planar.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Examples.Planar",
+   "line": 283,
+   "end": 307,
+   "start": 280,
+   "kind": "theorem"
+  },
+  "TauCeti.isLipschitzDomainWith_unitDisc": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/Disc.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Examples.Disc",
+   "line": 80,
+   "end": 82,
+   "start": 79,
+   "kind": "theorem"
+  },
+  "TauCeti.isLipschitzDomain_of_contDiffAt": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/ContDiff.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.ContDiff",
+   "line": 85,
+   "end": 96,
+   "start": 81,
    "kind": "theorem"
   },
   "TauCeti.lowerSemicontinuous_norm_rpow_comp_toWeakSpace_symm": {
@@ -2035,6 +2603,46 @@
    "start": 124,
    "kind": "theorem"
   },
+  "TauCeti.not_exists_eLpNorm_value_sub_setAverage_le_roomsAndPassages": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/RoomsAndPassages.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Examples.RoomsAndPassages",
+   "line": 695,
+   "end": 701,
+   "start": 690,
+   "kind": "theorem"
+  },
+  "TauCeti.not_exists_forall_exists_eLpNorm_value_sub_le_roomsAndPassages": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/RoomsAndPassages.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Examples.RoomsAndPassages",
+   "line": 677,
+   "end": 688,
+   "start": 671,
+   "kind": "theorem"
+  },
+  "TauCeti.not_isLipschitzDomain_roomsAndPassages": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/RoomsAndPassages.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Examples.RoomsAndPassages",
+   "line": 720,
+   "end": 725,
+   "start": 718,
+   "kind": "theorem"
+  },
+  "TauCeti.not_isLipschitzDomain_slitUnitDisc": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/Planar.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Examples.Planar",
+   "line": 514,
+   "end": 519,
+   "start": 513,
+   "kind": "theorem"
+  },
+  "TauCeti.not_isLipschitzDomain_sqrtAbsCusp": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/Planar.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Examples.Planar",
+   "line": 609,
+   "end": 613,
+   "start": 608,
+   "kind": "theorem"
+  },
   "TauCeti.not_isSmooth_eZero": {
    "file": "TauCeti/SetTheory/Descriptive/EZero.lean",
    "module": "TauCeti.SetTheory.Descriptive.EZero",
@@ -2066,6 +2674,14 @@
    "end": 82,
    "start": 76,
    "kind": "theorem"
+  },
+  "TauCeti.roomsAndPassages": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/RoomsAndPassages.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Examples.RoomsAndPassages",
+   "line": 111,
+   "end": 115,
+   "start": 106,
+   "kind": "def"
   },
   "TauCeti.scott_isomorphism": {
    "file": "TauCeti/ModelTheory/Scott/Isomorphism.lean",
@@ -2139,6 +2755,14 @@
    "start": 243,
    "kind": "def"
   },
+  "TauCeti.w1p0Submodule_le_w1pVanishingOnSubmodule": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/BoundaryPart.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.BoundaryPart",
+   "line": 294,
+   "end": 296,
+   "start": 291,
+   "kind": "theorem"
+  },
   "TauCeti.w1p0Submodule_top_eq_top": {
    "file": "TauCeti/Analysis/Sobolev/W1p/Density.lean",
    "module": "TauCeti.Analysis.Sobolev.W1p.Density",
@@ -2154,6 +2778,38 @@
    "end": 357,
    "start": 349,
    "kind": "def"
+  },
+  "TauCeti.w1pVanishingOnSubmodule": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/BoundaryPart.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.BoundaryPart",
+   "line": 125,
+   "end": 129,
+   "start": 120,
+   "kind": "def"
+  },
+  "TauCeti.w1pVanishingOnSubmodule_antitone": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/BoundaryPart.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.BoundaryPart",
+   "line": 239,
+   "end": 243,
+   "start": 237,
+   "kind": "theorem"
+  },
+  "TauCeti.w1pVanishingOnSubmodule_empty_of_isLipschitzDomain": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/BoundaryPart.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.BoundaryPart",
+   "line": 142,
+   "end": 149,
+   "start": 138,
+   "kind": "theorem"
+  },
+  "TauCeti.w1pVanishingOnSubmodule_frontier": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/BoundaryPart.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.BoundaryPart",
+   "line": 303,
+   "end": 325,
+   "start": 298,
+   "kind": "theorem"
   },
   "WeakDual.isCompact_polar_of_mem_nhds": {
    "file": "TauCeti/Analysis/LocallyConvex/WeakDual/BanachAlaoglu.lean",

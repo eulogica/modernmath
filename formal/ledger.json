@@ -89033,6 +89033,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SmoothPartitionOfUnity.exists_isSubordinate",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Manifold/PartitionOfUnity.lean",
+  "kind": "theorem",
+  "line": 559,
+  "labels": [
+   "lem:smooth-partition-of-unity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Specialization.isOpen_toEquiv_preimage",
   "source": "mathlib",
   "file": "Mathlib/Topology/Specialization.lean",
@@ -124835,6 +124848,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "LipschitzWith.isLipschitzDomainWith_normalEpigraph",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Epigraph.lean",
+  "kind": "theorem",
+  "line": 43,
+  "labels": [
+   "ex:lipschitz-domains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasurableSet.exists_nat_bool_injection_of_not_countable",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Constructions/Polish/Perfect.lean",
@@ -125024,6 +125050,214 @@
   "line": 60,
   "labels": [
    "thm:change-of-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.IsLipschitzChart",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Basic.lean",
+  "kind": "structure",
+  "line": 204,
+  "labels": [
+   "def:lipschitz-domain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.IsLipschitzChart.exists_ball_subset_inter_ball",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/MeasureDensity.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "prop:lipschitz-domain-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.IsLipschitzChart.image_frontier_inter_normalCylinder",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Basic.lean",
+  "kind": "theorem",
+  "line": 239,
+  "labels": [
+   "prop:lipschitz-domain-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.IsLipschitzChartWith.lintegral_frontier_inter_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/SurfaceMeasure.lean",
+  "kind": "theorem",
+  "line": 338,
+  "labels": [
+   "prop:surface-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.IsLipschitzDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Basic.lean",
+  "kind": "def",
+  "line": 441,
+  "labels": [
+   "def:lipschitz-domain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.IsLipschitzDomain.compl_closure",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Basic.lean",
+  "kind": "theorem",
+  "line": 490,
+  "labels": [
+   "prop:lipschitz-domain-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.IsLipschitzDomain.euclideanHausdorffMeasure_frontier_inter_lt_top",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/SurfaceMeasure.lean",
+  "kind": "theorem",
+  "line": 266,
+  "labels": [
+   "prop:surface-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.IsLipschitzDomain.euclideanHausdorffMeasure_frontier_inter_ne_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/SurfaceMeasure.lean",
+  "kind": "theorem",
+  "line": 364,
+  "labels": [
+   "prop:surface-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.IsLipschitzDomain.euclideanHausdorffMeasure_frontier_lt_top",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/SurfaceMeasure.lean",
+  "kind": "theorem",
+  "line": 290,
+  "labels": [
+   "def:surface-measure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.IsLipschitzDomain.exists_finite_cover",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Basic.lean",
+  "kind": "theorem",
+  "line": 520,
+  "labels": [
+   "prop:lipschitz-domain-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.IsLipschitzDomain.exists_pos_mul_measure_ball_le_measure_ball_inter",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/MeasureDensity.lean",
+  "kind": "theorem",
+  "line": 242,
+  "labels": [
+   "prop:lipschitz-domain-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.IsLipschitzDomain.exists_pos_mul_measure_ball_le_measure_ball_sdiff_closure",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/MeasureDensity.lean",
+  "kind": "theorem",
+  "line": 274,
+  "labels": [
+   "prop:lipschitz-domain-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.IsLipschitzDomain.finite_connectedComponents",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/ConnectedComponents.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "prop:lipschitz-domain-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.IsLipschitzDomain.finite_connectedComponents_of_isBounded",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/ConnectedComponents.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "prop:lipschitz-domain-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.IsLipschitzDomain.frontier_closure",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Basic.lean",
+  "kind": "theorem",
+  "line": 515,
+  "labels": [
+   "prop:lipschitz-domain-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.IsLipschitzDomain.interior_closure",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Basic.lean",
+  "kind": "theorem",
+  "line": 497,
+  "labels": [
+   "prop:lipschitz-domain-properties"
   ],
   "sha256": null,
   "group": 2,
@@ -125521,6 +125755,19 @@
   "line": 193,
   "labels": [
    "prop:weak-derivative-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HasWeakFDerivOn.contDiff_comp_of_lipschitzWith",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/WeakDeriv/ChainRule.lean",
+  "kind": "theorem",
+  "line": 288,
+  "labels": [
+   "lem:weak-chain-rule"
   ],
   "sha256": null,
   "group": 2,
@@ -126153,6 +126400,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.W1p.compGraphFlatteningEquivL",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/W1p/Shear.lean",
+  "kind": "def",
+  "line": 256,
+  "labels": [
+   "lem:graph-flattening"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.W1p.const_notMem_w1p0Submodule",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/Poincare/W1p0.lean",
@@ -126173,6 +126433,32 @@
   "line": 211,
   "labels": [
    "thm:morrey-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.denseRange_restrictL_ofTestFunctionₗ_normalHalfSpace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/Trace/Extension.lean",
+  "kind": "theorem",
+  "line": 291,
+  "labels": [
+   "thm:half-space-trace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.denseRange_restrictL_ofTestFunctionₗ_top_of_isLipschitzDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Trace/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 268,
+  "labels": [
+   "cor:density-smooth-functions-lipschitz"
   ],
   "sha256": null,
   "group": 2,
@@ -126348,6 +126634,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.W1p.eq_frontierTraceOfIsLipschitzDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Trace/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 357,
+  "labels": [
+   "thm:trace-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.exists_continuousOn_frontierTraceOfIsLipschitzDomain_ae_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Morrey.lean",
+  "kind": "theorem",
+  "line": 343,
+  "labels": [
+   "prop:trace-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.W1p.exists_dist_preciseRepresentative_le",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/W1p/InteriorMorrey.lean",
@@ -126368,6 +126680,71 @@
   "line": 239,
   "labels": [
    "cor:sobolev-embeddings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.exists_eLpNorm_value_le_of_isLipschitzDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/SobolevEmbedding.lean",
+  "kind": "theorem",
+  "line": 224,
+  "labels": [
+   "thm:sobolev-embeddings-lipschitz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.exists_eLpNorm_value_le_of_subcritical_gain_of_isLipschitzDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/SobolevEmbedding.lean",
+  "kind": "theorem",
+  "line": 271,
+  "labels": [
+   "thm:sobolev-embeddings-lipschitz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.exists_eLpNorm_value_sub_setAverage_le_of_isLipschitzDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/RellichKondrachov.lean",
+  "kind": "theorem",
+  "line": 190,
+  "labels": [
+   "thm:poincare-wirtinger-lipschitz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.exists_extensionL_of_isLipschitzDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/GlobalExtension.lean",
+  "kind": "theorem",
+  "line": 360,
+  "labels": [
+   "thm:sobolev-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.exists_forall_ae_eq_not_lipschitzOnWith_slitUnitDisc",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/W1p/SlitDisc.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [
+   "ex:not-lipschitz-domains"
   ],
   "sha256": null,
   "group": 2,
@@ -126400,13 +126777,27 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.W1p.exists_frontierTrace_of_isLipschitzDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Trace/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 285,
+  "labels": [
+   "thm:trace-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.W1p.exists_isCompactOperator_holder_of_isLipschitzDomain",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Morrey.lean",
   "kind": "theorem",
   "line": 316,
   "labels": [
-   "cor:morrey-compact-embedding"
+   "cor:morrey-compact-embedding",
+   "thm:rellich-kondrachov-lipschitz"
   ],
   "sha256": null,
   "group": 2,
@@ -126419,7 +126810,60 @@
   "kind": "theorem",
   "line": 236,
   "labels": [
+   "thm:rellich-kondrachov-lipschitz",
    "thm:sobolev-compact-embeddings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.exists_lipschitzWith_ae_eq_of_isLipschitzDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Trace/Infinity.lean",
+  "kind": "theorem",
+  "line": 465,
+  "labels": [
+   "thm:sobolev-embeddings-lipschitz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.exists_logLogTraceExample",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/W1p/LogLogTraceExample.lean",
+  "kind": "theorem",
+  "line": 203,
+  "labels": [
+   "ex:trace-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.exists_morreyEmbeddingL_of_isLipschitzDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Morrey.lean",
+  "kind": "theorem",
+  "line": 298,
+  "labels": [
+   "thm:sobolev-embeddings-lipschitz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.exists_norm_value_le_mul_norm_gradient_of_mem_w1pVanishingOnSubmodule",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/BoundaryPart.lean",
+  "kind": "theorem",
+  "line": 226,
+  "labels": [
+   "thm:poincare-friedrichs-inequality"
   ],
   "sha256": null,
   "group": 2,
@@ -126485,6 +126929,176 @@
   "line": 67,
   "labels": [
    "thm:sobolev-lipschitz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.extendByReflectionL",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/Trace/Extension.lean",
+  "kind": "def",
+  "line": 202,
+  "labels": [
+   "lem:reflection-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.extendByZeroₗᵢ_mem_w1pSubmodule_iff_halfSpaceTrace_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/Trace/IntegrationByParts.lean",
+  "kind": "theorem",
+  "line": 285,
+  "labels": [
+   "prop:half-space-trace-kernel",
+   "prop:zero-extension-lipschitz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.frontierTraceOfIsLipschitzDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Trace/Intrinsic.lean",
+  "kind": "def",
+  "line": 309,
+  "labels": [
+   "thm:trace-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.frontierTraceOfIsLipschitzDomain_ae_eq_of_continuousOn",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Trace/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 316,
+  "labels": [
+   "prop:trace-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.frontierTraceOfIsLipschitzDomain_ae_eq_of_value_ae_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Trace/Exponent.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "prop:trace-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.frontierTraceOfIsLipschitzDomain_ae_eq_zero_of_mem_w1pVanishingOnSubmodule",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/BoundaryPart.lean",
+  "kind": "theorem",
+  "line": 475,
+  "labels": [
+   "prop:sobolev-partial-boundary"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.frontierTraceOfIsLipschitzDomain_contDiffSMul_ae",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Trace/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 327,
+  "labels": [
+   "prop:trace-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.gradient_compGraphFlatteningEquivL_ae",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/W1p/Shear.lean",
+  "kind": "theorem",
+  "line": 275,
+  "labels": [
+   "lem:graph-flattening"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.gradient_extendByReflectionL_ae",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/Trace/Extension.lean",
+  "kind": "theorem",
+  "line": 259,
+  "labels": [
+   "lem:reflection-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.gradient_localizeL_ae",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/W1p/Localization.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "lem:local-extension-by-zero"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.halfSpaceTrace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/Trace/Extension.lean",
+  "kind": "def",
+  "line": 330,
+  "labels": [
+   "thm:half-space-trace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.halfSpaceTrace_restrictL",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/Trace/Extension.lean",
+  "kind": "theorem",
+  "line": 382,
+  "labels": [
+   "thm:half-space-trace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.hasWeakFDerivOn_comp",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/W1p/ChainRule.lean",
+  "kind": "theorem",
+  "line": 277,
+  "labels": [
+   "lem:weak-chain-rule"
   ],
   "sha256": null,
   "group": 2,
@@ -126569,6 +127183,46 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.W1p.isCompactOperator_value_of_isLipschitzDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/RellichKondrachov.lean",
+  "kind": "theorem",
+  "line": 159,
+  "labels": [
+   "thm:rellich-kondrachov-lipschitz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.ker_frontierTraceOfIsLipschitzDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Trace/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 341,
+  "labels": [
+   "thm:trace-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.ker_halfSpaceTrace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/Trace/Kernel.lean",
+  "kind": "theorem",
+  "line": 243,
+  "labels": [
+   "prop:half-space-trace-kernel",
+   "prop:zero-extension-lipschitz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.W1p.lipschitzOnWith_preciseRepresentative_of_convex",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/W1p/Convex.lean",
@@ -126608,6 +127262,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.W1p.localizeL",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/W1p/Localization.lean",
+  "kind": "def",
+  "line": 92,
+  "labels": [
+   "lem:local-extension-by-zero"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.W1p.memBMO_value",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/W1p/BoundedMeanOscillation.lean",
@@ -126615,6 +127282,33 @@
   "line": 212,
   "labels": [
    "thm:sobolev-bmo"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.mem_w1p0Submodule_iff_frontierTraceOfIsLipschitzDomain_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Trace/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 348,
+  "labels": [
+   "cor:equal-traces",
+   "thm:trace-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.mem_w1p0Submodule_of_continuousOn_closure",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/W1p/VanishingBoundary.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "prop:continuous-zero-boundary"
   ],
   "sha256": null,
   "group": 2,
@@ -126634,6 +127328,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.W1p.mem_w1pVanishingOnSubmodule_iff_frontierTrace_ae_eq_zero_of_disjoint_closure",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/BoundaryPart.lean",
+  "kind": "theorem",
+  "line": 372,
+  "labels": [
+   "prop:sobolev-partial-boundary"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.W1p.morreyEmbedding",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/W1p/HolderEmbedding.lean",
@@ -126641,6 +127348,19 @@
   "line": 180,
   "labels": [
    "thm:morrey-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.norm_compGraphFlatteningEquivL_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/W1p/Shear.lean",
+  "kind": "theorem",
+  "line": 292,
+  "labels": [
+   "lem:graph-flattening"
   ],
   "sha256": null,
   "group": 2,
@@ -126725,6 +127445,73 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.W1p.opNorm_extendByReflectionL_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/Trace/Extension.lean",
+  "kind": "theorem",
+  "line": 314,
+  "labels": [
+   "lem:reflection-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.opNorm_halfSpaceTrace_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/Trace/Extension.lean",
+  "kind": "theorem",
+  "line": 361,
+  "labels": [
+   "thm:half-space-trace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.restrictL_extendByReflectionL",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/Trace/Extension.lean",
+  "kind": "theorem",
+  "line": 275,
+  "labels": [
+   "lem:reflection-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.setIntegral_directionalProductIntegrand_normalHalfSpace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/Trace/Green.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "thm:green-formula-traces",
+   "thm:half-space-trace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.setIntegral_fderiv_mul_value_add_mul_inner_gradient",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/Trace/IntegrationByParts.lean",
+  "kind": "theorem",
+  "line": 169,
+  "labels": [
+   "thm:green-formula-traces",
+   "thm:half-space-trace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.W1p.setLAverage_enorm_value_sub_setAverage_ball_le",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/W1p/BoundedMeanOscillation.lean",
@@ -126751,6 +127538,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.W1p.sub_mem_w1p0Submodule_iff_eqOn_frontier_of_isLipschitzDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Trace/Intrinsic.lean",
+  "kind": "theorem",
+  "line": 378,
+  "labels": [
+   "cor:equal-traces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.W1p.value_ae_eq_intervalRepresentativeL",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/W1p/Interval/Representative.lean",
@@ -126771,6 +127571,45 @@
   "line": 199,
   "labels": [
    "thm:morrey-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.value_compGraphFlatteningEquivL_ae",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/W1p/Shear.lean",
+  "kind": "theorem",
+  "line": 264,
+  "labels": [
+   "lem:graph-flattening"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.value_extendByReflectionL_ae",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/Trace/Extension.lean",
+  "kind": "theorem",
+  "line": 241,
+  "labels": [
+   "lem:reflection-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.value_localizeL_ae",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/W1p/Localization.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "lem:local-extension-by-zero"
   ],
   "sha256": null,
   "group": 2,
@@ -127076,6 +127915,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.coe_w1pVanishingOnSubmodule",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/W1p/BoundaryPart.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "def:sobolev-partial-boundary"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.countable_infEquivAt_nat_iff_iso",
   "source": "tauceti",
   "file": "TauCeti/ModelTheory/BackAndForth/Karp.lean",
@@ -127350,6 +128202,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.integral_hyperplane_norm_rpow_le_integral_halfSpace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/Trace/Hyperplane.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "lem:half-space-trace-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isBounded_roomsAndPassages",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/RoomsAndPassages.lean",
+  "kind": "theorem",
+  "line": 206,
+  "labels": [
+   "ex:rooms-and-passages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isCompact_toWeakSpace_minimizers_of_isBounded",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Variational/DirectMethod.lean",
@@ -127357,6 +128235,19 @@
   "line": 104,
   "labels": [
    "thm:direct-method"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isConnected_roomsAndPassages",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/RoomsAndPassages.lean",
+  "kind": "theorem",
+  "line": 212,
+  "labels": [
+   "ex:rooms-and-passages"
   ],
   "sha256": null,
   "group": 2,
@@ -127396,6 +128287,58 @@
   "line": 111,
   "labels": [
    "prop:identity-minus-compact-index"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isLipschitzDomainWith_normalHalfSpace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Epigraph.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "ex:lipschitz-domains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isLipschitzDomainWith_openUnitSquare",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/Planar.lean",
+  "kind": "theorem",
+  "line": 283,
+  "labels": [
+   "ex:lipschitz-domains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isLipschitzDomainWith_unitDisc",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/Disc.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "ex:lipschitz-domains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isLipschitzDomain_of_contDiffAt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/ContDiff.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "ex:lipschitz-domains"
   ],
   "sha256": null,
   "group": 2,
@@ -127545,6 +128488,71 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.not_exists_eLpNorm_value_sub_setAverage_le_roomsAndPassages",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/RoomsAndPassages.lean",
+  "kind": "theorem",
+  "line": 695,
+  "labels": [
+   "ex:rooms-and-passages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.not_exists_forall_exists_eLpNorm_value_sub_le_roomsAndPassages",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/RoomsAndPassages.lean",
+  "kind": "theorem",
+  "line": 677,
+  "labels": [
+   "ex:rooms-and-passages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.not_isLipschitzDomain_roomsAndPassages",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/RoomsAndPassages.lean",
+  "kind": "theorem",
+  "line": 720,
+  "labels": [
+   "ex:rooms-and-passages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.not_isLipschitzDomain_slitUnitDisc",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/Planar.lean",
+  "kind": "theorem",
+  "line": 514,
+  "labels": [
+   "ex:not-lipschitz-domains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.not_isLipschitzDomain_sqrtAbsCusp",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/Planar.lean",
+  "kind": "theorem",
+  "line": 609,
+  "labels": [
+   "ex:not-lipschitz-domains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.not_isSmooth_eZero",
   "source": "tauceti",
   "file": "TauCeti/SetTheory/Descriptive/EZero.lean",
@@ -127591,6 +128599,19 @@
   "line": 79,
   "labels": [
    "thm:scott"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.roomsAndPassages",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/RoomsAndPassages.lean",
+  "kind": "def",
+  "line": 111,
+  "labels": [
+   "ex:rooms-and-passages"
   ],
   "sha256": null,
   "group": 2,
@@ -127714,6 +128735,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.w1p0Submodule_le_w1pVanishingOnSubmodule",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/W1p/BoundaryPart.lean",
+  "kind": "theorem",
+  "line": 294,
+  "labels": [
+   "prop:sobolev-partial-boundary"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.w1p0Submodule_top_eq_top",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/W1p/Density.lean",
@@ -127734,6 +128768,58 @@
   "line": 354,
   "labels": [
    "thm:sobolev-space-banach"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.w1pVanishingOnSubmodule",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/W1p/BoundaryPart.lean",
+  "kind": "def",
+  "line": 125,
+  "labels": [
+   "def:sobolev-partial-boundary"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.w1pVanishingOnSubmodule_antitone",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/W1p/BoundaryPart.lean",
+  "kind": "theorem",
+  "line": 239,
+  "labels": [
+   "prop:sobolev-partial-boundary"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.w1pVanishingOnSubmodule_empty_of_isLipschitzDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/BoundaryPart.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "prop:sobolev-partial-boundary"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.w1pVanishingOnSubmodule_frontier",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/W1p/BoundaryPart.lean",
+  "kind": "theorem",
+  "line": 303,
+  "labels": [
+   "prop:sobolev-partial-boundary"
   ],
   "sha256": null,
   "group": 2,

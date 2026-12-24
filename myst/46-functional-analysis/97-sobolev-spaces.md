@@ -190,6 +190,8 @@ $$
 are the functions in $W^{1,p}(\Omega)$ *with the boundary values of* $g$.
 :::
 
+If $\Omega$ is bounded and its boundary is locally the graph of a Lipschitz function, the functions in $W^{1,p}(\Omega)$ have traces on $\partial\Omega$, and $W^{1,p}_0(\Omega)$ consists of the functions with trace zero ([](#sec-traces-sobolev-functions)).
+
 :::{prf:proposition} Extension by zero
 :label: prop-sobolev-zero-boundary
 
