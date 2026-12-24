@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 9109 | 198 | 0 | 9307 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 9168 | 198 | 0 | 9366 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -6993,6 +6993,7 @@ group.
 | `TietzeExtension` | Mathlib | class | `Mathlib/Topology/TietzeExtension.lean`, line 56 | `def:tietze-extension-property` | Mathlib |  |
 | `TietzeExtension.of_homeo` | Mathlib | theorem | `Mathlib/Topology/TietzeExtension.lean`, line 153 | `prop:tietze-extension-property` | Mathlib |  |
 | `TietzeExtension.of_retract` | Mathlib | theorem | `Mathlib/Topology/TietzeExtension.lean`, line 141 | `prop:tietze-extension-property` | Mathlib |  |
+| `TopCat.CWComplex` | Mathlib | abbrev | `Mathlib/Topology/CWComplex/Abstract/Basic.lean`, line 75 | `def:cw-decomposition` | Mathlib |  |
 | `TopCat.GlueData` | Mathlib | structure | `Mathlib/Topology/Gluing.lean`, line 89 | `def:gluing-data` | Mathlib |  |
 | `TopCat.GlueData.MkCore` | Mathlib | structure | `Mathlib/Topology/Gluing.lean`, line 277 | `def:gluing-data` | Mathlib |  |
 | `TopCat.GlueData.MkCore.t_inv` | Mathlib | theorem | `Mathlib/Topology/Gluing.lean`, line 293 | `lem:gluing-relation` | Mathlib |  |
@@ -7008,6 +7009,7 @@ group.
 | `TopCat.GlueData.ι_fromOpenSubsetsGlue` | Mathlib | theorem | `Mathlib/Topology/Gluing.lean`, line 372 | `prop:gluing-open-cover` | Mathlib |  |
 | `TopCat.GlueData.ι_isOpenEmbedding` | Mathlib | theorem | `Mathlib/Topology/Gluing.lean`, line 259 | `thm:gluing` | Mathlib |  |
 | `TopCat.GlueData.ι_jointly_surjective` | Mathlib | theorem | `Mathlib/Topology/Gluing.lean`, line 110 | `thm:gluing` | Mathlib |  |
+| `TopCat.RelativeCWComplex` | Mathlib | abbrev | `Mathlib/Topology/CWComplex/Abstract/Basic.lean`, line 72 | `def:cw-decomposition` | Mathlib |  |
 | `TopologicalAbelianization` | Mathlib | abbrev | `Mathlib/Topology/Algebra/Group/TopologicalAbelianization.lean`, line 44 | `def:topological-abelianisation` | Mathlib |  |
 | `TopologicalAbelianization.commGroup` | Mathlib | instance | `Mathlib/Topology/Algebra/Group/TopologicalAbelianization.lean`, line 50 | `def:topological-abelianisation` | Mathlib |  |
 | `TopologicalAddGroup.IsSES` | Mathlib | structure | `Mathlib/Topology/Algebra/Group/Extension.lean`, line 38 | `def:short-exact-sequence-topological-groups` | Mathlib |  |
@@ -7218,6 +7220,18 @@ group.
 | `TopologicalSpace.vietoris.continuous_union` | Mathlib | theorem | `Mathlib/Topology/Sets/VietorisTopology.lean`, line 214 | `prop:vietoris-maps` | Mathlib |  |
 | `TopologicalSpace.vietoris.isPreconnected_sUnion` | Mathlib | theorem | `Mathlib/Topology/Sets/VietorisTopology.lean`, line 364 | `thm:vietoris-connected` | Mathlib |  |
 | `TopologicalSpace.vietoris.subset_of_specializes` | Mathlib | theorem | `Mathlib/Topology/Sets/VietorisTopology.lean`, line 327 | `thm:vietoris-separation` | Mathlib |  |
+| `Topology.CWComplex` | Mathlib | class | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 139 | `def:cw-complex` | Mathlib |  |
+| `Topology.CWComplex.OfDiscreteClosed` | Mathlib | def | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 1082 | `ex:relative-cw-complexes` | Mathlib |  |
+| `Topology.CWComplex.OneSkeletonGraph` | Mathlib | def | `Mathlib/Topology/CWComplex/Classical/Graph.lean`, line 34 | `def:one-skeleton-multigraph` | Mathlib |  |
+| `Topology.CWComplex.OneSkeletonGraph.adj_iff` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Graph.lean`, line 78 | `prop:one-skeleton-multigraph` | Mathlib |  |
+| `Topology.CWComplex.OneSkeletonGraph.exists_isLoopAt_iff` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Graph.lean`, line 58 | `prop:one-skeleton-multigraph` | Mathlib |  |
+| `Topology.CWComplex.OneSkeletonGraph.exists_isLoopAt_iff_subsingleton` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Graph.lean`, line 64 | `prop:one-skeleton-multigraph` | Mathlib |  |
+| `Topology.CWComplex.OneSkeletonGraph.isLink_iff_pair` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Graph.lean`, line 53 | `prop:one-skeleton-multigraph` | Mathlib |  |
+| `Topology.CWComplex.Subcomplex.instCWComplex` | Mathlib | instance | `Mathlib/Topology/CWComplex/Classical/Subcomplex.lean`, line 125 | `prop:cw-basic` | Mathlib |  |
+| `Topology.CWComplex.Subcomplex.mk'` | Mathlib | def | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 783 | `prop:cw-basic` | Mathlib |  |
+| `Topology.CWComplex.exists_cellFrontier_one_eq` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 458 | `def:one-skeleton-multigraph` | Mathlib |  |
+| `Topology.CWComplex.instRelCWComplex` | Mathlib | instance | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 169 | `def:relative-cw-complex` | Mathlib |  |
+| `Topology.CWComplex.ofDiscreteTopology` | Mathlib | instance | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 1117 | `ex:relative-cw-complexes` | Mathlib |  |
 | `Topology.IsClosedEmbedding` | Mathlib | structure | `Mathlib/Topology/Defs/Induced.lean`, line 161 | `def:open-closed-embedding` | Mathlib |  |
 | `Topology.IsClosedEmbedding.IsCompletelyMetrizableSpace` | Mathlib | theorem | `Mathlib/Topology/Metrizable/CompletelyMetrizable.lean`, line 254 | `prop:completely-metrizable-permanence` | Mathlib |  |
 | `Topology.IsClosedEmbedding.IsCompletelyPseudoMetrizableSpace` | Mathlib | theorem | `Mathlib/Topology/Metrizable/CompletelyMetrizable.lean`, line 136 | `prop:completely-metrizable-permanence` | Mathlib |  |
@@ -7418,6 +7432,51 @@ group.
 | `Topology.IsUpperSet.specializes_iff_le` | Mathlib | lemma | `Mathlib/Topology/Order/UpperLowerSetTopology.lean`, line 266 | `prop:topologies-given-specialisation` | Mathlib |  |
 | `Topology.IsUpperSet.toAlexandrovDiscrete` | Mathlib | instance | `Mathlib/Topology/Order/UpperLowerSetTopology.lean`, line 243 | `thm:alexandrov-preorders` | Mathlib |  |
 | `Topology.IsUpperSet.upperSet_le_upper` | Mathlib | lemma | `Mathlib/Topology/Order/UpperLowerSetTopology.lean`, line 316 | `prop:topologies-given-specialisation` | Mathlib |  |
+| `Topology.RelCWComplex` | Mathlib | class | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 103 | `def:relative-cw-complex` | Mathlib |  |
+| `Topology.RelCWComplex.Finite` | Mathlib | class | `Mathlib/Topology/CWComplex/Classical/Finite.lean`, line 62 | `def:cw-complex`, `def:finite-cw-complex` | Mathlib |  |
+| `Topology.RelCWComplex.FiniteDimensional` | Mathlib | class | `Mathlib/Topology/CWComplex/Classical/Finite.lean`, line 45 | `def:finite-cw-complex` | Mathlib |  |
+| `Topology.RelCWComplex.FiniteType` | Mathlib | class | `Mathlib/Topology/CWComplex/Classical/Finite.lean`, line 54 | `def:finite-cw-complex` | Mathlib |  |
+| `Topology.RelCWComplex.Subcomplex` | Mathlib | structure | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 663 | `def:cw-complex`, `def:relative-cw-subcomplex` | Mathlib |  |
+| `Topology.RelCWComplex.Subcomplex.closedCell_subset_of_mem` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Subcomplex.lean`, line 37 | `prop:cw-subcomplexes` | Mathlib |  |
+| `Topology.RelCWComplex.Subcomplex.disjoint_openCell_subcomplex_of_notMem` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Subcomplex.lean`, line 74 | `prop:cw-subcomplexes` | Mathlib |  |
+| `Topology.RelCWComplex.Subcomplex.finiteDimensional_subcomplex_of_finiteDimensional` | Mathlib | instance | `Mathlib/Topology/CWComplex/Classical/Subcomplex.lean`, line 160 | `prop:finite-cw-complexes` | Mathlib |  |
+| `Topology.RelCWComplex.Subcomplex.finiteType_subcomplex_of_finiteType` | Mathlib | instance | `Mathlib/Topology/CWComplex/Classical/Subcomplex.lean`, line 153 | `prop:finite-cw-complexes` | Mathlib |  |
+| `Topology.RelCWComplex.Subcomplex.finite_subcomplex_of_finite` | Mathlib | instance | `Mathlib/Topology/CWComplex/Classical/Subcomplex.lean`, line 169 | `prop:finite-cw-complexes` | Mathlib |  |
+| `Topology.RelCWComplex.Subcomplex.instRelCWComplex` | Mathlib | instance | `Mathlib/Topology/CWComplex/Classical/Subcomplex.lean`, line 86 | `prop:cw-subcomplexes` | Mathlib |  |
+| `Topology.RelCWComplex.Subcomplex.mk'` | Mathlib | def | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 751 | `def:relative-cw-subcomplex`, `prop:cw-subcomplexes` | Mathlib |  |
+| `Topology.RelCWComplex.Subcomplex.mk''` | Mathlib | def | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 792 | `prop:cw-subcomplexes` | Mathlib |  |
+| `Topology.RelCWComplex.cellFrontier` | Mathlib | def | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 214 | `def:relative-cw-complex` | Mathlib |  |
+| `Topology.RelCWComplex.cellFrontier_one_eq` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 447 | `prop:cw-closed-cells` | Mathlib |  |
+| `Topology.RelCWComplex.cellFrontier_subset_skeletonLT` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 929 | `prop:cw-closed-cells` | Mathlib |  |
+| `Topology.RelCWComplex.cellFrontier_union_openCell_eq_closedCell` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 278 | `prop:cw-closed-cells` | Mathlib |  |
+| `Topology.RelCWComplex.closed` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 368 | `prop:cw-closed-cells` | Mathlib |  |
+| `Topology.RelCWComplex.closedCell` | Mathlib | def | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 209 | `def:relative-cw-complex` | Mathlib |  |
+| `Topology.RelCWComplex.closedCell_zero_eq_singleton` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 396 | `prop:cw-closed-cells` | Mathlib |  |
+| `Topology.RelCWComplex.closure_openCell_eq_closedCell` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 360 | `prop:cw-closed-cells` | Mathlib |  |
+| `Topology.RelCWComplex.disjointBase` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 236 | `prop:cw-subcomplexes` | Mathlib |  |
+| `Topology.RelCWComplex.disjoint_interior_base_closedCell` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 1063 | `prop:cw-closed-cells` | Mathlib |  |
+| `Topology.RelCWComplex.disjoint_openCell_of_ne` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 241 | `prop:cw-subcomplexes` | Mathlib |  |
+| `Topology.RelCWComplex.disjoint_skeletonLT_openCell` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 1025 | `prop:cw-closed-cells` | Mathlib |  |
+| `Topology.RelCWComplex.disjoint_skeleton_openCell` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 1038 | `prop:cw-skeletons` | Mathlib |  |
+| `Topology.RelCWComplex.finiteType_mkFiniteType` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Finite.lean`, line 115 | `prop:finite-cw-complexes` | Mathlib |  |
+| `Topology.RelCWComplex.finite_iff_finite_cells` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Finite.lean`, line 363 | `prop:finite-cw-complexes` | Mathlib |  |
+| `Topology.RelCWComplex.finite_mkFinite` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Finite.lean`, line 242 | `prop:finite-cw-complexes` | Mathlib |  |
+| `Topology.RelCWComplex.iUnion_openCell_eq_skeleton` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 978 | `prop:cw-skeletons` | Mathlib |  |
+| `Topology.RelCWComplex.iUnion_skeleton_eq_complex` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 995 | `prop:cw-skeletons` | Mathlib |  |
+| `Topology.RelCWComplex.isClosed_of_disjoint_openCell_or_isClosed_inter_closedCell` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 589 | `prop:cw-closed-cells` | Mathlib |  |
+| `Topology.RelCWComplex.isClosed_of_isClosed_inter_openCell_or_isClosed_inter_closedCell` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 569 | `prop:cw-closed-cells` | Mathlib |  |
+| `Topology.RelCWComplex.isCompact_cellFrontier` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 350 | `prop:cw-closed-cells` | Mathlib |  |
+| `Topology.RelCWComplex.isCompact_closedCell` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 341 | `prop:cw-closed-cells` | Mathlib |  |
+| `Topology.RelCWComplex.mkFinite` | Mathlib | def | `Mathlib/Topology/CWComplex/Classical/Finite.lean`, line 193 | `prop:finite-cw-complexes` | Mathlib |  |
+| `Topology.RelCWComplex.mkFiniteType` | Mathlib | def | `Mathlib/Topology/CWComplex/Classical/Finite.lean`, line 82 | `prop:finite-cw-complexes` | Mathlib |  |
+| `Topology.RelCWComplex.openCell` | Mathlib | def | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 205 | `def:relative-cw-complex` | Mathlib |  |
+| `Topology.RelCWComplex.skeleton` | Mathlib | abbrev | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 857 | `def:cw-complex`, `def:relative-cw-complex` | Mathlib |  |
+| `Topology.RelCWComplex.skeletonLT_union_iUnion_closedCell_eq_skeletonLT_succ` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 956 | `prop:cw-skeletons` | Mathlib |  |
+| `Topology.RelCWComplex.skeletonLT_zero_eq_base` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 868 | `prop:cw-skeletons` | Mathlib |  |
+| `Topology.RelCWComplex.skeleton_inter_closedCell_eq_skeleton_inter_cellFrontier` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 1056 | `prop:cw-skeletons` | Mathlib |  |
+| `Topology.RelCWComplex.skeleton_monotone` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 901 | `prop:cw-skeletons` | Mathlib |  |
+| `Topology.RelCWComplex.skeleton_union_iUnion_closedCell_eq_skeleton_succ` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 965 | `prop:cw-skeletons` | Mathlib |  |
+| `Topology.RelCWComplex.toCWComplex` | Mathlib | def | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 185 | `def:relative-cw-complex` | Mathlib |  |
 | `Topology.instIsLowerProd` | Mathlib | instance | `Mathlib/Topology/Order/LowerUpperTopology.lean`, line 474 | `prop:lower-topology-product` | Mathlib |  |
 | `Topology.instIsUpperProd` | Mathlib | instance | `Mathlib/Topology/Order/LowerUpperTopology.lean`, line 493 | `prop:lower-topology-product` | Mathlib |  |
 | `Topology.isConstructible_compl` | Mathlib | lemma | `Mathlib/Topology/Constructible.lean`, line 196 | `prop:constructible-sets` | Mathlib |  |

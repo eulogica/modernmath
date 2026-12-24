@@ -8689,3 +8689,17 @@ X042 prop:orthonormal-frames
 X043 thm:existence-riemannian-metric
 X044 cor:real-vector-bundle-dual
 X045 ex:vector-bundle-constructions
+ZB0W sec:relative-cw-complexes
+ZB0X def:relative-cw-complex
+ZB0Y prop:cw-closed-cells
+ZB0Z prop:cw-compact-subsets
+ZB10 def:relative-cw-subcomplex
+ZB11 prop:cw-subcomplexes
+ZB12 prop:cw-skeletons
+ZB13 def:finite-cw-complex
+ZB14 prop:finite-cw-complexes
+ZB15 ex:relative-cw-complexes
+ZB16 def:one-skeleton-multigraph
+ZB17 prop:one-skeleton-multigraph
+ZB18 def:cw-decomposition
+ZB19 thm:cw-decomposition
