@@ -1,5 +1,5 @@
 ---
-description: "Algebraic topology, the area 55-XX of MSC2020 in ModernMath, with the Borsuk–Ulam theorem, equivariant CW complexes, infinite loop spaces, homotopy equivalences, homotopy groups, CW complexes, the fundamental groupoid, loop spaces, and H-spaces."
+description: "Algebraic topology, the area 55-XX of MSC2020 in ModernMath, with the Borsuk–Ulam theorem, equivariant CW complexes, infinite loop spaces, homotopy equivalences, homotopy groups, CW complexes, the fundamental groupoid, loop spaces, H-spaces, and the fundamental group of the circle."
 ---
 
 (sec-about-algebraic-topology)=
@@ -14,8 +14,8 @@ in the sub-area 55Pxx Homotopy theory, [equivariant CW complexes](#sec-equivaria
 [H-spaces](#sec-h-spaces); and, in the
 sub-area 55Qxx Homotopy groups, [homotopy groups and CW complexes](#sec-homotopy-groups), with the
 contractibility of the unitary group of a Hilbert space, [the fundamental groupoid](#sec-fundamental-groupoid) of a space,
-[the fundamental group](#sec-fundamental-group) with simply connected spaces, and [loop spaces](#sec-loop-spaces) with the
-higher homotopy groups. Permanent tags assigned in this area begin
+[the fundamental group](#sec-fundamental-group) with simply connected spaces, [loop spaces](#sec-loop-spaces) with the
+higher homotopy groups, and [the fundamental group of the circle](#sec-fundamental-group-circle) with winding numbers. Permanent tags assigned in this area begin
 with X.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary

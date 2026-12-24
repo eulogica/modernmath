@@ -322,7 +322,7 @@ of {prf:ref}`prop-discrete-subgroups-half-plane`.
 Free actions came from the study of the spaces of constant curvature. In 1893 Killing reduced
 the determination of the manifolds that are now called Clifford–Klein space forms to that of the
 discontinuous groups of motions without fixed points of Euclidean, hyperbolic, and spherical
-space {cite:p}`Killing1893`. Hopf gave a new account of this in 1925, by means of the universal
+space {cite:p}`Killing1893`. Hopf gave a new account of this in 1926, by means of the universal
 covering space of a manifold and the group of its covering transformations {cite:p}`Hopf1925`.
 The relation between free actions and covering maps used there is the subject of
 {prf:ref}`thm-properly-discontinuous-covering`.

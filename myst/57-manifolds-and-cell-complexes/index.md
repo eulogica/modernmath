@@ -1,5 +1,5 @@
 ---
-description: "Manifolds and cell complexes, the area 57-XX of MSC2020 in ModernMath, with covering maps and the lifting of paths, homotopies, and maps."
+description: "Manifolds and cell complexes, the area 57-XX of MSC2020 in ModernMath, with covering maps, the lifting of paths, homotopies, and maps, and deck transformations."
 ---
 
 (sec-about-manifolds-and-cell-complexes)=
@@ -7,8 +7,10 @@ description: "Manifolds and cell complexes, the area 57-XX of MSC2020 in ModernM
 
 This area of [ModernMath](#sec-modernmath) is the area 57-XX of MSC2020, the
 Mathematics Subject Classification. Its pages treat, in the sub-area 57Mxx General low-dimensional
-topology, [covering maps](#sec-covering-maps) and [the lifting of paths, homotopies, and maps](#sec-covering-lifts) through
-covering maps, with the action of the fundamental group on the fibres.
+topology, [covering maps](#sec-covering-maps), [the lifting of paths, homotopies, and maps](#sec-covering-lifts) through
+covering maps, with the action of the fundamental group on the fibres, and the
+[covering maps that come from group actions](#sec-deck-transformations), with deck transformations and the fundamental
+groups of orbit spaces.
 Permanent tags assigned in this area begin with ZB.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
@@ -17,8 +19,8 @@ the [tree of ModernMath](https://modernmath.com/msc/57-XX/) shows the area
 with its sub-areas and subjects.
 
 Homotopies, the fundamental group, and the higher homotopy groups are treated in the area of
-[algebraic topology](#sec-about-algebraic-topology). The covering maps that come from group actions are on the page on
-[properly discontinuous actions](#sec-properly-discontinuous-actions), in the area of topological groups.
+[algebraic topology](#sec-about-algebraic-topology), which has a page on [the fundamental group of the circle](#sec-fundamental-group-circle).
+[Properly discontinuous actions](#sec-properly-discontinuous-actions) are treated in the area of topological groups.
 
 ```{toctree}
 :maxdepth: 1

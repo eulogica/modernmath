@@ -469,5 +469,7 @@ stem	primary	secondary	note
 55-algebraic-topology/07-fundamental-group	55Q05	55P10 20L05	homotopy equivalences (55P10); groupoids (20L05)
 55-algebraic-topology/08-loop-spaces	55Q05	55P35 54C35	loop spaces (55P35); spaces of continuous maps (54C35)
 55-algebraic-topology/09-h-spaces	55P45	55P35 55Q05 22A05	loop spaces (55P35); homotopy groups (55Q05); topological groups (22A05)
+55-algebraic-topology/10-fundamental-group-of-the-circle	55Q52	55M20 55M25 57M10	fixed points (55M20); degree and winding number (55M25); covering spaces (57M10)
 57-manifolds-and-cell-complexes/01-covering-maps	57M10	54C10	local homeomorphisms and proper maps (54C10)
 57-manifolds-and-cell-complexes/02-covering-lifts	57M10	55Q05 55R05	homotopy groups (55Q05); lifting of homotopies in fibre spaces (55R05)
+57-manifolds-and-cell-complexes/03-deck-transformations	57M10	55Q52 57S30	fundamental groups of projective spaces (55Q52); discontinuous groups of transformations (57S30)

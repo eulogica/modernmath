@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 92 | 92 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 8971 | 93 | 0 | 9064 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 8994 | 93 | 0 | 9087 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -176,6 +176,8 @@ group.
 | `AddCircle.homeomorphAddCircle` | Mathlib | def | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 537 | `thm:circle-isomorphism` | Mathlib |  |
 | `AddCircle.homeomorphCircle` | Mathlib | def | `Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean`, line 435 | `thm:circle-isomorphism` | Mathlib |  |
 | `AddCircle.homeomorphCircle_apply` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean`, line 438 | `thm:circle-isomorphism` | Mathlib |  |
+| `AddCircle.isAddQuotientCoveringMap_coe` | Mathlib | theorem | `Mathlib/Topology/Covering/AddCircle.lean`, line 30 | `ex:quotient-covering-maps` | Mathlib |  |
+| `AddCircle.isAddQuotientCoveringMap_zsmul_of_ne_zero` | Mathlib | theorem | `Mathlib/Topology/Covering/AddCircle.lean`, line 72 | `ex:quotient-covering-maps` | Mathlib |  |
 | `AddCircle.isOfFinAddOrder_iff_exists_rat_eq_div` | Mathlib | lemma | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 679 | `prop:circle-torsion` | Mathlib |  |
 | `AddCircle.le_add_order_smul_norm_of_isOfFinAddOrder` | Mathlib | theorem | `Mathlib/Analysis/Normed/Group/AddCircle.lean`, line 207 | `prop:circle-torsion` | Mathlib |  |
 | `AddCircle.liftIco` | Mathlib | def | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 328 | `prop:periodic-maps` | Mathlib |  |
@@ -188,6 +190,11 @@ group.
 | `AddCircle.openPartialHomeomorphCoe` | Mathlib | def | `Mathlib/Topology/Instances/AddCircle/Defs.lean`, line 445 | `thm:circle-topology` | Mathlib |  |
 | `AddCircle.pathConnectedSpace` | Mathlib | instance | `Mathlib/Topology/Instances/AddCircle/Real.lean`, line 32 | `thm:circle-topology` | Mathlib |  |
 | `AddCircle.toCircle_add` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean`, line 386 | `thm:circle-isomorphism` | Mathlib |  |
+| `AddCircle.windingNumber` | Mathlib | def | `Mathlib/Topology/Covering/FundamentalGroupCircle.lean`, line 59 | `def:winding-number` | Mathlib |  |
+| `AddCircle.windingNumberIso` | Mathlib | def | `Mathlib/Topology/Covering/FundamentalGroupCircle.lean`, line 52 | `thm:fundamental-group-circle` | Mathlib |  |
+| `AddCircle.windingNumber_eq_div` | Mathlib | theorem | `Mathlib/Topology/Covering/FundamentalGroupCircle.lean`, line 64 | `def:winding-number`, `thm:fundamental-group-circle` | Mathlib |  |
+| `AddCircle.windingNumber_zsmulLoop` | Mathlib | theorem | `Mathlib/Topology/Covering/FundamentalGroupCircle.lean`, line 78 | `thm:fundamental-group-circle` | Mathlib |  |
+| `AddCircle.zsmulLoop` | Mathlib | def | `Mathlib/Topology/Covering/FundamentalGroupCircle.lean`, line 36 | `thm:fundamental-group-circle` | Mathlib |  |
 | `AddDissociated.randomisation` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Randomisation.lean`, line 33 | `lem:dissociated-randomisation` | Mathlib |  |
 | `AddMonoidHom.continuous_extension` | Mathlib | theorem | `Mathlib/Topology/Algebra/GroupCompletion.lean`, line 235 | `thm:raikov-completion` | Mathlib |  |
 | `AddMonoidHom.extension` | Mathlib | def | `Mathlib/Topology/Algebra/GroupCompletion.lean`, line 218 | `thm:raikov-completion`, `thm:weil-completion` | Mathlib |  |
@@ -789,10 +796,11 @@ group.
 | `CompletelyRegularSpace.instRegularSpace` | Mathlib | instance | `Mathlib/Topology/Separation/CompletelyRegular.lean`, line 85 | `prop:completely-regular` | Mathlib |  |
 | `CompletelyRegularSpace.of_isTopologicalBasis_clopens` | Mathlib | theorem | `Mathlib/Topology/Separation/CompletelyRegular.lean`, line 204 | `prop:zero-dimensional-spaces` | Mathlib |  |
 | `CompletelyRegularSpace.zeroDimensionalSpace_of_cardinalMk_lt_continuum` | Mathlib | theorem | `Mathlib/Topology/Separation/CompletelyRegular.lean`, line 210 | `prop:small-completely-regular`, `prop:totally-separated-spaces` | Mathlib |  |
+| `Complex.isAddQuotientCoveringMap_exp` | Mathlib | theorem | `Mathlib/Analysis/Complex/CoveringMap.lean`, line 35 | `ex:quotient-covering-maps` | Mathlib |  |
 | `Complex.isAlgClosed` | Mathlib | instance | `Mathlib/Analysis/Complex/Polynomial/Basic.lean`, line 56 | `thm:lefschetz-principle` | Mathlib |  |
 | `Complex.isCoveringMapOn_exp` | Mathlib | theorem | `Mathlib/Analysis/Complex/CoveringMap.lean`, line 50 | `ex:covering-maps` | Mathlib |  |
 | `Complex.isCoveringMap_exp` | Mathlib | theorem | `Mathlib/Analysis/Complex/CoveringMap.lean`, line 47 | `ex:covering-maps` | Mathlib |  |
-| `Complex.isQuotientCoveringMap_npow` | Mathlib | theorem | `Mathlib/Analysis/Complex/CoveringMap.lean`, line 124 | `ex:covering-maps` | Mathlib |  |
+| `Complex.isQuotientCoveringMap_npow` | Mathlib | theorem | `Mathlib/Analysis/Complex/CoveringMap.lean`, line 124 | `ex:covering-maps`, `ex:quotient-covering-maps` | Mathlib |  |
 | `Complex.isometryOfOrthonormal` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 887 | `ex:finite-orthonormal-bases` | Mathlib |  |
 | `Complex.isometryOfOrthonormal_apply` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 903 | `ex:finite-orthonormal-bases` | Mathlib |  |
 | `Complex.orthonormalBasisOneI` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 860 | `ex:finite-orthonormal-bases` | Mathlib |  |
@@ -3533,11 +3541,19 @@ group.
 | `IsProperSemilinearSet` | Mathlib | def | `Mathlib/ModelTheory/Arithmetic/Presburger/Semilinear/Defs.lean`, line 286 | `prop:proper-decomposition` | Mathlib |  |
 | `IsProperSemilinearSet.isSemilinearSet` | Mathlib | theorem | `Mathlib/ModelTheory/Arithmetic/Presburger/Semilinear/Defs.lean`, line 295 | `prop:proper-decomposition` | Mathlib |  |
 | `IsQuasiSeparated` | Mathlib | def | `Mathlib/Topology/QuasiSeparated.lean`, line 40 | `def:quasi-separated-space` | Mathlib |  |
-| `IsQuotientCoveringMap.fundamentalGroupToMulOpposite` | Mathlib | def | `Mathlib/Topology/Homotopy/Lifting.lean`, line 650 | `thm:covering-homotopy` | Mathlib |  |
-| `IsQuotientCoveringMap.fundamentalGroupToMulOpposite_surjective` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 716 | `thm:covering-homotopy` | Mathlib |  |
-| `IsQuotientCoveringMap.isCoveringMap` | Mathlib | lemma | `Mathlib/Topology/Covering/Quotient.lean`, line 226 | `prop:discrete-subgroup-covering`, `thm:properly-discontinuous-covering` | Mathlib |  |
-| `IsQuotientCoveringMap.ker_fundamentalGroupToMulOpposite` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 712 | `thm:covering-homotopy` | Mathlib |  |
-| `IsQuotientCoveringMap.ker_monodromyPerm` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 623 | `thm:covering-homotopy` | Mathlib |  |
+| `IsQuotientCoveringMap` | Mathlib | structure | `Mathlib/Topology/Covering/Quotient.lean`, line 39 | `def:quotient-covering-map` | Mathlib |  |
+| `IsQuotientCoveringMap.fiberEquivGroup` | Mathlib | def | `Mathlib/Topology/Covering/Quotient.lean`, line 99 | `prop:quotient-covering-maps` | Mathlib |  |
+| `IsQuotientCoveringMap.fundamentalGroupEquiv` | Mathlib | def | `Mathlib/Topology/Homotopy/Lifting.lean`, line 740 | `thm:fundamental-group-orbit-space` | Mathlib |  |
+| `IsQuotientCoveringMap.fundamentalGroupToMulOpposite` | Mathlib | def | `Mathlib/Topology/Homotopy/Lifting.lean`, line 650 | `thm:covering-homotopy`, `thm:fundamental-group-orbit-space` | Mathlib |  |
+| `IsQuotientCoveringMap.fundamentalGroupToMulOpposite_eq` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 698 | `thm:fundamental-group-orbit-space` | Mathlib |  |
+| `IsQuotientCoveringMap.fundamentalGroupToMulOpposite_surjective` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 716 | `thm:covering-homotopy`, `thm:fundamental-group-orbit-space` | Mathlib |  |
+| `IsQuotientCoveringMap.fundamentalGroupToMulOpposite_toPermFiber` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 689 | `thm:fundamental-group-orbit-space` | Mathlib |  |
+| `IsQuotientCoveringMap.isCoveringMap` | Mathlib | lemma | `Mathlib/Topology/Covering/Quotient.lean`, line 226 | `prop:discrete-subgroup-covering`, `prop:quotient-covering-maps`, `thm:properly-discontinuous-covering` | Mathlib |  |
+| `IsQuotientCoveringMap.isOpenQuotientMap` | Mathlib | theorem | `Mathlib/Topology/Covering/Quotient.lean`, line 239 | `prop:quotient-covering-maps` | Mathlib |  |
+| `IsQuotientCoveringMap.ker_fundamentalGroupToMulOpposite` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 712 | `thm:covering-homotopy`, `thm:fundamental-group-orbit-space` | Mathlib |  |
+| `IsQuotientCoveringMap.ker_monodromyPerm` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 623 | `thm:covering-homotopy`, `thm:fundamental-group-orbit-space` | Mathlib |  |
+| `IsQuotientCoveringMap.monodromy_toPermFiber` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 585 | `thm:fundamental-group-orbit-space` | Mathlib |  |
+| `IsQuotientCoveringMap.unop_fundamentalGroupToMulOpposite_smul` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 682 | `thm:fundamental-group-orbit-space` | Mathlib |  |
 | `IsRegularCardinalOrder` | Mathlib | class | `Mathlib/SetTheory/Cardinal/Cofinality/Enum.lean`, line 49 | `prop:club-enumeration` | Mathlib |  |
 | `IsRetrocompact` | Mathlib | def | `Mathlib/Topology/Constructible.lean`, line 49 | `def:retrocompact-set` | Mathlib |  |
 | `IsRetrocompact.iUnion` | Mathlib | lemma | `Mathlib/Topology/Constructible.lean`, line 78 | `prop:retrocompact-sets` | Mathlib |  |
@@ -6682,7 +6698,7 @@ group.
 | `Subgroup.isOpen_mono` | Mathlib | theorem | `Mathlib/Topology/Algebra/OpenSubgroup.lean`, line 281 | `prop:operations-open-subgroups` | Mathlib |  |
 | `Subgroup.isOpen_of_isClosed_of_finiteIndex` | Mathlib | lemma | `Mathlib/Topology/Algebra/Group/ClosedSubgroup.lean`, line 108 | `prop:open-subgroups` | Mathlib |  |
 | `Subgroup.isOpen_of_mem_nhds` | Mathlib | theorem | `Mathlib/Topology/Algebra/OpenSubgroup.lean`, line 271 | `prop:open-subgroups` | Mathlib |  |
-| `Subgroup.isQuotientCoveringMap` | Mathlib | lemma | `Mathlib/Topology/Covering/Quotient.lean`, line 328 | `prop:discrete-subgroup-covering` | Mathlib |  |
+| `Subgroup.isQuotientCoveringMap` | Mathlib | lemma | `Mathlib/Topology/Covering/Quotient.lean`, line 328 | `prop:discrete-kernel-covering`, `prop:discrete-subgroup-covering` | Mathlib |  |
 | `Subgroup.is_normal_topologicalClosure` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Subgroup.lean`, line 78 | `prop:closures-in-groups` | Mathlib |  |
 | `Subgroup.normalCore_isClosed` | Mathlib | lemma | `Mathlib/Topology/Algebra/Group/ClosedSubgroup.lean`, line 99 | `prop:normal-core-closed` | Mathlib |  |
 | `Subgroup.normalCore_le` | Mathlib | theorem | `Mathlib/Algebra/Group/Subgroup/Basic.lean`, line 740 | `prop:normal-core-closed` | Mathlib |  |
@@ -7264,6 +7280,9 @@ group.
 | `Topology.IsQuotientMap.continuous_lift_prod_left` | Mathlib | theorem | `Mathlib/Topology/CompactOpen.lean`, line 643 | `thm:quotient-map-product` | Mathlib |  |
 | `Topology.IsQuotientMap.continuous_lift_prod_right` | Mathlib | theorem | `Mathlib/Topology/CompactOpen.lean`, line 656 | `thm:quotient-map-product` | Mathlib |  |
 | `Topology.IsQuotientMap.homeomorph` | Mathlib | def | `Mathlib/Topology/ContinuousMap/Basic.lean`, line 467 | `prop:quotient-maps` | Mathlib |  |
+| `Topology.IsQuotientMap.isQuotientCoveringMap_of_isDiscrete_ker_monoidHom` | Mathlib | lemma | `Mathlib/Topology/Covering/Quotient.lean`, line 319 | `prop:discrete-kernel-covering` | Mathlib |  |
+| `Topology.IsQuotientMap.isQuotientCoveringMap_of_subgroup` | Mathlib | lemma | `Mathlib/Topology/Covering/Quotient.lean`, line 297 | `prop:discrete-kernel-covering` | Mathlib |  |
+| `Topology.IsQuotientMap.isQuotientCoveringMap_of_subgroupOp` | Mathlib | lemma | `Mathlib/Topology/Covering/Quotient.lean`, line 307 | `prop:discrete-kernel-covering` | Mathlib |  |
 | `Topology.IsQuotientMap.isStrictMap` | Mathlib | lemma | `Mathlib/Topology/Maps/Strict/Basic.lean`, line 129 | `prop:strict-map-examples` | Mathlib |  |
 | `Topology.IsQuotientMap.isStrictMap_iff` | Mathlib | lemma | `Mathlib/Topology/Maps/Strict/Basic.lean`, line 121 | `prop:strict-map-composition` | Mathlib |  |
 | `Topology.IsQuotientMap.locallyPathConnectedSpace` | Mathlib | lemma | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 252 | `prop:locally-path-connected-permanence` | Mathlib |  |
@@ -7273,6 +7292,7 @@ group.
 | `Topology.IsQuotientMap.restrictPreimage_isOpen` | Mathlib | theorem | `Mathlib/Topology/Constructions.lean`, line 673 | `prop:quotient-criteria` | Mathlib |  |
 | `Topology.IsQuotientMap.separableSpace` | Mathlib | theorem | `Mathlib/Topology/Bases.lean`, line 403 | `prop:separable-spaces` | Mathlib |  |
 | `Topology.IsQuotientMap.sequentialSpace` | Mathlib | lemma | `Mathlib/Topology/Sequences.lean`, line 244 | `prop:sequential-spaces` | Mathlib |  |
+| `Topology.IsQuotientMap.trivializationOfSMulDisjoint` | Mathlib | def | `Mathlib/Topology/Covering/Quotient.lean`, line 176 | `prop:quotient-covering-maps` | Mathlib |  |
 | `Topology.IsScott.closure_singleton` | Mathlib | lemma | `Mathlib/Topology/Order/ScottTopology.lean`, line 312 | `prop:scott-topology` | Mathlib |  |
 | `Topology.IsScott.isClosed_iff_isLowerSet_and_dirSupClosed` | Mathlib | lemma | `Mathlib/Topology/Order/ScottTopology.lean`, line 285 | `prop:scott-topology` | Mathlib |  |
 | `Topology.IsScott.isOpen_iff_Iic_compl_or_univ` | Mathlib | lemma | `Mathlib/Topology/Order/ScottTopology.lean`, line 350 | `prop:scott-topology-special` | Mathlib |  |
@@ -8104,6 +8124,7 @@ group.
 | `countable_setOfPred_covBy_right` | Mathlib | theorem | `Mathlib/Topology/Order/Basic.lean`, line 565 | `thm:order-topology-countability` | Mathlib |  |
 | `countablyGenerated_of_standardBorel` | Mathlib | instance | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 131 | `prop:countably-generated` | Mathlib |  |
 | `covBySMul_zero` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/CovBySMul.lean`, line 50 | `prop:covered-by-translates` | Mathlib |  |
+| `deck` | Mathlib | def | `Mathlib/Topology/Covering/Deck.lean`, line 41 | `def:deck-transformation` | Mathlib |  |
 | `denseRange_pure` | Mathlib | theorem | `Mathlib/Topology/Compactification/StoneCech.lean`, line 137 | `prop:ultrafilter-space` | Mathlib |  |
 | `denseRange_stoneCechUnit` | Mathlib | theorem | `Mathlib/Topology/Compactification/StoneCech.lean`, line 349 | `prop:connected-compactifications`, `thm:stone-cech-universal` | Mathlib |  |
 | `denseRange_zpow_iff_pow` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/SubmonoidClosure.lean`, line 100 | `prop:powers-compact-groups` | Mathlib |  |
@@ -8567,7 +8588,9 @@ group.
 | `isProperMap_snd_of_compactSpace` | Mathlib | theorem | `Mathlib/Topology/Maps/Proper/Basic.lean`, line 327 | `prop:proper-map-examples` | Mathlib |  |
 | `isQuasiSeparated_iff_quasiSeparatedSpace` | Mathlib | theorem | `Mathlib/Topology/QuasiSeparated.lean`, line 103 | `def:quasi-separated-space` | Mathlib |  |
 | `isQuasiSeparated_univ_iff` | Mathlib | theorem | `Mathlib/Topology/QuasiSeparated.lean`, line 51 | `def:quasi-separated-space` | Mathlib |  |
+| `isQuotientCoveringMap_iff_isCoveringMap_and` | Mathlib | theorem | `Mathlib/Topology/Covering/Quotient.lean`, line 340 | `prop:quotient-covering-maps` | Mathlib |  |
 | `isQuotientCoveringMap_quotientMk_of_properlyDiscontinuousSMul` | Mathlib | lemma | `Mathlib/Topology/Covering/Quotient.lean`, line 287 | `thm:properly-discontinuous-covering` | Mathlib |  |
+| `isQuotientCoveringMap_zpow` | Mathlib | theorem | `Mathlib/Analysis/Complex/CoveringMap.lean`, line 128 | `ex:quotient-covering-maps` | Mathlib |  |
 | `isQuotientMap_quotient_mk'` | Mathlib | theorem | `Mathlib/Topology/Constructions.lean`, line 762 | `prop:quotient-maps` | Mathlib |  |
 | `isSemilinearSet_iff` | Mathlib | theorem | `Mathlib/ModelTheory/Arithmetic/Presburger/Semilinear/Defs.lean`, line 113 | `def:semilinear-set` | Mathlib |  |
 | `isSemilinearSet_image_iff` | Mathlib | theorem | `Mathlib/ModelTheory/Arithmetic/Presburger/Semilinear/Defs.lean`, line 203 | `prop:semilinear-basic` | Mathlib |  |
