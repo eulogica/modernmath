@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 92 | 92 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 9161 | 93 | 0 | 9254 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 9229 | 93 | 0 | 9322 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -1829,6 +1829,7 @@ group.
 | `Finset.Colex.toColex_lt_toColex_iff_max'_mem` | Mathlib | lemma | `Mathlib/Combinatorics/Colex.lean`, line 315 | `def:colex` | Mathlib |  |
 | `Finset.Colex.toColex_sdiff_lt_toColex_sdiff'` | Mathlib | lemma | `Mathlib/Combinatorics/Colex.lean`, line 225 | `prop:colex-order` | Mathlib |  |
 | `Finset.Shatters` | Mathlib | def | `Mathlib/Combinatorics/SetFamily/Shatter.lean`, line 40 | `def:shattering` | Mathlib |  |
+| `Finset.add_one_le_card_pow` | Mathlib | lemma | `Mathlib/Geometry/Group/Growth/LinearLowerBound.lean`, line 92 | `thm:powers-of-finite-sets` | Mathlib |  |
 | `Finset.all_card_le_biUnion_card_iff_existsInjective'` | Mathlib | theorem | `Mathlib/Combinatorics/Hall/Finite.lean`, line 242 | `lem:hall-finite` | Mathlib |  |
 | `Finset.all_card_le_biUnion_card_iff_exists_injective` | Mathlib | theorem | `Mathlib/Combinatorics/Hall/Basic.lean`, line 116 | `thm:hall-selection` | Mathlib |  |
 | `Finset.bipartiteAbove` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/DoubleCounting.lean`, line 60 | `def:elements-above-below` | Mathlib |  |
@@ -1856,6 +1857,7 @@ group.
 | `Finset.card_nsmul_lt_card_nsmul_of_le_of_lt'` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/DoubleCounting.lean`, line 163 | `cor:double-counting-inequality` | Mathlib |  |
 | `Finset.card_nsmul_lt_card_nsmul_of_lt_of_le` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/DoubleCounting.lean`, line 126 | `cor:double-counting-inequality` | Mathlib |  |
 | `Finset.card_nsmul_lt_card_nsmul_of_lt_of_le'` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/DoubleCounting.lean`, line 154 | `cor:double-counting-inequality` | Mathlib |  |
+| `Finset.card_pow_quotient_mul_pow_inter_subgroup_le` | Mathlib | lemma | `Mathlib/Geometry/Group/Growth/QuotientInter.lean`, line 33 | `thm:powers-of-finite-sets` | Mathlib |  |
 | `Finset.card_shatterer_le_sum_vcDim` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shatter.lean`, line 197 | `thm:sauer-shelah` | Mathlib |  |
 | `Finset.card_smul_inter_smul` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Convolution.lean`, line 39 | `prop:representation-function` | Mathlib |  |
 | `Finset.card_sq_le_card_mul_mulEnergy` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Energy.lean`, line 140 | `thm:energy-product-set` | Mathlib |  |
@@ -1899,6 +1901,7 @@ group.
 | `Finset.le_card_falling_div_choose` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/LYM.lean`, line 175 | `lem:sets-below-antichain` | Mathlib |  |
 | `Finset.le_card_infs_mul_card_sups` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/FourFunctions.lean`, line 338 | `cor:meets-and-joins` | Mathlib |  |
 | `Finset.le_card_mul_mul_mulEnergy` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Energy.lean`, line 152 | `cor:small-doubling-large-energy`, `thm:energy-product-set` | Mathlib |  |
+| `Finset.le_card_quotient_mul_sq_inter_subgroup` | Mathlib | lemma | `Mathlib/Geometry/Group/Growth/QuotientInter.lean`, line 66 | `thm:powers-of-finite-sets` | Mathlib |  |
 | `Finset.le_mulEnergy` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Energy.lean`, line 87 | `prop:additive-energy` | Mathlib |  |
 | `Finset.le_truncatedSup` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean`, line 140 | `prop:truncated-infimum` | Mathlib |  |
 | `Finset.local_lubell_yamamoto_meshalkin_inequality_div` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/LYM.lean`, line 94 | `lem:local-lym` | Mathlib |  |
@@ -1941,6 +1944,9 @@ group.
 | `Finset.pluennecke_ruzsa_inequality_pow_div_pow_div` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean`, line 255 | `thm:plunnecke-ruzsa` | Mathlib |  |
 | `Finset.pluennecke_ruzsa_inequality_pow_div_pow_mul` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean`, line 236 | `cor:doubling-and-difference`, `thm:plunnecke-ruzsa` | Mathlib |  |
 | `Finset.pluennecke_ruzsa_inequality_pow_mul` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean`, line 262 | `thm:plunnecke-ruzsa` | Mathlib |  |
+| `Finset.pow_right_strictMono` | Mathlib | lemma | `Mathlib/Geometry/Group/Growth/LinearLowerBound.lean`, line 82 | `thm:powers-of-finite-sets` | Mathlib |  |
+| `Finset.pow_right_strictMonoOn` | Mathlib | lemma | `Mathlib/Geometry/Group/Growth/LinearLowerBound.lean`, line 68 | `thm:powers-of-finite-sets` | Mathlib |  |
+| `Finset.pow_ssubset_pow_succ_of_pow_ne_closure` | Mathlib | lemma | `Mathlib/Geometry/Group/Growth/LinearLowerBound.lean`, line 31 | `thm:powers-of-finite-sets` | Mathlib |  |
 | `Finset.prod_prod_bipartiteAbove_eq_prod_prod_bipartiteBelow` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/DoubleCounting.lean`, line 81 | `thm:double-counting` | Mathlib |  |
 | `Finset.rado_selection` | Mathlib | theorem | `Mathlib/Combinatorics/Compactness.lean`, line 67 | `thm:rado-selection` | Mathlib |  |
 | `Finset.rado_selection_subtype` | Mathlib | theorem | `Mathlib/Combinatorics/Compactness.lean`, line 91 | `thm:rado-selection` | Mathlib |  |
@@ -2783,6 +2789,28 @@ group.
 | `GromovHausdorff.toGHSpace_eq_toGHSpace_iff_isometryEquiv` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/GromovHausdorff.lean`, line 144 | `thm:gromov-hausdorff-realised` | Mathlib |  |
 | `GromovHausdorff.toGHSpace_lipschitz` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/GromovHausdorff.lean`, line 517 | `prop:hyperspace-gromov-hausdorff` | Mathlib |  |
 | `GromovHausdorff.totallyBounded` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/GromovHausdorff.lean`, line 737 | `thm:gromov-precompactness` | Mathlib |  |
+| `Group.FG` | Mathlib | abbrev | `Mathlib/GroupTheory/Finiteness.lean`, line 745 | `def:generating-set` | Mathlib |  |
+| `Group.Generators` | Mathlib | structure | `Mathlib/GroupTheory/Generators.lean`, line 59 | `def:generating-set` | Mathlib |  |
+| `Group.Generators.IsGeodesic` | Mathlib | def | `Mathlib/Geometry/Group/WordMetric.lean`, line 70 | `def:word-length` | Mathlib |  |
+| `Group.Generators.exists_isGeodesic` | Mathlib | theorem | `Mathlib/Geometry/Group/WordMetric.lean`, line 78 | `prop:word-length` | Mathlib |  |
+| `Group.Generators.groupNorm` | Mathlib | def | `Mathlib/Geometry/Group/WordMetric.lean`, line 134 | `def:word-length` | Mathlib |  |
+| `Group.Generators.normedGroup` | Mathlib | def | `Mathlib/Geometry/Group/WordMetric.lean`, line 147 | `def:word-length`, `def:word-metric`, `prop:word-length` | Mathlib |  |
+| `Group.Generators.wordLength` | Mathlib | def | `Mathlib/Geometry/Group/WordMetric.lean`, line 62 | `def:word-length`, `def:word-metric` | Mathlib |  |
+| `Group.Generators.wordLength_eq_zero_iff` | Mathlib | lemma | `Mathlib/Geometry/Group/WordMetric.lean`, line 105 | `prop:word-length` | Mathlib |  |
+| `Group.Generators.wordLength_inv` | Mathlib | lemma | `Mathlib/Geometry/Group/WordMetric.lean`, line 120 | `prop:word-length` | Mathlib |  |
+| `Group.Generators.wordLength_le_iff` | Mathlib | theorem | `Mathlib/Geometry/Group/WordMetric.lean`, line 95 | `prop:word-length` | Mathlib |  |
+| `Group.Generators.wordLength_mul_le` | Mathlib | lemma | `Mathlib/Geometry/Group/WordMetric.lean`, line 126 | `prop:word-length` | Mathlib |  |
+| `Group.Generators.wordProd` | Mathlib | def | `Mathlib/Geometry/Group/WordProd.lean`, line 48 | `def:generating-set` | Mathlib |  |
+| `Group.Generators.wordProd_surjective` | Mathlib | theorem | `Mathlib/Geometry/Group/WordProd.lean`, line 52 | `def:generating-set` | Mathlib |  |
+| `Group.IsFinitelyPresented` | Mathlib | class | `Mathlib/GroupTheory/FinitelyPresentedGroup.lean`, line 98 | `def:finitely-presented-group` | Mathlib |  |
+| `Group.IsFinitelyPresented.of_surjective` | Mathlib | theorem | `Mathlib/GroupTheory/FinitelyPresentedGroup.lean`, line 116 | `prop:finitely-presented-permanence` | Mathlib |  |
+| `Group.IsFinitelyPresented.quotient` | Mathlib | theorem | `Mathlib/GroupTheory/FinitelyPresentedGroup.lean`, line 128 | `prop:finitely-presented-permanence` | Mathlib |  |
+| `Group.Presentation` | Mathlib | structure | `Mathlib/GroupTheory/Presentation.lean`, line 52 | `def:finitely-presented-group` | Mathlib |  |
+| `Group.Presentation.isFinitelyPresented_iff_exists_finite_presentation` | Mathlib | theorem | `Mathlib/GroupTheory/Presentation.lean`, line 99 | `def:finitely-presented-group` | Mathlib |  |
+| `Group.Presentation.presentedGroupEquiv` | Mathlib | def | `Mathlib/GroupTheory/Presentation.lean`, line 89 | `def:finitely-presented-group` | Mathlib |  |
+| `Group.fg_of_surjective` | Mathlib | theorem | `Mathlib/GroupTheory/Finiteness.lean`, line 783 | `prop:finitely-generated-extensions` | Mathlib |  |
+| `Group.rank` | Mathlib | def | `Mathlib/GroupTheory/Rank.lean`, line 36 | `def:generating-set` | Mathlib |  |
+| `Group.rank_le_of_surjective` | Mathlib | lemma | `Mathlib/GroupTheory/Rank.lean`, line 68 | `prop:finitely-generated-extensions` | Mathlib |  |
 | `GroupFilterBasis` | Mathlib | class | `Mathlib/Topology/Algebra/FilterBasis.lean`, line 53 | `thm:identity-neighbourhoods` | Mathlib |  |
 | `GroupFilterBasis.isTopologicalGroup` | Mathlib | instance | `Mathlib/Topology/Algebra/FilterBasis.lean`, line 193 | `thm:identity-neighbourhoods` | Mathlib |  |
 | `GroupFilterBasis.nhds_eq` | Mathlib | theorem | `Mathlib/Topology/Algebra/FilterBasis.lean`, line 149 | `thm:identity-neighbourhoods` | Mathlib |  |
@@ -4606,6 +4634,16 @@ group.
 | `Metric.glueDist_glued_points` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Gluing.lean`, line 80 | `prop:glued-distance` | Mathlib |  |
 | `Metric.glueMetricApprox` | Mathlib | def | `Mathlib/Topology/MetricSpace/Gluing.lean`, line 183 | `prop:glued-distance` | Mathlib |  |
 | `Metric.gluePremetric` | Mathlib | def | `Mathlib/Topology/MetricSpace/Gluing.lean`, line 458 | `prop:glued-distance` | Mathlib |  |
+| `Metric.gromovProduct` | Mathlib | def | `Mathlib/Topology/MetricSpace/GromovProduct.lean`, line 42 | `def:gromov-hyperbolic` | Mathlib |  |
+| `Metric.gromovProduct_add_gromovProduct₁₂` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/GromovProduct.lean`, line 76 | `prop:gromov-product` | Mathlib |  |
+| `Metric.gromovProduct_add_gromovProduct₁₃` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/GromovProduct.lean`, line 73 | `prop:gromov-product` | Mathlib |  |
+| `Metric.gromovProduct_comm` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/GromovProduct.lean`, line 46 | `prop:gromov-product` | Mathlib |  |
+| `Metric.gromovProduct_le_dist_left` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/GromovProduct.lean`, line 55 | `prop:gromov-product` | Mathlib |  |
+| `Metric.gromovProduct_le_dist_right` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/GromovProduct.lean`, line 58 | `prop:gromov-product` | Mathlib |  |
+| `Metric.gromovProduct_nonneg` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/GromovProduct.lean`, line 52 | `prop:gromov-product` | Mathlib |  |
+| `Metric.gromovProduct_self` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/GromovProduct.lean`, line 70 | `prop:gromov-product` | Mathlib |  |
+| `Metric.gromovProduct_self_left` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/GromovProduct.lean`, line 62 | `prop:gromov-product` | Mathlib |  |
+| `Metric.gromovProduct_self_right` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/GromovProduct.lean`, line 66 | `prop:gromov-product` | Mathlib |  |
 | `Metric.hasBasis_cobounded_compl_ball` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Bounded.lean`, line 150 | `ex:bornologies` | Mathlib |  |
 | `Metric.hasBasis_nhdsSet_cthickening` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Thickening.lean`, line 450 | `thm:compact-thickenings` | Mathlib |  |
 | `Metric.hasBasis_nhdsSet_thickening` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Thickening.lean`, line 445 | `thm:compact-thickenings` | Mathlib |  |
@@ -4719,6 +4757,8 @@ group.
 | `MonoidHom.isStrictMap_iff_isOpenQuotientMap_rangeRestrict` | Mathlib | lemma | `Mathlib/Topology/Maps/Strict/Group.lean`, line 76 | `prop:strict-morphisms` | Mathlib |  |
 | `MonoidHom.isStrictMap_prodMap` | Mathlib | lemma | `Mathlib/Topology/Maps/Strict/Group.lean`, line 98 | `cor:strict-morphisms-products` | Mathlib |  |
 | `MonoidHom.isStrictMap_prodMap_iff` | Mathlib | lemma | `Mathlib/Topology/Maps/Strict/Group.lean`, line 87 | `cor:strict-morphisms-products` | Mathlib |  |
+| `MonoidHom.transferCenterPow` | Mathlib | def | `Mathlib/GroupTheory/Transfer.lean`, line 230 | `thm:schur-centre` | Mathlib |  |
+| `MonoidHom.transferCenterPow_apply` | Mathlib | theorem | `Mathlib/GroupTheory/Transfer.lean`, line 236 | `thm:schur-centre` | Mathlib |  |
 | `MonoidHom.uniformContinuous_of_continuousAt_one` | Mathlib | theorem | `Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean`, line 565 | `prop:uniformities-properties` | Mathlib |  |
 | `Monotone.continuousAt_iff_leftLim_eq_rightLim` | Mathlib | theorem | `Mathlib/Topology/Order/LeftRightLim.lean`, line 302 | `thm:monotone-one-sided-limits` | Mathlib |  |
 | `Monotone.continuous_of_denseRange` | Mathlib | theorem | `Mathlib/Topology/Order/MonotoneContinuity.lean`, line 254 | `prop:monotone-dense-image` | Mathlib |  |
@@ -4929,6 +4969,7 @@ group.
 | `NormalSpace.of_regularSpace_lindelofSpace` | Mathlib | instance | `Mathlib/Topology/Separation/Regular.lean`, line 613 | `thm:regular-lindelof-normal` | Mathlib |  |
 | `NormedAddCommGroup` | Mathlib | class | `Mathlib/Analysis/Normed/Group/Defs.lean`, line 282 | `def:normed-space` | Mathlib |  |
 | `NormedAlgebra` | Mathlib | class | `Mathlib/Analysis/Normed/Module/Basic.lean`, line 271 | `def:banach-algebra` | Mathlib |  |
+| `NormedGroup.to_isIsometricSMul` | Mathlib | instance | `Mathlib/Analysis/Normed/Group/Uniform.lean`, line 31 | `prop:word-length` | Mathlib |  |
 | `NormedRing` | Mathlib | class | `Mathlib/Analysis/Normed/Ring/Basic.lean`, line 84 | `def:banach-algebra` | Mathlib |  |
 | `NormedRing.algEquivComplexOfComplete` | Mathlib | def | `Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean`, line 223 | `thm:simple-abelian` | Mathlib |  |
 | `NormedRing.inverse_continuousAt` | Mathlib | theorem | `Mathlib/Analysis/Normed/Ring/Units.lean`, line 183 | `prop:invertible-operators-open` | Mathlib |  |
@@ -5780,6 +5821,10 @@ group.
 | `Preperfect` | Mathlib | def | `Mathlib/Topology/Perfect.lean`, line 77 | `def:preperfect` | Mathlib |  |
 | `Preperfect.open_inter` | Mathlib | theorem | `Mathlib/Topology/Perfect.lean`, line 114 | `prop:preperfect-basic` | Mathlib |  |
 | `Preperfect.perfect_closure` | Mathlib | theorem | `Mathlib/Topology/Perfect.lean`, line 122 | `prop:preperfect-basic` | Mathlib |  |
+| `PresentedGroup.closure_rels_subset_ker` | Mathlib | theorem | `Mathlib/GroupTheory/PresentedGroup.lean`, line 152 | `thm:von-dyck` | Mathlib |  |
+| `PresentedGroup.toGroup` | Mathlib | def | `Mathlib/GroupTheory/PresentedGroup.lean`, line 166 | `thm:von-dyck` | Mathlib |  |
+| `PresentedGroup.toGroup.of` | Mathlib | theorem | `Mathlib/GroupTheory/PresentedGroup.lean`, line 170 | `thm:von-dyck` | Mathlib |  |
+| `PresentedGroup.toGroup.unique` | Mathlib | theorem | `Mathlib/GroupTheory/PresentedGroup.lean`, line 174 | `thm:von-dyck` | Mathlib |  |
 | `PrespectralSpace` | Mathlib | class | `Mathlib/Topology/Spectral/Prespectral.lean`, line 30 | `def:prespectral-space` | Mathlib |  |
 | `PrespectralSpace.exists_isCompact_and_isOpen_between` | Mathlib | lemma | `Mathlib/Topology/Spectral/Prespectral.lean`, line 166 | `prop:prespectral-spaces` | Mathlib |  |
 | `PrespectralSpace.of_isClosedEmbedding` | Mathlib | lemma | `Mathlib/Topology/Spectral/Prespectral.lean`, line 77 | `prop:prespectral-spaces` | Mathlib |  |
@@ -6661,6 +6706,15 @@ group.
 | `SimpleGraph.maxDegree` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Finite.lean`, line 491 | `def:vertex-degree` | Mathlib |  |
 | `SimpleGraph.maximal_isAcyclic_iff_reachable_eq` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Acyclic.lean`, line 406 | `thm:spanning-trees` | Mathlib |  |
 | `SimpleGraph.minDegree` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Finite.lean`, line 442 | `def:vertex-degree` | Mathlib |  |
+| `SimpleGraph.mulCayley` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Cayley.lean`, line 36 | `def:cayley-graph` | Mathlib |  |
+| `SimpleGraph.mulCayley_adj` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Cayley.lean`, line 125 | `def:cayley-graph` | Mathlib |  |
+| `SimpleGraph.mulCayley_adj_mul_iff_right` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Cayley.lean`, line 96 | `prop:cayley-graph-properties` | Mathlib |  |
+| `SimpleGraph.mulCayley_empty` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Cayley.lean`, line 84 | `prop:cayley-graph-properties` | Mathlib |  |
+| `SimpleGraph.mulCayley_erase_one` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Cayley.lean`, line 106 | `prop:cayley-graph-properties` | Mathlib |  |
+| `SimpleGraph.mulCayley_insert_one` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Cayley.lean`, line 113 | `prop:cayley-graph-properties` | Mathlib |  |
+| `SimpleGraph.mulCayley_inv` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Cayley.lean`, line 132 | `prop:cayley-graph-properties` | Mathlib |  |
+| `SimpleGraph.mulCayley_union` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Cayley.lean`, line 87 | `prop:cayley-graph-properties` | Mathlib |  |
+| `SimpleGraph.mulCayley_univ` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Cayley.lean`, line 141 | `prop:cayley-graph-properties` | Mathlib |  |
 | `SimpleGraph.mul_turanNumber_le` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean`, line 420 | `cor:turan-bound`, `prop:turan-number` | Mathlib |  |
 | `SimpleGraph.neighborSet` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Basic.lean`, line 449 | `def:graph` | Mathlib |  |
 | `SimpleGraph.nonempty_ends_of_infinite` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Ends/Properties.lean`, line 48 | `thm:koenig-infinity-lemma` | Mathlib |  |
@@ -6768,16 +6822,26 @@ group.
 | `Subgroup.Commensurable.discreteTopology_iff` | Mathlib | lemma | `Mathlib/Topology/Algebra/IsUniformGroup/DiscreteSubgroup.lean`, line 77 | `cor:commensurable-discrete` | Mathlib |  |
 | `Subgroup.Commensurable.properlyDiscontinuousSMul_iff` | Mathlib | lemma | `Mathlib/Topology/Algebra/Group/DiscontinuousSubgroup.lean`, line 85 | `prop:properly-discontinuous-subgroups` | Mathlib |  |
 | `Subgroup.IsArithmetic.properlyDiscontinuous` | Mathlib | instance | `Mathlib/NumberTheory/ModularForms/ProperlyDiscontinuous.lean`, line 35 | `prop:discrete-subgroups-half-plane` | Mathlib |  |
+| `Subgroup.IsFinitelyNormallyGenerated` | Mathlib | def | `Mathlib/GroupTheory/FinitelyPresentedGroup.lean`, line 42 | `def:finitely-presented-group` | Mathlib |  |
+| `Subgroup.cardCommutatorBound` | Mathlib | def | `Mathlib/GroupTheory/Schreier.lean`, line 217 | `thm:finitely-many-commutators` | Mathlib |  |
+| `Subgroup.card_commutator_dvd_index_center_pow` | Mathlib | theorem | `Mathlib/GroupTheory/Schreier.lean`, line 186 | `thm:schur-centre` | Mathlib |  |
+| `Subgroup.card_commutator_le_of_finite_commutatorSet` | Mathlib | theorem | `Mathlib/GroupTheory/Schreier.lean`, line 222 | `thm:finitely-many-commutators` | Mathlib |  |
+| `Subgroup.closure_mul_image_eq` | Mathlib | theorem | `Mathlib/GroupTheory/Schreier.lean`, line 97 | `thm:schreier-lemma` | Mathlib |  |
+| `Subgroup.closure_mul_image_eq_top` | Mathlib | theorem | `Mathlib/GroupTheory/Schreier.lean`, line 120 | `thm:schreier-lemma` | Mathlib |  |
+| `Subgroup.closure_mul_image_mul_eq_top` | Mathlib | theorem | `Mathlib/GroupTheory/Schreier.lean`, line 68 | `thm:schreier-lemma` | Mathlib |  |
 | `Subgroup.connectedComponentOfOne` | Mathlib | def | `Mathlib/Topology/Algebra/Group/Subgroup.lean`, line 107 | `prop:identity-component` | Mathlib |  |
 | `Subgroup.dense_of_not_isolated_one` | Mathlib | theorem | `Mathlib/Topology/Algebra/Order/Archimedean.lean`, line 50 | `thm:archimedean-subgroups` | Mathlib |  |
 | `Subgroup.dense_or_isCyclic` | Mathlib | theorem | `Mathlib/Topology/Algebra/Order/ArchimedeanDiscrete.lean`, line 67 | `thm:archimedean-subgroups` | Mathlib |  |
 | `Subgroup.dense_xor_isCyclic` | Mathlib | theorem | `Mathlib/Topology/Algebra/Order/ArchimedeanDiscrete.lean`, line 86 | `thm:archimedean-subgroups` | Mathlib |  |
 | `Subgroup.discreteTopology_iff_of_finiteIndex` | Mathlib | lemma | `Mathlib/Topology/Algebra/IsUniformGroup/DiscreteSubgroup.lean`, line 61 | `prop:finite-index-discrete` | Mathlib |  |
 | `Subgroup.discreteTopology_iff_of_isFiniteRelIndex` | Mathlib | lemma | `Mathlib/Topology/Algebra/IsUniformGroup/DiscreteSubgroup.lean`, line 70 | `prop:finite-index-discrete` | Mathlib |  |
+| `Subgroup.exists_finset_card_le_mul` | Mathlib | theorem | `Mathlib/GroupTheory/Schreier.lean`, line 142 | `cor:finite-index-generators` | Mathlib |  |
+| `Subgroup.fg_of_index_ne_zero` | Mathlib | instance | `Mathlib/GroupTheory/Schreier.lean`, line 166 | `cor:finite-index-generators` | Mathlib |  |
 | `Subgroup.isClosed_of_discreteTopology` | Mathlib | instance | `Mathlib/Topology/Algebra/OpenSubgroup.lean`, line 378 | `prop:open-subgroups` | Mathlib |  |
 | `Subgroup.isClosed_of_isLocallyClosedAt` | Mathlib | lemma | `Mathlib/Topology/Algebra/OpenSubgroup.lean`, line 357 | `prop:open-subgroups` | Mathlib |  |
 | `Subgroup.isClosed_of_isOpen` | Mathlib | lemma | `Mathlib/Topology/Algebra/OpenSubgroup.lean`, line 299 | `prop:open-subgroups` | Mathlib |  |
 | `Subgroup.isCyclic_iff_discreteTopology` | Mathlib | lemma | `Mathlib/Topology/Algebra/Order/ArchimedeanDiscrete.lean`, line 111 | `thm:archimedean-subgroups` | Mathlib |  |
+| `Subgroup.isFreeGroupOfIsFreeGroup` | Mathlib | instance | `Mathlib/GroupTheory/FreeGroup/NielsenSchreier.lean`, line 325 | `thm:schreier` | Mathlib |  |
 | `Subgroup.isMulCommutative_topologicalClosure` | Mathlib | instance | `Mathlib/Algebra/HierarchyDesign.lean`, line 310 | `prop:extension-of-identities` | Mathlib |  |
 | `Subgroup.isOpen_mono` | Mathlib | theorem | `Mathlib/Topology/Algebra/OpenSubgroup.lean`, line 281 | `prop:operations-open-subgroups` | Mathlib |  |
 | `Subgroup.isOpen_of_isClosed_of_finiteIndex` | Mathlib | lemma | `Mathlib/Topology/Algebra/Group/ClosedSubgroup.lean`, line 108 | `prop:open-subgroups` | Mathlib |  |
@@ -6793,6 +6857,7 @@ group.
 | `Subgroup.properlyDiscontinuousSMul_opposite_of_tendsto_cofinite` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Subgroup.lean`, line 178 | `prop:discrete-subgroup-translations` | Mathlib |  |
 | `Subgroup.quotient_finite_of_isOpen` | Mathlib | lemma | `Mathlib/Topology/Algebra/OpenSubgroup.lean`, line 313 | `prop:compact-open-subgroups` | Mathlib |  |
 | `Subgroup.quotient_finite_of_isOpen'` | Mathlib | lemma | `Mathlib/Topology/Algebra/OpenSubgroup.lean`, line 324 | `prop:compact-open-subgroups` | Mathlib |  |
+| `Subgroup.rank_le_index_mul_rank` | Mathlib | theorem | `Mathlib/GroupTheory/Schreier.lean`, line 171 | `cor:finite-index-generators` | Mathlib |  |
 | `Subgroup.tendsto_coe_cofinite_of_isDiscrete` | Mathlib | lemma | `Mathlib/Topology/Algebra/OpenSubgroup.lean`, line 388 | `prop:discrete-subgroup-translations` | Mathlib |  |
 | `Subgroup.topologicalClosure` | Mathlib | def | `Mathlib/Topology/Algebra/Group/Subgroup.lean`, line 40 | `prop:closures-in-groups` | Mathlib |  |
 | `Submodule.ClosedComplemented` | Mathlib | def | `Mathlib/Topology/Algebra/Module/Complement.lean`, line 86 | `def:complemented-subspace` | Mathlib |  |
@@ -6875,6 +6940,9 @@ group.
 | `Submodule.triorthogonal_eq_orthogonal` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/Submodule.lean`, line 178 | `prop:orthogonality` | Mathlib |  |
 | `Submonoid.isOpen_units` | Mathlib | lemma | `Mathlib/Topology/Algebra/Group/Units.lean`, line 33 | `prop:units-products` | Mathlib |  |
 | `Submonoid.units_isCompact` | Mathlib | lemma | `Mathlib/Topology/Algebra/Group/Units.lean`, line 143 | `prop:units-closed-embedding`, `prop:units-products` | Mathlib |  |
+| `Submultiplicative.lim` | Mathlib | def | `Mathlib/Analysis/Subadditive.lean`, line 47 | `lem:fekete` | Mathlib |  |
+| `Submultiplicative.lim_le_rpow` | Mathlib | theorem | `Mathlib/Analysis/Subadditive.lean`, line 50 | `lem:fekete` | Mathlib |  |
+| `Submultiplicative.tendsto_lim` | Mathlib | theorem | `Mathlib/Analysis/Subadditive.lean`, line 92 | `lem:fekete` | Mathlib |  |
 | `Subtype.dense_iff` | Mathlib | theorem | `Mathlib/Topology/Constructions.lean`, line 509 | `prop:subspace-closure` | Mathlib |  |
 | `Subtype.dist_eq` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Pseudo/Constructions.lean`, line 66 | `prop:induced-pseudometric` | Mathlib |  |
 | `Subtype.instFrechetUrysohnSpace` | Mathlib | instance | `Mathlib/Topology/Sequences.lean`, line 168 | `prop:frechet-urysohn` | Mathlib |  |

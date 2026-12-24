@@ -200,6 +200,9 @@ stem	primary	secondary	note
 20-group-theory/12-acylindrically-hyperbolic-groups	20F67	20F65 20E07	acylindrical hyperbolicity, hyperbolically embedded subgroups, malnormal embeddings
 20-group-theory/13-finitely-generated-groups	20F05	03E15 20F65 20F67 20E08 20F06	isomorphism, commensurability, virtual isomorphism and quasi-isometry under Borel reducibility
 20-group-theory/14-countable-abelian-groups	20K15	20K10 20K20 03E15	Ulm and Baer invariants, finite rank, Borel completeness
+20-group-theory/15-generators-and-relations	20F05	20E07 20F24	Schreier's lemma, finite presentability, groups with finitely many commutators
+20-group-theory/16-cayley-graphs	20F65	05C25 20F05	word length and word metrics, Cayley graphs, the Gromov product
+20-group-theory/17-growth-of-groups	20F69	20F65 20F05	growth functions, Fekete's lemma, exponential and polynomial growth
 22-topological-groups/01-topological-groups	22A05	54H11	
 22-topological-groups/02-subgroups-quotients-products	22A05	54H11	
 22-topological-groups/03-separation	22A05	54H11 54D10	

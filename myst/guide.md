@@ -201,8 +201,10 @@ sheaves on a space and on a site, Grothendieck toposes, and Giraud's theorem.
 [Group theory and generalizations](#sec-about-group-theory) treats
 automorphism groups of countable structures, profinite groups, and one-sided
 orders on groups: the criteria for their existence, their realisation by
-actions on the real line, Conradian orders, and spaces of orders. It also
-measures the classification of finitely generated groups and of countable
+actions on the real line, Conradian orders, and spaces of orders. It treats
+generators and relations, with Schreier's lemma and finitely presented groups, small
+cancellation, quasi-isometries, hyperbolic groups, Cayley graphs with their word
+metrics, and the growth of groups. It also measures the classification of finitely generated groups and of countable
 abelian groups by Borel reducibility.
 
 [Topological groups, Lie groups](#sec-about-topological-groups) studies groups
