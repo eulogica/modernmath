@@ -1,3 +1,7 @@
+---
+description: "A separable space has a countable dense subset. Bases and subbases of a topology, separability, and first and second countability."
+---
+
 (sec-bases-countability)=
 # Bases, countability axioms, and separable spaces
 
