@@ -158,5 +158,5 @@ Automorphisms were considered next. Lupini proved in 2014 the first part of
 {prf:ref}`thm-automorphisms-classification` (Theorem 1.1 of {cite}`Lupini2014`), and Kerr,
 Lupini, and Phillips proved the second in 2015 {cite:p}`KerrLupiniPhillips2015`. The question
 whether unitary equivalence can be classifiable by countable structures without being smooth,
-when the algebra has no unit, is taken up in [](#sec-spectral-ranks). The text follows the
-articles named here.
+when the algebra has no unit, is taken up in
+[](#sec-dynamical-lengths-preliminary-algebras). The text follows the articles named here.
