@@ -305,7 +305,7 @@ groups.
 version for free actions of finite groups, equivariant CW complexes, infinite loop spaces
 and their maps to finite complexes, homotopy equivalences and contractible spaces, homotopy groups, with the
 contractibility of the unitary group of a Hilbert space, the fundamental groupoid, simply connected spaces, loop
-spaces, H-spaces, and the fundamental group of the circle with winding numbers.
+spaces, H-spaces, the fundamental group of the circle with winding numbers, and fibre bundles.
 
 [Manifolds and cell complexes](#sec-about-manifolds-and-cell-complexes) treats covering maps, with the lifting of paths, homotopies,
 and maps, the action of the fundamental group on the fibres, the homotopy groups of covering spaces, and deck transformations.
