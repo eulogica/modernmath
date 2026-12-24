@@ -85,13 +85,13 @@ By {prf:ref}`thm-matrix-powers-paths` there is a path of length $k$ from $i$ to 
 :label: prop-irreducible-matrix-partition
 
 Let $A$ be a nonnegative matrix, and suppose that $I$ has at least two elements. Then $A$ is irreducible if and only if there is no set
-$K$ with $\emptyset\neq K\neq I$ such that $a_{ij}=0$ for all $i\in K$ and $j\in I\setminus K$.
+$K$ with $\emptyset\neq K\subsetneq I$ such that $a_{ij}=0$ for all $i\in K$ and $j\in I\setminus K$.
 :::
 
 :::{prf:proof}
 Since $I$ has at least two elements, $A$ is irreducible if and only if $D(A)$ is strongly connected
 ({prf:ref}`prop-strong-positive-length`). By {prf:ref}`prop-reachable-boundary` this holds if and only if for every set $K$
-with $\emptyset\neq K\neq I$ there is an arrow of $D(A)$ that leaves $K$. This means that $a_{ij}>0$ for some $i\in K$ and
+with $\emptyset\neq K\subsetneq I$ there is an arrow of $D(A)$ that leaves $K$. This means that $a_{ij}>0$ for some $i\in K$ and
 $j\in I\setminus K$.
 :::
 

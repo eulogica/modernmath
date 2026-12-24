@@ -65,7 +65,8 @@ Two different edges can have the same image. So $f(H)$ can have fewer edges than
 :::{prf:proposition} Images and composition
 :label: prop-hypergraph-image
 
-Let $H$ be a hypergraph, and let $f\colon V(H)\to W$ and $g\colon W\to W'$ be maps. Then $g(f(H))=(g\circ f)(H)$.
+Let $H$ be a hypergraph, and let $f\colon V(H)\to W$ and $g\colon W\to W'$ be maps. Then $g(f(H))=(g\circ f)(H)$, where $g(f(H))$ is the
+image of $f(H)$ under the restriction of $g$ to $f(V(H))$.
 :::
 
 :::{prf:proof}
@@ -135,7 +136,8 @@ The word *hypergraph* was suggested by Berge at a conference in Tihany in 1966. 
 chromatic number of graphs and set systems appeared, and hypergraphs were developed as a common language for the theory of graphs and for
 the theory of set systems (Chapter 7, Section 1.1 of {cite}`HandbookCombinatorics1995`). A conjecture of Erdős, Faber, and Lovász concerns the
 colourings of the edges of a linear hypergraph with $n$ vertices: it says that $n$ colours are enough if edges with a common vertex get
-different colours (Chapter 7, Conjecture 5.35 of {cite}`HandbookCombinatorics1995`). Diestel only considers edges that are not empty
+different colours (Chapter 7, Conjecture 5.35 of {cite}`HandbookCombinatorics1995`). Kang, Kelly, Kühn, Methuku, and Osthus proved it for all
+sufficiently large $n$ (Theorem 1.1 of {cite}`KangKellyKuhnMethukuOsthus2023`). Diestel only considers edges that are not empty
 (Section 1.10 of {cite}`Diestel2025`).
 
 % formalisation-note

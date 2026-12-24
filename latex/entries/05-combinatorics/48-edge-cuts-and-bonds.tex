@@ -129,8 +129,8 @@ union of finitely many pairwise disjoint bonds. Together with $B$ they form $F$.
 \uses{def:edge-cut, def:multigraph-deletion, def:simple-multigraph, def:connected-graph}
 \origin{\cite[Section~1.9]{Diestel2025} for finite graphs}
 We call a multigraph \emph{connected} if its underlying graph is connected. Let $G$ be a connected multigraph, and let $S$ be a set with
-$\emptyset\neq S\neq V(G)$. Then $\delta(S)$ is nonempty, and it is a bond if and only if the multigraphs $G[S]$ and $G[V(G)\setminus S]$
-are connected.
+$\emptyset\neq S\subsetneq V(G)$. Then $\delta(S)$ is nonempty, and it is a bond if and only if the multigraphs $G[S]$ and
+$G[V(G)\setminus S]$ are connected.
 \end{proposition}
 
 \begin{proof}

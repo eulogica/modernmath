@@ -163,7 +163,8 @@ So $f$ identifies vertices, and no edge gets lost. An edge that joins different 
 \uses{def:multigraph-image, def:submultigraph}
 Let $G$ be a multigraph, and let $f\colon V(G)\to W$ and $g\colon W\to W'$ be maps.
 \begin{enumerate}
-\item We have $g(f(G))=(g\circ f)(G)$, and the image of $G$ under the identity map of $V(G)$ is $G$.
+\item We have $g(f(G))=(g\circ f)(G)$, where $g(f(G))$ is the image of $f(G)$ under the restriction of $g$ to $f(V(G))$. The image of $G$
+  under the identity map of $V(G)$ is $G$.
 \item An edge $e$ is incident with $x$ in $f(G)$ if and only if it is incident in $G$ with some vertex $v$ such that $f(v)=x$. Two
   elements $x$ and $y$ of $W$ are adjacent in $f(G)$ if and only if there are adjacent vertices $v$ and $w$ of $G$ with $f(v)=x$ and
   $f(w)=y$.

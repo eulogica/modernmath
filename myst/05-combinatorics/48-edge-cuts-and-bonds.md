@@ -125,8 +125,8 @@ union of finitely many pairwise disjoint bonds. Together with $B$ they form $F$.
 :label: prop-bond-connected-sides
 
 We call a multigraph *connected* if its underlying graph is connected. Let $G$ be a connected multigraph, and let $S$ be a set with
-$\emptyset\neq S\neq V(G)$. Then $\delta(S)$ is nonempty, and it is a bond if and only if the multigraphs $G[S]$ and $G[V(G)\setminus S]$
-are connected.
+$\emptyset\neq S\subsetneq V(G)$. Then $\delta(S)$ is nonempty, and it is a bond if and only if the multigraphs $G[S]$ and
+$G[V(G)\setminus S]$ are connected.
 :::
 
 :::{prf:proof}

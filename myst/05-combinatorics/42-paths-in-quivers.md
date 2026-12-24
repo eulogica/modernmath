@@ -122,15 +122,17 @@ $Q$ is a wide subquiver of the underlying quiver of $\mathrm{Pa}(Q)$, because th
 :::{prf:theorem} Universal property of the free category
 :label: thm-free-category
 
-Let $Q$ be a quiver, let $\mathcal C$ be a category, and let $F$ be a morphism from $Q$ to the underlying quiver of $\mathcal C$. Then
-there is exactly one functor $\widehat F\colon\mathrm{Pa}(Q)\to\mathcal C$ that is equal to $F$ on the vertices and on the arrows of $Q$.
-For a path $p$ from $v$ to $w$ with the arrows $a_1,\dots,a_n$ we have
+Let $Q$ be a quiver, and let $\mathcal C$ be a category. Let $F$ assign an object $F(v)$ of $\mathcal C$ to every vertex $v$ of $Q$ and a
+morphism $F(a)\colon F(v)\to F(w)$ to every arrow $a\colon v\to w$ of $Q$. Then there is exactly one functor
+$\widehat F\colon\mathrm{Pa}(Q)\to\mathcal C$ that is equal to $F$ on the vertices and on the arrows of $Q$. For a path $p$ from $v$ to
+$w$ with the arrows $a_1,\dots,a_n$ we have
 
 $$
 \widehat F(p)=F(a_n)\circ\dots\circ F(a_1),
 $$
 
-and $\widehat F(1_v)$ is the identity morphism of $F(v)$.
+and $\widehat F(1_v)$ is the identity morphism of $F(v)$. If $\mathcal C$ is small, then the condition on $F$ means that $F$ is a morphism
+from $Q$ to the underlying quiver of $\mathcal C$.
 :::
 
 :::{prf:proof}

@@ -71,8 +71,8 @@ Let $Q$ be a quiver. An arrow $a\colon x\to y$ *leaves* a set $S$ of vertices if
 
 1. A vertex $w$ is reachable from a vertex $v$ if and only if for every set $S\subseteq V(Q)$ with $v\in S$ and $w\notin S$ there is an
    arrow that leaves $S$.
-1. If $V(Q)\neq\emptyset$, then $Q$ is strongly connected if and only if for every set $S$ with $\emptyset\neq S\neq V(Q)$ there is an
-   arrow that leaves $S$.
+1. If $V(Q)\neq\emptyset$, then $Q$ is strongly connected if and only if for every set $S$ of vertices with $\emptyset\neq S\neq V(Q)$
+   there is an arrow that leaves $S$.
 :::
 
 :::{prf:proof}

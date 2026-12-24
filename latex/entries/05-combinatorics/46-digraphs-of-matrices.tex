@@ -81,14 +81,14 @@ By Theorem~\ref{thm:matrix-powers-paths} there is a path of length $k$ from $i$ 
 \uses{def:irreducible-matrix}
 \origin{\cite[Section~2]{Frobenius1912}; \cite[(1.1) and (5.2)]{Schneider1977}}
 Let $A$ be a nonnegative matrix, and suppose that $I$ has at least two elements. Then $A$ is irreducible if and only if there is no set
-$K$ with $\emptyset\neq K\neq I$ such that $a_{ij}=0$ for all $i\in K$ and $j\in I\setminus K$.
+$K$ with $\emptyset\neq K\subsetneq I$ such that $a_{ij}=0$ for all $i\in K$ and $j\in I\setminus K$.
 \end{proposition}
 
 \begin{proof}
 \uses{prop:reachable-boundary, prop:strong-positive-length}
 Since $I$ has at least two elements, $A$ is irreducible if and only if $D(A)$ is strongly connected
 (Proposition~\ref{prop:strong-positive-length}). By Proposition~\ref{prop:reachable-boundary} this holds if and only if for every set $K$
-with $\emptyset\neq K\neq I$ there is an arrow of $D(A)$ that leaves $K$. This means that $a_{ij}>0$ for some $i\in K$ and
+with $\emptyset\neq K\subsetneq I$ there is an arrow of $D(A)$ that leaves $K$. This means that $a_{ij}>0$ for some $i\in K$ and
 $j\in I\setminus K$.
 \end{proof}
 
