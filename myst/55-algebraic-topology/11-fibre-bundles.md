@@ -181,10 +181,12 @@ The coordinate change from $h$ to $h'$ is $((x,t),u)\mapsto(\bar x/|x|)\,u$. The
 
 The early history of fibre bundles is told by Zisman {cite:p}`Zisman1999`, whose account is
 followed here. In 1931 Hopf introduced the map of {prf:ref}`ex-fibre-bundles`(3) in a paper on the
-maps from the three-dimensional sphere to the two-dimensional sphere. In 1932 Seifert introduced
-the term “gefaserter Raum” for a three-dimensional manifold that is divided into circles, with an
-axiom on the form of the neighbourhoods of these circles. The projection onto the space of the
-circles is a fibre bundle only in special cases (pp. 607–608 of {cite}`Zisman1999`).
+maps from the three-dimensional sphere to the two-dimensional sphere. He showed that the inverse
+image of every point is a great circle and that the map is not homotopic to a constant map
+(Theorem Ia and pp. 654–656 of {cite}`Hopf1931`). In 1932 Seifert introduced the term “gefaserter
+Raum” for a three-dimensional manifold that is divided into circles, with an axiom on the form of
+the neighbourhoods of these circles. The projection onto the space of the circles is a fibre
+bundle only in special cases (pp. 607–608 of {cite}`Zisman1999`).
 
 Whitney published three papers on bundles of spheres between 1935 and 1940. The terms base and
 total space appeared for the first time in the paper of 1935, and there he remarks that sphere
