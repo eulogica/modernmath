@@ -243,22 +243,24 @@ by (1), and composites of quotient maps are quotient maps ({prf:ref}`prop-quotie
 % history
 
 The correspondence between continuous maps on a product and continuous maps into a space of maps
-was the subject of Fox's paper of 1945 {cite:p}`Fox1945`. According to Morita, Fox proved that the
-exponential map $\Lambda$ is a bijection of $C(X\times Y,Z)$ onto $C(X,C_c(Y,Z))$ for Hausdorff
-spaces $X$ and $Y$ if $Y$ is locally compact, or if $X$ and $Y$ are first countable (p. 671 of
-{cite}`Morita1956`). Fox also proved that a separable metrizable space $Y$ is locally compact if
-$C(Y,\mathbb{R})$ has a topology with the following property: for every space $X$, a map $X\to
-C(Y,\mathbb{R})$ is continuous if and only if its uncurried map is continuous (Theorem 6.1 of
-{cite}`ArensDugundji1951`). In 1946 Arens proved that a completely regular space $Y$ is locally
-compact if there is a coarsest topology on $C(Y,[0,1])$ for which the evaluation map is continuous
-(Theorem 6.2 of {cite}`ArensDugundji1951`; {cite}`Arens1946Topology`).
+was the subject of Fox's paper of 1945. Fox proved that the curried map of every continuous map is
+continuous, and that the exponential map $\Lambda$ is a bijection of $C(X\times Y,Z)$ onto
+$C(X,C_c(Y,Z))$ if $Y$ is regular and locally compact, or if $X$ and $Y$ are first countable
+(Lemma 1 and Theorems 1 and 2, p. 430 of {cite}`Fox1945`). Fox also proved that a separable
+metrizable space $Y$ is locally compact if $C(Y,\mathbb{R})$ has a topology with the following
+property: for every space $X$, a map $X\to C(Y,\mathbb{R})$ is continuous if and only if its
+uncurried map is continuous (Theorem 3, p. 430 of {cite}`Fox1945`). Hurewicz had asked Fox for a
+topology with this property for spaces that are not locally compact (p. 429 of {cite}`Fox1945`).
+In 1946 Arens proved that a completely regular space $Y$ is locally compact if there is a coarsest
+topology on $C(Y,[0,1])$ for which the evaluation map is continuous (Theorem 6.2 of
+{cite}`ArensDugundji1951`; {cite}`Arens1946Topology`).
 
-Engelking credits a paper of Jackson of 1952 with the theorem that $\Lambda$ is an embedding for
-Hausdorff spaces $X$ and $Y$, and a homeomorphism if in addition $Y$ is locally compact (notes to
-Section 3.4 of {cite}`Engelking1989`; {cite}`Jackson1952Products`). In 1956 Morita proved the
-first of these results again, and showed that $\Lambda$ is a homeomorphism if $X\times Y$ is a
-$k$-space (Theorems 1 and 2 of {cite}`Morita1956`). He was interested in the case in which one of
-the spaces is a CW complex and the other one is a compact Hausdorff space.
+Jackson proved in 1952 that $\Lambda$ is an embedding for Hausdorff spaces $X$ and $Y$, and a
+homeomorphism if in addition $Y$ is locally compact (Theorem 1.1 and Corollary 1.3, p. 327 of
+{cite}`Jackson1952Products`; notes to Section 3.4 of {cite}`Engelking1989`). In 1956 Morita
+proved the first of these results again, and showed that $\Lambda$ is a homeomorphism if
+$X\times Y$ is a $k$-space (Theorems 1 and 2 of {cite}`Morita1956`). He was interested in the
+case in which one of the spaces is a CW complex and the other one is a compact Hausdorff space.
 
 Arens and Dugundji call a topology on $C(Y,Z)$ *proper* if the curried map of every continuous map
 is continuous, and *admissible* if the evaluation map is continuous (Section 2 of

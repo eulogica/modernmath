@@ -84,11 +84,12 @@ The theorem on limits of classes of finite structures is due to Fraïssé, in a 
 extends to relations properties of linear orders {cite:p}`Fraisse1954`. Ramsey's theorem for
 finite sets is of 1930 {cite:p}`Ramsey1930`. The search for classes of finite structures that
 satisfy a similar theorem began around 1970, with the theorem of Graham and Rothschild on
-parameter sets {cite:p}`GrahamRothschild1971` and that of Graham, Leeb, and Rothschild on vector
-spaces over a finite field {cite:p}`GrahamLeebRothschild1972`. Nešetřil and Rödl proved the
-Ramsey property for finite ordered graphs, and for those without complete subgraphs of a given
-size {cite:p}`NesetrilRodl1977, NesetrilRodl1983`; Abramson and Harrington found the result for
-ordered graphs and hypergraphs independently {cite:p}`AbramsonHarrington1978`.
+parameter sets (Section 7 of {cite}`GrahamRothschild1971`) and that of Graham, Leeb, and
+Rothschild on vector spaces over a finite field {cite:p}`GrahamLeebRothschild1972`. Nešetřil and
+Rödl proved the Ramsey property for finite ordered graphs, and for those without complete
+subgraphs of a given size {cite:p}`NesetrilRodl1977, NesetrilRodl1983`; Abramson and Harrington
+found the result for ordered graphs and hypergraphs independently
+{cite:p}`AbramsonHarrington1978`.
 
 The two theories met topological dynamics in Pestov's paper of 1998, where Ramsey's theorem
 gives the extreme amenability of $\mathrm{Aut}(\mathbb{Q},<)$ {cite:p}`Pestov1998`, and in the

@@ -369,11 +369,13 @@ induces the given topologies on the groups $G_n$.
 % history
 
 Spaces whose topology is determined by a sequence of compact sets occur in the work of Graev on free topological groups of
-1948 {cite:p}`Graev1948`, in Milnor's construction of universal bundles, where the product of two of them is treated
-{cite:p}`Milnor1956`, and in the work of Morita on quotients of locally compact spaces {cite:p}`Morita1956D`, both of 1956.
-Franklin and Smith Thomas collected their properties in a survey of 1977, which gives the history of the notion
-{cite:p}`FranklinSmithThomas1977`. Mack, Morris, and Ordman used $k_\omega$-groups in 1973 in the study of free topological
-groups {cite:p}`MackMorrisOrdman1973`.
+1948 {cite:p}`Graev1948`, in Milnor's construction of universal bundles, where the product of two countable CW complexes is
+treated (Lemma 2.1, p. 272 of {cite}`Milnor1956`), and in the work of Morita on quotients of locally compact spaces, both
+of 1956. Morita showed that the $k_\omega$-spaces are exactly the Hausdorff quotients of the locally compact Hausdorff
+spaces with the Lindelöf property, and that they are paracompact and normal (Theorem 5 and Lemma 5, p. 546 of
+{cite}`Morita1956D`). Franklin and Smith Thomas collected their properties in a survey of 1977, which gives the history of
+the notion {cite:p}`FranklinSmithThomas1977`. Mack, Morris, and Ordman used $k_\omega$-groups in 1973 in the study of free
+topological groups (Section 2 and Theorem 4 of {cite}`MackMorrisOrdman1973`).
 
 In general the final topology on an increasing union of topological groups is not a group topology. Tatsuuma, Shimomura,
 and Hirai gave an example in 1998, and proved that for a sequence of locally compact groups it is one

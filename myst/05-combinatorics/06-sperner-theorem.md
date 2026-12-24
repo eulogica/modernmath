@@ -350,9 +350,10 @@ an antichain by the sets in their shadow, and rests on the count of {prf:ref}`le
 
 The LYM inequality is named after Lubell, Yamamoto, and Meshalkin. Yamamoto found it in 1954 when he estimated the number of
 elements of a free distributive lattice, which are described by antichains (Section 6 of {cite}`Yamamoto1954`). His argument is the
-one given here. It was found again by Meshalkin in 1963 {cite:p}`Meshalkin1963` and by Lubell in 1966 {cite:p}`Lubell1966`, as
-Frankl and Tokushige report, who give a proof by circular permutations (Theorem 5.2 of {cite}`FranklTokushige2018`). Lubell counted the
-maximal chains of subsets that pass through an antichain, as Ahlswede and Zhang recall (Section 1 of {cite}`AhlswedeZhang1990`).
+one given here. It was found again by Meshalkin in 1963, as the case of two parts of an inequality on ordered partitions of a set into
+$r$ parts (Lemma, p. 203 of {cite}`Meshalkin1963`), and by Lubell in 1966, who counted the maximal chains of subsets that pass through
+the members of an antichain (Theorem, p. 299 of {cite}`Lubell1966`). Frankl and Tokushige give a proof by circular permutations
+(Theorem 5.2 of {cite}`FranklTokushige2018`).
 
 Ahlswede and Zhang published their identity in 1990. They obtained it by counting also the chains that do not meet the
 antichain, and the proof above is theirs (Theorem 1 of {cite}`AhlswedeZhang1990`).

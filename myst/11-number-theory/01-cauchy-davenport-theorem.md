@@ -192,14 +192,18 @@ says that for a prime number $p$ and integers $B$ and $C$ that are not divisible
 divides $t^2+Bu^2+C$. His seventh theorem is {prf:ref}`thm-cauchy-davenport` for two sets with $\alpha+1$ and $\beta+1$ elements
 such that $\alpha+\beta+1\leq p$. For the proof he moves to the first set those elements of the second one that do not belong to the
 first one, so the pair is replaced by the union and the intersection of the two sets (pp. 39 and 44–48 of {cite}`Cauchy1813`). Davenport
-found the theorem independently (Section 1 of {cite}`DeVos2016`). According to Wheeler, his paper appeared in 1935, and he learned of the
-memoir of Cauchy only in 1947 (Section 1 of {cite}`Wheeler2012`). We have not seen the papers of Davenport.
+found the theorem again in 1935, as an analogue modulo $p$ of a conjecture on the density of the sum of two sequences that the work of
+Khintchine had suggested (Theorem A, p. 30 of {cite}`Davenport1935`). A note of Davenport of 1947 points out that Cauchy had already
+proved it (pp. 100–101 of {cite}`Davenport1947`).
 
 For finite groups {prf:ref}`thm-cauchy-davenport-groups` was proved independently by Károlyi and by Wheeler, who used the theorem
 that every finite group of odd order is solvable {cite:p}`Wheeler2012`. DeVos proved the theorem for all groups with the short
 argument that is given here. He says that the transform of {prf:ref}`lem-sumset-transform` seems to have appeared first in a paper of
-Kemperman (Section 1 of {cite}`DeVos2016`). He defines $p(G)$ as the smallest order of a nontrivial finite subgroup, which is the same number
-by {prf:ref}`prop-minimal-order`.
+Kemperman (Section 1 of {cite}`DeVos2016`). This paper, of 1956, uses it for semigroups, and shows that nonempty finite subsets $A$ and $B$
+of a group satisfy $|AB|\geq|A|+|B|-1$ if every element other than the identity has order at least $|A|+|B|-1$ (proof of Theorem 5 and its
+Corollary, pp. 251–252 of {cite}`Kemperman1956`). This contains {prf:ref}`cor-cauchy-davenport-torsion-free`, and the case
+$|A|+|B|-1\leq p(G)$ of {prf:ref}`thm-cauchy-davenport-groups`. DeVos defines $p(G)$ as the smallest order of a nontrivial finite subgroup,
+which is the same number by {prf:ref}`prop-minimal-order`.
 
 % formalisation-note
 

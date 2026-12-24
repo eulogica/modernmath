@@ -1152,13 +1152,14 @@ Levi had used for Dirichlet's principle {cite:p}`Riesz1934, Levi1906`.
 
 Fréchet proved in 1935 that a separable complete normed space can be identified with Hilbert
 space if and only if this is so for its three-dimensional subspaces and the three-dimensional
-Euclidean space {cite:p}`Frechet1935`. Jordan and von Neumann showed that two-dimensional
-subspaces suffice, by means of the parallelogram law {cite:p}`JordanVonNeumann1935`.
-{prf:ref}`thm-jordan-von-neumann` is therefore attributed to Fréchet, von Neumann, and Jordan
-(Comments on Chapter 5, item 1, Theorem 5.12 of {cite}`Brezis2011`). The second statement of
-{prf:ref}`rem-hilbert-characterisations` is a theorem of Lindenstrauss and Tzafriri of 1971
-(Theorem 1 of {cite}`LindenstraussTzafriri1971`); there is an account in the book of Albiac and
-Kalton (Theorem 12.4.4 of {cite}`AlbiacKalton2006`).
+Euclidean space (pp. 710 and 717–718 of {cite}`Frechet1935`). Jordan and von Neumann showed
+that two-dimensional subspaces suffice, by means of the parallelogram law (Theorem I and
+Section 4 of {cite}`JordanVonNeumann1935`). {prf:ref}`thm-jordan-von-neumann` is therefore
+attributed to Fréchet, von Neumann, and Jordan (Comments on Chapter 5, item 1, Theorem 5.12 of
+{cite}`Brezis2011`). The second statement of {prf:ref}`rem-hilbert-characterisations` is a
+theorem of Lindenstrauss and Tzafriri of 1971 (Theorem 1 of {cite}`LindenstraussTzafriri1971`);
+there is an account in the book of Albiac and Kalton (Theorem 12.4.4 of
+{cite}`AlbiacKalton2006`).
 
 In the book of Brezis the Lax–Milgram theorem is a corollary of a theorem of Stampacchia on
 closed convex sets, and the proof of {prf:ref}`thm-lax-milgram` is the direct argument that the

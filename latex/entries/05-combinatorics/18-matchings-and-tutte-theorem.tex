@@ -139,7 +139,7 @@ them. We apply Proposition~\ref{prop:clique-matching} again and get a perfect ma
 
 \begin{theorem}[Tutte's theorem]\label{thm:tutte}
 \uses{def:graph-matching, def:connected-graph, def:subgraph}
-\origin{\cite[Theorem~2.2.1]{Diestel2025}; \cite[Chapter~3, Theorem~3.2]{HandbookCombinatorics1995}}
+\origin{\cite[Theorem~IV]{Tutte1947}; \cite[Theorem~2.2.1]{Diestel2025}; \cite[Chapter~3, Theorem~3.2]{HandbookCombinatorics1995}}
 A finite graph $G$ has a perfect matching if and only if
 \[
 q(G-S)\leq|S|\qquad\text{for every set }S\subseteq V(G),
@@ -213,11 +213,14 @@ matching. This follows from Tutte's theorem \cite[Corollary~2.2.2]{Diestel2025}.
 \emph{Handbook of combinatorics} traces Petersen's theorem back to an attempt of Tait of 1880 to prove the four
 colour conjecture \cite[Chapter~3, Section~3.1]{HandbookCombinatorics1995}.
 
-Tutte's theorem is from 1947 \cite[Theorem~2.2.1]{Diestel2025}. Tutte's proof used Pfaffians, and several other
-proofs have been found since \cite[Chapter~3, Section~3.1]{HandbookCombinatorics1995}. The proof given here
-follows the one in Diestel's book, which is based on a proof of Lovász of 1975
-\cite[Chapter~2, notes]{Diestel2025}. Its last step, which starts from the edges in which two perfect matchings
-differ, is the one of the proof in Mathlib.
+Tutte's theorem is from 1947 \cite[Theorem~IV, p.~110]{Tutte1947}. The paper deduces from it that every edge of
+a connected graph with an even number of vertices, all of the same degree $d$, belongs to a perfect matching if
+the graph cannot be disconnected by removing fewer than $d-1$ vertices, and notes that this contains Petersen's
+theorem \cite[p.~108 and Corollary of Theorem~V, p.~111]{Tutte1947}. Tutte's proof used Pfaffians, and several
+other proofs have been found since \cite[Chapter~3, Section~3.1]{HandbookCombinatorics1995}. The proof given
+here follows the one in Diestel's book, which is based on a proof of Lovász of 1975 \cite[Chapter~2,
+notes]{Diestel2025}. Its last step, which starts from the edges in which two perfect matchings differ, is the
+one of the proof in Mathlib.
 
 For bipartite graphs there is a stronger result. Kőnig proved in 1931 that in a finite bipartite graph the
 largest number of edges of a matching is the vertex cover number \cite[Theorem~2.1.1]{Diestel2025}. In every

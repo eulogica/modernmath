@@ -157,13 +157,16 @@ analytic functions (Historical Note to Chapter X, p. 347 of {cite}`Bourbaki1989b
 Fréchet generalised Arzelà's theorem to real-valued functions on compact sets of an abstract kind
 that contain a dense countable subset (nos. 18 and 19, pp. 13–14 of {cite}`Frechet1906`).
 
-Myers proved in 1946 a theorem on continuous maps from a locally compact or first countable space
-to a metric space {cite:p}`Myers1946`, and Gale extended it in 1950 to $k$-spaces and regular
-spaces $Y$, with a condition in the place of equicontinuity that needs no uniformity (p. 303 and
-Theorem 1 of {cite}`Gale1950`). According to Engelking, Bourbaki's book of 1949 has the theorem
-for uniform spaces $Y$ and locally compact spaces $X$, and implicitly, in an exercise, for
-$k$-spaces, for which Kelley proved it in 1955 (notes to Section 8.2 of {cite}`Engelking1989`;
-Chapter 7, Theorem 18 of {cite}`Kelley1975`).
+Myers proved in 1946 a theorem on sets of continuous maps from a space $X$ to a metric space $Y$,
+with the compact-open topology. If $X$ is locally compact or first countable, every relatively
+compact set of maps is equicontinuous. If $X$ is connected and $Y$ is locally compact and
+complete, an equicontinuous set of maps is relatively compact as soon as its values at one point
+form a relatively compact set (Theorem 4.1, pp. 497–498 of {cite}`Myers1946`). Gale extended the
+theorem in 1950 to $k$-spaces and regular spaces $Y$, with a condition in the place of
+equicontinuity that needs no uniformity (p. 303 and Theorem 1 of {cite}`Gale1950`). According to
+Engelking, Bourbaki's book of 1949 has the theorem for uniform spaces $Y$ and locally compact
+spaces $X$, and implicitly, in an exercise, for $k$-spaces, for which Kelley proved it in 1955
+(notes to Section 8.2 of {cite}`Engelking1989`; Chapter 7, Theorem 18 of {cite}`Kelley1975`).
 
 The text follows Bourbaki (Chapter X, §2, no. 5 of {cite}`Bourbaki1989b`). There
 {prf:ref}`thm-totally-bounded-maps` is the main form of the theorem. Bourbaki, Kelley, and

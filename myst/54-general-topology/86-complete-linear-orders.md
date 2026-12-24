@@ -265,9 +265,11 @@ linearly ordered set without gaps, that is, a complete one, and let $M\subseteq 
 set. Then every cover of $M$ by open rays and open intervals of $N$ contains a finite cover
 (Theorem B, pp. 20–21 of {cite}`HaarKonig1911`). They mention that these conditions are also
 necessary, and that F. Riesz had proved the theorem in the case in which $N$ is perfect and
-connected and $M$ is an interval. Willard credits a paper of Frink on topologies in lattices with
-the compactness of the linearly ordered spaces in which all nonempty sets have a supremum and an
-infimum (notes to Section 17 of {cite}`Willard1970`).
+connected and $M$ is an interval. In 1942 Frink studied the interval topology of a lattice, in
+which the closed intervals form a subbase of the closed sets. It is the order topology if the
+lattice is linearly ordered, and every complete lattice is compact in it (Theorems 3 and 9 of
+{cite}`Frink1942`). This contains the compactness of the linearly ordered spaces in which all
+nonempty sets have a supremum and an infimum (notes to Section 17 of {cite}`Willard1970`).
 
 The page follows Munkres (Sections 24 and 27 of {cite}`Munkres2000`), Bourbaki (Chapter IV, §2,
 Exercises 6 to 8, and §5, Exercise 7 of {cite}`Bourbaki1989`), Engelking (Problem 3.12.3 of
