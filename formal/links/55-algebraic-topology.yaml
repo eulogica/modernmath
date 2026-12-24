@@ -22,6 +22,12 @@ def:contractible-space:
     checked: 2026-12-24
 
 def:homotopy-groups:
+  - decl: [HomotopyGroup, HomotopyGroup.Pi, Cube.boundary, GenLoop.Homotopic, HomotopyGroup.group]
+    match: partial
+    note: >-
+      The groups for all n, with the coordinates of the cube indexed by an arbitrary set N. The product
+      has the opposite order.
+    checked: 2026-12-24
   - decl: [FundamentalGroup]
     match: partial
     note: >-
@@ -343,4 +349,144 @@ prop:simply-connected-sets:
       Item (3), for a group that acts by homeomorphisms, and for the nonzero elements of a group with
       zero. The first declaration has an additive version, which Lean generates from it and which gives
       the translations.
+    checked: 2026-12-24
+
+# Second part of batch B1: loop spaces, homotopy groups, and H-spaces.
+
+def:loop-space:
+  - decl: [GenLoop, GenLoop.const, GenLoop.transAt, GenLoop.symmAt]
+    match: definition
+    note: >-
+      Mathlib indexes the coordinates of the cube by an arbitrary set N in place of the numbers from 1
+      to n. The topology is that of a subspace of the space of continuous maps with the compact-open
+      topology.
+    checked: 2026-12-24
+  - decl: [LoopSpace, genLoopEquivOfUnique]
+    match: partial
+    note: >-
+      The case n = 1. The loop space is defined as the space of the paths from x to x, and the second
+      declaration is its bijection with the 1-dimensional loops.
+    checked: 2026-12-24
+  - decl: [genLoopHomeoOfIsEmpty]
+    match: partial
+    note: >-
+      The remark after the definition: the 0-dimensional loops form a space that is homeomorphic to X.
+    checked: 2026-12-24
+
+prop:loop-space-maps:
+  - decl: [GenLoop.instContinuousEval, Path.continuous_uncurry_iff]
+    match: partial
+    note: >-
+      Item (1). The first declaration is the continuity of the evaluation map. The second is the
+      criterion for the continuity of a map into a loop space, for n = 1 and more generally for spaces
+      of paths.
+    checked: 2026-12-24
+  - decl: [GenLoop.congr]
+    match: partial
+    note: >-
+      The second claim of item (2), for a map that permutes the coordinates.
+    checked: 2026-12-24
+  - decl: [Path.continuous_trans, Path.continuous_symm]
+    match: partial
+    note: >-
+      Item (3) for n = 1, and more generally for spaces of paths.
+    checked: 2026-12-24
+  - decl: [GenLoop.transAt_distrib]
+    match: partial
+    note: >-
+      Item (5).
+    checked: 2026-12-24
+
+thm:iterated-loop-spaces:
+  - decl: [GenLoop.genLoopGenLoopEquiv]
+    match: partial
+    note: >-
+      The homeomorphism of item (1). Its compatibility with the operations is not stated.
+    checked: 2026-12-24
+  - decl: [GenLoop.toLoop, GenLoop.fromLoop, GenLoop.loopHomeo, GenLoop.fromLoop_trans_toLoop, GenLoop.fromLoop_symm_toLoop]
+    match: partial
+    note: >-
+      Item (2). The last two declarations are the compatibility with the operations.
+    checked: 2026-12-24
+
+prop:homotopy-classes-loop-spaces:
+  - decl: [homotopyGroupEquivZerothHomotopyOfIsEmpty, HomotopyGroup.pi0EquivZerothHomotopy]
+    match: partial
+    note: >-
+      Item (1) for n = 0.
+    checked: 2026-12-24
+  - decl: [GenLoop.homotopicTo, GenLoop.homotopicFrom, homotopyGroupEquivFundamentalGroup]
+    match: partial
+    note: >-
+      Item (2). The first two declarations are the two directions of the equivalence.
+    checked: 2026-12-24
+
+thm:eckmann-hilton:
+  - decl: [EckmannHilton.one, EckmannHilton.mul, EckmannHilton.mul_comm, EckmannHilton.mul_assoc, EckmannHilton.commMonoid, EckmannHilton.commGroup]
+    match: same
+    note: >-
+      The six declarations are the equality of the units, the equality of the operations, commutativity,
+      associativity, and the structures of a commutative monoid and of a commutative group.
+    checked: 2026-12-24
+
+thm:homotopy-group-structure:
+  - decl: [HomotopyGroup.auxGroup, HomotopyGroup.group, HomotopyGroup.one_def, HomotopyGroup.mul_spec, HomotopyGroup.inv_spec]
+    match: partial
+    note: >-
+      Item (1). The first declaration is the structure for the coordinate i. The product has the
+      opposite order: the product of the classes of p and q is the class of the loop that is given by q
+      and then by p.
+    checked: 2026-12-24
+  - decl: [HomotopyGroup.auxGroup_indep, HomotopyGroup.transAt_indep, HomotopyGroup.symmAt_indep]
+    match: partial
+    note: >-
+      Item (2).
+    checked: 2026-12-24
+  - decl: [HomotopyGroup.commGroup]
+    match: partial
+    note: >-
+      Item (3).
+    checked: 2026-12-24
+  - decl: [homotopyGroupEquivFundamentalGroup, HomotopyGroup.pi1MulEquivFundamentalGroup, HomotopyGroup.homotopyGroupOfUniqueMulEquivFundamentalGroup]
+    match: partial
+    note: >-
+      The first claim of item (4). The group structure is defined by transport along the first
+      declaration. The other two are the isomorphism with the fundamental group of X for n = 1.
+    checked: 2026-12-24
+
+prop:homotopy-groups-functorial:
+  - decl: [FundamentalGroup.map]
+    match: partial
+    note: >-
+      Item (1) for n = 1.
+    checked: 2026-12-24
+
+def:h-space:
+  - decl: [HSpace]
+    match: partial
+    note: >-
+      The definition of an H-space. Homotopy associativity, homotopy commutativity, and homotopy
+      inverses are not in Mathlib.
+    checked: 2026-12-24
+
+prop:h-space-constructions:
+  - decl: [IsTopologicalGroup.toHSpace, IsTopologicalGroup.hSpace, IsTopologicalGroup.one_eq_hSpace_e]
+    match: partial
+    note: >-
+      Item (1), except for the claims on associativity and inverses. The first declaration is for a
+      continuous multiplication with a unit, the second for a topological group.
+    checked: 2026-12-24
+  - decl: [HSpace.prod]
+    match: partial
+    note: >-
+      The first claim of item (2), for two factors.
+    checked: 2026-12-24
+
+thm:loop-space-h-group:
+  - decl: [Path.delayReflRight, Path.continuous_delayReflRight, Path.delayReflRight_zero, Path.delayReflRight_one, Path.delayReflLeft, Path.continuous_delayReflLeft, Path.delayReflLeft_zero, Path.delayReflLeft_one]
+    match: partial
+    note: >-
+      The claim of item (1) that the loop space is an H-space, for n = 1. The declarations are the
+      homotopies to the identity map. The structure of an H-space that is made of them is an instance
+      without a name.
     checked: 2026-12-24

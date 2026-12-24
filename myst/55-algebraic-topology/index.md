@@ -1,5 +1,5 @@
 ---
-description: "Algebraic topology, the area 55-XX of MSC2020 in ModernMath, with the Borsuk–Ulam theorem, equivariant CW complexes, infinite loop spaces, homotopy equivalences, homotopy groups, CW complexes, and the fundamental groupoid."
+description: "Algebraic topology, the area 55-XX of MSC2020 in ModernMath, with the Borsuk–Ulam theorem, equivariant CW complexes, infinite loop spaces, homotopy equivalences, homotopy groups, CW complexes, the fundamental groupoid, loop spaces, and H-spaces."
 ---
 
 (sec-about-algebraic-topology)=
@@ -9,11 +9,13 @@ This area of [ModernMath](#sec-modernmath) is the area 55-XX of MSC2020, the
 Mathematics Subject Classification. Its pages treat, in the sub-area 55Mxx Classical topics in algebraic
 topology, [the Borsuk–Ulam theorem](#sec-borsuk-ulam) and its version for free actions of finite groups;
 in the sub-area 55Pxx Homotopy theory, [equivariant CW complexes](#sec-equivariant-cw-complexes),
-[infinite loop spaces](#sec-infinite-loop-spaces) with their maps to finite complexes, and
-[homotopy equivalences](#sec-homotopy-equivalences) with contractible and locally contractible spaces; and, in the
+[infinite loop spaces](#sec-infinite-loop-spaces) with their maps to finite complexes,
+[homotopy equivalences](#sec-homotopy-equivalences) with contractible and locally contractible spaces, and
+[H-spaces](#sec-h-spaces); and, in the
 sub-area 55Qxx Homotopy groups, [homotopy groups and CW complexes](#sec-homotopy-groups), with the
-contractibility of the unitary group of a Hilbert space, [the fundamental groupoid](#sec-fundamental-groupoid) of a space, and
-[the fundamental group](#sec-fundamental-group) with simply connected spaces. Permanent tags assigned in this area begin
+contractibility of the unitary group of a Hilbert space, [the fundamental groupoid](#sec-fundamental-groupoid) of a space,
+[the fundamental group](#sec-fundamental-group) with simply connected spaces, and [loop spaces](#sec-loop-spaces) with the
+higher homotopy groups. Permanent tags assigned in this area begin
 with X.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary

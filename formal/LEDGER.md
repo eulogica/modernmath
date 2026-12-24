@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 92 | 92 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 8729 | 93 | 0 | 8822 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 8787 | 93 | 0 | 8880 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -1250,6 +1250,7 @@ group.
 | `CovBySMul.of_subset` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/CovBySMul.lean`, line 44 | `prop:covered-by-translates` | Mathlib |  |
 | `CovBySMul.subset` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/CovBySMul.lean`, line 80 | `prop:covered-by-translates` | Mathlib |  |
 | `CovBySMul.trans` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/CovBySMul.lean`, line 56 | `prop:covered-by-translates` | Mathlib |  |
+| `Cube.boundary` | Mathlib | def | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 59 | `def:homotopy-groups` | Mathlib |  |
 | `DFA` | Mathlib | structure | `Mathlib/Computability/DFA.lean`, line 59 | `def:finite-automaton` | Mathlib |  |
 | `DFA.accepts` | Mathlib | def | `Mathlib/Computability/DFA.lean`, line 124 | `def:finite-automaton` | Mathlib |  |
 | `DFA.acceptsFrom` | Mathlib | def | `Mathlib/Computability/DFA.lean`, line 118 | `def:finite-automaton` | Mathlib |  |
@@ -1540,6 +1541,12 @@ group.
 | `EReal.nhds_top_basis` | Mathlib | theorem | `Mathlib/Topology/Instances/EReal/Lemmas.lean`, line 106 | `thm:extended-real-topology` | Mathlib |  |
 | `EReal.tendsto_nhds_bot_iff_real` | Mathlib | theorem | `Mathlib/Topology/Instances/EReal/Lemmas.lean`, line 136 | `thm:extended-real-topology` | Mathlib |  |
 | `EReal.tendsto_nhds_top_iff_real` | Mathlib | theorem | `Mathlib/Topology/Instances/EReal/Lemmas.lean`, line 117 | `thm:extended-real-topology` | Mathlib |  |
+| `EckmannHilton.commGroup` | Mathlib | abbrev | `Mathlib/GroupTheory/EckmannHilton.lean`, line 100 | `thm:eckmann-hilton` | Mathlib |  |
+| `EckmannHilton.commMonoid` | Mathlib | abbrev | `Mathlib/GroupTheory/EckmannHilton.lean`, line 89 | `thm:eckmann-hilton` | Mathlib |  |
+| `EckmannHilton.mul` | Mathlib | theorem | `Mathlib/GroupTheory/EckmannHilton.lean`, line 63 | `thm:eckmann-hilton` | Mathlib |  |
+| `EckmannHilton.mul_assoc` | Mathlib | theorem | `Mathlib/GroupTheory/EckmannHilton.lean`, line 81 | `thm:eckmann-hilton` | Mathlib |  |
+| `EckmannHilton.mul_comm` | Mathlib | theorem | `Mathlib/GroupTheory/EckmannHilton.lean`, line 74 | `thm:eckmann-hilton` | Mathlib |  |
+| `EckmannHilton.one` | Mathlib | theorem | `Mathlib/GroupTheory/EckmannHilton.lean`, line 56 | `thm:eckmann-hilton` | Mathlib |  |
 | `Encodable.encode_inl` | Mathlib | theorem | `Mathlib/Logic/Encodable/Basic.lean`, line 245 | `def:standard-codings` | Mathlib |  |
 | `Encodable.encode_inr` | Mathlib | theorem | `Mathlib/Logic/Encodable/Basic.lean`, line 249 | `def:standard-codings` | Mathlib |  |
 | `Encodable.encode_list_cons` | Mathlib | theorem | `Mathlib/Logic/Equiv/List.lean`, line 78 | `def:standard-codings` | Mathlib |  |
@@ -2514,7 +2521,7 @@ group.
 | `FundamentalGroup.fundamentalGroupMulEquivOfPath` | Mathlib | def | `Mathlib/AlgebraicTopology/FundamentalGroupoid/FundamentalGroup.lean`, line 48 | `prop:change-of-base-point` | Mathlib |  |
 | `FundamentalGroup.fundamentalGroupMulEquivOfPathConnected` | Mathlib | def | `Mathlib/AlgebraicTopology/FundamentalGroupoid/FundamentalGroup.lean`, line 55 | `prop:change-of-base-point` | Mathlib |  |
 | `FundamentalGroup.inv_def` | Mathlib | theorem | `Mathlib/AlgebraicTopology/FundamentalGroupoid/FundamentalGroup.lean`, line 45 | `def:fundamental-groupoid` | Mathlib |  |
-| `FundamentalGroup.map` | Mathlib | def | `Mathlib/AlgebraicTopology/FundamentalGroupoid/FundamentalGroup.lean`, line 79 | `def:homotopy-groups` | Mathlib |  |
+| `FundamentalGroup.map` | Mathlib | def | `Mathlib/AlgebraicTopology/FundamentalGroupoid/FundamentalGroup.lean`, line 79 | `def:homotopy-groups`, `prop:homotopy-groups-functorial` | Mathlib |  |
 | `FundamentalGroup.mapOfEq` | Mathlib | def | `Mathlib/AlgebraicTopology/FundamentalGroupoid/FundamentalGroup.lean`, line 85 | `def:homotopy-groups` | Mathlib |  |
 | `FundamentalGroup.mul_def` | Mathlib | theorem | `Mathlib/AlgebraicTopology/FundamentalGroupoid/FundamentalGroup.lean`, line 44 | `def:fundamental-groupoid` | Mathlib |  |
 | `FundamentalGroup.one_def` | Mathlib | theorem | `Mathlib/AlgebraicTopology/FundamentalGroupoid/FundamentalGroup.lean`, line 43 | `def:fundamental-groupoid` | Mathlib |  |
@@ -2532,6 +2539,22 @@ group.
 | `FundamentalGroupoidFunctor.prodIso` | Mathlib | def | `Mathlib/AlgebraicTopology/FundamentalGroupoid/Product.lean`, line 176 | `prop:fundamental-groupoid-products` | Mathlib |  |
 | `GaloisConnection.cof_le` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Cofinality/Basic.lean`, line 174 | `prop:cofinality-orders` | Mathlib |  |
 | `GaloisConnection.isLUB_l_image` | Mathlib | theorem | `Mathlib/Order/GaloisConnection/Basic.lean`, line 73 | `prop:heyting-adjunction` | Mathlib |  |
+| `GenLoop` | Mathlib | def | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 97 | `def:loop-space` | Mathlib |  |
+| `GenLoop.Homotopic` | Mathlib | def | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 233 | `def:homotopy-groups` | Mathlib |  |
+| `GenLoop.congr` | Mathlib | def | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 160 | `prop:loop-space-maps` | Mathlib |  |
+| `GenLoop.const` | Mathlib | def | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 145 | `def:loop-space` | Mathlib |  |
+| `GenLoop.fromLoop` | Mathlib | def | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 286 | `thm:iterated-loop-spaces` | Mathlib |  |
+| `GenLoop.fromLoop_symm_toLoop` | Mathlib | theorem | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 432 | `thm:iterated-loop-spaces` | Mathlib |  |
+| `GenLoop.fromLoop_trans_toLoop` | Mathlib | theorem | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 428 | `thm:iterated-loop-spaces` | Mathlib |  |
+| `GenLoop.genLoopGenLoopEquiv` | Mathlib | def | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 219 | `thm:iterated-loop-spaces` | Mathlib |  |
+| `GenLoop.homotopicFrom` | Mathlib | theorem | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 377 | `prop:homotopy-classes-loop-spaces` | Mathlib |  |
+| `GenLoop.homotopicTo` | Mathlib | theorem | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 348 | `prop:homotopy-classes-loop-spaces` | Mathlib |  |
+| `GenLoop.instContinuousEval` | Mathlib | instance | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 124 | `prop:loop-space-maps` | Mathlib |  |
+| `GenLoop.loopHomeo` | Mathlib | def | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 313 | `thm:iterated-loop-spaces` | Mathlib |  |
+| `GenLoop.symmAt` | Mathlib | def | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 416 | `def:loop-space` | Mathlib |  |
+| `GenLoop.toLoop` | Mathlib | def | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 266 | `thm:iterated-loop-spaces` | Mathlib |  |
+| `GenLoop.transAt` | Mathlib | def | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 401 | `def:loop-space` | Mathlib |  |
+| `GenLoop.transAt_distrib` | Mathlib | theorem | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 420 | `prop:loop-space-maps` | Mathlib |  |
 | `GeneralizedHeytingAlgebra` | Mathlib | class | `Mathlib/Order/Heyting/Basic.lean`, line 96 | `def:heyting-algebra` | Mathlib |  |
 | `GeneralizedHeytingAlgebra.toDistribLattice` | Mathlib | instance | `Mathlib/Order/Heyting/Basic.lean`, line 352 | `prop:heyting-adjunction` | Mathlib |  |
 | `Graph` | Mathlib | structure | `Mathlib/Combinatorics/Graph/Basic.lean`, line 90 | `def:multigraph` | Mathlib |  |
@@ -2630,6 +2653,8 @@ group.
 | `GδEmbedding.gδEmbedding` | Mathlib | def | `Mathlib/Topology/MetricSpace/Polish.lean`, line 271 | `lem:gdelta-closed-embedding` | Mathlib |  |
 | `GδEmbedding.isClosedEmbedding_gδEmbedding` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Polish.lean`, line 295 | `lem:gdelta-closed-embedding` | Mathlib |  |
 | `GδEmbedding.range_gδEmbedding` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Polish.lean`, line 284 | `lem:gdelta-closed-embedding` | Mathlib |  |
+| `HSpace` | Mathlib | class | `Mathlib/Topology/Homotopy/HSpaces.lean`, line 65 | `def:h-space` | Mathlib |  |
+| `HSpace.prod` | Mathlib | instance | `Mathlib/Topology/Homotopy/HSpaces.lean`, line 79 | `prop:h-space-constructions` | Mathlib |  |
 | `HasCardinalLT.exists_regular_cardinal_forall` | Mathlib | lemma | `Mathlib/SetTheory/Cardinal/HasCardinalLT.lean`, line 218 | `thm:successor-cardinal-regular` | Mathlib |  |
 | `HasCompactMulSupport` | Mathlib | def | `Mathlib/Topology/Algebra/Support.lean`, line 215 | `def:function-support` | Mathlib |  |
 | `HasCompactMulSupport.uniformContinuous_of_continuous` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/HeineCantor.lean`, line 93 | `prop:uniform-continuity-compact` | Mathlib |  |
@@ -2741,6 +2766,20 @@ group.
 | `Homeomorph.toHomotopyEquiv` | Mathlib | def | `Mathlib/Topology/Homotopy/Equiv.lean`, line 73 | `prop:homotopy-equivalences` | Mathlib |  |
 | `Homeomorph.toOpenPartialHomeomorph` | Mathlib | def | `Mathlib/Topology/OpenPartialHomeomorph/Defs.lean`, line 212 | `prop:partial-homeomorphism-embeddings` | Mathlib |  |
 | `Homeomorph.trans` | Mathlib | def | `Mathlib/Topology/Homeomorph/Defs.lean`, line 114 | `prop:homeomorphisms` | Mathlib |  |
+| `HomotopyGroup` | Mathlib | def | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 441 | `def:homotopy-groups` | Mathlib |  |
+| `HomotopyGroup.Pi` | Mathlib | abbrev | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 460 | `def:homotopy-groups` | Mathlib |  |
+| `HomotopyGroup.auxGroup` | Mathlib | abbrev | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 556 | `thm:homotopy-group-structure` | Mathlib |  |
+| `HomotopyGroup.auxGroup_indep` | Mathlib | theorem | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 564 | `thm:homotopy-group-structure` | Mathlib |  |
+| `HomotopyGroup.commGroup` | Mathlib | instance | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 606 | `thm:homotopy-group-structure` | Mathlib |  |
+| `HomotopyGroup.group` | Mathlib | instance | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 550 | `def:homotopy-groups`, `thm:homotopy-group-structure` | Mathlib |  |
+| `HomotopyGroup.homotopyGroupOfUniqueMulEquivFundamentalGroup` | Mathlib | def | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 618 | `thm:homotopy-group-structure` | Mathlib |  |
+| `HomotopyGroup.inv_spec` | Mathlib | theorem | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 598 | `thm:homotopy-group-structure` | Mathlib |  |
+| `HomotopyGroup.mul_spec` | Mathlib | theorem | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 590 | `thm:homotopy-group-structure` | Mathlib |  |
+| `HomotopyGroup.one_def` | Mathlib | theorem | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 586 | `thm:homotopy-group-structure` | Mathlib |  |
+| `HomotopyGroup.pi0EquivZerothHomotopy` | Mathlib | def | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 491 | `prop:homotopy-classes-loop-spaces` | Mathlib |  |
+| `HomotopyGroup.pi1MulEquivFundamentalGroup` | Mathlib | def | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 628 | `thm:homotopy-group-structure` | Mathlib |  |
+| `HomotopyGroup.symmAt_indep` | Mathlib | theorem | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 579 | `thm:homotopy-group-structure` | Mathlib |  |
+| `HomotopyGroup.transAt_indep` | Mathlib | theorem | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 573 | `thm:homotopy-group-structure` | Mathlib |  |
 | `Hypergraph` | Mathlib | structure | `Mathlib/Combinatorics/Hypergraph/Basic.lean`, line 72 | `def:hypergraph` | Mathlib |  |
 | `Hypergraph.Adj` | Mathlib | def | `Mathlib/Combinatorics/Hypergraph/Basic.lean`, line 123 | `def:hypergraph` | Mathlib |  |
 | `Hypergraph.EAdj` | Mathlib | def | `Mathlib/Combinatorics/Hypergraph/Basic.lean`, line 135 | `def:hypergraph` | Mathlib |  |
@@ -3447,12 +3486,15 @@ group.
 | `IsTopologicalGroup.exist_openNormalSubgroup_sub_clopen_nhds_of_one` | Mathlib | theorem | `Mathlib/Topology/Algebra/ClopenNhdofOne.lean`, line 34 | `thm:van-dantzig` | Mathlib |  |
 | `IsTopologicalGroup.exist_openSubgroup_sub_clopen_nhds_of_one` | Mathlib | theorem | `Mathlib/Topology/Algebra/OpenSubgroup.lean`, line 610 | `thm:van-dantzig` | Mathlib |  |
 | `IsTopologicalGroup.ext` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Neighborhood.lean`, line 203 | `thm:identity-neighbourhoods` | Mathlib |  |
+| `IsTopologicalGroup.hSpace` | Mathlib | instance | `Mathlib/Topology/Homotopy/HSpaces.lean`, line 133 | `prop:h-space-constructions` | Mathlib |  |
 | `IsTopologicalGroup.isOpenMap_iff_nhds_one` | Mathlib | lemma | `Mathlib/Topology/Algebra/Group/Neighborhood.lean`, line 149 | `prop:continuous-homomorphisms`, `prop:strict-morphisms` | Mathlib |  |
 | `IsTopologicalGroup.leftUniformSpace` | Mathlib | def | `Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean`, line 670 | `def:group-uniformities` | Mathlib |  |
+| `IsTopologicalGroup.one_eq_hSpace_e` | Mathlib | theorem | `Mathlib/Topology/Homotopy/HSpaces.lean`, line 137 | `prop:h-space-constructions` | Mathlib |  |
 | `IsTopologicalGroup.regularSpace` | Mathlib | instance | `Mathlib/Topology/Algebra/Group/Pointwise.lean`, line 401 | `prop:separation-axioms` | Mathlib |  |
 | `IsTopologicalGroup.rightUniformSpace` | Mathlib | def | `Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean`, line 627 | `def:group-uniformities`, `thm:groups-completely-regular` | Mathlib |  |
 | `IsTopologicalGroup.t2Space_iff_one_closed` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Pointwise.lean`, line 423 | `prop:separation-axioms` | Mathlib |  |
 | `IsTopologicalGroup.t2Space_of_one_sep` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Pointwise.lean`, line 428 | `prop:separation-axioms` | Mathlib |  |
+| `IsTopologicalGroup.toHSpace` | Mathlib | def | `Mathlib/Topology/Homotopy/HSpaces.lean`, line 125 | `prop:h-space-constructions` | Mathlib |  |
 | `IsTotallyDisconnected` | Mathlib | def | `Mathlib/Topology/Connected/TotallyDisconnected.lean`, line 43 | `def:totally-disconnected` | Mathlib |  |
 | `IsTotallySeparated` | Mathlib | def | `Mathlib/Topology/Connected/TotallyDisconnected.lean`, line 196 | `def:totally-separated` | Mathlib |  |
 | `IsTotallySeparated.isTotallyDisconnected` | Mathlib | alias | `Mathlib/Topology/Connected/TotallyDisconnected.lean`, line 216 | `prop:totally-separated-spaces` | Mathlib |  |
@@ -3878,6 +3920,7 @@ group.
 | `LocallyPathConnectedSpace` | Mathlib | class | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 64 | `def:locally-path-connected-space` | Mathlib |  |
 | `LocallyPathConnectedSpace.coinduced` | Mathlib | lemma | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 235 | `prop:locally-path-connected-permanence` | Mathlib |  |
 | `LocallyPathConnectedSpace.of_bases` | Mathlib | theorem | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 75 | `prop:locally-path-connected-criteria` | Mathlib |  |
+| `LoopSpace` | Mathlib | abbrev | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 86 | `def:loop-space` | Mathlib |  |
 | `LowerHemicontinuous` | Mathlib | abbrev | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 633 | `def:hemicontinuous` | Mathlib |  |
 | `LowerHemicontinuous.exists_continuous_selection` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Michael.lean`, line 108 | `thm:michael-selection` | Mathlib |  |
 | `LowerHemicontinuous.hasOpenCGraph_of_add_hasOpenCGraph` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Michael.lean`, line 39 | `prop:open-lower-sections` | Mathlib |  |
@@ -5304,6 +5347,17 @@ group.
 | `Path.Homotopy.reparam` | Mathlib | def | `Mathlib/Topology/Homotopy/Path.lean`, line 192 | `prop:path-homotopy-operations` | Mathlib |  |
 | `Path.Homotopy.transAssoc` | Mathlib | def | `Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean`, line 159 | `prop:path-homotopy-laws` | Mathlib |  |
 | `Path.Homotopy.transRefl` | Mathlib | def | `Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean`, line 115 | `prop:path-homotopy-laws` | Mathlib |  |
+| `Path.continuous_delayReflLeft` | Mathlib | theorem | `Mathlib/Topology/Homotopy/HSpaces.lean`, line 229 | `thm:loop-space-h-group` | Mathlib |  |
+| `Path.continuous_delayReflRight` | Mathlib | theorem | `Mathlib/Topology/Homotopy/HSpaces.lean`, line 206 | `thm:loop-space-h-group` | Mathlib |  |
+| `Path.continuous_symm` | Mathlib | theorem | `Mathlib/Topology/Path.lean`, line 425 | `prop:loop-space-maps` | Mathlib |  |
+| `Path.continuous_trans` | Mathlib | theorem | `Mathlib/Topology/Path.lean`, line 461 | `prop:loop-space-maps` | Mathlib |  |
+| `Path.continuous_uncurry_iff` | Mathlib | theorem | `Mathlib/Topology/Path.lean`, line 188 | `prop:loop-space-maps` | Mathlib |  |
+| `Path.delayReflLeft` | Mathlib | def | `Mathlib/Topology/Homotopy/HSpaces.lean`, line 226 | `thm:loop-space-h-group` | Mathlib |  |
+| `Path.delayReflLeft_one` | Mathlib | theorem | `Mathlib/Topology/Homotopy/HSpaces.lean`, line 237 | `thm:loop-space-h-group` | Mathlib |  |
+| `Path.delayReflLeft_zero` | Mathlib | theorem | `Mathlib/Topology/Homotopy/HSpaces.lean`, line 234 | `thm:loop-space-h-group` | Mathlib |  |
+| `Path.delayReflRight` | Mathlib | def | `Mathlib/Topology/Homotopy/HSpaces.lean`, line 198 | `thm:loop-space-h-group` | Mathlib |  |
+| `Path.delayReflRight_one` | Mathlib | theorem | `Mathlib/Topology/Homotopy/HSpaces.lean`, line 220 | `thm:loop-space-h-group` | Mathlib |  |
+| `Path.delayReflRight_zero` | Mathlib | theorem | `Mathlib/Topology/Homotopy/HSpaces.lean`, line 211 | `thm:loop-space-h-group` | Mathlib |  |
 | `Path.map` | Mathlib | def | `Mathlib/Topology/Path.lean`, line 348 | `prop:paths` | Mathlib |  |
 | `Path.symm` | Mathlib | def | `Mathlib/Topology/Path.lean`, line 156 | `def:path` | Mathlib |  |
 | `Path.trans` | Mathlib | def | `Mathlib/Topology/Path.lean`, line 280 | `def:path` | Mathlib |  |
@@ -8036,6 +8090,8 @@ group.
 | `gauge_smul_of_nonneg` | Mathlib | theorem | `Mathlib/Analysis/Convex/Gauge.lean`, line 265 | `prop:minkowski-functionals` | Mathlib |  |
 | `gc_inf_himp` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 348 | `prop:heyting-adjunction` | Mathlib |  |
 | `gelfandStarTransform` | Mathlib | def | `Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean`, line 191 | `thm:commutative-gelfand-naimark` | Mathlib |  |
+| `genLoopEquivOfUnique` | Mathlib | def | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 495 | `def:loop-space` | Mathlib |  |
+| `genLoopHomeoOfIsEmpty` | Mathlib | def | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 466 | `def:loop-space` | Mathlib |  |
 | `generalized_tube_lemma` | Mathlib | theorem | `Mathlib/Topology/Compactness/Compact.lean`, line 748 | `thm:tube-lemma` | Mathlib |  |
 | `generateFrom_iUnion_isOpen` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 1017 | `prop:lattice-of-topologies` | Mathlib |  |
 | `genericPoints` | Mathlib | def | `Mathlib/Topology/Sober.lean`, line 287 | `prop:generic-points-components` | Mathlib |  |
@@ -8066,6 +8122,8 @@ group.
 | `holderWith_one` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Holder.lean`, line 81 | `prop:holder-maps` | Mathlib |  |
 | `holley` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/FourFunctions.lean`, line 352 | `thm:holley` | Mathlib |  |
 | `homotopic_of_indiscrete` | Mathlib | lemma | `Mathlib/Topology/Homotopy/Contractible.lean`, line 98 | `prop:null-homotopic-maps` | Mathlib |  |
+| `homotopyGroupEquivFundamentalGroup` | Mathlib | def | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 453 | `prop:homotopy-classes-loop-spaces`, `thm:homotopy-group-structure` | Mathlib |  |
+| `homotopyGroupEquivZerothHomotopyOfIsEmpty` | Mathlib | def | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 474 | `prop:homotopy-classes-loop-spaces` | Mathlib |  |
 | `iSup` | Mathlib | def | `Mathlib/Order/SetNotation.lean`, line 42 | `def:supremum-ordinals` | Mathlib |  |
 | `image_closure_of_isCompact` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 638 | `thm:compact-to-hausdorff` | Mathlib |  |
 | `image_subset_closure_compl_image_compl_of_isOpen` | Mathlib | lemma | `Mathlib/Topology/ExtremallyDisconnected.lean`, line 182 | `lem:irreducible-open-image` | Mathlib |  |
