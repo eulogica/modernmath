@@ -6,6 +6,7 @@ set -euo pipefail
 cd "$(dirname "$0")"
 OUT="${1:-../_site/latex}"
 export TEXINPUTS=".:" BIBINPUTS="..:"
+export PYTHONUNBUFFERED=1             # the log shows each message when it is written
 # Figures: PDF copies of ../figures/*.svg for pdflatex, PNG copies for plasTeX (whose
 # pages postprocess.py then points back to the SVG files).
 mkdir -p _figures
@@ -32,9 +33,12 @@ done
 
 # Website. Sections are numbered to depth 3, as in the PDF: at plasTeX's default of 2, a
 # \subsubsection has no number, and a \ref to it shows "??".
+# The messages between the steps show in the log which of them hangs, if one does.
+echo "PDF written; plasTeX writes the pages of the website"
 rm -rf "$OUT"
 plastex --renderer=HTML5 --dir="$OUT" --split-level=1 --sec-num-depth=3 --plugins plastexdepgraph \
   --mathjax-url="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js" modernmath.tex >/dev/null
+echo "Pages written; postprocess.py completes them"
 python3 tools/postprocess.py "$OUT"
 cp modernmath.pdf "$OUT/modernmath.pdf"
 echo "Built $OUT"
