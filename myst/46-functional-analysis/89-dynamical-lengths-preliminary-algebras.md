@@ -5623,8 +5623,8 @@ August 2026 of {cite}`BergfalkLupiniPanagiotopoulos2026`), which {prf:ref}`ex-sp
 realises. Lupini asked in 2014 whether the automorphisms of a C*-algebra can be classifiable by
 countable structures without being concretely classifiable, up to unitary equivalence (Question
 7.1 of {cite}`Lupini2014`). {prf:ref}`thm-la-spr-homogeneous`(2) answers this positively. The
-second preprint remarks that the stable example with the comparison of the three authors already
-does so (Section 1.4 of {cite}`LupiniSpectralRanks2026`), and the draft has an example with
+preprint on the spectral ranks remarks that the stable example with the comparison of the three
+authors already does so (Section 1.4 of {cite}`LupiniSpectralRanks2026`), and the draft has an example with
 irreducible representations of dimension two (Proposition 7.13, draft of 4 August 2026 of
 {cite}`BergfalkLupiniPanagiotopoulos2026`).
 
