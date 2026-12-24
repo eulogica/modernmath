@@ -251,7 +251,7 @@ def:fundamental-groupoid:
     match: definition
     note: >-
       The isotropy group. Mathlib uses it as the definition of the fundamental group, with the product of
-      the groupoid, in which the second factor is passed first.
+      the groupoid, in which the second factor is traversed first.
     checked: 2026-12-24
 
 ex:fundamental-groupoids:

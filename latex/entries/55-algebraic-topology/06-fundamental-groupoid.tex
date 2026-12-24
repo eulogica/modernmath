@@ -4,7 +4,7 @@ Two paths in a space that have the same end points are homotopic if one can be d
 
 Proposition~\ref{prop:path-homotopy-operations} shows that homotopies of paths are compatible with concatenation, reversal, continuous maps, and products, and that a path is homotopic to its reparametrisations. The laws of a groupoid follow in Proposition~\ref{prop:path-homotopy-laws}. The groupoid $\Pi(X)$ is defined in Definition~\ref{def:fundamental-groupoid}. Continuous maps induce functors, homotopies induce natural isomorphisms, and homotopy equivalences induce equivalences of categories (Theorem~\ref{thm:fundamental-groupoid-functor}). The groupoid of a product is the product of the groupoids (Proposition~\ref{prop:fundamental-groupoid-products}). The consequences for the fundamental group are on Page~\ref{sec:fundamental-group}.
 
-Paths, their reverses, and their concatenations are those of Definition~\ref{def:path}. In a concatenation $\gamma\cdot\delta$ the path $\gamma$ is passed first. The reverse of a path $\gamma$ is denoted by $\overline{\gamma}$, and the constant path at a point $x$ by $c_x$. Categories and functors are used as on Page~\ref{sec:functors}, and groupoids as in Definition~\ref{def:groupoid}.
+Paths, their reverses, and their concatenations are those of Definition~\ref{def:path}. In a concatenation $\gamma\cdot\delta$ the path $\gamma$ is traversed first. The reverse of a path $\gamma$ is denoted by $\overline{\gamma}$, and the constant path at a point $x$ by $c_x$. Categories and functors are used as on Page~\ref{sec:functors}, and groupoids as in Definition~\ref{def:groupoid}.
 
 \subsection{Homotopic paths}
 
@@ -33,7 +33,7 @@ Let $X$ and $Y$ be topological spaces and $x,y,z\in X$.
 
 \begin{proof}
 \uses{prop:homotopy-operations, prop:pasting, thm:star-convex-contractible}
-Parts (1), (3), and (5) are special cases of Proposition~\ref{prop:homotopy-operations}(1)--(3), with $A=\{0,1\}$. For (5) apply part (2) of this proposition to the projections, and part (3).
+Parts (1), (3), and (5) are special cases of Proposition~\ref{prop:homotopy-operations}(1)--(3), with $A=\{0,1\}$. For (5) apply Proposition~\ref{prop:homotopy-operations}(2) to the projections for one direction, and Proposition~\ref{prop:homotopy-operations}(3) for the other.
 
 (2) Let $h$ and $k$ be homotopies relative to $\{0,1\}$ from $\gamma$ to $\gamma'$ and from $\delta$ to $\delta'$. Let $m(s,t)=h(2s,t)$ for $0\le s\le\frac12$ and $m(s,t)=k(2s-1,t)$ for $\frac12\le s\le1$. The two formulas give $y$ for $s=\frac12$, so $m$ is well defined, and it is continuous by Proposition~\ref{prop:pasting}. It is a homotopy relative to $\{0,1\}$ from $\gamma\cdot\delta$ to $\gamma'\cdot\delta'$. The map $(s,t)\mapsto h(1-s,t)$ is a homotopy relative to $\{0,1\}$ from $\overline{\gamma}$ to $\overline{\gamma'}$.
 
@@ -90,7 +90,7 @@ Two objects $x$ and $y$ of $\Pi(X)$ are isomorphic if and only if there is a pat
 \begin{example}[Fundamental groupoids]\label{ex:fundamental-groupoids}
 \uses{def:fundamental-groupoid, thm:star-convex-contractible, def:totally-disconnected, prop:path-connected-spaces}
 \origin{\cite[Section~6.2, Examples~3 and~4]{Brown2006}}
-Let $X$ be a convex subset of a real topological vector space, for instance $X=[0,1]$. For any $x,y\in X$ there is exactly one morphism from $x$ to $y$ in $\Pi(X)$, by Theorem~\ref{thm:star-convex-contractible}(2).
+Let $X$ be a convex subset of a real topological vector space, for instance $X=[0,1]$. For any $x,y\in X$ there is exactly one morphism from $x$ to $y$ in $\Pi(X)$. It is the class of the path $t\mapsto(1-t)x+ty$, and there is no other by Theorem~\ref{thm:star-convex-contractible}(2).
 
 Let $X$ be a totally disconnected space, for instance a discrete space or $\mathbb{Q}$. The image of a path is a connected set (Proposition~\ref{prop:path-connected-spaces}), so every path in $X$ is constant, and $\Pi(X)$ has only the identity morphisms.
 \end{example}
@@ -107,10 +107,10 @@ Let $X$, $Y$, and $Z$ be topological spaces and $f\colon X\to Y$ a continuous ma
 \end{theorem}
 
 \begin{proof}
-\uses{prop:path-homotopy-operations, lem:homotopy-square, thm:equivalence-criterion}
+\uses{prop:path-homotopy-operations, lem:homotopy-square, thm:equivalence-criterion, prop:product-sections}
 (1) The class $[f\circ\gamma]$ depends only on $[\gamma]$ by Proposition~\ref{prop:path-homotopy-operations}(3). Moreover $f\circ c_x=c_{f(x)}$ and $f\circ(\gamma\cdot\delta)=(f\circ\gamma)\cdot(f\circ\delta)$, so $\Pi(f)$ is a functor. The other assertions are clear.
 
-(2) Apply Lemma~\ref{lem:homotopy-square} to the map $(s,t)\mapsto h(\gamma(s),t)$. The four paths of the lemma are $f\circ\gamma$, $h^y$, $h^x$, and $g\circ\gamma$. So $(f\circ\gamma)\cdot h^y$ is homotopic to $h^x\cdot(g\circ\gamma)$, that is, $[h^y]\circ\Pi(f)([\gamma])=\Pi(g)([\gamma])\circ[h^x]$. All morphisms of $\Pi(Y)$ are isomorphisms.
+(2) The map $h^x$ is a path by Proposition~\ref{prop:product-sections}(3). Apply Lemma~\ref{lem:homotopy-square} to the map $(s,t)\mapsto h(\gamma(s),t)$. The four paths of the lemma are $f\circ\gamma$, $h^y$, $h^x$, and $g\circ\gamma$. So $(f\circ\gamma)\cdot h^y$ is homotopic to $h^x\cdot(g\circ\gamma)$, that is, $[h^y]\circ\Pi(f)([\gamma])=\Pi(g)([\gamma])\circ[h^x]$. All morphisms of $\Pi(Y)$ are isomorphisms.
 
 (3) Let $f'$ be a homotopy inverse of $f$. By (1) and (2) the functor $\Pi(f')\circ\Pi(f)=\Pi(f'\circ f)$ is naturally isomorphic to the identity functor of $\Pi(X)$, and $\Pi(f)\circ\Pi(f')$ is naturally isomorphic to the identity functor of $\Pi(Y)$. The last assertion holds because equivalences of categories are fully faithful (Theorem~\ref{thm:equivalence-criterion}).
 \end{proof}
@@ -131,7 +131,7 @@ The functor is bijective on objects. The paths in $X$ from $(x_i)_{i\in I}$ to $
 
 \history
 
-Classes of paths first appear for closed paths. In 1895 Poincar\'e considered the closed contours on a manifold that start from a point $M_0$, wrote $C\equiv0$ if a contour $C$ reduces to a path that is passed forwards and then backwards, and introduced equivalences between sums of contours. If three paths lead from $M_0$ to $M_1$, the contour made of the first and the third is equivalent to the sum of the contour made of the first and the second and the contour made of the second and the third. Poincar\'e stresses that the order of the terms in a sum must not be changed \cite[\S12]{Poincare1895}. The group that he obtains is the fundamental group.
+Classes of paths first appear for closed paths. In 1895 Poincar\'e considered the closed contours on a manifold that start from a point $M_0$, wrote $C\equiv0$ if a contour $C$ reduces to a path that is traversed forwards and then backwards, and introduced equivalences between sums of contours. If three paths lead from $M_0$ to $M_1$, the contour made of the first and the third is equivalent to the sum of the contour made of the first and the second and the contour made of the second and the third. Poincar\'e stresses that the order of the terms in a sum must not be changed \cite[\S12]{Poincare1895}. The group that he obtains is the fundamental group.
 
 Groupoids were defined by Brandt in 1926 \cite{Brandt1926}. The fundamental groupoid has a central role in the book of Brown, whose first edition appeared in 1968. Brown reports in the preface to the second edition that he was led to it by an exercise on the fundamental groupoid of a union of two spaces. Its solution gives a theorem that computes the fundamental group of the circle, which the usual theorem for the fundamental group of a union does not do \cite[p.~xvi]{Brown2006}. The book also has the groupoid of a product of two spaces \cite[Section~6.4, no.~6.4.4]{Brown2006}.
 
@@ -139,4 +139,4 @@ Spanier's book, from 1966, introduces the category of path classes before the fu
 
 % formalisation-note
 
-The statements are formalised in Mathlib, in the files \texttt{Topology/Homotopy/Path.lean} and \texttt{AlgebraicTopology/FundamentalGroupoid/Basic.lean}, by Shing Tak Lam, \texttt{Topology/Homotopy/Product.lean} and \texttt{AlgebraicTopology/FundamentalGroupoid/Product.lean}, by Praneeth Kolichala, and \texttt{AlgebraicTopology/FundamentalGroupoid/InducedMaps.lean}, by Praneeth Kolichala and Yury G. Kudryashov.
+The statements are formalised in Mathlib, in the files \texttt{Topology/Homotopy/Path.lean} and \texttt{AlgebraicTopology/FundamentalGroupoid/Basic.lean}, by Shing Tak Lam, \texttt{Topology/Homotopy/Product.lean} and \texttt{AlgebraicTopology/FundamentalGroupoid/Product.lean}, by Praneeth Kolichala, and \texttt{AlgebraicTopology/FundamentalGroupoid/InducedMaps.lean}, by Praneeth Kolichala and Yury G. Kudryashov. The files do not contain Lemma~\ref{lem:homotopy-square}, and of Example~\ref{ex:fundamental-groupoids} they contain only the case of a one-point space.

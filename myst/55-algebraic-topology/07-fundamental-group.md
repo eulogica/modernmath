@@ -3,9 +3,9 @@
 
 The fundamental group $\pi_1(X,x)$ consists of the homotopy classes of the loops at a point $x$ of a space $X$. This page describes how it depends on the point $x$ and on the space $X$, and it studies the spaces in which every loop can be contracted to a point.
 
-A path from $x$ to $y$ gives an isomorphism from $\pi_1(X,x)$ onto $\pi_1(X,y)$, and different paths may give different isomorphisms ({prf:ref}`prop-change-of-base-point`). Homotopic maps induce the same homomorphism up to such an isomorphism, and homotopy equivalences induce isomorphisms ({prf:ref}`thm-fundamental-group-homotopy`). The fundamental group of a product is the product of the fundamental groups ({prf:ref}`prop-fundamental-group-products`). A space is simply connected if and only if any two of its points are joined by exactly one path up to homotopy ({prf:ref}`thm-simply-connected-characterisations`). Contractible spaces are simply connected, and spaces of the homotopy type of a simply connected space are simply connected ({prf:ref}`prop-simply-connected-permanence`). Subsets of a space that are simply connected are treated in {prf:ref}`def-simply-connected-set` and {prf:ref}`prop-simply-connected-sets`.
+A path from $x$ to $y$ gives an isomorphism from $\pi_1(X,x)$ onto $\pi_1(X,y)$, and different paths may give different isomorphisms ({prf:ref}`prop-change-of-base-point`). Homotopic maps induce the same homomorphism up to such an isomorphism, and homotopy equivalences induce isomorphisms ({prf:ref}`thm-fundamental-group-homotopy`). The fundamental group of a product is the product of the fundamental groups ({prf:ref}`prop-fundamental-group-products`). A nonempty space is simply connected if and only if any two of its points are joined by exactly one path up to homotopy ({prf:ref}`thm-simply-connected-characterisations`). Contractible spaces are simply connected, and spaces of the homotopy type of a simply connected space are simply connected ({prf:ref}`prop-simply-connected-permanence`). Subsets of a space that are simply connected are treated in {prf:ref}`def-simply-connected-set` and {prf:ref}`prop-simply-connected-sets`.
 
-The fundamental group is defined in {prf:ref}`def-homotopy-groups`, for $n=1$. Its elements are the classes $[\alpha]$ of the loops $\alpha$ at $x$, its product is $[\alpha][\beta]=[\alpha\cdot\beta]$, where $\alpha$ is passed first, its identity element is the class of the constant path $c_x$, and the inverse of $[\alpha]$ is the class $[\overline{\alpha}]$ of the reversed loop ({prf:ref}`prop-path-homotopy-laws`). A continuous map $f\colon X\to Y$ induces the homomorphism $f_*\colon\pi_1(X,x)\to\pi_1(Y,f(x))$ with $f_*([\alpha])=[f\circ\alpha]$. A space is simply connected if it is path-connected and its fundamental groups are trivial ({prf:ref}`def-n-connected-space`). In particular a simply connected space is not empty.
+The fundamental group is defined in {prf:ref}`def-homotopy-groups`, for $n=1$. Its elements are the classes $[\alpha]$ of the loops $\alpha$ at $x$, its product is $[\alpha][\beta]=[\alpha\cdot\beta]$, where $\alpha$ is traversed first, its identity element is the class of the constant path $c_x$, and the inverse of $[\alpha]$ is the class $[\overline{\alpha}]$ of the reversed loop ({prf:ref}`prop-path-homotopy-laws`). A continuous map $f\colon X\to Y$ induces the homomorphism $f_*\colon\pi_1(X,x)\to\pi_1(Y,f(x))$ with $f_*([\alpha])=[f\circ\alpha]$. A space is simply connected if it is path-connected and its fundamental groups are trivial ({prf:ref}`def-n-connected-space`). In particular a simply connected space is not empty.
 
 ## Base points and continuous maps
 
@@ -52,7 +52,7 @@ Let $X$ and $Y$ be topological spaces and $x\in X$.
 :::
 
 :::{prf:proof}
-(1) Let $\alpha$ be a loop at $x$. By {prf:ref}`thm-fundamental-groupoid-functor`(2) the paths $(f\circ\alpha)\cdot\gamma$ and $\gamma\cdot(g\circ\alpha)$ are homotopic. So $g\circ\alpha$ is homotopic to $\overline{\gamma}\cdot((f\circ\alpha)\cdot\gamma)$ ({prf:ref}`prop-path-homotopy-laws`), whose class is $\gamma_\#(f_*([\alpha]))$. Since $\gamma_\#$ is an isomorphism, the second assertion follows. If the homotopy is relative to $\{x\}$, the path $\gamma$ is constant, and $\gamma_\#$ is the identity map.
+(1) Let $\alpha$ be a loop at $x$. By {prf:ref}`thm-fundamental-groupoid-functor`(2) the paths $(f\circ\alpha)\cdot\gamma$ and $\gamma\cdot(g\circ\alpha)$ are homotopic. So $g\circ\alpha$ is homotopic to $\overline{\gamma}\cdot((f\circ\alpha)\cdot\gamma)$ ({prf:ref}`prop-path-homotopy-laws` and {prf:ref}`prop-path-homotopy-operations`(2)), whose class is $\gamma_\#(f_*([\alpha]))$. Since $\gamma_\#$ is an isomorphism, the second assertion follows. If the homotopy is relative to $\{x\}$, the path $\gamma$ is constant, and $\gamma_\#$ is the identity map.
 
 (2) The homomorphism $f_*$ is bijective by {prf:ref}`thm-fundamental-groupoid-functor`(3).
 :::
@@ -139,7 +139,7 @@ Let $X$ be a topological space and $S\subseteq X$.
 
 1. The set $S$ is simply connected if and only if it is path-connected and for every $x\in S$ and every loop $\alpha$ at $x$ with $\alpha([0,1])\subseteq S$ there is a homotopy $h\colon[0,1]\times[0,1]\to X$ relative to $\{0,1\}$ from $\alpha$ to the constant path $c_x$ whose values lie in $S$.
 1. Let $f\colon X\to Y$ be an embedding in a topological space $Y$. The set $f(S)$ is simply connected if and only if $S$ is simply connected. In particular, if $f\colon X\to Y$ is a homeomorphism and $T\subseteq Y$, then $f^{-1}(T)$ is simply connected if and only if $T$ is simply connected.
-1. Let $E$ be a topological vector space, $S\subseteq E$, $a\in E$, and $c\ne0$ a scalar. The set $a+cS$ is simply connected if and only if $S$ is simply connected. In a topological group $G$ the set $gS$ is simply connected if and only if $S\subseteq G$ is simply connected, for every $g\in G$.
+1. Let $E$ be a topological vector space, $S\subseteq E$, $a\in E$, and $c\ne0$ a scalar. The set $a+cS$ is simply connected if and only if $S$ is simply connected. Let $G$ be a topological group, $S\subseteq G$, and $g\in G$. The set $gS$ is simply connected if and only if $S$ is simply connected.
 
 :::
 
@@ -148,7 +148,7 @@ Let $X$ be a topological space and $S\subseteq X$.
 
 (2) The map $S\to f(S)$ that agrees with $f$ is a homeomorphism ({prf:ref}`prop-embeddings`), so {prf:ref}`prop-simply-connected-permanence`(1) applies. For the second assertion let $S=f^{-1}(T)$, so that $f(S)=T$.
 
-(3) The maps $x\mapsto a+cx$ of $E$ onto $E$ and $x\mapsto gx$ of $G$ onto $G$ are homeomorphisms.
+(3) The map $x\mapsto a+cx$ of $E$ onto $E$ is a homeomorphism, because addition and scalar multiplication are continuous, and so is the map $x\mapsto gx$ of $G$ onto $G$ ({prf:ref}`prop-translations`). So (2) applies.
 :::
 
 % history
@@ -176,4 +176,4 @@ path-connected.
 
 % formalisation-note
 
-The statements are formalised in Mathlib, in the files `AlgebraicTopology/FundamentalGroupoid/FundamentalGroup.lean`, by Mark Lavrentyev, and `AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean`, by Praneeth Kolichala. In Mathlib the fundamental group is the isotropy group of the fundamental groupoid, so its product is that of the opposite group. A space is defined to be simply connected by condition (f) of {prf:ref}`thm-simply-connected-characterisations`.
+The statements are formalised in Mathlib, in the files `AlgebraicTopology/FundamentalGroupoid/FundamentalGroup.lean`, by Mark Lavrentyev, and `AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean`, by Praneeth Kolichala. In Mathlib the fundamental group is the isotropy group of the fundamental groupoid, so its product is that of the opposite group. A space is defined to be simply connected by condition (f) of {prf:ref}`thm-simply-connected-characterisations`. The files do not contain {prf:ref}`prop-change-of-base-point`(3) and (4), {prf:ref}`thm-fundamental-group-homotopy`, {prf:ref}`prop-fundamental-group-products`, {prf:ref}`prop-simply-connected-permanence`(3) and (4), or {prf:ref}`ex-punctured-euclidean-space`. The files do not contain {prf:ref}`prop-change-of-base-point`(3) and (4), {prf:ref}`thm-fundamental-group-homotopy`, {prf:ref}`prop-fundamental-group-products`, {prf:ref}`prop-simply-connected-permanence`(3) and (4), or {prf:ref}`ex-punctured-euclidean-space`.
