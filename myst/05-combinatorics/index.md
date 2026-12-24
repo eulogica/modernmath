@@ -1,5 +1,5 @@
 ---
-description: "Combinatorics, the area 05-XX of MSC2020 in ModernMath, with double counting, inclusion–exclusion, derangements, Stirling, Bell, Catalan, and Schröder numbers, compositions and partitions of integers, matroids, graphs, their degrees, paths, cycles, and connectedness, Eulerian trails, trees, distances in graphs, cliques, colourings, matchings, Tutte's theorem, extremal graph theory, Turán's theorem, Szemerédi's regularity lemma, quivers, directed graphs, multigraphs, hypergraphs, Kőnig's infinity lemma, Hindman's theorem, the Hales–Jewett theorem, Hall's marriage theorem, the pigeonhole principle, and extremal set theory."
+description: "Combinatorics, the area 05-XX of MSC2020 in ModernMath, with double counting, inclusion–exclusion, derangements, Stirling, Bell, Catalan, and Schröder numbers, compositions and partitions of integers, Young diagrams, matroids, block designs, projective planes, tilings, graphs, their degrees, paths, cycles, and connectedness, Eulerian trails, trees, distances in graphs, cliques, colourings, matchings, Tutte's theorem, extremal graph theory, Turán's theorem, Szemerédi's regularity lemma, quivers, directed graphs, multigraphs, hypergraphs, Kőnig's infinity lemma, Hindman's theorem, the Hales–Jewett theorem, Hall's marriage theorem, the pigeonhole principle, extremal set theory, the combinatorial Nullstellensatz, and semistandard Young tableaux."
 ---
 
 (sec-about-combinatorics)=
@@ -11,11 +11,13 @@ Mathematics Subject Classification. Its pages treat, in the sub-area 05Axx Enume
 [derangements](#sec-derangements), [Stirling numbers](#sec-stirling-numbers), [Bell numbers](#sec-bell-numbers) and partitions of
 sets, [Catalan numbers](#sec-catalan-numbers) with binary trees and Dyck words,
 [Schröder numbers](#sec-schroeder-numbers), [compositions of integers](#sec-integer-compositions),
-[partitions of integers](#sec-integer-partitions) with Euler's theorem and Glaisher's theorem, and
-[Euler's pentagonal number theorem](#sec-pentagonal-number-theorem); in the sub-area 05Bxx Designs and configurations,
+[partitions of integers](#sec-integer-partitions) with Euler's theorem and Glaisher's theorem,
+[Euler's pentagonal number theorem](#sec-pentagonal-number-theorem), and [Young diagrams](#sec-young-diagrams); in the sub-area 05Bxx Designs and configurations,
 [matroids](#sec-matroids) on finite and infinite sets, their [duality and minors](#sec-matroid-duality-minors),
-[closures and flats](#sec-matroid-closure), [circuits](#sec-matroid-circuits), the [rank function](#sec-matroid-rank), and
-[loops, preimages, and direct sums](#sec-matroid-loops-sums); in the sub-area 05Cxx Graph theory,
+[closures and flats](#sec-matroid-closure), [circuits](#sec-matroid-circuits), the [rank function](#sec-matroid-rank),
+[loops, preimages, and direct sums](#sec-matroid-loops-sums),
+[incidence systems and block designs](#sec-incidence-systems-and-designs), [projective planes](#sec-projective-planes) with the
+De Bruijn–Erdős theorem on points and lines, and [tiles and tilings](#sec-tiles-and-tilings); in the sub-area 05Cxx Graph theory,
 [graphs and the degrees](#sec-graphs-and-degrees) of their vertices,
 [walks, paths, and cycles](#sec-walks-paths-cycles) with Kőnig's characterisation of bipartite graphs,
 [connected graphs](#sec-connected-graphs) and bridges, [Eulerian trails](#sec-eulerian-trails),
@@ -31,16 +33,18 @@ extremal graph theory with [Turán's theorem](#sec-turan-theorem), the
 [digraphs of nonnegative matrices](#sec-digraphs-of-matrices), [multigraphs](#sec-multigraphs),
 [edge cuts and bonds](#sec-edge-cuts-and-bonds), [hypergraphs](#sec-hypergraphs), and
 [Kőnig's infinity lemma](#sec-koenig-infinity-lemma) for graphs, ordered
-sets, trees, and sequences of finite sets; and, in the sub-area 05Dxx Extremal combinatorics,
+sets, trees, and sequences of finite sets; in the sub-area 05Dxx Extremal combinatorics,
 [Hindman's theorem](#sec-hindman-theorem) on finite sums and products,
 the [Hales–Jewett theorem](#sec-hales-jewett-theorem) with van der Waerden's theorem on arithmetic
 progressions, [Hall's marriage theorem](#sec-hall-marriage-theorem) with Rado's selection
 principle and the De Bruijn–Erdős theorem on colourings of infinite graphs, the
-[pigeonhole principle](#sec-pigeonhole-principle), and extremal set theory:
+[pigeonhole principle](#sec-pigeonhole-principle), extremal set theory with
 [Sperner's theorem](#sec-sperner-theorem) on antichains, the
 [Kruskal–Katona theorem](#sec-kruskal-katona-theorem) on shadows,
 [intersecting families](#sec-intersecting-families) and correlation inequalities, and the
-[Vapnik–Chervonenkis dimension](#sec-vapnik-chervonenkis-dimension). Permanent tags assigned in this area begin with L.
+[Vapnik–Chervonenkis dimension](#sec-vapnik-chervonenkis-dimension), and the
+[combinatorial Nullstellensatz](#sec-combinatorial-nullstellensatz); and, in the sub-area 05Exx Algebraic combinatorics,
+[semistandard Young tableaux](#sec-semistandard-tableaux). Permanent tags assigned in this area begin with L.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
@@ -73,6 +77,13 @@ paper that was printed in 1761 {cite:p}`Segner1761`. The theory of partitions of
 Matroids were introduced by Whitney in 1935 (Section 1 of {cite}`Oxley2003`). The form of the theory for infinite sets on which
 the pages of this area rest is due to Higgs, Oxley, and Bruhn, Diestel, Kriesell, Pendavingh, and Wollan (Introduction of
 {cite}`BruhnEtAl2013`). More is said on the page about [matroids](#sec-matroids).
+
+The question whether there are Steiner systems with given parameters goes back to work of Plücker, Kirkman, and Steiner between 1835 and
+1853 (Section 1 of {cite}`Keevash2014`). De Bruijn and Erdős proved their theorem on points and lines in 1948
+{cite:p}`DeBruijnErdos1948`. The diagrams of partitions go back to Ferrers and Sylvester, and tableaux were introduced by Alfred Young
+(Section I.1, Notes and references of {cite}`Macdonald1995`). More is said on the pages about
+[block designs](#sec-incidence-systems-and-designs), [projective planes](#sec-projective-planes),
+[Young diagrams](#sec-young-diagrams), and [semistandard tableaux](#sec-semistandard-tableaux).
 
 The oldest theorem on graphs in this area is Euler's theorem on the bridges of Königsberg, printed in
 1741 {cite:p}`Euler1741`. It was proved completely by Hierholzer in 1873 {cite:p}`Hierholzer1873`. Trees
@@ -116,10 +127,11 @@ Ko, and Rado proved their theorem on intersecting families in 1938 and published
 {cite:p}`ErdosKoRado1961`, and the theorem on shadows is due to Kruskal in 1963
 {cite:p}`Kruskal1963` and Katona in 1968 {cite:p}`Katona1968`. The bound for the size of a family of
 given Vapnik–Chervonenkis dimension was found several times around 1970, among others by Sauer
-{cite:p}`Sauer1972`. More is said on the pages about [Sperner's theorem](#sec-sperner-theorem),
+{cite:p}`Sauer1972`. Alon published the combinatorial Nullstellensatz in 1999 {cite:p}`Alon1999`. More is said on the pages about [Sperner's theorem](#sec-sperner-theorem),
 [intersecting families](#sec-intersecting-families), the
-[Kruskal–Katona theorem](#sec-kruskal-katona-theorem), and the
-[Vapnik–Chervonenkis dimension](#sec-vapnik-chervonenkis-dimension).
+[Kruskal–Katona theorem](#sec-kruskal-katona-theorem), the
+[Vapnik–Chervonenkis dimension](#sec-vapnik-chervonenkis-dimension), and the
+[combinatorial Nullstellensatz](#sec-combinatorial-nullstellensatz).
 
 % formalisation-note
 
