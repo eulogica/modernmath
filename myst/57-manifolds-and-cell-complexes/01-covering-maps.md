@@ -1,7 +1,7 @@
 (sec-covering-maps)=
 # Covering maps
 
-A map $p\colon E\to X$ of topological spaces is a covering map if every point of $X$ has an open neighbourhood $U$ whose inverse image is a disjoint union of open sets, each of which $p$ maps homeomorphically onto $U$. The space $E$ then consists, near every point of $X$, of copies of $X$ that lie above each other. The first example is the map $t\mapsto e^{2\pi it}$, which winds the real line around the circle.
+A map $p\colon E\to X$ of topological spaces is a covering map if every point of $X$ has an open neighbourhood $U$ whose inverse image is a disjoint union of open sets, each of which $p$ maps homeomorphically onto $U$. Over $U$ the space $E$ then consists of copies of $U$ that lie above each other. The first example is the map $t\mapsto e^{2\pi it}$, which winds the real line around the circle.
 
 Over a small open set a covering map is the projection of a product with a discrete space ({prf:ref}`prop-local-triviality`). Covering maps are local homeomorphisms, and different points of a fibre have disjoint neighbourhoods ({prf:ref}`prop-covering-map-properties`). {prf:ref}`prop-covering-map-constructions` treats restrictions, pullbacks, and finite products. A local homeomorphism need not be a covering map, but it is one if it is a closed map with finite fibres on a Hausdorff space ({prf:ref}`thm-closed-local-homeomorphisms`). So a polynomial is a covering map over the complement of its critical values ({prf:ref}`prop-polynomial-coverings`). {prf:ref}`ex-covering-maps` describes the coverings of the circle and of the punctured plane that are given by the exponential function and by powers, and it contains two surjective maps that are not covering maps. The lifts of paths and of other maps through covering maps are the subject of [](#sec-covering-lifts).
 
@@ -25,7 +25,7 @@ Let $p\colon E\to X$ be a map of topological spaces and $U\subseteq X$ an open s
 1. The set $U$ is evenly covered by $p$ if and only if $p^{-1}(U)$ is open in $E$ and there are a discrete space $F$ and a homeomorphism $h\colon p^{-1}(U)\to U\times F$ whose first component is the restriction of $p$. In this case the second component of $h$ maps the fibre of $p$ over every point of $U$ homeomorphically onto $F$. So these fibres are discrete.
 1. If $U$ is evenly covered by $p$, so is every open subset of $U$.
 1. If $p$ is a covering map over a set $A\subseteq X$, the number of sheets of $p$ over $x$ is a locally constant function of $x\in A$. So it is constant if $A$ is connected.
-1. If $U$ is evenly covered by $p$, connected, and not empty, then the sheets over $U$ are the connected components of $p^{-1}(U)$.
+1. If $U$ is evenly covered by $p$ and connected, then the sheets over $U$ are the connected components of $p^{-1}(U)$.
 
 :::
 
@@ -132,7 +132,7 @@ Let $K$ be a field with a nontrivial absolute value for which $K$ is locally com
 :::{prf:proof}
 (1) Let $f$ be constant. Then $K\setminus C$ is open and its inverse image is empty, so it is evenly covered. Suppose now that the degree $d$ of $f$ is at least $1$. We apply {prf:ref}`thm-closed-local-homeomorphisms`(1). The space $K$ is a Hausdorff space, and the fibres of $f$ have at most $d$ points.
 
-We show that $f$ is closed. There is a compact ball $\{z\in K:|z|\le r\}$ with $r>0$, because $K$ is locally compact. If $c\in K$ and $|c|>1$, then $z\mapsto c^mz$ maps this ball onto the ball of radius $|c|^mr$, so all these balls are compact ({prf:ref}`prop-compact-sets`(3)). Hence closed bounded subsets of $K$ are compact. Let $f(z)=b_dz^d+\dots+b_0$ with $b_d\ne0$. Then
+We show that $f$ is closed. There is a compact ball $\{z\in K:|z|\le r\}$ with $r>0$, because $K$ is locally compact. Since the absolute value is nontrivial, there is a $c\in K$ with $|c|>1$. The map $z\mapsto c^mz$ sends this ball onto the ball of radius $|c|^mr$, so all these balls are compact ({prf:ref}`prop-compact-sets`(3)). Hence closed bounded subsets of $K$ are compact. Let $f(z)=b_dz^d+\dots+b_0$ with $b_d\ne0$. Then
 $$
 |f(z)|\ge|b_d|\,|z|^d-|b_{d-1}|\,|z|^{d-1}-\dots-|b_0|,
 $$
@@ -177,12 +177,13 @@ Let $S^1=\{z\in\mathbb{C}:|z|=1\}$, let $\mathbb{C}^\times=\mathbb{C}\setminus\{
 
 % history
 
-Covering spaces come from the theory of functions of a complex variable. In 1883 Poincaré proved
-that a many-valued analytic function $y$ of $x$ can be made one-valued: there is a variable $z$ of
-which both $x$ and $y$ are one-valued functions. For the proof he constructs a simply connected
-Riemann surface with infinitely many sheets over the plane. The end points of a closed contour lie
-in the same sheet if and only if the contour can be contracted to a point through contours along
-which the given functions return to their initial values (pp. 112–114 of {cite}`Poincare1883`).
+Covering spaces come from the theory of functions of a complex variable. In 1883 Poincaré gave a
+proof that a many-valued analytic function $y$ of $x$ can be made one-valued: there is a variable
+$z$ of which both $x$ and $y$ are one-valued functions. For the proof he constructs a simply
+connected Riemann surface with infinitely many sheets over the plane. The end points of a closed
+contour lie in the same sheet if and only if the contour can be contracted to a point through
+contours along which the given functions return to their initial values (pp. 112–114 of
+{cite}`Poincare1883`).
 
 Weyl gave general definitions in his book of 1913 on Riemann surfaces. A covering surface of a
 surface is a second surface with a map to the first. It is unbranched if this map is a
@@ -200,9 +201,9 @@ II, § VI, pp. 40–41 of {cite}`Chevalley1946`).
 
 The text follows the books of Hatcher (Section 1.3 of {cite}`Hatcher2002`), tom Dieck (Sections
 3.1 and 12.5 of {cite}`tomDieck2008`), Spanier (Chapter 2, Section 1 of {cite}`Spanier1966`), and
-Munkres (Section 53 of {cite}`Munkres2000`). In the books of tom Dieck and Spanier covering maps
-are surjective. In Hatcher's book, as here, they need not be.
+Munkres (Section 53 of {cite}`Munkres2000`). In the books of tom Dieck, Spanier, and Munkres
+covering maps are surjective. In Hatcher's book, as here, they need not be.
 
 % formalisation-note
 
-The statements are formalised in Mathlib. The general theory is in the file `Topology/Covering/Basic.lean`, by Thomas Browning, and the results on polynomials, powers, and the exponential function are in `Analysis/Complex/CoveringMap.lean`, by Junyan Xu. In Mathlib a point $x$ is evenly covered by $p$ with a discrete space $F$ if it has an open neighbourhood $U$ with a homeomorphism as in {prf:ref}`prop-local-triviality`(1), and $p$ is a covering map if every $x$ is evenly covered with the fibre over $x$. The files do not contain {prf:ref}`prop-local-triviality`(3) and (4), pullbacks and products ({prf:ref}`prop-covering-map-constructions`(4) and (5)), {prf:ref}`thm-closed-local-homeomorphisms`(2) and (4) in this generality, the number of sheets in {prf:ref}`prop-polynomial-coverings`(1), or {prf:ref}`ex-covering-maps`(4) and (5).
+The statements are formalised in Mathlib. The general theory is in the file `Topology/Covering/Basic.lean`, by Thomas Browning, and the results on polynomials, powers, and the exponential function are in `Analysis/Complex/CoveringMap.lean`, by Junyan Xu. The coverings of the circle are in `Analysis/SpecialFunctions/Complex/Circle.lean`. In Mathlib a point $x$ is evenly covered by $p$ with a discrete space $F$ if it has an open neighbourhood $U$ with a homeomorphism as in {prf:ref}`prop-local-triviality`(1), and $p$ is a covering map if every $x$ is evenly covered with the fibre over $x$. The files do not contain {prf:ref}`prop-local-triviality`(3) and (4), {prf:ref}`prop-covering-map-properties`(4), the assertion that the image of a covering map is closed, the first assertion of {prf:ref}`prop-covering-map-constructions`(1), pullbacks and products ({prf:ref}`prop-covering-map-constructions`(4) and (5)), {prf:ref}`thm-closed-local-homeomorphisms`(4), the number of sheets in {prf:ref}`prop-polynomial-coverings`(1), or {prf:ref}`ex-covering-maps`(4) and (5). {prf:ref}`thm-closed-local-homeomorphisms`(2) is there for a compact Hausdorff space $E$ and a Hausdorff space $X$.

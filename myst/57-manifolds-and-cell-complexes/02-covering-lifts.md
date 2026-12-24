@@ -3,7 +3,7 @@
 
 Let $p\colon E\to X$ be a covering map. Every path in $X$ can be lifted to a path in $E$, and the lifted path is determined by its initial point. The same is true for homotopies. So the end point of a lifted path depends only on the initial point and on the homotopy class of the path in $X$. In this way the paths in $X$ act on the fibres of $p$, and the fundamental group of $X$ acts on the fibre over the base point. This connects the coverings of a space with its fundamental group.
 
-Two lifts of a map on a connected space agree if they agree at one point ({prf:ref}`thm-uniqueness-of-lifts`). The existence of lifts is proved for paths in {prf:ref}`thm-path-lifting` and for homotopies in {prf:ref}`thm-homotopy-lifting`. {prf:ref}`thm-monodromy-theorem` is a variant for local homeomorphisms, where paths need not have lifts. The action of the paths on the fibres is a functor on the fundamental groupoid ({prf:ref}`thm-monodromy-functor`). A covering map induces an injective homomorphism of fundamental groups and isomorphisms of the higher homotopy groups, and the index of the image of the fundamental group is the number of sheets ({prf:ref}`thm-covering-fundamental-group`). A map can be lifted if and only if the homomorphism that it induces on the fundamental group has its values in this image ({prf:ref}`thm-lifting-criterion`).
+Two lifts of a map on a connected space agree if they agree at one point ({prf:ref}`thm-uniqueness-of-lifts`). The existence of lifts is proved for paths in {prf:ref}`thm-path-lifting` and for homotopies in {prf:ref}`thm-homotopy-lifting`. {prf:ref}`thm-monodromy-theorem` is a variant for separated local homeomorphisms, where paths need not have lifts. The action of the paths on the fibres is a functor on the fundamental groupoid ({prf:ref}`thm-monodromy-functor`). A covering map induces an injective homomorphism of fundamental groups and isomorphisms of the higher homotopy groups. If both spaces are path-connected, the index of the image of the fundamental group is the number of sheets ({prf:ref}`thm-covering-fundamental-group`). A map on a path-connected and locally path-connected space can be lifted if and only if the homomorphism that it induces on the fundamental group has its values in this image ({prf:ref}`thm-lifting-criterion`).
 
 Evenly covered sets, sheets, and fibres are defined on [](#sec-covering-maps). The concatenation $\gamma\cdot\delta$, the reversed path $\overline{\gamma}$, the constant path $c_x$, and the homotopy class $[\gamma]$ of a path are used as on [](#sec-fundamental-groupoid). The product in the fundamental group is $[\alpha][\beta]=[\alpha\cdot\beta]$. For a homotopy $h$ let $h_t(a)=h(a,t)$.
 
@@ -92,7 +92,7 @@ Let $p\colon E\to X$ be a separated local homeomorphism, let $x,y\in X$, and let
 Let $g(t,s)=\Gamma_t(s)$. We have $p(g(t,s))=h(s,t)$, the map $t\mapsto g(t,0)=e$ is constant, and $s\mapsto g(t,s)$ is continuous for every $t$. So $g$ is continuous by {prf:ref}`lem-continuity-of-lifts`(2). In particular $t\mapsto\Gamma_t(1)$ is a lift of the constant path $c_y$. It is constant by {prf:ref}`thm-uniqueness-of-lifts`(2), since local homeomorphisms are locally injective ({prf:ref}`prop-locally-injective-maps`(3)).
 :::
 
-If $p$ is a covering map, all the lifts in this theorem exist. For the analytic continuation of functions the points of $E$ are the germs of analytic functions at the points of $X$, and the lifts of a path are the continuations of germs along it. The projection of the space of germs to $X$ is a separated local homeomorphism, but it is not a covering map, because there are germs that cannot be continued along every path.
+If $p$ is a covering map, all the lifts in this theorem exist. For the analytic continuation of functions let $X$ be a nonempty open subset of $\mathbb{C}$. The points of $E$ are the germs of analytic functions at the points of $X$, and the lifts of a path are the continuations of germs along it. The projection of the space of germs to $X$ is a separated local homeomorphism, but it is not a covering map, because there are germs that cannot be continued along every path.
 
 :::{prf:proposition} Lifts of homotopic maps
 :label: prop-lifts-of-homotopic-maps
@@ -203,18 +203,19 @@ Let $A$ be a path-connected and locally path-connected space, let $f\colon A\to 
 
 % history
 
-Poincaré introduced the fundamental group in 1895 by means of functions that are continued along
-paths. If a point moves along a closed path in a manifold, the values of many-valued functions at
-its initial point undergo a substitution. He obtains a group of substitutions in this way, and he
+Poincaré was led to the fundamental group in 1895 by functions that are continued along paths. If
+a point moves along a closed path in a manifold, the values of many-valued functions at its
+initial point undergo a substitution. He obtains a group of substitutions in this way, and he
 describes it as an image of the fundamental group (§12 of {cite}`Poincare1895`). This is the
 action on a fibre in {prf:ref}`thm-monodromy-functor`.
 
-Weyl used the lifting of curves in his book of 1913 as a part of the definition of a covering
+Weyl used the lifting of curves in his book of 1913 for the definition of an unbounded covering
 surface. He shows that two curves with the same end points that are sufficiently close to each
 other have lifts with the same end point, and he calls a surface simply connected if it has no
-coverings with more than one sheet. He proves the monodromy theorem for the analytic continuation
-of a function on a simply connected surface with a covering surface that is constructed from the
-continuations of the function (§9, pp. 47–54 of {cite}`Weyl1913`).
+unbranched and unbounded coverings with more than one sheet. He proves the monodromy theorem for
+the analytic continuation of a function on a simply connected surface by means of a covering
+surface that is constructed from the continuations of the function (§9, pp. 47–54 of
+{cite}`Weyl1913`).
 
 Later the lifting of homotopies was taken as the main property of a fibre space. Hu reports that
 it was proved for several notions of fibre spaces, and that it was Serre who made it the
@@ -229,4 +230,4 @@ lifting of paths and of homotopies of paths is also in the book of Munkres (Sect
 
 % formalisation-note
 
-The statements are formalised in Mathlib, in the file `Topology/Homotopy/Lifting.lean`, by Junyan Xu; the uniqueness of lifts is in `Topology/Covering/Basic.lean`, by Thomas Browning. There the monodromy is a functor on the fundamental groupoid, and the action of the fundamental group on a fibre is a left action, since the product of the fundamental group in Mathlib is that of the opposite group. The files do not contain {prf:ref}`thm-monodromy-functor`(3), the higher homotopy groups, the index, or {prf:ref}`thm-covering-fundamental-group`(5).
+The statements are formalised in Mathlib, in the file `Topology/Homotopy/Lifting.lean`, by Junyan Xu; the uniqueness of lifts is in `Topology/Covering/Basic.lean`, by Thomas Browning. There the monodromy is a functor on the fundamental groupoid, and the action of the fundamental group on a fibre is a left action, since the product of the fundamental group in Mathlib is that of the opposite group. The files do not contain the assertion on the reversed path in {prf:ref}`thm-path-lifting`(2), {prf:ref}`thm-monodromy-functor`(3), parts (2) to (5) of {prf:ref}`thm-covering-fundamental-group`, or the necessity of the condition in {prf:ref}`thm-lifting-criterion`(1).
