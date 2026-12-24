@@ -651,12 +651,44 @@
    "start": 207,
    "kind": "instance"
   },
+  "AlgEquiv.quasispectrum_eq": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Quasispectrum",
+   "line": 356,
+   "end": 362,
+   "start": 355,
+   "kind": "lemma"
+  },
+  "AlgEquiv.spectrum_eq": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Basic",
+   "line": 442,
+   "end": 447,
+   "start": 441,
+   "kind": "theorem"
+  },
+  "AlgHom.apply_mem_spectrum": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Basic",
+   "line": 430,
+   "end": 435,
+   "start": 430,
+   "kind": "theorem"
+  },
   "AlgHom.norm_toStrongDual_toNonUnitalAlgHom": {
    "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
    "module": "Mathlib.Analysis.Normed.Algebra.Spectrum",
    "line": 831,
    "end": 835,
    "start": 830,
+   "kind": "theorem"
+  },
+  "AlgHom.spectrum_apply_subset": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Basic",
+   "line": 416,
+   "end": 417,
+   "start": 416,
    "kind": "theorem"
   },
   "AntilipschitzWith": {
@@ -4992,6 +5024,30 @@
      "Van der Waerden's theorem"
     ]
    ]
+  },
+  "Commute.exp_right": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Exponential",
+   "line": 229,
+   "end": 234,
+   "start": 229,
+   "kind": "theorem"
+  },
+  "Commute.gelfandRadius_add_le": {
+   "file": "Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.GelfandRadius",
+   "line": 186,
+   "end": 195,
+   "start": 186,
+   "kind": "theorem"
+  },
+  "Commute.gelfandRadius_mul_le": {
+   "file": "Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.GelfandRadius",
+   "line": 197,
+   "end": 202,
+   "start": 197,
+   "kind": "theorem"
   },
   "CompHaus.projectivePresentation": {
    "file": "Mathlib/Topology/Category/CompHaus/Projective.lean",
@@ -22406,6 +22462,54 @@
    "start": 263,
    "kind": "theorem"
   },
+  "Ideal.IsMaximal.closure_eq": {
+   "file": "Mathlib/Analysis/Normed/Ring/Units.lean",
+   "module": "Mathlib.Analysis.Normed.Ring.Units",
+   "line": 228,
+   "end": 229,
+   "start": 226,
+   "kind": "theorem"
+  },
+  "Ideal.IsMaximal.isClosed": {
+   "file": "Mathlib/Analysis/Normed/Ring/Units.lean",
+   "module": "Mathlib.Analysis.Normed.Ring.Units",
+   "line": 232,
+   "end": 233,
+   "start": 231,
+   "kind": "instance"
+  },
+  "Ideal.Quotient.normedAlgebra": {
+   "file": "Mathlib/Analysis/Normed/Group/Quotient.lean",
+   "module": "Mathlib.Analysis.Normed.Group.Quotient",
+   "line": 520,
+   "end": 521,
+   "start": 520,
+   "kind": "instance"
+  },
+  "Ideal.Quotient.normedCommRing": {
+   "file": "Mathlib/Analysis/Normed/Group/Quotient.lean",
+   "module": "Mathlib.Analysis.Normed.Group.Quotient",
+   "line": 515,
+   "end": 516,
+   "start": 515,
+   "kind": "instance"
+  },
+  "Ideal.closure_ne_top": {
+   "file": "Mathlib/Analysis/Normed/Ring/Units.lean",
+   "module": "Mathlib.Analysis.Normed.Ring.Units",
+   "line": 222,
+   "end": 224,
+   "start": 220,
+   "kind": "theorem"
+  },
+  "Ideal.eq_top_of_norm_lt_one": {
+   "file": "Mathlib/Analysis/Normed/Ring/Units.lean",
+   "module": "Mathlib.Analysis.Normed.Ring.Units",
+   "line": 215,
+   "end": 218,
+   "start": 214,
+   "kind": "theorem"
+  },
   "Ideal.toCharacterSpace": {
    "file": "Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean",
    "module": "Mathlib.Analysis.CStarAlgebra.GelfandDuality",
@@ -25973,6 +26077,30 @@
    "start": 50,
    "kind": "theorem"
   },
+  "IsIdempotentElem.finite_spectrum": {
+   "file": "Mathlib/FieldTheory/IsAlgClosed/Spectrum.lean",
+   "module": "Mathlib.FieldTheory.IsAlgClosed.Spectrum",
+   "line": 170,
+   "end": 173,
+   "start": 170,
+   "kind": "lemma"
+  },
+  "IsIdempotentElem.quasispectrum_subset": {
+   "file": "Mathlib/FieldTheory/IsAlgClosed/Spectrum.lean",
+   "module": "Mathlib.FieldTheory.IsAlgClosed.Spectrum",
+   "line": 176,
+   "end": 179,
+   "start": 176,
+   "kind": "theorem"
+  },
+  "IsIdempotentElem.spectrum_subset": {
+   "file": "Mathlib/FieldTheory/IsAlgClosed/Spectrum.lean",
+   "module": "Mathlib.FieldTheory.IsAlgClosed.Spectrum",
+   "line": 163,
+   "end": 168,
+   "start": 163,
+   "kind": "theorem"
+  },
   "IsIrreducible": {
    "file": "Mathlib/Topology/Irreducible.lean",
    "module": "Mathlib.Topology.Irreducible",
@@ -27717,6 +27845,22 @@
    "start": 36,
    "kind": "def"
   },
+  "IsQuasiregular": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Quasispectrum",
+   "line": 186,
+   "end": 187,
+   "start": 184,
+   "kind": "def"
+  },
+  "IsQuasiregular.map": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Quasispectrum",
+   "line": 209,
+   "end": 214,
+   "start": 209,
+   "kind": "lemma"
+  },
   "IsQuotientCoveringMap": {
    "file": "Mathlib/Topology/Covering/Quotient.lean",
    "module": "Mathlib.Topology.Covering.Quotient",
@@ -27993,6 +28137,14 @@
    "start": 235,
    "kind": "theorem"
   },
+  "IsSelfAdjoint.exp": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Exponential",
+   "line": 225,
+   "end": 227,
+   "start": 224,
+   "kind": "theorem"
+  },
   "IsSelfAdjoint.hasEigenvector_of_isMaxOn": {
    "file": "Mathlib/Analysis/InnerProductSpace/Rayleigh.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.Rayleigh",
@@ -28023,6 +28175,14 @@
    "line": 178,
    "end": 189,
    "start": 177,
+   "kind": "theorem"
+  },
+  "IsSelfAdjoint.smul_mem_skewAdjoint": {
+   "file": "Mathlib/Algebra/Star/SelfAdjoint.lean",
+   "module": "Mathlib.Algebra.Star.SelfAdjoint",
+   "line": 641,
+   "end": 644,
+   "start": 639,
    "kind": "theorem"
   },
   "IsSemilinearSet": {
@@ -29096,6 +29256,14 @@
    "line": 168,
    "end": 169,
    "start": 167,
+   "kind": "theorem"
+  },
+  "Isometry.gelfandRadius_map": {
+   "file": "Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.GelfandRadius",
+   "line": 181,
+   "end": 184,
+   "start": 181,
    "kind": "theorem"
   },
   "Isometry.isClosedEmbedding": {
@@ -38229,6 +38397,14 @@
    "start": 540,
    "kind": "class"
   },
+  "NonUnitalAlgHom.apply_mem_quasispectrum": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Quasispectrum",
+   "line": 316,
+   "end": 329,
+   "start": 316,
+   "kind": "theorem"
+  },
   "NonUnitalAlgHom.norm_apply_le_self": {
    "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
    "module": "Mathlib.Analysis.Normed.Algebra.Spectrum",
@@ -38236,6 +38412,30 @@
    "end": 777,
    "start": 775,
    "kind": "theorem"
+  },
+  "NonUnitalAlgHom.norm_toStrongDual_le": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Spectrum",
+   "line": 809,
+   "end": 810,
+   "start": 809,
+   "kind": "theorem"
+  },
+  "NonUnitalAlgHom.quasispectrum_apply_subset": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Quasispectrum",
+   "line": 349,
+   "end": 353,
+   "start": 347,
+   "kind": "lemma"
+  },
+  "NonUnitalAlgHom.toAlgHom": {
+   "file": "Mathlib/Algebra/Algebra/Unitization.lean",
+   "module": "Mathlib.Algebra.Algebra.Unitization",
+   "line": 751,
+   "end": 774,
+   "start": 746,
+   "kind": "def"
   },
   "NonUnitalNormedRing": {
    "file": "Mathlib/Analysis/Normed/Ring/Basic.lean",
@@ -38309,6 +38509,29 @@
    "start": 262,
    "kind": "class"
   },
+  "NormedAlgebra.Complex.nonempty_algEquiv": {
+   "file": "Mathlib/Analysis/Normed/Algebra/GelfandMazur.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.GelfandMazur",
+   "line": 249,
+   "end": 249,
+   "start": 247,
+   "kind": "theorem"
+  },
+  "NormedAlgebra.Real.nonempty_algEquiv_or": {
+   "file": "Mathlib/Analysis/Normed/Algebra/GelfandMazur.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.GelfandMazur",
+   "line": 406,
+   "end": 412,
+   "start": 402,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q2226677",
+     "Gelfand–Mazur theorem"
+    ]
+   ]
+  },
   "NormedRing": {
    "file": "Mathlib/Analysis/Normed/Ring/Basic.lean",
    "module": "Mathlib.Analysis.Normed.Ring.Basic",
@@ -38356,6 +38579,94 @@
    "start": 348,
    "kind": "theorem"
   },
+  "NormedSpace.exp": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Exponential",
+   "line": 128,
+   "end": 133,
+   "start": 118,
+   "kind": "def"
+  },
+  "NormedSpace.exp_add_of_commute": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Exponential",
+   "line": 520,
+   "end": 522,
+   "start": 518,
+   "kind": "theorem"
+  },
+  "NormedSpace.exp_continuous": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Exponential",
+   "line": 507,
+   "end": 510,
+   "start": 506,
+   "kind": "theorem"
+  },
+  "NormedSpace.exp_eq_tsum": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Exponential",
+   "line": 164,
+   "end": 167,
+   "start": 164,
+   "kind": "theorem"
+  },
+  "NormedSpace.exp_mem": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Exponential",
+   "line": 213,
+   "end": 220,
+   "start": 212,
+   "kind": "theorem"
+  },
+  "NormedSpace.exp_mem_unitary_of_mem_skewAdjoint": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Exponential",
+   "line": 539,
+   "end": 543,
+   "start": 539,
+   "kind": "theorem"
+  },
+  "NormedSpace.exp_nsmul": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Exponential",
+   "line": 573,
+   "end": 576,
+   "start": 573,
+   "kind": "theorem"
+  },
+  "NormedSpace.exp_series_hasSum_exp'": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Exponential",
+   "line": 489,
+   "end": 490,
+   "start": 489,
+   "kind": "theorem"
+  },
+  "NormedSpace.exp_sum_of_commute": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Exponential",
+   "line": 560,
+   "end": 571,
+   "start": 558,
+   "kind": "theorem"
+  },
+  "NormedSpace.exp_units_conj": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Exponential",
+   "line": 588,
+   "end": 589,
+   "start": 588,
+   "kind": "theorem"
+  },
+  "NormedSpace.exp_zero": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Exponential",
+   "line": 186,
+   "end": 190,
+   "start": 185,
+   "kind": "theorem"
+  },
   "NormedSpace.inclusionInDoubleDualLi": {
    "file": "Mathlib/Analysis/Normed/Module/DoubleDual.lean",
    "module": "Mathlib.Analysis.Normed.Module.DoubleDual",
@@ -38363,6 +38674,22 @@
    "end": 93,
    "start": 86,
    "kind": "def"
+  },
+  "NormedSpace.invOf_exp": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Exponential",
+   "line": 532,
+   "end": 533,
+   "start": 532,
+   "kind": "theorem"
+  },
+  "NormedSpace.isUnit_exp": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Exponential",
+   "line": 529,
+   "end": 530,
+   "start": 529,
+   "kind": "theorem"
   },
   "NormedSpace.isVonNBounded_iff": {
    "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
@@ -38372,12 +38699,52 @@
    "start": 516,
    "kind": "theorem"
   },
+  "NormedSpace.log": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Logarithm.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Logarithm",
+   "line": 90,
+   "end": 95,
+   "start": 84,
+   "kind": "def"
+  },
+  "NormedSpace.log_eq_tsum": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Logarithm.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Logarithm",
+   "line": 135,
+   "end": 137,
+   "start": 135,
+   "kind": "theorem"
+  },
+  "NormedSpace.map_exp": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Exponential",
+   "line": 579,
+   "end": 582,
+   "start": 578,
+   "kind": "theorem"
+  },
+  "NormedSpace.norm_expSeries_summable'": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Exponential",
+   "line": 471,
+   "end": 472,
+   "start": 471,
+   "kind": "theorem"
+  },
   "NormedSpace.norm_le_dual_bound": {
    "file": "Mathlib/Analysis/Normed/Module/DoubleDual.lean",
    "module": "Mathlib.Analysis.Normed.Module.DoubleDual",
    "line": 97,
    "end": 100,
    "start": 95,
+   "kind": "theorem"
+  },
+  "NormedSpace.star_exp": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Exponential",
+   "line": 206,
+   "end": 210,
+   "start": 206,
    "kind": "theorem"
   },
   "NormedSpace.toLocallyConvexSpace'": {
@@ -44071,6 +44438,14 @@
    "start": 97,
    "kind": "instance"
   },
+  "Pi.coe_exp": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Exponential",
+   "line": 605,
+   "end": 609,
+   "start": 604,
+   "kind": "theorem"
+  },
   "Pi.compactSpace": {
    "file": "Mathlib/Topology/Compactness/Compact.lean",
    "module": "Mathlib.Topology.Compactness.Compact",
@@ -44094,6 +44469,14 @@
    "end": 1196,
    "start": 1189,
    "kind": "lemma"
+  },
+  "Pi.gelfandRadius_eq": {
+   "file": "Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.GelfandRadius",
+   "line": 204,
+   "end": 216,
+   "start": 204,
+   "kind": "theorem"
   },
   "Pi.instAlexandrovDiscreteOfFinite": {
    "file": "Mathlib/Topology/AlexandrovDiscrete.lean",
@@ -44222,6 +44605,22 @@
    "end": 663,
    "start": 655,
    "kind": "def"
+  },
+  "Pi.quasispectrum_eq": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Pi.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Pi",
+   "line": 86,
+   "end": 94,
+   "start": 86,
+   "kind": "lemma"
+  },
+  "Pi.spectrum_eq": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Pi.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Pi",
+   "line": 74,
+   "end": 78,
+   "start": 74,
+   "kind": "lemma"
   },
   "Pi.t2Space": {
    "file": "Mathlib/Topology/Separation/Hausdorff.lean",
@@ -44861,6 +45260,22 @@
    "end": 152,
    "start": 142,
    "kind": "structure"
+  },
+  "PreQuasiregular": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Quasispectrum",
+   "line": 71,
+   "end": 73,
+   "start": 67,
+   "kind": "structure"
+  },
+  "PreQuasiregular.val_mul": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Quasispectrum",
+   "line": 95,
+   "end": 95,
+   "start": 94,
+   "kind": "lemma"
   },
   "PreStoneCech": {
    "file": "Mathlib/Topology/Compactification/StoneCech.lean",
@@ -46041,6 +46456,14 @@
    "start": 1144,
    "kind": "theorem"
   },
+  "Prod.spectrum_eq": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Pi.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Pi",
+   "line": 80,
+   "end": 84,
+   "start": 80,
+   "kind": "lemma"
+  },
   "Prod.t2Space": {
    "file": "Mathlib/Topology/Separation/Hausdorff.lean",
    "module": "Mathlib.Topology.Separation.Hausdorff",
@@ -46265,6 +46688,22 @@
    "stacks": [
     "004X"
    ]
+  },
+  "Quaternion.exp_eq": {
+   "file": "Mathlib/Analysis/Normed/Algebra/QuaternionExponential.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.QuaternionExponential",
+   "line": 104,
+   "end": 109,
+   "start": 103,
+   "kind": "theorem"
+  },
+  "Quaternion.norm_exp": {
+   "file": "Mathlib/Analysis/Normed/Algebra/QuaternionExponential.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.QuaternionExponential",
+   "line": 135,
+   "end": 137,
+   "start": 132,
+   "kind": "theorem"
   },
   "Quiver": {
    "file": "Mathlib/Combinatorics/Quiver/Basic.lean",
@@ -47921,6 +48360,14 @@
    "end": 317,
    "start": 298,
    "kind": "theorem"
+  },
+  "RegularNormedAlgebra": {
+   "file": "Mathlib/Analysis/Normed/Operator/Mul.lean",
+   "module": "Mathlib.Analysis.Normed.Operator.Mul",
+   "line": 104,
+   "end": 106,
+   "start": 96,
+   "kind": "class"
   },
   "RegularSpace": {
    "file": "Mathlib/Topology/Separation/Regular.lean",
@@ -53056,6 +53503,46 @@
    "end": 728,
    "start": 724,
    "kind": "abbrev"
+  },
+  "Subalgebra.frontier_spectrum_subset_frontier": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Spectrum",
+   "line": 628,
+   "end": 634,
+   "start": 625,
+   "kind": "lemma"
+  },
+  "Subalgebra.isBounded_connectedComponentIn_spectrum_compl": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Spectrum",
+   "line": 666,
+   "end": 673,
+   "start": 663,
+   "kind": "lemma"
+  },
+  "Subalgebra.isUnit_of_isUnit_val_of_eventually": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Spectrum",
+   "line": 585,
+   "end": 600,
+   "start": 582,
+   "kind": "lemma"
+  },
+  "Subalgebra.spectrum_eq_of_isPreconnected_compl": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Spectrum",
+   "line": 686,
+   "end": 695,
+   "start": 684,
+   "kind": "lemma"
+  },
+  "Subalgebra.spectrum_eq_union_sUnion_connectedComponentIn": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Spectrum",
+   "line": 642,
+   "end": 657,
+   "start": 639,
+   "kind": "lemma"
   },
   "Subfield.cardinalMk_closure": {
    "file": "Mathlib/SetTheory/Cardinal/Subfield.lean",
@@ -60557,6 +61044,190 @@
    "start": 966,
    "kind": "def"
   },
+  "Unitization": {
+   "file": "Mathlib/Algebra/Algebra/Unitization.lean",
+   "module": "Mathlib.Algebra.Algebra.Unitization",
+   "line": 65,
+   "end": 73,
+   "start": 62,
+   "kind": "structure"
+  },
+  "Unitization.algHom_ext''": {
+   "file": "Mathlib/Algebra/Algebra/Unitization.lean",
+   "module": "Mathlib.Algebra.Algebra.Unitization",
+   "line": 732,
+   "end": 735,
+   "start": 732,
+   "kind": "lemma"
+  },
+  "Unitization.antilipschitzWith_addEquiv": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Unitization.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Unitization",
+   "line": 173,
+   "end": 186,
+   "start": 173,
+   "kind": "theorem"
+  },
+  "Unitization.fstHom": {
+   "file": "Mathlib/Algebra/Algebra/Unitization.lean",
+   "module": "Mathlib.Algebra.Algebra.Unitization",
+   "line": 675,
+   "end": 681,
+   "start": 673,
+   "kind": "def"
+  },
+  "Unitization.fst_mul": {
+   "file": "Mathlib/Algebra/Algebra/Unitization.lean",
+   "module": "Mathlib.Algebra.Algebra.Unitization",
+   "line": 446,
+   "end": 448,
+   "start": 445,
+   "kind": "theorem"
+  },
+  "Unitization.inl": {
+   "file": "Mathlib/Algebra/Algebra/Unitization.lean",
+   "module": "Mathlib.Algebra.Algebra.Unitization",
+   "line": 117,
+   "end": 118,
+   "start": 116,
+   "kind": "def"
+  },
+  "Unitization.inr": {
+   "file": "Mathlib/Algebra/Algebra/Unitization.lean",
+   "module": "Mathlib.Algebra.Algebra.Unitization",
+   "line": 122,
+   "end": 123,
+   "start": 120,
+   "kind": "def"
+  },
+  "Unitization.inrNonUnitalAlgHom": {
+   "file": "Mathlib/Algebra/Algebra/Unitization.lean",
+   "module": "Mathlib.Algebra.Algebra.Unitization",
+   "line": 690,
+   "end": 696,
+   "start": 687,
+   "kind": "def"
+  },
+  "Unitization.instCompleteSpace": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Unitization.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Unitization",
+   "line": 223,
+   "end": 225,
+   "start": 222,
+   "kind": "instance"
+  },
+  "Unitization.instNormOneClass": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Unitization.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Unitization",
+   "line": 249,
+   "end": 251,
+   "start": 249,
+   "kind": "instance"
+  },
+  "Unitization.instNormedAlgebra": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Unitization.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Unitization",
+   "line": 246,
+   "end": 247,
+   "start": 244,
+   "kind": "instance"
+  },
+  "Unitization.instNormedRing": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Unitization.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Unitization",
+   "line": 239,
+   "end": 242,
+   "start": 237,
+   "kind": "instance"
+  },
+  "Unitization.isUniformEmbedding_addEquiv": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Unitization.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Unitization",
+   "line": 217,
+   "end": 220,
+   "start": 217,
+   "kind": "theorem"
+  },
+  "Unitization.isometry_inr": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Unitization.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Unitization",
+   "line": 261,
+   "end": 262,
+   "start": 261,
+   "kind": "lemma"
+  },
+  "Unitization.lift": {
+   "file": "Mathlib/Algebra/Algebra/Unitization.lean",
+   "module": "Mathlib.Algebra.Algebra.Unitization",
+   "line": 781,
+   "end": 785,
+   "start": 778,
+   "kind": "def"
+  },
+  "Unitization.lift_symm_apply_apply": {
+   "file": "Mathlib/Algebra/Algebra/Unitization.lean",
+   "module": "Mathlib.Algebra.Algebra.Unitization",
+   "line": 787,
+   "end": 789,
+   "start": 787,
+   "kind": "theorem"
+  },
+  "Unitization.lipschitzWith_addEquiv": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Unitization.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Unitization",
+   "line": 155,
+   "end": 171,
+   "start": 155,
+   "kind": "theorem"
+  },
+  "Unitization.norm_eq_sup": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Unitization.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Unitization",
+   "line": 143,
+   "end": 145,
+   "start": 142,
+   "kind": "theorem"
+  },
+  "Unitization.quasispectrum_eq_spectrum_inr": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Quasispectrum",
+   "line": 418,
+   "end": 425,
+   "start": 418,
+   "kind": "lemma"
+  },
+  "Unitization.snd_mul": {
+   "file": "Mathlib/Algebra/Algebra/Unitization.lean",
+   "module": "Mathlib.Algebra.Algebra.Unitization",
+   "line": 451,
+   "end": 453,
+   "start": 450,
+   "kind": "theorem"
+  },
+  "Unitization.spectrum_eq_vadd_quasispectrum": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Quasispectrum",
+   "line": 430,
+   "end": 434,
+   "start": 428,
+   "kind": "lemma"
+  },
+  "Unitization.unitsFstOne": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Quasispectrum",
+   "line": 124,
+   "end": 129,
+   "start": 123,
+   "kind": "def"
+  },
+  "Unitization.unitsFstOne_mulEquiv_quasiregular": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Quasispectrum",
+   "line": 147,
+   "end": 174,
+   "start": 143,
+   "kind": "def"
+  },
   "Units.continuous_iff": {
    "file": "Mathlib/Topology/Algebra/Constructions.lean",
    "module": "Mathlib.Topology.Algebra.Constructions",
@@ -60829,6 +61500,14 @@
    "start": 406,
    "kind": "theorem"
   },
+  "WeakDual.CharacterSpace.equivAlgHom": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Spectrum",
+   "line": 844,
+   "end": 848,
+   "start": 843,
+   "kind": "def"
+  },
   "WeakDual.CharacterSpace.exists_apply_eq_zero": {
    "file": "Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean",
    "module": "Mathlib.Analysis.CStarAlgebra.GelfandDuality",
@@ -60869,6 +61548,14 @@
    "start": 448,
    "kind": "lemma"
   },
+  "WeakDual.CharacterSpace.instNonUnitalAlgHomClass": {
+   "file": "Mathlib/Topology/Algebra/Module/Spaces/CharacterSpace.lean",
+   "module": "Mathlib.Topology.Algebra.Module.Spaces.CharacterSpace",
+   "line": 87,
+   "end": 91,
+   "start": 86,
+   "kind": "instance"
+  },
   "WeakDual.CharacterSpace.isClosed": {
    "file": "Mathlib/Topology/Algebra/Module/Spaces/CharacterSpace.lean",
    "module": "Mathlib.Topology.Algebra.Module.Spaces.CharacterSpace",
@@ -60891,6 +61578,22 @@
    "line": 56,
    "end": 59,
    "start": 56,
+   "kind": "theorem"
+  },
+  "WeakDual.CharacterSpace.union_zero": {
+   "file": "Mathlib/Topology/Algebra/Module/Spaces/CharacterSpace.lean",
+   "module": "Mathlib.Topology.Algebra.Module.Spaces.CharacterSpace",
+   "line": 113,
+   "end": 119,
+   "start": 113,
+   "kind": "theorem"
+  },
+  "WeakDual.CharacterSpace.union_zero_isClosed": {
+   "file": "Mathlib/Topology/Algebra/Module/Spaces/CharacterSpace.lean",
+   "module": "Mathlib.Topology.Algebra.Module.Spaces.CharacterSpace",
+   "line": 122,
+   "end": 128,
+   "start": 121,
    "kind": "theorem"
   },
   "WeakDual.characterSpace": {
@@ -61204,6 +61907,14 @@
    "start": 46,
    "kind": "abbrev"
   },
+  "WithLp.instCompleteSpace": {
+   "file": "Mathlib/Analysis/Normed/Algebra/UnitizationL1.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.UnitizationL1",
+   "line": 55,
+   "end": 58,
+   "start": 55,
+   "kind": "instance"
+  },
   "WithLp.instProdCompleteSpace": {
    "file": "Mathlib/Analysis/Normed/Lp/ProdLp.lean",
    "module": "Mathlib.Analysis.Normed.Lp.ProdLp",
@@ -61219,6 +61930,38 @@
    "end": 43,
    "start": 31,
    "kind": "instance"
+  },
+  "WithLp.instUnitizationNormedAlgebra": {
+   "file": "Mathlib/Analysis/Normed/Algebra/UnitizationL1.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.UnitizationL1",
+   "line": 136,
+   "end": 140,
+   "start": 136,
+   "kind": "instance"
+  },
+  "WithLp.instUnitizationNormedRing": {
+   "file": "Mathlib/Analysis/Normed/Algebra/UnitizationL1.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.UnitizationL1",
+   "line": 127,
+   "end": 134,
+   "start": 127,
+   "kind": "instance"
+  },
+  "WithLp.unitization_isometry_inr": {
+   "file": "Mathlib/Analysis/Normed/Algebra/UnitizationL1.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.UnitizationL1",
+   "line": 86,
+   "end": 89,
+   "start": 86,
+   "kind": "lemma"
+  },
+  "WithLp.unitization_norm_def": {
+   "file": "Mathlib/Analysis/Normed/Algebra/UnitizationL1.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.UnitizationL1",
+   "line": 63,
+   "end": 68,
+   "start": 63,
+   "kind": "lemma"
   },
   "WithSeminorms": {
    "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
@@ -65880,6 +66623,14 @@
     ]
    ]
   },
+  "exp_mem_spectrum_exp": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Spectrum",
+   "line": 976,
+   "end": 1003,
+   "start": 975,
+   "kind": "theorem"
+  },
   "ext_inner_left": {
    "file": "Mathlib/Analysis/InnerProductSpace/Basic.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.Basic",
@@ -66090,6 +66841,86 @@
    "start": 347,
    "kind": "theorem"
   },
+  "gelfandRadius": {
+   "file": "Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.GelfandRadius",
+   "line": 46,
+   "end": 47,
+   "start": 42,
+   "kind": "def"
+  },
+  "gelfandRadius_add_le": {
+   "file": "Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.GelfandRadius",
+   "line": 225,
+   "end": 227,
+   "start": 224,
+   "kind": "theorem"
+  },
+  "gelfandRadius_le_norm": {
+   "file": "Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.GelfandRadius",
+   "line": 82,
+   "end": 84,
+   "start": 82,
+   "kind": "theorem"
+  },
+  "gelfandRadius_le_norm_pow": {
+   "file": "Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.GelfandRadius",
+   "line": 120,
+   "end": 123,
+   "start": 120,
+   "kind": "theorem"
+  },
+  "gelfandRadius_le_of_bound": {
+   "file": "Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.GelfandRadius",
+   "line": 145,
+   "end": 154,
+   "start": 143,
+   "kind": "theorem"
+  },
+  "gelfandRadius_le_of_norm_pow_le": {
+   "file": "Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.GelfandRadius",
+   "line": 156,
+   "end": 161,
+   "start": 156,
+   "kind": "theorem"
+  },
+  "gelfandRadius_mul_le": {
+   "file": "Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.GelfandRadius",
+   "line": 230,
+   "end": 232,
+   "start": 229,
+   "kind": "theorem"
+  },
+  "gelfandRadius_nonneg": {
+   "file": "Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.GelfandRadius",
+   "line": 64,
+   "end": 65,
+   "start": 64,
+   "kind": "theorem"
+  },
+  "gelfandRadius_pow_of_ne_zero": {
+   "file": "Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.GelfandRadius",
+   "line": 103,
+   "end": 108,
+   "start": 103,
+   "kind": "theorem"
+  },
+  "gelfandRadius_smul": {
+   "file": "Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.GelfandRadius",
+   "line": 97,
+   "end": 101,
+   "start": 97,
+   "kind": "theorem"
+  },
   "gelfandStarTransform": {
    "file": "Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean",
    "module": "Mathlib.Analysis.CStarAlgebra.GelfandDuality",
@@ -66224,6 +67055,38 @@
    "end": 182,
    "start": 176,
    "kind": "lemma"
+  },
+  "hasDerivAt_exp_smul_const": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Exponential.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Exponential",
+   "line": 382,
+   "end": 384,
+   "start": 382,
+   "kind": "theorem"
+  },
+  "hasDerivAt_exp_smul_const'": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Exponential.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Exponential",
+   "line": 386,
+   "end": 389,
+   "start": 386,
+   "kind": "theorem"
+  },
+  "hasFDerivAt_exp": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Exponential.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Exponential",
+   "line": 180,
+   "end": 181,
+   "start": 178,
+   "kind": "theorem"
+  },
+  "hasFDerivAt_exp_zero": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Exponential.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Exponential",
+   "line": 164,
+   "end": 165,
+   "start": 162,
+   "kind": "theorem"
   },
   "hasProd_eulerFunction": {
    "file": "Mathlib/Combinatorics/Enumerative/Pentagonal/EulerFunction.lean",
@@ -68531,6 +69394,30 @@
    "start": 51,
    "kind": "theorem"
   },
+  "isQuasiregular_iff": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Quasispectrum",
+   "line": 192,
+   "end": 201,
+   "start": 192,
+   "kind": "lemma"
+  },
+  "isQuasiregular_iff_isUnit": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Quasispectrum",
+   "line": 223,
+   "end": 234,
+   "start": 223,
+   "kind": "lemma"
+  },
+  "isQuasiregular_iff_isUnit'": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Quasispectrum",
+   "line": 237,
+   "end": 243,
+   "start": 236,
+   "kind": "lemma"
+  },
   "isQuotientCoveringMap_iff_isCoveringMap_and": {
    "file": "Mathlib/Topology/Covering/Quotient.lean",
    "module": "Mathlib.Topology.Covering.Quotient",
@@ -70035,6 +70922,14 @@
     ]
    ]
   },
+  "norm_pow_le_mul_pow_of_gelfandRadius_lt": {
+   "file": "Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.GelfandRadius",
+   "line": 131,
+   "end": 141,
+   "start": 129,
+   "kind": "theorem"
+  },
   "norm_sub_sq": {
    "file": "Mathlib/Analysis/InnerProductSpace/Basic.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.Basic",
@@ -70706,6 +71601,70 @@
    "start": 80,
    "kind": "theorem"
   },
+  "quasispectrum": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Quasispectrum",
+   "line": 255,
+   "end": 256,
+   "start": 250,
+   "kind": "def"
+  },
+  "quasispectrum.isCompact": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Spectrum",
+   "line": 181,
+   "end": 182,
+   "start": 180,
+   "kind": "theorem"
+  },
+  "quasispectrum.mul_comm": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Quasispectrum",
+   "line": 466,
+   "end": 475,
+   "start": 466,
+   "kind": "lemma"
+  },
+  "quasispectrum.norm_le_norm_of_mem": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Spectrum",
+   "line": 142,
+   "end": 148,
+   "start": 142,
+   "kind": "theorem"
+  },
+  "quasispectrum.not_isUnit_mem": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Quasispectrum",
+   "line": 264,
+   "end": 265,
+   "start": 264,
+   "kind": "lemma"
+  },
+  "quasispectrum.units_mem_iff": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Quasispectrum",
+   "line": 258,
+   "end": 261,
+   "start": 258,
+   "kind": "lemma"
+  },
+  "quasispectrum_eq_spectrum_union_zero": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Quasispectrum",
+   "line": 384,
+   "end": 387,
+   "start": 384,
+   "kind": "lemma"
+  },
+  "quasispectrum_smul": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Quasispectrum",
+   "line": 308,
+   "end": 313,
+   "start": 308,
+   "kind": "theorem"
+  },
   "r1Space_iff_inseparable_or_disjoint_nhds": {
    "file": "Mathlib/Topology/Separation/Basic.lean",
    "module": "Mathlib.Topology.Separation.Basic",
@@ -70852,6 +71811,14 @@
    "end": 65,
    "start": 61,
    "kind": "def"
+  },
+  "resolvent_tendsto_cobounded": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Spectrum",
+   "line": 506,
+   "end": 507,
+   "start": 506,
+   "kind": "theorem"
   },
   "riesz_lemma": {
    "file": "Mathlib/Analysis/Normed/Module/RieszLemma.lean",
@@ -71060,6 +72027,14 @@
    "end": 73,
    "start": 65,
    "kind": "instance"
+  },
+  "selfAdjoint.expUnitary": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Exponential.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Exponential",
+   "line": 37,
+   "end": 40,
+   "start": 34,
+   "kind": "def"
   },
   "self_mem_nhdsWithin": {
    "file": "Mathlib/Topology/NhdsWithin.lean",
@@ -71304,6 +72279,22 @@
     "Q249748"
    ]
   },
+  "spectralRadius_le_liminf_pow_eNorm_rPow_one_div": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Spectrum",
+   "line": 407,
+   "end": 412,
+   "start": 407,
+   "kind": "theorem"
+  },
+  "spectralRadius_le_pow_eNorm_rPow_one_div": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Spectrum",
+   "line": 393,
+   "end": 396,
+   "start": 392,
+   "kind": "theorem"
+  },
   "spectrum": {
    "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
    "module": "Mathlib.Algebra.Algebra.Spectrum.Basic",
@@ -71311,6 +72302,22 @@
    "end": 73,
    "start": 67,
    "kind": "def"
+  },
+  "spectrum.algebraMap_eq_of_mem": {
+   "file": "Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.GelfandFormula",
+   "line": 209,
+   "end": 211,
+   "start": 209,
+   "kind": "theorem"
+  },
+  "spectrum.exists_eNorm_eq_spectralRadius": {
+   "file": "Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.GelfandFormula",
+   "line": 175,
+   "end": 177,
+   "start": 173,
+   "kind": "theorem"
   },
   "spectrum.gelfandTransform_eq": {
    "file": "Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean",
@@ -71344,6 +72351,14 @@
    "start": 350,
    "kind": "theorem"
   },
+  "spectrum.map_inv": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Basic",
+   "line": 393,
+   "end": 395,
+   "start": 393,
+   "kind": "theorem"
+  },
   "spectrum.map_polynomial_aeval": {
    "file": "Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean",
    "module": "Mathlib.Analysis.Normed.Algebra.GelfandFormula",
@@ -71352,12 +72367,60 @@
    "start": 192,
    "kind": "theorem"
   },
+  "spectrum.map_polynomial_aeval_of_degree_pos": {
+   "file": "Mathlib/FieldTheory/IsAlgClosed/Spectrum.lean",
+   "module": "Mathlib.FieldTheory.IsAlgClosed.Spectrum",
+   "line": 96,
+   "end": 114,
+   "start": 93,
+   "kind": "theorem"
+  },
+  "spectrum.map_polynomial_aeval_of_nonempty": {
+   "file": "Mathlib/FieldTheory/IsAlgClosed/Spectrum.lean",
+   "module": "Mathlib.FieldTheory.IsAlgClosed.Spectrum",
+   "line": 118,
+   "end": 123,
+   "start": 116,
+   "kind": "theorem"
+  },
+  "spectrum.mem_iff": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Basic",
+   "line": 103,
+   "end": 104,
+   "start": 103,
+   "kind": "theorem"
+  },
   "spectrum.nonempty": {
    "file": "Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean",
    "module": "Mathlib.Analysis.Normed.Algebra.GelfandFormula",
    "line": 159,
    "end": 171,
    "start": 158,
+   "kind": "theorem"
+  },
+  "spectrum.nonempty_of_isAlgClosed_of_finiteDimensional": {
+   "file": "Mathlib/FieldTheory/IsAlgClosed/Spectrum.lean",
+   "module": "Mathlib.FieldTheory.IsAlgClosed.Spectrum",
+   "line": 150,
+   "end": 156,
+   "start": 148,
+   "kind": "theorem"
+  },
+  "spectrum.nonzero_mul_comm": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Basic",
+   "line": 386,
+   "end": 391,
+   "start": 386,
+   "kind": "theorem"
+  },
+  "spectrum.norm_le_norm_of_mem": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Spectrum",
+   "line": 325,
+   "end": 326,
+   "start": 325,
    "kind": "theorem"
   },
   "spectrum.pow_nnNorm_pow_one_div_tendsto_nhds_spectralRadius": {
@@ -71376,12 +72439,100 @@
    "start": 137,
    "kind": "theorem"
   },
+  "spectrum.resolvent_eq": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Basic",
+   "line": 168,
+   "end": 169,
+   "start": 168,
+   "kind": "theorem"
+  },
+  "spectrum.resolvent_sub_resolvent": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Basic",
+   "line": 174,
+   "end": 180,
+   "start": 171,
+   "kind": "theorem"
+  },
+  "spectrum.scalar_eq": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Basic",
+   "line": 369,
+   "end": 370,
+   "start": 368,
+   "kind": "theorem"
+  },
+  "spectrum.singleton_add_eq": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Basic",
+   "line": 307,
+   "end": 309,
+   "start": 307,
+   "kind": "theorem"
+  },
+  "spectrum.smul_eq_smul": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Basic",
+   "line": 380,
+   "end": 384,
+   "start": 378,
+   "kind": "theorem"
+  },
+  "spectrum.spectralRadius_eq_gelfandRadius": {
+   "file": "Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.GelfandFormula",
+   "line": 149,
+   "end": 152,
+   "start": 147,
+   "kind": "theorem"
+  },
   "spectrum.subset_closedBall_norm": {
    "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
    "module": "Mathlib.Analysis.Normed.Algebra.Spectrum",
    "line": 332,
    "end": 333,
    "start": 332,
+   "kind": "theorem"
+  },
+  "spectrum.subset_polynomial_aeval": {
+   "file": "Mathlib/FieldTheory/IsAlgClosed/Spectrum.lean",
+   "module": "Mathlib.FieldTheory.IsAlgClosed.Spectrum",
+   "line": 81,
+   "end": 91,
+   "start": 78,
+   "kind": "theorem"
+  },
+  "spectrum.subset_subalgebra": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Basic",
+   "line": 302,
+   "end": 305,
+   "start": 302,
+   "kind": "theorem"
+  },
+  "spectrum.unit_smul_eq_smul": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Basic",
+   "line": 236,
+   "end": 244,
+   "start": 236,
+   "kind": "theorem"
+  },
+  "spectrum.units_conjugate": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Basic",
+   "line": 455,
+   "end": 464,
+   "start": 453,
+   "kind": "lemma"
+  },
+  "spectrum.zero_notMem_iff": {
+   "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
+   "module": "Mathlib.Algebra.Algebra.Spectrum.Basic",
+   "line": 125,
+   "end": 126,
+   "start": 125,
    "kind": "theorem"
   },
   "stableUnderGeneralization_iff_exists_sInter_eq": {
@@ -71846,6 +72997,14 @@
    "line": 48,
    "end": 50,
    "start": 46,
+   "kind": "theorem"
+  },
+  "tendsto_gelfandRadius": {
+   "file": "Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.GelfandRadius",
+   "line": 60,
+   "end": 62,
+   "start": 58,
    "kind": "theorem"
   },
   "tendsto_iff_dist_tendsto_zero": {
@@ -72643,6 +73802,22 @@
    "line": 99,
    "end": 105,
    "start": 96,
+   "kind": "lemma"
+  },
+  "upperHemicontinuous_quasispectrum": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Spectrum",
+   "line": 739,
+   "end": 747,
+   "start": 738,
+   "kind": "theorem"
+  },
+  "upperHemicontinuous_spectrum": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Spectrum",
+   "line": 707,
+   "end": 726,
+   "start": 706,
    "kind": "lemma"
   },
   "wellFounded_iff_isEmpty_descending_chain": {

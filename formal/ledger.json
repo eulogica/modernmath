@@ -2502,13 +2502,66 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AlgEquiv.quasispectrum_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+  "kind": "lemma",
+  "line": 356,
+  "labels": [
+   "prop:quasi-spectrum-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AlgEquiv.spectrum_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
+  "kind": "theorem",
+  "line": 442,
+  "labels": [
+   "prop:spectrum-homomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AlgHom.apply_mem_spectrum",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
+  "kind": "theorem",
+  "line": 430,
+  "labels": [
+   "prop:spectrum-homomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AlgHom.norm_toStrongDual_toNonUnitalAlgHom",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
   "kind": "theorem",
   "line": 831,
   "labels": [
+   "prop:characters-contractive",
    "thm:characters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AlgHom.spectrum_apply_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
+  "kind": "theorem",
+  "line": 416,
+  "labels": [
+   "prop:spectrum-homomorphisms"
   ],
   "sha256": null,
   "group": 2,
@@ -9367,6 +9420,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Commute.exp_right",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+  "kind": "theorem",
+  "line": 229,
+  "labels": [
+   "prop:exponential-homomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Commute.gelfandRadius_add_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean",
+  "kind": "theorem",
+  "line": 186,
+  "labels": [
+   "prop:gelfand-radius-commuting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Commute.gelfandRadius_mul_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "prop:gelfand-radius-commuting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CompHaus.projectivePresentation",
   "source": "mathlib",
   "file": "Mathlib/Topology/Category/CompHaus/Projective.lean",
@@ -10000,7 +10092,8 @@
   "labels": [
    "def:banach-algebra",
    "def:cauchy-filter",
-   "def:cauchy-sequence"
+   "def:cauchy-sequence",
+   "def:normed-algebra"
   ],
   "sha256": null,
   "group": 2,
@@ -37442,6 +37535,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Ideal.IsMaximal.closure_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Ring/Units.lean",
+  "kind": "theorem",
+  "line": 228,
+  "labels": [
+   "prop:closed-maximal-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.IsMaximal.isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Ring/Units.lean",
+  "kind": "instance",
+  "line": 232,
+  "labels": [
+   "prop:closed-maximal-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.Quotient.normedAlgebra",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Group/Quotient.lean",
+  "kind": "instance",
+  "line": 520,
+  "labels": [
+   "prop:quotient-banach-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.Quotient.normedCommRing",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Group/Quotient.lean",
+  "kind": "instance",
+  "line": 515,
+  "labels": [
+   "prop:quotient-banach-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.closure_ne_top",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Ring/Units.lean",
+  "kind": "theorem",
+  "line": 222,
+  "labels": [
+   "prop:closed-maximal-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.eq_top_of_norm_lt_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Ring/Units.lean",
+  "kind": "theorem",
+  "line": 215,
+  "labels": [
+   "prop:closed-maximal-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Ideal.toCharacterSpace",
   "source": "mathlib",
   "file": "Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean",
@@ -43179,6 +43350,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsIdempotentElem.finite_spectrum",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/IsAlgClosed/Spectrum.lean",
+  "kind": "lemma",
+  "line": 170,
+  "labels": [
+   "cor:algebraic-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsIdempotentElem.quasispectrum_subset",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/IsAlgClosed/Spectrum.lean",
+  "kind": "theorem",
+  "line": 176,
+  "labels": [
+   "prop:quasi-spectrum-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsIdempotentElem.spectrum_subset",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/IsAlgClosed/Spectrum.lean",
+  "kind": "theorem",
+  "line": 163,
+  "labels": [
+   "cor:algebraic-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsIrreducible",
   "source": "mathlib",
   "file": "Mathlib/Topology/Irreducible.lean",
@@ -45985,6 +46195,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsQuasiregular",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+  "kind": "def",
+  "line": 186,
+  "labels": [
+   "def:quasi-regular"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsQuasiregular.map",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+  "kind": "lemma",
+  "line": 209,
+  "labels": [
+   "prop:quasi-regular-units"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsQuotientCoveringMap",
   "source": "mathlib",
   "file": "Mathlib/Topology/Covering/Quotient.lean",
@@ -46423,6 +46659,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsSelfAdjoint.exp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "prop:exponential-involution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsSelfAdjoint.hasEigenvector_of_isMaxOn",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/Rayleigh.lean",
@@ -46469,6 +46718,19 @@
   "line": 178,
   "labels": [
    "prop:positive-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsSelfAdjoint.smul_mem_skewAdjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Star/SelfAdjoint.lean",
+  "kind": "theorem",
+  "line": 641,
+  "labels": [
+   "prop:exponential-involution"
   ],
   "sha256": null,
   "group": 2,
@@ -48195,6 +48457,19 @@
   "line": 168,
   "labels": [
    "prop:isometric-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Isometry.gelfandRadius_map",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean",
+  "kind": "theorem",
+  "line": 181,
+  "labels": [
+   "prop:gelfand-radius-rules"
   ],
   "sha256": null,
   "group": 2,
@@ -62938,13 +63213,67 @@
   "review": "Mathlib"
  },
  {
+  "decl": "NonUnitalAlgHom.apply_mem_quasispectrum",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+  "kind": "theorem",
+  "line": 316,
+  "labels": [
+   "prop:characters-contractive",
+   "prop:quasi-spectrum-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "NonUnitalAlgHom.norm_apply_le_self",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
   "kind": "theorem",
   "line": 775,
   "labels": [
+   "prop:characters-contractive",
    "thm:characters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NonUnitalAlgHom.norm_toStrongDual_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+  "kind": "theorem",
+  "line": 809,
+  "labels": [
+   "prop:characters-contractive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NonUnitalAlgHom.quasispectrum_apply_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+  "kind": "lemma",
+  "line": 349,
+  "labels": [
+   "prop:quasi-spectrum-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NonUnitalAlgHom.toAlgHom",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Unitization.lean",
+  "kind": "def",
+  "line": 751,
+  "labels": [
+   "prop:unitisation-universal"
   ],
   "sha256": null,
   "group": 2,
@@ -62957,7 +63286,8 @@
   "kind": "class",
   "line": 68,
   "labels": [
-   "def:banach-algebra"
+   "def:banach-algebra",
+   "def:normed-algebra"
   ],
   "sha256": null,
   "group": 2,
@@ -63061,7 +63391,35 @@
   "kind": "class",
   "line": 271,
   "labels": [
-   "def:banach-algebra"
+   "def:banach-algebra",
+   "def:normed-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NormedAlgebra.Complex.nonempty_algEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/GelfandMazur.lean",
+  "kind": "theorem",
+  "line": 249,
+  "labels": [
+   "thm:multiplicative-norms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NormedAlgebra.Real.nonempty_algEquiv_or",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/GelfandMazur.lean",
+  "kind": "theorem",
+  "line": 406,
+  "labels": [
+   "thm:archimedean-complete-fields",
+   "thm:multiplicative-norms"
   ],
   "sha256": null,
   "group": 2,
@@ -63074,7 +63432,8 @@
   "kind": "class",
   "line": 84,
   "labels": [
-   "def:banach-algebra"
+   "def:banach-algebra",
+   "def:normed-algebra"
   ],
   "sha256": null,
   "group": 2,
@@ -63087,6 +63446,7 @@
   "kind": "def",
   "line": 223,
   "labels": [
+   "cor:normed-division-algebras",
    "thm:simple-abelian"
   ],
   "sha256": null,
@@ -63114,6 +63474,7 @@
   "line": 37,
   "labels": [
    "def:banach-algebra",
+   "def:normed-algebra",
    "def:normed-space"
   ],
   "sha256": null,
@@ -63134,6 +63495,149 @@
   "review": "Mathlib"
  },
  {
+  "decl": "NormedSpace.exp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+  "kind": "def",
+  "line": 128,
+  "labels": [
+   "def:banach-exponential"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NormedSpace.exp_add_of_commute",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+  "kind": "theorem",
+  "line": 520,
+  "labels": [
+   "thm:exponential-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NormedSpace.exp_continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+  "kind": "theorem",
+  "line": 507,
+  "labels": [
+   "prop:exponential-continuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NormedSpace.exp_eq_tsum",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+  "kind": "theorem",
+  "line": 164,
+  "labels": [
+   "def:banach-exponential"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NormedSpace.exp_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+  "kind": "theorem",
+  "line": 213,
+  "labels": [
+   "prop:exponential-homomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NormedSpace.exp_mem_unitary_of_mem_skewAdjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+  "kind": "theorem",
+  "line": 539,
+  "labels": [
+   "prop:exponential-involution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NormedSpace.exp_nsmul",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+  "kind": "theorem",
+  "line": 573,
+  "labels": [
+   "thm:exponential-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NormedSpace.exp_series_hasSum_exp'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+  "kind": "theorem",
+  "line": 489,
+  "labels": [
+   "prop:exponential-continuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NormedSpace.exp_sum_of_commute",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+  "kind": "theorem",
+  "line": 560,
+  "labels": [
+   "thm:exponential-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NormedSpace.exp_units_conj",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+  "kind": "theorem",
+  "line": 588,
+  "labels": [
+   "prop:exponential-homomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NormedSpace.exp_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+  "kind": "theorem",
+  "line": 186,
+  "labels": [
+   "prop:exponential-continuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "NormedSpace.inclusionInDoubleDualLi",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Module/DoubleDual.lean",
@@ -63141,6 +63645,32 @@
   "line": 87,
   "labels": [
    "def:bidual"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NormedSpace.invOf_exp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+  "kind": "theorem",
+  "line": 532,
+  "labels": [
+   "thm:exponential-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NormedSpace.isUnit_exp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+  "kind": "theorem",
+  "line": 529,
+  "labels": [
+   "thm:exponential-sum"
   ],
   "sha256": null,
   "group": 2,
@@ -63160,6 +63690,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "NormedSpace.log",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Logarithm.lean",
+  "kind": "def",
+  "line": 90,
+  "labels": [
+   "thm:banach-logarithm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NormedSpace.log_eq_tsum",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Logarithm.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "thm:banach-logarithm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NormedSpace.map_exp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+  "kind": "theorem",
+  "line": 579,
+  "labels": [
+   "prop:exponential-homomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NormedSpace.norm_expSeries_summable'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+  "kind": "theorem",
+  "line": 471,
+  "labels": [
+   "prop:exponential-continuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "NormedSpace.norm_le_dual_bound",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Module/DoubleDual.lean",
@@ -63167,6 +63749,19 @@
   "line": 97,
   "labels": [
    "cor:norming-functionals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NormedSpace.star_exp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+  "kind": "theorem",
+  "line": 206,
+  "labels": [
+   "prop:exponential-involution"
   ],
   "sha256": null,
   "group": 2,
@@ -72423,6 +73018,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Pi.coe_exp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+  "kind": "theorem",
+  "line": 605,
+  "labels": [
+   "prop:exponential-homomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Pi.compactSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/Compactness/Compact.lean",
@@ -72457,6 +73065,19 @@
   "line": 1189,
   "labels": [
    "prop:compact-sets-in-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Pi.gelfandRadius_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean",
+  "kind": "theorem",
+  "line": 204,
+  "labels": [
+   "prop:gelfand-radius-rules"
   ],
   "sha256": null,
   "group": 2,
@@ -72667,6 +73288,32 @@
   "line": 657,
   "labels": [
    "prop:orthonormal-basis-direct-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Pi.quasispectrum_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Pi.lean",
+  "kind": "lemma",
+  "line": 86,
+  "labels": [
+   "prop:quasi-spectrum-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Pi.spectrum_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Pi.lean",
+  "kind": "lemma",
+  "line": 74,
+  "labels": [
+   "prop:spectrum-products"
   ],
   "sha256": null,
   "group": 2,
@@ -73696,6 +74343,32 @@
   "line": 143,
   "labels": [
    "def:hilbert-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PreQuasiregular",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+  "kind": "structure",
+  "line": 71,
+  "labels": [
+   "def:quasi-regular"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PreQuasiregular.val_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+  "kind": "lemma",
+  "line": 95,
+  "labels": [
+   "def:quasi-regular"
   ],
   "sha256": null,
   "group": 2,
@@ -75638,6 +76311,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Prod.spectrum_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Pi.lean",
+  "kind": "lemma",
+  "line": 80,
+  "labels": [
+   "prop:spectrum-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Prod.t2Space",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/Hausdorff.lean",
@@ -75983,6 +76669,32 @@
   "line": 108,
   "labels": [
    "def:sober-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quaternion.exp_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/QuaternionExponential.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "thm:quaternion-exponential"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quaternion.norm_exp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/QuaternionExponential.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "thm:quaternion-exponential"
   ],
   "sha256": null,
   "group": 2,
@@ -78693,6 +79405,19 @@
   "line": 299,
   "labels": [
    "prop:regular-expression-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RegularNormedAlgebra",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Mul.lean",
+  "kind": "class",
+  "line": 104,
+  "labels": [
+   "prop:regular-unitisation"
   ],
   "sha256": null,
   "group": 2,
@@ -87000,6 +87725,71 @@
   "line": 727,
   "labels": [
    "def:separating-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subalgebra.frontier_spectrum_subset_frontier",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+  "kind": "lemma",
+  "line": 628,
+  "labels": [
+   "thm:spectrum-closed-subalgebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subalgebra.isBounded_connectedComponentIn_spectrum_compl",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+  "kind": "lemma",
+  "line": 666,
+  "labels": [
+   "thm:spectrum-closed-subalgebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subalgebra.isUnit_of_isUnit_val_of_eventually",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+  "kind": "lemma",
+  "line": 585,
+  "labels": [
+   "lem:inverse-in-closed-subalgebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subalgebra.spectrum_eq_of_isPreconnected_compl",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+  "kind": "lemma",
+  "line": 686,
+  "labels": [
+   "cor:spectral-permanence-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subalgebra.spectrum_eq_union_sUnion_connectedComponentIn",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+  "kind": "lemma",
+  "line": 642,
+  "labels": [
+   "thm:spectrum-closed-subalgebra"
   ],
   "sha256": null,
   "group": 2,
@@ -99198,6 +99988,305 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Unitization",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Unitization.lean",
+  "kind": "structure",
+  "line": 65,
+  "labels": [
+   "def:algebra-unitisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Unitization.algHom_ext''",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Unitization.lean",
+  "kind": "lemma",
+  "line": 732,
+  "labels": [
+   "prop:unitisation-universal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Unitization.antilipschitzWith_addEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Unitization.lean",
+  "kind": "theorem",
+  "line": 173,
+  "labels": [
+   "prop:regular-unitisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Unitization.fstHom",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Unitization.lean",
+  "kind": "def",
+  "line": 675,
+  "labels": [
+   "def:algebra-unitisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Unitization.fst_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Unitization.lean",
+  "kind": "theorem",
+  "line": 446,
+  "labels": [
+   "def:algebra-unitisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Unitization.inl",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Unitization.lean",
+  "kind": "def",
+  "line": 117,
+  "labels": [
+   "def:algebra-unitisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Unitization.inr",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Unitization.lean",
+  "kind": "def",
+  "line": 122,
+  "labels": [
+   "def:algebra-unitisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Unitization.inrNonUnitalAlgHom",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Unitization.lean",
+  "kind": "def",
+  "line": 690,
+  "labels": [
+   "def:algebra-unitisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Unitization.instCompleteSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Unitization.lean",
+  "kind": "instance",
+  "line": 223,
+  "labels": [
+   "prop:regular-unitisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Unitization.instNormOneClass",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Unitization.lean",
+  "kind": "instance",
+  "line": 249,
+  "labels": [
+   "prop:regular-unitisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Unitization.instNormedAlgebra",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Unitization.lean",
+  "kind": "instance",
+  "line": 246,
+  "labels": [
+   "prop:regular-unitisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Unitization.instNormedRing",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Unitization.lean",
+  "kind": "instance",
+  "line": 239,
+  "labels": [
+   "prop:regular-unitisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Unitization.isUniformEmbedding_addEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Unitization.lean",
+  "kind": "theorem",
+  "line": 217,
+  "labels": [
+   "prop:regular-unitisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Unitization.isometry_inr",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Unitization.lean",
+  "kind": "lemma",
+  "line": 261,
+  "labels": [
+   "prop:regular-unitisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Unitization.lift",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Unitization.lean",
+  "kind": "def",
+  "line": 781,
+  "labels": [
+   "prop:unitisation-universal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Unitization.lift_symm_apply_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Unitization.lean",
+  "kind": "theorem",
+  "line": 787,
+  "labels": [
+   "prop:unitisation-universal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Unitization.lipschitzWith_addEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Unitization.lean",
+  "kind": "theorem",
+  "line": 155,
+  "labels": [
+   "prop:regular-unitisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Unitization.norm_eq_sup",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Unitization.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "prop:regular-unitisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Unitization.quasispectrum_eq_spectrum_inr",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+  "kind": "lemma",
+  "line": 418,
+  "labels": [
+   "thm:quasi-spectrum-unitisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Unitization.snd_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Unitization.lean",
+  "kind": "theorem",
+  "line": 451,
+  "labels": [
+   "def:algebra-unitisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Unitization.spectrum_eq_vadd_quasispectrum",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+  "kind": "lemma",
+  "line": 430,
+  "labels": [
+   "thm:quasi-spectrum-unitisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Unitization.unitsFstOne",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+  "kind": "def",
+  "line": 124,
+  "labels": [
+   "prop:quasi-regular-units"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Unitization.unitsFstOne_mulEquiv_quasiregular",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+  "kind": "def",
+  "line": 147,
+  "labels": [
+   "prop:quasi-regular-units"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Units.continuous_iff",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Constructions.lean",
@@ -99643,6 +100732,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "WeakDual.CharacterSpace.equivAlgHom",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+  "kind": "def",
+  "line": 844,
+  "labels": [
+   "def:character-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "WeakDual.CharacterSpace.exists_apply_eq_zero",
   "source": "mathlib",
   "file": "Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean",
@@ -99675,6 +100777,7 @@
   "kind": "theorem",
   "line": 188,
   "labels": [
+   "prop:character-kernels",
    "thm:characters"
   ],
   "sha256": null,
@@ -99708,13 +100811,27 @@
   "review": "Mathlib"
  },
  {
+  "decl": "WeakDual.CharacterSpace.instNonUnitalAlgHomClass",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Spaces/CharacterSpace.lean",
+  "kind": "instance",
+  "line": 87,
+  "labels": [
+   "def:character-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "WeakDual.CharacterSpace.isClosed",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Module/Spaces/CharacterSpace.lean",
   "kind": "theorem",
   "line": 172,
   "labels": [
-   "cor:maximal-ideal-space"
+   "cor:maximal-ideal-space",
+   "thm:character-space-compact"
   ],
   "sha256": null,
   "group": 2,
@@ -99740,7 +100857,36 @@
   "kind": "theorem",
   "line": 56,
   "labels": [
-   "cor:maximal-ideal-space"
+   "cor:maximal-ideal-space",
+   "thm:character-space-compact"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeakDual.CharacterSpace.union_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Spaces/CharacterSpace.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "cor:maximal-ideal-space",
+   "thm:character-space-compact"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeakDual.CharacterSpace.union_zero_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Spaces/CharacterSpace.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "cor:maximal-ideal-space",
+   "thm:character-space-compact"
   ],
   "sha256": null,
   "group": 2,
@@ -99753,6 +100899,7 @@
   "kind": "def",
   "line": 42,
   "labels": [
+   "def:character-space",
    "def:gelfand-transform"
   ],
   "sha256": null,
@@ -99833,6 +100980,7 @@
   "kind": "instance",
   "line": 204,
   "labels": [
+   "prop:character-kernels",
    "thm:characters"
   ],
   "sha256": null,
@@ -100251,6 +101399,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "WithLp.instCompleteSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/UnitizationL1.lean",
+  "kind": "instance",
+  "line": 55,
+  "labels": [
+   "prop:l1-unitisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "WithLp.instProdCompleteSpace",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Lp/ProdLp.lean",
@@ -100272,6 +101433,58 @@
   "labels": [
    "def:hilbert-sum",
    "prop:hilbert-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WithLp.instUnitizationNormedAlgebra",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/UnitizationL1.lean",
+  "kind": "instance",
+  "line": 136,
+  "labels": [
+   "prop:l1-unitisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WithLp.instUnitizationNormedRing",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/UnitizationL1.lean",
+  "kind": "instance",
+  "line": 127,
+  "labels": [
+   "prop:l1-unitisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WithLp.unitization_isometry_inr",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/UnitizationL1.lean",
+  "kind": "lemma",
+  "line": 86,
+  "labels": [
+   "prop:l1-unitisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WithLp.unitization_norm_def",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/UnitizationL1.lean",
+  "kind": "lemma",
+  "line": 63,
+  "labels": [
+   "prop:l1-unitisation"
   ],
   "sha256": null,
   "group": 2,
@@ -107750,6 +108963,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "exp_mem_spectrum_exp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+  "kind": "theorem",
+  "line": 976,
+  "labels": [
+   "thm:exponential-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ext_inner_left",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/Basic.lean",
@@ -108075,6 +109301,137 @@
   "review": "Mathlib"
  },
  {
+  "decl": "gelfandRadius",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean",
+  "kind": "def",
+  "line": 46,
+  "labels": [
+   "def:gelfand-radius"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "gelfandRadius_add_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "prop:gelfand-radius-commuting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "gelfandRadius_le_norm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean",
+  "kind": "theorem",
+  "line": 82,
+  "labels": [
+   "prop:gelfand-radius-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "gelfandRadius_le_norm_pow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "thm:gelfand-radius-limit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "gelfandRadius_le_of_bound",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "thm:gelfand-radius-limit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "gelfandRadius_le_of_norm_pow_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean",
+  "kind": "theorem",
+  "line": 156,
+  "labels": [
+   "prop:gelfand-radius-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "gelfandRadius_mul_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean",
+  "kind": "theorem",
+  "line": 230,
+  "labels": [
+   "prop:gelfand-radius-commuting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "gelfandRadius_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean",
+  "kind": "theorem",
+  "line": 64,
+  "labels": [
+   "def:gelfand-radius",
+   "prop:gelfand-radius-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "gelfandRadius_pow_of_ne_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "prop:gelfand-radius-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "gelfandRadius_smul",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "prop:gelfand-radius-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "gelfandStarTransform",
   "source": "mathlib",
   "file": "Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean",
@@ -108277,6 +109634,58 @@
   "line": 176,
   "labels": [
    "prop:regular-singular-cardinals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "hasDerivAt_exp_smul_const",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Exponential.lean",
+  "kind": "theorem",
+  "line": 382,
+  "labels": [
+   "thm:exponential-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "hasDerivAt_exp_smul_const'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Exponential.lean",
+  "kind": "theorem",
+  "line": 386,
+  "labels": [
+   "thm:exponential-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "hasFDerivAt_exp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Exponential.lean",
+  "kind": "theorem",
+  "line": 180,
+  "labels": [
+   "thm:exponential-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "hasFDerivAt_exp_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Exponential.lean",
+  "kind": "theorem",
+  "line": 164,
+  "labels": [
+   "thm:exponential-derivative"
   ],
   "sha256": null,
   "group": 2,
@@ -111482,6 +112891,7 @@
   "kind": "theorem",
   "line": 299,
   "labels": [
+   "prop:resolvent-derivative",
    "thm:spectrum-compact"
   ],
   "sha256": null,
@@ -111983,6 +113393,45 @@
   "line": 51,
   "labels": [
    "def:quasi-separated-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isQuasiregular_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+  "kind": "lemma",
+  "line": 192,
+  "labels": [
+   "def:quasi-regular"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isQuasiregular_iff_isUnit",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+  "kind": "lemma",
+  "line": 223,
+  "labels": [
+   "prop:quasi-regular-units"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isQuasiregular_iff_isUnit'",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+  "kind": "lemma",
+  "line": 237,
+  "labels": [
+   "prop:quasi-regular-units"
   ],
   "sha256": null,
   "group": 2,
@@ -114404,6 +115853,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "norm_pow_le_mul_pow_of_gelfandRadius_lt",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean",
+  "kind": "theorem",
+  "line": 131,
+  "labels": [
+   "thm:gelfand-radius-limit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "norm_sub_sq",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/Basic.lean",
@@ -115486,6 +116948,110 @@
   "review": "Mathlib"
  },
  {
+  "decl": "quasispectrum",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+  "kind": "def",
+  "line": 255,
+  "labels": [
+   "def:quasi-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "quasispectrum.isCompact",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+  "kind": "theorem",
+  "line": 181,
+  "labels": [
+   "thm:quasi-spectrum-compact"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "quasispectrum.mul_comm",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+  "kind": "lemma",
+  "line": 466,
+  "labels": [
+   "prop:quasi-spectrum-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "quasispectrum.norm_le_norm_of_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "thm:quasi-spectrum-compact"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "quasispectrum.not_isUnit_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+  "kind": "lemma",
+  "line": 264,
+  "labels": [
+   "def:quasi-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "quasispectrum.units_mem_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+  "kind": "lemma",
+  "line": 258,
+  "labels": [
+   "def:quasi-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "quasispectrum_eq_spectrum_union_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+  "kind": "lemma",
+  "line": 384,
+  "labels": [
+   "thm:quasi-spectrum-unitisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "quasispectrum_smul",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
+  "kind": "theorem",
+  "line": 308,
+  "labels": [
+   "prop:quasi-spectrum-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "r1Space_iff_inseparable_or_disjoint_nhds",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/Basic.lean",
@@ -115700,6 +117266,7 @@
   "kind": "def",
   "line": 80,
   "labels": [
+   "def:algebra-spectrum",
    "def:spectrum"
   ],
   "sha256": null,
@@ -115713,8 +117280,22 @@
   "kind": "def",
   "line": 64,
   "labels": [
+   "def:algebra-spectrum",
    "def:operator-spectrum",
    "def:spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "resolvent_tendsto_cobounded",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+  "kind": "theorem",
+  "line": 506,
+  "labels": [
+   "prop:resolvent-derivative"
   ],
   "sha256": null,
   "group": 2,
@@ -116054,6 +117635,19 @@
   "line": 66,
   "labels": [
    "prop:proper-metric-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "selfAdjoint.expUnitary",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/Exponential.lean",
+  "kind": "def",
+  "line": 37,
+  "labels": [
+   "prop:exponential-involution"
   ],
   "sha256": null,
   "group": 2,
@@ -116450,14 +118044,67 @@
   "review": "Mathlib"
  },
  {
+  "decl": "spectralRadius_le_liminf_pow_eNorm_rPow_one_div",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+  "kind": "theorem",
+  "line": 407,
+  "labels": [
+   "thm:gelfand-radius-neumann"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "spectralRadius_le_pow_eNorm_rPow_one_div",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+  "kind": "theorem",
+  "line": 393,
+  "labels": [
+   "thm:gelfand-radius-neumann"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "spectrum",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
   "kind": "def",
   "line": 72,
   "labels": [
+   "def:algebra-spectrum",
    "def:operator-spectrum",
    "def:spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "spectrum.algebraMap_eq_of_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean",
+  "kind": "theorem",
+  "line": 209,
+  "labels": [
+   "cor:normed-division-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "spectrum.exists_eNorm_eq_spectralRadius",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [
+   "thm:spectral-radius-gelfand-radius"
   ],
   "sha256": null,
   "group": 2,
@@ -116483,6 +118130,7 @@
   "kind": "theorem",
   "line": 54,
   "labels": [
+   "prop:resolvent-derivative",
    "thm:spectrum-compact"
   ],
   "sha256": null,
@@ -116510,7 +118158,21 @@
   "line": 351,
   "labels": [
    "prop:operator-spectrum-compact",
+   "thm:quasi-spectrum-compact",
    "thm:spectrum-compact"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "spectrum.map_inv",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
+  "kind": "theorem",
+  "line": 393,
+  "labels": [
+   "prop:spectrum-translations"
   ],
   "sha256": null,
   "group": 2,
@@ -116530,6 +118192,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "spectrum.map_polynomial_aeval_of_degree_pos",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/IsAlgClosed/Spectrum.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "thm:algebra-spectral-mapping"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "spectrum.map_polynomial_aeval_of_nonempty",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/IsAlgClosed/Spectrum.lean",
+  "kind": "theorem",
+  "line": 118,
+  "labels": [
+   "thm:algebra-spectral-mapping"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "spectrum.mem_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "def:algebra-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "spectrum.nonempty",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean",
@@ -116543,13 +118244,53 @@
   "review": "Mathlib"
  },
  {
+  "decl": "spectrum.nonempty_of_isAlgClosed_of_finiteDimensional",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/IsAlgClosed/Spectrum.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "thm:finite-dimensional-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "spectrum.nonzero_mul_comm",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
+  "kind": "theorem",
+  "line": 386,
+  "labels": [
+   "prop:spectrum-product-commutation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "spectrum.norm_le_norm_of_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+  "kind": "theorem",
+  "line": 325,
+  "labels": [
+   "thm:quasi-spectrum-compact"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "spectrum.pow_nnNorm_pow_one_div_tendsto_nhds_spectralRadius",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean",
   "kind": "theorem",
   "line": 124,
   "labels": [
-   "prop:spectral-radius"
+   "prop:spectral-radius",
+   "thm:spectral-radius-gelfand-radius"
   ],
   "sha256": null,
   "group": 2,
@@ -116569,6 +118310,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "spectrum.resolvent_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
+  "kind": "theorem",
+  "line": 168,
+  "labels": [
+   "def:algebra-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "spectrum.resolvent_sub_resolvent",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
+  "kind": "theorem",
+  "line": 174,
+  "labels": [
+   "lem:resolvent-identities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "spectrum.scalar_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
+  "kind": "theorem",
+  "line": 369,
+  "labels": [
+   "prop:spectrum-translations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "spectrum.singleton_add_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
+  "kind": "theorem",
+  "line": 307,
+  "labels": [
+   "prop:spectrum-translations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "spectrum.smul_eq_smul",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
+  "kind": "theorem",
+  "line": 380,
+  "labels": [
+   "prop:spectrum-translations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "spectrum.spectralRadius_eq_gelfandRadius",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean",
+  "kind": "theorem",
+  "line": 149,
+  "labels": [
+   "thm:spectral-radius-gelfand-radius"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "spectrum.subset_closedBall_norm",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
@@ -116577,6 +118396,72 @@
   "labels": [
    "prop:operator-spectrum-compact",
    "thm:spectrum-compact"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "spectrum.subset_polynomial_aeval",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/IsAlgClosed/Spectrum.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "thm:algebra-spectral-mapping"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "spectrum.subset_subalgebra",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
+  "kind": "theorem",
+  "line": 302,
+  "labels": [
+   "prop:spectrum-homomorphisms",
+   "thm:spectrum-closed-subalgebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "spectrum.unit_smul_eq_smul",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
+  "kind": "theorem",
+  "line": 236,
+  "labels": [
+   "prop:spectrum-translations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "spectrum.units_conjugate",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
+  "kind": "lemma",
+  "line": 455,
+  "labels": [
+   "prop:spectrum-homomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "spectrum.zero_notMem_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "prop:spectrum-translations"
   ],
   "sha256": null,
   "group": 2,
@@ -117332,6 +119217,19 @@
   "line": 48,
   "labels": [
    "thm:extension-by-continuity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "tendsto_gelfandRadius",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean",
+  "kind": "theorem",
+  "line": 60,
+  "labels": [
+   "thm:gelfand-radius-limit"
   ],
   "sha256": null,
   "group": 2,
@@ -118599,6 +120497,32 @@
   "line": 99,
   "labels": [
    "prop:hemicontinuity-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "upperHemicontinuous_quasispectrum",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+  "kind": "theorem",
+  "line": 739,
+  "labels": [
+   "thm:spectrum-semicontinuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "upperHemicontinuous_spectrum",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
+  "kind": "lemma",
+  "line": 707,
+  "labels": [
+   "thm:spectrum-semicontinuous"
   ],
   "sha256": null,
   "group": 2,
