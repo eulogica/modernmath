@@ -37,7 +37,7 @@ set with inclusion, and the positive integers with divisibility.
 
 \begin{definition}[Incidence algebra]\label{def:incidence-algebra}
 \uses{def:locally-finite-order}
-\origin{\cite[Section~3]{Rota1964}; \cite[Definition~3.6.1]{Stanley2012}}
+\origin{\cite[Section~5, p.~360]{WardM1939}; \cite[Section~3]{Rota1964}; \cite[Definition~3.6.1]{Stanley2012}}
 Let $P$ be a locally finite partially ordered set. The \emph{incidence algebra} $I(P,R)$ is the set of all functions
 $f\colon P\times P\to R$ with $f(a,b)=0$ for all $a,b\in P$ with $a\not\leq b$. Sums and multiples by elements of $R$ are defined
 pointwise, and the product of $f$ and $g$ is defined by
@@ -52,7 +52,7 @@ product of matrices.
 
 \begin{proposition}[The algebra $I(P,R)$]\label{prop:incidence-algebra}
 \uses{def:incidence-algebra}
-\origin{\cite[Section~3]{Rota1964}; \cite[Section~3.6]{Stanley2012}}
+\origin{\cite[Theorem~5.1, p.~360]{WardM1939}; \cite[Section~3]{Rota1964}; \cite[Section~3.6]{Stanley2012}}
 Let $P$ be a locally finite partially ordered set. With the operations of Definition~\ref{def:incidence-algebra} the set $I(P,R)$ is an
 associative algebra over $R$ with the identity $\delta$.
 \end{proposition}
@@ -65,7 +65,7 @@ $f(a,c)\,g(c,d)\,h(d,b)$ over all pairs $(c,d)$ with $a\leq c\leq d\leq b$. This
 
 \begin{proposition}[Invertible elements]\label{prop:incidence-algebra-units}
 \uses{def:incidence-algebra}
-\origin{\cite[Proposition~3.6.2]{Stanley2012} for fields}
+\origin{\cite[Theorem~6.1, p.~360]{WardM1939} for division algebras; \cite[Proposition~3.6.2]{Stanley2012} for fields}
 Let $P$ be a locally finite partially ordered set. An element $f$ of $I(P,R)$ is invertible if and only if $f(a,a)$ is invertible in $R$
 for every $a\in P$.
 \end{proposition}
@@ -84,14 +84,14 @@ $h=(fg)h=f(gh)=f$ by Proposition~\ref{prop:incidence-algebra}. So $gf=\delta$, a
 
 \begin{definition}[Zeta function]\label{def:order-zeta-function}
 \uses{def:incidence-algebra}
-\origin{\cite[Section~3]{Rota1964}; \cite[Section~3.6]{Stanley2012}}
+\origin{\cite[Section~7, p.~361]{WardM1939}; \cite[Section~3]{Rota1964}; \cite[Section~3.6]{Stanley2012}}
 Let $P$ be a locally finite partially ordered set. The \emph{zeta function} of $P$ is the element $\zeta$ of $I(P,R)$ with $\zeta(a,b)=1$
 for all $a\leq b$.
 \end{definition}
 
 \begin{proposition}[Counting with the zeta function]\label{prop:zeta-function-counting}
 \uses{def:order-zeta-function}
-\origin{\cite[Section~3.6]{Stanley2012}}
+\origin{\cite[Section~7, p.~361]{WardM1939} for (1); \cite[Section~3.6]{Stanley2012}}
 Let $P$ be a locally finite partially ordered set, and let $a,b\in P$ with $a\leq b$.
 \begin{enumerate}
 \item We have $\zeta^2(a,b)=|[a,b]|$.
@@ -111,7 +111,7 @@ if and only if $a=b$.
 
 \begin{definition}[Möbius function of an ordered set]\label{def:order-moebius-function}
 \uses{def:locally-finite-order}
-\origin{\cite[Section~3]{Rota1964}; \cite[Section~3.7]{Stanley2012}}
+\origin{\cite[p.~480]{Weisner1935}; \cite[Section~2.1, p.~138]{HallP1936}; \cite[Section~3]{Rota1964}; \cite[Section~3.7]{Stanley2012}}
 Let $P$ be a locally finite partially ordered set. The \emph{Möbius function} of $P$ is the function $\mu\colon P\times P\to\mathbb Z$
 that is defined recursively by
 \[
@@ -125,7 +125,8 @@ $\mu$ as an element of $I(P,R)$.
 
 \begin{theorem}[The Möbius function as an inverse]\label{thm:order-moebius-function}
 \uses{def:order-zeta-function, def:order-moebius-function}
-\origin{\cite[Section~3, Proposition~1]{Rota1964}; \cite[Section~3.7]{Stanley2012}}
+\origin{\cite[Theorems~6 and~7, pp.~480--481]{Weisner1935} for lattices; \cite[Section~7, p.~361]{WardM1939};
+  \cite[Section~3, Proposition~1]{Rota1964}; \cite[Section~3.7]{Stanley2012}}
 Let $P$ be a locally finite partially ordered set. Then $\mu\zeta=\zeta\mu=\delta$ in $I(P,R)$. In other words,
 \[
 \sum_{a\leq c\leq b}\mu(a,c)=\sum_{a\leq c\leq b}\mu(c,b)=\delta(a,b)
@@ -143,7 +144,7 @@ equation follows from $\sum_{a\leq c\leq b}\mu(c,b)=0$ for $a<b$.
 
 \begin{proposition}[The opposite order]\label{prop:moebius-function-dual}
 \uses{def:order-moebius-function}
-\origin{\cite[Section~3, Proposition~3]{Rota1964}}
+\origin{\cite[Theorem~8, p.~481]{Weisner1935} for lattices; \cite[Section~3, Proposition~3]{Rota1964}}
 Let $P$ be a locally finite partially ordered set, and let $P^*$ be the same set with the opposite order. Then $\mu_{P^*}(a,b)=\mu_P(b,a)$
 for all $a,b\in P$.
 \end{proposition}
@@ -160,7 +161,8 @@ where the order is that of $P$. This is the recursion that defines the Möbius f
 
 \begin{theorem}[Möbius inversion formula]\label{thm:order-moebius-inversion}
 \uses{def:order-moebius-function, def:locally-finite-order}
-\origin{\cite[Section~3, Proposition~2 and Corollary~1]{Rota1964}; \cite[Propositions~3.7.1 and~3.7.2]{Stanley2012} for fields}
+\origin{\cite[Theorems~11 and~12, p.~482, and Theorem~13, p.~483]{Weisner1935} and \cite[(2.12), p.~138]{HallP1936} for one direction;
+  \cite[Section~3, Proposition~2 and Corollary~1]{Rota1964}; \cite[Propositions~3.7.1 and~3.7.2]{Stanley2012} for fields}
 Let $P$ be a partially ordered set, and let $f$ and $g$ be functions from $P$ to $R$.
 \begin{enumerate}
 \item Let the set $\{b\in P:b\leq a\}$ be finite for every $a\in P$. Then $g(a)=\sum_{b\leq a}f(b)$ for all $a\in P$ if and only if
@@ -212,7 +214,7 @@ is $1$ for $(a,a')=(b,b')$, and otherwise it is $0$. So $\nu$ satisfies the recu
 
 \begin{theorem}[Hall's formula]\label{thm:hall-moebius-chains}
 \uses{def:order-moebius-function}
-\origin{\cite[Section~3, Proposition~6]{Rota1964}; \cite[Proposition~3.8.5]{Stanley2012}}
+\origin{\cite[(2.21), p.~138]{HallP1936}; \cite[Section~3, Proposition~6]{Rota1964}; \cite[Proposition~3.8.5]{Stanley2012}}
 Let $P$ be a locally finite partially ordered set, and let $a,b\in P$ with $a\leq b$. For every $k\geq0$ let $n_k$ be the number of
 sequences $(c_0,\dots,c_k)$ in $P$ with $a=c_0<c_1<\dots<c_k=b$. Then
 \[
@@ -237,7 +239,7 @@ greatest element $1$, then the number $\mu(0,1)$ is sometimes called the Euler c
 
 \begin{proposition}[Möbius functions of three ordered sets]\label{prop:moebius-function-examples}
 \uses{def:order-moebius-function}
-\origin{\cite[Examples~3.8.1, 3.8.3, and~3.8.4]{Stanley2012}}
+\origin{\cite[Sections~2.5 and~2.6, pp.~140--141]{HallP1936} for (2) and (3); \cite[Examples~3.8.1, 3.8.3, and~3.8.4]{Stanley2012}}
 \begin{enumerate}
 \item For the nonnegative integers with the usual order, $\mu(i,i)=1$, $\mu(i,i+1)=-1$, and $\mu(i,j)=0$ for $j\geq i+2$.
 \item For the finite subsets of a set $X$ with inclusion, $\mu(S,T)=(-1)^{|T\setminus S|}$ for $S\subseteq T$.
@@ -279,9 +281,20 @@ We apply Theorem~\ref{thm:order-moebius-inversion}~(1) to the sets of Propositio
 \history
 
 Möbius found the inversion formula for the positive integers with divisibility in 1832 \cite[Section~3, Example~1]{Rota1964}. The idea of
-the incidence algebra can be traced back to Dedekind and E.~T.~Bell. The inversion formula for partially ordered sets is essentially due
-to Weisner in 1935. Philip Hall rediscovered it shortly afterwards and also proved Theorem~\ref{thm:hall-moebius-chains}, and Ward stated
-the inversion formula in full generality in 1939 \cite[Notes to Chapter~3]{Stanley2012}. We have not seen the works of these authors.
+the incidence algebra can be traced back to Dedekind and E.~T.~Bell \cite[Notes to Chapter~3]{Stanley2012}.
+
+The inversion formula for partially ordered sets is essentially due to Weisner \cite[Notes to Chapter~3]{Stanley2012}. A paper of 1935
+defines the Möbius function by an alternating sum, for lattices in which all intervals are finite, proves
+Theorem~\ref{thm:order-moebius-function} for them, and derives one direction of the inversion formula from it, for functions on an
+interval. It remarks that this formula holds in every locally finite partially ordered set, where the values of the Möbius function can be
+calculated by induction \cite[pp.~480--482]{Weisner1935}. Philip Hall found the function and the formula again, for finite families of subsets of a set, and
+applied them to the subgroups of a finite group. This paper contains Theorem~\ref{thm:hall-moebius-chains}, and a note that was added in
+January 1936 acknowledges Weisner's priority \cite[Section~2, pp.~137--139]{HallP1936}.
+
+Ward introduced the product of Definition~\ref{def:incidence-algebra} in 1939, for functions on the intervals of a locally finite
+partially ordered set with values in a division algebra of characteristic zero. The paper shows that these functions form a ring,
+determines its invertible elements as in Proposition~\ref{prop:incidence-algebra-units}, and defines the function $\zeta$, with this
+notation, and the Möbius function as its inverse \cite[Sections~5 to~7, pp.~359--361]{WardM1939}.
 
 The systematic use of partially ordered sets in combinatorics began with a paper of Rota in 1964 \cite[Notes to Chapter~3]{Stanley2012}.
 Most statements of this page are in its third section, for real functions. Rota called the number $1+\mu(0,1)$ the Euler characteristic of

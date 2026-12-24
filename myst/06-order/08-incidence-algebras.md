@@ -289,9 +289,20 @@ We apply {prf:ref}`thm-order-moebius-inversion` (1) to the sets of {prf:ref}`pro
 % history
 
 Möbius found the inversion formula for the positive integers with divisibility in 1832 (Section 3, Example 1 of {cite}`Rota1964`). The idea of
-the incidence algebra can be traced back to Dedekind and E. T. Bell. The inversion formula for partially ordered sets is essentially due
-to Weisner in 1935. Philip Hall rediscovered it shortly afterwards and also proved {prf:ref}`thm-hall-moebius-chains`, and Ward stated
-the inversion formula in full generality in 1939 (Notes to Chapter 3 of {cite}`Stanley2012`). We have not seen the works of these authors.
+the incidence algebra can be traced back to Dedekind and E. T. Bell (Notes to Chapter 3 of {cite}`Stanley2012`).
+
+The inversion formula for partially ordered sets is essentially due to Weisner (Notes to Chapter 3 of {cite}`Stanley2012`). A paper of 1935
+defines the Möbius function by an alternating sum, for lattices in which all intervals are finite, proves
+{prf:ref}`thm-order-moebius-function` for them, and derives one direction of the inversion formula from it, for functions on an
+interval. It remarks that this formula holds in every locally finite partially ordered set, where the values of the Möbius function can be
+calculated by induction (pp. 480–482 of {cite}`Weisner1935`). Philip Hall found the function and the formula again, for finite families of subsets of a set, and
+applied them to the subgroups of a finite group. This paper contains {prf:ref}`thm-hall-moebius-chains`, and a note that was added in
+January 1936 acknowledges Weisner's priority (Section 2, pp. 137–139 of {cite}`HallP1936`).
+
+Ward introduced the product of {prf:ref}`def-incidence-algebra` in 1939, for functions on the intervals of a locally finite
+partially ordered set with values in a division algebra of characteristic zero. The paper shows that these functions form a ring,
+determines its invertible elements as in {prf:ref}`prop-incidence-algebra-units`, and defines the function $\zeta$, with this
+notation, and the Möbius function as its inverse (Sections 5 to 7, pp. 359–361 of {cite}`WardM1939`).
 
 The systematic use of partially ordered sets in combinatorics began with a paper of Rota in 1964 (Notes to Chapter 3 of {cite}`Stanley2012`).
 Most statements of this page are in its third section, for real functions. Rota called the number $1+\mu(0,1)$ the Euler characteristic of
