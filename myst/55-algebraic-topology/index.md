@@ -1,5 +1,5 @@
 ---
-description: "Algebraic topology, the area 55-XX of MSC2020 in ModernMath, with the Borsuk–Ulam theorem, equivariant CW complexes, infinite loop spaces, homotopy equivalences, homotopy groups, CW complexes, the fundamental groupoid, loop spaces, H-spaces, and the fundamental group of the circle."
+description: "Algebraic topology, the area 55-XX of MSC2020 in ModernMath, with the Borsuk–Ulam theorem, equivariant CW complexes, infinite loop spaces, homotopy equivalences, homotopy groups, CW complexes, the fundamental groupoid, loop spaces, H-spaces, the fundamental group of the circle, and fibre bundles."
 ---
 
 (sec-about-algebraic-topology)=
@@ -11,11 +11,13 @@ topology, [the Borsuk–Ulam theorem](#sec-borsuk-ulam) and its version for free
 in the sub-area 55Pxx Homotopy theory, [equivariant CW complexes](#sec-equivariant-cw-complexes),
 [infinite loop spaces](#sec-infinite-loop-spaces) with their maps to finite complexes,
 [homotopy equivalences](#sec-homotopy-equivalences) with contractible and locally contractible spaces, and
-[H-spaces](#sec-h-spaces); and, in the
+[H-spaces](#sec-h-spaces); in the
 sub-area 55Qxx Homotopy groups, [homotopy groups and CW complexes](#sec-homotopy-groups), with the
 contractibility of the unitary group of a Hilbert space, [the fundamental groupoid](#sec-fundamental-groupoid) of a space,
 [the fundamental group](#sec-fundamental-group) with simply connected spaces, [loop spaces](#sec-loop-spaces) with the
-higher homotopy groups, and [the fundamental group of the circle](#sec-fundamental-group-circle) with winding numbers. Permanent tags assigned in this area begin
+higher homotopy groups, and [the fundamental group of the circle](#sec-fundamental-group-circle) with winding numbers; and, in the sub-area 55Rxx Fiber spaces and
+bundles in algebraic topology, [fibre bundles](#sec-fibre-bundles) with their local trivialisations and coordinate changes and
+[their pullbacks, products, and construction from coordinate changes](#sec-fibre-bundle-constructions). Permanent tags assigned in this area begin
 with X.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
@@ -42,7 +44,8 @@ Dold gave a short proof of a version for all finite groups in 1983 {cite:p}`Dold
 
 Bott proved in 1959 that the homotopy groups of the infinite classical groups are periodic {cite:p}`Bott1959`. Miller proved in
 1984 that maps from the classifying space of a finite group to a finite complex are trivial up to homotopy {cite:p}`Miller1984`, and
-McGibbon deduced a theorem on maps from infinite loop spaces in 1996 {cite:p}`McGibbon1996`. Each page gives its own history.
+McGibbon deduced a theorem on maps from infinite loop spaces in 1996 {cite:p}`McGibbon1996`. The first general definition of a fibre bundle with a
+structure group was given by Ehresmann and Feldbau in 1941 (p. 611 of {cite}`Zisman1999`). Each page gives its own history.
 
 % formalisation-note
 
