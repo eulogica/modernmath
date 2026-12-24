@@ -301,10 +301,15 @@ multiples of a bounded convex neighbourhood of the origin (Satz, p. 30, and §2,
 the first theorem about locally convex spaces (Appendix B, notes to Chapter 1 of
 {cite}`Rudin1991`). Wehausen proved in 1938 that continuous linear maps take bounded sets to
 bounded sets, and that the converse holds when the first space has a bounded open set (Theorems
-2 and 3, p. 159 of {cite}`Wehausen1938`). In the same year Hyers studied the spaces with a
-bounded open set, which are metrizable but need not be normable {cite:p}`Hyers1938`. The locally
-convex spaces on which every bounded linear map into a locally convex space is continuous were
-described by Mackey in 1946 ({cite}`Mackey1946`; §28, no. 2 of {cite}`Koethe1969`).
+2 and 3, p. 159 of {cite}`Wehausen1938`). In the same year Hyers studied the real Hausdorff
+spaces with a bounded open set. They are metrizable but need not be normable: an example is the
+space of the sequences $(x_n)$ with $\sum_n|x_n|^{1/2}<\infty$, which is not locally convex by a
+result of Tychonoff (Corollary 4 and the text after it, p. 80 of {cite}`Hyers1938`). The paper
+also shows that Kolmogorov's condition on sequences is equivalent to the one on the
+neighbourhoods of the origin, and that compact sets are bounded (Theorems 1 and 2, pp. 76–77 of
+{cite}`Hyers1938`). The locally convex spaces on which every bounded linear map into a locally
+convex space is continuous were described by Mackey in 1946 ({cite}`Mackey1946`; §28, no. 2 of
+{cite}`Koethe1969`).
 
 The paper of von Neumann of 1935 defines bounded sets by the neighbourhoods of the origin. It
 also treats totally bounded sets in topological vector spaces, and calls a space topologically

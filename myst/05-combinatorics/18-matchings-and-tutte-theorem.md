@@ -219,8 +219,8 @@ graph cannot be disconnected by removing fewer than $d-1$ vertices, and notes th
 (p. 108 and Corollary of Theorem V, p. 111 of {cite}`Tutte1947`). Tutte's proof used Pfaffians, and several other
 proofs have been found since (Chapter 3, Section 3.1 of {cite}`HandbookCombinatorics1995`). The proof given here
 follows the one in Diestel's book, which is based on a proof of Lovász of 1975 (Chapter 2, notes of
-{cite}`Diestel2025`). Its last step, which starts from the edges in which two perfect matchings differ, is the one
-of the proof in Mathlib.
+{cite}`Diestel2025`; pp. 270–271 of {cite}`Lovasz1975`). Its last step, which starts from the edges in which two
+perfect matchings differ, is the one of the proof in Mathlib, and it is also the last step of Lovász's proof.
 
 For bipartite graphs there is a stronger result. Kőnig proved in 1931 that in a finite bipartite graph the
 largest number of edges of a matching is the vertex cover number (Theorem 2.1.1 of {cite}`Diestel2025`). In every

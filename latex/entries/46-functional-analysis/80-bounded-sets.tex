@@ -60,7 +60,8 @@ and $|c|\geq r$. Then $|c_0/c|\leq1$, so $c_0W=c(c_0/c)W\subseteq cW\subseteq cV
 
 \begin{proposition}[Operations on bounded sets]\label{prop:tvs-bounded-sets}
 \uses{def:von-neumann-bounded, lem:bounded-scalars, prop:balanced-sets}
-\source{\cite[Proposition~2.7(c) and~(d) and Proposition~2.18]{Osborne2014}}
+\source{\cite[Proposition~2.7(c) and~(d) and Proposition~2.18]{Osborne2014};
+  see also \cite[Theorem~2, p.~77]{Hyers1938}}
 Let $E$ and $G$ be topological vector spaces over $\mathbb{F}$.
 \begin{enumerate}
 \item Subsets of bounded sets, finite unions of bounded sets, and finite sets are bounded.
@@ -108,7 +109,7 @@ $cW\subseteq cV$.
 \begin{proposition}[Sequential criterion]\label{prop:tvs-bounded-sequences}
 \uses{def:von-neumann-bounded, lem:bounded-scalars, prop:balanced-neighbourhoods}
 \source{\cite[Proposition~2.7(e)]{Osborne2014}; \cite[Theorem~1.30]{Rudin1991};
-  see also \cite[Definition, p.~30]{Kolmogorov1934}}
+  see also \cite[Definition, p.~30]{Kolmogorov1934} and \cite[Theorem~1, p.~76]{Hyers1938}}
 For a subset $B$ of a topological vector space $E$ over $\mathbb{F}$ the following are
 equivalent:
 \begin{enumerate}
@@ -335,8 +336,12 @@ pp.~31--33]{Kolmogorov1934}. Rudin remarks that this may well be the first
 theorem about locally convex spaces \cite[Appendix~B, notes to Chapter~1]{Rudin1991}. Wehausen proved
 in 1938 that continuous linear maps take bounded sets to bounded sets, and that the converse holds when
 the first space has a bounded open set \cite[Theorems~2 and~3, p.~159]{Wehausen1938}. In the same year
-Hyers studied the spaces with a bounded open set, which are metrizable but need not be normable
-\cite{Hyers1938}. The locally convex spaces on which every bounded linear map into a locally convex
+Hyers studied the real Hausdorff spaces with a bounded open set. They are metrizable but need not be
+normable: an example is the space of the sequences $(x_n)$ with $\sum_n|x_n|^{1/2}<\infty$, which is
+not locally convex by a result of Tychonoff \cite[Corollary~4 and the text after it,
+p.~80]{Hyers1938}. The paper also shows that Kolmogorov's condition on sequences is equivalent to the
+one on the neighbourhoods of the origin, and that compact sets are bounded \cite[Theorems~1 and~2,
+pp.~76--77]{Hyers1938}. The locally convex spaces on which every bounded linear map into a locally convex
 space is continuous were described by Mackey in 1946 \cite{Mackey1946}, \cite[\S28, no.~2]{Koethe1969}.
 
 The paper of von Neumann of 1935 defines bounded sets by the neighbourhoods of the origin. It also
