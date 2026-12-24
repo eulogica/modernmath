@@ -281,12 +281,13 @@ approach through lattices of functions develops an idea that Lebesgue used in a 
 Weierstrass's theorem (Chapter X, Historical Note of {cite}`Bourbaki1989b`).
 
 In 1947 Hewitt published a version for the bounded continuous functions on a completely regular
-space, in which the condition on points is replaced by a condition on the zero sets of functions
-(Problem 44A and p. 321 of {cite}`Willard1970`). He also showed that a completely regular space
-for which the theorem holds in its original form is compact (Exercise 3.2.K of
-{cite}`Engelking1989`; {cite}`Hewitt1947`). In 1959 de Branges gave a proof with measures and the
-Krein–Milman theorem, which is the one in Conway's book (Theorem V.8.1 of {cite}`Conway1985`;
-{cite}`deBranges1959`).
+space, in which the condition on points is replaced by a condition on the pairs of closed sets
+that a continuous function separates completely (Theorem 1, p. 421 of {cite}`Hewitt1947`; Problem
+44A and p. 321 of {cite}`Willard1970`). He also showed that the theorem fails in its original
+form for every completely regular space that is not compact (Theorem 3, p. 423 of
+{cite}`Hewitt1947`; Exercise 3.2.K of {cite}`Engelking1989`). In 1959 de Branges gave a proof
+with measures and the Krein–Milman theorem, which is the one in Conway's book (Theorem V.8.1 of
+{cite}`Conway1985`; {cite}`deBranges1959`).
 
 The page follows Bourbaki (Chapter X, §4 of {cite}`Bourbaki1989b`), Engelking (Section 3.2 of
 {cite}`Engelking1989`), and Rudin (Theorems 7.26 to 7.33 of {cite}`Rudin1976`). Kelley calls the

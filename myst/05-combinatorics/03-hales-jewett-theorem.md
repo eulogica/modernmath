@@ -252,10 +252,11 @@ of letters and, for a fixed alphabet, on the number of colours. Hindman and Stra
 of the ultrafilters on the semigroup of all words (Corollary 14.8 of {cite}`HindmanStrauss2012`).
 
 Combinatorial subspaces are also called parameter sets. They are due to Graham and Rothschild, whose theorem of 1971
-colours the subspaces of a given dimension in place of the words {cite:p}`GrahamRothschild1971`, as Prömel reports
-(Section 3.1 and Theorem 5.1 of {cite}`Promel2013`). {prf:ref}`thm-hales-jewett-multidimensional` is stated as in the book of
-Prömel (Theorem 4.2 of {cite}`Promel2013`), and the terminology for words is that of Dodos, Kanellopoulos, and Tyros
-(Sections 1 and 2 of {cite}`DodosKanellopoulosTyros2014`).
+colours the subspaces of a given dimension in place of the words (Section 7, Theorem, p. 270 of {cite}`GrahamRothschild1971`;
+Section 3.1 and Theorem 5.1 of {cite}`Promel2013`). The case of dimension $0$ is
+{prf:ref}`thm-hales-jewett-multidimensional`, and they deduce the theorem of Hales and Jewett from it (Corollary 9, p. 286 of
+{cite}`GrahamRothschild1971`). The statement here is that of the book of Prömel (Theorem 4.2 of {cite}`Promel2013`), and the
+terminology for words is that of Dodos, Kanellopoulos, and Tyros (Sections 1 and 2 of {cite}`DodosKanellopoulosTyros2014`).
 
 % formalisation-note
 

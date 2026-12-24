@@ -226,19 +226,21 @@ $\bigcup_{n\in H}F_n\in\mathcal{C}_i$.
 
 % history
 
-Graham and Rothschild asked in 1971 whether the statement on the positive integers holds
-{cite:p}`GrahamRothschild1971`. Hindman proved it in 1974 by a combinatorial argument
-(Section 1 and Theorem 3.1 of {cite}`Hindman1974`). The same paper contains {prf:ref}`lem-sums-binary` and the version for
-finite unions, {prf:ref}`cor-finite-unions`.
+Graham and Rothschild asked in 1971 whether the statement on the positive integers holds for two colours (Section 9(ii),
+p. 291 of {cite}`GrahamRothschild1971`). The finite form, for sets with a given number of integers, was known; they deduce
+it from their theorem on parameter sets and credit it to Folkman, Rado, and Sanders (Corollary 4, p. 284 of
+{cite}`GrahamRothschild1971`). Hindman proved it in 1974 by a combinatorial argument (Section 1 and Theorem 3.1 of
+{cite}`Hindman1974`). The same paper contains {prf:ref}`lem-sums-binary` and the version for finite unions,
+{prf:ref}`cor-finite-unions`.
 
 The proof by idempotent ultrafilters is due to Galvin and Glazer. Around 1970, when the statement was still a
 conjecture, Galvin had the idea to use an ultrafilter that is almost invariant under translations, and in 1975
 Glazer recognised that these ultrafilters are the idempotent ones. They did not publish the proof, which first
-appeared in a survey by Comfort of 1977 {cite:p}`Comfort1977`. {prf:ref}`thm-idempotent-finite-products` is also an
-unpublished result of Galvin. This account is from the notes of Hindman and Strauss
-(Section 5.6 of {cite}`HindmanStrauss2012`), whose book the text follows. They prove moreover that the sequence $b$ of
-{prf:ref}`thm-hindman-partition-regular` can be chosen such that $b_n=a_{F_n}$ for nonempty finite sets
-$F_n$ with $\max F_n<\min F_{n+1}$ for all $n$ (Corollary 5.15 of {cite}`HindmanStrauss2012`).
+appeared in a survey by Comfort of 1977 (Theorem 10.3, pp. 451–452 of {cite}`Comfort1977`).
+{prf:ref}`thm-idempotent-finite-products` is also an unpublished result of Galvin. This account is from the notes of
+Hindman and Strauss (Section 5.6 of {cite}`HindmanStrauss2012`), whose book the text follows. They prove moreover that
+the sequence $b$ of {prf:ref}`thm-hindman-partition-regular` can be chosen such that $b_n=a_{F_n}$ for nonempty finite
+sets $F_n$ with $\max F_n<\min F_{n+1}$ for all $n$ (Corollary 5.15 of {cite}`HindmanStrauss2012`).
 
 Golan and Tsaban studied in 2013 what remains of the theorem in an arbitrary infinite semigroup when the terms of the
 sequence have to be pairwise different. {prf:ref}`rem-hindman-idempotents` reports results from their paper

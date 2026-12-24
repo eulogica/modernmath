@@ -329,11 +329,14 @@ given here deduces the theorem from the Kruskal–Katona theorem. The bound $2^{
 explained in the survey of Erdős and Kleitman of 1974, which also discusses unions of intersecting families
 (Section 1 of {cite}`ErdosKleitman1974`).
 
-Kleitman found his inequality in 1966 to prove the bound for unions of intersecting families, which Erdős had conjectured
-{cite:p}`Kleitman1966`. Frankl and Tokushige tell this and extend both results to product measures (Chapter 13 of {cite}`FranklTokushige2018`).
-Marica and Schönheim proved in 1969 that a family has at least as many differences as members {cite:p}`MaricaSchonheim1969`. In statistical
-mechanics Fortuin, Kasteleyn, and Ginibre published the inequality that is named after them in 1971
-{cite:p}`FortuinKasteleynGinibre1971`, and Holley's paper on it is from 1974 {cite:p}`Holley1974`.
+Kleitman found his inequality in 1966, for an up-set and a down-set, to prove the bound for unions of intersecting families, which Erdős had
+conjectured (pp. 153–154 of {cite}`Kleitman1966`). Frankl and Tokushige extend both results to product measures (Chapter 13 of
+{cite}`FranklTokushige2018`). Marica and Schönheim proved in 1969 that a family has at least as many differences as members, in connection
+with a question of Graham on the quotients of integers by their greatest common divisors (Theorem, p. 635 of {cite}`MaricaSchonheim1969`).
+In statistical mechanics Fortuin, Kasteleyn, and Ginibre published the inequality that is named after them in 1971 (Proposition 1, p. 91 of
+{cite}`FortuinKasteleynGinibre1971`). Holley proved in 1974 that two strictly positive probability distributions on a lattice of sets, under
+the condition of {prf:ref}`thm-holley`, are the distributions of the two members of a random pair $A\supseteq B$. The paper deduces from
+this Holley's inequality and that of Fortuin, Kasteleyn, and Ginibre (Theorem 6 and Corollaries 11 and 12 of {cite}`Holley1974`).
 
 The four functions theorem of Ahlswede and Daykin of 1978 contains all these inequalities as special cases {cite:p}`AhlswedeDaykin1978`. The authors
 derived them in a second paper in 1979 (Section 9 of {cite}`AhlswedeDaykin1979`), and their proofs on this page follow that paper. The theorem

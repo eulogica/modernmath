@@ -147,9 +147,10 @@ The computations of {prf:ref}`ex-kpt-computations` are in Section 8 of the same 
 {cite:p}`KPT2005`. They rest on Ramsey theorems of others: that of Nešetřil and Rödl for ordered
 graphs and hypergraphs {cite:p}`NesetrilRodl1977, NesetrilRodl1983`, that of Graham, Leeb, and
 Rothschild for vector spaces {cite:p}`GrahamLeebRothschild1972`, and that of Graham and
-Rothschild, in its dual form, for Boolean algebras {cite:p}`GrahamRothschild1971`. For the
-rational Urysohn space the Ramsey property of finite ordered metric spaces was needed. Nešetřil
-proved it in answer to a question of the three authors {cite:p}`Nesetril2007`.
+Rothschild, in its dual form, for Boolean algebras (Corollary 10 of
+{cite}`GrahamRothschild1971`). For the rational Urysohn space the Ramsey property of finite
+ordered metric spaces was needed. Nešetřil proved it in answer to a question of the three
+authors {cite:p}`Nesetril2007`.
 
 Some Fraïssé classes need more than one linear order. Nguyen Van Thé extended the method in 2013
 to expansions by any relations, as long as each finite structure has only finitely many of them

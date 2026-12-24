@@ -160,7 +160,10 @@ prime filters. Total order-disconnectedness is taken from the thesis of Canfell 
 {cite}`Priestley1970`). {prf:ref}`thm-priestley-representation` is proved in the paper, and
 {prf:ref}`cor-finite-distributive-representation` is derived from it.
 {prf:ref}`thm-priestley-duality-spaces` and {prf:ref}`thm-priestley-duality-maps` are stated there
-without a proof (Theorems 2 and 3 of {cite}`Priestley1970`).
+without a proof (Theorems 2 and 3 of {cite}`Priestley1970`). A paper of Priestley of 1972 recalls
+them, and proves that a homomorphism is injective if and only if its dual map is surjective, and
+that it is surjective if and only if its dual map is an order isomorphism onto its image (Section
+6, Proposition 11 of {cite}`Priestley1972`).
 
 The name Priestley space is used in Goubault-Larrecq's book (Definition 9.5.23 of
 {cite}`GoubaultLarrecq2013`). The book relates these spaces to the spectral spaces. A spectral

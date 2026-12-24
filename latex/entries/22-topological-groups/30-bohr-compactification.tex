@@ -33,7 +33,7 @@ identified with $U(1)$, the group of complex numbers of absolute value $1$.
 
 \begin{definition}[Bohr compactification]\label{def:bohr-compactification}
 \uses{def:topological-group, def:compact-space, def:hausdorff-space}
-\source{\cite[Section~1]{Bekka2024}; \cite{Holm1964}; \cite[Appendix~A]{CodenottiGeissLupini2026}}
+\source{\cite[Section~1]{Bekka2024}; \cite[Section~1, p.~34]{Holm1964}; \cite[Appendix~A]{CodenottiGeissLupini2026}}
 Let $G$ be a topological group. A \emph{Bohr compactification} of $G$ is a compact group $bG$ with a continuous homomorphism
 $b\colon G\to bG$ whose image is dense, such that for every continuous homomorphism $f\colon G\to K$ to a compact group $K$
 there is exactly one continuous homomorphism $\bar f\colon bG\to K$ with $\bar f\circ b=f$.
@@ -88,7 +88,7 @@ So there is $y\in V$ with $y^{-1}k^{-1}\in V$. Then $k^{-1}=y(y^{-1}k^{-1})\in V
 
 \begin{theorem}[Existence and uniqueness]\label{thm:bohr-compactification}
 \uses{def:bohr-compactification, def:unitary-representation}
-\source{\cite[Proposition~4]{Bekka2024}; \cite{Holm1964}}
+\source{\cite[Proposition~4]{Bekka2024}; \cite[Section~1, pp.~34--35]{Holm1964}}
 Let $G$ be a topological group.
 \begin{enumerate}
 \item Let $R$ be the set of the continuous homomorphisms $\rho\colon G\to U(d_\rho)$ with $d_\rho\geq1$. The closure of the image
@@ -130,7 +130,7 @@ injective, and it is a homeomorphism onto its image only for the groups that hav
 
 \begin{definition}[Minimally and maximally almost periodic groups]\label{def:minimally-almost-periodic}
 \uses{def:unitary-representation}
-\source{\cite{vonNeumannWigner1940}; \cite[Appendix~A]{CodenottiGeissLupini2026}}
+\source{\cite[Definition~16]{vonNeumann1934}; \cite[Section~1]{vonNeumannWigner1940}; \cite[Appendix~A]{CodenottiGeissLupini2026}}
 Let $G$ be a topological group. It is \emph{minimally almost periodic} if every continuous homomorphism $G\to U(d)$ with
 $d\geq1$ is trivial. It is \emph{maximally almost periodic} if for every $g\in G$ different from the identity there is a
 continuous homomorphism $\rho\colon G\to U(d)$ with $d\geq1$ and $\rho(g)\neq1$.
@@ -221,7 +221,7 @@ Proposition~\ref{prop:minimally-almost-periodic-permanence}(iv). Products of min
 
 \begin{theorem}[Locally compact abelian groups]\label{thm:bohr-locally-compact-abelian}
 \uses{def:bohr-compactification, def:dual-group, def:locally-compact-group}
-\source{\cite{AnzaiKakutani1943}}
+\source{\cite[Theorem~4]{AnzaiKakutani1943}}
 Let $G$ be a locally compact abelian group with dual group $\widehat G$, and let $\widehat G_d$ be the group $\widehat G$ with
 the discrete topology. The dual $bG$ of $\widehat G_d$, which is the group of all homomorphisms from $\widehat G$ to $\mathbb{T}$ with the
 topology of pointwise convergence, with the homomorphism $b\colon G\to bG$ given by $b(g)(\chi)=\chi(g)$, is a Bohr compactification of $G$, and $b$ is
@@ -292,14 +292,19 @@ $\mathbb{Z}$ is not discrete, because $b(\mathbb{Z})$ is an infinite dense subgr
 
 \history
 
-Bohr published the theory of almost periodic functions of a real variable in the 1920s \cite{Bohr1925}. Peter and Weyl proved
-in 1927 that the finite-dimensional representations of a compact Lie group separate its points \cite{PeterWeyl1927}. Von Neumann extended the
-theory of almost periodic functions to arbitrary groups in 1934 \cite{vonNeumann1934}, and Weil's book of 1940 treats it together with the
-representations of compact groups \cite{Weil1940}. In the same year von Neumann and Wigner studied the minimally almost periodic groups
-\cite{vonNeumannWigner1940}. Anzai and Kakutani studied the Bohr compactifications of locally compact abelian groups in 1943
-\cite{AnzaiKakutani1943}, and an article of Holm of 1964 is devoted to the Bohr compactification \cite{Holm1964}. Bekka described the
-Bohr compactifications of semidirect products of locally compact groups in 2024, and gave there the construction by finite-dimensional
-representations \cite{Bekka2024}.
+Bohr published the theory of almost periodic functions of a real variable in the 1920s, and proved that they are the uniform limits of finite
+trigonometric sums \cite[Satz~XVI, p.~163]{Bohr1925}. Peter and Weyl proved in 1927 that the finite-dimensional representations of a compact
+Lie group separate its points \cite{PeterWeyl1927}. Von Neumann extended the theory of almost periodic functions to arbitrary groups in 1934.
+The same paper defines the maximally and the minimally almost periodic groups, and shows that locally compact abelian groups with a countable
+base are of the first kind and the groups $\mathrm{SL}(n,\mathbb{R})$ with $n\geq2$ of the second \cite[Definitions~1 and~16, Theorem~36, and
+p.~483]{vonNeumann1934}. Weil's book of 1940 treats almost periodic functions together with the representations of compact groups
+\cite{Weil1940}. In the same year von Neumann and Wigner gave countable examples: the fractional linear transformations with rational
+coefficients and determinant $1$ form a minimally almost periodic group, and those with integer coefficients a maximally almost periodic one
+\cite[Section~5]{vonNeumannWigner1940}. Anzai and Kakutani described the Bohr compactifications of locally compact abelian groups by their
+dual groups in 1943 \cite[Theorem~4, p.~480]{AnzaiKakutani1943}. An article of Holm of 1964 defines the Bohr compactification by its
+universal property, and obtains it from the finest precompact uniformity that is compatible with the group and its topology \cite[Section~1,
+pp.~34--35]{Holm1964}. Bekka described the Bohr compactifications of semidirect products of locally compact groups in 2024, and gave there
+the construction by finite-dimensional representations \cite{Bekka2024}.
 
 The proof of Theorem~\ref{thm:compact-group-representations} uses integral operators, as the original one does. The description of Bohr
 neighbourhoods of integers is that of Katznelson \cite[Lemma~2.1]{Katznelson2001}. The definition of minimally almost periodic groups

@@ -169,7 +169,7 @@ This is Theorem~\ref{thm:four-functions} for functions that are equal to $1$ eve
 
 \begin{corollary}[Marica--Schönheim inequality]\label{cor:marica-schonheim}
 \uses{def:set-family}
-\origin{\cite[(9.4) in Section~9]{AhlswedeDaykin1979}}
+\origin{\cite[(9.4) in Section~9]{AhlswedeDaykin1979}; see also \cite[Theorem, p.~635]{MaricaSchonheim1969}}
 Let $X$ be a finite set, and let $\mathcal{A}$ and $\mathcal{B}$ be families of subsets of $X$. Then
 \[
 |\mathcal{A}|\,|\mathcal{B}|\leq
@@ -189,7 +189,7 @@ $\mathcal{A}=\mathcal{B}$.
 
 \begin{theorem}[Kleitman's correlation inequality]\label{thm:kleitman-correlation}
 \uses{def:set-family}
-\origin{\cite[Lemma~13.1 and Exercise~13.3]{FranklTokushige2018}; \cite[(9.6) and (9.7) in Section~9]{AhlswedeDaykin1979}}
+\origin{\cite[Lemma, p.~154]{Kleitman1966}; \cite[Lemma~13.1 and Exercise~13.3]{FranklTokushige2018}; \cite[(9.6) and (9.7) in Section~9]{AhlswedeDaykin1979}}
 Let $X$ be a set with $n$ elements, and let $\mathcal{A}$ and $\mathcal{B}$ be families of subsets of $X$.
 \begin{enumerate}
 \item If $\mathcal{A}$ and $\mathcal{B}$ are both up-sets or both down-sets, then
@@ -217,7 +217,7 @@ $\mathcal{A}\cap\mathcal{B}$ is at least the product of the probabilities of $\m
 
 \begin{theorem}[Union of intersecting families]\label{thm:union-intersecting-families}
 \uses{def:intersecting-family}
-\origin{\cite[Theorem~13.4]{FranklTokushige2018}; \cite[Section~1]{ErdosKleitman1974}}
+\origin{\cite[Theorem, p.~153]{Kleitman1966}; \cite[Theorem~13.4]{FranklTokushige2018}; \cite[Section~1]{ErdosKleitman1974}}
 Let $X$ be a set with $n$ elements, let $0\leq s\leq n$, and let $\mathcal{A}_1,\dots,\mathcal{A}_s$ be intersecting families of
 subsets of $X$. Then
 \[
@@ -243,7 +243,7 @@ The last two results concern sums over a finite distributive lattice $L$ with we
 
 \begin{theorem}[Holley's inequality]\label{thm:holley}
 \uses{def:lattice}
-\origin{\cite[(9.12) in Section~9]{AhlswedeDaykin1979}}
+\origin{\cite[(9.12) in Section~9]{AhlswedeDaykin1979}; \cite[Corollary~11]{Holley1974}}
 Let $L$ be a finite distributive lattice and let $f,g\colon L\to[0,\infty)$ be functions with $\sum_{a\in L}f(a)=\sum_{a\in L}g(a)$
 and
 \[
@@ -267,7 +267,7 @@ $m\sum_{a\in L}h(a)f(a)\leq m\sum_{a\in L}h(a)g(a)$. If $m>0$, this is the asser
 
 \begin{theorem}[FKG inequality]\label{thm:fkg}
 \uses{def:lattice}
-\origin{\cite[(9.14) in Section~9]{AhlswedeDaykin1979}; \cite[Chapter~8, Corollary~5.3]{HandbookCombinatorics1995}}
+\origin{\cite[Proposition~1]{FortuinKasteleynGinibre1971}; \cite[(9.14) in Section~9]{AhlswedeDaykin1979}; \cite[Chapter~8, Corollary~5.3]{HandbookCombinatorics1995}}
 Let $L$ be a finite distributive lattice and let $\mu\colon L\to[0,\infty)$ be a function with
 \[
 \mu(a)\,\mu(b)\leq\mu(a\wedge b)\,\mu(a\vee b)\quad\text{for all }a,b\in L.
@@ -305,11 +305,15 @@ given here deduces the theorem from the Kruskal--Katona theorem. The bound $2^{n
 explained in the survey of Erdős and Kleitman of 1974, which also discusses unions of intersecting families
 \cite[Section~1]{ErdosKleitman1974}.
 
-Kleitman found his inequality in 1966 to prove the bound for unions of intersecting families, which Erdős had conjectured
-\cite{Kleitman1966}. Frankl and Tokushige tell this and extend both results to product measures \cite[Chapter~13]{FranklTokushige2018}.
-Marica and Schönheim proved in 1969 that a family has at least as many differences as members \cite{MaricaSchonheim1969}. In statistical
-mechanics Fortuin, Kasteleyn, and Ginibre published the inequality that is named after them in 1971
-\cite{FortuinKasteleynGinibre1971}, and Holley's paper on it is from 1974 \cite{Holley1974}.
+Kleitman found his inequality in 1966, for an up-set and a down-set, to prove the bound for unions of intersecting families, which Erdős
+had conjectured \cite[pp.~153--154]{Kleitman1966}. Frankl and Tokushige extend both results to product measures
+\cite[Chapter~13]{FranklTokushige2018}. Marica and Schönheim proved in 1969 that a family has at least as many differences as members,
+in connection with a question of Graham on the quotients of integers by their greatest common divisors \cite[Theorem,
+p.~635]{MaricaSchonheim1969}. In statistical mechanics Fortuin, Kasteleyn, and Ginibre published the inequality that is named after them
+in 1971 \cite[Proposition~1, p.~91]{FortuinKasteleynGinibre1971}. Holley proved in 1974 that two strictly positive probability
+distributions on a lattice of sets, under the condition of Theorem~\ref{thm:holley}, are the distributions of the two members of a
+random pair $A\supseteq B$. The paper deduces from this Holley's inequality and that of Fortuin, Kasteleyn, and Ginibre \cite[Theorem~6
+and Corollaries~11 and~12]{Holley1974}.
 
 The four functions theorem of Ahlswede and Daykin of 1978 contains all these inequalities as special cases \cite{AhlswedeDaykin1978}. The authors
 derived them in a second paper in 1979 \cite[Section~9]{AhlswedeDaykin1979}, and their proofs on this page follow that paper. The theorem

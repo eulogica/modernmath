@@ -379,7 +379,8 @@ open balls of the metric.
 \begin{theorem}[Locally convex spaces and seminorms]\label{thm:locally-convex-seminorms}
 \uses{def:locally-convex-space, def:seminorm-topology, prop:locally-convex-bases, prop:minkowski-functionals, prop:minkowski-functional-continuity, prop:seminorm-topology}
 \source{\cite[Proposition~3.33 and Corollary~3.34]{Osborne2014};
-  \cite[Theorem~1.36 and Remark~1.38(b)]{Rudin1991}}
+  \cite[Theorem~1.36 and Remark~1.38(b)]{Rudin1991};
+  see also \cite[Theorems~25 and~26]{vonNeumann1935Complete}}
 A topological vector space $E$ over $\mathbb{F}$ is locally convex if and only if it is
 polynormable. More precisely, if $E$ is locally convex, then for every open absolutely
 convex neighbourhood $U$ of $0$ the Minkowski functional $g_U$ is a continuous seminorm
@@ -527,10 +528,15 @@ a topology in which points are closed and for which addition and multiplication 
 continuous \cite[p.~29]{Kolmogorov1934}, and proved that such a space, like every topological group, is
 regular \cite[\S1, p.~31]{Kolmogorov1934}. Von Neumann started in 1935
 from a system of neighbourhoods of the origin, and called the space convex if $U+U\subseteq2U$ for
-these neighbourhoods \cite{vonNeumann1935Complete}; the notion of a locally convex space is traced
-to this paper \cite[Chapter~II, introduction]{Schaefer1966}. Wehausen showed in 1938 that the
-definitions of Kolmogorov and von Neumann agree \cite{Wehausen1938}. Tychonoff's fixed point theorem
-for compact convex sets in locally convex spaces is from 1935 \cite{Tychonoff1935Fixpunkt}.
+these neighbourhoods \cite[Definition~2b, p.~4]{vonNeumann1935Complete}; the notion of a locally
+convex space is traced to this paper \cite[Chapter~II, introduction]{Schaefer1966}. The definition
+also asks for a sequence of the neighbourhoods with only the origin in common. In a convex space von
+Neumann described the topology by the functionals $\|f\|_U=\inf\{a>0:f\in aU\}$ \cite[Definition~13
+and Theorems~25 and~26, pp.~18--19]{vonNeumann1935Complete}. Wehausen, who leaves out the condition
+on sequences, showed in 1938 that the definitions of Kolmogorov and von Neumann agree, and that the
+convex spaces are the same as the locally convex spaces of Tychonoff \cite[Theorem~1 and Corollary,
+p.~158]{Wehausen1938}. Tychonoff's fixed point theorem for compact convex sets in locally convex
+spaces is from 1935 \cite{Tychonoff1935Fixpunkt}.
 
 The functional of Definition~\ref{def:minkowski-functional} has its origin in Minkowski's geometry of
 numbers. The book of 1896 studies distance functions on the space of $n$ dimensions that are

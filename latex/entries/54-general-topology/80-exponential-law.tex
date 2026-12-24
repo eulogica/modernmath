@@ -51,7 +51,8 @@ neighbourhood of $x$ with $f(L_x)\subseteq U$.
 \begin{theorem}[Continuity of curried maps]\label{thm:compact-open-curry}
 \uses{def:curried-map, def:compact-open-topology, def:locally-compact-space, def:hausdorff-space, def:continuous-map, def:product-topology}
 \source{\cite[Chapter~X, \S3, no.~4, Theorem~3]{Bourbaki1989b}; \cite[Theorems~3.4.1 and~3.4.3]{Engelking1989};
-  \cite[Theorems~4.21 and~4.71]{ArensDugundji1951}; \cite[Lemma~3]{Morita1956}}
+  \cite[Theorems~4.21 and~4.71]{ArensDugundji1951}; \cite[Lemma~3]{Morita1956};
+  \cite[Lemma~1 and Theorem~1]{Fox1945}}
 Let $X$, $Y$, and $Z$ be topological spaces.
 \begin{enumerate}
 \item If $f\colon X\times Y\to Z$ is continuous, the curried map $\Lambda(f)\colon X\to C_c(Y,Z)$ is continuous. In
@@ -140,7 +141,8 @@ neighbourhood of $(f_0,g_0)$.
 \begin{theorem}[Exponential law]\label{thm:exponential-law}
 \uses{def:curried-map, def:compact-open-topology, def:embedding, def:homeomorphism, def:locally-compact-space, def:hausdorff-space, def:compactly-coherent-space, def:product-topology, def:countability-axioms}
 \source{\cite[Chapter~X, \S3, no.~4, Corollary~2 to Theorem~3]{Bourbaki1989b};
-  \cite[Theorems~3.4.7, 3.4.8, and~3.4.9, and Corollary~3.4.10]{Engelking1989}; \cite[Theorems~1 and~2]{Morita1956}}
+  \cite[Theorems~3.4.7, 3.4.8, and~3.4.9, and Corollary~3.4.10]{Engelking1989}; \cite[Theorems~1 and~2]{Morita1956};
+  \cite[Theorem~1.1 and Corollary~1.3]{Jackson1952Products}}
 Let $X$, $Y$, and $Z$ be topological spaces. The exponential map
 \[
 \Lambda\colon C_c(X\times Y,Z)\to C_c(X,C_c(Y,Z)),\qquad\Lambda(f)(x)(y)=f(x,y),
@@ -252,17 +254,18 @@ $C(X\times Y,Z)\to C(X,C_c(Y,Z))$ is not surjective.
 \history
 
 The correspondence between continuous maps on a product and continuous maps into a space of maps was the subject of Fox's
-paper of 1945 \cite{Fox1945}. According to Morita, Fox proved that the exponential map $\Lambda$ is a bijection of
-$C(X\times Y,Z)$ onto $C(X,C_c(Y,Z))$ for Hausdorff spaces $X$ and $Y$ if $Y$ is locally compact, or if $X$ and $Y$ are
-first countable \cite[p.~671]{Morita1956}. Fox also proved that a separable metrizable space $Y$ is locally compact if
-$C(Y,\mathbb{R})$ has a topology with the following property: for every space $X$, a map $X\to C(Y,\mathbb{R})$ is
-continuous if and only if its uncurried map is continuous \cite[Theorem~6.1]{ArensDugundji1951}. In 1946 Arens proved that
-a completely regular space $Y$ is locally compact if there is a coarsest topology on $C(Y,[0,1])$ for which the evaluation
-map is continuous \cite[Theorem~6.2]{ArensDugundji1951}, \cite{Arens1946Topology}.
+paper of 1945. Fox proved that the curried map of every continuous map is continuous, and that the exponential map
+$\Lambda$ is a bijection of $C(X\times Y,Z)$ onto $C(X,C_c(Y,Z))$ if $Y$ is regular and locally compact, or if $X$ and $Y$
+are first countable \cite[Lemma~1 and Theorems~1 and~2, p.~430]{Fox1945}. Fox also proved that a separable metrizable
+space $Y$ is locally compact if $C(Y,\mathbb{R})$ has a topology with the following property: for every space $X$, a map
+$X\to C(Y,\mathbb{R})$ is continuous if and only if its uncurried map is continuous \cite[Theorem~3, p.~430]{Fox1945}.
+Hurewicz had asked Fox for a topology with this property for spaces that are not locally compact \cite[p.~429]{Fox1945}.
+In 1946 Arens proved that a completely regular space $Y$ is locally compact if there is a coarsest topology on
+$C(Y,[0,1])$ for which the evaluation map is continuous \cite[Theorem~6.2]{ArensDugundji1951}, \cite{Arens1946Topology}.
 
-Engelking credits a paper of Jackson of 1952 with the theorem that $\Lambda$ is an embedding for Hausdorff spaces $X$ and
-$Y$, and a homeomorphism if in addition $Y$ is locally compact \cite[notes to Section~3.4]{Engelking1989},
-\cite{Jackson1952Products}. In 1956 Morita proved the first of these results again, and showed that $\Lambda$ is a
+Jackson proved in 1952 that $\Lambda$ is an embedding for Hausdorff spaces $X$ and $Y$, and a homeomorphism if in
+addition $Y$ is locally compact \cite[Theorem~1.1 and Corollary~1.3, p.~327]{Jackson1952Products}, \cite[notes to
+Section~3.4]{Engelking1989}. In 1956 Morita proved the first of these results again, and showed that $\Lambda$ is a
 homeomorphism if $X\times Y$ is a $k$-space \cite[Theorems~1 and~2]{Morita1956}. He was interested in the case in which
 one of the spaces is a CW complex and the other one is a compact Hausdorff space.
 
