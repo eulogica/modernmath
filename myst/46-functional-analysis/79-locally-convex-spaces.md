@@ -477,9 +477,10 @@ Every Banach space is a Fréchet space.
 
 Banach's book of 1932 treats, besides the normed spaces, complete vector spaces with an
 invariant metric (Chapter III of {cite}`Banach1932`). Two years later Kolmogorov considered a
-vector space with a topology for which addition and multiplication by scalars are continuous,
-and proved that such a space is regular as soon as its points are closed
-{cite:p}`Kolmogorov1934`. Von Neumann started in 1935 from a system of neighbourhoods of the
+real vector space with a topology in which points are closed and for which addition and
+multiplication by scalars are continuous (p. 29 of {cite}`Kolmogorov1934`), and proved that such
+a space, like every topological group, is regular (§1, p. 31 of {cite}`Kolmogorov1934`). Von
+Neumann started in 1935 from a system of neighbourhoods of the
 origin, and called the space convex if $U+U\subseteq2U$ for these neighbourhoods (Definition 2b,
 p. 4 of {cite}`vonNeumann1935Complete`); the notion of a locally convex space is traced to this
 paper (Chapter II, introduction of {cite}`Schaefer1966`). The definition also asks for a

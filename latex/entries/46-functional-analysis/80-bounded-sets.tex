@@ -107,7 +107,8 @@ $cW\subseteq cV$.
 
 \begin{proposition}[Sequential criterion]\label{prop:tvs-bounded-sequences}
 \uses{def:von-neumann-bounded, lem:bounded-scalars, prop:balanced-neighbourhoods}
-\source{\cite[Proposition~2.7(e)]{Osborne2014}; \cite[Theorem~1.30]{Rudin1991}}
+\source{\cite[Proposition~2.7(e)]{Osborne2014}; \cite[Theorem~1.30]{Rudin1991};
+  see also \cite[Definition, p.~30]{Kolmogorov1934}}
 For a subset $B$ of a topological vector space $E$ over $\mathbb{F}$ the following are
 equivalent:
 \begin{enumerate}
@@ -153,6 +154,7 @@ norm (Proposition~\ref{prop:seminorm-topology}(6)).
 
 \begin{theorem}[Kolmogorov's normability criterion]\label{thm:kolmogorov-normability}
 \uses{def:seminorm-topology, def:von-neumann-bounded, prop:bounded-seminorms, prop:minkowski-functionals, prop:minkowski-functional-continuity, prop:balanced-neighbourhoods, prop:balanced-hulls}
+\origin{\cite[Satz, p.~30, and \S2, pp.~31--33]{Kolmogorov1934} for real Hausdorff spaces}
 \source{\cite[Theorem~1.39]{Rudin1991}}
 A topological vector space $E$ over $\mathbb{F}$ is normable, that is, its topology is
 defined by a single seminorm, if and only if $0$ has a convex bounded neighbourhood. In that
@@ -325,9 +327,11 @@ smallest closed convex set containing the compact set.
 \history
 
 Kolmogorov defined the bounded subsets of a topological vector space in 1934, by the condition on
-sequences in Proposition~\ref{prop:tvs-bounded-sequences}(2), and proved
-Theorem~\ref{thm:kolmogorov-normability} by measuring vectors with the multiples of a bounded convex
-neighbourhood of the origin \cite{Kolmogorov1934}. Rudin remarks that this may well be the first
+sequences in Proposition~\ref{prop:tvs-bounded-sequences}(2), with a reference to a paper of Mazur and
+Orlicz of 1933 \cite[p.~30 and note~4]{Kolmogorov1934}. For real spaces in which points are closed,
+Kolmogorov proved Theorem~\ref{thm:kolmogorov-normability} by measuring vectors with the multiples of a
+bounded convex neighbourhood of the origin \cite[Satz, p.~30, and \S2,
+pp.~31--33]{Kolmogorov1934}. Rudin remarks that this may well be the first
 theorem about locally convex spaces \cite[Appendix~B, notes to Chapter~1]{Rudin1991}. Wehausen proved
 in 1938 that continuous linear maps take bounded sets to bounded sets, and that the converse holds when
 the first space has a bounded open set \cite[Theorems~2 and~3, p.~159]{Wehausen1938}. In the same year
