@@ -8465,6 +8465,110 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Paths",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/PathCategory/Basic.lean",
+  "kind": "def",
+  "line": 38,
+  "labels": [
+   "def:free-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Paths.categoryPaths",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/PathCategory/Basic.lean",
+  "kind": "instance",
+  "line": 48,
+  "labels": [
+   "def:free-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Paths.lift",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/PathCategory/Basic.lean",
+  "kind": "def",
+  "line": 114,
+  "labels": [
+   "thm:free-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Paths.lift_cons",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/PathCategory/Basic.lean",
+  "kind": "theorem",
+  "line": 136,
+  "labels": [
+   "thm:free-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Paths.lift_nil",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/PathCategory/Basic.lean",
+  "kind": "theorem",
+  "line": 132,
+  "labels": [
+   "thm:free-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Paths.lift_spec",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/PathCategory/Basic.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "thm:free-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Paths.lift_unique",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/PathCategory/Basic.lean",
+  "kind": "theorem",
+  "line": 157,
+  "labels": [
+   "thm:free-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Paths.of",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/PathCategory/Basic.lean",
+  "kind": "def",
+  "line": 56,
+  "labels": [
+   "def:free-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.coyonedaEquiv",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Yoneda.lean",
@@ -8472,6 +8576,71 @@
   "line": 991,
   "labels": [
    "thm:yoneda"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.pathComposition",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/PathCategory/Basic.lean",
+  "kind": "def",
+  "line": 248,
+  "labels": [
+   "prop:category-quotient-free"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.pathsHomRel",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/PathCategory/Basic.lean",
+  "kind": "def",
+  "line": 259,
+  "labels": [
+   "prop:category-quotient-free"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.quotientPathsEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/PathCategory/Basic.lean",
+  "kind": "def",
+  "line": 285,
+  "labels": [
+   "prop:category-quotient-free"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.quotientPathsTo",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/PathCategory/Basic.lean",
+  "kind": "def",
+  "line": 278,
+  "labels": [
+   "prop:category-quotient-free"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.toQuotientPaths",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/PathCategory/Basic.lean",
+  "kind": "def",
+  "line": 269,
+  "labels": [
+   "prop:category-quotient-free"
   ],
   "sha256": null,
   "group": 2,
@@ -16118,6 +16287,253 @@
   "labels": [
    "def:tree",
    "prop:tree-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Digraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Digraph/Basic.lean",
+  "kind": "structure",
+  "line": 48,
+  "labels": [
+   "def:digraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Digraph.IsSubgraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Digraph/Basic.lean",
+  "kind": "def",
+  "line": 115,
+  "labels": [
+   "def:digraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Digraph.compl_adj",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Digraph/Basic.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "prop:digraph-boolean-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Digraph.completeAtomicBooleanAlgebra",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Digraph/Basic.lean",
+  "kind": "instance",
+  "line": 175,
+  "labels": [
+   "prop:digraph-boolean-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Digraph.completeDigraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Digraph/Basic.lean",
+  "kind": "def",
+  "line": 85,
+  "labels": [
+   "def:digraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Digraph.completeDigraph_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Digraph/Basic.lean",
+  "kind": "theorem",
+  "line": 190,
+  "labels": [
+   "prop:digraph-boolean-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Digraph.emptyDigraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Digraph/Basic.lean",
+  "kind": "def",
+  "line": 92,
+  "labels": [
+   "def:digraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Digraph.emptyDigraph_eq_bot",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Digraph/Basic.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "prop:digraph-boolean-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Digraph.iInf_adj",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Digraph/Basic.lean",
+  "kind": "theorem",
+  "line": 168,
+  "labels": [
+   "prop:digraph-boolean-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Digraph.iSup_adj",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Digraph/Basic.lean",
+  "kind": "theorem",
+  "line": 165,
+  "labels": [
+   "prop:digraph-boolean-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Digraph.toSimpleGraphInclusive",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Digraph/Orientation.lean",
+  "kind": "def",
+  "line": 50,
+  "labels": [
+   "def:underlying-graphs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Digraph.toSimpleGraphInclusive_bot",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Digraph/Orientation.lean",
+  "kind": "lemma",
+  "line": 80,
+  "labels": [
+   "prop:underlying-graphs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Digraph.toSimpleGraphInclusive_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Digraph/Orientation.lean",
+  "kind": "lemma",
+  "line": 64,
+  "labels": [
+   "prop:underlying-graphs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Digraph.toSimpleGraphInclusive_top",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Digraph/Orientation.lean",
+  "kind": "lemma",
+  "line": 72,
+  "labels": [
+   "prop:underlying-graphs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Digraph.toSimpleGraphStrict",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Digraph/Orientation.lean",
+  "kind": "def",
+  "line": 56,
+  "labels": [
+   "def:underlying-graphs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Digraph.toSimpleGraphStrict_bot",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Digraph/Orientation.lean",
+  "kind": "lemma",
+  "line": 84,
+  "labels": [
+   "prop:underlying-graphs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Digraph.toSimpleGraphStrict_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Digraph/Orientation.lean",
+  "kind": "lemma",
+  "line": 68,
+  "labels": [
+   "prop:underlying-graphs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Digraph.toSimpleGraphStrict_subgraph_toSimpleGraphInclusive",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Digraph/Orientation.lean",
+  "kind": "lemma",
+  "line": 59,
+  "labels": [
+   "prop:underlying-graphs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Digraph.toSimpleGraphStrict_top",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Digraph/Orientation.lean",
+  "kind": "lemma",
+  "line": 76,
+  "labels": [
+   "prop:underlying-graphs"
   ],
   "sha256": null,
   "group": 2,
@@ -31599,6 +32015,903 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Graph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Basic.lean",
+  "kind": "structure",
+  "line": 90,
+  "labels": [
+   "def:multigraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.Adj",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Basic.lean",
+  "kind": "def",
+  "line": 315,
+  "labels": [
+   "def:multigraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.Compatible",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Basic.lean",
+  "kind": "def",
+  "line": 428,
+  "labels": [
+   "prop:submultigraph-compatible"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.Compatible.edgeSet_inf",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Lattice.lean",
+  "kind": "lemma",
+  "line": 87,
+  "labels": [
+   "prop:multigraph-meet"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.Compatible.le_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Subgraph.lean",
+  "kind": "lemma",
+  "line": 178,
+  "labels": [
+   "prop:submultigraph-compatible"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.Compatible.of_le_le",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Subgraph.lean",
+  "kind": "lemma",
+  "line": 114,
+  "labels": [
+   "prop:submultigraph-compatible"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.Inc",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Basic.lean",
+  "kind": "def",
+  "line": 191,
+  "labels": [
+   "def:multigraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.IsBond",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Connected/EdgeCut.lean",
+  "kind": "def",
+  "line": 166,
+  "labels": [
+   "def:edge-cut"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.IsBond.isBridge_deleteEdges",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Connected/EdgeCut.lean",
+  "kind": "lemma",
+  "line": 183,
+  "labels": [
+   "prop:bond-bridge"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.IsBond.of_isClosedSubgraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Connected/EdgeCut.lean",
+  "kind": "lemma",
+  "line": 190,
+  "labels": [
+   "prop:edge-cuts-subgraphs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.IsBridge",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Connected/EdgeCut.lean",
+  "kind": "def",
+  "line": 139,
+  "labels": [
+   "def:edge-cut"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.IsBridge.anti_of_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Connected/EdgeCut.lean",
+  "kind": "lemma",
+  "line": 148,
+  "labels": [
+   "prop:edge-cuts-subgraphs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.IsClosedSubgraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Subgraph.lean",
+  "kind": "structure",
+  "line": 306,
+  "labels": [
+   "def:submultigraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.IsClosedSubgraph.isBridge_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Connected/EdgeCut.lean",
+  "kind": "lemma",
+  "line": 154,
+  "labels": [
+   "prop:edge-cuts-subgraphs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.IsClosedSubgraph.mem_tfae_of_isLink",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Subgraph.lean",
+  "kind": "lemma",
+  "line": 342,
+  "labels": [
+   "prop:closed-subgraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.IsEdgeCut",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Connected/EdgeCut.lean",
+  "kind": "def",
+  "line": 81,
+  "labels": [
+   "def:edge-cut"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.IsEdgeCut.inter_edgeSet_of_le",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Connected/EdgeCut.lean",
+  "kind": "lemma",
+  "line": 110,
+  "labels": [
+   "prop:edge-cuts-subgraphs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.IsEdgeCut.of_isClosedSubgraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Connected/EdgeCut.lean",
+  "kind": "lemma",
+  "line": 121,
+  "labels": [
+   "prop:edge-cuts-subgraphs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.IsEdgeCut.right_of_symmDiff",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Connected/EdgeCut.lean",
+  "kind": "lemma",
+  "line": 103,
+  "labels": [
+   "prop:edge-cuts-symmetric-difference"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.IsEdgeCut.symmDiff",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Connected/EdgeCut.lean",
+  "kind": "lemma",
+  "line": 96,
+  "labels": [
+   "prop:edge-cuts-symmetric-difference"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.IsInducedSubgraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Subgraph.lean",
+  "kind": "structure",
+  "line": 250,
+  "labels": [
+   "def:submultigraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.IsInducedSubgraph.not_isClosedSubgraph_iff_exists_adj",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Subgraph.lean",
+  "kind": "lemma",
+  "line": 360,
+  "labels": [
+   "prop:closed-subgraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.IsLink.eq",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Simple.lean",
+  "kind": "lemma",
+  "line": 82,
+  "labels": [
+   "prop:simple-multigraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.IsLoopAt",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Basic.lean",
+  "kind": "def",
+  "line": 260,
+  "labels": [
+   "def:multigraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.IsSpanningSubgraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Subgraph.lean",
+  "kind": "structure",
+  "line": 206,
+  "labels": [
+   "def:submultigraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.IsSpanningSubgraph.map",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Maps.lean",
+  "kind": "lemma",
+  "line": 98,
+  "labels": [
+   "prop:multigraph-image"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.IsSubgraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Subgraph.lean",
+  "kind": "structure",
+  "line": 62,
+  "labels": [
+   "def:submultigraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.IsSubgraph.edgeCut_eq_inter",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Connected/EdgeCut.lean",
+  "kind": "lemma",
+  "line": 60,
+  "labels": [
+   "prop:edge-cuts-subgraphs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.IsSubgraph.map",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Maps.lean",
+  "kind": "lemma",
+  "line": 92,
+  "labels": [
+   "prop:multigraph-image"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.Loopless.anti",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Simple.lean",
+  "kind": "lemma",
+  "line": 62,
+  "labels": [
+   "prop:simple-multigraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.Simple",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Simple.lean",
+  "kind": "class",
+  "line": 77,
+  "labels": [
+   "def:simple-multigraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.Simple.anti",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Simple.lean",
+  "kind": "lemma",
+  "line": 85,
+  "labels": [
+   "prop:simple-multigraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.banana",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Basic.lean",
+  "kind": "def",
+  "line": 499,
+  "labels": [
+   "ex:multigraphs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.bouquet",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Basic.lean",
+  "kind": "abbrev",
+  "line": 541,
+  "labels": [
+   "ex:multigraphs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.deleteEdges",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Delete.lean",
+  "kind": "def",
+  "line": 99,
+  "labels": [
+   "def:multigraph-deletion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.deleteEdges_deleteEdges",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Delete.lean",
+  "kind": "lemma",
+  "line": 142,
+  "labels": [
+   "prop:multigraph-deletion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.deleteEdges_empty",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Delete.lean",
+  "kind": "lemma",
+  "line": 122,
+  "labels": [
+   "prop:multigraph-deletion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.deleteEdges_mono_left",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Delete.lean",
+  "kind": "lemma",
+  "line": 126,
+  "labels": [
+   "prop:multigraph-deletion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.deleteVerts",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Delete.lean",
+  "kind": "def",
+  "line": 176,
+  "labels": [
+   "def:multigraph-deletion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.edgeCut",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Connected/EdgeCut.lean",
+  "kind": "def",
+  "line": 35,
+  "labels": [
+   "def:edge-cut"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.edgeCut_eq_empty_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Connected/EdgeCut.lean",
+  "kind": "lemma",
+  "line": 48,
+  "labels": [
+   "prop:edge-cut-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.edgeCut_symmDiff",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Connected/EdgeCut.lean",
+  "kind": "lemma",
+  "line": 64,
+  "labels": [
+   "prop:edge-cut-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.edgeCut_vertexSet_diff",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Connected/EdgeCut.lean",
+  "kind": "lemma",
+  "line": 57,
+  "labels": [
+   "prop:edge-cut-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.edgeSet_inf",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Lattice.lean",
+  "kind": "lemma",
+  "line": 66,
+  "labels": [
+   "prop:multigraph-meet"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.eq_bouquet_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Basic.lean",
+  "kind": "lemma",
+  "line": 572,
+  "labels": [
+   "ex:multigraphs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.ext_inc",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Basic.lean",
+  "kind": "lemma",
+  "line": 365,
+  "labels": [
+   "prop:multigraph-incidence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.induce",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Delete.lean",
+  "kind": "def",
+  "line": 154,
+  "labels": [
+   "def:multigraph-deletion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.induce_vertexSet",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Delete.lean",
+  "kind": "lemma",
+  "line": 169,
+  "labels": [
+   "prop:multigraph-deletion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.inf_isLink",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Lattice.lean",
+  "kind": "lemma",
+  "line": 69,
+  "labels": [
+   "prop:multigraph-meet"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.isBond_singleton_iff_isBridge",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Connected/EdgeCut.lean",
+  "kind": "lemma",
+  "line": 176,
+  "labels": [
+   "prop:bond-bridge"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.le_iff_compatible_subset_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Subgraph.lean",
+  "kind": "lemma",
+  "line": 174,
+  "labels": [
+   "prop:submultigraph-compatible"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.map",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Maps.lean",
+  "kind": "def",
+  "line": 41,
+  "labels": [
+   "def:multigraph-image"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.map_adj",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Maps.lean",
+  "kind": "lemma",
+  "line": 77,
+  "labels": [
+   "prop:multigraph-image"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.map_id",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Maps.lean",
+  "kind": "lemma",
+  "line": 85,
+  "labels": [
+   "prop:multigraph-image"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.map_inc",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Maps.lean",
+  "kind": "lemma",
+  "line": 61,
+  "labels": [
+   "prop:multigraph-image"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.map_map",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Maps.lean",
+  "kind": "lemma",
+  "line": 88,
+  "labels": [
+   "prop:multigraph-image"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.noEdge",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Basic.lean",
+  "kind": "def",
+  "line": 475,
+  "labels": [
+   "ex:multigraphs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.ofSimpleGraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Simple.lean",
+  "kind": "def",
+  "line": 120,
+  "labels": [
+   "prop:simple-multigraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.restrict",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Delete.lean",
+  "kind": "def",
+  "line": 38,
+  "labels": [
+   "def:multigraph-deletion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.restrict_edgeSet_sdiff_eq_deleteEdges",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Delete.lean",
+  "kind": "lemma",
+  "line": 107,
+  "labels": [
+   "prop:multigraph-deletion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.restrict_eq_deleteEdges",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Delete.lean",
+  "kind": "lemma",
+  "line": 117,
+  "labels": [
+   "prop:multigraph-deletion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.restrict_eq_self_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Delete.lean",
+  "kind": "lemma",
+  "line": 53,
+  "labels": [
+   "prop:multigraph-deletion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.restrict_mono_left",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Delete.lean",
+  "kind": "lemma",
+  "line": 71,
+  "labels": [
+   "prop:multigraph-deletion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.restrict_mono_right",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Delete.lean",
+  "kind": "lemma",
+  "line": 77,
+  "labels": [
+   "prop:multigraph-deletion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.restrict_restrict",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Delete.lean",
+  "kind": "lemma",
+  "line": 90,
+  "labels": [
+   "prop:multigraph-deletion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.toSimpleGraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Simple.lean",
+  "kind": "def",
+  "line": 101,
+  "labels": [
+   "def:simple-multigraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.toSimpleGraphOfSimpleGraphIso",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Simple.lean",
+  "kind": "def",
+  "line": 133,
+  "labels": [
+   "prop:simple-multigraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.toSimpleGraph_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Simple.lean",
+  "kind": "lemma",
+  "line": 108,
+  "labels": [
+   "prop:simple-multigraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Graph.vertexSet_inf",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Graph/Lattice.lean",
+  "kind": "lemma",
+  "line": 64,
+  "labels": [
+   "prop:multigraph-meet"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "GromovHausdorff.GHSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/GromovHausdorff.lean",
@@ -33330,6 +34643,253 @@
   "line": 114,
   "labels": [
    "prop:homeomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hypergraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
+  "kind": "structure",
+  "line": 72,
+  "labels": [
+   "def:hypergraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hypergraph.Adj",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
+  "kind": "def",
+  "line": 123,
+  "labels": [
+   "def:hypergraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hypergraph.EAdj",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
+  "kind": "def",
+  "line": 135,
+  "labels": [
+   "def:hypergraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hypergraph.IsComplete",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
+  "kind": "def",
+  "line": 258,
+  "labels": [
+   "def:hypergraph-trivial-complete"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hypergraph.IsComplete.completeOn",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
+  "kind": "lemma",
+  "line": 273,
+  "labels": [
+   "prop:hypergraph-trivial-complete"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hypergraph.IsComplete.isNonempty",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
+  "kind": "lemma",
+  "line": 275,
+  "labels": [
+   "prop:hypergraph-trivial-complete"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hypergraph.IsComplete.not_isTrivial",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
+  "kind": "lemma",
+  "line": 278,
+  "labels": [
+   "prop:hypergraph-trivial-complete"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hypergraph.IsIsolated",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
+  "kind": "def",
+  "line": 174,
+  "labels": [
+   "def:hypergraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hypergraph.IsLinear",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
+  "kind": "def",
+  "line": 286,
+  "labels": [
+   "def:linear-hypergraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hypergraph.IsLoop",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
+  "kind": "def",
+  "line": 182,
+  "labels": [
+   "def:hypergraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hypergraph.IsTrivial",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
+  "kind": "def",
+  "line": 235,
+  "labels": [
+   "def:hypergraph-trivial-complete"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hypergraph.IsTrivial.isLinear",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
+  "kind": "theorem",
+  "line": 297,
+  "labels": [
+   "prop:linear-hypergraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hypergraph.IsTrivial.trivialOn",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
+  "kind": "lemma",
+  "line": 245,
+  "labels": [
+   "prop:hypergraph-trivial-complete"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hypergraph.completeOn",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
+  "kind": "def",
+  "line": 263,
+  "labels": [
+   "prop:hypergraph-trivial-complete"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hypergraph.image",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
+  "kind": "def",
+  "line": 155,
+  "labels": [
+   "def:hypergraph-image"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hypergraph.image_image",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
+  "kind": "lemma",
+  "line": 168,
+  "labels": [
+   "prop:hypergraph-image"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hypergraph.sUnion_edgeSet_eq_vertexSet_iff_all_vertex_not_isolated",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
+  "kind": "lemma",
+  "line": 176,
+  "labels": [
+   "prop:hypergraph-isolated"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hypergraph.sUnion_edgeSet_subset_vertexSet",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
+  "kind": "lemma",
+  "line": 110,
+  "labels": [
+   "prop:hypergraph-isolated"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Hypergraph.trivialOn",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
+  "kind": "def",
+  "line": 240,
+  "labels": [
+   "prop:hypergraph-trivial-complete"
   ],
   "sha256": null,
   "group": 2,
@@ -48457,6 +50017,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Matrix.IsIrreducible",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean",
+  "kind": "structure",
+  "line": 83,
+  "labels": [
+   "def:irreducible-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsIrreducible.exists_pos",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean",
+  "kind": "lemma",
+  "line": 96,
+  "labels": [
+   "prop:irreducible-matrix-transpose"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsIrreducible.transpose",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean",
+  "kind": "theorem",
+  "line": 207,
+  "labels": [
+   "prop:irreducible-matrix-transpose"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsPrimitive",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean",
+  "kind": "structure",
+  "line": 89,
+  "labels": [
+   "def:primitive-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsPrimitive.isIrreducible",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean",
+  "kind": "theorem",
+  "line": 183,
+  "labels": [
+   "prop:primitive-irreducible"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Matrix.PosSemidef",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
@@ -48549,6 +50174,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Matrix.isIrreducible_iff_exists_pow_pos",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "thm:irreducible-matrix-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.isIrreducible_transpose_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean",
+  "kind": "theorem",
+  "line": 224,
+  "labels": [
+   "prop:irreducible-matrix-transpose"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Matrix.mem_unitaryGroup_iff",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/UnitaryGroup.lean",
@@ -48582,6 +50233,32 @@
   "line": 319,
   "labels": [
    "def:unitary-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.pow_apply_pos_iff_nonempty_path",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "thm:matrix-powers-paths"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.toQuiver",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean",
+  "kind": "def",
+  "line": 78,
+  "labels": [
+   "def:matrix-digraph"
   ],
   "sha256": null,
   "group": 2,
@@ -68102,6 +69779,357 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Prefunctor",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Prefunctor.lean",
+  "kind": "structure",
+  "line": 23,
+  "labels": [
+   "def:quiver-morphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Prefunctor.IsCovering",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Covering.lean",
+  "kind": "structure",
+  "line": 105,
+  "labels": [
+   "def:quiver-covering"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Prefunctor.IsCovering.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Covering.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "prop:covering-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Prefunctor.IsCovering.map_injective",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Covering.lean",
+  "kind": "theorem",
+  "line": 110,
+  "labels": [
+   "prop:covering-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Prefunctor.IsCovering.of_comp_left",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Covering.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "prop:covering-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Prefunctor.IsCovering.of_comp_right",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Covering.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "prop:covering-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Prefunctor.IsCovering.pathStar_bijective",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Covering.lean",
+  "kind": "theorem",
+  "line": 262,
+  "labels": [
+   "thm:covering-path-lifting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Prefunctor.IsCovering.symmetrify",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Covering.lean",
+  "kind": "theorem",
+  "line": 169,
+  "labels": [
+   "prop:covering-reversal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Prefunctor.MapReverse",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Symmetric.lean",
+  "kind": "class",
+  "line": 79,
+  "labels": [
+   "def:symmetrification"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Prefunctor.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Prefunctor.lean",
+  "kind": "def",
+  "line": 78,
+  "labels": [
+   "def:quiver-morphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Prefunctor.comp_assoc",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Prefunctor.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "def:quiver-morphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Prefunctor.comp_id",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Prefunctor.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "def:quiver-morphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Prefunctor.costar",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Covering.lean",
+  "kind": "def",
+  "line": 85,
+  "labels": [
+   "def:quiver-covering"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Prefunctor.id",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Prefunctor.lean",
+  "kind": "def",
+  "line": 69,
+  "labels": [
+   "def:quiver-morphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Prefunctor.id_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Prefunctor.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "def:quiver-morphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Prefunctor.isCovering_of_bijective_costar",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Covering.lean",
+  "kind": "theorem",
+  "line": 303,
+  "labels": [
+   "prop:covering-reversal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Prefunctor.isCovering_of_bijective_star",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Covering.lean",
+  "kind": "theorem",
+  "line": 300,
+  "labels": [
+   "prop:covering-reversal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Prefunctor.mapPath",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Path.lean",
+  "kind": "def",
+  "line": 365,
+  "labels": [
+   "prop:quiver-path-image"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Prefunctor.mapPath_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Path.lean",
+  "kind": "theorem",
+  "line": 379,
+  "labels": [
+   "prop:quiver-path-image"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Prefunctor.mapPath_comp_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Path.lean",
+  "kind": "theorem",
+  "line": 398,
+  "labels": [
+   "prop:quiver-path-image"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Prefunctor.mapPath_cons",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Path.lean",
+  "kind": "theorem",
+  "line": 374,
+  "labels": [
+   "prop:quiver-path-image"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Prefunctor.mapPath_nil",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Path.lean",
+  "kind": "theorem",
+  "line": 370,
+  "labels": [
+   "prop:quiver-path-image"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Prefunctor.pathStar",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Covering.lean",
+  "kind": "def",
+  "line": 184,
+  "labels": [
+   "thm:covering-path-lifting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Prefunctor.pathStar_injective",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Covering.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "thm:covering-path-lifting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Prefunctor.pathStar_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Covering.lean",
+  "kind": "theorem",
+  "line": 233,
+  "labels": [
+   "thm:covering-path-lifting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Prefunctor.star",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Covering.lean",
+  "kind": "def",
+  "line": 80,
+  "labels": [
+   "def:quiver-covering"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Prefunctor.symmetrify",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Symmetric.lean",
+  "kind": "def",
+  "line": 205,
+  "labels": [
+   "prop:symmetrification"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "PreirreducibleSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/Irreducible.lean",
@@ -69954,6 +71982,932 @@
   "line": 108,
   "labels": [
    "def:sober-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Basic.lean",
+  "kind": "class",
+  "line": 36,
+  "labels": [
+   "def:quiver"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Arborescence",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Arborescence.lean",
+  "kind": "class",
+  "line": 39,
+  "labels": [
+   "def:arborescence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Costar",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Covering.lean",
+  "kind": "abbrev",
+  "line": 71,
+  "labels": [
+   "def:quiver-covering"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.HasInvolutiveReverse",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Symmetric.lean",
+  "kind": "class",
+  "line": 51,
+  "labels": [
+   "def:symmetrification"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.IsSStronglyConnected",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/ConnectedComponent.lean",
+  "kind": "def",
+  "line": 94,
+  "labels": [
+   "prop:strong-positive-length"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.IsSStronglyConnected.exists_pos_cycle",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/ConnectedComponent.lean",
+  "kind": "lemma",
+  "line": 109,
+  "labels": [
+   "prop:strong-positive-length"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.IsSStronglyConnected.isStronglyConnected",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/ConnectedComponent.lean",
+  "kind": "lemma",
+  "line": 112,
+  "labels": [
+   "prop:strong-positive-length"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.IsStronglyConnected",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/ConnectedComponent.lean",
+  "kind": "def",
+  "line": 89,
+  "labels": [
+   "def:strongly-connected"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.IsStronglyConnected.isSStronglyConnected_of_hom",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/ConnectedComponent.lean",
+  "kind": "lemma",
+  "line": 191,
+  "labels": [
+   "prop:strong-positive-length"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.IsStronglyConnected.isStronglyConnected_symmetrify",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/ConnectedComponent.lean",
+  "kind": "lemma",
+  "line": 183,
+  "labels": [
+   "prop:strong-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.IsThin",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Basic.lean",
+  "kind": "abbrev",
+  "line": 84,
+  "labels": [
+   "def:quiver"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Path",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Path.lean",
+  "kind": "inductive",
+  "line": 35,
+  "labels": [
+   "def:quiver-path"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Path.addWeight",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Path/Weight.lean",
+  "kind": "def",
+  "line": 51,
+  "labels": [
+   "def:quiver-path-weight"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Path.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Path.lean",
+  "kind": "def",
+  "line": 95,
+  "labels": [
+   "def:quiver-path"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Path.comp_assoc",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Path.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "prop:quiver-path-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Path.comp_eq_nil_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Path/Vertices.lean",
+  "kind": "lemma",
+  "line": 157,
+  "labels": [
+   "prop:quiver-path-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Path.comp_inj",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Path.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "prop:quiver-path-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Path.comp_inj'",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Path.lean",
+  "kind": "theorem",
+  "line": 141,
+  "labels": [
+   "prop:quiver-path-composition",
+   "prop:quiver-path-splitting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Path.comp_inj_left",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Path.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "prop:quiver-path-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Path.comp_inj_right",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Path.lean",
+  "kind": "theorem",
+  "line": 158,
+  "labels": [
+   "prop:quiver-path-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Path.comp_nil",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Path.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "prop:quiver-path-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Path.exists_eq_comp_and_length_eq_of_lt_length",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Path/Vertices.lean",
+  "kind": "theorem",
+  "line": 196,
+  "labels": [
+   "prop:quiver-path-splitting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Path.exists_eq_comp_and_notMem_tail_of_mem_vertices",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Path/Vertices.lean",
+  "kind": "theorem",
+  "line": 215,
+  "labels": [
+   "prop:quiver-path-splitting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Path.exists_mem_notMem_hom_path_path_of_notMem_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Path/Decomposition.lean",
+  "kind": "theorem",
+  "line": 50,
+  "labels": [
+   "prop:quiver-path-boundary",
+   "prop:reachable-boundary"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Path.exists_notMem_mem_hom_path_path_of_notMem_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Path/Decomposition.lean",
+  "kind": "theorem",
+  "line": 30,
+  "labels": [
+   "prop:quiver-path-boundary"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Path.length",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Path.lean",
+  "kind": "def",
+  "line": 66,
+  "labels": [
+   "def:quiver-path"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Path.length_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Path.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "prop:quiver-path-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Path.nil_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Path.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "prop:quiver-path-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Path.vertices",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Path/Vertices.lean",
+  "kind": "def",
+  "line": 37,
+  "labels": [
+   "def:quiver-path"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Path.weight",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Path/Weight.lean",
+  "kind": "def",
+  "line": 46,
+  "labels": [
+   "def:quiver-path-weight"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Path.weight_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Path/Weight.lean",
+  "kind": "lemma",
+  "line": 82,
+  "labels": [
+   "prop:quiver-path-weight"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Path.weight_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Path/Weight.lean",
+  "kind": "lemma",
+  "line": 111,
+  "labels": [
+   "prop:quiver-path-weight"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Path.weight_pos",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Path/Weight.lean",
+  "kind": "lemma",
+  "line": 100,
+  "labels": [
+   "prop:quiver-path-weight"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Push",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Push.lean",
+  "kind": "def",
+  "line": 30,
+  "labels": [
+   "prop:quiver-push"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Push.lift",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Push.lean",
+  "kind": "def",
+  "line": 59,
+  "labels": [
+   "prop:quiver-push"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Push.lift_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Push.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "prop:quiver-push"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Push.lift_obj",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Push.lean",
+  "kind": "theorem",
+  "line": 66,
+  "labels": [
+   "prop:quiver-push"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Push.lift_unique",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Push.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "prop:quiver-push"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Push.of",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Push.lean",
+  "kind": "def",
+  "line": 46,
+  "labels": [
+   "prop:quiver-push"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Reachable",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Path.lean",
+  "kind": "def",
+  "line": 327,
+  "labels": [
+   "def:quiver-reachable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Reachable.refl",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Path.lean",
+  "kind": "theorem",
+  "line": 335,
+  "labels": [
+   "def:quiver-reachable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Reachable.trans",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Path.lean",
+  "kind": "theorem",
+  "line": 341,
+  "labels": [
+   "def:quiver-reachable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.RootedConnected",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Arborescence.lean",
+  "kind": "class",
+  "line": 95,
+  "labels": [
+   "thm:geodesic-arborescence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.SchreierGraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Schreier.lean",
+  "kind": "structure",
+  "line": 66,
+  "labels": [
+   "def:schreier-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.SchreierGraph.labelling",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Schreier.lean",
+  "kind": "def",
+  "line": 98,
+  "labels": [
+   "def:schreier-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.SchreierGraph.labelling_isCovering",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Schreier.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "prop:schreier-covering"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.SchreierGraph.map_smul_of_comp_labelling_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Schreier.lean",
+  "kind": "lemma",
+  "line": 159,
+  "labels": [
+   "prop:schreier-equivariant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.SchreierGraph.reachable_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Schreier.lean",
+  "kind": "theorem",
+  "line": 285,
+  "labels": [
+   "prop:schreier-orbits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.SingleObj",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/SingleObj.lean",
+  "kind": "def",
+  "line": 35,
+  "labels": [
+   "ex:quivers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.SingleObj.pathEquivList",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/SingleObj.lean",
+  "kind": "def",
+  "line": 120,
+  "labels": [
+   "ex:words-free-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Star",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Covering.lean",
+  "kind": "abbrev",
+  "line": 62,
+  "labels": [
+   "def:quiver-covering"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.StronglyConnectedComponent",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/ConnectedComponent.lean",
+  "kind": "def",
+  "line": 124,
+  "labels": [
+   "def:strongly-connected"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.StronglyConnectedComponent.eq",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/ConnectedComponent.lean",
+  "kind": "lemma",
+  "line": 141,
+  "labels": [
+   "def:strongly-connected"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Symmetrify",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Symmetric.lean",
+  "kind": "def",
+  "line": 33,
+  "labels": [
+   "def:symmetrification"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Symmetrify.lift",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Symmetric.lean",
+  "kind": "def",
+  "line": 165,
+  "labels": [
+   "prop:symmetrification"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Symmetrify.lift_reverse",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Symmetric.lean",
+  "kind": "theorem",
+  "line": 180,
+  "labels": [
+   "prop:symmetrification"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Symmetrify.lift_spec",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Symmetric.lean",
+  "kind": "theorem",
+  "line": 172,
+  "labels": [
+   "prop:symmetrification"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Symmetrify.lift_unique",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Symmetric.lean",
+  "kind": "theorem",
+  "line": 190,
+  "labels": [
+   "prop:symmetrification"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Symmetrify.of",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Symmetric.lean",
+  "kind": "def",
+  "line": 157,
+  "labels": [
+   "def:symmetrification"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.Total",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Subquiver.lean",
+  "kind": "structure",
+  "line": 58,
+  "labels": [
+   "def:wide-subquiver"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.WeaklyConnectedComponent",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/ConnectedComponent.lean",
+  "kind": "def",
+  "line": 46,
+  "labels": [
+   "def:weakly-connected"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.WeaklyConnectedComponent.eq",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/ConnectedComponent.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "def:weakly-connected"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.arborescenceMk",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Arborescence.lean",
+  "kind": "def",
+  "line": 58,
+  "labels": [
+   "prop:arborescence-height"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.geodesicArborescence",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Arborescence.lean",
+  "kind": "instance",
+  "line": 117,
+  "labels": [
+   "cor:arborescence-reachable",
+   "thm:geodesic-arborescence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.geodesicSubtree",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Arborescence.lean",
+  "kind": "def",
+  "line": 113,
+  "labels": [
+   "thm:geodesic-arborescence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.opposite",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Basic.lean",
+  "kind": "instance",
+  "line": 52,
+  "labels": [
+   "def:quiver"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.root",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Arborescence.lean",
+  "kind": "def",
+  "line": 46,
+  "labels": [
+   "def:arborescence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.shortestPath",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Arborescence.lean",
+  "kind": "def",
+  "line": 105,
+  "labels": [
+   "thm:geodesic-arborescence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.shortest_path_spec",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Arborescence.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "thm:geodesic-arborescence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.stronglyConnectedComponent_singleton_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/ConnectedComponent.lean",
+  "kind": "lemma",
+  "line": 167,
+  "labels": [
+   "prop:strong-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quiver.wideSubquiverEquivSetTotal",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Subquiver.lean",
+  "kind": "def",
+  "line": 67,
+  "labels": [
+   "def:wide-subquiver"
   ],
   "sha256": null,
   "group": 2,
@@ -93001,6 +95955,19 @@
   "line": 158,
   "labels": [
    "lem:minimal-elements-natural-tuples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WideSubquiver",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Quiver/Subquiver.lean",
+  "kind": "def",
+  "line": 28,
+  "labels": [
+   "def:wide-subquiver"
   ],
   "sha256": null,
   "group": 2,

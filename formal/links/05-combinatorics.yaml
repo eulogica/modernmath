@@ -2522,3 +2522,576 @@ thm:matroid-direct-sum:
       The first four declarations are for matroids on pairwise disjoint sets. The last two are the direct
       sum on the disjoint union of arbitrary sets and the statement on finitary matroids for it.
     checked: 2026-12-24
+
+# 41 Quivers and directed graphs
+
+def:quiver:
+  - decl: [Quiver, Quiver.opposite, Quiver.IsThin]
+    match: definition
+    note: >-
+      A quiver is given by a type of vertices and by the type of the arrows from v to w for all vertices v
+      and w. The set of all arrows is Quiver.Total.
+    checked: 2026-12-24
+
+ex:quivers:
+  - decl: Quiver.SingleObj
+    match: related
+    note: >-
+      The declaration is the quiver with one vertex whose arrows are the elements of a type. The
+      underlying quiver of a category is part of the definition of a category in Mathlib.
+    checked: 2026-12-24
+
+def:quiver-morphism:
+  - decl: [Prefunctor, Prefunctor.id, Prefunctor.comp, Prefunctor.comp_assoc, Prefunctor.comp_id, Prefunctor.id_comp]
+    match: definition
+    note: >-
+      A morphism of quivers is called a prefunctor. The last three declarations say that the composition
+      is associative and has the identity morphisms as neutral elements.
+    checked: 2026-12-24
+
+def:wide-subquiver:
+  - decl: [WideSubquiver, Quiver.Total, Quiver.wideSubquiverEquivSetTotal]
+    match: definition
+    note: >-
+      A wide subquiver is given by a set of arrows from v to w for all vertices v and w. The last
+      declaration is the bijection with the subsets of the set of all arrows.
+    checked: 2026-12-24
+
+prop:quiver-push:
+  - decl: [Quiver.Push, Quiver.Push.of, Quiver.Push.lift, Quiver.Push.lift_obj, Quiver.Push.lift_comp, Quiver.Push.lift_unique]
+    match: same
+    note: >-
+      The arrows of the quiver Push are given by an inductive type with one arrow for every arrow of the
+      original quiver. The last three declarations are the existence and the uniqueness of the morphism.
+    checked: 2026-12-24
+
+def:symmetrification:
+  - decl: [Quiver.HasInvolutiveReverse, Quiver.Symmetrify, Quiver.Symmetrify.of, Prefunctor.MapReverse]
+    match: definition
+    note: >-
+      The class HasReverse demands only that every arrow has a reverse arrow, and HasInvolutiveReverse
+      also that the reversal is its own inverse. The arrows of the symmetrification from v to w are the
+      disjoint union of the arrows from v to w and the arrows from w to v.
+    checked: 2026-12-24
+
+prop:symmetrification:
+  - decl: [Quiver.Symmetrify.lift, Quiver.Symmetrify.lift_spec, Quiver.Symmetrify.lift_reverse, Quiver.Symmetrify.lift_unique, Prefunctor.symmetrify]
+    match: same
+    note: >-
+      The first four declarations are the existence and the uniqueness of the morphism, and the last one
+      is the morphism between the symmetrifications.
+    checked: 2026-12-24
+
+def:digraph:
+  - decl: [Digraph, Digraph.IsSubgraph, Digraph.completeDigraph, Digraph.emptyDigraph]
+    match: definition
+    note: >-
+      A digraph is a relation on a type, and loops are allowed.
+    checked: 2026-12-24
+
+prop:digraph-boolean-algebra:
+  - decl: [Digraph.completeAtomicBooleanAlgebra, Digraph.iSup_adj, Digraph.iInf_adj, Digraph.compl_adj, Digraph.completeDigraph_eq_top, Digraph.emptyDigraph_eq_bot]
+    match: same
+    note: >-
+      The first declaration is the structure of a complete atomic Boolean algebra, and the other ones
+      describe the suprema, the infima, the complements, the largest element, and the smallest element.
+      The description of the atoms is clear from the order.
+    checked: 2026-12-24
+
+def:underlying-graphs:
+  - decl: [Digraph.toSimpleGraphInclusive, Digraph.toSimpleGraphStrict]
+    match: definition
+    note: >-
+      The underlying graph is the first declaration, and the strict underlying graph is the second one.
+    checked: 2026-12-24
+
+prop:underlying-graphs:
+  - decl: [Digraph.toSimpleGraphStrict_subgraph_toSimpleGraphInclusive, Digraph.toSimpleGraphInclusive_mono, Digraph.toSimpleGraphStrict_mono, Digraph.toSimpleGraphInclusive_top, Digraph.toSimpleGraphStrict_top, Digraph.toSimpleGraphInclusive_bot, Digraph.toSimpleGraphStrict_bot]
+    match: same
+    note: >-
+      The first declaration is (1), the next two are (2), and the other ones are (3).
+    checked: 2026-12-24
+
+# 42 Paths in quivers and free categories
+
+def:quiver-path:
+  - decl: [Quiver.Path, Quiver.Path.length, Quiver.Path.vertices, Quiver.Path.comp]
+    match: definition
+    note: >-
+      A path is built from the trivial path by adding arrows at the end. The vertices of a path are given
+      as a list.
+    checked: 2026-12-24
+
+prop:quiver-path-composition:
+  - decl: [Quiver.Path.comp_assoc, Quiver.Path.nil_comp, Quiver.Path.comp_nil, Quiver.Path.length_comp, Quiver.Path.comp_inj, Quiver.Path.comp_inj', Quiver.Path.comp_inj_left, Quiver.Path.comp_inj_right, Quiver.Path.comp_eq_nil_iff]
+    match: same
+    note: >-
+      The first four declarations are (1), the next four are (2), and the last one is (3).
+    checked: 2026-12-24
+
+prop:quiver-path-splitting:
+  - decl: [Quiver.Path.exists_eq_comp_and_length_eq_of_lt_length, Quiver.Path.comp_inj', Quiver.Path.exists_eq_comp_and_notMem_tail_of_mem_vertices]
+    match: same
+    note: >-
+      The first declaration is the existence in (1), and the second one gives the uniqueness. The last one
+      is (2).
+    checked: 2026-12-24
+
+prop:quiver-path-boundary:
+  - decl: [Quiver.Path.exists_mem_notMem_hom_path_path_of_notMem_mem, Quiver.Path.exists_notMem_mem_hom_path_path_of_notMem_mem]
+    match: same
+    note: >-
+      The two declarations are the two cases.
+    checked: 2026-12-24
+
+prop:quiver-path-image:
+  - decl: [Prefunctor.mapPath, Prefunctor.mapPath_nil, Prefunctor.mapPath_cons, Prefunctor.mapPath_comp, Prefunctor.mapPath_comp_apply]
+    match: same
+    note: >-
+      The first three declarations define the image of a path arrow by arrow, so it has the same length as
+      the path. The other two are the compatibility with the composition of paths and of morphisms.
+    checked: 2026-12-24
+
+def:free-category:
+  - decl: [CategoryTheory.Paths, CategoryTheory.Paths.categoryPaths, CategoryTheory.Paths.of]
+    match: definition
+    note: >-
+      The second declaration is the structure of a category, and the last one is the morphism from the
+      quiver to the underlying quiver of its free category.
+    checked: 2026-12-24
+
+thm:free-category:
+  - decl: [CategoryTheory.Paths.lift, CategoryTheory.Paths.lift_spec, CategoryTheory.Paths.lift_unique, CategoryTheory.Paths.lift_nil, CategoryTheory.Paths.lift_cons]
+    match: same
+    note: >-
+      The first three declarations are the existence and the uniqueness of the functor. The last two give
+      the formula.
+    checked: 2026-12-24
+
+ex:words-free-category:
+  - decl: Quiver.SingleObj.pathEquivList
+    match: related
+    note: >-
+      The declaration is the bijection between the paths and the lists of elements of X. The list contains
+      the arrows in the reversed order.
+    checked: 2026-12-24
+
+prop:category-quotient-free:
+  - decl: [CategoryTheory.pathComposition, CategoryTheory.pathsHomRel, CategoryTheory.quotientPathsTo, CategoryTheory.toQuotientPaths, CategoryTheory.quotientPathsEquiv]
+    match: same
+    note: >-
+      The first declaration is the functor E, and the second one is the relation. The last declaration
+      says that the functor from the quotient to C is an equivalence of categories with the inverse
+      toQuotientPaths. Both functors are the identity on the objects, so this is an isomorphism.
+    checked: 2026-12-24
+
+def:quiver-path-weight:
+  - decl: [Quiver.Path.weight, Quiver.Path.addWeight]
+    match: definition
+    note: >-
+      The second declaration is the version for a monoid that is written additively.
+    checked: 2026-12-24
+
+prop:quiver-path-weight:
+  - decl: [Quiver.Path.weight_comp, Quiver.Path.weight_pos, Quiver.Path.weight_nonneg]
+    match: general
+    note: >-
+      The first declaration is (1). The other two are (2) for ordered semirings with suitable properties
+      in the place of the real numbers.
+    checked: 2026-12-24
+
+# 43 Connected and strongly connected quivers
+
+def:quiver-reachable:
+  - decl: [Quiver.Reachable, Quiver.Reachable.refl, Quiver.Reachable.trans]
+    match: definition
+    note: >-
+      The last two declarations say that the relation is reflexive and transitive.
+    checked: 2026-12-24
+
+def:weakly-connected:
+  - decl: [Quiver.WeaklyConnectedComponent, Quiver.WeaklyConnectedComponent.eq]
+    match: definition
+    note: >-
+      The second declaration says that two vertices belong to the same weak component if and only if there
+      is a path between them in the symmetrification.
+    checked: 2026-12-24
+
+def:strongly-connected:
+  - decl: [Quiver.IsStronglyConnected, Quiver.StronglyConnectedComponent, Quiver.StronglyConnectedComponent.eq]
+    match: definition
+    note: >-
+      A quiver without vertices is also strongly connected in Mathlib. The last declaration describes the
+      strong components.
+    checked: 2026-12-24
+
+prop:strong-components:
+  - decl: [Quiver.IsStronglyConnected.isStronglyConnected_symmetrify, Quiver.stronglyConnectedComponent_singleton_iff]
+    match: same
+    note: >-
+      The first declaration is (1), where a quiver is weakly connected if its symmetrification is strongly
+      connected. The second one is (2).
+    checked: 2026-12-24
+
+prop:reachable-boundary:
+  - decl: Quiver.Path.exists_mem_notMem_hom_path_path_of_notMem_mem
+    match: partial
+    note: >-
+      The declaration says that a path from a vertex in S to a vertex outside S contains an arrow that
+      leaves S. This is one direction of (1). Mathlib does not contain the other direction.
+    checked: 2026-12-24
+
+prop:strong-positive-length:
+  - decl: [Quiver.IsSStronglyConnected, Quiver.IsStronglyConnected.isSStronglyConnected_of_hom, Quiver.IsSStronglyConnected.isStronglyConnected, Quiver.IsSStronglyConnected.exists_pos_cycle]
+    match: same
+    note: >-
+      The condition (2) is the first declaration. The second one is the implication from (1) to (2), and
+      the last two give the other implication.
+    checked: 2026-12-24
+
+# 44 Arborescences
+
+def:arborescence:
+  - decl: [Quiver.Arborescence, Quiver.root]
+    match: definition
+    note: >-
+      The root is part of the data of an arborescence.
+    checked: 2026-12-24
+
+prop:arborescence-height:
+  - decl: Quiver.arborescenceMk
+    match: same
+    note: >-
+      The declaration constructs the arborescence from the root, the map h, and the three conditions.
+    checked: 2026-12-24
+
+thm:geodesic-arborescence:
+  - decl: [Quiver.RootedConnected, Quiver.shortestPath, Quiver.shortest_path_spec, Quiver.geodesicSubtree, Quiver.geodesicArborescence]
+    match: same
+    note: >-
+      The first declaration is the condition that all vertices are reachable from r. The paths p_v are
+      chosen by the second declaration. The last two are the wide subquiver T and the structure of an
+      arborescence on it with the root r.
+    checked: 2026-12-24
+
+cor:arborescence-reachable:
+  - decl: Quiver.geodesicArborescence
+    match: partial
+    note: >-
+      The declaration is the direction that is not clear from the definition.
+    checked: 2026-12-24
+
+# 45 Coverings of quivers and Schreier graphs
+
+def:quiver-covering:
+  - decl: [Quiver.Star, Quiver.Costar, Prefunctor.star, Prefunctor.costar, Prefunctor.IsCovering]
+    match: definition
+    note: >-
+      The elements of the star of v are pairs of a vertex w and an arrow from v to w.
+    checked: 2026-12-24
+
+prop:covering-composition:
+  - decl: [Prefunctor.IsCovering.map_injective, Prefunctor.IsCovering.comp, Prefunctor.IsCovering.of_comp_right, Prefunctor.IsCovering.of_comp_left]
+    match: same
+    note: >-
+      The declarations are the four parts in the same order.
+    checked: 2026-12-24
+
+thm:covering-path-lifting:
+  - decl: [Prefunctor.pathStar, Prefunctor.pathStar_injective, Prefunctor.pathStar_surjective, Prefunctor.IsCovering.pathStar_bijective]
+    match: same
+    note: >-
+      The first declaration is the map F_v on the paths that begin at v. The other ones are (1), (2), and
+      the last statement.
+    checked: 2026-12-24
+
+prop:covering-reversal:
+  - decl: [Prefunctor.isCovering_of_bijective_star, Prefunctor.isCovering_of_bijective_costar, Prefunctor.IsCovering.symmetrify]
+    match: same
+    note: >-
+      The first two declarations are (1), and the last one is (2).
+    checked: 2026-12-24
+
+def:schreier-graph:
+  - decl: [Quiver.SchreierGraph, Quiver.SchreierGraph.labelling]
+    match: definition
+    note: >-
+      The arrows from x to y are the elements s of S such that the image of s in the group maps x to y.
+      The second declaration is the morphism that gives the labels of the arrows.
+    checked: 2026-12-24
+
+prop:schreier-covering:
+  - decl: Quiver.SchreierGraph.labelling_isCovering
+    match: same
+    note: >-
+      The quiver with one vertex is Quiver.SingleObj S.
+    checked: 2026-12-24
+
+prop:schreier-orbits:
+  - decl: Quiver.SchreierGraph.reachable_iff
+    match: same
+    note: >-
+      The declaration is the first statement, for the reachability in the symmetrification. The second
+      statement is the special case in which the subgroup is the whole group.
+    checked: 2026-12-24
+
+prop:schreier-equivariant:
+  - decl: Quiver.SchreierGraph.map_smul_of_comp_labelling_eq
+    match: partial
+    note: >-
+      The declaration is one direction of (1): a morphism that respects the labels commutes with the
+      action of the elements that belong to S.
+    checked: 2026-12-24
+
+# 46 The digraph of a nonnegative matrix
+
+def:matrix-digraph:
+  - decl: Matrix.toQuiver
+    match: definition
+    note: >-
+      The arrows from i to j are the proofs that the entry in the row i and the column j is positive, so
+      there is at most one.
+    checked: 2026-12-24
+
+thm:matrix-powers-paths:
+  - decl: Matrix.pow_apply_pos_iff_nonempty_path
+    match: general
+    note: >-
+      The entries of the matrix are in an ordered ring in which products of positive elements are
+      positive.
+    checked: 2026-12-24
+
+def:irreducible-matrix:
+  - decl: Matrix.IsIrreducible
+    match: definition
+    note: >-
+      The structure contains the condition that the entries are not negative. The set of the indices can
+      be empty.
+    checked: 2026-12-24
+
+thm:irreducible-matrix-powers:
+  - decl: Matrix.isIrreducible_iff_exists_pow_pos
+    match: general
+    note: >-
+      The entries of the matrix are in an ordered ring in which products of positive elements are
+      positive.
+    checked: 2026-12-24
+
+prop:irreducible-matrix-transpose:
+  - decl: [Matrix.isIrreducible_transpose_iff, Matrix.IsIrreducible.transpose, Matrix.IsIrreducible.exists_pos]
+    match: same
+    note: >-
+      The first two declarations are (1). The last one is (2) for the rows, and the case of the columns
+      follows with (1).
+    checked: 2026-12-24
+
+def:primitive-matrix:
+  - decl: Matrix.IsPrimitive
+    match: definition
+    note: >-
+      The structure contains the condition that the entries are not negative.
+    checked: 2026-12-24
+
+prop:primitive-irreducible:
+  - decl: Matrix.IsPrimitive.isIrreducible
+    match: general
+    note: >-
+      The entries of the matrix are in an ordered ring in which products of positive elements are
+      positive.
+    checked: 2026-12-24
+
+# 47 Multigraphs
+
+def:multigraph:
+  - decl: [Graph, Graph.Inc, Graph.IsLoopAt, Graph.Adj]
+    match: definition
+    note: >-
+      The vertices and the edges are subsets of two types. The ends of the edges are given by the relation
+      IsLink, which says that an edge joins two vertices.
+    checked: 2026-12-24
+
+prop:multigraph-incidence:
+  - decl: Graph.ext_inc
+    match: same
+    note: >-
+      It is not necessary to assume that the sets of edges are equal, because every edge is incident with
+      a vertex.
+    checked: 2026-12-24
+
+ex:multigraphs:
+  - decl: [Graph.noEdge, Graph.banana, Graph.bouquet, Graph.eq_bouquet_iff]
+    match: related
+    note: >-
+      The first three declarations are the multigraphs in (1) and (2). The last one says that a multigraph
+      with exactly one vertex is a bouquet.
+    checked: 2026-12-24
+
+def:submultigraph:
+  - decl: [Graph.IsSubgraph, Graph.IsSpanningSubgraph, Graph.IsInducedSubgraph, Graph.IsClosedSubgraph]
+    match: definition
+    note: >-
+      A closed subgraph is defined as an induced subgraph with the condition of this page.
+    checked: 2026-12-24
+
+prop:submultigraph-compatible:
+  - decl: [Graph.Compatible, Graph.le_iff_compatible_subset_subset, Graph.Compatible.of_le_le, Graph.Compatible.le_iff]
+    match: same
+    note: >-
+      The first declaration is the definition of compatible multigraphs, the second one is (1), and the
+      last two are (2).
+    checked: 2026-12-24
+
+def:multigraph-deletion:
+  - decl: [Graph.restrict, Graph.deleteEdges, Graph.induce, Graph.deleteVerts]
+    match: definition
+    note: >-
+      The declarations are the restriction, the deletion of edges, the induced subgraph, and the deletion
+      of vertices.
+    checked: 2026-12-24
+
+prop:multigraph-deletion:
+  - decl: [Graph.restrict_eq_deleteEdges, Graph.restrict_edgeSet_sdiff_eq_deleteEdges, Graph.restrict_restrict, Graph.deleteEdges_deleteEdges, Graph.restrict_eq_self_iff, Graph.restrict_mono_left, Graph.deleteEdges_mono_left, Graph.restrict_mono_right, Graph.induce_vertexSet, Graph.deleteEdges_empty]
+    match: same
+    note: >-
+      The first two declarations are (1), the next two are (2), the fifth one is (3), the next three are
+      (4), and the last two are (5).
+    checked: 2026-12-24
+
+prop:closed-subgraph:
+  - decl: [Graph.IsClosedSubgraph.mem_tfae_of_isLink, Graph.IsInducedSubgraph.not_isClosedSubgraph_iff_exists_adj]
+    match: same
+    note: >-
+      The first declaration is (1), and the second one is (2) for the negations.
+    checked: 2026-12-24
+
+prop:multigraph-meet:
+  - decl: [Graph.vertexSet_inf, Graph.edgeSet_inf, Graph.inf_isLink, Graph.Compatible.edgeSet_inf]
+    match: same
+    note: >-
+      Mathlib makes the multigraphs a semilattice with infima. This is the statement on the subgraphs of
+      both multigraphs. The declarations describe the infimum.
+    checked: 2026-12-24
+
+def:multigraph-image:
+  - decl: Graph.map
+    match: definition
+    note: >-
+      The map is defined on the whole type that contains the vertices.
+    checked: 2026-12-24
+
+prop:multigraph-image:
+  - decl: [Graph.map_map, Graph.map_id, Graph.map_inc, Graph.map_adj, Graph.IsSubgraph.map, Graph.IsSpanningSubgraph.map]
+    match: same
+    note: >-
+      The first two declarations are (1), the next two are (2), and the last two are (3).
+    checked: 2026-12-24
+
+def:simple-multigraph:
+  - decl: [Graph.Simple, Graph.toSimpleGraph]
+    match: definition
+    note: >-
+      The class Simple extends the class Loopless of the multigraphs without loops.
+    checked: 2026-12-24
+
+prop:simple-multigraph:
+  - decl: [Graph.Loopless.anti, Graph.Simple.anti, Graph.ofSimpleGraph, Graph.toSimpleGraphOfSimpleGraphIso, Graph.IsLink.eq, Graph.toSimpleGraph_mono]
+    match: same
+    note: >-
+      The first two declarations are (1), the next three are (2), and the last one is (3). The fifth
+      declaration says that an edge of a simple multigraph is determined by its ends.
+    checked: 2026-12-24
+
+# 48 Edge cuts and bonds
+
+def:edge-cut:
+  - decl: [Graph.edgeCut, Graph.IsEdgeCut, Graph.IsBridge, Graph.IsBond]
+    match: definition
+    note: >-
+      The set S is not assumed to consist of vertices, but it can always be chosen in this way.
+    checked: 2026-12-24
+
+prop:edge-cut-rules:
+  - decl: [Graph.edgeCut_vertexSet_diff, Graph.edgeCut_symmDiff, Graph.edgeCut_eq_empty_iff]
+    match: same
+    note: >-
+      The declarations are the three parts in the same order.
+    checked: 2026-12-24
+
+prop:edge-cuts-symmetric-difference:
+  - decl: [Graph.IsEdgeCut.symmDiff, Graph.IsEdgeCut.right_of_symmDiff]
+    match: same
+    note: >-
+      The two declarations are (1) and (2).
+    checked: 2026-12-24
+
+prop:edge-cuts-subgraphs:
+  - decl: [Graph.IsSubgraph.edgeCut_eq_inter, Graph.IsEdgeCut.inter_edgeSet_of_le, Graph.IsBridge.anti_of_mem, Graph.IsEdgeCut.of_isClosedSubgraph, Graph.IsBond.of_isClosedSubgraph, Graph.IsClosedSubgraph.isBridge_iff]
+    match: same
+    note: >-
+      The first three declarations are (1), and the other ones are (2).
+    checked: 2026-12-24
+
+prop:bond-bridge:
+  - decl: [Graph.isBond_singleton_iff_isBridge, Graph.IsBond.isBridge_deleteEdges]
+    match: same
+    note: >-
+      The two declarations are (1) and (2).
+    checked: 2026-12-24
+
+# 49 Hypergraphs
+
+def:hypergraph:
+  - decl: [Hypergraph, Hypergraph.Adj, Hypergraph.EAdj, Hypergraph.IsLoop, Hypergraph.IsIsolated]
+    match: definition
+    note: >-
+      The vertices are a subset of a type, and the edges are a set of subsets of it.
+    checked: 2026-12-24
+
+prop:hypergraph-isolated:
+  - decl: [Hypergraph.sUnion_edgeSet_subset_vertexSet, Hypergraph.sUnion_edgeSet_eq_vertexSet_iff_all_vertex_not_isolated]
+    match: same
+    note: >-
+      The two declarations are the two statements.
+    checked: 2026-12-24
+
+def:hypergraph-image:
+  - decl: Hypergraph.image
+    match: definition
+    note: >-
+      The map is defined on the whole type that contains the vertices.
+    checked: 2026-12-24
+
+prop:hypergraph-image:
+  - decl: Hypergraph.image_image
+    match: same
+    note: >-
+      The declaration is the equality of the two hypergraphs.
+    checked: 2026-12-24
+
+def:hypergraph-trivial-complete:
+  - decl: [Hypergraph.IsTrivial, Hypergraph.IsComplete]
+    match: definition
+    note: >-
+      The empty hypergraph is the least element of the type of hypergraphs.
+    checked: 2026-12-24
+
+prop:hypergraph-trivial-complete:
+  - decl: [Hypergraph.trivialOn, Hypergraph.IsTrivial.trivialOn, Hypergraph.completeOn, Hypergraph.IsComplete.completeOn, Hypergraph.IsComplete.isNonempty, Hypergraph.IsComplete.not_isTrivial]
+    match: same
+    note: >-
+      The first four declarations are (1), and the last two are (2).
+    checked: 2026-12-24
+
+def:linear-hypergraph:
+  - decl: Hypergraph.IsLinear
+    match: definition
+    note: >-
+      The definition is the same as here.
+    checked: 2026-12-24
+
+prop:linear-hypergraph:
+  - decl: Hypergraph.IsTrivial.isLinear
+    match: same
+    note: >-
+      The statement is the same as here.
+    checked: 2026-12-24

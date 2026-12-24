@@ -146,7 +146,7 @@ its results, reproduced from the paper in which they appear.
 [Combinatorics](#sec-about-combinatorics) treats questions of
 counting, with the inclusion–exclusion principle, the Stirling, Bell, and
 Catalan numbers, and the partitions of integers; matroids; graphs, with their paths, trees, colourings, and matchings, and
-with extremal graph theory from Turán's theorem to Szemerédi's regularity lemma;
+with extremal graph theory from Turán's theorem to Szemerédi's regularity lemma; quivers, multigraphs, and hypergraphs;
 Kőnig's infinity lemma, by which an infinite connected graph whose vertices have
 finitely many neighbours contains an infinite path; the theorems of Hindman, of
 Hales and Jewett, and of Hall; and extremal set theory. Its introduction also lists

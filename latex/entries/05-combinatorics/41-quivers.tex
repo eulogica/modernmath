@@ -1,0 +1,181 @@
+\section{Quivers and directed graphs}\label{sec:quivers}
+
+A quiver consists of vertices and of arrows between them. Several arrows may have the same source and the same target, and an arrow may
+begin and end at the same vertex. A directed graph in which there is at most one arrow from one vertex to another is the same as a binary
+relation on the set of its vertices. This page contains the definitions of these notions, morphisms of quivers, the quiver that arises
+when every arrow gets a reverse arrow, and the Boolean algebra of all directed graphs on a set.
+
+This page contains the following statements.
+\begin{itemize}
+\item Definition~\ref{def:quiver}: quivers.
+\item Example~\ref{ex:quivers}: quivers from sets, categories, and graphs.
+\item Definition~\ref{def:quiver-morphism}: morphisms of quivers.
+\item Definition~\ref{def:wide-subquiver}: wide subquivers.
+\item Proposition~\ref{prop:quiver-push}: changing the vertices of a quiver along a map.
+\item Definition~\ref{def:symmetrification}: reversals and the symmetrification of a quiver.
+\item Proposition~\ref{prop:symmetrification}: the universal property of the symmetrification.
+\item Definition~\ref{def:digraph}: digraphs.
+\item Proposition~\ref{prop:digraph-boolean-algebra}: the Boolean algebra of the digraphs on a set.
+\item Definition~\ref{def:underlying-graphs}: the two underlying graphs of a digraph.
+\item Proposition~\ref{prop:underlying-graphs}: their basic properties.
+\end{itemize}
+
+Graphs without further explanation are the undirected graphs without loops and multiple edges of Definition~\ref{def:graph}.
+
+\begin{definition}[Quiver]\label{def:quiver}
+\origin{\cite[Section~1.1]{Gabriel1972}; \cite[Section~II.7]{MacLane1998}; \cite[Section~1.10]{Diestel2025}}
+A \emph{quiver} $Q$ consists of a set $V(Q)$ of \emph{vertices}, a set $A(Q)$ of \emph{arrows}, and two maps $s,t\colon A(Q)\to V(Q)$. The
+vertex $s(a)$ is the \emph{source} of the arrow $a$, and $t(a)$ is its \emph{target}. We write $a\colon v\to w$ if $s(a)=v$ and $t(a)=w$,
+and $Q(v,w)$ for the set of all arrows from $v$ to $w$. An arrow $a$ with $s(a)=t(a)$ is a \emph{loop}.
+
+The quiver $Q$ is \emph{thin} if for all vertices $v$ and $w$ there is at most one arrow from $v$ to $w$. The \emph{opposite quiver}
+$Q^{\mathrm{op}}$ has the same vertices and the same arrows as $Q$, but the source of $a$ in $Q^{\mathrm{op}}$ is $t(a)$ and its target is
+$s(a)$. The quiver $Q$ is \emph{finite} if $V(Q)$ and $A(Q)$ are finite sets.
+\end{definition}
+
+\begin{example}[Quivers from sets, categories, and graphs]\label{ex:quivers}
+\uses{def:quiver, def:category, def:graph}
+\begin{enumerate}
+\item Every set $X$ gives a quiver with only one vertex $*$ whose arrows are the elements of $X$. All arrows are loops.
+\item Every small category $\mathcal C$ has an \emph{underlying quiver}. Its vertices are the objects of $\mathcal C$, and its arrows are
+  the morphisms of $\mathcal C$. The composition and the identities are forgotten.
+\item Every graph $G$ gives a thin quiver with the vertex set $V(G)$ and with one arrow from $v$ to $w$ whenever $v$ and $w$ are adjacent.
+  So every edge of $G$ gives two arrows.
+\end{enumerate}
+\end{example}
+
+\begin{definition}[Morphism of quivers]\label{def:quiver-morphism}
+\uses{def:quiver}
+\origin{\cite[Section~II.7]{MacLane1998}}
+Let $Q$ and $R$ be quivers. A \emph{morphism} $F\colon Q\to R$ consists of a map $V(Q)\to V(R)$ and a map $A(Q)\to A(R)$, both denoted by
+$F$, such that $F(a)$ is an arrow from $F(v)$ to $F(w)$ for every arrow $a\colon v\to w$ of $Q$. The composition of two morphisms and the
+identity morphism of a quiver are defined by the composition of maps and by identity maps. An \emph{isomorphism} is a morphism that has an
+inverse morphism.
+\end{definition}
+
+The composition is associative, and the identity morphisms are neutral for it. So quivers and their morphisms form a category. A morphism
+is an isomorphism if and only if both maps are bijective. Every functor between small categories is a morphism between the underlying
+quivers.
+
+\begin{definition}[Wide subquiver]\label{def:wide-subquiver}
+\uses{def:quiver}
+A \emph{wide subquiver} of a quiver $Q$ is a quiver whose vertices are all the vertices of $Q$, whose arrows form a subset of $A(Q)$, and
+whose arrows have the same source and the same target as in $Q$. So the wide subquivers of $Q$ correspond to the subsets of $A(Q)$.
+\end{definition}
+
+\begin{proposition}[Change of vertices]\label{prop:quiver-push}
+\uses{def:quiver-morphism}
+Let $Q$ be a quiver, let $W$ be a set, and let $\sigma\colon V(Q)\to W$ be a map. Let $\sigma_*Q$ be the quiver with the vertex set $W$
+and the arrow set $A(Q)$ in which an arrow $a$ has the source $\sigma(s(a))$ and the target $\sigma(t(a))$. The map $\sigma$ and the
+identity map of $A(Q)$ form a morphism $\iota\colon Q\to\sigma_*Q$. It has the following property. Let $F\colon Q\to R$ be a morphism of
+quivers and let $\tau\colon W\to V(R)$ be a map such that $F(v)=\tau(\sigma(v))$ for all $v\in V(Q)$. Then there is exactly one morphism
+$G\colon\sigma_*Q\to R$ that is equal to $\tau$ on the vertices and satisfies $G\circ\iota=F$.
+\end{proposition}
+
+\begin{proof}
+Since $\iota$ is the identity on the arrows, the condition $G\circ\iota=F$ means that $G(a)=F(a)$ for all $a\in A(Q)$. So $G$ is
+determined by $\tau$ and $F$. Conversely, let $G$ be the pair of the map $\tau$ and the map $a\mapsto F(a)$. The arrow $F(a)$ goes from
+$F(s(a))=\tau(\sigma(s(a)))$ to $F(t(a))=\tau(\sigma(t(a)))$, so $G$ is a morphism.
+\end{proof}
+
+For example, if $W$ has only one element, then $\sigma_*Q$ is the quiver of the set $A(Q)$ in Example~\ref{ex:quivers}.
+
+\begin{definition}[Reversal, symmetrification]\label{def:symmetrification}
+\uses{def:quiver-morphism}
+A \emph{reversal} on a quiver $Q$ is a map $a\mapsto\bar a$ from $A(Q)$ to itself such that $\bar a\colon w\to v$ for every arrow
+$a\colon v\to w$ and such that $\bar{\bar a}=a$ for every arrow $a$. A morphism $F\colon Q\to R$ between quivers with reversals
+\emph{respects} the reversals if $F(\bar a)=\overline{F(a)}$ for all arrows $a$ of $Q$.
+
+Let $Q$ be a quiver. The \emph{symmetrification} $Q^{\pm}$ of $Q$ is the quiver with the vertex set $V(Q)$ that has two arrows
+$a^+\colon v\to w$ and $a^-\colon w\to v$ for every arrow $a\colon v\to w$ of $Q$. It has the reversal that exchanges $a^+$ and $a^-$. The
+identity map of $V(Q)$ and the map $a\mapsto a^+$ form a morphism from $Q$ to $Q^{\pm}$.
+\end{definition}
+
+The graphs of Definition~\ref{def:serre-graph} are the quivers with a reversal such that $\bar a\neq a$ for all arrows $a$. The
+symmetrification of every quiver has this property.
+
+\begin{proposition}[Universal property of the symmetrification]\label{prop:symmetrification}
+\uses{def:symmetrification}
+Let $F\colon Q\to R$ be a morphism of quivers, and suppose that $R$ has a reversal. Then there is exactly one morphism
+$\widehat F\colon Q^{\pm}\to R$ that respects the reversals and satisfies $\widehat F(a^+)=F(a)$ for all arrows $a$ of $Q$ and
+$\widehat F(v)=F(v)$ for all vertices $v$. In particular, every morphism $F\colon Q\to R$ of quivers gives a morphism
+$F^{\pm}\colon Q^{\pm}\to R^{\pm}$ that respects the reversals and satisfies $F^{\pm}(a^+)=F(a)^+$ and $F^{\pm}(a^-)=F(a)^-$.
+\end{proposition}
+
+\begin{proof}
+A morphism with these properties satisfies $\widehat F(a^-)=\widehat F(\overline{a^+})=\overline{F(a)}$, so it is unique. Conversely, let
+$\widehat F$ be equal to $F$ on the vertices, and let $\widehat F(a^+)=F(a)$ and $\widehat F(a^-)=\overline{F(a)}$. If $a\colon v\to w$,
+then $\overline{F(a)}$ is an arrow from $F(w)$ to $F(v)$, so $\widehat F$ is a morphism. It respects the reversals because
+$\overline{\overline{F(a)}}=F(a)$. The last part is the case of the composition of $F$ with the morphism from $R$ to $R^{\pm}$.
+\end{proof}
+
+\begin{definition}[Digraph]\label{def:digraph}
+\uses{def:quiver}
+\origin{\cite[Section~1.2]{BangJensenGutin2002} for finite digraphs without loops}
+A \emph{digraph} $D$ on a set $V$ is a binary relation on $V$. The elements of $V$ are the \emph{vertices} of $D$, and we write $v\to w$
+if the pair $(v,w)$ belongs to the relation. We identify $D$ with the thin quiver with the vertex set $V$ that has one arrow from $v$ to
+$w$ whenever $v\to w$. If $D$ and $E$ are digraphs on $V$, then we write $D\leq E$ if $v\to w$ in $D$ implies $v\to w$ in $E$. The
+\emph{complete digraph} on $V$ is the relation that contains all pairs, and the \emph{empty digraph} is the relation that contains no
+pair.
+\end{definition}
+
+In this way, digraphs on $V$ are the same as thin quivers with the vertex set $V$ up to the names of the arrows. Often a digraph is not
+allowed to have loops. A digraph without loops is a relation such that $v\to v$ holds for no vertex $v$.
+
+\begin{proposition}[The Boolean algebra of digraphs]\label{prop:digraph-boolean-algebra}
+\uses{def:digraph, def:lattice}
+The set of all digraphs on a set $V$ with the order $\leq$ is a complete atomic Boolean algebra. Its largest element is the complete
+digraph, and its smallest element is the empty digraph. For a family $(D_i)_{i\in I}$ of digraphs on $V$ we have $v\to w$ in the supremum
+if and only if $v\to w$ in $D_i$ for some $i\in I$, and $v\to w$ in the infimum if and only if $v\to w$ in $D_i$ for all $i\in I$. In the
+complement of $D$ we have $v\to w$ if and only if this does not hold in $D$. The atoms are the digraphs with exactly one arrow.
+\end{proposition}
+
+\begin{proof}
+A digraph on $V$ is a subset of $V\times V$, and $\leq$ is the inclusion of subsets. So the ordered set of the digraphs on $V$ is the
+power set of $V\times V$. The power set of every set is a complete atomic Boolean algebra whose suprema, infima, and complements are
+unions, intersections, and complements of sets, and whose atoms are the sets with one element.
+\end{proof}
+
+\begin{definition}[Underlying graphs of a digraph]\label{def:underlying-graphs}
+\uses{def:digraph, def:graph}
+Let $D$ be a digraph on $V$. The \emph{underlying graph} $G(D)$ is the graph on $V$ in which two different vertices $v$ and $w$ are
+adjacent if $v\to w$ or $w\to v$. The \emph{strict underlying graph} $G_{\mathrm s}(D)$ is the graph on $V$ in which two different
+vertices $v$ and $w$ are adjacent if $v\to w$ and $w\to v$.
+\end{definition}
+
+For every graph $G$, the digraph with $v\to w$ whenever $v$ and $w$ are adjacent in $G$ has both underlying graphs equal to $G$. An
+\emph{orientation} of $G$ is a digraph $D$ without loops such that $G(D)=G$ and $G_{\mathrm s}(D)$ has no edges.
+
+\begin{proposition}[Properties of the underlying graphs]\label{prop:underlying-graphs}
+\uses{def:underlying-graphs, def:subgraph}
+Let $D$ and $E$ be digraphs on $V$.
+\begin{enumerate}
+\item The graph $G_{\mathrm s}(D)$ is a subgraph of $G(D)$.
+\item If $D\leq E$, then $G(D)$ is a subgraph of $G(E)$, and $G_{\mathrm s}(D)$ is a subgraph of $G_{\mathrm s}(E)$.
+\item If $D$ is the complete digraph, then in both graphs any two different vertices are adjacent. If $D$ is the empty digraph, then both
+  graphs have no edges.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+All statements follow directly from the definitions. For (1), if $v\to w$ and $w\to v$, then in particular $v\to w$.
+\end{proof}
+
+\history
+
+The word \emph{quiver} goes back to a paper of Gabriel of 1972 on linear representations. He proposes the German word \emph{Köcher} and
+avoids the word \emph{graph}, because too many related notions are already attached to it \cite[Section~1.1]{Gabriel1972}. The paper
+classifies the quivers that have only finitely many isomorphism classes of indecomposable linear representations. Mac Lane calls the same
+objects directed graphs, diagram schemes, or precategories \cite[Section~II.7]{MacLane1998}, and they are the directed graphs in the book
+of Diestel \cite[Section~1.10]{Diestel2025}. In the book of Bang-Jensen and Gutin a digraph is finite and has no loops, and directed
+graphs with loops and parallel arrows are called directed pseudographs \cite[Section~1.2]{BangJensenGutin2002}.
+
+% formalisation-note
+
+The results of this page are formalised in Mathlib in the folder \texttt{Mathlib/Combinatorics}. Quivers, their morphisms, and wide
+subquivers are in \texttt{Quiver/Basic.lean} and \texttt{Quiver/Prefunctor.lean} by David Wärn and Kim Morrison and in
+\texttt{Quiver/Subquiver.lean} by David Wärn. The change of vertices is in \texttt{Quiver/Push.lean} by Rémi Bottinelli, the
+symmetrification in \texttt{Quiver/Symmetric.lean} by David Wärn, Antoine Labelle, and Rémi Bottinelli, and the quivers with one vertex in
+\texttt{Quiver/SingleObj.lean} by Antoine Labelle. Digraphs are in \texttt{Digraph/Basic.lean} by Kyle Miller, Jack Cheverton, and Jeremy
+Tan, and their underlying graphs in \texttt{Digraph/Orientation.lean} by Rida Hamadani. A quiver is given there by the types of arrows
+from one vertex to another, and a morphism of quivers is called a prefunctor.

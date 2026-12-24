@@ -1,5 +1,5 @@
 ---
-description: "Combinatorics, the area 05-XX of MSC2020 in ModernMath, with double counting, inclusion–exclusion, derangements, Stirling, Bell, Catalan, and Schröder numbers, compositions and partitions of integers, matroids, graphs, their degrees, paths, cycles, and connectedness, Eulerian trails, trees, distances in graphs, cliques, colourings, matchings, Tutte's theorem, extremal graph theory, Turán's theorem, Szemerédi's regularity lemma, Kőnig's infinity lemma, Hindman's theorem, the Hales–Jewett theorem, Hall's marriage theorem, the pigeonhole principle, and extremal set theory."
+description: "Combinatorics, the area 05-XX of MSC2020 in ModernMath, with double counting, inclusion–exclusion, derangements, Stirling, Bell, Catalan, and Schröder numbers, compositions and partitions of integers, matroids, graphs, their degrees, paths, cycles, and connectedness, Eulerian trails, trees, distances in graphs, cliques, colourings, matchings, Tutte's theorem, extremal graph theory, Turán's theorem, Szemerédi's regularity lemma, quivers, directed graphs, multigraphs, hypergraphs, Kőnig's infinity lemma, Hindman's theorem, the Hales–Jewett theorem, Hall's marriage theorem, the pigeonhole principle, and extremal set theory."
 ---
 
 (sec-about-combinatorics)=
@@ -12,7 +12,7 @@ Mathematics Subject Classification. Its pages treat, in the sub-area 05Axx Enume
 sets, [Catalan numbers](#sec-catalan-numbers) with binary trees and Dyck words,
 [Schröder numbers](#sec-schroeder-numbers), [compositions of integers](#sec-integer-compositions),
 [partitions of integers](#sec-integer-partitions) with Euler's theorem and Glaisher's theorem, and
-[Euler's pentagonal number theorem](#sec-pentagonal-number-theorem);; in the sub-area 05Bxx Designs and configurations,
+[Euler's pentagonal number theorem](#sec-pentagonal-number-theorem); in the sub-area 05Bxx Designs and configurations,
 [matroids](#sec-matroids) on finite and infinite sets, their [duality and minors](#sec-matroid-duality-minors),
 [closures and flats](#sec-matroid-closure), [circuits](#sec-matroid-circuits), the [rank function](#sec-matroid-rank), and
 [loops, preimages, and direct sums](#sec-matroid-loops-sums); in the sub-area 05Cxx Graph theory,
@@ -24,8 +24,12 @@ sets, [Catalan numbers](#sec-catalan-numbers) with binary trees and Dyck words,
 [colourings of graphs](#sec-graph-colourings), [matchings](#sec-matchings-and-tutte-theorem) with Tutte's theorem,
 extremal graph theory with [Turán's theorem](#sec-turan-theorem), the
 [Andrásfai–Erdős–Sós theorem](#sec-andrasfai-erdos-sos-theorem), the [Erdős–Stone theorem](#sec-erdos-stone-theorem), the
-[Zarankiewicz problem](#sec-zarankiewicz-problem), [Szemerédi's regularity lemma](#sec-szemeredi-regularity-lemma), and the
-[triangle removal lemma](#sec-triangle-removal-lemma), and
+[Zarankiewicz problem](#sec-zarankiewicz-problem), [Szemerédi's regularity lemma](#sec-szemeredi-regularity-lemma), the
+[triangle removal lemma](#sec-triangle-removal-lemma), [quivers and directed graphs](#sec-quivers), their
+[paths and free categories](#sec-paths-in-quivers), [connected and strongly connected quivers](#sec-connected-quivers),
+[arborescences](#sec-arborescences), [coverings of quivers and Schreier graphs](#sec-coverings-of-quivers), the
+[digraphs of nonnegative matrices](#sec-digraphs-of-matrices), [multigraphs](#sec-multigraphs),
+[edge cuts and bonds](#sec-edge-cuts-and-bonds), [hypergraphs](#sec-hypergraphs), and
 [Kőnig's infinity lemma](#sec-koenig-infinity-lemma) for graphs, ordered
 sets, trees, and sequences of finite sets; and, in the sub-area 05Dxx Extremal combinatorics,
 [Hindman's theorem](#sec-hindman-theorem) on finite sums and products,
@@ -41,7 +45,7 @@ principle and the De Bruijn–Erdős theorem on colourings of infinite graphs, t
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/05-XX/) shows the area
-with its sub-areas and subjects. The graphs with loops and multiple edges and the trees on which groups act are treated in
+with its sub-areas and subjects. The graphs in which every edge has an inverse edge and the trees on which groups act are treated in
 [groups acting on trees](#sec-groups-acting-on-trees), in the area of group theory, and trees of
 finite sequences in [sequence spaces](#sec-sequence-spaces), in the area of general topology. The
 [Möbius function of a partially ordered set](#sec-incidence-algebras), which generalises the principle of
@@ -85,6 +89,11 @@ every graph from it in 1966 {cite:p}`ErdosSimonovits1966`. The regularity lemma 
 theorem on arithmetic progressions (Section 7.7 of {cite}`Diestel2025`). More is said on the pages about
 [Turán's theorem](#sec-turan-theorem), the [Erdős–Stone theorem](#sec-erdos-stone-theorem), and
 [Szemerédi's regularity lemma](#sec-szemeredi-regularity-lemma).
+
+Quivers got their name from Gabriel in 1972, in a paper on linear representations (Section 1.1 of {cite}`Gabriel1972`), and coverings of
+graphs were used by Stallings in 1983 for the study of free groups {cite:p}`Stallings1983`. The word hypergraph was suggested by Berge in
+1966 (Chapter 7, Section 1.1 of {cite}`HandbookCombinatorics1995`). More is said on the pages about [quivers](#sec-quivers),
+[coverings of quivers](#sec-coverings-of-quivers), and [hypergraphs](#sec-hypergraphs).
 
 Infinite graphs were introduced by Dénes Kőnig in 1916, in a paper on graphs and their
 applications to determinants and to set theory {cite:p}`Koenig1916`. The infinity lemma, which
