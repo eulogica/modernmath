@@ -132,8 +132,8 @@ Ceti. Where it is not, a renamed roadmap would propose the same results twice.
 
 - `BanachAlgebras`: the same subject, so not to be renamed. Mathlib supplies eight of the
   ten statements. The other two, on the maximal ideal space and the Gelfand transform, have
-  `partial` links for the unital case. The non-unital case is a target of Tau Ceti's own
-  `BanachAlgebras` (§3.1). *To close:* link the two statements once Tau Ceti proves them.
+  only `partial` links. Their non-unital case is a target of Tau Ceti's own `BanachAlgebras`
+  (§3.1). *To close:* link the two statements once Tau Ceti proves them.
   The exporter then leaves the entry out. Until then every export that contains it reports
   the name, the Polish trial with `--with-dependencies --strict` included.
 - `LocallyCompactAbelianGroups` is the default name of the sub-area 22Bxx, which exports
@@ -145,18 +145,22 @@ Ceti. Where it is not, a renamed roadmap would propose the same results twice.
   - `CategoriesAbelianGroups`: new in part. Tau Ceti's roadmap does not treat these groups
     as quasi-abelian categories, but its §1.6 (duality of exact sequences) and §2.3
     (injectivity and projectivity) overlap the entry.
-  - `CircleGroup`: not compared with Tau Ceti. Nine of its ten statements have links to
-    Mathlib, all but one of them `partial`.
+  - `CircleGroup`: not compared statement by statement. Nine of its ten statements have
+    links to Mathlib, all but one of them `partial`. That an element of infinite order
+    generates a dense subgroup (`thm:circle-dense-subgroups`) is a case of Kronecker's
+    theorem, a target of Tau Ceti's `LocallyCompactAbelianGroups` (§3.3).
 
-  *To close:* give 22Bxx a name of its own, in the table `NAME` or with `--name`, when one
-  of the last two entries is proposed.
+  *To close:* when one of the last two entries is proposed, propose it as a sub-roadmap of
+  Tau Ceti's `LocallyCompactAbelianGroups`, or give 22Bxx a name of its own, in the table
+  `NAME` or with `--name`. Tau Ceti uses neither entry's name.
 - `InfinitaryLogic`: a different subject, so to be renamed. Tau Ceti's completed roadmap of
   that name is on Scott analysis. Its other roadmaps have part of the entry as targets:
   the invariant Borel classes and the embedding of Borel S∞-spaces
   (`CountableStructureSpaces` and its Part II, §4.2), and fragments
-  (`InfinitaryModelExistence`, §1.2, which defines them differently from Gao). No roadmap
-  was found on the topology of a fragment, atomic models, the Miller–Suzuki theorem or
-  the characterisation of smooth isomorphism. *To close:* name the entry after these. The
+  (`InfinitaryModelExistence`, §1.2, which defines them differently from Gao, and which the
+  entry's roadmap should cite). No roadmap was found on the topology of a fragment, atomic
+  models, the Miller–Suzuki theorem or the characterisation of smooth isomorphism. *To
+  close:* give the entry another name. `InvariantBorelClasses`, from its title, is free. The
   exporter takes an entry's name from its file, and has no table for entries as `NAME` is
   for sub-areas.
 
