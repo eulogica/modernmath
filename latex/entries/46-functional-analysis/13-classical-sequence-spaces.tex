@@ -2,16 +2,28 @@
 
 A classical sequence space is a normed space whose elements are scalar
 sequences. In $c_0$ the terms tend to zero, in $\ell^p$ ($1\leq p<\infty$)
-their absolute
-$p$th powers have a finite sum, and in $\ell^\infty$ the terms are bounded
-(Example~\ref{ex:sequence-spaces}). These are examples of Banach spaces (Page~\ref{sec:normed-spaces}).
+the sum of their absolute $p$th powers is finite, and in $\ell^\infty$ the
+terms are bounded (Example~\ref{ex:sequence-spaces}). These are examples of Banach
+spaces (Page~\ref{sec:normed-spaces}).
 
-The spaces $c_0$ and $\ell^p$, $1\leq p<\infty$, are the simplest
-infinite-dimensional Banach spaces, and the techniques of
-Page~\ref{sec:schauder-bases} determine their subspaces and complemented
-subspaces quite precisely. This page collects these results, together with
-the special properties of $\ell^1$ and $\ell^\infty$ and the theorems on the
-complementation of $c_0$ in $\ell^\infty$ and in separable spaces.
+For example, the sequence $(1,0,0,\dots)$ belongs to all these spaces, but
+$(1,1,1,\dots)$ belongs to $\ell^\infty$, not to $c_0$ or any $\ell^p$
+with $p<\infty$. The different conditions on the sequences lead to different
+structures of the spaces.
+
+The spaces $c_0$ and $\ell^p$, $1\leq p<\infty$, are basic infinite-dimensional
+Banach spaces, and the techniques of Page~\ref{sec:schauder-bases} determine their
+subspaces and complemented subspaces quite precisely.
+
+This page contains:
+
+\begin{itemize}
+\item Proposition~\ref{prop:sequence-space-subspaces}, Theorem~\ref{thm:pitt}: subspaces and Pitt's theorem;
+\item Definition~\ref{def:prime-space}, Theorem~\ref{thm:pelczynski-decomposition}, Theorem~\ref{thm:pelczynski-prime}: prime spaces and the decomposition method;
+\item Proposition~\ref{prop:ell1}, Proposition~\ref{prop:ell-infinity-injective}: special properties of $\ell^1$ and $\ell^\infty$;
+\item Theorem~\ref{thm:phillips-sobczyk}, Theorem~\ref{thm:sobczyk}: complementation of $c_0$;
+\item Remark~\ref{rem:complemented-subspace-problem}: the complemented subspace problem.
+\end{itemize}
 
 \begin{proposition}\label{prop:sequence-space-subspaces}
 \uses{def:basic-sequence, ex:schauder-bases, def:complemented-subspace}
