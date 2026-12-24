@@ -89,7 +89,7 @@ Let $X$ be a Banach space, $a$ a bounded bilinear form on $X$, $\ell\in X^*$, an
 
 (2) Let $w=(1-t)u+tv$. Then $(1-t)a(u,u)+ta(v,v)-a(w,w)=t(1-t)\bigl(a(u,u)-a(u,v)-a(v,u)+a(v,v)\bigr)=t(1-t)\,a(u-v,u-v)$, and $\ell(w)=(1-t)\ell(u)+t\ell(v)$. The claims on convexity follow, and $J$ is weakly lower semicontinuous on $S$ by {prf:ref}`thm-convex-weakly-lsc`.
 
-(3) Let $u\in S$ be fixed. By the first formula in the proof of (1), for $v\in S$ and $w=v-u$ we have $J(v)\ge J(u)-(\|a\|\,\|u\|+\|\ell\|)\|w\|+\frac\alpha2\|w\|^2$. The right-hand side tends to $\infty$ with $\|v\|$.
+(3) Let $u\in S$ be fixed. By the first formula in the proof of (1), for $v\in S$ and $w=v-u$ we have $J(v)\ge J(u)-(\|a\|\,\|u\|+\|\ell\|)\|w\|+\frac\alpha2\|w\|^2$. The right-hand side tends to $\infty$ with $\|v\|$, so $J$ is coercive on $S$ ({prf:ref}`prop-coercive-criteria`).
 :::
 
 :::{prf:theorem} Minima of quadratic functionals on convex sets
