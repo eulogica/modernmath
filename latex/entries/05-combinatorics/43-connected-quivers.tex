@@ -1,0 +1,146 @@
+\section{Connected and strongly connected quivers}\label{sec:connected-quivers}
+
+There are two ways in which a quiver can be connected. It is weakly connected if every vertex can be reached from every other one when the
+arrows may be used in both directions. It is strongly connected if this is possible with the arrows in their own direction. This page
+contains the two notions, the components that belong to them, and a characterisation of strongly connected quivers by the arrows that
+leave sets of vertices.
+
+This page contains the following statements.
+\begin{itemize}
+\item Definition~\ref{def:quiver-reachable}: reachable vertices.
+\item Definition~\ref{def:weakly-connected}: weakly connected quivers and weak components.
+\item Definition~\ref{def:strongly-connected}: strongly connected quivers and strong components.
+\item Proposition~\ref{prop:strong-components}: basic properties of the strong components.
+\item Proposition~\ref{prop:reachable-boundary}: reachability and the arrows that leave a set of vertices.
+\item Proposition~\ref{prop:strong-positive-length}: paths of positive length.
+\item Proposition~\ref{prop:condensation}: the order on the strong components.
+\item Example~\ref{ex:connected-quivers}: directed lines and directed cycles.
+\end{itemize}
+
+\begin{definition}[Reachable vertex]\label{def:quiver-reachable}
+\uses{def:quiver-path}
+\origin{\cite[Section~1.5]{BangJensenGutin2002} for finite digraphs}
+Let $v$ and $w$ be vertices of a quiver. The vertex $w$ is \emph{reachable} from $v$ if there is a path from $v$ to $w$. By the trivial
+paths and the composition of paths this relation is reflexive and transitive.
+\end{definition}
+
+\begin{definition}[Weakly connected quiver]\label{def:weakly-connected}
+\uses{def:quiver-reachable, def:symmetrification}
+Let $Q$ be a quiver. In the symmetrification $Q^{\pm}$ the relation that $w$ is reachable from $v$ is an equivalence relation on $V(Q)$,
+because every path can be reversed: if $a_1,\dots,a_n$ are the arrows of a path from $v$ to $w$ in $Q^{\pm}$, then
+$\bar a_n,\dots,\bar a_1$ are the arrows of a path from $w$ to $v$. The equivalence classes are the \emph{weak components} of $Q$. The
+quiver $Q$ is \emph{weakly connected} if it has exactly one weak component.
+\end{definition}
+
+For a digraph $D$, two vertices belong to the same weak component if and only if they are joined in the underlying graph $G(D)$ of
+Definition~\ref{def:underlying-graphs}. So $D$ is weakly connected if and only if $G(D)$ is connected in the sense of
+Definition~\ref{def:connected-graph}.
+
+\begin{definition}[Strongly connected quiver]\label{def:strongly-connected}
+\uses{def:quiver-reachable}
+\origin{\cite[Section~1.5]{BangJensenGutin2002}; \cite[Chapter~2, Section~2.1]{HandbookCombinatorics1995}, both for finite digraphs}
+Let $Q$ be a quiver. Two vertices $v$ and $w$ are \emph{strongly connected} if $w$ is reachable from $v$ and $v$ is reachable from $w$.
+This is an equivalence relation on $V(Q)$. Its classes are the \emph{strong components} of $Q$. The quiver $Q$ is \emph{strongly
+connected} if it has exactly one strong component, that is, if $V(Q)\neq\emptyset$ and every vertex is reachable from every vertex.
+\end{definition}
+
+\begin{proposition}[Properties of strong components]\label{prop:strong-components}
+\uses{def:strongly-connected, def:weakly-connected}
+Let $Q$ be a quiver.
+\begin{enumerate}
+\item If $Q$ is strongly connected, then it is weakly connected.
+\item Let $v$ be a vertex. The set $\{v\}$ is a strong component if and only if there is no vertex $w\neq v$ such that $w$ is reachable
+  from $v$ and $v$ is reachable from $w$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) A path in $Q$ is also a path in $Q^{\pm}$. (2) The strong component of $v$ consists of all vertices $w$ such that $w$ is reachable
+from $v$ and $v$ is reachable from $w$.
+\end{proof}
+
+In the same way, every strong component is contained in a weak component. If $v$ and $w$ belong to the same strong component $C$, then all
+vertices of every path from $v$ to $w$ belong to $C$: such a vertex $u$ is reachable from $v$, and $v$ is reachable from $u$ by a path
+that first goes to $w$.
+
+\begin{proposition}[Arrows that leave a set]\label{prop:reachable-boundary}
+\uses{def:quiver-reachable, def:strongly-connected}
+\origin{\cite[Chapter~2, Proposition~2.2]{HandbookCombinatorics1995} for the first part; \cite[Section~1.5]{BangJensenGutin2002} for the second part, both for finite digraphs}
+Let $Q$ be a quiver. An arrow $a\colon x\to y$ \emph{leaves} a set $S$ of vertices if $x\in S$ and $y\notin S$.
+\begin{enumerate}
+\item A vertex $w$ is reachable from a vertex $v$ if and only if for every set $S\subseteq V(Q)$ with $v\in S$ and $w\notin S$ there is an
+  arrow that leaves $S$.
+\item If $V(Q)\neq\emptyset$, then $Q$ is strongly connected if and only if for every set $S$ with $\emptyset\neq S\neq V(Q)$ there is an
+  arrow that leaves $S$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:quiver-path-boundary}
+(1) If there is a path from $v$ to $w$, then it contains an arrow that leaves $S$ by Proposition~\ref{prop:quiver-path-boundary}.
+Conversely, let $S$ be the set of all vertices that are reachable from $v$. If $x\in S$ and $a\colon x\to y$ is an arrow, then $y\in S$.
+So no arrow leaves $S$. Since $v\in S$, the condition gives $w\in S$.
+
+(2) A set $S$ with $\emptyset\neq S\neq V(Q)$ contains a vertex $v$ and does not contain some vertex $w$. So the condition in (2) says
+that the condition in (1) holds for all vertices $v$ and $w$ with $v\neq w$.
+\end{proof}
+
+This is the analogue of Proposition~\ref{prop:connected-boundary} for graphs. If the condition in (2) holds for all sets $S$, then one can
+apply it to $V(Q)\setminus S$, so there is also an arrow from the complement of $S$ to $S$.
+
+\begin{proposition}[Paths of positive length]\label{prop:strong-positive-length}
+\uses{def:strongly-connected}
+Let $Q$ be a quiver with at least one vertex. The following conditions are equivalent.
+\begin{enumerate}
+\item The quiver $Q$ is strongly connected and has at least one arrow.
+\item For all vertices $v$ and $w$ there is a path of positive length from $v$ to $w$.
+\end{enumerate}
+If $Q$ has at least two vertices, then they hold if and only if $Q$ is strongly connected.
+\end{proposition}
+
+\begin{proof}
+(1)$\Rightarrow$(2): Let $a\colon x\to y$ be an arrow. There are a path $p$ from $v$ to $x$ and a path $q$ from $y$ to $w$. The path $paq$
+has positive length. (2)$\Rightarrow$(1): A path of positive length contains an arrow. If $Q$ has two different vertices and is strongly
+connected, then a path from one to the other has positive length, so $Q$ has an arrow.
+\end{proof}
+
+\begin{proposition}[The order on the strong components]\label{prop:condensation}
+\uses{def:strongly-connected}
+\origin{\cite[Section~1.5]{BangJensenGutin2002}; \cite[Chapter~1, Section~1.7]{HandbookCombinatorics1995}, both for finite digraphs}
+Let $Q$ be a quiver. For strong components $C$ and $C'$ let $C\leq C'$ if some vertex of $C'$ is reachable from some vertex of $C$. Then
+every vertex of $C'$ is reachable from every vertex of $C$, and $\leq$ is a partial order on the set of the strong components. For every
+arrow $a\colon v\to w$ the component of $v$ is less than or equal to the component of $w$.
+\end{proposition}
+
+\begin{proof}
+If $w\in C'$ is reachable from $v\in C$, then for all $v'\in C$ and $w'\in C'$ there are paths from $v'$ to $v$, from $v$ to $w$, and from
+$w$ to $w'$. So $w'$ is reachable from $v'$. Therefore $\leq$ is transitive, and it is clearly reflexive. If $C\leq C'$ and $C'\leq C$,
+then every vertex of $C$ and every vertex of $C'$ are reachable from each other, so $C=C'$. The last statement is clear.
+\end{proof}
+
+So the quiver whose vertices are the strong components and whose arrows are the arrows of $Q$ between different components contains no
+path of positive length from a vertex to itself. It is called the \emph{condensation} of $Q$.
+
+\begin{example}[Directed lines and directed cycles]\label{ex:connected-quivers}
+\uses{def:strongly-connected, def:weakly-connected, prop:condensation, prop:strong-positive-length}
+Let $Q$ be the digraph on $\mathbb Z$ with $v\to v+1$ for all $v$. It is weakly connected. Since $w$ is reachable from $v$ if and only if
+$v\leq w$, every strong component has one element, and the ordered set of the strong components is $\mathbb Z$.
+
+Let $n\geq1$, and let $C_n$ be the digraph on $\mathbb Z/n\mathbb Z$ with $v\to v+1$ for all $v$. It is called the \emph{directed cycle}
+of length $n$ and is strongly connected. For $n=1$ it has one vertex and one loop. The quiver with one vertex and no arrow is also
+strongly connected, but it has no path of positive length.
+\end{example}
+
+\history
+
+The digraph of the strong components of a finite digraph has no directed cycles, so its vertices can be numbered in such a way that all
+arrows between different vertices go from smaller to larger numbers \cite[Section~1.5]{BangJensenGutin2002}. Robbins proved in 1939 that a
+finite connected graph has a strongly connected orientation if and only if it has no bridge, that is, no edge whose removal makes it
+disconnected \cite[Chapter~1, Section~1.7]{HandbookCombinatorics1995}, \cite[Theorem~1.6.2]{BangJensenGutin2002}.
+
+% formalisation-note
+
+The results of this page are formalised in Mathlib in the folder \texttt{Mathlib/Combinatorics/Quiver}, in
+\texttt{ConnectedComponent.lean} by David Wärn and Matteo Cipollina, and for the reachable vertices in \texttt{Path.lean}. A quiver
+without vertices is strongly connected there. Part (1) of Proposition~\ref{prop:reachable-boundary} is contained in one direction in
+\texttt{Path/Decomposition.lean} by Matteo Cipollina. Proposition~\ref{prop:condensation} is not contained in these files.

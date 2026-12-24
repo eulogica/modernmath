@@ -106,6 +106,15 @@ stem	primary	secondary	note
 05-combinatorics/22-zarankiewicz-problem	05C35		
 05-combinatorics/23-szemeredi-regularity-lemma	05C35	05C42	the edge density (05C42)
 05-combinatorics/24-triangle-removal-lemma	05C35	05C42	the edge density (05C42)
+05-combinatorics/41-quivers	05C20	18A10	morphisms of quivers and diagram schemes (18A10)
+05-combinatorics/42-paths-in-quivers	05C38	05C20 18A10	paths in directed graphs (05C20); the free category of a quiver (18A10)
+05-combinatorics/43-connected-quivers	05C40	05C20	strongly connected directed graphs (05C20)
+05-combinatorics/44-arborescences	05C05	05C20	trees with a root in directed graphs (05C20)
+05-combinatorics/45-coverings-of-quivers	05C25	05C20 20F65	coverings of directed graphs (05C20); Schreier graphs of group actions (20F65)
+05-combinatorics/46-digraphs-of-matrices	05C50	05C20 15B48	the digraph of a matrix (05C20); irreducible and primitive nonnegative matrices (15B48)
+05-combinatorics/47-multigraphs	05C76		
+05-combinatorics/48-edge-cuts-and-bonds	05C40	05B35	the cocircuits of the cycle matroid (05B35)
+05-combinatorics/49-hypergraphs	05C65		
 06-order/08-incidence-algebras	06A07	06A11 05A19 11A25	an algebra of functions on a partially ordered set (06A11); the principle of inclusion and exclusion (05A19); Möbius inversion for the divisors of an integer (11A25)
 06-order/01-partially-ordered-groups	06F15	20F60	
 06-order/02-bi-orderable-groups	06F15	20F60	

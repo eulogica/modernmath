@@ -4424,12 +4424,116 @@
     "Q1442189"
    ]
   },
+  "CategoryTheory.Paths": {
+   "file": "Mathlib/CategoryTheory/PathCategory/Basic.lean",
+   "module": "Mathlib.CategoryTheory.PathCategory.Basic",
+   "line": 38,
+   "end": 38,
+   "start": 35,
+   "kind": "def"
+  },
+  "CategoryTheory.Paths.categoryPaths": {
+   "file": "Mathlib/CategoryTheory/PathCategory/Basic.lean",
+   "module": "Mathlib.CategoryTheory.PathCategory.Basic",
+   "line": 48,
+   "end": 51,
+   "start": 48,
+   "kind": "instance"
+  },
+  "CategoryTheory.Paths.lift": {
+   "file": "Mathlib/CategoryTheory/PathCategory/Basic.lean",
+   "module": "Mathlib.CategoryTheory.PathCategory.Basic",
+   "line": 114,
+   "end": 129,
+   "start": 113,
+   "kind": "def"
+  },
+  "CategoryTheory.Paths.lift_cons": {
+   "file": "Mathlib/CategoryTheory/PathCategory/Basic.lean",
+   "module": "Mathlib.CategoryTheory.PathCategory.Basic",
+   "line": 136,
+   "end": 137,
+   "start": 135,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Paths.lift_nil": {
+   "file": "Mathlib/CategoryTheory/PathCategory/Basic.lean",
+   "module": "Mathlib.CategoryTheory.PathCategory.Basic",
+   "line": 132,
+   "end": 133,
+   "start": 131,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Paths.lift_spec": {
+   "file": "Mathlib/CategoryTheory/PathCategory/Basic.lean",
+   "module": "Mathlib.CategoryTheory.PathCategory.Basic",
+   "line": 146,
+   "end": 153,
+   "start": 146,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Paths.lift_unique": {
+   "file": "Mathlib/CategoryTheory/PathCategory/Basic.lean",
+   "module": "Mathlib.CategoryTheory.PathCategory.Basic",
+   "line": 157,
+   "end": 175,
+   "start": 157,
+   "kind": "theorem"
+  },
+  "CategoryTheory.Paths.of": {
+   "file": "Mathlib/CategoryTheory/PathCategory/Basic.lean",
+   "module": "Mathlib.CategoryTheory.PathCategory.Basic",
+   "line": 56,
+   "end": 58,
+   "start": 53,
+   "kind": "def"
+  },
   "CategoryTheory.coyonedaEquiv": {
    "file": "Mathlib/CategoryTheory/Yoneda.lean",
    "module": "Mathlib.CategoryTheory.Yoneda",
    "line": 991,
    "end": 997,
    "start": 987,
+   "kind": "def"
+  },
+  "CategoryTheory.pathComposition": {
+   "file": "Mathlib/CategoryTheory/PathCategory/Basic.lean",
+   "module": "Mathlib.CategoryTheory.PathCategory.Basic",
+   "line": 248,
+   "end": 250,
+   "start": 246,
+   "kind": "def"
+  },
+  "CategoryTheory.pathsHomRel": {
+   "file": "Mathlib/CategoryTheory/PathCategory/Basic.lean",
+   "module": "Mathlib.CategoryTheory.PathCategory.Basic",
+   "line": 259,
+   "end": 260,
+   "start": 256,
+   "kind": "def"
+  },
+  "CategoryTheory.quotientPathsEquiv": {
+   "file": "Mathlib/CategoryTheory/PathCategory/Basic.lean",
+   "module": "Mathlib.CategoryTheory.PathCategory.Basic",
+   "line": 285,
+   "end": 298,
+   "start": 283,
+   "kind": "def"
+  },
+  "CategoryTheory.quotientPathsTo": {
+   "file": "Mathlib/CategoryTheory/PathCategory/Basic.lean",
+   "module": "Mathlib.CategoryTheory.PathCategory.Basic",
+   "line": 278,
+   "end": 279,
+   "start": 275,
+   "kind": "def"
+  },
+  "CategoryTheory.toQuotientPaths": {
+   "file": "Mathlib/CategoryTheory/PathCategory/Basic.lean",
+   "module": "Mathlib.CategoryTheory.PathCategory.Basic",
+   "line": 269,
+   "end": 273,
+   "start": 267,
    "kind": "def"
   },
   "CategoryTheory.yonedaEquiv": {
@@ -9203,6 +9307,158 @@
    "end": 35,
    "start": 28,
    "kind": "def"
+  },
+  "Digraph": {
+   "file": "Mathlib/Combinatorics/Digraph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Digraph.Basic",
+   "line": 48,
+   "end": 50,
+   "start": 41,
+   "kind": "structure"
+  },
+  "Digraph.IsSubgraph": {
+   "file": "Mathlib/Combinatorics/Digraph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Digraph.Basic",
+   "line": 115,
+   "end": 116,
+   "start": 111,
+   "kind": "def"
+  },
+  "Digraph.compl_adj": {
+   "file": "Mathlib/Combinatorics/Digraph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Digraph.Basic",
+   "line": 143,
+   "end": 143,
+   "start": 143,
+   "kind": "theorem"
+  },
+  "Digraph.completeAtomicBooleanAlgebra": {
+   "file": "Mathlib/Combinatorics/Digraph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Digraph.Basic",
+   "line": 175,
+   "end": 184,
+   "start": 175,
+   "kind": "instance"
+  },
+  "Digraph.completeDigraph": {
+   "file": "Mathlib/Combinatorics/Digraph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Digraph.Basic",
+   "line": 85,
+   "end": 85,
+   "start": 80,
+   "kind": "def"
+  },
+  "Digraph.completeDigraph_eq_top": {
+   "file": "Mathlib/Combinatorics/Digraph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Digraph.Basic",
+   "line": 190,
+   "end": 190,
+   "start": 190,
+   "kind": "theorem"
+  },
+  "Digraph.emptyDigraph": {
+   "file": "Mathlib/Combinatorics/Digraph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Digraph.Basic",
+   "line": 92,
+   "end": 92,
+   "start": 87,
+   "kind": "def"
+  },
+  "Digraph.emptyDigraph_eq_bot": {
+   "file": "Mathlib/Combinatorics/Digraph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Digraph.Basic",
+   "line": 192,
+   "end": 192,
+   "start": 192,
+   "kind": "theorem"
+  },
+  "Digraph.iInf_adj": {
+   "file": "Mathlib/Combinatorics/Digraph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Digraph.Basic",
+   "line": 168,
+   "end": 168,
+   "start": 167,
+   "kind": "theorem"
+  },
+  "Digraph.iSup_adj": {
+   "file": "Mathlib/Combinatorics/Digraph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Digraph.Basic",
+   "line": 165,
+   "end": 165,
+   "start": 164,
+   "kind": "theorem"
+  },
+  "Digraph.toSimpleGraphInclusive": {
+   "file": "Mathlib/Combinatorics/Digraph/Orientation.lean",
+   "module": "Mathlib.Combinatorics.Digraph.Orientation",
+   "line": 50,
+   "end": 50,
+   "start": 46,
+   "kind": "def"
+  },
+  "Digraph.toSimpleGraphInclusive_bot": {
+   "file": "Mathlib/Combinatorics/Digraph/Orientation.lean",
+   "module": "Mathlib.Combinatorics.Digraph.Orientation",
+   "line": 80,
+   "end": 81,
+   "start": 79,
+   "kind": "lemma"
+  },
+  "Digraph.toSimpleGraphInclusive_mono": {
+   "file": "Mathlib/Combinatorics/Digraph/Orientation.lean",
+   "module": "Mathlib.Combinatorics.Digraph.Orientation",
+   "line": 64,
+   "end": 65,
+   "start": 63,
+   "kind": "lemma"
+  },
+  "Digraph.toSimpleGraphInclusive_top": {
+   "file": "Mathlib/Combinatorics/Digraph/Orientation.lean",
+   "module": "Mathlib.Combinatorics.Digraph.Orientation",
+   "line": 72,
+   "end": 73,
+   "start": 71,
+   "kind": "lemma"
+  },
+  "Digraph.toSimpleGraphStrict": {
+   "file": "Mathlib/Combinatorics/Digraph/Orientation.lean",
+   "module": "Mathlib.Combinatorics.Digraph.Orientation",
+   "line": 56,
+   "end": 57,
+   "start": 52,
+   "kind": "def"
+  },
+  "Digraph.toSimpleGraphStrict_bot": {
+   "file": "Mathlib/Combinatorics/Digraph/Orientation.lean",
+   "module": "Mathlib.Combinatorics.Digraph.Orientation",
+   "line": 84,
+   "end": 85,
+   "start": 83,
+   "kind": "lemma"
+  },
+  "Digraph.toSimpleGraphStrict_mono": {
+   "file": "Mathlib/Combinatorics/Digraph/Orientation.lean",
+   "module": "Mathlib.Combinatorics.Digraph.Orientation",
+   "line": 68,
+   "end": 69,
+   "start": 67,
+   "kind": "lemma"
+  },
+  "Digraph.toSimpleGraphStrict_subgraph_toSimpleGraphInclusive": {
+   "file": "Mathlib/Combinatorics/Digraph/Orientation.lean",
+   "module": "Mathlib.Combinatorics.Digraph.Orientation",
+   "line": 59,
+   "end": 61,
+   "start": 59,
+   "kind": "lemma"
+  },
+  "Digraph.toSimpleGraphStrict_top": {
+   "file": "Mathlib/Combinatorics/Digraph/Orientation.lean",
+   "module": "Mathlib.Combinatorics.Digraph.Orientation",
+   "line": 76,
+   "end": 77,
+   "start": 75,
+   "kind": "lemma"
   },
   "Dilation": {
    "file": "Mathlib/Topology/MetricSpace/Dilation.lean",
@@ -18809,6 +19065,558 @@
    "start": 351,
    "kind": "instance"
   },
+  "Graph": {
+   "file": "Mathlib/Combinatorics/Graph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Graph.Basic",
+   "line": 90,
+   "end": 105,
+   "start": 78,
+   "kind": "structure"
+  },
+  "Graph.Adj": {
+   "file": "Mathlib/Combinatorics/Graph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Graph.Basic",
+   "line": 315,
+   "end": 315,
+   "start": 314,
+   "kind": "def"
+  },
+  "Graph.Compatible": {
+   "file": "Mathlib/Combinatorics/Graph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Graph.Basic",
+   "line": 428,
+   "end": 429,
+   "start": 427,
+   "kind": "def"
+  },
+  "Graph.Compatible.edgeSet_inf": {
+   "file": "Mathlib/Combinatorics/Graph/Lattice.lean",
+   "module": "Mathlib.Combinatorics.Graph.Lattice",
+   "line": 87,
+   "end": 89,
+   "start": 87,
+   "kind": "lemma"
+  },
+  "Graph.Compatible.le_iff": {
+   "file": "Mathlib/Combinatorics/Graph/Subgraph.lean",
+   "module": "Mathlib.Combinatorics.Graph.Subgraph",
+   "line": 178,
+   "end": 179,
+   "start": 178,
+   "kind": "lemma"
+  },
+  "Graph.Compatible.of_le_le": {
+   "file": "Mathlib/Combinatorics/Graph/Subgraph.lean",
+   "module": "Mathlib.Combinatorics.Graph.Subgraph",
+   "line": 114,
+   "end": 115,
+   "start": 113,
+   "kind": "lemma"
+  },
+  "Graph.Inc": {
+   "file": "Mathlib/Combinatorics/Graph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Graph.Basic",
+   "line": 191,
+   "end": 191,
+   "start": 188,
+   "kind": "def"
+  },
+  "Graph.IsBond": {
+   "file": "Mathlib/Combinatorics/Graph/Connected/EdgeCut.lean",
+   "module": "Mathlib.Combinatorics.Graph.Connected.EdgeCut",
+   "line": 166,
+   "end": 166,
+   "start": 163,
+   "kind": "def"
+  },
+  "Graph.IsBond.isBridge_deleteEdges": {
+   "file": "Mathlib/Combinatorics/Graph/Connected/EdgeCut.lean",
+   "module": "Mathlib.Combinatorics.Graph.Connected.EdgeCut",
+   "line": 183,
+   "end": 188,
+   "start": 183,
+   "kind": "lemma"
+  },
+  "Graph.IsBond.of_isClosedSubgraph": {
+   "file": "Mathlib/Combinatorics/Graph/Connected/EdgeCut.lean",
+   "module": "Mathlib.Combinatorics.Graph.Connected.EdgeCut",
+   "line": 190,
+   "end": 193,
+   "start": 190,
+   "kind": "lemma"
+  },
+  "Graph.IsBridge": {
+   "file": "Mathlib/Combinatorics/Graph/Connected/EdgeCut.lean",
+   "module": "Mathlib.Combinatorics.Graph.Connected.EdgeCut",
+   "line": 139,
+   "end": 139,
+   "start": 138,
+   "kind": "def"
+  },
+  "Graph.IsBridge.anti_of_mem": {
+   "file": "Mathlib/Combinatorics/Graph/Connected/EdgeCut.lean",
+   "module": "Mathlib.Combinatorics.Graph.Connected.EdgeCut",
+   "line": 148,
+   "end": 149,
+   "start": 147,
+   "kind": "lemma"
+  },
+  "Graph.IsClosedSubgraph": {
+   "file": "Mathlib/Combinatorics/Graph/Subgraph.lean",
+   "module": "Mathlib.Combinatorics.Graph.Subgraph",
+   "line": 306,
+   "end": 308,
+   "start": 304,
+   "kind": "structure"
+  },
+  "Graph.IsClosedSubgraph.isBridge_iff": {
+   "file": "Mathlib/Combinatorics/Graph/Connected/EdgeCut.lean",
+   "module": "Mathlib.Combinatorics.Graph.Connected.EdgeCut",
+   "line": 154,
+   "end": 155,
+   "start": 154,
+   "kind": "lemma"
+  },
+  "Graph.IsClosedSubgraph.mem_tfae_of_isLink": {
+   "file": "Mathlib/Combinatorics/Graph/Subgraph.lean",
+   "module": "Mathlib.Combinatorics.Graph.Subgraph",
+   "line": 342,
+   "end": 347,
+   "start": 342,
+   "kind": "lemma"
+  },
+  "Graph.IsEdgeCut": {
+   "file": "Mathlib/Combinatorics/Graph/Connected/EdgeCut.lean",
+   "module": "Mathlib.Combinatorics.Graph.Connected.EdgeCut",
+   "line": 81,
+   "end": 81,
+   "start": 79,
+   "kind": "def"
+  },
+  "Graph.IsEdgeCut.inter_edgeSet_of_le": {
+   "file": "Mathlib/Combinatorics/Graph/Connected/EdgeCut.lean",
+   "module": "Mathlib.Combinatorics.Graph.Connected.EdgeCut",
+   "line": 110,
+   "end": 113,
+   "start": 110,
+   "kind": "lemma"
+  },
+  "Graph.IsEdgeCut.of_isClosedSubgraph": {
+   "file": "Mathlib/Combinatorics/Graph/Connected/EdgeCut.lean",
+   "module": "Mathlib.Combinatorics.Graph.Connected.EdgeCut",
+   "line": 121,
+   "end": 129,
+   "start": 120,
+   "kind": "lemma"
+  },
+  "Graph.IsEdgeCut.right_of_symmDiff": {
+   "file": "Mathlib/Combinatorics/Graph/Connected/EdgeCut.lean",
+   "module": "Mathlib.Combinatorics.Graph.Connected.EdgeCut",
+   "line": 103,
+   "end": 104,
+   "start": 102,
+   "kind": "lemma"
+  },
+  "Graph.IsEdgeCut.symmDiff": {
+   "file": "Mathlib/Combinatorics/Graph/Connected/EdgeCut.lean",
+   "module": "Mathlib.Combinatorics.Graph.Connected.EdgeCut",
+   "line": 96,
+   "end": 100,
+   "start": 96,
+   "kind": "lemma"
+  },
+  "Graph.IsInducedSubgraph": {
+   "file": "Mathlib/Combinatorics/Graph/Subgraph.lean",
+   "module": "Mathlib.Combinatorics.Graph.Subgraph",
+   "line": 250,
+   "end": 251,
+   "start": 247,
+   "kind": "structure"
+  },
+  "Graph.IsInducedSubgraph.not_isClosedSubgraph_iff_exists_adj": {
+   "file": "Mathlib/Combinatorics/Graph/Subgraph.lean",
+   "module": "Mathlib.Combinatorics.Graph.Subgraph",
+   "line": 360,
+   "end": 365,
+   "start": 360,
+   "kind": "lemma"
+  },
+  "Graph.IsLink.eq": {
+   "file": "Mathlib/Combinatorics/Graph/Simple.lean",
+   "module": "Mathlib.Combinatorics.Graph.Simple",
+   "line": 82,
+   "end": 83,
+   "start": 82,
+   "kind": "lemma"
+  },
+  "Graph.IsLoopAt": {
+   "file": "Mathlib/Combinatorics/Graph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Graph.Basic",
+   "line": 260,
+   "end": 260,
+   "start": 259,
+   "kind": "def"
+  },
+  "Graph.IsSpanningSubgraph": {
+   "file": "Mathlib/Combinatorics/Graph/Subgraph.lean",
+   "module": "Mathlib.Combinatorics.Graph.Subgraph",
+   "line": 206,
+   "end": 207,
+   "start": 204,
+   "kind": "structure"
+  },
+  "Graph.IsSpanningSubgraph.map": {
+   "file": "Mathlib/Combinatorics/Graph/Maps.lean",
+   "module": "Mathlib.Combinatorics.Graph.Maps",
+   "line": 98,
+   "end": 100,
+   "start": 97,
+   "kind": "lemma"
+  },
+  "Graph.IsSubgraph": {
+   "file": "Mathlib/Combinatorics/Graph/Subgraph.lean",
+   "module": "Mathlib.Combinatorics.Graph.Subgraph",
+   "line": 62,
+   "end": 64,
+   "start": 59,
+   "kind": "structure"
+  },
+  "Graph.IsSubgraph.edgeCut_eq_inter": {
+   "file": "Mathlib/Combinatorics/Graph/Connected/EdgeCut.lean",
+   "module": "Mathlib.Combinatorics.Graph.Connected.EdgeCut",
+   "line": 60,
+   "end": 61,
+   "start": 60,
+   "kind": "lemma"
+  },
+  "Graph.IsSubgraph.map": {
+   "file": "Mathlib/Combinatorics/Graph/Maps.lean",
+   "module": "Mathlib.Combinatorics.Graph.Maps",
+   "line": 92,
+   "end": 94,
+   "start": 91,
+   "kind": "lemma"
+  },
+  "Graph.Loopless.anti": {
+   "file": "Mathlib/Combinatorics/Graph/Simple.lean",
+   "module": "Mathlib.Combinatorics.Graph.Simple",
+   "line": 62,
+   "end": 64,
+   "start": 62,
+   "kind": "lemma"
+  },
+  "Graph.Simple": {
+   "file": "Mathlib/Combinatorics/Graph/Simple.lean",
+   "module": "Mathlib.Combinatorics.Graph.Simple",
+   "line": 77,
+   "end": 78,
+   "start": 74,
+   "kind": "class"
+  },
+  "Graph.Simple.anti": {
+   "file": "Mathlib/Combinatorics/Graph/Simple.lean",
+   "module": "Mathlib.Combinatorics.Graph.Simple",
+   "line": 85,
+   "end": 87,
+   "start": 85,
+   "kind": "lemma"
+  },
+  "Graph.banana": {
+   "file": "Mathlib/Combinatorics/Graph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Graph.Basic",
+   "line": 499,
+   "end": 505,
+   "start": 497,
+   "kind": "def"
+  },
+  "Graph.bouquet": {
+   "file": "Mathlib/Combinatorics/Graph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Graph.Basic",
+   "line": 541,
+   "end": 542,
+   "start": 538,
+   "kind": "abbrev"
+  },
+  "Graph.deleteEdges": {
+   "file": "Mathlib/Combinatorics/Graph/Delete.lean",
+   "module": "Mathlib.Combinatorics.Graph.Delete",
+   "line": 99,
+   "end": 104,
+   "start": 96,
+   "kind": "def"
+  },
+  "Graph.deleteEdges_deleteEdges": {
+   "file": "Mathlib/Combinatorics/Graph/Delete.lean",
+   "module": "Mathlib.Combinatorics.Graph.Delete",
+   "line": 142,
+   "end": 147,
+   "start": 141,
+   "kind": "lemma"
+  },
+  "Graph.deleteEdges_empty": {
+   "file": "Mathlib/Combinatorics/Graph/Delete.lean",
+   "module": "Mathlib.Combinatorics.Graph.Delete",
+   "line": 122,
+   "end": 123,
+   "start": 121,
+   "kind": "lemma"
+  },
+  "Graph.deleteEdges_mono_left": {
+   "file": "Mathlib/Combinatorics/Graph/Delete.lean",
+   "module": "Mathlib.Combinatorics.Graph.Delete",
+   "line": 126,
+   "end": 129,
+   "start": 125,
+   "kind": "lemma"
+  },
+  "Graph.deleteVerts": {
+   "file": "Mathlib/Combinatorics/Graph/Delete.lean",
+   "module": "Mathlib.Combinatorics.Graph.Delete",
+   "line": 176,
+   "end": 176,
+   "start": 175,
+   "kind": "def"
+  },
+  "Graph.edgeCut": {
+   "file": "Mathlib/Combinatorics/Graph/Connected/EdgeCut.lean",
+   "module": "Mathlib.Combinatorics.Graph.Connected.EdgeCut",
+   "line": 35,
+   "end": 35,
+   "start": 34,
+   "kind": "def"
+  },
+  "Graph.edgeCut_eq_empty_iff": {
+   "file": "Mathlib/Combinatorics/Graph/Connected/EdgeCut.lean",
+   "module": "Mathlib.Combinatorics.Graph.Connected.EdgeCut",
+   "line": 48,
+   "end": 54,
+   "start": 48,
+   "kind": "lemma"
+  },
+  "Graph.edgeCut_symmDiff": {
+   "file": "Mathlib/Combinatorics/Graph/Connected/EdgeCut.lean",
+   "module": "Mathlib.Combinatorics.Graph.Connected.EdgeCut",
+   "line": 64,
+   "end": 69,
+   "start": 63,
+   "kind": "lemma"
+  },
+  "Graph.edgeCut_vertexSet_diff": {
+   "file": "Mathlib/Combinatorics/Graph/Connected/EdgeCut.lean",
+   "module": "Mathlib.Combinatorics.Graph.Connected.EdgeCut",
+   "line": 57,
+   "end": 58,
+   "start": 56,
+   "kind": "lemma"
+  },
+  "Graph.edgeSet_inf": {
+   "file": "Mathlib/Combinatorics/Graph/Lattice.lean",
+   "module": "Mathlib.Combinatorics.Graph.Lattice",
+   "line": 66,
+   "end": 67,
+   "start": 66,
+   "kind": "lemma"
+  },
+  "Graph.eq_bouquet_iff": {
+   "file": "Mathlib/Combinatorics/Graph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Graph.Basic",
+   "line": 572,
+   "end": 574,
+   "start": 572,
+   "kind": "lemma"
+  },
+  "Graph.ext_inc": {
+   "file": "Mathlib/Combinatorics/Graph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Graph.Basic",
+   "line": 365,
+   "end": 367,
+   "start": 364,
+   "kind": "lemma"
+  },
+  "Graph.induce": {
+   "file": "Mathlib/Combinatorics/Graph/Delete.lean",
+   "module": "Mathlib.Combinatorics.Graph.Delete",
+   "line": 154,
+   "end": 158,
+   "start": 149,
+   "kind": "def"
+  },
+  "Graph.induce_vertexSet": {
+   "file": "Mathlib/Combinatorics/Graph/Delete.lean",
+   "module": "Mathlib.Combinatorics.Graph.Delete",
+   "line": 169,
+   "end": 173,
+   "start": 168,
+   "kind": "lemma"
+  },
+  "Graph.inf_isLink": {
+   "file": "Mathlib/Combinatorics/Graph/Lattice.lean",
+   "module": "Mathlib.Combinatorics.Graph.Lattice",
+   "line": 69,
+   "end": 69,
+   "start": 69,
+   "kind": "lemma"
+  },
+  "Graph.isBond_singleton_iff_isBridge": {
+   "file": "Mathlib/Combinatorics/Graph/Connected/EdgeCut.lean",
+   "module": "Mathlib.Combinatorics.Graph.Connected.EdgeCut",
+   "line": 176,
+   "end": 180,
+   "start": 176,
+   "kind": "lemma"
+  },
+  "Graph.le_iff_compatible_subset_subset": {
+   "file": "Mathlib/Combinatorics/Graph/Subgraph.lean",
+   "module": "Mathlib.Combinatorics.Graph.Subgraph",
+   "line": 174,
+   "end": 176,
+   "start": 174,
+   "kind": "lemma"
+  },
+  "Graph.map": {
+   "file": "Mathlib/Combinatorics/Graph/Maps.lean",
+   "module": "Mathlib.Combinatorics.Graph.Maps",
+   "line": 41,
+   "end": 55,
+   "start": 38,
+   "kind": "def"
+  },
+  "Graph.map_adj": {
+   "file": "Mathlib/Combinatorics/Graph/Maps.lean",
+   "module": "Mathlib.Combinatorics.Graph.Maps",
+   "line": 77,
+   "end": 79,
+   "start": 76,
+   "kind": "lemma"
+  },
+  "Graph.map_id": {
+   "file": "Mathlib/Combinatorics/Graph/Maps.lean",
+   "module": "Mathlib.Combinatorics.Graph.Maps",
+   "line": 85,
+   "end": 85,
+   "start": 85,
+   "kind": "lemma"
+  },
+  "Graph.map_inc": {
+   "file": "Mathlib/Combinatorics/Graph/Maps.lean",
+   "module": "Mathlib.Combinatorics.Graph.Maps",
+   "line": 61,
+   "end": 63,
+   "start": 60,
+   "kind": "lemma"
+  },
+  "Graph.map_map": {
+   "file": "Mathlib/Combinatorics/Graph/Maps.lean",
+   "module": "Mathlib.Combinatorics.Graph.Maps",
+   "line": 88,
+   "end": 89,
+   "start": 87,
+   "kind": "lemma"
+  },
+  "Graph.noEdge": {
+   "file": "Mathlib/Combinatorics/Graph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Graph.Basic",
+   "line": 475,
+   "end": 481,
+   "start": 473,
+   "kind": "def"
+  },
+  "Graph.ofSimpleGraph": {
+   "file": "Mathlib/Combinatorics/Graph/Simple.lean",
+   "module": "Mathlib.Combinatorics.Graph.Simple",
+   "line": 120,
+   "end": 126,
+   "start": 118,
+   "kind": "def"
+  },
+  "Graph.restrict": {
+   "file": "Mathlib/Combinatorics/Graph/Delete.lean",
+   "module": "Mathlib.Combinatorics.Graph.Delete",
+   "line": 38,
+   "end": 45,
+   "start": 36,
+   "kind": "def"
+  },
+  "Graph.restrict_edgeSet_sdiff_eq_deleteEdges": {
+   "file": "Mathlib/Combinatorics/Graph/Delete.lean",
+   "module": "Mathlib.Combinatorics.Graph.Delete",
+   "line": 107,
+   "end": 108,
+   "start": 106,
+   "kind": "lemma"
+  },
+  "Graph.restrict_eq_deleteEdges": {
+   "file": "Mathlib/Combinatorics/Graph/Delete.lean",
+   "module": "Mathlib.Combinatorics.Graph.Delete",
+   "line": 117,
+   "end": 119,
+   "start": 117,
+   "kind": "lemma"
+  },
+  "Graph.restrict_eq_self_iff": {
+   "file": "Mathlib/Combinatorics/Graph/Delete.lean",
+   "module": "Mathlib.Combinatorics.Graph.Delete",
+   "line": 53,
+   "end": 55,
+   "start": 52,
+   "kind": "lemma"
+  },
+  "Graph.restrict_mono_left": {
+   "file": "Mathlib/Combinatorics/Graph/Delete.lean",
+   "module": "Mathlib.Combinatorics.Graph.Delete",
+   "line": 71,
+   "end": 74,
+   "start": 70,
+   "kind": "lemma"
+  },
+  "Graph.restrict_mono_right": {
+   "file": "Mathlib/Combinatorics/Graph/Delete.lean",
+   "module": "Mathlib.Combinatorics.Graph.Delete",
+   "line": 77,
+   "end": 79,
+   "start": 76,
+   "kind": "lemma"
+  },
+  "Graph.restrict_restrict": {
+   "file": "Mathlib/Combinatorics/Graph/Delete.lean",
+   "module": "Mathlib.Combinatorics.Graph.Delete",
+   "line": 90,
+   "end": 94,
+   "start": 89,
+   "kind": "lemma"
+  },
+  "Graph.toSimpleGraph": {
+   "file": "Mathlib/Combinatorics/Graph/Simple.lean",
+   "module": "Mathlib.Combinatorics.Graph.Simple",
+   "line": 101,
+   "end": 103,
+   "start": 99,
+   "kind": "def"
+  },
+  "Graph.toSimpleGraphOfSimpleGraphIso": {
+   "file": "Mathlib/Combinatorics/Graph/Simple.lean",
+   "module": "Mathlib.Combinatorics.Graph.Simple",
+   "line": 133,
+   "end": 137,
+   "start": 132,
+   "kind": "def"
+  },
+  "Graph.toSimpleGraph_mono": {
+   "file": "Mathlib/Combinatorics/Graph/Simple.lean",
+   "module": "Mathlib.Combinatorics.Graph.Simple",
+   "line": 108,
+   "end": 116,
+   "start": 108,
+   "kind": "lemma"
+  },
+  "Graph.vertexSet_inf": {
+   "file": "Mathlib/Combinatorics/Graph/Lattice.lean",
+   "module": "Mathlib.Combinatorics.Graph.Lattice",
+   "line": 64,
+   "end": 64,
+   "start": 64,
+   "kind": "lemma"
+  },
   "GromovHausdorff.GHSpace": {
    "file": "Mathlib/Topology/MetricSpace/GromovHausdorff.lean",
    "module": "Mathlib.Topology.MetricSpace.GromovHausdorff",
@@ -19881,6 +20689,158 @@
    "line": 114,
    "end": 117,
    "start": 112,
+   "kind": "def"
+  },
+  "Hypergraph": {
+   "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Hypergraph.Basic",
+   "line": 72,
+   "end": 78,
+   "start": 64,
+   "kind": "structure"
+  },
+  "Hypergraph.Adj": {
+   "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Hypergraph.Basic",
+   "line": 123,
+   "end": 124,
+   "start": 115,
+   "kind": "def"
+  },
+  "Hypergraph.EAdj": {
+   "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Hypergraph.Basic",
+   "line": 135,
+   "end": 136,
+   "start": 130,
+   "kind": "def"
+  },
+  "Hypergraph.IsComplete": {
+   "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Hypergraph.Basic",
+   "line": 258,
+   "end": 258,
+   "start": 256,
+   "kind": "def"
+  },
+  "Hypergraph.IsComplete.completeOn": {
+   "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Hypergraph.Basic",
+   "line": 273,
+   "end": 273,
+   "start": 273,
+   "kind": "lemma"
+  },
+  "Hypergraph.IsComplete.isNonempty": {
+   "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Hypergraph.Basic",
+   "line": 275,
+   "end": 276,
+   "start": 275,
+   "kind": "lemma"
+  },
+  "Hypergraph.IsComplete.not_isTrivial": {
+   "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Hypergraph.Basic",
+   "line": 278,
+   "end": 280,
+   "start": 278,
+   "kind": "lemma"
+  },
+  "Hypergraph.IsIsolated": {
+   "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Hypergraph.Basic",
+   "line": 174,
+   "end": 174,
+   "start": 172,
+   "kind": "def"
+  },
+  "Hypergraph.IsLinear": {
+   "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Hypergraph.Basic",
+   "line": 286,
+   "end": 287,
+   "start": 285,
+   "kind": "def"
+  },
+  "Hypergraph.IsLoop": {
+   "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Hypergraph.Basic",
+   "line": 182,
+   "end": 182,
+   "start": 180,
+   "kind": "def"
+  },
+  "Hypergraph.IsTrivial": {
+   "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Hypergraph.Basic",
+   "line": 235,
+   "end": 235,
+   "start": 233,
+   "kind": "def"
+  },
+  "Hypergraph.IsTrivial.isLinear": {
+   "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Hypergraph.Basic",
+   "line": 297,
+   "end": 298,
+   "start": 296,
+   "kind": "theorem"
+  },
+  "Hypergraph.IsTrivial.trivialOn": {
+   "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Hypergraph.Basic",
+   "line": 245,
+   "end": 247,
+   "start": 245,
+   "kind": "lemma"
+  },
+  "Hypergraph.completeOn": {
+   "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Hypergraph.Basic",
+   "line": 263,
+   "end": 266,
+   "start": 260,
+   "kind": "def"
+  },
+  "Hypergraph.image": {
+   "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Hypergraph.Basic",
+   "line": 155,
+   "end": 160,
+   "start": 151,
+   "kind": "def"
+  },
+  "Hypergraph.image_image": {
+   "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Hypergraph.Basic",
+   "line": 168,
+   "end": 170,
+   "start": 168,
+   "kind": "lemma"
+  },
+  "Hypergraph.sUnion_edgeSet_eq_vertexSet_iff_all_vertex_not_isolated": {
+   "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Hypergraph.Basic",
+   "line": 176,
+   "end": 178,
+   "start": 176,
+   "kind": "lemma"
+  },
+  "Hypergraph.sUnion_edgeSet_subset_vertexSet": {
+   "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Hypergraph.Basic",
+   "line": 110,
+   "end": 111,
+   "start": 110,
+   "kind": "lemma"
+  },
+  "Hypergraph.trivialOn": {
+   "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
+   "module": "Mathlib.Combinatorics.Hypergraph.Basic",
+   "line": 240,
+   "end": 243,
+   "start": 237,
    "kind": "def"
   },
   "Hyperreal": {
@@ -29274,6 +30234,46 @@
    "start": 42,
    "kind": "def"
   },
+  "Matrix.IsIrreducible": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Irreducible.Defs",
+   "line": 83,
+   "end": 85,
+   "start": 81,
+   "kind": "structure"
+  },
+  "Matrix.IsIrreducible.exists_pos": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Irreducible.Defs",
+   "line": 96,
+   "end": 110,
+   "start": 95,
+   "kind": "lemma"
+  },
+  "Matrix.IsIrreducible.transpose": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Irreducible.Defs",
+   "line": 207,
+   "end": 221,
+   "start": 206,
+   "kind": "theorem"
+  },
+  "Matrix.IsPrimitive": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Irreducible.Defs",
+   "line": 89,
+   "end": 91,
+   "start": 87,
+   "kind": "structure"
+  },
+  "Matrix.IsPrimitive.isIrreducible": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Irreducible.Defs",
+   "line": 183,
+   "end": 188,
+   "start": 182,
+   "kind": "theorem"
+  },
   "Matrix.PosSemidef": {
    "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
    "module": "Mathlib.LinearAlgebra.Matrix.PosDef",
@@ -29330,6 +30330,22 @@
    "start": 128,
    "kind": "instance"
   },
+  "Matrix.isIrreducible_iff_exists_pow_pos": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Irreducible.Defs",
+   "line": 160,
+   "end": 180,
+   "start": 157,
+   "kind": "theorem"
+  },
+  "Matrix.isIrreducible_transpose_iff": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Irreducible.Defs",
+   "line": 224,
+   "end": 240,
+   "start": 223,
+   "kind": "theorem"
+  },
   "Matrix.mem_unitaryGroup_iff": {
    "file": "Mathlib/LinearAlgebra/UnitaryGroup.lean",
    "module": "Mathlib.LinearAlgebra.UnitaryGroup",
@@ -29353,6 +30369,22 @@
    "end": 319,
    "start": 317,
    "kind": "abbrev"
+  },
+  "Matrix.pow_apply_pos_iff_nonempty_path": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Irreducible.Defs",
+   "line": 116,
+   "end": 155,
+   "start": 112,
+   "kind": "theorem"
+  },
+  "Matrix.toQuiver": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Irreducible.Defs",
+   "line": 78,
+   "end": 79,
+   "start": 75,
+   "kind": "def"
   },
   "Matrix.topologicalRing": {
    "file": "Mathlib/Topology/Instances/Matrix.lean",
@@ -41427,6 +42459,222 @@
    "start": 32,
    "kind": "theorem"
   },
+  "Prefunctor": {
+   "file": "Mathlib/Combinatorics/Quiver/Prefunctor.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Prefunctor",
+   "line": 23,
+   "end": 27,
+   "start": 21,
+   "kind": "structure"
+  },
+  "Prefunctor.IsCovering": {
+   "file": "Mathlib/Combinatorics/Quiver/Covering.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Covering",
+   "line": 105,
+   "end": 107,
+   "start": 104,
+   "kind": "structure"
+  },
+  "Prefunctor.IsCovering.comp": {
+   "file": "Mathlib/Combinatorics/Quiver/Covering.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Covering",
+   "line": 116,
+   "end": 118,
+   "start": 116,
+   "kind": "theorem"
+  },
+  "Prefunctor.IsCovering.map_injective": {
+   "file": "Mathlib/Combinatorics/Quiver/Covering.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Covering",
+   "line": 110,
+   "end": 114,
+   "start": 109,
+   "kind": "theorem"
+  },
+  "Prefunctor.IsCovering.of_comp_left": {
+   "file": "Mathlib/Combinatorics/Quiver/Covering.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Covering",
+   "line": 125,
+   "end": 129,
+   "start": 125,
+   "kind": "theorem"
+  },
+  "Prefunctor.IsCovering.of_comp_right": {
+   "file": "Mathlib/Combinatorics/Quiver/Covering.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Covering",
+   "line": 120,
+   "end": 123,
+   "start": 120,
+   "kind": "theorem"
+  },
+  "Prefunctor.IsCovering.pathStar_bijective": {
+   "file": "Mathlib/Combinatorics/Quiver/Covering.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Covering",
+   "line": 262,
+   "end": 263,
+   "start": 262,
+   "kind": "theorem"
+  },
+  "Prefunctor.IsCovering.symmetrify": {
+   "file": "Mathlib/Combinatorics/Quiver/Covering.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Covering",
+   "line": 169,
+   "end": 172,
+   "start": 169,
+   "kind": "theorem"
+  },
+  "Prefunctor.MapReverse": {
+   "file": "Mathlib/Combinatorics/Quiver/Symmetric.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Symmetric",
+   "line": 79,
+   "end": 81,
+   "start": 78,
+   "kind": "class"
+  },
+  "Prefunctor.comp": {
+   "file": "Mathlib/Combinatorics/Quiver/Prefunctor.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Prefunctor",
+   "line": 78,
+   "end": 81,
+   "start": 76,
+   "kind": "def"
+  },
+  "Prefunctor.comp_assoc": {
+   "file": "Mathlib/Combinatorics/Quiver/Prefunctor.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Prefunctor",
+   "line": 92,
+   "end": 95,
+   "start": 91,
+   "kind": "theorem"
+  },
+  "Prefunctor.comp_id": {
+   "file": "Mathlib/Combinatorics/Quiver/Prefunctor.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Prefunctor",
+   "line": 84,
+   "end": 85,
+   "start": 83,
+   "kind": "theorem"
+  },
+  "Prefunctor.costar": {
+   "file": "Mathlib/Combinatorics/Quiver/Covering.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Covering",
+   "line": 85,
+   "end": 86,
+   "start": 83,
+   "kind": "def"
+  },
+  "Prefunctor.id": {
+   "file": "Mathlib/Combinatorics/Quiver/Prefunctor.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Prefunctor",
+   "line": 69,
+   "end": 71,
+   "start": 67,
+   "kind": "def"
+  },
+  "Prefunctor.id_comp": {
+   "file": "Mathlib/Combinatorics/Quiver/Prefunctor.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Prefunctor",
+   "line": 88,
+   "end": 89,
+   "start": 87,
+   "kind": "theorem"
+  },
+  "Prefunctor.isCovering_of_bijective_costar": {
+   "file": "Mathlib/Combinatorics/Quiver/Covering.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Covering",
+   "line": 303,
+   "end": 305,
+   "start": 303,
+   "kind": "theorem"
+  },
+  "Prefunctor.isCovering_of_bijective_star": {
+   "file": "Mathlib/Combinatorics/Quiver/Covering.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Covering",
+   "line": 300,
+   "end": 301,
+   "start": 300,
+   "kind": "theorem"
+  },
+  "Prefunctor.mapPath": {
+   "file": "Mathlib/Combinatorics/Quiver/Path.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Path",
+   "line": 365,
+   "end": 367,
+   "start": 364,
+   "kind": "def"
+  },
+  "Prefunctor.mapPath_comp": {
+   "file": "Mathlib/Combinatorics/Quiver/Path.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Path",
+   "line": 379,
+   "end": 382,
+   "start": 378,
+   "kind": "theorem"
+  },
+  "Prefunctor.mapPath_comp_apply": {
+   "file": "Mathlib/Combinatorics/Quiver/Path.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Path",
+   "line": 398,
+   "end": 402,
+   "start": 397,
+   "kind": "theorem"
+  },
+  "Prefunctor.mapPath_cons": {
+   "file": "Mathlib/Combinatorics/Quiver/Path.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Path",
+   "line": 374,
+   "end": 376,
+   "start": 373,
+   "kind": "theorem"
+  },
+  "Prefunctor.mapPath_nil": {
+   "file": "Mathlib/Combinatorics/Quiver/Path.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Path",
+   "line": 370,
+   "end": 371,
+   "start": 369,
+   "kind": "theorem"
+  },
+  "Prefunctor.pathStar": {
+   "file": "Mathlib/Combinatorics/Quiver/Covering.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Covering",
+   "line": 184,
+   "end": 185,
+   "start": 183,
+   "kind": "def"
+  },
+  "Prefunctor.pathStar_injective": {
+   "file": "Mathlib/Combinatorics/Quiver/Covering.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Covering",
+   "line": 192,
+   "end": 231,
+   "start": 192,
+   "kind": "theorem"
+  },
+  "Prefunctor.pathStar_surjective": {
+   "file": "Mathlib/Combinatorics/Quiver/Covering.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Covering",
+   "line": 233,
+   "end": 252,
+   "start": 233,
+   "kind": "theorem"
+  },
+  "Prefunctor.star": {
+   "file": "Mathlib/Combinatorics/Quiver/Covering.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Covering",
+   "line": 80,
+   "end": 81,
+   "start": 78,
+   "kind": "def"
+  },
+  "Prefunctor.symmetrify": {
+   "file": "Mathlib/Combinatorics/Quiver/Symmetric.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Symmetric",
+   "line": 205,
+   "end": 207,
+   "start": 203,
+   "kind": "def"
+  },
   "PreirreducibleSpace": {
    "file": "Mathlib/Topology/Irreducible.lean",
    "module": "Mathlib.Topology.Irreducible",
@@ -42566,6 +43814,574 @@
    "stacks": [
     "004X"
    ]
+  },
+  "Quiver": {
+   "file": "Mathlib/Combinatorics/Quiver/Basic.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Basic",
+   "line": 36,
+   "end": 38,
+   "start": 26,
+   "kind": "class"
+  },
+  "Quiver.Arborescence": {
+   "file": "Mathlib/Combinatorics/Quiver/Arborescence.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Arborescence",
+   "line": 39,
+   "end": 43,
+   "start": 37,
+   "kind": "class"
+  },
+  "Quiver.Costar": {
+   "file": "Mathlib/Combinatorics/Quiver/Covering.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Covering",
+   "line": 71,
+   "end": 72,
+   "start": 69,
+   "kind": "abbrev"
+  },
+  "Quiver.HasInvolutiveReverse": {
+   "file": "Mathlib/Combinatorics/Quiver/Symmetric.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Symmetric",
+   "line": 51,
+   "end": 53,
+   "start": 50,
+   "kind": "class"
+  },
+  "Quiver.IsSStronglyConnected": {
+   "file": "Mathlib/Combinatorics/Quiver/ConnectedComponent.lean",
+   "module": "Mathlib.Combinatorics.Quiver.ConnectedComponent",
+   "line": 94,
+   "end": 95,
+   "start": 92,
+   "kind": "def"
+  },
+  "Quiver.IsSStronglyConnected.exists_pos_cycle": {
+   "file": "Mathlib/Combinatorics/Quiver/ConnectedComponent.lean",
+   "module": "Mathlib.Combinatorics.Quiver.ConnectedComponent",
+   "line": 109,
+   "end": 110,
+   "start": 109,
+   "kind": "lemma"
+  },
+  "Quiver.IsSStronglyConnected.isStronglyConnected": {
+   "file": "Mathlib/Combinatorics/Quiver/ConnectedComponent.lean",
+   "module": "Mathlib.Combinatorics.Quiver.ConnectedComponent",
+   "line": 112,
+   "end": 114,
+   "start": 112,
+   "kind": "lemma"
+  },
+  "Quiver.IsStronglyConnected": {
+   "file": "Mathlib/Combinatorics/Quiver/ConnectedComponent.lean",
+   "module": "Mathlib.Combinatorics.Quiver.ConnectedComponent",
+   "line": 89,
+   "end": 90,
+   "start": 87,
+   "kind": "def"
+  },
+  "Quiver.IsStronglyConnected.isSStronglyConnected_of_hom": {
+   "file": "Mathlib/Combinatorics/Quiver/ConnectedComponent.lean",
+   "module": "Mathlib.Combinatorics.Quiver.ConnectedComponent",
+   "line": 191,
+   "end": 201,
+   "start": 191,
+   "kind": "lemma"
+  },
+  "Quiver.IsStronglyConnected.isStronglyConnected_symmetrify": {
+   "file": "Mathlib/Combinatorics/Quiver/ConnectedComponent.lean",
+   "module": "Mathlib.Combinatorics.Quiver.ConnectedComponent",
+   "line": 183,
+   "end": 189,
+   "start": 183,
+   "kind": "lemma"
+  },
+  "Quiver.IsThin": {
+   "file": "Mathlib/Combinatorics/Quiver/Basic.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Basic",
+   "line": 84,
+   "end": 84,
+   "start": 83,
+   "kind": "abbrev"
+  },
+  "Quiver.Path": {
+   "file": "Mathlib/Combinatorics/Quiver/Path.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Path",
+   "line": 35,
+   "end": 37,
+   "start": 34,
+   "kind": "inductive"
+  },
+  "Quiver.Path.addWeight": {
+   "file": "Mathlib/Combinatorics/Quiver/Path/Weight.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Path.Weight",
+   "line": 51,
+   "end": 53,
+   "start": 50,
+   "kind": "def"
+  },
+  "Quiver.Path.comp": {
+   "file": "Mathlib/Combinatorics/Quiver/Path.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Path",
+   "line": 95,
+   "end": 97,
+   "start": 94,
+   "kind": "def"
+  },
+  "Quiver.Path.comp_assoc": {
+   "file": "Mathlib/Combinatorics/Quiver/Path.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Path",
+   "line": 114,
+   "end": 117,
+   "start": 113,
+   "kind": "theorem"
+  },
+  "Quiver.Path.comp_eq_nil_iff": {
+   "file": "Mathlib/Combinatorics/Quiver/Path/Vertices.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Path.Vertices",
+   "line": 157,
+   "end": 162,
+   "start": 157,
+   "kind": "lemma"
+  },
+  "Quiver.Path.comp_inj": {
+   "file": "Mathlib/Combinatorics/Quiver/Path.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Path",
+   "line": 124,
+   "end": 139,
+   "start": 124,
+   "kind": "theorem"
+  },
+  "Quiver.Path.comp_inj'": {
+   "file": "Mathlib/Combinatorics/Quiver/Path.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Path",
+   "line": 141,
+   "end": 145,
+   "start": 141,
+   "kind": "theorem"
+  },
+  "Quiver.Path.comp_inj_left": {
+   "file": "Mathlib/Combinatorics/Quiver/Path.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Path",
+   "line": 154,
+   "end": 155,
+   "start": 153,
+   "kind": "theorem"
+  },
+  "Quiver.Path.comp_inj_right": {
+   "file": "Mathlib/Combinatorics/Quiver/Path.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Path",
+   "line": 158,
+   "end": 159,
+   "start": 157,
+   "kind": "theorem"
+  },
+  "Quiver.Path.comp_nil": {
+   "file": "Mathlib/Combinatorics/Quiver/Path.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Path",
+   "line": 105,
+   "end": 106,
+   "start": 104,
+   "kind": "theorem"
+  },
+  "Quiver.Path.exists_eq_comp_and_length_eq_of_lt_length": {
+   "file": "Mathlib/Combinatorics/Quiver/Path/Vertices.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Path.Vertices",
+   "line": 196,
+   "end": 203,
+   "start": 194,
+   "kind": "theorem"
+  },
+  "Quiver.Path.exists_eq_comp_and_notMem_tail_of_mem_vertices": {
+   "file": "Mathlib/Combinatorics/Quiver/Path/Vertices.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Path.Vertices",
+   "line": 215,
+   "end": 245,
+   "start": 214,
+   "kind": "theorem"
+  },
+  "Quiver.Path.exists_mem_notMem_hom_path_path_of_notMem_mem": {
+   "file": "Mathlib/Combinatorics/Quiver/Path/Decomposition.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Path.Decomposition",
+   "line": 50,
+   "end": 59,
+   "start": 50,
+   "kind": "theorem"
+  },
+  "Quiver.Path.exists_notMem_mem_hom_path_path_of_notMem_mem": {
+   "file": "Mathlib/Combinatorics/Quiver/Path/Decomposition.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Path.Decomposition",
+   "line": 30,
+   "end": 48,
+   "start": 29,
+   "kind": "theorem"
+  },
+  "Quiver.Path.length": {
+   "file": "Mathlib/Combinatorics/Quiver/Path.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Path",
+   "line": 66,
+   "end": 68,
+   "start": 65,
+   "kind": "def"
+  },
+  "Quiver.Path.length_comp": {
+   "file": "Mathlib/Combinatorics/Quiver/Path.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Path",
+   "line": 120,
+   "end": 122,
+   "start": 119,
+   "kind": "theorem"
+  },
+  "Quiver.Path.nil_comp": {
+   "file": "Mathlib/Combinatorics/Quiver/Path.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Path",
+   "line": 109,
+   "end": 111,
+   "start": 108,
+   "kind": "theorem"
+  },
+  "Quiver.Path.vertices": {
+   "file": "Mathlib/Combinatorics/Quiver/Path/Vertices.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Path.Vertices",
+   "line": 37,
+   "end": 39,
+   "start": 36,
+   "kind": "def"
+  },
+  "Quiver.Path.weight": {
+   "file": "Mathlib/Combinatorics/Quiver/Path/Weight.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Path.Weight",
+   "line": 46,
+   "end": 48,
+   "start": 45,
+   "kind": "def"
+  },
+  "Quiver.Path.weight_comp": {
+   "file": "Mathlib/Combinatorics/Quiver/Path/Weight.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Path.Weight",
+   "line": 82,
+   "end": 86,
+   "start": 81,
+   "kind": "lemma"
+  },
+  "Quiver.Path.weight_nonneg": {
+   "file": "Mathlib/Combinatorics/Quiver/Path/Weight.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Path.Weight",
+   "line": 111,
+   "end": 119,
+   "start": 110,
+   "kind": "lemma"
+  },
+  "Quiver.Path.weight_pos": {
+   "file": "Mathlib/Combinatorics/Quiver/Path/Weight.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Path.Weight",
+   "line": 100,
+   "end": 108,
+   "start": 99,
+   "kind": "lemma"
+  },
+  "Quiver.Push": {
+   "file": "Mathlib/Combinatorics/Quiver/Push.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Push",
+   "line": 30,
+   "end": 31,
+   "start": 28,
+   "kind": "def"
+  },
+  "Quiver.Push.lift": {
+   "file": "Mathlib/Combinatorics/Quiver/Push.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Push",
+   "line": 59,
+   "end": 64,
+   "start": 56,
+   "kind": "def"
+  },
+  "Quiver.Push.lift_comp": {
+   "file": "Mathlib/Combinatorics/Quiver/Push.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Push",
+   "line": 69,
+   "end": 79,
+   "start": 69,
+   "kind": "theorem"
+  },
+  "Quiver.Push.lift_obj": {
+   "file": "Mathlib/Combinatorics/Quiver/Push.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Push",
+   "line": 66,
+   "end": 67,
+   "start": 66,
+   "kind": "theorem"
+  },
+  "Quiver.Push.lift_unique": {
+   "file": "Mathlib/Combinatorics/Quiver/Push.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Push",
+   "line": 81,
+   "end": 91,
+   "start": 81,
+   "kind": "theorem"
+  },
+  "Quiver.Push.of": {
+   "file": "Mathlib/Combinatorics/Quiver/Push.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Push",
+   "line": 46,
+   "end": 48,
+   "start": 45,
+   "kind": "def"
+  },
+  "Quiver.Reachable": {
+   "file": "Mathlib/Combinatorics/Quiver/Path.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Path",
+   "line": 327,
+   "end": 327,
+   "start": 323,
+   "kind": "def"
+  },
+  "Quiver.Reachable.refl": {
+   "file": "Mathlib/Combinatorics/Quiver/Path.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Path",
+   "line": 335,
+   "end": 335,
+   "start": 334,
+   "kind": "theorem"
+  },
+  "Quiver.Reachable.trans": {
+   "file": "Mathlib/Combinatorics/Quiver/Path.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Path",
+   "line": 341,
+   "end": 342,
+   "start": 340,
+   "kind": "theorem"
+  },
+  "Quiver.RootedConnected": {
+   "file": "Mathlib/Combinatorics/Quiver/Arborescence.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Arborescence",
+   "line": 95,
+   "end": 96,
+   "start": 94,
+   "kind": "class"
+  },
+  "Quiver.SchreierGraph": {
+   "file": "Mathlib/Combinatorics/Quiver/Schreier.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Schreier",
+   "line": 66,
+   "end": 70,
+   "start": 62,
+   "kind": "structure"
+  },
+  "Quiver.SchreierGraph.labelling": {
+   "file": "Mathlib/Combinatorics/Quiver/Schreier.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Schreier",
+   "line": 98,
+   "end": 100,
+   "start": 95,
+   "kind": "def"
+  },
+  "Quiver.SchreierGraph.labelling_isCovering": {
+   "file": "Mathlib/Combinatorics/Quiver/Schreier.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Schreier",
+   "line": 152,
+   "end": 154,
+   "start": 151,
+   "kind": "theorem"
+  },
+  "Quiver.SchreierGraph.map_smul_of_comp_labelling_eq": {
+   "file": "Mathlib/Combinatorics/Quiver/Schreier.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Schreier",
+   "line": 159,
+   "end": 177,
+   "start": 156,
+   "kind": "lemma"
+  },
+  "Quiver.SchreierGraph.reachable_iff": {
+   "file": "Mathlib/Combinatorics/Quiver/Schreier.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Schreier",
+   "line": 285,
+   "end": 290,
+   "start": 283,
+   "kind": "theorem"
+  },
+  "Quiver.SingleObj": {
+   "file": "Mathlib/Combinatorics/Quiver/SingleObj.lean",
+   "module": "Mathlib.Combinatorics.Quiver.SingleObj",
+   "line": 35,
+   "end": 36,
+   "start": 33,
+   "kind": "def"
+  },
+  "Quiver.SingleObj.pathEquivList": {
+   "file": "Mathlib/Combinatorics/Quiver/SingleObj.lean",
+   "module": "Mathlib.Combinatorics.Quiver.SingleObj",
+   "line": 120,
+   "end": 121,
+   "start": 119,
+   "kind": "def"
+  },
+  "Quiver.Star": {
+   "file": "Mathlib/Combinatorics/Quiver/Covering.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Covering",
+   "line": 62,
+   "end": 63,
+   "start": 60,
+   "kind": "abbrev"
+  },
+  "Quiver.StronglyConnectedComponent": {
+   "file": "Mathlib/Combinatorics/Quiver/ConnectedComponent.lean",
+   "module": "Mathlib.Combinatorics.Quiver.ConnectedComponent",
+   "line": 124,
+   "end": 125,
+   "start": 123,
+   "kind": "def"
+  },
+  "Quiver.StronglyConnectedComponent.eq": {
+   "file": "Mathlib/Combinatorics/Quiver/ConnectedComponent.lean",
+   "module": "Mathlib.Combinatorics.Quiver.ConnectedComponent",
+   "line": 141,
+   "end": 143,
+   "start": 141,
+   "kind": "lemma"
+  },
+  "Quiver.Symmetrify": {
+   "file": "Mathlib/Combinatorics/Quiver/Symmetric.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Symmetric",
+   "line": 33,
+   "end": 33,
+   "start": 31,
+   "kind": "def"
+  },
+  "Quiver.Symmetrify.lift": {
+   "file": "Mathlib/Combinatorics/Quiver/Symmetric.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Symmetric",
+   "line": 165,
+   "end": 170,
+   "start": 163,
+   "kind": "def"
+  },
+  "Quiver.Symmetrify.lift_reverse": {
+   "file": "Mathlib/Combinatorics/Quiver/Symmetric.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Symmetric",
+   "line": 180,
+   "end": 187,
+   "start": 180,
+   "kind": "theorem"
+  },
+  "Quiver.Symmetrify.lift_spec": {
+   "file": "Mathlib/Combinatorics/Quiver/Symmetric.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Symmetric",
+   "line": 172,
+   "end": 178,
+   "start": 172,
+   "kind": "theorem"
+  },
+  "Quiver.Symmetrify.lift_unique": {
+   "file": "Mathlib/Combinatorics/Quiver/Symmetric.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Symmetric",
+   "line": 190,
+   "end": 201,
+   "start": 189,
+   "kind": "theorem"
+  },
+  "Quiver.Symmetrify.of": {
+   "file": "Mathlib/Combinatorics/Quiver/Symmetric.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Symmetric",
+   "line": 157,
+   "end": 159,
+   "start": 155,
+   "kind": "def"
+  },
+  "Quiver.Total": {
+   "file": "Mathlib/Combinatorics/Quiver/Subquiver.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Subquiver",
+   "line": 58,
+   "end": 64,
+   "start": 56,
+   "kind": "structure"
+  },
+  "Quiver.WeaklyConnectedComponent": {
+   "file": "Mathlib/Combinatorics/Quiver/ConnectedComponent.lean",
+   "module": "Mathlib.Combinatorics.Quiver.ConnectedComponent",
+   "line": 46,
+   "end": 47,
+   "start": 43,
+   "kind": "def"
+  },
+  "Quiver.WeaklyConnectedComponent.eq": {
+   "file": "Mathlib/Combinatorics/Quiver/ConnectedComponent.lean",
+   "module": "Mathlib.Combinatorics.Quiver.ConnectedComponent",
+   "line": 63,
+   "end": 65,
+   "start": 63,
+   "kind": "theorem"
+  },
+  "Quiver.arborescenceMk": {
+   "file": "Mathlib/Combinatorics/Quiver/Arborescence.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Arborescence",
+   "line": 58,
+   "end": 92,
+   "start": 52,
+   "kind": "def"
+  },
+  "Quiver.geodesicArborescence": {
+   "file": "Mathlib/Combinatorics/Quiver/Arborescence.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Arborescence",
+   "line": 117,
+   "end": 131,
+   "start": 117,
+   "kind": "instance"
+  },
+  "Quiver.geodesicSubtree": {
+   "file": "Mathlib/Combinatorics/Quiver/Arborescence.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Arborescence",
+   "line": 113,
+   "end": 114,
+   "start": 112,
+   "kind": "def"
+  },
+  "Quiver.opposite": {
+   "file": "Mathlib/Combinatorics/Quiver/Basic.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Basic",
+   "line": 52,
+   "end": 53,
+   "start": 51,
+   "kind": "instance"
+  },
+  "Quiver.root": {
+   "file": "Mathlib/Combinatorics/Quiver/Arborescence.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Arborescence",
+   "line": 46,
+   "end": 47,
+   "start": 45,
+   "kind": "def"
+  },
+  "Quiver.shortestPath": {
+   "file": "Mathlib/Combinatorics/Quiver/Arborescence.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Arborescence",
+   "line": 105,
+   "end": 106,
+   "start": 104,
+   "kind": "def"
+  },
+  "Quiver.shortest_path_spec": {
+   "file": "Mathlib/Combinatorics/Quiver/Arborescence.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Arborescence",
+   "line": 109,
+   "end": 110,
+   "start": 108,
+   "kind": "theorem"
+  },
+  "Quiver.stronglyConnectedComponent_singleton_iff": {
+   "file": "Mathlib/Combinatorics/Quiver/ConnectedComponent.lean",
+   "module": "Mathlib.Combinatorics.Quiver.ConnectedComponent",
+   "line": 167,
+   "end": 181,
+   "start": 167,
+   "kind": "lemma"
+  },
+  "Quiver.wideSubquiverEquivSetTotal": {
+   "file": "Mathlib/Combinatorics/Quiver/Subquiver.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Subquiver",
+   "line": 67,
+   "end": 71,
+   "start": 66,
+   "kind": "def"
   },
   "Quotient.compactSpace": {
    "file": "Mathlib/Topology/Compactness/Compact.lean",
@@ -56760,6 +58576,14 @@
    "end": 160,
    "start": 158,
    "kind": "theorem"
+  },
+  "WideSubquiver": {
+   "file": "Mathlib/Combinatorics/Quiver/Subquiver.lean",
+   "module": "Mathlib.Combinatorics.Quiver.Subquiver",
+   "line": 28,
+   "end": 29,
+   "start": 24,
+   "kind": "def"
   },
   "WithConstructibleTopology": {
    "file": "Mathlib/Topology/Spectral/ConstructibleTopology.lean",
