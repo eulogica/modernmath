@@ -128,8 +128,8 @@ $$
 The second part is the case $X=E$, because $r(\emptyset)=0$.
 :::
 
-If $r(M)$ is finite, this is a formula for $r^*(X)$. If $r(M)=\infty$, the equation contains no information on $r^*(X)$ for infinite sets
-$X$.
+If $r(M)$ is finite, this is a formula for $r^*(X)$. If $r(M)=\infty$, both sides are $\infty$ for every $X$, and the equation contains no
+information on $r^*(X)$.
 
 :::{prf:remark} Ranks in minors
 :label: rem-matroid-rank-minors
@@ -213,8 +213,9 @@ and Wollan use a relative rank function instead, whose value at a pair $B\subset
 basis $I$ of $A$ that contains $J$, and they give axioms for these functions (Section 1.5 and Theorem 4.5 of {cite}`BruhnEtAl2013`).
 
 Higgs proved in 1969 that the generalised continuum hypothesis implies that any two bases of a matroid have the same cardinality. Bowler
-and Geschke proved that this cannot be proved in ZFC alone. They used a weak form of Martin's axiom to construct a matroid that is equal
-to its dual matroid and has two bases of different cardinalities (Section 1 of {cite}`BowlerGeschke2016`).
+and Geschke proved that this cannot be proved in ZFC alone. They used a weak form of Martin's axiom and the negation of the continuum
+hypothesis to construct a matroid that is equal to its dual matroid and has two bases of different cardinalities
+(Section 1 of {cite}`BowlerGeschke2016`).
 
 % formalisation-note
 

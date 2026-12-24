@@ -52,7 +52,7 @@ of $X$, the set $I\cup\{e\}$ is a basis of $X\cup\{e\}$, and it has the size $|I
 
 \begin{theorem}[Submodularity of the rank]\label{thm:matroid-rank-submodular}
 \uses{def:matroid-rank}
-\origin{\cite[Theorem~10.2]{Schrijver2017}}
+\origin{\cite[Theorem~10.2]{Schrijver2017} for finite matroids}
 Let $M$ be a matroid on $E$. For all $X,Y\subseteq E$ we have
 \[
 r(X\cap Y)+r(X\cup Y)\leq r(X)+r(Y).
@@ -103,7 +103,7 @@ $X=E\setminus\{e\}$ has the same rank $\infty$ as $E$, but it is not spanning.
 
 \begin{theorem}[Rank function of the dual matroid]\label{thm:matroid-dual-rank}
 \uses{def:matroid-rank, def:matroid-dual}
-\origin{\cite[Theorem~10.3]{Schrijver2017}}
+\origin{\cite[Theorem~10.3]{Schrijver2017} for finite matroids}
 Let $M$ be a matroid on $E$, and let $r^*$ be the rank function of the dual matroid $M^*$. For all $X\subseteq E$ we have
 \[
 r^*(X)+r(M)=r(E\setminus X)+|X|.
@@ -122,8 +122,8 @@ r^*(X)+r(M)=|X\setminus B|+|B|=|X\setminus B|+|X\cap B|+|B\setminus X|=|X|+r(E\s
 The second part is the case $X=E$, because $r(\emptyset)=0$.
 \end{proof}
 
-If $r(M)$ is finite, this is a formula for $r^*(X)$. If $r(M)=\infty$, the equation contains no information on $r^*(X)$ for infinite sets
-$X$.
+If $r(M)$ is finite, this is a formula for $r^*(X)$. If $r(M)=\infty$, both sides are $\infty$ for every $X$, and the equation contains no
+information on $r^*(X)$.
 
 \begin{remark}[Ranks in minors]\label{rem:matroid-rank-minors}
 \uses{def:matroid-rank, def:matroid-deletion-contraction, thm:matroid-contraction}
@@ -160,7 +160,7 @@ for all $X,Y\subseteq E$.
 \end{theorem}
 
 \begin{proof}
-\uses{cor:matroid-augmentation, prop:fundamental-circuit, prop:matroid-finitary-circuits, prop:matroid-independent-sets, thm:matroid-restriction, prop:matroid-basis-of-set, prop:matroid-closure-basis, thm:matroid-closure-properties, thm:cardinal-absorption, prop:cardinality-set-operations}
+\uses{cor:matroid-augmentation, prop:fundamental-circuit, prop:matroid-finitary-circuits, prop:matroid-independent-sets, thm:matroid-restriction, prop:matroid-basis-of-set, prop:matroid-closure-basis, thm:matroid-closure-properties, thm:cardinal-absorption, prop:cardinality-set-operations, def:matroid-restriction}
 Let $I$ and $J$ be bases of a set $X$. If one of the sets $I\setminus J$ and $J\setminus I$ is finite, then they have the same number of
 elements by Corollary~\ref{cor:matroid-augmentation}. Suppose that both sets are infinite. For every $a\in J\setminus I$ the set
 $I\cup\{a\}$ is dependent. The fundamental circuit $C(a,I)$ of Proposition~\ref{prop:fundamental-circuit} is finite by
@@ -203,8 +203,9 @@ and Wollan use a relative rank function instead, whose value at a pair $B\subset
 basis $I$ of $A$ that contains $J$, and they give axioms for these functions \cite[Section~1.5 and Theorem~4.5]{BruhnEtAl2013}.
 
 Higgs proved in 1969 that the generalised continuum hypothesis implies that any two bases of a matroid have the same cardinality. Bowler
-and Geschke proved that this cannot be proved in ZFC alone. They used a weak form of Martin's axiom to construct a matroid that is equal
-to its dual matroid and has two bases of different cardinalities \cite[Section~1]{BowlerGeschke2016}.
+and Geschke proved that this cannot be proved in ZFC alone. They used a weak form of Martin's axiom and the negation of the continuum
+hypothesis to construct a matroid that is equal to its dual matroid and has two bases of different cardinalities
+\cite[Section~1]{BowlerGeschke2016}.
 
 % formalisation-note
 

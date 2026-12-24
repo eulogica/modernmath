@@ -41,7 +41,7 @@ Let $M$ be a matroid on $E$, let $X\subseteq E$, and let $I$ be an independent s
 \end{proposition}
 
 \begin{proof}
-\uses{thm:matroid-restriction, prop:matroid-basis-of-set}
+\uses{thm:matroid-restriction, prop:matroid-basis-of-set, def:matroid-restriction}
 (1) Let $e\in\operatorname{cl}(X)\setminus I$. We show that $I\cup\{e\}$ is dependent. This is clear if $e\in X$, because $I$ is a basis
 of $X$. If $e\notin X$, there is an independent set $I'\subseteq X$ such that $I'\cup\{e\}$ is dependent. By
 Proposition~\ref{prop:matroid-basis-of-set}~(1) the set $I'$ is contained in a basis $J$ of $X\cup\{e\}$. Then $e\notin J$, so
