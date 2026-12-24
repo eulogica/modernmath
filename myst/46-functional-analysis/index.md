@@ -83,7 +83,15 @@ involving infinite-dimensional spaces)* treats
 bi-Lipschitz maps and the complexity
 of the set of points at which the range of the derivative contains a given vector](#sec-bilipschitz-derivatives).
 *46Hxx Topological algebras, normed rings and algebras, Banach algebras* treats
-[Banach algebras and the spectrum](#sec-banach-algebras). *46Lxx Selfadjoint operator algebras
+[Banach algebras and the spectrum](#sec-banach-algebras). It continues with
+[spectra in algebras over a field](#sec-spectra-in-algebras),
+[algebras without unit](#sec-unitisation-quasi-spectrum),
+[ideals and characters](#sec-ideals-characters-banach-algebras),
+[the Gelfand radius and the resolvent](#sec-gelfand-radius),
+[spectra in closed subalgebras](#sec-spectra-closed-subalgebras),
+[the exponential function](#sec-exponential-banach-algebras), and
+[the Gelfand–Mazur theorem on normed division algebras](#sec-gelfand-mazur).
+*46Lxx Selfadjoint operator algebras
 (C\*-algebras, von Neumann (W\*-) algebras, etc.)* runs from
 [the C\*-identity](#sec-cstar-algebras) through
 [commutative C\*-algebras and the functional calculus](#sec-commutative) and

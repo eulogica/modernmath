@@ -249,8 +249,10 @@ MATH = re.compile(r"(\$[^$]*\$|\\\(.*?\\\))")
 
 
 def tex_title(title):
-    """A title of MSC2020 for LaTeX: its maths, $...$ or \\(...\\), kept, the rest escaped."""
-    return "".join(p if MATH.fullmatch(p) else tex_text(p) for p in MATH.split(title))
+    """A title of MSC2020 for LaTeX: its maths, $...$ or \\(...\\), kept, the rest escaped,
+    and its quotation marks and en dashes in TeX's form again (msc.typographic)."""
+    title = "".join(p if MATH.fullmatch(p) else tex_text(p) for p in MATH.split(title))
+    return title.replace("“", "``").replace("”", "''").replace("–", "--")
 
 
 def myst_title(title):
