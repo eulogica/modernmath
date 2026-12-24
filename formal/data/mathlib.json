@@ -13902,6 +13902,14 @@
    "start": 37,
    "kind": "def"
   },
+  "Finset.add_one_le_card_pow": {
+   "file": "Mathlib/Geometry/Group/Growth/LinearLowerBound.lean",
+   "module": "Mathlib.Geometry.Group.Growth.LinearLowerBound",
+   "line": 92,
+   "end": 96,
+   "start": 90,
+   "kind": "lemma"
+  },
   "Finset.all_card_le_biUnion_card_iff_existsInjective'": {
    "file": "Mathlib/Combinatorics/Hall/Finite.lean",
    "module": "Mathlib.Combinatorics.Hall.Finite",
@@ -14124,6 +14132,14 @@
    "end": 157,
    "start": 150,
    "kind": "theorem"
+  },
+  "Finset.card_pow_quotient_mul_pow_inter_subgroup_le": {
+   "file": "Mathlib/Geometry/Group/Growth/QuotientInter.lean",
+   "module": "Mathlib.Geometry.Group.Growth.QuotientInter",
+   "line": 33,
+   "end": 63,
+   "start": 32,
+   "kind": "lemma"
   },
   "Finset.card_shatterer_le_sum_vcDim": {
    "file": "Mathlib/Combinatorics/SetFamily/Shatter.lean",
@@ -14511,6 +14527,14 @@
    "start": 152,
    "kind": "lemma"
   },
+  "Finset.le_card_quotient_mul_sq_inter_subgroup": {
+   "file": "Mathlib/Geometry/Group/Growth/QuotientInter.lean",
+   "module": "Mathlib.Geometry.Group.Growth.QuotientInter",
+   "line": 66,
+   "end": 81,
+   "start": 65,
+   "kind": "lemma"
+  },
   "Finset.le_mulEnergy": {
    "file": "Mathlib/Combinatorics/Additive/Energy.lean",
    "module": "Mathlib.Combinatorics.Additive.Energy",
@@ -14846,6 +14870,30 @@
    "end": 264,
    "start": 260,
    "kind": "theorem"
+  },
+  "Finset.pow_right_strictMono": {
+   "file": "Mathlib/Geometry/Group/Growth/LinearLowerBound.lean",
+   "module": "Mathlib.Geometry.Group.Growth.LinearLowerBound",
+   "line": 82,
+   "end": 88,
+   "start": 81,
+   "kind": "lemma"
+  },
+  "Finset.pow_right_strictMonoOn": {
+   "file": "Mathlib/Geometry/Group/Growth/LinearLowerBound.lean",
+   "module": "Mathlib.Geometry.Group.Growth.LinearLowerBound",
+   "line": 68,
+   "end": 79,
+   "start": 67,
+   "kind": "lemma"
+  },
+  "Finset.pow_ssubset_pow_succ_of_pow_ne_closure": {
+   "file": "Mathlib/Geometry/Group/Growth/LinearLowerBound.lean",
+   "module": "Mathlib.Geometry.Group.Growth.LinearLowerBound",
+   "line": 31,
+   "end": 65,
+   "start": 30,
+   "kind": "lemma"
   },
   "Finset.prod_prod_bipartiteAbove_eq_prod_prod_bipartiteBelow": {
    "file": "Mathlib/Combinatorics/Enumerative/DoubleCounting.lean",
@@ -21627,6 +21675,182 @@
    "end": 891,
    "start": 733,
    "kind": "theorem"
+  },
+  "Group.FG": {
+   "file": "Mathlib/GroupTheory/Finiteness.lean",
+   "module": "Mathlib.GroupTheory.Finiteness",
+   "line": 745,
+   "end": 746,
+   "start": 742,
+   "kind": "abbrev"
+  },
+  "Group.Generators": {
+   "file": "Mathlib/GroupTheory/Generators.lean",
+   "module": "Mathlib.GroupTheory.Generators",
+   "line": 59,
+   "end": 63,
+   "start": 56,
+   "kind": "structure"
+  },
+  "Group.Generators.IsGeodesic": {
+   "file": "Mathlib/Geometry/Group/WordMetric.lean",
+   "module": "Mathlib.Geometry.Group.WordMetric",
+   "line": 70,
+   "end": 70,
+   "start": 66,
+   "kind": "def"
+  },
+  "Group.Generators.exists_isGeodesic": {
+   "file": "Mathlib/Geometry/Group/WordMetric.lean",
+   "module": "Mathlib.Geometry.Group.WordMetric",
+   "line": 78,
+   "end": 82,
+   "start": 76,
+   "kind": "theorem"
+  },
+  "Group.Generators.groupNorm": {
+   "file": "Mathlib/Geometry/Group/WordMetric.lean",
+   "module": "Mathlib.Geometry.Group.WordMetric",
+   "line": 134,
+   "end": 139,
+   "start": 131,
+   "kind": "def"
+  },
+  "Group.Generators.normedGroup": {
+   "file": "Mathlib/Geometry/Group/WordMetric.lean",
+   "module": "Mathlib.Geometry.Group.WordMetric",
+   "line": 147,
+   "end": 147,
+   "start": 143,
+   "kind": "def"
+  },
+  "Group.Generators.wordLength": {
+   "file": "Mathlib/Geometry/Group/WordMetric.lean",
+   "module": "Mathlib.Geometry.Group.WordMetric",
+   "line": 62,
+   "end": 62,
+   "start": 60,
+   "kind": "def"
+  },
+  "Group.Generators.wordLength_eq_zero_iff": {
+   "file": "Mathlib/Geometry/Group/WordMetric.lean",
+   "module": "Mathlib.Geometry.Group.WordMetric",
+   "line": 105,
+   "end": 107,
+   "start": 104,
+   "kind": "lemma"
+  },
+  "Group.Generators.wordLength_inv": {
+   "file": "Mathlib/Geometry/Group/WordMetric.lean",
+   "module": "Mathlib.Geometry.Group.WordMetric",
+   "line": 120,
+   "end": 123,
+   "start": 119,
+   "kind": "lemma"
+  },
+  "Group.Generators.wordLength_le_iff": {
+   "file": "Mathlib/Geometry/Group/WordMetric.lean",
+   "module": "Mathlib.Geometry.Group.WordMetric",
+   "line": 95,
+   "end": 101,
+   "start": 90,
+   "kind": "theorem"
+  },
+  "Group.Generators.wordLength_mul_le": {
+   "file": "Mathlib/Geometry/Group/WordMetric.lean",
+   "module": "Mathlib.Geometry.Group.WordMetric",
+   "line": 126,
+   "end": 129,
+   "start": 125,
+   "kind": "lemma"
+  },
+  "Group.Generators.wordProd": {
+   "file": "Mathlib/Geometry/Group/WordProd.lean",
+   "module": "Mathlib.Geometry.Group.WordProd",
+   "line": 48,
+   "end": 48,
+   "start": 44,
+   "kind": "def"
+  },
+  "Group.Generators.wordProd_surjective": {
+   "file": "Mathlib/Geometry/Group/WordProd.lean",
+   "module": "Mathlib.Geometry.Group.WordProd",
+   "line": 52,
+   "end": 53,
+   "start": 50,
+   "kind": "theorem"
+  },
+  "Group.IsFinitelyPresented": {
+   "file": "Mathlib/GroupTheory/FinitelyPresentedGroup.lean",
+   "module": "Mathlib.GroupTheory.FinitelyPresentedGroup",
+   "line": 98,
+   "end": 100,
+   "start": 94,
+   "kind": "class"
+  },
+  "Group.IsFinitelyPresented.of_surjective": {
+   "file": "Mathlib/GroupTheory/FinitelyPresentedGroup.lean",
+   "module": "Mathlib.GroupTheory.FinitelyPresentedGroup",
+   "line": 116,
+   "end": 122,
+   "start": 112,
+   "kind": "theorem"
+  },
+  "Group.IsFinitelyPresented.quotient": {
+   "file": "Mathlib/GroupTheory/FinitelyPresentedGroup.lean",
+   "module": "Mathlib.GroupTheory.FinitelyPresentedGroup",
+   "line": 128,
+   "end": 131,
+   "start": 124,
+   "kind": "theorem"
+  },
+  "Group.Presentation": {
+   "file": "Mathlib/GroupTheory/Presentation.lean",
+   "module": "Mathlib.GroupTheory.Presentation",
+   "line": 52,
+   "end": 56,
+   "start": 49,
+   "kind": "structure"
+  },
+  "Group.Presentation.isFinitelyPresented_iff_exists_finite_presentation": {
+   "file": "Mathlib/GroupTheory/Presentation.lean",
+   "module": "Mathlib.GroupTheory.Presentation",
+   "line": 99,
+   "end": 105,
+   "start": 97,
+   "kind": "theorem"
+  },
+  "Group.Presentation.presentedGroupEquiv": {
+   "file": "Mathlib/GroupTheory/Presentation.lean",
+   "module": "Mathlib.GroupTheory.Presentation",
+   "line": 89,
+   "end": 91,
+   "start": 88,
+   "kind": "def"
+  },
+  "Group.fg_of_surjective": {
+   "file": "Mathlib/GroupTheory/Finiteness.lean",
+   "module": "Mathlib.GroupTheory.Finiteness",
+   "line": 783,
+   "end": 785,
+   "start": 782,
+   "kind": "theorem"
+  },
+  "Group.rank": {
+   "file": "Mathlib/GroupTheory/Rank.lean",
+   "module": "Mathlib.GroupTheory.Rank",
+   "line": 36,
+   "end": 36,
+   "start": 34,
+   "kind": "def"
+  },
+  "Group.rank_le_of_surjective": {
+   "file": "Mathlib/GroupTheory/Rank.lean",
+   "module": "Mathlib.GroupTheory.Rank",
+   "line": 68,
+   "end": 74,
+   "start": 65,
+   "kind": "lemma"
   },
   "GroupFilterBasis": {
    "file": "Mathlib/Topology/Algebra/FilterBasis.lean",
@@ -36513,6 +36737,86 @@
    "start": 455,
    "kind": "def"
   },
+  "Metric.gromovProduct": {
+   "file": "Mathlib/Topology/MetricSpace/GromovProduct.lean",
+   "module": "Mathlib.Topology.MetricSpace.GromovProduct",
+   "line": 42,
+   "end": 42,
+   "start": 41,
+   "kind": "def"
+  },
+  "Metric.gromovProduct_add_gromovProduct₁₂": {
+   "file": "Mathlib/Topology/MetricSpace/GromovProduct.lean",
+   "module": "Mathlib.Topology.MetricSpace.GromovProduct",
+   "line": 76,
+   "end": 77,
+   "start": 76,
+   "kind": "lemma"
+  },
+  "Metric.gromovProduct_add_gromovProduct₁₃": {
+   "file": "Mathlib/Topology/MetricSpace/GromovProduct.lean",
+   "module": "Mathlib.Topology.MetricSpace.GromovProduct",
+   "line": 73,
+   "end": 74,
+   "start": 73,
+   "kind": "lemma"
+  },
+  "Metric.gromovProduct_comm": {
+   "file": "Mathlib/Topology/MetricSpace/GromovProduct.lean",
+   "module": "Mathlib.Topology.MetricSpace.GromovProduct",
+   "line": 46,
+   "end": 47,
+   "start": 46,
+   "kind": "lemma"
+  },
+  "Metric.gromovProduct_le_dist_left": {
+   "file": "Mathlib/Topology/MetricSpace/GromovProduct.lean",
+   "module": "Mathlib.Topology.MetricSpace.GromovProduct",
+   "line": 55,
+   "end": 56,
+   "start": 55,
+   "kind": "lemma"
+  },
+  "Metric.gromovProduct_le_dist_right": {
+   "file": "Mathlib/Topology/MetricSpace/GromovProduct.lean",
+   "module": "Mathlib.Topology.MetricSpace.GromovProduct",
+   "line": 58,
+   "end": 59,
+   "start": 58,
+   "kind": "lemma"
+  },
+  "Metric.gromovProduct_nonneg": {
+   "file": "Mathlib/Topology/MetricSpace/GromovProduct.lean",
+   "module": "Mathlib.Topology.MetricSpace.GromovProduct",
+   "line": 52,
+   "end": 53,
+   "start": 51,
+   "kind": "lemma"
+  },
+  "Metric.gromovProduct_self": {
+   "file": "Mathlib/Topology/MetricSpace/GromovProduct.lean",
+   "module": "Mathlib.Topology.MetricSpace.GromovProduct",
+   "line": 70,
+   "end": 71,
+   "start": 69,
+   "kind": "lemma"
+  },
+  "Metric.gromovProduct_self_left": {
+   "file": "Mathlib/Topology/MetricSpace/GromovProduct.lean",
+   "module": "Mathlib.Topology.MetricSpace.GromovProduct",
+   "line": 62,
+   "end": 63,
+   "start": 61,
+   "kind": "lemma"
+  },
+  "Metric.gromovProduct_self_right": {
+   "file": "Mathlib/Topology/MetricSpace/GromovProduct.lean",
+   "module": "Mathlib.Topology.MetricSpace.GromovProduct",
+   "line": 66,
+   "end": 67,
+   "start": 65,
+   "kind": "lemma"
+  },
   "Metric.hasBasis_cobounded_compl_ball": {
    "file": "Mathlib/Topology/MetricSpace/Bounded.lean",
    "module": "Mathlib.Topology.MetricSpace.Bounded",
@@ -37436,6 +37740,22 @@
    "end": 93,
    "start": 83,
    "kind": "lemma"
+  },
+  "MonoidHom.transferCenterPow": {
+   "file": "Mathlib/GroupTheory/Transfer.lean",
+   "module": "Mathlib.GroupTheory.Transfer",
+   "line": 230,
+   "end": 233,
+   "start": 229,
+   "kind": "def"
+  },
+  "MonoidHom.transferCenterPow_apply": {
+   "file": "Mathlib/GroupTheory/Transfer.lean",
+   "module": "Mathlib.GroupTheory.Transfer",
+   "line": 236,
+   "end": 238,
+   "start": 235,
+   "kind": "theorem"
   },
   "MonoidHom.uniformContinuous_of_continuousAt_one": {
    "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
@@ -39211,6 +39531,14 @@
      "Gelfand–Mazur theorem"
     ]
    ]
+  },
+  "NormedGroup.to_isIsometricSMul": {
+   "file": "Mathlib/Analysis/Normed/Group/Uniform.lean",
+   "module": "Mathlib.Analysis.Normed.Group.Uniform",
+   "line": 31,
+   "end": 32,
+   "start": 30,
+   "kind": "instance"
   },
   "NormedRing": {
    "file": "Mathlib/Analysis/Normed/Ring/Basic.lean",
@@ -46261,6 +46589,38 @@
    "start": 120,
    "kind": "theorem"
   },
+  "PresentedGroup.closure_rels_subset_ker": {
+   "file": "Mathlib/GroupTheory/PresentedGroup.lean",
+   "module": "Mathlib.GroupTheory.PresentedGroup",
+   "line": 152,
+   "end": 154,
+   "start": 151,
+   "kind": "theorem"
+  },
+  "PresentedGroup.toGroup": {
+   "file": "Mathlib/GroupTheory/PresentedGroup.lean",
+   "module": "Mathlib.GroupTheory.PresentedGroup",
+   "line": 166,
+   "end": 167,
+   "start": 161,
+   "kind": "def"
+  },
+  "PresentedGroup.toGroup.of": {
+   "file": "Mathlib/GroupTheory/PresentedGroup.lean",
+   "module": "Mathlib.GroupTheory.PresentedGroup",
+   "line": 170,
+   "end": 171,
+   "start": 169,
+   "kind": "theorem"
+  },
+  "PresentedGroup.toGroup.unique": {
+   "file": "Mathlib/GroupTheory/PresentedGroup.lean",
+   "module": "Mathlib.GroupTheory.PresentedGroup",
+   "line": 174,
+   "end": 178,
+   "start": 173,
+   "kind": "theorem"
+  },
   "PrespectralSpace": {
    "file": "Mathlib/Topology/Spectral/Prespectral.lean",
    "module": "Mathlib.Topology.Spectral.Prespectral",
@@ -51204,6 +51564,38 @@
    "start": 348,
    "kind": "structure"
   },
+  "SimpleGraph.ComponentCompl": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Ends.Defs",
+   "line": 33,
+   "end": 34,
+   "start": 32,
+   "kind": "abbrev"
+  },
+  "SimpleGraph.ComponentCompl.exists_adj_boundary_pair": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Ends.Defs",
+   "line": 141,
+   "end": 155,
+   "start": 137,
+   "kind": "theorem"
+  },
+  "SimpleGraph.ComponentCompl.hom": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Ends.Defs",
+   "line": 160,
+   "end": 161,
+   "start": 157,
+   "kind": "abbrev"
+  },
+  "SimpleGraph.ComponentCompl.infinite_iff_in_all_ranges": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Ends.Defs",
+   "line": 207,
+   "end": 220,
+   "start": 207,
+   "kind": "theorem"
+  },
   "SimpleGraph.Connected": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected",
@@ -52645,6 +53037,30 @@
    "start": 503,
    "kind": "theorem"
   },
+  "SimpleGraph.componentComplFunctor": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Ends.Defs",
+   "line": 264,
+   "end": 272,
+   "start": 260,
+   "kind": "def"
+  },
+  "SimpleGraph.componentCompl_finite": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Ends.Defs",
+   "line": 226,
+   "end": 251,
+   "start": 224,
+   "kind": "instance"
+  },
+  "SimpleGraph.componentCompl_nonempty_of_infinite": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Ends.Defs",
+   "line": 78,
+   "end": 81,
+   "start": 77,
+   "kind": "instance"
+  },
   "SimpleGraph.connected_iff_ediam_ne_top": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Diam.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.Diam",
@@ -52892,6 +53308,14 @@
    "end": 328,
    "start": 327,
    "kind": "abbrev"
+  },
+  "SimpleGraph.end_componentCompl_infinite": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Ends/Properties.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Ends.Properties",
+   "line": 35,
+   "end": 39,
+   "start": 34,
+   "kind": "lemma"
   },
   "SimpleGraph.even_card_odd_degree_vertices": {
    "file": "Mathlib/Combinatorics/SimpleGraph/DegreeSum.lean",
@@ -53387,6 +53811,78 @@
    "start": 439,
    "kind": "def"
   },
+  "SimpleGraph.mulCayley": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Cayley.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Cayley",
+   "line": 36,
+   "end": 37,
+   "start": 34,
+   "kind": "def"
+  },
+  "SimpleGraph.mulCayley_adj": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Cayley.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Cayley",
+   "line": 125,
+   "end": 128,
+   "start": 124,
+   "kind": "lemma"
+  },
+  "SimpleGraph.mulCayley_adj_mul_iff_right": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Cayley.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Cayley",
+   "line": 96,
+   "end": 98,
+   "start": 95,
+   "kind": "theorem"
+  },
+  "SimpleGraph.mulCayley_empty": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Cayley.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Cayley",
+   "line": 84,
+   "end": 84,
+   "start": 83,
+   "kind": "theorem"
+  },
+  "SimpleGraph.mulCayley_erase_one": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Cayley.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Cayley",
+   "line": 106,
+   "end": 110,
+   "start": 105,
+   "kind": "theorem"
+  },
+  "SimpleGraph.mulCayley_insert_one": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Cayley.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Cayley",
+   "line": 113,
+   "end": 114,
+   "start": 112,
+   "kind": "theorem"
+  },
+  "SimpleGraph.mulCayley_inv": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Cayley.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Cayley",
+   "line": 132,
+   "end": 134,
+   "start": 131,
+   "kind": "theorem"
+  },
+  "SimpleGraph.mulCayley_union": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Cayley.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Cayley",
+   "line": 87,
+   "end": 88,
+   "start": 86,
+   "kind": "theorem"
+  },
+  "SimpleGraph.mulCayley_univ": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Cayley.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Cayley",
+   "line": 141,
+   "end": 143,
+   "start": 140,
+   "kind": "theorem"
+  },
   "SimpleGraph.mul_turanNumber_le": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Turan",
@@ -53737,6 +54233,14 @@
    "end": 130,
    "start": 118,
    "kind": "theorem"
+  },
+  "SimpleGraph.«end»": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Ends.Defs",
+   "line": 275,
+   "end": 276,
+   "start": 274,
+   "kind": "def"
   },
   "SimplyConnectedSpace": {
    "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean",
@@ -54312,6 +54816,65 @@
    "start": 34,
    "kind": "instance"
   },
+  "Subgroup.IsFinitelyNormallyGenerated": {
+   "file": "Mathlib/GroupTheory/FinitelyPresentedGroup.lean",
+   "module": "Mathlib.GroupTheory.FinitelyPresentedGroup",
+   "line": 42,
+   "end": 43,
+   "start": 38,
+   "kind": "def"
+  },
+  "Subgroup.cardCommutatorBound": {
+   "file": "Mathlib/GroupTheory/Schreier.lean",
+   "module": "Mathlib.GroupTheory.Schreier",
+   "line": 217,
+   "end": 218,
+   "start": 216,
+   "kind": "def"
+  },
+  "Subgroup.card_commutator_dvd_index_center_pow": {
+   "file": "Mathlib/GroupTheory/Schreier.lean",
+   "module": "Mathlib.GroupTheory.Schreier",
+   "line": 186,
+   "end": 214,
+   "start": 184,
+   "kind": "theorem"
+  },
+  "Subgroup.card_commutator_le_of_finite_commutatorSet": {
+   "file": "Mathlib/GroupTheory/Schreier.lean",
+   "module": "Mathlib.GroupTheory.Schreier",
+   "line": 222,
+   "end": 234,
+   "start": 220,
+   "kind": "theorem"
+  },
+  "Subgroup.closure_mul_image_eq": {
+   "file": "Mathlib/GroupTheory/Schreier.lean",
+   "module": "Mathlib.GroupTheory.Schreier",
+   "line": 97,
+   "end": 112,
+   "start": 91,
+   "kind": "theorem",
+   "wikidata": [
+    "Q3229345"
+   ]
+  },
+  "Subgroup.closure_mul_image_eq_top": {
+   "file": "Mathlib/GroupTheory/Schreier.lean",
+   "module": "Mathlib.GroupTheory.Schreier",
+   "line": 120,
+   "end": 124,
+   "start": 114,
+   "kind": "theorem"
+  },
+  "Subgroup.closure_mul_image_mul_eq_top": {
+   "file": "Mathlib/GroupTheory/Schreier.lean",
+   "module": "Mathlib.GroupTheory.Schreier",
+   "line": 68,
+   "end": 89,
+   "start": 67,
+   "kind": "theorem"
+  },
   "Subgroup.connectedComponentOfOne": {
    "file": "Mathlib/Topology/Algebra/Group/Subgroup.lean",
    "module": "Mathlib.Topology.Algebra.Group.Subgroup",
@@ -54360,6 +54923,22 @@
    "start": 69,
    "kind": "lemma"
   },
+  "Subgroup.exists_finset_card_le_mul": {
+   "file": "Mathlib/GroupTheory/Schreier.lean",
+   "module": "Mathlib.GroupTheory.Schreier",
+   "line": 142,
+   "end": 160,
+   "start": 141,
+   "kind": "theorem"
+  },
+  "Subgroup.fg_of_index_ne_zero": {
+   "file": "Mathlib/GroupTheory/Schreier.lean",
+   "module": "Mathlib.GroupTheory.Schreier",
+   "line": 166,
+   "end": 169,
+   "start": 162,
+   "kind": "instance"
+  },
   "Subgroup.isClosed_of_discreteTopology": {
    "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
    "module": "Mathlib.Topology.Algebra.OpenSubgroup",
@@ -54391,6 +54970,21 @@
    "end": 119,
    "start": 107,
    "kind": "lemma"
+  },
+  "Subgroup.isFreeGroupOfIsFreeGroup": {
+   "file": "Mathlib/GroupTheory/FreeGroup/NielsenSchreier.lean",
+   "module": "Mathlib.GroupTheory.FreeGroup.NielsenSchreier",
+   "line": 325,
+   "end": 327,
+   "start": 324,
+   "kind": "instance",
+   "lists": [
+    [
+     "1000",
+     "Q1259814",
+     "Nielsen–Schreier theorem"
+    ]
+   ]
   },
   "Subgroup.isMulCommutative_topologicalClosure": {
    "file": "Mathlib/Algebra/HierarchyDesign.lean",
@@ -54511,6 +55105,14 @@
    "end": 329,
    "start": 323,
    "kind": "lemma"
+  },
+  "Subgroup.rank_le_index_mul_rank": {
+   "file": "Mathlib/GroupTheory/Schreier.lean",
+   "module": "Mathlib.GroupTheory.Schreier",
+   "line": 171,
+   "end": 179,
+   "start": 171,
+   "kind": "theorem"
   },
   "Subgroup.tendsto_coe_cofinite_of_isDiscrete": {
    "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
@@ -55170,6 +55772,30 @@
    "end": 146,
    "start": 143,
    "kind": "lemma"
+  },
+  "Submultiplicative.lim": {
+   "file": "Mathlib/Analysis/Subadditive.lean",
+   "module": "Mathlib.Analysis.Subadditive",
+   "line": 47,
+   "end": 48,
+   "start": 45,
+   "kind": "def"
+  },
+  "Submultiplicative.lim_le_rpow": {
+   "file": "Mathlib/Analysis/Subadditive.lean",
+   "module": "Mathlib.Analysis.Subadditive",
+   "line": 50,
+   "end": 53,
+   "start": 50,
+   "kind": "theorem"
+  },
+  "Submultiplicative.tendsto_lim": {
+   "file": "Mathlib/Analysis/Subadditive.lean",
+   "module": "Mathlib.Analysis.Subadditive",
+   "line": 92,
+   "end": 98,
+   "start": 90,
+   "kind": "theorem"
   },
   "Subtype.dense_iff": {
    "file": "Mathlib/Topology/Constructions.lean",
@@ -56060,6 +56686,14 @@
    "start": 140,
    "kind": "theorem"
   },
+  "TopCat.CWComplex": {
+   "file": "Mathlib/Topology/CWComplex/Abstract/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Abstract.Basic",
+   "line": 75,
+   "end": 75,
+   "start": 74,
+   "kind": "abbrev"
+  },
   "TopCat.GlueData": {
    "file": "Mathlib/Topology/Gluing.lean",
    "module": "Mathlib.Topology.Gluing",
@@ -56179,6 +56813,14 @@
    "end": 111,
    "start": 110,
    "kind": "theorem"
+  },
+  "TopCat.RelativeCWComplex": {
+   "file": "Mathlib/Topology/CWComplex/Abstract/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Abstract.Basic",
+   "line": 72,
+   "end": 72,
+   "start": 68,
+   "kind": "abbrev"
   },
   "TopologicalAbelianization": {
    "file": "Mathlib/Topology/Algebra/Group/TopologicalAbelianization.lean",
@@ -57879,6 +58521,102 @@
    "start": 327,
    "kind": "theorem"
   },
+  "Topology.CWComplex": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 139,
+   "end": 166,
+   "start": 137,
+   "kind": "class"
+  },
+  "Topology.CWComplex.OfDiscreteClosed": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 1082,
+   "end": 1114,
+   "start": 1080,
+   "kind": "def"
+  },
+  "Topology.CWComplex.OneSkeletonGraph": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Graph.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Graph",
+   "line": 34,
+   "end": 47,
+   "start": 32,
+   "kind": "def"
+  },
+  "Topology.CWComplex.OneSkeletonGraph.adj_iff": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Graph.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Graph",
+   "line": 78,
+   "end": 79,
+   "start": 77,
+   "kind": "lemma"
+  },
+  "Topology.CWComplex.OneSkeletonGraph.exists_isLoopAt_iff": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Graph.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Graph",
+   "line": 58,
+   "end": 62,
+   "start": 58,
+   "kind": "lemma"
+  },
+  "Topology.CWComplex.OneSkeletonGraph.exists_isLoopAt_iff_subsingleton": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Graph.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Graph",
+   "line": 64,
+   "end": 71,
+   "start": 64,
+   "kind": "lemma"
+  },
+  "Topology.CWComplex.OneSkeletonGraph.isLink_iff_pair": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Graph.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Graph",
+   "line": 53,
+   "end": 56,
+   "start": 53,
+   "kind": "lemma"
+  },
+  "Topology.CWComplex.Subcomplex.instCWComplex": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Subcomplex.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Subcomplex",
+   "line": 125,
+   "end": 127,
+   "start": 124,
+   "kind": "instance"
+  },
+  "Topology.CWComplex.Subcomplex.mk'": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 783,
+   "end": 787,
+   "start": 780,
+   "kind": "def"
+  },
+  "Topology.CWComplex.exists_cellFrontier_one_eq": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 458,
+   "end": 467,
+   "start": 458,
+   "kind": "lemma"
+  },
+  "Topology.CWComplex.instRelCWComplex": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 169,
+   "end": 181,
+   "start": 168,
+   "kind": "instance"
+  },
+  "Topology.CWComplex.ofDiscreteTopology": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 1117,
+   "end": 1119,
+   "start": 1116,
+   "kind": "instance"
+  },
   "Topology.IsClosedEmbedding": {
    "file": "Mathlib/Topology/Defs/Induced.lean",
    "module": "Mathlib.Topology.Defs.Induced",
@@ -59496,6 +60234,366 @@
    "end": 319,
    "start": 316,
    "kind": "lemma"
+  },
+  "Topology.RelCWComplex": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 103,
+   "end": 135,
+   "start": 98,
+   "kind": "class"
+  },
+  "Topology.RelCWComplex.Finite": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Finite.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Finite",
+   "line": 62,
+   "end": 71,
+   "start": 61,
+   "kind": "class"
+  },
+  "Topology.RelCWComplex.FiniteDimensional": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Finite.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Finite",
+   "line": 45,
+   "end": 48,
+   "start": 44,
+   "kind": "class"
+  },
+  "Topology.RelCWComplex.FiniteType": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Finite.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Finite",
+   "line": 54,
+   "end": 57,
+   "start": 53,
+   "kind": "class"
+  },
+  "Topology.RelCWComplex.Subcomplex": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 663,
+   "end": 671,
+   "start": 661,
+   "kind": "structure"
+  },
+  "Topology.RelCWComplex.Subcomplex.closedCell_subset_of_mem": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Subcomplex.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Subcomplex",
+   "line": 37,
+   "end": 43,
+   "start": 36,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.Subcomplex.disjoint_openCell_subcomplex_of_notMem": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Subcomplex.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Subcomplex",
+   "line": 74,
+   "end": 77,
+   "start": 73,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.Subcomplex.finiteDimensional_subcomplex_of_finiteDimensional": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Subcomplex.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Subcomplex",
+   "line": 160,
+   "end": 165,
+   "start": 159,
+   "kind": "instance"
+  },
+  "Topology.RelCWComplex.Subcomplex.finiteType_subcomplex_of_finiteType": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Subcomplex.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Subcomplex",
+   "line": 153,
+   "end": 157,
+   "start": 152,
+   "kind": "instance"
+  },
+  "Topology.RelCWComplex.Subcomplex.finite_subcomplex_of_finite": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Subcomplex.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Subcomplex",
+   "line": 169,
+   "end": 171,
+   "start": 167,
+   "kind": "instance"
+  },
+  "Topology.RelCWComplex.Subcomplex.instRelCWComplex": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Subcomplex.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Subcomplex",
+   "line": 86,
+   "end": 122,
+   "start": 84,
+   "kind": "instance"
+  },
+  "Topology.RelCWComplex.Subcomplex.mk'": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 751,
+   "end": 778,
+   "start": 748,
+   "kind": "def"
+  },
+  "Topology.RelCWComplex.Subcomplex.mk''": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 792,
+   "end": 798,
+   "start": 789,
+   "kind": "def"
+  },
+  "Topology.RelCWComplex.cellFrontier": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 214,
+   "end": 215,
+   "start": 212,
+   "kind": "def"
+  },
+  "Topology.RelCWComplex.cellFrontier_one_eq": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 447,
+   "end": 456,
+   "start": 446,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.cellFrontier_subset_skeletonLT": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 929,
+   "end": 938,
+   "start": 928,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.cellFrontier_union_openCell_eq_closedCell": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 278,
+   "end": 282,
+   "start": 277,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.closed": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 368,
+   "end": 372,
+   "start": 368,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.closedCell": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 209,
+   "end": 210,
+   "start": 207,
+   "kind": "def"
+  },
+  "Topology.RelCWComplex.closedCell_zero_eq_singleton": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 396,
+   "end": 398,
+   "start": 395,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.closure_openCell_eq_closedCell": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 360,
+   "end": 366,
+   "start": 359,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.disjointBase": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 236,
+   "end": 238,
+   "start": 235,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.disjoint_interior_base_closedCell": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 1063,
+   "end": 1072,
+   "start": 1063,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.disjoint_openCell_of_ne": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 241,
+   "end": 244,
+   "start": 240,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.disjoint_skeletonLT_openCell": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 1025,
+   "end": 1034,
+   "start": 1023,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.disjoint_skeleton_openCell": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 1038,
+   "end": 1040,
+   "start": 1036,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.finiteType_mkFiniteType": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Finite.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Finite",
+   "line": 115,
+   "end": 136,
+   "start": 114,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.finite_iff_finite_cells": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Finite.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Finite",
+   "line": 363,
+   "end": 364,
+   "start": 361,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.finite_mkFinite": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Finite.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Finite",
+   "line": 242,
+   "end": 263,
+   "start": 241,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.iUnion_openCell_eq_skeleton": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 978,
+   "end": 980,
+   "start": 978,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.iUnion_skeleton_eq_complex": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 995,
+   "end": 1000,
+   "start": 994,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.isClosed_of_disjoint_openCell_or_isClosed_inter_closedCell": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 589,
+   "end": 599,
+   "start": 587,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.isClosed_of_isClosed_inter_openCell_or_isClosed_inter_closedCell": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 569,
+   "end": 585,
+   "start": 567,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.isCompact_cellFrontier": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 350,
+   "end": 352,
+   "start": 349,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.isCompact_closedCell": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 341,
+   "end": 343,
+   "start": 340,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.mkFinite": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Finite.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Finite",
+   "line": 193,
+   "end": 239,
+   "start": 189,
+   "kind": "def"
+  },
+  "Topology.RelCWComplex.mkFiniteType": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Finite.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Finite",
+   "line": 82,
+   "end": 112,
+   "start": 79,
+   "kind": "def"
+  },
+  "Topology.RelCWComplex.openCell": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 205,
+   "end": 205,
+   "start": 203,
+   "kind": "def"
+  },
+  "Topology.RelCWComplex.skeleton": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 857,
+   "end": 858,
+   "start": 855,
+   "kind": "abbrev"
+  },
+  "Topology.RelCWComplex.skeletonLT_union_iUnion_closedCell_eq_skeletonLT_succ": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 956,
+   "end": 962,
+   "start": 955,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.skeletonLT_zero_eq_base": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 868,
+   "end": 869,
+   "start": 868,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.skeleton_inter_closedCell_eq_skeleton_inter_cellFrontier": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 1056,
+   "end": 1059,
+   "start": 1054,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.skeleton_monotone": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 901,
+   "end": 902,
+   "start": 900,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.skeleton_union_iUnion_closedCell_eq_skeleton_succ": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 965,
+   "end": 967,
+   "start": 964,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.toCWComplex": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 185,
+   "end": 195,
+   "start": 183,
+   "kind": "def"
   },
   "Topology.instIsLowerProd": {
    "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",

@@ -295,3 +295,151 @@ thm:fundamental-group-orbit-space:
     note: >-
       Part (5).
     checked: 2026-12-24
+
+# Batch B4 of the import of general topology from Mathlib (issue 247): CW complexes.
+
+def:relative-cw-complex:
+  - decl: [Topology.RelCWComplex, Topology.CWComplex.instRelCWComplex, Topology.RelCWComplex.toCWComplex, Topology.RelCWComplex.openCell, Topology.RelCWComplex.closedCell, Topology.RelCWComplex.cellFrontier, Topology.RelCWComplex.skeleton]
+    match: definition
+    note: >-
+      In Mathlib a relative CW complex is a subset C of a topological space X, which need not be a
+      Hausdorff space, with a base D that is closed in X. The set C is closed if X is a Hausdorff space.
+      The statement here is the case in which X is a Hausdorff space and C is X. The characteristic maps
+      are defined on the unit balls of the maximum norm, that is, on cubes. Closure finiteness and the
+      weak topology are stated with the images of the closed balls, the closed cells. The second and the
+      third declaration compare an absolute CW complex with a relative one whose base is empty. The
+      skeletons are indexed by the natural numbers and infinity.
+    checked: 2026-12-24
+
+prop:cw-closed-cells:
+  - decl: [Topology.RelCWComplex.closure_openCell_eq_closedCell, Topology.RelCWComplex.cellFrontier_union_openCell_eq_closedCell, Topology.RelCWComplex.isCompact_closedCell, Topology.RelCWComplex.isCompact_cellFrontier, Topology.RelCWComplex.cellFrontier_subset_skeletonLT, Topology.RelCWComplex.disjoint_skeletonLT_openCell, Topology.RelCWComplex.closedCell_zero_eq_singleton, Topology.RelCWComplex.cellFrontier_one_eq]
+    match: same
+    note: >-
+      Part (1). In Mathlib the closed cell and the frontier are defined as the images of the closed ball
+      and of the sphere under the characteristic map. The fifth and the sixth declaration show that the
+      frontier is disjoint from the open cell.
+    checked: 2026-12-24
+  - decl: [Topology.RelCWComplex.closed]
+    match: same
+    note: >-
+      Part (2).
+    checked: 2026-12-24
+  - decl: [Topology.RelCWComplex.isClosed_of_isClosed_inter_openCell_or_isClosed_inter_closedCell, Topology.RelCWComplex.isClosed_of_disjoint_openCell_or_isClosed_inter_closedCell]
+    match: same
+    note: >-
+      Part (3). The second declaration is the case of sets that are disjoint from some of the cells.
+    checked: 2026-12-24
+  - decl: [Topology.RelCWComplex.disjoint_interior_base_closedCell]
+    match: same
+    note: >-
+      Part (4).
+    checked: 2026-12-24
+
+def:relative-cw-subcomplex:
+  - decl: [Topology.RelCWComplex.Subcomplex, Topology.RelCWComplex.Subcomplex.mk']
+    match: definition
+    note: >-
+      In Mathlib a subcomplex is a closed set that is the union of the base and of a family of open
+      cells. The second declaration constructs a subcomplex from the condition used here, for Hausdorff
+      spaces.
+    checked: 2026-12-24
+
+prop:cw-subcomplexes:
+  - decl: [Topology.RelCWComplex.disjointBase, Topology.RelCWComplex.disjoint_openCell_of_ne, Topology.RelCWComplex.Subcomplex.disjoint_openCell_subcomplex_of_notMem]
+    match: same
+    note: >-
+      The first assertion: different cells are disjoint, and the cells are disjoint from the base. The
+      last declaration is the assertion for subcomplexes.
+    checked: 2026-12-24
+  - decl: [Topology.RelCWComplex.Subcomplex.mk', Topology.RelCWComplex.Subcomplex.closedCell_subset_of_mem]
+    match: same
+    note: >-
+      The equivalence of (a) and (b).
+    checked: 2026-12-24
+  - decl: [Topology.RelCWComplex.Subcomplex.instRelCWComplex, Topology.RelCWComplex.Subcomplex.mk'']
+    match: partial
+    note: >-
+      The implication from (b) to (c). The second declaration is a converse for a structure of a
+      relative CW complex on Y as a subset of X. In Mathlib such a structure contains more than the
+      condition (c) here, namely a criterion for the closed subsets of X that are contained in Y.
+    checked: 2026-12-24
+
+prop:cw-skeletons:
+  - decl: [Topology.RelCWComplex.skeletonLT_zero_eq_base, Topology.RelCWComplex.skeleton_monotone, Topology.RelCWComplex.iUnion_skeleton_eq_complex, Topology.RelCWComplex.iUnion_openCell_eq_skeleton]
+    match: partial
+    note: >-
+      Part (1). In Mathlib the skeletons are defined as subcomplexes, by means of the closed cells. The
+      last declaration describes them with open cells.
+    checked: 2026-12-24
+  - decl: [Topology.RelCWComplex.skeletonLT_union_iUnion_closedCell_eq_skeletonLT_succ, Topology.RelCWComplex.skeleton_union_iUnion_closedCell_eq_skeleton_succ]
+    match: partial
+    note: >-
+      Part (2).
+    checked: 2026-12-24
+  - decl: [Topology.RelCWComplex.disjoint_skeleton_openCell, Topology.RelCWComplex.skeleton_inter_closedCell_eq_skeleton_inter_cellFrontier]
+    match: partial
+    note: >-
+      Part (3).
+    checked: 2026-12-24
+
+def:finite-cw-complex:
+  - decl: [Topology.RelCWComplex.Finite, Topology.RelCWComplex.FiniteType, Topology.RelCWComplex.FiniteDimensional]
+    match: definition
+    note: >-
+      In Mathlib a relative CW complex is finite if it is of finite type and finite-dimensional. This is
+      equivalent to the condition here by the next proposition.
+    checked: 2026-12-24
+
+prop:finite-cw-complexes:
+  - decl: [Topology.RelCWComplex.finite_iff_finite_cells]
+    match: same
+    note: >-
+      Part (1).
+    checked: 2026-12-24
+  - decl: [Topology.RelCWComplex.Subcomplex.finite_subcomplex_of_finite, Topology.RelCWComplex.Subcomplex.finiteType_subcomplex_of_finiteType, Topology.RelCWComplex.Subcomplex.finiteDimensional_subcomplex_of_finiteDimensional]
+    match: same
+    note: >-
+      Part (2).
+    checked: 2026-12-24
+  - decl: [Topology.RelCWComplex.mkFiniteType, Topology.RelCWComplex.finiteType_mkFiniteType, Topology.RelCWComplex.mkFinite, Topology.RelCWComplex.finite_mkFinite]
+    match: general
+    note: >-
+      Part (3). The space need not be a Hausdorff space.
+    checked: 2026-12-24
+
+ex:relative-cw-complexes:
+  - decl: [Topology.CWComplex.OfDiscreteClosed, Topology.CWComplex.ofDiscreteTopology]
+    match: partial
+    note: >-
+      The first assertion of part (1). The first declaration is about closed subsets of a topological
+      space whose subspace topology is discrete.
+    checked: 2026-12-24
+
+def:one-skeleton-multigraph:
+  - decl: [Topology.CWComplex.exists_cellFrontier_one_eq, Topology.CWComplex.OneSkeletonGraph]
+    match: definition
+    note: >-
+      The first declaration says that the frontier of a 1-cell consists of one or two 0-cells.
+    checked: 2026-12-24
+
+prop:one-skeleton-multigraph:
+  - decl: [Topology.CWComplex.OneSkeletonGraph.isLink_iff_pair, Topology.CWComplex.OneSkeletonGraph.adj_iff]
+    match: partial
+    note: >-
+      Part (1).
+    checked: 2026-12-24
+  - decl: [Topology.CWComplex.OneSkeletonGraph.exists_isLoopAt_iff, Topology.CWComplex.OneSkeletonGraph.exists_isLoopAt_iff_subsingleton]
+    match: partial
+    note: >-
+      Part (2).
+    checked: 2026-12-24
+
+def:cw-decomposition:
+  - decl: [TopCat.RelativeCWComplex, TopCat.CWComplex]
+    match: definition
+    note: >-
+      The structure is given on a continuous map from A to X. It consists of a sequence of spaces that
+      begins with A, in which every space is obtained from the preceding one by attaching discs, that
+      is, by a pushout of a sum of the inclusions of spheres into discs, and of an isomorphism of X with
+      the colimit of the sequence.
+    checked: 2026-12-24
