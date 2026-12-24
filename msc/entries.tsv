@@ -326,10 +326,15 @@ stem	primary	secondary	note
 46-functional-analysis/24-positivity	46L05		
 46-functional-analysis/25-ideals	46L05	46H10	
 46-functional-analysis/26-hereditary-subalgebras	46L05		
+46-functional-analysis/103-unitary-group-cstar	46L05	22A05	
+46-functional-analysis/105-projections-extreme-points	46L05	46B20	
+46-functional-analysis/106-hilbert-cstar-modules	46L08	46L05	
+46-functional-analysis/107-matrices-over-cstar-algebras	46L05	46L07	
 46-functional-analysis/27-von-neumann	46L10	46L05	
 46-functional-analysis/28-representations	46L05		
 46-functional-analysis/29-states	46L30	46L05	
 46-functional-analysis/30-spectral-theorem	46L10	47B15 47A60	
+46-functional-analysis/104-normal-elements	46L05	47B15 47A62	
 46-functional-analysis/31-normal-functionals	46L10	46L30	
 46-functional-analysis/32-w-star-algebras	46L10	46L05	Sakai's characterisation, the enveloping von Neumann algebra
 46-functional-analysis/33-abelian-von-neumann	46L10		
@@ -345,6 +350,7 @@ stem	primary	secondary	note
 46-functional-analysis/41-af-algebras	46L35	46L05 19K14	Elliott's classification, dimension groups
 46-functional-analysis/42-multipliers-extensions	46L05	19K33	
 46-functional-analysis/43-completely-positive	46L07	46L05	
+46-functional-analysis/108-positive-linear-maps	46L05	46L30 46L07	
 46-functional-analysis/44-tensor-products	46L06	46L05	
 46-functional-analysis/45-cuntz-algebras	46L05	46L35	
 46-functional-analysis/46-primitive-ideal-space	46L05	46L45 54D10	

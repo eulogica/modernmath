@@ -82,22 +82,14 @@ $\pi(B)H$, and every irreducible representation of $B$ extends uniquely; for the
 topologies one writes $B=L\cap L^*$ for a closed left ideal $L$ and compares the
 hull--kernel closures.
 
-\begin{definition}[Hilbert modules]\label{def:hilbert-module}
-\uses{def:cstar-algebra}
-\source{\cite[Definition~2.1]{RaeburnWilliams1998};
-  \cite[Definition~2.8]{RaeburnWilliams1998}; \cite[Definition~2.24]{RaeburnWilliams1998};
-  \cite[Definition~3.1]{RaeburnWilliams1998}; \cite[Section~3.2]{RaeburnWilliams1998};
-  \cite[Chapters~1 and~7]{Lance1995}}
-Let $B$ be a C*-algebra. An \emph{inner product $B$-module} is a right $B$-module
-$E$ with a map $\langle\cdot,\cdot\rangle\colon E\times E\to B$ that is linear in
-the second variable and satisfies $\langle\xi,\eta b\rangle=\langle\xi,\eta\rangle b$,
-$\langle\xi,\eta\rangle^*=\langle\eta,\xi\rangle$, $\langle\xi,\xi\rangle\geq0$, and
-$\langle\xi,\xi\rangle=0$ only for $\xi=0$.
-It is a \emph{Hilbert $B$-module} if it is complete in the norm
-$\|\xi\|=\|\langle\xi,\xi\rangle\|^{1/2}$, and it is \emph{full} if the inner
-products span a dense subspace of $B$.
-The algebra $\mathcal K(E)$ of \emph{compact operators} on $E$ is the closed span
-of the operators $\theta_{\xi,\eta}\colon\zeta\mapsto\xi\langle\eta,\zeta\rangle$. An \emph{$A$--$B$-imprimitivity
+\begin{definition}[Imprimitivity bimodules and Morita equivalence]\label{def:imprimitivity-bimodule}
+\uses{def:hilbert-module, prop:module-compact-operators}
+\source{\cite[Definition~3.1]{RaeburnWilliams1998}; \cite[Section~3.2]{RaeburnWilliams1998};
+  \cite[Chapter~7]{Lance1995}}
+Let $A$ and $B$ be C*-algebras. A \emph{left Hilbert $A$-module} is a left $A$-module with
+an inner product ${}_A\langle\cdot,\cdot\rangle$ in $A$ that satisfies the conditions of
+Definition~\ref{def:hilbert-module} with left and right exchanged; so it is linear in the first
+variable, and ${}_A\langle a\xi,\eta\rangle=a\,{}_A\langle\xi,\eta\rangle$. An \emph{$A$--$B$-imprimitivity
 bimodule} is an $A$--$B$-bimodule that is a full left Hilbert $A$-module and a full
 right Hilbert $B$-module, with compatible actions and
 ${}_A\langle\xi,\eta\rangle\zeta=\xi\langle\eta,\zeta\rangle_B$; $A$ and $B$ are \emph{Morita equivalent}
@@ -105,12 +97,12 @@ if there is such a bimodule.
 \end{definition}
 
 \begin{theorem}[Rieffel homeomorphism]\label{thm:rieffel-homeomorphism}
-\uses{def:hilbert-module, def:primitive-ideal-space}
+\uses{def:imprimitivity-bimodule, prop:module-compact-operators, def:primitive-ideal-space}
 \source{\cite[Proposition~3.8]{RaeburnWilliams1998};
   \cite[Corollary~3.32]{RaeburnWilliams1998}; \cite[Corollary~3.33]{RaeburnWilliams1998}}
 \begin{enumerate}
 \item Every full Hilbert $B$-module $E$ is a $\mathcal K(E)$--$B$-imprimitivity
-  bimodule, with
+  bimodule, where $\mathcal K(E)$ is the algebra of the compact operators of $E$ (Proposition~\ref{prop:module-compact-operators}), with
   ${}_{\mathcal K(E)}\langle\xi,\eta\rangle=\theta_{\xi,\eta}$; in particular
   $\mathcal K(E)$ is Morita equivalent to $B$.
 \item If $X$ is an $A$--$B$-imprimitivity bimodule, induction along $X$ carries
@@ -180,9 +172,8 @@ later \cite[4.3.18]{Pedersen2018}. The characterisation of sober spaces by Baire
 subspaces is from a note of Hofmann of 1980 \cite[Proposition~1.8 and Corollary~1.9]{Hofmann1980}. The statements on
 hereditary subalgebras follow \cite[4.1.9 and~4.1.10, with their proofs]{Pedersen2018}.
 
-Modules with an inner product in an operator algebra appear in Kaplansky's paper of 1953, for
-commutative algebras \cite{Kaplansky1953Modules}. Paschke set out the general theory in 1973
-\cite{Paschke1973}. Rieffel used such modules in 1974 to construct induced representations
+The origin of Hilbert modules is told in the History of Page~\ref{sec:hilbert-cstar-modules}.
+Rieffel used such modules in 1974 to construct induced representations
 of C*-algebras, a framework for the theory of Mackey for locally compact groups
 \cite{Rieffel1974Induced}, and carried Morita equivalence over from rings to C*-algebras
 \cite{Rieffel1974Morita}. The text follows the book of Raeburn and Williams

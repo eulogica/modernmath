@@ -100,6 +100,21 @@ consists of the operators $T\oplus\cdots\oplus T$ with $T\in A''$, and to the
 vector $(x_1,\dots,x_n)$.
 :::
 
+:::{prf:proposition} Projections and the commutant
+:label: prop-projections-commutant
+
+Let $M$ be a von Neumann algebra on $H$, and let $e\in B(H)$ with $e^2=e$. Then $e\in M$ if and only if
+$e(H)$ and $\ker e$ are invariant under every operator in $M'$. If moreover $e=e^*$, then $e\in M$ if and only if $e(H)$ is
+invariant under every operator in $M'$.
+:::
+
+:::{prf:proof}
+By {prf:ref}`thm-double-commutant`, $M=M''$, so $e\in M$ if and only if $e$ commutes with every $T\in M'$. If $eT=Te$, then $T$ maps
+$e(H)$ and $\ker e$ into themselves. Conversely, if this holds, then $eTx=eT(ex)+eT(x-ex)=Tex$ for all $x\in H$. Now let $e=e^*$, and let
+$e(H)$ be invariant under every operator in $M'$. If $T\in M'$, then $T^*\in M'$, and $T$ maps $\ker e=e(H)^\perp$ into itself, because $T^*$ maps $e(H)$
+into itself.
+:::
+
 :::{prf:theorem} Kaplansky's density theorem
 :label: thm-kaplansky-density
 
