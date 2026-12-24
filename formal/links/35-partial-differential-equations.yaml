@@ -1,0 +1,107 @@
+# Formalisations of statements of the area Partial differential equations (35-XX)
+# (see formal/README.md).
+
+def:uniformly-elliptic:
+  - decl: [TauCeti.PDE.UniformlyEllipticOn]
+    source: tauceti
+    match: definition
+    note: >-
+      The conditions on the matrices A(x), with the second in the equivalent
+      form |η · A(x)ξ| ≤ Λ |η| |ξ|. Tau Ceti asks them for all x in Ω instead
+      of almost all x, and assumes the measurability of the coefficients and
+      the bounds for b and c in the theorems.
+    checked: 2026-12-24
+
+def:elliptic-form:
+  - decl: [TauCeti.PDE.energyFormH1]
+    source: tauceti
+    match: definition
+    note: >-
+      energyFormH1 a b c u v is this integral, for functions u and v in H¹(Ω)
+      and any coefficients. The assumptions on the coefficients are part of
+      the theorems.
+    checked: 2026-12-24
+
+prop:elliptic-form-estimates:
+  - decl: [TauCeti.PDE.UniformlyEllipticOn.norm_energyFormH1_le, TauCeti.PDE.UniformlyEllipticOn.garding_energyFormH1_self_of_mass_lower_bound, TauCeti.PDE.UniformlyEllipticOn.mul_norm_sq_le_energyFormH1_self_of_subset_slab, TauCeti.PDE.UniformlyEllipticOn.isCoercive_energyFormH1L0_of_mass_lower_bound]
+    source: tauceti
+    match: partial
+    note: >-
+      In order, items (1) to (4). The second is stated for a lower bound δ of
+      c; δ = -γ gives item (2). The third is for hyperplanes orthogonal to a
+      coordinate axis, with the constant (λ² - β²d²)/(2λ(1 + d²)), which is at
+      most the constant of this page. The fourth is stated on H₀¹(Ω).
+    checked: 2026-12-24
+
+ex:dirichlet-form-whole-space:
+  - decl: [TauCeti.PDE.not_isCoercive_energyFormH1L0_top]
+    source: tauceti
+    match: partial
+    note: >-
+      On the whole space the form with b = 0 and c = 0 is not coercive, for
+      all bounded coefficients A. The coercivity for -Δ + δ is a case of item
+      (4) of Proposition~\ref{prop:elliptic-form-estimates}.
+    checked: 2026-12-24
+
+def:weak-solution-dirichlet:
+  - decl: [TauCeti.PDE.IsWeakSolutionDirichlet]
+    source: tauceti
+    match: definition
+    note: >-
+      The case g = 0 and ℓ(v) = ∫ fv dx with f in L²(Ω). For other boundary
+      values and functionals Tau Ceti writes the two conditions u - g ∈ H₀¹(Ω)
+      and a(u,v) = ℓ(v) for all v in H₀¹(Ω) in the theorems.
+    checked: 2026-12-24
+
+prop:weak-classical-solutions:
+  - decl: [TauCeti.PDE.isWeakSolutionDirichlet_iff_forall_testFunction, TauCeti.PDE.isWeakSolutionDirichlet_one_zero_zero_iff_forall_neg_setIntegral_laplacian_mul_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is item (1) for g = 0 and f in L²(Ω). The second says for the
+      operator -Δ that the weak solutions in H₀¹(Ω) are the solutions in the
+      sense of distributions, which is a step of item (2).
+    checked: 2026-12-24
+
+prop:classical-solutions-zero:
+  - decl: [TauCeti.PDE.exists_isWeakSolutionDirichlet_laplacian_of_contDiffOn]
+    source: tauceti
+    match: same
+    note: >-
+      There is an element of H₀¹(Ω) that is equal to w almost everywhere and
+      is a weak solution for the right-hand side -Δw. The matrix with value 1
+      and the coefficients 0 and 0 describe the operator -Δ.
+    checked: 2026-12-24
+
+thm:dirichlet-problem:
+  - decl: [TauCeti.PDE.existsUnique_sub_mem_w1p0Submodule_forall_energyFormH1_eq, TauCeti.PDE.norm_sub_le_of_sub_mem_w1p0Submodule_of_forall_energyFormH1_eq, TauCeti.PDE.UniformlyEllipticOn.norm_energyFormH1_le, TauCeti.PDE.UniformlyEllipticOn.existsUnique_isWeakSolutionDirichlet_of_subset_slab]
+    source: tauceti
+    match: general
+    note: >-
+      The first is the existence and uniqueness, for coefficients that are
+      only assumed to be measurable and essentially bounded. The second is the
+      estimate with the norm of the bilinear form in place of Λ + β + γ, which
+      is an upper bound for it by the third. The last is the example, for g =
+      0, f in L²(Ω), and hyperplanes orthogonal to a coordinate axis.
+    checked: 2026-12-24
+
+thm:dirichlet-principle:
+  - decl: [TauCeti.PDE.energyFormH1_self_div_two_le_of_forall_energyFormH1_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The weak solution minimises the functional on u + H₀¹(Ω), when the form
+      is symmetric and nonnegative there. The uniqueness of the minimiser and
+      the convergence of the minimising sequences are formalised for quadratic
+      functionals on normed spaces (Corollary~\ref{cor:weak-equation-affine}).
+    checked: 2026-12-24
+
+cor:poisson-equation:
+  - decl: [TauCeti.PDE.existsUnique_isWeakSolutionDirichlet_laplacian_of_subset_ball, TauCeti.PDE.isCompactOperator_dirichletSolutionOperator]
+    source: tauceti
+    match: partial
+    note: >-
+      Existence and uniqueness for a subset of a ball, and the compactness of
+      the solution operator on L²(Ω) for a bounded set Ω and any coercive
+      form. The two estimates are not included.
+    checked: 2026-12-24
