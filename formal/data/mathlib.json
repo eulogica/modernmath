@@ -57416,6 +57416,14 @@
    "start": 124,
    "kind": "instance"
   },
+  "Topology.CWComplex.Subcomplex.mk'": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 783,
+   "end": 787,
+   "start": 780,
+   "kind": "def"
+  },
   "Topology.CWComplex.exists_cellFrontier_one_eq": {
    "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
    "module": "Mathlib.Topology.CWComplex.Classical.Basic",
@@ -59097,14 +59105,6 @@
    "end": 671,
    "start": 661,
    "kind": "structure"
-  },
-  "Topology.RelCWComplex.Subcomplex.closed": {
-   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
-   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
-   "line": 730,
-   "end": 730,
-   "start": 729,
-   "kind": "lemma"
   },
   "Topology.RelCWComplex.Subcomplex.closedCell_subset_of_mem": {
    "file": "Mathlib/Topology/CWComplex/Classical/Subcomplex.lean",

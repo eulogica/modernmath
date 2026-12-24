@@ -94079,6 +94079,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Topology.CWComplex.Subcomplex.mk'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+  "kind": "def",
+  "line": 783,
+  "labels": [
+   "prop:cw-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Topology.CWComplex.exists_cellFrontier_one_eq",
   "source": "mathlib",
   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
@@ -96784,19 +96797,6 @@
   "labels": [
    "def:cw-complex",
    "def:relative-cw-subcomplex"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
-  "decl": "Topology.RelCWComplex.Subcomplex.closed",
-  "source": "mathlib",
-  "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
-  "kind": "lemma",
-  "line": 730,
-  "labels": [
-   "prop:cw-basic"
   ],
   "sha256": null,
   "group": 2,

@@ -302,12 +302,13 @@ def:relative-cw-complex:
   - decl: [Topology.RelCWComplex, Topology.CWComplex.instRelCWComplex, Topology.RelCWComplex.toCWComplex, Topology.RelCWComplex.openCell, Topology.RelCWComplex.closedCell, Topology.RelCWComplex.cellFrontier, Topology.RelCWComplex.skeleton]
     match: definition
     note: >-
-      In Mathlib a relative CW complex is a closed subset C of a topological space X, which need not be a
-      Hausdorff space, with a closed base D. The statement here is the case in which X is a Hausdorff
-      space and C is X. The characteristic maps are defined on the unit balls of the maximum norm, that
-      is, on cubes. Closure finiteness and the weak topology are stated with the images of the closed
-      balls, the closed cells. The second and the third declaration compare an absolute CW complex with a
-      relative one whose base is empty. The skeletons are indexed by the natural numbers and infinity.
+      In Mathlib a relative CW complex is a subset C of a topological space X, which need not be a
+      Hausdorff space, with a base D that is closed in X. The set C is closed if X is a Hausdorff space.
+      The statement here is the case in which X is a Hausdorff space and C is X. The characteristic maps
+      are defined on the unit balls of the maximum norm, that is, on cubes. Closure finiteness and the
+      weak topology are stated with the images of the closed balls, the closed cells. The second and the
+      third declaration compare an absolute CW complex with a relative one whose base is empty. The
+      skeletons are indexed by the natural numbers and infinity.
     checked: 2026-12-24
 
 prop:cw-closed-cells:
@@ -347,8 +348,8 @@ prop:cw-subcomplexes:
   - decl: [Topology.RelCWComplex.disjointBase, Topology.RelCWComplex.disjoint_openCell_of_ne, Topology.RelCWComplex.Subcomplex.disjoint_openCell_subcomplex_of_notMem]
     match: same
     note: >-
-      The first assertion: different cells are disjoint, and the cells are disjoint from the base. The last
-      declaration is the assertion for subcomplexes.
+      The first assertion: different cells are disjoint, and the cells are disjoint from the base. The
+      last declaration is the assertion for subcomplexes.
     checked: 2026-12-24
   - decl: [Topology.RelCWComplex.Subcomplex.mk', Topology.RelCWComplex.Subcomplex.closedCell_subset_of_mem]
     match: same
@@ -356,10 +357,11 @@ prop:cw-subcomplexes:
       The equivalence of (a) and (b).
     checked: 2026-12-24
   - decl: [Topology.RelCWComplex.Subcomplex.instRelCWComplex, Topology.RelCWComplex.Subcomplex.mk'']
-    match: same
+    match: partial
     note: >-
-      The equivalence with (c). In the second declaration the set carries an arbitrary structure of a
-      relative CW complex with the same base.
+      The implication from (b) to (c). The second declaration is a converse for a structure of a
+      relative CW complex on Y as a subset of X. In Mathlib such a structure contains more than the
+      condition (c) here, namely a criterion for the closed subsets of X that are contained in Y.
     checked: 2026-12-24
 
 prop:cw-skeletons:
@@ -409,7 +411,8 @@ ex:relative-cw-complexes:
   - decl: [Topology.CWComplex.OfDiscreteClosed, Topology.CWComplex.ofDiscreteTopology]
     match: partial
     note: >-
-      The first two assertions of part (1).
+      The first assertion of part (1). The first declaration is about closed subsets of a topological
+      space whose subspace topology is discrete.
     checked: 2026-12-24
 
 def:one-skeleton-multigraph:
@@ -436,7 +439,7 @@ def:cw-decomposition:
     match: definition
     note: >-
       The structure is given on a continuous map from A to X. It consists of a sequence of spaces that
-      begins with A, in which every space is obtained from the preceding one by attaching discs, that is,
-      by a pushout of a sum of the inclusions of spheres into discs, and of an isomorphism of X with the
-      colimit of the sequence.
+      begins with A, in which every space is obtained from the preceding one by attaching discs, that
+      is, by a pushout of a sum of the inclusions of spheres into discs, and of an isomorphism of X with
+      the colimit of the sequence.
     checked: 2026-12-24

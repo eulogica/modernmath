@@ -7220,6 +7220,7 @@ group.
 | `Topology.CWComplex.OneSkeletonGraph.exists_isLoopAt_iff_subsingleton` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Graph.lean`, line 64 | `prop:one-skeleton-multigraph` | Mathlib |  |
 | `Topology.CWComplex.OneSkeletonGraph.isLink_iff_pair` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Graph.lean`, line 53 | `prop:one-skeleton-multigraph` | Mathlib |  |
 | `Topology.CWComplex.Subcomplex.instCWComplex` | Mathlib | instance | `Mathlib/Topology/CWComplex/Classical/Subcomplex.lean`, line 125 | `prop:cw-basic` | Mathlib |  |
+| `Topology.CWComplex.Subcomplex.mk'` | Mathlib | def | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 783 | `prop:cw-basic` | Mathlib |  |
 | `Topology.CWComplex.exists_cellFrontier_one_eq` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 458 | `def:one-skeleton-multigraph` | Mathlib |  |
 | `Topology.CWComplex.instRelCWComplex` | Mathlib | instance | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 169 | `def:relative-cw-complex` | Mathlib |  |
 | `Topology.CWComplex.ofDiscreteTopology` | Mathlib | instance | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 1117 | `ex:relative-cw-complexes` | Mathlib |  |
@@ -7428,7 +7429,6 @@ group.
 | `Topology.RelCWComplex.FiniteDimensional` | Mathlib | class | `Mathlib/Topology/CWComplex/Classical/Finite.lean`, line 45 | `def:finite-cw-complex` | Mathlib |  |
 | `Topology.RelCWComplex.FiniteType` | Mathlib | class | `Mathlib/Topology/CWComplex/Classical/Finite.lean`, line 54 | `def:finite-cw-complex` | Mathlib |  |
 | `Topology.RelCWComplex.Subcomplex` | Mathlib | structure | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 663 | `def:cw-complex`, `def:relative-cw-subcomplex` | Mathlib |  |
-| `Topology.RelCWComplex.Subcomplex.closed` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Basic.lean`, line 730 | `prop:cw-basic` | Mathlib |  |
 | `Topology.RelCWComplex.Subcomplex.closedCell_subset_of_mem` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Subcomplex.lean`, line 37 | `prop:cw-subcomplexes` | Mathlib |  |
 | `Topology.RelCWComplex.Subcomplex.disjoint_openCell_subcomplex_of_notMem` | Mathlib | lemma | `Mathlib/Topology/CWComplex/Classical/Subcomplex.lean`, line 74 | `prop:cw-subcomplexes` | Mathlib |  |
 | `Topology.RelCWComplex.Subcomplex.finiteDimensional_subcomplex_of_finiteDimensional` | Mathlib | instance | `Mathlib/Topology/CWComplex/Classical/Subcomplex.lean`, line 160 | `prop:finite-cw-complexes` | Mathlib |  |
