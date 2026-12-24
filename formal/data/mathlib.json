@@ -33941,6 +33941,14 @@
    "start": 128,
    "kind": "instance"
   },
+  "Matrix.instCStarAlgebra": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Matrix.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Matrix",
+   "line": 307,
+   "end": 308,
+   "start": 306,
+   "kind": "def"
+  },
   "Matrix.isIrreducible_iff_exists_pow_pos": {
    "file": "Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean",
    "module": "Mathlib.LinearAlgebra.Matrix.Irreducible.Defs",
@@ -33956,6 +33964,22 @@
    "end": 240,
    "start": 223,
    "kind": "theorem"
+  },
+  "Matrix.l2_opNorm_conjTranspose_mul_self": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Matrix.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Matrix",
+   "line": 210,
+   "end": 214,
+   "start": 210,
+   "kind": "lemma"
+  },
+  "Matrix.l2_opNorm_def": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Matrix.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Matrix",
+   "line": 196,
+   "end": 197,
+   "start": 196,
+   "kind": "lemma"
   },
   "Matrix.mem_unitaryGroup_iff": {
    "file": "Mathlib/LinearAlgebra/UnitaryGroup.lean",

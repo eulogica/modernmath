@@ -2232,6 +2232,15 @@ def:cstar-algebra:
       is not zero.
     checked: 2026-12-24
 
+ex:cstar-algebras:
+  - decl: [Matrix.instCStarAlgebra, Matrix.l2_opNorm_def, Matrix.l2_opNorm_conjTranspose_mul_self]
+    match: partial
+    note: >-
+      The algebra of the complex matrices with n rows and n columns, with the operator norm on Euclidean
+      space. That the bounded operators on a Hilbert space and the algebras of continuous functions are
+      C*-algebras is contained in instances of Mathlib that have no name in the source.
+    checked: 2026-12-24
+
 prop:unitisation:
   - decl: Unitization.instCStarAlgebra
     match: partial

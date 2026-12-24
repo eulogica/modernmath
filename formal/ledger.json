@@ -56088,6 +56088,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Matrix.instCStarAlgebra",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/Matrix.lean",
+  "kind": "def",
+  "line": 307,
+  "labels": [
+   "ex:cstar-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Matrix.isIrreducible_iff_exists_pow_pos",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean",
@@ -56108,6 +56121,32 @@
   "line": 224,
   "labels": [
    "prop:irreducible-matrix-transpose"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.l2_opNorm_conjTranspose_mul_self",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/Matrix.lean",
+  "kind": "lemma",
+  "line": 210,
+  "labels": [
+   "ex:cstar-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.l2_opNorm_def",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/Matrix.lean",
+  "kind": "lemma",
+  "line": 196,
+  "labels": [
+   "ex:cstar-algebras"
   ],
   "sha256": null,
   "group": 2,
