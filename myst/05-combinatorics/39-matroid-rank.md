@@ -188,7 +188,7 @@ For the proof of the inequality let $I$ be a basis of $X\cap Y$, and let $I_X\su
 Let $K$ be a basis of $I_X\cup I_Y$. We have $I_X\cup I_Y\subseteq X\cup Y\subseteq\operatorname{cl}(I_X\cup I_Y)=\operatorname{cl}(K)$,
 so $K$ is a basis of $X\cup Y$ by {prf:ref}`prop-matroid-closure-basis`. Therefore $\varrho(X\cup Y)$ is at most the cardinality of
 $I_X\cup I_Y$, and $\varrho(X\cap Y)$ is at most the cardinality of $I_X\cap I_Y$. The sum of the cardinalities of the union and of the
-intersection is $\varrho(X)+\varrho(Y)$.
+intersection is $\varrho(X)+\varrho(Y)$ by {prf:ref}`prop-cardinality-set-operations`.
 :::
 
 For the matroid of all vectors of a vector space, the first part of the theorem says that all bases of a vector space have the same

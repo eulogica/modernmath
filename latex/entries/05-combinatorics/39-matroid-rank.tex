@@ -75,7 +75,7 @@ r(X\cap Y)+r(X\cup Y)\leq|I_X\cap I_Y|+|I_X\cup I_Y|=|I_X|+|I_Y|=r(X)+r(Y).
 \end{proof}
 
 \begin{proposition}[Independence, closure, and rank]\label{prop:matroid-rank-independence}
-\uses{def:matroid-rank, def:matroid-spanning-set}
+\uses{def:matroid-rank, def:matroid-spanning-set, def:matroid-closure, def:matroid-finite-rank}
 Let $M$ be a matroid on $E$ and let $X\subseteq Y\subseteq E$.
 \begin{enumerate}
 \item If $X$ is finite, then $X$ is independent if and only if $r(X)=|X|$.
@@ -150,7 +150,7 @@ of $X$ in the bond matroid is $|X|-c(E\setminus X)+c(E)$.
 For finitary matroids there is a finer notion of rank, in which infinite sets of different cardinalities are distinguished.
 
 \begin{theorem}[Cardinal rank of finitary matroids]\label{thm:matroid-cardinal-rank}
-\uses{def:matroid-basis-of-set, def:matroid-finite-rank}
+\uses{def:matroid-basis-of-set, def:matroid-finite-rank, def:cardinality, def:cardinal-operations}
 Let $M$ be a finitary matroid on $E$. If $I$ and $J$ are bases of the same subset of $E$, then there is a bijection from $I$ to $J$. For
 $X\subseteq E$ let $\varrho(X)$ be the cardinality of the bases of $X$. Then
 \[
@@ -160,7 +160,7 @@ for all $X,Y\subseteq E$.
 \end{theorem}
 
 \begin{proof}
-\uses{cor:matroid-augmentation, prop:fundamental-circuit, prop:matroid-finitary-circuits, prop:matroid-independent-sets, thm:matroid-restriction, prop:matroid-basis-of-set, prop:matroid-closure-basis, thm:matroid-closure-properties, thm:cardinal-absorption}
+\uses{cor:matroid-augmentation, prop:fundamental-circuit, prop:matroid-finitary-circuits, prop:matroid-independent-sets, thm:matroid-restriction, prop:matroid-basis-of-set, prop:matroid-closure-basis, thm:matroid-closure-properties, thm:cardinal-absorption, prop:cardinality-set-operations}
 Let $I$ and $J$ be bases of a set $X$. If one of the sets $I\setminus J$ and $J\setminus I$ is finite, then they have the same number of
 elements by Corollary~\ref{cor:matroid-augmentation}. Suppose that both sets are infinite. For every $a\in J\setminus I$ the set
 $I\cup\{a\}$ is dependent. The fundamental circuit $C(a,I)$ of Proposition~\ref{prop:fundamental-circuit} is finite by
@@ -178,7 +178,7 @@ For the proof of the inequality let $I$ be a basis of $X\cap Y$, and let $I_X\su
 Let $K$ be a basis of $I_X\cup I_Y$. We have $I_X\cup I_Y\subseteq X\cup Y\subseteq\operatorname{cl}(I_X\cup I_Y)=\operatorname{cl}(K)$,
 so $K$ is a basis of $X\cup Y$ by Proposition~\ref{prop:matroid-closure-basis}. Therefore $\varrho(X\cup Y)$ is at most the cardinality of
 $I_X\cup I_Y$, and $\varrho(X\cap Y)$ is at most the cardinality of $I_X\cap I_Y$. The sum of the cardinalities of the union and of the
-intersection is $\varrho(X)+\varrho(Y)$.
+intersection is $\varrho(X)+\varrho(Y)$ by Proposition~\ref{prop:cardinality-set-operations}.
 \end{proof}
 
 For the matroid of all vectors of a vector space, the first part of the theorem says that all bases of a vector space have the same
