@@ -98,7 +98,7 @@ Lemma~\ref{lem:exponential-self-adjoint}(1).
 \end{proof}
 
 \begin{corollary}[Four unitary elements]\label{cor:four-unitaries}
-\uses{prop:self-adjoint-contraction-unitary}
+\uses{def:unitary-group-cstar, prop:self-adjoint-contraction-unitary}
 \source{\cite[Proposition~I.4.9]{Takesaki1979}; \cite[Proposition~1.4.5]{Sakai1971}; \cite[II.3.2.14]{Blackadar2006}}
 For every $x\in A$ there are $u_1,\dots,u_4\in\mathcal{U}(A)$ and $\lambda_1,\dots,\lambda_4\in\mathbb{C}$ with
 \[
@@ -142,7 +142,7 @@ $\lambda=e^{i\arg(\lambda)}$. The function $\arg$ is continuous on $\mathbb{T}\s
 $u\in\mathcal{U}(A)$ with $\|u-1\|<2$, by Proposition~\ref{prop:distance-unitary-unit}(2).
 
 \begin{theorem}[The logarithm of a unitary element]\label{thm:unitary-logarithm}
-\uses{lem:exponential-self-adjoint, prop:distance-unitary-unit}
+\uses{def:unitary-group-cstar, lem:exponential-self-adjoint, prop:distance-unitary-unit}
 \begin{enumerate}
 \item If $h\in A$ is self-adjoint and $\|h\|\leq\pi$, then $\|\exp(ih)-1\|=2\sin(\tfrac12\|h\|)$.
 \item The map $h\mapsto\exp(ih)$ is a homeomorphism of $\{h\in A_{\mathrm{sa}}:\|h\|<\pi\}$ onto $\{u\in\mathcal{U}(A):\|u-1\|<2\}$. Its
@@ -202,7 +202,7 @@ $k=\arg(e^{-i\theta}u)$. By Lemma~\ref{lem:exponential-self-adjoint}(2), $u=\exp
 \end{proof}
 
 \begin{theorem}[The component of the unit]\label{thm:unitary-group-component}
-\uses{thm:unitary-paths, def:connected-component}
+\uses{def:unitary-group-cstar, thm:unitary-paths, def:connected-component}
 \source{\cite[Proposition~2.1.6]{RordamLarsenLaustsen2000}}
 Let $\mathcal{U}_0(A)$ be the connected component of $1$ in $\mathcal{U}(A)$.
 \begin{enumerate}
@@ -229,7 +229,7 @@ component of $v$.
 \end{proof}
 
 \begin{proposition}[Images under surjective homomorphisms]\label{prop:unitary-lifting}
-\uses{thm:unitary-group-component}
+\uses{def:unitary-group-cstar, thm:unitary-group-component}
 \source{\cite[Lemma~2.1.7]{RordamLarsenLaustsen2000}}
 Let $\pi\colon A\to B$ be a surjective $*$-homomorphism onto a C*-algebra $B\neq0$. Then $\pi(1)$ is the unit of $B$.
 \begin{enumerate}
@@ -279,7 +279,7 @@ If $\gamma$ is a path from $u$ to $v$ in $G$, then $\omega\circ\gamma$ is a path
 \end{proof}
 
 \begin{example}[Matrices and continuous functions]\label{ex:unitary-components}
-\uses{thm:unitary-paths, thm:unitary-group-component, prop:unitary-lifting}
+\uses{def:unitary-group-cstar, thm:unitary-paths, thm:unitary-group-component, prop:unitary-lifting}
 \source{\cite[Corollary~2.1.4]{RordamLarsenLaustsen2000}}
 \begin{enumerate}
 \item If $\sigma(u)$ is finite for all $u\in\mathcal{U}(A)$, as in the algebra $M_n$ of matrices, then every unitary element is $\exp(ih)$
