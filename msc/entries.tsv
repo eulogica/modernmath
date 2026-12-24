@@ -311,6 +311,13 @@ stem	primary	secondary	note
 46-functional-analysis/97-sobolev-spaces	46E35	46B50 35A23	Sobolev spaces of first order; the Rellich–Kondrachov theorem (46B50); the Poincaré inequality (35A23)
 46-functional-analysis/64-bilipschitz-derivatives	46G05	03E15 46T20	
 46-functional-analysis/21-banach-algebras	46H05	46J05 47A10	
+46-functional-analysis/90-spectra-in-algebras	46H05	16U60 15A18	
+46-functional-analysis/91-unitisation-quasi-spectrum	46H05	16U60	
+46-functional-analysis/92-ideals-characters-banach-algebras	46H10	46H40 46J20	
+46-functional-analysis/93-gelfand-radius	46H05	47A10	
+46-functional-analysis/94-spectra-closed-subalgebras	46H10	47A10 46J10	
+46-functional-analysis/95-exponential-banach-algebras	46H30		
+46-functional-analysis/96-gelfand-mazur	46H20	12J05	
 46-functional-analysis/22-cstar-algebras	46L05		
 46-functional-analysis/23-commutative	46L05	46J10 47A60	
 46-functional-analysis/24-positivity	46L05		
