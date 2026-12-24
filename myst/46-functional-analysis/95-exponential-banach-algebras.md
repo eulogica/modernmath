@@ -43,7 +43,12 @@ of $A$. The series converges absolutely, because $\|a^n\|\leq\|a\|^n$ for $n\geq
 The exponential series converges absolutely at every $a\in A$, and $\exp(0)=1$. For $a,b\in A$ we have
 
 $$
-\|\exp(a)-1\|\leq e^{\|a\|}-1,\qquad
+\|\exp(a)-1\|\leq e^{\|a\|}-1
+$$
+
+and
+
+$$
 \|\exp(a)-\exp(b)\|\leq\|a-b\|\,e^{\max\{\|a\|,\|b\|\}}.
 $$
 

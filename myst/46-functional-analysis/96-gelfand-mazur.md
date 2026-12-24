@@ -127,10 +127,10 @@ $p(w)\leq\|w\|_{\mathbb{C}}\leq\sqrt2\,p(w)$ for $w\in A_{\mathbb{C}}$, and $\|a
 The function $p$ is a norm on the real vector space $A_{\mathbb{C}}$, it is complete, and
 
 $$
-p\bigl((a+ib)(c+id)\bigr)\leq\|a\|\|c\|+\|b\|\|d\|+\|a\|\|d\|+\|b\|\|c\|=p(a+ib)\,p(c+id).
+p\bigl((a+ib)(c+id)\bigr)\leq\|a\|\|c\|+\|b\|\|d\|+\|a\|\|d\|+\|b\|\|c\|.
 $$
 
-Since $e^{i\theta}(a+ib)=(a\cos\theta-b\sin\theta)+i(a\sin\theta+b\cos\theta)$, we have
+The right side is $p(a+ib)\,p(c+id)$. Since $e^{i\theta}(a+ib)=(a\cos\theta-b\sin\theta)+i(a\sin\theta+b\cos\theta)$, we have
 $p(e^{i\theta}w)\leq(|\cos\theta|+|\sin\theta|)\,p(w)\leq\sqrt2\,p(w)$, and there is equality in the first place if $w\in A$. This gives
 the last two claims; the maximum of $|\cos\theta|+|\sin\theta|$ is $\sqrt2$. So $\|\cdot\|_{\mathbb{C}}$ is finite, and it is a complete
 norm on the real vector space $A_{\mathbb{C}}$. For $\lambda=|\lambda|e^{i\alpha}$ we have
@@ -151,11 +151,11 @@ Let $B$ be the completion of $A$, and let $C$ be the complexification of the Ban
 hypothesis and {prf:ref}`lem-quasi-nilpotent-divisor`, $\gamma(x)>0$. The norms of the powers of $x$ in $C$ are $\sqrt2$ times those in
 $A$, by {prf:ref}`prop-banach-complexification`, so the Gelfand radius of $x$ in $C$ is also $\gamma(x)$. By
 {prf:ref}`thm-spectral-radius-gelfand-radius` there is $\lambda\in\sigma_C(x)$ with $|\lambda|=\gamma(x)$, and no element of
-$\sigma_C(x)$ has a larger modulus. For $\mu\in\mathbb{C}$ with $\mu\neq0$ and real part $s$ put
+$\sigma_C(x)$ has a larger modulus. For $\mu\in\mathbb{C}$ with $\mu\neq0$ and real part $s$ put $w_\mu=|\mu|^{-2}(x^2-2sx)$. This is an
+element of $A$, and in $C$ we have
 
 $$
-w_\mu=|\mu|^{-2}(x^2-2sx)\in A,\qquad\text{so that}\qquad
-|\mu|^2(1+w_\mu)=(x-\mu)(x-\bar\mu)\text{ in }C .
+|\mu|^2(1+w_\mu)=(x-\mu)(x-\bar\mu).
 $$
 
 An element of $B^+$ is invertible in $B^+$ if and only if it is invertible in $C$, since $b(c+id)=1$ with $b,c,d\in B^+$ implies $bc=1$,

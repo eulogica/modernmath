@@ -156,7 +156,12 @@ second claim follows from (2).
 Let $A$ be a Banach algebra over $\mathbb{C}$ with a unit $1\neq0$, and let $x,y\in A$ with $xy=yx$. Then
 
 $$
-\sigma(x+y)\subseteq\{\lambda+\mu:\lambda\in\sigma(x),\ \mu\in\sigma(y)\},\qquad
+\sigma(x+y)\subseteq\{\lambda+\mu:\lambda\in\sigma(x),\ \mu\in\sigma(y)\}
+$$
+
+and
+
+$$
 \sigma(xy)\subseteq\{\lambda\mu:\lambda\in\sigma(x),\ \mu\in\sigma(y)\}.
 $$
 :::

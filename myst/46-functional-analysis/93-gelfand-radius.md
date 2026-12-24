@@ -89,7 +89,12 @@ limits.
 Let $a$ and $b$ be elements of a normed algebra over $\mathbb{F}$ with $ab=ba$. Then
 
 $$
-\gamma(ab)\leq\gamma(a)\gamma(b),\qquad\gamma(a+b)\leq\gamma(a)+\gamma(b),\qquad
+\gamma(ab)\leq\gamma(a)\gamma(b),\qquad\gamma(a+b)\leq\gamma(a)+\gamma(b)
+$$
+
+and
+
+$$
 |\gamma(a)-\gamma(b)|\leq\gamma(a-b)\leq\|a-b\|.
 $$
 
@@ -101,8 +106,13 @@ Let $r>\gamma(a)$ and $s>\gamma(b)$. By {prf:ref}`thm-gelfand-radius-limit` ther
 $\|b^n\|\leq Cs^n$ for all $n\geq1$. Since $a$ and $b$ commute, $(ab)^n=a^nb^n$, so $\|(ab)^n\|\leq C^2(rs)^n$. The binomial theorem gives
 
 $$
-\|(a+b)^n\|\leq\|a^n\|+\|b^n\|+\sum_{k=1}^{n-1}\binom nk\|a^k\|\,\|b^{n-k}\|
-\leq C^2\sum_{k=0}^{n}\binom nkr^ks^{n-k}=C^2(r+s)^n.
+\|(a+b)^n\|\leq\|a^n\|+\|b^n\|+\sum_{k=1}^{n-1}\binom nk\|a^k\|\,\|b^{n-k}\|,
+$$
+
+and the right side is at most
+
+$$
+C^2\sum_{k=0}^{n}\binom nkr^ks^{n-k}=C^2(r+s)^n.
 $$
 
 By {prf:ref}`thm-gelfand-radius-limit`, $\gamma(ab)\leq rs$ and $\gamma(a+b)\leq r+s$. Let $r$ and $s$ decrease to $\gamma(a)$ and

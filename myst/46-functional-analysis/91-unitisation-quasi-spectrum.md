@@ -205,11 +205,10 @@ The space $(A^+,\|\cdot\|_1)$ is the direct sum of $\mathbb{F}$ and $A$ with the
 ({prf:ref}`prop-direct-sums-banach`). For the product we have
 
 $$
-\|(\lambda+a)(\mu+b)\|_1\leq|\lambda\mu|+|\lambda|\,\|b\|+|\mu|\,\|a\|+\|a\|\,\|b\|
-=\|\lambda+a\|_1\|\mu+b\|_1.
+\|(\lambda+a)(\mu+b)\|_1\leq|\lambda\mu|+|\lambda|\,\|b\|+|\mu|\,\|a\|+\|a\|\,\|b\|,
 $$
 
-The remaining claims are clear.
+and the right side is $\|\lambda+a\|_1\|\mu+b\|_1$. The remaining claims are clear.
 :::
 
 A normed algebra $A$ is called *regular* here if $\|a\|=\sup\{\|ab\|:b\in A,\ \|b\|\leq1\}$ for every $a\in A$. If $A$ has a unit of
