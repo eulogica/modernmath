@@ -9,7 +9,7 @@ A path is a continuous map from $[0,1]$ ({prf:ref}`def-path`), and a space is pa
 
 Path-connected spaces are not empty, like connected spaces ({prf:ref}`def-connected-space`).
 Another name is *pathwise connected*, and with some definitions the empty space has this
-property. Homotopies of paths are not treated here.
+property. Homotopies of paths are treated on [](#sec-fundamental-groupoid).
 
 :::{prf:definition} Path
 :label: def-path

@@ -14493,6 +14493,490 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousMap.Homotopic",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Basic.lean",
+  "kind": "def",
+  "line": 335,
+  "labels": [
+   "def:homotopy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.Homotopic.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Basic.lean",
+  "kind": "theorem",
+  "line": 352,
+  "labels": [
+   "prop:homotopy-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.Homotopic.equivalence",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Basic.lean",
+  "kind": "theorem",
+  "line": 356,
+  "labels": [
+   "prop:homotopy-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.Homotopic.pi",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Basic.lean",
+  "kind": "theorem",
+  "line": 369,
+  "labels": [
+   "prop:homotopy-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.Homotopic.piMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Basic.lean",
+  "kind": "theorem",
+  "line": 376,
+  "labels": [
+   "prop:homotopy-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.Homotopic.prodMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Basic.lean",
+  "kind": "theorem",
+  "line": 363,
+  "labels": [
+   "prop:homotopy-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.Homotopic.prodMk",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Basic.lean",
+  "kind": "theorem",
+  "line": 359,
+  "labels": [
+   "prop:homotopy-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.HomotopicRel",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Basic.lean",
+  "kind": "def",
+  "line": 633,
+  "labels": [
+   "def:homotopy",
+   "def:homotopy-in-class"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.HomotopicRel.comp_continuousMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Basic.lean",
+  "kind": "theorem",
+  "line": 664,
+  "labels": [
+   "prop:homotopy-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.HomotopicRel.equivalence",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Basic.lean",
+  "kind": "theorem",
+  "line": 661,
+  "labels": [
+   "prop:homotopy-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.HomotopicRel.fst_eq_snd",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Basic.lean",
+  "kind": "theorem",
+  "line": 645,
+  "labels": [
+   "def:homotopy-in-class"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.HomotopicWith",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Basic.lean",
+  "kind": "def",
+  "line": 516,
+  "labels": [
+   "def:homotopy-in-class"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.HomotopicWith.refl",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Basic.lean",
+  "kind": "theorem",
+  "line": 523,
+  "labels": [
+   "prop:homotopy-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.HomotopicWith.symm",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Basic.lean",
+  "kind": "theorem",
+  "line": 527,
+  "labels": [
+   "prop:homotopy-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.HomotopicWith.trans",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Basic.lean",
+  "kind": "theorem",
+  "line": 535,
+  "labels": [
+   "prop:homotopy-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.Homotopy",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Basic.lean",
+  "kind": "structure",
+  "line": 76,
+  "labels": [
+   "def:homotopy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.Homotopy.affine",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Affine.lean",
+  "kind": "def",
+  "line": 34,
+  "labels": [
+   "thm:star-convex-contractible"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.Homotopy.curry",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Basic.lean",
+  "kind": "def",
+  "line": 146,
+  "labels": [
+   "prop:homotopies-paths-of-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.Homotopy.curry_one",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Basic.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "prop:homotopies-paths-of-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.Homotopy.curry_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Basic.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "prop:homotopies-paths-of-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.HomotopyEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Equiv.lean",
+  "kind": "structure",
+  "line": 41,
+  "labels": [
+   "def:homotopy",
+   "def:homotopy-type"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.HomotopyEquiv.contractibleSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Contractible.lean",
+  "kind": "theorem",
+  "line": 82,
+  "labels": [
+   "prop:contractible-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.HomotopyEquiv.contractibleSpace_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Contractible.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "prop:contractible-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.HomotopyEquiv.piCongrRight",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Equiv.lean",
+  "kind": "def",
+  "line": 150,
+  "labels": [
+   "prop:homotopy-equivalences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.HomotopyEquiv.prodCongr",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Equiv.lean",
+  "kind": "def",
+  "line": 142,
+  "labels": [
+   "prop:homotopy-equivalences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.HomotopyEquiv.refl",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Equiv.lean",
+  "kind": "def",
+  "line": 117,
+  "labels": [
+   "prop:homotopy-equivalences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.HomotopyEquiv.simplyConnectedSpace",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean",
+  "kind": "theorem",
+  "line": 52,
+  "labels": [
+   "prop:simply-connected-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.HomotopyEquiv.simplyConnectedSpace_iff",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "prop:simply-connected-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.HomotopyEquiv.symm",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Equiv.lean",
+  "kind": "def",
+  "line": 91,
+  "labels": [
+   "prop:homotopy-equivalences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.HomotopyEquiv.trans",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Equiv.lean",
+  "kind": "def",
+  "line": 128,
+  "labels": [
+   "prop:homotopy-equivalences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.HomotopyRel",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Basic.lean",
+  "kind": "abbrev",
+  "line": 544,
+  "labels": [
+   "def:homotopy",
+   "def:homotopy-in-class"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.HomotopyRel.pi",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Product.lean",
+  "kind": "def",
+  "line": 65,
+  "labels": [
+   "prop:homotopy-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.HomotopyRel.prod",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Product.lean",
+  "kind": "def",
+  "line": 94,
+  "labels": [
+   "prop:homotopy-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.HomotopyWith",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Basic.lean",
+  "kind": "structure",
+  "line": 387,
+  "labels": [
+   "def:homotopy-in-class"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.Nullhomotopic",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Contractible.lean",
+  "kind": "def",
+  "line": 29,
+  "labels": [
+   "def:homotopy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.Nullhomotopic.comp_left",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Contractible.lean",
+  "kind": "theorem",
+  "line": 41,
+  "labels": [
+   "prop:null-homotopic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.Nullhomotopic.comp_right",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Contractible.lean",
+  "kind": "theorem",
+  "line": 35,
+  "labels": [
+   "prop:null-homotopic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousMap.abs_mem_subalgebra_closure",
   "source": "mathlib",
   "file": "Mathlib/Topology/ContinuousMap/StoneWeierstrass.lean",
@@ -14905,6 +15389,32 @@
   "line": 371,
   "labels": [
    "prop:compact-open-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.homotopicRel_empty",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Basic.lean",
+  "kind": "theorem",
+  "line": 669,
+  "labels": [
+   "def:homotopy-in-class"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.homotopic_const_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Path.lean",
+  "kind": "theorem",
+  "line": 443,
+  "labels": [
+   "prop:null-homotopic-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -15665,6 +16175,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContractibleSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Contractible.lean",
+  "kind": "class",
+  "line": 52,
+  "labels": [
+   "def:contractible-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContractibleSpace.hequiv",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Contractible.lean",
+  "kind": "theorem",
+  "line": 117,
+  "labels": [
+   "prop:contractible-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContractibleSpace.hequiv_unit",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Contractible.lean",
+  "kind": "theorem",
+  "line": 55,
+  "labels": [
+   "thm:contractible-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContractingWith",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Contracting.lean",
@@ -15868,6 +16417,19 @@
   "line": 302,
   "labels": [
    "thm:banach-fixed-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convex.contractibleSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Contractible.lean",
+  "kind": "theorem",
+  "line": 37,
+  "labels": [
+   "thm:star-convex-contractible"
   ],
   "sha256": null,
   "group": 2,
@@ -32629,6 +33191,267 @@
   "review": "Mathlib"
  },
  {
+  "decl": "FundamentalGroup",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/FundamentalGroup.lean",
+  "kind": "abbrev",
+  "line": 34,
+  "labels": [
+   "def:fundamental-groupoid",
+   "def:homotopy-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FundamentalGroup.fundamentalGroupMulEquivOfPath",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/FundamentalGroup.lean",
+  "kind": "def",
+  "line": 48,
+  "labels": [
+   "prop:change-of-base-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FundamentalGroup.fundamentalGroupMulEquivOfPathConnected",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/FundamentalGroup.lean",
+  "kind": "def",
+  "line": 55,
+  "labels": [
+   "prop:change-of-base-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FundamentalGroup.inv_def",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/FundamentalGroup.lean",
+  "kind": "theorem",
+  "line": 45,
+  "labels": [
+   "def:fundamental-groupoid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FundamentalGroup.map",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/FundamentalGroup.lean",
+  "kind": "def",
+  "line": 79,
+  "labels": [
+   "def:homotopy-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FundamentalGroup.mapOfEq",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/FundamentalGroup.lean",
+  "kind": "def",
+  "line": 85,
+  "labels": [
+   "def:homotopy-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FundamentalGroup.mul_def",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/FundamentalGroup.lean",
+  "kind": "theorem",
+  "line": 44,
+  "labels": [
+   "def:fundamental-groupoid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FundamentalGroup.one_def",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/FundamentalGroup.lean",
+  "kind": "theorem",
+  "line": 43,
+  "labels": [
+   "def:fundamental-groupoid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FundamentalGroupoid",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean",
+  "kind": "structure",
+  "line": 238,
+  "labels": [
+   "def:fundamental-groupoid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FundamentalGroupoid.comp_eq",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean",
+  "kind": "theorem",
+  "line": 296,
+  "labels": [
+   "def:fundamental-groupoid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FundamentalGroupoid.fundamentalGroupoidFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean",
+  "kind": "def",
+  "line": 317,
+  "labels": [
+   "thm:fundamental-groupoid-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FundamentalGroupoid.id_eq_path_refl",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean",
+  "kind": "theorem",
+  "line": 298,
+  "labels": [
+   "def:fundamental-groupoid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FundamentalGroupoid.map",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean",
+  "kind": "def",
+  "line": 301,
+  "labels": [
+   "thm:fundamental-groupoid-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FundamentalGroupoid.map_comp",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean",
+  "kind": "theorem",
+  "line": 312,
+  "labels": [
+   "thm:fundamental-groupoid-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FundamentalGroupoid.map_id",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean",
+  "kind": "theorem",
+  "line": 308,
+  "labels": [
+   "thm:fundamental-groupoid-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FundamentalGroupoid.punitEquivDiscretePUnit",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/PUnit.lean",
+  "kind": "def",
+  "line": 44,
+  "labels": [
+   "ex:fundamental-groupoids"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FundamentalGroupoidFunctor.equivOfHomotopyEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/InducedMaps.lean",
+  "kind": "def",
+  "line": 83,
+  "labels": [
+   "thm:fundamental-groupoid-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FundamentalGroupoidFunctor.homotopicMapsNatIso",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/InducedMaps.lean",
+  "kind": "def",
+  "line": 67,
+  "labels": [
+   "thm:fundamental-groupoid-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FundamentalGroupoidFunctor.piIso",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/Product.lean",
+  "kind": "def",
+  "line": 73,
+  "labels": [
+   "prop:fundamental-groupoid-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FundamentalGroupoidFunctor.prodIso",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/Product.lean",
+  "kind": "def",
+  "line": 176,
+  "labels": [
+   "prop:fundamental-groupoid-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "GaloisConnection.cof_le",
   "source": "mathlib",
   "file": "Mathlib/SetTheory/Cardinal/Cofinality/Basic.lean",
@@ -34938,6 +35761,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Homeomorph.contractibleSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Contractible.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "prop:contractible-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homeomorph.contractibleSpace_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Contractible.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "prop:contractible-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Homeomorph.curry",
   "source": "mathlib",
   "file": "Mathlib/Topology/CompactOpen.lean",
@@ -35120,6 +35969,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Homeomorph.isSimplyConnected_image",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean",
+  "kind": "theorem",
+  "line": 156,
+  "labels": [
+   "prop:simply-connected-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homeomorph.isSimplyConnected_preimage",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean",
+  "kind": "theorem",
+  "line": 161,
+  "labels": [
+   "prop:simply-connected-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Homeomorph.isStrictMap_comp_iff",
   "source": "mathlib",
   "file": "Mathlib/Topology/Maps/Strict/Basic.lean",
@@ -35283,6 +36158,19 @@
   "line": 79,
   "labels": [
    "prop:homeomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homeomorph.toHomotopyEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Equiv.lean",
+  "kind": "def",
+  "line": 73,
+  "labels": [
+   "prop:homotopy-equivalences"
   ],
   "sha256": null,
   "group": 2,
@@ -42689,6 +43577,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsOpen.stronglyLocallyContractibleSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/LocallyContractible.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "prop:locally-contractible-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsOpen.trans",
   "source": "mathlib",
   "file": "Mathlib/Topology/Constructions.lean",
@@ -44513,6 +45414,19 @@
   "line": 89,
   "labels": [
    "prop:sigma-compact-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsSimplyConnected",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean",
+  "kind": "def",
+  "line": 137,
+  "labels": [
+   "def:simply-connected-set"
   ],
   "sha256": null,
   "group": 2,
@@ -49934,6 +50848,19 @@
   "line": 423,
   "labels": [
    "prop:discrete-quotients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LocallyContractibleSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/LocallyContractible.lean",
+  "kind": "def",
+  "line": 81,
+  "labels": [
+   "def:locally-contractible-space"
   ],
   "sha256": null,
   "group": 2,
@@ -55431,6 +56358,32 @@
   "line": 562,
   "labels": [
    "prop:distance-to-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.contractibleSpace_ball",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Connected.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "thm:star-convex-contractible"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.contractibleSpace_closedBall",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Connected.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "thm:star-convex-contractible"
   ],
   "sha256": null,
   "group": 2,
@@ -68733,6 +69686,292 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Path.Homotopic",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Path.lean",
+  "kind": "def",
+  "line": 244,
+  "labels": [
+   "def:path-homotopy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Path.Homotopic.Quotient",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Path.lean",
+  "kind": "def",
+  "line": 297,
+  "labels": [
+   "def:path-homotopy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Path.Homotopic.Quotient.refl_trans",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean",
+  "kind": "theorem",
+  "line": 195,
+  "labels": [
+   "prop:path-homotopy-laws"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Path.Homotopic.Quotient.symm_trans",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean",
+  "kind": "theorem",
+  "line": 213,
+  "labels": [
+   "prop:path-homotopy-laws"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Path.Homotopic.Quotient.trans_assoc",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean",
+  "kind": "theorem",
+  "line": 219,
+  "labels": [
+   "prop:path-homotopy-laws"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Path.Homotopic.Quotient.trans_refl",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean",
+  "kind": "theorem",
+  "line": 201,
+  "labels": [
+   "prop:path-homotopy-laws"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Path.Homotopic.Quotient.trans_symm",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean",
+  "kind": "theorem",
+  "line": 207,
+  "labels": [
+   "prop:path-homotopy-laws"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Path.Homotopic.equivalence",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Path.lean",
+  "kind": "theorem",
+  "line": 265,
+  "labels": [
+   "prop:path-homotopy-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Path.Homotopic.hcomp",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Path.lean",
+  "kind": "theorem",
+  "line": 277,
+  "labels": [
+   "prop:path-homotopy-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Path.Homotopic.map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Path.lean",
+  "kind": "theorem",
+  "line": 273,
+  "labels": [
+   "prop:path-homotopy-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Path.Homotopic.map_trans_evalAt",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/InducedMaps.lean",
+  "kind": "theorem",
+  "line": 39,
+  "labels": [
+   "thm:fundamental-groupoid-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Path.Homotopic.piHomotopy",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Product.lean",
+  "kind": "def",
+  "line": 112,
+  "labels": [
+   "prop:path-homotopy-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Path.Homotopic.pi_proj",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Product.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "prop:path-homotopy-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Path.Homotopic.proj_pi",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Product.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "prop:path-homotopy-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Path.Homotopic.symm₂",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Path.lean",
+  "kind": "theorem",
+  "line": 257,
+  "labels": [
+   "prop:path-homotopy-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Path.Homotopy",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Path.lean",
+  "kind": "abbrev",
+  "line": 52,
+  "labels": [
+   "def:path-homotopy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Path.Homotopy.reflSymmTrans",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean",
+  "kind": "def",
+  "line": 79,
+  "labels": [
+   "prop:path-homotopy-laws"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Path.Homotopy.reflTrans",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean",
+  "kind": "def",
+  "line": 122,
+  "labels": [
+   "prop:path-homotopy-laws"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Path.Homotopy.reflTransSymm",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean",
+  "kind": "def",
+  "line": 64,
+  "labels": [
+   "prop:path-homotopy-laws"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Path.Homotopy.reparam",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Path.lean",
+  "kind": "def",
+  "line": 192,
+  "labels": [
+   "prop:path-homotopy-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Path.Homotopy.transAssoc",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean",
+  "kind": "def",
+  "line": 159,
+  "labels": [
+   "prop:path-homotopy-laws"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Path.Homotopy.transRefl",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean",
+  "kind": "def",
+  "line": 115,
+  "labels": [
+   "prop:path-homotopy-laws"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Path.map",
   "source": "mathlib",
   "file": "Mathlib/Topology/Path.lean",
@@ -75423,6 +76662,19 @@
   "line": 81,
   "labels": [
    "thm:closed-subfields-complex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RealTopologicalVectorSpace.contractibleSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Contractible.lean",
+  "kind": "instance",
+  "line": 42,
+  "labels": [
+   "thm:star-convex-contractible"
   ],
   "sha256": null,
   "group": 2,
@@ -83156,6 +84408,33 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimplyConnectedSpace",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean",
+  "kind": "class",
+  "line": 41,
+  "labels": [
+   "def:n-connected-space",
+   "thm:simply-connected-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimplyConnectedSpace.ofContractible",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean",
+  "kind": "instance",
+  "line": 82,
+  "labels": [
+   "prop:simply-connected-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Specialization.isOpen_toEquiv_preimage",
   "source": "mathlib",
   "file": "Mathlib/Topology/Specialization.lean",
@@ -83397,6 +84676,19 @@
   "line": 218,
   "labels": [
    "prop:standard-symplectic-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StarConvex.contractibleSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Contractible.lean",
+  "kind": "theorem",
+  "line": 27,
+  "labels": [
+   "thm:star-convex-contractible"
   ],
   "sha256": null,
   "group": 2,
@@ -83846,6 +85138,32 @@
   "line": 194,
   "labels": [
    "def:polar"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StronglyLocallyContractibleSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/LocallyContractible.lean",
+  "kind": "class",
+  "line": 96,
+  "labels": [
+   "def:locally-contractible-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StronglyLocallyContractibleSpace.locallyContractible",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/LocallyContractible.lean",
+  "kind": "theorem",
+  "line": 171,
+  "labels": [
+   "prop:locally-contractible-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -90507,6 +91825,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Topology.IsEmbedding.isSimplyConnected_image",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "prop:simply-connected-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Topology.IsEmbedding.isStrictMap",
   "source": "mathlib",
   "file": "Mathlib/Topology/Maps/Strict/Basic.lean",
@@ -91569,6 +92900,19 @@
   "line": 41,
   "labels": [
    "thm:spectral-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsOpenEmbedding.stronglyLocallyContractibleSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/LocallyContractible.lean",
+  "kind": "theorem",
+  "line": 132,
+  "labels": [
+   "prop:locally-contractible-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -102534,6 +103878,20 @@
   "review": "Mathlib"
  },
  {
+  "decl": "contractible_iff_id_nullhomotopic",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Contractible.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "def:contractible-space",
+   "thm:contractible-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "convexHull_union_neg_eq_absConvexHull",
   "source": "mathlib",
   "file": "Mathlib/Analysis/LocallyConvex/AbsConvex.lean",
@@ -105219,6 +106577,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "homotopic_of_indiscrete",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Contractible.lean",
+  "kind": "lemma",
+  "line": 98,
+  "labels": [
+   "prop:null-homotopic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "iSup",
   "source": "mathlib",
   "file": "Mathlib/Order/SetNotation.lean",
@@ -105619,6 +106990,19 @@
   "line": 294,
   "labels": [
    "prop:extremally-disconnected-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "instLocallyPathConnectedSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/LocallyContractible.lean",
+  "kind": "instance",
+  "line": 123,
+  "labels": [
+   "prop:locally-contractible-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -108780,6 +110164,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isSimplyConnected_iff_exists_homotopy_refl_forall_mem",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "prop:simply-connected-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isSimplyConnected_smul_set_iff",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean",
+  "kind": "theorem",
+  "line": 191,
+  "labels": [
+   "prop:simply-connected-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isSimplyConnected_smul_set₀_iff",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "prop:simply-connected-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isSpectralMap_id",
   "source": "mathlib",
   "file": "Mathlib/Topology/Spectral/Hom.lean",
@@ -111183,6 +112606,20 @@
   "review": "Mathlib"
  },
  {
+  "decl": "nullhomotopic_of_indiscrete",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Contractible.lean",
+  "kind": "lemma",
+  "line": 101,
+  "labels": [
+   "prop:contractible-permanence",
+   "prop:null-homotopic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "numDerangements",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/Derangements/Finite.lean",
@@ -112727,6 +114164,58 @@
   "line": 329,
   "labels": [
    "prop:congruent-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "simply_connected_iff_loops_nullhomotopic",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "thm:simply-connected-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "simply_connected_iff_paths_homotopic",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "thm:simply-connected-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "simply_connected_iff_paths_homotopic'",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "thm:simply-connected-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "simply_connected_iff_unique_homotopic",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean",
+  "kind": "theorem",
+  "line": 44,
+  "labels": [
+   "thm:simply-connected-characterisations"
   ],
   "sha256": null,
   "group": 2,

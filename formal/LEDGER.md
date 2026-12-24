@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 92 | 92 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 8725 | 93 | 0 | 8818 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 8839 | 93 | 0 | 8932 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -1128,6 +1128,43 @@ group.
 | `ContinuousLinearMapWOT.tendsto_iff_forall_dual_apply_tendsto` | Mathlib | lemma | `Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean`, line 350 | `prop:wot-convergence` | Mathlib |  |
 | `ContinuousLinearMapWOT.tendsto_iff_forall_inner_apply_tendsto` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/WeakOperatorTopology.lean`, line 47 | `def:operator-topologies`, `prop:wot-hilbert` | Mathlib |  |
 | `ContinuousLinearMapWOT.withSeminorms` | Mathlib | lemma | `Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean`, line 405 | `prop:wot-seminorms` | Mathlib |  |
+| `ContinuousMap.Homotopic` | Mathlib | def | `Mathlib/Topology/Homotopy/Basic.lean`, line 335 | `def:homotopy` | Mathlib |  |
+| `ContinuousMap.Homotopic.comp` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Basic.lean`, line 352 | `prop:homotopy-operations` | Mathlib |  |
+| `ContinuousMap.Homotopic.equivalence` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Basic.lean`, line 356 | `prop:homotopy-operations` | Mathlib |  |
+| `ContinuousMap.Homotopic.pi` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Basic.lean`, line 369 | `prop:homotopy-operations` | Mathlib |  |
+| `ContinuousMap.Homotopic.piMap` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Basic.lean`, line 376 | `prop:homotopy-operations` | Mathlib |  |
+| `ContinuousMap.Homotopic.prodMap` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Basic.lean`, line 363 | `prop:homotopy-operations` | Mathlib |  |
+| `ContinuousMap.Homotopic.prodMk` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Basic.lean`, line 359 | `prop:homotopy-operations` | Mathlib |  |
+| `ContinuousMap.HomotopicRel` | Mathlib | def | `Mathlib/Topology/Homotopy/Basic.lean`, line 633 | `def:homotopy`, `def:homotopy-in-class` | Mathlib |  |
+| `ContinuousMap.HomotopicRel.comp_continuousMap` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Basic.lean`, line 664 | `prop:homotopy-operations` | Mathlib |  |
+| `ContinuousMap.HomotopicRel.equivalence` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Basic.lean`, line 661 | `prop:homotopy-operations` | Mathlib |  |
+| `ContinuousMap.HomotopicRel.fst_eq_snd` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Basic.lean`, line 645 | `def:homotopy-in-class` | Mathlib |  |
+| `ContinuousMap.HomotopicWith` | Mathlib | def | `Mathlib/Topology/Homotopy/Basic.lean`, line 516 | `def:homotopy-in-class` | Mathlib |  |
+| `ContinuousMap.HomotopicWith.refl` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Basic.lean`, line 523 | `prop:homotopy-operations` | Mathlib |  |
+| `ContinuousMap.HomotopicWith.symm` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Basic.lean`, line 527 | `prop:homotopy-operations` | Mathlib |  |
+| `ContinuousMap.HomotopicWith.trans` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Basic.lean`, line 535 | `prop:homotopy-operations` | Mathlib |  |
+| `ContinuousMap.Homotopy` | Mathlib | structure | `Mathlib/Topology/Homotopy/Basic.lean`, line 76 | `def:homotopy` | Mathlib |  |
+| `ContinuousMap.Homotopy.affine` | Mathlib | def | `Mathlib/Topology/Homotopy/Affine.lean`, line 34 | `thm:star-convex-contractible` | Mathlib |  |
+| `ContinuousMap.Homotopy.curry` | Mathlib | def | `Mathlib/Topology/Homotopy/Basic.lean`, line 146 | `prop:homotopies-paths-of-maps` | Mathlib |  |
+| `ContinuousMap.Homotopy.curry_one` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Basic.lean`, line 154 | `prop:homotopies-paths-of-maps` | Mathlib |  |
+| `ContinuousMap.Homotopy.curry_zero` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Basic.lean`, line 153 | `prop:homotopies-paths-of-maps` | Mathlib |  |
+| `ContinuousMap.HomotopyEquiv` | Mathlib | structure | `Mathlib/Topology/Homotopy/Equiv.lean`, line 41 | `def:homotopy`, `def:homotopy-type` | Mathlib |  |
+| `ContinuousMap.HomotopyEquiv.contractibleSpace` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Contractible.lean`, line 82 | `prop:contractible-permanence` | Mathlib |  |
+| `ContinuousMap.HomotopyEquiv.contractibleSpace_iff` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Contractible.lean`, line 86 | `prop:contractible-permanence` | Mathlib |  |
+| `ContinuousMap.HomotopyEquiv.piCongrRight` | Mathlib | def | `Mathlib/Topology/Homotopy/Equiv.lean`, line 150 | `prop:homotopy-equivalences` | Mathlib |  |
+| `ContinuousMap.HomotopyEquiv.prodCongr` | Mathlib | def | `Mathlib/Topology/Homotopy/Equiv.lean`, line 142 | `prop:homotopy-equivalences` | Mathlib |  |
+| `ContinuousMap.HomotopyEquiv.refl` | Mathlib | def | `Mathlib/Topology/Homotopy/Equiv.lean`, line 117 | `prop:homotopy-equivalences` | Mathlib |  |
+| `ContinuousMap.HomotopyEquiv.simplyConnectedSpace` | Mathlib | theorem | `Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean`, line 52 | `prop:simply-connected-permanence` | Mathlib |  |
+| `ContinuousMap.HomotopyEquiv.simplyConnectedSpace_iff` | Mathlib | theorem | `Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean`, line 56 | `prop:simply-connected-permanence` | Mathlib |  |
+| `ContinuousMap.HomotopyEquiv.symm` | Mathlib | def | `Mathlib/Topology/Homotopy/Equiv.lean`, line 91 | `prop:homotopy-equivalences` | Mathlib |  |
+| `ContinuousMap.HomotopyEquiv.trans` | Mathlib | def | `Mathlib/Topology/Homotopy/Equiv.lean`, line 128 | `prop:homotopy-equivalences` | Mathlib |  |
+| `ContinuousMap.HomotopyRel` | Mathlib | abbrev | `Mathlib/Topology/Homotopy/Basic.lean`, line 544 | `def:homotopy`, `def:homotopy-in-class` | Mathlib |  |
+| `ContinuousMap.HomotopyRel.pi` | Mathlib | def | `Mathlib/Topology/Homotopy/Product.lean`, line 65 | `prop:homotopy-operations` | Mathlib |  |
+| `ContinuousMap.HomotopyRel.prod` | Mathlib | def | `Mathlib/Topology/Homotopy/Product.lean`, line 94 | `prop:homotopy-operations` | Mathlib |  |
+| `ContinuousMap.HomotopyWith` | Mathlib | structure | `Mathlib/Topology/Homotopy/Basic.lean`, line 387 | `def:homotopy-in-class` | Mathlib |  |
+| `ContinuousMap.Nullhomotopic` | Mathlib | def | `Mathlib/Topology/Homotopy/Contractible.lean`, line 29 | `def:homotopy` | Mathlib |  |
+| `ContinuousMap.Nullhomotopic.comp_left` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Contractible.lean`, line 41 | `prop:null-homotopic-maps` | Mathlib |  |
+| `ContinuousMap.Nullhomotopic.comp_right` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Contractible.lean`, line 35 | `prop:null-homotopic-maps` | Mathlib |  |
 | `ContinuousMap.abs_mem_subalgebra_closure` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/StoneWeierstrass.lean`, line 115 | `prop:closed-subalgebra-lattice` | Mathlib |  |
 | `ContinuousMap.coev` | Mathlib | def | `Mathlib/Topology/CompactOpen.lean`, line 466 | `def:curried-map` | Mathlib |  |
 | `ContinuousMap.compStarAlgHom'` | Mathlib | def | `Mathlib/Topology/ContinuousMap/Star.lean`, line 91 | `thm:homomorphisms-continuous` | Mathlib |  |
@@ -1160,6 +1197,8 @@ group.
 | `ContinuousMap.exists_restrict_eq_forall_mem_of_closed` | Mathlib | theorem | `Mathlib/Topology/TietzeExtension.lean`, line 507 | `prop:tietze-extension-property`, `thm:tietze-extension` | Mathlib |  |
 | `ContinuousMap.exists_tendsto_compactOpen_iff_forall` | Mathlib | theorem | `Mathlib/Topology/CompactOpen.lean`, line 429 | `prop:compact-open-restriction` | Mathlib |  |
 | `ContinuousMap.homeoFnOfDiscrete` | Mathlib | def | `Mathlib/Topology/CompactOpen.lean`, line 371 | `prop:compact-open-products` | Mathlib |  |
+| `ContinuousMap.homotopicRel_empty` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Basic.lean`, line 669 | `def:homotopy-in-class` | Mathlib |  |
+| `ContinuousMap.homotopic_const_iff` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Path.lean`, line 443 | `prop:null-homotopic-maps` | Mathlib |  |
 | `ContinuousMap.idealOfSet` | Mathlib | def | `Mathlib/Topology/ContinuousMap/Ideals.lean`, line 92 | `def:zero-set-ideal` | Mathlib |  |
 | `ContinuousMap.idealOfSet_closed` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Ideals.lean`, line 98 | `prop:zero-set-ideal` | Mathlib |  |
 | `ContinuousMap.idealOfSet_ofIdeal_eq_closure` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Ideals.lean`, line 188 | `thm:closed-ideals` | Mathlib |  |
@@ -1218,6 +1257,9 @@ group.
 | `ContinuousSup` | Mathlib | class | `Mathlib/Topology/Order/Lattice.lean`, line 45 | `def:topological-lattice` | Mathlib |  |
 | `ContinuousWithinAt` | Mathlib | def | `Mathlib/Topology/Defs/Filter.lean`, line 188 | `def:relative-continuity` | Mathlib |  |
 | `ContinuousWithinAt.mono` | Mathlib | theorem | `Mathlib/Topology/ContinuousOn.lean`, line 242 | `prop:relative-continuity` | Mathlib |  |
+| `ContractibleSpace` | Mathlib | class | `Mathlib/Topology/Homotopy/Contractible.lean`, line 52 | `def:contractible-space` | Mathlib |  |
+| `ContractibleSpace.hequiv` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Contractible.lean`, line 117 | `prop:contractible-permanence` | Mathlib |  |
+| `ContractibleSpace.hequiv_unit` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Contractible.lean`, line 55 | `thm:contractible-characterisations` | Mathlib |  |
 | `ContractingWith` | Mathlib | def | `Mathlib/Topology/MetricSpace/Contracting.lean`, line 42 | `def:contracting-map` | Mathlib |  |
 | `ContractingWith.aposteriori_dist_iterate_fixedPoint_le` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Contracting.lean`, line 290 | `thm:banach-fixed-point` | Mathlib |  |
 | `ContractingWith.apriori_dist_iterate_fixedPoint_le` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Contracting.lean`, line 295 | `thm:banach-fixed-point` | Mathlib |  |
@@ -1234,6 +1276,7 @@ group.
 | `ContractingWith.fixedPoint_unique'` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Contracting.lean`, line 259 | `prop:contraction-inequalities` | Mathlib |  |
 | `ContractingWith.isFixedPt_fixedPoint_iterate` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Contracting.lean`, line 318 | `cor:contracting-iterate` | Mathlib |  |
 | `ContractingWith.tendsto_iterate_fixedPoint` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Contracting.lean`, line 302 | `thm:banach-fixed-point` | Mathlib |  |
+| `Convex.contractibleSpace` | Mathlib | theorem | `Mathlib/Analysis/Convex/Contractible.lean`, line 37 | `thm:star-convex-contractible` | Mathlib |  |
 | `Convex.lipschitzOnWith_of_nnNorm_deriv_le` | Mathlib | theorem | `Mathlib/Analysis/Calculus/MeanValue.lean`, line 759 | `ex:lipschitz-maps` | Mathlib |  |
 | `Convex.toWeakSpace_closure` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/WeakSpace.lean`, line 40 | `thm:locally-convex-mazur`, `thm:mazur` | Mathlib |  |
 | `Countable.LindelofSpace` | Mathlib | instance | `Mathlib/Topology/Compactness/Lindelof.lean`, line 669 | `prop:lindelof-spaces` | Mathlib |  |
@@ -2518,6 +2561,26 @@ group.
 | `Function.minimalPeriod_prodMap` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Lemmas.lean`, line 155 | `prop:minimal-period-operations` | Mathlib |  |
 | `Function.periodicPts` | Mathlib | def | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 199 | `def:periodic-point` | Mathlib |  |
 | `Function.ptsOfPeriod` | Mathlib | def | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 180 | `def:periodic-point` | Mathlib |  |
+| `FundamentalGroup` | Mathlib | abbrev | `Mathlib/AlgebraicTopology/FundamentalGroupoid/FundamentalGroup.lean`, line 34 | `def:fundamental-groupoid`, `def:homotopy-groups` | Mathlib |  |
+| `FundamentalGroup.fundamentalGroupMulEquivOfPath` | Mathlib | def | `Mathlib/AlgebraicTopology/FundamentalGroupoid/FundamentalGroup.lean`, line 48 | `prop:change-of-base-point` | Mathlib |  |
+| `FundamentalGroup.fundamentalGroupMulEquivOfPathConnected` | Mathlib | def | `Mathlib/AlgebraicTopology/FundamentalGroupoid/FundamentalGroup.lean`, line 55 | `prop:change-of-base-point` | Mathlib |  |
+| `FundamentalGroup.inv_def` | Mathlib | theorem | `Mathlib/AlgebraicTopology/FundamentalGroupoid/FundamentalGroup.lean`, line 45 | `def:fundamental-groupoid` | Mathlib |  |
+| `FundamentalGroup.map` | Mathlib | def | `Mathlib/AlgebraicTopology/FundamentalGroupoid/FundamentalGroup.lean`, line 79 | `def:homotopy-groups` | Mathlib |  |
+| `FundamentalGroup.mapOfEq` | Mathlib | def | `Mathlib/AlgebraicTopology/FundamentalGroupoid/FundamentalGroup.lean`, line 85 | `def:homotopy-groups` | Mathlib |  |
+| `FundamentalGroup.mul_def` | Mathlib | theorem | `Mathlib/AlgebraicTopology/FundamentalGroupoid/FundamentalGroup.lean`, line 44 | `def:fundamental-groupoid` | Mathlib |  |
+| `FundamentalGroup.one_def` | Mathlib | theorem | `Mathlib/AlgebraicTopology/FundamentalGroupoid/FundamentalGroup.lean`, line 43 | `def:fundamental-groupoid` | Mathlib |  |
+| `FundamentalGroupoid` | Mathlib | structure | `Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean`, line 238 | `def:fundamental-groupoid` | Mathlib |  |
+| `FundamentalGroupoid.comp_eq` | Mathlib | theorem | `Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean`, line 296 | `def:fundamental-groupoid` | Mathlib |  |
+| `FundamentalGroupoid.fundamentalGroupoidFunctor` | Mathlib | def | `Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean`, line 317 | `thm:fundamental-groupoid-functor` | Mathlib |  |
+| `FundamentalGroupoid.id_eq_path_refl` | Mathlib | theorem | `Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean`, line 298 | `def:fundamental-groupoid` | Mathlib |  |
+| `FundamentalGroupoid.map` | Mathlib | def | `Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean`, line 301 | `thm:fundamental-groupoid-functor` | Mathlib |  |
+| `FundamentalGroupoid.map_comp` | Mathlib | theorem | `Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean`, line 312 | `thm:fundamental-groupoid-functor` | Mathlib |  |
+| `FundamentalGroupoid.map_id` | Mathlib | theorem | `Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean`, line 308 | `thm:fundamental-groupoid-functor` | Mathlib |  |
+| `FundamentalGroupoid.punitEquivDiscretePUnit` | Mathlib | def | `Mathlib/AlgebraicTopology/FundamentalGroupoid/PUnit.lean`, line 44 | `ex:fundamental-groupoids` | Mathlib |  |
+| `FundamentalGroupoidFunctor.equivOfHomotopyEquiv` | Mathlib | def | `Mathlib/AlgebraicTopology/FundamentalGroupoid/InducedMaps.lean`, line 83 | `thm:fundamental-groupoid-functor` | Mathlib |  |
+| `FundamentalGroupoidFunctor.homotopicMapsNatIso` | Mathlib | def | `Mathlib/AlgebraicTopology/FundamentalGroupoid/InducedMaps.lean`, line 67 | `thm:fundamental-groupoid-functor` | Mathlib |  |
+| `FundamentalGroupoidFunctor.piIso` | Mathlib | def | `Mathlib/AlgebraicTopology/FundamentalGroupoid/Product.lean`, line 73 | `prop:fundamental-groupoid-products` | Mathlib |  |
+| `FundamentalGroupoidFunctor.prodIso` | Mathlib | def | `Mathlib/AlgebraicTopology/FundamentalGroupoid/Product.lean`, line 176 | `prop:fundamental-groupoid-products` | Mathlib |  |
 | `GaloisConnection.cof_le` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Cofinality/Basic.lean`, line 174 | `prop:cofinality-orders` | Mathlib |  |
 | `GaloisConnection.isLUB_l_image` | Mathlib | theorem | `Mathlib/Order/GaloisConnection/Basic.lean`, line 73 | `prop:heyting-adjunction` | Mathlib |  |
 | `GeneralizedHeytingAlgebra` | Mathlib | class | `Mathlib/Order/Heyting/Basic.lean`, line 96 | `def:heyting-algebra` | Mathlib |  |
@@ -2695,6 +2758,8 @@ group.
 | `Homeomorph.arrowCongr` | Mathlib | def | `Mathlib/Topology/CompactOpen.lean`, line 182 | `prop:compact-open-maps` | Mathlib |  |
 | `Homeomorph.comp_isStrictMap_iff` | Mathlib | lemma | `Mathlib/Topology/Maps/Strict/Basic.lean`, line 182 | `prop:strict-map-composition` | Mathlib |  |
 | `Homeomorph.continuousMapOfUnique` | Mathlib | def | `Mathlib/Topology/CompactOpen.lean`, line 617 | `prop:compact-open-products` | Mathlib |  |
+| `Homeomorph.contractibleSpace` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Contractible.lean`, line 90 | `prop:contractible-permanence` | Mathlib |  |
+| `Homeomorph.contractibleSpace_iff` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Contractible.lean`, line 94 | `prop:contractible-permanence` | Mathlib |  |
 | `Homeomorph.curry` | Mathlib | def | `Mathlib/Topology/CompactOpen.lean`, line 612 | `thm:exponential-law` | Mathlib |  |
 | `Homeomorph.image_closure` | Mathlib | theorem | `Mathlib/Topology/Homeomorph/Defs.lean`, line 304 | `prop:homeomorphisms` | Mathlib |  |
 | `Homeomorph.image_frontier` | Mathlib | theorem | `Mathlib/Topology/Homeomorph/Defs.lean`, line 316 | `prop:homeomorphisms` | Mathlib |  |
@@ -2709,6 +2774,8 @@ group.
 | `Homeomorph.isOpen_preimage` | Mathlib | theorem | `Mathlib/Topology/Homeomorph/Defs.lean`, line 273 | `prop:homeomorphisms` | Mathlib |  |
 | `Homeomorph.isProperMap` | Mathlib | lemma | `Mathlib/Topology/Maps/Proper/Basic.lean`, line 264 | `prop:proper-map-examples` | Mathlib |  |
 | `Homeomorph.isQuotientMap` | Mathlib | theorem | `Mathlib/Topology/Homeomorph/Defs.lean`, line 243 | `prop:quotient-maps` | Mathlib |  |
+| `Homeomorph.isSimplyConnected_image` | Mathlib | theorem | `Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean`, line 156 | `prop:simply-connected-sets` | Mathlib |  |
+| `Homeomorph.isSimplyConnected_preimage` | Mathlib | theorem | `Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean`, line 161 | `prop:simply-connected-sets` | Mathlib |  |
 | `Homeomorph.isStrictMap_comp_iff` | Mathlib | lemma | `Mathlib/Topology/Maps/Strict/Basic.lean`, line 174 | `prop:strict-map-composition` | Mathlib |  |
 | `Homeomorph.map_nhds_eq` | Mathlib | theorem | `Mathlib/Topology/Homeomorph/Defs.lean`, line 401 | `prop:homeomorphisms` | Mathlib |  |
 | `Homeomorph.mulLeft` | Mathlib | def | `Mathlib/Topology/Algebra/Group/Basic.lean`, line 54 | `prop:translations` | Mathlib |  |
@@ -2722,6 +2789,7 @@ group.
 | `Homeomorph.refl` | Mathlib | def | `Mathlib/Topology/Homeomorph/Defs.lean`, line 109 | `prop:homeomorphisms` | Mathlib |  |
 | `Homeomorph.smallInductiveDimension_congr` | Mathlib | theorem | `Mathlib/Topology/InductiveDimension/Functions.lean`, line 128 | `thm:ind-subspaces` | Mathlib |  |
 | `Homeomorph.symm` | Mathlib | def | `Mathlib/Topology/Homeomorph/Defs.lean`, line 79 | `prop:homeomorphisms` | Mathlib |  |
+| `Homeomorph.toHomotopyEquiv` | Mathlib | def | `Mathlib/Topology/Homotopy/Equiv.lean`, line 73 | `prop:homotopy-equivalences` | Mathlib |  |
 | `Homeomorph.toOpenPartialHomeomorph` | Mathlib | def | `Mathlib/Topology/OpenPartialHomeomorph/Defs.lean`, line 212 | `prop:partial-homeomorphism-embeddings` | Mathlib |  |
 | `Homeomorph.trans` | Mathlib | def | `Mathlib/Topology/Homeomorph/Defs.lean`, line 114 | `prop:homeomorphisms` | Mathlib |  |
 | `Hypergraph` | Mathlib | structure | `Mathlib/Combinatorics/Hypergraph/Basic.lean`, line 72 | `def:hypergraph` | Mathlib |  |
@@ -3289,6 +3357,7 @@ group.
 | `IsOpen.preperfect` | Mathlib | theorem | `Mathlib/Topology/Perfect.lean`, line 135 | `prop:perfect-space` | Mathlib |  |
 | `IsOpen.prod` | Mathlib | theorem | `Mathlib/Topology/Constructions/SumProd.lean`, line 247 | `prop:product-topology` | Mathlib |  |
 | `IsOpen.stableUnderGeneralization` | Mathlib | lemma | `Mathlib/Topology/Inseparable.lean`, line 268 | `prop:stable-under-specialisation` | Mathlib |  |
+| `IsOpen.stronglyLocallyContractibleSpace` | Mathlib | theorem | `Mathlib/Topology/Homotopy/LocallyContractible.lean`, line 140 | `prop:locally-contractible-spaces` | Mathlib |  |
 | `IsOpen.trans` | Mathlib | theorem | `Mathlib/Topology/Constructions.lean`, line 1436 | `prop:subspaces` | Mathlib |  |
 | `IsOpenMap` | Mathlib | def | `Mathlib/Topology/Defs/Basic.lean`, line 166 | `def:open-closed-map` | Mathlib |  |
 | `IsOpenMap.comp` | Mathlib | theorem | `Mathlib/Topology/Maps/Basic.lean`, line 375 | `prop:open-closed-maps` | Mathlib |  |
@@ -3429,6 +3498,7 @@ group.
 | `IsSigmaCompact.image_of_continuousOn` | Mathlib | lemma | `Mathlib/Topology/Compactness/SigmaCompact.lean`, line 97 | `prop:sigma-compact-sets` | Mathlib |  |
 | `IsSigmaCompact.isLindelof` | Mathlib | theorem | `Mathlib/Topology/Compactness/Lindelof.lean`, line 524 | `prop:locally-compact-lindelof`, `prop:sigma-compact-sets` | Mathlib |  |
 | `IsSigmaCompact.of_isClosed_subset` | Mathlib | lemma | `Mathlib/Topology/Compactness/SigmaCompact.lean`, line 89 | `prop:sigma-compact-sets` | Mathlib |  |
+| `IsSimplyConnected` | Mathlib | def | `Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean`, line 137 | `def:simply-connected-set` | Mathlib |  |
 | `IsSpectralMap` | Mathlib | structure | `Mathlib/Topology/Spectral/Hom.lean`, line 42 | `def:spectral-map` | Mathlib |  |
 | `IsSpectralMap.comp` | Mathlib | theorem | `Mathlib/Topology/Spectral/Hom.lean`, line 58 | `prop:spectral-maps` | Mathlib |  |
 | `IsStarNormal` | Mathlib | class | `Mathlib/Algebra/Star/SelfAdjoint.lean`, line 59 | `def:self-adjoint-operator` | Mathlib |  |
@@ -3843,6 +3913,7 @@ group.
 | `LocallyConstant.equivClopens` | Mathlib | def | `Mathlib/Topology/LocallyConstant/Basic.lean`, line 521 | `prop:locally-constant-maps` | Mathlib |  |
 | `LocallyConstant.lift` | Mathlib | def | `Mathlib/Topology/DiscreteQuotient.lean`, line 419 | `prop:discrete-quotients` | Mathlib |  |
 | `LocallyConstant.lift_comp_proj` | Mathlib | theorem | `Mathlib/Topology/DiscreteQuotient.lean`, line 423 | `prop:discrete-quotients` | Mathlib |  |
+| `LocallyContractibleSpace` | Mathlib | def | `Mathlib/Topology/Homotopy/LocallyContractible.lean`, line 81 | `def:locally-contractible-space` | Mathlib |  |
 | `LocallyConvexSpace` | Mathlib | class | `Mathlib/Topology/Algebra/Module/LocallyConvex.lean`, line 50 | `def:locally-convex-space` | Mathlib |  |
 | `LocallyConvexSpace.toPolynormableSpace` | Mathlib | instance | `Mathlib/Analysis/LocallyConvex/AbsConvexOpen.lean`, line 136 | `thm:locally-convex-seminorms` | Mathlib |  |
 | `LocallyFinite` | Mathlib | def | `Mathlib/Topology/LocallyFinite.lean`, line 31 | `def:locally-finite-family` | Mathlib |  |
@@ -4264,6 +4335,8 @@ group.
 | `Metric.complete_of_convergent_controlled_sequences` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Cauchy.lean`, line 44 | `thm:complete-criteria` | Mathlib |  |
 | `Metric.continuousAt_iff` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Pseudo/Defs.lean`, line 904 | `prop:metric-convergence` | Mathlib |  |
 | `Metric.continuous_infDist_pt` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/HausdorffDistance.lean`, line 562 | `prop:distance-to-set` | Mathlib |  |
+| `Metric.contractibleSpace_ball` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/Connected.lean`, line 140 | `thm:star-convex-contractible` | Mathlib |  |
+| `Metric.contractibleSpace_closedBall` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/Connected.lean`, line 148 | `thm:star-convex-contractible` | Mathlib |  |
 | `Metric.coveringNumber` | Mathlib | def | `Mathlib/Topology/MetricSpace/CoveringNumbers.lean`, line 73 | `def:covering-number` | Mathlib |  |
 | `Metric.coveringNumber_anti` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/CoveringNumbers.lean`, line 154 | `prop:covering-numbers` | Mathlib |  |
 | `Metric.coveringNumber_eq_one_of_ediam_le` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/CoveringNumbers.lean`, line 184 | `prop:covering-numbers` | Mathlib |  |
@@ -5281,6 +5354,28 @@ group.
 | `Partrec₂` | Mathlib | def | `Mathlib/Computability/Partrec.lean`, line 236 | `def:partial-recursive` | Mathlib |  |
 | `Partrec₂.comp` | Mathlib | theorem | `Mathlib/Computability/Partrec.lean`, line 450 | `prop:partial-recursive-closure` | Mathlib |  |
 | `Path` | Mathlib | structure | `Mathlib/Topology/Path.lean`, line 60 | `def:path` | Mathlib |  |
+| `Path.Homotopic` | Mathlib | def | `Mathlib/Topology/Homotopy/Path.lean`, line 244 | `def:path-homotopy` | Mathlib |  |
+| `Path.Homotopic.Quotient` | Mathlib | def | `Mathlib/Topology/Homotopy/Path.lean`, line 297 | `def:path-homotopy` | Mathlib |  |
+| `Path.Homotopic.Quotient.refl_trans` | Mathlib | theorem | `Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean`, line 195 | `prop:path-homotopy-laws` | Mathlib |  |
+| `Path.Homotopic.Quotient.symm_trans` | Mathlib | theorem | `Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean`, line 213 | `prop:path-homotopy-laws` | Mathlib |  |
+| `Path.Homotopic.Quotient.trans_assoc` | Mathlib | theorem | `Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean`, line 219 | `prop:path-homotopy-laws` | Mathlib |  |
+| `Path.Homotopic.Quotient.trans_refl` | Mathlib | theorem | `Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean`, line 201 | `prop:path-homotopy-laws` | Mathlib |  |
+| `Path.Homotopic.Quotient.trans_symm` | Mathlib | theorem | `Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean`, line 207 | `prop:path-homotopy-laws` | Mathlib |  |
+| `Path.Homotopic.equivalence` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Path.lean`, line 265 | `prop:path-homotopy-operations` | Mathlib |  |
+| `Path.Homotopic.hcomp` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Path.lean`, line 277 | `prop:path-homotopy-operations` | Mathlib |  |
+| `Path.Homotopic.map` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Path.lean`, line 273 | `prop:path-homotopy-operations` | Mathlib |  |
+| `Path.Homotopic.map_trans_evalAt` | Mathlib | theorem | `Mathlib/AlgebraicTopology/FundamentalGroupoid/InducedMaps.lean`, line 39 | `thm:fundamental-groupoid-functor` | Mathlib |  |
+| `Path.Homotopic.piHomotopy` | Mathlib | def | `Mathlib/Topology/Homotopy/Product.lean`, line 112 | `prop:path-homotopy-operations` | Mathlib |  |
+| `Path.Homotopic.pi_proj` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Product.lean`, line 150 | `prop:path-homotopy-operations` | Mathlib |  |
+| `Path.Homotopic.proj_pi` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Product.lean`, line 142 | `prop:path-homotopy-operations` | Mathlib |  |
+| `Path.Homotopic.symm₂` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Path.lean`, line 257 | `prop:path-homotopy-operations` | Mathlib |  |
+| `Path.Homotopy` | Mathlib | abbrev | `Mathlib/Topology/Homotopy/Path.lean`, line 52 | `def:path-homotopy` | Mathlib |  |
+| `Path.Homotopy.reflSymmTrans` | Mathlib | def | `Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean`, line 79 | `prop:path-homotopy-laws` | Mathlib |  |
+| `Path.Homotopy.reflTrans` | Mathlib | def | `Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean`, line 122 | `prop:path-homotopy-laws` | Mathlib |  |
+| `Path.Homotopy.reflTransSymm` | Mathlib | def | `Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean`, line 64 | `prop:path-homotopy-laws` | Mathlib |  |
+| `Path.Homotopy.reparam` | Mathlib | def | `Mathlib/Topology/Homotopy/Path.lean`, line 192 | `prop:path-homotopy-operations` | Mathlib |  |
+| `Path.Homotopy.transAssoc` | Mathlib | def | `Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean`, line 159 | `prop:path-homotopy-laws` | Mathlib |  |
+| `Path.Homotopy.transRefl` | Mathlib | def | `Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean`, line 115 | `prop:path-homotopy-laws` | Mathlib |  |
 | `Path.map` | Mathlib | def | `Mathlib/Topology/Path.lean`, line 348 | `prop:paths` | Mathlib |  |
 | `Path.symm` | Mathlib | def | `Mathlib/Topology/Path.lean`, line 156 | `def:path` | Mathlib |  |
 | `Path.trans` | Mathlib | def | `Mathlib/Topology/Path.lean`, line 280 | `def:path` | Mathlib |  |
@@ -5792,6 +5887,7 @@ group.
 | `Real.isScalarTower` | Mathlib | instance | `Mathlib/Topology/Instances/RealVectorSpace.lean`, line 59 | `thm:continuous-additive-linear` | Mathlib |  |
 | `Real.isTopologicalBasis_Ioo_rat` | Mathlib | theorem | `Mathlib/Topology/Instances/Real/Lemmas.lean`, line 34 | `prop:rationals-irrationals-dense` | Mathlib |  |
 | `Real.subfield_eq_of_closed` | Mathlib | theorem | `Mathlib/Topology/Instances/Real/Lemmas.lean`, line 81 | `thm:closed-subfields-complex` | Mathlib |  |
+| `RealTopologicalVectorSpace.contractibleSpace` | Mathlib | instance | `Mathlib/Analysis/Convex/Contractible.lean`, line 42 | `thm:star-convex-contractible` | Mathlib |  |
 | `RecursiveIn` | Mathlib | def | `Mathlib/Computability/RecursiveIn.lean`, line 85 | `def:recursive-in` | Mathlib |  |
 | `RecursiveIn.iff_nat` | Mathlib | lemma | `Mathlib/Computability/RecursiveIn.lean`, line 88 | `def:recursive-in` | Mathlib |  |
 | `RecursiveIn.mono` | Mathlib | theorem | `Mathlib/Computability/RecursiveIn.lean`, line 212 | `prop:recursive-in-basic` | Mathlib |  |
@@ -6385,6 +6481,8 @@ group.
 | `SimpleGraph.vertexCoverNum_top` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/VertexCover.lean`, line 161 | `prop:vertex-cover-number` | Mathlib |  |
 | `SimpleGraph.zarankiewicz` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Extremal/Zarankiewicz.lean`, line 32 | `def:zarankiewicz-number` | Mathlib |  |
 | `SimpleGraph.zarankiewicz_le_extremalNumber` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Extremal/Zarankiewicz.lean`, line 119 | `prop:zarankiewicz-number` | Mathlib |  |
+| `SimplyConnectedSpace` | Mathlib | class | `Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean`, line 41 | `def:n-connected-space`, `thm:simply-connected-characterisations` | Mathlib |  |
+| `SimplyConnectedSpace.ofContractible` | Mathlib | instance | `Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean`, line 82 | `prop:simply-connected-permanence` | Mathlib |  |
 | `Specialization.isOpen_toEquiv_preimage` | Mathlib | lemma | `Mathlib/Topology/Specialization.lean`, line 73 | `thm:alexandrov-preorders` | Mathlib |  |
 | `Specializes` | Mathlib | def | `Mathlib/Topology/Defs/Filter.lean`, line 210 | `def:specialisation` | Mathlib |  |
 | `Specializes.joinedIn` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 246 | `prop:paths` | Mathlib |  |
@@ -6404,6 +6502,7 @@ group.
 | `StandardSubspace.mulI` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean`, line 204 | `prop:standard-symplectic-complement` | Mathlib |  |
 | `StandardSubspace.symplComp` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean`, line 210 | `prop:standard-symplectic-complement` | Mathlib |  |
 | `StandardSubspace.symplComp_symplComp_eq` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean`, line 218 | `prop:standard-symplectic-complement` | Mathlib |  |
+| `StarConvex.contractibleSpace` | Mathlib | theorem | `Mathlib/Analysis/Convex/Contractible.lean`, line 27 | `thm:star-convex-contractible` | Mathlib |  |
 | `StarModule` | Mathlib | class | `Mathlib/Algebra/Star/Basic.lean`, line 421 | `def:banach-algebra` | Mathlib |  |
 | `StarOrderedRing.nonneg_iff_spectrum_nonneg` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean`, line 942 | `prop:positive-spectrum` | Mathlib |  |
 | `StarRing` | Mathlib | class | `Mathlib/Algebra/Star/Basic.lean`, line 293 | `def:banach-algebra` | Mathlib |  |
@@ -6438,6 +6537,8 @@ group.
 | `StrongDual` | Mathlib | abbrev | `Mathlib/Topology/Algebra/Module/ContinuousLinearMap/Basic.lean`, line 98 | `def:topological-dual` | Mathlib |  |
 | `StrongDual.exists_extension` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/HahnBanach.lean`, line 91 | `thm:locally-convex-hahn-banach` | Mathlib |  |
 | `StrongDual.polar` | Mathlib | def | `Mathlib/Analysis/LocallyConvex/Polar.lean`, line 194 | `def:polar` | Mathlib |  |
+| `StronglyLocallyContractibleSpace` | Mathlib | class | `Mathlib/Topology/Homotopy/LocallyContractible.lean`, line 96 | `def:locally-contractible-space` | Mathlib |  |
+| `StronglyLocallyContractibleSpace.locallyContractible` | Mathlib | theorem | `Mathlib/Topology/Homotopy/LocallyContractible.lean`, line 171 | `prop:locally-contractible-spaces` | Mathlib |  |
 | `Subalgebra.SeparatesPoints` | Mathlib | abbrev | `Mathlib/Topology/ContinuousMap/Algebra.lean`, line 727 | `def:separating-functions` | Mathlib |  |
 | `Subfield.cardinalMk_closure` | Mathlib | lemma | `Mathlib/SetTheory/Cardinal/Subfield.lean`, line 89 | `prop:free-constructions-cardinality` | Mathlib |  |
 | `Subfield.cardinalMk_closure_le_max` | Mathlib | lemma | `Mathlib/SetTheory/Cardinal/Subfield.lean`, line 76 | `prop:free-constructions-cardinality` | Mathlib |  |
@@ -6947,6 +7048,7 @@ group.
 | `Topology.IsEmbedding.image_mem_codiscreteWithin` | Mathlib | theorem | `Mathlib/Topology/DiscreteSubset.lean`, line 483 | `prop:codiscrete-sets` | Mathlib |  |
 | `Topology.IsEmbedding.inclusion` | Mathlib | lemma | `Mathlib/Topology/Constructions.lean`, line 625 | `prop:subspaces` | Mathlib |  |
 | `Topology.IsEmbedding.isSeparable_preimage` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Pseudo/Basic.lean`, line 225 | `prop:separable-pseudometrizable` | Mathlib |  |
+| `Topology.IsEmbedding.isSimplyConnected_image` | Mathlib | theorem | `Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean`, line 150 | `prop:simply-connected-sets` | Mathlib |  |
 | `Topology.IsEmbedding.isStrictMap` | Mathlib | lemma | `Mathlib/Topology/Maps/Strict/Basic.lean`, line 146 | `prop:strict-map-examples` | Mathlib |  |
 | `Topology.IsEmbedding.isStrictMap_iff` | Mathlib | lemma | `Mathlib/Topology/Maps/Strict/Basic.lean`, line 135 | `prop:strict-map-composition` | Mathlib |  |
 | `Topology.IsEmbedding.isTotallyDisconnected_image` | Mathlib | lemma | `Mathlib/Topology/Connected/TotallyDisconnected.lean`, line 164 | `prop:totally-disconnected-spaces` | Mathlib |  |
@@ -7029,6 +7131,7 @@ group.
 | `Topology.IsOpenEmbedding.separableSpace` | Mathlib | theorem | `Mathlib/Topology/Bases.lean`, line 425 | `prop:separable-spaces` | Mathlib |  |
 | `Topology.IsOpenEmbedding.sigmaMk` | Mathlib | lemma | `Mathlib/Topology/Constructions.lean`, line 1292 | `prop:sum-topology` | Mathlib |  |
 | `Topology.IsOpenEmbedding.spectralSpace` | Mathlib | theorem | `Mathlib/Topology/Spectral/Basic.lean`, line 41 | `thm:spectral-subspaces` | Mathlib |  |
+| `Topology.IsOpenEmbedding.stronglyLocallyContractibleSpace` | Mathlib | theorem | `Mathlib/Topology/Homotopy/LocallyContractible.lean`, line 132 | `prop:locally-contractible-spaces` | Mathlib |  |
 | `Topology.IsOpenEmbedding.toOpenPartialHomeomorph` | Mathlib | def | `Mathlib/Topology/OpenPartialHomeomorph/Basic.lean`, line 221 | `prop:partial-homeomorphism-embeddings` | Mathlib |  |
 | `Topology.IsOpenQuotientMap.secondCountableTopology` | Mathlib | theorem | `Mathlib/Topology/Bases.lean`, line 1146 | `prop:second-countable` | Mathlib |  |
 | `Topology.IsQuotientMap` | Mathlib | structure | `Mathlib/Topology/Defs/Induced.lean`, line 168 | `def:quotient-map` | Mathlib |  |
@@ -7865,6 +7968,7 @@ group.
 | `continuous_top` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 866 | `prop:continuity-comparison` | Mathlib |  |
 | `continuous_tsum` | Mathlib | theorem | `Mathlib/Analysis/Normed/Group/FunctionSeries.lean`, line 126 | `lem:continuous-real-functions` | Mathlib |  |
 | `continuous_ultrafilter_extend` | Mathlib | theorem | `Mathlib/Topology/Compactification/StoneCech.lean`, line 191 | `thm:ultrafilter-extension` | Mathlib |  |
+| `contractible_iff_id_nullhomotopic` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Contractible.lean`, line 65 | `def:contractible-space`, `thm:contractible-characterisations` | Mathlib |  |
 | `convexHull_union_neg_eq_absConvexHull` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/AbsConvex.lean`, line 323 | `prop:balanced-hulls` | Mathlib |  |
 | `convex_setOfPred_holderWith` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Holder.lean`, line 322 | `prop:holder-exponents` | Mathlib |  |
 | `cornersTheoremBound` | Mathlib | def | `Mathlib/Combinatorics/Additive/Corner/Roth.lean`, line 74 | `thm:corners-groups` | Mathlib |  |
@@ -8071,6 +8175,7 @@ group.
 | `himp_triangle` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 339 | `prop:implication-rules` | Mathlib |  |
 | `holderWith_one` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Holder.lean`, line 81 | `prop:holder-maps` | Mathlib |  |
 | `holley` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/FourFunctions.lean`, line 352 | `thm:holley` | Mathlib |  |
+| `homotopic_of_indiscrete` | Mathlib | lemma | `Mathlib/Topology/Homotopy/Contractible.lean`, line 98 | `prop:null-homotopic-maps` | Mathlib |  |
 | `iSup` | Mathlib | def | `Mathlib/Order/SetNotation.lean`, line 42 | `def:supremum-ordinals` | Mathlib |  |
 | `image_closure_of_isCompact` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 638 | `thm:compact-to-hausdorff` | Mathlib |  |
 | `image_subset_closure_compl_image_compl_of_isOpen` | Mathlib | lemma | `Mathlib/Topology/ExtremallyDisconnected.lean`, line 182 | `lem:irreducible-open-image` | Mathlib |  |
@@ -8102,6 +8207,7 @@ group.
 | `inseparable_pi` | Mathlib | theorem | `Mathlib/Topology/Inseparable.lean`, line 508 | `prop:specialisation-maps` | Mathlib |  |
 | `inseparable_prod` | Mathlib | theorem | `Mathlib/Topology/Inseparable.lean`, line 499 | `prop:specialisation-maps` | Mathlib |  |
 | `instExtremallyDisconnected` | Mathlib | instance | `Mathlib/Topology/ExtremallyDisconnected.lean`, line 294 | `prop:extremally-disconnected-spaces` | Mathlib |  |
+| `instLocallyPathConnectedSpace` | Mathlib | instance | `Mathlib/Topology/Homotopy/LocallyContractible.lean`, line 123 | `prop:locally-contractible-spaces` | Mathlib |  |
 | `instNormalCommutatorClosure` | Mathlib | instance | `Mathlib/Topology/Algebra/Group/TopologicalAbelianization.lean`, line 39 | `def:topological-abelianisation` | Mathlib |  |
 | `instT3Space` | Mathlib | instance | `Mathlib/Topology/Separation/Regular.lean`, line 457 | `prop:separation-axioms` | Mathlib |  |
 | `instTopologicalSpaceProd` | Mathlib | instance | `Mathlib/Topology/Constructions/SumProd.lean`, line 54 | `def:product-topology` | Mathlib |  |
@@ -8343,6 +8449,9 @@ group.
 | `isSigmaCompact_iUnion` | Mathlib | lemma | `Mathlib/Topology/Compactness/SigmaCompact.lean`, line 61 | `prop:sigma-compact-sets` | Mathlib |  |
 | `isSigmaCompact_iUnion_of_isCompact` | Mathlib | lemma | `Mathlib/Topology/Compactness/SigmaCompact.lean`, line 45 | `prop:sigma-compact-products` | Mathlib |  |
 | `isSigmaCompact_iff_sigmaCompactSpace` | Mathlib | lemma | `Mathlib/Topology/Compactness/SigmaCompact.lean`, line 174 | `prop:sigma-compact-sets` | Mathlib |  |
+| `isSimplyConnected_iff_exists_homotopy_refl_forall_mem` | Mathlib | theorem | `Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean`, line 167 | `prop:simply-connected-sets` | Mathlib |  |
+| `isSimplyConnected_smul_set_iff` | Mathlib | theorem | `Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean`, line 191 | `prop:simply-connected-sets` | Mathlib |  |
+| `isSimplyConnected_smul_set₀_iff` | Mathlib | theorem | `Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean`, line 197 | `prop:simply-connected-sets` | Mathlib |  |
 | `isSpectralMap_id` | Mathlib | theorem | `Mathlib/Topology/Spectral/Hom.lean`, line 54 | `prop:spectral-maps` | Mathlib |  |
 | `isStarProjection_iff_eq_starProjection_range` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 512 | `prop:projections` | Mathlib |  |
 | `isStarProjection_starProjection` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 506 | `prop:projections` | Mathlib |  |
@@ -8527,6 +8636,7 @@ group.
 | `not_small_ordinal` | Mathlib | theorem | `Mathlib/SetTheory/Ordinal/Family.lean`, line 218 | `thm:burali-forti` | Mathlib |  |
 | `not_surjective_of_ordinal` | Mathlib | theorem | `Mathlib/SetTheory/Ordinal/Family.lean`, line 205 | `thm:burali-forti` | Mathlib |  |
 | `nullSubmodule` | Mathlib | def | `Mathlib/Analysis/Normed/Group/NullSubmodule.lean`, line 62 | `prop:inner-product-norm` | Mathlib |  |
+| `nullhomotopic_of_indiscrete` | Mathlib | lemma | `Mathlib/Topology/Homotopy/Contractible.lean`, line 101 | `prop:contractible-permanence`, `prop:null-homotopic-maps` | Mathlib |  |
 | `numDerangements` | Mathlib | def | `Mathlib/Combinatorics/Derangements/Finite.lean`, line 66 | `def:derangement` | Mathlib |  |
 | `numDerangements_add_two` | Mathlib | theorem | `Mathlib/Combinatorics/Derangements/Finite.lean`, line 79 | `thm:derangement-recurrence` | Mathlib |  |
 | `numDerangements_succ` | Mathlib | theorem | `Mathlib/Combinatorics/Derangements/Finite.lean`, line 83 | `thm:derangement-recurrence` | Mathlib |  |
@@ -8646,6 +8756,10 @@ group.
 | `sigmaCompactSpace_of_locallyCompact_secondCountable` | Mathlib | instance | `Mathlib/Topology/Compactness/SigmaCompact.lean`, line 187 | `thm:locally-compact-sigma-compact` | Mathlib |  |
 | `similar_iff_exists_dist_eq` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Similarity.lean`, line 233 | `def:congruent-families` | Mathlib |  |
 | `similar_of_dist_mul_eq_dist_mul_eq` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Similarity.lean`, line 329 | `prop:congruent-families` | Mathlib |  |
+| `simply_connected_iff_loops_nullhomotopic` | Mathlib | theorem | `Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean`, line 109 | `thm:simply-connected-characterisations` | Mathlib |  |
+| `simply_connected_iff_paths_homotopic` | Mathlib | theorem | `Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean`, line 91 | `thm:simply-connected-characterisations` | Mathlib |  |
+| `simply_connected_iff_paths_homotopic'` | Mathlib | theorem | `Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean`, line 99 | `thm:simply-connected-characterisations` | Mathlib |  |
+| `simply_connected_iff_unique_homotopic` | Mathlib | theorem | `Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean`, line 44 | `thm:simply-connected-characterisations` | Mathlib |  |
 | `smallInductiveDimension` | Mathlib | def | `Mathlib/Topology/InductiveDimension/Functions.lean`, line 32 | `def:small-inductive-dimension` | Mathlib |  |
 | `smallInductiveDimension_eq_bot` | Mathlib | theorem | `Mathlib/Topology/InductiveDimension/Functions.lean`, line 83 | `prop:ind-basic` | Mathlib |  |
 | `smallInductiveDimension_le_iff` | Mathlib | theorem | `Mathlib/Topology/InductiveDimension/Functions.lean`, line 48 | `prop:ind-basic` | Mathlib |  |

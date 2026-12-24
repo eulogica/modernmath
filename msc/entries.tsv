@@ -464,3 +464,6 @@ stem	primary	secondary	note
 55-algebraic-topology/02-equivariant-cw-complexes	55P91	57S15 55N91	equivariant homotopy theory (55P91); compact Lie groups of transformations (57S15)
 55-algebraic-topology/03-infinite-loop-spaces	55P47	55S37 55P60 55R35	maps from infinite loop spaces to finite complexes (55S37); profinite completions (55P60); classifying spaces of groups (55R35)
 55-algebraic-topology/04-homotopy-groups-cw-complexes	55Q05	55P10 58B05	homotopy equivalences (55P10); the unitary group of a Hilbert space (58B05)
+55-algebraic-topology/05-homotopy-equivalences	55P10	54C35 57N17	spaces of continuous maps (54C35); topology of topological vector spaces (57N17)
+55-algebraic-topology/06-fundamental-groupoid	55Q05	18B40 20L05	the fundamental groupoid (18B40, 20L05)
+55-algebraic-topology/07-fundamental-group	55Q05	55P10 20L05	homotopy equivalences (55P10); groupoids (20L05)
