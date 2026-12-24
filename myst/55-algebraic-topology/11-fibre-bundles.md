@@ -1,9 +1,9 @@
 (sec-fibre-bundles)=
 # Fibre bundles
 
-A fibre bundle is a map $p\colon E\to B$ of topological spaces that looks over small open sets of $B$ like the projection of a product $B\times F$ onto $B$. All fibres of $p$ are homeomorphic to the space $F$, but $E$ need not be homeomorphic to $B\times F$. The Möbius band is an example. It is a fibre bundle over the circle whose fibres are intervals, and it is not a product.
+A fibre bundle is a map $p\colon E\to B$ of topological spaces that looks over small open sets of $B$ like the projection of a product $B\times F$ onto $B$. All fibres of $p$ are homeomorphic to the space $F$, but $p$ need not be isomorphic to this projection. The Möbius band is an example. It is a fibre bundle over the circle whose fibres are intervals. For other fibre bundles, such as the Hopf fibration $S^3\to S^2$ with the fibre $S^1$, the space $E$ is not even homeomorphic to $B\times F$.
 
-The projection of a fibre bundle is open, and its properties are collected in {prf:ref}`prop-fibre-bundle-projection`. A fibre bundle with a discrete fibre is the same as a covering map whose fibres all have the same cardinality. Continuity of maps into and out of a fibre bundle can be tested in local trivialisations ({prf:ref}`prop-fibre-bundle-continuity`). Two local trivialisations differ by a coordinate change, that is, by a family of homeomorphisms of the fibre ({prf:ref}`prop-coordinate-changes`). Local trivialisations over neighbouring sets can sometimes be glued together ({prf:ref}`lem-gluing-trivialisations`). It follows that every fibre bundle over the unit interval is trivial ({prf:ref}`thm-bundles-over-intervals`). {prf:ref}`ex-fibre-bundles` describes the Möbius band and the Hopf fibration $S^3\to S^2$. Pullbacks, products, and the construction of fibre bundles from coordinate changes are on [](#sec-fibre-bundle-constructions).
+The projection of a fibre bundle is open, and its properties are collected in {prf:ref}`prop-fibre-bundle-projection`. A fibre bundle with a discrete fibre is the same as a covering map whose fibres all have the same cardinality. Continuity of maps into and out of a fibre bundle can be tested in local trivialisations ({prf:ref}`prop-fibre-bundle-continuity`). Two local trivialisations differ by a coordinate change, that is, by a family of homeomorphisms of the fibre ({prf:ref}`prop-coordinate-changes`). Local trivialisations over neighbouring sets can sometimes be glued together ({prf:ref}`lem-gluing-trivialisations`). It follows that every fibre bundle over the unit interval is trivial ({prf:ref}`thm-bundles-over-intervals`). {prf:ref}`ex-fibre-bundles` describes the Möbius band and the Hopf fibration. Pullbacks, products, and the construction of fibre bundles from coordinate changes are on [](#sec-fibre-bundle-constructions).
 
 No space on this page is assumed to be connected or Hausdorff unless this is stated, and the fibre $F$ may be empty.
 
@@ -12,21 +12,21 @@ No space on this page is assumed to be connected or Hausdorff unless this is sta
 :::{prf:definition} Local trivialisation
 :label: def-local-trivialisation
 
-Let $p\colon E\to B$ be a map of topological spaces and $F$ a topological space. A *local trivialisation* of $p$ with fibre $F$ over an open set $U\subseteq B$ is a homeomorphism $h\colon p^{-1}(U)\to U\times F$ whose first component is the restriction of $p$, where $p^{-1}(U)$ is open in $E$. The second component of $h$ is written $\hat h$. So
+Let $p\colon E\to B$ be a map of topological spaces, $F$ a topological space, and $U\subseteq B$ an open set such that $p^{-1}(U)$ is open in $E$. A *local trivialisation* of $p$ with fibre $F$ over $U$ is a homeomorphism $h\colon p^{-1}(U)\to U\times F$ whose first component is the restriction of $p$. The second component of $h$ is written $\hat h$. So
 $$
 h(e)=(p(e),\hat h(e))\qquad(e\in p^{-1}(U)).
 $$
 If $V\subseteq U$ is open, then $h$ restricts to a local trivialisation $p^{-1}(V)\to V\times F$ over $V$.
 
-The map $p$ is *trivial over $U$* with fibre $F$ if it has a local trivialisation with fibre $F$ over $U$, and it is *trivial* with fibre $F$ if it is trivial over $B$. So $p$ is trivial with fibre $F$ if and only if there is a homeomorphism $h\colon E\to B\times F$ such that $p$ is the composite of $h$ and the projection $B\times F\to B$.
+The map $p$ is *trivial over $U$* with fibre $F$ if it has a local trivialisation with fibre $F$ over $U$, and it is *trivial* with fibre $F$ if it is trivial over $B$.
 :::
 
 :::{prf:definition} Fibre bundle
 :label: def-fibre-bundle
 
-Let $F$ be a topological space. A *fibre bundle* with fibre $F$ is a map $p\colon E\to B$ of topological spaces such that every point of $B$ belongs to an open set over which $p$ is trivial with fibre $F$. The space $E$ is the *total space* of the fibre bundle, $B$ is its *base*, and $p$ is its *projection*. The *fibre over* $b\in B$ is the subspace $E_b=p^{-1}(\{b\})$ of $E$.
+Let $F$ be a topological space. A *fibre bundle* with fibre $F$ is a map $p\colon E\to B$ of topological spaces such that every point of $B$ belongs to an open set over which $p$ is trivial with fibre $F$. The space $E$ is the *total space* of the fibre bundle, $B$ is its *base*, and $p$ is its *projection*. A fibre bundle with fibre $F$ is called *trivial* if it is trivial with fibre $F$.
 
-A *section* of $p$ over a set $A\subseteq B$ is a continuous map $s\colon A\to E$ with $p(s(b))=b$ for all $b\in A$, and a *section* of $p$ is a section over $B$. An *isomorphism over $B$* from $p\colon E\to B$ to $p'\colon E'\to B$ is a homeomorphism $f\colon E\to E'$ with $p'\circ f=p$. So $p$ is trivial with fibre $F$ if and only if it is isomorphic over $B$ to the projection $B\times F\to B$.
+Now let $p\colon E\to B$ be an arbitrary map of topological spaces. The *fibre over* $b\in B$ is the subspace $E_b=p^{-1}(\{b\})$ of $E$. A *section* of $p$ over a set $A\subseteq B$ is a continuous map $s\colon A\to E$ with $p(s(b))=b$ for all $b\in A$, and a *section* of $p$ is a section over $B$. An *isomorphism over $B$* from $p$ to a map $p'\colon E'\to B$ is a homeomorphism $f\colon E\to E'$ with $p'\circ f=p$. So $p$ is trivial with fibre $F$ if and only if it is isomorphic over $B$ to the projection $B\times F\to B$.
 :::
 
 :::{prf:proposition} Projection and fibres
@@ -43,7 +43,7 @@ Let $p\colon E\to B$ be a fibre bundle with fibre $F$.
 :::
 
 :::{prf:proof}
-(1) The open sets $U\subseteq B$ over which $p$ is trivial with fibre $F$ cover $B$. For such a $U$ with the local trivialisation $h$, the map $p^{-1}(U)\to U$ that agrees with $p$ is the composite of the homeomorphism $h$ and the projection $U\times F\to U$. The projection is continuous and open, and it is surjective if $F$ is not empty ({prf:ref}`prop-product-sections`(4)). The sets $p^{-1}(U)$ are open and cover $E$, so $p$ is continuous ({prf:ref}`prop-pasting`(1)), and it is open by {prf:ref}`prop-local-on-the-target`(2).
+(1) The open sets $U\subseteq B$ over which $p$ is trivial with fibre $F$ cover $B$. For such a $U$ with the local trivialisation $h$, the map $p^{-1}(U)\to U$ that agrees with $p$ is the composite of the homeomorphism $h$ and the projection $U\times F\to U$. The projection is continuous ({prf:ref}`prop-product-continuity`(1)) and open ({prf:ref}`prop-product-sections`(4)), and it is surjective if $F$ is not empty. The sets $p^{-1}(U)$ are open and cover $E$, so $p$ is continuous ({prf:ref}`prop-pasting`(1)), and it is open by {prf:ref}`prop-local-on-the-target`(2).
 
 (2) The homeomorphism $h$ maps $E_b$ onto $\{b\}\times F$, and the projection of $\{b\}\times F$ onto $F$ is a homeomorphism ({prf:ref}`prop-product-sections`(2)).
 
@@ -51,7 +51,7 @@ Let $p\colon E\to B$ be a fibre bundle with fibre $F$.
 
 (4) Let $e\neq e'$ be points of $E$. If $p(e)\neq p(e')$, then $p(e)$ and $p(e')$ have disjoint neighbourhoods, and the inverse images of these are disjoint neighbourhoods of $e$ and $e'$. If $p(e)=p(e')$, then both points belong to an open set $p^{-1}(U)$ that is homeomorphic to $U\times F$. This is a Hausdorff space, so $e$ and $e'$ have disjoint neighbourhoods in it.
 
-(5) By {prf:ref}`prop-local-triviality`(1) an open set $U\subseteq B$ is evenly covered by a map $q$ if and only if $q$ is trivial over $U$ with a discrete fibre. This gives the first assertion. Let $q$ be a covering map whose fibres all have the cardinality of a discrete space $F$. If $q$ is trivial over an open set $U\neq\emptyset$ with the discrete fibre $F'$, then $F'$ has the cardinality of $F$ by (2), so it is homeomorphic to $F$, and $q$ is trivial over $U$ with fibre $F$. If $B$ is connected, the fibres of $q$ all have the same cardinality ({prf:ref}`prop-local-triviality`(3)).
+(5) By {prf:ref}`prop-local-triviality`(1) an open set $U\subseteq B$ is evenly covered by a map $q$ if and only if $q$ is trivial over $U$ with a discrete fibre. This gives the first assertion. Let $q$ be a covering map whose fibres all have the cardinality of a discrete space $F$. If $q$ is trivial over an open set $U\neq\emptyset$ with the discrete fibre $F'$, then $F'$ has the cardinality of the fibres of $q$ over the points of $U$ ({prf:ref}`prop-local-triviality`(1)). So it is homeomorphic to $F$, and $q$ is trivial over $U$ with fibre $F$. If $B$ is connected, the fibres of $q$ all have the same cardinality ({prf:ref}`prop-local-triviality`(3)).
 :::
 
 :::{prf:proposition} Continuity in local trivialisations
@@ -125,15 +125,15 @@ We begin with a remark on open sets. Let $c$ be a point of a linearly ordered sp
 
 (1) Let $S$ be the set of all $x\in[a,b]$ such that $p$ is trivial with fibre $F$ over an open set that contains $[a,x]$. Then $a\in S$, and $b$ is an upper bound of $S$. So $S$ has a supremum $c\in[a,b]$.
 
-We show that $c\in S$. We may assume that $c>a$. Let $h'$ be a local trivialisation over an open set $U'$ with $c\in U'$. There is a point $a'<c$ with $(a',c]\subseteq U'$ ({prf:ref}`prop-order-topology-base`(2)), and there is a $d\in S$ with $a'<d\le c$. Let $h$ be a local trivialisation over an open set $U$ that contains $[a,d]$. We apply {prf:ref}`lem-gluing-trivialisations` to the sets $A=\{x\in U:x\le d\}$ and $A'=\{x\in U':x\ge d\}$ and to the constant map $r$ with value $d$. By the remark $W=A\cup A'$ is open. So $p$ is trivial over $W$, and $W$ contains $[a,d]\cup[d,c]=[a,c]$.
+We show that $c\in S$. We may assume that $c>a$. Let $h'$ be a local trivialisation over an open set $U'$ with $c\in U'$. There is a point $a'<c$ with $(a',c]\subseteq U'$ ({prf:ref}`prop-order-topology-base`(2)), and there is a $d\in S$ with $a'<d\le c$. Let $h$ be a local trivialisation over an open set $U$ that contains $[a,d]$. We apply {prf:ref}`lem-gluing-trivialisations` to the sets $A=\{x\in U:x\le d\}$ and $A'=\{x\in U':x\ge d\}$ and to the constant map $r$ with value $d$. By the remark $W=A\cup A'$ is open. The sets $A$ and $A'$ are the intersections of $W$ with $\{x:x\le d\}$ and $\{x:x\ge d\}$, so they are closed in $W$. So $p$ is trivial over $W$, and $W$ contains $[a,d]\cup[d,c]=[a,c]$.
 
 Now suppose that $c<b$. Let $h$ be a local trivialisation over an open set $U$ that contains $[a,c]$. By {prf:ref}`prop-order-topology-base`(2) there is a $d\in(c,b]$ with $[c,d)\subseteq U$. If there is a point $x\in(c,d)$, then $[a,x]\subseteq U$ and $x\in S$, contrary to the choice of $c$. Otherwise $(c,d)=\emptyset$. Let $h'$ be a local trivialisation over an open set $U'$ with $d\in U'$. The sets $A=\{x\in U:x<d\}$ and $A'=\{x\in U':x>c\}$ are open and disjoint, so they are closed in $W=A\cup A'$. By {prf:ref}`lem-gluing-trivialisations` the map $p$ is trivial over $W$, which contains $[a,c]\cup\{d\}=[a,d]$. So $d\in S$, contrary to the choice of $c$. Hence $c=b$ and $b\in S$.
 
-(2) Let $x\in B$. For every $t\in[0,1]$ there are an open neighbourhood $V_t$ of $x$ and an open set $O_t\subseteq[0,1]$ with $t\in O_t$ such that $p$ is trivial over $V_t\times O_t$ ({prf:ref}`prop-product-topology`(2)). By {prf:ref}`thm-lebesgue-number` there are an integer $n\ge1$ and points $t_1,\dots,t_n\in[0,1]$ such that $[(k-1)/n,k/n]\subseteq O_{t_k}$ for $k=1,\dots,n$. Let $V=V_{t_1}\cap\dots\cap V_{t_n}$ and $O_k=O_{t_k}$. We show by induction on $k$ that $p$ is trivial over $V\times J$ for some open set $J\subseteq[0,1]$ that contains $[0,k/n]$. For $k=1$ we take $J=O_1$. Suppose that this holds for some $k<n$ with the set $J$, and let $c=k/n$. We have $c\in J\cap O_{k+1}$. We apply {prf:ref}`lem-gluing-trivialisations` to the sets
+(2) Let $x\in B$. For every $t\in[0,1]$ there are an open neighbourhood $V_t$ of $x$ and an open set $O_t\subseteq[0,1]$ with $t\in O_t$ such that $p$ is trivial over $V_t\times O_t$ ({prf:ref}`prop-product-topology`(2)). By {prf:ref}`thm-lebesgue-number` there are an integer $n\ge1$ and points $t_1,\dots,t_n\in[0,1]$ such that $[(k-1)/n,k/n]\subseteq O_{t_k}$ for $k=1,\dots,n$. Let $V=V_{t_1}\cap\dots\cap V_{t_n}$ and $P_k=O_{t_k}$. We show by induction on $k$ that $p$ is trivial over $V\times J$ for some open set $J\subseteq[0,1]$ that contains $[0,k/n]$. For $k=1$ we take $J=P_1$. Suppose that this holds for some $k<n$ with the set $J$, and let $c=k/n$. We have $c\in J\cap P_{k+1}$. We apply {prf:ref}`lem-gluing-trivialisations` to the sets
 $$
-A=V\times\{t\in J:t\le c\}\qquad\text{and}\qquad A'=V\times\{t\in O_{k+1}:t\ge c\}
+A=V\times\{t\in J:t\le c\}\qquad\text{and}\qquad A'=V\times\{t\in P_{k+1}:t\ge c\}
 $$
-and to the map $r(y,t)=(y,c)$. Their union is $V\times J'$, where $J'\subseteq[0,1]$ is open by the remark and contains $[0,(k+1)/n]$. For $k=n$ we have $J=[0,1]$.
+and to the map $r(y,t)=(y,c)$. Their union is $V\times J'$, where $J'\subseteq[0,1]$ is open by the remark and contains $[0,(k+1)/n]$. They are closed in it, since they are given by the conditions $t\le c$ and $t\ge c$. For $k=n$ we have $J=[0,1]$.
 
 (3) This is (2) for a space $B$ that consists of one point.
 :::
@@ -198,17 +198,17 @@ intervals.
 Ehresmann and Feldbau gave the first general definition of a fibre bundle with a structure group
 in 1941 (p. 611 of {cite}`Zisman1999`). A paper of Steenrod on the classification of sphere
 bundles, which he wrote in 1943, begins with a definition of fibre bundles, and his book of 1951
-was the first on the subject (pp. 617–618 of {cite}`Zisman1999`).
+was the first on the subject (pp. 612 and 617–618 of {cite}`Zisman1999`).
 
 The text follows the books of tom Dieck (Section 3.1 of {cite}`tomDieck2008`), Spanier (Chapter 2,
 Section 7 of {cite}`Spanier1966`), and Husemoller (Chapter 2, Sections 1, 3, and 6, and Chapter 5,
-Section 2 of {cite}`Husemoller1994`). In tom Dieck's book the map $p$ is surjective, and different
-fibres are homeomorphic only if a typical fibre is given. {prf:ref}`lem-gluing-trivialisations` is
-a form of the argument in his proof of {prf:ref}`thm-bundles-over-intervals`(2), and Husemoller
-has a similar lemma for vector bundles (Chapter 3, Lemma 4.1 of {cite}`Husemoller1994`). The
-Möbius band appears as a line bundle in Hatcher's notes on vector bundles (Section 1.1 of
+Section 2 of {cite}`Husemoller1994`). In tom Dieck's book the map $p$ is surjective, and its
+fibres need not all be homeomorphic to each other. {prf:ref}`lem-gluing-trivialisations` is a form
+of the argument in his proof of {prf:ref}`thm-bundles-over-intervals`(2), and Husemoller has a
+similar lemma for vector bundles (Chapter 3, Lemma 4.1 of {cite}`Husemoller1994`). The Möbius band
+appears as a line bundle in Hatcher's notes on vector bundles (Section 1.1 of
 {cite}`Hatcher2017`).
 
 % formalisation-note
 
-The statements are formalised in Mathlib. The file `Topology/FiberBundle/Basic.lean` is by Sébastien Gouëzel, Floris van Doorn, and Heather Macbeth, and `Topology/FiberBundle/Trivialization.lean` and `Topology/FiberBundle/IsHomeomorphicTrivialBundle.lean` are by Sébastien Gouëzel. In Mathlib the fibres of a fibre bundle are given as a family of topological spaces $E_b$, the total space is the set of all pairs $(b,e)$ with $e\in E_b$, and a set of local trivialisations and the choice of one of them for every point of $B$ are part of the structure. The files do not contain {prf:ref}`prop-fibre-bundle-projection`(4), the converse in {prf:ref}`prop-fibre-bundle-projection`(5), {prf:ref}`thm-bundles-over-intervals`(2), or {prf:ref}`ex-fibre-bundles`(2)–(4). {prf:ref}`lem-gluing-trivialisations` is there for a linearly ordered base and for disjoint sets.
+The statements are formalised in Mathlib. The file `Topology/FiberBundle/Basic.lean` is by Sébastien Gouëzel, Floris van Doorn, and Heather Macbeth, and `Topology/FiberBundle/Trivialization.lean` and `Topology/FiberBundle/IsHomeomorphicTrivialBundle.lean` are by Sébastien Gouëzel. In Mathlib the fibres of a fibre bundle are given as a family of topological spaces $E_b$, the total space is the set of all pairs $(b,e)$ with $e\in E_b$, and a set of local trivialisations and the choice of one of them for every point of $B$ are part of the structure. The first assertion of {prf:ref}`prop-fibre-bundle-projection`(5) is in `Topology/Covering/Basic.lean`, and the second map of {prf:ref}`ex-fibre-bundles`(1) is in `Analysis/Complex/ReImTopology.lean`. The files do not contain {prf:ref}`prop-fibre-bundle-projection`(4), the converse in {prf:ref}`prop-fibre-bundle-projection`(5), {prf:ref}`thm-bundles-over-intervals`(2), or the rest of {prf:ref}`ex-fibre-bundles`. {prf:ref}`lem-gluing-trivialisations` is there for a linearly ordered base and for disjoint sets.
