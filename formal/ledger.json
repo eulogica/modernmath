@@ -100815,6 +100815,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "VectorBundleCore.localTriv_coordChange_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+  "kind": "theorem",
+  "line": 711,
+  "labels": [
+   "thm:vector-bundle-from-coordinate-changes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "VectorBundleCore.vectorBundle",
   "source": "mathlib",
   "file": "Mathlib/Topology/VectorBundle/Basic.lean",

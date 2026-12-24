@@ -3,7 +3,7 @@
 
 Many constructions of linear algebra can be carried out on all fibres of a vector bundle at the same time. This page treats pullbacks ({prf:ref}`prop-pullback-vector-bundles`), direct sums ({prf:ref}`prop-direct-sums-vector-bundles`), and the bundles of linear maps and of alternating maps between the fibres of two vector bundles ({prf:ref}`thm-bundle-of-linear-maps` and {prf:ref}`prop-bundle-of-alternating-maps`). In each case the local trivialisations of the given bundles determine those of the new one, and the coordinate changes are obtained by the same construction from the given coordinate changes. The sections of the bundle of linear maps are the homomorphisms.
 
-The second half of the page is about Riemannian metrics, that is, families of inner products on the fibres that depend continuously on the point of the base space. If the rank is finite, continuity can be tested on pairs of vectors ({prf:ref}`prop-riemannian-metric-continuity`(3)). Near a point of the base space the norms on the fibres differ by factors that are arbitrarily close to $1$ ({prf:ref}`prop-riemannian-metric-comparison`). Every real vector bundle of finite rank over a paracompact Hausdorff space has a Riemannian metric ({prf:ref}`thm-existence-riemannian-metric`), and therefore it is isomorphic to its dual bundle ({prf:ref}`cor-real-vector-bundle-dual`).
+The second half of the page is about Riemannian metrics, that is, families of inner products on the fibres that depend continuously on the point of the base space. If the rank is finite, continuity can be tested on pairs of vectors ({prf:ref}`prop-riemannian-metric-continuity`(3)). If the fibres near a point of the base space are identified by a local trivialisation, their norms differ by factors that are arbitrarily close to $1$ ({prf:ref}`prop-riemannian-metric-comparison`). Every real vector bundle of finite rank over a paracompact Hausdorff space has a Riemannian metric ({prf:ref}`thm-existence-riemannian-metric`), and therefore it is isomorphic to its dual bundle ({prf:ref}`cor-real-vector-bundle-dual`).
 
 The conventions are those of [](#sec-vector-bundles). In particular $\mathbb{F}$ is $\mathbb{R}$ or $\mathbb{C}$, the letters $F$, $F'$, $F_1$, and so on are normed spaces, and $\mathcal{L}(F,F')$ is the normed space of all continuous linear maps $F\to F'$. If $h$ is a linear local trivialisation of a vector bundle $E\to B$ over $U$ and $b\in U$, then $\hat h_b\colon E_b\to F$ is the restriction of $\hat h$ to $E_b$. It is a linear homeomorphism ({prf:ref}`prop-vector-bundle-fibres`(1)).
 
@@ -27,7 +27,7 @@ The canonical map sends the fibre of $f^*p$ over $b'$ bijectively onto $E_{f(b')
 
 (2) Let $h$ and $h_1$ be elements of the atlases of $p$ and $p_1$ over $U$ and $U_1$, and let $T\colon U\cap U_1\to\mathcal{L}(F,F_1)$ be the continuous map with $\hat h_1(u(e))=T(p(e))\hat h(e)$. For the map in question and the local trivialisations $f^*h$ and $f^*h_1$ the map $T\circ f$ has the corresponding property. So the map is a homomorphism. If $u$ is an isomorphism, the inverse of $u$ gives the inverse homomorphism. The pullback of a product bundle is trivial, because its atlas consists of one map onto $B'\times F$.
 
-(3) The map is continuous by {prf:ref}`prop-pullback-bundles`(1), and it is linear on the fibres. So it is a homomorphism by {prf:ref}`prop-vector-bundle-homomorphisms`(2). If $u$ is bijective on the fibres and $B'\ne\emptyset$, then $F$ has finite dimension by {prf:ref}`prop-vector-bundle-fibres`(2), and the second assertion follows from {prf:ref}`thm-vector-bundle-isomorphism`(2).
+(3) The map is continuous by {prf:ref}`prop-pullback-bundles`(1), and it is linear on the fibres. So it is a homomorphism by {prf:ref}`prop-vector-bundle-homomorphisms`(2). If $u$ is bijective on the fibres and $B'\ne\emptyset$, then a fibre of $p$ has finite dimension, because the fibres of $q$ do. So $F$ has finite dimension by {prf:ref}`prop-vector-bundle-fibres`(1), and the second assertion follows from {prf:ref}`thm-vector-bundle-isomorphism`(2).
 :::
 
 :::{prf:definition} Direct sum
@@ -88,7 +88,7 @@ $$
 :::
 
 :::{prf:proof}
-(1) The maps $h'_h$ are bijective, and they are linear on the vector space of all continuous linear maps $E_b\to E_b'$. The sets $U\cap U'$ form an open cover of $B$. For $b$ in the domains of all four local trivialisations we have $\hat k_b=g(b)\hat h_b$ and $\hat k_b'=g'(b)\hat h_b'$, so the coordinate change is the map $\Phi(b)S=g'(b)Sg(b)^{-1}$. The map $b\mapsto g(b)^{-1}$ is the coordinate change from $k$ to $h$, so it is continuous. We have
+(1) The maps $h'_h$ are bijective, and they are linear on the vector space of all continuous linear maps $E_b\to E_b'$. The sets $U\cap U'$ form an open cover of $B$. For $b$ in the intersection of the four open sets that belong to $h$, $k$, $h'$, and $k'$ we have $\hat k_b=g(b)\hat h_b$ and $\hat k_b'=g'(b)\hat h_b'$, so the coordinate change is the map $\Phi(b)S=g'(b)Sg(b)^{-1}$. The map $b\mapsto g(b)^{-1}$ is the coordinate change from $k$ to $h$, so it is continuous. We have
 $$
 \|\Phi(b)-\Phi(b_0)\|\le\|g'(b)-g'(b_0)\|\,\|g(b)^{-1}\|+\|g'(b_0)\|\,\|g(b)^{-1}-g(b_0)^{-1}\|.
 $$
@@ -102,7 +102,7 @@ So $\Phi$ is a continuous map to $\mathcal{L}(\mathcal{L}(F,F'))$, and (1) follo
 :::{prf:definition} Dual bundle
 :label: def-dual-vector-bundle
 
-Let $p\colon E\to B$ and $p'\colon E'\to B$ be vector bundles. The vector bundle $\mathcal{L}(E,E')\to B$ of {prf:ref}`thm-bundle-of-linear-maps` is the *bundle of linear maps* from $E$ to $E'$. The *dual bundle* of $p$ is the vector bundle $E^*=\mathcal{L}(E,B\times\mathbb{F})\to B$. Its fibre over $b\in B$ is identified with the vector space $E_b^*$ of all continuous linear maps $E_b\to\mathbb{F}$. The model fibre is $F^*=\mathcal{L}(F,\mathbb{F})$ if $F$ is that of $p$.
+Let $p\colon E\to B$ and $p'\colon E'\to B$ be vector bundles. The vector bundle $\mathcal{L}(E,E')\to B$ of {prf:ref}`thm-bundle-of-linear-maps` is the *bundle of linear maps* from $E$ to $E'$. The *dual bundle* of $p$ is the vector bundle $E^*=\mathcal{L}(E,B\times\mathbb{F})\to B$. Its fibre over $b\in B$ is identified with the vector space $E_b^*$ of all continuous linear maps $E_b\to\mathbb{F}$. If $p$ has the fibre $F$, then the dual bundle has the fibre $F^*=\mathcal{L}(F,\mathbb{F})$.
 :::
 
 An element $h$ of the atlas of $p$ over $U$ gives the local trivialisation $\varphi\mapsto(b,\varphi\circ\hat h_b^{-1})$ $(b\in U,\ \varphi\in E_b^*)$ of the dual bundle.
@@ -126,7 +126,7 @@ Let $p\colon E\to B$ and $p'\colon E'\to B$ be vector bundles with fibres $F$ an
 :::
 
 :::{prf:proof}
-(1) The maps are bijective and linear on the fibres. Let $g$ and $g'$ be coordinate changes of $p$ and $p'$ as in {prf:ref}`thm-bundle-of-linear-maps`(1). The coordinate change of $\pi$ is $\Phi(b)=\Psi(g(b)^{-1},g'(b))$, where
+(1) The maps are bijective and linear on the fibres. Let $g$ and $g'$ be the coordinate changes between two elements of the atlas of $p$ and two elements of the atlas of $p'$ ({prf:ref}`prop-linear-coordinate-changes`). The coordinate change of $\pi$ is $\Phi(b)=\Psi(g(b)^{-1},g'(b))$, where
 $$
 \Psi(R,S)\omega=S\circ\omega\circ(R\times\dots\times R)\qquad(R\in\mathcal{L}(F),\ S\in\mathcal{L}(F'),\ \omega\in\operatorname{Alt}^k(F,F')).
 $$
@@ -168,7 +168,7 @@ $$
 :::
 
 :::{prf:proof}
-(1) By (i) and {prf:ref}`prop-vector-bundle-fibres`(1) the map $\hat h_b^{-1}$ is a continuous linear map from $F$ to $E_b$ with the norm $\|e\|=\langle e,e\rangle^{1/2}$. So there is a $C$ with $\|h^{-1}(b,v)\|\le C\|v\|$ for all $v\in F$ ({prf:ref}`prop-bounded-operators`), and we get $|(G_h(b)v)(w)|\le C^2\|v\|\|w\|$. The local trivialisation of $E^*$ that belongs to $h$ sends $\rho(h^{-1}(b,v))$ to $(b,G_h(b)v)$. So if $\rho$ is a homomorphism, the maps $G_h$ are continuous. The converse follows from {prf:ref}`prop-vector-bundle-homomorphisms`(1).
+(1) By (i) and {prf:ref}`prop-vector-bundle-fibres`(1) the map $\hat h_b^{-1}$ is a continuous linear map from $F$ to $E_b$ with the norm $\|e\|=\langle e,e\rangle^{1/2}$. So there is a $C$ with $\|h^{-1}(b,v)\|\le C\|v\|$ for all $v\in F$ ({prf:ref}`prop-bounded-operators`), and we get $|(G_h(b)v)(w)|\le C^2\|v\|\|w\|$. The local trivialisation of $E^*$ that belongs to $h$ sends $\rho(h^{-1}(b,v))$ to $(b,G_h(b)v)$. So if $\rho$ is a homomorphism, the maps $G_h$ are continuous. For the converse let $h$ be compatible with the atlas of $p$. By the estimate in the proof of {prf:ref}`thm-bundle-of-linear-maps`(1) the local trivialisation of $E^*$ that belongs to $h$ is compatible with the atlas of $E^*$. So the converse follows from {prf:ref}`prop-vector-bundle-homomorphisms`(1).
 
 (2) Let $h$ be an element of the atlas over $U$. On the inverse image of $U$ in $E\times_BE$ we have $\langle e,e'\rangle=(G_h(b)\hat h(e))(\hat h(e'))$ with $b=p(e)$. This is a continuous function of $(e,e')$ by two applications of {prf:ref}`lem-operator-norm-continuity`(1).
 
@@ -178,7 +178,7 @@ $$
 :::{prf:proposition} Comparison of norms
 :label: prop-riemannian-metric-comparison
 
-Let $p\colon E\to B$ be a real vector bundle with a Riemannian metric, $h$ an element of its atlas over $U$, and $b_0\in U$.
+Let $p\colon E\to B$ be a real vector bundle with fibre $F$ and a Riemannian metric, $h$ an element of its atlas over $U$, and $b_0\in U$.
 
 1. For every real number $r>1$ there is an open set $V\subseteq U$ with $b_0\in V$ such that
    $$
@@ -229,7 +229,7 @@ $$
 $$
 The set $I_b$ is finite and not empty, and $b\in U_i$ for $i\in I_b$. So this is an inner product on $E_b$. The norms $e\mapsto\|\hat h_i(e)\|$ $(i\in I_b)$ define the topology of $E_b$ ({prf:ref}`prop-vector-bundle-fibres`(1)), so they are equivalent. It follows that $e\mapsto\langle e,e\rangle_b^{1/2}$ is equivalent to each of them, and (i) of {prf:ref}`def-riemannian-metric-vector-bundle` holds.
 
-Let $k$ be an element of the atlas over $V$ and $b_0\in V$. There is an open set $W\subseteq V$ with $b_0\in W$ such that $\varphi_i$ is not zero on $W$ for only finitely many $i\in I$. For these $i$ let $g_i\colon U_i\cap V\to\mathcal{L}(F)$ be the coordinate change from $k$ to $h_i$, and for $b\in W$ and $v,w\in F$ let
+Let $k$ be an element of the atlas over $V$ and $b_0\in V$. There is an open set $W\subseteq V$ with $b_0\in W$ such that only finitely many of the functions $\varphi_i$ have a nonzero value on $W$. For these $i$ let $g_i\colon U_i\cap V\to\mathcal{L}(F)$ be the coordinate change from $k$ to $h_i$, and for $b\in W$ and $v,w\in F$ let
 $$
 (A_i(b)v)(w)=\varphi_i(b)\langle g_i(b)v,g_i(b)w\rangle_F\ \text{ if }b\in U_i,\qquad A_i(b)=0\ \text{ if }b\notin U_i.
 $$
@@ -284,16 +284,17 @@ The projection $L^\perp\to\mathbb{RP}^n$ is a real vector bundle of rank $n$. Fo
 
 Pullbacks and direct sums appear in Whitney's paper of 1937 on sphere spaces. The sphere space
 induced by a map is defined there in connection with the classification of sphere spaces, and the
-direct sum is called the product of two sphere spaces (p. 610 of {cite}`Zisman1999`). A pullback,
-a direct sum, and a restriction are the first constructions in the chapter of the book of Milnor
-and Stasheff on new vector bundles from old ones, and the same chapter treats all constructions
-that come from continuous functors of vector spaces (Section 3 of {cite}`MilnorStasheff1974`).
-Lang carries out the last construction for Banach spaces. The bundles of linear and of alternating
-maps are examples of it (Chapter III, Section 4 of {cite}`Lang1999`). Husemoller's book describes
-these bundles by their coordinate changes (Chapter 5, Section 6 of {cite}`Husemoller1994`). The
-calculations with the tangent bundles of the spheres, the canonical line bundles, and the
-pullbacks of the Möbius bundle in {prf:ref}`ex-vector-bundle-constructions` follow Hatcher's notes
-(Section 1.1 of {cite}`Hatcher2017`).
+direct sum is called the product of two sphere spaces (p. 610 of {cite}`Zisman1999`).
+Restrictions, pullbacks, products, and direct sums are the first constructions in the chapter of
+the book of Milnor and Stasheff on new vector bundles from old ones, and the same chapter treats
+all constructions that come from continuous functors of vector spaces (Section 3 of
+{cite}`MilnorStasheff1974`). Lang does the same for functors on Banach spaces. The bundles of
+linear and of alternating maps are examples (Chapter III, Section 4 of {cite}`Lang1999`).
+Husemoller obtains the bundle that belongs to a continuous functor from the coordinate changes
+(Chapter 5, Theorem 6.2 of {cite}`Husemoller1994`). The calculations with the tangent bundles of
+the spheres, the canonical line bundles, and the pullbacks of the Möbius bundle in
+{prf:ref}`ex-vector-bundle-constructions` follow Hatcher's notes (Sections 1.1 and 1.2 of
+{cite}`Hatcher2017`).
 
 Whitney's sphere spaces have coordinate changes in the orthogonal group (p. 610 of
 {cite}`Zisman1999`). In Steenrod's terminology a Riemannian metric on a vector bundle gives rise
@@ -309,4 +310,4 @@ Milnor and Stasheff (Problem 3-D of {cite}`MilnorStasheff1974`).
 
 % formalisation-note
 
-The constructions are formalised in Mathlib. Pullbacks and direct sums are in `Topology/VectorBundle/Constructions.lean` by Nicolò Cavalleri, Sébastien Gouëzel, Heather Macbeth, and Floris van Doorn, bundles of linear maps in `Topology/VectorBundle/Hom.lean` by Heather Macbeth and Floris van Doorn, and bundles of alternating maps in `Topology/VectorBundle/ContinuousAlternatingMap.lean` by Yury Kudryashov, Heather Macbeth, and Floris van Doorn. Riemannian metrics are in `Topology/VectorBundle/Riemannian.lean` by Sébastien Gouëzel. Except in the last file the scalars form an arbitrary nontrivially normed field, and the linear maps may be semilinear. The files do not contain {prf:ref}`prop-pullback-vector-bundles`(2) and (3), {prf:ref}`prop-direct-sums-vector-bundles`(2) and (3), {prf:ref}`thm-bundle-of-linear-maps`(2) as a bijection, the continuity of the composition in {prf:ref}`thm-bundle-of-linear-maps`(3), {prf:ref}`prop-riemannian-metric-continuity`(3), {prf:ref}`prop-orthonormal-frames`, {prf:ref}`thm-existence-riemannian-metric`, {prf:ref}`cor-real-vector-bundle-dual`, or the examples.
+The constructions are formalised in Mathlib. Pullbacks and direct sums are in `Topology/VectorBundle/Constructions.lean` by Nicolò Cavalleri, Sébastien Gouëzel, Heather Macbeth, and Floris van Doorn, bundles of linear maps in `Topology/VectorBundle/Hom.lean` by Heather Macbeth and Floris van Doorn, and bundles of alternating maps in `Topology/VectorBundle/ContinuousAlternatingMap.lean` by Yury Kudryashov, Heather Macbeth, and Floris van Doorn. Riemannian metrics are in `Topology/VectorBundle/Riemannian.lean` by Sébastien Gouëzel. Except in the last file the scalars form an arbitrary nontrivially normed field, and in the second file the linear maps may be semilinear. The files do not contain the uniqueness of the topologies in {prf:ref}`thm-bundle-of-linear-maps`(1) and {prf:ref}`prop-bundle-of-alternating-maps`(1), {prf:ref}`prop-pullback-vector-bundles`(2) and (3), {prf:ref}`prop-direct-sums-vector-bundles`(2) and (3), {prf:ref}`thm-bundle-of-linear-maps`(2) as a bijection, the continuity of the composition in {prf:ref}`thm-bundle-of-linear-maps`(3), {prf:ref}`prop-bundle-of-alternating-maps`(2), {prf:ref}`prop-riemannian-metric-continuity`(1) and (3), {prf:ref}`prop-orthonormal-frames`, {prf:ref}`thm-existence-riemannian-metric`, {prf:ref}`cor-real-vector-bundle-dual`, or the examples.

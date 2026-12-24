@@ -3,9 +3,9 @@
 
 A vector bundle is a fibre bundle whose fibres are vector spaces and whose local trivialisations can be chosen to be linear on the fibres. The tangent spaces of a sphere form a vector bundle over the sphere, and the lines through the origin of $\mathbb{R}^{n+1}$ form one over the real projective space ({prf:ref}`ex-vector-bundles`).
 
-The fibres may have infinite dimension here. In this case the coordinate changes are required to be continuous for the operator norm, and a set of local trivialisations with this property is part of the structure ({prf:ref}`def-vector-bundle`). If the fibres have finite dimension, the condition holds for all linear local trivialisations ({prf:ref}`prop-linear-coordinate-changes`(2)). The page contains the basic properties of the fibres and of sections ({prf:ref}`prop-vector-bundle-fibres`). A homomorphism of vector bundles over $B$ that is bijective on every fibre is an isomorphism if the fibres are Banach spaces ({prf:ref}`thm-vector-bundle-isomorphism`). It follows that a vector bundle of rank $n$ is trivial if and only if it has $n$ sections that are linearly independent at every point of $B$ ({prf:ref}`prop-vector-bundle-frames`). The last part of the page is about the construction of vector bundles from linear bijections ({prf:ref}`thm-vector-bundle-from-trivialisations`) and from coordinate changes ({prf:ref}`thm-vector-bundle-from-coordinate-changes`). Pullbacks, direct sums, bundles of linear maps, and Riemannian metrics are on [](#sec-vector-bundle-constructions).
+The fibres may have infinite dimension here. In this case the coordinate changes are required to be continuous for the operator norm, and a set of local trivialisations with this property is part of the structure ({prf:ref}`def-vector-bundle`). If the fibres have finite dimension, the condition holds for all linear local trivialisations ({prf:ref}`prop-linear-coordinate-changes`(2)). The page contains the basic properties of the fibres and of sections ({prf:ref}`prop-vector-bundle-fibres`). A homomorphism of vector bundles over $B$ that is bijective on every fibre is an isomorphism if the fibres are Banach spaces ({prf:ref}`thm-vector-bundle-isomorphism`). It follows that a vector bundle of rank $n$ is trivial if and only if it has $n$ sections that are linearly independent at every point of $B$ ({prf:ref}`prop-vector-bundle-frames`). Vector bundles can be constructed from linear bijections ({prf:ref}`thm-vector-bundle-from-trivialisations`) and from coordinate changes ({prf:ref}`thm-vector-bundle-from-coordinate-changes`). Pullbacks, direct sums, bundles of linear maps, and Riemannian metrics are on [](#sec-vector-bundle-constructions).
 
-On this page $\mathbb{F}$ is one of the fields $\mathbb{R}$ and $\mathbb{C}$, all vector spaces are vector spaces over $\mathbb{F}$, and $F$, $F'$, and $F''$ are normed spaces. The normed space of all continuous linear maps $F\to F'$ ({prf:ref}`def-operator-norm`) is denoted by $\mathcal{L}(F,F')$ here, because $B$ is always the base space. We write $\mathcal{L}(F)=\mathcal{L}(F,F)$, and $I_F$ is the identity map of $F$. An *automorphism* of $F$ is a bijection $T\in\mathcal{L}(F)$ with $T^{-1}\in\mathcal{L}(F)$. The notation $E_b$ and $\hat h$ is that of [](#sec-fibre-bundles).
+On this page $\mathbb{F}$ is one of the fields $\mathbb{R}$ and $\mathbb{C}$, all vector spaces are vector spaces over $\mathbb{F}$, and $F$, $F'$, and $F''$ are normed spaces. The normed space of all continuous linear maps $F\to F'$ ({prf:ref}`def-operator-norm`) is denoted by $\mathcal{L}(F,F')$ here and not by $B(F,F')$, because $B$ is always the base space. We write $\mathcal{L}(F)=\mathcal{L}(F,F)$, and $I_F$ is the identity map of $F$. An *automorphism* of $F$ is a bijection $T\in\mathcal{L}(F)$ with $T^{-1}\in\mathcal{L}(F)$. The notation $E_b$ and $\hat h$ is that of [](#sec-fibre-bundles).
 
 ## Continuity in the operator norm
 
@@ -61,7 +61,7 @@ Let $p\colon E\to B$ be a map of topological spaces with a structure of a vector
 :::
 
 :::{prf:proof}
-(1) Let $\theta$ be the coordinate change from $h$ to $h'$ ({prf:ref}`prop-coordinate-changes`). For $b\in U\cap U'$ the map $\hat h\colon E_b\to F$ is a homeomorphism ({prf:ref}`prop-fibre-bundle-projection`(2)) and linear, and so is $\hat h'$. The map $g(b)$ must be the composite of the inverse of the first with the second, which is $\theta(b,\cdot)$. So $g(b)$ and its inverse are linear and continuous.
+(1) Let $\theta$ be the coordinate change from $h$ to $h'$ ({prf:ref}`prop-coordinate-changes`). For $b\in U\cap U'$ the map $\theta(b,\cdot)$ is a homeomorphism from $F$ onto $F$ with $\theta(b,\hat h(e))=\hat h'(e)$ for all $e\in E_b$. The maps $\hat h$ and $\hat h'$ are linear bijections from $E_b$ onto $F$. So $g(b)=\theta(b,\cdot)$ is the only map with the property in the statement, and it is linear. It is a homeomorphism, so $g(b)$ and its inverse are continuous.
 
 (2) The map $b\mapsto g(b)v$ is continuous for every $v\in F$ by (1), so $g$ is continuous by {prf:ref}`lem-operator-norm-continuity`(2).
 
@@ -158,7 +158,7 @@ Let $p\colon E\to B$ be a vector bundle of rank $n$ and $U\subseteq B$ an open s
 
 (2) Let $u\colon B\times F\to E$ be an isomorphism of vector bundles and $v_1,\dots,v_n$ a basis of $F$. The sections $b\mapsto u(b,v_k)$ are linearly independent at every point. Conversely, if there are $n$ such sections, then $E$ is isomorphic to $B\times\mathbb{F}^n$ by the proof of (1), and a linear bijection $F\to\mathbb{F}^n$ gives an isomorphism from $B\times F$ to $B\times\mathbb{F}^n$.
 
-(3) Let $h$ be a linear local trivialisation of $p$ over an open set $W\subseteq U$ with $b_0\in W$. We choose $v_{k+1},\dots,v_n\in F$ such that $\hat h(s_1(b_0)),\dots,\hat h(s_k(b_0)),v_{k+1},\dots,v_n$ is a basis of $F$, and let $s_j(b)=h^{-1}(b,v_j)$ for $b\in W$ and $j>k$. As in (1), the map $(b,t)\mapsto\sum_kt_ks_k(b)$ is a homomorphism from the product bundle $W\times\mathbb{F}^n\to W$ to the restriction of $p$. It is bijective on the fibre over $b_0$, so by {prf:ref}`thm-vector-bundle-isomorphism`(1) it is bijective on the fibres over all points of an open set $V\subseteq W$ with $b_0\in V$.
+(3) Let $h$ be a linear local trivialisation of $p$ over an open set $W\subseteq U$ with $b_0\in W$. We choose $v_{k+1},\dots,v_n\in F$ such that $\hat h(s_1(b_0)),\dots,\hat h(s_k(b_0)),v_{k+1},\dots,v_n$ is a basis of $F$, and let $s_j(b)=h^{-1}(b,v_j)$ for $b\in W$ and $j>k$. As in (1), the map $(b,t)\mapsto\sum_{j=1}^nt_js_j(b)$ is a homomorphism from the product bundle $W\times\mathbb{F}^n\to W$ to the restriction of $p$. It is bijective on the fibre over $b_0$, so by {prf:ref}`thm-vector-bundle-isomorphism`(1) it is bijective on the fibres over all points of an open set $V\subseteq W$ with $b_0\in V$.
 :::
 
 ## Construction of vector bundles
@@ -228,33 +228,34 @@ So the identity map and $h$ are linear local trivialisations over $B$ of the pro
 
 % history
 
-The first general theory was about bundles of spheres. In his papers of 1935 and 1937 Whitney
-assigned to every point of a complex a sphere and to every closed cell a coordinate system, that
-is, a family of homeomorphisms from a fixed sphere onto the spheres over the points of the cell.
-The homeomorphisms that come from two cells must differ by orthogonal transformations that depend
-continuously on the point (pp. 609–610 of {cite}`Zisman1999`). So these sphere spaces have the
-same coordinate changes as the real vector bundles with an inner product on every fibre. The
-tangent space of a differentiable manifold and the normal space of a manifold in $\mathbb{R}^n$
-are already in the paper of 1935 (p. 609 of {cite}`Zisman1999`). Stiefel's thesis, written at the
-same time, studies homology classes that are determined by the tangent bundle of a manifold
-(Preface of {cite}`MilnorStasheff1974`). In 1943 Ehresmann defined the tangent bundle of a
-differentiable manifold in terms of local charts and atlases (p. 613 of {cite}`Zisman1999`). Chern
-defined characteristic classes of complex vector bundles in 1946 (Preface of
-{cite}`MilnorStasheff1974`), and in 1949 Chern and Sun classified the fibre bundles whose
-structure group is one of the classical groups, among them the general linear group (p. 618 of
-{cite}`Zisman1999`).
+Whitney's theory, which he developed in the years from 1935 to 1940, was about bundles of spheres.
+In his papers of 1935 and 1937 he assigned to every point of a complex a sphere and to every
+closed cell a coordinate system, that is, a family of homeomorphisms from a fixed sphere onto the
+spheres over the points of the cell. The homeomorphisms that come from two cells must differ by
+orthogonal transformations that depend continuously on the point (pp. 609–610 of
+{cite}`Zisman1999`). So the coordinate changes of these sphere spaces are of the same kind as
+those of the real vector bundles with a Riemannian metric in
+{prf:ref}`prop-orthonormal-frames`(2). The tangent space of a differentiable manifold and the
+normal space of a manifold in $\mathbb{R}^n$ are already in the paper of 1935 (p. 609 of
+{cite}`Zisman1999`). Stiefel's thesis, written at the same time, studies homology classes that are
+determined by the tangent bundle of a manifold (Preface of {cite}`MilnorStasheff1974`). In 1943
+Ehresmann defined differentiable manifolds in terms of local charts and atlases, and he defined
+their tangent bundles (p. 613 of {cite}`Zisman1999`). Chern defined characteristic classes of
+complex vector bundles in 1946 (Preface of {cite}`MilnorStasheff1974`), and in 1949 Chern and Sun
+classified the fibre bundles with certain classical groups as structure groups over compact metric
+absolute neighbourhood retracts (p. 618 of {cite}`Zisman1999`).
 
 In terms of structure groups a vector bundle of rank $n$ is a fibre bundle with fibre
-$\mathbb{F}^n$ and the group $\mathrm{GL}_n(\mathbb{F})$ (Section 2 of
-{cite}`MilnorStasheff1974`). Lang's book treats vector bundles whose fibres are Banach spaces. The
-condition on the coordinate changes in {prf:ref}`def-vector-bundle` is his condition VB 3, and the
-same condition is used here for the operator norm on $\mathcal{L}(F)$ if $F$ is any normed space
-(Chapter III, Section 1 of {cite}`Lang1999`). The results on bundles of finite rank follow the
-books of Husemoller (Chapter 3, Sections 1 and 2 of {cite}`Husemoller1994`) and tom Dieck (Section
-14.2 of {cite}`tomDieck2008`) and Hatcher's notes (Section 1.1 of {cite}`Hatcher2017`). The proof
-that the canonical line bundle is not trivial is that of Milnor and Stasheff (Theorem 2.1 of
-{cite}`MilnorStasheff1974`).
+$\mathbb{F}^n$ and the group $\mathrm{GL}_n(\mathbb{F})$ (Section 2 of {cite}`MilnorStasheff1974`;
+Chapter 5, Remark 3.3 of {cite}`Husemoller1994`). Lang's book treats vector bundles whose fibres
+are Banach spaces. The condition on the coordinate changes in {prf:ref}`def-vector-bundle` is his
+condition VB 3, and the same condition is used here for the operator norm on $\mathcal{L}(F)$ if
+$F$ is any normed space (Chapter III, Section 1 of {cite}`Lang1999`). The results on bundles of
+finite rank follow the books of Husemoller (Chapter 3, Sections 1 and 2 of {cite}`Husemoller1994`)
+and tom Dieck (Section 14.2 of {cite}`tomDieck2008`) and Hatcher's notes (Section 1.1 of
+{cite}`Hatcher2017`). The proof that the canonical line bundle is not trivial is that of Milnor
+and Stasheff (Theorem 2.1 of {cite}`MilnorStasheff1974`).
 
 % formalisation-note
 
-The definition and the two constructions are formalised in Mathlib, in the file `Topology/VectorBundle/Basic.lean` by Nicolò Cavalleri, Sébastien Gouëzel, Heather Macbeth, Patrick Massot, and Floris van Doorn. The dimension of the fibres is in `Topology/VectorBundle/FiniteDimensional.lean` by Patrick Massot. There the scalars form an arbitrary nontrivially normed field, the fibres are given as a family of topological vector spaces, and the atlas is part of the structure of a fibre bundle. The files do not contain {prf:ref}`prop-linear-coordinate-changes`(2) and (3), {prf:ref}`prop-vector-bundle-fibres`(3), homomorphisms of vector bundles as a notion of its own, {prf:ref}`thm-vector-bundle-isomorphism`, {prf:ref}`prop-vector-bundle-frames`, the uniqueness in {prf:ref}`thm-vector-bundle-from-coordinate-changes`, or the examples.
+The definition and the two constructions are formalised in Mathlib, in the file `Topology/VectorBundle/Basic.lean` by Nicolò Cavalleri, Sébastien Gouëzel, Heather Macbeth, Patrick Massot, and Floris van Doorn. The dimension of the fibres is in `Topology/VectorBundle/FiniteDimensional.lean` by Patrick Massot. There the scalars form an arbitrary nontrivially normed field, the fibres are given as a family of topological vector spaces, and the atlas is part of the structure of a fibre bundle. The files do not contain {prf:ref}`prop-linear-coordinate-changes`(2) and (3), {prf:ref}`prop-vector-bundle-fibres`(3), sums of sections and multiples of sections by functions, homomorphisms of vector bundles as a notion of their own, {prf:ref}`thm-vector-bundle-isomorphism`, {prf:ref}`prop-vector-bundle-frames`, the uniqueness in {prf:ref}`thm-vector-bundle-from-trivialisations` and {prf:ref}`thm-vector-bundle-from-coordinate-changes`, or the examples.

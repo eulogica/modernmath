@@ -760,11 +760,11 @@ thm:vector-bundle-from-trivialisations:
     checked: 2026-12-24
 
 thm:vector-bundle-from-coordinate-changes:
-  - decl: [VectorBundleCore, VectorBundleCore.fiberBundle, VectorBundleCore.vectorBundle, VectorBundleCore.localTriv]
+  - decl: [VectorBundleCore, VectorBundleCore.fiberBundle, VectorBundleCore.vectorBundle, VectorBundleCore.localTriv, VectorBundleCore.localTriv_coordChange_eq]
     match: partial
     note: >-
       The existence. In Mathlib every fibre is F, and an index i with b in the i-th set is chosen for
-      every point b of B.
+      every point b of B. The last declaration says that the bundle has the given coordinate changes.
     checked: 2026-12-24
 
 prop:pullback-vector-bundles:

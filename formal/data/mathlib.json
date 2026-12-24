@@ -61549,6 +61549,14 @@
    "start": 666,
    "kind": "def"
   },
+  "VectorBundleCore.localTriv_coordChange_eq": {
+   "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+   "module": "Mathlib.Topology.VectorBundle.Basic",
+   "line": 711,
+   "end": 715,
+   "start": 710,
+   "kind": "theorem"
+  },
   "VectorBundleCore.vectorBundle": {
    "file": "Mathlib/Topology/VectorBundle/Basic.lean",
    "module": "Mathlib.Topology.VectorBundle.Basic",
