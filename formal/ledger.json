@@ -21,11 +21,11 @@
   "source": "modernmath",
   "file": "ModernMath/Defs/MathematicalLogic/BorelReducibility.lean",
   "kind": "def",
-  "line": 51,
+  "line": 47,
   "labels": [
    "def:generically-ergodic"
   ],
-  "sha256": "0406483fd9ed4eed69c021385cf997824769336806d379e57d784519c85f7d69",
+  "sha256": "d4bae06c40f28a593dd6737df2a4ffb30dbf285f8a49515301f3a06d003fcc4f",
   "group": 1,
   "review": "",
   "upstream": {
@@ -149,15 +149,30 @@
   }
  },
  {
+  "decl": "ModernMath.IsGenericallyErgodic.not_isSmooth",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/BorelReducibility.lean",
+  "kind": "theorem",
+  "line": 44,
+  "labels": [],
+  "sha256": "3b8819ca6ea579b3ff1961714fa80d6f4f7ff1f9a42761f74b996254fd3e24a1",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
   "decl": "ModernMath.not_isSmooth_of_isGenericallyErgodic",
   "source": "modernmath",
   "file": "ModernMath/Proofs/MathematicalLogic/BorelReducibility.lean",
   "kind": "theorem",
-  "line": 45,
+  "line": 69,
   "labels": [
    "prop:generically-ergodic-not-smooth"
   ],
-  "sha256": "b9ea68eb6ccd5e57551d3876e1feb6a226e38f1a02786106f363b5e6de49277c",
+  "sha256": "97326c8801b354b6e56c1eaba363b57ade26de7aad4c45f641b847dddd9912f6",
   "group": 1,
   "review": "",
   "upstream": {
@@ -1346,11 +1361,11 @@
   "source": "modernmath",
   "file": "ModernMath/Statements/MathematicalLogic/BorelReducibility.lean",
   "kind": "theorem",
-  "line": 43,
+  "line": 45,
   "labels": [
    "prop:generically-ergodic-not-smooth"
   ],
-  "sha256": "c947c98bff918982aedaccaee851d4abdab9cd4997974e4d996e733eacaaffcf",
+  "sha256": "d35a672d370f1607a01a1ef6e2171c2996aea1c3c526a3f20a52033fe3a576f0",
   "group": 1,
   "review": "",
   "upstream": {
