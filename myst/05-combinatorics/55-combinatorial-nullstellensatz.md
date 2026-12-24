@@ -102,9 +102,9 @@ $f=\sum_ih_ig_i$ is $0$. This is a contradiction.
 
 Let $f=x^2-x\in R[x]$ and $S=\{0,1\}$. The coefficient of $x$ in $f$ is $-1$, and $|S|>1$, but $f$ vanishes on $S$. So the condition that
 $\deg f$ is equal to $t_1+\dots+t_n$ cannot be omitted in {prf:ref}`thm-combinatorial-nullstellensatz`. The bound for the sizes of the
-sets is the best possible one: if $t_i\geq1$ and $S_1,\dots,S_n$ are sets with $|S_i|=t_i$, the polynomial
-$\prod_i\prod_{s\in S_i}(x_i-s)$ has the degree $t_1+\dots+t_n$ and the coefficient $1$ at $x_1^{t_1}\cdots x_n^{t_n}$, and it vanishes on
-$S_1\times\dots\times S_n$.
+sets is the best possible one, even for a single set: if $t_1\geq1$, $|S_1|=t_1$, and $S_2,\dots,S_n$ are any finite sets, the polynomial
+$\prod_{s\in S_1}(x_1-s)\cdot x_2^{t_2}\cdots x_n^{t_n}$ has the degree $t_1+\dots+t_n$ and the coefficient $1$ at
+$x_1^{t_1}\cdots x_n^{t_n}$, and it vanishes on $S_1\times\dots\times S_n$.
 :::
 
 A *hyperplane* in $K^n$, for a field $K$, is a set of the form $\{x\in K^n:a_1x_1+\dots+a_nx_n=b\}$ with $a_1,\dots,a_n,b\in K$ such
