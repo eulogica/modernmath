@@ -207,3 +207,91 @@ thm:lifting-criterion:
     note: >-
       Part (2). The second declaration is the case of a covering map.
     checked: 2026-12-24
+
+def:quotient-covering-map:
+  - decl: [IsQuotientCoveringMap]
+    match: definition
+    checked: 2026-12-24
+
+prop:quotient-covering-maps:
+  - decl: [IsQuotientCoveringMap.isCoveringMap, IsQuotientCoveringMap.isOpenQuotientMap, Topology.IsQuotientMap.trivializationOfSMulDisjoint]
+    match: partial
+    note: >-
+      Part (1). The sheets are given by a trivialisation of p over p(U) with the fibre G.
+    checked: 2026-12-24
+  - decl: [isQuotientCoveringMap_iff_isCoveringMap_and]
+    match: partial
+    note: >-
+      Part (2).
+    checked: 2026-12-24
+  - decl: [IsQuotientCoveringMap.fiberEquivGroup]
+    match: partial
+    note: >-
+      The first assertion of part (3). The bijection goes from the fibre to G.
+    checked: 2026-12-24
+
+prop:discrete-kernel-covering:
+  - decl: [Subgroup.isQuotientCoveringMap, Topology.IsQuotientMap.isQuotientCoveringMap_of_subgroup, Topology.IsQuotientMap.isQuotientCoveringMap_of_subgroupOp]
+    match: partial
+    note: >-
+      Part (1), for every quotient map whose fibres are the right cosets or the left cosets of the
+      subgroup. On the left cosets the opposite group of the subgroup acts by right multiplication.
+    checked: 2026-12-24
+  - decl: [Topology.IsQuotientMap.isQuotientCoveringMap_of_isDiscrete_ker_monoidHom]
+    match: partial
+    note: >-
+      Part (2), for a quotient map with a discrete kernel. The converse is not included.
+    checked: 2026-12-24
+
+ex:quotient-covering-maps:
+  - decl: [AddCircle.isAddQuotientCoveringMap_coe]
+    match: partial
+    note: >-
+      Item (1), for a topological abelian group and an element p that generates a discrete subgroup.
+    checked: 2026-12-24
+  - decl: [AddCircle.isAddQuotientCoveringMap_zsmul_of_ne_zero]
+    match: partial
+    note: >-
+      Item (2), without the number of elements of the group.
+    checked: 2026-12-24
+  - decl: [Complex.isAddQuotientCoveringMap_exp, Complex.isQuotientCoveringMap_npow, isQuotientCoveringMap_zpow]
+    match: partial
+    note: >-
+      Item (3). The statement for negative exponents is a case of the third declaration, which is about
+      fields in which the power map is surjective.
+    checked: 2026-12-24
+
+def:deck-transformation:
+  - decl: [deck]
+    match: partial
+    note: >-
+      The group of the deck transformations. Normal covering maps are not defined in Mathlib.
+    checked: 2026-12-24
+
+thm:fundamental-group-orbit-space:
+  - decl: [IsQuotientCoveringMap.monodromy_toPermFiber]
+    match: partial
+    note: >-
+      Part (1).
+    checked: 2026-12-24
+  - decl: [IsQuotientCoveringMap.fundamentalGroupToMulOpposite, IsQuotientCoveringMap.unop_fundamentalGroupToMulOpposite_smul, IsQuotientCoveringMap.ker_fundamentalGroupToMulOpposite, IsQuotientCoveringMap.ker_monodromyPerm]
+    match: partial
+    note: >-
+      Part (2). The homomorphism has values in the opposite group of G, because the product of the
+      fundamental group in Mathlib is that of the opposite group.
+    checked: 2026-12-24
+  - decl: [IsQuotientCoveringMap.fundamentalGroupToMulOpposite_surjective]
+    match: partial
+    note: >-
+      The first assertion of part (3).
+    checked: 2026-12-24
+  - decl: [IsQuotientCoveringMap.fundamentalGroupEquiv]
+    match: partial
+    note: >-
+      Part (4), if E is simply connected. The converse is not included.
+    checked: 2026-12-24
+  - decl: [IsQuotientCoveringMap.fundamentalGroupToMulOpposite_toPermFiber, IsQuotientCoveringMap.fundamentalGroupToMulOpposite_eq]
+    match: partial
+    note: >-
+      Part (5).
+    checked: 2026-12-24

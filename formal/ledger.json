@@ -2058,6 +2058,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AddCircle.isAddQuotientCoveringMap_coe",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Covering/AddCircle.lean",
+  "kind": "theorem",
+  "line": 30,
+  "labels": [
+   "ex:quotient-covering-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AddCircle.isAddQuotientCoveringMap_zsmul_of_ne_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Covering/AddCircle.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "ex:quotient-covering-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AddCircle.isOfFinAddOrder_iff_exists_rat_eq_div",
   "source": "mathlib",
   "file": "Mathlib/Topology/Instances/AddCircle/Defs.lean",
@@ -2208,6 +2234,72 @@
   "line": 386,
   "labels": [
    "thm:circle-isomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AddCircle.windingNumber",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Covering/FundamentalGroupCircle.lean",
+  "kind": "def",
+  "line": 59,
+  "labels": [
+   "def:winding-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AddCircle.windingNumberIso",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Covering/FundamentalGroupCircle.lean",
+  "kind": "def",
+  "line": 52,
+  "labels": [
+   "thm:fundamental-group-circle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AddCircle.windingNumber_eq_div",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Covering/FundamentalGroupCircle.lean",
+  "kind": "theorem",
+  "line": 64,
+  "labels": [
+   "def:winding-number",
+   "thm:fundamental-group-circle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AddCircle.windingNumber_zsmulLoop",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Covering/FundamentalGroupCircle.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "thm:fundamental-group-circle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AddCircle.zsmulLoop",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Covering/FundamentalGroupCircle.lean",
+  "kind": "def",
+  "line": 36,
+  "labels": [
+   "thm:fundamental-group-circle"
   ],
   "sha256": null,
   "group": 2,
@@ -10062,6 +10154,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Complex.isAddQuotientCoveringMap_exp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/CoveringMap.lean",
+  "kind": "theorem",
+  "line": 35,
+  "labels": [
+   "ex:quotient-covering-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Complex.isAlgClosed",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Complex/Polynomial/Basic.lean",
@@ -10107,7 +10212,8 @@
   "kind": "theorem",
   "line": 124,
   "labels": [
-   "ex:covering-maps"
+   "ex:covering-maps",
+   "ex:quotient-covering-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -45005,13 +45111,66 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsQuotientCoveringMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Covering/Quotient.lean",
+  "kind": "structure",
+  "line": 39,
+  "labels": [
+   "def:quotient-covering-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsQuotientCoveringMap.fiberEquivGroup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Covering/Quotient.lean",
+  "kind": "def",
+  "line": 99,
+  "labels": [
+   "prop:quotient-covering-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsQuotientCoveringMap.fundamentalGroupEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+  "kind": "def",
+  "line": 740,
+  "labels": [
+   "thm:fundamental-group-orbit-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsQuotientCoveringMap.fundamentalGroupToMulOpposite",
   "source": "mathlib",
   "file": "Mathlib/Topology/Homotopy/Lifting.lean",
   "kind": "def",
   "line": 650,
   "labels": [
-   "thm:covering-homotopy"
+   "thm:covering-homotopy",
+   "thm:fundamental-group-orbit-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsQuotientCoveringMap.fundamentalGroupToMulOpposite_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+  "kind": "theorem",
+  "line": 698,
+  "labels": [
+   "thm:fundamental-group-orbit-space"
   ],
   "sha256": null,
   "group": 2,
@@ -45024,7 +45183,21 @@
   "kind": "theorem",
   "line": 716,
   "labels": [
-   "thm:covering-homotopy"
+   "thm:covering-homotopy",
+   "thm:fundamental-group-orbit-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsQuotientCoveringMap.fundamentalGroupToMulOpposite_toPermFiber",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+  "kind": "theorem",
+  "line": 689,
+  "labels": [
+   "thm:fundamental-group-orbit-space"
   ],
   "sha256": null,
   "group": 2,
@@ -45038,7 +45211,21 @@
   "line": 226,
   "labels": [
    "prop:discrete-subgroup-covering",
+   "prop:quotient-covering-maps",
    "thm:properly-discontinuous-covering"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsQuotientCoveringMap.isOpenQuotientMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Covering/Quotient.lean",
+  "kind": "theorem",
+  "line": 239,
+  "labels": [
+   "prop:quotient-covering-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -45051,7 +45238,8 @@
   "kind": "theorem",
   "line": 712,
   "labels": [
-   "thm:covering-homotopy"
+   "thm:covering-homotopy",
+   "thm:fundamental-group-orbit-space"
   ],
   "sha256": null,
   "group": 2,
@@ -45064,7 +45252,34 @@
   "kind": "theorem",
   "line": 623,
   "labels": [
-   "thm:covering-homotopy"
+   "thm:covering-homotopy",
+   "thm:fundamental-group-orbit-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsQuotientCoveringMap.monodromy_toPermFiber",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+  "kind": "theorem",
+  "line": 585,
+  "labels": [
+   "thm:fundamental-group-orbit-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsQuotientCoveringMap.unop_fundamentalGroupToMulOpposite_smul",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homotopy/Lifting.lean",
+  "kind": "theorem",
+  "line": 682,
+  "labels": [
+   "thm:fundamental-group-orbit-space"
   ],
   "sha256": null,
   "group": 2,
@@ -86000,6 +86215,7 @@
   "kind": "lemma",
   "line": 328,
   "labels": [
+   "prop:discrete-kernel-covering",
    "prop:discrete-subgroup-covering"
   ],
   "sha256": null,
@@ -93600,6 +93816,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Topology.IsQuotientMap.isQuotientCoveringMap_of_isDiscrete_ker_monoidHom",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Covering/Quotient.lean",
+  "kind": "lemma",
+  "line": 319,
+  "labels": [
+   "prop:discrete-kernel-covering"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsQuotientMap.isQuotientCoveringMap_of_subgroup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Covering/Quotient.lean",
+  "kind": "lemma",
+  "line": 297,
+  "labels": [
+   "prop:discrete-kernel-covering"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsQuotientMap.isQuotientCoveringMap_of_subgroupOp",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Covering/Quotient.lean",
+  "kind": "lemma",
+  "line": 307,
+  "labels": [
+   "prop:discrete-kernel-covering"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Topology.IsQuotientMap.isStrictMap",
   "source": "mathlib",
   "file": "Mathlib/Topology/Maps/Strict/Basic.lean",
@@ -93711,6 +93966,19 @@
   "line": 244,
   "labels": [
    "prop:sequential-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsQuotientMap.trivializationOfSMulDisjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Covering/Quotient.lean",
+  "kind": "def",
+  "line": 176,
+  "labels": [
+   "prop:quotient-covering-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -104221,6 +104489,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "deck",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Covering/Deck.lean",
+  "kind": "def",
+  "line": 41,
+  "labels": [
+   "def:deck-transformation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "denseRange_pure",
   "source": "mathlib",
   "file": "Mathlib/Topology/Compactification/StoneCech.lean",
@@ -110273,6 +110554,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isQuotientCoveringMap_iff_isCoveringMap_and",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Covering/Quotient.lean",
+  "kind": "theorem",
+  "line": 340,
+  "labels": [
+   "prop:quotient-covering-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isQuotientCoveringMap_quotientMk_of_properlyDiscontinuousSMul",
   "source": "mathlib",
   "file": "Mathlib/Topology/Covering/Quotient.lean",
@@ -110280,6 +110574,19 @@
   "line": 287,
   "labels": [
    "thm:properly-discontinuous-covering"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isQuotientCoveringMap_zpow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/CoveringMap.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "ex:quotient-covering-maps"
   ],
   "sha256": null,
   "group": 2,

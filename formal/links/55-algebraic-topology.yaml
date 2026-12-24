@@ -509,3 +509,24 @@ thm:covering-homotopy:
       group need not be finite. The homomorphism has values in the opposite group of G, because the product
       of the fundamental group in Mathlib is that of the opposite group.
     checked: 2026-12-24
+
+def:winding-number:
+  - decl: [AddCircle.windingNumber, AddCircle.windingNumber_eq_div]
+    match: partial
+    note: >-
+      The winding number of a loop in the circle of length p. In Mathlib it is defined on the
+      fundamental group, by an isomorphism with the integers, and the formula with a
+      lift is a theorem. Loops in the plane are not included.
+    checked: 2026-12-24
+
+thm:fundamental-group-circle:
+  - decl: [AddCircle.windingNumberIso, AddCircle.windingNumber_eq_div]
+    match: partial
+    note: >-
+      Part (1).
+    checked: 2026-12-24
+  - decl: [AddCircle.zsmulLoop, AddCircle.windingNumber_zsmulLoop]
+    match: partial
+    note: >-
+      The first assertion of part (2).
+    checked: 2026-12-24
