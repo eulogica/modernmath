@@ -73,6 +73,26 @@ class MenuTest(unittest.TestCase):
         self.assertEqual(pages.class_title(self.tree, "16W55"),
                          "16W55 \u201cSuper\u201d (or \u201cskew\u201d) structure")
 
+    def test_the_titles_of_msc2020_have_typographic_marks_everywhere(self):
+        # The pages of the tree, the breadcrumbs, the search, the atlas, and the vaults all
+        # take the title of a class from msc.title, and none of them runs TeX on it.
+        for code, record in self.tree.classes.items():
+            title = msc.title(code, record)
+            self.assertEqual(self.tree.title(code), title)
+            outside = "".join(msc.MATHS.split(title)[::2])
+            self.assertNotRegex(outside, r"``|''|--", code)
+        self.assertEqual(self.tree.title("46E35"),
+                         "Sobolev spaces and other spaces of \u201csmooth\u201d functions, "
+                         "embedding theorems, trace theorems")
+        self.assertEqual(self.tree.title("54D25"),
+                         "\u201c\\(P\\)-minimal\u201d and \u201c\\(P\\)-closed\u201d spaces")
+        self.assertEqual(self.tree.title("54D10"),
+                         "Lower separation axioms (\\(T_0\\)\u2013\\(T_3\\), etc.)")
+
+    def test_maths_and_single_primes_stay_as_they_are(self):
+        self.assertEqual(msc.typographic("the \\(a--b\\) of ``f'' and C'"),
+                         "the \\(a--b\\) of \u201cf\u201d and C'")
+
     def test_every_entry_is_once_in_the_menu_under_its_primary_code(self):
         seen = []
         for area in self.areas:

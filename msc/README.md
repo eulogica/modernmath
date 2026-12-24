@@ -59,7 +59,8 @@ python3 msc/tools/msc.py build [OUTDIR]   # msc.sqlite, msc-tree.json, msc-cross
 The output (default `msc/_build/`, not committed):
 
 * `msc.sqlite`: tables `node` (every class, with its rank, kind, title, parent and
-  the two columns of the official file), `tree_edge`, `crossref_edge` and `meta`;
+  the two columns of the official file; the title has typographic quotation marks and
+  dashes in place of the file's TeX ones), `tree_edge`, `crossref_edge` and `meta`;
   views `tree_graph` and `crossref_graph` (the tree edges, then the
   cross-references).
 * `msc-tree.json`: the tree, nested from the root.
