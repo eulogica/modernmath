@@ -25,7 +25,7 @@ group.
 
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
-| 1. Not reviewed by a person | 0 | 0 | 92 | 92 |
+| 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
 | 2. Reviewed by a person, or from Mathlib or Tau Ceti | 9168 | 198 | 0 | 9366 |
 
 ## 1. Not reviewed by a person (ModernMath)
@@ -33,7 +33,7 @@ group.
 | Declaration | Library | Kind | File | ModernMath statements | Review | Upstream |
 |---|---|---|---|---|---|---|
 | `ModernMath.IsComplementedSubspace` | ModernMath | def | `ModernMath/Defs/FunctionalAnalysis/BairePrinciples.lean`, line 42 | `def:complemented-subspace` |  | candidate for a Tau Ceti roadmap |
-| `ModernMath.IsGenericallyErgodic` | ModernMath | def | `ModernMath/Defs/MathematicalLogic/BorelReducibility.lean`, line 51 | `def:generically-ergodic` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.IsGenericallyErgodic` | ModernMath | def | `ModernMath/Defs/MathematicalLogic/BorelReducibility.lean`, line 47 | `def:generically-ergodic` |  | candidate for a Tau Ceti roadmap |
 | `ModernMath.ONote.coeffNorm` | ModernMath | def | `ModernMath/Defs/MathematicalLogic/OrdinalNotations.lean`, line 47 |  |  | candidate for a Tau Ceti roadmap |
 | `ModernMath.ONote.height` | ModernMath | def | `ModernMath/Defs/MathematicalLogic/OrdinalNotations.lean`, line 54 |  |  | candidate for a Tau Ceti roadmap |
 | `ModernMath.uniform_boundedness` | ModernMath | theorem | `ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean`, line 42 | `thm:uniform-boundedness` |  | candidate for a Tau Ceti roadmap |
@@ -41,7 +41,8 @@ group.
 | `ModernMath.inverse_mapping` | ModernMath | theorem | `ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean`, line 60 | `cor:inverse-mapping` |  | candidate for a Tau Ceti roadmap |
 | `ModernMath.closed_graph` | ModernMath | theorem | `ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean`, line 67 | `thm:closed-graph` |  | candidate for a Tau Ceti roadmap |
 | `ModernMath.closed_graph_of_tendsto_zero` | ModernMath | theorem | `ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean`, line 74 | `thm:closed-graph` |  | candidate for a Tau Ceti roadmap |
-| `ModernMath.not_isSmooth_of_isGenericallyErgodic` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/BorelReducibility.lean`, line 45 | `prop:generically-ergodic-not-smooth` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.IsGenericallyErgodic.not_isSmooth` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/BorelReducibility.lean`, line 44 |  |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.not_isSmooth_of_isGenericallyErgodic` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/BorelReducibility.lean`, line 69 | `prop:generically-ergodic-not-smooth` |  | candidate for a Tau Ceti roadmap |
 | `ModernMath.ONote.coeffNorm_zero` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 63 |  |  | candidate for a Tau Ceti roadmap |
 | `ModernMath.ONote.coeffNorm_oadd` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 65 |  |  | candidate for a Tau Ceti roadmap |
 | `ModernMath.ONote.height_zero` | ModernMath | theorem | `ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean`, line 68 |  |  | candidate for a Tau Ceti roadmap |
@@ -118,7 +119,7 @@ group.
 | `ModernMath.complement_of_idempotent` | ModernMath | theorem | `ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean`, line 137 | `prop:complemented-projections` |  | candidate for a Tau Ceti roadmap |
 | `ModernMath.isBounded_iff_forall_dual` | ModernMath | theorem | `ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean`, line 152 | `cor:weakly-bounded` |  | candidate for a Tau Ceti roadmap |
 | `ModernMath.isBounded_iff_forall_apply` | ModernMath | theorem | `ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean`, line 159 | `cor:weakly-bounded` |  | candidate for a Tau Ceti roadmap |
-| `ModernMath.not_isSmooth_of_isGenericallyErgodic` | ModernMath | theorem | `ModernMath/Statements/MathematicalLogic/BorelReducibility.lean`, line 43 | `prop:generically-ergodic-not-smooth` |  | candidate for a Tau Ceti roadmap |
+| `ModernMath.not_isSmooth_of_isGenericallyErgodic` | ModernMath | theorem | `ModernMath/Statements/MathematicalLogic/BorelReducibility.lean`, line 45 | `prop:generically-ergodic-not-smooth` |  | candidate for a Tau Ceti roadmap |
 | `ModernMath.ONote.fastGrowing_lt_fastGrowing` | ModernMath | theorem | `ModernMath/Statements/MathematicalLogic/OrdinalNotations.lean`, line 53 | `thm:fast-growing-domination` |  | candidate for a Tau Ceti roadmap |
 | `ModernMath.ONote.fastGrowing_lt_fastGrowingε₀` | ModernMath | theorem | `ModernMath/Statements/MathematicalLogic/OrdinalNotations.lean`, line 59 | `thm:fast-growing-domination` |  | candidate for a Tau Ceti roadmap |
 | `ModernMath.ONote.isLeast_fastGrowing_lt_fastGrowing` | ModernMath | theorem | `ModernMath/Statements/MathematicalLogic/OrdinalNotations.lean`, line 66 | `thm:fast-growing-domination` |  | candidate for a Tau Ceti roadmap |
