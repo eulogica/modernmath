@@ -490,3 +490,22 @@ thm:loop-space-h-group:
       homotopies to the identity map. The structure of an H-space that is made of them is an instance
       without a name.
     checked: 2026-12-24
+
+thm:covering-homotopy:
+  - decl: [IsCoveringMap.exists_path_lifts, IsCoveringMap.eq_liftPath_iff, IsCoveringMap.liftPath_apply_one_eq_of_homotopicRel]
+    match: partial
+    note: >-
+      Part (i).
+    checked: 2026-12-24
+  - decl: [IsCoveringMap.injective_path_homotopic_map]
+    match: partial
+    note: >-
+      The case n = 1 of the first assertion of part (ii).
+    checked: 2026-12-24
+  - decl: [IsQuotientCoveringMap.fundamentalGroupToMulOpposite, IsQuotientCoveringMap.fundamentalGroupToMulOpposite_surjective, IsQuotientCoveringMap.ker_fundamentalGroupToMulOpposite, IsQuotientCoveringMap.ker_monodromyPerm]
+    match: partial
+    note: >-
+      The second assertion of part (ii), for the quotient map of a group action that is a covering map; the
+      group need not be finite. The homomorphism has values in the opposite group of G, because the product
+      of the fundamental group in Mathlib is that of the opposite group.
+    checked: 2026-12-24

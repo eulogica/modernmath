@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 92 | 92 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 8787 | 93 | 0 | 8880 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 8861 | 93 | 0 | 8954 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -690,7 +690,9 @@ group.
 | `CauchySeq` | Mathlib | def | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 185 | `def:cauchy-filter`, `def:cauchy-sequence` | Mathlib |  |
 | `CauchySeq.isBounded_range` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Bounded.lean`, line 251 | `prop:cauchy-sequences` | Mathlib |  |
 | `CauchySeq.totallyBounded_range` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 771 | `prop:quasi-complete`, `prop:totally-bounded-uniform`, `prop:tvs-totally-bounded-sets` | Mathlib |  |
+| `Circle.isCoveringMap_exp` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean`, line 455 | `ex:covering-maps` | Mathlib |  |
 | `Circle.isPathConnected_compl_singleton` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean`, line 305 | `prop:circle-cut-points` | Mathlib |  |
+| `Circle.isQuotientCoveringMap_zpow` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean`, line 498 | `ex:covering-maps` | Mathlib |  |
 | `Circle.not_isPreconnected_compl_pair` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean`, line 320 | `prop:circle-cut-points` | Mathlib |  |
 | `Classical.allZFSetDefinable` | Mathlib | def | `Mathlib/SetTheory/ZFC/Basic.lean`, line 154 | `rem:zfset-mathlib` | Mathlib |  |
 | `ClosedSubmodule.inner_real_eq_re_inner` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean`, line 81 | `prop:underlying-real-hilbert-space` | Mathlib |  |
@@ -788,6 +790,9 @@ group.
 | `CompletelyRegularSpace.of_isTopologicalBasis_clopens` | Mathlib | theorem | `Mathlib/Topology/Separation/CompletelyRegular.lean`, line 204 | `prop:zero-dimensional-spaces` | Mathlib |  |
 | `CompletelyRegularSpace.zeroDimensionalSpace_of_cardinalMk_lt_continuum` | Mathlib | theorem | `Mathlib/Topology/Separation/CompletelyRegular.lean`, line 210 | `prop:small-completely-regular`, `prop:totally-separated-spaces` | Mathlib |  |
 | `Complex.isAlgClosed` | Mathlib | instance | `Mathlib/Analysis/Complex/Polynomial/Basic.lean`, line 56 | `thm:lefschetz-principle` | Mathlib |  |
+| `Complex.isCoveringMapOn_exp` | Mathlib | theorem | `Mathlib/Analysis/Complex/CoveringMap.lean`, line 50 | `ex:covering-maps` | Mathlib |  |
+| `Complex.isCoveringMap_exp` | Mathlib | theorem | `Mathlib/Analysis/Complex/CoveringMap.lean`, line 47 | `ex:covering-maps` | Mathlib |  |
+| `Complex.isQuotientCoveringMap_npow` | Mathlib | theorem | `Mathlib/Analysis/Complex/CoveringMap.lean`, line 124 | `ex:covering-maps` | Mathlib |  |
 | `Complex.isometryOfOrthonormal` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 887 | `ex:finite-orthonormal-bases` | Mathlib |  |
 | `Complex.isometryOfOrthonormal_apply` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 903 | `ex:finite-orthonormal-bases` | Mathlib |  |
 | `Complex.orthonormalBasisOneI` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 860 | `ex:finite-orthonormal-bases` | Mathlib |  |
@@ -3003,6 +3008,8 @@ group.
 | `IsClosedMap.closure_image_eq_of_continuous` | Mathlib | theorem | `Mathlib/Topology/Maps/Basic.lean`, line 679 | `prop:open-map-criteria` | Mathlib |  |
 | `IsClosedMap.comp` | Mathlib | theorem | `Mathlib/Topology/Maps/Basic.lean`, line 545 | `prop:open-closed-maps` | Mathlib |  |
 | `IsClosedMap.id` | Mathlib | theorem | `Mathlib/Topology/Maps/Basic.lean`, line 543 | `prop:open-closed-maps` | Mathlib |  |
+| `IsClosedMap.isCoveringMapOn_of_isLocalHomeomorphOn` | Mathlib | theorem | `Mathlib/Topology/Covering/Basic.lean`, line 561 | `thm:closed-local-homeomorphisms` | Mathlib |  |
+| `IsClosedMap.isEvenlyCovered_of_openPartialHomeomorph` | Mathlib | theorem | `Mathlib/Topology/Covering/Basic.lean`, line 512 | `thm:closed-local-homeomorphisms` | Mathlib |  |
 | `IsClosedMap.isQuotientMap` | Mathlib | theorem | `Mathlib/Topology/Maps/Basic.lean`, line 575 | `prop:quotient-criteria` | Mathlib |  |
 | `IsClosedMap.isStrictMap` | Mathlib | lemma | `Mathlib/Topology/Maps/Strict/Basic.lean`, line 99 | `prop:strict-map-examples` | Mathlib |  |
 | `IsClosedMap.of_comp_surjective` | Mathlib | theorem | `Mathlib/Topology/Maps/Basic.lean`, line 550 | `prop:open-closed-maps` | Mathlib |  |
@@ -3123,7 +3130,53 @@ group.
 | `IsCountablyCompact.image` | Mathlib | theorem | `Mathlib/Topology/Compactness/CountablyCompact.lean`, line 182 | `prop:countably-compact-sets` | Mathlib |  |
 | `IsCountablyCompact.isCompact` | Mathlib | theorem | `Mathlib/Topology/Compactness/CountablyCompact.lean`, line 364 | `thm:compact-countably-compact` | Mathlib |  |
 | `IsCountablyCompact.of_isClosed_subset` | Mathlib | theorem | `Mathlib/Topology/Compactness/CountablyCompact.lean`, line 76 | `prop:countably-compact-sets` | Mathlib |  |
-| `IsCoveringMap` | Mathlib | def | `Mathlib/Topology/Covering/Basic.lean`, line 290 | `def:covering-map` | Mathlib |  |
+| `IsCoveringMap` | Mathlib | def | `Mathlib/Topology/Covering/Basic.lean`, line 290 | `def:covering-map`, `def:evenly-covered-set` | Mathlib |  |
+| `IsCoveringMap.coe_monodromy_mk` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 402 | `def:monodromy` | Mathlib |  |
+| `IsCoveringMap.comp_homeomorph` | Mathlib | theorem | `Mathlib/Topology/Covering/Basic.lean`, line 391 | `prop:covering-map-constructions` | Mathlib |  |
+| `IsCoveringMap.comp_subtypeVal_pathComponent_surjective` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 295 | `thm:path-lifting` | Mathlib |  |
+| `IsCoveringMap.const_of_comp` | Mathlib | theorem | `Mathlib/Topology/Covering/Basic.lean`, line 374 | `thm:uniqueness-of-lifts` | Mathlib |  |
+| `IsCoveringMap.continuous` | Mathlib | theorem | `Mathlib/Topology/Covering/Basic.lean`, line 339 | `prop:covering-map-properties` | Mathlib |  |
+| `IsCoveringMap.eq_liftHomotopy_iff` | Mathlib | lemma | `Mathlib/Topology/Homotopy/Lifting.lean`, line 330 | `thm:homotopy-lifting` | Mathlib |  |
+| `IsCoveringMap.eq_liftPath_iff` | Mathlib | lemma | `Mathlib/Topology/Homotopy/Lifting.lean`, line 267 | `thm:covering-homotopy`, `thm:path-lifting` | Mathlib |  |
+| `IsCoveringMap.eq_of_comp_eq` | Mathlib | theorem | `Mathlib/Topology/Covering/Basic.lean`, line 370 | `thm:uniqueness-of-lifts` | Mathlib |  |
+| `IsCoveringMap.existsUnique_continuousMap_lifts` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 501 | `thm:lifting-criterion` | Mathlib |  |
+| `IsCoveringMap.existsUnique_continuousMap_lifts_of_range_le` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 522 | `thm:lifting-criterion` | Mathlib |  |
+| `IsCoveringMap.exists_path_lifts` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 220 | `thm:covering-homotopy`, `thm:path-lifting` | Mathlib |  |
+| `IsCoveringMap.homeomorph_comp` | Mathlib | theorem | `Mathlib/Topology/Covering/Basic.lean`, line 395 | `prop:covering-map-constructions` | Mathlib |  |
+| `IsCoveringMap.homotopicRel_iff_comp` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 373 | `prop:lifts-of-homotopic-maps` | Mathlib |  |
+| `IsCoveringMap.homotopicRel_liftPath` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 378 | `prop:lifts-of-homotopic-maps` | Mathlib |  |
+| `IsCoveringMap.injective_path_homotopic_map` | Mathlib | lemma | `Mathlib/Topology/Homotopy/Lifting.lean`, line 488 | `thm:covering-fundamental-group`, `thm:covering-homotopy` | Mathlib |  |
+| `IsCoveringMap.isLocalHomeomorph` | Mathlib | theorem | `Mathlib/Topology/Covering/Basic.lean`, line 342 | `prop:covering-map-properties` | Mathlib |  |
+| `IsCoveringMap.isOpenMap` | Mathlib | theorem | `Mathlib/Topology/Covering/Basic.lean`, line 345 | `prop:covering-map-properties` | Mathlib |  |
+| `IsCoveringMap.isQuotientMap` | Mathlib | theorem | `Mathlib/Topology/Covering/Basic.lean`, line 348 | `prop:covering-map-properties` | Mathlib |  |
+| `IsCoveringMap.isSeparatedMap` | Mathlib | theorem | `Mathlib/Topology/Covering/Basic.lean`, line 351 | `prop:covering-map-properties` | Mathlib |  |
+| `IsCoveringMap.liftHomotopy` | Mathlib | def | `Mathlib/Topology/Homotopy/Lifting.lean`, line 316 | `thm:homotopy-lifting` | Mathlib |  |
+| `IsCoveringMap.liftHomotopy_lifts` | Mathlib | lemma | `Mathlib/Topology/Homotopy/Lifting.lean`, line 324 | `thm:homotopy-lifting` | Mathlib |  |
+| `IsCoveringMap.liftHomotopy_zero` | Mathlib | lemma | `Mathlib/Topology/Homotopy/Lifting.lean`, line 327 | `thm:homotopy-lifting` | Mathlib |  |
+| `IsCoveringMap.liftPath` | Mathlib | def | `Mathlib/Topology/Homotopy/Lifting.lean`, line 261 | `thm:path-lifting` | Mathlib |  |
+| `IsCoveringMap.liftPath_apply_one_eq_of_homotopicRel` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 386 | `prop:lifts-of-homotopic-maps`, `thm:covering-homotopy` | Mathlib |  |
+| `IsCoveringMap.liftPath_const` | Mathlib | lemma | `Mathlib/Topology/Homotopy/Lifting.lean`, line 279 | `thm:path-lifting` | Mathlib |  |
+| `IsCoveringMap.liftPath_trans` | Mathlib | lemma | `Mathlib/Topology/Homotopy/Lifting.lean`, line 282 | `thm:path-lifting` | Mathlib |  |
+| `IsCoveringMap.map_liftPathQuotient` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 428 | `thm:monodromy-functor` | Mathlib |  |
+| `IsCoveringMap.monodromy` | Mathlib | def | `Mathlib/Topology/Homotopy/Lifting.lean`, line 395 | `def:monodromy` | Mathlib |  |
+| `IsCoveringMap.monodromyFunctor` | Mathlib | def | `Mathlib/Topology/Homotopy/Lifting.lean`, line 476 | `thm:monodromy-functor` | Mathlib |  |
+| `IsCoveringMap.monodromyPerm` | Mathlib | def | `Mathlib/Topology/Homotopy/Lifting.lean`, line 466 | `thm:monodromy-functor` | Mathlib |  |
+| `IsCoveringMap.monodromy_bijective` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 482 | `thm:monodromy-functor` | Mathlib |  |
+| `IsCoveringMap.monodromy_eq_of_map_eq` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 442 | `thm:monodromy-functor` | Mathlib |  |
+| `IsCoveringMap.monodromy_map` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 436 | `thm:monodromy-functor` | Mathlib |  |
+| `IsCoveringMap.monodromy_refl` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 449 | `thm:monodromy-functor` | Mathlib |  |
+| `IsCoveringMap.monodromy_trans_apply` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 452 | `thm:monodromy-functor` | Mathlib |  |
+| `IsCoveringMap.of_discreteTopology` | Mathlib | theorem | `Mathlib/Topology/Covering/Basic.lean`, line 316 | `prop:covering-map-constructions` | Mathlib |  |
+| `IsCoveringMap.restrictPreimage` | Mathlib | theorem | `Mathlib/Topology/Covering/Basic.lean`, line 387 | `prop:covering-map-constructions` | Mathlib |  |
+| `IsCoveringMapOn` | Mathlib | def | `Mathlib/Topology/Covering/Basic.lean`, line 200 | `def:evenly-covered-set` | Mathlib |  |
+| `IsCoveringMapOn.comp_homeomorph` | Mathlib | theorem | `Mathlib/Topology/Covering/Basic.lean`, line 268 | `prop:covering-map-constructions` | Mathlib |  |
+| `IsCoveringMapOn.existsUnique_continuousMap_lifts` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 559 | `thm:lifting-criterion` | Mathlib |  |
+| `IsCoveringMapOn.homeomorph_comp` | Mathlib | theorem | `Mathlib/Topology/Covering/Basic.lean`, line 277 | `prop:covering-map-constructions` | Mathlib |  |
+| `IsCoveringMapOn.isCoveringMap_restrictPreimage` | Mathlib | theorem | `Mathlib/Topology/Covering/Basic.lean`, line 301 | `prop:covering-map-constructions` | Mathlib |  |
+| `IsCoveringMapOn.isLocalHomeomorphOn` | Mathlib | theorem | `Mathlib/Topology/Covering/Basic.lean`, line 238 | `prop:covering-map-properties` | Mathlib |  |
+| `IsCoveringMapOn.of_isCoveringMap_restrictPreimage` | Mathlib | theorem | `Mathlib/Topology/Covering/Basic.lean`, line 305 | `prop:covering-map-constructions` | Mathlib |  |
+| `IsCoveringMapOn.of_isLocalHomeomorphOn` | Mathlib | theorem | `Mathlib/Topology/Covering/Basic.lean`, line 591 | `thm:closed-local-homeomorphisms` | Mathlib |  |
+| `IsCoveringMapOn.restrictPreimage` | Mathlib | theorem | `Mathlib/Topology/Covering/Basic.lean`, line 264 | `prop:covering-map-constructions` | Mathlib |  |
 | `IsDenseEmbedding` | Mathlib | structure | `Mathlib/Topology/DenseEmbedding.lean`, line 270 | `def:dense-embedding` | Mathlib |  |
 | `IsDenseEmbedding.id` | Mathlib | lemma | `Mathlib/Topology/DenseEmbedding.lean`, line 326 | `prop:dense-embeddings` | Mathlib |  |
 | `IsDenseEmbedding.prodMap` | Mathlib | theorem | `Mathlib/Topology/DenseEmbedding.lean`, line 299 | `prop:dense-embeddings` | Mathlib |  |
@@ -3155,6 +3208,11 @@ group.
 | `IsDiscrete.preimage` | Mathlib | lemma | `Mathlib/Topology/DiscreteSubset.lean`, line 149 | `prop:discrete-subsets-maps` | Mathlib |  |
 | `IsDiscrete.preimage'` | Mathlib | lemma | `Mathlib/Topology/DiscreteSubset.lean`, line 157 | `prop:discrete-subsets-maps` | Mathlib |  |
 | `IsDiscrete.union` | Mathlib | theorem | `Mathlib/Topology/DiscreteSubset.lean`, line 565 | `prop:closed-discrete-subsets` | Mathlib |  |
+| `IsEvenlyCovered` | Mathlib | def | `Mathlib/Topology/Covering/Basic.lean`, line 39 | `def:evenly-covered-set` | Mathlib |  |
+| `IsEvenlyCovered.discreteTopology_fiber` | Mathlib | theorem | `Mathlib/Topology/Covering/Basic.lean`, line 59 | `prop:local-triviality` | Mathlib |  |
+| `IsEvenlyCovered.fiberHomeomorph` | Mathlib | def | `Mathlib/Topology/Covering/Basic.lean`, line 48 | `prop:local-triviality` | Mathlib |  |
+| `IsEvenlyCovered.of_trivialization` | Mathlib | theorem | `Mathlib/Topology/Covering/Basic.lean`, line 119 | `prop:local-triviality` | Mathlib |  |
+| `IsEvenlyCovered.to_isEvenlyCovered_preimage` | Mathlib | theorem | `Mathlib/Topology/Covering/Basic.lean`, line 115 | `prop:local-triviality` | Mathlib |  |
 | `IsGenericPoint` | Mathlib | def | `Mathlib/Topology/Sober.lean`, line 38 | `def:generic-point` | Mathlib |  |
 | `IsGenericPoint.eq` | Mathlib | theorem | `Mathlib/Topology/Sober.lean`, line 78 | `prop:generic-points` | Mathlib |  |
 | `IsGenericPoint.image` | Mathlib | theorem | `Mathlib/Topology/Sober.lean`, line 90 | `prop:generic-points` | Mathlib |  |
@@ -3221,15 +3279,19 @@ group.
 | `IsLocalHomeomorph.comap_discreteTopology` | Mathlib | theorem | `Mathlib/Topology/IsLocalHomeomorph.lean`, line 193 | `prop:local-homeomorphism-discrete` | Mathlib |  |
 | `IsLocalHomeomorph.comp` | Mathlib | theorem | `Mathlib/Topology/IsLocalHomeomorph.lean`, line 243 | `prop:local-homeomorphism-composition` | Mathlib |  |
 | `IsLocalHomeomorph.continuous` | Mathlib | theorem | `Mathlib/Topology/IsLocalHomeomorph.lean`, line 235 | `prop:local-homeomorphisms` | Mathlib |  |
+| `IsLocalHomeomorph.continuous_lift` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 126 | `lem:continuity-of-lifts`, `thm:monodromy-theorem` | Mathlib |  |
 | `IsLocalHomeomorph.discreteTopology_iff_of_surjective` | Mathlib | theorem | `Mathlib/Topology/IsLocalHomeomorph.lean`, line 204 | `prop:local-homeomorphism-discrete` | Mathlib |  |
 | `IsLocalHomeomorph.discreteTopology_range_iff` | Mathlib | theorem | `Mathlib/Topology/IsLocalHomeomorph.lean`, line 197 | `prop:local-homeomorphism-discrete` | Mathlib |  |
-| `IsLocalHomeomorph.isLocallyInjective` | Mathlib | lemma | `Mathlib/Topology/IsLocalHomeomorph.lean`, line 223 | `prop:locally-injective-maps` | Mathlib |  |
+| `IsLocalHomeomorph.existsUnique_continuousMap_lifts` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 171 | `lem:lifts-along-paths` | Mathlib |  |
+| `IsLocalHomeomorph.exists_lift_nhds` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 47 | `lem:continuity-of-lifts` | Mathlib |  |
+| `IsLocalHomeomorph.isLocallyInjective` | Mathlib | lemma | `Mathlib/Topology/IsLocalHomeomorph.lean`, line 223 | `prop:covering-map-properties`, `prop:locally-injective-maps` | Mathlib |  |
 | `IsLocalHomeomorph.isOpenEmbedding_of_comp` | Mathlib | theorem | `Mathlib/Topology/IsLocalHomeomorph.lean`, line 259 | `prop:local-homeomorphism-composition`, `prop:local-homeomorphism-sections` | Mathlib |  |
 | `IsLocalHomeomorph.isOpenEmbedding_of_injective` | Mathlib | theorem | `Mathlib/Topology/IsLocalHomeomorph.lean`, line 249 | `prop:local-homeomorphisms` | Mathlib |  |
 | `IsLocalHomeomorph.isOpenMap` | Mathlib | theorem | `Mathlib/Topology/IsLocalHomeomorph.lean`, line 239 | `prop:local-homeomorphisms` | Mathlib |  |
 | `IsLocalHomeomorph.isTopologicalBasis` | Mathlib | theorem | `Mathlib/Topology/IsLocalHomeomorph.lean`, line 266 | `prop:local-homeomorphism-sections` | Mathlib |  |
 | `IsLocalHomeomorph.map_nhds_eq` | Mathlib | theorem | `Mathlib/Topology/IsLocalHomeomorph.lean`, line 231 | `prop:local-homeomorphisms` | Mathlib |  |
 | `IsLocalHomeomorph.mk` | Mathlib | theorem | `Mathlib/Topology/IsLocalHomeomorph.lean`, line 213 | `def:local-homeomorphism` | Mathlib |  |
+| `IsLocalHomeomorph.monodromy_theorem` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 153 | `thm:monodromy-theorem` | Mathlib |  |
 | `IsLocalHomeomorph.of_comp` | Mathlib | theorem | `Mathlib/Topology/IsLocalHomeomorph.lean`, line 226 | `prop:local-homeomorphism-composition` | Mathlib |  |
 | `IsLocalHomeomorph.toHomeomorphOfBijective` | Mathlib | def | `Mathlib/Topology/IsLocalHomeomorph.lean`, line 254 | `prop:local-homeomorphisms` | Mathlib |  |
 | `IsLocalHomeomorphOn` | Mathlib | def | `Mathlib/Topology/IsLocalHomeomorph.lean`, line 43 | `def:local-homeomorphism` | Mathlib |  |
@@ -3404,7 +3466,11 @@ group.
 | `IsProperSemilinearSet` | Mathlib | def | `Mathlib/ModelTheory/Arithmetic/Presburger/Semilinear/Defs.lean`, line 286 | `prop:proper-decomposition` | Mathlib |  |
 | `IsProperSemilinearSet.isSemilinearSet` | Mathlib | theorem | `Mathlib/ModelTheory/Arithmetic/Presburger/Semilinear/Defs.lean`, line 295 | `prop:proper-decomposition` | Mathlib |  |
 | `IsQuasiSeparated` | Mathlib | def | `Mathlib/Topology/QuasiSeparated.lean`, line 40 | `def:quasi-separated-space` | Mathlib |  |
+| `IsQuotientCoveringMap.fundamentalGroupToMulOpposite` | Mathlib | def | `Mathlib/Topology/Homotopy/Lifting.lean`, line 650 | `thm:covering-homotopy` | Mathlib |  |
+| `IsQuotientCoveringMap.fundamentalGroupToMulOpposite_surjective` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 716 | `thm:covering-homotopy` | Mathlib |  |
 | `IsQuotientCoveringMap.isCoveringMap` | Mathlib | lemma | `Mathlib/Topology/Covering/Quotient.lean`, line 226 | `prop:discrete-subgroup-covering`, `thm:properly-discontinuous-covering` | Mathlib |  |
+| `IsQuotientCoveringMap.ker_fundamentalGroupToMulOpposite` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 712 | `thm:covering-homotopy` | Mathlib |  |
+| `IsQuotientCoveringMap.ker_monodromyPerm` | Mathlib | theorem | `Mathlib/Topology/Homotopy/Lifting.lean`, line 623 | `thm:covering-homotopy` | Mathlib |  |
 | `IsRegularCardinalOrder` | Mathlib | class | `Mathlib/SetTheory/Cardinal/Cofinality/Enum.lean`, line 49 | `prop:club-enumeration` | Mathlib |  |
 | `IsRetrocompact` | Mathlib | def | `Mathlib/Topology/Constructible.lean`, line 49 | `def:retrocompact-set` | Mathlib |  |
 | `IsRetrocompact.iUnion` | Mathlib | lemma | `Mathlib/Topology/Constructible.lean`, line 78 | `prop:retrocompact-sets` | Mathlib |  |
@@ -3455,6 +3521,8 @@ group.
 | `IsSeparatedMap` | Mathlib | def | `Mathlib/Topology/SeparatedMap.lean`, line 62 | `def:separated-map` | Mathlib |  |
 | `IsSeparatedMap.comp_left` | Mathlib | theorem | `Mathlib/Topology/SeparatedMap.lean`, line 112 | `prop:separated-maps` | Mathlib |  |
 | `IsSeparatedMap.comp_right` | Mathlib | theorem | `Mathlib/Topology/SeparatedMap.lean`, line 115 | `prop:separated-maps` | Mathlib |  |
+| `IsSeparatedMap.const_of_comp` | Mathlib | theorem | `Mathlib/Topology/SeparatedMap.lean`, line 215 | `thm:uniqueness-of-lifts` | Mathlib |  |
+| `IsSeparatedMap.eq_of_comp_eq` | Mathlib | theorem | `Mathlib/Topology/SeparatedMap.lean`, line 202 | `thm:uniqueness-of-lifts` | Mathlib |  |
 | `IsSeparatedMap.isClosed_eqLocus` | Mathlib | theorem | `Mathlib/Topology/SeparatedMap.lean`, line 181 | `prop:coincidence-of-lifts` | Mathlib |  |
 | `IsSeparatedMap.pullback` | Mathlib | theorem | `Mathlib/Topology/SeparatedMap.lean`, line 105 | `prop:separated-maps` | Mathlib |  |
 | `IsSeqClosed` | Mathlib | def | `Mathlib/Topology/Defs/Sequences.lean`, line 61 | `def:sequential-closure` | Mathlib |  |
@@ -5492,6 +5560,7 @@ group.
 | `PolishSpace.measurableEquivNatBoolOfNotCountable` | Mathlib | def | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 1193 | `thm:isomorphism-theorem` | Mathlib |  |
 | `PolishSpace.measurableEquivOfNotCountable` | Mathlib | def | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 1205 | `thm:isomorphism-theorem` | Mathlib |  |
 | `Poly` | Mathlib | def | `Mathlib/NumberTheory/Dioph.lean`, line 93 | `def:diophantine-set` | Mathlib |  |
+| `Polynomial.isCoveringMapOn_eval` | Mathlib | theorem | `Mathlib/Analysis/Complex/CoveringMap.lean`, line 61 | `prop:polynomial-coverings` | Mathlib |  |
 | `PolynormableSpace` | Mathlib | class | `Mathlib/Analysis/LocallyConvex/WithSeminorms.lean`, line 309 | `def:seminorm-topology` | Mathlib |  |
 | `PolynormableSpace.banach_steinhaus` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Barrelled.lean`, line 192 | `thm:barrelled-banach-steinhaus` | Mathlib |  |
 | `PolynormableSpace.withSeminorms` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/WithSeminorms.lean`, line 320 | `thm:locally-convex-seminorms` | Mathlib |  |
@@ -8266,6 +8335,10 @@ group.
 | `isCountablyCompact_iff_infinite_subset_has_accPt` | Mathlib | theorem | `Mathlib/Topology/Compactness/CountablyCompact.lean`, line 324 | `thm:countably-compact-criteria` | Mathlib |  |
 | `isCountablyCompact_iff_isSeqCompact` | Mathlib | theorem | `Mathlib/Topology/Compactness/CountablyCompact.lean`, line 304 | `thm:compact-countably-compact`, `thm:compact-metric-spaces`, `thm:sequentially-countably-compact` | Mathlib |  |
 | `isCountablyCompact_iff_seq_clusterPt` | Mathlib | theorem | `Mathlib/Topology/Compactness/CountablyCompact.lean`, line 88 | `thm:countably-compact-criteria` | Mathlib |  |
+| `isCoveringMapOn_npow` | Mathlib | theorem | `Mathlib/Analysis/Complex/CoveringMap.lean`, line 70 | `prop:polynomial-coverings` | Mathlib |  |
+| `isCoveringMapOn_zpow` | Mathlib | theorem | `Mathlib/Analysis/Complex/CoveringMap.lean`, line 96 | `prop:polynomial-coverings` | Mathlib |  |
+| `isCoveringMap_npow` | Mathlib | theorem | `Mathlib/Analysis/Complex/CoveringMap.lean`, line 78 | `prop:polynomial-coverings` | Mathlib |  |
+| `isCoveringMap_zpow` | Mathlib | theorem | `Mathlib/Analysis/Complex/CoveringMap.lean`, line 87 | `prop:polynomial-coverings` | Mathlib |  |
 | `isDenseEmbedding_pure` | Mathlib | theorem | `Mathlib/Topology/Compactification/StoneCech.lean`, line 156 | `prop:ultrafilter-space` | Mathlib |  |
 | `isDenseEmbedding_stoneCechUnit` | Mathlib | lemma | `Mathlib/Topology/Separation/CompletelyRegular.lean`, line 296 | `thm:stone-cech-embedding` | Mathlib |  |
 | `isDenseInducing_pure` | Mathlib | theorem | `Mathlib/Topology/Compactification/StoneCech.lean`, line 150 | `prop:ultrafilter-space` | Mathlib |  |
@@ -8306,6 +8379,7 @@ group.
 | `isLindelof_range` | Mathlib | theorem | `Mathlib/Topology/Compactness/Lindelof.lean`, line 601 | `prop:lindelof-sets` | Mathlib |  |
 | `isLinearSet_iff` | Mathlib | theorem | `Mathlib/ModelTheory/Arithmetic/Presburger/Semilinear/Defs.lean`, line 67 | `def:semilinear-set` | Mathlib |  |
 | `isLinearSet_iff_exists_fin_addMonoidHom` | Mathlib | theorem | `Mathlib/ModelTheory/Arithmetic/Presburger/Semilinear/Basic.lean`, line 197 | `prop:semilinear-basic` | Mathlib |  |
+| `isLocalHomeomorph_iff_isCoveringMap` | Mathlib | lemma | `Mathlib/Topology/Covering/Basic.lean`, line 604 | `thm:closed-local-homeomorphisms` | Mathlib |  |
 | `isLocalHomeomorph_iff_isOpenEmbedding_restrict` | Mathlib | theorem | `Mathlib/Topology/IsLocalHomeomorph.lean`, line 181 | `prop:local-homeomorphisms` | Mathlib |  |
 | `isLocallyClosed_iff_isOpen_coborder` | Mathlib | lemma | `Mathlib/Topology/LocallyClosed.lean`, line 374 | `lem:locally-closed-boundary` | Mathlib |  |
 | `isLocallyClosed_tfae` | Mathlib | lemma | `Mathlib/Topology/LocallyClosed.lean`, line 349 | `prop:locally-closed` | Mathlib |  |

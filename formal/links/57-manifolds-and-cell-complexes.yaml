@@ -1,0 +1,209 @@
+# Formalisations of statements of the area Manifolds and cell complexes (57-XX)
+# (see formal/README.md).
+
+# Batch B2 of the import of general topology from Mathlib (issue 247): covering maps.
+
+def:evenly-covered-set:
+  - decl: [IsEvenlyCovered, IsCoveringMapOn, IsCoveringMap]
+    match: definition
+    note: >-
+      In Mathlib a point x is evenly covered by p with a discrete space I if it has an open
+      neighbourhood U whose inverse image is open and homeomorphic, over U, to the product of U with I.
+      This is equivalent to the condition given here, by the first part of the next proposition. The map
+      is a covering map over a set if every point of the set is evenly covered with its own fibre.
+    checked: 2026-12-24
+
+prop:local-triviality:
+  - decl: [IsEvenlyCovered.fiberHomeomorph, IsEvenlyCovered.discreteTopology_fiber, IsEvenlyCovered.to_isEvenlyCovered_preimage, IsEvenlyCovered.of_trivialization]
+    match: partial
+    note: >-
+      Part (1): if a point is evenly covered with a discrete space I, then I is homeomorphic to its
+      fibre, the fibre is discrete, and one can take the fibre for I. A trivialisation with a discrete
+      fibre gives an evenly covered neighbourhood.
+    checked: 2026-12-24
+
+prop:covering-map-properties:
+  - decl: [IsCoveringMap.isLocalHomeomorph, IsCoveringMap.continuous, IsCoveringMap.isOpenMap, IsCoveringMapOn.isLocalHomeomorphOn]
+    match: partial
+    note: >-
+      Part (1).
+    checked: 2026-12-24
+  - decl: [IsCoveringMap.isSeparatedMap, IsLocalHomeomorph.isLocallyInjective]
+    match: partial
+    note: >-
+      Part (2). Local injectivity is stated for all local homeomorphisms.
+    checked: 2026-12-24
+  - decl: [IsCoveringMap.isQuotientMap]
+    match: partial
+    note: >-
+      The last assertion of part (3).
+    checked: 2026-12-24
+
+prop:covering-map-constructions:
+  - decl: [IsCoveringMap.of_discreteTopology]
+    match: partial
+    note: >-
+      The last assertion of part (1), on maps between discrete spaces.
+    checked: 2026-12-24
+  - decl: [IsCoveringMapOn.comp_homeomorph, IsCoveringMapOn.homeomorph_comp, IsCoveringMap.comp_homeomorph, IsCoveringMap.homeomorph_comp]
+    match: partial
+    note: >-
+      Part (2), with one homeomorphism at a time.
+    checked: 2026-12-24
+  - decl: [IsCoveringMapOn.restrictPreimage, IsCoveringMap.restrictPreimage, IsCoveringMapOn.isCoveringMap_restrictPreimage, IsCoveringMapOn.of_isCoveringMap_restrictPreimage]
+    match: partial
+    note: >-
+      Part (3). The converse is stated for a map that is a covering map over all of Y.
+    checked: 2026-12-24
+
+thm:closed-local-homeomorphisms:
+  - decl: [IsClosedMap.isCoveringMapOn_of_isLocalHomeomorphOn, IsClosedMap.isEvenlyCovered_of_openPartialHomeomorph]
+    match: partial
+    note: >-
+      Part (1). The second declaration is the statement for one point.
+    checked: 2026-12-24
+  - decl: [IsCoveringMapOn.of_isLocalHomeomorphOn]
+    match: partial
+    note: >-
+      Part (2) for a compact Hausdorff space E and a Hausdorff space X.
+    checked: 2026-12-24
+  - decl: [isLocalHomeomorph_iff_isCoveringMap]
+    match: partial
+    note: >-
+      Part (3).
+    checked: 2026-12-24
+
+prop:polynomial-coverings:
+  - decl: [Polynomial.isCoveringMapOn_eval]
+    match: partial
+    note: >-
+      Part (1) without the number of sheets. The field is a nontrivially normed field whose closed
+      balls are compact.
+    checked: 2026-12-24
+  - decl: [isCoveringMap_zpow, isCoveringMap_npow, isCoveringMapOn_zpow, isCoveringMapOn_npow]
+    match: partial
+    note: >-
+      Part (2), also for the map on the field as a covering map over the set of the nonzero elements.
+    checked: 2026-12-24
+
+ex:covering-maps:
+  - decl: [Circle.isCoveringMap_exp]
+    match: partial
+    note: >-
+      Part (1), for the map that sends a real number t to exp(it), of period 2π.
+    checked: 2026-12-24
+  - decl: [Circle.isQuotientCoveringMap_zpow, Complex.isQuotientCoveringMap_npow]
+    match: partial
+    note: >-
+      Part (2) for the circle, and for the nonzero complex numbers with n > 0, without the number of
+      sheets. Mathlib proves more, namely that the maps are the quotient maps of the actions of their kernels.
+    checked: 2026-12-24
+  - decl: [Complex.isCoveringMap_exp, Complex.isCoveringMapOn_exp]
+    match: partial
+    note: >-
+      Part (3).
+    checked: 2026-12-24
+
+thm:uniqueness-of-lifts:
+  - decl: [IsSeparatedMap.eq_of_comp_eq, IsSeparatedMap.const_of_comp, IsCoveringMap.eq_of_comp_eq, IsCoveringMap.const_of_comp]
+    match: same
+    note: >-
+      The first two declarations are for separated locally injective maps, the others for covering maps.
+      The space A is only assumed to be preconnected.
+    checked: 2026-12-24
+
+lem:continuity-of-lifts:
+  - decl: [IsLocalHomeomorph.exists_lift_nhds, IsLocalHomeomorph.continuous_lift]
+    match: same
+    note: >-
+      The two parts. In Mathlib the parameter comes first, so that h is a map on the product of the unit
+      interval and A.
+    checked: 2026-12-24
+
+thm:path-lifting:
+  - decl: [IsCoveringMap.exists_path_lifts, IsCoveringMap.liftPath, IsCoveringMap.eq_liftPath_iff]
+    match: partial
+    note: >-
+      Part (1). The lift is a function of the path and of its initial point, and it is characterised by
+      its properties.
+    checked: 2026-12-24
+  - decl: [IsCoveringMap.liftPath_trans, IsCoveringMap.liftPath_const]
+    match: partial
+    note: >-
+      Part (2), without the reversed path.
+    checked: 2026-12-24
+  - decl: [IsCoveringMap.comp_subtypeVal_pathComponent_surjective]
+    match: partial
+    note: >-
+      Part (3) for a path-connected space X.
+    checked: 2026-12-24
+
+thm:homotopy-lifting:
+  - decl: [IsCoveringMap.liftHomotopy, IsCoveringMap.liftHomotopy_lifts, IsCoveringMap.liftHomotopy_zero, IsCoveringMap.eq_liftHomotopy_iff]
+    match: same
+    note: >-
+      The lifted homotopy is defined with the lifts of the paths, as here. The last declaration
+      contains the uniqueness.
+    checked: 2026-12-24
+
+thm:monodromy-theorem:
+  - decl: [IsLocalHomeomorph.monodromy_theorem, IsLocalHomeomorph.continuous_lift]
+    match: same
+    note: >-
+      The first declaration is the assertion on the end points. The second gives the continuity of the
+      homotopy of the lifted paths.
+    checked: 2026-12-24
+
+prop:lifts-of-homotopic-maps:
+  - decl: [IsCoveringMap.homotopicRel_iff_comp, IsCoveringMap.homotopicRel_liftPath, IsCoveringMap.liftPath_apply_one_eq_of_homotopicRel]
+    match: same
+    note: >-
+      The first declaration is part (1), for a preconnected space A. The others are part (2).
+    checked: 2026-12-24
+
+def:monodromy:
+  - decl: [IsCoveringMap.monodromy, IsCoveringMap.coe_monodromy_mk]
+    match: definition
+    note: >-
+      A map between the fibres for every homotopy class of paths.
+    checked: 2026-12-24
+
+thm:monodromy-functor:
+  - decl: [IsCoveringMap.monodromy_refl, IsCoveringMap.monodromy_trans_apply, IsCoveringMap.monodromyFunctor, IsCoveringMap.monodromy_bijective, IsCoveringMap.monodromyPerm]
+    match: partial
+    note: >-
+      Part (1). The last declaration is the action of the fundamental group on a fibre, as a
+      homomorphism to the group of its permutations. It is a left action, because the product of the
+      fundamental group in Mathlib is that of the opposite group.
+    checked: 2026-12-24
+  - decl: [IsCoveringMap.monodromy_map, IsCoveringMap.monodromy_eq_of_map_eq, IsCoveringMap.map_liftPathQuotient]
+    match: partial
+    note: >-
+      Part (2), with homotopy classes of paths in E.
+    checked: 2026-12-24
+
+thm:covering-fundamental-group:
+  - decl: [IsCoveringMap.injective_path_homotopic_map]
+    match: partial
+    note: >-
+      Part (1), as the injectivity of the map between the sets of homotopy classes of paths.
+    checked: 2026-12-24
+
+lem:lifts-along-paths:
+  - decl: [IsLocalHomeomorph.existsUnique_continuousMap_lifts]
+    match: same
+    note: >-
+      The conditions are the hypotheses ex and uniq.
+    checked: 2026-12-24
+
+thm:lifting-criterion:
+  - decl: [IsCoveringMap.existsUnique_continuousMap_lifts_of_range_le]
+    match: partial
+    note: >-
+      Part (1), without the assertion that the condition is necessary.
+    checked: 2026-12-24
+  - decl: [IsCoveringMapOn.existsUnique_continuousMap_lifts, IsCoveringMap.existsUnique_continuousMap_lifts]
+    match: partial
+    note: >-
+      Part (2). The second declaration is the case of a covering map.
+    checked: 2026-12-24
