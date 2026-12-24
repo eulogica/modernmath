@@ -351,7 +351,8 @@ stem	primary	secondary	note
 46-functional-analysis/56-dynamical-spectra-af	46L40	46L57 46L35 22A22 03E15	
 46-functional-analysis/88-fractional-dynamical-lengths-af	46L40	46L57 46L35 46E15 03E15	
 46-functional-analysis/57-homogeneous-algebras	46L05	46L08 46L35 54E52	
-46-functional-analysis/58-spectral-ranks	46L40	46L05 46L35 46L57 03E15 54H05 54G12	
+46-functional-analysis/58-spectral-ranks	46L05	46L35 46L40 54G12	
+46-functional-analysis/89-dynamical-lengths-preliminary-algebras	46L40	46L57 46L35 03E15 54H05	
 46-functional-analysis/59-matrix-bundles	46L05	46L35 55R15 18F20	
 46-functional-analysis/60-recursive-classification	46L35	46L05 18F20	
 46-functional-analysis/61-operator-algebra-classification	46L35	46L40 46L36 03E15	Borel complexity of isomorphism of separable operator algebras
