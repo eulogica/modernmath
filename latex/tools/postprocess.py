@@ -28,6 +28,8 @@ Adds, on top of plasTeX + plastexdepgraph:
     licence, and the works it cites (page_foot());
   * on every page, and on that of every area and of its introduction, the page in the
     MyST version as the canonical address, with a link to it;
+  * the few formulas that MathJax cannot typeset as plasTeX writes them, in a form that it
+    can (mend_formulas());
   * extra navigation links and a small stylesheet;
   * the interactive proof tree of the whole encyclopaedia, written by
     proof_tree_page.py to proof-tree/index.html beside SITE_DIR (so at
@@ -295,11 +297,42 @@ def read_tags():
     return pairs
 
 
+# What plasTeX writes in a formula and MathJax does not typeset (mend_formulas).
+GROUP_LINE = re.compile(r"\\(?:begin|end)\s*\{bgroup\}")
+QEDHERE = re.compile(r"\\qedhere(?![A-Za-z])")
+TEXT_IN_FORMULA = re.compile(r"\\text\s*\{((?:[^{}]|\{[^{}]*\})*)\}")
+QUAD = re.compile(r"\\(q?quad)(?![A-Za-z])\s*")
+UPRIGHT = re.compile(r"\\textup\s*\{([^{}]*)\}")
+
+
+def mend_text(m):
+    """MathJax shows a command inside \\text{...} as it is written. Put the spaces \\quad and
+    \\qquad beside the text, and leave out \\textup, since MathJax sets the text upright."""
+    words = UPRIGHT.sub(r"\1", m.group(1))
+    pieces = QUAD.split(words) if "$" not in words and "\\(" not in words else [words]
+    if len(pieces) == 1:
+        return m.group(0) if words == m.group(1) else f"\\text{{{words}}}"
+    # The odd pieces are the names of the spaces. The braces keep the whole one argument.
+    return "{" + "".join(f"\\{piece} " if i % 2 else f"\\text{{{piece}}}" if piece else ""
+                         for i, piece in enumerate(pieces)) + "}"
+
+
+def mend_formulas(page):
+    """The HTML of a page as plasTeX wrote it, with the formulas in a form that MathJax
+    typesets. The sources are right: the PDF and the MyST version show these formulas well.
+      * plasTeX writes the second line of some \\substack, as of one in an array, as an
+        environment "bgroup", and MathJax shows an error message in place of the formula.
+      * \\qedhere places the end mark of a proof in the PDF; MathJax shows its name in red.
+      * Commands inside \\text{...}: see mend_text().
+    check_site.py stops the build at a formula with another name that MathJax does not know."""
+    return TEXT_IN_FORMULA.sub(mend_text, QEDHERE.sub("", GROUP_LINE.sub("", page)))
+
+
 def load_pages():
     pages = {}
     for path in sorted(SITE.glob("*.html")):
         if path.name not in SKIP:
-            pages[path.name] = BeautifulSoup(path.read_text(encoding="utf-8"), "html.parser")
+            pages[path.name] = BeautifulSoup(mend_formulas(path.read_text(encoding="utf-8")), "html.parser")
     return pages
 
 
@@ -1905,7 +1938,7 @@ def main():
     # The plugin's interactive graph page gets the same navigation.
     dg = SITE / "dep_graph_document.html"
     if dg.exists():
-        soup = BeautifulSoup(dg.read_text(encoding="utf-8"), "html.parser")
+        soup = BeautifulSoup(mend_formulas(dg.read_text(encoding="utf-8")), "html.parser")
         the_menu.put(soup)
         add_chrome(soup, 0)
         dg.write_text(str(soup), encoding="utf-8", newline="\n")
