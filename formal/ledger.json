@@ -23659,6 +23659,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Finset.add_one_le_card_pow",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Group/Growth/LinearLowerBound.lean",
+  "kind": "lemma",
+  "line": 92,
+  "labels": [
+   "thm:powers-of-finite-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Finset.all_card_le_biUnion_card_iff_existsInjective'",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/Hall/Finite.lean",
@@ -24005,6 +24018,19 @@
   "line": 154,
   "labels": [
    "cor:double-counting-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.card_pow_quotient_mul_pow_inter_subgroup_le",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Group/Growth/QuotientInter.lean",
+  "kind": "lemma",
+  "line": 33,
+  "labels": [
+   "thm:powers-of-finite-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -24571,6 +24597,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Finset.le_card_quotient_mul_sq_inter_subgroup",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Group/Growth/QuotientInter.lean",
+  "kind": "lemma",
+  "line": 66,
+  "labels": [
+   "thm:powers-of-finite-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Finset.le_mulEnergy",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/Additive/Energy.lean",
@@ -25112,6 +25151,45 @@
   "line": 262,
   "labels": [
    "thm:plunnecke-ruzsa"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.pow_right_strictMono",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Group/Growth/LinearLowerBound.lean",
+  "kind": "lemma",
+  "line": 82,
+  "labels": [
+   "thm:powers-of-finite-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.pow_right_strictMonoOn",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Group/Growth/LinearLowerBound.lean",
+  "kind": "lemma",
+  "line": 68,
+  "labels": [
+   "thm:powers-of-finite-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.pow_ssubset_pow_succ_of_pow_ne_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Group/Growth/LinearLowerBound.lean",
+  "kind": "lemma",
+  "line": 31,
+  "labels": [
+   "thm:powers-of-finite-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -36105,6 +36183,295 @@
   "line": 737,
   "labels": [
    "thm:gromov-precompactness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.FG",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Finiteness.lean",
+  "kind": "abbrev",
+  "line": 745,
+  "labels": [
+   "def:generating-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.Generators",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Generators.lean",
+  "kind": "structure",
+  "line": 59,
+  "labels": [
+   "def:generating-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.Generators.IsGeodesic",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Group/WordMetric.lean",
+  "kind": "def",
+  "line": 70,
+  "labels": [
+   "def:word-length"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.Generators.exists_isGeodesic",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Group/WordMetric.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "prop:word-length"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.Generators.groupNorm",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Group/WordMetric.lean",
+  "kind": "def",
+  "line": 134,
+  "labels": [
+   "def:word-length"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.Generators.normedGroup",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Group/WordMetric.lean",
+  "kind": "def",
+  "line": 147,
+  "labels": [
+   "def:word-length",
+   "def:word-metric",
+   "prop:word-length"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.Generators.wordLength",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Group/WordMetric.lean",
+  "kind": "def",
+  "line": 62,
+  "labels": [
+   "def:word-length",
+   "def:word-metric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.Generators.wordLength_eq_zero_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Group/WordMetric.lean",
+  "kind": "lemma",
+  "line": 105,
+  "labels": [
+   "prop:word-length"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.Generators.wordLength_inv",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Group/WordMetric.lean",
+  "kind": "lemma",
+  "line": 120,
+  "labels": [
+   "prop:word-length"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.Generators.wordLength_le_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Group/WordMetric.lean",
+  "kind": "theorem",
+  "line": 95,
+  "labels": [
+   "prop:word-length"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.Generators.wordLength_mul_le",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Group/WordMetric.lean",
+  "kind": "lemma",
+  "line": 126,
+  "labels": [
+   "prop:word-length"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.Generators.wordProd",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Group/WordProd.lean",
+  "kind": "def",
+  "line": 48,
+  "labels": [
+   "def:generating-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.Generators.wordProd_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Group/WordProd.lean",
+  "kind": "theorem",
+  "line": 52,
+  "labels": [
+   "def:generating-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.IsFinitelyPresented",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/FinitelyPresentedGroup.lean",
+  "kind": "class",
+  "line": 98,
+  "labels": [
+   "def:finitely-presented-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.IsFinitelyPresented.of_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/FinitelyPresentedGroup.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "prop:finitely-presented-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.IsFinitelyPresented.quotient",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/FinitelyPresentedGroup.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "prop:finitely-presented-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.Presentation",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Presentation.lean",
+  "kind": "structure",
+  "line": 52,
+  "labels": [
+   "def:finitely-presented-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.Presentation.isFinitelyPresented_iff_exists_finite_presentation",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Presentation.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "def:finitely-presented-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.Presentation.presentedGroupEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Presentation.lean",
+  "kind": "def",
+  "line": 89,
+  "labels": [
+   "def:finitely-presented-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.fg_of_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Finiteness.lean",
+  "kind": "theorem",
+  "line": 783,
+  "labels": [
+   "prop:finitely-generated-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.rank",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Rank.lean",
+  "kind": "def",
+  "line": 36,
+  "labels": [
+   "def:generating-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.rank_le_of_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Rank.lean",
+  "kind": "lemma",
+  "line": 68,
+  "labels": [
+   "prop:finitely-generated-extensions"
   ],
   "sha256": null,
   "group": 2,
@@ -59974,6 +60341,136 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Metric.gromovProduct",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovProduct.lean",
+  "kind": "def",
+  "line": 42,
+  "labels": [
+   "def:gromov-hyperbolic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.gromovProduct_add_gromovProduct₁₂",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovProduct.lean",
+  "kind": "lemma",
+  "line": 76,
+  "labels": [
+   "prop:gromov-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.gromovProduct_add_gromovProduct₁₃",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovProduct.lean",
+  "kind": "lemma",
+  "line": 73,
+  "labels": [
+   "prop:gromov-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.gromovProduct_comm",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovProduct.lean",
+  "kind": "lemma",
+  "line": 46,
+  "labels": [
+   "prop:gromov-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.gromovProduct_le_dist_left",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovProduct.lean",
+  "kind": "lemma",
+  "line": 55,
+  "labels": [
+   "prop:gromov-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.gromovProduct_le_dist_right",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovProduct.lean",
+  "kind": "lemma",
+  "line": 58,
+  "labels": [
+   "prop:gromov-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.gromovProduct_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovProduct.lean",
+  "kind": "lemma",
+  "line": 52,
+  "labels": [
+   "prop:gromov-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.gromovProduct_self",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovProduct.lean",
+  "kind": "lemma",
+  "line": 70,
+  "labels": [
+   "prop:gromov-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.gromovProduct_self_left",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovProduct.lean",
+  "kind": "lemma",
+  "line": 62,
+  "labels": [
+   "prop:gromov-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.gromovProduct_self_right",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovProduct.lean",
+  "kind": "lemma",
+  "line": 66,
+  "labels": [
+   "prop:gromov-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Metric.hasBasis_cobounded_compl_ball",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Bounded.lean",
@@ -61442,6 +61939,32 @@
   "line": 87,
   "labels": [
    "cor:strict-morphisms-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MonoidHom.transferCenterPow",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Transfer.lean",
+  "kind": "def",
+  "line": 230,
+  "labels": [
+   "thm:schur-centre"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MonoidHom.transferCenterPow_apply",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Transfer.lean",
+  "kind": "theorem",
+  "line": 236,
+  "labels": [
+   "thm:schur-centre"
   ],
   "sha256": null,
   "group": 2,
@@ -64185,6 +64708,19 @@
   "line": 271,
   "labels": [
    "def:banach-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NormedGroup.to_isIsometricSMul",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Group/Uniform.lean",
+  "kind": "instance",
+  "line": 31,
+  "labels": [
+   "prop:word-length"
   ],
   "sha256": null,
   "group": 2,
@@ -75320,6 +75856,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "PresentedGroup.closure_rels_subset_ker",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/PresentedGroup.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "thm:von-dyck"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PresentedGroup.toGroup",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/PresentedGroup.lean",
+  "kind": "def",
+  "line": 166,
+  "labels": [
+   "thm:von-dyck"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PresentedGroup.toGroup.of",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/PresentedGroup.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "thm:von-dyck"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PresentedGroup.toGroup.unique",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/PresentedGroup.lean",
+  "kind": "theorem",
+  "line": 174,
+  "labels": [
+   "thm:von-dyck"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "PrespectralSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/Spectral/Prespectral.lean",
@@ -83328,6 +83916,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.ComponentCompl",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean",
+  "kind": "abbrev",
+  "line": 33,
+  "labels": [
+   "def:graph-end"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.ComponentCompl.exists_adj_boundary_pair",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean",
+  "kind": "theorem",
+  "line": 141,
+  "labels": [
+   "prop:components-outside-finite-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.ComponentCompl.hom",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean",
+  "kind": "abbrev",
+  "line": 160,
+  "labels": [
+   "def:graph-end"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.ComponentCompl.infinite_iff_in_all_ranges",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean",
+  "kind": "theorem",
+  "line": 207,
+  "labels": [
+   "prop:components-outside-finite-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.Connected",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
@@ -85658,6 +86298,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.componentComplFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean",
+  "kind": "def",
+  "line": 264,
+  "labels": [
+   "def:graph-end"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.componentCompl_finite",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean",
+  "kind": "instance",
+  "line": 226,
+  "labels": [
+   "prop:components-outside-finite-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.componentCompl_nonempty_of_infinite",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean",
+  "kind": "instance",
+  "line": 78,
+  "labels": [
+   "prop:components-outside-finite-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.connected_iff_ediam_ne_top",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Diam.lean",
@@ -86055,6 +86734,19 @@
   "line": 328,
   "labels": [
    "def:graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.end_componentCompl_infinite",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Ends/Properties.lean",
+  "kind": "lemma",
+  "line": 35,
+  "labels": [
+   "cor:end-components-infinite"
   ],
   "sha256": null,
   "group": 2,
@@ -86844,6 +87536,123 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.mulCayley",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Cayley.lean",
+  "kind": "def",
+  "line": 36,
+  "labels": [
+   "def:cayley-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.mulCayley_adj",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Cayley.lean",
+  "kind": "lemma",
+  "line": 125,
+  "labels": [
+   "def:cayley-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.mulCayley_adj_mul_iff_right",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Cayley.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "prop:cayley-graph-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.mulCayley_empty",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Cayley.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "prop:cayley-graph-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.mulCayley_erase_one",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Cayley.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "prop:cayley-graph-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.mulCayley_insert_one",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Cayley.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "prop:cayley-graph-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.mulCayley_inv",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Cayley.lean",
+  "kind": "theorem",
+  "line": 132,
+  "labels": [
+   "prop:cayley-graph-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.mulCayley_union",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Cayley.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "prop:cayley-graph-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.mulCayley_univ",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Cayley.lean",
+  "kind": "theorem",
+  "line": 141,
+  "labels": [
+   "prop:cayley-graph-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.mul_turanNumber_le",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
@@ -86877,6 +87686,7 @@
   "kind": "lemma",
   "line": 48,
   "labels": [
+   "thm:existence-of-ends",
    "thm:koenig-infinity-lemma"
   ],
   "sha256": null,
@@ -87400,6 +88210,19 @@
   "line": 119,
   "labels": [
    "prop:zarankiewicz-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.«end»",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean",
+  "kind": "def",
+  "line": 275,
+  "labels": [
+   "def:graph-end"
   ],
   "sha256": null,
   "group": 2,
@@ -88272,6 +89095,97 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Subgroup.IsFinitelyNormallyGenerated",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/FinitelyPresentedGroup.lean",
+  "kind": "def",
+  "line": 42,
+  "labels": [
+   "def:finitely-presented-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.cardCommutatorBound",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Schreier.lean",
+  "kind": "def",
+  "line": 217,
+  "labels": [
+   "thm:finitely-many-commutators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.card_commutator_dvd_index_center_pow",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Schreier.lean",
+  "kind": "theorem",
+  "line": 186,
+  "labels": [
+   "thm:schur-centre"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.card_commutator_le_of_finite_commutatorSet",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Schreier.lean",
+  "kind": "theorem",
+  "line": 222,
+  "labels": [
+   "thm:finitely-many-commutators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.closure_mul_image_eq",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Schreier.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "thm:schreier-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.closure_mul_image_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Schreier.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "thm:schreier-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.closure_mul_image_mul_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Schreier.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "thm:schreier-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Subgroup.connectedComponentOfOne",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Subgroup.lean",
@@ -88350,6 +89264,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Subgroup.exists_finset_card_le_mul",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Schreier.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "cor:finite-index-generators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.fg_of_index_ne_zero",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Schreier.lean",
+  "kind": "instance",
+  "line": 166,
+  "labels": [
+   "cor:finite-index-generators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Subgroup.isClosed_of_discreteTopology",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
@@ -88396,6 +89336,19 @@
   "line": 111,
   "labels": [
    "thm:archimedean-subgroups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.isFreeGroupOfIsFreeGroup",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/FreeGroup/NielsenSchreier.lean",
+  "kind": "instance",
+  "line": 325,
+  "labels": [
+   "thm:schreier"
   ],
   "sha256": null,
   "group": 2,
@@ -88592,6 +89545,19 @@
   "line": 324,
   "labels": [
    "prop:compact-open-subgroups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.rank_le_index_mul_rank",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Schreier.lean",
+  "kind": "theorem",
+  "line": 171,
+  "labels": [
+   "cor:finite-index-generators"
   ],
   "sha256": null,
   "group": 2,
@@ -89673,6 +90639,45 @@
   "labels": [
    "prop:units-closed-embedding",
    "prop:units-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submultiplicative.lim",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Subadditive.lean",
+  "kind": "def",
+  "line": 47,
+  "labels": [
+   "lem:fekete"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submultiplicative.lim_le_rpow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Subadditive.lean",
+  "kind": "theorem",
+  "line": 50,
+  "labels": [
+   "lem:fekete"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submultiplicative.tendsto_lim",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Subadditive.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "lem:fekete"
   ],
   "sha256": null,
   "group": 2,
