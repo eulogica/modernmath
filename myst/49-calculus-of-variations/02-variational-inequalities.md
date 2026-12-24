@@ -3,8 +3,8 @@
 
 A variational inequality is the condition that a minimiser of a functional on a convex set satisfies: the derivative of the functional at the minimiser is not negative in any direction that leads into the set. If the set is an
 affine subspace, the inequality is an equation, the weak form of the Euler–Lagrange equation. For example, the point $u$ of a closed convex subset $K$ of a Hilbert space that is nearest to a given point $f$ is characterised by the
-inequalities $\langle u-f,v-u\rangle\ge0$ for all $v\in K$. For quadratic functionals on Hilbert spaces the inequality has a unique solution, and by Stampacchia's theorem this holds even for bilinear forms that are not symmetric, where no
-functional is minimised.
+inequalities $\langle u-f,v-u\rangle\ge0$ for all $v\in K$. For the quadratic functional of a coercive bilinear form on a Hilbert space the inequality has a unique solution on every nonempty closed convex set.
+By Stampacchia's theorem this holds even for coercive forms that are not symmetric, where no functional is minimised.
 
 This page contains:
 
@@ -89,7 +89,7 @@ Let $X$ be a Banach space, $a$ a bounded bilinear form on $X$, $\ell\in X^*$, an
 
 (2) Let $w=(1-t)u+tv$. Then $(1-t)a(u,u)+ta(v,v)-a(w,w)=t(1-t)\bigl(a(u,u)-a(u,v)-a(v,u)+a(v,v)\bigr)=t(1-t)\,a(u-v,u-v)$, and $\ell(w)=(1-t)\ell(u)+t\ell(v)$. The claims on convexity follow, and $J$ is weakly lower semicontinuous on $S$ by {prf:ref}`thm-convex-weakly-lsc`.
 
-(3) Let $u\in S$ be fixed. By (1), for $v\in S$ and $w=v-u$ we have $J(v)\ge J(u)-(\|a\|\,\|u\|+\|\ell\|)\|w\|+\frac\alpha2\|w\|^2$. The right-hand side tends to $\infty$ with $\|v\|$.
+(3) Let $u\in S$ be fixed. By the first formula in the proof of (1), for $v\in S$ and $w=v-u$ we have $J(v)\ge J(u)-(\|a\|\,\|u\|+\|\ell\|)\|w\|+\frac\alpha2\|w\|^2$. The right-hand side tends to $\infty$ with $\|v\|$.
 :::
 
 :::{prf:theorem} Minima of quadratic functionals on convex sets
@@ -172,7 +172,8 @@ Let $\Omega\subseteq\mathbb{R}^n$ be a nonempty bounded open set, and let $\psi$
 $$
 K=\{v\in H^1_0(\Omega):v\ge\psi\text{ almost everywhere}\}
 $$
-is not empty. This set is convex, and it is closed in $H^1_0(\Omega)$, because a sequence that converges in $L^2(\Omega)$ has a subsequence that converges almost everywhere. The form $a(u,v)=\int_\Omega\nabla u\cdot\nabla v\,dx$ is symmetric and bounded on $H^1_0(\Omega)$, and it is coercive by {prf:ref}`cor-poincare-boundary-values`(1). So among the functions in $K$ there is
+is not empty. The space $H^1_0(\Omega)$ is a closed subspace of the Hilbert space $H^1(\Omega)$ ({prf:ref}`thm-sobolev-space-banach`).
+The set $K$ is convex, and it is closed in $H^1_0(\Omega)$, because a sequence that converges in $L^2(\Omega)$ has a subsequence that converges almost everywhere. The form $a(u,v)=\int_\Omega\nabla u\cdot\nabla v\,dx$ is symmetric and bounded on $H^1_0(\Omega)$, and it is coercive by {prf:ref}`cor-poincare-boundary-values`(1). So among the functions in $K$ there is
 exactly one whose Dirichlet integral $\frac12\int_\Omega|\nabla u|^2\,dx$ is least. It is the only $u\in K$ with $\int_\Omega\nabla u\cdot\nabla(v-u)\,dx\ge0$ for all $v\in K$. For $n=2$ it describes a membrane that is fixed at the boundary of $\Omega$ and stretched over the obstacle given by $\psi$.
 :::
 

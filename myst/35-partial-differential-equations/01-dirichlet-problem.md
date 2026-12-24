@@ -2,7 +2,7 @@
 # The Dirichlet problem for elliptic equations
 
 The Dirichlet problem asks for a solution of an elliptic partial differential equation in an open set that has given values on the boundary. In its weak form the equation is tested against functions that vanish on the boundary, and the solution is sought in the Sobolev space of the functions that are square
-integrable together with their first derivatives. The Lax–Milgram theorem then gives existence and uniqueness, and if the equation is symmetric, the solution is the function that minimises an energy: this is Dirichlet's principle. For example, for a bounded open set $\Omega\subseteq\mathbb{R}^n$ and $f\in L^2(\Omega)$ the Poisson equation
+integrable together with their first derivatives. If the bilinear form of the equation is coercive, the Lax–Milgram theorem gives existence and uniqueness. If the form is moreover symmetric, the solution is the function that minimises an energy: this is Dirichlet's principle. For example, for a bounded open set $\Omega\subseteq\mathbb{R}^n$ and $f\in L^2(\Omega)$ the Poisson equation
 $-\Delta u=f$ in $\Omega$ with $u=0$ on the boundary has exactly one weak solution, and this is the minimiser of $\frac12\int_\Omega|\nabla u|^2\,dx-\int_\Omega fu\,dx$.
 
 This page contains:
@@ -10,7 +10,7 @@ This page contains:
 * uniformly elliptic operators in divergence form with their bilinear forms ({prf:ref}`def-uniformly-elliptic` and {prf:ref}`def-elliptic-form`), and conditions under which the forms are coercive ({prf:ref}`prop-elliptic-form-estimates`);
 * weak solutions of the Dirichlet problem ({prf:ref}`def-weak-solution-dirichlet`) and their relation to classical solutions ({prf:ref}`prop-weak-classical-solutions` and {prf:ref}`prop-classical-solutions-zero`);
 * the existence and uniqueness of weak solutions ({prf:ref}`thm-dirichlet-problem`), Dirichlet's principle ({prf:ref}`thm-dirichlet-principle`), and the Poisson equation ({prf:ref}`cor-poisson-equation`);
-* Hadamard's example of continuous boundary values for which no function has a finite Dirichlet integral ({prf:ref}`ex-hadamard`).
+* Hadamard's example of continuous boundary values for which no continuously differentiable function has a finite Dirichlet integral ({prf:ref}`ex-hadamard`).
 
 **Conventions.** The conventions of [](#sec-sobolev-spaces) are in force: the set $\Omega\subseteq\mathbb{R}^n$ is open and not empty, functions are real-valued, and integrals refer to Lebesgue measure. We say that $\Omega$ *has width at most* $d>0$ if it lies between two parallel hyperplanes at distance $d$. A bounded set has
 width at most its diameter. The norm of $H^1(\Omega)$ is $\|u\|_{1,2}=(\|u\|_2^2+\|\nabla u\|_2^2)^{1/2}$. The coefficients of the operators are measurable functions, and conditions on them are required almost everywhere. Existence without smallness conditions on the terms of first order, and the regularity of weak solutions, are not treated.
@@ -113,7 +113,7 @@ Let $\Omega$ be bounded, and let $w$ be a continuous function on $\overline{\Ome
 
 :::{prf:proof}
 Let $\chi$ be an infinitely differentiable function on $\mathbb{R}$ with $0\le\chi\le1$, $\chi(s)=0$ for $|s|\le1$, and $\chi(s)=1$ for $|s|\ge2$, and let $G(s)=\int_0^s\chi(t)\,dt$. Then $|G(s)|\le|s|$ and $|G(s)-s|\le2$ for all $s$. For $\varepsilon>0$ let $w_\varepsilon=\varepsilon\,G(w/\varepsilon)$ on $\Omega$. This function is twice
-continuously differentiable, it vanishes outside the compact subset $\{|w|\ge\varepsilon\}$ of $\Omega$, and $\nabla w_\varepsilon=\chi(w/\varepsilon)\nabla w$. So $w_\varepsilon\in H^1_0(\Omega)$ ({prf:ref}`prop-sobolev-zero-boundary`(2)), and integration by parts gives
+continuously differentiable, it vanishes outside the compact subset $\{|w|\ge\varepsilon\}$ of $\Omega$, and $\nabla w_\varepsilon=\chi(w/\varepsilon)\nabla w$ is also its weak gradient ({prf:ref}`prop-weak-derivative-properties`(2)). So $w_\varepsilon\in H^1_0(\Omega)$ ({prf:ref}`prop-sobolev-zero-boundary`(2)), and integration by parts gives
 $$
 \int_\Omega|\nabla w_\varepsilon|^2\,dx\le\int_\Omega\chi(w/\varepsilon)\,|\nabla w|^2\,dx=\int_\Omega\nabla w\cdot\nabla w_\varepsilon\,dx=-\int_\Omega w_\varepsilon\,\Delta w\,dx\le\sup|w|\int_\Omega|\Delta w|\,dx.
 $$

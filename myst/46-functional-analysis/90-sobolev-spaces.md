@@ -334,15 +334,15 @@ that Levi considered only continuous functions on the closures of regular plane 
 they attributed the general definition to Nikodym; they also studied the open sets on which the
 Poincaré inequality holds {cite:p}`DenyLions1954`.
 
-Rellich proved in 1930 that a set of continuously differentiable functions on a plane domain that
-have uniformly bounded integrals of their squares and of the squares of their first derivatives
-contains a sequence that converges in mean, for domains bounded by finitely many piecewise smooth
-curves without cusps; the form of his proof was suggested by Friedrichs {cite:p}`Rellich1930`. The
-compact inclusion of $W^{1,p}_0(\Omega)$ in $L^q(\Omega)$ for $q<np/(n-p)$ is called the
-Kondrachov compactness theorem in the book of Gilbarg and Trudinger
-{cite:p}`GilbargTrudinger2001`, and it is proved there, as here, by mollification and the theorem
-of Arzelà. The definitions and proofs on this page follow the book of Brezis {cite:p}`Brezis2011`
-and the lecture notes of Hunter {cite:p}`Hunter2014`.
+Rellich proved in 1930 that every sequence of continuously differentiable functions on a plane
+domain that have uniformly bounded integrals of their squares and of the squares of their first
+derivatives has a subsequence that converges in mean, for domains bounded by finitely many
+piecewise smooth curves without cusps; the form of his proof was suggested by Friedrichs
+{cite:p}`Rellich1930`. The compact inclusion of $W^{1,p}_0(\Omega)$ in $L^q(\Omega)$ for bounded
+$\Omega$, $p<n$, and $q<np/(n-p)$ is called the Kondrachov compactness theorem in the book of
+Gilbarg and Trudinger {cite:p}`GilbargTrudinger2001`, and it is proved there, as here, by
+mollification and the theorem of Arzelà. The definitions and proofs on this page follow the book
+of Brezis {cite:p}`Brezis2011` and the lecture notes of Hunter {cite:p}`Hunter2014`.
 
 % formalisation-note
 

@@ -87,7 +87,7 @@ Let $S$ be a convex subset of a vector space and $J$ a functional on $S$. Then $
 finite. It is \emph{quasiconvex} if $J((1-t)u+tv)\le\max(J(u),J(v))$ for all $u,v\in S$ and $0<t<1$, that is, if the set $\{u\in S:J(u)\le b\}$ is convex for every $b\in\mathbb{R}$.
 \end{definition}
 
-Convex functionals are quasiconvex. An increasing function of a quasiconvex functional is quasiconvex, but it need not be convex.
+Convex functionals are quasiconvex. An increasing function of a quasiconvex functional is quasiconvex, but it need not be convex. The word is also used for a different condition on the integrands of integral functionals, which is not treated on this page.
 
 \begin{theorem}[Weak lower semicontinuity of convex functionals]\label{thm:convex-weakly-lsc}
 \uses{def:weakly-lower-semicontinuous, def:convex-functional}
@@ -108,8 +108,8 @@ $u\mapsto\|Du\|^2$.
 \end{corollary}
 
 \begin{proof}
-\uses{thm:convex-weakly-lsc}
-Let $b\in\mathbb{R}$. The set $\{s\ge0:g(s)\le b\}$ is closed, and with $s$ it contains all smaller numbers, so it is empty, or an interval $[0,r]$, or $[0,\infty)$. In each case the set of all $u\in X$ with $\|Du-y\|$ in it is closed and convex. So the functional is quasiconvex and lower semicontinuous for the norm, and
+\uses{thm:convex-weakly-lsc, prop:semicontinuity-criteria}
+Let $b\in\mathbb{R}$. The set $\{s\ge0:g(s)\le b\}$ is closed (Proposition~\ref{prop:semicontinuity-criteria}(1)), and with $s$ it contains all smaller numbers, so it is empty, or an interval $[0,r]$, or $[0,\infty)$. In each case the set of all $u\in X$ with $\|Du-y\|$ in it is closed and convex. So the functional is quasiconvex and lower semicontinuous for the norm, and
 Theorem~\ref{thm:convex-weakly-lsc} applies.
 \end{proof}
 
@@ -235,8 +235,9 @@ $g+W^{1,p}_0(\Omega)$, and Corollary~\ref{cor:convex-minimum} applies.
 \begin{example}[Integrals without a minimum]\label{ex:integrals-without-minimum}
 \uses{thm:convex-integrands, def:sobolev-zero-boundary, prop:weak-derivative-properties, prop:sobolev-zero-boundary, prop:sobolev-weak-limits}
 \source{\cite[Example~5.10(iii) and~(iv)]{CristoferiSonner2023}}
-Let $\Omega=(0,1)$. A Lipschitz function $w$ on $[0,1]$ has a bounded weak derivative, which is its derivative almost everywhere, and if $w(0)=w(1)=0$, then $w\in W^{1,p}_0(0,1)$ for all $1\le p<\infty$. To see this one approximates $w$ by the functions equal to $w-\delta$ where $w>\delta$, to $w+\delta$ where $w<-\delta$, and to $0$ elsewhere, which vanish near $0$ and $1$
-(Proposition~\ref{prop:sobolev-zero-boundary}(2)).
+Let $\Omega=(0,1)$. A Lipschitz function $w$ on $[0,1]$ has a bounded weak derivative, which is its derivative almost everywhere, and if $w(0)=w(1)=0$, then $w\in W^{1,p}_0(0,1)$ for all $1\le p<\infty$. To see this let $w_k$, for $k\ge1$, be the function equal to
+$w-\frac1k$ where $w>\frac1k$, to $w+\frac1k$ where $w<-\frac1k$, and to $0$ elsewhere. It has the same Lipschitz constant as $w$ and vanishes near $0$ and $1$, so it belongs to $W^{1,p}_0(0,1)$ (Proposition~\ref{prop:sobolev-zero-boundary}(2)), and $w_k\to w$ uniformly. If $p>1$, it follows that
+$w_k\rightharpoonup w$ in $W^{1,p}(0,1)$ (Proposition~\ref{prop:sobolev-weak-limits}(2)), and $W^{1,p}_0(0,1)$ is weakly closed (Proposition~\ref{prop:sobolev-zero-boundary}(4)). The case $p=1$ follows from the case $p=2$, because $\|v\|_1\le\|v\|_2$ for all $v\in L^2(0,1)$.
 \begin{enumerate}
 \item (Weierstrass's example) Let $I(u)=\int_0^1x\,u'(x)^2\,dx$ on $g+W^{1,2}_0(0,1)$ with $g(x)=1-x$. The integrand is convex in $u'$, but there is no $c_1>0$ as in (b) of Theorem~\ref{thm:convex-integrands}, because the factor $x$ tends to $0$. For $0<\varepsilon<1$ let $u_\varepsilon(x)=1$ for $x\le\varepsilon$ and
 $u_\varepsilon(x)=\log x/\log\varepsilon$ for $x\ge\varepsilon$. These functions are admissible, and $I(u_\varepsilon)=1/|\log\varepsilon|\to0$. If $I(u)=0$, then $u'=0$, so $u-g$ has the weak derivative $1$ and belongs to $W^{1,2}_0(0,1)$. This is impossible: for $v\in W^{1,2}_0(0,1)$ one has $\int_0^1v'\,dx=0$, by approximation with test
