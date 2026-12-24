@@ -119,7 +119,7 @@ never do.
 
 ## The areas
 
-The pages of ModernMath lie in seventeen areas of MSC2020, which come in the
+The pages of ModernMath lie in nineteen areas of MSC2020, which come in the
 order of MSC2020. Each area opens with an introduction that describes its
 pages and fixes its conventions.
 
@@ -235,6 +235,12 @@ classification of Riemann surfaces up to conformal equivalence: by a theorem of
 Hjorth and Kechris it is Borel bireducible with the universal countable Borel
 equivalence relation.
 
+[Partial differential equations](#sec-about-partial-differential-equations) treats the Dirichlet problem for elliptic
+equations: uniformly elliptic operators in divergence form, weak solutions in Sobolev spaces
+and their relation to classical solutions, their existence and uniqueness, and Dirichlet's
+principle. Its introduction also lists the folders and files of Mathlib on the subjects of
+the area.
+
 [Dynamical systems and ergodic theory](#sec-about-dynamical-systems) holds the
 pages on the classification of measure-preserving actions, and on topological
 dynamics, which studies continuous actions of topological groups on compact
@@ -275,7 +281,8 @@ their lengths, Cartan pairs, whose dynamical length compares these lengths
 with the cohomological lengths of the Weyl groupoid, Fell algebras and the
 dynamical spectra of AF and scattered algebras, and the spectral ranks and the recursive
 classification of preliminary algebras, and the Borel complexity of the
-classification of separable operator algebras.
+classification of separable operator algebras. It also treats Sobolev spaces, with the Poincaré inequality and
+the Rellich–Kondrachov compactness theorem.
 
 [Operator theory](#sec-about-operator-theory) treats bounded operators between
 Banach spaces: invertible operators, left and right inverses, and the spectrum of an
@@ -284,6 +291,12 @@ small and compact perturbations; and compact operators, with the Fredholm altern
 and the spectrum of a compact operator. It also treats operators on Hilbert spaces: the
 adjoint of a bounded operator, self-adjoint, normal, positive, and unitary operators and
 their spectra, and partially defined operators with their adjoints and closures.
+
+[Calculus of variations and optimal control; optimization](#sec-about-calculus-of-variations) treats the existence of
+minima: the direct method, with coercive and weakly lower semicontinuous functionals on
+reflexive spaces and integral functionals with convex integrands, and variational inequalities, with
+the first variation, Stampacchia's theorem, and the obstacle problem. Its introduction also
+lists the folders and files of Mathlib on the subjects of the area.
 
 [General topology](#sec-about-general-topology) treats Polish spaces, with the
 Baire category theorem, the classification of compact metrizable spaces by
@@ -308,7 +321,7 @@ The pages on descriptive set theory rely on those on Polish groups for these
 groups and their actions, and study the orbit equivalence relations of the
 actions under Borel reducibility.
 
-Twenty-eight other areas of MSC2020 open with an introduction that lists the folders
+Twenty-six other areas of MSC2020 open with an introduction that lists the folders
 and files of Mathlib on their subjects, by sub-area and subject:
 [Commutative
 algebra](#sec-about-commutative-algebra), [Algebraic
@@ -319,19 +332,16 @@ integration](#sec-about-measure-and-integration), [Potential
 theory](#sec-about-potential-theory), [Several complex variables and analytic
 spaces](#sec-about-several-complex-variables), [Special
 functions](#sec-about-special-functions), [Ordinary differential
-equations](#sec-about-ordinary-differential-equations), [Partial differential
-equations](#sec-about-partial-differential-equations), [Difference and functional
+equations](#sec-about-ordinary-differential-equations), [Difference and functional
 equations](#sec-about-difference-and-functional-equations), [Sequences, series,
 summability](#sec-about-sequences-series-summability), [Approximations and
 expansions](#sec-about-approximations-and-expansions), [Harmonic analysis on
 Euclidean spaces](#sec-about-harmonic-analysis), [Abstract harmonic
 analysis](#sec-about-abstract-harmonic-analysis), [Integral transforms, operational
-calculus](#sec-about-integral-transforms), [Calculus of variations and optimal
-control; optimization](#sec-about-calculus-of-variations),
+calculus](#sec-about-integral-transforms),
 [Geometry](#sec-about-geometry), [Convex and discrete
 geometry](#sec-about-convex-and-discrete-geometry), [Differential
-geometry](#sec-about-differential-geometry), [Manifolds and cell
-complexes](#sec-about-manifolds-and-cell-complexes), [Global analysis, analysis on
+geometry](#sec-about-differential-geometry), [Global analysis, analysis on
 manifolds](#sec-about-global-analysis), [Probability theory and stochastic
 processes](#sec-about-probability), [Statistics](#sec-about-statistics), [Numerical
 analysis](#sec-about-numerical-analysis), [Computer
