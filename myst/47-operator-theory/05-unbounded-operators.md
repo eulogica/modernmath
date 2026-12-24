@@ -497,8 +497,8 @@ pioneering works on unbounded symmetric and self-adjoint operators (Section 3.6 
 
 The method of graphs, on which this page rests, is due to von Neumann, in a paper of 1932 on
 adjoint operators {cite:p}`vonNeumann1932Adjungierte`; see the notes of Rudin (Appendix B of
-{cite}`Rudin1991`) and Schmüdgen (Section 3.6 of {cite}`Schmudgen2012`). In particular the
-adjoint is found from the orthogonal complement of a graph, as in
+{cite}`Rudin1991`), Reed and Simon (Notes to Section VIII.1, p. 305 of {cite}`ReedSimon1980`),
+and Schmüdgen (Section 3.6 of {cite}`Schmudgen2012`). In particular the adjoint is found from the orthogonal complement of a graph, as in
 {prf:ref}`thm-unbounded-adjoint-closed`.
 
 The text follows the books of Weidmann (Chapters 4 and 5 of {cite}`Weidmann1980`) and Schmüdgen
@@ -507,7 +507,11 @@ results on closed operators, closures, and cores are stated here for normed spac
 terminology of Weidmann an operator is Hermitian if it satisfies the identity of
 {prf:ref}`def-unbounded-self-adjoint`, and symmetric if it is also densely defined (Section 4.4
 of {cite}`Weidmann1980`); Schmüdgen calls it symmetric in both cases (Definition 3.1 of
-{cite}`Schmudgen2012`).
+{cite}`Schmudgen2012`). Closures, adjoints, and symmetric and self-adjoint operators are treated
+also in the book of Reed and Simon, for operators on one Hilbert space (Sections VIII.1 and VIII.2
+of {cite}`ReedSimon1980`). They call an operator closable if it has a closed extension, which is
+equivalent to {prf:ref}`def-closed-operator` by {prf:ref}`prop-operator-closure`, and symmetric
+operators are for them densely defined.
 
 % formalisation-note
 

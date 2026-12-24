@@ -231,7 +231,7 @@ paracompact spaces need not be paracompact {cite:p}`Sorgenfrey1947`. A. H. Stone
 that every metrisable space is paracompact, and that for Hausdorff spaces paracompactness agrees
 with full normality, which Tukey had defined in 1940 by means of open covers and had proved for
 metrisable spaces (Theorems 1 and 2, and Corollary 1 to Theorem 1, of {cite}`StoneAH1948`;
-{cite}`Tukey1940`). In 1953 Michael characterised paracompact spaces among the regular spaces by
+Chapter V, Theorem 8.12, pp. 52–53 of {cite}`Tukey1940`). In 1953 Michael characterised paracompact spaces among the regular spaces by
 conditions that look weaker, such as the existence of locally finite refinements by arbitrary
 sets {cite:p}`Michael1953Paracompact`. For these results see also p. 313 of
 {cite}`Engelking1989`.

@@ -1116,7 +1116,8 @@ bilinear form in infinitely many variables that converges for all square-summabl
 bounded (§10 of {cite}`HellingerToeplitz1910`). For symmetric operators defined on the whole of
 a Hilbert space von Neumann stated the result in 1929 as the known theorem of Toeplitz (Satz 48
 of {cite}`vonNeumann1929Operators`); it is {prf:ref}`thm-hellinger-toeplitz`, whose proof by the
-closed graph theorem is in Davidson's book (Example 2.4.13 of {cite}`Davidson2025`).
+closed graph theorem is in the books of Davidson (Example 2.4.13 of {cite}`Davidson2025`) and of
+Reed and Simon (Section III.5, p. 84 of {cite}`ReedSimon1980`).
 
 In the same paper von Neumann developed the theory of operators on an abstract Hilbert space. It
 has the correspondence between projections and closed subspaces, and the conditions under which
@@ -1137,17 +1138,23 @@ the nonzero singular values of the operator.
 
 Von Neumann proved in 1932 that the means of a one-parameter group of unitary operators converge
 to the projection onto the fixed vectors, and applied this to the flows of mechanics (pp. 72–74
-of {cite}`vonNeumann1932Ergodic`). The analogue for the powers of one unitary operator is
-deduced from the spectral theorem in Rudin's book (Theorem 12.44 of {cite}`Rudin1991`).
+of {cite}`vonNeumann1932Ergodic`). The analogue for the powers of one unitary operator $U$ is
+deduced from the spectral theorem in Rudin's book (Theorem 12.44 of {cite}`Rudin1991`). Reed and
+Simon prove it without that theorem, by an argument that they credit to F. Riesz: the space is the
+sum of the fixed vectors and of the closure of the range of $I-U$ (Theorem II.11, pp. 57–58, and p.
+62 of {cite}`ReedSimon1980`). The proof given here is of the same kind.
 {prf:ref}`thm-mean-ergodic-hilbert`, for contractions, is an exercise in the book of Brezis,
 which connects it with the names of Kakutani and Yosida (Exercise 5.21 of {cite}`Brezis2011`).
 
 The text follows the books of Davidson {cite:p}`Davidson2025`, Rudin {cite:p}`Rudin1991`, and
 Brezis {cite:p}`Brezis2011`, and in finite dimension the textbook of Axler {cite:p}`Axler2015`.
-Many of the results are also in the books of Weidmann {cite:p}`Weidmann1980` and Bourbaki
-(Chapter V, §4 of {cite}`Bourbaki1987TVS`). A self-adjoint operator is also called Hermitian,
-and Weidmann calls non-negative the operators called positive here (Section 4.6 of
-{cite}`Weidmann1980`).
+Many of the results are also in the books of Weidmann {cite:p}`Weidmann1980`, Bourbaki (Chapter
+V, §4 of {cite}`Bourbaki1987TVS`), and Reed and Simon (Sections VI.2 and VI.4 of
+{cite}`ReedSimon1980`). A self-adjoint operator is also called Hermitian, and Weidmann calls
+non-negative the operators called positive here (Section 4.6 of {cite}`Weidmann1980`). Reed and
+Simon define positive operators on a Hilbert space by the inequality $\langle Tx,x\rangle\geq0$
+alone, which is the same notion for complex scalars, but not for real ones (p. 195 of
+{cite}`ReedSimon1980`).
 
 % formalisation-note
 

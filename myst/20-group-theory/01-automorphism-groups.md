@@ -1,15 +1,15 @@
 ---
-description: "The automorphism group of a structure: definition, the example of a graph, and why countable structures give exactly the closed subgroups of S∞."
+description: "The automorphism group records the symmetries of a structure. See the example of an infinite path graph and how closed permutation groups arise from countable structures."
 ---
 
 (sec-automorphism-groups)=
 # Automorphism groups of countable structures
 
-An *automorphism* of a structure is a permutation of its points that preserves
-the structure in both directions. The automorphisms form a group under
-composition, the *automorphism group* of the structure. For a graph, they are
-the permutations of the vertices under which two vertices are adjacent if and
-only if their images are adjacent.
+The *automorphism group* of a structure consists of the permutations of its
+points that preserve the structure in both directions, with composition as
+the group operation. Each such permutation is an *automorphism*. For a graph,
+these are the permutations of the vertices under which two vertices are
+adjacent if and only if their images are adjacent.
 
 For example, take the integers as vertices and join $m$ and $n$ by an edge when
 $|m-n|=1$. The translations $n\mapsto n+a$ and the reflections $n\mapsto a-n$,
@@ -32,7 +32,7 @@ This page contains:
 The countable case matters because of its topology. An automorphism of a
 countable structure can be approximated by its values on finite sets of points,
 and for this topology, that of pointwise convergence, the automorphism group is a
-Polish group ({prf:ref}`def-automorphism-group`).
+[Polish group](#sec-polish-groups) ({prf:ref}`def-automorphism-group`).
 
 The closed subgroups of $S_\infty$ are exactly the automorphism groups of countable structures
 in countable relational languages. This is the bridge between non-Archimedean Polish groups and

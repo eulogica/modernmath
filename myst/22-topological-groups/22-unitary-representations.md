@@ -1,15 +1,15 @@
 ---
-description: "The unitary group U(n) of unitary matrices and U(H) of a Hilbert space, unitary representations of topological groups, and the unitary dual."
+description: "The unitary group U(n) consists of the n-by-n complex matrices that preserve the inner product. See the circle group U(1), unitary representations, and the unitary dual."
 ---
 
 (sec-unitary-duals)=
 # Unitary groups, representations, and the unitary dual
 
-For $n\geq1$, the *unitary group* $U(n)$ is the group of unitary $n\times n$
-matrices: the complex matrices $u$ with $u^*u=uu^*=1$, where $u^*$ is the conjugate
-transpose of $u$, under matrix multiplication. These are the matrices of the linear
-maps of $\mathbb{C}^n$ that preserve its inner product, and $U(1)$ is the circle
-group.
+For $n\geq1$, the *unitary group* $U(n)$ consists of the complex $n\times n$
+matrices that preserve the usual inner product on $\mathbb{C}^n$. These are
+the matrices $u$ with $u^*u=uu^*=1$, where $u^*$ is the conjugate transpose
+of $u$. The group operation is matrix multiplication. In particular, $U(1)$
+is the [circle group](#sec-circle-group) of complex numbers of modulus one.
 
 More generally, the unitary group $U(H)$ of a complex Hilbert space $H$ consists of
 the surjective linear maps of $H$ to itself that preserve its inner product, with

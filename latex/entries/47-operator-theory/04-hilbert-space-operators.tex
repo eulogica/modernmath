@@ -107,7 +107,8 @@ the estimate. The last assertion is the uniqueness.
 
 \begin{definition}[Adjoint of an operator]\label{def:hilbert-adjoint}
 \uses{lem:hilbert-adjoint-existence}
-\source{\cite[Definition~4.2.3]{Davidson2025}; \cite[Section~12.9]{Rudin1991}}
+\source{\cite[Definition~4.2.3]{Davidson2025}; \cite[Section~12.9]{Rudin1991};
+  see also \cite[Section~VI.2, p.~186]{ReedSimon1980}}
 Let $H$ and $K$ be Hilbert spaces and $T\in B(H,K)$. The \emph{adjoint} of $T$ is the
 operator $T^*\in B(K,H)$ of Lemma~\ref{lem:hilbert-adjoint-existence}, the unique map
 with
@@ -122,7 +123,8 @@ $T\mapsto T^*$ is the \emph{involution} of $B(H)$.
 \uses{def:hilbert-adjoint, lem:hilbert-adjoint-existence, prop:cauchy-schwarz,
 prop:orthogonal-complement, def:operator-norm}
 \source{\cite[Proposition~4.2.4]{Davidson2025};
-  \cite[Section~12.9 and Theorem~12.10]{Rudin1991}}
+  \cite[Section~12.9 and Theorem~12.10]{Rudin1991};
+  see also \cite[Theorem~VI.3, pp.~186--187]{ReedSimon1980}}
 Let $H$, $K$, and $L$ be Hilbert spaces, $S,T\in B(H,K)$, $R\in B(K,L)$, and
 $\lambda\in\mathbb{F}$.
 \begin{enumerate}
@@ -177,7 +179,8 @@ $\|Tx\|^2=\langle T^*Tx,x\rangle=0$.
 
 \begin{proposition}[Hilbert and Banach space adjoints]\label{prop:banach-hilbert-adjoint}
 \uses{def:hilbert-adjoint, def:adjoint, thm:riesz-frechet}
-\source{\cite[Section~4.2]{Davidson2025}}
+\source{\cite[Section~4.2]{Davidson2025};
+  see also \cite[Section~VI.2, p.~186]{ReedSimon1980}}
 Let $H$ and $K$ be Hilbert spaces, $T\in B(H,K)$, and $T'\in B(K^*,H^*)$, $T'g=g\circ T$,
 the Banach space adjoint of $T$ (Definition~\ref{def:adjoint}). For $y\in K$ let
 $R_Ky\in K^*$ be the functional $x\mapsto\langle x,y\rangle$, and define $R_H$ in the same
@@ -391,7 +394,8 @@ $(S^*TS)^*=S^*T^*S^{**}=S^*TS$. The case $T=I$ gives the last assertion.
 \uses{def:self-adjoint-operator, prop:self-adjoint-symmetric}
 \source{\cite[Example~2.4.13]{Davidson2025}; \cite[Theorem~5.7]{Weidmann1980};
   see also \cite[\S10]{HellingerToeplitz1910};
-  see also \cite[Satz~48]{vonNeumann1929Operators}}
+  see also \cite[Satz~48]{vonNeumann1929Operators};
+  see also \cite[Section~III.5, p.~84]{ReedSimon1980}}
 Let $H$ be a Hilbert space and $T\colon H\to H$ a symmetric linear map. Then $T$ is
 bounded, and so it is a self-adjoint operator.
 \end{theorem}
@@ -582,7 +586,8 @@ and $U=WW^*U=WC=cW$. Since $U$ and $W$ are isometries and $H\neq0$, $|c|=1$.
 
 \begin{definition}[Positive operators]\label{def:positive-operator}
 \uses{def:self-adjoint-operator, prop:self-adjoint-symmetric}
-\source{\cite[Definition~5.4.1]{Davidson2025}; \cite[Section~4.6]{Weidmann1980}}
+\source{\cite[Definition~5.4.1]{Davidson2025}; \cite[Section~4.6]{Weidmann1980};
+  see also \cite[Section~VI.4, p.~195]{ReedSimon1980}}
 Let $E$ be an inner product space. A linear map $T\colon E\to E$ is \emph{positive},
 $T\geq0$, if it is symmetric and $\langle Tx,x\rangle\geq0$ for every $x\in E$; the
 number $\langle Tx,x\rangle=\langle x,Tx\rangle=\overline{\langle Tx,x\rangle}$ is real
@@ -713,7 +718,8 @@ $S\leq T$ if and only if $T-S$ is positive, so they agree on the self-adjoint op
 \begin{proposition}[Projections]\label{prop:projections}
 \uses{def:self-adjoint-operator, def:positive-operator, thm:closed-convex-projection}
 \source{\cite[Theorem~12.14]{Rudin1991}; \cite[Theorems~4.29 to~4.31]{Weidmann1980};
-  \cite[Chapter~V, \S4, Proposition~11]{Bourbaki1987TVS}}
+  \cite[Chapter~V, \S4, Proposition~11]{Bourbaki1987TVS};
+  see also \cite[Section~VI.2, pp.~187--188]{ReedSimon1980}}
 Let $H$ be a Hilbert space.
 \begin{enumerate}
 \item For $P\in B(H)$ with $P^2=P$, the following are equivalent:
@@ -774,7 +780,8 @@ $\langle u,v\rangle=\langle Qu,v\rangle=\langle u,Qv\rangle=0$ for $u\in U$ and 
 
 \begin{definition}[Absolute value of an operator]\label{def:operator-absolute-value}
 \uses{prop:hilbert-positive-operators, prop:positive-spectrum, cor:square-root}
-\source{\cite[Theorem~9.4.5]{Davidson2025}; \cite[Theorem~12.33]{Rudin1991}}
+\source{\cite[Theorem~9.4.5]{Davidson2025}; \cite[Theorem~12.33]{Rudin1991};
+  see also \cite[Theorem~VI.9 and the definition after it, p.~196]{ReedSimon1980}}
 Let $H$ and $K$ be complex Hilbert spaces and $T\in B(H,K)$. The operator $T^*T\in B(H)$
 is positive (Proposition~\ref{prop:hilbert-positive-operators}), so it is a positive element of
 the C*-algebra $B(H)$ (Proposition~\ref{prop:positive-spectrum}). The
@@ -1108,7 +1115,8 @@ if $r=0$.
 
 \begin{proposition}[Continuity of the adjoint]\label{prop:adjoint-wot-continuous}
 \uses{def:operator-topologies, def:hilbert-adjoint}
-\source{\cite[proof of Corollary~9.4.2]{Davidson2025}}
+\source{\cite[proof of Corollary~9.4.2]{Davidson2025};
+  see also \cite[Theorem~VI.3(e), p.~187]{ReedSimon1980}}
 Let $H$ be a Hilbert space. The map $T\mapsto T^*$ of $B(H)$ into itself is continuous
 for the weak operator topology (Definition~\ref{def:operator-topologies}).
 \end{proposition}
@@ -1150,7 +1158,8 @@ $A_Nx\to Px$.
 \begin{theorem}[Mean ergodic theorem]\label{thm:mean-ergodic-hilbert}
 \uses{thm:closed-convex-projection, def:operator-norm}
 \source{\cite[Exercise~5.21]{Brezis2011}; \cite[Theorem~12.44]{Rudin1991};
-  see also \cite[pp.~72--74]{vonNeumann1932Ergodic}}
+  see also \cite[pp.~72--74]{vonNeumann1932Ergodic};
+  see also \cite[Theorem~II.11, p.~57]{ReedSimon1980}}
 Let $H$ be a Hilbert space and $T\in B(H)$ with $\|T\|\leq1$, let $F=\ker(T-I)$ be the
 closed subspace of fixed points of $T$ and $P$ the orthogonal projection onto $F$
 (Theorem~\ref{thm:closed-convex-projection}). Then for every $x\in H$
@@ -1186,7 +1195,8 @@ many variables that converges for all square-summable sequences is bounded
 \cite[\S10]{HellingerToeplitz1910}. For symmetric operators defined on the whole of a Hilbert space
 von Neumann stated the result in 1929 as the known theorem of Toeplitz
 \cite[Satz~48]{vonNeumann1929Operators}; it is Theorem~\ref{thm:hellinger-toeplitz}, whose proof by
-the closed graph theorem is in Davidson's book \cite[Example~2.4.13]{Davidson2025}.
+the closed graph theorem is in the books of Davidson \cite[Example~2.4.13]{Davidson2025} and of Reed
+and Simon \cite[Section~III.5, p.~84]{ReedSimon1980}.
 
 In the same paper von Neumann developed the theory of operators on an abstract Hilbert space. It has
 the correspondence between projections and closed subspaces, and the conditions under which the
@@ -1207,16 +1217,23 @@ nonzero singular values of the operator.
 
 Von Neumann proved in 1932 that the means of a one-parameter group of unitary operators converge to
 the projection onto the fixed vectors, and applied this to the flows of mechanics
-\cite[pp.~72--74]{vonNeumann1932Ergodic}. The analogue for the powers of one unitary operator is
-deduced from the spectral theorem in Rudin's book \cite[Theorem~12.44]{Rudin1991}.
+\cite[pp.~72--74]{vonNeumann1932Ergodic}. The analogue for the powers of one unitary operator $U$ is
+deduced from the spectral theorem in Rudin's book \cite[Theorem~12.44]{Rudin1991}. Reed and Simon
+prove it without that theorem, by an argument that they credit to F.~Riesz: the space is the sum of
+the fixed vectors and of the closure of the range of $I-U$
+\cite[Theorem~II.11, pp.~57--58, and p.~62]{ReedSimon1980}. The proof given here is of the same kind.
 Theorem~\ref{thm:mean-ergodic-hilbert}, for contractions, is an exercise in the book of Brezis,
 which connects it with the names of Kakutani and Yosida \cite[Exercise~5.21]{Brezis2011}.
 
 The text follows the books of Davidson \cite{Davidson2025}, Rudin \cite{Rudin1991}, and Brezis
 \cite{Brezis2011}, and in finite dimension the textbook of Axler \cite{Axler2015}. Many of the
-results are also in the books of Weidmann \cite{Weidmann1980} and Bourbaki
-\cite[Chapter~V, \S4]{Bourbaki1987TVS}. A self-adjoint operator is also called Hermitian, and
-Weidmann calls non-negative the operators called positive here \cite[Section~4.6]{Weidmann1980}.
+results are also in the books of Weidmann \cite{Weidmann1980}, Bourbaki
+\cite[Chapter~V, \S4]{Bourbaki1987TVS}, and Reed and Simon
+\cite[Sections~VI.2 and~VI.4]{ReedSimon1980}. A self-adjoint operator is also called Hermitian, and
+Weidmann calls non-negative the operators called positive here \cite[Section~4.6]{Weidmann1980}. Reed
+and Simon define positive operators on a Hilbert space by the inequality $\langle Tx,x\rangle\geq0$
+alone, which is the same notion for complex scalars, but not for real ones
+\cite[p.~195]{ReedSimon1980}.
 
 % formalisation-note
 
