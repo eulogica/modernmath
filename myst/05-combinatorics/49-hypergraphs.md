@@ -122,8 +122,8 @@ A trivial hypergraph has no edges, so there are no two different edges.
 1. Every graph is a linear hypergraph, because two sets with two elements are equal if they have two common elements.
 1. The points and the lines of the plane $\mathbb R^2$ form a linear hypergraph, because there is exactly one line through two
    different points.
-1. The complete hypergraph on a set $V$ is linear if and only if $V$ has at most two elements. If $V$ has three elements, then $V$ and
-   a subset with two elements are edges with two common vertices.
+1. The complete hypergraph on a set $V$ is linear if and only if $V$ has at most two elements. If $V$ has at least three elements, then
+   $V$ and a subset with two elements are edges with two common vertices.
 1. Let $H$ be a linear hypergraph with $n$ vertices such that every edge has at least $r\geq2$ elements. Every edge contains at least
    $\binom r2$ sets with two elements, and each of the $\binom n2$ sets of two vertices is contained in at most one edge. So $H$ has at
    most $\binom n2/\binom r2$ edges.
