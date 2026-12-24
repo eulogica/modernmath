@@ -820,6 +820,10 @@
 /latex/sec-dynamical-spectra-af.html	/latex/sec-fractional-dynamical-lengths-af.html	thm:afs-terminal-c0
 /latex/sec-dynamical-spectra-af.html	/latex/sec-fractional-dynamical-lengths-af.html	thm:la-afs-realizations
 # "Spectral ranks and dynamical lengths of preliminary algebras": the dynamical lengths moved to a page of their own.
+/functional-analysis/spectral-ranks/	/functional-analysis/dynamical-lengths-preliminary-algebras/	cite-LupiniCorrigendum2026
+/functional-analysis/spectral-ranks/	/functional-analysis/dynamical-lengths-preliminary-algebras/	cite-LupiniDerivationLength2026
+/functional-analysis/spectral-ranks/	/functional-analysis/dynamical-lengths-preliminary-algebras/	cite-LupiniJEMS2026
+/functional-analysis/spectral-ranks/	/functional-analysis/dynamical-lengths-preliminary-algebras/	cite-Solecki1999
 /functional-analysis/spectral-ranks/	/functional-analysis/dynamical-lengths-preliminary-algebras/	cor-spr-br-alllower
 /functional-analysis/spectral-ranks/	/functional-analysis/dynamical-lengths-preliminary-algebras/	cor-spr-br-firstcollapse
 /functional-analysis/spectral-ranks/	/functional-analysis/dynamical-lengths-preliminary-algebras/	cor-spr-co-compactcollapse
