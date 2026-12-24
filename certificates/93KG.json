@@ -68,7 +68,7 @@
  "reviewed": false,
  "sources": {
   "formal/lean/ModernMath/Statements/MathematicalLogic/OrdinalNotations.lean": "653c6b3dff23c61889aa9a07470ce1de9f24391056d16aa1b5329b4de0c3dee5",
-  "formal/lean/ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean": "05e257571c1e216430340d608634065ad09fa1eee6033ca4fb8b41c75a5ee0b5",
+  "formal/lean/ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean": "82243f3b0c34bf80c373aba64238f81ee89d577ed21c3803f5ee1b8219817917",
   "formal/lean/comparator/03-mathematical-logic/58-ordinal-notations.json": "03977d2e9cd3a7769f86435b3091a8d9948342927ae3c69abe80b0093b35ab30",
   "formal/lean/ModernMath/Defs/FunctionalAnalysis/BairePrinciples.lean": "f646db96054c67760663bbef4c527eb95eb6b8a47449dcc0b2443ff528bb5d9f",
   "formal/lean/ModernMath/Defs/MathematicalLogic/BorelReducibility.lean": "e2c5a304863484ffebf560870bdfc8a2e6cfbe57df758df1beba630674a6e7aa",
@@ -76,7 +76,7 @@
  },
  "toolchain": "leanprover/lean4:v4.37.0-rc1",
  "mathlib": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
- "modernmath": "322396e60929aee8d5bb95ad953d3832d1ee6931",
- "run": "https://github.com/eulogica/modernmath/actions/runs/51296475975",
- "issued": "2026-12-23T09:28:51Z"
+ "modernmath": "0e137ac6769e3e6b06a64e1aa5799f7993a8b061",
+ "run": "https://github.com/eulogica/modernmath/actions/runs/51604421428",
+ "issued": "2026-12-24T14:36:08Z"
 }
