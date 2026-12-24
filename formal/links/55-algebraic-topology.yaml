@@ -1,0 +1,346 @@
+# Formalisations of statements of the area Algebraic topology (55-XX)
+# (see formal/README.md).
+
+# Batch B1 of the import of general topology from Mathlib (issue 247): homotopy.
+
+def:homotopy:
+  - decl: [ContinuousMap.Homotopy, ContinuousMap.Homotopic, ContinuousMap.HomotopyRel, ContinuousMap.HomotopicRel, ContinuousMap.Nullhomotopic, ContinuousMap.HomotopyEquiv]
+    match: definition
+    note: >-
+      In Mathlib the parameter comes first: a homotopy is a continuous map on the product of the unit
+      interval and X. A homotopy equivalence is a structure that contains a homotopy inverse. The type
+      of the homotopies is distinguished from the proposition that there is one.
+    checked: 2026-12-24
+
+def:contractible-space:
+  - decl: [ContractibleSpace, contractible_iff_id_nullhomotopic]
+    match: definition
+    note: >-
+      Mathlib defines a contractible space to be a space that is homotopy equivalent to a one-point
+      space. The second declaration is the equivalence with the definition given here. A
+      null-homotopic identity map contains the choice of a point, so the space is not empty.
+    checked: 2026-12-24
+
+def:homotopy-groups:
+  - decl: [FundamentalGroup]
+    match: partial
+    note: >-
+      The case n = 1. The fundamental group is defined as the group of the endomorphisms of a point in
+      the fundamental groupoid. So its product is that of the opposite group, by
+      FundamentalGroup.mul_def.
+    checked: 2026-12-24
+  - decl: [FundamentalGroup.map, FundamentalGroup.mapOfEq]
+    match: partial
+    note: >-
+      The induced homomorphisms for n = 1. The second declaration is for a point y with f(x) = y.
+    checked: 2026-12-24
+
+def:n-connected-space:
+  - decl: [SimplyConnectedSpace]
+    match: partial
+    note: >-
+      Simply connected spaces only. Mathlib defines them by the condition that the fundamental groupoid
+      is equivalent to the category with one object and one morphism.
+    checked: 2026-12-24
+
+def:homotopy-in-class:
+  - decl: [ContinuousMap.HomotopyWith, ContinuousMap.HomotopicWith, ContinuousMap.HomotopyRel, ContinuousMap.HomotopicRel]
+    match: definition
+    note: >-
+      The set P is a predicate on the continuous maps. Homotopies relative to a set are defined as a
+      special case, with the predicate that the map agrees with the first map on the set.
+    checked: 2026-12-24
+  - decl: [ContinuousMap.HomotopicRel.fst_eq_snd, ContinuousMap.homotopicRel_empty]
+    match: partial
+    note: >-
+      The two remarks at the end: maps that are homotopic relative to A agree on A, and the case of the
+      empty set.
+    checked: 2026-12-24
+
+prop:homotopy-operations:
+  - decl: [ContinuousMap.Homotopic.equivalence, ContinuousMap.HomotopicRel.equivalence, ContinuousMap.HomotopicWith.refl, ContinuousMap.HomotopicWith.symm, ContinuousMap.HomotopicWith.trans]
+    match: partial
+    note: >-
+      Item (1). For homotopies in a class of maps the three properties are separate declarations.
+    checked: 2026-12-24
+  - decl: [ContinuousMap.Homotopic.comp, ContinuousMap.HomotopicRel.comp_continuousMap]
+    match: partial
+    note: >-
+      Item (2) without a set A, and for homotopies relative to A the case of equal maps g and g'.
+    checked: 2026-12-24
+  - decl: [ContinuousMap.Homotopic.pi, ContinuousMap.HomotopyRel.pi, ContinuousMap.Homotopic.prodMk, ContinuousMap.HomotopyRel.prod]
+    match: partial
+    note: >-
+      Item (3). The declarations for relative homotopies construct the homotopy. The last two are the
+      case of two factors.
+    checked: 2026-12-24
+  - decl: [ContinuousMap.Homotopic.piMap, ContinuousMap.Homotopic.prodMap]
+    match: partial
+    note: >-
+      Item (4), for arbitrary families and for two maps.
+    checked: 2026-12-24
+
+prop:homotopies-paths-of-maps:
+  - decl: [ContinuousMap.Homotopy.curry, ContinuousMap.Homotopy.curry_zero, ContinuousMap.Homotopy.curry_one]
+    match: partial
+    note: >-
+      Item (1): the continuous map from the unit interval to the space of continuous maps, and its two
+      end points. Item (2) is not stated for homotopies.
+    checked: 2026-12-24
+
+def:homotopy-type:
+  - decl: [ContinuousMap.HomotopyEquiv]
+    match: definition
+    note: >-
+      The structure consists of a map, a homotopy inverse, and the proofs that the two composites are
+      homotopic to the identity maps. Two spaces have the same homotopy type if this type is not empty.
+    checked: 2026-12-24
+
+prop:homotopy-equivalences:
+  - decl: [Homeomorph.toHomotopyEquiv, ContinuousMap.HomotopyEquiv.refl, ContinuousMap.HomotopyEquiv.symm, ContinuousMap.HomotopyEquiv.trans]
+    match: partial
+    note: >-
+      Item (1), without the claim on maps that are homotopic to f.
+    checked: 2026-12-24
+  - decl: [ContinuousMap.HomotopyEquiv.piCongrRight, ContinuousMap.HomotopyEquiv.prodCongr]
+    match: partial
+    note: >-
+      Item (4), for arbitrary families and for two maps. Items (2), (3), and (5) are not formalised.
+    checked: 2026-12-24
+
+prop:null-homotopic-maps:
+  - decl: [ContinuousMap.Nullhomotopic.comp_right, ContinuousMap.Nullhomotopic.comp_left]
+    match: partial
+    note: >-
+      Item (1).
+    checked: 2026-12-24
+  - decl: [ContinuousMap.homotopic_const_iff]
+    match: partial
+    note: >-
+      Item (2).
+    checked: 2026-12-24
+  - decl: [homotopic_of_indiscrete, nullhomotopic_of_indiscrete]
+    match: partial
+    note: >-
+      Item (3), and the consequence that a map into a nonempty space with the indiscrete topology is
+      null-homotopic.
+    checked: 2026-12-24
+
+thm:contractible-characterisations:
+  - decl: [contractible_iff_id_nullhomotopic, ContractibleSpace.hequiv_unit]
+    match: partial
+    note: >-
+      The equivalence of (a) and (b). Mathlib takes (b) as the definition. Conditions (c), (d), and (e)
+      are not formalised.
+    checked: 2026-12-24
+
+prop:contractible-permanence:
+  - decl: [ContinuousMap.HomotopyEquiv.contractibleSpace, ContinuousMap.HomotopyEquiv.contractibleSpace_iff, Homeomorph.contractibleSpace, Homeomorph.contractibleSpace_iff, ContractibleSpace.hequiv]
+    match: partial
+    note: >-
+      Item (2). The last declaration says that two contractible spaces are homotopy equivalent, not that
+      every continuous map between them is a homotopy equivalence. Item (1), item (4) for two factors,
+      and item (5) are instances without a name.
+    checked: 2026-12-24
+  - decl: [nullhomotopic_of_indiscrete]
+    match: partial
+    note: >-
+      Applied to the identity map this is item (5).
+    checked: 2026-12-24
+
+thm:star-convex-contractible:
+  - decl: [ContinuousMap.Homotopy.affine]
+    match: partial
+    note: >-
+      The homotopy of item (1) for the whole vector space in place of S, and without the set A.
+    checked: 2026-12-24
+  - decl: [StarConvex.contractibleSpace]
+    match: partial
+    note: >-
+      The contractibility in item (3). In Mathlib the centre of a star-convex set need not belong to the
+      set, which matters only for the empty set. That the homotopy fixes the centre is not stated.
+    checked: 2026-12-24
+  - decl: [Convex.contractibleSpace, RealTopologicalVectorSpace.contractibleSpace, Metric.contractibleSpace_ball, Metric.contractibleSpace_closedBall]
+    match: partial
+    note: >-
+      Item (4). The balls are those of a real seminormed space. Item (2) is not formalised.
+    checked: 2026-12-24
+
+def:locally-contractible-space:
+  - decl: [LocallyContractibleSpace, StronglyLocallyContractibleSpace]
+    match: definition
+    note: >-
+      The two definitions, with the same names.
+    checked: 2026-12-24
+
+prop:locally-contractible-spaces:
+  - decl: [StronglyLocallyContractibleSpace.locallyContractible, instLocallyPathConnectedSpace]
+    match: partial
+    note: >-
+      Item (1), where the second claim is formalised for strongly locally contractible spaces only.
+    checked: 2026-12-24
+  - decl: [Topology.IsOpenEmbedding.stronglyLocallyContractibleSpace, IsOpen.stronglyLocallyContractibleSpace]
+    match: partial
+    note: >-
+      Item (2) for strongly locally contractible spaces. The product of two such spaces is an instance
+      without a name. The rest of item (3) and item (4) are not formalised.
+    checked: 2026-12-24
+
+def:path-homotopy:
+  - decl: [Path.Homotopy, Path.Homotopic, Path.Homotopic.Quotient]
+    match: definition
+    note: >-
+      The parameter of the homotopy comes first, and the paths have fixed end points in their type. The
+      last declaration is the type of the homotopy classes of the paths from x to y.
+    checked: 2026-12-24
+
+prop:path-homotopy-operations:
+  - decl: [Path.Homotopic.equivalence]
+    match: partial
+    note: >-
+      Item (1).
+    checked: 2026-12-24
+  - decl: [Path.Homotopic.hcomp, Path.Homotopic.symm₂]
+    match: partial
+    note: >-
+      Item (2), for the concatenation and for the reversed paths.
+    checked: 2026-12-24
+  - decl: [Path.Homotopic.map]
+    match: partial
+    note: >-
+      Item (3).
+    checked: 2026-12-24
+  - decl: [Path.Homotopy.reparam]
+    match: partial
+    note: >-
+      Item (4), as the construction of a homotopy.
+    checked: 2026-12-24
+  - decl: [Path.Homotopic.piHomotopy, Path.Homotopic.proj_pi, Path.Homotopic.pi_proj]
+    match: partial
+    note: >-
+      Item (5). The first declaration is the construction of the homotopy. The other two say that the
+      homotopy classes of the paths in the product correspond to the families of homotopy classes in the
+      factors.
+    checked: 2026-12-24
+
+prop:path-homotopy-laws:
+  - decl: [Path.Homotopy.transAssoc, Path.Homotopic.Quotient.trans_assoc]
+    match: partial
+    note: >-
+      Item (1), for paths and for homotopy classes.
+    checked: 2026-12-24
+  - decl: [Path.Homotopy.reflTrans, Path.Homotopy.transRefl, Path.Homotopic.Quotient.refl_trans, Path.Homotopic.Quotient.trans_refl]
+    match: partial
+    note: >-
+      Item (2).
+    checked: 2026-12-24
+  - decl: [Path.Homotopy.reflTransSymm, Path.Homotopy.reflSymmTrans, Path.Homotopic.Quotient.trans_symm, Path.Homotopic.Quotient.symm_trans]
+    match: partial
+    note: >-
+      Item (3).
+    checked: 2026-12-24
+
+def:fundamental-groupoid:
+  - decl: [FundamentalGroupoid, FundamentalGroupoid.comp_eq, FundamentalGroupoid.id_eq_path_refl]
+    match: definition
+    note: >-
+      Mathlib writes the composite in the order of the paths. The structure of a groupoid is an instance
+      without a name.
+    checked: 2026-12-24
+  - decl: [FundamentalGroup, FundamentalGroup.one_def, FundamentalGroup.mul_def, FundamentalGroup.inv_def]
+    match: definition
+    note: >-
+      The isotropy group. Mathlib uses it as the definition of the fundamental group, with the product of
+      the groupoid, in which the second factor is passed first.
+    checked: 2026-12-24
+
+ex:fundamental-groupoids:
+  - decl: [FundamentalGroupoid.punitEquivDiscretePUnit]
+    match: partial
+    note: >-
+      The case of a one-point space.
+    checked: 2026-12-24
+
+thm:fundamental-groupoid-functor:
+  - decl: [FundamentalGroupoid.map, FundamentalGroupoid.map_id, FundamentalGroupoid.map_comp, FundamentalGroupoid.fundamentalGroupoidFunctor]
+    match: partial
+    note: >-
+      Item (1).
+    checked: 2026-12-24
+  - decl: [Path.Homotopic.map_trans_evalAt, FundamentalGroupoidFunctor.homotopicMapsNatIso]
+    match: partial
+    note: >-
+      Item (2). The second declaration is the natural transformation; that it is an isomorphism is an
+      instance without a name.
+    checked: 2026-12-24
+  - decl: [FundamentalGroupoidFunctor.equivOfHomotopyEquiv]
+    match: partial
+    note: >-
+      The first claim of item (3), for two spaces in the same universe.
+    checked: 2026-12-24
+
+prop:fundamental-groupoid-products:
+  - decl: [FundamentalGroupoidFunctor.piIso, FundamentalGroupoidFunctor.prodIso]
+    match: same
+    note: >-
+      The isomorphism goes from the product of the groupoids to the groupoid of the product. Its inverse
+      is the functor given by the projections. The second declaration is the case of two factors.
+    checked: 2026-12-24
+
+prop:change-of-base-point:
+  - decl: [FundamentalGroup.fundamentalGroupMulEquivOfPath, FundamentalGroup.fundamentalGroupMulEquivOfPathConnected]
+    match: partial
+    note: >-
+      The isomorphism of item (1), and item (2). The other claims are not formalised.
+    checked: 2026-12-24
+
+thm:simply-connected-characterisations:
+  - decl: [SimplyConnectedSpace]
+    match: partial
+    note: >-
+      Condition (f), which is the definition in Mathlib.
+    checked: 2026-12-24
+  - decl: [simply_connected_iff_unique_homotopic, simply_connected_iff_paths_homotopic, simply_connected_iff_paths_homotopic', simply_connected_iff_loops_nullhomotopic]
+    match: partial
+    note: >-
+      The equivalence of (f) with (e), with (d), in two forms, and with (c). Conditions (a) and (b),
+      with the fundamental group, are not stated.
+    checked: 2026-12-24
+
+prop:simply-connected-permanence:
+  - decl: [ContinuousMap.HomotopyEquiv.simplyConnectedSpace, ContinuousMap.HomotopyEquiv.simplyConnectedSpace_iff]
+    match: partial
+    note: >-
+      Item (1).
+    checked: 2026-12-24
+  - decl: [SimplyConnectedSpace.ofContractible]
+    match: partial
+    note: >-
+      Item (2). Items (3) and (4) are not formalised.
+    checked: 2026-12-24
+
+def:simply-connected-set:
+  - decl: [IsSimplyConnected]
+    match: definition
+    note: >-
+      The same definition.
+    checked: 2026-12-24
+
+prop:simply-connected-sets:
+  - decl: [isSimplyConnected_iff_exists_homotopy_refl_forall_mem]
+    match: partial
+    note: >-
+      Item (1).
+    checked: 2026-12-24
+  - decl: [Topology.IsEmbedding.isSimplyConnected_image, Homeomorph.isSimplyConnected_image, Homeomorph.isSimplyConnected_preimage]
+    match: partial
+    note: >-
+      Item (2).
+    checked: 2026-12-24
+  - decl: [isSimplyConnected_smul_set_iff, isSimplyConnected_smul_set₀_iff]
+    match: partial
+    note: >-
+      Item (3), for a group that acts by homeomorphisms, and for the nonzero elements of a group with
+      zero. The first declaration has an additive version, which Lean generates from it and which gives
+      the translations.
+    checked: 2026-12-24
