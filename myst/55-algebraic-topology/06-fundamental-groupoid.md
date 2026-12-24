@@ -143,12 +143,14 @@ circle, which the usual theorem for the fundamental group of a union does not do
 {cite}`Brown2006`). The book also has the groupoid of a product of two spaces (Section 6.4, no.
 6.4.4 of {cite}`Brown2006`).
 
-Spanier's book, from 1966, introduces the category of path classes before the fundamental group,
-and calls it the fundamental groupoid (Chapter 1, Section 7 of {cite}`Spanier1966`). The text
-follows Section 2.5 of tom Dieck's book {cite:p}`tomDieck2008`, with its convention that the
-composite $[\delta]\circ[\gamma]$ is the class of $\gamma\cdot\delta$. Hatcher proves the same
-laws for the concatenation of paths and restricts himself to groups (Section 1.1 of
-{cite}`Hatcher2002`).
+Spanier's book, from 1966, first defines the homotopy groups by means of suspensions (Chapter 1,
+Section 6 of {cite}`Spanier1966`). It then introduces the category of path classes, also called
+the fundamental groupoid (Chapter 1, Section 7 of {cite}`Spanier1966`), and obtains from it the
+fundamental group, which is shown to be isomorphic to the first homotopy group (Chapter 1, Section
+8 of {cite}`Spanier1966`). The text follows Section 2.5 of tom Dieck's book
+{cite:p}`tomDieck2008`, with its convention that the composite $[\delta]\circ[\gamma]$ is the
+class of $\gamma\cdot\delta$. Hatcher proves the same laws for the concatenation of paths and
+restricts himself to groups (Section 1.1 of {cite}`Hatcher2002`).
 
 % formalisation-note
 
