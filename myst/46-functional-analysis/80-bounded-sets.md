@@ -293,9 +293,11 @@ smallest closed convex set containing the compact set.
 % history
 
 Kolmogorov defined the bounded subsets of a topological vector space in 1934, by the condition
-on sequences in {prf:ref}`prop-tvs-bounded-sequences`(2), and proved
-{prf:ref}`thm-kolmogorov-normability` by measuring vectors with the multiples of a bounded
-convex neighbourhood of the origin {cite:p}`Kolmogorov1934`. Rudin remarks that this may well be
+on sequences in {prf:ref}`prop-tvs-bounded-sequences`(2), with a reference to a paper of Mazur
+and Orlicz of 1933 (p. 30 and note 4 of {cite}`Kolmogorov1934`). For real spaces in which points
+are closed, Kolmogorov proved {prf:ref}`thm-kolmogorov-normability` by measuring vectors with the
+multiples of a bounded convex neighbourhood of the origin (Satz, p. 30, and §2, pp. 31–33 of
+{cite}`Kolmogorov1934`). Rudin remarks that this may well be
 the first theorem about locally convex spaces (Appendix B, notes to Chapter 1 of
 {cite}`Rudin1991`). Wehausen proved in 1938 that continuous linear maps take bounded sets to
 bounded sets, and that the converse holds when the first space has a bounded open set
