@@ -10907,6 +10907,490 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Configuration.Dual",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Configuration.lean",
+  "kind": "def",
+  "line": 50,
+  "labels": [
+   "def:configuration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Configuration.Dual.Nondegenerate",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Configuration.lean",
+  "kind": "instance",
+  "line": 96,
+  "labels": [
+   "prop:configuration-dual"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Configuration.Dual.hasLines",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Configuration.lean",
+  "kind": "instance",
+  "line": 101,
+  "labels": [
+   "prop:configuration-dual"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Configuration.Dual.hasPoints",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Configuration.lean",
+  "kind": "instance",
+  "line": 106,
+  "labels": [
+   "prop:configuration-dual"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Configuration.HasLines",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Configuration.lean",
+  "kind": "class",
+  "line": 85,
+  "labels": [
+   "def:configuration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Configuration.HasLines.card_le",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Configuration.lean",
+  "kind": "theorem",
+  "line": 217,
+  "labels": [
+   "thm:de-bruijn-erdos-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Configuration.HasLines.existsUnique_line",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Configuration.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "prop:configuration-dual"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Configuration.HasLines.exists_bijective_of_card_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Configuration.lean",
+  "kind": "theorem",
+  "line": 246,
+  "labels": [
+   "thm:de-bruijn-erdos-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Configuration.HasLines.hasPoints",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Configuration.lean",
+  "kind": "def",
+  "line": 288,
+  "labels": [
+   "thm:de-bruijn-erdos-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Configuration.HasLines.lineCount_eq_pointCount",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Configuration.lean",
+  "kind": "theorem",
+  "line": 254,
+  "labels": [
+   "thm:de-bruijn-erdos-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Configuration.HasLines.pointCount_le_lineCount",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Configuration.lean",
+  "kind": "theorem",
+  "line": 195,
+  "labels": [
+   "lem:configuration-count"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Configuration.HasPoints",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Configuration.lean",
+  "kind": "class",
+  "line": 79,
+  "labels": [
+   "def:configuration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Configuration.HasPoints.card_le",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Configuration.lean",
+  "kind": "theorem",
+  "line": 240,
+  "labels": [
+   "thm:de-bruijn-erdos-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Configuration.HasPoints.existsUnique_point",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Configuration.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "prop:configuration-dual"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Configuration.HasPoints.hasLines",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Configuration.lean",
+  "kind": "def",
+  "line": 323,
+  "labels": [
+   "thm:de-bruijn-erdos-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Configuration.HasPoints.lineCount_eq_pointCount",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Configuration.lean",
+  "kind": "theorem",
+  "line": 280,
+  "labels": [
+   "thm:de-bruijn-erdos-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Configuration.HasPoints.lineCount_le_pointCount",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Configuration.lean",
+  "kind": "theorem",
+  "line": 210,
+  "labels": [
+   "lem:configuration-count"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Configuration.Nondegenerate",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Configuration.lean",
+  "kind": "class",
+  "line": 73,
+  "labels": [
+   "def:configuration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Configuration.Nondegenerate.exists_injective_of_card_le",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Configuration.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "lem:configuration-injection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Configuration.ProjectivePlane",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Configuration.lean",
+  "kind": "class",
+  "line": 335,
+  "labels": [
+   "def:projective-plane"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Configuration.ProjectivePlane.Dual.order",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Configuration.lean",
+  "kind": "theorem",
+  "line": 397,
+  "labels": [
+   "cor:projective-plane-dual",
+   "thm:projective-plane-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Configuration.ProjectivePlane.card_lines",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Configuration.lean",
+  "kind": "theorem",
+  "line": 467,
+  "labels": [
+   "thm:projective-plane-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Configuration.ProjectivePlane.card_points",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Configuration.lean",
+  "kind": "theorem",
+  "line": 439,
+  "labels": [
+   "thm:projective-plane-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Configuration.ProjectivePlane.card_points_eq_card_lines",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Configuration.lean",
+  "kind": "theorem",
+  "line": 355,
+  "labels": [
+   "prop:projective-plane-regular"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Configuration.ProjectivePlane.lineCount_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Configuration.lean",
+  "kind": "theorem",
+  "line": 402,
+  "labels": [
+   "def:projective-plane-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Configuration.ProjectivePlane.lineCount_eq_lineCount",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Configuration.lean",
+  "kind": "theorem",
+  "line": 360,
+  "labels": [
+   "prop:projective-plane-regular"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Configuration.ProjectivePlane.lineCount_eq_pointCount",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Configuration.lean",
+  "kind": "theorem",
+  "line": 387,
+  "labels": [
+   "prop:projective-plane-regular"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Configuration.ProjectivePlane.one_lt_order",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Configuration.lean",
+  "kind": "theorem",
+  "line": 416,
+  "labels": [
+   "thm:projective-plane-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Configuration.ProjectivePlane.order",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Configuration.lean",
+  "kind": "def",
+  "line": 352,
+  "labels": [
+   "def:projective-plane-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Configuration.ProjectivePlane.pointCount_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Configuration.lean",
+  "kind": "theorem",
+  "line": 411,
+  "labels": [
+   "def:projective-plane-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Configuration.ProjectivePlane.pointCount_eq_pointCount",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Configuration.lean",
+  "kind": "theorem",
+  "line": 381,
+  "labels": [
+   "prop:projective-plane-regular"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Configuration.lineCount",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Configuration.lean",
+  "kind": "def",
+  "line": 171,
+  "labels": [
+   "def:configuration",
+   "prop:incidence-count"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Configuration.ofField.crossProduct_eq_zero_of_dotProduct_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Configuration.lean",
+  "kind": "lemma",
+  "line": 487,
+  "labels": [
+   "thm:projective-plane-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Configuration.ofField.eq_or_eq_of_orthogonal",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Configuration.lean",
+  "kind": "lemma",
+  "line": 502,
+  "labels": [
+   "thm:projective-plane-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Configuration.ofField.mem_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Configuration.lean",
+  "kind": "lemma",
+  "line": 483,
+  "labels": [
+   "thm:projective-plane-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Configuration.pointCount",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Configuration.lean",
+  "kind": "def",
+  "line": 177,
+  "labels": [
+   "def:configuration",
+   "prop:incidence-count"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Configuration.sum_lineCount_eq_sum_pointCount",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Configuration.lean",
+  "kind": "theorem",
+  "line": 182,
+  "labels": [
+   "prop:incidence-count"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Congruent",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Congruence.lean",
@@ -17380,6 +17864,188 @@
   "line": 120,
   "labels": [
    "prop:discrete-quotients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DiscreteTiling.PlacedTile",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Tiling/Tile.lean",
+  "kind": "structure",
+  "line": 142,
+  "labels": [
+   "def:placed-tile"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DiscreteTiling.PlacedTile.coeSet",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Tiling/Tile.lean",
+  "kind": "def",
+  "line": 196,
+  "labels": [
+   "def:placed-tile"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DiscreteTiling.PlacedTile.coe_finite_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Tiling/Tile.lean",
+  "kind": "lemma",
+  "line": 226,
+  "labels": [
+   "prop:placed-tile-equality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DiscreteTiling.PlacedTile.coe_nonempty_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Tiling/Tile.lean",
+  "kind": "lemma",
+  "line": 215,
+  "labels": [
+   "prop:placed-tile-equality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DiscreteTiling.PlacedTile.coe_smul",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Tiling/Tile.lean",
+  "kind": "lemma",
+  "line": 253,
+  "labels": [
+   "prop:placed-tile-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DiscreteTiling.PlacedTile.ext_iff_of_exists",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Tiling/Tile.lean",
+  "kind": "lemma",
+  "line": 162,
+  "labels": [
+   "prop:placed-tile-equality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DiscreteTiling.PlacedTile.ext_iff_of_preimage",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Tiling/Tile.lean",
+  "kind": "lemma",
+  "line": 179,
+  "labels": [
+   "prop:placed-tile-equality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DiscreteTiling.PlacedTile.mem_inv_smul_iff_smul_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Tiling/Tile.lean",
+  "kind": "lemma",
+  "line": 274,
+  "labels": [
+   "prop:placed-tile-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DiscreteTiling.PlacedTile.mem_smul_iff_smul_inv_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Tiling/Tile.lean",
+  "kind": "lemma",
+  "line": 270,
+  "labels": [
+   "prop:placed-tile-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DiscreteTiling.PlacedTile.smul_index",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Tiling/Tile.lean",
+  "kind": "lemma",
+  "line": 248,
+  "labels": [
+   "prop:placed-tile-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DiscreteTiling.PlacedTile.smul_mem_smul_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Tiling/Tile.lean",
+  "kind": "lemma",
+  "line": 267,
+  "labels": [
+   "prop:placed-tile-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DiscreteTiling.PlacedTile.smul_mk_mk",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Tiling/Tile.lean",
+  "kind": "lemma",
+  "line": 244,
+  "labels": [
+   "prop:placed-tile-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DiscreteTiling.Protoset",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Tiling/Tile.lean",
+  "kind": "structure",
+  "line": 110,
+  "labels": [
+   "def:prototile"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DiscreteTiling.Prototile",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Tiling/Tile.lean",
+  "kind": "structure",
+  "line": 79,
+  "labels": [
+   "def:prototile"
   ],
   "sha256": null,
   "group": 2,
@@ -35501,6 +36167,214 @@
   "line": 343,
   "labels": [
    "prop:zeta-function-counting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IncidenceSystem",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Design/Defs.lean",
+  "kind": "structure",
+  "line": 52,
+  "labels": [
+   "def:incidence-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IncidenceSystem.IsSimple",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Design/Defs.lean",
+  "kind": "class",
+  "line": 115,
+  "labels": [
+   "def:incidence-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IncidenceSystem.IsSimple.discrete",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Design/Defs.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "ex:incidence-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IncidenceSystem.IsSimple.indiscrete",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Design/Defs.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "ex:incidence-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IncidenceSystem.IsSimple.ofHypergraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Design/Defs.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "prop:incidence-system-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IncidenceSystem.IsUniform",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Design/Defs.lean",
+  "kind": "structure",
+  "line": 129,
+  "labels": [
+   "def:incidence-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IncidenceSystem.IsUniform.discrete",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Design/Defs.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "ex:incidence-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IncidenceSystem.IsUniform.finite_block",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Design/Defs.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "prop:incidence-system-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IncidenceSystem.IsUniform.indiscrete",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Design/Defs.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "ex:incidence-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IncidenceSystem.IsUniform.nonempty_block",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Design/Defs.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "prop:incidence-system-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IncidenceSystem.biUnion_block_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Design/Defs.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "prop:incidence-system-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IncidenceSystem.discrete",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Design/Defs.lean",
+  "kind": "def",
+  "line": 101,
+  "labels": [
+   "ex:incidence-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IncidenceSystem.indiscrete",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Design/Defs.lean",
+  "kind": "def",
+  "line": 108,
+  "labels": [
+   "ex:incidence-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IncidenceSystem.ofHypergraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Design/Defs.lean",
+  "kind": "def",
+  "line": 81,
+  "labels": [
+   "def:incidence-system-hypergraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IncidenceSystem.toHypergraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Design/Defs.lean",
+  "kind": "def",
+  "line": 90,
+  "labels": [
+   "def:incidence-system-hypergraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IncidenceSystem.toHypergraph_ofHypergraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Design/Defs.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "prop:incidence-system-basic"
   ],
   "sha256": null,
   "group": 2,
@@ -57378,6 +58252,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MvPolynomial.combinatorial_nullstellensatz_exists_eval_ne_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Nullstellensatz.lean",
+  "kind": "theorem",
+  "line": 235,
+  "labels": [
+   "thm:combinatorial-nullstellensatz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MvPolynomial.combinatorial_nullstellensatz_exists_linearCombination",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Nullstellensatz.lean",
+  "kind": "theorem",
+  "line": 200,
+  "labels": [
+   "thm:combinatorial-nullstellensatz-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MvPolynomial.eq_zero_of_eval_zero_at_prod_finset",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Nullstellensatz.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "lem:polynomial-vanishing-grid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "NFA",
   "source": "mathlib",
   "file": "Mathlib/Computability/NFA.lean",
@@ -57775,6 +58688,32 @@
   "line": 60,
   "labels": [
    "thm:partition-weights"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.Partition.conjugate",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Partition/YoungDiagram.lean",
+  "kind": "def",
+  "line": 78,
+  "labels": [
+   "def:conjugate-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.Partition.conjugate_conjugate",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Partition/YoungDiagram.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "prop:conjugate-partition"
   ],
   "sha256": null,
   "group": 2,
@@ -75499,6 +76438,111 @@
   "line": 155,
   "labels": [
    "prop:bornological-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SemistandardYoungTableau",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Young/SemistandardTableau.lean",
+  "kind": "structure",
+  "line": 55,
+  "labels": [
+   "def:semistandard-tableau"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SemistandardYoungTableau.col_strict",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Young/SemistandardTableau.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "def:semistandard-tableau",
+   "prop:semistandard-monotone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SemistandardYoungTableau.col_weak",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Young/SemistandardTableau.lean",
+  "kind": "theorem",
+  "line": 123,
+  "labels": [
+   "prop:semistandard-monotone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SemistandardYoungTableau.highestWeight",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Young/SemistandardTableau.lean",
+  "kind": "def",
+  "line": 130,
+  "labels": [
+   "prop:highest-weight-tableau"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SemistandardYoungTableau.highestWeight_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Young/SemistandardTableau.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "prop:highest-weight-tableau"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SemistandardYoungTableau.row_weak",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Young/SemistandardTableau.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "def:semistandard-tableau"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SemistandardYoungTableau.row_weak_of_le",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Young/SemistandardTableau.lean",
+  "kind": "theorem",
+  "line": 117,
+  "labels": [
+   "prop:semistandard-monotone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SemistandardYoungTableau.zeros",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Young/SemistandardTableau.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "def:semistandard-tableau"
   ],
   "sha256": null,
   "group": 2,
@@ -96219,6 +97263,397 @@
   "line": 532,
   "labels": [
    "prop:seminorm-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "YoungDiagram",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+  "kind": "structure",
+  "line": 66,
+  "labels": [
+   "def:young-diagram"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "YoungDiagram.card",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+  "kind": "abbrev",
+  "line": 180,
+  "labels": [
+   "def:young-diagram"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "YoungDiagram.card_transpose",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+  "kind": "lemma",
+  "line": 239,
+  "labels": [
+   "prop:young-transpose"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "YoungDiagram.cells_bot",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+  "kind": "theorem",
+  "line": 159,
+  "labels": [
+   "prop:young-lattice"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "YoungDiagram.cells_inf",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "prop:young-lattice"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "YoungDiagram.cells_subset_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+  "kind": "theorem",
+  "line": 101,
+  "labels": [
+   "def:young-diagram"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "YoungDiagram.cells_sup",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "prop:young-lattice"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "YoungDiagram.colLen",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+  "kind": "def",
+  "line": 326,
+  "labels": [
+   "def:row-lengths"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "YoungDiagram.colLen_anti",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+  "kind": "theorem",
+  "line": 352,
+  "labels": [
+   "prop:row-lengths"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "YoungDiagram.colLen_eq_card",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+  "kind": "theorem",
+  "line": 348,
+  "labels": [
+   "def:row-lengths"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "YoungDiagram.colLen_transpose",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+  "kind": "theorem",
+  "line": 330,
+  "labels": [
+   "prop:row-lengths"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "YoungDiagram.equivListRowLens",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+  "kind": "def",
+  "line": 476,
+  "labels": [
+   "thm:young-diagrams-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "YoungDiagram.equivPartition",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Partition/YoungDiagram.lean",
+  "kind": "def",
+  "line": 67,
+  "labels": [
+   "cor:young-diagrams-partitions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "YoungDiagram.length_rowLens",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+  "kind": "theorem",
+  "line": 376,
+  "labels": [
+   "thm:young-diagrams-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "YoungDiagram.mem_iff_lt_colLen",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+  "kind": "theorem",
+  "line": 337,
+  "labels": [
+   "prop:row-lengths"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "YoungDiagram.mem_iff_lt_rowLen",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+  "kind": "theorem",
+  "line": 281,
+  "labels": [
+   "prop:row-lengths"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "YoungDiagram.ofPartition",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Partition/YoungDiagram.lean",
+  "kind": "def",
+  "line": 38,
+  "labels": [
+   "cor:young-diagrams-partitions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "YoungDiagram.ofRowLens",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+  "kind": "def",
+  "line": 430,
+  "labels": [
+   "thm:young-diagrams-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "YoungDiagram.rowLen",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+  "kind": "def",
+  "line": 278,
+  "labels": [
+   "def:row-lengths"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "YoungDiagram.rowLen_anti",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+  "kind": "theorem",
+  "line": 297,
+  "labels": [
+   "prop:row-lengths"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "YoungDiagram.rowLen_eq_card",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+  "kind": "theorem",
+  "line": 293,
+  "labels": [
+   "def:row-lengths"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "YoungDiagram.rowLen_ofRowLens",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+  "kind": "theorem",
+  "line": 457,
+  "labels": [
+   "thm:young-diagrams-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "YoungDiagram.rowLen_transpose",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+  "kind": "theorem",
+  "line": 334,
+  "labels": [
+   "prop:row-lengths"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "YoungDiagram.rowLens",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+  "kind": "def",
+  "line": 368,
+  "labels": [
+   "thm:young-diagrams-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "YoungDiagram.sum_rowLens_eq_card",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+  "kind": "lemma",
+  "line": 388,
+  "labels": [
+   "prop:row-lengths",
+   "thm:young-diagrams-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "YoungDiagram.toPartition",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Partition/YoungDiagram.lean",
+  "kind": "def",
+  "line": 32,
+  "labels": [
+   "cor:young-diagrams-partitions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "YoungDiagram.transpose",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+  "kind": "def",
+  "line": 186,
+  "labels": [
+   "def:young-transpose"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "YoungDiagram.transposeOrderIso",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+  "kind": "def",
+  "line": 235,
+  "labels": [
+   "prop:young-transpose"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "YoungDiagram.transpose_le_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+  "kind": "theorem",
+  "line": 222,
+  "labels": [
+   "prop:young-transpose"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "YoungDiagram.transpose_transpose",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Young/YoungDiagram.lean",
+  "kind": "theorem",
+  "line": 199,
+  "labels": [
+   "prop:young-transpose"
   ],
   "sha256": null,
   "group": 2,

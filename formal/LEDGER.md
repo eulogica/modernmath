@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 92 | 92 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 8615 | 93 | 0 | 8708 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 8725 | 93 | 0 | 8818 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -854,6 +854,43 @@ group.
 | `Computable₂.comp` | Mathlib | theorem | `Mathlib/Computability/Partrec.lean`, line 482 | `prop:partial-recursive-closure` | Mathlib |  |
 | `ConditionallyCompleteLinearOrder` | Mathlib | class | `Mathlib/Order/ConditionallyCompleteLattice/Defs.lean`, line 69 | `def:complete-linear-order` | Mathlib |  |
 | `ConditionallyCompleteLinearOrder.toCompactIccSpace` | Mathlib | instance | `Mathlib/Topology/Order/Compact.lean`, line 77 | `thm:compact-linear-order` | Mathlib |  |
+| `Configuration.Dual` | Mathlib | def | `Mathlib/Combinatorics/Configuration.lean`, line 50 | `def:configuration` | Mathlib |  |
+| `Configuration.Dual.Nondegenerate` | Mathlib | instance | `Mathlib/Combinatorics/Configuration.lean`, line 96 | `prop:configuration-dual` | Mathlib |  |
+| `Configuration.Dual.hasLines` | Mathlib | instance | `Mathlib/Combinatorics/Configuration.lean`, line 101 | `prop:configuration-dual` | Mathlib |  |
+| `Configuration.Dual.hasPoints` | Mathlib | instance | `Mathlib/Combinatorics/Configuration.lean`, line 106 | `prop:configuration-dual` | Mathlib |  |
+| `Configuration.HasLines` | Mathlib | class | `Mathlib/Combinatorics/Configuration.lean`, line 85 | `def:configuration` | Mathlib |  |
+| `Configuration.HasLines.card_le` | Mathlib | theorem | `Mathlib/Combinatorics/Configuration.lean`, line 217 | `thm:de-bruijn-erdos-lines` | Mathlib |  |
+| `Configuration.HasLines.existsUnique_line` | Mathlib | theorem | `Mathlib/Combinatorics/Configuration.lean`, line 116 | `prop:configuration-dual` | Mathlib |  |
+| `Configuration.HasLines.exists_bijective_of_card_eq` | Mathlib | theorem | `Mathlib/Combinatorics/Configuration.lean`, line 246 | `thm:de-bruijn-erdos-lines` | Mathlib |  |
+| `Configuration.HasLines.hasPoints` | Mathlib | def | `Mathlib/Combinatorics/Configuration.lean`, line 288 | `thm:de-bruijn-erdos-lines` | Mathlib |  |
+| `Configuration.HasLines.lineCount_eq_pointCount` | Mathlib | theorem | `Mathlib/Combinatorics/Configuration.lean`, line 254 | `thm:de-bruijn-erdos-lines` | Mathlib |  |
+| `Configuration.HasLines.pointCount_le_lineCount` | Mathlib | theorem | `Mathlib/Combinatorics/Configuration.lean`, line 195 | `lem:configuration-count` | Mathlib |  |
+| `Configuration.HasPoints` | Mathlib | class | `Mathlib/Combinatorics/Configuration.lean`, line 79 | `def:configuration` | Mathlib |  |
+| `Configuration.HasPoints.card_le` | Mathlib | theorem | `Mathlib/Combinatorics/Configuration.lean`, line 240 | `thm:de-bruijn-erdos-lines` | Mathlib |  |
+| `Configuration.HasPoints.existsUnique_point` | Mathlib | theorem | `Mathlib/Combinatorics/Configuration.lean`, line 111 | `prop:configuration-dual` | Mathlib |  |
+| `Configuration.HasPoints.hasLines` | Mathlib | def | `Mathlib/Combinatorics/Configuration.lean`, line 323 | `thm:de-bruijn-erdos-lines` | Mathlib |  |
+| `Configuration.HasPoints.lineCount_eq_pointCount` | Mathlib | theorem | `Mathlib/Combinatorics/Configuration.lean`, line 280 | `thm:de-bruijn-erdos-lines` | Mathlib |  |
+| `Configuration.HasPoints.lineCount_le_pointCount` | Mathlib | theorem | `Mathlib/Combinatorics/Configuration.lean`, line 210 | `lem:configuration-count` | Mathlib |  |
+| `Configuration.Nondegenerate` | Mathlib | class | `Mathlib/Combinatorics/Configuration.lean`, line 73 | `def:configuration` | Mathlib |  |
+| `Configuration.Nondegenerate.exists_injective_of_card_le` | Mathlib | theorem | `Mathlib/Combinatorics/Configuration.lean`, line 124 | `lem:configuration-injection` | Mathlib |  |
+| `Configuration.ProjectivePlane` | Mathlib | class | `Mathlib/Combinatorics/Configuration.lean`, line 335 | `def:projective-plane` | Mathlib |  |
+| `Configuration.ProjectivePlane.Dual.order` | Mathlib | theorem | `Mathlib/Combinatorics/Configuration.lean`, line 397 | `cor:projective-plane-dual`, `thm:projective-plane-order` | Mathlib |  |
+| `Configuration.ProjectivePlane.card_lines` | Mathlib | theorem | `Mathlib/Combinatorics/Configuration.lean`, line 467 | `thm:projective-plane-order` | Mathlib |  |
+| `Configuration.ProjectivePlane.card_points` | Mathlib | theorem | `Mathlib/Combinatorics/Configuration.lean`, line 439 | `thm:projective-plane-order` | Mathlib |  |
+| `Configuration.ProjectivePlane.card_points_eq_card_lines` | Mathlib | theorem | `Mathlib/Combinatorics/Configuration.lean`, line 355 | `prop:projective-plane-regular` | Mathlib |  |
+| `Configuration.ProjectivePlane.lineCount_eq` | Mathlib | theorem | `Mathlib/Combinatorics/Configuration.lean`, line 402 | `def:projective-plane-order` | Mathlib |  |
+| `Configuration.ProjectivePlane.lineCount_eq_lineCount` | Mathlib | theorem | `Mathlib/Combinatorics/Configuration.lean`, line 360 | `prop:projective-plane-regular` | Mathlib |  |
+| `Configuration.ProjectivePlane.lineCount_eq_pointCount` | Mathlib | theorem | `Mathlib/Combinatorics/Configuration.lean`, line 387 | `prop:projective-plane-regular` | Mathlib |  |
+| `Configuration.ProjectivePlane.one_lt_order` | Mathlib | theorem | `Mathlib/Combinatorics/Configuration.lean`, line 416 | `thm:projective-plane-order` | Mathlib |  |
+| `Configuration.ProjectivePlane.order` | Mathlib | def | `Mathlib/Combinatorics/Configuration.lean`, line 352 | `def:projective-plane-order` | Mathlib |  |
+| `Configuration.ProjectivePlane.pointCount_eq` | Mathlib | theorem | `Mathlib/Combinatorics/Configuration.lean`, line 411 | `def:projective-plane-order` | Mathlib |  |
+| `Configuration.ProjectivePlane.pointCount_eq_pointCount` | Mathlib | theorem | `Mathlib/Combinatorics/Configuration.lean`, line 381 | `prop:projective-plane-regular` | Mathlib |  |
+| `Configuration.lineCount` | Mathlib | def | `Mathlib/Combinatorics/Configuration.lean`, line 171 | `def:configuration`, `prop:incidence-count` | Mathlib |  |
+| `Configuration.ofField.crossProduct_eq_zero_of_dotProduct_eq_zero` | Mathlib | lemma | `Mathlib/Combinatorics/Configuration.lean`, line 487 | `thm:projective-plane-field` | Mathlib |  |
+| `Configuration.ofField.eq_or_eq_of_orthogonal` | Mathlib | lemma | `Mathlib/Combinatorics/Configuration.lean`, line 502 | `thm:projective-plane-field` | Mathlib |  |
+| `Configuration.ofField.mem_iff` | Mathlib | lemma | `Mathlib/Combinatorics/Configuration.lean`, line 483 | `thm:projective-plane-field` | Mathlib |  |
+| `Configuration.pointCount` | Mathlib | def | `Mathlib/Combinatorics/Configuration.lean`, line 177 | `def:configuration`, `prop:incidence-count` | Mathlib |  |
+| `Configuration.sum_lineCount_eq_sum_pointCount` | Mathlib | theorem | `Mathlib/Combinatorics/Configuration.lean`, line 182 | `prop:incidence-count` | Mathlib |  |
 | `Congruent` | Mathlib | def | `Mathlib/Topology/MetricSpace/Congruence.lean`, line 42 | `def:congruent-families` | Mathlib |  |
 | `Congruent.comp_left` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Congruence.lean`, line 105 | `prop:congruent-families` | Mathlib |  |
 | `Congruent.index_map` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Congruence.lean`, line 90 | `prop:congruent-families` | Mathlib |  |
@@ -1350,6 +1387,20 @@ group.
 | `DiscreteQuotient.proj_bot_eq` | Mathlib | theorem | `Mathlib/Topology/DiscreteQuotient.lean`, line 247 | `prop:discrete-quotients` | Mathlib |  |
 | `DiscreteQuotient.proj_isLocallyConstant` | Mathlib | theorem | `Mathlib/Topology/DiscreteQuotient.lean`, line 131 | `prop:discrete-quotients` | Mathlib |  |
 | `DiscreteQuotient.proj_isQuotientMap` | Mathlib | theorem | `Mathlib/Topology/DiscreteQuotient.lean`, line 120 | `prop:discrete-quotients` | Mathlib |  |
+| `DiscreteTiling.PlacedTile` | Mathlib | structure | `Mathlib/Combinatorics/Tiling/Tile.lean`, line 142 | `def:placed-tile` | Mathlib |  |
+| `DiscreteTiling.PlacedTile.coeSet` | Mathlib | def | `Mathlib/Combinatorics/Tiling/Tile.lean`, line 196 | `def:placed-tile` | Mathlib |  |
+| `DiscreteTiling.PlacedTile.coe_finite_iff` | Mathlib | lemma | `Mathlib/Combinatorics/Tiling/Tile.lean`, line 226 | `prop:placed-tile-equality` | Mathlib |  |
+| `DiscreteTiling.PlacedTile.coe_nonempty_iff` | Mathlib | lemma | `Mathlib/Combinatorics/Tiling/Tile.lean`, line 215 | `prop:placed-tile-equality` | Mathlib |  |
+| `DiscreteTiling.PlacedTile.coe_smul` | Mathlib | lemma | `Mathlib/Combinatorics/Tiling/Tile.lean`, line 253 | `prop:placed-tile-action` | Mathlib |  |
+| `DiscreteTiling.PlacedTile.ext_iff_of_exists` | Mathlib | lemma | `Mathlib/Combinatorics/Tiling/Tile.lean`, line 162 | `prop:placed-tile-equality` | Mathlib |  |
+| `DiscreteTiling.PlacedTile.ext_iff_of_preimage` | Mathlib | lemma | `Mathlib/Combinatorics/Tiling/Tile.lean`, line 179 | `prop:placed-tile-equality` | Mathlib |  |
+| `DiscreteTiling.PlacedTile.mem_inv_smul_iff_smul_mem` | Mathlib | lemma | `Mathlib/Combinatorics/Tiling/Tile.lean`, line 274 | `prop:placed-tile-action` | Mathlib |  |
+| `DiscreteTiling.PlacedTile.mem_smul_iff_smul_inv_mem` | Mathlib | lemma | `Mathlib/Combinatorics/Tiling/Tile.lean`, line 270 | `prop:placed-tile-action` | Mathlib |  |
+| `DiscreteTiling.PlacedTile.smul_index` | Mathlib | lemma | `Mathlib/Combinatorics/Tiling/Tile.lean`, line 248 | `prop:placed-tile-action` | Mathlib |  |
+| `DiscreteTiling.PlacedTile.smul_mem_smul_iff` | Mathlib | lemma | `Mathlib/Combinatorics/Tiling/Tile.lean`, line 267 | `prop:placed-tile-action` | Mathlib |  |
+| `DiscreteTiling.PlacedTile.smul_mk_mk` | Mathlib | lemma | `Mathlib/Combinatorics/Tiling/Tile.lean`, line 244 | `prop:placed-tile-action` | Mathlib |  |
+| `DiscreteTiling.Protoset` | Mathlib | structure | `Mathlib/Combinatorics/Tiling/Tile.lean`, line 110 | `def:prototile` | Mathlib |  |
+| `DiscreteTiling.Prototile` | Mathlib | structure | `Mathlib/Combinatorics/Tiling/Tile.lean`, line 79 | `def:prototile` | Mathlib |  |
 | `DiscreteTopology` | Mathlib | class | `Mathlib/Topology/Order.lean`, line 309 | `def:finer-topology` | Mathlib |  |
 | `DiscreteTopology.of_forall_le_dist` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Pseudo/Defs.lean`, line 980 | `prop:uniformly-discrete` | Mathlib |  |
 | `DiscreteTopology.toAlexandrovDiscrete` | Mathlib | instance | `Mathlib/Topology/AlexandrovDiscrete.lean`, line 54 | `prop:alexandrov-constructions` | Mathlib |  |
@@ -2739,6 +2790,22 @@ group.
 | `IncidenceAlgebra.zeta` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean`, line 333 | `def:order-zeta-function` | Mathlib |  |
 | `IncidenceAlgebra.zeta_mul_mu` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean`, line 494 | `thm:order-moebius-function` | Mathlib |  |
 | `IncidenceAlgebra.zeta_mul_zeta` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean`, line 343 | `prop:zeta-function-counting` | Mathlib |  |
+| `IncidenceSystem` | Mathlib | structure | `Mathlib/Combinatorics/Design/Defs.lean`, line 52 | `def:incidence-system` | Mathlib |  |
+| `IncidenceSystem.IsSimple` | Mathlib | class | `Mathlib/Combinatorics/Design/Defs.lean`, line 115 | `def:incidence-system` | Mathlib |  |
+| `IncidenceSystem.IsSimple.discrete` | Mathlib | theorem | `Mathlib/Combinatorics/Design/Defs.lean`, line 122 | `ex:incidence-systems` | Mathlib |  |
+| `IncidenceSystem.IsSimple.indiscrete` | Mathlib | theorem | `Mathlib/Combinatorics/Design/Defs.lean`, line 125 | `ex:incidence-systems` | Mathlib |  |
+| `IncidenceSystem.IsSimple.ofHypergraph` | Mathlib | theorem | `Mathlib/Combinatorics/Design/Defs.lean`, line 119 | `prop:incidence-system-basic` | Mathlib |  |
+| `IncidenceSystem.IsUniform` | Mathlib | structure | `Mathlib/Combinatorics/Design/Defs.lean`, line 129 | `def:incidence-system` | Mathlib |  |
+| `IncidenceSystem.IsUniform.discrete` | Mathlib | theorem | `Mathlib/Combinatorics/Design/Defs.lean`, line 135 | `ex:incidence-systems` | Mathlib |  |
+| `IncidenceSystem.IsUniform.finite_block` | Mathlib | theorem | `Mathlib/Combinatorics/Design/Defs.lean`, line 148 | `prop:incidence-system-basic` | Mathlib |  |
+| `IncidenceSystem.IsUniform.indiscrete` | Mathlib | theorem | `Mathlib/Combinatorics/Design/Defs.lean`, line 139 | `ex:incidence-systems` | Mathlib |  |
+| `IncidenceSystem.IsUniform.nonempty_block` | Mathlib | theorem | `Mathlib/Combinatorics/Design/Defs.lean`, line 143 | `prop:incidence-system-basic` | Mathlib |  |
+| `IncidenceSystem.biUnion_block_subset` | Mathlib | theorem | `Mathlib/Combinatorics/Design/Defs.lean`, line 71 | `prop:incidence-system-basic` | Mathlib |  |
+| `IncidenceSystem.discrete` | Mathlib | def | `Mathlib/Combinatorics/Design/Defs.lean`, line 101 | `ex:incidence-systems` | Mathlib |  |
+| `IncidenceSystem.indiscrete` | Mathlib | def | `Mathlib/Combinatorics/Design/Defs.lean`, line 108 | `ex:incidence-systems` | Mathlib |  |
+| `IncidenceSystem.ofHypergraph` | Mathlib | def | `Mathlib/Combinatorics/Design/Defs.lean`, line 81 | `def:incidence-system-hypergraph` | Mathlib |  |
+| `IncidenceSystem.toHypergraph` | Mathlib | def | `Mathlib/Combinatorics/Design/Defs.lean`, line 90 | `def:incidence-system-hypergraph` | Mathlib |  |
+| `IncidenceSystem.toHypergraph_ofHypergraph` | Mathlib | theorem | `Mathlib/Combinatorics/Design/Defs.lean`, line 96 | `prop:incidence-system-basic` | Mathlib |  |
 | `IndepMatroid` | Mathlib | structure | `Mathlib/Combinatorics/Matroid/IndepAxioms.lean`, line 127 | `thm:matroid-independence-axioms` | Mathlib |  |
 | `IndepMatroid.matroid` | Mathlib | def | `Mathlib/Combinatorics/Matroid/IndepAxioms.lean`, line 142 | `thm:matroid-independence-axioms` | Mathlib |  |
 | `IndepMatroid.matroid_indep_iff` | Mathlib | theorem | `Mathlib/Combinatorics/Matroid/IndepAxioms.lean`, line 169 | `thm:matroid-independence-axioms` | Mathlib |  |
@@ -4413,6 +4480,9 @@ group.
 | `Multiset.bell_eq` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Bell.lean`, line 102 | `def:partition-type-number` | Mathlib |  |
 | `Multiset.bell_mul_eq` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Bell.lean`, line 77 | `def:partition-type-number` | Mathlib |  |
 | `Multiset.wellFounded_isDershowitzMannaLT` | Mathlib | theorem | `Mathlib/Data/Multiset/DershowitzManna.lean`, line 165 | `cor:multiset-ordering` | Mathlib |  |
+| `MvPolynomial.combinatorial_nullstellensatz_exists_eval_ne_zero` | Mathlib | theorem | `Mathlib/Combinatorics/Nullstellensatz.lean`, line 235 | `thm:combinatorial-nullstellensatz` | Mathlib |  |
+| `MvPolynomial.combinatorial_nullstellensatz_exists_linearCombination` | Mathlib | theorem | `Mathlib/Combinatorics/Nullstellensatz.lean`, line 200 | `thm:combinatorial-nullstellensatz-ideal` | Mathlib |  |
+| `MvPolynomial.eq_zero_of_eval_zero_at_prod_finset` | Mathlib | theorem | `Mathlib/Combinatorics/Nullstellensatz.lean`, line 62 | `lem:polynomial-vanishing-grid` | Mathlib |  |
 | `NFA` | Mathlib | structure | `Mathlib/Computability/NFA.lean`, line 55 | `def:nondeterministic-automaton` | Mathlib |  |
 | `NFA.Path` | Mathlib | inductive | `Mathlib/Computability/NFA.lean`, line 268 | `def:nondeterministic-automaton` | Mathlib |  |
 | `NFA.accepts` | Mathlib | def | `Mathlib/Computability/NFA.lean`, line 252 | `def:nondeterministic-automaton` | Mathlib |  |
@@ -4444,6 +4514,8 @@ group.
 | `Nat.Partition.card_odds_eq_card_distincts` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Partition/Glaisher.lean`, line 161 | `cor:euler-odd-distinct` | Mathlib |  |
 | `Nat.Partition.card_restricted_eq_card_countRestricted` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Partition/Glaisher.lean`, line 156 | `thm:glaisher` | Mathlib |  |
 | `Nat.Partition.coeff_genFun` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/Partition/GenFun.lean`, line 60 | `thm:partition-weights` | Mathlib |  |
+| `Nat.Partition.conjugate` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Partition/YoungDiagram.lean`, line 78 | `def:conjugate-partition` | Mathlib |  |
+| `Nat.Partition.conjugate_conjugate` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Partition/YoungDiagram.lean`, line 83 | `prop:conjugate-partition` | Mathlib |  |
 | `Nat.Partition.countRestricted` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Partition/Basic.lean`, line 209 | `thm:restricted-partitions` | Mathlib |  |
 | `Nat.Partition.distincts` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Partition/Basic.lean`, line 218 | `cor:euler-odd-distinct` | Mathlib |  |
 | `Nat.Partition.genFun` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Partition/GenFun.lean`, line 56 | `thm:partition-weights` | Mathlib |  |
@@ -5798,6 +5870,14 @@ group.
 | `Seminorm.gauge_ball` | Mathlib | theorem | `Mathlib/Analysis/Convex/Gauge.lean`, line 538 | `prop:minkowski-functionals` | Mathlib |  |
 | `Seminorm.norm_sub_map_le_sub` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean`, line 391 | `prop:seminorm-properties` | Mathlib |  |
 | `SeminormedAddCommGroup.lipschitzWith_sub` | Mathlib | lemma | `Mathlib/Topology/Bornology/BoundedOperation.lean`, line 155 | `prop:bornological-groups` | Mathlib |  |
+| `SemistandardYoungTableau` | Mathlib | structure | `Mathlib/Combinatorics/Young/SemistandardTableau.lean`, line 55 | `def:semistandard-tableau` | Mathlib |  |
+| `SemistandardYoungTableau.col_strict` | Mathlib | theorem | `Mathlib/Combinatorics/Young/SemistandardTableau.lean`, line 109 | `def:semistandard-tableau`, `prop:semistandard-monotone` | Mathlib |  |
+| `SemistandardYoungTableau.col_weak` | Mathlib | theorem | `Mathlib/Combinatorics/Young/SemistandardTableau.lean`, line 123 | `prop:semistandard-monotone` | Mathlib |  |
+| `SemistandardYoungTableau.highestWeight` | Mathlib | def | `Mathlib/Combinatorics/Young/SemistandardTableau.lean`, line 130 | `prop:highest-weight-tableau` | Mathlib |  |
+| `SemistandardYoungTableau.highestWeight_apply` | Mathlib | theorem | `Mathlib/Combinatorics/Young/SemistandardTableau.lean`, line 139 | `prop:highest-weight-tableau` | Mathlib |  |
+| `SemistandardYoungTableau.row_weak` | Mathlib | theorem | `Mathlib/Combinatorics/Young/SemistandardTableau.lean`, line 105 | `def:semistandard-tableau` | Mathlib |  |
+| `SemistandardYoungTableau.row_weak_of_le` | Mathlib | theorem | `Mathlib/Combinatorics/Young/SemistandardTableau.lean`, line 117 | `prop:semistandard-monotone` | Mathlib |  |
+| `SemistandardYoungTableau.zeros` | Mathlib | theorem | `Mathlib/Combinatorics/Young/SemistandardTableau.lean`, line 113 | `def:semistandard-tableau` | Mathlib |  |
 | `SeparableWeaklyLocallyCompactGroup.sigmaCompactSpace` | Mathlib | instance | `Mathlib/Topology/Algebra/Group/Basic.lean`, line 378 | `prop:one-compact-neighbourhood` | Mathlib |  |
 | `SeparatedNhds` | Mathlib | def | `Mathlib/Topology/Separation/SeparatedNhds.lean`, line 47 | `def:separated-by-neighbourhoods` | Mathlib |  |
 | `SeparatedNhds.disjoint_closure_left` | Mathlib | theorem | `Mathlib/Topology/Separation/SeparatedNhds.lean`, line 143 | `prop:separated-by-neighbourhoods` | Mathlib |  |
@@ -7382,6 +7462,36 @@ group.
 | `WithSeminorms.tendsto_nhds` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/WithSeminorms.lean`, line 472 | `prop:seminorm-topology` | Mathlib |  |
 | `WithSeminorms.toLocallyConvexSpace` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/WithSeminorms.lean`, line 1105 | `prop:seminorm-topology`, `thm:locally-convex-seminorms` | Mathlib |  |
 | `WithSeminorms.topologicalSpace_eq_iInf` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/WithSeminorms.lean`, line 532 | `prop:seminorm-topology` | Mathlib |  |
+| `YoungDiagram` | Mathlib | structure | `Mathlib/Combinatorics/Young/YoungDiagram.lean`, line 66 | `def:young-diagram` | Mathlib |  |
+| `YoungDiagram.card` | Mathlib | abbrev | `Mathlib/Combinatorics/Young/YoungDiagram.lean`, line 180 | `def:young-diagram` | Mathlib |  |
+| `YoungDiagram.card_transpose` | Mathlib | lemma | `Mathlib/Combinatorics/Young/YoungDiagram.lean`, line 239 | `prop:young-transpose` | Mathlib |  |
+| `YoungDiagram.cells_bot` | Mathlib | theorem | `Mathlib/Combinatorics/Young/YoungDiagram.lean`, line 159 | `prop:young-lattice` | Mathlib |  |
+| `YoungDiagram.cells_inf` | Mathlib | theorem | `Mathlib/Combinatorics/Young/YoungDiagram.lean`, line 135 | `prop:young-lattice` | Mathlib |  |
+| `YoungDiagram.cells_subset_iff` | Mathlib | theorem | `Mathlib/Combinatorics/Young/YoungDiagram.lean`, line 101 | `def:young-diagram` | Mathlib |  |
+| `YoungDiagram.cells_sup` | Mathlib | theorem | `Mathlib/Combinatorics/Young/YoungDiagram.lean`, line 116 | `prop:young-lattice` | Mathlib |  |
+| `YoungDiagram.colLen` | Mathlib | def | `Mathlib/Combinatorics/Young/YoungDiagram.lean`, line 326 | `def:row-lengths` | Mathlib |  |
+| `YoungDiagram.colLen_anti` | Mathlib | theorem | `Mathlib/Combinatorics/Young/YoungDiagram.lean`, line 352 | `prop:row-lengths` | Mathlib |  |
+| `YoungDiagram.colLen_eq_card` | Mathlib | theorem | `Mathlib/Combinatorics/Young/YoungDiagram.lean`, line 348 | `def:row-lengths` | Mathlib |  |
+| `YoungDiagram.colLen_transpose` | Mathlib | theorem | `Mathlib/Combinatorics/Young/YoungDiagram.lean`, line 330 | `prop:row-lengths` | Mathlib |  |
+| `YoungDiagram.equivListRowLens` | Mathlib | def | `Mathlib/Combinatorics/Young/YoungDiagram.lean`, line 476 | `thm:young-diagrams-sequences` | Mathlib |  |
+| `YoungDiagram.equivPartition` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Partition/YoungDiagram.lean`, line 67 | `cor:young-diagrams-partitions` | Mathlib |  |
+| `YoungDiagram.length_rowLens` | Mathlib | theorem | `Mathlib/Combinatorics/Young/YoungDiagram.lean`, line 376 | `thm:young-diagrams-sequences` | Mathlib |  |
+| `YoungDiagram.mem_iff_lt_colLen` | Mathlib | theorem | `Mathlib/Combinatorics/Young/YoungDiagram.lean`, line 337 | `prop:row-lengths` | Mathlib |  |
+| `YoungDiagram.mem_iff_lt_rowLen` | Mathlib | theorem | `Mathlib/Combinatorics/Young/YoungDiagram.lean`, line 281 | `prop:row-lengths` | Mathlib |  |
+| `YoungDiagram.ofPartition` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Partition/YoungDiagram.lean`, line 38 | `cor:young-diagrams-partitions` | Mathlib |  |
+| `YoungDiagram.ofRowLens` | Mathlib | def | `Mathlib/Combinatorics/Young/YoungDiagram.lean`, line 430 | `thm:young-diagrams-sequences` | Mathlib |  |
+| `YoungDiagram.rowLen` | Mathlib | def | `Mathlib/Combinatorics/Young/YoungDiagram.lean`, line 278 | `def:row-lengths` | Mathlib |  |
+| `YoungDiagram.rowLen_anti` | Mathlib | theorem | `Mathlib/Combinatorics/Young/YoungDiagram.lean`, line 297 | `prop:row-lengths` | Mathlib |  |
+| `YoungDiagram.rowLen_eq_card` | Mathlib | theorem | `Mathlib/Combinatorics/Young/YoungDiagram.lean`, line 293 | `def:row-lengths` | Mathlib |  |
+| `YoungDiagram.rowLen_ofRowLens` | Mathlib | theorem | `Mathlib/Combinatorics/Young/YoungDiagram.lean`, line 457 | `thm:young-diagrams-sequences` | Mathlib |  |
+| `YoungDiagram.rowLen_transpose` | Mathlib | theorem | `Mathlib/Combinatorics/Young/YoungDiagram.lean`, line 334 | `prop:row-lengths` | Mathlib |  |
+| `YoungDiagram.rowLens` | Mathlib | def | `Mathlib/Combinatorics/Young/YoungDiagram.lean`, line 368 | `thm:young-diagrams-sequences` | Mathlib |  |
+| `YoungDiagram.sum_rowLens_eq_card` | Mathlib | lemma | `Mathlib/Combinatorics/Young/YoungDiagram.lean`, line 388 | `prop:row-lengths`, `thm:young-diagrams-sequences` | Mathlib |  |
+| `YoungDiagram.toPartition` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Partition/YoungDiagram.lean`, line 32 | `cor:young-diagrams-partitions` | Mathlib |  |
+| `YoungDiagram.transpose` | Mathlib | def | `Mathlib/Combinatorics/Young/YoungDiagram.lean`, line 186 | `def:young-transpose` | Mathlib |  |
+| `YoungDiagram.transposeOrderIso` | Mathlib | def | `Mathlib/Combinatorics/Young/YoungDiagram.lean`, line 235 | `prop:young-transpose` | Mathlib |  |
+| `YoungDiagram.transpose_le_iff` | Mathlib | theorem | `Mathlib/Combinatorics/Young/YoungDiagram.lean`, line 222 | `prop:young-transpose` | Mathlib |  |
+| `YoungDiagram.transpose_transpose` | Mathlib | theorem | `Mathlib/Combinatorics/Young/YoungDiagram.lean`, line 199 | `prop:young-transpose` | Mathlib |  |
 | `ZFClass` | Mathlib | abbrev | `Mathlib/SetTheory/ZFC/Class.lean`, line 29 | `def:class-of-sets` | Mathlib |  |
 | `ZFClass.CMem` | Mathlib | def | `Mathlib/SetTheory/ZFC/Class.lean`, line 38 | `def:class-of-sets` | Mathlib |  |
 | `ZFClass.cmem_univ` | Mathlib | lemma | `Mathlib/SetTheory/ZFC/Class.lean`, line 53 | `def:class-of-sets`, `thm:classes-over-v-kappa` | Mathlib |  |
