@@ -8681,3 +8681,13 @@ E13C def:exponential-growth
 E13D cor:exponential-growth-invariance
 E13E prop:growth-permanence
 E13F ex:growth-of-groups
+L0G3 sec:graph-ends
+L0G4 def:graph-end
+L0G5 prop:components-outside-finite-set
+L0G6 cor:end-components-infinite
+L0G7 prop:rays-and-ends
+L0G8 thm:existence-of-ends
+L0G9 thm:space-of-ends
+L0GA prop:number-of-ends
+L0GB prop:ends-of-trees
+L0GC ex:ends-of-graphs

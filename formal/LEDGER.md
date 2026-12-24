@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 92 | 92 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 9229 | 93 | 0 | 9322 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 9238 | 93 | 0 | 9331 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -6436,6 +6436,10 @@ group.
 | `SimpleGraph.Coloring.colorable` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 274 | `prop:colouring-homomorphism` | Mathlib |  |
 | `SimpleGraph.Coloring.isIndepSet_colorClass` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 121 | `prop:colour-classes` | Mathlib |  |
 | `SimpleGraph.CompleteEquipartiteSubgraph` | Mathlib | structure | `Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean`, line 355 | `def:complete-equipartite-graph` | Mathlib |  |
+| `SimpleGraph.ComponentCompl` | Mathlib | abbrev | `Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean`, line 33 | `def:graph-end` | Mathlib |  |
+| `SimpleGraph.ComponentCompl.exists_adj_boundary_pair` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean`, line 141 | `prop:components-outside-finite-set` | Mathlib |  |
+| `SimpleGraph.ComponentCompl.hom` | Mathlib | abbrev | `Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean`, line 160 | `def:graph-end` | Mathlib |  |
+| `SimpleGraph.ComponentCompl.infinite_iff_in_all_ranges` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean`, line 207 | `prop:components-outside-finite-set` | Mathlib |  |
 | `SimpleGraph.Connected` | Mathlib | structure | `Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean`, line 359 | `def:connected-graph` | Mathlib |  |
 | `SimpleGraph.Connected.card_vert_le_card_edgeSet_add_one` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Acyclic.lean`, line 468 | `cor:connected-number-of-edges` | Mathlib |  |
 | `SimpleGraph.Connected.exists_connected_induce_compl_singleton_of_finite_nontrivial` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Acyclic.lean`, line 555 | `prop:connected-enumeration` | Mathlib |  |
@@ -6615,6 +6619,9 @@ group.
 | `SimpleGraph.completeMultipartiteGraph` | Mathlib | abbrev | `Mathlib/Combinatorics/SimpleGraph/Maps.lean`, line 250 | `def:complete-multipartite-graph` | Mathlib |  |
 | `SimpleGraph.completeMultipartiteGraph.chromaticNumber` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 590 | `prop:complete-multipartite-graph` | Mathlib |  |
 | `SimpleGraph.completeMultipartiteGraph.not_cliqueFree_of_le_card` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 503 | `prop:complete-multipartite-graph` | Mathlib |  |
+| `SimpleGraph.componentComplFunctor` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean`, line 264 | `def:graph-end` | Mathlib |  |
+| `SimpleGraph.componentCompl_finite` | Mathlib | instance | `Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean`, line 226 | `prop:components-outside-finite-set` | Mathlib |  |
+| `SimpleGraph.componentCompl_nonempty_of_infinite` | Mathlib | instance | `Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean`, line 78 | `prop:components-outside-finite-set` | Mathlib |  |
 | `SimpleGraph.connected_iff_ediam_ne_top` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Diam.lean`, line 221 | `prop:radius-diameter` | Mathlib |  |
 | `SimpleGraph.connected_of_ediam_ne_top` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Diam.lean`, line 196 | `prop:radius-diameter` | Mathlib |  |
 | `SimpleGraph.connected_or_connected_compl` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean`, line 425 | `prop:connected-or-complement` | Mathlib |  |
@@ -6646,6 +6653,7 @@ group.
 | `SimpleGraph.egirth_eq_top` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Girth.lean`, line 57 | `prop:girth-diameter` | Mathlib |  |
 | `SimpleGraph.egirth_le_two_mul_ediam_add_one` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Girth.lean`, line 86 | `prop:girth-diameter` | Mathlib |  |
 | `SimpleGraph.emptyGraph` | Mathlib | abbrev | `Mathlib/Combinatorics/SimpleGraph/Basic.lean`, line 328 | `def:graph` | Mathlib |  |
+| `SimpleGraph.end_componentCompl_infinite` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Ends/Properties.lean`, line 35 | `cor:end-components-infinite` | Mathlib |  |
 | `SimpleGraph.even_card_odd_degree_vertices` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/DegreeSum.lean`, line 125 | `cor:odd-degree-vertices` | Mathlib |  |
 | `SimpleGraph.eventually_completeEquipartiteGraph_isContained_of_minDegree` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Extremal/ErdosStoneSimonovits.lean`, line 180 | `thm:erdos-stone-minimum-degree` | Mathlib |  |
 | `SimpleGraph.eventually_isContained_of_card_edgeFinset` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean`, line 139 | `prop:turan-density` | Mathlib |  |
@@ -6717,7 +6725,7 @@ group.
 | `SimpleGraph.mulCayley_univ` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Cayley.lean`, line 141 | `prop:cayley-graph-properties` | Mathlib |  |
 | `SimpleGraph.mul_turanNumber_le` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean`, line 420 | `cor:turan-bound`, `prop:turan-number` | Mathlib |  |
 | `SimpleGraph.neighborSet` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Basic.lean`, line 449 | `def:graph` | Mathlib |  |
-| `SimpleGraph.nonempty_ends_of_infinite` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Ends/Properties.lean`, line 48 | `thm:koenig-infinity-lemma` | Mathlib |  |
+| `SimpleGraph.nonempty_ends_of_infinite` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Ends/Properties.lean`, line 48 | `thm:existence-of-ends`, `thm:koenig-infinity-lemma` | Mathlib |  |
 | `SimpleGraph.nonempty_hom_of_forall_finite_subgraph_hom` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Finsubgraph.lean`, line 157 | `prop:countable-graph-colouring`, `thm:de-bruijn-erdos` | Mathlib |  |
 | `SimpleGraph.not_cliqueFree_iff_top_isContained` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 398 | `prop:clique-complete-subgraph` | Mathlib |  |
 | `SimpleGraph.pairwise_disjoint_supp_connectedComponent` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean`, line 817 | `prop:graph-components` | Mathlib |  |
@@ -6758,6 +6766,7 @@ group.
 | `SimpleGraph.vertexCoverNum_top` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/VertexCover.lean`, line 161 | `prop:vertex-cover-number` | Mathlib |  |
 | `SimpleGraph.zarankiewicz` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Extremal/Zarankiewicz.lean`, line 32 | `def:zarankiewicz-number` | Mathlib |  |
 | `SimpleGraph.zarankiewicz_le_extremalNumber` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Extremal/Zarankiewicz.lean`, line 119 | `prop:zarankiewicz-number` | Mathlib |  |
+| `SimpleGraph.«end»` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean`, line 275 | `def:graph-end` | Mathlib |  |
 | `SimplyConnectedSpace` | Mathlib | class | `Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean`, line 41 | `def:n-connected-space`, `thm:simply-connected-characterisations` | Mathlib |  |
 | `SimplyConnectedSpace.ofContractible` | Mathlib | instance | `Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean`, line 82 | `prop:simply-connected-permanence` | Mathlib |  |
 | `Specialization.isOpen_toEquiv_preimage` | Mathlib | lemma | `Mathlib/Topology/Specialization.lean`, line 73 | `thm:alexandrov-preorders` | Mathlib |  |

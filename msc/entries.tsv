@@ -87,6 +87,7 @@ stem	primary	secondary	note
 05-combinatorics/51-projective-planes	05B25	51E15 51A05	finite projective planes (51E15); configurations of points and lines (51A05)
 05-combinatorics/52-tiles-and-tilings	05B45	52C22	tilings in the discrete setting and the extension theorem (52C22)
 05-combinatorics/01-koenig-infinity-lemma	05C63	05C15 03E05 06A07	rays in infinite, locally finite graphs (05C63); colourings of countable graphs (05C15); trees of finite sequences (03E05); the version for ordered sets (06A07)
+05-combinatorics/56-ends-of-graphs	05C63	05C05 05C40	the ends of trees (05C05); the components outside a finite set of vertices (05C40)
 05-combinatorics/02-hindman-theorem	05D10	11B75 54D80 22A15	finite sums of integers (11B75); proof by idempotent ultrafilters (54D80, 22A15)
 05-combinatorics/03-hales-jewett-theorem	05D10	11B25 91A46	van der Waerden's theorem on arithmetic progressions (11B25); noughts and crosses in many dimensions (91A46)
 05-combinatorics/04-hall-marriage-theorem	05D15	05C70 05C15 05C63	matchings in bipartite graphs (05C70); the De Bruijn-Erdős theorem on colourings of infinite graphs (05C15, 05C63)

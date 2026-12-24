@@ -1,7 +1,7 @@
 (sec-growth-of-groups)=
 # Growth of groups
 
-The growth function of a finitely generated group counts the elements that are represented by words of length at most $n$. Its values depend on the generating set, but its rate of growth does not, and this rate is even the same for quasi-isometric groups ({prf:ref}`thm-growth-quasi-isometry`). In the group $\mathbb{Z}^k$ the growth function is a polynomial of degree $k$, and in a free group with at least two generators it grows exponentially.
+The growth function of a finitely generated group counts the elements that are represented by words of length at most $n$. Its values depend on the generating set, but its rate of growth does not, and this rate is even the same for quasi-isometric groups ({prf:ref}`thm-growth-quasi-isometry`). In the group $\mathbb{Z}^k$ the growth function is a polynomial of degree $k$, and in a free group of rank at least two it grows exponentially.
 
 The page starts with estimates for the powers of a finite subset of a group. The growth rate is then defined as a limit, whose existence follows from Fekete's lemma ({prf:ref}`lem-fekete`). The last part is about subgroups, quotients, and products, and about examples. Word lengths, word metrics, and Cayley graphs are those of [](#sec-cayley-graphs). For subsets $A$ and $B$ of a group we write $AB=\{ab:a\in A,\ b\in B\}$, and $A^n$ is the set of all products of $n$ elements of $A$, with $A^0=\{1\}$. The number of elements of a finite set $A$ is denoted by $|A|$.
 
@@ -47,7 +47,7 @@ Let $G$ be a group with a finite generating set $X$, and let $m,n\ge0$ be intege
 1. We have $B_X(n)=(X\cup X^{-1}\cup\{1\})^n$. Therefore $B_X(m+n)=B_X(m)B_X(n)$, and $\gamma_X(m+n)\le\gamma_X(m)\,\gamma_X(n)$.
 1. We have $\gamma_X(n)\le(2|X|+1)^n$.
 1. If $G$ is infinite, then $\gamma_X(n)<\gamma_X(n+1)$ and $\gamma_X(n)\ge n+1$. If $G$ is finite, then $\gamma_X(n)=|G|$ for all sufficiently large $n$.
-1. Let $Y$ be another finite generating set of $G$, and let $k$ be an integer with $|y|_X\le k$ for all $y\in Y$. Then $\gamma_Y(n)\le\gamma_X(kn)$.
+1. Let $Y$ be another finite generating set of $G$, and let $k\ge0$ be an integer with $|y|_X\le k$ for all $y\in Y$. Then $\gamma_Y(n)\le\gamma_X(kn)$.
 
 :::
 
@@ -205,9 +205,11 @@ curvatures are negative. His paper contains the definition of the growth functio
 of two generating sets, the convergence of $\gamma(n)^{1/n}$, the definition of exponential
 growth, and the last three groups in {prf:ref}`ex-growth-of-groups` {cite:p}`Milnor1968`. The
 argument for the convergence appears in a paper of Fekete of 1923, where it shows that the $n$-th
-roots of the maxima of the Chebyshev polynomials of an infinite compact subset of the plane
-converge (Satz II, p. 233 of {cite}`Fekete1923`). The invariance under quasi-isometries is stated
-in the book of Druţu and Kapovich (Section 8.7 of {cite}`DrutuKapovich2018`).
+roots of the maxima of the absolute values of the Chebyshev polynomials of an infinite compact
+subset of the plane converge (Satz II, p. 233 of {cite}`Fekete1923`). The book of
+Ceccherini-Silberstein and D'Adderio states {prf:ref}`lem-fekete` for positive numbers (Lemma 7.13
+of {cite}`CeccheriniSilbersteinDAdderio2021`). The invariance under quasi-isometries is stated in
+the book of Druţu and Kapovich (Section 8.7 of {cite}`DrutuKapovich2018`).
 
 A finitely generated group with a nilpotent subgroup of finite index has polynomial growth, and
 Milnor and Wolf proved that every other finitely generated solvable group has exponential growth

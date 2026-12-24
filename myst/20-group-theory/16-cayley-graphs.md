@@ -72,7 +72,7 @@ Let $X$ and $Y$ be subsets of a group $G$.
 (4) The map is bijective by assumption. Let $g$ and $h$ be different elements of $G$. Since $g$ acts by an isomorphism, $gv$ and $hv$ are adjacent if and only if $v$ and $g^{-1}hv$ are adjacent, that is, if and only if $g^{-1}h\in Z$. By symmetry this is also equivalent to $h^{-1}g\in Z$.
 :::
 
-By (2) the group $G$ acts on its Cayley graphs, and the action is transitive on the vertices. By (4) every graph with a group of automorphisms that has exactly one element from each vertex to each other is a Cayley graph.
+By (2) the group $G$ acts on its Cayley graphs, and the action is transitive on the vertices. By (4) every graph with at least one vertex is a Cayley graph if it has a group of automorphisms that contains, for any two vertices $v$ and $w$, exactly one element that maps $v$ to $w$.
 
 :::{prf:theorem} Distances in Cayley graphs
 :label: thm-cayley-graph-distance
@@ -93,7 +93,7 @@ Let $X$ be a subset of a group $G$, let $g,h\in G$, and let $n\ge0$ be an intege
 (3) By (1) the distance is the least $n$ such that $g^{-1}h$ is a product of $n$ elements of $(X\cup X^{-1})\setminus\{1\}$. Since letters that represent $1$ can be omitted from a word, this number is $|g^{-1}h|_X$.
 :::
 
-By (3) the geodesic words that represent $g^{-1}h$ correspond to walks of the least length from $g$ to $h$. If $X$ is finite, then every vertex has only finitely many neighbours, and all balls for the word metric are finite. Their sizes are studied on [](#sec-growth-of-groups).
+By (3) the geodesic words that represent $g^{-1}h$ determine walks of the least length from $g$ to $h$, and every such walk arises in this way. If $X$ is finite, then every vertex has only finitely many neighbours, and all balls for the word metric are finite. Their sizes are studied on [](#sec-growth-of-groups).
 
 :::{prf:theorem} Cayley graphs that are trees
 :label: thm-cayley-graph-tree
@@ -157,11 +157,14 @@ Cayley represented finite groups by graphs in 1878, and the graphs are named aft
 and Haefliger and the book of Ceccherini-Silberstein and D'Adderio report (Chapter I.1 of
 {cite}`BridsonHaefliger1999`; Section 7.10 of {cite}`CeccheriniSilbersteinDAdderio2021`). The
 latter adds that Dehn introduced them again, under the name *Gruppenbild*, in unpublished lectures
-of 1909 and 1910, and that Schreier extended the notion in 1928 to the cosets of a subgroup.
-According to de Cornulier and de la Harpe, Dehn introduced word metrics in his papers on decision
-problems of 1910 and 1911 (Section 1.A of {cite}`CornulierHarpe2016`). The textbook of Lyndon and
-Schupp adds discs to the graph, one for every relator and every vertex, and studies the complexes
-that arise in this way (Chapter III, §4 of {cite}`LyndonSchupp2001`).
+of 1909 and 1910, and that Schreier extended the notion to the cosets of a subgroup in the paper
+on the subgroups of free groups {cite:p}`Schreier1927`. In that book the generating sets are
+finite and contain the inverses of their elements. According to de Cornulier and de la Harpe, Dehn
+introduced word metrics in his papers on decision problems of 1910 and 1911 (Section 1.A of
+{cite}`CornulierHarpe2016`). The textbook of Lyndon and Schupp adds discs to the graph, in general
+one for every relator and every vertex, where discs with the same boundary, which arise from
+relators that are proper powers, are identified, and studies the complexes that arise in this way
+(Chapter III, §4 of {cite}`LyndonSchupp2001`).
 
 Serre proved {prf:ref}`thm-cayley-graph-tree` in his book on groups that act on trees (Chapter I,
 §3.2 of {cite}`Serre2003`). Gromov studied infinite groups as metric spaces in papers of 1984 and

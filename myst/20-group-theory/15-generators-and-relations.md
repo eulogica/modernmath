@@ -114,7 +114,7 @@ Let $G$ be a finitely presented group.
 1. Free groups with a finite basis and finite groups are finitely presented.
 1. Let $G$ be a finitely presented group, and let $N$ be a normal subgroup. Then $G/N$ is finitely presented if and only if $N$ is finitely normally generated in $G$.
 1. If a group $G$ has a normal subgroup $N$ such that $N$ and $G/N$ are finitely presented, then $G$ is finitely presented.
-1. The free product $G*H$ of two groups is finitely presented if and only if $G$ and $H$ are finitely presented.
+1. The free product $G*H$ of two groups ({prf:ref}`def-amalgam-hnn`) is finitely presented if and only if $G$ and $H$ are finitely presented.
 
 :::
 
@@ -137,7 +137,7 @@ Let $H$ be a subgroup of finite index in a group $G$. Then $H$ is finitely prese
 :::
 
 :::{prf:proof}
-Suppose that $G$ has a finite presentation $\langle S\mid R\rangle$ with the homomorphism $\pi$. The subgroup $L=\pi^{-1}(H)$ has finite index in $F(S)$. It is free ({prf:ref}`thm-schreier`) and finitely generated ({prf:ref}`cor-finite-index-generators`), so it has a finite basis, because every element of a finite generating set is represented by a word in finitely many elements of a given basis. Let $T$ be a finite set with $F(S)=LT$. For $r\in R$ and $g=\ell t$ with $\ell\in L$ and $t\in T$ we have $grg^{-1}=\ell(trt^{-1})\ell^{-1}$, and $trt^{-1}\in\ker\pi\subseteq L$. So $\ker\pi$ is the normal closure in $L$ of the finite set of all $trt^{-1}$ with $t\in T$ and $r\in R$. By {prf:ref}`prop-finitely-presented-permanence`(1) and (2) the group $H\cong L/\ker\pi$ is finitely presented.
+Suppose that $G$ has a finite presentation $\langle S\mid R\rangle$ with the homomorphism $\pi$. The subgroup $L=\pi^{-1}(H)$ has finite index in $F(S)$. It is free ({prf:ref}`thm-schreier`) and finitely generated ({prf:ref}`cor-finite-index-generators`), so it has a finite basis, because every element of a finite generating set is represented by a word in finitely many elements of a given basis, and no proper subset of a basis is a generating set. Let $T$ be a finite set with $F(S)=LT$. For $r\in R$ and $g=\ell t$ with $\ell\in L$ and $t\in T$ we have $grg^{-1}=\ell(trt^{-1})\ell^{-1}$, and $trt^{-1}\in\ker\pi\subseteq L$. So $\ker\pi$ is the normal closure in $L$ of the finite set of all $trt^{-1}$ with $t\in T$ and $r\in R$. By {prf:ref}`prop-finitely-presented-permanence`(1) and (2) the group $H\cong L/\ker\pi$ is finitely presented.
 
 Conversely, let $H$ be finitely presented. The intersection $N$ of all conjugates of $H$ is a normal subgroup of finite index in $G$, because $H$ has only finitely many conjugates, and each of them has finite index. By the first part $N$ is finitely presented. The finite group $G/N$ is finitely presented too, and so is $G$ by {prf:ref}`prop-finitely-presented-permanence`(3).
 :::
@@ -244,19 +244,23 @@ method of Tietze (Section 1.2 and Lemma 1 of {cite}`Hall1954`).
 Generators and relators of a subgroup can be computed by a method of Reidemeister and Schreier,
 which the book of Lyndon and Schupp presents with the case of finite index (Chapter II, §4 of
 {cite}`LyndonSchupp2001`). Schreier's paper on the subgroups of free groups appeared in 1927
-{cite:p}`Schreier1927`. The proof of {prf:ref}`prop-finitely-presented-finite-index` given here
-replaces the computation by the fact that subgroups of free groups are free. The bounds for the
-ranks are taken from the book of Ceccherini-Silberstein and D'Adderio (Section 1.5 of
-{cite}`CeccheriniSilbersteinDAdderio2021`). Druţu and Kapovich treat presentations with a view to
-geometric group theory (Sections 7.2 and 7.3 of {cite}`DrutuKapovich2018`).
+{cite:p}`Schreier1927`. The result is there that a subgroup of finite index in a finitely
+presented group is finitely presented. The proof of this given here, in
+{prf:ref}`prop-finitely-presented-finite-index`, replaces the computation by the fact that
+subgroups of free groups are free, and the converse follows from Hall's theorem on extensions. The
+bounds for the ranks are taken from the book of Ceccherini-Silberstein and D'Adderio (Section 1.5
+of {cite}`CeccheriniSilbersteinDAdderio2021`). Druţu and Kapovich treat presentations with a view
+to geometric group theory (Sections 7.2 and 7.3 of {cite}`DrutuKapovich2018`).
 
 Schur considered in 1904, in a paper on the representations of finite groups by fractional linear
 substitutions, an infinite group that is an extension of a central subgroup by a finite group, and
 showed that its commutator subgroup is finite (pp. 31–32 and 37 of {cite}`Schur1904`). Robinson's
 book gives the general theorem under his name, with a proof by means of the transfer (10.1.3 and
-10.1.4 of {cite}`Robinson1996`). It credits the characterisation of the groups with boundedly
-finite conjugacy classes to B. H. Neumann (14.5.11 of {cite}`Robinson1996`).
+10.1.4 of {cite}`Robinson1996`). It says that the commutator subgroup is finite, and the bounds in
+{prf:ref}`thm-schur-centre`(2) come from a closer look at the proof. It credits the
+characterisation of the groups with boundedly finite conjugacy classes to B. H. Neumann (14.5.11
+of {cite}`Robinson1996`).
 
 % formalisation-note
 
-Finite generation and the rank of a group are formalised in Mathlib by Riccardo Brasca and Thomas Browning, in the files `Finiteness.lean` and `Rank.lean` of the folder `GroupTheory`. Generating families and presentations are in the files `Generators.lean`, by Hang Lu Su, and `Presentation.lean`, by Hang Lu Su and Valerio Proietti, and words are in `Geometry/Group/WordProd.lean`, by Hang Lu Su. There a word is a list of pairs that consist of an index of a generator and of a Boolean value. The group with given generators and relators is in `PresentedGroup.lean`, by Michael Howes, Newell Jensen, and Osman Safa. Finitely presented groups are in `FinitelyPresentedGroup.lean`, by Riccardo Brasca, Fabrizio Barroero, Stefano Francaviglia, Francesco Milizia, Valerio Proietti, Hang Lu Su, Lawrence Wu, and Javier Gómez Zaragoza. Schreier's lemma and the bounds for the order of the commutator subgroup are in `Schreier.lean`, by Thomas Browning, and the homomorphism of {prf:ref}`thm-schur-centre` is in `Transfer.lean`, by Thomas Browning. Mathlib contains neither the second parts of {prf:ref}`prop-finitely-generated-extensions` and of the bounds in {prf:ref}`cor-finite-index-generators`, nor {prf:ref}`prop-finitely-presented-kernel` and {prf:ref}`prop-finitely-presented-finite-index`, {prf:ref}`ex-not-finitely-presented`, and {prf:ref}`cor-bfc-groups`. Of {prf:ref}`prop-finitely-presented-permanence` it contains the first part, and one direction of the second and of the fourth part.
+Finite generation and the rank of a group are formalised in Mathlib by Riccardo Brasca and Thomas Browning, in the files `Finiteness.lean` and `Rank.lean` of the folder `GroupTheory`. Generating families and presentations are in the files `Generators.lean`, by Hang Lu Su, and `Presentation.lean`, by Hang Lu Su and Valerio Proietti, and words are in `Geometry/Group/WordProd.lean`, by Hang Lu Su. There a word is a list of pairs that consist of an index of a generator and of a Boolean value. The group with given generators and relators is in `PresentedGroup.lean`, by Michael Howes, Newell Jensen, and Osman Safa. Finitely presented groups are in `FinitelyPresentedGroup.lean`, by Riccardo Brasca, Fabrizio Barroero, Stefano Francaviglia, Francesco Milizia, Valerio Proietti, Hang Lu Su, Lawrence Wu, and Javier Gómez Zaragoza. Schreier's lemma and the bounds for the order of the commutator subgroup are in `Schreier.lean`, by Thomas Browning, and the homomorphism of {prf:ref}`thm-schur-centre` is in `Transfer.lean`, by Thomas Browning. Mathlib does not contain the second part of {prf:ref}`prop-finitely-generated-extensions`, the converse and the second bound in {prf:ref}`cor-finite-index-generators`, {prf:ref}`prop-finitely-presented-kernel` and {prf:ref}`prop-finitely-presented-finite-index`, {prf:ref}`ex-not-finitely-presented`, or {prf:ref}`cor-bfc-groups`. Of {prf:ref}`prop-finitely-presented-permanence` it contains the first part, and one direction of the second and of the fourth part.

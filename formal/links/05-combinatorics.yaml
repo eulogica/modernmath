@@ -3390,3 +3390,49 @@ thm:combinatorial-nullstellensatz:
     note: >-
       The variables are indexed by a finite type.
     checked: 2026-12-24
+
+# 56 Ends of graphs (batch C1 of the import of topology and geometric group theory, issue 247)
+
+def:graph-end:
+  - decl: [SimpleGraph.ComponentCompl, SimpleGraph.ComponentCompl.hom, SimpleGraph.componentComplFunctor, "SimpleGraph.«end»"]
+    match: definition
+    note: >-
+      In Mathlib the components outside a finite set of vertices form a functor on the opposite of the
+      ordered set of the finite sets of vertices, and an end is a section of this functor.
+    checked: 2026-12-24
+
+prop:components-outside-finite-set:
+  - decl: SimpleGraph.componentCompl_nonempty_of_infinite
+    match: same
+    note: >-
+      Part (1).
+    checked: 2026-12-24
+  - decl: SimpleGraph.ComponentCompl.infinite_iff_in_all_ranges
+    match: same
+    note: >-
+      Part (2).
+    checked: 2026-12-24
+  - decl: SimpleGraph.ComponentCompl.exists_adj_boundary_pair
+    match: general
+    note: >-
+      Part (3). In Mathlib the set K need not be finite.
+    checked: 2026-12-24
+  - decl: SimpleGraph.componentCompl_finite
+    match: same
+    note: >-
+      Part (4).
+    checked: 2026-12-24
+
+cor:end-components-infinite:
+  - decl: SimpleGraph.end_componentCompl_infinite
+    match: same
+    note: >-
+      That a finite graph has no ends is an instance without a name in the same file.
+    checked: 2026-12-24
+
+thm:existence-of-ends:
+  - decl: SimpleGraph.nonempty_ends_of_infinite
+    match: partial
+    note: >-
+      The last sentence: an infinite, connected, and locally finite graph has an end.
+    checked: 2026-12-24

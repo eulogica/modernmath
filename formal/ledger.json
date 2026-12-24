@@ -83835,6 +83835,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.ComponentCompl",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean",
+  "kind": "abbrev",
+  "line": 33,
+  "labels": [
+   "def:graph-end"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.ComponentCompl.exists_adj_boundary_pair",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean",
+  "kind": "theorem",
+  "line": 141,
+  "labels": [
+   "prop:components-outside-finite-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.ComponentCompl.hom",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean",
+  "kind": "abbrev",
+  "line": 160,
+  "labels": [
+   "def:graph-end"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.ComponentCompl.infinite_iff_in_all_ranges",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean",
+  "kind": "theorem",
+  "line": 207,
+  "labels": [
+   "prop:components-outside-finite-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.Connected",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
@@ -86165,6 +86217,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.componentComplFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean",
+  "kind": "def",
+  "line": 264,
+  "labels": [
+   "def:graph-end"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.componentCompl_finite",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean",
+  "kind": "instance",
+  "line": 226,
+  "labels": [
+   "prop:components-outside-finite-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.componentCompl_nonempty_of_infinite",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean",
+  "kind": "instance",
+  "line": 78,
+  "labels": [
+   "prop:components-outside-finite-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.connected_iff_ediam_ne_top",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Diam.lean",
@@ -86562,6 +86653,19 @@
   "line": 328,
   "labels": [
    "def:graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.end_componentCompl_infinite",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Ends/Properties.lean",
+  "kind": "lemma",
+  "line": 35,
+  "labels": [
+   "cor:end-components-infinite"
   ],
   "sha256": null,
   "group": 2,
@@ -87501,6 +87605,7 @@
   "kind": "lemma",
   "line": 48,
   "labels": [
+   "thm:existence-of-ends",
    "thm:koenig-infinity-lemma"
   ],
   "sha256": null,
@@ -88024,6 +88129,19 @@
   "line": 119,
   "labels": [
    "prop:zarankiewicz-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.«end»",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean",
+  "kind": "def",
+  "line": 275,
+  "labels": [
+   "def:graph-end"
   ],
   "sha256": null,
   "group": 2,
