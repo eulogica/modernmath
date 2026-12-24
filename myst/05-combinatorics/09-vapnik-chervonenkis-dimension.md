@@ -210,7 +210,7 @@ by (1), a contradiction.
 The bound for the number of members was found independently more than once around 1970. Shelah reports in a paper on stable theories, published in 1972,
 that Perles and he proved the result and that Sauer found it later and independently (p. 254 of {cite}`Shelah1972`), and Sauer's paper appeared in the same
 year {cite:p}`Sauer1972`. Vapnik and Chervonenkis, who were interested in the uniform convergence of relative frequencies to probabilities, had published a
-slightly weaker bound in 1971. They show that a family of subsets of a set with $n$ elements shatters a set with $k$ elements if it has at least
+slightly weaker bound in 1971. They show that a family of subsets of a set with $n$ elements shatters a set with $k\leq n$ elements if it has at least
 $\sum_{i=0}^{k}\binom{n}{i}$ members (Lemma 1, p. 266 of {cite}`VapnikChervonenkis1971`). By {prf:ref}`thm-sauer-shelah` more than
 $\sum_{i=0}^{k-1}\binom{n}{i}$ members are enough. Frankl and Tokushige give the proof by down-compressions, which they call squashing, and which reduces
 the assertion to down-sets (Chapters 2 and 3 of {cite}`FranklTokushige2018`).
