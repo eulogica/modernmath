@@ -55517,6 +55517,14 @@
    "start": 140,
    "kind": "theorem"
   },
+  "TopCat.CWComplex": {
+   "file": "Mathlib/Topology/CWComplex/Abstract/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Abstract.Basic",
+   "line": 75,
+   "end": 75,
+   "start": 74,
+   "kind": "abbrev"
+  },
   "TopCat.GlueData": {
    "file": "Mathlib/Topology/Gluing.lean",
    "module": "Mathlib.Topology.Gluing",
@@ -55636,6 +55644,14 @@
    "end": 111,
    "start": 110,
    "kind": "theorem"
+  },
+  "TopCat.RelativeCWComplex": {
+   "file": "Mathlib/Topology/CWComplex/Abstract/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Abstract.Basic",
+   "line": 72,
+   "end": 72,
+   "start": 68,
+   "kind": "abbrev"
   },
   "TopologicalAbelianization": {
    "file": "Mathlib/Topology/Algebra/Group/TopologicalAbelianization.lean",
@@ -57336,6 +57352,94 @@
    "start": 327,
    "kind": "theorem"
   },
+  "Topology.CWComplex": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 139,
+   "end": 166,
+   "start": 137,
+   "kind": "class"
+  },
+  "Topology.CWComplex.OfDiscreteClosed": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 1082,
+   "end": 1114,
+   "start": 1080,
+   "kind": "def"
+  },
+  "Topology.CWComplex.OneSkeletonGraph": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Graph.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Graph",
+   "line": 34,
+   "end": 47,
+   "start": 32,
+   "kind": "def"
+  },
+  "Topology.CWComplex.OneSkeletonGraph.adj_iff": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Graph.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Graph",
+   "line": 78,
+   "end": 79,
+   "start": 77,
+   "kind": "lemma"
+  },
+  "Topology.CWComplex.OneSkeletonGraph.exists_isLoopAt_iff": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Graph.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Graph",
+   "line": 58,
+   "end": 62,
+   "start": 58,
+   "kind": "lemma"
+  },
+  "Topology.CWComplex.OneSkeletonGraph.exists_isLoopAt_iff_subsingleton": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Graph.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Graph",
+   "line": 64,
+   "end": 71,
+   "start": 64,
+   "kind": "lemma"
+  },
+  "Topology.CWComplex.OneSkeletonGraph.isLink_iff_pair": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Graph.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Graph",
+   "line": 53,
+   "end": 56,
+   "start": 53,
+   "kind": "lemma"
+  },
+  "Topology.CWComplex.Subcomplex.instCWComplex": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Subcomplex.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Subcomplex",
+   "line": 125,
+   "end": 127,
+   "start": 124,
+   "kind": "instance"
+  },
+  "Topology.CWComplex.exists_cellFrontier_one_eq": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 458,
+   "end": 467,
+   "start": 458,
+   "kind": "lemma"
+  },
+  "Topology.CWComplex.instRelCWComplex": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 169,
+   "end": 181,
+   "start": 168,
+   "kind": "instance"
+  },
+  "Topology.CWComplex.ofDiscreteTopology": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 1117,
+   "end": 1119,
+   "start": 1116,
+   "kind": "instance"
+  },
   "Topology.IsClosedEmbedding": {
    "file": "Mathlib/Topology/Defs/Induced.lean",
    "module": "Mathlib.Topology.Defs.Induced",
@@ -58953,6 +59057,374 @@
    "end": 319,
    "start": 316,
    "kind": "lemma"
+  },
+  "Topology.RelCWComplex": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 103,
+   "end": 135,
+   "start": 98,
+   "kind": "class"
+  },
+  "Topology.RelCWComplex.Finite": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Finite.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Finite",
+   "line": 62,
+   "end": 71,
+   "start": 61,
+   "kind": "class"
+  },
+  "Topology.RelCWComplex.FiniteDimensional": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Finite.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Finite",
+   "line": 45,
+   "end": 48,
+   "start": 44,
+   "kind": "class"
+  },
+  "Topology.RelCWComplex.FiniteType": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Finite.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Finite",
+   "line": 54,
+   "end": 57,
+   "start": 53,
+   "kind": "class"
+  },
+  "Topology.RelCWComplex.Subcomplex": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 663,
+   "end": 671,
+   "start": 661,
+   "kind": "structure"
+  },
+  "Topology.RelCWComplex.Subcomplex.closed": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 730,
+   "end": 730,
+   "start": 729,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.Subcomplex.closedCell_subset_of_mem": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Subcomplex.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Subcomplex",
+   "line": 37,
+   "end": 43,
+   "start": 36,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.Subcomplex.disjoint_openCell_subcomplex_of_notMem": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Subcomplex.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Subcomplex",
+   "line": 74,
+   "end": 77,
+   "start": 73,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.Subcomplex.finiteDimensional_subcomplex_of_finiteDimensional": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Subcomplex.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Subcomplex",
+   "line": 160,
+   "end": 165,
+   "start": 159,
+   "kind": "instance"
+  },
+  "Topology.RelCWComplex.Subcomplex.finiteType_subcomplex_of_finiteType": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Subcomplex.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Subcomplex",
+   "line": 153,
+   "end": 157,
+   "start": 152,
+   "kind": "instance"
+  },
+  "Topology.RelCWComplex.Subcomplex.finite_subcomplex_of_finite": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Subcomplex.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Subcomplex",
+   "line": 169,
+   "end": 171,
+   "start": 167,
+   "kind": "instance"
+  },
+  "Topology.RelCWComplex.Subcomplex.instRelCWComplex": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Subcomplex.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Subcomplex",
+   "line": 86,
+   "end": 122,
+   "start": 84,
+   "kind": "instance"
+  },
+  "Topology.RelCWComplex.Subcomplex.mk'": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 751,
+   "end": 778,
+   "start": 748,
+   "kind": "def"
+  },
+  "Topology.RelCWComplex.Subcomplex.mk''": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 792,
+   "end": 798,
+   "start": 789,
+   "kind": "def"
+  },
+  "Topology.RelCWComplex.cellFrontier": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 214,
+   "end": 215,
+   "start": 212,
+   "kind": "def"
+  },
+  "Topology.RelCWComplex.cellFrontier_one_eq": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 447,
+   "end": 456,
+   "start": 446,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.cellFrontier_subset_skeletonLT": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 929,
+   "end": 938,
+   "start": 928,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.cellFrontier_union_openCell_eq_closedCell": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 278,
+   "end": 282,
+   "start": 277,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.closed": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 368,
+   "end": 372,
+   "start": 368,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.closedCell": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 209,
+   "end": 210,
+   "start": 207,
+   "kind": "def"
+  },
+  "Topology.RelCWComplex.closedCell_zero_eq_singleton": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 396,
+   "end": 398,
+   "start": 395,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.closure_openCell_eq_closedCell": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 360,
+   "end": 366,
+   "start": 359,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.disjointBase": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 236,
+   "end": 238,
+   "start": 235,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.disjoint_interior_base_closedCell": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 1063,
+   "end": 1072,
+   "start": 1063,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.disjoint_openCell_of_ne": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 241,
+   "end": 244,
+   "start": 240,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.disjoint_skeletonLT_openCell": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 1025,
+   "end": 1034,
+   "start": 1023,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.disjoint_skeleton_openCell": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 1038,
+   "end": 1040,
+   "start": 1036,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.finiteType_mkFiniteType": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Finite.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Finite",
+   "line": 115,
+   "end": 136,
+   "start": 114,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.finite_iff_finite_cells": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Finite.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Finite",
+   "line": 363,
+   "end": 364,
+   "start": 361,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.finite_mkFinite": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Finite.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Finite",
+   "line": 242,
+   "end": 263,
+   "start": 241,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.iUnion_openCell_eq_skeleton": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 978,
+   "end": 980,
+   "start": 978,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.iUnion_skeleton_eq_complex": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 995,
+   "end": 1000,
+   "start": 994,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.isClosed_of_disjoint_openCell_or_isClosed_inter_closedCell": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 589,
+   "end": 599,
+   "start": 587,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.isClosed_of_isClosed_inter_openCell_or_isClosed_inter_closedCell": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 569,
+   "end": 585,
+   "start": 567,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.isCompact_cellFrontier": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 350,
+   "end": 352,
+   "start": 349,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.isCompact_closedCell": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 341,
+   "end": 343,
+   "start": 340,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.mkFinite": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Finite.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Finite",
+   "line": 193,
+   "end": 239,
+   "start": 189,
+   "kind": "def"
+  },
+  "Topology.RelCWComplex.mkFiniteType": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Finite.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Finite",
+   "line": 82,
+   "end": 112,
+   "start": 79,
+   "kind": "def"
+  },
+  "Topology.RelCWComplex.openCell": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 205,
+   "end": 205,
+   "start": 203,
+   "kind": "def"
+  },
+  "Topology.RelCWComplex.skeleton": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 857,
+   "end": 858,
+   "start": 855,
+   "kind": "abbrev"
+  },
+  "Topology.RelCWComplex.skeletonLT_union_iUnion_closedCell_eq_skeletonLT_succ": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 956,
+   "end": 962,
+   "start": 955,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.skeletonLT_zero_eq_base": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 868,
+   "end": 869,
+   "start": 868,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.skeleton_inter_closedCell_eq_skeleton_inter_cellFrontier": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 1056,
+   "end": 1059,
+   "start": 1054,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.skeleton_monotone": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 901,
+   "end": 902,
+   "start": 900,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.skeleton_union_iUnion_closedCell_eq_skeleton_succ": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 965,
+   "end": 967,
+   "start": 964,
+   "kind": "lemma"
+  },
+  "Topology.RelCWComplex.toCWComplex": {
+   "file": "Mathlib/Topology/CWComplex/Classical/Basic.lean",
+   "module": "Mathlib.Topology.CWComplex.Classical.Basic",
+   "line": 185,
+   "end": 195,
+   "start": 183,
+   "kind": "def"
   },
   "Topology.instIsLowerProd": {
    "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",

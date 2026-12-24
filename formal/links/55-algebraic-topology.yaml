@@ -49,6 +49,24 @@ def:n-connected-space:
       is equivalent to the category with one object and one morphism.
     checked: 2026-12-24
 
+def:cw-complex:
+  - decl: [Topology.CWComplex, Topology.RelCWComplex.skeleton, Topology.RelCWComplex.Subcomplex, Topology.RelCWComplex.Finite]
+    match: definition
+    note: >-
+      In Mathlib a CW complex is a closed subset of a topological space X, which need not be a Hausdorff
+      space, and the characteristic maps are defined on the unit balls of the maximum norm. The skeletons
+      and the subcomplexes are defined for relative CW complexes, and an absolute CW complex is one with
+      an empty base. A subcomplex is a closed set that is a union of open cells. Mathlib has no name for
+      the dimension of a CW complex.
+    checked: 2026-12-24
+
+prop:cw-basic:
+  - decl: [Topology.RelCWComplex.Subcomplex.closed, Topology.CWComplex.Subcomplex.instCWComplex]
+    match: partial
+    note: >-
+      Part (iii).
+    checked: 2026-12-24
+
 def:homotopy-in-class:
   - decl: [ContinuousMap.HomotopyWith, ContinuousMap.HomotopicWith, ContinuousMap.HomotopyRel, ContinuousMap.HomotopicRel]
     match: definition
