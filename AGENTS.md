@@ -7,7 +7,8 @@ changing anything. (CLAUDE.md and similar files should simply point here.)
 ## What this is
 
 **ModernMath**, a living, hypertextual encyclopaedia of modern mathematics,
-published at <https://modernmath.com>. Editor: LogicArtificialis. Its pages lie in
+published at <https://modernmath.com>. Its subtitle is "Mathematics Encyclopaedia"
+(`SUBTITLE` in `latex/tools/layout.py`). Editor: LogicArtificialis. Its pages lie in
 the **areas** of MSC2020 (see "Areas and parallel work" below). It currently has **two
 parallel versions of the same pages**, kept so the two toolchains can be
 compared:
@@ -732,8 +733,8 @@ way upstream").
   version, which are not MyST pages. Right after the MyST build, `myst/tools/head_tags.py`
   completes the head of every MyST page: `og:image` as a full address (the area's
   card on the pages of an area that have no picture of their own),
-  `twitter:card`, `og:url`, `og:description` (the page's `description`, otherwise the
-  subtitle of ModernMath), `<link rel="canonical">`, the home-screen icon
+  `twitter:card`, `og:url`, `og:description` (the page's `description`, otherwise
+  `DESCRIPTION` in `latex/tools/layout.py`), `<link rel="canonical">`, the home-screen icon
   `/apple-touch-icon.png` (from `images/modernmath/apple-touch-icon.png`), and a small
   script that opens links to modernmath.com in the same tab (links to other sites,
   downloads and clicks with a modifier key keep their behaviour); `myst/encyclopaedia.css`
@@ -747,7 +748,7 @@ way upstream").
   same link previews: the card of the page's area where it has one (from the source
   file of a LaTeX page or tag page, the code of a class, or the graph's area),
   otherwise the social card, and as description a tag page's "How to cite" line, the
-  page's own description or the subtitle, always in Unicode, never TeX.
+  page's own description or `DESCRIPTION`, always in Unicode, never TeX.
 * mystmd writes each formula four times (MathML and the HTML of KaTeX, in the page and again
   in the data of the theme). `myst/tools/light_pages.py`, which runs after `head_tags.py`,
   rewrites the pages of more than 2 MB so that each formula is there as MathML only, drops

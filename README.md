@@ -1,5 +1,7 @@
 # ModernMath
 
+*Mathematics Encyclopaedia*
+
 <p align="center"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="images/modernmath/art/hero-dark.jpg">
 <img src="images/modernmath/art/hero-light.jpg" width="640" alt="The emblem of ModernMath: a navy serif M entwined with a green leafy stem, in a network of blue and green nodes.">
