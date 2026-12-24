@@ -289,7 +289,8 @@ follow the book of Gilbarg and Trudinger {cite:p}`GilbargTrudinger2001`. They de
 theorem and Morrey's inequality from bounds for the potentials, and the proof given here uses the
 means over balls of halved radii instead. The results on functions of one variable are taken from
 the book of Brezis {cite:p}`Brezis2011`, and the compactness for $p>n$ is stated as in the lecture
-notes of Hunter {cite:p}`Hunter2014`.
+notes of Hunter {cite:p}`Hunter2014`. The description of the functions with bounded gradient as
+Lipschitz functions is also in the lectures of Heinonen {cite:p}`Heinonen2005`.
 
 % formalisation-note
 

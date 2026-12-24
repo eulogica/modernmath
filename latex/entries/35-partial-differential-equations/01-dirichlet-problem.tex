@@ -42,7 +42,7 @@ a_L(u,v)=\int_\Omega\bigl(A\nabla u\cdot\nabla v+(b\cdot\nabla u)\,v+cuv\bigr)\,
 
 \begin{proposition}[Boundedness and coercivity]\label{prop:elliptic-form-estimates}
 \uses{def:elliptic-form, def:quadratic-functional, def:sobolev-zero-boundary}
-\origin{\cite[Theorem~4.21]{Hunter2014}; \cite[Lemma~8.4 and (8.7), pp.~178--181]{GilbargTrudinger2001}}
+\origin{\cite[Lemma~8.4 and (8.7), pp.~178--181]{GilbargTrudinger2001}; \cite[Theorem~III.5.1 and its proof]{Showalter1994}}
 Let $L$ be as in Definition~\ref{def:elliptic-form}, with constants $\lambda$, $\Lambda$, $\beta$, and $\gamma$.
 \begin{enumerate}
 \item The form $a_L$ is bounded: $|a_L(u,v)|\le(\Lambda+\beta+\gamma)\,\|u\|_{1,2}\|v\|_{1,2}$ for all $u,v\in H^1(\Omega)$.
@@ -89,7 +89,7 @@ A function $f\in L^2(\Omega)$ defines the functional $\ell(v)=\int_\Omega fv\,dx
 
 \begin{proposition}[Test functions and classical solutions]\label{prop:weak-classical-solutions}
 \uses{def:weak-solution-dirichlet}
-\source{\cite[Section~9.5]{Brezis2011}; \cite[Section~4.2]{Hunter2014}}
+\source{\cite[Section~9.5, Examples~1 and~3]{Brezis2011}}
 Let $L$, $g$, and $\ell$ be as in Definition~\ref{def:weak-solution-dirichlet}, and let $u\in g+H^1_0(\Omega)$.
 \begin{enumerate}
 \item If $a_L(u,\varphi)=\ell(\varphi)$ for all test functions $\varphi$ on $\Omega$, then $u$ is a weak solution.
@@ -140,7 +140,7 @@ The space $H^1(\Omega)$ is a Hilbert space (Theorem~\ref{thm:sobolev-space-banac
 
 \begin{theorem}[Dirichlet's principle]\label{thm:dirichlet-principle}
 \uses{def:uniformly-elliptic, def:weak-solution-dirichlet}
-\origin{\cite[Theorem~9.21]{Brezis2011}; \cite[Theorem~5.5]{CristoferiSonner2023}}
+\origin{\cite[Theorem~9.21, Proposition~9.22, and Section~9.5, Example~3]{Brezis2011}}
 Let $\Omega$ have width at most $d$, let $A$ be uniformly elliptic on $\Omega$ with symmetric matrices $A(x)$, and let $c\ge0$ be measurable and bounded. Let $g\in H^1(\Omega)$ and $\ell\in H^{-1}(\Omega)$. The functional
 \[
 E(w)=\frac12\int_\Omega\bigl(A\nabla w\cdot\nabla w+cw^2\bigr)\,dx-\ell(w-g)
@@ -161,7 +161,7 @@ For $A$ the identity matrix, $c=0$, and $\ell=0$ the functional is the Dirichlet
 
 \begin{corollary}[Poisson equation]\label{cor:poisson-equation}
 \uses{def:weak-solution-dirichlet, def:compact-operator}
-\source{\cite[Theorem~9.21]{Brezis2011}; \cite[Theorem~4.11]{Hunter2014}}
+\source{\cite[Section~9.5, Example~3, and the proof of Theorem~9.31]{Brezis2011} (for bounded $\Omega$)}
 Let $\Omega$ have width at most $d$. For every $f\in L^2(\Omega)$ there is exactly one $u\in H^1_0(\Omega)$ with
 \[
 \int_\Omega\nabla u\cdot\nabla v\,dx=\int_\Omega fv\,dx\qquad\text{for all }v\in H^1_0(\Omega),
@@ -204,7 +204,7 @@ turned the principle into a rigorous proof of the existence of potential functio
 with the given boundary values and a finite Dirichlet integral, and he showed for the disc that such a function need not exist if the boundary values are only continuous \cite{Hadamard1906}. His example is the one on this page.
 
 In the weak form of the problem the boundary values are given by a function in $H^1(\Omega)$. Stampacchia treated in this way elliptic equations with discontinuous coefficients in 1965 \cite{Stampacchia1965}. Gilbarg and Trudinger prove that the Dirichlet problem for a uniformly elliptic operator with bounded coefficients on a bounded open set
-has a unique weak solution under a condition on the signs of the coefficients, which for the operators of this page is $c\ge0$, without the smallness condition of Theorem~\ref{thm:dirichlet-problem} on $b$ \cite{GilbargTrudinger2001}. The estimates for the bilinear forms and the existence theorem on this page follow the lecture notes of Hunter
+has a unique weak solution under a condition on the signs of the coefficients, which for the operators of this page is $c\ge0$, without the smallness condition of Theorem~\ref{thm:dirichlet-problem} on $b$ \cite{GilbargTrudinger2001}. Showalter adds a multiple of the identity to an elliptic form to make it coercive, by an estimate like the inequality of G\r{a}rding here \cite{Showalter1994}. The estimates for the bilinear forms and the existence theorem on this page follow the lecture notes of Hunter
 \cite{Hunter2014}, and Dirichlet's principle is stated as in the book of Brezis \cite{Brezis2011} and in the lecture notes of Cristoferi and Sonner \cite{CristoferiSonner2023}.
 
 % formalisation-note

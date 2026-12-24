@@ -104,7 +104,7 @@ $\|I|\nabla u|\|_p\le n\,\omega_n^{1-1/n}|\Omega|^{1/n}\|\nabla u\|_p$, and $|\O
 
 \begin{corollary}[Functions with gradient zero]\label{cor:zero-weak-gradient}
 \uses{def:weak-derivative}
-\source{see also \cite[Lemma~8.1]{Brezis2011} (for $n=1$)}
+\source{\cite[Section~9.1, Remark~7]{Brezis2011} (for functions in $W^{1,p}(\Omega)$)}
 Let $\Omega$ be connected, and let $u$ be a weakly differentiable function on $\Omega$ with $\nabla u=0$ almost everywhere. Then $u$ is equal to a constant almost everywhere on $\Omega$.
 \end{corollary}
 
@@ -157,7 +157,7 @@ $\int_{\Omega'}|m(x,r)-u(x)|\,dx\le r\|\nabla v\|_1$, which tends to $0$ as $r\t
 
 \begin{theorem}[Morrey's inequality]\label{thm:morrey-inequality}
 \uses{def:sobolev-space, def:holder-map}
-\origin{\cite[Theorem~9.12]{Brezis2011}; \cite[Theorems~3.36 and~3.37]{Hunter2014}; \cite[Theorem~7.17]{GilbargTrudinger2001}}
+\origin{\cite[Theorem~9.12 and Section~9.3, Remark~12]{Brezis2011}; \cite[Theorem~7.17]{GilbargTrudinger2001}}
 Let $n<p\le\infty$ and $\alpha=1-n/p$, with $\alpha=1$ for $p=\infty$. There is a constant $C$ that depends only on $n$ and $p$ such that the following hold. Every $u\in W^{1,p}(\Omega)$ has a continuous representative on $\Omega$, which we denote by $u$ too.
 \begin{enumerate}
 \item For $u\in W^{1,p}(\Omega)$ and all $x,y\in\Omega$ with $\overline B(x,2|x-y|)\subseteq\Omega$ we have $|u(x)-u(y)|\le C\,\|\nabla u\|_p\,|x-y|^\alpha$.
@@ -206,7 +206,7 @@ No regularity of $\Omega$ is needed here. For instance $\Omega$ can be a ball wi
 
 \begin{corollary}[Uniformly convergent subsequences]\label{cor:morrey-compact-embedding}
 \uses{def:sobolev-zero-boundary}
-\origin{\cite[Theorem~3.48]{Hunter2014}; see also \cite[Theorem~9.16]{Brezis2011}}
+\origin{\cite[Theorem~7.22]{GilbargTrudinger2001}; \cite[Theorem~9.16 and Section~9.4, Remark~20]{Brezis2011}}
 Let $\Omega$ be bounded and $n<p<\infty$. Every bounded sequence in $W^{1,p}_0(\Omega)$ has a subsequence whose continuous representatives converge uniformly on $\Omega$.
 \end{corollary}
 
@@ -222,7 +222,7 @@ For $p=\infty$ the exponent in Morrey's inequality is $1$. On convex sets the be
 
 \begin{theorem}[Bounded gradients and Lipschitz functions]\label{thm:sobolev-lipschitz}
 \uses{def:sobolev-space, def:lipschitz-map}
-\source{\cite[Theorem~3.38]{Hunter2014} (for $\Omega=\mathbb{R}^n$); \cite[Proposition~8.4]{Brezis2011} (for $n=1$)}
+\source{\cite[Proposition~9.3 and Section~9.1, Remark~7]{Brezis2011}; \cite[Theorem~4.1 and Remark~4.2]{Heinonen2005}}
 \begin{enumerate}
 \item Let $\Omega$ be convex, and let $u$ be a weakly differentiable function on $\Omega$ with $L=\|\nabla u\|_\infty<\infty$. Then $u$ is equal almost everywhere to an $L$-Lipschitz function on $\Omega$.
 \item Let $u\colon\Omega\to\mathbb{R}$ be $L$-Lipschitz, where $\Omega$ need not be convex. Then $u$ is weakly differentiable on $\Omega$, and $|\nabla u|\le L$ almost everywhere.
@@ -289,7 +289,7 @@ Theorems~\ref{thm:morrey-dirichlet-growth} and~\ref{thm:morrey-inequality} are d
 proof for $p>n$ in his lectures, published in 1959, and attributed it to Morrey \cite{Nirenberg1959}.
 
 The estimates by potentials on this page, and the Poincaré--Wirtinger inequality with its constant, follow the book of Gilbarg and Trudinger \cite{GilbargTrudinger2001}. They derive the growth theorem and Morrey's inequality from bounds for the potentials, and the proof given here uses the means over balls of halved radii instead. The results on functions of one variable are
-taken from the book of Brezis \cite{Brezis2011}, and the compactness for $p>n$ is stated as in the lecture notes of Hunter \cite{Hunter2014}.
+taken from the book of Brezis \cite{Brezis2011}, and the compactness for $p>n$ is stated as in the lecture notes of Hunter \cite{Hunter2014}. The description of the functions with bounded gradient as Lipschitz functions is also in the lectures of Heinonen \cite{Heinonen2005}.
 
 % formalisation-note
 

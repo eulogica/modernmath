@@ -34,7 +34,7 @@ The exponent $p^*$ depends on $n$. For $p=1$ it is $n/(n-1)$, and it tends to $\
 
 \begin{proposition}[Scaling]\label{prop:sobolev-scaling}
 \uses{def:sobolev-conjugate-exponent, thm:lp-spaces}
-\origin{\cite[Section~9.3, Remark~10]{Brezis2011}; \cite[Section~3.7]{Hunter2014}}
+\origin{\cite[Section~9.3, Remark~10]{Brezis2011}}
 Let $1\le p<\infty$, $1\le q\le\infty$, and suppose that there is a constant $C$ with $\|u\|_q\le C\|\nabla u\|_p$ for all test functions $u$ on $\mathbb{R}^n$. Then $1/q=1/p-1/n$. So $p\le n$, and $q=p^*$ if $p<n$.
 \end{proposition}
 
@@ -176,7 +176,7 @@ $(u_k)$ be a sequence of test functions that converges to $u$ in $W^{1,2}(\Omega
 
 \begin{corollary}[Sobolev embeddings into $L^q$]\label{cor:sobolev-embeddings}
 \uses{def:sobolev-conjugate-exponent, def:sobolev-zero-boundary, thm:gagliardo-nirenberg-sobolev}
-\origin{\cite[Corollaries~9.10 and~9.11 and Section~9.4, Remark~20]{Brezis2011}; see also \cite[Theorem~3.31]{Hunter2014}}
+\origin{\cite[Corollaries~9.10 and~9.11 and Section~9.4, Remark~20]{Brezis2011}; see also \cite[Theorem~7.10]{GilbargTrudinger2001}}
 \begin{enumerate}
 \item Let $1\le p<n$ and $p\le q\le p^*$, or let $p=n$ and $n\le q<\infty$. Then $W^{1,p}_0(\Omega)\subseteq L^q(\Omega)$, and there is a constant $C$ that depends only on $n$, $p$, and $q$ such that $\|u\|_q\le C\|u\|_{1,p}$ for all $u\in W^{1,p}_0(\Omega)$. In particular
 $W^{1,p}(\mathbb{R}^n)\subseteq L^q(\mathbb{R}^n)$.
@@ -198,7 +198,7 @@ $W^{1,p}_0(\Omega)$ (Propositions~\ref{prop:weak-derivative-properties}(3) and~\
 
 \begin{theorem}[Compact embeddings into $L^q$]\label{thm:sobolev-compact-embeddings}
 \uses{def:sobolev-conjugate-exponent, def:sobolev-zero-boundary, def:compact-operator}
-\origin{\cite[Theorem~9.16 and Section~9.4, Remark~20]{Brezis2011}; \cite[Theorem~3.45]{Hunter2014}; \cite[Theorem~7.22]{GilbargTrudinger2001}}
+\origin{\cite[Theorem~9.16 and Section~9.4, Remark~20]{Brezis2011}; \cite[Theorem~7.22]{GilbargTrudinger2001}}
 Let $\Omega$ be bounded, and let $1\le p<n$ and $1\le q<p^*$, or let $p=n$ and $1\le q<\infty$. The inclusion of $W^{1,p}_0(\Omega)$ in $L^q(\Omega)$ is a compact operator.
 \end{theorem}
 
