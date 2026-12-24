@@ -6,24 +6,57 @@
 # (LICENSE, beside this file), so that it can be proposed to Mathlib (LEAN-PLAN.md).
 name = "modernmath_formal"
 license = "Apache-2.0"
+defaultTargets = ["ModernMath", "ModernMathStatements"]
+
+# The standards of Mathlib and Tau Ceti, enforced by the build (formal/README.md, "The
+# checks of the Lean code"): Mathlib's standard set of linters, as in Tau Ceti's lakefile,
+# with every warning an error, so that a proof with `sorry` does not build. A file has at
+# most 1250 lines, the most that Tau Ceti takes in a new file; the two options of that
+# linter must be equal, or it asks each shorter file to drop an option it does not set.
+[leanOptions]
+warningAsError = true
+weak.linter.mathlibStandardSet = true
+weak.linter.unusedVariables.analyzeTactics = true
+weak.linter.style.longFile = 1250
+weak.linter.style.longFileDefValue = 1250
 
 [[require]]
 name = "mathlib"
 git = "https://github.com/leanprover-community/mathlib4"
 rev = "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52"
 
-# Tau Ceti publishes no compiled files: Lake compiles the Tau Ceti modules that the library
-# imports, with their imports. Files import individual Tau Ceti modules (its root module
-# re-exports nothing).
+# Files import individual Tau Ceti modules (its root module re-exports nothing). Tau Ceti
+# publishes the compiled files of its dated snapshots, and the commit pinned here is one:
+#     lake cache get --package=TauCeti --service=TauCetiProject-TauCeti-trusted --mappings-only
+# lets Lake download those that a build needs, from the service below. Otherwise Lake
+# compiles the modules that the library imports, with their imports.
 [[require]]
 name = "TauCeti"
 git = "https://github.com/TauCetiProject/TauCeti"
 rev = "f98bd9c3c208db35fc8f57a4d28b8c152fb83008"
 
+# Tau Ceti's cache of compiled files, the one its own lakefile names in later versions.
+[[cache_service]]
+name = "TauCetiProject-TauCeti-trusted"
+kind = "s3"
+artifactEndpoint = "https://trusted-cache.taucetiproject.org/artifacts/TauCetiProject/TauCeti"
+revisionEndpoint = "https://trusted-cache.taucetiproject.org/revisions/TauCetiProject/TauCeti"
+hasPackageScopes = false
+
 # The Lean library of ModernMath (LEAN-PLAN.md, "The Lean library"): for each entry, its
-# definitions (Defs/), the statement file read against the entry (Statements/), and the
-# proofs (Proofs/), which `lake comparator` checks against the statement file
+# definitions (Defs/) and its proofs (Proofs/), and what is meant for Mathlib
+# (ForMathlib/). `lake comparator` checks the proofs against the statement files below
 # (comparator/, and .github/workflows/certify.yml).
 [[lean_lib]]
 name = "ModernMath"
-globs = ["ModernMath.+"]
+roots = ["ModernMath.Defs", "ModernMath.Proofs", "ModernMath.ForMathlib"]
+globs = ["ModernMath.Defs.+", "ModernMath.Proofs.+", "ModernMath.ForMathlib.+"]
+
+# The statement files, read against the pages: they state each result with `sorry` in
+# place of its proof, so here, and only here, Lean does not warn of `sorry`. A library of
+# its own, since Lake sets options for a whole library.
+[[lean_lib]]
+name = "ModernMathStatements"
+roots = ["ModernMath.Statements"]
+globs = ["ModernMath.Statements.+"]
+leanOptions = { warn.sorry = false }

@@ -469,7 +469,9 @@ Lean code for every definition, and Lean code and certificates for every result,
 ModernMath's own Lean library. That code is released under the Apache License 2.0,
 Mathlib's licence (`formal/lean/LICENSE`), and is written to Mathlib's standards
 (its file header, naming conventions, style and documentation guidelines) so that
-it can be submitted to Mathlib.
+it can be submitted to Mathlib. The workflow `certify.yml` enforces them, with Tau Ceti's
+audits: run `bash formal/lean/scripts/check.sh` after changing a Lean file, and mend the
+code rather than switch off a linter (formal/README.md, "The checks of the Lean code").
 
 `formal/LEDGER.md` keeps the ledger of the Lean code by provenance and human review:
 (1) native to ModernMath, not reviewed by a person; (2) native and reviewed by a person,
