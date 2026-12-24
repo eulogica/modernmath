@@ -1925,6 +1925,70 @@
    "start": 36,
    "kind": "class"
   },
+  "Bundle.ContinuousAlternatingMap.instVectorBundle": {
+   "file": "Mathlib/Topology/VectorBundle/ContinuousAlternatingMap.lean",
+   "module": "Mathlib.Topology.VectorBundle.ContinuousAlternatingMap",
+   "line": 307,
+   "end": 308,
+   "start": 306,
+   "kind": "instance"
+  },
+  "Bundle.ContinuousAlternatingMap.vectorPrebundle": {
+   "file": "Mathlib/Topology/VectorBundle/ContinuousAlternatingMap.lean",
+   "module": "Mathlib.Topology.VectorBundle.ContinuousAlternatingMap",
+   "line": 262,
+   "end": 293,
+   "start": 258,
+   "kind": "def"
+  },
+  "Bundle.ContinuousLinearMap.topologicalSpaceTotalSpace": {
+   "file": "Mathlib/Topology/VectorBundle/Hom.lean",
+   "module": "Mathlib.Topology.VectorBundle.Hom",
+   "line": 216,
+   "end": 218,
+   "start": 214,
+   "kind": "instance"
+  },
+  "Bundle.ContinuousLinearMap.vectorBundle": {
+   "file": "Mathlib/Topology/VectorBundle/Hom.lean",
+   "module": "Mathlib.Topology.VectorBundle.Hom",
+   "line": 226,
+   "end": 228,
+   "start": 225,
+   "kind": "instance"
+  },
+  "Bundle.ContinuousLinearMap.vectorPrebundle": {
+   "file": "Mathlib/Topology/VectorBundle/Hom.lean",
+   "module": "Mathlib.Topology.VectorBundle.Hom",
+   "line": 177,
+   "end": 212,
+   "start": 173,
+   "kind": "def"
+  },
+  "Bundle.ContinuousRiemannianMetric": {
+   "file": "Mathlib/Topology/VectorBundle/Riemannian.lean",
+   "module": "Mathlib.Topology.VectorBundle.Riemannian",
+   "line": 469,
+   "end": 475,
+   "start": 463,
+   "kind": "structure"
+  },
+  "Bundle.Pretrivialization.continuousAlternatingMapCoordChange_apply": {
+   "file": "Mathlib/Topology/VectorBundle/ContinuousAlternatingMap.lean",
+   "module": "Mathlib.Topology.VectorBundle.ContinuousAlternatingMap",
+   "line": 222,
+   "end": 231,
+   "start": 222,
+   "kind": "theorem"
+  },
+  "Bundle.Pretrivialization.continuousLinearMapCoordChange_apply": {
+   "file": "Mathlib/Topology/VectorBundle/Hom.lean",
+   "module": "Mathlib.Topology.VectorBundle.Hom",
+   "line": 149,
+   "end": 160,
+   "start": 149,
+   "kind": "theorem"
+  },
   "Bundle.Pullback": {
    "file": "Mathlib/Data/Bundle.lean",
    "module": "Mathlib.Data.Bundle",
@@ -1941,6 +2005,14 @@
    "start": 137,
    "kind": "def"
   },
+  "Bundle.Trivial.vectorBundle": {
+   "file": "Mathlib/Topology/VectorBundle/Constructions.lean",
+   "module": "Mathlib.Topology.VectorBundle.Constructions",
+   "line": 56,
+   "end": 64,
+   "start": 56,
+   "kind": "instance"
+  },
   "Bundle.Trivialization": {
    "file": "Mathlib/Topology/FiberBundle/Trivialization.lean",
    "module": "Mathlib.Topology.FiberBundle.Trivialization",
@@ -1948,6 +2020,22 @@
    "end": 384,
    "start": 372,
    "kind": "structure"
+  },
+  "Bundle.Trivialization.IsLinear": {
+   "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+   "module": "Mathlib.Topology.VectorBundle.Basic",
+   "line": 166,
+   "end": 168,
+   "start": 164,
+   "kind": "class"
+  },
+  "Bundle.Trivialization.coe_coordChangeL'": {
+   "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+   "module": "Mathlib.Topology.VectorBundle.Basic",
+   "line": 300,
+   "end": 304,
+   "start": 300,
+   "kind": "theorem"
   },
   "Bundle.Trivialization.compHomeomorph": {
    "file": "Mathlib/Topology/FiberBundle/Trivialization.lean",
@@ -1965,12 +2053,28 @@
    "start": 635,
    "kind": "theorem"
   },
+  "Bundle.Trivialization.continuousLinearEquivAt": {
+   "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+   "module": "Mathlib.Topology.VectorBundle.Basic",
+   "line": 450,
+   "end": 457,
+   "start": 447,
+   "kind": "def"
+  },
   "Bundle.Trivialization.continuous_coordChange": {
    "file": "Mathlib/Topology/FiberBundle/Trivialization.lean",
    "module": "Mathlib.Topology.FiberBundle.Trivialization",
    "line": 784,
    "end": 791,
    "start": 784,
+   "kind": "theorem"
+  },
+  "Bundle.Trivialization.continuous_zeroSection": {
+   "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+   "module": "Mathlib.Topology.VectorBundle.Basic",
+   "line": 498,
+   "end": 506,
+   "start": 497,
    "kind": "theorem"
   },
   "Bundle.Trivialization.coordChange": {
@@ -1988,6 +2092,22 @@
    "end": 802,
    "start": 793,
    "kind": "def"
+  },
+  "Bundle.Trivialization.coordChangeL": {
+   "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+   "module": "Mathlib.Topology.VectorBundle.Basic",
+   "line": 271,
+   "end": 293,
+   "start": 269,
+   "kind": "def"
+  },
+  "Bundle.Trivialization.coordChangeL_prod": {
+   "file": "Mathlib/Topology/VectorBundle/Constructions.lean",
+   "module": "Mathlib.Topology.VectorBundle.Constructions",
+   "line": 113,
+   "end": 123,
+   "start": 112,
+   "kind": "theorem"
   },
   "Bundle.Trivialization.coordChange_apply_snd": {
    "file": "Mathlib/Topology/FiberBundle/Trivialization.lean",
@@ -2029,6 +2149,14 @@
    "start": 625,
    "kind": "def"
   },
+  "Bundle.Trivialization.mk_coordChangeL": {
+   "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+   "module": "Mathlib.Topology.VectorBundle.Basic",
+   "line": 317,
+   "end": 324,
+   "start": 317,
+   "kind": "theorem"
+  },
   "Bundle.Trivialization.piecewise": {
    "file": "Mathlib/Topology/FiberBundle/Trivialization.lean",
    "module": "Mathlib.Topology.FiberBundle.Trivialization",
@@ -2061,6 +2189,14 @@
    "start": 191,
    "kind": "def"
   },
+  "Bundle.Trivialization.prod.isLinear": {
+   "file": "Mathlib/Topology/VectorBundle/Constructions.lean",
+   "module": "Mathlib.Topology.VectorBundle.Constructions",
+   "line": 108,
+   "end": 110,
+   "start": 108,
+   "kind": "instance"
+  },
   "Bundle.Trivialization.pullback": {
    "file": "Mathlib/Topology/FiberBundle/Constructions.lean",
    "module": "Mathlib.Topology.FiberBundle.Constructions",
@@ -2068,6 +2204,14 @@
    "end": 341,
    "start": 302,
    "kind": "def"
+  },
+  "Bundle.Trivialization.pullback_linear": {
+   "file": "Mathlib/Topology/VectorBundle/Constructions.lean",
+   "module": "Mathlib.Topology.VectorBundle.Constructions",
+   "line": 201,
+   "end": 203,
+   "start": 201,
+   "kind": "instance"
   },
   "Bundle.Trivialization.restrOpen": {
    "file": "Mathlib/Topology/FiberBundle/Trivialization.lean",
@@ -2107,6 +2251,14 @@
    "line": 737,
    "end": 745,
    "start": 734,
+   "kind": "def"
+  },
+  "Bundle.zeroSection": {
+   "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+   "module": "Mathlib.Topology.VectorBundle.Basic",
+   "line": 354,
+   "end": 354,
+   "start": 353,
    "kind": "def"
   },
   "CStarAlgebra.nonneg_iff_eq_star_mul_self": {
@@ -6819,6 +6971,30 @@
     "Q170058"
    ]
   },
+  "Continuous.clm_apply": {
+   "file": "Mathlib/Analysis/Normed/Operator/BoundedLinearMaps.lean",
+   "module": "Mathlib.Analysis.Normed.Operator.BoundedLinearMaps",
+   "line": 471,
+   "end": 473,
+   "start": 470,
+   "kind": "theorem"
+  },
+  "Continuous.clm_bundle_apply": {
+   "file": "Mathlib/Topology/VectorBundle/Hom.lean",
+   "module": "Mathlib.Topology.VectorBundle.Hom",
+   "line": 453,
+   "end": 459,
+   "start": 450,
+   "kind": "lemma"
+  },
+  "Continuous.clm_comp": {
+   "file": "Mathlib/Analysis/Normed/Operator/BoundedLinearMaps.lean",
+   "module": "Mathlib.Analysis.Normed.Operator.BoundedLinearMaps",
+   "line": 448,
+   "end": 450,
+   "start": 447,
+   "kind": "theorem"
+  },
   "Continuous.codRestrict": {
    "file": "Mathlib/Topology/Constructions.lean",
    "module": "Mathlib.Topology.Constructions",
@@ -7018,6 +7194,14 @@
    "end": 80,
    "start": 77,
    "kind": "theorem"
+  },
+  "Continuous.inner_bundle": {
+   "file": "Mathlib/Topology/VectorBundle/Riemannian.lean",
+   "module": "Mathlib.Topology.VectorBundle.Riemannian",
+   "line": 129,
+   "end": 134,
+   "start": 127,
+   "kind": "lemma"
   },
   "Continuous.isClosedEmbedding": {
    "file": "Mathlib/Topology/Separation/Hausdorff.lean",
@@ -7251,6 +7435,14 @@
    "start": 663,
    "kind": "theorem"
   },
+  "ContinuousAt.inner_bundle": {
+   "file": "Mathlib/Topology/VectorBundle/Riemannian.lean",
+   "module": "Mathlib.Topology.VectorBundle.Riemannian",
+   "line": 112,
+   "end": 117,
+   "start": 110,
+   "kind": "lemma"
+  },
   "ContinuousAt.ne_iff_eventually_ne": {
    "file": "Mathlib/Topology/Separation/Hausdorff.lean",
    "module": "Mathlib.Topology.Separation.Hausdorff",
@@ -7290,6 +7482,14 @@
    "end": 38,
    "start": 32,
    "kind": "class"
+  },
+  "ContinuousLinearEquiv.isOpen": {
+   "file": "Mathlib/Analysis/Normed/Operator/BoundedLinearMaps.lean",
+   "module": "Mathlib.Analysis.Normed.Operator.BoundedLinearMaps",
+   "line": 543,
+   "end": 557,
+   "start": 543,
+   "kind": "theorem"
   },
   "ContinuousLinearEquiv.ofBijective": {
    "file": "Mathlib/Analysis/Normed/Operator/Banach.lean",
@@ -25355,6 +25555,14 @@
    "end": 279,
    "start": 275,
    "kind": "theorem"
+  },
+  "IsContinuousRiemannianBundle": {
+   "file": "Mathlib/Topology/VectorBundle/Riemannian.lean",
+   "module": "Mathlib.Topology.VectorBundle.Riemannian",
+   "line": 61,
+   "end": 67,
+   "start": 57,
+   "kind": "class"
   },
   "IsCorner": {
    "file": "Mathlib/Combinatorics/Additive/Corner/Defs.lean",
@@ -61261,6 +61469,126 @@
    "start": 301,
    "kind": "abbrev"
   },
+  "VectorBundle": {
+   "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+   "module": "Mathlib.Topology.VectorBundle.Basic",
+   "line": 376,
+   "end": 381,
+   "start": 372,
+   "kind": "class"
+  },
+  "VectorBundle.completeSpace": {
+   "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+   "module": "Mathlib.Topology.VectorBundle.Basic",
+   "line": 544,
+   "end": 550,
+   "start": 543,
+   "kind": "lemma"
+  },
+  "VectorBundle.continuousLinearEquivAt": {
+   "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+   "module": "Mathlib.Topology.VectorBundle.Basic",
+   "line": 539,
+   "end": 540,
+   "start": 536,
+   "kind": "def"
+  },
+  "VectorBundle.finiteDimensional": {
+   "file": "Mathlib/Topology/VectorBundle/FiniteDimensional.lean",
+   "module": "Mathlib.Topology.VectorBundle.FiniteDimensional",
+   "line": 31,
+   "end": 32,
+   "start": 31,
+   "kind": "lemma"
+  },
+  "VectorBundle.finrank_eq": {
+   "file": "Mathlib/Topology/VectorBundle/FiniteDimensional.lean",
+   "module": "Mathlib.Topology.VectorBundle.FiniteDimensional",
+   "line": 34,
+   "end": 35,
+   "start": 34,
+   "kind": "lemma"
+  },
+  "VectorBundle.prod": {
+   "file": "Mathlib/Topology/VectorBundle/Constructions.lean",
+   "module": "Mathlib.Topology.VectorBundle.Constructions",
+   "line": 144,
+   "end": 162,
+   "start": 143,
+   "kind": "instance"
+  },
+  "VectorBundle.pullback": {
+   "file": "Mathlib/Topology/VectorBundle/Constructions.lean",
+   "module": "Mathlib.Topology.VectorBundle.Constructions",
+   "line": 205,
+   "end": 217,
+   "start": 205,
+   "kind": "instance"
+  },
+  "VectorBundleCore": {
+   "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+   "module": "Mathlib.Topology.VectorBundle.Basic",
+   "line": 559,
+   "end": 568,
+   "start": 556,
+   "kind": "structure"
+  },
+  "VectorBundleCore.fiberBundle": {
+   "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+   "module": "Mathlib.Topology.VectorBundle.Basic",
+   "line": 743,
+   "end": 744,
+   "start": 743,
+   "kind": "instance"
+  },
+  "VectorBundleCore.localTriv": {
+   "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+   "module": "Mathlib.Topology.VectorBundle.Basic",
+   "line": 668,
+   "end": 669,
+   "start": 666,
+   "kind": "def"
+  },
+  "VectorBundleCore.vectorBundle": {
+   "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+   "module": "Mathlib.Topology.VectorBundle.Basic",
+   "line": 748,
+   "end": 756,
+   "start": 748,
+   "kind": "instance"
+  },
+  "VectorPrebundle": {
+   "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+   "module": "Mathlib.Topology.VectorBundle.Basic",
+   "line": 828,
+   "end": 837,
+   "start": 818,
+   "kind": "structure"
+  },
+  "VectorPrebundle.toFiberBundle": {
+   "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+   "module": "Mathlib.Topology.VectorBundle.Basic",
+   "line": 922,
+   "end": 923,
+   "start": 919,
+   "kind": "def"
+  },
+  "VectorPrebundle.toVectorBundle": {
+   "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+   "module": "Mathlib.Topology.VectorBundle.Basic",
+   "line": 932,
+   "end": 946,
+   "start": 926,
+   "kind": "theorem"
+  },
+  "VectorPrebundle.totalSpaceTopology": {
+   "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+   "module": "Mathlib.Topology.VectorBundle.Basic",
+   "line": 886,
+   "end": 887,
+   "start": 884,
+   "kind": "def"
+  },
   "WeakBilin": {
    "file": "Mathlib/Topology/Algebra/Module/Spaces/WeakBilin.lean",
    "module": "Mathlib.Topology.Algebra.Module.Spaces.WeakBilin",
@@ -64528,6 +64856,14 @@
    "start": 138,
    "kind": "lemma"
   },
+  "contDiffAt_map_inverse": {
+   "file": "Mathlib/Analysis/Calculus/ContDiff/Operations.lean",
+   "module": "Mathlib.Analysis.Calculus.ContDiff.Operations",
+   "line": 851,
+   "end": 866,
+   "start": 848,
+   "kind": "theorem"
+  },
   "continuousAt_const": {
    "file": "Mathlib/Topology/Continuous.lean",
    "module": "Mathlib.Topology.Continuous",
@@ -64542,6 +64878,14 @@
    "line": 63,
    "end": 64,
    "start": 63,
+   "kind": "theorem"
+  },
+  "continuousAt_hom_bundle": {
+   "file": "Mathlib/Topology/VectorBundle/Hom.lean",
+   "module": "Mathlib.Topology.VectorBundle.Hom",
+   "line": 297,
+   "end": 304,
+   "start": 297,
    "kind": "theorem"
   },
   "continuousAt_id": {
@@ -64686,6 +65030,14 @@
    "line": 862,
    "end": 863,
    "start": 861,
+   "kind": "theorem"
+  },
+  "continuous_clm_apply": {
+   "file": "Mathlib/Analysis/Normed/Module/FiniteDimension.lean",
+   "module": "Mathlib.Analysis.Normed.Module.FiniteDimension",
+   "line": 537,
+   "end": 539,
+   "start": 537,
    "kind": "theorem"
   },
   "continuous_coinduced_dom": {
@@ -65782,6 +66134,38 @@
    "end": 144,
    "start": 142,
    "kind": "theorem"
+  },
+  "eventually_norm_symmL_trivializationAt_comp_self_lt": {
+   "file": "Mathlib/Topology/VectorBundle/Riemannian.lean",
+   "module": "Mathlib.Topology.VectorBundle.Riemannian",
+   "line": 244,
+   "end": 325,
+   "start": 242,
+   "kind": "lemma"
+  },
+  "eventually_norm_symmL_trivializationAt_lt": {
+   "file": "Mathlib/Topology/VectorBundle/Riemannian.lean",
+   "module": "Mathlib.Topology.VectorBundle.Riemannian",
+   "line": 329,
+   "end": 345,
+   "start": 327,
+   "kind": "lemma"
+  },
+  "eventually_norm_symmL_trivializationAt_self_comp_lt": {
+   "file": "Mathlib/Topology/VectorBundle/Riemannian.lean",
+   "module": "Mathlib.Topology.VectorBundle.Riemannian",
+   "line": 140,
+   "end": 221,
+   "start": 138,
+   "kind": "lemma"
+  },
+  "eventually_norm_trivializationAt_lt": {
+   "file": "Mathlib/Topology/VectorBundle/Riemannian.lean",
+   "module": "Mathlib.Topology.VectorBundle.Riemannian",
+   "line": 224,
+   "end": 240,
+   "start": 223,
+   "kind": "lemma"
   },
   "eventually_residual": {
    "file": "Mathlib/Topology/Baire/Lemmas.lean",
