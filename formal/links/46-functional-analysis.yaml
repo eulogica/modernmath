@@ -2993,7 +2993,7 @@ cor:rellich-boundary-values:
       (2) and (3) are not stated.
     checked: 2026-12-24
 
-# 101 The unitary group of a C*-algebra
+# 103 The unitary group of a C*-algebra
 
 def:unitary-group-cstar:
   - decl: unitary
@@ -3073,7 +3073,7 @@ thm:unitary-group-component:
       Items (2) and (3) are not stated.
     checked: 2026-12-24
 
-# 102 Normal elements and commutation
+# 104 Normal elements and commutation
 
 cor:fuglede-putnam-cstar:
   - decl: [SemiconjBy.star_right, IsStarNormal.commute_star_right, IsStarNormal.commute_star_left]
@@ -3099,7 +3099,7 @@ prop:normality-exponentials:
       The statement is the same as here.
     checked: 2026-12-24
 
-# 103 Projections and extreme points of the unit ball
+# 105 Projections and extreme points of the unit ball
 
 def:projection-cstar:
   - decl: [IsStarProjection, IsStarOrtho]
@@ -3134,7 +3134,7 @@ thm:extreme-positive-ball:
       The algebra need not have a unit.
     checked: 2026-12-24
 
-# 104 Hilbert C*-modules
+# 106 Hilbert C*-modules
 
 def:hilbert-module:
   - decl: [CStarModule, CStarModule.norm_sq_eq]
@@ -3178,7 +3178,7 @@ prop:hilbert-module-sums:
       which is weaker than the bound in (1). Infinite direct sums, in (2), are not treated.
     checked: 2026-12-24
 
-# 105 Matrices over a C*-algebra
+# 107 Matrices over a C*-algebra
 
 def:matrices-over-cstar-algebra:
   - decl: [CStarMatrix, CStarMatrix.toCLM, CStarMatrix.toCLM_apply_eq_sum]
@@ -3207,7 +3207,7 @@ prop:matrix-homomorphisms:
       (3) are not stated.
     checked: 2026-12-24
 
-# 106 Positive linear maps
+# 108 Positive linear maps
 
 lem:four-positive-elements:
   - decl: CStarAlgebra.exists_sum_four_nonneg
