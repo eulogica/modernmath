@@ -1,19 +1,30 @@
 ---
-description: "Linear and multilinear algebra; matrix theory, the area 15-XX of MSC2020 in ModernMath: its sub-areas and subjects, and the folders and files of Mathlib on them."
+description: "Linear algebra: linear independence, bases, and the dimension of vector spaces, finite or infinite, with the rank–nullity theorem."
 ---
 
 (sec-about-linear-algebra)=
 # Linear and multilinear algebra; matrix theory
 
-This area of [ModernMath](#sec-modernmath) is the area 15-XX of MSC2020, the
-Mathematics Subject Classification. Permanent tags assigned in this area begin
-with P.
+This area of [ModernMath](#sec-modernmath) is the area 15-XX of MSC2020, the Mathematics Subject
+Classification. Its pages treat vector spaces over a field and the linear maps between them.
+Permanent tags assigned in this area begin with P.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/15-XX/) shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed at the foot of the page.
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on the
+[front page](#sec-modernmath) shows these groups, and the [tree of
+ModernMath](https://modernmath.com/msc/15-XX/) shows the area with its sub-areas and subjects.
+*15Axx Basic linear algebra* treats [linear independence, bases, the dimension of a vector space,
+and the rank–nullity theorem](#sec-bases-and-dimension).
+
+Vector spaces may have infinite dimension, and the area uses Zorn's lemma, on the page on
+[ordinals](#sec-ordinals), and the arithmetic of [infinite cardinals](#sec-cardinal-arithmetic).
+The linearly independent subsets of a set of vectors are the independent sets of a
+[matroid](#sec-matroids). Vector spaces with a norm, and bases with infinite sums, are in the area
+[Functional analysis](#sec-about-functional-analysis), with [normed spaces](#sec-normed-spaces)
+and [Schauder bases](#sec-schauder-bases).
+
+**Conventions.** Vector spaces are over an arbitrary field, usually written $K$, which is
+commutative. A basis is a set of vectors, not a sequence, and the dimension of a vector space is a
+cardinal.
 
 ```{toctree}
 :maxdepth: 1
@@ -21,6 +32,17 @@ subjects are listed at the foot of the page.
 
 [0-9]*
 ```
+
+% history
+
+Dorier's account of the origins of linear algebra finds much of the theory of linear dependence
+and dimension in Grassmann's *Ausdehnungslehre* of 1844 and 1862, and the first axiomatic
+definition of a vector space in Peano's book of 1888 (pp. 244–248 of {cite}`Dorier1995`). Hamel
+used in 1905 a basis of the real numbers over the rational numbers {cite:p}`Hamel1905`, and Löwig
+proved in 1934 that all bases of a vector space have the same cardinality when they are infinite
+{cite:p}`Loewig1934Dimension`. The histories of the pages give the details.
+
+The pages follow the books of Lang {cite:p}`Lang2002` and Axler {cite:p}`Axler2015`.
 
 % formalisation-note
 

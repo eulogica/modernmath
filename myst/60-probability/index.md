@@ -1,19 +1,30 @@
 ---
-description: "Probability theory and stochastic processes, the area 60-XX of MSC2020 in ModernMath: its sub-areas and subjects, and the folders and files of Mathlib on them."
+description: "Probability theory: probability spaces, random variables and their distributions, conditional probability, independence, and zero-one laws."
 ---
 
 (sec-about-probability)=
 # Probability theory and stochastic processes
 
-This area of [ModernMath](#sec-modernmath) is the area 60-XX of MSC2020, the
-Mathematics Subject Classification. Permanent tags assigned in this area begin
-with Y.
+This area of [ModernMath](#sec-modernmath) is the area 60-XX of MSC2020, the Mathematics Subject
+Classification. Its pages treat probability spaces, random variables, and independence. Permanent
+tags assigned in this area begin with Y.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/60-XX/) shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed at the foot of the page.
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on the
+[front page](#sec-modernmath) shows these groups, and the [tree of
+ModernMath](https://modernmath.com/msc/60-XX/) shows the area with its sub-areas and subjects.
+*60Axx Foundations of probability theory* treats [probability spaces, distributions, conditional
+probability, independence, the Borel–Cantelli lemma, and Kolmogorov's zero-one
+law](#sec-probability-spaces-and-independence).
+
+The area rests on the area [Measure and integration](#sec-about-measure-and-integration), and in
+particular on the page on [measures and their extension](#sec-measures-and-extension). Probability
+measures with only the values zero and one are treated on the page on [standard Borel
+spaces](#sec-standard-borel).
+
+**Conventions.** A probability space is written $(\Omega,\mathcal{F},P)$. Random variables are
+measurable maps, with values in $\mathbb{R}$ if nothing else is said, and a family of events or
+random variables is independent if all its finite subfamilies satisfy the product formula, not
+only the pairs.
 
 ```{toctree}
 :maxdepth: 1
@@ -21,6 +32,17 @@ subjects are listed at the foot of the page.
 
 [0-9]*
 ```
+
+% history
+
+The foundations of the theory in terms of measures are those of Kolmogorov's book of 1933
+{cite:p}`Kolmogorov1950`, and Shafer and Vovk describe the works from which they came
+{cite:p}`ShaferVovk2006`. Among the older results treated in the area are the theorem of Bayes's
+essay of 1763 {cite:p}`Bayes1763` and that of Borel, of 1909, on infinite sequences of independent
+trials {cite:p}`Borel1909`. The histories of the pages give the details.
+
+The pages follow the books of Billingsley {cite:p}`Billingsley1995`, Williams
+{cite:p}`Williams1991`, and Kallenberg {cite:p}`Kallenberg2021`.
 
 % formalisation-note
 
