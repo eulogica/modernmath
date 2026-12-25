@@ -268,7 +268,8 @@ plane to the half-space is called the Poincaré extension (Section 36.2 of {cite
 
 The page follows Voight's book, which writes the points of the half-space as quaternions. The formula for the action, its transitivity, and its kernel are there
 (Section 36.2.1, Lemma 36.2.4, and Theorem 36.2.11 of {cite}`Voight2021`), and so are the stabiliser of $j$, the description of the group of isometries, and the classification of the matrices by their fixed points
-(Sections 36.2.5 and 36.2.18 and Theorem 36.2.14 of {cite}`Voight2021`). The formula for the displacement of $j$ is obtained there through the ball model (equation (36.3.15) of {cite}`Voight2021`). That a subgroup is
+(Sections 36.2.5 and 36.2.18 and Theorem 36.2.14 of {cite}`Voight2021`). The formula for the displacement of $j$ is there in the discussion of the symmetric space model, where it follows from the formula for the distance
+(equation (36.3.15) of {cite}`Voight2021`). That a subgroup is
 discrete if and only if it acts properly discontinuously is there for subgroups of $\operatorname{PSL}_2(\mathbb{C})$ (Theorem 36.4.1 of {cite}`Voight2021`). The characterisation of proper maps used in the proof of
 {prf:ref}`thm-sl2c-proper-action` is in Bourbaki's book (Chapter I, §10, no. 3, Proposition 7 of {cite}`Bourbaki1989`).
 

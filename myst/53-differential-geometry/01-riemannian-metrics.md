@@ -513,8 +513,7 @@ systematically by means of tensor analysis, and they defined parallel translatio
 The definitions and results of the page are those of Petersen's book, which treats Riemannian manifolds
 (Sections 2.2, 2.4, 3.1, 5.3, and 5.6 of {cite}`Petersen2016`); Lang proves the existence and the uniqueness of the Levi-Civita
 connection on manifolds modelled on Hilbert spaces (Chapter VIII, Theorem 4.1 of {cite}`Lang1999`). The proof of {prf:ref}`thm-riemannian-distance` is that of Bridson and Haefliger
-(Proposition I.3.18 of {cite}`BridsonHaefliger1999`), for whom a Riemannian metric is only continuous (p. 39 of {cite}`BridsonHaefliger1999`). Metrics on open subsets of $\mathbb{R}^n$, with their lengths, distances,
-volumes, and isometries, are the starting point of the survey of hyperbolic geometry by Cannon, Floyd, Kenyon, and Parry
+(Proposition I.3.18 of {cite}`BridsonHaefliger1999`), for whom a Riemannian metric is only continuous (p. 39 of {cite}`BridsonHaefliger1999`). The survey of hyperbolic geometry by Cannon, Floyd, Kenyon, and Parry recalls Riemannian metrics on $\mathbb{R}^n$, with lengths, distances, and the volume element, before it turns to the models
 (Section 6 of {cite}`CannonFloydKenyonParry1997`). The sign of the curvature tensor varies in the literature; the
 one used here agrees with Petersen (Section 3.1.1 of {cite}`Petersen2016`), and it makes the sectional curvature of a sphere positive.
 
