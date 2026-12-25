@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 9620 | 579 | 0 | 10199 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 9630 | 586 | 0 | 10216 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -1160,6 +1160,7 @@ group.
 | `ContinuousLinearMap.instCompleteSpace` | Mathlib | instance | `Mathlib/Topology/Algebra/Module/Spaces/ContinuousLinearMap.lean`, line 180 | `prop:bh-cstar-algebra`, `prop:operator-space-complete` | Mathlib |  |
 | `ContinuousLinearMap.instLoewnerPartialOrder` | Mathlib | instance | `Mathlib/Analysis/InnerProductSpace/Positive.lean`, line 472 | `def:positive-operator` | Mathlib |  |
 | `ContinuousLinearMap.instStarOrderedRing` | Mathlib | instance | `Mathlib/Analysis/InnerProductSpace/StarOrder.lean`, line 81 | `prop:positive-spectrum` | Mathlib |  |
+| `ContinuousLinearMap.integrable_comp` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/L1Space/Integrable.lean`, line 1222 | `prop:bochner-integral-properties` | Mathlib |  |
 | `ContinuousLinearMap.integral_comp_comm` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Bochner/ContinuousLinearMap.lean`, line 74 | `prop:bochner-integral-properties` | Mathlib |  |
 | `ContinuousLinearMap.isClosed_range_iff_antilipschitz_of_injective` | Mathlib | lemma | `Mathlib/Analysis/Normed/Operator/Banach.lean`, line 407 | `prop:closed-range-bounded-below` | Mathlib |  |
 | `ContinuousLinearMap.isFredholm_tfae` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/Fredholm/Basic.lean`, line 343 | `thm:fredholm-characterisations` | Mathlib |  |
@@ -3871,6 +3872,7 @@ group.
 | `IsUltrametricDist.isClopen_closedBall` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Ultra/Basic.lean`, line 163 | `prop:ultrametric-balls` | Mathlib |  |
 | `IsUltrametricDist.isClopen_sphere` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Ultra/Basic.lean`, line 173 | `prop:ultrametric-balls` | Mathlib |  |
 | `IsUltrametricDist.subtype` | Mathlib | instance | `Mathlib/Topology/MetricSpace/Ultra/Basic.lean`, line 74 | `prop:ultrametric-products` | Mathlib |  |
+| `IsUnifLocDoublingMeasure.ae_tendsto_average` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/DensityTheorem.lean`, line 159 | `thm:bochner-lebesgue-points` | Mathlib |  |
 | `IsUnifLocDoublingMeasure.ae_tendsto_average_norm_sub` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/DensityTheorem.lean`, line 150 | `thm:bochner-lebesgue-points` | Mathlib |  |
 | `IsUniformAddGroup` | Mathlib | class | `Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean`, line 204 | `def:uniform-group` | Mathlib |  |
 | `IsUniformEmbedding` | Mathlib | structure | `Mathlib/Topology/UniformSpace/Defs.lean`, line 742 | `def:uniform-embedding` | Mathlib |  |
@@ -4592,7 +4594,10 @@ group.
 | `MeasureTheory.Measure.sigmaFinite_haarMeasure` | Mathlib | instance | `Mathlib/MeasureTheory/Measure/Haar/Basic.lean`, line 565 | `thm:haar` | Mathlib |  |
 | `MeasureTheory.MemLp` | Mathlib | def | `Mathlib/MeasureTheory/Function/LpSeminorm/Defs.lean`, line 168 | `def:bochner-lp` | Mathlib |  |
 | `MeasureTheory.SimpleFunc` | Mathlib | structure | `Mathlib/MeasureTheory/Function/SimpleFunc.lean`, line 47 | `def:strongly-measurable` | Mathlib |  |
+| `MeasureTheory.SimpleFunc.edist_approxOn_le` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/SimpleFuncDense.lean`, line 172 | `thm:pettis-measurability` | Mathlib |  |
 | `MeasureTheory.SimpleFunc.integral` | Mathlib | def | `Mathlib/MeasureTheory/Integral/Bochner/L1.lean`, line 193 | `def:bochner-integral` | Mathlib |  |
+| `MeasureTheory.SimpleFunc.norm_approxOn_zero_le` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/SimpleFuncDenseLp.lean`, line 86 | `thm:pettis-measurability` | Mathlib |  |
+| `MeasureTheory.SimpleFunc.tendsto_approxOn` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/SimpleFuncDense.lean`, line 154 | `thm:pettis-measurability` | Mathlib |  |
 | `MeasureTheory.StronglyMeasurable` | Mathlib | def | `Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean`, line 65 | `def:strongly-measurable` | Mathlib |  |
 | `MeasureTheory.TendstoInMeasure.exists_seq_tendsto_ae` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/ConvergenceInMeasure.lean`, line 270 | `thm:bochner-lp` | Mathlib |  |
 | `MeasureTheory.ae_eq_zero_of_forall_setIntegral_eq_of_sigmaFinite` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/AEEqOfIntegral.lean`, line 257 | `prop:bochner-integral-properties` | Mathlib |  |
@@ -4601,9 +4606,11 @@ group.
 | `MeasureTheory.eLpNorm` | Mathlib | def | `Mathlib/MeasureTheory/Function/LpSeminorm/Defs.lean`, line 97 | `def:bochner-lp` | Mathlib |  |
 | `MeasureTheory.eLpNorm_le_eLpNorm_fderiv_of_eq` | Mathlib | theorem | `Mathlib/Analysis/FunctionalSpaces/SobolevInequality.lean`, line 602 | `thm:gagliardo-nirenberg-sobolev` | Mathlib |  |
 | `MeasureTheory.eLpNorm_le_eLpNorm_fderiv_one` | Mathlib | theorem | `Mathlib/Analysis/FunctionalSpaces/SobolevInequality.lean`, line 440 | `thm:gagliardo-nirenberg-sobolev` | Mathlib |  |
+| `MeasureTheory.eLpNorm_le_eNorm_mul_eLpNorm_mul_eLpNorm` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/Holder.lean`, line 44 | `thm:bochner-lp` | Mathlib |  |
 | `MeasureTheory.embeddingReal` | Mathlib | def | `Mathlib/MeasureTheory/Constructions/Polish/EmbeddingReal.lean`, line 67 | `cor:standard-borel-real` | Mathlib |  |
 | `MeasureTheory.exists_measurableEmbedding_real` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/EmbeddingReal.lean`, line 61 | `cor:standard-borel-real` | Mathlib |  |
 | `MeasureTheory.exists_subset_real_measurableEquiv` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/EmbeddingReal.lean`, line 46 | `cor:standard-borel-real` | Mathlib |  |
+| `MeasureTheory.hasFiniteIntegral_of_dominated_convergence` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/L1Space/HasFiniteIntegral.lean`, line 413 | `prop:bochner-integral-properties` | Mathlib |  |
 | `MeasureTheory.hasSum_integral_iUnion` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Bochner/Set.lean`, line 321 | `prop:bochner-integral-properties` | Mathlib |  |
 | `MeasureTheory.integrable_norm_iff` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/L1Space/Integrable.lean`, line 638 | `thm:bochner-integrability` | Mathlib |  |
 | `MeasureTheory.integral` | Mathlib | def | `Mathlib/MeasureTheory/Integral/Bochner/Basic.lean`, line 157 | `def:bochner-integral` | Mathlib |  |
@@ -4621,7 +4628,9 @@ group.
 | `MeasureTheory.measureReal_biUnion_eq_sum_powerset` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Bochner/Set.lean`, line 245 | `thm:inclusion-exclusion-integral` | Mathlib |  |
 | `MeasureTheory.measure_univ_of_isMulLeftInvariant` | Mathlib | theorem | `Mathlib/MeasureTheory/Group/Measure.lean`, line 674 | `thm:haar-integral` | Mathlib |  |
 | `MeasureTheory.norm_integral_le_integral_norm` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Bochner/Basic.lean`, line 981 | `thm:bochner-integrability` | Mathlib |  |
+| `MeasureTheory.tendstoInMeasure_of_tendsto_Lp` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/ConvergenceInMeasure.lean`, line 458 | `thm:bochner-lp` | Mathlib |  |
 | `MeasureTheory.tendsto_integral_of_dominated_convergence` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/DominatedConvergence.lean`, line 58 | `prop:bochner-integral-properties` | Mathlib |  |
+| `MeasureTheory.tendsto_lintegral_norm_of_dominated_convergence` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/L1Space/HasFiniteIntegral.lean`, line 429 | `prop:bochner-integral-properties` | Mathlib |  |
 | `MemHolder` | Mathlib | def | `Mathlib/Topology/MetricSpace/HolderNorm.lean`, line 62 | `def:holder-map` | Mathlib |  |
 | `MemHolder.add` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/HolderNorm.lean`, line 270 | `prop:holder-seminorm` | Mathlib |  |
 | `MemHolder.holderWith` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/HolderNorm.lean`, line 224 | `prop:holder-seminorm` | Mathlib |  |
@@ -8162,6 +8171,7 @@ group.
 | `VectorPrebundle.toFiberBundle` | Mathlib | def | `Mathlib/Topology/VectorBundle/Basic.lean`, line 922 | `thm:vector-bundle-from-trivialisations` | Mathlib |  |
 | `VectorPrebundle.toVectorBundle` | Mathlib | theorem | `Mathlib/Topology/VectorBundle/Basic.lean`, line 932 | `thm:vector-bundle-from-trivialisations` | Mathlib |  |
 | `VectorPrebundle.totalSpaceTopology` | Mathlib | def | `Mathlib/Topology/VectorBundle/Basic.lean`, line 886 | `thm:vector-bundle-from-trivialisations` | Mathlib |  |
+| `VitaliFamily.ae_tendsto_average` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/Differentiation.lean`, line 867 | `thm:bochner-lebesgue-points` | Mathlib |  |
 | `VitaliFamily.ae_tendsto_average_norm_sub` | Mathlib | theorem | `Mathlib/MeasureTheory/Covering/Differentiation.lean`, line 849 | `thm:bochner-lebesgue-points` | Mathlib |  |
 | `VonNeumannAlgebra` | Mathlib | structure | `Mathlib/Analysis/VonNeumannAlgebra/Basic.lean`, line 70 | `def:von-neumann-algebra` | Mathlib |  |
 | `VonNeumannAlgebra.IsIdempotentElem.mem_iff` | Mathlib | theorem | `Mathlib/Analysis/VonNeumannAlgebra/Basic.lean`, line 148 | `prop:projections-commutant` | Mathlib |  |
@@ -9829,7 +9839,6 @@ group.
 | `LinearPMap.integral_mem_domain` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Integral/Bochner/LinearPMap.lean`, line 96 | `thm:bochner-closed-operators` | Tau Ceti |  |
 | `LinearPMap.integral_mem_graph` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Integral/Bochner/LinearPMap.lean`, line 79 | `thm:bochner-closed-operators` | Tau Ceti |  |
 | `LipschitzWith.isLipschitzDomainWith_normalEpigraph` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Epigraph.lean`, line 43 | `ex:lipschitz-domains` | Tau Ceti |  |
-| `LocallyLipschitz.ae_differentiableAt_of_hasRNP` | Tau Ceti | theorem | `TauCeti/MeasureTheory/VectorMeasure/RadonNikodymProperty/AbsolutelyContinuousCurve.lean`, line 168 | `ex:lipschitz-no-weak-derivative` | Tau Ceti |  |
 | `MeasurableSet.exists_nat_bool_injection_of_not_countable` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/Perfect.lean`, line 51 | `thm:perfect-set-borel` | Tau Ceti |  |
 | `MeasurableSet.mk_eq_continuum_of_not_countable` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/Perfect.lean`, line 63 | `thm:perfect-set-borel` | Tau Ceti |  |
 | `MeasurableSet.vaughtTransform` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/VaughtTransform.lean`, line 153 | `thm:vaught` | Tau Ceti |  |
@@ -9904,6 +9913,7 @@ group.
 | `StrongDual.bipolar_eq_closedAbsConvexHull` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/Bipolar.lean`, line 101 | `thm:bipolar` | Tau Ceti |  |
 | `TauCeti.CalkinAlgebra.isUnit_mk_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Fredholm/Calkin.lean`, line 52 | `thm:fredholm-characterisations` | Tau Ceti |  |
 | `TauCeti.EvolutionSpace` | Tau Ceti | abbrev | `TauCeti/Analysis/Sobolev/EvolutionSpace/Basic.lean`, line 74 | `def:energy-space` | Tau Ceti |  |
+| `TauCeti.EvolutionSpace.forall_exists_continuousOn_ae_eq_iff` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Parabolic/InitialValue.lean`, line 97 | `thm:energy-space` | Tau Ceti |  |
 | `TauCeti.EvolutionSpace.integral_timeDeriv_value_eq_sub` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/EvolutionSpace/IntegrationByParts.lean`, line 63 | `thm:energy-space` | Tau Ceti |  |
 | `TauCeti.EvolutionSpace.norm_sq_eq_norm_value_sq_add_norm_timeDeriv_sq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/EvolutionSpace/Basic.lean`, line 234 | `def:energy-space` | Tau Ceti |  |
 | `TauCeti.EvolutionSpace.norm_sq_sub_norm_sq_eq_integral` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/EvolutionSpace/Basic.lean`, line 363 | `thm:energy-space` | Tau Ceti |  |
@@ -9911,6 +9921,8 @@ group.
 | `TauCeti.EvolutionSpace.toContinuousMap` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/EvolutionSpace/Basic.lean`, line 330 | `thm:energy-space` | Tau Ceti |  |
 | `TauCeti.EvolutionSpace.value` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/EvolutionSpace/Basic.lean`, line 95 | `def:energy-space` | Tau Ceti |  |
 | `TauCeti.EvolutionSpace.value_ae_eq_toContinuousMap` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/EvolutionSpace/Basic.lean`, line 338 | `thm:energy-space` | Tau Ceti |  |
+| `TauCeti.Examples.AubinLions.not_exists_tendsto_eLpNorm_sin_mul_smul_sub` | Tau Ceti | theorem | `TauCeti/Examples/Analysis/Sobolev/AubinLions.lean`, line 194 | `ex:aubin-lions-hypotheses` | Tau Ceti |  |
+| `TauCeti.Examples.AubinLions.not_exists_tendsto_eLpNorm_value_translate_sub` | Tau Ceti | theorem | `TauCeti/Examples/Analysis/Sobolev/AubinLions.lean`, line 247 | `ex:aubin-lions-hypotheses` | Tau Ceti |  |
 | `TauCeti.FractionalSobolev` | Tau Ceti | abbrev | `TauCeti/Analysis/Sobolev/Fractional/Basic.lean`, line 287 | `def:fractional-sobolev-space` | Tau Ceti |  |
 | `TauCeti.FractionalSobolev.mem_range_toLp_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Fractional/Basic.lean`, line 354 | `def:fractional-sobolev-space` | Tau Ceti |  |
 | `TauCeti.FractionalSobolev.norm_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Fractional/Basic.lean`, line 364 | `def:fractional-sobolev-space` | Tau Ceti |  |
@@ -9943,6 +9955,7 @@ group.
 | `TauCeti.HasWeakLineDerivOn` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/WeakDeriv/Basic.lean`, line 280 | `def:weak-derivative`, `def:weak-time-derivative` | Tau Ceti |  |
 | `TauCeti.HasWeakLineDerivOn.ae_hasDerivAt` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Interval.lean`, line 463 | `thm:weak-time-derivative-primitive` | Tau Ceti |  |
 | `TauCeti.HasWeakLineDerivOn.ae_restrict_comp_add_sub_eq_intervalIntegral` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Translation/DifferenceQuotient.lean`, line 141 | `lem:weak-derivative-increments` | Tau Ceti |  |
+| `TauCeti.HasWeakLineDerivOn.clm_comp` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Basic.lean`, line 639 | `thm:weak-time-derivative-primitive` | Tau Ceti |  |
 | `TauCeti.HasWeakLineDerivOn.eLpNorm_inv_smul_comp_add_smul_sub_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Translation/DifferenceQuotient.lean`, line 244 | `thm:difference-quotient-bound` | Tau Ceti |  |
 | `TauCeti.HasWeakLineDerivOn.eLpNorm_restrict_comp_add_sub_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Translation/DifferenceQuotient.lean`, line 192 | `cor:sobolev-translation-criterion`, `thm:difference-quotient-bound` | Tau Ceti |  |
 | `TauCeti.HasWeakLineDerivOn.exists_continuousOn_ae_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Interval.lean`, line 327 | `thm:weak-time-derivative-primitive` | Tau Ceti |  |
@@ -10027,6 +10040,7 @@ group.
 | `TauCeti.W1p.continuousOn_preciseRepresentative` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/InteriorMorrey.lean`, line 211 | `thm:morrey-inequality` | Tau Ceti |  |
 | `TauCeti.W1p.denseRange_restrictL_ofTestFunctionₗ_normalHalfSpace` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Trace/Extension.lean`, line 291 | `thm:half-space-trace` | Tau Ceti |  |
 | `TauCeti.W1p.denseRange_restrictL_ofTestFunctionₗ_top_of_isLipschitzDomain` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Trace/Intrinsic.lean`, line 268 | `cor:density-smooth-functions-lipschitz` | Tau Ceti |  |
+| `TauCeti.W1p.dense_contDiff_representatives_Ioo` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/Interval/Density.lean`, line 120 | `prop:smooth-approximation-time` | Tau Ceti |  |
 | `TauCeti.W1p.differenceQuotient` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/W1p/DifferenceQuotient.lean`, line 86 | `def:difference-quotient` | Tau Ceti |  |
 | `TauCeti.W1p.differenceQuotient_mem_w1p0Submodule` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/DifferenceQuotient.lean`, line 375 | `lem:tangential-difference-quotients` | Tau Ceti |  |
 | `TauCeti.W1p.dist_preciseRepresentative_le_of_setIntegral_norm_gradient_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/DirichletGrowth.lean`, line 132 | `thm:morrey-dirichlet-growth` | Tau Ceti |  |
@@ -10134,6 +10148,7 @@ group.
 | `TauCeti.W1p0.sobolevEmbeddingL` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/Embedding.lean`, line 676 | `thm:gagliardo-nirenberg-sobolev` | Tau Ceti |  |
 | `TauCeti.W1p0.value_extendByZeroL_ae` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/Extension.lean`, line 390 | `prop:sobolev-zero-boundary` | Tau Ceti |  |
 | `TauCeti.WeakDerivStep` | Tau Ceti | abbrev | `TauCeti/Analysis/Sobolev/GraphStep/Basic.lean`, line 232 | `def:weak-time-derivative` | Tau Ceti |  |
+| `TauCeti.WeakDerivStep.isCompactOperator_restrictBaseL_compLpL` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/GraphStep/AubinLions.lean`, line 299 | `thm:aubin-lions` | Tau Ceti |  |
 | `TauCeti.Wkp` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/Wkp/Basic.lean`, line 171 | `def:sobolev-space-higher-order` | Tau Ceti |  |
 | `TauCeti.Wkp.IsChangeOfVariables` | Tau Ceti | structure | `TauCeti/Analysis/Sobolev/Wkp/ChangeOfVariables.lean`, line 125 | `prop:sobolev-change-of-variables` | Tau Ceti |  |
 | `TauCeti.Wkp.compLEquiv` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/Wkp/ChangeOfVariables.lean`, line 1179 | `prop:sobolev-change-of-variables` | Tau Ceti |  |
@@ -10247,11 +10262,13 @@ group.
 | `TauCeti.hasBoundedSublevelsOn_iff_seq` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/BoundedSublevels.lean`, line 310 | `prop:coercive-criteria` | Tau Ceti |  |
 | `TauCeti.hasBoundedSublevelsOn_iff_tendsto` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/BoundedSublevels.lean`, line 60 | `prop:coercive-criteria` | Tau Ceti |  |
 | `TauCeti.hasBoundedSublevelsOn_norm_pow` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/BoundedSublevels.lean`, line 350 | `ex:coercive` | Tau Ceti |  |
+| `TauCeti.hasRNP_iff_forall_locallyLipschitz_ae_differentiableAt` | Tau Ceti | theorem | `TauCeti/MeasureTheory/VectorMeasure/RadonNikodymProperty/LipschitzCurve.lean`, line 202 | `ex:lipschitz-no-weak-derivative` | Tau Ceti |  |
 | `TauCeti.hasWeakFDerivOn_logLogInterior` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Local/LogLogExample.lean`, line 317 | `ex:log-log-sobolev` | Tau Ceti |  |
 | `TauCeti.hasWeakFDerivOn_of_tendsto_lintegral_enorm_sub` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Limit.lean`, line 89 | `prop:weak-derivative-properties` | Tau Ceti |  |
 | `TauCeti.hasWeakIteratedLineDerivOn_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Iterated.lean`, line 138 | `def:weak-derivative-higher-order` | Tau Ceti |  |
 | `TauCeti.hasWeakLineDerivOn_Ioo_iff_exists_ae_eq_add_intervalIntegral` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Interval.lean`, line 287 | `thm:weak-time-derivative-primitive` | Tau Ceti |  |
 | `TauCeti.hasWeakLineDerivOn_iff_lineDerivOp_toTemperedDistribution_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/TemperedDistribution.lean`, line 140 | `thm:fourier-tempered` | Tau Ceti |  |
+| `TauCeti.hasWeakLineDerivOn_of_forall_clm_comp` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Coordinates.lean`, line 90 | `thm:energy-space`, `thm:weak-time-derivative-primitive` | Tau Ceti |  |
 | `TauCeti.hasWeakLineDerivOn_of_tendsto_inner_toLp` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/WeakLimit.lean`, line 89 | `prop:sobolev-weak-limits` | Tau Ceti |  |
 | `TauCeti.hasWeakLineDerivOn_of_tendsto_lintegral_enorm_sub` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Limit.lean`, line 49 | `prop:higher-weak-derivative-properties` | Tau Ceti |  |
 | `TauCeti.instSeparatingDualOfLocallyConvexSpace` | Tau Ceti | instance | `TauCeti/Analysis/LocallyConvex/Separation.lean`, line 63 | `cor:separating-dual` | Tau Ceti |  |

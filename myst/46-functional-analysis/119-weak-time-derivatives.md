@@ -233,7 +233,9 @@ Arendt and Kreuter define the spaces $W^{1,p}(\Omega,X)$ of functions on an open
 $\Omega\subseteq\mathbb{R}^d$ with values in a Banach space $X$ and study which maps between
 Banach spaces act on them {cite:p}`ArendtKreuter2018`. They speak of distributional derivatives,
 because the term “weak derivative” could be confused with differentiability for the weak topology
-of $X$. Among their results is a characterisation of the Radon–Nikodým property: for
+of $X$. The formula of integration by parts, for a primitive with values in a Banach space and a
+complex-valued primitive, is already in the paper of Bochner of 1933 {cite:p}`Bochner1933`. Among
+the results of Arendt and Kreuter is a characterisation of the Radon–Nikodým property: for
 $1<p\le\infty$ the boundedness of the difference quotients characterises the functions in
 $W^{1,p}(\Omega,X)$ if and only if $X$ has this property.
 
@@ -246,4 +248,4 @@ $V\subset H\subset V^*$ and the name pivot space for $H$ {cite:p}`Brezis2011`.
 
 % formalisation-note
 
-The results are formalised in Tau Ceti by the Tau Ceti contributors: weak derivatives and primitives in the folder `WeakDeriv` of `TauCeti/Analysis/Sobolev`, the space $\mathcal{W}(a,b;V)$ in the folder `EvolutionSpace` there, and Gelfand triples in the folder `TauCeti/Analysis/InnerProductSpace`. There a Gelfand triple is given by a bounded operator $V\to H$, which need not be injective or have a dense range except where this is needed. The density of the smooth functions with compact support is formalised for functions on the whole space, in the folder `GraphStep`, but not for intervals or for two different spaces.
+The results are formalised in Tau Ceti by the Tau Ceti contributors: weak derivatives and primitives in the folder `WeakDeriv` of `TauCeti/Analysis/Sobolev`, the space $\mathcal{W}(a,b;V)$ in the folder `EvolutionSpace` there, and Gelfand triples in the folder `TauCeti/Analysis/InnerProductSpace`. There a Gelfand triple is given by a bounded operator $V\to H$, which need not be injective or have a dense range except where this is needed. The density of the smooth functions with compact support is formalised for functions on the whole space, in the folder `GraphStep`, but for functions with values in a Banach space not for intervals, and not for two different spaces.

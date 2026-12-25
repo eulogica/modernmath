@@ -176,13 +176,14 @@ We choose such subsequences successively for $m=1,2,\dots$, each one a subsequen
 
 Hanche-Olsen and Holden report that Aubin proved a theorem of this kind in 1963, and that the
 first proof of the inequality of {prf:ref}`lem-compact-inclusion-inequality` is in a book of J.-L.
-Lions of 1961 {cite:p}`HancheOlsenHolden2024`. Some authors call the inequality Ehrling's lemma.
-Hanche-Olsen and Holden find in the paper of Ehrling of 1954 similar estimates for the norms of
-concrete Sobolev spaces, whose inclusions are not compact, and conclude that the name does not
-seem justified. According to Chen, Jüngel, and Liu the theorem of 1963 was the first result on the
-compact embedding of spaces of functions with values in a Banach space
-{cite:p}`ChenJungelLiu2014`. Dubinski\u{\i} extended it in 1965 to nonlinear sets in the place of
-the space $X_0$, and Barrett and Süli later corrected an oversight in his theorem.
+Lions of 1961 {cite:p}`HancheOlsenHolden2024`. Brezis states the inequality as a lemma of J.-L.
+Lions {cite:p}`Brezis2011`. Some authors call it Ehrling's lemma. Hanche-Olsen and Holden find in
+the paper of Ehrling of 1954 similar estimates for the norms of concrete Sobolev spaces that do
+not have the properties required in the lemma, and conclude that the name does not seem justified.
+According to Chen, Jüngel, and Liu the theorem of 1963 was the first result on the compact
+embedding of spaces of functions with values in a Banach space {cite:p}`ChenJungelLiu2014`.
+Dubinski\u{\i} extended it in 1965 to nonlinear sets in the place of the space $X_0$, and Barrett
+and Süli later corrected an oversight in his theorem.
 
 Chen, Jüngel, and Liu write that Simon removed unnecessary assumptions on the spaces, and they
 attribute to him the condition on the increments in time in the place of the bound for the
@@ -191,9 +192,12 @@ the compact subsets of $L^p(a,b;X)$ at least to Aubin and Simon, and they prove 
 functions on $\mathbb{R}^d$ in the same way as the Kolmogorov–Riesz theorem
 {cite:p}`HancheOlsenHolden2024`.
 
-Arendt, Dier, Laasri, and Ouhabaz use the theorem for the triple $V\subset H\subset V^*$ to solve
-quasilinear equations with a fixed point theorem {cite:p}`ArendtDierLaasriOuhabaz2014`.
+Arendt, Dier, Laasri, and Ouhabaz use the theorem for the triple $V\subset H\subset V^*$ on the
+way to the solution of a quasilinear heat equation, which they obtain from Schauder's fixed point
+theorem {cite:p}`ArendtDierLaasriOuhabaz2014`. Arendt and Kreuter prove a version for functions of
+several variables on a bounded open set with a Lipschitz boundary, after a theorem of Amann for
+sets with a smooth boundary {cite:p}`ArendtKreuter2018`.
 
 % formalisation-note
 
-The inequality for compact inclusions is formalised in Tau Ceti by the Tau Ceti contributors, in the folder `TauCeti/Analysis/Normed/Operator/Compact`, and the Aubin–Lions lemma in the folder `TauCeti/Analysis/Sobolev/AubinLions`. There the statements are about sequences, the inclusions are arbitrary bounded operators of which the first is compact and the second is injective, and the derivatives are bounded in $L^r$ with $r>1$.
+The inequality for compact inclusions is formalised in Tau Ceti by the Tau Ceti contributors, in the folder `TauCeti/Analysis/Normed/Operator/Compact`, and the Aubin–Lions lemma in the folder `TauCeti/Analysis/Sobolev/AubinLions`. There the statements are about sequences, the inclusions are arbitrary bounded operators of which the first is compact and the second is injective, and the derivatives are bounded in $L^r$ with $r>1$. The case $X=X_1$ is also formalised for $1\le p\le\infty$ as the compactness of an operator, in the folder `GraphStep` of `TauCeti/Analysis/Sobolev`.

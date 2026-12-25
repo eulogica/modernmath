@@ -29,7 +29,7 @@ For $X=\mathbb{R}$ this is the weak derivative of Definition~\ref{def:weak-deriv
 
 \begin{theorem}[Weak derivatives and primitives]\label{thm:weak-time-derivative-primitive}
 \uses{def:weak-time-derivative, def:weak-derivative, def:bochner-lp}
-\origin{\cite[Proposition~2.4]{ArendtKreuter2018} (the equivalence of (a) and (b) for functions in $L^p$, and the differentiability almost everywhere, without proof); \cite[Proposition~6.1]{ArendtDierLaasriOuhabaz2014} (the equivalence of (a) and (b) for $p=2$ and Hilbert spaces, without proof)}
+\origin{\cite[Proposition~2.4]{ArendtKreuter2018} (the equivalence of (a) and (b) for functions in $L^p$, and the differentiability almost everywhere, without proof); \cite[Proposition~6.1]{ArendtDierLaasriOuhabaz2014} (the equivalence of (a) and (b), and the continuous function, for $p=2$ and Hilbert spaces, without proof); see also \cite[Section~5, IV and V, pp.~270--272]{Bochner1933} (integration by parts for primitives, and the differentiation of a primitive)}
 Let $u,g\in L^1(a,b;X)$, and let $D\subseteq X^*$ separate the points of $X$. The following are equivalent:
 \begin{enumerate}
 \item[(a)] $g$ is the weak derivative of $u$;
@@ -64,7 +64,7 @@ From now on a function $u\in L^1(a,b;X)$ with a weak derivative $u'\in L^1(a,b;X
 
 \begin{proposition}[Estimates and completeness]\label{prop:vector-sobolev-interval}
 \uses{def:weak-time-derivative}
-\source{\cite[Section~2]{ArendtKreuter2018} (item (3), without proof)}
+\source{\cite[Section~2]{ArendtKreuter2018} (the completeness in item (3), without proof)}
 \begin{enumerate}
 \item Let $1\le r\le\infty$, and let $u\in L^1(a,b;X)$ have a weak derivative $u'\in L^r(a,b;X)$. For $s,t\in[a,b]$ we have
 \[
@@ -128,6 +128,7 @@ A Lipschitz function on an interval with values in $\mathbb{R}$ has a bounded we
 
 \begin{example}[A Lipschitz function without a weak derivative]\label{ex:lipschitz-no-weak-derivative}
 \uses{thm:weak-time-derivative-primitive, def:rnp, thm:sobolev-one-variable, def:sobolev-zero-boundary}
+\origin{\cite[Example~5.1(i)]{ArendtKreuter2018} (with values in $L^r(0,1)$)}
 \source{\cite[Section~2]{ArendtKreuter2018} (the characterisation of the Radon--Nikod\'ym property, without proof)}
 Let $X=L^1(0,1)$ and $u(t)=1_{(0,t)}$ for $t\in(0,1)$. Then $\|u(t)-u(s)\|_1=|t-s|$, so $u$ is a Lipschitz function. It has no weak derivative. Otherwise let $0<a<b<1$. By Theorem~\ref{thm:weak-time-derivative-primitive}, applied to $u$ on $(a,b)$, there is $t\in(a,b)$ at which $u$ is differentiable. For small $h>0$ let $d_h=\frac1h(u(t+h)-u(t))$. This function is $\frac1h$ on $[t,t+h)$ and $0$ elsewhere, so $d_h-d_{h/2}$ is $-\frac1h$ on $[t,t+\frac h2)$ and $\frac1h$ on $[t+\frac h2,t+h)$. Hence $\|d_h-d_{h/2}\|_1=1$ for all small $h$, and $d_h$ does not converge as $h\to0$.
 
@@ -149,7 +150,7 @@ If one regards $H$ as a subspace of $V^*$ through $j$, one writes $V\subset H\su
 
 \begin{proposition}[Properties of Gelfand triples]\label{prop:gelfand-triple}
 \uses{def:gelfand-triple}
-\origin{\cite[Section~5.2, Remark~3, p.~136]{Brezis2011} (without proof)}
+\origin{\cite[Section~5.2, Remark~3, p.~136]{Brezis2011} (without proof, and with the inequality $\|j\|\le C$ in item (1))}
 Let $V$ and $H$ be as in Definition~\ref{def:gelfand-triple}, and let $C$ be the smallest number with $|v|_H\le C\|v\|_V$ for all $v\in V$.
 \begin{enumerate}
 \item The operator $j\colon H\to V^*$ is injective and bounded, with $\|j\|=C$. So $H\subset V^*$ is a continuous inclusion.
@@ -235,10 +236,10 @@ By item (4) the condition $u(a)=u_0$ with $u_0\in H$ makes sense for functions $
 
 \history
 
-Arendt and Kreuter define the spaces $W^{1,p}(\Omega,X)$ of functions on an open set $\Omega\subseteq\mathbb{R}^d$ with values in a Banach space $X$ and study which maps between Banach spaces act on them \cite{ArendtKreuter2018}. They speak of distributional derivatives, because the term ``weak derivative'' could be confused with differentiability for the weak topology of $X$. Among their results is a characterisation of the Radon--Nikod\'ym property: for $1<p\le\infty$ the boundedness of the difference quotients characterises the functions in $W^{1,p}(\Omega,X)$ if and only if $X$ has this property.
+Arendt and Kreuter define the spaces $W^{1,p}(\Omega,X)$ of functions on an open set $\Omega\subseteq\mathbb{R}^d$ with values in a Banach space $X$ and study which maps between Banach spaces act on them \cite{ArendtKreuter2018}. They speak of distributional derivatives, because the term ``weak derivative'' could be confused with differentiability for the weak topology of $X$. The formula of integration by parts, for a primitive with values in a Banach space and a complex-valued primitive, is already in the paper of Bochner of 1933 \cite{Bochner1933}. Among the results of Arendt and Kreuter is a characterisation of the Radon--Nikod\'ym property: for $1<p\le\infty$ the boundedness of the difference quotients characterises the functions in $W^{1,p}(\Omega,X)$ if and only if $X$ has this property.
 
 Arendt, Dier, Laasri, and Ouhabaz attribute the continuity in $H$ of the functions in $L^2(0,T;V)$ with a derivative in $L^2(0,T;V^*)$ to J.-L. Lions \cite{ArendtDierLaasriOuhabaz2014}. They use it to give a meaning to the initial condition in his theorem on the existence and uniqueness of the solution of $u'+A(t)u=f$, $u(0)=u_0$, with $f\in L^2(0,T;V^*)$ and $u_0\in H$. Brezis states this theorem of Lions for a bilinear form that depends on the time, and describes the triple $V\subset H\subset V^*$ and the name pivot space for $H$ \cite{Brezis2011}.
 
 % formalisation-note
 
-The results are formalised in Tau Ceti by the Tau Ceti contributors: weak derivatives and primitives in the folder \texttt{WeakDeriv} of \texttt{TauCeti/Analysis/Sobolev}, the space $\mathcal{W}(a,b;V)$ in the folder \texttt{EvolutionSpace} there, and Gelfand triples in the folder \texttt{TauCeti/Analysis/InnerProductSpace}. There a Gelfand triple is given by a bounded operator $V\to H$, which need not be injective or have a dense range except where this is needed. The density of the smooth functions with compact support is formalised for functions on the whole space, in the folder \texttt{GraphStep}, but not for intervals or for two different spaces.
+The results are formalised in Tau Ceti by the Tau Ceti contributors: weak derivatives and primitives in the folder \texttt{WeakDeriv} of \texttt{TauCeti/Analysis/Sobolev}, the space $\mathcal{W}(a,b;V)$ in the folder \texttt{EvolutionSpace} there, and Gelfand triples in the folder \texttt{TauCeti/Analysis/InnerProductSpace}. There a Gelfand triple is given by a bounded operator $V\to H$, which need not be injective or have a dense range except where this is needed. The density of the smooth functions with compact support is formalised for functions on the whole space, in the folder \texttt{GraphStep}, but for functions with values in a Banach space not for intervals, and not for two different spaces.

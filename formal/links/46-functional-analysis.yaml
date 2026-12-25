@@ -4494,10 +4494,17 @@ thm:pettis-measurability:
     match: partial
     note: >-
       The first two are the equivalence of (a) and (b), for any measure and
-      also for complex Banach spaces. The next two are the implication from
-      (c) to (a) for functionals that separate the points of a separable
+      also for complex Banach spaces. The next two are the equivalence of (a)
+      and (c) for functionals that separate the points of a separable
       subspace. The last one gives simple functions with ‖gₖ‖ ≤ ‖f‖. The
       inequality for ‖gₖ − f‖ is not stated there.
+    checked: 2026-12-25
+  - decl: [MeasureTheory.SimpleFunc.tendsto_approxOn, MeasureTheory.SimpleFunc.norm_approxOn_zero_le, MeasureTheory.SimpleFunc.edist_approxOn_le]
+    match: partial
+    note: >-
+      Simple functions that converge to f, with ‖gₖ‖ ≤ 2‖f‖ and ‖gₖ − f‖ ≤
+      ‖f‖, for a measurable function f with values in the closure of a
+      separable set that contains 0.
     checked: 2026-12-25
 
 prop:strongly-measurable-operations:
@@ -4536,12 +4543,12 @@ thm:bochner-integrability:
     checked: 2026-12-25
 
 prop:bochner-integral-properties:
-  - decl: [ContinuousLinearMap.integral_comp_comm, MeasureTheory.tendsto_integral_of_dominated_convergence, Convex.set_average_mem, MeasureTheory.hasSum_integral_iUnion, MeasureTheory.ae_eq_zero_of_forall_setIntegral_eq_of_sigmaFinite]
-    match: same
+  - decl: [ContinuousLinearMap.integrable_comp, ContinuousLinearMap.integral_comp_comm, MeasureTheory.hasFiniteIntegral_of_dominated_convergence, MeasureTheory.tendsto_lintegral_norm_of_dominated_convergence, MeasureTheory.tendsto_integral_of_dominated_convergence, Convex.set_average_mem, MeasureTheory.hasSum_integral_iUnion, MeasureTheory.ae_eq_zero_of_forall_setIntegral_eq_of_sigmaFinite]
+    match: partial
     note: >-
-      Items (1) to (5), in this order. The convergence of the integrals of ‖fₖ
-      − h‖ in item (2) is
-      MeasureTheory.tendsto_lintegral_norm_of_dominated_convergence.
+      The first two are item (1), the next three item (2), and the last three
+      items (3), (4), and (5). The uniqueness in item (1) and the absolute
+      convergence of the series in item (4) are not part of these statements.
     checked: 2026-12-25
 
 thm:bochner-closed-operators:
@@ -4561,14 +4568,14 @@ def:bochner-lp:
     checked: 2026-12-25
 
 thm:bochner-lp:
-  - decl: [MeasureTheory.Lp.instCompleteSpace, MeasureTheory.TendstoInMeasure.exists_seq_tendsto_ae, MeasureTheory.Lp.simpleFunc.denseRange, MeasureTheory.Lp.dense_hasCompactSupport_contDiff, ContinuousLinearMap.memLp_of_bilin, MeasureTheory.L2.innerProductSpace]
+  - decl: [MeasureTheory.Lp.instCompleteSpace, MeasureTheory.tendstoInMeasure_of_tendsto_Lp, MeasureTheory.TendstoInMeasure.exists_seq_tendsto_ae, MeasureTheory.Lp.simpleFunc.denseRange, MeasureTheory.Lp.dense_hasCompactSupport_contDiff, ContinuousLinearMap.memLp_of_bilin, MeasureTheory.eLpNorm_le_eNorm_mul_eLpNorm_mul_eLpNorm, MeasureTheory.L2.innerProductSpace]
     match: partial
     note: >-
-      The first two are item (1), and the next two are the density of the
-      simple functions and, on a space of finite dimension, of the smooth
-      functions with compact support, in item (2). The fifth one is that the
-      pairing in item (3) is integrable, for any continuous bilinear map. The
-      last one is item (4).
+      The first three are item (1). The next two are the density of the simple
+      functions and, on a whole space of finite dimension, of the smooth
+      functions with compact support and values in X. The statement of item
+      (2) for a general set 𝒟 is not there. The sixth and the seventh one are
+      item (3), for any continuous bilinear map. The last one is item (4).
     checked: 2026-12-25
   - decl: [MeasureTheory.Lp.curryEquiv, MeasureTheory.Lp.ae_ae_curryₗᵢ_apply]
     source: tauceti
@@ -4591,16 +4598,20 @@ prop:bochner-mollification:
     match: partial
     note: >-
       The inequality for the norms in item (1) for p < ∞, and the convergence
-      of the mollified functions in item (2).
+      of the mollified functions in item (2), for normalised bump functions in
+      the place of the functions ϱ_ε.
     checked: 2026-12-25
 
 thm:bochner-lebesgue-points:
-  - decl: [VitaliFamily.ae_tendsto_average_norm_sub, IsUnifLocDoublingMeasure.ae_tendsto_average_norm_sub, Besicovitch.vitaliFamily]
-    match: general
+  - decl: [VitaliFamily.ae_tendsto_average_norm_sub, VitaliFamily.ae_tendsto_average, Besicovitch.vitaliFamily, IsUnifLocDoublingMeasure.ae_tendsto_average_norm_sub, IsUnifLocDoublingMeasure.ae_tendsto_average]
+    match: partial
     note: >-
-      The first one is the theorem for any Vitali family. The balls about a
-      point form such a family by the last one. The second one is for balls in
-      a space with a doubling measure, whose centres need not be the point x.
+      The first two are the two limits for any Vitali family, and the closed
+      balls about a point form such a family by the third one. The last two
+      are for closed balls in a space with a doubling measure, whose centres
+      need not be the point x. In all of them f is locally integrable on the
+      whole space. For an open set Ω one can apply them to the functions that
+      are f on a compact subset of Ω and 0 outside.
     checked: 2026-12-25
 
 def:weak-time-derivative:
@@ -4611,17 +4622,23 @@ def:weak-time-derivative:
       The first one is the weak derivative of a function on an open set of a
       normed space in a direction, here ℝ and 1. The second one is the space
       of the functions in Lᵖ with a weak derivative in Lᵖ, as a closed
-      subspace of a product.
+      subspace of a product. It is W¹ᵖ(a,b;X) if the bounded operator in its
+      definition is the identity, and its norm is √(‖u‖² + ‖u′‖²), which is
+      equivalent to the norm of the page.
     checked: 2026-12-25
 
 thm:weak-time-derivative-primitive:
-  - decl: [TauCeti.hasWeakLineDerivOn_Ioo_iff_exists_ae_eq_add_intervalIntegral, TauCeti.HasWeakLineDerivOn.exists_continuousOn_ae_eq, TauCeti.HasWeakLineDerivOn.integral_eq_sub, TauCeti.HasWeakLineDerivOn.ae_hasDerivAt]
+  - decl: [TauCeti.hasWeakLineDerivOn_Ioo_iff_exists_ae_eq_add_intervalIntegral, TauCeti.HasWeakLineDerivOn.exists_continuousOn_ae_eq, TauCeti.HasWeakLineDerivOn.integral_eq_sub, TauCeti.HasWeakLineDerivOn.ae_hasDerivAt, TauCeti.HasWeakLineDerivOn.clm_comp, TauCeti.hasWeakLineDerivOn_of_forall_clm_comp]
     source: tauceti
     match: partial
     note: >-
-      The first one is the equivalence of (a) and (b). The others are the
-      continuous representative, the formula for its increments, and the
-      differentiability almost everywhere. Item (c) is not stated there.
+      The first one is the equivalence of (a) and (b), with a point of the
+      open interval in the place of a. The next three are the continuous
+      representative, the formula for its increments, and the
+      differentiability almost everywhere. The last two give the equivalence
+      with (c), for any family of bounded operators that separates the points
+      and functions u and g that are locally integrable. The uniqueness of the
+      continuous function is not stated there.
     checked: 2026-12-25
 
 prop:vector-sobolev-interval:
@@ -4631,7 +4648,8 @@ prop:vector-sobolev-interval:
     note: >-
       Items (1) and (2). The completeness of the space in item (3) is an
       instance without a name in
-      TauCeti/Analysis/Sobolev/GraphStep/Basic.lean.
+      TauCeti/Analysis/Sobolev/GraphStep/Basic.lean. The inclusion in
+      C([a,b];X) in item (3) is not part of these statements.
     checked: 2026-12-25
 
 prop:smooth-approximation-time:
@@ -4642,15 +4660,22 @@ prop:smooth-approximation-time:
       The case of the whole space instead of an interval, with X₀ = X₁ and p =
       q, for functions of several variables.
     checked: 2026-12-25
+  - decl: [TauCeti.W1p.dense_contDiff_representatives_Ioo]
+    source: tauceti
+    match: partial
+    note: >-
+      The last claim for real-valued functions. The approximating functions
+      are smooth on ℝ, and a compact support is not asked for.
+    checked: 2026-12-25
 
 ex:lipschitz-no-weak-derivative:
-  - decl: [LocallyLipschitz.ae_differentiableAt_of_hasRNP]
+  - decl: [TauCeti.hasRNP_iff_forall_locallyLipschitz_ae_differentiableAt]
     source: tauceti
-    match: related
+    match: partial
     note: >-
-      A Lipschitz function of one real variable with values in a space with
-      the Radon–Nikodým property is differentiable almost everywhere. The
-      example of the page is not stated there.
+      The characterisation of the Radon–Nikodým property in the last sentence,
+      with locally Lipschitz functions on ℝ. The function of the example is
+      not there.
     checked: 2026-12-25
 
 def:gelfand-triple:
@@ -4680,14 +4705,18 @@ def:energy-space:
     checked: 2026-12-25
 
 thm:energy-space:
-  - decl: [TauCeti.EvolutionSpace.toContinuousMap, TauCeti.EvolutionSpace.value_ae_eq_toContinuousMap, TauCeti.HasWeakLineDerivOn.norm_sq_le_of_gelfandDual, TauCeti.EvolutionSpace.integral_timeDeriv_value_eq_sub, TauCeti.EvolutionSpace.norm_sq_sub_norm_sq_eq_integral]
+  - decl: [TauCeti.EvolutionSpace.toContinuousMap, TauCeti.EvolutionSpace.value_ae_eq_toContinuousMap, TauCeti.HasWeakLineDerivOn.norm_sq_le_of_gelfandDual, TauCeti.EvolutionSpace.integral_timeDeriv_value_eq_sub, TauCeti.EvolutionSpace.norm_sq_sub_norm_sq_eq_integral, TauCeti.hasWeakLineDerivOn_of_forall_clm_comp, TauCeti.EvolutionSpace.forall_exists_continuousOn_ae_eq_iff]
     source: tauceti
     match: partial
     note: >-
-      The first three are item (4), and the last two are item (5). The
-      completeness in item (1) is an instance without a name in the same
-      folder. That the elements need not be continuous with values in V is
-      EvolutionSpace.not_exists_continuousWithinAt_ae_eq.
+      The first three are item (4), and the next two are item (5). The sixth
+      one, for the operators of evaluation at the elements of V, gives the
+      sufficiency in item (2). The last one says that all elements are
+      continuous with values in V only if V = H, for a Gelfand triple of
+      Hilbert spaces, which is the remark after the theorem. The completeness
+      in item (1) is an instance without a name in
+      TauCeti/Analysis/Sobolev/EvolutionSpace/Basic.lean. The inner product in
+      item (1) and the density in item (3) are not part of these statements.
     checked: 2026-12-25
 
 lem:compact-inclusion-inequality:
@@ -4705,10 +4734,10 @@ thm:compactness-bochner-lp:
     source: tauceti
     match: related
     note: >-
-      The analogous criterion for functions on a normed space of finite
-      dimension with values in a space of finite dimension. There condition
-      (i) is replaced by a bound for the norms, and a condition at infinity is
-      added.
+      That the conditions are sufficient, in the analogous criterion for
+      functions on a normed space of finite dimension with values in a space
+      of finite dimension. There condition (i) is replaced by a bound for the
+      norms, and a condition at infinity is added.
     checked: 2026-12-25
 
 thm:aubin-lions:
@@ -4722,14 +4751,22 @@ thm:aubin-lions:
       values in X is not part of it. The first inclusion is replaced by a
       compact operator and the second one by an injective bounded operator.
     checked: 2026-12-25
+  - decl: [TauCeti.WeakDerivStep.isCompactOperator_restrictBaseL_compLpL]
+    source: tauceti
+    match: partial
+    note: >-
+      The compactness in Lᵖ for X = X₁ and derivatives that are bounded in Lᵖ,
+      for 1 ≤ p ≤ ∞, as a statement on a compact operator.
+    checked: 2026-12-25
 
 cor:aubin-lions-gelfand:
   - decl: [IsCompactOperator.exists_subseq_tendsto_eLpNorm_of_hasWeakLineDerivOn_gelfandDual]
     source: tauceti
     match: partial
     note: >-
-      The convergence in item (1), also for other exponents. The operator m
-      there is the identity for the statement of the page.
+      The convergence in L² in item (1), also for other exponents. The
+      convergence for almost every t is not part of it. The operator m there
+      is the identity for the statement of the page.
     checked: 2026-12-25
 
 thm:aubin-lions-whole-space:
@@ -4739,4 +4776,14 @@ thm:aubin-lions-whole-space:
     note: >-
       For derivatives that are bounded in Lʳ with r > 1, and for 1 ≤ p ≤ ∞.
       The limit is given there for each bounded set B separately.
+    checked: 2026-12-25
+
+ex:aubin-lions-hypotheses:
+  - decl: [TauCeti.Examples.AubinLions.not_exists_tendsto_eLpNorm_sin_mul_smul_sub, TauCeti.Examples.AubinLions.not_exists_tendsto_eLpNorm_value_translate_sub]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is item (1) for p = 2. The second one is about the
+      translates in item (2), as functions on the whole space without the
+      time.
     checked: 2026-12-25

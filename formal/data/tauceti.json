@@ -635,14 +635,6 @@
    "start": 42,
    "kind": "theorem"
   },
-  "LocallyLipschitz.ae_differentiableAt_of_hasRNP": {
-   "file": "TauCeti/MeasureTheory/VectorMeasure/RadonNikodymProperty/AbsolutelyContinuousCurve.lean",
-   "module": "TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.AbsolutelyContinuousCurve",
-   "line": 168,
-   "end": 170,
-   "start": 166,
-   "kind": "theorem"
-  },
   "MeasurableSet.exists_nat_bool_injection_of_not_countable": {
    "file": "TauCeti/MeasureTheory/Constructions/Polish/Perfect.lean",
    "module": "TauCeti.MeasureTheory.Constructions.Polish.Perfect",
@@ -1235,6 +1227,14 @@
    "start": 72,
    "kind": "abbrev"
   },
+  "TauCeti.EvolutionSpace.forall_exists_continuousOn_ae_eq_iff": {
+   "file": "TauCeti/Analysis/PDE/Parabolic/InitialValue.lean",
+   "module": "TauCeti.Analysis.PDE.Parabolic.InitialValue",
+   "line": 97,
+   "end": 114,
+   "start": 93,
+   "kind": "theorem"
+  },
   "TauCeti.EvolutionSpace.integral_timeDeriv_value_eq_sub": {
    "file": "TauCeti/Analysis/Sobolev/EvolutionSpace/IntegrationByParts.lean",
    "module": "TauCeti.Analysis.Sobolev.EvolutionSpace.IntegrationByParts",
@@ -1289,6 +1289,22 @@
    "line": 338,
    "end": 342,
    "start": 337,
+   "kind": "theorem"
+  },
+  "TauCeti.Examples.AubinLions.not_exists_tendsto_eLpNorm_sin_mul_smul_sub": {
+   "file": "TauCeti/Examples/Analysis/Sobolev/AubinLions.lean",
+   "module": "TauCeti.Examples.Analysis.Sobolev.AubinLions",
+   "line": 194,
+   "end": 232,
+   "start": 191,
+   "kind": "theorem"
+  },
+  "TauCeti.Examples.AubinLions.not_exists_tendsto_eLpNorm_value_translate_sub": {
+   "file": "TauCeti/Examples/Analysis/Sobolev/AubinLions.lean",
+   "module": "TauCeti.Examples.Analysis.Sobolev.AubinLions",
+   "line": 247,
+   "end": 262,
+   "start": 244,
    "kind": "theorem"
   },
   "TauCeti.FractionalSobolev": {
@@ -1545,6 +1561,14 @@
    "line": 141,
    "end": 165,
    "start": 137,
+   "kind": "theorem"
+  },
+  "TauCeti.HasWeakLineDerivOn.clm_comp": {
+   "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.WeakDeriv.Basic",
+   "line": 639,
+   "end": 657,
+   "start": 638,
    "kind": "theorem"
   },
   "TauCeti.HasWeakLineDerivOn.eLpNorm_inv_smul_comp_add_smul_sub_le": {
@@ -2217,6 +2241,14 @@
    "line": 268,
    "end": 277,
    "start": 264,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.dense_contDiff_representatives_Ioo": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/Interval/Density.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.Interval.Density",
+   "line": 120,
+   "end": 147,
+   "start": 117,
    "kind": "theorem"
   },
   "TauCeti.W1p.differenceQuotient": {
@@ -3074,6 +3106,14 @@
    "end": 234,
    "start": 230,
    "kind": "abbrev"
+  },
+  "TauCeti.WeakDerivStep.isCompactOperator_restrictBaseL_compLpL": {
+   "file": "TauCeti/Analysis/Sobolev/GraphStep/AubinLions.lean",
+   "module": "TauCeti.Analysis.Sobolev.GraphStep.AubinLions",
+   "line": 299,
+   "end": 331,
+   "start": 294,
+   "kind": "theorem"
   },
   "TauCeti.Wkp": {
    "file": "TauCeti/Analysis/Sobolev/Wkp/Basic.lean",
@@ -3979,6 +4019,14 @@
    "start": 349,
    "kind": "theorem"
   },
+  "TauCeti.hasRNP_iff_forall_locallyLipschitz_ae_differentiableAt": {
+   "file": "TauCeti/MeasureTheory/VectorMeasure/RadonNikodymProperty/LipschitzCurve.lean",
+   "module": "TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.LipschitzCurve",
+   "line": 202,
+   "end": 205,
+   "start": 199,
+   "kind": "theorem"
+  },
   "TauCeti.hasWeakFDerivOn_logLogInterior": {
    "file": "TauCeti/Analysis/Sobolev/Local/LogLogExample.lean",
    "module": "TauCeti.Analysis.Sobolev.Local.LogLogExample",
@@ -4017,6 +4065,14 @@
    "line": 140,
    "end": 145,
    "start": 137,
+   "kind": "theorem"
+  },
+  "TauCeti.hasWeakLineDerivOn_of_forall_clm_comp": {
+   "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Coordinates.lean",
+   "module": "TauCeti.Analysis.Sobolev.WeakDeriv.Coordinates",
+   "line": 90,
+   "end": 112,
+   "start": 87,
    "kind": "theorem"
   },
   "TauCeti.hasWeakLineDerivOn_of_tendsto_inner_toLp": {

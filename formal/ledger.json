@@ -14908,6 +14908,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousLinearMap.integrable_comp",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/L1Space/Integrable.lean",
+  "kind": "theorem",
+  "line": 1222,
+  "labels": [
+   "prop:bochner-integral-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousLinearMap.integral_comp_comm",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/Bochner/ContinuousLinearMap.lean",
@@ -50306,6 +50319,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsUnifLocDoublingMeasure.ae_tendsto_average",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Covering/DensityTheorem.lean",
+  "kind": "theorem",
+  "line": 159,
+  "labels": [
+   "thm:bochner-lebesgue-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsUnifLocDoublingMeasure.ae_tendsto_average_norm_sub",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Covering/DensityTheorem.lean",
@@ -59737,6 +59763,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.SimpleFunc.edist_approxOn_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/SimpleFuncDense.lean",
+  "kind": "theorem",
+  "line": 172,
+  "labels": [
+   "thm:pettis-measurability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.SimpleFunc.integral",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/Bochner/L1.lean",
@@ -59744,6 +59783,32 @@
   "line": 193,
   "labels": [
    "def:bochner-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.SimpleFunc.norm_approxOn_zero_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/SimpleFuncDenseLp.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "thm:pettis-measurability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.SimpleFunc.tendsto_approxOn",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/SimpleFuncDense.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "thm:pettis-measurability"
   ],
   "sha256": null,
   "group": 2,
@@ -59855,6 +59920,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.eLpNorm_le_eNorm_mul_eLpNorm_mul_eLpNorm",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/Holder.lean",
+  "kind": "theorem",
+  "line": 44,
+  "labels": [
+   "thm:bochner-lp"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.embeddingReal",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Constructions/Polish/EmbeddingReal.lean",
@@ -59888,6 +59966,19 @@
   "line": 46,
   "labels": [
    "cor:standard-borel-real"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.hasFiniteIntegral_of_dominated_convergence",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/L1Space/HasFiniteIntegral.lean",
+  "kind": "theorem",
+  "line": 413,
+  "labels": [
+   "prop:bochner-integral-properties"
   ],
   "sha256": null,
   "group": 2,
@@ -60115,11 +60206,37 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.tendstoInMeasure_of_tendsto_Lp",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/ConvergenceInMeasure.lean",
+  "kind": "theorem",
+  "line": 458,
+  "labels": [
+   "thm:bochner-lp"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.tendsto_integral_of_dominated_convergence",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/DominatedConvergence.lean",
   "kind": "theorem",
   "line": 58,
+  "labels": [
+   "prop:bochner-integral-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.tendsto_lintegral_norm_of_dominated_convergence",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Function/L1Space/HasFiniteIntegral.lean",
+  "kind": "theorem",
+  "line": 429,
   "labels": [
    "prop:bochner-integral-properties"
   ],
@@ -106415,6 +106532,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "VitaliFamily.ae_tendsto_average",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Covering/Differentiation.lean",
+  "kind": "theorem",
+  "line": 867,
+  "labels": [
+   "thm:bochner-lebesgue-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "VitaliFamily.ae_tendsto_average_norm_sub",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Covering/Differentiation.lean",
@@ -128211,19 +128341,6 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "LocallyLipschitz.ae_differentiableAt_of_hasRNP",
-  "source": "tauceti",
-  "file": "TauCeti/MeasureTheory/VectorMeasure/RadonNikodymProperty/AbsolutelyContinuousCurve.lean",
-  "kind": "theorem",
-  "line": 168,
-  "labels": [
-   "ex:lipschitz-no-weak-derivative"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
   "decl": "MeasurableSet.exists_nat_bool_injection_of_not_countable",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Constructions/Polish/Perfect.lean",
@@ -129190,6 +129307,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.EvolutionSpace.forall_exists_continuousOn_ae_eq_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Parabolic/InitialValue.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "thm:energy-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.EvolutionSpace.integral_timeDeriv_value_eq_sub",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/EvolutionSpace/IntegrationByParts.lean",
@@ -129275,6 +129405,32 @@
   "line": 338,
   "labels": [
    "thm:energy-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Examples.AubinLions.not_exists_tendsto_eLpNorm_sin_mul_smul_sub",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Analysis/Sobolev/AubinLions.lean",
+  "kind": "theorem",
+  "line": 194,
+  "labels": [
+   "ex:aubin-lions-hypotheses"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Examples.AubinLions.not_exists_tendsto_eLpNorm_value_translate_sub",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Analysis/Sobolev/AubinLions.lean",
+  "kind": "theorem",
+  "line": 247,
+  "labels": [
+   "ex:aubin-lions-hypotheses"
   ],
   "sha256": null,
   "group": 2,
@@ -129693,6 +129849,19 @@
   "line": 141,
   "labels": [
    "lem:weak-derivative-increments"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HasWeakLineDerivOn.clm_comp",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Basic.lean",
+  "kind": "theorem",
+  "line": 639,
+  "labels": [
+   "thm:weak-time-derivative-primitive"
   ],
   "sha256": null,
   "group": 2,
@@ -130789,6 +130958,19 @@
   "line": 268,
   "labels": [
    "cor:density-smooth-functions-lipschitz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.dense_contDiff_representatives_Ioo",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/W1p/Interval/Density.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "prop:smooth-approximation-time"
   ],
   "sha256": null,
   "group": 2,
@@ -132187,6 +132369,19 @@
   "line": 232,
   "labels": [
    "def:weak-time-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.WeakDerivStep.isCompactOperator_restrictBaseL_compLpL",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/GraphStep/AubinLions.lean",
+  "kind": "theorem",
+  "line": 299,
+  "labels": [
+   "thm:aubin-lions"
   ],
   "sha256": null,
   "group": 2,
@@ -133663,6 +133858,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.hasRNP_iff_forall_locallyLipschitz_ae_differentiableAt",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/VectorMeasure/RadonNikodymProperty/LipschitzCurve.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "ex:lipschitz-no-weak-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.hasWeakFDerivOn_logLogInterior",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/Local/LogLogExample.lean",
@@ -133722,6 +133930,20 @@
   "line": 140,
   "labels": [
    "thm:fourier-tempered"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hasWeakLineDerivOn_of_forall_clm_comp",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Coordinates.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "thm:energy-space",
+   "thm:weak-time-derivative-primitive"
   ],
   "sha256": null,
   "group": 2,

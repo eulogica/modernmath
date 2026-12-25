@@ -8434,6 +8434,14 @@
    "start": 81,
    "kind": "instance"
   },
+  "ContinuousLinearMap.integrable_comp": {
+   "file": "Mathlib/MeasureTheory/Function/L1Space/Integrable.lean",
+   "module": "Mathlib.MeasureTheory.Function.L1Space.Integrable",
+   "line": 1222,
+   "end": 1226,
+   "start": 1221,
+   "kind": "theorem"
+  },
   "ContinuousLinearMap.integral_comp_comm": {
    "file": "Mathlib/MeasureTheory/Integral/Bochner/ContinuousLinearMap.lean",
    "module": "Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap",
@@ -30387,6 +30395,14 @@
    "start": 74,
    "kind": "instance"
   },
+  "IsUnifLocDoublingMeasure.ae_tendsto_average": {
+   "file": "Mathlib/MeasureTheory/Covering/DensityTheorem.lean",
+   "module": "Mathlib.MeasureTheory.Covering.DensityTheorem",
+   "line": 159,
+   "end": 165,
+   "start": 157,
+   "kind": "theorem"
+  },
   "IsUnifLocDoublingMeasure.ae_tendsto_average_norm_sub": {
    "file": "Mathlib/MeasureTheory/Covering/DensityTheorem.lean",
    "module": "Mathlib.MeasureTheory.Covering.DensityTheorem",
@@ -36215,6 +36231,14 @@
    "start": 44,
    "kind": "structure"
   },
+  "MeasureTheory.SimpleFunc.edist_approxOn_le": {
+   "file": "Mathlib/MeasureTheory/Function/SimpleFuncDense.lean",
+   "module": "Mathlib.MeasureTheory.Function.SimpleFuncDense",
+   "line": 172,
+   "end": 174,
+   "start": 172,
+   "kind": "theorem"
+  },
   "MeasureTheory.SimpleFunc.integral": {
    "file": "Mathlib/MeasureTheory/Integral/Bochner/L1.lean",
    "module": "Mathlib.MeasureTheory.Integral.Bochner.L1",
@@ -36222,6 +36246,22 @@
    "end": 194,
    "start": 191,
    "kind": "def"
+  },
+  "MeasureTheory.SimpleFunc.norm_approxOn_zero_le": {
+   "file": "Mathlib/MeasureTheory/Function/SimpleFuncDenseLp.lean",
+   "module": "Mathlib.MeasureTheory.Function.SimpleFuncDenseLp",
+   "line": 86,
+   "end": 90,
+   "start": 86,
+   "kind": "theorem"
+  },
+  "MeasureTheory.SimpleFunc.tendsto_approxOn": {
+   "file": "Mathlib/MeasureTheory/Function/SimpleFuncDense.lean",
+   "module": "Mathlib.MeasureTheory.Function.SimpleFuncDense",
+   "line": 154,
+   "end": 164,
+   "start": 154,
+   "kind": "theorem"
   },
   "MeasureTheory.StronglyMeasurable": {
    "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean",
@@ -36287,6 +36327,14 @@
    "start": 436,
    "kind": "theorem"
   },
+  "MeasureTheory.eLpNorm_le_eNorm_mul_eLpNorm_mul_eLpNorm": {
+   "file": "Mathlib/MeasureTheory/Function/Holder.lean",
+   "module": "Mathlib.MeasureTheory.Function.Holder",
+   "line": 44,
+   "end": 48,
+   "start": 44,
+   "kind": "theorem"
+  },
   "MeasureTheory.embeddingReal": {
    "file": "Mathlib/MeasureTheory/Constructions/Polish/EmbeddingReal.lean",
    "module": "Mathlib.MeasureTheory.Constructions.Polish.EmbeddingReal",
@@ -36309,6 +36357,14 @@
    "line": 46,
    "end": 58,
    "start": 45,
+   "kind": "theorem"
+  },
+  "MeasureTheory.hasFiniteIntegral_of_dominated_convergence": {
+   "file": "Mathlib/MeasureTheory/Function/L1Space/HasFiniteIntegral.lean",
+   "module": "Mathlib.MeasureTheory.Function.L1Space.HasFiniteIntegral",
+   "line": 413,
+   "end": 426,
+   "start": 413,
    "kind": "theorem"
   },
   "MeasureTheory.hasSum_integral_iUnion": {
@@ -36447,6 +36503,14 @@
    "start": 981,
    "kind": "theorem"
   },
+  "MeasureTheory.tendstoInMeasure_of_tendsto_Lp": {
+   "file": "Mathlib/MeasureTheory/Function/ConvergenceInMeasure.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConvergenceInMeasure",
+   "line": 458,
+   "end": 462,
+   "start": 457,
+   "kind": "theorem"
+  },
   "MeasureTheory.tendsto_integral_of_dominated_convergence": {
    "file": "Mathlib/MeasureTheory/Integral/DominatedConvergence.lean",
    "module": "Mathlib.MeasureTheory.Integral.DominatedConvergence",
@@ -36461,6 +36525,14 @@
      "Dominated convergence theorem"
     ]
    ]
+  },
+  "MeasureTheory.tendsto_lintegral_norm_of_dominated_convergence": {
+   "file": "Mathlib/MeasureTheory/Function/L1Space/HasFiniteIntegral.lean",
+   "module": "Mathlib.MeasureTheory.Function.L1Space.HasFiniteIntegral",
+   "line": 429,
+   "end": 476,
+   "start": 428,
+   "kind": "theorem"
   },
   "MemHolder": {
    "file": "Mathlib/Topology/MetricSpace/HolderNorm.lean",
@@ -65013,6 +65085,14 @@
    "end": 887,
    "start": 884,
    "kind": "def"
+  },
+  "VitaliFamily.ae_tendsto_average": {
+   "file": "Mathlib/MeasureTheory/Covering/Differentiation.lean",
+   "module": "Mathlib.MeasureTheory.Covering.Differentiation",
+   "line": 867,
+   "end": 880,
+   "start": 865,
+   "kind": "theorem"
   },
   "VitaliFamily.ae_tendsto_average_norm_sub": {
    "file": "Mathlib/MeasureTheory/Covering/Differentiation.lean",
