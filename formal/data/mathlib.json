@@ -723,6 +723,14 @@
    "start": 116,
    "kind": "def"
   },
+  "AnalyticOnNhd.eqOn_of_preconnected_of_eventuallyEq": {
+   "file": "Mathlib/Analysis/Analytic/Uniqueness.lean",
+   "module": "Mathlib.Analysis.Analytic.Uniqueness",
+   "line": 224,
+   "end": 229,
+   "start": 220,
+   "kind": "theorem"
+  },
   "AnalyticOnNhd.eqOn_of_preconnected_of_mem_closure": {
    "file": "Mathlib/Analysis/Analytic/IsolatedZeros.lean",
    "module": "Mathlib.Analysis.Analytic.IsolatedZeros",
@@ -7322,6 +7330,14 @@
    "end": 68,
    "start": 44,
    "kind": "theorem"
+  },
+  "Complex.norm_natCast_cpow_of_pos": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Pow/Real.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+   "line": 355,
+   "end": 357,
+   "start": 355,
+   "kind": "lemma"
   },
   "Complex.orthonormalBasisOneI": {
    "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
@@ -21403,6 +21419,22 @@
    "start": 48,
    "kind": "inductive"
   },
+  "FormalMultilinearSeries.hasDerivAt_sum": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Analytic.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Analytic",
+   "line": 831,
+   "end": 837,
+   "start": 831,
+   "kind": "theorem"
+  },
+  "FormalMultilinearSeries.hasFPowerSeriesOnBall": {
+   "file": "Mathlib/Analysis/Analytic/Basic.lean",
+   "module": "Mathlib.Analysis.Analytic.Basic",
+   "line": 1073,
+   "end": 1080,
+   "start": 1071,
+   "kind": "theorem"
+  },
   "FormalMultilinearSeries.le_radius_of_bound": {
    "file": "Mathlib/Analysis/Analytic/ConvergenceRadius.lean",
    "module": "Mathlib.Analysis.Analytic.ConvergenceRadius",
@@ -32474,6 +32506,38 @@
    "end": 95,
    "start": 83,
    "kind": "theorem"
+  },
+  "LSeries.abscissaOfAbsConv_one": {
+   "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Dirichlet",
+   "line": 253,
+   "end": 254,
+   "start": 252,
+   "kind": "lemma"
+  },
+  "LSeries.hasDerivAt_term": {
+   "file": "Mathlib/NumberTheory/LSeries/Deriv.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Deriv",
+   "line": 46,
+   "end": 53,
+   "start": 45,
+   "kind": "lemma"
+  },
+  "LSeries_deriv": {
+   "file": "Mathlib/NumberTheory/LSeries/Deriv.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Deriv",
+   "line": 87,
+   "end": 89,
+   "start": 85,
+   "kind": "lemma"
+  },
+  "LSeries_one_eq_riemannZeta": {
+   "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Dirichlet",
+   "line": 312,
+   "end": 313,
+   "start": 310,
+   "kind": "lemma"
   },
   "Language": {
    "file": "Mathlib/Computability/Language.lean",
@@ -48798,6 +48862,14 @@
    "end": 93,
    "start": 92,
    "kind": "def"
+  },
+  "Polynomial.IsMonicOfDegree.eq_isMonicOfDegree_one_or_two_mul": {
+   "file": "Mathlib/Analysis/Polynomial/Factorization.lean",
+   "module": "Mathlib.Analysis.Polynomial.Factorization",
+   "line": 47,
+   "end": 56,
+   "start": 42,
+   "kind": "lemma"
   },
   "Polynomial.differentiable": {
    "file": "Mathlib/Analysis/Calculus/Deriv/Polynomial.lean",
@@ -67342,6 +67414,14 @@
    "start": 158,
    "kind": "theorem"
   },
+  "WfDvdMonoid.exists_factors": {
+   "file": "Mathlib/RingTheory/UniqueFactorizationDomain/Defs.lean",
+   "module": "Mathlib.RingTheory.UniqueFactorizationDomain.Defs",
+   "line": 78,
+   "end": 86,
+   "start": 78,
+   "kind": "theorem"
+  },
   "WideSubquiver": {
    "file": "Mathlib/Combinatorics/Quiver/Subquiver.lean",
    "module": "Mathlib.Combinatorics.Quiver.Subquiver",
@@ -70497,6 +70577,14 @@
    "end": 128,
    "start": 125,
    "kind": "lemma"
+  },
+  "complexOfReal_deriv": {
+   "file": "Mathlib/Analysis/Complex/Conformal.lean",
+   "module": "Mathlib.Analysis.Complex.Conformal",
+   "line": 316,
+   "end": 319,
+   "start": 312,
+   "kind": "theorem"
   },
   "compositionAsSetEquiv": {
    "file": "Mathlib/Combinatorics/Enumerative/Composition.lean",
@@ -80167,12 +80255,12 @@
    "start": 90,
    "kind": "theorem"
   },
-  "zeta_eq_tsum_one_div_nat_cpow": {
+  "zeta_eq_tsum_one_div_nat_add_one_cpow": {
    "file": "Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
    "module": "Mathlib.NumberTheory.LSeries.RiemannZeta",
-   "line": 208,
-   "end": 211,
-   "start": 205,
+   "line": 215,
+   "end": 220,
+   "start": 213,
    "kind": "theorem"
   },
   "zorn_le_nonempty": {

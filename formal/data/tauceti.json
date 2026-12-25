@@ -19,6 +19,22 @@
    "start": 58,
    "kind": "theorem"
   },
+  "AbsolutelyContinuousOnInterval.tendsto_intervalIntegral_deriv_smul_of_tendstoUniformlyOn": {
+   "file": "TauCeti/Analysis/Contour/Curve/UniformApproximation.lean",
+   "module": "TauCeti.Analysis.Contour.Curve.UniformApproximation",
+   "line": 54,
+   "end": 79,
+   "start": 51,
+   "kind": "theorem"
+  },
+  "AnalyticOnNhd.exists_eq_prod_pow_smul": {
+   "file": "TauCeti/Analysis/Analytic/ExtractZeros.lean",
+   "module": "TauCeti.Analysis.Analytic.ExtractZeros",
+   "line": 136,
+   "end": 164,
+   "start": 132,
+   "kind": "theorem"
+  },
   "BaireMeasurableSet.eventually_eventually_left_iff_mem_residual": {
    "file": "TauCeti/Topology/Baire/KuratowskiUlam.lean",
    "module": "TauCeti.Topology.Baire.KuratowskiUlam",
@@ -201,6 +217,38 @@
    "line": 45,
    "end": 47,
    "start": 44,
+   "kind": "theorem"
+  },
+  "Complex.fderiv_conj_apply": {
+   "file": "TauCeti/Analysis/Complex/RealDeriv.lean",
+   "module": "TauCeti.Analysis.Complex.RealDeriv",
+   "line": 93,
+   "end": 94,
+   "start": 92,
+   "kind": "theorem"
+  },
+  "Complex.hasDerivAt_tsum_of_summable_norm": {
+   "file": "TauCeti/Analysis/Complex/IteratedDeriv.lean",
+   "module": "TauCeti.Analysis.Complex.IteratedDeriv",
+   "line": 225,
+   "end": 231,
+   "start": 223,
+   "kind": "theorem"
+  },
+  "Complex.hasSum_iteratedDeriv_of_summable_norm": {
+   "file": "TauCeti/Analysis/Complex/IteratedDeriv.lean",
+   "module": "TauCeti.Analysis.Complex.IteratedDeriv",
+   "line": 236,
+   "end": 244,
+   "start": 233,
+   "kind": "theorem"
+  },
+  "Complex.not_differentiableAt_conj": {
+   "file": "TauCeti/Analysis/Complex/RealDeriv.lean",
+   "module": "TauCeti.Analysis.Complex.RealDeriv",
+   "line": 97,
+   "end": 109,
+   "start": 96,
    "kind": "theorem"
   },
   "ContDiffOn.hasWeakFDerivOn_fderiv": {
@@ -475,6 +523,14 @@
    "start": 71,
    "kind": "theorem"
   },
+  "DiffContOnCl.convexOn_log_iSup_norm_sphere": {
+   "file": "TauCeti/Analysis/Complex/Annulus/ThreeCircles.lean",
+   "module": "TauCeti.Analysis.Complex.Annulus.ThreeCircles",
+   "line": 259,
+   "end": 267,
+   "start": 252,
+   "kind": "theorem"
+  },
   "FirstOrder.Language.BoundedFormulaInf": {
    "file": "TauCeti/ModelTheory/Infinitary/Syntax.lean",
    "module": "TauCeti.ModelTheory.Infinitary.Syntax",
@@ -490,6 +546,22 @@
    "end": 94,
    "start": 92,
    "kind": "abbrev"
+  },
+  "HasFPowerSeriesAt.iterate_dslope_apply_eq_coeff": {
+   "file": "TauCeti/Analysis/Analytic/ExtractZeros.lean",
+   "module": "TauCeti.Analysis.Analytic.ExtractZeros",
+   "line": 68,
+   "end": 71,
+   "start": 66,
+   "kind": "theorem"
+  },
+  "IntervalIntegrable.norm_intervalIntegral_deriv_smul_le": {
+   "file": "TauCeti/Analysis/Contour/Curve/Integrability.lean",
+   "module": "TauCeti.Analysis.Contour.Curve.Integrability",
+   "line": 69,
+   "end": 78,
+   "start": 66,
+   "kind": "theorem"
   },
   "IsCompactOperator.exists_eLpNorm_le_mul_eLpNorm_add_mul_eLpNorm": {
    "file": "TauCeti/Analysis/Normed/Operator/Compact/Ehrling.lean",
@@ -1355,6 +1427,30 @@
    "start": 49,
    "kind": "theorem"
   },
+  "TauCeti.Complex.iSup_norm_sphere_le_rpow_mul_rpow": {
+   "file": "TauCeti/Analysis/Complex/Annulus/ThreeCircles.lean",
+   "module": "TauCeti.Analysis.Complex.Annulus.ThreeCircles",
+   "line": 123,
+   "end": 141,
+   "start": 118,
+   "kind": "theorem"
+  },
+  "TauCeti.Complex.iSup_norm_sphere_pos": {
+   "file": "TauCeti/Analysis/Complex/Annulus/ThreeCircles.lean",
+   "module": "TauCeti.Analysis.Complex.Annulus.ThreeCircles",
+   "line": 202,
+   "end": 208,
+   "start": 198,
+   "kind": "theorem"
+  },
+  "TauCeti.Contour.intervalIntegral_deriv_smul_eq_sub_of_hasDerivAt": {
+   "file": "TauCeti/Analysis/Contour/Curve/FTC.lean",
+   "module": "TauCeti.Analysis.Contour.Curve.FTC",
+   "line": 42,
+   "end": 53,
+   "start": 39,
+   "kind": "theorem"
+  },
   "TauCeti.EvolutionSpace": {
    "file": "TauCeti/Analysis/Sobolev/EvolutionSpace/Basic.lean",
    "module": "TauCeti.Analysis.Sobolev.EvolutionSpace.Basic",
@@ -2113,6 +2209,14 @@
    "line": 94,
    "end": 96,
    "start": 93,
+   "kind": "theorem"
+  },
+  "TauCeti.IsPiecewiseC1On.absolutelyContinuousOnInterval": {
+   "file": "TauCeti/Analysis/Calculus/ContDiff/PiecewiseC1On/AbsolutelyContinuous.lean",
+   "module": "TauCeti.Analysis.Calculus.ContDiff.PiecewiseC1On.AbsolutelyContinuous",
+   "line": 78,
+   "end": 81,
+   "start": 77,
    "kind": "theorem"
   },
   "TauCeti.MemBMO": {
@@ -4761,6 +4865,14 @@
    "line": 85,
    "end": 96,
    "start": 81,
+   "kind": "theorem"
+  },
+  "TauCeti.iterate_dslope_apply_eq_zero_of_lt": {
+   "file": "TauCeti/Analysis/Analytic/ExtractZeros.lean",
+   "module": "TauCeti.Analysis.Analytic.ExtractZeros",
+   "line": 114,
+   "end": 128,
+   "start": 112,
    "kind": "theorem"
   },
   "TauCeti.lowerSemicontinuous_norm_rpow_comp_toWeakSpace_symm": {

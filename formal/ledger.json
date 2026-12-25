@@ -2636,6 +2636,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AnalyticOnNhd.eqOn_of_preconnected_of_eventuallyEq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Analytic/Uniqueness.lean",
+  "kind": "theorem",
+  "line": 224,
+  "labels": [
+   "lem:image-of-disc"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AnalyticOnNhd.eqOn_of_preconnected_of_mem_closure",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Analytic/IsolatedZeros.lean",
@@ -2655,6 +2668,7 @@
   "kind": "theorem",
   "line": 205,
   "labels": [
+   "prop:zero-factorisation",
    "thm:identity-theorem"
   ],
   "sha256": null,
@@ -12757,6 +12771,7 @@
   "kind": "theorem",
   "line": 283,
   "labels": [
+   "cor:constant-real-part",
    "thm:maximum-modulus"
   ],
   "sha256": null,
@@ -12913,6 +12928,7 @@
   "kind": "lemma",
   "line": 48,
   "labels": [
+   "prop:cauchy-type-integral",
    "thm:holomorphic-analytic"
   ],
   "sha256": null,
@@ -13085,6 +13101,19 @@
   "line": 48,
   "labels": [
    "thm:cauchy-estimates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.norm_natCast_cpow_of_pos",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Pow/Real.lean",
+  "kind": "lemma",
+  "line": 355,
+  "labels": [
+   "ex:zeta-half-plane"
   ],
   "sha256": null,
   "group": 2,
@@ -35804,6 +35833,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "FormalMultilinearSeries.hasDerivAt_sum",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/FDeriv/Analytic.lean",
+  "kind": "theorem",
+  "line": 831,
+  "labels": [
+   "thm:power-series-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FormalMultilinearSeries.hasFPowerSeriesOnBall",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Analytic/Basic.lean",
+  "kind": "theorem",
+  "line": 1073,
+  "labels": [
+   "thm:cauchy-hadamard"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "FormalMultilinearSeries.le_radius_of_bound",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Analytic/ConvergenceRadius.lean",
@@ -53631,6 +53686,58 @@
   "line": 84,
   "labels": [
    "thm:kuratowski-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LSeries.abscissaOfAbsConv_one",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
+  "kind": "lemma",
+  "line": 253,
+  "labels": [
+   "ex:zeta-half-plane"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LSeries.hasDerivAt_term",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Deriv.lean",
+  "kind": "lemma",
+  "line": 46,
+  "labels": [
+   "ex:zeta-half-plane"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LSeries_deriv",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Deriv.lean",
+  "kind": "lemma",
+  "line": 87,
+  "labels": [
+   "ex:zeta-half-plane"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LSeries_one_eq_riemannZeta",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
+  "kind": "lemma",
+  "line": 312,
+  "labels": [
+   "ex:zeta-half-plane"
   ],
   "sha256": null,
   "group": 2,
@@ -80019,6 +80126,19 @@
   "line": 93,
   "labels": [
    "def:diophantine-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.IsMonicOfDegree.eq_isMonicOfDegree_one_or_two_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Polynomial/Factorization.lean",
+  "kind": "lemma",
+  "line": 47,
+  "labels": [
+   "cor:real-polynomial-factors"
   ],
   "sha256": null,
   "group": 2,
@@ -110144,6 +110264,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "WfDvdMonoid.exists_factors",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/UniqueFactorizationDomain/Defs.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "cor:real-polynomial-factors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "WideSubquiver",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/Quiver/Subquiver.lean",
@@ -115227,6 +115360,19 @@
   "line": 125,
   "labels": [
    "prop:completely-regular"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "complexOfReal_deriv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/Conformal.lean",
+  "kind": "theorem",
+  "line": 316,
+  "labels": [
+   "thm:cauchy-riemann"
   ],
   "sha256": null,
   "group": 2,
@@ -130766,11 +130912,11 @@
   "review": "Mathlib"
  },
  {
-  "decl": "zeta_eq_tsum_one_div_nat_cpow",
+  "decl": "zeta_eq_tsum_one_div_nat_add_one_cpow",
   "source": "mathlib",
   "file": "Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
   "kind": "theorem",
-  "line": 208,
+  "line": 215,
   "labels": [
    "ex:zeta-half-plane"
   ],
@@ -131059,6 +131205,32 @@
   "line": 61,
   "labels": [
    "cor:absolutely-convex-separation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AbsolutelyContinuousOnInterval.tendsto_intervalIntegral_deriv_smul_of_tendstoUniformlyOn",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Contour/Curve/UniformApproximation.lean",
+  "kind": "theorem",
+  "line": 54,
+  "labels": [
+   "prop:path-integral-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AnalyticOnNhd.exists_eq_prod_pow_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Analytic/ExtractZeros.lean",
+  "kind": "theorem",
+  "line": 136,
+  "labels": [
+   "prop:zero-factorisation"
   ],
   "sha256": null,
   "group": 2,
@@ -131358,6 +131530,58 @@
   "line": 45,
   "labels": [
    "ex:coercive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Complex.fderiv_conj_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/RealDeriv.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "ex:conjugation-not-holomorphic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Complex.hasDerivAt_tsum_of_summable_norm",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/IteratedDeriv.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "cor:holomorphic-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Complex.hasSum_iteratedDeriv_of_summable_norm",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/IteratedDeriv.lean",
+  "kind": "theorem",
+  "line": 236,
+  "labels": [
+   "cor:holomorphic-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Complex.not_differentiableAt_conj",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/RealDeriv.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "ex:conjugation-not-holomorphic"
   ],
   "sha256": null,
   "group": 2,
@@ -131806,6 +132030,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "DiffContOnCl.convexOn_log_iSup_norm_sphere",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Annulus/ThreeCircles.lean",
+  "kind": "theorem",
+  "line": 259,
+  "labels": [
+   "cor:three-circles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "FirstOrder.Language.BoundedFormulaInf",
   "source": "tauceti",
   "file": "TauCeti/ModelTheory/Infinitary/Syntax.lean",
@@ -131826,6 +132063,32 @@
   "line": 94,
   "labels": [
    "def:infinitary-logic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "HasFPowerSeriesAt.iterate_dslope_apply_eq_coeff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Analytic/ExtractZeros.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "prop:zero-factorisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IntervalIntegrable.norm_intervalIntegral_deriv_smul_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Contour/Curve/Integrability.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "prop:path-integral-properties"
   ],
   "sha256": null,
   "group": 2,
@@ -133243,6 +133506,46 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Complex.iSup_norm_sphere_le_rpow_mul_rpow",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Annulus/ThreeCircles.lean",
+  "kind": "theorem",
+  "line": 123,
+  "labels": [
+   "cor:three-circles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Complex.iSup_norm_sphere_pos",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Annulus/ThreeCircles.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "cor:three-circles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Contour.intervalIntegral_deriv_smul_eq_sub_of_hasDerivAt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Contour/Curve/FTC.lean",
+  "kind": "theorem",
+  "line": 42,
+  "labels": [
+   "prop:path-integral-properties",
+   "thm:primitive-disc"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.EvolutionSpace",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/EvolutionSpace/Basic.lean",
@@ -134476,6 +134779,19 @@
   "line": 94,
   "labels": [
    "prop:delta-system-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsPiecewiseC1On.absolutelyContinuousOnInterval",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/ContDiff/PiecewiseC1On/AbsolutelyContinuous.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "prop:path-integral-properties"
   ],
   "sha256": null,
   "group": 2,
@@ -138791,6 +139107,19 @@
   "line": 85,
   "labels": [
    "ex:lipschitz-domains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.iterate_dslope_apply_eq_zero_of_lt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Analytic/ExtractZeros.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "prop:zero-factorisation"
   ],
   "sha256": null,
   "group": 2,

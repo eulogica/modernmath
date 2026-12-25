@@ -9,6 +9,7 @@ def:holomorphic-function:
       holomorphic function on an open set U is a function on the whole of ℂ with
       DifferentiableOn ℂ f U. Its values outside U play no role. The derivative deriv f z is 0 if f
       is not differentiable at z.
+      An entire function is one with Differentiable ℂ f, and f⁽ⁿ⁾ is iteratedDeriv n f.
     checked: 2026-12-25
 
 prop:holomorphic-rules:
@@ -22,12 +23,23 @@ prop:holomorphic-rules:
     checked: 2026-12-25
 
 thm:cauchy-riemann:
-  - decl: [differentiableAt_complex_iff_differentiableAt_real, HasDerivAt.complexToReal_fderiv']
+  - decl: [differentiableAt_complex_iff_differentiableAt_real, HasDerivAt.complexToReal_fderiv', complexOfReal_deriv]
     match: same
     note: >-
       For functions with values in a complex normed space. The partial derivatives are the values of
-      the real derivative at 1 and at i. The pair of equations for the real and the imaginary part of
-      a complex-valued function is not stated separately.
+      the real derivative at 1 and at i. The last declaration says that the complex derivative is the
+      partial derivative in the direction 1. The pair of equations for the real and the imaginary part
+      of a complex-valued function is not stated separately.
+    checked: 2026-12-25
+
+ex:conjugation-not-holomorphic:
+  - decl: [Complex.not_differentiableAt_conj, Complex.fderiv_conj_apply]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1): the complex conjugation is not complex differentiable at any point, and its real
+      derivative is the conjugation itself, with the values 1 at 1 and −i at i. Item (2), on the
+      function |z|², is not part of the declarations.
     checked: 2026-12-25
 
 def:conformal-at-point:
@@ -64,23 +76,26 @@ def:radius-of-convergence:
     checked: 2026-12-25
 
 thm:cauchy-hadamard:
-  - decl: [FormalMultilinearSeries.summable_norm_mul_pow, HasFPowerSeriesOnBall.tendstoUniformlyOn, FormalMultilinearSeries.le_radius_of_bound, FormalMultilinearSeries.radius_inv_eq_limsup]
+  - decl: [FormalMultilinearSeries.summable_norm_mul_pow, FormalMultilinearSeries.hasFPowerSeriesOnBall, HasFPowerSeriesOnBall.tendstoUniformlyOn, FormalMultilinearSeries.le_radius_of_bound, FormalMultilinearSeries.radius_inv_eq_limsup]
     match: general
     note: >-
       For formal multilinear series between normed spaces, as in the link of
-      Definition~\ref{def:radius-of-convergence}. The first two declarations are item (1). Item (2)
-      is the third declaration in the contrapositive form: if the numbers ‖aₙ‖rⁿ are bounded, then r is
-      at most the radius. The last one is item (3).
+      Definition~\ref{def:radius-of-convergence}. The first three declarations are item (1); the
+      uniform convergence is stated on open balls, and a larger radius gives it on the closed disc.
+      Item (2) is the fourth declaration in the contrapositive form: if the numbers ‖aₙ‖rⁿ are
+      bounded, then r is at most the radius. The last one is item (3).
     checked: 2026-12-25
 
 thm:power-series-derivative:
-  - decl: [HasFPowerSeriesOnBall.differentiableOn, HasFPowerSeriesOnBall.fderiv, FormalMultilinearSeries.radius_le_radius_derivSeries, HasFPowerSeriesOnBall.factorial_smul, HasFPowerSeriesAt.eq_formalMultilinearSeries]
+  - decl: [HasFPowerSeriesOnBall.differentiableOn, HasFPowerSeriesOnBall.fderiv, FormalMultilinearSeries.hasDerivAt_sum, FormalMultilinearSeries.radius_le_radius_derivSeries, HasFPowerSeriesOnBall.factorial_smul, HasFPowerSeriesAt.eq_formalMultilinearSeries]
     match: partial
     note: >-
       The function is differentiable, its derivative is the sum of the derived series, the
       coefficients are determined by the derivatives, and two series with the same sum near the
-      centre are equal. The derived series is a series of linear maps. Its radius is shown to be at
-      least that of the given series; that they are equal is not part of the declarations.
+      centre are equal. In HasFPowerSeriesOnBall.fderiv the derived series is a series of linear maps;
+      FormalMultilinearSeries.hasDerivAt_sum is the formula of item (1) for the centre 0. The radius
+      of the derived series is shown to be at least that of the given series; that they are equal is
+      not part of the declarations.
     checked: 2026-12-25
 
 def:complex-analytic-function:
@@ -100,18 +115,17 @@ prop:complex-exponential:
     checked: 2026-12-25
 
 def:path-integral:
-  - decl: circleIntegral
+  - decl: [curveIntegral, circleIntegral]
     match: definition
     note: >-
-      The integral over a circle, by the same formula. It is defined for every function f and every
-      real R. It is a Bochner integral, so it has the value 0 if the integrand is not integrable. For
-      continuous functions it is the integral of the definition.
-    checked: 2026-12-25
-  - decl: curveIntegral
-    match: related
-    note: >-
-      The integral of a differential form ω along a path γ that is defined on the interval from 0 to 1.
-      For ω(z)(h) = h f(z) it is the integral of the definition.
+      The first declaration is the integral of a differential form ω along a path γ. For
+      ω(z)(h) = h f(z) it is the integral of the definition. The path is defined there on the
+      interval from 0 to 1, so a path on [a, b] is first composed with the affine map from [0, 1] to
+      [a, b], which does not change the integral. The second declaration is the integral over a
+      circle, by the formula of the definition, for every function f and every real R. Both have the
+      value 0 if the integrand is not integrable, which does not happen for the paths and the
+      continuous functions of the definition. The integral over the boundary of a rectangle has no
+      name of its own in Mathlib and is written there as a sum of four integrals over intervals.
     checked: 2026-12-25
 
 prop:path-integral-properties:
@@ -120,6 +134,17 @@ prop:path-integral-properties:
     note: >-
       The three items for integrals over circles. In the third declaration the function needs a
       derivative only along the circle.
+    checked: 2026-12-25
+  - decl: [IntervalIntegrable.norm_intervalIntegral_deriv_smul_le, AbsolutelyContinuousOnInterval.tendsto_intervalIntegral_deriv_smul_of_tendstoUniformlyOn, TauCeti.Contour.intervalIntegral_deriv_smul_eq_sub_of_hasDerivAt, TauCeti.IsPiecewiseC1On.absolutelyContinuousOnInterval]
+    source: tauceti
+    match: general
+    note: >-
+      The integral along γ is written as the integral of γ′(t) f(γ(t)) over the interval from a to b.
+      The first three declarations are the three items: the first one for curves with an integrable
+      derivative, the second one for absolutely continuous curves and convergence along any filter,
+      and the third one for the paths of the page, which are the curves with the property
+      IsPiecewiseC1On. The last declaration says that these paths are absolutely continuous, so the
+      first two apply to them.
     checked: 2026-12-25
 
 prop:circle-integral-powers:
@@ -169,13 +194,15 @@ cor:holomorphic-mean-value:
     checked: 2026-12-25
 
 prop:cauchy-type-integral:
-  - decl: [hasFPowerSeriesOn_cauchy_integral, Complex.hasDerivAt_circleIntegral_sub_zpow_smul]
-    match: partial
+  - decl: [hasFPowerSeriesOn_cauchy_integral, Complex.hasDerivAt_circleIntegral_sub_zpow_smul, Complex.hasSum_taylorSeries_on_ball]
+    match: general
     note: >-
       For integrable functions on the circle. The first declaration is the power series with the
-      centre z₀ = c. The second one gives the first derivative of the integral of (w − z)ⁿ g(w) at every
-      point z that is not on the circle, for every integer n, and hence the formula for all
-      derivatives.
+      centre z₀ = c. The second one gives the first derivative of the integral of (w − z)ⁿ g(w) at
+      every point z that is not on the circle, for every integer n. By induction F is holomorphic on
+      the disc and has the derivatives n! aₙ at z₀. So the power series with centre z₀ is the Taylor
+      series of F, and by the third declaration it converges to F on the disc with centre z₀ and
+      radius δ.
     checked: 2026-12-25
 
 thm:holomorphic-analytic:
@@ -207,6 +234,14 @@ thm:primitive-disc:
       The existence of the primitives in items (1) and (2). IsConservativeOn says that the integrals
       over the boundaries of rectangles are zero, and IsExactOn says that there is a primitive. The
       integrals along closed paths are not part of the declarations.
+    checked: 2026-12-25
+  - decl: TauCeti.Contour.intervalIntegral_deriv_smul_eq_sub_of_hasDerivAt
+    source: tauceti
+    match: partial
+    note: >-
+      The second claim of item (2): if F is a primitive of f on B, then the integral of f along a path
+      γ in B is F(γ(b)) − F(γ(a)), which is 0 for a closed path. The primitive is in the link to
+      Mathlib, and the two links together give the theorem.
     checked: 2026-12-25
 
 thm:morera:
@@ -257,11 +292,14 @@ thm:fundamental-theorem-algebra:
     checked: 2026-12-25
 
 cor:real-polynomial-factors:
-  - decl: Irreducible.degree_le_two
-    match: partial
+  - decl: [Irreducible.degree_le_two, WfDvdMonoid.exists_factors, Polynomial.IsMonicOfDegree.eq_isMonicOfDegree_one_or_two_mul]
+    match: same
     note: >-
-      The first claim. The second one follows because every nonconstant polynomial is a product of
-      irreducible polynomials.
+      The first declaration is the first claim; an irreducible polynomial over a field is not
+      constant, so its degree is not 0. The second one, for the ring of real polynomials, says that a
+      polynomial that is not 0 is a product of irreducible polynomials up to a unit, that is, a
+      constant factor different from 0, which can be put into one of the factors. The third one
+      splits off one factor of degree 1 or 2 from a monic real polynomial that is not constant.
     checked: 2026-12-25
 
 thm:removable-singularity:
@@ -272,6 +310,8 @@ thm:removable-singularity:
       and the one from (c) to (a). The function f is defined on all of ℂ, and condition (d) is written
       as f(z) − f(c) = o(1/(z − c)). The holomorphic function is f with its value at c replaced by the
       limit.
+      The implications from (a) to (b), (c), and (d), and the uniqueness, follow from continuity and
+      are not stated.
     checked: 2026-12-25
 
 cor:difference-quotient-holomorphic:
@@ -286,7 +326,7 @@ thm:weierstrass-convergence:
   - decl: [TendstoLocallyUniformlyOn.differentiableOn, TendstoLocallyUniformlyOn.deriv]
     match: general
     note: >-
-      For convergence along any filter. The second declaration is the case k = 1, which gives the
+      For convergence along any filter φ ≠ ⊥. The second declaration is the case k = 1, which gives the
       other derivatives by induction.
     checked: 2026-12-25
 
@@ -295,16 +335,29 @@ cor:holomorphic-series:
     match: partial
     note: >-
       For families over any index set. The sum is holomorphic, and the first derivative is the sum of
-      the first derivatives. The higher derivatives are not part of the declarations.
+      the first derivatives. The higher derivatives follow by induction from
+      Theorem~\ref{thm:weierstrass-convergence} for the partial sums; they are not stated in these
+      declarations. The next link has them.
+    checked: 2026-12-25
+  - decl: [Complex.hasDerivAt_tsum_of_summable_norm, Complex.hasSum_iteratedDeriv_of_summable_norm]
+    source: tauceti
+    match: general
+    note: >-
+      For families over any index set. The first declaration says that the sum is complex
+      differentiable at every point of U, and the second one that its kth derivative is the sum of
+      the kth derivatives, for every k ≥ 0.
     checked: 2026-12-25
 
 ex:zeta-half-plane:
-  - decl: [zeta_eq_tsum_one_div_nat_cpow, differentiableAt_riemannZeta]
-    match: related
+  - decl: [zeta_eq_tsum_one_div_nat_add_one_cpow, differentiableAt_riemannZeta, LSeries.hasDerivAt_term, Complex.norm_natCast_cpow_of_pos, LSeries_deriv, LSeries_one_eq_riemannZeta, LSeries.abscissaOfAbsConv_one]
+    match: general
     note: >-
       Mathlib defines the zeta function on the whole plane. The first declaration says that it is the
       sum of the series for Re s > 1, and the second one that it is complex differentiable at every
-      s ≠ 1. The formula for the derivative is not part of them.
+      s ≠ 1. The third and the fourth one are the derivative and the absolute value of the terms; the
+      absolute value is given for nˢ. The formula for ζ′ is the fifth one, on the derivative of an
+      L-series with arbitrary coefficients aₙ, for aₙ = 1: by the last two, this L-series is ζ(s) for
+      Re s > 1, and its abscissa of absolute convergence is 1.
     checked: 2026-12-25
 
 def:order-of-zero:
@@ -318,11 +371,25 @@ def:order-of-zero:
     checked: 2026-12-25
 
 prop:zero-factorisation:
-  - decl: [analyticOrderAt_eq_top, AnalyticAt.analyticOrderAt_eq_natCast, AnalyticAt.eventually_eq_zero_or_eventually_ne_zero]
+  - decl: [analyticOrderAt_eq_top, AnalyticOnNhd.eqOn_zero_of_preconnected_of_eventuallyEq_zero, AnalyticAt.analyticOrderAt_eq_natCast, AnalyticAt.eventually_eq_zero_or_eventually_ne_zero]
     match: partial
     note: >-
-      The statements near the point c. That f is zero on every disc in U with centre c, and that g is
-      holomorphic on all of U and unique, is not part of the declarations.
+      The first two declarations are item (1). The third one is item (3), and the part of item (2)
+      near the point c: there is a function g that is holomorphic near c, with g(c) ≠ 0 and
+      f(z) = (z − c)ᵐ g(z) near c. The last one is the claim on the zeros near c. That g is
+      holomorphic on all of U, that it is unique, and the value of g(c) are not part of the
+      declarations.
+    checked: 2026-12-25
+  - decl: [AnalyticOnNhd.exists_eq_prod_pow_smul, TauCeti.iterate_dslope_apply_eq_zero_of_lt, HasFPowerSeriesAt.iterate_dslope_apply_eq_coeff]
+    source: tauceti
+    match: partial
+    note: >-
+      The part of item (2) on all of U. The first declaration, for one point c, gives a holomorphic
+      function g on U with f(z) = (z − c)ᵐ g(z). The mth iterated difference quotient of f at c is such
+      a function, because by the second declaration the earlier ones are 0 at c, and by the last one
+      its value at c is the mth Taylor coefficient of f. That g is unique is not stated; it follows
+      from continuity, because g is determined at the points z ≠ c. With this remark and the link to
+      Mathlib the proposition is complete.
     checked: 2026-12-25
 
 thm:identity-theorem:
@@ -364,12 +431,14 @@ cor:minimum-modulus:
     checked: 2026-12-25
 
 lem:image-of-disc:
-  - decl: DiffContOnCl.ball_subset_image_closedBall
+  - decl: [DiffContOnCl.ball_subset_image_closedBall, AnalyticOnNhd.eqOn_of_preconnected_of_eventuallyEq]
     match: same
     note: >-
-      The values are taken there on the closed disc; they are not taken on the circle, where f has at
-      least the distance ε/2 from them. The declaration also assumes that f is not constant near the
-      centre, which follows from the other assumption by the identity theorem.
+      The first declaration also assumes that f is not constant near the centre. This follows from
+      the other assumption by the identity theorem, which is the second declaration: a function that
+      is constant near c is constant on the open disc, and by continuity on the closed disc. The
+      values are taken there on the closed disc; they are not taken on the circle, where f has at
+      least the distance ε/2 from them.
     checked: 2026-12-25
 
 thm:open-mapping-holomorphic:
@@ -380,11 +449,12 @@ thm:open-mapping-holomorphic:
     checked: 2026-12-25
 
 cor:constant-real-part:
-  - decl: [AnalyticOnNhd.eq_const_of_re_eq_const, AnalyticOnNhd.eq_const_of_im_eq_const]
-    match: partial
+  - decl: [AnalyticOnNhd.eq_const_of_re_eq_const, AnalyticOnNhd.eq_const_of_im_eq_const, Complex.eqOn_of_isPreconnected_of_isMaxOn_norm]
+    match: same
     note: >-
-      The cases of the real and the imaginary part. The case of a constant absolute value also follows
-      from Theorem~\ref{thm:maximum-modulus}.
+      The first two declarations are the cases of the real and the imaginary part. The third one is
+      the maximum modulus principle. It gives the case of a constant absolute value, because then |f|
+      has a maximum at every point.
     checked: 2026-12-25
 
 thm:borel-caratheodory:
@@ -435,6 +505,18 @@ cor:three-lines-convexity:
   - decl: Complex.HadamardThreeLines.norm_le_interpStrip_of_mem_verticalClosedStrip
     match: partial
     note: >-
-      The inequality for the lines on the boundary of the strip, with the suprema of ‖f‖ on them. That
-      the logarithm of the supremum is convex is not stated.
+      The displayed inequality: the declaration is for an arbitrary strip, and here it is applied to
+      the strip between the lines Re z = x₀ and Re z = x₁. That M(x) > 0 for f ≠ 0 and that log M is
+      convex is not stated.
+    checked: 2026-12-25
+
+cor:three-circles:
+  - decl: [TauCeti.Complex.iSup_norm_sphere_le_rpow_mul_rpow, TauCeti.Complex.iSup_norm_sphere_pos, DiffContOnCl.convexOn_log_iSup_norm_sphere]
+    source: tauceti
+    match: general
+    note: >-
+      For an annulus with any centre and functions with values in a complex normed space, which need
+      not be complete. M(ϱ) is written as the supremum of ‖f‖ over the circle. The first declaration is
+      the inequality, the second one says that M(ϱ) > 0 if f is not identically 0, and the third one
+      says that t ↦ log M(eᵗ) is convex on the interval from log r to log R.
     checked: 2026-12-25
