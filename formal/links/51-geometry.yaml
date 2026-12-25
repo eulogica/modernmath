@@ -433,3 +433,268 @@ thm:poincare-disc-discs:
       pseudoHyperbolicCenter a t and pseudoHyperbolicRadius a t are the numbers c and ρ
       for t = tanh R.
     checked: 2026-12-25
+
+def:hyperbolic-space:
+  - decl: [TauCeti.UpperHalfSpace, TauCeti.UpperHalfSpace.height, TauCeti.UpperHalfSpace.dist_eq]
+    source: tauceti
+    match: definition
+    note: >-
+      UpperHalfSpace E is the set of the points (x, t) with x in a real inner
+      product space E and t > 0. The page is the case in which E has dimension n -
+      1. Lean defines the distance as the Riemannian distance of the hyperbolic
+      metric, and dist_eq is the formula of the page.
+    checked: 2026-12-25
+
+prop:hyperbolic-space-formulas:
+  - decl: [TauCeti.UpperHalfSpace.cosh_dist, TauCeti.UpperHalfSpace.dist_of_fst_eq, UpperHalfPlane.coe_upperHalfSpaceIsometry_apply, TauCeti.UpperHalfPlane.upperHalfSpaceIsometryEquiv]
+    source: tauceti
+    match: partial
+    note: >-
+      The first form of item (1), the equality of item (2) for x = y, and item (3),
+      where the map is an isometry for the Riemannian distance of the half-space.
+      The inequality of item (2) for x ≠ y is not stated.
+    checked: 2026-12-25
+
+def:hyperbolic-space-similarity:
+  - decl: [TauCeti.UpperHalfSpace.similarity, TauCeti.UpperHalfSpace.coe_similarity_apply, TauCeti.UpperHalfSpace.inversion, TauCeti.UpperHalfSpace.coe_inversion_apply]
+    source: tauceti
+    match: definition
+    note: >-
+      Both are defined as Riemannian isometries of the half-space, and the two
+      theorems give the formulas of the page. The radius R of an inversion may be
+      any real number other than 0; only R² matters.
+    checked: 2026-12-25
+
+prop:hyperbolic-space-similarities:
+  - decl: [TauCeti.UpperHalfSpace.similarity_mul_similarity, TauCeti.UpperHalfSpace.similarity_one, TauCeti.UpperHalfSpace.similarity_inv, TauCeti.UpperHalfSpace.inversion_mul_self, TauCeti.UpperHalfSpace.inversion_eq_similarity_mul_inversion_mul_similarity, TauCeti.RiemannianIsometry.riemannianEDist_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The first three give the composition, the identity, and the inverse in item
+      (1). The next two are item (2), where Lean writes the inversion as T(R², 1, a)
+      ∘ σ(0, 1) ∘ T(1, 1, -a). The last is item (3), since similarities and
+      inversions are Riemannian isometries by definition. That a similarity takes p
+      to q is only stated for isometries.
+    checked: 2026-12-25
+
+thm:hyperbolic-space-distance:
+  - decl: [TauCeti.UpperHalfSpace.instMetricSpace, TauCeti.UpperHalfSpace.dist_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The first claim, in any real inner product space. Lean defines the distance as
+      a Riemannian distance, for which the triangle inequality is clear, and then
+      proves the formula. The claim on the points m is not stated.
+    checked: 2026-12-25
+
+cor:hyperbolic-space-topology:
+  - decl: [TauCeti.UpperHalfSpace.instMetricSpace, TauCeti.UpperHalfSpace.instProperSpace, TauCeti.UpperHalfSpace.instCompleteSpace]
+    source: tauceti
+    match: same
+    note: >-
+      The structure of a metric space is built on the topology of the half-space as
+      an open subset, so that the first claim is part of the definition. The other
+      two say that closed balls are compact and that the space is complete, for E of
+      finite dimension.
+    checked: 2026-12-25
+
+prop:hyperbolic-space-vertical-planes:
+  - decl: TauCeti.UpperHalfSpace.dist_ofUpperHalfPlane
+    source: tauceti
+    match: partial
+    note: >-
+      The first claim for n = 3, b = 0, and e = 1.
+    checked: 2026-12-25
+
+thm:hyperbolic-space-isometries:
+  - decl: TauCeti.UpperHalfSpace.exists_eq_similarity_or_exists_eq_inversion_mul_similarity
+    source: tauceti
+    match: partial
+    note: >-
+      The same normal form for the Riemannian isometries of the half-space, with an
+      inversion of any radius. The page starts from a map that preserves the
+      distance.
+    checked: 2026-12-25
+
+def:hyperbolic-metric:
+  - decl: [TauCeti.UpperHalfSpace.riemannianMetric, TauCeti.UpperHalfSpace.riemannianMetric_inner]
+    source: tauceti
+    match: definition
+    note: >-
+      The metric on the half-space. The metric on the ball is not defined there.
+    checked: 2026-12-25
+  - decl: [TauCeti.UpperHalfPlane.poincareRiemannianMetric, UpperHalfPlane.poincareRiemannianMetric_inner]
+    source: tauceti
+    match: definition
+    note: >-
+      The case n = 2, on the upper half-plane.
+    checked: 2026-12-25
+
+prop:hyperbolic-metric-isometries:
+  - decl: [TauCeti.UpperHalfSpace.similarity, TauCeti.UpperHalfSpace.inversion]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1): both are defined as Riemannian isometries of the half-space, so that
+      the definitions contain the proof. The ball is not treated.
+    checked: 2026-12-25
+  - decl: TauCeti.UpperHalfPlane.upperHalfSpaceIsometry
+    source: tauceti
+    match: related
+    note: >-
+      The Riemannian isometry from the upper half-plane to the half-space of
+      dimension 2.
+    checked: 2026-12-25
+
+thm:hyperbolic-riemannian-distance:
+  - decl: [TauCeti.UpperHalfSpace.instMetricSpace, TauCeti.UpperHalfSpace.dist_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The first claim for the half-space: instMetricSpace is the Riemannian distance
+      of the hyperbolic metric, and dist_eq gives the formula of the page. The ball
+      is not treated.
+    checked: 2026-12-25
+  - decl: [UpperHalfPlane.riemannianEDist_eq_edist, TauCeti.UpperHalfPlane.pathELength_geodesicLine]
+    source: tauceti
+    match: partial
+    note: >-
+      The case n = 2, on the upper half-plane. The second theorem gives the length
+      of a part of a hyperbolic line, which is the distance of its ends.
+    checked: 2026-12-25
+
+cor:hyperbolic-isometries-riemannian:
+  - decl: TauCeti.RiemannianIsometry.riemannianEDist_eq
+    source: tauceti
+    match: partial
+    note: >-
+      One direction, for any manifold: a Riemannian isometry preserves the distance.
+    checked: 2026-12-25
+
+prop:hyperbolic-levi-civita-connection:
+  - decl: [TauCeti.UpperHalfSpace.leviCivitaConnection_const_apply, TauCeti.UpperHalfSpace.christoffelMap_leviCivitaConnection_apply, TauCeti.Manifold.covariantDerivative_eq_add_christoffelForm]
+    source: tauceti
+    match: same
+    note: >-
+      The first theorem is the formula for constant vector fields: in the direction
+      u, the derivative of the constant field v is (⟨u, v⟩ e - u_n v - v_n u)/t. The
+      third says that a connection is the derivative of the components plus a linear
+      term in the value of the field, and the second computes this term. This gives
+      the formula for all vector fields.
+    checked: 2026-12-25
+
+thm:hyperbolic-space-curvature:
+  - decl: [TauCeti.UpperHalfSpace.curvatureTensor_eq, TauCeti.UpperHalfSpace.hasConstantSectionalCurvature, TauCeti.UpperHalfSpace.ricciTensor_eq, TauCeti.UpperHalfSpace.scalarCurvature_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      All the claims for the half-space, whose dimension n is the dimension of E
+      plus 1. The ball is not treated.
+    checked: 2026-12-25
+  - decl: [UpperHalfPlane.curvatureTensor_eq, TauCeti.UpperHalfPlane.hasConstantSectionalCurvature]
+    source: tauceti
+    match: partial
+    note: >-
+      The case n = 2, on the upper half-plane.
+    checked: 2026-12-25
+
+prop:hyperbolic-volume:
+  - decl: [TauCeti.UpperHalfSpace.map_coe_riemannianVolume, TauCeti.UpperHalfSpace.riemannianVolume_setOf_fst_mem_and_height_mem_Icc, TauCeti.UpperHalfSpace.riemannianVolume_setOf_fst_mem_and_le_height, TauCeti.RiemannianIsometry.measurePreserving_riemannianVolume]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1), the two formulas of item (3), and item (2) for the Riemannian
+      isometries of the half-space.
+    checked: 2026-12-25
+  - decl: UpperHalfPlane.riemannianVolume_eq_volume
+    source: tauceti
+    match: partial
+    note: >-
+      The last claim of item (1): on the upper half-plane the Riemannian volume is
+      the hyperbolic area.
+    checked: 2026-12-25
+
+def:sl2c-action:
+  - decl: [TauCeti.UpperHalfSpace.mobius, TauCeti.UpperHalfSpace.denom, TauCeti.UpperHalfSpace.fst_smul, TauCeti.UpperHalfSpace.height_smul]
+    source: tauceti
+    match: definition
+    note: >-
+      The half-space over ℂ is hyperbolic three-space. denom A p is the number N of
+      the page, and the two theorems give the two components of the image.
+    checked: 2026-12-25
+
+prop:sl2c-action:
+  - decl: [TauCeti.UpperHalfSpace.toQuaternion_smul, TauCeti.UpperHalfSpace.normSq_coe_mul_toQuaternion_add, TauCeti.UpperHalfSpace.mobius_one, TauCeti.UpperHalfSpace.mobius_mul, TauCeti.UpperHalfSpace.exists_smul_basePoint_eq, TauCeti.UpperHalfSpace.mem_center_iff_forall_smul_eq]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are item (1), and the next two item (2).
+      exists_smul_basePoint_eq moves (0, 1) to any given point, which gives item
+      (3). In item (4) Lean speaks of the centre of SL(2, ℂ), which consists of 1
+      and -1; that PSL(2, ℂ) acts faithfully is an unnamed instance.
+    checked: 2026-12-25
+
+prop:sl2c-stabiliser:
+  - decl: [TauCeti.UpperHalfSpace.smul_basePoint_eq_basePoint_iff, TauCeti.UpperHalfSpace.stabilizer_basePoint]
+    source: tauceti
+    match: partial
+    note: >-
+      The first claim, for matrices and for their classes in PSL(2, ℂ). The point j
+      is basePoint.
+    checked: 2026-12-25
+
+thm:sl2c-isometries:
+  - decl: [TauCeti.UpperHalfSpace.slToIsom, TauCeti.UpperHalfSpace.slToIsom_apply, TauCeti.UpperHalfSpace.inner_mfderiv_smul]
+    source: tauceti
+    match: same
+    note: >-
+      slToIsom takes A to the Riemannian isometry p ↦ A • p. That this map preserves
+      the distance is stated as an unnamed instance, which is deduced from slToIsom.
+    checked: 2026-12-25
+
+thm:isometries-hyperbolic-three-space:
+  - decl: [TauCeti.UpperHalfSpace.pslToIsom, TauCeti.UpperHalfSpace.pslToIsom_injective]
+    source: tauceti
+    match: partial
+    note: >-
+      The map from PSL(2, ℂ) to the group of the Riemannian isometries is an
+      injective homomorphism. That the matrices and the conjugation give all
+      isometries is not stated.
+    checked: 2026-12-25
+
+prop:sl2c-displacement:
+  - decl: TauCeti.UpperHalfSpace.cosh_dist_smul_basePoint
+    source: tauceti
+    match: same
+    note: >-
+      The point j is basePoint.
+    checked: 2026-12-25
+
+thm:sl2c-proper-action:
+  - decl: [TauCeti.UpperHalfSpace.isProperMap_smul_basePoint, TauCeti.UpperHalfSpace.isProperMap_psl_smul_basePoint, TauCeti.UpperHalfSpace.properlyDiscontinuousSMul_of_discrete]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two say that the maps A ↦ A • j from SL(2, ℂ) and from PSL(2, ℂ) to
+      the half-space are proper. That the actions are proper is deduced from them in
+      unnamed instances. The last is one direction of item (2), for the subgroups of
+      PSL(2, ℂ).
+    checked: 2026-12-25
+
+thm:sl2c-fixed-points:
+  - decl: [TauCeti.UpperHalfSpace.exists_smul_eq_self_of_trace_eq_ofReal, TauCeti.UpperHalfSpace.exists_smul_eq_self_of_isOfFinOrder]
+    source: tauceti
+    match: partial
+    note: >-
+      One direction of item (1), and item (2) for the class of A in PSL(2, ℂ). That
+      the fixed points form a line is not stated.
+    checked: 2026-12-25
+
+prop:hyperbolic-plane-in-three-space:
+  - decl: [TauCeti.UpperHalfSpace.ofUpperHalfPlane, TauCeti.UpperHalfSpace.dist_ofUpperHalfPlane, TauCeti.UpperHalfSpace.ofUpperHalfPlane_smul]
+    source: tauceti
+    match: same
+    note: >-
+      The map, the equality of the distances, and the compatibility with the actions
+      of SL(2, ℝ) and SL(2, ℂ).
+    checked: 2026-12-25

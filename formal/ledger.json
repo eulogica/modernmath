@@ -4640,6 +4640,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Bundle.ContMDiffRiemannianMetric",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Manifold/VectorBundle/Riemannian.lean",
+  "kind": "structure",
+  "line": 245,
+  "labels": [
+   "def:riemannian-metric-open-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Bundle.ContinuousAlternatingMap.instVectorBundle",
   "source": "mathlib",
   "file": "Mathlib/Topology/VectorBundle/ContinuousAlternatingMap.lean",
@@ -19311,6 +19324,110 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CovariantDerivative",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/Basic.lean",
+  "kind": "structure",
+  "line": 366,
+  "labels": [
+   "def:levi-civita-connection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CovariantDerivative.IsLeviCivitaConnection",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita.lean",
+  "kind": "structure",
+  "line": 201,
+  "labels": [
+   "def:levi-civita-connection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CovariantDerivative.IsLeviCivitaConnection.apply_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita.lean",
+  "kind": "lemma",
+  "line": 214,
+  "labels": [
+   "thm:levi-civita-connection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CovariantDerivative.IsLeviCivitaConnection.uniqueness",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita.lean",
+  "kind": "theorem",
+  "line": 255,
+  "labels": [
+   "thm:levi-civita-connection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CovariantDerivative.IsMetricCompatible",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/Metric.lean",
+  "kind": "def",
+  "line": 155,
+  "labels": [
+   "def:levi-civita-connection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CovariantDerivative.isLeviCivitaConnection_leviCivitaConnection",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita.lean",
+  "kind": "lemma",
+  "line": 408,
+  "labels": [
+   "thm:levi-civita-connection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CovariantDerivative.leviCivitaConnection",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita.lean",
+  "kind": "def",
+  "line": 359,
+  "labels": [
+   "thm:levi-civita-connection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CovariantDerivative.torsion",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/Torsion.lean",
+  "kind": "def",
+  "line": 118,
+  "labels": [
+   "def:levi-civita-connection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Cube.boundary",
   "source": "mathlib",
   "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
@@ -22729,6 +22846,19 @@
   "line": 798,
   "labels": [
    "def:metric-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EMetricSpace.ofRiemannianMetric",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Manifold/Riemannian/Basic.lean",
+  "kind": "def",
+  "line": 559,
+  "labels": [
+   "thm:riemannian-distance"
   ],
   "sha256": null,
   "group": 2,
@@ -57217,6 +57347,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Manifold.pathELength",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Manifold/Riemannian/PathELength.lean",
+  "kind": "def",
+  "line": 66,
+  "labels": [
+   "def:riemannian-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Manifold.riemannianEDist",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Manifold/Riemannian/PathELength.lean",
+  "kind": "def",
+  "line": 208,
+  "labels": [
+   "def:riemannian-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Manifold.riemannianEDist_comm",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Manifold/Riemannian/PathELength.lean",
+  "kind": "lemma",
+  "line": 322,
+  "labels": [
+   "thm:riemannian-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Manifold.riemannianEDist_triangle",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Manifold/Riemannian/PathELength.lean",
+  "kind": "lemma",
+  "line": 344,
+  "labels": [
+   "thm:riemannian-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ManyOneDegree",
   "source": "mathlib",
   "file": "Mathlib/Computability/Reduce.lean",
@@ -81502,6 +81684,19 @@
   "line": 64,
   "labels": [
    "thm:hausdorff-vietoris"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PseudoEMetricSpace.ofRiemannianMetric",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Manifold/Riemannian/Basic.lean",
+  "kind": "def",
+  "line": 534,
+  "labels": [
+   "thm:riemannian-distance"
   ],
   "sha256": null,
   "group": 2,
@@ -130440,6 +130635,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Bundle.ContMDiffRiemannianMetric.leviCivitaConnection_rescale_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita/Conformal.lean",
+  "kind": "theorem",
+  "line": 264,
+  "labels": [
+   "prop:conformal-levi-civita-connection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Bundle.ContMDiffRiemannianMetric.rescale",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/Riemannian/Conformal.lean",
+  "kind": "def",
+  "line": 89,
+  "labels": [
+   "def:riemannian-metric-open-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Bundle.ContMDiffRiemannianMetric.rescale_inner",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/Riemannian/Conformal.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "def:riemannian-metric-open-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "ContDiffOn.hasWeakFDerivOn_fderiv",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Basic.lean",
@@ -130876,6 +131110,279 @@
   "line": 74,
   "labels": [
    "prop:convex-variational-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CovariantDerivative.HasConstantSectionalCurvature",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Curvature/Sectional/Basic.lean",
+  "kind": "def",
+  "line": 263,
+  "labels": [
+   "def:sectional-curvature"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CovariantDerivative.HasSectionalCurvatureAt.ricciTensor_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Curvature/Polarization.lean",
+  "kind": "theorem",
+  "line": 163,
+  "labels": [
+   "prop:ricci-curvature"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CovariantDerivative.HasSectionalCurvatureAt.scalarCurvature_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Curvature/Polarization.lean",
+  "kind": "theorem",
+  "line": 173,
+  "labels": [
+   "prop:ricci-curvature"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CovariantDerivative.IsMetricCompatible.inner_curvatureTensor_eq_neg",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Curvature/Metric.lean",
+  "kind": "theorem",
+  "line": 118,
+  "labels": [
+   "prop:curvature-tensor-symmetries"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CovariantDerivative.IsMetricCompatible.inner_curvatureTensor_swap_pairs",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Curvature/Bianchi.lean",
+  "kind": "theorem",
+  "line": 102,
+  "labels": [
+   "prop:curvature-tensor-symmetries"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CovariantDerivative.IsMetricCompatible.ricciTensor_comm",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Curvature/Ricci.lean",
+  "kind": "theorem",
+  "line": 110,
+  "labels": [
+   "prop:ricci-curvature"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CovariantDerivative.IsMetricCompatible.sectionalCurvature_comm",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Curvature/Sectional/Basic.lean",
+  "kind": "theorem",
+  "line": 137,
+  "labels": [
+   "thm:constant-sectional-curvature"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CovariantDerivative.curvatureOperator",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Curvature/Basic.lean",
+  "kind": "def",
+  "line": 93,
+  "labels": [
+   "def:riemann-curvature-tensor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CovariantDerivative.curvatureTensor",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Curvature/Tensor.lean",
+  "kind": "def",
+  "line": 152,
+  "labels": [
+   "prop:curvature-tensor-symmetries"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CovariantDerivative.curvatureTensor_antisymm",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Curvature/Tensor.lean",
+  "kind": "theorem",
+  "line": 234,
+  "labels": [
+   "prop:curvature-tensor-symmetries"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CovariantDerivative.curvatureTensor_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Curvature/Tensor.lean",
+  "kind": "theorem",
+  "line": 166,
+  "labels": [
+   "prop:curvature-tensor-symmetries"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CovariantDerivative.curvatureTensor_cyclic_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Curvature/Bianchi.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "prop:curvature-tensor-symmetries"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CovariantDerivative.hasSectionalCurvatureAt_iff_curvatureTensor_eq_smul_inner_sub",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Curvature/Polarization.lean",
+  "kind": "theorem",
+  "line": 136,
+  "labels": [
+   "thm:constant-sectional-curvature"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CovariantDerivative.ricciTensor",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Curvature/Ricci.lean",
+  "kind": "def",
+  "line": 79,
+  "labels": [
+   "def:ricci-curvature"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CovariantDerivative.ricciTensor_eq_sum_inner",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Curvature/Ricci.lean",
+  "kind": "theorem",
+  "line": 102,
+  "labels": [
+   "prop:ricci-curvature"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CovariantDerivative.scalarCurvature",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Curvature/Scalar/Basic.lean",
+  "kind": "def",
+  "line": 67,
+  "labels": [
+   "def:ricci-curvature"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CovariantDerivative.scalarCurvature_eq_sum",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Curvature/Scalar/Basic.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "prop:ricci-curvature"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CovariantDerivative.scalarCurvature_eq_sum_inner_curvatureTensor",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Curvature/Scalar/Basic.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "prop:ricci-curvature"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CovariantDerivative.sectionalCurvature",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Curvature/Sectional/Basic.lean",
+  "kind": "def",
+  "line": 82,
+  "labels": [
+   "def:sectional-curvature"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CovariantDerivative.sectionalCurvature_add_smul_right",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Curvature/Sectional/Basic.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "thm:constant-sectional-curvature"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CovariantDerivative.sectionalCurvature_smul_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Curvature/Sectional/Basic.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "thm:constant-sectional-curvature"
   ],
   "sha256": null,
   "group": 2,
@@ -133662,6 +134169,150 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsLocalRiemannianIsometry.mfderiv_curvatureTensor",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Isometry/Curvature.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "thm:riemannian-isometry-curvature"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsLocalRiemannianIsometry.mfderiv_leviCivitaConnection_mpullback",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Isometry/LeviCivita.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "thm:riemannian-isometry-curvature"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsLocalRiemannianIsometry.ricciTensor_mfderiv",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Isometry/Curvature.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "thm:riemannian-isometry-curvature"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsLocalRiemannianIsometry.scalarCurvature_map",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Isometry/Curvature.lean",
+  "kind": "theorem",
+  "line": 213,
+  "labels": [
+   "thm:riemannian-isometry-curvature"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsLocalRiemannianIsometry.sectionalCurvature_mfderiv",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Isometry/Curvature.lean",
+  "kind": "theorem",
+  "line": 190,
+  "labels": [
+   "thm:riemannian-isometry-curvature"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Manifold.christoffelSecondKind",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita/Christoffel/Basic.lean",
+  "kind": "def",
+  "line": 193,
+  "labels": [
+   "thm:levi-civita-connection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Manifold.conformalConnectionTensor_exp_two_mul_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita/Conformal.lean",
+  "kind": "theorem",
+  "line": 158,
+  "labels": [
+   "prop:conformal-levi-civita-connection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Manifold.covariantDerivative_eq_add_christoffelForm",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/LocalFrame.lean",
+  "kind": "theorem",
+  "line": 409,
+  "labels": [
+   "prop:hyperbolic-levi-civita-connection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Manifold.curvatureTensor_leviCivitaConnection_model_space",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Curvature/VectorSpace.lean",
+  "kind": "theorem",
+  "line": 50,
+  "labels": [
+   "prop:euclidean-metric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Manifold.leviCivitaConnection_eq_fderiv_model_space",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita/VectorSpace.lean",
+  "kind": "theorem",
+  "line": 219,
+  "labels": [
+   "prop:conformal-levi-civita-connection",
+   "prop:euclidean-metric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Manifold.leviCivitaConnection_model_space_eq_fderiv_add_christoffelSecondKind",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita/VectorSpace.lean",
+  "kind": "theorem",
+  "line": 190,
+  "labels": [
+   "thm:levi-civita-connection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.MemBMO",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Function/BoundedMeanOscillation.lean",
@@ -133669,6 +134320,19 @@
   "line": 217,
   "labels": [
    "def:bounded-mean-oscillation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.MetricSpace.ofRiemannianMetric",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Distance.lean",
+  "kind": "def",
+  "line": 596,
+  "labels": [
+   "thm:riemannian-distance"
   ],
   "sha256": null,
   "group": 2,
@@ -134744,6 +135408,87 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.RiemannianIsometry",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Isometry/Basic.lean",
+  "kind": "structure",
+  "line": 48,
+  "labels": [
+   "def:riemannian-isometry"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.RiemannianIsometry.measurePreserving_riemannianVolume",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/VolumeDensity/Isometry.lean",
+  "kind": "theorem",
+  "line": 331,
+  "labels": [
+   "prop:hyperbolic-volume",
+   "prop:riemannian-volume-invariance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.RiemannianIsometry.pathELength_comp",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Isometry/Basic.lean",
+  "kind": "theorem",
+  "line": 262,
+  "labels": [
+   "prop:riemannian-isometry-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.RiemannianIsometry.riemannianEDist_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Isometry/Distance.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "cor:hyperbolic-isometries-riemannian",
+   "prop:hyperbolic-space-similarities",
+   "prop:riemannian-isometry-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.RiemannianIsometry.symm",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Isometry/Basic.lean",
+  "kind": "def",
+  "line": 128,
+  "labels": [
+   "prop:riemannian-isometry-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.RiemannianIsometry.trans",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Isometry/Basic.lean",
+  "kind": "def",
+  "line": 198,
+  "labels": [
+   "prop:riemannian-isometry-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.SeqLowerSemicontinuousOn",
   "source": "tauceti",
   "file": "TauCeti/Topology/Semicontinuity/Sequences.lean",
@@ -134949,6 +135694,19 @@
   "line": 100,
   "labels": [
    "prop:triangles-compact-convex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.hasConstantSectionalCurvature",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Riemannian/HalfSpace.lean",
+  "kind": "theorem",
+  "line": 208,
+  "labels": [
+   "thm:hyperbolic-space-curvature"
   ],
   "sha256": null,
   "group": 2,
@@ -135170,7 +135928,8 @@
   "kind": "theorem",
   "line": 177,
   "labels": [
-   "thm:hyperbolic-least-length"
+   "thm:hyperbolic-least-length",
+   "thm:hyperbolic-riemannian-distance"
   ],
   "sha256": null,
   "group": 2,
@@ -135185,6 +135944,19 @@
   "labels": [
    "thm:isometry-group-hyperbolic-plane",
    "thm:moebius-isometries"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.poincareRiemannianMetric",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Riemannian/Basic.lean",
+  "kind": "def",
+  "line": 128,
+  "labels": [
+   "def:hyperbolic-metric"
   ],
   "sha256": null,
   "group": 2,
@@ -135256,6 +136028,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.UpperHalfPlane.upperHalfSpaceIsometry",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Riemannian/HalfSpace.lean",
+  "kind": "def",
+  "line": 134,
+  "labels": [
+   "prop:hyperbolic-metric-isometries"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.upperHalfSpaceIsometryEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Riemannian/HalfSpace.lean",
+  "kind": "def",
+  "line": 390,
+  "labels": [
+   "prop:hyperbolic-space-formulas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.UpperHalfPlane.volume_idealRegion",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/IdealRegion.lean",
@@ -135302,6 +136100,728 @@
   "line": 712,
   "labels": [
    "thm:gauss-bonnet-triangles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Basic.lean",
+  "kind": "def",
+  "line": 98,
+  "labels": [
+   "def:hyperbolic-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.christoffelMap_leviCivitaConnection_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Connection.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "prop:hyperbolic-levi-civita-connection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.coe_inversion_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Isometry/UpperHalfSpace.lean",
+  "kind": "theorem",
+  "line": 164,
+  "labels": [
+   "def:hyperbolic-space-similarity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.coe_similarity_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 609,
+  "labels": [
+   "def:hyperbolic-space-similarity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.cosh_dist",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Distance.lean",
+  "kind": "theorem",
+  "line": 294,
+  "labels": [
+   "prop:hyperbolic-space-formulas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.cosh_dist_smul_basePoint",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Mobius/ProperAction.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "prop:sl2c-displacement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.curvatureTensor_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Curvature.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "thm:hyperbolic-space-curvature"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.denom",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Mobius/Basic.lean",
+  "kind": "def",
+  "line": 104,
+  "labels": [
+   "def:sl2c-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.dist_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Distance.lean",
+  "kind": "theorem",
+  "line": 249,
+  "labels": [
+   "def:hyperbolic-space",
+   "thm:hyperbolic-riemannian-distance",
+   "thm:hyperbolic-space-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.dist_ofUpperHalfPlane",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Mobius/Distance.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "prop:hyperbolic-plane-in-three-space",
+   "prop:hyperbolic-space-vertical-planes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.dist_of_fst_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Distance.lean",
+  "kind": "theorem",
+  "line": 304,
+  "labels": [
+   "prop:hyperbolic-space-formulas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.exists_eq_similarity_or_exists_eq_inversion_mul_similarity",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Isometry/UpperHalfSpace.lean",
+  "kind": "theorem",
+  "line": 383,
+  "labels": [
+   "thm:hyperbolic-space-isometries"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.exists_smul_basePoint_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Mobius/Basic.lean",
+  "kind": "theorem",
+  "line": 316,
+  "labels": [
+   "prop:sl2c-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.exists_smul_eq_self_of_isOfFinOrder",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Mobius/FixedPoint.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "thm:sl2c-fixed-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.exists_smul_eq_self_of_trace_eq_ofReal",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Mobius/FixedPoint.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "thm:sl2c-fixed-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.fst_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Mobius/Basic.lean",
+  "kind": "theorem",
+  "line": 220,
+  "labels": [
+   "def:sl2c-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.hasConstantSectionalCurvature",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Curvature.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "thm:hyperbolic-space-curvature"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.height",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Basic.lean",
+  "kind": "def",
+  "line": 158,
+  "labels": [
+   "def:hyperbolic-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.height_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Mobius/Basic.lean",
+  "kind": "theorem",
+  "line": 229,
+  "labels": [
+   "def:sl2c-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.inner_mfderiv_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Mobius/Isometry.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "thm:sl2c-isometries"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.instCompleteSpace",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Distance.lean",
+  "kind": "instance",
+  "line": 82,
+  "labels": [
+   "cor:hyperbolic-space-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.instMetricSpace",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Distance.lean",
+  "kind": "instance",
+  "line": 78,
+  "labels": [
+   "cor:hyperbolic-space-topology",
+   "thm:hyperbolic-riemannian-distance",
+   "thm:hyperbolic-space-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.instProperSpace",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Distance.lean",
+  "kind": "instance",
+  "line": 86,
+  "labels": [
+   "cor:hyperbolic-space-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.inversion",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Isometry/UpperHalfSpace.lean",
+  "kind": "def",
+  "line": 132,
+  "labels": [
+   "def:hyperbolic-space-similarity",
+   "prop:hyperbolic-metric-isometries"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.inversion_eq_similarity_mul_inversion_mul_similarity",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Isometry/UpperHalfSpace.lean",
+  "kind": "theorem",
+  "line": 210,
+  "labels": [
+   "prop:hyperbolic-space-similarities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.inversion_mul_self",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Isometry/UpperHalfSpace.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "prop:hyperbolic-space-similarities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.isProperMap_psl_smul_basePoint",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Mobius/ProperAction.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "thm:sl2c-proper-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.isProperMap_smul_basePoint",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Mobius/ProperAction.lean",
+  "kind": "theorem",
+  "line": 121,
+  "labels": [
+   "thm:sl2c-proper-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.leviCivitaConnection_const_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Connection.lean",
+  "kind": "theorem",
+  "line": 121,
+  "labels": [
+   "prop:hyperbolic-levi-civita-connection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.map_coe_riemannianVolume",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Volume.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "prop:hyperbolic-volume"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.mem_center_iff_forall_smul_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Mobius/Basic.lean",
+  "kind": "theorem",
+  "line": 367,
+  "labels": [
+   "prop:sl2c-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.mobius",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Mobius/Basic.lean",
+  "kind": "def",
+  "line": 159,
+  "labels": [
+   "def:sl2c-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.mobius_mul",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Mobius/Basic.lean",
+  "kind": "theorem",
+  "line": 190,
+  "labels": [
+   "prop:sl2c-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.mobius_one",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Mobius/Basic.lean",
+  "kind": "theorem",
+  "line": 185,
+  "labels": [
+   "prop:sl2c-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.normSq_coe_mul_toQuaternion_add",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Mobius/Basic.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "prop:sl2c-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.ofUpperHalfPlane",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Mobius/Distance.lean",
+  "kind": "def",
+  "line": 65,
+  "labels": [
+   "prop:hyperbolic-plane-in-three-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.ofUpperHalfPlane_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Mobius/Distance.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "prop:hyperbolic-plane-in-three-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.properlyDiscontinuousSMul_of_discrete",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Kleinian/Basic.lean",
+  "kind": "instance",
+  "line": 65,
+  "labels": [
+   "thm:sl2c-proper-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.pslToIsom",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Mobius/Isometry.lean",
+  "kind": "def",
+  "line": 200,
+  "labels": [
+   "thm:isometries-hyperbolic-three-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.pslToIsom_injective",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Mobius/Isometry.lean",
+  "kind": "theorem",
+  "line": 231,
+  "labels": [
+   "thm:isometries-hyperbolic-three-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.ricciTensor_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Curvature.lean",
+  "kind": "theorem",
+  "line": 144,
+  "labels": [
+   "thm:hyperbolic-space-curvature"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.riemannianMetric",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Basic.lean",
+  "kind": "def",
+  "line": 510,
+  "labels": [
+   "def:hyperbolic-metric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.riemannianMetric_inner",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 535,
+  "labels": [
+   "def:hyperbolic-metric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.riemannianVolume_setOf_fst_mem_and_height_mem_Icc",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Volume.lean",
+  "kind": "theorem",
+  "line": 229,
+  "labels": [
+   "prop:hyperbolic-volume"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.riemannianVolume_setOf_fst_mem_and_le_height",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Volume.lean",
+  "kind": "theorem",
+  "line": 201,
+  "labels": [
+   "prop:hyperbolic-volume"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.scalarCurvature_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Curvature.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "thm:hyperbolic-space-curvature"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.similarity",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Basic.lean",
+  "kind": "def",
+  "line": 580,
+  "labels": [
+   "def:hyperbolic-space-similarity",
+   "prop:hyperbolic-metric-isometries"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.similarity_inv",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 653,
+  "labels": [
+   "prop:hyperbolic-space-similarities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.similarity_mul_similarity",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 642,
+  "labels": [
+   "prop:hyperbolic-space-similarities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.similarity_one",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 636,
+  "labels": [
+   "prop:hyperbolic-space-similarities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.slToIsom",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Mobius/Isometry.lean",
+  "kind": "def",
+  "line": 178,
+  "labels": [
+   "thm:sl2c-isometries"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.slToIsom_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Mobius/Isometry.lean",
+  "kind": "theorem",
+  "line": 183,
+  "labels": [
+   "thm:sl2c-isometries"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.smul_basePoint_eq_basePoint_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Mobius/Basic.lean",
+  "kind": "theorem",
+  "line": 407,
+  "labels": [
+   "prop:sl2c-stabiliser"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.stabilizer_basePoint",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Mobius/Basic.lean",
+  "kind": "theorem",
+  "line": 459,
+  "labels": [
+   "prop:sl2c-stabiliser"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfSpace.toQuaternion_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Mobius/Basic.lean",
+  "kind": "theorem",
+  "line": 235,
+  "labels": [
+   "prop:sl2c-action"
   ],
   "sha256": null,
   "group": 2,
@@ -138032,6 +139552,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.chartVolumeDensity",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/VolumeDensity/Basic.lean",
+  "kind": "def",
+  "line": 59,
+  "labels": [
+   "def:riemannian-volume"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.coe_w1pVanishingOnSubmodule",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/W1p/BoundaryPart.lean",
@@ -139635,6 +141168,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.riemannianVolume",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/VolumeDensity/Volume.lean",
+  "kind": "def",
+  "line": 109,
+  "labels": [
+   "def:riemannian-volume"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.riemannianVolume_apply_eq_setLIntegral_of_subset",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/VolumeDensity/Volume.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "def:riemannian-volume"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.riemannianVolume_image_of_inner_mfderiv",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/VolumeDensity/Isometry.lean",
+  "kind": "theorem",
+  "line": 230,
+  "labels": [
+   "prop:riemannian-volume-invariance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.roomsAndPassages",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/RoomsAndPassages.lean",
@@ -140260,6 +141832,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "UpperHalfPlane.coe_upperHalfSpaceIsometry_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Riemannian/HalfSpace.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "prop:hyperbolic-space-formulas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "UpperHalfPlane.curvatureTensor_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Riemannian/HalfSpace.lean",
+  "kind": "theorem",
+  "line": 217,
+  "labels": [
+   "thm:hyperbolic-space-curvature"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "UpperHalfPlane.discCoordinate",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/DiscCoordinate.lean",
@@ -140351,13 +141949,40 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "UpperHalfPlane.poincareRiemannianMetric_inner",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Riemannian/Basic.lean",
+  "kind": "theorem",
+  "line": 136,
+  "labels": [
+   "def:hyperbolic-metric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "UpperHalfPlane.riemannianEDist_eq_edist",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Riemannian/Distance.lean",
   "kind": "theorem",
   "line": 222,
   "labels": [
-   "thm:hyperbolic-least-length"
+   "thm:hyperbolic-least-length",
+   "thm:hyperbolic-riemannian-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "UpperHalfPlane.riemannianVolume_eq_volume",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Riemannian/Basic.lean",
+  "kind": "theorem",
+  "line": 199,
+  "labels": [
+   "prop:hyperbolic-volume"
   ],
   "sha256": null,
   "group": 2,

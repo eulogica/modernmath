@@ -1,0 +1,219 @@
+# Formalisations of statements of the area Differential geometry (53-XX)
+# (see formal/README.md).
+
+def:riemannian-metric-open-set:
+  - decl: Bundle.ContMDiffRiemannianMetric
+    match: definition
+    note: >-
+      An inner product on each fibre of a vector bundle that depends smoothly on the
+      point. The Riemannian metrics of the page are those on the tangent bundle of
+      the manifold U, for n = ∞. The field isVonNBounded, that the unit balls are
+      bounded, holds automatically in finite dimension. Lean often carries the
+      metric as an instance RiemannianBundle on the tangent spaces.
+    checked: 2026-12-25
+  - decl: [Bundle.ContMDiffRiemannianMetric.rescale, Bundle.ContMDiffRiemannianMetric.rescale_inner]
+    source: tauceti
+    match: definition
+    note: >-
+      The metric f · g for a smooth function f > 0. The conformal metrics of the
+      page are those obtained from the Euclidean metric with f = λ².
+    checked: 2026-12-25
+
+def:riemannian-distance:
+  - decl: [Manifold.pathELength, Manifold.riemannianEDist]
+    match: definition
+    note: >-
+      For a manifold with a norm on each tangent space. The length is the integral
+      of the norm of the derivative, with values in [0, ∞]. The distance is the
+      infimum over continuously differentiable paths on [0, 1]; it is ∞ if no such
+      path joins the points. The page allows piecewise continuously differentiable
+      curves. The infimum is the same, since such a curve can be reparametrised so
+      that its velocity is 0 at the corners.
+    checked: 2026-12-25
+
+thm:riemannian-distance:
+  - decl: [Manifold.riemannianEDist_comm, Manifold.riemannianEDist_triangle, PseudoEMetricSpace.ofRiemannianMetric, EMetricSpace.ofRiemannianMetric]
+    match: partial
+    note: >-
+      For a manifold with a continuous Riemannian metric. The two structures say
+      that riemannianEDist is an extended distance and that its topology is the
+      topology of the manifold: they are built on the given topology. The page takes
+      a connected set, where the distance is finite.
+    checked: 2026-12-25
+  - decl: TauCeti.MetricSpace.ofRiemannianMetric
+    source: tauceti
+    match: general
+    note: >-
+      The structure of a metric space on a connected manifold with a continuous
+      Riemannian metric, whose distance is riemannianEDist and whose topology is
+      that of the manifold. The page treats the open sets of Euclidean space.
+    checked: 2026-12-25
+
+def:riemannian-isometry:
+  - decl: TauCeti.RiemannianIsometry
+    source: tauceti
+    match: definition
+    note: >-
+      A diffeomorphism of class C^∞ between manifolds with Riemannian metrics whose
+      derivative at each point preserves the inner products. The page takes open
+      sets of Euclidean space.
+    checked: 2026-12-25
+
+prop:riemannian-isometry-distance:
+  - decl: [TauCeti.RiemannianIsometry.symm, TauCeti.RiemannianIsometry.trans, TauCeti.RiemannianIsometry.pathELength_comp, TauCeti.RiemannianIsometry.riemannianEDist_eq]
+    source: tauceti
+    match: general
+    note: >-
+      For Riemannian isometries between manifolds. symm and trans are the inverse
+      and the composition, item (1). The two theorems are items (2) and (3). The
+      length is taken for any map from ℝ to the manifold, and the distance has
+      values in [0, ∞], so that connectedness is not needed.
+    checked: 2026-12-25
+
+def:levi-civita-connection:
+  - decl: [CovariantDerivative, CovariantDerivative.torsion, CovariantDerivative.IsMetricCompatible, CovariantDerivative.IsLeviCivitaConnection]
+    match: definition
+    note: >-
+      A CovariantDerivative takes a section σ and a point x to the linear map v ↦
+      ∇_v σ, so that ∇ is linear over functions in the direction by definition; the
+      Leibniz rule is required where σ is differentiable. The Levi-Civita connection
+      is one on the tangent bundle that is compatible with the metric and has
+      torsion 0. These are the two identities of the page, written as the vanishing
+      of two tensors.
+    checked: 2026-12-25
+
+thm:levi-civita-connection:
+  - decl: [CovariantDerivative.IsLeviCivitaConnection.apply_eq, CovariantDerivative.IsLeviCivitaConnection.uniqueness, CovariantDerivative.leviCivitaConnection, CovariantDerivative.isLeviCivitaConnection_leviCivitaConnection]
+    match: general
+    note: >-
+      For manifolds of finite dimension with a continuously differentiable
+      Riemannian metric. apply_eq is the Koszul formula, uniqueness says that two
+      Levi-Civita connections agree on differentiable vector fields, and
+      leviCivitaConnection is one of them. The formula with the functions Γ is the
+      next link.
+    checked: 2026-12-25
+  - decl: [TauCeti.Manifold.leviCivitaConnection_model_space_eq_fderiv_add_christoffelSecondKind, TauCeti.Manifold.christoffelSecondKind]
+    source: tauceti
+    match: partial
+    note: >-
+      The formula ∇_u V = ∂_u V + Γ(u, V) for a Riemannian metric on the whole of a
+      vector space of finite dimension. The bilinear map Γ is written without
+      coordinates, with the inverse of the metric; its components in a basis are the
+      functions Γ of the page.
+    checked: 2026-12-25
+
+prop:conformal-levi-civita-connection:
+  - decl: [Bundle.ContMDiffRiemannianMetric.leviCivitaConnection_rescale_apply, TauCeti.Manifold.conformalConnectionTensor_exp_two_mul_apply, TauCeti.Manifold.leviCivitaConnection_eq_fderiv_model_space]
+    source: tauceti
+    match: general
+    note: >-
+      The first theorem compares the connections of f · g and g on a manifold, for a
+      function f > 0. The second gives the difference for f = exp(2φ): it is dφ(w) v
+      + dφ(v) w - ⟨v, w⟩ grad φ. The third says that the connection of the Euclidean
+      metric is the derivative. Together they give the formula of the page, with φ
+      for its function f.
+    checked: 2026-12-25
+
+def:riemann-curvature-tensor:
+  - decl: CovariantDerivative.curvatureOperator
+    source: tauceti
+    match: definition
+    note: >-
+      For a covariant derivative on any vector bundle over a manifold, with the same
+      sign as on the page. The curvature tensor of a Riemannian metric is the case
+      of its Levi-Civita connection.
+    checked: 2026-12-25
+
+prop:curvature-tensor-symmetries:
+  - decl: [CovariantDerivative.curvatureTensor, CovariantDerivative.curvatureTensor_apply, CovariantDerivative.curvatureTensor_antisymm, CovariantDerivative.curvatureTensor_cyclic_eq_zero, CovariantDerivative.IsMetricCompatible.inner_curvatureTensor_eq_neg, CovariantDerivative.IsMetricCompatible.inner_curvatureTensor_swap_pairs]
+    source: tauceti
+    match: general
+    note: >-
+      The first two are item (1): a trilinear map on the tangent space, which gives
+      the curvature operator on smooth fields. The other four are the identities of
+      item (2), in the same order. They are proved for connections with the
+      properties that each needs: torsion 0 for the Bianchi identity, compatibility
+      with the metric for the third, and both for the fourth.
+    checked: 2026-12-25
+
+def:sectional-curvature:
+  - decl: [CovariantDerivative.sectionalCurvature, CovariantDerivative.HasConstantSectionalCurvature]
+    source: tauceti
+    match: definition
+    note: >-
+      The quotient of ⟨R(u, v) v, u⟩ by the determinant of the Gram matrix of u and
+      v, which is the denominator of the page. It is defined for all u and v, with
+      the value 0 if they are linearly dependent.
+    checked: 2026-12-25
+
+thm:constant-sectional-curvature:
+  - decl: [CovariantDerivative.sectionalCurvature_smul_smul, CovariantDerivative.sectionalCurvature_add_smul_right, CovariantDerivative.IsMetricCompatible.sectionalCurvature_comm, CovariantDerivative.hasSectionalCurvatureAt_iff_curvatureTensor_eq_smul_inner_sub]
+    source: tauceti
+    match: general
+    note: >-
+      The first three say that the sectional curvature does not change when u and v
+      are multiplied by nonzero numbers, when a multiple of u is added to v, and
+      when u and v are exchanged. These changes connect any two bases of a plane,
+      which is item (1). The last theorem is item (2), on a manifold.
+    checked: 2026-12-25
+
+def:ricci-curvature:
+  - decl: [CovariantDerivative.ricciTensor, CovariantDerivative.scalarCurvature]
+    source: tauceti
+    match: definition
+    note: >-
+      The trace of w ↦ R(w, u) v, and the trace of this form with respect to the
+      metric, for a connection on the tangent bundle.
+    checked: 2026-12-25
+
+prop:ricci-curvature:
+  - decl: [CovariantDerivative.IsMetricCompatible.ricciTensor_comm, CovariantDerivative.ricciTensor_eq_sum_inner, CovariantDerivative.scalarCurvature_eq_sum, CovariantDerivative.scalarCurvature_eq_sum_inner_curvatureTensor, CovariantDerivative.HasSectionalCurvatureAt.ricciTensor_eq, CovariantDerivative.HasSectionalCurvatureAt.scalarCurvature_eq]
+    source: tauceti
+    match: general
+    note: >-
+      On a manifold. The first four are item (1). In the sum of the fourth, the term
+      of a pair (i, j) is the sectional curvature on b_i and b_j if i ≠ j, and 0 if
+      i = j. The last two are item (2).
+    checked: 2026-12-25
+
+prop:euclidean-metric:
+  - decl: [TauCeti.Manifold.leviCivitaConnection_eq_fderiv_model_space, TauCeti.Manifold.curvatureTensor_leviCivitaConnection_model_space]
+    source: tauceti
+    match: partial
+    note: >-
+      The connection and the curvature of the Euclidean metric on the whole space.
+      That the Riemannian distance of the whole space is the Euclidean distance is
+      an unnamed instance of IsRiemannianManifold in Mathlib.
+    checked: 2026-12-25
+
+thm:riemannian-isometry-curvature:
+  - decl: [TauCeti.IsLocalRiemannianIsometry.mfderiv_leviCivitaConnection_mpullback, TauCeti.IsLocalRiemannianIsometry.mfderiv_curvatureTensor, TauCeti.IsLocalRiemannianIsometry.ricciTensor_mfderiv, TauCeti.IsLocalRiemannianIsometry.scalarCurvature_map, TauCeti.IsLocalRiemannianIsometry.sectionalCurvature_mfderiv]
+    source: tauceti
+    match: general
+    note: >-
+      For local isometries between manifolds. The first theorem is item (1): it
+      starts from a vector field on the target and pulls it back, which for a
+      Riemannian isometry is the inverse of the operation of the page. The others
+      are item (2).
+    checked: 2026-12-25
+
+def:riemannian-volume:
+  - decl: [TauCeti.riemannianVolume, TauCeti.chartVolumeDensity, TauCeti.riemannianVolume_apply_eq_setLIntegral_of_subset]
+    source: tauceti
+    match: definition
+    note: >-
+      A measure on a manifold with a Riemannian metric. The theorem says that in a
+      chart it is the integral of the square root of the determinant of the matrix
+      of the metric, which is the definition of the page for an open set.
+    checked: 2026-12-25
+
+prop:riemannian-volume-invariance:
+  - decl: [TauCeti.RiemannianIsometry.measurePreserving_riemannianVolume, TauCeti.riemannianVolume_image_of_inner_mfderiv]
+    source: tauceti
+    match: general
+    note: >-
+      The first theorem says that a Riemannian isometry between manifolds preserves
+      the volume measures. The second is the equality of the volumes of a measurable
+      set and its image, for an injective map whose derivative preserves the inner
+      products on this set.
+    checked: 2026-12-25
