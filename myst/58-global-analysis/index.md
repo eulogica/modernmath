@@ -9,15 +9,14 @@ This area of [ModernMath](#sec-modernmath) is the area 58-XX of MSC2020, the
 Mathematics Subject Classification. Its pages treat, in the sub-area 58Axx General theory of differentiable
 manifolds, [charts, atlases, and smooth manifolds](#sec-smooth-manifolds), with spheres and projective spaces,
 [smooth maps and diffeomorphisms](#sec-smooth-maps-diffeomorphisms), [tangent vectors, derivatives of smooth maps, and the
-tangent bundle](#sec-tangent-bundle), [smooth partitions of unity, immersions, and embeddings](#sec-smooth-partitions-of-unity),
+tangent bundle](#sec-tangent-bundle-smooth-manifold), [smooth partitions of unity, immersions, and embeddings](#sec-smooth-partitions-of-unity),
 and [vector fields](#sec-vector-fields-integral-curves) with their Lie brackets and integral curves.
 Permanent tags assigned in this area begin with ZC.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/58-XX/) shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed at the foot of the page.
+with its sub-areas and subjects.
 
 On these pages a smooth manifold has a finite dimension, which is the same at all points, and no boundary, and its
 topology is a Hausdorff topology with a countable base. *Smooth* means infinitely differentiable. The Hausdorff property is used to extend functions by $0$ outside the
