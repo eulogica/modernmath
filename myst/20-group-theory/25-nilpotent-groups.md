@@ -4,9 +4,11 @@
 A nilpotent group is a group that can be built from the trivial group by finitely many central extensions. Abelian groups are nilpotent, and nilpotent
 groups are solvable. All finite groups whose order is a power of a prime number are nilpotent, and a finite group is nilpotent if and only if it is the
 direct product of its Sylow subgroups. An infinite example is the group of all matrices
+
 $$
 \begin{pmatrix}1&a&c\\0&1&b\\0&0&1\end{pmatrix}
 $$
+
 with integers $a$, $b$, and $c$. The matrices with $a=b=0$ form its centre, and the quotient by the centre is abelian.
 
 The page treats the two canonical central series of a group, the lower and the upper one. Then it shows that every proper subgroup of a nilpotent group is
