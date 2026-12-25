@@ -468,6 +468,6 @@ integrality is a separate condition. The Weyl group is a group of automorphisms 
 a Lie algebra with a nondegenerate Killing form is in `Mathlib/Algebra/Lie/Weights/RootSystem.lean`, by Andrew Yang.
 
 {prf:ref}`prop-root-system-weyl-group` and part (2) of {prf:ref}`thm-two-roots` were not found in Mathlib, but they are in Tau Ceti, by the Tau Ceti
-contributors, in the folder `TauCeti/LinearAlgebra/RootSystem` and in the file `TauCeti/LinearAlgebra/Reflection.lean`. Root data of the types $A_n$, $B_n$,
+contributors. In `TauCeti/LinearAlgebra` they are in the folder `RootSystem` and in the file `Reflection.lean`. Root data of the types $A_n$, $B_n$,
 $C_n$, and $D_n$ were not found in Mathlib either. They are in the folder `SimplyConnectedRootDatum` of Tau Ceti. The angles in part (3) of {prf:ref}`thm-two-roots`
 and the root systems $BC_n$ were found in neither of the two libraries.
