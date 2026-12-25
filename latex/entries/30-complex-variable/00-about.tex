@@ -1,26 +1,53 @@
 \section{About this area}\label{sec:about-complex-variable}
 
 This area of ModernMath (Page~\ref{sec:modernmath}) is the area 30-XX of MSC2020, the
-Mathematics Subject Classification. Its pages treat the holomorphic maps of the unit
-disc into itself, and the classification of Riemann surfaces up to conformal
-equivalence, measured by Borel reducibility.
+Mathematics Subject Classification. Its pages treat the theory
+of holomorphic functions, from the complex derivative and Cauchy's integral formula to the
+maximum modulus principle and the Schwarz lemma, the classification of Riemann surfaces up to conformal
+equivalence, measured by Borel reducibility, and the Riemann surfaces and limit
+sets of Fuchsian groups.
 Permanent tags assigned in this area begin with I; items that already had a tag
 keep it.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the front page (Page~\ref{sec:modernmath}) shows these groups, and
 the \href{https://modernmath.com/msc/30-XX/}{tree of ModernMath} shows the area
-with its sub-areas and subjects. \emph{30Cxx Geometric function theory} treats the
+with its sub-areas and subjects. \emph{30Axx General properties of functions of one complex variable} treats holomorphic
+functions, the Cauchy--Riemann equations, and power series
+(Page~\ref{sec:holomorphic-functions}). \emph{30Cxx Geometric function theory} treats the
+identity theorem, the maximum modulus principle, and the open mapping theorem
+(Page~\ref{sec:maximum-modulus-principle}); the maximum principle for unbounded
+regions, with the three lines theorem (Page~\ref{sec:phragmen-lindelof-principle}); and the
 Schwarz lemma and its invariant form, the Schwarz--Pick lemma, together with the
-automorphisms of the disc (Page~\ref{sec:schwarz-lemma}). \emph{30Fxx Riemann surfaces} treats the
+automorphisms of the disc (Page~\ref{sec:schwarz-lemma}).
+\emph{30Dxx Entire and meromorphic functions of one complex variable, and related topics}
+treats Liouville's theorem, the fundamental theorem of algebra, removable singularities, and
+limits of holomorphic functions (Page~\ref{sec:liouville-theorem}). \emph{30Exx Miscellaneous topics of analysis in the complex plane}
+treats path integrals, Cauchy's integral theorem and
+integral formula, and the Taylor series of a holomorphic function
+(Page~\ref{sec:cauchy-integral-formula}). \emph{30Fxx Riemann surfaces} treats the
 classification of Riemann surfaces (Page~\ref{sec:riemann-surfaces-classification}),
 whose main result is that conformal equivalence of Riemann
 surfaces is Borel bireducible with the universal countable Borel equivalence
-relation.
+relation. It also treats the discrete groups of isometries of the hyperbolic plane,
+the Fuchsian groups: their cusps (Page~\ref{sec:fuchsian-cusps}), J\o rgensen's
+inequality and the thick part (Page~\ref{sec:jorgensen-inequality}), their limit sets
+(Page~\ref{sec:limit-sets-fuchsian}), and the compact Riemann surfaces that they define,
+with the genus and the area (Page~\ref{sec:fuchsian-riemann-surfaces}).
+
+The pages on holomorphic functions rest on the basic theory of Banach spaces and of the
+integral of functions with values in them (Pages~\ref{sec:hahn-banach}
+and~\ref{sec:bochner-integral}). They should be read in this order:
+Page~\ref{sec:holomorphic-functions}, Page~\ref{sec:cauchy-integral-formula},
+Page~\ref{sec:liouville-theorem}, Page~\ref{sec:maximum-modulus-principle}, and Page~\ref{sec:phragmen-lindelof-principle}. The page on
+the Schwarz lemma follows the one on the maximum modulus principle. The theory of holomorphic functions is used in the spectral theory of
+the area Functional analysis (Page~\ref{sec:about-functional-analysis}), for instance on Page~\ref{sec:banach-algebras}.
 
 The Schwarz--Pick lemma says that holomorphic maps do not increase the hyperbolic distance
 of the disc. This distance is treated in the area Geometry
-(Page~\ref{sec:poincare-disc}).
+(Page~\ref{sec:poincare-disc}). The pages on Fuchsian groups rest on the fundamental
+domains and polygons of the same area (Page~\ref{sec:dirichlet-domains} and
+Page~\ref{sec:side-pairings}).
 
 Page~\ref{sec:riemann-surfaces-classification} rests on the countable Borel
 equivalence relations (Page~\ref{sec:countable-borel}) and the turbulence
@@ -34,13 +61,24 @@ the classification of finitely generated groups
 Group theory and generalizations (Page~\ref{sec:about-group-theory}) meet the same
 benchmarks.
 
-\paragraph{Conventions.} A Riemann surface is a connected complex manifold of
+\paragraph{Conventions.} On the pages on holomorphic functions, $U$ is an open subset of
+$\mathbb{C}$, and the functions have values in a complex Banach space $E$. The main case is
+$E=\mathbb{C}$. The open and the closed disc with centre $c$ and radius $R$ are $B(c,R)$ and
+$\overline B(c,R)$. A Riemann surface is a connected complex manifold of
 dimension one, and Riemann surfaces are compared up to conformal equivalence,
 that is, biholomorphic bijection. A complex domain is a connected open subset of
 $\mathbb{C}$; $\mathbb{H}$ is the upper half-plane and $\mathbb{D}$ the open unit
 disc.
 
 \history
+
+Cauchy's textbook of 1821 contains the criterion for the convergence of a power series
+\cite[Chapter~IX, \S2, Theorem~1]{Cauchy1821}. Whittaker and Watson trace the integral theorem to a
+memoir of Cauchy of 1825, and they attribute the Cauchy--Riemann equations to Riemann
+\cite[Sections~5.12 and~5.2]{WhittakerWatson1920}. According to Lebl, these equations first appeared
+in the work of d'Alembert \cite[Section~2.1, p.~28]{Lebl2026}. In 1900 Goursat explained that the
+integral theorem needs only the existence of the derivative \cite{Goursat1900}. Phragm\'en and
+Lindel\"of extended the maximum principle to unbounded regions in 1908 \cite{PhragmenLindelof1908}.
 
 Riemann surfaces are named after Riemann, whose paper of 1857 on Abelian functions rests on them
 \cite{Riemann1857}. The basic theorem on them is the uniformisation theorem: a simply connected
@@ -49,6 +87,9 @@ stated in 1883 that every analytic function can be uniformised, with a proof tha
 theorem was proved in 1907 by Koebe \cite{Koebe1907} and by Poincar\'e \cite{Poincare1907}. Its
 history up to that year is told in the book of de Saint-Gervais \cite{SaintGervais2016}. A Riemann
 surface is therefore the quotient of one of three surfaces by a discrete group of conformal maps.
+
+Poincar\'e introduced the Fuchsian groups in a note of 1881 \cite{Poincare1881a}, and he treated them, with their genus, in the memoir of 1882 \cite{Poincare1882}. The formula for the area in terms of the genus and the orders of the
+stabilisers, and the least possible area, are attributed to Siegel in Martin's survey \cite{Martin2013}.
 
 How complicated the invariants of a classification have to be is a question of logic. Becker, Henson,
 and Rubel considered it for plane domains in 1980 \cite{BeckerHensonRubel1980}, and Hjorth and

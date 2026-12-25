@@ -1,0 +1,206 @@
+\section{The Riemannian metric of hyperbolic space}\label{sec:hyperbolic-space-riemannian}
+
+The distance of hyperbolic space is the Riemannian distance of a conformal metric on the upper half-space: at a point of height $t$ the
+Euclidean inner product is divided by $t^2$ (Definition~\ref{def:hyperbolic-metric}). The sectional curvature of this metric is $-1$ at every point
+and on every plane.
+
+For example, the curve $\tau\mapsto(0,\tau)$ with $1\le\tau\le s$ has length $\int_1^s\tau^{-1}d\tau=\log s$, which is the hyperbolic distance of
+its ends. The set of the points $(x,t)$ with $x$ in the unit cube of $\mathbb{R}^{n-1}$ and $t\ge1$ is unbounded, but its volume is
+$\int_1^\infty t^{-n}dt=\frac1{n-1}$.
+
+This page contains:
+\begin{itemize}
+\item Definition~\ref{def:hyperbolic-metric}: the hyperbolic metric on the half-space and on the ball;
+\item Proposition~\ref{prop:hyperbolic-metric-isometries}: similarities, inversions, and the map between the two models are Riemannian isometries;
+\item Theorem~\ref{thm:hyperbolic-riemannian-distance}: the Riemannian distance is the hyperbolic distance;
+\item Corollary~\ref{cor:hyperbolic-isometries-riemannian}: maps that preserve the distance are Riemannian isometries;
+\item Proposition~\ref{prop:hyperbolic-levi-civita-connection}: the Levi-Civita connection;
+\item Theorem~\ref{thm:hyperbolic-space-curvature}: the curvature;
+\item Proposition~\ref{prop:hyperbolic-volume}: the volume, its invariance, and the volume over a set of the boundary.
+\end{itemize}
+
+Throughout, $n\ge2$, and $\mathbb{H}^n$ and $\mathbb{B}^n$ are the upper half-space and the unit ball of $\mathbb{R}^n$ with their hyperbolic distances
+$d$ (Definitions~\ref{def:hyperbolic-space} and~\ref{def:poincare-ball}). Points of $\mathbb{H}^n$ are written $p=(x,t)$ with $x\in\mathbb{R}^{n-1}$ and
+height $t>0$, and $e_n=(0,1)$. The notions of Riemannian geometry are those of Page~\ref{sec:riemannian-metrics-open-sets}.
+
+\subsection{The metric and the distance}
+
+\begin{definition}[Hyperbolic metric]\label{def:hyperbolic-metric}
+\uses{def:riemannian-metric-open-set, def:hyperbolic-space, def:poincare-ball}
+\origin{\cite[pp.~361--362, equation~(21)]{Beltrami1869}; \cite[Part~II, Section~4]{Riemann1868}}
+\source{\cite[Section~I.6.18]{BridsonHaefliger1999}; \cite[Section~7]{CannonFloydKenyonParry1997}}
+The \emph{hyperbolic metric} on $\mathbb{H}^n$ is the conformal metric
+\[
+g_{(x,t)}(u,v)=\frac{u\cdot v}{t^2}\qquad(u,v\in\mathbb{R}^n).
+\]
+The hyperbolic metric on $\mathbb{B}^n$ is the conformal metric
+\[
+g'_x(u,v)=\frac{4\,u\cdot v}{(1-|x|^2)^2}\qquad(u,v\in\mathbb{R}^n).
+\]
+\end{definition}
+
+\begin{proposition}[Isometries of the hyperbolic metric]\label{prop:hyperbolic-metric-isometries}
+\uses{def:hyperbolic-metric, def:riemannian-isometry, def:hyperbolic-space-similarity, thm:poincare-ball}
+\source{\cite[Sections~I.6.12--6.18]{BridsonHaefliger1999}; \cite[Section~4.3.3.2]{Petersen2016}}
+\begin{enumerate}
+\item Every similarity and every inversion of $\mathbb{H}^n$ is a Riemannian isometry of the hyperbolic metric of $\mathbb{H}^n$.
+\item The map $F\colon\mathbb{H}^n\to\mathbb{B}^n$ of Theorem~\ref{thm:poincare-ball} is a Riemannian isometry of the hyperbolic metrics.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{def:hyperbolic-metric, def:riemannian-isometry, def:hyperbolic-space-similarity, prop:hyperbolic-space-similarities, prop:riemannian-isometry-distance, thm:poincare-ball}
+(1) The derivative of $T_{c,A,b}$ is $c$ times an orthogonal map of $\mathbb{R}^n$, and $T_{c,A,b}$ multiplies the height by $c$. So
+$g$ is preserved. By Propositions~\ref{prop:hyperbolic-space-similarities} and~\ref{prop:riemannian-isometry-distance} it remains to treat the inversion $\sigma(p)=p/|p|^2$. Its derivative at $p$ is
+\[
+D\sigma(p)v=\frac1{|p|^2}\Bigl(v-\frac{2(p\cdot v)}{|p|^2}p\Bigr),
+\]
+that is, $|p|^{-2}$ times the reflection in the hyperplane orthogonal to $p$. So $D\sigma(p)u\cdot D\sigma(p)v=|p|^{-4}\,u\cdot v$. The
+height of $\sigma(p)$ is $t/|p|^2$, where $t$ is the height of $p$. Therefore $g_{\sigma(p)}(D\sigma(p)u,D\sigma(p)v)=g_p(u,v)$.
+
+(2) As $F(p)=-e_n+2(p+e_n)/|p+e_n|^2$, the same computation gives $DF(p)u\cdot DF(p)v=4|p+e_n|^{-4}\,u\cdot v$. By Theorem~\ref{thm:poincare-ball}, $F$ is
+bijective, and $1-|F(p)|^2=4t|p+e_n|^{-2}$. Hence
+\[
+g'_{F(p)}(DF(p)u,DF(p)v)=\frac{4\cdot4\,u\cdot v}{|p+e_n|^4}\cdot\frac{|p+e_n|^4}{16t^2}=g_p(u,v).
+\]
+The inverse of $F$ is given by the same formula as $F$, so it is smooth.
+\end{proof}
+
+\begin{theorem}[Hyperbolic distance as Riemannian distance]\label{thm:hyperbolic-riemannian-distance}
+\uses{def:hyperbolic-metric, def:riemannian-distance, def:hyperbolic-space, def:poincare-ball}
+\source{\cite[Proposition~I.6.17 and Section~I.6.18]{BridsonHaefliger1999}}
+On $\mathbb{H}^n$ and on $\mathbb{B}^n$ the Riemannian distance of the hyperbolic metric is the hyperbolic distance $d$. Any two points can be joined by a
+curve whose length is their distance.
+\end{theorem}
+
+\begin{proof}
+\uses{def:hyperbolic-metric, def:riemannian-distance, prop:hyperbolic-space-formulas, lem:hyperbolic-space-two-points, prop:hyperbolic-space-similarities, prop:hyperbolic-metric-isometries, prop:riemannian-isometry-distance, thm:poincare-ball}
+Let first $p=(0,s)$ and $q=(0,t)$ be points of $\mathbb{H}^n$ on the vertical half-line over $0$. Let
+$\gamma(\tau)=(x(\tau),h(\tau))$, with $a\le\tau\le b$, be a curve from $p$ to $q$. Then
+\[
+\ell_g(\gamma)=\int_a^b\frac{|\gamma'(\tau)|}{h(\tau)}\,d\tau\ge\int_a^b\frac{|h'(\tau)|}{h(\tau)}\,d\tau\ge\Bigl|\log\frac ts\Bigr|=d(p,q),
+\]
+where the last equation is Proposition~\ref{prop:hyperbolic-space-formulas}. For the segment from $p$ to $q$ there is equality. So the theorem holds for $p$ and $q$.
+
+Two arbitrary points of $\mathbb{H}^n$ are taken to points of this kind by a composition of similarities and an inversion
+(Lemma~\ref{lem:hyperbolic-space-two-points}), which preserves $d$ (Proposition~\ref{prop:hyperbolic-space-similarities}) and the lengths of curves
+(Propositions~\ref{prop:hyperbolic-metric-isometries} and~\ref{prop:riemannian-isometry-distance}). So the theorem holds on $\mathbb{H}^n$. The map $F$ of Theorem~\ref{thm:poincare-ball} preserves the hyperbolic distances and the lengths of
+curves, so the theorem holds on $\mathbb{B}^n$.
+\end{proof}
+
+\begin{corollary}[Isometries of the two structures]\label{cor:hyperbolic-isometries-riemannian}
+\uses{def:hyperbolic-metric, def:riemannian-isometry, def:hyperbolic-space, def:isometric-map}
+\source{\cite[Corollary~I.6.11, Proposition~I.6.13, and Remark~I.3.22]{BridsonHaefliger1999}}
+A map $\varphi\colon\mathbb{H}^n\to\mathbb{H}^n$ preserves the hyperbolic distance if and only if it is a Riemannian isometry of the hyperbolic metric.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:hyperbolic-space-isometries, prop:hyperbolic-metric-isometries, prop:riemannian-isometry-distance, thm:hyperbolic-riemannian-distance}
+If $\varphi$ preserves the distance, it is a similarity or the composition of an inversion and a similarity (Theorem~\ref{thm:hyperbolic-space-isometries}), hence a Riemannian isometry by
+Propositions~\ref{prop:hyperbolic-metric-isometries} and~\ref{prop:riemannian-isometry-distance}. Conversely, a Riemannian isometry preserves the Riemannian distance (Proposition~\ref{prop:riemannian-isometry-distance}), which is the hyperbolic distance by
+Theorem~\ref{thm:hyperbolic-riemannian-distance}.
+\end{proof}
+
+\subsection{Curvature and volume}
+
+\begin{proposition}[Levi-Civita connection of the hyperbolic metric]\label{prop:hyperbolic-levi-civita-connection}
+\uses{def:hyperbolic-metric, def:levi-civita-connection, thm:levi-civita-connection}
+The Levi-Civita connection of the hyperbolic metric on $\mathbb{H}^n$ is given, for vector fields $X$ and $Y$ on $\mathbb{H}^n$, at points of height $t$ by
+\[
+\nabla_XY=\partial_XY+\frac1t\bigl((X\cdot Y)\,e_n-(X\cdot e_n)\,Y-(Y\cdot e_n)\,X\bigr).
+\]
+\end{proposition}
+
+\begin{proof}
+\uses{prop:conformal-levi-civita-connection, def:hyperbolic-metric}
+The hyperbolic metric is $e^{2f}$ times the Euclidean metric for $f(x,t)=-\log t$, and $\operatorname{grad}f=-\frac1te_n$. So the claim is a case of
+Proposition~\ref{prop:conformal-levi-civita-connection}.
+\end{proof}
+
+\begin{theorem}[Curvature of hyperbolic space]\label{thm:hyperbolic-space-curvature}
+\uses{def:hyperbolic-metric, def:riemann-curvature-tensor, prop:curvature-tensor-symmetries, def:sectional-curvature, def:ricci-curvature}
+\origin{\cite[Part~II, Section~4]{Riemann1868}; \cite[pp.~360--362]{Beltrami1869}}
+\source{\cite[Section~4.3.3.2]{Petersen2016}; \cite[Section~36.1.2]{Voight2021}}
+Let $g$ be the hyperbolic metric on $\mathbb{H}^n$. Its curvature tensor is given by
+\[
+R_p(u,v)w=-\bigl(g_p(v,w)\,u-g_p(u,w)\,v\bigr)\qquad(p\in\mathbb{H}^n,\ u,v,w\in\mathbb{R}^n).
+\]
+It has constant sectional curvature $-1$, its Ricci curvature at $p$ is $-(n-1)g_p$, and its scalar curvature is $-n(n-1)$. The same holds for the hyperbolic metric on
+$\mathbb{B}^n$.
+\end{theorem}
+
+\begin{proof}
+\uses{prop:hyperbolic-levi-civita-connection, def:riemann-curvature-tensor, thm:constant-sectional-curvature, prop:ricci-curvature, prop:hyperbolic-metric-isometries, thm:riemannian-isometry-curvature}
+Let $u$, $v$, and $w$ be constant vector fields, let $u_n=u\cdot e_n$, and in the same way for the other vectors. By Proposition~\ref{prop:hyperbolic-levi-civita-connection}, $\nabla_vw=\frac1tW$ with the constant
+vector $W=(v\cdot w)e_n-v_nw-w_nv$. Since $\partial_u(t^{-1})=-u_nt^{-2}$, the same proposition gives
+\[
+t^2\,\nabla_u\nabla_vw=-u_nW+(u\cdot W)e_n-u_nW-W_nu=(u\cdot W)e_n-2u_nW-W_nu .
+\]
+Insert $u\cdot W=(v\cdot w)u_n-v_n(u\cdot w)-w_n(u\cdot v)$ and $W_n=v\cdot w-2v_nw_n$. This gives
+\[
+\begin{aligned}
+t^2\,\nabla_u\nabla_vw={}&-\bigl(u_n(v\cdot w)+v_n(u\cdot w)+w_n(u\cdot v)\bigr)e_n\\
+&+2u_nv_nw+2w_n(u_nv+v_nu)-(v\cdot w)u .
+\end{aligned}
+\]
+All terms but the last are symmetric in $u$ and $v$. As $[u,v]=0$, we obtain
+\[
+R(u,v)w=\nabla_u\nabla_vw-\nabla_v\nabla_uw=-\frac1{t^2}\bigl((v\cdot w)u-(u\cdot w)v\bigr),
+\]
+which is the formula for the curvature tensor. By Theorem~\ref{thm:constant-sectional-curvature} the sectional curvature is $-1$, and
+Proposition~\ref{prop:ricci-curvature} gives the Ricci curvature and the scalar curvature. The claim for $\mathbb{B}^n$ follows, since there is a Riemannian isometry from
+$\mathbb{H}^n$ to $\mathbb{B}^n$ (Proposition~\ref{prop:hyperbolic-metric-isometries}) and Riemannian isometries preserve the curvature (Theorem~\ref{thm:riemannian-isometry-curvature}).
+\end{proof}
+
+\begin{proposition}[Hyperbolic volume]\label{prop:hyperbolic-volume}
+\uses{def:hyperbolic-metric, def:riemannian-volume, def:hyperbolic-area, def:isometric-map}
+\source{\cite[Section~36.1.2]{Voight2021}; \cite[Sections~6 and~7]{CannonFloydKenyonParry1997}}
+The \emph{hyperbolic volume} $\operatorname{vol}$ on $\mathbb{H}^n$ is the Riemannian volume of the hyperbolic metric.
+\begin{enumerate}
+\item For every Borel set $E\subseteq\mathbb{H}^n$
+\[
+\operatorname{vol}(E)=\int_E\frac{dx\,dt}{t^n} .
+\]
+For $n=2$ this is the hyperbolic area of $E$, regarded as a subset of the upper half-plane.
+\item If $\varphi\colon\mathbb{H}^n\to\mathbb{H}^n$ preserves the hyperbolic distance, then $\operatorname{vol}(\varphi(E))=\operatorname{vol}(E)$.
+\item Let $A\subseteq\mathbb{R}^{n-1}$ be a Borel set with Lebesgue measure $|A|$, and let $0<a<b$. Then
+\[
+\operatorname{vol}\{(x,t):x\in A,\ a\le t\le b\}=\frac{|A|}{n-1}\Bigl(\frac1{a^{n-1}}-\frac1{b^{n-1}}\Bigr),
+\]
+\[
+\operatorname{vol}\{(x,t):x\in A,\ t\ge a\}=\frac{|A|}{(n-1)a^{n-1}} .
+\]
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{def:riemannian-volume, def:hyperbolic-metric, def:hyperbolic-area, cor:hyperbolic-isometries-riemannian, prop:riemannian-volume-invariance}
+(1) The metric is conformal with $\lambda(x,t)=1/t$, so its volume is the integral of $t^{-n}$ (Definition~\ref{def:riemannian-volume}). For $n=2$ see
+Definition~\ref{def:hyperbolic-area}.
+
+(2) By Corollary~\ref{cor:hyperbolic-isometries-riemannian} the map $\varphi$ is a Riemannian isometry, and Proposition~\ref{prop:riemannian-volume-invariance} applies.
+
+(3) By Fubini's theorem the first volume is $|A|\int_a^bt^{-n}\,dt$, and the second one is the limit for $b\to\infty$.
+\end{proof}
+
+\history
+
+In 1854 Riemann gave the line element of a space of constant curvature $\alpha$ as $\sqrt{\sum dx^2}$ divided by
+$1+\frac\alpha4\sum x^2$ \cite[Part~II, Section~4]{Riemann1868}. For $\alpha=-1$ and $x=2y$ this is the metric of the ball
+$\mathbb{B}^n$ in the variable $y$. Beltrami compared Riemann's definition of the curvature with that of Gauss, showed that the curvature of his spaces is constant and negative at every
+point and in every direction, and derived from them the metric of the half-space $\mathbb{H}^n$, which he attributes to Liouville for two dimensions
+\cite[pp.~360--362]{Beltrami1869}.
+
+Poincar\'e used the length and the area that belong to this metric on the half-plane in his memoir of 1882 on Fuchsian groups
+\cite[Section~II]{Poincare1882}.
+
+The page follows the book of Bridson and Haefliger, who show that the distance of hyperbolic space is the Riemannian distance and give the
+metrics of the two models \cite[Sections~I.6.17 and~I.6.18]{BridsonHaefliger1999}. The metrics, with the other models, are in the
+survey of Cannon, Floyd, Kenyon, and Parry \cite[Section~7]{CannonFloydKenyonParry1997}, and Petersen compares the half-space and the ball
+\cite[Section~4.3.3.2]{Petersen2016}. Voight gives the volume and the curvature in dimension $3$ \cite[Section~36.1]{Voight2021}.
+
+% formalisation-note
+
+The hyperbolic metric on the half-space, its Levi-Civita connection, its curvature, and its volume are formalised in Tau Ceti (the Tau Ceti contributors), in the folder
+\texttt{TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace}, over any finite-dimensional real inner product space in place of $\mathbb{R}^{n-1}$. The case of the
+hyperbolic plane is in the folder \texttt{TauCeti/Analysis/Complex/UpperHalfPlane/Riemannian}. The hyperbolic metric on the ball is not among the declarations linked here.

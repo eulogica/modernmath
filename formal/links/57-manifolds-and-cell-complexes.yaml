@@ -443,3 +443,162 @@ def:cw-decomposition:
       is, by a pushout of a sum of the inclusions of spheres into discs, and of an isomorphism of X with
       the colimit of the sequence.
     checked: 2026-12-24
+
+def:topological-manifold:
+  - decl: ChartedSpace
+    match: general
+    note: >-
+      A charted space on a model space has an atlas of homeomorphisms between open subsets of the
+      space and of the model space, which is here the Euclidean space. The Hausdorff property and
+      the countable base are separate assumptions.
+    checked: 2026-12-25
+
+prop:local-homology-manifolds:
+  - decl: [TauCeti.singularHomologyComplSingletonFinrankIso, TauCeti.isZero_singularHomology_complSingleton_of_ne, TauCeti.isIso_singularHomologyMap_compl_of_chart]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are part (1), with arbitrary coefficients. The third one is part (2),
+      for sets that are closed, bounded, and star-convex in a chart. Part (3) is not included.
+    checked: 2026-12-25
+
+def:orientation-manifold:
+  - decl: TauCeti.HomologicalOrientation
+    source: tauceti
+    match: definition
+    note: >-
+      A family of generators of the local homology groups with integral coefficients that is preserved
+      by the transport along paths, which is equivalent to the condition on coordinate balls.
+    checked: 2026-12-25
+
+lem:homology-compact-subset-manifold:
+  - decl: [TauCeti.isZero_localHomology_of_isCompact, TauCeti.eq_zero_of_forall_localHomologyRestriction_eq_zero, TauCeti.existsUnique_localHomologyRestriction_eq_of_isCompact]
+    source: tauceti
+    match: general
+    note: >-
+      Parts (1), (2), and (3), with coefficients in an arbitrary module. In the third declaration the
+      family of local classes is not assumed to consist of generators.
+    checked: 2026-12-25
+
+thm:fundamental-class:
+  - decl: [TauCeti.HomologicalOrientation.fundamentalClass, TauCeti.HomologicalOrientation.eq_fundamentalClass, TauCeti.HomologicalOrientation.fundamentalClassEquiv, TauCeti.HomologicalOrientation.realFundamentalClass, TauCeti.subsingleton_singularHomology_of_isEmpty_homologicalOrientation, TauCeti.isZero_singularHomology_of_compactSpace]
+    source: tauceti
+    match: partial
+    note: >-
+      The first three declarations are part (1) with integral coefficients, the fifth one is part (2)
+      with integral coefficients, and the last one is part (3) with arbitrary coefficients. The real
+      fundamental class is defined as the image of the integral one.
+    checked: 2026-12-25
+
+prop:orientations-coverings:
+  - decl: [TauCeti.HomologicalOrientation.eq_of_apply_eq, TauCeti.HomologicalOrientation.eq_or_eq_neg, TauCeti.HomologicalOrientation.comap, TauCeti.HomologicalOrientation.nonempty_of_simplyConnectedSpace]
+    source: tauceti
+    match: partial
+    note: >-
+      Parts (1) and (3), and part (2) for open embeddings in place of local homeomorphisms.
+    checked: 2026-12-25
+
+def:degree-manifolds:
+  - decl: [TauCeti.HomologicalOrientation.degree, TauCeti.HomologicalOrientation.mapFundamentalClass_eq_degree_smul]
+    source: tauceti
+    match: definition
+    note: >-
+      The degree is defined for proper maps of oriented manifolds that need not be compact, by means of
+      the local degree at a point. The second declaration is the equation of the definition for
+      compact manifolds.
+    checked: 2026-12-25
+
+prop:degree-manifolds:
+  - decl: [TauCeti.HomologicalOrientation.degree_id, TauCeti.HomologicalOrientation.degree_comp, TauCeti.HomologicalOrientation.degree_eq_of_homotopy, TauCeti.HomologicalOrientation.localDegree_eq_sum, TauCeti.HomologicalOrientation.surjective_of_degree_ne_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      The first three declarations are part (1). In part (2) the degree is a sum of local degrees over
+      open sets that separate the points of the fibre, and a map of non-zero degree is surjective.
+      Part (3) is not included.
+    checked: 2026-12-25
+
+ex:degree-spheres-tori:
+  - decl: TauCeti.degree_toHomologicalOrientation_zpow_circle
+    source: tauceti
+    match: partial
+    note: >-
+      The case of the circle: the map that sends z to its k-th power has the degree k, for every
+      integer k.
+    checked: 2026-12-25
+
+prop:fundamental-class-product:
+  - decl: [TopCat.shuffle, TopCat.ιChainComplex_tensorHom_ιChainComplex_shuffle_f, TopCat.singularHomologyCross, TauCeti.HomologicalOrientation.fundamentalClass_prod]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are the product of singular chains and its value on two simplices, a
+      signed sum over shuffles, and the third one is the product in homology. The last one says
+      that the product of the integral fundamental classes is the fundamental class for the product
+      orientation.
+    checked: 2026-12-25
+
+prop:gluing-along-spheres:
+  - decl: [TauCeti.ConnectedSum.compactSpace, TauCeti.ConnectedSum.connectedSpace, TauCeti.ConnectedSum.orientation]
+    source: tauceti
+    match: related
+    note: >-
+      The corresponding facts for smooth manifolds, where the centres of two balls are removed and the
+      punctured balls are glued by the inversion in a sphere.
+    checked: 2026-12-25
+
+def:connected-sum:
+  - decl: TauCeti.ConnectedSum
+    source: tauceti
+    match: definition
+    note: >-
+      The space is obtained from the complements of the centres of two balls, whose punctured balls are
+      glued by the inversion in the unit sphere. This gives a space homeomorphic to the one that is
+      defined here with the boundary spheres. The orientations are treated separately.
+    checked: 2026-12-25
+
+prop:connected-sum:
+  - decl: TauCeti.ConnectedSum.fundamentalGroupMulEquiv
+    source: tauceti
+    match: partial
+    note: >-
+      The isomorphism of the fundamental group with the free product in part (2), in dimension at least
+      three.
+    checked: 2026-12-25
+
+def:simplicial-volume:
+  - decl: TauCeti.HomologicalOrientation.simplicialVolume
+    source: tauceti
+    match: definition
+    note: >-
+      The manifold is compact and oriented, and it need not be connected.
+    checked: 2026-12-25
+
+prop:simplicial-volume-degree:
+  - decl: [TauCeti.HomologicalOrientation.abs_mul_simplicialVolume_le, TauCeti.HomologicalOrientation.simplicialVolume_eq_of_homotopyEquiv, TauCeti.HomologicalOrientation.simplicialVolume_eq_zero_of_one_lt_abs]
+    source: tauceti
+    match: partial
+    note: >-
+      Parts (1), (2), and (4). In the first and the third declaration the degree is the integer d for
+      which the image of the fundamental class is d times the fundamental class.
+    checked: 2026-12-25
+
+prop:straightening:
+  - decl: [TauCeti.ConvexRetract, TauCeti.ConvexRetract.straightSimplex, TauCeti.ConvexRetract.straighten, TauCeti.ConvexRetract.straighten_comp_straighten, TauCeti.ConvexRetract.straightenHomotopy, TauCeti.ConvexRetract.straighten_comp_toSSet_map, TauCeti.ConvexRetract.cylinderMap_comp_toSSet_map]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1). The space is a retract of a convex set by means of a continuous map into this set. The
+      straightening is a map of the singular simplicial set to itself, with a simplicial homotopy
+      from the identity map, and the last two declarations say that both are compatible with affine
+      maps.
+    checked: 2026-12-25
+
+def:closed-hyperbolic-manifold:
+  - decl: TauCeti.hyperboloidConvexRetract
+    source: tauceti
+    match: related
+    note: >-
+      Hyperbolic space in the hyperboloid model as a retract of the cone of the vectors of negative
+      square in the future half, for a real inner product space in place of the Euclidean space.
+    checked: 2026-12-25
