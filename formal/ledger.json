@@ -80610,6 +80610,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Polynomial.separable_map",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/Separable.lean",
+  "kind": "theorem",
+  "line": 311,
+  "labels": [
+   "prop:separable-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Polynomial.unique_separable_of_irreducible",
   "source": "mathlib",
   "file": "Mathlib/FieldTheory/Separable.lean",

@@ -113,7 +113,8 @@ $m(\varphi^i(b))=\varphi^i(m(b))=0$ for all $i$, and the roots $\varphi^i(b)$ of
 
 (2) By {prf:ref}`thm-finite-multiplicative-subgroups` the group $L^*$ is cyclic. Every nonzero element of $L$ is a power of the generator $a$. So $L=K(a)$.
 
-(3) By (1) the minimal polynomial over $K$ of each element of $L$ is a product of different linear factors in $L[X]$. So $L/K$ is normal and separable. Let $a$ be a generator of $L^*$. By (2) its
+(3) By (1) the minimal polynomial over $K$ of each element of $L$ is a product of different linear factors in $L[X]$. So it splits over $L$, and it is separable by
+{prf:ref}`prop-separable-polynomials`(1). Hence $L/K$ is normal and separable. Let $a$ be a generator of $L^*$. By (2) its
 degree over $K$ is $n$, so by (1) the elements $\varphi^i(a)$ with $0\leq i<n$ are different. Hence $\varphi$ has order $n$. By (2) and
 {prf:ref}`prop-simple-extension-homomorphisms` there are at most $n$ different $K$-automorphisms of $L$. So all of them are powers of $\varphi$.
 :::
@@ -242,13 +243,14 @@ Galois introduced the imaginary roots of an irreducible congruence modulo a prim
 considered the $p^\nu$ expressions that are obtained from such a root when the congruence has
 degree $\nu$. He stated that they are the roots of the congruence $x^{p^\nu}\equiv x$, that all of
 them except $0$ are powers of one of them, and that the roots of the given congruence are obtained
-from one root $x$ as $x,x^p,\dots,x^{p^{\nu-1}}$ (pp. 15–23 of {cite}`Galois1897`). The book of
-Dickson begins with a systematic theory of finite fields in the abstract form (§§ 12–27 of
+from one root $x$ as $x,x^p,\dots,x^{p^{\nu-1}}$ (pp. 15–17 of {cite}`Galois1897`). The book of
+Dickson begins with a systematic theory of finite fields in the abstract form (§§ 9–27 of
 {cite}`Dickson1901`). It credits Moore with the first proof that a finite field is determined up
 to isomorphism by the number of its elements (§ 18 of {cite}`Dickson1901`), and Steinitz refers
 for this to the congress in Chicago in 1893 (§ 15, p. 246 of {cite}`Steinitz1910`). Dickson also
-determines the number of irreducible polynomials of a given degree, and he attributes the formula
-to Dedekind if the coefficients are taken modulo a prime number (§ 27 of {cite}`Dickson1901`).
+determines the number of irreducible polynomials of a given degree. He derives it from a formula
+for the product of these polynomials, which he attributes to Dedekind if the coefficients are
+taken modulo a prime number (§ 27 of {cite}`Dickson1901`).
 
 Steinitz derived the existence and the uniqueness from the theorem on splitting fields, as on this
 page, and he determined the subfields (§ 15, Theorems 1 to 5 of {cite}`Steinitz1910`). According

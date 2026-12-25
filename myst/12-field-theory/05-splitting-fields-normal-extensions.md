@@ -292,7 +292,7 @@ polynomials of $a_1,\dots,a_n$ generate a subfield $E$ of $N$ that contains $L$.
 :label: ex-normal-extensions
 
 1. Every extension $L/K$ of degree $2$ is normal. Indeed let $a\in L$ with $a\notin K$. Its minimal polynomial has degree $2$ and the root $a$ in $L$, so it splits over $L$.
-1. The extension $\mathbb{Q}(\sqrt[3]{2})/\mathbb{Q}$ is not normal, because $X^3-2$ is irreducible in $\mathbb{Q}[X]$ and has only one real root. Let $\omega\in\mathbb{C}$ be a root of $X^2+X+1$. The roots of
+1. The extension $\mathbb{Q}(\sqrt[3]{2})/\mathbb{Q}$ is not normal, because $X^3-2$ is irreducible in $\mathbb{Q}[X]$ ({prf:ref}`ex-algebraic-extensions`) and has only one real root. Let $\omega\in\mathbb{C}$ be a root of $X^2+X+1$. The roots of
    $X^3-2$ in $\mathbb{C}$ are $\sqrt[3]{2}$, $\omega\sqrt[3]{2}$, and $\omega^2\sqrt[3]{2}$. So $\mathbb{Q}(\sqrt[3]{2},\omega)$ is a splitting field of $X^3-2$ and a normal closure of
    $\mathbb{Q}(\sqrt[3]{2})/\mathbb{Q}$. Its degree over $\mathbb{Q}$ is $6$, because $\omega\notin\mathbb{R}$ has degree $2$ over $\mathbb{Q}(\sqrt[3]{2})$.
    So in {prf:ref}`prop-normal-towers` the extension $E/K$ need not be normal.

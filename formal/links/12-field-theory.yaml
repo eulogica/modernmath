@@ -237,12 +237,12 @@ def:separable-polynomial:
     checked: 2026-12-25
 
 prop:separable-polynomials:
-  - decl: [Polynomial.nodup_aroots_iff_of_splits, Polynomial.separable_iff_derivative_ne_zero, Irreducible.separable, Polynomial.exists_separable_of_irreducible, Polynomial.unique_separable_of_irreducible]
+  - decl: [Polynomial.nodup_aroots_iff_of_splits, Polynomial.separable_iff_derivative_ne_zero, Irreducible.separable, Polynomial.exists_separable_of_irreducible, Polynomial.unique_separable_of_irreducible, Polynomial.separable_map]
     match: partial
     note: >-
       The first declaration is the equivalence of (b) and (c) in part (1), the next two are part
-      (2), and the last two are the existence and the uniqueness in part (3). The multiplicities of
-      the roots are not contained in these declarations.
+      (2), the following two are the existence and the uniqueness in part (3), and the last one is
+      part (4). The multiplicities of the roots are not contained in these declarations.
     checked: 2026-12-25
 
 def:separable-extension:

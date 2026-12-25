@@ -40,7 +40,8 @@ Let $L$ be a field, let $G$ be a finite group of automorphisms of $L$, and let $
 
 :::{prf:proof}
 Let $a\in L$, and let $a_1,\dots,a_r$ be the different elements of the orbit $\{\sigma(a):\sigma\in G\}$. The elements of $G$ permute $a_1,\dots,a_r$. So the coefficients of the polynomial $f=(X-a_1)\cdots(X-a_r)$ are fixed by $G$, and $f\in K[X]$. Since $f(a)=0$, the element $a$
-is algebraic over $K$, and its minimal polynomial divides $f$. So the minimal polynomial is a product of different linear factors in $L[X]$, and its degree is at most $r\leq|G|$. Hence $L/K$ is normal and separable, and all elements of $L$ have degree at most $|G|$ over $K$.
+is algebraic over $K$, and its minimal polynomial divides $f$. So the minimal polynomial is a product of different linear factors in $L[X]$, and its degree is at most $r\leq|G|$. It is separable by
+{prf:ref}`prop-separable-polynomials`(1). Hence $L/K$ is normal and separable, and all elements of $L$ have degree at most $|G|$ over $K$.
 
 Choose $a\in L$ such that its degree over $K$ is as large as possible. Let $b\in L$. The extension $K(a,b)/K$ is finite and separable. By {prf:ref}`thm-primitive-element` $K(a,b)=K(e)$ for some $e\in L$. The choice of $a$ gives $[K(e):K]\leq[K(a):K]$. Since $K(a)\subseteq K(e)$,
 we obtain $K(a)=K(e)$ and $b\in K(a)$. So $L=K(a)$ and $[L:K]\leq|G|$. By {prf:ref}`prop-simple-extension-homomorphisms` there are at most $[L:K]$ $K$-automorphisms of $L$. Since $G\subseteq\operatorname{Aut}_K(L)$, we obtain
@@ -67,7 +68,7 @@ Let $G=\operatorname{Aut}_K(L)$.
 
 (1) Let $L/K$ be Galois, and let $a\in L$ with $a\notin K$. The minimal polynomial of $a$ over $K$ has degree at least $2$, it splits over $L$, and it has no multiple roots. So it has a root $b\neq a$ in $L$. By {prf:ref}`cor-conjugate-elements` $\sigma(a)=b$ for some $\sigma\in G$. Hence
 $a\notin L^G$. Conversely let $L^G=K$, and let $a\in L$ have the minimal polynomial $m$ over $K$. For $\sigma\in G$ the element $\sigma(a)$ is a root of $m$. So the orbit of $a$ under $G$ is finite. As in the proof of {prf:ref}`thm-artin-fixed-field`, $m$ divides a product of different
-linear factors in $L[X]$. So $L/K$ is normal and separable.
+linear factors in $L[X]$. So $m$ splits over $L$, and it is separable by {prf:ref}`prop-separable-polynomials`(1). Hence $L/K$ is normal and separable.
 
 (2) An element of $G$ is a $K$-homomorphism from $L$ into an algebraic closure $M$ of $L$. So $|G|\leq[L:K]_s\leq[L:K]$ by {prf:ref}`thm-separable-degree`(3). In particular $G$ is finite, and $[L:L^G]=|G|$ by {prf:ref}`thm-artin-fixed-field`. By {prf:ref}`thm-tower-law`
 $[L:K]=|G|\,[L^G:K]$. So $|G|$ divides $[L:K]$, and (c) holds if and only if $L^G=K$. By (1) this is equivalent to (a).
@@ -129,7 +130,7 @@ Let $M/K$ be an extension, and let $L$ and $F$ be intermediate fields such that 
 :::
 
 :::{prf:proof}
-(1) By {prf:ref}`thm-galois-characterisations`(2) $L$ is a splitting field over $K$ of a separable polynomial $f\in K[X]$. Then $LF$ is a splitting field of $f$ over $F$, and $f$ is separable as an element of $F[X]$. So $LF/F$ is a finite Galois extension. Let $\sigma\in\operatorname{Gal}(LF/F)$. The minimal
+(1) By {prf:ref}`thm-galois-characterisations`(2) $L$ is a splitting field over $K$ of a separable polynomial $f\in K[X]$. Then $LF$ is a splitting field of $f$ over $F$, and $f$ is separable as an element of $F[X]$ by {prf:ref}`prop-separable-polynomials`(4). So $LF/F$ is a finite Galois extension. Let $\sigma\in\operatorname{Gal}(LF/F)$. The minimal
 polynomials over $K$ of the elements of $L$ split over $L$, and hence over $LF$. So $\sigma(L)=L$ by {prf:ref}`thm-normal-extensions`(2). Hence the restriction is a homomorphism from $\operatorname{Gal}(LF/F)$ to $\operatorname{Gal}(L/K)$. It is injective, because an automorphism that is the identity on $L$ and on $F$ is
 the identity on $LF$. Let $H$ be its image. An element $x\in L$ is fixed by $H$ if and only if it is fixed by $\operatorname{Gal}(LF/F)$, and by {prf:ref}`thm-galois-characterisations`(1) this means that $x\in F$. So $L^H=L\cap F$, and $H=\operatorname{Gal}(L/(L\cap F))$ by {prf:ref}`thm-galois-correspondence`(1). The
 last claim follows from {prf:ref}`thm-galois-correspondence`(2).
@@ -176,8 +177,8 @@ divides the order $n!$ of the group of permutations.
    Hence their intersection is $\mathbb{Q}$. Let $L=\mathbb{Q}(\sqrt2,\sqrt3)$. By {prf:ref}`thm-galois-translation`(2) the group $\operatorname{Gal}(L/\mathbb{Q})$ is a product of two groups of order $2$. It has three subgroups of order $2$. By {prf:ref}`thm-galois-correspondence` there are three intermediate fields of degree $2$, namely
    $\mathbb{Q}(\sqrt2)$, $\mathbb{Q}(\sqrt3)$, and $\mathbb{Q}(\sqrt6)$. These fields are different, because any two of the numbers $\sqrt2$, $\sqrt3$, and $\sqrt6$ generate $\mathbb{Q}(\sqrt2,\sqrt3)$.
 1. Let $L=\mathbb{Q}(\sqrt[3]{2},\omega)$ be the splitting field of $X^3-2$ in {prf:ref}`ex-normal-extensions`. Its degree is $6$. By {prf:ref}`prop-galois-group-roots` $\operatorname{Gal}(L/\mathbb{Q})$ is the group of all permutations of the three roots of $X^3-2$. It has one subgroup of order $3$, which is
-   normal, and three subgroups of order $2$, which are conjugate and not normal. So $L$ has one subfield of degree $2$ over $\mathbb{Q}$, namely $\mathbb{Q}(\omega)$, and three of degree $3$, namely $\mathbb{Q}(\sqrt[3]{2})$, $\mathbb{Q}(\omega\sqrt[3]{2})$, and $\mathbb{Q}(\omega^2\sqrt[3]{2})$. Only the first one is
-   Galois over $\mathbb{Q}$.
+   normal, and three subgroups of order $2$, which are conjugate and not normal. So $L$ has one subfield of degree $2$ over $\mathbb{Q}$, namely $\mathbb{Q}(\omega)$, and three of degree $3$, namely $\mathbb{Q}(\sqrt[3]{2})$, $\mathbb{Q}(\omega\sqrt[3]{2})$, and $\mathbb{Q}(\omega^2\sqrt[3]{2})$. Of these four fields
+   only $\mathbb{Q}(\omega)$ is Galois over $\mathbb{Q}$.
 1. A finite extension of a finite field is Galois, and its group is cyclic ({prf:ref}`thm-finite-field-galois-group`). For infinite Galois extensions different subgroups may have the same fixed field ({prf:ref}`ex-frobenius-not-closed`). In this case the intermediate fields correspond to the closed subgroups of the
    Galois group, for a topology that makes it a profinite group ({prf:ref}`thm-galois-profinite`).
 :::
@@ -188,7 +189,7 @@ Galois considered an equation without equal roots, together with the quantities 
 as known. He proved that there is a group of permutations of the roots with the following
 property: the rational functions of the roots whose values do not change under the group are
 exactly those whose values are known. He then studied how this group becomes smaller when further
-quantities are adjoined (pp. 33–50, Propositions I to IV of {cite}`Galois1897`).
+quantities are adjoined (pp. 38–42, Propositions I to IV of {cite}`Galois1897`).
 
 Steinitz found that the theorems of Galois theory hold without restriction over the perfect
 fields, and he noted that for the finite fields some of the proofs must be arranged in a different

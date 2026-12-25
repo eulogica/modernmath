@@ -49249,6 +49249,14 @@
    "start": 299,
    "kind": "theorem"
   },
+  "Polynomial.separable_map": {
+   "file": "Mathlib/FieldTheory/Separable.lean",
+   "module": "Mathlib.FieldTheory.Separable",
+   "line": 311,
+   "end": 316,
+   "start": 311,
+   "kind": "theorem"
+  },
   "Polynomial.unique_separable_of_irreducible": {
    "file": "Mathlib/FieldTheory/Separable.lean",
    "module": "Mathlib.FieldTheory.Separable",

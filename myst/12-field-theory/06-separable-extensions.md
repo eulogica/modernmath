@@ -11,7 +11,7 @@ It is purely inseparable: the $p$th power of every element of $K(a)$ belongs to 
 This page contains the following statements.
 
 * {prf:ref}`def-separable-polynomial`: separable polynomials.
-* {prf:ref}`prop-separable-polynomials`: the criterion with the derivative, and the multiplicities of the roots of an irreducible polynomial.
+* {prf:ref}`prop-separable-polynomials`: the criterion with the derivative, the multiplicities of the roots of an irreducible polynomial, and larger fields of coefficients.
 * {prf:ref}`def-separable-extension`: separable extensions and perfect fields.
 * {prf:ref}`thm-perfect-fields`: characterisations of the perfect fields.
 * {prf:ref}`lem-homomorphism-count`: the number of extensions of a homomorphism.
@@ -49,6 +49,7 @@ Let $K$ be a field, and let $f\in K[X]$ be a nonzero polynomial.
 1. Let $f$ be irreducible. Then $f$ is separable if and only if $f'\neq0$. In characteristic $0$ every irreducible polynomial is separable.
 1. Let $K$ have characteristic $p$, and let $f$ be irreducible. Then there are a unique integer $n\geq0$ and a unique separable polynomial $g\in K[X]$ with $f=g(X^{p^n})$. The polynomial $g$ is
    irreducible. Let $L/K$ be an extension over which $f$ splits. Then $f$ has exactly $\deg g$ different roots in $L$, and each of them has multiplicity $p^n$. In particular $\deg f=p^n\deg g$.
+1. Let $L/K$ be an extension. Then $f$ is separable if and only if it is separable as an element of $L[X]$.
 :::
 
 :::{prf:proof}
@@ -74,6 +75,9 @@ f=c\prod_{i=1}^d\bigl(X^{p^n}-a_i^{p^n}\bigr)=c\prod_{i=1}^d(X-a_i)^{p^n}.
 $$
 
 Since $f$ splits over $L$, the elements $a_i$ belong to $L$. This proves the claim on the roots. So $p^n$ is the multiplicity of every root of $f$, and $n$ is unique. Then $g$ is determined by its coefficients.
+
+(4) Every extension of $L$ is an extension of $K$. So if $f$ is separable, then it is separable as an element of $L[X]$. Conversely let $f$ be separable as an element of $L[X]$. By (1) there are an extension $M/L$, an element $c\in L$, and different
+elements $a_1,\dots,a_n$ of $M$ with $f=c(X-a_1)\cdots(X-a_n)$. Then $c$ is the leading coefficient of $f$, so $c\in K$. Also $M$ is an extension of $K$. So condition (c) holds over $K$, and $f$ is separable by (1).
 :::
 
 :::{prf:definition} Separable extensions and perfect fields
@@ -128,8 +132,8 @@ $\varphi\mapsto\theta\varphi$ is a bijection between the two sets of homomorphis
 :::{prf:definition} Separable degree
 :label: def-separable-degree
 
-Let $L/K$ be an algebraic extension. The *separable degree* $[L:K]_s$ is the number of $K$-homomorphisms from $L$ into an algebraically closed extension of $K$. By {prf:ref}`lem-homomorphism-count` it is a well-defined cardinal
-number.
+Let $L/K$ be an algebraic extension. The *separable degree* $[L:K]_s$ is the number of $K$-homomorphisms from $L$ into an algebraically closed extension of $K$. Such an extension exists by
+{prf:ref}`thm-algebraic-closure-existence`. By {prf:ref}`lem-homomorphism-count` the number is a well-defined cardinal number.
 :::
 
 :::{prf:theorem} Properties of the separable degree
@@ -145,10 +149,10 @@ Let $L/K$ be an algebraic extension.
 :::
 
 :::{prf:proof}
-(1) Let $M$ be an algebraically closed extension of $K$. The restriction of a $K$-homomorphism $L\to M$ to $E$ is one of the $[E:K]_s$ $K$-homomorphisms $E\to M$. By {prf:ref}`lem-homomorphism-count` each of these extends to $L$ in exactly
+(1) Let $M$ be an algebraically closed extension of $K$ ({prf:ref}`thm-algebraic-closure-existence`). The restriction of a $K$-homomorphism $L\to M$ to $E$ is one of the $[E:K]_s$ $K$-homomorphisms $E\to M$. By {prf:ref}`lem-homomorphism-count` each of these extends to $L$ in exactly
 $[L:E]_s$ ways.
 
-(2) The first claim is {prf:ref}`prop-simple-extension-homomorphisms`, because the number of roots of $m$ is the same for all extensions over which $m$ splits, by the uniqueness of the splitting field and of the factorisation. By
+(2) By {prf:ref}`prop-algebraically-closed`(1) $m$ splits over each algebraically closed extension of $K$. So the first claim is {prf:ref}`prop-simple-extension-homomorphisms`, because the number of roots of $m$ is the same for all extensions over which $m$ splits, by the uniqueness of the splitting field ({prf:ref}`thm-splitting-field`(2)) and of the factorisation. By
 {prf:ref}`thm-simple-algebraic-extension` $[K(a):K]=\deg m$. By {prf:ref}`prop-separable-polynomials`(1) the number of roots is $\deg m$ if and only if $m$ is separable. In characteristic $0$ this is always the case. In characteristic $p$
 the number of roots is $\deg m$ divided by a power of $p$, by {prf:ref}`prop-separable-polynomials`(3).
 
@@ -176,7 +180,8 @@ $K_i=K(a_1,\dots,a_i)$. The element $a_i$ is separable over $K_{i-1}$, so $[K_i:
 {prf:ref}`thm-separable-degree`(3) $K_n/K$ is separable, and so $a$ is separable over $K$. The other implication is clear.
 
 (2) If $M/K$ is separable, then so are $L/K$ and $M/L$. Conversely let $M/L$ and $L/K$ be separable, and let $a\in M$. Let $m$ be the minimal polynomial of $a$ over $L$, and let $E$ be the subfield of $L$ that is generated over $K$ by the coefficients of $m$. By
-{prf:ref}`thm-finite-extensions` $E/K$ is finite. The polynomial $m$ is irreducible in $L[X]$, and hence also in $E[X]$. So $m$ is the minimal polynomial of $a$ over $E$, and $a$ is separable over $E$. By {prf:ref}`thm-separable-degree`
+{prf:ref}`thm-finite-extensions` $E/K$ is finite. The polynomial $m$ is irreducible in $L[X]$, and hence also in $E[X]$. So $m$ is the minimal polynomial of $a$ over $E$. It is separable as an element of $L[X]$, and hence also as an element of $E[X]$ by
+{prf:ref}`prop-separable-polynomials`(4). So $a$ is separable over $E$. By {prf:ref}`thm-separable-degree`
 
 $$
 [E(a):K]_s=[E(a):E]_s\,[E:K]_s=[E(a):E]\,[E:K]=[E(a):K].
@@ -209,7 +214,7 @@ Let $L/K$ be a finite separable extension. Then $L=K(a)$ for some $a\in L$, and 
 
 :::{prf:proof}
 If $K$ is finite, then $L$ is finite, and a generator of the group of the nonzero elements of $L$ generates $L$ over $K$ ({prf:ref}`thm-finite-multiplicative-subgroups`). Let $K$ be infinite. By {prf:ref}`thm-finite-extensions` $L$ is generated by finitely
-many elements, and every intermediate field is separable over $K$. So it is enough to consider the case $L=K(a,b)$. Let $n=[L:K]$, and let $M$ be an algebraically closed extension of $K$. By {prf:ref}`thm-separable-degree`(3) there are $n$ different
+many elements, and every intermediate field is separable over $K$. So it is enough to consider the case $L=K(a,b)$. Let $n=[L:K]$, and let $M$ be an algebraically closed extension of $K$ ({prf:ref}`thm-algebraic-closure-existence`). By {prf:ref}`thm-separable-degree`(3) there are $n$ different
 $K$-homomorphisms $\varphi_1,\dots,\varphi_n$ from $L$ to $M$. Let
 
 $$
@@ -245,7 +250,7 @@ In characteristic $0$ all elements of $L$ are separable over $K$. Let $K$ have c
 Let (1) hold, let $a\in L$, and let $m$ be the minimal polynomial of $a$ over $K$. By {prf:ref}`prop-separable-polynomials`(3) $m=g(X^{p^n})$, where $g\in K[X]$ is irreducible and separable. The polynomial $g$ is monic and has the root $a^{p^n}$. So $a^{p^n}$
 is separable over $K$, and by (1) it belongs to $K$. Hence $g=X-a^{p^n}$, and (3) holds.
 
-It is clear that (3) implies (2). Let (2) hold, let $M$ be an algebraically closed extension of $K$, and let $\varphi\colon L\to M$ be a $K$-homomorphism. Let $a\in L$ and $a^{p^n}=c\in K$. Then $\varphi(a)^{p^n}=c$. Since $c$ has only one $p^n$th root in $M$, the element $\varphi(a)$ does not depend on
+It is clear that (3) implies (2). Let (2) hold, let $M$ be an algebraically closed extension of $K$ ({prf:ref}`thm-algebraic-closure-existence`), and let $\varphi\colon L\to M$ be a $K$-homomorphism. Let $a\in L$ and $a^{p^n}=c\in K$. Then $\varphi(a)^{p^n}=c$. Since $c$ has only one $p^n$th root in $M$, the element $\varphi(a)$ does not depend on
 $\varphi$. So there is at most one such homomorphism, and by {prf:ref}`lem-homomorphism-count` there is one. So (4) holds.
 
 Let (4) hold, and let $a\in L$ be separable over $K$. By {prf:ref}`thm-separable-degree`(1) $1=[L:K(a)]_s[K(a):K]_s$. So $[K(a):K]=[K(a):K]_s=1$ by part (2) of the same theorem, and $a\in K$. Hence (1) holds. The last claim follows from (4) and
@@ -283,31 +288,36 @@ at most $p$ over $K$.
 We show that $[L:K]=p^2$. The element $s$ is a root of $X^p-s^p\in K[X]$, and by {prf:ref}`thm-purely-inseparable` its degree over $K$ is a power of $p$. The degree of a nonzero element of $K$ as a rational function of $s$, that is, the degree of the numerator minus the degree of the
 denominator, is divisible by $p$. So $s\notin K$, and $[K(s):K]=p$. In the same way $t\notin\mathbb{F}_p(s,t^p)=K(s)$ and $[L:K(s)]=p$. Hence $[L:K]=p^2$ by {prf:ref}`thm-tower-law`.
 
-So $L\neq K(a)$ for all $a\in L$, although $L=K(s,t)$ is finite over $K$. By {prf:ref}`thm-intermediate-fields` there are infinitely many intermediate fields. In the theorem of the primitive element the extension must therefore be separable.
+So $L\neq K(a)$ for all $a\in L$, although $L=K(s,t)$ is finite over $K$. By {prf:ref}`thm-intermediate-fields` there are infinitely many intermediate fields. So the assumption in the theorem of the primitive element that the extension is separable cannot be omitted.
 :::
 
 % history
 
 Lemma III in the memoir of Galois on the solution of equations by radicals says that all the roots
 of an equation without equal roots are rational functions of one quantity, which is itself a
-rational function of the roots (pp. 33–50 of {cite}`Galois1897`). This is the theorem of the
-primitive element for the field that is generated by the roots.
+rational function of the roots (pp. 36–37 of {cite}`Galois1897`). This is the theorem of the
+primitive element for the field that is generated by the roots. Galois notes that Abel stated the
+proposition without proof in his posthumous memoir on elliptic functions (p. 37 of
+{cite}`Galois1897`).
 
 Steinitz observed that a large part of Galois theory rests on the fact that an irreducible
 polynomial has no multiple roots, and that this is not true for all fields. For this reason he
 introduced the perfect fields, and he proved the criterion with the $p$th powers (p. 169 and § 11,
 Theorems 1 and 2 of {cite}`Steinitz1910`). He called the separable extensions extensions of the
-first kind (§ 13 of {cite}`Steinitz1910`). He proved that the elements of the first kind form a
-field, over which the whole extension is generated by roots with exponents that are powers of $p$
-(§ 14, Theorem 1 of {cite}`Steinitz1910`), and that a finite extension is generated by one element
-if and only if it has only finitely many intermediate fields (§ 14, III, p. 244 of
-{cite}`Steinitz1910`).
+first kind, and he proved that the finite ones are generated by one element (§ 13, Theorem 7 of
+{cite}`Steinitz1910`). He also studied the extensions in which each element $a$ has a power
+$a^{p^n}$ in the smaller field (§ 12, p. 229 of {cite}`Steinitz1910`). He proved that the elements
+of the first kind form a field, over which the whole extension is generated by roots with
+exponents that are powers of $p$ (§ 14, Theorem 1 of {cite}`Steinitz1910`), and that a finite
+extension is generated by one element if and only if it has only finitely many intermediate fields
+(§ 14, III, p. 244 of {cite}`Steinitz1910`).
 
 The definition of the separable degree by the number of homomorphisms and most of the proofs on
 this page follow the book of Lang (Chapter V, Sections 4 and 6 of {cite}`Lang2002`). The purely
 inseparable extensions are defined here as in the book of Jacobson (Section 8.7 of
 {cite}`Jacobson1989`), by the condition that all separable elements belong to the smaller field.
-For the other results see also the Stacks Project (Tag 09FA of {cite}`StacksProject`).
+By {prf:ref}`thm-purely-inseparable` this is equivalent to the condition of Steinitz on the powers
+$a^{p^n}$. For the other results see also the Stacks Project (Tag 09FA of {cite}`StacksProject`).
 
 % formalisation-note
 
