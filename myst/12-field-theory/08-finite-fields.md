@@ -1,12 +1,12 @@
 (sec-finite-fields)=
 # Finite fields
 
-A finite field is a field with finitely many elements. The number of its elements is a power of a prime number, and for each such power there is
-exactly one finite field up to isomorphism.
+A finite field is a field with finitely many elements. The number of its elements is a power $p^n$ of a prime number $p$, where $n\geq1$, and
+for each such power there is exactly one field with $p^n$ elements up to isomorphism.
 
-For example, let $\mathbb{F}_2=\mathbb{Z}/2\mathbb{Z}$. The polynomial $X^2+X+1$ has no root in $\mathbb{F}_2$, so it is irreducible. Hence
-$\mathbb{F}_2[X]/(X^2+X+1)$ is a field with the four elements $0$, $1$, $a$, and $a+1$, where $a^2=a+1$. The map $x\mapsto x^2$ is an automorphism of
-this field that exchanges $a$ and $a+1$.
+For example, let $\mathbb{F}_2=\mathbb{Z}/2\mathbb{Z}$. The polynomial $X^2+X+1$ has degree $2$ and no root in $\mathbb{F}_2$, so it is
+irreducible. Hence $\mathbb{F}_2[X]/(X^2+X+1)$ is a field with the four elements $0$, $1$, $a$, and $a+1$, where $a$ is the class of $X$ and
+$a^2=a+1$. The map $x\mapsto x^2$ is an automorphism of this field that exchanges $a$ and $a+1$.
 
 This page contains the following statements.
 
@@ -243,19 +243,20 @@ Galois introduced the imaginary roots of an irreducible congruence modulo a prim
 considered the $p^\nu$ expressions that are obtained from such a root when the congruence has
 degree $\nu$. He stated that they are the roots of the congruence $x^{p^\nu}\equiv x$, that all of
 them except $0$ are powers of one of them, and that the roots of the given congruence are obtained
-from one root $x$ as $x,x^p,\dots,x^{p^{\nu-1}}$ (pp. 15–17 of {cite}`Galois1897`). The book of
-Dickson begins with a systematic theory of finite fields in the abstract form (§§ 9–27 of
-{cite}`Dickson1901`). It credits Moore with the first proof that a finite field is determined up
-to isomorphism by the number of its elements (§ 18 of {cite}`Dickson1901`), and Steinitz refers
-for this to the congress in Chicago in 1893 (§ 15, p. 246 of {cite}`Steinitz1910`). Dickson also
-determines the number of irreducible polynomials of a given degree. He derives it from a formula
-for the product of these polynomials, which he attributes to Dedekind if the coefficients are
-taken modulo a prime number (§ 27 of {cite}`Dickson1901`).
+from one root $x$ as $x,x^p,\dots,x^{p^{\nu-1}}$ (pp. 15–17 of {cite}`Galois1897`).
 
-Steinitz derived the existence and the uniqueness from the theorem on splitting fields, as on this
+The book of Dickson begins with a systematic theory of finite fields in the abstract form (§§ 9–27
+of {cite}`Dickson1901`). It credits Moore with the first proof that a finite field is determined up
+to isomorphism by the number of its elements (§ 18 of {cite}`Dickson1901`), and Steinitz refers for
+this to the congress in Chicago in 1893 (§ 15, p. 246 of {cite}`Steinitz1910`). Dickson also
+determines the number of irreducible polynomials of a given degree. He derives it from a formula for
+the product of these polynomials, which he attributes to Dedekind if the coefficients are taken
+modulo a prime number (§ 27 of {cite}`Dickson1901`).
+
+Steinitz derived the existence and the uniqueness of finite fields from the theorem on splitting fields, as on this
 page, and he determined the subfields (§ 15, Theorems 1 to 5 of {cite}`Steinitz1910`). According
 to Lang, the theorem on the common zeros of polynomials without constant term is due to Chevalley,
-and the argument for the number of the zeros is due to Warning (Chapter IV, Exercise 7 of
+and the argument for the number of zeros is due to Warning (Chapter IV, Exercise 7 of
 {cite}`Lang2002`). For the other results see also the book of Lang (Chapter V, Section 5 of
 {cite}`Lang2002`) and the Stacks Project (Tag 09HY of {cite}`StacksProject`).
 
@@ -265,8 +266,8 @@ The sums of powers, the number of elements, and the Frobenius automorphism are t
 `Mathlib/FieldTheory/Finite/Basic.lean` by Chris Hughes, Joey van Langen, and Casper Putz. The existence and the uniqueness are in `Mathlib/FieldTheory/Finite/GaloisField.lean` by Aaron Anderson, Alex J.
 Best, Johan Commelin, Eric Rodriguez, and Ruben Van de Velde, and the irreducible polynomials in `Mathlib/FieldTheory/Finite/Extension.lean` by Kenny Lau and Kevin Buzzard. The Chevalley–Warning
 theorem is in `Mathlib/FieldTheory/ChevalleyWarning.lean` by Johan Commelin.
-Some claims of this page were not found in Mathlib, but they are in Tau Ceti, in files by the Tau Ceti contributors. That $K$ consists of the solutions of $x^q=x$ in an extension is in Mathlib if $q$ is a prime number, and in general in
+Some claims of this page were not found in Mathlib, but they are in Tau Ceti, in files by the Tau Ceti contributors. The description of $K$ as the set of solutions of $x^q=x$ in an extension is in Mathlib if $q$ is a prime number, and in general in
 `TauCeti/FieldTheory/Finite/FrobeniusFixed.lean`. The roots of the minimal polynomial in {prf:ref}`thm-finite-field-galois-group`(1) are in `TauCeti/FieldTheory/Finite/Minpoly/Orbit.lean`. The subfields with a
 given number of elements are treated in `TauCeti/Algebra/CharP/Frobenius/Fixed.lean` and, for the fields in {prf:ref}`ex-frobenius-not-closed`, in
-`TauCeti/FieldTheory/Finite/SepClosedSubfield.lean`. The irreducible factors of $X^{q^n}-X$ are in `TauCeti/FieldTheory/Finite/Irreducible.lean`, and the number of the irreducible polynomials of a given degree is in
+`TauCeti/FieldTheory/Finite/SepClosedSubfield.lean`. The irreducible factors of $X^{q^n}-X$ are in `TauCeti/FieldTheory/Finite/Irreducible.lean`, and the number of irreducible polynomials of a given degree is in
 `TauCeti/FieldTheory/Finite/Irreducible/Count.lean`.

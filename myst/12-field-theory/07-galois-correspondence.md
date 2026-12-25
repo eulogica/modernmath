@@ -1,8 +1,8 @@
 (sec-galois-correspondence)=
 # Galois extensions and the Galois correspondence
 
-A Galois extension is an algebraic extension that is normal and separable. If it is finite, then its intermediate fields correspond to the subgroups of its group of automorphisms, and questions about fields
-become questions about finite groups.
+A Galois extension is an algebraic extension that is normal and separable. If it is finite, then its intermediate fields correspond to the subgroups of its group of automorphisms, and so questions
+about these fields become questions about the subgroups of a finite group.
 
 For example, the extension $\mathbb{Q}(\sqrt2,\sqrt3)/\mathbb{Q}$ has four automorphisms: each of them maps $\sqrt2$ to $\pm\sqrt2$ and $\sqrt3$ to $\pm\sqrt3$. They form a group with three subgroups of order $2$. These correspond to the three fields
 $\mathbb{Q}(\sqrt2)$, $\mathbb{Q}(\sqrt3)$, and $\mathbb{Q}(\sqrt6)$, which are the only fields that lie strictly between $\mathbb{Q}$ and $\mathbb{Q}(\sqrt2,\sqrt3)$.
@@ -199,21 +199,21 @@ intermediate fields belong to different subgroups of it, and he concluded that t
 finitely many intermediate fields (§ 13, pp. 236–237 of {cite}`Steinitz1910`).
 
 According to Lang, the theorem on the fixed field of a finite group of automorphisms is due to
-Artin, and the proof on this page, which uses the theorem of the primitive element, follows Lang
-(Chapter VI, Theorem 1.8 of {cite}`Lang2002`). The characterisations and the correspondence follow
-the same book (Chapter VI, Section 1 of {cite}`Lang2002`) and the Stacks Project (Tag 09DW of
+Artin (Chapter VI, Theorem 1.8 of {cite}`Lang2002`). The proof on this page, which uses the theorem
+of the primitive element, follows Lang's. The characterisations and the correspondence follow the
+same book (Chapter VI, Section 1 of {cite}`Lang2002`) and the Stacks Project (Tag 09DW of
 {cite}`StacksProject`).
 
-The correspondence for infinite extensions uses a topology on the Galois group. It is treated on
-[](#sec-profinite), together with its history.
+The correspondence for infinite extensions uses a topology on the Galois group. [](#sec-profinite)
+treats this correspondence and its history.
 
 % formalisation-note
 
 Galois extensions and the correspondence are treated in `Mathlib/FieldTheory/Galois/Basic.lean` by Thomas Browning, Patrick Lutz, Yongle Hu, and Jingting Wang, and the Galois group of a polynomial in
 `Mathlib/FieldTheory/PolynomialGaloisGroup.lean` by Thomas Browning and Patrick Lutz. The fixed field of a finite group is in `Mathlib/FieldTheory/Fixed.lean` by Kenny Lau. The
-correspondence for infinite extensions is in `Mathlib/FieldTheory/Galois/Infinite.lean` by Nailin Guan. Mathlib defines the Galois group for each polynomial, also if it is not separable, as the group of automorphisms of a splitting field.
+correspondence for infinite extensions is in `Mathlib/FieldTheory/Galois/Infinite.lean` by Nailin Guan. Mathlib defines the Galois group of every polynomial, separable or not, as the group of automorphisms of a splitting field.
 Some claims of this page were not found in Mathlib, but they are in Tau Ceti, in files by the Tau Ceti contributors. For {prf:ref}`thm-galois-characterisations` these are the criterion with the fixed field
-for infinite extensions, in `TauCeti/FieldTheory/Galois/FiniteIndex.lean`, and that the number of the automorphisms divides the degree, in `TauCeti/FieldTheory/Galois/FixedField.lean`. For
-{prf:ref}`thm-galois-translation`(2) it is the description of the image, in `TauCeti/FieldTheory/Galois/FiberProduct.lean`. For {prf:ref}`prop-galois-group-roots` these are that the degree divides $n!$, in
-`TauCeti/FieldTheory/GaloisGroups/Degree.lean`, and that $f$ is irreducible if the group acts transitively, in `TauCeti/FieldTheory/GaloisGroups/Orbits.lean`. The orders of the two groups over $\mathbb{Q}$ in
+for infinite extensions, in `TauCeti/FieldTheory/Galois/FiniteIndex.lean`, and the divisibility of the degree by the number of automorphisms, in `TauCeti/FieldTheory/Galois/FixedField.lean`. For
+{prf:ref}`thm-galois-translation`(2) it is the description of the image, in `TauCeti/FieldTheory/Galois/FiberProduct.lean`. For {prf:ref}`prop-galois-group-roots` these are the divisibility of $n!$ by the degree, in
+`TauCeti/FieldTheory/GaloisGroups/Degree.lean`, and the irreducibility of $f$ if the group acts transitively, in `TauCeti/FieldTheory/GaloisGroups/Orbits.lean`. The orders of the two groups over $\mathbb{Q}$ in
 {prf:ref}`ex-galois-groups` are computed in `TauCeti/NumberTheory/Multiquadratic/Prime/GaloisGroup.lean` and `TauCeti/FieldTheory/GaloisGroups/Cubic.lean`.

@@ -2,7 +2,7 @@
 # Algebraic extensions and minimal polynomials
 
 An extension of a field is algebraic if each of its elements is a root of a nonzero polynomial with coefficients in the smaller field.
-Such an element has a minimal polynomial, which determines all calculations with it.
+Such an element has a minimal polynomial, and calculations with the element are calculations modulo this polynomial.
 
 For example, the real number $\sqrt2$ is a root of $X^2-2$, and the numbers $x+y\sqrt2$ with $x,y\in\mathbb{Q}$ form a field of
 degree $2$ over $\mathbb{Q}$. The inverse of a nonzero element of this field is again of this form, because
@@ -262,14 +262,14 @@ object of the theory (p. 167 of {cite}`Steinitz1910`). He distinguished algebrai
 transcendental elements, and he called an extension algebraic if all its elements are algebraic,
 while in the literature this word was mostly used for finite extensions (p. 168 of
 {cite}`Steinitz1910`). He introduced the irreducible polynomial and the degree of an algebraic
-element (§ 6 of {cite}`Steinitz1910`). The section on the foundations of algebraic extensions
-contains the tower law, the characterisation of the finite extensions, the theorem that the
-algebraic elements form a field, and the transitivity (§ 7, Theorems 1 to 9 of
+element (§ 6 of {cite}`Steinitz1910`). His section on the foundations of algebraic extensions
+contains the tower law for finite extensions, the characterisation of these extensions, the theorem that the
+algebraic elements form a field, and the transitivity of algebraic extensions (§ 7, Theorems 1 to 9 of
 {cite}`Steinitz1910`).
 
 The proofs on this page follow the book of Lang (Chapter V, Section 1 of {cite}`Lang2002`) and the
-Stacks Project (Tag 09FA of {cite}`StacksProject`). For the facts that are used about polynomials
-and about bases of vector spaces see also the book of Lang (Chapters III and IV of
+Stacks Project (Tag 09FA of {cite}`StacksProject`). Lang's book also contains the facts about
+polynomials and about bases of vector spaces that are used here (Chapters III and IV of
 {cite}`Lang2002`).
 
 % formalisation-note

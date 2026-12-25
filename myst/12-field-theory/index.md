@@ -28,7 +28,8 @@ with its sub-areas and subjects. *12Dxx Real and complex fields* treats
 [topological division rings and fields with absolute values](#sec-topological-fields).
 
 The pages on field extensions build on each other in the order in which they are listed. The page on
-finite fields uses them, and its theorem on finite groups of nonzero elements is used in [](#sec-separable-extensions). Galois groups of infinite extensions are treated
+finite fields uses them. Conversely, its theorem on finite groups of nonzero elements of a field is used in
+[](#sec-separable-extensions). Galois groups of infinite extensions are treated
 in the area Group theory and generalizations ([](#sec-profinite)).
 
 [](#sec-real-closed) and [](#sec-ordered-fields) continue the
@@ -72,7 +73,7 @@ division ring, and does not assume the rings to be associative (Chapter VI, Sect
 
 The general theory of fields and their extensions goes back to Steinitz. In 1910 he studied the
 extensions of an arbitrary field, and he introduced the algebraic closure and the perfect fields
-{cite:p}`Steinitz1910`. Two parts of the theory are older. Galois studied the
+{cite:p}`Steinitz1910`. Two parts of the theory are older: Galois studied the
 finite fields in the form of congruences, and he used a group of permutations of the roots to
 study an equation (pp. 15–17 and 38–42 of {cite}`Galois1897`). A systematic theory of finite fields opens the book of
 Dickson of 1901 {cite:p}`Dickson1901`. The pages on field extensions and on finite fields follow
