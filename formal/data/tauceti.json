@@ -2139,6 +2139,22 @@
    "start": 91,
    "kind": "def"
   },
+  "TauCeti.PDE.UniformlyEllipticOn.eq_of_isWeakSolutionDirichlet_of_mass_nonneg_of_measure_ne_top": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/Drift.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.Drift",
+   "line": 501,
+   "end": 517,
+   "start": 498,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.UniformlyEllipticOn.existsUnique_isWeakSolutionDirichlet_of_mass_nonneg": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/Drift.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.Drift",
+   "line": 524,
+   "end": 565,
+   "start": 519,
+   "kind": "theorem"
+  },
   "TauCeti.PDE.UniformlyEllipticOn.existsUnique_isWeakSolutionDirichlet_of_subset_slab": {
    "file": "TauCeti/Analysis/PDE/DirichletProblem/Poincare.lean",
    "module": "TauCeti.Analysis.PDE.DirichletProblem.Poincare",
@@ -2291,6 +2307,134 @@
    "start": 473,
    "kind": "theorem"
   },
+  "TauCeti.PDE.UniformlyEllipticOn.value_le_const_of_forall_integral_nonneg_of_measure_ne_top": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/Drift.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.Drift",
+   "line": 850,
+   "end": 873,
+   "start": 839,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.UniformlyEllipticOn.value_le_const_of_measure_ne_top": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/Drift.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.Drift",
+   "line": 391,
+   "end": 409,
+   "start": 385,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.UniformlyEllipticOn.value_le_const_of_memLp_drift_of_measure_ne_top": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/LpDrift.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.LpDrift",
+   "line": 598,
+   "end": 619,
+   "start": 587,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.UniformlyEllipticOn.value_le_of_measure_ne_top": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/Drift.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.Drift",
+   "line": 449,
+   "end": 467,
+   "start": 445,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.abs_det_le_negPart_div_card_pow_div_det": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/AleksandrovBakelmanPucci/Basic.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.AleksandrovBakelmanPucci.Basic",
+   "line": 116,
+   "end": 129,
+   "start": 112,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.abs_det_le_negPart_div_finrank_pow_div_det_symmPart": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/AleksandrovBakelmanPucci/Trace.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.AleksandrovBakelmanPucci.Trace",
+   "line": 343,
+   "end": 372,
+   "start": 339,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.abs_le_add_of_abs_sum_mul_fderiv_fderiv_add_fderiv_sub_mul_le_mul_abs_le_frontier": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/NonDivergence/VariableEllipticity.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.NonDivergence.VariableEllipticity",
+   "line": 261,
+   "end": 290,
+   "start": 255,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.addHaar_ball_le_lintegral_abs_det_hessianOperator": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/ContactSet.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.ContactSet",
+   "line": 361,
+   "end": 367,
+   "start": 357,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.addHaar_ball_le_lintegral_abs_det_iteratedGradient": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/AleksandrovBakelmanPucci/Sobolev.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.AleksandrovBakelmanPucci.Sobolev",
+   "line": 414,
+   "end": 424,
+   "start": 408,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.addHaar_ball_le_lintegral_abs_det_iteratedGradient_of_le": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/AleksandrovBakelmanPucci/Sobolev.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.AleksandrovBakelmanPucci.Sobolev",
+   "line": 343,
+   "end": 406,
+   "start": 336,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.addHaar_image_gradient_le_lintegral_abs_det_hessianOperator": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/ContactSet.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.ContactSet",
+   "line": 329,
+   "end": 333,
+   "start": 327,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.addHaar_image_gradient_upperContactSet_ballTorsionFunction_ball": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/AleksandrovBakelmanPucci/Ball.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.AleksandrovBakelmanPucci.Ball",
+   "line": 131,
+   "end": 136,
+   "start": 126,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.ae_value_le_add_of_toReal_eLpNorm_posPartAbove_le": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/GlobalBoundedness/Basic.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.GlobalBoundedness.Basic",
+   "line": 269,
+   "end": 351,
+   "start": 255,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.ballTorsionFunction": {
+   "file": "TauCeti/Analysis/PDE/TorsionFunction/Ball.lean",
+   "module": "TauCeti.Analysis.PDE.TorsionFunction.Ball",
+   "line": 55,
+   "end": 56,
+   "start": 52,
+   "kind": "def"
+  },
+  "TauCeti.PDE.ballTorsionFunction_le_two_div_card": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/AleksandrovBakelmanPucci/Ball.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.AleksandrovBakelmanPucci.Ball",
+   "line": 143,
+   "end": 177,
+   "start": 138,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.ball_subset_image_gradient_upperContactSet": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/ContactSet.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.ContactSet",
+   "line": 301,
+   "end": 323,
+   "start": 297,
+   "kind": "theorem"
+  },
   "TauCeti.PDE.energyFormH1": {
    "file": "TauCeti/Analysis/PDE/EnergyForm/Sobolev.lean",
    "module": "TauCeti.Analysis.PDE.EnergyForm.Sobolev",
@@ -2323,6 +2467,38 @@
    "start": 839,
    "kind": "theorem"
   },
+  "TauCeti.PDE.eqOn_const_of_mul_le_sum_mul_fderiv_fderiv_add_fderiv_of_isMaxOn": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/HopfLemma.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.HopfLemma",
+   "line": 601,
+   "end": 629,
+   "start": 596,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.eqOn_const_of_sum_mul_fderiv_fderiv_add_fderiv_nonneg_of_isMaxOn": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/HopfLemma.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.HopfLemma",
+   "line": 681,
+   "end": 694,
+   "start": 676,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.eqOn_of_sum_mul_fderiv_fderiv_add_fderiv_sub_mul_eq_of_eqOn_frontier_of_norm_le_mul": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/NonDivergence/VariableEllipticity.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.NonDivergence.VariableEllipticity",
+   "line": 185,
+   "end": 212,
+   "start": 181,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.eqOn_of_sum_mul_fderiv_fderiv_add_fderiv_sub_mul_le_of_le_of_eq": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/HopfLemma.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.HopfLemma",
+   "line": 637,
+   "end": 674,
+   "start": 631,
+   "kind": "theorem"
+  },
   "TauCeti.PDE.existsUnique_isWeakSolutionDirichlet_laplacian_of_subset_ball": {
    "file": "TauCeti/Analysis/PDE/DirichletProblem/Poincare.lean",
    "module": "TauCeti.Analysis.PDE.DirichletProblem.Poincare",
@@ -2337,6 +2513,38 @@
    "line": 738,
    "end": 747,
    "start": 727,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_ae_abs_value_le_add_of_sub_mem_w1p0Submodule": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/GlobalBoundedness/LowerOrder.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.GlobalBoundedness.LowerOrder",
+   "line": 1230,
+   "end": 1280,
+   "start": 1211,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_ae_value_le_add_of_drift": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/GlobalBoundedness/LowerOrder.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.GlobalBoundedness.LowerOrder",
+   "line": 1149,
+   "end": 1209,
+   "start": 1131,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_ae_value_le_add_of_forall_mul_norm_gradient_posPartAbove_sq_le": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/GlobalBoundedness/Basic.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.GlobalBoundedness.Basic",
+   "line": 706,
+   "end": 773,
+   "start": 696,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_ae_value_le_add_of_memLp_drift": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/GlobalBoundedness/LowerOrder.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.GlobalBoundedness.LowerOrder",
+   "line": 1033,
+   "end": 1129,
+   "start": 1009,
    "kind": "theorem"
   },
   "TauCeti.PDE.exists_energyFormH1_jumpCoefficient_eq_zero_not_exists_wkp_two": {
@@ -2363,12 +2571,36 @@
    "start": 208,
    "kind": "theorem"
   },
+  "TauCeti.PDE.exists_pos_forall_mul_sub_mul_le_sub_of_mul_le_sum_mul_fderiv_fderiv_add_fderiv": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/HopfLemma.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.HopfLemma",
+   "line": 355,
+   "end": 414,
+   "start": 339,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_pos_mul_le_sub_of_mul_le_sum_mul_fderiv_fderiv_add_fderiv": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/HopfLemma.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.HopfLemma",
+   "line": 442,
+   "end": 459,
+   "start": 428,
+   "kind": "theorem"
+  },
   "TauCeti.PDE.exists_toReal_eLpNorm_gradient_le_of_thickening": {
    "file": "TauCeti/Analysis/PDE/Regularity/Interior/Estimate.lean",
    "module": "TauCeti.Analysis.PDE.Regularity.Interior.Estimate",
    "line": 298,
    "end": 355,
    "start": 282,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_uniformlyEllipticOn_energyFormH1_eq_zero_tendsto_div": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/HalfDisk.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.HalfDisk",
+   "line": 99,
+   "end": 119,
+   "start": 89,
    "kind": "theorem"
   },
   "TauCeti.PDE.exists_w1p_value_ae_eq_slitSolution_iff": {
@@ -2379,12 +2611,36 @@
    "start": 372,
    "kind": "theorem"
   },
+  "TauCeti.PDE.fderiv_fderiv_self_nonpos_of_mem_upperContactSet": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/ContactSet.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.ContactSet",
+   "line": 239,
+   "end": 251,
+   "start": 236,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.fderiv_pos_of_mul_le_sum_mul_fderiv_fderiv_add_fderiv": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/HopfLemma.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.HopfLemma",
+   "line": 526,
+   "end": 547,
+   "start": 523,
+   "kind": "theorem"
+  },
   "TauCeti.PDE.harmonicOnNhd_slitSolution_slitUnitDisc": {
    "file": "TauCeti/Analysis/PDE/Regularity/SlitDisc.lean",
    "module": "TauCeti.Analysis.PDE.Regularity.SlitDisc",
    "line": 183,
    "end": 185,
    "start": 182,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.image_gradient_ballTorsionFunction_ball": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/AleksandrovBakelmanPucci/Ball.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.AleksandrovBakelmanPucci.Ball",
+   "line": 93,
+   "end": 98,
+   "start": 91,
    "kind": "theorem"
   },
   "TauCeti.PDE.isCompactOperator_dirichletSolutionOperator": {
@@ -2411,6 +2667,126 @@
    "start": 114,
    "kind": "theorem"
   },
+  "TauCeti.PDE.le_add_mul_eLpNorm_negPart_div_det_rpow": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/AleksandrovBakelmanPucci/Basic.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.AleksandrovBakelmanPucci.Basic",
+   "line": 304,
+   "end": 318,
+   "start": 298,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.le_add_mul_eLpNorm_negPart_div_det_rpow_of_wkp": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/AleksandrovBakelmanPucci/Sobolev.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.AleksandrovBakelmanPucci.Sobolev",
+   "line": 598,
+   "end": 614,
+   "start": 591,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.le_add_mul_eLpNorm_negPart_div_det_rpow_of_wkpLoc": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/AleksandrovBakelmanPucci/Sobolev.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.AleksandrovBakelmanPucci.Sobolev",
+   "line": 568,
+   "end": 589,
+   "start": 559,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.le_add_mul_eLpNorm_negPart_of_le_traceCLM_comp_iteratedGradient_add_mul": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/AleksandrovBakelmanPucci/Trace.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.AleksandrovBakelmanPucci.Trace",
+   "line": 781,
+   "end": 816,
+   "start": 770,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.le_add_of_mul_sub_mul_le_sum_mul_fderiv_fderiv_add_fderiv_le_frontier": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/NonDivergence/VariableEllipticity.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.NonDivergence.VariableEllipticity",
+   "line": 223,
+   "end": 253,
+   "start": 214,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.le_of_mul_le_sum_mul_fderiv_fderiv_add_fderiv_le_frontier_of_norm_le_mul": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/NonDivergence/VariableEllipticity.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.NonDivergence.VariableEllipticity",
+   "line": 93,
+   "end": 116,
+   "start": 89,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.le_of_sum_mul_fderiv_fderiv_add_fderiv_nonneg_le_frontier": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/NonDivergence/VariableEllipticity.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.NonDivergence.VariableEllipticity",
+   "line": 122,
+   "end": 143,
+   "start": 118,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.le_of_sum_mul_fderiv_fderiv_add_fderiv_sub_mul_le_of_le_frontier_of_norm_le_mul": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/NonDivergence/VariableEllipticity.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.NonDivergence.VariableEllipticity",
+   "line": 150,
+   "end": 179,
+   "start": 145,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.le_of_traceCLM_comp_iteratedGradient_add_inner_add_mul_nonneg_le_frontier_of_wkpLoc": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/AleksandrovBakelmanPucci/Trace.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.AleksandrovBakelmanPucci.Trace",
+   "line": 617,
+   "end": 646,
+   "start": 608,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.le_of_traceCLM_comp_iteratedGradient_add_mul_nonneg_le_frontier_of_wkpLoc": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/AleksandrovBakelmanPucci/Trace.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.AleksandrovBakelmanPucci.Trace",
+   "line": 299,
+   "end": 319,
+   "start": 292,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.measurableSet_upperContactSet": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/ContactSet.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.ContactSet",
+   "line": 264,
+   "end": 282,
+   "start": 262,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.mem_upperContactSet_iff_gradient": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/ContactSet.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.ContactSet",
+   "line": 257,
+   "end": 260,
+   "start": 255,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.meyersCoefficient": {
+   "file": "TauCeti/Analysis/PDE/Regularity/Meyers/Example.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.Meyers.Example",
+   "line": 157,
+   "end": 159,
+   "start": 150,
+   "kind": "def"
+  },
+  "TauCeti.PDE.meyersSolution": {
+   "file": "TauCeti/Analysis/PDE/Regularity/Meyers/Example.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.Meyers.Example",
+   "line": 376,
+   "end": 377,
+   "start": 374,
+   "kind": "def"
+  },
+  "TauCeti.PDE.mul_exp_le_sum_mul_fderiv_fderiv_add_fderiv_exp_inner": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/NonDivergence/Basic.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.NonDivergence.Basic",
+   "line": 237,
+   "end": 267,
+   "start": 234,
+   "kind": "theorem"
+  },
   "TauCeti.PDE.norm_sub_le_of_sub_mem_w1p0Submodule_of_forall_energyFormH1_eq": {
    "file": "TauCeti/Analysis/PDE/DirichletProblem.lean",
    "module": "TauCeti.Analysis.PDE.DirichletProblem",
@@ -2433,6 +2809,14 @@
    "line": 134,
    "end": 177,
    "start": 126,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.pos_of_hasDerivWithinAt_of_mul_le_sum_mul_fderiv_fderiv_add_fderiv": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/HopfLemma.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.HopfLemma",
+   "line": 503,
+   "end": 521,
+   "start": 499,
    "kind": "theorem"
   },
   "TauCeti.PDE.pullbackDensity": {
@@ -2466,6 +2850,46 @@
    "end": 85,
    "start": 82,
    "kind": "def"
+  },
+  "TauCeti.PDE.sum_mul_fderiv_fderiv_nonpos_of_isLocalMax": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/NonDivergence/Basic.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.NonDivergence.Basic",
+   "line": 213,
+   "end": 219,
+   "start": 210,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.tendsto_meyersSolution_smul_single_zero_div": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/HalfDisk.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.HalfDisk",
+   "line": 78,
+   "end": 87,
+   "start": 75,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.upperContactSet": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/ContactSet.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.ContactSet",
+   "line": 99,
+   "end": 100,
+   "start": 96,
+   "kind": "def"
+  },
+  "TauCeti.PDE.upperContactSet_ballTorsionFunction": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/AleksandrovBakelmanPucci/Ball.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.AleksandrovBakelmanPucci.Ball",
+   "line": 83,
+   "end": 89,
+   "start": 80,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.volume_ball_le_setLIntegral_upperContactSet_of_wkpLoc": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/AleksandrovBakelmanPucci/Sobolev.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.AleksandrovBakelmanPucci.Sobolev",
+   "line": 461,
+   "end": 536,
+   "start": 453,
+   "kind": "theorem"
   },
   "TauCeti.RelationalConfiguration": {
    "file": "TauCeti/ModelTheory/RelationalConfiguration/Basic.lean",
@@ -2699,12 +3123,36 @@
    "start": 141,
    "kind": "theorem"
   },
+  "TauCeti.W1p.contDiffComp": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/ChainRule.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.ChainRule",
+   "line": 304,
+   "end": 313,
+   "start": 301,
+   "kind": "def"
+  },
   "TauCeti.W1p.continuousOn_preciseRepresentative": {
    "file": "TauCeti/Analysis/Sobolev/W1p/InteriorMorrey.lean",
    "module": "TauCeti.Analysis.Sobolev.W1p.InteriorMorrey",
    "line": 211,
    "end": 228,
    "start": 208,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.continuous_posPart": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/Truncation.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.Truncation",
+   "line": 197,
+   "end": 200,
+   "start": 196,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.continuous_posPartAbove": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/Truncation.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.Truncation",
+   "line": 151,
+   "end": 194,
+   "start": 149,
    "kind": "theorem"
   },
   "TauCeti.W1p.denseRange_restrictL_ofTestFunctionₗ_normalHalfSpace": {
@@ -3011,6 +3459,14 @@
    "start": 362,
    "kind": "theorem"
   },
+  "TauCeti.W1p.exists_tendsto_measure_lt_value_and_gradient_ne_zero": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/LevelSet.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.LevelSet",
+   "line": 199,
+   "end": 216,
+   "start": 191,
+   "kind": "theorem"
+  },
   "TauCeti.W1p.exists_tendsto_value_subseq_of_sub_mem_w1p0Submodule": {
    "file": "TauCeti/Analysis/Sobolev/RellichKondrachov.lean",
    "module": "TauCeti.Analysis.Sobolev.RellichKondrachov",
@@ -3091,12 +3547,36 @@
    "start": 325,
    "kind": "theorem"
   },
+  "TauCeti.W1p.gradient_ae_eq_on_eq": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/LevelSet.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.LevelSet",
+   "line": 116,
+   "end": 123,
+   "start": 114,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.gradient_ae_eq_zero_on_level_set": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/LevelSet.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.LevelSet",
+   "line": 65,
+   "end": 90,
+   "start": 63,
+   "kind": "theorem"
+  },
   "TauCeti.W1p.gradient_compGraphFlatteningEquivL_ae": {
    "file": "TauCeti/Analysis/Sobolev/W1p/Shear.lean",
    "module": "TauCeti.Analysis.Sobolev.W1p.Shear",
    "line": 275,
    "end": 289,
    "start": 272,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.gradient_contDiffComp_ae": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/ChainRule.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.ChainRule",
+   "line": 328,
+   "end": 333,
+   "start": 325,
    "kind": "theorem"
   },
   "TauCeti.W1p.gradient_extendByReflectionL_ae": {
@@ -3113,6 +3593,22 @@
    "line": 127,
    "end": 136,
    "start": 126,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.gradient_posPartAbove_ae": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/ChainRule.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.ChainRule",
+   "line": 841,
+   "end": 845,
+   "start": 839,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.gradient_posPart_ae": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/ChainRule.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.ChainRule",
+   "line": 865,
+   "end": 869,
+   "start": 863,
    "kind": "theorem"
   },
   "TauCeti.W1p.halfSpaceTrace": {
@@ -3137,6 +3633,22 @@
    "line": 277,
    "end": 282,
    "start": 273,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.hasWeakFDerivOn_posPart": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/ChainRule.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.ChainRule",
+   "line": 764,
+   "end": 767,
+   "start": 762,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.hasWeakFDerivOn_posPartAbove": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/ChainRule.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.ChainRule",
+   "line": 710,
+   "end": 760,
+   "start": 708,
    "kind": "theorem"
   },
   "TauCeti.W1p.holderOnWith_preciseRepresentative_of_setIntegral_norm_gradient_le": {
@@ -3283,6 +3795,14 @@
    "start": 148,
    "kind": "theorem"
   },
+  "TauCeti.W1p.mem_w1p0Submodule_of_nonneg_of_le": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/Truncation.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.Truncation",
+   "line": 272,
+   "end": 284,
+   "start": 269,
+   "kind": "theorem"
+  },
   "TauCeti.W1p.mem_w1pVanishingOnSubmodule_iff_frontierTrace_ae_eq_zero_of_disjoint_closure": {
    "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/BoundaryPart.lean",
    "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.BoundaryPart",
@@ -3313,6 +3833,14 @@
    "line": 191,
    "end": 196,
    "start": 189,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.norm_posPartAbove_le": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/Truncation.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.Truncation",
+   "line": 203,
+   "end": 206,
+   "start": 202,
    "kind": "theorem"
   },
   "TauCeti.W1p.norm_sobolevEmbeddingTopL_le": {
@@ -3369,6 +3897,54 @@
    "line": 361,
    "end": 363,
    "start": 359,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.posPartAbove": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/ChainRule.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.ChainRule",
+   "line": 804,
+   "end": 806,
+   "start": 801,
+   "kind": "def"
+  },
+  "TauCeti.W1p.posPartAbove_mem_w1p0Submodule": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/Truncation.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.Truncation",
+   "line": 215,
+   "end": 226,
+   "start": 213,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.posPartAbove_mem_w1p0Submodule_of_le": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/Truncation.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.Truncation",
+   "line": 322,
+   "end": 328,
+   "start": 320,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.posPartAbove_mem_w1p0Submodule_of_sub_mem": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/Truncation.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.Truncation",
+   "line": 334,
+   "end": 343,
+   "start": 330,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.posPart_add_mem_w1p0Submodule": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/VanishingBoundary.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.VanishingBoundary",
+   "line": 188,
+   "end": 210,
+   "start": 184,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.posPart_mem_w1p0Submodule": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/Truncation.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.Truncation",
+   "line": 229,
+   "end": 233,
+   "start": 228,
    "kind": "theorem"
   },
   "TauCeti.W1p.restrictL_extendByReflectionL": {
@@ -3451,6 +4027,14 @@
    "start": 263,
    "kind": "theorem"
   },
+  "TauCeti.W1p.value_contDiffComp_ae": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/ChainRule.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.ChainRule",
+   "line": 318,
+   "end": 323,
+   "start": 315,
+   "kind": "theorem"
+  },
   "TauCeti.W1p.value_extendByReflectionL_ae": {
    "file": "TauCeti/Analysis/Sobolev/Trace/Extension.lean",
    "module": "TauCeti.Analysis.Sobolev.Trace.Extension",
@@ -3465,6 +4049,14 @@
    "line": 116,
    "end": 124,
    "start": 115,
+   "kind": "theorem"
+  },
+  "TauCeti.W1p.value_posPart_add_posPart_neg_ae": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/ChainRule.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.ChainRule",
+   "line": 927,
+   "end": 937,
+   "start": 926,
    "kind": "theorem"
   },
   "TauCeti.W1p0": {
@@ -4177,6 +4769,14 @@
    "line": 189,
    "end": 192,
    "start": 187,
+   "kind": "theorem"
+  },
+  "TauCeti.apply_add_eq_zero_of_le_div_sub_rpow_mul_rpow": {
+   "file": "TauCeti/Analysis/SpecificLimits/Stampacchia.lean",
+   "module": "TauCeti.Analysis.SpecificLimits.Stampacchia",
+   "line": 99,
+   "end": 146,
+   "start": 93,
    "kind": "theorem"
   },
   "TauCeti.besselKernel": {

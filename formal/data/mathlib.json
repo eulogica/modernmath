@@ -28535,6 +28535,14 @@
    "start": 133,
    "kind": "theorem"
   },
+  "IsLocalMax.fderiv_eq_zero": {
+   "file": "Mathlib/Analysis/Calculus/LocalExtr/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.LocalExtr.Basic",
+   "line": 191,
+   "end": 194,
+   "start": 190,
+   "kind": "theorem"
+  },
   "IsLocallyClosed": {
    "file": "Mathlib/Topology/Defs/Basic.lean",
    "module": "Mathlib.Topology.Defs.Basic",
@@ -37087,6 +37095,14 @@
    "start": 268,
    "kind": "theorem"
   },
+  "MeasureTheory.addHaar_image_le_lintegral_abs_det_fderiv": {
+   "file": "Mathlib/MeasureTheory/Function/Jacobian.lean",
+   "module": "Mathlib.MeasureTheory.Function.Jacobian",
+   "line": 900,
+   "end": 928,
+   "start": 900,
+   "kind": "theorem"
+  },
   "MeasureTheory.ae_eq_zero_of_forall_setIntegral_eq_of_sigmaFinite": {
    "file": "Mathlib/MeasureTheory/Function/AEEqOfIntegral.lean",
    "module": "Mathlib.MeasureTheory.Function.AEEqOfIntegral",
@@ -37237,6 +37253,14 @@
    "line": 903,
    "end": 914,
    "start": 902,
+   "kind": "theorem"
+  },
+  "MeasureTheory.lintegral_image_eq_lintegral_abs_det_fderiv_mul": {
+   "file": "Mathlib/MeasureTheory/Function/Jacobian.lean",
+   "module": "Mathlib.MeasureTheory.Function.Jacobian",
+   "line": 1186,
+   "end": 1196,
+   "start": 1182,
    "kind": "theorem"
   },
   "MeasureTheory.lintegral_mul_prod_lintegral_pow_le": {

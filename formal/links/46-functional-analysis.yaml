@@ -5146,3 +5146,63 @@ prop:powers-contraction:
     note: >-
       The first two declarations are (1). The last one is (2) for natural numbers as exponents.
     checked: 2026-12-25
+
+prop:positive-part-gradient:
+  - decl: [TauCeti.W1p.hasWeakFDerivOn_posPart, TauCeti.W1p.gradient_posPart_ae, TauCeti.W1p.value_posPart_add_posPart_neg_ae]
+    source: tauceti
+    match: partial
+    note: >-
+      For functions in W¹ᵖ(Ω) with 1 ≤ p < ∞. The first two are the claim for
+      u⁺, and applied to −u they give the one for u⁻. The third one is |u| =
+      u⁺ + (−u)⁺ in W¹ᵖ(Ω), from which the gradient of |u| follows.
+    checked: 2026-12-25
+
+cor:gradient-level-sets:
+  - decl: [TauCeti.W1p.gradient_ae_eq_zero_on_level_set, TauCeti.W1p.gradient_ae_eq_on_eq, TauCeti.W1p.exists_tendsto_measure_lt_value_and_gradient_ne_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      Items (1), (2), and (3), in this order, for functions in W¹ᵖ(Ω) with 1 ≤
+      p < ∞. The third one gives levels for which the measures tend to 0,
+      without the assumption that Ω has finite measure.
+    checked: 2026-12-25
+
+thm:piecewise-chain-rule:
+  - decl: [TauCeti.HasWeakFDerivOn.contDiff_comp_of_lipschitzWith, TauCeti.W1p.contDiffComp, TauCeti.W1p.value_contDiffComp_ae, TauCeti.W1p.gradient_contDiffComp_ae, TauCeti.W1p.hasWeakFDerivOn_posPartAbove]
+    source: tauceti
+    match: partial
+    note: >-
+      The case where D is empty: the first one for all weakly differentiable
+      functions, and the next three in W¹ᵖ(Ω) for G(0) = 0 and 1 ≤ p < ∞. The
+      last one is the function G(t) = (t − k)⁺, for which D = {k}.
+    checked: 2026-12-25
+
+thm:truncation-continuous:
+  - decl: [TauCeti.W1p.posPartAbove, TauCeti.W1p.gradient_posPartAbove_ae, TauCeti.W1p.norm_posPartAbove_le, TauCeti.W1p.continuous_posPartAbove, TauCeti.W1p.continuous_posPart]
+    source: tauceti
+    match: partial
+    note: >-
+      The claims for (u − k)⁺ and u⁺. The norm there is the square root of
+      ‖u‖² + ‖∇u‖², which is equivalent to the norm of the page. The maps to
+      u⁻, |u|, max(u,v), and min(u,v) are not mentioned.
+    checked: 2026-12-25
+
+prop:truncation-zero-boundary:
+  - decl: [TauCeti.W1p.posPartAbove_mem_w1p0Submodule, TauCeti.W1p.posPart_mem_w1p0Submodule, TauCeti.W1p.mem_w1p0Submodule_of_nonneg_of_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are item (1) for (u − k)⁺ and u⁺. The third one is item
+      (2) for v ≥ 0. Item (3) is not there.
+    checked: 2026-12-25
+
+prop:boundary-inequality:
+  - decl: [TauCeti.W1p.posPartAbove_mem_w1p0Submodule_of_le, TauCeti.W1p.posPartAbove_mem_w1p0Submodule_of_sub_mem, TauCeti.W1p.posPart_add_mem_w1p0Submodule]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are cases of item (2) for levels k ≥ 0: an inequality u ≤
+      k on ∂Ω holds for all greater levels, and it follows from u − g ∈
+      W₀¹ᵖ(Ω) and g ≤ k. The third one contains item (5), for the function u −
+      v.
+    checked: 2026-12-25
