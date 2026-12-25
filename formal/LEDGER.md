@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 10226 | 1146 | 0 | 11372 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 10233 | 1155 | 0 | 11388 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -893,6 +893,13 @@ group.
 | `Circle.isPathConnected_compl_singleton` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean`, line 305 | `prop:circle-cut-points` | Mathlib |  |
 | `Circle.isQuotientCoveringMap_zpow` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean`, line 498 | `ex:covering-maps` | Mathlib |  |
 | `Circle.not_isPreconnected_compl_pair` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean`, line 320 | `prop:circle-cut-points` | Mathlib |  |
+| `CircleDeg1Lift` | Mathlib | structure | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 129 | `ex:translation-number` | Mathlib |  |
+| `CircleDeg1Lift.dist_map_map_zero_lt` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 449 | `ex:translation-number` | Mathlib |  |
+| `CircleDeg1Lift.dist_map_zero_translationNumber_le` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 592 | `ex:translation-number` | Mathlib |  |
+| `CircleDeg1Lift.tendsto_translationNumber` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 685 | `ex:translation-number` | Mathlib |  |
+| `CircleDeg1Lift.translationNumber` | Mathlib | def | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 550 | `ex:translation-number` | Mathlib |  |
+| `CircleDeg1Lift.translationNumber_of_eq_add_int` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 728 | `ex:translation-number` | Mathlib |  |
+| `CircleDeg1Lift.translationNumber_translate` | Mathlib | theorem | `Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean`, line 699 | `ex:translation-number` | Mathlib |  |
 | `Classical.allZFSetDefinable` | Mathlib | def | `Mathlib/SetTheory/ZFC/Basic.lean`, line 154 | `rem:zfset-mathlib` | Mathlib |  |
 | `ClosedSubmodule.inner_real_eq_re_inner` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean`, line 81 | `prop:underlying-real-hilbert-space` | Mathlib |  |
 | `ClosedSubmodule.involutive_mulI` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean`, line 142 | `prop:symplectic-complement` | Mathlib |  |
@@ -10398,6 +10405,7 @@ group.
 | `ContinuousLinearMap.hasBoundedSublevelsOn_quadraticEnergy_of_sub_coercive` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/QuadraticEnergy.lean`, line 724 | `prop:quadratic-functional` | Tau Ceti |  |
 | `ContinuousLinearMap.hasBoundedSublevelsOn_quadraticEnergy_vadd` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/QuadraticEnergy.lean`, line 759 | `prop:quadratic-functional` | Tau Ceti |  |
 | `ContinuousLinearMap.hasFDerivAt_quadraticEnergy` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/QuadraticEnergy.lean`, line 897 | `prop:quadratic-functional` | Tau Ceti |  |
+| `ContinuousLinearMap.hochschildBimoduleCohomology` | Tau Ceti | abbrev | `TauCeti/Analysis/Normed/Algebra/HochschildCohomology/Complex.lean`, line 126 | `def:bounded-cohomology-group` | Tau Ceti |  |
 | `ContinuousLinearMap.index` | Tau Ceti | def | `TauCeti/Topology/Algebra/Module/ContinuousLinearMap/Index.lean`, line 74 | `def:fredholm-operator` | Tau Ceti |  |
 | `ContinuousLinearMap.index_add_of_isCompactOperator` | Tau Ceti | theorem | `TauCeti/Analysis/Fredholm/CompactPerturbation.lean`, line 298 | `cor:compact-perturbation` | Tau Ceti |  |
 | `ContinuousLinearMap.index_one_sub_eq_zero` | Tau Ceti | theorem | `TauCeti/Analysis/Fredholm/CompactPerturbation.lean`, line 312 | `prop:identity-minus-compact-index` | Tau Ceti |  |
@@ -10507,6 +10515,11 @@ group.
 | `Rep.groupCohomologyKronecker_naturality` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/Homological/GroupCohomology/Kronecker.lean`, line 109 | `prop:group-homology-duality` | Tau Ceti |  |
 | `Rep.groupCohomologyKronecker_π_π` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/Homological/GroupCohomology/Kronecker.lean`, line 198 | `prop:group-homology-duality` | Tau Ceti |  |
 | `Representation.freeCocycleEquiv` | Tau Ceti | def | `TauCeti/RepresentationTheory/Homological/GroupCohomology/PresentedGroup.lean`, line 119 | `prop:homology-free-groups` | Tau Ceti |  |
+| `SSet.homologyL1Seminorm` | Tau Ceti | def | `TauCeti/AlgebraicTopology/SimplicialSet/Homology/L1Norm.lean`, line 153 | `def:homology-seminorm` | Tau Ceti |  |
+| `SSet.homologyL1Seminorm_add_le` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/SimplicialSet/Homology/L1Norm.lean`, line 273 | `prop:homology-seminorm` | Tau Ceti |  |
+| `SSet.homologyL1Seminorm_homologyMap_le_mul` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/SimplicialSet/Homology/L1Norm.lean`, line 230 | `prop:homology-seminorm` | Tau Ceti |  |
+| `SSet.homologyL1Seminorm_neg` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/SimplicialSet/Homology/L1Norm.lean`, line 268 | `prop:homology-seminorm` | Tau Ceti |  |
+| `SSet.homologyL1Seminorm_zsmul` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/SimplicialSet/Homology/L1Norm.lean`, line 349 | `prop:homology-seminorm` | Tau Ceti |  |
 | `SchwartzMap.denseRange_toBesselPotentialSpaceCLM` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Schwartz.lean`, line 221 | `prop:bessel-potential-structure`, `thm:bessel-potential-duality` | Tau Ceti |  |
 | `SchwartzMap.exists_norm_toBesselPotentialSpaceCLM_le_of_lt` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/SobolevEmbedding.lean`, line 260 | `thm:bessel-potential-embedding` | Tau Ceti |  |
 | `SeminormFamily.frechetSeminorm` | Tau Ceti | def | `TauCeti/Analysis/LocallyConvex/SeminormMetric.lean`, line 62 | `thm:locally-convex-metrizable` | Tau Ceti |  |
@@ -10679,6 +10692,7 @@ group.
 | `TauCeti.HasWeakLineDerivOn.norm_sub_le_rpow_mul_eLpNorm` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Interval.lean`, line 592 | `prop:vector-sobolev-interval` | Tau Ceti |  |
 | `TauCeti.HurewiczOne.hurewiczHomologyAddEquiv` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Homotopy/Hurewicz/One/Basic.lean`, line 797 | `thm:first-homology-fundamental-group` | Tau Ceti |  |
 | `TauCeti.HurewiczOne.hurewiczHomologyAddEquiv_ofMul_of_mk` | Tau Ceti | lemma | `TauCeti/AlgebraicTopology/Homotopy/Hurewicz/One/Basic.lean`, line 808 | `thm:first-homology-fundamental-group` | Tau Ceti |  |
+| `TauCeti.IsAmenable` | Tau Ceti | def | `TauCeti/Analysis/Normed/Algebra/Amenable/Basic.lean`, line 71 | `thm:bounded-cohomology-amenable` | Tau Ceti |  |
 | `TauCeti.IsBarrier` | Tau Ceti | structure | `TauCeti/Analysis/PDE/Perron/Barrier.lean`, line 82 | `def:barrier` | Tau Ceti |  |
 | `TauCeti.IsBarrier.exists_isBarrier_of_inter` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Perron/Regular.lean`, line 146 | `prop:barrier-local` | Tau Ceti |  |
 | `TauCeti.IsDeltaSystem` | Tau Ceti | def | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 78 | `def:delta-system` | Tau Ceti |  |
@@ -11279,6 +11293,7 @@ group.
 | `TauCeti.integral_toSphere_le_integral_toSphere_of_laplacian_nonneg` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Harmonic/MeanValue/Basic.lean`, line 498 | `thm:mean-value-property` | Tau Ceti |  |
 | `TauCeti.integral_toSphere_newtonianKernel_sub_smul_of_lt_norm` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/BallPotential.lean`, line 126 | `prop:potential-sphere-ball` | Tau Ceti |  |
 | `TauCeti.integral_toSphere_newtonianKernel_sub_smul_of_norm_lt` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/BallPotential.lean`, line 141 | `prop:potential-sphere-ball` | Tau Ceti |  |
+| `TauCeti.isAmenable_iff_forall_subsingleton_hochschildBimoduleCohomology_one` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Algebra/Amenable/Cohomology.lean`, line 45 | `thm:bounded-cohomology-amenable` | Tau Ceti |  |
 | `TauCeti.isBarrier_log_norm_sub` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Perron/Barrier.lean`, line 294 | `prop:exterior-ball-barrier` | Tau Ceti |  |
 | `TauCeti.isBarrier_newtonianKernel_sub` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Perron/Barrier.lean`, line 272 | `prop:exterior-ball-barrier` | Tau Ceti |  |
 | `TauCeti.isBarrier_norm_sub_of_finrank_eq_one` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Perron/Regular.lean`, line 264 | `prop:exterior-ball-barrier` | Tau Ceti |  |
@@ -11502,3 +11517,4 @@ group.
 | `groupHomology.isZero_indBot_succ` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/Homological/GroupHomology/Induced.lean`, line 54 | `thm:shapiro-lemma` | Tau Ceti |  |
 | `groupHomology.natCard_nsmul_eq_zero` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/Homological/GroupHomology/Transfer/Basic.lean`, line 184 | `thm:homology-finite-groups` | Tau Ceti |  |
 | `groupHomology.subsingleton_of_bijective_nsmul` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/Homological/GroupHomology/Transfer/Basic.lean`, line 193 | `thm:homology-finite-groups` | Tau Ceti |  |
+| `lp.bcfDualEquiv` | Tau Ceti | def | `TauCeti/Analysis/Normed/Lp/BoundedContinuous.lean`, line 311 | `prop:l1-chains-dual` | Tau Ceti |  |

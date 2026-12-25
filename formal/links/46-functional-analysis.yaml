@@ -5438,3 +5438,23 @@ ex:bounded-families-algebra:
       The declarations identify ℓ^∞(I,E) with the bounded continuous functions on the discrete space I, as
       normed spaces, as rings, and as algebras. The space c_0(I,E) is not treated.
     checked: 2026-12-25
+
+# Normed chain complexes: the seminorm on homology for simplicial chains.
+def:homology-seminorm:
+  - decl: SSet.homologyL1Seminorm
+    source: tauceti
+    match: partial
+    note: >-
+      For the chain complex of a simplicial set, with coefficients in a seminormed module over a ring
+      and with the ℓ¹-norm on the chains. The seminorm is the infimum over the cycles in the class, as
+      here.
+    checked: 2026-12-25
+
+prop:homology-seminorm:
+  - decl: [SSet.homologyL1Seminorm_add_le, SSet.homologyL1Seminorm_neg, SSet.homologyL1Seminorm_zsmul, SSet.homologyL1Seminorm_homologyMap_le_mul]
+    source: tauceti
+    match: partial
+    note: >-
+      For the chain complex of a simplicial set with the ℓ¹-norm. The first three declarations are
+      a part of (1), with multiples by integers in place of real numbers. The last declaration is (3).
+    checked: 2026-12-25
