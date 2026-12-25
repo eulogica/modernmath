@@ -136291,6 +136291,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "IsCoercive.fredholmAlternative_formPerturbation",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/Variational/Fredholm.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "thm:form-fredholm-alternative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "IsCompact.harnack_inequality",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/Harnack/Basic.lean",
@@ -136304,6 +136317,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "IsCompactOperator.existsUnique_forall_apply_eq_of_garding",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/Variational/Compatibility.lean",
+  "kind": "theorem",
+  "line": 176,
+  "labels": [
+   "thm:form-fredholm-alternative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "IsCompactOperator.exists_eLpNorm_le_mul_eLpNorm_add_mul_eLpNorm",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Operator/Compact/Ehrling.lean",
@@ -136311,6 +136337,19 @@
   "line": 146,
   "labels": [
    "lem:compact-inclusion-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCompactOperator.exists_forall_apply_eq_iff_of_garding",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/Variational/Compatibility.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "thm:form-fredholm-alternative"
   ],
   "sha256": null,
   "group": 2,
@@ -136370,6 +136409,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "IsCompactOperator.finiteDimensional_ker_of_garding",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/Variational/Compatibility.lean",
+  "kind": "theorem",
+  "line": 149,
+  "labels": [
+   "thm:form-fredholm-alternative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "IsCompactOperator.finiteDimensional_ker_one_sub",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Operator/Compact/RieszTheory.lean",
@@ -136403,6 +136455,19 @@
   "line": 108,
   "labels": [
    "thm:compact-operator-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsCompactOperator.finrank_ker_flip_eq_finrank_ker_of_garding",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/Variational/Compatibility.lean",
+  "kind": "theorem",
+  "line": 159,
+  "labels": [
+   "thm:form-fredholm-alternative"
   ],
   "sha256": null,
   "group": 2,
@@ -139748,6 +139813,123 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.PDE.IsUniformlyEllipticAE.existsUnique_frontierTraceOfIsLipschitzDomain_ae_eq_forall_energyFormH1_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/MixedProblem.lean",
+  "kind": "theorem",
+  "line": 893,
+  "labels": [
+   "thm:mixed-problem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.IsUniformlyEllipticAE.existsUnique_sub_mem_w1p0Submodule_forall_energyFormH1_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/FredholmAlternative.lean",
+  "kind": "theorem",
+  "line": 510,
+  "labels": [
+   "cor:dirichlet-fredholm-alternative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.IsUniformlyEllipticAE.existsUnique_sub_mem_w1pVanishingOnSubmodule_forall_energyFormH1_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/FredholmAlternative/Mixed.lean",
+  "kind": "theorem",
+  "line": 345,
+  "labels": [
+   "thm:elliptic-fredholm-alternative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.IsUniformlyEllipticAE.exists_sub_mem_w1p0Submodule_forall_energyFormH1_eq_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/FredholmAlternative.lean",
+  "kind": "theorem",
+  "line": 486,
+  "labels": [
+   "cor:dirichlet-fredholm-alternative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.IsUniformlyEllipticAE.exists_sub_mem_w1pVanishingOnSubmodule_forall_energyFormH1_eq_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/FredholmAlternative/Mixed.lean",
+  "kind": "theorem",
+  "line": 302,
+  "labels": [
+   "thm:elliptic-fredholm-alternative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.IsUniformlyEllipticAE.exists_sub_mem_w1pVanishingOnSubmodule_forall_energyFormH1_eq_iff_of_isLipschitzDomainWith",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/FredholmAlternative/Mixed.lean",
+  "kind": "theorem",
+  "line": 471,
+  "labels": [
+   "cor:neumann-fredholm-alternative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.IsUniformlyEllipticAE.finiteDimensional_ker_energyFormH1LVanishingOn",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/FredholmAlternative/Mixed.lean",
+  "kind": "theorem",
+  "line": 325,
+  "labels": [
+   "thm:elliptic-fredholm-alternative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.IsUniformlyEllipticAE.isCoercive_energyFormH1LVanishingOn_of_isLipschitzDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/MixedProblem.lean",
+  "kind": "theorem",
+  "line": 659,
+  "labels": [
+   "thm:mixed-problem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.IsUniformlyEllipticAE.isCoercive_energyFormH1LVanishingOn_of_mass_lower_bound",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/MixedProblem.lean",
+  "kind": "theorem",
+  "line": 460,
+  "labels": [
+   "prop:neumann-problem-positive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.PDE.IsWeakSolutionDirichlet",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/DirichletProblem.lean",
@@ -139846,6 +140028,19 @@
   "line": 86,
   "labels": [
    "thm:dirichlet-problem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.UniformlyEllipticOn.existsUnique_sub_mem_w1pVanishingOnSubmodule_forall_energyFormH1_eq_of_isLipschitzDomainWith",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/FredholmAlternative/Mixed.lean",
+  "kind": "theorem",
+  "line": 534,
+  "labels": [
+   "cor:neumann-fredholm-alternative"
   ],
   "sha256": null,
   "group": 2,
@@ -140361,6 +140556,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.PDE.energyFormH1_toEuclideanLin_add_transpose_eq_of_ae_eq_exp_inner",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/FredholmAlternative/ConstantDrift.lean",
+  "kind": "theorem",
+  "line": 263,
+  "labels": [
+   "prop:constant-drift"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.PDE.eqOn_const_of_mul_le_sum_mul_fderiv_fderiv_add_fderiv_of_isMaxOn",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/HopfLemma.lean",
@@ -140414,6 +140622,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.PDE.eq_zero_of_forall_energyFormH1_one_zero_zero_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/FredholmAlternative/WholeSpace.lean",
+  "kind": "theorem",
+  "line": 227,
+  "labels": [
+   "thm:poisson-whole-space-solvability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.PDE.existsUnique_isWeakSolutionDirichlet_laplacian_of_subset_ball",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/DirichletProblem/Poincare.lean",
@@ -140427,6 +140648,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.PDE.existsUnique_mem_w1pVanishingOnSubmodule_and_forall_setIntegral_eq_Ioo",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/MixedProblem/Interval.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "ex:mixed-interval"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.existsUnique_setIntegral_eq_zero_forall_energyFormH1_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Neumann/Solvability.lean",
+  "kind": "theorem",
+  "line": 194,
+  "labels": [
+   "thm:neumann-problem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.PDE.existsUnique_sub_mem_w1p0Submodule_forall_energyFormH1_eq",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/DirichletProblem.lean",
@@ -140434,6 +140681,33 @@
   "line": 738,
   "labels": [
    "thm:dirichlet-problem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.existsUnique_sub_mem_w1pVanishingOnSubmodule_forall_energyFormH1_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/MixedProblem.lean",
+  "kind": "theorem",
+  "line": 343,
+  "labels": [
+   "prop:neumann-problem-positive",
+   "thm:mixed-problem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.existsUnique_w1pVanishingOn_isMinOn_energyFormH1",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/MixedProblem.lean",
+  "kind": "theorem",
+  "line": 405,
+  "labels": [
+   "thm:mixed-dirichlet-principle"
   ],
   "sha256": null,
   "group": 2,
@@ -140518,6 +140792,136 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.PDE.exists_eq_add_const_of_forall_energyFormH1_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Neumann/Solvability.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "thm:neumann-problem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.exists_forall_energyFormH1_eq_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Neumann/Solvability.lean",
+  "kind": "theorem",
+  "line": 232,
+  "labels": [
+   "thm:neumann-problem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.exists_forall_energyFormH1_eq_setIntegral_add_frontierTrace_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Neumann/Solvability.lean",
+  "kind": "theorem",
+  "line": 320,
+  "labels": [
+   "thm:neumann-problem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.exists_forall_inner_eq_zero_and_not_exists_isWeakSolutionDirichlet_intervalDomain_zero_pi",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/FredholmAlternative/ConstantDrift.lean",
+  "kind": "theorem",
+  "line": 550,
+  "labels": [
+   "ex:adjoint-kernel-interval"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.exists_forall_setIntegral_gradient_mul_gradient_eq_iff_Ioo",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Neumann/Interval.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "ex:neumann-interval"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.exists_isLeast_neumannEigenvalue_pos_rayleigh_meanZero_of_isLipschitzDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Neumann/SecondEigenvalue.lean",
+  "kind": "theorem",
+  "line": 270,
+  "labels": [
+   "thm:neumann-second-eigenvalue"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.exists_isWeakSolutionDirichlet_and_exists_inner_ne_zero_intervalDomain_zero_pi",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/FredholmAlternative/ConstantDrift.lean",
+  "kind": "theorem",
+  "line": 591,
+  "labels": [
+   "ex:adjoint-kernel-interval"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.exists_isWeakSolutionDirichlet_drift_iff_setIntegral_eq_zero_intervalDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/FredholmAlternative/ConstantDrift.lean",
+  "kind": "theorem",
+  "line": 433,
+  "labels": [
+   "ex:adjoint-kernel-interval"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.exists_isWeakSolutionDirichlet_iff_of_garding",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/FredholmAlternative.lean",
+  "kind": "theorem",
+  "line": 335,
+  "labels": [
+   "cor:dirichlet-fredholm-alternative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.exists_isWeakSolutionDirichlet_iff_setIntegral_mul_sin_eq_zero_intervalDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/FredholmAlternative/Interval.lean",
+  "kind": "theorem",
+  "line": 273,
+  "labels": [
+   "ex:resonance-interval"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.PDE.exists_isWeakSolutionDirichlet_laplacian_of_contDiffOn",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/ClassicalSolution.lean",
@@ -140531,6 +140935,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.PDE.exists_isWeakSolutionDirichlet_toEuclideanLin_add_transpose_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/FredholmAlternative/ConstantDrift.lean",
+  "kind": "theorem",
+  "line": 324,
+  "labels": [
+   "prop:constant-drift"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.PDE.exists_lowerOrder_eq_restrictL_and_norm_le_of_halfSpace",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/Regularity/FlatBoundary/Estimate.lean",
@@ -140538,6 +140955,19 @@
   "line": 211,
   "labels": [
    "thm:flat-boundary-regularity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.exists_ne_zero_forall_energyFormH1_eq_iff_intervalDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Spectrum/Interval/Basic.lean",
+  "kind": "theorem",
+  "line": 1080,
+  "labels": [
+   "ex:neumann-eigenvalues-interval"
   ],
   "sha256": null,
   "group": 2,
@@ -140596,6 +141026,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.PDE.exists_value_ae_eq_cos_and_energyFormH1_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Spectrum/Interval/Basic.lean",
+  "kind": "theorem",
+  "line": 1032,
+  "labels": [
+   "ex:neumann-eigenvalues-interval"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.PDE.exists_w1p_value_ae_eq_slitSolution_iff",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/Regularity/SlitDisc.lean",
@@ -140629,6 +141072,188 @@
   "line": 526,
   "labels": [
    "thm:hopf-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.finiteDimensional_ker_energyFormH1L0_of_garding",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/FredholmAlternative.lean",
+  "kind": "theorem",
+  "line": 347,
+  "labels": [
+   "cor:dirichlet-fredholm-alternative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.finrank_ker_flip_energyFormH1L0_eq_of_garding",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/FredholmAlternative.lean",
+  "kind": "theorem",
+  "line": 357,
+  "labels": [
+   "cor:dirichlet-fredholm-alternative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.finrank_ker_flip_energyFormH1LVanishingOn_eq_of_garding",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/FredholmAlternative/Mixed.lean",
+  "kind": "theorem",
+  "line": 209,
+  "labels": [
+   "thm:elliptic-fredholm-alternative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.finrank_ker_mixedOperator_laplacian_empty",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Neumann/Multiplicity.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "prop:neumann-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.forall_energyFormH1_drift_eq_zero_iff_exists_value_ae_eq_intervalDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/FredholmAlternative/ConstantDrift.lean",
+  "kind": "theorem",
+  "line": 395,
+  "labels": [
+   "ex:adjoint-kernel-interval"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.forall_energyFormH1_drift_flip_eq_zero_iff_exists_value_ae_eq_intervalDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/FredholmAlternative/ConstantDrift.lean",
+  "kind": "theorem",
+  "line": 413,
+  "labels": [
+   "ex:adjoint-kernel-interval"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.forall_energyFormH1_eq_zero_iff_exists_value_ae_eq_intervalDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/FredholmAlternative/Interval.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "ex:resonance-interval"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.forall_energyFormH1_one_zero_zero_eq_zero_iff_exists_isLocallyConstant",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Neumann/Kernel.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "prop:neumann-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.forall_energyFormH1_toEuclideanLin_add_transpose_eq_zero_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/FredholmAlternative/ConstantDrift.lean",
+  "kind": "theorem",
+  "line": 282,
+  "labels": [
+   "prop:constant-drift"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.forall_energyFormH1_toEuclideanLin_add_transpose_flip_eq_zero_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/FredholmAlternative/ConstantDrift.lean",
+  "kind": "theorem",
+  "line": 301,
+  "labels": [
+   "prop:constant-drift"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.forall_existsUnique_forall_energyFormH1_eq_iff_intervalDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/FredholmAlternative/Interval.lean",
+  "kind": "theorem",
+  "line": 350,
+  "labels": [
+   "ex:resonance-interval"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.forall_inner_gradient_eq_iff_of_isLeast_neumannEigenvalue_pos",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Neumann/SecondEigenvalue.lean",
+  "kind": "theorem",
+  "line": 206,
+  "labels": [
+   "thm:neumann-second-eigenvalue"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.forall_setIntegral_gradient_mul_gradient_eq_iff_Ioo",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Neumann/Interval.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "ex:neumann-interval"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.forall_setIntegral_gradient_mul_gradient_eq_sub_iff_Ioo_zero_one",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Neumann/Interval.lean",
+  "kind": "theorem",
+  "line": 184,
+  "labels": [
+   "ex:neumann-interval"
   ],
   "sha256": null,
   "group": 2,
@@ -140674,6 +141299,58 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.PDE.isLeast_neumannEigenvalue_pos_intervalDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Spectrum/Interval/Basic.lean",
+  "kind": "theorem",
+  "line": 915,
+  "labels": [
+   "ex:neumann-eigenvalues-interval"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.isLeast_rayleigh_meanZero_intervalDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Spectrum/Interval/Basic.lean",
+  "kind": "theorem",
+  "line": 937,
+  "labels": [
+   "ex:neumann-eigenvalues-interval"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.isMinOn_iff_mixedSolutionL_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/MixedProblem.lean",
+  "kind": "theorem",
+  "line": 386,
+  "labels": [
+   "thm:mixed-dirichlet-principle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.isWeakSolutionDirichlet_iff_exists_value_ae_eq_intervalDomain_of_ae_eq_sin",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/FredholmAlternative/Interval.lean",
+  "kind": "theorem",
+  "line": 469,
+  "labels": [
+   "ex:resonance-interval"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.PDE.isWeakSolutionDirichlet_iff_forall_testFunction",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/DirichletProblem.lean",
@@ -140681,6 +141358,19 @@
   "line": 410,
   "labels": [
    "prop:weak-classical-solutions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.isWeakSolutionDirichlet_neg_one_iff_intervalDomain_zero_pi_of_ae_eq_sin_two_mul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/FredholmAlternative/Interval.lean",
+  "kind": "theorem",
+  "line": 565,
+  "labels": [
+   "ex:resonance-interval"
   ],
   "sha256": null,
   "group": 2,
@@ -140869,6 +141559,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.PDE.mem_w1pVanishingOnSubmodule_and_forall_setIntegral_eq_iff_Ioo_zero_one",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/MixedProblem/Interval.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "ex:mixed-interval"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.mem_w1pVanishingOnSubmodule_and_forall_setIntegral_gradient_mul_gradient_eq_iff_Ioo",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/MixedProblem/Interval.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "ex:mixed-interval"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.PDE.meyersCoefficient",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/Regularity/Meyers/Example.lean",
@@ -140895,6 +141611,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.PDE.mixedForcingL",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/MixedProblem.lean",
+  "kind": "def",
+  "line": 729,
+  "labels": [
+   "def:mixed-problem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.PDE.mul_exp_le_sum_mul_fderiv_fderiv_add_fderiv_exp_inner",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/NonDivergence/Basic.lean",
@@ -140902,6 +141631,19 @@
   "line": 237,
   "labels": [
    "lem:exponential-barrier"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.norm_mixedSolutionL_sub_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/MixedProblem.lean",
+  "kind": "theorem",
+  "line": 424,
+  "labels": [
+   "thm:mixed-problem"
   ],
   "sha256": null,
   "group": 2,
@@ -140921,6 +141663,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.PDE.not_exists_forall_setIntegral_gradient_mul_gradient_eq_Ioo_zero_one",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Neumann/Interval.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "ex:neumann-interval"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.not_exists_isWeakSolutionDirichlet_neg_one_intervalDomain_zero_pi_of_ae_eq_one",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/FredholmAlternative/Interval.lean",
+  "kind": "theorem",
+  "line": 530,
+  "labels": [
+   "ex:resonance-interval"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.PDE.not_exists_wkp_two_value_ae_eq_jumpSolution",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/Regularity/JumpCoefficient.lean",
@@ -140934,6 +141702,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.PDE.not_isCoercive_energyFormH1L0_intervalDomain_of_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/FredholmAlternative/Interval.lean",
+  "kind": "theorem",
+  "line": 370,
+  "labels": [
+   "ex:resonance-interval"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.PDE.not_isCoercive_energyFormH1L0_top",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/EnergyForm/Poincare.lean",
@@ -140941,6 +141722,19 @@
   "line": 134,
   "labels": [
    "ex:dirichlet-form-whole-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.not_isWeakSolutionDirichlet_one_zero_zero_of_integral_ne_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/FredholmAlternative/WholeSpace.lean",
+  "kind": "theorem",
+  "line": 166,
+  "labels": [
+   "thm:poisson-whole-space-solvability"
   ],
   "sha256": null,
   "group": 2,
@@ -140993,6 +141787,19 @@
   "line": 173,
   "labels": [
    "lem:elliptic-change-of-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.setOf_sub_mem_w1pVanishingOnSubmodule_forall_energyFormH1_eq_eq_vadd",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/FredholmAlternative/Mixed.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "thm:elliptic-fredholm-alternative"
   ],
   "sha256": null,
   "group": 2,
