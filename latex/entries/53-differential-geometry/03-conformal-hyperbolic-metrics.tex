@@ -1,0 +1,325 @@
+\section{Hyperbolic metrics on closed surfaces}\label{sec:conformal-hyperbolic-metrics}
+
+Two Riemannian metrics on a surface are conformal to each other if one is a positive function times the other. They measure the same angles, but their curvatures may differ. This page shows when a metric $g$ on a compact surface is conformal to a metric of constant curvature $-1$. This is the case if and only if the integral of the Gauss curvature of $g$ is negative, and then the metric of curvature $-1$ is unique (Theorem~\ref{thm:hyperbolic-metric-conformal-class}). The proof solves the equation $\Delta u=K+e^{2u}$, where $\Delta$ is the Laplace--Beltrami operator and $K$ is the Gauss curvature of $g$.
+
+For example, the torus $\mathbb{R}^2/\mathbb{Z}^2$ with the Euclidean metric has the curvature $0$. So no metric that is conformal to it has the constant curvature $-1$.
+
+This page contains:
+\begin{itemize}
+\item Definition~\ref{def:laplace-beltrami}: gradient, divergence, and the Laplace--Beltrami operator;
+\item Proposition~\ref{prop:laplace-beltrami-properties}: formulas in a chart and the sign at a maximum;
+\item Proposition~\ref{prop:green-formula-manifold}: Green's formula;
+\item Example~\ref{ex:laplacian-hyperbolic-space}: the Laplace--Beltrami operator of hyperbolic space;
+\item Proposition~\ref{prop:conformal-change-surface}: the curvature of conformal metrics on a surface;
+\item Lemma~\ref{lem:poisson-equation-manifold}: a linear equation on a compact manifold;
+\item Lemma~\ref{lem:semilinear-comparison}: comparison of solutions;
+\item Theorem~\ref{thm:curvature-equation}: the curvature equation;
+\item Theorem~\ref{thm:hyperbolic-metric-conformal-class}: hyperbolic metrics in a conformal class;
+\item Corollary~\ref{cor:total-curvature-genus}: total curvature and genus;
+\item Corollary~\ref{cor:riemann-surface-uniformisation}: compact Riemann surfaces as quotients of the upper half-plane;
+\item Example~\ref{ex:conformal-hyperbolic-metrics}: flat tori and metrics of constant negative curvature.
+\end{itemize}
+
+Throughout, $(M,g)$ is a connected Riemannian manifold of dimension $n\ge1$, and \emph{smooth} means infinitely differentiable. Functions are real-valued. Integrals over $M$ are taken with respect to the Riemannian volume (Proposition~\ref{prop:riemannian-manifold-volume}). In a chart we write $g_{ij}$ for the coefficients of the metric, $(g^{ij})$ for the inverse matrix, and $G=\det(g_{ij})$. The components of a vector field $X$ are $X_1,\dots,X_n$, and $\partial_1,\dots,\partial_n$ are the partial derivatives. A \emph{surface} is a manifold of dimension two.
+
+\subsection{The Laplace--Beltrami operator}
+
+\begin{definition}[Gradient, divergence, and the Laplace--Beltrami operator]\label{def:laplace-beltrami}
+\uses{def:riemannian-manifold, def:riemannian-manifold-curvature}
+\source{\cite[Section~2.1.3]{Petersen2016}}
+Let $f$ be a smooth function on $M$, and let $X$ be a vector field on $M$. The \emph{gradient} $\nabla f$ is the vector field with
+\[
+g(\nabla f,v)=Df(p)v\qquad(p\in M,\ v\in T_pM).
+\]
+The \emph{divergence} $\operatorname{div}X$ is the function whose value at $p$ is the trace of the linear map $v\mapsto\nabla_vX$ of $T_pM$, where $\nabla$ is the Levi-Civita connection. The \emph{Laplace--Beltrami operator} assigns to $f$ the function
+\[
+\Delta f=\operatorname{div}(\nabla f).
+\]
+The gradient is also defined if $f$ is continuously differentiable, the divergence if $X$ is continuously differentiable, and $\Delta f$ if $f$ is twice continuously differentiable.
+\end{definition}
+
+The operator $-\Delta$ is also called the Laplace--Beltrami operator.
+
+\begin{proposition}[Formulas for the Laplace--Beltrami operator]\label{prop:laplace-beltrami-properties}
+\uses{def:laplace-beltrami, def:local-isometry}
+\source{\cite[Exercises~2.5.23 and~2.5.27]{Petersen2016}}
+Let $f$ be a twice continuously differentiable function on $M$, and let $X$ be a continuously differentiable vector field.
+\begin{enumerate}
+\item In a chart
+\[
+\operatorname{div}X=\frac1{\sqrt G}\sum_{i=1}^n\partial_i\bigl(\sqrt G\,X_i\bigr),\qquad
+\Delta f=\frac1{\sqrt G}\sum_{i,j=1}^n\partial_i\bigl(\sqrt G\,g^{ij}\,\partial_jf\bigr).
+\]
+\item We have $\operatorname{div}(fX)=f\operatorname{div}X+g(\nabla f,X)$.
+\item If $\pi\colon N\to M$ is a local isometry, then $\Delta(f\circ\pi)=(\Delta f)\circ\pi$.
+\item If $f$ has a local maximum at $p$, then $\nabla f(p)=0$ and $\Delta f(p)\le0$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{thm:levi-civita-connection, lem:second-derivatives-maximum, prop:local-isometry-properties}
+(1) By Theorem~\ref{thm:levi-civita-connection} the trace of $v\mapsto\nabla_vX$ is $\sum_i\partial_iX_i+\sum_{i,j}\Gamma^i_{ij}X_j$. In the sum $\sum_i\Gamma^i_{ij}=\frac12\sum_{i,l}g^{il}(\partial_ig_{jl}+\partial_jg_{il}-\partial_lg_{ij})$ the first and the third terms cancel, because $(g^{il})$ is symmetric. So
+\[
+\sum_i\Gamma^i_{ij}=\frac12\sum_{i,l}g^{il}\,\partial_jg_{il}=\frac{\partial_jG}{2G}=\frac{\partial_j\sqrt G}{\sqrt G}
+\]
+by the formula for the derivative of a determinant. This gives the first formula. The components of $\nabla f$ are $\sum_jg^{ij}\partial_jf$, and the second formula follows.
+
+(2) This follows from the first formula in (1) and from $g(\nabla f,X)=\sum_iX_i\,\partial_if$.
+
+(3) Near each point $\pi$ is a Riemannian isometry onto an open subset of $M$. So a chart of $M$ gives a chart of $N$ with the same coefficients of the metric, and the assertion follows from (1).
+
+(4) In a chart $\Delta f=\sum_{i,j}g^{ij}\partial_i\partial_jf+\sum_jb_j\partial_jf$ with smooth functions $b_j$. The derivatives $\partial_jf$ vanish at $p$, and the first sum is at most $0$ at $p$ by Lemma~\ref{lem:second-derivatives-maximum}, because the matrix $(g^{ij})$ is positive definite.
+\end{proof}
+
+\begin{proposition}[Green's formula]\label{prop:green-formula-manifold}
+\uses{def:laplace-beltrami, prop:riemannian-manifold-volume}
+\source{\cite[Exercise~2.5.27]{Petersen2016}}
+Let $X$ be a continuously differentiable vector field on $M$, let $f$ be a continuously differentiable function, and let $h$ be a twice continuously differentiable function.
+\begin{enumerate}
+\item If $X$ is zero outside a compact set, then $\int_M\operatorname{div}X\,d\!\operatorname{vol}=0$.
+\item If $f$ or $h$ is zero outside a compact set, then
+\[
+\int_Mf\,\Delta h\,d\!\operatorname{vol}=-\int_Mg(\nabla f,\nabla h)\,d\!\operatorname{vol}.
+\]
+\item If $M$ is compact, then $\int_M\Delta h\,d\!\operatorname{vol}=0$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:laplace-beltrami-properties, def:riemannian-volume}
+(1) Suppose first that $X$ is zero outside a compact subset of the domain of a chart $\varphi\colon W\to U$. By Proposition~\ref{prop:laplace-beltrami-properties}(1) and Definition~\ref{def:riemannian-volume} the integral is $\int_U\sum_i\partial_i(\sqrt G\,X_i)\,dx$. It is zero, because the functions $\sqrt G\,X_i$ have compact support in $U$. In general let $X$ be zero outside the compact set $C$. For each $p\in C$ there is a smooth function $\psi_p\ge0$ on $M$ with $\psi_p(p)>0$ that is zero outside a compact subset of the domain of a chart. Finitely many of these functions, say $\psi_1,\dots,\psi_m$, have a positive sum on $C$. So $X$ is the sum of the vector fields $\frac{\psi_i}{\psi_1+\dots+\psi_m}X$, which are defined as zero outside $C$. To each of them the first case applies.
+
+(2) By Proposition~\ref{prop:laplace-beltrami-properties}(2) $\operatorname{div}(f\nabla h)=f\,\Delta h+g(\nabla f,\nabla h)$. Now (1) applies to $f\nabla h$.
+
+(3) This is (2) for the constant function $f=1$.
+\end{proof}
+
+\begin{example}[The Laplace--Beltrami operator of hyperbolic space]\label{ex:laplacian-hyperbolic-space}
+\uses{def:laplace-beltrami, def:hyperbolic-metric, prop:laplace-beltrami-properties}
+Let $n\ge2$. In the upper half-space $\mathbb{H}^n$ with the points $(x,t)$ the hyperbolic metric has the coefficients $g_{ij}=t^{-2}\delta_{ij}$. So $\sqrt G=t^{-n}$ and $g^{ij}=t^2\delta_{ij}$. Let $\Delta_0$ be the sum of the second partial derivatives. Proposition~\ref{prop:laplace-beltrami-properties}(1) gives
+\[
+\Delta f=t^n\sum_{i=1}^n\partial_i\bigl(t^{2-n}\,\partial_if\bigr)=t^2\,\Delta_0f-(n-2)\,t\,\partial_tf .
+\]
+For $\beta\in\mathbb{R}$ we obtain
+\[
+\Delta(t^\beta)=\beta(\beta+1-n)\,t^\beta .
+\]
+So the functions $t^\beta$ are eigenfunctions of $\Delta$. In the upper half-plane, where $n=2$, the operator is $\Delta f=t^2\Delta_0f$, and $\Delta(\log t)=-1$.
+\end{example}
+
+\subsection{Conformal metrics on a surface}
+
+A Riemannian metric $\tilde g$ on $M$ is \emph{conformal} to $g$ if there is a smooth function $u$ on $M$ with $\tilde g=e^{2u}g$. This is an equivalence relation, and its classes are the \emph{conformal classes} of metrics on $M$.
+
+\begin{proposition}[Conformal change of the metric on a surface]\label{prop:conformal-change-surface}
+\uses{def:laplace-beltrami, def:riemannian-manifold-curvature, prop:riemannian-manifold-volume}
+\source{\cite[Exercise~4.7.14]{Petersen2016}; \cite[Section~1, equation~(1.2)]{MazzeoTaylor2002}}
+Let $M$ be a surface with the Gauss curvature $K$, let $u$ be a smooth function on $M$, and let $\tilde g=e^{2u}g$. We write $\tilde K$, $\tilde\Delta$, and $\widetilde{\operatorname{vol}}$ for the Gauss curvature, the Laplace--Beltrami operator, and the area of $\tilde g$.
+\begin{enumerate}
+\item We have $\tilde\Delta f=e^{-2u}\Delta f$ for all smooth functions $f$, and $\widetilde{\operatorname{vol}}(E)=\int_Ee^{2u}\,d\!\operatorname{vol}$ for all Borel sets $E\subseteq M$.
+\item We have
+\[
+\tilde K=e^{-2u}(K-\Delta u).
+\]
+\item If $M$ is compact, then $\int_M\tilde K\,d\widetilde{\operatorname{vol}}=\int_MK\,d\!\operatorname{vol}$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:laplace-beltrami-properties, prop:green-formula-manifold, thm:levi-civita-connection, def:riemann-curvature-tensor, def:sectional-curvature, def:riemannian-volume}
+(1) In a chart the metric $\tilde g$ has the coefficients $e^{2u}g_{ij}$. Their determinant is $e^{4u}G$, and the inverse matrix is $(e^{-2u}g^{ij})$. Now both assertions follow from Proposition~\ref{prop:laplace-beltrami-properties}(1) and Definition~\ref{def:riemannian-volume}.
+
+(2) The assertion is local. Let $e_1$ and $e_2$ be vector fields on an open subset of $M$ that form an orthonormal basis for $g$ at every point. They are obtained from the vector fields of a chart by the Gram--Schmidt process. Since $g(e_i,e_j)$ is constant, the compatibility of $\nabla$ with $g$ shows that there is a function $\omega$ of the vector fields, linear at every point, such that for all vector fields $X$
+\[
+\nabla_Xe_1=\omega(X)e_2,\qquad\nabla_Xe_2=-\omega(X)e_1.
+\]
+Let $d\omega(X,Y)=\partial_X(\omega(Y))-\partial_Y(\omega(X))-\omega([X,Y])$. The definition of the curvature tensor yields $R(X,Y)e_2=-d\omega(X,Y)e_1$. So
+\begin{equation}\label{eq:curvature-connection-form}
+K=g(R(e_1,e_2)e_2,e_1)=-d\omega(e_1,e_2).
+\end{equation}
+The Levi-Civita connection of $\tilde g$ is
+\[
+\tilde\nabla_XY=\nabla_XY+(\partial_Xu)Y+(\partial_Yu)X-g(X,Y)\nabla u .
+\]
+Indeed, the right-hand side is a connection. It is torsion-free, and a short computation shows that it is compatible with $\tilde g$. The vector fields $\tilde e_i=e^{-u}e_i$ form orthonormal bases for $\tilde g$. We write $X=X_1e_1+X_2e_2$ and $\nabla u=u_1e_1+u_2e_2$, so that $u_i=\partial_{e_i}u$. Then
+\[
+\tilde\nabla_X\tilde e_1=e^{-u}\bigl(\omega(X)e_2+u_1X-X_1\nabla u\bigr)=\bigl(\omega(X)+\alpha(X)\bigr)\tilde e_2,
+\]
+where $\alpha(X)=u_1X_2-u_2X_1$. So the function that belongs to $\tilde g$ and its basis is $\tilde\omega=\omega+\alpha$. Since $[e_1,e_2]=\nabla_{e_1}e_2-\nabla_{e_2}e_1=-\omega(e_1)e_1-\omega(e_2)e_2$, we have
+\[
+d\alpha(e_1,e_2)=\partial_{e_1}u_1+\partial_{e_2}u_2-u_2\,\omega(e_1)+u_1\,\omega(e_2).
+\]
+This is the trace of $v\mapsto\nabla_v(u_1e_1+u_2e_2)$, that is, $\Delta u$. By \eqref{eq:curvature-connection-form} for $\tilde g$
+\[
+\tilde K=-d\tilde\omega(\tilde e_1,\tilde e_2)=-e^{-2u}\bigl(d\omega(e_1,e_2)+d\alpha(e_1,e_2)\bigr)=e^{-2u}(K-\Delta u).
+\]
+
+(3) By (1) and (2) the left-hand side is $\int_M(K-\Delta u)\,d\!\operatorname{vol}$. The integral of $\Delta u$ is zero by Proposition~\ref{prop:green-formula-manifold}(3).
+\end{proof}
+
+For example, the hyperbolic metric of the upper half-plane is $e^{2u}g$, where $g$ is the Euclidean metric and $u=-\log t$. Here $\Delta u=t^{-2}$, so its curvature is $t^2(0-t^{-2})=-1$. For a compact surface the number $\int_MK\,d\!\operatorname{vol}$ is called the \emph{total curvature}. By (3) it depends only on the conformal class of the metric.
+
+\subsection{The curvature equation}
+
+By Proposition~\ref{prop:conformal-change-surface}(2) the metric $e^{2u}g$ on a surface has the constant curvature $-1$ if and only if
+\[
+-\Delta u+K+e^{2u}=0 .
+\]
+We solve this equation on compact manifolds of arbitrary dimension, first with a linear term in the place of the exponential function.
+
+\begin{lemma}[A linear equation on a compact manifold]\label{lem:poisson-equation-manifold}
+\uses{def:laplace-beltrami, prop:riemannian-manifold-volume}
+\source{for (2) see also \cite[proof of Theorem~9.1.2]{Petersen2016} (the decomposition of the space of differential forms, in the degree $0$)}
+Let $M$ be compact, and let $f$ be a smooth function on $M$.
+\begin{enumerate}
+\item For every number $\lambda>0$ there is exactly one smooth function $u$ on $M$ with $-\Delta u+\lambda u=f$.
+\item There is a smooth function $u$ on $M$ with $-\Delta u=f$ if and only if $\int_Mf\,d\!\operatorname{vol}=0$. The other solutions are then the functions $u+c$ with $c\in\mathbb{R}$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+\uses{prop:laplace-beltrami-properties, prop:green-formula-manifold, thm:rellich-kondrachov, thm:lax-milgram, thm:form-fredholm-alternative, cor:smooth-weak-solutions, def:sobolev-space, def:sobolev-zero-boundary, def:weak-solution-equation, def:uniformly-elliptic}
+\emph{A Hilbert space.} Let $V$ be the completion of the space $C^\infty(M)$ of the smooth functions with respect to the inner product
+\[
+\langle u,v\rangle=\int_M\bigl(uv+g(\nabla u,\nabla v)\bigr)\,d\!\operatorname{vol},
+\]
+let $J\colon V\to L^2(M)$ be the continuous extension of the inclusion of $C^\infty(M)$, and let $D$ be the continuous extension of the bilinear form $\int_Mg(\nabla u,\nabla v)\,d\!\operatorname{vol}$ to $V$. Then $\|v\|^2=D(v,v)+\|Jv\|^2$ for $v\in V$.
+
+Let $\varphi\colon W\to U$ be a chart, and let $B$ be an open ball whose closure is contained in $U$. The matrix $A=(\sqrt G\,g^{ij})$ is smooth and uniformly positive definite on $B$. For $u\in C^\infty(M)$ the function $u\circ\varphi^{-1}$ belongs to $H^1(B)$, and its norm is at most $C\|u\|$ with a constant $C$ that does not depend on $u$. By continuity $Ju\circ\varphi^{-1}$ belongs to $H^1(B)$ for every $u\in V$. If $v\in C^\infty(M)$ is zero outside a compact subset of $\varphi^{-1}(B)$, then
+\begin{equation}\label{eq:dirichlet-form-chart}
+D(u,v)=\int_BA\,\nabla(Ju\circ\varphi^{-1})\cdot\nabla(v\circ\varphi^{-1})\,dx .
+\end{equation}
+
+\emph{The operator $J$ is compact.} Since $M$ is compact, there are finitely many charts $\varphi_i$ with balls $B_i$ as above, and smooth functions $\chi_i$ on $M$ with $\sum_i\chi_i=1$ such that $\chi_i$ is zero outside a compact subset of $\varphi_i^{-1}(B_i)$. Let $(v_k)$ be a bounded sequence in $V$. We may suppose that $v_k\in C^\infty(M)$, since $C^\infty(M)$ is dense. The functions $(\chi_iv_k)\circ\varphi_i^{-1}$ form a bounded sequence in $H^1_0(B_i)$ for every $i$. By Theorem~\ref{thm:rellich-kondrachov} there is a subsequence for which they converge in $L^2(B_i)$ for all $i$. So the functions $v_k=\sum_i\chi_iv_k$ of this subsequence converge in $L^2(M)$.
+
+\emph{Regularity.} Let $\lambda\ge0$, and let $u\in V$ satisfy
+\begin{equation}\label{eq:weak-form-manifold}
+D(u,v)+\lambda\int_MJu\,v\,d\!\operatorname{vol}=\int_Mfv\,d\!\operatorname{vol}\qquad\text{for all }v\in C^\infty(M).
+\end{equation}
+We show that $u$ is the element of $V$ that belongs to a smooth function $w$ with $-\Delta w+\lambda w=f$. In a ball $B$ as above, \eqref{eq:dirichlet-form-chart} and \eqref{eq:weak-form-manifold} say that $Ju\circ\varphi^{-1}$ is a weak solution of the equation $-\operatorname{div}(A\nabla w)+\lambda\sqrt G\,w=\sqrt G\,(f\circ\varphi^{-1})$. By Corollary~\ref{cor:smooth-weak-solutions} it is equal almost everywhere to a smooth function, and this function satisfies the equation at every point. We divide by $\sqrt G$ and use Proposition~\ref{prop:laplace-beltrami-properties}(1). So $Ju$ is equal almost everywhere to a smooth function $w$ on $M$ with $-\Delta w+\lambda w=f$. By Green's formula $w$ satisfies \eqref{eq:weak-form-manifold} as well. The element $z=u-w$ of $V$ satisfies $Jz=0$, and therefore $D(z,v)=0$ for all $v\in C^\infty(M)$. Since $C^\infty(M)$ is dense in $V$, we obtain $\|z\|^2=D(z,z)+\|Jz\|^2=0$.
+
+(1) The bilinear form $D(u,v)+\lambda\int_MJu\,Jv\,d\!\operatorname{vol}$ on $V$ is bounded, and its value for $u=v$ is at least $\min(1,\lambda)\|v\|^2$. By Theorem~\ref{thm:lax-milgram} there is $u\in V$ with \eqref{eq:weak-form-manifold}, and it belongs to a smooth solution. The difference $z$ of two smooth solutions satisfies $-\Delta z+\lambda z=0$. By Green's formula $\int_M(g(\nabla z,\nabla z)+\lambda z^2)\,d\!\operatorname{vol}=0$, so $z=0$.
+
+(2) We apply Theorem~\ref{thm:form-fredholm-alternative} to the symmetric form $D$, for which $D(v,v)=\|v\|^2-\|Jv\|^2$. Let $u\in V$ with $D(u,v)=0$ for all $v\in V$. We have shown that $u$ is a smooth function with $\Delta u=0$. By Green's formula $\nabla u=0$. So $u$ is constant, because $M$ is connected. Conversely, the constant functions have this property. Hence there is $u\in V$ with \eqref{eq:weak-form-manifold} for $\lambda=0$ if and only if $\int_Mf\,d\!\operatorname{vol}=0$, and the other solutions are the functions $u+c$. By Green's formula every smooth solution of $-\Delta u=f$ satisfies \eqref{eq:weak-form-manifold}.
+\end{proof}
+
+\begin{lemma}[Comparison of solutions]\label{lem:semilinear-comparison}
+\uses{def:laplace-beltrami}
+\source{see also \cite[Section~V]{Poincare1898}}
+Let $M$ be compact. Let $F\colon M\times\mathbb{R}\to\mathbb{R}$ be a function such that $s\mapsto F(p,s)$ is strictly increasing for every $p\in M$. Let $u$ and $w$ be twice continuously differentiable functions on $M$ with
+\[
+-\Delta u(p)+F(p,u(p))\le0\le-\Delta w(p)+F(p,w(p))\qquad(p\in M).
+\]
+Then $u\le w$ on $M$. In particular, the equation $-\Delta u+F(p,u)=0$ has at most one twice continuously differentiable solution on $M$.
+\end{lemma}
+
+\begin{proof}
+\uses{prop:laplace-beltrami-properties}
+Let $p$ be a point at which $u-w$ attains its maximum. By Proposition~\ref{prop:laplace-beltrami-properties}(4) $\Delta u(p)\le\Delta w(p)$. So
+\[
+F(p,u(p))\le\Delta u(p)\le\Delta w(p)\le F(p,w(p)).
+\]
+Since $F(p,\cdot)$ is strictly increasing, $u(p)\le w(p)$. Hence the maximum of $u-w$ is at most $0$. The last assertion follows by exchanging two solutions.
+\end{proof}
+
+\begin{theorem}[The curvature equation]\label{thm:curvature-equation}
+\uses{def:laplace-beltrami, prop:riemannian-manifold-volume}
+\source{for surfaces see also \cite[Section~8]{MazzeoTaylor2002} and \cite[Sections~IX and~X]{Poincare1898}}
+Let $M$ be compact, and let $\kappa$ be a smooth function on $M$. The equation
+\[
+-\Delta u+\kappa+e^{2u}=0
+\]
+has a smooth solution $u$ on $M$ if and only if $\int_M\kappa\,d\!\operatorname{vol}<0$. In this case there is exactly one twice continuously differentiable solution.
+\end{theorem}
+
+\begin{proof}
+\uses{lem:poisson-equation-manifold, lem:semilinear-comparison, prop:green-formula-manifold, prop:laplace-beltrami-properties, thm:interior-gradient-holder, thm:interior-schauder, thm:schauder-higher-regularity, thm:holder-compact-inclusion}
+If $u$ is a solution, then $\int_M\kappa\,d\!\operatorname{vol}=-\int_Me^{2u}\,d\!\operatorname{vol}<0$ by Proposition~\ref{prop:green-formula-manifold}(3). The uniqueness is Lemma~\ref{lem:semilinear-comparison} for $F(p,s)=\kappa(p)+e^{2s}$.
+
+Let $\int_M\kappa\,d\!\operatorname{vol}<0$, and let $-c$ be the mean value of $\kappa$ on $M$, so that $c>0$. The integral of $\kappa+c$ is zero. By Lemma~\ref{lem:poisson-equation-manifold}(2) there is a smooth function $v$ with $\Delta v=\kappa+c$. Let $h=e^{2v}$. The function $u=v+w$ is a solution if and only if
+\begin{equation}\label{eq:curvature-equation-reduced}
+-\Delta w+he^{2w}-c=0 .
+\end{equation}
+We choose real numbers $a\le b$ with $he^{2a}\le c\le he^{2b}$ on $M$. This is possible because $h$ is positive and $M$ is compact. Let $\lambda=2e^{2b}\max h$ and
+\[
+F(p,s)=\lambda s-h(p)e^{2s}+c .
+\]
+For $s\le b$ the derivative $\lambda-2h(p)e^{2s}$ is not negative. So $s\mapsto F(p,s)$ is nondecreasing on $(-\infty,b]$. Let $w_0=b$, and let $w_{k+1}$ be the smooth function with
+\[
+-\Delta w_{k+1}+\lambda w_{k+1}=F(p,w_k),
+\]
+which exists by Lemma~\ref{lem:poisson-equation-manifold}(1).
+
+\emph{Monotonicity.} We show that $a\le w_{k+1}\le w_k\le b$ for all $k\ge0$. By Lemma~\ref{lem:semilinear-comparison} for the function $(p,s)\mapsto\lambda s$, a function $z$ with $-\Delta z+\lambda z\le0$ satisfies $z\le0$. For $z=w_1-w_0$ we have $-\Delta z+\lambda z=F(p,b)-\lambda b=c-he^{2b}\le0$. So $w_1\le w_0$. If $w_k\le w_{k-1}\le b$, then for $z=w_{k+1}-w_k$ we have $-\Delta z+\lambda z=F(p,w_k)-F(p,w_{k-1})\le0$. So $w_{k+1}\le w_k$. If $a\le w_k\le b$, then for $z=a-w_{k+1}$ we have $-\Delta z+\lambda z=\lambda a-F(p,w_k)\le\lambda a-F(p,a)=he^{2a}-c\le0$. So $a\le w_{k+1}$. Hence the sequence $(w_k)$ converges at every point to a function $w$ with $a\le w\le b$.
+
+\emph{Convergence of the derivatives.} In a chart let $B$, $B'$, and $B''$ be balls with the same centre and with decreasing radii such that the closure of $B$ is contained in the image of the chart. The functions $w_{k+1}$ satisfy the elliptic equation
+\[
+-\sum_{i,j}\partial_i\bigl(\sqrt G\,g^{ij}\,\partial_jw_{k+1}\bigr)+\lambda\sqrt G\,w_{k+1}=\sqrt G\,F(p,w_k)
+\]
+on $B$. The functions $w_{k+1}$ and the right-hand sides are bounded on $B$ by a number that does not depend on $k$. By Theorem~\ref{thm:interior-gradient-holder} the gradients of the functions $w_k$ with $k\ge1$ are bounded on $B'$ by a number that does not depend on $k$. So for $k\ge1$ the functions $F(p,w_k)$ are bounded in $C^{0,1/2}(\overline{B'})$. We write the equation as $-\sum_{i,j}g^{ij}\partial_i\partial_jw_{k+1}+\dots=F(p,w_k)$. By Theorem~\ref{thm:interior-schauder} the functions $w_k$ with $k\ge2$ are bounded in $C^{2,1/2}(\overline{B''})$. By Theorem~\ref{thm:holder-compact-inclusion} every subsequence has a subsequence that converges on $B''$ together with its derivatives of the orders $1$ and $2$, uniformly. The limit is always $w$. So $w$ is twice continuously differentiable, its second derivatives are Hölder with the exponent $\frac12$ on $B''$, and $-\Delta w+\lambda w=F(p,w)$. This is \eqref{eq:curvature-equation-reduced}.
+
+\emph{Smoothness.} In a chart $w$ belongs to $C^{2,1/2}$ on a neighbourhood of every point. If $w$ belongs to $C^{k,1/2}$ there, so does $F(p,w)$, and $w$ belongs to $C^{k+2,1/2}$ by Theorem~\ref{thm:schauder-higher-regularity}. By induction $w$ is smooth, and so is $u=v+w$.
+\end{proof}
+
+\subsection{Hyperbolic metrics}
+
+\begin{theorem}[Hyperbolic metrics in a conformal class]\label{thm:hyperbolic-metric-conformal-class}
+\uses{def:hyperbolic-manifold, prop:conformal-change-surface}
+\source{\cite[Sections~1 and~8]{MazzeoTaylor2002} (for Riemann surfaces); see also \cite{Poincare1898}}
+Let $M$ be a compact surface with the Riemannian metric $g$ and the Gauss curvature $K$.
+\begin{enumerate}
+\item There is a hyperbolic metric that is conformal to $g$ if and only if $\int_MK\,d\!\operatorname{vol}<0$. In this case there is exactly one.
+\item The area of $M$ with this hyperbolic metric is $-\int_MK\,d\!\operatorname{vol}$.
+\end{enumerate}
+In particular, a compact surface has a hyperbolic metric if and only if it has a Riemannian metric with negative total curvature.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:curvature-equation, prop:conformal-change-surface, prop:compact-homogeneous-complete}
+Since $M$ is compact, it is complete with every Riemannian metric (Proposition~\ref{prop:compact-homogeneous-complete}). So the metric $e^{2u}g$ is hyperbolic if and only if its Gauss curvature is $-1$. By Proposition~\ref{prop:conformal-change-surface}(2) this means that $-\Delta u+K+e^{2u}=0$. Now (1) follows from Theorem~\ref{thm:curvature-equation}. The total curvature of $e^{2u}g$ is the negative of its area, and it is equal to the total curvature of $g$ by Proposition~\ref{prop:conformal-change-surface}(3). This proves (2). The total curvature of a hyperbolic metric is negative, so the last assertion follows from (1).
+\end{proof}
+
+\begin{corollary}[Total curvature and genus]\label{cor:total-curvature-genus}
+\uses{thm:hyperbolic-metric-conformal-class, def:orientation-manifold}
+\source{for the Gauss--Bonnet formula see also \cite[Proposition~6.2.13]{Martelli2022} (for hyperbolic metrics)}
+Let $M$ be a compact orientable surface with a Riemannian metric $g$ of negative total curvature. There are a torsion-free Fuchsian group $\Gamma$ and a diffeomorphism from $\Gamma\backslash\mathbb{H}$ onto $M$ that maps the hyperbolic metric to a metric that is conformal to $g$. The genus $\gamma$ of $\Gamma\backslash\mathbb{H}$ is at least $2$, and
+\[
+\int_MK\,d\!\operatorname{vol}=-4\pi(\gamma-1).
+\]
+\end{corollary}
+
+\begin{proof}
+\uses{thm:hyperbolic-metric-conformal-class, prop:orientable-hyperbolic-manifolds, thm:hyperbolic-surfaces-genus}
+Let $e^{2u}g$ be the hyperbolic metric of Theorem~\ref{thm:hyperbolic-metric-conformal-class}. By Proposition~\ref{prop:orientable-hyperbolic-manifolds}(2) $M$ with this metric is isometric to $\Gamma\backslash\mathbb{H}$ for a torsion-free Fuchsian group $\Gamma$. By Theorem~\ref{thm:hyperbolic-surfaces-genus} $\gamma\ge2$, and the area is $4\pi(\gamma-1)$. It is also $-\int_MK\,d\!\operatorname{vol}$.
+\end{proof}
+
+A Riemann surface $S$ is a smooth manifold of dimension two, because the transition maps between its holomorphic charts are smooth. A Riemannian metric on $S$ is a \emph{conformal metric} if in every holomorphic chart $z$ it has the form $\varrho(z)^2\,v\cdot w$ with a positive function $\varrho$. Such metrics exist: we add the Euclidean metrics of finitely many holomorphic charts, multiplied by suitable smooth functions with nonnegative values.
+
+\begin{corollary}[Compact Riemann surfaces with negative total curvature]\label{cor:riemann-surface-uniformisation}
+\uses{thm:hyperbolic-metric-conformal-class, thm:fuchsian-quotient-riemann-surface}
+\source{\cite[Section~1 and Proposition~8.1]{MazzeoTaylor2002}}
+Let $S$ be a compact Riemann surface that has a conformal metric with negative total curvature. There is a torsion-free Fuchsian group $\Gamma$ such that $S$ is biholomorphic to $\Gamma\backslash\mathbb{H}$.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:hyperbolic-metric-conformal-class, thm:hyperbolic-developing-map, thm:hyperbolic-manifold-quotient, prop:hyperbolic-torsion-free, thm:isometry-group-hyperbolic-plane, thm:fuchsian-quotient-riemann-surface}
+By Theorem~\ref{thm:hyperbolic-metric-conformal-class} $S$ has a hyperbolic metric that is conformal to the given metric, so it is also a conformal metric of the Riemann surface. By Theorem~\ref{thm:hyperbolic-developing-map} there is a local isometry $\pi\colon\mathbb{H}\to S$. In holomorphic charts both metrics are multiples of the Euclidean metric. So the derivative of $\pi$ is a multiple of a linear isometry at every point, and it is either complex linear or complex antilinear. The sign of its determinant is constant, since $\mathbb{H}$ is connected. If the derivative is antilinear at all points, we replace $\pi$ by the local isometry $z\mapsto\pi(-\bar z)$. So we may suppose that $\pi$ is holomorphic.
+
+Let $\Gamma$ be the group of the deck transformations of $\pi$. By Theorem~\ref{thm:hyperbolic-manifold-quotient}(2) it is a discrete group of isometries that acts freely, and $\pi$ induces a homeomorphism $f$ from $\Gamma\backslash\mathbb{H}$ onto $S$. Let $\gamma\in\Gamma$. Since $\pi\circ\gamma=\pi$ and $\pi$ is locally biholomorphic, $\gamma$ is holomorphic. So $\Gamma\subseteq\operatorname{PSL}_2(\mathbb{R})$ by Theorem~\ref{thm:isometry-group-hyperbolic-plane}(2). It is a Fuchsian group, and it is torsion-free by Proposition~\ref{prop:hyperbolic-torsion-free}(2). By Theorem~\ref{thm:fuchsian-quotient-riemann-surface}(3) $f$ is holomorphic. Since $f$ is bijective, it is biholomorphic.
+\end{proof}
+
+\begin{example}[Flat tori and metrics of constant negative curvature]\label{ex:conformal-hyperbolic-metrics}
+\uses{thm:hyperbolic-metric-conformal-class, prop:conformal-change-surface, prop:euclidean-metric, prop:riemannian-covering-metric, lem:poisson-equation-manifold}
+\begin{enumerate}
+\item The Euclidean metric of $\mathbb{R}^2$ defines a metric on the torus $\mathbb{R}^2/\mathbb{Z}^2$ with the curvature $0$. So the total curvature of every conformal metric $e^{2u}g$ is $0$. In particular, the curvature of such a metric takes the value $0$, and it is not constant unless $u$ is constant. For if the curvature is constant, it is $0$, so $\Delta u=0$, and $u$ is constant by Lemma~\ref{lem:poisson-equation-manifold}(2).
+\item Let $M$ be a compact surface with constant curvature $-c^2$, where $c>0$. The solution of the curvature equation is the constant $u=\log c$, and the hyperbolic metric is $c^2g$. Its area is $c^2\operatorname{vol}(M)$.
+\end{enumerate}
+\end{example}
+
+\history
+
+In 1898 Poincaré studied the equation $\Delta u=\theta e^u-\varphi$ on Riemann surfaces, in order to prove that they can be represented by Fuchsian functions. He proved the uniqueness of the solution by a comparison at the maximum and the minimum of the difference of two solutions \cite[Section~V]{Poincare1898}. He made the existence of the solution plausible by the minimum of an integral \cite[Section~IX]{Poincare1898}, and then proved it rigorously with power series in a parameter \cite[Section~X]{Poincare1898}. Mazzeo and Taylor treat the equation on compact and on noncompact Riemann surfaces, and deduce the uniformisation theorem from it. For compact surfaces of negative Euler characteristic they credit the solution to Melvyn Berger, and describe it as the minimum of an integral on a set of functions in $H^1(M)$ \cite[Section~8]{MazzeoTaylor2002}. The behaviour of the curvature under a conformal change of the metric is in the book of Petersen, for all dimensions \cite[Exercise~4.7.14]{Petersen2016}. Martelli derives the area of a hyperbolic surface from its Euler characteristic \cite[Proposition~6.2.13]{Martelli2022}. The proof of Theorem~\ref{thm:curvature-equation} on this page uses a monotone sequence of solutions of linear equations instead.
+
+% formalisation-note
+
+Tau Ceti (the Tau Ceti contributors) proves the existence and the uniqueness of the hyperbolic metric in a conformal class of a closed surface, in the file \texttt{Hyperbolic/ClosedSurface.lean} of the folder \texttt{TauCeti/Geometry/Manifold/Riemannian}. The proof there minimises an integral on the Sobolev space $H^1(M)$. The Laplace--Beltrami operator is treated in the file \texttt{Laplacian.lean}, Green's formula in the folder \texttt{DivergenceTheorem}, and the comparison of solutions in the file \texttt{MaximumPrinciple.lean}.

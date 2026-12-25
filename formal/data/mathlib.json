@@ -12064,6 +12064,14 @@
    "start": 553,
    "kind": "theorem"
   },
+  "ContMDiff": {
+   "file": "Mathlib/Geometry/Manifold/ContMDiff/Defs.lean",
+   "module": "Mathlib.Geometry.Manifold.ContMDiff.Defs",
+   "line": 211,
+   "end": 212,
+   "start": 204,
+   "kind": "def"
+  },
   "ContextFreeGrammar": {
    "file": "Mathlib/Computability/ContextFreeGrammar.lean",
    "module": "Mathlib.Computability.ContextFreeGrammar",
@@ -16594,6 +16602,14 @@
    "end": 567,
    "start": 560,
    "kind": "theorem"
+  },
+  "Diffeomorph": {
+   "file": "Mathlib/Geometry/Manifold/Diffeomorph.lean",
+   "module": "Mathlib.Geometry.Manifold.Diffeomorph",
+   "line": 82,
+   "end": 84,
+   "start": 80,
+   "kind": "structure"
   },
   "Differentiable.eq_const_of_tendsto_cocompact": {
    "file": "Mathlib/Analysis/Complex/Liouville.lean",
@@ -37321,6 +37337,14 @@
    "start": 92,
    "kind": "theorem"
   },
+  "IsManifold": {
+   "file": "Mathlib/Geometry/Manifold/IsManifold/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.IsManifold.Basic",
+   "line": 777,
+   "end": 789,
+   "start": 772,
+   "kind": "class"
+  },
   "IsMaxChain": {
    "file": "Mathlib/Order/Preorder/Chain.lean",
    "module": "Mathlib.Order.Preorder.Chain",
@@ -39015,6 +39039,14 @@
    "end": 137,
    "start": 131,
    "kind": "lemma"
+  },
+  "IsRiemannianManifold": {
+   "file": "Mathlib/Geometry/Manifold/Riemannian/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.Riemannian.Basic",
+   "line": 80,
+   "end": 81,
+   "start": 71,
+   "kind": "class"
   },
   "IsRightContinuous.separableSpace_range": {
    "file": "Mathlib/Topology/Order/Cadlag.lean",
@@ -75724,6 +75756,17 @@
    "start": 133,
    "kind": "instance"
   },
+  "TangentSpace": {
+   "file": "Mathlib/Geometry/Manifold/IsManifold/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.IsManifold.Basic",
+   "line": 1033,
+   "end": 1036,
+   "start": 1026,
+   "kind": "def",
+   "wikidata": [
+    "Q909601"
+   ]
+  },
   "TemperedDistribution": {
    "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
    "module": "Mathlib.Analysis.Distribution.TemperedDistribution",
@@ -88143,6 +88186,14 @@
    "start": 406,
    "kind": "lemma"
   },
+  "complete_of_compact": {
+   "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+   "module": "Mathlib.Topology.UniformSpace.Cauchy",
+   "line": 743,
+   "end": 745,
+   "start": 742,
+   "kind": "instance"
+  },
   "complete_of_proper": {
    "file": "Mathlib/Topology/MetricSpace/ProperSpace.lean",
    "module": "Mathlib.Topology.MetricSpace.ProperSpace",
@@ -96278,6 +96329,14 @@
    "end": 159,
    "start": 158,
    "kind": "instance"
+  },
+  "mfderiv": {
+   "file": "Mathlib/Geometry/Manifold/MFDeriv/Defs.lean",
+   "module": "Mathlib.Geometry.Manifold.MFDeriv.Defs",
+   "line": 337,
+   "end": 342,
+   "start": 335,
+   "kind": "def"
   },
   "minimalPrimes": {
    "file": "Mathlib/RingTheory/Ideal/MinimalPrime/Basic.lean",

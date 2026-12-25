@@ -1,0 +1,238 @@
+\section{Rigidity and volume of hyperbolic manifolds}\label{sec:hyperbolic-rigidity-volume}
+
+The volume of a hyperbolic manifold is defined by its metric. In dimension at least three, however, a manifold of finite volume has at most one hyperbolic metric up to isometry, and this metric is determined by the fundamental group (Theorem~\ref{thm:mostow-rigidity}). So the volume, like every other quantity that is defined by the metric, is a topological invariant of the manifold.
+
+For example, there is a compact hyperbolic manifold of dimension three with the volume $0.9427\ldots$ Every manifold that is homotopy equivalent to it and has a hyperbolic metric is isometric to it. No compact orientable hyperbolic manifold of dimension three has a smaller volume (Theorem~\ref{thm:weeks-manifold}).
+
+This page contains:
+\begin{itemize}
+\item Lemma~\ref{lem:bounded-displacement}: isometries of hyperbolic space that move all points by a bounded distance;
+\item Proposition~\ref{prop:closed-hyperbolic-isometries}: the isometry group of a compact hyperbolic manifold is finite;
+\item Theorem~\ref{thm:mostow-rigidity}: rigidity;
+\item Theorem~\ref{thm:hyperbolic-homotopy-equivalences}: homotopy equivalences and isometries;
+\item Corollary~\ref{cor:hyperbolic-outer-automorphisms}: isometries and automorphisms of the fundamental group;
+\item Example~\ref{ex:rigidity-dimension-two}: surfaces are not rigid;
+\item Theorem~\ref{thm:hyperbolic-degree-volume}: the degree of a map and the volume;
+\item Theorem~\ref{thm:hyperbolic-volumes-dimension-three}: the volumes in dimension three;
+\item Theorem~\ref{thm:hyperbolic-volumes-finiteness}: the volumes in higher dimensions;
+\item Theorem~\ref{thm:weeks-manifold}: the smallest volume of a compact manifold of dimension three;
+\item Definition~\ref{def:haken-manifold}: incompressible surfaces and Haken manifolds;
+\item Theorem~\ref{thm:virtual-haken}: finite coverings by Haken manifolds;
+\item Theorem~\ref{thm:hyperbolic-surface-subgroups}: surface groups in the fundamental group.
+\end{itemize}
+
+Throughout, $n\ge2$, and hyperbolic manifolds are connected and complete (Definition~\ref{def:hyperbolic-manifold}). By Theorem~\ref{thm:hyperbolic-manifold-quotient} we may write them as $\Gamma\backslash\mathbb{H}^n$, where $\Gamma$ is a discrete subgroup of $\operatorname{Isom}(\mathbb{H}^n)$ that acts freely. Then $\pi\colon\mathbb{H}^n\to\Gamma\backslash\mathbb{H}^n$ is the projection, and the fundamental group is isomorphic to $\Gamma$. If $\varphi\in\operatorname{Isom}(\mathbb{H}^n)$ satisfies $\varphi\Gamma\varphi^{-1}=\Gamma'$, the isometry of $\Gamma\backslash\mathbb{H}^n$ onto $\Gamma'\backslash\mathbb{H}^n$ that maps $\Gamma p$ to $\Gamma'\varphi(p)$ is called the isometry induced by $\varphi$. Several deep theorems on this page are given without proof.
+
+\subsection{Isometries of compact hyperbolic manifolds}
+
+\begin{lemma}[Bounded displacement]\label{lem:bounded-displacement}
+\uses{prop:hyperbolic-isometry-group}
+\source{\cite[Exercise~4.3.5]{Martelli2022} (item~(2), for all quotients of finite volume)}
+Let $\varphi\in\operatorname{Isom}(\mathbb{H}^n)$.
+\begin{enumerate}
+\item If the function $p\mapsto d(p,\varphi(p))$ on $\mathbb{H}^n$ is bounded, then $\varphi$ is the identity.
+\item Let $\Gamma$ be a discrete subgroup of $\operatorname{Isom}(\mathbb{H}^n)$ with a compact quotient $\Gamma\backslash\mathbb{H}^n$. If $\varphi$ commutes with every element of $\Gamma$, then $\varphi$ is the identity.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+\uses{prop:hyperboloid-model}
+(1) We use the hyperboloid model $\mathbb{L}^n$, in which $\varphi$ is given by a linear map $A\in\operatorname{O}^+(n,1)$ (Proposition~\ref{prop:hyperbolic-isometry-group}). Let $e=(1,0,\dots,0)$, let $u\in\mathbb{R}^n$ be a unit vector, and let $\ell=(1,u)$ and $\ell'=(1,-u)$. Then $q(\ell)=0$, and for $t\ge0$ the point
+\[
+x_t=\tfrac12e^t\ell+\tfrac12e^{-t}\ell'
+\]
+belongs to $\mathbb{L}^n$. By Proposition~\ref{prop:hyperboloid-model} the number $-\langle x_t,Ax_t\rangle=\cosh d(x_t,Ax_t)$ is bounded for $t\to\infty$. We multiply it by $4e^{-2t}$ and obtain $\langle\ell,A\ell\rangle=0$ in the limit. The vector $A\ell=\lim2e^{-t}Ax_t$ is not zero, it satisfies $q(A\ell)=0$, and its first coordinate is not negative. So $A\ell=(a,v)$ with $a=|v|>0$. The equation $\langle\ell,A\ell\rangle=0$ means that $u\cdot v=a=|u||v|$. Hence $v=au$ and $A\ell=a\ell$.
+
+So for every unit vector $u$ there is a number $a(u)>0$ with $A(1,u)=a(u)(1,u)$. For $u\ne w$ we have $\langle(1,u),(1,w)\rangle=u\cdot w-1\ne0$. Since $A$ preserves the form, $a(u)a(w)=1$. There are at least three different unit vectors, because $n\ge2$. So $a(u)=1$ for all $u$. The vectors $(1,u)$ span $\mathbb{R}^{n+1}$, and $A$ is the identity.
+
+(2) The function $p\mapsto d(p,\varphi(p))$ is continuous, and it is constant on the orbits of $\Gamma$, since $d(\gamma p,\varphi(\gamma p))=d(\gamma p,\gamma\varphi(p))$. So it defines a continuous function on the compact space $\Gamma\backslash\mathbb{H}^n$, and it is bounded. Now (1) applies.
+\end{proof}
+
+\begin{proposition}[Isometries of compact hyperbolic manifolds]\label{prop:closed-hyperbolic-isometries}
+\uses{def:hyperbolic-manifold}
+\source{\cite[Proposition~4.3.6 and Corollaries~4.3.7 and~4.3.8]{Martelli2022}; see also \cite[Corollary~5.7.4]{Thurston2002}}
+Let $M$ and $N$ be compact hyperbolic manifolds of dimension $n$.
+\begin{enumerate}
+\item Homotopic isometries $M\to N$ are equal.
+\item The group $\operatorname{Isom}(M)$ is finite.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{lem:bounded-displacement, thm:hyperbolic-manifold-quotient, prop:hyperbolic-manifold-isometries, prop:hyperbolic-isometry-group, thm:lifting-criterion, thm:uniqueness-of-lifts, thm:svarc-milnor}
+Let $M=\Gamma\backslash\mathbb{H}^n$ and $N=\Gamma'\backslash\mathbb{H}^n$ with the projections $\pi$ and $\pi'$.
+
+(1) Let $g_s$ with $0\le s\le1$ be a homotopy from an isometry $g_0$ to an isometry $g_1$. By Theorem~\ref{thm:hyperbolic-manifold-quotient}(3) $g_0$ is induced by some $\varphi_0\in\operatorname{Isom}(\mathbb{H}^n)$. The space $\mathbb{H}^n\times[0,1]$ is simply connected. So the map $(p,s)\mapsto g_s(\pi(p))$ has a lift $(p,s)\mapsto H_s(p)$ through $\pi'$ with $H_0=\varphi_0$ (Theorems~\ref{thm:lifting-criterion} and~\ref{thm:uniqueness-of-lifts}). Let $\gamma\in\Gamma$ and $\gamma'=\varphi_0\gamma\varphi_0^{-1}$, which is an element of $\Gamma'$. The maps $(p,s)\mapsto H_s(\gamma p)$ and $(p,s)\mapsto\gamma'H_s(p)$ are lifts of the same map, and they agree for $s=0$. So they are equal by Theorem~\ref{thm:uniqueness-of-lifts}.
+Since $H_1$ is a lift of $g_1\circ\pi$, it is an isometry $\varphi_1$ that induces $g_1$. We have shown that
+\[
+\varphi_1\gamma\varphi_1^{-1}=\varphi_0\gamma\varphi_0^{-1}\qquad(\gamma\in\Gamma).
+\]
+So $\varphi_0^{-1}\varphi_1$ commutes with every element of $\Gamma$. By Lemma~\ref{lem:bounded-displacement}(2) $\varphi_0=\varphi_1$, and $g_0=g_1$.
+
+(2) By Proposition~\ref{prop:hyperbolic-manifold-isometries} $\operatorname{Isom}(M)$ is isomorphic to $N(\Gamma)/\Gamma$, where $N(\Gamma)$ is the normaliser of $\Gamma$. We first show that $N(\Gamma)$ is discrete. The group $\Gamma$ acts properly discontinuously on $\mathbb{H}^n$ with a compact quotient, so it is generated by a finite set $S$ (Theorem~\ref{thm:svarc-milnor}). Let $\varphi_k$ be a sequence in $N(\Gamma)$ that converges to the identity. For $\gamma\in S$ the elements $\varphi_k\gamma\varphi_k^{-1}$ of the discrete group $\Gamma$ converge to $\gamma$. So for large $k$ they are equal to $\gamma$ for all $\gamma\in S$, and $\varphi_k$ commutes with every element of $\Gamma$. By Lemma~\ref{lem:bounded-displacement}(2) $\varphi_k$ is the identity for large $k$. Hence $N(\Gamma)$ is discrete, and it acts properly discontinuously (Proposition~\ref{prop:hyperbolic-isometry-group}(3)).
+
+Let $p\in\mathbb{H}^n$, and let $r$ be a number such that every orbit of $\Gamma$ meets the ball $\{y:d(p,y)\le r\}$. It exists since the quotient is compact. Every coset of $\Gamma$ in $N(\Gamma)$ contains an element $\varphi$ with $d(p,\varphi(p))\le r$, and there are only finitely many such elements in $N(\Gamma)$. So $N(\Gamma)/\Gamma$ is finite.
+\end{proof}
+
+\subsection{Rigidity}
+
+\begin{theorem}[Rigidity]\label{thm:mostow-rigidity}
+\uses{thm:hyperbolic-manifold-quotient, prop:hyperbolic-manifold-volume}
+\origin{\cite[Theorem~12.1 and Corollary~12.2]{Mostow1968} (for groups whose quotients are quasi-conformally homeomorphic)}
+\source{\cite[Theorems~5.7.1 and~5.7.2]{Thurston2002}; see also \cite[Theorem~13.3.1]{Martelli2022}}
+Let $n\ge3$. Let $\Gamma$ and $\Gamma'$ be discrete subgroups of $\operatorname{Isom}(\mathbb{H}^n)$ that act freely, such that $\Gamma\backslash\mathbb{H}^n$ and $\Gamma'\backslash\mathbb{H}^n$ have finite volume. Let $\theta\colon\Gamma\to\Gamma'$ be an isomorphism.
+\begin{enumerate}
+\item There is $\varphi\in\operatorname{Isom}(\mathbb{H}^n)$ with $\theta(\gamma)=\varphi\gamma\varphi^{-1}$ for all $\gamma\in\Gamma$.
+\item All elements $\varphi$ with this property induce the same isometry from $\Gamma\backslash\mathbb{H}^n$ onto $\Gamma'\backslash\mathbb{H}^n$.
+\end{enumerate}
+\end{theorem}
+
+The theorem is given here without proof. If the quotients are compact, (2) is a consequence of Lemma~\ref{lem:bounded-displacement}(2), which shows that $\varphi$ is even unique. The volume must be finite: for different numbers $\lambda>1$ the cyclic groups in Example~\ref{ex:hyperbolic-manifolds}(1) are isomorphic but not conjugate, because $\log\lambda$ is the smallest distance between a point and its image under a generator.
+
+\begin{theorem}[Homotopy equivalences and isometries]\label{thm:hyperbolic-homotopy-equivalences}
+\uses{def:hyperbolic-manifold, prop:hyperbolic-manifold-volume, def:homotopy-type}
+\origin{\cite[Corollaries~12.2 and~12.3]{Mostow1968} (for quasi-conformal homeomorphisms, and for compact manifolds that are diffeomorphic)}
+\source{\cite[Theorem~5.7.2 and Corollary~5.7.3]{Thurston2002}; \cite[Theorem~13.3.6]{Martelli2022}}
+Let $n\ge3$, and let $M$ and $N$ be hyperbolic manifolds of dimension $n$ with finite volume.
+\begin{enumerate}
+\item If the fundamental groups of $M$ and $N$ are isomorphic, then $M$ and $N$ are isometric.
+\item Every homotopy equivalence $M\to N$ is homotopic to exactly one isometry.
+\end{enumerate}
+In particular, any two hyperbolic metrics of finite volume on the same manifold are isometric.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:mostow-rigidity, thm:hyperbolic-manifold-quotient, thm:lifting-criterion, thm:uniqueness-of-lifts, thm:fundamental-group-orbit-space, prop:hyperboloid-model, prop:hyperbolic-isometry-group, thm:fundamental-group-homotopy, prop:closed-hyperbolic-isometries}
+Let $M=\Gamma\backslash\mathbb{H}^n$ and $N=\Gamma'\backslash\mathbb{H}^n$ with the projections $\pi$ and $\pi'$. The fundamental groups are isomorphic to $\Gamma$ and $\Gamma'$. So (1) follows from Theorem~\ref{thm:mostow-rigidity}(1).
+
+(2) Let $f\colon M\to N$ be a homotopy equivalence. Since $\mathbb{H}^n$ is simply connected, there is a lift $F\colon\mathbb{H}^n\to\mathbb{H}^n$ of $f\circ\pi$ through $\pi'$ (Theorem~\ref{thm:lifting-criterion}). Let $\gamma\in\Gamma$. The maps $F\circ\gamma$ and $F$ are both lifts of $f\circ\pi$. The group $\Gamma'$ acts transitively on the fibres of $\pi'$, so there is exactly one $\theta(\gamma)\in\Gamma'$ with
+\[
+F\circ\gamma=\theta(\gamma)\circ F
+\]
+by Theorem~\ref{thm:uniqueness-of-lifts}. The map $\theta\colon\Gamma\to\Gamma'$ is a homomorphism. Let $p\in\mathbb{H}^n$. Theorem~\ref{thm:fundamental-group-orbit-space} identifies $\Gamma$ with $\pi_1(M,\pi(p))$: the element $\gamma$ belongs to the class of $\pi\circ c$, where $c$ is a path from $p$ to $\gamma p$. The path $F\circ c$ goes from $F(p)$ to $\theta(\gamma)F(p)$. So $\theta$ is the homomorphism that $f$ induces on the fundamental groups. It is an isomorphism, since $f$ is a homotopy equivalence.
+
+By Theorem~\ref{thm:mostow-rigidity}(1) there is $\varphi\in\operatorname{Isom}(\mathbb{H}^n)$ with $\varphi\circ\gamma=\theta(\gamma)\circ\varphi$ for all $\gamma\in\Gamma$. Let $g\colon M\to N$ be the isometry induced by $\varphi$. In the hyperboloid model let
+\[
+u_s(p)=(1-s)F(p)+s\varphi(p),\qquad H_s(p)=\frac{u_s(p)}{\sqrt{-q(u_s(p))}}\qquad(0\le s\le1).
+\]
+The set $\{y:q(y)<0,\ y_0>0\}$ is convex, so $H_s(p)$ is a point of $\mathbb{L}^n$. The isometries are linear in this model, and they preserve $q$. So $H_s\circ\gamma=\theta(\gamma)\circ H_s$, and $H$ defines a homotopy from $f$ to $g$.
+
+It remains to show that homotopic isometries $g_0,g_1\colon M\to N$ are equal. Let $\varphi_0$ induce $g_0$. As in the proof of Proposition~\ref{prop:closed-hyperbolic-isometries}(1) there is an isometry $\varphi_1$ that induces $g_1$ and satisfies $\varphi_1\gamma\varphi_1^{-1}=\varphi_0\gamma\varphi_0^{-1}$ for all $\gamma\in\Gamma$. By Theorem~\ref{thm:mostow-rigidity}(2) $g_0=g_1$.
+
+Two hyperbolic metrics on the same manifold define hyperbolic manifolds with the same fundamental group. So the last assertion follows from (1).
+\end{proof}
+
+For a group $\Gamma$ let $\operatorname{Out}(\Gamma)$ be the quotient of the group of all automorphisms of $\Gamma$ by the normal subgroup of the inner automorphisms $\gamma\mapsto\delta\gamma\delta^{-1}$ with $\delta\in\Gamma$.
+
+\begin{corollary}[Isometries and outer automorphisms]\label{cor:hyperbolic-outer-automorphisms}
+\uses{thm:hyperbolic-manifold-quotient, prop:hyperbolic-manifold-volume}
+\source{\cite[Corollary~5.7.4]{Thurston2002} (which shows also that the groups are finite if the volume is finite); \cite[Corollary~13.3.7]{Martelli2022}}
+Let $n\ge3$, and let $M=\Gamma\backslash\mathbb{H}^n$ be a hyperbolic manifold of finite volume. For an isometry $g$ of $M$ that is induced by $\varphi$ let $\Theta(g)$ be the class of the automorphism $\gamma\mapsto\varphi\gamma\varphi^{-1}$ of $\Gamma$. Then $\Theta$ is an isomorphism from $\operatorname{Isom}(M)$ onto $\operatorname{Out}(\Gamma)$. If $M$ is compact, both groups are finite.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:mostow-rigidity, prop:hyperbolic-manifold-isometries, prop:closed-hyperbolic-isometries}
+By Proposition~\ref{prop:hyperbolic-manifold-isometries} $g$ determines $\varphi\in N(\Gamma)$ up to a factor in $\Gamma$, so $\Theta$ is a well-defined homomorphism. It is surjective by Theorem~\ref{thm:mostow-rigidity}(1) with $\Gamma'=\Gamma$. Let $\Theta(g)$ be trivial. Then there is $\delta\in\Gamma$ such that $\varphi\gamma\varphi^{-1}=\delta\gamma\delta^{-1}$ for all $\gamma\in\Gamma$. By Theorem~\ref{thm:mostow-rigidity}(2) $\varphi$ and $\delta$ induce the same isometry of $M$, which is the identity. So $g$ is the identity. The last assertion is Proposition~\ref{prop:closed-hyperbolic-isometries}(2).
+\end{proof}
+
+The groups $\operatorname{Isom}(M)$ and $\operatorname{Out}(\Gamma)$ are finite also if $M$ has finite volume and is not compact. This is not proved here.
+
+\begin{example}[Surfaces are not rigid]\label{ex:rigidity-dimension-two}
+\uses{prop:orientable-hyperbolic-manifolds, prop:hyperbolic-manifold-volume, def:fuchsian-cusp, ex:congruence-subgroup-cusps, ex:modular-group-cusps, ex:modular-group-presentation, prop:cusps-finite-index, lem:free-product-subgroup-rank, ex:hyperbolic-manifolds}
+Hyperbolic surfaces of finite area with isomorphic fundamental groups need not be isometric (compare Theorem~\ref{thm:hyperbolic-homotopy-equivalences}). The modular group $\operatorname{PSL}_2(\mathbb{Z})$ is the free product of its subgroups generated by $S$, of order $2$, and by $U=ST$, of order $3$, where $T$ is the class of $z\mapsto z+1$ (Example~\ref{ex:modular-group-presentation}). Let $\Gamma(2)$ be the principal congruence subgroup of level $2$, and let $\Delta$ be the commutator subgroup of the modular group. The quotient by $\Delta$ is the direct product of cyclic groups of the orders $2$ and $3$. So both subgroups are normal and have the index $6$. Neither of them contains an element of finite order except $1$. For $\Gamma(2)$ this is shown in Example~\ref{ex:hyperbolic-manifolds}(3). An element of finite order in a free product is conjugate to an element of a factor, and the factors are mapped injectively to the quotient by $\Delta$. So Lemma~\ref{lem:free-product-subgroup-rank} shows that both groups are free groups of rank $1+6(1-\frac12-\frac13)=2$.
+
+Hence $\Gamma(2)\backslash\mathbb{H}$ and $\Delta\backslash\mathbb{H}$ are hyperbolic surfaces of the area $2\pi$ with isomorphic fundamental groups. The group $\Gamma(2)$ has three classes of equivalent cusps (Example~\ref{ex:congruence-subgroup-cusps}). The class of $T=S^{-1}U$ in the quotient by $\Delta$ has the order $6$. So the stabiliser of $\infty$ in $\Delta$ has the index $6$ in the stabiliser in the modular group, and $\Delta$ has only one class of cusps (Proposition~\ref{prop:cusps-finite-index}(3)). Conjugation by an isometry of $\mathbb{H}$ maps parabolic elements to parabolic elements. So the two groups are not conjugate in $\operatorname{Isom}(\mathbb{H})$, and the surfaces are not isometric.
+\end{example}
+
+Compact surfaces are not rigid either: on every compact orientable surface of genus $g\ge2$ there are infinitely many hyperbolic metrics of which no two are isometric. This is not proved here.
+
+\subsection{Volume}
+
+\begin{theorem}[Degree and volume]\label{thm:hyperbolic-degree-volume}
+\uses{def:hyperbolic-manifold, prop:hyperbolic-manifold-volume, def:degree-manifolds}
+\source{\cite[Corollary~6.2.1]{Thurston2002}; \cite[Corollaries~13.2.20 and~13.2.21]{Martelli2022}}
+Let $M$ and $N$ be compact oriented hyperbolic manifolds of dimension $n\ge2$.
+\begin{enumerate}
+\item Every continuous map $f\colon M\to N$ satisfies $|\deg(f)|\operatorname{vol}(N)\le\operatorname{vol}(M)$.
+\item If $M$ and $N$ are homotopy equivalent, they have the same volume.
+\item Every continuous map $M\to M$ has the degree $-1$, $0$, or $1$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{thm:simplicial-volume-hyperbolic, prop:simplicial-volume-degree, thm:hyperbolic-manifold-quotient, prop:hyperboloid-model, def:closed-hyperbolic-manifold}
+By Theorem~\ref{thm:hyperbolic-manifold-quotient} and Proposition~\ref{prop:hyperboloid-model} $M$ and $N$ are closed oriented hyperbolic manifolds in the sense of Definition~\ref{def:closed-hyperbolic-manifold}. So their volumes are the products of the simplicial volumes with the same positive number $v_n$ (Theorem~\ref{thm:simplicial-volume-hyperbolic}). Now (1) and (2) are Proposition~\ref{prop:simplicial-volume-degree}(1) and~(2), and (3) follows from (1), because $\operatorname{vol}(M)>0$.
+\end{proof}
+
+A compact orientable hyperbolic surface of genus $g$ has the area $4\pi(g-1)$ (Theorem~\ref{thm:hyperbolic-surfaces-genus}). So the areas of these surfaces are the multiples of $4\pi$, and by (1) a map of nonzero degree between two such surfaces does not increase the genus. The volumes in dimension three form a more complicated set.
+
+\begin{theorem}[Volumes in dimension three]\label{thm:hyperbolic-volumes-dimension-three}
+\uses{def:hyperbolic-manifold, prop:hyperbolic-manifold-volume}
+\origin{\cite[Corollaries~6.6.1 and~6.6.2]{Thurston2002}}
+\source{\cite[Section~1]{Gromov1981Bourbaki}}
+Let $V$ be the set of the volumes of the hyperbolic manifolds of dimension three with finite volume.
+\begin{enumerate}
+\item The set $V$ is a well-ordered closed subset of $\mathbb{R}$. So every nonempty subset of $V$ has a smallest element.
+\item The order type of $V$ is the ordinal number $\omega^\omega$. In particular $V$ is not discrete.
+\item For every $v\in V$ there are only finitely many hyperbolic manifolds of dimension three with the volume $v$, up to isometry.
+\end{enumerate}
+\end{theorem}
+
+\begin{theorem}[Volumes in higher dimensions]\label{thm:hyperbolic-volumes-finiteness}
+\uses{def:hyperbolic-manifold, prop:hyperbolic-manifold-volume}
+\source{\cite[Section~0]{Gromov1981Bourbaki}}
+Let $n\ge4$ and $x>0$. Up to isometry there are only finitely many hyperbolic manifolds of dimension $n$ whose volume is at most $x$.
+\end{theorem}
+
+Both theorems are given here without proof. By the second one the volumes in a dimension $n\ge4$ form a discrete closed subset of $\mathbb{R}$.
+
+\begin{theorem}[The Weeks manifold]\label{thm:weeks-manifold}
+\uses{def:hyperbolic-manifold, prop:hyperbolic-manifold-volume, thm:hyperbolic-homotopy-equivalences}
+\origin{\cite[Corollary~1.3]{GabaiMeyerhoffMilley2009}}
+\source{\cite[Theorem~1.3]{Milley2009}; for the volume \cite[Table~14.5]{Martelli2022}}
+Up to isometry there is exactly one compact orientable hyperbolic manifold of dimension three with the smallest volume. It is called the \emph{Weeks manifold}, and its volume is $0.9427\ldots$ Every compact orientable hyperbolic manifold of dimension three whose volume is at most $0.943$ is isometric to it.
+\end{theorem}
+
+The theorem is given here without proof. Its proof uses computations with interval arithmetic. The sources state that the manifolds are homeomorphic, and Theorem~\ref{thm:hyperbolic-homotopy-equivalences} shows that they are isometric.
+
+\subsection{Surfaces in manifolds of dimension three}
+
+\begin{definition}[Haken manifolds]\label{def:haken-manifold}
+\uses{def:topological-manifold, def:orientation-manifold}
+\source{\cite[Section~9, before Theorem~9.1]{Agol2013}; see also \cite[Definitions~9.2.7 and~9.4.1, and Theorem~9.4.14]{Martelli2022} (which proves the equivalence with the definition by discs)}
+Let $M$ be a compact connected orientable manifold of dimension three without boundary.
+\begin{enumerate}
+\item A \emph{two-sided surface} in $M$ is a subset of the form $j(\Sigma\times\{0\})$, where $\Sigma$ is a compact connected orientable surface without boundary and $j$ is a homeomorphism from $\Sigma\times(-1,1)$ onto an open subset of $M$.
+\item The manifold $M$ is \emph{irreducible} if every two-sided surface in $M$ that is homeomorphic to the sphere $S^2$ is the boundary of a subset of $M$ that is homeomorphic to the closed ball of dimension three.
+\item A two-sided surface $S$ in $M$ is \emph{incompressible} if it is not homeomorphic to $S^2$ and the inclusion $S\to M$ induces an injective homomorphism of the fundamental groups.
+\item The manifold $M$ is a \emph{Haken manifold} if it is irreducible and contains an incompressible surface.
+\end{enumerate}
+\end{definition}
+
+Incompressible surfaces are often defined by a condition on discs in $M$ whose boundary lies on the surface. For two-sided surfaces the two definitions are equivalent.
+
+\begin{theorem}[Finite coverings by Haken manifolds]\label{thm:virtual-haken}
+\uses{def:hyperbolic-manifold, def:haken-manifold, def:covering-map}
+\origin{\cite[Theorem~9.1]{Agol2013}}
+Every compact hyperbolic manifold $M$ of dimension three has a finite covering by a Haken manifold. This means that there are a Haken manifold $\widetilde M$ and a covering map $\widetilde M\to M$ with finitely many sheets.
+\end{theorem}
+
+\begin{theorem}[Surface groups]\label{thm:hyperbolic-surface-subgroups}
+\uses{def:hyperbolic-manifold}
+\origin{\cite[Theorem~1.2]{KahnMarkovic2012}}
+Let $M$ be a compact hyperbolic manifold of dimension three. There are a compact hyperbolic surface $S$ and a continuous map $S\to M$ that induces an injective homomorphism of the fundamental groups.
+\end{theorem}
+
+Both theorems are given here without proof. The map in the second theorem need not be injective. A stronger form of the first one is Theorem~\ref{thm:agol-virtual-fibering}: a compact hyperbolic manifold of dimension three has a finite covering by a manifold that is a fibre bundle over the circle.
+
+\history
+
+Mostow proved in 1968 that two hyperbolic manifolds of finite volume and of the same dimension $n\ge3$ are isometric if there is a quasi-conformal homeomorphism between them. In particular, this holds for compact manifolds that are diffeomorphic. He remarked that it is false in dimension two \cite[Corollaries~12.2 and~12.3]{Mostow1968}. There the hyperbolic metrics on a compact orientable surface of genus $g\ge2$ are described by $6g-6$ real parameters \cite[Section~5.3]{Thurston2002}. Thurston states the theorem for all isomorphisms of the fundamental groups, credits it to Mostow, and writes that Prasad completed the proof for the manifolds that are not compact \cite[Section~5.7]{Thurston2002}. Gromov found another proof, which uses the simplicial volume. Thurston gives it for dimension three \cite[Chapter~6]{Thurston2002}. The proof of Gromov extends to all higher dimensions by the theorem of Haagerup and Munkholm on the simplices of largest volume \cite[Section~13.3.5]{Martelli2022}.
+
+Theorem~\ref{thm:hyperbolic-volumes-dimension-three} is due to Thurston, who used a theorem of J\o rgensen on the convergence of hyperbolic manifolds \cite[Section~6.6]{Thurston2002}. Gromov credits Theorem~\ref{thm:hyperbolic-volumes-finiteness} to Wang \cite[Section~0]{Gromov1981Bourbaki}. The Weeks manifold is obtained from the complement of the Whitehead link by Dehn filling with the coefficients $(5,1)$ and $(5,2)$. Gabai, Meyerhoff, and Milley proved that a smaller manifold would be a Dehn filling of one of finitely many manifolds with a cusp \cite[Corollary~1.3]{GabaiMeyerhoffMilley2009}, and Milley examined these fillings \cite[Theorem~1.3]{Milley2009}.
+
+Agol proved Theorem~\ref{thm:virtual-haken} for all compact aspherical manifolds of dimension three, and says that it resolves a question of Waldhausen \cite[Theorem~9.1]{Agol2013}. The proof rests on the surfaces that Kahn and Markovic constructed for Theorem~\ref{thm:hyperbolic-surface-subgroups} \cite{KahnMarkovic2012}.
+
+% formalisation-note
+
+The statements of Theorem~\ref{thm:hyperbolic-homotopy-equivalences} for two metrics on one compact manifold, of Theorem~\ref{thm:weeks-manifold}, and of Theorem~\ref{thm:virtual-haken} are written in Lean in Tau Ceti (the Tau Ceti contributors), in the files \texttt{Mostow.lean}, \texttt{Weeks.lean}, and \texttt{VirtualHaken.lean} of the folder \texttt{TauCeti/Geometry/Manifold/Riemannian/Hyperbolic}. They are stated there without proof. Haken manifolds are defined in the file \texttt{TauCeti/Geometry/Manifold/Haken.lean}.
