@@ -44031,7 +44031,47 @@
   "kind": "def",
   "line": 65,
   "labels": [
-   "def:cofinality"
+   "def:cofinality",
+   "def:dense-set-conditions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCofinal.mono",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Cofinal.lean",
+  "kind": "theorem",
+  "line": 57,
+  "labels": [
+   "prop:dense-sets-conditions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCofinal.trans",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Cofinal.lean",
+  "kind": "theorem",
+  "line": 82,
+  "labels": [
+   "prop:dense-sets-conditions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCofinal.univ",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Cofinal.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "prop:dense-sets-conditions"
   ],
   "sha256": null,
   "group": 2,
@@ -52548,6 +52588,7 @@
   "line": 274,
   "labels": [
    "def:closed-order",
+   "def:dense-set-conditions",
    "def:set-family"
   ],
   "sha256": null,
@@ -72037,6 +72078,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Order.IsPFilter",
+  "source": "mathlib",
+  "file": "Mathlib/Order/PFilter.lean",
+  "kind": "def",
+  "line": 50,
+  "labels": [
+   "def:generic-filter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Order.IsPFilter.of_def",
+  "source": "mathlib",
+  "file": "Mathlib/Order/PFilter.lean",
+  "kind": "theorem",
+  "line": 53,
+  "labels": [
+   "def:generic-filter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Order.IsSuccLimit",
   "source": "mathlib",
   "file": "Mathlib/Order/SuccPred/Limit.lean",
@@ -72070,6 +72137,7 @@
   "kind": "structure",
   "line": 44,
   "labels": [
+   "def:generic-filter",
    "def:lattice-filter"
   ],
   "sha256": null,
@@ -72084,6 +72152,45 @@
   "line": 192,
   "labels": [
    "def:lattice-filter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Order.PFilter.mem_principal",
+  "source": "mathlib",
+  "file": "Mathlib/Order/PFilter.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "prop:filters-conditions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Order.PFilter.principal",
+  "source": "mathlib",
+  "file": "Mathlib/Order/PFilter.lean",
+  "kind": "def",
+  "line": 95,
+  "labels": [
+   "prop:filters-conditions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Order.PFilter.principal_le_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Order/PFilter.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "prop:filters-conditions"
   ],
   "sha256": null,
   "group": 2,
@@ -72233,6 +72340,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Order.cofinal_meets_idealOfCofinals",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Ideal.lean",
+  "kind": "theorem",
+  "line": 600,
+  "labels": [
+   "thm:rasiowa-sikorski"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Order.embedding_from_countable_to_dense",
   "source": "mathlib",
   "file": "Mathlib/Order/CountableDenseLinearOrder.lean",
@@ -72318,6 +72438,19 @@
   "line": 70,
   "labels": [
    "lem:one-point-extension-orders"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Order.idealOfCofinals",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Ideal.lean",
+  "kind": "def",
+  "line": 588,
+  "labels": [
+   "thm:rasiowa-sikorski"
   ],
   "sha256": null,
   "group": 2,
@@ -72423,6 +72556,19 @@
   "line": 516,
   "labels": [
    "prop:successor-ordinals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Order.mem_idealOfCofinals",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Ideal.lean",
+  "kind": "theorem",
+  "line": 596,
+  "labels": [
+   "thm:rasiowa-sikorski"
   ],
   "sha256": null,
   "group": 2,
@@ -81060,6 +81206,19 @@
   "line": 163,
   "labels": [
    "def:irreducible-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Preorder",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Defs/PartialOrder.lean",
+  "kind": "class",
+  "line": 43,
+  "labels": [
+   "def:forcing-notion"
   ],
   "sha256": null,
   "group": 2,
@@ -129454,6 +129613,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "subset_upperClosure",
+  "source": "mathlib",
+  "file": "Mathlib/Order/UpperLower/Closure.lean",
+  "kind": "theorem",
+  "line": 55,
+  "labels": [
+   "prop:dense-sets-conditions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "subtype_inseparable_iff",
   "source": "mathlib",
   "file": "Mathlib/Topology/Inseparable.lean",
@@ -131218,6 +131390,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "upperClosure",
+  "source": "mathlib",
+  "file": "Mathlib/Order/UpperLower/Closure.lean",
+  "kind": "def",
+  "line": 37,
+  "labels": [
+   "def:dense-set-conditions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "upperHemicontinuousAt_iff_forall_isOpen",
   "source": "mathlib",
   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
@@ -132963,6 +133148,33 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Order.PFilter.isCentered",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
+  "kind": "theorem",
+  "line": 221,
+  "labels": [
+   "prop:filters-conditions",
+   "prop:linked-centred"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Order.isPFilter_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Order/PFilter.lean",
+  "kind": "theorem",
+  "line": 31,
+  "labels": [
+   "def:generic-filter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Path.index_eq",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Fredholm/ContinuousFamily.lean",
@@ -133088,6 +133300,124 @@
   "line": 398,
   "labels": [
    "def:boundary-class-ck"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.IsCentered",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
+  "kind": "def",
+  "line": 96,
+  "labels": [
+   "def:linked-centred"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.IsCentered.image",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
+  "kind": "theorem",
+  "line": 166,
+  "labels": [
+   "prop:linked-centred"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.IsCentered.isLinked",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "prop:linked-centred"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.IsCentered.mono",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "prop:linked-centred"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.IsCentered.preimage",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
+  "kind": "theorem",
+  "line": 537,
+  "labels": [
+   "prop:forcing-dense-embeddings",
+   "prop:linked-centred"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.IsLinked",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
+  "kind": "def",
+  "line": 91,
+  "labels": [
+   "def:linked-centred"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.IsLinked.image",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "prop:linked-centred"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.IsLinked.mono",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "prop:linked-centred"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.IsLinked.preimage",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "prop:linked-centred"
   ],
   "sha256": null,
   "group": 2,
@@ -133296,6 +133626,84 @@
   "line": 497,
   "labels": [
    "prop:lipschitz-domain-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.Subsingleton.isDeltaSystem",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/DeltaSystem.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "prop:delta-system-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.isCentered_empty",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "prop:linked-centred"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.isCentered_of_forall_le",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "prop:linked-centred"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.isCentered_singleton",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "prop:linked-centred"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.isCentered_upperClosure",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
+  "kind": "theorem",
+  "line": 198,
+  "labels": [
+   "prop:linked-centred"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.isLinked_upperClosure",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
+  "kind": "theorem",
+  "line": 194,
+  "labels": [
+   "prop:linked-centred"
   ],
   "sha256": null,
   "group": 2,
@@ -133779,6 +134187,500 @@
   "line": 247,
   "labels": [
    "ex:aubin-lions-hypotheses"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.IsCCC",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
+  "kind": "def",
+  "line": 252,
+  "labels": [
+   "def:forcing-chain-conditions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.IsCCC.countable_of_pairwise",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
+  "kind": "theorem",
+  "line": 378,
+  "labels": [
+   "prop:chain-condition-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.IsCCC.of_isCoinitial_range",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
+  "kind": "theorem",
+  "line": 419,
+  "labels": [
+   "thm:chain-conditions-dense-embeddings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.IsCCC.of_reflect_compatible",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
+  "kind": "theorem",
+  "line": 427,
+  "labels": [
+   "thm:chain-conditions-dense-embeddings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.IsCountablyClosed",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/Distributive.lean",
+  "kind": "def",
+  "line": 98,
+  "labels": [
+   "def:closed-distributive-forcing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.IsCountablyClosed.isCountablyDistributive",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/Distributive.lean",
+  "kind": "theorem",
+  "line": 237,
+  "labels": [
+   "thm:closed-distributive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.IsCountablyDistributive",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/Distributive.lean",
+  "kind": "def",
+  "line": 103,
+  "labels": [
+   "def:closed-distributive-forcing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.IsCountablyDistributive.of_isCoinitial_range",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/Distributive.lean",
+  "kind": "theorem",
+  "line": 313,
+  "labels": [
+   "thm:distributive-dense-embeddings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.IsKnaster",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
+  "kind": "def",
+  "line": 246,
+  "labels": [
+   "def:forcing-chain-conditions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.IsKnaster.exists_not_countable_subset",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
+  "kind": "theorem",
+  "line": 359,
+  "labels": [
+   "prop:chain-condition-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.IsKnaster.isCCC",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
+  "kind": "theorem",
+  "line": 299,
+  "labels": [
+   "thm:chain-condition-hierarchy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.IsKnaster.of_isCoinitial_range",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
+  "kind": "theorem",
+  "line": 432,
+  "labels": [
+   "thm:chain-conditions-dense-embeddings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.IsKnaster.of_reflect_compatible",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
+  "kind": "theorem",
+  "line": 442,
+  "labels": [
+   "thm:chain-conditions-dense-embeddings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.IsLtClosed",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/Distributive.lean",
+  "kind": "def",
+  "line": 86,
+  "labels": [
+   "def:closed-distributive-forcing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.IsLtClosed.isLtDistributive",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/Distributive.lean",
+  "kind": "theorem",
+  "line": 194,
+  "labels": [
+   "thm:closed-distributive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.IsLtClosed.mono",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/Distributive.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "prop:closed-distributive-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.IsLtDistributive",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/Distributive.lean",
+  "kind": "def",
+  "line": 92,
+  "labels": [
+   "def:closed-distributive-forcing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.IsLtDistributive.mono",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/Distributive.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "prop:closed-distributive-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.IsLtDistributive.of_isCoinitial_range",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/Distributive.lean",
+  "kind": "theorem",
+  "line": 271,
+  "labels": [
+   "thm:distributive-dense-embeddings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.IsSigmaCentered",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
+  "kind": "def",
+  "line": 235,
+  "labels": [
+   "def:forcing-chain-conditions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.IsSigmaCentered.isSigmaLinked",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
+  "kind": "theorem",
+  "line": 283,
+  "labels": [
+   "thm:chain-condition-hierarchy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.IsSigmaCentered.of_isCoinitial_range",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
+  "kind": "theorem",
+  "line": 468,
+  "labels": [
+   "thm:chain-conditions-dense-embeddings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.IsSigmaLinked",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
+  "kind": "def",
+  "line": 240,
+  "labels": [
+   "def:forcing-chain-conditions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.IsSigmaLinked.isKnaster",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
+  "kind": "theorem",
+  "line": 289,
+  "labels": [
+   "thm:chain-condition-hierarchy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.IsSigmaLinked.of_isCoinitial_range",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
+  "kind": "theorem",
+  "line": 450,
+  "labels": [
+   "thm:chain-conditions-dense-embeddings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.IsSigmaLinked.of_reflect_compatible",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
+  "kind": "theorem",
+  "line": 461,
+  "labels": [
+   "thm:chain-conditions-dense-embeddings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.isCCC_iff_of_isCoinitial_range",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
+  "kind": "theorem",
+  "line": 501,
+  "labels": [
+   "thm:chain-conditions-dense-embeddings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.isCountablyDistributive_iff_of_isCoinitial_range",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/Distributive.lean",
+  "kind": "theorem",
+  "line": 331,
+  "labels": [
+   "thm:distributive-dense-embeddings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.isKnaster_iff_of_isCoinitial_range",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
+  "kind": "theorem",
+  "line": 508,
+  "labels": [
+   "thm:chain-conditions-dense-embeddings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.isLtClosed_aleph_one_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/Distributive.lean",
+  "kind": "theorem",
+  "line": 206,
+  "labels": [
+   "prop:closed-distributive-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.isLtDistributive_aleph_one_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/Distributive.lean",
+  "kind": "theorem",
+  "line": 221,
+  "labels": [
+   "prop:closed-distributive-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.isLtDistributive_iff_of_isCoinitial_range",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/Distributive.lean",
+  "kind": "theorem",
+  "line": 303,
+  "labels": [
+   "thm:distributive-dense-embeddings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.isLtDistributive_of_isCoinitial_of_isLtClosed",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/Distributive.lean",
+  "kind": "theorem",
+  "line": 346,
+  "labels": [
+   "cor:closed-dense-subset"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.isLtDistributive_subtype_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/Distributive.lean",
+  "kind": "theorem",
+  "line": 339,
+  "labels": [
+   "thm:distributive-dense-embeddings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.isSigmaCentered_iff_of_isCoinitial_range",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
+  "kind": "theorem",
+  "line": 522,
+  "labels": [
+   "thm:chain-conditions-dense-embeddings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.isSigmaCentered_of_countable",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
+  "kind": "theorem",
+  "line": 349,
+  "labels": [
+   "thm:chain-condition-hierarchy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.isSigmaLinked_iff_of_isCoinitial_range",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
+  "kind": "theorem",
+  "line": 515,
+  "labels": [
+   "thm:chain-conditions-dense-embeddings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.not_isCountablyDistributive_orderDual_nat",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/Distributive.lean",
+  "kind": "theorem",
+  "line": 245,
+  "labels": [
+   "ex:not-distributive"
   ],
   "sha256": null,
   "group": 2,
@@ -134315,6 +135217,72 @@
   "line": 592,
   "labels": [
    "prop:vector-sobolev-interval"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsDeltaSystem",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/DeltaSystem.lean",
+  "kind": "def",
+  "line": 78,
+  "labels": [
+   "def:delta-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsDeltaSystem.apply_eq_apply_of_mem_inter",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/DeltaSystem.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "prop:delta-system-basic",
+   "thm:delta-system-agreement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsDeltaSystem.insert",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/DeltaSystem.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "prop:delta-system-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsDeltaSystem.mono",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/DeltaSystem.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "prop:delta-system-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsDeltaSystem.subset",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/DeltaSystem.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "prop:delta-system-basic"
   ],
   "sha256": null,
   "group": 2,
@@ -137997,6 +138965,71 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_isDeltaSystem",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/DeltaSystem.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "thm:delta-system-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_isDeltaSystem_forall_apply_eq",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/DeltaSystem.lean",
+  "kind": "theorem",
+  "line": 215,
+  "labels": [
+   "thm:delta-system-agreement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_isDeltaSystem_forall_apply_eq_of_not_countable",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/DeltaSystem.lean",
+  "kind": "theorem",
+  "line": 234,
+  "labels": [
+   "thm:partial-functions-knaster"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_isDeltaSystem_of_encard_eq",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/DeltaSystem.lean",
+  "kind": "theorem",
+  "line": 166,
+  "labels": [
+   "thm:delta-system-fixed-size"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_isDeltaSystem_of_not_countable",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/DeltaSystem.lean",
+  "kind": "theorem",
+  "line": 204,
+  "labels": [
+   "lem:delta-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_isMinOn_of_isSeqClosed_of_isBounded_sublevel",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Variational/MinimizingSequence.lean",
@@ -138082,6 +139115,19 @@
   "line": 120,
   "labels": [
    "thm:difference-quotient-criterion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_pairwiseDisjoint_of_forall_mk_lt",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/DeltaSystem.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "lem:disjoint-subfamily"
   ],
   "sha256": null,
   "group": 2,
@@ -138435,6 +139481,32 @@
   "line": 212,
   "labels": [
    "ex:rooms-and-passages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isDeltaSystem_empty_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/DeltaSystem.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "prop:delta-system-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isDeltaSystem_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Cardinal/DeltaSystem.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "def:delta-system"
   ],
   "sha256": null,
   "group": 2,
