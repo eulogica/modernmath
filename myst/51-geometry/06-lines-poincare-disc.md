@@ -230,4 +230,4 @@ elementary, and it gives the centre and the radius of the circle.
 Lines and discs of the Poincaré disc are formalised in Tau Ceti (the Tau Ceti contributors), in the subfolder `Poincare` of
 the folder `TauCeti/Analysis/Complex/Conformal`. The files are `Geodesic.lean` and `Betweenness.lean` for the distance-preserving
 maps, `OrthogonalCircle.lean` for the lines, and `Ball.lean` for the discs. The hyperbolic distance is there half of the
-distance of this page, so the parameter $t$ of a line there is $t/2$ here, and a disc of radius $r$ there has the radius $2r$ here.
+distance of this page, so the parameter $t$ of a line there is $2t$ here, and a disc of radius $r$ there has the radius $2r$ here.
