@@ -1,5 +1,5 @@
 ---
-description: "Ordinary differential equations, the area 34-XX of MSC2020 in ModernMath: its sub-areas and subjects, and the folders and files of Mathlib on them."
+description: "Ordinary differential equations, the area 34-XX of MSC2020 in ModernMath: local integral curves, the Picard–Lindelöf theorem, and Grönwall's inequality."
 ---
 
 (sec-about-ordinary-differential-equations)=
@@ -8,6 +8,10 @@ description: "Ordinary differential equations, the area 34-XX of MSC2020 in Mode
 This area of [ModernMath](#sec-modernmath) is the area 34-XX of MSC2020, the
 Mathematics Subject Classification. Permanent tags assigned in this area begin
 with Z2.
+
+Its pages treat local integral curves of time-dependent vector fields. In the sub-area 34Axx, the Picard–Lindelöf theorem gives a local integral curve on a real Banach space, uniqueness under a Lipschitz condition, and Lipschitz dependence on the initial value ([the Picard–Lindelöf theorem](#sec-picard-lindelof)); Grönwall's inequality bounds the growth of a curve by the norm of a right derivative ([Grönwall's inequality](#sec-gronwall)).
+
+**Conventions.** On these pages a normed space is a normed space over $\mathbb{R}$, in the sense of {prf:ref}`def-normed-space`, and a Banach space is a complete one. The derivative of a curve is the limit of its difference quotients, as in {prf:ref}`def-integral-curve`. The closed ball of radius $a\ge0$ about a point $x$ is $\{y:\|y-x\|\le a\}$.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
