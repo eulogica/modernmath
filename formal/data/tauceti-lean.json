@@ -34743,6 +34743,7 @@
     "TauCeti.UpperHalfPlane.range_geodesicLine",
     "Matrix.SpecialLinearGroup.smul_I_eq_I_iff",
     "TauCeti.UpperHalfPlane.eq_geodesicBetween_of_geodesicLine_eq",
+    "UpperHalfPlane.discCoordinate",
     "TauCeti.UpperHalfPlane.rightHalfPlane",
     "TauCeti.UpperHalfPlane.ConvexPolygon.sum_interiorAngle_lt",
     "TauCeti.UpperHalfPlane.volume_idealRegionAbove",
@@ -34861,6 +34862,7 @@
     "TauCeti.UpperHalfPlane.leftHalfPlane",
     "UpperHalfPlane.interiorAngle",
     "TauCeti.UpperHalfPlane.eq_geodesicBetween_of_geodesicLine_eq",
+    "UpperHalfPlane.discCoordinate",
     "Matrix.SpecialLinearGroup.smul_I_eq_I_iff",
     "TauCeti.UpperHalfPlane.mem_range_geodesicLine_iff",
     "TauCeti.UpperHalfPlane.range_geodesicLine",
@@ -35148,7 +35150,8 @@
    "uses_linked": [
     "TauCeti.UpperHalfPlane.isometry_geodesicLine",
     "TauCeti.UpperHalfPlane.geodesicLine",
-    "TauCeti.UpperHalfPlane.exists_geodesicLine_zero_eq_and_dist_eq"
+    "TauCeti.UpperHalfPlane.exists_geodesicLine_zero_eq_and_dist_eq",
+    "UpperHalfPlane.discCoordinate"
    ]
   },
   "TauCeti.UpperHalfPlane.exists_eq_conj_dilation_of_two_lt_abs_trace": {
@@ -35827,6 +35830,7 @@
     "TauCeti.UpperHalfPlane.isometry_geodesicLine",
     "TauCeti.UpperHalfPlane.eq_geodesicBetween_of_geodesicLine_eq",
     "TauCeti.UpperHalfPlane.exists_geodesicLine_zero_eq_and_dist_eq",
+    "UpperHalfPlane.discCoordinate",
     "Matrix.SpecialLinearGroup.smul_I_eq_I_iff",
     "UpperHalfPlane.interiorAngle"
    ]
@@ -35899,6 +35903,7 @@
     "TauCeti.UpperHalfPlane.isometry_geodesicLine",
     "TauCeti.UpperHalfPlane.eq_geodesicBetween_of_geodesicLine_eq",
     "TauCeti.UpperHalfPlane.exists_geodesicLine_zero_eq_and_dist_eq",
+    "UpperHalfPlane.discCoordinate",
     "Matrix.SpecialLinearGroup.smul_I_eq_I_iff",
     "UpperHalfPlane.interiorAngle"
    ]
@@ -35962,6 +35967,7 @@
     "TauCeti.UpperHalfPlane.isometry_geodesicLine",
     "TauCeti.UpperHalfPlane.geodesicLine",
     "TauCeti.UpperHalfPlane.eq_geodesicBetween_of_geodesicLine_eq",
+    "UpperHalfPlane.discCoordinate",
     "UpperHalfPlane.interiorAngle"
    ]
   },
@@ -36056,6 +36062,7 @@
     "TauCeti.UpperHalfPlane.isometry_geodesicLine",
     "TauCeti.UpperHalfPlane.geodesicLine",
     "TauCeti.UpperHalfPlane.eq_geodesicBetween_of_geodesicLine_eq",
+    "UpperHalfPlane.discCoordinate",
     "TauCeti.UpperHalfPlane.mem_range_geodesicLine_iff",
     "TauCeti.UpperHalfPlane.range_geodesicLine",
     "UpperHalfPlane.triangle_def",
@@ -36667,6 +36674,7 @@
     "TauCeti.UpperHalfPlane.exists_geodesicLine_zero_eq_and_dist_eq",
     "TauCeti.UpperHalfPlane.isometry_geodesicLine",
     "TauCeti.UpperHalfPlane.eq_geodesicBetween_of_geodesicLine_eq",
+    "UpperHalfPlane.discCoordinate",
     "Matrix.SpecialLinearGroup.smul_I_eq_I_iff"
    ]
   },
@@ -37233,7 +37241,8 @@
     "TauCeti.UpperHalfPlane.geodesicLine",
     "TauCeti.UpperHalfPlane.exists_geodesicLine_zero_eq_and_dist_eq",
     "TauCeti.UpperHalfPlane.isometry_geodesicLine",
-    "TauCeti.UpperHalfPlane.eq_geodesicBetween_of_geodesicLine_eq"
+    "TauCeti.UpperHalfPlane.eq_geodesicBetween_of_geodesicLine_eq",
+    "UpperHalfPlane.discCoordinate"
    ]
   },
   "TauCeti.UpperHalfPlane.rightHalfPlane": {
@@ -37412,6 +37421,7 @@
     "TauCeti.UpperHalfPlane.isometry_geodesicLine",
     "TauCeti.UpperHalfPlane.geodesicLine",
     "TauCeti.UpperHalfPlane.eq_geodesicBetween_of_geodesicLine_eq",
+    "UpperHalfPlane.discCoordinate",
     "UpperHalfPlane.triangle"
    ]
   },
@@ -37766,6 +37776,7 @@
     "TauCeti.UpperHalfPlane.rightHalfPlane",
     "TauCeti.UpperHalfPlane.leftHalfPlane",
     "TauCeti.UpperHalfPlane.eq_geodesicBetween_of_geodesicLine_eq",
+    "UpperHalfPlane.discCoordinate",
     "TauCeti.UpperHalfPlane.mem_range_geodesicLine_iff",
     "TauCeti.UpperHalfPlane.range_geodesicLine",
     "UpperHalfPlane.triangle_def",
