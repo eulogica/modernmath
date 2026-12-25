@@ -3354,7 +3354,7 @@ group.
 | `IsAlgClosed.equivOfTranscendenceBasis` | Mathlib | def | `Mathlib/FieldTheory/IsAlgClosed/Classification.lean`, line 62 | `thm:acf-transcendence-isomorphism` | Mathlib |  |
 | `IsAlgClosed.exists_root` | Mathlib | theorem | `Mathlib/FieldTheory/IsAlgClosed/Basic.lean`, line 78 | `prop:algebraically-closed` | Mathlib |  |
 | `IsAlgClosed.isAlgClosure_of_transcendence_basis` | Mathlib | theorem | `Mathlib/FieldTheory/IsAlgClosed/Classification.lean`, line 51 | `thm:acf-transcendence-isomorphism` | Mathlib |  |
-| `IsAlgClosed.lift` | Mathlib | def | `Mathlib/FieldTheory/IsAlgClosed/Basic.lean`, line 365 | `thm:algebraic-closure-uniqueness` | Mathlib |  |
+| `IsAlgClosed.lift` | Mathlib | def | `Mathlib/FieldTheory/IsAlgClosed/Basic.lean`, line 365 | `lem:homomorphism-count`, `thm:algebraic-closure-uniqueness` | Mathlib |  |
 | `IsAlgClosed.of_exists_root` | Mathlib | theorem | `Mathlib/FieldTheory/IsAlgClosed/Basic.lean`, line 181 | `prop:algebraically-closed` | Mathlib |  |
 | `IsAlgClosed.perfectField` | Mathlib | instance | `Mathlib/FieldTheory/IsAlgClosed/Basic.lean`, line 388 | `thm:perfect-fields` | Mathlib |  |
 | `IsAlgClosed.ringEquiv_of_equiv_of_charZero` | Mathlib | theorem | `Mathlib/FieldTheory/IsAlgClosed/Classification.lean`, line 160 | `thm:steinitz-classification` | Mathlib |  |

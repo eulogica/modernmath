@@ -43543,6 +43543,7 @@
   "kind": "def",
   "line": 365,
   "labels": [
+   "lem:homomorphism-count",
    "thm:algebraic-closure-uniqueness"
   ],
   "sha256": null,
