@@ -267,6 +267,38 @@
    "start": 63,
    "kind": "theorem"
   },
+  "AddChar": {
+   "file": "Mathlib/Algebra/Group/AddChar.lean",
+   "module": "Mathlib.Algebra.Group.AddChar",
+   "line": 72,
+   "end": 85,
+   "start": 66,
+   "kind": "structure"
+  },
+  "AddChar.card_eq": {
+   "file": "Mathlib/Analysis/Fourier/FiniteAbelian/PontryaginDuality.lean",
+   "module": "Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality",
+   "line": 105,
+   "end": 113,
+   "start": 105,
+   "kind": "lemma"
+  },
+  "AddChar.sum_apply_eq_ite": {
+   "file": "Mathlib/Analysis/Fourier/FiniteAbelian/PontryaginDuality.lean",
+   "module": "Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality",
+   "line": 192,
+   "end": 194,
+   "start": 192,
+   "kind": "lemma"
+  },
+  "AddChar.sum_eq_ite": {
+   "file": "Mathlib/Algebra/Group/AddChar.lean",
+   "module": "Mathlib.Algebra.Group.AddChar",
+   "line": 354,
+   "end": 361,
+   "start": 354,
+   "kind": "lemma"
+  },
   "AddCircle": {
    "file": "Mathlib/Topology/Instances/AddCircle/Defs.lean",
    "module": "Mathlib.Topology.Instances.AddCircle.Defs",
@@ -627,6 +659,14 @@
    "start": 70,
    "kind": "theorem"
   },
+  "AddTorsor": {
+   "file": "Mathlib/Algebra/Torsor/Defs.lean",
+   "module": "Mathlib.Algebra.Torsor.Defs",
+   "line": 56,
+   "end": 62,
+   "start": 51,
+   "kind": "class"
+  },
   "AddValuation": {
    "file": "Mathlib/RingTheory/Valuation/Basic.lean",
    "module": "Mathlib.RingTheory.Valuation.Basic",
@@ -660,6 +700,493 @@
    "line": 819,
    "end": 823,
    "start": 816,
+   "kind": "def"
+  },
+  "Affine.Simplex": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Simplex.Basic",
+   "line": 47,
+   "end": 49,
+   "start": 45,
+   "kind": "structure"
+  },
+  "Affine.Simplex.Equilateral": {
+   "file": "Mathlib/Analysis/Normed/Affine/Simplex.lean",
+   "module": "Mathlib.Analysis.Normed.Affine.Simplex",
+   "line": 85,
+   "end": 86,
+   "start": 84,
+   "kind": "def"
+  },
+  "Affine.Simplex.Equilateral.angle_eq_pi_div_three": {
+   "file": "Mathlib/Geometry/Euclidean/Simplex.lean",
+   "module": "Mathlib.Geometry.Euclidean.Simplex",
+   "line": 39,
+   "end": 53,
+   "start": 39,
+   "kind": "lemma"
+  },
+  "Affine.Simplex.Scalene": {
+   "file": "Mathlib/Analysis/Normed/Affine/Simplex.lean",
+   "module": "Mathlib.Analysis.Normed.Affine.Simplex",
+   "line": 41,
+   "end": 43,
+   "start": 40,
+   "kind": "def"
+  },
+  "Affine.Simplex.altitude": {
+   "file": "Mathlib/Geometry/Euclidean/Altitude.lean",
+   "module": "Mathlib.Geometry.Euclidean.Altitude",
+   "line": 50,
+   "end": 52,
+   "start": 48,
+   "kind": "def"
+  },
+  "Affine.Simplex.centroid": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Simplex.Centroid",
+   "line": 59,
+   "end": 59,
+   "start": 58,
+   "kind": "abbrev"
+  },
+  "Affine.Simplex.centroid_mem_median": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Simplex.Centroid",
+   "line": 460,
+   "end": 469,
+   "start": 459,
+   "kind": "theorem"
+  },
+  "Affine.Simplex.circumcenter": {
+   "file": "Mathlib/Geometry/Euclidean/Circumcenter.lean",
+   "module": "Mathlib.Geometry.Euclidean.Circumcenter",
+   "line": 204,
+   "end": 205,
+   "start": 203,
+   "kind": "def"
+  },
+  "Affine.Simplex.circumradius": {
+   "file": "Mathlib/Geometry/Euclidean/Circumcenter.lean",
+   "module": "Mathlib.Geometry.Euclidean.Circumcenter",
+   "line": 208,
+   "end": 209,
+   "start": 207,
+   "kind": "def"
+  },
+  "Affine.Simplex.circumsphere": {
+   "file": "Mathlib/Geometry/Euclidean/Circumcenter.lean",
+   "module": "Mathlib.Geometry.Euclidean.Circumcenter",
+   "line": 191,
+   "end": 192,
+   "start": 190,
+   "kind": "def"
+  },
+  "Affine.Simplex.circumsphere_unique_dist_eq": {
+   "file": "Mathlib/Geometry/Euclidean/Circumcenter.lean",
+   "module": "Mathlib.Geometry.Euclidean.Circumcenter",
+   "line": 195,
+   "end": 201,
+   "start": 194,
+   "kind": "theorem"
+  },
+  "Affine.Simplex.dist_point_centroid": {
+   "file": "Mathlib/Geometry/Euclidean/Simplex.lean",
+   "module": "Mathlib.Geometry.Euclidean.Simplex",
+   "line": 73,
+   "end": 75,
+   "start": 71,
+   "kind": "theorem"
+  },
+  "Affine.Simplex.eq_centroid_of_forall_mem_median": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Simplex.Centroid",
+   "line": 494,
+   "end": 534,
+   "start": 493,
+   "kind": "theorem"
+  },
+  "Affine.Simplex.eq_circumcenter_of_dist_eq": {
+   "file": "Mathlib/Geometry/Euclidean/Circumcenter.lean",
+   "module": "Mathlib.Geometry.Euclidean.Circumcenter",
+   "line": 249,
+   "end": 255,
+   "start": 247,
+   "kind": "theorem"
+  },
+  "Affine.Simplex.eq_mongePoint_of_forall_mem_mongePlane": {
+   "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
+   "module": "Mathlib.Geometry.Euclidean.MongePoint",
+   "line": 322,
+   "end": 351,
+   "start": 320,
+   "kind": "theorem"
+  },
+  "Affine.Simplex.eulerPoint": {
+   "file": "Mathlib/Geometry/Euclidean/NinePointCircle.lean",
+   "module": "Mathlib.Geometry.Euclidean.NinePointCircle",
+   "line": 142,
+   "end": 143,
+   "start": 138,
+   "kind": "def"
+  },
+  "Affine.Simplex.eulerPoint_mem_ninePointCircle": {
+   "file": "Mathlib/Geometry/Euclidean/NinePointCircle.lean",
+   "module": "Mathlib.Geometry.Euclidean.NinePointCircle",
+   "line": 214,
+   "end": 216,
+   "start": 214,
+   "kind": "theorem"
+  },
+  "Affine.Simplex.faceOpposite": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Simplex.Basic",
+   "line": 138,
+   "end": 139,
+   "start": 137,
+   "kind": "def"
+  },
+  "Affine.Simplex.faceOppositeCentroid": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Simplex.Centroid",
+   "line": 234,
+   "end": 235,
+   "start": 233,
+   "kind": "def"
+  },
+  "Affine.Simplex.faceOppositeCentroid_mem_ninePointCircle": {
+   "file": "Mathlib/Geometry/Euclidean/NinePointCircle.lean",
+   "module": "Mathlib.Geometry.Euclidean.NinePointCircle",
+   "line": 107,
+   "end": 116,
+   "start": 107,
+   "kind": "theorem"
+  },
+  "Affine.Simplex.inner_mongePoint_vsub_face_centroid_vsub": {
+   "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
+   "module": "Mathlib.Geometry.Euclidean.MongePoint",
+   "line": 226,
+   "end": 256,
+   "start": 223,
+   "kind": "theorem"
+  },
+  "Affine.Simplex.isDiameter_ninePointCircle": {
+   "file": "Mathlib/Geometry/Euclidean/NinePointCircle.lean",
+   "module": "Mathlib.Geometry.Euclidean.NinePointCircle",
+   "line": 208,
+   "end": 212,
+   "start": 208,
+   "kind": "theorem"
+  },
+  "Affine.Simplex.mongePoint": {
+   "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
+   "module": "Mathlib.Geometry.Euclidean.MongePoint",
+   "line": 74,
+   "end": 77,
+   "start": 62,
+   "kind": "def"
+  },
+  "Affine.Simplex.mongePoint_eq_smul_vsub_vadd_circumcenter": {
+   "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
+   "module": "Mathlib.Geometry.Euclidean.MongePoint",
+   "line": 81,
+   "end": 86,
+   "start": 79,
+   "kind": "theorem"
+  },
+  "Affine.Simplex.mongePoint_mem_affineSpan": {
+   "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
+   "module": "Mathlib.Geometry.Euclidean.MongePoint",
+   "line": 119,
+   "end": 122,
+   "start": 118,
+   "kind": "theorem"
+  },
+  "Affine.Simplex.mongePoint_mem_mongePlane": {
+   "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
+   "module": "Mathlib.Geometry.Euclidean.MongePoint",
+   "line": 304,
+   "end": 311,
+   "start": 303,
+   "kind": "theorem"
+  },
+  "Affine.Simplex.ninePointCircle": {
+   "file": "Mathlib/Geometry/Euclidean/NinePointCircle.lean",
+   "module": "Mathlib.Geometry.Euclidean.NinePointCircle",
+   "line": 54,
+   "end": 56,
+   "start": 48,
+   "kind": "def"
+  },
+  "Affine.Simplex.ninePointCircle_center": {
+   "file": "Mathlib/Geometry/Euclidean/NinePointCircle.lean",
+   "module": "Mathlib.Geometry.Euclidean.NinePointCircle",
+   "line": 58,
+   "end": 59,
+   "start": 58,
+   "kind": "theorem"
+  },
+  "Affine.Simplex.ninePointCircle_radius": {
+   "file": "Mathlib/Geometry/Euclidean/NinePointCircle.lean",
+   "module": "Mathlib.Geometry.Euclidean.NinePointCircle",
+   "line": 76,
+   "end": 77,
+   "start": 76,
+   "kind": "theorem"
+  },
+  "Affine.Simplex.orthogonalProjectionSpan_eulerPoint_mem_ninePointCircle": {
+   "file": "Mathlib/Geometry/Euclidean/NinePointCircle.lean",
+   "module": "Mathlib.Geometry.Euclidean.NinePointCircle",
+   "line": 218,
+   "end": 222,
+   "start": 218,
+   "kind": "theorem"
+  },
+  "Affine.Simplex.orthogonalProjection_eq_circumcenter_of_dist_eq": {
+   "file": "Mathlib/Geometry/Euclidean/Circumcenter.lean",
+   "module": "Mathlib.Geometry.Euclidean.Circumcenter",
+   "line": 395,
+   "end": 397,
+   "start": 392,
+   "kind": "theorem"
+  },
+  "Affine.Simplex.point_vsub_centroid_eq_smul_vsub": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Simplex.Centroid",
+   "line": 346,
+   "end": 359,
+   "start": 344,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q2226625",
+     "Commandino's theorem"
+    ]
+   ]
+  },
+  "Affine.Simplex.smul_mongePoint_vsub_circumcenter_eq_sum_vsub": {
+   "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
+   "module": "Mathlib.Geometry.Euclidean.MongePoint",
+   "line": 106,
+   "end": 116,
+   "start": 104,
+   "kind": "theorem"
+  },
+  "Affine.Triangle": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Simplex.Basic",
+   "line": 52,
+   "end": 53,
+   "start": 51,
+   "kind": "abbrev"
+  },
+  "Affine.Triangle.altitudeFoot_mem_ninePointCircle": {
+   "file": "Mathlib/Geometry/Euclidean/NinePointCircle.lean",
+   "module": "Mathlib.Geometry.Euclidean.NinePointCircle",
+   "line": 234,
+   "end": 244,
+   "start": 234,
+   "kind": "theorem"
+  },
+  "Affine.Triangle.circumsphere_eq_of_dist_of_oangle": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Sphere.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Sphere",
+   "line": 477,
+   "end": 485,
+   "start": 475,
+   "kind": "theorem"
+  },
+  "Affine.Triangle.dist_circumcenter_reflection_orthocenter": {
+   "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
+   "module": "Mathlib.Geometry.Euclidean.MongePoint",
+   "line": 467,
+   "end": 470,
+   "start": 465,
+   "kind": "theorem"
+  },
+  "Affine.Triangle.dist_div_sin_angle_eq_two_mul_circumradius": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Sphere.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Sphere",
+   "line": 546,
+   "end": 550,
+   "start": 544,
+   "kind": "theorem"
+  },
+  "Affine.Triangle.eq_orthocenter_of_forall_mem_altitude": {
+   "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
+   "module": "Mathlib.Geometry.Euclidean.MongePoint",
+   "line": 421,
+   "end": 433,
+   "start": 419,
+   "kind": "theorem"
+  },
+  "Affine.Triangle.eulerPoint_eq_midpoint": {
+   "file": "Mathlib/Geometry/Euclidean/NinePointCircle.lean",
+   "module": "Mathlib.Geometry.Euclidean.NinePointCircle",
+   "line": 228,
+   "end": 232,
+   "start": 228,
+   "kind": "theorem"
+  },
+  "Affine.Triangle.mem_circumsphere_of_two_zsmul_oangle_eq": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Sphere.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Sphere",
+   "line": 502,
+   "end": 523,
+   "start": 499,
+   "kind": "theorem"
+  },
+  "Affine.Triangle.orthocenter": {
+   "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
+   "module": "Mathlib.Geometry.Euclidean.MongePoint",
+   "line": 365,
+   "end": 366,
+   "start": 362,
+   "kind": "def"
+  },
+  "Affine.Triangle.orthocenter_eq_smul_vsub_vadd_circumcenter": {
+   "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
+   "module": "Mathlib.Geometry.Euclidean.MongePoint",
+   "line": 378,
+   "end": 383,
+   "start": 376,
+   "kind": "theorem"
+  },
+  "Affine.Triangle.orthocenter_mem_altitude": {
+   "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
+   "module": "Mathlib.Geometry.Euclidean.MongePoint",
+   "line": 412,
+   "end": 417,
+   "start": 411,
+   "kind": "theorem"
+  },
+  "Affine.Triangle.orthocenter_replace_orthocenter_eq_point": {
+   "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
+   "module": "Mathlib.Geometry.Euclidean.MongePoint",
+   "line": 540,
+   "end": 548,
+   "start": 536,
+   "kind": "theorem"
+  },
+  "Affine.Triangle.orthocenter_vsub_circumcenter_eq_sum_vsub": {
+   "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
+   "module": "Mathlib.Geometry.Euclidean.MongePoint",
+   "line": 386,
+   "end": 389,
+   "start": 385,
+   "kind": "theorem"
+  },
+  "AffineIndependent": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Independent",
+   "line": 49,
+   "end": 51,
+   "start": 47,
+   "kind": "def"
+  },
+  "AffineIndependent.existsUnique_dist_eq": {
+   "file": "Mathlib/Geometry/Euclidean/Circumcenter.lean",
+   "module": "Mathlib.Geometry.Euclidean.Circumcenter",
+   "line": 131,
+   "end": 177,
+   "start": 128,
+   "kind": "theorem"
+  },
+  "AffineIsometry.angle_map": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Unoriented.Affine",
+   "line": 57,
+   "end": 60,
+   "start": 56,
+   "kind": "theorem"
+  },
+  "AffineIsometry.map_vadd": {
+   "file": "Mathlib/Analysis/Normed/Affine/Isometry.lean",
+   "module": "Mathlib.Analysis.Normed.Affine.Isometry",
+   "line": 122,
+   "end": 123,
+   "start": 121,
+   "kind": "theorem"
+  },
+  "AffineIsometryEquiv.vaddConst": {
+   "file": "Mathlib/Analysis/Normed/Affine/Isometry.lean",
+   "module": "Mathlib.Analysis.Normed.Affine.Isometry",
+   "line": 740,
+   "end": 741,
+   "start": 739,
+   "kind": "def"
+  },
+  "AffineSubspace": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs",
+   "line": 153,
+   "end": 158,
+   "start": 151,
+   "kind": "structure"
+  },
+  "AffineSubspace.SOppSide": {
+   "file": "Mathlib/Analysis/Convex/Side.lean",
+   "module": "Mathlib.Analysis.Convex.Side",
+   "line": 60,
+   "end": 61,
+   "start": 59,
+   "kind": "def"
+  },
+  "AffineSubspace.SSameSide": {
+   "file": "Mathlib/Analysis/Convex/Side.lean",
+   "module": "Mathlib.Analysis.Convex.Side",
+   "line": 52,
+   "end": 53,
+   "start": 51,
+   "kind": "def"
+  },
+  "AffineSubspace.SSameSide.oangle_sign_eq": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Oriented/Affine.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Oriented.Affine",
+   "line": 889,
+   "end": 915,
+   "start": 887,
+   "kind": "theorem"
+  },
+  "AffineSubspace.direction": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs",
+   "line": 302,
+   "end": 303,
+   "start": 293,
+   "kind": "def"
+  },
+  "AffineSubspace.direction_perpBisector": {
+   "file": "Mathlib/Geometry/Euclidean/PerpBisector.lean",
+   "module": "Mathlib.Geometry.Euclidean.PerpBisector",
+   "line": 80,
+   "end": 84,
+   "start": 79,
+   "kind": "theorem"
+  },
+  "AffineSubspace.mem_perpBisector_iff_dist_eq": {
+   "file": "Mathlib/Geometry/Euclidean/PerpBisector.lean",
+   "module": "Mathlib.Geometry.Euclidean.PerpBisector",
+   "line": 98,
+   "end": 101,
+   "start": 98,
+   "kind": "theorem"
+  },
+  "AffineSubspace.mem_perpBisector_iff_inner_eq_zero": {
+   "file": "Mathlib/Geometry/Euclidean/PerpBisector.lean",
+   "module": "Mathlib.Geometry.Euclidean.PerpBisector",
+   "line": 54,
+   "end": 56,
+   "start": 52,
+   "kind": "theorem"
+  },
+  "AffineSubspace.perpBisector": {
+   "file": "Mathlib/Geometry/Euclidean/PerpBisector.lean",
+   "module": "Mathlib.Geometry.Euclidean.PerpBisector",
+   "line": 43,
+   "end": 44,
+   "start": 42,
    "kind": "def"
   },
   "AhlswedeZhang.IsAntichain.le_infSum": {
@@ -2108,6 +2635,46 @@
    "start": 149,
    "kind": "theorem"
   },
+  "ArithmeticFunction.LSeriesSummable_moebius_iff": {
+   "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Dirichlet",
+   "line": 69,
+   "end": 74,
+   "start": 68,
+   "kind": "lemma"
+  },
+  "ArithmeticFunction.LSeriesSummable_vonMangoldt": {
+   "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Dirichlet",
+   "line": 384,
+   "end": 392,
+   "start": 383,
+   "kind": "lemma"
+  },
+  "ArithmeticFunction.LSeries_vonMangoldt_eq_deriv_riemannZeta_div": {
+   "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Dirichlet",
+   "line": 439,
+   "end": 445,
+   "start": 437,
+   "kind": "lemma"
+  },
+  "ArithmeticFunction.LSeries_zeta_eq_riemannZeta": {
+   "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Dirichlet",
+   "line": 283,
+   "end": 288,
+   "start": 281,
+   "kind": "lemma"
+  },
+  "ArithmeticFunction.LSeries_zeta_mul_Lseries_moebius": {
+   "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Dirichlet",
+   "line": 296,
+   "end": 299,
+   "start": 295,
+   "kind": "lemma"
+  },
   "ArithmeticFunction.carmichael_two_pow_of_ne_two": {
    "file": "Mathlib/NumberTheory/ArithmeticFunction/Carmichael.lean",
    "module": "Mathlib.NumberTheory.ArithmeticFunction.Carmichael",
@@ -2251,6 +2818,62 @@
    "end": 66,
    "start": 55,
    "kind": "def"
+  },
+  "ArithmeticFunction.vonMangoldt.LFunctionResidueClassAux": {
+   "file": "Mathlib/NumberTheory/LSeries/PrimesInAP.lean",
+   "module": "Mathlib.NumberTheory.LSeries.PrimesInAP",
+   "line": 260,
+   "end": 262,
+   "start": 260,
+   "kind": "abbrev"
+  },
+  "ArithmeticFunction.vonMangoldt.LSeries_residueClass_eq": {
+   "file": "Mathlib/NumberTheory/LSeries/PrimesInAP.lean",
+   "module": "Mathlib.NumberTheory.LSeries.PrimesInAP",
+   "line": 238,
+   "end": 249,
+   "start": 235,
+   "kind": "lemma"
+  },
+  "ArithmeticFunction.vonMangoldt.continuousOn_LFunctionResidueClassAux": {
+   "file": "Mathlib/NumberTheory/LSeries/PrimesInAP.lean",
+   "module": "Mathlib.NumberTheory.LSeries.PrimesInAP",
+   "line": 289,
+   "end": 295,
+   "start": 285,
+   "kind": "lemma"
+  },
+  "ArithmeticFunction.vonMangoldt.eqOn_LFunctionResidueClassAux": {
+   "file": "Mathlib/NumberTheory/LSeries/PrimesInAP.lean",
+   "module": "Mathlib.NumberTheory.LSeries.PrimesInAP",
+   "line": 304,
+   "end": 325,
+   "start": 301,
+   "kind": "lemma"
+  },
+  "ArithmeticFunction.vonMangoldt.not_summable_residueClass_prime_div": {
+   "file": "Mathlib/NumberTheory/LSeries/PrimesInAP.lean",
+   "module": "Mathlib.NumberTheory.LSeries.PrimesInAP",
+   "line": 379,
+   "end": 410,
+   "start": 377,
+   "kind": "lemma"
+  },
+  "ArithmeticFunction.vonMangoldt.residueClass": {
+   "file": "Mathlib/NumberTheory/LSeries/PrimesInAP.lean",
+   "module": "Mathlib.NumberTheory.LSeries.PrimesInAP",
+   "line": 88,
+   "end": 89,
+   "start": 87,
+   "kind": "abbrev"
+  },
+  "ArithmeticFunction.vonMangoldt.summable_residueClass_non_primes_div": {
+   "file": "Mathlib/NumberTheory/LSeries/PrimesInAP.lean",
+   "module": "Mathlib.NumberTheory.LSeries.PrimesInAP",
+   "line": 181,
+   "end": 212,
+   "start": 178,
+   "kind": "lemma"
   },
   "ArithmeticFunction.vonMangoldt_sum": {
    "file": "Mathlib/NumberTheory/ArithmeticFunction/VonMangoldt.lean",
@@ -10305,6 +10928,14 @@
    "start": 103,
    "kind": "theorem"
   },
+  "Collinear": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional",
+   "line": 509,
+   "end": 510,
+   "start": 507,
+   "kind": "def"
+  },
   "Combinatorics.Line": {
    "file": "Mathlib/Combinatorics/HalesJewett.lean",
    "module": "Mathlib.Combinatorics.HalesJewett",
@@ -10446,6 +11077,46 @@
      "Van der Waerden's theorem"
     ]
    ]
+  },
+  "CommGroup.apply_monoidHomMonoidHomEquiv": {
+   "file": "Mathlib/GroupTheory/FiniteAbelian/Duality.lean",
+   "module": "Mathlib.GroupTheory.FiniteAbelian.Duality",
+   "line": 164,
+   "end": 167,
+   "start": 163,
+   "kind": "theorem"
+  },
+  "CommGroup.card_domRestrictHom_ker": {
+   "file": "Mathlib/GroupTheory/FiniteAbelian/Duality.lean",
+   "module": "Mathlib.GroupTheory.FiniteAbelian.Duality",
+   "line": 133,
+   "end": 138,
+   "start": 133,
+   "kind": "theorem"
+  },
+  "CommGroup.card_monoidHom_of_hasEnoughRootsOfUnity": {
+   "file": "Mathlib/GroupTheory/FiniteAbelian/Duality.lean",
+   "module": "Mathlib.GroupTheory.FiniteAbelian.Duality",
+   "line": 95,
+   "end": 97,
+   "start": 95,
+   "kind": "theorem"
+  },
+  "CommGroup.exists_apply_ne_one_of_hasEnoughRootsOfUnity": {
+   "file": "Mathlib/GroupTheory/FiniteAbelian/Duality.lean",
+   "module": "Mathlib.GroupTheory.FiniteAbelian.Duality",
+   "line": 63,
+   "end": 68,
+   "start": 60,
+   "kind": "theorem"
+  },
+  "CommGroup.monoidHomMonoidHomEquiv": {
+   "file": "Mathlib/GroupTheory/FiniteAbelian/Duality.lean",
+   "module": "Mathlib.GroupTheory.FiniteAbelian.Duality",
+   "line": 151,
+   "end": 161,
+   "start": 143,
+   "kind": "def"
   },
   "Commute.cfc": {
    "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Commute.lean",
@@ -18252,6 +18923,425 @@
    "start": 49,
    "kind": "def"
   },
+  "DirichletCharacter": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Basic",
+   "line": 39,
+   "end": 39,
+   "start": 37,
+   "kind": "abbrev",
+   "wikidata": [
+    "Q1063579"
+   ]
+  },
+  "DirichletCharacter.Even": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Basic",
+   "line": 540,
+   "end": 540,
+   "start": 539,
+   "kind": "def"
+  },
+  "DirichletCharacter.FactorsThrough": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Basic",
+   "line": 114,
+   "end": 115,
+   "start": 112,
+   "kind": "def"
+  },
+  "DirichletCharacter.FactorsThrough.existsUnique": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Basic",
+   "line": 136,
+   "end": 139,
+   "start": 135,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.IsPrimitive": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Basic",
+   "line": 291,
+   "end": 291,
+   "start": 290,
+   "kind": "def"
+  },
+  "DirichletCharacter.IsPrimitive.completedLFunction_one_sub": {
+   "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+   "module": "Mathlib.NumberTheory.LSeries.DirichletContinuation",
+   "line": 291,
+   "end": 320,
+   "start": 290,
+   "kind": "theorem"
+  },
+  "DirichletCharacter.IsPrimitive.inv": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Basic",
+   "line": 413,
+   "end": 414,
+   "start": 412,
+   "kind": "theorem"
+  },
+  "DirichletCharacter.LFunction": {
+   "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+   "module": "Mathlib.NumberTheory.LSeries.DirichletContinuation",
+   "line": 60,
+   "end": 60,
+   "start": 52,
+   "kind": "def"
+  },
+  "DirichletCharacter.LFunctionTrivChar_eq_mul_riemannZeta": {
+   "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+   "module": "Mathlib.NumberTheory.LSeries.DirichletContinuation",
+   "line": 173,
+   "end": 177,
+   "start": 171,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.LFunctionTrivChar_residue_one": {
+   "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+   "module": "Mathlib.NumberTheory.LSeries.DirichletContinuation",
+   "line": 181,
+   "end": 194,
+   "start": 179,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.LFunction_apply_one_ne_zero": {
+   "file": "Mathlib/NumberTheory/LSeries/Nonvanishing.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Nonvanishing",
+   "line": 412,
+   "end": 413,
+   "start": 411,
+   "kind": "theorem"
+  },
+  "DirichletCharacter.LFunction_changeLevel": {
+   "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+   "module": "Mathlib.NumberTheory.LSeries.DirichletContinuation",
+   "line": 149,
+   "end": 161,
+   "start": 145,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.LFunction_eq_LSeries": {
+   "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+   "module": "Mathlib.NumberTheory.LSeries.DirichletContinuation",
+   "line": 74,
+   "end": 76,
+   "start": 70,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.LFunction_eq_completed_div_gammaFactor": {
+   "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+   "module": "Mathlib.NumberTheory.LSeries.DirichletContinuation",
+   "line": 266,
+   "end": 271,
+   "start": 262,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.LFunction_eq_zero_iff_of_re_nonpos": {
+   "file": "Mathlib/NumberTheory/LSeries/Nonvanishing.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Nonvanishing",
+   "line": 468,
+   "end": 480,
+   "start": 465,
+   "kind": "theorem"
+  },
+  "DirichletCharacter.LFunction_modOne_eq": {
+   "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+   "module": "Mathlib.NumberTheory.LSeries.DirichletContinuation",
+   "line": 66,
+   "end": 68,
+   "start": 62,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.LFunction_ne_zero_of_one_le_re": {
+   "file": "Mathlib/NumberTheory/LSeries/Nonvanishing.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Nonvanishing",
+   "line": 404,
+   "end": 407,
+   "start": 402,
+   "kind": "theorem"
+  },
+  "DirichletCharacter.LSeries.mul_mu_eq_one": {
+   "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Dirichlet",
+   "line": 221,
+   "end": 225,
+   "start": 219,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.LSeriesSummable_iff": {
+   "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Dirichlet",
+   "line": 195,
+   "end": 199,
+   "start": 193,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.LSeries_changeLevel": {
+   "file": "Mathlib/NumberTheory/EulerProduct/DirichletLSeries.lean",
+   "module": "Mathlib.NumberTheory.EulerProduct.DirichletLSeries",
+   "line": 169,
+   "end": 205,
+   "start": 166,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.LSeries_eulerProduct_hasProd": {
+   "file": "Mathlib/NumberTheory/EulerProduct/DirichletLSeries.lean",
+   "module": "Mathlib.NumberTheory.EulerProduct.DirichletLSeries",
+   "line": 110,
+   "end": 114,
+   "start": 108,
+   "kind": "theorem"
+  },
+  "DirichletCharacter.LSeries_ne_zero_of_one_lt_re": {
+   "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Dirichlet",
+   "line": 233,
+   "end": 235,
+   "start": 232,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.LSeries_twist_vonMangoldt_eq": {
+   "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Dirichlet",
+   "line": 412,
+   "end": 423,
+   "start": 410,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.Odd": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Basic",
+   "line": 537,
+   "end": 537,
+   "start": 536,
+   "kind": "def"
+  },
+  "DirichletCharacter.abscissaOfAbsConv_eq_one": {
+   "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Dirichlet",
+   "line": 203,
+   "end": 206,
+   "start": 201,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.card_eq_totient_of_hasEnoughRootsOfUnity": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Orthogonality.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Orthogonality",
+   "line": 42,
+   "end": 45,
+   "start": 40,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.changeLevel": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Basic",
+   "line": 65,
+   "end": 69,
+   "start": 63,
+   "kind": "def"
+  },
+  "DirichletCharacter.changeLevel_eq_cast_of_dvd'": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Basic",
+   "line": 107,
+   "end": 110,
+   "start": 107,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.changeLevel_primitiveCharacter": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Basic",
+   "line": 309,
+   "end": 311,
+   "start": 309,
+   "kind": "theorem"
+  },
+  "DirichletCharacter.completedLFunction": {
+   "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+   "module": "Mathlib.NumberTheory.LSeries.DirichletContinuation",
+   "line": 231,
+   "end": 232,
+   "start": 227,
+   "kind": "def"
+  },
+  "DirichletCharacter.conductor": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Basic",
+   "line": 245,
+   "end": 245,
+   "start": 244,
+   "kind": "def"
+  },
+  "DirichletCharacter.conductor_changeLevel": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Basic",
+   "line": 363,
+   "end": 373,
+   "start": 361,
+   "kind": "theorem"
+  },
+  "DirichletCharacter.conductor_inv": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Basic",
+   "line": 404,
+   "end": 409,
+   "start": 403,
+   "kind": "theorem"
+  },
+  "DirichletCharacter.differentiable_LFunction": {
+   "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+   "module": "Mathlib.NumberTheory.LSeries.DirichletContinuation",
+   "line": 97,
+   "end": 99,
+   "start": 95,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.differentiable_completedLFunction": {
+   "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+   "module": "Mathlib.NumberTheory.LSeries.DirichletContinuation",
+   "line": 257,
+   "end": 260,
+   "start": 256,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.eq_one_iff_conductor_eq_one": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Basic",
+   "line": 267,
+   "end": 270,
+   "start": 267,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.factorsThrough_iff_ker_unitsMap": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Basic",
+   "line": 149,
+   "end": 157,
+   "start": 147,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.gammaFactor_eq_zero_iff_of_even": {
+   "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+   "module": "Mathlib.NumberTheory.LSeries.DirichletContinuation",
+   "line": 217,
+   "end": 219,
+   "start": 217,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.gammaFactor_eq_zero_iff_of_odd": {
+   "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+   "module": "Mathlib.NumberTheory.LSeries.DirichletContinuation",
+   "line": 221,
+   "end": 223,
+   "start": 221,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.isMultiplicative_zetaMul": {
+   "file": "Mathlib/NumberTheory/LSeries/Nonvanishing.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Nonvanishing",
+   "line": 85,
+   "end": 86,
+   "start": 84,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.mem_conductorSet_iff_conductor_dvd": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Basic",
+   "line": 357,
+   "end": 359,
+   "start": 355,
+   "kind": "theorem"
+  },
+  "DirichletCharacter.norm_LSeries_product_ge_one": {
+   "file": "Mathlib/NumberTheory/LSeries/Nonvanishing.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Nonvanishing",
+   "line": 291,
+   "end": 309,
+   "start": 289,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.norm_gaussSum_stdAddChar": {
+   "file": "Mathlib/NumberTheory/LSeries/Nonvanishing.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Nonvanishing",
+   "line": 460,
+   "end": 463,
+   "start": 459,
+   "kind": "theorem"
+  },
+  "DirichletCharacter.norm_rootNumber": {
+   "file": "Mathlib/NumberTheory/LSeries/Nonvanishing.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Nonvanishing",
+   "line": 453,
+   "end": 457,
+   "start": 452,
+   "kind": "theorem"
+  },
+  "DirichletCharacter.primitiveCharacter": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Basic",
+   "line": 306,
+   "end": 307,
+   "start": 305,
+   "kind": "def"
+  },
+  "DirichletCharacter.primitiveCharacter_isPrimitive": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Basic",
+   "line": 313,
+   "end": 318,
+   "start": 313,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.rootNumber": {
+   "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+   "module": "Mathlib.NumberTheory.LSeries.DirichletContinuation",
+   "line": 279,
+   "end": 280,
+   "start": 274,
+   "kind": "def"
+  },
+  "DirichletCharacter.rootNumber_mul_rootNumber_inv": {
+   "file": "Mathlib/NumberTheory/LSeries/Nonvanishing.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Nonvanishing",
+   "line": 434,
+   "end": 444,
+   "start": 432,
+   "kind": "theorem"
+  },
+  "DirichletCharacter.sum_char_inv_mul_char_eq": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Orthogonality.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Orthogonality",
+   "line": 82,
+   "end": 84,
+   "start": 79,
+   "kind": "theorem"
+  },
+  "DirichletCharacter.unit_norm_eq_one": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Bounds.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Bounds",
+   "line": 35,
+   "end": 38,
+   "start": 34,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.zetaMul": {
+   "file": "Mathlib/NumberTheory/LSeries/Nonvanishing.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Nonvanishing",
+   "line": 81,
+   "end": 82,
+   "start": 79,
+   "kind": "def"
+  },
+  "DirichletCharacter.zetaMul_nonneg": {
+   "file": "Mathlib/NumberTheory/LSeries/Nonvanishing.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Nonvanishing",
+   "line": 112,
+   "end": 118,
+   "start": 111,
+   "kind": "lemma"
+  },
   "DiscreteQuotient": {
    "file": "Mathlib/Topology/DiscreteQuotient.lean",
    "module": "Mathlib.Topology.DiscreteQuotient",
@@ -20024,6 +21114,885 @@
    "start": 1036,
    "kind": "theorem"
   },
+  "EuclideanGeometry.Concyclic": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/Basic.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.Basic",
+   "line": 238,
+   "end": 240,
+   "start": 236,
+   "kind": "structure"
+  },
+  "EuclideanGeometry.Cospherical": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/Basic.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.Basic",
+   "line": 149,
+   "end": 150,
+   "start": 146,
+   "kind": "def"
+  },
+  "EuclideanGeometry.Cospherical.two_zsmul_oangle_eq": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Sphere.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Sphere",
+   "line": 263,
+   "end": 268,
+   "start": 260,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.OrthocentricSystem": {
+   "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
+   "module": "Mathlib.Geometry.Euclidean.MongePoint",
+   "line": 563,
+   "end": 565,
+   "start": 561,
+   "kind": "def"
+  },
+  "EuclideanGeometry.OrthocentricSystem.affineIndependent": {
+   "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
+   "module": "Mathlib.Geometry.Euclidean.MongePoint",
+   "line": 640,
+   "end": 645,
+   "start": 639,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.OrthocentricSystem.exists_circumradius_eq": {
+   "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
+   "module": "Mathlib.Geometry.Euclidean.MongePoint",
+   "line": 664,
+   "end": 680,
+   "start": 663,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.Sphere": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/Basic.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.Basic",
+   "line": 53,
+   "end": 57,
+   "start": 50,
+   "kind": "structure"
+  },
+  "EuclideanGeometry.Sphere.IsDiameter": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/Basic.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.Basic",
+   "line": 261,
+   "end": 263,
+   "start": 260,
+   "kind": "structure"
+  },
+  "EuclideanGeometry.Sphere.IsTangent": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/Tangent.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.Tangent",
+   "line": 151,
+   "end": 152,
+   "start": 150,
+   "kind": "def"
+  },
+  "EuclideanGeometry.Sphere.IsTangentAt": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/Tangent.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.Tangent",
+   "line": 63,
+   "end": 66,
+   "start": 62,
+   "kind": "structure"
+  },
+  "EuclideanGeometry.Sphere.IsTangentAt.dist_eq_of_mem_of_mem": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/Tangent.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.Tangent",
+   "line": 120,
+   "end": 127,
+   "start": 118,
+   "kind": "lemma"
+  },
+  "EuclideanGeometry.Sphere.IsTangentAt.mem_and_mem_iff_eq": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/Tangent.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.Tangent",
+   "line": 105,
+   "end": 112,
+   "start": 105,
+   "kind": "lemma"
+  },
+  "EuclideanGeometry.Sphere.IsTangentAt.power_eq_dist_sq": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/Power.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.Power",
+   "line": 312,
+   "end": 316,
+   "start": 311,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.Sphere.IsTangentAt_iff_angle_eq_pi_div_two": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Sphere.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Sphere",
+   "line": 179,
+   "end": 182,
+   "start": 177,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.Sphere.angle_center_eq_two_mul_angle_of_two_mul_angle_le_pi": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Sphere.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Sphere",
+   "line": 211,
+   "end": 219,
+   "start": 209,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.Sphere.angle_center_eq_two_pi_sub_two_mul_angle_of_pi_le_two_mul_angle": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Sphere.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Sphere",
+   "line": 224,
+   "end": 234,
+   "start": 222,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.Sphere.angle_eq_pi_div_two_iff_mem_sphere_of_isDiameter": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Sphere.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Sphere",
+   "line": 82,
+   "end": 98,
+   "start": 81,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.Sphere.dist_center_lt_radius_of_sbtw": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/Basic.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.Basic",
+   "line": 467,
+   "end": 492,
+   "start": 465,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.Sphere.dist_div_sin_oangle_eq_two_mul_radius": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Sphere.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Sphere",
+   "line": 416,
+   "end": 420,
+   "start": 413,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.Sphere.eq_or_eq_secondInter_of_mem_mk'_span_singleton_iff_mem": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/SecondInter.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.SecondInter",
+   "line": 93,
+   "end": 109,
+   "start": 92,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.Sphere.inner_vsub_center_midpoint_vsub": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/Basic.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.Basic",
+   "line": 458,
+   "end": 463,
+   "start": 456,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.Sphere.inter_orthRadius_eq_empty_of_radius_lt_dist": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/OrthRadius.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.OrthRadius",
+   "line": 217,
+   "end": 223,
+   "start": 217,
+   "kind": "lemma"
+  },
+  "EuclideanGeometry.Sphere.inter_orthRadius_eq_singleton_of_dist_eq_radius": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/OrthRadius.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.OrthRadius",
+   "line": 184,
+   "end": 194,
+   "start": 184,
+   "kind": "lemma"
+  },
+  "EuclideanGeometry.Sphere.isTangentAt_iff_dist_sq_eq_power": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/Power.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.Power",
+   "line": 320,
+   "end": 330,
+   "start": 318,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.Sphere.mul_dist_eq_abs_power": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/Power.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.Power",
+   "line": 255,
+   "end": 262,
+   "start": 253,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.Sphere.mul_dist_eq_power_of_radius_le_dist_center": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/Power.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.Power",
+   "line": 278,
+   "end": 285,
+   "start": 276,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.Sphere.ncard_inter_orthRadius_eq_two_of_dist_lt_radius": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/OrthRadius.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.OrthRadius",
+   "line": 361,
+   "end": 376,
+   "start": 359,
+   "kind": "lemma"
+  },
+  "EuclideanGeometry.Sphere.ncard_tangentsFrom_eq_two_of_radius_lt_dist": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/Tangent.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.Tangent",
+   "line": 341,
+   "end": 346,
+   "start": 341,
+   "kind": "lemma"
+  },
+  "EuclideanGeometry.Sphere.orthRadius": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/OrthRadius.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.OrthRadius",
+   "line": 40,
+   "end": 41,
+   "start": 37,
+   "kind": "def"
+  },
+  "EuclideanGeometry.Sphere.power": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/Power.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.Power",
+   "line": 224,
+   "end": 225,
+   "start": 220,
+   "kind": "def"
+  },
+  "EuclideanGeometry.Sphere.power_eq_zero_iff_mem_sphere": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/Power.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.Power",
+   "line": 229,
+   "end": 231,
+   "start": 227,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.Sphere.power_neg_iff_dist_center_lt_radius": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/Power.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.Power",
+   "line": 239,
+   "end": 241,
+   "start": 238,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.Sphere.power_pos_iff_radius_lt_dist_center": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/Power.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.Power",
+   "line": 234,
+   "end": 236,
+   "start": 233,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.Sphere.secondInter": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/SecondInter.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.SecondInter",
+   "line": 46,
+   "end": 47,
+   "start": 42,
+   "kind": "def"
+  },
+  "EuclideanGeometry.Sphere.secondInter_eq_self_iff": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/SecondInter.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.SecondInter",
+   "line": 82,
+   "end": 90,
+   "start": 80,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.Sphere.thales_theorem": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Sphere.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Sphere",
+   "line": 107,
+   "end": 107,
+   "start": 107,
+   "kind": "alias",
+   "lists": [
+    [
+     "1000",
+     "Q285719",
+     "Thales's theorem"
+    ]
+   ]
+  },
+  "EuclideanGeometry.Sphere.two_zsmul_oangle_tangent_eq": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Sphere.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Sphere",
+   "line": 309,
+   "end": 325,
+   "start": 306,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.Sphere.vadd_mem_inter_orthRadius_iff_norm_sq": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/OrthRadius.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.OrthRadius",
+   "line": 176,
+   "end": 180,
+   "start": 176,
+   "kind": "lemma"
+  },
+  "EuclideanGeometry.angle": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Unoriented.Affine",
+   "line": 44,
+   "end": 45,
+   "start": 40,
+   "kind": "def"
+  },
+  "EuclideanGeometry.angle_add_angle_add_angle_eq_pi": {
+   "file": "Mathlib/Geometry/Euclidean/Triangle.lean",
+   "module": "Mathlib.Geometry.Euclidean.Triangle",
+   "line": 315,
+   "end": 322,
+   "start": 313,
+   "kind": "theorem",
+   "lists": [
+    [
+     "100",
+     "27",
+     "Sum of the Angles of a Triangle"
+    ]
+   ]
+  },
+  "EuclideanGeometry.angle_add_angle_eq_pi_of_angle_eq_pi": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Unoriented.Affine",
+   "line": 191,
+   "end": 196,
+   "start": 190,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.angle_add_of_ne_of_ne": {
+   "file": "Mathlib/Geometry/Euclidean/Triangle.lean",
+   "module": "Mathlib.Geometry.Euclidean.Triangle",
+   "line": 342,
+   "end": 354,
+   "start": 340,
+   "kind": "lemma"
+  },
+  "EuclideanGeometry.angle_angle_side": {
+   "file": "Mathlib/Geometry/Euclidean/Congruence.lean",
+   "module": "Mathlib.Geometry.Euclidean.Congruence",
+   "line": 93,
+   "end": 103,
+   "start": 89,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.angle_eq_angle_of_angle_eq_pi_of_angle_eq_pi": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Unoriented.Affine",
+   "line": 200,
+   "end": 203,
+   "start": 198,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.angle_eq_angle_of_dist_eq": {
+   "file": "Mathlib/Geometry/Euclidean/Triangle.lean",
+   "module": "Mathlib.Geometry.Euclidean.Triangle",
+   "line": 281,
+   "end": 287,
+   "start": 280,
+   "kind": "theorem",
+   "lists": [
+    [
+     "100",
+     "65",
+     "Isosceles Triangle Theorem"
+    ]
+   ]
+  },
+  "EuclideanGeometry.angle_eq_of_congruent": {
+   "file": "Mathlib/Geometry/Euclidean/Congruence.lean",
+   "module": "Mathlib.Geometry.Euclidean.Congruence",
+   "line": 108,
+   "end": 113,
+   "start": 107,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q154210",
+     "CPCTC"
+    ]
+   ]
+  },
+  "EuclideanGeometry.angle_eq_pi_iff_sbtw": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Unoriented.Affine",
+   "line": 295,
+   "end": 308,
+   "start": 293,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.angle_eq_zero_iff_ne_and_wbtw": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Unoriented.Affine",
+   "line": 363,
+   "end": 378,
+   "start": 361,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.angle_lt_iff_dist_lt": {
+   "file": "Mathlib/Geometry/Euclidean/Triangle.lean",
+   "module": "Mathlib.Geometry.Euclidean.Triangle",
+   "line": 462,
+   "end": 478,
+   "start": 462,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.angle_side_angle": {
+   "file": "Mathlib/Geometry/Euclidean/Congruence.lean",
+   "module": "Mathlib.Geometry.Euclidean.Congruence",
+   "line": 73,
+   "end": 87,
+   "start": 68,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.coe_orthogonalProjection_eq_iff_mem": {
+   "file": "Mathlib/Geometry/Euclidean/Projection.lean",
+   "module": "Mathlib.Geometry.Euclidean.Projection",
+   "line": 221,
+   "end": 234,
+   "start": 218,
+   "kind": "lemma"
+  },
+  "EuclideanGeometry.cos_angle_of_angle_eq_pi_div_two": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/RightAngle.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Unoriented.RightAngle",
+   "line": 397,
+   "end": 402,
+   "start": 396,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.cospherical_of_mul_dist_eq_mul_dist_of_angle_eq_pi": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/Power.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.Power",
+   "line": 168,
+   "end": 206,
+   "start": 165,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.cospherical_of_two_zsmul_oangle_eq_of_not_collinear": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Sphere.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Sphere",
+   "line": 565,
+   "end": 579,
+   "start": 563,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.dist_affineCombination": {
+   "file": "Mathlib/Geometry/Euclidean/Basic.lean",
+   "module": "Mathlib.Geometry.Euclidean.Basic",
+   "line": 74,
+   "end": 85,
+   "start": 71,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.dist_affineCombination_const_sq": {
+   "file": "Mathlib/Geometry/Euclidean/Basic.lean",
+   "module": "Mathlib.Geometry.Euclidean.Basic",
+   "line": 88,
+   "end": 115,
+   "start": 87,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.dist_eq_of_angle_eq_angle_of_angle_ne_pi": {
+   "file": "Mathlib/Geometry/Euclidean/Triangle.lean",
+   "module": "Mathlib.Geometry.Euclidean.Triangle",
+   "line": 290,
+   "end": 296,
+   "start": 289,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.dist_inversion_center": {
+   "file": "Mathlib/Geometry/Euclidean/Inversion/Basic.lean",
+   "module": "Mathlib.Geometry.Euclidean.Inversion.Basic",
+   "line": 95,
+   "end": 103,
+   "start": 93,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.dist_inversion_inversion": {
+   "file": "Mathlib/Geometry/Euclidean/Inversion/Basic.lean",
+   "module": "Mathlib.Geometry.Euclidean.Inversion.Basic",
+   "line": 156,
+   "end": 161,
+   "start": 155,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.dist_orthogonalProjection_eq_dist_iff_eq_of_mem": {
+   "file": "Mathlib/Geometry/Euclidean/Projection.lean",
+   "module": "Mathlib.Geometry.Euclidean.Projection",
+   "line": 317,
+   "end": 328,
+   "start": 315,
+   "kind": "lemma"
+  },
+  "EuclideanGeometry.dist_orthogonalProjection_eq_infDist": {
+   "file": "Mathlib/Geometry/Euclidean/Projection.lean",
+   "module": "Mathlib.Geometry.Euclidean.Projection",
+   "line": 335,
+   "end": 344,
+   "start": 330,
+   "kind": "lemma"
+  },
+  "EuclideanGeometry.dist_sq_add_dist_sq_eq_two_mul_dist_midpoint_sq_add_half_dist_sq": {
+   "file": "Mathlib/Geometry/Euclidean/Triangle.lean",
+   "module": "Mathlib.Geometry.Euclidean.Triangle",
+   "line": 391,
+   "end": 405,
+   "start": 390,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q877489",
+     "Apollonius's theorem"
+    ]
+   ]
+  },
+  "EuclideanGeometry.dist_sq_add_dist_sq_le_dist_sq_iff_pi_div_two_le_angle": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/RightAngle.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Unoriented.RightAngle",
+   "line": 335,
+   "end": 342,
+   "start": 333,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.dist_sq_eq_dist_mul_dist_of_angle_eq_pi_div_two": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/RightAngle.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Unoriented.RightAngle",
+   "line": 504,
+   "end": 507,
+   "start": 500,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q2226868",
+     "Geometric mean theorem"
+    ]
+   ]
+  },
+  "EuclideanGeometry.dist_sq_eq_dist_mul_dist_of_angle_eq_pi_div_two'": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/RightAngle.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Unoriented.RightAngle",
+   "line": 512,
+   "end": 518,
+   "start": 509,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.dist_sq_eq_dist_orthogonalProjection_sq_add_dist_orthogonalProjection_sq": {
+   "file": "Mathlib/Geometry/Euclidean/Projection.lean",
+   "module": "Mathlib.Geometry.Euclidean.Projection",
+   "line": 303,
+   "end": 313,
+   "start": 300,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.dist_sq_eq_dist_sq_add_dist_sq_iff_angle_eq_pi_div_two": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/RightAngle.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Unoriented.RightAngle",
+   "line": 326,
+   "end": 331,
+   "start": 325,
+   "kind": "theorem",
+   "lists": [
+    [
+     "100",
+     "4",
+     "Pythagorean Theorem"
+    ],
+    [
+     "1000",
+     "Q11518",
+     "Pythagorean theorem"
+    ]
+   ]
+  },
+  "EuclideanGeometry.dist_sq_eq_dist_sq_add_dist_sq_sub_two_mul_dist_mul_dist_mul_cos_angle": {
+   "file": "Mathlib/Geometry/Euclidean/Triangle.lean",
+   "module": "Mathlib.Geometry.Euclidean.Triangle",
+   "line": 240,
+   "end": 249,
+   "start": 239,
+   "kind": "theorem",
+   "lists": [
+    [
+     "100",
+     "94",
+     "The Law of Cosines"
+    ]
+   ]
+  },
+  "EuclideanGeometry.dist_sq_mul_dist_add_dist_sq_mul_dist": {
+   "file": "Mathlib/Geometry/Euclidean/Triangle.lean",
+   "module": "Mathlib.Geometry.Euclidean.Triangle",
+   "line": 382,
+   "end": 388,
+   "start": 381,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q739403",
+     "Stewart's theorem"
+    ]
+   ]
+  },
+  "EuclideanGeometry.eq_of_mem_sphere_of_mem_sphere_of_finrank_eq_two": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/Basic.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.Basic",
+   "line": 514,
+   "end": 519,
+   "start": 512,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.exists_dist_eq_iff_exists_dist_orthogonalProjection_eq": {
+   "file": "Mathlib/Geometry/Euclidean/Projection.lean",
+   "module": "Mathlib.Geometry.Euclidean.Projection",
+   "line": 405,
+   "end": 410,
+   "start": 401,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.exterior_angle_eq_angle_add_angle": {
+   "file": "Mathlib/Geometry/Euclidean/Triangle.lean",
+   "module": "Mathlib.Geometry.Euclidean.Triangle",
+   "line": 326,
+   "end": 329,
+   "start": 324,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q5421989",
+     "Exterior angle theorem"
+    ]
+   ]
+  },
+  "EuclideanGeometry.hasFDerivAt_inversion": {
+   "file": "Mathlib/Geometry/Euclidean/Inversion/Calculus.lean",
+   "module": "Mathlib.Geometry.Euclidean.Inversion.Calculus",
+   "line": 95,
+   "end": 114,
+   "start": 94,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.image_inversion_affineSubspace_of_mem": {
+   "file": "Mathlib/Geometry/Euclidean/Inversion/ImageHyperplane.lean",
+   "module": "Mathlib.Geometry.Euclidean.Inversion.ImageHyperplane",
+   "line": 90,
+   "end": 93,
+   "start": 89,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.image_inversion_perpBisector": {
+   "file": "Mathlib/Geometry/Euclidean/Inversion/ImageHyperplane.lean",
+   "module": "Mathlib.Geometry.Euclidean.Inversion.ImageHyperplane",
+   "line": 68,
+   "end": 71,
+   "start": 68,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.image_inversion_sphere_dist_center": {
+   "file": "Mathlib/Geometry/Euclidean/Inversion/ImageHyperplane.lean",
+   "module": "Mathlib.Geometry.Euclidean.Inversion.ImageHyperplane",
+   "line": 80,
+   "end": 83,
+   "start": 80,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.inner_vsub_vsub_of_dist_eq_of_dist_eq": {
+   "file": "Mathlib/Geometry/Euclidean/PerpBisector.lean",
+   "module": "Mathlib.Geometry.Euclidean.PerpBisector",
+   "line": 189,
+   "end": 192,
+   "start": 186,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.inner_vsub_vsub_of_mem_sphere_of_mem_sphere": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/Basic.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.Basic",
+   "line": 450,
+   "end": 454,
+   "start": 446,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.inversion": {
+   "file": "Mathlib/Geometry/Euclidean/Inversion/Basic.lean",
+   "module": "Mathlib.Geometry.Euclidean.Inversion.Basic",
+   "line": 45,
+   "end": 46,
+   "start": 42,
+   "kind": "def"
+  },
+  "EuclideanGeometry.inversion_inversion": {
+   "file": "Mathlib/Geometry/Euclidean/Inversion/Basic.lean",
+   "module": "Mathlib.Geometry.Euclidean.Inversion.Basic",
+   "line": 111,
+   "end": 118,
+   "start": 110,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.inversion_of_mem_sphere": {
+   "file": "Mathlib/Geometry/Euclidean/Inversion/Basic.lean",
+   "module": "Mathlib.Geometry.Euclidean.Inversion.Basic",
+   "line": 90,
+   "end": 91,
+   "start": 90,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.law_cos": {
+   "file": "Mathlib/Geometry/Euclidean/Triangle.lean",
+   "module": "Mathlib.Geometry.Euclidean.Triangle",
+   "line": 251,
+   "end": 251,
+   "start": 251,
+   "kind": "alias"
+  },
+  "EuclideanGeometry.law_sin": {
+   "file": "Mathlib/Geometry/Euclidean/Triangle.lean",
+   "module": "Mathlib.Geometry.Euclidean.Triangle",
+   "line": 263,
+   "end": 263,
+   "start": 263,
+   "kind": "alias"
+  },
+  "EuclideanGeometry.le_perpBisector_self_reflection": {
+   "file": "Mathlib/Geometry/Euclidean/Projection.lean",
+   "module": "Mathlib.Geometry.Euclidean.Projection",
+   "line": 585,
+   "end": 589,
+   "start": 585,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.mul_dist_add_mul_dist_eq_mul_dist_of_cospherical": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/Ptolemy.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.Ptolemy",
+   "line": 57,
+   "end": 74,
+   "start": 56,
+   "kind": "theorem",
+   "lists": [
+    [
+     "100",
+     "95",
+     "Ptolemy’s Theorem"
+    ],
+    [
+     "1000",
+     "Q459547",
+     "Ptolemy's theorem"
+    ]
+   ]
+  },
+  "EuclideanGeometry.mul_dist_le_mul_dist_add_mul_dist": {
+   "file": "Mathlib/Geometry/Euclidean/Inversion/Basic.lean",
+   "module": "Mathlib.Geometry.Euclidean.Inversion.Basic",
+   "line": 179,
+   "end": 196,
+   "start": 176,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.orthogonalProjection": {
+   "file": "Mathlib/Geometry/Euclidean/Projection.lean",
+   "module": "Mathlib.Geometry.Euclidean.Projection",
+   "line": 43,
+   "end": 49,
+   "start": 42,
+   "kind": "def"
+  },
+  "EuclideanGeometry.orthogonalProjection_apply_mem": {
+   "file": "Mathlib/Geometry/Euclidean/Projection.lean",
+   "module": "Mathlib.Geometry.Euclidean.Projection",
+   "line": 64,
+   "end": 70,
+   "start": 64,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.reflection": {
+   "file": "Mathlib/Geometry/Euclidean/Projection.lean",
+   "module": "Mathlib.Geometry.Euclidean.Projection",
+   "line": 418,
+   "end": 423,
+   "start": 412,
+   "kind": "def"
+  },
+  "EuclideanGeometry.reflection_apply'": {
+   "file": "Mathlib/Geometry/Euclidean/Projection.lean",
+   "module": "Mathlib.Geometry.Euclidean.Projection",
+   "line": 438,
+   "end": 445,
+   "start": 438,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.reflection_eq_self_iff": {
+   "file": "Mathlib/Geometry/Euclidean/Projection.lean",
+   "module": "Mathlib.Geometry.Euclidean.Projection",
+   "line": 473,
+   "end": 477,
+   "start": 472,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.reflection_perpBisector_left": {
+   "file": "Mathlib/Geometry/Euclidean/Projection.lean",
+   "module": "Mathlib.Geometry.Euclidean.Projection",
+   "line": 601,
+   "end": 607,
+   "start": 600,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.reflection_reflection": {
+   "file": "Mathlib/Geometry/Euclidean/Projection.lean",
+   "module": "Mathlib.Geometry.Euclidean.Projection",
+   "line": 455,
+   "end": 457,
+   "start": 453,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.side_angle_side": {
+   "file": "Mathlib/Geometry/Euclidean/Congruence.lean",
+   "module": "Mathlib.Geometry.Euclidean.Congruence",
+   "line": 61,
+   "end": 66,
+   "start": 58,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.side_side_side": {
+   "file": "Mathlib/Geometry/Euclidean/Congruence.lean",
+   "module": "Mathlib.Geometry.Euclidean.Congruence",
+   "line": 51,
+   "end": 56,
+   "start": 48,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.similar_of_angle_angle": {
+   "file": "Mathlib/Geometry/Euclidean/Similarity.lean",
+   "module": "Mathlib.Geometry.Euclidean.Similarity",
+   "line": 39,
+   "end": 76,
+   "start": 38,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.similar_of_side_angle_side": {
+   "file": "Mathlib/Geometry/Euclidean/Similarity.lean",
+   "module": "Mathlib.Geometry.Euclidean.Similarity",
+   "line": 80,
+   "end": 113,
+   "start": 78,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.sin_angle_div_dist_eq_sin_angle_div_dist": {
+   "file": "Mathlib/Geometry/Euclidean/Triangle.lean",
+   "module": "Mathlib.Geometry.Euclidean.Triangle",
+   "line": 268,
+   "end": 270,
+   "start": 267,
+   "kind": "theorem"
+  },
+  "EuclideanGeometry.sin_angle_of_angle_eq_pi_div_two": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/RightAngle.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Unoriented.RightAngle",
+   "line": 405,
+   "end": 411,
+   "start": 404,
+   "kind": "theorem"
+  },
   "EuclideanSpace": {
    "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
@@ -20084,6 +22053,30 @@
    "line": 332,
    "end": 337,
    "start": 331,
+   "kind": "theorem"
+  },
+  "EulerProduct.eulerProduct": {
+   "file": "Mathlib/NumberTheory/EulerProduct/Basic.lean",
+   "module": "Mathlib.NumberTheory.EulerProduct.Basic",
+   "line": 210,
+   "end": 217,
+   "start": 204,
+   "kind": "theorem"
+  },
+  "EulerProduct.eulerProduct_completely_multiplicative_hasProd": {
+   "file": "Mathlib/NumberTheory/EulerProduct/Basic.lean",
+   "module": "Mathlib.NumberTheory.EulerProduct.Basic",
+   "line": 346,
+   "end": 351,
+   "start": 341,
+   "kind": "theorem"
+  },
+  "EulerProduct.eulerProduct_hasProd": {
+   "file": "Mathlib/NumberTheory/EulerProduct/Basic.lean",
+   "module": "Mathlib.NumberTheory.EulerProduct.Basic",
+   "line": 175,
+   "end": 188,
+   "start": 170,
    "kind": "theorem"
   },
   "Even.strictConvexOn_pow": {
@@ -21585,6 +23578,22 @@
    "start": 90,
    "kind": "lemma"
   },
+  "Finset.affineCombination": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Combination.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Combination",
+   "line": 342,
+   "end": 345,
+   "start": 336,
+   "kind": "def"
+  },
+  "Finset.affineCombination_eq_weightedVSubOfPoint_vadd_of_sum_eq_one": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Combination.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Combination",
+   "line": 382,
+   "end": 385,
+   "start": 380,
+   "kind": "theorem"
+  },
   "Finset.all_card_le_biUnion_card_iff_existsInjective'": {
    "file": "Mathlib/Combinatorics/Hall/Finite.lean",
    "module": "Mathlib.Combinatorics.Hall.Finite",
@@ -22256,6 +24265,14 @@
    "line": 220,
    "end": 229,
    "start": 217,
+   "kind": "theorem"
+  },
+  "Finset.map_affineCombination": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Combination.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Combination",
+   "line": 566,
+   "end": 575,
+   "start": 565,
    "kind": "theorem"
   },
   "Finset.mem_shadow_iterate_iff_exists_sdiff": {
@@ -31915,6 +33932,54 @@
    "start": 573,
    "kind": "theorem"
   },
+  "HurwitzZeta.evenKernel_functional_equation": {
+   "file": "Mathlib/NumberTheory/LSeries/HurwitzZetaEven.lean",
+   "module": "Mathlib.NumberTheory.LSeries.HurwitzZetaEven",
+   "line": 135,
+   "end": 156,
+   "start": 135,
+   "kind": "lemma"
+  },
+  "HurwitzZeta.hasSum_int_cosKernel": {
+   "file": "Mathlib/NumberTheory/LSeries/HurwitzZetaEven.lean",
+   "module": "Mathlib.NumberTheory.LSeries.HurwitzZetaEven",
+   "line": 175,
+   "end": 183,
+   "start": 175,
+   "kind": "lemma"
+  },
+  "HurwitzZeta.hasSum_int_evenKernel": {
+   "file": "Mathlib/NumberTheory/LSeries/HurwitzZetaEven.lean",
+   "module": "Mathlib.NumberTheory.LSeries.HurwitzZetaEven",
+   "line": 166,
+   "end": 173,
+   "start": 166,
+   "kind": "lemma"
+  },
+  "HurwitzZeta.hasSum_int_oddKernel": {
+   "file": "Mathlib/NumberTheory/LSeries/HurwitzZetaOdd.lean",
+   "module": "Mathlib.NumberTheory.LSeries.HurwitzZetaOdd",
+   "line": 211,
+   "end": 224,
+   "start": 211,
+   "kind": "lemma"
+  },
+  "HurwitzZeta.hasSum_int_sinKernel": {
+   "file": "Mathlib/NumberTheory/LSeries/HurwitzZetaOdd.lean",
+   "module": "Mathlib.NumberTheory.LSeries.HurwitzZetaOdd",
+   "line": 226,
+   "end": 240,
+   "start": 226,
+   "kind": "lemma"
+  },
+  "HurwitzZeta.oddKernel_functional_equation": {
+   "file": "Mathlib/NumberTheory/LSeries/HurwitzZetaOdd.lean",
+   "module": "Mathlib.NumberTheory.LSeries.HurwitzZetaOdd",
+   "line": 182,
+   "end": 201,
+   "start": 182,
+   "kind": "lemma"
+  },
   "Hypergraph": {
    "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
    "module": "Mathlib.Combinatorics.Hypergraph.Basic",
@@ -33356,6 +35421,113 @@
    "line": 191,
    "end": 204,
    "start": 188,
+   "kind": "theorem"
+  },
+  "InnerProductGeometry.angle": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Basic.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Unoriented.Basic",
+   "line": 44,
+   "end": 45,
+   "start": 40,
+   "kind": "def",
+   "wikidata": [
+    "Q11352"
+   ]
+  },
+  "InnerProductGeometry.angle_comm": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Basic.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Unoriented.Basic",
+   "line": 74,
+   "end": 76,
+   "start": 73,
+   "kind": "theorem"
+  },
+  "InnerProductGeometry.angle_eq_angle_add_angle_iff": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/TriangleInequality.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Unoriented.TriangleInequality",
+   "line": 232,
+   "end": 279,
+   "start": 230,
+   "kind": "theorem"
+  },
+  "InnerProductGeometry.angle_eq_pi_iff": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Basic.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Unoriented.Basic",
+   "line": 205,
+   "end": 207,
+   "start": 203,
+   "kind": "theorem"
+  },
+  "InnerProductGeometry.angle_eq_zero_iff": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Basic.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Unoriented.Basic",
+   "line": 198,
+   "end": 201,
+   "start": 196,
+   "kind": "theorem"
+  },
+  "InnerProductGeometry.angle_le_angle_add_angle": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/TriangleInequality.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Unoriented.TriangleInequality",
+   "line": 194,
+   "end": 203,
+   "start": 193,
+   "kind": "theorem"
+  },
+  "InnerProductGeometry.angle_neg_right": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Basic.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Unoriented.Basic",
+   "line": 97,
+   "end": 99,
+   "start": 96,
+   "kind": "theorem"
+  },
+  "InnerProductGeometry.angle_smul_left_of_pos": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Basic.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Unoriented.Basic",
+   "line": 148,
+   "end": 149,
+   "start": 146,
+   "kind": "theorem"
+  },
+  "InnerProductGeometry.angle_smul_right_of_pos": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Basic.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Unoriented.Basic",
+   "line": 141,
+   "end": 144,
+   "start": 139,
+   "kind": "theorem"
+  },
+  "InnerProductGeometry.angle_smul_smul": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Basic.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Unoriented.Basic",
+   "line": 52,
+   "end": 55,
+   "start": 52,
+   "kind": "theorem"
+  },
+  "InnerProductGeometry.cos_angle": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Basic.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Unoriented.Basic",
+   "line": 69,
+   "end": 71,
+   "start": 68,
+   "kind": "theorem"
+  },
+  "InnerProductGeometry.inner_eq_zero_iff_angle_eq_pi_div_two": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Basic.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Unoriented.Basic",
+   "line": 218,
+   "end": 219,
+   "start": 216,
+   "kind": "theorem"
+  },
+  "InnerProductGeometry.sin_angle_mul_norm_mul_norm": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Basic.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Unoriented.Basic",
+   "line": 171,
+   "end": 180,
+   "start": 169,
    "kind": "theorem"
   },
   "InnerProductSpace": {
@@ -42099,6 +44271,14 @@
    "start": 37,
    "kind": "def"
   },
+  "Isometry.affineIsometryOfStrictConvexSpace": {
+   "file": "Mathlib/Analysis/Convex/StrictConvexBetween.lean",
+   "module": "Mathlib.Analysis.Convex.StrictConvexBetween",
+   "line": 143,
+   "end": 152,
+   "start": 140,
+   "kind": "def"
+  },
   "Isometry.antilipschitzWith": {
    "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
    "module": "Mathlib.Topology.MetricSpace.Isometry",
@@ -42106,6 +44286,14 @@
    "end": 88,
    "start": 87,
    "kind": "theorem"
+  },
+  "Isometry.coe_affineIsometryOfStrictConvexSpace": {
+   "file": "Mathlib/Analysis/Convex/StrictConvexBetween.lean",
+   "module": "Mathlib.Analysis.Convex.StrictConvexBetween",
+   "line": 154,
+   "end": 155,
+   "start": 154,
+   "kind": "lemma"
   },
   "Isometry.comp": {
    "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
@@ -42438,12 +44626,52 @@
    "start": 83,
    "kind": "theorem"
   },
+  "LSeries": {
+   "file": "Mathlib/NumberTheory/LSeries/Basic.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Basic",
+   "line": 164,
+   "end": 165,
+   "start": 164,
+   "kind": "def"
+  },
+  "LSeries.abscissaOfAbsConv": {
+   "file": "Mathlib/NumberTheory/LSeries/Convergence.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Convergence",
+   "line": 32,
+   "end": 33,
+   "start": 29,
+   "kind": "def"
+  },
+  "LSeries.abscissaOfAbsConv_le_of_le_const_mul_rpow": {
+   "file": "Mathlib/NumberTheory/LSeries/Convergence.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Convergence",
+   "line": 89,
+   "end": 95,
+   "start": 87,
+   "kind": "lemma"
+  },
+  "LSeries.abscissaOfAbsConv_logPowMul": {
+   "file": "Mathlib/NumberTheory/LSeries/Deriv.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Deriv",
+   "line": 125,
+   "end": 130,
+   "start": 122,
+   "kind": "lemma"
+  },
   "LSeries.abscissaOfAbsConv_one": {
    "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
    "module": "Mathlib.NumberTheory.LSeries.Dirichlet",
    "line": 253,
    "end": 254,
    "start": 252,
+   "kind": "lemma"
+  },
+  "LSeries.eq_of_LSeries_eventually_eq": {
+   "file": "Mathlib/NumberTheory/LSeries/Injectivity.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Injectivity",
+   "line": 221,
+   "end": 230,
+   "start": 219,
    "kind": "lemma"
   },
   "LSeries.hasDerivAt_term": {
@@ -42454,6 +44682,86 @@
    "start": 45,
    "kind": "lemma"
   },
+  "LSeriesSummable": {
+   "file": "Mathlib/NumberTheory/LSeries/Basic.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Basic",
+   "line": 178,
+   "end": 179,
+   "start": 177,
+   "kind": "def"
+  },
+  "LSeriesSummable.abscissaOfAbsConv_le": {
+   "file": "Mathlib/NumberTheory/LSeries/Convergence.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Convergence",
+   "line": 60,
+   "end": 62,
+   "start": 60,
+   "kind": "lemma"
+  },
+  "LSeriesSummable.add": {
+   "file": "Mathlib/NumberTheory/LSeries/Linearity.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Linearity",
+   "line": 40,
+   "end": 43,
+   "start": 40,
+   "kind": "lemma"
+  },
+  "LSeriesSummable.convolution": {
+   "file": "Mathlib/NumberTheory/LSeries/Convolution.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Convolution",
+   "line": 164,
+   "end": 167,
+   "start": 162,
+   "kind": "lemma"
+  },
+  "LSeriesSummable.smul": {
+   "file": "Mathlib/NumberTheory/LSeries/Linearity.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Linearity",
+   "line": 120,
+   "end": 122,
+   "start": 120,
+   "kind": "lemma"
+  },
+  "LSeriesSummable_of_abscissaOfAbsConv_lt_re": {
+   "file": "Mathlib/NumberTheory/LSeries/Convergence.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Convergence",
+   "line": 48,
+   "end": 52,
+   "start": 48,
+   "kind": "lemma"
+  },
+  "LSeries_add": {
+   "file": "Mathlib/NumberTheory/LSeries/Linearity.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Linearity",
+   "line": 46,
+   "end": 48,
+   "start": 45,
+   "kind": "lemma"
+  },
+  "LSeries_analyticOnNhd": {
+   "file": "Mathlib/NumberTheory/LSeries/Deriv.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Deriv",
+   "line": 161,
+   "end": 163,
+   "start": 160,
+   "kind": "lemma"
+  },
+  "LSeries_convolution'": {
+   "file": "Mathlib/NumberTheory/LSeries/Convolution.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Convolution",
+   "line": 149,
+   "end": 152,
+   "start": 147,
+   "kind": "lemma"
+  },
+  "LSeries_delta": {
+   "file": "Mathlib/NumberTheory/LSeries/Basic.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Basic",
+   "line": 310,
+   "end": 312,
+   "start": 309,
+   "kind": "lemma"
+  },
   "LSeries_deriv": {
    "file": "Mathlib/NumberTheory/LSeries/Deriv.lean",
    "module": "Mathlib.NumberTheory.LSeries.Deriv",
@@ -42462,12 +44770,36 @@
    "start": 85,
    "kind": "lemma"
   },
+  "LSeries_eq_mul_integral": {
+   "file": "Mathlib/NumberTheory/LSeries/SumCoeff.lean",
+   "module": "Mathlib.NumberTheory.LSeries.SumCoeff",
+   "line": 150,
+   "end": 161,
+   "start": 147,
+   "kind": "theorem"
+  },
+  "LSeries_iteratedDeriv": {
+   "file": "Mathlib/NumberTheory/LSeries/Deriv.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Deriv",
+   "line": 137,
+   "end": 148,
+   "start": 135,
+   "kind": "lemma"
+  },
   "LSeries_one_eq_riemannZeta": {
    "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
    "module": "Mathlib.NumberTheory.LSeries.Dirichlet",
    "line": 312,
    "end": 313,
    "start": 310,
+   "kind": "lemma"
+  },
+  "LSeries_smul": {
+   "file": "Mathlib/NumberTheory/LSeries/Linearity.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Linearity",
+   "line": 133,
+   "end": 134,
+   "start": 132,
    "kind": "lemma"
   },
   "Language": {
@@ -44051,6 +46383,14 @@
    "end": 49,
    "start": 45,
    "kind": "structure"
+  },
+  "LinearIsometry.angle_map": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Basic.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Unoriented.Basic",
+   "line": 58,
+   "end": 61,
+   "start": 57,
+   "kind": "theorem"
   },
   "LinearIsometry.extend": {
    "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
@@ -54722,6 +57062,14 @@
    "start": 544,
    "kind": "lemma"
   },
+  "MonoidHom.domRestrict_surjective": {
+   "file": "Mathlib/GroupTheory/FiniteAbelian/Duality.lean",
+   "module": "Mathlib.GroupTheory.FiniteAbelian.Duality",
+   "line": 107,
+   "end": 119,
+   "start": 101,
+   "kind": "theorem"
+  },
   "MonoidHom.isOpenMap_of_sigmaCompact": {
    "file": "Mathlib/Topology/Algebra/Group/OpenMapping.lean",
    "module": "Mathlib.Topology.Algebra.Group.OpenMapping",
@@ -54809,6 +57157,14 @@
    "end": 567,
    "start": 564,
    "kind": "theorem"
+  },
+  "MonoidWithZeroHom": {
+   "file": "Mathlib/Algebra/GroupWithZero/Hom.lean",
+   "module": "Mathlib.Algebra.GroupWithZero.Hom",
+   "line": 73,
+   "end": 82,
+   "start": 64,
+   "kind": "structure"
   },
   "MonoidWithZeroHom.valueGroup": {
    "file": "Mathlib/Algebra/GroupWithZero/Range.lean",
@@ -55353,6 +57709,86 @@
    "line": 505,
    "end": 514,
    "start": 504,
+   "kind": "theorem"
+  },
+  "MulChar.IsQuadratic": {
+   "file": "Mathlib/NumberTheory/MulChar/Basic.lean",
+   "module": "Mathlib.NumberTheory.MulChar.Basic",
+   "line": 455,
+   "end": 456,
+   "start": 454,
+   "kind": "def"
+  },
+  "MulChar.apply_mem_rootsOfUnity": {
+   "file": "Mathlib/NumberTheory/MulChar/Lemmas.lean",
+   "module": "Mathlib.NumberTheory.MulChar.Lemmas",
+   "line": 65,
+   "end": 67,
+   "start": 64,
+   "kind": "lemma"
+  },
+  "MulChar.exists_mulChar_orderOf": {
+   "file": "Mathlib/NumberTheory/MulChar/Lemmas.lean",
+   "module": "Mathlib.NumberTheory.MulChar.Lemmas",
+   "line": 143,
+   "end": 163,
+   "start": 141,
+   "kind": "lemma"
+  },
+  "MulChar.isQuadratic_iff_sq_eq_one": {
+   "file": "Mathlib/NumberTheory/MulChar/Basic.lean",
+   "module": "Mathlib.NumberTheory.MulChar.Basic",
+   "line": 572,
+   "end": 584,
+   "start": 570,
+   "kind": "lemma"
+  },
+  "MulChar.map_nonunit": {
+   "file": "Mathlib/NumberTheory/MulChar/Basic.lean",
+   "module": "Mathlib.NumberTheory.MulChar.Basic",
+   "line": 130,
+   "end": 131,
+   "start": 130,
+   "kind": "theorem"
+  },
+  "MulChar.mulEquivToUnitHom": {
+   "file": "Mathlib/NumberTheory/MulChar/Basic.lean",
+   "module": "Mathlib.NumberTheory.MulChar.Basic",
+   "line": 382,
+   "end": 389,
+   "start": 379,
+   "kind": "def"
+  },
+  "MulChar.one_apply": {
+   "file": "Mathlib/NumberTheory/MulChar/Basic.lean",
+   "module": "Mathlib.NumberTheory.MulChar.Basic",
+   "line": 274,
+   "end": 274,
+   "start": 273,
+   "kind": "lemma"
+  },
+  "MulChar.star_eq_inv": {
+   "file": "Mathlib/NumberTheory/MulChar/Lemmas.lean",
+   "module": "Mathlib.NumberTheory.MulChar.Lemmas",
+   "line": 73,
+   "end": 77,
+   "start": 72,
+   "kind": "lemma"
+  },
+  "MulChar.sum_eq_zero_of_ne_one": {
+   "file": "Mathlib/NumberTheory/MulChar/Basic.lean",
+   "module": "Mathlib.NumberTheory.MulChar.Basic",
+   "line": 621,
+   "end": 624,
+   "start": 619,
+   "kind": "theorem"
+  },
+  "MulChar.sum_one_eq_card_units": {
+   "file": "Mathlib/NumberTheory/MulChar/Basic.lean",
+   "module": "Mathlib.NumberTheory.MulChar.Basic",
+   "line": 628,
+   "end": 641,
+   "start": 626,
    "kind": "theorem"
   },
   "MulDissociated": {
@@ -56690,6 +59126,14 @@
    "start": 153,
    "kind": "theorem"
   },
+  "Nat.forall_exists_prime_gt_and_zmodEq": {
+   "file": "Mathlib/NumberTheory/LSeries/PrimesInAP.lean",
+   "module": "Mathlib.NumberTheory.LSeries.PrimesInAP",
+   "line": 451,
+   "end": 458,
+   "start": 448,
+   "kind": "theorem"
+  },
   "Nat.hyperfilter_le_atTop": {
    "file": "Mathlib/Order/Filter/Ultrafilter/Basic.lean",
    "module": "Mathlib.Order.Filter.Ultrafilter.Basic",
@@ -56705,6 +59149,26 @@
    "end": 31,
    "start": 29,
    "kind": "theorem"
+  },
+  "Nat.infinite_setOfPred_prime_and_eq_mod": {
+   "file": "Mathlib/NumberTheory/LSeries/PrimesInAP.lean",
+   "module": "Mathlib.NumberTheory.LSeries.PrimesInAP",
+   "line": 431,
+   "end": 435,
+   "start": 428,
+   "kind": "theorem",
+   "lists": [
+    [
+     "100",
+     "48",
+     "Dirichlet’s Theorem"
+    ],
+    [
+     "1000",
+     "Q550402",
+     "Dirichlet's theorem on arithmetic progressions"
+    ]
+   ]
   },
   "Nat.isClosedEmbedding_coe_rat": {
    "file": "Mathlib/Topology/Instances/Rat.lean",
@@ -57555,6 +60019,14 @@
    "start": 280,
    "kind": "class"
   },
+  "NormedAddTorsor": {
+   "file": "Mathlib/Analysis/Normed/Group/AddTorsor.lean",
+   "module": "Mathlib.Analysis.Normed.Group.AddTorsor",
+   "line": 40,
+   "end": 42,
+   "start": 34,
+   "kind": "class"
+  },
   "NormedAlgebra": {
    "file": "Mathlib/Analysis/Normed/Module/Basic.lean",
    "module": "Mathlib.Analysis.Normed.Module.Basic",
@@ -58097,6 +60569,14 @@
    "end": 444,
    "start": 443,
    "kind": "theorem"
+  },
+  "NumberField.Set.HasDirichletDensity": {
+   "file": "Mathlib/NumberTheory/NumberField/DirichletDensity.lean",
+   "module": "Mathlib.NumberTheory.NumberField.DirichletDensity",
+   "line": 81,
+   "end": 83,
+   "start": 74,
+   "kind": "def"
   },
   "NumberField.Units.abs_det_eq_abs_det": {
    "file": "Mathlib/NumberTheory/NumberField/Units/Regulator.lean",
@@ -63359,6 +65839,14 @@
    "line": 486,
    "end": 488,
    "start": 486,
+   "kind": "theorem"
+  },
+  "OrthonormalBasis.sum_repr_symm": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 490,
+   "end": 491,
+   "start": 490,
    "kind": "theorem"
   },
   "OrthonormalBasis.sum_sq_norm_inner_right": {
@@ -69818,6 +72306,14 @@
    "start": 1181,
    "kind": "theorem"
   },
+  "Real.bijOn_cos": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+   "line": 632,
+   "end": 633,
+   "start": 632,
+   "kind": "theorem"
+  },
   "Real.closedBall_eq_Icc": {
    "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
    "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
@@ -69834,12 +72330,36 @@
    "start": 220,
    "kind": "theorem"
   },
+  "Real.cos_add": {
+   "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
+   "module": "Mathlib.Analysis.Complex.Trigonometric",
+   "line": 646,
+   "end": 647,
+   "start": 646,
+   "kind": "theorem"
+  },
+  "Real.cos_neg": {
+   "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
+   "module": "Mathlib.Analysis.Complex.Trigonometric",
+   "line": 640,
+   "end": 640,
+   "start": 639,
+   "kind": "theorem"
+  },
   "Real.cos_pi_div_two": {
    "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
    "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
    "line": 135,
    "end": 137,
    "start": 134,
+   "kind": "theorem"
+  },
+  "Real.cos_pi_sub": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+   "line": 336,
+   "end": 337,
+   "start": 335,
    "kind": "theorem"
   },
   "Real.cos_pos_of_mem_Ioo": {
@@ -70281,12 +72801,44 @@
    "start": 60,
    "kind": "theorem"
   },
+  "Real.sin_add": {
+   "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
+   "module": "Mathlib.Analysis.Complex.Trigonometric",
+   "line": 633,
+   "end": 634,
+   "start": 633,
+   "kind": "theorem"
+  },
+  "Real.sin_eq_sqrt_one_sub_cos_sq": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+   "line": 493,
+   "end": 495,
+   "start": 493,
+   "kind": "theorem"
+  },
+  "Real.sin_neg": {
+   "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
+   "module": "Mathlib.Analysis.Complex.Trigonometric",
+   "line": 631,
+   "end": 631,
+   "start": 630,
+   "kind": "theorem"
+  },
   "Real.sin_pi": {
    "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
    "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
    "line": 217,
    "end": 218,
    "start": 216,
+   "kind": "theorem"
+  },
+  "Real.sin_pi_sub": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+   "line": 253,
+   "end": 254,
+   "start": 252,
    "kind": "theorem"
   },
   "Real.sin_pos_of_pos_of_lt_pi": {
@@ -70305,6 +72857,14 @@
    "start": 703,
    "kind": "theorem"
   },
+  "Real.sin_sub_sin": {
+   "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
+   "module": "Mathlib.Analysis.Complex.Trigonometric",
+   "line": 658,
+   "end": 659,
+   "start": 658,
+   "kind": "theorem"
+  },
   "Real.smoothTransition": {
    "file": "Mathlib/Analysis/SpecialFunctions/SmoothTransition.lean",
    "module": "Mathlib.Analysis.SpecialFunctions.SmoothTransition",
@@ -70319,6 +72879,14 @@
    "line": 206,
    "end": 209,
    "start": 205,
+   "kind": "theorem"
+  },
+  "Real.strictAntiOn_cos": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+   "line": 592,
+   "end": 593,
+   "start": 592,
    "kind": "theorem"
   },
   "Real.strictConcaveOn_rpow": {
@@ -70351,6 +72919,14 @@
    "line": 260,
    "end": 277,
    "start": 259,
+   "kind": "theorem"
+  },
+  "Real.tsum_exp_neg_mul_int_sq": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gaussian/PoissonSummation.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gaussian.PoissonSummation",
+   "line": 123,
+   "end": 128,
+   "start": 123,
    "kind": "theorem"
   },
   "Real.volume_Icc": {
@@ -72021,6 +74597,14 @@
    "line": 65,
    "end": 66,
    "start": 60,
+   "kind": "def"
+  },
+  "Sbtw": {
+   "file": "Mathlib/Analysis/Convex/Between.lean",
+   "module": "Mathlib.Analysis.Convex.Between",
+   "line": 139,
+   "end": 140,
+   "start": 138,
    "kind": "def"
   },
   "SchwartzMap": {
@@ -73861,6 +76445,14 @@
    "end": 44,
    "start": 41,
    "kind": "def"
+  },
+  "Similar.angle_eq_all": {
+   "file": "Mathlib/Geometry/Euclidean/Similarity.lean",
+   "module": "Mathlib.Geometry.Euclidean.Similarity",
+   "line": 142,
+   "end": 144,
+   "start": 141,
+   "kind": "theorem"
   },
   "Similar.comp_left": {
    "file": "Mathlib/Topology/MetricSpace/Similarity.lean",
@@ -79270,6 +81862,14 @@
    "end": 293,
    "start": 275,
    "kind": "instance"
+  },
+  "Summable.norm_lt_one": {
+   "file": "Mathlib/NumberTheory/EulerProduct/Basic.lean",
+   "module": "Mathlib.NumberTheory.EulerProduct.Basic",
+   "line": 52,
+   "end": 57,
+   "start": 50,
+   "kind": "lemma"
   },
   "Summable.of_norm": {
    "file": "Mathlib/Analysis/Normed/Group/InfiniteSum.lean",
@@ -88738,6 +91338,14 @@
    "start": 35,
    "kind": "class"
   },
+  "Wbtw": {
+   "file": "Mathlib/Analysis/Convex/Between.lean",
+   "module": "Mathlib.Analysis.Convex.Between",
+   "line": 135,
+   "end": 136,
+   "start": 134,
+   "kind": "def"
+  },
   "WeakBilin": {
    "file": "Mathlib/Topology/Algebra/Module/Spaces/WeakBilin.lean",
    "module": "Mathlib.Topology.Algebra.Module.Spaces.WeakBilin",
@@ -90735,6 +93343,22 @@
    "start": 88,
    "kind": "theorem"
   },
+  "ZMod.stdAddChar": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Complex/CircleAddChar.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar",
+   "line": 83,
+   "end": 83,
+   "start": 82,
+   "kind": "def"
+  },
+  "ZMod.stdAddChar_coe": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Complex/CircleAddChar.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar",
+   "line": 86,
+   "end": 87,
+   "start": 86,
+   "kind": "lemma"
+  },
   "ZMod.toAddCircle": {
    "file": "Mathlib/Topology/Instances/AddCircle/Real.lean",
    "module": "Mathlib.Topology.Instances.AddCircle.Real",
@@ -90750,6 +93374,14 @@
    "end": 90,
    "start": 85,
    "kind": "lemma"
+  },
+  "ZMod.unitsMap_surjective": {
+   "file": "Mathlib/Data/ZMod/Units.lean",
+   "module": "Mathlib.Data.ZMod.Units",
+   "line": 50,
+   "end": 75,
+   "start": 50,
+   "kind": "theorem"
   },
   "ZMod.wilsons_lemma": {
    "file": "Mathlib/NumberTheory/Wilson.lean",
@@ -90771,12 +93403,68 @@
     ]
    ]
   },
+  "ZMod.χ₄": {
+   "file": "Mathlib/NumberTheory/LegendreSymbol/ZModChar.lean",
+   "module": "Mathlib.NumberTheory.LegendreSymbol.ZModChar",
+   "line": 43,
+   "end": 51,
+   "start": 40,
+   "kind": "def"
+  },
   "ZMod.χ₄_eq_neg_one_pow": {
    "file": "Mathlib/NumberTheory/LegendreSymbol/ZModChar.lean",
    "module": "Mathlib.NumberTheory.LegendreSymbol.ZModChar",
    "line": 78,
    "end": 86,
    "start": 77,
+   "kind": "theorem"
+  },
+  "ZMod.χ₄_int_eq_if_mod_four": {
+   "file": "Mathlib/NumberTheory/LegendreSymbol/ZModChar.lean",
+   "module": "Mathlib.NumberTheory.LegendreSymbol.ZModChar",
+   "line": 66,
+   "end": 71,
+   "start": 65,
+   "kind": "theorem"
+  },
+  "ZMod.χ₈": {
+   "file": "Mathlib/NumberTheory/LegendreSymbol/ZModChar.lean",
+   "module": "Mathlib.NumberTheory.LegendreSymbol.ZModChar",
+   "line": 119,
+   "end": 127,
+   "start": 116,
+   "kind": "def"
+  },
+  "ZMod.χ₈'": {
+   "file": "Mathlib/NumberTheory/LegendreSymbol/ZModChar.lean",
+   "module": "Mathlib.NumberTheory.LegendreSymbol.ZModChar",
+   "line": 158,
+   "end": 166,
+   "start": 155,
+   "kind": "def"
+  },
+  "ZMod.χ₈'_eq_χ₄_mul_χ₈": {
+   "file": "Mathlib/NumberTheory/LegendreSymbol/ZModChar.lean",
+   "module": "Mathlib.NumberTheory.LegendreSymbol.ZModChar",
+   "line": 187,
+   "end": 188,
+   "start": 186,
+   "kind": "theorem"
+  },
+  "ZMod.χ₈'_int_eq_if_mod_eight": {
+   "file": "Mathlib/NumberTheory/LegendreSymbol/ZModChar.lean",
+   "module": "Mathlib.NumberTheory.LegendreSymbol.ZModChar",
+   "line": 174,
+   "end": 180,
+   "start": 173,
+   "kind": "theorem"
+  },
+  "ZMod.χ₈_int_eq_if_mod_eight": {
+   "file": "Mathlib/NumberTheory/LegendreSymbol/ZModChar.lean",
+   "module": "Mathlib.NumberTheory.LegendreSymbol.ZModChar",
+   "line": 143,
+   "end": 149,
+   "start": 142,
    "kind": "theorem"
   },
   "ZMod.χ₈_nat_eq_if_mod_eight": {
@@ -91073,6 +93761,62 @@
    "line": 706,
    "end": 720,
    "start": 704,
+   "kind": "theorem"
+  },
+  "affineCombination_mem_affineSpan": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Combination.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Combination",
+   "line": 729,
+   "end": 748,
+   "start": 726,
+   "kind": "theorem"
+  },
+  "affineIndependent_iff_eq_of_fintype_affineCombination_eq": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Independent",
+   "line": 265,
+   "end": 279,
+   "start": 263,
+   "kind": "theorem"
+  },
+  "affineIndependent_iff_linearIndependent_vsub": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Independent",
+   "line": 135,
+   "end": 179,
+   "start": 133,
+   "kind": "theorem"
+  },
+  "affineIndependent_iff_not_collinear": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional",
+   "line": 622,
+   "end": 625,
+   "start": 620,
+   "kind": "theorem"
+  },
+  "affineSegment": {
+   "file": "Mathlib/Analysis/Convex/Between.lean",
+   "module": "Mathlib.Analysis.Convex.Between",
+   "line": 43,
+   "end": 45,
+   "start": 39,
+   "kind": "def"
+  },
+  "affineSpan": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs",
+   "line": 537,
+   "end": 542,
+   "start": 535,
+   "kind": "def"
+  },
+  "affineSpan_le": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs",
+   "line": 711,
+   "end": 713,
+   "start": 711,
    "kind": "theorem"
   },
   "aleph0_le_rank_of_isEmpty_oreSet": {
@@ -92930,6 +95674,22 @@
    "start": 103,
    "kind": "instance"
   },
+  "completedRiemannZeta_eq": {
+   "file": "Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
+   "module": "Mathlib.NumberTheory.LSeries.RiemannZeta",
+   "line": 85,
+   "end": 87,
+   "start": 85,
+   "kind": "lemma"
+  },
+  "completedRiemannZeta_one_sub": {
+   "file": "Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
+   "module": "Mathlib.NumberTheory.LSeries.RiemannZeta",
+   "line": 106,
+   "end": 108,
+   "start": 104,
+   "kind": "theorem"
+  },
   "completelyNormalSpace_iff_forall_isOpen_normalSpace": {
    "file": "Mathlib/Topology/Separation/Regular.lean",
    "module": "Mathlib.Topology.Separation.Regular",
@@ -94449,6 +97209,14 @@
    "start": 138,
    "kind": "theorem"
   },
+  "differentiable_completedZeta₀": {
+   "file": "Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
+   "module": "Mathlib.NumberTheory.LSeries.RiemannZeta",
+   "line": 90,
+   "end": 91,
+   "start": 89,
+   "kind": "theorem"
+  },
   "discreteTopology_bot": {
    "file": "Mathlib/Topology/Order.lean",
    "module": "Mathlib.Topology.Order",
@@ -94537,12 +97305,28 @@
    "start": 513,
    "kind": "lemma"
   },
+  "dist_add_dist_eq_iff": {
+   "file": "Mathlib/Analysis/Convex/StrictConvexBetween.lean",
+   "module": "Mathlib.Analysis.Convex.StrictConvexBetween",
+   "line": 94,
+   "end": 102,
+   "start": 92,
+   "kind": "lemma"
+  },
   "dist_dist_dist_le": {
    "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
    "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
    "line": 1241,
    "end": 1243,
    "start": 1241,
+   "kind": "theorem"
+  },
+  "dist_eq_norm_vsub": {
+   "file": "Mathlib/Analysis/Normed/Group/AddTorsor.lean",
+   "module": "Mathlib.Analysis.Normed.Group.AddTorsor",
+   "line": 79,
+   "end": 80,
+   "start": 76,
    "kind": "theorem"
   },
   "dist_le_range_sum_dist": {
@@ -94561,6 +97345,22 @@
    "start": 53,
    "kind": "theorem"
   },
+  "dist_left_midpoint": {
+   "file": "Mathlib/Analysis/Normed/Affine/AddTorsor.lean",
+   "module": "Mathlib.Analysis.Normed.Affine.AddTorsor",
+   "line": 205,
+   "end": 206,
+   "start": 204,
+   "kind": "theorem"
+  },
+  "dist_midpoint_right": {
+   "file": "Mathlib/Analysis/Normed/Affine/AddTorsor.lean",
+   "module": "Mathlib.Analysis.Normed.Affine.AddTorsor",
+   "line": 227,
+   "end": 229,
+   "start": 226,
+   "kind": "theorem"
+  },
   "dist_pi_def": {
    "file": "Mathlib/Topology/MetricSpace/Pseudo/Pi.lean",
    "module": "Mathlib.Topology.MetricSpace.Pseudo.Pi",
@@ -94568,6 +97368,14 @@
    "end": 55,
    "start": 55,
    "kind": "lemma"
+  },
+  "dist_vadd_cancel_left": {
+   "file": "Mathlib/Analysis/Normed/Group/AddTorsor.lean",
+   "module": "Mathlib.Analysis.Normed.Group.AddTorsor",
+   "line": 101,
+   "end": 102,
+   "start": 101,
+   "kind": "theorem"
   },
   "domain_mvt": {
    "file": "Mathlib/Analysis/Calculus/Deriv/MeanValue.lean",
@@ -94625,6 +97433,14 @@
    "start": 410,
    "kind": "theorem"
   },
+  "eq_affineCombination_of_mem_affineSpan_of_fintype": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Combination.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Combination",
+   "line": 838,
+   "end": 846,
+   "start": 838,
+   "kind": "theorem"
+  },
   "eq_borel_upgradeStandardBorel": {
    "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
    "module": "Mathlib.MeasureTheory.Constructions.Polish.Basic",
@@ -94663,6 +97479,14 @@
    "line": 388,
    "end": 391,
    "start": 388,
+   "kind": "lemma"
+  },
+  "eq_midpoint_of_dist_eq_half": {
+   "file": "Mathlib/Analysis/Convex/StrictConvexBetween.lean",
+   "module": "Mathlib.Analysis.Convex.StrictConvexBetween",
+   "line": 132,
+   "end": 136,
+   "start": 132,
    "kind": "lemma"
   },
   "eq_of_tendsto_nhds": {
@@ -95887,6 +98711,46 @@
    "start": 265,
    "kind": "theorem"
   },
+  "gaussSum": {
+   "file": "Mathlib/NumberTheory/GaussSum.lean",
+   "module": "Mathlib.NumberTheory.GaussSum",
+   "line": 72,
+   "end": 73,
+   "start": 71,
+   "kind": "def"
+  },
+  "gaussSum_inv_eq_conj": {
+   "file": "Mathlib/NumberTheory/GaussSum.lean",
+   "module": "Mathlib.NumberTheory.GaussSum",
+   "line": 103,
+   "end": 106,
+   "start": 102,
+   "kind": "lemma"
+  },
+  "gaussSum_mulShift_eq": {
+   "file": "Mathlib/NumberTheory/GaussSum.lean",
+   "module": "Mathlib.NumberTheory.GaussSum",
+   "line": 83,
+   "end": 86,
+   "start": 82,
+   "kind": "theorem"
+  },
+  "gaussSum_mulShift_of_isPrimitive": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/GaussSum.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.GaussSum",
+   "line": 59,
+   "end": 65,
+   "start": 57,
+   "kind": "lemma"
+  },
+  "gaussSum_sq": {
+   "file": "Mathlib/NumberTheory/GaussSum.lean",
+   "module": "Mathlib.NumberTheory.GaussSum",
+   "line": 234,
+   "end": 240,
+   "start": 232,
+   "kind": "theorem"
+  },
   "gc_inf_himp": {
    "file": "Mathlib/Order/Heyting/Basic.lean",
    "module": "Mathlib.Order.Heyting.Basic",
@@ -96700,6 +99564,26 @@
    "end": 506,
    "start": 498,
    "kind": "theorem"
+  },
+  "hasSum_zeta_two": {
+   "file": "Mathlib/NumberTheory/ZetaValues.lean",
+   "module": "Mathlib.NumberTheory.ZetaValues",
+   "line": 453,
+   "end": 456,
+   "start": 453,
+   "kind": "theorem",
+   "lists": [
+    [
+     "100",
+     "14",
+     "Euler’s Summation of 1 + (1/2)^2 + (1/3)^2 + …."
+    ],
+    [
+     "1000",
+     "Q810431",
+     "Basel problem"
+    ]
+   ]
   },
   "hensels_lemma": {
    "file": "Mathlib/NumberTheory/Padics/Hensel.lean",
@@ -99827,6 +102711,38 @@
    "start": 804,
    "kind": "def"
   },
+  "jacobiSum": {
+   "file": "Mathlib/NumberTheory/JacobiSum/Basic.lean",
+   "module": "Mathlib.NumberTheory.JacobiSum.Basic",
+   "line": 48,
+   "end": 49,
+   "start": 47,
+   "kind": "def"
+  },
+  "jacobiSum_mem_algebraAdjoin_of_pow_eq_one": {
+   "file": "Mathlib/NumberTheory/JacobiSum/Basic.lean",
+   "module": "Mathlib.NumberTheory.JacobiSum.Basic",
+   "line": 279,
+   "end": 284,
+   "start": 276,
+   "kind": "lemma"
+  },
+  "jacobiSum_mul_nontrivial": {
+   "file": "Mathlib/NumberTheory/JacobiSum/Basic.lean",
+   "module": "Mathlib.NumberTheory.JacobiSum.Basic",
+   "line": 166,
+   "end": 184,
+   "start": 164,
+   "kind": "theorem"
+  },
+  "jacobiSum_nontrivial_inv": {
+   "file": "Mathlib/NumberTheory/JacobiSum/Basic.lean",
+   "module": "Mathlib.NumberTheory.JacobiSum.Basic",
+   "line": 140,
+   "end": 162,
+   "start": 138,
+   "kind": "theorem"
+  },
   "jacobiSym": {
    "file": "Mathlib/NumberTheory/LegendreSymbol/JacobiSymbol.lean",
    "module": "Mathlib.NumberTheory.LegendreSymbol.JacobiSymbol",
@@ -99873,6 +102789,14 @@
    "line": 116,
    "end": 119,
    "start": 114,
+   "kind": "theorem"
+  },
+  "jacobiSym.mod_left": {
+   "file": "Mathlib/NumberTheory/LegendreSymbol/JacobiSymbol.lean",
+   "module": "Mathlib.NumberTheory.LegendreSymbol.JacobiSymbol",
+   "line": 216,
+   "end": 221,
+   "start": 215,
    "kind": "theorem"
   },
   "jacobiSym.mod_left'": {
@@ -101345,6 +104269,14 @@
    "start": 571,
    "kind": "def"
   },
+  "metricSpaceOfNormedAddCommGroupOfAddTorsor": {
+   "file": "Mathlib/Analysis/Normed/Group/AddTorsor.lean",
+   "module": "Mathlib.Analysis.Normed.Group.AddTorsor",
+   "line": 220,
+   "end": 228,
+   "start": 217,
+   "kind": "def"
+  },
   "metricSpacePi": {
    "file": "Mathlib/Topology/MetricSpace/Basic.lean",
    "module": "Mathlib.Topology.MetricSpace.Basic",
@@ -101424,6 +104356,14 @@
    "end": 367,
    "start": 363,
    "kind": "theorem"
+  },
+  "midpoint": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Midpoint",
+   "line": 48,
+   "end": 49,
+   "start": 47,
+   "kind": "def"
   },
   "minimalPrimes": {
    "file": "Mathlib/RingTheory/Ideal/MinimalPrime/Basic.lean",
@@ -101578,6 +104518,22 @@
      "Dimension theorem for vector spaces"
     ]
    ]
+  },
+  "monoidHomOfForallMemZpowers": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.Cyclic",
+   "line": 793,
+   "end": 802,
+   "start": 793,
+   "kind": "def"
+  },
+  "monoidHomOfForallMemZpowers_apply_gen": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.Cyclic",
+   "line": 805,
+   "end": 812,
+   "start": 804,
+   "kind": "lemma"
   },
   "monotoneOn_of_deriv_nonneg": {
    "file": "Mathlib/Analysis/Calculus/Deriv/MeanValue.lean",
@@ -102903,6 +105859,22 @@
    "start": 118,
    "kind": "def"
   },
+  "quadraticChar_isQuadratic": {
+   "file": "Mathlib/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean",
+   "module": "Mathlib.NumberTheory.LegendreSymbol.QuadraticChar.Basic",
+   "line": 199,
+   "end": 203,
+   "start": 198,
+   "kind": "theorem"
+  },
+  "quadraticChar_ne_one": {
+   "file": "Mathlib/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean",
+   "module": "Mathlib.NumberTheory.LegendreSymbol.QuadraticChar.Basic",
+   "line": 207,
+   "end": 210,
+   "start": 205,
+   "kind": "theorem"
+  },
   "quadraticChar_sum_zero": {
    "file": "Mathlib/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean",
    "module": "Mathlib.NumberTheory.LegendreSymbol.QuadraticChar.Basic",
@@ -103055,6 +106027,14 @@
    "start": 540,
    "kind": "theorem"
   },
+  "real_inner_eq_norm_mul_self_add_norm_mul_self_sub_norm_sub_mul_self_div_two": {
+   "file": "Mathlib/Analysis/InnerProductSpace/Basic.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.Basic",
+   "line": 568,
+   "end": 571,
+   "start": 567,
+   "kind": "theorem"
+  },
   "recursiveIn_empty_iff": {
    "file": "Mathlib/Computability/RecursiveIn.lean",
    "module": "Mathlib.Computability.RecursiveIn",
@@ -103184,6 +106164,89 @@
    "line": 197,
    "end": 200,
    "start": 195,
+   "kind": "theorem"
+  },
+  "riemannZeta": {
+   "file": "Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
+   "module": "Mathlib.NumberTheory.LSeries.RiemannZeta",
+   "line": 121,
+   "end": 121,
+   "start": 119,
+   "kind": "def",
+   "wikidata": [
+    "Q187235"
+   ]
+  },
+  "riemannZeta_def_of_ne_zero": {
+   "file": "Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
+   "module": "Mathlib.NumberTheory.LSeries.RiemannZeta",
+   "line": 154,
+   "end": 156,
+   "start": 154,
+   "kind": "lemma"
+  },
+  "riemannZeta_eq_zero_iff_of_re_nonpos": {
+   "file": "Mathlib/NumberTheory/LSeries/Nonvanishing.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Nonvanishing",
+   "line": 483,
+   "end": 489,
+   "start": 482,
+   "kind": "theorem"
+  },
+  "riemannZeta_eulerProduct_hasProd": {
+   "file": "Mathlib/NumberTheory/EulerProduct/DirichletLSeries.lean",
+   "module": "Mathlib.NumberTheory.EulerProduct.DirichletLSeries",
+   "line": 87,
+   "end": 90,
+   "start": 85,
+   "kind": "theorem"
+  },
+  "riemannZeta_ne_zero_of_one_le_re": {
+   "file": "Mathlib/NumberTheory/LSeries/Nonvanishing.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Nonvanishing",
+   "line": 417,
+   "end": 421,
+   "start": 415,
+   "kind": "lemma"
+  },
+  "riemannZeta_ne_zero_of_one_lt_re": {
+   "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Dirichlet",
+   "line": 331,
+   "end": 332,
+   "start": 330,
+   "kind": "lemma"
+  },
+  "riemannZeta_one_sub": {
+   "file": "Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
+   "module": "Mathlib.NumberTheory.LSeries.RiemannZeta",
+   "line": 178,
+   "end": 180,
+   "start": 176,
+   "kind": "theorem"
+  },
+  "riemannZeta_residue_one": {
+   "file": "Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
+   "module": "Mathlib.NumberTheory.LSeries.RiemannZeta",
+   "line": 243,
+   "end": 244,
+   "start": 242,
+   "kind": "lemma"
+  },
+  "riemannZeta_two": {
+   "file": "Mathlib/NumberTheory/LSeries/HurwitzZetaValues.lean",
+   "module": "Mathlib.NumberTheory.LSeries.HurwitzZetaValues",
+   "line": 224,
+   "end": 228,
+   "start": 224,
+   "kind": "theorem"
+  },
+  "riemannZeta_zero": {
+   "file": "Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
+   "module": "Mathlib.NumberTheory.LSeries.RiemannZeta",
+   "line": 151,
+   "end": 152,
+   "start": 150,
    "kind": "theorem"
   },
   "riesz_lemma": {
@@ -104401,6 +107464,14 @@
    "start": 126,
    "kind": "theorem"
   },
+  "sum_hom_units": {
+   "file": "Mathlib/RingTheory/IntegralDomain.lean",
+   "module": "Mathlib.RingTheory.IntegralDomain",
+   "line": 226,
+   "end": 231,
+   "start": 223,
+   "kind": "theorem"
+  },
   "summable_iff_vanishing_norm": {
    "file": "Mathlib/Analysis/Normed/Group/InfiniteSum.lean",
    "module": "Mathlib.Analysis.Normed.Group.InfiniteSum",
@@ -104989,6 +108060,14 @@
      "Bolzano–Weierstrass theorem"
     ]
    ]
+  },
+  "tendsto_sum_mul_atTop_nhds_one_sub_integral₀": {
+   "file": "Mathlib/NumberTheory/AbelSummation.lean",
+   "module": "Mathlib.NumberTheory.AbelSummation",
+   "line": 300,
+   "end": 320,
+   "start": 300,
+   "kind": "theorem"
   },
   "thickenedIndicator": {
    "file": "Mathlib/Topology/MetricSpace/ThickenedIndicator.lean",
@@ -105807,6 +108886,14 @@
    "line": 215,
    "end": 220,
    "start": 213,
+   "kind": "theorem"
+  },
+  "zeta_eq_tsum_one_div_nat_cpow": {
+   "file": "Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
+   "module": "Mathlib.NumberTheory.LSeries.RiemannZeta",
+   "line": 208,
+   "end": 211,
+   "start": 205,
    "kind": "theorem"
   },
   "zorn_le_nonempty": {
