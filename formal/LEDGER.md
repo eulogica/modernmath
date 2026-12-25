@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 10867 | 1483 | 0 | 12350 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 10867 | 1515 | 0 | 12382 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -11030,6 +11030,26 @@ group.
 | `Bundle.ContMDiffRiemannianMetric.leviCivitaConnection_rescale_apply` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita/Conformal.lean`, line 264 | `prop:conformal-levi-civita-connection` | Tau Ceti |  |
 | `Bundle.ContMDiffRiemannianMetric.rescale` | Tau Ceti | def | `TauCeti/Geometry/Manifold/VectorBundle/Riemannian/Conformal.lean`, line 89 | `def:riemannian-metric-open-set` | Tau Ceti |  |
 | `Bundle.ContMDiffRiemannianMetric.rescale_inner` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/VectorBundle/Riemannian/Conformal.lean`, line 113 | `def:riemannian-metric-open-set` | Tau Ceti |  |
+| `Cardinal.PartitionRel` | Tau Ceti | def | `TauCeti/SetTheory/Cardinal/Partition/Basic.lean`, line 212 | `def:partition-relation` | Tau Ceti |  |
+| `Cardinal.PartitionRel.exists_subset_isHomogeneousOn` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Partition/Basic.lean`, line 244 | `prop:partition-relation-basic` | Tau Ceti |  |
+| `Cardinal.PartitionRel.mono` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Partition/Basic.lean`, line 226 | `prop:partition-relation-basic` | Tau Ceti |  |
+| `Cardinal.erdos_rado` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Partition/ErdosRado.lean`, line 101 | `thm:erdos-rado` | Tau Ceti |  |
+| `Cardinal.erdos_rado_beth` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Partition/ErdosRado.lean`, line 127 | `cor:erdos-rado-beth` | Tau Ceti |  |
+| `Cardinal.erdos_rado_beth_add_one` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Partition/ErdosRado.lean`, line 133 | `cor:erdos-rado-beth` | Tau Ceti |  |
+| `Cardinal.iteratedTwoPow` | Tau Ceti | def | `TauCeti/SetTheory/Cardinal/Beth.lean`, line 65 | `def:iterated-powers-of-two` | Tau Ceti |  |
+| `Cardinal.iteratedTwoPow_beth` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Beth.lean`, line 85 | `prop:iterated-powers-of-two` | Tau Ceti |  |
+| `Cardinal.iteratedTwoPow_succ` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Beth.lean`, line 74 | `def:iterated-powers-of-two` | Tau Ceti |  |
+| `Cardinal.iteratedTwoPow_zero` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Beth.lean`, line 70 | `def:iterated-powers-of-two` | Tau Ceti |  |
+| `Cardinal.le_iteratedTwoPow` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Beth.lean`, line 79 | `prop:iterated-powers-of-two` | Tau Ceti |  |
+| `Cardinal.partitionRel_beth_add` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Partition/ErdosRado.lean`, line 141 | `cor:erdos-rado-beth` | Tau Ceti |  |
+| `Cardinal.partitionRel_def` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Partition/Basic.lean`, line 218 | `def:partition-relation` | Tau Ceti |  |
+| `Cardinal.partitionRel_iff_of_mk_eq` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Partition/Basic.lean`, line 295 | `prop:partition-relation-basic` | Tau Ceti |  |
+| `Cardinal.partitionRel_iff_powersetCard` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Partition/Basic.lean`, line 261 | `def:partition-relation` | Tau Ceti |  |
+| `Cardinal.partitionRel_one_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Partition/Basic.lean`, line 310 | `prop:partition-relation-pigeonhole` | Tau Ceti |  |
+| `Cardinal.partitionRel_one_of_isRegular` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Partition/Pigeonhole.lean`, line 68 | `prop:partition-relation-pigeonhole` | Tau Ceti |  |
+| `Cardinal.partitionRel_one_of_lt_cof` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Partition/Pigeonhole.lean`, line 58 | `prop:partition-relation-pigeonhole` | Tau Ceti |  |
+| `Cardinal.partitionRel_succ_one` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Partition/Pigeonhole.lean`, line 75 | `prop:partition-relation-pigeonhole` | Tau Ceti |  |
+| `Cardinal.partitionRel_zero` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Partition/Basic.lean`, line 237 | `prop:partition-relation-basic` | Tau Ceti |  |
 | `ChainComplex.projective_cycles_of_projective_homology` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/Split.lean`, line 452 | `cor:acyclic-projective-contractible` | Tau Ceti |  |
 | `CochainComplex.quasiIso_iff_acyclic_mappingCone` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/HomotopyCategory/MappingCone.lean`, line 597 | `prop:mapping-cone` | Tau Ceti |  |
 | `ContDiffOn.hasWeakFDerivOn_fderiv` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Basic.lean`, line 990 | `prop:weak-derivative-properties` | Tau Ceti |  |
@@ -11441,7 +11461,12 @@ group.
 | `TauCeti.IsDeltaSystem.insert` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 120 | `prop:delta-system-basic` | Tau Ceti |  |
 | `TauCeti.IsDeltaSystem.mono` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 99 | `prop:delta-system-basic` | Tau Ceti |  |
 | `TauCeti.IsDeltaSystem.subset` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 94 | `prop:delta-system-basic` | Tau Ceti |  |
+| `TauCeti.IsEndHomogeneousOn` | Tau Ceti | def | `TauCeti/SetTheory/Cardinal/Partition/Basic.lean`, line 89 | `def:end-homogeneous-set` | Tau Ceti |  |
+| `TauCeti.IsEndHomogeneousOn.mono` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Partition/Basic.lean`, line 103 | `prop:end-homogeneous-basic` | Tau Ceti |  |
 | `TauCeti.IsHolomorphicUnitDiscPerm` | Tau Ceti | def | `TauCeti/Analysis/Complex/Conformal/UnitDisc/Automorphism/Group.lean`, line 66 | `def:disc-automorphism` | Tau Ceti |  |
+| `TauCeti.IsHomogeneousOn` | Tau Ceti | def | `TauCeti/SetTheory/Cardinal/Partition/Basic.lean`, line 78 | `def:homogeneous-set` | Tau Ceti |  |
+| `TauCeti.IsHomogeneousOn.isEndHomogeneousOn` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Partition/Basic.lean`, line 108 | `prop:end-homogeneous-basic` | Tau Ceti |  |
+| `TauCeti.IsHomogeneousOn.mono` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Partition/Basic.lean`, line 99 | `prop:partition-relation-basic` | Tau Ceti |  |
 | `TauCeti.IsLocalRiemannianIsometry.mfderiv_curvatureTensor` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/Isometry/Curvature.lean`, line 145 | `thm:riemannian-isometry-curvature` | Tau Ceti |  |
 | `TauCeti.IsLocalRiemannianIsometry.mfderiv_leviCivitaConnection_mpullback` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/Isometry/LeviCivita.lean`, line 130 | `thm:riemannian-isometry-curvature` | Tau Ceti |  |
 | `TauCeti.IsLocalRiemannianIsometry.ricciTensor_mfderiv` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/Isometry/Curvature.lean`, line 202 | `thm:riemannian-isometry-curvature` | Tau Ceti |  |
@@ -12104,6 +12129,7 @@ group.
 | `TauCeti.exists_continuousOn_frontier_not_exists_harmonicOnNhd_eqOn_frontier` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Perron/Regular.lean`, line 250 | `prop:isolated-boundary-point` | Tau Ceti |  |
 | `TauCeti.exists_eLpNorm_le_mul_eLpNorm_rpow_mul_eLpNorm_rpow_of_hasWeakFDerivOn` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/GagliardoNirenberg/Holder.lean`, line 73 | `thm:gagliardo-nirenberg-interpolation` | Tau Ceti |  |
 | `TauCeti.exists_firstOrder_mem_w1p0Submodule_and_trace_iteratedGradient_ae_eq_of_hasC11GraphBoundary` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Regularity/Hessian/Dirichlet/Existence.lean`, line 429 | `cor:poisson-regularity` | Tau Ceti |  |
+| `TauCeti.exists_forall_eq_of_apply_zero_eq` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Partition/EndHomogeneous.lean`, line 311 | `thm:end-homogeneous-sets` | Tau Ceti |  |
 | `TauCeti.exists_forall_unitDisc_eq_unitDiscStandardAutomorphismEquiv_of_pseudoHyperbolicExpr_map_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/SchwarzPick/Rigidity.lean`, line 249 | `thm:schwarz-pick-equality` | Tau Ceti |  |
 | `TauCeti.exists_harmonicOnNhd_ball_continuousOn_closedBall_eqOn_sphere` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/PoissonIntegral/Ball.lean`, line 443 | `thm:poisson-integral` | Tau Ceti |  |
 | `TauCeti.exists_harmonicOnNhd_ball_eq_add_div_sub_pow_mul` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Harnack/PoissonKernel.lean`, line 286 | `thm:harnack-sharp` | Tau Ceti |  |
@@ -12121,6 +12147,7 @@ group.
 | `TauCeti.exists_isDeltaSystem_forall_apply_eq_of_not_countable` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 234 | `thm:partial-functions-knaster` | Tau Ceti |  |
 | `TauCeti.exists_isDeltaSystem_of_encard_eq` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 166 | `thm:delta-system-fixed-size` | Tau Ceti |  |
 | `TauCeti.exists_isDeltaSystem_of_not_countable` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 204 | `lem:delta-system` | Tau Ceti |  |
+| `TauCeti.exists_isEndHomogeneousOn` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Partition/EndHomogeneous.lean`, line 300 | `thm:end-homogeneous-sets` | Tau Ceti |  |
 | `TauCeti.exists_isMinOn_of_isSeqClosed_of_isBounded_sublevel` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/MinimizingSequence.lean`, line 282 | `thm:minimising-sequences` | Tau Ceti |  |
 | `TauCeti.exists_isMinOn_of_weak_closed` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/DirectMethod.lean`, line 92 | `thm:direct-method` | Tau Ceti |  |
 | `TauCeti.exists_isMinOn_of_weak_closed_of_isBounded_sublevel` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/DirectMethod.lean`, line 73 | `thm:direct-method` | Tau Ceti |  |
@@ -12241,9 +12268,14 @@ group.
 | `TauCeti.isDeltaSystem_empty_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 114 | `prop:delta-system-basic` | Tau Ceti |  |
 | `TauCeti.isDeltaSystem_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 84 | `def:delta-system` | Tau Ceti |  |
 | `TauCeti.isEmpty_homotopyEquiv_sphere_of_contractibleSpace` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Sphere/Contractible.lean`, line 67 | `prop:homology-spheres` | Tau Ceti |  |
+| `TauCeti.isEndHomogeneousOn_def` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Partition/Basic.lean`, line 93 | `def:end-homogeneous-set` | Tau Ceti |  |
+| `TauCeti.isEndHomogeneousOn_of_encard_le` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Partition/Basic.lean`, line 132 | `prop:end-homogeneous-basic` | Tau Ceti |  |
 | `TauCeti.isFredholm_iff_exists_isCompactOperator_comp_sub_one` | Tau Ceti | theorem | `TauCeti/Analysis/Fredholm/CompactPerturbation.lean`, line 268 | `thm:fredholm-characterisations` | Tau Ceti |  |
 | `TauCeti.isFredholm_iff_finite_ker_coker` | Tau Ceti | theorem | `TauCeti/Analysis/Fredholm/ClosedRange.lean`, line 134 | `def:fredholm-operator` | Tau Ceti |  |
 | `TauCeti.isFredholm_one_sub` | Tau Ceti | theorem | `TauCeti/Analysis/Fredholm/CompactPerturbation.lean`, line 111 | `prop:identity-minus-compact-index` | Tau Ceti |  |
+| `TauCeti.isHomogeneousOn_comp_ofFinEmbEquiv_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Partition/Basic.lean`, line 187 | `def:homogeneous-set` | Tau Ceti |  |
+| `TauCeti.isHomogeneousOn_def` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Partition/Basic.lean`, line 81 | `def:homogeneous-set` | Tau Ceti |  |
+| `TauCeti.isHomogeneousOn_zero` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/Partition/Basic.lean`, line 114 | `prop:partition-relation-basic` | Tau Ceti |  |
 | `TauCeti.isIso_singularHomologyMap_compl_of_chart` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/Basic.lean`, line 588 | `prop:local-homology-manifolds` | Tau Ceti |  |
 | `TauCeti.isLeast_hyperbolicLength` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/Hyperbolic/Length.lean`, line 712 | `thm:hyperbolic-least-length` | Tau Ceti |  |
 | `TauCeti.isLimitFanSingularCohomology` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Cohomology/Additivity/Basic.lean`, line 100 | `prop:singular-homology-components` | Tau Ceti |  |
