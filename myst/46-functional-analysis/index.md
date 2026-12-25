@@ -80,8 +80,17 @@ embeddings into [Lebesgue spaces](#sec-sobolev-inequalities) and into
 [extension from Lipschitz domains](#sec-sobolev-lipschitz-domains), their
 [traces on the boundary](#sec-traces-sobolev-functions), the
 [spaces of functions with weak derivatives of higher order](#sec-sobolev-spaces-higher-order) with
-their [embeddings](#sec-sobolev-embeddings-higher-order), and the
-[approximation of their elements by polynomials](#sec-polynomial-approximation-sobolev).
+their [embeddings](#sec-sobolev-embeddings-higher-order), the
+[approximation of their elements by polynomials](#sec-polynomial-approximation-sobolev), their
+[difference quotients](#sec-difference-quotients), and the
+Sobolev spaces of fractional order, which are defined by
+[the differences of a function](#sec-fractional-sobolev-spaces) or by
+[its Fourier transform](#sec-bessel-potential-spaces). For functions with values in a Banach space it
+treats [the Bochner integral](#sec-bochner-integral),
+[weak derivatives with respect to the time](#sec-weak-time-derivatives), and
+[the Aubin–Lions lemma](#sec-aubin-lions).
+*46Fxx Distributions, generalized functions, distribution spaces* treats
+[the Fourier transform of functions and of tempered distributions](#sec-fourier-tempered-distributions).
 *46Gxx Measures, integration, derivative, holomorphy (all
 involving infinite-dimensional spaces)* treats
 [the derivatives of
