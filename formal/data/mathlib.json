@@ -2574,6 +2574,14 @@
    "start": 36,
    "kind": "class"
   },
+  "Bundle.ContMDiffRiemannianMetric": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/Riemannian.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.Riemannian",
+   "line": 245,
+   "end": 252,
+   "start": 239,
+   "kind": "structure"
+  },
   "Bundle.ContinuousAlternatingMap.instVectorBundle": {
    "file": "Mathlib/Topology/VectorBundle/ContinuousAlternatingMap.lean",
    "module": "Mathlib.Topology.VectorBundle.ContinuousAlternatingMap",
@@ -6723,6 +6731,14 @@
    "end": 255,
    "start": 253,
    "kind": "lemma"
+  },
+  "ChartedSpace": {
+   "file": "Mathlib/Geometry/Manifold/ChartedSpace.lean",
+   "module": "Mathlib.Geometry.Manifold.ChartedSpace",
+   "line": 141,
+   "end": 147,
+   "start": 131,
+   "kind": "class"
   },
   "Circle.isCoveringMap_exp": {
    "file": "Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean",
@@ -12556,6 +12572,70 @@
    "start": 56,
    "kind": "lemma"
   },
+  "CovariantDerivative": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic",
+   "line": 366,
+   "end": 369,
+   "start": 361,
+   "kind": "structure"
+  },
+  "CovariantDerivative.IsLeviCivitaConnection": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita",
+   "line": 201,
+   "end": 203,
+   "start": 197,
+   "kind": "structure"
+  },
+  "CovariantDerivative.IsLeviCivitaConnection.apply_eq": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita",
+   "line": 214,
+   "end": 232,
+   "start": 211,
+   "kind": "lemma"
+  },
+  "CovariantDerivative.IsLeviCivitaConnection.uniqueness": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita",
+   "line": 255,
+   "end": 260,
+   "start": 251,
+   "kind": "theorem"
+  },
+  "CovariantDerivative.IsMetricCompatible": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/Metric.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric",
+   "line": 155,
+   "end": 155,
+   "start": 152,
+   "kind": "def"
+  },
+  "CovariantDerivative.isLeviCivitaConnection_leviCivitaConnection": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita",
+   "line": 408,
+   "end": 410,
+   "start": 407,
+   "kind": "lemma"
+  },
+  "CovariantDerivative.leviCivitaConnection": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita",
+   "line": 359,
+   "end": 362,
+   "start": 356,
+   "kind": "def"
+  },
+  "CovariantDerivative.torsion": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/Torsion.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Torsion",
+   "line": 118,
+   "end": 119,
+   "start": 117,
+   "kind": "def"
+  },
   "Cube.boundary": {
    "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
    "module": "Mathlib.Topology.Homotopy.HomotopyGroup",
@@ -14677,6 +14757,14 @@
    "end": 799,
    "start": 783,
    "kind": "class"
+  },
+  "EMetricSpace.ofRiemannianMetric": {
+   "file": "Mathlib/Geometry/Manifold/Riemannian/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.Riemannian.Basic",
+   "line": 559,
+   "end": 561,
+   "start": 553,
+   "kind": "def"
   },
   "ENNReal": {
    "file": "Mathlib/Basic/ENNReal/Basic.lean",
@@ -38612,6 +38700,38 @@
    "start": 307,
    "kind": "theorem"
   },
+  "Manifold.pathELength": {
+   "file": "Mathlib/Geometry/Manifold/Riemannian/PathELength.lean",
+   "module": "Mathlib.Geometry.Manifold.Riemannian.PathELength",
+   "line": 66,
+   "end": 67,
+   "start": 56,
+   "kind": "def"
+  },
+  "Manifold.riemannianEDist": {
+   "file": "Mathlib/Geometry/Manifold/Riemannian/PathELength.lean",
+   "module": "Mathlib.Geometry.Manifold.Riemannian.PathELength",
+   "line": 208,
+   "end": 209,
+   "start": 206,
+   "kind": "def"
+  },
+  "Manifold.riemannianEDist_comm": {
+   "file": "Mathlib/Geometry/Manifold/Riemannian/PathELength.lean",
+   "module": "Mathlib.Geometry.Manifold.Riemannian.PathELength",
+   "line": 322,
+   "end": 342,
+   "start": 322,
+   "kind": "lemma"
+  },
+  "Manifold.riemannianEDist_triangle": {
+   "file": "Mathlib/Geometry/Manifold/Riemannian/PathELength.lean",
+   "module": "Mathlib.Geometry.Manifold.Riemannian.PathELength",
+   "line": 344,
+   "end": 370,
+   "start": 344,
+   "kind": "lemma"
+  },
   "ManyOneDegree": {
    "file": "Mathlib/Computability/Reduce.lean",
    "module": "Mathlib.Computability.Reduce",
@@ -55587,6 +55707,14 @@
    "start": 62,
    "kind": "abbrev"
   },
+  "PseudoEMetricSpace.ofRiemannianMetric": {
+   "file": "Mathlib/Geometry/Manifold/Riemannian/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.Riemannian.Basic",
+   "line": 534,
+   "end": 541,
+   "start": 528,
+   "kind": "def"
+  },
   "PseudoMetricSpace": {
    "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
    "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
@@ -58082,6 +58210,70 @@
    "line": 163,
    "end": 165,
    "start": 162,
+   "kind": "def"
+  },
+  "SSet": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Basic",
+   "line": 35,
+   "end": 36,
+   "start": 32,
+   "kind": "abbrev"
+  },
+  "SSet.Homotopy": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Homotopy.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Homotopy",
+   "line": 52,
+   "end": 53,
+   "start": 49,
+   "kind": "def"
+  },
+  "SSet.KanComplex": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/KanComplex.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.KanComplex",
+   "line": 39,
+   "end": 39,
+   "start": 37,
+   "kind": "abbrev"
+  },
+  "SSet.KanComplex.hornFilling": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/KanComplex.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.KanComplex",
+   "line": 44,
+   "end": 48,
+   "start": 41,
+   "kind": "lemma"
+  },
+  "SSet.boundary": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Boundary.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Boundary",
+   "line": 41,
+   "end": 43,
+   "start": 38,
+   "kind": "def"
+  },
+  "SSet.horn": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/Horn.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.Horn",
+   "line": 32,
+   "end": 38,
+   "start": 27,
+   "kind": "def"
+  },
+  "SSet.stdSimplex": {
+   "file": "Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean",
+   "module": "Mathlib.AlgebraicTopology.SimplicialSet.StdSimplex",
+   "line": 39,
+   "end": 39,
+   "start": 36,
+   "kind": "def"
+  },
+  "SSet.toTop": {
+   "file": "Mathlib/AlgebraicTopology/SingularSet.lean",
+   "module": "Mathlib.AlgebraicTopology.SingularSet",
+   "line": 65,
+   "end": 66,
+   "start": 60,
    "kind": "def"
   },
   "SchwartzMap": {
@@ -65754,6 +65946,14 @@
    "line": 38,
    "end": 41,
    "start": 36,
+   "kind": "def"
+  },
+  "TopCat.toSSet": {
+   "file": "Mathlib/AlgebraicTopology/SingularSet.lean",
+   "module": "Mathlib.AlgebraicTopology.SingularSet",
+   "line": 49,
+   "end": 50,
+   "start": 42,
    "kind": "def"
   },
   "TopologicalAbelianization": {
@@ -85775,6 +85975,14 @@
    "end": 511,
    "start": 505,
    "kind": "lemma"
+  },
+  "sSetTopAdj": {
+   "file": "Mathlib/AlgebraicTopology/SingularSet.lean",
+   "module": "Mathlib.AlgebraicTopology.SingularSet",
+   "line": 73,
+   "end": 75,
+   "start": 71,
+   "kind": "def"
   },
   "sSupHom.continuous": {
    "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",

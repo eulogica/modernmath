@@ -276,9 +276,14 @@ stem	primary	secondary	note
 35-partial-differential-equations/04-classical-maximum-principles	35B50	35J15 35B51 35B45	maximum principles for elliptic equations of second order (35J15); comparison principles (35B51); bounds for solutions (35B45)
 35-partial-differential-equations/05-maximum-principle-weak-solutions	35B50	35J25 35D30 35B45 35B51	the maximum principle for weak solutions (35D30); the Dirichlet problem (35J25); bounds for solutions (35B45); comparison principles (35B51)
 35-partial-differential-equations/06-aleksandrov-bakelman-pucci	35B50	35J15 35B45 28A75	the maximum principle for strong solutions of elliptic equations in non-divergence form (35J15), with estimates (35B45); the measure of the image of a contact set (28A75)
+35-partial-differential-equations/09-holder-continuity-weak-solutions	35B65	35J15 35B45 35D30	the Hölder continuity of weak solutions (35D30) of elliptic equations of second order (35J15), with local bounds and estimates (35B45)
+35-partial-differential-equations/10-harnack-inequality-weak-solutions	35B45	35J15 35B50 35D30	Harnack's inequality and the weak Harnack inequality for weak solutions (35D30) of elliptic equations of second order (35J15); the strong maximum principle (35B50)
+35-partial-differential-equations/11-holder-continuity-boundary	35B65	35J25 35B45 35D30	the Hölder continuity of weak solutions (35D30) of the Dirichlet problem (35J25) up to the boundary, with estimates (35B45)
 35-partial-differential-equations/01-dirichlet-problem	35J25	35J20 35D30 35A15	Dirichlet's principle (35J20, 35A15); weak solutions (35D30)
 35-partial-differential-equations/02-interior-regularity	35J15	35B65 35B45 35D30	interior regularity of weak solutions (35B65, 35D30); estimates of the derivatives (35B45)
 35-partial-differential-equations/03-boundary-regularity	35J25	35B65 35B45	regularity up to the boundary for the Dirichlet problem (35B65), with estimates (35B45)
+35-partial-differential-equations/07-neumann-problem	35J25	35D30 35J20 35P15	weak solutions (35D30); Dirichlet's principle for the Neumann and the mixed problem (35J20); the least positive Neumann eigenvalue (35P15)
+35-partial-differential-equations/08-elliptic-fredholm-alternative	35J25	47A53 35D30 35J05 35P05	Fredholm operators (47A53); weak solutions (35D30); Poisson's equation on the whole space (35J05); the discrete set of exceptional values (35P05)
 37-dynamical-systems/01-measure-preserving-classification	37A35	37A20 03E15	conjugacy and orbit equivalence under Borel reducibility
 37-dynamical-systems/02-flows	37B05	54H15	
 37-dynamical-systems/03-minimal-flows	37B05		
@@ -462,6 +467,10 @@ stem	primary	secondary	note
 51-geometry/04-hyperbolic-triangles	51M10	51M09 51M25	hyperbolic trigonometry (51M09); the area of a triangle and of a disc (51M25)
 51-geometry/05-poincare-disc	51M10	30F45 30C80	the disc model and its distance (30F45); holomorphic maps do not increase it (30C80)
 51-geometry/06-lines-poincare-disc	51M10	51M09	lines and circles in the disc (51M09)
+51-geometry/07-hyperbolic-space	51M10	51M09	the half-space and ball models in any dimension; lines and isometries (51M09)
+51-geometry/08-hyperbolic-space-riemannian	51M10	53B20 53A35	the Riemannian metric and its curvature (53B20); non-Euclidean differential geometry (53A35)
+51-geometry/09-hyperbolic-three-space	51M10	20H10 30F40	the action of SL(2,C) and its discrete subgroups (20H10); Kleinian groups (30F40)
+53-differential-geometry/01-riemannian-metrics	53B20	53B05	Riemannian metrics and curvature on open sets of Euclidean space (53B20); the Levi-Civita connection (53B05)
 54-general-topology/08-topological-spaces	54A05		open and closed sets, neighbourhoods, interior, closure, frontier and dense sets
 54-general-topology/09-filter-convergence	54A20		limits and cluster points of filters, maps, sequences and nets
 54-general-topology/10-comparison-of-topologies	54A10		finer and coarser topologies, generated topologies, the lattice of topologies, discrete and indiscrete spaces
@@ -581,9 +590,12 @@ stem	primary	secondary	note
 55-algebraic-topology/12-constructions-of-fibre-bundles	55R10	55R05 55R15	fibre spaces (55R05); classification of fibre bundles (55R15)
 55-algebraic-topology/13-vector-bundles	55R25	46M20 57R22	methods of algebraic topology in functional analysis (46M20); topology of vector bundles (57R22)
 55-algebraic-topology/14-constructions-of-vector-bundles	55R25	46M20 57R22	methods of algebraic topology in functional analysis (46M20); topology of vector bundles (57R22)
-55-algebraic-topology/15-singular-homology	55N10	55U15 55P20 20J06	Hurewicz theorem in degree one; aspherical spaces (55P20) and the homology of groups (20J06)
+55-algebraic-topology/15-singular-homology	55N10	55U15 55P20 20J06	Hurewicz theorem; aspherical spaces (55P20) and the homology of groups (20J06)
+55-algebraic-topology/16-bounded-cohomology-of-spaces	55N35	55U10 20J05 57N65	simplicial sets (55U10); bounded cohomology of groups (20J05); mapping theorem for the simplicial volume (57N65)
 57-manifolds-and-cell-complexes/01-covering-maps	57M10	54C10	local homeomorphisms and proper maps (54C10)
 57-manifolds-and-cell-complexes/02-covering-lifts	57M10	55Q05 55R05	homotopy groups (55Q05); lifting of homotopies in fibre spaces (55R05)
 57-manifolds-and-cell-complexes/03-deck-transformations	57M10	55Q52 57S30	fundamental groups of projective spaces (55Q52); discontinuous groups of transformations (57S30)
 57-manifolds-and-cell-complexes/04-relative-cw-complexes	57Q05	54B17 57M15	adjunction spaces (54B17); relations of low-dimensional topology with graph theory (57M15)
+57-manifolds-and-cell-complexes/05-orientations-and-fundamental-classes	57N65	55M25 55N10	degree of maps (55M25); local singular homology (55N10)
+57-manifolds-and-cell-complexes/06-simplicial-volume	57N65	53C23 55N35 57K20 57K32	volume and straight simplices (53C23); bounded cohomology (55N35); surfaces (57K20) and hyperbolic manifolds (57K32)
 60-probability/01-probability-spaces-and-independence	60A10	60A05 60F20	axioms and conditional probability (60A05); zero-one laws (60F20)
