@@ -148,6 +148,11 @@ stem	primary	secondary	note
 11-number-theory/10-additive-energy	11B30	11B13	sums of sets (11B13)
 11-number-theory/11-subset-sums	11B30	11B75	subset sums (11B75)
 11-number-theory/12-very-small-doubling	11B30	11P70 20D60	sets with small product sets (11P70); finite subsets of groups (20D60)
+11-number-theory/13-prime-numbers	11A41	11A05 11A51 11B65	greatest common divisors (11A05); the factorisation of integers (11A51); prime factors of binomial coefficients (11B65)
+11-number-theory/14-congruences-primitive-roots	11A07	11A25	Euler's totient function (11A25)
+11-number-theory/15-quadratic-reciprocity	11A15	11A07	congruences modulo a prime number (11A07)
+11-number-theory/16-arithmetic-functions	11A25	11A41	Mersenne primes (11A41)
+11-number-theory/17-sums-of-squares	11E25	11A15 11P05	the quadratic character of -1 (11A15); every nonnegative integer is a sum of four squares (11P05)
 12-field-theory/01-real-closed-fields	12D15	12J15 03C10	Tarski–Seidenberg under quantifier elimination
 12-field-theory/02-ordered-fields	12J15	12D15	
 12-field-theory/03-topological-fields	12J10	12J05 12J20	
