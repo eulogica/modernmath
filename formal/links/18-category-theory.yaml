@@ -11,15 +11,157 @@ def:category:
       g ∘ f.
     checked: 2026-11-29
 
+def:opposite-category:
+  - decl: CategoryTheory.Category.opposite
+    match: definition
+    note: >-
+      Mathlib's Cᵒᵖ is the category structure on the type Opposite C, a copy of
+      the type of objects; op f is the morphism of Cᵒᵖ given by f, and op g ≫
+      op f = op (f ≫ g), in diagrammatic order. The remark on the opposite of a
+      group is not part of it.
+    checked: 2026-12-25
+
+def:special-morphisms:
+  - decl: [CategoryTheory.Iso, CategoryTheory.IsIso, CategoryTheory.Aut, CategoryTheory.Groupoid, CategoryTheory.IsGroupoid, CategoryTheory.Mono, CategoryTheory.Epi, CategoryTheory.SplitMono, CategoryTheory.SplitEpi, CategoryTheory.IsSplitMono, CategoryTheory.IsSplitEpi]
+    match: definition
+    note: >-
+      An Iso carries its inverse, and IsIso f says that f has one; Aut X is the
+      group of automorphisms of X. Groupoid is the structure with chosen
+      inverses and IsGroupoid the property that every morphism is an
+      isomorphism. In the same way SplitMono f and SplitEpi f carry a
+      retraction or a section of f, and IsSplitMono f and IsSplitEpi f say that
+      there is one.
+    checked: 2026-12-25
+
+prop:special-morphisms:
+  - decl: [CategoryTheory.isIso_iff_yoneda_map_bijective, CategoryTheory.isIso_iff_coyoneda_map_bijective, CategoryTheory.IsSplitEpi.epi, CategoryTheory.IsIso.epi_of_iso, CategoryTheory.epi_comp, CategoryTheory.epi_of_epi]
+    match: same
+    note: >-
+      The first two are the two criteria of (1), with composition written in
+      diagrammatic order. Of (2) and (3) Mathlib writes out the statements on
+      epimorphisms, which are the declarations linked here, and generates the
+      dual ones on monomorphisms (IsSplitMono.mono, IsIso.mono_of_iso,
+      mono_comp, mono_of_mono) from them. In epi_of_epi the composite is f ≫ g
+      and the conclusion is that g is epic.
+    checked: 2026-12-25
+
+def:initial-terminal:
+  - decl: [CategoryTheory.Limits.IsTerminal, CategoryTheory.Limits.IsTerminal.hom_ext, CategoryTheory.Limits.IsZero, CategoryTheory.Limits.HasZeroObject, CategoryTheory.Limits.HasZeroMorphisms, CategoryTheory.Limits.IsZero.hasZeroMorphisms]
+    match: definition
+    note: >-
+      IsTerminal X says that X is a limit of the empty diagram, that is, that
+      every object has exactly one morphism to X; IsInitial is the dual,
+      generated from it. IsZero X asks for exactly one morphism to and from
+      every object. HasZeroMorphisms is a structure of its own, a chosen zero
+      morphism between any two objects that is absorbing for composition, which
+      IsZero.hasZeroMorphisms derives from a zero object as here.
+    checked: 2026-12-25
+
 def:functor:
   - decl: CategoryTheory.Functor
     match: definition
     checked: 2026-11-29
 
+def:hom-functors:
+  - decl: [CategoryTheory.coyoneda, CategoryTheory.yoneda, CategoryTheory.Functor.hom, CategoryTheory.prod']
+    match: definition
+    note: >-
+      C(c,-) is coyoneda.obj (op c) and C(-,c) is yoneda.obj c, with values in
+      the types of the universe of the morphisms of C. prod' is the product
+      category, and Functor.hom the two-sided hom functor on Cᵒᵖ × C.
+    checked: 2026-12-25
+
+prop:functors-preserve-isomorphisms:
+  - decl: [CategoryTheory.Functor.map_isIso, CategoryTheory.SplitEpi.map, CategoryTheory.Functor.mapAut, CategoryTheory.SingleObj.groupoid]
+    match: same
+    note: >-
+      map_isIso is the statement on isomorphisms and SplitEpi.map the one on
+      split epimorphisms, from which Mathlib generates the dual SplitMono.map.
+      The category BG is SingleObj G, a groupoid with x ≫ y = y * x, so that
+      every element of G is an isomorphism in it, and Functor.mapAut is the
+      homomorphism that a functor induces on automorphism groups.
+    checked: 2026-12-25
+
+def:full-faithful:
+  - decl: [CategoryTheory.Functor.Full, CategoryTheory.Functor.Faithful, CategoryTheory.Functor.FullyFaithful, CategoryTheory.Functor.EssSurj, CategoryTheory.isIso_of_fully_faithful]
+    match: definition
+    note: >-
+      Full, Faithful and EssSurj are properties of a functor. FullyFaithful is
+      data, an inverse of the map on morphisms, and amounts to Full together
+      with Faithful. isIso_of_fully_faithful is the last claim. Mathlib has no
+      name for a faithful functor that is injective on objects.
+    checked: 2026-12-25
+
 def:natural-transformation:
   - decl: CategoryTheory.NatTrans
     match: definition
     checked: 2026-11-29
+
+def:functor-category:
+  - decl: [CategoryTheory.Functor.category, CategoryTheory.NatTrans.isIso_iff_isIso_app, CategoryTheory.NatIso.ofComponents]
+    match: definition
+    note: >-
+      The category structure on the type of functors C ⥤ D, with componentwise
+      composition. The claim on sizes is visible in its universes: the
+      morphisms lie in the maximum of the universe of the objects of C and that
+      of the morphisms of D. A natural transformation is an isomorphism exactly
+      when all its components are (isIso_iff_isIso_app).
+    checked: 2026-12-25
+
+def:equivalence-of-categories:
+  - decl: [CategoryTheory.Equivalence, CategoryTheory.Equivalence.mk, CategoryTheory.Equivalence.symm, CategoryTheory.Equivalence.trans, CategoryTheory.IsoCat]
+    match: definition
+    note: >-
+      Mathlib's structure Equivalence includes one of the triangle identities,
+      so it is an adjoint equivalence; Equivalence.mk makes one from functors
+      and natural isomorphisms as here, by changing the unit
+      (Proposition~\ref{prop:adjoint-equivalence}). Equivalence.refl, symm and
+      trans give the equivalence relation, and IsoCat is an isomorphism of
+      categories. A duality is an equivalence Cᵒᵖ ≌ D, without a name of its
+      own.
+    checked: 2026-12-25
+
+thm:equivalence-criterion:
+  - decl: [CategoryTheory.Functor.IsEquivalence, CategoryTheory.Equivalence.isEquivalence_functor, CategoryTheory.Functor.asEquivalence, CategoryTheory.Functor.IsEquivalence.mk']
+    match: same
+    note: >-
+      Mathlib defines IsEquivalence as full, faithful, and essentially
+      surjective. The theorem is then isEquivalence_functor, that the functor
+      of an equivalence has these properties, and asEquivalence, which builds
+      an equivalence from such a functor with the axiom of choice.
+    checked: 2026-12-25
+
+def:skeleton-category:
+  - decl: [CategoryTheory.Skeletal, CategoryTheory.Skeleton, CategoryTheory.fromSkeleton, CategoryTheory.IsSkeletonOf]
+    match: definition
+    note: >-
+      Skeleton C has the isomorphism classes of objects of C as its objects and
+      the morphisms between representatives chosen by the axiom of choice;
+      fromSkeleton is its fully faithful functor to C. IsSkeletonOf says of any
+      functor that it presents a skeletal category equivalent to C.
+    checked: 2026-12-25
+
+prop:skeleton-category:
+  - decl: [CategoryTheory.skeleton_skeletal, CategoryTheory.skeleton_isSkeleton, CategoryTheory.fromSkeleton.isEquivalence, CategoryTheory.Functor.isEquivalence_iff_isIso_of_skeletal, CategoryTheory.Functor.isEquivalence_iff_isIso_mapSkeleton, CategoryTheory.Equivalence.skeletonIsoCat]
+    match: same
+    note: >-
+      Between skeletal categories a functor is an equivalence exactly when it
+      is an isomorphism (isEquivalence_iff_isIso_of_skeletal), which gives the
+      uniqueness of the skeleton, and equivalent categories have isomorphic
+      skeletons (skeletonIsoCat); the converse follows from
+      fromSkeleton.isEquivalence.
+    checked: 2026-12-25
+
+def:representable-functor:
+  - decl: [CategoryTheory.Functor.IsCorepresentable, CategoryTheory.Functor.IsRepresentable, CategoryTheory.Functor.CorepresentableBy, CategoryTheory.Functor.RepresentableBy, CategoryTheory.Functor.RepresentableBy.toIso, CategoryTheory.Functor.corepresentableByEquiv]
+    match: definition
+    note: >-
+      Mathlib says corepresentable for functors C → Type and representable for
+      presheaves on C. A representation is given as bijections with the
+      hom-sets that are compatible with composition; RepresentableBy.toIso and
+      corepresentableByEquiv turn it into the natural isomorphism used here.
+      Presheaves are functors Cᵒᵖ ⥤ Type and have no other name.
+    checked: 2026-12-25
 
 thm:yoneda:
   - decl: [CategoryTheory.coyonedaEquiv, CategoryTheory.yonedaEquiv, CategoryTheory.yonedaLemma]
@@ -29,6 +171,195 @@ thm:yoneda:
       dual one for presheaves; yonedaLemma states its naturality, as an
       isomorphism of functors on Cᵒᵖ × (Cᵒᵖ ⥤ Type).
     checked: 2026-11-29
+
+cor:yoneda-embedding:
+  - decl: [CategoryTheory.Yoneda.fullyFaithful, CategoryTheory.Coyoneda.fullyFaithful]
+    match: same
+    note: >-
+      For yoneda : C ⥤ Cᵒᵖ ⥤ Type and coyoneda : Cᵒᵖ ⥤ C ⥤ Type; each is the
+      inverse of the map on morphisms, which sends a natural transformation to
+      the unique morphism that induces it.
+    checked: 2026-12-25
+
+cor:representing-object-unique:
+  - decl: [CategoryTheory.Functor.RepresentableBy.uniqueUpToIso, CategoryTheory.Functor.CorepresentableBy.uniqueUpToIso]
+    match: partial
+    note: >-
+      The isomorphism between two representing objects, constructed from the
+      two representations, for presheaves and for functors C → Type. That it is
+      the only isomorphism compatible with them is not stated; it is the
+      uniqueness in the Yoneda embedding.
+    checked: 2026-12-25
+
+cor:terminal-unique:
+  - decl: [CategoryTheory.Limits.IsTerminal.uniqueUpToIso, CategoryTheory.Limits.IsTerminal.hom_ext]
+    match: same
+    note: >-
+      hom_ext, that two morphisms to a terminal object are equal, gives the
+      uniqueness of the isomorphism. The versions for initial objects are
+      generated by duality.
+    checked: 2026-12-25
+
+def:universal-element:
+  - decl: [CategoryTheory.Functor.Elements, CategoryTheory.Functor.Elements.Hom, CategoryTheory.Functor.coreprx, CategoryTheory.Functor.reprx]
+    match: definition
+    note: >-
+      Functor.Elements is the category of elements of a functor C → Type, with
+      the same objects and morphisms. coreprx and reprx are the universal
+      elements of a representable functor, for a representing object that
+      Mathlib chooses. The example of the polynomial ring is not part of it.
+    checked: 2026-12-25
+
+prop:category-of-elements:
+  - decl: [CategoryTheory.Functor.Elements.hasInitial_iff_isCorepresentable, CategoryTheory.Functor.Elements.hasInitial_iff_isRepresentable]
+    match: same
+    note: >-
+      Both are stated with an initial object. For a presheaf on C, Mathlib
+      forms the category of elements over Cᵒᵖ, the opposite of the one meant
+      here, so that its initial objects are the terminal objects of the
+      statement.
+    checked: 2026-12-25
+
+cor:cayley:
+  - decl: Equiv.Perm.subgroupOfMulAction
+    match: partial
+    note: >-
+      The isomorphism of a group G with a subgroup of the permutations of any
+      set on which it acts faithfully; for the action of G on itself by left
+      multiplication this is the first claim. That this subgroup consists of
+      the automorphisms of the right G-set G, which is what the Yoneda
+      embedding gives, is not part of it.
+    checked: 2026-12-25
+
+def:diagram-cone:
+  - decl: [CategoryTheory.Limits.Cone, CategoryTheory.Limits.Cocone]
+    match: definition
+    note: >-
+      A diagram is a functor J ⥤ C, with no condition on the size of J. A cone
+      is an object pt with a natural transformation from the constant functor
+      at pt to the diagram; a cone under the diagram is called a cocone.
+    checked: 2026-12-25
+
+def:limit:
+  - decl: [CategoryTheory.Limits.IsLimit, CategoryTheory.Limits.LimitCone, CategoryTheory.Limits.HasLimit, CategoryTheory.Limits.IsLimit.representableBy, CategoryTheory.Limits.Cone.isLimitEquivIsTerminal, CategoryTheory.Limits.IsLimit.uniqueUpToIso, CategoryTheory.Limits.HasLimits, CategoryTheory.Limits.HasFiniteLimits]
+    match: definition
+    note: >-
+      IsLimit t is the property that every cone factors uniquely through the
+      cone t, written as data; the next two declarations describe it by
+      representability and as a terminal object of the category of cones.
+      HasLimit F says that a limit cone exists. HasLimits, completeness, is
+      relative to the universe of the morphisms of C; HasLimitsOfSize allows
+      other universes. Colimits (IsColimit, HasColimits) are generated by
+      duality.
+    checked: 2026-12-25
+
+def:special-limits:
+  - decl: [CategoryTheory.Limits.HasProduct, CategoryTheory.Limits.HasTerminal, CategoryTheory.Limits.Fork, CategoryTheory.Limits.HasEqualizer, CategoryTheory.Limits.equalizer.ι_mono, CategoryTheory.Limits.PullbackCone, CategoryTheory.Limits.HasPullback, CategoryTheory.IsKernelPair, CategoryTheory.Limits.KernelFork, CategoryTheory.Limits.HasKernel]
+    match: definition
+    note: >-
+      Each notion is the limit of a diagram of the shape described here. A Fork
+      is a cone over a parallel pair, a PullbackCone one over a cospan, and a
+      KernelFork a fork on f and 0; for kernels the category need only have
+      zero morphisms. The colimit versions (HasCoproduct, HasInitial,
+      HasCoequalizer, HasPushout, HasCokernel) are the duals. The limit of a
+      tower has no name of its own.
+    checked: 2026-12-25
+
+thm:limits-representable:
+  - decl: [CategoryTheory.Limits.IsLimit.homEquiv, CategoryTheory.Limits.IsLimit.natIso, CategoryTheory.Limits.limitCompCoyonedaIsoCone, CategoryTheory.Limits.colimitHomIsoLimitYoneda, CategoryTheory.coyoneda_preservesLimits, CategoryTheory.yoneda_preservesLimits]
+    match: same
+    note: >-
+      IsLimit.natIso is the natural isomorphism of the hom functor of the limit
+      with the functor of cones, and limitCompCoyonedaIsoCone identifies the
+      set of cones with summit X with the limit of the sets of morphisms from
+      X. colimitHomIsoLimitYoneda is the statement on colimits. The last two
+      say it with preservation of limits: the canonical maps are bijections.
+    checked: 2026-12-25
+
+thm:limits-products-equalisers:
+  - decl: [CategoryTheory.Limits.limitConeOfEqualizerAndProduct, CategoryTheory.Limits.hasLimit_of_equalizer_and_product, CategoryTheory.Limits.has_limits_of_hasEqualizers_and_products, CategoryTheory.Limits.has_colimits_of_hasCoequalizers_and_coproducts, CategoryTheory.Limits.hasFiniteLimits_of_hasTerminal_and_pullbacks, CategoryTheory.Limits.hasFiniteColimits_of_hasInitial_and_pushouts, hasBinaryProducts_of_hasTerminal_and_pullbacks, CategoryTheory.Limits.hasEqualizers_of_hasPullbacks_and_binary_products]
+    match: same
+    note: >-
+      limitConeOfEqualizerAndProduct is the construction of a limit as the
+      equaliser of the two maps between products. The second product is indexed
+      by the morphisms of the diagram with their source and target, as here.
+      The other declarations are the consequences on completeness and on finite
+      limits.
+    checked: 2026-12-25
+
+def:preserve-reflect-create:
+  - decl: [CategoryTheory.Limits.PreservesLimit, CategoryTheory.Limits.ReflectsLimit, CategoryTheory.CreatesLimit, CategoryTheory.Limits.PreservesLimits, CategoryTheory.Limits.PreservesFiniteLimits]
+    match: definition
+    note: >-
+      CreatesLimit K F says that F reflects the limit of K and that every limit
+      cone over K ⋙ F lifts, up to isomorphism, to a cone over K; it is data, a
+      choice of the lifts, and not a property. Each notion has versions for all
+      diagrams of a shape and of a size, and duals for colimits. Left exact
+      functors are described by PreservesFiniteLimits.
+    checked: 2026-12-25
+
+prop:creation:
+  - decl: [CategoryTheory.hasLimit_of_created, CategoryTheory.hasLimitsOfShape_of_hasLimitsOfShape_createsLimitsOfShape, CategoryTheory.preservesLimit_of_createsLimit_and_hasLimit, CategoryTheory.Limits.fullyFaithful_reflectsLimits, CategoryTheory.Adjunction.isEquivalencePreservesLimits, CategoryTheory.Adjunction.isEquivalence_preservesColimits]
+    match: same
+    note: >-
+      (1) is given for one diagram and for all diagrams of a shape. For the
+      equivalences of (2), preservation has the names given here, and
+      reflection and creation are instances without a name in the file
+      Mathlib/CategoryTheory/Adjunction/Limits.lean.
+    checked: 2026-12-25
+
+prop:representables-preserve-limits:
+  - decl: [CategoryTheory.coyoneda_preservesLimits, CategoryTheory.yoneda_preservesLimits, CategoryTheory.yonedaFunctor_preservesLimits, CategoryTheory.yonedaFunctor_reflectsLimits]
+    match: same
+    note: >-
+      Limits of diagrams of any size are allowed. The presheaf yoneda.obj X
+      preserves limits as a functor on Cᵒᵖ, whose limits are the colimits of C.
+    checked: 2026-12-25
+
+prop:limits-functor-categories:
+  - decl: [CategoryTheory.Limits.functorCategoryHasLimit, CategoryTheory.Limits.functorCategoryHasColimit, CategoryTheory.Limits.combinedIsLimit, CategoryTheory.Limits.combinedIsColimit, CategoryTheory.Limits.evaluation_preservesLimit, CategoryTheory.Limits.evaluation_preservesColimit]
+    match: same
+    note: >-
+      functorCategoryHasLimit needs the limits only of the diagrams obtained by
+      evaluation, as here, and evaluation_preservesLimit is under the same
+      hypothesis. Completeness of presheaf categories follows by instances from
+      that of the category of types.
+    checked: 2026-12-25
+
+thm:interchange-limits:
+  - decl: [CategoryTheory.Limits.limitCurrySwapCompLimIsoLimitCurryCompLim, CategoryTheory.Limits.limitIsoLimitCurryCompLim, CategoryTheory.Limits.coneOfConeUncurryIsLimit, CategoryTheory.Limits.IsLimit.ofConeOfConeUncurry, CategoryTheory.Limits.colimitLimitToLimitColimit]
+    match: partial
+    note: >-
+      The first two state the interchange and the comparison with the limit
+      over the product category, but for a category that has all limits of the
+      shape of each factor (the second: of one factor and the outer limit),
+      where the statement asks only for the iterated limits of the one diagram.
+      The next two need only the inner limits of the diagram: a cone over the
+      diagram on the product is a limit cone exactly when the iterated cone is.
+      The last is the canonical morphism from colim lim to lim colim, under a
+      similar assumption.
+    checked: 2026-12-25
+
+def:filtered:
+  - decl: [CategoryTheory.IsFiltered, CategoryTheory.IsFiltered.iff_cocone_nonempty, CategoryTheory.Limits.PreservesFilteredColimits]
+    match: definition
+    note: >-
+      Mathlib defines a filtered category as a nonempty one in which any two
+      objects map to a common object and any two parallel morphisms are
+      equalised by a further one; iff_cocone_nonempty is the equivalence with
+      the definition here, for finite categories as shapes.
+      PreservesFilteredColimits is the property called finitary.
+    checked: 2026-12-25
+
+thm:filtered-colimits-finite-limits:
+  - decl: [CategoryTheory.Limits.colimitLimitToLimitColimit_isIso, CategoryTheory.Limits.Types.FilteredColimit.colimit_eq_iff]
+    match: same
+    note: >-
+      The canonical map of Theorem~\ref{thm:interchange-limits} is an
+      isomorphism for functors to types, when the shape of the colimit is
+      filtered and that of the limit is a finite category. colimit_eq_iff is
+      the description of equality in a filtered colimit of sets.
+    checked: 2026-12-25
 
 def:adjunction:
   - decl: [CategoryTheory.Adjunction, CategoryTheory.Adjunction.homEquiv]
@@ -40,10 +371,104 @@ def:adjunction:
       Theorem~\ref{thm:adjunction-unit-counit}.
     checked: 2026-11-29
 
+def:unit-counit:
+  - decl: [CategoryTheory.Adjunction, CategoryTheory.Adjunction.homEquiv_unit, CategoryTheory.Adjunction.homEquiv_counit]
+    match: definition
+    note: >-
+      The unit and the counit are the data of Mathlib's Adjunction, from which
+      it derives the bijection of hom-sets; the two lemmas are the formulas for
+      the transposes.
+    checked: 2026-12-25
+
+thm:adjunction-unit-counit:
+  - decl: [CategoryTheory.Adjunction, CategoryTheory.Adjunction.homEquiv, CategoryTheory.Adjunction.CoreHomEquiv, CategoryTheory.Adjunction.mkOfHomEquiv, CategoryTheory.Adjunction.mkOfUnitCounit]
+    match: same
+    note: >-
+      In Mathlib an adjunction is a unit and a counit with the triangle
+      identities. homEquiv derives the natural bijection of hom-sets, and
+      mkOfHomEquiv builds the adjunction from such a bijection, which gives the
+      two directions.
+    checked: 2026-12-25
+
+prop:adjoint-universal-arrows:
+  - decl: [CategoryTheory.isRightAdjoint_iff_hasInitial_structuredArrow, CategoryTheory.leftAdjointOfStructuredArrowInitials, CategoryTheory.mkInitialOfLeftAdjoint]
+    match: same
+    note: >-
+      The category s ↓ U is StructuredArrow s U. mkInitialOfLeftAdjoint is the
+      last claim, that the unit at s is an initial object of it.
+    checked: 2026-12-25
+
+prop:adjoints-unique:
+  - decl: [CategoryTheory.Adjunction.leftAdjointUniq, CategoryTheory.Adjunction.unit_leftAdjointUniq_hom, CategoryTheory.Adjunction.leftAdjointUniq_hom_counit, CategoryTheory.Adjunction.rightAdjointUniq, CategoryTheory.Adjunction.unit_rightAdjointUniq_hom, CategoryTheory.Adjunction.rightAdjointUniq_hom_counit, CategoryTheory.Adjunction.comp]
+    match: partial
+    note: >-
+      The natural isomorphism between two left adjoints, or two right adjoints,
+      with its compatibility with units and counits, and the composition of
+      adjunctions. That the isomorphism is the only compatible one is not
+      stated.
+    checked: 2026-12-25
+
+prop:adjoint-equivalence:
+  - decl: [CategoryTheory.Equivalence.mk, CategoryTheory.Equivalence.adjointify_η_ε, CategoryTheory.Equivalence.toAdjunction, CategoryTheory.Equivalence.symm]
+    match: same
+    note: >-
+      Equivalence.mk keeps the two functors and the counit and replaces the
+      unit, and adjointify_η_ε is the triangle identity for it. Replacing the
+      counit instead is the same construction for the inverse equivalence.
+      toAdjunction gives one adjunction, and with symm the other.
+    checked: 2026-12-25
+
+def:reflective-subcategory:
+  - decl: [CategoryTheory.Reflective, CategoryTheory.reflectorAdjunction, CategoryTheory.Coreflective, CategoryTheory.Adjunction.counit_isIso_of_R_fully_faithful, CategoryTheory.monadicCreatesLimits, CategoryTheory.hasLimitsOfShape_of_reflective, CategoryTheory.hasColimitsOfShape_of_reflective]
+    match: definition
+    note: >-
+      Reflective is stated for any fully faithful functor, not only for the
+      inclusion of a full subcategory, and includes the choice of a left
+      adjoint. The last three declarations are the claims on limits and
+      colimits: a reflective functor is monadic in Mathlib, hence creates
+      limits.
+    checked: 2026-12-25
+
+prop:limits-as-adjoints:
+  - decl: [CategoryTheory.Limits.hasLimitsOfShape_iff_isLeftAdjoint_const, CategoryTheory.Limits.hasColimitsOfShape_iff_isRightAdjoint_const, CategoryTheory.Limits.constLimAdj]
+    match: same
+    note: >-
+      The two equivalences, for J of any size; constLimAdj is the adjunction of
+      the constant diagram functor with the limit functor.
+    checked: 2026-12-25
+
 thm:adjoints-preserve-limits:
   - decl: [CategoryTheory.Adjunction.rightAdjoint_preservesLimits, CategoryTheory.Adjunction.leftAdjoint_preservesColimits]
     match: same
     checked: 2026-11-29
+
+thm:general-adjoint-functor:
+  - decl: [CategoryTheory.SolutionSetCondition, CategoryTheory.isRightAdjoint_of_preservesLimits_of_solutionSetCondition]
+    match: same
+    note: >-
+      SolutionSetCondition G asks, for every object, for a family of morphisms
+      indexed by a type of a universe w. The theorem takes the domain to be
+      locally small and complete relative to w.
+    checked: 2026-12-25
+
+thm:special-adjoint-functor:
+  - decl: [CategoryTheory.isRightAdjoint_of_preservesLimits_of_isCoseparating, CategoryTheory.ObjectProperty.IsCoseparating]
+    match: partial
+    note: >-
+      Mathlib assumes that the domain is well-powered, so that each object has
+      only a small set of subobjects. For a complete category this implies the
+      hypothesis of the statement, that all collections of subobjects have
+      intersections, but is stronger; the general form is missing.
+    checked: 2026-12-25
+
+cor:saft-cocomplete:
+  - decl: [CategoryTheory.Limits.hasColimits_of_hasLimits_of_isCoseparating, CategoryTheory.ObjectProperty.IsCoseparating]
+    match: partial
+    note: >-
+      As in Theorem~\ref{thm:special-adjoint-functor}, Mathlib assumes a
+      well-powered category instead of intersections of all collections of
+      subobjects.
+    checked: 2026-12-25
 
 def:monad:
   - decl: CategoryTheory.Monad
