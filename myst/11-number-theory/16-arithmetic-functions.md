@@ -267,10 +267,13 @@ of {prf:ref}`prop-dirichlet-convolution-ring` (Section 2.9 of {cite}`Shoup2008`)
 
 % formalisation-note
 
-The results of this page are formalised in Mathlib, in the folder `Mathlib/NumberTheory/ArithmeticFunction`. The files
+Most results of this page are formalised in Mathlib, in the folder `Mathlib/NumberTheory/ArithmeticFunction`. The files
 `Defs.lean`, `Misc.lean`, `Moebius.lean`, and `Zeta.lean` are by Aaron Anderson, and `VonMangoldt.lean`
 is by Bhavik Mehta. An arithmetic function in Mathlib is a function on the natural numbers with $f(0)=0$. Perfect numbers are defined in
 `Mathlib/NumberTheory/Divisors.lean` by Aaron Anderson. {prf:ref}`thm-euclid-euler`(1) is in
 `Mathlib/NumberTheory/Fermat.lean` by Moritz Firsching and Ralf Stephan. The characterisation of the even perfect numbers is not in
 the library itself, but it is proved in the file `Archive/Wiedijk100Theorems/PerfectNumbers.lean` of its repository, by Aaron
-Anderson. That the inverse of a multiplicative function is multiplicative does not seem to be in Mathlib.
+Anderson. That the inverse of a multiplicative function is multiplicative does not seem to be in Mathlib, but it is formalised in Tau Ceti
+by the Tau Ceti contributors, in `Inverse.lean` in the folder `TauCeti/NumberTheory/ArithmeticFunction`. The equation
+$\varphi=\mu*\iota_1$ in {prf:ref}`prop-divisor-functions`(3) is in `JordanTotient.lean` in the same folder. The equation
+$\varphi*\tau=\sigma$ does not seem to be stated in either library.

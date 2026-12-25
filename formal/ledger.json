@@ -3303,6 +3303,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ArithmeticFunction.carmichael_two_pow_of_ne_two",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/ArithmeticFunction/Carmichael.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "thm:units-power-of-two"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ArithmeticFunction.coe_moebius_mul_coe_zeta",
   "source": "mathlib",
   "file": "Mathlib/NumberTheory/ArithmeticFunction/Moebius.lean",
@@ -3361,7 +3374,8 @@
   "kind": "theorem",
   "line": 423,
   "labels": [
-   "prop:dirichlet-convolution-ring"
+   "prop:dirichlet-convolution-ring",
+   "prop:multiplicative-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -3427,6 +3441,19 @@
   "line": 121,
   "labels": [
    "def:arithmetic-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArithmeticFunction.pow_carmichael",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/ArithmeticFunction/Carmichael.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "thm:units-power-of-two"
   ],
   "sha256": null,
   "group": 2,
@@ -11254,6 +11281,19 @@
    "prop:quasi-complete",
    "prop:totally-bounded-uniform",
    "prop:tvs-totally-bounded-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CharP.char_prime_of_ne_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/CharP/Defs.lean",
+  "kind": "lemma",
+  "line": 254,
+  "labels": [
+   "prop:units-modulo-n"
   ],
   "sha256": null,
   "group": 2,
@@ -42693,6 +42733,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Int.modEq_iff_dvd",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Int/ModEq.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "def:integers-modulo-n"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Int.pairwise_one_le_dist",
   "source": "mathlib",
   "file": "Mathlib/Topology/Instances/Int.lean",
@@ -46167,6 +46220,19 @@
   "line": 155,
   "labels": [
    "thm:primitive-roots-prime"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCyclic.card_powMonoidHom_range",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic.lean",
+  "kind": "theorem",
+  "line": 742,
+  "labels": [
+   "prop:legendre-symbol-properties"
   ],
   "sha256": null,
   "group": 2,
@@ -67571,6 +67637,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Nat.card_zpowers",
+  "source": "mathlib",
+  "file": "Mathlib/Data/ZMod/QuotientGroup.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "prop:order-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Nat.cofinite_eq_atTop",
   "source": "mathlib",
   "file": "Mathlib/Order/Filter/Cofinite.lean",
@@ -68177,6 +68256,19 @@
   "line": 130,
   "labels": [
    "thm:wilson"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.prime_iff_prime_int",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Nat/Prime/Int.lean",
+  "kind": "theorem",
+  "line": 27,
+  "labels": [
+   "thm:euclid-lemma"
   ],
   "sha256": null,
   "group": 2,
@@ -94675,6 +94767,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Subgroup.card_eq_iff_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Group/Subgroup/Finite.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "prop:order-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Subgroup.closure_mul_image_eq",
   "source": "mathlib",
   "file": "Mathlib/GroupTheory/Schreier.lean",
@@ -108772,6 +108877,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Units.orderOf_neg_one",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/OrderOfElement.lean",
+  "kind": "theorem",
+  "line": 553,
+  "labels": [
+   "thm:units-power-of-two"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Units.range_embedProduct",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Units.lean",
@@ -112153,6 +112271,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ZMod.charP",
+  "source": "mathlib",
+  "file": "Mathlib/Data/ZMod/Basic.lean",
+  "kind": "instance",
+  "line": 110,
+  "labels": [
+   "prop:units-modulo-n"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ZMod.chineseRemainder",
   "source": "mathlib",
   "file": "Mathlib/Data/ZMod/Basic.lean",
@@ -112316,6 +112447,7 @@
   "kind": "theorem",
   "line": 83,
   "labels": [
+   "prop:legendre-symbol-properties",
    "thm:primitive-roots-prime"
   ],
   "sha256": null,
@@ -112394,8 +112526,7 @@
   "kind": "theorem",
   "line": 258,
   "labels": [
-   "lem:orders-prime-powers",
-   "thm:units-power-of-two"
+   "lem:orders-prime-powers"
   ],
   "sha256": null,
   "group": 2,
@@ -112422,6 +112553,19 @@
   "line": 198,
   "labels": [
    "lem:orders-prime-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZMod.orderOf_unitFive",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/ZMod/UnitsCyclic.lean",
+  "kind": "theorem",
+  "line": 391,
+  "labels": [
+   "thm:units-power-of-two"
   ],
   "sha256": null,
   "group": 2,
@@ -112467,6 +112611,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ZMod.prodEquivPi_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Data/ZMod/QuotientRing.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "thm:chinese-remainder-integers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ZMod.toAddCircle",
   "source": "mathlib",
   "file": "Mathlib/Topology/Instances/AddCircle/Real.lean",
@@ -112500,6 +112657,34 @@
   "line": 65,
   "labels": [
    "thm:wilson"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZMod.χ₄_eq_neg_one_pow",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/ZModChar.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "prop:legendre-symbol-properties",
+   "thm:jacobi-symbol"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZMod.χ₈_nat_eq_if_mod_eight",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/ZModChar.lean",
+  "kind": "theorem",
+  "line": 151,
+  "labels": [
+   "prop:legendre-symbol-two",
+   "thm:jacobi-symbol"
   ],
   "sha256": null,
   "group": 2,
@@ -131509,6 +131694,58 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "ArithmeticFunction.IsMultiplicative.of_mul_eq_one",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/ArithmeticFunction/Inverse.lean",
+  "kind": "theorem",
+  "line": 31,
+  "labels": [
+   "prop:multiplicative-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ArithmeticFunction.jordanTotient_apply",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/ArithmeticFunction/JordanTotient.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "prop:divisor-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ArithmeticFunction.jordanTotient_def",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/ArithmeticFunction/JordanTotient.lean",
+  "kind": "theorem",
+  "line": 59,
+  "labels": [
+   "prop:divisor-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ArithmeticFunction.jordanTotient_one_apply",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/ArithmeticFunction/JordanTotient.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "prop:divisor-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "BaireMeasurableSet.eventually_eventually_left_iff_mem_residual",
   "source": "tauceti",
   "file": "TauCeti/Topology/Baire/KuratowskiUlam.lean",
@@ -133830,6 +134067,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.FiniteField.two_mul_natCard_range_powMonoidHom_two",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/Finite/EulerCriterion.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "prop:legendre-symbol-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Forcing.IsCCC",
   "source": "tauceti",
   "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
@@ -134933,6 +135183,19 @@
   "line": 217,
   "labels": [
    "def:bounded-mean-oscillation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Multiquadratic.legendreSym_oddPrimeDiscriminant_eq_legendreSym",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Multiquadratic/Legendre/PrimeDiscriminant/Basic.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "ex:reciprocity-three-five"
   ],
   "sha256": null,
   "group": 2,
@@ -139241,6 +139504,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.legendreSym_five_eq_one_iff",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/LegendreSymbol/Five.lean",
+  "kind": "theorem",
+  "line": 33,
+  "labels": [
+   "ex:reciprocity-three-five"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.lowerSemicontinuous_norm_rpow_comp_toWeakSpace_symm",
   "source": "tauceti",
   "file": "TauCeti/Analysis/LocallyConvex/WeakSpace/Norm.lean",
@@ -140002,6 +140278,19 @@
   "line": 179,
   "labels": [
    "thm:locally-convex-metrizable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ZMod.exists_abs_le_sqrt_and_intCast_add_mul_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Data/ZMod/Thue.lean",
+  "kind": "theorem",
+  "line": 39,
+  "labels": [
+   "lem:thue"
   ],
   "sha256": null,
   "group": 2,

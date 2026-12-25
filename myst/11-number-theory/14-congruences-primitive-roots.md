@@ -324,4 +324,5 @@ and Euler are in `Mathlib/FieldTheory/Finite/Basic.lean` by Chris Hughes, Joey v
 treated in `Mathlib/GroupTheory/OrderOfElement.lean` by Johannes Hölzl and Julian Kuelshammer, and in
 `Mathlib/GroupTheory/SpecificGroups/Cyclic.lean` by Johannes Hölzl. The moduli with primitive roots are determined in
 `Mathlib/RingTheory/ZMod/UnitsCyclic.lean` by Antoine Chambert-Loir and Junyan Xu, where a primitive root is a generator of the group
-$(\mathbb{Z}/n\mathbb{Z})^\times$.
+$(\mathbb{Z}/n\mathbb{Z})^\times$. The congruence for the powers of odd integers in {prf:ref}`thm-units-power-of-two` comes from the
+values of the Carmichael function in `Mathlib/NumberTheory/ArithmeticFunction/Carmichael.lean` by Snir Broshi.

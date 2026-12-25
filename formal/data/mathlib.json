@@ -1131,6 +1131,14 @@
    "start": 149,
    "kind": "theorem"
   },
+  "ArithmeticFunction.carmichael_two_pow_of_ne_two": {
+   "file": "Mathlib/NumberTheory/ArithmeticFunction/Carmichael.lean",
+   "module": "Mathlib.NumberTheory.ArithmeticFunction.Carmichael",
+   "line": 140,
+   "end": 152,
+   "start": 138,
+   "kind": "theorem"
+  },
   "ArithmeticFunction.coe_moebius_mul_coe_zeta": {
    "file": "Mathlib/NumberTheory/ArithmeticFunction/Moebius.lean",
    "module": "Mathlib.NumberTheory.ArithmeticFunction.Moebius",
@@ -1210,6 +1218,14 @@
    "end": 122,
    "start": 120,
    "kind": "def"
+  },
+  "ArithmeticFunction.pow_carmichael": {
+   "file": "Mathlib/NumberTheory/ArithmeticFunction/Carmichael.lean",
+   "module": "Mathlib.NumberTheory.ArithmeticFunction.Carmichael",
+   "line": 74,
+   "end": 78,
+   "start": 73,
+   "kind": "theorem"
   },
   "ArithmeticFunction.self_mul_dirichletInverse": {
    "file": "Mathlib/NumberTheory/ArithmeticFunction/Defs.lean",
@@ -6130,6 +6146,14 @@
    "end": 780,
    "start": 770,
    "kind": "theorem"
+  },
+  "CharP.char_prime_of_ne_zero": {
+   "file": "Mathlib/Algebra/CharP/Defs.lean",
+   "module": "Mathlib.Algebra.CharP.Defs",
+   "line": 254,
+   "end": 255,
+   "start": 253,
+   "kind": "lemma"
   },
   "Circle.isCoveringMap_exp": {
    "file": "Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean",
@@ -25639,6 +25663,14 @@
    "start": 39,
    "kind": "theorem"
   },
+  "Int.modEq_iff_dvd": {
+   "file": "Mathlib/Data/Int/ModEq.lean",
+   "module": "Mathlib.Data.Int.ModEq",
+   "line": 104,
+   "end": 106,
+   "start": 104,
+   "kind": "theorem"
+  },
   "Int.pairwise_one_le_dist": {
    "file": "Mathlib/Topology/Instances/Int.lean",
    "module": "Mathlib.Topology.Instances.Int",
@@ -27805,6 +27837,14 @@
    "end": 157,
    "start": 154,
    "kind": "lemma"
+  },
+  "IsCyclic.card_powMonoidHom_range": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.Cyclic",
+   "line": 742,
+   "end": 746,
+   "start": 738,
+   "kind": "theorem"
   },
   "IsDenseEmbedding": {
    "file": "Mathlib/Topology/DenseEmbedding.lean",
@@ -41118,6 +41158,14 @@
    "start": 224,
    "kind": "theorem"
   },
+  "Nat.card_zpowers": {
+   "file": "Mathlib/Data/ZMod/QuotientGroup.lean",
+   "module": "Mathlib.Data.ZMod.QuotientGroup",
+   "line": 160,
+   "end": 162,
+   "start": 158,
+   "kind": "theorem"
+  },
   "Nat.cofinite_eq_atTop": {
    "file": "Mathlib/Order/Filter/Cofinite.lean",
    "module": "Mathlib.Order.Filter.Cofinite",
@@ -41516,6 +41564,14 @@
    "line": 130,
    "end": 133,
    "start": 129,
+   "kind": "theorem"
+  },
+  "Nat.prime_iff_prime_int": {
+   "file": "Mathlib/Data/Nat/Prime/Int.lean",
+   "module": "Mathlib.Data.Nat.Prime.Int",
+   "line": 27,
+   "end": 36,
+   "start": 27,
    "kind": "theorem"
   },
   "Nat.prime_of_mem_primeFactorsList": {
@@ -57845,6 +57901,14 @@
    "start": 220,
    "kind": "theorem"
   },
+  "Subgroup.card_eq_iff_eq_top": {
+   "file": "Mathlib/Algebra/Group/Subgroup/Finite.lean",
+   "module": "Mathlib.Algebra.Group.Subgroup.Finite",
+   "line": 125,
+   "end": 126,
+   "start": 124,
+   "kind": "theorem"
+  },
   "Subgroup.closure_mul_image_eq": {
    "file": "Mathlib/GroupTheory/Schreier.lean",
    "module": "Mathlib.GroupTheory.Schreier",
@@ -66523,6 +66587,14 @@
    "start": 469,
    "kind": "def"
   },
+  "Units.orderOf_neg_one": {
+   "file": "Mathlib/GroupTheory/OrderOfElement.lean",
+   "module": "Mathlib.GroupTheory.OrderOfElement",
+   "line": 553,
+   "end": 555,
+   "start": 551,
+   "kind": "theorem"
+  },
   "Units.range_embedProduct": {
    "file": "Mathlib/Topology/Algebra/Group/Units.lean",
    "module": "Mathlib.Topology.Algebra.Group.Units",
@@ -68586,6 +68658,14 @@
    "start": 196,
    "kind": "lemma"
   },
+  "ZMod.charP": {
+   "file": "Mathlib/Data/ZMod/Basic.lean",
+   "module": "Mathlib.Data.ZMod.Basic",
+   "line": 110,
+   "end": 115,
+   "start": 110,
+   "kind": "instance"
+  },
   "ZMod.chineseRemainder": {
    "file": "Mathlib/Data/ZMod/Basic.lean",
    "module": "Mathlib.Data.ZMod.Basic",
@@ -68768,6 +68848,14 @@
    "start": 198,
    "kind": "theorem"
   },
+  "ZMod.orderOf_unitFive": {
+   "file": "Mathlib/RingTheory/ZMod/UnitsCyclic.lean",
+   "module": "Mathlib.RingTheory.ZMod.UnitsCyclic",
+   "line": 391,
+   "end": 394,
+   "start": 390,
+   "kind": "theorem"
+  },
   "ZMod.pow_card": {
    "file": "Mathlib/FieldTheory/Finite/Basic.lean",
    "module": "Mathlib.FieldTheory.Finite.Basic",
@@ -68791,6 +68879,14 @@
    "end": 85,
    "start": 76,
    "kind": "def"
+  },
+  "ZMod.prodEquivPi_apply": {
+   "file": "Mathlib/Data/ZMod/QuotientRing.lean",
+   "module": "Mathlib.Data.ZMod.QuotientRing",
+   "line": 89,
+   "end": 93,
+   "start": 88,
+   "kind": "theorem"
   },
   "ZMod.toAddCircle": {
    "file": "Mathlib/Topology/Instances/AddCircle/Real.lean",
@@ -68827,6 +68923,22 @@
      "Wilson's theorem"
     ]
    ]
+  },
+  "ZMod.χ₄_eq_neg_one_pow": {
+   "file": "Mathlib/NumberTheory/LegendreSymbol/ZModChar.lean",
+   "module": "Mathlib.NumberTheory.LegendreSymbol.ZModChar",
+   "line": 78,
+   "end": 86,
+   "start": 77,
+   "kind": "theorem"
+  },
+  "ZMod.χ₈_nat_eq_if_mod_eight": {
+   "file": "Mathlib/NumberTheory/LegendreSymbol/ZModChar.lean",
+   "module": "Mathlib.NumberTheory.LegendreSymbol.ZModChar",
+   "line": 151,
+   "end": 153,
+   "start": 151,
+   "kind": "theorem"
   },
   "ZeroAtInftyContinuousMap": {
    "file": "Mathlib/Topology/ContinuousMap/ZeroAtInfty.lean",

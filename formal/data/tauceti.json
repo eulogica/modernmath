@@ -19,6 +19,38 @@
    "start": 58,
    "kind": "theorem"
   },
+  "ArithmeticFunction.IsMultiplicative.of_mul_eq_one": {
+   "file": "TauCeti/NumberTheory/ArithmeticFunction/Inverse.lean",
+   "module": "TauCeti.NumberTheory.ArithmeticFunction.Inverse",
+   "line": 31,
+   "end": 64,
+   "start": 29,
+   "kind": "theorem"
+  },
+  "ArithmeticFunction.jordanTotient_apply": {
+   "file": "TauCeti/NumberTheory/ArithmeticFunction/JordanTotient.lean",
+   "module": "TauCeti.NumberTheory.ArithmeticFunction.JordanTotient",
+   "line": 61,
+   "end": 68,
+   "start": 61,
+   "kind": "theorem"
+  },
+  "ArithmeticFunction.jordanTotient_def": {
+   "file": "TauCeti/NumberTheory/ArithmeticFunction/JordanTotient.lean",
+   "module": "TauCeti.NumberTheory.ArithmeticFunction.JordanTotient",
+   "line": 59,
+   "end": 59,
+   "start": 59,
+   "kind": "theorem"
+  },
+  "ArithmeticFunction.jordanTotient_one_apply": {
+   "file": "TauCeti/NumberTheory/ArithmeticFunction/JordanTotient.lean",
+   "module": "TauCeti.NumberTheory.ArithmeticFunction.JordanTotient",
+   "line": 138,
+   "end": 143,
+   "start": 136,
+   "kind": "theorem"
+  },
   "BaireMeasurableSet.eventually_eventually_left_iff_mem_residual": {
    "file": "TauCeti/Topology/Baire/KuratowskiUlam.lean",
    "module": "TauCeti.Topology.Baire.KuratowskiUlam",
@@ -1443,6 +1475,14 @@
    "start": 244,
    "kind": "theorem"
   },
+  "TauCeti.FiniteField.two_mul_natCard_range_powMonoidHom_two": {
+   "file": "TauCeti/FieldTheory/Finite/EulerCriterion.lean",
+   "module": "TauCeti.FieldTheory.Finite.EulerCriterion",
+   "line": 100,
+   "end": 108,
+   "start": 97,
+   "kind": "theorem"
+  },
   "TauCeti.Forcing.IsCCC": {
    "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
    "module": "TauCeti.SetTheory.Forcing.ChainCondition",
@@ -2122,6 +2162,14 @@
    "end": 218,
    "start": 215,
    "kind": "def"
+  },
+  "TauCeti.Multiquadratic.legendreSym_oddPrimeDiscriminant_eq_legendreSym": {
+   "file": "TauCeti/NumberTheory/Multiquadratic/Legendre/PrimeDiscriminant/Basic.lean",
+   "module": "TauCeti.NumberTheory.Multiquadratic.Legendre.PrimeDiscriminant.Basic",
+   "line": 68,
+   "end": 81,
+   "start": 65,
+   "kind": "theorem"
   },
   "TauCeti.PDE.IsWeakSolutionDirichlet": {
    "file": "TauCeti/Analysis/PDE/DirichletProblem.lean",
@@ -4763,6 +4811,14 @@
    "start": 81,
    "kind": "theorem"
   },
+  "TauCeti.legendreSym_five_eq_one_iff": {
+   "file": "TauCeti/NumberTheory/LegendreSymbol/Five.lean",
+   "module": "TauCeti.NumberTheory.LegendreSymbol.Five",
+   "line": 33,
+   "end": 46,
+   "start": 30,
+   "kind": "theorem"
+  },
   "TauCeti.lowerSemicontinuous_norm_rpow_comp_toWeakSpace_symm": {
    "file": "TauCeti/Analysis/LocallyConvex/WeakSpace/Norm.lean",
    "module": "TauCeti.Analysis.LocallyConvex.WeakSpace.Norm",
@@ -5233,6 +5289,14 @@
    "line": 179,
    "end": 188,
    "start": 176,
+   "kind": "theorem"
+  },
+  "ZMod.exists_abs_le_sqrt_and_intCast_add_mul_eq_zero": {
+   "file": "TauCeti/Data/ZMod/Thue.lean",
+   "module": "TauCeti.Data.ZMod.Thue",
+   "line": 39,
+   "end": 56,
+   "start": 36,
    "kind": "theorem"
   }
  }

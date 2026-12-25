@@ -249,7 +249,10 @@ not sums of three squares (Chapter VIII, p. 276 of {cite}`Dickson1920`).
 % formalisation-note
 
 The results on sums of two squares are formalised in `Mathlib/NumberTheory/SumTwoSquares.lean` by Chris Hughes and Michael Stoll. The
-theorem on prime numbers is derived there from the factorisation in the ring of the Gaussian integers, and the uniqueness in
-{prf:ref}`thm-fermat-two-squares` does not seem to be in Mathlib. The four-square theorem is formalised in
-`Mathlib/NumberTheory/SumFourSquares.lean` by Chris Hughes, with the proof that is given here. {prf:ref}`lem-thue` and
-{prf:ref}`prop-not-three-squares` do not seem to be in Mathlib.
+theorem on prime numbers is derived there from the factorisation in the ring of the Gaussian integers. Another proof of it, by involutions
+of a finite set, is in the file `Archive/ZagierTwoSquares.lean` of the repository of Mathlib, by Jeremy Tan and Thomas Browning. The
+four-square theorem is formalised in `Mathlib/NumberTheory/SumFourSquares.lean` by Chris Hughes, with the proof that is given here.
+{prf:ref}`lem-thue` does not seem to be in Mathlib, but it is formalised in Tau Ceti by the Tau Ceti contributors, in
+`TauCeti/Data/ZMod/Thue.lean`. Three results do not seem to be in either library: that the two integers in
+{prf:ref}`prop-primitive-two-squares` can be chosen coprime, the uniqueness in {prf:ref}`thm-fermat-two-squares`, and
+{prf:ref}`prop-not-three-squares`.
