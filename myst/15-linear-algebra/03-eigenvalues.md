@@ -12,9 +12,9 @@ its computation ({prf:ref}`prop-characteristic-polynomial`); the Cayley–Hamilt
 comparison of $AB$ and $BA$ ({prf:ref}`prop-characteristic-polynomials-of-products`); eigenvalues, eigenvectors, and eigenspaces
 ({prf:ref}`def-eigenvalue`), with the independence of eigenvectors ({prf:ref}`thm-independence-of-eigenvectors`); the minimal polynomial
 ({prf:ref}`def-minimal-polynomial` and {prf:ref}`prop-minimal-polynomial`); the description of the eigenvalues as the zeros of
-both polynomials, and their existence over algebraically closed fields ({prf:ref}`thm-eigenvalues-as-zeros`); the trace and the determinant in terms
-of the eigenvalues ({prf:ref}`cor-trace-determinant-eigenvalues`); nilpotent endomorphisms ({prf:ref}`prop-nilpotent-endomorphisms`); and
-examples ({prf:ref}`ex-eigenvalue-examples`).
+both polynomials, and their existence over algebraically closed fields ({prf:ref}`thm-eigenvalues-as-zeros`); the trace and the
+determinant in terms of the eigenvalues ({prf:ref}`cor-trace-determinant-eigenvalues`); nilpotent endomorphisms
+({prf:ref}`prop-nilpotent-endomorphisms`); and examples ({prf:ref}`ex-eigenvalue-examples`).
 
 **Conventions.** On this page $R$ is a commutative ring with unit element, $K$ is a field, and $m,n\geq0$ are integers. Matrices, their
 determinants, bases of modules, and the matrix of an endomorphism are as on the page Determinants ({prf:ref}`def-determinant`
@@ -47,8 +47,8 @@ The *characteristic polynomial* of a matrix $A\in M_n(R)$ is the determinant
 $$
 \chi_A=\det(t\,1_n-A)\in R[t]
 $$
-of a matrix with entries in the polynomial ring $R[t]$. Let $M$ be a module over $R$ with a finite basis, let $f$ be an endomorphism of $M$, and let $A$ be
-its matrix with respect to a basis. The *characteristic polynomial* of $f$ is $\chi_f=\chi_A$, and the *trace* of $f$ is
+of a matrix with entries in the polynomial ring $R[t]$. Let $M$ be a module over $R$ with a finite basis, let $f$ be an endomorphism of $M$,
+and let $A$ be its matrix with respect to a basis. The *characteristic polynomial* of $f$ is $\chi_f=\chi_A$, and the *trace* of $f$ is
 $\operatorname{tr}f=\operatorname{tr}A$. They do not depend on the basis: for another basis we get the matrix $P^{-1}AP$ with an invertible $P$, and
 $t\,1_n-P^{-1}AP=P^{-1}(t\,1_n-A)P$.
 :::
@@ -58,10 +58,11 @@ $t\,1_n-P^{-1}AP=P^{-1}(t\,1_n-A)P$.
 
 Let $A\in M_n(R)$.
 
-1. We have $\chi_A=\sum_{k=0}^n(-1)^ks_k(A)\,t^{n-k}$, where $s_k(A)$ is the sum of the principal $k$-minors of $A$. In particular $\chi_A$ is monic of
-   degree $n$ if $R\neq0$, its constant term is $(-1)^n\det A$, and the coefficient of $t^{n-1}$ is $-\operatorname{tr}A$ if $n\geq1$.
-1. The transposed matrix $A^{\mathsf T}$ has the characteristic polynomial $\chi_A$. If $\varphi\colon R\to S$ is a homomorphism of commutative rings, then
-   $\chi_{\varphi(A)}$ arises from $\chi_A$ by application of $\varphi$ to the coefficients.
+1. We have $\chi_A=\sum_{k=0}^n(-1)^ks_k(A)\,t^{n-k}$, where $s_k(A)$ is the sum of the principal $k$-minors of $A$. In particular
+   $\chi_A$ is monic of degree $n$ if $R\neq0$, its constant term is $(-1)^n\det A$, and the coefficient of $t^{n-1}$ is
+   $-\operatorname{tr}A$ if $n\geq1$.
+1. The transposed matrix $A^{\mathsf T}$ has the characteristic polynomial $\chi_A$. If $\varphi\colon R\to S$ is a homomorphism of
+   commutative rings, then $\chi_{\varphi(A)}$ arises from $\chi_A$ by application of $\varphi$ to the coefficients.
 1. If $A=\begin{pmatrix}B&C\\0&D\end{pmatrix}$ or $A=\begin{pmatrix}B&0\\C&D\end{pmatrix}$ with square matrices $B$ and $D$, then
    $\chi_A=\chi_B\chi_D$. If $a_{ij}=0$ for all $i>j$, then $\chi_A=(t-a_{11})\cdots(t-a_{nn})$.
 1. Let $f$ be an endomorphism of a finite-dimensional vector space $V$ and let $U$ be a subspace with $f(U)\subseteq U$. Then
@@ -73,17 +74,17 @@ Let $A\in M_n(R)$.
 $$
 \chi_A=\sum_{J\subseteq\{1,\dots,n\}}t^{n-|J|}(-1)^{|J|}\det A^{(J)},
 $$
-where $A^{(J)}$ has the $j$-th column $v_j$ for $j\in J$ and $e_j$ for $j\notin J$. If we permute the rows and the columns of $A^{(J)}$ in the same way, so
-that the indices in $J$ come first, in their order, the determinant is multiplied by the square of a sign, and the matrix becomes
+where $A^{(J)}$ has the $j$-th column $v_j$ for $j\in J$ and $e_j$ for $j\notin J$. If we permute the rows and the columns of $A^{(J)}$ in
+the same way, so that the indices in $J$ come first, in their order, the determinant is multiplied by the square of a sign, and the matrix becomes
 $$
 \begin{pmatrix}A_J&0\\ *&1_{n-|J|}\end{pmatrix},
 $$
-where $A_J$ consists of the entries $a_{ij}$ with $i,j\in J$. So $\det A^{(J)}=\det A_J$ by {prf:ref}`prop-determinant-rules`(3). For $k=0$, $k=1$, and
-$k=n$ the sum $s_k(A)$ is $1$, $\operatorname{tr}A$, and $\det A$.
+where $A_J$ consists of the entries $a_{ij}$ with $i,j\in J$. So $\det A^{(J)}=\det A_J$ by {prf:ref}`prop-determinant-rules`(3). For
+$k=0$, $k=1$, and $k=n$ the sum $s_k(A)$ is $1$, $\operatorname{tr}A$, and $\det A$.
 
-(2) and (3) follow from {prf:ref}`prop-determinant-transpose` and {prf:ref}`prop-determinant-rules`, applied to $t\,1_n-A$ over $R[t]$. (4) In a
-basis of $V$ that extends a basis of $U$ ({prf:ref}`thm-existence-of-bases`) the matrix of $f$ has the first form in (3), where $B$ is the matrix
-of $f|_U$ and $D$ is the matrix of $\bar f$.
+(2) and (3) follow from {prf:ref}`prop-determinant-transpose` and {prf:ref}`prop-determinant-rules`, applied to $t\,1_n-A$
+over $R[t]$. (4) In a basis of $V$ that extends a basis of $U$ ({prf:ref}`thm-existence-of-bases`) the matrix of $f$ has the first form
+in (3), where $B$ is the matrix of $f|_U$ and $D$ is the matrix of $\bar f$.
 :::
 
 :::{prf:theorem} Cayley–Hamilton theorem
@@ -93,9 +94,10 @@ For every matrix $A\in M_n(R)$ we have $\chi_A(A)=0$. For every endomorphism $f$
 :::
 
 :::{prf:proof}
-The second statement follows from the first, since the matrix of $p(f)$ is $p(A)$ if $A$ is the matrix of $f$. Let $B=\operatorname{adj}(t\,1_n-A)$. We sort
-its entries by the powers of $t$ and write $B=\sum_{k=0}^dt^kB_k$ with $B_k\in M_n(R)$, and $\chi_A=\sum_{k=0}^{d+1}c_kt^k$, where $d$ is large enough. By
-{prf:ref}`thm-adjugate-inverse` over the ring $R[t]$ we have $(t\,1_n-A)B=\chi_A\,1_n$. The coefficients of $t^k$ on both sides are
+The second statement follows from the first, since the matrix of $p(f)$ is $p(A)$ if $A$ is the matrix of $f$. Let
+$B=\operatorname{adj}(t\,1_n-A)$. We sort its entries by the powers of $t$ and write $B=\sum_{k=0}^dt^kB_k$ with $B_k\in M_n(R)$, and
+$\chi_A=\sum_{k=0}^{d+1}c_kt^k$, where $d$ is large enough. By {prf:ref}`thm-adjugate-inverse` over the ring $R[t]$ we have
+$(t\,1_n-A)B=\chi_A\,1_n$. The coefficients of $t^k$ on both sides are
 $$
 B_{k-1}-AB_k=c_k1_n\qquad(0\leq k\leq d+1),
 $$
@@ -123,21 +125,22 @@ $$
 \begin{pmatrix}1_m&0\\-B&t\,1_n\end{pmatrix}\begin{pmatrix}t\,1_m&A\\B&1_n\end{pmatrix}&=\begin{pmatrix}t\,1_m&A\\0&t\,1_n-BA\end{pmatrix}.
 \end{aligned}
 $$
-Let $d$ be the determinant of the matrix that occurs in both products. By {prf:ref}`thm-determinant-product` and {prf:ref}`prop-determinant-rules` the
-first equation gives $d=\chi_{AB}$, and the second gives $t^nd=t^m\chi_{BA}$. For $m=n$ we can cancel the power of $t$. For $t=1$ we get
-$\det(1_m-AB)=\det(1_n-BA)$, and we replace $A$ by $-A$.
+Let $d$ be the determinant of the matrix that occurs in both products. By {prf:ref}`thm-determinant-product` and
+{prf:ref}`prop-determinant-rules` the first equation gives $d=\chi_{AB}$, and the second gives $t^nd=t^m\chi_{BA}$. For $m=n$ we can
+cancel the power of $t$. For $t=1$ we get $\det(1_m-AB)=\det(1_n-BA)$, and we replace $A$ by $-A$.
 :::
 
 :::{prf:definition} Eigenvalues, eigenvectors, and eigenspaces
 :label: def-eigenvalue
 
-Let $V$ be a vector space over $K$, of any dimension, let $f$ be an endomorphism of $V$, and let $\lambda\in K$. The *eigenspace* of $f$ for $\lambda$ is
-the subspace
+Let $V$ be a vector space over $K$, of any dimension, let $f$ be an endomorphism of $V$, and let $\lambda\in K$. The *eigenspace* of
+$f$ for $\lambda$ is the subspace
 $$
 E_\lambda(f)=\ker(f-\lambda)=\{v\in V: f(v)=\lambda v\}.
 $$
-The scalar $\lambda$ is an *eigenvalue* of $f$ if $E_\lambda(f)\neq\{0\}$, and then the vectors $v\neq0$ in $E_\lambda(f)$ are the *eigenvectors* of $f$
-for $\lambda$. The eigenvalues and eigenvectors of a matrix $A\in M_n(K)$ are those of the endomorphism $x\mapsto Ax$ of $K^n$.
+The scalar $\lambda$ is an *eigenvalue* of $f$ if $E_\lambda(f)\neq\{0\}$, and then the vectors $v\neq0$ in $E_\lambda(f)$ are the
+*eigenvectors* of $f$ for $\lambda$. The eigenvalues and eigenvectors of a matrix $A\in M_n(K)$ are those of the endomorphism
+$x\mapsto Ax$ of $K^n$.
 :::
 
 :::{prf:theorem} Independence of eigenvectors
@@ -150,17 +153,18 @@ $V$ has finite dimension $n$, then $f$ has at most $n$ eigenvalues.
 
 :::{prf:proof}
 By induction on $k$; for $k\leq1$ there is nothing to prove. If we apply $f-\lambda_k$ to $v_1+\dots+v_k=0$, we get
-$\sum_{i<k}(\lambda_i-\lambda_k)v_i=0$. The summands are in $E_{\lambda_i}(f)$, so they are zero by the induction hypothesis, and $v_i=0$ for $i<k$ since
-$\lambda_i\neq\lambda_k$. Then also $v_k=0$. If $v_1,\dots,v_k$ are eigenvectors and $\sum_ic_iv_i=0$, then every $c_iv_i$ is $0$, and $c_i=0$. So $k\leq n$ by
-{prf:ref}`prop-dimension-of-subspaces`(1).
+$\sum_{i<k}(\lambda_i-\lambda_k)v_i=0$. The summands are in $E_{\lambda_i}(f)$, so they are zero by the induction hypothesis, and $v_i=0$
+for $i<k$ since $\lambda_i\neq\lambda_k$. Then also $v_k=0$. If $v_1,\dots,v_k$ are eigenvectors and $\sum_ic_iv_i=0$, then every $c_iv_i$
+is $0$, and $c_i=0$. So $k\leq n$ by {prf:ref}`prop-dimension-of-subspaces`(1).
 :::
 
 :::{prf:definition} Minimal polynomial
 :label: def-minimal-polynomial
 
-Let $f$ be an endomorphism of a vector space over $K$ for which there is a polynomial $p\neq0$ in $K[t]$ with $p(f)=0$. The *minimal polynomial* $\mu_f$ of $f$ is
-the monic polynomial of the smallest degree with $\mu_f(f)=0$. It is unique, since the difference of two such polynomials has a smaller degree. It
-exists for every endomorphism of a space of finite dimension $n$, because the $n^2+1$ endomorphisms $1,f,\dots,f^{n^2}$ are linearly dependent.
+Let $f$ be an endomorphism of a vector space over $K$ for which there is a polynomial $p\neq0$ in $K[t]$ with $p(f)=0$. The
+*minimal polynomial* $\mu_f$ of $f$ is the monic polynomial of the smallest degree with $\mu_f(f)=0$. It is unique, since the
+difference of two such polynomials has a smaller degree. It exists for every endomorphism of a space of finite dimension $n$, because the
+$n^2+1$ endomorphisms $1,f,\dots,f^{n^2}$ are linearly dependent.
 :::
 
 :::{prf:proposition} Minimal and characteristic polynomial
@@ -169,20 +173,21 @@ exists for every endomorphism of a space of finite dimension $n$, because the $n
 Let $f$ be an endomorphism of a vector space $V$ over $K$ that has a minimal polynomial, and let $p\in K[t]$.
 
 1. We have $p(f)=0$ if and only if $\mu_f$ divides $p$.
-1. If $V$ has finite dimension $n$, then $\mu_f$ divides $\chi_f$, and $\chi_f$ divides $\mu_f^n$. So $\mu_f$ and $\chi_f$ have the same irreducible factors, and
-   the degree of $\mu_f$ is at most $n$.
+1. If $V$ has finite dimension $n$, then $\mu_f$ divides $\chi_f$, and $\chi_f$ divides $\mu_f^n$. So $\mu_f$ and $\chi_f$ have the same
+   irreducible factors, and the degree of $\mu_f$ is at most $n$.
 :::
 
 :::{prf:proof}
-(1) Division with remainder gives $p=q\mu_f+r$, where $r=0$ or $r$ has a smaller degree than $\mu_f$. Then $p(f)=r(f)$. If this is $0$, then $r=0$, since otherwise a
-multiple of $r$ would be a monic polynomial of smaller degree that is zero at $f$.
+(1) Division with remainder gives $p=q\mu_f+r$, where $r=0$ or $r$ has a smaller degree than $\mu_f$. Then $p(f)=r(f)$. If this is $0$, then
+$r=0$, since otherwise a multiple of $r$ would be a monic polynomial of smaller degree that is zero at $f$.
 
-(2) By the Cayley–Hamilton theorem ({prf:ref}`thm-cayley-hamilton`) and (1) $\mu_f$ divides $\chi_f$. Let $A$ be the matrix of $f$ with respect to a basis, and let
-$\mu_f=\sum_kc_kt^k$. As $\mu_f(A)=0$,
+(2) By the Cayley–Hamilton theorem ({prf:ref}`thm-cayley-hamilton`) and (1) $\mu_f$ divides $\chi_f$. Let $A$ be the matrix of $f$ with
+respect to a basis, and let $\mu_f=\sum_kc_kt^k$. As $\mu_f(A)=0$,
 $$
 \mu_f\,1_n=\sum_kc_k\bigl(t^k1_n-A^k\bigr)=(t\,1_n-A)\,C,\qquad C=\sum_{k\geq1}c_k\sum_{i=0}^{k-1}t^iA^{k-1-i}.
 $$
-The determinants of both sides are $\mu_f^n=\chi_f\det C$. An irreducible factor of $\chi_f$ divides $\mu_f^n$, and hence $\mu_f$. The degree of $\chi_f$ is $n$.
+The determinants of both sides are $\mu_f^n=\chi_f\det C$. An irreducible factor of $\chi_f$ divides $\mu_f^n$, and hence $\mu_f$. The
+degree of $\chi_f$ is $n$.
 :::
 
 :::{prf:theorem} Eigenvalues as zeros of the characteristic and of the minimal polynomial
@@ -196,9 +201,10 @@ Let $f$ be an endomorphism of a finite-dimensional vector space $V$ over $K$.
 :::
 
 :::{prf:proof}
-(1) By {prf:ref}`prop-determinant-rules`(2), for the homomorphism $K[t]\to K$ with $t\mapsto\lambda$, we have $\chi_f(\lambda)=\det(\lambda-f)$. By
-{prf:ref}`prop-determinant-endomorphism`(3) this is zero if and only if $f-\lambda$ is not bijective, and if and only if it is not injective, that is, $\lambda$ is
-an eigenvalue. If $f(v)=\lambda v$ with $v\neq0$, then $0=\mu_f(f)(v)=\mu_f(\lambda)v$, so $\mu_f(\lambda)=0$. If $\mu_f(\lambda)=0$, then $\chi_f(\lambda)=0$ by
+(1) By {prf:ref}`prop-determinant-rules`(2), for the homomorphism $K[t]\to K$ with $t\mapsto\lambda$, we have
+$\chi_f(\lambda)=\det(\lambda-f)$. By {prf:ref}`prop-determinant-endomorphism`(3) this is zero if and only if $f-\lambda$ is not
+bijective, and if and only if it is not injective, that is, $\lambda$ is an eigenvalue. If $f(v)=\lambda v$ with $v\neq0$, then
+$0=\mu_f(f)(v)=\mu_f(\lambda)v$, so $\mu_f(\lambda)=0$. If $\mu_f(\lambda)=0$, then $\chi_f(\lambda)=0$ by
 {prf:ref}`prop-minimal-polynomial`(2).
 
 (2) By {prf:ref}`prop-characteristic-polynomial`(1) the degree of $\chi_f$ is $\dim V\geq1$, so $\chi_f$ has a zero in $K$.
@@ -212,13 +218,13 @@ $\lambda_1,\dots,\lambda_n\in R$. Then
 $$
 \operatorname{tr}f=\lambda_1+\dots+\lambda_n\qquad\text{and}\qquad\det f=\lambda_1\cdots\lambda_n.
 $$
-If $R$ is an algebraically closed field, $\chi_f$ has this form, and the $\lambda_i$ are the eigenvalues of $f$, each repeated according to its multiplicity as a zero
-of $\chi_f$.
+If $R$ is an algebraically closed field, $\chi_f$ has this form, and the $\lambda_i$ are the eigenvalues of $f$, each repeated according to
+its multiplicity as a zero of $\chi_f$.
 :::
 
 :::{prf:proof}
-Compare the coefficient of $t^{n-1}$, for $n\geq1$, and the constant term with those in {prf:ref}`prop-characteristic-polynomial`(1). The last statement is
-{prf:ref}`thm-eigenvalues-as-zeros`(1).
+Compare the coefficient of $t^{n-1}$, for $n\geq1$, and the constant term with those in {prf:ref}`prop-characteristic-polynomial`(1).
+The last statement is {prf:ref}`thm-eigenvalues-as-zeros`(1).
 :::
 
 :::{prf:proposition} Nilpotent endomorphisms
@@ -235,8 +241,9 @@ In this case $\operatorname{tr}f=0$, and $0$ is the only eigenvalue of $f$ if $n
 :::
 
 :::{prf:proof}
-If $f^k=0$, then $\mu_f$ divides $t^k$, so $t$ is the only irreducible factor that $\mu_f$ and $\chi_f$ can have ({prf:ref}`prop-minimal-polynomial`), and
-$\chi_f$ is monic of degree $n$; hence (1) implies (3). By the Cayley–Hamilton theorem (3) implies (2). If $f^n=0$, then $f^{n+1}=0$; so (2) implies (1), also for $n=0$. Clearly (1) implies (4). If (4) holds, then for a
+If $f^k=0$, then $\mu_f$ divides $t^k$, so $t$ is the only irreducible factor that $\mu_f$ and $\chi_f$ can have
+({prf:ref}`prop-minimal-polynomial`), and $\chi_f$ is monic of degree $n$; hence (1) implies (3). By the Cayley–Hamilton theorem (3)
+implies (2). If $f^n=0$, then $f^{n+1}=0$; so (2) implies (1), also for $n=0$. Clearly (1) implies (4). If (4) holds, then for a
 basis $b_1,\dots,b_n$ of $V$ and $k\geq1$ large enough $f^k(b_i)=0$ for every $i$, so $f^k=0$. The last statements follow from (3), by
 {prf:ref}`prop-characteristic-polynomial`(1) and {prf:ref}`thm-eigenvalues-as-zeros`(1).
 :::
@@ -244,17 +251,18 @@ basis $b_1,\dots,b_n$ of $V$ and $k\geq1$ large enough $f^k(b_i)=0$ for every $i
 :::{prf:example} Endomorphisms without eigenvalues
 :label: ex-eigenvalue-examples
 
-Let $A\in M_2(\mathbb{R})$ be the matrix with rows $(0,-1)$ and $(1,0)$, which describes the rotation of the plane by a right angle. Its characteristic polynomial is
-$t^2+1$. So $A$ has no eigenvalue in $\mathbb{R}$, and as a matrix over $\mathbb{C}$ it has the eigenvalues $i$ and $-i$, with the eigenvectors $(1,-i)$ and
-$(1,i)$.
+Let $A\in M_2(\mathbb{R})$ be the matrix with rows $(0,-1)$ and $(1,0)$, which describes the rotation of the plane by a right angle. Its
+characteristic polynomial is $t^2+1$. So $A$ has no eigenvalue in $\mathbb{R}$, and as a matrix over $\mathbb{C}$ it has the eigenvalues $i$
+and $-i$, with the eigenvectors $(1,-i)$ and $(1,i)$.
 
-For spaces of infinite dimension {prf:ref}`thm-eigenvalues-as-zeros` and {prf:ref}`prop-nilpotent-endomorphisms` have no counterpart. On the space $K[t]$ of
-polynomials the multiplication by $t$ has no eigenvalue, whatever the field $K$ is, since $(t-\lambda)p=0$ implies $p=0$. For every polynomial $q\neq0$ the
-endomorphism $q(t)$ is the multiplication by $q$ and is not zero, so there is no minimal polynomial. The endomorphism $p\mapsto(p-p(0))/t$ satisfies (4) of
-{prf:ref}`prop-nilpotent-endomorphisms` and is not nilpotent.
+For spaces of infinite dimension {prf:ref}`thm-eigenvalues-as-zeros` and {prf:ref}`prop-nilpotent-endomorphisms` have no
+counterpart. On the space $K[t]$ of polynomials the multiplication by $t$ has no eigenvalue, whatever the field $K$ is, since
+$(t-\lambda)p=0$ implies $p=0$. For every polynomial $q\neq0$ the endomorphism $q(t)$ is the multiplication by $q$ and is not zero, so there
+is no minimal polynomial. The endomorphism $p\mapsto(p-p(0))/t$ satisfies (4) of {prf:ref}`prop-nilpotent-endomorphisms` and is not nilpotent.
 :::
 
-For a bounded operator on a complex Banach space the eigenvalues form the point spectrum, a part of the spectrum ({prf:ref}`def-operator-spectrum`).
+For a bounded operator on a complex Banach space the eigenvalues form the point spectrum, a part of the spectrum
+({prf:ref}`def-operator-spectrum`).
 
 % history
 
@@ -276,7 +284,8 @@ and the complex numbers.
 % formalisation-note
 
 The formalisation links on this page point to the directory `Mathlib/LinearAlgebra` of Mathlib. The characteristic polynomial is in
-`Matrix/Charpoly` (by Kim Morrison, Aaron Anderson, Jalex Stark, Slava Naprienko, and others) for matrices and in `Charpoly` (by Riccardo Brasca) for
-endomorphisms, and the trace is in `Matrix/Trace` and `Trace` (by Johannes Hölzl, Patrick Massot, Casper Putz, Anne Baanen, and Antoine Labelle).
-Eigenvalues and eigenspaces are in `Eigenspace` (by Alexander Bentkamp, Lawrence Wu, Johan Commelin, and others). There the
-eigenspaces are defined for endomorphisms of modules over a commutative ring, as a case of the generalised eigenspaces.
+`Matrix/Charpoly` (by Kim Morrison, Aaron Anderson, Jalex Stark, Slava Naprienko, and others) for matrices and in `Charpoly`
+(by Riccardo Brasca) for endomorphisms, and the trace is in `Matrix/Trace` and `Trace` (by Johannes Hölzl, Patrick Massot,
+Casper Putz, Anne Baanen, and Antoine Labelle). Eigenvalues and eigenspaces are in `Eigenspace` (by Alexander Bentkamp, Lawrence Wu,
+Johan Commelin, and others). There the eigenspaces are defined for endomorphisms of modules over a commutative ring, as a case of the
+generalised eigenspaces.

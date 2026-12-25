@@ -123,10 +123,10 @@ $$
 
 :::{prf:proof}
 (1) Every product in the Leibniz formula has exactly one factor from each column, so $\det$ is multilinear in the columns. Let the columns
-$j\neq k$ of $A$ be equal, and let $\tau$ be the transposition that interchanges $j$ and $k$. The products for $\sigma$ and for $\sigma\tau$ are equal,
-since they differ only in the factors from the columns $j$ and $k$, which are $a_{\sigma(j)j}a_{\sigma(k)k}$ and
-$a_{\sigma(k)j}a_{\sigma(j)k}$. Their signs are opposite. As $S_n$ is the disjoint union of the pairs $\{\sigma,\sigma\tau\}$, we get $\det A=0$. In the
-formula for $\det 1_n$ only the product for the identity is not zero. The statement about rows follows from
+$j\neq k$ of $A$ be equal, and let $\tau$ be the transposition that interchanges $j$ and $k$. The products for $\sigma$ and for $\sigma\tau$
+are equal, since they differ only in the factors from the columns $j$ and $k$, which are $a_{\sigma(j)j}a_{\sigma(k)k}$ and
+$a_{\sigma(k)j}a_{\sigma(j)k}$. Their signs are opposite. As $S_n$ is the disjoint union of the pairs $\{\sigma,\sigma\tau\}$, we get
+$\det A=0$. In the formula for $\det 1_n$ only the product for the identity is not zero. The statement about rows follows from
 {prf:ref}`prop-determinant-transpose`.
 
 (2) By multilinearity
@@ -285,8 +285,8 @@ If $R$ is an integral domain, then $\det V\neq0$ if and only if $x_1,\dots,x_n$ 
 :::
 
 :::{prf:proof}
-By induction on $n$; for $n\leq1$ both sides are $1$. Let $n\geq2$. For $j=n,n-1,\dots,2$, in this order, we subtract $x_1$ times the column $j-1$ from
-the column $j$. The first row becomes $(1,0,\dots,0)$, and the entry in row $i$ and column $j\geq2$ becomes
+By induction on $n$; for $n\leq1$ both sides are $1$. Let $n\geq2$. For $j=n,n-1,\dots,2$, in this order, we subtract $x_1$ times the column
+$j-1$ from the column $j$. The first row becomes $(1,0,\dots,0)$, and the entry in row $i$ and column $j\geq2$ becomes
 $x_i^{j-1}-x_1x_i^{j-2}=(x_i-x_1)x_i^{j-2}$. By {prf:ref}`thm-laplace-expansion`, for the first row, and
 {prf:ref}`prop-determinant-rules`(1) we get $\det V=\prod_{i=2}^n(x_i-x_1)\cdot\det V'$, where $V'$ is the matrix for
 $x_2,\dots,x_n$. In an integral domain a product is zero if and only if one of the factors is zero.
@@ -303,11 +303,11 @@ Let $M$ be a module with a basis $b=(b_1,\dots,b_n)$.
 :::
 
 :::{prf:proof}
-(1) Let $(c_i)_{i\in I}$ be a basis of $M$. Finitely many of the $c_i$ suffice to express $b_1,\dots,b_n$, so they generate $M$. As $1\neq0$ in $R$, no
-$c_i$ is a linear combination of the others, and $I$ is finite, with $m$ elements, say. The coordinates of the $b_j$ with respect to the $c_i$ and of the
-$c_i$ with respect to the $b_j$ are the columns of matrices $P\in M_{m,n}(R)$ and $Q\in M_{n,m}(R)$ with $PQ=1_m$ and $QP=1_n$. Suppose that $n<m$. We add
-$m-n$ zero columns to $P$ and $m-n$ zero rows to $Q$. The product of the new matrices in $M_m(R)$ is still $PQ=1_m$, but the determinant of the first is
-$0$; so $0=\det1_m=1$, a contradiction. By symmetry $m<n$ is impossible as well.
+(1) Let $(c_i)_{i\in I}$ be a basis of $M$. Finitely many of the $c_i$ suffice to express $b_1,\dots,b_n$, so they generate $M$. As $1\neq0$
+in $R$, no $c_i$ is a linear combination of the others, and $I$ is finite, with $m$ elements, say. The coordinates of the $b_j$ with respect
+to the $c_i$ and of the $c_i$ with respect to the $b_j$ are the columns of matrices $P\in M_{m,n}(R)$ and $Q\in M_{n,m}(R)$ with $PQ=1_m$
+and $QP=1_n$. Suppose that $n<m$. We add $m-n$ zero columns to $P$ and $m-n$ zero rows to $Q$. The product of the new matrices in $M_m(R)$
+is still $PQ=1_m$, but the determinant of the first is $0$; so $0=\det1_m=1$, a contradiction. By symmetry $m<n$ is impossible as well.
 
 (2) Let $A$ be the matrix whose $j$-th column consists of the coordinates of $v_j$ with respect to $b$. The elements $v_j$ generate $M$ if and only
 if $x\mapsto Ax$ is a surjective map from $R^n$ to itself, and they form a basis if and only if it is bijective. By
@@ -317,11 +317,11 @@ if $x\mapsto Ax$ is a surjective map from $R^n$ to itself, and they form a basis
 :::{prf:definition} Determinant of an endomorphism
 :label: def-determinant-endomorphism
 
-Let $M$ be a module with a finite basis $b=(b_1,\dots,b_n)$, and let $f$ be an endomorphism of $M$, that is, a linear map from $M$ to $M$. The matrix of
-$f$ with respect to $b$ is the matrix $A=(a_{ij})\in M_n(R)$ with $f(b_j)=\sum_ia_{ij}b_i$. The *determinant* of $f$ is $\det f=\det A$. It does not
-depend on the basis: if $R\neq0$, another basis has $n$ elements too by {prf:ref}`prop-bases-of-free-modules`(1), and the matrix of $f$ with
-respect to it is $P^{-1}AP$ with an invertible matrix $P$, so that {prf:ref}`thm-determinant-product` applies; and for $R=0$ all determinants are
-equal.
+Let $M$ be a module with a finite basis $b=(b_1,\dots,b_n)$, and let $f$ be an endomorphism of $M$, that is, a linear map from $M$ to $M$.
+The matrix of $f$ with respect to $b$ is the matrix $A=(a_{ij})\in M_n(R)$ with $f(b_j)=\sum_ia_{ij}b_i$. The *determinant* of $f$ is
+$\det f=\det A$. It does not depend on the basis: if $R\neq0$, another basis has $n$ elements too by
+{prf:ref}`prop-bases-of-free-modules`(1), and the matrix of $f$ with respect to it is $P^{-1}AP$ with an invertible matrix $P$, so
+that {prf:ref}`thm-determinant-product` applies; and for $R=0$ all determinants are equal.
 :::
 
 :::{prf:proposition} Properties of the determinant of an endomorphism
@@ -331,7 +331,8 @@ Let $M$ be a module with a basis of $n$ elements, and let $f$ and $g$ be endomor
 
 1. We have $\det(\mathrm{id}_M)=1$, $\det(fg)=\det(f)\det(g)$, and $\det(cf)=c^n\det(f)$ for $c\in R$. If $h\colon M\to M'$ is an isomorphism, then
    $\det(hfh^{-1})=\det f$.
-1. If $\alpha\colon M^n\to N$ is an alternating map, then $\alpha(f(v_1),\dots,f(v_n))=\det(f)\,\alpha(v_1,\dots,v_n)$ for all $v_1,\dots,v_n\in M$.
+1. If $\alpha\colon M^n\to N$ is an alternating map, then $\alpha(f(v_1),\dots,f(v_n))=\det(f)\,\alpha(v_1,\dots,v_n)$ for all
+   $v_1,\dots,v_n\in M$.
 1. The map $f$ is bijective if and only if it is surjective, and if and only if $\det f$ is a unit of $R$. If $R$ is an integral domain, $f$ is
    injective if and only if $\det f\neq0$.
 1. Let $R$ be a field, and let $U$ be a subspace of $M$ with $f(U)\subseteq U$. Then $\det f=\det(f|_U)\det(\bar f)$, where $\bar f$ is the
@@ -355,8 +356,8 @@ $$
 where $B$ is the matrix of $f|_U$ and $D$ that of $\bar f$. The formula is {prf:ref}`prop-determinant-rules`(3).
 :::
 
-By (1) and (3) the determinant is a homomorphism from the group of the automorphisms of $M$ to the group of the units of $R$. For $M=R^n$ these groups and
-the kernel of the homomorphism are the general and the special linear groups ({prf:ref}`def-matrix-groups`).
+By (1) and (3) the determinant is a homomorphism from the group of the automorphisms of $M$ to the group of the units of $R$. For $M=R^n$
+these groups and the kernel of the homomorphism are the general and the special linear groups ({prf:ref}`def-matrix-groups`).
 
 % history
 
@@ -389,9 +390,9 @@ Proposition 5.3 of {cite}`Lang2002`).
 % formalisation-note
 
 The formalisation links on this page point to the directory `Mathlib/LinearAlgebra` of Mathlib. Multilinear and alternating maps are in
-`Multilinear` (by Sébastien Gouëzel) and `Alternating` (by Eric Wieser and Zhangir Azerbayev). Determinants of matrices, the adjugate, and
-the inverse matrix are in `Matrix/Determinant`, `Matrix/Adjugate`, `Matrix/Block`, and `Matrix/NonsingularInverse`
-(by Kenny Lau, Chris Hughes, Anne Baanen, Lu-Ming Zhang, Johannes Hölzl, Patrick Massot, Casper Putz, and Wen Yang), determinants of endomorphisms in
-`Determinant` (by Johannes Hölzl, Patrick Massot, Casper Putz, and Anne Baanen), and the Vandermonde matrix in `Vandermonde` (by Anne
-Baanen and Peter Nelson). Mathlib indexes the rows and columns by arbitrary finite sets, defines the adjugate by Cramer's rule, and gives an endomorphism
-of a module without a finite basis the determinant $1$.
+`Multilinear` (by Sébastien Gouëzel) and `Alternating` (by Eric Wieser and Zhangir Azerbayev). Determinants of matrices, the
+adjugate, and the inverse matrix are in `Matrix/Determinant`, `Matrix/Adjugate`, `Matrix/Block`, and
+`Matrix/NonsingularInverse` (by Kenny Lau, Chris Hughes, Anne Baanen, Lu-Ming Zhang, Johannes Hölzl, Patrick Massot, Casper Putz, and
+Wen Yang), determinants of endomorphisms in `Determinant` (by Johannes Hölzl, Patrick Massot, Casper Putz, and Anne Baanen), and the
+Vandermonde matrix in `Vandermonde` (by Anne Baanen and Peter Nelson). Mathlib indexes the rows and columns by arbitrary finite sets,
+defines the adjugate by Cramer's rule, and gives an endomorphism of a module without a finite basis the determinant $1$.
