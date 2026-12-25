@@ -35,7 +35,7 @@ inversion. Its distance comes from a [Riemannian metric of constant sectional cu
 
 The [convex polygons](#sec-hyperbolic-polygons) of the hyperbolic plane may have vertices at infinity, and their area is given by their angles.
 A Fuchsian group, that is, a discrete group of isometries of the plane that preserve the orientation, has the
-[Dirichlet domains](#sec-dirichlet-domains) as fundamental domains, and these are convex polygons if the quotient has finite area. Conversely,
+[Dirichlet domains](#sec-dirichlet-domains) whose centre has a trivial stabiliser as fundamental domains, and the Dirichlet domains are convex polygons if the quotient has finite area. Conversely,
 [Poincaré's polygon theorem](#sec-side-pairings) tells which polygons with a pairing of their sides
 are fundamental domains of a group, and gives a presentation of this group.
 

@@ -150,8 +150,8 @@ Suppose that $z=v_j$ is a vertex. By {prf:ref}`prop-fundamental-polygon-cycles`(
 
 Let $\Gamma$ be the group of a side pairing $(\sigma,g_0,\dots,g_{n-1})$ of a convex polygon $P$. The following two statements are equivalent.
 
-1. [(i)] The group $\Gamma$ is a Fuchsian group, and $P$ is a locally finite fundamental domain of $\Gamma$.
-1. [(ii)] For every vertex $v_j\in\mathbb{H}$ there is a positive integer $m_j$ with $\theta_j=2\pi/m_j$, and for every vertex $v_j\in\partial\mathbb{H}$ the transformation $c_j$ is parabolic.
+- (i) The group $\Gamma$ is a Fuchsian group, and $P$ is a locally finite fundamental domain of $\Gamma$.
+- (ii) For every vertex $v_j\in\mathbb{H}$ there is a positive integer $m_j$ with $\theta_j=2\pi/m_j$, and for every vertex $v_j\in\partial\mathbb{H}$ the transformation $c_j$ is parabolic.
 
 If they hold, $\Gamma$ has the presentation
 $$
@@ -343,11 +343,11 @@ Let $\lambda\ne1$. Then $c_0=g_0$ is hyperbolic. So the condition (ii) of the th
 
 % history
 
-Poincaré found the theorem in the memoir of 1882. A polygon whose sides are matched in pairs by real linear fractional substitutions is called there a generating polygon (Section IV of {cite}`Poincare1882`). The vertices are arranged in cycles, and the sum of the angles of a cycle in the half-plane is shown to be an integral part of four right angles (Section V of {cite}`Poincare1882`). Conversely, every
-polygon with this property generates a Fuchsian group (Section VI of {cite}`Poincare1882`), and the fundamental relations between the generators correspond to the cycles (Section X of {cite}`Poincare1882`). Among the examples are an octagon whose sides are paired as in {prf:ref}`ex-surface-groups` (Section V, Example IV of {cite}`Poincare1882`), and polygons that consist of a triangle and its mirror image (Section VII of {cite}`Poincare1882`).
+Poincaré stated the theorem in a note of June 1881, with the condition that the sum of the angles of every cycle of vertices in the half-plane is an aliquot part of $2\pi$, that is, $2\pi/m$ with a positive integer $m$ (Section I of {cite}`Poincare1881b`). The memoir of 1882 contains a proof. He says there that he had first given the rule for the formation of the groups, with a proof, in a memoir submitted to the Academy of Sciences in 1880 (Section XIII of {cite}`Poincare1882`). In the memoir of 1882, a polygon whose sides are matched in pairs by real linear fractional substitutions is called a generating polygon (Section IV of {cite}`Poincare1882`). The vertices are arranged in cycles, and the sum of the angles of a cycle in the half-plane is shown to be such a part of $2\pi$ (Section V of {cite}`Poincare1882`). Conversely, every
+polygon with this property generates a Fuchsian group (Section VI of {cite}`Poincare1882`), and the fundamental relations between the generators correspond to the cycles (Section X of {cite}`Poincare1882`). Among the examples are an octagon whose sides are paired as in {prf:ref}`ex-surface-groups` (Section V, Example IV of {cite}`Poincare1882`), and polygons that consist of a triangle and its mirror image (Section VII of {cite}`Poincare1882`). He notes that Schwarz had found the discontinuity of the groups of the last example before, in a paper in volume 75 of Crelle's Journal (Section XIII of {cite}`Poincare1882`).
 
 The proofs of the theorem were discussed for a long time. In a paper of 1971 de Rham proved it for polygons that may have ideal vertices (pp. 51–60 of {cite}`deRham1971`). The strip between the lines $\{\operatorname{Re}z=1\}$ and $\{\operatorname{Re}z=2\}$, whose sides are paired by $z\mapsto2z$, shows there that conditions on the angles are not enough
-(pp. 54–56 of {cite}`deRham1971`). Voight's book describes the history of the proofs, and quotes the opinion of Epstein and Petronio that the version of de Rham is particularly careful and easy to read (Remark 37.6.5 of {cite}`Voight2021`).
+(pp. 54–56 of {cite}`deRham1971`). Voight's book describes the history of the proofs. It names a proof of Siegel of 1965 under restrictive conditions and a more general theorem of Maskit of 1971, and it quotes the opinion of Epstein and Petronio that the version of de Rham is particularly careful and easy to read (Theorem 37.6.4 and Remark 37.6.5 of {cite}`Voight2021`).
 
 The side pairing of a Dirichlet domain and the presentation that it gives follow Voight's book (Lemma 37.3.7 and Proposition 37.3.14 of {cite}`Voight2021`). The area formula is usually stated with the genus of the quotient surface (Theorem 15.1 of {cite}`Katok2010`) (Proposition 37.7.4 of {cite}`Voight2021`). The generators of the modular group and its two classes of elliptic elements are in Katok's lecture notes (Section 11 of {cite}`Katok2010`).
 

@@ -68,14 +68,14 @@ combination of them. Let $c\neq0$ be the coefficient of $e_1\otimes\dots\otimes 
 coordinate of $e_i$ is a linear functional on $M_i$. It is continuous, because all norms on $M_i$ are equivalent
 ({prf:ref}`thm-finite-dimensional-norms`). By the Hahn–Banach theorem ({prf:ref}`thm-hahn-banach`) it has an extension
 $\varphi_i\in E_i^*$. The form $f(x)=\varphi_1(x_1)\cdots\varphi_n(x_n)$ is bounded by {prf:ref}`prop-multilinear-examples`, and
-$\widetilde f(u)=c$. So $\pi(u)>0$ by the inequality \eqref{eq:projective-norm-bound}.
+$\widetilde f(u)=c$. So $\pi(u)>0$ by the inequality {eq}`eq-projective-norm-bound`.
 
 (2) By definition $\pi(x_1\otimes\dots\otimes x_n)\leq\|x_1\|\cdots\|x_n\|$. By {prf:ref}`cor-norming-functionals` there are
 $\varphi_i\in E_i^*$ with $\|\varphi_i\|\leq1$ and $\varphi_i(x_i)=\|x_i\|$. For the form $f(y)=\varphi_1(y_1)\cdots\varphi_n(y_n)$ we
 have $\|f\|\leq1$, and $\widetilde f(x_1\otimes\dots\otimes x_n)=\|x_1\|\cdots\|x_n\|$. So the converse inequality follows
-from \eqref{eq:projective-norm-bound}.
+from {eq}`eq-projective-norm-bound`.
 
-(3) By \eqref{eq:projective-norm-bound} the numbers $|\widetilde f(u)|$ are at most $\pi(u)$. By {prf:ref}`cor-norming-functionals`
+(3) By {eq}`eq-projective-norm-bound` the numbers $|\widetilde f(u)|$ are at most $\pi(u)$. By {prf:ref}`cor-norming-functionals`
 for the normed space $E_1\otimes_\pi\dots\otimes_\pi E_n$ there is a linear functional $\ell$ on it with $|\ell|\leq\pi$ and
 $\ell(u)=\pi(u)$. Let $f(x_1,\dots,x_n)=\ell(x_1\otimes\dots\otimes x_n)$. Then $\|f\|\leq1$ by (2), and $\widetilde f=\ell$. (4) If
 $u=\sum_jx_{1j}\otimes\dots\otimes x_{nj}$, then $\alpha(u)\leq\sum_j\|x_{1j}\|\cdots\|x_{nj}\|$. Take the infimum over all
