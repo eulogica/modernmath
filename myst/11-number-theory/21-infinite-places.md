@@ -1,15 +1,22 @@
 (sec-infinite-places-number-field)=
 # Infinite places and the canonical embedding of a number field
 
-An infinite place of a number field $K$ is an absolute value of the form $x\mapsto|\sigma(x)|$, where $\sigma$ is a homomorphism from $K$ into the field of complex numbers. Two homomorphisms give the same infinite place if and only if they are equal or complex conjugates of
-each other. For example, $\mathbb{Q}(\sqrt2)$ has the two infinite places $a+b\sqrt2\mapsto|a+b\sqrt2|$ and $a+b\sqrt2\mapsto|a-b\sqrt2|$, and $\mathbb{Q}(\sqrt{-2})$ has only one. Together the homomorphisms map $K$ into a real vector space whose dimension is the degree of $K$. In this space the ring of integers of $K$ becomes a
-lattice, and the volume of its fundamental parallelotope is determined by the discriminant of $K$.
+An infinite place of a number field $K$ is an absolute value of the form $x\mapsto|\sigma(x)|$,
+where $\sigma$ is a homomorphism from $K$ into the field of complex numbers. Together these
+homomorphisms embed $K$ in a real vector space whose dimension is the degree of $K$, and the ring
+of integers of $K$ becomes a lattice in this space, so that questions about algebraic integers can
+be treated as questions about lattices. Two homomorphisms give the same infinite place if and only
+if they are equal or complex conjugates of each other. For example, $\mathbb{Q}(\sqrt2)$ has the
+two infinite places $a+b\sqrt2\mapsto|a+b\sqrt2|$ and $a+b\sqrt2\mapsto|a-b\sqrt2|$, and
+$\mathbb{Q}(\sqrt{-2})$ has only one. The volume of the fundamental parallelotope of the lattice
+is determined by the discriminant of $K$ and the number of the infinite places for which the
+values of $\sigma$ are not all real.
 
 This page contains
 
 - the real and the nonreal embeddings and the signature of a number field ({prf:ref}`def-embeddings-number-field`, {prf:ref}`prop-embeddings-number-field`);
 - the infinite places ({prf:ref}`prop-equal-infinite-places`, {prf:ref}`def-infinite-places`) and the formula for the norm ({prf:ref}`prop-infinite-places-norm`);
-- the finiteness of the set of the algebraic integers with bounded conjugates, and the roots of unity ({prf:ref}`thm-integers-bounded-conjugates`), and a condition for an algebraic integer to generate the field ({prf:ref}`lem-one-large-place`);
+- the finiteness of the set of the algebraic integers in $K$ with bounded conjugates, and the roots of unity in $K$ ({prf:ref}`thm-integers-bounded-conjugates`), and a condition for an algebraic integer to generate the field ({prf:ref}`lem-one-large-place`);
 - the canonical embedding ({prf:ref}`def-canonical-embedding`), the covolume of the images of ideals ({prf:ref}`thm-canonical-embedding-covolume`), and the density of the image of $K$ ({prf:ref}`cor-canonical-embedding-density`);
 - examples ({prf:ref}`ex-infinite-places`).
 
@@ -193,8 +200,8 @@ $\operatorname{Im}z$ of a nonreal embedding, and the volumes that belong to it, 
 of Marcus (Chapter 5, pp. 93–95 of {cite}`Marcus2018`). Neukirch uses a different scalar product,
 for which the volume of a set is larger by the factor $2^{r_2}$, so that the powers of $2$
 disappear from the formula for the covolume (Chapter I, Section 5, p. 31 of {cite}`Neukirch1999`).
-The argument in {prf:ref}`lem-one-large-place` is a step in the proof of the finiteness of the set
-of number fields with a given discriminant in the book of Lang (Chapter V, Section 4, p. 122 of
+In the book of Lang the argument in {prf:ref}`lem-one-large-place` is a step in the proof that the
+set of number fields with a given discriminant is finite (Chapter V, Section 4, p. 122 of
 {cite}`Lang1994`).
 
 % formalisation-note

@@ -1,15 +1,22 @@
 (sec-class-number-of-number-fields)=
 # The class number of a number field
 
-The class number of a number field $K$ is the order of the ideal class group of its ring of integers. This group is finite. For example, the class number of $\mathbb{Q}(i)$ is $1$, and the class number of $\mathbb{Q}(\sqrt{-5})$ is $2$. So $\mathbb{Z}[\sqrt{-5}\,]$ is not a principal ideal domain. The class number is $1$ if and only if every ideal of
-the ring of integers is principal. The proof of the finiteness finds in every class an ideal whose norm, that is, the number of the residue classes modulo the ideal, is at most a number that depends only on the degree, the discriminant, and the number of the complex places of $K$.
+The class number of a number field $K$ is the order of the ideal class group of its ring of
+integers. This group is always finite, and its order measures how far the ring of integers is from
+being a principal ideal domain: the class number is $1$ if and only if every ideal of the ring is
+principal. For example, the class number of $\mathbb{Q}(i)$ is $1$, and the class number of
+$\mathbb{Q}(\sqrt{-5})$ is $2$, so that $\mathbb{Z}[\sqrt{-5}\,]$ is not a principal ideal domain.
+The proof of the finiteness finds in every class an ideal whose norm, that is, the number of
+residue classes modulo the ideal, is at most a number that depends only on the degree, the
+discriminant, and the number of complex places of $K$. Only finitely many ideals have so small a
+norm.
 
 This page contains
 
 - the norm of an ideal ({prf:ref}`def-ideal-norm`), its multiplicativity ({prf:ref}`thm-ideal-norm-multiplicative`), its relation to the norm of elements and to discriminants ({prf:ref}`prop-ideal-norm-rules`), and the norms of prime ideals ({prf:ref}`prop-prime-ideal-norms`);
 - elements of small norm in ideals ({prf:ref}`thm-minkowski-bound`), found with the volume of a convex body ({prf:ref}`lem-volume-trace-body`) and Minkowski's theorem on lattice points;
 - the finiteness of the class number ({prf:ref}`thm-class-number-finite`);
-- a lower bound for the discriminant ({prf:ref}`thm-discriminant-lower-bound`), and the finiteness of the set of number fields with bounded discriminant ({prf:ref}`thm-finitely-many-fields`);
+- a lower bound for the discriminant ({prf:ref}`thm-discriminant-lower-bound`), and the theorem that, up to isomorphism, there are only finitely many number fields with bounded discriminant ({prf:ref}`thm-finitely-many-fields`);
 - the class numbers of some fields of small discriminant ({prf:ref}`ex-class-numbers`).
 
 **Conventions.** On this page $K$ is a number field of degree $n$ with the signature $(r_1,r_2)$, $\mathcal{O}_K$ is its ring of integers, and $d_K$ is its discriminant. We write $\operatorname{N}(x)$ for the norm $\operatorname{N}_{K/\mathbb{Q}}(x)$ of an element $x\in K$. The infinite places $v$, the numbers $n_v$, the space
@@ -234,15 +241,15 @@ The polynomial $t^5-t+1$ has the value $1$ at every element of $\mathbb{F}_2$ an
 % history
 
 In a notice of 1871 on the second edition of Dirichlet's lectures on number theory, to which he
-had added his theory of ideals, Dedekind defines the norm of an ideal as the number of the residue
+had added his theory of ideals, Dedekind defines the norm of an ideal as the number of residue
 classes and writes that it is multiplicative (p. 403 of the reprint of {cite}`Dedekind1871`), and
 that the ideals of a number field form finitely many classes (p. 406 of the reprint of
 {cite}`Dedekind1871`). Proofs are in his eleventh supplement to the fourth edition of the lectures
 (Supplement XI, Section 180, p. 564, and Section 181, p. 575 of {cite}`Dirichlet1894`). His proof
 of the finiteness does not use volumes. It finds an element of small norm in an ideal by comparing
-the number of the residue classes with the number of the linear combinations of an integral basis
-with small coefficients. Marcus gives a proof of this kind too (Chapter 5, Theorem 35, pp. 91–92
-of {cite}`Marcus2018`). For a bound on the norm of an ideal in every class Dedekind refers in a
+the number of residue classes with the number of linear combinations of an integral basis with
+small coefficients. Marcus gives a proof of this kind too (Chapter 5, Theorem 35, pp. 91–92 of
+{cite}`Marcus2018`). For a bound on the norm of an ideal in every class Dedekind refers in a
 footnote to Minkowski (Supplement XI, Section 181, p. 575 of {cite}`Dirichlet1894`).
 
 In 1891 Minkowski proved for number fields of degree $n\geq2$ that every ideal class contains an
@@ -271,13 +278,13 @@ set of prime numbers (Chapter V, Section 4, Corollary, p. 122 of {cite}`Lang1994
 
 The proof of {prf:ref}`thm-minkowski-bound` is that of the books of Marcus and Lang (Chapter 5,
 Theorem 37, pp. 95–99 of {cite}`Marcus2018`; Chapter V, Sections 3 and 4, pp. 116–119 of
-{cite}`Lang1994`). The field of degree $5$ in {prf:ref}`ex-class-numbers`(4) is an example of
-Artin in the account of Lang (Chapter V, Section 4, p. 121 of {cite}`Lang1994`). Neukirch lists
-the nine squarefree numbers $d<0$ for which $\mathbb{Q}(\sqrt d)$ has the class number $1$, namely
+{cite}`Lang1994`). According to Lang, the field of degree $5$ in {prf:ref}`ex-class-numbers`(4) is
+an example due to Artin (Chapter V, Section 4, p. 121 of {cite}`Lang1994`). Neukirch lists the
+nine squarefree numbers $d<0$ for which $\mathbb{Q}(\sqrt d)$ has the class number $1$, namely
 $-1$, $-2$, $-3$, $-7$, $-11$, $-19$, $-43$, $-67$, and $-163$ (Chapter I, Section 6, p. 37 of
-{cite}`Neukirch1999`). The volumes in {prf:ref}`lem-volume-trace-body` are computed with the
-theorem on repeated integrals and the polar coordinates in the book of Cohn (Proposition 5.2.1, p.
-147, and Example 6.1.10, p. 162 of {cite}`Cohn2013`).
+{cite}`Neukirch1999`). The theorem on repeated integrals and the polar coordinates that are used
+to compute the volumes in {prf:ref}`lem-volume-trace-body` are in the book of Cohn (Proposition
+5.2.1, p. 147, and Example 6.1.10, p. 162 of {cite}`Cohn2013`).
 
 % formalisation-note
 

@@ -1,8 +1,14 @@
 (sec-dirichlet-unit-theorem)=
 # Dirichlet's unit theorem
 
-Dirichlet's unit theorem describes the group of units of the ring of integers of a number field $K$. If $K$ has $r_1$ real places and $r_2$ complex places, then this group is the product of the finite cyclic group of the roots of unity in $K$ and a free abelian group of rank $r_1+r_2-1$. For example, the units of $\mathbb{Z}[\sqrt2]$ are the numbers
-$\pm(1+\sqrt2)^k$ with $k\in\mathbb{Z}$. For the proof the units are mapped into a real vector space by the logarithms of their absolute values.
+Dirichlet's unit theorem says that the group of units of the ring of integers of a number field
+$K$ is finitely generated, and it gives the rank of this group. If $K$ has $r_1$ real places and
+$r_2$ complex places, then the group is the direct product of the finite cyclic group of the roots
+of unity in $K$ and a free abelian group of rank $r_1+r_2-1$. For example, the units of
+$\mathbb{Z}[\sqrt2]$ are the numbers $\pm(1+\sqrt2)^k$ with $k\in\mathbb{Z}$. For real quadratic
+fields the theorem leads to a description of all integral solutions of Pell's equation
+$x^2-my^2=1$, where $m$ is a positive integer that is not a square. In the proof the units are
+mapped into a real vector space by the logarithms of their absolute values.
 
 This page contains
 
@@ -228,12 +234,11 @@ In his eleventh supplement to the fourth edition of Dirichlet's lectures on numb
 appeared in 1894, Dedekind proves the theorem for all number fields (Supplement XI, Section 183,
 pp. 590–603 of {cite}`Dirichlet1894`). By his notice of 1871 the second edition already contains
 the theory of units in a somewhat generalised form (p. 407 of the reprint of
-{cite}`Dedekind1871`). This edition was not consulted for this page. In the fourth edition he uses
-the name regulator (Supplement XI, Section 183, p. 597 of {cite}`Dirichlet1894`), and he states,
-with a hint at the proof, that the regulator of a system of $r_1+r_2-1$ independent units, divided
-by the number of the classes of units modulo the group that the system generates, does not depend
-on the system (Supplement XI, Section 183, p. 602 of {cite}`Dirichlet1894`). The formula of
-{prf:ref}`prop-regulator-index` follows from this.
+{cite}`Dedekind1871`). In the fourth edition he uses the name regulator (Supplement XI, Section
+183, p. 597 of {cite}`Dirichlet1894`), and he states, with a hint at the proof, that the regulator
+of a system of $r_1+r_2-1$ independent units, divided by the number of the classes of units modulo
+the group that the system generates, does not depend on the system (Supplement XI, Section 183, p.
+602 of {cite}`Dirichlet1894`). The formula of {prf:ref}`prop-regulator-index` follows from this.
 
 In the *Geometrie der Zahlen* of 1896 Minkowski proves the theorem for every order of a number
 field, with his theorem on convex bodies (Section 44, pp. 137–147 of {cite}`Minkowski1896`). He

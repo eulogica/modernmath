@@ -1,15 +1,21 @@
 (sec-ring-of-integers-number-field)=
 # The ring of integers of a number field
 
-The ring of integers of a number field $K$, that is, of a finite extension field of $\mathbb{Q}$, consists of the elements of $K$ that are roots of monic polynomials with coefficients in $\mathbb{Z}$. As an additive group it is free, and its rank is the degree
-of $K$. For example, the ring of integers of $\mathbb{Q}(\sqrt5)$ has the $\mathbb{Z}$-basis $1,\tfrac12(1+\sqrt5)$. The discriminant of a $\mathbb{Z}$-basis of the ring of integers is a nonzero integer that depends only on $K$. It is called the discriminant of $K$, and it is $5$ in the example.
+The ring of integers of a number field $K$, that is, of a finite extension field of $\mathbb{Q}$,
+consists of the elements of $K$ that are roots of monic polynomials with coefficients in
+$\mathbb{Z}$. It has the place in $K$ that $\mathbb{Z}$ has in $\mathbb{Q}$: $K$ is its field of
+fractions, and each of its nonzero ideals is a product of prime ideals, which are unique up to
+their order. As an additive group it is free, and its rank is the degree of $K$. All its
+$\mathbb{Z}$-bases have the same discriminant, a nonzero integer, which is called the discriminant
+of $K$. For example, the ring of integers of $\mathbb{Q}(\sqrt5)$ has the $\mathbb{Z}$-basis
+$1,\tfrac12(1+\sqrt5)$, and the discriminant of this field is $5$.
 
 This page contains
 
 - the definition of number fields and their rings of integers ({prf:ref}`def-number-field`), and their first properties ({prf:ref}`prop-ring-of-integers`);
 - the index of a subgroup of a free abelian group of finite rank ({prf:ref}`lem-subgroups-free-abelian-group`), and the existence of integral bases ({prf:ref}`thm-integral-bases`);
 - the discriminant of a number field ({prf:ref}`def-discriminant-number-field`), its relation to the discriminants of other bases ({prf:ref}`prop-discriminant-index`), and its residue modulo $4$ ({prf:ref}`thm-discriminant-modulo-four`);
-- the quadratic fields and their discriminants ({prf:ref}`thm-quadratic-fields`), and three fields of degree $3$ and $5$, one of which has no integral basis that consists of the powers of one element ({prf:ref}`ex-rings-of-integers`).
+- the quadratic fields and their discriminants ({prf:ref}`thm-quadratic-fields`), and three fields of degree $3$ or $5$, one of which has no integral basis that consists of the powers of one element ({prf:ref}`ex-rings-of-integers`).
 
 **Conventions.** On this page $K$ is a number field and $n$ is its degree over $\mathbb{Q}$. We write $\operatorname{disc}(x_1,\dots,x_n)$ for the discriminant $\operatorname{disc}_{K/\mathbb{Q}}(x_1,\dots,x_n)$ of {prf:ref}`def-trace-form-discriminant`. The *discriminant*
 of a monic polynomial with the complex roots $\theta_1,\dots,\theta_n$ is the number $\prod_{i<j}(\theta_i-\theta_j)^2$. An integer is *squarefree* if it is not divisible by the square of a prime number. So $1$ is squarefree and $0$ is not.
@@ -202,21 +208,21 @@ So $\tfrac12(\alpha^2-\alpha)$ is in $\mathcal{O}_K$. But it is not in $\mathbb{
 % history
 
 In 1871 Dedekind published a notice on the second edition of Dirichlet's lectures on number
-theory, to which he had added his theory of ideals. He writes there that the algebraic integers of
-a number field have a basis over the integers, and that the discriminant of such a basis is the
-smallest one in absolute value. He calls it the discriminant or the fundamental number
-(“Grundzahl”) of the field, and he adds that the discriminant of any $n$ algebraic integers of the
-field is the product of this number and a square (p. 402 of the reprint of {cite}`Dedekind1871`).
-Proofs are in his eleventh supplement to the fourth edition of the lectures (Supplement XI,
-Section 175, pp. 537–538 of {cite}`Dirichlet1894`). The second edition was not consulted for this
-page.
+theory, an edition to which he had added his theory of ideals. He writes there that the algebraic
+integers of a number field have a basis over the integers, and that the discriminant of such a
+basis has the smallest absolute value among the discriminants, different from $0$, of $n$
+algebraic integers of the field, where $n$ is the degree. He calls the discriminant of such a
+basis the discriminant or the fundamental number (“Grundzahl”) of the field, and he adds that the
+discriminant of any $n$ algebraic integers of the field is the product of this number and a square
+(p. 402 of the reprint of {cite}`Dedekind1871`). Proofs are in his eleventh supplement to the
+fourth edition of the lectures (Supplement XI, Section 175, pp. 537–538 of {cite}`Dirichlet1894`).
 
 The notice of 1871 also contains the field of {prf:ref}`ex-rings-of-integers`(3), with two
-algebraic integers whose product is $4$ and with the discriminant $-503$. Dedekind had looked for
-an algebraic integer $\omega$ in every number field for which the index of $\mathbb{Z}[\omega]$ is
-not divisible by a given prime number. In this field the index is even for every $\omega$ that
-generates it, and $2$ is the product of three different prime ideals (pp. 404–406 of the reprint
-of {cite}`Dedekind1871`).
+algebraic integers whose product is $4$ and with the discriminant $-503$. For a given prime
+number, Dedekind had looked in every number field for an algebraic integer $\omega$ such that the
+index of $\mathbb{Z}[\omega]$ is not divisible by this prime number. In this field the index is
+even for every $\omega$ that generates it, and $2$ is the product of three different prime ideals
+(pp. 404–406 of the reprint of {cite}`Dedekind1871`).
 
 In the *Geometrie der Zahlen* of 1896 Minkowski gives another proof that a number field has an
 integral basis. He writes the algebraic integers as rational combinations of $n$ independent ones.
@@ -232,11 +238,11 @@ p. 15 of {cite}`Neukirch1999`; Chapter 2, Exercise 22, p. 31 of {cite}`Marcus201
 the existence of integral bases by the discriminant of a basis of algebraic integers is in the
 books of Neukirch, Marcus, and Lang (Chapter I, Proposition 2.10, p. 12 of {cite}`Neukirch1999`;
 Chapter 2, Theorem 9, p. 21 of {cite}`Marcus2018`; Chapter I, Section 2, Theorem 1, p. 7 of
-{cite}`Lang1994`). The field in {prf:ref}`ex-rings-of-integers`(2) is an example of Artin in the
-account of Lang (Chapter V, Section 4, p. 121 of {cite}`Lang1994`). The polynomial $t^3-t^2-2t-8$
-occurs in the book of Neukirch, as an example in which the discriminants of the elements that
-generate the field do not have the discriminant of the field as their greatest common divisor
-(Chapter III, Section 2, Exercise 1, p. 207 of {cite}`Neukirch1999`).
+{cite}`Lang1994`). According to Lang, the field in {prf:ref}`ex-rings-of-integers`(2) is an
+example due to Artin (Chapter V, Section 4, p. 121 of {cite}`Lang1994`). The polynomial
+$t^3-t^2-2t-8$ occurs in the book of Neukirch, as an example in which the discriminants of the
+elements that generate the field do not have the discriminant of the field as their greatest
+common divisor (Chapter III, Section 2, Exercise 1, p. 207 of {cite}`Neukirch1999`).
 
 % formalisation-note
 
