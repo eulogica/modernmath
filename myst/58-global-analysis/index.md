@@ -5,28 +5,34 @@ description: "Global analysis, analysis on manifolds, the area 58-XX of MSC2020 
 (sec-about-global-analysis)=
 # Global analysis, analysis on manifolds
 
-This area of [ModernMath](#sec-modernmath) is the area 58-XX of MSC2020, the
-Mathematics Subject Classification. Its pages treat, in the sub-area 58Axx General theory of differentiable
-manifolds, [charts, atlases, and smooth manifolds](#sec-smooth-manifolds), with spheres and projective spaces,
-[smooth maps and diffeomorphisms](#sec-smooth-maps-diffeomorphisms), [tangent vectors, derivatives of smooth maps, and the
-tangent bundle](#sec-tangent-bundle-smooth-manifold), [smooth partitions of unity, immersions, and embeddings](#sec-smooth-partitions-of-unity),
-and [vector fields](#sec-vector-fields-integral-curves) with their Lie brackets and integral curves.
-Permanent tags assigned in this area begin with ZC.
+This area of [ModernMath](#sec-modernmath) is the area 58-XX of MSC2020, the Mathematics Subject
+Classification. Its pages extend the differential calculus of $\mathbb{R}^n$ to smooth manifolds:
+they treat smooth maps, tangent bundles, partitions of unity, and vector fields with their
+integral curves. Permanent tags assigned in this area begin with ZC.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/58-XX/) shows the area
-with its sub-areas and subjects.
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on the
+[front page](#sec-modernmath) shows these groups, and the [tree of
+ModernMath](https://modernmath.com/msc/58-XX/) shows the area with its sub-areas and subjects.
+*58Axx General theory of differentiable manifolds* treats [smooth manifolds with their charts and
+atlases, spheres, and projective spaces](#sec-smooth-manifolds), [smooth maps and
+diffeomorphisms](#sec-smooth-maps-diffeomorphisms), [tangent vectors, derivatives of smooth maps,
+and the tangent bundle](#sec-tangent-bundle-smooth-manifold), [smooth partitions of unity,
+immersions, and embeddings](#sec-smooth-partitions-of-unity), and [vector fields with their Lie
+brackets and integral curves](#sec-vector-fields-integral-curves).
 
-On these pages a smooth manifold has a finite dimension, which is the same at all points, and no boundary, and its
-topology is a Hausdorff topology with a countable base. *Smooth* means infinitely differentiable. The Hausdorff property is used to extend functions by $0$ outside the
-domain of a chart, and to show that integral curves are determined by one of their points. The countable base is used for partitions of unity
-and for what follows from them. Neither is needed for the tangent spaces and the derivatives of smooth maps. Each page says where it uses them.
+**Conventions.** On these pages a smooth manifold has a finite dimension, which is the same at all
+points, and no boundary, and it is a Hausdorff space with a countable base. *Smooth* means
+infinitely differentiable. The Hausdorff property is used to extend functions by $0$ outside the
+domain of a chart, and to show that integral curves are determined by one of their points. The
+countable base is used for partitions of unity and for what follows from them. Neither is needed
+for the tangent spaces and the derivatives of smooth maps. Each page says where it uses them.
 
-There are pages on [the derivative of maps between normed spaces](#sec-frechet-derivative) and on [the inverse function
-theorem](#sec-inverse-implicit-functions). [Vector bundles](#sec-vector-bundles) are treated in the area of algebraic topology,
-[Riemannian metrics on open subsets of $\mathbb{R}^n$](#sec-riemannian-metrics-open-sets) in the area of differential
-geometry, and [the orientations of topological manifolds](#sec-orientations-and-fundamental-classes) in the area of manifolds and cell complexes.
+The pages use [the derivative of maps between normed spaces](#sec-frechet-derivative) and [the
+inverse function theorem](#sec-inverse-implicit-functions). [Vector bundles](#sec-vector-bundles)
+are treated in the area of algebraic topology, [Riemannian metrics on open subsets of
+$\mathbb{R}^n$](#sec-riemannian-metrics-open-sets) in the area of differential geometry, and [the
+orientations of topological manifolds](#sec-orientations-and-fundamental-classes) in the area of
+manifolds and cell complexes.
 
 ```{toctree}
 :maxdepth: 1

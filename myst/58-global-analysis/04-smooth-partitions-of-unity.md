@@ -1,8 +1,13 @@
 (sec-smooth-partitions-of-unity)=
 # Smooth partitions of unity and embeddings of compact manifolds
 
-A smooth partition of unity on a manifold is a locally finite family of smooth functions with values in $[0,1]$ whose sum is $1$, and it is used to combine objects that are given in charts into objects on the whole manifold. For example, the coordinates of finitely many charts of a compact manifold can be multiplied by such functions and extended by $0$, and
-together they define an embedding of the manifold in a space $\mathbb{R}^N$. This page constructs smooth bump functions and partitions of unity, applies them to the extension and the approximation of functions, and proves the embedding theorem for compact manifolds.
+A smooth partition of unity on a manifold is a locally finite family of smooth functions with
+values in $[0,1]$ whose sum is $1$, and it is used to combine objects that are given in charts
+into objects on the whole manifold. For example, the coordinates of finitely many charts of a
+compact manifold can be multiplied by such functions and extended by $0$, and together with the
+functions themselves they define an embedding of the manifold in a space $\mathbb{R}^N$. This page
+constructs smooth bump functions and partitions of unity, applies them to the extension and the
+approximation of functions, and proves the embedding theorem for compact manifolds.
 
 This page contains the following statements.
 
@@ -258,20 +263,21 @@ Its value at $x$ is $u$. So if $d(F\circ\pi)_x(v)=0$, then $u=0$ and $v=0$. As $
 
 % history
 
-The construction of smooth partitions of unity on this page is the one of Lang, who chooses a
-locally finite family of charts first (Chapter II, §3 of {cite}`Lang1999`); the applications to
-extension, approximation, and exhaustion are proved as in the textbook of Lee (Chapters 2 and 6 of
+According to Lee, Whitney proved in 1936 that every manifold of dimension $n$ has a smooth
+embedding in $\mathbb{R}^{2n+1}$, and this answered the question whether abstract manifolds are
+more general than submanifolds of Euclidean spaces; eight years later Whitney showed that
+$\mathbb{R}^{2n}$ is sufficient for $n>0$ (pp. 134–135 of {cite}`Lee2013`). In an address of 1937
+Whitney states that every differentiable manifold can be embedded in a Euclidean space and that
+every manifold of dimension $n$ has an immersion in $\mathbb{R}^{2n}$ (§1, p. 786, and §10, p. 801
+of {cite}`Whitney1937`). {prf:ref}`thm-compact-manifold-embedding` is a weaker statement, for
+compact manifolds and without a bound for the dimension $N$. Its proof is the first step of the
+proof that Lee gives for the embedding in $\mathbb{R}^{2n+1}$.
+
+The construction of smooth partitions of unity on this page is that of Lang, who chooses a locally
+finite family of charts first (Chapter II, §3 of {cite}`Lang1999`). The applications to extension,
+approximation, and exhaustion are proved as in the textbook of Lee (Chapters 2 and 6 of
 {cite}`Lee2013`), who names {prf:ref}`thm-smooth-approximation-functions` after Whitney (Theorem
-6.21 of {cite}`Lee2013`). According to Lee, Whitney proved in 1936 that every manifold of
-dimension $n$ has a smooth embedding in $\mathbb{R}^{2n+1}$, and this answered the question
-whether abstract manifolds are more general than submanifolds of Euclidean spaces; eight years
-later Whitney showed that $\mathbb{R}^{2n}$ is sufficient for $n>0$ (pp. 134–135 of
-{cite}`Lee2013`). In an address of 1937 Whitney states that every differentiable manifold can be
-embedded in a Euclidean space and that every manifold of dimension $n$ has an immersion in
-$\mathbb{R}^{2n}$ (§1, p. 786, and §10, p. 801 of {cite}`Whitney1937`).
-{prf:ref}`thm-compact-manifold-embedding` is a weaker statement, for compact manifolds and without
-a bound for the dimension $N$. Its proof is the first step of the proof that Lee gives for the
-embedding in $\mathbb{R}^{2n+1}$.
+6.21 of {cite}`Lee2013`).
 
 % formalisation-note
 

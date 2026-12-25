@@ -1,9 +1,15 @@
 (sec-smooth-manifolds)=
 # Smooth manifolds
 
-A smooth manifold of dimension $n$ is a Hausdorff space with a countable base that is covered by charts, which are homeomorphisms of open subsets onto open subsets of $\mathbb{R}^n$, such that the change from one chart to another is infinitely differentiable. For
-example, the sphere $\{x\in\mathbb{R}^{n+1}:|x|=1\}$ is covered by two charts, the stereographic projections from two opposite points. The change from one to the other is the map $u\mapsto u/|u|^2$ for $u\ne0$, so the sphere is a smooth manifold of dimension $n$. This page
-defines charts, atlases, and smooth manifolds, and it constructs the smooth manifolds that are used most.
+A smooth manifold of dimension $n$ is a Hausdorff space with a countable base that is covered by
+charts, which are homeomorphisms of open subsets onto open subsets of $\mathbb{R}^n$, such that
+the change from one chart to another is infinitely differentiable. This condition makes it
+possible to extend the differential calculus of $\mathbb{R}^n$ to such spaces, because whether a
+function is smooth does not depend on the chart in which it is tested. For example, the sphere
+$\{x\in\mathbb{R}^{n+1}:|x|=1\}$ is covered by two charts, the stereographic projections from two
+opposite points. The change from one to the other is the map $u\mapsto u/|u|^2$ for $u\ne0$, so
+the sphere is a smooth manifold of dimension $n$. This page defines charts, atlases, and smooth
+manifolds, and it constructs open submanifolds, products, spheres, and projective spaces.
 
 This page contains the following statements.
 
@@ -93,10 +99,17 @@ $\dim M=n$. The empty space is a smooth manifold of every dimension.
 Let $\mathcal{A}$ be an $n$-dimensional smooth atlas of a Hausdorff space $M$ with a countable base. The only maximal smooth atlas that contains $\mathcal{A}$ ({prf:ref}`prop-maximal-smooth-atlas`(1)) is the smooth structure *defined by* $\mathcal{A}$.
 :::
 
-So a smooth structure can be given by any smooth atlas, often by a few charts, and two atlases define the same smooth structure if and only if each chart of one is compatible with each chart of the other. After this definition a chart of a smooth manifold is always a chart in its smooth structure.
+So a smooth structure can be given by any smooth atlas, often by a few charts, and two atlases
+define the same smooth structure if and only if each chart of one is compatible with each chart of
+the other. From now on, a chart of a smooth manifold always means a chart in its smooth structure.
 
-The Hausdorff property and the countable base have nothing to do with the charts, and many statements on this and the following pages remain true without them. The next proposition shows what holds without them and what they add. They exclude spaces such as those in {prf:ref}`ex-smooth-manifolds`(2) and (3). These two conditions are also part of the definition of a topological manifold ({prf:ref}`def-topological-manifold`). So a smooth manifold of dimension $n$ is the same as a topological manifold of dimension $n$ together with a maximal $n$-dimensional smooth atlas
-({prf:ref}`prop-smooth-manifold-topology`(4)).
+The Hausdorff property and the countable base are conditions on the topology and not on the
+charts, and many statements on this and the following pages remain true without them. The next
+proposition shows what holds without them and what they add. They exclude spaces such as those in
+{prf:ref}`ex-smooth-manifolds`(2) and (3). These two conditions are also part of the definition of
+a topological manifold ({prf:ref}`def-topological-manifold`). So a smooth manifold of dimension
+$n$ is the same as a topological manifold of dimension $n$ together with a maximal $n$-dimensional
+smooth atlas ({prf:ref}`prop-smooth-manifold-topology`(4)).
 
 :::{prf:proposition} Topology of smooth manifolds
 :label: prop-smooth-manifold-topology
@@ -295,12 +308,13 @@ this view of the notion was first developed, in an intuitive form, by Klein in 1
 most general notion is probably first found explicitly in a paper of Koebe of 1908 (§7, pp. 35–36
 of {cite}`Weyl1913`). In an address of 1937 Whitney describes a differentiable manifold of any
 dimension as a space covered by regions with coordinate systems that are related by differentiable
-transformations with nonvanishing Jacobian; differentiable means there continuously differentiable
-(§1, p. 785 of {cite}`Whitney1937`). The definition of the smooth structure as a maximal atlas on
-a Hausdorff space with a countable base is taken here from the textbook of Lee, and so are most
-statements of this page (Chapter 1 of {cite}`Lee2013`). Lang defines manifolds of class $C^p$
-modelled on Banach spaces, in the first place as sets with charts and without a separation axiom
-(Chapter II, §1 of {cite}`Lang1999`).
+transformations with nonvanishing Jacobian; there, differentiable means continuously
+differentiable (§1, p. 785 of {cite}`Whitney1937`).
+
+The definition of the smooth structure as a maximal atlas on a Hausdorff space with a countable
+base is taken here from the textbook of Lee, and so are most statements of this page (Chapter 1 of
+{cite}`Lee2013`). Lang defines manifolds of class $C^p$ modelled on Banach spaces, in the first
+place as sets with charts and without a separation axiom (Chapter II, §1 of {cite}`Lang1999`).
 
 % formalisation-note
 

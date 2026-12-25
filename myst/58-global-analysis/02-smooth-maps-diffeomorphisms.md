@@ -1,8 +1,14 @@
 (sec-smooth-maps-diffeomorphisms)=
 # Smooth maps and diffeomorphisms
 
-A map between smooth manifolds is smooth if it is infinitely differentiable when it is written in charts, and a diffeomorphism is a bijective smooth map whose inverse is smooth. For example, $x\mapsto x/\sqrt{1-|x|^2}$ is a diffeomorphism of the open unit ball of $\mathbb{R}^n$ onto $\mathbb{R}^n$. The bijection
-$t\mapsto t^3$ of $\mathbb{R}$ is smooth, but it is not a diffeomorphism, because its inverse is not differentiable at $0$. This page shows that smoothness can be tested in any charts, and it gives the rules by which smooth maps are recognised without charts.
+A map between smooth manifolds is smooth if it is infinitely differentiable when it is written in
+charts, and a diffeomorphism is a bijective smooth map whose inverse is smooth. Two manifolds
+between which there is a diffeomorphism have the same properties as smooth manifolds. For example,
+$x\mapsto x/\sqrt{1-|x|^2}$ is a diffeomorphism of the open unit ball of $\mathbb{R}^n$ onto
+$\mathbb{R}^n$. The bijection $t\mapsto t^3$ of $\mathbb{R}$ is smooth, but it is not a
+diffeomorphism, because its inverse is not differentiable at $0$. This page shows that the
+smoothness of a continuous map can be tested in any charts whose domains cover the two manifolds,
+and it gives rules by which smooth maps can be recognised without charts.
 
 This page contains the following statements.
 
@@ -238,15 +244,18 @@ Let $M$, $N$, and $P$ be smooth manifolds and $f\colon M\to N$ a local diffeomor
 
 % history
 
+In his book of 1913 on Riemann surfaces, Weyl used functions in place of charts: a Riemann surface
+is a surface for which it is given which functions are regular at a point, and its charts are
+obtained from this (§7 of {cite}`Weyl1913`). {prf:ref}`prop-smooth-functions-algebra`(3) is a
+statement of this kind for smooth manifolds.
+
+Lee describes what is known about the smooth structures on a topological manifold up to
+diffeomorphism. According to him, Milnor showed in 1956 that there are smooth structures on the
+sphere $S^7$ that are not diffeomorphic to the usual one, and Donaldson and Freedman proved in
+1984 that the same is true for $\mathbb{R}^4$ (p. 40 of {cite}`Lee2013`).
+
 The definitions and most of the statements of this page are taken from the textbook of Lee, where
-they are stated also for manifolds with boundary (Chapter 2 and pp. 79–81 of {cite}`Lee2013`). In
-his book of 1913 Weyl used functions in place of charts: a Riemann surface is a surface for which
-it is given which functions are regular at a point, and its charts are obtained from this (§7 of
-{cite}`Weyl1913`). {prf:ref}`prop-smooth-functions-algebra`(3) is a statement of this kind for
-smooth manifolds. Lee also describes what is known about the smooth structures on a topological
-manifold up to diffeomorphism. According to him Milnor showed in 1956 that there are smooth
-structures on the sphere $S^7$ that are not diffeomorphic to the usual one, and Donaldson and
-Freedman proved in 1984 that the same is true for $\mathbb{R}^4$ (p. 40 of {cite}`Lee2013`).
+they are stated also for manifolds with boundary (Chapter 2 and pp. 79–81 of {cite}`Lee2013`).
 
 % formalisation-note
 

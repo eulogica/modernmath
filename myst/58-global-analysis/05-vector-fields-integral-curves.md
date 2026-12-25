@@ -1,8 +1,15 @@
 (sec-vector-fields-integral-curves)=
 # Vector fields and integral curves
 
-A vector field on a smooth manifold assigns to every point a tangent vector at this point that depends smoothly on the point, and an integral curve is a curve whose velocity at every time is the value of the vector field at the place that it has reached. For example, the vector field on the plane with the value $(-y,x)$ at the point $(x,y)$ has the integral
-curves $t\mapsto(a\cos t-b\sin t,\,a\sin t+b\cos t)$, which run on circles around the origin. This page describes vector fields by their components and as derivations of the algebra of smooth functions, introduces the Lie bracket, and proves the existence and the uniqueness of maximal integral curves.
+A vector field on a smooth manifold assigns to every point a tangent vector at this point that
+depends smoothly on the point, and an integral curve is a curve whose velocity at every time is
+the value of the vector field at the place that it has reached. So a vector field is an ordinary
+differential equation on the manifold, and its integral curves are the solutions. For example, the
+vector field on the plane with the value $(-y,x)$ at the point $(x,y)$ has the integral curves
+$t\mapsto(a\cos t-b\sin t,\,a\sin t+b\cos t)$, which run on circles around the origin if $(a,b)\ne(0,0)$. This page
+describes vector fields by their components and as derivations of the algebra of smooth functions,
+introduces the Lie bracket, and proves the existence and the uniqueness of maximal integral
+curves.
 
 This page contains the following statements.
 
@@ -22,8 +29,12 @@ This page contains the following statements.
 * {prf:ref}`ex-vector-fields`: complete and incomplete vector fields, vector fields on spheres, and linear vector fields.
 * {prf:ref}`ex-integral-curves-line-two-origins`: integral curves that are not unique on a space that is not Hausdorff.
 
-Smooth manifolds are those of {prf:ref}`def-smooth-manifold`. That they have a countable base is not used on this page. The Hausdorff property is used in two ways. {prf:ref}`prop-vector-field-components`(4) and {prf:ref}`thm-vector-fields-derivations`, and with it the definition of the Lie bracket, need smooth functions on the whole manifold that are $1$ near a point and $0$ outside a given neighbourhood, and
-{prf:ref}`thm-maximal-integral-curves`(1) needs that two continuous maps agree on a closed set. How integral curves depend on the starting point is not treated here.
+Smooth manifolds are those of {prf:ref}`def-smooth-manifold`. The countable base is not used on
+this page. The Hausdorff property is used in two ways. {prf:ref}`prop-vector-field-components`(4)
+and {prf:ref}`thm-vector-fields-derivations`, and with it the definition of the Lie bracket, need
+smooth functions on the whole manifold that are $1$ near a point and $0$ outside a given
+neighbourhood, and {prf:ref}`thm-maximal-integral-curves`(1) needs that two continuous maps agree
+on a closed set. How integral curves depend on the starting point is not treated here.
 
 (sec-vector-fields-derivations)=
 ## Vector fields and derivations
@@ -316,16 +327,17 @@ maps $c_i=\varphi_i^{-1}\colon\mathbb{R}\to M$ are integral curves of it. We hav
 
 % history
 
-In a work that was published from his papers in 1862 Jacobi shows for two differential expressions
-$A(f)=\sum_iA_i\,\partial f/\partial x_i$ and $B(f)=\sum_iB_i\,\partial f/\partial x_i$ that
-$A(B(f))-B(A(f))$ contains no second derivatives of $f$ and is again an expression of this form
-(§23 of {cite}`Jacobi1862`). He derives from this the identity
-$[[f,\varphi],\psi]+[[\varphi,\psi],f]+[[\psi,f],\varphi]=0$ for functions of variables $q_i$ and $p_i$, where
+In a work that was published from his papers in 1862, Jacobi shows for two differential
+expressions $A(f)=\sum_iA_i\,\partial f/\partial x_i$ and
+$B(f)=\sum_iB_i\,\partial f/\partial x_i$ that $A(B(f))-B(A(f))$ contains no second derivatives of
+$f$ and is again an expression of this form (§23 of {cite}`Jacobi1862`). He derives from this the
+identity $[[f,\varphi],\psi]+[[\varphi,\psi],f]+[[\psi,f],\varphi]=0$ for functions of variables
+$q_i$ and $p_i$, where
 $[R,S]=\sum_i\bigl(\frac{\partial R}{\partial q_i}\frac{\partial S}{\partial p_i}-\frac{\partial R}{\partial p_i}\frac{\partial S}{\partial q_i}\bigr)$
-(§26, Theorem V of {cite}`Jacobi1862`). Lie and Engel regard expressions such as $A(f)$ as infinitesimal
-transformations. In their book of 1888 they introduce a symbol for the bracket $X(Yf)-Y(Xf)$ and
-verify the identity $[[X,Y],Z]+[[Y,Z],X]+[[Z,X],Y]=0$, which they call a special case of the
-identity of Jacobi (§26 of {cite}`LieEngel1888`).
+(§26, Theorem V of {cite}`Jacobi1862`). Lie and Engel regard expressions such as $A(f)$ as
+infinitesimal transformations. In their book of 1888 they introduce a symbol for the bracket
+$X(Yf)-Y(Xf)$ and verify the identity $[[X,Y],Z]+[[Y,Z],X]+[[Z,X],Y]=0$, which they call a special
+case of the identity of Jacobi (§26 of {cite}`LieEngel1888`).
 
 In 1890 Picard gave a proof by successive approximations of what he calls the fundamental theorem
 on the existence of solutions: the equation $y'=f(x,y)$ has a solution near $x_0$ with a given

@@ -1,8 +1,15 @@
 (sec-tangent-bundle-smooth-manifold)=
 # The tangent bundle of a smooth manifold
 
-A tangent vector of a smooth manifold at a point is given in every chart at this point by a vector of $\mathbb{R}^n$, and the vectors that belong to two charts correspond to each other under the derivative of the transition map. For example, the velocity of a smooth curve in the manifold is a tangent vector, and it is given in a
-chart by the derivative of the curve in this chart. The tangent vectors of the sphere $\{x\in\mathbb{R}^{n+1}:|x|=1\}$ at $x$ correspond to the vectors that are orthogonal to $x$. This page defines the derivative of a smooth map as a linear map between tangent spaces, and it makes the set of all tangent vectors a smooth manifold and a vector bundle.
+A tangent vector of a smooth manifold at a point is given in every chart at this point by a vector
+of $\mathbb{R}^n$, and the vectors that belong to two charts correspond to each other under the
+derivative of the transition map. The tangent vectors at a point form a vector space, the tangent
+space, and the derivative of a smooth map between manifolds is a linear map between tangent
+spaces. For example, the velocity of a smooth curve in the manifold is a tangent vector, and it is
+given in a chart by the derivative of the curve in this chart. The tangent vectors of the sphere
+$\{x\in\mathbb{R}^{n+1}:|x|=1\}$ at $x$ correspond to the vectors that are orthogonal to $x$. This
+page defines tangent spaces and derivatives, and it makes the set of all tangent vectors a smooth
+manifold and a vector bundle.
 
 This page contains the following statements.
 
