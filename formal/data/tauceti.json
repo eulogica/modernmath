@@ -2198,6 +2198,14 @@
    "start": 192,
    "kind": "theorem"
   },
+  "MeasureTheory.Measure.exists_isFundamentalDomain_of_properlyDiscontinuousSMul": {
+   "file": "TauCeti/MeasureTheory/Group/ProperlyDiscontinuous.lean",
+   "module": "TauCeti.MeasureTheory.Group.ProperlyDiscontinuous",
+   "line": 105,
+   "end": 144,
+   "start": 101,
+   "kind": "theorem"
+  },
   "MeasureTheory.MemLp.ae_convolutionExistsAt": {
    "file": "TauCeti/Analysis/Convolution/Young.lean",
    "module": "TauCeti.Analysis.Convolution.Young",
@@ -2220,6 +2228,30 @@
    "line": 225,
    "end": 235,
    "start": 223,
+   "kind": "theorem"
+  },
+  "MeasureTheory.covolume_conjAct_smul": {
+   "file": "TauCeti/MeasureTheory/Group/FundamentalDomain.lean",
+   "module": "TauCeti.MeasureTheory.Group.FundamentalDomain",
+   "line": 435,
+   "end": 444,
+   "start": 432,
+   "kind": "theorem"
+  },
+  "MeasureTheory.covolume_eq_card_mul_covolume": {
+   "file": "TauCeti/MeasureTheory/Group/FundamentalDomain.lean",
+   "module": "TauCeti.MeasureTheory.Group.FundamentalDomain",
+   "line": 449,
+   "end": 467,
+   "start": 446,
+   "kind": "theorem"
+  },
+  "MeasureTheory.covolume_eq_index_mul_covolume": {
+   "file": "TauCeti/MeasureTheory/Group/FundamentalDomain.lean",
+   "module": "TauCeti.MeasureTheory.Group.FundamentalDomain",
+   "line": 472,
+   "end": 478,
+   "start": 469,
    "kind": "theorem"
   },
   "MeasureTheory.eLpNorm_convolution_le_of_inv_add_inv_eq": {
@@ -2340,6 +2372,38 @@
    "line": 50,
    "end": 59,
    "start": 49,
+   "kind": "instance"
+  },
+  "MulAction.orbitRel.Quotient.ball_mk": {
+   "file": "TauCeti/Topology/MetricSpace/Orbit/Quotient.lean",
+   "module": "TauCeti.Topology.MetricSpace.Orbit.Quotient",
+   "line": 203,
+   "end": 205,
+   "start": 199,
+   "kind": "theorem"
+  },
+  "MulAction.orbitRel.Quotient.dist_mk_mk": {
+   "file": "TauCeti/Topology/MetricSpace/Orbit/Quotient.lean",
+   "module": "TauCeti.Topology.MetricSpace.Orbit.Quotient",
+   "line": 186,
+   "end": 192,
+   "start": 184,
+   "kind": "theorem"
+  },
+  "MulAction.orbitRel.Quotient.dist_mk_mk_eq_infDist": {
+   "file": "TauCeti/Topology/MetricSpace/Orbit/Quotient.lean",
+   "module": "TauCeti.Topology.MetricSpace.Orbit.Quotient",
+   "line": 180,
+   "end": 182,
+   "start": 176,
+   "kind": "theorem"
+  },
+  "MulAction.orbitRel.Quotient.instPseudoMetricSpace": {
+   "file": "TauCeti/Topology/MetricSpace/Orbit/Quotient.lean",
+   "module": "TauCeti.Topology.MetricSpace.Orbit.Quotient",
+   "line": 159,
+   "end": 174,
+   "start": 153,
    "kind": "instance"
   },
   "MvPolynomial.ker_eval": {
@@ -3310,6 +3374,22 @@
    "start": 122,
    "kind": "theorem"
   },
+  "Subgroup.Commensurable.isCofiniteKleinian_iff": {
+   "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Kleinian/Covolume.lean",
+   "module": "TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.Kleinian.Covolume",
+   "line": 187,
+   "end": 197,
+   "start": 184,
+   "kind": "theorem"
+  },
+  "Subgroup.Commensurable.relIndex_mul_covolume_eq": {
+   "file": "TauCeti/MeasureTheory/Group/FundamentalDomain.lean",
+   "module": "TauCeti.MeasureTheory.Group.FundamentalDomain",
+   "line": 539,
+   "end": 550,
+   "start": 534,
+   "kind": "theorem"
+  },
   "Subgroup.CompactifiedQuotient": {
    "file": "TauCeti/Analysis/Complex/Fuchsian/Compactification/Basic.lean",
    "module": "TauCeti.Analysis.Complex.Fuchsian.Compactification.Basic",
@@ -3638,6 +3718,14 @@
    "start": 115,
    "kind": "theorem"
   },
+  "Subgroup.IsCofiniteKleinian": {
+   "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Kleinian/Covolume.lean",
+   "module": "TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.Kleinian.Covolume",
+   "line": 133,
+   "end": 137,
+   "start": 130,
+   "kind": "structure"
+  },
   "Subgroup.IsCompositionStep": {
    "file": "TauCeti/GroupTheory/CompositionSeries/Basic.lean",
    "module": "TauCeti.GroupTheory.CompositionSeries.Basic",
@@ -3668,6 +3756,22 @@
    "line": 254,
    "end": 257,
    "start": 252,
+   "kind": "theorem"
+  },
+  "Subgroup.IsTorsionFreeKleinian": {
+   "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Kleinian/Basic.lean",
+   "module": "TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.Kleinian.Basic",
+   "line": 84,
+   "end": 88,
+   "start": 80,
+   "kind": "structure"
+  },
+  "Subgroup.IsTorsionFreeKleinian.of_le": {
+   "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Kleinian/Basic.lean",
+   "module": "TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.Kleinian.Basic",
+   "line": 123,
+   "end": 129,
+   "start": 122,
    "kind": "theorem"
   },
   "Subgroup.card_cuspOrbit_le_covolume": {
@@ -3878,6 +3982,14 @@
    "start": 104,
    "kind": "theorem"
   },
+  "Subgroup.isCofiniteKleinian_iff_isCofiniteKleinian_and_finiteIndex": {
+   "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Kleinian/Covolume.lean",
+   "module": "TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.Kleinian.Covolume",
+   "line": 177,
+   "end": 182,
+   "start": 175,
+   "kind": "theorem"
+  },
   "Subgroup.isCofinite_iff_covolume_ne_top": {
    "file": "TauCeti/Analysis/Complex/Fuchsian/Covolume.lean",
    "module": "TauCeti.Analysis.Complex.Fuchsian.Covolume",
@@ -3932,6 +4044,22 @@
    "line": 64,
    "end": 67,
    "start": 61,
+   "kind": "theorem"
+  },
+  "Subgroup.isTorsionFreeKleinian_conjAct_smul_iff": {
+   "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Kleinian/Basic.lean",
+   "module": "TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.Kleinian.Basic",
+   "line": 134,
+   "end": 146,
+   "start": 131,
+   "kind": "theorem"
+  },
+  "Subgroup.isTorsionFreeKleinian_iff_discreteTopology_and_isMulTorsionFree": {
+   "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Kleinian/Basic.lean",
+   "module": "TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.Kleinian.Basic",
+   "line": 112,
+   "end": 120,
+   "start": 108,
    "kind": "theorem"
   },
   "Subgroup.limitSet": {
@@ -4075,6 +4203,14 @@
    "module": "TauCeti.Analysis.Complex.Fuchsian.MinimalArea",
    "line": 112,
    "end": 121,
+   "start": 110,
+   "kind": "theorem"
+  },
+  "Subgroup.properlyDiscontinuousSMul_iff_discreteTopology": {
+   "file": "TauCeti/Topology/Algebra/Group/DiscontinuousSubgroup.lean",
+   "module": "TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup",
+   "line": 116,
+   "end": 135,
    "start": 110,
    "kind": "theorem"
   },
@@ -10230,6 +10366,22 @@
    "start": 87,
    "kind": "theorem"
   },
+  "TauCeti.UpperHalfSpace.countable_of_discrete": {
+   "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Kleinian/Basic.lean",
+   "module": "TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.Kleinian.Basic",
+   "line": 71,
+   "end": 72,
+   "start": 69,
+   "kind": "instance"
+  },
+  "TauCeti.UpperHalfSpace.covolume_pos": {
+   "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Kleinian/Covolume.lean",
+   "module": "TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.Kleinian.Covolume",
+   "line": 120,
+   "end": 122,
+   "start": 119,
+   "kind": "theorem"
+  },
   "TauCeti.UpperHalfSpace.curvatureTensor_eq": {
    "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Curvature.lean",
    "module": "TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Curvature",
@@ -10278,6 +10430,14 @@
    "start": 379,
    "kind": "theorem"
   },
+  "TauCeti.UpperHalfSpace.exists_isFundamentalDomain": {
+   "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Kleinian/Covolume.lean",
+   "module": "TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.Kleinian.Covolume",
+   "line": 107,
+   "end": 110,
+   "start": 104,
+   "kind": "theorem"
+  },
   "TauCeti.UpperHalfSpace.exists_smul_basePoint_eq": {
    "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Mobius/Basic.lean",
    "module": "TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Mobius.Basic",
@@ -10302,6 +10462,14 @@
    "start": 141,
    "kind": "theorem"
   },
+  "TauCeti.UpperHalfSpace.freeLocus_nonempty": {
+   "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Kleinian/Covolume.lean",
+   "module": "TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.Kleinian.Covolume",
+   "line": 97,
+   "end": 102,
+   "start": 96,
+   "kind": "theorem"
+  },
   "TauCeti.UpperHalfSpace.fst_smul": {
    "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Mobius/Basic.lean",
    "module": "TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Mobius.Basic",
@@ -10317,6 +10485,14 @@
    "end": 131,
    "start": 127,
    "kind": "theorem"
+  },
+  "TauCeti.UpperHalfSpace.hasFundamentalDomain_of_discrete": {
+   "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Kleinian/Covolume.lean",
+   "module": "TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.Kleinian.Covolume",
+   "line": 114,
+   "end": 117,
+   "start": 112,
+   "kind": "instance"
   },
   "TauCeti.UpperHalfSpace.height": {
    "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Basic.lean",
@@ -10620,6 +10796,22 @@
    "line": 235,
    "end": 239,
    "start": 233,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfSpace.volume_compl_freeLocus": {
+   "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Kleinian/Covolume.lean",
+   "module": "TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.Kleinian.Covolume",
+   "line": 88,
+   "end": 94,
+   "start": 86,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfSpace.volume_fixedBy_psl_eq_zero": {
+   "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/UpperHalfSpace/Mobius/Volume.lean",
+   "module": "TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Mobius.Volume",
+   "line": 150,
+   "end": 153,
+   "start": 148,
    "kind": "theorem"
   },
   "TauCeti.UpperUnitriangularGroup.commutator_superdiagonalSubgroup_le": {
@@ -12590,6 +12782,70 @@
    "start": 106,
    "kind": "theorem"
   },
+  "TauCeti.bianchi": {
+   "file": "TauCeti/NumberTheory/Bianchi/Basic.lean",
+   "module": "TauCeti.NumberTheory.Bianchi.Basic",
+   "line": 75,
+   "end": 76,
+   "start": 74,
+   "kind": "def"
+  },
+  "TauCeti.bianchiGamma": {
+   "file": "TauCeti/NumberTheory/Bianchi/Basic.lean",
+   "module": "TauCeti.NumberTheory.Bianchi.Basic",
+   "line": 88,
+   "end": 89,
+   "start": 86,
+   "kind": "def"
+  },
+  "TauCeti.bianchiGamma_bot": {
+   "file": "TauCeti/NumberTheory/Bianchi/Basic.lean",
+   "module": "TauCeti.NumberTheory.Bianchi.Basic",
+   "line": 147,
+   "end": 148,
+   "start": 146,
+   "kind": "theorem"
+  },
+  "TauCeti.bianchiGamma_mono": {
+   "file": "TauCeti/NumberTheory/Bianchi/Basic.lean",
+   "module": "TauCeti.NumberTheory.Bianchi.Basic",
+   "line": 141,
+   "end": 144,
+   "start": 140,
+   "kind": "theorem"
+  },
+  "TauCeti.bianchiGamma_normal_subgroupOf_bianchi": {
+   "file": "TauCeti/NumberTheory/Bianchi/Basic.lean",
+   "module": "TauCeti.NumberTheory.Bianchi.Basic",
+   "line": 135,
+   "end": 138,
+   "start": 134,
+   "kind": "instance"
+  },
+  "TauCeti.bianchiGamma_top": {
+   "file": "TauCeti/NumberTheory/Bianchi/Basic.lean",
+   "module": "TauCeti.NumberTheory.Bianchi.Basic",
+   "line": 151,
+   "end": 153,
+   "start": 150,
+   "kind": "theorem"
+  },
+  "TauCeti.bianchiMap": {
+   "file": "TauCeti/NumberTheory/Bianchi/Basic.lean",
+   "module": "TauCeti.NumberTheory.Bianchi.Basic",
+   "line": 49,
+   "end": 51,
+   "start": 47,
+   "kind": "def"
+  },
+  "TauCeti.bianchiMap_mem_bianchiGamma_iff": {
+   "file": "TauCeti/NumberTheory/Bianchi/Basic.lean",
+   "module": "TauCeti.NumberTheory.Bianchi.Basic",
+   "line": 115,
+   "end": 132,
+   "start": 113,
+   "kind": "theorem"
+  },
   "TauCeti.bijOn_I_mul_one_add_div_one_sub_ball": {
    "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Cayley.lean",
    "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Cayley",
@@ -12964,6 +13220,22 @@
    "line": 119,
    "end": 124,
    "start": 117,
+   "kind": "theorem"
+  },
+  "TauCeti.discreteTopology_bianchi": {
+   "file": "TauCeti/NumberTheory/Bianchi/Discrete.lean",
+   "module": "TauCeti.NumberTheory.Bianchi.Discrete",
+   "line": 38,
+   "end": 65,
+   "start": 37,
+   "kind": "theorem"
+  },
+  "TauCeti.discreteTopology_bianchi_of_isTotallyComplex": {
+   "file": "TauCeti/NumberTheory/Bianchi/Discrete.lean",
+   "module": "TauCeti.NumberTheory.Bianchi.Discrete",
+   "line": 69,
+   "end": 75,
+   "start": 67,
    "kind": "theorem"
   },
   "TauCeti.eLpNorm_normed_convolution_le": {
@@ -14382,6 +14654,14 @@
    "start": 223,
    "kind": "theorem"
   },
+  "TauCeti.isBounded_dirichletDomain_inter_thickPart": {
+   "file": "TauCeti/MeasureTheory/Group/DirichletDomain/Thick.lean",
+   "module": "TauCeti.MeasureTheory.Group.DirichletDomain.Thick",
+   "line": 73,
+   "end": 122,
+   "start": 69,
+   "kind": "theorem"
+  },
   "TauCeti.isBounded_roomsAndPassages": {
    "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/RoomsAndPassages.lean",
    "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Examples.RoomsAndPassages",
@@ -14420,6 +14700,22 @@
    "line": 350,
    "end": 357,
    "start": 346,
+   "kind": "theorem"
+  },
+  "TauCeti.isCompact_dirichletDomain_of_compactSpace": {
+   "file": "TauCeti/MeasureTheory/Group/DirichletDomain/Compact.lean",
+   "module": "TauCeti.MeasureTheory.Group.DirichletDomain.Compact",
+   "line": 40,
+   "end": 53,
+   "start": 38,
+   "kind": "theorem"
+  },
+  "TauCeti.isCompact_image_thickPart": {
+   "file": "TauCeti/MeasureTheory/Group/DirichletDomain/Thick.lean",
+   "module": "TauCeti.MeasureTheory.Group.DirichletDomain.Thick",
+   "line": 129,
+   "end": 147,
+   "start": 124,
    "kind": "theorem"
   },
   "TauCeti.isCompact_toWeakSpace_minimizers_of_isBounded": {
@@ -14508,6 +14804,14 @@
    "line": 111,
    "end": 115,
    "start": 110,
+   "kind": "theorem"
+  },
+  "TauCeti.isFundamentalDomain_dirichletDomain": {
+   "file": "TauCeti/MeasureTheory/Group/DirichletDomain/Basic.lean",
+   "module": "TauCeti.MeasureTheory.Group.DirichletDomain.Basic",
+   "line": 296,
+   "end": 311,
+   "start": 292,
    "kind": "theorem"
   },
   "TauCeti.isIrreducible_blockRepresentation": {
@@ -14630,6 +14934,22 @@
    "start": 93,
    "kind": "theorem"
   },
+  "TauCeti.isMulTorsionFree_bianchiGamma_of_absNorm": {
+   "file": "TauCeti/NumberTheory/Bianchi/Torsion.lean",
+   "module": "TauCeti.NumberTheory.Bianchi.Torsion",
+   "line": 31,
+   "end": 41,
+   "start": 29,
+   "kind": "theorem"
+  },
+  "TauCeti.isMulTorsionFree_bianchiGamma_of_finrank_le_two": {
+   "file": "TauCeti/NumberTheory/Bianchi/Torsion.lean",
+   "module": "TauCeti.NumberTheory.Bianchi.Torsion",
+   "line": 45,
+   "end": 49,
+   "start": 43,
+   "kind": "theorem"
+  },
   "TauCeti.isNilpotent_derivedSeries_of_isSolvable": {
    "file": "TauCeti/Algebra/Lie/Solvable/Derived.lean",
    "module": "TauCeti.Algebra.Lie.Solvable.Derived",
@@ -14685,6 +15005,14 @@
    "end": 580,
    "start": 555,
    "kind": "instance"
+  },
+  "TauCeti.isTorsionFreeKleinian_bianchiGamma": {
+   "file": "TauCeti/NumberTheory/Bianchi/Kleinian.lean",
+   "module": "TauCeti.NumberTheory.Bianchi.Kleinian",
+   "line": 37,
+   "end": 44,
+   "start": 34,
+   "kind": "theorem"
   },
   "TauCeti.isVonNeumannRegularCategory_singleObj_mulOpposite_iff": {
    "file": "TauCeti/RingTheory/VonNeumannRegular.lean",
@@ -14756,6 +15084,14 @@
    "line": 114,
    "end": 128,
    "start": 112,
+   "kind": "theorem"
+  },
+  "TauCeti.ker_bianchiMap": {
+   "file": "TauCeti/NumberTheory/Bianchi/Basic.lean",
+   "module": "TauCeti.NumberTheory.Bianchi.Basic",
+   "line": 67,
+   "end": 72,
+   "start": 66,
    "kind": "theorem"
   },
   "TauCeti.killingForm_slFinTwoBasis": {
@@ -14982,6 +15318,22 @@
    "start": 208,
    "kind": "theorem"
   },
+  "TauCeti.mem_bianchiGamma_iff_exists_forall_sub_mem": {
+   "file": "TauCeti/NumberTheory/Bianchi/Basic.lean",
+   "module": "TauCeti.NumberTheory.Bianchi.Basic",
+   "line": 106,
+   "end": 111,
+   "start": 104,
+   "kind": "theorem"
+  },
+  "TauCeti.mem_bianchi_iff": {
+   "file": "TauCeti/NumberTheory/Bianchi/Basic.lean",
+   "module": "TauCeti.NumberTheory.Bianchi.Basic",
+   "line": 82,
+   "end": 84,
+   "start": 81,
+   "kind": "theorem"
+  },
   "TauCeti.mem_derivationLieAlgebra": {
    "file": "TauCeti/Algebra/Lie/Derivation/Basic.lean",
    "module": "TauCeti.Algebra.Lie.Derivation.Basic",
@@ -14996,6 +15348,14 @@
    "line": 349,
    "end": 350,
    "start": 347,
+   "kind": "theorem"
+  },
+  "TauCeti.mem_interior_dirichletDomain_of_forall_dist_lt": {
+   "file": "TauCeti/MeasureTheory/Group/DirichletDomain/Basic.lean",
+   "module": "TauCeti.MeasureTheory.Group.DirichletDomain.Basic",
+   "line": 182,
+   "end": 192,
+   "start": 180,
    "kind": "theorem"
   },
   "TauCeti.mem_span_subgroupCharSum_one_iff": {
