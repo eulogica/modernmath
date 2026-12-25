@@ -1,0 +1,210 @@
+# Formalisations of statements of the area Sequences, series, summability (40-XX)
+# (see formal/README.md).
+
+def:has-sum:
+  - decl: HasProd
+    match: definition
+    note: >-
+      The declaration written in the source is HasProd: the finite products converge to
+      the claimed value along the summation filter. By default the filter is the
+      unconditional one, atTop on the finite subsets ordered by inclusion. The attribute
+      to_additive on that definition generates HasSum, which is not a separate source
+      declaration; the attribute's docstring states the same condition for sums. The
+      section assumes a commutative monoid with a topology, and does not assume that the
+      operation is continuous. HasSum is these cofinite finite-subset sums, not the
+      unconditional convergence of a Banach series by permutations in area 46.
+    checked: 2026-12-25
+
+def:summable:
+  - decl: Multipliable
+    match: definition
+    note: >-
+      The declaration written in the source is Multipliable: there is some value to which
+      the finite products converge. The attribute to_additive generates Summable, which is
+      not a separate source declaration; the attribute's docstring says that the family
+      has some infinite sum. The default filter is again the unconditional one. Summable
+      is these cofinite finite-subset sums, not the unconditional convergence of a Banach
+      series by permutations in area 46.
+    checked: 2026-12-25
+
+def:tsum:
+  - decl: tprod
+    match: definition
+    note: >-
+      The declaration written in the source is tprod. It does not assume a Hausdorff
+      topology. If the family is multipliable and the relevant support is finite, it uses
+      the finite product; if the product of one exists, it prefers one; otherwise it
+      chooses a value. If the family is not multipliable, the value is one. The attribute
+      to_additive generates tsum, which is not a separate source declaration. The
+      attribute's docstring says that the generated sum is zero when the family is not
+      summable, and that a finite support uses the finite sum. The page names that sum
+      only when the family is summable and the monoid is Hausdorff, so that the sum is
+      unique, and the junk value is not in the statement.
+    checked: 2026-12-25
+
+prop:finite-family-summable:
+  - decl: [hasProd_prod_of_ne_finset_one, hasProd_fintype, HasProd.tprod_eq]
+    match: same
+    note: >-
+      The declarations written in the source are the product forms. The attribute
+      to_additive generates the sum forms, which are not separate source declarations;
+      the file header names the third of them HasSum.tsum_eq. If the family equals one
+      outside a finite set, and the summation filter is finer than atTop (its filter
+      contains every set of atTop), it has that finite product as a product. The default
+      unconditional filter is such a filter. If the index type itself is finite and the
+      filter is finer than atTop, the family has its finite product as a product. Those
+      two do not use a Hausdorff hypothesis. HasProd.tprod_eq needs a Hausdorff monoid
+      and a nontrivial summation filter, and concludes that tprod equals any product the
+      family has. The page states the generated sum forms. The value zero that the
+      generated tsum takes when the family is not summable is not in the statement.
+      HasSum is the cofinite finite-subset sum, not the unconditional convergence of a
+      Banach series by permutations in area 46.
+    checked: 2026-12-25
+
+prop:sum-of-summable:
+  - decl: [HasProd.mul, Multipliable.tprod_mul]
+    match: same
+    note: >-
+      The declarations written in the source are HasProd.mul and Multipliable.tprod_mul.
+      The attribute to_additive generates HasSum.add and Summable.tsum_add, which are not
+      separate source declarations; the page states those. HasProd.mul is the product of
+      two families that have products, under continuous multiplication, with no Hausdorff
+      hypothesis. Multipliable.tprod_mul is the equality of the products. It also assumes
+      a Hausdorff topology and a nontrivial summation filter. The value zero that the
+      generated tsum takes when a family is not summable is not in the statement. HasSum
+      is the cofinite finite-subset sum, not the unconditional convergence of a Banach
+      series by permutations in area 46.
+    checked: 2026-12-25
+
+thm:cauchy-criterion-sum:
+  - decl: [multipliable_iff_cauchySeq_finset, cauchySeq_finset_iff_prod_vanishing, multipliable_iff_vanishing, HasProd.unique]
+    match: general
+    note: >-
+      The declarations written in the source are the product forms. The attribute
+      to_additive generates summable_iff_cauchySeq_finset,
+      cauchySeq_finset_iff_sum_vanishing, summable_iff_vanishing, and HasSum.unique,
+      which are not separate source declarations; the page is bounded by those. The
+      first equates multipliability with the finite products being a Cauchy sequence, in
+      a complete uniform commutative monoid: the section supplies a uniform space, and
+      the statement adds a commutative monoid and completeness. It assumes neither a
+      Hausdorff topology nor continuous multiplication. The second equates that Cauchy
+      condition with the vanishing of products over finite sets disjoint from a fixed
+      finite set, in a commutative uniform group. The third is multipliability together
+      with that vanishing, in a complete commutative uniform group. Neither equivalence
+      uses a Hausdorff hypothesis. HasProd.unique is uniqueness of a product in a
+      Hausdorff commutative monoid for a nontrivial summation filter, with no
+      completeness assumed. HasSum is the cofinite finite-subset sum, not the
+      unconditional convergence of a Banach series by permutations in area 46.
+    checked: 2026-12-25
+
+prop:summable-tendsto-zero:
+  - decl: Multipliable.tendsto_cofinite_one
+    match: same
+    note: >-
+      The declaration written in the source is Multipliable.tendsto_cofinite_one, in a
+      commutative topological group, with no completeness and no Hausdorff hypothesis.
+      The attribute to_additive generates Summable.tendsto_cofinite_zero, which is not a
+      separate source declaration. The page states that generated form: the terms of a
+      summable family tend to zero along the cofinite filter. Summable is the cofinite
+      finite-subset sum, not the unconditional convergence of a Banach series by
+      permutations in area 46.
+    checked: 2026-12-25
+
+thm:geometric-series:
+  - decl: [hasSum_geometric_of_abs_lt_one, tsum_geometric_of_abs_lt_one]
+    match: same
+    note: >-
+      For a real number whose absolute value is strictly less than 1, the powers,
+      indexed by the natural numbers, have sum the inverse of one minus that
+      number. HasSum is convergence of the finite sums along atTop on the finite
+      subsets, not the unconditional convergence of a Banach series by
+      permutations in area 46. The tsum equality is that sum; the value 0 that
+      tsum takes when a family is not summable is not in the statement. The same
+      sum computed in the nonnegative reals is the next declaration.
+    checked: 2026-12-25
+  - decl: [hasSum_geometric_of_lt_one, tsum_geometric_of_lt_one, NNReal.hasSum_geometric, NNReal.tsum_geometric]
+    match: partial
+    note: >-
+      The real geometric series in Lean for hasSum_geometric_of_lt_one, and for
+      the tsum form, is only the case 0 ≤ r < 1, while the page is the absolute
+      value strictly less than 1. NNReal.hasSum_geometric and NNReal.tsum_geometric
+      are that same sum computed in the nonnegative reals, for a ratio strictly
+      less than 1.
+    checked: 2026-12-25
+
+prop:geometric-comparison:
+  - decl: summable_one_div_pow_of_le
+    match: partial
+    note: >-
+      Only the first claim. For a real number m > 1 and a map f from the natural
+      numbers to themselves with i ≤ f(i) for every i, the family of reciprocals
+      of m to the power f(i) is summable. This is not a general majorant test.
+      Summable is the cofinite finite-subset sum, not the unconditional
+      convergence of a Banach series by permutations in area 46.
+    checked: 2026-12-25
+
+thm:alternating-series:
+  - decl: Antitone.tendsto_alternating_series_of_tendsto_zero
+    match: same
+    note: >-
+      An antitone map from the natural numbers to the reals that tends to 0.
+      Leibniz is ordered partial sums, not Summable: there is a real limit of the
+      sums of (−1) to the i times f(i) over the initial segments starting at 0.
+      Antitone and the limit 0 force the values to be nonnegative, which is not
+      a separate hypothesis.
+    checked: 2026-12-25
+
+lem:cauchy-condensation:
+  - decl: summable_condensed_iff_of_nonneg
+    match: same
+    note: >-
+      Condensation requires nonnegativity including at 0. The inequality
+      f(n) ≤ f(m) is assumed only when 0 < m ≤ n. The condensed term of index k
+      is 2 to the power k times f of 2 to the power k, so the term at k = 0 is
+      f(1), not f(0). Summable is the cofinite finite-subset sum, not the
+      unconditional convergence of a Banach series by permutations in area 46.
+    checked: 2026-12-25
+
+thm:p-series:
+  - decl: [Real.summable_one_div_nat_rpow, Real.summable_nat_rpow_inv]
+    match: partial
+    note: >-
+      The p-series in Lean is indexed by the natural numbers, so the n = 0 term
+      is junk, and the page starts at the positive integers. The real power of
+      zero is 1 when the exponent is 0 and 0 otherwise; the page does not define
+      a power of zero. The criterion is that the real exponent is strictly
+      greater than 1. The two declarations are the reciprocal and the inverse
+      power. Summable is the cofinite finite-subset sum, not the unconditional
+      convergence of a Banach series by permutations in area 46.
+    checked: 2026-12-25
+
+cor:p-series-integer:
+  - decl: [Real.summable_one_div_nat_pow, Real.summable_nat_pow_inv]
+    match: partial
+    note: >-
+      A natural-number exponent and the ordinary power. The real power of a
+      natural-number exponent agrees with that ordinary power. The p-series in
+      Lean is indexed by the natural numbers, so the n = 0 term is junk, and the
+      page starts at the positive integers. The criterion is that the exponent
+      is strictly greater than 1.
+    checked: 2026-12-25
+
+thm:harmonic-series:
+  - decl: Real.tendsto_sum_range_one_div_nat_succ_atTop
+    match: partial
+    note: >-
+      The ordered partial sums of the reciprocal of i + 1, for i running through
+      the initial segment of length n, tend to positive infinity. Those are the
+      partial sums of 1/k from 1 to n, and the conclusion is stronger than a
+      failure of summability. The declaration does not say that the family is
+      not summable.
+    checked: 2026-12-25
+  - decl: Real.not_summable_one_div_natCast
+    match: partial
+    note: >-
+      The family of reciprocals of the natural numbers is not summable. The
+      p-series in Lean is indexed by the natural numbers, so the n = 0 term is
+      junk, and the page starts at the positive integers. Summable is the
+      cofinite finite-subset sum, not the unconditional convergence of a Banach
+      series by permutations in area 46.
+    checked: 2026-12-25

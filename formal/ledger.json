@@ -2832,6 +2832,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Antitone.tendsto_alternating_series_of_tendsto_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+  "kind": "theorem",
+  "line": 986,
+  "labels": [
+   "thm:alternating-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ArchimedeanClass.FiniteElement",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Order/Ring/StandardPart.lean",
@@ -39349,6 +39362,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "HasProd",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Defs.lean",
+  "kind": "def",
+  "line": 107,
+  "labels": [
+   "def:has-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HasProd.mul",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Basic.lean",
+  "kind": "theorem",
+  "line": 314,
+  "labels": [
+   "prop:sum-of-summable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HasProd.tprod_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Defs.lean",
+  "kind": "theorem",
+  "line": 336,
+  "labels": [
+   "prop:finite-family-summable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HasProd.unique",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Defs.lean",
+  "kind": "theorem",
+  "line": 331,
+  "labels": [
+   "thm:cauchy-criterion-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "HasSeparatingCover",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/SeparatedNhds.lean",
@@ -68303,6 +68368,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Multipliable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Defs.lean",
+  "kind": "def",
+  "line": 115,
+  "labels": [
+   "def:summable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Multipliable.tendsto_cofinite_one",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Group.lean",
+  "kind": "theorem",
+  "line": 363,
+  "labels": [
+   "prop:summable-tendsto-zero"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Multipliable.tprod_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Basic.lean",
+  "kind": "theorem",
+  "line": 725,
+  "labels": [
+   "prop:sum-of-summable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Multiset.IsDershowitzMannaLT",
   "source": "mathlib",
   "file": "Mathlib/Data/Multiset/DershowitzManna.lean",
@@ -68654,6 +68758,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "NNReal.hasSum_geometric",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecificLimits/Basic.lean",
+  "kind": "theorem",
+  "line": 385,
+  "labels": [
+   "thm:geometric-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "NNReal.instTietzeExtension",
   "source": "mathlib",
   "file": "Mathlib/Topology/TietzeExtension.lean",
@@ -68661,6 +68778,19 @@
   "line": 526,
   "labels": [
    "prop:tietze-extension-property"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NNReal.tsum_geometric",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecificLimits/Basic.lean",
+  "kind": "theorem",
+  "line": 394,
+  "labels": [
+   "thm:geometric-series"
   ],
   "sha256": null,
   "group": 2,
@@ -87426,6 +87556,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.not_summable_one_div_natCast",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/PSeries.lean",
+  "kind": "theorem",
+  "line": 355,
+  "labels": [
+   "thm:harmonic-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.rank_rat_real",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Complex/FiniteDimensional.lean",
@@ -87485,6 +87628,71 @@
   "line": 81,
   "labels": [
    "thm:closed-subfields-complex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.summable_nat_pow_inv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/PSeries.lean",
+  "kind": "theorem",
+  "line": 322,
+  "labels": [
+   "cor:p-series-integer"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.summable_nat_rpow_inv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/PSeries.lean",
+  "kind": "theorem",
+  "line": 278,
+  "labels": [
+   "thm:p-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.summable_one_div_nat_pow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/PSeries.lean",
+  "kind": "theorem",
+  "line": 328,
+  "labels": [
+   "cor:p-series-integer"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.summable_one_div_nat_rpow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/PSeries.lean",
+  "kind": "theorem",
+  "line": 315,
+  "labels": [
+   "thm:p-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.tendsto_sum_range_one_div_nat_succ_atTop",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/PSeries.lean",
+  "kind": "theorem",
+  "line": 359,
+  "labels": [
+   "thm:harmonic-series"
   ],
   "sha256": null,
   "group": 2,
@@ -116145,6 +116353,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "cauchySeq_finset_iff_prod_vanishing",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Group.lean",
+  "kind": "theorem",
+  "line": 209,
+  "labels": [
+   "thm:cauchy-criterion-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "cauchySeq_iff",
   "source": "mathlib",
   "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
@@ -122521,6 +122742,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "hasProd_fintype",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Defs.lean",
+  "kind": "theorem",
+  "line": 265,
+  "labels": [
+   "prop:finite-family-summable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "hasProd_prod_of_ne_finset_one",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Defs.lean",
+  "kind": "theorem",
+  "line": 300,
+  "labels": [
+   "prop:finite-family-summable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "hasSeparatingCovers_iff_separatedNhds",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/SeparatedNhds.lean",
@@ -122554,6 +122801,32 @@
   "line": 114,
   "labels": [
    "thm:pentagonal-number-theorem-analytic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "hasSum_geometric_of_abs_lt_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+  "kind": "theorem",
+  "line": 514,
+  "labels": [
+   "thm:geometric-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "hasSum_geometric_of_lt_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecificLimits/Basic.lean",
+  "kind": "theorem",
+  "line": 317,
+  "labels": [
+   "thm:geometric-series"
   ],
   "sha256": null,
   "group": 2,
@@ -128904,6 +129177,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "multipliable_iff_cauchySeq_finset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Group.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "thm:cauchy-criterion-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "multipliable_iff_vanishing",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Group.lean",
+  "kind": "theorem",
+  "line": 257,
+  "labels": [
+   "thm:cauchy-criterion-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "nhds",
   "source": "mathlib",
   "file": "Mathlib/Topology/Defs/Filter.lean",
@@ -132680,6 +132979,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "summable_condensed_iff_of_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/PSeries.lean",
+  "kind": "theorem",
+  "line": 231,
+  "labels": [
+   "lem:cauchy-condensation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "summable_iff_vanishing_norm",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Group/InfiniteSum.lean",
@@ -132687,6 +132999,19 @@
   "line": 54,
   "labels": [
    "lem:unconditional-cauchy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "summable_one_div_pow_of_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecificLimits/Basic.lean",
+  "kind": "theorem",
+  "line": 577,
+  "labels": [
+   "prop:geometric-comparison"
   ],
   "sha256": null,
   "group": 2,
@@ -133892,6 +134217,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "tprod",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Defs.lean",
+  "kind": "def",
+  "line": 144,
+  "labels": [
+   "def:tsum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "tsum_geometric_le_of_norm_lt_one",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
@@ -133899,6 +134237,32 @@
   "line": 430,
   "labels": [
    "prop:neumann-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "tsum_geometric_of_abs_lt_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+  "kind": "theorem",
+  "line": 521,
+  "labels": [
+   "thm:geometric-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "tsum_geometric_of_lt_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecificLimits/Basic.lean",
+  "kind": "theorem",
+  "line": 330,
+  "labels": [
+   "thm:geometric-series"
   ],
   "sha256": null,
   "group": 2,

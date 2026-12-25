@@ -1,5 +1,5 @@
 ---
-description: "Sequences, series, summability, the area 40-XX of MSC2020 in ModernMath: its sub-areas and subjects, and the folders and files of Mathlib on them."
+description: "Sequences, series, and summability, the area 40-XX of MSC2020: sums of families, geometric series, reciprocal powers."
 ---
 
 (sec-about-sequences-series-summability)=
@@ -12,8 +12,22 @@ with U.
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/40-XX/) shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed at the foot of the page.
+with its sub-areas and subjects. The pages treat the sum of a family, geometric
+series, and the series of reciprocal powers. *40Axx Convergence and
+divergence of infinite limiting processes* treats [sums of families in a
+commutative monoid](#sec-summable-families), [geometric series, comparison,
+alternating series, and Dirichlet's test](#sec-geometric-series), and [the
+$p$-series, the harmonic series, and Cauchy's condensation
+test](#sec-p-series).
+
+**Conventions.** The set $\mathbb{N}$ of natural numbers contains $0$.
+The sum of a family is the limit of its finite sums, indexed by all finite sets
+of indices and ordered by inclusion. Convergence of the ordered partial sums of
+a series indexed by $\mathbb{N}$ is a different condition, and it is not the
+unconditional convergence of a series in a Banach space
+({prf:ref}`def-unconditional-convergence`). A sum is named only when the
+family is summable and the codomain is a Hausdorff space. In a $p$-series the
+sum starts at the positive integers: the power $0^p$ is left undefined.
 
 ```{toctree}
 :maxdepth: 1
@@ -21,6 +35,28 @@ subjects are listed at the foot of the page.
 
 [0-9]*
 ```
+
+% history
+
+Augustin-Louis Cauchy states the convergence of ordered partial sums of a geometric progression in the
+*Résumé des leçons données à l'École royale polytechnique sur le calcul infinitésimal*, tome premier,
+printed by the Imprimerie Royale in Paris and sold by Debure frères (38th lesson, printed page 149, of
+{cite}`CauchyResume`). The scanned title page names Cauchy, the printer, and the bookseller, and it prints
+no year. On the printed page 149, the 38th lesson, the sum of the first $n$ terms of the progression $a$,
+$ax$, $ax^2$, $ax^3$, $\ldots$ is $a(1-x^n)/(1-x)$, and as $n$ increases it tends to the fixed limit
+$a/(1-x)$ when the numerical value of the real variable $x$, or the modulus if $x$ is imaginary, is
+strictly less than $1$, and it does not tend to a limit otherwise. The series is convergent in the first
+case and divergent in the second. The conclusion remains when $a$ is imaginary.
+
+[The geometric series](#sec-geometric-series) proves the unordered sum of $n\mapsto r^n$ for a real number $r$ with $|r|<1$,
+equal to $1/(1-r)$, and for this series the ordered and unordered sums agree. That page does not attribute
+the unordered sum to the lesson. It does not attribute the geometric series in a normed ring or comparison
+with a geometric series. It does not attribute Leibniz's test or Dirichlet's test to the lesson: those
+statements were not on the page that was read. [Sums of families](#sec-summable-families) does not attribute its
+statements. The Cauchy criterion was not on the page that was read. [The $p$-series](#sec-p-series) does not attribute
+its statements. The $p$-series was not on the page that was read. The name Cauchy's condensation test is
+the name of the lemma on [the $p$-series](#sec-p-series), and this scan of the 38th lesson was not the source of that
+lemma.
 
 % formalisation-note
 
