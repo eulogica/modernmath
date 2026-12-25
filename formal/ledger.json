@@ -2636,6 +2636,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AlternatingMap",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Alternating/Basic.lean",
+  "kind": "structure",
+  "line": 71,
+  "labels": [
+   "def:alternating-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AlternatingMap.map_eq_zero_of_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Alternating/Basic.lean",
+  "kind": "theorem",
+  "line": 178,
+  "labels": [
+   "prop:alternating-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AlternatingMap.map_linearDependent",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Alternating/Basic.lean",
+  "kind": "theorem",
+  "line": 786,
+  "labels": [
+   "prop:alternating-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AlternatingMap.map_perm",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Alternating/Basic.lean",
+  "kind": "theorem",
+  "line": 675,
+  "labels": [
+   "prop:alternating-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AlternatingMap.map_swap",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Alternating/Basic.lean",
+  "kind": "theorem",
+  "line": 672,
+  "labels": [
+   "prop:alternating-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AntilipschitzWith",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
@@ -3965,6 +4030,32 @@
    "prop:bornologous-maps",
    "prop:bounded-continuity",
    "prop:tvs-bounded-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bornology.IsVonNBounded.image_multilinear",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Multilinear/Bounded.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "prop:multilinear-bounded-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bornology.IsVonNBounded.image_multilinear'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Multilinear/Bounded.lean",
+  "kind": "theorem",
+  "line": 51,
+  "labels": [
+   "prop:multilinear-bounded-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -15473,6 +15564,214 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousAlternatingMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Alternating/Basic.lean",
+  "kind": "structure",
+  "line": 40,
+  "labels": [
+   "def:alternating-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousAlternatingMap.alternatization_toContinuousMultilinearMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Alternating/Basic.lean",
+  "kind": "theorem",
+  "line": 668,
+  "labels": [
+   "thm:alternatization"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousAlternatingMap.alternatizeUncurryFin",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Alternating/Uncurry/Fin.lean",
+  "kind": "def",
+  "line": 124,
+  "labels": [
+   "prop:alternating-uncurrying"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousAlternatingMap.alternatizeUncurryFinCLM",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Alternating/Uncurry/Fin.lean",
+  "kind": "def",
+  "line": 97,
+  "labels": [
+   "prop:alternating-uncurrying"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousAlternatingMap.alternatizeUncurryFin_alternatizeUncurryFinCLM_comp_of_symmetric",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Alternating/Uncurry/Fin.lean",
+  "kind": "theorem",
+  "line": 207,
+  "labels": [
+   "thm:alternating-uncurrying-twice"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousAlternatingMap.alternatizeUncurryFin_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Alternating/Uncurry/Fin.lean",
+  "kind": "theorem",
+  "line": 137,
+  "labels": [
+   "prop:alternating-uncurrying"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousAlternatingMap.alternatizeUncurryFin_curryLeft",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Alternating/Uncurry/Fin.lean",
+  "kind": "lemma",
+  "line": 154,
+  "labels": [
+   "prop:alternating-uncurrying"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousAlternatingMap.curryLeft",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Alternating/Curry.lean",
+  "kind": "def",
+  "line": 38,
+  "labels": [
+   "prop:alternating-currying"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousAlternatingMap.curryLeftLI",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Alternating/Curry.lean",
+  "kind": "def",
+  "line": 77,
+  "labels": [
+   "prop:alternating-currying"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousAlternatingMap.curryLeft_same",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Alternating/Curry.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "prop:alternating-currying"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousAlternatingMap.instCompleteSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Alternating/Topology.lean",
+  "kind": "instance",
+  "line": 108,
+  "labels": [
+   "prop:alternating-map-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousAlternatingMap.isClosed_range_toContinuousMultilinearMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Alternating/Topology.lean",
+  "kind": "lemma",
+  "line": 38,
+  "labels": [
+   "prop:alternating-map-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousAlternatingMap.norm_alternatizeUncurryFin_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Alternating/Uncurry/Fin.lean",
+  "kind": "lemma",
+  "line": 133,
+  "labels": [
+   "prop:alternating-uncurrying"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousAlternatingMap.norm_compContinuousLinearMap_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Alternating/Basic.lean",
+  "kind": "theorem",
+  "line": 450,
+  "labels": [
+   "prop:alternating-map-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousAlternatingMap.norm_curryLeft",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Alternating/Curry.lean",
+  "kind": "lemma",
+  "line": 53,
+  "labels": [
+   "prop:alternating-currying"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousAlternatingMap.toContinuousMultilinearMapLI",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Alternating/Basic.lean",
+  "kind": "def",
+  "line": 198,
+  "labels": [
+   "prop:alternating-map-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousAt",
   "source": "mathlib",
   "file": "Mathlib/Topology/Defs/Filter.lean",
@@ -16407,6 +16706,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousLinearMap.compL",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Bilinear.lean",
+  "kind": "def",
+  "line": 356,
+  "labels": [
+   "prop:composition-bilinear"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousLinearMap.compLeftContinuousBounded",
   "source": "mathlib",
   "file": "Mathlib/Topology/ContinuousMap/Bounded/Normed.lean",
@@ -16414,6 +16726,19 @@
   "line": 290,
   "labels": [
    "prop:bounded-continuous-normed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.contDiff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/ContDiff/Basic.lean",
+  "kind": "theorem",
+  "line": 156,
+  "labels": [
+   "prop:frechet-derivative-rules"
   ],
   "sha256": null,
   "group": 2,
@@ -16446,6 +16771,46 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousLinearMap.flipMultilinearEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean",
+  "kind": "def",
+  "line": 1002,
+  "labels": [
+   "cor:multilinear-currying-variable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.flip_flip",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Bilinear.lean",
+  "kind": "theorem",
+  "line": 200,
+  "labels": [
+   "prop:bilinear-maps-operators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.flipₗᵢ",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Bilinear.lean",
+  "kind": "def",
+  "line": 256,
+  "labels": [
+   "cor:bilinear-forms-duals",
+   "prop:bilinear-maps-operators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousLinearMap.forall_norm_sub_apply_le_iff_adjoint_apply_sub_eq_zero",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
@@ -16453,6 +16818,19 @@
   "line": 212,
   "labels": [
    "prop:least-squares"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.hasFDerivAt",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/FDeriv/Linear.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "prop:frechet-derivative-rules"
   ],
   "sha256": null,
   "group": 2,
@@ -16773,6 +17151,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousLinearMap.iteratedFDeriv_comp_right",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/ContDiff/Basic.lean",
+  "kind": "theorem",
+  "line": 455,
+  "labels": [
+   "prop:frechet-derivative-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousLinearMap.ker_abs",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/Abs.lean",
@@ -16956,6 +17347,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousLinearMap.norm_compContinuousAlternatingMap_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Alternating/Basic.lean",
+  "kind": "theorem",
+  "line": 427,
+  "labels": [
+   "prop:alternating-map-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.norm_compContinuousMultilinearMap_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean",
+  "kind": "theorem",
+  "line": 930,
+  "labels": [
+   "prop:multilinear-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.norm_compL_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Bilinear.lean",
+  "kind": "theorem",
+  "line": 359,
+  "labels": [
+   "prop:composition-bilinear"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousLinearMap.norm_eq_iInf_range_iff_adjoint_apply_eq_zero",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
@@ -17034,6 +17464,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousLinearMap.norm_precompL_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Bilinear.lean",
+  "kind": "theorem",
+  "line": 389,
+  "labels": [
+   "prop:composition-bilinear"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousLinearMap.norm_rTensor_le",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
@@ -17054,6 +17497,19 @@
   "line": 170,
   "labels": [
    "def:operator-norm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.opNorm_flip",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Bilinear.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "prop:bilinear-maps-operators"
   ],
   "sha256": null,
   "group": 2,
@@ -17106,6 +17562,19 @@
   "line": 199,
   "labels": [
    "prop:hilbert-adjoint"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.precompL",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Bilinear.lean",
+  "kind": "def",
+  "line": 376,
+  "labels": [
+   "prop:composition-bilinear"
   ],
   "sha256": null,
   "group": 2,
@@ -19152,6 +19621,475 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousMultilinearMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Multilinear/Basic.lean",
+  "kind": "structure",
+  "line": 52,
+  "labels": [
+   "def:bounded-multilinear-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMultilinearMap.alternatization",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Alternating/Basic.lean",
+  "kind": "def",
+  "line": 649,
+  "labels": [
+   "thm:alternatization"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMultilinearMap.alternatizationL",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Alternating/Topology.lean",
+  "kind": "def",
+  "line": 249,
+  "labels": [
+   "thm:alternatization"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMultilinearMap.alternatization_apply_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Alternating/Basic.lean",
+  "kind": "theorem",
+  "line": 658,
+  "labels": [
+   "thm:alternatization"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMultilinearMap.apply",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Multilinear/Topology.lean",
+  "kind": "def",
+  "line": 322,
+  "labels": [
+   "prop:multilinear-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMultilinearMap.compContinuousLinearMapContinuousMultilinear",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean",
+  "kind": "def",
+  "line": 1132,
+  "labels": [
+   "prop:multilinear-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMultilinearMap.curryFinFinset",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Multilinear/Curry.lean",
+  "kind": "def",
+  "line": 584,
+  "labels": [
+   "thm:multilinear-currying"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMultilinearMap.curryMidEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Multilinear/Curry.lean",
+  "kind": "def",
+  "line": 371,
+  "labels": [
+   "cor:multilinear-currying-variable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMultilinearMap.currySumEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Multilinear/Curry.lean",
+  "kind": "def",
+  "line": 556,
+  "labels": [
+   "thm:multilinear-currying"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMultilinearMap.domDomCongrₗᵢ",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Multilinear/Curry.lean",
+  "kind": "def",
+  "line": 505,
+  "labels": [
+   "prop:multilinear-permutation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMultilinearMap.hasFDerivAt",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/FDeriv/Analytic.lean",
+  "kind": "theorem",
+  "line": 642,
+  "labels": [
+   "thm:derivative-multilinear-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMultilinearMap.hasOpNorm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean",
+  "kind": "instance",
+  "line": 346,
+  "labels": [
+   "def:bounded-multilinear-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMultilinearMap.instCompleteSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Multilinear/Topology.lean",
+  "kind": "instance",
+  "line": 150,
+  "labels": [
+   "prop:multilinear-map-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMultilinearMap.isLeast_opNorm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean",
+  "kind": "theorem",
+  "line": 369,
+  "labels": [
+   "def:bounded-multilinear-map",
+   "prop:bounded-multilinear-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMultilinearMap.iteratedFDeriv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean",
+  "kind": "def",
+  "line": 1219,
+  "labels": [
+   "thm:higher-derivatives-multilinear"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMultilinearMap.iteratedFDeriv_comp_diagonal",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Analytic/IteratedFDeriv.lean",
+  "kind": "lemma",
+  "line": 118,
+  "labels": [
+   "cor:derivatives-homogeneous-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMultilinearMap.iteratedFDeriv_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/FDeriv/Analytic.lean",
+  "kind": "theorem",
+  "line": 798,
+  "labels": [
+   "thm:higher-derivatives-multilinear"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMultilinearMap.le_opNorm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean",
+  "kind": "theorem",
+  "line": 380,
+  "labels": [
+   "prop:bounded-multilinear-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMultilinearMap.linearDeriv_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/Multilinear/Basic.lean",
+  "kind": "lemma",
+  "line": 422,
+  "labels": [
+   "thm:derivative-multilinear-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMultilinearMap.norm_compContinuousLinearMap_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean",
+  "kind": "theorem",
+  "line": 1033,
+  "labels": [
+   "prop:multilinear-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMultilinearMap.norm_compContinuous_linearIsometryEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean",
+  "kind": "theorem",
+  "line": 1049,
+  "labels": [
+   "prop:multilinear-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMultilinearMap.norm_def",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean",
+  "kind": "theorem",
+  "line": 354,
+  "labels": [
+   "def:bounded-multilinear-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMultilinearMap.norm_domDomCongr",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Multilinear/Curry.lean",
+  "kind": "theorem",
+  "line": 497,
+  "labels": [
+   "prop:multilinear-permutation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMultilinearMap.norm_image_sub_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean",
+  "kind": "theorem",
+  "line": 675,
+  "labels": [
+   "prop:bounded-multilinear-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMultilinearMap.norm_iteratedFDeriv_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/FDeriv/Analytic.lean",
+  "kind": "theorem",
+  "line": 802,
+  "labels": [
+   "thm:higher-derivatives-multilinear"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMultilinearMap.norm_mkPiAlgebra",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean",
+  "kind": "theorem",
+  "line": 733,
+  "labels": [
+   "prop:multilinear-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMultilinearMap.norm_mkPiAlgebraFin",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean",
+  "kind": "theorem",
+  "line": 774,
+  "labels": [
+   "prop:multilinear-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMultilinearMap.norm_mkPiRing",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean",
+  "kind": "theorem",
+  "line": 810,
+  "labels": [
+   "prop:multilinear-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMultilinearMap.norm_smulRight",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean",
+  "kind": "theorem",
+  "line": 805,
+  "labels": [
+   "prop:multilinear-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMultilinearMap.normedAddCommGroup",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean",
+  "kind": "instance",
+  "line": 1259,
+  "labels": [
+   "prop:multilinear-map-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMultilinearMap.normedSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean",
+  "kind": "instance",
+  "line": 508,
+  "labels": [
+   "prop:multilinear-map-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMultilinearMap.opNorm_pi",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean",
+  "kind": "theorem",
+  "line": 552,
+  "labels": [
+   "prop:multilinear-maps-into-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMultilinearMap.opNorm_prod",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean",
+  "kind": "theorem",
+  "line": 543,
+  "labels": [
+   "prop:multilinear-maps-into-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMultilinearMap.piFieldEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean",
+  "kind": "def",
+  "line": 837,
+  "labels": [
+   "prop:multilinear-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMultilinearMap.piₗᵢ",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean",
+  "kind": "def",
+  "line": 630,
+  "labels": [
+   "prop:multilinear-maps-into-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMultilinearMap.prodL",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean",
+  "kind": "def",
+  "line": 620,
+  "labels": [
+   "prop:multilinear-maps-into-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousOn",
   "source": "mathlib",
   "file": "Mathlib/Topology/Defs/Filter.lean",
@@ -20544,6 +21482,19 @@
   "labels": [
    "def:tree",
    "prop:tree-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DifferentiableAt",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/FDeriv/Defs.lean",
+  "kind": "def",
+  "line": 144,
+  "labels": [
+   "def:frechet-derivative"
   ],
   "sha256": null,
   "group": 2,
@@ -39231,6 +40182,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "HasFDerivAt",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/FDeriv/Defs.lean",
+  "kind": "def",
+  "line": 122,
+  "labels": [
+   "def:frechet-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HasFDerivAt.add",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/FDeriv/Add.lean",
+  "kind": "theorem",
+  "line": 201,
+  "labels": [
+   "prop:frechet-derivative-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HasFDerivAt.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/FDeriv/Comp.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "prop:frechet-derivative-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HasFDerivAt.continuousAt",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/FDeriv/Basic.lean",
+  "kind": "theorem",
+  "line": 650,
+  "labels": [
+   "prop:frechet-derivative-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HasFDerivAt.hasLineDerivAt",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/LineDeriv/Basic.lean",
+  "kind": "lemma",
+  "line": 275,
+  "labels": [
+   "prop:frechet-derivative-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HasFDerivAt.unique",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/FDeriv/Basic.lean",
+  "kind": "theorem",
+  "line": 172,
+  "labels": [
+   "prop:frechet-derivative-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "HasOpenCGraph",
   "source": "mathlib",
   "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
@@ -54825,6 +55854,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LinearIsometry.norm_compContinuousMultilinearMap",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean",
+  "kind": "theorem",
+  "line": 1024,
+  "labels": [
+   "prop:multilinear-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LinearIsometry.piLpExtendByZero",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Lp/PiLp.lean",
@@ -68289,6 +69331,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MultilinearMap.continuous_of_bound",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean",
+  "kind": "theorem",
+  "line": 280,
+  "labels": [
+   "prop:bounded-multilinear-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MultilinearMap.exists_bound_of_continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean",
+  "kind": "theorem",
+  "line": 182,
+  "labels": [
+   "prop:bounded-multilinear-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MultilinearMap.norm_image_sub_le_of_bound",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean",
+  "kind": "theorem",
+  "line": 250,
+  "labels": [
+   "lem:multilinear-differences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MultilinearMap.norm_image_sub_le_of_bound'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean",
+  "kind": "theorem",
+  "line": 208,
+  "labels": [
+   "lem:multilinear-differences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Multiset.IsDershowitzMannaLT",
   "source": "mathlib",
   "file": "Mathlib/Data/Multiset/DershowitzManna.lean",
@@ -81559,6 +82653,189 @@
   "line": 496,
   "labels": [
    "thm:retraction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiTensorProduct.liftEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/PiTensorProduct/ProjectiveSeminorm.lean",
+  "kind": "def",
+  "line": 170,
+  "labels": [
+   "thm:projective-universal-property"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiTensorProduct.liftIsometry",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/PiTensorProduct/ProjectiveSeminorm.lean",
+  "kind": "def",
+  "line": 186,
+  "labels": [
+   "cor:projective-tensor-dual",
+   "thm:projective-universal-property"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiTensorProduct.mapL",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/PiTensorProduct/ProjectiveSeminorm.lean",
+  "kind": "def",
+  "line": 231,
+  "labels": [
+   "prop:projective-tensor-operators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiTensorProduct.mapLMultilinear",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/PiTensorProduct/ProjectiveSeminorm.lean",
+  "kind": "def",
+  "line": 318,
+  "labels": [
+   "prop:projective-tensor-operators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiTensorProduct.mapL_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/PiTensorProduct/ProjectiveSeminorm.lean",
+  "kind": "theorem",
+  "line": 248,
+  "labels": [
+   "prop:projective-tensor-operators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiTensorProduct.mapL_id",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/PiTensorProduct/ProjectiveSeminorm.lean",
+  "kind": "theorem",
+  "line": 258,
+  "labels": [
+   "prop:projective-tensor-operators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiTensorProduct.norm_def",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/PiTensorProduct/ProjectiveSeminorm.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "def:projective-tensor-norm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiTensorProduct.norm_eval_le_projectiveSeminorm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/PiTensorProduct/ProjectiveSeminorm.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "thm:projective-norm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiTensorProduct.opNorm_mapL",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/PiTensorProduct/ProjectiveSeminorm.lean",
+  "kind": "theorem",
+  "line": 304,
+  "labels": [
+   "prop:projective-tensor-operators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiTensorProduct.opNorm_mapLMultilinear_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/PiTensorProduct/ProjectiveSeminorm.lean",
+  "kind": "theorem",
+  "line": 328,
+  "labels": [
+   "prop:projective-tensor-operators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiTensorProduct.projectiveSeminorm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/PiTensorProduct/ProjectiveSeminorm.lean",
+  "kind": "def",
+  "line": 125,
+  "labels": [
+   "def:projective-tensor-norm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiTensorProduct.projectiveSeminorm_tprod_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/PiTensorProduct/ProjectiveSeminorm.lean",
+  "kind": "theorem",
+  "line": 137,
+  "labels": [
+   "thm:projective-norm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiTensorProduct.toDualContinuousMultilinearMap_le_projectiveSeminorm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/PiTensorProduct/InjectiveSeminorm.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "thm:projective-norm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PiTensorProduct.tprodL",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/PiTensorProduct/ProjectiveSeminorm.lean",
+  "kind": "def",
+  "line": 203,
+  "labels": [
+   "thm:projective-universal-property"
   ],
   "sha256": null,
   "group": 2,
@@ -118545,6 +119822,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "continuousMultilinearCurryLeftEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Multilinear/Curry.lean",
+  "kind": "def",
+  "line": 149,
+  "labels": [
+   "cor:multilinear-currying-variable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "continuousMultilinearCurryRightEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Multilinear/Curry.lean",
+  "kind": "def",
+  "line": 260,
+  "labels": [
+   "cor:multilinear-currying-variable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "continuousOn_cfc",
   "source": "mathlib",
   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Continuity.lean",
@@ -127029,6 +128332,19 @@
   "line": 51,
   "labels": [
    "def:isometric-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "iteratedFDeriv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/ContDiff/FTaylorSeries.lean",
+  "kind": "def",
+  "line": 805,
+  "labels": [
+   "def:frechet-derivative"
   ],
   "sha256": null,
   "group": 2,
