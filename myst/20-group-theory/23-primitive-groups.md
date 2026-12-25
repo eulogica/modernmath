@@ -314,13 +314,13 @@ According to Chambert-Loir, who refers to the work of P. M. Neumann, the word *p
 from Galois, who used it for equations. The theorem on primitive groups that contain a
 transposition or a cycle of length $3$ is a special case of a theorem that Jordan proved in his
 treatise of 1870 for cycles of prime length (Sections 3 and 5 of {cite}`ChambertLoir2023`).
-Burnside's book of 1897 contains the correspondence of blocks and subgroups, the theorem that
-normal subgroups of primitive groups are transitive, and the simplicity of the alternating groups
-of degree different from $4$ (§§111, 128, and 130 of {cite}`Burnside1897`). Robinson attributes
-the simplicity of the alternating groups to Jordan, and says that it was known to Galois (Section
-3.2 of {cite}`Robinson1996`). Chambert-Loir points out that Galois only stated that the smallest
-order of a simple group that is not of prime order is $5\cdot4\cdot3$, and did not say that this
-group is the alternating group $A_5$ (Section 2 of {cite}`ChambertLoir2023`).
+Burnside's book of 1897 contains a criterion for a set to be a block, the theorem that normal
+subgroups of primitive groups are transitive, and the simplicity of the alternating groups of
+degree different from $4$ (§§111, 128, and 130 of {cite}`Burnside1897`). Robinson attributes the
+simplicity of the alternating groups to Jordan, and says that it was known to Galois (Section 3.2
+of {cite}`Robinson1996`). Chambert-Loir points out that Galois only stated that the smallest order
+of a simple group that is not of prime order is $5\cdot4\cdot3$, and did not say that this group
+is the alternating group $A_5$ (Section 2 of {cite}`ChambertLoir2023`).
 
 Iwasawa gave in 1941 a short proof that the projective special linear groups over a field are
 simple, except for two small cases. It uses the action on the points of the projective space,
