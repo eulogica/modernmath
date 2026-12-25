@@ -30,7 +30,7 @@ use to point to the code and to draw the proof trees. The site shows them:
 | `sources.yaml` | the libraries (Mathlib, Tau Ceti) and lists used, each pinned to a commit, with its licence; and ModernMath's own library (`modernmath`), read from this repository |
 | `links/<area>.yaml` | for statements of the pages of an area, the declarations that formalise them, checked by hand |
 | `data/<source>.json` | where the linked declarations of Mathlib (`mathlib.json`) and Tau Ceti (`tauceti.json`) are at the pinned commit: file, module and lines, for the links to their source; their kind; Mathlib's `@[wikidata]` and `@[stacks]` tags; and the pages of Mathlib's lists of theorems that name them (`tools/locate.py`). No code, docstring or file notice: those stay in the library |
-| `data/<source>-lean.json` | what Lean itself says about them (`mathlib-lean.json`, `tauceti-lean.json`): kind, axioms, dependencies (`lean/Extract.lean`) |
+| `data/<source>-lean.json` | what Lean itself says about them (`mathlib-lean.json`, `tauceti-lean.json`): kind, axioms, dependencies (`lean/Extract.lean`; "What Lean says of the declarations" below) |
 | `vendor/1000-plus/` | the [1000+ theorems](https://1000-plus.github.io) data (public domain), compacted to one JSON file |
 | `tools/` | `formal.py` (read by the site tools), `locate.py`, `check.py`, `suggest.py`, `lean_data.py`, `certify.py`, `ledger.py`, `formalization_yaml.py`, `roadmap.py` (writes the pages as roadmaps for Tau Ceti: LEAN-PLAN.md, "Exporting to Tau Ceti as roadmaps") |
 | `roadmap-audit/` | the audit of `tools/roadmap.py` of 21 December 2026: its report, the reconciliation of its figures, the obligations it leaves to the maintainers, and the findings of the agent that reviewed its repair |
@@ -93,7 +93,41 @@ The rules are those of the encyclopaedia (AGENTS.md, "Rules for content"):
 4. A push that changes `links/` runs the workflow *Read Mathlib with Lean*
    (`.github/workflows/formal.yml`), which reads the linked Tau Ceti declarations as well.
    Download its artifact `mathlib-lean` and commit `data/mathlib-lean.json`; for links to
-   Tau Ceti, download `tauceti-lean` and commit `data/tauceti-lean.json`.
+   Tau Ceti, download `tauceti-lean` and commit `data/tauceti-lean.json`. When `main` or
+   another branch has changed these files too, join them as the next section says.
+
+## What Lean says of the declarations
+
+`data/mathlib-lean.json` and `data/tauceti-lean.json` have a record of three lines for each
+linked declaration, in the order of their names: its kind and the axioms it rests on;
+`uses_linked`, the other linked declarations that it depends on; and `uses`, the first 80
+named declarations that it refers to directly. `tools/lean_data.py` writes them, and
+`tools/check.py` fails when they are in another form.
+
+`uses_linked` keeps only the last steps: if *a* depends on *b* and *b* on *c*, the record of
+*a* names *b* and not *c*. The whole list of *a* is what is reached by following the steps
+(`reached` in `tools/formal.py`), and the sites show the whole lists. Until December 2026 the
+file had the whole lists themselves, which grow with the square of the number of links: 142
+names for a declaration on average, where the last steps are 5.
+
+**Joining and cutting.** Do not edit these files by hand, and do not trust git to join them
+line by line: when each side has links that the other has not, the declarations of one side
+lack their dependencies on those of the other. During a merge, settle `links/` first, and then
+write the files from both sides, without Lean:
+
+    python3 formal/tools/lean_data.py join mathlib HEAD MERGE_HEAD
+    python3 formal/tools/lean_data.py join tauceti HEAD MERGE_HEAD
+
+Each argument is a revision of git or a file, such as an artifact of the workflow, in the
+present form or the older one. The result has the declarations linked in this checkout and no
+others, so for branches stacked on each other one run of Lean on the last branch is enough:
+`join mathlib <its artifact>`, in each branch below, cuts the data to the links of that branch,
+as Lean would read them there. When no copy has all the linked declarations, `join` says that
+its result is not yet exact: it has what follows from the steps of both sides, but not a
+dependency between declarations of two sides that passes through no linked declaration. The
+workflow, which the push of the merge starts, then gives the exact data.
+`python3 formal/tools/lean_data.py compare mathlib <old> [<new>]` lists the differences between
+two copies, whatever their forms, and compares the whole lists.
 
 ## The ledger
 
