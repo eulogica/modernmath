@@ -193,7 +193,7 @@ of number fields with a given discriminant in the book of Lang (Chapter V, Secti
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib the file `Mathlib/NumberTheory/NumberField/InfinitePlace/Embeddings.lean` (by Alex J. Best and Xavier Roblot) contains the embeddings and the theorem on algebraic integers with bounded conjugates. The infinite places are in
-`Mathlib/NumberTheory/NumberField/InfinitePlace/Basic.lean` (by Xavier Roblot), and the totally real and the totally complex fields are in `Mathlib/NumberTheory/NumberField/InfinitePlace/TotallyRealComplex.lean` (by Kevin Buzzard and Xavier Roblot). In Mathlib the canonical embedding has its values in the product of one copy
+The formalisation links on this page point to Mathlib and to Tau Ceti. The folder `Mathlib/NumberTheory/NumberField/InfinitePlace` contains the embeddings and the theorem on algebraic integers with bounded conjugates in the file `Embeddings.lean` (by Alex J. Best and Xavier Roblot),
+the infinite places in `Basic.lean` (by Xavier Roblot), and the totally real and the totally complex fields in `TotallyRealComplex.lean` (by Kevin Buzzard and Xavier Roblot). In Mathlib the canonical embedding has its values in the product of one copy
 of $\mathbb{C}$ for every embedding. The embedding of this page is called the mixed embedding there. Both are in `Mathlib/NumberTheory/NumberField/CanonicalEmbedding/Basic.lean`, and the covolumes and the sign of the discriminant are in `Mathlib/NumberTheory/NumberField/Discriminant/Basic.lean` (both by Xavier Roblot). The
 following are in Tau Ceti (by the Tau Ceti contributors), in the folder `TauCeti/NumberTheory/NumberField`: the roots of unity of a field with a real place, the elements of $K$ with given signs at the real places, and the signatures of the quadratic fields and of the two cubic fields in {prf:ref}`ex-infinite-places`.
