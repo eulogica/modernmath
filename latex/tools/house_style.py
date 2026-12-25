@@ -96,6 +96,7 @@ NAMED = {
     "is McDuff": "a factor is McDuff",
     "weakly Lindelöf determined": "the name of a class of Banach spaces",
     "Eberlein and Corson compacta": "the names of two classes of compact spaces",
+    "Frattini argument": "the name of a method in group theory; the word after the name also means a proof",
 }
 OBJECTS = re.compile(r"\b(?:" + "|".join("\u200b*".join(r"\s+" if c == " " else re.escape(c) for c in n)
                                        for n in NAMED) + ")")

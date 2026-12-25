@@ -203,7 +203,10 @@ Any two subnormal series of a group have isomorphic refinements.
 Let $1=H_0\subseteq\dots\subseteq H_l=G$ and $1=K_0\subseteq\dots\subseteq K_m=G$ be the two series. If $G=1$, then we repeat terms until both have the same
 number of terms. So let $G\ne1$. Then $l\ge1$ and $m\ge1$. Put
 \[
-H_{i,j}=H_i(H_{i+1}\cap K_j)\quad(0\le i<l,\ 0\le j\le m),\qquad K_{i,j}=K_j(H_i\cap K_{j+1})\quad(0\le i\le l,\ 0\le j<m).
+\begin{aligned}
+H_{i,j}&=H_i(H_{i+1}\cap K_j)&&(0\le i<l,\ 0\le j\le m),\\
+K_{i,j}&=K_j(H_i\cap K_{j+1})&&(0\le i\le l,\ 0\le j<m).
+\end{aligned}
 \]
 We have $H_{i,0}=H_i$ and $H_{i,m}=H_{i+1}$, and also $K_{0,j}=K_j$ and $K_{l,j}=K_{j+1}$. Let $0\le i<l$ and $0\le j<m$. We apply
 Lemma~\ref{lem:zassenhaus} to $A=H_{i+1}$, $A_0=H_i$, $B=K_{j+1}$, and $B_0=K_j$. It says that $H_{i,j}$ is normal in $H_{i,j+1}$, that $K_{i,j}$ is normal
@@ -211,9 +214,15 @@ in $K_{i+1,j}$, and that
 \[
 H_{i,j+1}/H_{i,j}\cong K_{i+1,j}/K_{i,j}.
 \]
-So the groups $H_{i,j}$, in the order $H_{0,0},\dots,H_{0,m},H_{1,1},\dots,H_{1,m},\dots,H_{l-1,m}$, form a refinement of the first series with $lm$ factors.
-The groups $K_{0,0},\dots,K_{l,0},K_{1,1},\dots,K_{l,1},\dots,K_{l,m-1}$ form a refinement of the second series with $lm$ factors, and the two refinements are
-isomorphic.
+The groups
+\[
+H_{0,0},\dots,H_{0,m},\ H_{1,1},\dots,H_{1,m},\ \dots,\ H_{l-1,1},\dots,H_{l-1,m}
+\]
+form a refinement of the first series with $lm$ factors, and the groups
+\[
+K_{0,0},\dots,K_{l,0},\ K_{1,1},\dots,K_{l,1},\ \dots,\ K_{1,m-1},\dots,K_{l,m-1}
+\]
+form a refinement of the second series with $lm$ factors. The two refinements are isomorphic.
 \end{proof}
 
 \begin{theorem}[Jordan--Hölder theorem for groups]\label{thm:jordan-holder-groups}
@@ -265,7 +274,7 @@ which must be $p$. Now apply (2).
 \begin{example}[Series of solvable groups]\label{ex:solvable-groups}
 \uses{def:solvable-group, def:composition-series, thm:solvable-series, prop:composition-series-existence, ex:alternating-group-four, prop:derived-series}
 \begin{enumerate}
-\item Let $V=\{1,(1\,2)(3\,4),(1\,3)(2\,4),(1\,4)(2\,3)\}$. In the series $1\subseteq V\subseteq A_4\subseteq S_4$ all terms are normal in $S_4$, and the factors
+\item Let $V$ be the subgroup of $S_4$ that consists of $1$, $(1\,2)(3\,4)$, $(1\,3)(2\,4)$, and $(1\,4)(2\,3)$. In the series $1\subseteq V\subseteq A_4\subseteq S_4$ all terms are normal in $S_4$, and the factors
   are abelian of orders $4$, $3$, and $2$. So $S_4$ is solvable. If we insert the subgroup of order $2$ that $(1\,2)(3\,4)$ generates, we obtain a composition
   series with factors of orders $2$, $2$, $3$, and $2$. The series $1\subseteq V\subseteq A_4\subseteq S_4$ is also the derived series of $S_4$. Indeed $S_4'\subseteq
   A_4$, and $S_4'$ contains the cycle $[(1\,2),(1\,3)]$ of length $3$. By Example~\ref{ex:alternating-group-four} the only normal subgroup of $A_4$ that contains

@@ -215,8 +215,8 @@ Let $G$ be a group, let $x\in G$, and let $H$ be a subgroup of $G$.
 
 1. The number of conjugates of $x$ is $[G:C_G(x)]$.
 1. The number of conjugates of $H$ is $[G:N_G(H)]$. If $H$ has finite index, then this number is finite, and it divides $[G:H]$.
-1. The centraliser $C_G(H)$ is a normal subgroup of $N_G(H)$, and $N_G(H)/C_G(H)$ is isomorphic to a subgroup of the group
-   $\operatorname{Aut}(H)$ of automorphisms of $H$.
+1. The centraliser $C_G(H)$ is a normal subgroup of $N_G(H)$. The group $N_G(H)/C_G(H)$ is isomorphic to a subgroup of the group
+   $\operatorname{Aut}(H)$ of all automorphisms of $H$.
 
 :::
 
