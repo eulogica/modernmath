@@ -26318,6 +26318,30 @@
    "start": 63,
    "kind": "def"
   },
+  "IsCofinal.mono": {
+   "file": "Mathlib/Order/Cofinal.lean",
+   "module": "Mathlib.Order.Cofinal",
+   "line": 57,
+   "end": 60,
+   "start": 57,
+   "kind": "theorem"
+  },
+  "IsCofinal.trans": {
+   "file": "Mathlib/Order/Cofinal.lean",
+   "module": "Mathlib.Order.Cofinal",
+   "line": 82,
+   "end": 84,
+   "start": 81,
+   "kind": "theorem"
+  },
+  "IsCofinal.univ": {
+   "file": "Mathlib/Order/Cofinal.lean",
+   "module": "Mathlib.Order.Cofinal",
+   "line": 68,
+   "end": 69,
+   "start": 67,
+   "kind": "theorem"
+  },
   "IsCompact": {
    "file": "Mathlib/Topology/Defs/Filter.lean",
    "module": "Mathlib.Topology.Defs.Filter",
@@ -42875,6 +42899,22 @@
    "start": 210,
    "kind": "theorem"
   },
+  "Order.IsPFilter": {
+   "file": "Mathlib/Order/PFilter.lean",
+   "module": "Mathlib.Order.PFilter",
+   "line": 50,
+   "end": 51,
+   "start": 49,
+   "kind": "def"
+  },
+  "Order.IsPFilter.of_def": {
+   "file": "Mathlib/Order/PFilter.lean",
+   "module": "Mathlib.Order.PFilter",
+   "line": 53,
+   "end": 56,
+   "start": 53,
+   "kind": "theorem"
+  },
   "Order.IsSuccLimit": {
    "file": "Mathlib/Order/SuccPred/Limit.lean",
    "module": "Mathlib.Order.SuccPred.Limit",
@@ -42906,6 +42946,30 @@
    "end": 193,
    "start": 189,
    "kind": "class"
+  },
+  "Order.PFilter.mem_principal": {
+   "file": "Mathlib/Order/PFilter.lean",
+   "module": "Mathlib.Order.PFilter",
+   "line": 106,
+   "end": 106,
+   "start": 106,
+   "kind": "theorem"
+  },
+  "Order.PFilter.principal": {
+   "file": "Mathlib/Order/PFilter.lean",
+   "module": "Mathlib.Order.PFilter",
+   "line": 95,
+   "end": 96,
+   "start": 94,
+   "kind": "def"
+  },
+  "Order.PFilter.principal_le_iff": {
+   "file": "Mathlib/Order/PFilter.lean",
+   "module": "Mathlib.Order.PFilter",
+   "line": 103,
+   "end": 104,
+   "start": 102,
+   "kind": "theorem"
   },
   "Order.PartialIso.exists_across": {
    "file": "Mathlib/Order/CountableDenseLinearOrder.lean",
@@ -42998,6 +43062,14 @@
    "start": 164,
    "kind": "theorem"
   },
+  "Order.cofinal_meets_idealOfCofinals": {
+   "file": "Mathlib/Order/Ideal.lean",
+   "module": "Mathlib.Order.Ideal",
+   "line": 600,
+   "end": 601,
+   "start": 599,
+   "kind": "theorem"
+  },
   "Order.embedding_from_countable_to_dense": {
    "file": "Mathlib/Order/CountableDenseLinearOrder.lean",
    "module": "Mathlib.Order.CountableDenseLinearOrder",
@@ -43053,6 +43125,14 @@
    "end": 101,
    "start": 70,
    "kind": "lemma"
+  },
+  "Order.idealOfCofinals": {
+   "file": "Mathlib/Order/Ideal.lean",
+   "module": "Mathlib.Order.Ideal",
+   "line": 588,
+   "end": 594,
+   "start": 582,
+   "kind": "def"
   },
   "Order.isNormal_enum_iff_dirSupClosed": {
    "file": "Mathlib/SetTheory/Cardinal/Cofinality/Enum.lean",
@@ -43123,6 +43203,14 @@
    "line": 516,
    "end": 517,
    "start": 515,
+   "kind": "theorem"
+  },
+  "Order.mem_idealOfCofinals": {
+   "file": "Mathlib/Order/Ideal.lean",
+   "module": "Mathlib.Order.Ideal",
+   "line": 596,
+   "end": 597,
+   "start": 596,
    "kind": "theorem"
   },
   "Order.succ": {
@@ -48435,6 +48523,14 @@
    "line": 163,
    "end": 165,
    "start": 161,
+   "kind": "class"
+  },
+  "Preorder": {
+   "file": "Mathlib/Order/Defs/PartialOrder.lean",
+   "module": "Mathlib.Order.Defs.PartialOrder",
+   "line": 43,
+   "end": 47,
+   "start": 38,
    "kind": "class"
   },
   "Preorder.topology": {
@@ -77929,6 +78025,14 @@
    "start": 79,
    "kind": "theorem"
   },
+  "subset_upperClosure": {
+   "file": "Mathlib/Order/UpperLower/Closure.lean",
+   "module": "Mathlib.Order.UpperLower.Closure",
+   "line": 55,
+   "end": 55,
+   "start": 54,
+   "kind": "theorem"
+  },
   "subtype_inseparable_iff": {
    "file": "Mathlib/Topology/Inseparable.lean",
    "module": "Mathlib.Topology.Inseparable",
@@ -79029,6 +79133,14 @@
    "end": 144,
    "start": 142,
    "kind": "lemma"
+  },
+  "upperClosure": {
+   "file": "Mathlib/Order/UpperLower/Closure.lean",
+   "module": "Mathlib.Order.UpperLower.Closure",
+   "line": 37,
+   "end": 38,
+   "start": 35,
+   "kind": "def"
   },
   "upperHemicontinuousAt_iff_forall_isOpen": {
    "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
