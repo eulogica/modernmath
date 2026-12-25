@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 9913 | 654 | 0 | 10567 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 9915 | 654 | 0 | 10569 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -982,6 +982,7 @@ group.
 | `Complex.HadamardThreeLines.norm_le_interpStrip_of_mem_verticalClosedStrip` | Mathlib | lemma | `Mathlib/Analysis/Complex/Hadamard.lean`, line 592 | `cor:three-lines-convexity` | Mathlib |  |
 | `Complex.HadamardThreeLines.norm_le_interp_of_mem_verticalClosedStrip'` | Mathlib | lemma | `Mathlib/Analysis/Complex/Hadamard.lean`, line 611 | `thm:three-lines` | Mathlib |  |
 | `Complex.IsConservativeOn.isExactOn_ball` | Mathlib | theorem | `Mathlib/Analysis/Complex/HasPrimitives.lean`, line 276 | `thm:primitive-disc` | Mathlib |  |
+| `Complex.IsExactOn` | Mathlib | def | `Mathlib/Analysis/Complex/HasPrimitives.lean`, line 117 | `def:complex-primitive` | Mathlib |  |
 | `Complex.analyticOnNhd_iff_differentiableOn` | Mathlib | theorem | `Mathlib/Analysis/Complex/CauchyIntegral.lean`, line 770 | `thm:holomorphic-analytic` | Mathlib |  |
 | `Complex.borelCaratheodory` | Mathlib | theorem | `Mathlib/Analysis/Complex/BorelCaratheodory.lean`, line 109 | `thm:borel-caratheodory` | Mathlib |  |
 | `Complex.borelCaratheodory_zero` | Mathlib | theorem | `Mathlib/Analysis/Complex/BorelCaratheodory.lean`, line 86 | `thm:borel-caratheodory` | Mathlib |  |
@@ -1123,6 +1124,7 @@ group.
 | `Configuration.ofField.mem_iff` | Mathlib | lemma | `Mathlib/Combinatorics/Configuration.lean`, line 483 | `thm:projective-plane-field` | Mathlib |  |
 | `Configuration.pointCount` | Mathlib | def | `Mathlib/Combinatorics/Configuration.lean`, line 177 | `def:configuration`, `prop:incidence-count` | Mathlib |  |
 | `Configuration.sum_lineCount_eq_sum_pointCount` | Mathlib | theorem | `Mathlib/Combinatorics/Configuration.lean`, line 182 | `prop:incidence-count` | Mathlib |  |
+| `ConformalAt` | Mathlib | def | `Mathlib/Analysis/Calculus/Conformal/NormedSpace.lean`, line 58 | `def:conformal-at-point` | Mathlib |  |
 | `Congruent` | Mathlib | def | `Mathlib/Topology/MetricSpace/Congruence.lean`, line 42 | `def:congruent-families` | Mathlib |  |
 | `Congruent.comp_left` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Congruence.lean`, line 105 | `prop:congruent-families` | Mathlib |  |
 | `Congruent.index_map` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Congruence.lean`, line 90 | `prop:congruent-families` | Mathlib |  |

@@ -1,17 +1,17 @@
 (sec-holomorphic-functions)=
 # Holomorphic functions
 
-A holomorphic function is a function of a complex variable, defined on an open set, that has a complex derivative at every point. The condition is much stronger than the existence of partial derivatives, because the difference quotient must have the same limit from all directions. It is equivalent to a pair of partial differential equations, the Cauchy–Riemann equations. For instance, polynomials and the exponential function are holomorphic on the whole plane, but $z\mapsto\overline z$ has no complex derivative at any point. A convergent power series is holomorphic in its disc of convergence, and [](#sec-cauchy-integral-formula) shows that all holomorphic functions arise in this way locally.
+A holomorphic function is a function of a complex variable, defined on an open set, that has a complex derivative at every point. The condition is much stronger than the existence of partial derivatives, because the difference quotient must have the same limit from all directions. For a function that is real differentiable, it is equivalent to a pair of partial differential equations, the Cauchy–Riemann equations. For instance, polynomials and the exponential function are holomorphic on the whole plane, but $z\mapsto\overline z$ has no complex derivative at any point. A convergent power series is holomorphic in its disc of convergence, and [](#sec-cauchy-integral-formula) shows that all holomorphic functions arise in this way locally.
 
 This page contains:
 
 * the definition of holomorphic functions ({prf:ref}`def-holomorphic-function`) and the rules for complex derivatives ({prf:ref}`prop-holomorphic-rules`);
-* the Cauchy–Riemann equations ({prf:ref}`thm-cauchy-riemann`), functions that are not holomorphic ({prf:ref}`ex-conjugation-not-holomorphic`), and the relation with conformal maps ({prf:ref}`prop-conformal-holomorphic`);
+* the Cauchy–Riemann equations ({prf:ref}`thm-cauchy-riemann`), functions that are not holomorphic ({prf:ref}`ex-conjugation-not-holomorphic`), and the relation with conformal maps ({prf:ref}`def-conformal-at-point` and {prf:ref}`prop-conformal-holomorphic`);
 * the functions with derivative zero ({prf:ref}`prop-zero-derivative-constant`);
 * the radius of convergence of a power series ({prf:ref}`def-radius-of-convergence` and {prf:ref}`thm-cauchy-hadamard`), differentiation term by term ({prf:ref}`thm-power-series-derivative`), and analytic functions ({prf:ref}`def-complex-analytic-function`);
 * the complex exponential function ({prf:ref}`prop-complex-exponential`).
 
-**Conventions.** Throughout, $U$ is an open subset of $\mathbb{C}$, and $E$ is a complex Banach space with norm $\|\cdot\|$. The main case is $E=\mathbb{C}$ with $\|w\|=|w|$, and the reader may think of this case everywhere. For $c\in\mathbb{C}$ and $R>0$ let $B(c,R)=\{z\in\mathbb{C}:|z-c|<R\}$ and $\overline B(c,R)=\{z\in\mathbb{C}:|z-c|\le R\}$ be the open and the closed disc with centre $c$ and radius $R$, and let $B(c,\infty)=\mathbb{C}$. We identify $\mathbb{C}$ with $\mathbb{R}^2$, so that $x+iy$ is the point $(x,y)$. A function $f$ from $U$ to $E$ is *real differentiable* at $z\in U$ if it is differentiable as a function of two real variables, that is, if there is a real-linear map $L\colon\mathbb{C}\to E$ with $\|f(z+h)-f(z)-L(h)\|/|h|\to0$ as $h\to0$. In this case $\partial_xf(z)=L(1)$ and $\partial_yf(z)=L(i)$ are the partial derivatives of $f$ at $z$.
+**Conventions.** Throughout, $U$ is an open subset of $\mathbb{C}$, and $E$ is a complex Banach space with norm $\|\cdot\|$. The main case is $E=\mathbb{C}$ with $\|w\|=|w|$, and the reader may think of this case everywhere. For $c\in\mathbb{C}$ and $R>0$ let $B(c,R)=\{z\in\mathbb{C}:|z-c|<R\}$ and $\overline B(c,R)=\{z\in\mathbb{C}:|z-c|\le R\}$ be the open and the closed disc with centre $c$ and radius $R$, and let $B(c,\infty)=\mathbb{C}$. We identify $\mathbb{C}$ with $\mathbb{R}^2$, so that $x+iy$ is the point $(x,y)$.
 
 ## Complex derivatives
 
@@ -67,7 +67,7 @@ Since $\varphi$ is continuous at $w$, the right-hand side tends to $\varphi'(w)f
 :::{prf:theorem} Cauchy–Riemann equations
 :label: thm-cauchy-riemann
 
-A function $f\colon U\to E$ is complex differentiable at $z\in U$ if and only if it is real differentiable at $z$ and
+Let $f\colon U\to E$ be a function, and let $z\in U$. The function $f$ is *real differentiable* at $z$ if it is differentiable as a function of two real variables, that is, if there is a real-linear map $L\colon\mathbb{C}\to E$ with $\|f(z+h)-f(z)-L(h)\|/|h|\to0$ as $h\to0$. In this case $\partial_xf(z)=L(1)$ and $\partial_yf(z)=L(i)$ are the partial derivatives of $f$ at $z$. The function $f$ is complex differentiable at $z$ if and only if it is real differentiable at $z$ and
 $$
 \partial_yf(z)=i\,\partial_xf(z).
 $$
@@ -99,7 +99,17 @@ So for a holomorphic function $f=u+iv$ we have $f'=\partial_xu+i\,\partial_xv$, 
 
 :::
 
-A real-linear map $L\colon\mathbb{C}\to\mathbb{C}$ is a similarity if $L=\lambda A$ for a number $\lambda>0$ and a linear isometry $A$ of the Euclidean plane $\mathbb{C}=\mathbb{R}^2$. Similarities are the injective real-linear maps that preserve the size of angles. A function $f\colon U\to\mathbb{C}$ is *conformal* at $z\in U$ if it is real differentiable at $z$ and its real derivative at $z$ is a similarity.
+:::{prf:definition} Conformal at a point
+:label: def-conformal-at-point
+
+A function $f\colon U\to\mathbb{C}$ is *conformal* at $z\in U$ if there are a number $\lambda>0$ and a real-linear isometry $A\colon\mathbb{C}\to\mathbb{C}$ with
+$$
+\frac{|f(z+h)-f(z)-\lambda A(h)|}{|h|}\to0\qquad\text{as }h\to0,
+$$
+that is, if $f$ is real differentiable at $z$ and its real derivative at $z$ is $\lambda A$.
+:::
+
+The maps $\lambda A$ are the linear similarities of the Euclidean plane $\mathbb{C}=\mathbb{R}^2$. They are the injective real-linear maps that preserve the size of angles.
 
 :::{prf:proposition} Conformal maps
 :label: prop-conformal-holomorphic
@@ -108,7 +118,7 @@ Let $f\colon U\to\mathbb{C}$ be a function, and let $z\in U$. Then $f$ is confor
 :::
 
 :::{prf:proof}
-Assume first that $f$ or $\overline f$ is complex differentiable at $z$, with derivative $a\ne0$. Then $f$ is real differentiable at $z$, and its real derivative is $h\mapsto ah$ or $h\mapsto\overline{ah}$. Both maps are $|a|$ times a linear isometry.
+Assume first that $f$ or $\overline f$ is complex differentiable at $z$, with derivative $a\ne0$. Then $f$ is real differentiable at $z$, and its real derivative is $h\mapsto ah$ or $h\mapsto\overline{ah}$. Both maps are $|a|$ times a linear isometry, so $f$ is conformal at $z$.
 
 Conversely let the real derivative of $f$ at $z$ be $L=\lambda A$ with $\lambda>0$ and a linear isometry $A$. Then $a=A(1)$ and $b=A(i)$ satisfy $|a|=|b|=1$ and $|a+b|^2=|A(1+i)|^2=2$. Since $|a+b|^2=2+2\operatorname{Re}(b\overline a)$, the number $b\overline a$ has absolute value $1$ and real part $0$, so $b=ia$ or $b=-ia$. In the first case $L(i)=iL(1)$, and $f$ is complex differentiable at $z$ with derivative $\lambda a\ne0$ by {prf:ref}`thm-cauchy-riemann`. In the second case the real derivative $h\mapsto\overline{L(h)}$ of $\overline f$ maps $i$ to $\overline{-iL(1)}=i\,\overline{L(1)}$, and the same argument applies to $\overline f$.
 :::
@@ -142,12 +152,12 @@ is the *power series* with centre $c$ and coefficients $a_n$. Its *radius of con
 
 Let $R$ be the radius of convergence of the power series $\sum_n(z-c)^na_n$.
 
-1. If $0\le r<R$, then $\sum_n\|a_n\|r^n<\infty$. So the power series converges absolutely for $|z-c|<R$, and it converges uniformly on $\overline B(c,r)$ for every $r<R$.
+1. If $0\le r<R$, then $\sum_n\|a_n\|r^n<\infty$. So the power series converges absolutely for $|z-c|<R$, and it converges uniformly on $\overline B(c,r)$ for every $r$ with $0<r<R$.
 1. If $|z-c|>R$, then the terms $(z-c)^na_n$ are unbounded, and the power series diverges.
 1. We have
-$$
-\frac1R=\limsup_{n\to\infty}\|a_n\|^{1/n},
-$$
+   $$
+   \frac1R=\limsup_{n\to\infty}\|a_n\|^{1/n},
+   $$
    where $\frac10=\infty$ and $\frac1\infty=0$.
 
 :::
@@ -235,17 +245,28 @@ with only vague references to Abel and Cauchy (p. 732 of {cite}`Cartwright1965`)
 
 Whittaker and Watson attribute the definition of an analytic function by the difference quotient
 to Cauchy, and the pair of equations of {prf:ref}`thm-cauchy-riemann` to Riemann (Section 5.12 of
-{cite}`WhittakerWatson1920`). They mention *regular* and *holomorphic* as other words for
-*analytic*, and they report that Borel distinguished monogenic functions, which have a complex
-derivative, from analytic ones.
+{cite}`WhittakerWatson1920`). According to Lebl, the equations first appeared in the work of
+d'Alembert, and Euler was the first who connected them with analytic functions (Section 2.1, p. 28
+of {cite}`Lebl2026`). In his dissertation of 1851 Riemann takes the condition that the
+differential quotient does not depend on the direction as the definition of a function of a
+complex variable. He shows that the corresponding map is then a similarity in the smallest parts,
+with exceptions where the derivative is zero or infinite, and that the pair of equations is
+necessary and sufficient (Articles 1, 3, and 4 of {cite}`Riemann1851`).
+
+Whittaker and Watson mention *regular* and *holomorphic* as other words for *analytic*. They
+report that Borel, for functions with infinitely many singularities, distinguished monogenic
+functions, which have a complex derivative, from analytic ones (p. 84 and Section 5.51, p. 99 of
+{cite}`WhittakerWatson1920`). On an open set the two notions agree by
+{prf:ref}`thm-holomorphic-analytic`.
 
 Functions with values in a topological vector space are treated by Rudin (Chapter 3 of
 {cite}`Rudin1991`). He calls the functions of {prf:ref}`def-holomorphic-function` strongly
 holomorphic, and a function $f$ weakly holomorphic if $T\circ f$ is holomorphic for every
 continuous linear functional $T$. For values in a Banach space the two notions agree, and Rudin
-attributes this result to Dunford, with a paper of 1938. The page follows the textbook of Lebl
-{cite:p}`Lebl2026` for complex-valued functions. The proofs for functions with values in a Banach
-space are the same.
+attributes this result to Dunford, with a paper of 1938 (Appendix B, p. 401 of {cite}`Rudin1991`).
+The page follows the textbook of Lebl {cite:p}`Lebl2026` for complex-valued functions. Most proofs
+are the same for functions with values in a Banach space; {prf:ref}`prop-zero-derivative-constant`
+is reduced to complex-valued functions by continuous linear functionals.
 
 % formalisation-note
 

@@ -50,12 +50,10 @@ Let $a=-\frac\pi2$ and $b=\frac\pi2$, so that $\frac\pi{b-a}=1$, and let $f(z)=\
 
 ## Sectors and half-planes
 
-For $\alpha>\frac12$ let $S_\alpha=\{0\}\cup\{re^{i\theta}:r>0,\ |\theta|\le\frac\pi{2\alpha}\}$. This is the closed sector with vertex $0$ and opening angle $\frac\pi\alpha<2\pi$ that is symmetric about the positive real half-line. The boundary of $S_\alpha$ consists of the numbers $re^{i\theta}$ with $r\ge0$ and $\theta=\pm\frac\pi{2\alpha}$. For $\alpha=1$ the sector is the closed right half-plane.
-
 :::{prf:theorem} Phragmén–Lindelöf principle for a sector
 :label: thm-phragmen-lindelof-sector
 
-Let $\alpha>\frac12$, and let $f\colon S_\alpha\to E$ be a continuous function that is holomorphic on the interior of $S_\alpha$. Assume that $\|f(z)\|\le C$ for all $z$ on the boundary of $S_\alpha$, and that there are constants $A,B,\beta\ge0$ with $\beta<\alpha$ and
+Let $\alpha>\frac12$, and let $S_\alpha=\{0\}\cup\{re^{i\theta}:r>0,\ |\theta|\le\frac\pi{2\alpha}\}$ be the closed sector with vertex $0$ and opening angle $\frac\pi\alpha<2\pi$ that is symmetric about the positive real half-line. Its boundary consists of the numbers $re^{i\theta}$ with $r\ge0$ and $\theta=\pm\frac\pi{2\alpha}$. Let $f\colon S_\alpha\to E$ be a continuous function that is holomorphic on the interior of $S_\alpha$. Assume that $\|f(z)\|\le C$ for all $z$ on the boundary of $S_\alpha$, and that there are constants $A,B,\beta\ge0$ with $\beta<\alpha$ and
 $$
 \|f(z)\|\le A\exp(B|z|^\beta)\qquad\text{for all }z\in S_\alpha.
 $$
@@ -70,7 +68,7 @@ $$
 Since $\beta<\alpha=\pi/\frac\pi\alpha$, {prf:ref}`thm-phragmen-lindelof-strip` gives $\|g\|\le C$ on $S$, that is, $\|f\|\le C$ on $S_\alpha\setminus\{0\}$. The point $0$ belongs to the boundary.
 :::
 
-By a rotation the theorem holds for every closed sector with opening angle $\frac\pi\alpha$ and any vertex. For a quadrant $\alpha=2$. As in the theorem for strips, it is enough to assume the growth condition for large $|z|$. The function $\exp(z^\alpha)$, where $z^\alpha=r^\alpha e^{i\alpha\theta}$ for $z=re^{i\theta}$, has absolute value $1$ on the boundary of $S_\alpha$ and is unbounded on the positive half-line. So $\beta=\alpha$ cannot be allowed.
+For $\alpha=1$ the sector is the closed right half-plane. By a rotation the theorem holds for every closed sector with opening angle $\frac\pi\alpha$ and any vertex. For a quadrant $\alpha=2$. As in the theorem for strips, it is enough to assume the growth condition for large $|z|$. The function $\exp(z^\alpha)$, where $z^\alpha=r^\alpha e^{i\alpha\theta}$ for $z=re^{i\theta}$, has absolute value $1$ on the boundary of $S_\alpha$ and is unbounded on the positive half-line. So $\beta=\alpha$ cannot be allowed.
 
 :::{prf:theorem} Phragmén–Lindelöf principle for a half-plane
 :label: thm-phragmen-lindelof-half-plane
@@ -161,15 +159,22 @@ region, then the same bound holds inside (p. 381 of {cite}`PhragmenLindelof1908`
 an abstract form of the principle, in which the function is multiplied by small powers of an
 auxiliary function without zeros, and this is also the idea of the proof of
 {prf:ref}`thm-phragmen-lindelof-strip`. Then they treat angles, and they obtain strips from angles
-by the logarithm. Here the order is the opposite one, as in Mathlib. They quote an earlier paper
-of Phragmén that extends a classical theorem of the theory of functions.
+by the logarithm (Sections 4–6 of {cite}`PhragmenLindelof1908`). Here the order is the opposite
+one, as in Mathlib. To divide an angle by its middle half-line, as in the proof of
+{prf:ref}`thm-phragmen-lindelof-half-plane`, is also an idea of their paper (pp. 386–387 of
+{cite}`PhragmenLindelof1908`). They quote an earlier paper of Phragmén that extends a classical
+theorem of the theory of functions.
 
 According to Cartwright, Hadamard stated the three circles theorem in a note on entire functions
 of 1896, and he does not seem to have thought a proof necessary until others had given theirs (p.
-733 of {cite}`Cartwright1965`). Cwikel names Hadamard for the three circles theorem and Doetsch
-for its variant for three lines (p. 11 of {cite}`Cwikel2014`). He proves the three lines theorem
-with the auxiliary function $e^{\varepsilon z^2}$, for functions with at most linear growth, and
-he uses it for the complex interpolation spaces of Calderón.
+733 of {cite}`Cartwright1965`). The theorem and its form as a statement on convexity are in the
+textbook of Titchmarsh (Sections 5.3 and 5.32 of {cite}`Titchmarsh1939`). Tao calls the theorem
+for a strip Lindelöf's theorem, and he proves it under a condition on the growth like the one of
+{prf:ref}`thm-phragmen-lindelof-strip` (Section 1.11 of {cite}`Tao2010`). Cwikel names Hadamard
+for the three circles theorem and Doetsch for its variant for three lines (p. 11 of
+{cite}`Cwikel2014`). In these lecture notes, which are on arXiv and have not been refereed, he
+proves the three lines theorem with the auxiliary function $e^{\varepsilon z^2}$, for functions
+with at most linear growth, and he uses it for the complex interpolation spaces of Calderón.
 
 % formalisation-note
 

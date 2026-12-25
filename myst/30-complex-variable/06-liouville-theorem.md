@@ -10,7 +10,7 @@ This page contains:
 * the theorem on removable singularities ({prf:ref}`thm-removable-singularity`) and the difference quotients of a holomorphic function ({prf:ref}`cor-difference-quotient-holomorphic`);
 * limits ({prf:ref}`thm-weierstrass-convergence`) and series ({prf:ref}`cor-holomorphic-series`) of holomorphic functions, with the zeta function as an example ({prf:ref}`ex-zeta-half-plane`).
 
-**Conventions.** The conventions of [](#sec-holomorphic-functions) are in force: $U$ is an open subset of $\mathbb{C}$, $E$ is a complex Banach space, of which $E=\mathbb{C}$ is the main case, and $B(c,R)$ and $\overline B(c,R)$ are the open and the closed disc. Functions $f_n\colon U\to E$ *converge locally uniformly* to $f$ if every point of $U$ is the centre of a disc in $U$ on which they converge uniformly. A compact subset of $U$ is covered by finitely many of these discs. So locally uniform convergence is the same as uniform convergence on every compact subset of $U$. A holomorphic function has derivatives of all orders ({prf:ref}`thm-holomorphic-analytic`), and we use this without further mention.
+**Conventions.** The conventions of [](#sec-holomorphic-functions) are in force: $U$ is an open subset of $\mathbb{C}$, $E$ is a complex Banach space, of which $E=\mathbb{C}$ is the main case, and $B(c,R)$ and $\overline B(c,R)$ are the open and the closed disc. Locally uniform convergence is defined in {prf:ref}`def-uniform-convergence`(4). For functions on $U$ it means that every point of $U$ is the centre of a disc in $U$ on which the functions converge uniformly, and it is the same as uniform convergence on every compact subset of $U$ ({prf:ref}`prop-locally-uniform-convergence`(4)). A holomorphic function has derivatives of all orders ({prf:ref}`thm-holomorphic-analytic`), and we use this without further mention.
 
 ## Cauchy's estimates and Liouville's theorem
 
@@ -172,16 +172,36 @@ is a holomorphic function on $U$, the Riemann zeta function on this half-plane, 
 
 % history
 
-Whittaker and Watson remark that {prf:ref}`thm-liouville` is really due to Cauchy, who published
-it in 1844, and that the name was given by Borchardt, who had heard the theorem in the lectures of
-Liouville in 1847 (Section 5.63 of {cite}`WhittakerWatson1920`). Lebl also says that Cauchy proved
-this theorem, and that Liouville proved a different but similar one (Section 3.3 of
-{cite}`Lebl2026`).
+Whittaker and Watson call the bound of {prf:ref}`thm-cauchy-estimates` Cauchy's inequality
+(Section 5.23, p. 91 of {cite}`WhittakerWatson1920`). They remark that {prf:ref}`thm-liouville` is
+really due to Cauchy, who published it in 1844, and that the name was given by Borchardt, who had
+heard the theorem in the lectures of Liouville in 1847 (Section 5.63 of
+{cite}`WhittakerWatson1920`). Lebl also says that Cauchy proved this theorem, and that Liouville
+proved a different but similar one (Section 3.3 of {cite}`Lebl2026`).
 
 Rudin states the theorem for functions with values in a topological vector space whose continuous
 linear functionals separate the points (Theorem 3.32 of {cite}`Rudin1991`). He reports that A. E.
 Taylor used it in 1938 to prove that the spectrum of every bounded operator on a complex Banach
-space is not empty.
+space is not empty (Appendix B, p. 401 of {cite}`Rudin1991`).
+
+In 1799 Gauss published a proof that every polynomial in one variable with real coefficients is a
+product of real factors of degree $1$ and $2$ {cite:p}`Gauss1799`. According to Basu and Velleman,
+his proof contained a gap, which they fill in an elementary way. They quote Stillwell, who writes
+that the attempts to prove the fundamental theorem are often said to begin with d'Alembert in 1746
+{cite:p}`BasuVelleman2017`.
+
+In his dissertation of 1851 Riemann proves that a function $w$ of a complex variable $z$ is finite
+and continuous, together with all its derivatives, if it is not discontinuous along a line and if
+$(z-z')w$ becomes infinitely small near every point $z'$. Discontinuities that can be removed by a
+change of a single value are excluded there from the beginning (Article 12 of
+{cite}`Riemann1851`). The assumption on $(z-z')w$ is the condition (d) of
+{prf:ref}`thm-removable-singularity`.
+
+According to Bottazzini, Weierstrass proved in the early 1840s estimates for the coefficients of a
+Laurent series and the theorem on double series that is named after him, without knowledge of the
+related results of Cauchy, and he obtained from it the theorem on the differentiation of uniformly
+convergent series. These papers remained in manuscript at the time (Section 1, p. 925 of
+{cite}`Bottazzini2002`).
 
 The proof of the fundamental theorem of algebra by Liouville's theorem and the proof of
 {prf:ref}`thm-removable-singularity` by the function $(z-c)^2f(z)$ are those of the textbook of

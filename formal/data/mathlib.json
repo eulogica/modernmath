@@ -6980,6 +6980,14 @@
    "start": 274,
    "kind": "theorem"
   },
+  "Complex.IsExactOn": {
+   "file": "Mathlib/Analysis/Complex/HasPrimitives.lean",
+   "module": "Mathlib.Analysis.Complex.HasPrimitives",
+   "line": 117,
+   "end": 118,
+   "start": 114,
+   "kind": "def"
+  },
   "Complex.analyticOnNhd_iff_differentiableOn": {
    "file": "Mathlib/Analysis/Complex/CauchyIntegral.lean",
    "module": "Mathlib.Analysis.Complex.CauchyIntegral",
@@ -8148,6 +8156,14 @@
    "end": 191,
    "start": 182,
    "kind": "theorem"
+  },
+  "ConformalAt": {
+   "file": "Mathlib/Analysis/Calculus/Conformal/NormedSpace.lean",
+   "module": "Mathlib.Analysis.Calculus.Conformal.NormedSpace",
+   "line": 58,
+   "end": 59,
+   "start": 57,
+   "kind": "def"
   },
   "Congruent": {
    "file": "Mathlib/Topology/MetricSpace/Congruence.lean",

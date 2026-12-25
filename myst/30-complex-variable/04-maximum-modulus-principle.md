@@ -1,7 +1,7 @@
 (sec-maximum-modulus-principle)=
 # The maximum modulus principle
 
-The maximum modulus principle says that the absolute value of a nonconstant holomorphic function on a connected open set has no maximum. On a bounded set the values inside are therefore controlled by the values on the boundary. Behind the principle stands the identity theorem, which says that the zeros of a holomorphic function that is not identically zero have no accumulation point in its domain. For instance, the function $e^z$ on the closed unit disc satisfies $|e^z|=e^{\operatorname{Re}z}\le e$, and it has the absolute value $e$ only at the boundary point $z=1$. Consequences are the open mapping theorem and a bound for a holomorphic function by its real part.
+The maximum modulus principle says that the absolute value of a nonconstant holomorphic function on a connected open set has no maximum. On a bounded set the values inside are therefore controlled by the values on the boundary. Behind the principle stands the identity theorem, which says that the zeros of a holomorphic function on a connected open set that is not identically zero have no accumulation point in this set. For instance, the function $e^z$ on the closed unit disc satisfies $|e^z|=e^{\operatorname{Re}z}\le e$, and it has the absolute value $e$ only at the boundary point $z=1$. Consequences are the open mapping theorem and a bound for a holomorphic function by its real part.
 
 This page contains:
 
@@ -11,7 +11,7 @@ This page contains:
 * the open mapping theorem ({prf:ref}`thm-open-mapping-holomorphic`), with an estimate of the image of a disc ({prf:ref}`lem-image-of-disc`), and functions with constant real part ({prf:ref}`cor-constant-real-part`);
 * the Borel–Carathéodory theorem ({prf:ref}`thm-borel-caratheodory`).
 
-**Conventions.** The conventions of [](#sec-holomorphic-functions) are in force: $U$ is an open subset of $\mathbb{C}$, $E$ is a complex Banach space, of which $E=\mathbb{C}$ is the main case, and $B(c,R)$ and $\overline B(c,R)$ are the open and the closed disc. The space $E$ is *strictly convex* if $\|x+y\|<2\|x\|$ for all $x\ne y$ in $E$ with $\|x\|=\|y\|$. The space $\mathbb{C}$ is strictly convex, because $|x+y|^2+|x-y|^2=2|x|^2+2|y|^2$, and the same is true for every Hilbert space. A holomorphic function has derivatives of all orders ({prf:ref}`thm-holomorphic-analytic`), and we use this without further mention.
+**Conventions.** The conventions of [](#sec-holomorphic-functions) are in force: $U$ is an open subset of $\mathbb{C}$, $E$ is a complex Banach space, of which $E=\mathbb{C}$ is the main case, and $B(c,R)$ and $\overline B(c,R)$ are the open and the closed disc. A holomorphic function has derivatives of all orders ({prf:ref}`thm-holomorphic-analytic`), and we use this without further mention.
 
 ## Zeros and the identity theorem
 
@@ -87,7 +87,7 @@ Let $f\colon U\to E$ be holomorphic and $c\in U$.
 
 1. If $\|f(z)\|\le\|f(c)\|$ for all $z$ in a neighbourhood of $c$, then $\|f(z)\|=\|f(c)\|$ for all $z$ in a neighbourhood of $c$.
 1. If $U$ is connected and $\|f(z)\|\le\|f(c)\|$ for all $z\in U$, then $\|f(z)\|=\|f(c)\|$ for all $z\in U$.
-1. If $E=\mathbb{C}$, or more generally if $E$ is strictly convex, then $f$ is constant near $c$ in (1), and $f$ is constant on $U$ in (2).
+1. Let $E=\mathbb{C}$, or more generally let $E$ be *strictly convex*, that is, let $\|x+y\|<2\|x\|$ for all $x\ne y$ in $E$ with $\|x\|=\|y\|$. Then $f$ is constant near $c$ in (1), and $f$ is constant on $U$ in (2).
 
 :::
 
@@ -102,14 +102,14 @@ The integrand is continuous and nowhere negative, so it is $0$. Hence $\operator
 
 (2) The set $\{z\in U:\|f(z)\|=\|f(c)\|\}$ is closed in $U$ and contains $c$. At each of its points $\|f\|$ has a maximum over $U$, so it is open by (1). Since $U$ is connected, it is equal to $U$.
 
-(3) Let $E$ be strictly convex and $z\in B(c,\rho)$. Then $\|f(z)\|=\|f(c)\|$, and
+(3) The space $\mathbb{C}$ is strictly convex, because $|x+y|^2+|x-y|^2=2|x|^2+2|y|^2$. Let $E$ be strictly convex and $z\in B(c,\rho)$. Then $\|f(z)\|=\|f(c)\|$, and
 $$
 2\|f(c)\|=h(z)+h(c)=T(f(z)+f(c))\le\|f(z)+f(c)\|\le2\|f(c)\|.
 $$
 So $f(z)=f(c)$. If $U$ is connected, then $f-f(c)$ is $0$ on $U$ by {prf:ref}`thm-identity-theorem`.
 :::
 
-Without strict convexity $f$ need not be constant. For $\mathbb{C}^2$ with the norm $\max(|x|,|y|)$ the function $f(z)=(1,z)$ on the open unit disc is holomorphic with $\|f(z)\|=1$ for all $z$.
+Hilbert spaces are strictly convex, by the same equation as for $\mathbb{C}$. Without strict convexity $f$ need not be constant. For $\mathbb{C}^2$ with the norm $\max(|x|,|y|)$ the function $f(z)=(1,z)$ on the open unit disc is holomorphic with $\|f(z)\|=1$ for all $z$.
 
 :::{prf:corollary} Maximum modulus principle for bounded sets
 :label: cor-maximum-modulus-boundary
@@ -150,6 +150,8 @@ Let $f\colon\overline B(c,r)\to\mathbb{C}$ be a continuous function that is holo
 :::{prf:proof}
 Let $|w-f(c)|<\frac\varepsilon2$. For $|z-c|=r$ we have $|f(z)-w|\ge|f(z)-f(c)|-|w-f(c)|>\frac\varepsilon2$. Assume that $f(z)\ne w$ for all $z\in B(c,r)$. Then the function $h=\frac1{f-w}$ is continuous on $\overline B(c,r)$ and holomorphic on $B(c,r)$, with $|h|<\frac2\varepsilon$ on the circle $|z-c|=r$ and $|h(c)|>\frac2\varepsilon$. This contradicts {prf:ref}`cor-maximum-modulus-boundary`(1).
 :::
+
+The number $\frac\varepsilon2$ is not the best one: counting zeros shows that $f$ takes every value $w$ with $|w-f(c)|<\varepsilon$ on $B(c,r)$. The lemma is enough for the next theorem.
 
 :::{prf:theorem} Open mapping theorem for holomorphic functions
 :label: thm-open-mapping-holomorphic
@@ -201,12 +203,26 @@ $$
 
 % history
 
+The dissertation of Riemann of 1851 contains early forms of the theorems of this page. He proves
+that a function of a complex variable that is constant along a line is constant everywhere, and he
+describes the values of a nonconstant function as a surface that is spread over the plane without
+folds (Article 15 of {cite}`Riemann1851`). For the real part $u$ of such a function, which
+satisfies the equation $\partial_x^2u+\partial_y^2u=0$, he shows that $u$ has neither a maximum
+nor a minimum at an interior point if it is not constant (Article 11 of {cite}`Riemann1851`). In
+1908 Phragmén and Lindelöf recall the maximum modulus principle for a connected region as a
+principle whose role in analysis is known (p. 381 of {cite}`PhragmenLindelof1908`).
+
+In a paper of 1897 on the zeros of entire functions, Borel bounds the coefficients of an entire
+function by the largest value of its real part on a circle, and he deduces a bound for the
+function on smaller circles (pp. 365–366 of {cite}`Borel1897`). Titchmarsh gives the inequality of
+{prf:ref}`thm-borel-caratheodory` the names of Borel and Carathéodory, refers to this paper and to
+a book of Landau, and proves it by the Schwarz lemma for the function $\frac f{2M-f}$ (Section 5.5
+of {cite}`Titchmarsh1939`). The proof given here is the same, and it is also the one of Mathlib.
+
 The proofs of the identity theorem and of the maximum modulus principle follow the textbook of
 Lebl {cite:p}`Lebl2026`, who treats complex-valued functions. He proves the open mapping theorem
-by counting zeros with an integral. Here it follows from the maximum modulus principle, as in
-Mathlib.
-
-The proof of the Borel–Carathéodory theorem is the one of Mathlib.
+by Rouché's theorem (Theorems 5.4.2 and 5.5.1 of {cite}`Lebl2026`). Here it follows from the
+maximum modulus principle, as in Mathlib.
 
 % formalisation-note
 

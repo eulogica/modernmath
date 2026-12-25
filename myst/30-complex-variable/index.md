@@ -74,8 +74,9 @@ Cauchy's textbook of 1821 contains the
 criterion for the convergence of a power series (Chapter IX, §2, Theorem 1 of {cite}`Cauchy1821`), and
 Whittaker and Watson trace the integral theorem to a memoir of 1825 and attribute the equations
 between the partial derivatives to Riemann (Sections 5.12 and 5.2 of
-{cite}`WhittakerWatson1920`). In
-1900 Goursat explained that the integral theorem needs only the existence of the derivative
+{cite}`WhittakerWatson1920`).
+According to Lebl, these equations first appeared in the work of d'Alembert
+(Section 2.1, p. 28 of {cite}`Lebl2026`). In 1900 Goursat explained that the integral theorem needs only the existence of the derivative
 {cite:p}`Goursat1900`. Phragmén and Lindelöf extended the maximum principle to unbounded regions in
 1908 {cite:p}`PhragmenLindelof1908`.
 

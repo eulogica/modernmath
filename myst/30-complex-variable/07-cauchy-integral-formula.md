@@ -9,9 +9,9 @@ This page contains:
 * Cauchy's integral theorem for rectangles ({prf:ref}`thm-cauchy-goursat-rectangle`), annuli ({prf:ref}`thm-cauchy-annulus`), and discs ({prf:ref}`thm-cauchy-disc`);
 * Cauchy's integral formula ({prf:ref}`thm-cauchy-integral-formula`), the mean value property ({prf:ref}`cor-holomorphic-mean-value`), and integrals of Cauchy type ({prf:ref}`prop-cauchy-type-integral`);
 * the theorem that holomorphic functions are analytic ({prf:ref}`thm-holomorphic-analytic`), and the integral formula for the derivatives ({prf:ref}`thm-cauchy-formula-derivatives`);
-* primitives on a disc ({prf:ref}`thm-primitive-disc`) and Morera's theorem ({prf:ref}`thm-morera`).
+* primitives ({prf:ref}`def-complex-primitive`) on a disc ({prf:ref}`thm-primitive-disc`), and Morera's theorem ({prf:ref}`thm-morera`).
 
-**Conventions.** The conventions of [](#sec-holomorphic-functions) are in force: $U$ is an open subset of $\mathbb{C}$, $E$ is a complex Banach space, of which $E=\mathbb{C}$ is the main case, and $B(c,R)$ and $\overline B(c,R)$ are the open and the closed disc. The integral of a continuous function on a compact interval with values in $E$ is the Bochner integral of [](#sec-bochner-integral), which is also the limit of the Riemann sums. A *closed rectangle* is a set $Q=\{x+iy:a\le x\le b,\ p\le y\le q\}$ with $a<b$ and $p<q$, so its sides are parallel to the axes. A function on a set that is not open is called holomorphic on an open subset if its restriction to this subset is holomorphic.
+**Conventions.** The conventions of [](#sec-holomorphic-functions) are in force: $U$ is an open subset of $\mathbb{C}$, $E$ is a complex Banach space, of which $E=\mathbb{C}$ is the main case, and $B(c,R)$ and $\overline B(c,R)$ are the open and the closed disc. The integral of a function on a compact interval with values in $E$ is the Bochner integral of [](#sec-bochner-integral). A function on a set that is not open is called holomorphic on an open subset if its restriction to this subset is holomorphic.
 
 ## Integrals along paths
 
@@ -26,7 +26,7 @@ The integral over the circle with centre $c$ and radius $R>0$ is the integral al
 $$
 \oint_{|z-c|=R}f(z)\,dz=\int_0^{2\pi}f(c+Re^{it})\,iRe^{it}\,dt.
 $$
-The integral over the boundary of a closed rectangle $Q$ is the integral along the four sides, with $Q$ on the left:
+A *closed rectangle* is a set $Q=\{x+iy:a\le x\le b,\ p\le y\le q\}$ with $a<b$ and $p<q$, so its sides are parallel to the axes. The integral over its boundary is the integral along the four sides, with $Q$ on the left:
 $$
 \begin{aligned}
 \int_{\partial Q}f(z)\,dz={}&\int_a^bf(x+ip)\,dx+i\int_p^qf(b+iy)\,dy\\
@@ -34,6 +34,8 @@ $$
 \end{aligned}
 $$
 :::
+
+The integrand $f(\gamma(t))\,\gamma'(t)$ is bounded, and it is continuous except at finitely many points, so it is Bochner integrable ({prf:ref}`prop-strongly-measurable-operations`(3) and {prf:ref}`thm-bochner-integrability`(2)).
 
 :::{prf:proposition} Properties of path integrals
 :label: prop-path-integral-properties
@@ -79,7 +81,7 @@ which converges uniformly in $w$ because $|z-c|<R$. By {prf:ref}`prop-path-integ
 :::{prf:theorem} Cauchy–Goursat theorem for rectangles
 :label: thm-cauchy-goursat-rectangle
 
-Let $Q$ be a closed rectangle, and let $f\colon Q\to E$ be a continuous function that is holomorphic on the interior of $Q$ without finitely many points. Then
+Let $Q$ be a closed rectangle, and let $f\colon Q\to E$ be a continuous function that is holomorphic on the interior of $Q$ except at finitely many points. Then
 $$
 \int_{\partial Q}f(z)\,dz=0.
 $$
@@ -110,14 +112,14 @@ The proof uses only that $f$ has a complex derivative, not that the derivative i
 :::{prf:theorem} Cauchy's integral theorem for an annulus
 :label: thm-cauchy-annulus
 
-Let $0<r<R$, and let $f\colon\{z\in\mathbb{C}:r\le|z-c|\le R\}\to E$ be a continuous function that is holomorphic on the open annulus $\{z:r<|z-c|<R\}$ without finitely many points. Then
+Let $0<r<R$, and let $f\colon\{z\in\mathbb{C}:r\le|z-c|\le R\}\to E$ be a continuous function that is holomorphic on the open annulus $\{z:r<|z-c|<R\}$ except at finitely many points. Then
 $$
 \oint_{|z-c|=R}f(z)\,dz=\oint_{|z-c|=r}f(z)\,dz.
 $$
 :::
 
 :::{prf:proof}
-We can assume that $c=0$. Let $Q$ be the closed rectangle of the points $x+iy$ with $\log r\le x\le\log R$ and $0\le y\le2\pi$, and let $g(w)=e^wf(e^w)$ for $w\in Q$. Since $|e^{x+iy}|=e^x$, the function $g$ is defined and continuous on $Q$, and $w\mapsto e^w$ maps the interior of $Q$ into the open annulus. This map is injective on the interior of $Q$ ({prf:ref}`prop-complex-exponential`(4)). So $g$ is holomorphic on the interior of $Q$ without finitely many points, and $\int_{\partial Q}g(w)\,dw=0$ by {prf:ref}`thm-cauchy-goursat-rectangle`. As $g(x+2\pi i)=g(x)$, the integrals along the lower and the upper side of $Q$ cancel. What is left is
+We can assume that $c=0$. Let $Q$ be the closed rectangle of the points $x+iy$ with $\log r\le x\le\log R$ and $0\le y\le2\pi$, and let $g(w)=e^wf(e^w)$ for $w\in Q$. Since $|e^{x+iy}|=e^x$, the function $g$ is defined and continuous on $Q$, and $w\mapsto e^w$ maps the interior of $Q$ into the open annulus. This map is injective on the interior of $Q$ ({prf:ref}`prop-complex-exponential`(4)). So $g$ is holomorphic on the interior of $Q$ except at finitely many points, and $\int_{\partial Q}g(w)\,dw=0$ by {prf:ref}`thm-cauchy-goursat-rectangle`. As $g(x+2\pi i)=g(x)$, the integrals along the lower and the upper side of $Q$ cancel. What is left is
 $$
 \begin{aligned}
 0&=\int_0^{2\pi}f(Re^{iy})\,iRe^{iy}\,dy-\int_0^{2\pi}f(re^{iy})\,ire^{iy}\,dy\\
@@ -129,7 +131,7 @@ $$
 :::{prf:theorem} Cauchy's integral theorem for a disc
 :label: thm-cauchy-disc
 
-Let $f\colon\overline B(c,R)\to E$ be a continuous function that is holomorphic on $B(c,R)$ without finitely many points. Then
+Let $f\colon\overline B(c,R)\to E$ be a continuous function that is holomorphic on $B(c,R)$ except at finitely many points. Then
 $$
 \oint_{|z-c|=R}f(z)\,dz=0.
 $$
@@ -228,7 +230,11 @@ By {prf:ref}`thm-cauchy-integral-formula` the function $f$ is on $B(c,R)$ the fu
 
 ## Primitives and Morera's theorem
 
+:::{prf:definition} Primitive
+:label: def-complex-primitive
+
 A *primitive* of a function $f\colon U\to E$ is a holomorphic function $F\colon U\to E$ with $F'=f$.
+:::
 
 :::{prf:theorem} Primitives on a disc
 :label: thm-primitive-disc
@@ -274,7 +280,7 @@ A continuous function $f\colon U\to E$ is holomorphic if and only if $\int_{\par
 :::
 
 :::{prf:proof}
-If $f$ is holomorphic, then the integrals are $0$ by {prf:ref}`thm-cauchy-goursat-rectangle`. Conversely assume that they are $0$, and let $B\subseteq U$ be an open disc. By {prf:ref}`thm-primitive-disc`(1) there is a holomorphic function $F$ on $B$ with $F'=f$. By {prf:ref}`thm-holomorphic-analytic`(1) the derivative of a holomorphic function is holomorphic. So $f$ is holomorphic on $B$, and hence on $U$.
+If $f$ is holomorphic, then the integrals are $0$ by {prf:ref}`thm-cauchy-goursat-rectangle`. Conversely assume that they are $0$, and let $B\subseteq U$ be an open disc. By {prf:ref}`thm-primitive-disc`(1) the function $f$ has a primitive $F$ on $B$, so $F'=f$. By {prf:ref}`thm-holomorphic-analytic`(1) the derivative of a holomorphic function is holomorphic. So $f$ is holomorphic on $B$, and hence on $U$.
 :::
 
 % history
@@ -282,15 +288,16 @@ If $f$ is holomorphic, then the integrals are $0$ by {prf:ref}`thm-cauchy-goursa
 Whittaker and Watson trace the integral theorem to a memoir of Cauchy of 1825 (Section 5.2 of
 {cite}`WhittakerWatson1920`). They note that Cauchy assumed that the derivative is continuous, and
 that a proof of Riemann made an equivalent assumption. Goursat removed this assumption. In a note
-of 1900 he explains that the proof that he had published in 1884 needs only the existence of the
-derivative, and he supplies the lemma that makes this clear, by a repeated subdivision of the
-region {cite:p}`Goursat1900`. Part (a) of the proof of {prf:ref}`thm-cauchy-goursat-rectangle`
-also uses a repeated subdivision.
+of 1900 he says that his proof of 1884 did not use the continuity of the derivative, and he
+supplies the lemma by which its existence is enough, by a repeated subdivision of the region (pp.
+14–16 of {cite}`Goursat1900`). According to Whittaker and Watson, the first proof assumed that the
+function is uniformly differentiable (p. 85 of {cite}`WhittakerWatson1920`). Part (a) of the proof
+of {prf:ref}`thm-cauchy-goursat-rectangle` also uses a repeated subdivision.
 
 For the converse, that a continuous function whose integrals over closed curves are zero is
-analytic, Whittaker and Watson refer to Morera, in 1889, and to Osgood, in 1896. The proof of the
-Taylor expansion by the integral formula is due to Cauchy, according to the same book (Section 5.4
-of {cite}`WhittakerWatson1920`).
+analytic, Whittaker and Watson refer to Morera, in 1889, and to Osgood, in 1896 (Section 5.2, p.
+87 of {cite}`WhittakerWatson1920`). The proof of the Taylor expansion by the integral formula is
+due to Cauchy, according to the same book (Section 5.4 of {cite}`WhittakerWatson1920`).
 
 For functions with values in a Fréchet space, Rudin deduces the integral theorem and the integral
 formula from the case of complex-valued functions by continuous linear functionals (Theorem 3.31

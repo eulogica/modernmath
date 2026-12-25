@@ -30,6 +30,15 @@ thm:cauchy-riemann:
       a complex-valued function is not stated separately.
     checked: 2026-12-25
 
+def:conformal-at-point:
+  - decl: ConformalAt
+    match: definition
+    note: >-
+      For maps between real normed spaces: the function has at the point a real derivative that is a
+      nonzero multiple of a linear isometry. The factor may be negative, which gives the same maps,
+      because the negative of a linear isometry is a linear isometry.
+    checked: 2026-12-25
+
 prop:conformal-holomorphic:
   - decl: conformalAt_iff_differentiableAt_or_differentiableAt_comp_conj
     match: same
@@ -181,6 +190,14 @@ thm:cauchy-formula-derivatives:
     match: general
     note: >-
       The function may fail to be differentiable at countably many points of the open disc.
+    checked: 2026-12-25
+
+def:complex-primitive:
+  - decl: Complex.IsExactOn
+    match: definition
+    note: >-
+      IsExactOn f U says that f has a primitive on U, that is, that there is a function g that has the
+      complex derivative f(z) at every point z of U. The primitive itself has no name.
     checked: 2026-12-25
 
 thm:primitive-disc:

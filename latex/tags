@@ -9470,3 +9470,5 @@ I01Q thm:holomorphic-analytic
 I01R thm:cauchy-formula-derivatives
 I01S thm:primitive-disc
 I01T thm:morera
+I01U def:conformal-at-point
+I01V def:complex-primitive

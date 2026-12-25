@@ -15,7 +15,7 @@ This page contains:
 
 \begin{theorem}[Phragm\'en--Lindel\"of principle for a strip]\label{thm:phragmen-lindelof-strip}
 \uses{def:holomorphic-function}
-\source{\cite[Section~6, pp.~387--388]{PhragmenLindelof1908} (a strip, by the change of variable $z'=\log z$ from an angle)}
+\origin{\cite[Section~6, p.~388]{PhragmenLindelof1908} (for complex-valued functions, regions inside a strip, and a weaker condition on the growth)}
 Let $a<b$, let $S=\{z\in\mathbb{C}:a\le\operatorname{Re}z\le b\}$, and let $f\colon S\to E$ be a continuous function that is holomorphic on the interior of $S$. Assume that
 \begin{enumerate}
 \item there is $C\ge0$ with $\|f(z)\|\le C$ for all $z$ with $\operatorname{Re}z=a$ or $\operatorname{Re}z=b$;
@@ -45,18 +45,16 @@ In particular a function that satisfies (2) and is $0$ on the boundary of the st
 
 \begin{example}[The growth condition is sharp]\label{ex:phragmen-lindelof-sharp}
 \uses{thm:phragmen-lindelof-strip}
-\source{\cite[Remark~2.8 and footnote~3, p.~12]{Cwikel2014} (a similar function)}
+\origin{\cite[Section~1.11, Remark~1.11.4]{Tao2010} (that a condition on the growth is needed, with a similar function)}
 Let $a=-\frac\pi2$ and $b=\frac\pi2$, so that $\frac\pi{b-a}=1$, and let $f(z)=\exp(\cos z)$ with $\cos z=\frac12(e^{iz}+e^{-iz})$. For $z=\pm\frac\pi2+iy$ the number $\cos z=\mp i\sinh y$ is purely imaginary, so $|f(z)|=1$ on the boundary of the strip. But $f(iy)=\exp(\cosh y)$ is unbounded. Here $|f(z)|\le\exp(e^{|\operatorname{Im}z|})$, which is condition (2) of Theorem~\ref{thm:phragmen-lindelof-strip} with $\kappa=1=\frac\pi{b-a}$. So in this condition $\kappa=\frac\pi{b-a}$ cannot be allowed.
 \end{example}
 
 \subsection{Sectors and half-planes}
 
-For $\alpha>\frac12$ let $S_\alpha=\{0\}\cup\{re^{i\theta}:r>0,\ |\theta|\le\frac\pi{2\alpha}\}$. This is the closed sector with vertex $0$ and opening angle $\frac\pi\alpha<2\pi$ that is symmetric about the positive real half-line. The boundary of $S_\alpha$ consists of the numbers $re^{i\theta}$ with $r\ge0$ and $\theta=\pm\frac\pi{2\alpha}$. For $\alpha=1$ the sector is the closed right half-plane.
-
 \begin{theorem}[Phragm\'en--Lindel\"of principle for a sector]\label{thm:phragmen-lindelof-sector}
 \uses{def:holomorphic-function}
-\origin{\cite[Section~4, pp.~384--385]{PhragmenLindelof1908} (with a weaker condition on the growth: $e^{-\varepsilon|z|^\alpha}f(z)\to0$ uniformly in the angle as $|z|\to\infty$, for every $\varepsilon>0$)}
-Let $\alpha>\frac12$, and let $f\colon S_\alpha\to E$ be a continuous function that is holomorphic on the interior of $S_\alpha$. Assume that $\|f(z)\|\le C$ for all $z$ on the boundary of $S_\alpha$, and that there are constants $A,B,\beta\ge0$ with $\beta<\alpha$ and
+\origin{\cite[Section~4, pp.~384--385]{PhragmenLindelof1908} (for complex-valued functions); \cite[Section~5, pp.~385--387]{PhragmenLindelof1908} (with the weaker condition that $e^{-\varepsilon|z|^\alpha}f(z)\to0$ uniformly in the angle as $|z|\to\infty$, for every $\varepsilon>0$)}
+Let $\alpha>\frac12$, and let $S_\alpha=\{0\}\cup\{re^{i\theta}:r>0,\ |\theta|\le\frac\pi{2\alpha}\}$ be the closed sector with vertex $0$ and opening angle $\frac\pi\alpha<2\pi$ that is symmetric about the positive real half-line. Its boundary consists of the numbers $re^{i\theta}$ with $r\ge0$ and $\theta=\pm\frac\pi{2\alpha}$. Let $f\colon S_\alpha\to E$ be a continuous function that is holomorphic on the interior of $S_\alpha$. Assume that $\|f(z)\|\le C$ for all $z$ on the boundary of $S_\alpha$, and that there are constants $A,B,\beta\ge0$ with $\beta<\alpha$ and
 \[
 \|f(z)\|\le A\exp(B|z|^\beta)\qquad\text{for all }z\in S_\alpha.
 \]
@@ -72,7 +70,7 @@ Let $S=\{w\in\mathbb{C}:|\operatorname{Re}w|\le\frac\pi{2\alpha}\}$, a strip of 
 Since $\beta<\alpha=\pi/\frac\pi\alpha$, Theorem~\ref{thm:phragmen-lindelof-strip} gives $\|g\|\le C$ on $S$, that is, $\|f\|\le C$ on $S_\alpha\setminus\{0\}$. The point $0$ belongs to the boundary.
 \end{proof}
 
-By a rotation the theorem holds for every closed sector with opening angle $\frac\pi\alpha$ and any vertex. For a quadrant $\alpha=2$. As in the theorem for strips, it is enough to assume the growth condition for large $|z|$. The function $\exp(z^\alpha)$, where $z^\alpha=r^\alpha e^{i\alpha\theta}$ for $z=re^{i\theta}$, has absolute value $1$ on the boundary of $S_\alpha$ and is unbounded on the positive half-line. So $\beta=\alpha$ cannot be allowed.
+For $\alpha=1$ the sector is the closed right half-plane. By a rotation the theorem holds for every closed sector with opening angle $\frac\pi\alpha$ and any vertex. For a quadrant $\alpha=2$. As in the theorem for strips, it is enough to assume the growth condition for large $|z|$. The function $\exp(z^\alpha)$, where $z^\alpha=r^\alpha e^{i\alpha\theta}$ for $z=re^{i\theta}$, has absolute value $1$ on the boundary of $S_\alpha$ and is unbounded on the positive half-line. So $\beta=\alpha$ cannot be allowed.
 
 \begin{theorem}[Phragm\'en--Lindel\"of principle for a half-plane]\label{thm:phragmen-lindelof-half-plane}
 \uses{def:holomorphic-function}
@@ -110,7 +108,7 @@ The condition on the decay is needed for all $n$: for $N\ge1$ the function $e^{-
 
 \begin{theorem}[Hadamard three lines theorem]\label{thm:three-lines}
 \uses{def:holomorphic-function}
-\origin{\cite[Lemma~2.7(i), p.~12]{Cwikel2014} (for complex-valued functions, the strip $0\le\operatorname{Re}z\le1$, and at most linear growth)}
+\origin{\cite[Section~1.11, Theorem~1.11.3]{Tao2010} (for complex-valued functions and the strip $0\le\operatorname{Re}z\le1$, with a weaker condition on the growth)}
 Let $a<b$, let $S=\{z\in\mathbb{C}:a\le\operatorname{Re}z\le b\}$, and let $f\colon S\to E$ be a bounded continuous function that is holomorphic on the interior of $S$. Let $M_a,M_b\ge0$ with $\|f(z)\|\le M_a$ if $\operatorname{Re}z=a$, and $\|f(z)\|\le M_b$ if $\operatorname{Re}z=b$. Then for $a<\operatorname{Re}z<b$
 \[
 \|f(z)\|\le M_a^{1-t}M_b^t,\qquad\text{where }t=\frac{\operatorname{Re}z-a}{b-a}.
@@ -130,6 +128,7 @@ If one of the numbers $M_a$ and $M_b$ is $0$, then the theorem says that $f=0$. 
 
 \begin{corollary}[Convexity on vertical lines]\label{cor:three-lines-convexity}
 \uses{def:holomorphic-function}
+\origin{\cite[Section~1.11, Exercise~1.11.2]{Tao2010} (for complex-valued functions and the strip $0\le\operatorname{Re}z\le1$, with a weaker condition on the growth)}
 Let $a<b$, let $S=\{z\in\mathbb{C}:a\le\operatorname{Re}z\le b\}$, let $f\colon S\to E$ be a bounded continuous function that is holomorphic on the interior of $S$, and let $M(x)=\sup_{y\in\mathbb{R}}\|f(x+iy)\|$ for $a\le x\le b$. Then for $a\le x_0<x_1\le b$ and $0<t<1$
 \[
 M\bigl((1-t)x_0+tx_1\bigr)\le M(x_0)^{1-t}M(x_1)^t.
@@ -144,6 +143,7 @@ The inequality is Theorem~\ref{thm:three-lines} for the strip $x_0\le\operatorna
 
 \begin{corollary}[Hadamard three circles theorem]\label{cor:three-circles}
 \uses{def:holomorphic-function}
+\origin{\cite[Sections~5.3 and~5.32, pp.~172--173]{Titchmarsh1939} (complex-valued functions)}
 Let $0<r<R$, and let $f\colon\{z\in\mathbb{C}:r\le|z|\le R\}\to E$ be a continuous function that is holomorphic on the open annulus $\{z:r<|z|<R\}$. For $r\le\varrho\le R$ let $M(\varrho)=\max_{|z|=\varrho}\|f(z)\|$. Then for $r<\varrho<R$
 \[
 M(\varrho)\le M(r)^{1-t}M(R)^t,\qquad\text{where }t=\frac{\log(\varrho/r)}{\log(R/r)}.
@@ -158,9 +158,9 @@ The function $g(w)=f(e^w)$ is continuous and bounded on the strip $\log r\le\ope
 
 \history
 
-Phragm\'en and Lindel\"of published the principle in 1908, as an extension of a classical principle of analysis: if the absolute value of a regular function has an upper bound on the contour of a region, then the same bound holds inside \cite[p.~381]{PhragmenLindelof1908}. They begin with an abstract form of the principle, in which the function is multiplied by small powers of an auxiliary function without zeros, and this is also the idea of the proof of Theorem~\ref{thm:phragmen-lindelof-strip}. Then they treat angles, and they obtain strips from angles by the logarithm. Here the order is the opposite one, as in Mathlib. They quote an earlier paper of Phragm\'en that extends a classical theorem of the theory of functions.
+Phragm\'en and Lindel\"of published the principle in 1908, as an extension of a classical principle of analysis: if the absolute value of a regular function has an upper bound on the contour of a region, then the same bound holds inside \cite[p.~381]{PhragmenLindelof1908}. They begin with an abstract form of the principle, in which the function is multiplied by small powers of an auxiliary function without zeros, and this is also the idea of the proof of Theorem~\ref{thm:phragmen-lindelof-strip}. Then they treat angles, and they obtain strips from angles by the logarithm \cite[Sections~4--6]{PhragmenLindelof1908}. Here the order is the opposite one, as in Mathlib. To divide an angle by its middle half-line, as in the proof of Theorem~\ref{thm:phragmen-lindelof-half-plane}, is also an idea of their paper \cite[pp.~386--387]{PhragmenLindelof1908}. They quote an earlier paper of Phragm\'en that extends a classical theorem of the theory of functions.
 
-According to Cartwright, Hadamard stated the three circles theorem in a note on entire functions of 1896, and he does not seem to have thought a proof necessary until others had given theirs \cite[p.~733]{Cartwright1965}. Cwikel names Hadamard for the three circles theorem and Doetsch for its variant for three lines \cite[p.~11]{Cwikel2014}. He proves the three lines theorem with the auxiliary function $e^{\varepsilon z^2}$, for functions with at most linear growth, and he uses it for the complex interpolation spaces of Calder\'on.
+According to Cartwright, Hadamard stated the three circles theorem in a note on entire functions of 1896, and he does not seem to have thought a proof necessary until others had given theirs \cite[p.~733]{Cartwright1965}. The theorem and its form as a statement on convexity are in the textbook of Titchmarsh \cite[Sections~5.3 and~5.32]{Titchmarsh1939}. Tao calls the theorem for a strip Lindel\"of's theorem, and he proves it under a condition on the growth like the one of Theorem~\ref{thm:phragmen-lindelof-strip} \cite[Section~1.11]{Tao2010}. Cwikel names Hadamard for the three circles theorem and Doetsch for its variant for three lines \cite[p.~11]{Cwikel2014}. In these lecture notes, which are on arXiv and have not been refereed, he proves the three lines theorem with the auxiliary function $e^{\varepsilon z^2}$, for functions with at most linear growth, and he uses it for the complex interpolation spaces of Calder\'on.
 
 % formalisation-note
 

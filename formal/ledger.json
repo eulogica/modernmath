@@ -12582,6 +12582,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Complex.IsExactOn",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/HasPrimitives.lean",
+  "kind": "def",
+  "line": 117,
+  "labels": [
+   "def:complex-primitive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Complex.analyticOnNhd_iff_differentiableOn",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Complex/CauchyIntegral.lean",
@@ -14414,6 +14427,19 @@
   "line": 182,
   "labels": [
    "prop:incidence-count"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConformalAt",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/Conformal/NormedSpace.lean",
+  "kind": "def",
+  "line": 58,
+  "labels": [
+   "def:conformal-at-point"
   ],
   "sha256": null,
   "group": 2,
