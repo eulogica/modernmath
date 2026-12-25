@@ -169,7 +169,13 @@ Extend the family by the value $0$ at $0$. For each $n\ge1$, the sum $\sum_{i=0}
 
 % history
 
-The History is written in a later pass, from history-facts.md.
+This page does not attribute the rational powers of a positive integer, the rules for those powers, the
+real powers of a positive integer, the rules for those powers, the $p$-series, the case of an integer
+exponent, or the harmonic series.
+
+The name Cauchy's condensation test is the name of {prf:ref}`lem-cauchy-condensation`. This scan of the
+38th lesson cited on [](#sec-geometric-series) was not the source of that lemma. The page does not
+attribute the lemma or the $p$-series to that lesson: those statements were not on the page that was read.
 
 % formalisation-note
 

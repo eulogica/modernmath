@@ -119,7 +119,13 @@ Let $f$ have sum $a$, and let $U$ be a neighbourhood of $0$. As in the proof of 
 
 % history
 
-The History is written in a later pass, from history-facts.md.
+This page does not attribute the definition of a family that has a sum, the definition of a summable family,
+the definition of the sum of a summable family, the proposition on finitely supported families, the
+proposition on the sum of two families, the lemma on nonnegative real families, the Cauchy criterion for
+sums, or the proposition that the terms of a summable family tend to zero.
+
+The Cauchy criterion, {prf:ref}`thm-cauchy-criterion-sum`, is not attributed to the *Résumé* cited on
+[](#sec-geometric-series). That statement was not on the printed page 149 of the 38th lesson that was read.
 
 % formalisation-note
 
