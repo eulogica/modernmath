@@ -48,6 +48,8 @@ The *centroid* of the simplex is the point $G=\frac1{n+1}\sum_iA_i$. For each $i
 
 So the three medians of a triangle, each from a vertex to the midpoint of the opposite side, meet in the centroid, which divides each of them in the ratio $2:1$.
 
+The next theorem is about simplices of any dimension $n\ge2$. For a triangle, that is, for $n=2$, the point $G_{ij}$ in it is the third vertex, and the theorem says that the three altitudes have exactly one common point. {prf:ref}`thm-orthocentre` proves this directly, so a reader who is interested in triangles can go on there.
+
 :::{prf:theorem} Monge point
 :label: thm-monge-point
 
@@ -82,8 +84,14 @@ and $H-A=2(M_A-O)$, where $M_A$ is the midpoint of $B$ and $C$.
 :::
 
 :::{prf:proof}
-For $n=2$ the point $G_{ij}$ of {prf:ref}`thm-monge-point` is the third vertex. So the conditions $\langle M-G_{ij},A_i-A_j\rangle=0$ say that $M$ lies on the three altitudes. Hence they have exactly one common point $H$, and the formula for $H-O$ is the one of the theorem. It gives $H-A=(B-O)+(C-O)=2(M_A-O)$.
+Let $x=A-O$, $y=B-O$, and $z=C-O$. These vectors have the norm $R$. Let $H=O+x+y+z$, which is a point of the plane of the triangle. Then
+$$
+\langle H-A,B-C\rangle=\langle y+z,y-z\rangle=\|y\|^2-\|z\|^2=0,
+$$
+so $H$ lies on the altitude through $A$. In the same way it lies on the other two altitudes. If $H'$ is also a common point of the altitudes, then $H'-H$ lies in the direction of the plane and is orthogonal to $B-C$ and to $C-A$, which span this direction. So $H'=H$ by {prf:ref}`prop-orthogonality`(2). Finally $H-A=y+z=2(M_A-O)$.
 :::
+
+The formulas for $M$ and $H$ in the last two theorems agree for $n=2$, so the Monge point of a triangle is its orthocentre.
 
 :::{prf:theorem} Euler line
 :label: thm-euler-line
@@ -187,11 +195,11 @@ midpoints of $H$ and each of the vertices.
 :::
 
 :::{prf:proof}
-For $n=2$ the Monge point is $H$ by the proof of {prf:ref}`thm-orthocentre`. So the centre $N=O+\frac12(H-O)$ of the Feuerbach sphere is the midpoint of $O$ and $H$. The points $G_i$ are the midpoints of the sides, and the points $E_i$ are the midpoints of $H$ and the vertices. The point $E_i$ lies on the altitude through $A_i$, because $H$ and $A_i$ do. So the foot $F_i$ of the perpendicular from
+For $n=2$ the Monge point is $H$ by the formulas of {prf:ref}`thm-monge-point` and {prf:ref}`thm-orthocentre`. So the centre $N=O+\frac12(H-O)$ of the Feuerbach sphere is the midpoint of $O$ and $H$. The points $G_i$ are the midpoints of the sides, and the points $E_i$ are the midpoints of $H$ and the vertices. The point $E_i$ lies on the altitude through $A_i$, because $H$ and $A_i$ do. So the foot $F_i$ of the perpendicular from
 $E_i$ to the opposite side is the same as the one of the perpendicular from $A_i$.
 :::
 
-If the triangle has a right angle at $C$, then $H=C$, and some of the nine points coincide: the feet of the perpendiculars from $A$ and $B$ and the midpoint of $H$ and $C$ are all equal to $C$.
+If the triangle has a right angle at $C$, then $H=C$, and some of the nine points coincide: the feet of the perpendiculars from $A$ and $B$ and the midpoint of $H$ and $C$ are all equal to $C$. The midpoints of $H$ and $A$ and of $H$ and $B$ are then midpoints of sides. So at most five different points remain.
 
 % history
 
@@ -201,16 +209,17 @@ from the sides, and noted that the orthocentre, the centroid, and the circumcent
 line, at the distances that are given on this page; his formula for the distance between the
 orthocentre and the circumcentre is the one of {prf:ref}`thm-euler-line`(2) in terms of the sides.
 He used these relations to construct a triangle from the positions of the four points (Sections 1
-to 4 and 18 of {cite}`Euler1767`).
+to 4, 10 to 18, and 20 to 22 of {cite}`Euler1767`).
 
 In a paper on equilateral hyperbolas, Brianchon and Poncelet proved that the circle through the
 feet of the altitudes of a triangle passes through the midpoints of the sides, and also through
 the midpoints between the orthocentre and the vertices (Theorem IX, pp. 215–216 of
-{cite}`BrianchonPoncelet1821`). They derived it from similar right-angled triangles and the power
-of a point. Feuerbach's book of 1822 contains the theorem that the circle through the feet of the
-altitudes touches the circle that is inscribed in the triangle and the three circles that touch
-one side from the outside and the extensions of the other two sides (Sections 54 to 57 of
-{cite}`Feuerbach1822`). This theorem is not proved on this page.
+{cite}`BrianchonPoncelet1821`). They derived it from similar right-angled triangles, the power of
+a point, and a theorem on the common chords of three circles. Feuerbach's book of 1822 contains
+the theorem that the circle through the feet of the altitudes touches the circle that is inscribed
+in the triangle and the three circles that touch one side from the outside and the extensions of
+the other two sides (Section 57, p. 38 of {cite}`Feuerbach1822`). This theorem is not proved on
+this page.
 
 Leopold and Martini describe the Monge point of a simplex in a Euclidean space of any dimension as
 the common point of the hyperplanes that are orthogonal to an edge and pass through the centroid
@@ -218,9 +227,14 @@ of the opposite face, and they extend the theorems on the Euler line and on the 
 to simplices with a circumcentre in finite-dimensional normed spaces (Definition 2.1 and Theorems
 2.1 and 4.3 of {cite}`LeopoldMartini2016`). The three theorems on perpendicular bisectors,
 altitudes, and medians of a triangle are together in Petrunin's book, where the Euler line is an
-exercise (Theorems 8.1, 8.3, and 8.6, and Exercise 8.8 of {cite}`Petrunin2025`).
+exercise (Theorems 8.1, 8.3, and 8.6, and Exercise 8.8 of {cite}`Petrunin2025`). A consequence of
+{prf:ref}`prop-reflected-orthocentre`(1) is an exercise there: in an acute triangle, the points at
+which two of the altitudes meet the circumscribed circle again form an isosceles triangle with the
+third vertex (Exercise 9.5 of {cite}`Petrunin2025`). The history of the proposition is not treated
+on this page.
 
 % formalisation-note
 
-Most results of this page are formalised in Mathlib, for simplices in Euclidean affine spaces of any dimension. The formula for $d(O,H)^2$ and the characterisation of equilateral triangles in {prf:ref}`thm-euler-line` were not found there. The centroid is in the file `Simplex/Centroid.lean` of the folder `Mathlib/LinearAlgebra/AffineSpace` and in the file `Simplex.lean` of the folder `Mathlib/Geometry/Euclidean` (both by Joseph Myers and Chu Zheng). The second folder also contains
+Most results of this page are formalised in Mathlib, for simplices in Euclidean affine spaces of any dimension. The formula for $d(O,H)^2$ and the characterisation of equilateral triangles in {prf:ref}`thm-euler-line` were not found there. Two theorems on vectors that imply the formula and one direction of the characterisation are in Tau Ceti, in the file
+`TauCeti/Analysis/InnerProductSpace/Triangle.lean` (by the Tau Ceti contributors). The file `Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean` and the file `Simplex.lean` of the folder `Mathlib/Geometry/Euclidean` (both by Joseph Myers and Chu Zheng) contain the centroid. The latter folder also contains
 `MongePoint.lean` (Joseph Myers), with the Monge point, the orthocentre, and orthocentric systems, and `NinePointCircle.lean` (Weiyi Wang), with the Feuerbach sphere, which is there called the nine-point circle for simplices of all dimensions.

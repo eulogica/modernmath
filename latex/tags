@@ -10981,7 +10981,7 @@ V05A prop:reflected-orthocentre
 V05B fig:euler-line
 V05C thm:feuerbach-sphere
 V05D cor:nine-point-circle
-V05E sec:inversion-ptolemy
+V05E sec:sphere-inversion-ptolemy-theorem
 V05F def:sphere-inversion
 V05G prop:sphere-inversion-distances
 V05H fig:sphere-inversion

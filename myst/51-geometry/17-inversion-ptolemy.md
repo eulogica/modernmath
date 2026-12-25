@@ -2,7 +2,7 @@
 description: "The inversion in a sphere: its effect on distances, spheres, hyperplanes, and angles, and the proof of Ptolemy's inequality and of Ptolemy's theorem by an inversion."
 ---
 
-(sec-inversion-ptolemy)=
+(sec-sphere-inversion-ptolemy-theorem)=
 # Inversion in a sphere and Ptolemy's theorem
 
 The inversion in a sphere with the centre $O$ and the radius $r$ moves every point $P\ne O$ along the ray from $O$ through $P$ to the point at the distance $r^2/d(O,P)$ from $O$. It exchanges the
@@ -84,7 +84,8 @@ Since $\iota$ is its own inverse, a point $Q\ne O$ lies in the image of a set if
 
 (1) If $x$ lies in the direction of $A$, then so does $\frac{r^2}{\|x\|^2}x$, and conversely.
 
-(2) Let $f=F-O$. The vector $f$ is not $0$, and it is a normal vector of $H$, so $H$ consists of the points $P$ with $\langle P-O,f\rangle=\|f\|^2$. Hence $\iota(Q)\in H$ if and only if $r^2\langle x,f\rangle=\|f\|^2\|x\|^2$. Let $D=\iota(F)=O+\frac{r^2}{\|f\|^2}f$. The condition says that
+(2) Let $u$ be a normal vector of $H$. Since $O\notin H$, there is a number $q\ne0$ such that $H$ consists of the points $P$ with $\langle P-O,u\rangle=q$. The point $O+\frac q{\|u\|^2}u$ lies in $H$, and its difference from $O$ is orthogonal to the direction of $H$, so this point is $F$. Let $f=F-O$. Then $f=\frac q{\|u\|^2}u\ne0$, and
+$H$ consists of the points $P$ with $\langle P-O,f\rangle=\|f\|^2$. Hence $\iota(Q)\in H$ if and only if $r^2\langle x,f\rangle=\|f\|^2\|x\|^2$. Let $D=\iota(F)=O+\frac{r^2}{\|f\|^2}f$. The condition says that
 $$
 \langle Q-O,Q-D\rangle=\|x\|^2-\frac{r^2}{\|f\|^2}\langle x,f\rangle=0.
 $$
@@ -174,6 +175,10 @@ $\mu'=\tau$, so $0<\tau<1$ and $C'\in[B',D']$.
 
 For four points on a circle, the condition in (2) says that $A$, $B$, $C$, and $D$ are the vertices of a convex quadrilateral in this order. Then $[A,C]$ and $[B,D]$ are its diagonals.
 
+For four different points of a line, equality holds in (1) if and only if exactly one of the points $B$ and $D$ lies between $A$ and $C$. By the proof of (1) and by {prf:ref}`prop-betweenness`(1), equality holds if and only if $C'\in[B',D']$. We choose a Cartesian coordinate on the line such that $A$ has the coordinate $0$, and $B$, $C$, and $D$ have the coordinates $b$, $c$, and $u$ with $c>0$. Then
+$B'$, $C'$, and $D'$ have the coordinates $\frac1b$, $\frac1c$, and $\frac1u$. We have $\frac1b>\frac1c$ if and only if $0<b<c$, that is, if and only if $B$ lies between $A$ and $C$, and likewise for $D$. So $\frac1c$ lies between $\frac1b$ and $\frac1u$ if and only if exactly one of $B$ and $D$ lies between $A$ and $C$. For example, let $A$, $B$, $C$, and $D$ have the coordinates $0$, $1$, $3$, and $2$. Then the left side of the
+inequality is $3$, and the right side is $5$.
+
 :::{prf:example} Rectangles, equilateral triangles, and regular pentagons
 :label: ex-ptolemy-polygons
 
@@ -186,18 +191,20 @@ For four points on a circle, the condition in (2) says that $A$, $B$, $C$, and $
 % history
 
 Ptolemy proves the theorem on the quadrilateral in a circle in the first Book of the *Almagest*,
-in the chapter on the chords of a circle, which is followed by a table of chords. The proof
-divides one of the diagonals by a point such that two pairs of similar triangles arise, and each
-of the two products of opposite sides is the product of the other diagonal and one of the two
-parts (Book I, Chapter IX, pp. 29–30 of {cite}`Ptolemy1813`). With the same construction one
-proves Ptolemy's inequality for four points of the plane (Section 6.12 of {cite}`Petrunin2025`).
+in the chapter on the chords of a circle, which is Chapter IX in Halma's edition and is followed
+by a table of chords. The proof divides one of the diagonals by a point such that two pairs of
+similar triangles arise, and each of the two products of opposite sides is the product of the
+other diagonal and one of the two parts (Book I, Chapter IX, pp. 29–30 of {cite}`Ptolemy1813`).
+With the same construction one proves Ptolemy's inequality for four points of the plane (no. 6.12
+of {cite}`Petrunin2025`).
 
-The proof by inversion for four points on a circle, or on a line, is in Petrunin's book. There the
-plane is completed by one point, which is exchanged with the centre by the inversion, and the
-images of circles and lines are derived from the fact that inversions preserve the cross-ratios of
-the distances between four points (Theorems 10.6 and 10.7, and Section 10.12 of
-{cite}`Petrunin2025`). The properties of the inversion in a sphere of three-dimensional space are
-stated in Theorem 16.5 of {cite}`Petrunin2025`.
+Petrunin's book proves the equation for four points on a circle by an inversion: it preserves the
+cross-ratios of the distances, and it maps the circle to a line, for which the equation is a
+simple identity. There the plane is completed by one point, which is exchanged with the centre by
+the inversion, and the images of circles and lines are derived from the fact that an inversion
+preserves the sum of two opposite signed angles of a quadrilateral up to the sign (Theorems 10.6
+and 10.7, and no. 10.12 of {cite}`Petrunin2025`). The properties of the inversion in a sphere of
+three-dimensional space are stated in Theorem 16.5 of {cite}`Petrunin2025`.
 
 % formalisation-note
 

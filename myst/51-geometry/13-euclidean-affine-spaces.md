@@ -104,7 +104,7 @@ Let $E$ be a Euclidean affine space with the space of vectors $V$.
    hyperplane lie on the *same side* of it if $\langle P-Q,u\rangle$ and $\langle P'-Q,u\rangle$ have the same sign, and on *opposite sides* otherwise. In a Euclidean plane the hyperplanes are the lines.
 1. Let $A,B\in E$. The *segment* with the endpoints $A$ and $B$ is $[A,B]=\{A+t(B-A):0\le t\le1\}$, and the *midpoint* of $A$ and $B$ is $A+\frac12(B-A)$. A point $P$ lies
    *between* $A$ and $B$ if $P\in[A,B]$, and *strictly between* $A$ and $B$ if moreover $P\ne A$ and $P\ne B$. If $A\ne B$, then $\{A+t(B-A):t\in\mathbb{R}\}$ is the only line that contains $A$ and
-   $B$, and $\{A+t(B-A):t\ge0\}$ is the *ray* from $A$ through $B$. Points are *collinear* if some line contains them.
+   $B$, and $\{A+t(B-A):t\ge0\}$ is the *ray* from $A$ through $B$. Points are *collinear* if they lie in an affine subspace of dimension at most $1$.
 1. Points $A_0,\dots,A_n$ of $E$ are *affinely independent* if the vectors $A_1-A_0,\dots,A_n-A_0$ are linearly independent.
 
 :::
@@ -334,8 +334,13 @@ Propositions 2.17 and 2.20 of {cite}`BridsonHaefliger1999`). They also determine
 isometries of Euclidean space: it is the semidirect product of the group of translations and the
 orthogonal group (Chapter I.2, no. 2.23 and Theorem 2.24 of {cite}`BridsonHaefliger1999`).
 
+Stewart's theorem is on this page a special case of
+{prf:ref}`prop-distance-affine-combinations`(1). Its history is not treated here.
+
 % formalisation-note
 
 Euclidean affine spaces are formalised in Mathlib as torsors under the additive group of an inner product space of any dimension. Most results of this page are in the files `Basic.lean` and
 `Projection.lean` (Joseph Myers and Manuel Candales) and `PerpBisector.lean` (Yury Kudryashov and Joseph Myers) of the folder `Mathlib/Geometry/Euclidean`, and in the folder `Mathlib/LinearAlgebra/AffineSpace`.
+That the norm of the difference of two points defines a metric is in the file `Mathlib/Analysis/Normed/Group/AddTorsor.lean` (Joseph Myers and Yury Kudryashov). The case of equality in the triangle inequality, and the theorem that isometric maps are affine, are in the file
+`Mathlib/Analysis/Convex/StrictConvexBetween.lean` (Joseph Myers).
 {prf:ref}`thm-congruent-families` was not found in Mathlib. Its linear form, for two families of vectors with the same inner products, is in Tau Ceti, in the file `Gram/Rigidity.lean` of the folder `TauCeti/Analysis/InnerProductSpace` (by the Tau Ceti contributors).

@@ -2504,6 +2504,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Affine.Simplex.Scalene",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Affine/Simplex.lean",
+  "kind": "def",
+  "line": 41,
+  "labels": [
+   "def:euclidean-triangle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Affine.Simplex.altitude",
   "source": "mathlib",
   "file": "Mathlib/Geometry/Euclidean/Altitude.lean",
@@ -2760,6 +2773,7 @@
   "line": 81,
   "labels": [
    "thm:euler-line",
+   "thm:feuerbach-sphere",
    "thm:monge-point"
   ],
   "sha256": null,
@@ -2859,12 +2873,26 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Affine.Simplex.point_vsub_centroid_eq_smul_vsub",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean",
+  "kind": "theorem",
+  "line": 346,
+  "labels": [
+   "thm:centroid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Affine.Simplex.smul_mongePoint_vsub_circumcenter_eq_sum_vsub",
   "source": "mathlib",
   "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
   "kind": "theorem",
   "line": 106,
   "labels": [
+   "thm:feuerbach-sphere",
    "thm:monge-point"
   ],
   "sha256": null,
@@ -2930,7 +2958,8 @@
   "kind": "theorem",
   "line": 546,
   "labels": [
-   "cor:circumradius"
+   "cor:circumradius",
+   "thm:inscribed-angles"
   ],
   "sha256": null,
   "group": 2,
@@ -3035,6 +3064,7 @@
   "kind": "theorem",
   "line": 386,
   "labels": [
+   "thm:euler-line",
    "thm:orthocentre"
   ],
   "sha256": null,
@@ -3140,6 +3170,19 @@
   "line": 52,
   "labels": [
    "def:euclidean-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.SSameSide.oangle_sign_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Oriented/Affine.lean",
+  "kind": "theorem",
+  "line": 889,
+  "labels": [
+   "thm:inscribed-angles"
   ],
   "sha256": null,
   "group": 2,
@@ -32896,6 +32939,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "EuclideanGeometry.Sphere.inner_vsub_center_midpoint_vsub",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Sphere/Basic.lean",
+  "kind": "theorem",
+  "line": 458,
+  "labels": [
+   "prop:line-and-sphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "EuclideanGeometry.Sphere.inter_orthRadius_eq_empty_of_radius_lt_dist",
   "source": "mathlib",
   "file": "Mathlib/Geometry/Euclidean/Sphere/OrthRadius.lean",
@@ -33105,6 +33161,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "EuclideanGeometry.Sphere.vadd_mem_inter_orthRadius_iff_norm_sq",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Sphere/OrthRadius.lean",
+  "kind": "lemma",
+  "line": 176,
+  "labels": [
+   "prop:line-and-sphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "EuclideanGeometry.angle",
   "source": "mathlib",
   "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean",
@@ -33131,11 +33200,11 @@
   "review": "Mathlib"
  },
  {
-  "decl": "EuclideanGeometry.angle_add_angle_eq_of_sbtw",
+  "decl": "EuclideanGeometry.angle_add_angle_eq_pi_of_angle_eq_pi",
   "source": "mathlib",
-  "file": "Mathlib/Geometry/Euclidean/Triangle.lean",
-  "kind": "lemma",
-  "line": 358,
+  "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean",
+  "kind": "theorem",
+  "line": 191,
   "labels": [
    "prop:angles-at-a-point"
   ],
@@ -33144,11 +33213,11 @@
   "review": "Mathlib"
  },
  {
-  "decl": "EuclideanGeometry.angle_add_angle_eq_pi_of_angle_eq_pi",
+  "decl": "EuclideanGeometry.angle_add_of_ne_of_ne",
   "source": "mathlib",
-  "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean",
-  "kind": "theorem",
-  "line": 191,
+  "file": "Mathlib/Geometry/Euclidean/Triangle.lean",
+  "kind": "lemma",
+  "line": 342,
   "labels": [
    "prop:angles-at-a-point"
   ],
@@ -33242,19 +33311,6 @@
   "line": 462,
   "labels": [
    "thm:isosceles-triangles"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
-  "decl": "EuclideanGeometry.angle_self_of_ne",
-  "source": "mathlib",
-  "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean",
-  "kind": "theorem",
-  "line": 157,
-  "labels": [
-   "prop:angles-at-a-point"
   ],
   "sha256": null,
   "group": 2,
@@ -33373,7 +33429,8 @@
   "kind": "theorem",
   "line": 95,
   "labels": [
-   "def:sphere-inversion"
+   "def:sphere-inversion",
+   "prop:sphere-inversion-distances"
   ],
   "sha256": null,
   "group": 2,
@@ -92974,8 +93031,7 @@
   "kind": "class",
   "line": 40,
   "labels": [
-   "def:euclidean-space",
-   "prop:euclidean-distance"
+   "def:euclidean-space"
   ],
   "sha256": null,
   "group": 2,
@@ -101197,6 +101253,19 @@
   "line": 486,
   "labels": [
    "prop:orthonormal-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrthonormalBasis.sum_repr_symm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "theorem",
+  "line": 490,
+  "labels": [
+   "prop:cartesian-coordinates"
   ],
   "sha256": null,
   "group": 2,
@@ -158731,6 +158800,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "metricSpaceOfNormedAddCommGroupOfAddTorsor",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Group/AddTorsor.lean",
+  "kind": "def",
+  "line": 220,
+  "labels": [
+   "prop:euclidean-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "metricSpacePi",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Basic.lean",
@@ -191092,6 +191174,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.norm_sub_eq_sqrt_three_mul_of_add_add_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/Triangle.lean",
+  "kind": "theorem",
+  "line": 44,
+  "labels": [
+   "thm:euler-line"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.norm_sub_lt_norm_sub_iff_inner_sub_neg",
   "source": "tauceti",
   "file": "TauCeti/Analysis/InnerProductSpace/HalfSpace.lean",
@@ -191099,6 +191194,19 @@
   "line": 210,
   "labels": [
    "prop:perpendicular-bisector"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.norm_sub_sq_add_norm_sub_sq_add_norm_sub_sq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/Triangle.lean",
+  "kind": "theorem",
+  "line": 35,
+  "labels": [
+   "thm:euler-line"
   ],
   "sha256": null,
   "group": 2,

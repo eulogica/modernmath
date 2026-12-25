@@ -5,9 +5,9 @@ description: "Angles between vectors and at a point, the laws of cosines and sin
 (sec-euclidean-triangles)=
 # Angles and triangles in Euclidean geometry
 
-The sides and the angles of a triangle determine each other: three sides, or two sides and the angle between them, or one side
-and two angles fix the triangle up to congruence, and the laws of cosines and sines compute the other sides and angles.
-The theorem of Pythagoras is the law of cosines for a right angle, and the three angles of a triangle always add up to two right angles, that is, to $\pi$.
+A triangle is determined up to congruence by its three sides, by two sides and the angle between them, or by one side and two
+angles whose position with respect to this side is known. The laws of cosines and sines compute the other sides and angles.
+The three angles alone determine a triangle only up to similarity. The theorem of Pythagoras is the law of cosines for a right angle, and the three angles of a triangle always add up to two right angles, that is, to $\pi$.
 
 For example, a triangle with sides of the lengths $3$, $4$, and $5$ has a right angle, because $3^2+4^2=5^2$
 ({prf:ref}`thm-pythagoras`). A triangle with sides of the lengths $7$, $8$, and $13$ has an obtuse angle $\gamma$ opposite the longest side, and
@@ -325,7 +325,8 @@ angle. They express the difference between the square on one side and the square
 sides as twice the area of a rectangle (Book II, Propositions 12 and 13, pp. 64–65 of
 {cite}`EuclidFitzpatrick2008`). The similarity of triangles is treated in Book VI, with the
 division of a right-angled triangle by its altitude into two triangles that are similar to it
-(Book VI, Propositions 4 to 6 and 8 of {cite}`EuclidFitzpatrick2008`).
+(Book VI, Propositions 4 to 6 and 8 of {cite}`EuclidFitzpatrick2008`). The law of sines is proved
+on this page by a computation with inner products. Its history is not treated here.
 
 In Petrunin's book the theorem of Pythagoras is proved by this division, and the author notes that
 the idea of the proof appears in Book X of the *Elements*. There the angles have a sign, and the
@@ -336,7 +337,7 @@ triangles, for which they use the law of cosines (Chapter I.1, nos. 1.10 to 1.12
 
 % formalisation-note
 
-The theorems of this page are formalised in Mathlib. Only in {prf:ref}`thm-right-triangles`(2) it is a hypothesis there that the foot $D$ lies strictly between $A$ and $B$. The definition of the angle is in the file `Basic.lean`, and angles at points and right-angled triangles are in the files `Affine.lean` (Joseph Myers and Manuel Candales) and `RightAngle.lean` (Joseph Myers and Daniel Liao),
-all in the folder `Mathlib/Geometry/Euclidean/Angle/Unoriented`. The triangle inequality for angles is in the file `TriangleInequality.lean` of the same folder (Ilmārs Cīrulis, Alex Meiburg, and Jovan Gerbscheid). The laws of cosines and sines, the sum of the angles, and isosceles triangles are in the file
+The theorems of this page are formalised in Mathlib. The version of {prf:ref}`thm-right-triangles`(2) there has the additional hypothesis that the foot $D$ lies strictly between $A$ and $B$. The angle between two vectors and the angle at a point are in the files `Basic.lean` and `Affine.lean` (both by Joseph Myers and Manuel Candales), and right-angled triangles are in the file `RightAngle.lean` (Joseph Myers and Daniel Liao),
+all in the folder `Mathlib/Geometry/Euclidean/Angle/Unoriented`. The file `TriangleInequality.lean` of the same folder (Ilmārs Cīrulis, Alex Meiburg, and Jovan Gerbscheid) contains the triangle inequality for angles. The laws of cosines and sines, the sum of the angles, and isosceles triangles are in the file
 `Triangle.lean` (Joseph Myers and Manuel Candales), and the criteria of congruence and similarity are in `Congruence.lean` (Jovan Gerbscheid and Chu Zheng) and `Similarity.lean` (Chu Zheng), all in the folder `Mathlib/Geometry/Euclidean`. In Mathlib the angle between a
 vector and the zero vector is defined as $\frac\pi2$.

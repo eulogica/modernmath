@@ -22,7 +22,7 @@ The pages on Euclidean geometry begin with the points, vectors, and distances of
 Angles are defined by the inner product, and the laws of cosines and sines, the sum of the angles, and
 the criteria of congruence and similarity describe the [triangles](#sec-euclidean-triangles). The page on [spheres and circles](#sec-euclidean-spheres) contains the circumscribed sphere of a simplex, tangents, the power of a point,
 and the inscribed angles of a circle. The [circumcentre, the centroid, and the orthocentre of a triangle](#sec-triangle-centres) lie on the Euler line, and
-the nine-point circle is a special case of a sphere of a simplex. The [inversions in spheres](#sec-inversion-ptolemy) map spheres and hyperplanes to spheres and hyperplanes, and give
+the nine-point circle is a special case of a sphere of a simplex. The [inversions in spheres](#sec-sphere-inversion-ptolemy-theorem) map spheres and hyperplanes to spheres and hyperplanes, and give
 Ptolemy's theorem.
 
 The pages on hyperbolic geometry begin with the [upper half-plane and the formula for
@@ -49,8 +49,9 @@ A Fuchsian group, that is, a discrete group of isometries of the plane that pres
 [Poincaré's polygon theorem](#sec-side-pairings) tells which polygons with a pairing of their sides
 are fundamental domains of a group, and gives a presentation of this group.
 
-The pages on Euclidean geometry rest on that of [inner product spaces and orthogonal projections](#sec-hilbert-spaces) in the area Functional analysis. The pages on hyperbolic geometry rest on the theory of [metric spaces](#sec-metric-spaces) and their
-[isometries](#sec-isometries) in the area General topology, and those on hyperbolic space also on that of
+The pages on Euclidean geometry rest on that of [inner product spaces and orthogonal projections](#sec-hilbert-spaces) in the area Functional analysis. The page on triangles also uses the [derivatives of functions of one variable](#sec-derivatives-one-variable), and the page on inversions uses the [derivatives of maps between
+normed spaces](#sec-frechet-derivative), both in the area Real functions. The pages on both geometries use the theory of [metric spaces](#sec-metric-spaces) and their
+[isometries](#sec-isometries) in the area General topology, and those on hyperbolic space rest also on that of
 [Riemannian metrics](#sec-riemannian-metrics-open-sets) in the area Differential geometry. Discrete groups of isometries of
 the hyperbolic plane are examples of the
 [properly discontinuous actions](#sec-properly-discontinuous-actions) in the area Topological groups, Lie groups. In

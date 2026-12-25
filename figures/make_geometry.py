@@ -175,8 +175,9 @@ def euler_line():
     fig.label(a, "A", 9, 14)
     fig.label(b, "B", -14, -10)
     fig.label(c, "C", 14, -10)
-    for x, s in ((o, "O"), (g, "G"), (n, "N"), (h, "H")):
+    for x, s in ((o, "O"), (g, "G"), (n, "N")):
         fig.label(x, s, 5, 16, ORANGE)
+    fig.label(h, "H", 15, 18, ORANGE)               # to the right of the altitude
     # the nine-point circle passes through the nine points
     assert all(abs(hypot(x[0] - n[0], x[1] - n[1]) - r / 2) < 1e-6 for x in mids + feet)
     return svg(660, 430, fig.body, "A triangle with its circumscribed circle and its three altitudes, the Euler line "

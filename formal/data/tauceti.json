@@ -15550,12 +15550,28 @@
    "start": 216,
    "kind": "lemma"
   },
+  "TauCeti.norm_sub_eq_sqrt_three_mul_of_add_add_eq_zero": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Triangle.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Triangle",
+   "line": 44,
+   "end": 52,
+   "start": 42,
+   "kind": "theorem"
+  },
   "TauCeti.norm_sub_lt_norm_sub_iff_inner_sub_neg": {
    "file": "TauCeti/Analysis/InnerProductSpace/HalfSpace.lean",
    "module": "TauCeti.Analysis.InnerProductSpace.HalfSpace",
    "line": 210,
    "end": 213,
    "start": 208,
+   "kind": "theorem"
+  },
+  "TauCeti.norm_sub_sq_add_norm_sub_sq_add_norm_sub_sq": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Triangle.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Triangle",
+   "line": 35,
+   "end": 40,
+   "start": 33,
    "kind": "theorem"
   },
   "TauCeti.norm_sub_taylorWithinEval_Icc_le": {

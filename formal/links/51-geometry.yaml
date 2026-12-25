@@ -1132,41 +1132,44 @@ def:euclidean-space:
       A Euclidean affine space is a metric space P with NormedAddTorsor V P for a real
       inner product space V. The points are not empty by the definition of a torsor.
       The metric is part of the data, and dist x y = ‖x -ᵥ y‖ is an axiom. P + v is
-      written v +ᵥ P, and Q - P is written Q -ᵥ P.
-    checked: 2026-12-25
+      written v +ᵥ P, and Q - P is written Q -ᵥ P. The dimension is Module.finrank ℝ V, and
+      in theorems on a plane the hypothesis is Fact (Module.finrank ℝ V = 2).
+    checked: 2026-12-26
 
 prop:euclidean-distance:
-  - decl: [NormedAddTorsor, dist_eq_norm_vsub, dist_vadd_cancel_left, real_inner_eq_norm_mul_self_add_norm_mul_self_sub_norm_sub_mul_self_div_two]
-    match: partial
+  - decl: [metricSpaceOfNormedAddCommGroupOfAddTorsor, dist_eq_norm_vsub, dist_vadd_cancel_left, real_inner_eq_norm_mul_self_add_norm_mul_self_sub_norm_sub_mul_self_div_two]
+    match: same
     note: >-
-      Item (1): the distance is a metric by the definition of NormedAddTorsor, so this is
-      not a theorem in Mathlib, and dist_vadd_cancel_left is the invariance under
-      translations. Item (2) is the last theorem, which is stated for two vectors x and y
-      and the vector x - y instead of three points.
-    checked: 2026-12-25
+      Item (1): the first declaration proves that ‖x -ᵥ y‖ is a metric on every torsor
+      under a normed group. In a NormedAddTorsor the metric is part of the data, and the
+      second theorem says that it is this one. The third theorem is the invariance under
+      translations. Item (2) is the last theorem for x = P -ᵥ O and y = Q -ᵥ O, whose
+      difference is P -ᵥ Q.
+    checked: 2026-12-26
 
 prop:cartesian-coordinates:
-  - decl: [OrthonormalBasis, stdOrthonormalBasis, OrthonormalBasis.repr_apply_apply, AffineIsometryEquiv.vaddConst]
+  - decl: [OrthonormalBasis, stdOrthonormalBasis, OrthonormalBasis.repr_apply_apply, OrthonormalBasis.sum_repr_symm, AffineIsometryEquiv.vaddConst]
     match: same
     note: >-
       The isometry of the page is the composition of two maps: the inverse of
       OrthonormalBasis.repr, a linear isometry of V onto EuclideanSpace ℝ ι whose
       coordinates are the inner products with the vectors of the basis, and
       AffineIsometryEquiv.vaddConst ℝ O, the isometry v ↦ v +ᵥ O of V onto the space of
-      points.
-    checked: 2026-12-25
+      points. By sum_repr_symm the first map takes x to the sum of the vectors x_i e_i.
+    checked: 2026-12-26
 
 def:euclidean-lines:
   - decl: [AffineSubspace, AffineSubspace.direction, AffineSubspace.SSameSide, AffineSubspace.SOppSide, affineSegment, Wbtw, Sbtw, midpoint, Collinear, AffineIndependent, affineIndependent_iff_linearIndependent_vsub]
     match: definition
     note: >-
-      In Mathlib the empty set is an affine subspace too. The lines are the affine
-      subspaces whose direction has dimension 1, and the line through a and b is
-      line[ℝ, a, b], the affine span of these points. Wbtw ℝ a p b says that p lies
-      between a and b, and Sbtw ℝ a p b that it lies strictly between them. The sides
-      SSameSide and SOppSide are defined for every affine subspace. The last theorem is
-      the condition on the differences by which the page defines affine independence.
-    checked: 2026-12-25
+      In Mathlib the empty set is an affine subspace too. The lines are the affine subspaces
+      whose direction has dimension 1, and the line through a and b is line[ℝ, a, b], the
+      affine span of these points. Wbtw ℝ a p b says that p lies between a and b, and Sbtw ℝ
+      a p b that it lies strictly between them. The sides SSameSide and SOppSide are defined
+      for every affine subspace. The last theorem is the condition on the differences by
+      which the page defines affine independence. Rays and hyperplanes have no definition of
+      their own in these files.
+    checked: 2026-12-26
 
 prop:affine-combinations:
   - decl: [Finset.affineCombination, Finset.affineCombination_eq_weightedVSubOfPoint_vadd_of_sum_eq_one, affineCombination_mem_affineSpan, eq_affineCombination_of_mem_affineSpan_of_fintype, affineSpan, affineSpan_le, affineIndependent_iff_eq_of_fintype_affineCombination_eq]
@@ -1314,14 +1317,14 @@ prop:angle-addition:
     checked: 2026-12-25
 
 prop:angles-at-a-point:
-  - decl: [EuclideanGeometry.angle_eq_pi_iff_sbtw, EuclideanGeometry.angle_eq_zero_iff_ne_and_wbtw, EuclideanGeometry.angle_add_angle_eq_pi_of_angle_eq_pi, EuclideanGeometry.angle_eq_angle_of_angle_eq_pi_of_angle_eq_pi, EuclideanGeometry.angle_add_angle_eq_of_sbtw, EuclideanGeometry.angle_self_of_ne]
+  - decl: [EuclideanGeometry.angle_eq_pi_iff_sbtw, EuclideanGeometry.angle_eq_zero_iff_ne_and_wbtw, EuclideanGeometry.angle_add_angle_eq_pi_of_angle_eq_pi, EuclideanGeometry.angle_eq_angle_of_angle_eq_pi_of_angle_eq_pi, EuclideanGeometry.angle_add_of_ne_of_ne]
     match: same
     note: >-
       The first two theorems are item (1), where Wbtw expresses that one of the points A and
       B lies between O and the other one. The next two are items (2) and (3), with the
-      hypotheses written as ∠ A O B = π. Item (4) is the fifth theorem if P is strictly
-      between A and B, and otherwise it is the last one, ∠ A O A = 0.
-    checked: 2026-12-25
+      hypotheses written as ∠ A O B = π. Item (4) is the last theorem, which does not need
+      the hypothesis P ≠ O.
+    checked: 2026-12-26
 
 thm:law-of-cosines:
   - decl: [EuclideanGeometry.law_cos, EuclideanGeometry.dist_sq_eq_dist_sq_add_dist_sq_sub_two_mul_dist_mul_dist_mul_cos_angle]
@@ -1341,13 +1344,14 @@ thm:pythagoras:
     checked: 2026-12-25
 
 def:euclidean-triangle:
-  - decl: [Affine.Triangle, Affine.Simplex.Equilateral, affineIndependent_iff_not_collinear]
+  - decl: [Affine.Triangle, Affine.Simplex.Equilateral, Affine.Simplex.Scalene, affineIndependent_iff_not_collinear]
     match: definition
     note: >-
       A triangle consists of three affinely independent points, which by the last theorem
-      means that they are not collinear. A definition of isosceles or right-angled
-      triangles was not found in Mathlib at this commit.
-    checked: 2026-12-25
+      means that they are not collinear. Scalene means that the lengths of all edges are
+      different, so a triangle is isosceles in the sense of the page if it is not Scalene. A
+      definition of right-angled triangles was not found in Mathlib at this commit.
+    checked: 2026-12-26
 
 thm:law-of-sines:
   - decl: [EuclideanGeometry.law_sin, EuclideanGeometry.sin_angle_div_dist_eq_sin_angle_div_dist]
@@ -1380,11 +1384,12 @@ thm:right-triangles:
     match: partial
     note: >-
       The first two theorems are the formulas for the cosine and the sine in item (1), and
-      the last two are the formulas of item (2). In them it is a hypothesis that the foot D
-      lies strictly between A and B. That this is always the case was not found in Mathlib
-      at this commit. The equation α + β = π/2 is the sum of the angles, see
-      Theorem~\ref{thm:angle-sum-triangle}.
-    checked: 2026-12-25
+      the last two are the formulas of item (2). The very last one gives the leg at the
+      vertex p₁, and the other leg follows by exchanging the points. In both it is a
+      hypothesis that the foot D lies strictly between A and B. That this is always the case
+      was not found in Mathlib at this commit. The equation α + β = π/2 is the sum of the
+      angles, see Theorem~\ref{thm:angle-sum-triangle}.
+    checked: 2026-12-26
 
 thm:triangle-congruence:
   - decl: [EuclideanGeometry.side_side_side, EuclideanGeometry.side_angle_side, EuclideanGeometry.angle_side_angle, EuclideanGeometry.angle_angle_side, EuclideanGeometry.angle_eq_of_congruent]
@@ -1411,21 +1416,24 @@ def:euclidean-sphere:
     match: definition
     note: >-
       A sphere is given by its centre and its radius, which may be any real number. Points
-      are called cospherical if they lie on a sphere, and concyclic if moreover they lie in
-      a plane.
-    checked: 2026-12-25
+      are called cospherical if they lie on a sphere, and concyclic if moreover they are
+      Coplanar, that is, their affine span has at most the dimension 2. A sphere of radius 0
+      is allowed there, so one point is concyclic too.
+    checked: 2026-12-26
 
 prop:line-and-sphere:
-  - decl: [EuclideanGeometry.Sphere.orthRadius, EuclideanGeometry.Sphere.ncard_inter_orthRadius_eq_two_of_dist_lt_radius, EuclideanGeometry.Sphere.inter_orthRadius_eq_singleton_of_dist_eq_radius, EuclideanGeometry.Sphere.inter_orthRadius_eq_empty_of_radius_lt_dist, EuclideanGeometry.Sphere.secondInter, EuclideanGeometry.Sphere.eq_or_eq_secondInter_of_mem_mk'_span_singleton_iff_mem, EuclideanGeometry.Sphere.secondInter_eq_self_iff, EuclideanGeometry.Sphere.dist_center_lt_radius_of_sbtw]
+  - decl: [EuclideanGeometry.Sphere.orthRadius, EuclideanGeometry.Sphere.vadd_mem_inter_orthRadius_iff_norm_sq, EuclideanGeometry.Sphere.ncard_inter_orthRadius_eq_two_of_dist_lt_radius, EuclideanGeometry.Sphere.inter_orthRadius_eq_singleton_of_dist_eq_radius, EuclideanGeometry.Sphere.inter_orthRadius_eq_empty_of_radius_lt_dist, EuclideanGeometry.Sphere.inner_vsub_center_midpoint_vsub, EuclideanGeometry.Sphere.secondInter, EuclideanGeometry.Sphere.eq_or_eq_secondInter_of_mem_mk'_span_singleton_iff_mem, EuclideanGeometry.Sphere.secondInter_eq_self_iff, EuclideanGeometry.Sphere.dist_center_lt_radius_of_sbtw]
     match: partial
     note: >-
-      Item (1) in a plane, for lines that do not pass through the centre: orthRadius F is the
-      set of the points P with P - F orthogonal to F - O, which is then the line whose
-      point nearest to O is F. The case of two points is stated only in dimension 2. In higher
-      dimensions, and for lines through the centre, item (1) was not found in Mathlib at
-      this commit. The next three declarations are item (2), and the last theorem is
-      item (3).
-    checked: 2026-12-25
+      Item (1): orthRadius F is the set of the points P with P - F orthogonal to F - O, so it
+      contains the line with the foot F. The first theorem says that F + v, with v orthogonal
+      to F - O, lies on the sphere if and only if ‖v‖² = r² - h². This and the theorems for
+      h = r and h > r hold in every dimension. That there are exactly two common points for
+      h < r is stated only in dimension 2, for lines that do not pass through the centre; for
+      the other lines it was not found in Mathlib at this commit, and it follows from the
+      first theorem. By inner_vsub_center_midpoint_vsub the midpoint of the two points is F.
+      The next three declarations are item (2), and the last theorem is item (3).
+    checked: 2026-12-26
 
 def:euclidean-simplex:
   - decl: [Affine.Simplex, Affine.Simplex.faceOpposite]
@@ -1460,8 +1468,10 @@ thm:tangents-to-spheres:
       other implication of item (1) was not found as a theorem in Mathlib at this commit; it
       follows from the theorems on the second common point, see
       Proposition~\ref{prop:line-and-sphere}. The next three theorems are item (2), and
-      the last one is item (3).
-    checked: 2026-12-25
+      the last one is item (3). There tangentsFrom is the set of the subspaces orthRadius P
+      for the points P of the sphere that contain the given point. In a plane these are the
+      tangent lines.
+    checked: 2026-12-26
 
 thm:thales:
   - decl: [EuclideanGeometry.Sphere.thales_theorem, EuclideanGeometry.Sphere.angle_eq_pi_div_two_iff_mem_sphere_of_isDiameter]
@@ -1485,10 +1495,12 @@ thm:power-of-a-point:
     note: >-
       The first two theorems are the equation d(P,A) d(P,B) = |p| of item (1), for two
       different points and for a tangent. The next two give item (2). The last theorem is
-      item (3) if P lies strictly between A and B and strictly between C and D. The equation
-      with the inner product, and item (3) for the other positions of P, were not found in
-      Mathlib at this commit.
-    checked: 2026-12-25
+      item (3) if P lies strictly between A and B and strictly between C and D. Its
+      hypothesis that A, P, and C are not collinear says that the two lines are different,
+      and its conclusion is Cospherical; the points lie in the plane of the two lines. The
+      equation with the inner product, and item (3) for the other positions of P, were not
+      found in Mathlib at this commit.
+    checked: 2026-12-26
 
 prop:radical-hyperplane:
   - decl: [EuclideanGeometry.eq_of_mem_sphere_of_mem_sphere_of_finrank_eq_two, EuclideanGeometry.inner_vsub_vsub_of_mem_sphere_of_mem_sphere]
@@ -1512,15 +1524,17 @@ lem:locus-of-equal-angles:
     checked: 2026-12-25
 
 thm:inscribed-angles:
-  - decl: [EuclideanGeometry.Sphere.dist_div_sin_oangle_eq_two_mul_radius, EuclideanGeometry.Cospherical.two_zsmul_oangle_eq, EuclideanGeometry.cospherical_of_two_zsmul_oangle_eq_of_not_collinear, EuclideanGeometry.Sphere.angle_center_eq_two_mul_angle_of_two_mul_angle_le_pi, EuclideanGeometry.Sphere.angle_center_eq_two_pi_sub_two_mul_angle_of_pi_le_two_mul_angle]
+  - decl: [EuclideanGeometry.Sphere.dist_div_sin_oangle_eq_two_mul_radius, Affine.Triangle.dist_div_sin_angle_eq_two_mul_circumradius, EuclideanGeometry.Cospherical.two_zsmul_oangle_eq, EuclideanGeometry.cospherical_of_two_zsmul_oangle_eq_of_not_collinear, AffineSubspace.SSameSide.oangle_sign_eq, EuclideanGeometry.Sphere.angle_center_eq_two_mul_angle_of_two_mul_angle_le_pi, EuclideanGeometry.Sphere.angle_center_eq_two_pi_sub_two_mul_angle_of_pi_le_two_mul_angle]
     match: partial
     note: >-
-      The first three theorems are items (1) and (2) for oriented angles in an oriented
-      plane. The equation of item (2) then says that twice the angles at P and Q are equal
-      modulo 2π, which covers both sides of the chord. The two cases with angles without a
-      sign were not found in Mathlib at this commit. The last two theorems are
-      item (3).
-    checked: 2026-12-25
+      The first theorem is item (1) for oriented angles in an oriented plane, and the second
+      one is item (1) for angles without a sign, see Corollary~\ref{cor:circumradius}. The
+      next two theorems are item (2) for oriented angles: twice the angles at P and Q are
+      equal modulo 2π, which covers both sides of the chord. The two cases of item (2) with
+      angles without a sign were not found in Mathlib at this commit; the theorem
+      SSameSide.oangle_sign_eq says that the two oriented angles have the same sign if P and
+      Q lie on the same side. The last two theorems are item (3), for angles without a sign.
+    checked: 2026-12-26
 
 cor:circumradius:
   - decl: Affine.Triangle.dist_div_sin_angle_eq_two_mul_circumradius
@@ -1540,14 +1554,15 @@ thm:tangent-chord-angle:
     checked: 2026-12-25
 
 thm:centroid:
-  - decl: [Affine.Simplex.centroid, Affine.Simplex.faceOppositeCentroid, Affine.Simplex.centroid_mem_median, Affine.Simplex.dist_point_centroid, Affine.Simplex.eq_centroid_of_forall_mem_median, EuclideanGeometry.dist_affineCombination_const_sq]
+  - decl: [Affine.Simplex.centroid, Affine.Simplex.faceOppositeCentroid, Affine.Simplex.centroid_mem_median, Affine.Simplex.point_vsub_centroid_eq_smul_vsub, Affine.Simplex.dist_point_centroid, Affine.Simplex.eq_centroid_of_forall_mem_median, EuclideanGeometry.dist_affineCombination_const_sq]
     match: partial
     note: >-
       The theorems on medians are item (1). In Mathlib a median is the whole line through
-      the vertex and the centroid of the opposite facet. The equation of item (2) follows
-      from the last theorem, applied to P and to G with the weights 1/(n+1). It was not
-      found in this form in Mathlib at this commit.
-    checked: 2026-12-25
+      the vertex and the centroid of the opposite facet. The theorem
+      point_vsub_centroid_eq_smul_vsub, A_i - G = n (G - G_i), shows that G lies on the
+      segment. The equation of item (2) follows from the last theorem, applied to P and to G
+      with the weights 1/(n+1). It was not found in this form in Mathlib at this commit.
+    checked: 2026-12-26
 
 thm:monge-point:
   - decl: [Affine.Simplex.mongePoint, Affine.Simplex.inner_mongePoint_vsub_face_centroid_vsub, Affine.Simplex.mongePoint_mem_affineSpan, Affine.Simplex.mongePoint_mem_mongePlane, Affine.Simplex.eq_mongePoint_of_forall_mem_mongePlane, Affine.Simplex.smul_mongePoint_vsub_circumcenter_eq_sum_vsub, Affine.Simplex.mongePoint_eq_smul_vsub_vadd_circumcenter]
@@ -1570,22 +1585,35 @@ thm:orthocentre:
     checked: 2026-12-25
 
 thm:euler-line:
-  - decl: [Affine.Triangle.orthocenter_eq_smul_vsub_vadd_circumcenter, Affine.Simplex.mongePoint_eq_smul_vsub_vadd_circumcenter]
+  - decl: [Affine.Triangle.orthocenter_eq_smul_vsub_vadd_circumcenter, Affine.Simplex.mongePoint_eq_smul_vsub_vadd_circumcenter, Affine.Triangle.orthocenter_vsub_circumcenter_eq_sum_vsub]
     match: partial
     note: >-
-      The equation H = O + 3(G - O), which is equivalent to the one of item (1), and its
-      generalisation to the Monge point of a simplex. Items (2) and (3) were not found in
-      Mathlib at this commit.
-    checked: 2026-12-25
+      The equation H = O + 3(G - O), which is equivalent to the one of item (1), its
+      generalisation to the Monge point of a simplex, and the formula for H - O as a sum.
+      Items (2) and (3) were not found in Mathlib at this commit.
+    checked: 2026-12-26
+  - decl: [TauCeti.norm_sub_sq_add_norm_sub_sq_add_norm_sub_sq, TauCeti.norm_sub_eq_sqrt_three_mul_of_add_add_eq_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      For three vectors a, b, c, here the ones from O to the vertices, whose sum is H - O.
+      The first theorem is then the equation of item (2). The second one says that a
+      triangle with O = G is equilateral with sides of the length √3 R, which is one
+      direction of item (3). The other direction, that O = G in an equilateral triangle,
+      was not found in Tau Ceti at this commit.
+    checked: 2026-12-26
 
 prop:orthocentric-systems:
   - decl: [EuclideanGeometry.OrthocentricSystem, Affine.Triangle.orthocenter_replace_orthocenter_eq_point, EuclideanGeometry.OrthocentricSystem.affineIndependent, EuclideanGeometry.OrthocentricSystem.exists_circumradius_eq]
     match: partial
     note: >-
-      Item (2) and the claim on the four triangles, under the hypothesis that the
-      orthocentre is not one of the vertices. Item (1), which says that this means that the
+      An orthocentric system consists of the vertices of a triangle and its orthocentre, if
+      this is not one of the vertices. The first theorem says for a triangle with the
+      vertices A, B, and H that its orthocentre is C. That these three points are not
+      collinear is the second theorem, and the last one says that the four triangles have
+      the same circumradius. Item (1), which says that the hypothesis means that the
       triangle has no right angle, was not found in Mathlib at this commit.
-    checked: 2026-12-25
+    checked: 2026-12-26
 
 prop:reflected-orthocentre:
   - decl: Affine.Triangle.dist_circumcenter_reflection_orthocenter
@@ -1596,24 +1624,25 @@ prop:reflected-orthocentre:
     checked: 2026-12-25
 
 thm:feuerbach-sphere:
-  - decl: [Affine.Simplex.ninePointCircle, Affine.Simplex.ninePointCircle_center, Affine.Simplex.ninePointCircle_radius, Affine.Simplex.eulerPoint, Affine.Simplex.faceOppositeCentroid_mem_ninePointCircle, Affine.Simplex.isDiameter_ninePointCircle, Affine.Simplex.eulerPoint_mem_ninePointCircle, Affine.Simplex.orthogonalProjectionSpan_eulerPoint_mem_ninePointCircle]
+  - decl: [Affine.Simplex.ninePointCircle, Affine.Simplex.ninePointCircle_center, Affine.Simplex.ninePointCircle_radius, Affine.Simplex.eulerPoint, Affine.Simplex.faceOppositeCentroid_mem_ninePointCircle, Affine.Simplex.isDiameter_ninePointCircle, Affine.Simplex.eulerPoint_mem_ninePointCircle, Affine.Simplex.orthogonalProjectionSpan_eulerPoint_mem_ninePointCircle, Affine.Simplex.smul_mongePoint_vsub_circumcenter_eq_sum_vsub, Affine.Simplex.mongePoint_eq_smul_vsub_vadd_circumcenter]
     match: same
     note: >-
       The sphere is called the nine-point circle of the simplex in Mathlib, for simplices of
       all dimensions, and it is a sphere of the whole space. Its centre is defined by the
-      second formula of the page. The other two formulas are equivalent to it by
-      Theorem~\ref{thm:monge-point}. The points E_i are called Euler points.
-    checked: 2026-12-25
+      second formula of the page. The other two formulas are equivalent to it by the last
+      two theorems, see Theorem~\ref{thm:monge-point}. The points E_i are called Euler
+      points.
+    checked: 2026-12-26
 
 cor:nine-point-circle:
   - decl: [Affine.Simplex.ninePointCircle, Affine.Simplex.faceOppositeCentroid_mem_ninePointCircle, Affine.Triangle.altitudeFoot_mem_ninePointCircle, Affine.Triangle.eulerPoint_eq_midpoint, Affine.Simplex.eulerPoint_mem_ninePointCircle, Affine.Triangle.orthocenter_eq_smul_vsub_vadd_circumcenter]
     match: same
     note: >-
-      The first theorem says that the midpoints of the sides lie on the circle, where
-      a midpoint is the centroid of the two vertices. The next three are the claims on the
-      feet of the altitudes and on the midpoints of H and the vertices. The centre is
-      O + (3/2)(G - O) by definition, and by the last theorem it is the midpoint of O and H.
-    checked: 2026-12-25
+      The second declaration says that the midpoints of the sides lie on the circle, where a
+      midpoint is the centroid of the two vertices. The next three are the claims on the
+      feet of the altitudes and on the midpoints of H and the vertices. The centre is O +
+      (3/2)(G - O) by definition, and by the last theorem it is the midpoint of O and H.
+    checked: 2026-12-26
 
 def:sphere-inversion:
   - decl: [EuclideanGeometry.inversion, EuclideanGeometry.dist_inversion_center]
@@ -1625,13 +1654,14 @@ def:sphere-inversion:
     checked: 2026-12-25
 
 prop:sphere-inversion-distances:
-  - decl: [EuclideanGeometry.inversion_inversion, EuclideanGeometry.inversion_of_mem_sphere, EuclideanGeometry.dist_inversion_inversion]
+  - decl: [EuclideanGeometry.inversion_inversion, EuclideanGeometry.inversion_of_mem_sphere, EuclideanGeometry.dist_inversion_center, EuclideanGeometry.dist_inversion_inversion]
     match: partial
     note: >-
       The first two theorems are item (1), except for the claim that the points of the
       sphere are the only fixed points different from the centre, which was not found in
-      Mathlib at this commit. The last theorem is item (2).
-    checked: 2026-12-25
+      Mathlib at this commit. It follows from the third theorem, d(ι(P), O) = r²/d(P, O).
+      The last theorem is item (2).
+    checked: 2026-12-26
 
 thm:inversion-of-spheres:
   - decl: [EuclideanGeometry.image_inversion_affineSubspace_of_mem, EuclideanGeometry.image_inversion_perpBisector, EuclideanGeometry.image_inversion_sphere_dist_center]

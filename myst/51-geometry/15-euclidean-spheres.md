@@ -7,7 +7,7 @@ description: "Spheres and circles: the circumscribed sphere of a simplex, tangen
 
 A sphere consists of the points at a fixed distance from a centre, and in a plane it is called a circle. This page treats
 the lines that meet or touch a sphere, the sphere through the vertices of a simplex, and the angles in a circle. The main result on angles is that a chord of a circle is seen under the
-same angle from all points of the circle on one side of the chord, and that this angle is half the angle at the centre or half of what is missing there to $2\pi$.
+same angle from all points of the circle on one side of the chord. This angle is half the angle at the centre if it is not obtuse. If it is obtuse, twice this angle and the angle at the centre add up to $2\pi$.
 
 For example, the point $P=(13,0)$ has the distance $13$ from the centre of the circle $x^2+y^2=25$. The tangents from $P$ to this circle have the length
 $\sqrt{13^2-5^2}=12$ ({prf:ref}`thm-tangents-to-spheres`), and every line through $P$ that meets the circle in two points $A$ and $B$ satisfies $d(P,A)\,d(P,B)=144$
@@ -176,7 +176,7 @@ by {prf:ref}`prop-foot-of-perpendicular`(2). Since $A-P$ and $B-P$ are multiples
 By (1), applied in this plane, both $\langle C-P,D'-P\rangle$ and $\langle A-P,B-P\rangle$ are the power of $P$ with respect to $K$. So $\langle C-P,D'-P\rangle=\langle C-P,D-P\rangle$. Since $D$ and $D'$ lie on the line $P+\mathbb{R}(C-P)$ and $C\ne P$, we get $D=D'\in K$.
 :::
 
-The condition in (3) says that $d(P,A)\,d(P,B)=d(P,C)\,d(P,D)$, and that $P$ lies either between $A$ and $B$ and between $C$ and $D$, or neither between $A$ and $B$ nor between $C$ and $D$.
+The condition in (3) says that $d(P,A)\,d(P,B)=d(P,C)\,d(P,D)$, and that $P$ lies either between $A$ and $B$ and between $C$ and $D$, or neither between $A$ and $B$ nor between $C$ and $D$. Panel (b) of {numref}`fig-inscribed-angles` shows (1) and (2) for a point outside a circle.
 
 :::{prf:proposition} Two spheres
 :label: prop-radical-hyperplane
@@ -205,7 +205,7 @@ In a Euclidean plane the radical hyperplane is a line, the *radical axis* of the
 :alt: Left: a circle with a chord; the angles over the chord at two points of one arc are equal, the angle at the centre is twice as large, and the angle at a point of the other arc is supplementary. Right: a tangent and a line that meets the circle in two points, both from a point outside
 :width: 100%
 
-(a) The angles of {prf:ref}`thm-inscribed-angles` over the chord $[A,B]$, for $\theta<\frac\pi2$. (b) The tangent $PT$ and a line through $P$ that meets the circle in $A$ and $B$, as in {prf:ref}`thm-power-of-a-point`: here $d(P,T)^2=d(P,A)\,d(P,B)=d(O,P)^2-d(O,T)^2$.
+(a) The angles of {prf:ref}`thm-inscribed-angles` over the chord $[A,B]$, where $\theta=\angle APB<\frac\pi2$. The points $P$ and $P'$ lie on the same side of the chord, and $Q$ lies on the other side. (b) The tangent $PT$ and a line through $P$ that meets the circle in $A$ and $B$, as in {prf:ref}`thm-power-of-a-point`: here $d(P,T)^2=d(P,A)\,d(P,B)=d(O,P)^2-d(O,T)^2$.
 :::
 
 :::{prf:lemma} Points that see a segment under a given angle
@@ -283,14 +283,14 @@ $\cos\angle TAB=\frac h{\sqrt{h^2+a^2}}=\frac hr=\cos\theta$. Hence $\angle TAB=
 Book III of Euclid's *Elements* is about circles. It contains the theorem that two circles have at
 most two common points (Book III, Proposition 10, p. 80 of {cite}`EuclidFitzpatrick2008`), and the
 theorems on tangents: the line that is perpendicular to a diameter at its end touches the circle,
-a tangent can be drawn from every point, and the radius to the point of contact is perpendicular
-to the tangent (Book III, Propositions 16 to 18, pp. 86–89 of {cite}`EuclidFitzpatrick2008`). They
-are followed by the theorems on angles. The angle at the centre is double the angle at the
-circumference over the same arc, angles in the same segment are equal, and opposite angles of a
-quadrilateral in a circle add up to two right angles (Book III, Propositions 20 to 22, pp. 90–92
-of {cite}`EuclidFitzpatrick2008`). The angle in a semicircle is right, and the angle between a
-tangent and a chord is the angle in the opposite segment (Book III, Propositions 31 and 32, pp.
-98–100 of {cite}`EuclidFitzpatrick2008`).
+from every point outside the circle a tangent can be drawn, and the radius to the point of contact
+is perpendicular to the tangent (Book III, Propositions 16 to 18, pp. 86–89 of
+{cite}`EuclidFitzpatrick2008`). They are followed by the theorems on angles. The angle at the
+centre is double the angle at the circumference over the same arc, angles in the same segment are
+equal, and opposite angles of a quadrilateral in a circle add up to two right angles (Book III,
+Propositions 20 to 22, pp. 90–92 of {cite}`EuclidFitzpatrick2008`). The angle in a semicircle is
+right, and the angle between a tangent and a chord is the angle in the opposite segment (Book III,
+Propositions 31 and 32, pp. 98–100 of {cite}`EuclidFitzpatrick2008`).
 
 The last three propositions of Book III are the theorem on the power of a point, for a point
 inside and for a point outside the circle, and the converse on tangents. They are stated as
@@ -308,6 +308,6 @@ theorem is a corollary (Corollary 9.8 of {cite}`Petrunin2025`).
 
 % formalisation-note
 
-Spheres, tangents, and powers of points are formalised in Mathlib for Euclidean affine spaces of any dimension, in the files `Basic.lean`, `SecondInter.lean`, and `Tangent.lean` (Joseph Myers) and `Power.lean` (Manuel Candales, Benjamin Davidson, and Li Jiale) of the folder
-`Mathlib/Geometry/Euclidean/Sphere`. Thales' theorem and the angles in a circle are in the file `Angle/Sphere.lean`, and the circumscribed sphere is in the file `Circumcenter.lean` of the folder `Mathlib/Geometry/Euclidean` (both by Joseph Myers). The theorems on inscribed angles and on the angle between a tangent and a chord are formalised there with oriented angles, for which
-one equation modulo $2\pi$ replaces the cases of this page. The radical hyperplane of two spheres was not found in Mathlib.
+Spheres, tangents, and powers of points are formalised in Mathlib for Euclidean affine spaces of any dimension, in the files `Basic.lean`, `OrthRadius.lean`, `SecondInter.lean`, and `Tangent.lean` (Joseph Myers) and `Power.lean` (Manuel Candales, Benjamin Davidson, and Li Jiale) of the folder
+`Mathlib/Geometry/Euclidean/Sphere`. Thales' theorem and the angles in a circle are in the file `Angle/Sphere.lean`, and the file `Circumcenter.lean` contains the circumscribed sphere. Both belong to the folder `Mathlib/Geometry/Euclidean` and are by Joseph Myers. The theorems on inscribed angles and on the angle between a tangent and a chord are formalised there with oriented angles, for which
+one equation modulo $2\pi$ replaces the cases of this page. The comparison with the angle at the centre and the formula for the length of a chord are also there for angles without a sign. The radical hyperplane of two spheres was not found in Mathlib.

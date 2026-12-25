@@ -646,6 +646,14 @@
    "start": 39,
    "kind": "lemma"
   },
+  "Affine.Simplex.Scalene": {
+   "file": "Mathlib/Analysis/Normed/Affine/Simplex.lean",
+   "module": "Mathlib.Analysis.Normed.Affine.Simplex",
+   "line": 41,
+   "end": 43,
+   "start": 40,
+   "kind": "def"
+  },
   "Affine.Simplex.altitude": {
    "file": "Mathlib/Geometry/Euclidean/Altitude.lean",
    "module": "Mathlib.Geometry.Euclidean.Altitude",
@@ -862,6 +870,21 @@
    "start": 392,
    "kind": "theorem"
   },
+  "Affine.Simplex.point_vsub_centroid_eq_smul_vsub": {
+   "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean",
+   "module": "Mathlib.LinearAlgebra.AffineSpace.Simplex.Centroid",
+   "line": 346,
+   "end": 359,
+   "start": 344,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q2226625",
+     "Commandino's theorem"
+    ]
+   ]
+  },
   "Affine.Simplex.smul_mongePoint_vsub_circumcenter_eq_sum_vsub": {
    "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
    "module": "Mathlib.Geometry.Euclidean.MongePoint",
@@ -1037,6 +1060,14 @@
    "end": 53,
    "start": 51,
    "kind": "def"
+  },
+  "AffineSubspace.SSameSide.oangle_sign_eq": {
+   "file": "Mathlib/Geometry/Euclidean/Angle/Oriented/Affine.lean",
+   "module": "Mathlib.Geometry.Euclidean.Angle.Oriented.Affine",
+   "line": 889,
+   "end": 915,
+   "start": 887,
+   "kind": "theorem"
   },
   "AffineSubspace.direction": {
    "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
@@ -19671,6 +19702,14 @@
    "start": 92,
    "kind": "theorem"
   },
+  "EuclideanGeometry.Sphere.inner_vsub_center_midpoint_vsub": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/Basic.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.Basic",
+   "line": 458,
+   "end": 463,
+   "start": 456,
+   "kind": "theorem"
+  },
   "EuclideanGeometry.Sphere.inter_orthRadius_eq_empty_of_radius_lt_dist": {
    "file": "Mathlib/Geometry/Euclidean/Sphere/OrthRadius.lean",
    "module": "Mathlib.Geometry.Euclidean.Sphere.OrthRadius",
@@ -19806,6 +19845,14 @@
    "start": 306,
    "kind": "theorem"
   },
+  "EuclideanGeometry.Sphere.vadd_mem_inter_orthRadius_iff_norm_sq": {
+   "file": "Mathlib/Geometry/Euclidean/Sphere/OrthRadius.lean",
+   "module": "Mathlib.Geometry.Euclidean.Sphere.OrthRadius",
+   "line": 176,
+   "end": 180,
+   "start": 176,
+   "kind": "lemma"
+  },
   "EuclideanGeometry.angle": {
    "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean",
    "module": "Mathlib.Geometry.Euclidean.Angle.Unoriented.Affine",
@@ -19829,14 +19876,6 @@
     ]
    ]
   },
-  "EuclideanGeometry.angle_add_angle_eq_of_sbtw": {
-   "file": "Mathlib/Geometry/Euclidean/Triangle.lean",
-   "module": "Mathlib.Geometry.Euclidean.Triangle",
-   "line": 358,
-   "end": 364,
-   "start": 356,
-   "kind": "lemma"
-  },
   "EuclideanGeometry.angle_add_angle_eq_pi_of_angle_eq_pi": {
    "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean",
    "module": "Mathlib.Geometry.Euclidean.Angle.Unoriented.Affine",
@@ -19844,6 +19883,14 @@
    "end": 196,
    "start": 190,
    "kind": "theorem"
+  },
+  "EuclideanGeometry.angle_add_of_ne_of_ne": {
+   "file": "Mathlib/Geometry/Euclidean/Triangle.lean",
+   "module": "Mathlib.Geometry.Euclidean.Triangle",
+   "line": 342,
+   "end": 354,
+   "start": 340,
+   "kind": "lemma"
   },
   "EuclideanGeometry.angle_angle_side": {
    "file": "Mathlib/Geometry/Euclidean/Congruence.lean",
@@ -19913,14 +19960,6 @@
    "line": 462,
    "end": 478,
    "start": 462,
-   "kind": "theorem"
-  },
-  "EuclideanGeometry.angle_self_of_ne": {
-   "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean",
-   "module": "Mathlib.Geometry.Euclidean.Angle.Unoriented.Affine",
-   "line": 157,
-   "end": 157,
-   "start": 156,
    "kind": "theorem"
   },
   "EuclideanGeometry.angle_side_angle": {
@@ -62284,6 +62323,14 @@
    "start": 486,
    "kind": "theorem"
   },
+  "OrthonormalBasis.sum_repr_symm": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 490,
+   "end": 491,
+   "start": 490,
+   "kind": "theorem"
+  },
   "OrthonormalBasis.sum_sq_norm_inner_right": {
    "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
@@ -97991,6 +98038,14 @@
    "line": 574,
    "end": 575,
    "start": 571,
+   "kind": "def"
+  },
+  "metricSpaceOfNormedAddCommGroupOfAddTorsor": {
+   "file": "Mathlib/Analysis/Normed/Group/AddTorsor.lean",
+   "module": "Mathlib.Analysis.Normed.Group.AddTorsor",
+   "line": 220,
+   "end": 228,
+   "start": 217,
    "kind": "def"
   },
   "metricSpacePi": {

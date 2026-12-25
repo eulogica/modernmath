@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 12567 | 2170 | 0 | 14737 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 12573 | 2172 | 0 | 14745 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -210,6 +210,7 @@ group.
 | `Affine.Simplex` | Mathlib | structure | `Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean`, line 47 | `def:euclidean-simplex` | Mathlib |  |
 | `Affine.Simplex.Equilateral` | Mathlib | def | `Mathlib/Analysis/Normed/Affine/Simplex.lean`, line 85 | `def:euclidean-triangle` | Mathlib |  |
 | `Affine.Simplex.Equilateral.angle_eq_pi_div_three` | Mathlib | lemma | `Mathlib/Geometry/Euclidean/Simplex.lean`, line 39 | `thm:isosceles-triangles` | Mathlib |  |
+| `Affine.Simplex.Scalene` | Mathlib | def | `Mathlib/Analysis/Normed/Affine/Simplex.lean`, line 41 | `def:euclidean-triangle` | Mathlib |  |
 | `Affine.Simplex.altitude` | Mathlib | def | `Mathlib/Geometry/Euclidean/Altitude.lean`, line 50 | `thm:orthocentre` | Mathlib |  |
 | `Affine.Simplex.centroid` | Mathlib | abbrev | `Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean`, line 59 | `thm:centroid` | Mathlib |  |
 | `Affine.Simplex.centroid_mem_median` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean`, line 460 | `thm:centroid` | Mathlib |  |
@@ -229,7 +230,7 @@ group.
 | `Affine.Simplex.inner_mongePoint_vsub_face_centroid_vsub` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/MongePoint.lean`, line 226 | `thm:monge-point` | Mathlib |  |
 | `Affine.Simplex.isDiameter_ninePointCircle` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/NinePointCircle.lean`, line 208 | `thm:feuerbach-sphere` | Mathlib |  |
 | `Affine.Simplex.mongePoint` | Mathlib | def | `Mathlib/Geometry/Euclidean/MongePoint.lean`, line 74 | `thm:monge-point` | Mathlib |  |
-| `Affine.Simplex.mongePoint_eq_smul_vsub_vadd_circumcenter` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/MongePoint.lean`, line 81 | `thm:euler-line`, `thm:monge-point` | Mathlib |  |
+| `Affine.Simplex.mongePoint_eq_smul_vsub_vadd_circumcenter` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/MongePoint.lean`, line 81 | `thm:euler-line`, `thm:feuerbach-sphere`, `thm:monge-point` | Mathlib |  |
 | `Affine.Simplex.mongePoint_mem_affineSpan` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/MongePoint.lean`, line 119 | `thm:monge-point` | Mathlib |  |
 | `Affine.Simplex.mongePoint_mem_mongePlane` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/MongePoint.lean`, line 304 | `thm:monge-point` | Mathlib |  |
 | `Affine.Simplex.ninePointCircle` | Mathlib | def | `Mathlib/Geometry/Euclidean/NinePointCircle.lean`, line 54 | `cor:nine-point-circle`, `thm:feuerbach-sphere` | Mathlib |  |
@@ -237,12 +238,13 @@ group.
 | `Affine.Simplex.ninePointCircle_radius` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/NinePointCircle.lean`, line 76 | `thm:feuerbach-sphere` | Mathlib |  |
 | `Affine.Simplex.orthogonalProjectionSpan_eulerPoint_mem_ninePointCircle` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/NinePointCircle.lean`, line 218 | `thm:feuerbach-sphere` | Mathlib |  |
 | `Affine.Simplex.orthogonalProjection_eq_circumcenter_of_dist_eq` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Circumcenter.lean`, line 395 | `thm:circumsphere` | Mathlib |  |
-| `Affine.Simplex.smul_mongePoint_vsub_circumcenter_eq_sum_vsub` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/MongePoint.lean`, line 106 | `thm:monge-point` | Mathlib |  |
+| `Affine.Simplex.point_vsub_centroid_eq_smul_vsub` | Mathlib | theorem | `Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean`, line 346 | `thm:centroid` | Mathlib |  |
+| `Affine.Simplex.smul_mongePoint_vsub_circumcenter_eq_sum_vsub` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/MongePoint.lean`, line 106 | `thm:feuerbach-sphere`, `thm:monge-point` | Mathlib |  |
 | `Affine.Triangle` | Mathlib | abbrev | `Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean`, line 52 | `def:euclidean-triangle` | Mathlib |  |
 | `Affine.Triangle.altitudeFoot_mem_ninePointCircle` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/NinePointCircle.lean`, line 234 | `cor:nine-point-circle` | Mathlib |  |
 | `Affine.Triangle.circumsphere_eq_of_dist_of_oangle` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Angle/Sphere.lean`, line 477 | `lem:locus-of-equal-angles` | Mathlib |  |
 | `Affine.Triangle.dist_circumcenter_reflection_orthocenter` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/MongePoint.lean`, line 467 | `prop:reflected-orthocentre` | Mathlib |  |
-| `Affine.Triangle.dist_div_sin_angle_eq_two_mul_circumradius` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Angle/Sphere.lean`, line 546 | `cor:circumradius` | Mathlib |  |
+| `Affine.Triangle.dist_div_sin_angle_eq_two_mul_circumradius` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Angle/Sphere.lean`, line 546 | `cor:circumradius`, `thm:inscribed-angles` | Mathlib |  |
 | `Affine.Triangle.eq_orthocenter_of_forall_mem_altitude` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/MongePoint.lean`, line 421 | `thm:orthocentre` | Mathlib |  |
 | `Affine.Triangle.eulerPoint_eq_midpoint` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/NinePointCircle.lean`, line 228 | `cor:nine-point-circle` | Mathlib |  |
 | `Affine.Triangle.mem_circumsphere_of_two_zsmul_oangle_eq` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Angle/Sphere.lean`, line 502 | `lem:locus-of-equal-angles` | Mathlib |  |
@@ -250,7 +252,7 @@ group.
 | `Affine.Triangle.orthocenter_eq_smul_vsub_vadd_circumcenter` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/MongePoint.lean`, line 378 | `cor:nine-point-circle`, `thm:euler-line` | Mathlib |  |
 | `Affine.Triangle.orthocenter_mem_altitude` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/MongePoint.lean`, line 412 | `thm:orthocentre` | Mathlib |  |
 | `Affine.Triangle.orthocenter_replace_orthocenter_eq_point` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/MongePoint.lean`, line 540 | `prop:orthocentric-systems` | Mathlib |  |
-| `Affine.Triangle.orthocenter_vsub_circumcenter_eq_sum_vsub` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/MongePoint.lean`, line 386 | `thm:orthocentre` | Mathlib |  |
+| `Affine.Triangle.orthocenter_vsub_circumcenter_eq_sum_vsub` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/MongePoint.lean`, line 386 | `thm:euler-line`, `thm:orthocentre` | Mathlib |  |
 | `AffineIndependent` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/Independent.lean`, line 49 | `def:euclidean-lines` | Mathlib |  |
 | `AffineIndependent.existsUnique_dist_eq` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Circumcenter.lean`, line 131 | `thm:circumsphere` | Mathlib |  |
 | `AffineIsometry.angle_map` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean`, line 57 | `prop:euclidean-angle-properties` | Mathlib |  |
@@ -259,6 +261,7 @@ group.
 | `AffineSubspace` | Mathlib | structure | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean`, line 153 | `def:euclidean-lines` | Mathlib |  |
 | `AffineSubspace.SOppSide` | Mathlib | def | `Mathlib/Analysis/Convex/Side.lean`, line 60 | `def:euclidean-lines` | Mathlib |  |
 | `AffineSubspace.SSameSide` | Mathlib | def | `Mathlib/Analysis/Convex/Side.lean`, line 52 | `def:euclidean-lines` | Mathlib |  |
+| `AffineSubspace.SSameSide.oangle_sign_eq` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Angle/Oriented/Affine.lean`, line 889 | `thm:inscribed-angles` | Mathlib |  |
 | `AffineSubspace.direction` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean`, line 302 | `def:euclidean-lines` | Mathlib |  |
 | `AffineSubspace.direction_perpBisector` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/PerpBisector.lean`, line 80 | `prop:perpendicular-bisector` | Mathlib |  |
 | `AffineSubspace.mem_perpBisector_iff_dist_eq` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/PerpBisector.lean`, line 98 | `prop:perpendicular-bisector` | Mathlib |  |
@@ -2537,6 +2540,7 @@ group.
 | `EuclideanGeometry.Sphere.dist_center_lt_radius_of_sbtw` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Sphere/Basic.lean`, line 467 | `prop:line-and-sphere` | Mathlib |  |
 | `EuclideanGeometry.Sphere.dist_div_sin_oangle_eq_two_mul_radius` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Angle/Sphere.lean`, line 416 | `thm:inscribed-angles` | Mathlib |  |
 | `EuclideanGeometry.Sphere.eq_or_eq_secondInter_of_mem_mk'_span_singleton_iff_mem` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Sphere/SecondInter.lean`, line 93 | `prop:line-and-sphere` | Mathlib |  |
+| `EuclideanGeometry.Sphere.inner_vsub_center_midpoint_vsub` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Sphere/Basic.lean`, line 458 | `prop:line-and-sphere` | Mathlib |  |
 | `EuclideanGeometry.Sphere.inter_orthRadius_eq_empty_of_radius_lt_dist` | Mathlib | lemma | `Mathlib/Geometry/Euclidean/Sphere/OrthRadius.lean`, line 217 | `prop:line-and-sphere` | Mathlib |  |
 | `EuclideanGeometry.Sphere.inter_orthRadius_eq_singleton_of_dist_eq_radius` | Mathlib | lemma | `Mathlib/Geometry/Euclidean/Sphere/OrthRadius.lean`, line 184 | `prop:line-and-sphere` | Mathlib |  |
 | `EuclideanGeometry.Sphere.isTangentAt_iff_dist_sq_eq_power` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Sphere/Power.lean`, line 320 | `thm:power-of-a-point`, `thm:tangents-to-spheres` | Mathlib |  |
@@ -2553,10 +2557,11 @@ group.
 | `EuclideanGeometry.Sphere.secondInter_eq_self_iff` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Sphere/SecondInter.lean`, line 82 | `prop:line-and-sphere` | Mathlib |  |
 | `EuclideanGeometry.Sphere.thales_theorem` | Mathlib | alias | `Mathlib/Geometry/Euclidean/Angle/Sphere.lean`, line 107 | `thm:thales` | Mathlib |  |
 | `EuclideanGeometry.Sphere.two_zsmul_oangle_tangent_eq` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Angle/Sphere.lean`, line 309 | `thm:tangent-chord-angle` | Mathlib |  |
+| `EuclideanGeometry.Sphere.vadd_mem_inter_orthRadius_iff_norm_sq` | Mathlib | lemma | `Mathlib/Geometry/Euclidean/Sphere/OrthRadius.lean`, line 176 | `prop:line-and-sphere` | Mathlib |  |
 | `EuclideanGeometry.angle` | Mathlib | def | `Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean`, line 44 | `def:euclidean-angle` | Mathlib |  |
 | `EuclideanGeometry.angle_add_angle_add_angle_eq_pi` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Triangle.lean`, line 315 | `thm:angle-sum-triangle` | Mathlib |  |
-| `EuclideanGeometry.angle_add_angle_eq_of_sbtw` | Mathlib | lemma | `Mathlib/Geometry/Euclidean/Triangle.lean`, line 358 | `prop:angles-at-a-point` | Mathlib |  |
 | `EuclideanGeometry.angle_add_angle_eq_pi_of_angle_eq_pi` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean`, line 191 | `prop:angles-at-a-point` | Mathlib |  |
+| `EuclideanGeometry.angle_add_of_ne_of_ne` | Mathlib | lemma | `Mathlib/Geometry/Euclidean/Triangle.lean`, line 342 | `prop:angles-at-a-point` | Mathlib |  |
 | `EuclideanGeometry.angle_angle_side` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Congruence.lean`, line 93 | `thm:triangle-congruence` | Mathlib |  |
 | `EuclideanGeometry.angle_eq_angle_of_angle_eq_pi_of_angle_eq_pi` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean`, line 200 | `prop:angles-at-a-point` | Mathlib |  |
 | `EuclideanGeometry.angle_eq_angle_of_dist_eq` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Triangle.lean`, line 281 | `thm:isosceles-triangles` | Mathlib |  |
@@ -2564,7 +2569,6 @@ group.
 | `EuclideanGeometry.angle_eq_pi_iff_sbtw` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean`, line 295 | `prop:angles-at-a-point` | Mathlib |  |
 | `EuclideanGeometry.angle_eq_zero_iff_ne_and_wbtw` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean`, line 363 | `prop:angles-at-a-point` | Mathlib |  |
 | `EuclideanGeometry.angle_lt_iff_dist_lt` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Triangle.lean`, line 462 | `thm:isosceles-triangles` | Mathlib |  |
-| `EuclideanGeometry.angle_self_of_ne` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean`, line 157 | `prop:angles-at-a-point` | Mathlib |  |
 | `EuclideanGeometry.angle_side_angle` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Congruence.lean`, line 73 | `thm:triangle-congruence` | Mathlib |  |
 | `EuclideanGeometry.coe_orthogonalProjection_eq_iff_mem` | Mathlib | lemma | `Mathlib/Geometry/Euclidean/Projection.lean`, line 221 | `prop:foot-of-perpendicular` | Mathlib |  |
 | `EuclideanGeometry.cos_angle_of_angle_eq_pi_div_two` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Angle/Unoriented/RightAngle.lean`, line 397 | `thm:right-triangles` | Mathlib |  |
@@ -2573,7 +2577,7 @@ group.
 | `EuclideanGeometry.dist_affineCombination` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Basic.lean`, line 74 | `prop:distance-affine-combinations` | Mathlib |  |
 | `EuclideanGeometry.dist_affineCombination_const_sq` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Basic.lean`, line 88 | `cor:stewart`, `prop:distance-affine-combinations`, `thm:centroid` | Mathlib |  |
 | `EuclideanGeometry.dist_eq_of_angle_eq_angle_of_angle_ne_pi` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Triangle.lean`, line 290 | `thm:isosceles-triangles` | Mathlib |  |
-| `EuclideanGeometry.dist_inversion_center` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Inversion/Basic.lean`, line 95 | `def:sphere-inversion` | Mathlib |  |
+| `EuclideanGeometry.dist_inversion_center` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Inversion/Basic.lean`, line 95 | `def:sphere-inversion`, `prop:sphere-inversion-distances` | Mathlib |  |
 | `EuclideanGeometry.dist_inversion_inversion` | Mathlib | theorem | `Mathlib/Geometry/Euclidean/Inversion/Basic.lean`, line 156 | `prop:sphere-inversion-distances` | Mathlib |  |
 | `EuclideanGeometry.dist_orthogonalProjection_eq_dist_iff_eq_of_mem` | Mathlib | lemma | `Mathlib/Geometry/Euclidean/Projection.lean`, line 317 | `prop:foot-of-perpendicular` | Mathlib |  |
 | `EuclideanGeometry.dist_orthogonalProjection_eq_infDist` | Mathlib | lemma | `Mathlib/Geometry/Euclidean/Projection.lean`, line 335 | `prop:foot-of-perpendicular` | Mathlib |  |
@@ -7134,7 +7138,7 @@ group.
 | `NormalSpace.of_paracompactSpace_r1Space` | Mathlib | instance | `Mathlib/Topology/Compactness/Paracompact.lean`, line 298 | `thm:paracompact-normal` | Mathlib |  |
 | `NormalSpace.of_regularSpace_lindelofSpace` | Mathlib | instance | `Mathlib/Topology/Separation/Regular.lean`, line 613 | `thm:regular-lindelof-normal` | Mathlib |  |
 | `NormedAddCommGroup` | Mathlib | class | `Mathlib/Analysis/Normed/Group/Defs.lean`, line 282 | `def:normed-space` | Mathlib |  |
-| `NormedAddTorsor` | Mathlib | class | `Mathlib/Analysis/Normed/Group/AddTorsor.lean`, line 40 | `def:euclidean-space`, `prop:euclidean-distance` | Mathlib |  |
+| `NormedAddTorsor` | Mathlib | class | `Mathlib/Analysis/Normed/Group/AddTorsor.lean`, line 40 | `def:euclidean-space` | Mathlib |  |
 | `NormedAlgebra` | Mathlib | class | `Mathlib/Analysis/Normed/Module/Basic.lean`, line 271 | `def:banach-algebra`, `def:normed-algebra` | Mathlib |  |
 | `NormedAlgebra.Complex.nonempty_algEquiv` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/GelfandMazur.lean`, line 249 | `thm:multiplicative-norms` | Mathlib |  |
 | `NormedAlgebra.Real.nonempty_algEquiv_or` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/GelfandMazur.lean`, line 406 | `thm:archimedean-complete-fields`, `thm:multiplicative-norms` | Mathlib |  |
@@ -7762,6 +7766,7 @@ group.
 | `OrthonormalBasis.sum_inner_mul_inner` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 493 | `prop:orthonormal-coordinates` | Mathlib |  |
 | `OrthonormalBasis.sum_rankOne_eq_id` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 564 | `prop:projection-orthonormal-basis` | Mathlib |  |
 | `OrthonormalBasis.sum_repr'` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 486 | `prop:orthonormal-coordinates` | Mathlib |  |
+| `OrthonormalBasis.sum_repr_symm` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 490 | `prop:cartesian-coordinates` | Mathlib |  |
 | `OrthonormalBasis.sum_sq_norm_inner_right` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 501 | `prop:orthonormal-coordinates` | Mathlib |  |
 | `OrthonormalBasis.tensorProduct` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 849 | `prop:tensor-orthonormal-basis` | Mathlib |  |
 | `OrthonormalBasis.tensorProduct_apply` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 856 | `prop:tensor-orthonormal-basis` | Mathlib |  |
@@ -12161,6 +12166,7 @@ group.
 | `memℓp_infty_iff` | Mathlib | theorem | `Mathlib/Analysis/Normed/Lp/lpSpace.lean`, line 86 | `def:lp-sum` | Mathlib |  |
 | `memℓp_zero_iff` | Mathlib | theorem | `Mathlib/Analysis/Normed/Lp/lpSpace.lean`, line 80 | `def:lp-sum` | Mathlib |  |
 | `metricSpaceEMetricBall` | Mathlib | def | `Mathlib/Topology/Instances/ENNReal/Lemmas.lean`, line 574 | `prop:extended-distance` | Mathlib |  |
+| `metricSpaceOfNormedAddCommGroupOfAddTorsor` | Mathlib | def | `Mathlib/Analysis/Normed/Group/AddTorsor.lean`, line 220 | `prop:euclidean-distance` | Mathlib |  |
 | `metricSpacePi` | Mathlib | instance | `Mathlib/Topology/MetricSpace/Basic.lean`, line 159 | `prop:finite-product-metric` | Mathlib |  |
 | `midpoint` | Mathlib | def | `Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean`, line 48 | `def:euclidean-lines` | Mathlib |  |
 | `minimalPrimes` | Mathlib | abbrev | `Mathlib/RingTheory/Ideal/MinimalPrime/Basic.lean`, line 61 | `def:minimal-prime-ideal` | Mathlib |  |
@@ -14640,7 +14646,9 @@ group.
 | `TauCeti.norm_newtonianKernel_convolution_le` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Potential.lean`, line 166 | `prop:newtonian-potential-infinity` | Tau Ceti |  |
 | `TauCeti.norm_normedBumpLp_le_one` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean`, line 182 | `lem:mollification` | Tau Ceti |  |
 | `TauCeti.norm_sq_one_sub_conj_mul_sub_norm_sq_sub` | Tau Ceti | lemma | `TauCeti/Analysis/Complex/Conformal/PseudoHyperbolic.lean`, line 219 | `prop:disc-moebius` | Tau Ceti |  |
+| `TauCeti.norm_sub_eq_sqrt_three_mul_of_add_add_eq_zero` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Triangle.lean`, line 44 | `thm:euler-line` | Tau Ceti |  |
 | `TauCeti.norm_sub_lt_norm_sub_iff_inner_sub_neg` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/HalfSpace.lean`, line 210 | `prop:perpendicular-bisector` | Tau Ceti |  |
+| `TauCeti.norm_sub_sq_add_norm_sub_sq_add_norm_sub_sq` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Triangle.lean`, line 35 | `thm:euler-line` | Tau Ceti |  |
 | `TauCeti.norm_sub_taylorWithinEval_Icc_le` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/Taylor/Basic.lean`, line 124 | `thm:taylor-bound` | Tau Ceti |  |
 | `TauCeti.normalClosure_le_iff_le_of_normal` | Tau Ceti | theorem | `TauCeti/FieldTheory/Normal/Closure.lean`, line 80 | `thm:normal-closure` | Tau Ceti |  |
 | `TauCeti.normal_normalClosure_of_isAlgClosed` | Tau Ceti | instance | `TauCeti/FieldTheory/Normal/Closure.lean`, line 145 | `thm:normal-closure` | Tau Ceti |  |
