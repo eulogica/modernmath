@@ -7,7 +7,7 @@ This page contains
 
 - the definition of singular homology and cohomology with coefficients, and homotopy invariance ({prf:ref}`thm-homology-homotopy-invariance`);
 - relative homology, the theorem on small chains, excision ({prf:ref}`thm-excision`), the Mayer–Vietoris sequence, and the homology of spheres;
-- the isomorphism of $H_1(X;\mathbb{Z})$ with the abelianised fundamental group ({prf:ref}`thm-first-homology-fundamental-group`);
+- the isomorphism of $H_1(X;\mathbb{Z})$ with the abelianised fundamental group ({prf:ref}`thm-first-homology-fundamental-group`), and the Hurewicz theorem ({prf:ref}`thm-hurewicz`);
 - the relation between cohomology and homology, and the theorem that the homology of an aspherical space is the homology of its fundamental group ({prf:ref}`thm-homology-aspherical-spaces`).
 
 The homology of a finite CW complex is also isomorphic to the homology of its cellular chain complex (compare {prf:ref}`thm-cellular-chain-complex`). This fact is not proved or used on this page.
@@ -230,7 +230,7 @@ The space $S^d$ is path-connected, so $H_0(S^d;M)\cong M$. If $d\ge2$, then $A\c
 (2) follows from (1) with $M=\mathbb{Z}$ and {prf:ref}`thm-homology-homotopy-invariance`.
 :::
 
-## The fundamental group and the first homology group
+## Homotopy groups and homology
 
 :::{prf:theorem} First homology and the fundamental group
 :label: thm-first-homology-fundamental-group
@@ -258,6 +258,20 @@ z=\sum_jn_j(\gamma_{y_j}+\sigma_j-\gamma_{z_j})\sim\sum_jn_j(\gamma_{y_j}\cdot\s
 $$
 
 and the class of $z$ is in the image of $\eta$. So $\eta$ is an isomorphism. Naturality is clear from the definition.
+:::
+
+In higher degrees the first homotopy group that is not trivial determines the homology group of the same degree. The next theorem is given here without proof.
+
+:::{prf:theorem} Hurewicz theorem
+:label: thm-hurewicz
+
+Let $n\ge2$, let $X$ be an $(n-1)$-connected space, and let $x\in X$. Let $u$ be a generator of $H_n(S^n;\mathbb{Z})\cong\mathbb{Z}$, let $s\in S^n$, and let $q\colon[0,1]^n\to S^n$ be a continuous map that maps the boundary of $[0,1]^n$ to $s$ and its complement homeomorphically onto $S^n\setminus\{s\}$. Then $H_i(X;\mathbb{Z})=0$ for $1\le i<n$, and there is an isomorphism
+
+$$
+\pi_n(X,x)\to H_n(X;\mathbb{Z})
+$$
+
+that maps the class of $f\circ q$ to $f_*(u)$ for every continuous map $f\colon S^n\to X$ with $f(s)=x$. In particular every element of $H_n(X;\mathbb{Z})$ has the form $f_*(u)$ for a continuous map $f\colon S^n\to X$, and such a map $f$ has a continuous extension to $D^{n+1}$ if and only if $f_*(u)=0$.
 :::
 
 ## Cohomology and homology
@@ -325,10 +339,10 @@ The singular complex of the space $X$ in (2) can be replaced by the complex of i
 
 Homology goes back to the connectivity numbers of Riemann and Betti. Poincaré defined homologies and the Betti numbers of manifolds in 1895 {cite:p}`Poincare1895`, and in 1899 he gave a second definition of Betti numbers by means of the simplices of a triangulation (Sections 1.1 and 1.2 of {cite}`Weibel1999`). Singular homology in the present form is due to Eilenberg, who in 1944 used simplices with ordered vertices in place of the oriented simplices of a construction of Lefschetz of 1933. He also introduced coefficients by means of tensor products and homomorphisms (Section 1.4 of {cite}`Weibel1999`). Eilenberg and Steenrod announced their axioms in 1945 and gave the full theory in their book of 1952 {cite:p}`EilenbergSteenrod1952`. Homotopy invariance, the exact sequence of a pair, and excision are among the axioms, and the Mayer–Vietoris sequence is derived from them in the book.
 
-The theorem on the first homology group is the case of degree one of a theorem of Hurewicz on homotopy groups. Hurewicz also proved in 1936 that the homology of an aspherical space depends only on its fundamental group (Introduction of {cite}`Brown1982`). This was the origin of the homology of groups.
+The theorem on the first homology group is the analogue in degree one of the theorem of Hurewicz on homotopy groups, {prf:ref}`thm-hurewicz`. Hurewicz also proved in 1936 that the homology of an aspherical space depends only on its fundamental group (Introduction of {cite}`Brown1982`). This was the origin of the homology of groups.
 
 The page follows the book of Hatcher {cite:p}`Hatcher2002`, which also proves that the cellular chain complex of a CW complex computes its homology (Theorem 2.35 of {cite}`Hatcher2002`). He constructs an explicit chain homotopy inverse in the theorem on small chains. Here the theorem on quasi-isomorphisms of projective complexes from the book of Brown (Theorem I.8.4 of {cite}`Brown1982`) is used for this purpose. The connection with the homology of groups is treated by Brown for CW complexes (Section II.4 of {cite}`Brown1982`), and the construction of the contractible space with a free action is taken from Hatcher (Example 1B.7 of {cite}`Hatcher2002`).
 
 % formalisation-note
 
-The singular chain complex and the singular homology functors are defined in Mathlib in the file `AlgebraicTopology/SingularHomology/Basic.lean`. The theorems on homotopy invariance, relative homology, small chains, excision, the Mayer–Vietoris sequence, spheres, the first homology group, and classifying spaces are formalised in Tau Ceti, in the folder `TauCeti/AlgebraicTopology`.
+The singular chain complex and the singular homology functors are defined in Mathlib in the file `AlgebraicTopology/SingularHomology/Basic.lean`. The theorems on homotopy invariance, relative homology, small chains, excision, the Mayer–Vietoris sequence, spheres, the first homology group, and classifying spaces, and the Hurewicz theorem, are formalised in Tau Ceti, in the folder `TauCeti/AlgebraicTopology`.

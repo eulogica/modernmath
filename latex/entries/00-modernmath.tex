@@ -116,7 +116,7 @@ tag: labels and numbers change when pages are added, tags never do.
 
 \subsection*{The areas}
 
-The pages of ModernMath lie in nineteen areas of MSC2020, which come in the
+The pages of ModernMath lie in the areas of MSC2020 and are described here in the
 order of MSC2020. Each area opens with an introduction that describes its
 pages and fixes its conventions.
 
@@ -124,8 +124,9 @@ Mathematical logic and foundations (Page~\ref{sec:about-mathematical-logic}) hol
 pages on model theory (first-order structures and formulas, the compactness and
 Löwenheim--Skolem theorems, types, Fraïssé limits, algebraically closed fields), on
 computability (automata, recursive functions, Turing machines, enumerable sets and degrees,
-Diophantine sets), on ordinals, cardinals, and the sets of Zermelo and Fraenkel, and
-on ordinal notations and Presburger arithmetic. Its largest group of pages is on
+Diophantine sets), on ordinals, cardinals, and the sets of Zermelo and Fraenkel, on
+forcing notions, and on ordinal notations and Presburger arithmetic. Its largest group of
+pages is on
 descriptive set theory, which measures how hard it is to describe a
 set or to classify a family of objects. They start from the actions of Polish
 groups, standard Borel spaces, and analytic sets, rank sets by the Borel
@@ -161,16 +162,31 @@ with arbitrary operations: congruences and the isomorphism theorems, subdirect p
 subdirectly irreducible algebras, free algebras, varieties, with Birkhoff's theorem that
 they are the classes defined by identities, and the completeness of equational logic.
 
-Number theory (Page~\ref{sec:about-number-theory}) treats sums of sets of numbers, with the
+Number theory (Page~\ref{sec:about-number-theory}) treats prime numbers and the factorisation of
+integers, congruences and primitive roots, quadratic reciprocity, arithmetic functions, and sums of
+squares. Further pages treat sums of sets of numbers, with the
 Cauchy--Davenport theorem and the Erdős--Ginzburg--Ziv theorem, the Schnirelmann density of a set of natural
 numbers, Freiman homomorphisms, and sets without arithmetic progressions with three terms, with Roth's
 theorem and Behrend's construction. It also treats sets with few sums or products in groups: the Plünnecke--Ruzsa
 inequality, approximate groups, the additive energy, and sets of very small doubling. Its introduction also lists the
 folders and files of Mathlib on the subjects of the area.
 
-Field theory and polynomials (Page~\ref{sec:about-field-theory}) treats fields with an
-order or a topology: ordered fields, real closed fields, and topological
-fields, with absolute values and their completions.
+Field theory and polynomials (Page~\ref{sec:about-field-theory}) treats the extensions
+of a field, with splitting fields, separable extensions, and the Galois correspondence;
+finite fields; and fields with an order or a topology: ordered fields, real closed fields,
+and topological fields, with absolute values and their completions.
+
+Commutative algebra (Page~\ref{sec:about-commutative-algebra}) treats the prime ideals of
+commutative rings, with local rings and rings of fractions; primary decomposition; integral
+extensions; Noetherian rings; Dedekind domains; and Hilbert's Nullstellensatz.
+
+Algebraic geometry (Page~\ref{sec:about-algebraic-geometry}) treats the prime spectrum of
+a commutative ring: the Zariski topology and its irreducible closed sets, the maps between
+spectra, the clopen sets and the idempotents of the ring, and the structure sheaf.
+
+Linear and multilinear algebra; matrix theory (Page~\ref{sec:about-linear-algebra}) treats
+vector spaces over a field: linear independence, bases, the dimension, and the
+rank--nullity theorem.
 
 Associative rings and algebras (Page~\ref{sec:about-associative-rings}) studies rings
 whose multiplication need not be commutative, and their modules. It develops
@@ -199,6 +215,7 @@ heart of the category of abelian Polish groups is the category of abelian
 groups with a Polish cover and Borel-definable homomorphisms, and the exact
 completion of the category of all Polish groups has the same description; and
 sheaves on a space and on a site, Grothendieck toposes, and Giraud's theorem.
+It also treats chain complexes and their homology, with projective resolutions.
 
 $K$-theory (Page~\ref{sec:about-k-theory}) treats the Grothendieck group $K_0$ of a ring,
 which classifies the finitely generated projective modules up to stable isomorphism, with
@@ -212,7 +229,9 @@ orders on groups: the criteria for their existence, their realisation by
 actions on the real line, Conradian orders, and spaces of orders. It treats
 generators and relations, with Schreier's lemma and finitely presented groups, small
 cancellation, quasi-isometries, hyperbolic groups, Cayley graphs with their word
-metrics, and the growth of groups. It also measures the classification of finitely generated groups and of countable
+metrics, and the growth of groups. It treats the homology and cohomology of groups, with
+bounded cohomology, $\ell^1$-homology, and quasimorphisms. It also measures the
+classification of finitely generated groups and of countable
 abelian groups by Borel reducibility.
 
 Topological groups, Lie groups (Page~\ref{sec:about-topological-groups}) studies groups
@@ -238,15 +257,26 @@ Real functions (Page~\ref{sec:about-real-functions}) treats the topology of the 
 closed subfields of the complex numbers, and the extended real numbers. Its introduction also lists the folders and files
 of Mathlib on the subjects of the area.
 
+Measure and integration (Page~\ref{sec:about-measure-and-integration}) treats
+$\sigma$-algebras and measures, the extension of a measure from a semiring of sets to the
+$\sigma$-algebra that it generates, and Lebesgue measure on the line.
+
 Functions of a complex variable (Page~\ref{sec:about-complex-variable}) treats the
+Schwarz lemma and the Schwarz--Pick lemma for holomorphic maps of the unit disc, and the
 classification of Riemann surfaces up to conformal equivalence: by a theorem of
 Hjorth and Kechris it is Borel bireducible with the universal countable Borel
 equivalence relation.
 
+Potential theory (Page~\ref{sec:about-potential-theory}) treats harmonic functions and their
+mean value property, the Poisson integral, Newtonian potentials and Green functions, and
+Perron's method for the Dirichlet problem.
+
 Partial differential equations (Page~\ref{sec:about-partial-differential-equations}) treats the Dirichlet problem for elliptic
 equations: uniformly elliptic operators in divergence form, weak solutions in Sobolev spaces
 and their relation to classical solutions, their existence and uniqueness, and Dirichlet's
-principle. Its introduction also lists the folders and files of Mathlib on the subjects of
+principle; the regularity of weak solutions in the interior and up to the boundary; and
+maximum principles, for classical and for weak solutions. Its introduction also lists the
+folders and files of Mathlib on the subjects of
 the area.
 
 Dynamical systems and ergodic theory (Page~\ref{sec:about-dynamical-systems}) holds the
@@ -261,6 +291,13 @@ structural Ramsey theory; and the computation of universal minimal flows for
 homeomorphism groups, automorphism groups of countable structures, and groups
 from analysis and operator algebras. A last page measures topological conjugacy
 of subshifts by Borel reducibility.
+
+Harmonic analysis on Euclidean spaces (Page~\ref{sec:about-harmonic-analysis}) treats the
+Stockwell transform, a time-frequency transform on the real line, with its inversion
+formulas.
+
+Abstract harmonic analysis (Page~\ref{sec:about-abstract-harmonic-analysis}) treats
+invariant means on groups and amenable groups.
 
 Functional analysis (Page~\ref{sec:about-functional-analysis}) treats Banach spaces,
 the complete normed spaces, and C*-algebras. For Banach spaces it treats the
@@ -289,8 +326,10 @@ their lengths, Cartan pairs, whose dynamical length compares these lengths
 with the cohomological lengths of the Weyl groupoid, Fell algebras and the
 dynamical spectra of AF and scattered algebras, and the spectral ranks and the recursive
 classification of preliminary algebras, and the Borel complexity of the
-classification of separable operator algebras. It also treats Sobolev spaces, with the Poincar\'e inequality and
-the Rellich--Kondrachov compactness theorem.
+classification of separable operator algebras. It also treats Sobolev spaces, with the
+Poincar\'e inequality,
+the Rellich--Kondrachov compactness theorem, embedding and trace theorems, and spaces of
+fractional order; the Bochner integral; and bounded multilinear maps.
 
 Operator theory (Page~\ref{sec:about-operator-theory}) treats bounded operators between
 Banach spaces: invertible operators, left and right inverses, and the spectrum of an
@@ -298,7 +337,8 @@ operator; Fredholm operators, with Atkinson's theorem and the stability of the i
 small and compact perturbations; and compact operators, with the Fredholm alternative
 and the spectrum of a compact operator. It also treats operators on Hilbert spaces: the
 adjoint of a bounded operator, self-adjoint, normal, positive, and unitary operators and
-their spectra, and partially defined operators with their adjoints and closures.
+their spectra, partially defined operators with their adjoints and closures, and operator
+monotone functions.
 
 Calculus of variations and optimal control; optimization (Page~\ref{sec:about-calculus-of-variations}) treats the existence of
 minima: the direct method, with coercive and weakly lower semicontinuous functionals on
@@ -306,13 +346,25 @@ reflexive spaces and integral functionals with convex integrands, and variationa
 the first variation, Stampacchia's theorem, and the obstacle problem. Its introduction also
 lists the folders and files of Mathlib on the subjects of the area.
 
-General topology (Page~\ref{sec:about-general-topology}) treats Polish spaces, with the
-Baire category theorem, the classification of compact metrizable spaces by
+Geometry (Page~\ref{sec:about-geometry}) treats the hyperbolic plane, with its distance,
+its isometries, its lines, and its triangles, in the models of the upper half-plane and of
+the disc, and hyperbolic space of any dimension.
+
+Differential geometry (Page~\ref{sec:about-differential-geometry}) treats Riemannian metrics
+on open subsets of Euclidean space, with their distances, their Levi-Civita connections,
+their curvature, and their volumes.
+
+General topology (Page~\ref{sec:about-general-topology}) treats topological
+spaces and continuous maps, with the separation axioms, compact, paracompact, and connected
+spaces, metric and uniform spaces, spaces of maps, and continua such as the pseudo-arc. It
+also treats Polish spaces, with the Baire category theorem, the classification of compact
+metrizable spaces by
 Borel reducibility, and Baire category and automatic continuity for Polish
 groups.
 
 Algebraic topology (Page~\ref{sec:about-algebraic-topology}) treats the Borsuk--Ulam theorem and its
-version for free actions of finite groups, equivariant CW complexes, infinite loop spaces
+version for free actions of finite groups, singular homology, equivariant CW complexes,
+infinite loop spaces
 and their maps to finite complexes, homotopy equivalences and contractible spaces, homotopy groups, with the
 contractibility of the unitary group of a Hilbert space, the fundamental groupoid, simply connected spaces, loop
 spaces, H-spaces, the fundamental group of the circle with winding numbers, fibre bundles, and vector bundles.
@@ -320,6 +372,10 @@ spaces, H-spaces, the fundamental group of the circle with winding numbers, fibr
 Manifolds and cell complexes (Page~\ref{sec:about-manifolds-and-cell-complexes}) treats covering maps, with the lifting of paths, homotopies,
 and maps, the action of the fundamental group on the fibres, the homotopy groups of covering spaces, deck transformations, and
 relative CW complexes.
+
+Probability theory and stochastic processes (Page~\ref{sec:about-probability}) treats
+probability spaces, random variables, and independence, with the Borel--Cantelli lemma and
+Kolmogorov's zero-one law.
 
 Each area can be read on its own, and their subjects meet. Many of the groups
 whose universal minimal flows are computed in Dynamical systems and ergodic
@@ -329,44 +385,34 @@ The pages on descriptive set theory rely on those on Polish groups for these
 groups and their actions, and study the orbit equivalence relations of the
 actions under Borel reducibility.
 
-Twenty-six other areas of MSC2020 open with an introduction that lists the folders
-and files of Mathlib on their subjects, by sub-area and subject: Commutative algebra
-(Page~\ref{sec:about-commutative-algebra}), Algebraic geometry
-(Page~\ref{sec:about-algebraic-geometry}), Linear and multilinear algebra; matrix
-theory (Page~\ref{sec:about-linear-algebra}), Nonassociative rings and algebras
-(Page~\ref{sec:about-nonassociative-rings}), Measure and integration
-(Page~\ref{sec:about-measure-and-integration}), Potential theory
-(Page~\ref{sec:about-potential-theory}), Several complex variables and analytic
-spaces (Page~\ref{sec:about-several-complex-variables}), Special functions
+The other areas that have an introduction hold few pages or none so far. Their
+introductions list the folders and files of Mathlib on their subjects, by sub-area and
+subject: Nonassociative
+rings and algebras (Page~\ref{sec:about-nonassociative-rings}), Several complex variables
+and analytic spaces (Page~\ref{sec:about-several-complex-variables}), Special functions
 (Page~\ref{sec:about-special-functions}), Ordinary differential equations
-(Page~\ref{sec:about-ordinary-differential-equations}), Difference and
-functional equations (Page~\ref{sec:about-difference-and-functional-equations}),
-Sequences, series, summability
-(Page~\ref{sec:about-sequences-series-summability}), Approximations and
-expansions (Page~\ref{sec:about-approximations-and-expansions}), Harmonic
-analysis on Euclidean spaces (Page~\ref{sec:about-harmonic-analysis}), Abstract
-harmonic analysis (Page~\ref{sec:about-abstract-harmonic-analysis}), Integral
-transforms, operational calculus (Page~\ref{sec:about-integral-transforms}),
-Geometry
-(Page~\ref{sec:about-geometry}), Convex and discrete geometry
-(Page~\ref{sec:about-convex-and-discrete-geometry}), Differential geometry
-(Page~\ref{sec:about-differential-geometry}), Global analysis, analysis on
-manifolds (Page~\ref{sec:about-global-analysis}), Probability theory and
-stochastic processes (Page~\ref{sec:about-probability}), Statistics
+(Page~\ref{sec:about-ordinary-differential-equations}), Difference and functional
+equations (Page~\ref{sec:about-difference-and-functional-equations}), Sequences, series,
+summability (Page~\ref{sec:about-sequences-series-summability}), Approximations and
+expansions (Page~\ref{sec:about-approximations-and-expansions}), Integral transforms,
+operational calculus (Page~\ref{sec:about-integral-transforms}), Convex and discrete
+geometry (Page~\ref{sec:about-convex-and-discrete-geometry}), Global analysis, analysis on
+manifolds (Page~\ref{sec:about-global-analysis}), Statistics
 (Page~\ref{sec:about-statistics}), Numerical analysis
 (Page~\ref{sec:about-numerical-analysis}), Computer science
-(Page~\ref{sec:about-computer-science}), Operations research, mathematical
-programming (Page~\ref{sec:about-operations-research}), Game theory, economics,
-finance, and other social and behavioral sciences
-(Page~\ref{sec:about-game-theory-economics}) and Information and communication
-theory, circuits (Page~\ref{sec:about-information-and-communication-theory}).
+(Page~\ref{sec:about-computer-science}), Operations research, mathematical programming
+(Page~\ref{sec:about-operations-research}), Game theory, economics, finance, and other
+social and behavioral sciences (Page~\ref{sec:about-game-theory-economics}), and
+Information and communication theory, circuits
+(Page~\ref{sec:about-information-and-communication-theory}). The introductions of many of
+the areas described above have such lists too.
 
 \subsection*{The tree of ModernMath}
 
 ModernMath is organised as a tree. Its root is this page. The children of the
 root are the areas of the Mathematics Subject Classification, MSC2020; the
-children of an area are its sub-areas, and theirs are its subjects. Nineteen areas
-hold pages so far; they are described above.
+children of an area are its sub-areas, and theirs are its subjects. Not all areas
+hold pages yet; the descriptions above say what they hold.
 Each page of ModernMath is placed under the subject of its primary MSC2020
 code, which begins its label, as in Page 18A05.1; its other codes are cross-references.
 Every area, sub-area, and subject can be opened too, and lists all its children, and each

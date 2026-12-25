@@ -299,6 +299,30 @@ This is $(d^{n-1}u^{n-1}(x))(g_0,\dots,g_n)$. By (1) the map $u$ induces the iso
 
 So among all strong resolutions by relatively injective modules, the complex $\ell^\infty(G^{\bullet+1},V)$ gives the smallest seminorm on $H_b^n(G;V)$.
 
+A function $F$ on $G^{n+1}$ with values in a vector space is *alternating* if $F(g_{\pi(0)},\dots,g_{\pi(n)})=\operatorname{sgn}(\pi)F(g_0,\dots,g_n)$ for all permutations $\pi$ of $\{0,\dots,n\}$ and all $g_0,\dots,g_n\in G$. Such a function is zero at every point $(g_0,\dots,g_n)$ with two equal components.
+
+:::{prf:proposition} Alternating cocycles
+:label: prop-alternating-bounded-cocycles
+
+Let $V$ be a normed $G$-module, let $\beta\in H_b^n(G;V)$, and let $\varepsilon>0$. There is an alternating function $F\in\ell^\infty(G^{n+1},V)^G$ that is a cocycle in the class $\beta$ and satisfies $\|F\|\le\|\beta\|+\varepsilon$.
+:::
+
+:::{prf:proof}
+For $F\in\ell^\infty(G^{n+1},V)$ let
+
+$$
+(\operatorname{alt}F)(g_0,\dots,g_n)=\frac1{(n+1)!}\sum_\pi\operatorname{sgn}(\pi)F(g_{\pi(0)},\dots,g_{\pi(n)}).
+$$
+
+This is an alternating function with $\|\operatorname{alt}F\|\le\|F\|$, and $\operatorname{alt}$ is a $G$-map that is the identity for $n=0$. It commutes with the differentials. Let $F\in\ell^\infty(G^n,V)$ and $n\ge1$. In $\operatorname{alt}(dF)(g_0,\dots,g_n)$ we collect the terms in which $g_j$ is left out. They come from the permutations $\pi$ with $\pi(i)=j$ for the $n+1$ values of $i$. Such a $\pi$ is given by $i$ and by a bijection $\pi'$ from $\{0,\dots,n-1\}$ onto $\{0,\dots,n\}\setminus\{j\}$, and with the order on this set we have $\operatorname{sgn}(\pi)=(-1)^{i+j}\operatorname{sgn}(\pi')$. The sign of the differential is $(-1)^i$. So these terms have the sum
+
+$$
+\frac{n+1}{(n+1)!}\,(-1)^j\sum_{\pi'}\operatorname{sgn}(\pi')F(g_{\pi'(0)},\dots,g_{\pi'(n-1)}),
+$$
+
+and this is the term of $d(\operatorname{alt}F)(g_0,\dots,g_n)$ in which $g_j$ is left out. Hence $\operatorname{alt}$ is a $G$-chain map of the resolution $\ell^\infty(G^{\bullet+1},V)$ of $V$ that extends the identity map of $V$. By {prf:ref}`thm-bounded-comparison-resolutions`(1) it is homotopic to the identity map by bounded $G$-maps. So $F$ and $\operatorname{alt}F$ belong to the same class for every cocycle $F$ in $\ell^\infty(G^{n+1},V)^G$. If $F$ is a cocycle in the class $\beta$ with $\|F\|\le\|\beta\|+\varepsilon$, then $\operatorname{alt}F$ has the required properties.
+:::
+
 ## Amenable groups
 
 :::{prf:theorem} Actions with amenable stabilisers
