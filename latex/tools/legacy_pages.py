@@ -28,6 +28,7 @@ from pathlib import Path
 from collections import Counter, defaultdict
 from html.parser import HTMLParser
 
+import page_tags
 from layout import SITE as ORIGIN
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -377,8 +378,11 @@ def main(site):
     in_sources = {l for f in (ROOT / "latex" / "entries").rglob("*.tex")
                   for l in re.findall(r"\\label\{([^}]+)\}", f.read_text(encoding="utf-8"))}
     lost = []
+    # A page has a tag with its code and keyword, where its four-character tag forwards: send
+    # the readers of its older addresses straight there.
+    tag_of_page = page_tags.current()
     for table in sorted((ROOT / "legacy").glob("*.tsv")):
-        if table.name in ("moved-pages.tsv", "merged-labels.tsv", "split-pages.tsv"):
+        if table.name in ("moved-pages.tsv", "merged-labels.tsv", "split-pages.tsv", "page-tags.tsv"):
             continue
         part = table.stem
         base = site / part
@@ -386,6 +390,7 @@ def main(site):
             if line.startswith("#") or not line.strip():
                 continue
             old_tag, new_tag, old_label, new_label = line.split("\t")
+            new_tag = tag_of_page.get(new_label, new_tag)
             forward(base / "latex" / "tag" / f"{old_tag}.html", f"/latex/tag/{new_tag}.html")
             written += 1
             if old_label.startswith("sec:"):

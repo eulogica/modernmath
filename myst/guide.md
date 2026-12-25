@@ -17,7 +17,8 @@ a reference to a definition or theorem shows a preview of it, and the
 [LaTeX version](https://modernmath.com/latex/), with a
 [PDF](https://modernmath.com/latex/modernmath.pdf) of the whole work. Every
 definition, theorem, and remark has a permanent *tag*, a four-character identifier
-that never changes and is never reused: cite results by tag, not by number. On both
+that never changes and is never reused: cite results by tag, not by number. Pages have
+tags of another kind, described below. On both
 sites, each statement is followed by its flag and a folded box (click
 "Dependencies and links" to open it) with links to what it uses, to what uses it, to
 the Lean declarations that formalise it, to its tag, and to its proof tree. The [search](https://modernmath.com/search/), also in a
@@ -29,7 +30,11 @@ Each page has a *label*, such as 18A05.1: the code of its primary subject in MSC
 and its number among the pages with that code. The statements and figures of a
 page are numbered within it, so that Definition 18A05.1.1 is the first statement on Page 18A05.1.
 The introduction of an area has the code of the area as its label, as in Page 18-XX. Labels,
-and the numbers within them, can change when pages are added; tags do not.
+and the numbers within them, can change when pages are added, so cite a page by its
+*tag*: the same code and a keyword, as in
+[05C35+triangle-removal-lemma](https://modernmath.com/latex/tag/05C35+triangle-removal-lemma.html).
+The keyword belongs to the page for ever. If the page is given another code, its former tag
+leads to the new one. The box under the title of each page on both sites gives its tag.
 
 Every theorem, proposition, lemma, and corollary carries a flag for the evidence
 there is for it: *certified* (full green) when a declaration of a formal library
@@ -74,7 +79,7 @@ explains how to propose one.
 The text, the figures, and the data of ModernMath are under the Creative Commons
 Attribution licence, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): anyone may
 copy, share, and adapt them, for any purpose, with credit. Name ModernMath and its editor,
-LogicArtificialis, link to the page, or to the tag of the statement, and to the licence,
+LogicArtificialis, link to the page, or to its tag or that of the statement, and to the licence,
 and say whether you changed anything. For example: "Dual spaces and adjoint operators",
 ModernMath, edited by LogicArtificialis,
 <https://modernmath.com/functional-analysis/duality/>, CC BY 4.0.
@@ -104,8 +109,9 @@ without going through the web pages.
   lists.
 
   A page has its `id`, which is the path of its source file without the extension, `number`,
-  which is its label (such as `18A05.1`), `title`, `area` (such as `46-XX`), `url`,
-  `markdown`, the address of its copy, and `modified`, the date when its text last changed.
+  which is its label (such as `18A05.1`), `tag` (such as `05C35+triangle-removal-lemma`),
+  `tag_url`, `title`, `area` (such as `46-XX`), `url`, `markdown`, the address of its copy, and
+  `modified`, the date when its text last changed.
 
   A statement has its `label`, `tag`, `kind` (such as `theorem`), `number` (such as
   `18A05.1.3`), `name`, `entry` (the `id` of its page), `url`, `tag_url`, `flag`
@@ -114,8 +120,8 @@ without going through the web pages.
   on), `cites` (the keys of the works it cites), and `text`, the statement in Markdown. What
   a statement does not have is `null`: definitions, examples, and remarks have no flag.
 
-To cite a statement, give its tag: labels and numbers change when pages are added, tags
-never do.
+To cite a page or a statement, give its tag: labels and numbers change when pages are added,
+and a tag always leads to the same page or statement.
 
 ## The areas
 
