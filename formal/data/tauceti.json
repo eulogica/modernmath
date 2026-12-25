@@ -35,6 +35,166 @@
    "start": 221,
    "kind": "theorem"
   },
+  "BesselPotentialSpace.coeFn_toLp_inclusion_ae_eq_convolution": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Inclusion.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Inclusion",
+   "line": 490,
+   "end": 496,
+   "start": 488,
+   "kind": "theorem"
+  },
+  "BesselPotentialSpace.continuous_toDistr": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Inclusion.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Inclusion",
+   "line": 143,
+   "end": 146,
+   "start": 141,
+   "kind": "theorem"
+  },
+  "BesselPotentialSpace.dualEquiv": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Duality.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Duality",
+   "line": 298,
+   "end": 301,
+   "start": 294,
+   "kind": "def"
+  },
+  "BesselPotentialSpace.dualEquiv_apply_eq_integral": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Duality.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Duality",
+   "line": 312,
+   "end": 315,
+   "start": 311,
+   "kind": "theorem"
+  },
+  "BesselPotentialSpace.inclusion": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Inclusion.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Inclusion",
+   "line": 201,
+   "end": 202,
+   "start": 197,
+   "kind": "def"
+  },
+  "BesselPotentialSpace.inclusionLp": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Inclusion.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Inclusion",
+   "line": 235,
+   "end": 236,
+   "start": 231,
+   "kind": "def"
+  },
+  "BesselPotentialSpace.isCompactOperator_inclusion_comp_smulLeftCLM": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Rellich/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Rellich.Basic",
+   "line": 341,
+   "end": 354,
+   "start": 338,
+   "kind": "theorem"
+  },
+  "BesselPotentialSpace.isCompact_closure_image_inclusion_of_smulLeftCLM_eq": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Rellich/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Rellich.Basic",
+   "line": 361,
+   "end": 369,
+   "start": 356,
+   "kind": "theorem"
+  },
+  "BesselPotentialSpace.norm_conjPostcomp_apply": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Conjugation.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Conjugation",
+   "line": 113,
+   "end": 118,
+   "start": 111,
+   "kind": "theorem"
+  },
+  "BesselPotentialSpace.norm_inclusionLp_apply_le": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Inclusion.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Inclusion",
+   "line": 514,
+   "end": 517,
+   "start": 513,
+   "kind": "theorem"
+  },
+  "BesselPotentialSpace.norm_inclusion_apply_le": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Inclusion.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Inclusion",
+   "line": 500,
+   "end": 505,
+   "start": 498,
+   "kind": "theorem"
+  },
+  "BesselPotentialSpace.norm_lineDerivCLM_apply_le": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/LineDeriv.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.LineDeriv",
+   "line": 184,
+   "end": 189,
+   "start": 183,
+   "kind": "theorem"
+  },
+  "BesselPotentialSpace.norm_smulLeftCLM_apply_le": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Multiplication.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Multiplication",
+   "line": 399,
+   "end": 401,
+   "start": 398,
+   "kind": "theorem"
+  },
+  "BesselPotentialSpace.norm_toDistr_apply_le": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Duality.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Duality",
+   "line": 227,
+   "end": 234,
+   "start": 225,
+   "kind": "theorem"
+  },
+  "BesselPotentialSpace.not_isCompactOperator_inclusion": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Rellich/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Rellich.Basic",
+   "line": 506,
+   "end": 514,
+   "start": 501,
+   "kind": "theorem"
+  },
+  "BesselPotentialSpace.smulLeftCLM": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Multiplication.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Multiplication",
+   "line": 369,
+   "end": 383,
+   "start": 366,
+   "kind": "def"
+  },
+  "BesselPotentialSpace.sobolevEmbedding": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/SobolevEmbedding.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.SobolevEmbedding",
+   "line": 204,
+   "end": 222,
+   "start": 200,
+   "kind": "def"
+  },
+  "BesselPotentialSpace.toCkHolderSpace": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Holder.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Holder",
+   "line": 128,
+   "end": 130,
+   "start": 124,
+   "kind": "def"
+  },
+  "BesselPotentialSpace.toDistr_apply_eq_besselPotentialPairing_left": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Duality.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Duality",
+   "line": 216,
+   "end": 222,
+   "start": 213,
+   "kind": "theorem"
+  },
+  "BesselPotentialSpace.toDistr_smulLeftCLM": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Multiplication.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Multiplication",
+   "line": 386,
+   "end": 388,
+   "start": 385,
+   "kind": "theorem"
+  },
   "Bornology.IsBounded.hasBoundedSublevelsOn": {
    "file": "TauCeti/Analysis/Variational/BoundedSublevels.lean",
    "module": "TauCeti.Analysis.Variational.BoundedSublevels",
@@ -435,12 +595,92 @@
    "start": 99,
    "kind": "theorem"
   },
+  "MeasureTheory.Integrable.ae_eq_zero_of_fourier_eq_zero": {
+   "file": "TauCeti/Analysis/Fourier/IntegrableUniqueness.lean",
+   "module": "TauCeti.Analysis.Fourier.IntegrableUniqueness",
+   "line": 42,
+   "end": 56,
+   "start": 41,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Integrable.coeFn_fourier_toLp": {
+   "file": "TauCeti/Analysis/Fourier/LpSpace.lean",
+   "module": "TauCeti.Analysis.Fourier.LpSpace",
+   "line": 83,
+   "end": 88,
+   "start": 81,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Lp.ae_eq_fourierInv_of_fourier_eq": {
+   "file": "TauCeti/Analysis/Distribution/TemperedDistribution/Lp.lean",
+   "module": "TauCeti.Analysis.Distribution.TemperedDistribution.Lp",
+   "line": 504,
+   "end": 512,
+   "start": 501,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Lp.coeFn_fourierInv": {
+   "file": "TauCeti/Analysis/Fourier/LpSpace.lean",
+   "module": "TauCeti.Analysis.Fourier.LpSpace",
+   "line": 183,
+   "end": 200,
+   "start": 181,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Lp.fourier_toTemperedDistribution_apply": {
+   "file": "TauCeti/Analysis/Distribution/TemperedDistribution/Lp.lean",
+   "module": "TauCeti.Analysis.Distribution.TemperedDistribution.Lp",
+   "line": 464,
+   "end": 477,
+   "start": 460,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Lp.memSobolev_natCast_iff_exists_wkp_value_eq": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Basic",
+   "line": 104,
+   "end": 150,
+   "start": 100,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Lp.norm_fourierMultiplierCLM_toLp_le": {
+   "file": "TauCeti/Analysis/Fourier/L2Multiplier/Basic.lean",
+   "module": "TauCeti.Analysis.Fourier.L2Multiplier.Basic",
+   "line": 194,
+   "end": 199,
+   "start": 192,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MemLp.ae_convolutionExistsAt": {
+   "file": "TauCeti/Analysis/Convolution/Young.lean",
+   "module": "TauCeti.Analysis.Convolution.Young",
+   "line": 444,
+   "end": 458,
+   "start": 442,
+   "kind": "theorem"
+  },
+  "MeasureTheory.MemLp.memLp_convolution": {
+   "file": "TauCeti/Analysis/Convolution/Young.lean",
+   "module": "TauCeti.Analysis.Convolution.Young",
+   "line": 436,
+   "end": 440,
+   "start": 433,
+   "kind": "theorem"
+  },
   "MeasureTheory.analyticSet_setOf_orbitRel": {
    "file": "TauCeti/MeasureTheory/Constructions/Polish/Analytic.lean",
    "module": "TauCeti.MeasureTheory.Constructions.Polish.Analytic",
    "line": 225,
    "end": 235,
    "start": 223,
+   "kind": "theorem"
+  },
+  "MeasureTheory.eLpNorm_convolution_le_of_inv_add_inv_eq": {
+   "file": "TauCeti/Analysis/Convolution/Young.lean",
+   "module": "TauCeti.Analysis.Convolution.Young",
+   "line": 404,
+   "end": 423,
+   "start": 400,
    "kind": "theorem"
   },
   "MontelSpace.of_isClosedEmbedding": {
@@ -497,6 +737,22 @@
    "line": 86,
    "end": 91,
    "start": 84,
+   "kind": "theorem"
+  },
+  "SchwartzMap.denseRange_toBesselPotentialSpaceCLM": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Schwartz.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Schwartz",
+   "line": 221,
+   "end": 228,
+   "start": 220,
+   "kind": "theorem"
+  },
+  "SchwartzMap.exists_norm_toBesselPotentialSpaceCLM_le_of_lt": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/SobolevEmbedding.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.SobolevEmbedding",
+   "line": 260,
+   "end": 286,
+   "start": 255,
    "kind": "theorem"
   },
   "SeminormFamily.frechetSeminorm": {
@@ -850,6 +1106,38 @@
    "end": 59,
    "start": 49,
    "kind": "theorem"
+  },
+  "TauCeti.FractionalSobolev": {
+   "file": "TauCeti/Analysis/Sobolev/Fractional/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.Fractional.Basic",
+   "line": 287,
+   "end": 288,
+   "start": 284,
+   "kind": "abbrev"
+  },
+  "TauCeti.FractionalSobolev.mem_range_toLp_iff": {
+   "file": "TauCeti/Analysis/Sobolev/Fractional/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.Fractional.Basic",
+   "line": 354,
+   "end": 360,
+   "start": 352,
+   "kind": "theorem"
+  },
+  "TauCeti.FractionalSobolev.norm_eq": {
+   "file": "TauCeti/Analysis/Sobolev/Fractional/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.Fractional.Basic",
+   "line": 364,
+   "end": 370,
+   "start": 362,
+   "kind": "theorem"
+  },
+  "TauCeti.FractionalSobolev.toLp": {
+   "file": "TauCeti/Analysis/Sobolev/Fractional/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.Fractional.Basic",
+   "line": 299,
+   "end": 300,
+   "start": 298,
+   "kind": "def"
   },
   "TauCeti.HasBoundedSublevelsOn": {
    "file": "TauCeti/Analysis/Variational/BoundedSublevels.lean",
@@ -2379,6 +2667,14 @@
    "start": 204,
    "kind": "theorem"
   },
+  "TauCeti.Wkp.exists_memSobolev_value_smul": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/NormEquivalence/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.NormEquivalence.Basic",
+   "line": 248,
+   "end": 259,
+   "start": 246,
+   "kind": "theorem"
+  },
   "TauCeti.Wkp.exists_mem_wkp0Submodule_value_ae_eq_mul": {
    "file": "TauCeti/Analysis/Sobolev/Wkp/MeyersSerrin.lean",
    "module": "TauCeti.Analysis.Sobolev.Wkp.MeyersSerrin",
@@ -2393,6 +2689,14 @@
    "line": 323,
    "end": 327,
    "start": 321,
+   "kind": "theorem"
+  },
+  "TauCeti.Wkp.exists_norm_le_mul_norm_toBesselPotentialSpace": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/NormEquivalence/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.NormEquivalence.Basic",
+   "line": 320,
+   "end": 327,
+   "start": 316,
    "kind": "theorem"
   },
   "TauCeti.Wkp.exists_norm_lowerOrder_le_of_isLipschitzDomainWith_image": {
@@ -2547,12 +2851,44 @@
    "start": 82,
    "kind": "theorem"
   },
+  "TauCeti.Wkp.norm_le_two_mul_pi_pow_mul_norm_toBesselPotentialSpace": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Plancherel.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Plancherel",
+   "line": 211,
+   "end": 245,
+   "start": 208,
+   "kind": "theorem"
+  },
   "TauCeti.Wkp.norm_lineDerivL_le": {
    "file": "TauCeti/Analysis/Sobolev/Wkp/LineDeriv/Basic.lean",
    "module": "TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Basic",
    "line": 1055,
    "end": 1057,
    "start": 1054,
+   "kind": "theorem"
+  },
+  "TauCeti.Wkp.norm_toBesselPotentialSpace_le_sqrt_pow_mul_norm": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Plancherel.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Plancherel",
+   "line": 200,
+   "end": 206,
+   "start": 198,
+   "kind": "theorem"
+  },
+  "TauCeti.Wkp.norm_toBesselPotentialSpace_sq": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Plancherel.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Plancherel",
+   "line": 145,
+   "end": 152,
+   "start": 142,
+   "kind": "theorem"
+  },
+  "TauCeti.Wkp.norm_toBesselPotentialSpace_zero": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Plancherel.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Plancherel",
+   "line": 91,
+   "end": 108,
+   "start": 90,
    "kind": "theorem"
   },
   "TauCeti.Wkp.norm_toZeroAtInftyOne_le": {
@@ -2602,6 +2938,14 @@
    "end": 334,
    "start": 329,
    "kind": "theorem"
+  },
+  "TauCeti.Wkp.toBesselPotentialSpace": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/NormEquivalence/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.NormEquivalence.Basic",
+   "line": 157,
+   "end": 172,
+   "start": 152,
+   "kind": "def"
   },
   "TauCeti.Wkp.toCkHolderSpace": {
    "file": "TauCeti/Analysis/Sobolev/BesselPotential/Holder.lean",
@@ -2705,6 +3049,30 @@
    "line": 189,
    "end": 192,
    "start": 187,
+   "kind": "theorem"
+  },
+  "TauCeti.besselKernel": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Kernel.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Kernel",
+   "line": 79,
+   "end": 81,
+   "start": 74,
+   "kind": "def"
+  },
+  "TauCeti.besselKernel_le_mul_norm_rpow": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Kernel.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Kernel",
+   "line": 252,
+   "end": 286,
+   "start": 249,
+   "kind": "theorem"
+  },
+  "TauCeti.besselKernel_nonneg": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Kernel.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Kernel",
+   "line": 107,
+   "end": 110,
+   "start": 106,
    "kind": "theorem"
   },
   "TauCeti.bmoSeminorm": {
@@ -2867,6 +3235,22 @@
    "start": 71,
    "kind": "theorem"
   },
+  "TauCeti.exists_memSobolev_one_one_and_not_exists_wkp_value_eq": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/NormEquivalence/ExponentOne.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.NormEquivalence.ExponentOne",
+   "line": 190,
+   "end": 204,
+   "start": 185,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_memSobolev_one_top_and_not_exists_wkp_value_eq": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/NormEquivalence/Infinity.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.NormEquivalence.Infinity",
+   "line": 253,
+   "end": 280,
+   "start": 248,
+   "kind": "theorem"
+  },
   "TauCeti.exists_subseq_tendsto_toWeakSpace_isMinOn_of_seqLowerSemicontinuousOn": {
    "file": "TauCeti/Analysis/Variational/MinimizingSequence.lean",
    "module": "TauCeti.Analysis.Variational.MinimizingSequence",
@@ -2889,6 +3273,14 @@
    "line": 348,
    "end": 369,
    "start": 343,
+   "kind": "theorem"
+  },
+  "TauCeti.fourier_besselKernel": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Kernel.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Kernel",
+   "line": 159,
+   "end": 202,
+   "start": 156,
    "kind": "theorem"
   },
   "TauCeti.hasBoundedSublevelsOn_iff_forall_exists_le_of_le_norm": {
@@ -2947,6 +3339,14 @@
    "start": 134,
    "kind": "theorem"
   },
+  "TauCeti.hasWeakLineDerivOn_iff_lineDerivOp_toTemperedDistribution_eq": {
+   "file": "TauCeti/Analysis/Sobolev/WeakDeriv/TemperedDistribution.lean",
+   "module": "TauCeti.Analysis.Sobolev.WeakDeriv.TemperedDistribution",
+   "line": 140,
+   "end": 145,
+   "start": 137,
+   "kind": "theorem"
+  },
   "TauCeti.hasWeakLineDerivOn_of_tendsto_inner_toLp": {
    "file": "TauCeti/Analysis/Sobolev/WeakDeriv/WeakLimit.lean",
    "module": "TauCeti.Analysis.Sobolev.WeakDeriv.WeakLimit",
@@ -2970,6 +3370,22 @@
    "end": 67,
    "start": 61,
    "kind": "instance"
+  },
+  "TauCeti.integrable_besselKernel": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Kernel.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Kernel",
+   "line": 138,
+   "end": 141,
+   "start": 137,
+   "kind": "theorem"
+  },
+  "TauCeti.integral_besselKernel": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Kernel.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Kernel",
+   "line": 145,
+   "end": 154,
+   "start": 143,
+   "kind": "theorem"
   },
   "TauCeti.integral_hyperplane_norm_rpow_le_integral_halfSpace": {
    "file": "TauCeti/Analysis/Sobolev/Trace/Hyperplane.lean",
@@ -3081,6 +3497,14 @@
    "line": 280,
    "end": 281,
    "start": 278,
+   "kind": "theorem"
+  },
+  "TauCeti.memLp_besselKernel": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Kernel.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Kernel",
+   "line": 293,
+   "end": 336,
+   "start": 290,
    "kind": "theorem"
   },
   "TauCeti.memLp_fderiv_logLogInterior": {
@@ -3259,6 +3683,22 @@
    "start": 100,
    "kind": "theorem"
   },
+  "TauCeti.slobodeckijEnergy": {
+   "file": "TauCeti/Analysis/Sobolev/Fractional/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.Fractional.Basic",
+   "line": 91,
+   "end": 93,
+   "start": 87,
+   "kind": "def"
+  },
+  "TauCeti.slobodeckijEnergy_eq_lintegral_eLpNorm_rpow": {
+   "file": "TauCeti/Analysis/Sobolev/Fractional/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.Fractional.Basic",
+   "line": 184,
+   "end": 211,
+   "start": 182,
+   "kind": "theorem"
+  },
   "TauCeti.tendsto_logLogInterior": {
    "file": "TauCeti/Analysis/Sobolev/Local/LogLogExample.lean",
    "module": "TauCeti.Analysis.Sobolev.Local.LogLogExample",
@@ -3369,6 +3809,94 @@
    "line": 139,
    "end": 150,
    "start": 137,
+   "kind": "theorem"
+  },
+  "TemperedDistribution.MemSobolev.exists_contDiff_ae_eq": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Embedding.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Embedding",
+   "line": 468,
+   "end": 473,
+   "start": 466,
+   "kind": "theorem"
+  },
+  "TemperedDistribution.MemSobolev.exists_wkp_value_ae_eq_comp": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/NormEquivalence/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.NormEquivalence.Basic",
+   "line": 367,
+   "end": 373,
+   "start": 365,
+   "kind": "theorem"
+  },
+  "TemperedDistribution.MemSobolev.exists_zeroAtInftyContinuousMap_ae_eq": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Embedding.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Embedding",
+   "line": 156,
+   "end": 174,
+   "start": 153,
+   "kind": "theorem"
+  },
+  "TemperedDistribution.MemSobolev.mul": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Algebra.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Algebra",
+   "line": 145,
+   "end": 170,
+   "start": 143,
+   "kind": "theorem"
+  },
+  "TemperedDistribution.MemSobolev.of_add_of_inv_eq": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/SobolevEmbedding.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.SobolevEmbedding",
+   "line": 181,
+   "end": 189,
+   "start": 178,
+   "kind": "theorem"
+  },
+  "TemperedDistribution.MemSobolev.tendsto_iteratedFDeriv_cocompact_of_ae_eq": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Embedding.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Embedding",
+   "line": 515,
+   "end": 522,
+   "start": 512,
+   "kind": "theorem"
+  },
+  "TemperedDistribution.exists_besselPotential_neg_eq_and_norm_le_norm": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Inclusion.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Inclusion",
+   "line": 436,
+   "end": 466,
+   "start": 433,
+   "kind": "theorem"
+  },
+  "TemperedDistribution.exists_fourierMultiplierCLM_toTemperedDistribution_eq_of_eLpNorm_le": {
+   "file": "TauCeti/Analysis/Distribution/TemperedDistribution/Convolution.lean",
+   "module": "TauCeti.Analysis.Distribution.TemperedDistribution.Convolution",
+   "line": 188,
+   "end": 205,
+   "start": 184,
+   "kind": "theorem"
+  },
+  "TemperedDistribution.exists_norm_iteratedFDeriv_le_mul_norm_toBesselPotentialSpace": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Embedding.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Embedding",
+   "line": 527,
+   "end": 544,
+   "start": 524,
+   "kind": "theorem"
+  },
+  "TemperedDistribution.exists_norm_toBesselPotentialSpace_mul_le": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Algebra.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Algebra",
+   "line": 175,
+   "end": 210,
+   "start": 172,
+   "kind": "theorem"
+  },
+  "TemperedDistribution.memSobolev_neg_of_norm_le": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Duality.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Duality",
+   "line": 335,
+   "end": 358,
+   "start": 331,
    "kind": "theorem"
   },
   "WeakDual.isCompact_polar_of_mem_nhds": {

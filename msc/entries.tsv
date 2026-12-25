@@ -317,6 +317,9 @@ stem	primary	secondary	note
 46-functional-analysis/111-sobolev-spaces-higher-order	46E35		weak derivatives and Sobolev spaces of higher order
 46-functional-analysis/112-sobolev-embeddings-higher-order	46E35	46B50 26D10 46J10	embeddings of Sobolev spaces of higher order; compact embeddings (46B50); inequalities between derivatives (26D10); algebras of Sobolev functions (46J10)
 46-functional-analysis/113-polynomial-approximation-sobolev	46E35	41A10 65D05	approximation of Sobolev functions by polynomials (41A10); the error of linear interpolation (65D05)
+46-functional-analysis/114-fractional-sobolev-spaces	46E35	46B50	fractional Sobolev spaces; compact embeddings (46B50)
+46-functional-analysis/116-bessel-potential-spaces	46E35	42B35 46F12	Bessel potential spaces; function spaces defined by the Fourier transform (42B35), Fourier multipliers on tempered distributions (46F12)
+46-functional-analysis/115-fourier-tempered-distributions	46F12	42B10 46F05	the Fourier transform of tempered distributions; the Fourier transform of integrable and of square integrable functions (42B10); the Schwartz space and its dual (46F05)
 46-functional-analysis/64-bilipschitz-derivatives	46G05	03E15 46T20	
 46-functional-analysis/21-banach-algebras	46H05	46J05 47A10	
 46-functional-analysis/90-spectra-in-algebras	46H05	16U60 15A18	

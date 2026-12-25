@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 9517 | 425 | 0 | 9942 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 9589 | 491 | 0 | 10080 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -295,6 +295,9 @@ group.
 | `Behrend.card_sphere_le_rothNumberNat` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/AP/Three/Behrend.lean`, line 214 | `prop:lattice-points-on-spheres` | Mathlib |  |
 | `Behrend.roth_lower_bound` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/AP/Three/Behrend.lean`, line 483 | `thm:behrend` | Mathlib |  |
 | `Behrend.sphere` | Mathlib | def | `Mathlib/Combinatorics/Additive/AP/Three/Behrend.lean`, line 112 | `prop:lattice-points-on-spheres` | Mathlib |  |
+| `BesselPotentialSpace` | Mathlib | structure | `Mathlib/Analysis/FunctionalSpaces/BesselPotentialSpace.lean`, line 47 | `def:bessel-potential-space` | Mathlib |  |
+| `BesselPotentialSpace.norm_fourier_toLp_eq` | Mathlib | theorem | `Mathlib/Analysis/FunctionalSpaces/BesselPotentialSpace.lean`, line 276 | `thm:bessel-potential-fourier` | Mathlib |  |
+| `BesselPotentialSpace.toLpₗᵢ` | Mathlib | def | `Mathlib/Analysis/FunctionalSpaces/BesselPotentialSpace.lean`, line 250 | `prop:bessel-potential-structure` | Mathlib |  |
 | `BinaryTree` | Mathlib | inductive | `Mathlib/Data/Tree/Basic.lean`, line 31 | `def:binary-tree` | Mathlib |  |
 | `BinaryTree.mem_treesOfNumNodesEq` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Catalan/Tree.lean`, line 61 | `thm:catalan-binary-trees` | Mathlib |  |
 | `BinaryTree.numNodes` | Mathlib | def | `Mathlib/Data/Tree/Basic.lean`, line 108 | `def:binary-tree` | Mathlib |  |
@@ -1041,6 +1044,7 @@ group.
 | `Continuous.exists_forall_le_of_isBounded` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Bounded.lean`, line 662 | `prop:minimum-proper-space` | Mathlib |  |
 | `Continuous.exists_lift_sigma` | Mathlib | theorem | `Mathlib/Topology/Connected/Clopen.lean`, line 98 | `prop:connected-sums` | Mathlib |  |
 | `Continuous.ext_on` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 517 | `prop:coincidence-set` | Mathlib |  |
+| `Continuous.fourierInv_fourier_eq` | Mathlib | theorem | `Mathlib/Analysis/Fourier/Inversion.lean`, line 175 | `thm:fourier-inversion` | Mathlib |  |
 | `Continuous.generalLinearGroup_map` | Mathlib | lemma | `Mathlib/Topology/Algebra/Group/Matrix.lean`, line 42 | `prop:general-linear-groups` | Mathlib |  |
 | `Continuous.homeoOfEquivCompactToT2` | Mathlib | def | `Mathlib/Topology/Homeomorph/Lemmas.lean`, line 479 | `thm:compact-to-hausdorff` | Mathlib |  |
 | `Continuous.homeoOfEquivCompactToT2.t1_counterexample` | Mathlib | theorem | `Mathlib/Topology/Compactification/OnePoint/Basic.lean`, line 647 | `ex:one-point-cofinite` | Mathlib |  |
@@ -2604,6 +2608,7 @@ group.
 | `FirstOrder.presburgerFunc` | Mathlib | inductive | `Mathlib/ModelTheory/Arithmetic/Presburger/Basic.lean`, line 36 | `def:presburger-arithmetic` | Mathlib |  |
 | `FirstOrder.realize_genericPolyMapSurjOnOfInjOn` | Mathlib | theorem | `Mathlib/FieldTheory/AxGrothendieck.lean`, line 141 | `lem:ax-grothendieck-sentences` | Mathlib |  |
 | `FirstOrder.ringFunc` | Mathlib | inductive | `Mathlib/ModelTheory/Algebra/Ring/Basic.lean`, line 50 | `def:language-of-rings` | Mathlib |  |
+| `FourierTransform.fourierCLE` | Mathlib | def | `Mathlib/Analysis/Fourier/Notation.lean`, line 257 | `thm:fourier-inversion` | Mathlib |  |
 | `FrechetUrysohnSpace` | Mathlib | class | `Mathlib/Topology/Defs/Sequences.lean`, line 87 | `def:sequential-space` | Mathlib |  |
 | `FrechetUrysohnSpace.to_sequentialSpace` | Mathlib | instance | `Mathlib/Topology/Sequences.lean`, line 154 | `thm:first-countable-frechet` | Mathlib |  |
 | `FreeGroup.Red.church_rosser` | Mathlib | theorem | `Mathlib/GroupTheory/FreeGroup/Basic.lean`, line 196 | `lem:newman-diamond` | Mathlib |  |
@@ -2618,6 +2623,8 @@ group.
 | `Function.HasCompactFixedSupport.comp` | Mathlib | theorem | `Mathlib/Dynamics/FixedPoints/Support.lean`, line 60 | `prop:fixed-support` | Mathlib |  |
 | `Function.HasCompactFixedSupport.symm` | Mathlib | theorem | `Mathlib/Dynamics/FixedPoints/Support.lean`, line 68 | `prop:fixed-support` | Mathlib |  |
 | `Function.HasCompactFixedSupport_iff'` | Mathlib | theorem | `Mathlib/Dynamics/FixedPoints/Support.lean`, line 41 | `prop:fixed-support` | Mathlib |  |
+| `Function.HasTemperateGrowth` | Mathlib | def | `Mathlib/Analysis/Distribution/TemperateGrowth.lean`, line 38 | `def:schwartz-space` | Mathlib |  |
+| `Function.HasTemperateGrowth.toTemperedDistribution` | Mathlib | def | `Mathlib/Analysis/Distribution/TemperedDistribution.lean`, line 99 | `prop:functions-tempered-distributions` | Mathlib |  |
 | `Function.Injective.IsLocallyInjective` | Mathlib | lemma | `Mathlib/Topology/SeparatedMap.lean`, line 125 | `prop:locally-injective-maps` | Mathlib |  |
 | `Function.Injective.isSeparatedMap` | Mathlib | lemma | `Mathlib/Topology/SeparatedMap.lean`, line 70 | `prop:separated-maps` | Mathlib |  |
 | `Function.Injective.wellFounded_map_iff` | Mathlib | theorem | `Mathlib/Order/WellFounded.lean`, line 87 | `prop:well-founded-constructions` | Mathlib |  |
@@ -4545,11 +4552,20 @@ group.
 | `MeasureTheory.AnalyticSet.measurableSet_of_compl` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 526 | `thm:souslin` | Mathlib |  |
 | `MeasureTheory.AnalyticSet.measurablySeparable` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 514 | `thm:lusin-separation` | Mathlib |  |
 | `MeasureTheory.AnalyticSet.preimage` | Mathlib | lemma | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 367 | `prop:analytic-closure` | Mathlib |  |
+| `MeasureTheory.Integrable.fourierInv_fourier_eq` | Mathlib | theorem | `Mathlib/Analysis/Fourier/Inversion.lean`, line 166 | `thm:fourier-inversion` | Mathlib |  |
 | `MeasureTheory.IsZeroOneMeasure` | Mathlib | class | `Mathlib/MeasureTheory/Measure/Typeclasses/ZeroOne.lean`, line 29 | `prop:zero-one-measure` | Mathlib |  |
 | `MeasureTheory.IsZeroOneMeasure.exists_eq_dirac` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 1118 | `prop:zero-one-measure` | Mathlib |  |
 | `MeasureTheory.L2.innerProductSpace` | Mathlib | instance | `Mathlib/MeasureTheory/Function/L2Space.lean`, line 191 | `ex:hilbert-spaces` | Mathlib |  |
 | `MeasureTheory.L2.inner_def` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/L2Space.lean`, line 136 | `ex:hilbert-spaces` | Mathlib |  |
+| `MeasureTheory.Lp.fourierTransformₗᵢ` | Mathlib | def | `Mathlib/Analysis/Fourier/LpSpace.lean`, line 49 | `thm:fourier-plancherel` | Mathlib |  |
+| `MeasureTheory.Lp.fourier_toTemperedDistribution_eq` | Mathlib | theorem | `Mathlib/Analysis/Fourier/LpSpace.lean`, line 119 | `thm:fourier-tempered` | Mathlib |  |
+| `MeasureTheory.Lp.inner_fourier_eq` | Mathlib | theorem | `Mathlib/Analysis/Fourier/LpSpace.lean`, line 92 | `thm:fourier-plancherel` | Mathlib |  |
 | `MeasureTheory.Lp.instCompleteSpace` | Mathlib | instance | `Mathlib/MeasureTheory/Function/LpSpace/Complete.lean`, line 387 | `ex:hilbert-spaces` | Mathlib |  |
+| `MeasureTheory.Lp.ker_toTemperedDistributionCLM_eq_bot` | Mathlib | theorem | `Mathlib/Analysis/Distribution/TemperedDistribution.lean`, line 216 | `prop:functions-tempered-distributions` | Mathlib |  |
+| `MeasureTheory.Lp.norm_fourier_eq` | Mathlib | theorem | `Mathlib/Analysis/Fourier/LpSpace.lean`, line 88 | `thm:fourier-plancherel` | Mathlib |  |
+| `MeasureTheory.Lp.toTemperedDistribution` | Mathlib | def | `Mathlib/Analysis/Distribution/TemperedDistribution.lean`, line 161 | `prop:functions-tempered-distributions` | Mathlib |  |
+| `MeasureTheory.Lp.toTemperedDistributionCLM` | Mathlib | def | `Mathlib/Analysis/Distribution/TemperedDistribution.lean`, line 196 | `prop:functions-tempered-distributions` | Mathlib |  |
+| `MeasureTheory.Lp.toTemperedDistribution_apply` | Mathlib | theorem | `Mathlib/Analysis/Distribution/TemperedDistribution.lean`, line 170 | `prop:functions-tempered-distributions` | Mathlib |  |
 | `MeasureTheory.MeasurablySeparable` | Mathlib | def | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 381 | `thm:lusin-separation` | Mathlib |  |
 | `MeasureTheory.Measure.div_mem_nhds_one_of_haar_pos` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Haar/Basic.lean`, line 640 | `thm:positive-haar-measure` | Mathlib |  |
 | `MeasureTheory.Measure.div_mem_nhds_one_of_haar_pos_ne_top` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Haar/Basic.lean`, line 626 | `thm:positive-haar-measure` | Mathlib |  |
@@ -6272,6 +6288,7 @@ group.
 | `Rat.not_firstCountableTopology_opc` | Mathlib | theorem | `Mathlib/Topology/Instances/RatLemmas.lean`, line 73 | `thm:rationals-one-point` | Mathlib |  |
 | `Rat.not_secondCountableTopology_opc` | Mathlib | theorem | `Mathlib/Topology/Instances/RatLemmas.lean`, line 77 | `thm:rationals-one-point` | Mathlib |  |
 | `Rat.uniformSpace_eq` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/CompareReals.lean`, line 61 | `ex:completion-rationals` | Mathlib |  |
+| `Real.Lp.fourierTransformCLM` | Mathlib | def | `Mathlib/Analysis/Fourier/FourierTransform.lean`, line 536 | `def:fourier-transform` | Mathlib |  |
 | `Real.ball_eq_Ioo` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Pseudo/Defs.lean`, line 1181 | `ex:metric-spaces` | Mathlib |  |
 | `Real.closedBall_eq_Icc` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Pseudo/Defs.lean`, line 1189 | `ex:metric-spaces` | Mathlib |  |
 | `Real.diam_Icc` | Mathlib | theorem | `Mathlib/Topology/Instances/ENNReal/Lemmas.lean`, line 733 | `prop:bounded-real-sets` | Mathlib |  |
@@ -6283,14 +6300,20 @@ group.
 | `Real.ediam_eq` | Mathlib | theorem | `Mathlib/Topology/Instances/ENNReal/Lemmas.lean`, line 694 | `prop:bounded-real-sets` | Mathlib |  |
 | `Real.exists_seq_rat_strictAnti_tendsto` | Mathlib | theorem | `Mathlib/Topology/Instances/Real/Lemmas.lean`, line 91 | `prop:rationals-irrationals-dense` | Mathlib |  |
 | `Real.exists_seq_rat_strictMono_tendsto` | Mathlib | theorem | `Mathlib/Topology/Instances/Real/Lemmas.lean`, line 87 | `prop:rationals-irrationals-dense` | Mathlib |  |
+| `Real.fourier_eq` | Mathlib | lemma | `Mathlib/Analysis/Fourier/FourierTransform.lean`, line 434 | `def:fourier-transform` | Mathlib |  |
+| `Real.fourier_iteratedFDeriv` | Mathlib | theorem | `Mathlib/Analysis/Fourier/FourierTransformDeriv.lean`, line 723 | `prop:fourier-schwartz` | Mathlib |  |
+| `Real.fourier_mul_convolution_eq` | Mathlib | theorem | `Mathlib/Analysis/Fourier/Convolution.lean`, line 122 | `prop:fourier-rules` | Mathlib |  |
 | `Real.fromBinary` | Mathlib | def | `Mathlib/Topology/MetricSpace/HausdorffAlexandroff.lean`, line 46 | `lem:binary-expansions` | Mathlib |  |
 | `Real.fromBinary_continuous` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/HausdorffAlexandroff.lean`, line 51 | `lem:binary-expansions` | Mathlib |  |
 | `Real.fromBinary_surjective` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/HausdorffAlexandroff.lean`, line 54 | `lem:binary-expansions` | Mathlib |  |
 | `Real.instCompleteSpace` | Mathlib | instance | `Mathlib/Topology/UniformSpace/Real.lean`, line 27 | `ex:complete-metric-spaces` | Mathlib |  |
+| `Real.instFourierTransform` | Mathlib | instance | `Mathlib/Analysis/Fourier/FourierTransform.lean`, line 428 | `def:fourier-transform` | Mathlib |  |
 | `Real.instIsOrderBornology` | Mathlib | instance | `Mathlib/Topology/Bornology/Real.lean`, line 26 | `prop:order-bornology` | Mathlib |  |
 | `Real.instTietzeExtension` | Mathlib | instance | `Mathlib/Topology/TietzeExtension.lean`, line 518 | `prop:tietze-extension-property` | Mathlib |  |
 | `Real.isScalarTower` | Mathlib | instance | `Mathlib/Topology/Instances/RealVectorSpace.lean`, line 59 | `thm:continuous-additive-linear` | Mathlib |  |
 | `Real.isTopologicalBasis_Ioo_rat` | Mathlib | theorem | `Mathlib/Topology/Instances/Real/Lemmas.lean`, line 34 | `prop:rationals-irrationals-dense` | Mathlib |  |
+| `Real.iteratedFDeriv_fourier` | Mathlib | theorem | `Mathlib/Analysis/Fourier/FourierTransformDeriv.lean`, line 715 | `prop:fourier-schwartz` | Mathlib |  |
+| `Real.norm_fourier_le_integral_norm` | Mathlib | theorem | `Mathlib/Analysis/Fourier/FourierTransform.lean`, line 441 | `prop:fourier-rules` | Mathlib |  |
 | `Real.subfield_eq_of_closed` | Mathlib | theorem | `Mathlib/Topology/Instances/Real/Lemmas.lean`, line 81 | `thm:closed-subfields-complex` | Mathlib |  |
 | `RealTopologicalVectorSpace.contractibleSpace` | Mathlib | instance | `Mathlib/Analysis/Convex/Contractible.lean`, line 42 | `thm:star-convex-contractible` | Mathlib |  |
 | `RecursiveIn` | Mathlib | def | `Mathlib/Computability/RecursiveIn.lean`, line 85 | `def:recursive-in` | Mathlib |  |
@@ -6348,6 +6371,19 @@ group.
 | `Relation.transGen_minimal` | Mathlib | lemma | `Mathlib/Logic/Relation.lean`, line 708 | `prop:relation-closures` | Mathlib |  |
 | `Relation.transGen_reflGen` | Mathlib | lemma | `Mathlib/Logic/Relation.lean`, line 787 | `prop:relation-closures` | Mathlib |  |
 | `Relation.transGen_swap` | Mathlib | theorem | `Mathlib/Logic/Relation.lean`, line 717 | `prop:relation-closures` | Mathlib |  |
+| `SchwartzMap` | Mathlib | structure | `Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean`, line 75 | `def:schwartz-space` | Mathlib |  |
+| `SchwartzMap.denseRange_toLpCLM` | Mathlib | theorem | `Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean`, line 1405 | `prop:schwartz-space` | Mathlib |  |
+| `SchwartzMap.dense_hasCompactSupport` | Mathlib | theorem | `Mathlib/Analysis/Distribution/SchwartzSpace/CompactSupport.lean`, line 108 | `prop:schwartz-space` | Mathlib |  |
+| `SchwartzMap.fderivCLM` | Mathlib | def | `Mathlib/Analysis/Distribution/SchwartzSpace/Deriv.lean`, line 88 | `prop:schwartz-space` | Mathlib |  |
+| `SchwartzMap.fourierTransformCLM` | Mathlib | def | `Mathlib/Analysis/Distribution/SchwartzSpace/Fourier.lean`, line 53 | `prop:fourier-schwartz` | Mathlib |  |
+| `SchwartzMap.fourier_lineDerivOp_eq` | Mathlib | theorem | `Mathlib/Analysis/Distribution/SchwartzSpace/Fourier.lean`, line 197 | `prop:fourier-schwartz` | Mathlib |  |
+| `SchwartzMap.instFourierInvPair` | Mathlib | instance | `Mathlib/Analysis/Distribution/SchwartzSpace/Fourier.lean`, line 139 | `thm:fourier-inversion` | Mathlib |  |
+| `SchwartzMap.instFourierPair` | Mathlib | instance | `Mathlib/Analysis/Distribution/SchwartzSpace/Fourier.lean`, line 132 | `thm:fourier-inversion` | Mathlib |  |
+| `SchwartzMap.lineDerivOp_fourier_eq` | Mathlib | theorem | `Mathlib/Analysis/Distribution/SchwartzSpace/Fourier.lean`, line 186 | `prop:fourier-schwartz` | Mathlib |  |
+| `SchwartzMap.memSobolev` | Mathlib | theorem | `Mathlib/Analysis/Distribution/Sobolev.lean`, line 205 | `prop:bessel-potential-structure` | Mathlib |  |
+| `SchwartzMap.smulLeftCLM` | Mathlib | def | `Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean`, line 738 | `prop:schwartz-space` | Mathlib |  |
+| `SchwartzMap.smulLeftCLM_apply` | Mathlib | theorem | `Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean`, line 743 | `prop:schwartz-space` | Mathlib |  |
+| `SchwartzMap.toLpCLM` | Mathlib | def | `Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean`, line 1388 | `prop:schwartz-space` | Mathlib |  |
 | `ScottContinuous` | Mathlib | def | `Mathlib/Order/ScottContinuity.lean`, line 148 | `def:scott-topology` | Mathlib |  |
 | `SecondCountableTopology` | Mathlib | class | `Mathlib/Topology/Bases.lean`, line 789 | `def:countability-axioms` | Mathlib |  |
 | `SecondCountableTopology.of_separableSpace_orderTopology` | Mathlib | theorem | `Mathlib/Topology/Order/Basic.lean`, line 554 | `thm:order-topology-countability` | Mathlib |  |
@@ -7156,6 +7192,35 @@ group.
 | `T5Space.toT4Space` | Mathlib | instance | `Mathlib/Topology/Separation/Regular.lean`, line 759 | `thm:completely-normal` | Mathlib |  |
 | `T6Space` | Mathlib | class | `Mathlib/Topology/Separation/GDelta.lean`, line 130 | `def:perfectly-normal` | Mathlib |  |
 | `T6Space.toT5Space` | Mathlib | instance | `Mathlib/Topology/Separation/GDelta.lean`, line 134 | `prop:perfectly-normal` | Mathlib |  |
+| `TemperedDistribution` | Mathlib | abbrev | `Mathlib/Analysis/Distribution/TemperedDistribution.lean`, line 54 | `def:tempered-distribution` | Mathlib |  |
+| `TemperedDistribution.MemSobolev` | Mathlib | def | `Mathlib/Analysis/Distribution/Sobolev.lean`, line 153 | `def:bessel-potential-space` | Mathlib |  |
+| `TemperedDistribution.MemSobolev.lineDerivOp` | Mathlib | theorem | `Mathlib/Analysis/Distribution/Sobolev.lean`, line 320 | `prop:bessel-potential-operations` | Mathlib |  |
+| `TemperedDistribution.besselPotential` | Mathlib | def | `Mathlib/Analysis/Distribution/Sobolev.lean`, line 73 | `def:bessel-potential-space` | Mathlib |  |
+| `TemperedDistribution.besselPotential_besselPotential_apply` | Mathlib | theorem | `Mathlib/Analysis/Distribution/Sobolev.lean`, line 83 | `prop:bessel-potential-structure` | Mathlib |  |
+| `TemperedDistribution.delta` | Mathlib | def | `Mathlib/Analysis/Distribution/TemperedDistribution.lean`, line 578 | `ex:fourier-delta` | Mathlib |  |
+| `TemperedDistribution.delta_apply` | Mathlib | theorem | `Mathlib/Analysis/Distribution/TemperedDistribution.lean`, line 583 | `ex:fourier-delta` | Mathlib |  |
+| `TemperedDistribution.fourierInv_apply` | Mathlib | theorem | `Mathlib/Analysis/Distribution/TemperedDistribution.lean`, line 498 | `def:tempered-operations` | Mathlib |  |
+| `TemperedDistribution.fourierMultiplierCLM` | Mathlib | def | `Mathlib/Analysis/Distribution/FourierMultiplier.lean`, line 144 | `def:fourier-multiplier` | Mathlib |  |
+| `TemperedDistribution.fourierMultiplierCLM_apply` | Mathlib | theorem | `Mathlib/Analysis/Distribution/FourierMultiplier.lean`, line 147 | `def:fourier-multiplier` | Mathlib |  |
+| `TemperedDistribution.fourierMultiplierCLM_apply_apply` | Mathlib | theorem | `Mathlib/Analysis/Distribution/FourierMultiplier.lean`, line 152 | `prop:fourier-multipliers` | Mathlib |  |
+| `TemperedDistribution.fourierMultiplierCLM_const` | Mathlib | theorem | `Mathlib/Analysis/Distribution/FourierMultiplier.lean`, line 157 | `prop:fourier-multipliers` | Mathlib |  |
+| `TemperedDistribution.fourierMultiplierCLM_fourierMultiplierCLM_apply` | Mathlib | theorem | `Mathlib/Analysis/Distribution/FourierMultiplier.lean`, line 162 | `prop:fourier-multipliers` | Mathlib |  |
+| `TemperedDistribution.fourierMultiplierCLM_toTemperedDistributionCLM_eq` | Mathlib | theorem | `Mathlib/Analysis/Distribution/FourierMultiplier.lean`, line 191 | `prop:fourier-multipliers` | Mathlib |  |
+| `TemperedDistribution.fourier_apply` | Mathlib | theorem | `Mathlib/Analysis/Distribution/TemperedDistribution.lean`, line 483 | `def:tempered-operations` | Mathlib |  |
+| `TemperedDistribution.fourier_delta_zero` | Mathlib | theorem | `Mathlib/Analysis/Distribution/TemperedDistribution.lean`, line 604 | `ex:fourier-delta` | Mathlib |  |
+| `TemperedDistribution.fourier_lineDerivOp_eq` | Mathlib | theorem | `Mathlib/Analysis/Distribution/TemperedDistribution.lean`, line 545 | `thm:fourier-tempered` | Mathlib |  |
+| `TemperedDistribution.instContinuousFourier` | Mathlib | instance | `Mathlib/Analysis/Distribution/TemperedDistribution.lean`, line 479 | `thm:fourier-tempered` | Mathlib |  |
+| `TemperedDistribution.instContinuousFourierInv` | Mathlib | instance | `Mathlib/Analysis/Distribution/TemperedDistribution.lean`, line 494 | `thm:fourier-tempered` | Mathlib |  |
+| `TemperedDistribution.instFourierPair` | Mathlib | instance | `Mathlib/Analysis/Distribution/TemperedDistribution.lean`, line 500 | `thm:fourier-tempered` | Mathlib |  |
+| `TemperedDistribution.instFourierPairInv` | Mathlib | instance | `Mathlib/Analysis/Distribution/TemperedDistribution.lean`, line 503 | `thm:fourier-tempered` | Mathlib |  |
+| `TemperedDistribution.lineDerivOp_apply_apply` | Mathlib | theorem | `Mathlib/Analysis/Distribution/TemperedDistribution.lean`, line 368 | `def:tempered-operations` | Mathlib |  |
+| `TemperedDistribution.lineDerivOp_fourier_eq` | Mathlib | theorem | `Mathlib/Analysis/Distribution/TemperedDistribution.lean`, line 537 | `thm:fourier-tempered` | Mathlib |  |
+| `TemperedDistribution.lineDeriv_eq_fourierMultiplierCLM` | Mathlib | theorem | `Mathlib/Analysis/Distribution/FourierMultiplier.lean`, line 202 | `prop:fourier-multipliers` | Mathlib |  |
+| `TemperedDistribution.memSobolev_besselPotential_iff` | Mathlib | theorem | `Mathlib/Analysis/Distribution/Sobolev.lean`, line 200 | `prop:bessel-potential-structure` | Mathlib |  |
+| `TemperedDistribution.memSobolev_iff_exists_smulLeftCLM_fourier` | Mathlib | theorem | `Mathlib/Analysis/Distribution/Sobolev.lean`, line 222 | `thm:bessel-potential-fourier` | Mathlib |  |
+| `TemperedDistribution.memSobolev_zero_iff` | Mathlib | theorem | `Mathlib/Analysis/Distribution/Sobolev.lean`, line 157 | `prop:bessel-potential-structure` | Mathlib |  |
+| `TemperedDistribution.smulLeftCLM` | Mathlib | def | `Mathlib/Analysis/Distribution/TemperedDistribution.lean`, line 249 | `def:tempered-operations` | Mathlib |  |
+| `TemperedDistribution.smulLeftCLM_apply_apply` | Mathlib | theorem | `Mathlib/Analysis/Distribution/TemperedDistribution.lean`, line 253 | `def:tempered-operations` | Mathlib |  |
 | `TendstoLocallyUniformly` | Mathlib | def | `Mathlib/Topology/UniformSpace/LocallyUniformConvergence.lean`, line 58 | `def:uniform-convergence` | Mathlib |  |
 | `TendstoLocallyUniformly.continuous` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformApproximation.lean`, line 119 | `thm:uniform-limits` | Mathlib |  |
 | `TendstoLocallyUniformly.tendsto_comp` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformApproximation.lean`, line 176 | `prop:locally-uniform-convergence` | Mathlib |  |
@@ -8061,6 +8126,9 @@ group.
 | `VectorBundleCore.localTriv` | Mathlib | def | `Mathlib/Topology/VectorBundle/Basic.lean`, line 668 | `thm:vector-bundle-from-coordinate-changes` | Mathlib |  |
 | `VectorBundleCore.localTriv_coordChange_eq` | Mathlib | theorem | `Mathlib/Topology/VectorBundle/Basic.lean`, line 711 | `thm:vector-bundle-from-coordinate-changes` | Mathlib |  |
 | `VectorBundleCore.vectorBundle` | Mathlib | instance | `Mathlib/Topology/VectorBundle/Basic.lean`, line 748 | `thm:vector-bundle-from-coordinate-changes` | Mathlib |  |
+| `VectorFourier.fourierIntegral_comp_add_right` | Mathlib | theorem | `Mathlib/Analysis/Fourier/FourierTransform.lean`, line 106 | `prop:fourier-rules` | Mathlib |  |
+| `VectorFourier.fourierIntegral_continuous` | Mathlib | theorem | `Mathlib/Analysis/Fourier/FourierTransform.lean`, line 162 | `prop:fourier-rules` | Mathlib |  |
+| `VectorFourier.integral_fourierIntegral_smul_eq_flip` | Mathlib | theorem | `Mathlib/Analysis/Fourier/FourierTransform.lean`, line 241 | `prop:fourier-rules` | Mathlib |  |
 | `VectorPrebundle` | Mathlib | structure | `Mathlib/Topology/VectorBundle/Basic.lean`, line 828 | `thm:vector-bundle-from-trivialisations` | Mathlib |  |
 | `VectorPrebundle.toFiberBundle` | Mathlib | def | `Mathlib/Topology/VectorBundle/Basic.lean`, line 922 | `thm:vector-bundle-from-trivialisations` | Mathlib |  |
 | `VectorPrebundle.toVectorBundle` | Mathlib | theorem | `Mathlib/Topology/VectorBundle/Basic.lean`, line 932 | `thm:vector-bundle-from-trivialisations` | Mathlib |  |
@@ -8731,6 +8799,7 @@ group.
 | `finrank_euclideanSpace_fin` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 228 | `ex:finite-orthonormal-bases` | Mathlib |  |
 | `fkg` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/FourFunctions.lean`, line 370 | `thm:fkg` | Mathlib |  |
 | `four_functions_theorem` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/FourFunctions.lean`, line 303 | `thm:four-functions` | Mathlib |  |
+| `fourier_gaussian_innerProductSpace` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gaussian/FourierTransform.lean`, line 352 | `lem:fourier-gaussian` | Mathlib |  |
 | `frontier` | Mathlib | def | `Mathlib/Topology/Defs/Basic.lean`, line 132 | `def:interior-closure` | Mathlib |  |
 | `frontier_Icc` | Mathlib | theorem | `Mathlib/Topology/Order/DenselyOrdered.lean`, line 157 | `prop:densely-ordered-spaces` | Mathlib |  |
 | `frontier_compl` | Mathlib | theorem | `Mathlib/Topology/Closure.lean`, line 558 | `prop:frontier` | Mathlib |  |
@@ -9391,6 +9460,8 @@ group.
 | `schnirelmannDensity_setOfPred_even` | Mathlib | lemma | `Mathlib/Combinatorics/Schnirelmann.lean`, line 217 | `prop:schnirelmann-density-examples` | Mathlib |  |
 | `schnirelmannDensity_setOfPred_modeq_one` | Mathlib | lemma | `Mathlib/Combinatorics/Schnirelmann.lean`, line 272 | `prop:schnirelmann-density-examples` | Mathlib |  |
 | `schnirelmannDensity_setOfPred_prime` | Mathlib | lemma | `Mathlib/Combinatorics/Schnirelmann.lean`, line 223 | `prop:schnirelmann-density-examples` | Mathlib |  |
+| `schwartzSeminormFamily` | Mathlib | def | `Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean`, line 455 | `def:schwartz-space` | Mathlib |  |
+| `schwartz_withSeminorms` | Mathlib | theorem | `Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean`, line 507 | `def:schwartz-space` | Mathlib |  |
 | `secondCountable_of_proper` | Mathlib | instance | `Mathlib/Topology/MetricSpace/ProperSpace.lean`, line 66 | `prop:proper-metric-spaces` | Mathlib |  |
 | `selfAdjoint.continuous_expUnitary` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Exponential.lean`, line 50 | `lem:exponential-self-adjoint` | Mathlib |  |
 | `selfAdjoint.expUnitary` | Mathlib | def | `Mathlib/Analysis/CStarAlgebra/Exponential.lean`, line 37 | `lem:exponential-self-adjoint`, `prop:exponential-involution` | Mathlib |  |
@@ -9521,6 +9592,7 @@ group.
 | `tendsto_extendFrom` | Mathlib | theorem | `Mathlib/Topology/ExtendFrom.lean`, line 48 | `thm:extension-by-continuity` | Mathlib |  |
 | `tendsto_gelfandRadius` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean`, line 60 | `thm:gelfand-radius-limit` | Mathlib |  |
 | `tendsto_iff_dist_tendsto_zero` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Pseudo/Defs.lean`, line 1249 | `prop:metric-convergence` | Mathlib |  |
+| `tendsto_integral_exp_inner_smul_cocompact` | Mathlib | theorem | `Mathlib/Analysis/Fourier/RiemannLebesgueLemma.lean`, line 179 | `prop:fourier-rules` | Mathlib |  |
 | `tendsto_mulIndicator_cthickening_mulIndicator_closure` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/ThickenedIndicator.lean`, line 339 | `prop:thickened-indicator` | Mathlib |  |
 | `tendsto_mulIndicator_thickening_mulIndicator_closure` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/ThickenedIndicator.lean`, line 327 | `prop:thickened-indicator` | Mathlib |  |
 | `tendsto_nhds_iff_seq_tendsto` | Mathlib | theorem | `Mathlib/Topology/Sequences.lean`, line 119 | `prop:frechet-urysohn`, `prop:metric-convergence` | Mathlib |  |
@@ -9651,6 +9723,26 @@ group.
 | `AbsConvex.exists_mem_polar_norm_apply_gt_one` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/Bipolar.lean`, line 61 | `cor:absolutely-convex-separation` | Tau Ceti |  |
 | `BaireMeasurableSet.eventually_eventually_left_iff_mem_residual` | Tau Ceti | theorem | `TauCeti/Topology/Baire/KuratowskiUlam.lean`, line 198 | `thm:kuratowski-ulam` | Tau Ceti |  |
 | `BaireMeasurableSet.eventually_eventually_right_iff_mem_residual` | Tau Ceti | theorem | `TauCeti/Topology/Baire/KuratowskiUlam.lean`, line 224 | `thm:kuratowski-ulam` | Tau Ceti |  |
+| `BesselPotentialSpace.coeFn_toLp_inclusion_ae_eq_convolution` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Inclusion.lean`, line 490 | `cor:bessel-potential-inclusions` | Tau Ceti |  |
+| `BesselPotentialSpace.continuous_toDistr` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Inclusion.lean`, line 143 | `prop:bessel-potential-structure` | Tau Ceti |  |
+| `BesselPotentialSpace.dualEquiv` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/BesselPotential/Duality.lean`, line 298 | `thm:bessel-potential-duality` | Tau Ceti |  |
+| `BesselPotentialSpace.dualEquiv_apply_eq_integral` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Duality.lean`, line 312 | `thm:bessel-potential-duality` | Tau Ceti |  |
+| `BesselPotentialSpace.inclusion` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/BesselPotential/Inclusion.lean`, line 201 | `cor:bessel-potential-inclusions` | Tau Ceti |  |
+| `BesselPotentialSpace.inclusionLp` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/BesselPotential/Inclusion.lean`, line 235 | `cor:bessel-potential-inclusions` | Tau Ceti |  |
+| `BesselPotentialSpace.isCompactOperator_inclusion_comp_smulLeftCLM` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Rellich/Basic.lean`, line 341 | `thm:bessel-potential-rellich` | Tau Ceti |  |
+| `BesselPotentialSpace.isCompact_closure_image_inclusion_of_smulLeftCLM_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Rellich/Basic.lean`, line 361 | `thm:bessel-potential-rellich` | Tau Ceti |  |
+| `BesselPotentialSpace.norm_conjPostcomp_apply` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Conjugation.lean`, line 113 | `thm:bessel-potential-integer-order` | Tau Ceti |  |
+| `BesselPotentialSpace.norm_inclusionLp_apply_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Inclusion.lean`, line 514 | `cor:bessel-potential-inclusions` | Tau Ceti |  |
+| `BesselPotentialSpace.norm_inclusion_apply_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Inclusion.lean`, line 500 | `cor:bessel-potential-inclusions` | Tau Ceti |  |
+| `BesselPotentialSpace.norm_lineDerivCLM_apply_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/LineDeriv.lean`, line 184 | `prop:bessel-potential-operations` | Tau Ceti |  |
+| `BesselPotentialSpace.norm_smulLeftCLM_apply_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Multiplication.lean`, line 399 | `prop:bessel-potential-operations` | Tau Ceti |  |
+| `BesselPotentialSpace.norm_toDistr_apply_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Duality.lean`, line 227 | `thm:bessel-potential-duality` | Tau Ceti |  |
+| `BesselPotentialSpace.not_isCompactOperator_inclusion` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Rellich/Basic.lean`, line 506 | `thm:bessel-potential-rellich` | Tau Ceti |  |
+| `BesselPotentialSpace.smulLeftCLM` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/BesselPotential/Multiplication.lean`, line 369 | `prop:bessel-potential-operations` | Tau Ceti |  |
+| `BesselPotentialSpace.sobolevEmbedding` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/BesselPotential/SobolevEmbedding.lean`, line 204 | `thm:bessel-potential-embedding` | Tau Ceti |  |
+| `BesselPotentialSpace.toCkHolderSpace` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/BesselPotential/Holder.lean`, line 128 | `thm:bessel-potential-embedding` | Tau Ceti |  |
+| `BesselPotentialSpace.toDistr_apply_eq_besselPotentialPairing_left` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Duality.lean`, line 216 | `thm:bessel-potential-duality` | Tau Ceti |  |
+| `BesselPotentialSpace.toDistr_smulLeftCLM` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Multiplication.lean`, line 386 | `prop:bessel-potential-operations` | Tau Ceti |  |
 | `Bornology.IsBounded.hasBoundedSublevelsOn` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/BoundedSublevels.lean`, line 45 | `ex:coercive` | Tau Ceti |  |
 | `ContDiffOn.hasWeakFDerivOn_fderiv` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Basic.lean`, line 990 | `prop:weak-derivative-properties` | Tau Ceti |  |
 | `ContDiffOn.hasWeakIteratedLineDerivOn_iteratedFDeriv` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Iterated.lean`, line 389 | `prop:higher-weak-derivative-properties` | Tau Ceti |  |
@@ -9701,7 +9793,17 @@ group.
 | `MeasurableSet.vaughtTransform` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/VaughtTransform.lean`, line 153 | `thm:vaught` | Tau Ceti |  |
 | `MeasureTheory.AnalyticSet.exists_measurable_uniformization` | Tau Ceti | theorem | `TauCeti/MeasureTheory/MeasurableSpace/Uniformization.lean`, line 131 | `thm:jankov-von-neumann` | Tau Ceti |  |
 | `MeasureTheory.AnalyticSet.exists_nat_bool_injection_of_not_countable` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/PerfectSet.lean`, line 101 | `thm:perfect-set-analytic` | Tau Ceti |  |
+| `MeasureTheory.Integrable.ae_eq_zero_of_fourier_eq_zero` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/IntegrableUniqueness.lean`, line 42 | `thm:fourier-inversion` | Tau Ceti |  |
+| `MeasureTheory.Integrable.coeFn_fourier_toLp` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/LpSpace.lean`, line 83 | `thm:fourier-plancherel` | Tau Ceti |  |
+| `MeasureTheory.Lp.ae_eq_fourierInv_of_fourier_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TemperedDistribution/Lp.lean`, line 504 | `thm:fourier-inversion` | Tau Ceti |  |
+| `MeasureTheory.Lp.coeFn_fourierInv` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/LpSpace.lean`, line 183 | `thm:fourier-plancherel` | Tau Ceti |  |
+| `MeasureTheory.Lp.fourier_toTemperedDistribution_apply` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TemperedDistribution/Lp.lean`, line 464 | `thm:fourier-tempered` | Tau Ceti |  |
+| `MeasureTheory.Lp.memSobolev_natCast_iff_exists_wkp_value_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Basic.lean`, line 104 | `thm:bessel-potential-fourier`, `thm:bessel-potential-integer-order` | Tau Ceti |  |
+| `MeasureTheory.Lp.norm_fourierMultiplierCLM_toLp_le` | Tau Ceti | theorem | `TauCeti/Analysis/Fourier/L2Multiplier/Basic.lean`, line 194 | `prop:fourier-multipliers` | Tau Ceti |  |
+| `MeasureTheory.MemLp.ae_convolutionExistsAt` | Tau Ceti | theorem | `TauCeti/Analysis/Convolution/Young.lean`, line 444 | `prop:young-convolution` | Tau Ceti |  |
+| `MeasureTheory.MemLp.memLp_convolution` | Tau Ceti | theorem | `TauCeti/Analysis/Convolution/Young.lean`, line 436 | `prop:young-convolution` | Tau Ceti |  |
 | `MeasureTheory.analyticSet_setOf_orbitRel` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/Analytic.lean`, line 225 | `prop:orbit-er-analytic` | Tau Ceti |  |
+| `MeasureTheory.eLpNorm_convolution_le_of_inv_add_inv_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Convolution/Young.lean`, line 404 | `prop:young-convolution` | Tau Ceti |  |
 | `MontelSpace.of_isClosedEmbedding` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/Montel.lean`, line 42 | `prop:heine-borel-permanence` | Tau Ceti |  |
 | `MontelSpace.pi` | Tau Ceti | instance | `TauCeti/Analysis/LocallyConvex/Montel.lean`, line 50 | `prop:heine-borel-permanence` | Tau Ceti |  |
 | `Path.index_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Fredholm/ContinuousFamily.lean`, line 93 | `cor:index-homotopy` | Tau Ceti |  |
@@ -9709,6 +9811,8 @@ group.
 | `QuasiconvexOn.le_liminf_of_tendsto_weak` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakSpace/Liminf.lean`, line 84 | `thm:convex-weakly-lsc` | Tau Ceti |  |
 | `QuasiconvexOn.lowerSemicontinuousOn_comp_toWeakSpace_symm` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakSpace/Basic.lean`, line 66 | `thm:convex-weakly-lsc` | Tau Ceti |  |
 | `QuasiconvexOn.lowerSemicontinuous_comp_toWeakSpace_symm` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakSpace/Basic.lean`, line 86 | `thm:convex-weakly-lsc` | Tau Ceti |  |
+| `SchwartzMap.denseRange_toBesselPotentialSpaceCLM` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Schwartz.lean`, line 221 | `prop:bessel-potential-structure`, `thm:bessel-potential-duality` | Tau Ceti |  |
+| `SchwartzMap.exists_norm_toBesselPotentialSpaceCLM_le_of_lt` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/SobolevEmbedding.lean`, line 260 | `thm:bessel-potential-embedding` | Tau Ceti |  |
 | `SeminormFamily.frechetSeminorm` | Tau Ceti | def | `TauCeti/Analysis/LocallyConvex/SeminormMetric.lean`, line 62 | `thm:locally-convex-metrizable` | Tau Ceti |  |
 | `Set.Countable.exists_polishSpace_forall_isClopen` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/BooleanSubalgebra.lean`, line 60 | `thm:change-of-topology` | Tau Ceti |  |
 | `Set.IsLipschitzChart` | Tau Ceti | structure | `TauCeti/Analysis/Sobolev/LipschitzDomain/Basic.lean`, line 204 | `def:lipschitz-domain` | Tau Ceti |  |
@@ -9753,6 +9857,10 @@ group.
 | `Setoid.silver_dichotomy_standardBorel` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/Silver.lean`, line 146 | `thm:silver` | Tau Ceti |  |
 | `StrongDual.bipolar_eq_closedAbsConvexHull` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/Bipolar.lean`, line 101 | `thm:bipolar` | Tau Ceti |  |
 | `TauCeti.CalkinAlgebra.isUnit_mk_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Fredholm/Calkin.lean`, line 52 | `thm:fredholm-characterisations` | Tau Ceti |  |
+| `TauCeti.FractionalSobolev` | Tau Ceti | abbrev | `TauCeti/Analysis/Sobolev/Fractional/Basic.lean`, line 287 | `def:fractional-sobolev-space` | Tau Ceti |  |
+| `TauCeti.FractionalSobolev.mem_range_toLp_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Fractional/Basic.lean`, line 354 | `def:fractional-sobolev-space` | Tau Ceti |  |
+| `TauCeti.FractionalSobolev.norm_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Fractional/Basic.lean`, line 364 | `def:fractional-sobolev-space` | Tau Ceti |  |
+| `TauCeti.FractionalSobolev.toLp` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/Fractional/Basic.lean`, line 299 | `def:fractional-sobolev-space` | Tau Ceti |  |
 | `TauCeti.HasBoundedSublevelsOn` | Tau Ceti | def | `TauCeti/Analysis/Variational/BoundedSublevels.lean`, line 34 | `def:coercive-functional` | Tau Ceti |  |
 | `TauCeti.HasBoundedSublevelsOn.add_right_of_bddBelow` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/BoundedSublevels.lean`, line 89 | `prop:coercive-permanence` | Tau Ceti |  |
 | `TauCeti.HasBoundedSublevelsOn.const_mul` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/BoundedSublevels.lean`, line 98 | `prop:coercive-permanence` | Tau Ceti |  |
@@ -9944,8 +10052,10 @@ group.
 | `TauCeti.Wkp.exists_eLpNorm_value_le_mul_enorm_iteratedGradient_top` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/SobolevEmbedding.lean`, line 222 | `thm:sobolev-inequality-higher-order` | Tau Ceti |  |
 | `TauCeti.Wkp.exists_isCompactOperator_morrey_of_isLipschitzDomainWith` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Wkp/Morrey.lean`, line 109 | `thm:compact-embeddings-higher-order` | Tau Ceti |  |
 | `TauCeti.Wkp.exists_lpEmbeddingL_of_isLipschitzDomainWith` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Wkp/Embedding.lean`, line 208 | `thm:sobolev-embeddings-higher-order` | Tau Ceti |  |
+| `TauCeti.Wkp.exists_memSobolev_value_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/NormEquivalence/Basic.lean`, line 248 | `thm:bessel-potential-integer-order` | Tau Ceti |  |
 | `TauCeti.Wkp.exists_mem_wkp0Submodule_value_ae_eq_mul` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/MeyersSerrin.lean`, line 201 | `prop:sobolev-zero-higher-order` | Tau Ceti |  |
 | `TauCeti.Wkp.exists_norm_iteratedFDeriv_toZeroAtInftyOne_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/CriticalEmbedding.lean`, line 323 | `thm:critical-embedding-order-n` | Tau Ceti |  |
+| `TauCeti.Wkp.exists_norm_le_mul_norm_toBesselPotentialSpace` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/NormEquivalence/Basic.lean`, line 320 | `thm:bessel-potential-integer-order` | Tau Ceti |  |
 | `TauCeti.Wkp.exists_norm_lowerOrder_le_of_isLipschitzDomainWith_image` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Wkp/Ehrling.lean`, line 103 | `thm:interpolation-lipschitz-domains` | Tau Ceti |  |
 | `TauCeti.Wkp.exists_norm_mul_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/Algebra.lean`, line 322 | `thm:sobolev-algebra` | Tau Ceti |  |
 | `TauCeti.Wkp.exists_polynomialProjection_norm_sub_le_of_isLipschitzDomainWith_image` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Wkp/DenyLions.lean`, line 138 | `thm:polynomial-approximation-sobolev` | Tau Ceti |  |
@@ -9965,13 +10075,18 @@ group.
 | `TauCeti.Wkp.norm_iteratedGradient_lowerOrder_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/Interpolation.lean`, line 339 | `thm:interpolation-zero-boundary-higher-order` | Tau Ceti |  |
 | `TauCeti.Wkp.norm_iteratedGradient_lowerOrder_le_of_mem_wkp0Submodule` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/Interpolation.lean`, line 285 | `thm:interpolation-zero-boundary-higher-order` | Tau Ceti |  |
 | `TauCeti.Wkp.norm_le_norm_value_add_sum_norm_lineDerivL` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/LineDeriv/Assembly.lean`, line 85 | `prop:sobolev-higher-order-recursion` | Tau Ceti |  |
+| `TauCeti.Wkp.norm_le_two_mul_pi_pow_mul_norm_toBesselPotentialSpace` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Plancherel.lean`, line 211 | `thm:bessel-potential-fourier` | Tau Ceti |  |
 | `TauCeti.Wkp.norm_lineDerivL_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/LineDeriv/Basic.lean`, line 1055 | `prop:sobolev-higher-order-recursion` | Tau Ceti |  |
+| `TauCeti.Wkp.norm_toBesselPotentialSpace_le_sqrt_pow_mul_norm` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Plancherel.lean`, line 200 | `thm:bessel-potential-fourier` | Tau Ceti |  |
+| `TauCeti.Wkp.norm_toBesselPotentialSpace_sq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Plancherel.lean`, line 145 | `thm:bessel-potential-fourier` | Tau Ceti |  |
+| `TauCeti.Wkp.norm_toBesselPotentialSpace_zero` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Plancherel.lean`, line 91 | `thm:bessel-potential-fourier` | Tau Ceti |  |
 | `TauCeti.Wkp.norm_toZeroAtInftyOne_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/CriticalEmbedding.lean`, line 186 | `thm:critical-embedding-order-n` | Tau Ceti |  |
 | `TauCeti.Wkp.not_dense_contDiffOn_representatives_top` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/Nonseparable.lean`, line 383 | `prop:sobolev-infinity-not-separable` | Tau Ceti |  |
 | `TauCeti.Wkp.not_separableSpace_top` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/Nonseparable.lean`, line 344 | `prop:sobolev-infinity-not-separable` | Tau Ceti |  |
 | `TauCeti.Wkp.seminorm` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/Wkp/Seminorm.lean`, line 99 | `def:sobolev-space-higher-order` | Tau Ceti |  |
 | `TauCeti.Wkp.seminorm_top_eq_zero_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/Polynomial.lean`, line 181 | `prop:vanishing-higher-derivatives` | Tau Ceti |  |
 | `TauCeti.Wkp.tendsto_iteratedFDeriv_toZeroAtInftyOne` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/CriticalEmbedding.lean`, line 331 | `thm:critical-embedding-order-n` | Tau Ceti |  |
+| `TauCeti.Wkp.toBesselPotentialSpace` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/BesselPotential/NormEquivalence/Basic.lean`, line 157 | `thm:bessel-potential-integer-order` | Tau Ceti |  |
 | `TauCeti.Wkp.toCkHolderSpace` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/BesselPotential/Holder.lean`, line 275 | `thm:sobolev-embeddings-higher-order` | Tau Ceti |  |
 | `TauCeti.Wkp.toCkHolderSpaceOne` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/Wkp/LipschitzRepresentative.lean`, line 88 | `thm:sobolev-embeddings-higher-order` | Tau Ceti |  |
 | `TauCeti.Wkp.toZeroAtInftyOne` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/Wkp/CriticalEmbedding.lean`, line 161 | `thm:critical-embedding-order-n` | Tau Ceti |  |
@@ -9985,6 +10100,9 @@ group.
 | `TauCeti.Wkp0.iteratedGradient_extendByZeroₗᵢ` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/Extension.lean`, line 176 | `prop:sobolev-zero-higher-order` | Tau Ceti |  |
 | `TauCeti.Wkp0.value_extendByZeroₗᵢ` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/Extension.lean`, line 152 | `prop:sobolev-zero-higher-order` | Tau Ceti |  |
 | `TauCeti.analyticSet_graph_iff_measurable` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/Graph.lean`, line 189 | `thm:borel-graph` | Tau Ceti |  |
+| `TauCeti.besselKernel` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/BesselPotential/Kernel.lean`, line 79 | `thm:bessel-kernel` | Tau Ceti |  |
+| `TauCeti.besselKernel_le_mul_norm_rpow` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Kernel.lean`, line 252 | `thm:bessel-kernel` | Tau Ceti |  |
+| `TauCeti.besselKernel_nonneg` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Kernel.lean`, line 107 | `thm:bessel-kernel` | Tau Ceti |  |
 | `TauCeti.bmoSeminorm` | Tau Ceti | def | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation.lean`, line 117 | `def:bounded-mean-oscillation` | Tau Ceti |  |
 | `TauCeti.bmoSeminorm_add_le` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation.lean`, line 187 | `prop:bmo-properties` | Tau Ceti |  |
 | `TauCeti.bmoSeminorm_comp_add_right` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation.lean`, line 652 | `prop:bmo-properties` | Tau Ceti |  |
@@ -10005,9 +10123,12 @@ group.
 | `TauCeti.exists_isMinOn_of_isSeqClosed_of_isBounded_sublevel` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/MinimizingSequence.lean`, line 282 | `thm:minimising-sequences` | Tau Ceti |  |
 | `TauCeti.exists_isMinOn_of_weak_closed` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/DirectMethod.lean`, line 92 | `thm:direct-method` | Tau Ceti |  |
 | `TauCeti.exists_isMinOn_of_weak_closed_of_isBounded_sublevel` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/DirectMethod.lean`, line 73 | `thm:direct-method` | Tau Ceti |  |
+| `TauCeti.exists_memSobolev_one_one_and_not_exists_wkp_value_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/NormEquivalence/ExponentOne.lean`, line 190 | `rem:bessel-potential-exponents` | Tau Ceti |  |
+| `TauCeti.exists_memSobolev_one_top_and_not_exists_wkp_value_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/NormEquivalence/Infinity.lean`, line 253 | `rem:bessel-potential-exponents` | Tau Ceti |  |
 | `TauCeti.exists_subseq_tendsto_toWeakSpace_isMinOn_of_seqLowerSemicontinuousOn` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/MinimizingSequence.lean`, line 136 | `thm:minimising-sequences` | Tau Ceti |  |
 | `TauCeti.exists_tendsto_sum_smul_of_tendsto_weak` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/Mazur.lean`, line 97 | `cor:weak-convex-combinations`, `thm:mazur` | Tau Ceti |  |
 | `TauCeti.exists_w1p_value_eq_log_log_not_memLp_top` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Local/LogLogExample.lean`, line 348 | `ex:log-log-sobolev` | Tau Ceti |  |
+| `TauCeti.fourier_besselKernel` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Kernel.lean`, line 159 | `thm:bessel-kernel` | Tau Ceti |  |
 | `TauCeti.hasBoundedSublevelsOn_iff_forall_exists_le_of_le_norm` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/BoundedSublevels.lean`, line 336 | `prop:coercive-criteria` | Tau Ceti |  |
 | `TauCeti.hasBoundedSublevelsOn_iff_seq` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/BoundedSublevels.lean`, line 310 | `prop:coercive-criteria` | Tau Ceti |  |
 | `TauCeti.hasBoundedSublevelsOn_iff_tendsto` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/BoundedSublevels.lean`, line 60 | `prop:coercive-criteria` | Tau Ceti |  |
@@ -10015,9 +10136,12 @@ group.
 | `TauCeti.hasWeakFDerivOn_logLogInterior` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Local/LogLogExample.lean`, line 317 | `ex:log-log-sobolev` | Tau Ceti |  |
 | `TauCeti.hasWeakFDerivOn_of_tendsto_lintegral_enorm_sub` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Limit.lean`, line 89 | `prop:weak-derivative-properties` | Tau Ceti |  |
 | `TauCeti.hasWeakIteratedLineDerivOn_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Iterated.lean`, line 138 | `def:weak-derivative-higher-order` | Tau Ceti |  |
+| `TauCeti.hasWeakLineDerivOn_iff_lineDerivOp_toTemperedDistribution_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/TemperedDistribution.lean`, line 140 | `thm:fourier-tempered` | Tau Ceti |  |
 | `TauCeti.hasWeakLineDerivOn_of_tendsto_inner_toLp` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/WeakLimit.lean`, line 89 | `prop:sobolev-weak-limits` | Tau Ceti |  |
 | `TauCeti.hasWeakLineDerivOn_of_tendsto_lintegral_enorm_sub` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Limit.lean`, line 49 | `prop:higher-weak-derivative-properties` | Tau Ceti |  |
 | `TauCeti.instSeparatingDualOfLocallyConvexSpace` | Tau Ceti | instance | `TauCeti/Analysis/LocallyConvex/Separation.lean`, line 63 | `cor:separating-dual` | Tau Ceti |  |
+| `TauCeti.integrable_besselKernel` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Kernel.lean`, line 138 | `thm:bessel-kernel` | Tau Ceti |  |
+| `TauCeti.integral_besselKernel` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Kernel.lean`, line 145 | `thm:bessel-kernel` | Tau Ceti |  |
 | `TauCeti.integral_hyperplane_norm_rpow_le_integral_halfSpace` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Trace/Hyperplane.lean`, line 124 | `lem:half-space-trace-inequality` | Tau Ceti |  |
 | `TauCeti.isBounded_roomsAndPassages` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/RoomsAndPassages.lean`, line 206 | `ex:rooms-and-passages` | Tau Ceti |  |
 | `TauCeti.isCompact_toWeakSpace_minimizers_of_isBounded` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/DirectMethod.lean`, line 104 | `thm:direct-method` | Tau Ceti |  |
@@ -10032,6 +10156,7 @@ group.
 | `TauCeti.lowerSemicontinuous_norm_rpow_comp_toWeakSpace_symm` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakSpace/Norm.lean`, line 93 | `cor:norm-weakly-lsc` | Tau Ceti |  |
 | `TauCeti.measurableSet_graph_iff_measurable` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/Graph.lean`, line 160 | `thm:borel-graph` | Tau Ceti |  |
 | `TauCeti.memBMO_log_norm` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation/Log.lean`, line 280 | `ex:log-bmo` | Tau Ceti |  |
+| `TauCeti.memLp_besselKernel` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Kernel.lean`, line 293 | `thm:bessel-kernel` | Tau Ceti |  |
 | `TauCeti.memLp_fderiv_logLogInterior` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Local/LogLogExample.lean`, line 237 | `ex:log-log-sobolev` | Tau Ceti |  |
 | `TauCeti.mycielski` | Tau Ceti | theorem | `TauCeti/Topology/Baire/Mycielski.lean`, line 166 | `thm:mycielski` | Tau Ceti |  |
 | `TauCeti.norm_normedBumpLp_le_one` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean`, line 182 | `lem:mollification` | Tau Ceti |  |
@@ -10054,6 +10179,8 @@ group.
 | `TauCeti.setLAverage_enorm_log_norm_sub_setAverage_ball_zero_eq` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation/Log.lean`, line 334 | `ex:log-bmo` | Tau Ceti |  |
 | `TauCeti.setLAverage_enorm_sub_setAverage_le` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Integral/Average/Oscillation.lean`, line 111 | `prop:bmo-properties` | Tau Ceti |  |
 | `TauCeti.setLIntegral_mul_enorm_sub_rpow_one_sub_finrank_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Morrey/Basic.lean`, line 104 | `lem:riesz-potential-bounds` | Tau Ceti |  |
+| `TauCeti.slobodeckijEnergy` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/Fractional/Basic.lean`, line 91 | `def:fractional-sobolev-space` | Tau Ceti |  |
+| `TauCeti.slobodeckijEnergy_eq_lintegral_eLpNorm_rpow` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Fractional/Basic.lean`, line 184 | `prop:fractional-sobolev-comparison` | Tau Ceti |  |
 | `TauCeti.tendsto_logLogInterior` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Local/LogLogExample.lean`, line 136 | `ex:log-log-sobolev` | Tau Ceti |  |
 | `TauCeti.tendsto_normedBumpLp` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean`, line 212 | `lem:mollification` | Tau Ceti |  |
 | `TauCeti.tendsto_toWeakSpace_of_seqLowerSemicontinuousOn_of_unique_isMinOn` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/MinimizingSequence.lean`, line 226 | `thm:minimising-sequences` | Tau Ceti |  |
@@ -10068,6 +10195,17 @@ group.
 | `TauCeti.w1pVanishingOnSubmodule_frontier` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/BoundaryPart.lean`, line 303 | `prop:sobolev-partial-boundary` | Tau Ceti |  |
 | `TauCeti.wkp0Submodule` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/Wkp/Zero.lean`, line 393 | `def:sobolev-zero-higher-order` | Tau Ceti |  |
 | `TauCeti.wkp0Submodule_top_eq_top` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/Density.lean`, line 139 | `prop:sobolev-zero-higher-order` | Tau Ceti |  |
+| `TemperedDistribution.MemSobolev.exists_contDiff_ae_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Embedding.lean`, line 468 | `thm:bessel-potential-embedding` | Tau Ceti |  |
+| `TemperedDistribution.MemSobolev.exists_wkp_value_ae_eq_comp` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/NormEquivalence/Basic.lean`, line 367 | `thm:bessel-potential-integer-order` | Tau Ceti |  |
+| `TemperedDistribution.MemSobolev.exists_zeroAtInftyContinuousMap_ae_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Embedding.lean`, line 156 | `thm:bessel-potential-embedding` | Tau Ceti |  |
+| `TemperedDistribution.MemSobolev.mul` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Algebra.lean`, line 145 | `thm:bessel-potential-algebra` | Tau Ceti |  |
+| `TemperedDistribution.MemSobolev.of_add_of_inv_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/SobolevEmbedding.lean`, line 181 | `thm:bessel-potential-embedding` | Tau Ceti |  |
+| `TemperedDistribution.MemSobolev.tendsto_iteratedFDeriv_cocompact_of_ae_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Embedding.lean`, line 515 | `thm:bessel-potential-embedding` | Tau Ceti |  |
+| `TemperedDistribution.exists_besselPotential_neg_eq_and_norm_le_norm` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Inclusion.lean`, line 436 | `thm:bessel-kernel` | Tau Ceti |  |
+| `TemperedDistribution.exists_fourierMultiplierCLM_toTemperedDistribution_eq_of_eLpNorm_le` | Tau Ceti | theorem | `TauCeti/Analysis/Distribution/TemperedDistribution/Convolution.lean`, line 188 | `prop:fourier-multipliers` | Tau Ceti |  |
+| `TemperedDistribution.exists_norm_iteratedFDeriv_le_mul_norm_toBesselPotentialSpace` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Embedding.lean`, line 527 | `thm:bessel-potential-embedding` | Tau Ceti |  |
+| `TemperedDistribution.exists_norm_toBesselPotentialSpace_mul_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Algebra.lean`, line 175 | `thm:bessel-potential-algebra` | Tau Ceti |  |
+| `TemperedDistribution.memSobolev_neg_of_norm_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Duality.lean`, line 335 | `thm:bessel-potential-duality` | Tau Ceti |  |
 | `WeakDual.isCompact_polar_of_mem_nhds` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakDual/BanachAlaoglu.lean`, line 73 | `thm:tvs-banach-alaoglu` | Tau Ceti |  |
 | `WithSeminorms.hasBasis_frechetSeminorm_lt` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/SeminormMetric.lean`, line 146 | `thm:locally-convex-metrizable` | Tau Ceti |  |
 | `WithSeminorms.toNormedAddCommGroup` | Tau Ceti | abbrev | `TauCeti/Analysis/LocallyConvex/SeminormMetric.lean`, line 220 | `thm:locally-convex-metrizable` | Tau Ceti |  |
