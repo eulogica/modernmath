@@ -163,6 +163,7 @@ stem	primary	secondary	note
 12-field-theory/07-galois-correspondence	12F10		
 12-field-theory/08-finite-fields	12E20	11T06	
 12-field-theory/09-valuation-rings	12J20	13A18 13F30	valuation rings as rings (13F30) and valuations with values in an ordered abelian group (13A18)
+12-field-theory/10-extensions-of-valuations	12J20	13F30 13B22	domination of local rings (13F30) and integral closures as intersections of valuation rings (13B22)
 13-commutative-algebra/01-prime-ideals-and-localisation	13A15	13B30	rings of fractions (13B30)
 13-commutative-algebra/02-primary-decomposition	13A15	13E05	Noetherian rings (13E05)
 13-commutative-algebra/03-integral-extensions	13B21	13B22	integral closure (13B22)
