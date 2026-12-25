@@ -17677,7 +17677,9 @@
     "Cardinal.mul_lt_of_lt",
     "Cardinal.sum_le_mk_mul_iSup",
     "Cardinal.mk_iUnion_le_sum_mk",
-    "IsNormalClosure"
+    "IsNormalClosure",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "Algebra.IsAlgebraic.isSeparable_of_perfectField": {
@@ -17837,7 +17839,9 @@
     "IsIntegral",
     "isIntegral_algHom_iff",
     "IsAlgebraic",
-    "Algebra.IsAlgebraic"
+    "Algebra.IsAlgebraic",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "Algebra.IsAlgebraic.perfectField": {
@@ -17983,7 +17987,9 @@
     "ConditionallyCompleteLinearOrder",
     "isIntegral_algHom_iff",
     "IsIntegral.fg_adjoin_singleton",
-    "fg_adjoin_of_finite"
+    "fg_adjoin_of_finite",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "Algebra.IsAlgebraic.tower_bot": {
@@ -18198,7 +18204,9 @@
     "Module.Finite.trans",
     "fg_adjoin_of_finite",
     "IsReduced",
-    "Transcendental"
+    "Transcendental",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "Algebra.IsIntegral": {
@@ -18903,7 +18911,9 @@
     "Cardinal.le_range_of_union_finset_eq_univ",
     "Polynomial.rootMultiplicity_expand_pow",
     "Polynomial.exists_separable_of_irreducible",
-    "IntermediateField.finiteDimensional_adjoin"
+    "IntermediateField.finiteDimensional_adjoin",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "Algebra.finite_iff_isIntegral_and_finiteType": {
@@ -19015,7 +19025,9 @@
     "Cardinal.infinite_iff",
     "Cardinal.lt_aleph0_iff_finite",
     "ConditionallyCompleteLinearOrder",
-    "isIntegral_algHom_iff"
+    "isIntegral_algHom_iff",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "Algebra.isSeparable_tower_bot_of_isSeparable": {
@@ -19360,7 +19372,9 @@
     "fg_adjoin_of_finite",
     "IsAlgClosed.of_exists_root",
     "IsAlgClosed",
-    "IsAlgClosure"
+    "IsAlgClosure",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "AlgebraicClosure.isAlgebraic": {
@@ -19564,7 +19578,9 @@
     "isIntegral_algHom_iff",
     "IsIntegral.fg_adjoin_singleton",
     "IsAlgebraic",
-    "Algebra.IsAlgebraic"
+    "Algebra.IsAlgebraic",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "AlgebraicTopology.singularChainComplexFunctor": {
@@ -223123,7 +223139,9 @@
     "not_acc_iff_exists_descending_chain",
     "acc_def",
     "WellFounded.induction'",
-    "ClassGroup"
+    "ClassGroup",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "Classical.allZFSetDefinable": {
@@ -478392,7 +478410,9 @@
     "Field.finSepDegree_dvd_finrank",
     "Algebra.IsSeparable.trans",
     "IntermediateField.finiteDimensional_adjoin",
-    "separableClosure.isSeparable"
+    "separableClosure.isSeparable",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "Field.embEquivOfIsAlgClosed": {
@@ -478699,7 +478719,9 @@
     "IntermediateField.algHomAdjoinIntegralEquiv_symm_apply_gen",
     "IntermediateField.normal_iSup",
     "Algebra.IsAlgebraic.of_finite",
-    "Field.Emb"
+    "Field.Emb",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "Field.embProdEmbOfIsAlgebraic": {
@@ -479038,7 +479060,9 @@
     "IntermediateField.algHomAdjoinIntegralEquiv_symm_apply_gen",
     "IntermediateField.normal_iSup",
     "Algebra.IsAlgebraic.of_finite",
-    "Field.Emb"
+    "Field.Emb",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "Field.exists_primitive_element": {
@@ -479603,7 +479627,9 @@
     "IsSemisimpleRing",
     "PrincipalIdealRing.to_uniqueFactorizationMonoid",
     "dvd_gcd_iff",
-    "IsUnit.mul_iff"
+    "IsUnit.mul_iff",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "Field.finSepDegree": {
@@ -480140,7 +480166,9 @@
     "Polynomial.exists_separable_of_irreducible",
     "IntermediateField.adjoin.finrank",
     "IntermediateField.finSepDegree_adjoin_simple_eq_natSepDegree",
-    "IntermediateField.fg_of_noetherian"
+    "IntermediateField.fg_of_noetherian",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "Field.finSepDegree_eq": {
@@ -480561,7 +480589,9 @@
     "IsPurelyInseparable",
     "isPurelyInseparable_iff_pow_mem",
     "minpoly.natDegree_eq_one_iff",
-    "isPurelyInseparable_iff_minpoly_eq_X_pow_sub_C"
+    "isPurelyInseparable_iff_minpoly_eq_X_pow_sub_C",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "Field.finSepDegree_eq_finrank_iff": {
@@ -480989,7 +481019,9 @@
     "Module.Basis.maximal",
     "Cardinal.le_range_of_union_finset_eq_univ",
     "Polynomial.rootMultiplicity_expand_pow",
-    "Polynomial.exists_separable_of_irreducible"
+    "Polynomial.exists_separable_of_irreducible",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "Field.finSepDegree_eq_of_isAlgClosed": {
@@ -481300,7 +481332,9 @@
     "IntermediateField.normal_iSup",
     "Algebra.IsAlgebraic.of_finite",
     "Field.Emb",
-    "Field.finSepDegree"
+    "Field.finSepDegree",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "Field.finSepDegree_mul_finInsepDegree": {
@@ -481739,7 +481773,9 @@
     "IsPurelyInseparable",
     "isPurelyInseparable_iff_pow_mem",
     "minpoly.natDegree_eq_one_iff",
-    "isPurelyInseparable_iff_minpoly_eq_X_pow_sub_C"
+    "isPurelyInseparable_iff_minpoly_eq_X_pow_sub_C",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "Field.finSepDegree_mul_finSepDegree_of_isAlgebraic": {
@@ -482071,7 +482107,9 @@
     "Algebra.IsAlgebraic.of_finite",
     "Field.Emb",
     "Cardinal.mk_prod",
-    "Field.finSepDegree"
+    "Field.finSepDegree",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "Field.finite_intermediateField_of_exists_primitive_element": {
@@ -482416,7 +482454,9 @@
     "PrincipalIdealRing.to_uniqueFactorizationMonoid",
     "dvd_gcd_iff",
     "IsUnit.mul_iff",
-    "Algebra.IsAlgebraic"
+    "Algebra.IsAlgebraic",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "Filter": {
@@ -490979,7 +491019,9 @@
     "ENat.card_sum",
     "Algebra.IsIntegral",
     "IsIntegral",
-    "isIntegral_algHom_iff"
+    "isIntegral_algHom_iff",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "FiniteField.card": {
@@ -491525,7 +491567,9 @@
     "Cardinal.le_range_of_union_finset_eq_univ",
     "Polynomial.rootMultiplicity_expand_pow",
     "Polynomial.exists_separable_of_irreducible",
-    "Algebra.IsSeparable.trans"
+    "Algebra.IsSeparable.trans",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "FiniteField.frobeniusAlgEquivOfAlgebraic": {
@@ -492638,7 +492682,9 @@
     "IsAlgebraic",
     "Algebra.IsAlgebraic",
     "FiniteField.frobeniusAlgEquivOfAlgebraic",
-    "Algebra.IsAlgebraic.algHom_bijective"
+    "Algebra.IsAlgebraic.algHom_bijective",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "FiniteField.pow_card": {
@@ -493382,7 +493428,9 @@
     "Cardinal.sum_le_mk_mul_iSup",
     "Cardinal.mk_iUnion_le_sum_mk",
     "fg_adjoin_of_finite",
-    "IsIntegral.fg_adjoin_singleton"
+    "IsIntegral.fg_adjoin_singleton",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "FiniteField.roots_X_pow_card_sub_X": {
@@ -551824,7 +551872,9 @@
     "IsReduced",
     "FixedPoints.subfield",
     "Cardinal.card_le_of",
-    "Cardinal.exists_finset_eq_card"
+    "Cardinal.exists_finset_eq_card",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "FixedPoints.subfield": {
@@ -552186,7 +552236,9 @@
     "FixedPoints.finrank_eq_card",
     "FixedPoints.subfield",
     "Cardinal.card_le_of",
-    "Cardinal.exists_finset_eq_card"
+    "Cardinal.exists_finset_eq_card",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "FourierTransform.fourierCLE": {
@@ -552475,7 +552527,9 @@
     "Ideal.uniqueFactorizationMonoid",
     "Ideal.dvd_iff_le",
     "IsReduced",
-    "FractionalIdeal.count_mul"
+    "FractionalIdeal.count_mul",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "FractionalIdeal.count_mono": {
@@ -552693,7 +552747,9 @@
     "WellFounded.induction'",
     "Ideal.uniqueFactorizationMonoid",
     "IsUnit.mul_iff",
-    "FractionalIdeal.count_mul"
+    "FractionalIdeal.count_mul",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "FractionalIdeal.count_mul": {
@@ -552910,7 +552966,9 @@
     "acc_def",
     "WellFounded.induction'",
     "Ideal.uniqueFactorizationMonoid",
-    "Ideal.dvd_iff_le"
+    "Ideal.dvd_iff_le",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "FractionalIdeal.fg_of_isUnit": {
@@ -553184,7 +553242,9 @@
     "WellFounded.induction'",
     "IsUnit.mul_iff",
     "dvd_gcd_iff",
-    "IsReduced"
+    "IsReduced",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "FractionalIdeal.isFractional_div_of_ne_zero": {
@@ -553656,7 +553716,9 @@
     "Ideal.IsPrime.mul_le",
     "not_acc_iff_exists_descending_chain",
     "acc_def",
-    "WellFounded.induction'"
+    "WellFounded.induction'",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "FractionalIdeal.spanSingleton_mul_inv": {
@@ -553971,7 +554033,9 @@
     "dvd_gcd_iff",
     "Ideal.dvd_iff_le",
     "Ideal.uniqueFactorizationMonoid",
-    "IsUnit.mul_iff"
+    "IsUnit.mul_iff",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "FrechetUrysohnSpace": {
@@ -616533,7 +616597,9 @@
     "Ideal.IsPrime.mul_le",
     "not_acc_iff_exists_descending_chain",
     "acc_def",
-    "WellFounded.induction'"
+    "WellFounded.induction'",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "Ideal.eq_top_of_norm_lt_one": {
@@ -623012,7 +623078,9 @@
     "Ideal.IsPrime.mul_le",
     "not_acc_iff_exists_descending_chain",
     "acc_def",
-    "WellFounded.induction'"
+    "WellFounded.induction'",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "IncidenceAlgebra": {
@@ -626703,7 +626771,9 @@
     "Algebra.IsAlgebraic.isNormalClosure_normalClosure",
     "IsNormalClosure",
     "IsNormalClosure.normal",
-    "normalClosure.is_finiteDimensional"
+    "normalClosure.is_finiteDimensional",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "InitialSeg": {
@@ -653675,7 +653745,9 @@
     "Cardinal.sum_le_mk_mul_iSup",
     "Cardinal.mk_iUnion_le_sum_mk",
     "IntermediateField.adjoin",
-    "IntermediateField"
+    "IntermediateField",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "IntermediateField.adjoin_toSubalgebra_of_isAlgebraic": {
@@ -653941,7 +654013,9 @@
     "Cardinal.sum_le_mk_mul_iSup",
     "Cardinal.mk_iUnion_le_sum_mk",
     "IntermediateField.adjoin",
-    "IntermediateField"
+    "IntermediateField",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "IntermediateField.algHomAdjoinIntegralEquiv": {
@@ -654705,7 +654779,9 @@
     "minpoly.algHom_eq",
     "Module.Basis.constr_basis",
     "Field.Emb",
-    "Field.finSepDegree"
+    "Field.finSepDegree",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "IntermediateField.finSepDegree_adjoin_simple_eq_natSepDegree": {
@@ -655059,7 +655135,9 @@
     "AdjoinRoot.powerBasis",
     "Module.Basis.constr_basis",
     "Field.Emb",
-    "Field.finSepDegree"
+    "Field.finSepDegree",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "IntermediateField.finiteDimensional_adjoin": {
@@ -655369,7 +655447,9 @@
     "AdjoinRoot.instField",
     "Ideal.IsMaximal",
     "minpoly.irreducible",
-    "AdjoinRoot.powerBasis"
+    "AdjoinRoot.powerBasis",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "IntermediateField.finrank_eq_fixingSubgroup_index": {
@@ -655797,7 +655877,9 @@
     "orderOf_pow",
     "IntermediateField.fg_of_noetherian",
     "Algebra.isSeparable_tower_bot_of_isSeparable",
-    "normalClosure.is_finiteDimensional"
+    "normalClosure.is_finiteDimensional",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "IntermediateField.fixedField": {
@@ -656222,7 +656304,9 @@
     "Cardinal.mk_iUnion_le_sum_mk",
     "IntermediateField",
     "IntermediateField.adjoin",
-    "le_algebraicClosure_iff"
+    "le_algebraicClosure_iff",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "IntermediateField.isSeparable_adjoin_iff_isSeparable": {
@@ -656615,7 +656699,9 @@
     "Polynomial.rootMultiplicity_expand_pow",
     "Polynomial.exists_separable_of_irreducible",
     "Algebra.IsSeparable.trans",
-    "IntermediateField.finiteDimensional_adjoin"
+    "IntermediateField.finiteDimensional_adjoin",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "IntermediateField.normalClosure_le_iff_of_normal": {
@@ -657216,7 +657302,9 @@
     "IntermediateField.adjoin_toSubalgebra_of_isAlgebraic",
     "integralClosure",
     "IsIntegral.of_mem_of_fg",
-    "Algebra.IsAlgebraic.of_finite"
+    "Algebra.IsAlgebraic.of_finite",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "IntermediateField.normal_iff_forall_fieldRange_eq": {
@@ -657546,7 +657634,9 @@
     "IsUnit.mul_iff",
     "Polynomial.SplittingField",
     "IntermediateField.normal_iSup",
-    "Algebra.IsAlgebraic.algHom_bijective"
+    "Algebra.IsAlgebraic.algHom_bijective",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "IntermediateField.normal_iff_forall_fieldRange_le": {
@@ -657888,7 +657978,9 @@
     "IsUnit.mul_iff",
     "Polynomial.SplittingField",
     "IntermediateField.normal_iSup",
-    "Algebra.IsAlgebraic.algHom_bijective"
+    "Algebra.IsAlgebraic.algHom_bijective",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "IntermediateField.normal_iff_forall_map_eq'": {
@@ -658217,7 +658309,9 @@
     "Polynomial.SplittingField",
     "IntermediateField.normal_iSup",
     "IntermediateField.normal_iff_forall_fieldRange_eq",
-    "IntermediateField.normal_iff_forall_fieldRange_le"
+    "IntermediateField.normal_iff_forall_fieldRange_le",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "IntermediateField.restrictNormalHomSupProd_injective": {
@@ -658994,7 +659088,9 @@
     "IsCoprime.mul_dvd",
     "IsLocalization",
     "IsLocalization.injective",
-    "IntermediateField.fg_of_noetherian"
+    "IntermediateField.fg_of_noetherian",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "IntermediateField.splits_of_mem_adjoin": {
@@ -659354,7 +659450,9 @@
     "IsUnit.mul_iff",
     "Polynomial.SplittingField",
     "IntermediateField.normal_iSup",
-    "Algebra.IsAlgebraic.of_finite"
+    "Algebra.IsAlgebraic.of_finite",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "Irrational.eventually_forall_le_dist_cast_div": {
@@ -660650,7 +660748,9 @@
     "Algebra.IsIntegral",
     "isIntegral_algHom_iff",
     "Algebra.IsAlgebraic",
-    "Algebra.IsAlgebraic.algHom_bijective"
+    "Algebra.IsAlgebraic.algHom_bijective",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "Irreducible.separable": {
@@ -662560,7 +662660,9 @@
     "minpoly.irreducible",
     "AdjoinRoot.powerBasis",
     "Module.Basis.constr_basis",
-    "IsLocalRing"
+    "IsLocalRing",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "IsAlgClosed.of_exists_root": {
@@ -664077,7 +664179,9 @@
     "minpoly.irreducible",
     "AdjoinRoot.powerBasis",
     "Module.Basis.constr_basis",
-    "IsLocalRing"
+    "IsLocalRing",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "IsAlgClosure.equivOfEquiv": {
@@ -664369,7 +664473,9 @@
     "minpoly.irreducible",
     "AdjoinRoot.powerBasis",
     "Module.Basis.constr_basis",
-    "IsLocalRing"
+    "IsLocalRing",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "IsAlgClosure.equivOfEquiv_algebraMap": {
@@ -664670,7 +664776,9 @@
     "AdjoinRoot.powerBasis",
     "Module.Basis.constr_basis",
     "IsLocalRing",
-    "IsAlgClosure.equivOfEquiv"
+    "IsAlgClosure.equivOfEquiv",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "IsAlgClosure.of_splits": {
@@ -664853,7 +664961,9 @@
     "WellFounded.prod_lex",
     "IsUnit.mul_iff",
     "IsAlgClosed",
-    "IsAlgClosure"
+    "IsAlgClosure",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "IsAlgebraic": {
@@ -701845,7 +701955,9 @@
     "acc_def",
     "WellFounded.induction'",
     "Ideal.uniqueFactorizationMonoid",
-    "dvd_gcd_iff"
+    "dvd_gcd_iff",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "IsDedekindDomain.exists_add_spanSingleton_mul_eq": {
@@ -702064,7 +702176,9 @@
     "IsCoprime",
     "Ideal.prod_eq_iInf_of_pairwise_isCoprime",
     "Ideal.uniqueFactorizationMonoid",
-    "IsUnit.mul_iff"
+    "IsUnit.mul_iff",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "IsDedekindDomain.exists_eq_span_pair": {
@@ -702262,7 +702376,9 @@
     "IsCoprime",
     "Ideal.prod_eq_iInf_of_pairwise_isCoprime",
     "Ideal.uniqueFactorizationMonoid",
-    "IsUnit.mul_iff"
+    "IsUnit.mul_iff",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "IsDenseEmbedding": {
@@ -706169,7 +706285,9 @@
     "MvPolynomial.isNoetherianRing",
     "Polynomial.isNoetherianRing",
     "isNoetherianRing_of_surjective",
-    "Submodule.exists_mem_and_smul_eq_self_of_fg_of_le_smul"
+    "Submodule.exists_mem_and_smul_eq_self_of_fg_of_le_smul",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "IsDiscreteValuationRing.eq_unit_mul_pow_irreducible": {
@@ -708359,7 +708477,9 @@
     "IsCoprime.mul_dvd",
     "IsLocalization",
     "IsLocalization.injective",
-    "IntermediateField.fg_of_noetherian"
+    "IntermediateField.fg_of_noetherian",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "IsGalois.fixingSubgroup_normal_of_isGalois": {
@@ -708716,7 +708836,9 @@
     "IntermediateField.normal_iSup",
     "IntermediateField.normal_iff_forall_fieldRange_eq",
     "IntermediateField.normal_iff_forall_fieldRange_le",
-    "IsGalois.map_fixingSubgroup"
+    "IsGalois.map_fixingSubgroup",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "IsGalois.intermediateFieldEquivSubgroup": {
@@ -709088,7 +709210,9 @@
     "IsCoprime.mul_dvd",
     "IsLocalization",
     "IsLocalization.injective",
-    "IntermediateField.fg_of_noetherian"
+    "IntermediateField.fg_of_noetherian",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "IsGalois.map_fixingSubgroup": {
@@ -709541,7 +709665,9 @@
     "Polynomial.SplittingField",
     "IntermediateField.normal_iSup",
     "Algebra.isSeparable_tower_bot_of_isSeparable",
-    "AlgEquiv.restrictNormalHom_surjective"
+    "AlgEquiv.restrictNormalHom_surjective",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "IsGalois.of_fixedField_normal_subgroup": {
@@ -709915,7 +710041,9 @@
     "IntermediateField.normal_iSup",
     "Algebra.isSeparable_tower_bot_of_isSeparable",
     "IntermediateField.fixedField",
-    "FixedPoints.subfield"
+    "FixedPoints.subfield",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "IsGalois.of_fixed_field": {
@@ -710453,7 +710581,9 @@
     "Function.iterate_injOn_Iio_minimalPeriod",
     "Function.minimalPeriod_pos_iff_mem_periodicPts",
     "Function.IsPeriodicPt.apply_iterate",
-    "orderOf_pow"
+    "orderOf_pow",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "IsGalois.tfae": {
@@ -710908,7 +711038,9 @@
     "orderOf_pow",
     "IsGalois.intermediateFieldEquivSubgroup",
     "Nat.bijective_iff_injective_and_card",
-    "Module.Finite.left"
+    "Module.Finite.left",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "IsGalois.tower_top_intermediateField": {
@@ -716636,7 +716768,9 @@
     "ConditionallyCompleteLinearOrder",
     "Algebra.IsIntegral",
     "IsIntegral",
-    "isIntegral_algHom_iff"
+    "isIntegral_algHom_iff",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "IsIntegralClosure.finite": {
@@ -717014,7 +717148,11 @@
     "Ideal.IsPrime",
     "IsDedekindDomain",
     "UniqueFactorizationMonoid.instIsIntegrallyClosed",
-    "isIntegrallyClosed_iff"
+    "isIntegrallyClosed_iff",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap",
+    "AlternatingMap.map_perm",
+    "AlternatingMap.map_swap"
    ]
   },
   "IsIntegralClosure.isDedekindDomain": {
@@ -717416,7 +717554,11 @@
     "Algebra.IsAlgebraic.trans",
     "IsPrincipalIdealRing.isDedekindDomain",
     "UniqueFactorizationMonoid.instIsIntegrallyClosed",
-    "IsIntegralClosure.isFractionRing_of_finite_extension"
+    "IsIntegralClosure.isFractionRing_of_finite_extension",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap",
+    "AlternatingMap.map_perm",
+    "AlternatingMap.map_swap"
    ]
   },
   "IsIntegralClosure.isFractionRing_of_finite_extension": {
@@ -717567,7 +717709,9 @@
     "ConditionallyCompleteLinearOrder",
     "Algebra.IsIntegral",
     "isIntegral_algHom_iff",
-    "IsLocalization.injective"
+    "IsLocalization.injective",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "IsIntegrallyClosed": {
@@ -723801,7 +723945,9 @@
     "IsIntegral.of_mem_of_fg",
     "IsIntegral.fg_adjoin_singleton",
     "IsLocalization.map_eq_zero_iff",
-    "integralClosure"
+    "integralClosure",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "IsLocalization.isDedekindDomain": {
@@ -728355,7 +728501,9 @@
     "Polynomial.SplittingField",
     "IntermediateField.normal_iSup",
     "Algebra.IsAlgebraic.of_finite",
-    "IntermediateField.exists_algHom_of_adjoin_splits"
+    "IntermediateField.exists_algHom_of_adjoin_splits",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "IsNormalClosure.normal": {
@@ -728690,7 +728838,9 @@
     "Algebra.IsAlgebraic",
     "Normal",
     "IntermediateField.normal_iSup",
-    "Algebra.IsAlgebraic.of_finite"
+    "Algebra.IsAlgebraic.of_finite",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "IsNowhereDense": {
@@ -741140,7 +741290,9 @@
     "Ideal.IsPrime.mul_le",
     "not_acc_iff_exists_descending_chain",
     "acc_def",
-    "WellFounded.induction'"
+    "WellFounded.induction'",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "IsPrincipalIdealRing.of_isDedekindDomain_of_uniqueFactorizationMonoid": {
@@ -742668,7 +742820,9 @@
     "Module.Finite.right",
     "Module.finrank_mul_finrank",
     "IntermediateField.adjoin.finrank",
-    "isPurelyInseparable_iff_minpoly_eq_X_pow_sub_C"
+    "isPurelyInseparable_iff_minpoly_eq_X_pow_sub_C",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "IsQuasiSeparated": {
@@ -1038986,7 +1039140,9 @@
     "Cardinal.lt_aleph0_iff_finite",
     "ConditionallyCompleteLinearOrder",
     "Algebra.IsIntegral",
-    "IsIntegral"
+    "IsIntegral",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "Module.Finite.left": {
@@ -1048770,7 +1048926,9 @@
     "fg_adjoin_of_finite",
     "Ideal.isMaximal_comap_of_isIntegral_of_isMaximal",
     "Localization.Away",
-    "isJacobsonRing_iff_sInf_maximal"
+    "isJacobsonRing_iff_sInf_maximal",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "MvPolynomial.combinatorial_nullstellensatz_exists_eval_ne_zero": {
@@ -1049524,7 +1049682,9 @@
     "fg_adjoin_of_finite",
     "Ideal.isMaximal_comap_of_isIntegral_of_isMaximal",
     "Localization.Away",
-    "isJacobsonRing_iff_sInf_maximal"
+    "isJacobsonRing_iff_sInf_maximal",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "MvPolynomial.isNoetherianRing": {
@@ -1050032,7 +1050192,9 @@
     "fg_adjoin_of_finite",
     "Ideal.isMaximal_comap_of_isIntegral_of_isMaximal",
     "Localization.Away",
-    "isJacobsonRing_iff_sInf_maximal"
+    "isJacobsonRing_iff_sInf_maximal",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "MvPolynomial.zeroLocus": {
@@ -1060788,7 +1060950,40 @@
     "Nat.factorization_choose",
     "Nat.factorization_factorial",
     "Nat.pow_factorization_choose_le",
-    "Nat.factorization_centralBinom_of_two_mul_self_lt_three_mul"
+    "Nat.factorization_centralBinom_of_two_mul_self_lt_three_mul",
+    "ContinuousMultilinearMap",
+    "ContinuousMultilinearMap.hasOpNorm",
+    "ContinuousMultilinearMap.le_opNorm",
+    "ContinuousMultilinearMap.isLeast_opNorm",
+    "MultilinearMap.exists_bound_of_continuous",
+    "continuousMultilinearCurryRightEquiv",
+    "MultilinearMap.continuous_of_bound",
+    "MultilinearMap.norm_image_sub_le_of_bound",
+    "MultilinearMap.norm_image_sub_le_of_bound'",
+    "ContinuousMultilinearMap.normedSpace",
+    "ContinuousMultilinearMap.normedAddCommGroup",
+    "ContinuousMultilinearMap.norm_image_sub_le",
+    "ContinuousMultilinearMap.curryFinFinset",
+    "ContinuousMultilinearMap.currySumEquiv",
+    "ContinuousMultilinearMap.domDomCongrₗᵢ",
+    "ContinuousMultilinearMap.norm_domDomCongr",
+    "ContinuousMultilinearMap.instCompleteSpace",
+    "ContinuousLinearMap.norm_compContinuousMultilinearMap_le",
+    "continuousMultilinearCurryLeftEquiv",
+    "HasFDerivAt",
+    "Bornology.IsVonNBounded.image_multilinear",
+    "Bornology.IsVonNBounded.image_multilinear'",
+    "ContinuousMultilinearMap.opNorm_prod",
+    "ContinuousMultilinearMap.prodL",
+    "ContinuousMultilinearMap.opNorm_pi",
+    "ContinuousLinearMap.hasFDerivAt",
+    "ContinuousMultilinearMap.linearDeriv_apply",
+    "ContinuousMultilinearMap.apply",
+    "HasFDerivAt.continuousAt",
+    "ContinuousLinearMap.compL",
+    "HasFDerivAt.unique",
+    "DifferentiableAt",
+    "iteratedFDeriv"
    ]
   },
   "Nat.factorization": {
@@ -1078913,7 +1079108,9 @@
     "Cardinal.enat_gc",
     "Algebra.IsIntegral",
     "Algebra.IsAlgebraic",
-    "Normal"
+    "Normal",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "Normal.tower_top_of_normal": {
@@ -1191874,7 +1192071,9 @@
     "IsUnit.mul_iff",
     "LocallyFiniteOrder",
     "Nat.prime_iff",
-    "Nat.Prime.dvd_mul"
+    "Nat.Prime.dvd_mul",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "PerfectRing.toPerfectField": {
@@ -1215361,7 +1215560,9 @@
     "Function.minimalPeriod_pos_iff_mem_periodicPts",
     "Function.IsPeriodicPt.apply_iterate",
     "orderOf_pow",
-    "Polynomial.Gal"
+    "Polynomial.Gal",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "Polynomial.Gal.galActionHom_injective": {
@@ -1216047,7 +1216248,9 @@
     "IntermediateField.adjoin_toSubalgebra_of_isAlgebraic",
     "integralClosure",
     "IsIntegral.of_mem_of_fg",
-    "minpoly.eq_of_irreducible_of_monic"
+    "minpoly.eq_of_irreducible_of_monic",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "Polynomial.Irreducible.natDegree_dvd_finrank": {
@@ -1216719,7 +1216922,9 @@
     "Cardinal.sum_le_mk_mul_iSup",
     "Cardinal.mk_iUnion_le_sum_mk",
     "fg_adjoin_of_finite",
-    "IsIntegral.fg_adjoin_singleton"
+    "IsIntegral.fg_adjoin_singleton",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "Polynomial.IsSplittingField.splittingField": {
@@ -1217328,7 +1217533,9 @@
     "Cardinal.lt_aleph0_iff_finite",
     "ConditionallyCompleteLinearOrder",
     "isIntegral_algHom_iff",
-    "IsIntegral.fg_adjoin_singleton"
+    "IsIntegral.fg_adjoin_singleton",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "Polynomial.exists_separable_of_irreducible": {
@@ -1217823,7 +1218030,9 @@
     "Algebra.IsIntegral",
     "isIntegral_algHom_iff",
     "Algebra.IsAlgebraic",
-    "Algebra.IsAlgebraic.algHom_bijective"
+    "Algebra.IsAlgebraic.algHom_bijective",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "Polynomial.isCoveringMapOn_eval": {
@@ -1259571,7 +1259780,9 @@
     "StarRing",
     "IsReduced",
     "Int.ModEq",
-    "Int.modEq_iff_dvd"
+    "Int.modEq_iff_dvd",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "QuadraticAlgebra.Int.isIntegrallyClosed_iff": {
@@ -1259738,7 +1259949,9 @@
     "IsCoprime",
     "IsCoprime.mul_left",
     "Int.ModEq",
-    "Int.modEq_iff_dvd"
+    "Int.modEq_iff_dvd",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "QuasiCompleteSpace": {
@@ -1722876,7 +1723089,9 @@
     "Cardinal.mul_lt_of_lt",
     "Cardinal.sum_le_mk_mul_iSup",
     "Cardinal.mk_iUnion_le_sum_mk",
-    "IntermediateField"
+    "IntermediateField",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "algebraicClosure.algebraicClosure_eq_bot": {
@@ -1723187,7 +1723402,9 @@
     "isIntegral_trans",
     "Module.Finite.trans",
     "fg_adjoin_of_finite",
-    "IntermediateField.adjoin"
+    "IntermediateField.adjoin",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "algebraicClosure.isAlgClosure": {
@@ -1723510,7 +1723727,9 @@
     "IsSemisimpleRing",
     "PrincipalIdealRing.to_uniqueFactorizationMonoid",
     "dvd_gcd_iff",
-    "IsAlgClosure"
+    "IsAlgClosure",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "algebraicClosure.isAlgebraic": {
@@ -1723791,7 +1724010,9 @@
     "Ordinal.sSup_ord",
     "Cardinal.mul_lt_of_lt",
     "Cardinal.sum_le_mk_mul_iSup",
-    "Cardinal.mk_iUnion_le_sum_mk"
+    "Cardinal.mk_iUnion_le_sum_mk",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "antilipschitzWith_iff_le_mul_dist": {
@@ -1734808,7 +1735029,9 @@
     "not_acc_iff_exists_descending_chain",
     "acc_def",
     "WellFounded.induction'",
-    "ClassGroup.mk0"
+    "ClassGroup.mk0",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "card_derangements_eq_numDerangements": {
@@ -1779697,7 +1779920,9 @@
     "Polynomial.exists_separable_of_irreducible",
     "Algebra.IsSeparable.trans",
     "IntermediateField.finiteDimensional_adjoin",
-    "IsPurelyInseparable"
+    "IsPurelyInseparable",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "eq_zero_or_locallyCompactSpace_of_support_subset_isCompact_of_group": {
@@ -1790435,7 +1790660,9 @@
     "IsReduced",
     "compl_bot",
     "himp_self",
-    "integralClosure"
+    "integralClosure",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "exists_forall_closed_ball_dist_add_le_two_sub": {
@@ -1802105,7 +1802332,9 @@
     "IsPurelyInseparable.finrank_eq_pow",
     "isPurelyInseparable_iff_pow_mem",
     "minpoly.natDegree_eq_one_iff",
-    "isPurelyInseparable_iff_minpoly_eq_X_pow_sub_C"
+    "isPurelyInseparable_iff_minpoly_eq_X_pow_sub_C",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "finite_of_compact_of_discrete": {
@@ -1802380,7 +1802609,9 @@
     "Module.Finite.trans",
     "Ideal.isMaximal_comap_of_isIntegral_of_isMaximal",
     "Localization.Away",
-    "isJacobsonRing_iff_sInf_maximal"
+    "isJacobsonRing_iff_sInf_maximal",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "finrank_euclideanSpace_fin": {
@@ -1832776,7 +1833007,9 @@
     "ConditionallyCompleteLinearOrder",
     "Algebra.IsIntegral",
     "isIntegral_algHom_iff",
-    "IsIntegral.fg_adjoin_singleton"
+    "IsIntegral.fg_adjoin_singleton",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "integralClosure.isDedekindDomain": {
@@ -1833167,7 +1833400,11 @@
     "Algebra.IsAlgebraic.trans",
     "IsPrincipalIdealRing.isDedekindDomain",
     "UniqueFactorizationMonoid.instIsIntegrallyClosed",
-    "IsIntegralClosure.isFractionRing_of_finite_extension"
+    "IsIntegralClosure.isFractionRing_of_finite_extension",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap",
+    "AlternatingMap.map_perm",
+    "AlternatingMap.map_swap"
    ]
   },
   "integralClosure_idem": {
@@ -1833312,7 +1833549,9 @@
     "IsIntegral.fg_adjoin_singleton",
     "isIntegral_trans",
     "Module.Finite.trans",
-    "fg_adjoin_of_finite"
+    "fg_adjoin_of_finite",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "interior": {
@@ -1843278,7 +1843517,9 @@
     "Ordinal.sSup_ord",
     "Cardinal.mul_lt_of_lt",
     "Cardinal.sum_le_mk_mul_iSup",
-    "Cardinal.mk_iUnion_le_sum_mk"
+    "Cardinal.mk_iUnion_le_sum_mk",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "isConnected_connectedComponent": {
@@ -1847710,7 +1847951,9 @@
     "Polynomial.isNoetherianRing",
     "isNoetherianRing_of_surjective",
     "Submodule.exists_mem_and_smul_eq_self_of_fg_of_le_smul",
-    "IsLocalization.AtPrime.isLocalRing"
+    "IsLocalization.AtPrime.isLocalRing",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "isDedekindDomain_iff_mul_inv_cancel": {
@@ -1847874,7 +1848117,9 @@
     "Ideal.IsPrime.mul_le",
     "not_acc_iff_exists_descending_chain",
     "acc_def",
-    "WellFounded.induction'"
+    "WellFounded.induction'",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "isDenseEmbedding_pure": {
@@ -1851721,7 +1851966,9 @@
     "IsIntegral",
     "isIntegral_algHom_iff",
     "IsIntegral.fg_adjoin_singleton",
-    "fg_adjoin_of_finite"
+    "fg_adjoin_of_finite",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "isIntegrallyClosed_iff": {
@@ -1852714,7 +1852961,9 @@
     "fg_adjoin_of_finite",
     "Ideal.isMaximal_comap_of_isIntegral_of_isMaximal",
     "Localization.Away",
-    "isJacobsonRing_iff_sInf_maximal"
+    "isJacobsonRing_iff_sInf_maximal",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "isLUB_of_mem_closure": {
@@ -1855349,7 +1855598,9 @@
     "Cardinal.mul_lt_of_lt",
     "Cardinal.sum_le_mk_mul_iSup",
     "Cardinal.mk_iUnion_le_sum_mk",
-    "IsNormalClosure"
+    "IsNormalClosure",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "isNowhereDense_empty": {
@@ -1863226,7 +1863477,9 @@
     "Cardinal.le_range_of_union_finset_eq_univ",
     "Polynomial.rootMultiplicity_expand_pow",
     "Polynomial.exists_separable_of_irreducible",
-    "isPurelyInseparable_iff_minpoly_eq_X_pow_sub_C"
+    "isPurelyInseparable_iff_minpoly_eq_X_pow_sub_C",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "isPurelyInseparable_iff_minpoly_eq_X_pow_sub_C": {
@@ -1863593,7 +1863846,9 @@
     "isPurelyInseparable_iff_pow_mem",
     "minpoly.natDegree_eq_one_iff",
     "IsPurelyInseparable",
-    "IsSeparable"
+    "IsSeparable",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "isPurelyInseparable_iff_pow_mem": {
@@ -1863981,7 +1864236,9 @@
     "Submodule.eq_top_of_finrank_eq",
     "Polynomial.exists_separable_of_irreducible",
     "IsPurelyInseparable",
-    "IsSeparable"
+    "IsSeparable",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "isQuasiSeparated_iff_quasiSeparatedSpace": {
@@ -1877484,7 +1877741,11 @@
     "jacobiSym",
     "jacobiSym.legendreSym.to_jacobiSym",
     "jacobiSym.mul_left",
-    "legendreSym.mul"
+    "legendreSym.mul",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap",
+    "AlternatingMap.map_perm",
+    "AlternatingMap.map_swap"
    ]
   },
   "jacobiSym.sq_one'": {
@@ -1878762,7 +1879023,9 @@
     "Ordinal.sSup_ord",
     "Cardinal.mul_lt_of_lt",
     "Cardinal.sum_le_mk_mul_iSup",
-    "Cardinal.mk_iUnion_le_sum_mk"
+    "Cardinal.mk_iUnion_le_sum_mk",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "le_compl_compl": {
@@ -1884043,7 +1884306,11 @@
     "Field.exists_primitive_element",
     "Algebra.isSeparable_tower_top_of_isSeparable",
     "LinearMap.SeparatingRight",
-    "LinearMap.SeparatingLeft"
+    "LinearMap.SeparatingLeft",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap",
+    "AlternatingMap.map_perm",
+    "AlternatingMap.map_swap"
    ]
   },
   "legendreSym.quadratic_reciprocity_one_mod_four": {
@@ -1884766,7 +1885033,11 @@
     "Field.exists_primitive_element",
     "Algebra.isSeparable_tower_top_of_isSeparable",
     "LinearMap.SeparatingRight",
-    "LinearMap.SeparatingLeft"
+    "LinearMap.SeparatingLeft",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap",
+    "AlternatingMap.map_perm",
+    "AlternatingMap.map_swap"
    ]
   },
   "legendreSym.quadratic_reciprocity_three_mod_four": {
@@ -1885494,7 +1885765,11 @@
     "Field.exists_primitive_element",
     "Algebra.isSeparable_tower_top_of_isSeparable",
     "LinearMap.SeparatingRight",
-    "LinearMap.SeparatingLeft"
+    "LinearMap.SeparatingLeft",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap",
+    "AlternatingMap.map_perm",
+    "AlternatingMap.map_swap"
    ]
   },
   "lift_rank_mul_lift_rank": {
@@ -1912664,7 +1912939,9 @@
     "Cardinal.mul_lt_of_lt",
     "Cardinal.sum_le_mk_mul_iSup",
     "Cardinal.mk_iUnion_le_sum_mk",
-    "IntermediateField"
+    "IntermediateField",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "mem_closure_iff": {
@@ -1917462,7 +1917739,9 @@
     "IsIntegrallyClosedIn",
     "IsIntegrallyClosed",
     "minpoly.eq_of_irreducible_of_monic",
-    "IsAlgebraic"
+    "IsAlgebraic",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "minpoly.isIntegrallyClosed_eq_field_fractions": {
@@ -1917650,7 +1917929,9 @@
     "IsIntegrallyClosedIn",
     "IsIntegrallyClosed",
     "minpoly.eq_of_irreducible_of_monic",
-    "IsAlgebraic"
+    "IsAlgebraic",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "minpoly.isIntegrallyClosed_eq_field_fractions'": {
@@ -1917839,7 +1918120,9 @@
     "IsIntegrallyClosedIn",
     "IsIntegrallyClosed",
     "minpoly.eq_of_irreducible_of_monic",
-    "IsAlgebraic"
+    "IsAlgebraic",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "minpoly.natDegree_eq_one_iff": {
@@ -1926316,7 +1926599,9 @@
     "Ordinal.sSup_ord",
     "Cardinal.mul_lt_of_lt",
     "Cardinal.sum_le_mk_mul_iSup",
-    "Cardinal.mk_iUnion_le_sum_mk"
+    "Cardinal.mk_iUnion_le_sum_mk",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "normalSpace_iff_forall_isClosed_nhdsSet_inter_eq": {
@@ -1935576,7 +1935861,9 @@
     "Submodule.eq_top_of_finrank_eq",
     "Polynomial.exists_separable_of_irreducible",
     "IsPurelyInseparable",
-    "Algebra.IsAlgebraic.isSeparable_of_perfectField"
+    "Algebra.IsAlgebraic.isSeparable_of_perfectField",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "perfectSpace_iff_forall_not_isolated": {
@@ -1961141,7 +1961428,9 @@
     "Polynomial.rootMultiplicity_expand_pow",
     "Polynomial.exists_separable_of_irreducible",
     "Algebra.IsSeparable.trans",
-    "IntermediateField.finiteDimensional_adjoin"
+    "IntermediateField.finiteDimensional_adjoin",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "separableClosure.isGalois": {
@@ -1961533,7 +1961822,9 @@
     "Algebra.IsSeparable.trans",
     "IntermediateField.finiteDimensional_adjoin",
     "separableClosure.isSeparable",
-    "IsGalois"
+    "IsGalois",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "separableClosure.isPurelyInseparable": {
@@ -1961964,7 +1962255,9 @@
     "Algebra.IsSeparable.trans",
     "IntermediateField.finiteDimensional_adjoin",
     "separableClosure.isSeparable",
-    "IsPurelyInseparable"
+    "IsPurelyInseparable",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "separableClosure.isSeparable": {
@@ -1962355,7 +1962648,9 @@
     "Polynomial.rootMultiplicity_expand_pow",
     "Polynomial.exists_separable_of_irreducible",
     "Algebra.IsSeparable.trans",
-    "IntermediateField.finiteDimensional_adjoin"
+    "IntermediateField.finiteDimensional_adjoin",
+    "AlternatingMap.map_eq_zero_of_eq",
+    "AlternatingMap"
    ]
   },
   "separatedNhds_iff_disjoint": {
