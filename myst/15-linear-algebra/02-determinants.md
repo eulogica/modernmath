@@ -398,7 +398,7 @@ Proposition 5.3 of {cite}`Lang2002`).
 % formalisation-note
 
 The formalisation links to Mathlib on this page point to the directory `Mathlib/LinearAlgebra`, except for two declarations on
-surjective endomorphisms, which are in `Mathlib/RingTheory/OrzechProperty.lean` (by Jz Pan) and in
+surjective and on bijective endomorphisms, which are in `Mathlib/RingTheory/OrzechProperty.lean` (by Jz Pan) and in
 `Mathlib/Algebra/Module/Equiv` (by Nathaniel Thomas, Jeremy Avigad, and others). Multilinear and alternating maps are in
 `Multilinear` (by Sébastien Gouëzel) and `Alternating` (by Eric Wieser and Zhangir Azerbayev). Determinants of matrices, the
 adjugate, and the inverse matrix are in `Matrix/Determinant`, `Matrix/Adjugate`, `Matrix/Block`,
