@@ -198,16 +198,25 @@ The hypotheses on $\kappa$ in the $\Delta$-system lemma cannot be dropped.
 
 % history
 
-Jech credits the $\Delta$-system lemma for uncountable families to a paper of Shanin of 1946
-(Theorem 9.18 and Historical Notes to Chapter 9 of {cite}`Jech2003`), and so does Kunen, who adds
-that Shanin introduced there the calibres of topological spaces, for which the lemma is used (p.
-171 of {cite}`Kunen2011`). Erdős and Rado studied $\Delta$-systems of sets of any cardinality in
-1960, for families that may have repetitions; they call the root the kernel (p. 85 of
-{cite}`ErdosRado1960`). They proved that for cardinals $a\geq2$ and $b\geq1$, not both finite,
-every family of more than $a^b$ sets of cardinality at most $b$ contains a $\Delta$-system of more
-than $a$ sets, and that the number $a^b$ is the best possible. For finite $a$ and $b$ they gave a
-bound, and suggested that it can be improved (Theorems I, II, and III, and p. 86 of
-{cite}`ErdosRado1960`).
+Jech credits the $\Delta$-system lemma for uncountable families to a note of Shanin of 1946
+({cite}`Shanin1946`; Theorem 9.18 and Historical Notes to Chapter 9 of {cite}`Jech2003`). Kunen
+credits to Shanin both the lemma and the notion of a calibre of a topological space (p. 171 of
+{cite}`Kunen2011`). Shanin's monograph of 1948 is a revised version of a dissertation defended in
+1945. It says that the note states a part of the results of its first chapter in a somewhat
+different form (pp. 5 and 6 of {cite}`Shanin1948`). That chapter proves
+{prf:ref}`thm-delta-system-fixed-size`, in terms of functions whose values are finite sets with
+the same number of elements (Theorem 2 of {cite}`Shanin1948`). The root is found there as a finite
+set of the largest possible size among those contained in $\kappa$ of the sets (pp. 32 and 33 of
+{cite}`Shanin1948`). A more general theorem covers all infinite cardinals, also the singular ones
+(Theorem 1 of {cite}`Shanin1948`). Shanin uses these theorems to study the calibres of products of
+topological spaces (p. 6 of {cite}`Shanin1948`).
+
+Erdős and Rado studied $\Delta$-systems of sets of any cardinality in 1960, for families that may
+have repetitions; they call the root the kernel (p. 85 of {cite}`ErdosRado1960`). They proved that
+for cardinals $a\geq2$ and $b\geq1$, not both finite, every family of more than $a^b$ sets of
+cardinality at most $b$ contains a $\Delta$-system of more than $a$ sets, and that the number
+$a^b$ is the best possible. For finite $a$ and $b$ they gave a bound, and suggested that it can be
+improved (Theorems I, II, and III, and p. 86 of {cite}`ErdosRado1960`).
 
 The proof of {prf:ref}`thm-delta-system-fixed-size`, by induction on the size of the sets, is that
 of Kunen and Jech (Definition III.2.5 and Lemma III.2.6 of {cite}`Kunen2011`; Definition 9.17 and

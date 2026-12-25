@@ -65,9 +65,11 @@ $$
 
 :::{prf:proof}
 Let $h=|\nabla w|$ and $I(x)=\int_B|x-y|^{1-n}h(y)\,dy$. By {prf:ref}`lem-potential-mean-value` with $\Omega=S=B$ we have $|w-w_B|\le\frac{2^n}{n\omega_n}I$ almost everywhere on $B$. Let $m\ge1$ be an integer. We show that
+
 $$
-\frac1{|B|}\int_BI^m\,dx\le\bigl(n\,2^{n+1}\,m\,M\bigr)^m.\tag{1}
-$$
+\frac1{|B|}\int_BI^m\,dx\le\bigl(n\,2^{n+1}\,m\,M\bigr)^m.
+$$ (eq-potential-power-means)
+
 Since $1-n=\frac1m\bigl(\frac1m-n\bigr)+\bigl(1-\frac1m\bigr)\bigl(1+\frac1m-n\bigr)$, Hölder's inequality gives $I^m\le J\,S^{m-1}$ with
 $$
 J(x)=\int_B|x-y|^{\frac1m-n}\,h(y)\,dy\qquad\text{and}\qquad S(x)=\int_B|x-y|^{1+\frac1m-n}\,h(y)\,dy.
@@ -83,7 +85,7 @@ $$
 &=n\,2^{n-1}\,2^{(n+1)(m-1)}\,(mM)^m\,|B|,
 \end{aligned}
 $$
-which gives (1). By (1) the mean of $|w-w_B|^m$ over $B$ is at most $(2^{2n+1}mM/\omega_n)^m$. As $m^m\le e^mm!$, it follows that
+which gives {eq}`eq-potential-power-means`. By {eq}`eq-potential-power-means` the mean of $|w-w_B|^m$ over $B$ is at most $(2^{2n+1}mM/\omega_n)^m$. As $m^m\le e^mm!$, it follows that
 $$
 \begin{aligned}
 \frac1{|B|}\int_B\exp\Bigl(\frac\sigma M\,|w-w_B|\Bigr)\,dx&\le1+\sum_{m=1}^\infty\frac1{m!}\Bigl(\frac{2^{2n+1}\sigma m}{\omega_n}\Bigr)^m\\

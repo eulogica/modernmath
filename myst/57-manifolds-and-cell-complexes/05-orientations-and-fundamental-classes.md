@@ -69,13 +69,19 @@ We omit $k$ from the notation. The uniqueness in (3) follows from (2).
 *Step 1. If the lemma holds for the compact sets $A$, $B$, and $A\cap B$, then it holds for $A\cup B$.* Let $U=M\setminus A$ and $V=M\setminus B$. The sequence
 
 $$
-0\to C(M)/C(U\cap V)\to C(M)/C(U)\oplus C(M)/C(V)\to C(M)/(C(U)+C(V))\to0
+\begin{aligned}
+0\to C(M)/C(U\cap V)&\to C(M)/C(U)\oplus C(M)/C(V)\\
+&\to C(M)/(C(U)+C(V))\to0
+\end{aligned}
 $$
 
 with the maps $c\mapsto(c,-c)$ and $(a,b)\mapsto a+b$ is exact. By {prf:ref}`thm-small-chains` the inclusion $C(U)+C(V)\to C(U\cup V)$ induces isomorphisms in homology. So there is a long exact sequence
 
 $$
-H_{i+1}(M|A\cap B)\to H_i(M|A\cup B)\to H_i(M|A)\oplus H_i(M|B)\to H_i(M|A\cap B).
+\begin{aligned}
+H_{i+1}(M|A\cap B)&\to H_i(M|A\cup B)\\
+&\to H_i(M|A)\oplus H_i(M|B)\to H_i(M|A\cap B).
+\end{aligned}
 $$
 
 This gives (1) for $A\cup B$. For $i=n$ the first group is zero. So an element of $H_n(M|A\cup B)$ is determined by its images in $H_n(M|A)$ and $H_n(M|B)$, and (2) follows. For (3), the images of $\mu_A$ and $\mu_B$ in $H_n(M|A\cap B)$ are equal by the uniqueness for $A\cap B$. So $(\mu_A,-\mu_B)$ is the image of an element $\mu_{A\cup B}$, which has the required property.

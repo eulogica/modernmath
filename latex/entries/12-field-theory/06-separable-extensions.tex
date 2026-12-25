@@ -40,7 +40,7 @@ the sense of this definition.
 \begin{proposition}[Properties of separable polynomials]\label{prop:separable-polynomials}
 \uses{def:separable-polynomial, def:splitting-field}
 \origin{\cite[\S~10, Theorems~3, 4, and~4a, pp.~214--215, and \S~13, pp.~231--232]{Steinitz1910}}
-\source{\cite[Chapter~V, Proposition~6.1]{Lang2002}; \cite[Tag~09H0]{StacksProject}}
+\source{\cite[Chapter~V, Proposition~6.1]{Lang2002}}
 Let $K$ be a field, and let $f\in K[X]$ be a nonzero polynomial.
 \begin{enumerate}
 \item The following are equivalent.
@@ -58,7 +58,7 @@ Let $K$ be a field, and let $f\in K[X]$ be a nonzero polynomial.
 
 \begin{proof}
 \uses{thm:adjoining-root, thm:splitting-field, thm:algebraic-closure-existence, prop:algebraically-closed}
-\source{\cite[Chapter~IV, Theorem~1.2]{Lang2002}}
+\source{\cite[Chapter~IV, Theorem~1.2]{Lang2002}; see also \cite[Tag~09H0]{StacksProject}}
 (1) Let (a) hold. Suppose that $f$ and $f'$ have a common divisor $h\in K[X]$ of positive degree. By Theorem~\ref{thm:adjoining-root}(2) $h$ has a root $a$ in some extension of $K$. We write $f=(X-a)g$. Then
 $f'=g+(X-a)g'$, and $f'(a)=0$ gives $g(a)=0$. So $(X-a)^2$ divides $f$, which contradicts (a). Hence $f$ and $f'$ have no common divisor of positive degree. The ideal of $K[X]$ that they generate is principal, so (b)
 holds. Let (b) hold. If $f=(X-a)^2g$ in $L[X]$ for some extension $L/K$ and some $a\in L$, then $f(a)=f'(a)=0$, which contradicts $uf+vf'=1$. So (a) holds.

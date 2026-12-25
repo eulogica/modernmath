@@ -24,6 +24,7 @@ import depgraph  # noqa: E402
 import head_tags  # noqa: E402
 import layout  # noqa: E402
 import pages  # noqa: E402
+import page_tags  # noqa: E402
 import site_map  # noqa: E402
 import sitemap  # noqa: E402
 
@@ -90,6 +91,7 @@ class EntryInfoTest(unittest.TestCase):
         cls.tree = pages.Tree()
         cls.entry = cls.tree.entries[STEM]
         cls.label = layout.page_labels()[STEM]
+        cls.tag = page_tags.by_stem()[STEM][1]
         cls.graph = "/depgraph/topological-groups/"
 
     def test_the_myst_dropdown(self):
@@ -115,6 +117,8 @@ class EntryInfoTest(unittest.TestCase):
         self.assertIn(f"(https://modernmath.com{self.graph}#entry={STEM})", block)
         self.assertIn(f"(https://modernmath.com/atlas/#entry={STEM})", block)
         self.assertNotIn("/msc/#entry=", block)
+        self.assertEqual(lines[-3:], ["", f"To cite this page, use its permanent tag, [{self.tag}]"
+                                          f"(https://modernmath.com/latex/tag/{self.tag}.html).", "::::"])
 
     def test_the_latex_dropdown(self):
         info = soup_of(pages.entry_info_html(self.tree, STEM)).details
@@ -122,9 +126,11 @@ class EntryInfoTest(unittest.TestCase):
         self.assertEqual(info.summary.get_text(), "MSC2020 codes and dependency graph")
         hrefs = [a["href"] for a in info.find_all("a")]
         self.assertEqual(hrefs, [pages.url(c) for c in (self.entry["primary"], *self.entry["secondary"])]
-                         + [f"..{self.graph}#entry={STEM}", f"/atlas/#entry={STEM}"])
+                         + [f"..{self.graph}#entry={STEM}", f"/atlas/#entry={STEM}",
+                            f"/latex/tag/{self.tag}.html"])
         self.assertEqual(info.iframe["src"], f"..{self.graph}?embed#entry={STEM}")
-        codes, links = info.find_all("p")
+        codes, links, cited = info.find_all("p")
+        self.assertEqual(cited.get_text(), f"To cite this page, use its permanent tag, {self.tag}.")
         # One code to a line, the primary one first, with nothing but a line break between.
         n = len(codes.find_all("a"))
         self.assertGreater(n, 1)
@@ -139,6 +145,7 @@ class AreaInfoTest(unittest.TestCase):
     """The same dropdown in the introduction of an area that holds entries: the class of the
     area, the graph of the area, and the links to it and to the area in the atlas."""
     PART = "22-topological-groups"
+    TAG = "22-XX+about-topological-groups"
 
     @classmethod
     def setUpClass(cls):
@@ -153,14 +160,17 @@ class AreaInfoTest(unittest.TestCase):
             f":::{{iframe}} https://modernmath.com{self.graph}?embed", ":width: 100%",
             f":title: Dependency graph of {pages.plain(self.title)}", ":::", "",
             f"Show this area in [its full dependency graph](https://modernmath.com{self.graph}) "
-            "or [in the atlas](https://modernmath.com/atlas/#area=topological-groups).", "::::"])
+            "or [in the atlas](https://modernmath.com/atlas/#area=topological-groups).", "",
+            f"To cite this page, use its permanent tag, [{self.TAG}](https://modernmath.com/latex/tag/{self.TAG}.html).",
+            "::::"])
 
     def test_the_latex_dropdown(self):
         info = soup_of(pages.area_info_html(self.tree, self.PART)).details
         self.assertEqual(info["class"], ["mm-entry-info", "mm-fold"])
         self.assertEqual(info.summary.get_text(), "MSC2020 codes and dependency graph")
         self.assertEqual([a["href"] for a in info.find_all("a")],
-                         ["/msc/22-XX/", f"..{self.graph}", "/atlas/#area=topological-groups"])
+                         ["/msc/22-XX/", f"..{self.graph}", "/atlas/#area=topological-groups",
+                          f"/latex/tag/{self.TAG}.html"])
         self.assertEqual(info.iframe["src"], f"..{self.graph}?embed")
 
     def test_the_class_of_every_area_is_in_the_tree(self):

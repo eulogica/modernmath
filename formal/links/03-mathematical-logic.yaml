@@ -290,8 +290,8 @@ def:baire-property:
       definition here. BaireMeasurableSet s says that s agrees with a Borel set
       up to a meagre set, which is equivalent to the definition here by
       BaireMeasurableSet.iff_residualEq_isOpen. Mathlib's notations ∀ᵇ and ∃ᵇ
-      are ∀* and ∃*. The sentence on analytic and coanalytic sets is not
-      covered.
+      are ∀* and ∃*. The sentence on analytic and coanalytic sets and the
+      definition of Baire measurable maps are not covered.
     checked: 2026-12-10
 
 prop:baire-property:
@@ -5651,4 +5651,380 @@ cor:closed-dense-subset:
   - decl: TauCeti.Forcing.isLtDistributive_of_isCoinitial_of_isLtClosed
     source: tauceti
     match: same
+    checked: 2026-12-25
+
+thm:regular-elements-frame:
+  - decl: [Heyting.isRegular_sInf, Heyting.isRegular_iInf, Heyting.Regular.instCompleteBooleanAlgebra, Heyting.Regular.coe_sInf, Heyting.Regular.coe_sSup, Heyting.Regular.coe_iInf, Heyting.Regular.coe_iSup, Heyting.Regular.toRegular_sSup, Heyting.Regular.toRegular_iSup, Heyting.Regular.toRegular_eq_bot_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are (1). The instance is the complete Boolean algebra of (2),
+      with the infima and suprema given by the four coe lemmas, and the last three declarations
+      are (3). The case of the open sets of a topological space, (4), is not stated.
+    checked: 2026-12-25
+
+def:separative-forcing:
+  - decl: TauCeti.Forcing.regularConditionEmbedding
+    source: tauceti
+    match: related
+    note: >-
+      Tau Ceti has no name for separative orders. The condition is a hypothesis of this and of
+      other declarations, written out as on the page: if every r ≤ p has a common strengthening
+      with q, then p ≤ q.
+    checked: 2026-12-25
+
+prop:separative-order:
+  - decl: TauCeti.Forcing.mem_regularCondition_iff
+    source: tauceti
+    match: related
+    note: >-
+      The relation p ≤* q appears in Tau Ceti as the statement that p belongs to the image of q in
+      RO(P), and is called the separative preorder in the comment. Its properties are not stated
+      there.
+    checked: 2026-12-25
+
+def:regular-cut:
+  - decl: [TauCeti.Forcing.RegularCompletion, TauCeti.Forcing.regularCondition, TauCeti.Forcing.regularCondition_def, TauCeti.Forcing.mem_regularCondition_iff, TauCeti.Forcing.RegularCompletion.mem_iff_forall_le_exists_le_mem]
+    source: tauceti
+    match: definition
+    note: >-
+      RegularCompletion P is the type of the regular elements of the frame of lower sets of P, and
+      the last declaration gives the description by strengthenings of the page. regularCondition p
+      is defined as the double pseudocomplement of the set of the strengthenings of p, and
+      mem_regularCondition_iff shows that it is the set on the page.
+    checked: 2026-12-25
+
+prop:pseudocomplement-lower-sets:
+  - decl: [LowerSet.mem_compl_iff_forall_le_notMem, LowerSet.mem_compl_compl_iff_forall_le_exists_le_mem, LowerSet.isRegular_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are (2), for the pseudocomplement of the frame of lower sets, and
+      the third is the first assertion of (3). The comparison with the lower set topology and part
+      (4) are not stated. That the lower sets form a frame, as in (1), is an instance in Mathlib.
+    checked: 2026-12-25
+
+thm:regular-cuts-boolean:
+  - decl: [Heyting.Regular.instCompleteBooleanAlgebra, Heyting.Regular.coe_sInf, Heyting.Regular.coe_sSup, Heyting.Regular.toRegular_le_iff, TauCeti.Forcing.nontrivial_regularCompletion_iff]
+    source: tauceti
+    match: general
+    note: >-
+      The first four declarations are stated for the regular elements of an arbitrary frame, and
+      RegularCompletion P is the case of the frame of lower sets. The last one says that 0 ≠ 1 in
+      RO(P) if and only if P is nonempty; on the page forcing notions are nonempty.
+    checked: 2026-12-25
+
+prop:canonical-map-regular-cuts:
+  - decl: [TauCeti.Forcing.regularCondition_le_iff, TauCeti.Forcing.regularCondition_le_regularCondition_iff, TauCeti.Forcing.regularConditionEmbedding, TauCeti.Forcing.regularCondition_inf_regularCondition_ne_bot_iff, TauCeti.Forcing.iSup₂_regularCondition]
+    source: tauceti
+    match: same
+    note: >-
+      The declarations are, in this order, (1), the first assertion of (2), the second one, (3),
+      and (4). The third is stated for partial orders; for preorders the second assertion of (2)
+      is a case of CompletionMap.apply_le_apply_iff_of_separative.
+    checked: 2026-12-25
+
+def:boolean-completion-map:
+  - decl: TauCeti.Forcing.CompletionMap
+    source: tauceti
+    match: definition
+    note: >-
+      A completion map is a structure that extends the monotone maps P →o B by the properties (2),
+      (3), and (4). The set P may be empty, and then B has only one element. Tau Ceti has no name
+      for a Boolean completion as a pair.
+    checked: 2026-12-25
+
+prop:boolean-completion-map-order:
+  - decl: [TauCeti.Forcing.CompletionMap.inf_ne_bot_iff, TauCeti.Forcing.CompletionMap.exists_le_apply_le_of_inf_ne_bot, TauCeti.Forcing.CompletionMap.le_of_forall_le_exists_le, TauCeti.Forcing.CompletionMap.le_iff, TauCeti.Forcing.CompletionMap.apply_le_apply_iff_of_separative, TauCeti.Forcing.CompletionMap.le_of_forall_le_imp_le, TauCeti.Forcing.CompletionMap.iSup₂_regularLowerSet]
+    source: tauceti
+    match: same
+    note: >-
+      The declarations are (1), (2), the implication in (3) that is not immediate, the two
+      assertions of (4), and the two assertions of (5). The last one is stated for complete
+      Boolean algebras.
+    checked: 2026-12-25
+
+thm:boolean-completion-operations:
+  - decl: [TauCeti.Forcing.CompletionMap.apply_le_himp_iff, TauCeti.Forcing.CompletionMap.apply_le_apply_himp_iff, TauCeti.Forcing.CompletionMap.apply_le_iSup_iff, TauCeti.Forcing.CompletionMap.apply_le_iSup_apply_inf_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The declarations are (2) to (5). Part (1) is the case of (2) for the pair b and ⊥. The first
+      two are stated for Boolean algebras that need not be complete.
+    checked: 2026-12-25
+
+thm:boolean-completion-unique:
+  - decl: [TauCeti.Forcing.regularCompletionMap, TauCeti.Forcing.coe_regularCompletionMap, TauCeti.Forcing.CompletionMap.regularCompletionOrderIso, TauCeti.Forcing.CompletionMap.regularCompletionOrderIso_apply, TauCeti.Forcing.CompletionMap.regularCompletionOrderIso_symm_apply, TauCeti.Forcing.CompletionMap.mem_regularLowerSet, TauCeti.Forcing.CompletionMap.regularCompletionOrderIso_regularCondition, TauCeti.Forcing.CompletionMap.eq_regularCompletionOrderIso, TauCeti.Forcing.CompletionMap.orderIsoOfOrderIso, TauCeti.Forcing.CompletionMap.eq_orderIsoOfOrderIso]
+    source: tauceti
+    match: same
+    note: >-
+      The first two declarations are (1). The next five are (2), with the isomorphism in the
+      direction from RO(P) to B, and eq_regularCompletionOrderIso is its uniqueness. The last two,
+      for the identity map of P, are (3). The isomorphisms are order isomorphisms, which preserve
+      all operations.
+    checked: 2026-12-25
+
+cor:completion-nonzero-elements:
+  - decl: [TauCeti.Forcing.CompletionMap.subtypeNeBot, TauCeti.Forcing.CompletionMap.coe_subtypeNeBot, TauCeti.Forcing.CompletionMap.regularCompletionOrderIso]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations say that the inclusion of the nonzero elements of a Boolean
+      algebra is a completion map. For a complete Boolean algebra the third, applied to it, is the
+      isomorphism of (1). Part (2) follows with CompletionMap.comp. The embedding of a Boolean
+      algebra that need not be complete, (3), is not stated.
+    checked: 2026-12-25
+
+def:predense-set:
+  - decl: TauCeti.Forcing.CompletionMap.iSup₂_eq_top_iff
+    source: tauceti
+    match: related
+    note: >-
+      Tau Ceti has no names for predense sets and maximal antichains of a preordered type. The
+      statement of this theorem contains the condition of the page for predense sets.
+    checked: 2026-12-25
+
+prop:boolean-completion-antichains:
+  - decl: [TauCeti.Forcing.CompletionMap.pairwiseDisjoint_iff_isAntichain, TauCeti.Forcing.CompletionMap.injOn_of_isAntichain, TauCeti.Forcing.CompletionMap.le_iSup₂_iff, TauCeti.Forcing.CompletionMap.iSup₂_eq_top_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The first two declarations are (1), and the others are (2). Part (3) combines them, because
+      an antichain is maximal if and only if it is predense. Antichains are Mathlib's IsAntichain
+      for the compatibility relation.
+    checked: 2026-12-25
+
+prop:boolean-completion-refining:
+  - decl: [TauCeti.Forcing.CompletionMap.exists_isAntichain_iSup₂_eq, TauCeti.Forcing.CompletionMap.exists_isAntichain_lift_mk_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is (1). The second says only that there is an antichain in P with the
+      same cardinality as S. That its elements can be chosen with images below the elements of S, as
+      in (2), is a step of the proof and is not stated.
+    checked: 2026-12-25
+
+thm:boolean-completion-antichain-size:
+  - decl: [TauCeti.Forcing.CompletionMap.forall_isAntichain_lift_mk_lt_iff, TauCeti.Forcing.CompletionMap.forall_isAntichain_countable_iff, TauCeti.Forcing.CompletionMap.lift_mk_image_of_isAntichain]
+    source: tauceti
+    match: same
+    note: >-
+      The function Cardinal.lift compares cardinalities in different universes. The algebra need
+      not be complete. The third declaration, on the cardinality of the image of an antichain, is
+      a step of the proof.
+    checked: 2026-12-25
+
+def:boolean-atom:
+  - decl: [IsAtom, IsAtomic]
+    match: definition
+    note: >-
+      Stated for partially ordered types with a least element. Mathlib has no name for atomless
+      Boolean algebras.
+    checked: 2026-12-25
+
+prop:boolean-atoms:
+  - decl: [IsAtom.not_le_iff_disjoint, IsAtom.disjoint_of_ne, IsAtom.inf_eq_bot_of_ne, BooleanAlgebra.le_iff_atom_le_imp, BooleanAlgebra.eq_iff_atom_le_iff]
+    match: partial
+    note: >-
+      The first declaration is one implication of (1), and the next two are (2). The last two say
+      that in an atomic Boolean algebra the order is determined by the atoms below the elements,
+      which gives one implication of (3).
+    checked: 2026-12-25
+
+thm:boolean-completion-atoms:
+  - decl: [TauCeti.Forcing.CompletionMap.isAtom_apply_iff, TauCeti.Forcing.CompletionMap.exists_apply_eq_of_isAtom, TauCeti.Forcing.CompletionMap.forall_not_isAtom_iff, TauCeti.Forcing.CompletionMap.isAtomic_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The declarations are (1) to (4). Tau Ceti states them also for the algebra RO(P).
+    checked: 2026-12-25
+
+def:forcing-equivalent:
+  - decl: [TauCeti.Forcing.ForcingEquivalent, TauCeti.Forcing.forcingEquivalent_iff, TauCeti.Forcing.ForcingEquivalent.refl, TauCeti.Forcing.ForcingEquivalent.symm, TauCeti.Forcing.ForcingEquivalent.trans]
+    source: tauceti
+    match: definition
+    note: >-
+      The isomorphism is an isomorphism of partially ordered types. The last three declarations
+      say that forcing equivalence is an equivalence relation.
+    checked: 2026-12-25
+
+lem:completion-map-composition:
+  - decl: [TauCeti.Forcing.CompletionMap.comp, TauCeti.Forcing.CompletionMap.coe_comp, TauCeti.Forcing.CompletionMap.trans, TauCeti.Forcing.CompletionMap.coe_trans]
+    source: tauceti
+    match: same
+    note: >-
+      The first two declarations are (1), with the properties of a dense embedding written out as
+      hypotheses, and the last two are (2).
+    checked: 2026-12-25
+
+thm:forcing-equivalence-characterisations:
+  - decl: [TauCeti.Forcing.forcingEquivalent_iff_nonempty_completionMap, TauCeti.Forcing.CompletionMap.forcingEquivalent, TauCeti.Forcing.nonempty_regularCompletion_orderIso_iff, TauCeti.Forcing.forcingEquivalent_of_dense]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the equivalence of (1) and (2), and the second is the implication
+      from (3) to (1), for a Boolean algebra that need not be complete. The third gives the
+      comparison of RO(P) with a given Boolean completion. The implication from (4) to (1) follows
+      from the last one by transitivity. The equivalence with (4) and the last assertion are not
+      stated in this form.
+    checked: 2026-12-25
+
+prop:forcing-equivalence-examples:
+  - decl: [TauCeti.Forcing.forcingEquivalent_of_dense, OrderIso.forcingEquivalent, TauCeti.Forcing.CompletionMap.forcingEquivalent_subtypeNeBot, TauCeti.Forcing.forcingEquivalent_withTop_iff, TauCeti.Forcing.forcingEquivalent_antisymmetrization]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are (1), the third is (3), and the fourth is the second assertion
+      of (4), where P has to be nonempty. Part (2) follows from the first by symmetry and
+      transitivity. The last declaration is the equivalence of P with the partially ordered set of
+      its classes for the relation p ≤ q ≤ p; the separative quotient is not in Tau Ceti.
+    checked: 2026-12-25
+
+cor:forcing-equivalence-boolean-algebras:
+  - decl: [TauCeti.Forcing.CompletionMap.subtypeNeBot, TauCeti.Forcing.nonempty_regularCompletion_orderIso_iff, TauCeti.Forcing.CompletionMap.forcingEquivalent_subtypeNeBot]
+    source: tauceti
+    match: partial
+    note: >-
+      The corollary follows from these declarations, but it is not stated in Tau Ceti.
+    checked: 2026-12-25
+
+thm:induced-completion-isomorphism:
+  - decl: [TauCeti.Forcing.CompletionMap.orderIsoOfOrderIso, TauCeti.Forcing.CompletionMap.orderIsoOfOrderIso_apply, TauCeti.Forcing.CompletionMap.eq_orderIsoOfOrderIso, TauCeti.Forcing.CompletionMap.orderIsoOfOrderIso_refl, TauCeti.Forcing.CompletionMap.orderIsoOfOrderIso_symm, TauCeti.Forcing.CompletionMap.orderIsoOfOrderIso_trans]
+    source: tauceti
+    match: partial
+    note: >-
+      Stated for order isomorphisms of the preordered types, not for dense embeddings. The first
+      three declarations are (1), and the others are (2). That automorphisms act faithfully if P
+      is separative and partially ordered, in (3), is not stated.
+    checked: 2026-12-25
+
+prop:trivial-forcing:
+  - decl: [TauCeti.Forcing.nonempty_regularCompletion_orderIso_prop_iff, TauCeti.Forcing.nonempty_completionMap_prop_iff, TauCeti.Forcing.forcingEquivalent_punit_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The type Prop is the Boolean algebra with two elements, and PUnit is the type with one
+      element. The nonemptiness of P is part of the conditions; on the page forcing notions are
+      nonempty.
+    checked: 2026-12-25
+
+thm:chain-conditions-completion:
+  - decl: [TauCeti.Forcing.CompletionMap.isCCC_subtypeNeBot_iff, TauCeti.Forcing.CompletionMap.isKnaster_subtypeNeBot_iff, TauCeti.Forcing.CompletionMap.isSigmaLinked_subtypeNeBot_iff, TauCeti.Forcing.CompletionMap.isSigmaCentered_subtypeNeBot_iff, TauCeti.Forcing.ForcingEquivalent.isCCC_iff, TauCeti.Forcing.ForcingEquivalent.isKnaster_iff, TauCeti.Forcing.ForcingEquivalent.isSigmaLinked_iff, TauCeti.Forcing.ForcingEquivalent.isSigmaCentered_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The first four declarations are (1), and the others are (2).
+    checked: 2026-12-25
+
+def:distributive-law:
+  - decl: [TauCeti.Forcing.IsLtDistributiveLaw, TauCeti.Forcing.isLtDistributiveLaw_iff]
+    source: tauceti
+    match: definition
+    checked: 2026-12-25
+
+prop:distributive-law-basic:
+  - decl: [TauCeti.Forcing.IsLtDistributiveLaw.mono, TauCeti.Forcing.IsLtDistributiveLaw.iInf_iSup_eq, TauCeti.Forcing.isLtDistributiveLaw_of_completelyDistribLattice]
+    source: tauceti
+    match: partial
+    note: >-
+      The declarations are (2), (3), and a more general form of (4): completely distributive
+      lattices satisfy the law for every κ. Sets form such a lattice in Mathlib. Part (1) is not
+      stated separately.
+    checked: 2026-12-25
+
+thm:distributive-law-completion:
+  - decl: [TauCeti.Forcing.CompletionMap.isLtDistributiveLaw, TauCeti.Forcing.CompletionMap.isLtDistributive_of_isLtDistributiveLaw, TauCeti.Forcing.CompletionMap.isLtDistributiveLaw_iff_isLtDistributive, TauCeti.Forcing.CompletionMap.subtypeNeBot]
+    source: tauceti
+    match: same
+    note: >-
+      The first two declarations are (1) and (2), and the third is their combination for
+      separative orders. Part (3) is its case for the completion map subtypeNeBot of the nonzero
+      elements.
+    checked: 2026-12-25
+
+cor:distributive-forcing-equivalence:
+  - decl: [TauCeti.Forcing.ForcingEquivalent.isLtDistributive, TauCeti.Forcing.ForcingEquivalent.isLtDistributive_iff]
+    source: tauceti
+    match: same
+    checked: 2026-12-25
+
+ex:distributivity-not-separative:
+  - decl: [TauCeti.Forcing.forcingEquivalent_orderDual_nat_punit, TauCeti.Forcing.not_isCountablyDistributive_orderDual_nat]
+    source: tauceti
+    match: partial
+    note: >-
+      The natural numbers with the opposite order are forcing equivalent to the order with one
+      element and are not countably distributive. The distributive law of the completion is not
+      stated for this example.
+    checked: 2026-12-25
+
+def:generated-completion-filter:
+  - decl: [TauCeti.Forcing.CompletionMap.generatedFilter, TauCeti.Forcing.CompletionMap.mem_generatedFilter, TauCeti.Forcing.CompletionMap.coe_generatedFilter]
+    source: tauceti
+    match: definition
+    note: >-
+      Filters are terms of the type Order.PFilter of Mathlib.
+    checked: 2026-12-25
+
+prop:generated-completion-filter:
+  - decl: [TauCeti.Forcing.CompletionMap.apply_mem_generatedFilter, TauCeti.Forcing.CompletionMap.bot_notMem_generatedFilter, TauCeti.Forcing.CompletionMap.generatedFilter_le_iff, TauCeti.Forcing.CompletionMap.generatedFilter_mono, TauCeti.Forcing.CompletionMap.exists_apply_mem_generatedFilter_le]
+    source: tauceti
+    match: same
+    note: >-
+      The first three declarations are (1), and the others are (2) and (3).
+    checked: 2026-12-25
+
+prop:recovering-generic-filter:
+  - decl: [TauCeti.Forcing.CompletionMap.apply_mem_generatedFilter_iff_of_forall_exists, TauCeti.Forcing.CompletionMap.apply_mem_generatedFilter_iff_of_separative]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration assumes that G meets the set of (1) for every condition, where the
+      page needs it only for p. That these sets are dense lower sets is said in the comment, not
+      stated. The second declaration is (2).
+    checked: 2026-12-25
+
+def:deciding-boolean-element:
+  - decl: TauCeti.Forcing.CompletionMap.isCoinitial_setOf_le_or_le_compl
+    source: tauceti
+    match: related
+    note: >-
+      Tau Ceti has no predicate for this. The set of the conditions that decide b is written out
+      in this and the following declarations.
+    checked: 2026-12-25
+
+thm:generated-ultrafilter:
+  - decl: [TauCeti.Forcing.CompletionMap.isCoinitial_setOf_le_or_le_compl, TauCeti.Forcing.CompletionMap.isLowerSet_setOf_le_or_le_compl, TauCeti.Forcing.CompletionMap.mem_or_compl_mem_generatedFilter_iff, TauCeti.Forcing.CompletionMap.isPrime_generatedFilter_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The first two declarations are (1), and the others are (2) and (3). Dense sets are the
+      coinitial sets of Mathlib.
+    checked: 2026-12-25
+
+thm:reading-along-conditions:
+  - decl: [TauCeti.Forcing.CompletionMap.mem_generatedFilter_iff_exists_mem, TauCeti.Forcing.CompletionMap.isCoinitial_setOf_exists_le_or_disjoint]
+    source: tauceti
+    match: same
+    note: >-
+      The declarations are (1) and (2). In (2) Tau Ceti states that the set is dense; that it is a
+      lower set is not stated.
+    checked: 2026-12-25
+
+thm:genericity-completion:
+  - decl: [TauCeti.Forcing.CompletionMap.exists_mem_generatedFilter_iff, TauCeti.Forcing.CompletionMap.isCoinitial_preimage_lowerClosure]
+    source: tauceti
+    match: partial
+    note: >-
+      The declarations are (1) and (2), with D_P written as the preimage of the lower closure of
+      D. Parts (3) and (4) are not stated.
+    checked: 2026-12-25
+
+thm:filters-separative-forcing:
+  - decl: [TauCeti.Forcing.CompletionMap.generatedFilter_le_generatedFilter_iff, TauCeti.Forcing.CompletionMap.generatedFilter_injective, TauCeti.Forcing.CompletionMap.exists_generatedFilter_eq_iff, TauCeti.Forcing.CompletionMap.isPFilter_preimage]
+    source: tauceti
+    match: same
+    note: >-
+      The first two declarations are (1), and the third is (2). The last one says that the
+      conditions with images in U form a filter, as in the proof.
     checked: 2026-12-25

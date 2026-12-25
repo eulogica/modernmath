@@ -130,7 +130,7 @@ $Z\subseteq h(b)$. This means that $a\le k(Z)=p$ or $b\le p$. So $p\in T$, and $
 
 \begin{theorem}[Sobrification]\label{thm:sobrification}
 \uses{def:sober-space, def:irreducible-space, def:continuous-map, def:homeomorphism, def:embedding, def:dense}
-\origin{\cite[Tag~0A2N]{StacksProject}; \cite[Theorem~8.2.44]{GoubaultLarrecq2013}}
+\origin{\cite[Fact~8.2.5, Proposition~8.2.22, Lemma~8.2.26, and Theorem~8.2.44]{GoubaultLarrecq2013}}
 Let $X$ be a topological space and $X^{\mathrm{s}}$ the set of the irreducible closed subsets of $X$. For an open set $U\subseteq X$ let $U^{\mathrm{s}}$ be the set of all $Z\in X^{\mathrm{s}}$ that meet $U$. For $x\in X$ let $\eta(x)=\overline{\{x\}}\in X^{\mathrm{s}}$.
 \begin{enumerate}
 \item The sets $U^{\mathrm{s}}$ are the open sets of a topology on $X^{\mathrm{s}}$, for which $X^{\mathrm{s}}$ is a sober space. The map $U\mapsto U^{\mathrm{s}}$ is an isomorphism from the ordered set of the open subsets of $X$ onto the ordered set of the open subsets of
@@ -143,6 +143,7 @@ The space $X^{\mathrm{s}}$, together with the map $\eta$, is called the \emph{so
 
 \begin{proof}
 \uses{prop:generic-points, prop:irreducible-closure, prop:irreducible-criteria, prop:irreducible-images, prop:sober-criteria, prop:homeomorphism-criteria, prop:t0-criteria, prop:inseparable-points, def:embedding}
+\source{see also \cite[Tag~0A2N]{StacksProject}}
 (1) Clearly $\emptyset^{\mathrm{s}}=\emptyset$, $X^{\mathrm{s}}$ is the set of all irreducible closed subsets, and the map $U\mapsto U^{\mathrm{s}}$ preserves unions. It preserves finite intersections because the elements of $X^{\mathrm{s}}$ are irreducible. So the
 sets $U^{\mathrm{s}}$ are the open sets of a topology. By Proposition~\ref{prop:generic-points}(2) we have $\overline{\{x\}}\in U^{\mathrm{s}}$ if and only if $x\in U$, that is $\eta^{-1}(U^{\mathrm{s}})=U$. Hence $U\mapsto U^{\mathrm{s}}$ is a bijection onto the set of the
 open subsets of $X^{\mathrm{s}}$, with inverse $V\mapsto\eta^{-1}(V)$, and both maps preserve inclusions.

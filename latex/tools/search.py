@@ -12,7 +12,9 @@ the atlas are, so its statements, numbers and titles are those of both sites. It
     permanent tag (latex/tags), page, flag (status.py) and whether it is a main result,
     a theorem that no other statement uses (as on the page /proof-tree/main/);
   * the pages ("entries"): label, title, area, MSC2020 codes (msc/entries.tsv), address on the
-    MyST site and page of the LaTeX site, and whether they are the introduction of an area;
+    MyST site and page of the LaTeX site, whether they are the introduction of an area, their
+    tag (page_tags.py), and the other tags that lead to them, separated by spaces: the
+    four-character one and those they had before;
   * the areas, with their codes, as in latex/tools/layout.py;
   * every class of MSC2020 (msc/MSC_2020.csv), with the number of pages under it.
 
@@ -63,6 +65,7 @@ sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(ROOT / "msc" / "tools"))
 
 import layout  # noqa: E402
+import page_tags  # noqa: E402
 import site_map  # noqa: E402
 
 FLAG = {"certified": "c", "published": "p", "preprint": "o"}
@@ -269,16 +272,22 @@ def build(src=None, flags=None):
 
     classes = msc.read()
     codes = {e["stem"]: e for e in msc.read_entries(classes)}
+    tag_of_page = page_tags.current()
+    leads_to = {}
+    for old, new in page_tags.forwards(tag_of_page).items():
+        leads_to.setdefault(new, []).append(old)
     entries = []
     entry_of = {}
     for e in src["entries"]:
         part = layout.part_of(e["file"])
         c = codes.get(e["file"], {})
         entry_of[e["n"]] = len(entries)
+        tag = tag_of_page.get(e["label"], "")
         entries.append([e["file"], e["page"], site_map.plain(e["title"]),
                         area_of.get(part, -1), c.get("primary", ""), " ".join(c.get("secondary", [])),
                         layout.myst_slug(e["file"]), (e["label"] or "").replace(":", "-"),
-                        1 if layout.is_intro(e["file"]) else 0])
+                        1 if layout.is_intro(e["file"]) else 0, tag,
+                        " ".join(filter(None, [tags.get(e["label"], ""), *leads_to.get(tag, [])]))])
 
     statements = []
     for s in src["statements"]:

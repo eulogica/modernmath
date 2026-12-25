@@ -29,6 +29,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import dates  # noqa: E402
 import layout  # noqa: E402
+import page_tags  # noqa: E402
 import search  # noqa: E402
 import site_map  # noqa: E402
 import status  # noqa: E402
@@ -119,6 +120,7 @@ class Copies:
                 self.place[layout.myst_id(label)] = (f"Table {n}", address(stem, label))
         self.figure = {layout.myst_id(f["label"]): f for f in src["figures"] if f["label"]}
         self.texts = {}   # label of a statement -> its text
+        self.tag_of_page = {stem: tag for stem, (_, tag) in page_tags.by_stem().items()}
         self.unknown = []
 
     # -------------------------------------------------------------- inline text
@@ -254,6 +256,9 @@ class Copies:
         slug = layout.myst_slug(stem) if stem != GUIDE else GUIDE + "/"
         label = next((e["page"] for e in self.src["entries"] if e["file"] == stem), None)
         about = [f"Page{f' {label}' if label else ''}: <{layout.SITE}/{slug}>"]
+        tag = self.tag_of_page.get(stem)
+        if tag:
+            about.append(f"Tag, to cite it by: [{tag}]({layout.SITE}{page_tags.address(tag)})")
         area = layout.PART_TITLE.get(layout.part_of(stem) or "")
         if area and not layout.is_intro(stem):
             about.append(f"Area: [{area}]({address(layout.part_of(stem) + '/00-about')})")
@@ -273,7 +278,10 @@ class Copies:
     def data(self):
         """The content of data/statements.json; entry() must have seen every entry."""
         mains = search.main_results(self.src)
-        entries = [dict(id=e["file"], number=e["page"], title=site_map.plain(e["title"]),
+        page_tag = self.tag_of_page
+        entries = [dict(id=e["file"], number=e["page"], tag=page_tag[e["file"]],
+                        tag_url=layout.SITE + page_tags.address(page_tag[e["file"]]),
+                        title=site_map.plain(e["title"]),
                         area=layout.part_of(e["file"])[:2] + "-XX", url=address(e["file"]),
                         markdown=f"{layout.SITE}/{layout.markdown_rel(e['file'])}",
                         modified=self.changed.get(layout.myst_rel(e["file"])))

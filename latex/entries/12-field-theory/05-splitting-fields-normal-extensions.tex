@@ -48,7 +48,7 @@ their order, every divisor of $f$ in $L[X]$ splits over $L$, and $f$ has no othe
 \begin{theorem}[Adjoining a root]\label{thm:adjoining-root}
 \uses{def:field-extension}
 \origin{\cite[\S~6, Theorem~2]{Steinitz1910}}
-\source{\cite[Chapter~V, Proposition~2.3]{Lang2002}; \cite[Tag~09G7]{StacksProject}}
+\source{\cite[Chapter~V, Propositions~1.4 and~2.3]{Lang2002}}
 Let $K$ be a field.
 \begin{enumerate}
 \item Let $f\in K[X]$ be irreducible. Then $L=K[X]/(f)$ is an extension of $K$ of degree $\deg f$, and the class of $X$ is a root of $f$ in $L$.
@@ -57,7 +57,7 @@ Let $K$ be a field.
 \end{theorem}
 
 \begin{proof}
-\source{\cite[Chapter~IV, Theorems~1.1 and~1.2]{Lang2002}}
+\source{\cite[Chapter~IV, Theorems~1.1 and~1.2]{Lang2002}; see also \cite[Tag~09G7]{StacksProject}}
 (1) Let $g\in K[X]$ with $g\notin(f)$. Since $f$ is irreducible and every ideal of $K[X]$ is principal, there are $u,v\in K[X]$ with $ug+vf=1$. So the class of
 $g$ is invertible in $L$. Also $L\neq0$, because $f$ is not constant. So $L$ is a field. By division with remainder, the classes of
 $1,X,\dots,X^{n-1}$ with $n=\deg f$ form a basis of $L$ over $K$. The value of $f$ at the class of $X$ is the class of $f$, which is $0$.
@@ -88,7 +88,7 @@ and $F=L$.
 \begin{theorem}[Existence and uniqueness of splitting fields]\label{thm:splitting-field}
 \uses{def:splitting-field}
 \origin{\cite[\S~8, Theorems~1 and~2, and \S~21, Theorem~8]{Steinitz1910}}
-\source{\cite[Chapter~V, Theorem~3.1 and Corollary~3.2]{Lang2002}; \cite[Tag~09HU]{StacksProject}}
+\source{\cite[Chapter~V, Theorem~3.1 and Corollary~3.2]{Lang2002}}
 Let $K$ be a field.
 \begin{enumerate}
 \item Let $f\in K[X]$ be a nonzero polynomial of degree $n$. Then there is a splitting field $L$ of $f$ over $K$ with $[L:K]\leq n!$.
@@ -100,6 +100,7 @@ Let $K$ be a field.
 
 \begin{proof}
 \uses{thm:adjoining-root, thm:homomorphism-extension, thm:tower-law, thm:algebraic-generation, prop:minimal-polynomial}
+\source{see also \cite[Tag~09HU]{StacksProject}}
 (1) We use induction on $n$. For $n=0$ take $L=K$. Let $n\geq1$. By Theorem~\ref{thm:adjoining-root}(2) there is an extension $E=K(a)$ of $K$ with
 $f(a)=0$ and $[E:K]\leq n$. Then $f=(X-a)g$, where $g\in E[X]$ has degree $n-1$. By induction there is a splitting field $L$ of $g$ over $E$ with
 $[L:E]\leq(n-1)!$. Then $f$ splits over $L$, and $L$ is generated over $K$ by $a$ and the roots of $g$, which are roots of $f$. By
@@ -155,12 +156,13 @@ $f\in K[X]$ splits over $M$, and its roots in $M$ belong to $A$. So $f$ splits o
 \begin{theorem}[Existence of the algebraic closure]\label{thm:algebraic-closure-existence}
 \uses{def:algebraically-closed, def:splitting-field}
 \origin{\cite[\S~21, Theorems~8 and~9]{Steinitz1910}}
-\source{\cite[Chapter~V, Theorem~2.5 and Corollary~2.6]{Lang2002}; \cite[Tag~09GT]{StacksProject}}
+\source{\cite[Chapter~V, Theorem~2.5 and Corollary~2.6]{Lang2002}}
 Let $K$ be a field. Every set of nonzero polynomials in $K[X]$ has a splitting field over $K$. In particular $K$ has an algebraic closure.
 \end{theorem}
 
 \begin{proof}
 \uses{thm:splitting-field, prop:algebraically-closed, thm:algebraic-generation, cor:maximal-ideals-exist, prop:prime-ideal-quotients}
+\source{see also \cite[Tag~09GT]{StacksProject}}
 Let $\mathcal{F}$ be a set of nonzero polynomials in $K[X]$. We may omit the constant polynomials and divide each of the others by its leading coefficient. So we assume that every
 $f\in\mathcal{F}$ is monic of degree $n_f\geq1$. Let $A$ be the ring of polynomials over $K$ in the indeterminates $T_{f,i}$ with $f\in\mathcal{F}$ and
 $1\leq i\leq n_f$. For $f\in\mathcal{F}$ we write
@@ -218,7 +220,7 @@ Let $L/K$ be an algebraic extension.
 \begin{theorem}[Characterisations of normal extensions]\label{thm:normal-extensions}
 \uses{def:normal-extension, def:algebraically-closed, def:splitting-field, def:minimal-polynomial}
 \origin{\cite[\S~8, Theorem~6, p.~209]{Steinitz1910} for splitting fields of finitely many polynomials}
-\source{\cite[Chapter~V, Theorem~3.3]{Lang2002}; \cite[Tags~09HQ and~0BR3]{StacksProject}}
+\source{\cite[Chapter~V, Theorem~3.3]{Lang2002}}
 Let $L/K$ be an algebraic extension.
 \begin{enumerate}
 \item The extension $L/K$ is normal if and only if $L$ is a splitting field over $K$ of some set of nonzero polynomials in $K[X]$. If $L/K$ is finite, then it is normal if and
@@ -235,6 +237,7 @@ Let $L/K$ be an algebraic extension.
 
 \begin{proof}
 \uses{thm:homomorphism-extension, prop:simple-extension-homomorphisms, prop:minimal-polynomial, thm:finite-extensions, thm:algebraic-closure-existence, prop:algebraically-closed}
+\source{see also \cite[Tags~09HQ and~0BR3]{StacksProject}}
 Let $L/K$ be normal. Then $L$ is a splitting field over $K$ of the set of the minimal polynomials of its elements. If $L/K$ is finite, then $L=K(a_1,\dots,a_n)$ for some
 $a_1,\dots,a_n\in L$ by Theorem~\ref{thm:finite-extensions}, and $L$ is a splitting field over $K$ of the product of the minimal polynomials of $a_1,\dots,a_n$.
 
@@ -297,7 +300,7 @@ Proposition~\ref{prop:normal-towers}(2).
 
 \begin{theorem}[Existence and uniqueness of the normal closure]\label{thm:normal-closure}
 \uses{def:normal-extension, def:algebraically-closed}
-\source{\cite[Chapter~V, Section~4, p.~242]{Lang2002}; \cite[Tag~09DT]{StacksProject} for finite extensions}
+\source{\cite[Chapter~V, Section~4, p.~242]{Lang2002}}
 Let $L/K$ be an algebraic extension.
 \begin{enumerate}
 \item Let $M/L$ be an extension such that $M$ is algebraically closed or $M/K$ is normal. Let $N$ be the subfield of $M$ that is generated by the fields $\varphi(L)$ for all $K$-homomorphisms
@@ -308,6 +311,7 @@ Let $L/K$ be an algebraic extension.
 
 \begin{proof}
 \uses{thm:normal-extensions, thm:splitting-field, thm:algebraic-closure-existence, prop:simple-extension-homomorphisms, thm:homomorphism-extension, prop:minimal-polynomial, prop:algebraically-closed, thm:finite-extensions, thm:algebraic-generation}
+\source{see also \cite[Tag~09DT]{StacksProject}}
 Let $\mathcal{F}$ be the set of the minimal polynomials over $K$ of the elements of $L$.
 
 (1) By assumption every element of $\mathcal{F}$ splits over $M$. Let $a\in L$, and let $m\in\mathcal{F}$ be its minimal polynomial. For each $K$-homomorphism $\varphi\colon L\to M$ the element

@@ -39,6 +39,9 @@ project:
     - file: 06-order/index.md
       children:
         - pattern: 06-order/[0-9]*.md
+    - file: 08-general-algebraic-systems/index.md
+      children:
+        - pattern: 08-general-algebraic-systems/[0-9]*.md
     - file: 11-number-theory/index.md
       children:
         - pattern: 11-number-theory/[0-9]*.md
@@ -63,6 +66,9 @@ project:
     - file: 18-category-theory/index.md
       children:
         - pattern: 18-category-theory/[0-9]*.md
+    - file: 19-k-theory/index.md
+      children:
+        - pattern: 19-k-theory/[0-9]*.md
     - file: 20-group-theory/index.md
       children:
         - pattern: 20-group-theory/[0-9]*.md

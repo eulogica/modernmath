@@ -153,7 +153,7 @@ codes from `entries.tsv`, one to a line, the primary code first and then the sec
 codes, each as the code and the title of its class linked to the page of the class at
 `/msc/<code>/`, with no word for its role and no separator; then its dependency graph,
 with no caption; then links to its place in the dependency graph of its area and in the
-atlas, and none to the tree at `/msc/` (`entry_info_markdown` and `entry_info_html` in
+atlas, then its tag, and no link to the tree at `/msc/` (`entry_info_markdown` and `entry_info_html` in
 `tools/pages.py`, called by `myst/tools/site_map.py` and `latex/tools/postprocess.py`;
 AGENTS.md, "The tree of ModernMath", gives the full specification). The introduction of an
 area that holds pages has the same dropdown for the area, with its class, such as `46-XX`

@@ -170,9 +170,10 @@ $$
 v(x)\le u(x)+\tfrac\eta2+|p|\,d<m+\tfrac32\eta+(M-m-3\eta)=M-\tfrac32\eta.
 $$
 Hence $y\in K\subseteq\Omega'$, so $\nabla u_j(y)=p$ and $D^2u_j(y)\le0$ ({prf:ref}`lem-second-derivatives-maximum`), and $y\in E_j$. By {prf:ref}`lem-measure-differentiable-image`
+
 $$
-\int_{B(0,r)}h(p)\,dp\le\int_{E_j}h(\nabla u_j)\,|\det D^2u_j|\,dx.\tag{1}
-$$
+\int_{B(0,r)}h(p)\,dp\le\int_{E_j}h(\nabla u_j)\,|\det D^2u_j|\,dx.
+$$ (eq-contact-set-integral-approximation)
 
 (3) *Limits of contact points.* Let $E$ be the set of the points that belong to $E_j$ for infinitely many $j$. We show that $E\subseteq\Gamma$ up to a null set. Let $y\in E$ be a point with $\nabla u_j(y)\to\nabla u(y)$ and $D^2u_j(y)\to D^2u(y)$, and let $p=\nabla u(y)$. Then $u(y)\ge m+\eta>m$, $D^2u(y)\le0$, $|p|\le r$, and $u(x)\le u(y)+p\cdot(x-y)$ for
 $x\in\overline{\Omega'}$. For $x=y_0$ this gives $u(y)+p\cdot(y_0-y)\ge M$. So for $x\in\Omega\setminus\Omega'$
@@ -182,7 +183,7 @@ $$
 because $x\notin K$. Hence $p$ is an upper slope of $u$ at $y$, and $y\in\Gamma$.
 
 (4) *The limit.* Let $C$ be the maximum of $h$ on the closed ball with centre $0$ and radius $r$. The functions $f_j=1_{E_j}h(\nabla u_j)|\det D^2u_j|$ satisfy $0\le f_j\le C|\det D^2u_j|$, and these bounds converge in $L^1(\Omega')$ and almost everywhere. By Fatou's lemma for the functions $C|\det D^2u_j|-f_j\ge0$ we get
-$\limsup_j\int f_j\,dx\le\int\limsup_jf_j\,dx$. By (3) and the continuity of $h$ we have $\limsup_jf_j\le1_\Gamma\,h(\nabla u)\,|\det D^2u|$ almost everywhere. So (1) gives
+$\limsup_j\int f_j\,dx\le\int\limsup_jf_j\,dx$. By (3) and the continuity of $h$ we have $\limsup_jf_j\le1_\Gamma\,h(\nabla u)\,|\det D^2u|$ almost everywhere. So {eq}`eq-contact-set-integral-approximation` gives
 $$
 \int_{B(0,r)}h(p)\,dp\le\int_\Gamma h(\nabla u)\,|\det D^2u|\,dx,
 $$

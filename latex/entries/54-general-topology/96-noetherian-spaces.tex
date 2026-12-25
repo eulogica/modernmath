@@ -87,7 +87,7 @@ The product of an infinite family of discrete spaces with two points is not Noet
 
 \begin{theorem}[Decomposition of Noetherian spaces]\label{thm:noetherian-decomposition}
 \uses{def:noetherian-space, def:irreducible-component, def:connected-component}
-\origin{\cite[no.~30, Proposition~2]{Serre1955}; \cite[Tag~0052]{StacksProject}}
+\origin{\cite[no.~30, Proposition~2]{Serre1955}; \cite[Chapitre~0, 2.1.6 and~2.2.5]{EGAI}}
 Let $X$ be a Noetherian space.
 \begin{enumerate}
 \item Every closed subset of $X$ is the union of a finite set of irreducible closed subsets.
@@ -99,6 +99,7 @@ Let $X$ be a Noetherian space.
 
 \begin{proof}
 \uses{thm:noetherian-criteria, prop:irreducible-criteria, thm:irreducible-components, prop:finitely-many-components, prop:connected-components, prop:subspaces}
+\source{see also \cite[Tag~0052]{StacksProject}}
 (1) Suppose that the claim is false. By Theorem~\ref{thm:noetherian-criteria}(b) there is a minimal closed set $F$ that is not the union of a finite set of irreducible closed sets. Then $F$ is not empty and not irreducible. By Proposition~\ref{prop:irreducible-criteria}(d) we have $F=F_1\cup F_2$ with closed
 proper subsets $F_1$ and $F_2$ of $F$. These are finite unions of irreducible closed sets, and so is $F$, a contradiction.
 

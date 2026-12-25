@@ -114,13 +114,19 @@ Let $(X,A)$ be a pair of spaces.
 1. There are long exact sequences
 
    $$
-   \cdots\to H_n(A;M)\to H_n(X;M)\to H_n(X,A;M)\xrightarrow{\partial}H_{n-1}(A;M)\to\cdots
+   \begin{aligned}
+\cdots\to H_n(A;M)&\to H_n(X;M)\to H_n(X,A;M)\\
+&\xrightarrow{\partial}H_{n-1}(A;M)\to\cdots
+\end{aligned}
    $$
 
    and
 
    $$
-   \cdots\to H^n(X,A;M)\to H^n(X;M)\to H^n(A;M)\to H^{n+1}(X,A;M)\to\cdots,
+   \begin{aligned}
+\cdots\to H^n(X,A;M)&\to H^n(X;M)\to H^n(A;M)\\
+&\to H^{n+1}(X,A;M)\to\cdots,
+\end{aligned}
    $$
 
    which are natural for maps of pairs. Here $\partial$ maps the class of a chain $c$ in $X$ with $d(c)\in C_{n-1}(A;M)$ to the class of $d(c)$.
@@ -152,7 +158,10 @@ $$
 and $S(\sigma)=\sigma_*(S(\iota_n))$ and $T(\sigma)=\sigma_*(T(\iota_n))$ for a singular simplex $\sigma\colon\Delta^n\to X$. These maps commute with the chain maps $f_*$ of continuous maps $f$. We claim that $d\circ S=S\circ d$ and $d\circ T+T\circ d=\mathrm{id}-S$. It is enough to show this for $\iota_n$. For $n=0$ it is clear. For $n\ge1$ the equations in degree $n-1$ give $d(S(d(\iota_n)))=0$, or $\varepsilon(S(d(\iota_1)))=0$ if $n=1$, and therefore $d(S(\iota_n))=S(d(\iota_n))$. They also give $d(T(d(\iota_n)))=d(\iota_n)-S(d(\iota_n))$, and hence
 
 $$
-d(T(\iota_n))=\iota_n-T(d(\iota_n))-b_n\cdot\bigl(d(\iota_n)-d(T(d(\iota_n)))\bigr)=\iota_n-T(d(\iota_n))-S(\iota_n).
+\begin{aligned}
+d(T(\iota_n))&=\iota_n-T(d(\iota_n))-b_n\cdot\bigl(d(\iota_n)-d(T(d(\iota_n)))\bigr)\\
+&=\iota_n-T(d(\iota_n))-S(\iota_n).
+\end{aligned}
 $$
 
 If $c$ is a chain in $C^{\mathcal{U}}(X;k)$, so are $S(c)$ and $T(c)$. The chain $S(\iota_n)$ consists of affine simplices whose diameter is at most $\frac{n}{n+1}$ times the diameter of $\Delta^n$. The same holds for every affine simplex, so the simplices in $S^r(\iota_n)$ have arbitrarily small diameters if $r$ is large. Let $\sigma\colon\Delta^n\to X$ be a singular simplex. The inverse images under $\sigma$ of the interiors of the members of $\mathcal{U}$ form an open cover of the compact metric space $\Delta^n$. By {prf:ref}`thm-lebesgue-number` there is an $r$ with $S^r(\sigma)\in C^{\mathcal{U}}(X;k)$. So for every chain $c$ there is an $r$ with $S^r(c)\in C^{\mathcal{U}}(X;k)$.
@@ -305,7 +314,10 @@ $$
 Let a group $G$ act on a topological space $E$, and let $p\colon E\to X$ be a quotient covering map with the group $G$. Let $G$ act on $C_n(E;k)$ by $g\sigma=(x\mapsto g\sigma(x))$. Then $C(E;k)$ is a complex of free $kG$-modules. For every $k$-module $M$ with the trivial action of $G$ the map $p$ induces isomorphisms of complexes
 
 $$
-C(E;k)\otimes_GM\to C(X;M)\qquad\text{and}\qquad C^\bullet(X;M)\to\mathrm{Hom}_G(C(E;k),M).
+\begin{aligned}
+&C(E;k)\otimes_GM\to C(X;M)\quad\text{and}\\
+&C^\bullet(X;M)\to\mathrm{Hom}_G(C(E;k),M).
+\end{aligned}
 $$
 :::
 

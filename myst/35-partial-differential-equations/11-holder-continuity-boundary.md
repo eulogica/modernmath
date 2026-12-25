@@ -131,19 +131,22 @@ $$
 \end{aligned}
 $$
 As $\Phi_z$ is nondecreasing, it follows that
+
 $$
-\Phi_z(r)\le CNr^\alpha\qquad\text{for all }z\in\partial\Omega\text{ and }0<r\le R_0.\tag{1}
-$$
+\Phi_z(r)\le CNr^\alpha\qquad\text{for all }z\in\partial\Omega\text{ and }0<r\le R_0.
+$$ (eq-oscillation-boundary-points)
 
 *Interior points.* Let $x\in\Omega$, let $d$ be the distance of $x$ from $\partial\Omega$, let $z\in\partial\Omega$ with $|x-z|=d$, and let $R=\min(d,\frac12R_0)$. Then $B_R(x)\subseteq\Omega$. The function $u-g(z)$ solves the same equation as $u$ on this ball. So by {prf:ref}`thm-holder-right-hand-side`, for $0<r\le\frac R2$,
-$$
-\operatorname{osc}_{B_r(x)}u\le C\,\Bigl(\frac rR\Bigr)^{\alpha_2}\Bigl(\sup_{B_R(x)}|u-g(z)|+NR^{\kappa_0}\Bigr)\le C\,\Bigl(\frac rR\Bigr)^\alpha NR^\alpha=CNr^\alpha.\tag{2}
-$$
-For the second inequality note that $B_R(x)\subseteq B_{2d}(z)$ and use (1) if $d\le\frac12R_0$. Otherwise $R=\frac12R_0$, and the supremum is at most $CN$.
 
-*The estimate.* Let $x,y\in\Omega$ and $s=|x-y|>0$, and let $d$, $z$, and $R$ be as before. If $s<\frac R4$, we use (2) with $r=2s$. If $s\ge\frac R4$ and $R=\frac12R_0$, or if $6s>R_0$, then $|u(x)-u(y)|\le CN\le CNs^\alpha$. In the remaining case $d=R\le4s$ and $6s\le R_0$, the points $x$ and $y$ lie in $B_{6s}(z)$, and (1) gives $|u(x)-u(y)|\le2\Phi_z(6s)\le CNs^\alpha$.
+$$
+\operatorname{osc}_{B_r(x)}u\le C\,\Bigl(\frac rR\Bigr)^{\alpha_2}\Bigl(\sup_{B_R(x)}|u-g(z)|+NR^{\kappa_0}\Bigr)\le C\,\Bigl(\frac rR\Bigr)^\alpha NR^\alpha=CNr^\alpha.
+$$ (eq-oscillation-interior-points)
 
-So $u$ is uniformly continuous on $\Omega$ and has a continuous extension to $\overline\Omega$, for which the estimate holds too. By (1) its value at $z\in\partial\Omega$ is $g(z)$.
+For the second inequality note that $B_R(x)\subseteq B_{2d}(z)$ and use {eq}`eq-oscillation-boundary-points` if $d\le\frac12R_0$. Otherwise $R=\frac12R_0$, and the supremum is at most $CN$.
+
+*The estimate.* Let $x,y\in\Omega$ and $s=|x-y|>0$, and let $d$, $z$, and $R$ be as before. If $s<\frac R4$, we use {eq}`eq-oscillation-interior-points` with $r=2s$. If $s\ge\frac R4$ and $R=\frac12R_0$, or if $6s>R_0$, then $|u(x)-u(y)|\le CN\le CNs^\alpha$. In the remaining case $d=R\le4s$ and $6s\le R_0$, the points $x$ and $y$ lie in $B_{6s}(z)$, and {eq}`eq-oscillation-boundary-points` gives $|u(x)-u(y)|\le2\Phi_z(6s)\le CNs^\alpha$.
+
+So $u$ is uniformly continuous on $\Omega$ and has a continuous extension to $\overline\Omega$, for which the estimate holds too. By {eq}`eq-oscillation-boundary-points` its value at $z\in\partial\Omega$ is $g(z)$.
 :::
 
 By {prf:ref}`prop-exterior-density-examples` the theorem applies to bounded convex open sets and to bounded Lipschitz domains.
