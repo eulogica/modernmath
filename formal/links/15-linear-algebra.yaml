@@ -379,7 +379,7 @@ thm:independence-of-eigenvectors:
       one then gives the bound for the number of the eigenvalues.
     checked: 2026-12-25
 
-def:minimal-polynomial:
+def:minimal-polynomial-endomorphism:
   - decl: [minpoly, minpoly.min, minpoly.unique, LinearMap.isIntegral]
     match: definition
     note: >-
@@ -390,7 +390,7 @@ def:minimal-polynomial:
       generated modules.
     checked: 2026-12-25
 
-prop:minimal-polynomial:
+prop:minimal-polynomial-endomorphism:
   - decl: [minpoly.dvd_iff, LinearMap.minpoly_dvd_charpoly]
     match: partial
     note: >-

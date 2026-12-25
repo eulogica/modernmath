@@ -9513,8 +9513,8 @@ P014 thm:cayley-hamilton
 P015 prop:characteristic-polynomials-of-products
 P016 def:eigenvalue
 P017 thm:independence-of-eigenvectors
-P018 def:minimal-polynomial
-P019 prop:minimal-polynomial
+P018 def:minimal-polynomial-endomorphism
+P019 prop:minimal-polynomial-endomorphism
 P01A thm:eigenvalues-as-zeros
 P01B cor:trace-determinant-eigenvalues
 P01C prop:nilpotent-endomorphisms

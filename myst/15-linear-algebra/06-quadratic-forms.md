@@ -182,7 +182,7 @@ this basis is orthogonal for the form, with the values $\lambda_i$. Now apply {p
 
 The law of inertia is named after Sylvester, who gave it in 1852 as a remark that is easily
 proved. In his memoir of 1853 he calls it the law of inertia for quadratic forms and proves it
-(Section IV, Article 45 of {cite}`Sylvester1853`). Jacobi had found a proof before, which was
+(Section IV, pp. 480–481 of {cite}`Sylvester1853`). Jacobi had found a proof before, which was
 printed in 1857, after his death, together with a letter of Hermite and a comment of Borchardt;
 and Gauss treated the law in his lectures of 1846, according to his student Riemann. The word
 signature was introduced by Frobenius. This history is told by Ghys and Ranicki (Sections 1.2 and

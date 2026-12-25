@@ -25,8 +25,10 @@ $1_n$.
 
 Elements $v_1,\dots,v_n$ of a module are *linearly independent* if $c_1v_1+\dots+c_nv_n=0$ with $c_i\in R$ implies
 $c_1=\dots=c_n=0$, and otherwise linearly dependent. They form a *basis* of the module $M$ if every element of $M$ is a linear
-combination of them with uniquely determined coefficients, its *coordinates*. For vectors in a vector space this means that they are
-distinct and that the set of them is a basis in the sense of {prf:ref}`def-vector-space-basis`.
+combination of them with uniquely determined coefficients, its *coordinates*. In the same way a family $(c_i)_{i\in I}$ with any set $I$ of
+indices is a basis of $M$ if every element of $M$ is in exactly one way a sum $\sum_{i\in I}r_ic_i$ with $r_i\in R$ and $r_i=0$ for all but
+finitely many $i$. For vectors in a vector space this means that they are distinct and that the set of them is a basis in the sense of
+{prf:ref}`def-vector-space-basis`.
 
 The set of the permutations of $\{1,\dots,n\}$ is $S_n$, and $\operatorname{sgn}(\sigma)=(-1)^k$, where $k$ is the number of pairs $i<j$ with
 $\sigma(i)>\sigma(j)$, is the *sign* of $\sigma\in S_n$. We use that
@@ -362,28 +364,29 @@ where $B$ is the matrix of $f|_U$ and $D$ that of $\bar f$. The formula is {prf:
 :::
 
 By (1) and (3) the determinant is a homomorphism from the group of the automorphisms of $M$ to the group of the units of $R$. For $M=R^n$
-these groups and the kernel of the homomorphism are the general and the special linear groups ({prf:ref}`def-matrix-groups`).
+these groups and the kernel of the homomorphism are the general and the special linear groups; compare {prf:ref}`def-matrix-groups`,
+where $R$ is a topological ring.
 
 % history
 
 Leibniz described, in a letter to de l'Hospital of 1693, how to eliminate the unknowns from a
 system of linear equations, with a rule for the signs of the products. The letter was not printed
 until 1850 and had no influence (pp. 6–10 of {cite}`Muir1906`). The rule that bears the name of
-Cramer is in an appendix of his book of 1750 on algebraic curves, without a proof
-{cite:p}`OConnorRobertson1996` (pp. 11–14 of {cite}`Muir1906`). Vandermonde, in a paper of 1771,
-defined the expressions by a recurrence and showed that they change their sign when two indices
-are interchanged and vanish when two are equal; Muir sees in him the founder of the theory (pp.
-17–24 of {cite}`Muir1906`). Laplace gave in 1772 the expansion as a sum of products of expressions
-of smaller order (pp. 24–33 of {cite}`Muir1906`).
+Cramer is in an appendix of his book of 1750 on algebraic curves, where he takes it from the
+formulas for one, two, and three unknowns (pp. 11–14 of {cite}`Muir1906`). Vandermonde, in a paper
+of 1771, defined the expressions by a recurrence, stated that they change their sign when two
+indices are interchanged, and deduced that they vanish when two are equal; Muir sees in him the
+founder of the theory (pp. 17–24 of {cite}`Muir1906`). Laplace gave in 1772 the expansion as a sum
+of products of expressions of smaller order (pp. 24–33 of {cite}`Muir1906`).
 
 The word *determinant* is in Gauss's *Disquisitiones arithmeticae* of 1801, for an invariant of
-quadratic forms. Cauchy took it over in his memoir of 1812 and gave it its present meaning
-{cite:p}`OConnorRobertson1996`. The theorem on the determinant of a product was found by Binet and
-by Cauchy independently and at about the same time, in 1812. Binet's version is the more general
-one; Cauchy's proof is, in Muir's judgement, the satisfactory one (pp. 80–131 of
-{cite}`Muir1906`). The definition of the determinant by its properties as a function was used by
-Weierstrass in his lectures, and was published in 1903, after his death
-{cite:p}`OConnorRobertson1996`.
+quadratic forms (pp. 63–64 of {cite}`Muir1906`). Cauchy took it over in his memoir of 1812 and
+gave it its present meaning (pp. 98–99 of {cite}`Muir1906`). The theorem on the determinant of a
+product was found by Binet and by Cauchy independently and at about the same time, in 1812.
+Binet's version is the more general one; Cauchy's proof is, in Muir's judgement, the satisfactory
+one (pp. 80–131 of {cite}`Muir1906`). Weierstrass defined the determinant by its properties as a
+function of the rows, in his lectures of the winter of 1886 to 1887 and already before in his
+seminar. This was published in 1903, after his death (pp. 271–287 of {cite}`Weierstrass1903`).
 
 The text follows Section 4 of Chapter XIII of the book of Lang {cite:p}`Lang2002`. There the
 determinant is defined as an alternating form of the columns with value $1$ at the unit matrix,

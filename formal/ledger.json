@@ -55538,7 +55538,7 @@
   "kind": "theorem",
   "line": 92,
   "labels": [
-   "def:minimal-polynomial"
+   "def:minimal-polynomial-endomorphism"
   ],
   "sha256": null,
   "group": 2,
@@ -55695,7 +55695,7 @@
   "kind": "theorem",
   "line": 95,
   "labels": [
-   "prop:minimal-polynomial"
+   "prop:minimal-polynomial-endomorphism"
   ],
   "sha256": null,
   "group": 2,
@@ -128124,7 +128124,7 @@
   "kind": "def",
   "line": 40,
   "labels": [
-   "def:minimal-polynomial"
+   "def:minimal-polynomial-endomorphism"
   ],
   "sha256": null,
   "group": 2,
@@ -128137,7 +128137,7 @@
   "kind": "lemma",
   "line": 82,
   "labels": [
-   "prop:minimal-polynomial"
+   "prop:minimal-polynomial-endomorphism"
   ],
   "sha256": null,
   "group": 2,
@@ -128150,7 +128150,7 @@
   "kind": "theorem",
   "line": 135,
   "labels": [
-   "def:minimal-polynomial"
+   "def:minimal-polynomial-endomorphism"
   ],
   "sha256": null,
   "group": 2,
@@ -128163,7 +128163,7 @@
   "kind": "theorem",
   "line": 53,
   "labels": [
-   "def:minimal-polynomial"
+   "def:minimal-polynomial-endomorphism"
   ],
   "sha256": null,
   "group": 2,

@@ -63,10 +63,11 @@ has these properties, then $B(x,x)=\sum_i\xi_i^2B(b_i,b_i)+\sum_{i<j}\xi_i\xi_j\
 \end{proof}
 
 \begin{definition}[Nondegenerate bilinear forms]\label{def:nondegenerate-bilinear-form}
-\uses{def:bilinear-form}
+\uses{def:bilinear-form, prop:alternating-maps}
 \source{\cite[Chapter~XV, Section~1, p.~572]{Lang2002}}
 A bilinear form $B$ on a vector space $V$ over $K$ is \emph{nondegenerate} if for every $v\in V$ with $v\neq0$ there are $w,w'\in V$ with
-$B(v,w)\neq0$ and $B(w',v)\neq0$. If $B$ is symmetric or alternating, then
+$B(v,w)\neq0$ and $B(w',v)\neq0$. If $B$ is symmetric or alternating, then $B(w,v)=\pm B(v,w)$ for all $v,w\in V$, by
+Proposition~\ref{prop:alternating-maps}(2) in the second case. So
 \[
 \begin{aligned}
 \operatorname{rad}B&=\{v\in V:B(v,w)=0\text{ for all }w\in V\}\\
@@ -106,10 +107,11 @@ value at each $b_j$ is $0$. So it is $0$. Hence $c_1,\dots,c_n$ span $V$, and th
 \end{proof}
 
 \begin{definition}[Orthogonal complement]\label{def:bilinear-orthogonal-complement}
-\uses{def:bilinear-form}
+\uses{def:bilinear-form, prop:alternating-maps}
 \source{\cite[Section~1.A, p.~13]{ElmanKarpenkoMerkurjev2008}}
 Let $B$ be a symmetric or alternating bilinear form on a vector space $V$. Vectors $v,w\in V$ are \emph{orthogonal} for $B$ if $B(v,w)=0$;
-this is the same as $B(w,v)=0$. The \emph{orthogonal complement} of a subspace $W$ of $V$ is the subspace
+this is the same as $B(w,v)=0$, for alternating forms by Proposition~\ref{prop:alternating-maps}(2). The \emph{orthogonal complement} of a
+subspace $W$ of $V$ is the subspace
 \[
 W^\perp=\{v\in V:B(w,v)=0\text{ for all }w\in W\}.
 \]
@@ -224,9 +226,10 @@ finite-dimensional space with an inner product there is even an orthonormal basi
 \history
 
 That a quadratic form with real coefficients can be written as a sum of multiples of squares of linear forms, which is the statement on
-orthogonal bases for the real numbers, is usually attributed to Lagrange, who proved it in 1759 by completing the square \cite[Section~1.2,
-p.~7]{GhysRanicki2016}. Bilinear forms and their matrices were studied by Frobenius in his paper of 1878 on linear substitutions and
-bilinear forms, in which he also defined the rank of a matrix \cite{OConnorRobertson1996}.
+orthogonal bases for the real numbers, is usually attributed to Lagrange, who proved it in 1759; a proof by completing squares is in
+\cite[Section~1.2, pp.~7--8]{GhysRanicki2016}. Bilinear forms and their matrices were studied by Frobenius in his paper of 1878 on linear
+substitutions and bilinear forms \cite{Frobenius1878}. In the paper that he published in 1879 on total differential equations he called $m$ the
+rank of a determinant if all its subdeterminants of degree $m+1$ are zero and not all those of degree $m$ \cite[p.~1]{Frobenius1879}.
 
 The page follows Section~1 of the book of Elman, Karpenko, and Merkurjev \cite{ElmanKarpenkoMerkurjev2008} and Sections~1, 3, and~8 of
 Chapter~XV of the book of Lang \cite{Lang2002}. Both treat symmetric and alternating forms together, the former over fields of any

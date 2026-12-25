@@ -1,5 +1,5 @@
 (sec-diagonalisation)=
-# Diagonalisation and the Jordan--Chevalley decomposition
+# Diagonalisation and the Jordan–Chevalley decomposition
 
 A linear map from a finite-dimensional vector space to itself is diagonalisable if the space has a basis of eigenvectors. Not every map has
 such a basis, but over the complex numbers, and over every perfect field, each map is in exactly one way the sum of a semisimple and a
@@ -17,10 +17,10 @@ Jordan–Chevalley decomposition over a perfect field ({prf:ref}`thm-jordan-chev
 
 **Conventions.** On this page $K$ is a field, $V$ is a vector space over $K$, and $f$ is an endomorphism of $V$. For a polynomial
 $p\in K[t]$ the endomorphism $p(f)$, the characteristic polynomial $\chi_f$, the minimal polynomial $\mu_f$, and the eigenspaces
-$E_\lambda(f)$ are as in {prf:ref}`def-characteristic-polynomial`, {prf:ref}`def-eigenvalue`, and {prf:ref}`def-minimal-polynomial`. A subspace
-$U\subseteq V$ is *stable* under $f$ if $f(U)\subseteq U$; then $f|_U$ is an endomorphism of $U$, and $f$
-gives an endomorphism of $V/U$. If $p(f)=0$, then $p$ is also zero at these two endomorphisms. So their minimal polynomials divide $\mu_f$
-if $V$ has finite dimension ({prf:ref}`prop-minimal-polynomial`).
+$E_\lambda(f)$ are as in {prf:ref}`def-characteristic-polynomial`, {prf:ref}`def-eigenvalue`,
+and {prf:ref}`def-minimal-polynomial-endomorphism`. A subspace $U\subseteq V$ is *stable* under $f$ if $f(U)\subseteq U$; then $f|_U$ is an
+endomorphism of $U$, and $f$ gives an endomorphism of $V/U$. If $p(f)=0$, then $p$ is also zero at these two endomorphisms. So their minimal
+polynomials divide $\mu_f$ if $V$ has finite dimension ({prf:ref}`prop-minimal-polynomial-endomorphism`).
 
 The space $V$ is the *direct sum* of subspaces $V_i$, for $i$ in a set $I$, if every $v\in V$ is in exactly one way a sum $\sum_iv_i$
 with $v_i\in V_i$ and $v_i=0$ for all but finitely many $i$. A family of subspaces $V_i$ is *independent* if such a sum is zero only if
@@ -116,7 +116,7 @@ endomorphism of $V$ is triangularisable.
 
 :::{prf:proof}
 Here the constant polynomial $1$ is the empty product. (1) implies (2) by {prf:ref}`prop-characteristic-polynomial`(3). As $\chi_f$
-and $\mu_f$ have the same irreducible factors ({prf:ref}`prop-minimal-polynomial`), (2) and (3) are equivalent. If
+and $\mu_f$ have the same irreducible factors ({prf:ref}`prop-minimal-polynomial-endomorphism`), (2) and (3) are equivalent. If
 $\mu_f=\prod_i(t-\lambda_i)^{k_i}$ with distinct $\lambda_i$, then by {prf:ref}`prop-kernels-of-coprime-polynomials` the space
 $V=\ker\mu_f(f)$ is the direct sum of the subspaces $\ker(f-\lambda_i)^{k_i}$; so (3) implies (4).
 
@@ -223,7 +223,11 @@ Now let $f$ be semisimple and suppose that $\mu_f=q^2r$ with a nonconstant $q$. 
 $w\in W$, then $(qr)(f)w$ is in $U$, since $\mu_f(f)=0$, and in $W$, so it is $0$. As $(qr)(f)$ is also zero on $U$, we get $(qr)(f)=0$,
 although the degree of $qr$ is smaller than that of $\mu_f$. This is a contradiction.
 
-(2) The minimal polynomials of the two endomorphisms divide $\mu_f$. (3) By {prf:ref}`thm-diagonalisable-endomorphisms`
+(2) This is a case of {prf:ref}`prop-semisimple-module`, for the module over $K[t]$ in {prf:ref}`def-semisimple-endomorphism`, and it
+holds for spaces of any dimension. In finite dimension it also follows from (1), since the minimal polynomials of the two endomorphisms
+divide $\mu_f$.
+
+(3) By {prf:ref}`thm-diagonalisable-endomorphisms`
 and {prf:ref}`thm-triangularisable-endomorphisms` the endomorphism $f$ is diagonalisable if and only if $\mu_f$ is a product of polynomials of
 degree $1$ and squarefree. (4) If $f^k=0$, then $\mu_f$ divides $t^k$, and as it is squarefree, it divides $t$.
 :::
@@ -314,9 +318,12 @@ $d_1$, we get $d=d_1$ and $n=n_1$.
 :::{prf:example} Two matrices and an endomorphism without a decomposition
 :label: ex-jordan-chevalley-examples
 
-Let $a,b\in K$. The matrix $A$ with rows $(a,1)$ and $(0,b)$ has the characteristic polynomial $(t-a)(t-b)$. If $a\neq b$, then $A$ is
-diagonalisable, so its nilpotent part is $0$, and the diagonal matrix with the entries $a$ and $b$ is not its semisimple part. If $a=b$,
-then $A-a$ is nilpotent and not zero, so $A$ is not diagonalisable, and its semisimple part is $a\,1_2$.
+Let $a,b\in K$, where $K$ is any field. The matrix $A$ with rows $(a,1)$ and $(0,b)$ is upper triangular and has the characteristic polynomial
+$(t-a)(t-b)$. By {prf:ref}`prop-decomposition-triangularisable` it is in exactly one way a sum $D+N$ of a diagonalisable matrix $D$
+and a nilpotent matrix $N$ with $DN=ND$. If $a\neq b$, then $A$ is diagonalisable, so $D=A$ and $N=0$, and $D$ is not the diagonal matrix with the
+entries $a$ and $b$. If $a=b$, then $A-a$ is nilpotent and not zero, so $D=a\,1_2$, and $A$ is not diagonalisable. If $K$ is perfect,
+$D$ and $N$ are the parts in {prf:ref}`thm-jordan-chevalley-decomposition`, since diagonalisable endomorphisms are semisimple
+({prf:ref}`thm-semisimple-endomorphisms`(3)).
 
 In {prf:ref}`thm-jordan-chevalley-decomposition` the field must be perfect. Let $p$ be a prime number and let $K=\mathbb{F}_p(s)$ be the
 field of rational functions in $s$ over the field with $p$ elements. The polynomial $q=t^p-s$ is irreducible in $K[t]$. For in an extension
@@ -324,8 +331,9 @@ of $K$ in which $q$ has a zero $r$ we have $q=(t-r)^p$; a monic factor $(t-r)^k$
 and $r\in K$, but $s$ is not a $p$-th power in $K$. Let $V=K[t]/(q^2)$ and let $f$ be the multiplication by $t$. Suppose that $f=d+n$ with a
 semisimple $d$ and a nilpotent $n$ that commute. Then $d$ and $n$ commute with $f$, so $n$ is the multiplication by an element $x$, the
 image of the class of $1$. As $x$ is nilpotent, it is a multiple of the class of $q$, and $n^2=0$. In characteristic $p$ this gives
-$d^p=(f-n)^p=f^p-n^p=f^p$. So $q(d)=d^p-s=q(f)$, which is not zero, and $q(d)^2=0$. By {prf:ref}`prop-minimal-polynomial` the minimal
-polynomial of $d$ divides $q^2$ and does not divide $q$, so it is $q^2$. This contradicts {prf:ref}`thm-semisimple-endomorphisms`(1).
+$d^p=(f-n)^p=f^p-n^p=f^p$. So $q(d)=d^p-s=q(f)$, which is not zero, and $q(d)^2=0$. By
+{prf:ref}`prop-minimal-polynomial-endomorphism` the minimal polynomial of $d$ divides $q^2$ and does not divide $q$, so it is $q^2$.
+This contradicts {prf:ref}`thm-semisimple-endomorphisms`(1).
 :::
 
 For self-adjoint operators on a finite-dimensional inner product space there is an orthonormal basis of eigenvectors
@@ -335,26 +343,26 @@ For self-adjoint operators on a finite-dimensional inner product space there is 
 % history
 
 The normal form that bears the name of Jordan is in his treatise of 1870 on substitutions and
-algebraic equations, for linear substitutions over the field with a prime number of elements
-{cite:p}`OConnorRobertson1996`. The decomposition of an endomorphism into a semisimple and a
-nilpotent part is a later and different statement, which refers neither to a basis nor to the
-eigenvalues. It is Theorem 7 in the second volume of Chevalley's book on Lie groups, which
-appeared in 1951, with the uniqueness and with the two parts as polynomials in the given
-endomorphism, over a perfect field. Chevalley needed it for algebraic groups of matrices, and
-Borel used the version for products in his paper of 1956 on such groups. This history is described
-by Couty, Esterle, and Zarouf (Section 5 of {cite}`CoutyEsterleZarouf2011`), who also give the
-reasons for the name of the decomposition.
+algebraic equations, for linear substitutions over the field with a prime number of elements (nos.
+147–157, pp. 114–126 of {cite}`Jordan1870`). The decomposition of an endomorphism into a
+semisimple and a nilpotent part is a later and different statement, which refers neither to a
+basis nor to the eigenvalues. It is Theorem 7 in the second volume of Chevalley's book on Lie
+groups, which appeared in 1951, with the uniqueness and with the two parts as polynomials in the
+given endomorphism, over a perfect field. Chevalley needed it for algebraic groups of matrices,
+and Borel used the version for products in his paper of 1956 on such groups. This history is
+described by Couty, Esterle, and Zarouf (Section 5 of {cite}`CoutyEsterleZarouf2011`), who also
+give the reasons for the name of the decomposition.
 
 The proof of existence by an iteration as in Newton's method goes back to Chevalley as well
 (Section 2, p. 7 of {cite}`CoutyEsterleZarouf2011`). The page follows
 {cite:p}`CoutyEsterleZarouf2011` in this proof; the statement there is for elements of an
 arbitrary algebra which are zeros of a polynomial with separable irreducible factors. The
-uniqueness is proved there from the fact that two commuting semisimple elements generate an
-algebra without nilpotent elements, and this is also the way taken here. The characterisations of
-diagonalisable and triangularisable endomorphisms are in the exercises of Chapter XIV of the book
-of Lang {cite:p}`Lang2002`, together with the decomposition over algebraically closed fields, and
-in Chapters 5 and 8 of the book of Axler {cite:p}`Axler2024`, over the real and the complex
-numbers.
+uniqueness is proved there from the fact that two commuting elements that are zeros of separable
+polynomials generate an algebra in which only $0$ is nilpotent, and this is also the way taken
+here. The characterisations of diagonalisable and triangularisable endomorphisms are in the
+exercises of Chapter XIV of the book of Lang {cite:p}`Lang2002`, together with the decomposition
+over algebraically closed fields, and in Chapters 5 and 8 of the book of Axler
+{cite:p}`Axler2024`, over the real and the complex numbers.
 
 % formalisation-note
 

@@ -65,7 +65,8 @@ has these properties, then $B(x,x)=\sum_i\xi_i^2B(b_i,b_i)+\sum_{i<j}\xi_i\xi_j\
 :label: def-nondegenerate-bilinear-form
 
 A bilinear form $B$ on a vector space $V$ over $K$ is *nondegenerate* if for every $v\in V$ with $v\neq0$ there are $w,w'\in V$ with
-$B(v,w)\neq0$ and $B(w',v)\neq0$. If $B$ is symmetric or alternating, then
+$B(v,w)\neq0$ and $B(w',v)\neq0$. If $B$ is symmetric or alternating, then $B(w,v)=\pm B(v,w)$ for all $v,w\in V$, by
+{prf:ref}`prop-alternating-maps`(2) in the second case. So
 $$
 \begin{aligned}
 \operatorname{rad}B&=\{v\in V:B(v,w)=0\text{ for all }w\in V\}\\
@@ -107,7 +108,8 @@ value at each $b_j$ is $0$. So it is $0$. Hence $c_1,\dots,c_n$ span $V$, and th
 :label: def-bilinear-orthogonal-complement
 
 Let $B$ be a symmetric or alternating bilinear form on a vector space $V$. Vectors $v,w\in V$ are *orthogonal* for $B$ if $B(v,w)=0$;
-this is the same as $B(w,v)=0$. The *orthogonal complement* of a subspace $W$ of $V$ is the subspace
+this is the same as $B(w,v)=0$, for alternating forms by {prf:ref}`prop-alternating-maps`(2). The *orthogonal complement* of a
+subspace $W$ of $V$ is the subspace
 $$
 W^\perp=\{v\in V:B(w,v)=0\text{ for all }w\in W\}.
 $$
@@ -218,10 +220,12 @@ finite-dimensional space with an inner product there is even an orthonormal basi
 
 That a quadratic form with real coefficients can be written as a sum of multiples of squares of
 linear forms, which is the statement on orthogonal bases for the real numbers, is usually
-attributed to Lagrange, who proved it in 1759 by completing the square (Section 1.2, p. 7 of
-{cite}`GhysRanicki2016`). Bilinear forms and their matrices were studied by Frobenius in his paper
-of 1878 on linear substitutions and bilinear forms, in which he also defined the rank of a matrix
-{cite:p}`OConnorRobertson1996`.
+attributed to Lagrange, who proved it in 1759; a proof by completing squares is in Section 1.2,
+pp. 7–8 of {cite}`GhysRanicki2016`. Bilinear forms and their matrices were studied by Frobenius in
+his paper of 1878 on linear substitutions and bilinear forms {cite:p}`Frobenius1878`. In the paper
+that he published in 1879 on total differential equations he called $m$ the rank of a determinant
+if all its subdeterminants of degree $m+1$ are zero and not all those of degree $m$ (p. 1 of
+{cite}`Frobenius1879`).
 
 The page follows Section 1 of the book of Elman, Karpenko, and Merkurjev
 {cite:p}`ElmanKarpenkoMerkurjev2008` and Sections 1, 3, and 8 of Chapter XV of the book of Lang

@@ -11,10 +11,11 @@ a matrix over a commutative ring and of an endomorphism ({prf:ref}`def-character
 its computation ({prf:ref}`prop-characteristic-polynomial`); the Cayley–Hamilton theorem ({prf:ref}`thm-cayley-hamilton`); the
 comparison of $AB$ and $BA$ ({prf:ref}`prop-characteristic-polynomials-of-products`); eigenvalues, eigenvectors, and eigenspaces
 ({prf:ref}`def-eigenvalue`), with the independence of eigenvectors ({prf:ref}`thm-independence-of-eigenvectors`); the minimal polynomial
-({prf:ref}`def-minimal-polynomial` and {prf:ref}`prop-minimal-polynomial`); the description of the eigenvalues as the zeros of
-both polynomials, and their existence over algebraically closed fields ({prf:ref}`thm-eigenvalues-as-zeros`); the trace and the
-determinant in terms of the eigenvalues ({prf:ref}`cor-trace-determinant-eigenvalues`); nilpotent endomorphisms
-({prf:ref}`prop-nilpotent-endomorphisms`); and examples ({prf:ref}`ex-eigenvalue-examples`).
+of an endomorphism ({prf:ref}`def-minimal-polynomial-endomorphism` and {prf:ref}`prop-minimal-polynomial-endomorphism`); the
+description of the eigenvalues as the zeros of both polynomials, and their existence over algebraically closed fields
+({prf:ref}`thm-eigenvalues-as-zeros`); the trace and the determinant in terms of the eigenvalues
+({prf:ref}`cor-trace-determinant-eigenvalues`); nilpotent endomorphisms ({prf:ref}`prop-nilpotent-endomorphisms`); and examples
+({prf:ref}`ex-eigenvalue-examples`).
 
 **Conventions.** On this page $R$ is a commutative ring with unit element, $K$ is a field, and $m,n\geq0$ are integers. Matrices, their
 determinants, bases of modules, and the matrix of an endomorphism are as on the page Determinants ({prf:ref}`def-determinant`
@@ -49,8 +50,10 @@ $$
 $$
 of a matrix with entries in the polynomial ring $R[t]$. Let $M$ be a module over $R$ with a finite basis, let $f$ be an endomorphism of $M$,
 and let $A$ be its matrix with respect to a basis. The *characteristic polynomial* of $f$ is $\chi_f=\chi_A$, and the *trace* of $f$ is
-$\operatorname{tr}f=\operatorname{tr}A$. They do not depend on the basis: for another basis we get the matrix $P^{-1}AP$ with an invertible $P$, and
-$t\,1_n-P^{-1}AP=P^{-1}(t\,1_n-A)P$.
+$\operatorname{tr}f=\operatorname{tr}A$. They do not depend on the basis. If $R\neq0$, another basis has $n$ elements too by
+{prf:ref}`prop-bases-of-free-modules`(1), and the matrix of $f$ with respect to it is $P^{-1}AP$ with an invertible matrix $P$. As
+$t\,1_n-P^{-1}AP=P^{-1}(t\,1_n-A)P$, {prf:ref}`thm-determinant-product` and {prf:ref}`prop-trace-of-a-product` apply. For $R=0$ all
+characteristic polynomials and all traces are equal.
 :::
 
 :::{prf:proposition} Coefficients and computation of the characteristic polynomial
@@ -158,17 +161,19 @@ for $i<k$ since $\lambda_i\neq\lambda_k$. Then also $v_k=0$. If $v_1,\dots,v_k$ 
 is $0$, and $c_i=0$. So $k\leq n$ by {prf:ref}`prop-dimension-of-subspaces`(1).
 :::
 
-:::{prf:definition} Minimal polynomial
-:label: def-minimal-polynomial
+:::{prf:definition} Minimal polynomial of an endomorphism
+:label: def-minimal-polynomial-endomorphism
 
 Let $f$ be an endomorphism of a vector space over $K$ for which there is a polynomial $p\neq0$ in $K[t]$ with $p(f)=0$. The
 *minimal polynomial* $\mu_f$ of $f$ is the monic polynomial of the smallest degree with $\mu_f(f)=0$. It is unique, since the
-difference of two such polynomials has a smaller degree. It exists for every endomorphism of a space of finite dimension $n$, because the
-$n^2+1$ endomorphisms $1,f,\dots,f^{n^2}$ are linearly dependent.
+difference of two such polynomials has a smaller degree. It exists for every endomorphism of a space of finite dimension $n$. For the
+endomorphisms of the space form a vector space that is isomorphic to $M_n(K)$ and has the dimension $n^2$
+({prf:ref}`ex-vector-space-examples`), so the $n^2+1$ endomorphisms $1,f,\dots,f^{n^2}$ are linearly dependent
+({prf:ref}`prop-dimension-of-subspaces`(1)).
 :::
 
-:::{prf:proposition} Minimal and characteristic polynomial
-:label: prop-minimal-polynomial
+:::{prf:proposition} Properties of the minimal polynomial of an endomorphism
+:label: prop-minimal-polynomial-endomorphism
 
 Let $f$ be an endomorphism of a vector space $V$ over $K$ that has a minimal polynomial, and let $p\in K[t]$.
 
@@ -205,7 +210,7 @@ Let $f$ be an endomorphism of a finite-dimensional vector space $V$ over $K$.
 $\chi_f(\lambda)=\det(\lambda-f)$. By {prf:ref}`prop-determinant-endomorphism`(3) this is zero if and only if $f-\lambda$ is not
 bijective, and if and only if it is not injective, that is, $\lambda$ is an eigenvalue. If $f(v)=\lambda v$ with $v\neq0$, then
 $0=\mu_f(f)(v)=\mu_f(\lambda)v$, so $\mu_f(\lambda)=0$. If $\mu_f(\lambda)=0$, then $\chi_f(\lambda)=0$ by
-{prf:ref}`prop-minimal-polynomial`(2).
+{prf:ref}`prop-minimal-polynomial-endomorphism`(2).
 
 (2) By {prf:ref}`prop-characteristic-polynomial`(1) the degree of $\chi_f$ is $\dim V\geq1$, so $\chi_f$ has a zero in $K$.
 :::
@@ -242,10 +247,10 @@ In this case $\operatorname{tr}f=0$, and $0$ is the only eigenvalue of $f$ if $n
 
 :::{prf:proof}
 If $f^k=0$, then $\mu_f$ divides $t^k$, so $t$ is the only irreducible factor that $\mu_f$ and $\chi_f$ can have
-({prf:ref}`prop-minimal-polynomial`), and $\chi_f$ is monic of degree $n$; hence (1) implies (3). By the Cayley–Hamilton theorem (3)
-implies (2). If $f^n=0$, then $f^{n+1}=0$; so (2) implies (1), also for $n=0$. Clearly (1) implies (4). If (4) holds, then for a
-basis $b_1,\dots,b_n$ of $V$ and $k\geq1$ large enough $f^k(b_i)=0$ for every $i$, so $f^k=0$. The last statements follow from (3), by
-{prf:ref}`prop-characteristic-polynomial`(1) and {prf:ref}`thm-eigenvalues-as-zeros`(1).
+({prf:ref}`prop-minimal-polynomial-endomorphism`), and $\chi_f$ is monic of degree $n$; hence (1) implies (3). By the
+Cayley–Hamilton theorem (3) implies (2). If $f^n=0$, then $f^{n+1}=0$; so (2) implies (1), also for $n=0$. Clearly (1) implies (4). If (4)
+holds, then for a basis $b_1,\dots,b_n$ of $V$ and $k\geq1$ large enough $f^k(b_i)=0$ for every $i$, so $f^k=0$. The last statements follow
+from (3), by {prf:ref}`prop-characteristic-polynomial`(1) and {prf:ref}`thm-eigenvalues-as-zeros`(1).
 :::
 
 :::{prf:example} Endomorphisms without eigenvalues
@@ -255,8 +260,8 @@ Let $A\in M_2(\mathbb{R})$ be the matrix with rows $(0,-1)$ and $(1,0)$, which d
 characteristic polynomial is $t^2+1$. So $A$ has no eigenvalue in $\mathbb{R}$, and as a matrix over $\mathbb{C}$ it has the eigenvalues $i$
 and $-i$, with the eigenvectors $(1,-i)$ and $(1,i)$.
 
-For spaces of infinite dimension {prf:ref}`thm-eigenvalues-as-zeros` and {prf:ref}`prop-nilpotent-endomorphisms` have no
-counterpart. On the space $K[t]$ of polynomials the multiplication by $t$ has no eigenvalue, whatever the field $K$ is, since
+{prf:ref}`thm-eigenvalues-as-zeros` and {prf:ref}`prop-nilpotent-endomorphisms` do not hold in general for spaces of infinite
+dimension. On the space $K[t]$ of polynomials the multiplication by $t$ has no eigenvalue, whatever the field $K$ is, since
 $(t-\lambda)p=0$ implies $p=0$. For every polynomial $q\neq0$ the endomorphism $q(t)$ is the multiplication by $q$ and is not zero, so there
 is no minimal polynomial. The endomorphism $p\mapsto(p-p(0))/t$ satisfies (4) of {prf:ref}`prop-nilpotent-endomorphisms` and is not nilpotent.
 :::
@@ -266,14 +271,16 @@ For a bounded operator on a complex Banach space the eigenvalues form the point 
 
 % history
 
-Cauchy found in 1826, in his work on quadratic forms, that similar matrices have the same
-characteristic equation {cite:p}`OConnorRobertson1996`. Cayley stated the theorem that a matrix
-satisfies this equation in his memoir of 1858. He gave the computation for matrices of order $2$,
-reported that he had verified the case of order $3$, and wrote that he had not thought it
-necessary to undertake a formal proof in the general case (Articles 21–23 of {cite}`Cayley1858`).
-A special case had been proved by Hamilton in 1853 (p. 297 of {cite}`Axler2024`). The general
-theorem was proved by Frobenius in 1878; in 1896 he gave the credit for it to Cayley
-{cite:p}`OConnorRobertson1996`.
+The equation $\chi_A(t)=0$ is called the characteristic equation of the matrix $A$. For the
+matrices of quadratic forms in three variables Cauchy showed in 1826 that it is not changed by a
+change of rectangular coordinates (pp. 241–245 of {cite}`Cauchy1826`). Cayley stated the theorem
+that a matrix satisfies its characteristic equation in his memoir of 1858. He gave the computation
+for matrices of order $2$, reported that he had verified the case of order $3$, and wrote that he
+had not thought it necessary to undertake a formal proof in the general case (Articles 21–23 of
+{cite}`Cayley1858`). A special case had been proved by Hamilton in 1853 (p. 297 of
+{cite}`Axler2024`). The general theorem was proved by Frobenius in 1878 (p. 13 of
+{cite}`Frobenius1878`); in 1896 he gave the credit for it to Cayley, who had published it without
+a general proof (p. 605 of {cite}`Frobenius1896Matrizen`).
 
 The page follows Section 3 of Chapter XIV of the book of Lang {cite:p}`Lang2002`, where the
 Cayley–Hamilton theorem is proved over commutative rings with the adjugate and the comparison of

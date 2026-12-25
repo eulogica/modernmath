@@ -52,11 +52,12 @@ proved in 1934 that all bases of a vector space have the same cardinality when t
 {cite:p}`Loewig1934Dimension`.
 
 Determinants are older than matrices. Leibniz, Cramer, Vandermonde, and Laplace used them for
-systems of linear equations, and Cauchy proved the theorem on products in 1812, as did Binet
-{cite:p}`Muir1906`. The word matrix was introduced by Sylvester in 1850, and Cayley gave a theory
-of matrices in 1858 {cite:p}`OConnorRobertson1996`. The law of inertia for quadratic forms was
-published by Sylvester in 1852 and 1853 (Section 1.2 of {cite}`GhysRanicki2016`). The histories of
-the pages give the details.
+systems of linear equations (pp. 6–33 of {cite}`Muir1906`). The theorem on products was found by
+Binet and by Cauchy in 1812, and Cauchy gave a satisfactory proof (p. 109 of {cite}`Muir1906`). The
+word matrix was introduced into this theory by Sylvester in 1850 (pp. 51–52 of {cite}`Muir1911`),
+and Cayley gave a theory of matrices in 1858 {cite:p}`Cayley1858`. The law of inertia for quadratic
+forms was published by Sylvester in 1852 and 1853 (Section 1.2 of {cite}`GhysRanicki2016`). The
+histories of the pages give the details.
 
 The pages follow the books of Lang {cite:p}`Lang2002` and Axler {cite:p}`Axler2015, Axler2024`, and
 for bilinear and quadratic forms the book of Elman, Karpenko, and Merkurjev
