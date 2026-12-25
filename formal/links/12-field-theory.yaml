@@ -732,11 +732,11 @@ thm:equivalent-valuations:
     checked: 2026-12-25
 
 thm:overrings-of-a-valuation-ring:
-  - decl: [ValuationSubring.ofLE, ValuationSubring.idealOfLE, ValuationSubring.nonunits_le_nonunits, ValuationSubring.ofPrime, ValuationSubring.ofPrime_localization, ValuationSubring.ofPrime_idealOfLE, ValuationSubring.idealOfLE_ofPrime, ValuationSubring.primeSpectrumOrderEquiv, ValuationSubring.linearOrderOverring, GCDMonoid.toIsIntegrallyClosed]
+  - decl: [ValuationSubring.ofLE, ValuationSubring.idealOfLE, ValuationSubring.nonunits_le_nonunits, ValuationSubring.ofPrime, ValuationSubring.ofPrime_localization, ValuationSubring.ofPrime_idealOfLE, ValuationSubring.idealOfLE_ofPrime, ValuationSubring.primeSpectrumOrderEquiv, ValuationSubring.linearOrderOverring, Valuation.Integers.isIntegrallyClosed]
     match: same
     note: >-
-      The last declaration is part (1), for integral domains with greatest common divisors. Valuation
-      rings are Bézout domains, so they have this property, by instances. The others are parts (2) and
+      The last declaration is part (1), for the ring of a valuation of a field, and every valuation
+      ring is one by Theorem~\ref{thm:valuation-of-a-valuation-ring}. The others are parts (2) and
       (3). The ideal M_B is defined as the intersection of the maximal ideal of B with A, and the
       third declaration gives that it is the maximal ideal of B. The bijection is an isomorphism from
       the prime ideals with the reversed order to the valuation rings that contain A.

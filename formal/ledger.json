@@ -45885,19 +45885,6 @@
   "review": "Mathlib"
  },
  {
-  "decl": "GCDMonoid.toIsIntegrallyClosed",
-  "source": "mathlib",
-  "file": "Mathlib/Algebra/GCDMonoid/IntegrallyClosed.lean",
-  "kind": "instance",
-  "line": 34,
-  "labels": [
-   "thm:overrings-of-a-valuation-ring"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
   "decl": "GaloisConnection.cof_le",
   "source": "mathlib",
   "file": "Mathlib/SetTheory/Cardinal/Cofinality/Basic.lean",
@@ -137063,6 +137050,19 @@
   "line": 144,
   "labels": [
    "prop:ring-of-a-valuation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Valuation.Integers.isIntegrallyClosed",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Valuation/Integral.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "thm:overrings-of-a-valuation-ring"
   ],
   "sha256": null,
   "group": 2,

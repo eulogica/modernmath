@@ -27779,14 +27779,6 @@
    "start": 172,
    "kind": "def"
   },
-  "GCDMonoid.toIsIntegrallyClosed": {
-   "file": "Mathlib/Algebra/GCDMonoid/IntegrallyClosed.lean",
-   "module": "Mathlib.Algebra.GCDMonoid.IntegrallyClosed",
-   "line": 34,
-   "end": 53,
-   "start": 34,
-   "kind": "instance"
-  },
   "GaloisConnection.cof_le": {
    "file": "Mathlib/SetTheory/Cardinal/Cofinality/Basic.lean",
    "module": "Mathlib.SetTheory.Cardinal.Cofinality.Basic",
@@ -84420,6 +84412,14 @@
    "line": 144,
    "end": 146,
    "start": 144,
+   "kind": "theorem"
+  },
+  "Valuation.Integers.isIntegrallyClosed": {
+   "file": "Mathlib/RingTheory/Valuation/Integral.lean",
+   "module": "Mathlib.RingTheory.Valuation.Integral",
+   "line": 79,
+   "end": 82,
+   "start": 79,
    "kind": "theorem"
   },
   "Valuation.Integers.isUnit_iff_valuation_eq_one": {

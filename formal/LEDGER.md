@@ -3532,7 +3532,6 @@ group.
 | `FundamentalGroupoidFunctor.homotopicMapsNatIso` | Mathlib | def | `Mathlib/AlgebraicTopology/FundamentalGroupoid/InducedMaps.lean`, line 67 | `thm:fundamental-groupoid-functor` | Mathlib |  |
 | `FundamentalGroupoidFunctor.piIso` | Mathlib | def | `Mathlib/AlgebraicTopology/FundamentalGroupoid/Product.lean`, line 73 | `prop:fundamental-groupoid-products` | Mathlib |  |
 | `FundamentalGroupoidFunctor.prodIso` | Mathlib | def | `Mathlib/AlgebraicTopology/FundamentalGroupoid/Product.lean`, line 176 | `prop:fundamental-groupoid-products` | Mathlib |  |
-| `GCDMonoid.toIsIntegrallyClosed` | Mathlib | instance | `Mathlib/Algebra/GCDMonoid/IntegrallyClosed.lean`, line 34 | `thm:overrings-of-a-valuation-ring` | Mathlib |  |
 | `GaloisConnection.cof_le` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Cofinality/Basic.lean`, line 174 | `prop:cofinality-orders` | Mathlib |  |
 | `GaloisConnection.isLUB_l_image` | Mathlib | theorem | `Mathlib/Order/GaloisConnection/Basic.lean`, line 73 | `prop:heyting-adjunction` | Mathlib |  |
 | `GaloisField` | Mathlib | def | `Mathlib/FieldTheory/Finite/GaloisField.lean`, line 67 | `thm:finite-field-existence` | Mathlib |  |
@@ -10506,6 +10505,7 @@ group.
 | `Valuation.HasExtension.maximalIdeal_comap_algebraMap_eq_maximalIdeal` | Mathlib | lemma | `Mathlib/RingTheory/Valuation/Extension.lean`, line 216 | `prop:extensions-and-domination` | Mathlib |  |
 | `Valuation.HasExtension.ofComapInteger` | Mathlib | theorem | `Mathlib/RingTheory/Valuation/Extension.lean`, line 127 | `prop:extensions-and-domination` | Mathlib |  |
 | `Valuation.Integers.dvd_iff_le` | Mathlib | theorem | `Mathlib/RingTheory/Valuation/Integers.lean`, line 144 | `prop:ring-of-a-valuation` | Mathlib |  |
+| `Valuation.Integers.isIntegrallyClosed` | Mathlib | theorem | `Mathlib/RingTheory/Valuation/Integral.lean`, line 79 | `thm:overrings-of-a-valuation-ring` | Mathlib |  |
 | `Valuation.Integers.isUnit_iff_valuation_eq_one` | Mathlib | lemma | `Mathlib/RingTheory/Valuation/Integers.lean`, line 161 | `prop:ring-of-a-valuation` | Mathlib |  |
 | `Valuation.IsEquiv` | Mathlib | def | `Mathlib/RingTheory/Valuation/Basic.lean`, line 270 | `def:equivalent-valuations` | Mathlib |  |
 | `Valuation.IsEquiv.orderMonoidIso` | Mathlib | def | `Mathlib/RingTheory/Valuation/Basic.lean`, line 842 | `thm:equivalent-valuations` | Mathlib |  |
