@@ -2646,6 +2646,14 @@
    "start": 36,
    "kind": "class"
   },
+  "Bundle.ContMDiffRiemannianMetric": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/Riemannian.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.Riemannian",
+   "line": 245,
+   "end": 252,
+   "start": 239,
+   "kind": "structure"
+  },
   "Bundle.ContinuousAlternatingMap.instVectorBundle": {
    "file": "Mathlib/Topology/VectorBundle/ContinuousAlternatingMap.lean",
    "module": "Mathlib.Topology.VectorBundle.ContinuousAlternatingMap",
@@ -12628,6 +12636,70 @@
    "start": 56,
    "kind": "lemma"
   },
+  "CovariantDerivative": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic",
+   "line": 366,
+   "end": 369,
+   "start": 361,
+   "kind": "structure"
+  },
+  "CovariantDerivative.IsLeviCivitaConnection": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita",
+   "line": 201,
+   "end": 203,
+   "start": 197,
+   "kind": "structure"
+  },
+  "CovariantDerivative.IsLeviCivitaConnection.apply_eq": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita",
+   "line": 214,
+   "end": 232,
+   "start": 211,
+   "kind": "lemma"
+  },
+  "CovariantDerivative.IsLeviCivitaConnection.uniqueness": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita",
+   "line": 255,
+   "end": 260,
+   "start": 251,
+   "kind": "theorem"
+  },
+  "CovariantDerivative.IsMetricCompatible": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/Metric.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric",
+   "line": 155,
+   "end": 155,
+   "start": 152,
+   "kind": "def"
+  },
+  "CovariantDerivative.isLeviCivitaConnection_leviCivitaConnection": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita",
+   "line": 408,
+   "end": 410,
+   "start": 407,
+   "kind": "lemma"
+  },
+  "CovariantDerivative.leviCivitaConnection": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita",
+   "line": 359,
+   "end": 362,
+   "start": 356,
+   "kind": "def"
+  },
+  "CovariantDerivative.torsion": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/CovariantDerivative/Torsion.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Torsion",
+   "line": 118,
+   "end": 119,
+   "start": 117,
+   "kind": "def"
+  },
   "Cube.boundary": {
    "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
    "module": "Mathlib.Topology.Homotopy.HomotopyGroup",
@@ -14749,6 +14821,14 @@
    "end": 799,
    "start": 783,
    "kind": "class"
+  },
+  "EMetricSpace.ofRiemannianMetric": {
+   "file": "Mathlib/Geometry/Manifold/Riemannian/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.Riemannian.Basic",
+   "line": 559,
+   "end": 561,
+   "start": 553,
+   "kind": "def"
   },
   "ENNReal": {
    "file": "Mathlib/Basic/ENNReal/Basic.lean",
@@ -38684,6 +38764,38 @@
    "start": 307,
    "kind": "theorem"
   },
+  "Manifold.pathELength": {
+   "file": "Mathlib/Geometry/Manifold/Riemannian/PathELength.lean",
+   "module": "Mathlib.Geometry.Manifold.Riemannian.PathELength",
+   "line": 66,
+   "end": 67,
+   "start": 56,
+   "kind": "def"
+  },
+  "Manifold.riemannianEDist": {
+   "file": "Mathlib/Geometry/Manifold/Riemannian/PathELength.lean",
+   "module": "Mathlib.Geometry.Manifold.Riemannian.PathELength",
+   "line": 208,
+   "end": 209,
+   "start": 206,
+   "kind": "def"
+  },
+  "Manifold.riemannianEDist_comm": {
+   "file": "Mathlib/Geometry/Manifold/Riemannian/PathELength.lean",
+   "module": "Mathlib.Geometry.Manifold.Riemannian.PathELength",
+   "line": 322,
+   "end": 342,
+   "start": 322,
+   "kind": "lemma"
+  },
+  "Manifold.riemannianEDist_triangle": {
+   "file": "Mathlib/Geometry/Manifold/Riemannian/PathELength.lean",
+   "module": "Mathlib.Geometry.Manifold.Riemannian.PathELength",
+   "line": 344,
+   "end": 370,
+   "start": 344,
+   "kind": "lemma"
+  },
   "ManyOneDegree": {
    "file": "Mathlib/Computability/Reduce.lean",
    "module": "Mathlib.Computability.Reduce",
@@ -56150,6 +56262,14 @@
    "end": 78,
    "start": 62,
    "kind": "abbrev"
+  },
+  "PseudoEMetricSpace.ofRiemannianMetric": {
+   "file": "Mathlib/Geometry/Manifold/Riemannian/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.Riemannian.Basic",
+   "line": 534,
+   "end": 541,
+   "start": 528,
+   "kind": "def"
   },
   "PseudoMetricSpace": {
    "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
