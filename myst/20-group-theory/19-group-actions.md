@@ -303,14 +303,12 @@ $(1\,3)(2\,4)$, and $(1\,4)(2\,3)$. These are the even permutations of $\{1,2,3,
 
 % history
 
-Lagrange's theorem and the orbit–stabiliser theorem are among the first results on groups of
-permutations. In his book of 1897 Burnside wrote that the theory of finite groups may be said to
-date from the time of Cauchy, and he credited to Cauchy the theorem on elements of prime order,
-with a reference to a memoir of 1844 (Preface and §76 of {cite}`Burnside1897`). Sylow quoted this
-theorem as known at the beginning of his paper of 1872 (p. 584 of {cite}`Sylow1872`). Burnside
-derived it from the class equation together with the theorem of Sylow (§77 of
-{cite}`Burnside1897`). The proof on this page uses instead an action of a cyclic group on a set of
-sequences.
+In the preface of his book of 1897 Burnside wrote that the theory of finite groups may be said to
+date from the time of Cauchy. He credited to Cauchy the theorem on elements of prime order, with a
+reference to a memoir of 1844 (Preface and §76 of {cite}`Burnside1897`). Sylow quoted this theorem
+as known at the beginning of his paper of 1872 (p. 584 of {cite}`Sylow1872`). Burnside derived it
+from the class equation together with the theorem of Sylow (§77 of {cite}`Burnside1897`). The
+proof on this page uses instead an action of a cyclic group on a set of sequences.
 
 The formula for the number of orbits is in the first edition of Burnside's book, first for
 transitive groups and then in general (§118 of {cite}`Burnside1897`). Burnside says there that it

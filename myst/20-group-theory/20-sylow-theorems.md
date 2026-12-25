@@ -1,14 +1,14 @@
 (sec-sylow-theorems)=
 # Finite $p$-groups and Sylow's theorems
 
-Let $p$ be a prime number. A finite $p$-group is a finite group whose order is a power of $p$. Sylow's theorems say that every finite group
-contains subgroups of this kind that are as large as Lagrange's theorem allows, and that any two of these are conjugate. If $|G|=p^am$ and
-$p$ does not divide $m$, then $G$ has a subgroup of order $p^a$. Such a subgroup is called a Sylow $p$-subgroup of $G$. For example, a group of
-order $15$ has a subgroup of order $3$ and a subgroup of order $5$. The theorem on the number of Sylow subgroups shows that both are normal,
-so that every group of order $15$ is cyclic.
+Sylow's theorems say that a finite group has, for every prime number $p$, a subgroup whose order is the highest power of $p$ that divides the
+order of the group, and that any two such subgroups are conjugate. These subgroups are called the Sylow $p$-subgroups of the group. For example, a
+group of order $15$ has a subgroup of order $3$ and a subgroup of order $5$. The theorem on the number of Sylow subgroups shows that both are
+normal, so every group of order $15$ is cyclic.
 
-Most proofs of the page use one observation. If a finite $p$-group acts on a finite set $X$, then the number of fixed points is congruent to
-$|X|$ modulo $p$, because every other orbit has a number of elements that is divisible by $p$.
+A finite group whose order is a power of $p$ is called a finite $p$-group. Most proofs of the page use one observation on these groups. If a finite
+$p$-group acts on a finite set $X$, then the number of fixed points is congruent to $|X|$ modulo $p$, because every other orbit has a number of
+elements that is divisible by $p$.
 
 This page contains the following statements.
 
@@ -148,8 +148,7 @@ Let $G$ be a group with only finitely many Sylow $p$-subgroups. This holds in pa
 
 1. Any two Sylow $p$-subgroups of $G$ are conjugate in $G$.
 1. If $P$ is a Sylow $p$-subgroup and $Q$ is a $p$-subgroup of $G$, then $Q\subseteq gPg^{-1}$ for some $g\in G$.
-1. A Sylow $p$-subgroup $P$ of $G$ is a normal subgroup if and only if it is the only Sylow $p$-subgroup of $G$. In this case $P$ consists of
-   all elements of $G$ whose order is a power of $p$.
+1. A Sylow $p$-subgroup of $G$ is a normal subgroup if and only if it is the only Sylow $p$-subgroup of $G$.
 
 :::
 
@@ -168,9 +167,11 @@ $p$-subgroups.
 
 (2) The group $Q$ is contained in a Sylow $p$-subgroup, which is a conjugate of $P$ by (1).
 
-(3) The first claim follows from (1). If $P$ is the only Sylow $p$-subgroup and the order of $g$ is a power of $p$, then the cyclic group that
-$g$ generates is a $p$-subgroup, and it is contained in $P$.
+(3) By (1) the Sylow $p$-subgroups are the conjugates of any one of them. A subgroup is normal if and only if it is its only conjugate.
 :::
+
+If a Sylow $p$-subgroup $P$ of such a group $G$ is normal, then by (2) it contains all $p$-subgroups of $G$. So $P$ consists of all elements of $G$ whose
+order is a power of $p$.
 
 :::{prf:theorem} The number of Sylow subgroups
 :label: thm-sylow-number
@@ -188,8 +189,8 @@ By {prf:ref}`thm-sylow-conjugacy`(1) the number $n_p(G)$ is the number of conjug
 {prf:ref}`thm-sylow-existence`(4). This proves (2).
 
 For (1) let $P$ act on $\operatorname{Syl}_p(G)$ by conjugation. If $R$ is a fixed point, then $P\subseteq N_G(R)$, and $PR$ is a $p$-subgroup by
-{prf:ref}`prop-p-group-permanence`(4). It contains the maximal $p$-subgroups $P$ and $R$, so $P=PR=R$. So $P$ is the only fixed point. By {prf:ref}`thm-orbit-stabiliser`(1) and {prf:ref}`prop-p-group-permanence`(5) the numbers of elements of
-the other orbits are divisible by $p$.
+{prf:ref}`prop-p-group-permanence`(4). It contains the maximal $p$-subgroups $P$ and $R$, so $P=PR=R$. So $P$ is the only fixed point. By
+{prf:ref}`thm-orbit-stabiliser`(1) and {prf:ref}`prop-p-group-permanence`(5) the numbers of elements of the other orbits are divisible by $p$.
 :::
 
 :::{prf:proposition} Sylow subgroups of normal subgroups and quotients
@@ -302,8 +303,8 @@ Sylow then shows that a group of prime power order has an element of order $n$ i
 he concludes that equations whose groups have prime power order are solvable by radicals (pp.
 588–589 of {cite}`Sylow1872`).
 
-Burnside's book of 1897 presents Sylow's theorem as the foundation of the theory of finite groups.
-Its proof of the existence of the subgroups starts from the class equation (§§76–78 of
+Burnside's book of 1897 devotes a chapter to the proof of Sylow's theorem and to its consequences.
+The proof of the existence of the subgroups starts from the class equation (§§76–78 of
 {cite}`Burnside1897`). The book also shows that two elements of the centre of a Sylow subgroup
 that are conjugate in the group are conjugate in the normaliser of the Sylow subgroup (§81 of
 {cite}`Burnside1897`). The same proof works for the elements of the centraliser. The Frattini

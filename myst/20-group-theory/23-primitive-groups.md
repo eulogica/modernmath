@@ -53,7 +53,7 @@ Let a group $G$ act transitively on a set $X$, and let $x\in X$. For a block $B$
 
 1. The map $B\mapsto G_B$ is a bijection from the set of the blocks that contain $x$ to the set of the subgroups $H$ of $G$ with $G_x\subseteq H$. The inverse map
    is $H\mapsto H\cdot x$. Both maps preserve inclusions.
-1. If $B$ is a block, then $|X|=[G:G_B]\cdot|B|$. In particular, if $X$ is finite, then $|B|$ divides $|X|$.
+1. If $X$ is finite and $B$ is a block, then $|X|=[G:G_B]\cdot|B|$. In particular $|B|$ divides $|X|$.
 1. If $X$ is finite and $|X|$ is a prime number, then the action is primitive.
 
 :::
@@ -222,10 +222,10 @@ The condition $n\ne2k$ cannot be omitted if $k\ge2$. If $n=2k$, then every pair 
 :::{prf:theorem} Simplicity of the alternating groups
 :label: thm-alternating-group-simple
 
-Let $n\ge1$.
+Let $n\ge5$.
 
-1. The group $A_n$ is simple if and only if $n=3$ or $n\ge5$.
-1. If $n\ge5$, then $1$, $A_n$, and $S_n$ are the only normal subgroups of $S_n$.
+1. The group $A_n$ is simple.
+1. The only normal subgroups of $S_n$ are $1$, $A_n$, and $S_n$.
 
 :::
 
@@ -233,8 +233,7 @@ Let $n\ge1$.
 Let $X=\{1,\dots,n\}$. If $1\le k<n$, then the action of $S_n$ on the set of all subsets of $X$ with $k$ elements is faithful. Indeed, let $g(a)=b\ne a$. There is a subset $s$ with
 $k$ elements, $a\in s$, and $b\notin s$. Then $b\in g\cdot s$, so $g\cdot s\ne s$.
 
-(1) The groups $A_1$ and $A_2$ are trivial, $A_3$ has order $3$, and $A_4$ is not simple by {prf:ref}`ex-alternating-group-four`. Let $n\ge5$. By
-{prf:ref}`prop-alternating-generators`(4) the group $A_n$ is perfect.
+(1) By {prf:ref}`prop-alternating-generators`(4) the group $A_n$ is perfect, and it is not trivial.
 
 First let $n\ne6$. By {prf:ref}`thm-primitivity-subsets` the group $A_n$ acts primitively on the set of all subsets of $X$ with three elements. For $s=\{a,b,c\}$ let $T(s)$ be
 the group of order $3$ that $(a\,b\,c)$ generates. It is abelian, it depends only on $s$, and $T(g\cdot s)=gT(s)g^{-1}$ for all $g\in A_n$. By
@@ -252,6 +251,9 @@ groups are abelian, $T(g\cdot s)=gT(s)g^{-1}$ for all $g\in S_n$, and they gener
 {prf:ref}`thm-iwasawa-criterion`(1) and {prf:ref}`prop-alternating-generators`(3) we have $A_n=(S_n)'\subseteq N$. Since $A_n$ has index $2$, {prf:ref}`thm-lagrange`(2)
 shows that $N=A_n$ or $N=S_n$.
 :::
+
+For smaller $n$ the groups $A_1$ and $A_2$ are trivial, and $A_3$ has order $3$, so it is simple. The group $A_4$ is not simple. By
+{prf:ref}`ex-alternating-group-four` its normal subgroups are $1$, a group of order $4$, and $A_4$.
 
 :::{prf:corollary} Solvable symmetric groups
 :label: cor-symmetric-group-solvable

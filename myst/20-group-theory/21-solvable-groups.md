@@ -287,11 +287,11 @@ Burnside's book defines the composition series of a finite group, and calls a gr
 orders of its composition factors are prime numbers (§§89 and 99 of {cite}`Burnside1897`).
 According to it, Jordan proved in 1870 that the orders of the composition factors do not depend on
 the series, and Hölder proved some years later, in 1889, that the factors themselves do not depend
-on it (§89 of {cite}`Burnside1897`). The proof in that book goes by induction on the order. The
-proof on this page is the later one, by refinements of two arbitrary series. It is taken from the
-book of Robinson, where the refinement theorem has the name of Schreier and the lemma that of
-Zassenhaus (Section 3.1 of {cite}`Robinson1996`). The properties of the derived series and of
-solvable groups are also taken from that book (Section 5.1 of {cite}`Robinson1996`).
+on it (§§89 and 90 of {cite}`Burnside1897`). The proof in that book goes by induction on the
+order. The proof on this page is the later one, by refinements of two arbitrary series. It is
+taken from the book of Robinson, where the refinement theorem has the name of Schreier and the
+lemma that of Zassenhaus (Section 3.1 of {cite}`Robinson1996`). The properties of the derived
+series and of solvable groups are also taken from that book (Section 5.1 of {cite}`Robinson1996`).
 
 % formalisation-note
 
