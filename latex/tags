@@ -9652,7 +9652,7 @@ A01I def:closed-elements
 A01J prop:closed-elements-range
 A01K thm:galois-connection-closure
 A01L thm:lower-adjoint-closure
-A01M sec:fixed-points
+A01M sec:complete-lattice-fixed-points
 A01N def:least-fixed-point
 A01O def:greatest-fixed-point
 A01P thm:knaster-tarski

@@ -1,4 +1,4 @@
-(sec-fixed-points)=
+(sec-complete-lattice-fixed-points)=
 # Fixed points on complete lattices
 
 The least fixed point of a monotone self-map of a complete lattice is the infimum of the elements that the map sends downwards, and the greatest fixed point is the supremum of the elements that it sends upwards. The set of all fixed points is itself a complete lattice. When the map preserves suprema of monotone sequences, the least fixed point is the supremum of the iterates that start at the least element.

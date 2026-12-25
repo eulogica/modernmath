@@ -22,7 +22,7 @@ with its sub-areas and subjects. *06Axx Ordered sets* contains
 [Galois connections](#sec-galois-connections), and
 [closure operators](#sec-closure-operators).
 *06Bxx Lattices* contains the fixed points of a monotone self-map of a complete lattice, including the Knaster–Tarski theorem and Kleene's fixed point theorem
-([fixed points on complete lattices](#sec-fixed-points)).
+([fixed points on complete lattices](#sec-complete-lattice-fixed-points)).
 *06Fxx Ordered structures* runs from
 [partially ordered groups](#sec-po-groups) through
 [bi-orderable groups](#sec-bi-orderable), among them
@@ -54,7 +54,7 @@ commutative or to have an identity; in [](#sec-ordered-rings) and [](#sec-l-ring
 they are not assumed to be
 associative either, unless a statement says so. Fields are commutative;
 elsewhere *field* is also used for what is called a division ring here.
-On the pages on [Galois connections](#sec-galois-connections), [closure operators](#sec-closure-operators), and [fixed points on complete lattices](#sec-fixed-points),
+On the pages on [Galois connections](#sec-galois-connections), [closure operators](#sec-closure-operators), and [fixed points on complete lattices](#sec-complete-lattice-fixed-points),
 a map between partially ordered sets is monotone in the sense of
 {prf:ref}`def-monotone-map`, and the least and greatest elements of a complete lattice are written $0$ and $1$.
 
@@ -102,4 +102,4 @@ Ore treated closure operations on partially ordered sets, and Galois connexions 
 (Section 1, p. 494, and Section 2, pp. 495–496 of {cite}`Ore1944`). An increasing self-map of a complete lattice has a
 complete lattice of fixed points, by Tarski's theorem of 1955 (Theorem 1, pp. 286–288 of {cite}`Tarski1955`). More is
 said on the pages on [Galois connections](#sec-galois-connections), [closure operators](#sec-closure-operators), and
-[fixed points on complete lattices](#sec-fixed-points).
+[fixed points on complete lattices](#sec-complete-lattice-fixed-points).
