@@ -294,15 +294,15 @@ II, p. 216 of {cite}`Bourbaki1989`). In 1914 Hausdorff applied it to metric spac
 {cite:p}`Hausdorff1914`, and the history of that completion is in [](#sec-metric-completion).
 
 Weil announced in 1936 that every Hausdorff uniform space has a completion, which is unique up to
-a uniform isomorphism ({cite}`Weil1936`; notes to Section 8.3 of {cite}`Engelking1989`). The proof
-is in the memoir of 1937 {cite:p}`Weil1937`, with the theorem that uniformly continuous maps into
-complete spaces extend from dense subspaces (notes to Section 8.3 of {cite}`Engelking1989`). For
-Bourbaki, uniform spaces need not be Hausdorff spaces, and the Hausdorff completion is defined for
-all of them. The points of Bourbaki's completion are the minimal Cauchy filters (Chapter II, §3,
-no. 7 of {cite}`Bourbaki1989`), and the theorem is described as a transposition of Cantor's
-construction without essential modifications (Historical Note to Chapter II, p. 217 of
-{cite}`Bourbaki1989`). The proof given here takes all Cauchy filters, and then passes to the
-associated Hausdorff space.
+a uniform isomorphism (p. 1004 of {cite}`Weil1936`; notes to Section 8.3 of
+{cite}`Engelking1989`). The proof is in the memoir of 1937, with the theorem that uniformly
+continuous maps into complete spaces extend from dense subspaces (notes to Section 8.3 of
+{cite}`Engelking1989`). For Bourbaki, uniform spaces need not be Hausdorff spaces, and the
+Hausdorff completion is defined for all of them. The points of Bourbaki's completion are the
+minimal Cauchy filters (Chapter II, §3, no. 7 of {cite}`Bourbaki1989`), and the theorem is
+described as a transposition of Cantor's construction without essential modifications (Historical
+Note to Chapter II, p. 217 of {cite}`Bourbaki1989`). The proof given here takes all Cauchy
+filters, and then passes to the associated Hausdorff space.
 
 The text follows Bourbaki (Chapter II, §3 of {cite}`Bourbaki1989`), with Kelley (Chapter 6 of
 {cite}`Kelley1975`) and Engelking (Section 8.3 of {cite}`Engelking1989`) for the extension of

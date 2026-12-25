@@ -152,7 +152,8 @@ spaces, and distinguished the classes in which it implies convergence (no. 37 of
 38 of {cite}`Frechet1906`). Hausdorff introduced the word complete in 1914 for the metric spaces
 in which every Cauchy sequence converges, and showed that every metric space is contained in a
 complete one, by the method of Cantor and Méray (p. 315 of {cite}`Hausdorff1914`). Weil extended
-the notion to uniform spaces in 1937 {cite:p}`Weil1937`.
+the notion to uniform spaces in 1936 (p. 1004 of {cite}`Weil1936`; notes to Section 8.3 of
+{cite}`Engelking1989`).
 
 Cantor proved {prf:ref}`thm-cantor-intersection` for the line, in 1880. For complete metric
 spaces the implication from (a) to (b) was proved by Hausdorff (Theorem I, p. 318 of

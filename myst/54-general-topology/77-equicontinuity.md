@@ -214,13 +214,13 @@ $\mathcal{G}$ for every $x\in X$, since $Y$ is complete. The map $f$ is continuo
 
 % history
 
-Ascoli introduced equicontinuity in a paper of 1883 on limits of curves ({cite}`Ascoli1883`;
-Historical Note to Chapter X, p. 347 of {cite}`Bourbaki1989b`), and Arzelà used it for sets of
-functions of a real variable (no. 15, p. 11 of {cite}`Frechet1906`). In 1906 Fréchet gave a
-definition for real-valued functions on a set in which only limits of sequences are defined, and
-proved that the pointwise limit of an equicontinuous sequence is continuous, that the convergence
-is uniform if the set is compact, and that convergence at the points of a set implies convergence
-at its limit points (nos. 15–17, pp. 11–13 of {cite}`Frechet1906`). These results are contained in
+Ascoli introduced equicontinuity in a paper of 1883 on limits of curves (Historical Note to
+Chapter X, p. 347 of {cite}`Bourbaki1989b`), and Arzelà used it for sets of functions of a real
+variable (no. 15, p. 11 of {cite}`Frechet1906`). In 1906 Fréchet gave a definition for real-valued
+functions on a set in which only limits of sequences are defined, and proved that the pointwise
+limit of an equicontinuous sequence is continuous, that the convergence is uniform if the set is
+compact, and that convergence at the points of a set implies convergence at its limit points (nos.
+15–17, pp. 11–13 of {cite}`Frechet1906`). These results are contained in
 {prf:ref}`thm-equicontinuous-closure` and {prf:ref}`thm-equicontinuous-convergence`.
 
 The section follows Bourbaki (Chapter X, §2 of {cite}`Bourbaki1989b`), who has these results for
