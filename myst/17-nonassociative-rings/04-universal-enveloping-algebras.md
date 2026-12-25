@@ -291,9 +291,10 @@ represented by commutators in an associative ring (p. 116 of {cite}`Kaplansky196
 The definition by the tensor algebra and the results on enveloping algebras of quotients,
 products, and subalgebras are in Bourbaki (Chapter I, § 2 of {cite}`BourbakiLie1`). There the
 Poincaré–Birkhoff–Witt theorem says that the graded algebra associated with the submodules
-$U_n(L)$ is the symmetric algebra of $L$, and the element $c$ of {prf:ref}`ex-enveloping-sl2` is,
-up to a factor, the Casimir element of the Killing form (Chapter I, § 3, no. 7 of
-{cite}`BourbakiLie1`). {prf:ref}`cor-irreducible-lie-modules` follows from the density theorem of
+$U_n(L)$ is the symmetric algebra of $L$, and it defines the Casimir element of an invariant
+bilinear form (Chapter I, § 3, no. 7 of {cite}`BourbakiLie1`). If $2$ is invertible in $R$, then
+the element $c$ of {prf:ref}`ex-enveloping-sl2` is $8$ times the element that the Killing form
+defines in this way. {prf:ref}`cor-irreducible-lie-modules` follows from the density theorem of
 [](#sec-density), whose history is told there.
 
 % formalisation-note
