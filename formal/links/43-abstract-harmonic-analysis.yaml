@@ -1,0 +1,67 @@
+# Formalisations of statements of the area Abstract harmonic analysis (43-XX)
+# (see formal/README.md).
+
+# Background for the import of l1-homology and bounded cohomology.
+
+def:mean:
+  - decl: [TauCeti.Mean, TauCeti.Mean.boundedContinuousFunctionEquiv]
+    source: tauceti
+    match: general
+    note: >-
+      A mean is defined for a topological group, on the bounded uniformly continuous functions. The
+      second declaration identifies means on a discrete group with means on all bounded functions,
+      which is the definition here for a group. Means on a set without a group are not defined.
+    checked: 2026-12-25
+
+prop:means:
+  - decl: [TauCeti.Mean.ciInf_le_apply, TauCeti.Mean.apply_le_ciSup, TauCeti.Mean.abs_apply_le_norm, TauCeti.Mean.contentEquiv, TauCeti.Mean.isCompact_range_toWeakDual]
+    source: tauceti
+    match: partial
+    note: >-
+      For means on groups. The inequalities of part (1) without the converse, the bijection of part
+      (2) for discrete groups, and the compactness in part (3).
+    checked: 2026-12-25
+
+def:amenable-discrete-group:
+  - decl: [TauCeti.Amenable, TauCeti.Mean.IsLeftInvariant, TauCeti.amenable_iff_exists_boundedContinuousFunction_mean]
+    source: tauceti
+    match: general
+    note: >-
+      The definition for topological groups. The third declaration is the definition of this page,
+      for a group with the discrete topology. Invariant means on other sets are not defined.
+    checked: 2026-12-25
+
+thm:amenable-folner:
+  - decl: [TauCeti.amenable_iff_exists_sum_tsum_abs_sub_lt, TauCeti.amenable_iff_exists_finset, TauCeti.amenable_iff_hasFoelnerSets]
+    source: tauceti
+    match: same
+    note: >-
+      For groups with the discrete topology. The first declaration is the equivalence of (a) and
+      (b), where the sum over the finite set is small, and the second is the equivalence of (a) and
+      (c).
+    checked: 2026-12-25
+  - decl: [IsFoelner, maxFoelner]
+    match: related
+    note: >-
+      Mathlib defines Følner filters for the action of a group on a measure space. It does not
+      define amenable groups.
+    checked: 2026-12-25
+
+thm:amenable-permanence:
+  - decl: [TauCeti.Mean.isLeftInvariant_uniform, TauCeti.Amenable.of_commGroup, TauCeti.Amenable.of_injective, TauCeti.Amenable.of_surjective, TauCeti.amenable_iff_subgroup_quotient, TauCeti.Amenable.of_directed_of_iSup_eq_top, TauCeti.Amenable.of_forall_fg]
+    source: tauceti
+    match: general
+    note: >-
+      The four parts in order. Several of the statements hold for topological groups, and the
+      statement on extensions is an equivalence. For finite groups the declaration gives the
+      invariant mean.
+    checked: 2026-12-25
+
+cor:amenable-solvable-free:
+  - decl: [TauCeti.Amenable.of_finiteIndex, TauCeti.not_amenable_freeGroup, TauCeti.not_amenable_of_injective_freeGroup]
+    source: tauceti
+    match: partial
+    note: >-
+      The passage from a subgroup of finite index to the group in part (1), and part (2). That
+      solvable groups are amenable is not linked.
+    checked: 2026-12-25
