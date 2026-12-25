@@ -72,7 +72,7 @@ If $v$ vanishes almost everywhere outside a measurable set $E$, then $\|v\|_2\le
 
 \begin{theorem}[Weak maximum principle for weak solutions]\label{thm:weak-maximum-principle-divergence}
 \uses{def:weak-subsolution, def:boundary-inequality}
-\origin{\cite[Theorem~3.1, p.~279]{Trudinger1973} (for bounded connected $\Omega$ and more general coefficients); \cite[Theorem~8.1, pp.~179--180]{GilbargTrudinger2001} (for bounded connected $\Omega$); \cite[Théorème~4 and Corollaire~1, pp.~344--345]{HerveHerve1969} (for bounded connected $\Omega$ and $n\ge3$, with another form of the condition on the boundary); see also \cite[p.~369 and Teorema~2, p.~370]{Chicco1967} (for bounded connected $\Omega$, with another form of the condition on the boundary) and \cite[Théorème~3.8, p.~207]{Stampacchia1965}}
+\origin{\cite[Theorem~3.1, p.~279]{Trudinger1973} (for bounded connected $\Omega$ and more general coefficients); \cite[Theorem~8.1, pp.~179--180]{GilbargTrudinger2001} (for bounded connected $\Omega$); \cite[Théorème~4 and Corollaire~1, pp.~344--345]{HerveHerve1969} (for bounded connected $\Omega$ and $n\ge3$, under the additional hypothesis $c-\operatorname{div}b\ge0$ in the sense of distributions, with another form of the condition on the boundary); see also \cite[p.~369 and Teorema~2, p.~370]{Chicco1967} (for bounded connected $\Omega$, with another form of the condition on the boundary) and \cite[Théorème~3.8, p.~207]{Stampacchia1965}}
 Let $|\Omega|<\infty$ and $c\ge0$. Let $u\in H^1(\Omega)$ satisfy $Lu\le0$, and let $k\ge0$ be a number with $u\le k$ on $\partial\Omega$. Then $u\le k$ almost everywhere on $\Omega$.
 \end{theorem}
 
@@ -283,7 +283,7 @@ are given by the functional $v\mapsto\int_B\nabla u\cdot\nabla v\,dx$. We have $
 
 \begin{example}[Hopf's lemma fails in divergence form]\label{ex:hopf-lemma-divergence-form}
 \uses{thm:hopf-lemma, prop:weak-classical-solutions, def:uniformly-elliptic}
-\source{\cite[Section~5, p.~204]{Meyers1963} (the coefficients and the solution $r^{s-1}x_1$ for $0<s<1$); see also \cite[p.~46 and Problem~3.9]{GilbargTrudinger2001} (continuous coefficients)}
+\source{\cite[Section~5, p.~204]{Meyers1963} (the coefficients and the solution $r^{s-1}x_1$ for $0<s<1$); see also \cite[p.~46 and Problem~3.9]{GilbargTrudinger2001} (continuous and Hölder continuous coefficients)}
 Let $s>1$. In the plane let $r=|x|$, and for $x\ne0$ let $e=x/r$ and let $e^\perp$ be a unit vector orthogonal to $e$. Let $A(x)$ be the symmetric matrix with $A(x)e=e$ and $A(x)e^\perp=s^2e^\perp$. It has the eigenvalues $1$ and $s^2$, so it is uniformly elliptic with constants $1$ and $s^2$, and it is infinitely differentiable for $x\ne0$. In polar coordinates
 \[
 \operatorname{div}(A\nabla u)=\frac1r\,\partial_r(r\,\partial_ru)+\frac{s^2}{r^2}\,\partial_\theta^2u,
@@ -293,21 +293,21 @@ so the function $u=r^s\cos\theta=|x|^{s-1}x_1$ satisfies $\operatorname{div}(A\n
 \[
 \lim_{t\downarrow0}\frac{u(t,0)-u(0,0)}t=\lim_{t\downarrow0}t^{s-1}=0,
 \]
-although $\Omega$ satisfies the interior ball condition at $0$. So Hopf's lemma (Theorem~\ref{thm:hopf-lemma}) does not hold for $-u$. The reason is that $A$ has no limit at $0$. If the equation is written in non-divergence form, the coefficients of the terms of first order are derivatives of $A$, which are not bounded near $0$.
+although $\Omega$ satisfies the interior ball condition at $0$. So Hopf's lemma (Theorem~\ref{thm:hopf-lemma}) does not hold for $-u$. Here $A$ has no limit at $0$. Continuity of $A$ up to the boundary would not suffice for Hopf's lemma either, but Hölder continuity of $A$ up to the boundary near the point does; these two facts are given here without proof. If the equation is written in non-divergence form, the coefficients of the terms of first order are derivatives of $A$, which are not bounded near $0$.
 \end{example}
 
 \history
 
 Stampacchia proved in 1958 that the weak solutions of boundary value problems for elliptic equations with bounded measurable coefficients are bounded if the right-hand side satisfies a condition of integrability \cite{Stampacchia1958}. He adapted an idea by which De Giorgi had proved the regularity of the extremals of multiple integrals, the comparison of the measures of the
-sets where the solution is greater than different levels. In his paper of 1965 this argument rests on the lemma on decreasing functions that is given here \cite{Stampacchia1965}. In that paper he proved the maximum principle if the bilinear form is coercive, or if $c$ is at least a positive constant in the case of the operators of this page, and he
+sets where the solution is greater than different levels. In his paper of 1965 this argument rests on the lemma on decreasing functions that is given here \cite{Stampacchia1965}. In that paper he proved the maximum principle if $c\ge0$ and the bilinear form is coercive, or if $c$ is at least a positive constant in the case of the operators of this page, and he
 called it an open question whether the principle holds if $c\ge0$.
 
-The answer is positive. According to Trudinger \cite{Trudinger1973}, the principle for $c\ge0$ follows from an inequality of Harnack type that he had proved before. In 1967 Chicco compared subsolutions with solutions on small balls, where the bilinear form is coercive. He obtained a strong maximum principle for subsolutions with a positive supremum, and so he removed the additional hypotheses of Stampacchia \cite{Chicco1967}. Rose-Marie and Michel Hervé gave a proof with methods of potential theory, and they deduced the existence and uniqueness of the solutions of the Dirichlet problem
+The answer is positive. According to Trudinger \cite{Trudinger1973}, the principle for $c\ge0$ follows from an inequality of Harnack type that he had proved before. In 1967 Chicco compared subsolutions with solutions on small balls, where the bilinear form is coercive. He obtained a strong maximum principle for subsolutions with a positive supremum, and so he removed the additional hypotheses of Stampacchia \cite{Chicco1967}. Rose-Marie and Michel Hervé gave a proof with methods of potential theory under the additional hypothesis $c-\operatorname{div}b\ge0$ in the sense of distributions, and they deduced the existence and uniqueness of the solutions of the Dirichlet problem
 \cite{HerveHerve1969}. In 1973 Trudinger gave a proof with truncations, for coefficients that may be unbounded, and he proved the existence theorem and the bound for the supremum without conditions of smallness or coercivity \cite{Trudinger1973}. The proof of Theorem~\ref{thm:weak-maximum-principle-divergence} on this page is the one in the book of
 Gilbarg and Trudinger \cite{GilbargTrudinger2001}. The logarithm in the proof of Theorem~\ref{thm:weak-supremum-bound} is taken from this book, which then uses an iteration of $L^p$ norms, whereas here the bound follows from Stampacchia's lemma.
 
 The matrices and the solutions of Example~\ref{ex:hopf-lemma-divergence-form} are due to Meyers, who took $s<1$. In this way he showed in 1963 that the gradients of weak solutions need not be integrable to high powers \cite{Meyers1963}. Gilbarg and Trudinger mention that Hopf's lemma can fail in divergence form even for coefficients that are continuous
-up to the boundary \cite{GilbargTrudinger2001}.
+up to the boundary, and that it holds if they are Hölder continuous near the boundary point, for which they refer to Finn and Gilbarg \cite[p.~46]{GilbargTrudinger2001}.
 
 % formalisation-note
 
