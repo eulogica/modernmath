@@ -344,5 +344,9 @@ of the adjoint representation, which it calls the regular representation (pp. 11
 
 In Mathlib the definitions and results of this page are in the folder `Mathlib/Algebra/Lie`. The files on Lie algebras,
 modules, ideals, quotients, direct sums, and extension of scalars are by Oliver Nash, and the files on derivations are by Frédéric Marbach.
-The vector product is in `Mathlib/LinearAlgebra/CrossProduct.lean` by Martin Dvorak, Kyle Miller, and Eric Wieser. The correspondence of the subalgebras and ideals of a quotient with those that contain the kernel, and the isomorphism of $R^3$ with the
-skew-symmetric matrices, are not stated there.
+The vector product is in `Mathlib/LinearAlgebra/CrossProduct.lean` by Martin Dvorak, Kyle Miller, and Eric Wieser. The correspondence of the subalgebras of a quotient with those that contain the kernel is not stated there.
+
+Some results that are not in Mathlib are formalised in Tau Ceti, in the folder `TauCeti/Algebra/Lie`, by the Tau Ceti contributors: the homomorphism
+induced on a quotient in `Quotient.lean`, the product rule for commutators in `Derivation/Basic.lean`, the ideal $\mathfrak{sl}_n(R)$ and
+the triangular matrices in the folder `GeneralLinear`, the basis of $\mathfrak{sl}_2(R)$ in `Sl2/Basic.lean`, and the isomorphism of $R^3$
+with $\mathfrak{so}_3(R)$, for rings without zero divisors in which $2\neq0$, in `Orthogonal/CrossProduct.lean`.

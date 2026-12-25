@@ -356,4 +356,9 @@ Exercise 15 of {cite}`BourbakiLie1`).
 In Mathlib solvable Lie algebras and the radical are treated in `Mathlib/Algebra/Lie/Solvable.lean`, nilpotent modules in
 `Mathlib/Algebra/Lie/Nilpotent.lean`, and Engel's theorem, for noetherian modules as in {prf:ref}`thm-engel`, in `Mathlib/Algebra/Lie/Engel.lean`,
 all by Oliver Nash. Lie's theorem is in `Mathlib/Algebra/Lie/LieTheorem.lean` by Lucas Whitfield and Johan Commelin. The triangular forms in
-{prf:ref}`cor-engel-flag` and {prf:ref}`cor-lie-flag`, and {prf:ref}`cor-lie-derived-nilpotent`, are not stated there.
+{prf:ref}`cor-engel-flag` and {prf:ref}`cor-lie-flag` are not stated there.
+
+Some results that are not in Mathlib are formalised in Tau Ceti, in the folder `TauCeti/Algebra/Lie`, by the Tau Ceti contributors:
+{prf:ref}`prop-lie-radical`(2) in `Solvable/Basic.lean`, the last part of {prf:ref}`cor-lie-flag` and one direction of
+{prf:ref}`cor-lie-derived-nilpotent` in `Solvable/Derived.lean`, and the first claims on triangular matrices in
+{prf:ref}`ex-triangular-lie-algebras` in `GeneralLinear/Borel.lean`.

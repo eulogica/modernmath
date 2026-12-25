@@ -326,7 +326,7 @@ $\lambda$. Then $0=\dim(V)\lambda$, so $\lambda=0$, and $x=0$. By Theorem~\ref{t
 \end{proof}
 
 \begin{example}[Matrices of trace zero]\label{ex:special-linear-lie-algebra}
-\uses{ex:linear-lie-algebras, prop:killing-form-ideal, def:semisimple-lie-algebra}
+\uses{ex:linear-lie-algebras, def:killing-form, prop:killing-form-ideal, def:semisimple-lie-algebra}
 \source{\cite[Chapter~I, \S~6, no.~7]{BourbakiLie1}; \cite[Chapter~I, \S~6, Exercise~24]{BourbakiLie1}; \cite[Chapter~II, Section~3]{Serre1987Lie}}
 Let $K$ be a field of any characteristic, and let $n\geq1$.
 \begin{enumerate}
@@ -353,7 +353,7 @@ all $E_{kk}-E_{ll}=[E_{kl},E_{lk}]$, and $J=\mathfrak{sl}_n(K)$. This algebra is
 \end{example}
 
 \begin{example}[Matrices modulo scalar matrices in characteristic $p$]\label{ex:lie-semisimple-characteristic-p}
-\uses{ex:linear-lie-algebras, ex:special-linear-lie-algebra, prop:lie-quotient, prop:trivial-radical, prop:semisimple-lie-ideals, cor:killing-nondegenerate}
+\uses{ex:linear-lie-algebras, ex:special-linear-lie-algebra, prop:lie-quotient, def:killing-form, prop:trivial-radical, prop:semisimple-lie-ideals, cor:killing-nondegenerate}
 \source{\cite[pp.~129--130]{Kaplansky1963Lie}; \cite[Chapter~I, \S~6, Exercise~24]{BourbakiLie1}}
 Let $K$ be a field of characteristic $p\geq3$. The scalar matrices $K1$ form an ideal of $\mathfrak{gl}_p(K)$, and they are contained in $\mathfrak{sl}_p(K)$, because $\operatorname{tr}(1)=p=0$. Let
 $G=\mathfrak{gl}_p(K)/K1$ and $S=\mathfrak{sl}_p(K)/K1$.
@@ -400,7 +400,7 @@ and $\operatorname{rad}L=0$ by Proposition~\ref{prop:trivial-radical}.
 \end{example}
 
 \begin{remark}[The word semisimple]\label{rem:lie-semisimple-terminology}
-\uses{def:semisimple-lie-algebra, thm:cartan-semisimplicity, ex:lie-semisimple-characteristic-p, ex:lie-semisimple-characteristic-2, ex:special-linear-lie-algebra, rem:semisimple-terminology}
+\uses{def:semisimple-lie-algebra, def:killing-form, thm:cartan-semisimplicity, ex:lie-semisimple-characteristic-p, ex:lie-semisimple-characteristic-2, ex:special-linear-lie-algebra, rem:semisimple-terminology}
 \source{\cite[Chapter~I, \S~6, no.~1, Definition~1]{BourbakiLie1}; \cite[Chapter~II, Section~1, Definition~1]{Serre1987Lie}; \cite[pp.~123 and~129]{Kaplansky1963Lie}}
 A semisimple Lie algebra is often defined as a Lie algebra $L$ of finite dimension over a field with $\operatorname{rad}L=0$. In characteristic $0$ this is the same as in
 Definition~\ref{def:semisimple-lie-algebra}, by Theorem~\ref{thm:cartan-semisimplicity}. In general, for a Lie algebra $L$ of finite dimension over a field, we have the implications
@@ -424,8 +424,8 @@ Chapters~I to~III, part~IV]{BourbakiLie1}.
 
 Bourbaki and Serre define semisimple Lie algebras by the absence of abelian ideals, or by the radical, and obtain the decomposition into simple ideals from the Killing form
 \cite[Chapter~I, \S~6]{BourbakiLie1}, \cite[Chapter~II]{Serre1987Lie}. Both state this decomposition and the theorem on derivations for Lie algebras of
-finite dimension in characteristic $0$. The proofs of Theorem~\ref{thm:invariant-form-decomposition}, Corollary~\ref{cor:killing-nondegenerate}, and
-Theorem~\ref{thm:derivations-inner} on this page do not use this hypothesis. Kaplansky describes the same path for Lie algebras of characteristic $0$, and remarked in 1963 that for
+finite dimension in characteristic $0$. Theorem~\ref{thm:invariant-form-decomposition}, Corollary~\ref{cor:killing-nondegenerate}, and
+Theorem~\ref{thm:derivations-inner} hold in every characteristic, except for the last claim of Theorem~\ref{thm:derivations-inner}, which needs characteristic $0$. Kaplansky describes the same path for Lie algebras of characteristic $0$, and remarked in 1963 that for
 those with radical zero no direct proof of the decomposition had been found \cite[p.~123]{Kaplansky1963Lie}.
 
 Kaplansky's survey also discusses the characteristic $p$: the Lie algebra of all $p\times p$ matrices modulo the scalar matrices has radical zero and is no direct
@@ -442,5 +442,11 @@ over commutative rings. A non-degenerate Killing form is called
 Commelin, and in the file \nolinkurl{Killing.lean} of \nolinkurl{Mathlib/Algebra/Lie} by Oliver Nash. In the same folder the decomposition by an
 invariant form, in \nolinkurl{InvariantForm.lean}, is by Johan Commelin. The documentation of this file says that it follows a paper of Dieudonné of 1953,
 \emph{On semi-simple Lie algebras}. Cartan's criteria are by Janos Wolosz, and the theorem on derivations is by Frédéric Marbach. Of
-Theorem~\ref{thm:cartan-solvability} only the direction from the Killing form to solvability is stated there. The simplicity of
-$\mathfrak{sl}_n(K)$ and the examples in characteristic $p$ are not stated.
+Theorem~\ref{thm:cartan-solvability} only the direction from the Killing form to solvability is stated there.
+
+Some results that are not in Mathlib are formalised in Tau Ceti, in the folder \nolinkurl{TauCeti/Algebra/Lie}, by the Tau Ceti contributors:
+Corollary~\ref{cor:semisimple-quotient}, with radical zero in place of semisimple, in \nolinkurl{Solvable/Basic.lean} and \nolinkurl{BaseChange/Radical.lean}, the
+last claim of Proposition~\ref{prop:trace-form}(3) in \nolinkurl{Killing/BaseChange.lean}, the orthogonality in Theorem~\ref{thm:invariant-form-decomposition} in
+\nolinkurl{InvariantForm/Basic.lean}, and the Killing forms of $\mathfrak{gl}_n(K)$ and $\mathfrak{sl}_2(K)$ in \nolinkurl{GeneralLinear/Killing.lean} and
+\nolinkurl{Sl2/Killing.lean}. The converse of Cartan's criterion, the simplicity of $\mathfrak{sl}_n(K)$, and the counterexamples in characteristic $p$ were found in
+neither of the two libraries.

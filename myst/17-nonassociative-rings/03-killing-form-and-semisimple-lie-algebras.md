@@ -403,11 +403,12 @@ over every field of characteristic zero. This is the account in Bourbaki's histo
 Bourbaki and Serre define semisimple Lie algebras by the absence of abelian ideals, or by the
 radical, and obtain the decomposition into simple ideals from the Killing form (Chapter I, § 6 of
 {cite}`BourbakiLie1`; Chapter II of {cite}`Serre1987Lie`). Both state this decomposition and the
-theorem on derivations for Lie algebras of finite dimension in characteristic $0$. The proofs of
+theorem on derivations for Lie algebras of finite dimension in characteristic $0$.
 {prf:ref}`thm-invariant-form-decomposition`, {prf:ref}`cor-killing-nondegenerate`, and
-{prf:ref}`thm-derivations-inner` on this page do not use this hypothesis. Kaplansky describes the
-same path for Lie algebras of characteristic $0$, and remarked in 1963 that for those with radical
-zero no direct proof of the decomposition had been found (p. 123 of {cite}`Kaplansky1963Lie`).
+{prf:ref}`thm-derivations-inner` hold in every characteristic, except for the last claim of
+{prf:ref}`thm-derivations-inner`, which needs characteristic $0$. Kaplansky describes the same
+path for Lie algebras of characteristic $0$, and remarked in 1963 that for those with radical zero
+no direct proof of the decomposition had been found (p. 123 of {cite}`Kaplansky1963Lie`).
 
 Kaplansky's survey also discusses the characteristic $p$: the Lie algebra of all $p\times p$
 matrices modulo the scalar matrices has radical zero and is no direct sum of simple Lie algebras,
@@ -427,5 +428,11 @@ over commutative rings. A non-degenerate Killing form is called
 Commelin, and in the file `Killing.lean` of `Mathlib/Algebra/Lie` by Oliver Nash. In the same folder the decomposition by an
 invariant form, in `InvariantForm.lean`, is by Johan Commelin. The documentation of this file says that it follows a paper of Dieudonné of 1953,
 *On semi-simple Lie algebras*. Cartan's criteria are by Janos Wolosz, and the theorem on derivations is by Frédéric Marbach. Of
-{prf:ref}`thm-cartan-solvability` only the direction from the Killing form to solvability is stated there. The simplicity of
-$\mathfrak{sl}_n(K)$ and the examples in characteristic $p$ are not stated.
+{prf:ref}`thm-cartan-solvability` only the direction from the Killing form to solvability is stated there.
+
+Some results that are not in Mathlib are formalised in Tau Ceti, in the folder `TauCeti/Algebra/Lie`, by the Tau Ceti contributors:
+{prf:ref}`cor-semisimple-quotient`, with radical zero in place of semisimple, in `Solvable/Basic.lean` and `BaseChange/Radical.lean`, the
+last claim of {prf:ref}`prop-trace-form`(3) in `Killing/BaseChange.lean`, the orthogonality in {prf:ref}`thm-invariant-form-decomposition` in
+`InvariantForm/Basic.lean`, and the Killing forms of $\mathfrak{gl}_n(K)$ and $\mathfrak{sl}_2(K)$ in `GeneralLinear/Killing.lean` and
+`Sl2/Killing.lean`. The converse of Cartan's criterion, the simplicity of $\mathfrak{sl}_n(K)$, and the counterexamples in characteristic $p$ were found in
+neither of the two libraries.
