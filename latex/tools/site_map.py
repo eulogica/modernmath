@@ -132,7 +132,8 @@ SYMBOLS = {"infty": "∞", "ell": "ℓ", "omega": "ω", "alpha": "α", "beta": "
            "geq": "≥", "to": "→", "colon": ":", "ldots": "…", "cdots": "⋯", "lt": "<", "gt": ">",
            "cong": "≅", "subseteq": "⊆", "in": "∈", "nu": "ν", "rho": "ρ", "Omega": "Ω",
            "sim": "∼", "dashv": "⊣", "Gamma": "Γ", "dots": "…", "cdot": "·", "neq": "≠",
-           "Delta": "Δ", "Pi": "Π", "Sigma": "Σ", "kappa": "κ", "aleph": "ℵ", "wp": "℘"}
+           "Delta": "Δ", "Pi": "Π", "Sigma": "Σ", "kappa": "κ", "aleph": "ℵ", "wp": "℘",
+           "nabla": "∇"}
 BLACKBOARD = {"Z": "ℤ", "N": "ℕ", "Q": "ℚ", "R": "ℝ", "C": "ℂ", "T": "𝕋", "S": "𝕊"}
 SCRIPT = dict(zip("ABCDEFGHIJKLMNOPQRSTUVWXYZ", "𝒜ℬ𝒞𝒟ℰℱ𝒢ℋℐ𝒥𝒦ℒℳ𝒩𝒪𝒫𝒬ℛ𝒮𝒯𝒰𝒱𝒲𝒳𝒴𝒵"))
 WRAPPERS = r"mathrm|operatorname|mathcal|mathfrak|mathbf|mathsf|mathit|text|textup|textrm|" \

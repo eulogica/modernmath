@@ -5987,7 +5987,7 @@ prop:boolean-values-rules:
 thm:boolean-equality-laws:
   - decl: [TauCeti.Forcing.BName.eqVal_trans, TauCeti.Forcing.BName.memVal_congr_right, TauCeti.Forcing.BName.memVal_congr_left, TauCeti.Forcing.BName.eqVal_eq_of_eqVal_eq_top, TauCeti.Forcing.BName.memVal_eq_of_eqVal_eq_top]
     source: tauceti
-    match: same
+    match: partial
     note: >-
       Stated over a frame. The declarations are, in this order, (1), (2), (3), and the
       statements of (4) on equality and membership; the one on inclusion is not stated.
@@ -6279,7 +6279,7 @@ prop:valuation-rules:
 thm:two-valued-names:
   - decl: [TauCeti.Forcing.BName.toZFSet_eq_toZFSet_iff, TauCeti.Forcing.BName.toZFSet_mem_toZFSet_iff, TauCeti.Forcing.BName.eqVal_toBName_val, TauCeti.Forcing.BName.FilterQuotient.toZFSet, TauCeti.Forcing.BName.FilterQuotient.range_toZFSet, TauCeti.Forcing.BName.truth_iff_realize_closure, TauCeti.Forcing.BName.truth_iff_realize]
     source: tauceti
-    match: same
+    match: partial
     note: >-
       The algebra with two elements is the type Prop, and toZFSet x is the set v(x). The first
       two declarations are (1) for equality and membership, the third is (2), the next two are

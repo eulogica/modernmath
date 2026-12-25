@@ -112,7 +112,10 @@ For a formula $\varphi(x_1,\dots,x_n)$ and $d_1,\dots,d_n\in D$, one writes $\lV
 assignment $x_i\mapsto d_i$, and $\lVert\varphi\rVert_D$ if $\varphi$ is a sentence.
 \end{definition}
 
-The values of formulas without quantifiers do not depend on $D$. The other values do: for $D=\{\emptyset\}$ the sentence
+If $D$ is a set, this is one recursion over all formulas. If $D$ is a proper class, it cannot be carried out for all formulas at once in the
+language of set theory; then there is one definition for each formula, in which the values of its subformulas are defined first.
+
+The values of formulas without quantifiers do not depend on $D$. The other values can depend on it: for $D=\{\emptyset\}$ the sentence
 $\exists x\,\exists y\;x\in y$ has the value $0$, and for $D=V^B$ it has the value $1$.
 
 \begin{proposition}[Rules for the values of formulas]\label{prop:boolean-value-connectives}
@@ -132,7 +135,8 @@ Let $D$ be a class of $B$-names, $a\colon X\to D$ an assignment, and $\varphi$ a
 \item Let $\sigma\colon Y\to X$ be a substitution of variables for the variables in a finite set $Y$, such that no variable that is bound in $\varphi$ is a value of
   $\sigma$. Let the free variables of $\varphi$ belong to $X\cup Y$, and let $a^\sigma\colon X\cup Y\to D$ be the assignment with $a^\sigma(y)=a(\sigma(y))$ for
   $y\in Y$ and $a^\sigma(x)=a(x)$ for $x\in X\setminus Y$. Then $\lVert\varphi^\sigma[a]\rVert_D=\lVert\varphi[a^\sigma]\rVert_D$.
-\item If $\varphi'$ is obtained from $\varphi$ by renaming bound variables, then $\lVert\varphi'[a]\rVert_D=\lVert\varphi[a]\rVert_D$.
+\item If the free variables of $\varphi$ belong to $X$, and $\varphi'$ is obtained from $\varphi$ by renaming bound variables, then $\varphi'$ has the same free variables
+  as $\varphi$, and $\lVert\varphi'[a]\rVert_D=\lVert\varphi[a]\rVert_D$.
 \end{enumerate}
 \end{proposition}
 
@@ -190,7 +194,7 @@ $c\in D$. Then
 \end{corollary}
 
 \begin{proof}
-\uses{thm:boolean-value-extensionality, prop:boolean-values-rules}
+\uses{thm:boolean-value-extensionality, prop:boolean-values-rules, prop:implication-rules, thm:boolean-heyting}
 By Theorem~\ref{thm:boolean-value-extensionality}, $\lVert d=c\rVert\wedge\lVert\varphi[a(x/d)]\rVert_D=\lVert d=c\rVert\wedge\lVert\varphi[a(x/c)]\rVert_D$. So
 $\lVert\varphi[a(x/c)]\rVert_D$ is at most every term of the infimum and at least every term of the supremum. The terms for $d=c$ are equal to it,
 because $\lVert c=c\rVert=1$.
@@ -229,7 +233,7 @@ variables belong to $X\cup\{x\}$. Let $c=a(y)$, and write $\varphi(d)$ for $\lVe
 \end{proposition}
 
 \begin{proof}
-\uses{cor:one-point-rules, prop:boolean-value-connectives, thm:frame-heyting, prop:implication-rules}
+\uses{def:boolean-value-atomic, cor:one-point-rules, prop:boolean-value-connectives, thm:frame-heyting, thm:boolean-heyting, prop:implication-rules}
 (1) follows from the definition and from Proposition~\ref{prop:boolean-value-connectives}(2), because $a(x/d)(y)=c$.
 
 (2) By the definition of $\lVert d\in c\rVert$ and the distributive law, the supremum in (1) is the supremum of the elements
@@ -253,7 +257,7 @@ $\check{S}=\{\check{s}:s\in S\}$ of $B$-names. Let $\varphi$ be an $L_\in$-formu
 \end{theorem}
 
 \begin{proof}
-\uses{thm:canonical-names, prop:bounded-quantifiers-values, def:boolean-value-formula, def:satisfaction}
+\uses{thm:canonical-names, prop:bounded-quantifiers-values, def:boolean-value-formula, def:satisfaction, prop:implication-rules}
 Both parts are proved by induction on $\varphi$. For atomic formulas they are Theorem~\ref{thm:canonical-names}(2), and for $\bot$ they are clear. For
 implications they follow from $1\Rightarrow0=0$ and $1\Rightarrow1=0\Rightarrow b=1$.
 
@@ -326,17 +330,17 @@ theory of Boolean-valued models in 1967 after this observation \cite[p.~224]{Jec
 arbitrary class with Boolean values of membership, which the paper calls a sheaf of binary relations
 \cite[Section~2, Metadefinition~1, p.~149]{Vopenka1967}, and proves the extensionality for names
 \cite[Section~3, Metatheorem~1, p.~152]{Vopenka1967}. The paper also shows that the value of an absolute formula at names over a complete subalgebra does not change when
-it is computed in the larger algebra \cite[Section~4, Metatheorem~1, p.~155]{Vopenka1967}.
+it is computed in the larger algebra \cite[Section~4, Metatheorem~1 and Theorem~1, pp.~155--156]{Vopenka1967}.
 
 Jech and Hamkins and Seabold define the values for the class of all names \cite[pp.~206--207]{Jech2003}, \cite[pp.~2--3]{HamkinsSeabold2012}.
 The second paper also considers the class of the canonical names, over which all values are $0$ or $1$ and give the truth in the universe of sets
 \cite[Lemma~4 and p.~4]{HamkinsSeabold2012}. The statements for an arbitrary class $D$ follow the formalisation in Tau Ceti. Jech uses the
-invariance under automorphisms to construct a model of set theory without the axiom of choice \cite[pp.~221--223]{Jech2003}.
+invariance under automorphisms to construct a model of the Zermelo--Fraenkel axioms in which the axiom of choice fails \cite[pp.~221--223]{Jech2003}.
 
 % formalisation-note
 
-The propositions, the theorems, and the corollaries on this page are formalised in Tau Ceti by the Tau Ceti contributors, in the files
+Apart from the exceptions named below, the propositions, the theorems, and the corollaries on this page are formalised in Tau Ceti by the Tau Ceti contributors, in the files
 \texttt{Truth.lean}, \texttt{DeltaZero.lean}, and \texttt{Map.lean} of the folder \texttt{TauCeti/SetTheory/Forcing/BName}, and in the files \texttt{DeltaZero.lean} and
 \texttt{Ordinal.lean} of the folder \texttt{TauCeti/ModelTheory/SetTheory}. The class $D$ is there an arbitrary set of names in a type of names, and
-the formulas are those of Mathlib (\texttt{Mathlib/ModelTheory/Syntax.lean}), in which bound variables are numbered. The second part of
-Corollary~\ref{cor:automorphisms-values} is not stated there; it follows from the declarations linked to the first part.
+the formulas are those of Mathlib (\texttt{Mathlib/ModelTheory/Syntax.lean}), in which bound variables are numbered. So Proposition~\ref{prop:boolean-value-connectives}(1) and~(4) have no counterpart. Theorem~\ref{thm:formulas-canonical-names}(1) and
+Corollary~\ref{cor:automorphisms-values} are not stated there; the corollary follows from the declarations linked to it.

@@ -33,9 +33,9 @@ $1$. If $D$ is a class and $f(x)\in B$ is defined for the elements $x$ of $D$, t
 $\bigvee_{x\in D}f(x)$ is the supremum of the set $\{f(x):x\in D\}\subseteq B$, and in the same way
 for infima. The domain of a function $x$ is written $\operatorname{dom}(x)$. All the definitions and
 results of this page except {prf:ref}`prop-boolean-values-rules`(4),
-{prf:ref}`thm-maximum-principle`, and {prf:ref}`cor-witness-membership` hold, with the same proofs,
-if $B$ is only a frame ({prf:ref}`def-frame`); a complete homomorphism is then a map that preserves
-finite meets, all suprema, all infima, and $\Rightarrow$.
+{prf:ref}`thm-maximum-principle`(2), and the second statement of {prf:ref}`cor-witness-membership`
+hold, with the same proofs, if $B$ is only a frame ({prf:ref}`def-frame`); a complete homomorphism
+is then a map that preserves finite meets, all suprema, all infima, and $\Rightarrow$.
 
 (sec-names-values)=
 ## Names and their values
@@ -107,6 +107,8 @@ $$
 \qquad
 \lVert x\subseteq y\rVert=\bigwedge_{s\in\operatorname{dom}(x)}\bigl(x(s)\Rightarrow\lVert s\in y\rVert\bigr).
 $$
+The class $V^B$ with the values of equality and membership is called the *Boolean-valued model* of
+set theory given by $B$.
 :::
 
 The recursion is possible because the elements of the domain of a name have smaller ranks than the
@@ -210,9 +212,8 @@ $$
 (3). Let $\lVert x=x'\rVert=\lVert y=y'\rVert=1$. By (1) and the symmetry,
 $\lVert x=y\rVert\leq\lVert x'=y\rVert\leq\lVert x'=y'\rVert$, and by (2) and (3),
 $\lVert x\in y\rVert\leq\lVert x'\in y\rVert\leq\lVert x'\in y'\rVert$. The opposite inequalities
-follow by exchanging the names. For the inclusion, let $s\in\operatorname{dom}(x)$. Then
-$x(s)\leq\lVert s\in x\rVert=\lVert s\in x'\rVert$, so $\lVert x\subseteq x'\rVert=1$, and for
-$s'\in\operatorname{dom}(x')$
+follow by exchanging the names. For the inclusion, let $s'\in\operatorname{dom}(x')$. Then
+$x'(s')\leq\lVert s'\in x'\rVert=\lVert s'\in x\rVert$, and
 $$
 \begin{aligned}
 \lVert x\subseteq y\rVert\wedge x'(s')&\leq\lVert x\subseteq y\rVert\wedge\lVert s'\in x\rVert
@@ -220,8 +221,8 @@ $$
 &\leq\bigvee_{s\in\operatorname{dom}(x)}\bigl(\lVert s\in y\rVert\wedge\lVert s'=s\rVert\bigr)\leq\lVert s'\in y\rVert
 \end{aligned}
 $$
-by (3). So $\lVert x\subseteq y\rVert\leq\lVert x'\subseteq y\rVert$. As
-$\lVert s'\in y\rVert=\lVert s'\in y'\rVert$ for all $s'$,
+by (3). So $\lVert x\subseteq y\rVert\leq\lVert x'\subseteq y\rVert$, and by exchanging $x$ and $x'$
+the two values are equal. As $\lVert s'\in y\rVert=\lVert s'\in y'\rVert$ for all $s'$,
 $\lVert x'\subseteq y\rVert=\lVert x'\subseteq y'\rVert$.
 :::
 
@@ -399,7 +400,8 @@ $\varphi(y)=\lVert y\in z\rVert$, because of {prf:ref}`thm-boolean-equality-laws
 :label: def-canonical-name
 
 The *canonical name* $\check{x}$ of a set $x$ is defined by recursion on the rank of $x$: it is the
-$B$-name with the domain $\{\check{y}:y\in x\}$ and all weights equal to $1$.
+$B$-name with the domain $\{\check{y}:y\in x\}$ and all weights equal to $1$. It is also called the
+*check name* of $x$.
 :::
 
 :::{prf:theorem} Values at canonical names
@@ -437,9 +439,17 @@ equality holds. The statements about membership and inclusion follow from it by 
 {prf:ref}`def-von-neumann-hierarchy`.
 :::
 
-If $0\neq1$ in $B$, then $x\mapsto\check{x}$ is an injective map from the class $V$ of all sets to
-$V^B$, and the sets with their membership relation can be found again in $V^B$. The other names
-stand for new objects, whose properties depend on $B$.
+The map $x\mapsto\check{x}$ from the class $V$ of all sets to $V^B$ is injective. If $0\neq1$ in
+$B$, then equality and membership of sets can be read off from the values at their canonical names.
+The other names stand for new objects, whose properties depend on $B$.
+
+The canonical names also show that the supremum in {prf:ref}`cor-witness-membership` need not be
+attained if $B$ is only a frame. Let $B$ be the interval $[0,1]$ of real numbers, in which the meet
+of two elements is the smaller one, and let $z$ be the name with the domain
+$\{\check{n}:n\in\mathbb{N}\}$ and $z(\check{n})=n/(n+1)$. The supremum of the weights is $1$. For
+every name $y$, $\lVert y=\check{n}\rVert\wedge\lVert y=\check{m}\rVert=0$ for all $n\neq m$ by
+{prf:ref}`thm-canonical-names`(3), so $\lVert y=\check{n}\rVert\neq0$ for at most one $n$, and
+$\lVert y\in z\rVert<1$.
 
 (sec-images-names)=
 ## Images of names
@@ -520,17 +530,24 @@ The definitions and the numbering of the ranks on this page follow Jech (pp. 209
 several weights. Hamkins and Seabold do so, and they state the mixing lemma for the coefficients in
 an antichain (pp. 2–3 of {cite}`HamkinsSeabold2012`). The form of the mixing lemma for compatible
 coefficients is the one of the formalisation in Tau Ceti. For forcing notions that need not be
-Boolean algebras the maximum principle is Theorem IV.7.1 in the book by Kunen {cite:p}`Kunen2011`.
-Han and van Doorn formalised Boolean-valued models in Lean and used them for a formal proof that the
-continuum hypothesis cannot be proved from the axioms of set theory {cite:p}`HanVanDoorn2019`.
+Boolean algebras the maximum principle is Theorem IV.7.1 in the book by Kunen, who calls it the
+maximal principle {cite:p}`Kunen2011`. Jech, and Hamkins and Seabold, express it by saying that
+$V^B$ is full (Lemma 14.19, p. 211 of {cite}`Jech2003`; Section 1, Lemma 2, p. 3 of
+{cite}`HamkinsSeabold2012`). Han and van Doorn formalised Boolean-valued models in Lean and used
+them for a formal proof that the continuum hypothesis cannot be proved from the axioms of set theory
+{cite:p}`HanVanDoorn2019`.
 
 % formalisation-note
 
-The propositions, the theorems, and the corollary on this page are formalised in Tau Ceti by the Tau
-Ceti contributors, in the file `BName.lean` of the folder `TauCeti/SetTheory/Forcing` and in the
-files `Mixing.lean`, `Check.lean`, `Map.lean`, and `Separated.lean` of its subfolder `BName`. A name
-is there a well-founded tree whose branches carry weights in $B$, as the pre-sets of
-{prf:ref}`def-pre-set` are trees without weights, so an element can occur several times with
-different weights. Most of the results are proved there for a frame in place of a complete Boolean
-algebra. The rank of a name is defined there by the formula in {prf:ref}`prop-names-induction`(2),
-and the sets $V^B_\alpha$ do not occur.
+Apart from the exceptions named below, the propositions, the theorems, and the corollary on this
+page are formalised in Tau Ceti by the Tau Ceti contributors, in the file `BName.lean` of the folder
+`TauCeti/SetTheory/Forcing` and in the files `Mixing.lean`, `Check.lean`, `Map.lean`, and
+`Separated.lean` of its subfolder `BName`. A name is there a well-founded tree whose branches carry
+weights in $B$, as the pre-sets of {prf:ref}`def-pre-set` are trees without weights, so an element
+can occur several times with different weights. Most of the results are proved there for a frame in
+place of a complete Boolean algebra. The rank of a name is defined there by the formula in
+{prf:ref}`prop-names-induction`(2). The following parts are not stated there: the statements on the
+sets $V^B_\alpha$, those on the values of inclusions in {prf:ref}`thm-boolean-equality-laws`(4),
+{prf:ref}`prop-names-from-families`(1), {prf:ref}`thm-canonical-names`, and
+{prf:ref}`thm-image-names`, those on the ranks of mixtures and of canonical names, and the first
+formula of {prf:ref}`cor-witness-membership`.

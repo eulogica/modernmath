@@ -129,9 +129,13 @@ $\lVert\varphi(d_1,\dots,d_n)\rVert_D$ for the value of $\varphi$ under the assi
 $x_i\mapsto d_i$, and $\lVert\varphi\rVert_D$ if $\varphi$ is a sentence.
 :::
 
-The values of formulas without quantifiers do not depend on $D$. The other values do: for
-$D=\{\emptyset\}$ the sentence $\exists x\,\exists y\;x\in y$ has the value $0$, and for $D=V^B$ it
-has the value $1$.
+If $D$ is a set, this is one recursion over all formulas. If $D$ is a proper class, it cannot be
+carried out for all formulas at once in the language of set theory; then there is one definition for
+each formula, in which the values of its subformulas are defined first.
+
+The values of formulas without quantifiers do not depend on $D$. The other values can depend on it:
+for $D=\{\emptyset\}$ the sentence $\exists x\,\exists y\;x\in y$ has the value $0$, and for $D=V^B$
+it has the value $1$.
 
 :::{prf:proposition} Rules for the values of formulas
 :label: prop-boolean-value-connectives
@@ -156,7 +160,8 @@ $L_\in$-formulas.
    $\varphi$ belong to $X\cup Y$, and let $a^\sigma\colon X\cup Y\to D$ be the assignment with
    $a^\sigma(y)=a(\sigma(y))$ for $y\in Y$ and $a^\sigma(x)=a(x)$ for $x\in X\setminus Y$. Then
    $\lVert\varphi^\sigma[a]\rVert_D=\lVert\varphi[a^\sigma]\rVert_D$.
-1. If $\varphi'$ is obtained from $\varphi$ by renaming bound variables, then
+1. If the free variables of $\varphi$ belong to $X$, and $\varphi'$ is obtained from $\varphi$ by
+   renaming bound variables, then $\varphi'$ has the same free variables as $\varphi$, and
    $\lVert\varphi'[a]\rVert_D=\lVert\varphi[a]\rVert_D$.
 :::
 
@@ -380,21 +385,25 @@ value of a formula for an arbitrary class with Boolean values of membership, whi
 sheaf of binary relations (Section 2, Metadefinition 1, p. 149 of {cite}`Vopenka1967`), and proves
 the extensionality for names (Section 3, Metatheorem 1, p. 152 of {cite}`Vopenka1967`). The paper
 also shows that the value of an absolute formula at names over a complete subalgebra does not change
-when it is computed in the larger algebra (Section 4, Metatheorem 1, p. 155 of {cite}`Vopenka1967`).
+when it is computed in the larger algebra (Section 4, Metatheorem 1 and Theorem 1, pp. 155–156 of
+{cite}`Vopenka1967`).
 
 Jech and Hamkins and Seabold define the values for the class of all names (pp. 206–207 of
 {cite}`Jech2003`; pp. 2–3 of {cite}`HamkinsSeabold2012`). The second paper also considers the class
 of the canonical names, over which all values are $0$ or $1$ and give the truth in the universe of
 sets (Lemma 4 and p. 4 of {cite}`HamkinsSeabold2012`). The statements for an arbitrary class $D$
 follow the formalisation in Tau Ceti. Jech uses the invariance under automorphisms to construct a
-model of set theory without the axiom of choice (pp. 221–223 of {cite}`Jech2003`).
+model of the Zermelo–Fraenkel axioms in which the axiom of choice fails (pp. 221–223 of
+{cite}`Jech2003`).
 
 % formalisation-note
 
-The propositions, the theorems, and the corollaries on this page are formalised in Tau Ceti by the
-Tau Ceti contributors, in the files `Truth.lean`, `DeltaZero.lean`, and `Map.lean` of the folder
-`TauCeti/SetTheory/Forcing/BName`, and in the files `DeltaZero.lean` and `Ordinal.lean` of the
-folder `TauCeti/ModelTheory/SetTheory`. The class $D$ is there an arbitrary set of names in a type
-of names, and the formulas are those of Mathlib (`Mathlib/ModelTheory/Syntax.lean`), in which bound
-variables are numbered. The second part of {prf:ref}`cor-automorphisms-values` is not stated there;
-it follows from the declarations linked to the first part.
+Apart from the exceptions named below, the propositions, the theorems, and the corollaries on this
+page are formalised in Tau Ceti by the Tau Ceti contributors, in the files `Truth.lean`,
+`DeltaZero.lean`, and `Map.lean` of the folder `TauCeti/SetTheory/Forcing/BName`, and in the files
+`DeltaZero.lean` and `Ordinal.lean` of the folder `TauCeti/ModelTheory/SetTheory`. The class $D$ is
+there an arbitrary set of names in a type of names, and the formulas are those of Mathlib
+(`Mathlib/ModelTheory/Syntax.lean`), in which bound variables are numbered. So
+{prf:ref}`prop-boolean-value-connectives`(1) and (4) have no counterpart.
+{prf:ref}`thm-formulas-canonical-names`(1) and {prf:ref}`cor-automorphisms-values` are not stated
+there; the corollary follows from the declarations linked to it.

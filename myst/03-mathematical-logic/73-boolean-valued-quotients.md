@@ -150,6 +150,11 @@ $\lVert\varphi[a]\rVert_D$ belongs to $F$. Conversely, by {prf:ref}`thm-fullness
 infimum is equal to $\lVert\psi[a(x/d)]\rVert_D$ for some $d\in D$.
 :::
 
+For the class $V^B$ of all names, the theorem holds for each single formula and every prime filter
+in $B$, with the same proof: the quotient is formed in the same way, with the set of the names of
+the least possible rank in place of a class of identified names, and the suprema that belong to the
+subformulas are attained.
+
 :::{prf:corollary} Models from Boolean values
 :label: cor-models-from-boolean-values
 
@@ -179,7 +184,7 @@ are nonempty models of $T$, so $\varphi$ holds in all of them, and $\varphi\in T
 
 Let $B$ be the algebra of all subsets of $\mathbb{N}$, and let $z$ be the $B$-name with the domain
 $\{\check{n}:n\in\mathbb{N}\}$ and $z(\check{n})=\{n\}$. Let
-$D=\{\check{n}:n\in\mathbb{N}\}\cup\{z\}$, and let $\varphi(z)$ be the formula $\exists y\;y\in z$.
+$D=\{\check{n}:n\in\mathbb{N}\}\cup\{z\}$, and let $\varphi(x)$ be the formula $\exists y\;y\in x$.
 
 By {prf:ref}`thm-canonical-names`(2), $\lVert\check{n}\in z\rVert=\{n\}$ for every $n$. So
 $\lVert\varphi(z)\rVert_D=\mathbb{N}$, the element $1$ of $B$. As $n=\{0,\dots,n-1\}$,
@@ -190,9 +195,9 @@ these elements, which is $\emptyset$.
 Let $F$ be a nonprincipal ultrafilter on $\mathbb{N}$, which exists by
 {prf:ref}`lem-ultrafilter-lemma`(4). It contains no finite set, so $\lVert d\in z\rVert\notin F$ for
 every $d\in D$. Hence $\varphi$ does not hold in $D/F$ of $[z]_F$, although
-$\lVert\varphi(z)\rVert_D\in F$. In particular, $D$ is not full. The larger set $V^B_{\omega+2}$ is
-full, and there the supremum is attained, for example by the mixture of the names $\check{n}$ with
-the coefficients $\{n\}$.
+$\lVert\varphi(z)\rVert_D\in F$. In particular, $D$ is not full. The larger set $V^B_{\omega+1}$ is
+full by {prf:ref}`thm-fullness-names`(1), and there the supremum is attained, for example by the
+mixture of the names $\check{n}$ with the coefficients $\{n\}$.
 :::
 
 (sec-two-valued-names)=
@@ -272,7 +277,7 @@ $v(D)\models\varphi[v\circ a]$.
 :::
 
 For $B=\{0,1\}$ every set $s$ is the valuation of a name, namely of $\check{s}$. So the two-valued
-names, with names of equal value identified, are the sets, and the class $V^B$ for an arbitrary
+names, with names of equal valuation identified, are the sets, and the class $V^B$ for an arbitrary
 complete Boolean algebra $B$ is a generalisation of the class of all sets. The pre-sets of
 {prf:ref}`def-pre-set`, with the extensional equivalence, are a similar description of sets.
 
@@ -283,27 +288,32 @@ ultrafilter is in Vopěnka's paper of 1967. It begins with the remark that the p
 models of set theory constructed in Vopěnka's earlier papers can be reduced to two, a complete
 Boolean algebra and an ultrafilter on it (p. 145 of {cite}`Vopenka1967`). The paper proves the
 theorem that a formula holds in the quotient if and only if its value belongs to the ultrafilter,
-for every class with values in $B$ that is closed under disjoint mixtures, and its proof contains
-the maximum principle (Section 2, Metatheorem 1, p. 150 of {cite}`Vopenka1967`). It also defines the
-valuation of a name at an ultrafilter, and shows that over the algebra $\{0,1\}$ the names are the
-canonical names of the sets, because there the weights of a name are not allowed to be $0$ (Section
-4, p. 157, and Section 9, p. 168 of {cite}`Vopenka1967`).
+for every class with values in $B$ that is closed under disjoint mixtures and in which $x\in z$ and
+$x=y$ imply $y\in z$ with the value $1$; its proof contains the maximum principle (Section 2,
+Definition 3, Definition 4, and Metatheorem 1, p. 150 of {cite}`Vopenka1967`). It also defines the
+valuation of a name at an ultrafilter that the paper calls free, and that is now called generic
+(Section 8, Definition 3, p. 166, and Section 9, Definition 1, p. 168 of {cite}`Vopenka1967`), and
+shows that over the algebra $\{0,1\}$ the names are the canonical names of the sets, because there
+the weights of a name are not allowed to be $0$ (Section 4, p. 157 of {cite}`Vopenka1967`).
 
 The theorem is the analogue of Łoś's theorem on ultraproducts ({prf:ref}`thm-los`); the History of
 Page {prf:ref}`sec-ultraproducts-compactness` treats the origin of that theorem. The word *full*,
 and the remark that a sentence whose value is not $0$ is consistent, are taken from Jech (p. 208 of
 {cite}`Jech2003`). Kunen mentions the quotients $V^B/G$ by an ultrafilter that need not be generic,
 and says that they are almost never well-founded (p. 235 of {cite}`Kunen1980`). Hamkins and Seabold
-emphasise that the ultrafilter need not be generic, and they study the elementary embedding of the
-universe of sets into a part of the quotient, the Boolean ultrapower (Section 2, p. 6 of
-{cite}`HamkinsSeabold2012`). The restriction to a full set $D$, for which all definitions take place
-inside set theory, follows the formalisation in Tau Ceti.
+emphasise that the ultrafilter need not be generic (Section 2, p. 6 of {cite}`HamkinsSeabold2012`),
+and they study the elementary embedding of the universe of sets into a part of the quotient, the
+Boolean ultrapower (Section 3, Definition 14 and Theorem 15, p. 7 of {cite}`HamkinsSeabold2012`).
+The restriction to a full set $D$, for which all definitions take place inside set theory, follows
+the formalisation in Tau Ceti.
 
 % formalisation-note
 
-The propositions and theorems on this page are formalised in Tau Ceti by the Tau Ceti contributors,
-in the files `FilterQuotient.lean`, `Check.lean`, `Map.lean`, and `TwoValued.lean` of the folder
-`TauCeti/SetTheory/Forcing/BName`. Filters are there the filters of preordered sets in Mathlib
-(`Mathlib/Order/PFilter.lean`, by Mathieu Guay-Paquet), and the algebra $\{0,1\}$ is the type of
-propositions. {prf:ref}`cor-models-from-boolean-values` and {prf:ref}`ex-fullness-needed` are not
-formalised.
+Apart from the exceptions named below, the propositions and theorems on this page are formalised in
+Tau Ceti by the Tau Ceti contributors, in the files `FilterQuotient.lean`, `Check.lean`, `Map.lean`,
+and `TwoValued.lean` of the folder `TauCeti/SetTheory/Forcing/BName`. Filters are there the filters
+of preordered sets in Mathlib (`Mathlib/Order/PFilter.lean`, by Mathieu Guay-Paquet), and the
+algebra $\{0,1\}$ is the type of propositions. {prf:ref}`prop-names-modulo-filter`(2), the statement
+on the sets $V^B_{\alpha+1}$ in {prf:ref}`thm-fullness-names`(1), and the statement on inclusion in
+{prf:ref}`thm-two-valued-names`(1) are not stated there. {prf:ref}`cor-models-from-boolean-values`
+and {prf:ref}`ex-fullness-needed` are not formalised.

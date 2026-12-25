@@ -28,7 +28,7 @@ $a\wedge\bigvee S=\bigvee\{a\wedge s:s\in S\}$ for $a\in B$ and $S\subseteq B$ (
 is $0$, and an empty infimum is $1$. If $D$ is a class and $f(x)\in B$ is defined for the elements $x$ of $D$, then $\bigvee_{x\in D}f(x)$
 is the supremum of the set $\{f(x):x\in D\}\subseteq B$, and in the same way for infima. The domain of a function $x$ is
 written $\operatorname{dom}(x)$. All the definitions and results of this page except Proposition~\ref{prop:boolean-values-rules}(4),
-Theorem~\ref{thm:maximum-principle}, and Corollary~\ref{cor:witness-membership} hold, with the same proofs, if $B$ is only a frame
+Theorem~\ref{thm:maximum-principle}(2), and the second statement of Corollary~\ref{cor:witness-membership} hold, with the same proofs, if $B$ is only a frame
 (Definition~\ref{def:frame}); a complete homomorphism is then a map that preserves finite meets, all suprema, all infima, and
 $\Rightarrow$.
 
@@ -81,7 +81,7 @@ $\mathcal{C}$: by (2) the elements of its domain have smaller ranks.
 \end{proof}
 
 \begin{definition}[Boolean values of equality, membership, and inclusion]\label{def:boolean-value-atomic}
-\uses{def:boolean-valued-name, prop:names-induction, thm:boolean-heyting}
+\uses{def:boolean-valued-name, prop:names-induction, thm:boolean-heyting, thm:transfinite-induction}
 \source{\cite[(14.16), p.~209]{Jech2003}}
 The \emph{Boolean value} $\lVert x=y\rVert\in B$ of the equality of two $B$-names $x$ and $y$ is defined by recursion on the
 larger of the ordinals $\rho(x)$ and $\rho(y)$:
@@ -97,6 +97,7 @@ The Boolean values of membership and inclusion are
 \qquad
 \lVert x\subseteq y\rVert=\bigwedge_{s\in\operatorname{dom}(x)}\bigl(x(s)\Rightarrow\lVert s\in y\rVert\bigr).
 \]
+The class $V^B$ with the values of equality and membership is called the \emph{Boolean-valued model} of set theory given by $B$.
 \end{definition}
 
 The recursion is possible because the elements of the domain of a name have smaller ranks than the name.
@@ -116,7 +117,7 @@ The recursion is possible because the elements of the domain of a name have smal
 
 \begin{proposition}[Rules for Boolean values]\label{prop:boolean-values-rules}
 \uses{def:boolean-value-atomic}
-\source{\cite[Lemma~14.15, pp.~209--210]{Jech2003}}
+\source{for (3), \cite[Lemma~14.15, pp.~209--210]{Jech2003}}
 Let $x$ and $y$ be $B$-names.
 \begin{enumerate}
 \item $\lVert x=y\rVert=\lVert y=x\rVert$, and $\lVert x=y\rVert=\lVert x\subseteq y\rVert\wedge\lVert y\subseteq x\rVert$.
@@ -188,7 +189,7 @@ and the supremum over $r$.
 (4) The relation is an equivalence relation by (1) and Proposition~\ref{prop:boolean-values-rules}(1) and~(3). Let
 $\lVert x=x'\rVert=\lVert y=y'\rVert=1$. By (1) and the symmetry, $\lVert x=y\rVert\leq\lVert x'=y\rVert\leq\lVert x'=y'\rVert$, and by (2) and~(3),
 $\lVert x\in y\rVert\leq\lVert x'\in y\rVert\leq\lVert x'\in y'\rVert$. The opposite inequalities follow by exchanging the names. For the inclusion, let
-$s\in\operatorname{dom}(x)$. Then $x(s)\leq\lVert s\in x\rVert=\lVert s\in x'\rVert$, so $\lVert x\subseteq x'\rVert=1$, and for $s'\in\operatorname{dom}(x')$
+$s'\in\operatorname{dom}(x')$. Then $x'(s')\leq\lVert s'\in x'\rVert=\lVert s'\in x\rVert$, and
 \[
 \begin{aligned}
 \lVert x\subseteq y\rVert\wedge x'(s')&\leq\lVert x\subseteq y\rVert\wedge\lVert s'\in x\rVert
@@ -196,7 +197,7 @@ $s\in\operatorname{dom}(x)$. Then $x(s)\leq\lVert s\in x\rVert=\lVert s\in x'\rV
 &\leq\bigvee_{s\in\operatorname{dom}(x)}\bigl(\lVert s\in y\rVert\wedge\lVert s'=s\rVert\bigr)\leq\lVert s'\in y\rVert
 \end{aligned}
 \]
-by (3). So $\lVert x\subseteq y\rVert\leq\lVert x'\subseteq y\rVert$. As $\lVert s'\in y\rVert=\lVert s'\in y'\rVert$ for all $s'$,
+by (3). So $\lVert x\subseteq y\rVert\leq\lVert x'\subseteq y\rVert$, and by exchanging $x$ and $x'$ the two values are equal. As $\lVert s'\in y\rVert=\lVert s'\in y'\rVert$ for all $s'$,
 $\lVert x'\subseteq y\rVert=\lVert x'\subseteq y'\rVert$.
 \end{proof}
 
@@ -260,7 +261,7 @@ Let $(x_i)_{i\in I}$ be a family of $B$-names, $(b_i)_{i\in I}$ a family in $B$,
 \end{proposition}
 
 \begin{proof}
-\uses{def:name-from-family, prop:names-induction, thm:frame-heyting, prop:implication-rules}
+\uses{def:name-from-family, def:boolean-value-atomic, prop:names-induction, thm:frame-heyting, thm:boolean-heyting}
 (1) By the distributive law $z(t)\wedge\lVert y=t\rVert$ is the supremum of the elements $b_i\wedge\lVert y=x_i\rVert$ with $x_i=t$. Take
 the supremum over $t$. For the inclusion, $z(t)\Rightarrow\lVert t\in y\rVert$ is the infimum of the elements
 $b_i\Rightarrow\lVert x_i\in y\rVert$ with $x_i=t$, because $c\wedge z(t)\leq\lVert t\in y\rVert$ if and only if $c\wedge b_i\leq\lVert t\in y\rVert$ for
@@ -326,7 +327,7 @@ Such a class is not empty, as the empty family shows.
 \end{theorem}
 
 \begin{proof}
-\uses{thm:mixing-lemma, prop:names-from-families, prop:names-induction, thm:zorn-lemma, thm:frame-heyting}
+\uses{thm:mixing-lemma, prop:names-from-families, prop:names-induction, prop:boolean-values-rules, thm:zorn-lemma, thm:frame-heyting, thm:boolean-heyting}
 (1) By the mixing lemma (Theorem~\ref{thm:mixing-lemma}(1)) the mixture $x$ of the names $x_i$ with the coefficients $b_i$ has the
 required property. If $\rho(x_i)\leq\alpha$ for every $i$, then $\rho(x)\leq\alpha$ by Proposition~\ref{prop:names-from-families}(2).
 
@@ -357,10 +358,10 @@ Theorem~\ref{thm:boolean-equality-laws}(3).
 \subsection{Canonical names}\label{sec:canonical-names}
 
 \begin{definition}[Canonical name]\label{def:canonical-name}
-\uses{def:boolean-valued-name, thm:membership-induction, def:von-neumann-hierarchy}
-\source{\cite[Definition~14.20, pp.~211--212]{Jech2003}}
+\uses{def:boolean-valued-name, thm:membership-induction, thm:transfinite-induction, def:von-neumann-hierarchy}
+\source{\cite[Definition~14.20, pp.~211--212]{Jech2003}; \cite[Section~1, p.~3]{HamkinsSeabold2012}}
 The \emph{canonical name} $\check{x}$ of a set $x$ is defined by recursion on the rank of $x$: it is the $B$-name with the domain
-$\{\check{y}:y\in x\}$ and all weights equal to $1$.
+$\{\check{y}:y\in x\}$ and all weights equal to $1$. It is also called the \emph{check name} of $x$.
 \end{definition}
 
 \begin{theorem}[Values at canonical names]\label{thm:canonical-names}
@@ -379,7 +380,7 @@ Let $x$ and $y$ be sets, and let $\tau$ be a $B$-name.
 
 \begin{proof}
 \uses{def:canonical-name, prop:boolean-values-rules, thm:boolean-equality-laws, prop:names-induction, thm:membership-induction,
-  def:von-neumann-hierarchy}
+  def:von-neumann-hierarchy, prop:implication-rules}
 (1) follows from the definitions, because the weights are $1$ and $(1\Rightarrow b)=b$.
 
 (2) First it is shown by induction on $x$ (Theorem~\ref{thm:membership-induction}(1)) that $\lVert\check{x}=\check{y}\rVert=0$ for every set
@@ -395,13 +396,19 @@ membership and inclusion follow from it by (1).
 Definition~\ref{def:von-neumann-hierarchy}.
 \end{proof}
 
-If $0\neq1$ in $B$, then $x\mapsto\check{x}$ is an injective map from the class $V$ of all sets to $V^B$, and the sets with their
-membership relation can be found again in $V^B$. The other names stand for new objects, whose properties depend on $B$.
+The map $x\mapsto\check{x}$ from the class $V$ of all sets to $V^B$ is injective. If $0\neq1$ in $B$, then equality and membership of sets can be
+read off from the values at their canonical names. The other names stand for new objects, whose properties depend on $B$.
+
+The canonical names also show that the supremum in Corollary~\ref{cor:witness-membership} need not be attained if $B$ is only a frame. Let $B$ be the
+interval $[0,1]$ of real numbers, in which the meet of two elements is the smaller one, and let $z$ be the name with the domain $\{\check{n}:n\in\mathbb{N}\}$ and
+$z(\check{n})=n/(n+1)$. The supremum of the weights is $1$. For every name $y$, $\lVert y=\check{n}\rVert\wedge\lVert y=\check{m}\rVert=0$ for all $n\neq m$ by
+Theorem~\ref{thm:canonical-names}(3), so
+$\lVert y=\check{n}\rVert\neq0$ for at most one $n$, and $\lVert y\in z\rVert<1$.
 
 \subsection{Images of names}\label{sec:images-names}
 
 \begin{definition}[Image of a name]\label{def:image-name}
-\uses{def:name-from-family, def:lattice, prop:names-induction}
+\uses{def:name-from-family, def:lattice, def:heyting-homomorphism, prop:names-induction, thm:transfinite-induction}
 \source{\cite[(14.36), p.~221]{Jech2003}}
 Let $B$ and $C$ be complete Boolean algebras. A homomorphism $f\colon B\to C$ of Boolean algebras is \emph{complete} if
 $f(\bigvee S)=\bigvee f(S)$ for every $S\subseteq B$; as $f$ preserves complements, it then also preserves all infima. The
@@ -466,14 +473,17 @@ The definitions and the numbering of the ranks on this page follow Jech \cite[pp
 in which an element can have several weights. Hamkins and Seabold do so, and they state the mixing lemma for the coefficients in an antichain
 \cite[pp.~2--3]{HamkinsSeabold2012}. The form of the mixing lemma for compatible coefficients is the one of the
 formalisation in Tau Ceti. For forcing notions that need not be Boolean algebras the maximum principle is Theorem~IV.7.1
-in the book by Kunen \cite{Kunen2011}. Han and van Doorn formalised Boolean-valued models in Lean and used them for a formal proof that the continuum hypothesis cannot be proved from
+in the book by Kunen, who calls it the maximal principle \cite{Kunen2011}. Jech, and Hamkins and Seabold, express it by saying that $V^B$ is full
+\cite[Lemma~14.19, p.~211]{Jech2003}, \cite[Section~1, Lemma~2, p.~3]{HamkinsSeabold2012}. Han and van Doorn formalised Boolean-valued models in Lean and used them for a formal proof that the continuum hypothesis cannot be proved from
 the axioms of set theory \cite{HanVanDoorn2019}.
 
 % formalisation-note
 
-The propositions, the theorems, and the corollary on this page are formalised in Tau Ceti by the Tau Ceti contributors, in the file
+Apart from the exceptions named below, the propositions, the theorems, and the corollary on this page are formalised in Tau Ceti by the Tau Ceti contributors, in the file
 \texttt{BName.lean} of the folder \texttt{TauCeti/SetTheory/Forcing} and in the files \texttt{Mixing.lean}, \texttt{Check.lean}, \texttt{Map.lean}, and
 \texttt{Separated.lean} of its subfolder \texttt{BName}. A name is there a well-founded tree whose branches carry weights in $B$, as the
 pre-sets of Definition~\ref{def:pre-set} are trees without weights, so an element can occur several times with different weights. Most of the results are proved there for a frame in place of a
-complete Boolean algebra. The rank of a name is defined there by the formula in Proposition~\ref{prop:names-induction}(2), and the
-sets $V^B_\alpha$ do not occur.
+complete Boolean algebra. The rank of a name is defined there by the formula in Proposition~\ref{prop:names-induction}(2). The following
+parts are not stated there: the statements on the sets $V^B_\alpha$, those on the values of inclusions in Theorem~\ref{thm:boolean-equality-laws}(4),
+Proposition~\ref{prop:names-from-families}(1), Theorem~\ref{thm:canonical-names}, and Theorem~\ref{thm:image-names}, those on the ranks of mixtures and of canonical names, and the
+first formula of Corollary~\ref{cor:witness-membership}.

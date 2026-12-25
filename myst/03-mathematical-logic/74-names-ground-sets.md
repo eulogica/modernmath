@@ -12,8 +12,8 @@ of pairwise disjoint elements of $B$ are small, for example countable, then $\ta
 possible values. This fact is the reason why forcing with a ccc forcing notion preserves cardinals.
 If $B$ satisfies a distributive law, then a short family of such names is equal, on each part of a
 decomposition of $1$, to a family of canonical names; so there are no new short sequences of
-elements of $x$, and no new subsets of small sets. This property is even equivalent to the
-distributive law.
+elements of $x$, and no new subsets of small sets. The property of the sequences is even equivalent
+to the distributive law.
 
 This page contains:
 
@@ -113,9 +113,10 @@ bijection from $Y_i$ to a set of pairwise disjoint nonzero elements of $B$. This
 $|Y_i|$ in (1), and $|Y_i|\leq\mu$ in (2).
 
 In (1) let $\kappa$ be regular and $|I|<\kappa$. If $|Y|\geq\kappa$, then $Y$ has a subset of
-cardinality $\kappa$, and this is the union of its intersections with the sets $Y_i$, which
-contradicts {prf:ref}`prop-small-unions`. In (2) the claim follows from
-{prf:ref}`thm-cardinal-absorption`(3). The last statement is the case $\mu=\aleph_0$ of (2).
+cardinality $\kappa$ ({prf:ref}`prop-cardinality-basic`(4)), and this is the union of its
+intersections with the sets $Y_i$, which contradicts {prf:ref}`prop-small-unions`. In (2) the claim
+follows from {prf:ref}`thm-cardinal-absorption`(3). The last statement is the case $\mu=\aleph_0$ of
+(2).
 :::
 
 :::{prf:corollary} Possible values for a forcing notion
@@ -168,8 +169,8 @@ $\prod_{i\in I}S_i$ arises in this way. So (2) follows from the distributive law
 
 Assume (2). Let $|I|<\kappa$, and let $(S_i)_{i\in I}$ be a family of subsets of $B$. The element
 $\bigvee_{f}\bigwedge_{i}f(i)$, with $f$ in $\prod_{i\in I}S_i$, is at most $\bigwedge_i\bigvee S_i$
-in every complete lattice. For the converse, choose a well-ordering of $S_i$ for every $i\in I$, and
-let
+by {prf:ref}`prop-distributive-law-basic`(1). For the converse, choose a well-ordering of $S_i$ for
+every $i\in I$ ({prf:ref}`thm-well-ordering`), and let
 $$
 c_{i,s}=s\wedge\neg\bigvee\{t\in S_i:t<_is\}\qquad(s\in S_i),
 $$
@@ -184,8 +185,9 @@ coefficients $c_{i,s}$, let $b_i=\bigvee S_i$, and let $b=\bigwedge_{i\in I}b_i$
 $b_i\wedge\lVert\tau_i=\check{s}\rVert=c_{i,s}\leq s$. So $b$ is at most the left-hand side of the
 equation in (2), for $x_i=S_i$, and by (2) and the distributive law for one supremum
 $$
-b=\bigvee_{f\in\prod_{i\in I}S_i}\Bigl(b\wedge\bigwedge_{i\in I}\lVert\tau_i=f(i)\check{\ }\rVert\Bigr)\leq\bigvee_{f\in\prod_{i\in I}S_i}\ \bigwedge_{i\in I}f(i).\qedhere
+b=\bigvee_{f\in\prod_{i\in I}S_i}\Bigl(b\wedge\bigwedge_{i\in I}\lVert\tau_i=f(i)\check{\ }\rVert\Bigr)\leq\bigvee_{f\in\prod_{i\in I}S_i}\ \bigwedge_{i\in I}f(i).
 $$
+This proves (1).
 :::
 
 :::{prf:corollary} Conditions that decide a sequence
@@ -285,16 +287,24 @@ That a function in an extension by a ccc forcing notion has, in the ground model
 possible values at each argument is the main step in the proof that such forcing notions preserve
 cardinals. Jech, who calls the theorem on the preservation of cardinals one of the basic tools of
 forcing, shows it within the proof (Theorem 14.34, p. 220 of {cite}`Jech2003`), and Kunen states it
-as a lemma of its own, the approximation lemma (Lemma IV.3.5, p. 264 of {cite}`Kunen2011`).
-Vopěnka's paper of 1967 characterises in terms of families of elements of the Boolean algebra when
-two cardinals of the ground model have the same cardinality in the Boolean-valued model (Section 6,
-Theorem 1, p. 160 of {cite}`Vopenka1967`).
+as a lemma of its own, the approximation lemma (Lemma IV.3.5, p. 264 of {cite}`Kunen2011`). Jech's
+historical notes say that the relation between the chain condition and the preservation of cardinals
+is basically due to Cohen, and credit Solovay with the observation that a forcing notion in which
+all decreasing sequences of length at most $\lambda$ have lower bounds adds no new subsets of
+$\lambda$ (p. 264 of {cite}`Jech2003`). Vopěnka's paper of 1967 characterises in terms of families
+of elements of the Boolean algebra when two cardinals of the ground model have the same cardinality
+in the quotient of the Boolean-valued model by an ultrafilter (Section 6, Theorem 1, pp. 160–161 of
+{cite}`Vopenka1967`).
 
 That a distributive forcing notion adds no new functions on small sets, and that this property is
 equivalent to a distributive law of the Boolean algebra, is in Jech's book (Theorems 15.6 and 15.38
 of {cite}`Jech2003`); the origin of the distributive laws is treated in the History of Page
-{prf:ref}`sec-forcing-equivalence`. Hamkins and Seabold compare names that are equal to some
-canonical name with the value $1$, but not to a particular one, with superpositions of sets (p. 5 of
+{prf:ref}`sec-forcing-equivalence`. The property of the subsets in {prf:ref}`thm-no-new-subsets` is
+weaker in general than the distributive law. Under the continuum hypothesis, Namba forcing adds no
+new function from $\mathbb{N}$ to $\{0,1\}$, but it adds a new function from $\mathbb{N}$ to
+$\omega_2$, whose values are cofinal in $\omega_2$ (Theorem 28.10 and its proof, pp. 561–563 of
+{cite}`Jech2003`). Hamkins and Seabold compare names that are equal to some canonical name with the
+value $1$, but not to a particular one, with superpositions of sets (p. 5 of
 {cite}`HamkinsSeabold2012`). The equation in {prf:ref}`thm-distributive-law-names` and its proof
 without generic filters follow the formalisation in Tau Ceti. The name in
 {prf:ref}`ex-new-subset-integers` describes a new subset of $\mathbb{N}$ of the kind that Cohen
@@ -302,8 +312,11 @@ used, many at once, to show that the continuum hypothesis cannot be proved {cite
 
 % formalisation-note
 
-The propositions, the theorems, and the corollaries on this page are formalised in Tau Ceti by the
-Tau Ceti contributors, in the files `GroundValue.lean` and `Distributive.lean` of the folder
-`TauCeti/SetTheory/Forcing/BName`. The possible values below an element are there the members of a
-pre-set with the properties in {prf:ref}`prop-possible-values`, and they have no name of their own.
-{prf:ref}`ex-new-subset-integers` is not formalised.
+Apart from the exceptions named below, the propositions, the theorems, and the corollaries on this
+page are formalised in Tau Ceti by the Tau Ceti contributors, in the files `GroundValue.lean` and
+`Distributive.lean` of the folder `TauCeti/SetTheory/Forcing/BName`. The possible values below an
+element are there the members of a pre-set with the properties in {prf:ref}`prop-possible-values`,
+and they have no name of their own. One implication of {prf:ref}`prop-possible-values`(3), for a set
+$Z$ that contains the possible values, and the last statement of
+{prf:ref}`prop-mixtures-canonical-names` are not stated there. {prf:ref}`ex-new-subset-integers` is
+not formalised.
