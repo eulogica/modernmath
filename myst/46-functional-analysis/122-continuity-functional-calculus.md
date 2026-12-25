@@ -116,7 +116,7 @@ The function $f$ is continuous by the theorem on dominated convergence. The map 
 $C(\sigma(a))$. By {prf:ref}`thm-riesz-representation` there is a complex Borel measure $\nu$ on $\sigma(a)$ with
 $\varphi(g(a))=\int g\,d\nu$ for all $g\in C(\sigma(a))$. The function $F$ is measurable on $X\times\sigma(a)$, because it is measurable
 in $x$, continuous in $\lambda$, and $\sigma(a)$ is a separable metric space. It vanishes outside $\{h>0\}\times\sigma(a)$, and $\mu$ is
-$\sigma$-finite on $\{h>0\}$. So we can apply the theorem of Fubini to $\mu$ and $\nu$, and
+$\sigma$-finite on $\{h>0\}$. So we can apply Fubini's theorem to $\mu$ and $\nu$, and
 
 $$
 \varphi(f(a))=\int f\,d\nu=\int_X\int F(x,\lambda)\,d\nu(\lambda)\,d\mu(x)=\int_X\varphi(F_x(a))\,d\mu(x).
