@@ -180,7 +180,7 @@ class Names:
             said = m.group(0).replace("\u200b", "")
             own = re.match(r"(?:'s?|’s?)(?=\W)", rest)
             after = rest[own.end():] if own else rest
-            nxt = re.match(r"\s*(?:\([^()]{0,40}\)\s*)?([A-Za-z]+|·|--?-?\w+)?", after).group(1)
+            nxt = re.match(r"\s*(?:\([^()]{0,40}\)\s*)?([A-Za-z]+|·|(?:--?-?|–)\w+)?", after).group(1)
             alone = nxt is None
             low = (nxt or "").lower()
             single = re.split(r"\W+", said)[-1]
