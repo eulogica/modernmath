@@ -1,12 +1,14 @@
 ---
-description: "Complex analysis and Riemann surfaces, including conformal equivalence and the classification of Riemann surfaces by Borel reducibility."
+description: "Complex analysis and Riemann surfaces: holomorphic functions, Cauchy's integral formula, the maximum modulus principle, and the classification of Riemann surfaces by Borel reducibility."
 ---
 
 (sec-about-complex-variable)=
 # Functions of a complex variable
 
 This area of [ModernMath](#sec-modernmath) is the area 30-XX of MSC2020, the
-Mathematics Subject Classification. Its page treats the classification of
+Mathematics Subject Classification. Its pages treat the theory
+of holomorphic functions, from the complex derivative and Cauchy's integral
+formula to the maximum modulus principle and its extensions, and the classification of
 Riemann surfaces up to conformal equivalence, measured by Borel reducibility.
 Permanent tags assigned in this area begin with I; items that already had a tag
 keep it.
@@ -14,11 +16,31 @@ keep it.
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/30-XX/) shows the area
-with its sub-areas and subjects. *30Fxx Riemann surfaces* treats the
+with its sub-areas and subjects.
+*30Axx General properties of functions of one complex variable* treats holomorphic
+functions, the Cauchy–Riemann equations, and power series
+([](#sec-holomorphic-functions)). *30Cxx Geometric function theory* treats the
+identity theorem, the maximum modulus principle, and the open mapping theorem
+([](#sec-maximum-modulus-principle)), and the maximum principle for unbounded
+regions, with the three lines theorem ([](#sec-phragmen-lindelof-principle)).
+*30Dxx Entire and meromorphic functions of one complex variable, and related topics*
+treats Liouville's theorem, the fundamental theorem of algebra, removable singularities, and
+limits of holomorphic functions ([](#sec-liouville-theorem)). *30Exx Miscellaneous
+topics of analysis in the complex plane* treats path integrals, Cauchy's integral theorem and
+integral formula, and the Taylor series of a holomorphic function
+([](#sec-cauchy-integral-formula)). *30Fxx Riemann surfaces* treats the
 [classification of Riemann surfaces](#sec-riemann-surfaces-classification),
 whose main result is that conformal equivalence of Riemann
 surfaces is Borel bireducible with the universal countable Borel equivalence
 relation.
+
+The pages on holomorphic functions rest on the basic theory of Banach spaces and of the
+integral with values in them ([](#sec-hahn-banach) and [](#sec-bochner-integral)). The
+order in which they should be read is [](#sec-holomorphic-functions),
+[](#sec-cauchy-integral-formula), [](#sec-liouville-theorem),
+[](#sec-maximum-modulus-principle), [](#sec-phragmen-lindelof-principle). They are
+used in the spectral theory of the area
+[Functional analysis](#sec-about-functional-analysis), for instance on [](#sec-banach-algebras).
 
 [](#sec-riemann-surfaces-classification) rests on the
 [countable Borel equivalence relations](#sec-countable-borel) and the
@@ -30,7 +52,10 @@ the [classification of finitely generated groups](#sec-fg-groups-classification)
 in the area [Group theory and generalizations](#sec-about-group-theory) meet the same
 benchmarks.
 
-**Conventions.** A Riemann surface is a connected complex manifold of
+**Conventions.** On the pages on holomorphic functions $U$ is an open subset of
+$\mathbb{C}$, and the functions have values in a complex Banach space $E$. The main case is
+$E=\mathbb{C}$. The open and the closed disc with centre $c$ and radius $R$ are $B(c,R)$ and
+$\overline B(c,R)$. A Riemann surface is a connected complex manifold of
 dimension one, and Riemann surfaces are compared up to conformal equivalence,
 that is, biholomorphic bijection. A complex domain is a connected open subset of
 $\mathbb{C}$; $\mathbb{H}$ is the upper half-plane and $\mathbb{D}$ the open unit
@@ -44,6 +69,15 @@ disc.
 ```
 
 % history
+
+Cauchy's textbook of 1821 contains the
+criterion for the convergence of a power series (Chapter IX, §2, Theorem 1 of {cite}`Cauchy1821`), and
+Whittaker and Watson trace the integral theorem to a memoir of 1825 and attribute the equations
+between the partial derivatives to Riemann (Sections 5.12 and 5.2 of
+{cite}`WhittakerWatson1920`). In
+1900 Goursat explained that the integral theorem needs only the existence of the derivative
+{cite:p}`Goursat1900`. Phragmén and Lindelöf extended the maximum principle to unbounded regions in
+1908 {cite:p}`PhragmenLindelof1908`.
 
 Riemann surfaces are named after Riemann, whose paper of 1857 on Abelian functions rests on them
 {cite:p}`Riemann1857`. The basic theorem on them is the uniformisation theorem: a simply

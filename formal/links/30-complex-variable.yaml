@@ -1,0 +1,423 @@
+# Formalisations of statements of the area Functions of a complex variable (30-XX)
+# (see formal/README.md).
+
+def:holomorphic-function:
+  - decl: [HasDerivAt, DifferentiableOn]
+    match: definition
+    note: >-
+      Over the field ℂ. HasDerivAt f a z says that f has the complex derivative a at z, and a
+      holomorphic function on an open set U is a function on the whole of ℂ with
+      DifferentiableOn ℂ f U. Its values outside U play no role. The derivative deriv f z is 0 if f
+      is not differentiable at z.
+    checked: 2026-12-25
+
+prop:holomorphic-rules:
+  - decl: [HasDerivAt.continuousAt, HasDerivAt.add, HasDerivAt.const_smul, HasDerivAt.smul, HasDerivAt.inv, HasDerivAt.scomp, HasDerivAt.scomp_hasDerivWithinAt, HasFDerivAt.comp_hasDerivAt, hasDerivAt_pow, Polynomial.differentiable]
+    match: general
+    note: >-
+      Over any nontrivially normed field. The declarations are the rules in the order of the items.
+      In the chain rule the inner function may be defined on ℝ with values in ℂ; its version within
+      a set covers the end points of an interval. In item (4) the bounded linear map is its own
+      derivative. The derivative of a quotient of polynomials follows from the rules.
+    checked: 2026-12-25
+
+thm:cauchy-riemann:
+  - decl: [differentiableAt_complex_iff_differentiableAt_real, HasDerivAt.complexToReal_fderiv']
+    match: same
+    note: >-
+      For functions with values in a complex normed space. The partial derivatives are the values of
+      the real derivative at 1 and at i. The pair of equations for the real and the imaginary part of
+      a complex-valued function is not stated separately.
+    checked: 2026-12-25
+
+prop:conformal-holomorphic:
+  - decl: conformalAt_iff_differentiableAt_or_differentiableAt_comp_conj
+    match: same
+    note: >-
+      The second case is stated for the function f(z̄) at the point z̄ instead of the conjugate of f at
+      z; the conjugate of f is differentiable at z if and only if f(z̄) is differentiable at z̄. That
+      the derivative is not zero is stated for the real derivative.
+    checked: 2026-12-25
+
+prop:zero-derivative-constant:
+  - decl: IsOpen.is_const_of_deriv_eq_zero
+    match: general
+    note: >-
+      For an open connected set in ℝ or ℂ, and values in a normed space over the same field.
+    checked: 2026-12-25
+
+def:radius-of-convergence:
+  - decl: FormalMultilinearSeries.radius
+    match: definition
+    note: >-
+      The same supremum, for formal multilinear series p between normed spaces. Here p is the series
+      whose nth term is the multilinear map (h₁, …, hₙ) ↦ h₁⋯hₙaₙ, which has the norm ‖aₙ‖.
+    checked: 2026-12-25
+
+thm:cauchy-hadamard:
+  - decl: [FormalMultilinearSeries.summable_norm_mul_pow, HasFPowerSeriesOnBall.tendstoUniformlyOn, FormalMultilinearSeries.le_radius_of_bound, FormalMultilinearSeries.radius_inv_eq_limsup]
+    match: general
+    note: >-
+      For formal multilinear series between normed spaces, as in the link of
+      Definition~\ref{def:radius-of-convergence}. The first two declarations are item (1). Item (2)
+      is the third declaration in the contrapositive form: if the numbers ‖aₙ‖rⁿ are bounded, then r is
+      at most the radius. The last one is item (3).
+    checked: 2026-12-25
+
+thm:power-series-derivative:
+  - decl: [HasFPowerSeriesOnBall.differentiableOn, HasFPowerSeriesOnBall.fderiv, FormalMultilinearSeries.radius_le_radius_derivSeries, HasFPowerSeriesOnBall.factorial_smul, HasFPowerSeriesAt.eq_formalMultilinearSeries]
+    match: partial
+    note: >-
+      The function is differentiable, its derivative is the sum of the derived series, the
+      coefficients are determined by the derivatives, and two series with the same sum near the
+      centre are equal. The derived series is a series of linear maps. Its radius is shown to be at
+      least that of the given series; that they are equal is not part of the declarations.
+    checked: 2026-12-25
+
+def:complex-analytic-function:
+  - decl: [AnalyticAt, AnalyticOnNhd]
+    match: definition
+    note: >-
+      Over the field ℂ. AnalyticOnNhd ℂ f U says that f is the sum of a power series on a disc around
+      every point of U.
+    checked: 2026-12-25
+
+prop:complex-exponential:
+  - decl: [Complex.hasDerivAt_exp, Complex.exp_add, Complex.exp_eq_exp_re_mul_sin_add_cos, Complex.norm_exp, Complex.exp_eq_exp_iff_exists_int, Complex.range_exp]
+    match: same
+    note: >-
+      Complex.exp is defined as the limit of the partial sums of the series, which form a Cauchy
+      sequence.
+    checked: 2026-12-25
+
+def:path-integral:
+  - decl: circleIntegral
+    match: definition
+    note: >-
+      The integral over a circle, by the same formula. It is defined for every function f and every
+      real R. It is a Bochner integral, so it has the value 0 if the integrand is not integrable. For
+      continuous functions it is the integral of the definition.
+    checked: 2026-12-25
+  - decl: curveIntegral
+    match: related
+    note: >-
+      The integral of a differential form ω along a path γ that is defined on the interval from 0 to 1.
+      For ω(z)(h) = h f(z) it is the integral of the definition.
+    checked: 2026-12-25
+
+prop:path-integral-properties:
+  - decl: [circleIntegral.norm_integral_le_of_norm_le_const, TendstoUniformlyOn.tendsto_circleIntegral_of_continuousOn, circleIntegral.integral_eq_zero_of_hasDerivWithinAt]
+    match: partial
+    note: >-
+      The three items for integrals over circles. In the third declaration the function needs a
+      derivative only along the circle.
+    checked: 2026-12-25
+
+prop:circle-integral-powers:
+  - decl: [circleIntegral.integral_sub_zpow_of_ne, circleIntegral.integral_sub_inv_of_mem_ball]
+    match: same
+    note: >-
+      The first declaration allows any point z of the plane. If z lies on the circle and the
+      integrand is not integrable, then the integral has the value 0 by convention.
+    checked: 2026-12-25
+
+thm:cauchy-goursat-rectangle:
+  - decl: Complex.integral_boundary_rect_eq_zero_of_differentiable_on_off_countable
+    match: general
+    note: >-
+      The function may fail to be differentiable at countably many points of the interior.
+    checked: 2026-12-25
+
+thm:cauchy-annulus:
+  - decl: Complex.circleIntegral_eq_of_differentiable_on_annulus_off_countable
+    match: general
+    note: >-
+      The function may fail to be differentiable at countably many points of the annulus.
+    checked: 2026-12-25
+
+thm:cauchy-disc:
+  - decl: [Complex.circleIntegral_eq_zero_of_differentiable_on_off_countable, DiffContOnCl.circleIntegral_eq_zero]
+    match: general
+    note: >-
+      The function may fail to be differentiable at countably many points of the open disc. The
+      second declaration is the case without exceptional points.
+    checked: 2026-12-25
+
+thm:cauchy-integral-formula:
+  - decl: [Complex.two_pi_I_inv_smul_circleIntegral_sub_inv_smul_of_differentiable_on_off_countable, DiffContOnCl.circleIntegral_sub_inv_smul]
+    match: general
+    note: >-
+      The function may fail to be differentiable at countably many points of the open disc. The
+      second declaration is the case without exceptional points, without the factor 1/(2πi).
+    checked: 2026-12-25
+
+cor:holomorphic-mean-value:
+  - decl: circleAverage_of_differentiable_on_off_countable
+    match: general
+    note: >-
+      The function may fail to be differentiable at countably many points of the open disc. The mean
+      value over the circle is circleAverage f c R.
+    checked: 2026-12-25
+
+prop:cauchy-type-integral:
+  - decl: [hasFPowerSeriesOn_cauchy_integral, Complex.hasDerivAt_circleIntegral_sub_zpow_smul]
+    match: partial
+    note: >-
+      For integrable functions on the circle. The first declaration is the power series with the
+      centre z₀ = c. The second one gives the first derivative of the integral of (w − z)ⁿ g(w) at every
+      point z that is not on the circle, for every integer n, and hence the formula for all
+      derivatives.
+    checked: 2026-12-25
+
+thm:holomorphic-analytic:
+  - decl: [DifferentiableOn.deriv, Complex.analyticOnNhd_iff_differentiableOn, Complex.hasSum_taylorSeries_on_ball, Complex.hasSum_taylorSeries_of_entire]
+    match: same
+    note: >-
+      The last declaration is item (2) for the whole plane.
+    checked: 2026-12-25
+
+thm:cauchy-formula-derivatives:
+  - decl: Complex.circleIntegral_one_div_sub_pow_smul_of_differentiable_on_off_countable
+    match: general
+    note: >-
+      The function may fail to be differentiable at countably many points of the open disc.
+    checked: 2026-12-25
+
+thm:primitive-disc:
+  - decl: [Complex.IsConservativeOn.isExactOn_ball, DifferentiableOn.isExactOn_ball]
+    match: partial
+    note: >-
+      The existence of the primitives in items (1) and (2). IsConservativeOn says that the integrals
+      over the boundaries of rectangles are zero, and IsExactOn says that there is a primitive. The
+      integrals along closed paths are not part of the declarations.
+    checked: 2026-12-25
+
+thm:morera:
+  - decl: Complex.isConservativeOn_and_continuousOn_iff_isDifferentiableOn
+    match: same
+    note: >-
+      IsConservativeOn f U says that the integral of f over the boundary of every closed rectangle in
+      U is zero.
+    checked: 2026-12-25
+
+thm:cauchy-estimates:
+  - decl: Complex.norm_iteratedDeriv_le_of_forall_mem_sphere_norm_le
+    match: same
+    note: >-
+      DiffContOnCl ℂ f (ball c R) says that f is holomorphic on the open disc and continuous on its
+      closure.
+    checked: 2026-12-25
+
+thm:liouville:
+  - decl: Differentiable.exists_const_forall_eq_of_bounded
+    match: general
+    note: >-
+      For functions between arbitrary complex normed spaces; the completeness of the second one is
+      not needed.
+    checked: 2026-12-25
+
+cor:entire-limit-infinity:
+  - decl: Differentiable.eq_const_of_tendsto_cocompact
+    match: general
+    note: >-
+      For functions on a complex normed space that is not zero. The limit is taken along the
+      complements of compact sets, which is the limit for |z| → ∞ on the plane.
+    checked: 2026-12-25
+
+thm:entire-polynomial-growth:
+  - decl: Differentiable.isBigO_pow_iff_exists_eq_polynomial_eval
+    match: same
+    note: >-
+      The growth condition is written with the symbol O, for |z| → ∞.
+    checked: 2026-12-25
+
+thm:fundamental-theorem-algebra:
+  - decl: [Complex.exists_root, Complex.isAlgClosed]
+    match: same
+    note: >-
+      The first declaration is the existence of a zero. The second one says that ℂ is algebraically
+      closed, that is, that every polynomial is a product of linear factors.
+    checked: 2026-12-25
+
+cor:real-polynomial-factors:
+  - decl: Irreducible.degree_le_two
+    match: partial
+    note: >-
+      The first claim. The second one follows because every nonconstant polynomial is a product of
+      irreducible polynomials.
+    checked: 2026-12-25
+
+thm:removable-singularity:
+  - decl: [Complex.differentiableOn_compl_singleton_and_continuousAt_iff, Complex.differentiableOn_update_limUnder_of_isLittleO, Complex.differentiableOn_update_limUnder_of_bddAbove]
+    match: same
+    note: >-
+      The three declarations are the claim on continuous functions, the implication from (d) to (a),
+      and the one from (c) to (a). The function f is defined on all of ℂ, and condition (d) is written
+      as f(z) − f(c) = o(1/(z − c)). The holomorphic function is f with its value at c replaced by the
+      limit.
+    checked: 2026-12-25
+
+cor:difference-quotient-holomorphic:
+  - decl: Complex.differentiableOn_dslope
+    match: same
+    note: >-
+      dslope f c is the function g. The declaration also contains the converse: if g is holomorphic,
+      then so is f.
+    checked: 2026-12-25
+
+thm:weierstrass-convergence:
+  - decl: [TendstoLocallyUniformlyOn.differentiableOn, TendstoLocallyUniformlyOn.deriv]
+    match: general
+    note: >-
+      For convergence along any filter. The second declaration is the case k = 1, which gives the
+      other derivatives by induction.
+    checked: 2026-12-25
+
+cor:holomorphic-series:
+  - decl: [Complex.differentiableOn_tsum_of_summable_norm, Complex.hasSum_deriv_of_summable_norm]
+    match: partial
+    note: >-
+      For families over any index set. The sum is holomorphic, and the first derivative is the sum of
+      the first derivatives. The higher derivatives are not part of the declarations.
+    checked: 2026-12-25
+
+ex:zeta-half-plane:
+  - decl: [zeta_eq_tsum_one_div_nat_cpow, differentiableAt_riemannZeta]
+    match: related
+    note: >-
+      Mathlib defines the zeta function on the whole plane. The first declaration says that it is the
+      sum of the series for Re s > 1, and the second one that it is complex differentiable at every
+      s ≠ 1. The formula for the derivative is not part of them.
+    checked: 2026-12-25
+
+def:order-of-zero:
+  - decl: [analyticOrderAt, analyticOrderAt_eq_nat_iff_iteratedDeriv_eq_zero]
+    match: definition
+    note: >-
+      The order is defined there by the factorisation of
+      Proposition~\ref{prop:zero-factorisation}; it is ∞ if the function is zero near the point, and
+      it has the value 0 if the function is not analytic at the point. The second declaration is the
+      description by the derivatives.
+    checked: 2026-12-25
+
+prop:zero-factorisation:
+  - decl: [analyticOrderAt_eq_top, AnalyticAt.analyticOrderAt_eq_natCast, AnalyticAt.eventually_eq_zero_or_eventually_ne_zero]
+    match: partial
+    note: >-
+      The statements near the point c. That f is zero on every disc in U with centre c, and that g is
+      holomorphic on all of U and unique, is not part of the declarations.
+    checked: 2026-12-25
+
+thm:identity-theorem:
+  - decl: [AnalyticOnNhd.eqOn_of_preconnected_of_mem_closure, AnalyticOnNhd.eqOn_zero_of_preconnected_of_mem_closure, AnalyticOnNhd.eqOn_zero_of_preconnected_of_eventuallyEq_zero, analyticOrderAt_eq_top]
+    match: general
+    note: >-
+      For analytic functions on a connected set over any nontrivially normed field. That c is an
+      accumulation point of a set A is written as: c is in the closure of A ∖ {c}. The last two
+      declarations are the implication from (c) to (a).
+    checked: 2026-12-25
+
+cor:order-of-product:
+  - decl: [analyticOrderAt_smul, AnalyticOnNhd.eq_zero_or_eq_zero_of_smul_eq_zero]
+    match: general
+    note: >-
+      For analytic functions over any nontrivially normed field.
+    checked: 2026-12-25
+
+thm:maximum-modulus:
+  - decl: [Complex.norm_eventually_eq_of_isLocalMax, Complex.norm_eqOn_of_isPreconnected_of_isMaxOn, Complex.eventually_eq_of_isLocalMax_norm, Complex.eqOn_of_isPreconnected_of_isMaxOn_norm]
+    match: general
+    note: >-
+      For functions between arbitrary complex normed spaces; the completeness of the second one is
+      not needed. The last two declarations are item (3), for strictly convex spaces.
+    checked: 2026-12-25
+
+cor:maximum-modulus-boundary:
+  - decl: [Complex.exists_mem_frontier_isMaxOn_norm, Complex.eqOn_closure_of_eqOn_frontier]
+    match: general
+    note: >-
+      For bounded sets in a complex normed space, of finite dimension in the first declaration.
+    checked: 2026-12-25
+
+cor:minimum-modulus:
+  - decl: Complex.eventually_eq_or_eq_zero_of_isLocalMin_norm
+    match: general
+    note: >-
+      For complex-valued functions on an arbitrary complex normed space.
+    checked: 2026-12-25
+
+lem:image-of-disc:
+  - decl: DiffContOnCl.ball_subset_image_closedBall
+    match: same
+    note: >-
+      The values are taken there on the closed disc; they are not taken on the circle, where f has at
+      least the distance ε/2 from them. The declaration also assumes that f is not constant near the
+      centre, which follows from the other assumption by the identity theorem.
+    checked: 2026-12-25
+
+thm:open-mapping-holomorphic:
+  - decl: AnalyticOnNhd.is_constant_or_isOpen
+    match: general
+    note: >-
+      For complex-valued analytic functions on a connected set in a complex normed space.
+    checked: 2026-12-25
+
+cor:constant-real-part:
+  - decl: [AnalyticOnNhd.eq_const_of_re_eq_const, AnalyticOnNhd.eq_const_of_im_eq_const]
+    match: partial
+    note: >-
+      The cases of the real and the imaginary part. The case of a constant absolute value also follows
+      from Theorem~\ref{thm:maximum-modulus}.
+    checked: 2026-12-25
+
+thm:borel-caratheodory:
+  - decl: [Complex.borelCaratheodory_zero, Complex.borelCaratheodory]
+    match: same
+    checked: 2026-12-25
+
+thm:phragmen-lindelof-strip:
+  - decl: [PhragmenLindelof.vertical_strip, PhragmenLindelof.horizontal_strip]
+    match: general
+    note: >-
+      The growth condition is assumed only for large |Im z|. The second declaration is the version
+      for a horizontal strip.
+    checked: 2026-12-25
+
+thm:phragmen-lindelof-sector:
+  - decl: [PhragmenLindelof.quadrant_I, PhragmenLindelof.quadrant_II, PhragmenLindelof.quadrant_III, PhragmenLindelof.quadrant_IV]
+    match: partial
+    note: >-
+      The case of a right angle, α = 2, for the four quadrants. The growth condition is assumed only
+      for large |z|.
+    checked: 2026-12-25
+
+thm:phragmen-lindelof-half-plane:
+  - decl: PhragmenLindelof.right_half_plane_of_bounded_on_real
+    match: general
+    note: >-
+      The growth condition is assumed only for large |z|, and the bound on the positive half-line only
+      for large x.
+    checked: 2026-12-25
+
+thm:superexponential-decay-half-plane:
+  - decl: PhragmenLindelof.eq_zero_on_right_half_plane_of_superexponential_decay
+    match: general
+    note: >-
+      The growth condition is assumed only for large |z|. SuperpolynomialDecay atTop exp of the
+      function ‖f(x)‖ means that exp(x)ⁿ‖f(x)‖ → 0 for every natural number n.
+    checked: 2026-12-25
+
+thm:three-lines:
+  - decl: Complex.HadamardThreeLines.norm_le_interp_of_mem_verticalClosedStrip'
+    match: same
+    note: >-
+      The declaration includes the boundary of the strip, with 0⁰ = 1.
+    checked: 2026-12-25
+
+cor:three-lines-convexity:
+  - decl: Complex.HadamardThreeLines.norm_le_interpStrip_of_mem_verticalClosedStrip
+    match: partial
+    note: >-
+      The inequality for the lines on the boundary of the strip, with the suprema of ‖f‖ on them. That
+      the logarithm of the supremum is convex is not stated.
+    checked: 2026-12-25

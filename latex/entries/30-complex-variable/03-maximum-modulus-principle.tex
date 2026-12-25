@@ -1,6 +1,6 @@
-\section{The maximum modulus principle and the Schwarz lemma}\label{sec:maximum-modulus-principle}
+\section{The maximum modulus principle}\label{sec:maximum-modulus-principle}
 
-The maximum modulus principle says that the absolute value of a nonconstant holomorphic function on a connected open set has no maximum. On a bounded set the values inside are therefore controlled by the values on the boundary. Behind the principle stands the identity theorem, which says that the zeros of a holomorphic function that is not identically zero have no accumulation point in its domain. An application is the Schwarz lemma: a holomorphic map $f$ of the open unit disc to itself with $f(0)=0$ satisfies $|f(z)|\le|z|$. For instance, for $f(z)=z^2$ this is the inequality $|z|^2\le|z|$.
+The maximum modulus principle says that the absolute value of a nonconstant holomorphic function on a connected open set has no maximum. On a bounded set the values inside are therefore controlled by the values on the boundary. Behind the principle stands the identity theorem, which says that the zeros of a holomorphic function that is not identically zero have no accumulation point in its domain. For instance, the function $e^z$ on the closed unit disc satisfies $|e^z|=e^{\operatorname{Re}z}\le e$, and it has the absolute value $e$ only at the boundary point $z=1$. Consequences are the open mapping theorem and a bound for a holomorphic function by its real part.
 
 This page contains:
 \begin{itemize}
@@ -8,7 +8,7 @@ This page contains:
 \item the identity theorem (Theorem~\ref{thm:identity-theorem});
 \item the maximum modulus principle (Theorem~\ref{thm:maximum-modulus}), its form for bounded open sets (Corollary~\ref{cor:maximum-modulus-boundary}), and the minimum modulus principle (Corollary~\ref{cor:minimum-modulus});
 \item the open mapping theorem (Theorem~\ref{thm:open-mapping-holomorphic}), with an estimate of the image of a disc (Lemma~\ref{lem:image-of-disc}), and functions with constant real part (Corollary~\ref{cor:constant-real-part});
-\item the Schwarz lemma for discs (Theorem~\ref{thm:schwarz-lemma-disc}) and for the unit disc (Corollary~\ref{cor:schwarz-lemma}), and the Borel--Carath\'eodory theorem (Theorem~\ref{thm:borel-caratheodory}).
+\item the Borel--Carath\'eodory theorem (Theorem~\ref{thm:borel-caratheodory}).
 \end{itemize}
 
 \paragraph{Conventions.} The conventions of Page~\ref{sec:holomorphic-functions} are in force: $U$ is an open subset of $\mathbb{C}$, $E$ is a complex Banach space, of which $E=\mathbb{C}$ is the main case, and $B(c,R)$ and $\overline B(c,R)$ are the open and the closed disc. The space $E$ is \emph{strictly convex} if $\|x+y\|<2\|x\|$ for all $x\ne y$ in $E$ with $\|x\|=\|y\|$. The space $\mathbb{C}$ is strictly convex, because $|x+y|^2+|x-y|^2=2|x|^2+2|y|^2$, and the same is true for every Hilbert space. A holomorphic function has derivatives of all orders (Theorem~\ref{thm:holomorphic-analytic}), and we use this without further mention.
@@ -178,46 +178,13 @@ Let $U$ be connected, and let $f\colon U\to\mathbb{C}$ be holomorphic. If one of
 We can assume that $U$ is not empty. The set $f(U)$ is contained in a line or in a circle or in $\{0\}$, so it is not open. The claim follows from Theorem~\ref{thm:open-mapping-holomorphic}.
 \end{proof}
 
-\subsection{The Schwarz lemma}
+\subsection{The Borel--Carath\'eodory theorem}
 
-\begin{theorem}[Schwarz lemma for discs]\label{thm:schwarz-lemma-disc}
-\uses{def:holomorphic-function, def:order-of-zero}
-\origin{\cite[Exercise~3.5.1]{Lebl2026} (the case of maps between discs in $\mathbb{C}$)}
-Let $f\colon B(c,R)\to E$ be holomorphic, and let $M\ge0$ with $\|f(z)-f(c)\|\le M$ for all $z\in B(c,R)$.
-\begin{enumerate}
-\item We have $\|f(z)-f(c)\|\le\frac MR\,|z-c|$ for all $z\in B(c,R)$, and $\|f'(c)\|\le\frac MR$.
-\item If the order of $f-f(c)$ at $c$ is at least $m\ge1$, then $\|f(z)-f(c)\|\le M\bigl(\frac{|z-c|}R\bigr)^m$ for all $z\in B(c,R)$.
-\item Let $E=\mathbb{C}$, or more generally let $E$ be strictly convex. If $\|f'(c)\|=\frac MR$, or $\|f(z_0)-f(c)\|=\frac MR\,|z_0-c|$ for a point $z_0\ne c$ of the disc, then there is $a\in E$ with $\|a\|=\frac MR$ and $f(z)=f(c)+(z-c)a$ for all $z\in B(c,R)$.
-\end{enumerate}
-\end{theorem}
-
-\begin{proof}
-\uses{prop:zero-factorisation, cor:maximum-modulus-boundary, thm:maximum-modulus}
-Let the order of $f-f(c)$ at $c$ be at least $m\ge1$. There is a holomorphic function $g\colon B(c,R)\to E$ with $f(z)-f(c)=(z-c)^mg(z)$: if the order is $\infty$, then $f-f(c)=0$ and we take $g=0$, and if the order is $k$ with $m\le k<\infty$, then $f(z)-f(c)=(z-c)^kg_1(z)$ by Proposition~\ref{prop:zero-factorisation}(2), and we take $g(z)=(z-c)^{k-m}g_1(z)$. Let $|z-c|<r<R$. On the circle with centre $c$ and radius $r$ we have $\|g\|\le Mr^{-m}$. By Corollary~\ref{cor:maximum-modulus-boundary}(1) this holds on the whole disc $\overline B(c,r)$, so $\|g(z)\|\le Mr^{-m}$. For $r\to R$ we get $\|g(z)\|\le MR^{-m}$ for all $z\in B(c,R)$, and this is (2).
-
-The order of $f-f(c)$ at $c$ is at least $1$. For $m=1$ we have $g(c)=f'(c)$, and (1) follows.
-
-(3) Let $m=1$. The assumption says that $\|g(c)\|=\frac MR$ or $\|g(z_0)\|=\frac MR$. So $\|g\|$ has a maximum over the disc, and by Theorem~\ref{thm:maximum-modulus}(3) the function $g$ is a constant $a$.
-\end{proof}
-
-Strict convexity is needed in (3): for $\mathbb{C}^2$ with the norm $\max(|x|,|y|)$ the function $f(z)=(z,z^2)$ on the open unit disc satisfies the assumptions with $c=0$, $R=M=1$, and $\|f'(0)\|=1$.
-
-\begin{corollary}[Schwarz lemma]\label{cor:schwarz-lemma}
-\uses{def:holomorphic-function}
-\origin{\cite[Lemma~3.5.1]{Lebl2026}; \cite[Section~2, p.~2]{Boas2010}}
-Let $\mathbb{D}$ be the open unit disc, and let $f\colon\mathbb{D}\to\mathbb{D}$ be a holomorphic function with $f(0)=0$. Then $|f(z)|\le|z|$ for all $z\in\mathbb{D}$, and $|f'(0)|\le1$. If $|f'(0)|=1$, or $|f(z_0)|=|z_0|$ for some $z_0\ne0$ in $\mathbb{D}$, then there is $a\in\mathbb{C}$ with $|a|=1$ and $f(z)=az$ for all $z\in\mathbb{D}$.
-\end{corollary}
-
-\begin{proof}
-\uses{thm:schwarz-lemma-disc}
-This is Theorem~\ref{thm:schwarz-lemma-disc} for $E=\mathbb{C}$, $c=0$, and $R=M=1$.
-\end{proof}
-
-The next theorem is an application. It bounds a holomorphic function by an upper bound of its real part.
+The next theorem bounds a holomorphic function by an upper bound of its real part. The proof uses the Schwarz lemma for discs, which is another consequence of the maximum modulus principle.
 
 \begin{theorem}[Borel--Carath\'eodory theorem]\label{thm:borel-caratheodory}
 \uses{def:holomorphic-function}
-Let $M>0$, and let $f\colon B(0,R)\to\mathbb{C}$ be a holomorphic function with $\operatorname{Re}f(z)\le M$ for all $z\in B(0,R)$.
+Let $f\colon B(0,R)\to\mathbb{C}$ be holomorphic, and let $M>0$ with $\operatorname{Re}f(z)\le M$ for all $z\in B(0,R)$.
 \begin{enumerate}
 \item If $f(0)=0$, then $|f(z)|\le\dfrac{2M|z|}{R-|z|}$ for all $z\in B(0,R)$.
 \item In general $|f(z)|\le\dfrac{2M|z|}{R-|z|}+\dfrac{R+|z|}{R-|z|}\,|f(0)|$ for all $z\in B(0,R)$.
@@ -225,8 +192,8 @@ Let $M>0$, and let $f\colon B(0,R)\to\mathbb{C}$ be a holomorphic function with 
 \end{theorem}
 
 \begin{proof}
-\uses{thm:schwarz-lemma-disc, prop:holomorphic-rules}
-(1) Let $w=f(z)$. Since $\operatorname{Re}w\le M$, we have $|2M-w|^2-|w|^2=4M^2-4M\operatorname{Re}w\ge0$ and $2M-w\ne0$. So $h=\frac f{2M-f}$ is a holomorphic function on $B(0,R)$ with $|h|\le1$ and $h(0)=0$. By Theorem~\ref{thm:schwarz-lemma-disc}(1) $|h(z)|\le\frac{|z|}R<1$. From $f=\frac{2Mh}{1+h}$ we get
+\uses{cor:schwarz-lemma-discs, prop:holomorphic-rules}
+(1) Let $w=f(z)$. Since $\operatorname{Re}w\le M$, we have $|2M-w|^2-|w|^2=4M^2-4M\operatorname{Re}w\ge0$ and $2M-w\ne0$. So $h=\frac f{2M-f}$ is a holomorphic function on $B(0,R)$ with $|h|\le1$ and $h(0)=0$. By Corollary~\ref{cor:schwarz-lemma-discs}, applied to $h$ on $B(0,R)$ with $R_1=R$ and $R_2=1$, we have $|h(z)|\le\frac{|z|}R<1$. From $f=\frac{2Mh}{1+h}$ we get
 \[
 |f(z)|\le\frac{2M|h(z)|}{1-|h(z)|}\le\frac{2M|z|}{R-|z|}.
 \]
@@ -241,10 +208,8 @@ Let $M>0$, and let $f\colon B(0,R)\to\mathbb{C}$ be a holomorphic function with 
 
 The proofs of the identity theorem and of the maximum modulus principle follow the textbook of Lebl \cite{Lebl2026}, who treats complex-valued functions. He proves the open mapping theorem by counting zeros with an integral. Here it follows from the maximum modulus principle, as in Mathlib.
 
-Boas tells the history of the Schwarz lemma \cite[Section~2]{Boas2010}. Schwarz handled a special case in his lectures of 1869--70, and the notes appeared in print in his collected works in 1890. Poincar\'e proved a special case in 1884, in a paper on Fuchsian groups. Carath\'eodory rediscovered the lemma in 1905, and he gave it its name in a paper of 1912. The proof by the maximum principle for the function $f(z)/z$, which is used here, Carath\'eodory learned from Erhard Schmidt.
-
-The form of the Schwarz lemma for functions with values in a Banach space, with a zero of higher order and with the case of equality for strictly convex spaces, is the one of Mathlib. The proof of the Borel--Carath\'eodory theorem is also the one of Mathlib.
+The proof of the Borel--Carath\'eodory theorem is the one of Mathlib.
 
 % formalisation-note
 
-These results are formalised in Mathlib. The maximum modulus principle and the Schwarz lemma are in the files \texttt{Mathlib/Analysis/Complex/AbsMax.lean} and \texttt{Mathlib/Analysis/Complex/Schwarz.lean} by Yury Kudryashov, the open mapping theorem is in \texttt{Mathlib/Analysis/Complex/OpenMapping.lean} by Vincent Beffara, and the Borel--Carath\'eodory theorem is in \texttt{Mathlib/Analysis/Complex/BorelCaratheodory.lean} by Maksym Radziwill. The isolated zeros of analytic functions and the identity theorem are in the folder \texttt{Mathlib/Analysis/Analytic}, by Vincent Beffara, Stefan Kebekus, and S\'ebastien Gou\"ezel. The maximum modulus principle is proved there for functions on an arbitrary complex normed space, and a condition on a neighbourhood of a point is expressed by a filter.
+These results are formalised in Mathlib. The maximum modulus principle is in the file \texttt{Mathlib/Analysis/Complex/AbsMax.lean} by Yury Kudryashov, the open mapping theorem is in \texttt{Mathlib/Analysis/Complex/OpenMapping.lean} by Vincent Beffara, and the Borel--Carath\'eodory theorem is in \texttt{Mathlib/Analysis/Complex/BorelCaratheodory.lean} by Maksym Radziwill. The isolated zeros of analytic functions and the identity theorem are in the folder \texttt{Mathlib/Analysis/Analytic}, by Vincent Beffara, Stefan Kebekus, and S\'ebastien Gou\"ezel. The maximum modulus principle is proved there for functions on an arbitrary complex normed space, and a condition on a neighbourhood of a point is expressed by a filter.

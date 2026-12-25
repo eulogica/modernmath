@@ -28,7 +28,10 @@ The integral over the circle with centre $c$ and radius $R>0$ is the integral al
 \]
 The integral over the boundary of a closed rectangle $Q$ is the integral along the four sides, with $Q$ on the left:
 \[
-\int_{\partial Q}f(z)\,dz=\int_a^bf(x+ip)\,dx+i\int_p^qf(b+iy)\,dy-\int_a^bf(x+iq)\,dx-i\int_p^qf(a+iy)\,dy.
+\begin{aligned}
+\int_{\partial Q}f(z)\,dz={}&\int_a^bf(x+ip)\,dx+i\int_p^qf(b+iy)\,dy\\
+&-\int_a^bf(x+iq)\,dx-i\int_p^qf(a+iy)\,dy.
+\end{aligned}
 \]
 \end{definition}
 
@@ -45,9 +48,12 @@ Let $\gamma\colon[a,b]\to\mathbb{C}$ be a path with image $S$.
 
 \begin{proof}
 \uses{thm:bochner-integrability, prop:holomorphic-rules, cor:norming-functionals, prop:bochner-integral-properties}
-(1) By Theorem~\ref{thm:bochner-integrability}(2) the norm of the integral is at most $\int_a^b\|f(\gamma(t))\|\,|\gamma'(t)|\,dt$.
+(1) By Theorem~\ref{thm:bochner-integrability}(2)
+\[
+\Bigl\|\int_\gamma f(z)\,dz\Bigr\|\le\int_a^b\|f(\gamma(t))\|\,|\gamma'(t)|\,dt\le\ell(\gamma)\max_{z\in S}\|f(z)\|.
+\]
 
-(2) By (1) the norm of the difference of the integrals is at most $\ell(\gamma)\max_{z\in S}\|f_n(z)-f(z)\|$.
+(2) By (1) the norm of the difference of the integrals is at most $\ell(\gamma)\max_S\|f_n-f\|$.
 
 (3) Let $T\in E^*$. On each of the intervals $[t_{j-1},t_j]$ of Definition~\ref{def:path-integral} the function $t\mapsto T(F(\gamma(t)))$ has the continuous derivative $T(F'(\gamma(t)))\,\gamma'(t)$ by Proposition~\ref{prop:holomorphic-rules}(3) and~(4). By the fundamental theorem of calculus the integral of this derivative over $[t_{j-1},t_j]$ is $T(F(\gamma(t_j)))-T(F(\gamma(t_{j-1})))$. We add these equations. Since $T$ commutes with the integral (Proposition~\ref{prop:bochner-integral-properties}(1)), this gives $T\bigl(\int_\gamma F'(z)\,dz\bigr)=T\bigl(F(\gamma(b))-F(\gamma(a))\bigr)$ for all $T\in E^*$, and the claim follows from Corollary~\ref{cor:norming-functionals}.
 \end{proof}
@@ -116,7 +122,10 @@ Let $0<r<R$, and let $f\colon\{z\in\mathbb{C}:r\le|z-c|\le R\}\to E$ be a contin
 \uses{thm:cauchy-goursat-rectangle, prop:complex-exponential, prop:holomorphic-rules}
 We can assume that $c=0$. Let $Q$ be the closed rectangle of the points $x+iy$ with $\log r\le x\le\log R$ and $0\le y\le2\pi$, and let $g(w)=e^wf(e^w)$ for $w\in Q$. Since $|e^{x+iy}|=e^x$, the function $g$ is defined and continuous on $Q$, and $w\mapsto e^w$ maps the interior of $Q$ into the open annulus. This map is injective on the interior of $Q$ (Proposition~\ref{prop:complex-exponential}(4)). So $g$ is holomorphic on the interior of $Q$ without finitely many points, and $\int_{\partial Q}g(w)\,dw=0$ by Theorem~\ref{thm:cauchy-goursat-rectangle}. As $g(x+2\pi i)=g(x)$, the integrals along the lower and the upper side of $Q$ cancel. What is left is
 \[
-0=\int_0^{2\pi}f(Re^{iy})\,iRe^{iy}\,dy-\int_0^{2\pi}f(re^{iy})\,ire^{iy}\,dy=\oint_{|z|=R}f(z)\,dz-\oint_{|z|=r}f(z)\,dz.\qedhere
+\begin{aligned}
+0&=\int_0^{2\pi}f(Re^{iy})\,iRe^{iy}\,dy-\int_0^{2\pi}f(re^{iy})\,ire^{iy}\,dy\\
+&=\oint_{|z|=R}f(z)\,dz-\oint_{|z|=r}f(z)\,dz.
+\end{aligned}\qedhere
 \]
 \end{proof}
 
@@ -247,7 +256,10 @@ F(z)=\int_{a_0}^xf(s+ib_0)\,ds+i\int_{b_0}^yf(x+it)\,dt,
 \]
 where $\int_{a_0}^x=-\int_x^{a_0}$ for $x<a_0$. The points at which $f$ is evaluated are at most as far from $c$ as $z$, so they belong to $B$. Let $z\in B$, and let $h=h_1+ih_2$ be so small that $B(z,2|h|)\subseteq B$. The points $x+ib_0$, $x+h_1+ib_0$, $x+h_1+iy$, and $x+iy$ belong to $B$, and so does the rectangle with these corners, because $B$ is convex. The integral of $f$ over its boundary is $0$, also when the rectangle is degenerate:
 \[
-\int_x^{x+h_1}f(s+ib_0)\,ds+i\int_{b_0}^yf(x+h_1+it)\,dt=i\int_{b_0}^yf(x+it)\,dt+\int_x^{x+h_1}f(s+iy)\,ds.
+\begin{aligned}
+&\int_x^{x+h_1}f(s+ib_0)\,ds+i\int_{b_0}^yf(x+h_1+it)\,dt\\
+&\qquad=i\int_{b_0}^yf(x+it)\,dt+\int_x^{x+h_1}f(s+iy)\,ds.
+\end{aligned}
 \]
 We use this in the difference of $F(z+h)$ and $F(z)$ and get
 \[

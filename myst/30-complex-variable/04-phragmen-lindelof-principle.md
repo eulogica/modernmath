@@ -19,7 +19,7 @@ This page contains:
 Let $a<b$, let $S=\{z\in\mathbb{C}:a\le\operatorname{Re}z\le b\}$, and let $f\colon S\to E$ be a continuous function that is holomorphic on the interior of $S$. Assume that
 
 1. there is $C\ge0$ with $\|f(z)\|\le C$ for all $z$ with $\operatorname{Re}z=a$ or $\operatorname{Re}z=b$;
-1. there are constants $A,B,\kappa\ge0$ with $\kappa<\frac\pi{b-a}$ and $\|f(z)\|\le A\exp\bigl(Be^{\kappa|\operatorname{Im}z|}\bigr)$ for all $z\in S$.
+1. for all $z\in S$ we have $\|f(z)\|\le A\exp\bigl(Be^{\kappa|\operatorname{Im}z|}\bigr)$, where $A,B,\kappa\ge0$ are constants with $\kappa<\frac\pi{b-a}$.
 
 Then $\|f(z)\|\le C$ for all $z\in S$.
 :::
@@ -31,7 +31,7 @@ $$
 $$
 By {prf:ref}`prop-complex-exponential`(3) the real part of this number is
 $$
-\tfrac12\bigl(e^{-\lambda y}+e^{\lambda y}\bigr)\cos(\lambda(x-m))\ge\tfrac\delta2e^{\lambda|y|}\qquad\text{for }z\in S,\text{ where }\delta=\cos\bigl(\tfrac{\lambda(b-a)}2\bigr)>0,
+\tfrac12\bigl(e^{-\lambda y}+e^{\lambda y}\bigr)\cos(\lambda(x-m))\ge\tfrac\delta2e^{\lambda|y|}\quad\text{with }\delta=\cos\bigl(\tfrac{\lambda(b-a)}2\bigr)>0,
 $$
 because $\lambda|x-m|\le\frac{\lambda(b-a)}2<\frac\pi2$ for $z\in S$. For $\varepsilon>0$ let $g_\varepsilon(z)=\exp(-\varepsilon\cos(\lambda(z-m)))f(z)$. This function is continuous on $S$ and holomorphic on the interior, and
 $$
@@ -40,7 +40,7 @@ $$
 Since $\lambda>\kappa$, the right-hand side tends to $0$ as $|y|\to\infty$. Let $z\in S$ and $\eta>0$, and let $t>|\operatorname{Im}z|$ be so large that $\|g_\varepsilon\|\le\eta$ on the two sides $\operatorname{Im}z=\pm t$ of the rectangle $\{z\in S:|\operatorname{Im}z|\le t\}$. On the other two sides $\|g_\varepsilon\|\le\|f\|\le C$. By {prf:ref}`cor-maximum-modulus-boundary`(1) $\|g_\varepsilon(z)\|\le\max(C,\eta)$. As $\eta>0$ is arbitrary, $\|g_\varepsilon(z)\|\le C$. For $\varepsilon\to0$ we have $g_\varepsilon(z)\to f(z)$, and the claim follows.
 :::
 
-By (1) with $C=0$, a function that satisfies (2) and is $0$ on the boundary of the strip is $0$ on the strip. It is enough to assume (2) for $|\operatorname{Im}z|\ge t_0$, because $f$ is bounded on the rest of the strip. The theorem for a horizontal strip $a\le\operatorname{Im}z\le b$, with $|\operatorname{Re}z|$ in the growth condition, follows if one replaces $f(z)$ by $f(iz)$.
+In particular a function that satisfies (2) and is $0$ on the boundary of the strip is $0$ on the strip. It is enough to assume (2) for $|\operatorname{Im}z|\ge t_0$, because $f$ is bounded on the rest of the strip. The theorem for a horizontal strip $a\le\operatorname{Im}z\le b$, with $|\operatorname{Re}z|$ in the growth condition, follows if one replaces $f(z)$ by $f(iz)$.
 
 :::{prf:example} The growth condition is sharp
 :label: ex-phragmen-lindelof-sharp

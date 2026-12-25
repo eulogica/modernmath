@@ -41,7 +41,10 @@ exists in $E$, where $h$ runs through the nonzero complex numbers with $z+h\in U
 
 (2) The claim for $af+bg$ is clear. For the product we write
 \[
-\frac{\varphi(z+h)f(z+h)-\varphi(z)f(z)}h=\frac{\varphi(z+h)-\varphi(z)}h\,f(z+h)+\varphi(z)\,\frac{f(z+h)-f(z)}h
+\begin{aligned}
+&\frac{\varphi(z+h)f(z+h)-\varphi(z)f(z)}h\\
+&\qquad=\frac{\varphi(z+h)-\varphi(z)}h\,f(z+h)+\varphi(z)\,\frac{f(z+h)-f(z)}h
+\end{aligned}
 \]
 and use that $f$ is continuous at $z$. If $\varphi(z)\ne0$, then $\varphi$ is not zero near $z$ by (1), and
 \[
@@ -93,7 +96,7 @@ So for a holomorphic function $f=u+iv$ we have $f'=\partial_xu+i\,\partial_xv$, 
 \source{\cite[Exercises~2.1.2 and~2.1.3]{Lebl2026}}
 \begin{enumerate}
 \item The function $f(z)=\overline z$ is real differentiable at every point, but $\partial_xf=1$ and $\partial_yf=-i\ne i\,\partial_xf$. So it is not complex differentiable at any point.
-\item Let $f(z)=|z|^2=x^2+y^2$. Here $\partial_xf(z)=2x$ and $\partial_yf(z)=2y$ are real numbers, so $\partial_yf(z)=i\,\partial_xf(z)$ holds only if $x=y=0$. The function $f$ is complex differentiable at $0$ and at no other point, and there is no open set on which it is holomorphic.
+\item Let $f(z)=|z|^2=x^2+y^2$. Here $\partial_xf(z)=2x$ and $\partial_yf(z)=2y$ are real numbers, and the equation $\partial_yf(z)=i\,\partial_xf(z)$ holds only if $x=y=0$. The function $f$ is complex differentiable at $0$ and at no other point, and there is no open set on which it is holomorphic.
 \end{enumerate}
 \end{example}
 
@@ -176,7 +179,10 @@ We can assume that $c=0$. Let $R'$ be the radius of convergence of the derived s
 
 Let $|z|<r<R$, and let $0<|h|\le r-|z|$. By the binomial formula, and since $\binom nk\le\binom n2\binom{n-2}{k-2}$ for $2\le k\le n$,
 \[
-\bigl|(z+h)^n-z^n-nhz^{n-1}\bigr|\le\sum_{k=2}^n\binom nk|h|^k|z|^{n-k}\le\binom n2|h|^2(|z|+|h|)^{n-2}\le\binom n2|h|^2r^{n-2}
+\begin{aligned}
+\bigl|(z+h)^n-z^n-nhz^{n-1}\bigr|&\le\sum_{k=2}^n\binom nk|h|^k|z|^{n-k}\\
+&\le\binom n2|h|^2(|z|+|h|)^{n-2}\le\binom n2|h|^2r^{n-2}
+\end{aligned}
 \]
 for $n\ge2$. Therefore
 \[

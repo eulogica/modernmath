@@ -691,6 +691,101 @@
    "start": 416,
    "kind": "theorem"
   },
+  "AnalyticAt": {
+   "file": "Mathlib/Analysis/Analytic/Basic.lean",
+   "module": "Mathlib.Analysis.Analytic.Basic",
+   "line": 109,
+   "end": 110,
+   "start": 106,
+   "kind": "def"
+  },
+  "AnalyticAt.analyticOrderAt_eq_natCast": {
+   "file": "Mathlib/Analysis/Analytic/Order.lean",
+   "module": "Mathlib.Analysis.Analytic.Order",
+   "line": 92,
+   "end": 103,
+   "start": 90,
+   "kind": "lemma"
+  },
+  "AnalyticAt.eventually_eq_zero_or_eventually_ne_zero": {
+   "file": "Mathlib/Analysis/Analytic/IsolatedZeros.lean",
+   "module": "Mathlib.Analysis.Analytic.IsolatedZeros",
+   "line": 112,
+   "end": 117,
+   "start": 109,
+   "kind": "theorem"
+  },
+  "AnalyticOnNhd": {
+   "file": "Mathlib/Analysis/Analytic/Basic.lean",
+   "module": "Mathlib.Analysis.Analytic.Basic",
+   "line": 119,
+   "end": 120,
+   "start": 116,
+   "kind": "def"
+  },
+  "AnalyticOnNhd.eqOn_of_preconnected_of_mem_closure": {
+   "file": "Mathlib/Analysis/Analytic/IsolatedZeros.lean",
+   "module": "Mathlib.Analysis.Analytic.IsolatedZeros",
+   "line": 247,
+   "end": 250,
+   "start": 247,
+   "kind": "theorem"
+  },
+  "AnalyticOnNhd.eqOn_zero_of_preconnected_of_eventuallyEq_zero": {
+   "file": "Mathlib/Analysis/Analytic/Uniqueness.lean",
+   "module": "Mathlib.Analysis.Analytic.Uniqueness",
+   "line": 205,
+   "end": 218,
+   "start": 201,
+   "kind": "theorem"
+  },
+  "AnalyticOnNhd.eqOn_zero_of_preconnected_of_mem_closure": {
+   "file": "Mathlib/Analysis/Analytic/IsolatedZeros.lean",
+   "module": "Mathlib.Analysis.Analytic.IsolatedZeros",
+   "line": 224,
+   "end": 227,
+   "start": 224,
+   "kind": "theorem"
+  },
+  "AnalyticOnNhd.eq_const_of_im_eq_const": {
+   "file": "Mathlib/Analysis/Complex/OpenMapping.lean",
+   "module": "Mathlib.Analysis.Complex.OpenMapping",
+   "line": 214,
+   "end": 220,
+   "start": 210,
+   "kind": "theorem"
+  },
+  "AnalyticOnNhd.eq_const_of_re_eq_const": {
+   "file": "Mathlib/Analysis/Complex/OpenMapping.lean",
+   "module": "Mathlib.Analysis.Complex.OpenMapping",
+   "line": 189,
+   "end": 195,
+   "start": 185,
+   "kind": "theorem"
+  },
+  "AnalyticOnNhd.eq_zero_or_eq_zero_of_smul_eq_zero": {
+   "file": "Mathlib/Analysis/Analytic/IsolatedZeros.lean",
+   "module": "Mathlib.Analysis.Analytic.IsolatedZeros",
+   "line": 272,
+   "end": 292,
+   "start": 270,
+   "kind": "lemma"
+  },
+  "AnalyticOnNhd.is_constant_or_isOpen": {
+   "file": "Mathlib/Analysis/Complex/OpenMapping.lean",
+   "module": "Mathlib.Analysis.Complex.OpenMapping",
+   "line": 165,
+   "end": 174,
+   "start": 162,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q967972",
+     "Open mapping theorem (complex analysis)"
+    ]
+   ]
+  },
   "AntilipschitzWith": {
    "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
    "module": "Mathlib.Topology.MetricSpace.Antilipschitz",
@@ -6854,6 +6949,283 @@
    "start": 210,
    "kind": "theorem"
   },
+  "Complex.HadamardThreeLines.norm_le_interpStrip_of_mem_verticalClosedStrip": {
+   "file": "Mathlib/Analysis/Complex/Hadamard.lean",
+   "module": "Mathlib.Analysis.Complex.Hadamard",
+   "line": 592,
+   "end": 602,
+   "start": 585,
+   "kind": "lemma",
+   "lists": [
+    [
+     "1000",
+     "Q3527250",
+     "Hadamard three-lines theorem"
+    ]
+   ]
+  },
+  "Complex.HadamardThreeLines.norm_le_interp_of_mem_verticalClosedStrip'": {
+   "file": "Mathlib/Analysis/Complex/Hadamard.lean",
+   "module": "Mathlib.Analysis.Complex.Hadamard",
+   "line": 611,
+   "end": 621,
+   "start": 604,
+   "kind": "lemma"
+  },
+  "Complex.IsConservativeOn.isExactOn_ball": {
+   "file": "Mathlib/Analysis/Complex/HasPrimitives.lean",
+   "module": "Mathlib.Analysis.Complex.HasPrimitives",
+   "line": 276,
+   "end": 279,
+   "start": 274,
+   "kind": "theorem"
+  },
+  "Complex.affine_of_mapsTo_ball_of_exists_norm_dslope_eq_div'": {
+   "file": "Mathlib/Analysis/Complex/Schwarz.lean",
+   "module": "Mathlib.Analysis.Complex.Schwarz",
+   "line": 334,
+   "end": 340,
+   "start": 325,
+   "kind": "theorem"
+  },
+  "Complex.analyticOnNhd_iff_differentiableOn": {
+   "file": "Mathlib/Analysis/Complex/CauchyIntegral.lean",
+   "module": "Mathlib.Analysis.Complex.CauchyIntegral",
+   "line": 770,
+   "end": 772,
+   "start": 769,
+   "kind": "theorem"
+  },
+  "Complex.borelCaratheodory": {
+   "file": "Mathlib/Analysis/Complex/BorelCaratheodory.lean",
+   "module": "Mathlib.Analysis.Complex.BorelCaratheodory",
+   "line": 109,
+   "end": 121,
+   "start": 105,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q3229335",
+     "Borel–Carathéodory theorem"
+    ]
+   ]
+  },
+  "Complex.borelCaratheodory_zero": {
+   "file": "Mathlib/Analysis/Complex/BorelCaratheodory.lean",
+   "module": "Mathlib.Analysis.Complex.BorelCaratheodory",
+   "line": 86,
+   "end": 103,
+   "start": 82,
+   "kind": "theorem"
+  },
+  "Complex.circleIntegral_eq_of_differentiable_on_annulus_off_countable": {
+   "file": "Mathlib/Analysis/Complex/CauchyIntegral.lean",
+   "module": "Mathlib.Analysis.Complex.CauchyIntegral",
+   "line": 369,
+   "end": 381,
+   "start": 365,
+   "kind": "theorem"
+  },
+  "Complex.circleIntegral_eq_zero_of_differentiable_on_off_countable": {
+   "file": "Mathlib/Analysis/Complex/CauchyIntegral.lean",
+   "module": "Mathlib.Analysis.Complex.CauchyIntegral",
+   "line": 460,
+   "end": 473,
+   "start": 457,
+   "kind": "theorem"
+  },
+  "Complex.circleIntegral_one_div_sub_pow_smul_of_differentiable_on_off_countable": {
+   "file": "Mathlib/Analysis/Complex/CauchyIntegral.lean",
+   "module": "Mathlib.Analysis.Complex.CauchyIntegral",
+   "line": 967,
+   "end": 993,
+   "start": 964,
+   "kind": "lemma"
+  },
+  "Complex.differentiableOn_compl_singleton_and_continuousAt_iff": {
+   "file": "Mathlib/Analysis/Complex/RemovableSingularity.lean",
+   "module": "Mathlib.Analysis.Complex.RemovableSingularity",
+   "line": 47,
+   "end": 58,
+   "start": 47,
+   "kind": "theorem"
+  },
+  "Complex.differentiableOn_dslope": {
+   "file": "Mathlib/Analysis/Complex/RemovableSingularity.lean",
+   "module": "Mathlib.Analysis.Complex.RemovableSingularity",
+   "line": 60,
+   "end": 65,
+   "start": 60,
+   "kind": "theorem"
+  },
+  "Complex.differentiableOn_tsum_of_summable_norm": {
+   "file": "Mathlib/Analysis/Complex/LocallyUniformLimit.lean",
+   "module": "Mathlib.Analysis.Complex.LocallyUniformLimit",
+   "line": 174,
+   "end": 180,
+   "start": 172,
+   "kind": "theorem"
+  },
+  "Complex.differentiableOn_update_limUnder_of_bddAbove": {
+   "file": "Mathlib/Analysis/Complex/RemovableSingularity.lean",
+   "module": "Mathlib.Analysis.Complex.RemovableSingularity",
+   "line": 101,
+   "end": 107,
+   "start": 98,
+   "kind": "theorem"
+  },
+  "Complex.differentiableOn_update_limUnder_of_isLittleO": {
+   "file": "Mathlib/Analysis/Complex/RemovableSingularity.lean",
+   "module": "Mathlib.Analysis.Complex.RemovableSingularity",
+   "line": 70,
+   "end": 86,
+   "start": 67,
+   "kind": "theorem"
+  },
+  "Complex.dist_le_div_mul_dist_of_mapsTo_ball": {
+   "file": "Mathlib/Analysis/Complex/Schwarz.lean",
+   "module": "Mathlib.Analysis.Complex.Schwarz",
+   "line": 189,
+   "end": 195,
+   "start": 184,
+   "kind": "theorem"
+  },
+  "Complex.dist_le_mul_div_pow_of_mapsTo_ball_of_isLittleO": {
+   "file": "Mathlib/Analysis/Complex/Schwarz.lean",
+   "module": "Mathlib.Analysis.Complex.Schwarz",
+   "line": 145,
+   "end": 182,
+   "start": 137,
+   "kind": "theorem"
+  },
+  "Complex.eqOn_closure_of_eqOn_frontier": {
+   "file": "Mathlib/Analysis/Complex/AbsMax.lean",
+   "module": "Mathlib.Analysis.Complex.AbsMax",
+   "line": 427,
+   "end": 432,
+   "start": 425,
+   "kind": "theorem"
+  },
+  "Complex.eqOn_of_isPreconnected_of_isMaxOn_norm": {
+   "file": "Mathlib/Analysis/Complex/AbsMax.lean",
+   "module": "Mathlib.Analysis.Complex.AbsMax",
+   "line": 283,
+   "end": 289,
+   "start": 278,
+   "kind": "theorem"
+  },
+  "Complex.eventually_eq_of_isLocalMax_norm": {
+   "file": "Mathlib/Analysis/Complex/AbsMax.lean",
+   "module": "Mathlib.Analysis.Complex.AbsMax",
+   "line": 353,
+   "end": 360,
+   "start": 350,
+   "kind": "theorem"
+  },
+  "Complex.eventually_eq_or_eq_zero_of_isLocalMin_norm": {
+   "file": "Mathlib/Analysis/Complex/AbsMax.lean",
+   "module": "Mathlib.Analysis.Complex.AbsMax",
+   "line": 362,
+   "end": 370,
+   "start": 362,
+   "kind": "theorem"
+  },
+  "Complex.exists_mem_frontier_isMaxOn_norm": {
+   "file": "Mathlib/Analysis/Complex/AbsMax.lean",
+   "module": "Mathlib.Analysis.Complex.AbsMax",
+   "line": 387,
+   "end": 400,
+   "start": 384,
+   "kind": "theorem"
+  },
+  "Complex.exists_root": {
+   "file": "Mathlib/Analysis/Complex/Polynomial/Basic.lean",
+   "module": "Mathlib.Analysis.Complex.Polynomial.Basic",
+   "line": 41,
+   "end": 52,
+   "start": 39,
+   "kind": "theorem",
+   "lists": [
+    [
+     "100",
+     "2",
+     "Fundamental Theorem of Algebra"
+    ]
+   ]
+  },
+  "Complex.exp_add": {
+   "file": "Mathlib/Analysis/Complex/Exponential.lean",
+   "module": "Mathlib.Analysis.Complex.Exponential",
+   "line": 110,
+   "end": 129,
+   "start": 110,
+   "kind": "theorem"
+  },
+  "Complex.exp_eq_exp_iff_exists_int": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Complex/Log.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Complex.Log",
+   "line": 195,
+   "end": 196,
+   "start": 195,
+   "kind": "theorem"
+  },
+  "Complex.exp_eq_exp_re_mul_sin_add_cos": {
+   "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
+   "module": "Mathlib.Analysis.Complex.Trigonometric",
+   "line": 558,
+   "end": 559,
+   "start": 558,
+   "kind": "theorem"
+  },
+  "Complex.hasDerivAt_circleIntegral_sub_zpow_smul": {
+   "file": "Mathlib/Analysis/Complex/CauchyIntegral.lean",
+   "module": "Mathlib.Analysis.Complex.CauchyIntegral",
+   "line": 606,
+   "end": 661,
+   "start": 600,
+   "kind": "theorem"
+  },
+  "Complex.hasDerivAt_exp": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ExpDeriv.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ExpDeriv",
+   "line": 87,
+   "end": 93,
+   "start": 86,
+   "kind": "theorem"
+  },
+  "Complex.hasSum_deriv_of_summable_norm": {
+   "file": "Mathlib/Analysis/Complex/LocallyUniformLimit.lean",
+   "module": "Mathlib.Analysis.Complex.LocallyUniformLimit",
+   "line": 185,
+   "end": 196,
+   "start": 182,
+   "kind": "theorem"
+  },
+  "Complex.hasSum_taylorSeries_of_entire": {
+   "file": "Mathlib/Analysis/Complex/TaylorSeries.lean",
+   "module": "Mathlib.Analysis.Complex.TaylorSeries",
+   "line": 123,
+   "end": 126,
+   "start": 121,
+   "kind": "lemma"
+  },
+  "Complex.hasSum_taylorSeries_on_ball": {
+   "file": "Mathlib/Analysis/Complex/TaylorSeries.lean",
+   "module": "Mathlib.Analysis.Complex.TaylorSeries",
+   "line": 48,
+   "end": 63,
+   "start": 46,
+   "kind": "lemma"
+  },
+  "Complex.integral_boundary_rect_eq_zero_of_differentiable_on_off_countable": {
+   "file": "Mathlib/Analysis/Complex/CauchyIntegral.lean",
+   "module": "Mathlib.Analysis.Complex.CauchyIntegral",
+   "line": 284,
+   "end": 294,
+   "start": 280,
+   "kind": "theorem"
+  },
   "Complex.isAddQuotientCoveringMap_exp": {
    "file": "Mathlib/Analysis/Complex/CoveringMap.lean",
    "module": "Mathlib.Analysis.Complex.CoveringMap",
@@ -6878,6 +7250,21 @@
    ],
    "wikidata": [
     "Q192760"
+   ]
+  },
+  "Complex.isConservativeOn_and_continuousOn_iff_isDifferentiableOn": {
+   "file": "Mathlib/Analysis/Complex/HasPrimitives.lean",
+   "module": "Mathlib.Analysis.Complex.HasPrimitives",
+   "line": 281,
+   "end": 289,
+   "start": 281,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q1140119",
+     "Morera's theorem"
+    ]
    ]
   },
   "Complex.isCoveringMapOn_exp": {
@@ -6920,6 +7307,62 @@
    "start": 903,
    "kind": "theorem"
   },
+  "Complex.norm_deriv_le_div_of_mapsTo_ball": {
+   "file": "Mathlib/Analysis/Complex/Schwarz.lean",
+   "module": "Mathlib.Analysis.Complex.Schwarz",
+   "line": 250,
+   "end": 254,
+   "start": 246,
+   "kind": "theorem"
+  },
+  "Complex.norm_deriv_le_one_of_mapsTo_ball": {
+   "file": "Mathlib/Analysis/Complex/Schwarz.lean",
+   "module": "Mathlib.Analysis.Complex.Schwarz",
+   "line": 261,
+   "end": 263,
+   "start": 256,
+   "kind": "theorem"
+  },
+  "Complex.norm_eqOn_of_isPreconnected_of_isMaxOn": {
+   "file": "Mathlib/Analysis/Complex/AbsMax.lean",
+   "module": "Mathlib.Analysis.Complex.AbsMax",
+   "line": 234,
+   "end": 250,
+   "start": 231,
+   "kind": "theorem"
+  },
+  "Complex.norm_eventually_eq_of_isLocalMax": {
+   "file": "Mathlib/Analysis/Complex/AbsMax.lean",
+   "module": "Mathlib.Analysis.Complex.AbsMax",
+   "line": 212,
+   "end": 219,
+   "start": 209,
+   "kind": "theorem"
+  },
+  "Complex.norm_exp": {
+   "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
+   "module": "Mathlib.Analysis.Complex.Trigonometric",
+   "line": 1036,
+   "end": 1038,
+   "start": 1036,
+   "kind": "theorem"
+  },
+  "Complex.norm_iteratedDeriv_le_of_forall_mem_sphere_norm_le": {
+   "file": "Mathlib/Analysis/Complex/Liouville.lean",
+   "module": "Mathlib.Analysis.Complex.Liouville",
+   "line": 48,
+   "end": 68,
+   "start": 44,
+   "kind": "theorem"
+  },
+  "Complex.norm_le_norm_of_mapsTo_ball": {
+   "file": "Mathlib/Analysis/Complex/Schwarz.lean",
+   "module": "Mathlib.Analysis.Complex.Schwarz",
+   "line": 234,
+   "end": 237,
+   "start": 230,
+   "kind": "theorem"
+  },
   "Complex.orthonormalBasisOneI": {
    "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
@@ -6928,12 +7371,28 @@
    "start": 859,
    "kind": "def"
   },
+  "Complex.range_exp": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Complex/Log.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Complex.Log",
+   "line": 51,
+   "end": 55,
+   "start": 50,
+   "kind": "theorem"
+  },
   "Complex.subfield_eq_of_closed": {
    "file": "Mathlib/Topology/Instances/Complex.lean",
    "module": "Mathlib.Topology.Instances.Complex",
    "line": 32,
    "end": 51,
    "start": 31,
+   "kind": "theorem"
+  },
+  "Complex.two_pi_I_inv_smul_circleIntegral_sub_inv_smul_of_differentiable_on_off_countable": {
+   "file": "Mathlib/Analysis/Complex/CauchyIntegral.lean",
+   "module": "Mathlib.Analysis.Complex.CauchyIntegral",
+   "line": 516,
+   "end": 546,
+   "start": 512,
    "kind": "theorem"
   },
   "Complex.uniformContinuous_ringHom_eq_id_or_conj": {
@@ -11602,6 +12061,78 @@
    "end": 35,
    "start": 28,
    "kind": "def"
+  },
+  "DiffContOnCl.ball_subset_image_closedBall": {
+   "file": "Mathlib/Analysis/Complex/OpenMapping.lean",
+   "module": "Mathlib.Analysis.Complex.OpenMapping",
+   "line": 51,
+   "end": 77,
+   "start": 49,
+   "kind": "theorem"
+  },
+  "DiffContOnCl.circleIntegral_eq_zero": {
+   "file": "Mathlib/Analysis/Complex/CauchyIntegral.lean",
+   "module": "Mathlib.Analysis.Complex.CauchyIntegral",
+   "line": 479,
+   "end": 482,
+   "start": 476,
+   "kind": "theorem"
+  },
+  "DiffContOnCl.circleIntegral_sub_inv_smul": {
+   "file": "Mathlib/Analysis/Complex/CauchyIntegral.lean",
+   "module": "Mathlib.Analysis.Complex.CauchyIntegral",
+   "line": 563,
+   "end": 567,
+   "start": 560,
+   "kind": "theorem"
+  },
+  "Differentiable.eq_const_of_tendsto_cocompact": {
+   "file": "Mathlib/Analysis/Complex/Liouville.lean",
+   "module": "Mathlib.Analysis.Complex.Liouville",
+   "line": 139,
+   "end": 150,
+   "start": 137,
+   "kind": "theorem"
+  },
+  "Differentiable.exists_const_forall_eq_of_bounded": {
+   "file": "Mathlib/Analysis/Complex/Liouville.lean",
+   "module": "Mathlib.Analysis.Complex.Liouville",
+   "line": 127,
+   "end": 129,
+   "start": 126,
+   "kind": "theorem"
+  },
+  "Differentiable.isBigO_pow_iff_exists_eq_polynomial_eval": {
+   "file": "Mathlib/Analysis/Complex/Liouville.lean",
+   "module": "Mathlib.Analysis.Complex.Liouville",
+   "line": 202,
+   "end": 206,
+   "start": 198,
+   "kind": "theorem"
+  },
+  "DifferentiableOn": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Defs.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Defs",
+   "line": 166,
+   "end": 167,
+   "start": 164,
+   "kind": "def"
+  },
+  "DifferentiableOn.deriv": {
+   "file": "Mathlib/Analysis/Complex/CauchyIntegral.lean",
+   "module": "Mathlib.Analysis.Complex.CauchyIntegral",
+   "line": 742,
+   "end": 744,
+   "start": 742,
+   "kind": "theorem"
+  },
+  "DifferentiableOn.isExactOn_ball": {
+   "file": "Mathlib/Analysis/Complex/HasPrimitives.lean",
+   "module": "Mathlib.Analysis.Complex.HasPrimitives",
+   "line": 292,
+   "end": 294,
+   "start": 291,
+   "kind": "theorem"
   },
   "Digraph": {
    "file": "Mathlib/Combinatorics/Digraph/Basic.lean",
@@ -20904,6 +21435,53 @@
    "start": 48,
    "kind": "inductive"
   },
+  "FormalMultilinearSeries.le_radius_of_bound": {
+   "file": "Mathlib/Analysis/Analytic/ConvergenceRadius.lean",
+   "module": "Mathlib.Analysis.Analytic.ConvergenceRadius",
+   "line": 113,
+   "end": 115,
+   "start": 112,
+   "kind": "theorem"
+  },
+  "FormalMultilinearSeries.radius": {
+   "file": "Mathlib/Analysis/Analytic/ConvergenceRadius.lean",
+   "module": "Mathlib.Analysis.Analytic.ConvergenceRadius",
+   "line": 109,
+   "end": 110,
+   "start": 106,
+   "kind": "def"
+  },
+  "FormalMultilinearSeries.radius_inv_eq_limsup": {
+   "file": "Mathlib/Analysis/Analytic/RadiusLiminf.lean",
+   "module": "Mathlib.Analysis.Analytic.RadiusLiminf",
+   "line": 66,
+   "end": 68,
+   "start": 64,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q859122",
+     "Cauchy–Hadamard theorem"
+    ]
+   ]
+  },
+  "FormalMultilinearSeries.radius_le_radius_derivSeries": {
+   "file": "Mathlib/Analysis/Analytic/ChangeOrigin.lean",
+   "module": "Mathlib.Analysis.Analytic.ChangeOrigin",
+   "line": 248,
+   "end": 252,
+   "start": 248,
+   "kind": "theorem"
+  },
+  "FormalMultilinearSeries.summable_norm_mul_pow": {
+   "file": "Mathlib/Analysis/Analytic/ConvergenceRadius.lean",
+   "module": "Mathlib.Analysis.Analytic.ConvergenceRadius",
+   "line": 252,
+   "end": 256,
+   "start": 252,
+   "kind": "theorem"
+  },
   "FourierTransform.fourierCLE": {
    "file": "Mathlib/Analysis/Fourier/Notation.lean",
    "module": "Mathlib.Analysis.Fourier.Notation",
@@ -23159,6 +23737,126 @@
    "end": 89,
    "start": 79,
    "kind": "class"
+  },
+  "HasDerivAt": {
+   "file": "Mathlib/Analysis/Calculus/Deriv/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.Deriv.Basic",
+   "line": 130,
+   "end": 131,
+   "start": 126,
+   "kind": "def"
+  },
+  "HasDerivAt.add": {
+   "file": "Mathlib/Analysis/Calculus/Deriv/Add.lean",
+   "module": "Mathlib.Analysis.Calculus.Deriv.Add",
+   "line": 59,
+   "end": 61,
+   "start": 58,
+   "kind": "theorem"
+  },
+  "HasDerivAt.complexToReal_fderiv'": {
+   "file": "Mathlib/Analysis/Complex/RealDeriv.lean",
+   "module": "Mathlib.Analysis.Complex.RealDeriv",
+   "line": 75,
+   "end": 77,
+   "start": 75,
+   "kind": "theorem"
+  },
+  "HasDerivAt.const_smul": {
+   "file": "Mathlib/Analysis/Calculus/Deriv/Mul.lean",
+   "module": "Mathlib.Analysis.Calculus.Deriv.Mul",
+   "line": 190,
+   "end": 192,
+   "start": 189,
+   "kind": "theorem"
+  },
+  "HasDerivAt.continuousAt": {
+   "file": "Mathlib/Analysis/Calculus/Deriv/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.Deriv.Basic",
+   "line": 888,
+   "end": 889,
+   "start": 888,
+   "kind": "theorem"
+  },
+  "HasDerivAt.inv": {
+   "file": "Mathlib/Analysis/Calculus/Deriv/Inv.lean",
+   "module": "Mathlib.Analysis.Calculus.Deriv.Inv",
+   "line": 112,
+   "end": 115,
+   "start": 111,
+   "kind": "theorem"
+  },
+  "HasDerivAt.scomp": {
+   "file": "Mathlib/Analysis/Calculus/Deriv/Comp.lean",
+   "module": "Mathlib.Analysis.Calculus.Deriv.Comp",
+   "line": 101,
+   "end": 103,
+   "start": 100,
+   "kind": "theorem"
+  },
+  "HasDerivAt.scomp_hasDerivWithinAt": {
+   "file": "Mathlib/Analysis/Calculus/Deriv/Comp.lean",
+   "module": "Mathlib.Analysis.Calculus.Deriv.Comp",
+   "line": 121,
+   "end": 123,
+   "start": 121,
+   "kind": "theorem"
+  },
+  "HasDerivAt.smul": {
+   "file": "Mathlib/Analysis/Calculus/Deriv/Mul.lean",
+   "module": "Mathlib.Analysis.Calculus.Deriv.Mul",
+   "line": 107,
+   "end": 110,
+   "start": 106,
+   "kind": "theorem"
+  },
+  "HasFDerivAt.comp_hasDerivAt": {
+   "file": "Mathlib/Analysis/Calculus/Deriv/Comp.lean",
+   "module": "Mathlib.Analysis.Calculus.Deriv.Comp",
+   "line": 375,
+   "end": 377,
+   "start": 373,
+   "kind": "theorem"
+  },
+  "HasFPowerSeriesAt.eq_formalMultilinearSeries": {
+   "file": "Mathlib/Analysis/Analytic/Uniqueness.lean",
+   "module": "Mathlib.Analysis.Analytic.Uniqueness",
+   "line": 114,
+   "end": 116,
+   "start": 113,
+   "kind": "theorem"
+  },
+  "HasFPowerSeriesOnBall.differentiableOn": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Analytic.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Analytic",
+   "line": 167,
+   "end": 169,
+   "start": 167,
+   "kind": "theorem"
+  },
+  "HasFPowerSeriesOnBall.factorial_smul": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Analytic.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Analytic",
+   "line": 877,
+   "end": 883,
+   "start": 873,
+   "kind": "theorem"
+  },
+  "HasFPowerSeriesOnBall.fderiv": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Analytic.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Analytic",
+   "line": 217,
+   "end": 228,
+   "start": 216,
+   "kind": "theorem"
+  },
+  "HasFPowerSeriesOnBall.tendstoUniformlyOn": {
+   "file": "Mathlib/Analysis/Analytic/Basic.lean",
+   "module": "Mathlib.Analysis.Analytic.Basic",
+   "line": 918,
+   "end": 923,
+   "start": 915,
+   "kind": "theorem"
   },
   "HasOpenCGraph": {
    "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
@@ -25443,6 +26141,14 @@
    "end": 98,
    "start": 95,
    "kind": "theorem"
+  },
+  "Irreducible.degree_le_two": {
+   "file": "Mathlib/Analysis/Complex/Polynomial/Basic.lean",
+   "module": "Mathlib.Analysis.Complex.Polynomial.Basic",
+   "line": 210,
+   "end": 211,
+   "start": 209,
+   "kind": "lemma"
   },
   "IrreducibleSpace": {
    "file": "Mathlib/Topology/Irreducible.lean",
@@ -29206,6 +29912,14 @@
    "line": 401,
    "end": 402,
    "start": 401,
+   "kind": "theorem"
+  },
+  "IsOpen.is_const_of_deriv_eq_zero": {
+   "file": "Mathlib/Analysis/Calculus/MeanValue.lean",
+   "module": "Mathlib.Analysis.Calculus.MeanValue",
+   "line": 795,
+   "end": 799,
+   "start": 795,
    "kind": "theorem"
   },
   "IsOpen.locallyCompactSpace": {
@@ -47334,6 +48048,77 @@
    "start": 97,
    "kind": "instance"
   },
+  "PhragmenLindelof.eq_zero_on_right_half_plane_of_superexponential_decay": {
+   "file": "Mathlib/Analysis/Complex/PhragmenLindelof.lean",
+   "module": "Mathlib.Analysis.Complex.PhragmenLindelof",
+   "line": 759,
+   "end": 800,
+   "start": 749,
+   "kind": "theorem"
+  },
+  "PhragmenLindelof.horizontal_strip": {
+   "file": "Mathlib/Analysis/Complex/PhragmenLindelof.lean",
+   "module": "Mathlib.Analysis.Complex.PhragmenLindelof",
+   "line": 113,
+   "end": 220,
+   "start": 102,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q4378868",
+     "Phragmén–Lindelöf theorem"
+    ]
+   ]
+  },
+  "PhragmenLindelof.quadrant_I": {
+   "file": "Mathlib/Analysis/Complex/PhragmenLindelof.lean",
+   "module": "Mathlib.Analysis.Complex.PhragmenLindelof",
+   "line": 344,
+   "end": 399,
+   "start": 336,
+   "kind": "theorem"
+  },
+  "PhragmenLindelof.quadrant_II": {
+   "file": "Mathlib/Analysis/Complex/PhragmenLindelof.lean",
+   "module": "Mathlib.Analysis.Complex.PhragmenLindelof",
+   "line": 446,
+   "end": 462,
+   "start": 438,
+   "kind": "theorem"
+  },
+  "PhragmenLindelof.quadrant_III": {
+   "file": "Mathlib/Analysis/Complex/PhragmenLindelof.lean",
+   "module": "Mathlib.Analysis.Complex.PhragmenLindelof",
+   "line": 508,
+   "end": 529,
+   "start": 500,
+   "kind": "theorem"
+  },
+  "PhragmenLindelof.quadrant_IV": {
+   "file": "Mathlib/Analysis/Complex/PhragmenLindelof.lean",
+   "module": "Mathlib.Analysis.Complex.PhragmenLindelof",
+   "line": 574,
+   "end": 593,
+   "start": 566,
+   "kind": "theorem"
+  },
+  "PhragmenLindelof.right_half_plane_of_bounded_on_real": {
+   "file": "Mathlib/Analysis/Complex/PhragmenLindelof.lean",
+   "module": "Mathlib.Analysis.Complex.PhragmenLindelof",
+   "line": 717,
+   "end": 747,
+   "start": 707,
+   "kind": "theorem"
+  },
+  "PhragmenLindelof.vertical_strip": {
+   "file": "Mathlib/Analysis/Complex/PhragmenLindelof.lean",
+   "module": "Mathlib.Analysis.Complex.PhragmenLindelof",
+   "line": 275,
+   "end": 292,
+   "start": 264,
+   "kind": "theorem"
+  },
   "Pi.coe_exp": {
    "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
    "module": "Mathlib.Analysis.Normed.Algebra.Exponential",
@@ -48045,6 +48830,14 @@
    "end": 93,
    "start": 92,
    "kind": "def"
+  },
+  "Polynomial.differentiable": {
+   "file": "Mathlib/Analysis/Calculus/Deriv/Polynomial.lean",
+   "module": "Mathlib.Analysis.Calculus.Deriv.Polynomial",
+   "line": 96,
+   "end": 96,
+   "start": 95,
+   "kind": "theorem"
   },
   "Polynomial.isCoveringMapOn_eval": {
    "file": "Mathlib/Analysis/Complex/CoveringMap.lean",
@@ -58747,6 +59540,22 @@
    "start": 158,
    "kind": "theorem"
   },
+  "TendstoLocallyUniformlyOn.deriv": {
+   "file": "Mathlib/Analysis/Complex/LocallyUniformLimit.lean",
+   "module": "Mathlib.Analysis.Complex.LocallyUniformLimit",
+   "line": 157,
+   "end": 166,
+   "start": 157,
+   "kind": "theorem"
+  },
+  "TendstoLocallyUniformlyOn.differentiableOn": {
+   "file": "Mathlib/Analysis/Complex/LocallyUniformLimit.lean",
+   "module": "Mathlib.Analysis.Complex.LocallyUniformLimit",
+   "line": 139,
+   "end": 155,
+   "start": 136,
+   "kind": "theorem"
+  },
   "TendstoLocallyUniformlyOn.tendsto_at": {
    "file": "Mathlib/Topology/UniformSpace/LocallyUniformConvergence.lean",
    "module": "Mathlib.Topology.UniformSpace.LocallyUniformConvergence",
@@ -58844,6 +59653,14 @@
    "line": 154,
    "end": 157,
    "start": 153,
+   "kind": "theorem"
+  },
+  "TendstoUniformlyOn.tendsto_circleIntegral_of_continuousOn": {
+   "file": "Mathlib/MeasureTheory/Integral/CircleIntegral.lean",
+   "module": "Mathlib.MeasureTheory.Integral.CircleIntegral",
+   "line": 449,
+   "end": 466,
+   "start": 447,
    "kind": "theorem"
   },
   "TendstoUniformlyOn.uniformCauchySeqOn": {
@@ -68204,6 +69021,38 @@
    "start": 1064,
    "kind": "lemma"
   },
+  "analyticOrderAt": {
+   "file": "Mathlib/Analysis/Analytic/Order.lean",
+   "module": "Mathlib.Analysis.Analytic.Order",
+   "line": 49,
+   "end": 53,
+   "start": 41,
+   "kind": "def"
+  },
+  "analyticOrderAt_eq_nat_iff_iteratedDeriv_eq_zero": {
+   "file": "Mathlib/Analysis/Analytic/Order.lean",
+   "module": "Mathlib.Analysis.Analytic.Order",
+   "line": 500,
+   "end": 515,
+   "start": 497,
+   "kind": "lemma"
+  },
+  "analyticOrderAt_eq_top": {
+   "file": "Mathlib/Analysis/Analytic/Order.lean",
+   "module": "Mathlib.Analysis.Analytic.Order",
+   "line": 77,
+   "end": 79,
+   "start": 76,
+   "kind": "lemma"
+  },
+  "analyticOrderAt_smul": {
+   "file": "Mathlib/Analysis/Analytic/Order.lean",
+   "module": "Mathlib.Analysis.Analytic.Order",
+   "line": 274,
+   "end": 292,
+   "start": 272,
+   "kind": "lemma"
+  },
   "antilipschitzWith_iff_le_mul_dist": {
    "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
    "module": "Mathlib.Topology.MetricSpace.Antilipschitz",
@@ -68964,6 +69813,54 @@
    "start": 203,
    "kind": "theorem"
   },
+  "circleAverage_of_differentiable_on_off_countable": {
+   "file": "Mathlib/Analysis/Complex/MeanValue.lean",
+   "module": "Mathlib.Analysis.Complex.MeanValue",
+   "line": 93,
+   "end": 101,
+   "start": 88,
+   "kind": "theorem"
+  },
+  "circleIntegral": {
+   "file": "Mathlib/MeasureTheory/Integral/CircleIntegral.lean",
+   "module": "Mathlib.MeasureTheory.Integral.CircleIntegral",
+   "line": 435,
+   "end": 436,
+   "start": 434,
+   "kind": "def"
+  },
+  "circleIntegral.integral_eq_zero_of_hasDerivWithinAt": {
+   "file": "Mathlib/MeasureTheory/Integral/CircleIntegral.lean",
+   "module": "Mathlib.MeasureTheory.Integral.CircleIntegral",
+   "line": 599,
+   "end": 602,
+   "start": 597,
+   "kind": "theorem"
+  },
+  "circleIntegral.integral_sub_inv_of_mem_ball": {
+   "file": "Mathlib/MeasureTheory/Integral/CircleIntegral.lean",
+   "module": "Mathlib.MeasureTheory.Integral.CircleIntegral",
+   "line": 748,
+   "end": 765,
+   "start": 747,
+   "kind": "theorem"
+  },
+  "circleIntegral.integral_sub_zpow_of_ne": {
+   "file": "Mathlib/MeasureTheory/Integral/CircleIntegral.lean",
+   "module": "Mathlib.MeasureTheory.Integral.CircleIntegral",
+   "line": 615,
+   "end": 631,
+   "start": 613,
+   "kind": "theorem"
+  },
+  "circleIntegral.norm_integral_le_of_norm_le_const": {
+   "file": "Mathlib/MeasureTheory/Integral/CircleIntegral.lean",
+   "module": "Mathlib.MeasureTheory.Integral.CircleIntegral",
+   "line": 528,
+   "end": 533,
+   "start": 528,
+   "kind": "theorem"
+  },
   "closedAbsConvexHull": {
    "file": "Mathlib/Analysis/LocallyConvex/AbsConvex.lean",
    "module": "Mathlib.Analysis.LocallyConvex.AbsConvex",
@@ -69663,6 +70560,14 @@
    "line": 387,
    "end": 393,
    "start": 386,
+   "kind": "theorem"
+  },
+  "conformalAt_iff_differentiableAt_or_differentiableAt_comp_conj": {
+   "file": "Mathlib/Analysis/Complex/Conformal.lean",
+   "module": "Mathlib.Analysis.Complex.Conformal",
+   "line": 155,
+   "end": 169,
+   "start": 153,
    "kind": "theorem"
   },
   "congruent_iff_dist_eq": {
@@ -70520,6 +71425,14 @@
    "start": 49,
    "kind": "lemma"
   },
+  "curveIntegral": {
+   "file": "Mathlib/MeasureTheory/Integral/CurveIntegral/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Integral.CurveIntegral.Basic",
+   "line": 125,
+   "end": 127,
+   "start": 119,
+   "kind": "def"
+  },
   "deck": {
    "file": "Mathlib/Topology/Covering/Deck.lean",
    "module": "Mathlib.Topology.Covering.Deck",
@@ -70815,6 +71728,22 @@
    "end": 43,
    "start": 41,
    "kind": "lemma"
+  },
+  "differentiableAt_complex_iff_differentiableAt_real": {
+   "file": "Mathlib/Analysis/Complex/Conformal.lean",
+   "module": "Mathlib.Analysis.Complex.Conformal",
+   "line": 286,
+   "end": 291,
+   "start": 282,
+   "kind": "theorem"
+  },
+  "differentiableAt_riemannZeta": {
+   "file": "Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
+   "module": "Mathlib.NumberTheory.LSeries.RiemannZeta",
+   "line": 139,
+   "end": 140,
+   "start": 138,
+   "kind": "theorem"
   },
   "discreteTopology_bot": {
    "file": "Mathlib/Topology/Order.lean",
@@ -72178,6 +73107,14 @@
    "start": 386,
    "kind": "theorem"
   },
+  "hasDerivAt_pow": {
+   "file": "Mathlib/Analysis/Calculus/Deriv/Pow.lean",
+   "module": "Mathlib.Analysis.Calculus.Deriv.Pow",
+   "line": 140,
+   "end": 142,
+   "start": 140,
+   "kind": "theorem"
+  },
   "hasFDerivAt_exp": {
    "file": "Mathlib/Analysis/SpecialFunctions/Exponential.lean",
    "module": "Mathlib.Analysis.SpecialFunctions.Exponential",
@@ -72192,6 +73129,14 @@
    "line": 164,
    "end": 165,
    "start": 162,
+   "kind": "theorem"
+  },
+  "hasFPowerSeriesOn_cauchy_integral": {
+   "file": "Mathlib/MeasureTheory/Integral/CircleIntegral.lean",
+   "module": "Mathlib.MeasureTheory.Integral.CircleIntegral",
+   "line": 737,
+   "end": 743,
+   "start": 734,
    "kind": "theorem"
   },
   "hasProd_eulerFunction": {
@@ -79252,6 +80197,14 @@
    "line": 90,
    "end": 90,
    "start": 90,
+   "kind": "theorem"
+  },
+  "zeta_eq_tsum_one_div_nat_cpow": {
+   "file": "Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
+   "module": "Mathlib.NumberTheory.LSeries.RiemannZeta",
+   "line": 208,
+   "end": 211,
+   "start": 205,
    "kind": "theorem"
   },
   "zorn_le_nonempty": {
