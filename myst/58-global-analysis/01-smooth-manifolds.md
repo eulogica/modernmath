@@ -95,7 +95,8 @@ Let $\mathcal{A}$ be an $n$-dimensional smooth atlas of a Hausdorff space $M$ wi
 
 So a smooth structure can be given by any smooth atlas, often by a few charts, and two atlases define the same smooth structure if and only if each chart of one is compatible with each chart of the other. After this definition a chart of a smooth manifold is always a chart in its smooth structure.
 
-The Hausdorff property and the countable base have nothing to do with the charts, and many statements on this and the following pages remain true without them. The next proposition shows what they give. They exclude spaces such as those in {prf:ref}`ex-smooth-manifolds`(2) and (3).
+The Hausdorff property and the countable base have nothing to do with the charts, and many statements on this and the following pages remain true without them. The next proposition shows what they give. They exclude spaces such as those in {prf:ref}`ex-smooth-manifolds`(2) and (3). These two conditions are also part of the definition of a topological manifold ({prf:ref}`def-topological-manifold`). So a smooth manifold of dimension $n$ is the same as a topological manifold of dimension $n$ together with a maximal $n$-dimensional smooth atlas
+({prf:ref}`prop-smooth-manifold-topology`(4)).
 
 :::{prf:proposition} Topology of smooth manifolds
 :label: prop-smooth-manifold-topology

@@ -2877,6 +2877,14 @@
    "start": 137,
    "kind": "def"
   },
+  "Bundle.TotalSpace.isManifold": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.Basic",
+   "line": 485,
+   "end": 499,
+   "start": 484,
+   "kind": "instance"
+  },
   "Bundle.Trivial.vectorBundle": {
    "file": "Mathlib/Topology/VectorBundle/Constructions.lean",
    "module": "Mathlib.Topology.VectorBundle.Constructions",
@@ -3124,6 +3132,30 @@
    "end": 745,
    "start": 734,
    "kind": "def"
+  },
+  "Bundle.contMDiffAt_section_iff": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.Basic",
+   "line": 213,
+   "end": 216,
+   "start": 212,
+   "kind": "theorem"
+  },
+  "Bundle.contMDiff_proj": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.Basic",
+   "line": 222,
+   "end": 225,
+   "start": 222,
+   "kind": "theorem"
+  },
+  "Bundle.contMDiff_zeroSection": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.Basic",
+   "line": 243,
+   "end": 250,
+   "start": 243,
+   "kind": "theorem"
   },
   "Bundle.zeroSection": {
    "file": "Mathlib/Topology/VectorBundle/Basic.lean",
@@ -9445,6 +9477,70 @@
    "start": 131,
    "kind": "class"
   },
+  "ChartedSpace.locallyCompactSpace": {
+   "file": "Mathlib/Geometry/Manifold/ChartedSpace.lean",
+   "module": "Mathlib.Geometry.Manifold.ChartedSpace",
+   "line": 243,
+   "end": 252,
+   "start": 241,
+   "kind": "theorem"
+  },
+  "ChartedSpace.locallyPathConnectedSpace": {
+   "file": "Mathlib/Geometry/Manifold/ChartedSpace.lean",
+   "module": "Mathlib.Geometry.Manifold.ChartedSpace",
+   "line": 269,
+   "end": 284,
+   "start": 267,
+   "kind": "theorem"
+  },
+  "ChartedSpace.secondCountable_of_countable_cover": {
+   "file": "Mathlib/Geometry/Manifold/ChartedSpace.lean",
+   "module": "Mathlib.Geometry.Manifold.ChartedSpace",
+   "line": 224,
+   "end": 231,
+   "start": 224,
+   "kind": "theorem"
+  },
+  "ChartedSpace.secondCountable_of_sigmaCompact": {
+   "file": "Mathlib/Geometry/Manifold/ChartedSpace.lean",
+   "module": "Mathlib.Geometry.Manifold.ChartedSpace",
+   "line": 235,
+   "end": 239,
+   "start": 235,
+   "kind": "theorem"
+  },
+  "ChartedSpace.sum": {
+   "file": "Mathlib/Geometry/Manifold/ChartedSpace.lean",
+   "module": "Mathlib.Geometry.Manifold.ChartedSpace",
+   "line": 536,
+   "end": 541,
+   "start": 536,
+   "kind": "instance"
+  },
+  "ChartedSpaceCore": {
+   "file": "Mathlib/Geometry/Manifold/ChartedSpace.lean",
+   "module": "Mathlib.Geometry.Manifold.ChartedSpace",
+   "line": 625,
+   "end": 634,
+   "start": 621,
+   "kind": "structure"
+  },
+  "ChartedSpaceCore.toChartedSpace": {
+   "file": "Mathlib/Geometry/Manifold/ChartedSpace.lean",
+   "module": "Mathlib.Geometry.Manifold.ChartedSpace",
+   "line": 697,
+   "end": 704,
+   "start": 694,
+   "kind": "def"
+  },
+  "ChartedSpaceCore.toTopologicalSpace": {
+   "file": "Mathlib/Geometry/Manifold/ChartedSpace.lean",
+   "module": "Mathlib.Geometry.Manifold.ChartedSpace",
+   "line": 642,
+   "end": 645,
+   "start": 640,
+   "kind": "def"
+  },
   "Circle.isCoveringMap_exp": {
    "file": "Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean",
    "module": "Mathlib.Analysis.SpecialFunctions.Complex.Circle",
@@ -12008,6 +12104,22 @@
    "start": 1057,
    "kind": "def"
   },
+  "ContDiff.comp_contMDiff": {
+   "file": "Mathlib/Geometry/Manifold/ContMDiff/NormedSpace.lean",
+   "module": "Mathlib.Geometry.Manifold.ContMDiff.NormedSpace",
+   "line": 96,
+   "end": 98,
+   "start": 96,
+   "kind": "theorem"
+  },
+  "ContDiff.mlieBracket_vectorField": {
+   "file": "Mathlib/Geometry/Manifold/VectorField/LieBracket.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorField.LieBracket",
+   "line": 997,
+   "end": 1002,
+   "start": 996,
+   "kind": "lemma"
+  },
   "ContDiffAt.contDiffAt_implicitFunction": {
    "file": "Mathlib/Analysis/Calculus/ImplicitContDiff.lean",
    "module": "Mathlib.Analysis.Calculus.ImplicitContDiff",
@@ -12030,6 +12142,38 @@
    "line": 69,
    "end": 76,
    "start": 66,
+   "kind": "theorem"
+  },
+  "ContDiffBump": {
+   "file": "Mathlib/Analysis/Calculus/BumpFunction/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.BumpFunction.Basic",
+   "line": 70,
+   "end": 74,
+   "start": 60,
+   "kind": "structure"
+  },
+  "ContDiffBump.contDiff": {
+   "file": "Mathlib/Analysis/Calculus/BumpFunction/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.BumpFunction.Basic",
+   "line": 203,
+   "end": 204,
+   "start": 203,
+   "kind": "theorem"
+  },
+  "ContDiffBump.one_of_mem_closedBall": {
+   "file": "Mathlib/Analysis/Calculus/BumpFunction/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.BumpFunction.Basic",
+   "line": 137,
+   "end": 140,
+   "start": 137,
+   "kind": "theorem"
+  },
+  "ContDiffBump.support_eq": {
+   "file": "Mathlib/Analysis/Calculus/BumpFunction/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.BumpFunction.Basic",
+   "line": 151,
+   "end": 155,
+   "start": 151,
    "kind": "theorem"
   },
   "ContDiffOn": {
@@ -12063,6 +12207,134 @@
    "end": 557,
    "start": 553,
    "kind": "theorem"
+  },
+  "ContMDiff": {
+   "file": "Mathlib/Geometry/Manifold/ContMDiff/Defs.lean",
+   "module": "Mathlib.Geometry.Manifold.ContMDiff.Defs",
+   "line": 211,
+   "end": 212,
+   "start": 204,
+   "kind": "def"
+  },
+  "ContMDiff.codRestrict_sphere": {
+   "file": "Mathlib/Geometry/Manifold/Instances/Sphere.lean",
+   "module": "Mathlib.Geometry.Manifold.Instances.Sphere",
+   "line": 443,
+   "end": 462,
+   "start": 441,
+   "kind": "theorem"
+  },
+  "ContMDiff.comp": {
+   "file": "Mathlib/Geometry/Manifold/ContMDiff/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.ContMDiff.Basic",
+   "line": 101,
+   "end": 104,
+   "start": 100,
+   "kind": "theorem"
+  },
+  "ContMDiff.contMDiff_tangentMap": {
+   "file": "Mathlib/Geometry/Manifold/ContMDiffMFDeriv.lean",
+   "module": "Mathlib.Geometry.Manifold.ContMDiffMFDeriv",
+   "line": 338,
+   "end": 342,
+   "start": 337,
+   "kind": "theorem"
+  },
+  "ContMDiff.continuous": {
+   "file": "Mathlib/Geometry/Manifold/ContMDiff/Defs.lean",
+   "module": "Mathlib.Geometry.Manifold.ContMDiff.Defs",
+   "line": 631,
+   "end": 632,
+   "start": 631,
+   "kind": "theorem"
+  },
+  "ContMDiff.inv₀": {
+   "file": "Mathlib/Geometry/Manifold/Algebra/LieGroup.lean",
+   "module": "Mathlib.Geometry.Manifold.Algebra.LieGroup",
+   "line": 280,
+   "end": 282,
+   "start": 280,
+   "kind": "theorem"
+  },
+  "ContMDiff.prodMap": {
+   "file": "Mathlib/Geometry/Manifold/ContMDiff/Constructions.lean",
+   "module": "Mathlib.Geometry.Manifold.ContMDiff.Constructions",
+   "line": 339,
+   "end": 342,
+   "start": 339,
+   "kind": "theorem"
+  },
+  "ContMDiff.smul_section": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/ContMDiffSection.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection",
+   "line": 134,
+   "end": 135,
+   "start": 134,
+   "kind": "lemma"
+  },
+  "ContMDiff.subtypeVal_comp_iff": {
+   "file": "Mathlib/Geometry/Manifold/ContMDiff/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.ContMDiff.Basic",
+   "line": 403,
+   "end": 405,
+   "start": 402,
+   "kind": "lemma"
+  },
+  "ContMDiffAt": {
+   "file": "Mathlib/Geometry/Manifold/ContMDiff/Defs.lean",
+   "module": "Mathlib.Geometry.Manifold.ContMDiff.Defs",
+   "line": 181,
+   "end": 182,
+   "start": 174,
+   "kind": "def"
+  },
+  "ContMDiffMap": {
+   "file": "Mathlib/Geometry/Manifold/ContMDiffMap.lean",
+   "module": "Mathlib.Geometry.Manifold.ContMDiffMap",
+   "line": 41,
+   "end": 42,
+   "start": 38,
+   "kind": "def"
+  },
+  "ContMDiffMap.algebra": {
+   "file": "Mathlib/Geometry/Manifold/Algebra/SmoothFunctions.lean",
+   "module": "Mathlib.Geometry.Manifold.Algebra.SmoothFunctions",
+   "line": 285,
+   "end": 289,
+   "start": 285,
+   "kind": "instance"
+  },
+  "ContMDiffMap.commRing": {
+   "file": "Mathlib/Geometry/Manifold/Algebra/SmoothFunctions.lean",
+   "module": "Mathlib.Geometry.Manifold.Algebra.SmoothFunctions",
+   "line": 185,
+   "end": 187,
+   "start": 185,
+   "kind": "instance"
+  },
+  "ContMDiffMap.module'": {
+   "file": "Mathlib/Geometry/Manifold/Algebra/SmoothFunctions.lean",
+   "module": "Mathlib.Geometry.Manifold.Algebra.SmoothFunctions",
+   "line": 326,
+   "end": 333,
+   "start": 324,
+   "kind": "instance"
+  },
+  "ContMDiffSection": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/ContMDiffSection.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection",
+   "line": 285,
+   "end": 289,
+   "start": 283,
+   "kind": "structure"
+  },
+  "ContMDiffSection.instModule": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/ContMDiffSection.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection",
+   "line": 393,
+   "end": 394,
+   "start": 393,
+   "kind": "instance"
   },
   "ContextFreeGrammar": {
    "file": "Mathlib/Computability/ContextFreeGrammar.lean",
@@ -12337,6 +12609,22 @@
    "line": 236,
    "end": 238,
    "start": 235,
+   "kind": "theorem"
+  },
+  "Continuous.exists_contMDiff_approx": {
+   "file": "Mathlib/Geometry/Manifold/SmoothApprox.lean",
+   "module": "Mathlib.Geometry.Manifold.SmoothApprox",
+   "line": 103,
+   "end": 108,
+   "start": 103,
+   "kind": "theorem"
+  },
+  "Continuous.exists_contMDiff_approx_and_eqOn": {
+   "file": "Mathlib/Geometry/Manifold/SmoothApprox.lean",
+   "module": "Mathlib.Geometry.Manifold.SmoothApprox",
+   "line": 78,
+   "end": 101,
+   "start": 78,
    "kind": "theorem"
   },
   "Continuous.exists_forall_le'": {
@@ -16595,6 +16883,62 @@
    "start": 560,
    "kind": "theorem"
   },
+  "Diffeomorph": {
+   "file": "Mathlib/Geometry/Manifold/Diffeomorph.lean",
+   "module": "Mathlib.Geometry.Manifold.Diffeomorph",
+   "line": 82,
+   "end": 84,
+   "start": 80,
+   "kind": "structure"
+  },
+  "Diffeomorph.mfderivToContinuousLinearEquiv": {
+   "file": "Mathlib/Geometry/Manifold/LocalDiffeomorph.lean",
+   "module": "Mathlib.Geometry.Manifold.LocalDiffeomorph",
+   "line": 450,
+   "end": 453,
+   "start": 448,
+   "kind": "def"
+  },
+  "Diffeomorph.prodCongr": {
+   "file": "Mathlib/Geometry/Manifold/Diffeomorph.lean",
+   "module": "Mathlib.Geometry.Manifold.Diffeomorph",
+   "line": 537,
+   "end": 542,
+   "start": 536,
+   "kind": "def"
+  },
+  "Diffeomorph.refl": {
+   "file": "Mathlib/Geometry/Manifold/Diffeomorph.lean",
+   "module": "Mathlib.Geometry.Manifold.Diffeomorph",
+   "line": 173,
+   "end": 176,
+   "start": 172,
+   "kind": "def"
+  },
+  "Diffeomorph.symm": {
+   "file": "Mathlib/Geometry/Manifold/Diffeomorph.lean",
+   "module": "Mathlib.Geometry.Manifold.Diffeomorph",
+   "line": 209,
+   "end": 212,
+   "start": 207,
+   "kind": "def"
+  },
+  "Diffeomorph.toHomeomorph": {
+   "file": "Mathlib/Geometry/Manifold/Diffeomorph.lean",
+   "module": "Mathlib.Geometry.Manifold.Diffeomorph",
+   "line": 267,
+   "end": 268,
+   "start": 266,
+   "kind": "def"
+  },
+  "Diffeomorph.trans": {
+   "file": "Mathlib/Geometry/Manifold/Diffeomorph.lean",
+   "module": "Mathlib.Geometry.Manifold.Diffeomorph",
+   "line": 190,
+   "end": 193,
+   "start": 188,
+   "kind": "def"
+  },
   "Differentiable.eq_const_of_tendsto_cocompact": {
    "file": "Mathlib/Analysis/Complex/Liouville.lean",
    "module": "Mathlib.Analysis.Complex.Liouville",
@@ -19069,6 +19413,22 @@
     "Q847073"
    ]
   },
+  "EuclideanSpace.instChartedSpaceSphere": {
+   "file": "Mathlib/Geometry/Manifold/Instances/Sphere.lean",
+   "module": "Mathlib.Geometry.Manifold.Instances.Sphere",
+   "line": 352,
+   "end": 357,
+   "start": 350,
+   "kind": "instance"
+  },
+  "EuclideanSpace.instIsManifoldSphere": {
+   "file": "Mathlib/Geometry/Manifold/Instances/Sphere.lean",
+   "module": "Mathlib.Geometry.Manifold.Instances.Sphere",
+   "line": 386,
+   "end": 416,
+   "start": 384,
+   "kind": "instance"
+  },
   "EuclideanSpace.norm_eq": {
    "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
@@ -19141,6 +19501,14 @@
    "start": 104,
    "kind": "instance"
   },
+  "FiberBundle.contMDiffAt_extend": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/MDifferentiable.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.MDifferentiable",
+   "line": 716,
+   "end": 726,
+   "start": 716,
+   "kind": "lemma"
+  },
   "FiberBundle.continuousAt_section": {
    "file": "Mathlib/Topology/FiberBundle/Basic.lean",
    "module": "Mathlib.Topology.FiberBundle.Basic",
@@ -19188,6 +19556,14 @@
    "end": 406,
    "start": 341,
    "kind": "theorem"
+  },
+  "FiberBundle.extend": {
+   "file": "Mathlib/Topology/FiberBundle/Basic.lean",
+   "module": "Mathlib.Topology.FiberBundle.Basic",
+   "line": 905,
+   "end": 909,
+   "start": 901,
+   "kind": "def"
   },
   "FiberBundle.homeomorphAt": {
    "file": "Mathlib/Topology/FiberBundle/Basic.lean",
@@ -19524,6 +19900,22 @@
    "line": 40,
    "end": 47,
    "start": 40,
+   "kind": "theorem"
+  },
+  "Filter.EventuallyEq.mfderiv_eq": {
+   "file": "Mathlib/Geometry/Manifold/MFDeriv/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.MFDeriv.Basic",
+   "line": 1107,
+   "end": 1114,
+   "start": 1107,
+   "kind": "theorem"
+  },
+  "Filter.EventuallyEq.mlieBracket_vectorField_eq": {
+   "file": "Mathlib/Geometry/Manifold/VectorField/LieBracket.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorField.LieBracket",
+   "line": 337,
+   "end": 341,
+   "start": 337,
    "kind": "theorem"
   },
   "Filter.Germ": {
@@ -29489,6 +29881,14 @@
    "start": 915,
    "kind": "theorem"
   },
+  "HasMFDerivAt": {
+   "file": "Mathlib/Geometry/Manifold/MFDeriv/Defs.lean",
+   "module": "Mathlib.Geometry.Manifold.MFDeriv.Defs",
+   "line": 315,
+   "end": 319,
+   "start": 307,
+   "kind": "def"
+  },
   "HasOpenCGraph": {
    "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
    "module": "Mathlib.Topology.Semicontinuity.Defs",
@@ -30200,6 +30600,14 @@
    "line": 182,
    "end": 189,
    "start": 180,
+   "kind": "def"
+  },
+  "Homeomorph.chartedSpace": {
+   "file": "Mathlib/Geometry/Manifold/ChartedSpace.lean",
+   "module": "Mathlib.Geometry.Manifold.ChartedSpace",
+   "line": 610,
+   "end": 611,
+   "start": 607,
    "kind": "def"
   },
   "Homeomorph.comp_isStrictMap_iff": {
@@ -35668,6 +36076,14 @@
    "start": 99,
    "kind": "theorem"
   },
+  "IsDiffImmersionAt": {
+   "file": "Mathlib/Geometry/Manifold/ImmersionDiff.lean",
+   "module": "Mathlib.Geometry.Manifold.ImmersionDiff",
+   "line": 64,
+   "end": 64,
+   "start": 59,
+   "kind": "def"
+  },
   "IsDiscrete": {
    "file": "Mathlib/Topology/Constructions.lean",
    "module": "Mathlib.Topology.Constructions",
@@ -36652,6 +37068,70 @@
    "start": 94,
    "kind": "theorem"
   },
+  "IsLocalDiffeomorph": {
+   "file": "Mathlib/Geometry/Manifold/LocalDiffeomorph.lean",
+   "module": "Mathlib.Geometry.Manifold.LocalDiffeomorph",
+   "line": 278,
+   "end": 279,
+   "start": 276,
+   "kind": "def"
+  },
+  "IsLocalDiffeomorph.contMDiff": {
+   "file": "Mathlib/Geometry/Manifold/LocalDiffeomorph.lean",
+   "module": "Mathlib.Geometry.Manifold.LocalDiffeomorph",
+   "line": 327,
+   "end": 328,
+   "start": 326,
+   "kind": "lemma"
+  },
+  "IsLocalDiffeomorph.diffeomorphOfBijective": {
+   "file": "Mathlib/Geometry/Manifold/LocalDiffeomorph.lean",
+   "module": "Mathlib.Geometry.Manifold.LocalDiffeomorph",
+   "line": 375,
+   "end": 401,
+   "start": 374,
+   "kind": "def"
+  },
+  "IsLocalDiffeomorph.isInvertible_mfderiv": {
+   "file": "Mathlib/Geometry/Manifold/LocalDiffeomorph.lean",
+   "module": "Mathlib.Geometry.Manifold.LocalDiffeomorph",
+   "line": 474,
+   "end": 476,
+   "start": 474,
+   "kind": "lemma"
+  },
+  "IsLocalDiffeomorph.isLocalHomeomorph": {
+   "file": "Mathlib/Geometry/Manifold/LocalDiffeomorph.lean",
+   "module": "Mathlib.Geometry.Manifold.LocalDiffeomorph",
+   "line": 350,
+   "end": 354,
+   "start": 349,
+   "kind": "theorem"
+  },
+  "IsLocalDiffeomorph.isOpenMap": {
+   "file": "Mathlib/Geometry/Manifold/LocalDiffeomorph.lean",
+   "module": "Mathlib.Geometry.Manifold.LocalDiffeomorph",
+   "line": 357,
+   "end": 358,
+   "start": 356,
+   "kind": "lemma"
+  },
+  "IsLocalDiffeomorph.mfderivToContinuousLinearEquiv": {
+   "file": "Mathlib/Geometry/Manifold/LocalDiffeomorph.lean",
+   "module": "Mathlib.Geometry.Manifold.LocalDiffeomorph",
+   "line": 464,
+   "end": 467,
+   "start": 462,
+   "kind": "def"
+  },
+  "IsLocalDiffeomorphAt.isInvertible_mfderiv": {
+   "file": "Mathlib/Geometry/Manifold/LocalDiffeomorph.lean",
+   "module": "Mathlib.Geometry.Manifold.LocalDiffeomorph",
+   "line": 444,
+   "end": 446,
+   "start": 444,
+   "kind": "lemma"
+  },
   "IsLocalExtr": {
    "file": "Mathlib/Topology/Order/LocalExtr.lean",
    "module": "Mathlib.Topology.Order.LocalExtr",
@@ -37319,6 +37799,102 @@
    "line": 93,
    "end": 94,
    "start": 92,
+   "kind": "theorem"
+  },
+  "IsMIntegralCurve": {
+   "file": "Mathlib/Geometry/Manifold/IntegralCurve/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.IntegralCurve.Basic",
+   "line": 76,
+   "end": 77,
+   "start": 74,
+   "kind": "def"
+  },
+  "IsMIntegralCurveOn": {
+   "file": "Mathlib/Geometry/Manifold/IntegralCurve/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.IntegralCurve.Basic",
+   "line": 65,
+   "end": 66,
+   "start": 62,
+   "kind": "def"
+  },
+  "IsMIntegralCurveOn.comp_add": {
+   "file": "Mathlib/Geometry/Manifold/IntegralCurve/Transform.lean",
+   "module": "Mathlib.Geometry.Manifold.IntegralCurve.Transform",
+   "line": 41,
+   "end": 48,
+   "start": 41,
+   "kind": "lemma"
+  },
+  "IsMIntegralCurveOn.comp_mul": {
+   "file": "Mathlib/Geometry/Manifold/IntegralCurve/Transform.lean",
+   "module": "Mathlib.Geometry.Manifold.IntegralCurve.Transform",
+   "line": 105,
+   "end": 115,
+   "start": 105,
+   "kind": "lemma"
+  },
+  "IsManifold": {
+   "file": "Mathlib/Geometry/Manifold/IsManifold/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.IsManifold.Basic",
+   "line": 777,
+   "end": 789,
+   "start": 772,
+   "kind": "class"
+  },
+  "IsManifold.compatible_of_mem_maximalAtlas": {
+   "file": "Mathlib/Geometry/Manifold/IsManifold/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.IsManifold.Basic",
+   "line": 882,
+   "end": 885,
+   "start": 882,
+   "kind": "theorem"
+  },
+  "IsManifold.disjointUnion": {
+   "file": "Mathlib/Geometry/Manifold/IsManifold/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.IsManifold.Basic",
+   "line": 961,
+   "end": 980,
+   "start": 959,
+   "kind": "instance"
+  },
+  "IsManifold.maximalAtlas": {
+   "file": "Mathlib/Geometry/Manifold/IsManifold/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.IsManifold.Basic",
+   "line": 868,
+   "end": 869,
+   "start": 866,
+   "kind": "def"
+  },
+  "IsManifold.mem_maximalAtlas_iff_contMDiffOn": {
+   "file": "Mathlib/Geometry/Manifold/ContMDiff/Atlas.lean",
+   "module": "Mathlib.Geometry.Manifold.ContMDiff.Atlas",
+   "line": 203,
+   "end": 207,
+   "start": 203,
+   "kind": "lemma"
+  },
+  "IsManifold.of_discreteTopology": {
+   "file": "Mathlib/Geometry/Manifold/IsManifold/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.IsManifold.Basic",
+   "line": 913,
+   "end": 915,
+   "start": 912,
+   "kind": "theorem"
+  },
+  "IsManifold.prod": {
+   "file": "Mathlib/Geometry/Manifold/IsManifold/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.IsManifold.Basic",
+   "line": 921,
+   "end": 933,
+   "start": 920,
+   "kind": "instance"
+  },
+  "IsManifold.subset_maximalAtlas": {
+   "file": "Mathlib/Geometry/Manifold/IsManifold/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.IsManifold.Basic",
+   "line": 875,
+   "end": 876,
+   "start": 875,
    "kind": "theorem"
   },
   "IsMaxChain": {
@@ -45433,6 +46009,30 @@
    "line": 308,
    "end": 313,
    "start": 307,
+   "kind": "theorem"
+  },
+  "Manifold.IsImmersion": {
+   "file": "Mathlib/Geometry/Manifold/Immersion.lean",
+   "module": "Mathlib.Geometry.Manifold.Immersion",
+   "line": 802,
+   "end": 803,
+   "start": 790,
+   "kind": "def"
+  },
+  "Manifold.IsSmoothEmbedding": {
+   "file": "Mathlib/Geometry/Manifold/SmoothEmbedding.lean",
+   "module": "Mathlib.Geometry.Manifold.SmoothEmbedding",
+   "line": 70,
+   "end": 72,
+   "start": 67,
+   "kind": "structure"
+  },
+  "Manifold.metrizableSpace": {
+   "file": "Mathlib/Geometry/Manifold/Metrizable.lean",
+   "module": "Mathlib.Geometry.Manifold.Metrizable",
+   "line": 31,
+   "end": 38,
+   "start": 29,
    "kind": "theorem"
   },
   "Manifold.pathELength": {
@@ -56938,6 +57538,22 @@
    "start": 881,
    "kind": "theorem"
   },
+  "OpenPartialHomeomorph.contDiffOn_univUnitBall_symm": {
+   "file": "Mathlib/Analysis/InnerProductSpace/Calculus.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.Calculus",
+   "line": 359,
+   "end": 368,
+   "start": 359,
+   "kind": "theorem"
+  },
+  "OpenPartialHomeomorph.contDiff_univUnitBall": {
+   "file": "Mathlib/Analysis/InnerProductSpace/Calculus.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.Calculus",
+   "line": 353,
+   "end": 357,
+   "start": 353,
+   "kind": "theorem"
+  },
   "OpenPartialHomeomorph.continuousAt_iff_continuousAt_comp_left": {
    "file": "Mathlib/Topology/OpenPartialHomeomorph/Continuity.lean",
    "module": "Mathlib.Topology.OpenPartialHomeomorph.Continuity",
@@ -62772,6 +63388,14 @@
    "start": 201,
    "kind": "def"
   },
+  "PointDerivation": {
+   "file": "Mathlib/Geometry/Manifold/DerivationBundle.lean",
+   "module": "Mathlib.Geometry.Manifold.DerivationBundle",
+   "line": 92,
+   "end": 93,
+   "start": 89,
+   "kind": "abbrev"
+  },
   "PointwiseConvergenceCLM": {
    "file": "Mathlib/Topology/Algebra/Module/Spaces/PointwiseConvergenceCLM.lean",
    "module": "Mathlib.Topology.Algebra.Module.Spaces.PointwiseConvergenceCLM",
@@ -64836,6 +65460,30 @@
    "line": 51,
    "end": 57,
    "start": 50,
+   "kind": "theorem"
+  },
+  "Projectivization": {
+   "file": "Mathlib/LinearAlgebra/Projectivization/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.Projectivization.Basic",
+   "line": 47,
+   "end": 47,
+   "start": 45,
+   "kind": "def"
+  },
+  "Projectivization.instTopologicalSpace": {
+   "file": "Mathlib/Topology/Algebra/Projectivization.lean",
+   "module": "Mathlib.Topology.Algebra.Projectivization",
+   "line": 47,
+   "end": 48,
+   "start": 46,
+   "kind": "instance"
+  },
+  "Projectivization.isOpenQuotientMap_mk'": {
+   "file": "Mathlib/Topology/Algebra/Projectivization.lean",
+   "module": "Mathlib.Topology.Algebra.Projectivization",
+   "line": 86,
+   "end": 87,
+   "start": 86,
    "kind": "theorem"
   },
   "ProperSMul": {
@@ -67227,6 +67875,38 @@
    "line": 704,
    "end": 705,
    "start": 703,
+   "kind": "theorem"
+  },
+  "Real.smoothTransition": {
+   "file": "Mathlib/Analysis/SpecialFunctions/SmoothTransition.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.SmoothTransition",
+   "line": 147,
+   "end": 148,
+   "start": 145,
+   "kind": "def"
+  },
+  "Real.smoothTransition.contDiff": {
+   "file": "Mathlib/Analysis/SpecialFunctions/SmoothTransition.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.SmoothTransition",
+   "line": 206,
+   "end": 209,
+   "start": 205,
+   "kind": "theorem"
+  },
+  "Real.smoothTransition.eq_one_iff_one_le": {
+   "file": "Mathlib/Analysis/SpecialFunctions/SmoothTransition.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.SmoothTransition",
+   "line": 200,
+   "end": 203,
+   "start": 200,
+   "kind": "theorem"
+  },
+  "Real.smoothTransition.zero_iff_nonpos": {
+   "file": "Mathlib/Analysis/SpecialFunctions/SmoothTransition.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.SmoothTransition",
+   "line": 166,
+   "end": 167,
+   "start": 165,
    "kind": "theorem"
   },
   "Real.strictConcaveOn_rpow": {
@@ -72805,6 +73485,78 @@
    "start": 82,
    "kind": "instance"
   },
+  "SmoothBumpFunction": {
+   "file": "Mathlib/Geometry/Manifold/BumpFunction.lean",
+   "module": "Mathlib.Geometry.Manifold.BumpFunction",
+   "line": 69,
+   "end": 70,
+   "start": 57,
+   "kind": "structure"
+  },
+  "SmoothBumpFunction.contMDiff": {
+   "file": "Mathlib/Geometry/Manifold/BumpFunction.lean",
+   "module": "Mathlib.Geometry.Manifold.BumpFunction",
+   "line": 295,
+   "end": 300,
+   "start": 294,
+   "kind": "theorem"
+  },
+  "SmoothBumpFunction.contMDiff_smul": {
+   "file": "Mathlib/Geometry/Manifold/BumpFunction.lean",
+   "module": "Mathlib.Geometry.Manifold.BumpFunction",
+   "line": 310,
+   "end": 320,
+   "start": 308,
+   "kind": "theorem"
+  },
+  "SmoothBumpFunction.eventuallyEq_one": {
+   "file": "Mathlib/Geometry/Manifold/BumpFunction.lean",
+   "module": "Mathlib.Geometry.Manifold.BumpFunction",
+   "line": 171,
+   "end": 172,
+   "start": 171,
+   "kind": "theorem"
+  },
+  "SmoothBumpFunction.hasCompactSupport": {
+   "file": "Mathlib/Geometry/Manifold/BumpFunction.lean",
+   "module": "Mathlib.Geometry.Manifold.BumpFunction",
+   "line": 265,
+   "end": 267,
+   "start": 265,
+   "kind": "theorem"
+  },
+  "SmoothBumpFunction.mem_Icc": {
+   "file": "Mathlib/Geometry/Manifold/BumpFunction.lean",
+   "module": "Mathlib.Geometry.Manifold.BumpFunction",
+   "line": 154,
+   "end": 157,
+   "start": 154,
+   "kind": "theorem"
+  },
+  "SmoothBumpFunction.nhds_basis_tsupport": {
+   "file": "Mathlib/Geometry/Manifold/BumpFunction.lean",
+   "module": "Mathlib.Geometry.Manifold.BumpFunction",
+   "line": 273,
+   "end": 281,
+   "start": 270,
+   "kind": "theorem"
+  },
+  "SmoothPartitionOfUnity": {
+   "file": "Mathlib/Geometry/Manifold/PartitionOfUnity.lean",
+   "module": "Mathlib.Geometry.Manifold.PartitionOfUnity",
+   "line": 123,
+   "end": 133,
+   "start": 117,
+   "kind": "structure"
+  },
+  "SmoothPartitionOfUnity.IsSubordinate": {
+   "file": "Mathlib/Geometry/Manifold/PartitionOfUnity.lean",
+   "module": "Mathlib.Geometry.Manifold.PartitionOfUnity",
+   "line": 275,
+   "end": 276,
+   "start": 273,
+   "kind": "def"
+  },
   "SmoothPartitionOfUnity.exists_isSubordinate": {
    "file": "Mathlib/Geometry/Manifold/PartitionOfUnity.lean",
    "module": "Mathlib.Geometry.Manifold.PartitionOfUnity",
@@ -75724,6 +76476,52 @@
    "start": 133,
    "kind": "instance"
   },
+  "TangentBundle": {
+   "file": "Mathlib/Geometry/Manifold/IsManifold/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.IsManifold.Basic",
+   "line": 1083,
+   "end": 1083,
+   "start": 1080,
+   "kind": "abbrev",
+   "wikidata": [
+    "Q746550"
+   ]
+  },
+  "TangentBundle.contMDiffVectorBundle": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/Tangent.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.Tangent",
+   "line": 324,
+   "end": 329,
+   "start": 324,
+   "kind": "lemma"
+  },
+  "TangentSpace": {
+   "file": "Mathlib/Geometry/Manifold/IsManifold/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.IsManifold.Basic",
+   "line": 1033,
+   "end": 1036,
+   "start": 1026,
+   "kind": "def",
+   "wikidata": [
+    "Q909601"
+   ]
+  },
+  "TangentSpace.fiberBundle": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/Tangent.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.Tangent",
+   "line": 187,
+   "end": 188,
+   "start": 187,
+   "kind": "instance"
+  },
+  "TangentSpace.vectorBundle": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/Tangent.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.Tangent",
+   "line": 190,
+   "end": 191,
+   "start": 190,
+   "kind": "instance"
+  },
   "TemperedDistribution": {
    "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
    "module": "Mathlib.Analysis.Distribution.TemperedDistribution",
@@ -77896,6 +78694,14 @@
    "start": 276,
    "kind": "theorem"
   },
+  "TopologicalSpace.Opens.instChartedSpace": {
+   "file": "Mathlib/Geometry/Manifold/HasGroupoid.lean",
+   "module": "Mathlib.Geometry.Manifold.HasGroupoid",
+   "line": 284,
+   "end": 290,
+   "start": 283,
+   "kind": "instance"
+  },
   "TopologicalSpace.Opens.instFrame": {
    "file": "Mathlib/Topology/Sets/Opens.lean",
    "module": "Mathlib.Topology.Sets.Opens",
@@ -78689,6 +79495,14 @@
    "end": 600,
    "start": 593,
    "kind": "theorem"
+  },
+  "Topology.IsClosedEmbedding.of_continuous_injective_isClosedMap": {
+   "file": "Mathlib/Topology/Maps/Basic.lean",
+   "module": "Mathlib.Topology.Maps.Basic",
+   "line": 846,
+   "end": 851,
+   "start": 846,
+   "kind": "lemma"
   },
   "Topology.IsClosedEmbedding.paracompactSpace": {
    "file": "Mathlib/Topology/Compactness/Paracompact.lean",
@@ -79690,6 +80504,14 @@
    "line": 1012,
    "end": 1014,
    "start": 1011,
+   "kind": "theorem"
+  },
+  "Topology.IsOpenEmbedding.of_continuous_injective_isOpenMap": {
+   "file": "Mathlib/Topology/Maps/Basic.lean",
+   "module": "Mathlib.Topology.Maps.Basic",
+   "line": 760,
+   "end": 765,
+   "start": 760,
    "kind": "theorem"
   },
   "Topology.IsOpenEmbedding.preimage_closedPoints": {
@@ -83247,6 +84069,14 @@
    "start": 143,
    "kind": "def"
   },
+  "Units.contMDiff_val": {
+   "file": "Mathlib/Geometry/Manifold/Instances/UnitsOfNormedAlgebra.lean",
+   "module": "Mathlib.Geometry.Manifold.Instances.UnitsOfNormedAlgebra",
+   "line": 60,
+   "end": 61,
+   "start": 58,
+   "kind": "lemma"
+  },
   "Units.continuous_iff": {
    "file": "Mathlib/Topology/Algebra/Constructions.lean",
    "module": "Mathlib.Topology.Algebra.Constructions",
@@ -83870,6 +84700,78 @@
    "end": 756,
    "start": 748,
    "kind": "instance"
+  },
+  "VectorField.leibniz_identity_mlieBracket": {
+   "file": "Mathlib/Geometry/Manifold/VectorField/LieBracket.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorField.LieBracket",
+   "line": 1152,
+   "end": 1160,
+   "start": 1150,
+   "kind": "lemma"
+  },
+  "VectorField.lieBracket": {
+   "file": "Mathlib/Analysis/Calculus/VectorField.lean",
+   "module": "Mathlib.Analysis.Calculus.VectorField",
+   "line": 58,
+   "end": 59,
+   "start": 56,
+   "kind": "def"
+  },
+  "VectorField.mlieBracket": {
+   "file": "Mathlib/Geometry/Manifold/VectorField/LieBracket.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorField.LieBracket",
+   "line": 69,
+   "end": 70,
+   "start": 68,
+   "kind": "def"
+  },
+  "VectorField.mlieBracket_add_left": {
+   "file": "Mathlib/Geometry/Manifold/VectorField/LieBracket.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorField.LieBracket",
+   "line": 544,
+   "end": 547,
+   "start": 544,
+   "kind": "lemma"
+  },
+  "VectorField.mlieBracket_const_smul_left": {
+   "file": "Mathlib/Geometry/Manifold/VectorField/LieBracket.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorField.LieBracket",
+   "line": 517,
+   "end": 520,
+   "start": 517,
+   "kind": "lemma"
+  },
+  "VectorField.mlieBracket_smul_left": {
+   "file": "Mathlib/Geometry/Manifold/VectorField/LieBracket.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorField.LieBracket",
+   "line": 504,
+   "end": 509,
+   "start": 500,
+   "kind": "lemma"
+  },
+  "VectorField.mlieBracket_smul_right": {
+   "file": "Mathlib/Geometry/Manifold/VectorField/LieBracket.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorField.LieBracket",
+   "line": 480,
+   "end": 485,
+   "start": 476,
+   "kind": "lemma"
+  },
+  "VectorField.mlieBracket_swap": {
+   "file": "Mathlib/Geometry/Manifold/VectorField/LieBracket.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorField.LieBracket",
+   "line": 165,
+   "end": 166,
+   "start": 165,
+   "kind": "lemma"
+  },
+  "VectorField.mpullback_mlieBracket": {
+   "file": "Mathlib/Geometry/Manifold/VectorField/LieBracket.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorField.LieBracket",
+   "line": 906,
+   "end": 913,
+   "start": 906,
+   "kind": "lemma"
   },
   "VectorFourier.fourierIntegral_comp_add_right": {
    "file": "Mathlib/Analysis/Fourier/FourierTransform.lean",
@@ -87466,6 +88368,14 @@
     ]
    ]
   },
+  "chartedSpaceSelf": {
+   "file": "Mathlib/Geometry/Manifold/ChartedSpace.lean",
+   "module": "Mathlib.Geometry.Manifold.ChartedSpace",
+   "line": 342,
+   "end": 346,
+   "start": 341,
+   "kind": "instance"
+  },
   "circleAverage_of_differentiable_on_off_countable": {
    "file": "Mathlib/Analysis/Complex/MeanValue.lean",
    "module": "Mathlib.Analysis.Complex.MeanValue",
@@ -88399,6 +89309,14 @@
    "start": 848,
    "kind": "theorem"
   },
+  "contDiffGroupoid": {
+   "file": "Mathlib/Geometry/Manifold/IsManifold/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.IsManifold.Basic",
+   "line": 673,
+   "end": 674,
+   "start": 671,
+   "kind": "def"
+  },
   "contDiffOn_infty": {
    "file": "Mathlib/Analysis/Calculus/ContDiff/Defs.lean",
    "module": "Mathlib.Analysis.Calculus.ContDiff.Defs",
@@ -88429,6 +89347,126 @@
    "line": 98,
    "end": 99,
    "start": 96,
+   "kind": "theorem"
+  },
+  "contMDiffAt_iff_of_mem_maximalAtlas": {
+   "file": "Mathlib/Geometry/Manifold/ContMDiff/Defs.lean",
+   "module": "Mathlib.Geometry.Manifold.ContMDiff.Defs",
+   "line": 426,
+   "end": 433,
+   "start": 426,
+   "kind": "theorem"
+  },
+  "contMDiffOn_iff_contDiffOn": {
+   "file": "Mathlib/Geometry/Manifold/ContMDiff/NormedSpace.lean",
+   "module": "Mathlib.Geometry.Manifold.ContMDiff.NormedSpace",
+   "line": 62,
+   "end": 64,
+   "start": 62,
+   "kind": "theorem"
+  },
+  "contMDiffOn_iff_of_mem_maximalAtlas": {
+   "file": "Mathlib/Geometry/Manifold/ContMDiff/Defs.lean",
+   "module": "Mathlib.Geometry.Manifold.ContMDiff.Defs",
+   "line": 473,
+   "end": 479,
+   "start": 473,
+   "kind": "theorem"
+  },
+  "contMDiff_circleExp": {
+   "file": "Mathlib/Geometry/Manifold/Instances/Sphere.lean",
+   "module": "Mathlib.Geometry.Manifold.Instances.Sphere",
+   "line": 594,
+   "end": 595,
+   "start": 593,
+   "kind": "theorem"
+  },
+  "contMDiff_coe_sphere": {
+   "file": "Mathlib/Geometry/Manifold/Instances/Sphere.lean",
+   "module": "Mathlib.Geometry.Manifold.Instances.Sphere",
+   "line": 423,
+   "end": 435,
+   "start": 422,
+   "kind": "theorem"
+  },
+  "contMDiff_const": {
+   "file": "Mathlib/Geometry/Manifold/ContMDiff/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.ContMDiff.Basic",
+   "line": 189,
+   "end": 193,
+   "start": 189,
+   "kind": "theorem"
+  },
+  "contMDiff_equivTangentBundleProd": {
+   "file": "Mathlib/Geometry/Manifold/ContMDiffMFDeriv.lean",
+   "module": "Mathlib.Geometry.Manifold.ContMDiffMFDeriv",
+   "line": 479,
+   "end": 483,
+   "start": 477,
+   "kind": "lemma"
+  },
+  "contMDiff_equivTangentBundleProd_symm": {
+   "file": "Mathlib/Geometry/Manifold/ContMDiffMFDeriv.lean",
+   "module": "Mathlib.Geometry.Manifold.ContMDiffMFDeriv",
+   "line": 487,
+   "end": 590,
+   "start": 485,
+   "kind": "lemma"
+  },
+  "contMDiff_fst": {
+   "file": "Mathlib/Geometry/Manifold/ContMDiff/Constructions.lean",
+   "module": "Mathlib.Geometry.Manifold.ContMDiff.Constructions",
+   "line": 122,
+   "end": 122,
+   "start": 122,
+   "kind": "theorem"
+  },
+  "contMDiff_id": {
+   "file": "Mathlib/Geometry/Manifold/ContMDiff/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.ContMDiff.Basic",
+   "line": 150,
+   "end": 152,
+   "start": 150,
+   "kind": "theorem"
+  },
+  "contMDiff_neg_sphere": {
+   "file": "Mathlib/Geometry/Manifold/Instances/Sphere.lean",
+   "module": "Mathlib.Geometry.Manifold.Instances.Sphere",
+   "line": 465,
+   "end": 470,
+   "start": 464,
+   "kind": "theorem"
+  },
+  "contMDiff_of_contMDiffOn_iUnion_of_isOpen": {
+   "file": "Mathlib/Geometry/Manifold/ContMDiff/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.ContMDiff.Basic",
+   "line": 348,
+   "end": 352,
+   "start": 348,
+   "kind": "lemma"
+  },
+  "contMDiff_prod_iff": {
+   "file": "Mathlib/Geometry/Manifold/ContMDiff/Constructions.lean",
+   "module": "Mathlib.Geometry.Manifold.ContMDiff.Constructions",
+   "line": 206,
+   "end": 209,
+   "start": 206,
+   "kind": "theorem"
+  },
+  "contMDiff_snd": {
+   "file": "Mathlib/Geometry/Manifold/ContMDiff/Constructions.lean",
+   "module": "Mathlib.Geometry.Manifold.ContMDiff.Constructions",
+   "line": 158,
+   "end": 158,
+   "start": 158,
+   "kind": "theorem"
+  },
+  "contMDiff_subtypeVal": {
+   "file": "Mathlib/Geometry/Manifold/ContMDiff/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.ContMDiff.Basic",
+   "line": 367,
+   "end": 369,
+   "start": 367,
    "kind": "theorem"
   },
   "continuousAt_const": {
@@ -89830,6 +90868,22 @@
    "start": 25,
    "kind": "theorem"
   },
+  "equivTangentBundleProd": {
+   "file": "Mathlib/Geometry/Manifold/ContMDiffMFDeriv.lean",
+   "module": "Mathlib.Geometry.Manifold.ContMDiffMFDeriv",
+   "line": 465,
+   "end": 468,
+   "start": 463,
+   "kind": "def"
+  },
+  "equivTangentBundleProd_eq_tangentMap_prod_tangentMap": {
+   "file": "Mathlib/Geometry/Manifold/ContMDiffMFDeriv.lean",
+   "module": "Mathlib.Geometry.Manifold.ContMDiffMFDeriv",
+   "line": 470,
+   "end": 473,
+   "start": 470,
+   "kind": "lemma"
+  },
   "equivalence_of_manyOneEquiv": {
    "file": "Mathlib/Computability/Reduce.lean",
    "module": "Mathlib.Computability.Reduce",
@@ -90014,6 +91068,22 @@
    "start": 139,
    "kind": "lemma"
   },
+  "exists_contMDiffMap_forall_mem_convex_of_local": {
+   "file": "Mathlib/Geometry/Manifold/PartitionOfUnity.lean",
+   "module": "Mathlib.Geometry.Manifold.PartitionOfUnity",
+   "line": 646,
+   "end": 652,
+   "start": 638,
+   "kind": "theorem"
+  },
+  "exists_contMDiffMap_one_nhds_of_subset_interior": {
+   "file": "Mathlib/Geometry/Manifold/PartitionOfUnity.lean",
+   "module": "Mathlib.Geometry.Manifold.PartitionOfUnity",
+   "line": 530,
+   "end": 538,
+   "start": 527,
+   "kind": "theorem"
+  },
   "exists_continuousMap_one_of_isCompact_subset_isOpen": {
    "file": "Mathlib/Topology/UrysohnsLemma.lean",
    "module": "Mathlib.Topology.UrysohnsLemma",
@@ -90104,6 +91174,21 @@
    "end": 89,
    "start": 82,
    "kind": "theorem"
+  },
+  "exists_embedding_euclidean_of_compact": {
+   "file": "Mathlib/Geometry/Manifold/WhitneyEmbedding.lean",
+   "module": "Mathlib.Geometry.Manifold.WhitneyEmbedding",
+   "line": 132,
+   "end": 139,
+   "start": 129,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q1306095",
+     "Whitney embedding theorem"
+    ]
+   ]
   },
   "exists_extension_norm_eq": {
    "file": "Mathlib/Analysis/Normed/Module/HahnBanach.lean",
@@ -90256,6 +91341,22 @@
    "end": 1047,
    "start": 1044,
    "kind": "theorem"
+  },
+  "exists_isMIntegralCurveAt_of_contMDiffAt_boundaryless": {
+   "file": "Mathlib/Geometry/Manifold/IntegralCurve/ExistUnique.lean",
+   "module": "Mathlib.Geometry.Manifold.IntegralCurve.ExistUnique",
+   "line": 121,
+   "end": 125,
+   "start": 119,
+   "kind": "lemma"
+  },
+  "exists_isMIntegralCurve_of_isMIntegralCurveOn": {
+   "file": "Mathlib/Geometry/Manifold/IntegralCurve/UniformTime.lean",
+   "module": "Mathlib.Geometry.Manifold.IntegralCurve.UniformTime",
+   "line": 168,
+   "end": 221,
+   "start": 163,
+   "kind": "lemma"
   },
   "exists_isOpen_singleton_of_isOpen_finite": {
    "file": "Mathlib/Topology/Separation/Basic.lean",
@@ -91620,6 +92721,14 @@
    "start": 24,
    "kind": "theorem"
   },
+  "hasFDerivWithinAt_tangentCoordChange": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/Tangent.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.Tangent",
+   "line": 164,
+   "end": 171,
+   "start": 164,
+   "kind": "lemma"
+  },
   "hasFPowerSeriesOn_cauchy_integral": {
    "file": "Mathlib/MeasureTheory/Integral/CircleIntegral.lean",
    "module": "Mathlib.MeasureTheory.Integral.CircleIntegral",
@@ -91955,6 +93064,14 @@
    "start": 82,
    "kind": "def"
   },
+  "injective_mvfderiv_subtypeVal_sphere": {
+   "file": "Mathlib/Geometry/Manifold/Instances/Sphere.lean",
+   "module": "Mathlib.Geometry.Manifold.Instances.Sphere",
+   "line": 528,
+   "end": 549,
+   "start": 526,
+   "kind": "theorem"
+  },
   "injective_stoneCechUnit_of_t35Space": {
    "file": "Mathlib/Topology/Separation/CompletelyRegular.lean",
    "module": "Mathlib.Topology.Separation.CompletelyRegular",
@@ -92107,6 +93224,14 @@
    "line": 294,
    "end": 312,
    "start": 293,
+   "kind": "instance"
+  },
+  "instIsManifoldModelSpace": {
+   "file": "Mathlib/Geometry/Manifold/IsManifold/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.IsManifold.Basic",
+   "line": 803,
+   "end": 806,
+   "start": 802,
    "kind": "instance"
   },
   "instLocallyPathConnectedSpace": {
@@ -93676,6 +94801,30 @@
    "line": 135,
    "end": 146,
    "start": 135,
+   "kind": "theorem"
+  },
+  "isMIntegralCurveAt_eventuallyEq_of_contMDiffAt_boundaryless": {
+   "file": "Mathlib/Geometry/Manifold/IntegralCurve/ExistUnique.lean",
+   "module": "Mathlib.Geometry.Manifold.IntegralCurve.ExistUnique",
+   "line": 178,
+   "end": 182,
+   "start": 178,
+   "kind": "theorem"
+  },
+  "isMIntegralCurveOn_Ioo_eqOn_of_contMDiff_boundaryless": {
+   "file": "Mathlib/Geometry/Manifold/IntegralCurve/ExistUnique.lean",
+   "module": "Mathlib.Geometry.Manifold.IntegralCurve.ExistUnique",
+   "line": 228,
+   "end": 234,
+   "start": 228,
+   "kind": "theorem"
+  },
+  "isMIntegralCurve_Ioo_eq_of_contMDiff_boundaryless": {
+   "file": "Mathlib/Geometry/Manifold/IntegralCurve/ExistUnique.lean",
+   "module": "Mathlib.Geometry.Manifold.IntegralCurve.ExistUnique",
+   "line": 254,
+   "end": 257,
+   "start": 254,
    "kind": "theorem"
   },
   "isMeagre_biUnion": {
@@ -96279,6 +97428,78 @@
    "start": 158,
    "kind": "instance"
   },
+  "mfderiv": {
+   "file": "Mathlib/Geometry/Manifold/MFDeriv/Defs.lean",
+   "module": "Mathlib.Geometry.Manifold.MFDeriv.Defs",
+   "line": 337,
+   "end": 342,
+   "start": 335,
+   "kind": "def"
+  },
+  "mfderiv_comp": {
+   "file": "Mathlib/Geometry/Manifold/MFDeriv/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.MFDeriv.Basic",
+   "line": 1243,
+   "end": 1246,
+   "start": 1243,
+   "kind": "theorem"
+  },
+  "mfderiv_comp_apply": {
+   "file": "Mathlib/Geometry/Manifold/MFDeriv/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.MFDeriv.Basic",
+   "line": 1252,
+   "end": 1255,
+   "start": 1252,
+   "kind": "theorem"
+  },
+  "mfderiv_const": {
+   "file": "Mathlib/Geometry/Manifold/MFDeriv/SpecificFunctions.lean",
+   "module": "Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions",
+   "line": 194,
+   "end": 196,
+   "start": 193,
+   "kind": "theorem"
+  },
+  "mfderiv_eq_fderiv": {
+   "file": "Mathlib/Geometry/Manifold/MFDeriv/NormedSpace.lean",
+   "module": "Mathlib.Geometry.Manifold.MFDeriv.NormedSpace",
+   "line": 770,
+   "end": 774,
+   "start": 769,
+   "kind": "theorem"
+  },
+  "mfderiv_fst": {
+   "file": "Mathlib/Geometry/Manifold/MFDeriv/SpecificFunctions.lean",
+   "module": "Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions",
+   "line": 305,
+   "end": 308,
+   "start": 304,
+   "kind": "theorem"
+  },
+  "mfderiv_id": {
+   "file": "Mathlib/Geometry/Manifold/MFDeriv/SpecificFunctions.lean",
+   "module": "Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions",
+   "line": 147,
+   "end": 148,
+   "start": 146,
+   "kind": "theorem"
+  },
+  "mfderiv_prod_eq_add_apply": {
+   "file": "Mathlib/Geometry/Manifold/MFDeriv/SpecificFunctions.lean",
+   "module": "Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions",
+   "line": 619,
+   "end": 624,
+   "start": 616,
+   "kind": "theorem"
+  },
+  "mfderiv_snd": {
+   "file": "Mathlib/Geometry/Manifold/MFDeriv/SpecificFunctions.lean",
+   "module": "Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions",
+   "line": 364,
+   "end": 367,
+   "start": 363,
+   "kind": "theorem"
+  },
   "minimalPrimes": {
    "file": "Mathlib/RingTheory/Ideal/MinimalPrime/Basic.lean",
    "module": "Mathlib.RingTheory.Ideal.MinimalPrime.Basic",
@@ -97685,6 +98906,14 @@
    "start": 142,
    "kind": "theorem"
   },
+  "prodChartedSpace": {
+   "file": "Mathlib/Geometry/Manifold/ChartedSpace.lean",
+   "module": "Mathlib.Geometry.Manifold.ChartedSpace",
+   "line": 448,
+   "end": 454,
+   "start": 446,
+   "kind": "instance"
+  },
   "properSpace_iff_isProperMap_dist": {
    "file": "Mathlib/Topology/MetricSpace/ProperSpace/Lemmas.lean",
    "module": "Mathlib.Topology.MetricSpace.ProperSpace.Lemmas",
@@ -97861,6 +99090,14 @@
    "start": 167,
    "kind": "theorem"
   },
+  "range_mvfderiv_subtypeVal": {
+   "file": "Mathlib/Geometry/Manifold/Instances/Sphere.lean",
+   "module": "Mathlib.Geometry.Manifold.Instances.Sphere",
+   "line": 487,
+   "end": 518,
+   "start": 483,
+   "kind": "theorem"
+  },
   "range_stereographic_symm": {
    "file": "Mathlib/Geometry/Manifold/Instances/Sphere.lean",
    "module": "Mathlib.Geometry.Manifold.Instances.Sphere",
@@ -98014,6 +99251,14 @@
    "line": 506,
    "end": 507,
    "start": 506,
+   "kind": "theorem"
+  },
+  "restr_mem_maximalAtlas": {
+   "file": "Mathlib/Geometry/Manifold/HasGroupoid.lean",
+   "module": "Mathlib.Geometry.Manifold.HasGroupoid",
+   "line": 197,
+   "end": 200,
+   "start": 195,
    "kind": "theorem"
   },
   "riesz_lemma": {
@@ -98532,6 +99777,14 @@
    "start": 110,
    "kind": "theorem"
   },
+  "smoothSheafCommRing.eval": {
+   "file": "Mathlib/Geometry/Manifold/Sheaf/Smooth.lean",
+   "module": "Mathlib.Geometry.Manifold.Sheaf.Smooth",
+   "line": 354,
+   "end": 355,
+   "start": 352,
+   "kind": "def"
+  },
   "smul_connectedComponent": {
    "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
    "module": "Mathlib.Topology.Algebra.Group.Basic",
@@ -99015,6 +100268,14 @@
    "start": 246,
    "kind": "def"
   },
+  "stereographic'": {
+   "file": "Mathlib/Geometry/Manifold/Instances/Sphere.lean",
+   "module": "Mathlib.Geometry.Manifold.Instances.Sphere",
+   "line": 336,
+   "end": 340,
+   "start": 332,
+   "kind": "def"
+  },
   "stoneCechExtend": {
    "file": "Mathlib/Topology/Compactification/StoneCech.lean",
    "module": "Mathlib.Topology.Compactification.StoneCech",
@@ -99373,6 +100634,54 @@
    "line": 786,
    "end": 788,
    "start": 783,
+   "kind": "theorem"
+  },
+  "tangentBundleModelSpaceDiffeomorph": {
+   "file": "Mathlib/Geometry/Manifold/MFDeriv/Tangent.lean",
+   "module": "Mathlib.Geometry.Manifold.MFDeriv.Tangent",
+   "line": 119,
+   "end": 123,
+   "start": 117,
+   "kind": "def"
+  },
+  "tangentCoordChange": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/Tangent.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.Tangent",
+   "line": 145,
+   "end": 146,
+   "start": 139,
+   "kind": "abbrev"
+  },
+  "tangentCoordChange_comp": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/Tangent.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.Tangent",
+   "line": 157,
+   "end": 162,
+   "start": 157,
+   "kind": "lemma"
+  },
+  "tangentCoordChange_self": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/Tangent.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.Tangent",
+   "line": 151,
+   "end": 155,
+   "start": 151,
+   "kind": "lemma"
+  },
+  "tangentMap_comp": {
+   "file": "Mathlib/Geometry/Manifold/MFDeriv/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.MFDeriv.Basic",
+   "line": 1288,
+   "end": 1290,
+   "start": 1288,
+   "kind": "theorem"
+  },
+  "tangentMap_id": {
+   "file": "Mathlib/Geometry/Manifold/MFDeriv/SpecificFunctions.lean",
+   "module": "Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions",
+   "line": 156,
+   "end": 156,
+   "start": 155,
    "kind": "theorem"
   },
   "taylorWithinEval": {
