@@ -63,7 +63,7 @@ The right-hand side tends to $\|f'(t)\|$. Every limit point of the difference qu
 
 % history
 
-Grönwall's inequality on this page is a scalar inequality controlling a continuous function by the lower limit of its right difference quotients. No source stating these hypotheses was opened, so the page does not attribute it.
+Grönwall's inequality on this page bounds the norm of a continuous curve in a real normed space when a right derivative exists and its norm is at most a linear function of the norm of the curve. The comparison for the norm uses a scalar inequality: a continuous real function is controlled by the lower limit of its right difference quotients. No source stating these hypotheses was opened, so the page does not attribute the inequality.
 
 % formalisation-note
 
