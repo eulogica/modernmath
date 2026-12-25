@@ -10672,6 +10672,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Abelian.mono_cokernel_map_of_isPullback",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/CommSq.lean",
+  "kind": "lemma",
+  "line": 134,
+  "labels": [
+   "thm:diagram-lemmas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Abelian.mono_inl_of_isColimit",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Abelian/Basic.lean",
@@ -10825,6 +10838,19 @@
   "line": 101,
   "labels": [
    "prop:creation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Adjunction.isIso_unit_app_iff_mem_essImage",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Adjunction/FullyFaithful.lean",
+  "kind": "lemma",
+  "line": 218,
+  "labels": [
+   "thm:associated-sheaf"
   ],
   "sha256": null,
   "group": 2,
@@ -11355,6 +11381,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Functor.Elements.isInitialOfCorepresentableBy",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Elements.lean",
+  "kind": "def",
+  "line": 343,
+  "labels": [
+   "cor:representing-object-unique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.Elements.isInitialOfRepresentableBy",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Elements.lean",
+  "kind": "def",
+  "line": 331,
+  "labels": [
+   "cor:representing-object-unique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Functor.EssSurj",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/EssentialImage.lean",
@@ -11716,6 +11768,19 @@
   "line": 580,
   "labels": [
    "def:universal-element"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.sheafPullbackConstruction.preservesFiniteLimits",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Sites/Pullback.lean",
+  "kind": "instance",
+  "line": 98,
+  "labels": [
+   "prop:direct-inverse-image"
   ],
   "sha256": null,
   "group": 2,
@@ -12375,6 +12440,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Limits.HasLimitOfHasProductsOfHasEqualizers.buildIsLimit",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Constructions/LimitsOfProductsAndEqualizers.lean",
+  "kind": "def",
+  "line": 78,
+  "labels": [
+   "thm:limits-products-equalisers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Limits.HasLimits",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Limits/HasLimits.lean",
@@ -12988,19 +13066,6 @@
   "review": "Mathlib"
  },
  {
-  "decl": "CategoryTheory.Limits.hasLimit_of_equalizer_and_product",
-  "source": "mathlib",
-  "file": "Mathlib/CategoryTheory/Limits/Constructions/LimitsOfProductsAndEqualizers.lean",
-  "kind": "theorem",
-  "line": 112,
-  "labels": [
-   "thm:limits-products-equalisers"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
   "decl": "CategoryTheory.Limits.hasLimitsOfShape_iff_isLeftAdjoint_const",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Limits/ConeCategory.lean",
@@ -13047,6 +13112,32 @@
   "line": 298,
   "labels": [
    "def:additive-category"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.isPullback_equalizer_prod",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/Pullback/Equalizer.lean",
+  "kind": "lemma",
+  "line": 29,
+  "labels": [
+   "thm:limits-products-equalisers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.isPushout_coequalizer_coprod",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/Pullback/Equalizer.lean",
+  "kind": "lemma",
+  "line": 42,
+  "labels": [
+   "thm:limits-products-equalisers"
   ],
   "sha256": null,
   "group": 2,
@@ -13136,6 +13227,19 @@
   "file": "Mathlib/CategoryTheory/Monad/Algebra.lean",
   "kind": "structure",
   "line": 69,
+  "labels": [
+   "def:eilenberg-moore"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Monad.Algebra.eilenbergMoore",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monad/Algebra.lean",
+  "kind": "instance",
+  "line": 134,
   "labels": [
    "def:eilenberg-moore"
   ],
@@ -13548,6 +13652,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Presieve.IsSeparatedFor.of_mono",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Sites/IsSheafFor.lean",
+  "kind": "lemma",
+  "line": 738,
+  "labels": [
+   "thm:associated-sheaf"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Presieve.IsSheaf",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Sites/SheafOfTypes.lean",
@@ -13941,6 +14058,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Sieve.sieveOfSubfunctor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Sites/Sieves/Presheaf.lean",
+  "kind": "def",
+  "line": 90,
+  "labels": [
+   "def:sieve"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Sieve.sieveOfSubfunctor_functorInclusion",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Sites/Sieves/Presheaf.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "def:sieve"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.SingleObj.groupoid",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/SingleObj.lean",
@@ -14313,6 +14456,19 @@
   "line": 383,
   "labels": [
    "def:sheaf-on-site"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.kernelCokernelCompSequence_exact",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/DiagramLemmas/KernelCokernelComp.lean",
+  "kind": "lemma",
+  "line": 214,
+  "labels": [
+   "thm:diagram-lemmas"
   ],
   "sha256": null,
   "group": 2,
@@ -55215,6 +55371,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsSimpleModule.lsmul_surjective_of_isAlgClosed",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/AlgebraRepresentation/Basic.lean",
+  "kind": "theorem",
+  "line": 38,
+  "labels": [
+   "cor:closed-field-transitive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsSimpleRing",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/SimpleRing/Defs.lean",
@@ -55552,6 +55721,19 @@
   "line": 321,
   "labels": [
    "thm:koenig-ordered-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsTopologicalAddGroup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Defs.lean",
+  "kind": "class",
+  "line": 100,
+  "labels": [
+   "def:topological-module"
   ],
   "sha256": null,
   "group": 2,
@@ -69379,7 +69561,8 @@
   "kind": "theorem",
   "line": 579,
   "labels": [
-   "cor:density-finite"
+   "cor:density-finite",
+   "thm:primitive-structure"
   ],
   "sha256": null,
   "group": 2,
@@ -70070,6 +70253,19 @@
   "line": 589,
   "labels": [
    "prop:action-period"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulActionHom.End.mulOppositeEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/Hom.lean",
+  "kind": "def",
+  "line": 568,
+  "labels": [
+   "cor:cayley"
   ],
   "sha256": null,
   "group": 2,
@@ -89082,6 +89278,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.nonempty_algEquiv_or",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/Polynomial/Basic.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "thm:frobenius"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.norm_fourier_le_integral_norm",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Fourier/FourierTransform.lean",
@@ -99089,6 +99298,19 @@
   "line": 795,
   "labels": [
    "prop:finite-complemented"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.FG.eq_bot_of_le_jacobson_smul",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Jacobson/Radical.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "thm:nakayama"
   ],
   "sha256": null,
   "group": 2,
@@ -111955,6 +112177,7 @@
   "line": 356,
   "labels": [
    "prop:completion-map",
+   "thm:ring-completion",
    "thm:weil-completion"
   ],
   "sha256": null,
@@ -136366,6 +136589,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Ideal.isTopologicalRingQuotient",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Algebra/Ring/TwoSidedIdeal/Basic.lean",
+  "kind": "instance",
+  "line": 62,
+  "labels": [
+   "prop:ring-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Ideal.isTwoSided_closure",
   "source": "tauceti",
   "file": "TauCeti/Topology/Algebra/Ring/TwoSidedIdeal/Basic.lean",
@@ -136641,19 +136877,6 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "IsSemisimpleModule.exists_forall_lsmul_eq",
-  "source": "tauceti",
-  "file": "TauCeti/RingTheory/Semisimple/Burnside.lean",
-  "kind": "theorem",
-  "line": 108,
-  "labels": [
-   "cor:closed-field-transitive"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
   "decl": "IsSemisimpleRing.exists_mul_mul_eq_self",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/Semisimple/Regular.lean",
@@ -136740,6 +136963,19 @@
   "line": 52,
   "labels": [
    "prop:compact-operators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.exists_comp_comp_eq_self",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/LinearMap/PseudoInverse.lean",
+  "kind": "theorem",
+  "line": 33,
+  "labels": [
+   "prop:regular-j-semisimple"
   ],
   "sha256": null,
   "group": 2,
@@ -137184,6 +137420,32 @@
   "line": 86,
   "labels": [
    "thm:convex-weakly-lsc"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RingEquiv.card_simpleSubmoduleClasses_eq_of_pi",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Semisimple/Wedderburn/Blocks.lean",
+  "kind": "theorem",
+  "line": 132,
+  "labels": [
+   "thm:wedderburn-artin"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RingEquiv.wedderburn_blocks_unique",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Semisimple/Wedderburn/Uniqueness.lean",
+  "kind": "theorem",
+  "line": 47,
+  "labels": [
+   "thm:wedderburn-artin"
   ],
   "sha256": null,
   "group": 2,
@@ -139874,6 +140136,19 @@
   "line": 113,
   "labels": [
    "def:exact-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsLeftPerfectRing",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Jacobson/LeftPerfect.lean",
+  "kind": "class",
+  "line": 63,
+  "labels": [
+   "thm:semisimple-j-semisimple"
   ],
   "sha256": null,
   "group": 2,
@@ -143820,19 +144095,6 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "TauCeti.exists_isIrreducible_finrank_eq",
-  "source": "tauceti",
-  "file": "TauCeti/RepresentationTheory/CharacterTable/IrreducibleClassification.lean",
-  "kind": "theorem",
-  "line": 123,
-  "labels": [
-   "cor:group-algebra-closed"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
   "decl": "TauCeti.exists_isMinOn_of_isSeqClosed_of_isBounded_sublevel",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Variational/MinimizingSequence.lean",
@@ -143956,7 +144218,8 @@
   "kind": "theorem",
   "line": 198,
   "labels": [
-   "thm:group-algebra-structure"
+   "thm:group-algebra-structure",
+   "thm:wedderburn-artin"
   ],
   "sha256": null,
   "group": 2,
@@ -144408,6 +144671,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isEmpty_equiv_blockRepresentation",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/CharacterTable/BlockRepresentation.lean",
+  "kind": "theorem",
+  "line": 132,
+  "labels": [
+   "cor:group-algebra-closed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isFredholm_iff_exists_isCompactOperator_comp_sub_one",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Fredholm/CompactPerturbation.lean",
@@ -144441,6 +144717,32 @@
   "line": 111,
   "labels": [
    "prop:identity-minus-compact-index"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isIrreducible_blockRepresentation",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/CharacterTable/BlockRepresentation.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "cor:group-algebra-closed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isLeftPerfectRing_tfae",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Preadditive/ModCat/LeftPerfect/SingleObj.lean",
+  "kind": "theorem",
+  "line": 266,
+  "labels": [
+   "thm:semisimple-j-semisimple"
   ],
   "sha256": null,
   "group": 2,
@@ -144844,19 +145146,6 @@
   "line": 79,
   "labels": [
    "thm:scott"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
-  "decl": "TauCeti.ringEquivEndEnd",
-  "source": "tauceti",
-  "file": "TauCeti/RingTheory/Semisimple/DoubleCentralizer.lean",
-  "kind": "def",
-  "line": 126,
-  "labels": [
-   "thm:primitive-structure"
   ],
   "sha256": null,
   "group": 2,
@@ -145344,6 +145633,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TopCat.Presheaf.EtaleSpace.isLocalHomeomorph_base",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Sheaves/EtaleSpace.lean",
+  "kind": "theorem",
+  "line": 156,
+  "labels": [
+   "thm:sheaves-etale"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopCat.Presheaf.EtaleSpace.isOpenEmbedding_germSection",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Sheaves/EtaleSpace.lean",
+  "kind": "theorem",
+  "line": 118,
+  "labels": [
+   "thm:sheaves-etale"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TwoSidedIdeal.coe_map_subset_closure_image",
   "source": "tauceti",
   "file": "TauCeti/Topology/Algebra/Ring/TwoSidedIdeal/Basic.lean",
@@ -145364,6 +145679,19 @@
   "line": 103,
   "labels": [
    "prop:ring-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "UniformSpace.Completion.continuousSMul",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Algebra/UniformMulAction.lean",
+  "kind": "instance",
+  "line": 91,
+  "labels": [
+   "prop:module-constructions"
   ],
   "sha256": null,
   "group": 2,

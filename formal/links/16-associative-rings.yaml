@@ -28,7 +28,9 @@ thm:schur:
       As an instance, the structure of a division ring on the ring of
       endomorphisms of a simple module, whose product is composition.
       LinearMap.bijective_or_eq_zero in the same file is the form for maps
-      between two simple modules.
+      between two simple modules. Endomorphisms act on the left there; on the
+      page they act on the right, which gives the opposite ring, again a
+      division ring.
     checked: 2026-12-25
 
 def:chain-conditions:
@@ -39,10 +41,11 @@ def:chain-conditions:
       and set_has_maximal_iff_noetherian is its equivalence with the maximal
       condition; IsArtinian R M says that strict inclusion of submodules is
       well-founded. IsNoetherianRing and IsArtinianRing are the left-sided
-      notions, without Left in the name; the two-sided ones have no name. A
-      CompositionSeries of the lattice of submodules may start and end
-      anywhere, so 0 and M are to be prescribed as its ends; jordan_holder is
-      the Jordan–Hölder theorem for such lattices.
+      notions, without Left in the name; for the two-sided ones no name was
+      found in Mathlib. A CompositionSeries of the lattice of submodules may
+      start and end anywhere, so 0 and M are to be prescribed as its ends;
+      jordan_holder is the Jordan–Hölder theorem, for every weakly lower
+      modular lattice, of which the lattice of submodules is an example.
     checked: 2026-12-25
 
 prop:chain-conditions:
@@ -78,7 +81,7 @@ thm:semisimple-ring:
     note: >-
       The implication (6) ⇒ (1), and with it (5) ⇒ (1), from the weaker
       assumption that R/I is projective for every maximal left ideal I. The
-      implications from (4) and (7) are not stated there.
+      implications from (4) and (7) are not part of it.
     checked: 2026-12-25
 
 cor:semisimple-chain:
@@ -128,6 +131,18 @@ thm:wedderburn-artin:
       ring. The uniqueness of the factors and the number of simple modules are
       not part of these declarations.
     checked: 2026-11-29
+  - decl: [TauCeti.exists_ringEquiv_pi_matrix_end_mulOpposite_blockMultiplicity, RingEquiv.wedderburn_blocks_unique, RingEquiv.card_simpleSubmoduleClasses_eq_of_pi]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is the existence, with one factor for each class of
+      simple left modules S, over the opposite of End(S), a division ring by
+      Schur's lemma; endomorphisms act on the left there. The second is the
+      uniqueness of the factors, up to a permutation and isomorphisms of the
+      division rings. The third says that the number of factors of any such
+      product is the number of classes of simple left ideals, and by the first
+      every simple module is isomorphic to a left ideal.
+    checked: 2026-12-25
 
 cor:left-right-semisimple:
   - decl: [isSemisimpleRing_mulOpposite_iff, isSemisimpleRing_iff_pi_matrix_divisionRing]
@@ -144,8 +159,8 @@ thm:simple-artinian:
     note: >-
       The equivalence of (1), (2), and (3), the implication (1) ⇒ (4), and its
       converse as the case of one factor of the third declaration. The last one
-      gives the statement on the right-hand side. The uniqueness of n and D is
-      not in Mathlib.
+      gives the statement on the right-hand side. The uniqueness of n and D was
+      not found in Mathlib.
     checked: 2026-12-25
   - decl: TauCeti.wedderburn_data_unique
     source: tauceti
@@ -224,24 +239,24 @@ cor:density-finite:
     checked: 2026-12-25
 
 thm:primitive-structure:
-  - decl: [Module.End.instDivisionRing, jacobson_density]
+  - decl: [Module.End.instDivisionRing, jacobson_density, Module.Finite.toModuleEnd_moduleEnd_surjective]
     match: partial
     note: >-
       The first statement: k is a division ring by Schur's lemma, and R acts
       densely on V, the map R → End(V) being injective because V is faithful.
-      Neither the notion of a primitive ring nor the two cases, artinian and
-      not, are in Mathlib.
+      If V is finitely generated over k, the last declaration says that R →
+      End(V) is onto, so that R ≅ End(V). Primitive rings, and the two cases R
+      artinian and not, were not found in Mathlib.
     checked: 2026-12-25
-  - decl: [LinearIndependent.exists_smul_eq, TauCeti.ringEquivEndEnd]
+  - decl: LinearIndependent.exists_smul_eq
     source: tauceti
     match: partial
     note: >-
-      The first is density in the form of Definition~\ref{def:dense-action} for
-      a division ring: finitely many linearly independent vectors can be moved
-      to any vectors by an element of R. The second is the isomorphism R ≅
-      End(V) when V is faithful and finite over k. That V is finite-dimensional
-      when R is artinian, and the case in which R is not artinian, are not
-      among these declarations.
+      Density in the form of Definition~\ref{def:dense-action} for a division
+      ring: finitely many linearly independent vectors can be moved to any
+      vectors by an element of R. That V is finite-dimensional when R is
+      artinian, and the case in which R is not artinian, are not among these
+      declarations.
     checked: 2026-12-25
 
 thm:two-transitive:
@@ -250,7 +265,7 @@ thm:two-transitive:
     note: >-
       The first equivalence: M is simple if and only if it is non-zero and
       every non-zero vector can be moved to any vector by an element of R. The
-      part on 2-transitive rings is not there.
+      part on 2-transitive rings was not found in Mathlib.
     checked: 2026-12-25
   - decl: LinearIndependent.exists_smul_eq
     source: tauceti
@@ -258,19 +273,19 @@ thm:two-transitive:
     note: >-
       One implication of the second part: if V is simple, R acts densely on V
       over the ring of all its R-linear endomorphisms. That 2-transitivity
-      forces this ring to be k is not there.
+      forces this ring to be k is not part of it.
     checked: 2026-12-25
 
 cor:closed-field-transitive:
-  - decl: IsSemisimpleModule.exists_forall_lsmul_eq
-    source: tauceti
+  - decl: IsSimpleModule.lsmul_surjective_of_isAlgClosed
     match: partial
     note: >-
-      Burnside's theorem for finitely many pairwise non-isomorphic simple
-      modules over an algebra A over an algebraically closed field; the first
-      statement is the case of one module V and a subalgebra A = R of End(V).
+      Burnside's theorem: if V is a simple module, of finite dimension over k,
+      of an algebra A over an algebraically closed field k, then A maps onto
+      End(V). The first statement is the case of a subalgebra A = R of End(V).
       The counterexample over a field that is not algebraically closed is not
-      there.
+      part of it. Tau Ceti has the theorem for finitely many pairwise
+      non-isomorphic simple modules, IsSemisimpleModule.exists_forall_lsmul_eq.
     checked: 2026-12-25
 
 thm:regular-characterisations:
@@ -281,12 +296,15 @@ thm:regular-characterisations:
       Over a von Neumann regular ring every finitely generated left ideal is
       generated by an idempotent, and is therefore a direct summand; the notion
       is the same for the opposite ring, which gives right ideals. So (1)
-      implies (2), (3), and (4). The equivalence of (1) and (5) is there for
+      implies (2), (3), and (4). The equivalence of (1) and (5) is stated for
       modules over a preadditive category, flatness being the condition that
       every finite relation is trivial; the last declaration identifies the
       regularity of a ring with that of the category with one object whose
       modules are the left modules. The converses from (2)–(4), and (6), are
-      not there.
+      not among these declarations. A further characterisation is
+      TauCeti.isVonNeumannRegularRing_iff_finitelyPresented_projective: R is
+      von Neumann regular if and only if every finitely presented left module,
+      in the universe of R, is projective.
     checked: 2026-12-25
 
 def:complemented-modular:
@@ -297,8 +315,9 @@ def:complemented-modular:
       and an independent finite family. IsModularLattice asks only for the
       inequality (a ∨ b) ∧ c ≤ a ∨ (b ∧ c) for a ≤ c, the other one being
       automatic, and SupIndep that each member of the family is disjoint from
-      the join of any others. Perspectivity and the order of a lattice are not
-      in Mathlib.
+      the join of any others; in a modular lattice this gives the condition of
+      the page, by Finset.SupIndep.disjoint_sup_sup. Perspectivity and the
+      order of a lattice were not found in Mathlib.
     checked: 2026-12-25
 
 thm:principal-right-ideal-lattice:
@@ -310,7 +329,8 @@ thm:principal-right-ideal-lattice:
       and over a von Neumann regular ring every finitely generated left ideal
       is generated by an idempotent, so that sums of principal left ideals are
       principal. The converse in the first statement, the lattice of principal
-      ideals, the anti-isomorphism in (2), and (3) are not there.
+      ideals, the anti-isomorphism in (2), and (3) are not among these
+      declarations.
     checked: 2026-12-25
 
 def:unit-regular:
@@ -319,7 +339,7 @@ def:unit-regular:
     note: >-
       Directly finite and stably finite rings; the first is defined for monoids
       and applies to the multiplication of R. Unit-regular elements and rings,
-      and stable range one, are not in Mathlib.
+      and stable range one, were not found in Mathlib.
     checked: 2026-12-25
   - decl: [TauCeti.HasStableRangeLE, TauCeti.hasStableRangeLE_one_iff]
     source: tauceti
@@ -327,7 +347,7 @@ def:unit-regular:
     note: >-
       Stable range one is HasStableRangeLE R 1, and the second declaration
       gives it the form on the page: if ax + by = 1, there is c with a + bc
-      invertible. Unit-regular elements and rings are not there.
+      invertible. Unit-regular elements and rings were not found in Tau Ceti.
     checked: 2026-12-25
 
 thm:wedderburn-little:
@@ -346,28 +366,35 @@ cor:finite-subgroups-division:
       finite ring without zero divisors, and such a ring is a field. That the
       finite subgroups are cyclic in positive characteristic is stated only for
       the units of a commutative domain (isCyclic_subgroup_units), and the
-      example of the quaternion group is not there.
+      example of the quaternion group is not among these declarations.
     checked: 2026-12-25
 
 thm:frobenius:
+  - decl: Real.nonempty_algEquiv_or
+    match: partial
+    note: >-
+      The commutative case: an algebraic field extension of ℝ, of any
+      dimension, is isomorphic to ℝ or to ℂ. The non-commutative case was not
+      found in Mathlib.
+    checked: 2026-12-25
   - decl: TauCeti.nonempty_algEquiv_real_or_quaternion
     source: tauceti
     match: partial
     note: >-
       The theorem for division algebras of finite dimension whose centre is ℝ:
-      they are isomorphic to ℝ or to ℍ. Algebraic division algebras of infinite
-      dimension, the case ℂ, in which the centre is larger, and other real
-      closed fields are not covered.
+      they are isomorphic to ℝ or to ℍ. The commutative case, with ℂ, is the
+      declaration of Mathlib. That a division algebra algebraic over ℝ has
+      finite dimension, and other real closed fields, are not covered.
     checked: 2026-12-25
 
 def:centrally-finite:
   - decl: [Subring.center, Subring.centralizer]
     match: partial
     note: >-
-      The centre and the centraliser of a subset, as subrings of any ring.
-      Centrally finite division rings have no name in Mathlib, where the
-      condition is that D is a finite module over its centre, and neither have
-      maximal subfields.
+      The centre and the centraliser of a subset, as subrings of any ring. No
+      name for centrally finite division rings was found in Mathlib, where the
+      condition is written as that D is a finite module over its centre, and
+      none for maximal subfields.
     checked: 2026-12-25
 
 thm:tensor-division:
@@ -376,8 +403,8 @@ thm:tensor-division:
     note: >-
       The centraliser of A ⊗ 1 in A ⊗ B is the image of Z(A) ⊗ B, if B is free
       as a module; for A = D and Z(D) = F this is 1 ⊗ D′. The statement on the
-      centre of R is not written out, and the one on simple algebras is not in
-      Mathlib.
+      centre of R is not written out, and the one on simple algebras was not
+      found in Mathlib.
     checked: 2026-12-25
   - decl: IsSimpleRing.tensorProduct
     source: tauceti
@@ -386,7 +413,7 @@ thm:tensor-division:
       The tensor product of a simple algebra whose centre is F and a simple
       algebra is simple, which contains the case of division algebras. Neither
       factor needs finite dimension. That R is artinian when D′ has finite
-      dimension is not stated.
+      dimension is not among these declarations.
     checked: 2026-12-25
 
 thm:double-centraliser:
@@ -400,7 +427,7 @@ thm:double-centraliser:
       simple subalgebras B of a central simple algebra A of finite dimension.
       On the page only K has to be of finite dimension; that case, the
       equivalence of the three conditions, and the isomorphism with M_r(L) are
-      not there.
+      not among these declarations.
     checked: 2026-12-25
 
 cor:centrally-finite-tensor:
@@ -410,7 +437,7 @@ cor:centrally-finite-tensor:
     note: >-
       The isomorphisms of the second part, for all central simple algebras of
       finite dimension, which are Azumaya algebras by the last declaration. The
-      criterion by artinian rings is not there.
+      criterion by artinian rings is not among these declarations.
     checked: 2026-12-25
 
 thm:maximal-subfields:
@@ -480,7 +507,7 @@ thm:brauer-group:
       The first two give the inverse and the isomorphism D ⊗ Dᵒᵖ ≅ Mₙ(k), the
       others that the dimension of D is a square r² and that there is a
       subfield of degree r over k, separable over k. That every maximal
-      subfield has degree r is not there.
+      subfield has degree r is not among these declarations.
     checked: 2026-12-25
 
 def:jacobson-radical:
@@ -500,8 +527,8 @@ lem:jacobson-radical:
       The first declaration for the ideal I = 0, with the second, is (1) ⇔ (2):
       z(1 + xy) = 1 has a solution z for every x, the sign being absorbed in x.
       The third contains (1) ⇒ (3), even for semisimple modules. The
-      implication (3) ⇒ (1) and statement (4) are not there for non-commutative
-      rings.
+      implication (3) ⇒ (1) and statement (4) were not found in Mathlib for
+      non-commutative rings.
     checked: 2026-12-25
   - decl: [TauCeti.Ring.mem_jacobson_iff_isUnit_one_add_mul_left, TauCeti.Ring.mem_jacobson_iff_isUnit_one_add_mul_right]
     source: tauceti
@@ -510,7 +537,7 @@ lem:jacobson-radical:
       The equivalence of (1) and (4), which on the page has a factor on both
       sides: y is in the radical if and only if 1 + xy is a unit for every x,
       and likewise with 1 + yz. As the radical is a two-sided ideal, this gives
-      (4). The equivalence with (3) is not there.
+      (4). The equivalence with (3) is not among these declarations.
     checked: 2026-12-25
 
 cor:jacobson-radical:
@@ -522,14 +549,14 @@ cor:jacobson-radical:
       largest left ideal A with 1 + A contained in the group of units. The
       second identifies the radical of the opposite ring, that is, the
       intersection of the maximal right ideals, with that of R. The description
-      by annihilators of simple modules is not there.
+      by annihilators of simple modules is not among these declarations.
     checked: 2026-12-25
 
 def:j-semisimple:
   - decl: [Ring.jacobson_quotient_of_le, Ring.jacobson_quotient_jacobson]
     match: partial
     note: >-
-      The two statements on quotients. There is no name for J-semisimple rings
+      The two statements on quotients. No name for J-semisimple rings was found
       in Mathlib, which writes Ring.jacobson R = ⊥, and the statement on simple
       modules is not among these declarations.
     checked: 2026-12-25
@@ -546,13 +573,16 @@ lem:nil-radical:
     checked: 2026-12-25
 
 thm:nakayama:
-  - decl: Submodule.eq_bot_of_le_smul_of_le_jacobson
+  - decl: [Submodule.FG.eq_bot_of_le_jacobson_smul, Submodule.eq_bot_of_le_smul_of_le_jacobson]
     match: partial
     note: >-
-      For commutative rings, the implication (1) ⇒ (2): if an ideal I is
-      contained in the Jacobson radical and a finitely generated module N
-      satisfies N ⊆ IN, then N = 0.
-    checked: 2026-11-29
+      The implication (1) ⇒ (2). The first declaration is for left modules over
+      any ring: if N is finitely generated and N ⊆ (rad R)N, then N = 0; for a
+      left ideal J contained in rad R, JN = N implies the hypothesis. The
+      second is for commutative rings, with an ideal I ⊆ rad R. Statement (3)
+      follows from the first declaration for M/N, which is not written out; the
+      implications from (2) and (3) to (1) are not among these declarations.
+    checked: 2026-12-25
 
 thm:semisimple-j-semisimple:
   - decl: [IsArtinianRing.isSemisimpleRing_iff_jacobson, IsSemisimpleRing.jacobson_eq_bot, IsSemisimpleModule.finite_tfae]
@@ -561,18 +591,30 @@ thm:semisimple-j-semisimple:
       The equivalence of (1) and (2): a left artinian ring is semisimple if and
       only if its radical is zero, and semisimple rings are J-semisimple and,
       as finitely generated semisimple modules, left artinian. Statement (3) is
-      not there.
+      not among these declarations.
     checked: 2026-12-25
-
-prop:regular-j-semisimple:
-  - decl: [TauCeti.IsVonNeumannRegularRing.jacobson_eq_bot, IsArtinianRing.isSemisimpleRing_iff_forall_exists_mul_mul_eq_self]
+  - decl: [TauCeti.isLeftPerfectRing_tfae, TauCeti.IsLeftPerfectRing]
     source: tauceti
     match: partial
     note: >-
-      The first statement, and the second one for left artinian rings: such a
-      ring is semisimple if and only if it is von Neumann regular. That left
-      noetherian is enough, and the statements on endomorphism rings, are
-      missing.
+      The step (3) ⇒ (1), not stated as such: by the first declaration the DCC
+      on principal right ideals is equivalent to being left perfect, which
+      includes that the quotient by the radical is semisimple. For left ideals,
+      as here, pass to the opposite ring.
+    checked: 2026-12-25
+
+prop:regular-j-semisimple:
+  - decl: [TauCeti.IsVonNeumannRegularRing.jacobson_eq_bot, IsArtinianRing.isSemisimpleRing_iff_forall_exists_mul_mul_eq_self, LinearMap.exists_comp_comp_eq_self]
+    source: tauceti
+    match: partial
+    note: >-
+      The first statement; the second one for left artinian rings: such a ring
+      is semisimple if and only if it is von Neumann regular; and, as the case
+      M = N of the last declaration, that the endomorphism ring of a semisimple
+      module is von Neumann regular (left modules there; for right modules pass
+      to the opposite ring). That left noetherian is enough in the second
+      statement, and that the endomorphism ring of an infinite-dimensional
+      vector space is not semisimple, are not among these declarations.
     checked: 2026-12-25
 
 prop:algebraic-radical:
@@ -585,8 +627,8 @@ prop:algebraic-radical:
       ideal of algebraic elements is contained in the radical if and only if
       its only idempotent is 0; and nil left ideals are contained in the
       radical. So the radical of an algebraic algebra is its largest nil ideal,
-      which is not stated. The case of an algebra of small dimension is
-      missing.
+      which is not written out. The case of an algebra of small dimension is
+      not among these declarations.
     checked: 2026-12-25
 
 prop:primitive-ideals:
@@ -595,7 +637,7 @@ prop:primitive-ideals:
     note: >-
       Half of the last statement: the radical annihilates every semisimple
       module, so a ring with a faithful one is J-semisimple. Primitive rings
-      and ideals are not in Mathlib.
+      and ideals were not found in Mathlib.
     checked: 2026-12-25
 
 prop:primitive-implications:
@@ -604,7 +646,7 @@ prop:primitive-implications:
     note: >-
       The radical annihilates every simple module, so a ring with a faithful
       simple module, that is, a left primitive ring, is J-semisimple. The other
-      statements are not there.
+      statements are not among these declarations.
     checked: 2026-12-25
   - decl: TauCeti.faithfulSMul_of_isSimpleRing
     source: tauceti
@@ -613,7 +655,7 @@ prop:primitive-implications:
       Every non-zero module over a simple ring is faithful, in particular every
       simple one, so that a simple ring is left primitive and, by the same
       statement for the opposite ring, right primitive. The other statements
-      are not there.
+      are not among these declarations.
     checked: 2026-12-25
 
 prop:artinian-primitive:
@@ -628,10 +670,10 @@ prop:artinian-primitive:
     match: partial
     note: >-
       The second equivalence, for all semiprimary rings, among which are the
-      left artinian ones: R is semisimple if and only if xRx = 0 implies x = 0,
-      which is the criterion for semiprime rings of
-      Proposition~\ref{prop:prime-ring}. The equivalences for simple rings are
-      not there.
+      left artinian ones: R is semisimple if and only if xRx = 0 implies x = 0.
+      This condition says that R is semiprime: if xRx = 0, the ideal RxR has
+      square zero, and if I² = 0, then xRx = 0 for x in I. The equivalences for
+      simple rings are not among these declarations.
     checked: 2026-12-25
 
 thm:artinian-radical-nilpotent:
@@ -639,8 +681,8 @@ thm:artinian-radical-nilpotent:
     match: partial
     note: >-
       The first statement. That nilpotent and nil one-sided ideals lie in the
-      radical, which gives the others, is not in Mathlib for non-commutative
-      rings.
+      radical, which gives the others, was not found in Mathlib for
+      non-commutative rings.
     checked: 2026-12-25
   - decl: [TauCeti.Ring.mem_jacobson_of_forall_isNilpotent_mul, TauCeti.Ring.mem_jacobson_mulOpposite_iff]
     source: tauceti
@@ -677,7 +719,7 @@ def:goldie-conditions:
       essential if it meets every non-zero element. For right ideals of A, take
       the lattice of submodules of A over the opposite ring. Finite-dimensional
       rings, chain conditions on annihilators, the singular ideal, and Goldie
-      rings are neither here nor in Mathlib.
+      rings were not found in Mathlib or Tau Ceti.
     checked: 2026-12-25
 
 lem:maschke-annihilator:
@@ -710,7 +752,7 @@ prop:infinite-group-ring:
       The main step: for an infinite group G, a finitely generated projective
       module over the group ring that is finitely generated over the
       coefficients is zero. If kG were semisimple, the trivial module k would
-      be projective, hence zero; this conclusion is not stated.
+      be projective, hence zero; this conclusion is not written out.
     checked: 2026-12-25
 
 thm:group-algebra-structure:
@@ -723,8 +765,8 @@ thm:group-algebra-structure:
       S, over the opposite of the endomorphism ring of S, since endomorphisms
       act on the left there. The size of a block is the number of copies of S
       in the ring; that it is the dimension of S over its endomorphism ring is
-      not stated. The second one is the dimension count for such a product, to
-      be applied to the quotient by the radical.
+      not among these declarations. The second one is the dimension count for
+      such a product, to be applied to the quotient by the radical.
     checked: 2026-12-25
 
 cor:group-algebra-closed:
@@ -734,17 +776,18 @@ cor:group-algebra-closed:
       The decomposition, for a finite-dimensional semisimple algebra over an
       algebraically closed field; that kG is semisimple is Maschke's theorem,
       an instance without a name in Mathlib/RepresentationTheory/Maschke.lean.
-      The meaning of the sizes and the sum of squares are not in Mathlib.
+      That the sizes are the dimensions of the irreducible representations, and
+      the sum of their squares, were not found in Mathlib.
     checked: 2026-12-25
-  - decl: [TauCeti.exists_algEquiv_pi_matrix, AlgEquiv.sum_sq_eq_card_of_pi_matrix, TauCeti.exists_nonempty_equiv_blockRepresentation, TauCeti.exists_isIrreducible_finrank_eq]
+  - decl: [TauCeti.exists_algEquiv_pi_matrix, AlgEquiv.sum_sq_eq_card_of_pi_matrix, TauCeti.isIrreducible_blockRepresentation, TauCeti.isEmpty_equiv_blockRepresentation, TauCeti.exists_nonempty_equiv_blockRepresentation]
     source: tauceti
     match: same
     note: >-
       In order: the decomposition of kG; the sum of the squares of the sizes,
-      which holds for every such decomposition; every irreducible
-      representation is the one carried by a block, on the column vectors of
-      that block; and the size of a block is the dimension of an irreducible
-      representation.
+      which holds for every such decomposition; each block carries an
+      irreducible representation, on the column vectors of that block, so that
+      its size is the dimension; different blocks carry inequivalent ones; and
+      every irreducible representation is equivalent to that of a block.
     checked: 2026-12-25
 
 def:group-ring:
@@ -753,8 +796,8 @@ def:group-ring:
     note: >-
       Defined for every semiring R and every type G with a multiplication; an
       element is a finitely supported function on G, and rg is written
-      MonoidAlgebra.single g r. Trivial units have no name in Mathlib; in Tau
-      Ceti they are the values of MonoidAlgebra.unitsSingle.
+      MonoidAlgebra.single g r. No name for trivial units was found in Mathlib;
+      in Tau Ceti they are the values of MonoidAlgebra.unitsSingle.
     checked: 2026-12-25
 
 thm:left-orderable-group-rings:
@@ -767,7 +810,7 @@ thm:left-orderable-group-rings:
       the other two, RG has no zero divisors if R has none, which is an
       instance without a name in
       Mathlib/Algebra/MonoidAlgebra/NoZeroDivisors.lean. The statement on units
-      is not in Mathlib.
+      was not found in Mathlib.
     checked: 2026-12-25
   - decl: MonoidAlgebra.isUnit_iff_exists_single
     source: tauceti
@@ -805,11 +848,11 @@ def:ring-of-fractions:
     match: partial
     note: >-
       Mathlib constructs the left ring of fractions, for a left Ore set S; for
-      the right one, pass to the opposite ring. It has no name for a ring with
-      the properties required here, nor their uniqueness statement. The other
-      declarations give the homomorphism from R and the equality of two
-      fractions, which contains the condition on the kernel. The universal
-      property is at Theorem~\ref{thm:ore}.
+      the right one, pass to the opposite ring. A name for a ring with the
+      properties required here, and the statement of its uniqueness, were not
+      found in Mathlib. The other declarations give the homomorphism from R and
+      the equality of two fractions, which contains the condition on the
+      kernel. The universal property is at Theorem~\ref{thm:ore}.
     checked: 2026-12-25
 
 thm:ore:
@@ -820,7 +863,7 @@ thm:ore:
       elements of S become invertible, every element is a fraction, the
       universal property, and the injectivity if sa = 0 implies a = 0 for s in
       S. That the Ore conditions are necessary for a ring of fractions to exist
-      is not there.
+      is not among these declarations.
     checked: 2026-12-25
 
 def:classical-quotients:
@@ -831,18 +874,18 @@ def:classical-quotients:
       nonZeroDivisors R, without a name of its own, when S is a left Ore set;
       the second declaration gives this condition. The embedding of R is
       OreLocalization.numeratorHom_inj. That the condition is necessary is not
-      there. For right quotients, pass to the opposite ring.
+      among these declarations. For right quotients, pass to the opposite ring.
     checked: 2026-12-25
 
 def:ore-domain:
   - decl: [OreLocalization.nonempty_oreSet_iff_of_noZeroDivisors, OreLocalization.oreSetComm]
     match: partial
     note: >-
-      Ore domains have no name. The first declaration, for S the set of
-      non-zero elements of a domain, says that S is a left Ore set if and only
-      if for all a in the domain and s in S there are b in the domain and t in
-      S with ta = bs; the second one covers the commutative rings. For right
-      Ore domains, pass to the opposite ring.
+      No name for Ore domains was found in Mathlib. The first declaration, for
+      S the set of non-zero elements of a domain, says that S is a left Ore set
+      if and only if for all a in the domain and s in S there are b in the
+      domain and t in S with ta = bs; the second one covers the commutative
+      rings. For right Ore domains, pass to the opposite ring.
     checked: 2026-12-25
 
 cor:ore-domain:
@@ -853,8 +896,8 @@ cor:ore-domain:
       of which has the form s⁻¹r, and which has the universal property. That
       this ring is a division ring is an instance without a name in
       Mathlib/RingTheory/OreLocalization/Ring.lean. The uniqueness of the
-      division ring of fractions is not stated. For right Ore domains, pass to
-      the opposite ring.
+      division ring of fractions is not among these declarations. For right Ore
+      domains, pass to the opposite ring.
     checked: 2026-12-25
 
 prop:non-ore:
@@ -885,7 +928,8 @@ thm:ring-neighbourhoods:
       AddGroupFilterBasis, defines a ring topology in which it is a basis of
       neighbourhoods of 0. The last declaration is the form for a given
       topology. That the neighbourhoods of 0 in a topological ring have these
-      properties, and the uniqueness of the topology, are not stated for rings.
+      properties, and the uniqueness of the topology, are not among these
+      declarations.
     checked: 2026-12-25
 
 prop:ring-ideals:
@@ -898,38 +942,39 @@ prop:ring-ideals:
       subring, quotients of non-commutative rings by two-sided ideals, and the
       statement on division rings are not among these declarations.
     checked: 2026-12-25
-  - decl: [Ideal.isTwoSided_closure, TwoSidedIdeal.topologicalClosure, TwoSidedIdeal.coe_map_subset_closure_image]
+  - decl: [Ideal.isTwoSided_closure, TwoSidedIdeal.topologicalClosure, TwoSidedIdeal.coe_map_subset_closure_image, Ideal.isTopologicalRingQuotient]
     source: tauceti
     match: partial
     note: >-
       Closures of two-sided ideals, for rings with an identity and in general.
-      The last declaration says, for a homomorphism with dense image, that the
+      The third declaration says, for a homomorphism with dense image, that the
       ideal generated by the image of a two-sided ideal I is contained in the
       closure of this image, which is therefore an ideal; the inclusion of a
-      dense subring is the case on the page. That the quotient of a
-      non-commutative topological ring by a two-sided ideal is a topological
-      ring is an instance without a name in the same file,
-      TauCeti/Topology/Algebra/Ring/TwoSidedIdeal/Basic.lean.
+      dense subring is the case on the page. The last one is the statement on
+      the quotient by a two-sided ideal, for rings that need not be
+      commutative. The statement on division rings is not among these
+      declarations.
     checked: 2026-12-25
 
 thm:ring-completion:
-  - decl: [UniformSpace.Completion.ring, UniformSpace.Completion.topologicalRing, UniformSpace.Completion.coeRingHom, UniformSpace.Completion.denseRange_coe, UniformSpace.Completion.commRing, UniformSpace.Completion.extensionHom, UniformSpace.Completion.extensionHom_coe, UniformSpace.Completion.ext]
+  - decl: [UniformSpace.Completion.ring, UniformSpace.Completion.topologicalRing, UniformSpace.Completion.coeRingHom, UniformSpace.Completion.denseRange_coe, UniformSpace.Completion.isUniformEmbedding_coe, UniformSpace.Completion.commRing, UniformSpace.Completion.extensionHom, UniformSpace.Completion.extensionHom_coe, UniformSpace.Completion.ext]
     match: partial
     note: >-
       For rings with an identity, all statements except the uniqueness of the
-      completion, which follows from the extension property and is not stated
-      for rings. The ring need not be Hausdorff.
+      completion, which follows from the extension property and was not found
+      for rings in Mathlib. The ring need not be Hausdorff, except in
+      isUniformEmbedding_coe, by which A is a dense subring of its completion.
     checked: 2026-12-25
 
 def:topological-module:
-  - decl: ContinuousSMul
+  - decl: [IsTopologicalAddGroup, ContinuousSMul]
     match: definition
     note: >-
-      The continuity of the scalar multiplication, for any action; that the
-      additive group is topological is the separate condition
-      IsTopologicalAddGroup. Abelian topological groups as modules over the
-      integers are AddGroup.continuousSMul_int, and topologies given by
-      neighbourhoods of 0 are ModuleFilterBasis.
+      The first is the condition on the additive group, the second the
+      continuity of the scalar multiplication, for any action. Abelian
+      topological groups as modules over the integers are
+      AddGroup.continuousSMul_int, and topologies given by neighbourhoods of 0
+      are ModuleFilterBasis.
     checked: 2026-12-25
 
 prop:module-constructions:
@@ -937,9 +982,18 @@ prop:module-constructions:
     match: partial
     note: >-
       Submodules and quotient modules. Products are an instance without a name
-      in Mathlib/Topology/Algebra/MulAction.lean. The completion is there as a
-      module over A only, UniformSpace.Completion.instModule, and not over the
-      completion of A.
+      in Mathlib/Topology/Algebra/MulAction.lean. The completion is given as a
+      module over A only, UniformSpace.Completion.instModule; a structure over
+      the completion of A was not found in Mathlib.
+    checked: 2026-12-25
+  - decl: UniformSpace.Completion.continuousSMul
+    source: tauceti
+    match: partial
+    note: >-
+      The completion of a topological A-module E is a topological A-module; the
+      hypothesis that each scalar acts uniformly continuously holds in every
+      topological module. The structure over the completion of A is not among
+      these declarations.
     checked: 2026-12-25
 
 def:semiring:
@@ -957,9 +1011,9 @@ def:semiring-types:
     note: >-
       Additively idempotent and cancellative semirings. IdemSemiring also
       contains the order in which a + b is the supremum of a and b;
-      IdemSemiring.ofSemiring constructs it from a + a = a. Zerosumfree and
-      simple semirings have no name; the first condition is written
-      Subsingleton (AddUnits R).
+      IdemSemiring.ofSemiring constructs it from a + a = a. No name for
+      zerosumfree and simple semirings was found in Mathlib; the first
+      condition is written Subsingleton (AddUnits R).
     checked: 2026-12-25
 
 prop:semiring-types:
@@ -970,7 +1024,7 @@ prop:semiring-types:
       ordered, and a canonically ordered commutative monoid has no additive
       units except 0, by the additive form of
       CanonicallyOrderedCommMonoid.toUniqueUnits, which is to say that it is
-      zerosumfree. The other statements are not there.
+      zerosumfree. The other statements are not among these declarations.
     checked: 2026-12-25
 
 thm:ring-of-differences:
@@ -982,7 +1036,7 @@ thm:ring-of-differences:
       of its elements, and its universal property. For a cancellative semiring
       the morphism is injective by the additive form of
       Algebra.GrothendieckGroup.of_injective in Mathlib. That a subsemiring of
-      a ring is cancellative is not stated.
+      a ring is cancellative is not among these declarations.
     checked: 2026-12-25
 
 def:semiring-ideal:
@@ -990,7 +1044,8 @@ def:semiring-ideal:
     match: partial
     note: >-
       Left ideals of a semiring, with R itself allowed; right ideals are ideals
-      of the opposite semiring. Strong subsets have no name.
+      of the opposite semiring. No name for strong subsets was found in
+      Mathlib.
     checked: 2026-12-25
   - decl: Submodule.IsSubtractive
     source: tauceti
@@ -1004,7 +1059,8 @@ def:semiring-congruence:
     match: partial
     note: >-
       Congruences and factor semirings; the congruence that identifies all
-      elements is allowed. The Bourne relation of an ideal is not in Mathlib.
+      elements is allowed. The Bourne relation of an ideal was not found in
+      Mathlib.
     checked: 2026-12-25
   - decl: [Ideal.bourneRingCon, Ideal.bourneRingCon_rel_iff]
     source: tauceti
@@ -1042,11 +1098,12 @@ lem:reduction-modulo-ideal:
     source: tauceti
     match: partial
     note: >-
-      For one left module P over any ring: the reduction of endomorphisms
-      modulo I is a ring homomorphism, onto if P is projective, which is (1)
-      and (2) for P = Q; and P/IP is a projective module over R/I if P is
-      projective over R. The case of two modules, the statements on direct sums
-      and on the modules with P = IP, and (3) are not among these declarations.
+      For one left module P over any ring (for right modules, as here, pass to
+      the opposite ring): the reduction of endomorphisms modulo I is a ring
+      homomorphism, onto if P is projective, which is (1) and (2) for P = Q;
+      and P/IP is a projective module over R/I if P is projective over R. The
+      case of two modules, the statements on direct sums and on the modules
+      with P = IP, and (3) are not among these declarations.
     checked: 2026-12-25
 
 def:shear:
@@ -1065,6 +1122,8 @@ lem:lifting-projectives:
     match: partial
     note: >-
       Only for an ideal I contained in the Jacobson radical, over any ring:
-      there P and Q are isomorphic, so that P₂ = Q₂ = 0. The statement for
-      exchange rings is not there.
+      there P and Q are isomorphic, so that P₂ = Q₂ = 0. It is for left
+      modules, for which every proper submodule of P and of Q is contained in a
+      maximal one (IsCoatomic), as holds for finitely generated modules. The
+      statement for exchange rings is not part of it.
     checked: 2026-12-25

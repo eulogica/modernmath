@@ -88,8 +88,8 @@ def:full-faithful:
     note: >-
       Full, Faithful and EssSurj are properties of a functor. FullyFaithful is
       data, an inverse of the map on morphisms, and amounts to Full together
-      with Faithful. isIso_of_fully_faithful is the last claim. Mathlib has no
-      name for a faithful functor that is injective on objects.
+      with Faithful. isIso_of_fully_faithful is the last claim. No name for a
+      faithful functor that is injective on objects was found in Mathlib.
     checked: 2026-12-25
 
 def:natural-transformation:
@@ -160,7 +160,7 @@ def:representable-functor:
       presheaves on C. A representation is given as bijections with the
       hom-sets that are compatible with composition; RepresentableBy.toIso and
       corepresentableByEquiv turn it into the natural isomorphism used here.
-      Presheaves are functors Cᵒᵖ ⥤ Type and have no other name.
+      Presheaves are written as functors Cᵒᵖ ⥤ Type.
     checked: 2026-12-25
 
 thm:yoneda:
@@ -178,17 +178,20 @@ cor:yoneda-embedding:
     note: >-
       For yoneda : C ⥤ Cᵒᵖ ⥤ Type and coyoneda : Cᵒᵖ ⥤ C ⥤ Type; each is the
       inverse of the map on morphisms, which sends a natural transformation to
-      the unique morphism that induces it.
+      the unique morphism that induces it. That the two functors are injective
+      on objects was not found in Mathlib.
     checked: 2026-12-25
 
 cor:representing-object-unique:
-  - decl: [CategoryTheory.Functor.RepresentableBy.uniqueUpToIso, CategoryTheory.Functor.CorepresentableBy.uniqueUpToIso]
-    match: partial
+  - decl: [CategoryTheory.Functor.RepresentableBy.uniqueUpToIso, CategoryTheory.Functor.CorepresentableBy.uniqueUpToIso, CategoryTheory.Functor.Elements.isInitialOfRepresentableBy, CategoryTheory.Functor.Elements.isInitialOfCorepresentableBy]
+    match: same
     note: >-
-      The isomorphism between two representing objects, constructed from the
-      two representations, for presheaves and for functors C → Type. That it is
-      the only isomorphism compatible with them is not stated; it is the
-      uniqueness in the Yoneda embedding.
+      The first two are the isomorphism between two representing objects,
+      constructed from the two representations, for presheaves and for functors
+      C → Type. The last two say that a representing object with its universal
+      element is initial in the category of elements; the morphisms there are
+      those compatible with the representations, so the isomorphism is the only
+      one.
     checked: 2026-12-25
 
 cor:terminal-unique:
@@ -221,14 +224,18 @@ prop:category-of-elements:
     checked: 2026-12-25
 
 cor:cayley:
-  - decl: Equiv.Perm.subgroupOfMulAction
-    match: partial
+  - decl: [Equiv.Perm.subgroupOfMulAction, MulActionHom.End.mulOppositeEquiv]
+    match: general
     note: >-
-      The isomorphism of a group G with a subgroup of the permutations of any
-      set on which it acts faithfully; for the action of G on itself by left
-      multiplication this is the first claim. That this subgroup consists of
-      the automorphisms of the right G-set G, which is what the Yoneda
-      embedding gives, is not part of it.
+      The first declaration is the first half: the isomorphism of a group G
+      with a subgroup of the permutations of any set on which it acts
+      faithfully, here G with left multiplication. The second is the second
+      half, for every monoid M: M is isomorphic to the monoid of the maps M → M
+      that are equivariant for right multiplication, and m corresponds to left
+      multiplication by m. If G is a group, such a map of G to itself is
+      bijective, because it is a left multiplication, so that these maps are
+      the automorphisms of the right G-set G. A statement through the Yoneda
+      embedding of BG was not found in Mathlib.
     checked: 2026-12-25
 
 def:diagram-cone:
@@ -261,8 +268,8 @@ def:special-limits:
       is a cone over a parallel pair, a PullbackCone one over a cospan, and a
       KernelFork a fork on f and 0; for kernels the category need only have
       zero morphisms. The colimit versions (HasCoproduct, HasInitial,
-      HasCoequalizer, HasPushout, HasCokernel) are the duals. The limit of a
-      tower has no name of its own.
+      HasCoequalizer, HasPushout, HasCokernel) are the duals. No name for the
+      limit of a tower was found in Mathlib.
     checked: 2026-12-25
 
 thm:limits-representable:
@@ -272,20 +279,22 @@ thm:limits-representable:
       IsLimit.natIso is the natural isomorphism of the hom functor of the limit
       with the functor of cones, and limitCompCoyonedaIsoCone identifies the
       set of cones with summit X with the limit of the sets of morphisms from
-      X. colimitHomIsoLimitYoneda is the statement on colimits. The last two
+      X, for a diagram on a small category in the universe of the morphisms of
+      C. colimitHomIsoLimitYoneda is the statement on colimits. The last two
       say it with preservation of limits: the canonical maps are bijections.
     checked: 2026-12-25
 
 thm:limits-products-equalisers:
-  - decl: [CategoryTheory.Limits.limitConeOfEqualizerAndProduct, CategoryTheory.Limits.hasLimit_of_equalizer_and_product, CategoryTheory.Limits.has_limits_of_hasEqualizers_and_products, CategoryTheory.Limits.has_colimits_of_hasCoequalizers_and_coproducts, CategoryTheory.Limits.hasFiniteLimits_of_hasTerminal_and_pullbacks, CategoryTheory.Limits.hasFiniteColimits_of_hasInitial_and_pushouts, hasBinaryProducts_of_hasTerminal_and_pullbacks, CategoryTheory.Limits.hasEqualizers_of_hasPullbacks_and_binary_products]
+  - decl: [CategoryTheory.Limits.HasLimitOfHasProductsOfHasEqualizers.buildIsLimit, CategoryTheory.Limits.limitConeOfEqualizerAndProduct, CategoryTheory.Limits.has_limits_of_hasEqualizers_and_products, CategoryTheory.Limits.has_colimits_of_hasCoequalizers_and_coproducts, CategoryTheory.Limits.hasFiniteLimits_of_hasTerminal_and_pullbacks, CategoryTheory.Limits.hasFiniteColimits_of_hasInitial_and_pushouts, hasBinaryProducts_of_hasTerminal_and_pullbacks, CategoryTheory.Limits.hasEqualizers_of_hasPullbacks_and_binary_products, CategoryTheory.Limits.isPullback_equalizer_prod, CategoryTheory.Limits.isPushout_coequalizer_coprod]
     match: same
     note: >-
-      limitConeOfEqualizerAndProduct is the construction of a limit as the
-      equaliser of the two maps between products. The second product is indexed
-      by the morphisms of the diagram with their source and target, as here. It
-      is stated in a category with all equalisers, where the statement needs
-      only the one it takes. The other declarations are the consequences on
-      completeness and on finite limits.
+      buildIsLimit is the first claim: from limit cones for the two products
+      and for the one equaliser it gives a limit cone of the diagram. The
+      second product is indexed by the morphisms of the diagram with their
+      source and target. limitConeOfEqualizerAndProduct is the version with
+      chosen limits, in a category that has all equalisers. The others are the
+      consequences on completeness and on finite limits; the last two are the
+      equaliser as the pullback of the diagonal along (f, g), and its dual.
     checked: 2026-12-25
 
 def:preserve-reflect-create:
@@ -304,9 +313,10 @@ prop:creation:
     match: same
     note: >-
       (1) is given for one diagram and for all diagrams of a shape. For the
-      equivalences of (2), preservation has the names given here, and
-      reflection and creation are instances without a name in the file
-      Mathlib/CategoryTheory/Adjunction/Limits.lean.
+      equivalences of (2), preservation has the names given here; reflection
+      and creation are CategoryTheory.Functor.reflectsLimits_of_isEquivalence
+      and CategoryTheory.Functor.createsLimitsOfIsEquivalence, with the same
+      for colimits, in the file Mathlib/CategoryTheory/Adjunction/Limits.lean.
     checked: 2026-12-25
 
 prop:representables-preserve-limits:
@@ -405,8 +415,8 @@ prop:adjoints-unique:
     note: >-
       The natural isomorphism between two left adjoints, or two right adjoints,
       with its compatibility with units and counits, and the composition of
-      adjunctions. That the isomorphism is the only compatible one is not
-      stated.
+      adjunctions. That the isomorphism is the only compatible one is not among
+      these declarations.
     checked: 2026-12-25
 
 prop:adjoint-equivalence:
@@ -459,7 +469,8 @@ thm:special-adjoint-functor:
       Mathlib assumes that the domain is well-powered, so that each object has
       only a small set of subobjects. For a complete category this implies the
       hypothesis of the statement, that all collections of subobjects have
-      intersections, but is stronger; the general form is missing.
+      intersections, but is stronger; the general form was not found in
+      Mathlib.
     checked: 2026-12-25
 
 cor:saft-cocomplete:
@@ -485,13 +496,13 @@ prop:monad-from-adjunction:
     checked: 2026-12-25
 
 def:eilenberg-moore:
-  - decl: [CategoryTheory.Monad.Algebra, CategoryTheory.Monad.Algebra.Hom, CategoryTheory.Monad.forget, CategoryTheory.Monad.free, CategoryTheory.Monad.adj, CategoryTheory.Adjunction.adjToMonadIso]
+  - decl: [CategoryTheory.Monad.Algebra, CategoryTheory.Monad.Algebra.Hom, CategoryTheory.Monad.Algebra.eilenbergMoore, CategoryTheory.Monad.forget, CategoryTheory.Monad.free, CategoryTheory.Monad.adj, CategoryTheory.Adjunction.adjToMonadIso]
     match: definition
     note: >-
-      Algebra and Algebra.Hom are the algebras and their morphisms, whose
-      category structure is an instance without a name; free and forget are the
-      two functors, adj their adjunction, and adjToMonadIso the isomorphism of
-      the monad that it induces with T.
+      Algebra and Algebra.Hom are the algebras and their morphisms, and
+      eilenbergMoore the category that they form; free and forget are the two
+      functors, adj their adjunction, and adjToMonadIso the isomorphism of the
+      monad that it induces with T.
     checked: 2026-12-25
 
 def:kleisli:
@@ -500,7 +511,7 @@ def:kleisli:
     note: >-
       The category, its adjunction with C, and the isomorphism of the composite
       of the two adjoints with the functor T. The equivalence with the full
-      subcategory of free algebras is not in Mathlib.
+      subcategory of free algebras was not found in Mathlib.
     checked: 2026-12-25
 
 prop:comparison-functor:
@@ -511,7 +522,7 @@ prop:comparison-functor:
       the formula given here, an isomorphism of its composite with the
       forgetful functor with U, and the equality of its composite with the left
       adjoint with the free algebra functor. The functor from the Kleisli
-      category and the uniqueness of both functors are not in Mathlib.
+      category and the uniqueness of both functors were not found in Mathlib.
     checked: 2026-12-25
   - decl: [CategoryTheory.Adjunction.kleisliComparison, CategoryTheory.Adjunction.toKleisli_comp_kleisliComparison, CategoryTheory.Adjunction.kleisliComparison_comp_right, CategoryTheory.Adjunction.fullyFaithfulKleisliComparison]
     source: tauceti
@@ -520,7 +531,7 @@ prop:comparison-functor:
       The functor from the Kleisli category of the induced monad to D, with the
       two equations that say that it commutes with the left adjoints and with
       the right adjoints; it is moreover fully faithful. The uniqueness of the
-      two functors is not stated.
+      two functors is not among these declarations.
     checked: 2026-12-25
 
 def:monadic:
@@ -559,31 +570,34 @@ prop:monadic-properties:
       The first two are (2). Of (1), forget_reflects_iso is the case of the
       forgetful functor from the category of algebras, from which the general
       case follows because the comparison functor is an equivalence. Statement
-      (3), on finitary monads, is not in Mathlib.
+      (3), on finitary monads, was not found in Mathlib.
     checked: 2026-12-25
 
 def:additive-category:
   - decl: [CategoryTheory.Preadditive, CategoryTheory.Functor.Additive, CategoryTheory.Limits.BinaryBicone, CategoryTheory.Limits.isBinaryBilimitOfTotal, CategoryTheory.Limits.HasBinaryBiproduct.of_hasBinaryProduct, CategoryTheory.Limits.HasBinaryBiproduct.of_hasBinaryCoproduct, CategoryTheory.Limits.HasBinaryBiproducts, CategoryTheory.Functor.additive_of_preservesBinaryBiproducts, CategoryTheory.Functor.preservesFiniteProductsOfAdditive]
     match: definition
     note: >-
-      Mathlib has no single class for additive categories: they are preadditive
-      categories with HasZeroObject and HasBinaryBiproducts, or with
-      HasFiniteProducts. A BinaryBicone carries the four morphisms, and
-      isBinaryBilimitOfTotal says that the equation with the identity makes it
-      a biproduct. The last two compare additive functors with those that
-      preserve biproducts or finite products; the first of them assumes that
-      the functor preserves zero morphisms.
+      No single class for additive categories was found in Mathlib: they are
+      written as preadditive categories with HasZeroObject and
+      HasBinaryBiproducts, or with HasFiniteProducts. A BinaryBicone carries
+      the four morphisms, and isBinaryBilimitOfTotal says that the equation
+      with the identity makes it a biproduct. The last two compare additive
+      functors with those that preserve biproducts or finite products; the
+      first of them assumes that the functor preserves zero morphisms.
     checked: 2026-12-25
 
 prop:additive-structure-unique:
   - decl: CategoryTheory.subsingleton_preadditive_of_hasBinaryBiproducts
-    match: same
+    match: partial
     note: >-
-      In a category with zero morphisms and binary biproducts any two
-      preadditive structures are equal. Mathlib computes the sum of two
-      morphisms from the biproducts; the description of the difference by the
-      cokernel of the diagonal, through which the statement argues, is not
-      there.
+      The uniqueness: in a category with zero morphisms and binary biproducts
+      any two preadditive structures are equal. Mathlib computes the sum of two
+      morphisms from the biproducts; that p₁ − p₂ is a cokernel of the
+      diagonal, through which the statement argues, was not found in Mathlib
+      for additive categories. That the opposite of an additive category is
+      additive is given by instances, two of them without a name
+      (Mathlib/CategoryTheory/Preadditive/Opposite.lean and
+      Mathlib/CategoryTheory/Limits/Shapes/BinaryBiproducts.lean).
     checked: 2026-12-25
 
 def:abelian-category:
@@ -605,7 +619,7 @@ thm:abelian-properties:
       isIso_iff_mono_and_epi holds in every balanced category. The image is
       defined as the kernel of the cokernel, and mono_inl_of_isColimit is the
       first half of (5). That the pushout square of a monomorphism is also a
-      pullback is missing.
+      pullback was not found in Mathlib for abelian categories.
     checked: 2026-12-25
   - decl: [TauCeti.ExactStructure.isPullback_of_isPushout_of_isInflation, TauCeti.ExactStructure.abelian, TauCeti.ExactStructure.abelian_isInflation_iff]
     source: tauceti
@@ -629,21 +643,26 @@ def:exact-sequence:
     checked: 2026-12-25
 
 thm:diagram-lemmas:
-  - decl: [CategoryTheory.Abelian.isIso_of_epi_of_isIso_of_isIso_of_mono, CategoryTheory.ShortComplex.isIso₂_of_shortExact_of_isIso₁₃, CategoryTheory.ShortComplex.SnakeInput.snake_lemma, CategoryTheory.ShortComplex.SnakeInput.δ, CategoryTheory.Abelian.Pseudoelement]
+  - decl: [CategoryTheory.Abelian.isIso_of_epi_of_isIso_of_isIso_of_mono, CategoryTheory.ShortComplex.isIso₂_of_shortExact_of_isIso₁₃, CategoryTheory.ShortComplex.SnakeInput.snake_lemma, CategoryTheory.ShortComplex.SnakeInput.δ, CategoryTheory.kernelCokernelCompSequence_exact, CategoryTheory.Abelian.mono_cokernel_map_of_isPullback, CategoryTheory.Abelian.Pseudoelement]
     match: partial
     note: >-
       The five lemma, the short five lemma, the snake lemma with its connecting
-      morphism, and pseudo-elements. The nine lemma and the Noether isomorphism
-      theorems are not in Mathlib.
+      morphism, and pseudo-elements. For monomorphisms f : A → B and g : B → C
+      the fifth declaration contains the short exact sequence 0 → B/A → C/A →
+      C/B → 0, which is the Noether isomorphism C/B ≅ (C/A)/(B/A). Of the
+      isomorphism A/(A ∩ B) ≅ (A + B)/B only the main step is among these
+      declarations: for a pullback square the map of cokernels is a
+      monomorphism. The nine lemma was not found in Mathlib.
     checked: 2026-12-25
   - decl: [TauCeti.ExactStructure.conflation_X₁_iff_conflation_X₃, TauCeti.ExactStructure.conflation_X₂_of_conflation_X₁_of_conflation_X₃, TauCeti.ExactStructure.exists_conflation_of_conflation_comp, TauCeti.ExactStructure.abelian]
     source: tauceti
     match: partial
     note: >-
-      The nine lemma, in its versions for an outer row and for the middle row,
-      and the Noether isomorphism C/B ≅ (C/A)/(B/A) for A ≤ B ≤ C, as a short
-      exact sequence of cokernels. They are proved in every Quillen exact
-      category (Definition~\ref{def:exact-structure}), and
+      The nine lemma, in its versions for an outer row and for the middle row.
+      The third declaration is the version for exact categories of what Mathlib
+      has for abelian ones: the Noether isomorphism C/B ≅ (C/A)/(B/A) for A ≤ B
+      ≤ C, as a short exact sequence of cokernels. They are proved in every
+      Quillen exact category (Definition~\ref{def:exact-structure}), and
       ExactStructure.abelian is the exact structure of all short exact
       sequences of an abelian category.
     checked: 2026-12-25
@@ -662,7 +681,7 @@ cor:adjoints-abelian:
   - decl: [CategoryTheory.Functor.additive_of_preserves_binary_products, CategoryTheory.Adjunction.left_adjoint_additive, CategoryTheory.Adjunction.rightAdjoint_preservesLimits, CategoryTheory.Adjunction.leftAdjoint_preservesColimits]
     match: partial
     note: >-
-      The exactness is the last two declarations. The additivity is not stated
+      The exactness is the last two declarations. The additivity is not given
       for an adjoint functor as such. It follows from the first, for a functor
       that preserves binary products and zero morphisms, as a right adjoint
       does, and then from the second, that the left adjoint of an additive
@@ -692,12 +711,15 @@ def:grothendieck-axioms:
     note: >-
       AB 3) is HasCoproducts. AB4 and AB5 are stated as the exactness of
       coproducts and of filtered colimits, given that these exist; the
-      formulation of AB 5) by subobjects is not there. Generators are called
-      separators and are defined by the faithfulness of the functors Hom(U, -),
-      which is equivalent in an abelian category. IsGrothendieckAbelian is
-      relative to a universe. That categories of modules are examples is an
-      instance without a name, in the file
-      Mathlib/Algebra/Category/ModuleCat/AB.lean.
+      formulation of AB 5) by subobjects was not found in Mathlib, but for a
+      Grothendieck abelian category mono_of_isColimit_monoOver and
+      subobjectMk_of_isColimit_eq_iSup, in
+      CategoryTheory.IsGrothendieckAbelian, say that a filtered colimit of
+      subobjects is their supremum. Generators are called separators and are
+      defined by the faithfulness of the functors Hom(U, -), which is
+      equivalent in an abelian category. IsGrothendieckAbelian is relative to a
+      universe. That categories of modules are examples is an instance without
+      a name, in the file Mathlib/Algebra/Category/ModuleCat/AB.lean.
     checked: 2026-12-25
 
 thm:grothendieck-injectives:
@@ -731,8 +753,11 @@ prop:exact-structure-properties:
     note: >-
       These are, in order, the split sequences of (1), then (2), the two claims
       of (3), and (5). In (3) only the upper horizontal arrow is assumed to be
-      an admissible monic. Statement (4), on a morphism with a cokernel that is
-      the first factor of an admissible monic, is missing.
+      an admissible monic. That isomorphisms are admissible, in (1), is not
+      among these declarations; it follows from conflation_of_splitting and
+      Mathlib's ShortComplex.Splitting.ofIsIsoOfIsZero. Statement (4), on a
+      morphism with a cokernel that is the first factor of an admissible monic,
+      was not found in Tau Ceti.
     checked: 2026-12-25
 
 def:exact-functor-exact-categories:
@@ -752,9 +777,9 @@ def:strict-morphism:
     note: >-
       The image, the coimage, and the canonical morphism between them with its
       factorisation of f, in any category with zero morphisms, kernels, and
-      cokernels. Mathlib has no name for a strict morphism, one whose canonical
-      morphism is an isomorphism, and does not have the claim that this
-      morphism is monic and epic in a quasi-abelian category.
+      cokernels. A name for a strict morphism, one whose canonical morphism is
+      an isomorphism, and the claim that this morphism is monic and epic in a
+      quasi-abelian category, were not found in Mathlib.
     checked: 2026-12-25
 
 def:exact-functors:
@@ -780,8 +805,11 @@ def:thick-subcategory:
       (Definition~\ref{def:exact-structure}), here the one of all short exact
       sequences; if the subcategory contains a zero object, it is then strictly
       full. That the short exact sequences of a quasi-abelian category form an
-      exact structure is not among these declarations, and there are no
-      quasi-abelian subcategories.
+      exact structure is not among these declarations, and quasi-abelian
+      subcategories were not found in Mathlib or Tau Ceti. Mathlib has
+      CategoryTheory.ObjectProperty.IsClosedUnderExtensions, for its own short
+      exact sequences, which in a category that is not balanced need not be
+      kernel-cokernel pairs.
     checked: 2026-12-25
 
 def:projective-injective:
@@ -793,7 +821,8 @@ def:projective-injective:
       (Definition~\ref{def:exact-structure}), by the lifting of morphisms along
       admissible epics and their extension along admissible monics. That the
       class of all kernel-cokernel pairs of a quasi-abelian category is an
-      exact structure is not there, and neither is the homological dimension.
+      exact structure, and the homological dimension of the category, were not
+      found in Tau Ceti.
     checked: 2026-12-25
 
 def:regular-category:
@@ -803,8 +832,8 @@ def:regular-category:
       Mathlib's regular categories have all finite limits, the stronger of the
       two conventions mentioned here. RegularEpi f is data, a pair of morphisms
       with f as coequaliser. strongEpiMonoFactorisation is the factorisation
-      through the coequaliser of the kernel pair. Regular functors and regular
-      subcategories have no name in Mathlib.
+      through the coequaliser of the kernel pair. No name for regular functors
+      and regular subcategories was found in Mathlib.
     checked: 2026-12-25
 
 def:barr-exact-category:
@@ -816,9 +845,10 @@ def:barr-exact-category:
       sets of morphisms. An effective equivalence relation is the kernel pair
       of a morphism that is also its coequaliser, which in a regular category
       is the notion here. The last declaration is the class of the categories,
-      regular or not, in which every equivalence relation is effective and
-      stays so after every pullback. Relations between two objects and
-      Barr-exact categories are not defined in Mathlib.
+      regular or not, in which every equivalence relation is effective, with a
+      quotient morphism that stays an effective epimorphism after every
+      pullback. Relations between two objects and Barr-exact categories were
+      not found in Mathlib.
     checked: 2026-12-25
   - decl: TauCeti.CategoryTheory.isEquivalenceRelation_iff
     source: tauceti
@@ -892,37 +922,51 @@ thm:sheafification-space:
 
 thm:sheaves-abelian:
   - decl: [CategoryTheory.sheafIsAbelian, CategoryTheory.Sheaf.createsLimits, CategoryTheory.Sheaf.isColimitSheafifyCocone, TopCat.Sheaf.exact_iff_stalkFunctor_map_exact, TopCat.Sheaf.sections_exact_of_left_exact]
-    match: same
+    match: partial
     note: >-
       sheafIsAbelian is for sheaves on any site with values in an abelian
       category that admits sheafification. The next two are the computation of
       limits as in presheaves and of colimits by sheafification, of which
       kernels and cokernels are the cases used here. The fourth is the
       exactness criterion on stalks, and the last the left exactness of
-      sections over an open set; that these are in general not right exact is
-      not stated.
+      sections over an open set. That taking sections is in general not right
+      exact is not among these declarations.
+    checked: 2026-12-25
+
+thm:sheaves-etale:
+  - decl: [TopCat.Presheaf.EtaleSpace.isLocalHomeomorph_base, TopCat.Presheaf.EtaleSpace.isOpenEmbedding_germSection]
+    source: tauceti
+    match: partial
+    note: >-
+      Two steps towards the theorem, for any presheaf F on X: the projection of
+      the total space of F to X is a local homeomorphism, and a section of F
+      over an open set U gives, by its germs, an open embedding of U into the
+      total space. The equivalence of the two categories, and the coreflection,
+      were not found in Mathlib or Tau Ceti.
     checked: 2026-12-25
 
 def:direct-inverse-image:
   - decl: [TopCat.Sheaf.pushforward, TopCat.Presheaf.pullback, TopCat.Sheaf.pullback, TopCat.Sheaf.pullbackIso]
     match: definition
     note: >-
-      For sheaves with values in a concrete category under conditions that hold
-      for sets and abelian groups. The presheaf pullback is defined as a left
-      Kan extension, whose values are the colimits written here, and
+      The direct image is for sheaves with values in any category, and the
+      inverse image for values in a concrete category under conditions that
+      hold for sets and abelian groups. The presheaf pullback is defined as a
+      left Kan extension, whose values are the colimits written here, and
       pullbackIso says that the inverse image is the sheaf associated with it.
     checked: 2026-12-25
 
 prop:direct-inverse-image:
-  - decl: [TopCat.Sheaf.pullbackPushforwardAdjunction, TopCat.Presheaf.stalkPullbackIso]
+  - decl: [TopCat.Sheaf.pullbackPushforwardAdjunction, TopCat.Presheaf.stalkPullbackIso, CategoryTheory.Functor.sheafPullbackConstruction.preservesFiniteLimits]
     match: partial
     note: >-
       The adjunction for sheaves, and the isomorphism of stalks for the inverse
       image of a presheaf, before sheafification. As a left adjoint the inverse
-      image is right exact. Its left exactness has no declaration of its own;
-      it is a case of an instance without a name for sites, in the file
-      Mathlib/CategoryTheory/Sites/Pullback.lean. The description of the two
-      functors for the map to a point is not stated.
+      image is right exact. Its left exactness is a case of the last
+      declaration, which is for sites and representably flat functors. The
+      description of the two functors for the map to a point is not among these
+      declarations; close to it is CategoryTheory.constantSheafΓAdj, by which
+      the constant sheaf functor is left adjoint to global sections.
     checked: 2026-12-25
   - decl: TopCat.Hom.preservesFiniteLimits_sheafPullback
     source: tauceti
@@ -942,17 +986,21 @@ thm:sheaves-injectives:
       of modules over a sheaf of rings, that they form a Grothendieck abelian
       category is an instance without a name, in the file
       Mathlib/CategoryTheory/Abelian/GrothendieckAxioms/SheafOfModules.lean.
-      The failure of enough projectives is not in Mathlib.
+      That there are in general not enough projectives was not found in
+      Mathlib.
     checked: 2026-12-25
 
 def:sieve:
-  - decl: [CategoryTheory.Sieve, CategoryTheory.Sieve.functor, CategoryTheory.Sieve.functorInclusion, CategoryTheory.Sieve.pullback, CategoryTheory.Sieve.generate, CategoryTheory.Subfunctor.orderIsoSubobject]
+  - decl: [CategoryTheory.Sieve, CategoryTheory.Sieve.functor, CategoryTheory.Sieve.functorInclusion, CategoryTheory.Sieve.sieveOfSubfunctor, CategoryTheory.Sieve.sieveOfSubfunctor_functorInclusion, CategoryTheory.Subfunctor.orderIsoSubobject, CategoryTheory.Sieve.pullback, CategoryTheory.Sieve.generate]
     match: definition
     note: >-
       A sieve is a predicate on the morphisms with codomain X. functor and
-      functorInclusion give the subfunctor of the representable presheaf; the
-      bijection with its subobjects is stated only for the subfunctors of a
-      functor to sets, by the last declaration.
+      functorInclusion give the subfunctor of the representable presheaf, and
+      sieveOfSubfunctor takes a morphism to this presheaf back to a sieve; the
+      next declaration says that it is left inverse to functorInclusion. That
+      the other composite is the identity on subobjects was not found in
+      Mathlib. orderIsoSubobject is the bijection between the subfunctors of a
+      functor to sets and its subobjects.
     checked: 2026-12-25
 
 def:grothendieck-topology:
@@ -987,15 +1035,17 @@ def:sheaf-on-site:
     checked: 2026-12-25
 
 thm:associated-sheaf:
-  - decl: [CategoryTheory.sheafificationAdjunction, CategoryTheory.HasSheafify, CategoryTheory.GrothendieckTopology.plusFunctor, CategoryTheory.plusPlusAdjunction, CategoryTheory.GrothendieckTopology.isIso_toSheafify, CategoryTheory.GrothendieckTopology.Plus.inj_of_sep]
+  - decl: [CategoryTheory.sheafificationAdjunction, CategoryTheory.HasSheafify, CategoryTheory.GrothendieckTopology.plusFunctor, CategoryTheory.plusPlusAdjunction, CategoryTheory.GrothendieckTopology.isIso_toSheafify, CategoryTheory.Adjunction.isIso_unit_app_iff_mem_essImage, CategoryTheory.GrothendieckTopology.Plus.inj_of_sep, CategoryTheory.Presieve.IsSeparatedFor.of_mono]
     match: partial
     note: >-
       The adjunction, with the preservation of finite limits (HasSheafify), and
       the construction by applying twice the functor L, called plus. The
-      morphism from a sheaf to its associated sheaf is an isomorphism, and for
-      a separated presheaf the morphism to LF is injective. The converse for
-      separated presheaves is not stated. For sheaves of sets the theorem needs
-      types in a universe that contains the site.
+      morphism from a sheaf to its associated sheaf is an isomorphism; the
+      converse is isIso_unit_app_iff_mem_essImage, for any adjunction with a
+      fully faithful right adjoint. For a separated presheaf the morphism to LF
+      is injective. The converse for separated presheaves follows from
+      IsSeparatedFor.of_mono, since a sheaf is separated. For sheaves of sets
+      the theorem needs types in a universe that contains the site.
     checked: 2026-12-25
 
 prop:topos-properties:
@@ -1012,7 +1062,7 @@ prop:topos-properties:
       Mathlib/CategoryTheory/Sites/RegularEpi.lean and
       Mathlib/CategoryTheory/Abelian/GrothendieckAxioms/Types.lean. The
       universality of all colimits, the effectiveness of equivalence relations,
-      and local presentability are not in Mathlib.
+      and local presentability were not found in Mathlib.
     checked: 2026-12-25
   - decl: [CategoryTheory.Sheaf.isStableUnderBaseChange_epimorphisms_types, TauCeti.CategoryTheory.quotientSheaf.kernelPair]
     source: tauceti

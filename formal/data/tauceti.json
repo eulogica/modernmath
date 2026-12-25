@@ -627,6 +627,14 @@
    "start": 121,
    "kind": "theorem"
   },
+  "Ideal.isTopologicalRingQuotient": {
+   "file": "TauCeti/Topology/Algebra/Ring/TwoSidedIdeal/Basic.lean",
+   "module": "TauCeti.Topology.Algebra.Ring.TwoSidedIdeal.Basic",
+   "line": 62,
+   "end": 68,
+   "start": 61,
+   "kind": "instance"
+  },
   "Ideal.isTwoSided_closure": {
    "file": "TauCeti/Topology/Algebra/Ring/TwoSidedIdeal/Basic.lean",
    "module": "TauCeti.Topology.Algebra.Ring.TwoSidedIdeal.Basic",
@@ -795,14 +803,6 @@
    "start": 89,
    "kind": "theorem"
   },
-  "IsSemisimpleModule.exists_forall_lsmul_eq": {
-   "file": "TauCeti/RingTheory/Semisimple/Burnside.lean",
-   "module": "TauCeti.RingTheory.Semisimple.Burnside",
-   "line": 108,
-   "end": 114,
-   "start": 105,
-   "kind": "theorem"
-  },
   "IsSemisimpleRing.exists_mul_mul_eq_self": {
    "file": "TauCeti/RingTheory/Semisimple/Regular.lean",
    "module": "TauCeti.RingTheory.Semisimple.Regular",
@@ -857,6 +857,14 @@
    "line": 52,
    "end": 60,
    "start": 50,
+   "kind": "theorem"
+  },
+  "LinearMap.exists_comp_comp_eq_self": {
+   "file": "TauCeti/LinearAlgebra/LinearMap/PseudoInverse.lean",
+   "module": "TauCeti.LinearAlgebra.LinearMap.PseudoInverse",
+   "line": 33,
+   "end": 43,
+   "start": 30,
    "kind": "theorem"
   },
   "LinearPMap.apply_integral": {
@@ -1129,6 +1137,22 @@
    "line": 86,
    "end": 91,
    "start": 84,
+   "kind": "theorem"
+  },
+  "RingEquiv.card_simpleSubmoduleClasses_eq_of_pi": {
+   "file": "TauCeti/RingTheory/Semisimple/Wedderburn/Blocks.lean",
+   "module": "TauCeti.RingTheory.Semisimple.Wedderburn.Blocks",
+   "line": 132,
+   "end": 135,
+   "start": 130,
+   "kind": "theorem"
+  },
+  "RingEquiv.wedderburn_blocks_unique": {
+   "file": "TauCeti/RingTheory/Semisimple/Wedderburn/Uniqueness.lean",
+   "module": "TauCeti.RingTheory.Semisimple.Wedderburn.Uniqueness",
+   "line": 47,
+   "end": 60,
+   "start": 40,
    "kind": "theorem"
   },
   "RingHom.isSubtractive_ker": {
@@ -2778,6 +2802,14 @@
    "end": 117,
    "start": 110,
    "kind": "structure"
+  },
+  "TauCeti.IsLeftPerfectRing": {
+   "file": "TauCeti/RingTheory/Jacobson/LeftPerfect.lean",
+   "module": "TauCeti.RingTheory.Jacobson.LeftPerfect",
+   "line": 63,
+   "end": 65,
+   "start": 61,
+   "kind": "class"
   },
   "TauCeti.IsVonNeumannRegularRing": {
    "file": "TauCeti/RingTheory/VonNeumannRegular.lean",
@@ -5195,14 +5227,6 @@
    "start": 202,
    "kind": "theorem"
   },
-  "TauCeti.exists_isIrreducible_finrank_eq": {
-   "file": "TauCeti/RepresentationTheory/CharacterTable/IrreducibleClassification.lean",
-   "module": "TauCeti.RepresentationTheory.CharacterTable.IrreducibleClassification",
-   "line": 123,
-   "end": 127,
-   "start": 120,
-   "kind": "theorem"
-  },
   "TauCeti.exists_isMinOn_of_isSeqClosed_of_isBounded_sublevel": {
    "file": "TauCeti/Analysis/Variational/MinimizingSequence.lean",
    "module": "TauCeti.Analysis.Variational.MinimizingSequence",
@@ -5555,6 +5579,14 @@
    "start": 83,
    "kind": "theorem"
   },
+  "TauCeti.isEmpty_equiv_blockRepresentation": {
+   "file": "TauCeti/RepresentationTheory/CharacterTable/BlockRepresentation.lean",
+   "module": "TauCeti.RepresentationTheory.CharacterTable.BlockRepresentation",
+   "line": 132,
+   "end": 161,
+   "start": 130,
+   "kind": "theorem"
+  },
   "TauCeti.isFredholm_iff_exists_isCompactOperator_comp_sub_one": {
    "file": "TauCeti/Analysis/Fredholm/CompactPerturbation.lean",
    "module": "TauCeti.Analysis.Fredholm.CompactPerturbation",
@@ -5577,6 +5609,22 @@
    "line": 111,
    "end": 115,
    "start": 110,
+   "kind": "theorem"
+  },
+  "TauCeti.isIrreducible_blockRepresentation": {
+   "file": "TauCeti/RepresentationTheory/CharacterTable/BlockRepresentation.lean",
+   "module": "TauCeti.RepresentationTheory.CharacterTable.BlockRepresentation",
+   "line": 115,
+   "end": 120,
+   "start": 114,
+   "kind": "theorem"
+  },
+  "TauCeti.isLeftPerfectRing_tfae": {
+   "file": "TauCeti/CategoryTheory/Preadditive/ModCat/LeftPerfect/SingleObj.lean",
+   "module": "TauCeti.CategoryTheory.Preadditive.ModCat.LeftPerfect.SingleObj",
+   "line": 266,
+   "end": 306,
+   "start": 254,
    "kind": "theorem"
   },
   "TauCeti.isLipschitzDomainWith_normalHalfSpace": {
@@ -5826,14 +5874,6 @@
    "end": 82,
    "start": 76,
    "kind": "theorem"
-  },
-  "TauCeti.ringEquivEndEnd": {
-   "file": "TauCeti/RingTheory/Semisimple/DoubleCentralizer.lean",
-   "module": "TauCeti.RingTheory.Semisimple.DoubleCentralizer",
-   "line": 126,
-   "end": 129,
-   "start": 124,
-   "kind": "def"
   },
   "TauCeti.roomsAndPassages": {
    "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/RoomsAndPassages.lean",
@@ -6131,6 +6171,22 @@
    "start": 177,
    "kind": "instance"
   },
+  "TopCat.Presheaf.EtaleSpace.isLocalHomeomorph_base": {
+   "file": "TauCeti/Topology/Sheaves/EtaleSpace.lean",
+   "module": "TauCeti.Topology.Sheaves.EtaleSpace",
+   "line": 156,
+   "end": 170,
+   "start": 155,
+   "kind": "theorem"
+  },
+  "TopCat.Presheaf.EtaleSpace.isOpenEmbedding_germSection": {
+   "file": "TauCeti/Topology/Sheaves/EtaleSpace.lean",
+   "module": "TauCeti.Topology.Sheaves.EtaleSpace",
+   "line": 118,
+   "end": 128,
+   "start": 117,
+   "kind": "theorem"
+  },
   "TwoSidedIdeal.coe_map_subset_closure_image": {
    "file": "TauCeti/Topology/Algebra/Ring/TwoSidedIdeal/Basic.lean",
    "module": "TauCeti.Topology.Algebra.Ring.TwoSidedIdeal.Basic",
@@ -6146,6 +6202,14 @@
    "end": 110,
    "start": 101,
    "kind": "def"
+  },
+  "UniformSpace.Completion.continuousSMul": {
+   "file": "TauCeti/Topology/Algebra/UniformMulAction.lean",
+   "module": "TauCeti.Topology.Algebra.UniformMulAction",
+   "line": 91,
+   "end": 110,
+   "start": 89,
+   "kind": "instance"
   },
   "WeakDual.isCompact_polar_of_mem_nhds": {
    "file": "TauCeti/Analysis/LocallyConvex/WeakDual/BanachAlaoglu.lean",

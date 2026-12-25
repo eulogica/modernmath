@@ -5737,6 +5737,14 @@
    "start": 478,
    "kind": "def"
   },
+  "CategoryTheory.Abelian.mono_cokernel_map_of_isPullback": {
+   "file": "Mathlib/CategoryTheory/Abelian/CommSq.lean",
+   "module": "Mathlib.CategoryTheory.Abelian.CommSq",
+   "line": 134,
+   "end": 145,
+   "start": 134,
+   "kind": "lemma"
+  },
   "CategoryTheory.Abelian.mono_inl_of_isColimit": {
    "file": "Mathlib/CategoryTheory/Abelian/Basic.lean",
    "module": "Mathlib.CategoryTheory.Abelian.Basic",
@@ -5841,6 +5849,14 @@
    "end": 104,
    "start": 100,
    "kind": "instance"
+  },
+  "CategoryTheory.Adjunction.isIso_unit_app_iff_mem_essImage": {
+   "file": "Mathlib/CategoryTheory/Adjunction/FullyFaithful.lean",
+   "module": "Mathlib.CategoryTheory.Adjunction.FullyFaithful",
+   "line": 218,
+   "end": 225,
+   "start": 218,
+   "kind": "lemma"
   },
   "CategoryTheory.Adjunction.leftAdjointUniq": {
    "file": "Mathlib/CategoryTheory/Adjunction/Unique.lean",
@@ -6192,6 +6208,22 @@
    "start": 157,
    "kind": "theorem"
   },
+  "CategoryTheory.Functor.Elements.isInitialOfCorepresentableBy": {
+   "file": "Mathlib/CategoryTheory/Elements.lean",
+   "module": "Mathlib.CategoryTheory.Elements",
+   "line": 343,
+   "end": 346,
+   "start": 341,
+   "kind": "def"
+  },
+  "CategoryTheory.Functor.Elements.isInitialOfRepresentableBy": {
+   "file": "Mathlib/CategoryTheory/Elements.lean",
+   "module": "Mathlib.CategoryTheory.Elements",
+   "line": 331,
+   "end": 334,
+   "start": 329,
+   "kind": "def"
+  },
   "CategoryTheory.Functor.EssSurj": {
    "file": "Mathlib/CategoryTheory/EssentialImage.lean",
    "module": "Mathlib.CategoryTheory.EssentialImage",
@@ -6433,6 +6465,14 @@
    "end": 581,
    "start": 577,
    "kind": "def"
+  },
+  "CategoryTheory.Functor.sheafPullbackConstruction.preservesFiniteLimits": {
+   "file": "Mathlib/CategoryTheory/Sites/Pullback.lean",
+   "module": "Mathlib.CategoryTheory.Sites.Pullback",
+   "line": 98,
+   "end": 99,
+   "start": 98,
+   "kind": "instance"
   },
   "CategoryTheory.GlueData.glued": {
    "file": "Mathlib/CategoryTheory/GlueData.lean",
@@ -6855,6 +6895,14 @@
    "start": 89,
    "kind": "class"
   },
+  "CategoryTheory.Limits.HasLimitOfHasProductsOfHasEqualizers.buildIsLimit": {
+   "file": "Mathlib/CategoryTheory/Limits/Constructions/LimitsOfProductsAndEqualizers.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Constructions.LimitsOfProductsAndEqualizers",
+   "line": 78,
+   "end": 88,
+   "start": 74,
+   "kind": "def"
+  },
   "CategoryTheory.Limits.HasLimits": {
    "file": "Mathlib/CategoryTheory/Limits/HasLimits.lean",
    "module": "Mathlib.CategoryTheory.Limits.HasLimits",
@@ -7234,14 +7282,6 @@
    "start": 265,
    "kind": "theorem"
   },
-  "CategoryTheory.Limits.hasLimit_of_equalizer_and_product": {
-   "file": "Mathlib/CategoryTheory/Limits/Constructions/LimitsOfProductsAndEqualizers.lean",
-   "module": "Mathlib.CategoryTheory.Limits.Constructions.LimitsOfProductsAndEqualizers",
-   "line": 112,
-   "end": 115,
-   "start": 107,
-   "kind": "theorem"
-  },
   "CategoryTheory.Limits.hasLimitsOfShape_iff_isLeftAdjoint_const": {
    "file": "Mathlib/CategoryTheory/Limits/ConeCategory.lean",
    "module": "Mathlib.CategoryTheory.Limits.ConeCategory",
@@ -7279,6 +7319,22 @@
    "end": 317,
    "start": 293,
    "kind": "def"
+  },
+  "CategoryTheory.Limits.isPullback_equalizer_prod": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/Pullback/Equalizer.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.Pullback.Equalizer",
+   "line": 29,
+   "end": 38,
+   "start": 27,
+   "kind": "lemma"
+  },
+  "CategoryTheory.Limits.isPushout_coequalizer_coprod": {
+   "file": "Mathlib/CategoryTheory/Limits/Shapes/Pullback/Equalizer.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Shapes.Pullback.Equalizer",
+   "line": 42,
+   "end": 52,
+   "start": 40,
+   "kind": "lemma"
   },
   "CategoryTheory.Limits.limitCompCoyonedaIsoCone": {
    "file": "Mathlib/CategoryTheory/Limits/Types/Yoneda.lean",
@@ -7335,6 +7391,14 @@
    "end": 73,
    "start": 67,
    "kind": "structure"
+  },
+  "CategoryTheory.Monad.Algebra.eilenbergMoore": {
+   "file": "Mathlib/CategoryTheory/Monad/Algebra.lean",
+   "module": "Mathlib.CategoryTheory.Monad.Algebra",
+   "line": 134,
+   "end": 134,
+   "start": 131,
+   "kind": "instance"
   },
   "CategoryTheory.Monad.CreatesColimitOfIsSplitPair": {
    "file": "Mathlib/CategoryTheory/Monad/Monadicity.lean",
@@ -7603,6 +7667,14 @@
    "start": 66,
    "kind": "def"
   },
+  "CategoryTheory.Presieve.IsSeparatedFor.of_mono": {
+   "file": "Mathlib/CategoryTheory/Sites/IsSheafFor.lean",
+   "module": "Mathlib.CategoryTheory.Sites.IsSheafFor",
+   "line": 738,
+   "end": 741,
+   "start": 738,
+   "kind": "lemma"
+  },
   "CategoryTheory.Presieve.IsSheaf": {
    "file": "Mathlib/CategoryTheory/Sites/SheafOfTypes.lean",
    "module": "Mathlib.CategoryTheory.Sites.SheafOfTypes",
@@ -7849,6 +7921,22 @@
    "start": 364,
    "kind": "def"
   },
+  "CategoryTheory.Sieve.sieveOfSubfunctor": {
+   "file": "Mathlib/CategoryTheory/Sites/Sieves/Presheaf.lean",
+   "module": "Mathlib.CategoryTheory.Sites.Sieves.Presheaf",
+   "line": 90,
+   "end": 95,
+   "start": 86,
+   "kind": "def"
+  },
+  "CategoryTheory.Sieve.sieveOfSubfunctor_functorInclusion": {
+   "file": "Mathlib/CategoryTheory/Sites/Sieves/Presheaf.lean",
+   "module": "Mathlib.CategoryTheory.Sites.Sieves.Presheaf",
+   "line": 97,
+   "end": 104,
+   "start": 97,
+   "kind": "theorem"
+  },
   "CategoryTheory.SingleObj.groupoid": {
    "file": "Mathlib/CategoryTheory/SingleObj.lean",
    "module": "Mathlib.CategoryTheory.SingleObj",
@@ -8083,6 +8171,14 @@
    "end": 406,
    "start": 383,
    "kind": "theorem"
+  },
+  "CategoryTheory.kernelCokernelCompSequence_exact": {
+   "file": "Mathlib/CategoryTheory/Abelian/DiagramLemmas/KernelCokernelComp.lean",
+   "module": "Mathlib.CategoryTheory.Abelian.DiagramLemmas.KernelCokernelComp",
+   "line": 214,
+   "end": 216,
+   "start": 214,
+   "kind": "lemma"
   },
   "CategoryTheory.leftAdjointOfStructuredArrowInitials": {
    "file": "Mathlib/CategoryTheory/Adjunction/Comma.lean",
@@ -33496,6 +33592,14 @@
    "start": 65,
    "kind": "class"
   },
+  "IsSimpleModule.lsmul_surjective_of_isAlgClosed": {
+   "file": "Mathlib/RepresentationTheory/AlgebraRepresentation/Basic.lean",
+   "module": "Mathlib.RepresentationTheory.AlgebraRepresentation.Basic",
+   "line": 38,
+   "end": 43,
+   "start": 36,
+   "kind": "theorem"
+  },
   "IsSimpleRing": {
    "file": "Mathlib/RingTheory/SimpleRing/Defs.lean",
    "module": "Mathlib.RingTheory.SimpleRing.Defs",
@@ -33709,6 +33813,14 @@
    "line": 321,
    "end": 322,
    "start": 318,
+   "kind": "class"
+  },
+  "IsTopologicalAddGroup": {
+   "file": "Mathlib/Topology/Algebra/Group/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.Group.Defs",
+   "line": 100,
+   "end": 116,
+   "start": 94,
    "kind": "class"
   },
   "IsTopologicalGroup": {
@@ -42695,6 +42807,14 @@
    "end": 595,
    "start": 588,
    "kind": "theorem"
+  },
+  "MulActionHom.End.mulOppositeEquiv": {
+   "file": "Mathlib/GroupTheory/GroupAction/Hom.lean",
+   "module": "Mathlib.GroupTheory.GroupAction.Hom",
+   "line": 568,
+   "end": 573,
+   "start": 563,
+   "kind": "def"
   },
   "MulArchimedeanClass.mulArchimedean_of_mk_eq_mk": {
    "file": "Mathlib/Algebra/Order/Archimedean/Class.lean",
@@ -54405,6 +54525,14 @@
    "start": 713,
    "kind": "theorem"
   },
+  "Real.nonempty_algEquiv_or": {
+   "file": "Mathlib/Analysis/Complex/Polynomial/Basic.lean",
+   "module": "Mathlib.Analysis.Complex.Polynomial.Basic",
+   "line": 62,
+   "end": 64,
+   "start": 61,
+   "kind": "theorem"
+  },
   "Real.norm_fourier_le_integral_norm": {
    "file": "Mathlib/Analysis/Fourier/FourierTransform.lean",
    "module": "Mathlib.Analysis.Fourier.FourierTransform",
@@ -60596,6 +60724,14 @@
    "line": 795,
    "end": 798,
    "start": 795,
+   "kind": "theorem"
+  },
+  "Submodule.FG.eq_bot_of_le_jacobson_smul": {
+   "file": "Mathlib/RingTheory/Jacobson/Radical.lean",
+   "module": "Mathlib.RingTheory.Jacobson.Radical",
+   "line": 205,
+   "end": 207,
+   "start": 204,
    "kind": "theorem"
   },
   "Submodule.HasOrthogonalProjection": {
