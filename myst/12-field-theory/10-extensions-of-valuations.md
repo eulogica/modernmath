@@ -1,13 +1,16 @@
 (sec-extensions-of-valuations)=
 # Extensions of valuations
 
-Every valuation of a field $K$ extends to a valuation of every field that contains $K$. If the larger field is algebraic over $K$, its valuation rings that extend a valuation ring $A$ of $K$ correspond to the
-maximal ideals of the integral closure of $A$. For example, the $5$-adic valuation of $\mathbb{Q}$ has two extensions to $\mathbb{Q}(i)$, because $5=(2+i)(2-i)$, while the $2$-adic and the
-$3$-adic valuation have only one.
+Every valuation of a field $K$ extends to a valuation of every field that contains $K$, but there
+can be more than one extension. Their number can reflect a factorisation in the larger field: the
+$5$-adic valuation of $\mathbb{Q}$ has two extensions to $\mathbb{Q}(i)$, because $5=(2+i)(2-i)$,
+while the $2$-adic and the $3$-adic valuations have only one each. If the larger field $L$ is
+algebraic over $K$, then the valuation rings of $L$ that extend a valuation ring $A$ of $K$
+correspond to the maximal ideals of the integral closure of $A$ in $L$.
 
 This page contains
 
-* domination of local rings, and its relation to extensions of valuations ({prf:ref}`def-domination` and {prf:ref}`def-extension-of-a-valuation` and {prf:ref}`prop-extensions-and-domination`);
+* domination of local rings, and its relation to extensions of valuations ({prf:ref}`def-domination`, {prf:ref}`def-extension-of-a-valuation`, and {prf:ref}`prop-extensions-and-domination`);
 * the theorem that the maximal local subrings of a field are its valuation rings, and the existence of a valuation ring with a given centre ({prf:ref}`lem-maximal-ideal-in-simple-extension`,
   {prf:ref}`thm-maximal-local-subrings`, and {prf:ref}`cor-valuation-rings-with-given-centre`);
 * integral closures as intersections of valuation rings ({prf:ref}`thm-integral-closure-valuation-rings`) and the existence of extensions ({prf:ref}`thm-extension-of-valuations`);
@@ -304,33 +307,34 @@ $\mathcal{O}_w$ is not Noetherian, although $w$ has rank one, by {prf:ref}`thm-n
 
 % history
 
-Engler and Prestel attribute the theorem on valuation rings with a given centre,
-{prf:ref}`cor-valuation-rings-with-given-centre`, to Chevalley (Theorem 3.1.1 of
+Krull proved in 1932 that a proper subring of a field is an intersection of valuation rings if and
+only if it is integrally closed (Satz 7, p. 169 of {cite}`Krull1932`), and Jacobson names the
+first statement of {prf:ref}`thm-integral-closure-valuation-rings` after him (Theorem 10.8, pp.
+634–635 of {cite}`Jacobson1989`). Engler and Prestel attribute the theorem on valuation rings with
+a given centre, {prf:ref}`cor-valuation-rings-with-given-centre`, to Chevalley (Theorem 3.1.1 of
 {cite}`EnglerPrestel2005`). In the book of Atiyah and Macdonald the existence of extensions is
-reached by homomorphisms into an algebraically closed field (Theorem 5.21, p. 66 of
+derived by means of homomorphisms into an algebraically closed field (Theorem 5.21, p. 66 of
 {cite}`AtiyahMacdonald1969`), and {prf:ref}`thm-maximal-local-subrings` is an exercise (Exercise
-5.27 of {cite}`AtiyahMacdonald1969`). Krull proved in 1932 that a proper subring of a field is an
-intersection of valuation rings if and only if it is integrally closed (Satz 7, p. 169 of
-{cite}`Krull1932`), and Jacobson names the first statement of
-{prf:ref}`thm-integral-closure-valuation-rings` after him (Theorem 10.8, pp. 634–635 of
-{cite}`Jacobson1989`).
+5.27 of {cite}`AtiyahMacdonald1969`).
 
 The text follows the books of Matsumura (Section 10 of {cite}`Matsumura1986`) and of Engler and
 Prestel (Sections 2.2, 3.1, and 3.2 of {cite}`EnglerPrestel2005`). Engler and Prestel prove the
 statements on the valuation rings of an algebraic extension in another order: they first prove an
 approximation theorem for finitely many valuation rings of a field none of which contains another
-(Lemma 3.2.6 and Theorem 3.2.7, pp. 63–64 of {cite}`EnglerPrestel2005`). Then they show that two
-of the rings in question are not comparable, by passing to a residue field, and apply the
+(Lemma 3.2.6 and Theorem 3.2.7, pp. 63–64 of {cite}`EnglerPrestel2005`). Then they show, by
+passing to a residue field, that two of the rings in question are not comparable, and apply the
 approximation theorem to them. The bound on their number and the relation with the maximal ideals
 of the integral closure follow. Here this relation is proved first, by a direct computation, and
-the other statements are deduced from it. For finitely many extensions $w_1,\dots,w_r$ of a
-valuation $v$ to a finite extension $L/K$ there is a stronger form of the inequality
-$ef\leq[L:K]$, in which the left side is the sum of the products $e(w_i/v)f(w_i/v)$ (Section 3.3,
-pp. 71–72 of {cite}`EnglerPrestel2005`); it is not treated here.
+the other statements are deduced from it.
+
+For finitely many extensions $w_1,\dots,w_r$ of a valuation $v$ to a finite extension $L/K$ there
+is a stronger form of the inequality $ef\leq[L:K]$, in which the left side is the sum of the
+products $e(w_i/v)f(w_i/v)$ (Section 3.3, pp. 71–72 of {cite}`EnglerPrestel2005`); it is not
+treated here.
 
 % formalisation-note
 
-Domination is the order of the local subrings of a ring in Mathlib, in
+In Mathlib domination is the order on the local subrings of a ring, in
 `Mathlib/RingTheory/LocalRing/LocalSubring.lean` by Andrew Yang, Yaël Dillies, and Javier
 López-Contreras. The maximal local subrings and the integral closure are treated in
 `Mathlib/RingTheory/Valuation/LocalSubring.lean` by the same authors with Daniel Funck and Junyan Xu, and

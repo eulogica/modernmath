@@ -1,9 +1,16 @@
 (sec-p-adic-numbers)=
 # $p$-adic numbers
 
-The field $\mathbb{Q}_p$ of $p$-adic numbers, for a prime number $p$, is the completion of the field of rational numbers for the $p$-adic absolute value, in which the powers $p^n$ converge to $0$. Its elements have expansions $\sum_{i\geq m}a_ip^i$ with digits $a_i\in\{0,1,\dots,p-1\}$, which can be infinite to the side of the
-large powers of $p$. For example, $-1=\sum_{i\geq0}(p-1)p^i$ in $\mathbb{Q}_p$. The expansions without negative powers form the ring $\mathbb{Z}_p$ of $p$-adic integers. It is compact, and an element of it is the same as a compatible system of residue classes modulo the powers $p^n$. So the $p$-adic integers describe the solutions of
-congruences modulo all powers of $p$ at the same time.
+The field $\mathbb{Q}_p$ of $p$-adic numbers, for a prime number $p$, is the completion of the
+field of rational numbers for the $p$-adic absolute value, in which the powers $p^n$ converge to
+$0$. It serves to study congruences modulo all powers of $p$ at the same time: a system of
+polynomial equations with integral coefficients has a solution in the ring $\mathbb{Z}_p$ of
+$p$-adic integers if and only if it has a solution modulo every power of $p$. The elements of
+$\mathbb{Q}_p$ have expansions $\sum_{i\geq m}a_ip^i$ with digits $a_i\in\{0,1,\dots,p-1\}$, which
+can be infinite on the side of the large powers of $p$. For example, $-1=\sum_{i\geq0}(p-1)p^i$ in
+$\mathbb{Q}_p$. The elements with an expansion without negative powers form the ring
+$\mathbb{Z}_p$. This ring is compact, and an element of it is the same as a compatible system of
+residue classes modulo the powers $p^n$.
 
 This page contains
 
@@ -214,8 +221,8 @@ The second part also follows from {prf:ref}`thm-approximation-theorem`, because 
 % history
 
 Neukirch and Roquette ascribe the $p$-adic numbers to Hensel (Chapter II, Section 1, p. 99 of
-{cite}`Neukirch1999`; Introduction of {cite}`Roquette2002`). The history of
-[](#sec-topological-fields) says more on his work. Roquette writes that the main motive of
+{cite}`Neukirch1999`; Introduction of {cite}`Roquette2002`). The History of
+[](#sec-topological-fields) says more about his work. Roquette writes that the main motive of
 Kürschák's axioms for absolute values was to provide a solid foundation for the $p$-adic fields of
 Hensel (abstract of {cite}`Roquette2002`).
 
@@ -224,14 +231,15 @@ $\mathbb{Q}_p$ as the completion of $\mathbb{Q}$ (Section 1.3 of {cite}`EnglerPr
 this page does. Neukirch starts with formal series of residue classes and then gives the
 completion and the inverse limit (Chapter II, Sections 1 and 2 of {cite}`Neukirch1999`). Robert
 defines the $p$-adic integers by their digits and $\mathbb{Q}_p$ as the field of fractions of
-$\mathbb{Z}_p$ (Chapter 1, Sections 1 and 5 of {cite}`Robert2000`). The proof of
-{prf:ref}`prop-rational-p-adic-expansions` differs from that of Robert, who follows the digits in
-the multiplication by the denominator. It is suggested by an exercise in the book of Neukirch
-(Chapter II, Section 1, Exercise 1, p. 106 of {cite}`Neukirch1999`). The first part of
+$\mathbb{Z}_p$ (Chapter 1, Sections 1 and 5 of {cite}`Robert2000`).
+
+The proof of {prf:ref}`prop-rational-p-adic-expansions` is suggested by an exercise in the book of
+Neukirch (Chapter II, Section 1, Exercise 1, p. 106 of {cite}`Neukirch1999`). It differs from that
+of Robert, who follows the digits in the multiplication by the denominator. The first part of
 {prf:ref}`prop-simultaneous-approximation-rational-numbers` is the strong approximation theorem
 for $\mathbb{Q}$, which Cassels proves for all global fields (Section 15 of {cite}`Cassels1967`).
-The second part is a case of an approximation theorem that Engler and Prestel ascribe to Artin and
-Whaples (Theorem 1.1.3 of {cite}`EnglerPrestel2005`).
+The second part is a special case of an approximation theorem that Engler and Prestel ascribe to
+Artin and Whaples (Theorem 1.1.3 of {cite}`EnglerPrestel2005`).
 
 % formalisation-note
 

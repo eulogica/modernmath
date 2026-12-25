@@ -1,9 +1,17 @@
 (sec-non-archimedean-absolute-values)=
 # Non-Archimedean absolute values
 
-A non-Archimedean absolute value on a field is an absolute value with $|x+y|\leq\max\{|x|,|y|\}$. Such absolute values are the valuations with real values, written multiplicatively. For example, the absolute values of the field
-$\mathbb{Q}$ that are not trivial are the powers $|x|^s$ of the usual absolute value with $0<s\leq1$ and all powers of the $p$-adic absolute values with positive exponents, for the prime numbers $p$. This is Ostrowski's theorem. In a field that is complete for a discrete absolute value every element of the valuation ring is the sum of a
-power series in a uniformiser, and the other elements are sums of such series with finitely many negative powers. In the same way a real number is given by its decimal digits.
+A non-Archimedean absolute value on a field is an absolute value that satisfies the strong
+triangle inequality $|x+y|\leq\max\{|x|,|y|\}$. The main examples are the $p$-adic absolute values
+of $\mathbb{Q}$, for which an integer is small if it is divisible by a high power of the prime
+number $p$. By Ostrowski's theorem the absolute values of $\mathbb{Q}$ that are not trivial are
+the powers $|x|^s$ of the usual absolute value with $0<s\leq1$ and the powers of the $p$-adic
+absolute values with positive exponents, for all prime numbers $p$. The non-Archimedean absolute
+values are the valuations with real values, written multiplicatively. In a field that is complete
+for a discrete absolute value every element of the valuation ring is the sum of a power series in
+a uniformiser with coefficients in a fixed set of representatives of the residue field, and the
+other elements are sums of such series with finitely many negative powers. These series are the
+analogue of the decimal expansions of the real numbers.
 
 This page contains
 
@@ -258,14 +266,14 @@ Proposition 3.7 of {cite}`Neukirch1999`) and Robert (Chapter 2, Section 2.4 of
 The product formula is in the book of Neukirch (Chapter II, Proposition 2.1 of
 {cite}`Neukirch1999`). The statements on completions and expansions follow the books of Engler and
 Prestel (Section 1.3 of {cite}`EnglerPrestel2005`) and Neukirch (Chapter II, Section 4 of
-{cite}`Neukirch1999`), and the local compactness follows the book of Serre (Chapter II, Section 1
-of {cite}`Serre1979`), who assumes that the absolute value is discrete.
+{cite}`Neukirch1999`), and the theorem on local compactness follows the book of Serre (Chapter II,
+Section 1 of {cite}`Serre1979`), who assumes that the absolute value is discrete.
 
 % formalisation-note
 
 The passage between non-Archimedean absolute values and valuations is in Mathlib in
 `Mathlib/Topology/Algebra/Valued/NormedValued.lean` by María Inés de Frutos-Fernández and Filippo A.
-E. Nuccio. The theorem of Ostrowski is in `Mathlib/NumberTheory/Ostrowski.lean` by David Kurniadi Angdinata,
+E. Nuccio. Ostrowski's theorem is in `Mathlib/NumberTheory/Ostrowski.lean` by David Kurniadi Angdinata,
 Fabrizio Barroero, Laura Capuano, Nirvana Coppola, María Inés de Frutos-Fernández, Sam van Gool, Silvain
 Rideau-Kikuchi, Amos Turchet, and Francesco Veneziano, and the corresponding theorem for rational functions in
 `Mathlib/NumberTheory/RatFunc/Ostrowski.lean` by María Inés de Frutos-Fernández and Xavier

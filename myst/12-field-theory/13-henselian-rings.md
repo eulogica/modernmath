@@ -1,8 +1,16 @@
 (sec-henselian-rings)=
 # Hensel's lemma and Henselian rings
 
-Hensel's lemma says that, in a field that is complete for a non-Archimedean absolute value, a polynomial with coefficients in the valuation ring has a zero near every element of this ring at which its value is small compared with the square of the value of its derivative. A local ring with this property for simple zeros modulo the maximal ideal is called Henselian. For example, $3^2\equiv2$ modulo $7$ and the derivative
-$2\cdot3$ of $X^2-2$ at $3$ is invertible modulo $7$, so there is exactly one $7$-adic integer $x=3+1\cdot7+2\cdot7^2+\cdots$ with $x^2=2$ and $x\equiv3$ modulo $7$. In this way many questions on the field $\mathbb{Q}_p$ become questions on congruences modulo $p$ or modulo a small power of $p$.
+Hensel's lemma says that, in a field that is complete for a non-Archimedean absolute value, a
+polynomial has a zero near every approximate zero that is good enough. In this way many questions
+about the field $\mathbb{Q}_p$ of $p$-adic numbers become questions about congruences modulo $p$
+or modulo a small power of $p$. More precisely, let $f$ be a polynomial with coefficients in the
+valuation ring, and let $a$ be an element of this ring with $|f(a)|<|f'(a)|^2$. Then $f$ has
+exactly one zero $b$ in the ring with $|b-a|<|f'(a)|$. For example, $3^2\equiv2$ modulo $7$ and
+the derivative $2\cdot3$ of $X^2-2$ at $3$ is invertible modulo $7$, so there is exactly one
+$7$-adic integer $x=3+1\cdot7+2\cdot7^2+\cdots$ with $x^2=2$ and $x\equiv3$ modulo $7$. A local
+ring is called Henselian if, for every monic polynomial over it, every simple zero modulo the
+maximal ideal is the class of a zero in the ring.
 
 This page contains
 
@@ -342,14 +350,14 @@ lemma can fail in the completion of a field. Engler and Prestel give an example 
 Fields for which Hensel's lemma holds without completeness were studied by Ostrowski in a paper of
 1934, under the name “relativ perfekt”. Azumaya introduced the notion of a Henselian ring for
 local rings in 1951 (Section 5.1 of {cite}`Roquette2002`; p. 125, footnote of {cite}`EGAIV4`). The
-definitions in the literature are different, but equivalent for valuation rings. Engler and
+definitions in the literature differ, but they are equivalent for valuation rings. Engler and
 Prestel define Henselian fields by the uniqueness of extensions (Section 4.1, p. 86 of
 {cite}`EnglerPrestel2005`), and Neukirch by the lifting of factorisations (Chapter II, Section 6
 of {cite}`Neukirch1999`). Grothendieck defines Henselian local rings by the decomposition of the
-finite algebras over them (18.5.8 and 18.5.9(ii), p. 130 of {cite}`EGAIV4`). The definition by simple zeros on
-this page is the one of Alonso, Lombardi, and Perdry (Definition 5.1 of
+finite algebras over them (18.5.8 and 18.5.9(ii), p. 130 of {cite}`EGAIV4`). The definition by
+simple zeros on this page is the one of Alonso, Lombardi, and Perdry (Definition 5.1 of
 {cite}`AlonsoLombardiPerdry2008`) and of the Stacks Project (Tag 04GF of {cite}`StacksProject`),
-and Alonso, Lombardi, and Perdry also prove that then simple zeros of all polynomials can be
+and Alonso, Lombardi, and Perdry also prove that simple zeros of all polynomials can then be
 lifted (Proposition 5.4 and Corollary 5.5 of {cite}`AlonsoLombardiPerdry2008`). Matsumura states
 Hensel's lemma for complete local rings (Theorem 8.3 of {cite}`Matsumura1986`), and Eisenbud for
 all rings that are complete for the powers of an ideal (Theorem 7.3, p. 183 of
@@ -359,8 +367,9 @@ Cassels on global fields (Appendix C of {cite}`Cassels1967`).
 For complete fields Krasner's lemma is already in the paper of Ostrowski of 1917, with half of the
 least distance between two conjugates in the hypothesis (Hilfssatz, p. 197 of
 {cite}`Ostrowski1917`). Roquette remarks that the proof of Ostrowski gives the lemma with the
-least distance itself (Section 2.2 of {cite}`Roquette2002`). The proofs of {prf:ref}`thm-squares-p-adic` and {prf:ref}`thm-automorphisms-of-p-adic-numbers` follow
-the book of Robert (Chapter 1, Section 6 of {cite}`Robert2000`).
+least distance itself (Section 2.2 of {cite}`Roquette2002`). The proofs of
+{prf:ref}`thm-squares-p-adic` and {prf:ref}`thm-automorphisms-of-p-adic-numbers` follow the book
+of Robert (Chapter 1, Section 6 of {cite}`Robert2000`).
 
 % formalisation-note
 
@@ -370,7 +379,7 @@ Robert Y. Lewis. Henselian local rings, and rings that are Henselian at an ideal
 algebraic extensions is constructed by means of the spectral norm in
 `Mathlib/Analysis/Normed/Unbundled/SpectralNorm.lean` by María Inés de Frutos-Fernández, and Krasner's
 lemma for complete fields is in `Mathlib/Analysis/Normed/Field/Krasner.lean` by Jiedong Jiang. The limits in
-{prf:ref}`thm-roots-of-unity-p-adic`(3) are cases of the representatives of Teichmüller in
+{prf:ref}`thm-roots-of-unity-p-adic`(3) are special cases of the Teichmüller representatives in
 `Mathlib/RingTheory/Teichmuller.lean` by Kenny Lau.
 
 More is in Tau Ceti, in files by the Tau Ceti contributors: the form of the lemma with $|f(a)|<|f'(a)|^2$ for

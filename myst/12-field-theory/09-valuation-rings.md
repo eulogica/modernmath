@@ -1,15 +1,18 @@
 (sec-valuation-rings)=
 # Valuations and valuation rings
 
-A valuation of a field is a map to an ordered abelian group, with the value $\infty$ at $0$, which takes products to sums and for which the value
-of a sum is at least the smaller of the two values. For example, the exponent of a prime number $p$ in the factorisation of a rational number is a
-valuation of $\mathbb{Q}$. The elements with a value $\geq0$ form a valuation ring, that is, a subring that contains $x$ or $x^{-1}$ for every nonzero
-$x$ in the field. In the example they are the fractions whose denominator is not divisible by $p$. The ring determines the valuation up to an isomorphism of ordered groups, so
+A valuation of a field is a map to an ordered abelian group, with the value $\infty$ at $0$, which
+takes products to sums and for which the value of a sum is at least the smaller of the two values.
+Valuations generalise the divisibility by the powers of a prime number $p$: the exponent of $p$ in
+the factorisation of a rational number is a valuation of $\mathbb{Q}$. The elements with a value
+$\geq0$ form a valuation ring, that is, a subring that contains $x$ or $x^{-1}$ for every nonzero
+$x$ in the field. In the example they are the rational numbers that have a denominator not
+divisible by $p$. The ring determines the valuation up to an isomorphism of ordered groups, so
 valuations and valuation rings are two descriptions of the same thing.
 
 This page contains
 
-* the definitions, the first rules, and the extension of a valuation from a domain to its field of fractions ({prf:ref}`def-valuation` and {prf:ref}`def-valuation-ring`,
+* the definitions, the first rules, and the extension of a valuation from a domain to its field of fractions ({prf:ref}`def-valuation`, {prf:ref}`def-valuation-ring`,
   {prf:ref}`prop-elementary-valuation-rules`, and {prf:ref}`lem-valuations-and-fractions`);
 * the ring of a valuation and four characterisations of valuation rings ({prf:ref}`prop-ring-of-a-valuation` and
   {prf:ref}`thm-valuation-ring-characterisations`);
@@ -18,7 +21,7 @@ This page contains
 * the rings that contain a valuation ring, the prime ideals, and the convex subgroups of the value group ({prf:ref}`thm-overrings-of-a-valuation-ring`
   and {prf:ref}`thm-convex-subgroups-and-prime-ideals`), and the composition of valuations ({prf:ref}`thm-composition-of-valuations`);
 * valuations with real values and discrete valuations ({prf:ref}`prop-rank-one-valuations` and {prf:ref}`thm-noetherian-valuation-rings`);
-* the valuation rings that contain a Dedekind domain, and all valuations of $\mathbb{Q}$ and of a field of rational functions $k(X)$ that are trivial on $k$
+* the valuation rings between a Dedekind domain and its field of fractions, all valuations of $\mathbb{Q}$, and all valuations of a field of rational functions $k(X)$ that are trivial on $k$
   ({prf:ref}`prop-valuation-rings-over-dedekind-domain` and {prf:ref}`cor-valuations-of-rational-numbers-and-functions`);
 * a valuation with a given value group, and a valuation ring with exactly three prime ideals ({prf:ref}`ex-monomial-valuations`).
 
@@ -406,13 +409,15 @@ group. They call an ordered group discrete if it has a least positive element (p
 $\mathbb{Z}$ on this page. Matsumura defines a discrete valuation ring as a valuation ring whose
 value group is isomorphic to $\mathbb{Z}$, and {prf:ref}`thm-noetherian-valuation-rings` shows
 that it is the same as a discrete valuation ring in the sense of
-{prf:ref}`def-discrete-valuation-ring`. The exercises of Atiyah and Macdonald contain the relation
-between valuations, valuation rings, and convex subgroups, which they call isolated subgroups, and
-the construction of a valuation with a given value group (Exercises 5.27–5.33, pp. 72–73 of
-{cite}`AtiyahMacdonald1969`). Neukirch treats valuations with values in $\mathbb{R}$ (Chapter II,
-Section 3 of {cite}`Neukirch1999`). That a local integral domain in which every finitely generated
-ideal is principal is a valuation ring is contained in a lemma of Lombardi and Quitté (Lemma
-IV.7.1, p. 201 of {cite}`LombardiQuitte2015`), and it is also in the Stacks Project (Tag 090Q of
+{prf:ref}`def-discrete-valuation-ring`.
+
+The exercises of Atiyah and Macdonald contain the relation between valuations, valuation rings,
+and convex subgroups, which they call isolated subgroups, and the construction of a valuation with
+a given value group (Exercises 5.27–5.33, pp. 72–73 of {cite}`AtiyahMacdonald1969`). Neukirch
+treats valuations with values in $\mathbb{R}$ (Chapter II, Section 3 of {cite}`Neukirch1999`).
+That a local integral domain in which every finitely generated ideal is principal is a valuation
+ring is contained in a lemma of Lombardi and Quitté (Lemma IV.7.1, p. 201 of
+{cite}`LombardiQuitte2015`), and it is also in the Stacks Project (Tag 090Q of
 {cite}`StacksProject`). {prf:ref}`prop-valuation-rings-over-dedekind-domain` is in the book of
 Jacobson (Section 10.4, pp. 635–636 of {cite}`Jacobson1989`).
 
