@@ -128025,6 +128025,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Set.HasC1GraphBoundary",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/Graph/Patch.lean",
+  "kind": "def",
+  "line": 398,
+  "labels": [
+   "def:boundary-class-ck"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Set.IsLipschitzChart",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Basic.lean",
@@ -128717,6 +128730,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.HasRNP.exists_hasWeakLineDerivOn_of_frequently_eLpNorm_inv_smul_sub_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Translation/RadonNikodym.lean",
+  "kind": "theorem",
+  "line": 194,
+  "labels": [
+   "thm:difference-quotient-criterion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.HasWeakFDerivOn",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Basic.lean",
@@ -128925,6 +128951,59 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.HasWeakLineDerivOn.ae_restrict_comp_add_sub_eq_intervalIntegral",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Translation/DifferenceQuotient.lean",
+  "kind": "theorem",
+  "line": 141,
+  "labels": [
+   "lem:weak-derivative-increments"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HasWeakLineDerivOn.eLpNorm_inv_smul_comp_add_smul_sub_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Translation/DifferenceQuotient.lean",
+  "kind": "theorem",
+  "line": 244,
+  "labels": [
+   "thm:difference-quotient-bound"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HasWeakLineDerivOn.eLpNorm_restrict_comp_add_sub_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Translation/DifferenceQuotient.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "cor:sobolev-translation-criterion",
+   "thm:difference-quotient-bound"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HasWeakLineDerivOn.exists_norm_le_lipschitzOnWith_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/Leibniz.lean",
+  "kind": "theorem",
+  "line": 470,
+  "labels": [
+   "prop:bounded-derivative-multiplication"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.MemBMO",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Function/BoundedMeanOscillation.lean",
@@ -128971,6 +129050,136 @@
   "line": 86,
   "labels": [
    "thm:dirichlet-problem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.UniformlyEllipticOn.exists_contDiffOn_ae_eq_of_contDiffOn",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/Smooth.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "cor:smooth-weak-solutions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.UniformlyEllipticOn.exists_lowerOrder_eq_and_norm_le_of_locallyLipschitz_fderiv_graph",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/CurvedBoundary.lean",
+  "kind": "theorem",
+  "line": 498,
+  "labels": [
+   "thm:global-regularity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.UniformlyEllipticOn.exists_lowerOrder_eq_restrictL_and_norm_le_of_thickening",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/Interior/Estimate.lean",
+  "kind": "theorem",
+  "line": 629,
+  "labels": [
+   "thm:interior-h2-regularity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.UniformlyEllipticOn.exists_lowerOrder_eq_restrictL_of_halfSpace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/FlatBoundary.lean",
+  "kind": "theorem",
+  "line": 257,
+  "labels": [
+   "thm:flat-boundary-regularity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.UniformlyEllipticOn.exists_lowerOrder_eq_restrictL_of_locallyLipschitzOn",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/Interior/Basic.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "thm:interior-h2-regularity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.UniformlyEllipticOn.exists_norm_le_norm_value_of_value_eq_value_of_contDiff_graph",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/CurvedBoundary.lean",
+  "kind": "theorem",
+  "line": 895,
+  "labels": [
+   "thm:global-regularity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.UniformlyEllipticOn.exists_norm_le_of_value_eq_value_restrictL_of_wkp_top",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/HigherOrder.lean",
+  "kind": "theorem",
+  "line": 638,
+  "labels": [
+   "thm:interior-higher-regularity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.UniformlyEllipticOn.exists_value_eq_value_of_contDiff_graph",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/CurvedBoundary.lean",
+  "kind": "theorem",
+  "line": 781,
+  "labels": [
+   "thm:global-regularity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.UniformlyEllipticOn.exists_value_eq_value_restrictL_and_seminorm_le_of_thickening",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/Interior/HigherOrderEstimate.lean",
+  "kind": "theorem",
+  "line": 703,
+  "labels": [
+   "thm:interior-higher-regularity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.UniformlyEllipticOn.exists_value_eq_value_restrictL_of_halfSpace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/FlatBoundary.lean",
+  "kind": "theorem",
+  "line": 479,
+  "labels": [
+   "thm:flat-boundary-regularity"
   ],
   "sha256": null,
   "group": 2,
@@ -129030,13 +129239,79 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.PDE.UniformlyEllipticOn.norm_gradient_differenceQuotient_le_of_lipschitzOnWith_of_mapsTo",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/Basic.lean",
+  "kind": "theorem",
+  "line": 214,
+  "labels": [
+   "lem:elliptic-difference-quotients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.UniformlyEllipticOn.pullbackPrincipal",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/EnergyForm/ChangeOfVariables.lean",
+  "kind": "theorem",
+  "line": 454,
+  "labels": [
+   "lem:elliptic-change-of-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.UniformlyEllipticOn.setIntegral_sq_mul_norm_gradient_sq_le_lowerOrder",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Caccioppoli/LowerOrder.lean",
+  "kind": "theorem",
+  "line": 486,
+  "labels": [
+   "prop:caccioppoli-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.PDE.energyFormH1",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/EnergyForm/Sobolev.lean",
   "kind": "def",
   "line": 466,
   "labels": [
-   "def:elliptic-form"
+   "def:elliptic-form",
+   "def:weak-solution-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.energyFormH1_compL_eq_setIntegral",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/EnergyForm/ChangeOfVariables.lean",
+  "kind": "theorem",
+  "line": 710,
+  "labels": [
+   "lem:elliptic-change-of-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.energyFormH1_jumpCoefficient_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/JumpCoefficient.lean",
+  "kind": "theorem",
+  "line": 294,
+  "labels": [
+   "ex:transmission-no-second-derivatives"
   ],
   "sha256": null,
   "group": 2,
@@ -129082,6 +129357,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.PDE.exists_energyFormH1_jumpCoefficient_eq_zero_not_exists_wkp_two",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/JumpCoefficient.lean",
+  "kind": "theorem",
+  "line": 507,
+  "labels": [
+   "ex:transmission-no-second-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.PDE.exists_isWeakSolutionDirichlet_laplacian_of_contDiffOn",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/ClassicalSolution.lean",
@@ -129089,6 +129377,58 @@
   "line": 248,
   "labels": [
    "prop:classical-solutions-zero"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.exists_lowerOrder_eq_restrictL_and_norm_le_of_halfSpace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/FlatBoundary/Estimate.lean",
+  "kind": "theorem",
+  "line": 211,
+  "labels": [
+   "thm:flat-boundary-regularity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.exists_toReal_eLpNorm_gradient_le_of_thickening",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/Interior/Estimate.lean",
+  "kind": "theorem",
+  "line": 298,
+  "labels": [
+   "cor:interior-gradient-estimate"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.exists_w1p_value_ae_eq_slitSolution_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/SlitDisc.lean",
+  "kind": "theorem",
+  "line": 376,
+  "labels": [
+   "ex:reentrant-corner"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.harmonicOnNhd_slitSolution_slitUnitDisc",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/SlitDisc.lean",
+  "kind": "theorem",
+  "line": 183,
+  "labels": [
+   "ex:reentrant-corner"
   ],
   "sha256": null,
   "group": 2,
@@ -129147,6 +129487,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.PDE.not_exists_wkp_two_value_ae_eq_jumpSolution",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/JumpCoefficient.lean",
+  "kind": "theorem",
+  "line": 459,
+  "labels": [
+   "ex:transmission-no-second-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.PDE.not_isCoercive_energyFormH1L0_top",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/EnergyForm/Poincare.lean",
@@ -129154,6 +129507,58 @@
   "line": 134,
   "labels": [
    "ex:dirichlet-form-whole-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.pullbackDensity",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/EnergyForm/ChangeOfVariables.lean",
+  "kind": "def",
+  "line": 191,
+  "labels": [
+   "lem:elliptic-change-of-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.pullbackDrift",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/EnergyForm/ChangeOfVariables.lean",
+  "kind": "def",
+  "line": 182,
+  "labels": [
+   "lem:elliptic-change-of-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.pullbackPrincipal",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/EnergyForm/ChangeOfVariables.lean",
+  "kind": "def",
+  "line": 173,
+  "labels": [
+   "lem:elliptic-change-of-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.slitSolution",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/SlitDisc.lean",
+  "kind": "def",
+  "line": 84,
+  "labels": [
+   "ex:reentrant-corner"
   ],
   "sha256": null,
   "group": 2,
@@ -129571,6 +129976,32 @@
   "line": 268,
   "labels": [
    "cor:density-smooth-functions-lipschitz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.differenceQuotient",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/W1p/DifferenceQuotient.lean",
+  "kind": "def",
+  "line": 86,
+  "labels": [
+   "def:difference-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.differenceQuotient_mem_w1p0Submodule",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/W1p/DifferenceQuotient.lean",
+  "kind": "theorem",
+  "line": 375,
+  "labels": [
+   "lem:tangential-difference-quotients"
   ],
   "sha256": null,
   "group": 2,
@@ -130152,6 +130583,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.W1p.gradient_differenceQuotient_ae",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/W1p/DifferenceQuotient.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "prop:difference-quotient-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.W1p.gradient_extendByReflectionL_ae",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/Trace/Extension.lean",
@@ -130427,6 +130871,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.W1p.mem_w1p0Submodule_of_hasWeakLineDerivOn",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/W1p/TangentialDerivative.lean",
+  "kind": "theorem",
+  "line": 224,
+  "labels": [
+   "lem:tangential-difference-quotients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.W1p.mem_w1p0Submodule_of_isCompact",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/W1p/CompactSupport.lean",
@@ -130657,6 +131114,19 @@
   "line": 378,
   "labels": [
    "cor:equal-traces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.W1p.tendsto_eLpNorm_inv_mul_value_comp_add_smul_sub_sub_inner_gradient",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/W1p/TangentialDerivative.lean",
+  "kind": "theorem",
+  "line": 112,
+  "labels": [
+   "thm:difference-quotient-bound"
   ],
   "sha256": null,
   "group": 2,
@@ -131242,6 +131712,19 @@
   "line": 75,
   "labels": [
    "prop:sobolev-smooth-multiplication"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Wkp.exists_value_ae_eq_mul_top",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/Wkp/InfinityMultiplication.lean",
+  "kind": "theorem",
+  "line": 147,
+  "labels": [
+   "prop:bounded-derivative-multiplication"
   ],
   "sha256": null,
   "group": 2,
@@ -132041,6 +132524,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_memLp_one_eLpNorm_inv_smul_comp_add_sub_le_not_hasWeakLineDerivOn",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Translation/IntervalIndicator.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "ex:difference-quotients-l1"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_memSobolev_one_one_and_not_exists_wkp_value_eq",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/BesselPotential/NormEquivalence/ExponentOne.lean",
@@ -132061,6 +132557,19 @@
   "line": 253,
   "labels": [
    "rem:bessel-potential-exponents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_norm_le_hasWeakLineDerivOn_of_frequently_eLpNorm_inv_mul_sub_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/DifferenceQuotient.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "thm:difference-quotient-criterion"
   ],
   "sha256": null,
   "group": 2,
@@ -132296,6 +132805,19 @@
   "line": 124,
   "labels": [
    "lem:half-space-trace-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.integral_smul_inv_smul_sub_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Translation/DifferenceQuotient.lean",
+  "kind": "theorem",
+  "line": 263,
+  "labels": [
+   "prop:difference-quotient-rules"
   ],
   "sha256": null,
   "group": 2,
@@ -132608,6 +133130,19 @@
   "line": 677,
   "labels": [
    "ex:rooms-and-passages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.not_hasWeakLineDerivOn_indicator_Ioo",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Translation/IntervalIndicator.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "ex:difference-quotients-l1"
   ],
   "sha256": null,
   "group": 2,

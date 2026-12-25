@@ -81,7 +81,8 @@ embeddings into [Lebesgue spaces](#sec-sobolev-inequalities) and into
 [traces on the boundary](#sec-traces-sobolev-functions), the
 [spaces of functions with weak derivatives of higher order](#sec-sobolev-spaces-higher-order) with
 their [embeddings](#sec-sobolev-embeddings-higher-order), the
-[approximation of their elements by polynomials](#sec-polynomial-approximation-sobolev), and the
+[approximation of their elements by polynomials](#sec-polynomial-approximation-sobolev), their
+[difference quotients](#sec-difference-quotients), and the
 Sobolev spaces of fractional order, which are defined by
 [the differences of a function](#sec-fractional-sobolev-spaces) or by
 [its Fourier transform](#sec-bessel-potential-spaces).

@@ -4389,3 +4389,87 @@ thm:bessel-potential-duality:
       complex values. The claim on the smallest constant follows from the
       isometry and the density of the Schwartz space, which is the last one.
     checked: 2026-12-25
+
+def:difference-quotient:
+  - decl: [TauCeti.W1p.differenceQuotient]
+    source: tauceti
+    match: definition
+    note: >-
+      For functions in W¹ᵖ(Ω), any direction, and a step for which the
+      translation maps Ω into itself, as an element of W¹ᵖ(Ω). The theorems on
+      other sets write the quotient out.
+    checked: 2026-12-25
+
+prop:difference-quotient-rules:
+  - decl: [TauCeti.integral_smul_inv_smul_sub_eq, TauCeti.W1p.gradient_differenceQuotient_ae]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is item (2) on the whole space, for a locally integrable
+      function and a continuous function φ with compact support. The second
+      one is item (3) for the weak gradient.
+    checked: 2026-12-25
+
+lem:weak-derivative-increments:
+  - decl: [TauCeti.HasWeakLineDerivOn.ae_restrict_comp_add_sub_eq_intervalIntegral]
+    source: tauceti
+    match: partial
+    note: >-
+      The formula, for functions with values in a Banach space and on an open
+      set V such that the segments from x to x + h with x in V lie in Ω. That
+      the function t ↦ g(x + th) is integrable for almost every x is not part
+      of the statement.
+    checked: 2026-12-25
+
+thm:difference-quotient-bound:
+  - decl: [TauCeti.HasWeakLineDerivOn.eLpNorm_restrict_comp_add_sub_le, TauCeti.HasWeakLineDerivOn.eLpNorm_inv_smul_comp_add_smul_sub_le, TauCeti.W1p.tendsto_eLpNorm_inv_mul_value_comp_add_smul_sub_sub_inner_gradient]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is item (1), as an estimate of the increment for the weak
+      derivative in the direction h, and the second one is item (1) on the
+      whole space. The last one is item (2) for functions in W¹ᵖ(Ω) on a
+      convex open set that is mapped into itself by all translations in the
+      direction.
+    checked: 2026-12-25
+
+thm:difference-quotient-criterion:
+  - decl: [TauCeti.exists_norm_le_hasWeakLineDerivOn_of_frequently_eLpNorm_inv_mul_sub_le, TauCeti.HasRNP.exists_hasWeakLineDerivOn_of_frequently_eLpNorm_inv_smul_sub_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is the theorem for p = 2, with compact subsets K of Ω in
+      the place of ω and a bound that need only hold for arbitrarily small
+      steps, which may depend on K. The second one is for 1 < p ≤ ∞ on the
+      whole space, for functions with values in a Banach space with the
+      Radon–Nikodým property.
+    checked: 2026-12-25
+
+cor:sobolev-translation-criterion:
+  - decl: [TauCeti.HasWeakLineDerivOn.eLpNorm_restrict_comp_add_sub_le]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1), with the norm of the weak derivative in the direction h, which
+      is at most |h| times the norm of the gradient. Item (2) is linked at
+      Theorem~\ref{thm:difference-quotient-criterion}.
+    checked: 2026-12-25
+
+ex:difference-quotients-l1:
+  - decl: [TauCeti.exists_memLp_one_eLpNorm_inv_smul_comp_add_sub_le_not_hasWeakLineDerivOn, TauCeti.not_hasWeakLineDerivOn_indicator_Ioo]
+    source: tauceti
+    match: same
+    note: >-
+      For the open interval (0, 1), and with a unit vector of any real normed
+      space as the value.
+    checked: 2026-12-25
+
+prop:bounded-derivative-multiplication:
+  - decl: [TauCeti.HasWeakLineDerivOn.exists_norm_le_lipschitzOnWith_smul, TauCeti.Wkp.exists_value_ae_eq_mul_top]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is item (1) for a bounded Lipschitz function a, with an
+      estimate. The second one is item (2) without the estimate. Item (3) is
+      not stated there.
+    checked: 2026-12-25
