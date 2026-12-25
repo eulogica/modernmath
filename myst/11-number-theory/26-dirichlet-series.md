@@ -6,8 +6,8 @@ description: "Dirichlet series and their abscissa of absolute convergence, produ
 # Dirichlet series
 
 A Dirichlet series is a series $\sum_{n=1}^\infty f(n)n^{-s}$ in a complex variable $s$, whose coefficients $f(n)$ form an arithmetic
-function. It converges absolutely on a half-plane, where it represents a holomorphic function. The product of two Dirichlet series
-corresponds to the Dirichlet convolution of their coefficients. If the coefficients are multiplicative, then the series is a product over
+function. If it converges absolutely at some point, then it does so on a half-plane, where it represents a holomorphic function. The product
+of two Dirichlet series corresponds to the Dirichlet convolution of their coefficients. If the coefficients are multiplicative, then the series is a product over
 the prime numbers, its Euler product.
 
 The simplest example is the series $\zeta(s)=\sum_{n=1}^\infty n^{-s}$ of the Riemann zeta function, whose coefficients are all $1$. It
@@ -298,22 +298,25 @@ finite limit $\prod_p(1-p^{-1})^{-1}$.
 
 % history
 
-Euler observed that the sum $\sum_nn^{-s}$ is equal to the product $\prod_p(1-p^{-s})^{-1}$;
-Riemann begins his paper of 1859 with this observation {cite:p}`Riemann1859`. Euler deduced from
-it that there are infinitely many prime numbers, and that the sum of their reciprocals diverges
-(Chapter 1, pp. 1–2 of {cite}`Davenport1980`). In his work of 1837 on prime numbers in arithmetic
-progressions, Dirichlet proved the product formula for the series that are now called Dirichlet
-$L$-functions, for real $s>1$. He pointed out that this condition is necessary for his argument,
-because the sum of a series that does not converge absolutely depends on the order of its terms
-(Sections 1 and 8 of {cite}`Dirichlet1837`).
+In a paper that was printed in 1744 Euler proved that the sum $\sum_nn^{-s}$ is equal to the
+product $\prod_p(1-p^{-s})^{-1}$, and that the sum of the reciprocals of the prime numbers is
+infinite (Theorems 8 and 19, pp. 174–175 and 187–188 of {cite}`Euler1744`). The product formula is
+also the basis of his proof that there are infinitely many prime numbers (Chapter 1, pp. 1–2 of
+{cite}`Davenport1980`), and Riemann begins his paper of 1859 with it {cite:p}`Riemann1859`. In his
+work of 1837 on prime numbers in arithmetic progressions, Dirichlet proved the product formula for
+the series that are now called Dirichlet $L$-functions, for real $s>1$. He pointed out that this
+condition is necessary for his argument, because the sum of a series that does not converge
+absolutely depends on the order of its terms (Sections 1 and 8 of {cite}`Dirichlet1837`).
 
 Hardy and Riesz wrote a tract on the general series $\sum_na_ne^{-\lambda_ns}$, where
 $\lambda_1<\lambda_2<\cdots$ tends to infinity; the series of this page are the case
 $\lambda_n=\log n$. They attribute the theorem on the half-plane of convergence to Jensen, and the
 uniform convergence in angular regions to Cahen (Chapter II, pp. 3–4 of {cite}`HardyRiesz1915`).
-{prf:ref}`thm-landau-dirichlet-series` was proved for power series by Vivanti and Pringsheim, and
-for Dirichlet series by Landau, in a paper of 1905 on a theorem of Chebyshev (Chapter II, p. 10,
-and the bibliography of {cite}`HardyRiesz1915`). The proof given here is the one of their tract.
+{prf:ref}`thm-landau-dirichlet-series` was proved for Dirichlet series by Landau, in a paper of
+1905 on a theorem of Chebyshev. He writes that Vivanti stated the corresponding theorem on power
+series in 1893, and that Pringsheim published a proof at about the same time (pp. 534 and 536 of
+{cite}`Landau1905`). The proof given here is the one of the tract of Hardy and Riesz (Chapter II,
+Theorem 10 of {cite}`HardyRiesz1915`).
 
 The book of Serre develops the part of the theory of Dirichlet series and Euler products that the
 proof of Dirichlet's theorem needs (Chapter VI, Sections 2 and 3 of {cite}`Serre1973`).

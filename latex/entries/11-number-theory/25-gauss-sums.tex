@@ -80,7 +80,7 @@ follows when we sum over $a$ and $b$.
 
 \begin{theorem}[Gauss sums of primitive characters]\label{thm:gauss-sum-primitive}
 \uses{def:gauss-sum, def:dirichlet-conductor}
-\origin{\cite[Chapter~9, pp.~65--67]{Davenport1980}; \cite[Chapter~VII, Proposition~(2.6)]{Neukirch1999} for (1) and the first part of (2)}
+\origin{\cite[Chapter~9, pp.~65--71]{Davenport1980}; \cite[Chapter~VII, Proposition~(2.6)]{Neukirch1999} for (1) and the first part of (2)}
 Let $\chi$ be primitive.
 \begin{enumerate}
 \item For all integers $n$ we have $\tau(\chi,n)=\overline{\chi(n)}\,\tau(\chi)$. So $\tau(\chi,n)=0$ if $n$ is not coprime to $N$.
@@ -263,7 +263,7 @@ The last part gives another proof that every prime number $p\equiv1\pmod4$ is a 
 
 \begin{theorem}[Pólya--Vinogradov inequality]\label{thm:polya-vinogradov}
 \uses{def:dirichlet-character, def:dirichlet-conductor}
-\origin{\cite[Chapter~23, pp.~135--137]{Davenport1980}}
+\origin{\cite[pp.~31--32]{Schur1918} for (1); \cite[Chapter~23, pp.~135--137]{Davenport1980}}
 Let $\chi$ be a Dirichlet character modulo $N$ that is not principal, and let $M$ and $K\geq0$ be integers.
 \begin{enumerate}
 \item If $\chi$ is primitive, then
@@ -318,9 +318,13 @@ the $p$-th roots of unity that the exponential function provides \cite[Chapter~2
 \cite[Section~3.5, Theorems~3.3--3.5]{IwaniecKowalski2004}.
 
 The formula for $\chi(n)$ in Theorem~\ref{thm:gauss-sum-primitive} is a step in the proof of the functional equation of the Dirichlet
-$L$-functions \cite[Chapter~9]{Davenport1980}, \cite[Chapter~VII, Section~2]{Neukirch1999}. Pólya and Vinogradov proved the inequality of
-Theorem~\ref{thm:polya-vinogradov} independently in 1918, for all characters that are not principal and with an unspecified constant. The elementary
-argument given here is due to Schur, whose paper appeared in the same year \cite[Chapter~23, pp.~135--137]{Davenport1980}.
+$L$-functions \cite[Chapter~9]{Davenport1980}, \cite[Chapter~VII, Section~2]{Neukirch1999}. 
+
+Pólya and Vinogradov proved an inequality like the one of Theorem~\ref{thm:polya-vinogradov} independently in 1918
+\cite[Chapter~23, p.~135]{Davenport1980}. Pólya treats primitive characters, and asymptotically his bound is better, with the factor
+$\frac1\pi$ \cite[pp.~22 and~25]{Polya1918}. The bound $\sqrt N\log N$ for primitive characters and an elementary argument for it are due to
+Schur, in the same year \cite[pp.~31--32]{Schur1918}. The form of the argument given here, with the estimate by a convex function, and the case of the
+other characters are in Davenport's book \cite[Chapter~23, pp.~135--137]{Davenport1980}.
 
 % formalisation-note
 

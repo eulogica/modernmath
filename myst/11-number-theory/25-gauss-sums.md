@@ -318,10 +318,15 @@ the law of quadratic reciprocity from these sums (Section 3.5, Theorems 3.3–3.
 
 The formula for $\chi(n)$ in {prf:ref}`thm-gauss-sum-primitive` is a step in the proof of the
 functional equation of the Dirichlet $L$-functions (Chapter 9 of {cite}`Davenport1980`; Chapter
-VII, Section 2 of {cite}`Neukirch1999`). Pólya and Vinogradov proved the inequality of
-{prf:ref}`thm-polya-vinogradov` independently in 1918, for all characters that are not principal
-and with an unspecified constant. The elementary argument given here is due to Schur, whose paper
-appeared in the same year (Chapter 23, pp. 135–137 of {cite}`Davenport1980`).
+VII, Section 2 of {cite}`Neukirch1999`).
+
+Pólya and Vinogradov proved an inequality like the one of {prf:ref}`thm-polya-vinogradov`
+independently in 1918 (Chapter 23, p. 135 of {cite}`Davenport1980`). Pólya treats primitive
+characters, and asymptotically his bound is better, with the factor $\frac1\pi$ (pp. 22 and 25 of
+{cite}`Polya1918`). The bound $\sqrt N\log N$ for primitive characters and an elementary argument
+for it are due to Schur, in the same year (pp. 31–32 of {cite}`Schur1918`). The form of the
+argument given here, with the estimate by a convex function, and the case of the other characters
+are in Davenport's book (Chapter 23, pp. 135–137 of {cite}`Davenport1980`).
 
 % formalisation-note
 

@@ -76,6 +76,9 @@ $g^a\mapsto e^{2\pi ia/n}$ for all integers $a$. By (1) it extends to $G$. If $g
 map is bijective.
 \end{proof}
 
+Part (4) is the case of finite groups of the duality theorem of Pontryagin and van Kampen; compare
+Theorem~\ref{thm:pontryagin-van-kampen}.
+
 \begin{theorem}[Orthogonality of characters]\label{thm:character-orthogonality}
 \uses{def:finite-abelian-character}
 \origin{\cite[Chapter~VI, Section~1.2, Proposition~4 and its corollary]{Serre1973}}
@@ -137,7 +140,7 @@ principal character modulo $N$ is a Dirichlet character by Proposition~\ref{prop
 
 \begin{proposition}[Dirichlet characters and residue classes]\label{prop:dirichlet-characters}
 \uses{def:dirichlet-character, def:finite-abelian-character, def:integers-modulo-n, def:euler-totient}
-\origin{\cite[Section~3.2]{IwaniecKowalski2004} for (1); \cite[Chapter~4]{Davenport1980} for (2)}
+\origin{\cite[Section~3.2]{IwaniecKowalski2004} for (1) and (4); \cite[Chapter~4]{Davenport1980} for (2)}
 The Dirichlet characters have the following properties.
 \begin{enumerate}
 \item For every character $\psi$ of the group $(\mathbb{Z}/N\mathbb{Z})^\times$ there is a Dirichlet character $\chi$ modulo $N$ such that
@@ -407,8 +410,8 @@ Theorem~\ref{thm:dirichlet-character-orthogonality}(1).
 
 \history
 
-In 1837 Dirichlet proved that there are infinitely many prime numbers in every arithmetic progression whose first term and difference are
-coprime. For an odd prime modulus $p$ he fixes a primitive root and assigns to a number $n$ that is not divisible by $p$ the power
+Dirichlet's paper of 1837 is about the theorem that there are infinitely many prime numbers in every arithmetic progression whose first term
+and difference are coprime. For an odd prime modulus $p$ he fixes a primitive root and assigns to a number $n$ that is not divisible by $p$ the power
 $\omega^{\gamma}$, where $\gamma$ is the index of $n$ and $\omega$ is a root of the equation $\omega^{p-1}=1$. For a composite modulus he
 takes the product of such powers, one for each prime power in the modulus and two for the powers of $2$. The value of the sum of these
 powers over all roots of unity, which is a case of Theorem~\ref{thm:dirichlet-character-orthogonality}(2), separates one residue class from

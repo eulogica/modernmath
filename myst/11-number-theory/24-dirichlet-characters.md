@@ -77,6 +77,9 @@ $g^a\mapsto e^{2\pi ia/n}$ for all integers $a$. By (1) it extends to $G$. If $g
 map is bijective.
 :::
 
+Part (4) is the case of finite groups of the duality theorem of Pontryagin and van Kampen; compare
+{prf:ref}`thm-pontryagin-van-kampen`.
+
 :::{prf:theorem} Orthogonality of characters
 :label: thm-character-orthogonality
 
@@ -400,9 +403,9 @@ squarefree $D\neq1$ exactly half of the $\varphi(4|D|)$ classes that are coprime
 
 % history
 
-In 1837 Dirichlet proved that there are infinitely many prime numbers in every arithmetic
-progression whose first term and difference are coprime. For an odd prime modulus $p$ he fixes a
-primitive root and assigns to a number $n$ that is not divisible by $p$ the power
+Dirichlet's paper of 1837 is about the theorem that there are infinitely many prime numbers in
+every arithmetic progression whose first term and difference are coprime. For an odd prime modulus
+$p$ he fixes a primitive root and assigns to a number $n$ that is not divisible by $p$ the power
 $\omega^{\gamma}$, where $\gamma$ is the index of $n$ and $\omega$ is a root of the equation
 $\omega^{p-1}=1$. For a composite modulus he takes the product of such powers, one for each prime
 power in the modulus and two for the powers of $2$. The value of the sum of these powers over all

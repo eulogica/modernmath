@@ -1,8 +1,8 @@
 \section{Dirichlet series}\label{sec:dirichlet-series}
 
 A Dirichlet series is a series $\sum_{n=1}^\infty f(n)n^{-s}$ in a complex variable $s$, whose coefficients $f(n)$ form an arithmetic
-function. It converges absolutely on a half-plane, where it represents a holomorphic function. The product of two Dirichlet series
-corresponds to the Dirichlet convolution of their coefficients. If the coefficients are multiplicative, then the series is a product over
+function. If it converges absolutely at some point, then it does so on a half-plane, where it represents a holomorphic function. The product
+of two Dirichlet series corresponds to the Dirichlet convolution of their coefficients. If the coefficients are multiplicative, then the series is a product over
 the prime numbers, its Euler product.
 
 The simplest example is the series $\zeta(s)=\sum_{n=1}^\infty n^{-s}$ of the Riemann zeta function, whose coefficients are all $1$. It
@@ -29,7 +29,7 @@ $\sigma=\operatorname{Re}s$, and $(mn)^{-s}=m^{-s}n^{-s}$.
 
 \begin{definition}[Dirichlet series]\label{def:dirichlet-series}
 \uses{def:arithmetic-function}
-\origin{\cite[Chapter~II, Sections~1 and~7]{HardyRiesz1915}}
+\origin{\cite[Chapter~I, Section~1, and Chapter~II, Section~7]{HardyRiesz1915}}
 The \emph{Dirichlet series} of $f$ is the series
 \[
 L(f,s)=\sum_{n=1}^\infty f(n)\,n^{-s}
@@ -66,7 +66,7 @@ for all large $n$, then $\sigma_{\mathrm a}(f)=-\infty$. If $f(n)=n!$, then $\si
 
 \begin{theorem}[Holomorphy and derivatives]\label{thm:dirichlet-series-holomorphic}
 \uses{def:dirichlet-series, def:holomorphic-function}
-\origin{\cite[Chapter~II, Theorem~4]{HardyRiesz1915}}
+\origin{\cite[Chapter~II, Theorem~4]{HardyRiesz1915} for the holomorphy and the derivatives}
 Let $\sigma_{\mathrm a}(f)<\infty$. The function $s\mapsto L(f,s)$ is holomorphic on the half-plane
 $\operatorname{Re}s>\sigma_{\mathrm a}(f)$. For every integer $k\geq0$ the Dirichlet series with the coefficients $(\log n)^kf(n)$ has the
 same abscissa of absolute convergence, and for $\operatorname{Re}s>\sigma_{\mathrm a}(f)$ the $k$-th derivative is
@@ -109,8 +109,8 @@ sum of the numbers $|(f*g)(n)n^{-s}|$ is at most $\sum_{a,b}|f(a)a^{-s}|\,|g(b)b
 
 \begin{theorem}[Uniqueness of the coefficients]\label{thm:dirichlet-series-uniqueness}
 \uses{def:dirichlet-series}
-\origin{\cite[Chapter~II, Theorem~6]{HardyRiesz1915}; \cite[Chapter~VI, Section~2.2, Corollary~4]{Serre1973} for functions that are equal
-for all $s$}
+\origin{\cite[Chapter~II, Theorem~6 and p.~6, footnote, and Chapter~III, Section~5, p.~17]{HardyRiesz1915};
+\cite[Chapter~VI, Section~2.2, Corollary~4]{Serre1973} for functions that are equal for all $s$}
 Let $\sigma_{\mathrm a}(f)<\infty$ and $\sigma_{\mathrm a}(g)<\infty$. Let $s_1,s_2,\ldots$ be complex numbers with
 $\operatorname{Re}s_k\to\infty$ and $L(f,s_k)=L(g,s_k)$ for all $k$. Then $f=g$.
 \end{theorem}
@@ -304,17 +304,19 @@ finite limit $\prod_p(1-p^{-1})^{-1}$.
 
 \history
 
-Euler observed that the sum $\sum_nn^{-s}$ is equal to the product $\prod_p(1-p^{-s})^{-1}$; Riemann begins his paper of 1859 with this
-observation \cite{Riemann1859}. Euler deduced from it that there are infinitely many prime numbers, and that the sum of their reciprocals
-diverges \cite[Chapter~1, pp.~1--2]{Davenport1980}. In his work of 1837 on prime numbers in arithmetic progressions, Dirichlet proved the product formula for the
+In a paper that was printed in 1744 Euler proved that the sum $\sum_nn^{-s}$ is equal to the product $\prod_p(1-p^{-s})^{-1}$, and that the sum of
+the reciprocals of the prime numbers is infinite \cite[Theorems~8 and~19, pp.~174--175 and~187--188]{Euler1744}. The product formula is
+also the basis of his proof that there are infinitely many prime numbers \cite[Chapter~1, pp.~1--2]{Davenport1980}, and Riemann begins his paper of
+1859 with it \cite{Riemann1859}. In his work of 1837 on prime numbers in arithmetic progressions, Dirichlet proved the product formula for the
 series that are now called Dirichlet $L$-functions, for real $s>1$. He pointed out that this condition is necessary for his argument, because
 the sum of a series that does not converge absolutely depends on the order of its terms \cite[Sections~1 and~8]{Dirichlet1837}.
 
 Hardy and Riesz wrote a tract on the general series $\sum_na_ne^{-\lambda_ns}$, where $\lambda_1<\lambda_2<\cdots$ tends to infinity; the series
 of this page are the case $\lambda_n=\log n$. They attribute the theorem on the half-plane of convergence to Jensen, and the uniform convergence
-in angular regions to Cahen \cite[Chapter~II, pp.~3--4]{HardyRiesz1915}. Theorem~\ref{thm:landau-dirichlet-series} was proved for power
-series by Vivanti and Pringsheim, and for Dirichlet series by Landau, in a paper of 1905 on a theorem of Chebyshev
-\cite[Chapter~II, p.~10, and the bibliography]{HardyRiesz1915}. The proof given here is the one of their tract.
+in angular regions to Cahen \cite[Chapter~II, pp.~3--4]{HardyRiesz1915}. Theorem~\ref{thm:landau-dirichlet-series} was proved for
+Dirichlet series by Landau, in a paper of 1905 on a theorem of Chebyshev. He writes that Vivanti stated the corresponding theorem on power series
+in 1893, and that Pringsheim published a proof at about the same time \cite[pp.~534 and~536]{Landau1905}. The proof given here is the one of the
+tract of Hardy and Riesz \cite[Chapter~II, Theorem~10]{HardyRiesz1915}.
 
 The book of Serre develops the part of the theory of Dirichlet series and Euler products that the proof of Dirichlet's theorem needs
 \cite[Chapter~VI, Sections~2 and~3]{Serre1973}. Proposition~\ref{prop:dirichlet-series-completely-multiplicative} is, for Dirichlet characters, in the book

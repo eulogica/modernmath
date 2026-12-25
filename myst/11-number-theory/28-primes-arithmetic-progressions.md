@@ -252,10 +252,10 @@ density $\frac1{\varphi(M)}$.
 
 % history
 
-Dirichlet presented his theorem to the Berlin Academy on 27 July 1837. He writes that no proof
-existed before. Legendre had used the theorem as a lemma and had tried to prove it, but his
-argument rests on a claim that he found only by induction and that Dirichlet could not prove
-(introduction of {cite}`Dirichlet1837`). Dirichlet's proof takes logarithms of the series
+Dirichlet presented his theorem to the Berlin Academy on 27 July 1837. He writes that no
+satisfactory proof existed before. Legendre had used the theorem as a lemma and had tried to prove
+it, but his argument rests on a claim that he found only by induction and that Dirichlet could not
+prove (introduction of {cite}`Dirichlet1837`). Dirichlet's proof takes logarithms of the series
 $L(s,\chi)$ for real $s>1$ and lets $s$ tend to $1$. For an odd prime modulus he evaluates
 $L(1,\chi)$ for the real character that is not principal and shows that it is not $0$. For the
 characters that are not real he uses that the logarithm of the product of all these series is
@@ -263,21 +263,32 @@ positive for $s>1$, while two series with complex conjugate characters that vani
 make it tend to $-\infty$. For a composite modulus he refers for the real characters to an
 investigation on the number of quadratic forms with a given determinant. This number is the
 product of a simple factor and the value of the series, so the value cannot be $0$ (Sections 4–6
-and 10–11 of {cite}`Dirichlet1837`). The class number formula appeared in his paper of 1839 and
-1840 (Chapter 1, pp. 1–2 of {cite}`Davenport1980`).
+and 10–11 of {cite}`Dirichlet1837`). Dirichlet proved this class number formula in a paper of 1839
+and 1840, so that strictly speaking the proof of 1837 was complete only for a prime modulus
+(Chapter 1, p. 1 of {cite}`Davenport1980`).
+
+Mertens showed in 1874, for $a$ coprime to $N$, that the sum of the numbers $\frac1p$ over the
+prime numbers $p\leq x$ with $p\equiv a\pmod N$ is equal to $\frac{\log\log x}{\varphi(N)}$ plus a
+constant and a term that tends to $0$ for $x\to\infty$. He uses the theorem of Dirichlet that the
+values $L(1,\chi)$ are not $0$ (pp. 61–62 of {cite}`Mertens1874`).
 
 De la Vallée Poussin gave in 1896 a proof of $L(1,\chi)\neq0$ for real characters with the theory
 of functions of a complex variable. A somewhat different proof on similar lines is due to Landau,
 in 1905, and there is an elementary proof by Mertens (Chapter 4, pp. 32–34 of
 {cite}`Davenport1980`). Like the proof given here, the one of de la Vallée Poussin uses a
-Dirichlet series with nonnegative coefficients. Serre's book applies Landau's theorem to the
-product of all $L$-functions modulo $N$, and it deduces the density of the prime numbers in a
-residue class (Chapter VI, Sections 3.4 and 4 of {cite}`Serre1973`).
+Dirichlet series with nonnegative coefficients. The numbers $r(n)$ of
+{prf:ref}`lem-real-character-divisor-sums` are used for the same purpose, in an elementary proof,
+in the book of Iwaniec and Kowalski (Section 2.3, p. 37 of {cite}`IwaniecKowalski2004`). Serre's
+book applies Landau's theorem to the product of all $L$-functions modulo $N$, and it deduces the
+density of the prime numbers in a residue class (Chapter VI, Sections 3.4 and 4 of
+{cite}`Serre1973`).
 
 Hadamard and de la Vallée Poussin proved independently in 1896 that $\zeta$ has no zeros on the
-line $\operatorname{Re}s=1$. This was a vital step in their proofs of the prime number theorem.
-The form of the proof with the inequality $3+4\cos\beta+\cos2\beta\geq0$ is due to Mertens, in
-1898 (Chapter 13, p. 84 of {cite}`Davenport1980`).
+line $\operatorname{Re}s=1$. Hadamard's paper also proves this for the series of Dirichlet modulo
+$N$ (pp. 200–209 and 220 of {cite}`Hadamard1896`). The result on $\zeta$ was a vital step in their
+proofs of the prime number theorem. The form of the proof with the inequality
+$3+4\cos\beta+\cos2\beta\geq0$ is due to Mertens, in 1898 (Chapter 13, p. 84 of
+{cite}`Davenport1980`).
 
 % formalisation-note
 

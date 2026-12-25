@@ -88,8 +88,9 @@ groups in 2008 {cite:p}`Tao2008`.
 
 Picard studied the group of the matrices of determinant one over the Gaussian integers in 1884 {cite:p}`Picard1884`. Bianchi determined a fundamental domain of it in 1891 {cite:p}`Bianchi1891`, and treated all imaginary quadratic fields in 1892 {cite:p}`Bianchi1892`.
 
-In 1837 Dirichlet proved that there are infinitely many prime numbers in every arithmetic progression whose first term and difference are
-coprime {cite:p}`Dirichlet1837`. In 1859 Riemann studied the zeta function as a function of a complex variable and proved its functional equation
+In 1837 Dirichlet published his proof that there are infinitely many prime numbers in every arithmetic progression whose first term and difference
+are coprime {cite:p}`Dirichlet1837`; for a difference that is not prime, it was complete only with his class number formula, which he proved in a
+paper of 1839 and 1840 (Chapter 1, p. 1 of {cite}`Davenport1980`). In 1859 Riemann studied the zeta function as a function of a complex variable and proved its functional equation
 {cite:p}`Riemann1859`. Hadamard and de la Vallée Poussin proved in 1896 that it has no zeros on the line $\operatorname{Re}s=1$, which was a vital step in
 their proofs of the prime number theorem (Chapter 13, p. 84 of {cite}`Davenport1980`). More is said on the pages about the
 [Riemann zeta function](#sec-riemann-zeta-dirichlet-l-functions) and about

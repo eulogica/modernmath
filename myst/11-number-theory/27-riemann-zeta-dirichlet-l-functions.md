@@ -24,9 +24,9 @@ This page contains the following statements.
 - {prf:ref}`ex-zeta-at-two`: the value $\zeta(2)=\frac{\pi^2}6$.
 
 Throughout, $N$ is a positive integer, $\chi$ is a Dirichlet character modulo $N$ ({prf:ref}`def-dirichlet-character`), and $\chi_0$ is
-the principal character modulo $N$. The letter $p$ denotes prime numbers. A holomorphic function on the complement of a point $c$ has a
-*simple pole* at $c$ with the *residue* $a\neq0$ if the function $h(s)=(s-c)g(s)$ has a holomorphic extension to a neighbourhood of
-$c$ with $h(c)=a$. A function is *entire* if it is holomorphic on $\mathbb{C}$.
+the principal character modulo $N$. The letter $p$ denotes prime numbers. Let $U$ be an open subset of
+$\mathbb{C}$, let $c\in U$, and let $g$ be a holomorphic function on $U\setminus\{c\}$. The function $g$ has a *simple pole* at $c$ with the
+*residue* $a\neq0$ if the function $(s-c)g(s)$ has a holomorphic extension $h$ to $U$ with $h(c)=a$. A function is *entire* if it is holomorphic on $\mathbb{C}$.
 
 :::{prf:definition} Dirichlet $L$-function
 :label: def-dirichlet-l-function
@@ -148,7 +148,8 @@ which is the integral over the whole line
 $$
 \int_{-\infty}^\infty e^{-\pi tx^2}\,e^{-2\pi ikx}\,dx.
 $$
-Its value is $t^{-1/2}e^{-\pi k^2/t}$ by {prf:ref}`lem-fourier-gaussian` in dimension $1$, with $\pi t$ in place of $t$ and with $\xi=2\pi k$. The function $G(x)$ on the right-hand side
+Its value is $t^{-1/2}e^{-\pi k^2/t}$ by {prf:ref}`lem-fourier-gaussian` in dimension $1$, with $\pi t$ in place of $t$ and with $\xi=2\pi k$; the value of
+the Fourier transform there is multiplied by $(2\pi)^{1/2}$, because of its normalisation. The function $G(x)$ on the right-hand side
 of (1) is given by an absolutely and uniformly convergent series. So it is continuous with $G(x+1)=G(x)$, and it has the same Fourier
 coefficients as $F$. Let $h=F-G$. All Fourier coefficients of $h$ are $0$, so $\int_0^1h(x)\overline{q(x)}\,dx=0$ for all
 trigonometric polynomials $q(x)=\sum_{|k|\leq K}c_ke^{2\pi ikx}$. These are dense in the space of the continuous functions with period $1$, with
