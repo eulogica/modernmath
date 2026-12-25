@@ -159,6 +159,11 @@ ordered, bi-ordered, and lattice-ordered groups, with Hölder's theorem on
 Archimedean groups and Hahn's embedding theorem, and ordered and
 lattice-ordered rings.
 
+[General algebraic systems](#sec-about-general-algebraic-systems) treats algebras with
+arbitrary operations: congruences and the isomorphism theorems, subdirect products and
+subdirectly irreducible algebras, free algebras, varieties, with Birkhoff's theorem that
+they are the classes defined by identities, and the completeness of equational logic.
+
 [Number theory](#sec-about-number-theory) treats sums of sets of numbers, with the
 Cauchy–Davenport theorem and the Erdős–Ginzburg–Ziv theorem, the Schnirelmann density of a set of natural
 numbers, Freiman homomorphisms, and sets without arithmetic progressions with three terms, with Roth's
@@ -197,6 +202,12 @@ heart of the category of abelian Polish groups is the category of abelian
 groups with a Polish cover and Borel-definable homomorphisms, and the exact
 completion of the category of all Polish groups has the same description; and
 sheaves on a space and on a site, Grothendieck toposes, and Giraud's theorem.
+
+[$K$-theory](#sec-about-k-theory) treats the Grothendieck group $K_0$ of a ring, which
+classifies the finitely generated projective modules up to stable isomorphism, with its
+behaviour under homomorphisms, products, and direct limits, its values for local rings,
+principal ideal domains, and semisimple rings, and its invariance under equivalences of
+module categories.
 
 [Group theory and generalizations](#sec-about-group-theory) treats
 automorphism groups of countable structures, profinite groups, and one-sided
