@@ -199,7 +199,7 @@ Proposition~\ref{prop:coprime-divisibility}(3).
 \end{proof}
 
 \begin{theorem}[Primitive roots modulo a prime number]\label{thm:primitive-roots-prime}
-\uses{def:multiplicative-order, def:prime-number}
+\uses{def:multiplicative-order, def:euler-totient, def:prime-number}
 \origin{\cite[Arts.~52--55]{Gauss1801}}
 Let $d$ be a positive divisor of $p-1$. Then exactly $\varphi(d)$ of the integers $1,\dots,p-1$ have the order $d$ modulo $p$. In
 particular, there are primitive roots modulo $p$, and exactly $\varphi(p-1)$ of the integers $1,\dots,p-1$ are primitive roots modulo $p$.
@@ -267,7 +267,7 @@ number and $k\geq1$ is an integer.
 \end{theorem}
 
 \begin{proof}
-\uses{thm:primitive-roots-prime, lem:orders-prime-powers, prop:order-properties, prop:totient-values, thm:units-power-of-two, thm:euler-theorem, prop:coprime-divisibility, thm:fundamental-theorem-arithmetic}
+\uses{thm:primitive-roots-prime, lem:orders-prime-powers, prop:order-properties, prop:totient-values, thm:units-power-of-two, thm:euler-theorem, prop:coprime-divisibility}
 The integer $1$ is a primitive root modulo $1$ and modulo $2$, and $3$ is one modulo $4$. Let $q$ be an odd prime number and $k\geq1$. Let
 $g$ be a primitive root modulo $q$ (Theorem~\ref{thm:primitive-roots-prime}), and let $t$ be its order modulo $q^k$. Then
 $g^t\equiv1\pmod q$, so $q-1$ divides $t$ by Proposition~\ref{prop:order-properties}(1). By Proposition~\ref{prop:order-properties}(2),

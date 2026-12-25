@@ -3225,6 +3225,253 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ArithmeticFunction",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/ArithmeticFunction/Defs.lean",
+  "kind": "def",
+  "line": 54,
+  "labels": [
+   "def:arithmetic-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArithmeticFunction.IsMultiplicative",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/ArithmeticFunction/Defs.lean",
+  "kind": "def",
+  "line": 437,
+  "labels": [
+   "def:multiplicative-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArithmeticFunction.IsMultiplicative.eq_iff_eq_on_prime_powers",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/ArithmeticFunction/Defs.lean",
+  "kind": "theorem",
+  "line": 580,
+  "labels": [
+   "prop:multiplicative-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArithmeticFunction.IsMultiplicative.mul",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/ArithmeticFunction/Defs.lean",
+  "kind": "theorem",
+  "line": 504,
+  "labels": [
+   "prop:multiplicative-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArithmeticFunction.IsMultiplicative.multiplicative_factorization",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/ArithmeticFunction/Defs.lean",
+  "kind": "theorem",
+  "line": 562,
+  "labels": [
+   "prop:multiplicative-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArithmeticFunction.IsMultiplicative.prodPrimeFactors_one_sub",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/ArithmeticFunction/Moebius.lean",
+  "kind": "theorem",
+  "line": 149,
+  "labels": [
+   "thm:moebius-convolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArithmeticFunction.coe_moebius_mul_coe_zeta",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/ArithmeticFunction/Moebius.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "thm:moebius-convolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArithmeticFunction.dirichletInverse",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/ArithmeticFunction/Defs.lean",
+  "kind": "def",
+  "line": 397,
+  "labels": [
+   "prop:dirichlet-convolution-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArithmeticFunction.isMultiplicative_moebius",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/ArithmeticFunction/Moebius.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "thm:moebius-convolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArithmeticFunction.isMultiplicative_sigma",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/ArithmeticFunction/Misc.lean",
+  "kind": "theorem",
+  "line": 204,
+  "labels": [
+   "prop:divisor-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArithmeticFunction.isUnit_iff_isUnit_apply_one",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/ArithmeticFunction/Defs.lean",
+  "kind": "theorem",
+  "line": 423,
+  "labels": [
+   "prop:dirichlet-convolution-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArithmeticFunction.moebius",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/ArithmeticFunction/Moebius.lean",
+  "kind": "def",
+  "line": 56,
+  "labels": [
+   "def:number-theoretic-moebius"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArithmeticFunction.moebius_mul_log_eq_vonMangoldt",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/ArithmeticFunction/VonMangoldt.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "prop:von-mangoldt-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArithmeticFunction.mul_apply",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/ArithmeticFunction/Defs.lean",
+  "kind": "theorem",
+  "line": 257,
+  "labels": [
+   "def:arithmetic-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArithmeticFunction.one_apply",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/ArithmeticFunction/Defs.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "def:arithmetic-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArithmeticFunction.pow",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/ArithmeticFunction/Misc.lean",
+  "kind": "def",
+  "line": 121,
+  "labels": [
+   "def:arithmetic-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArithmeticFunction.self_mul_dirichletInverse",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/ArithmeticFunction/Defs.lean",
+  "kind": "theorem",
+  "line": 401,
+  "labels": [
+   "prop:dirichlet-convolution-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArithmeticFunction.sigma",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/ArithmeticFunction/Misc.lean",
+  "kind": "def",
+  "line": 145,
+  "labels": [
+   "def:divisor-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArithmeticFunction.sigma_apply_prime_pow",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/ArithmeticFunction/Misc.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "prop:divisor-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ArithmeticFunction.sum_eq_iff_sum_mul_moebius_eq",
   "source": "mathlib",
   "file": "Mathlib/NumberTheory/ArithmeticFunction/Moebius.lean",
@@ -3232,6 +3479,71 @@
   "line": 265,
   "labels": [
    "ex:moebius-inversion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArithmeticFunction.sum_moebius_mul_log_eq",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/ArithmeticFunction/VonMangoldt.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "prop:von-mangoldt-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArithmeticFunction.vonMangoldt",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/ArithmeticFunction/VonMangoldt.lean",
+  "kind": "def",
+  "line": 65,
+  "labels": [
+   "def:von-mangoldt-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArithmeticFunction.vonMangoldt_sum",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/ArithmeticFunction/VonMangoldt.lean",
+  "kind": "theorem",
+  "line": 102,
+  "labels": [
+   "prop:von-mangoldt-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArithmeticFunction.zeta",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/ArithmeticFunction/Zeta.lean",
+  "kind": "def",
+  "line": 42,
+  "labels": [
+   "def:arithmetic-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArithmeticFunction.zeta_mul_pow_eq_sigma",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/ArithmeticFunction/Misc.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "prop:divisor-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -11580,6 +11892,19 @@
   "line": 432,
   "labels": [
    "prop:powers-commuting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Commute.orderOf_mul_eq_mul_orderOf_of_coprime",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/OrderOfElement.lean",
+  "kind": "theorem",
+  "line": 473,
+  "labels": [
+   "prop:order-properties"
   ],
   "sha256": null,
   "group": 2,
@@ -42224,6 +42549,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Int.ModEq",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Int/ModEq.lean",
+  "kind": "def",
+  "line": 29,
+  "labels": [
+   "def:integers-modulo-n"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Int.ModEq.cancel_left_div_gcd",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Int/ModEq.lean",
+  "kind": "theorem",
+  "line": 214,
+  "labels": [
+   "prop:units-modulo-n"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Int.ModEq.pow_card_sub_one_eq_one",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/Finite/Basic.lean",
+  "kind": "theorem",
+  "line": 609,
+  "labels": [
+   "thm:euler-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Int.ball_eq_Ioo",
   "source": "mathlib",
   "file": "Mathlib/Topology/Instances/Int.lean",
@@ -42276,6 +42640,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Int.gcd_eq_gcd_ab",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Int/GCD.lean",
+  "kind": "theorem",
+  "line": 173,
+  "labels": [
+   "thm:bezout-identity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Int.isClosedEmbedding_coe_rat",
   "source": "mathlib",
   "file": "Mathlib/Topology/Instances/Rat.lean",
@@ -42296,6 +42673,20 @@
   "line": 49,
   "labels": [
    "prop:integers-in-line"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Int.isCoprime_iff_gcd_eq_one",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coprime/Lemmas.lean",
+  "kind": "theorem",
+  "line": 39,
+  "labels": [
+   "def:greatest-common-divisor",
+   "prop:coprime-divisibility"
   ],
   "sha256": null,
   "group": 2,
@@ -44997,6 +45388,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsCoprime",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coprime/Basic.lean",
+  "kind": "def",
+  "line": 46,
+  "labels": [
+   "def:greatest-common-divisor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCoprime.dvd_of_dvd_mul_left",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coprime/Basic.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "prop:coprime-divisibility"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCoprime.mul_dvd",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coprime/Basic.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "prop:coprime-divisibility"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCoprime.mul_left",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coprime/Basic.lean",
+  "kind": "theorem",
+  "line": 117,
+  "labels": [
+   "prop:coprime-divisibility"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsCorner",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/Additive/Corner/Defs.lean",
@@ -45711,6 +46154,19 @@
   "line": 264,
   "labels": [
    "prop:covering-map-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCyclic.card_orderOf_eq_totient",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic.lean",
+  "kind": "lemma",
+  "line": 155,
+  "labels": [
+   "thm:primitive-roots-prime"
   ],
   "sha256": null,
   "group": 2,
@@ -65998,6 +66454,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Nat.ModEq.pow_totient",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/Finite/Basic.lean",
+  "kind": "theorem",
+  "line": 532,
+  "labels": [
+   "thm:euler-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Nat.Partition",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/Enumerative/Partition/Basic.lean",
@@ -66632,6 +67101,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Nat.Perfect",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Divisors.lean",
+  "kind": "def",
+  "line": 400,
+  "labels": [
+   "def:perfect-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.Prime",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Nat/Prime/Defs.lean",
+  "kind": "def",
+  "line": 42,
+  "labels": [
+   "def:prime-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.Prime.dvd_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Nat/Prime/Defs.lean",
+  "kind": "theorem",
+  "line": 425,
+  "labels": [
+   "thm:euclid-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.Prime.not_coprime_iff_dvd",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Nat/Prime/Basic.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "prop:valuation-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.Prime.pow_dvd_iff_le_factorization",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Nat/Factorization/Basic.lean",
+  "kind": "theorem",
+  "line": 163,
+  "labels": [
+   "prop:valuation-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.Prime.sq_add_sq",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/SumTwoSquares.lean",
+  "kind": "theorem",
+  "line": 36,
+  "labels": [
+   "thm:fermat-two-squares"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Nat.Primrec",
   "source": "mathlib",
   "file": "Mathlib/Computability/Primrec/Basic.lean",
@@ -67011,6 +67558,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Nat.card_divisors",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/ArithmeticFunction/Misc.lean",
+  "kind": "theorem",
+  "line": 224,
+  "labels": [
+   "prop:divisor-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Nat.cofinite_eq_atTop",
   "source": "mathlib",
   "file": "Mathlib/Order/Filter/Cofinite.lean",
@@ -67018,6 +67578,33 @@
   "line": 207,
   "labels": [
    "def:filter-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.eq_sq_add_sq_iff",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/SumTwoSquares.lean",
+  "kind": "theorem",
+  "line": 212,
+  "labels": [
+   "thm:fermat-two-squares",
+   "thm:sums-two-squares"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.eq_sq_add_sq_of_isSquare_mod_neg_one",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/SumTwoSquares.lean",
+  "kind": "theorem",
+  "line": 147,
+  "labels": [
+   "prop:primitive-two-squares"
   ],
   "sha256": null,
   "group": 2,
@@ -67037,6 +67624,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Nat.exists_infinite_primes",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Nat/Prime/Infinite.lean",
+  "kind": "theorem",
+  "line": 35,
+  "labels": [
+   "thm:infinitely-many-primes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Nat.exists_lt_modEq_of_infinite",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/Pigeonhole.lean",
@@ -67050,6 +67650,149 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Nat.exists_prime_lt_and_le_two_mul",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Bertrand.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "thm:bertrand-postulate"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.factorization",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Nat/Factorization/Defs.lean",
+  "kind": "def",
+  "line": 50,
+  "labels": [
+   "def:p-adic-valuation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.factorization_centralBinom_of_two_mul_self_lt_three_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Nat/Choose/Factorization.lean",
+  "kind": "theorem",
+  "line": 241,
+  "labels": [
+   "lem:prime-factors-binomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.factorization_choose",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Nat/Choose/Factorization.lean",
+  "kind": "theorem",
+  "line": 131,
+  "labels": [
+   "thm:kummer-binomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.factorization_choose_le_one",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Nat/Choose/Factorization.lean",
+  "kind": "theorem",
+  "line": 206,
+  "labels": [
+   "lem:prime-factors-binomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.factorization_def",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Nat/Factorization/Defs.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "def:p-adic-valuation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.factorization_factorial",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Nat/Choose/Factorization.lean",
+  "kind": "theorem",
+  "line": 42,
+  "labels": [
+   "thm:legendre-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.factorization_gcd",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Nat/Factorization/Basic.lean",
+  "kind": "theorem",
+  "line": 355,
+  "labels": [
+   "prop:valuation-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.factorization_lcm",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Nat/Factorization/Basic.lean",
+  "kind": "theorem",
+  "line": 370,
+  "labels": [
+   "prop:valuation-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.factorization_le_iff_dvd",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Nat/Factorization/Defs.lean",
+  "kind": "theorem",
+  "line": 161,
+  "labels": [
+   "prop:valuation-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.factorization_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Nat/Factorization/Defs.lean",
+  "kind": "theorem",
+  "line": 155,
+  "labels": [
+   "prop:valuation-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Nat.hyperfilter_le_atTop",
   "source": "mathlib",
   "file": "Mathlib/Order/Filter/Ultrafilter/Basic.lean",
@@ -67057,6 +67800,19 @@
   "line": 108,
   "labels": [
    "prop:hyperreal-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.infinite_setOfPred_prime",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Nat/PrimeFin.lean",
+  "kind": "theorem",
+  "line": 30,
+  "labels": [
+   "thm:infinitely-many-primes"
   ],
   "sha256": null,
   "group": 2,
@@ -67083,6 +67839,19 @@
   "line": 43,
   "labels": [
    "prop:integers-in-line"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.isCoprime_iff_coprime",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Coprime/Lemmas.lean",
+  "kind": "theorem",
+  "line": 52,
+  "labels": [
+   "def:greatest-common-divisor"
   ],
   "sha256": null,
   "group": 2,
@@ -67128,6 +67897,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Nat.isSquare_iff_even_factorization",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Nat/Factorization/Defs.lean",
+  "kind": "theorem",
+  "line": 196,
+  "labels": [
+   "prop:valuation-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Nat.largeSchroder",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/Enumerative/Schroder.lean",
@@ -67161,6 +67943,58 @@
   "line": 140,
   "labels": [
    "prop:pairing-function-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.minFac_dvd",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Nat/Prime/Defs.lean",
+  "kind": "theorem",
+  "line": 283,
+  "labels": [
+   "prop:least-prime-divisor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.minFac_le_of_dvd",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Nat/Prime/Defs.lean",
+  "kind": "theorem",
+  "line": 296,
+  "labels": [
+   "prop:least-prime-divisor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.minFac_prime",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Nat/Prime/Defs.lean",
+  "kind": "theorem",
+  "line": 286,
+  "labels": [
+   "prop:least-prime-divisor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.minFac_sq_le_self",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Nat/Prime/Defs.lean",
+  "kind": "theorem",
+  "line": 364,
+  "labels": [
+   "prop:least-prime-divisor"
   ],
   "sha256": null,
   "group": 2,
@@ -67245,6 +68079,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Nat.perfect_iff_sum_divisors_eq_two_mul",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Divisors.lean",
+  "kind": "theorem",
+  "line": 407,
+  "labels": [
+   "def:perfect-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Nat.pow_eq_sum_stirlingSecond_mul_descFactorial",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/Enumerative/Stirling.lean",
@@ -67252,6 +68099,123 @@
   "line": 179,
   "labels": [
    "thm:powers-falling-factorials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.pow_factorization_choose_le",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Nat/Choose/Factorization.lean",
+  "kind": "theorem",
+  "line": 201,
+  "labels": [
+   "lem:prime-factors-binomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.primeFactorsList_unique",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Nat/Factors.lean",
+  "kind": "theorem",
+  "line": 169,
+  "labels": [
+   "thm:fundamental-theorem-arithmetic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.prime_def",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Nat/Prime/Defs.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "def:prime-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.prime_def_le_sqrt",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Nat/Prime/Defs.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "prop:least-prime-divisor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.prime_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Nat/Prime/Defs.lean",
+  "kind": "theorem",
+  "line": 431,
+  "labels": [
+   "thm:euclid-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.prime_iff_fac_equiv_neg_one",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Wilson.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "thm:wilson"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.prime_of_mem_primeFactorsList",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Nat/Factors.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "thm:fundamental-theorem-arithmetic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.prime_of_pow_sub_one_prime",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Fermat.lean",
+  "kind": "theorem",
+  "line": 200,
+  "labels": [
+   "thm:euclid-euler"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.prod_primeFactorsList",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Nat/Factors.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "thm:fundamental-theorem-arithmetic"
   ],
   "sha256": null,
   "group": 2,
@@ -67317,6 +68281,19 @@
   "line": 87,
   "labels": [
    "def:small-schroeder-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.sq_add_sq_zmodEq",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/Finite/Basic.lean",
+  "kind": "theorem",
+  "line": 490,
+  "labels": [
+   "lem:two-squares-modulo-prime"
   ],
   "sha256": null,
   "group": 2,
@@ -67447,6 +68424,111 @@
   "line": 169,
   "labels": [
    "prop:stirling-second-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.sub_one_mul_factorization_factorial",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Nat/Choose/Factorization.lean",
+  "kind": "theorem",
+  "line": 60,
+  "labels": [
+   "thm:legendre-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.sum_divisors",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/ArithmeticFunction/Misc.lean",
+  "kind": "theorem",
+  "line": 253,
+  "labels": [
+   "prop:divisor-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.sum_four_squares",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/SumFourSquares.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "thm:lagrange-four-squares"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.sum_totient",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Nat/Totient.lean",
+  "kind": "theorem",
+  "line": 164,
+  "labels": [
+   "prop:divisor-functions",
+   "prop:totient-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.totient",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Nat/Totient.lean",
+  "kind": "def",
+  "line": 39,
+  "labels": [
+   "def:euler-totient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.totient_eq_mul_prod_factors",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Nat/Totient.lean",
+  "kind": "theorem",
+  "line": 313,
+  "labels": [
+   "ex:coprime-integers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.totient_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Nat/Totient.lean",
+  "kind": "theorem",
+  "line": 132,
+  "labels": [
+   "prop:totient-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.totient_prime_pow",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Nat/Totient.lean",
+  "kind": "theorem",
+  "line": 209,
+  "labels": [
+   "prop:totient-values"
   ],
   "sha256": null,
   "group": 2,
@@ -78880,6 +79962,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Polynomial.card_roots'",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Roots.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "prop:polynomial-congruences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Polynomial.isCoveringMapOn_eval",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Complex/CoveringMap.lean",
@@ -79975,6 +81070,19 @@
   "labels": [
    "def:standard-codings",
    "prop:standard-codings-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Prime.dvd_prod_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Data/List/Prime.lean",
+  "kind": "theorem",
+  "line": 30,
+  "labels": [
+   "thm:euclid-lemma"
   ],
   "sha256": null,
   "group": 2,
@@ -110993,6 +112101,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ZMod",
+  "source": "mathlib",
+  "file": "Mathlib/Data/ZMod/Defs.lean",
+  "kind": "def",
+  "line": 138,
+  "labels": [
+   "def:integers-modulo-n"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZMod.card_units_eq_totient",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Nat/Totient.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "prop:totient-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ZMod.cauchy_davenport",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/Additive/CauchyDavenport.lean",
@@ -111000,6 +112134,32 @@
   "line": 198,
   "labels": [
    "thm:cauchy-davenport"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZMod.chineseRemainder",
+  "source": "mathlib",
+  "file": "Mathlib/Data/ZMod/Basic.lean",
+  "kind": "def",
+  "line": 888,
+  "labels": [
+   "thm:chinese-remainder"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZMod.eisenstein_lemma",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/GaussEisensteinLemmas.lean",
+  "kind": "theorem",
+  "line": 209,
+  "labels": [
+   "lem:eisenstein-lemma"
   ],
   "sha256": null,
   "group": 2,
@@ -111033,6 +112193,162 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ZMod.euler_criterion",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/Basic.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "thm:euler-criterion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZMod.exists_sq_eq_neg_one_iff",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/Basic.lean",
+  "kind": "theorem",
+  "line": 285,
+  "labels": [
+   "prop:legendre-symbol-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZMod.exists_sq_eq_neg_two_iff",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/QuadraticReciprocity.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "prop:legendre-symbol-two"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZMod.exists_sq_eq_two_iff",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/QuadraticReciprocity.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "prop:legendre-symbol-two"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZMod.gauss_lemma",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/GaussEisensteinLemmas.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "lem:gauss-lemma-residues"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZMod.intCast_eq_intCast_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Data/ZMod/Basic.lean",
+  "kind": "theorem",
+  "line": 494,
+  "labels": [
+   "def:integers-modulo-n"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZMod.isComplement'_zpowers_unitFive_neg_one",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/ZMod/UnitsCyclic.lean",
+  "kind": "theorem",
+  "line": 418,
+  "labels": [
+   "thm:units-power-of-two"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZMod.isCyclic_units_iff",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/ZMod/UnitsCyclic.lean",
+  "kind": "theorem",
+  "line": 335,
+  "labels": [
+   "thm:primitive-roots-moduli"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZMod.isCyclic_units_prime",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/ZMod/UnitsCyclic.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "thm:primitive-roots-prime"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZMod.isCyclic_units_two_pow_iff",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/ZMod/UnitsCyclic.lean",
+  "kind": "theorem",
+  "line": 239,
+  "labels": [
+   "thm:units-power-of-two"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZMod.isSquare_neg_one_of_eq_sq_add_sq_of_isCoprime",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/SumTwoSquares.lean",
+  "kind": "theorem",
+  "line": 161,
+  "labels": [
+   "prop:primitive-two-squares"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZMod.isUnit_intCast_iff_isCoprime",
+  "source": "mathlib",
+  "file": "Mathlib/Data/ZMod/Units.lean",
+  "kind": "theorem",
+  "line": 168,
+  "labels": [
+   "prop:units-modulo-n"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ZMod.minOrder",
   "source": "mathlib",
   "file": "Mathlib/GroupTheory/Order/Min.lean",
@@ -111059,6 +112375,85 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ZMod.orderOf_five",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/ZMod/UnitsCyclic.lean",
+  "kind": "theorem",
+  "line": 258,
+  "labels": [
+   "lem:orders-prime-powers",
+   "thm:units-power-of-two"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZMod.orderOf_one_add_mul_prime_pow",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/ZMod/UnitsCyclic.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "lem:orders-prime-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZMod.orderOf_one_add_prime",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/ZMod/UnitsCyclic.lean",
+  "kind": "theorem",
+  "line": 198,
+  "labels": [
+   "lem:orders-prime-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZMod.pow_card",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/Finite/Basic.lean",
+  "kind": "theorem",
+  "line": 557,
+  "labels": [
+   "thm:euler-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZMod.pow_totient",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/Finite/Basic.lean",
+  "kind": "theorem",
+  "line": 525,
+  "labels": [
+   "thm:euler-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZMod.prodEquivPi",
+  "source": "mathlib",
+  "file": "Mathlib/Data/ZMod/QuotientRing.lean",
+  "kind": "def",
+  "line": 78,
+  "labels": [
+   "thm:chinese-remainder"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ZMod.toAddCircle",
   "source": "mathlib",
   "file": "Mathlib/Topology/Instances/AddCircle/Real.lean",
@@ -111079,6 +112474,19 @@
   "line": 85,
   "labels": [
    "prop:circle-torsion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZMod.wilsons_lemma",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Wilson.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "thm:wilson"
   ],
   "sha256": null,
   "group": 2,
@@ -116016,6 +117424,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "dvd_gcd_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/GCDMonoid/Basic.lean",
+  "kind": "theorem",
+  "line": 395,
+  "labels": [
+   "thm:bezout-identity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "eHolderNorm",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/HolderNorm.lean",
@@ -116283,6 +117704,19 @@
   "line": 134,
   "labels": [
    "thm:pentagonal-number-theorem-analytic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "euler_four_squares",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/SumFourSquares.lean",
+  "kind": "theorem",
+  "line": 30,
+  "labels": [
+   "lem:square-sum-identities"
   ],
   "sha256": null,
   "group": 2,
@@ -120041,6 +121475,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isCoprime_div_gcd_div_gcd_of_gcd_ne_zero",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/EuclideanDomain.lean",
+  "kind": "theorem",
+  "line": 60,
+  "labels": [
+   "prop:coprime-divisibility"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isCornerFree_image",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/Additive/Corner/Defs.lean",
@@ -122291,6 +123738,149 @@
   "review": "Mathlib"
  },
  {
+  "decl": "jacobiSym",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/JacobiSymbol.lean",
+  "kind": "def",
+  "line": 87,
+  "labels": [
+   "def:jacobi-symbol"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "jacobiSym.at_neg_one",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/JacobiSymbol.lean",
+  "kind": "theorem",
+  "line": 312,
+  "labels": [
+   "thm:jacobi-symbol"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "jacobiSym.at_two",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/JacobiSymbol.lean",
+  "kind": "theorem",
+  "line": 322,
+  "labels": [
+   "thm:jacobi-symbol"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "jacobiSym.eq_one_or_neg_one",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/JacobiSymbol.lean",
+  "kind": "theorem",
+  "line": 191,
+  "labels": [
+   "thm:jacobi-symbol"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "jacobiSym.eq_zero_iff_not_coprime",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/JacobiSymbol.lean",
+  "kind": "theorem",
+  "line": 162,
+  "labels": [
+   "thm:jacobi-symbol"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "jacobiSym.legendreSym.to_jacobiSym",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/JacobiSymbol.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "def:jacobi-symbol"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "jacobiSym.mod_left'",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/JacobiSymbol.lean",
+  "kind": "theorem",
+  "line": 224,
+  "labels": [
+   "thm:jacobi-symbol"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "jacobiSym.mul_left",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/JacobiSymbol.lean",
+  "kind": "theorem",
+  "line": 155,
+  "labels": [
+   "thm:jacobi-symbol"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "jacobiSym.mul_right",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/JacobiSymbol.lean",
+  "kind": "theorem",
+  "line": 132,
+  "labels": [
+   "thm:jacobi-symbol"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "jacobiSym.quadratic_reciprocity",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/JacobiSymbol.lean",
+  "kind": "theorem",
+  "line": 424,
+  "labels": [
+   "thm:jacobi-symbol"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "jacobiSym.sq_one'",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/JacobiSymbol.lean",
+  "kind": "theorem",
+  "line": 213,
+  "labels": [
+   "thm:jacobi-symbol"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "jacobsonSpace_iff_locallyClosed",
   "source": "mathlib",
   "file": "Mathlib/Topology/JacobsonSpace.lean",
@@ -122559,6 +124149,136 @@
   "line": 164,
   "labels": [
    "prop:compact-thickenings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "legendreSym",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/Basic.lean",
+  "kind": "def",
+  "line": 109,
+  "labels": [
+   "def:legendre-symbol"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "legendreSym.at_neg_one",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/Basic.lean",
+  "kind": "theorem",
+  "line": 274,
+  "labels": [
+   "prop:legendre-symbol-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "legendreSym.at_two",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/QuadraticReciprocity.lean",
+  "kind": "theorem",
+  "line": 60,
+  "labels": [
+   "prop:legendre-symbol-two"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "legendreSym.card_sqrts",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/Basic.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "prop:legendre-symbol-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "legendreSym.eq_pow",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/Basic.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "thm:euler-criterion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "legendreSym.mod",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/Basic.lean",
+  "kind": "theorem",
+  "line": 176,
+  "labels": [
+   "prop:legendre-symbol-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "legendreSym.mul",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/Basic.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "prop:legendre-symbol-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "legendreSym.quadratic_reciprocity",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/QuadraticReciprocity.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "thm:quadratic-reciprocity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "legendreSym.quadratic_reciprocity_one_mod_four",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/QuadraticReciprocity.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "thm:quadratic-reciprocity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "legendreSym.quadratic_reciprocity_three_mod_four",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/QuadraticReciprocity.lean",
+  "kind": "theorem",
+  "line": 141,
+  "labels": [
+   "thm:quadratic-reciprocity"
   ],
   "sha256": null,
   "group": 2,
@@ -124785,6 +126505,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "orderOf",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/OrderOfElement.lean",
+  "kind": "def",
+  "line": 184,
+  "labels": [
+   "def:multiplicative-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "orderOf_dvd_card",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/OrderOfElement.lean",
+  "kind": "theorem",
+  "line": 1184,
+  "labels": [
+   "prop:order-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "orderOf_dvd_iff_pow_eq_one",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/OrderOfElement.lean",
+  "kind": "theorem",
+  "line": 279,
+  "labels": [
+   "prop:order-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "orderOf_pow",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/OrderOfElement.lean",
+  "kind": "theorem",
+  "line": 1008,
+  "labels": [
+   "prop:order-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "orderTopology_of_ordConnected",
   "source": "mathlib",
   "file": "Mathlib/Topology/Order/Basic.lean",
@@ -124831,6 +126603,19 @@
   "line": 1066,
   "labels": [
    "ex:finite-orthonormal-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "padicValNat",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Nat/PadicValNat.lean",
+  "kind": "def",
+  "line": 24,
+  "labels": [
+   "def:p-adic-valuation"
   ],
   "sha256": null,
   "group": 2,
@@ -125149,6 +126934,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "pow_eq_pow_iff_modEq",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/OrderOfElement.lean",
+  "kind": "theorem",
+  "line": 605,
+  "labels": [
+   "prop:order-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "preCantorSet",
   "source": "mathlib",
   "file": "Mathlib/Topology/Instances/CantorSet.lean",
@@ -125331,6 +127129,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "primorial_le_four_pow",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Primorial.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "lem:primorial-bound"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "properSpace_iff_isProperMap_dist",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/ProperSpace/Lemmas.lean",
@@ -125417,6 +127228,32 @@
   "line": 203,
   "labels": [
    "prop:filter-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "quadraticChar",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean",
+  "kind": "def",
+  "line": 120,
+  "labels": [
+   "def:legendre-symbol"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "quadraticChar_sum_zero",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean",
+  "kind": "theorem",
+  "line": 239,
+  "labels": [
+   "prop:legendre-symbol-properties"
   ],
   "sha256": null,
   "group": 2,
@@ -127121,6 +128958,19 @@
   "line": 284,
   "labels": [
    "thm:astar-a-positive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "sq_add_sq_mul_sq_add_sq",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Ring/Identities.lean",
+  "kind": "theorem",
+  "line": 26,
+  "labels": [
+   "lem:square-sum-identities"
   ],
   "sha256": null,
   "group": 2,

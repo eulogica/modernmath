@@ -30,8 +30,11 @@ Let $a,b,c,d,w,x,y,z$ be elements of a commutative ring.
 
    $$
    \begin{aligned}
-   (a^2+b^2+c^2+d^2)(w^2+x^2+y^2+z^2)={}&(aw+bx+cy+dz)^2+(ax-bw-cz+dy)^2\\
-   &{}+(ay+bz-cw-dx)^2+(az-by+cx-dw)^2.
+   (a^2+b^2+c^2+d^2)(w^2+x^2+y^2+z^2)
+   ={}&(aw+bx+cy+dz)^2\\
+   &{}+(ax-bw-cz+dy)^2\\
+   &{}+(ay+bz-cw-dx)^2\\
+   &{}+(az-by+cx-dw)^2.
    \end{aligned}
    $$
 :::
@@ -166,8 +169,8 @@ Every nonnegative integer is a sum of four squares.
 :::{prf:proof}
 The integers $0$, $1$, and $2=1^2+1^2+0^2+0^2$ are sums of four squares. By {prf:ref}`lem-square-sum-identities`(2) and
 {prf:ref}`thm-fundamental-theorem-arithmetic` it suffices to prove the claim for an odd prime number $p$. By
-{prf:ref}`lem-two-squares-modulo-prime` with $a=-1$ there are integers $x$ and $y$ such that $x^2+y^2+1$ is divisible by $p$ and
-$0\leq x,y<\frac p2$. So $0<x^2+y^2+1^2+0^2<\frac{p^2}2+1<p^2$. Hence there is an integer $m$ with $1\leq m<p$ such that $mp$ is a sum of
+{prf:ref}`lem-two-squares-modulo-prime` with $a=-1$ there are integers $u$ and $v$ such that $u^2+v^2+1$ is divisible by $p$ and
+$0\leq u,v<\frac p2$. So $0<u^2+v^2+1^2+0^2<\frac{p^2}2+1<p^2$. Hence there is an integer $m$ with $1\leq m<p$ such that $mp$ is a sum of
 four squares. Let $m$ be the smallest one, and let $mp=a^2+b^2+c^2+d^2$. We show that $m=1$.
 
 Suppose that $m$ is even. Then an even number of the integers $a$, $b$, $c$, and $d$ are odd. So after a permutation $a+b$ and $c+d$ are
@@ -187,8 +190,10 @@ modulo $m$
 
 $$
 \begin{aligned}
-aw+bx+cy+dz&\equiv a^2+b^2+c^2+d^2\equiv0,&ax-bw-cz+dy&\equiv ab-ba-cd+dc=0,\\
-ay+bz-cw-dx&\equiv ac+bd-ca-db=0,&az-by+cx-dw&\equiv ad-bc+cb-da=0.
+aw+bx+cy+dz&\equiv a^2+b^2+c^2+d^2\equiv0,\\
+ax-bw-cz+dy&\equiv ab-ba-cd+dc=0,\\
+ay+bz-cw-dx&\equiv ac+bd-ca-db=0,\\
+az-by+cx-dw&\equiv ad-bc+cb-da=0.
 \end{aligned}
 $$
 
@@ -221,14 +226,14 @@ forms (Art. 182 of {cite}`Gauss1801`). The proof of {prf:ref}`prop-primitive-two
 the proof with Thue's lemma that Shoup gives for prime numbers (Theorem 2.34 of
 {cite}`Shoup2008`).
 
-Lagrange says that Bachet mentioned the theorem on four squares and verified it for the numbers up
-to $325$, that he does not know of any proof by Fermat, and that Euler opened the way with the
-identity for the product of two sums of four squares and with the theorem that every prime number
-divides a sum of three squares, one of which is $1$. His memoir contains the first published proof
-(pp. 189–201 of {cite}`Lagrange1772Quatre`; Preface of {cite}`Dickson1920`). A simpler proof was
-found by Euler (Chapter VIII, p. 281 of {cite}`Dickson1920`). Girard remarked that the numbers
-$7$, $15$, $23$, and similar ones are not sums of three squares (Chapter VIII, p. 276 of
-{cite}`Dickson1920`).
+Lagrange says that Bachet verified the theorem on four squares for the numbers up to $325$ and had
+no proof of it. According to him, Euler showed that a product of sums of four squares is a sum of
+four squares, so that it suffices to consider prime numbers, and that every prime number divides a
+sum of two or three squares, but did not succeed in completing the proof. The memoir of Lagrange
+contains the first published proof (pp. 189–201 of {cite}`Lagrange1772Quatre`; Preface of
+{cite}`Dickson1920`). A simpler proof was found by Euler (Chapter VIII, p. 281 of
+{cite}`Dickson1920`). Girard remarked that some numbers, such as $7$, $15$, $23$, and $28$, are
+not sums of three squares (Chapter VIII, p. 276 of {cite}`Dickson1920`).
 
 % formalisation-note
 

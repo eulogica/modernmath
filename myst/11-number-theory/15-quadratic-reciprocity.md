@@ -230,8 +230,11 @@ By the first congruence in the proof of (3), $e\equiv\frac{m-1}2\cdot\frac{n-1}2
 1. The number $1009$ is a prime number that is congruent to $1$ modulo $4$. By {prf:ref}`thm-jacobi-symbol`
 
    $$
-   \Bigl(\frac{713}{1009}\Bigr)=\Bigl(\frac{1009}{713}\Bigr)=\Bigl(\frac{296}{713}\Bigr)=\Bigl(\frac2{713}\Bigr)^3\Bigl(\frac{37}{713}\Bigr)
-   =\Bigl(\frac{713}{37}\Bigr)=\Bigl(\frac{10}{37}\Bigr)=\Bigl(\frac2{37}\Bigr)\Bigl(\frac5{37}\Bigr)=-\Bigl(\frac{37}5\Bigr)=-\Bigl(\frac25\Bigr)=1,
+   \begin{aligned}
+   \Bigl(\frac{713}{1009}\Bigr)&=\Bigl(\frac{1009}{713}\Bigr)=\Bigl(\frac{296}{713}\Bigr)=\Bigl(\frac2{713}\Bigr)^3\Bigl(\frac{37}{713}\Bigr)
+   =\Bigl(\frac{713}{37}\Bigr)\\
+   &=\Bigl(\frac{10}{37}\Bigr)=\Bigl(\frac2{37}\Bigr)\Bigl(\frac5{37}\Bigr)=-\Bigl(\frac{37}5\Bigr)=-\Bigl(\frac25\Bigr)=1,
+   \end{aligned}
    $$
 
    because $296=2^3\cdot37$, $713\equiv1$ and $37\equiv5\pmod8$. So $713$ is a quadratic residue modulo $1009$. The factorisation

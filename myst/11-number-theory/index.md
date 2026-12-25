@@ -1,12 +1,17 @@
 ---
-description: "Number theory, the area 11-XX of MSC2020 in ModernMath, with the Cauchy–Davenport theorem, the Erdős–Ginzburg–Ziv theorem, the Schnirelmann density, Freiman homomorphisms, sets without arithmetic progressions, Roth's theorem, the corners theorem, Behrend's construction, the Plünnecke–Ruzsa inequality, approximate groups, additive energy, subset sums, and sets of very small doubling."
+description: "Number theory, the area 11-XX of MSC2020 in ModernMath, with prime numbers, congruences, primitive roots, quadratic reciprocity, arithmetic functions, sums of two and four squares, the Cauchy–Davenport theorem, the Erdős–Ginzburg–Ziv theorem, the Schnirelmann density, Freiman homomorphisms, sets without arithmetic progressions, Roth's theorem, the corners theorem, Behrend's construction, the Plünnecke–Ruzsa inequality, approximate groups, additive energy, subset sums, and sets of very small doubling."
 ---
 
 (sec-about-number-theory)=
 # Number theory
 
 This area of [ModernMath](#sec-modernmath) is the area 11-XX of MSC2020, the
-Mathematics Subject Classification. Its pages treat, in the sub-area 11Bxx Sequences and sets, sums of sets with
+Mathematics Subject Classification. Its pages treat, in the sub-area 11Axx Elementary number theory,
+[prime numbers](#sec-prime-numbers) with the factorisation of integers and Bertrand's postulate,
+[congruences and primitive roots](#sec-congruences-primitive-roots), quadratic residues with the law of
+[quadratic reciprocity](#sec-quadratic-reciprocity), and [arithmetic functions](#sec-arithmetic-functions).
+
+In the sub-area 11Bxx Sequences and sets they treat sums of sets with
 the [Cauchy–Davenport theorem](#sec-cauchy-davenport-theorem), sums that are equal to zero with the
 [Erdős–Ginzburg–Ziv theorem](#sec-erdos-ginzburg-ziv-theorem), the [Schnirelmann density](#sec-schnirelmann-density) and
 additive bases, [Freiman homomorphisms](#sec-freiman-homomorphisms), and
@@ -15,14 +20,17 @@ additive bases, [Freiman homomorphisms](#sec-freiman-homomorphisms), and
 [Behrend's construction](#sec-behrend-construction). They also treat sets with few sums or products: the
 [Plünnecke–Ruzsa inequality](#sec-plunnecke-ruzsa-inequality), [small tripling and approximate groups](#sec-approximate-groups),
 the [additive energy](#sec-additive-energy), [subset sums and dissociated sets](#sec-subset-sums), and
-[sets of very small doubling](#sec-very-small-doubling). Permanent tags assigned in this area begin with M.
+[sets of very small doubling](#sec-very-small-doubling). In the sub-area 11Exx Forms and linear algebraic groups they treat
+[sums of two and four squares](#sec-sums-of-squares). Permanent tags assigned in this area begin with M.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/11-XX/) shows the area
 with its sub-areas and subjects. Two theorems on sums and progressions in the colour classes of the natural
 numbers, [Hindman's theorem](#sec-hindman-theorem) and [van der Waerden's theorem](#sec-hales-jewett-theorem), are treated in the
-area of combinatorics, and so is the [triangle removal lemma](#sec-triangle-removal-lemma), which is used for Roth's theorem.
+area of combinatorics, and so is the [triangle removal lemma](#sec-triangle-removal-lemma), which is used for Roth's theorem. The Möbius inversion formula is a case
+of the inversion formula for [partially ordered sets](#sec-incidence-algebras). Pell equations are treated with the
+[Diophantine sets](#sec-diophantine-sets) in the area of mathematical logic.
 
 ```{toctree}
 :maxdepth: 1
@@ -32,6 +40,15 @@ area of combinatorics, and so is the [triangle removal lemma](#sec-triangle-remo
 ```
 
 % history
+
+The Elements of Euclid treat the greatest common divisor in Book VII, and Book IX contains the proof that there are more prime
+numbers than any given multitude of them (Book VII, Proposition 2, p. 298, and Book IX, Proposition 20, p. 412 of
+{cite}`EuclidHeath1908`). The book of Gauss of 1801 contains the uniqueness of the factorisation of an integer into prime
+numbers, the theory of primitive roots, and the first complete proof of the law of quadratic reciprocity (Arts. 16, 52–55, 82–92,
+and 135–144 of {cite}`Gauss1801`; Art. 18, pp. 59–60 of {cite}`Smith1894`). Lagrange published in 1772 the first proof that every positive integer is a sum of four squares
+({cite}`Lagrange1772Quatre`; Preface of {cite}`Dickson1920`). More is said on the pages about [prime numbers](#sec-prime-numbers),
+[congruences](#sec-congruences-primitive-roots), [quadratic reciprocity](#sec-quadratic-reciprocity),
+[arithmetic functions](#sec-arithmetic-functions), and [sums of squares](#sec-sums-of-squares).
 
 The theorem on sums of residue classes modulo a prime number is due to Cauchy, who proved it in 1813, on the way to a simple
 proof of a theorem of Lagrange {cite:p}`Cauchy1813`. It is told on the page about the [Cauchy–Davenport theorem](#sec-cauchy-davenport-theorem) how it was

@@ -617,3 +617,475 @@ thm:doubling-less-than-two:
     note: >-
       The second declaration is the case S = A.
     checked: 2026-12-23
+
+# Elementary number theory: the pages 13 to 17, in the sub-areas 11Axx and 11Exx.
+
+# 13 Prime numbers
+
+def:greatest-common-divisor:
+  - decl: [IsCoprime, Int.isCoprime_iff_gcd_eq_one, Nat.isCoprime_iff_coprime]
+    match: definition
+    note: >-
+      The greatest common divisor and the least common multiple are Nat.gcd, Int.gcd, and Nat.lcm in
+      Lean's own library, with gcd(0,0) = 0. IsCoprime a b says that ua + vb = 1 for some u and v, and
+      the other two declarations say that this is the condition gcd(a,b) = 1 for integers and for
+      natural numbers.
+    checked: 2026-12-25
+
+thm:bezout-identity:
+  - decl: [Int.gcd_eq_gcd_ab, dvd_gcd_iff]
+    match: same
+    note: >-
+      The first declaration gives the coefficients as Int.gcdA and Int.gcdB. The second one is the
+      claim on the common divisors, in every commutative monoid with greatest common divisors, such as
+      ℤ.
+    checked: 2026-12-25
+
+prop:coprime-divisibility:
+  - decl: [Int.isCoprime_iff_gcd_eq_one, IsCoprime.dvd_of_dvd_mul_left, IsCoprime.mul_dvd, IsCoprime.mul_left, isCoprime_div_gcd_div_gcd_of_gcd_ne_zero]
+    match: general
+    note: >-
+      The declarations are (1) to (5) in this order. The next three after the first hold in every
+      commutative semiring, and the last one in every Euclidean domain.
+    checked: 2026-12-25
+
+def:prime-number:
+  - decl: [Nat.Prime, Nat.prime_def]
+    match: definition
+    note: >-
+      Nat.Prime p says that p is an irreducible element of the natural numbers. The second declaration
+      is the definition of this page.
+    checked: 2026-12-25
+
+prop:least-prime-divisor:
+  - decl: [Nat.minFac_prime, Nat.minFac_dvd, Nat.minFac_le_of_dvd, Nat.minFac_sq_le_self, Nat.prime_def_le_sqrt]
+    match: same
+    note: >-
+      The smallest divisor of n that is greater than 1 is Nat.minFac n. In the last declaration no
+      divisor m with 2 ≤ m ≤ √n is allowed, whether it is a prime number or not.
+    checked: 2026-12-25
+
+thm:euclid-lemma:
+  - decl: [Nat.prime_iff, Nat.Prime.dvd_mul, Prime.dvd_prod_iff]
+    match: same
+    note: >-
+      Prime p is the property in (2), for an element p of a commutative monoid with zero, and the
+      first declaration says that it is equivalent to Nat.Prime p for natural numbers. The last
+      declaration is (1) for the product of a list.
+    checked: 2026-12-25
+
+thm:infinitely-many-primes:
+  - decl: [Nat.exists_infinite_primes, Nat.infinite_setOfPred_prime]
+    match: same
+    note: >-
+      The first declaration gives a prime number p ≥ n, so it is applied to n + 1.
+    checked: 2026-12-25
+
+thm:fundamental-theorem-arithmetic:
+  - decl: [Nat.prime_of_mem_primeFactorsList, Nat.prod_primeFactorsList, Nat.primeFactorsList_unique]
+    match: same
+    note: >-
+      The list Nat.primeFactorsList n contains the prime factors in increasing order. The first two
+      declarations give the existence of the factorisation, and the third one says that every other
+      list of prime numbers with the product n is a permutation of this list.
+    checked: 2026-12-25
+
+def:p-adic-valuation:
+  - decl: [Nat.factorization, Nat.factorization_def, padicValNat]
+    match: definition
+    note: >-
+      Nat.factorization n is the function p ↦ v_p(n), with the value 0 if p is not a prime number and
+      for n = 0.
+    checked: 2026-12-25
+
+prop:valuation-rules:
+  - decl: [Nat.factorization_mul, Nat.factorization_le_iff_dvd, Nat.Prime.pow_dvd_iff_le_factorization, Nat.factorization_gcd, Nat.factorization_lcm, Nat.Prime.not_coprime_iff_dvd, Nat.isSquare_iff_even_factorization]
+    match: same
+    note: >-
+      The first declaration is (1), the next two are (2), and the last one is (4). The others belong
+      to (3). The formula gcd(m,n) lcm(m,n) = mn is Nat.gcd_mul_lcm in Lean's own library.
+    checked: 2026-12-25
+
+thm:legendre-formula:
+  - decl: [Nat.factorization_factorial, Nat.sub_one_mul_factorization_factorial]
+    match: same
+    note: >-
+      The sum is over 1 ≤ i < b for any b that is greater than the logarithm of n in base p, rounded
+      down. The second equation is multiplied by p − 1.
+    checked: 2026-12-25
+
+thm:kummer-binomial:
+  - decl: Nat.factorization_choose
+    match: same
+    note: >-
+      The integers i are counted in the interval 1 ≤ i < b for any b that is greater than the
+      logarithm of n in base p, rounded down. The carries are not a separate notion.
+    checked: 2026-12-25
+
+lem:prime-factors-binomial:
+  - decl: [Nat.pow_factorization_choose_le, Nat.factorization_choose_le_one, Nat.factorization_centralBinom_of_two_mul_self_lt_three_mul]
+    match: same
+    note: >-
+      The first two declarations are (1), and the third one is (2). In (2) the binomial coefficient is
+      Nat.centralBinom n.
+    checked: 2026-12-25
+
+lem:primorial-bound:
+  - decl: primorial_le_four_pow
+    match: same
+    note: >-
+      The product of the prime numbers p ≤ n is primorial n.
+    checked: 2026-12-25
+
+thm:bertrand-postulate:
+  - decl: Nat.exists_prime_lt_and_le_two_mul
+    match: same
+    note: >-
+      The hypothesis is n ≠ 0. The last sentence of the theorem is not stated separately.
+    checked: 2026-12-25
+
+# 14 Congruences and primitive roots
+
+def:integers-modulo-n:
+  - decl: [Int.ModEq, ZMod, ZMod.intCast_eq_intCast_iff]
+    match: definition
+    note: >-
+      The ring ℤ/nℤ is ZMod n, which is ℤ for n = 0 and the type of the natural numbers smaller than n
+      for n ≥ 1. The third declaration says that two integers have the same class if and only if they
+      are congruent.
+    checked: 2026-12-25
+
+prop:units-modulo-n:
+  - decl: [ZMod.isUnit_intCast_iff_isCoprime, Int.ModEq.cancel_left_div_gcd]
+    match: partial
+    note: >-
+      The two declarations are (1). The second one is more general and cancels a common factor c
+      modulo n/gcd(n,c). For (2), Mathlib has the field structure of ZMod p for a prime number p as an
+      instance without a name in Mathlib/Algebra/Field/ZMod.lean. The converse does not seem to be
+      stated there.
+    checked: 2026-12-25
+
+thm:chinese-remainder:
+  - decl: [ZMod.prodEquivPi, ZMod.chineseRemainder]
+    match: same
+    note: >-
+      The first declaration is the isomorphism of rings for a finite family, and the second one is the
+      case of two moduli.
+    checked: 2026-12-25
+
+def:euler-totient:
+  - decl: Nat.totient
+    match: definition
+    note: >-
+      The numbers a are counted with 0 ≤ a < n instead of 1 ≤ a ≤ n, which gives the same number. The
+      value at 0 is 0.
+    checked: 2026-12-25
+
+prop:totient-values:
+  - decl: [ZMod.card_units_eq_totient, Nat.totient_mul, Nat.totient_prime_pow, Nat.sum_totient]
+    match: same
+    note: >-
+      The declarations are (1) to (4) in this order.
+    checked: 2026-12-25
+
+thm:euler-theorem:
+  - decl: [Nat.ModEq.pow_totient, ZMod.pow_totient, Int.ModEq.pow_card_sub_one_eq_one, ZMod.pow_card]
+    match: same
+    note: >-
+      The first two declarations are (1), for a natural number a and for an element of the group of
+      units of ZMod n. The other two are (2).
+    checked: 2026-12-25
+
+thm:wilson:
+  - decl: [ZMod.wilsons_lemma, Nat.prime_iff_fac_equiv_neg_one]
+    match: same
+    note: >-
+      The second declaration is the equivalence, for every natural number n ≠ 1.
+    checked: 2026-12-25
+
+prop:polynomial-congruences:
+  - decl: Polynomial.card_roots'
+    match: general
+    note: >-
+      The coefficients lie in any commutative ring without zero divisors, and the roots are counted
+      with multiplicity. The proposition is the case of the field ZMod p.
+    checked: 2026-12-25
+
+def:multiplicative-order:
+  - decl: orderOf
+    match: definition
+    note: >-
+      The order is defined for the elements of every monoid, and it is 0 if no positive power of the
+      element is 1. It is applied to the elements of ZMod n or of its group of units. In Mathlib a
+      primitive root in the sense of this page is a generator of the group of units. The notion
+      IsPrimitiveRoot is a different one.
+    checked: 2026-12-25
+
+prop:order-properties:
+  - decl: [pow_eq_pow_iff_modEq, orderOf_dvd_iff_pow_eq_one, orderOf_dvd_card, orderOf_pow, Commute.orderOf_mul_eq_mul_orderOf_of_coprime]
+    match: partial
+    note: >-
+      The first three declarations are the claims on powers in (1), the fourth one is (2), and the
+      last one is (3) for commuting elements of a monoid. They hold in arbitrary finite groups or
+      monoids. The characterisation of the primitive roots in (1) is not covered by them.
+    checked: 2026-12-25
+
+thm:primitive-roots-prime:
+  - decl: [ZMod.isCyclic_units_prime, IsCyclic.card_orderOf_eq_totient]
+    match: same
+    note: >-
+      The first declaration says that the group of units of ZMod p is cyclic. By the second one a
+      finite cyclic group has φ(d) elements of order d for every divisor d of its order.
+    checked: 2026-12-25
+
+lem:orders-prime-powers:
+  - decl: [ZMod.orderOf_one_add_mul_prime_pow, ZMod.orderOf_one_add_prime, ZMod.orderOf_five]
+    match: same
+    note: >-
+      The condition on j is written as j + 2 ≤ pj, which says that j ≥ 1, and j ≥ 2 if p = 2. The
+      modulus is written as p^(n+j).
+    checked: 2026-12-25
+
+thm:units-power-of-two:
+  - decl: [ZMod.isComplement'_zpowers_unitFive_neg_one, ZMod.orderOf_five, ZMod.isCyclic_units_two_pow_iff]
+    match: partial
+    note: >-
+      The first declaration says that every unit of ZMod (2^n) is a product of a power of 5 and a
+      power of −1 in exactly one way, as elements of the two subgroups. The order of 5 is given by the
+      second one, and the third one says that there are no primitive roots for n ≥ 3. The congruence
+      for the power with the exponent 2^(k−2) is not stated.
+    checked: 2026-12-25
+
+thm:primitive-roots-moduli:
+  - decl: ZMod.isCyclic_units_iff
+    match: same
+    note: >-
+      There is a primitive root modulo n if and only if the group of units of ZMod n is cyclic. The
+      declaration also contains the case n = 0, where the group of units of ℤ is cyclic.
+    checked: 2026-12-25
+
+# 15 Quadratic reciprocity
+
+def:legendre-symbol:
+  - decl: [legendreSym, quadraticChar]
+    match: definition
+    note: >-
+      The Legendre symbol is the quadratic character of the field ZMod p at the class of a. It is also
+      defined for p = 2.
+    checked: 2026-12-25
+
+thm:euler-criterion:
+  - decl: [legendreSym.eq_pow, ZMod.euler_criterion]
+    match: same
+    note: >-
+      The first declaration is the congruence, as an equation in ZMod p with the exponent p / 2,
+      rounded down. It also holds for p = 2.
+    checked: 2026-12-25
+
+prop:legendre-symbol-properties:
+  - decl: [legendreSym.mod, legendreSym.mul, legendreSym.card_sqrts, quadraticChar_sum_zero, legendreSym.at_neg_one, ZMod.exists_sq_eq_neg_one_iff]
+    match: partial
+    note: >-
+      The first two declarations are (1), the third one is (2), and the last two are (4), where the
+      power of −1 is the value of the character ZMod.χ₄ of ZMod 4. For (3), the fourth declaration
+      says that the sum is 0 in every finite field of odd characteristic. The numbers of residues and
+      nonresidues are not stated.
+    checked: 2026-12-25
+
+lem:gauss-lemma-residues:
+  - decl: ZMod.gauss_lemma
+    match: same
+    note: >-
+      The integers j are counted for which the representative of ja in ZMod p is greater than p / 2,
+      rounded down.
+    checked: 2026-12-25
+
+prop:legendre-symbol-two:
+  - decl: [legendreSym.at_two, ZMod.exists_sq_eq_two_iff, ZMod.exists_sq_eq_neg_two_iff]
+    match: same
+    note: >-
+      In the first declaration the power of −1 is the value of the character ZMod.χ₈ of ZMod 8.
+    checked: 2026-12-25
+
+lem:eisenstein-lemma:
+  - decl: ZMod.eisenstein_lemma
+    match: same
+    note: >-
+      The quotients are divisions of natural numbers, rounded down.
+    checked: 2026-12-25
+
+thm:quadratic-reciprocity:
+  - decl: [legendreSym.quadratic_reciprocity, legendreSym.quadratic_reciprocity_one_mod_four, legendreSym.quadratic_reciprocity_three_mod_four]
+    match: same
+    note: >-
+      The exponents (p − 1)/2 and (q − 1)/2 are p / 2 and q / 2, rounded down. The proof in Mathlib
+      uses Gauss sums.
+    checked: 2026-12-25
+
+def:jacobi-symbol:
+  - decl: [jacobiSym, jacobiSym.legendreSym.to_jacobiSym]
+    match: definition
+    note: >-
+      The symbol J(a | b) is defined for every natural number b as a product over the list of the
+      prime factors of b, with the value 1 for b = 0. The second declaration says that it is the
+      Legendre symbol if b is a prime number.
+    checked: 2026-12-25
+
+thm:jacobi-symbol:
+  - decl: [jacobiSym.eq_zero_iff_not_coprime, jacobiSym.eq_one_or_neg_one, jacobiSym.mod_left', jacobiSym.mul_left, jacobiSym.mul_right, jacobiSym.at_neg_one, jacobiSym.at_two, jacobiSym.quadratic_reciprocity, jacobiSym.sq_one']
+    match: same
+    note: >-
+      The first three declarations are (1), the next two are (2), and then come two for (3) and one
+      each for (4) and (5). In (3) the powers of −1 are the values of the characters ZMod.χ₄ and
+      ZMod.χ₈.
+    checked: 2026-12-25
+
+# 16 Arithmetic functions
+
+def:arithmetic-function:
+  - decl: [ArithmeticFunction, ArithmeticFunction.mul_apply, ArithmeticFunction.one_apply, ArithmeticFunction.zeta, ArithmeticFunction.pow]
+    match: definition
+    note: >-
+      An arithmetic function is a function on the natural numbers with f(0) = 0. The second
+      declaration is the formula for the convolution, which is written as a multiplication, and the
+      function ε is 1. The function with the constant value 1 is zeta. The function ι_k is pow k.
+    checked: 2026-12-25
+
+prop:dirichlet-convolution-ring:
+  - decl: [ArithmeticFunction.isUnit_iff_isUnit_apply_one, ArithmeticFunction.dirichletInverse, ArithmeticFunction.self_mul_dirichletInverse]
+    match: same
+    note: >-
+      The structure of a commutative ring in (1) is an instance without a name in the same file. The
+      first declaration is (2), and the second one is the inverse with the recursive definition of the
+      proof.
+    checked: 2026-12-25
+
+def:multiplicative-function:
+  - decl: ArithmeticFunction.IsMultiplicative
+    match: definition
+    note: >-
+      The values may lie in any monoid with zero.
+    checked: 2026-12-25
+
+prop:multiplicative-functions:
+  - decl: [ArithmeticFunction.IsMultiplicative.multiplicative_factorization, ArithmeticFunction.IsMultiplicative.eq_iff_eq_on_prime_powers, ArithmeticFunction.IsMultiplicative.mul]
+    match: partial
+    note: >-
+      The first two declarations are (1), and the third one is (2). That the inverse of a
+      multiplicative function is multiplicative, which is (3), does not seem to be in Mathlib.
+    checked: 2026-12-25
+
+def:number-theoretic-moebius:
+  - decl: ArithmeticFunction.moebius
+    match: definition
+    note: >-
+      The value at a squarefree number n is (−1)^r, where r is the number of prime factors of n
+      counted with multiplicity, and all other values are 0. The values are integers.
+    checked: 2026-12-25
+
+thm:moebius-convolution:
+  - decl: [ArithmeticFunction.isMultiplicative_moebius, ArithmeticFunction.coe_moebius_mul_coe_zeta, ArithmeticFunction.IsMultiplicative.prodPrimeFactors_one_sub]
+    match: same
+    note: >-
+      The first two declarations are (1), where the second one is an equation of arithmetic functions
+      with values in any ring. The third one is (2).
+    checked: 2026-12-25
+
+def:divisor-functions:
+  - decl: ArithmeticFunction.sigma
+    match: definition
+    note: >-
+      The function σ_k has values in the natural numbers.
+    checked: 2026-12-25
+
+prop:divisor-functions:
+  - decl: [ArithmeticFunction.zeta_mul_pow_eq_sigma, ArithmeticFunction.isMultiplicative_sigma, ArithmeticFunction.sigma_apply_prime_pow, Nat.card_divisors, Nat.sum_divisors, Nat.sum_totient]
+    match: partial
+    note: >-
+      The first three declarations are (1), and the next two are (2), where the factors for σ are
+      written as sums of powers of p. The last one is the first equation of (3). The other two
+      equations of (3) are not stated in Mathlib, where the totient function is not an arithmetic
+      function in the sense of this page.
+    checked: 2026-12-25
+
+def:von-mangoldt-function:
+  - decl: ArithmeticFunction.vonMangoldt
+    match: definition
+    note: >-
+      The value at a prime power n is the logarithm of the smallest prime factor of n.
+    checked: 2026-12-25
+
+prop:von-mangoldt-sum:
+  - decl: [ArithmeticFunction.vonMangoldt_sum, ArithmeticFunction.moebius_mul_log_eq_vonMangoldt, ArithmeticFunction.sum_moebius_mul_log_eq]
+    match: same
+    note: >-
+      The three declarations are the three equations. The second one is an equation of arithmetic
+      functions, with the convolution as multiplication.
+    checked: 2026-12-25
+
+def:perfect-number:
+  - decl: [Nat.Perfect, Nat.perfect_iff_sum_divisors_eq_two_mul]
+    match: definition
+    note: >-
+      The definition uses the divisors that are smaller than n. The second declaration is the
+      condition σ(n) = 2n.
+    checked: 2026-12-25
+
+thm:euclid-euler:
+  - decl: Nat.prime_of_pow_sub_one_prime
+    match: partial
+    note: >-
+      The declaration is (1), for every natural number a and every exponent that is not 1. The
+      characterisation of the even perfect numbers in (2) is not in the library itself. It is
+      Theorems100.Nat.even_and_perfect_iff in the file Archive/Wiedijk100Theorems/PerfectNumbers.lean
+      of the repository of Mathlib.
+    checked: 2026-12-25
+
+# 17 Sums of two and four squares
+
+lem:square-sum-identities:
+  - decl: [sq_add_sq_mul_sq_add_sq, euler_four_squares]
+    match: same
+    note: >-
+      The two declarations are (1) and (2). The second one has other signs, and (2) follows from it if
+      the last three variables of the first sum are replaced by their negatives.
+    checked: 2026-12-25
+
+prop:primitive-two-squares:
+  - decl: [ZMod.isSquare_neg_one_of_eq_sq_add_sq_of_isCoprime, Nat.eq_sq_add_sq_of_isSquare_mod_neg_one]
+    match: partial
+    note: >-
+      The first declaration is one implication. In the converse, which is the second one, it is not
+      stated that the two integers can be chosen coprime.
+    checked: 2026-12-25
+
+thm:fermat-two-squares:
+  - decl: [Nat.Prime.sq_add_sq, Nat.eq_sq_add_sq_iff]
+    match: partial
+    note: >-
+      The first declaration says that a prime number that is not congruent to 3 modulo 4 is a sum of
+      two squares. The other implication is a case of the second one. The uniqueness does not seem to
+      be in Mathlib.
+    checked: 2026-12-25
+
+thm:sums-two-squares:
+  - decl: Nat.eq_sq_add_sq_iff
+    match: same
+    note: >-
+      The declaration also contains the case n = 0. The condition is stated for the prime divisors of
+      n.
+    checked: 2026-12-25
+
+lem:two-squares-modulo-prime:
+  - decl: Nat.sq_add_sq_zmodEq
+    match: same
+    note: >-
+      The bound p/2 is rounded down.
+    checked: 2026-12-25
+
+thm:lagrange-four-squares:
+  - decl: Nat.sum_four_squares
+    match: same
+    note: >-
+      The squares are squares of natural numbers.
+    checked: 2026-12-25

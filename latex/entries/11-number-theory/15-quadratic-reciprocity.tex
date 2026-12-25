@@ -225,10 +225,11 @@ By the first congruence in the proof of (3), $e\equiv\frac{m-1}2\cdot\frac{n-1}2
 \uses{thm:jacobi-symbol, def:legendre-symbol}
 \begin{enumerate}
 \item The number $1009$ is a prime number that is congruent to $1$ modulo $4$. By Theorem~\ref{thm:jacobi-symbol}
-  \[
-  \Bigl(\frac{713}{1009}\Bigr)=\Bigl(\frac{1009}{713}\Bigr)=\Bigl(\frac{296}{713}\Bigr)=\Bigl(\frac2{713}\Bigr)^3\Bigl(\frac{37}{713}\Bigr)
-  =\Bigl(\frac{713}{37}\Bigr)=\Bigl(\frac{10}{37}\Bigr)=\Bigl(\frac2{37}\Bigr)\Bigl(\frac5{37}\Bigr)=-\Bigl(\frac{37}5\Bigr)=-\Bigl(\frac25\Bigr)=1,
-  \]
+  \begin{align*}
+  \Bigl(\frac{713}{1009}\Bigr)&=\Bigl(\frac{1009}{713}\Bigr)=\Bigl(\frac{296}{713}\Bigr)=\Bigl(\frac2{713}\Bigr)^3\Bigl(\frac{37}{713}\Bigr)
+  =\Bigl(\frac{713}{37}\Bigr)\\
+  &=\Bigl(\frac{10}{37}\Bigr)=\Bigl(\frac2{37}\Bigr)\Bigl(\frac5{37}\Bigr)=-\Bigl(\frac{37}5\Bigr)=-\Bigl(\frac25\Bigr)=1,
+  \end{align*}
   because $296=2^3\cdot37$, $713\equiv1$ and $37\equiv5\pmod8$. So $713$ is a quadratic residue modulo $1009$. The factorisation
   $713=23\cdot31$ is not needed.
 \item The converse of Theorem~\ref{thm:jacobi-symbol}(5) is false. We have

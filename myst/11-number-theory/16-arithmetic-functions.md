@@ -242,16 +242,16 @@ give the perfect numbers $6$, $28$, $496$, and $8128$.
 
 Euclid proved that $2^{k-1}(2^k-1)$ is perfect if $2^k-1$ is a prime number, which he writes as
 the sum $1+2+\dots+2^{k-1}$ (Book IX, Proposition 36, p. 421 of {cite}`EuclidHeath1908`).
-Descartes thought in 1638 that he could prove that every even perfect number has this form. The
-proof of Euler, of which the one given here is a variant, was published after his death (Chapter
-I, p. 19 of {cite}`Dickson1919`).
+Descartes wrote in 1638 that he could prove that every even perfect number has this form. The
+proof of Euler was published after his death, and the short proof given here is due to Dickson
+(Chapter I, pp. 12, 19, and 30 of {cite}`Dickson1919`).
 
 The rule for the totient function of a product goes back to Euler (Chapter V, p. 113 of
 {cite}`Dickson1919`). Möbius introduced in 1832 the coefficients $\mu(n)$. He looked for the
 coefficients $b_m$ in the expansion of $x$ as a sum of the terms $b_mf(x^m)$, where
 $f(x)=x+x^2+x^3+\cdots$, and he found their values from the equation $\sum_{d\mid n}\mu(d)=0$ for
 $n\geq2$ (pp. 105–111 of {cite}`Moebius1832`). The inversion formula for sums over divisors was
-stated by Dedekind and by Liouville at the same time (Chapter XIX, p. 441 of {cite}`Dickson1919`).
+stated at the same time by Dedekind and by Liouville (Chapter XIX, p. 441 of {cite}`Dickson1919`).
 Textbooks such as the one of Shoup derive it from the ring structure of
 {prf:ref}`prop-dirichlet-convolution-ring` (Section 2.9 of {cite}`Shoup2008`).
 
