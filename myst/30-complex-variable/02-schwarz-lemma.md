@@ -373,8 +373,8 @@ preserved; then all are, and the map is linear fractional (pp. 1–2 of {cite}`P
 
 The page follows the survey of Beardon and Minda {cite:p}`BeardonMinda2007` and Krantz's book (Section 2.1 of {cite}`Krantz2006`). The
 inequality for the pseudo-hyperbolic distance in {prf:ref}`prop-pseudo-hyperbolic-distance`(3) is part of the proof of
-Theorem 2.4 of the survey, where it is derived from the hyperbolic distance. The two facts on holomorphic functions that are used here
-without proof, the maximum principle and the theorem on removable singularities, are proved in the textbook of Beck, Marchesi, Pixton, and Sabalka
+Theorem 2.4 of the survey, where it is derived from the hyperbolic distance. The two facts on holomorphic functions that are stated at the
+beginning of the page without proof, the maximum principle and the theorem on removable singularities, are proved in the textbook of Beck, Marchesi, Pixton, and Sabalka
 (Theorem 8.2.4 and Proposition 9.1.6(a) of {cite}`BeckMarchesiPixtonSabalka2025`).
 
 % formalisation-note
