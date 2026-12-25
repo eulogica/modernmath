@@ -207,7 +207,8 @@ The proof of the fundamental theorem of algebra by Liouville's theorem and the p
 {prf:ref}`thm-removable-singularity` by the function $(z-c)^2f(z)$ are those of the textbook of
 Lebl (Sections 3.3 and 5.2 of {cite}`Lebl2026`). Whittaker and Watson prove the theorem on limits
 for uniformly convergent series of analytic functions (Section 5.3 of
-{cite}`WhittakerWatson1920`).
+{cite}`WhittakerWatson1920`). Titchmarsh states {prf:ref}`cor-entire-limit-infinity` for functions
+that are analytic everywhere, including infinity (Section 2.73, p. 94 of {cite}`Titchmarsh1939`).
 
 % formalisation-note
 
