@@ -122,7 +122,7 @@ $e=m/r$ in $g$, which is $1$ if $g$ is separable and is given by {prf:ref}`prop-
 $$
 \prod_{i=1}^s(t-\sigma_i(x))^q=\prod_{j=1}^r(t-x_j)^{s'q}.
 $$
-Since $s'q=s'n/s=n/r=md/r=ed$, this is $\chi_{L/K,x}$. The formulas for the trace and the norm follow by {prf:ref}`cor-trace-determinant-eigenvalues`, applied to a matrix of $\mu_x$ as a matrix with entries in $\Omega$.
+Since $s'q=s'n/s=n/r=md/r=ed$, this is $\chi_{L/K,x}$. The formulas for the trace and the norm follow by {prf:ref}`cor-trace-determinant-eigenvalues`, applied to a matrix of $\mu_x$ as a matrix with entries in $\Omega$. Its characteristic polynomial is still $\chi_{L/K,x}$, by {prf:ref}`prop-characteristic-polynomial`(2).
 
 (2) This is {prf:ref}`thm-separable-degree`(3) and (1).
 
@@ -318,7 +318,8 @@ $$
 $$
 Here we used $b\,u^n=(n-1)ab\,u^{n-1}$. If $u=0$, then $\operatorname{N}_{L/K}(\theta\gamma)=(-nb)^n$, and the last expression has the same value. After the division by $\operatorname{N}_{L/K}(\theta)=(-1)^nb$ the formula follows from {prf:ref}`thm-discriminant-embeddings`(2).
 
-(3) Let $K$ be a field of characteristic $p>0$ with an element $c$ that is not a $p$th power in $K$, and let $L=K(\theta)$ with $\theta^p=c$. Then $L/K$ is purely inseparable of degree $p$. The trace is zero, all discriminants are $0$, and $\operatorname{N}_{L/K}(x)=x^p$ for all $x\in L$ by
+(3) Let $K$ be a field of characteristic $p>0$ with an element $c$ that is not a $p$th power in $K$, and let $L=K(\theta)$ with $\theta^p=c$. Every element $x=\sum_ia_i\theta^i$ of $L$, with $a_i\in K$, satisfies $x^p=\sum_ia_i^pc^i\in K$. So $L/K$ is purely inseparable, and its degree is a power of $p$ ({prf:ref}`thm-purely-inseparable`). The degree
+is at most $p$, and it is not $1$, because $c$ is not a $p$th power in $K$. So it is $p$. The trace is zero, all discriminants are $0$, and $\operatorname{N}_{L/K}(x)=x^p$ for all $x\in L$ by
 {prf:ref}`thm-trace-norm-embeddings`(1), since the inclusion is the only $K$-homomorphism from $L$ into an algebraically closed extension field of $L$.
 :::
 
@@ -348,7 +349,7 @@ of {prf:ref}`ex-trace-norm-discriminant`(2), to find the ring of integers of a f
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib. The trace, the norm, and the trace form are defined in the files `Mathlib/RingTheory/Trace/Defs.lean` and `Mathlib/RingTheory/Norm/Defs.lean` (by Anne Baanen), for every algebra $S$ over a commutative ring $R$. If $S$ has no finite basis over $R$, then in
-Mathlib the trace is $0$ and the norm is $1$. The formulas for the minimal polynomial and for the homomorphisms into an algebraically closed field and the dual basis are in `Mathlib/RingTheory/Trace/Basic.lean` and `Mathlib/RingTheory/Norm/Basic.lean` (by Anne Baanen) and in
+The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib the trace, the norm, and the trace form are defined in the files `Mathlib/RingTheory/Trace/Defs.lean` and `Mathlib/RingTheory/Norm/Defs.lean` (by Anne Baanen), for every algebra $S$ over a commutative ring $R$. If $S$ has no finite basis over $R$, then the
+trace is $0$ and the norm is $1$. The formulas for the minimal polynomial and for the homomorphisms into an algebraically closed field and the dual basis are in `Mathlib/RingTheory/Trace/Basic.lean` and `Mathlib/RingTheory/Norm/Basic.lean` (by Anne Baanen) and in
 `Mathlib/RingTheory/Norm/Transitivity.lean` (by Junyan Xu). The last file proves the transitivity of the norm for free algebras over commutative rings, by a theorem on determinants of block matrices with commuting blocks. The discriminant of a family is defined in `Mathlib/RingTheory/Discriminant.lean` (by
-Riccardo Brasca).
+Riccardo Brasca). That the characteristic polynomial of the multiplication by $x$ is a power of the minimal polynomial of $x$ is in Tau Ceti (by the Tau Ceti contributors), in the file `TauCeti/LinearAlgebra/End/MulGenerator.lean`.

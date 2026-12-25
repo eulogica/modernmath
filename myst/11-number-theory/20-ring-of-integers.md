@@ -201,12 +201,30 @@ So $\tfrac12(\alpha^2-\alpha)$ is in $\mathcal{O}_K$. But it is not in $\mathbb{
 
 % history
 
-In the *Geometrie der Zahlen* of 1896 Minkowski shows that a number field has an integral basis,
-by an argument with the determinants of $n$ algebraic integers (Section 41, pp. 127–129 of
-{cite}`Minkowski1896`). He calls the discriminant of such a basis the fundamental number
-(“Grundzahl”) of the field (Section 41, p. 129 of {cite}`Minkowski1896`). For the elements of the
-theory he refers to the eleventh supplement of Dedekind to Dirichlet's lectures on number theory
-and to a memoir of Kronecker (Section 41, p. 123 of {cite}`Minkowski1896`).
+In 1871 Dedekind published a notice on the second edition of Dirichlet's lectures on number
+theory, to which he had added his theory of ideals. He writes there that the algebraic integers of
+a number field have a basis over the integers, and that the discriminant of such a basis is the
+smallest one in absolute value. He calls it the discriminant or the fundamental number
+(“Grundzahl”) of the field, and he adds that the discriminant of any $n$ algebraic integers of the
+field is the product of this number and a square (p. 402 of the reprint of {cite}`Dedekind1871`).
+The proofs are in his eleventh supplement to the fourth edition of the lectures (Supplement XI,
+Section 175, pp. 537–538 of {cite}`Dirichlet1894`). The second edition was not consulted for this
+page.
+
+The notice of 1871 also contains the field of {prf:ref}`ex-rings-of-integers`(3), with two
+algebraic integers whose product is $4$ and with the discriminant $-503$. Dedekind had looked for
+an algebraic integer $\omega$ in every number field for which the index of $\mathbb{Z}[\omega]$ is
+not divisible by a given prime number. In this field the index is even for every $\omega$ that
+generates it, and $2$ is the product of three different prime ideals (pp. 405–406 of the reprint
+of {cite}`Dedekind1871`).
+
+In the *Geometrie der Zahlen* of 1896 Minkowski gives another proof that a number field has an
+integral basis. He writes the algebraic integers as rational combinations of $n$ independent ones.
+Among the finitely many with coordinates between $0$ and $1$ he chooses elements whose last
+nonzero coordinate is as small as possible (Section 41, pp. 127–129 of {cite}`Minkowski1896`). For
+the elements of the theory he refers to the eleventh supplement of Dedekind to Dirichlet's
+lectures on number theory and to a memoir of Kronecker (Section 41, p. 123 of
+{cite}`Minkowski1896`).
 
 Neukirch and Marcus call the theorem on the discriminant modulo $4$ after Stickelberger. The proof
 on this page follows the hints in the exercises of their books (Chapter I, Section 2, Exercise 7,
@@ -225,4 +243,4 @@ generate the field do not have the discriminant of the field as their greatest c
 The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib number fields, their rings of integers, and integral bases are in `Mathlib/NumberTheory/NumberField/Basic.lean` (by Ashvni Narayanan and Anne Baanen), and the discriminant is in `Mathlib/NumberTheory/NumberField/Discriminant/Defs.lean` (by
 Xavier Roblot). Subgroups of free abelian groups are in `Mathlib/LinearAlgebra/FreeModule/PID.lean` (by Anne Baanen), and the formula for their index is in `Mathlib/LinearAlgebra/FreeModule/Finite/CardQuotient.lean` (by Anne Baanen, Alex J. Best, and Xavier Roblot). Quadratic fields appear in Mathlib as
 the algebras with the basis $1,\omega$ and the relation $\omega^2=a+b\omega$, in the directory `Mathlib/Algebra/QuadraticAlgebra` (the files on integral elements are by Xavier Roblot). The residue of the discriminant modulo $4$, the relation between the discriminant and the index, the discriminants of quadratic
-fields, and the first and the third field in {prf:ref}`ex-rings-of-integers` are in Tau Ceti (by the Tau Ceti contributors), in the folder `TauCeti/NumberTheory/NumberField`.
+fields, and the first and the third field in {prf:ref}`ex-rings-of-integers` are in Tau Ceti (by the Tau Ceti contributors), in the folders `NumberField`, `Multiquadratic`, and `QuadraticOrder` of `TauCeti/NumberTheory`.

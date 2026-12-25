@@ -204,21 +204,33 @@ $t-t^{-1}$ is increasing for $t>0$. So $u_1$, the smallest element of $G$ that i
 (2) The smallest positive solution of $x^2-7y^2=1$ is $(8,3)$. For $x^2-2y^2=1$ it is $(3,2)$, since $(1+\sqrt2)^2=3+2\sqrt2$. For $x^2-5y^2=1$ it is $(9,4)$: if $\varepsilon=\frac12(1+\sqrt5)$, then $\varepsilon^2=\frac12(3+\sqrt5)$ is not in $\mathbb{Z}[\sqrt5]$, $\varepsilon^3=2+\sqrt5$ has the norm $-1$, neither $\varepsilon^4=\frac12(7+3\sqrt5)$ nor
 $\varepsilon^5=\frac12(11+5\sqrt5)$ is in $\mathbb{Z}[\sqrt5]$, and $\varepsilon^6=9+4\sqrt5$.
 
-(3) Let $K=\mathbb{Q}(\theta)$ with $\theta^3=\theta+1$. By {prf:ref}`ex-infinite-places`(3) this field has one real and one complex place. So the group $\mathcal{O}_K^\times/\{1,-1\}$ is infinite and cyclic. The number $\theta$ is a unit, because $\theta(\theta^2-1)=1$. At the real place $\theta$ is greater than $1$, so it has infinite order, and the units $\pm\theta^k$ form a
+(3) Let $K=\mathbb{Q}(\theta)$ with $\theta^3=\theta+1$. By {prf:ref}`ex-infinite-places`(3) this field has one real and one complex place. So the group $\mathcal{O}_K^\times/\{1,-1\}$ is infinite and cyclic. The number $\theta$ is a unit, because $\theta(\theta^2-1)=1$. The polynomial $t^3-t-1$ has only one real root. It is negative at $1$ and positive for large $t$, so this root is greater than $1$. Hence $\theta>1$ at the real place. So $\theta$ has infinite order, and the units $\pm\theta^k$ form a
 subgroup of finite index in $\mathcal{O}_K^\times$.
 :::
 
 % history
 
-Dirichlet stated the theorem in 1846, in a note of a few pages on the integral solutions of the
-equation $\operatorname{N}(x)=1$ in the ring $\mathbb{Z}[\theta]$, where $\theta$ is a root of a
-polynomial with integral coefficients. He writes $h$ for the number of the real roots and of the
-pairs of imaginary roots of this polynomial, and he states that there are $h-1$ fundamental
-solutions, so that every solution is obtained exactly once from their powers and products and from
-solutions all of whose conjugates are roots of unity (pp. 642–643 of the reprint of
-{cite}`Dirichlet1846`). For the existence of the solutions he refers to a theorem that generalises
-a property of continued fractions, which he had communicated to the academy four years before (p.
-644 of the reprint of {cite}`Dirichlet1846`).
+Dirichlet stated the theorem in 1846, with the main steps of a proof, in a note on the integral
+solutions of the equation $\operatorname{N}(x)=1$ in the ring $\mathbb{Z}[\theta]$, where $\theta$
+is a root of an irreducible monic polynomial with integral coefficients (p. 641 of the reprint of
+{cite}`Dirichlet1846`). He writes $h$ for the number of the real roots and of the pairs of
+imaginary roots of this polynomial, and he states that there are $h-1$ fundamental solutions, so
+that every solution is obtained exactly once from their powers and products and from solutions all
+of whose conjugates are roots of unity (p. 642 of the reprint of {cite}`Dirichlet1846`). For the
+existence of the solutions he uses theorems that generalise properties of continued fractions,
+which he had communicated to the academy four years before. They give solutions that are large at
+some places and small at the others, as one likes (p. 643 of the reprint of
+{cite}`Dirichlet1846`). So the idea of {prf:ref}`lem-unit-large-at-one-place` is already in this
+note. A determinant of logarithms then shows that $h-1$ of the solutions are independent (pp.
+643–644 of the reprint of {cite}`Dirichlet1846`).
+
+In his eleventh supplement to the fourth edition of Dirichlet's lectures on number theory, which
+appeared in 1894, Dedekind proves the theorem for all number fields (Supplement XI, Section 183,
+pp. 590–603 of {cite}`Dirichlet1894`). There he uses the name regulator (Supplement XI, Section
+183, p. 597 of {cite}`Dirichlet1894`), and he shows that the regulator of a system of independent
+units, divided by the number of the classes of units modulo the group that the system generates,
+does not depend on the system (Supplement XI, Section 183, p. 602 of {cite}`Dirichlet1894`). This
+is the formula of {prf:ref}`prop-regulator-index`.
 
 In the *Geometrie der Zahlen* of 1896 Minkowski proves the theorem for every order of a number
 field, with his theorem on convex bodies (Section 44, pp. 137–147 of {cite}`Minkowski1896`). He
@@ -231,8 +243,13 @@ is close to those of Marcus and Lang (Chapter 5, pp. 99–103 of {cite}`Marcus20
 Section 1, pp. 104–108 of {cite}`Lang1994`). Neukirch shows instead that the translates of a
 bounded set by the elements of the unit lattice cover $H$ (Chapter I, Theorem 7.3, pp. 40–42 of
 {cite}`Neukirch1999`). He notes that $x^2-dy^2=\pm4$ is called Pell's equation (Chapter I, Section
-7, Exercise 1, p. 43 of {cite}`Neukirch1999`). The solutions of $x^2-my^2=1$ for $m=a^2-1$ are
-also in {prf:ref}`thm-pell-solutions`, where they serve for the construction of Diophantine sets.
+7, Exercise 1, p. 43 of {cite}`Neukirch1999`).
+
+{prf:ref}`cor-pell-equation` is older than the unit theorem. Dirichlet recalls it as the known
+case of degree $2$ (p. 642 of the reprint of {cite}`Dirichlet1846`), and Minkowski writes that
+Lagrange's method for Pell's equation gives the units of the real quadratic fields (Section 44,
+pp. 146–147 of {cite}`Minkowski1896`). The solutions of $x^2-my^2=1$ for $m=a^2-1$ are also in
+{prf:ref}`thm-pell-solutions`, where they serve for the construction of Diophantine sets.
 
 % formalisation-note
 

@@ -120,14 +120,14 @@ Let $\Omega$ be an algebraically closed extension field of $K$, let $\sigma_1,\d
 \end{theorem}
 
 \begin{proof}
-\uses{thm:trace-norm-minimal-polynomial, thm:separable-degree, lem:homomorphism-count, prop:simple-extension-homomorphisms, prop:separable-polynomials, cor:trace-determinant-eigenvalues, thm:normal-extensions, thm:algebraic-closure-existence, thm:finite-extensions}
+\uses{thm:trace-norm-minimal-polynomial, thm:separable-degree, lem:homomorphism-count, prop:simple-extension-homomorphisms, prop:separable-polynomials, cor:trace-determinant-eigenvalues, prop:characteristic-polynomial, thm:normal-extensions, thm:algebraic-closure-existence, thm:finite-extensions}
 (1) By definition $s=[L:K]_s$, so $q$ is an integer by Theorem~\ref{thm:separable-degree}(3). Let $x\in L$ have the minimal polynomial $g$ of degree $m$ over $K$, let $d=[L:K(x)]$, and let $x_1,\dots,x_r$ be the different roots of $g$ in $\Omega$. All of them have the same multiplicity
 $e=m/r$ in $g$, which is $1$ if $g$ is separable and is given by Proposition~\ref{prop:separable-polynomials}(3) otherwise. So Theorem~\ref{thm:trace-norm-minimal-polynomial} gives $\chi_{L/K,x}=g^d=\prod_j(t-x_j)^{ed}$. By
 Proposition~\ref{prop:simple-extension-homomorphisms} there are exactly $r$ $K$-homomorphisms from $K(x)$ into $\Omega$, and they take $x$ to $x_1,\dots,x_r$. Each of them extends to exactly $s'=[L:K(x)]_s$ homomorphisms from $L$ into $\Omega$, by Lemma~\ref{lem:homomorphism-count}. Hence $s=rs'$ and
 \[
 \prod_{i=1}^s(t-\sigma_i(x))^q=\prod_{j=1}^r(t-x_j)^{s'q}.
 \]
-Since $s'q=s'n/s=n/r=md/r=ed$, this is $\chi_{L/K,x}$. The formulas for the trace and the norm follow by Corollary~\ref{cor:trace-determinant-eigenvalues}, applied to a matrix of $\mu_x$ as a matrix with entries in $\Omega$.
+Since $s'q=s'n/s=n/r=md/r=ed$, this is $\chi_{L/K,x}$. The formulas for the trace and the norm follow by Corollary~\ref{cor:trace-determinant-eigenvalues}, applied to a matrix of $\mu_x$ as a matrix with entries in $\Omega$. Its characteristic polynomial is still $\chi_{L/K,x}$, by Proposition~\ref{prop:characteristic-polynomial}(2).
 
 (2) This is Theorem~\ref{thm:separable-degree}(3) and (1).
 
@@ -139,7 +139,7 @@ $\sigma(L)=L$. So the $\sigma_i$ are the elements of $G$, and (4) follows from (
 
 \begin{proposition}[Trace and norm of integral elements]\label{prop:trace-norm-integral}
 \uses{def:field-trace-norm, def:integral-element}
-\source{\cite[Chapter~I, Section~2, p.~12]{Neukirch1999}; \cite[Chapter~I, Section~2, Corollary to Proposition~5, p.~6]{Lang1994}; \cite[Chapter~2, Corollary to Theorem~4$'$, p.~17]{Marcus2018}}
+\source{\cite[Chapter~VII, Section~1, Corollary~1.6, p.~337]{Lang2002}; \cite[Chapter~I, Section~2, p.~12]{Neukirch1999}; \cite[Chapter~I, Section~2, Corollary to Proposition~5, p.~6]{Lang1994}; \cite[Chapter~2, Corollary to Theorem~4$'$, p.~17]{Marcus2018}}
 Let $A$ be an integrally closed domain with field of fractions $K$, let $B$ be the integral closure of $A$ in $L$, and let $x\in B$.
 \begin{enumerate}
 \item The polynomial $\chi_{L/K,x}$ has coefficients in $A$. In particular $\operatorname{Tr}_{L/K}(x)\in A$ and $\operatorname{N}_{L/K}(x)\in A$.
@@ -310,7 +310,7 @@ Proposition~\ref{prop:trace-norm-integral}(1).
 \end{proof}
 
 \begin{example}[Quadratic extensions, trinomials, and an inseparable extension]\label{ex:trace-norm-discriminant}
-\uses{def:trace-form-discriminant, thm:trace-norm-minimal-polynomial, thm:discriminant-embeddings, thm:trace-norm-embeddings, prop:trace-norm-rules}
+\uses{def:trace-form-discriminant, thm:trace-norm-minimal-polynomial, thm:discriminant-embeddings, thm:trace-norm-embeddings, prop:trace-norm-rules, def:purely-inseparable, thm:purely-inseparable}
 (1) Let $K$ have a characteristic other than $2$, and let $L=K(\sqrt d)$, where $d\in K$ is not a square in $K$. For $a,b\in K$ with $b\neq0$ the element $a+b\sqrt d$ has the minimal polynomial $t^2-2at+a^2-db^2$. So
 \[
 \operatorname{Tr}_{L/K}(a+b\sqrt d)=2a,\qquad\operatorname{N}_{L/K}(a+b\sqrt d)=a^2-db^2,\qquad\operatorname{disc}_{L/K}(1,\sqrt d)=4d,
@@ -328,7 +328,8 @@ $\operatorname{N}_{L/K}(c-\theta)=f(c)$, because the characteristic polynomial o
 \]
 Here we used $b\,u^n=(n-1)ab\,u^{n-1}$. If $u=0$, then $\operatorname{N}_{L/K}(\theta\gamma)=(-nb)^n$, and the last expression has the same value. After the division by $\operatorname{N}_{L/K}(\theta)=(-1)^nb$ the formula follows from Theorem~\ref{thm:discriminant-embeddings}(2).
 
-(3) Let $K$ be a field of characteristic $p>0$ with an element $c$ that is not a $p$th power in $K$, and let $L=K(\theta)$ with $\theta^p=c$. Then $L/K$ is purely inseparable of degree $p$. The trace is zero, all discriminants are $0$, and $\operatorname{N}_{L/K}(x)=x^p$ for all $x\in L$ by
+(3) Let $K$ be a field of characteristic $p>0$ with an element $c$ that is not a $p$th power in $K$, and let $L=K(\theta)$ with $\theta^p=c$. Every element $x=\sum_ia_i\theta^i$ of $L$, with $a_i\in K$, satisfies $x^p=\sum_ia_i^pc^i\in K$. So $L/K$ is purely inseparable, and its degree is a power of $p$ (Theorem~\ref{thm:purely-inseparable}). The degree
+is at most $p$, and it is not $1$, because $c$ is not a $p$th power in $K$. So it is $p$. The trace is zero, all discriminants are $0$, and $\operatorname{N}_{L/K}(x)=x^p$ for all $x\in L$ by
 Theorem~\ref{thm:trace-norm-embeddings}(1), since the inclusion is the only $K$-homomorphism from $L$ into an algebraically closed extension field of $L$.
 \end{example}
 
@@ -345,7 +346,7 @@ to find the ring of integers of a field of degree $5$ \cite[Chapter~V, Section~4
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib. The trace, the norm, and the trace form are defined in the files \nolinkurl{Mathlib/RingTheory/Trace/Defs.lean} and \nolinkurl{Mathlib/RingTheory/Norm/Defs.lean} (by Anne Baanen), for every algebra $S$ over a commutative ring $R$. If $S$ has no finite basis over $R$, then in
-Mathlib the trace is $0$ and the norm is $1$. The formulas for the minimal polynomial and for the homomorphisms into an algebraically closed field and the dual basis are in \nolinkurl{Mathlib/RingTheory/Trace/Basic.lean} and \nolinkurl{Mathlib/RingTheory/Norm/Basic.lean} (by Anne Baanen) and in
+The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib the trace, the norm, and the trace form are defined in the files \nolinkurl{Mathlib/RingTheory/Trace/Defs.lean} and \nolinkurl{Mathlib/RingTheory/Norm/Defs.lean} (by Anne Baanen), for every algebra $S$ over a commutative ring $R$. If $S$ has no finite basis over $R$, then the
+trace is $0$ and the norm is $1$. The formulas for the minimal polynomial and for the homomorphisms into an algebraically closed field and the dual basis are in \nolinkurl{Mathlib/RingTheory/Trace/Basic.lean} and \nolinkurl{Mathlib/RingTheory/Norm/Basic.lean} (by Anne Baanen) and in
 \nolinkurl{Mathlib/RingTheory/Norm/Transitivity.lean} (by Junyan Xu). The last file proves the transitivity of the norm for free algebras over commutative rings, by a theorem on determinants of block matrices with commuting blocks. The discriminant of a family is defined in \nolinkurl{Mathlib/RingTheory/Discriminant.lean} (by
-Riccardo Brasca).
+Riccardo Brasca). That the characteristic polynomial of the multiplication by $x$ is a power of the minimal polynomial of $x$ is in Tau Ceti (by the Tau Ceti contributors), in the file \nolinkurl{TauCeti/LinearAlgebra/End/MulGenerator.lean}.

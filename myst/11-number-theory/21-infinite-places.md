@@ -163,7 +163,7 @@ contributes the factor $-2i$, and $\det S=(-2i)^{r_2}\det T$. As $(-2i)^2=-4$, t
 (1) Let $m\neq1$ be a squarefree integer and $K=\mathbb{Q}(\sqrt m)$. If $m>0$, then $K$ has the signature $(2,0)$, and $j(a+b\sqrt m)=(a+b\sqrt m,\,a-b\sqrt m)$ for $a,b\in\mathbb{Q}$. The number $x=1+\sqrt2$ shows that {prf:ref}`thm-integers-bounded-conjugates`(2) needs all infinite places: the absolute value of $1-\sqrt2$ is less than $1$, but $x$ is not
 a root of unity. If $m<0$, then $K$ has the signature $(0,1)$, the ring $K_{\mathbb{R}}$ is $\mathbb{C}$, and $\mathcal{O}_K$ is a lattice in $\mathbb{C}$ with the covolume $\tfrac12\sqrt{|d_K|}$. For $\mathbb{Z}[i]$ this is $1$, and for $\mathbb{Z}[\tfrac12(1+\sqrt{-3})]$ it is $\tfrac12\sqrt3$.
 
-(2) The polynomial $t^3-2$ has one real root. So $\mathbb{Q}(\sqrt[3]2)$ has the signature $(1,1)$, and by {prf:ref}`prop-embeddings-number-field`(3) it is not a Galois extension of $\mathbb{Q}$. The two infinite places of $x=\sqrt[3]2$ give the same value $|x|_v=\sqrt[3]2$, although they are different.
+(2) The polynomial $t^3-2$ has one real root. So $\mathbb{Q}(\sqrt[3]2)$ has the signature $(1,1)$, and by {prf:ref}`prop-embeddings-number-field`(3) it is not a Galois extension of $\mathbb{Q}$. The two infinite places $v$ of this field give the same value $|\sqrt[3]2|_v=\sqrt[3]2$, although they are different.
 
 (3) A cubic field has the signature $(3,0)$ or $(1,1)$. By {prf:ref}`thm-canonical-embedding-covolume`(3) the first case occurs for a positive discriminant and the second one for a negative discriminant. So the two cubic fields in {prf:ref}`ex-rings-of-integers`, with the discriminants $-23$ and $-503$, have the signature $(1,1)$.
 
@@ -176,10 +176,15 @@ $f(c)=1-\tfrac45c>0$, it has exactly one real zero. So $K$ has the signature $(1
 The method of this page is that of Minkowski, who interprets the numbers of a number field as
 points of a space of $n$ dimensions. Neukirch describes this idea at the beginning of his section
 on the Minkowski theory (Chapter I, Section 5, p. 28 of {cite}`Neukirch1999`). In the *Geometrie
-der Zahlen* Minkowski proves that the sign of the discriminant is $(-1)^{r_2}$ (Section 41, p. 129
-of {cite}`Minkowski1896`), and that a nonzero algebraic integer is a root of unity if all its
-conjugates have the absolute value $1$. His proof uses congruences modulo $2$, and it gives a
-bound for the number of the roots of unity in the field (Section 43, pp. 135–136 of
+der Zahlen* Minkowski states that the sign of the discriminant is $(-1)^{r_2}$ (Section 41, p. 129
+of {cite}`Minkowski1896`).
+
+Kronecker proved in 1857 that the roots of a monic polynomial with integral coefficients are roots
+of unity if all of them have the absolute value $1$. As in the proof on this page, he uses that
+there are only finitely many such polynomials of a given degree, so that the powers of the roots
+with two different exponents belong to the same polynomial (Theorem I, pp. 173–174 of
+{cite}`Kronecker1857`). Minkowski also proves the theorem. His proof uses congruences modulo $2$,
+and it gives a bound for the number of the roots of unity in the field (Section 43, pp. 135–136 of
 {cite}`Minkowski1896`).
 
 The definition of the canonical embedding by the two real coordinates $\operatorname{Re}z$ and
@@ -196,4 +201,4 @@ of number fields with a given discriminant in the book of Lang (Chapter V, Secti
 The formalisation links on this page point to Mathlib and to Tau Ceti. The folder `Mathlib/NumberTheory/NumberField/InfinitePlace` contains the embeddings and the theorem on algebraic integers with bounded conjugates in the file `Embeddings.lean` (by Alex J. Best and Xavier Roblot),
 the infinite places in `Basic.lean` (by Xavier Roblot), and the totally real and the totally complex fields in `TotallyRealComplex.lean` (by Kevin Buzzard and Xavier Roblot). In Mathlib the canonical embedding has its values in the product of one copy
 of $\mathbb{C}$ for every embedding. The embedding of this page is called the mixed embedding there. Both are in `Mathlib/NumberTheory/NumberField/CanonicalEmbedding/Basic.lean`, and the covolumes and the sign of the discriminant are in `Mathlib/NumberTheory/NumberField/Discriminant/Basic.lean` (both by Xavier Roblot). The
-following are in Tau Ceti (by the Tau Ceti contributors), in the folder `TauCeti/NumberTheory/NumberField`: the roots of unity of a field with a real place, the elements of $K$ with given signs at the real places, and the signatures of the quadratic fields and of the two cubic fields in {prf:ref}`ex-infinite-places`.
+following are in Tau Ceti (by the Tau Ceti contributors), in the folder `TauCeti/NumberTheory/NumberField`: the trace as a sum over the infinite places, the roots of unity of a field with a real place, the elements of $K$ with given signs at the real places, and the signatures of the quadratic fields and of the two cubic fields in {prf:ref}`ex-infinite-places`.

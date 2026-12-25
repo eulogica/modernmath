@@ -1222,10 +1222,10 @@ prop:trace-norm-rules:
   - decl: [Algebra.trace, Algebra.norm, Algebra.trace_algebraMap, Algebra.norm_algebraMap, Algebra.norm_eq_zero_iff, Algebra.trace_eq_of_algEquiv, Algebra.norm_eq_of_algEquiv]
     match: general
     note: >-
-      For algebras that are free (for the third part also finite, over
-      domains) over a commutative ring. The trace is a linear map and the norm
-      is a homomorphism of monoids by definition, which is part (1). The
-      formula for N(ax) in part (2) follows from the multiplicativity and
+      For algebras S that are free over a commutative ring R (for the third
+      part also finite, with R and S domains). The trace is a linear map and
+      the norm is a homomorphism of monoids by definition, which is part (1).
+      The formula for N(ax) in part (2) follows from the multiplicativity and
       norm_algebraMap.
     checked: 2026-12-25
 
@@ -1235,7 +1235,16 @@ thm:trace-norm-minimal-polynomial:
     note: >-
       The formulas for the trace and the norm. For the characteristic
       polynomial, charpoly_leftMulMatrix is the case L = K(x); the formula χ =
-      g^d for d > 1 was not found in Mathlib at this commit.
+      g^d for d > 1 was not found in Mathlib at this commit, but it is in Tau
+      Ceti.
+    checked: 2026-12-25
+  - decl: TauCeti.charpoly_lsmul_eq_minpoly_pow
+    source: tauceti
+    match: partial
+    note: >-
+      The formula χ = g^d, in the form for a vector space V over a field F =
+      K(x); the case V = L is that of the page. Together with the declarations
+      of Mathlib this is the whole statement.
     checked: 2026-12-25
 
 thm:trace-norm-tower:
@@ -1250,20 +1259,24 @@ thm:trace-norm-embeddings:
   - decl: [trace_eq_sum_embeddings, Algebra.norm_eq_prod_embeddings, Algebra.trace_eq_zero_of_not_isSeparable, trace_eq_sum_automorphisms, Algebra.norm_eq_prod_automorphisms, AlgHom.card]
     match: partial
     note: >-
-      Parts (2) to (4). The characteristic polynomial and the formula for the
+      Parts (2) to (4). The characteristic polynomial, and the formula for the
       norm in an inseparable extension, with the exponent q, were not found in
-      Mathlib at this commit.
+      Mathlib at this commit. That the characteristic polynomial is a power of
+      the minimal polynomial is in Tau Ceti, see the link of the theorem on
+      the trace and the norm from the minimal polynomial.
     checked: 2026-12-25
 
 prop:trace-norm-integral:
-  - decl: [Algebra.isIntegral_trace, Algebra.isIntegral_norm, Algebra.intNorm, Algebra.dvd_algebraMap_intNorm_self]
+  - decl: [Algebra.isIntegral_trace, Algebra.isIntegral_norm, Algebra.intNorm, Algebra.algebraMap_intNorm, Algebra.dvd_algebraMap_intNorm_self]
     match: partial
     note: >-
-      The statements on the trace and the norm in part (1), and part (2) with
-      the norm as a map from B to A (intNorm). The characteristic polynomial
-      and part (3) for a general domain A were not found in Mathlib at this
-      commit; for rings of integers of number fields part (3) is
-      NumberField.isUnit_iff_norm.
+      The statements on the trace and the norm in part (1), and part (2) in
+      the case that B is a finite A-module, with the norm as a map from B to A
+      (intNorm). In this case part (3) follows, because intNorm is
+      multiplicative. The characteristic polynomial, and parts (2) and (3)
+      without the assumption that B is finite over A, were not found in
+      Mathlib at this commit. For rings of integers of number fields part (3)
+      is NumberField.isUnit_iff_norm.
     checked: 2026-12-25
 
 def:trace-form-discriminant:
@@ -1279,8 +1292,11 @@ prop:discriminant-rules:
     match: general
     note: >-
       Parts (1) to (3) are for algebras over a commutative ring (a domain in
-      part (2)). Part (4) says that the discriminant is integral over A, so it
-      is in A if A is integrally closed.
+      part (2)). The rule for a different order of the elements is stated for
+      bases in discr_reindex; for other families it is the case of a
+      permutation matrix in the first theorem. Part (4) says that the
+      discriminant is integral over A, so it is in A if A is integrally
+      closed.
     checked: 2026-12-25
 
 thm:discriminant-embeddings:
@@ -1293,13 +1309,14 @@ thm:discriminant-embeddings:
     checked: 2026-12-25
 
 thm:trace-form-separable:
-  - decl: [traceForm_nondegenerate_tfae, Algebra.trace_surjective, Algebra.discr_not_zero_of_basis]
-    match: partial
+  - decl: [traceForm_nondegenerate_tfae, Algebra.trace_surjective, LinearMap.BilinForm.nondegenerate_iff_det_ne_zero, Algebra.traceMatrix_of_basis, Algebra.discr_zero_of_not_linearIndependent]
+    match: same
     note: >-
-      The first theorem is the equivalence of (1), (2), and (4). The other two
-      say that (1) implies (3) and (5). The implication from (6) to (2) was
-      not found as a statement in Mathlib at this commit; it holds because the
-      matrix of traces is zero if the trace is zero.
+      The first theorem is the equivalence of (1), (2), and (4), and the
+      second one says that (1) implies (3). By the next two theorems the trace
+      form is nondegenerate if and only if the discriminant of a given basis
+      is not 0, which is the equivalence of (4) and (5). By the last one the n
+      elements in (6) are linearly independent, so they are a basis.
     checked: 2026-12-25
 
 prop:trace-dual-basis:
@@ -1312,14 +1329,24 @@ prop:trace-dual-basis:
     checked: 2026-12-25
 
 prop:discriminant-integral-closure:
-  - decl: [Algebra.discr_mul_isIntegral_mem_adjoin, traceForm_dualSubmodule_adjoin]
+  - decl: [Algebra.discr_mul_isIntegral_mem_adjoin, Algebra.discr_isIntegral, Algebra.discr_not_zero_of_basis, traceForm_dualSubmodule_adjoin]
     match: partial
     note: >-
-      Part (1) for the basis of the powers of an integral generator. The
-      second theorem says that the dual module of A[θ] for the trace form is
-      A[θ] divided by f'(θ); part (2) follows, because the dual module
+      Part (1) for the basis of the powers of an integral generator; by the
+      second and the third theorem its discriminant D is integral over A and
+      not 0. The last theorem says that the dual module of A[θ] for the trace
+      form is A[θ] divided by f'(θ); part (2) follows, because the dual module
       contains B. Part (1) for other bases was not found in Mathlib at this
       commit.
+    checked: 2026-12-25
+
+ex:trace-norm-discriminant:
+  - decl: [Algebra.trace_quadraticAlgebra_apply, Algebra.norm_quadraticAlgebra_apply, Algebra.discr_quadraticAlgebra]
+    match: partial
+    note: >-
+      The formulas for the trace, the norm, and the discriminant in (1), for
+      the algebra R[ω] with ω² = a + bω over a commutative ring R; the case a
+      = d and b = 0 is that of the page. The link does not cover (2) and (3).
     checked: 2026-12-25
 
 def:number-field:
@@ -1331,58 +1358,68 @@ def:number-field:
     checked: 2026-12-25
 
 prop:ring-of-integers:
-  - decl: [NumberField.RingOfIntegers, IsIntegrallyClosed.isIntegral_iff, Algebra.IsAlgebraic.exists_integral_multiples, IsIntegralClosure.isFractionRing_of_finite_extension, minpoly.isIntegrallyClosed_eq_field_fractions', IsIntegralClosure.isDedekindDomain]
+  - decl: [NumberField.RingOfIntegers, IsIntegrallyClosed.isIntegral_iff, Algebra.IsAlgebraic.exists_integral_multiples, FiniteDimensional.exists_is_basis_integral, IsIntegralClosure.isFractionRing_of_finite_extension, minpoly.isIntegrallyClosed_eq_field_fractions', IsIntegralClosure.isDedekindDomain]
     match: general
     note: >-
       The theorems are for the integral closure of an integrally closed domain
       or, in part (4), of a Dedekind domain in a finite separable extension.
-      The basis in part (2) comes from exists_integral_multiples. In part (3)
+      The basis in part (2) is that of exists_is_basis_integral. In part (3)
       the theorem is the implication from integral elements to integral
       coefficients, and the other one holds by definition.
     checked: 2026-12-25
 
 lem:subgroups-free-abelian-group:
-  - decl: [Submodule.nonempty_basis_of_pid, Submodule.smithNormalForm, Submodule.finiteQuotient_iff, Submodule.natAbs_det_basis_change, AddSubgroup.index_eq_natAbs_det]
+  - decl: [Submodule.nonempty_basis_of_pid, Submodule.smithNormalForm, Submodule.finiteQuotient_iff, Submodule.natAbs_det_basis_change, AddSubgroup.index_eq_natAbs_det, Matrix.linearIndependent_cols_of_det_ne_zero]
     match: partial
     note: >-
       Parts (1) and (2), and the formula for the index in part (3) if x₁, …,
       xₙ is a basis of the subgroup. The bound for the number of elements of a
-      basis is contained in the Smith normal form. The case det A = 0 in part
-      (3) was not found as a statement in Mathlib at this commit.
+      basis is contained in the Smith normal form. If det A ≠ 0, then the
+      columns of A are linearly independent by the last theorem, so x₁, …, xₙ
+      is a basis. The case det A = 0 was not found as a statement in Mathlib
+      at this commit; it follows from finiteQuotient_iff, because the subgroup
+      then has a smaller rank.
     checked: 2026-12-25
 
 thm:integral-bases:
-  - decl: [NumberField.RingOfIntegers.basis, NumberField.integralBasis, NumberField.RingOfIntegers.rank, NumberField.basisOfFractionalIdeal, NumberField.mem_span_basisOfFractionalIdeal, NumberField.fractionalIdeal_rank, Ideal.finiteQuotientOfFreeOfNeBot]
+  - decl: [NumberField.RingOfIntegers.basis, NumberField.integralBasis, NumberField.RingOfIntegers.rank, NumberField.basisOfFractionalIdeal, NumberField.mem_span_basisOfFractionalIdeal, NumberField.fractionalIdeal_rank, Ideal.finiteQuotientOfFreeOfNeBot, Submodule.finiteQuotientOfFreeOfRankEq]
     match: partial
     note: >-
       Part (1), and part (2) for the quotient of the ring of integers by a
-      nonzero ideal. The finiteness of the quotient of two fractional ideals
-      was not found in Mathlib at this commit.
+      nonzero ideal. For two fractional ideals part (2) was not found as a
+      statement in Mathlib at this commit; it follows from
+      fractionalIdeal_rank and the last theorem, which is for subgroups of the
+      same rank.
     checked: 2026-12-25
 
 def:discriminant-number-field:
-  - decl: [NumberField.discr, NumberField.discr_eq_discr]
+  - decl: [NumberField.discr, NumberField.discr_eq_discr, Submodule.IsFullLattice, Submodule.IsFullLattice.span_range_basis, Module.Basis.extendOfIsFullLattice]
     match: definition
     note: >-
-      The discriminant of K, which does not depend on the integral basis. Full
-      modules and their discriminants have no name in Mathlib; Algebra.discr
-      is defined for families of elements.
+      The discriminant of K, which does not depend on the integral basis. A
+      full module is a ℤ-submodule M of K with IsFullLattice ℚ M; the last two
+      declarations relate these submodules to the bases of K over ℚ. The
+      discriminant of a full module has no name in Mathlib; Algebra.discr is
+      defined for families of elements.
     checked: 2026-12-25
 
 prop:discriminant-index:
-  - decl: [NumberField.discr_ne_zero, NumberField.discr_eq_discr_of_ringEquiv]
+  - decl: [NumberField.discr_ne_zero, NumberField.discr_eq_discr_of_ringEquiv, AddSubgroup.relIndex_eq_abs_det, Algebra.discr_of_matrix_vecMul]
     match: partial
     note: >-
-      The first sentence of part (2), and part (4). The relation to the index
-      was not found in Mathlib at this commit.
+      The first sentence of part (2), and part (4). The last two theorems give
+      part (1): the index is the absolute value of the determinant of the
+      change of bases, and the discriminant is multiplied by the square of
+      this determinant. The formula itself was not found as a statement in
+      Mathlib at this commit.
     checked: 2026-12-25
   - decl: [Submodule.discr_eq_cardQuot_sq_mul_discr, TauCeti.NumberField.IntegralPrimitiveElement.discr_minpoly_eq_index_sq_mul_discr, TauCeti.NumberField.IntegralPrimitiveElement.index_eq_one_of_squarefree_discr]
     source: tauceti
     match: partial
     note: >-
-      The formula in part (2) and part (3). The formula in part (1) for two
-      full modules, which need not be contained in the ring of integers, was
-      not found in Tau Ceti at this commit.
+      The formula in part (2), and part (3). The formula in part (1) for two
+      full modules was not found as a statement in Tau Ceti at this commit; it
+      follows from the declarations of Mathlib in the other link.
     checked: 2026-12-25
 
 thm:discriminant-modulo-four:
@@ -1397,23 +1434,29 @@ thm:discriminant-modulo-four:
     checked: 2026-12-25
 
 thm:quadratic-fields:
-  - decl: [QuadraticAlgebra.Rat.exists_squarefree_algEquiv, QuadraticAlgebra.Rat.nonempty_algEquiv_iff, QuadraticAlgebra.Int.isIntegralClosure_iff, Int.IsFundamentalDiscr]
+  - decl: [QuadraticAlgebra.Rat.exists_squarefree_algEquiv, QuadraticAlgebra.Rat.nonempty_algEquiv_iff, QuadraticAlgebra.Int.isIntegralClosure_iff, Int.IsFundamentalDiscr, Algebra.discr_quadraticAlgebra]
     match: partial
     note: >-
       Quadratic fields are treated as the algebras ℚ[ω] with ω² = a + bω. The
       first two theorems are the classification in part (1). The third one
       says that ℤ[ω] is the ring of integers if and only if b² + 4a is a
       fundamental discriminant. This is the condition in part (4), except that
-      1 is also a fundamental discriminant in Mathlib. The discriminant of the
-      number field was not computed there.
+      1 is also a fundamental discriminant in Mathlib. By the last theorem b²
+      + 4a is the discriminant of the basis 1, ω. A theorem on
+      NumberField.discr of these fields was not found in Mathlib at this
+      commit.
     checked: 2026-12-25
-  - decl: [NumberField.existsUnique_squarefree_algEquiv, NumberField.isTotallyComplex_iff_neg_of_minpoly_eq_X_sq_sub_C, NumberField.adjoin_halfGen_eq_top_of_mod_four_eq_one, NumberField.adjoin_gen_eq_top_of_mod_four_ne_one, NumberField.discr_eq_of_squarefree_of_mod_four_eq_one, NumberField.discr_eq_four_mul_of_mod_four_ne_one]
+  - decl: [NumberField.existsUnique_squarefree_algEquiv, NumberField.isTotallyComplex_iff_neg_of_minpoly_eq_X_sq_sub_C, NumberField.adjoin_halfGen_eq_top_of_mod_four_eq_one, NumberField.adjoin_gen_eq_top_of_mod_four_ne_one, NumberField.discr_eq_of_squarefree_of_mod_four_eq_one, NumberField.discr_eq_four_mul_of_mod_four_ne_one, TauCeti.Multiquadratic.nonempty_algEquiv_quadraticAlgebra_discr, TauCeti.QuadraticOrder.basis, TauCeti.QuadraticOrder.toSubalgebra_eq_integralClosure_iff, TauCeti.Multiquadratic.isFundamentalDiscr_discr, QuadraticAlgebra.discr_eq_iff_isFundamentalDiscr, Int.IsFundamentalDiscr.not_isSquare_rat]
     source: tauceti
     match: partial
     note: >-
       Parts (1) and (2), for a number field K that is generated by an element
-      θ with the minimal polynomial X² - m. Part (3) with the basis 1, (d +
-      √d)/2, and part (4), were not found in this form.
+      θ with the minimal polynomial X² - m. For part (3) the declarations say
+      that K is isomorphic to ℚ(√d) for its discriminant d, and that 1, (d +
+      √d)/2 is a basis of the ring of integers of ℚ(√d), because d is a
+      fundamental discriminant; the basis of K itself is not stated. The last
+      three theorems give part (4), with the notion of a fundamental
+      discriminant, where 1 is allowed.
     checked: 2026-12-25
 
 ex:rings-of-integers:
@@ -1460,11 +1503,23 @@ def:infinite-places:
     checked: 2026-12-25
 
 prop:infinite-places-norm:
-  - decl: NumberField.InfinitePlace.prod_eq_abs_norm
+  - decl: [NumberField.InfinitePlace.prod_eq_abs_norm, Algebra.coe_norm_int, Algebra.norm_ne_zero_iff]
     match: partial
     note: >-
-      The formula for the norm in part (1). The formula for the trace and the
-      sign of the norm in part (3) were not found in Mathlib at this commit.
+      The formula for the norm in part (1). Part (2) follows from the other
+      two theorems: the norm of an algebraic integer is an integer, and it is
+      not 0 if x ≠ 0. The formula for the trace and the sign of the norm in
+      part (3) were not found in Mathlib at this commit.
+    checked: 2026-12-25
+  - decl: [TauCeti.NumberField.InfinitePlace.sum_mult_mul_re_embedding_eq_trace, TauCeti.NumberField.InfinitePlace.prod_embedding_of_isReal_eq_norm, NumberField.norm_pos_of_isTotallyPositive]
+    source: tauceti
+    match: partial
+    note: >-
+      The formula for the trace in part (1). The second theorem is the formula
+      for the norm with its sign if K is totally real. The third one contains
+      the last sentence of part (3), because every element of a totally
+      complex field is totally positive. The sign (-1)^m for all fields was
+      not found in Tau Ceti at this commit.
     checked: 2026-12-25
 
 thm:integers-bounded-conjugates:
@@ -1508,42 +1563,49 @@ thm:canonical-embedding-covolume:
     match: partial
     note: >-
       Part (2) for fractional ideals, and part (3). The formula in part (1),
-      and part (2) for other full modules, were not found in Mathlib at this
-      commit.
+      and part (2) for other full modules, were not found as statements in
+      Mathlib at this commit. Part (2) can be derived from
+      ZLattice.covolume_eq_det_mul_measureReal, which compares a lattice with
+      the basis latticeBasis, and from Algebra.discr_of_matrix_vecMul.
     checked: 2026-12-25
 
 cor:canonical-embedding-density:
-  - decl: NumberField.InfinitePlace.denseRange_algebraMap_pi
+  - decl: [NumberField.InfinitePlace.denseRange_algebraMap_pi, NumberField.InfiniteAdeleRing.denseRange_algebraMap, NumberField.InfiniteAdeleRing.mixedEmbedding_eq_algebraMap_comp]
     match: partial
     note: >-
-      The density of K in the product of copies of K with the topologies of
-      the infinite places. The step from K to its completions ℝ and ℂ in part
-      (1) is not contained in it.
+      Part (1) for the product of the completions of K at the infinite places.
+      The last theorem says that j is the map into this product, followed by
+      its ring isomorphism with K_ℝ. That this isomorphism is a homeomorphism
+      is in Tau Ceti.
     checked: 2026-12-25
-  - decl: NumberField.fieldUnitSignature_surjective
+  - decl: [NumberField.InfiniteAdeleRing.homeomorphMixedSpace, NumberField.InfiniteAdeleRing.coe_homeomorphMixedSpace, NumberField.fieldUnitSignature_surjective]
     source: tauceti
     match: partial
     note: >-
-      Part (2) with x in K instead of the ring of integers. This is enough,
-      because x can be multiplied by the square of an integer.
+      The first two declarations complete part (1). The last one is part (2)
+      with x in K instead of the ring of integers. This is enough, because x
+      can be multiplied by the square of an integer. Together with the
+      declarations of Mathlib this is the whole statement.
     checked: 2026-12-25
 
 ex:infinite-places:
-  - decl: [NumberField.isTotallyReal_of_minpoly_eq_X_sq_sub_C_of_nonneg, NumberField.isTotallyComplex_of_minpoly_eq_X_sq_sub_C_of_neg, TauCeti.NumberField.Cubic23.nrRealPlaces_eq_one, TauCeti.NumberField.Cubic23.nrComplexPlaces_eq_one, TauCeti.NumberField.dedekindCubic_nrRealPlaces_eq_one, TauCeti.NumberField.dedekindCubic_nrComplexPlaces_eq_one]
+  - decl: [NumberField.isTotallyReal_of_minpoly_eq_X_sq_sub_C_of_nonneg, NumberField.isTotallyComplex_of_minpoly_eq_X_sq_sub_C_of_neg, NumberField.InfinitePlace.nrComplexPlaces_eq_zero_of_zero_lt_discr, NumberField.InfinitePlace.nrComplexPlaces_eq_one_of_discr_lt_zero, TauCeti.NumberField.Cubic23.nrRealPlaces_eq_one, TauCeti.NumberField.Cubic23.nrComplexPlaces_eq_one, TauCeti.NumberField.dedekindCubic_nrRealPlaces_eq_one, TauCeti.NumberField.dedekindCubic_nrComplexPlaces_eq_one]
     source: tauceti
     match: partial
     note: >-
-      The signatures of the quadratic fields in (1) and of the two cubic
-      fields in (3). The examples (2) and (4) were not found in Tau Ceti at
-      this commit.
+      The signatures of the quadratic fields in (1), and (3), where the sign
+      of the discriminant decides the signature of a cubic field. The examples
+      (2) and (4) were not found in Tau Ceti at this commit.
     checked: 2026-12-25
 
 def:ideal-norm:
   - decl: [Ideal.absNorm, Ideal.absNorm_eq_natCard, Ideal.absNorm_eq_one_iff]
     match: definition
     note: >-
-      Defined for Dedekind domains whose quotients by nonzero ideals are
-      finite. The norm of the zero ideal is 0.
+      Defined for every Dedekind domain S as the number of elements of S/I if
+      I ≠ 0, with the value 0 if this number is infinite, and as 0 for the
+      zero ideal. The second theorem is for infinite S, which includes the
+      rings of integers of number fields.
     checked: 2026-12-25
 
 thm:ideal-norm-multiplicative:
@@ -1556,24 +1618,31 @@ thm:ideal-norm-multiplicative:
     checked: 2026-12-25
 
 prop:ideal-norm-rules:
-  - decl: [FractionalIdeal.absNorm_span_singleton, NumberField.mixedEmbedding.covolume_idealLattice, Ideal.absNorm_mem, FractionalIdeal.abs_det_basis_change]
+  - decl: [FractionalIdeal.absNorm_span_singleton, NumberField.mixedEmbedding.covolume_idealLattice, Ideal.absNorm_mem, FractionalIdeal.abs_det_basis_change, Algebra.discr_of_matrix_vecMul]
     match: partial
     note: >-
-      Parts (1) and (4), and the covolume in part (3). The last theorem is the
-      relation between the norm and the determinant of a change of bases, from
-      which part (2) and the discriminant in part (3) follow. These two were
-      not found as statements in Mathlib at this commit.
+      Parts (1) and (4), and the covolume in part (3). The discriminant in
+      part (3) follows from the last two theorems, on the norm as the
+      determinant of a change of bases and on the discriminant after a change
+      of bases. It was not found as a statement in Mathlib at this commit.
+      Part (2) is in Tau Ceti.
+    checked: 2026-12-25
+  - decl: NumberField.relIndex_fractionalIdeal_eq_absNorm_div_absNorm
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2).
     checked: 2026-12-25
 
 prop:prime-ideal-norms:
-  - decl: [Ideal.exists_prime_and_absNorm_eq_pow, Ideal.pow_inertiaDeg, Ideal.sum_ramification_inertia_eq_finrank, Ring.HasFiniteQuotients.finite_absNorm_le, Ideal.isPrime_of_irreducible_absNorm]
+  - decl: [Ideal.exists_prime_and_absNorm_eq_pow, Ideal.pow_inertiaDeg, Ideal.map_algebraMap_eq_finsetProd_pow, Ideal.sum_ramification_inertia_eq_finrank, Ring.HasFiniteQuotients.finite_absNorm_le, Ideal.isPrime_of_irreducible_absNorm]
     match: partial
     note: >-
       The numbers eᵢ and fᵢ are the ramification indices and the inertia
       degrees over ℤ. The declarations contain the norm of a prime ideal in
-      part (1), the sum in part (2), and parts (3) and (4). That there is only
-      one prime number p in part (1), and the bound f ≤ n, are consequences
-      that are not stated there.
+      part (1), the factorisation and the sum in part (2), and parts (3) and
+      (4). That there is only one prime number p in part (1), and the bound f
+      ≤ n, which follows from the sum, are not stated there.
     checked: 2026-12-25
 
 lem:volume-trace-body:
@@ -1616,6 +1685,13 @@ thm:discriminant-lower-bound:
       (4/9)(3π/4)^n, which is equal to π²/4 for n = 2 and smaller than π^n/4
       for n ≥ 3.
     checked: 2026-12-25
+  - decl: [TauCeti.NumberField.minkowskiDiscrBound, TauCeti.NumberField.minkowskiDiscrBound_le_abs_discr]
+    source: tauceti
+    match: partial
+    note: >-
+      The bound (π/4)^n (n^n/n!)² ≤ |d_K|. It implies part (2), because n^n/n!
+      ≥ 2^(n-1); part (2) itself was not found in Tau Ceti at this commit.
+    checked: 2026-12-25
 
 thm:finitely-many-fields:
   - decl: NumberField.finite_of_discr_bdd
@@ -1626,13 +1702,16 @@ thm:finitely-many-fields:
     checked: 2026-12-25
 
 ex:class-numbers:
-  - decl: [TauCeti.NumberField.isPrincipalIdealRing_of_finrank_eq_two_of_natAbs_discr_le_nine, TauCeti.NumberField.isPrincipalIdealRing_of_finrank_eq_two_of_nrComplexPlaces_eq_zero_of_natAbs_discr_le_fifteen, TauCeti.NumberField.SqrtNegFive.classNumber_eq_two]
+  - decl: [TauCeti.NumberField.isPrincipalIdealRing_of_finrank_eq_two_of_natAbs_discr_le_nine, TauCeti.NumberField.isPrincipalIdealRing_of_finrank_eq_two_of_nrComplexPlaces_eq_zero_of_natAbs_discr_le_fifteen, TauCeti.NumberField.classNumber_eq_one_of_mem_heegnerDiscriminants, TauCeti.NumberField.SqrtNegFive.classNumber_eq_two]
     source: tauceti
     match: partial
     note: >-
-      The quadratic fields with |d_K| ≤ 9 or 0 < d_K ≤ 15 in (1), and ℚ(√-5)
-      in (2). The other class numbers of the example were not found in Tau
-      Ceti at this commit.
+      The quadratic fields with |d_K| ≤ 9, with 0 < d_K ≤ 15, and with d_K =
+      -11 in (1), and ℚ(√-5) in (2). The class numbers for d_K = 17, for d_K =
+      -23, and for the field of degree 5 were not found as statements in Tau
+      Ceti at this commit. It has a theorem that the class number of an
+      imaginary quadratic field is the number of the primitive reduced forms
+      of its discriminant.
     checked: 2026-12-25
 
 prop:units-norm:
@@ -1678,13 +1757,15 @@ thm:dirichlet-unit-theorem:
     checked: 2026-12-25
 
 cor:unit-rank:
-  - decl: [NumberField.Units.rank_eq_zero_iff_card_infinitePlace_eq_one, NumberField.Units.rank_eq_zero_of_finrank_eq_one, NumberField.Units.rank_eq_zero_of_isTotallyComplex_of_finrank_eq_two, NumberField.Units.rank_eq_one_of_finrank_eq_two_of_isReal]
+  - decl: [NumberField.Units.rank_add_one_eq_nrRealPlaces_add_nrComplexPlaces, NumberField.Units.rank_add_nrComplexPlaces_add_one, NumberField.Units.rank_eq_zero_iff_card_infinitePlace_eq_one, NumberField.Units.rank_eq_zero_of_finrank_eq_one, NumberField.Units.rank_eq_zero_of_isTotallyComplex_of_finrank_eq_two, NumberField.Units.rank_eq_one_of_finrank_eq_two_of_isReal]
     source: tauceti
     match: partial
     note: >-
-      The rank of the units of ℚ and of quadratic fields. The converse
-      statements and the fields of degree 3 and 4 were not found in this form
-      in Tau Ceti at this commit.
+      The first two theorems say that the rank is r₁ + r₂ - 1 and n - r₂ - 1.
+      Both parts follow by listing the signatures with the rank 0 and the rank
+      1. The other theorems are the cases of ℚ and of quadratic fields. The
+      two equivalences were not found as statements in Tau Ceti at this
+      commit.
     checked: 2026-12-25
 
 def:regulator:
@@ -1704,14 +1785,15 @@ prop:regulator-index:
     checked: 2026-12-25
 
 thm:units-quadratic-fields:
-  - decl: [TauCeti.NumberField.Units.card_units_of_isTotallyComplex_of_discr, TauCeti.NumberField.Units.torsion_eq_top_of_isTotallyComplex, TauCeti.NumberField.Units.torsionOrder_eq_two_of_isReal, NumberField.Units.rank_eq_one_of_finrank_eq_two_of_isReal, NumberField.Units.exists_closure_sup_torsion_eq_top_of_rank_eq_one]
+  - decl: [TauCeti.NumberField.Units.card_units_of_isTotallyComplex_of_discr, TauCeti.NumberField.Units.torsion_eq_top_of_isTotallyComplex, TauCeti.NumberField.Units.torsionOrder_eq_two_of_isReal, NumberField.Units.rank_eq_one_of_finrank_eq_two_of_isReal, NumberField.Units.exists_closure_sup_torsion_eq_top_of_rank_eq_one, TauCeti.NumberField.Units.generates_mod_torsion_iff_no_unit_between_real, TauCeti.NumberField.Units.regulator_eq_mult_log_of_rank_eq_one]
     source: tauceti
     match: partial
     note: >-
-      Part (1), and in part (2) that the group is generated by the roots of
-      unity 1, -1 and one unit. The description of the units by the equation
-      a² - db² = ±4, the choice of the fundamental unit, and part (3) were not
-      found in Tau Ceti at this commit.
+      Parts (1) and (2). In part (2) a unit ε > 1 generates the group together
+      with the roots of unity 1, -1 if and only if there is no unit between 1
+      and ε, and then the regulator is log ε. The description of the units by
+      the equation a² - db² = ±4, and part (3), were not found in Tau Ceti at
+      this commit.
     checked: 2026-12-25
 
 cor:pell-equation:

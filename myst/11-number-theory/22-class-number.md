@@ -1,7 +1,7 @@
 (sec-class-number-number-field)=
 # The class number of a number field
 
-The class number of a number field $K$ is the order of the ideal class group of its ring of integers. This group is finite. For example, the class number of $\mathbb{Q}(i)$ is $1$, and the class number of $\mathbb{Q}(\sqrt{-5})$ is $2$, since $\mathbb{Z}[\sqrt{-5}\,]$ is not a principal ideal domain. The class number is $1$ if and only if every ideal of
+The class number of a number field $K$ is the order of the ideal class group of its ring of integers. This group is finite. For example, the class number of $\mathbb{Q}(i)$ is $1$, and the class number of $\mathbb{Q}(\sqrt{-5})$ is $2$. So $\mathbb{Z}[\sqrt{-5}\,]$ is not a principal ideal domain. The class number is $1$ if and only if every ideal of
 the ring of integers is principal. The proof of the finiteness finds in every class an ideal whose norm, that is, the number of the residue classes modulo the ideal, is at most a number that depends only on the degree, the discriminant, and the number of the complex places of $K$.
 
 This page contains
@@ -233,32 +233,50 @@ The polynomial $t^5-t+1$ has the value $1$ at every element of $\mathbb{F}_2$ an
 
 % history
 
-In the *Geometrie der Zahlen* of 1896 Minkowski proves that the discriminant of a number field of
-degree $n\geq2$ is never $1$ or $-1$ (Section 41, p. 130 of {cite}`Minkowski1896`). He gets the
-lower bound in {prf:ref}`thm-discriminant-lower-bound`(1), and he concludes that a given number is
-the discriminant of fields of only finitely many degrees (Section 42, pp. 133–135 of
-{cite}`Minkowski1896`). Neukirch calls {prf:ref}`thm-finitely-many-fields` Hermite's theorem
-(Chapter III, Theorem 2.16, p. 206 of {cite}`Neukirch1999`). Lang gives this name to a similar
-theorem on the number fields of bounded degree that are unramified outside a given finite set of
-prime numbers (Chapter V, Section 4, Corollary, p. 122 of {cite}`Lang1994`).
+In a notice of 1871 on the second edition of Dirichlet's lectures on number theory, to which he
+had added his theory of ideals, Dedekind defines the norm of an ideal as the number of the residue
+classes and writes that it is multiplicative (p. 403 of the reprint of {cite}`Dedekind1871`), and
+that the ideals of a number field form finitely many classes (p. 406 of the reprint of
+{cite}`Dedekind1871`). The proofs are in his eleventh supplement to the fourth edition of the
+lectures (Supplement XI, Section 180, p. 564, and Section 181, p. 575 of {cite}`Dirichlet1894`).
+His proof of the finiteness does not use volumes. It finds an element of small norm in an ideal by
+comparing the number of the residue classes with the number of the linear combinations of an
+integral basis with small coefficients. Marcus gives a proof of this kind too (Chapter 5, Theorem
+35, pp. 91–92 of {cite}`Marcus2018`). For the bound Dedekind refers in a footnote to Minkowski.
+This page does not trace the bound of {prf:ref}`thm-minkowski-bound` for the ideals in a class to
+its first proof.
+
+In 1891 Minkowski proved, in a letter to Hermite, that the discriminant of a number field of
+degree $n\geq2$ is never $1$ or $-1$. He gave the lower bound in
+{prf:ref}`thm-discriminant-lower-bound`(1), and he concluded that a given number is the
+discriminant of fields of only finitely many degrees (p. 262 of the reprint of
+{cite}`Minkowski1891`). These theorems are also in his *Geometrie der Zahlen* of 1896 (Section 41,
+pp. 130–133, and Section 42, pp. 133–135 of {cite}`Minkowski1896`).
+
+Neukirch calls {prf:ref}`thm-finitely-many-fields` Hermite's theorem (Chapter III, Theorem 2.16,
+p. 206 of {cite}`Neukirch1999`). In 1854 Hermite proved that the roots of all equations with
+integral coefficients, a given degree, and a given discriminant can be reduced to finitely many
+irrational numbers (p. 225 of the reprint of {cite}`Hermite1854`). In 1857 he proved the same for
+equations whose coefficients are Gaussian integers (pp. 415 and 428 of the reprint of
+{cite}`Hermite1857`). These theorems are about the discriminant of an equation and not about the
+discriminant of a field. This page does not trace {prf:ref}`thm-finitely-many-fields` to its first
+proof. Lang gives the name of Hermite to a similar theorem on the number fields of bounded degree
+that are unramified outside a given finite set of prime numbers (Chapter V, Section 4, Corollary,
+p. 122 of {cite}`Lang1994`).
 
 The proof of {prf:ref}`thm-minkowski-bound` is that of the books of Marcus and Lang (Chapter 5,
 Theorem 37, pp. 95–99 of {cite}`Marcus2018`; Chapter V, Sections 3 and 4, pp. 116–119 of
-{cite}`Lang1994`). Marcus also gives a proof of the finiteness of the class number that does not
-use volumes: it finds an element of small norm in an ideal by comparing the number of the residue
-classes with the number of the linear combinations of an integral basis with small coefficients
-(Chapter 5, Theorem 35, pp. 91–92 of {cite}`Marcus2018`). The field of degree $5$ in
-{prf:ref}`ex-class-numbers`(4) is an example of Artin in the account of Lang (Chapter V, Section
-4, p. 121 of {cite}`Lang1994`). Neukirch lists the nine squarefree numbers $d<0$ for which
-$\mathbb{Q}(\sqrt d)$ has the class number $1$, namely $-1$, $-2$, $-3$, $-7$, $-11$, $-19$,
-$-43$, $-67$, and $-163$ (Chapter I, Section 6, p. 37 of {cite}`Neukirch1999`). The volumes in
-{prf:ref}`lem-volume-trace-body` are computed with the theorem on repeated integrals and the polar
-coordinates in the book of Cohn (Proposition 5.2.1, p. 147, and Example 6.1.10, p. 162 of
-{cite}`Cohn2013`).
+{cite}`Lang1994`). The field of degree $5$ in {prf:ref}`ex-class-numbers`(4) is an example of
+Artin in the account of Lang (Chapter V, Section 4, p. 121 of {cite}`Lang1994`). Neukirch lists
+the nine squarefree numbers $d<0$ for which $\mathbb{Q}(\sqrt d)$ has the class number $1$, namely
+$-1$, $-2$, $-3$, $-7$, $-11$, $-19$, $-43$, $-67$, and $-163$ (Chapter I, Section 6, p. 37 of
+{cite}`Neukirch1999`). The volumes in {prf:ref}`lem-volume-trace-body` are computed with the
+theorem on repeated integrals and the polar coordinates in the book of Cohn (Proposition 5.2.1, p.
+147, and Example 6.1.10, p. 162 of {cite}`Cohn2013`).
 
 % formalisation-note
 
 The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib the norm of an ideal is in `Mathlib/RingTheory/Ideal/Norm/AbsNorm.lean` (by Anne Baanen and Alex J. Best). It is defined for all ideals of a Dedekind domain, with the value $0$ if the quotient is infinite, and it is extended to fractional
 ideals in `Mathlib/RingTheory/FractionalIdeal/Norm.lean` (by Xavier Roblot). The class number is in `Mathlib/NumberTheory/NumberField/ClassNumber.lean` (by Anne Baanen, Riccardo Brasca, and Xavier Roblot). There its finiteness is proved by the more general method of
 `Mathlib/NumberTheory/ClassNumber/Finite.lean` (by Anne Baanen), which also applies to extensions of the field of rational functions over a finite field. The convex bodies and their volumes are in `Mathlib/NumberTheory/NumberField/CanonicalEmbedding/ConvexBody.lean`, and the bounds for the discriminant are
-in `Mathlib/NumberTheory/NumberField/Discriminant/Basic.lean` (both by Xavier Roblot). Part (2) of {prf:ref}`thm-class-number-finite` and some of the class numbers in {prf:ref}`ex-class-numbers` are in Tau Ceti (by the Tau Ceti contributors), in the folder `TauCeti/NumberTheory/NumberField`.
+in `Mathlib/NumberTheory/NumberField/Discriminant/Basic.lean` (both by Xavier Roblot). Part (2) of {prf:ref}`thm-class-number-finite` and some of the class numbers in {prf:ref}`ex-class-numbers` are in Tau Ceti (by the Tau Ceti contributors), in the folders `NumberField` and `ClassNumberOne` of `TauCeti/NumberTheory`.
