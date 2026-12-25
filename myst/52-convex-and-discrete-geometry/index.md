@@ -12,8 +12,7 @@ with W.
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/52-XX/) shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed at the foot of the page.
+with its sub-areas and subjects.
 
 *52Axx General convexity* treats [convex sets and convex hulls](#sec-convex-sets), the theorems of Carathéodory, Radon, and Helly ([Carathéodory's theorem, Radon's theorem, and Helly's theorem](#sec-caratheodory-radon-helly)), and [convex functions, with Jensen's inequality](#sec-convex-functions). Extreme points of compact convex sets in topological vector spaces are on the page on [extreme points and dual spaces](#sec-extreme-points).
 
