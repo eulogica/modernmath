@@ -3,16 +3,16 @@ description: "Jørgensen's inequality for Fuchsian groups, a Margulis lemma, sho
 ---
 
 (sec-jorgensen-inequality)=
-# J\o rgensen's inequality and the thick part
+# Jørgensen's inequality and the thick part
 
-J\o rgensen's inequality says that two elements of a Fuchsian group cannot both be close to the identity, unless one of them commutes with the other or conjugates it to its inverse. It leads to the Margulis lemma: the elements that move a given point only a little generate a very simple group. If the area of a fundamental domain is finite, the part of the quotient surface where every element moves
+Jørgensen's inequality says that two elements of a Fuchsian group cannot both be close to the identity, unless one of them commutes with the other or conjugates it to its inverse. It leads to the Margulis lemma: the elements that move a given point only a little generate a very simple group. If the area of a fundamental domain is finite, the part of the quotient surface where every element moves
 the points by a definite amount is compact.
 
-For example, consider the elements $f(z)=z+1$ and $g(z)=-1/z$ of the modular group $\operatorname{PSL}_2(\mathbb{Z})$. They are represented by the matrices $A$ and $B$ with the rows $(1,1)$, $(0,1)$ and $(0,-1)$, $(1,0)$. Here $\operatorname{tr}^2A-4=0$, and the trace of $ABA^{-1}B^{-1}$ is $3$. So the sum in J\o rgensen's inequality $|\operatorname{tr}^2A-4|+|\operatorname{tr}(ABA^{-1}B^{-1})-2|\ge1$ is exactly $1$.
+For example, consider the elements $f(z)=z+1$ and $g(z)=-1/z$ of the modular group $\operatorname{PSL}_2(\mathbb{Z})$. They are represented by the matrices $A$ and $B$ with the rows $(1,1)$, $(0,1)$ and $(0,-1)$, $(1,0)$. Here $\operatorname{tr}^2A-4=0$, and the trace of $ABA^{-1}B^{-1}$ is $3$. So the sum in Jørgensen's inequality $|\operatorname{tr}^2A-4|+|\operatorname{tr}(ABA^{-1}B^{-1})-2|\ge1$ is exactly $1$.
 
 This page contains:
 
-- {prf:ref}`thm-jorgensen-inequality`: J\o rgensen's inequality;
+- {prf:ref}`thm-jorgensen-inequality`: Jørgensen's inequality;
 - {prf:ref}`prop-elliptic-point-distance`: the distance between the points of an orbit with a nontrivial stabiliser;
 - {prf:ref}`lem-displacement-traces`: traces and the distance by which a point is moved;
 - {prf:ref}`thm-margulis-lemma-fuchsian`: the Margulis lemma for Fuchsian groups;
@@ -24,9 +24,9 @@ This page contains:
 
 Throughout, $\Gamma$ is a Fuchsian group, that is, a discrete subgroup of $\operatorname{PSL}_2(\mathbb{R})$ ({prf:ref}`def-fuchsian-group`). It acts on the hyperbolic plane $\mathbb{H}$ with the distance $d$, and on $\partial\mathbb{H}=\mathbb{R}\cup\{\infty\}$. The stabiliser of a point $z$ in $\Gamma$ is $\Gamma_z$. The trace of a matrix $A$ is $\operatorname{tr}A$, and $\operatorname{tr}^2A$ is its square. If $A,B\in\operatorname{SL}_2(\mathbb{R})$ represent $f,g\in\operatorname{PSL}_2(\mathbb{R})$, the numbers $\operatorname{tr}^2A$ and $\operatorname{tr}(ABA^{-1}B^{-1})$ depend only on $f$ and $g$. They do not change if $f$ and $g$ are conjugated by the same element. The coarea of $\Gamma$ is the area of a fundamental domain ({prf:ref}`prop-coarea`), and $D(p)$ is the Dirichlet domain with the centre $p\in\mathbb{H}$ ({prf:ref}`def-dirichlet-domain`).
 
-## J\o rgensen's inequality
+## Jørgensen's inequality
 
-:::{prf:theorem} J\o rgensen's inequality
+:::{prf:theorem} Jørgensen's inequality
 :label: thm-jorgensen-inequality
 
 Let $f,g\in\Gamma$ be represented by $A,B\in\operatorname{SL}_2(\mathbb{R})$. If $gfg^{-1}\ne f$ and $gfg^{-1}\ne f^{-1}$, then
@@ -195,7 +195,7 @@ By {prf:ref}`thm-siegel-polygon` and {prf:ref}`thm-dirichlet-ideal-vertices` $D(
 :::{prf:example} The modular group
 :label: ex-modular-group-thick-part
 
-Let $\Gamma=\operatorname{PSL}_2(\mathbb{Z})$. The introduction of this page shows that J\o rgensen's inequality cannot be improved for this group.
+Let $\Gamma=\operatorname{PSL}_2(\mathbb{Z})$. The introduction of this page shows that Jørgensen's inequality cannot be improved for this group.
 
 The trace of a matrix in $\operatorname{SL}_2(\mathbb{Z})$ is an integer. If the matrix represents a hyperbolic element, the absolute value of its trace is at least $3$. The element is conjugate to $z\mapsto e^sz$ with $2\cosh(s/2)\ge3$, so it moves every point by at least $2\operatorname{arcosh}(3/2)=1.92\ldots$ This is the best possible number $\delta$ in {prf:ref}`thm-short-hyperbolic-elements`, because the matrix with the rows $(2,1)$, $(1,1)$ has the trace $3$.
 
@@ -206,12 +206,12 @@ The width of the cusp $\infty$ is $1$. So a point $z$ is moved by less than $\va
 
 % history
 
-The inequality of {prf:ref}`thm-jorgensen-inequality` is named after J\o rgensen. Martin's survey of the geometry of Kleinian groups, which are the discrete groups of isometries of three-dimensional hyperbolic space that are not virtually abelian, states it for complex matrices, and calls it the first important universal constraint in the geometry of discrete groups. It presents it as a generalisation of the Shimizu–Leutbecher inequality, in which one of
+The inequality of {prf:ref}`thm-jorgensen-inequality` is named after Jørgensen, and Martin's survey of the geometry of Kleinian groups cites a paper of Jørgensen of 1976 for it. In the survey, Kleinian groups are the discrete groups of isometries of three-dimensional hyperbolic space that are not virtually abelian. The survey states the inequality for complex matrices, and says that it is nowadays the first important universal constraint that one meets in the geometry of discrete groups. It presents it as a generalisation of the Shimizu–Leutbecher inequality, in which one of
 the two generators is parabolic (Section 6.5.1 of {cite}`Martin2013`). The proof given here for real matrices follows the one in the survey, which is described there as the usual proof.
 
-The survey also mentions the Margulis constant as a quantitative form of the fact that the identity is isolated in a discrete group (Section 6.4 of {cite}`Martin2013`). That a group of finite coarea has a fundamental polygon with finitely many sides is Siegel's theorem ({prf:ref}`thm-siegel-polygon`), and with it Katok's lecture notes describe the elliptic elements by the vertices of the polygon (Theorem 11.5 of {cite}`Katok2010`).
+The survey also mentions the Margulis constant as a quantitative form of the fact that the identity is isolated in a discrete group (Section 6.4 of {cite}`Martin2013`). That a group of finite coarea has a fundamental polygon with finitely many sides is Siegel's theorem ({prf:ref}`thm-siegel-polygon`). Katok's lecture notes describe the elliptic elements by the vertices of a Dirichlet domain (Theorem 11.5 of {cite}`Katok2010`).
 
 % formalisation-note
 
-The results of this page are formalised in Tau Ceti (the Tau Ceti contributors), in the folder `TauCeti/Analysis/Complex/Fuchsian`. J\o rgensen's inequality is in the file `Jorgensen.lean`, the Margulis lemma in `Margulis.lean`, the bound for hyperbolic elements in `Systole.lean`, and the thick part in `DirichletDomain/Thick.lean`. The points with a nontrivial stabiliser are treated in the
+The results of this page are formalised in Tau Ceti (the Tau Ceti contributors), in the folder `TauCeti/Analysis/Complex/Fuchsian`. Jørgensen's inequality is in the file `Jorgensen.lean`, the Margulis lemma in `Margulis.lean`, the bound for hyperbolic elements in `Systole.lean`, and the thick part in `DirichletDomain/Thick.lean`. The points with a nontrivial stabiliser are treated in the
 folder `Elliptic`, and the bounds for the traces are in the file `Displacement.lean` of `TauCeti/Analysis/Complex/UpperHalfPlane`.
