@@ -5,23 +5,25 @@
 
 def:prime-spectrum:
   - decl: [PrimeSpectrum, PrimeSpectrum.zeroLocus, PrimeSpectrum.zariskiTopology,
-      PrimeSpectrum.basicOpen]
+      PrimeSpectrum.basicOpen, PrimeSpectrum.vanishingIdeal]
     match: definition
     note: >-
-      For commutative semirings. zeroLocus is V(E) and basicOpen is D(f); the closed
-      sets of zariskiTopology are the sets zeroLocus s.
+      For commutative semirings. zeroLocus is V(E), basicOpen is D(f), and
+      vanishingIdeal is I(Y); the closed sets of zariskiTopology are the sets
+      zeroLocus s.
     checked: 2026-12-25
 
 prop:zariski-closed-sets:
   - decl: [PrimeSpectrum.zeroLocus_span, PrimeSpectrum.zeroLocus_radical,
-      PrimeSpectrum.zeroLocus_anti_mono, PrimeSpectrum.zeroLocus_empty_iff_eq_top,
-      PrimeSpectrum.isEmpty_iff_subsingleton, PrimeSpectrum.zeroLocus_iSup,
-      PrimeSpectrum.zeroLocus_inf, PrimeSpectrum.zeroLocus_mul,
-      PrimeSpectrum.isClosed_iff_zeroLocus]
+      PrimeSpectrum.zeroLocus_anti_mono, PrimeSpectrum.zeroLocus_bot,
+      PrimeSpectrum.zeroLocus_empty_iff_eq_top, PrimeSpectrum.isEmpty_iff_subsingleton,
+      PrimeSpectrum.zeroLocus_iSup, PrimeSpectrum.zeroLocus_inf,
+      PrimeSpectrum.zeroLocus_mul, PrimeSpectrum.isClosed_iff_zeroLocus]
     match: general
     note: >-
-      For commutative semirings. The first three declarations are (1), the next two
-      (2), zeroLocus_iSup is (3), and zeroLocus_inf and zeroLocus_mul are (4).
+      For commutative semirings. The first three declarations are (1), the next three
+      (2), zeroLocus_iSup is (3), and zeroLocus_inf and zeroLocus_mul are (4). By the
+      last declaration the sets zeroLocus s are the closed sets of a topology.
     checked: 2026-12-25
 
 thm:closed-sets-radical-ideals:
@@ -73,13 +75,12 @@ thm:irreducible-closed-sets-of-the-spectrum:
   - decl: [PrimeSpectrum.isIrreducible_iff_vanishingIdeal_isPrime,
       PrimeSpectrum.pointsEquivIrreducibleCloseds,
       PrimeSpectrum.zeroLocus_minimalPrimes,
-      PrimeSpectrum.irreducibleSpace_iff_isPrime_nilradical,
-      Ideal.exists_minimalPrimes_le]
+      PrimeSpectrum.irreducibleSpace_iff_isPrime_nilradical]
     match: general
     note: >-
       For commutative semirings. The first declaration is (1), and the second is the
-      bijection of (2), as an isomorphism of ordered sets. zeroLocus_minimalPrimes and
-      the last declaration are (3), and the fourth is (4).
+      bijection of (2), as an isomorphism of ordered sets. zeroLocus_minimalPrimes is
+      (3), and the last declaration is (4).
     checked: 2026-12-25
 
 cor:spectrum-is-spectral:
@@ -109,16 +110,19 @@ prop:maps-of-spectra:
       PrimeSpectrum.preimage_comap_zeroLocus, PrimeSpectrum.comap_basicOpen,
       PrimeSpectrum.closure_image_comap_zeroLocus, PrimeSpectrum.comap_comp,
       PrimeSpectrum.comap_id]
-    match: general
+    match: partial
     note: >-
       For commutative semirings, except the statement (2),
       closure_image_comap_zeroLocus, which is for commutative rings. The two
-      declarations after continuous_comap are (1), and the last two are (3).
+      declarations after continuous_comap are the formulas of (1), and the last two
+      are (3). That comap is a spectral map is not among these declarations.
     checked: 2026-12-25
 
 cor:dense-image-of-spectra:
   - decl: PrimeSpectrum.denseRange_comap_iff_ker_le_nilRadical
-    match: same
+    match: general
+    note: >-
+      For commutative semirings.
     checked: 2026-12-25
 
 thm:spectra-of-quotients-and-rings-of-fractions:
@@ -171,5 +175,5 @@ thm:sections-of-the-structure-sheaf:
       The first declaration says that the ring of sections on D(f) is a localisation
       of R at the powers of f, which is (1), and the second is the case f = 1. The
       third says that the stalk at a prime ideal is a localisation of R at that prime
-      ideal, which is (3).
+      ideal, which is (3). The statement (2) is not among these declarations.
     checked: 2026-12-25

@@ -2686,14 +2686,6 @@
    "start": 208,
    "kind": "theorem"
   },
-  "TauCeti.FiniteProjectiveModules.matrixK0Equiv": {
-   "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Matrix.lean",
-   "module": "TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Matrix",
-   "line": 149,
-   "end": 153,
-   "start": 144,
-   "kind": "def"
-  },
   "TauCeti.FiniteProjectiveModules.rankEquiv": {
    "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Rank.lean",
    "module": "TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Rank",
@@ -3710,6 +3702,22 @@
    "start": 75,
    "kind": "theorem"
   },
+  "TauCeti.KZero.matrixEquiv": {
+   "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Matrix.lean",
+   "module": "TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Matrix",
+   "line": 381,
+   "end": 384,
+   "start": 375,
+   "kind": "def"
+  },
+  "TauCeti.KZero.matrixEquiv_of": {
+   "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Matrix.lean",
+   "module": "TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Matrix",
+   "line": 389,
+   "end": 397,
+   "start": 386,
+   "kind": "theorem"
+  },
   "TauCeti.KZero.piMatrixRankEquiv": {
    "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Semisimple.lean",
    "module": "TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Semisimple",
@@ -3741,6 +3749,22 @@
    "end": 86,
    "start": 78,
    "kind": "def"
+  },
+  "TauCeti.KZero.prodEquiv_symm_of_ofIdempotent_of_ofIdempotent": {
+   "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Prod.lean",
+   "module": "TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Prod",
+   "line": 135,
+   "end": 143,
+   "start": 129,
+   "kind": "theorem"
+  },
+  "TauCeti.KZero.toAddMonoidHom_prodEquiv": {
+   "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Prod.lean",
+   "module": "TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Prod",
+   "line": 164,
+   "end": 175,
+   "start": 162,
+   "kind": "theorem"
   },
   "TauCeti.Manifold.christoffelSecondKind": {
    "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita/Christoffel/Basic.lean",
@@ -10244,6 +10268,14 @@
    "line": 396,
    "end": 405,
    "start": 393,
+   "kind": "theorem"
+  },
+  "TauCeti.kZero_of_isLocalRing": {
+   "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Rank.lean",
+   "module": "TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Rank",
+   "line": 298,
+   "end": 303,
+   "start": 295,
    "kind": "theorem"
   },
   "TauCeti.laplacian_integral_ballGreenKernel_mul": {

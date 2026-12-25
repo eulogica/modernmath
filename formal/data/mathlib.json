@@ -55117,6 +55117,14 @@
    "start": 483,
    "kind": "def"
   },
+  "PrimeSpectrum.vanishingIdeal": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Basic",
+   "line": 158,
+   "end": 159,
+   "start": 150,
+   "kind": "def"
+  },
   "PrimeSpectrum.vanishingIdeal_zeroLocus_eq_radical": {
    "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
    "module": "Mathlib.RingTheory.Spectrum.Prime.Basic",
@@ -55147,6 +55155,14 @@
    "line": 232,
    "end": 233,
    "start": 232,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.zeroLocus_bot": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Basic",
+   "line": 252,
+   "end": 253,
+   "start": 252,
    "kind": "theorem"
   },
   "PrimeSpectrum.zeroLocus_empty_iff_eq_top": {

@@ -10463,3 +10463,4 @@ ZK0S cor:k0-of-a-semisimple-ring
 ZK0T ex:k0-of-matrix-rings-over-a-field
 ZK0U lem:lifting-of-idempotents
 ZK0V thm:k0-modulo-a-nilpotent-ideal
+ZK0W def:direct-limit-of-rings

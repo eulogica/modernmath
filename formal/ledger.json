@@ -44757,8 +44757,7 @@
   "kind": "theorem",
   "line": 73,
   "labels": [
-   "prop:minimal-primes",
-   "thm:irreducible-closed-sets-of-the-spectrum"
+   "prop:minimal-primes"
   ],
   "sha256": null,
   "group": 2,
@@ -89882,6 +89881,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "PrimeSpectrum.vanishingIdeal",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+  "kind": "def",
+  "line": 158,
+  "labels": [
+   "def:prime-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "PrimeSpectrum.vanishingIdeal_zeroLocus_eq_radical",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
@@ -89926,6 +89938,19 @@
   "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
   "kind": "theorem",
   "line": 232,
+  "labels": [
+   "prop:zariski-closed-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.zeroLocus_bot",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+  "kind": "theorem",
+  "line": 252,
   "labels": [
    "prop:zariski-closed-sets"
   ],
@@ -148774,19 +148799,6 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "TauCeti.FiniteProjectiveModules.matrixK0Equiv",
-  "source": "tauceti",
-  "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Matrix.lean",
-  "kind": "def",
-  "line": 149,
-  "labels": [
-   "thm:morita-invariance-of-k0"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
   "decl": "TauCeti.FiniteProjectiveModules.rankEquiv",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Rank.lean",
@@ -150443,6 +150455,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.KZero.matrixEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Matrix.lean",
+  "kind": "def",
+  "line": 381,
+  "labels": [
+   "thm:morita-invariance-of-k0"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.KZero.matrixEquiv_of",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Matrix.lean",
+  "kind": "theorem",
+  "line": 389,
+  "labels": [
+   "thm:morita-invariance-of-k0"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.KZero.piMatrixRankEquiv",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Semisimple.lean",
@@ -150487,6 +150525,32 @@
   "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Prod.lean",
   "kind": "def",
   "line": 82,
+  "labels": [
+   "prop:k0-of-a-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.KZero.prodEquiv_symm_of_ofIdempotent_of_ofIdempotent",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Prod.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "prop:k0-of-a-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.KZero.toAddMonoidHom_prodEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Prod.lean",
+  "kind": "theorem",
+  "line": 164,
   "labels": [
    "prop:k0-of-a-product"
   ],
@@ -161094,6 +161158,19 @@
   "line": 396,
   "labels": [
    "thm:fundamental-class"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.kZero_of_isLocalRing",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Rank.lean",
+  "kind": "theorem",
+  "line": 298,
+  "labels": [
+   "thm:projective-modules-over-local-rings"
   ],
   "sha256": null,
   "group": 2,

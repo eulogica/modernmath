@@ -50,7 +50,8 @@ V(E)=\{\mathfrak{p}\in\operatorname{Spec}R:E\subseteq\mathfrak{p}\},\qquad
 D(f)=\{\mathfrak{p}\in\operatorname{Spec}R:f\notin\mathfrak{p}\}.
 $$
 The *Zariski topology* on $\operatorname{Spec}R$ is the topology whose closed sets are the sets $V(E)$. The sets $D(f)$ are the *principal open sets*; $D(f)$ is
-the complement of $V(\{f\})$, which is also written $V(f)$.
+the complement of $V(\{f\})$, which is also written $V(f)$. For a set $Y\subseteq\operatorname{Spec}R$ let
+$I(Y)=\bigcap_{\mathfrak{p}\in Y}\mathfrak{p}$, with $I(\varnothing)=R$.
 :::
 
 The next proposition shows that the sets $V(E)$ are the closed sets of a topology.
@@ -91,8 +92,7 @@ By (1) every set $V(E)$ is of the form $V(\mathfrak{a})$ with an ideal $\mathfra
 from (2)–(4) and {prf:ref}`prop-open-closed-sets`(4); for the empty family, the sum in (3) is the zero ideal.
 :::
 
-For a set $Y\subseteq\operatorname{Spec}R$ let $I(Y)=\bigcap_{\mathfrak{p}\in Y}\mathfrak{p}$, the set of the elements
-of $R$ that vanish on $Y$; the intersection of the empty family is $I(\varnothing)=R$. It is a radical ideal, because prime
+The set $I(Y)$ consists of the elements of $R$ that vanish on $Y$. It is a radical ideal, because prime
 ideals are radical ideals and intersections of radical ideals are radical ideals.
 
 :::{prf:theorem} Closed sets and radical ideals
@@ -193,7 +193,7 @@ $\mathfrak{q}$, so it is in $V(\mathfrak{a})$. If $\{\mathfrak{p}\}$ is closed, 
 (3) If $\mathfrak{p}$ and $\mathfrak{q}$ are in the closure of each other, then $\mathfrak{p}=\mathfrak{q}$ by (1). So the space is $T_0$ ({prf:ref}`prop-t0-criteria`).
 :::
 
-A *minimal prime ideal* of $R$ is a minimal element of $\operatorname{Spec}R$ for inclusion.
+The minimal prime ideals of $R$ ({prf:ref}`def-minimal-prime-ideal`) are the minimal elements of $\operatorname{Spec}R$ for inclusion.
 
 :::{prf:theorem} Irreducible closed sets and prime ideals
 :label: thm-irreducible-closed-sets-of-the-spectrum
@@ -204,7 +204,7 @@ Let $R$ be a commutative ring.
 1. The map $\mathfrak{p}\mapsto V(\mathfrak{p})$ is a bijection from $\operatorname{Spec}R$ to the set of the irreducible
    closed subsets of $\operatorname{Spec}R$, and $\mathfrak{p}$ is the only generic point of $V(\mathfrak{p})$.
 1. The irreducible components of $\operatorname{Spec}R$ are the sets $V(\mathfrak{p})$ for the minimal prime ideals
-   $\mathfrak{p}$ of $R$. Every prime ideal of $R$ contains a minimal prime ideal.
+   $\mathfrak{p}$ of $R$.
 1. $\operatorname{Spec}R$ is irreducible if and only if the nilradical of $R$ is a prime ideal.
 :::
 
@@ -223,7 +223,7 @@ $V(\mathfrak{q})=V(\mathfrak{p})$ implies $\mathfrak{q}=\mathfrak{p}$.
 
 (3) The irreducible components are the maximal irreducible closed sets, and each irreducible closed set is contained in one of
 them, by {prf:ref}`thm-irreducible-components`. The bijection in (2) reverses inclusions, so they correspond to the
-minimal prime ideals, and every prime ideal contains one of these.
+minimal prime ideals.
 
 (4) This is (1) for $Y=\operatorname{Spec}R$, since $I(\operatorname{Spec}R)$ is the nilradical.
 :::
@@ -342,7 +342,7 @@ them if and only if every element outside $\mathfrak{p}$ is outside $\mathfrak{q
 $\mathfrak{q}\subseteq\mathfrak{p}$.
 :::
 
-By (1) the spectrum of $R$ does not change, up to a homeomorphism, if $R$ is replaced by its quotient by the nilradical, since every
+By {prf:ref}`thm-spectra-of-quotients-and-rings-of-fractions`(1) the spectrum of $R$ does not change, up to a homeomorphism, if $R$ is replaced by its quotient by the nilradical, since every
 prime ideal contains the nilradical.
 
 (sec-clopen-sets-of-the-spectrum)=
@@ -432,7 +432,7 @@ field.
 1. *The integers.* For $R=\mathbb{Z}$ the closed points are the ideals $(p)$ for the prime numbers $p$, and for $n\neq0$ the set
    $V(n)$ consists of the points $(p)$ with $p\mid n$.
 1. *Polynomials in one variable.* Let $R=K[X]$ with an algebraically closed field $K$. By the division of polynomials with remainder $R$ is a principal ideal domain. A generator
-   of a nonzero prime ideal is not constant and so has a zero $a\in K$. It is a multiple of $X-a$, and as nonzero prime ideals are maximal, it generates $(X-a)$. So the nonzero prime ideals are the ideals $(X-a)$
+   of a nonzero prime ideal is not constant and so has a zero $a\in K$. It is a multiple of $X-a$, and as nonzero prime ideals are maximal, it generates $(X-a)$. Conversely, $(X-a)$ is the kernel of the surjective homomorphism $K[X]\to K$, $f\mapsto f(a)$, so it is a maximal ideal. So the nonzero prime ideals are the ideals $(X-a)$
    with $a\in K$, and $\operatorname{Spec}K[X]$ is $K$ together with one further point, the generic point. For a polynomial $f\neq0$ the set
    $V(f)$ consists of the points $(X-a)$ with $f(a)=0$.
 1. *Two points.* If $R$ has only one nonzero prime ideal, then $\operatorname{Spec}R$
@@ -441,7 +441,7 @@ field.
 :::
 
 The topology of the spectrum does not determine the ring. All fields have a spectrum with one point. If $K$ is a countable algebraically closed
-field, then $\operatorname{Spec}K[X]$ and $\operatorname{Spec}\mathbb{Z}$ are homeomorphic: both have countably infinitely many closed points, and by (1) and (2) every bijection that takes the generic
+field, then $\operatorname{Spec}K[X]$ and $\operatorname{Spec}\mathbb{Z}$ are homeomorphic: both have countably infinitely many closed points, and by parts (1) and (2) of {prf:ref}`ex-spectrum-of-a-principal-ideal-domain` every bijection that takes the generic
 point to the generic point is a homeomorphism. The structure sheaf recovers what is lost.
 
 (sec-structure-sheaf)=
@@ -524,10 +524,10 @@ $R=\mathbb{Z}$ and the open set $U=D(n)$ with $n\neq0$ these are the rational nu
 % history
 
 Stone defined a topology on the set of the prime ideals of a distributive lattice in 1937 {cite:p}`Stone1937Lattices`, and Jacobson one on the set of the primitive ideals of
-a ring, not necessarily commutative, in 1945 {cite:p}`Jacobson1945Topology`, (An outline of the history of spectral spaces, p. xiv of {cite}`DickmannSchwartzTressl2019`). The topology of an algebraic
-variety whose closed sets are given by subvarieties was introduced by Zariski, according to the *Éléments de géométrie algébrique*
-(Chapitre I, p. 80, footnote of {cite}`EGAI`). Zariski described it in an address to the International Congress of Mathematicians of 1950, for a
-variety and a field $k$, with the intersections with the varieties defined over $k$ as the closed sets (p. 79 of {cite}`Zariski1952`).
+a ring, not necessarily commutative, in 1945 {cite:p}`Jacobson1945Topology`, (An outline of the history of spectral spaces, p. xiv of {cite}`DickmannSchwartzTressl2019`). According to a footnote of the
+*Éléments de géométrie algébrique*, the introduction of the topology of the spectrum in algebraic geometry is due to Zariski
+(Chapitre I, p. 80, footnote of {cite}`EGAI`). In an address to the International Congress of Mathematicians of 1950 Zariski described the topology of a
+variety, for a field $k$, with the intersections with the varieties defined over $k$ as the closed sets (p. 79 of {cite}`Zariski1952`).
 Dickmann, Schwartz, and Tressl write that it is difficult to determine who
 first defined the topology on the spectrum of a commutative ring (p. xiv of {cite}`DickmannSchwartzTressl2019`).
 
@@ -549,7 +549,8 @@ also in the Stacks Project (Tags 00ED and 00EE of {cite}`StacksProject`).
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib. The spectrum, its topology, and the maps between spectra are in the directory
+The formalisation links on this page point to Mathlib. The spectrum, its topology, and the maps between spectra are in the files
+`Defs.lean`, `Basic.lean`, `RingHom.lean`, `Topology.lean`, and `Noetherian.lean` of the directory
 `Mathlib/RingTheory/Spectrum/Prime` (by Johan Commelin, Filippo A. E. Nuccio, and Andrew Yang), and the structure sheaf is in
 `Mathlib/AlgebraicGeometry/StructureSheaf.lean` (by Johan Commelin, Kim Morrison, and Andrew Yang). Mathlib defines the spectrum, its
 topology, and the induced maps for commutative semirings, and it states many of the results in that generality.

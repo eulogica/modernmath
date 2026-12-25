@@ -284,13 +284,13 @@ A ring whose free modules do not have a well-defined rank can have a trivial gro
 :::{prf:example} Endomorphisms of a vector space of infinite dimension
 :label: ex-k0-of-an-endomorphism-ring
 
-Let $V$ be a vector space of infinite dimension $\kappa$ over a field, and let $E$ be the ring of its linear maps $V\to V$. Then $K_0(E)=0$, and
+Let $W$ be a vector space of infinite dimension $\kappa$ over a field, and let $E$ be the ring of its linear maps $W\to W$. Then $K_0(E)=0$, and
 $E^m\cong E^n$ for all $m,n\geq1$.
 
-A matrix in $M_n(E)$ is a linear map $V^n\to V^n$, and an $m\times n$ matrix over $E$ is a linear map $V^n\to V^m$. For idempotent matrices $e\in M_m(E)$ and $f\in M_n(E)$,
+A matrix in $M_n(E)$ is a linear map $W^n\to W^n$, and an $m\times n$ matrix over $E$ is a linear map $W^n\to W^m$. For idempotent matrices $e\in M_m(E)$ and $f\in M_n(E)$,
 {prf:ref}`prop-projective-modules-and-idempotent-matrices`(2) and its proof, read for linear maps, show that both $eE^m\cong fE^n$ and
-the existence of a linear isomorphism between the subspaces $eV^m$ and $fV^n$ are equivalent to the existence of $a$ and $b$ with $ab=e$ and $ba=f$. So the class of
-$eE^m$ in $V(E)$ is determined by the dimension of $eV^m$, which can be any cardinal up to $\kappa$ and is not larger, since $\dim V^m=\kappa$ for $m\geq1$. The direct sum
+the existence of a linear isomorphism between the subspaces $eW^m$ and $fW^n$ are equivalent to the existence of $a$ and $b$ with $ab=e$ and $ba=f$. So the class of
+$eE^m$ in $V(E)$ is determined by the dimension of $eW^m$, which can be any cardinal up to $\kappa$ and is not larger, since $\dim W^m=\kappa$ for $m\geq1$. In particular the modules $E^m=1_mE^m$ with $m\geq1$ all correspond to $\kappa$, so they are isomorphic. The direct sum
 corresponds to the sum of cardinals. The module $E$ corresponds to $\kappa$, and $\lambda+\kappa=\kappa$ for all cardinals $\lambda\leq\kappa$
 ({prf:ref}`thm-cardinal-absorption`). By {prf:ref}`cor-embedding-of-a-cancellative-monoid`(2) the group completion of $V(E)$ is zero.
 :::
@@ -331,7 +331,7 @@ Let $f\colon R\to S$ be a homomorphism of rings.
    $f_*([P])=[P\otimes_RS]$ for all $P$. It maps $[R]$ to $[S]$.
 1. $(\mathrm{id}_R)_*=\mathrm{id}_{K_0(R)}$, and $(gf)_*=g_*f_*$ for every homomorphism $g\colon S\to T$ of rings. So $K_0$ is a functor from the category
    of rings to the category of abelian groups.
-1. If $S$ is a division ring, then $K_0(R)=\mathbb{Z}[R]\oplus\ker f_*$, and $[R]$ has infinite order.
+1. If $S$ is a division ring, then $K_0(R)=\mathbb{Z}\cdot[R]\oplus\ker f_*$, and $[R]$ has infinite order.
 :::
 
 :::{prf:proof}
@@ -346,7 +346,7 @@ $P\mapsto P\otimes_RS$ induces a homomorphism $V(R)\to V(S)$, and $f_*$ is given
 and for every $x\in K_0(R)$ there is exactly one $k\in\mathbb{Z}$ with $f_*(x)=k[S]$, that is, with $x-k[R]\in\ker f_*$.
 :::
 
-By (3) and the existence of maximal ideals, $K_0(R)$ has a direct summand $\mathbb{Z}[R]\cong\mathbb{Z}$ for every nonzero commutative ring $R$.
+By (3) and the existence of maximal ideals, $K_0(R)$ has a direct summand $\mathbb{Z}\cdot[R]\cong\mathbb{Z}$ for every nonzero commutative ring $R$.
 
 :::{prf:proposition} $K_0$ of a product
 :label: prop-k0-of-a-product
@@ -370,10 +370,14 @@ $a$ and $a'$ have the same size, as have $b$ and $b'$. Then $(a,a')(b,b')=(e,e')
 If $P=eR^n$, the module $(e,0)(R\times S)^n$ is $P$ with $R\times S$ acting through $p$, and it is mapped to $([P],0)$.
 :::
 
-Let $I$ be a nonempty directed set. A directed system of rings over $I$ consists of rings $R_i$ for $i\in I$ and homomorphisms $f_{ij}\colon R_i\to R_j$ for $i\leq j$ such that
-$f_{ii}=\mathrm{id}$ and $f_{jk}f_{ij}=f_{ik}$ for $i\leq j\leq k$. Its direct limit is the ring $R=\varinjlim R_i$ with homomorphisms $f_i\colon R_i\to R$ such that $f_jf_{ij}=f_i$ for $i\leq j$, that
+:::{prf:definition} Direct limit of rings
+:label: def-direct-limit-of-rings
+
+Let $I$ be a nonempty directed set. A *directed system* of rings over $I$ consists of rings $R_i$ for $i\in I$ and homomorphisms $f_{ij}\colon R_i\to R_j$ for $i\leq j$ such that
+$f_{ii}=\mathrm{id}$ and $f_{jk}f_{ij}=f_{ik}$ for $i\leq j\leq k$. Its *direct limit* is the ring $R=\varinjlim R_i$ with homomorphisms $f_i\colon R_i\to R$ such that $f_jf_{ij}=f_i$ for $i\leq j$, that
 $R$ is the union of the images $f_i(R_i)$, and that $f_i(x)=0$ holds for $x\in R_i$ only if $f_{ij}(x)=0$ for some $j\geq i$. These properties determine $R$ and the maps $f_i$ up to isomorphism, and direct limits of abelian groups are described in the
 same way.
+:::
 
 :::{prf:theorem} $K_0$ of a direct limit
 :label: thm-k0-of-a-direct-limit
@@ -420,13 +424,13 @@ As $P\otimes_RR/I\cong P/PI$, this shows that $V(R)\to V(R/I)$ is injective. Let
 $m$. So they are isomorphic, and $[P]=[Q]$.
 :::
 
-A ring $R$ is *local* if it is not the zero ring and its elements that are not invertible form an ideal. For commutative rings this agrees with {prf:ref}`def-local-ring`, by
+A ring is *local* if it is not the zero ring and its elements that are not invertible form an ideal. For commutative rings this agrees with {prf:ref}`def-local-ring`, by
 {prf:ref}`prop-local-ring-criterion`. Division rings are local.
 
 :::{prf:theorem} Projective modules over local rings
 :label: thm-projective-modules-over-local-rings
 
-Let $R$ be a local ring. Every finitely generated projective right $R$-module is free, $R$ has invariant basis number, and $K_0(R)$ is infinite cyclic with the generator $[R]$.
+Let $R$ be a local ring, that is, a nonzero ring whose elements that are not invertible form an ideal. Every finitely generated projective right $R$-module is free, $R$ has invariant basis number, and $K_0(R)$ is infinite cyclic with the generator $[R]$.
 :::
 
 :::{prf:proof}
@@ -437,12 +441,10 @@ $P/P\mathfrak{m}\cong(R/\mathfrak{m})^n\cong R^n/R^n\mathfrak{m}$. By {prf:ref}`
 {prf:ref}`prop-classes-of-free-modules`(1) and (2).
 :::
 
-A *principal ideal domain* is an integral domain in which every ideal is generated by one element.
-
 :::{prf:theorem} Projective modules over principal ideal domains
 :label: thm-projective-modules-over-principal-ideal-domains
 
-Let $R$ be a principal ideal domain. Every submodule of $R^n$ is isomorphic to $R^m$ for some $m\leq n$. Every finitely generated projective $R$-module is free, and $K_0(R)$ is infinite cyclic with the generator $[R]$.
+Let $R$ be a *principal ideal domain*, that is, an integral domain in which every ideal is generated by one element. Every submodule of $R^n$ is isomorphic to $R^m$ for some $m\leq n$. Every finitely generated projective $R$-module is free, and $K_0(R)$ is infinite cyclic with the generator $[R]$.
 :::
 
 :::{prf:proof}

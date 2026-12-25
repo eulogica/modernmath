@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 10939 | 1500 | 0 | 12439 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 10941 | 1504 | 0 | 12445 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -3447,7 +3447,7 @@ group.
 | `Ideal.exists_le_maximal` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/Maximal.lean`, line 82 | `cor:maximal-ideals-exist` | Mathlib |  |
 | `Ideal.exists_le_prime_disjoint` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/Maximal.lean`, line 212 | `thm:prime-disjoint-from-multiplicative-set` | Mathlib |  |
 | `Ideal.exists_ltSeries_of_hasGoingUp` | Mathlib | lemma | `Mathlib/RingTheory/Ideal/HasGoingUp.lean`, line 66 | `cor:integral-chains` | Mathlib |  |
-| `Ideal.exists_minimalPrimes_le` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/MinimalPrime/Basic.lean`, line 73 | `prop:minimal-primes`, `thm:irreducible-closed-sets-of-the-spectrum` | Mathlib |  |
+| `Ideal.exists_minimalPrimes_le` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/MinimalPrime/Basic.lean`, line 73 | `prop:minimal-primes` | Mathlib |  |
 | `Ideal.exists_pow_inf_eq_pow_smul` | Mathlib | theorem | `Mathlib/RingTheory/Filtration.lean`, line 387 | `thm:artin-rees` | Mathlib |  |
 | `Ideal.exists_radical_pow_le_of_fg` | Mathlib | theorem | `Mathlib/RingTheory/Finiteness/Ideal.lean`, line 58 | `prop:power-of-the-radical` | Mathlib |  |
 | `Ideal.finite_minimalPrimes_of_isNoetherianRing` | Mathlib | lemma | `Mathlib/RingTheory/Ideal/MinimalPrime/Noetherian.lean`, line 27 | `thm:finitely-many-minimal-primes` | Mathlib |  |
@@ -6899,10 +6899,12 @@ group.
 | `PrimeSpectrum.pointsEquivIrreducibleCloseds` | Mathlib | def | `Mathlib/RingTheory/Spectrum/Prime/Topology.lean`, line 966 | `thm:irreducible-closed-sets-of-the-spectrum` | Mathlib |  |
 | `PrimeSpectrum.preimage_comap_zeroLocus` | Mathlib | theorem | `Mathlib/RingTheory/Spectrum/Prime/RingHom.lean`, line 71 | `prop:maps-of-spectra` | Mathlib |  |
 | `PrimeSpectrum.primeSpectrumProdHomeo` | Mathlib | def | `Mathlib/RingTheory/Spectrum/Prime/Topology.lean`, line 483 | `cor:spectrum-of-a-product` | Mathlib |  |
+| `PrimeSpectrum.vanishingIdeal` | Mathlib | def | `Mathlib/RingTheory/Spectrum/Prime/Basic.lean`, line 158 | `def:prime-spectrum` | Mathlib |  |
 | `PrimeSpectrum.vanishingIdeal_zeroLocus_eq_radical` | Mathlib | theorem | `Mathlib/RingTheory/Spectrum/Prime/Basic.lean`, line 212 | `thm:closed-sets-radical-ideals` | Mathlib |  |
 | `PrimeSpectrum.zariskiTopology` | Mathlib | instance | `Mathlib/RingTheory/Spectrum/Prime/Topology.lean`, line 124 | `def:prime-spectrum` | Mathlib |  |
 | `PrimeSpectrum.zeroLocus` | Mathlib | def | `Mathlib/RingTheory/Spectrum/Prime/Basic.lean`, line 138 | `def:prime-spectrum` | Mathlib |  |
 | `PrimeSpectrum.zeroLocus_anti_mono` | Mathlib | theorem | `Mathlib/RingTheory/Spectrum/Prime/Basic.lean`, line 232 | `prop:zariski-closed-sets` | Mathlib |  |
+| `PrimeSpectrum.zeroLocus_bot` | Mathlib | theorem | `Mathlib/RingTheory/Spectrum/Prime/Basic.lean`, line 252 | `prop:zariski-closed-sets` | Mathlib |  |
 | `PrimeSpectrum.zeroLocus_empty_iff_eq_top` | Mathlib | theorem | `Mathlib/RingTheory/Spectrum/Prime/Basic.lean`, line 285 | `prop:zariski-closed-sets` | Mathlib |  |
 | `PrimeSpectrum.zeroLocus_iSup` | Mathlib | theorem | `Mathlib/RingTheory/Spectrum/Prime/Basic.lean`, line 318 | `prop:zariski-closed-sets` | Mathlib |  |
 | `PrimeSpectrum.zeroLocus_inf` | Mathlib | theorem | `Mathlib/RingTheory/Spectrum/Prime/Basic.lean`, line 337 | `prop:zariski-closed-sets` | Mathlib |  |
@@ -11404,7 +11406,6 @@ group.
 | `TauCeti.FiniteField.splits_minpoly` | Tau Ceti | theorem | `TauCeti/FieldTheory/Finite/Minpoly/Orbit.lean`, line 445 | `thm:finite-field-galois-group` | Tau Ceti |  |
 | `TauCeti.FiniteField.two_mul_natCard_range_powMonoidHom_two` | Tau Ceti | theorem | `TauCeti/FieldTheory/Finite/EulerCriterion.lean`, line 100 | `prop:legendre-symbol-properties` | Tau Ceti |  |
 | `TauCeti.FiniteProjectiveModules.exists_of_sub_nsmul_of_finiteProjectiveModulesRegular_eq` | Tau Ceti | theorem | `TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Rank.lean`, line 211 | `thm:stable-isomorphism` | Tau Ceti |  |
-| `TauCeti.FiniteProjectiveModules.matrixK0Equiv` | Tau Ceti | def | `TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Matrix.lean`, line 149 | `thm:morita-invariance-of-k0` | Tau Ceti |  |
 | `TauCeti.FiniteProjectiveModules.rankEquiv` | Tau Ceti | def | `TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Rank.lean`, line 230 | `prop:classes-of-free-modules` | Tau Ceti |  |
 | `TauCeti.FiniteProjectiveModules.rankEquivIntOfIsPrincipalIdealRing` | Tau Ceti | def | `TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Ring.lean`, line 117 | `thm:projective-modules-over-principal-ideal-domains` | Tau Ceti |  |
 | `TauCeti.FiniteProjectiveModules.zsmul_of_finiteProjectiveModulesRegular_injective_iff` | Tau Ceti | theorem | `TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Rank.lean`, line 160 | `prop:classes-of-free-modules` | Tau Ceti |  |
@@ -11532,10 +11533,14 @@ group.
 | `TauCeti.KZero.map_comp` | Tau Ceti | theorem | `TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Map.lean`, line 99 | `prop:functoriality-of-k0` | Tau Ceti |  |
 | `TauCeti.KZero.map_id` | Tau Ceti | theorem | `TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Map.lean`, line 92 | `prop:functoriality-of-k0` | Tau Ceti |  |
 | `TauCeti.KZero.map_of` | Tau Ceti | theorem | `TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Map.lean`, line 77 | `prop:functoriality-of-k0` | Tau Ceti |  |
+| `TauCeti.KZero.matrixEquiv` | Tau Ceti | def | `TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Matrix.lean`, line 381 | `thm:morita-invariance-of-k0` | Tau Ceti |  |
+| `TauCeti.KZero.matrixEquiv_of` | Tau Ceti | theorem | `TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Matrix.lean`, line 389 | `thm:morita-invariance-of-k0` | Tau Ceti |  |
 | `TauCeti.KZero.piMatrixRankEquiv` | Tau Ceti | def | `TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Semisimple.lean`, line 81 | `cor:k0-of-a-semisimple-ring` | Tau Ceti |  |
 | `TauCeti.KZero.piMatrixRankEquiv_of_finiteProjectiveModulesRegular` | Tau Ceti | theorem | `TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Semisimple.lean`, line 127 | `cor:k0-of-a-semisimple-ring` | Tau Ceti |  |
 | `TauCeti.KZero.piMatrixRankEquiv_of_principalRightIdeal` | Tau Ceti | theorem | `TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Semisimple.lean`, line 98 | `cor:k0-of-a-semisimple-ring` | Tau Ceti |  |
 | `TauCeti.KZero.prodEquiv` | Tau Ceti | def | `TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Prod.lean`, line 82 | `prop:k0-of-a-product` | Tau Ceti |  |
+| `TauCeti.KZero.prodEquiv_symm_of_ofIdempotent_of_ofIdempotent` | Tau Ceti | theorem | `TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Prod.lean`, line 135 | `prop:k0-of-a-product` | Tau Ceti |  |
+| `TauCeti.KZero.toAddMonoidHom_prodEquiv` | Tau Ceti | theorem | `TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Prod.lean`, line 164 | `prop:k0-of-a-product` | Tau Ceti |  |
 | `TauCeti.Manifold.christoffelSecondKind` | Tau Ceti | def | `TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita/Christoffel/Basic.lean`, line 193 | `thm:levi-civita-connection` | Tau Ceti |  |
 | `TauCeti.Manifold.conformalConnectionTensor_exp_two_mul_apply` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita/Conformal.lean`, line 158 | `prop:conformal-levi-civita-connection` | Tau Ceti |  |
 | `TauCeti.Manifold.covariantDerivative_eq_add_christoffelForm` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/LocalFrame.lean`, line 409 | `prop:hyperbolic-levi-civita-connection` | Tau Ceti |  |
@@ -12349,6 +12354,7 @@ group.
 | `TauCeti.isZero_singularHomologyFunctor_of_contractibleSpace` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/Contractible.lean`, line 61 | `thm:homology-homotopy-invariance` | Tau Ceti |  |
 | `TauCeti.isZero_singularHomology_complSingleton_of_ne` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/Basic.lean`, line 388 | `prop:local-homology-manifolds` | Tau Ceti |  |
 | `TauCeti.isZero_singularHomology_of_compactSpace` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/Compact.lean`, line 396 | `thm:fundamental-class` | Tau Ceti |  |
+| `TauCeti.kZero_of_isLocalRing` | Tau Ceti | theorem | `TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Rank.lean`, line 298 | `thm:projective-modules-over-local-rings` | Tau Ceti |  |
 | `TauCeti.laplacian_integral_ballGreenKernel_mul` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/GreenFunction/Representation/Ball.lean`, line 243 | `cor:green-representation-ball` | Tau Ceti |  |
 | `TauCeti.laplacian_kelvinTransform` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Harmonic/Kelvin.lean`, line 152 | `prop:kelvin-transform` | Tau Ceti |  |
 | `TauCeti.laplacian_newtonianKernel_convolution` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Potential.lean`, line 100 | `thm:newtonian-potential` | Tau Ceti |  |
