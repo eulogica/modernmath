@@ -5,11 +5,18 @@ description: "The centroid, the orthocentre, and the circumcentre of a triangle,
 (sec-triangle-centres)=
 # The centres of a triangle and the Euler line
 
-The circumcentre, the centroid, and the orthocentre of a triangle that is not equilateral lie on one line, its Euler line, and
-the centroid divides the segment between the other two points in the ratio $1:2$. The midpoint of this segment is the centre of the nine-point circle, which passes through the midpoints of the sides, through the feet of the altitudes, and
-through the midpoints between the orthocentre and the vertices.
+The circumcentre, the centroid, and the orthocentre of a triangle are, respectively, the centre of
+the circle through its vertices, the common point of its medians, and the common point of its
+altitudes. These three points lie on one line. If the triangle is not equilateral, there is only
+one such line, the Euler line of the triangle, and the centroid divides the segment from the
+circumcentre to the orthocentre in the ratio $1:2$. The midpoint of the circumcentre and the
+orthocentre is the centre of the nine-point circle, which passes through the midpoints of the
+sides, the feet of the altitudes, and the midpoints between the orthocentre and the vertices.
 
-These theorems are special cases of theorems on simplices of any dimension $n\ge2$. A tetrahedron, for example, need not have an orthocentre, since its altitudes need not meet; the point that plays this role is the Monge point.
+These theorems are special cases of theorems on simplices of any dimension $n\ge2$, and a triangle
+is the case $n=2$. A tetrahedron need not have an orthocentre, since its altitudes need not meet;
+the point that plays this role is the Monge point, which for a triangle is the orthocentre. The
+nine-point circle is the Feuerbach sphere of a triangle.
 
 For example, the triangle with the vertices $(0,0)$, $(4,0)$, and $(1,3)$ has the circumcentre $(2,1)$ with the circumradius $\sqrt5$, the centroid $(\frac53,1)$, and the orthocentre $(1,1)$. Its Euler line is
 the line $y=1$. Its nine-point circle has the centre $(\frac32,1)$ and the radius $\frac{\sqrt5}2$, and it passes, for instance, through the midpoint $(2,0)$ of the first two vertices and through the foot $(1,0)$ of an altitude.
@@ -46,9 +53,9 @@ The *centroid* of the simplex is the point $G=\frac1{n+1}\sum_iA_i$. For each $i
 (2) This is {prf:ref}`prop-distance-affine-combinations`(1) with the weights $\frac1{n+1}$.
 :::
 
-So the three medians of a triangle, each from a vertex to the midpoint of the opposite side, meet in the centroid, which divides each of them in the ratio $2:1$.
+So the three medians of a triangle, each from a vertex to the midpoint of the opposite side, meet in the centroid, which divides each of them in the ratio $2:1$, counted from the vertex.
 
-The next theorem is about simplices of any dimension $n\ge2$. For a triangle, that is, for $n=2$, the point $G_{ij}$ in it is the third vertex, and the theorem says that the three altitudes have exactly one common point. {prf:ref}`thm-orthocentre` proves this directly, so a reader who is interested in triangles can go on there.
+The next theorem is about simplices of any dimension $n\ge2$. For a triangle, that is, for $n=2$, the point $G_{ij}$ of the theorem is the third vertex, and the theorem says that the three altitudes have exactly one common point. {prf:ref}`thm-orthocentre` proves this directly, so a reader who is interested only in triangles can go on there.
 
 :::{prf:theorem} Monge point
 :label: thm-monge-point
@@ -225,13 +232,14 @@ Leopold and Martini describe the Monge point of a simplex in a Euclidean space o
 the common point of the hyperplanes that are orthogonal to an edge and pass through the centroid
 of the opposite face, and they extend the theorems on the Euler line and on the Feuerbach sphere
 to simplices with a circumcentre in finite-dimensional normed spaces (Definition 2.1 and Theorems
-2.1 and 4.3 of {cite}`LeopoldMartini2016`). The three theorems on perpendicular bisectors,
-altitudes, and medians of a triangle are together in Petrunin's book, where the Euler line is an
-exercise (Theorems 8.1, 8.3, and 8.6, and Exercise 8.8 of {cite}`Petrunin2025`). A consequence of
-{prf:ref}`prop-reflected-orthocentre`(1) is an exercise there: in an acute triangle, the points at
-which two of the altitudes meet the circumscribed circle again form an isosceles triangle with the
-third vertex (Exercise 9.5 of {cite}`Petrunin2025`). The history of the proposition is not treated
-on this page.
+2.1 and 4.3 of {cite}`LeopoldMartini2016`).
+
+The three theorems on perpendicular bisectors, altitudes, and medians of a triangle are together
+in Petrunin's book, where the Euler line is an exercise (Theorems 8.1, 8.3, and 8.6, and Exercise
+8.8 of {cite}`Petrunin2025`). A consequence of {prf:ref}`prop-reflected-orthocentre`(1) is an
+exercise there: in an acute triangle, the points at which two of the altitudes meet the
+circumscribed circle again form an isosceles triangle with the third vertex (Exercise 9.5 of
+{cite}`Petrunin2025`). The history of the proposition is not treated on this page.
 
 % formalisation-note
 

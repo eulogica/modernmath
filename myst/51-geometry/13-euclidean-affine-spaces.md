@@ -5,13 +5,16 @@ description: "Points, vectors, and distances in Euclidean affine spaces: Cartesi
 (sec-euclidean-affine-spaces)=
 # Euclidean affine spaces
 
-A Euclidean affine space is a space of points in which the difference of two points is a vector of a real inner
-product space, and the distance of two points is the length of this vector. The plane and the space of
-elementary geometry are the examples of dimension two and three.
+A Euclidean affine space is a set of points, such as the plane or the three-dimensional space of
+elementary geometry, in which the difference of any two points is a vector, and their distance is
+the length of this vector. The vectors form a real inner product space, which may have any
+dimension. A reader who is interested only in the plane can take the dimension to be two
+throughout; the hyperplanes are then the lines.
 
-No point of a Euclidean affine space is distinguished, but after the choice of a point and of an orthonormal basis every point is
-given by its Cartesian coordinates ({prf:ref}`prop-cartesian-coordinates`). Lines, midpoints,
-perpendiculars, and reflections are defined by means of vectors, and many of them can be recognised by distances alone.
+No point of a Euclidean affine space is distinguished. If the dimension is finite, however, the
+choice of a point and of an orthonormal basis gives every point its Cartesian coordinates
+({prf:ref}`prop-cartesian-coordinates`). Lines, midpoints, perpendiculars, and reflections are
+defined by means of vectors, but they can often be recognised by distances alone.
 
 For example, the points of the plane that have the same distance from $A=(0,0)$ and $B=(4,2)$ form the line
 $2x+y=5$. This line passes through the midpoint $(2,1)$ of $A$ and $B$, and it is orthogonal to the
@@ -34,7 +37,7 @@ This page contains:
 - {prf:ref}`prop-perpendicular-bisector`: the perpendicular bisector of two points.
 
 Throughout, vector spaces are real, and $V$ is an inner product space ({prf:ref}`def-hilbert-space`) with the inner product
-$\langle\cdot,\cdot\rangle$ and the norm $\|\cdot\|$. Nothing is assumed about its dimension or its completeness unless it is said.
+$\langle\cdot,\cdot\rangle$ and the norm $\|\cdot\|$. No assumption is made on its dimension or its completeness unless it is stated.
 
 ## Points, vectors, and distances
 
@@ -109,7 +112,7 @@ Let $E$ be a Euclidean affine space with the space of vectors $V$.
 
 :::
 
-So two points are affinely independent if they are distinct, and three points are affinely independent if they are not collinear. Two points outside a hyperplane $H$ lie on
+So two points are affinely independent if and only if they are distinct, and three points if and only if they are not collinear. Two points outside a hyperplane $H$ lie on
 the same side of $H$ if and only if the segment between them does not meet $H$, because
 $t\mapsto\langle P+t(P'-P)-Q,u\rangle$ is an affine function of $t$. In particular the sides do not depend on the choice of $Q$ and $u$.
 
@@ -277,7 +280,7 @@ Let $A$ be an affine subspace of a Euclidean affine space $E$ whose direction ad
 *orthogonal projection* of $P$ onto $A$. The *reflection* in $A$ is the map $E\to E$ that maps $P$ to $F+(F-P)$.
 :::
 
-The direction of $A$ admits an orthogonal projection if $A$ has finite dimension, and also if $A$ is a hyperplane ({prf:ref}`prop-orthogonal-projection`(5)). If $A$ consists of one point $M$, the reflection in $A$ maps $P$ to the point $P'$ for which $M$ is the midpoint of $P$ and $P'$. In general, the foot $F$ is the midpoint of $P$ and of its image.
+The direction of $A$ admits an orthogonal projection if $A$ has finite dimension, and also if $A$ is a hyperplane ({prf:ref}`prop-orthogonal-projection`(5)). If $A$ consists of one point $M$, the reflection in $A$ maps $P$ to the point $P'$ for which $M$ is the midpoint of $P$ and $P'$. In general, the foot $F$ is the midpoint of $P$ and its image.
 
 :::{prf:proposition} Reflections
 :label: prop-euclidean-reflection
@@ -314,33 +317,33 @@ direction of $H$, the point $M$ is the foot of the perpendicular from $A$ to $H$
 $M\in H'$, and $A-M$ is orthogonal to the direction of $H'$ and not $0$. Hence $u$ is a normal vector of $H'$, and $H'=H$.
 :::
 
-The second claim is the reason why the diagonals of a kite are orthogonal: in a quadrilateral $PAQB$ with $d(P,A)=d(P,B)$ and $d(Q,A)=d(Q,B)$, the line through $P$ and $Q$ is orthogonal to the line through $A$ and $B$.
+By (2), the diagonals of a kite are orthogonal: in a quadrilateral $PAQB$ with $d(P,A)=d(P,B)$ and $d(Q,A)=d(Q,B)$, the line through $P$ and $Q$ is orthogonal to the line through $A$ and $B$.
 
 % history
 
-Euclid's *Elements* treat the plane without coordinates and without vectors. That two sides of a
-triangle are together greater than the third one is a theorem there, with a proof from the
-propositions on angles (Book I, Proposition 20, p. 23 of {cite}`EuclidFitzpatrick2008`). In
-Petrunin's book, distances are the basic notion of an axiomatic treatment of the plane, and the
-case of equality in the triangle inequality and the perpendicular bisector are derived from the
-congruence of triangles (Corollary 4.5 and Theorem 5.2 of {cite}`Petrunin2025`).
+Euclid's *Elements* treat the plane without coordinates and without vectors. The theorem that two
+sides of a triangle are together greater than the third is proved there from the propositions on
+angles (Book I, Proposition 20, p. 23 of {cite}`EuclidFitzpatrick2008`). Petrunin's book treats
+the plane axiomatically, with distances as the basic notion, and derives the case of equality in
+the triangle inequality and the theorem on the perpendicular bisector from the congruence of
+triangles (Corollary 4.5 and Theorem 5.2 of {cite}`Petrunin2025`).
 
-Bridson and Haefliger describe Euclidean space of dimension $n$ together with the sphere and
-hyperbolic space, as the model spaces of constant curvature. Their description of hyperplanes and
-reflections is the one of this page. They prove for all these spaces that congruent finite
+Bridson and Haefliger treat Euclidean space of dimension $n$, the sphere, and hyperbolic space
+together, as the model spaces of constant curvature. Their description of hyperplanes and
+reflections is the one used on this page. They prove for all these spaces that congruent finite
 families of points are related by an isometry, which can be chosen as a composition of reflections
 in hyperplanes, and that an isometry between two subsets extends to the whole space (Chapter I.2,
 Propositions 2.17 and 2.20 of {cite}`BridsonHaefliger1999`). They also determine the group of
 isometries of Euclidean space: it is the semidirect product of the group of translations and the
 orthogonal group (Chapter I.2, no. 2.23 and Theorem 2.24 of {cite}`BridsonHaefliger1999`).
 
-Stewart's theorem is on this page a special case of
+On this page Stewart's theorem is a special case of
 {prf:ref}`prop-distance-affine-combinations`(1). Its history is not treated here.
 
 % formalisation-note
 
 Euclidean affine spaces are formalised in Mathlib as torsors under the additive group of an inner product space of any dimension. Most results of this page are in the files `Basic.lean` and
 `Projection.lean` (Joseph Myers and Manuel Candales) and `PerpBisector.lean` (Yury Kudryashov and Joseph Myers) of the folder `Mathlib/Geometry/Euclidean`, and in the folder `Mathlib/LinearAlgebra/AffineSpace`.
-That the norm of the difference of two points defines a metric is in the file `Mathlib/Analysis/Normed/Group/AddTorsor.lean` (Joseph Myers and Yury Kudryashov). The case of equality in the triangle inequality, and the theorem that isometric maps are affine, are in the file
+The fact that the norm of the difference of two points defines a metric is in the file `Mathlib/Analysis/Normed/Group/AddTorsor.lean` (Joseph Myers and Yury Kudryashov). The case of equality in the triangle inequality, and the theorem that isometric maps are affine, are in the file
 `Mathlib/Analysis/Convex/StrictConvexBetween.lean` (Joseph Myers).
 {prf:ref}`thm-congruent-families` was not found in Mathlib. Its linear form, for two families of vectors with the same inner products, is in Tau Ceti, in the file `Gram/Rigidity.lean` of the folder `TauCeti/Analysis/InnerProductSpace` (by the Tau Ceti contributors).

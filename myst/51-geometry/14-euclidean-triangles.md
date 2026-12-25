@@ -5,12 +5,20 @@ description: "Angles between vectors and at a point, the laws of cosines and sin
 (sec-euclidean-triangles)=
 # Angles and triangles in Euclidean geometry
 
-A triangle is determined up to congruence by its three sides, by two sides and the angle between them, or by one side and two
-angles whose position with respect to this side is known. The laws of cosines and sines compute the other sides and angles.
-The three angles alone determine a triangle only up to similarity. The theorem of Pythagoras is the law of cosines for a right angle, and the three angles of a triangle always add up to two right angles, that is, to $\pi$.
+In Euclidean geometry the three angles of a triangle add up to two right angles, that is, to
+$\pi$, and the laws of cosines and sines relate the angles to the lengths of the sides. This page
+proves these theorems and the criteria for two triangles to be congruent or similar. The theorem
+of Pythagoras is the law of cosines for a right angle. The theorems hold in a Euclidean space of
+any dimension, but every triangle lies in a plane, so a reader can think of the plane throughout.
 
-For example, a triangle with sides of the lengths $3$, $4$, and $5$ has a right angle, because $3^2+4^2=5^2$
-({prf:ref}`thm-pythagoras`). A triangle with sides of the lengths $7$, $8$, and $13$ has an obtuse angle $\gamma$ opposite the longest side, and
+A triangle is determined up to congruence by its three sides, by two sides and the angle between
+them, or by one side and two angles whose position with respect to this side is known
+({prf:ref}`thm-triangle-congruence`). The laws of cosines and sines then give the other sides and
+angles. The three angles alone determine a triangle only up to similarity
+({prf:ref}`thm-triangle-similarity`).
+
+For example, a triangle with sides of lengths $3$, $4$, and $5$ has a right angle, because $3^2+4^2=5^2$
+({prf:ref}`thm-pythagoras`). A triangle with sides of lengths $7$, $8$, and $13$ has an obtuse angle $\gamma$ opposite the longest side, and
 $\cos\gamma=\frac{7^2+8^2-13^2}{2\cdot7\cdot8}=-\frac12$ by {prf:ref}`thm-law-of-cosines`.
 
 This page contains:
@@ -29,7 +37,7 @@ This page contains:
 - {prf:ref}`thm-triangle-congruence`: congruent triangles;
 - {prf:ref}`thm-triangle-similarity`: similar triangles.
 
-Throughout, $E$ is a Euclidean affine space with the space of vectors $V$ and the distance $d$ ({prf:ref}`def-euclidean-space`). It may have any dimension, although a triangle always lies in a plane.
+Throughout, $E$ is a Euclidean affine space of any dimension, with the space of vectors $V$ and the distance $d$ ({prf:ref}`def-euclidean-space`).
 Vectors of $V$ are denoted by $u$, $v$, $w$, and points of $E$ by capital letters.
 
 ## Angles
@@ -325,15 +333,17 @@ angle. They express the difference between the square on one side and the square
 sides as twice the area of a rectangle (Book II, Propositions 12 and 13, pp. 64–65 of
 {cite}`EuclidFitzpatrick2008`). The similarity of triangles is treated in Book VI, with the
 division of a right-angled triangle by its altitude into two triangles that are similar to it
-(Book VI, Propositions 4 to 6 and 8 of {cite}`EuclidFitzpatrick2008`). The law of sines is proved
-on this page by a computation with inner products. Its history is not treated here.
+(Book VI, Propositions 4 to 6 and 8 of {cite}`EuclidFitzpatrick2008`).
 
-In Petrunin's book the theorem of Pythagoras is proved by this division, and the author notes that
-the idea of the proof appears in Book X of the *Elements*. There the angles have a sign, and the
-sum of the angles is computed modulo $2\pi$ (Theorems 6.6 and 7.13 of {cite}`Petrunin2025`).
-Bridson and Haefliger define angles in arbitrary metric spaces by comparison with Euclidean
-triangles, for which they use the law of cosines (Chapter I.1, nos. 1.10 to 1.12 of
-{cite}`BridsonHaefliger1999`).
+In Petrunin's book the theorem of Pythagoras is proved by means of this division, and the author
+notes that the idea of the proof appears in Book X of the *Elements*. The angles in Petrunin's
+book have a sign, and the sum of the angles of a triangle is computed modulo $2\pi$ (Theorems 6.6
+and 7.13 of {cite}`Petrunin2025`). Bridson and Haefliger define angles in arbitrary metric spaces
+by comparison with Euclidean triangles, for which they use the law of cosines (Chapter I.1, nos.
+1.10 to 1.12 of {cite}`BridsonHaefliger1999`).
+
+On this page the law of sines is proved by a computation with inner products. Its history is not
+treated here.
 
 % formalisation-note
 

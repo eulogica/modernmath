@@ -1,13 +1,14 @@
 ---
-description: "Geometry, the area 51-XX of MSC2020 in ModernMath: Euclidean geometry with triangles, circles, and inversions, and the hyperbolic plane with its isometries, lines, polygons, and Fuchsian groups, and hyperbolic space of any dimension."
+description: "Geometry, the area 51-XX of MSC2020 in ModernMath: Euclidean geometry with triangles, circles, and inversions, the hyperbolic plane with its isometries, lines, polygons, and Fuchsian groups, and hyperbolic space of any dimension."
 ---
 
 (sec-about-geometry)=
 # Geometry
 
 This area of [ModernMath](#sec-modernmath) is the area 51-XX of MSC2020, the
-Mathematics Subject Classification. Its pages treat Euclidean geometry, with the distances, angles, triangles, and spheres of Euclidean spaces of any dimension, and
-hyperbolic geometry, that is, the hyperbolic plane, with its distance,
+Mathematics Subject Classification. Its pages treat Euclidean and hyperbolic geometry.
+Those on Euclidean geometry are about the distances, angles, triangles, and spheres of the plane
+and of Euclidean spaces of any dimension. Those on hyperbolic geometry are about the hyperbolic plane, with its distance,
 its isometries, its lines, its triangles and polygons, and its discrete groups of isometries, in the models of the upper half-plane and of the disc, and hyperbolic space of any dimension. Permanent tags assigned in this area begin
 with V.
 
@@ -18,12 +19,18 @@ with its sub-areas and subjects.
 
 *51Mxx Real and complex geometry* holds the pages on Euclidean and on hyperbolic geometry, which can be read independently of each other.
 
-The pages on Euclidean geometry begin with the points, vectors, and distances of a [Euclidean affine space](#sec-euclidean-affine-spaces), its lines and affine subspaces, and its reflections.
-Angles are defined by the inner product, and the laws of cosines and sines, the sum of the angles, and
-the criteria of congruence and similarity describe the [triangles](#sec-euclidean-triangles). The page on [spheres and circles](#sec-euclidean-spheres) contains the circumscribed sphere of a simplex, tangents, the power of a point,
-and the inscribed angles of a circle. The [circumcentre, the centroid, and the orthocentre of a triangle](#sec-triangle-centres) lie on the Euler line, and
-the nine-point circle is a special case of a sphere of a simplex. The [inversions in spheres](#sec-sphere-inversion-ptolemy-theorem) map spheres and hyperplanes to spheres and hyperplanes, and give
-Ptolemy's theorem.
+The pages on Euclidean geometry treat spaces of any dimension, and the plane as the case of
+dimension two. They begin with the points, vectors, and distances of a [Euclidean affine
+space](#sec-euclidean-affine-spaces), its lines and affine subspaces, and its reflections. Angles
+are defined by the inner product, and the [triangles](#sec-euclidean-triangles) are described by
+the laws of cosines and sines, the sum of the angles, and the criteria of congruence and
+similarity. The page on [spheres and circles](#sec-euclidean-spheres) treats the circumscribed
+sphere of a simplex, tangents, the power of a point, and the inscribed angles of a circle. The
+[circumcentre, the centroid, and the orthocentre of a triangle](#sec-triangle-centres) that is not
+equilateral lie on its Euler line, and the nine-point circle of a triangle is a special case of
+the Feuerbach sphere of a simplex. The [inversions in
+spheres](#sec-sphere-inversion-ptolemy-theorem) map spheres and hyperplanes to spheres and
+hyperplanes, if the centre of the inversion is disregarded, and lead to Ptolemy's theorem.
 
 The pages on hyperbolic geometry begin with the [upper half-plane and the formula for
 the hyperbolic distance](#sec-hyperbolic-plane). The [isometries of the hyperbolic
@@ -49,7 +56,7 @@ A Fuchsian group, that is, a discrete group of isometries of the plane that pres
 [Poincaré's polygon theorem](#sec-side-pairings) tells which polygons with a pairing of their sides
 are fundamental domains of a group, and gives a presentation of this group.
 
-The pages on Euclidean geometry rest on that of [inner product spaces and orthogonal projections](#sec-hilbert-spaces) in the area Functional analysis. The page on triangles also uses the [derivatives of functions of one variable](#sec-derivatives-one-variable), and the page on inversions uses the [derivatives of maps between
+The pages on Euclidean geometry rest on the theory of [inner product spaces and orthogonal projections](#sec-hilbert-spaces) in the area Functional analysis. The page on triangles also uses the [derivatives of functions of one variable](#sec-derivatives-one-variable), and the page on inversions uses the [derivatives of maps between
 normed spaces](#sec-frechet-derivative), both in the area Real functions. The pages on both geometries use the theory of [metric spaces](#sec-metric-spaces) and their
 [isometries](#sec-isometries) in the area General topology, and those on hyperbolic space rest also on that of
 [Riemannian metrics](#sec-riemannian-metrics-open-sets) in the area Differential geometry. Discrete groups of isometries of

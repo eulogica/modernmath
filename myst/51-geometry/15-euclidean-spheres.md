@@ -5,11 +5,18 @@ description: "Spheres and circles: the circumscribed sphere of a simplex, tangen
 (sec-euclidean-spheres)=
 # Spheres and circles in Euclidean geometry
 
-A sphere consists of the points at a fixed distance from a centre, and in a plane it is called a circle. This page treats
-the lines that meet or touch a sphere, the sphere through the vertices of a simplex, and the angles in a circle. The main result on angles is that a chord of a circle is seen under the
-same angle from all points of the circle on one side of the chord. This angle is half the angle at the centre if it is not obtuse. If it is obtuse, twice this angle and the angle at the centre add up to $2\pi$.
+A circle consists of the points of a plane at a fixed positive distance from one point, its
+centre, and a sphere is defined in the same way in a Euclidean space of any dimension. This page
+treats the lines that meet or touch a circle or a sphere, the circle through the vertices of a
+triangle, or more generally the sphere through the vertices of a simplex, and the angles in a
+circle. In the plane a sphere is a circle, and the theorems on spheres are theorems on circles.
 
-For example, the point $P=(13,0)$ has the distance $13$ from the centre of the circle $x^2+y^2=25$. The tangents from $P$ to this circle have the length
+The main result on angles is that a chord of a circle is seen under the same angle from all points
+of the circle on one side of the chord ({prf:ref}`thm-inscribed-angles`). If this angle is not
+obtuse, it is half the angle under which the chord is seen from the centre. If it is obtuse, twice
+this angle and the angle at the centre add up to $2\pi$.
+
+For example, the point $P=(13,0)$ has the distance $13$ from the centre of the circle $x^2+y^2=25$, whose radius is $5$. The tangents from $P$ to this circle have the length
 $\sqrt{13^2-5^2}=12$ ({prf:ref}`thm-tangents-to-spheres`), and every line through $P$ that meets the circle in two points $A$ and $B$ satisfies $d(P,A)\,d(P,B)=144$
 ({prf:ref}`thm-power-of-a-point`). For the line through the centre these distances are $8$ and $18$.
 
@@ -98,7 +105,7 @@ exactly one solution $p\in W$.
 (2) Let $F=A_0+q$ be the foot of the perpendicular from $P=A_0+p$ to $L$. Then $q\in W$ and $p-q\in W^\perp$, so $\langle p,a_i\rangle=\langle q,a_i\rangle$ for all $i$. Hence $p$ solves the equations if and only if $q$ does, and by (1) this means that $F=O$.
 :::
 
-In particular three points that are not collinear lie on exactly one circle of their plane. By (2), the points of $E$ that have the same distance from the vertices of a triangle in a space of dimension $3$ form the line through the circumcentre that is orthogonal to the plane of the triangle.
+In particular three points that are not collinear lie on exactly one circle of their plane. If $E$ has dimension $3$, then by (2) the points of $E$ that have the same distance from the three vertices of a triangle form the line through its circumcentre that is orthogonal to its plane.
 
 ## Tangents, and the power of a point
 
@@ -176,7 +183,7 @@ by {prf:ref}`prop-foot-of-perpendicular`(2). Since $A-P$ and $B-P$ are multiples
 By (1), applied in this plane, both $\langle C-P,D'-P\rangle$ and $\langle A-P,B-P\rangle$ are the power of $P$ with respect to $K$. So $\langle C-P,D'-P\rangle=\langle C-P,D-P\rangle$. Since $D$ and $D'$ lie on the line $P+\mathbb{R}(C-P)$ and $C\ne P$, we get $D=D'\in K$.
 :::
 
-The condition in (3) says that $d(P,A)\,d(P,B)=d(P,C)\,d(P,D)$, and that $P$ lies either between $A$ and $B$ and between $C$ and $D$, or neither between $A$ and $B$ nor between $C$ and $D$. Panel (b) of {numref}`fig-inscribed-angles` shows (1) and (2) for a point outside a circle.
+The condition in (3) says that $d(P,A)\,d(P,B)=d(P,C)\,d(P,D)$, and that $P$ lies either both between $A$ and $B$ and between $C$ and $D$, or neither between $A$ and $B$ nor between $C$ and $D$. Panel (b) of {numref}`fig-inscribed-angles` shows (1) and (2) for a point outside a circle.
 
 :::{prf:proposition} Two spheres
 :label: prop-radical-hyperplane
@@ -205,7 +212,7 @@ In a Euclidean plane the radical hyperplane is a line, the *radical axis* of the
 :alt: Left: a circle with a chord; the angles over the chord at two points of one arc are equal, the angle at the centre is twice as large, and the angle at a point of the other arc is supplementary. Right: a tangent and a line that meets the circle in two points, both from a point outside
 :width: 100%
 
-(a) The angles of {prf:ref}`thm-inscribed-angles` over the chord $[A,B]$, where $\theta=\angle APB<\frac\pi2$. The points $P$ and $P'$ lie on the same side of the chord, and $Q$ lies on the other side. (b) The tangent $PT$ and a line through $P$ that meets the circle in $A$ and $B$, as in {prf:ref}`thm-power-of-a-point`: here $d(P,T)^2=d(P,A)\,d(P,B)=d(O,P)^2-d(O,T)^2$.
+(a) The angles of {prf:ref}`thm-inscribed-angles` over the chord $[A,B]$, where $\theta=\angle APB<\frac\pi2$. The angles at $P$ and $P'$, two points on the same side of the chord, are equal. The angle at $Q$, a point on the other side, is $\pi-\theta$, and the angle at the centre $O$ is $2\theta$. (b) The tangent $PT$ and a line through $P$ that meets the circle in $A$ and $B$, as in {prf:ref}`thm-power-of-a-point`: here $d(P,T)^2=d(P,A)\,d(P,B)=d(O,P)^2-d(O,T)^2$.
 :::
 
 :::{prf:lemma} Points that see a segment under a given angle
@@ -252,7 +259,9 @@ $K$ to the circle with the radius $r=\frac a{\sin(\pi-\theta)}$ and the centre $
 (3) We have $\langle A-O,B-O\rangle=h^2-a^2$, so $\cos\angle AOB=\cos^2\theta-\sin^2\theta=\cos2\theta=\cos(2\pi-2\theta)$. One of the numbers $2\theta$ and $2\pi-2\theta$ lies in $[0,\pi]$, and it is the angle $\angle AOB$.
 :::
 
-So all points of the circle on one side of the chord see it under the same angle, and the opposite angles $\angle APB$ and $\angle AQB$ of a quadrilateral $APBQ$ inscribed in a circle, with $P$ and $Q$ on opposite sides of the line through $A$ and $B$, add up to $\pi$.
+So the chord $[A,B]$ is seen under the same angle from all points of the circle on one side of it.
+If a quadrilateral $APBQ$ is inscribed in the circle, with $P$ and $Q$ on opposite sides of the
+line through $A$ and $B$, then its opposite angles $\angle APB$ and $\angle AQB$ add up to $\pi$.
 
 :::{prf:corollary} Circumradius and the law of sines
 :label: cor-circumradius
@@ -299,12 +308,13 @@ equations between areas of rectangles and squares (Book III, Propositions 35 to 
 Book IV (Book IV, Proposition 5, p. 114 of {cite}`EuclidFitzpatrick2008`).
 
 If angles have a sign and are considered modulo $2\pi$, the cases of the theorem on inscribed
-angles become one statement: a point $P$ outside $\{X,Y\}$ lies on a circle through $X$ and $Y$
-with the centre $O$ if and only if twice the angle at $P$ is the angle at $O$. In this form the
-theorem is in Petrunin's book, together with the theorems on the circumscribed circle and on
-tangents (Theorems 8.1, 9.1, and 9.2, and Lemma 5.22 of {cite}`Petrunin2025`). The power of a
-point is there an exercise (Exercise 9.3 of {cite}`Petrunin2025`), and the equivalence in Thales'
-theorem is a corollary (Corollary 9.8 of {cite}`Petrunin2025`).
+angles become one statement: if $X$ and $Y$ are two points of a circle with the centre $O$, then a
+point $P$ outside $\{X,Y\}$ lies on this circle if and only if twice the angle at $P$ is the angle
+at $O$. In this form the theorem is in Petrunin's book, together with the theorems on the
+circumscribed circle and on tangents (Theorems 8.1, 9.1, and 9.2, and Lemma 5.22 of
+{cite}`Petrunin2025`). The power of a point is an exercise there (Exercise 9.3 of
+{cite}`Petrunin2025`), and the equivalence in Thales' theorem is a corollary (Corollary 9.8 of
+{cite}`Petrunin2025`).
 
 % formalisation-note
 

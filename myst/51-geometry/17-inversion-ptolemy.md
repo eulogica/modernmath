@@ -5,11 +5,19 @@ description: "The inversion in a sphere: its effect on distances, spheres, hyper
 (sec-sphere-inversion-ptolemy-theorem)=
 # Inversion in a sphere and Ptolemy's theorem
 
-The inversion in a sphere with the centre $O$ and the radius $r$ moves every point $P\ne O$ along the ray from $O$ through $P$ to the point at the distance $r^2/d(O,P)$ from $O$. It exchanges the
-points outside the sphere and the points inside that are different from $O$. If $O$ is disregarded, it maps spheres and hyperplanes to spheres and hyperplanes, and it preserves the angles between curves.
+The inversion in a circle with the centre $O$ and the radius $r$ moves every point $P\ne O$ of the
+plane along the ray from $O$ through $P$ to the point at the distance $r^2/d(O,P)$ from $O$. The
+inversion in a sphere is defined in the same way in a Euclidean space of any dimension. An
+inversion exchanges the points outside the circle or sphere and the points inside that are
+different from $O$. If $O$ is disregarded, it maps circles and lines of the plane to circles and
+lines, and in general spheres and hyperplanes to spheres and hyperplanes, and it preserves the
+angles between curves.
 
-Although an inversion does not preserve distances, it changes them in a simple way. The triangle inequality for the images of three points is therefore an inequality for the six distances between
-four points, Ptolemy's inequality. Equality holds for a convex quadrilateral with its vertices on a circle: there the product of the diagonals is the sum of the products of the opposite sides.
+Although an inversion does not preserve distances, it changes them in a simple way. The triangle
+inequality for the images of three points therefore becomes an inequality for the six distances
+between four points, namely these three points and the centre $O$. This is Ptolemy's inequality.
+Equality holds for a convex quadrilateral with its vertices on a circle: the product of its
+diagonals is the sum of the products of its opposite sides. This is Ptolemy's theorem.
 
 For example, the inversion in the circle $x^2+y^2=1$ maps the point $(x,y)\ne(0,0)$ to $\bigl(\frac x{x^2+y^2},\frac y{x^2+y^2}\bigr)$. It maps the line $x=1$ to the circle with the diameter from $(0,0)$ to $(1,0)$, without the point $(0,0)$.
 
@@ -65,7 +73,7 @@ We take square roots and multiply by $r^2$.
 :alt: The inversion in a circle: a line outside the circle is mapped to a smaller circle that passes through the centre
 :width: 100%
 
-The inversion in a circle with the centre $O$ maps the line $H$ to the circle $T$ without $O$, as in {prf:ref}`thm-inversion-of-spheres`(2). The point $\iota(P)$ lies on the segment $[O,P]$, and the angle at $\iota(P)$ between $O$ and $\iota(F)$ is right.
+The inversion in a circle with the centre $O$ maps the line $H$ to the circle $T$ without $O$, as in {prf:ref}`thm-inversion-of-spheres`(2), where $F$ is the foot of the perpendicular from $O$ to $H$. The point $\iota(P)$ lies on the segment $[O,P]$, and the angle at $\iota(P)$ between $O$ and $\iota(F)$ is right.
 :::
 
 :::{prf:theorem} Images of hyperplanes and spheres
