@@ -1,7 +1,7 @@
 \section{Bessel potential spaces}\label{sec:bessel-potential-spaces}
 
 The Bessel potential space $H^{s,p}$ consists of the tempered distributions $u$ on $\mathbb{R}^n$ for which $(1-\Delta)^{s/2}u$ is a function in $L^p$. Here the order $s$ can be any real number, and $(1-\Delta)^{s/2}$ is the operator that multiplies the Fourier transform with $(1+|\xi|^2)^{s/2}$. For $s=k\in\mathbb{N}$ and $1<p<\infty$ these are the Sobolev spaces
-$W^{k,p}(\mathbb{R}^n)$, and for $p=2$ and $0<s<1$ they are the fractional Sobolev spaces $W^{s,2}(\mathbb{R}^n)$. For negative $s$ the elements of $H^{s,p}$ are in general not functions. The spaces of negative order are the duals of the spaces of positive order.
+$W^{k,p}(\mathbb{R}^n)$, and for $p=2$ and $0<s<1$ they are the fractional Sobolev spaces $W^{s,2}(\mathbb{R}^n)$. For negative $s$ the elements of $H^{s,p}$ are in general not functions. For $1<p\le\infty$ the space $H^{-s,p}$ is the dual of $H^{s,p'}$, where $p'$ is the conjugate exponent.
 
 This page contains:
 \begin{itemize}
@@ -50,7 +50,7 @@ Let $s,t\in\mathbb{R}$ and $1\le p\le\infty$.
 \subsection{Bessel kernels and embeddings}
 
 \begin{theorem}[Bessel kernels]\label{thm:bessel-kernel}
-\uses{def:bessel-potential-space, def:fourier-transform, prop:young-convolution}
+\uses{def:bessel-potential-space, def:fourier-transform, prop:young-convolution, def:weak-derivative-higher-order, thm:lp-spaces}
 \origin{\cite[Chapter~II, Section~4, (4,1)--(4,7)]{AronszajnSmith1961} (with a Bessel function instead of the integral, and without items (2) and~(5))}
 For $a>0$ and $x\in\mathbb{R}^n$ let
 \[
@@ -63,10 +63,11 @@ G_a(x)=\frac1{\Gamma(a/2)}\int_0^\infty t^{a/2-1}\,e^{-t}\,h_t(x)\,dt,\qquad\tex
 \item If $1\le q\le\infty$ and $\frac1q>1-\frac an$, then $G_a\in L^q$.
 \item The function $G_a$ is infinitely differentiable on $\mathbb{R}^n\setminus\{0\}$. For $|\alpha|<a$ the derivative $\partial^\alpha G_a$ is integrable, it is the $\alpha$-th weak derivative of $G_a$ on $\mathbb{R}^n$, and $|\partial^\alpha G_a(x)|\le C\,G_{a-|\alpha|}(x/\sqrt2)$ for $x\ne0$ with a constant $C$ that does not depend on $x$.
 \end{enumerate}
+For $a\le n$ we have $G_a(0)=\infty$, and all other values of $G_a$ are finite.
 \end{theorem}
 
 \begin{proof}
-\uses{lem:fourier-gaussian, prop:fourier-multipliers, prop:fourier-rules, thm:fourier-inversion, thm:lp-spaces}
+\uses{lem:fourier-gaussian, prop:fourier-multipliers, prop:fourier-rules, thm:fourier-inversion, prop:young-convolution}
 We use that $\int_0^\infty t^{a/2-1}\,e^{-\lambda t}\,dt=\Gamma(a/2)\,\lambda^{-a/2}$ for $\lambda>0$.
 
 (1) By Lemma~\ref{lem:fourier-gaussian}, with $\frac1{4t}$ in the place of $t$, we have $\widehat{h_t}(\xi)=(2\pi)^{-n/2}\,e^{-t|\xi|^2}$. In particular $\int h_t\,dx=(2\pi)^{n/2}\,\widehat{h_t}(0)=1$. By an exchange of the integrals $\int G_a\,dx=1$ and
@@ -76,7 +77,7 @@ We use that $\int_0^\infty t^{a/2-1}\,e^{-\lambda t}\,dt=\Gamma(a/2)\,\lambda^{-
 
 (2) This is Proposition~\ref{prop:fourier-multipliers}(4) for $k=G_a$ and $m=(2\pi)^{n/2}\,\widehat{G_a}=\langle\xi\rangle^{-a}$.
 
-(3) Both sides are integrable, and they have the same Fourier transform by (1) and Proposition~\ref{prop:fourier-rules}(3). So they agree almost everywhere (Theorem~\ref{thm:fourier-inversion}(2)).
+(3) Both sides are integrable (Proposition~\ref{prop:young-convolution}), and they have the same Fourier transform by (1) and Proposition~\ref{prop:fourier-rules}(3). So they agree almost everywhere (Theorem~\ref{thm:fourier-inversion}(2)).
 
 (4) For $a>n$ the function $G_a$ is bounded by $G_a(0)<\infty$ and integrable, so it belongs to all $L^q$. Let $a\le n$, so that $q<\infty$. For $|x|\ge1$ we have $t+\frac{|x|^2}{4t}\ge|x|$, hence $e^{-t-|x|^2/(4t)}\le e^{-|x|/2}\,e^{-t/2-1/(8t)}$, and so $G_a(x)\le C\,e^{-|x|/2}$. Let $0<|x|<1$, and choose $b$ with $0<b\le a$, $b<n$, and
 $\frac1q>1-\frac bn$. The part of the integral over $t>1$ is bounded. For $t\le1$ we have $t^{a/2-1}\le t^{b/2-1}$, and with the substitution $\tau=|x|^2/(4t)$ this part of the integral is at most
@@ -125,11 +126,11 @@ for all $|\alpha|\le k$ and all $u\in H^{s,p}$.
 Item (2) is given here without proof. It is the only case with $1<p\le q<\infty$ and $\frac1q\ge\frac1p-\frac sn$ that (1) leaves out.
 
 \begin{proof}
-\uses{thm:bessel-kernel, prop:young-convolution, prop:bessel-potential-structure, prop:fourier-multipliers, cor:bessel-potential-inclusions}
+\uses{thm:bessel-kernel, prop:young-convolution, prop:bessel-potential-structure, prop:fourier-multipliers, prop:schwartz-space, cor:bessel-potential-inclusions}
 \source{\cite[Chapter~II, Section~10, 1)]{AronszajnSmith1961} (for (2))}
 (1) Let $\frac1r=1+\frac1q-\frac1p$. Then $1\le r\le\infty$ and $\frac1r>1-\frac sn$, so $G_s\in L^r$ by Theorem~\ref{thm:bessel-kernel}(4). By Proposition~\ref{prop:young-convolution} and Theorem~\ref{thm:bessel-kernel}(2) we get $\|u\|_q=\|G_s*\Lambda^su\|_q\le\|G_s\|_r\,\|\Lambda^su\|_p$.
 
-(3) First let $u\in\mathcal{S}$. Then $v=\Lambda^su\in\mathcal{S}$ by Proposition~\ref{prop:fourier-multipliers}(1), and $u=G_s*v$. Let $|\alpha|\le k$. Then $\partial^\alpha u=G_s*\partial^\alpha v=(\partial^\alpha G_s)*v$, where the second equation follows from the definition of the weak derivative in Theorem~\ref{thm:bessel-kernel}(5) for $v\in C_c^\infty$, and for $v\in\mathcal{S}$ by density. By items (4) and~(5) of
+(3) First let $u\in\mathcal{S}$. Then $v=\Lambda^su\in\mathcal{S}$ by Proposition~\ref{prop:fourier-multipliers}(1), and $u=G_s*v$. Let $|\alpha|\le k$. Then $\partial^\alpha u=G_s*\partial^\alpha v=(\partial^\alpha G_s)*v$, where the second equation follows from the definition of the weak derivative in Theorem~\ref{thm:bessel-kernel}(5) for $v\in C_c^\infty$, and for $v\in\mathcal{S}$ by density (Proposition~\ref{prop:schwartz-space}). By items (4) and~(5) of
 that theorem $\partial^\alpha G_s\in L^{p'}$, because $\frac1{p'}=1-\frac1p>1-\frac{s-k}n$. So $|\partial^\alpha u|\le\|\partial^\alpha G_s\|_{p'}\,\|v\|_p$ by Hölder's inequality. This is the estimate, with $C=\max_{|\alpha|\le k}\|\partial^\alpha G_s\|_{p'}$.
 
 Now let $u\in H^{s,p}$. There are $u_j\in\mathcal{S}$ with $u_j\to u$ in $H^{s,p}$ (Proposition~\ref{prop:bessel-potential-structure}(3)). By the estimate for $u_i-u_j$ the functions $\partial^\alpha u_j$ with $|\alpha|\le k$ converge uniformly. So their limits are the derivatives $\partial^\alpha w$ of a $k$ times continuously differentiable function $w$, and they tend to $0$ at
@@ -215,14 +216,14 @@ Let $s>\frac n2$. For $u,v\in H^{s,2}$ the product $uv$ belongs to $H^{s,2}$, an
 \end{theorem}
 
 \begin{proof}
-\uses{thm:bessel-potential-fourier, thm:bessel-potential-embedding, prop:young-convolution, prop:fourier-rules, prop:bessel-potential-structure, thm:fourier-inversion}
+\uses{thm:bessel-potential-fourier, thm:bessel-potential-embedding, prop:young-convolution, prop:fourier-rules, prop:bessel-potential-structure, prop:functions-tempered-distributions, thm:fourier-inversion}
 First let $u,v\in\mathcal{S}$. By Proposition~\ref{prop:fourier-rules}(3) for $\widehat u$ and $\widehat v$ and by Theorem~\ref{thm:fourier-inversion} we have $\mathcal{F}(uv)=(2\pi)^{-n/2}\,\widehat u*\widehat v$. From $\langle\xi\rangle\le\langle\xi-\eta\rangle+\langle\eta\rangle$ we get $\langle\xi\rangle^s\le2^s\,(\langle\xi-\eta\rangle^s+\langle\eta\rangle^s)$, and so
 \[
 \langle\xi\rangle^s\,|\mathcal{F}(uv)|\le2^s\,\bigl((\langle\cdot\rangle^s|\widehat u|)*|\widehat v|+|\widehat u|*(\langle\cdot\rangle^s|\widehat v|)\bigr)(\xi).
 \]
 By Proposition~\ref{prop:young-convolution} the norm of the right-hand side in $L^2$ is at most $2^s\,(\|u\|_{H^{s,2}}\,\|\widehat v\|_1+\|\widehat u\|_1\,\|v\|_{H^{s,2}})$. As $2s>n$, Hölder's inequality gives $\|\widehat v\|_1\le\|\langle\xi\rangle^{-s}\|_2\,\|v\|_{H^{s,2}}$, and the same for $u$. By Theorem~\ref{thm:bessel-potential-fourier}(1) this proves the estimate.
 
-For general $u$ and $v$ let $u_j,v_j\in\mathcal{S}$ converge to $u$ and $v$ in $H^{s,2}$. By the estimate $(u_jv_j)$ is a Cauchy sequence in $H^{s,2}$. By Theorem~\ref{thm:bessel-potential-embedding}(3) we have $u_j\to u$ and $v_j\to v$ uniformly, so $u_jv_j\to uv$ uniformly. Hence $uv$ is the limit of $(u_jv_j)$ in $H^{s,2}$ (Proposition~\ref{prop:bessel-potential-structure}(2)).
+For general $u$ and $v$ let $u_j,v_j\in\mathcal{S}$ converge to $u$ and $v$ in $H^{s,2}$. By the estimate $(u_jv_j)$ is a Cauchy sequence in $H^{s,2}$. By Theorem~\ref{thm:bessel-potential-embedding}(3) we have $u_j\to u$ and $v_j\to v$ uniformly, so $u_jv_j\to uv$ uniformly, and hence in $\mathcal{S}'$ (Proposition~\ref{prop:functions-tempered-distributions}). So $uv$ is the limit of $(u_jv_j)$ in $H^{s,2}$ (Proposition~\ref{prop:bessel-potential-structure}(2)).
 \end{proof}
 
 \begin{theorem}[Rellich theorem for Bessel potential spaces]\label{thm:bessel-potential-rellich}
@@ -236,7 +237,7 @@ Let $(u_j)$ be a sequence in $H^{s,2}$ with $\|u_j\|_{H^{s,2}}\le1$, and let $w_
 \[
 \widehat{w_j}(\xi)=(2\pi)^{-n/2}\int\widehat\varphi(\xi-\eta)\,\widehat{u_j}(\eta)\,d\eta.
 \]
-This was shown for $u_j\in\mathcal{S}$ in the proof of that proposition, and it carries over to $H^{s,2}$ by density, because the integral is at most $\|\widehat\varphi(\xi-\cdot)\,\langle\cdot\rangle^{-s}\|_2\,\|u_j\|_{H^{s,2}}$. We take the right-hand side as the definition of $\widehat{w_j}$ for all $\xi$. The same bound for $\widehat\varphi$ and its first derivatives
+This was shown for $u_j\in\mathcal{S}$ in the proof of that proposition, and it carries over to $H^{s,2}$ by density, because the integral is at most $\|\widehat\varphi(\xi-\cdot)\,\langle\cdot\rangle^{-s}\|_2\,\|u_j\|_{H^{s,2}}$. As $\langle\eta\rangle^{-s}\le2^{|s|}\,\langle\xi-\eta\rangle^{|s|}\,\langle\xi\rangle^{-s}$, the first norm is bounded for $\xi$ in a ball. We take the right-hand side as the definition of $\widehat{w_j}$ for all $\xi$. The same bound for $\widehat\varphi$ and its first derivatives
 shows that the functions $\widehat{w_j}$ are differentiable, and that they and their gradients are bounded on every ball by a constant that does not depend on $j$. By the Arzelà--Ascoli theorem (Corollary~\ref{cor:arzela-ascoli-sequences}) for the closed balls of radius $1,2,3,\dots$ around $0$ and a diagonal argument, a subsequence converges uniformly on every ball. We denote it by
 $(w_j)$ again. For $R>0$ we have, by Theorem~\ref{thm:bessel-potential-fourier}(1),
 \[

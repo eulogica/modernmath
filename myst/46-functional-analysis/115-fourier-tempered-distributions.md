@@ -14,7 +14,7 @@ This page contains:
 * Fourier multipliers ({prf:ref}`def-fourier-multiplier` and {prf:ref}`prop-fourier-multipliers`).
 
 **Conventions.** Throughout, $n\ge1$, and all functions are complex-valued. We write $x\cdot y$ for the inner product and $|x|$ for the Euclidean norm of $\mathbb{R}^n$. Integrals and null sets refer to Lebesgue measure on $\mathbb{R}^n$, functions that are equal almost everywhere are identified, and $L^p=L^p(\mathbb{R}^n)$ is the space of {prf:ref}`thm-lp-spaces` with complex scalars. The conjugate exponent
-of $p$ is $p'$. A complex-valued function is a *test function* on $\mathbb{R}^n$ if it is infinitely differentiable with compact support; the space of these functions is $C_c^\infty$ on this page. The results of [](#sec-sobolev-spaces) on real-valued functions apply to complex-valued ones, by consideration of real and imaginary parts. In particular $C_c^\infty$ is dense in $L^p$ for
+of $p$ is $p'$. A complex-valued function is a *test function* on $\mathbb{R}^n$ if it is infinitely differentiable with compact support; the space of these functions is $C_c^\infty$ on this page. The definitions and results of [](#sec-sobolev-spaces) and [](#sec-sobolev-spaces-higher-order) on real-valued functions apply to complex-valued ones, by consideration of real and imaginary parts. In particular $C_c^\infty$ is dense in $L^p$ for
 $p<\infty$ ({prf:ref}`lem-mollification`). Multi-indices, the monomials $x^\alpha$, and the derivatives $\partial^\alpha$ are as on [](#sec-sobolev-spaces-higher-order). We write $(i\xi)^\alpha=i^{|\alpha|}\xi^\alpha$. The integral of $(1+|x|^2)^{-N}$ over $\mathbb{R}^n$ is finite for $2N>n$.
 
 ## The Fourier transform of integrable functions
@@ -40,7 +40,7 @@ belongs to $L^q$, with $\|f*g\|_q\le\|f\|_r\,\|g\|_p$. In particular $\|f*g\|_p\
 :::
 
 :::{prf:proof}
-If $q=\infty$, then $r=p'$, and this is Hölder's inequality. Let $q<\infty$. Then $p,r<\infty$. The numbers $\frac1q$, $1-\frac1p$, and $1-\frac1r$ are at least $0$ and have sum $1$, and
+If $q=\infty$, then $r=p'$, and this is Hölder's inequality ({prf:ref}`thm-lp-spaces`). Let $q<\infty$. Then $p,r<\infty$. The numbers $\frac1q$, $1-\frac1p$, and $1-\frac1r$ are at least $0$ and have sum $1$, and
 $$
 |f(x-y)|\,|g(y)|=\bigl(|f(x-y)|^r\,|g(y)|^p\bigr)^{1/q}\,\bigl(|f(x-y)|^r\bigr)^{1-1/p}\,\bigl(|g(y)|^p\bigr)^{1-1/r},
 $$
@@ -77,11 +77,11 @@ The statement in (1) that $\widehat f$ tends to $0$ at infinity is called the *R
 :::{prf:definition} Schwartz space
 :label: def-schwartz-space
 
-For an infinitely differentiable function $f$ on $\mathbb{R}^n$ and $N\ge0$ let
+For an infinitely differentiable function $f$ on $\mathbb{R}^n$ and an integer $N\ge0$ let
 $$
 p_N(f)=\max_{|\alpha|\le N}\,\sup_{x\in\mathbb{R}^n}\,(1+|x|^2)^N\,|\partial^\alpha f(x)|.
 $$
-The function $f$ is *rapidly decreasing* if $p_N(f)<\infty$ for all $N\ge0$. The *Schwartz space* $\mathcal{S}$ is the vector space of all these functions with the topology that is defined by the norms $p_0\le p_1\le p_2\le\cdots$.
+The function $f$ is *rapidly decreasing* if $p_N(f)<\infty$ for all $N$. The *Schwartz space* $\mathcal{S}$ is the vector space of all these functions with the topology that is defined by the norms $p_0\le p_1\le p_2\le\cdots$.
 :::
 
 An infinitely differentiable function $m$ on $\mathbb{R}^n$ has *temperate growth* if for every multi-index $\alpha$ there are numbers $C$ and $N$ with $|\partial^\alpha m(x)|\le C\,(1+|x|^2)^N$ for all $x$. Examples are the polynomials, the functions $e^{ih\cdot x}$ for $h\in\mathbb{R}^n$, and the functions $(1+|x|^2)^a$ for $a\in\mathbb{R}$. Products of functions of temperate growth have
@@ -107,7 +107,7 @@ $\partial^\alpha f_j\to\partial^\alpha f$ for all $\alpha$. It follows that $p_N
 Let $f\in\mathcal{S}$, and let $\zeta$ be a test function that is equal to $1$ on the unit ball. For $0<r\le1$ let $f_r(x)=\zeta(rx)\,f(x)$. The function $f-f_r$ vanishes for $|x|\le1/r$, and by the Leibniz rule $(1+|x|^2)^N|\partial^\alpha(f-f_r)(x)|\le C\,(1+|x|^2)^{-1}\,p_{N+1}(f)$ for $|\alpha|\le N$, with a constant $C$ that does not depend on $r$. So
 $p_N(f-f_r)\le C\,r^2\,p_{N+1}(f)\to0$ for $r\to0$.
 
-(3) This is clear for $p=\infty$, with $N=0$. For $p<\infty$ let $N$ be an integer with $2Np>n$. Then $\|f\|_p\le p_N(f)\,\bigl(\int(1+|x|^2)^{-Np}\,dx\bigr)^{1/p}$. The density holds because $C_c^\infty$ is dense in $L^p$.
+(3) This is clear for $p=\infty$, with $N=0$. For $p<\infty$ let $N$ be an integer with $2Np>n$. Then $\|f\|_p\le p_N(f)\,\bigl(\int(1+|x|^2)^{-Np}\,dx\bigr)^{1/p}$. The density holds because $C_c^\infty$ is dense in $L^p$ ({prf:ref}`lem-mollification`(4)).
 :::
 
 :::{prf:proposition} Fourier transform of rapidly decreasing functions
@@ -148,7 +148,7 @@ $n>1$ the function $\gamma$ is a product of functions of one variable, and so is
 :::
 
 :::{prf:proof}
-(1) Let $f\in\mathcal{S}$ and $\gamma(x)=e^{-|x|^2/2}$. For $\lambda>0$ we apply {prf:ref}`prop-fourier-rules`(4) to $f$ and $x\mapsto\gamma(x/\lambda)$, whose Fourier transform is $\lambda^n\gamma(\lambda\xi)$, and substitute $\lambda\xi=y$:
+(1) Let $f\in\mathcal{S}$ and $\gamma(x)=e^{-|x|^2/2}$. For $\lambda>0$ we apply {prf:ref}`prop-fourier-rules`(4) to $f$ and $x\mapsto\gamma(x/\lambda)$, whose Fourier transform is $\lambda^n\gamma(\lambda\xi)$ ({prf:ref}`lem-fourier-gaussian`), and substitute $\lambda\xi=y$:
 $$
 \int\widehat f(\xi)\,\gamma(\xi/\lambda)\,d\xi=\int f(y/\lambda)\,\gamma(y)\,dy.
 $$
@@ -176,7 +176,7 @@ We write $\widehat f=\mathcal{F}f$ for $f\in L^2$ too. The inverse of $\mathcal{
 :::
 
 :::{prf:proof}
-Let $f,g\in\mathcal{S}$. The inversion theorem for $f$ and an exchange of the integrals give
+Let $f,g\in\mathcal{S}$. The inversion formula ({prf:ref}`thm-fourier-inversion`) for $f$ and an exchange of the integrals give
 $$
 \int f\,\overline g\,dx=\int\widehat f(\xi)\;\overline{(2\pi)^{-n/2}\int g(x)\,e^{-ix\cdot\xi}\,dx}\;d\xi=\int\widehat f\;\overline{\widehat g}\,d\xi.
 $$
@@ -233,7 +233,7 @@ These functionals are continuous because the corresponding maps on $\mathcal{S}$
 
 :::{prf:proof}
 (1) By {prf:ref}`thm-fourier-inversion`(1) the maps $\varphi\mapsto\widehat\varphi$ and $\varphi\mapsto\check\varphi$ of $\mathcal{S}$ are inverse to each other, and hence so are their adjoints $u\mapsto\widehat u$ and $u\mapsto\check u$, which are continuous. For $f\in L^1$ the claim is that $\int f\,\widehat\varphi\,dx=\int\widehat f\,\varphi\,dx$ for all $\varphi\in\mathcal{S}$, which is
-{prf:ref}`prop-fourier-rules`(4). For fixed $\varphi$ both sides are continuous in $f$ for the norm of $L^2$, so the equation holds for $f\in L^2$, because $L^1\cap L^2$ is dense in $L^2$.
+{prf:ref}`prop-fourier-rules`(4). For fixed $\varphi$ both sides are continuous in $f$ for the norm of $L^2$ ({prf:ref}`thm-fourier-plancherel`), so the equation holds for $f\in L^2$, because $L^1\cap L^2$ is dense in $L^2$.
 
 (2) For $\varphi\in\mathcal{S}$ we have by {prf:ref}`prop-fourier-schwartz`
 $$
@@ -241,13 +241,13 @@ $$
 $$
 because $(-1)^{|\alpha|}\,i^{-|\alpha|}=i^{|\alpha|}$. In the same way $\widehat{x^\alpha u}(\varphi)=u(x^\alpha\widehat\varphi)=i^{-|\alpha|}\,u(\mathcal{F}(\partial^\alpha\varphi))=i^{-|\alpha|}\,(-1)^{|\alpha|}\,(\partial^\alpha\widehat u)(\varphi)$.
 
-(3) The function $g$ is the $\alpha$-th weak derivative of $f$ if and only if the tempered distributions $\partial^\alpha f$ and $g$ agree on all test functions. As $C_c^\infty$ is dense in $\mathcal{S}$, this means that they are equal.
+(3) The function $g$ is the $\alpha$-th weak derivative of $f$ if and only if the tempered distributions $\partial^\alpha f$ and $g$ agree on all test functions. As $C_c^\infty$ is dense in $\mathcal{S}$ ({prf:ref}`prop-schwartz-space`(1)), this means that they are equal.
 :::
 
 :::{prf:example} Constants and the evaluation at a point
 :label: ex-fourier-delta
 
-The *Dirac distribution* $\delta(\varphi)=\varphi(0)$ is tempered, and it is not a function. For a function $f$ with $\int f\varphi\,dx=\varphi(0)$ for all $\varphi\in\mathcal{S}$ would vanish almost everywhere on $\mathbb{R}^n\setminus\{0\}$ by {prf:ref}`lem-fundamental-lemma-calculus-variations`. We have $\widehat\delta(\varphi)=\widehat\varphi(0)=(2\pi)^{-n/2}\int\varphi\,dx$, so
+The *Dirac distribution* $\delta(\varphi)=\varphi(0)$ is tempered, and it is not a function in the sense of {prf:ref}`prop-functions-tempered-distributions`. For a function $f$ with $\int f\varphi\,dx=\varphi(0)$ for all $\varphi\in\mathcal{S}$ would vanish almost everywhere on $\mathbb{R}^n\setminus\{0\}$ by {prf:ref}`lem-fundamental-lemma-calculus-variations`. We have $\widehat\delta(\varphi)=\widehat\varphi(0)=(2\pi)^{-n/2}\int\varphi\,dx$, so
 $\widehat\delta$ is the constant function $(2\pi)^{-n/2}$, and by {prf:ref}`thm-fourier-tempered` the constant function $1$ has the Fourier transform $(2\pi)^{n/2}\,\delta$. Hence the Fourier transform of the polynomial $x^\alpha$ is $(2\pi)^{n/2}\,i^{|\alpha|}\,\partial^\alpha\delta$.
 :::
 
@@ -275,7 +275,7 @@ Let $m$ and $m'$ be functions of temperate growth.
 :::
 
 :::{prf:proof}
-(1) The map $m(D)$ is the composition of $\mathcal{F}$, the multiplication with $m$, and $\mathcal{F}^{-1}$, and these are continuous on $\mathcal{S}'$ and on $\mathcal{S}$. For $\varphi\in\mathcal{S}$ we have $(m(D)u)(\varphi)=(m\,\widehat u)(\check\varphi)=u(\mathcal{F}(m\,\check\varphi))$. As $\check\varphi(\xi)=\widehat\varphi(-\xi)$, the function
+(1) The map $m(D)$ is the composition of $\mathcal{F}$, the multiplication with $m$, and $\mathcal{F}^{-1}$, and these are continuous on $\mathcal{S}'$ and on $\mathcal{S}$ ({prf:ref}`thm-fourier-inversion`(1) and {prf:ref}`thm-fourier-tempered`(1) and {prf:ref}`prop-schwartz-space`(2)). For $\varphi\in\mathcal{S}$ we have $(m(D)u)(\varphi)=(m\,\widehat u)(\check\varphi)=u(\mathcal{F}(m\,\check\varphi))$. As $\check\varphi(\xi)=\widehat\varphi(-\xi)$, the function
 $\mathcal{F}(m\,\check\varphi)(x)$ is equal to $(2\pi)^{-n/2}\int m(-\xi)\,\widehat\varphi(\xi)\,e^{ix\cdot\xi}\,d\xi=(m(-D)\varphi)(x)$.
 
 (2) The first two claims are clear, and the third one is {prf:ref}`thm-fourier-tempered`(2).

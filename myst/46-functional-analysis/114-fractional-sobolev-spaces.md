@@ -1,7 +1,7 @@
 (sec-fractional-sobolev-spaces)=
 # Fractional Sobolev spaces
 
-The fractional Sobolev space $W^{s,p}(\Omega)$ with $0<s<1$ lies between $L^p(\Omega)$ and $W^{1,p}(\Omega)$. It is defined without derivatives, by the condition that the $p$-th powers of the quotients $|u(x)-u(y)|/|x-y|^s$ are integrable on $\Omega\times\Omega$ with respect to the measure $|x-y|^{-n}\,dx\,dy$. These spaces describe boundary values: the
+The fractional Sobolev space $W^{s,p}(\Omega)$ with $0<s<1$ lies between $L^p(\Omega)$ and $W^{1,p}(\Omega)$ if $\Omega$ is $\mathbb{R}^n$ or a bounded Lipschitz domain. It is defined without derivatives, by the condition that the $p$-th powers of the quotients $|u(x)-u(y)|/|x-y|^s$ are integrable on $\Omega\times\Omega$ with respect to the measure $|x-y|^{-n}\,dx\,dy$. These spaces describe boundary values: the
 traces on a hyperplane of the functions in $W^{1,p}$ of a half-space are the functions in $W^{1-1/p,p}$ of the hyperplane, for $1<p<\infty$. The embedding theorems have the same form as those for $W^{1,p}$, with $s$ in the place of the number of derivatives.
 
 This page contains:
@@ -14,7 +14,7 @@ This page contains:
 
 For $p=2$ these spaces have a description by the Fourier transform, and they belong to the family of the Bessel potential spaces ({prf:ref}`thm-bessel-potential-fourier`).
 
-**Conventions.** The conventions of [](#sec-sobolev-spaces) are in force, together with the functions $\varrho_\varepsilon$ fixed there. The word *Lipschitz domain* has the meaning of {prf:ref}`def-lipschitz-domain`. Throughout, $0<s<1$ and $1\le p<\infty$. The volume of the unit ball of $\mathbb{R}^n$ is $\omega_n$. In polar coordinates we have for $a>0$ and $\delta>0$
+**Conventions.** The conventions of [](#sec-sobolev-spaces) are in force, together with the functions $\varrho_\varepsilon$ fixed there. The word *Lipschitz domain* has the meaning of {prf:ref}`def-lipschitz-domain`. Throughout, $0<s<1$ and $1\le p<\infty$. The open ball with centre $x$ and radius $r$ is $B(x,r)$, and $\omega_n$ is the volume of the unit ball of $\mathbb{R}^n$. In polar coordinates we have for $a>0$ and $\delta>0$
 $$
 \int_{|z|\ge\delta}|z|^{-n-a}\,dz=\frac{n\,\omega_n}a\,\delta^{-a}\qquad\text{and}\qquad\int_{|z|<\delta}|z|^{a-n}\,dz=\frac{n\,\omega_n}a\,\delta^a.
 $$
@@ -142,7 +142,7 @@ $$
 For a bounded Lipschitz domain we apply this to the function $Eu$, where $E$ is the extension operator of {prf:ref}`thm-sobolev-extension`. Then $\|u\|_{s,p}\le\|Eu\|_{s,p}\le C\,\|Eu\|_{1,p}\le C'\,\|u\|_{1,p}$.
 :::
 
-For $s=1$ the integral in {prf:ref}`def-fractional-sobolev-space` does not define the space $W^{1,p}(\Omega)$. It is finite only for constant functions.
+For $s=1$ the integral in {prf:ref}`def-fractional-sobolev-space` does not define the space $W^{1,p}(\Omega)$. If $\Omega$ is connected, it is finite only for the functions that are constant almost everywhere.
 
 :::{prf:proposition} Finite energy of order one
 :label: prop-gagliardo-energy-order-one
@@ -155,7 +155,7 @@ Then $u$ is equal almost everywhere to a constant.
 :::
 
 :::{prf:proof}
-Let $B$ be an open ball whose closure is contained in $\Omega$, and let $\varepsilon>0$ be smaller than the distance from $B$ to $\mathbb{R}^n\setminus\Omega$. Let $v=\varrho_\varepsilon*u$ on $B$, where $u$ is extended by zero. This function is infinitely differentiable. By Hölder's inequality $|v(x)-v(y)|^p\le\int\varrho_\varepsilon(z)\,|u(x-z)-u(y-z)|^p\,dz$ for $x,y\in B$. So the double integral
+Let $B$ be an open ball whose closure is contained in $\Omega$, and let $\varepsilon>0$ be smaller than the distance from $B$ to $\mathbb{R}^n\setminus\Omega$. Let $v=\varrho_\varepsilon*u$ on $B$, where $u$ is extended by zero. This function is infinitely differentiable ({prf:ref}`lem-mollification`(1)). By Hölder's inequality ({prf:ref}`thm-lp-spaces`) $|v(x)-v(y)|^p\le\int\varrho_\varepsilon(z)\,|u(x-z)-u(y-z)|^p\,dz$ for $x,y\in B$. So the double integral
 of the proposition for $v$ on $B$ is at most the one for $u$ on $\Omega$, and it is finite.
 
 Suppose that there is $x_0\in B$ with $\nabla v(x_0)\ne0$. Let $\lambda=|\nabla v(x_0)|$ and $e=\lambda^{-1}\nabla v(x_0)$. There is $r>0$ such that $B(x_0,2r)\subseteq B$ and $|\nabla v(y)-\nabla v(x_0)|\le\frac\lambda4$ for all $y\in B(x_0,2r)$. For $x\in B(x_0,r)$ and $|z|<r$ with $e\cdot z\ge\frac12|z|$ we have
@@ -290,11 +290,11 @@ Let $\Omega$ be a bounded Lipschitz domain and $E$ the extension operator of {pr
 $$
 |\varphi_B-\varphi_{B'}|^p\le\frac1{|B|\,|B'|}\int_B\int_{B'}|\varphi(y)-\varphi(z)|^p\,dz\,dy\le\frac{D^{n+sp}}{|B|\,|B'|}\,[\varphi]_{s,p}^p.
 $$
-Let $x\in\mathbb{R}^n$, $\varrho>0$, and $B_i=B(x,2^{-i}\varrho)$ for $i\ge0$. The inequality for $B_i$ and $B_{i+1}$ with $D=2^{1-i}\varrho$ gives $|\varphi_{B_i}-\varphi_{B_{i+1}}|\le C\,(2^{-i}\varrho)^\alpha\,[\varphi]_{s,p}$, because $\frac1p(n+sp-2n)=\alpha$. As $\varphi_{B_i}\to\varphi(x)$, we can sum over $i$ and get
+Let $x\in\mathbb{R}^n$, $R>0$, and $B_i=B(x,2^{-i}R)$ for $i\ge0$. The inequality for $B_i$ and $B_{i+1}$ with $D=2^{1-i}R$ gives $|\varphi_{B_i}-\varphi_{B_{i+1}}|\le C\,(2^{-i}R)^\alpha\,[\varphi]_{s,p}$, because $\frac1p(n+sp-2n)=\alpha$. As $\varphi_{B_i}\to\varphi(x)$, we can sum over $i$ and get
 $$
-|\varphi(x)-\varphi_{B(x,\varrho)}|\le C\,\varrho^\alpha\,[\varphi]_{s,p}.
+|\varphi(x)-\varphi_{B(x,R)}|\le C\,R^\alpha\,[\varphi]_{s,p}.
 $$
-For $y\ne x$ let $\varrho=|x-y|$. The inequality for the balls $B(x,\varrho)$ and $B(y,\varrho)$ with $D=3\varrho$ bounds the difference of the mean values in the same way, and so $|\varphi(x)-\varphi(y)|\le C\,[\varphi]_{s,p}\,|x-y|^\alpha$. With $\varrho=1$ we also get $|\varphi(x)|\le C\,[\varphi]_{s,p}+\omega_n^{-1/p}\,\|\varphi\|_p$.
+For $y\ne x$ let $R=|x-y|$. The inequality for the balls $B(x,R)$ and $B(y,R)$ with $D=3R$ bounds the difference of the mean values in the same way, and so $|\varphi(x)-\varphi(y)|\le C\,[\varphi]_{s,p}\,|x-y|^\alpha$. With $R=1$ we also get $|\varphi(x)|\le C\,[\varphi]_{s,p}+\omega_n^{-1/p}\,\|\varphi\|_p$.
 
 Now let $u\in W^{s,p}(\mathbb{R}^n)$, and let $(\varphi_i)$ be a sequence of test functions that converges to $u$ in $W^{s,p}(\mathbb{R}^n)$ ({prf:ref}`thm-fractional-density`). By the last inequality for $\varphi_i-\varphi_l$ it is a Cauchy sequence for uniform convergence. Its uniform limit is continuous, tends to $0$ at infinity, and is equal to $u$ almost
 everywhere. The inequalities for $\varphi_i$ give those for $u$.
@@ -312,7 +312,7 @@ Let $\Omega$ be a bounded Lipschitz domain.
 :::
 
 :::{prf:proof}
-First we show that every bounded sequence in $W^{s,p}(\Omega)$ has a subsequence that converges in $L^p(\Omega)$. Let $A$ be the set of the functions $Eu$ for the functions $u$ of the sequence, where $E$ is the operator of {prf:ref}`thm-fractional-extension`. It is bounded in $W^{s,p}(\mathbb{R}^n)$, and its elements vanish outside a compact set $L$. For $0<\varepsilon\le1$ let
+An operator between Banach spaces is compact if the images of every bounded sequence have a convergent subsequence ({prf:ref}`thm-totally-bounded-criteria` and {prf:ref}`cor-compact-closure-complete`). First we show that every bounded sequence in $W^{s,p}(\Omega)$ has a subsequence that converges in $L^p(\Omega)$. Let $A$ be the set of the functions $Eu$ for the functions $u$ of the sequence, where $E$ is the operator of {prf:ref}`thm-fractional-extension`. It is bounded in $W^{s,p}(\mathbb{R}^n)$, and its elements vanish outside a compact set $L$. For $0<\varepsilon\le1$ let
 $A_\varepsilon=\{\varrho_\varepsilon*v:v\in A\}$. By {prf:ref}`lem-mollification`(1) and (2) the functions in $A_\varepsilon$ are smooth, they vanish outside the compact set $L'$ of the points at distance at most $1$ from $L$, and they and their gradients $(\nabla\varrho_\varepsilon)*v$ are bounded by a constant that depends on $\varepsilon$ but not on $v$. So $A_\varepsilon$ is
 bounded and equicontinuous, and every sequence in $A_\varepsilon$ has a subsequence that converges uniformly on $L'$ ({prf:ref}`cor-arzela-ascoli-sequences`), and hence in $L^p(\mathbb{R}^n)$. So $A_\varepsilon$ is totally bounded in $L^p(\mathbb{R}^n)$ ({prf:ref}`thm-totally-bounded-criteria`). By {prf:ref}`prop-fractional-sobolev-comparison`(3) every
 $v\in A$ has a distance of at most $C\,\varepsilon^s$ from $A_\varepsilon$, with a constant $C$ that does not depend on $v$ and $\varepsilon$. Hence $A$ is totally bounded in $L^p(\mathbb{R}^n)$, and the claim follows because $L^p(\Omega)$ is complete.
@@ -361,14 +361,14 @@ $$
 [f]_{\sigma,p}\le(m\,\omega_m)^{1/p}\,(2p'+1)\,\|a\|_p,\qquad\text{where }\|a\|_p=\Bigl(\int_H|\nabla\varphi|^p\,dx\Bigr)^{1/p}.
 $$
 Let $u\in W^{1,p}(H)$. The restrictions to $H$ of the test functions on $\mathbb{R}^n$ are dense in $W^{1,p}(H)$, because the reflection of $u$ belongs to $W^{1,p}(\mathbb{R}^n)$ ({prf:ref}`lem-reflection-extension`) and is a limit of test functions ({prf:ref}`prop-sobolev-zero-boundary`(3)). So let $(\varphi_i)$ be a sequence of test functions with $\varphi_i\to u$ in $W^{1,p}(H)$. Then
-$T_H\varphi_i\to T_Hu$ in $L^p(\mathbb{R}^m)$, and by the inequality for $\varphi_i-\varphi_l$ the sequence $(T_H\varphi_i)$ is a Cauchy sequence in the Banach space $W^{\sigma,p}(\mathbb{R}^m)$. So $T_Hu\in W^{\sigma,p}(\mathbb{R}^m)$, and the inequality holds for $u$.
+$T_H\varphi_i\to T_Hu$ in $L^p(\mathbb{R}^m)$, and by the inequality for $\varphi_i-\varphi_l$ the sequence $(T_H\varphi_i)$ is a Cauchy sequence in the Banach space $W^{\sigma,p}(\mathbb{R}^m)$ ({prf:ref}`thm-fractional-sobolev-banach`). So $T_Hu\in W^{\sigma,p}(\mathbb{R}^m)$, and the inequality holds for $u$.
 
 Now let $f\in W^{\sigma,p}(\mathbb{R}^m)$. We use the functions $\varrho_t$ of $\mathbb{R}^m$ and define
 $$
 F(x',t)=(\varrho_t*f)(x')=\int_{\mathbb{R}^m}t^{-m}\varrho(z/t)\,f(x'-z)\,dz\qquad\text{for }x'\in\mathbb{R}^m\text{ and }t>0.
 $$
-This function is infinitely differentiable on $H$. Each of its first partial derivatives is of the form $\int k(z,t)\,f(x'-z)\,dz$, where $k(\cdot,t)$ is the corresponding derivative of $t^{-m}\varrho(z/t)$ with respect to a coordinate of $z$ or to $t$. We have $k(z,t)=0$ for $|z|\ge t$ and $|k(z,t)|\le C\,t^{-m-1}=C\,t^{-n}$, and $\int k(z,t)\,dz=0$, because $\int t^{-m}\varrho(z/t)\,dz=1$ for all
-$t$. Hence, by Hölder's inequality,
+This function is infinitely differentiable on $H$. Each of its first partial derivatives is of the form $\int k(z,t)\,f(x'-z)\,dz$, where $k(\cdot,t)$ is the corresponding derivative of $t^{-m}\varrho(z/t)$ with respect to a coordinate of $z$ or to $t$. We have $k(z,t)=0$ for $|z|\ge t$ and $|k(z,t)|\le C\,t^{-m-1}=C\,t^{-n}$, and $\int k(z,t)\,dz=0$, because the integral of a partial derivative of a test
+function is $0$ and $\int t^{-m}\varrho(z/t)\,dz=1$ for all $t$. Hence, by Hölder's inequality,
 $$
 \begin{aligned}
 |\nabla F(x',t)|^p&\le C\,\Bigl(t^{-n}\int_{|z|<t}|f(x'-z)-f(x')|\,dz\Bigr)^p\\
@@ -390,7 +390,8 @@ For $t\to0$ the left-hand side tends to the integral over $H$, which is $-\int(T
 $\int(T_Hv-f)\,\varphi(\cdot,0)\,dx'=0$. Every test function on $\mathbb{R}^m$ is of the form $\varphi(\cdot,0)$, so $T_Hv=f$ almost everywhere by {prf:ref}`lem-fundamental-lemma-calculus-variations`.
 :::
 
-So the image of $T_H$ is a proper subspace of $L^p(\mathbb{R}^{n-1})$ for $1<p<\infty$: with $\sigma=1-\frac1p$ we have $\sigma p=p-1$, and for $p\ge2$ the indicator function of a ball in $\mathbb{R}^{n-1}$ is not the trace of a function in $W^{1,p}(H)$, by {prf:ref}`ex-fractional-indicator-ball`.
+So the image of $T_H$ is a proper subspace of $L^p(\mathbb{R}^{n-1})$ for $1<p<\infty$. For by {prf:ref}`thm-fractional-embeddings` there is $q>p$ with $W^{1-1/p,p}(\mathbb{R}^{n-1})\subseteq L^q(\mathbb{R}^{n-1})$, and the function that is equal to $|x'|^{-(n-1)/q}$ for $|x'|<1$ and to $0$ elsewhere
+belongs to $L^p(\mathbb{R}^{n-1})$, but not to $L^q(\mathbb{R}^{n-1})$. For $p\ge2$ the indicator function of a ball in $\mathbb{R}^{n-1}$ is another example, by {prf:ref}`ex-fractional-indicator-ball`, because $\bigl(1-\frac1p\bigr)p=p-1\ge1$.
 
 % history
 
@@ -404,10 +405,11 @@ every integrable function on the boundary is a trace {cite:p}`Gagliardo1957`.
 
 Di Nezza, Palatucci, and Valdinoci gave in 2012 an introduction to these spaces that avoids Besov
 spaces and interpolation theory. They give a bounded open set on which not every function in
-$W^{1,p}$ belongs to $W^{s,p}$, and another one for which the inclusion of $W^{s,2}$ in $L^2$ is
-not compact. So the condition on the boundary cannot be omitted. They also state that for $u\in
-W^{1,p}(\Omega)$ the numbers $(1-s)\,[u]_{s,p}^p$ converge to a multiple of $\|\nabla u\|_p^p$ for
-$s\to1$, a result of Bourgain, Brezis, and Mironescu, and they credit
+$W^{1,p}$ belongs to $W^{s,p}$ for $sp>1$, and another one for which the inclusion of $W^{s,2}$ in
+$L^2$ is not compact. So the condition on the boundary cannot be omitted. They also state that for
+$u\in W^{1,p}(\Omega)$ the numbers $(1-s)\,[u]_{s,p}^p$ converge to a multiple of $\|\nabla
+u\|_p^p$ for $s\to1$, a result of Bourgain, Brezis, and Mironescu that needs a condition on the
+boundary of $\Omega$ like the one on this page, and they credit
 {prf:ref}`prop-gagliardo-energy-order-one` to Brezis {cite:p}`DiNezzaPalatucciValdinoci2012`.
 
 % formalisation-note
