@@ -11,7 +11,7 @@ Mathematics Subject Classification. Its pages treat, in the sub-area 11Axx Eleme
 [congruences and primitive roots](#sec-congruences-primitive-roots), quadratic residues with the law of
 [quadratic reciprocity](#sec-quadratic-reciprocity), and [arithmetic functions](#sec-arithmetic-functions).
 
-In the sub-area 11Bxx Sequences and sets they treat sums of sets with
+In the sub-area 11Bxx Sequences and sets the pages treat sums of sets with
 the [Cauchy–Davenport theorem](#sec-cauchy-davenport-theorem), sums that are equal to zero with the
 [Erdős–Ginzburg–Ziv theorem](#sec-erdos-ginzburg-ziv-theorem), the [Schnirelmann density](#sec-schnirelmann-density) and
 additive bases, [Freiman homomorphisms](#sec-freiman-homomorphisms), and
@@ -43,9 +43,9 @@ of the inversion formula for [partially ordered sets](#sec-incidence-algebras). 
 
 The Elements of Euclid treat the greatest common divisor in Book VII, and Book IX contains the proof that there are more prime
 numbers than any given multitude of them (Book VII, Proposition 2, p. 298, and Book IX, Proposition 20, p. 412 of
-{cite}`EuclidHeath1908`). The book of Gauss of 1801 contains the uniqueness of the factorisation of an integer into prime
+{cite}`EuclidHeath1908`). Gauss's book of 1801 contains the uniqueness of the factorisation of an integer into prime
 numbers, the theory of primitive roots, and the first complete proof of the law of quadratic reciprocity (Arts. 16, 52–55, 82–92,
-and 135–144 of {cite}`Gauss1801`; Art. 18, pp. 59–60 of {cite}`Smith1894`). Lagrange published in 1772 the first proof that every positive integer is a sum of four squares
+and 135–144 of {cite}`Gauss1801`; Art. 18, pp. 59–60 of {cite}`Smith1894`). In 1772 Lagrange published the first proof that every positive integer is a sum of four squares
 ({cite}`Lagrange1772Quatre`; Preface, p. x of {cite}`Dickson1920`). More is said on the pages about [prime numbers](#sec-prime-numbers),
 [congruences](#sec-congruences-primitive-roots), [quadratic reciprocity](#sec-quadratic-reciprocity),
 [arithmetic functions](#sec-arithmetic-functions), and [sums of squares](#sec-sums-of-squares).

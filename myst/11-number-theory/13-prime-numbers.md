@@ -2,9 +2,9 @@
 # Prime numbers
 
 A prime number is an integer greater than $1$ whose only positive divisors are $1$ and itself. Every positive integer is a product of prime
-numbers in exactly one way, up to the order of the factors. There are infinitely many prime numbers, and for every integer $n\geq1$ there is
-one among the numbers $n+1,\dots,2n$. The factorisation of factorials and of binomial coefficients can be read off from the digits in
-base $p$, and this is the main tool for the last result.
+numbers in exactly one way, up to the order of the factors. There are infinitely many prime numbers, and by Bertrand's postulate there is
+one among the numbers $n+1,\dots,2n$ for every integer $n\geq1$. The exponent of a prime number $p$ in a factorial or in a binomial
+coefficient can be read off from digits in base $p$, and this is the main tool in the proof of Bertrand's postulate.
 
 This page contains the following statements.
 
@@ -21,13 +21,13 @@ This page contains the following statements.
 * {prf:ref}`thm-legendre-formula`: Legendre's formula for factorials.
 * {prf:ref}`thm-kummer-binomial`: Kummer's theorem on binomial coefficients.
 * {prf:ref}`lem-prime-factors-binomial`: bounds for the prime powers in binomial coefficients.
-* {prf:ref}`lem-primorial-bound`: a bound for the product of the first prime numbers.
+* {prf:ref}`lem-primorial-bound`: a bound for the product of the prime numbers up to $n$.
 * {prf:ref}`thm-bertrand-postulate`: Bertrand's postulate.
 
 For integers $a$ and $b$ we write $a\mid b$ if $a$ divides $b$, that is, if $b=ac$ for an integer $c$. So every integer divides $0$. If
 $n\geq1$ and $a$ are integers, there are unique integers $q$ and $r$ with $a=qn+r$ and $0\leq r<n$, and we write $r=a\bmod n$. For a real
-number $x$ let $\lfloor x\rfloor$ be the largest integer that is at most $x$. A product without factors is $1$. Products and sums over $p$
-are over prime numbers.
+number $x$ let $\lfloor x\rfloor$ be the largest integer that is at most $x$. The empty product is $1$. Products and sums over $p$ run over
+prime numbers.
 
 :::{prf:definition} Greatest common divisor
 :label: def-greatest-common-divisor
@@ -147,8 +147,9 @@ Let $p$ be a prime number and let $n\geq1$ be an integer. The *$p$-adic valuatio
 the factorisation of $n$ into prime numbers ({prf:ref}`thm-fundamental-theorem-arithmetic`).
 :::
 
-So $v_p(n)=0$ for all but finitely many $p$, and $n=\prod_pp^{v_p(n)}$. By the uniqueness of the factorisation, $n$ is determined by the
-numbers $v_p(n)$, and every family of nonnegative integers that has only finitely many nonzero members occurs.
+So $v_p(n)=0$ for all but finitely many $p$, and $n=\prod_pp^{v_p(n)}$. Hence the numbers $v_p(n)$ determine $n$. By the uniqueness of the
+factorisation, every family of nonnegative integers, indexed by the prime numbers, that has only finitely many nonzero members occurs as the
+family of the valuations of an integer $n\geq1$.
 
 :::{prf:proposition} Divisibility and valuations
 :label: prop-valuation-rules
@@ -319,30 +320,30 @@ Prime numbers, greatest common divisors, and coprime numbers are treated in the 
 Euclid. Book VII contains the construction of the greatest common divisor by repeated subtraction
 (Book VII, Proposition 2, p. 298 of {cite}`EuclidHeath1908`), and the statement that a prime
 number which divides a product divides one of the factors (Book VII, Proposition 30, p. 331 of
-{cite}`EuclidHeath1908`). Book IX contains the proof that there are more prime numbers than any
-given multitude of them: a prime divisor of the least common multiple of given prime numbers,
-increased by $1$, is a new one (Book IX, Proposition 20, p. 412 of {cite}`EuclidHeath1908`). It
-also contains the statement that the least number which is divisible by given prime numbers is
-divisible by no other prime number (Book IX, Proposition 14, p. 402 of {cite}`EuclidHeath1908`).
-Gauss stated and proved in 1801 that a composite number can be decomposed into prime factors in
-only one way (Art. 16 of {cite}`Gauss1801`), after a proof of the lemma of Euclid (Arts. 13–15 of
-{cite}`Gauss1801`). Textbooks such as the one of Shoup prove these results with Bézout's identity
-(Sections 1.1–1.3 of {cite}`Shoup2008`).
+{cite}`EuclidHeath1908`). Book IX contains the statement that the least number which is divisible
+by given prime numbers is divisible by no other prime number (Book IX, Proposition 14, p. 402 of
+{cite}`EuclidHeath1908`). It also contains the proof that there are more prime numbers than any
+given multitude of them: if the least common multiple of given prime numbers is increased by $1$,
+a prime divisor of the result is a new one (Book IX, Proposition 20, p. 412 of
+{cite}`EuclidHeath1908`). Gauss stated and proved in 1801 that a composite number can be
+decomposed into prime factors in only one way (Art. 16 of {cite}`Gauss1801`), after a proof of
+Euclid's lemma (Arts. 13–15 of {cite}`Gauss1801`). Textbooks such as Shoup's prove these results
+with Bézout's identity (Sections 1.1–1.3 of {cite}`Shoup2008`).
 
 According to Dickson, the formula for the exponent of a prime number in a factorial, with the sum
-of the digits, is in the book of Legendre on the theory of numbers, in the edition of 1808
-(Chapter IX, p. 263 of {cite}`Dickson1919`), and Kummer determined the exponent of a prime number
-in a binomial coefficient by the carries in 1852 (Chapter IX, pp. 270–271 of {cite}`Dickson1919`).
+of the digits, is in the 1808 edition of Legendre's book on the theory of numbers (Chapter IX, p.
+263 of {cite}`Dickson1919`), and in 1852 Kummer determined the exponent of a prime number in a
+binomial coefficient by means of the carries (Chapter IX, pp. 270–271 of {cite}`Dickson1919`).
 
 Bertrand verified for the numbers $n$ with $6<n<6\,000\,000$ that there is a prime number between
 $\frac n2$ and $n-2$, and Chebyshev deduced from his bounds for the products of prime numbers that
 there is one between $x$ and $2x-2$ for all $x>3$ (Chapter XVIII, p. 435 of {cite}`Dickson1919`).
-Erdős found in 1932 the proof with the binomial coefficient $\binom{2n}n$ that is given here, in
-which he sharpened an idea of Landau (pp. 194–198 of {cite}`Erdos1932`). He bounds the product of
-the prime numbers up to $n$ by an iteration instead of {prf:ref}`lem-primorial-bound`, and he
-reaches a contradiction for $n>4000$. The lemma is in the book of Shoup with the proof that is
-given here, together with a version of the proof of Bertrand's postulate (Theorems 5.6 and 5.8,
-pp. 107–110 of {cite}`Shoup2008`).
+The proof with the binomial coefficient $\binom{2n}n$ that is given here was found in 1932 by
+Erdős, who sharpened an idea of Landau (pp. 194–198 of {cite}`Erdos1932`). Erdős bounds the
+product of the prime numbers up to $n$ by an iteration instead of {prf:ref}`lem-primorial-bound`,
+and he reaches a contradiction for $n>4000$. Shoup's book contains the lemma, with the proof that
+is given here, and a version of the proof of Bertrand's postulate (Theorems 5.6 and 5.8, pp.
+107–110 of {cite}`Shoup2008`).
 
 % formalisation-note
 

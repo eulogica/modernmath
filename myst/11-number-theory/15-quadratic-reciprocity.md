@@ -1,10 +1,11 @@
 (sec-quadratic-reciprocity)=
 # Quadratic reciprocity
 
-An integer is a quadratic residue modulo a prime number $p$ if it is congruent to a square modulo $p$ and not divisible by $p$. The law of
-quadratic reciprocity compares two odd prime numbers $p$ and $q$. It says that $p$ is a quadratic residue modulo $q$ if and only if $q$ is
-one modulo $p$, unless both are congruent to $3$ modulo $4$, and then exactly one of the two holds. With two supplementary laws for $-1$ and
-$2$ it allows one to decide quickly whether a given integer is a quadratic residue.
+An integer is a quadratic residue modulo a prime number $p$ if it is congruent to a square modulo $p$ and not divisible by $p$. For two
+different odd prime numbers $p$ and $q$ the law of quadratic reciprocity says that $p$ is a quadratic residue modulo $q$ if and only if $q$
+is a quadratic residue modulo $p$, unless both are congruent to $3$ modulo $4$. In that case exactly one of them is a quadratic residue
+modulo the other. Together with two supplementary laws, for $-1$ and for $2$, the law allows one to decide quickly whether a given integer
+is a quadratic residue.
 
 This page contains the following statements.
 
@@ -252,21 +253,23 @@ By the first congruence in the proof of (3), $e\equiv\frac{m-1}2\cdot\frac{n-1}2
 % history
 
 Gauss says that Euler was the first to prove for which prime numbers $-1$ is a quadratic residue.
-The rules for $2$ and $-2$ were known to Fermat, and Lagrange gave the first proof, in a memoir of
-1775 (Arts. 110 and 116 of {cite}`Gauss1801`). The history of the law of reciprocity is told in
-the report of Smith on the theory of numbers. A theorem in the *Opuscula analytica* of Euler,
-which he left without proof, is equivalent to it. Legendre stated the law in a memoir for the year
-1785, with a proof that is not complete, and he introduced his symbol in his book of 1798 (Arts.
-16 and 17, pp. 55–59 of {cite}`Smith1894`). The first complete proof is by induction on the prime
-numbers and was published by Gauss in 1801 (Arts. 135–144 and 151 of {cite}`Gauss1801`). He gave
-several other proofs. {prf:ref}`lem-gauss-lemma-residues` belongs to the third one, which he
-presented in 1808. Eisenstein simplified this proof by counting the points of a rectangle with
-integer coordinates, as in the proof of {prf:ref}`thm-quadratic-reciprocity` (Arts. 17–19, pp.
-59–62 of {cite}`Smith1894`). Here it is arranged as in the book of Shoup (Section 12.1 of
+The rules for $2$ and $-2$ were known to Fermat, and Lagrange gave the first proof of them, in a
+memoir of 1775 (Arts. 110 and 116 of {cite}`Gauss1801`).
+
+The history of the law of quadratic reciprocity is told in Smith's report on the theory of
+numbers. A theorem in Euler's *Opuscula analytica*, which he left without proof, is equivalent to
+the law. Legendre stated the law in a memoir for the year 1785, with a proof that is not complete,
+and he introduced his symbol in his book of 1798 (Arts. 16 and 17, pp. 55–59 of
+{cite}`Smith1894`). The first complete proof, by induction on the prime numbers, was published by
+Gauss in 1801 (Arts. 135–144 and 151 of {cite}`Gauss1801`). He gave several other proofs.
+{prf:ref}`lem-gauss-lemma-residues` belongs to his third proof, which he presented in 1808.
+Eisenstein simplified this proof by counting the points with integer coordinates in a rectangle,
+as in the proof of {prf:ref}`thm-quadratic-reciprocity` (Arts. 17–19, pp. 59–62 of
+{cite}`Smith1894`). The proof is arranged here as in Shoup's book (Section 12.1 of
 {cite}`Shoup2008`).
 
 Gauss extended the law to composite odd numbers (Art. 133 of {cite}`Gauss1801`). Jacobi introduced
-his symbol for this in a note of 1837 (Art. 17, pp. 58–59 of {cite}`Smith1894`).
+his symbol for this extension in a note of 1837 (Art. 17, pp. 58–59 of {cite}`Smith1894`).
 
 % formalisation-note
 

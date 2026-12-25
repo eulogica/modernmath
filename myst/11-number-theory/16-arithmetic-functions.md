@@ -2,9 +2,9 @@
 # Arithmetic functions
 
 An arithmetic function is a function on the positive integers. The Dirichlet convolution of two such functions is defined by a sum over the
-divisors of an integer, and it turns the arithmetic functions into a commutative ring. A function is multiplicative if its values at the
-powers of prime numbers determine all its values as products. Euler's totient function, the Möbius function, and the sums of powers of
-divisors are multiplicative, and convolutions explain the relations between them.
+divisors of an integer, and it turns the arithmetic functions into a commutative ring. An arithmetic function is multiplicative if its value
+at every positive integer $n$ is the product of its values at the prime powers in the factorisation of $n$. Euler's totient function, the
+Möbius function, and the sums of powers of divisors are multiplicative, and convolutions explain the relations between them.
 
 This page contains the following statements.
 
@@ -21,8 +21,8 @@ This page contains the following statements.
 * {prf:ref}`def-perfect-number`: perfect numbers.
 * {prf:ref}`thm-euclid-euler`: Mersenne primes and even perfect numbers.
 
-Throughout, $R$ is a commutative ring with a unit element. Sums over $d\mid n$ are over the positive divisors $d$ of the positive integer
-$n$, and products over $p\mid n$ are over the prime divisors $p$ of $n$. The valuation $v_p(n)$ is as in
+Throughout, $R$ is a commutative ring with a unit element. Sums over $d\mid n$ run over the positive divisors $d$ of the positive integer
+$n$, and products over $p\mid n$ run over the prime divisors $p$ of $n$. The valuation $v_p(n)$ is as in
 {prf:ref}`def-p-adic-valuation`.
 
 :::{prf:definition} Arithmetic function
@@ -110,7 +110,7 @@ cases occurs, and $n$ determines $r$. In particular $\mu(1)=1$.
 :::
 
 By {prf:ref}`prop-moebius-function-examples`(3), the Möbius function of the set of the positive integers, ordered by divisibility,
-has the value $\mu(\frac nd)$ at $(d,n)$ if $d$ divides $n$. We regard $\mu$ as a function with values in any ring $R$.
+has the value $\mu(\frac nd)$ at $(d,n)$ if $d$ divides $n$. We also regard $\mu$ as an arithmetic function with values in $R$.
 
 :::{prf:theorem} Sums with the Möbius function
 :label: thm-moebius-convolution
@@ -243,27 +243,27 @@ give the perfect numbers $6$, $28$, $496$, and $8128$.
 
 % history
 
-Euclid proved that $2^{k-1}(2^k-1)$ is perfect if $2^k-1$ is a prime number, which he writes as
-the sum $1+2+\dots+2^{k-1}$ (Book IX, Proposition 36, p. 421 of {cite}`EuclidHeath1908`).
-Descartes wrote in 1638 that he could prove that every even perfect number has this form. The
-proof of Euler was published after his death, and the short proof given here is due to Dickson.
-Fermat stated in a letter to Mersenne of 1640 that $2^n-1$ is composite if $n$ is composite
-(Chapter I, pp. 12, 19, and 30 of {cite}`Dickson1919`).
+Euclid proved that $2^{k-1}(2^k-1)$ is perfect if $2^k-1$, which he writes as the sum
+$1+2+\dots+2^{k-1}$, is a prime number (Book IX, Proposition 36, p. 421 of
+{cite}`EuclidHeath1908`). Descartes wrote in 1638 that he could prove that every even perfect
+number has this form. Euler's proof of this was published after his death, and the short proof
+given here is due to Dickson. Fermat stated in a letter of 1640 to Mersenne that $2^n-1$ is
+composite if $n$ is composite (Chapter I, pp. 12, 19, and 30 of {cite}`Dickson1919`).
 
 The rule for the totient function of a product goes back to Euler (Chapter V, p. 113 of
-{cite}`Dickson1919`). Möbius introduced in 1832 the coefficients $\mu(n)$. He looked for the
+{cite}`Dickson1919`). In 1832 Möbius introduced the coefficients $\mu(n)$. He looked for the
 coefficients $b_m$ in the expansion of $x$ as a sum of the terms $b_mf(x^m)$, where
-$f(x)=x+x^2+x^3+\cdots$, and he found their values from the equation $\sum_{d\mid n}\mu(d)=0$ for
-$n\geq2$ (pp. 105–111 of {cite}`Moebius1832`). The inversion formula for sums over divisors was
-proved by Dedekind in 1857 and stated at the same time by Liouville (Chapter XIX, p. 441 of
-{cite}`Dickson1919`).
+$f(x)=x+x^2+x^3+\cdots$, and he found their values $b_m=\mu(m)$ from the equation
+$\sum_{d\mid n}\mu(d)=0$ for $n\geq2$ (pp. 105–111 of {cite}`Moebius1832`). The inversion formula
+for sums over divisors was proved by Dedekind in 1857 and stated at the same time by Liouville
+(Chapter XIX, p. 441 of {cite}`Dickson1919`).
 
-Bugaev considered in 1888 the function that is $\log p$ at the powers of a prime number $p$ and
-$0$ elsewhere, which is called the von Mangoldt function here, and he noted that the first formula
-of {prf:ref}`prop-von-mangoldt-sum` implies $\Lambda(n)=-\sum_{d\mid n}\mu(d)\log d$ (Chapter XIX,
-p. 443 of {cite}`Dickson1919`). For the Dirichlet convolution and the multiplicative functions
-this page follows the book of Shoup, which derives the inversion formula from the ring structure
-of {prf:ref}`prop-dirichlet-convolution-ring` (Section 2.9 of {cite}`Shoup2008`).
+Bugaev considered in 1888 the function that is called the von Mangoldt function here, with the
+value $\log p$ at the powers $p^k$, $k\geq1$, of a prime number $p$ and the value $0$ elsewhere. He noted that the
+first formula of {prf:ref}`prop-von-mangoldt-sum` implies $\Lambda(n)=-\sum_{d\mid n}\mu(d)\log d$
+(Chapter XIX, p. 443 of {cite}`Dickson1919`). For the Dirichlet convolution and the multiplicative
+functions this page follows Shoup's book, which derives the inversion formula from the ring
+structure of {prf:ref}`prop-dirichlet-convolution-ring` (Section 2.9 of {cite}`Shoup2008`).
 
 % formalisation-note
 
@@ -273,7 +273,7 @@ is by Bhavik Mehta. An arithmetic function in Mathlib is a function on the natur
 `Mathlib/NumberTheory/Divisors.lean` by Aaron Anderson. {prf:ref}`thm-euclid-euler`(1) is in
 `Mathlib/NumberTheory/Fermat.lean` by Moritz Firsching and Ralf Stephan. The characterisation of the even perfect numbers was not
 found in the library itself, but it is proved in the file `Archive/Wiedijk100Theorems/PerfectNumbers.lean` of its repository, by
-Aaron Anderson. That the inverse of a multiplicative function is multiplicative was not found in Mathlib, but it is formalised in Tau Ceti
-by the Tau Ceti contributors, in `Inverse.lean` in the folder `TauCeti/NumberTheory/ArithmeticFunction`. The equation
+Aaron Anderson. The statement that the inverse of a multiplicative function is multiplicative was not found in Mathlib, but it is formalised
+in Tau Ceti by the Tau Ceti contributors, in `Inverse.lean` in the folder `TauCeti/NumberTheory/ArithmeticFunction`. The equation
 $\varphi=\mu*\iota_1$ in {prf:ref}`prop-divisor-functions`(3) is in `JordanTotient.lean` in the same folder. The equation
 $\varphi*\tau=\sigma$ was not found in either library.

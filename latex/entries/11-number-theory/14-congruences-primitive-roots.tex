@@ -1,9 +1,9 @@
 \section{Congruences and primitive roots}\label{sec:congruences-primitive-roots}
 
 Two integers are congruent modulo $n$ if their difference is divisible by $n$. The residue classes modulo $n$ form a finite ring, whose
-invertible elements are the classes of the integers that are coprime to $n$. The powers of such a class are periodic, and an integer is a
-primitive root modulo $n$ if its powers run through all invertible classes. There are primitive roots modulo every prime number, but only
-for few composite moduli.
+invertible elements are the classes of the integers that are coprime to $n$. The powers of such a class are periodic. An integer that is
+coprime to $n$ is a primitive root modulo $n$ if its powers run through all invertible classes. There are primitive roots modulo every prime
+number, but few composite moduli have them.
 
 This page contains the following statements.
 \begin{itemize}
@@ -291,30 +291,33 @@ is not a primitive root modulo $n$.
 \history
 
 Dickson reports a rule for finding a number from its remainders modulo $3$, $5$, and $7$ in the Chinese work of Sun-Tsu, which he places in
-about the first century. He attributes the extension of the rule to moduli that need not be relatively prime to Yih-hing, a priest of the
-early eighth century, and he describes the method that Ch'in Chiu-shao gave in about 1247 for any number of moduli that are relatively prime
+about the first century. To Yih-hing, a priest of the early eighth century, he attributes the extension of the rule to moduli that need not
+be relatively prime, and he describes the method that Ch'in Chiu-shao gave in about 1247 for any number of moduli that are relatively prime
 in pairs. In Europe, a German manuscript of the fifteenth century proved a general rule that corresponds to the Chinese one, Beveridge gave
-the rule for two and for three relatively prime moduli in 1669, and Euler gave it for any number of them at the end of a paper for the years 1734 and 1735
-\cite[Chapter~II, pp.~57--61]{Dickson1920}, \cite[pp.~19--20]{Euler1849}. Gauss treats arbitrary moduli, then moduli that are relatively
-prime in pairs, and the same rule for them \cite[Arts.~32--36]{Gauss1801}.
+the rule for two and for three relatively prime moduli in 1669, and Euler gave it for any number of them at the end of a paper for the years
+1734 and 1735 \cite[Chapter~II, pp.~57--61]{Dickson1920}, \cite[pp.~19--20]{Euler1849}. Gauss treats first arbitrary moduli, and then moduli
+that are relatively prime in pairs, for which he gives the same rule \cite[Arts.~32--36]{Gauss1801}.
 
-Fermat stated in a letter of 1640 that a prime number $p$ divides $a^{p-1}-1$ if it does not divide $a$. The first published proof is the
-one of Euler in a volume for the year 1736, and later he extended the theorem to all moduli $n$. For this he studied the number $\varphi(n)$
-in a paper for the years 1760 and 1761, with the rule for products and the value at prime powers
+Fermat stated in a letter of 1640 that a prime number $p$ divides $a^{p-1}-1$ if it does not divide $a$. The first published proof is
+Euler's, in a volume for the year 1736. Later he extended the theorem to all moduli $n$. For this he studied the number $\varphi(n)$ in a
+paper for the years 1760 and 1761, which contains the rule for products and the value at prime powers
 \cite[Chapter~III, pp.~59--61, and Chapter~V, p.~113]{Dickson1919}, \cite[pp.~21--23, 277, and~279--280]{Euler1849}. The notation $\varphi$
-is due to Gauss, who also proved Proposition~\ref{prop:totient-values}(4) \cite[Arts.~38 and~39]{Gauss1801}. Lagrange reports that he found
-the theorem on $(p-1)!$ in a book of Waring of 1770, and he gave the first proof and the converse in a paper that was read in 1771
-\cite[pp.~425 and~432]{Lagrange1773Wilson}, \cite[Chapter~III, p.~62]{Dickson1919}. Gauss says that Waring attributed the theorem to Wilson
-\cite[Art.~76]{Gauss1801}. The proof with pairs of inverse classes is in the book of Gauss \cite[Art.~77]{Gauss1801}.
+is due to Gauss, who also proved Proposition~\ref{prop:totient-values}(4) \cite[Arts.~38 and~39]{Gauss1801}.
 
-Lambert stated in 1769 without proof that there are primitive roots modulo every prime number. Euler introduced the name in 1773, with a
-proof that is not complete, and Legendre deduced in 1785, without giving all the steps, that $\varphi(d)$ classes belong to the exponent $d$
-\cite[Chapter~VII, pp.~181--182]{Dickson1919}, \cite[p.~518]{Euler1849}. Gauss gave two proofs, of which the first is the one of
-Theorem~\ref{thm:primitive-roots-prime} \cite[Arts.~52--55]{Gauss1801}. For the number of solutions of a congruence of degree $m$ he refers
-to Lagrange \cite[Art.~44]{Gauss1801}. He also determined which moduli have primitive roots, and he used the powers of $5$ for the moduli
-$2^k$ \cite[Arts.~82--92]{Gauss1801}, \cite[Chapter~VII, p.~183]{Dickson1919}. The proof of Lemma~\ref{lem:orders-prime-powers} follows
-Shoup \cite[Section~7.5]{Shoup2008}. The book of Stein uses Proposition~\ref{prop:order-properties}(3) for another proof of the existence of
-primitive roots modulo a prime number, as products of integers whose orders are prime powers \cite[Theorem~2.5.8]{Stein2017}.
+Lagrange reports that he found the theorem that a prime number $p$ divides $(p-1)!+1$ in a book of 1770 by Waring. He gave the first proof, and the
+converse, in a paper that was read in 1771 \cite[pp.~425 and~432]{Lagrange1773Wilson}, \cite[Chapter~III, p.~62]{Dickson1919}. Gauss says
+that Waring attributed the theorem to Wilson \cite[Art.~76]{Gauss1801}. The proof with pairs of inverse classes is in Gauss's book
+\cite[Art.~77]{Gauss1801}.
+
+Lambert stated without proof in 1769 that there are primitive roots modulo every prime number. Euler introduced the name in 1773, with a
+proof that is not complete, and Legendre deduced in 1785, without giving all the steps, that $\varphi(d)$ classes have the order $d$
+\cite[Chapter~VII, pp.~181--182]{Dickson1919}, \cite[p.~518]{Euler1849}. Gauss gave two proofs, of which the first is the one given here for
+Theorem~\ref{thm:primitive-roots-prime} \cite[Arts.~52--55]{Gauss1801}. For the number of solutions of a polynomial congruence
+(Proposition~\ref{prop:polynomial-congruences}) he refers to Lagrange \cite[Art.~44]{Gauss1801}. Gauss also determined which moduli have
+primitive roots, and he used the powers of $5$ for the moduli $2^k$ \cite[Arts.~82--92]{Gauss1801}, \cite[Chapter~VII, p.~183]{Dickson1919}.
+The proof of Lemma~\ref{lem:orders-prime-powers} follows Shoup \cite[Section~7.5]{Shoup2008}. Stein's book uses
+Proposition~\ref{prop:order-properties}(3) for another proof that there are primitive roots modulo every prime number: it obtains them as
+products of integers whose orders are prime powers \cite[Theorem~2.5.8]{Stein2017}.
 
 % formalisation-note
 
@@ -325,6 +328,6 @@ and Euler are in \nolinkurl{Mathlib/FieldTheory/Finite/Basic.lean} by Chris Hugh
 \nolinkurl{Mathlib/NumberTheory/Wilson.lean} by John Nicol, Haobo Ma, and Wenlin Zhang. The orders of elements and the cyclic groups are
 treated in \nolinkurl{Mathlib/GroupTheory/OrderOfElement.lean} by Johannes Hölzl and Julian Kuelshammer, and in
 \nolinkurl{Mathlib/GroupTheory/SpecificGroups/Cyclic.lean} by Johannes Hölzl. The moduli with primitive roots are determined in
-\nolinkurl{Mathlib/RingTheory/ZMod/UnitsCyclic.lean} by Antoine Chambert-Loir and Junyan Xu, where a primitive root is a generator of the group
+\nolinkurl{Mathlib/RingTheory/ZMod/UnitsCyclic.lean} by Antoine Chambert-Loir and Junyan Xu; there a primitive root is a generator of the group
 $(\mathbb{Z}/n\mathbb{Z})^\times$. The congruence for the powers of odd integers in Theorem~\ref{thm:units-power-of-two} comes from the
 values of the Carmichael function in \nolinkurl{Mathlib/NumberTheory/ArithmeticFunction/Carmichael.lean} by Snir Broshi.
