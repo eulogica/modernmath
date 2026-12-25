@@ -32,6 +32,8 @@ $\{X\leq x\}$, $\{X<Y\}$, and so on. The intersection of events is also written 
 $P(X\in B,\,Y\in C)$. A product over the empty set of indices is $1$, and an intersection of events
 over the empty set of indices is $\Omega$.
 
+\subsection{Random variables and their distributions}\label{sec:random-variables-distributions}
+
 \begin{definition}[Probability spaces and random variables]\label{def:probability-space}
 \uses{def:measure, def:measurable-map}
 \source{\cite[Chapter~I, Section~1, Chapter~II, Section~1, and Chapter~III]{Kolmogorov1950}; \cite[Sections~2 and~20]{Billingsley1995}}
@@ -96,6 +98,8 @@ probability space, and the identity map of $\mathbb{R}$ is a random variable on 
 function $F$.
 \end{proof}
 
+\subsection{Conditional probability}\label{sec:conditional-probability}
+
 \begin{definition}[Conditional probability]\label{def:conditional-probability}
 \uses{def:probability-space}
 \source{\cite[Chapter~I, Section~4]{Kolmogorov1950}; \cite[Section~4]{Billingsley1995}}
@@ -131,6 +135,8 @@ By definition $P(A\mid B_n)P(B_n)=P(A\cap B_n)$, and $A$ is the disjoint union o
 $A\cap B_n$; this gives (1). In (2) the numerator is $P(A\cap B_k)$, and the denominator is $P(A)$ by
 (1).
 \end{proof}
+
+\subsection{Independence}\label{sec:independent-events-variables}
 
 \begin{definition}[Independence]\label{def:independence}
 \uses{def:probability-space}
@@ -259,6 +265,8 @@ applies.
 (2) We have $\{f_i\circ X_i\in B\}=\{X_i\in f_i^{-1}(B)\}$, so
 $\sigma(f_i\circ X_i)\subseteq\sigma(X_i)$.
 \end{proof}
+
+\subsection{Tail events and zero-one laws}\label{sec:tail-events-zero-one-laws}
 
 \begin{definition}[Tail events]\label{def:tail-sigma-algebra}
 \uses{def:probability-space, def:sigma-algebra}
