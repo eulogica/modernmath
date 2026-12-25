@@ -151,6 +151,11 @@ stem	primary	secondary	note
 12-field-theory/02-ordered-fields	12J15	12D15	
 12-field-theory/03-topological-fields	12J10	12J05 12J20	
 13-commutative-algebra/01-prime-ideals-and-localisation	13A15	13B30	rings of fractions (13B30)
+13-commutative-algebra/02-primary-decomposition	13A15	13E05	Noetherian rings (13E05)
+13-commutative-algebra/03-integral-extensions	13B21	13B22	integral closure (13B22)
+13-commutative-algebra/04-noetherian-rings	13E05	13E10	Artinian rings (13E10)
+13-commutative-algebra/05-dedekind-domains	13F05	13C20 13F30	ideal class group (13C20), discrete valuation rings (13F30)
+13-commutative-algebra/06-nullstellensatz	13F20	14A05	the Nullstellensatz as commutative algebra of algebraic geometry (14A05)
 15-linear-algebra/01-bases-and-dimension	15A03	15A04	linear maps, rank and nullity (15A04)
 16-associative-rings/01-semisimple-modules	16D60		
 16-associative-rings/02-wedderburn-artin	16D60	16P20 16S50	semisimple Artinian rings sit in 16D60 and 16P20
