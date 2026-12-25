@@ -353,7 +353,7 @@ The other proofs follow the book of Lang \cite[Chapter~V, Sections~2 and~3]{Lang
 
 % formalisation-note
 
-Splitting fields are constructed in Mathlib in the files under \texttt{Mathlib/FieldTheory/SplittingField} by Chris Hughes, and algebraically closed fields and algebraic closures in those under
-\texttt{Mathlib/FieldTheory/IsAlgClosed} by Kenny Lau. The algebraic closure is constructed there as on this page, from the monic polynomials over the field. The extension of homomorphisms is in
-\texttt{Mathlib/FieldTheory/Extension.lean} by Thomas Browning and Junyan Xu. Normal extensions and normal closures are treated in the files under \texttt{Mathlib/FieldTheory/Normal} by Kenny Lau,
-Thomas Browning, and Patrick Lutz. Mathlib defines splitting fields for one polynomial. The bound $n!$ for their degree is not in Mathlib.
+Splitting fields are defined in \texttt{Mathlib/FieldTheory/SplittingField/IsSplittingField.lean} and constructed in \texttt{Mathlib/FieldTheory/SplittingField/Construction.lean}, both by Chris Hughes. Algebraically closed fields are treated in
+\texttt{Mathlib/FieldTheory/IsAlgClosed/Basic.lean}, and the algebraic closure is constructed in \texttt{Mathlib/FieldTheory/IsAlgClosed/AlgebraicClosure.lean}, both by Kenny Lau. The construction is that of this page, from the monic polynomials over the field. The extension of homomorphisms is in
+\texttt{Mathlib/FieldTheory/Extension.lean} by Thomas Browning and Junyan Xu. Normal extensions are treated in \texttt{Mathlib/FieldTheory/Normal/Defs.lean} and \texttt{Mathlib/FieldTheory/Normal/Basic.lean} by Kenny Lau,
+Thomas Browning, and Patrick Lutz, and normal closures in \texttt{Mathlib/FieldTheory/Normal/Closure.lean} by Thomas Browning. Mathlib defines splitting fields for one polynomial. The bound $n!$ for their degree was not found in Mathlib.

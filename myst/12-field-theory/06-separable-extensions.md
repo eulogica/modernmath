@@ -322,5 +322,5 @@ $a^{p^n}$. For the other results see also the Stacks Project (Tag 09FA of {cite}
 % formalisation-note
 
 Separable polynomials, elements, and extensions are treated in `Mathlib/FieldTheory/Separable.lean` by Kenny Lau, and perfect fields in `Mathlib/FieldTheory/Perfect.lean` by Oliver Nash. The separable degree and the separable closure are in
-`Mathlib/FieldTheory/SeparableDegree.lean` and `Mathlib/FieldTheory/SeparableClosure.lean`, and purely inseparable extensions in the files under `Mathlib/FieldTheory/PurelyInseparable`, all by Jz Pan. The theorem of the primitive element is in
+`Mathlib/FieldTheory/SeparableDegree.lean` and `Mathlib/FieldTheory/SeparableClosure.lean`, and purely inseparable extensions in `Mathlib/FieldTheory/PurelyInseparable/Basic.lean` and `Mathlib/FieldTheory/PurelyInseparable/PerfectClosure.lean`, all by Jz Pan. The theorem of the primitive element is in
 `Mathlib/FieldTheory/PrimitiveElement.lean` by Thomas Browning and Patrick Lutz. Mathlib treats the characteristics $0$ and $p$ together by means of the exponential characteristic, which is $1$ in characteristic $0$.

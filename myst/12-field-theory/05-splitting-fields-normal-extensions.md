@@ -329,7 +329,7 @@ Stacks Project (Tag 09FA of {cite}`StacksProject`).
 
 % formalisation-note
 
-Splitting fields are constructed in Mathlib in the files under `Mathlib/FieldTheory/SplittingField` by Chris Hughes, and algebraically closed fields and algebraic closures in those under
-`Mathlib/FieldTheory/IsAlgClosed` by Kenny Lau. The algebraic closure is constructed there as on this page, from the monic polynomials over the field. The extension of homomorphisms is in
-`Mathlib/FieldTheory/Extension.lean` by Thomas Browning and Junyan Xu. Normal extensions and normal closures are treated in the files under `Mathlib/FieldTheory/Normal` by Kenny Lau,
-Thomas Browning, and Patrick Lutz. Mathlib defines splitting fields for one polynomial. The bound $n!$ for their degree is not in Mathlib.
+Splitting fields are defined in `Mathlib/FieldTheory/SplittingField/IsSplittingField.lean` and constructed in `Mathlib/FieldTheory/SplittingField/Construction.lean`, both by Chris Hughes. Algebraically closed fields are treated in
+`Mathlib/FieldTheory/IsAlgClosed/Basic.lean`, and the algebraic closure is constructed in `Mathlib/FieldTheory/IsAlgClosed/AlgebraicClosure.lean`, both by Kenny Lau. The construction is that of this page, from the monic polynomials over the field. The extension of homomorphisms is in
+`Mathlib/FieldTheory/Extension.lean` by Thomas Browning and Junyan Xu. Normal extensions are treated in `Mathlib/FieldTheory/Normal/Defs.lean` and `Mathlib/FieldTheory/Normal/Basic.lean` by Kenny Lau,
+Thomas Browning, and Patrick Lutz, and normal closures in `Mathlib/FieldTheory/Normal/Closure.lean` by Thomas Browning. Mathlib defines splitting fields for one polynomial. The bound $n!$ for their degree was not found in Mathlib.

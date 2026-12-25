@@ -2694,7 +2694,8 @@
   "kind": "instance",
   "line": 337,
   "labels": [
-   "thm:perfect-fields"
+   "thm:perfect-fields",
+   "thm:primitive-element"
   ],
   "sha256": null,
   "group": 2,
@@ -2836,6 +2837,19 @@
   "file": "Mathlib/FieldTheory/IsAlgClosed/AlgebraicClosure.lean",
   "kind": "instance",
   "line": 203,
+  "labels": [
+   "thm:algebraic-closure-existence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AlgebraicClosure.isAlgebraic",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/IsAlgClosed/AlgebraicClosure.lean",
+  "kind": "instance",
+  "line": 179,
   "labels": [
    "thm:algebraic-closure-existence"
   ],
@@ -24374,6 +24388,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Field.Emb",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/SeparableDegree.lean",
+  "kind": "abbrev",
+  "line": 134,
+  "labels": [
+   "def:separable-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Field.Emb.cardinal_separableClosure",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/PurelyInseparable/Basic.lean",
+  "kind": "theorem",
+  "line": 490,
+  "labels": [
+   "thm:separable-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Field.embEquivOfIsAlgClosed",
   "source": "mathlib",
   "file": "Mathlib/FieldTheory/SeparableDegree.lean",
@@ -24485,6 +24525,19 @@
   "line": 236,
   "labels": [
    "def:separable-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Field.finSepDegree_mul_finInsepDegree",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/PurelyInseparable/Basic.lean",
+  "kind": "theorem",
+  "line": 586,
+  "labels": [
+   "thm:separable-degree"
   ],
   "sha256": null,
   "group": 2,
@@ -25603,11 +25656,37 @@
   "review": "Mathlib"
  },
  {
+  "decl": "FiniteField.orderOf_frobeniusAlgEquivOfAlgebraic",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/Finite/Basic.lean",
+  "kind": "theorem",
+  "line": 392,
+  "labels": [
+   "thm:finite-field-galois-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "FiniteField.pow_card",
   "source": "mathlib",
   "file": "Mathlib/FieldTheory/Finite/Basic.lean",
   "kind": "theorem",
   "line": 227,
+  "labels": [
+   "thm:finite-field-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FiniteField.pow_finrank_eq_natCard",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/Finite/GaloisField.lean",
+  "kind": "theorem",
+  "line": 271,
   "labels": [
    "thm:finite-field-order"
   ],
@@ -35621,6 +35700,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "FixedPoints.subfield",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/Fixed.lean",
+  "kind": "def",
+  "line": 103,
+  "labels": [
+   "def:galois-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "FixedPoints.toAlgAut_bijective",
   "source": "mathlib",
   "file": "Mathlib/FieldTheory/Fixed.lean",
@@ -42190,6 +42282,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "InfiniteGalois.fixedField_bot",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/Galois/Infinite.lean",
+  "kind": "lemma",
+  "line": 102,
+  "labels": [
+   "thm:galois-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "InitialSeg",
   "source": "mathlib",
   "file": "Mathlib/Order/InitialSeg.lean",
@@ -43056,13 +43161,39 @@
   "review": "Mathlib"
  },
  {
-  "decl": "IntermediateField.exists_algHom_of_splits",
+  "decl": "IntermediateField.algHomAdjoinIntegralEquiv_symm_apply_gen",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/IntermediateField/Adjoin/Basic.lean",
+  "kind": "lemma",
+  "line": 659,
+  "labels": [
+   "prop:simple-extension-homomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IntermediateField.exists_algHom_of_adjoin_splits",
   "source": "mathlib",
   "file": "Mathlib/FieldTheory/Extension.lean",
   "kind": "theorem",
-  "line": 346,
+  "line": 313,
   "labels": [
    "thm:homomorphism-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IntermediateField.fg_of_noetherian",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/IntermediateField/Adjoin/Algebra.lean",
+  "kind": "theorem",
+  "line": 305,
+  "labels": [
+   "thm:finite-extensions"
   ],
   "sha256": null,
   "group": 2,
@@ -43238,11 +43369,11 @@
   "review": "Mathlib"
  },
  {
-  "decl": "IntermediateField.normal_iff_forall_map_eq",
+  "decl": "IntermediateField.normal_iff_forall_map_eq'",
   "source": "mathlib",
   "file": "Mathlib/FieldTheory/Normal/Closure.lean",
   "kind": "lemma",
-  "line": 290,
+  "line": 294,
   "labels": [
    "prop:normal-towers"
   ],
@@ -43297,6 +43428,19 @@
   "line": 665,
   "labels": [
    "thm:galois-translation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IntermediateField.splits_of_mem_adjoin",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/Normal/Basic.lean",
+  "kind": "theorem",
+  "line": 123,
+  "labels": [
+   "thm:normal-extensions"
   ],
   "sha256": null,
   "group": 2,
@@ -43564,6 +43708,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsAlgClosed.of_finiteDimensional_imp_finrank_eq_one",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/IsAlgClosed/Basic.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "prop:algebraically-closed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsAlgClosed.perfectField",
   "source": "mathlib",
   "file": "Mathlib/FieldTheory/IsAlgClosed/Basic.lean",
@@ -43634,6 +43791,19 @@
   "file": "Mathlib/FieldTheory/IsAlgClosed/Basic.lean",
   "kind": "def",
   "line": 484,
+  "labels": [
+   "thm:algebraic-closure-uniqueness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsAlgClosure.equivOfEquiv_algebraMap",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/IsAlgClosed/Basic.lean",
+  "kind": "theorem",
+  "line": 493,
   "labels": [
    "thm:algebraic-closure-uniqueness"
   ],
@@ -66258,6 +66428,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.Finite.trans",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Finiteness/Basic.lean",
+  "kind": "theorem",
+  "line": 365,
+  "labels": [
+   "thm:tower-law"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Module.finrank",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Dimension/Finrank.lean",
@@ -79185,11 +79368,11 @@
   "review": "Mathlib"
  },
  {
-  "decl": "PerfectField.toPerfectRing",
+  "decl": "PerfectField.ofFinite",
   "source": "mathlib",
   "file": "Mathlib/FieldTheory/Perfect.lean",
   "kind": "instance",
-  "line": 316,
+  "line": 307,
   "labels": [
    "thm:perfect-fields"
   ],
@@ -79198,11 +79381,11 @@
   "review": "Mathlib"
  },
  {
-  "decl": "PerfectRing.ofFiniteOfIsReduced",
+  "decl": "PerfectField.toPerfectRing",
   "source": "mathlib",
   "file": "Mathlib/FieldTheory/Perfect.lean",
   "kind": "instance",
-  "line": 100,
+  "line": 316,
   "labels": [
    "thm:perfect-fields"
   ],
@@ -80493,6 +80676,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Polynomial.Irreducible.natDegree_dvd_finrank",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/IntermediateField/Adjoin/Basic.lean",
+  "kind": "theorem",
+  "line": 574,
+  "labels": [
+   "prop:galois-group-roots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Polynomial.IsSplittingField",
   "source": "mathlib",
   "file": "Mathlib/FieldTheory/SplittingField/IsSplittingField.lean",
@@ -80511,6 +80707,20 @@
   "file": "Mathlib/FieldTheory/SplittingField/Construction.lean",
   "kind": "def",
   "line": 305,
+  "labels": [
+   "thm:finite-field-existence",
+   "thm:splitting-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.IsSplittingField.splittingField",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/SplittingField/Construction.lean",
+  "kind": "instance",
+  "line": 268,
   "labels": [
    "thm:splitting-field"
   ],
@@ -80539,6 +80749,19 @@
   "line": 213,
   "labels": [
    "thm:splitting-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.algEquivOfTranscendental",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Adjoin/Polynomial/Transcendental.lean",
+  "kind": "def",
+  "line": 46,
+  "labels": [
+   "thm:simple-algebraic-extension"
   ],
   "sha256": null,
   "group": 2,
@@ -80584,11 +80807,63 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Polynomial.natSepDegree_eq_of_splits",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/SeparableDegree.lean",
+  "kind": "theorem",
+  "line": 372,
+  "labels": [
+   "thm:separable-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Polynomial.nodup_aroots_iff_of_splits",
   "source": "mathlib",
   "file": "Mathlib/FieldTheory/Separable.lean",
   "kind": "theorem",
   "line": 463,
+  "labels": [
+   "prop:separable-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.of_irreducible_expand_pow",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Expand.lean",
+  "kind": "theorem",
+  "line": 322,
+  "labels": [
+   "prop:separable-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.rootMultiplicity_expand_pow",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Polynomial/Expand.lean",
+  "kind": "theorem",
+  "line": 290,
+  "labels": [
+   "prop:separable-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.rootMultiplicity_le_one_of_separable",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/Separable.lean",
+  "kind": "theorem",
+  "line": 269,
   "labels": [
    "prop:separable-polynomials"
   ],
@@ -119154,6 +119429,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "finInsepDegree_eq_pow",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/PurelyInseparable/Basic.lean",
+  "kind": "lemma",
+  "line": 495,
+  "labels": [
+   "thm:separable-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "finite_of_compact_of_discrete",
   "source": "mathlib",
   "file": "Mathlib/Topology/Compactness/Compact.lean",
@@ -124517,6 +124805,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "lift_rank_mul_lift_rank",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/Free.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "thm:tower-law"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "lindelofSpace_of_countable_subfamily_closed",
   "source": "mathlib",
   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
@@ -127140,6 +127441,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "perfectField_iff_isSeparable_algebraicClosure",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/PurelyInseparable/PerfectClosure.lean",
+  "kind": "theorem",
+  "line": 427,
+  "labels": [
+   "thm:perfect-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "perfectSpace_iff_forall_not_isolated",
   "source": "mathlib",
   "file": "Mathlib/Topology/Perfect.lean",
@@ -127669,19 +127983,6 @@
   "line": 299,
   "labels": [
    "thm:one-point-sphere"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
-  "decl": "rank_mul_rank",
-  "source": "mathlib",
-  "file": "Mathlib/LinearAlgebra/Dimension/Free.lean",
-  "kind": "theorem",
-  "line": 65,
-  "labels": [
-   "thm:tower-law"
   ],
   "sha256": null,
   "group": 2,

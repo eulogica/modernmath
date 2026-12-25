@@ -261,7 +261,7 @@ and the argument for the number of the zeros is due to Warning (Chapter IV, Exer
 
 % formalisation-note
 
-Finite fields are treated in Mathlib in the files under `Mathlib/FieldTheory/Finite`. The sums of powers, the number of elements, and the Frobenius automorphism are in
+The sums of powers, the number of elements, and the Frobenius automorphism are treated in Mathlib in
 `Mathlib/FieldTheory/Finite/Basic.lean` by Chris Hughes, Joey van Langen, and Casper Putz. The existence and the uniqueness are in `Mathlib/FieldTheory/Finite/GaloisField.lean` by Aaron Anderson, Alex J.
 Best, Johan Commelin, Eric Rodriguez, and Ruben Van de Velde, and the irreducible polynomials in `Mathlib/FieldTheory/Finite/Extension.lean` by Kenny Lau and Kevin Buzzard. The Chevalley–Warning
 theorem is in `Mathlib/FieldTheory/ChevalleyWarning.lean` by Johan Commelin.
