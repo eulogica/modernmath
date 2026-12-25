@@ -71,7 +71,8 @@ def pin_problems(sources, lean=ledger.LEAN):
 # What latex/tools/check_site.py takes for raw TeX on a page of the built site. A copy, so
 # that this check needs no more than PyYAML; latex/tools/tests/test_link_notes.py keeps the
 # two the same.
-TEX = re.compile(r"\\[A-Za-z]{2,}|\\[()\[\]]|\$(?!\s)[^$]+?(?<!\s)\$|[_^]\{")
+TEX = re.compile(r"\\[A-Za-z]{2,}|\\[()\[\]]|\$(?!\s)[^$]+?(?<!\s)\$|[_^]\{|"
+                 r"\\['`\"^~=.]\{?\\?[A-Za-z]|\\[uvHtcdbkr]\s?(?:\{|\\[ij](?![A-Za-z]))|\\[oOlLij](?![A-Za-z])")
 # What the sites make into a link in a note (formal.note_html, formal.note_markdown).
 NOTE_REF = re.compile(r"\w+~\\ref\{[^}]+\}")
 PLAIN = "readers see notes as plain text, so write formulas in Unicode, such as 2⁻ᴺ or xₙ₋₁"

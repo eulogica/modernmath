@@ -95,6 +95,10 @@ jobs:
       - name: Check where the entries name people and works, and where they link (AGENTS.md)
         run: python3 latex/tools/house_style.py
 
+      - name: Check that no LaTeX stands outside formulas in the MyST pages
+        # check_site.py refuses raw TeX on the built site, but only after an hour or more.
+        run: python3 latex/tools/check_myst.py
+
       - name: Report how far the entries are from roadmaps for Tau Ceti (AGENTS.md rule 7; never fails)
         run: python3 latex/tools/roadmap_ready.py || true
 
