@@ -1,5 +1,5 @@
 (sec-chain-conditions)=
-# Chain conditions
+# Chain conditions for forcing notions
 
 A forcing notion satisfies the countable chain condition if every set of pairwise incompatible
 conditions is countable. This is a smallness condition on the forcing notion, although the set of all
