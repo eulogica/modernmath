@@ -292,6 +292,12 @@ stem	primary	secondary	note
 28-measure-and-integration/04-null-sets	28A12	28A20 28A60	
 28-measure-and-integration/05-operations-on-measures	28A12	28A33 28D05	
 28-measure-and-integration/06-sigma-finite-measures-and-atoms	28A12	28C15 28E15	
+28-measure-and-integration/07-lebesgue-integral	28A25	28A20	
+28-measure-and-integration/08-integrable-functions	28A25	28A20	
+28-measure-and-integration/09-densities-of-measures	28A25	28A15	
+28-measure-and-integration/10-product-measures	28A35	28A25	
+28-measure-and-integration/11-finite-products-of-measures	28A35	28A25 28A75	
+28-measure-and-integration/12-operators-on-integrable-functions	28B05	28A25 46G10 46E40	
 30-complex-variable/01-riemann-surfaces	30F20	03E15 32Q99	conformal equivalence under Borel reducibility, as Hjorth and Kechris
 30-complex-variable/02-schwarz-lemma	30C80	30F45	the Schwarz--Pick lemma and the pseudo-hyperbolic distance (30F45)
 30-complex-variable/03-fuchsian-cusps	30F35	20H10 51M10 11F06	cusps of Fuchsian groups, with congruence subgroups (11F06)
