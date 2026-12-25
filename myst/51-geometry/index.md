@@ -1,5 +1,5 @@
 ---
-description: "Geometry, the area 51-XX of MSC2020 in ModernMath: the hyperbolic plane in the half-plane and disc models, its distance, isometries, lines, and triangles, and hyperbolic space of any dimension."
+description: "Geometry, the area 51-XX of MSC2020 in ModernMath: the hyperbolic plane in the half-plane and disc models, its distance, isometries, lines, triangles, polygons, and Fuchsian groups, and hyperbolic space of any dimension."
 ---
 
 (sec-about-geometry)=
@@ -7,7 +7,7 @@ description: "Geometry, the area 51-XX of MSC2020 in ModernMath: the hyperbolic 
 
 This area of [ModernMath](#sec-modernmath) is the area 51-XX of MSC2020, the
 Mathematics Subject Classification. Its pages treat the hyperbolic plane, with its distance,
-its isometries, its lines, and its triangles, in the models of the upper half-plane and of the disc, and hyperbolic space of any dimension. Permanent tags assigned in this area begin
+its isometries, its lines, its triangles and polygons, and its discrete groups of isometries, in the models of the upper half-plane and of the disc, and hyperbolic space of any dimension. Permanent tags assigned in this area begin
 with V.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
@@ -33,6 +33,12 @@ to its boundary.
 inversion. Its distance comes from a [Riemannian metric of constant sectional curvature $-1$](#sec-hyperbolic-space-riemannian). In
 [dimension $3$](#sec-hyperbolic-three-space) the group $\operatorname{SL}_2(\mathbb{C})$ acts by isometries.
 
+The [convex polygons](#sec-hyperbolic-polygons) of the hyperbolic plane may have vertices at infinity, and their area is given by their angles.
+A Fuchsian group, that is, a discrete group of isometries of the plane that preserve the orientation, has the
+[Dirichlet domains](#sec-dirichlet-domains) as fundamental domains, and these are convex polygons if the quotient has finite area. Conversely,
+[Poincaré's polygon theorem](#sec-side-pairings) tells which polygons with a pairing of their sides
+are fundamental domains of a group, and gives a presentation of this group.
+
 These pages rest on the theory of [metric spaces](#sec-metric-spaces) and their
 [isometries](#sec-isometries) in the area General topology, and the pages on hyperbolic space also on that of
 [Riemannian metrics](#sec-riemannian-metrics-open-sets) in the area Differential geometry. Discrete groups of isometries of
@@ -46,7 +52,8 @@ $\mathbb{H}=\{z\in\mathbb{C}:\operatorname{Im}z>0\}$ with the hyperbolic distanc
 curvature is $-1$. The Poincaré disc $\mathbb{D}=\{z\in\mathbb{C}:|z|<1\}$ has the distance for which it is isometric
 to the half-plane. A map between metric spaces is isometric if it preserves the distances, and an isometry
 if it is also bijective. A line is the image of an isometric map $\mathbb{R}\to\mathbb{H}$. Hyperbolic space of dimension $n$ is the upper half-space
-$\mathbb{H}^n\subseteq\mathbb{R}^n$, and $\mathbb{H}$ is identified with $\mathbb{H}^2$.
+$\mathbb{H}^n\subseteq\mathbb{R}^n$, and $\mathbb{H}$ is identified with $\mathbb{H}^2$. The points at infinity of $\mathbb{H}$ are the elements of
+$\mathbb{R}\cup\{\infty\}$. The vertices of a convex polygon are listed anticlockwise, and some of them may lie at infinity.
 
 ```{toctree}
 :maxdepth: 1
@@ -66,7 +73,8 @@ In 1868 Beltrami showed that this geometry is the one of the surfaces and spaces
 analytic models of it {cite:p}`Beltrami1869`. The line element of the disc is a special case of a formula in Riemann's
 lecture of 1854 {cite:p}`Riemann1868`. Poincaré used the upper half-plane in his theory of Fuchsian groups, and noted
 that Lobachevsky's theorems hold in it (Section II of {cite}`Poincare1882`); the half-space of dimension $3$ is in a note of 1881 on Kleinian groups
-{cite:p}`Poincare1881`. The pages on the plane follow the lecture notes of Katok
+{cite:p}`Poincare1881`. The memoir on Fuchsian groups also shows how a polygon whose sides are matched in pairs generates such a group
+(Section VI of {cite}`Poincare1882`). The pages on the plane follow the lecture notes of Katok
 {cite:p}`Katok2010` and the survey of Cannon, Floyd, Kenyon, and Parry {cite:p}`CannonFloydKenyonParry1997`, and those on hyperbolic space the books of Bridson and
 Haefliger {cite:p}`BridsonHaefliger1999` and of Voight {cite:p}`Voight2021`. The History of each page gives the
 details.
