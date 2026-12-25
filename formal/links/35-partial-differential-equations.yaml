@@ -768,3 +768,247 @@ thm:poisson-whole-space-solvability:
       The first one is item (1). The second one is item (2) for n ≤ 2 and
       solutions in H¹(ℝⁿ). Item (3) is not there.
     checked: 2026-12-25
+
+def:de-giorgi-class:
+  - decl: [TauCeti.PDE.CaccioppoliAbove]
+    source: tauceti
+    match: partial
+    note: >-
+      Caccioppoli's inequality above the level k, with ((u − l)⁺)² in the
+      place of (u − l)⁺(u − k)⁺ in the last term. So it implies the inequality
+      of the page. If it is required above all levels k, as in the De Giorgi
+      class, the two conditions are the same. The class itself has no name
+      there.
+    checked: 2026-12-25
+
+prop:weak-subsolutions-de-giorgi:
+  - decl: [TauCeti.PDE.UniformlyEllipticOn.caccioppoliAbove, TauCeti.PDE.UniformlyEllipticOn.caccioppoliAbove_lowerOrder]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is item (1) for subsolutions and b = 0, with the constants
+      4Λ²/λ² and 0. The second one is item (2), with the constant 4β²/λ² in
+      the place of 2β²/λ².
+    checked: 2026-12-25
+
+thm:de-giorgi-local-boundedness:
+  - decl: [TauCeti.PDE.exists_ae_value_le_add_mul_pow_mul_rpow_mul_sqrt_setIntegral_of_caccioppoli]
+    source: tauceti
+    match: partial
+    note: >-
+      With the exponent n in the place of n/2, and for the form of
+      Caccioppoli's inequality that is described at the definition.
+    checked: 2026-12-25
+
+thm:weak-subsolution-local-bound:
+  - decl: [TauCeti.PDE.exists_ae_value_le_mul_rpow_mul_setIntegral_rpow_lowerOrder, TauCeti.PDE.exists_ae_abs_value_le_mul_add_lowerOrder_of_memLp_add_divergence]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is item (1) for f = 0, F = 0, and p ≤ 2. The second one is
+      item (2) for p = 2 and c ≥ 0, without a condition on γ.
+    checked: 2026-12-25
+
+lem:de-giorgi-isoperimetric:
+  - decl: [TauCeti.W1p.sub_mul_measureReal_mul_measureReal_le_of_eq_ball]
+    source: tauceti
+    match: same
+    note: >-
+      For functions in W¹ᵖ of the ball, 1 ≤ p. The constant is written as
+      ω_n(2R)ⁿ⁺¹, which is 2ⁿ⁺¹R times the volume of the ball.
+    checked: 2026-12-25
+
+prop:reduction-of-supremum:
+  - decl: [TauCeti.PDE.exists_ae_value_le_sub_mul_sub_lowerOrder]
+    source: tauceti
+    match: partial
+    note: >-
+      For weak subsolutions with c ≥ 0 and levels k ≥ 0, in the place of all
+      functions with Caccioppoli's inequality.
+    checked: 2026-12-25
+
+thm:oscillation-decay:
+  - decl: [TauCeti.PDE.exists_ae_value_mem_Icc_add_mul_rpow_mul_sub_drift, TauCeti.PDE.exists_ae_value_mem_Icc_add_mul_rpow_mul_rpow_mul_sqrt_setIntegral_drift]
+    source: tauceti
+    match: partial
+    note: >-
+      Items (1) and (2) for weak solutions of Lu = 0 with c = 0, in the place
+      of all functions of the De Giorgi class. In item (1) there is a constant
+      C in the place of 2, and the exponent is at most 1.
+    checked: 2026-12-25
+
+thm:de-giorgi:
+  - decl: [TauCeti.PDE.exists_holderOnWith_preciseRepresentative_drift, TauCeti.PDE.continuousOn_preciseRepresentative_drift, TauCeti.PDE.exists_holderOnWith_preciseRepresentative_of_isCompact_drift]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2) without the bound for |u(x)|: the Hölder estimate on a set K,
+      the continuity on Ω, and the Hölder continuity on compact subsets. The
+      distance of K from the complement of Ω is greater than R there.
+    checked: 2026-12-25
+
+thm:holder-right-hand-side:
+  - decl: [TauCeti.PDE.exists_holderOnWith_preciseRepresentative_lowerOrder_of_memLp_add_divergence]
+    source: tauceti
+    match: partial
+    note: >-
+      For c ≥ 0: the Hölder estimate on a set K whose points have a distance
+      greater than R from the complement of Ω. The exponents of f and F are
+      independent, and γR²/λ enters the constant in the place of the condition
+      on γ.
+    checked: 2026-12-25
+
+ex:holder-scaling:
+  - decl: [TauCeti.PDE.not_exists_forall_holderOnWith_preciseRepresentative_closedBall, TauCeti.PDE.not_exists_forall_holderOnWith_preciseRepresentative_of_isCompact]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is the claim for the class of all equations with the
+      constants λ and Λ, not for harmonic functions alone. The second one is
+      the last sentence: there is no constant that serves for all compact
+      sets.
+    checked: 2026-12-25
+
+prop:holder-exponent-bound:
+  - decl: [TauCeti.PDE.mul_add_le_mul_div_of_forall_exists_holderOnWith]
+    source: tauceti
+    match: partial
+    note: >-
+      The inequality, where the hypothesis is made for all uniformly elliptic
+      A, symmetric or not, and with one neighbourhood of 0 for all solutions.
+      The set is any bounded open set that contains 0.
+    checked: 2026-12-25
+
+ex:holder-one-variable:
+  - decl: [TauCeti.PDE.exists_norm_intervalRepresentativeL_le_and_holderWith, TauCeti.PDE.ae_abs_gradient_le_of_forall_integral_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The Hölder continuity up to the ends with the exponent 1 − 1/q, and a
+      bound for |u′|, both for equations that have a right-hand side f + F′.
+      The claim that the exponent cannot be raised is not there.
+    checked: 2026-12-25
+
+lem:caccioppoli-powers:
+  - decl: [TauCeti.PDE.UniformlyEllipticOn.setIntegral_sq_mul_norm_gradient_div_value_sq_le_lowerOrder]
+    source: tauceti
+    match: partial
+    note: >-
+      The case τ = 0, the estimate for the gradient of log u.
+    checked: 2026-12-25
+
+lem:exponential-integrability:
+  - decl: [TauCeti.exists_setLIntegral_exp_mul_norm_sub_setAverage_ball_le, TauCeti.W1p.exists_setLIntegral_exp_mul_abs_value_sub_setAverage_ball_le]
+    source: tauceti
+    match: related
+    note: >-
+      The inequality of John and Nirenberg for functions of bounded mean
+      oscillation, and its consequence for functions in W¹ⁿ. Both are for a
+      ball with a smaller radius, with constants that are not given.
+    checked: 2026-12-25
+
+prop:harnack-crossover:
+  - decl: [TauCeti.PDE.exists_setAverage_rpow_mul_setAverage_rpow_neg_le_lowerOrder]
+    source: tauceti
+    match: partial
+    note: >-
+      The means of uᵖ and u⁻ᵖ over a ball of radius r have a bounded product
+      if |p| is small. The ball of radius 4√n r must be contained in Ω, in the
+      place of the ball with 4/3 of the radius.
+    checked: 2026-12-25
+
+prop:reciprocal-supersolution:
+  - decl: [TauCeti.PDE.UniformlyEllipticOn.energyFormH1_contDiffComp_nonpos, TauCeti.PDE.exists_ae_inv_value_le_mul_rpow_mul_setIntegral_rpow_lowerOrder]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one says for b = 0 and c = 0 that a convex nonincreasing
+      function of a supersolution is a subsolution. The second one is the last
+      inequality.
+    checked: 2026-12-25
+
+prop:positive-powers-supersolution:
+  - decl: [TauCeti.PDE.exists_setAverage_rpow_rpow_inv_le_mul_setAverage_rpow_rpow_inv_lowerOrder]
+    source: tauceti
+    match: partial
+    note: >-
+      For p ≤ 2 and balls of the radii R/2 and R in the place of 2R and 3R.
+      The dependence on β and γ is explicit.
+    checked: 2026-12-25
+
+thm:weak-harnack-inequality:
+  - decl: [TauCeti.PDE.exists_ae_setAverage_rpow_rpow_inv_le_mul_value_add_lowerOrder_of_memLp_add_divergence, TauCeti.PDE.exists_ae_setAverage_rpow_rpow_inv_le_mul_value_lowerOrder]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is for c ≥ 0, with independent exponents of f and F, and
+      the second one is for f = 0 and F = 0. The mean is over the ball of
+      radius R, and the ball of radius 8√n R must be contained in Ω.
+    checked: 2026-12-25
+
+thm:harnack-divergence-form:
+  - decl: [TauCeti.PDE.exists_ae_ae_value_le_mul_value_add_lowerOrder_of_memLp_add_divergence, TauCeti.PDE.exists_ae_ae_value_le_mul_value_lowerOrder]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is for c ≥ 0, with independent exponents of f and F, and
+      the second one is for f = 0 and F = 0. The ball of radius 16√n R must be
+      contained in Ω.
+    checked: 2026-12-25
+
+thm:strong-maximum-principle-weak:
+  - decl: [TauCeti.PDE.UniformlyEllipticOn.ae_value_eq_of_frequently_sub_lt_of_isCompact_lowerOrder, TauCeti.PDE.UniformlyEllipticOn.ae_value_eq_of_frequently_sub_lt_lowerOrder]
+    source: tauceti
+    match: general
+    note: >-
+      The hypothesis on c is cM ≥ 0 almost everywhere, and the supremum is
+      taken on a compact subset of Ω or on all balls about a point.
+    checked: 2026-12-25
+
+prop:exterior-density-examples:
+  - decl: [Set.IsLipschitzDomain.exists_pos_mul_measureReal_ball_le_measureReal_ball_diff]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (3), also for balls whose centre is any point outside Ω. The other
+      items are not there.
+    checked: 2026-12-25
+
+lem:boundary-oscillation:
+  - decl: [TauCeti.PDE.exists_ae_value_le_mul_add_of_mul_measureReal_le_measureReal_ball_diff, TauCeti.PDE.exists_ae_value_le_mul_add_of_mul_measureReal_le_measureReal_ball_diff_divergence]
+    source: tauceti
+    match: partial
+    note: >-
+      For b = 0 and boundary values that are at most 0: the first one with a
+      right-hand side f, the second one with div F.
+    checked: 2026-12-25
+
+thm:boundary-continuity:
+  - decl: [TauCeti.PDE.exists_ae_abs_value_le_mul_rpow_mul_add_of_mul_measureReal_le_measureReal_ball_diff]
+    source: tauceti
+    match: partial
+    note: >-
+      For b = 0, c = 0, F = 0, and boundary values 0, with a rate: |u| is at
+      most a constant times a power of the distance from z.
+    checked: 2026-12-25
+
+thm:global-holder-dirichlet:
+  - decl: [TauCeti.PDE.exists_ae_eq_and_holderOnWith_of_measureReal_ball_diff_add_divergence, Set.IsLipschitzDomain.exists_ae_eq_and_holderOnWith_closure_and_eqOn_frontier_add_divergence]
+    source: tauceti
+    match: partial
+    note: >-
+      For b = 0, c = 0, and Lipschitz continuous g. The first one is the
+      estimate on a bounded open set with the density condition at all points
+      outside Ω. The second one is the theorem on bounded Lipschitz domains,
+      with the extension to the closure and its boundary values.
+    checked: 2026-12-25
+
+ex:sector-exponent:
+  - decl: [TauCeti.PDE.slitSolution, TauCeti.PDE.slitSolution_polar, TauCeti.PDE.harmonicOnNhd_slitSolution_slitUnitDisc, TauCeti.PDE.exists_w1p_value_ae_eq_slitSolution, TauCeti.PDE.holderWith_slitSolution, TauCeti.PDE.not_holderOnWith_slitSolution]
+    source: tauceti
+    match: partial
+    note: >-
+      The slit disc, that is ω = 2π: the function √r sin(ϑ/2), which is
+      harmonic, belongs to H¹, and is Hölder continuous with the exponent 1/2
+      and with no larger exponent near the origin.
+    checked: 2026-12-25

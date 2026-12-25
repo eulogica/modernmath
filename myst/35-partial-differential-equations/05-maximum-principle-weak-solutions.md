@@ -19,7 +19,7 @@ $$
 Lu=-\operatorname{div}(A\nabla u)+b\cdot\nabla u+cu,
 $$
 and $a_L$ is its bilinear form ({prf:ref}`def-elliptic-form`). We write $t^+=\max(t,0)$, $\{u>l\}=\{x\in\Omega:u(x)>l\}$, and $|E|$ for the measure of a set $E$. The essential supremum of $u$ is $\operatorname{ess\,sup}u$. Inequalities on $\partial\Omega$ are those of {prf:ref}`def-boundary-inequality` for $p=2$, and inequalities
-on $\Omega$ hold almost everywhere. The strong maximum principle for weak solutions is not treated.
+on $\Omega$ hold almost everywhere. The strong maximum principle for weak solutions is [](#thm-strong-maximum-principle-weak).
 
 ## Weak subsolutions
 
