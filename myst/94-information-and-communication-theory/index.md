@@ -36,7 +36,7 @@ distance is compared with a weight, each of those sets is an additive group.
 
 The pages give Kraft's inequality for every prefix-free code, finite or not, and the same bound for every finite uniquely decodable code. A prefix-free code that does not contain the empty word is uniquely decodable. The Hamming distance is the number of places at which two tuples on a finite index set differ, and it is a metric; when each coordinate set is an additive group, the distance is the weight of the difference.
 
-No source for these statements was opened, so the pages do not attribute them. Kraft's inequality on the page is for a finite code and for a prefix-free code that need not be finite. Unique decodability is stated for a finite code. The Hamming distance is a metric on an arbitrary finite product of sets, and is not yet the distance on a linear code.
+No source for these statements was opened, so the pages do not attribute them. Kraft's inequality is stated for every prefix-free code, whether or not the code is finite. The same bound for a uniquely decodable code is stated only when the code is finite. A prefix-free code is proved uniquely decodable only when it does not contain the empty word. The Hamming distance is a metric on an arbitrary finite product of sets, and is not yet the distance on a linear code.
 
 % formalisation-note
 
