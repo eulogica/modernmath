@@ -638,6 +638,18 @@ thm:convex-one-sided-derivatives:
       Item (3) without the constant, for convex functions on convex subsets of finite-dimensional
       real normed spaces. Item (4) was not found in Mathlib.
     checked: 2026-12-25
+  - decl: [TauCeti.exists_convexOn_forall_not_differentiableAt_iff, TauCeti.exists_countable_isCMinusCHypersurface_cover_not_subsingleton_subdifferential, TauCeti.differentiableAt_toReal_iff_subsingleton_subdifferential]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (4). The first declaration contains it for convex functions on the whole line: the points at
+      which a convex function on a finite-dimensional inner product space is not differentiable are
+      covered by countably many graphs over hyperplanes. In ℝ a hyperplane is {0}, and each graph is
+      one point. For a function on an interval this step is left: give the function the value ∞ outside
+      the interval. By the last declaration it is differentiable at a point of J if and only if it has
+      only one subgradient there, and the second declaration covers the points with two subgradients in
+      the same way.
+    checked: 2026-12-25
 
 prop:support-lines:
   - decl: [ConvexOn.leftDeriv_eq_sSup_slope_of_mem_interior, ConvexOn.rightDeriv_eq_sInf_slope_of_mem_interior, ConvexOn.slope_le_leftDeriv_of_mem_interior, ConvexOn.rightDeriv_le_slope_of_mem_interior]

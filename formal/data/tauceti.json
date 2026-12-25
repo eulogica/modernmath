@@ -4355,6 +4355,14 @@
    "start": 114,
    "kind": "theorem"
   },
+  "TauCeti.differentiableAt_toReal_iff_subsingleton_subdifferential": {
+   "file": "TauCeti/Analysis/Convex/Subgradient/Image.lean",
+   "module": "TauCeti.Analysis.Convex.Subgradient.Image",
+   "line": 295,
+   "end": 309,
+   "start": 290,
+   "kind": "theorem"
+  },
   "TauCeti.eLpNorm_normed_convolution_le": {
    "file": "TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean",
    "module": "TauCeti.MeasureTheory.Function.Lp.ApproximateIdentity.Basic",
@@ -4433,6 +4441,22 @@
    "line": 184,
    "end": 196,
    "start": 181,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_convexOn_forall_not_differentiableAt_iff": {
+   "file": "TauCeti/Analysis/Convex/SingularSet/CMinusC.lean",
+   "module": "TauCeti.Analysis.Convex.SingularSet.CMinusC",
+   "line": 374,
+   "end": 389,
+   "start": 370,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_countable_isCMinusCHypersurface_cover_not_subsingleton_subdifferential": {
+   "file": "TauCeti/Analysis/Convex/SingularSet/CMinusC.lean",
+   "module": "TauCeti.Analysis.Convex.SingularSet.CMinusC",
+   "line": 287,
+   "end": 319,
+   "start": 284,
    "kind": "theorem"
   },
   "TauCeti.exists_eLpNorm_le_mul_eLpNorm_rpow_mul_eLpNorm_rpow_of_hasWeakFDerivOn": {

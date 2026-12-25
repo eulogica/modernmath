@@ -233,8 +233,9 @@ The history of {prf:ref}`thm-surjective-derivative` is reported here according t
 tangent manifold of the set of zeros there, and he obtained from this an abstract form of the rule of Lagrange multipliers (p. 45 of {cite}`Dontchev1996`). Graves proved in 1950 a theorem that contains {prf:ref}`thm-surjective-derivative`, by an iteration like the one on this page, for a continuous map whose increments differ little from those of a surjective operator.
 Strict derivatives were formally introduced by Leach in 1961 (pp. 46–47 of {cite}`Dontchev1996`).
 
-The page follows the lecture notes of Freed, where the inverse function theorem and the implicit function theorem are proved for maps of class $C^1$ and $C^k$ between Banach spaces (Theorems 11.22 and 13.20, Corollary 11.35 of {cite}`Freed2019`). On Lagrange multipliers he proves the part that concerns linear maps: $D\varphi(a)$ vanishes on the kernel of $Df(a)$ if and only if it factors through $Df(a)$ (Theorem 8.21 of {cite}`Freed2019`). The same theorems are in the book of
-Benyamini and Lindenstrauss (Theorems 4.4 and 4.5 of {cite}`BenyaminiLindenstrauss2000`), and for maps between the spaces $\mathbb{R}^n$ in the textbook of Rudin (Theorems 9.24, 9.25, and 9.28 of {cite}`Rudin1976`). The versions in which the map is only strictly
+The page follows the lecture notes of Freed, where the inverse function theorem and the implicit function theorem are proved for maps of class $C^1$ and $C^k$ between Banach spaces (Theorems 11.22 and 13.20, Corollary 11.35 of {cite}`Freed2019`). The same theorems are in the book of
+Benyamini and Lindenstrauss (Theorems 4.4 and 4.5 of {cite}`BenyaminiLindenstrauss2000`), and for maps between the spaces $\mathbb{R}^n$ in the textbook of Rudin (Theorems 9.24, 9.25, and 9.28 of {cite}`Rudin1976`). On Lagrange multipliers Freed proves the part that concerns linear maps:
+if $Df(a)$ is surjective, as his proof supposes, then $D\varphi(a)$ vanishes on the kernel of $Df(a)$ if and only if it factors through $Df(a)$ (Theorem 8.21 of {cite}`Freed2019`). The versions in which the map is only strictly
 differentiable at the given point are those of Mathlib.
 
 % formalisation-note

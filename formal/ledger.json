@@ -139686,6 +139686,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.differentiableAt_toReal_iff_subsingleton_subdifferential",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/Subgradient/Image.lean",
+  "kind": "theorem",
+  "line": 295,
+  "labels": [
+   "thm:convex-one-sided-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.eLpNorm_normed_convolution_le",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean",
@@ -139810,6 +139823,32 @@
   "line": 184,
   "labels": [
    "prop:sobolev-interior-continuity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_convexOn_forall_not_differentiableAt_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/SingularSet/CMinusC.lean",
+  "kind": "theorem",
+  "line": 374,
+  "labels": [
+   "thm:convex-one-sided-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_countable_isCMinusCHypersurface_cover_not_subsingleton_subdifferential",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convex/SingularSet/CMinusC.lean",
+  "kind": "theorem",
+  "line": 287,
+  "labels": [
+   "thm:convex-one-sided-derivatives"
   ],
   "sha256": null,
   "group": 2,

@@ -246,7 +246,7 @@ on $f'$ imply the claims on $f$. Conversely, if $f$ is increasing, then all its 
 decreasing functions consider $-f$. A constant function is increasing and decreasing.
 :::
 
-:::{prf:proposition} Exponential function, logarithm, powers, sine, and cosine
+:::{prf:proposition} Exponential function, logarithm, powers, sine, cosine, and $\pi$
 :label: prop-exponential-logarithm-powers
 
 1. The function $\exp\colon\mathbb{R}\to\mathbb{R}$ is a strictly increasing bijection onto $(0,\infty)$, and $\exp'=\exp$.
