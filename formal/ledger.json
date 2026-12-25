@@ -2400,6 +2400,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AffineIndependent",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
+  "kind": "def",
+  "line": 49,
+  "labels": [
+   "def:affine-independent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineIndependent.card_le_finrank_succ",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean",
+  "kind": "lemma",
+  "line": 349,
+  "labels": [
+   "lem:affine-independent-card"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AhlswedeZhang.IsAntichain.le_infSum",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
@@ -2800,6 +2826,19 @@
   "line": 150,
   "labels": [
    "prop:antilipschitz-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Antitone.cauchySeq_series_mul_of_tendsto_zero_of_bounded",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+  "kind": "theorem",
+  "line": 952,
+  "labels": [
+   "prop:dirichlet-test"
   ],
   "sha256": null,
   "group": 2,
@@ -12790,19 +12829,6 @@
   "review": "Mathlib"
  },
  {
-  "decl": "Complex.GammaIntegral",
-  "source": "mathlib",
-  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
-  "kind": "def",
-  "line": 110,
-  "labels": [
-   "def:gamma-integral"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
   "decl": "Complex.GammaIntegral_convergent",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
@@ -12810,19 +12836,6 @@
   "line": 87,
   "labels": [
    "prop:gamma-integral-converges"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
-  "decl": "Complex.GammaSeq",
-  "source": "mathlib",
-  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
-  "kind": "def",
-  "line": 230,
-  "labels": [
-   "thm:gamma-limit"
   ],
   "sha256": null,
   "group": 2,
@@ -12868,6 +12881,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Complex.Gamma_mul_Gamma_add_half",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+  "kind": "theorem",
+  "line": 577,
+  "labels": [
+   "thm:legendre-duplication"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Complex.Gamma_mul_Gamma_eq_betaIntegral",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
@@ -12907,14 +12933,39 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Complex.Gamma_ne_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+  "kind": "theorem",
+  "line": 424,
+  "labels": [
+   "thm:gamma-reflection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.Gamma_ne_zero_of_re_pos",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+  "kind": "theorem",
+  "line": 472,
+  "labels": [
+   "thm:beta-gamma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Complex.Gamma_neg_nat_eq_zero",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
   "kind": "theorem",
   "line": 344,
   "labels": [
-   "def:gamma-integral",
-   "thm:gamma-poles"
+   "def:gamma-integral"
   ],
   "sha256": null,
   "group": 2,
@@ -12947,19 +12998,6 @@
   "review": "Mathlib"
  },
  {
-  "decl": "Complex.Gamma_zero",
-  "source": "mathlib",
-  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
-  "kind": "theorem",
-  "line": 340,
-  "labels": [
-   "def:gamma-integral"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
   "decl": "Complex.betaIntegral",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
@@ -12986,6 +13024,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Complex.betaIntegral_eq_Gamma_mul_div",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+  "kind": "lemma",
+  "line": 555,
+  "labels": [
+   "thm:beta-gamma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Complex.betaIntegral_eval_nat_add_one_right",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
@@ -12993,6 +13044,32 @@
   "line": 199,
   "labels": [
    "prop:beta-positive-integer"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.betaIntegral_symm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "def:beta-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.differentiableAt_Gamma",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Deriv.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "thm:gamma-poles"
   ],
   "sha256": null,
   "group": 2,
@@ -13124,6 +13201,19 @@
   "line": 32,
   "labels": [
    "thm:closed-subfields-complex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.tendsto_euler_sin_prod",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/EulerSineProd.lean",
+  "kind": "theorem",
+  "line": 275,
+  "labels": [
+   "prop:sine-product"
   ],
   "sha256": null,
   "group": 2,
@@ -19943,6 +20033,19 @@
   "line": 66,
   "labels": [
    "thm:jensen"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convexity.StdSimplex",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Convex/ConvexSpace/Defs.lean",
+  "kind": "structure",
+  "line": 60,
+  "labels": [
+   "def:convex-combination"
   ],
   "sha256": null,
   "group": 2,
@@ -39636,13 +39739,26 @@
   "review": "Mathlib"
  },
  {
+  "decl": "HasProd.tendsto_prod_nat",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/NatInt.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "prop:summable-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "HasProd.tprod_eq",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/InfiniteSum/Defs.lean",
   "kind": "theorem",
   "line": 336,
   "labels": [
-   "prop:finite-family-summable"
+   "def:tsum"
   ],
   "sha256": null,
   "group": 2,
@@ -39655,7 +39771,7 @@
   "kind": "theorem",
   "line": 331,
   "labels": [
-   "thm:cauchy-criterion-sum"
+   "def:tsum"
   ],
   "sha256": null,
   "group": 2,
@@ -39695,6 +39811,19 @@
   "line": 73,
   "labels": [
    "prop:ind-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HasSummableGeomSeries",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+  "kind": "class",
+  "line": 285,
+  "labels": [
+   "thm:geometric-series-normed-ring"
   ],
   "sha256": null,
   "group": 2,
@@ -50755,6 +50884,32 @@
   "line": 143,
   "labels": [
    "prop:order-bornology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOrderedAddMonoid",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Monoid/Defs.lean",
+  "kind": "class",
+  "line": 29,
+  "labels": [
+   "def:ordered-vector-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOrderedModule",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Module/Defs.lean",
+  "kind": "class",
+  "line": 232,
+  "labels": [
+   "def:ordered-vector-space"
   ],
   "sha256": null,
   "group": 2,
@@ -68629,6 +68784,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Multipliable.mul",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Basic.lean",
+  "kind": "theorem",
+  "line": 321,
+  "labels": [
+   "prop:sum-of-summable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Multipliable.tendsto_cofinite_one",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/InfiniteSum/Group.lean",
@@ -68642,6 +68810,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Multipliable.tprod_le_tprod",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Order.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "lem:nonnegative-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Multipliable.tprod_mul",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/InfiniteSum/Basic.lean",
@@ -68649,6 +68830,19 @@
   "line": 725,
   "labels": [
    "prop:sum-of-summable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Multipliable.vanishing",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Group.lean",
+  "kind": "theorem",
+  "line": 328,
+  "labels": [
+   "thm:cauchy-criterion-sum"
   ],
   "sha256": null,
   "group": 2,
@@ -69026,19 +69220,6 @@
   "line": 526,
   "labels": [
    "prop:tietze-extension-property"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
-  "decl": "NNReal.tsum_geometric",
-  "source": "mathlib",
-  "file": "Mathlib/Analysis/SpecificLimits/Basic.lean",
-  "kind": "theorem",
-  "line": 394,
-  "labels": [
-   "thm:geometric-series"
   ],
   "sha256": null,
   "group": 2,
@@ -87479,19 +87660,6 @@
   "review": "Mathlib"
  },
  {
-  "decl": "Real.GammaSeq",
-  "source": "mathlib",
-  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
-  "kind": "def",
-  "line": 495,
-  "labels": [
-   "thm:gamma-limit"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
   "decl": "Real.GammaSeq_tendsto_Gamma",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
@@ -87532,11 +87700,11 @@
   "review": "Mathlib"
  },
  {
-  "decl": "Real.Gamma_mul_Gamma_add_half_of_pos",
+  "decl": "Real.Gamma_mul_Gamma_add_half",
   "source": "mathlib",
-  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/BohrMollerup.lean",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
   "kind": "theorem",
-  "line": 447,
+  "line": 615,
   "labels": [
    "thm:legendre-duplication"
   ],
@@ -87577,21 +87745,20 @@
   "kind": "theorem",
   "line": 439,
   "labels": [
-   "def:gamma-integral",
-   "thm:gamma-poles"
+   "def:gamma-integral"
   ],
   "sha256": null,
   "group": 2,
   "review": "Mathlib"
  },
  {
-  "decl": "Real.Gamma_one",
+  "decl": "Real.Gamma_one_half_eq",
   "source": "mathlib",
-  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gaussian/GaussianIntegral.lean",
   "kind": "theorem",
-  "line": 416,
+  "line": 306,
   "labels": [
-   "thm:gamma-functional-equation"
+   "thm:gamma-reflection"
   ],
   "sha256": null,
   "group": 2,
@@ -87606,19 +87773,6 @@
   "labels": [
    "prop:gamma-integral-converges",
    "thm:gamma-functional-equation"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
-  "decl": "Real.Gamma_zero",
-  "source": "mathlib",
-  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
-  "kind": "theorem",
-  "line": 433,
-  "labels": [
-   "def:gamma-integral"
   ],
   "sha256": null,
   "group": 2,
@@ -88126,6 +88280,19 @@
   "line": 315,
   "labels": [
    "thm:p-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.tendsto_euler_sin_prod",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/EulerSineProd.lean",
+  "kind": "theorem",
+  "line": 299,
+  "labels": [
+   "prop:sine-product"
   ],
   "sha256": null,
   "group": 2,
@@ -99689,6 +99856,19 @@
   "line": 276,
   "labels": [
    "prop:locally-path-connected-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Summable.of_nonneg_of_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/ENNReal.lean",
+  "kind": "theorem",
+  "line": 548,
+  "labels": [
+   "lem:nonnegative-families"
   ],
   "sha256": null,
   "group": 2,
@@ -116031,6 +116211,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "affineIndependent_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
+  "kind": "theorem",
+  "line": 804,
+  "labels": [
+   "def:affine-independent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "alexDiscEquivPreord",
   "source": "mathlib",
   "file": "Mathlib/Topology/Order/Category/AlexDisc.lean",
@@ -116806,6 +116999,19 @@
   "line": 209,
   "labels": [
    "thm:cauchy-criterion-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cauchySeq_finset_of_geometric_bound",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+  "kind": "theorem",
+  "line": 779,
+  "labels": [
+   "prop:geometric-comparison"
   ],
   "sha256": null,
   "group": 2,
@@ -121990,6 +122196,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "finiteDimensional_iff_finite",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "lem:affine-independent-card"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "finite_of_compact_of_discrete",
   "source": "mathlib",
   "file": "Mathlib/Topology/Compactness/Compact.lean",
@@ -123266,13 +123485,26 @@
   "review": "Mathlib"
  },
  {
-  "decl": "hasSum_geometric_of_lt_one",
+  "decl": "hasSum_geometric_of_norm_lt_one",
   "source": "mathlib",
-  "file": "Mathlib/Analysis/SpecificLimits/Basic.lean",
+  "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
   "kind": "theorem",
-  "line": 317,
+  "line": 498,
   "labels": [
-   "thm:geometric-series"
+   "thm:geometric-series-normed-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "hasSum_iff_tendsto_nat_of_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/ENNReal.lean",
+  "kind": "theorem",
+  "line": 576,
+  "labels": [
+   "lem:nonnegative-families"
   ],
   "sha256": null,
   "group": 2,
@@ -125827,6 +126059,19 @@
   "line": 712,
   "labels": [
    "prop:irreducible-hausdorff"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isLUB_hasProd",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Order.lean",
+  "kind": "theorem",
+  "line": 102,
+  "labels": [
+   "lem:nonnegative-families"
   ],
   "sha256": null,
   "group": 2,
@@ -129194,6 +129439,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "mem_convexHull_of_exists_fintype",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Combination.lean",
+  "kind": "lemma",
+  "line": 370,
+  "labels": [
+   "thm:convex-hull-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "mem_derivedSet",
   "source": "mathlib",
   "file": "Mathlib/Topology/DerivedSet.lean",
@@ -130504,6 +130762,19 @@
   "line": 218,
   "labels": [
    "thm:burali-forti"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "not_summable_iff_tendsto_nat_atTop_of_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Real.lean",
+  "kind": "theorem",
+  "line": 64,
+  "labels": [
+   "lem:nonnegative-families"
   ],
   "sha256": null,
   "group": 2,
@@ -133451,6 +133722,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "summable_of_sum_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/InfiniteSum/Real.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "lem:nonnegative-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "summable_one_div_pow_of_le",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecificLimits/Basic.lean",
@@ -134694,19 +134978,6 @@
   "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
   "kind": "theorem",
   "line": 521,
-  "labels": [
-   "thm:geometric-series"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
-  "decl": "tsum_geometric_of_lt_one",
-  "source": "mathlib",
-  "file": "Mathlib/Analysis/SpecificLimits/Basic.lean",
-  "kind": "theorem",
-  "line": 330,
   "labels": [
    "thm:geometric-series"
   ],

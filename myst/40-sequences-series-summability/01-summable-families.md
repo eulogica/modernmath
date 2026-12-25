@@ -1,132 +1,132 @@
 (sec-summable-families)=
 # Summable families
 
-A family in a commutative monoid is summable when the sums over finite sets of indices approach a limit as those sets grow to contain every index. That limit is the sum of the family. For a series indexed by the natural numbers, this is not the same condition as convergence of the ordered partial sums.
+A family of elements of a commutative monoid with a topology is summable if its finite partial sums converge when the finite sets of indices grow. The limit is the sum of the family. No order of the indices is involved, so for a sequence this condition is stronger than the convergence of the series.
 
-This page contains the following statements.
+For example, the family of the numbers $2^{-n-1}$ with $n\in\mathbb{N}$ has the sum $1$, because its sum over a finite set of indices that contains $0,\ldots,N-1$ lies between $1-2^{-N}$ and $1$. The series $1-\frac12+\frac13-\frac14+\cdots$ converges by {prf:ref}`thm-alternating-series`, but the family of its terms is not summable. The terms $\frac1{2k+1}$ of the series have unbounded finite sums, even if finitely many of them are omitted, because $\frac1{2k+1}\geq\frac12\cdot\frac1{k+1}$ and the harmonic series diverges ({prf:ref}`thm-harmonic-series`), and this contradicts condition (3) of {prf:ref}`thm-cauchy-criterion-sum`.
 
-* {prf:ref}`def-has-sum`: a family has a sum.
-* {prf:ref}`def-summable`: summable families.
-* {prf:ref}`def-tsum`: the sum of a summable family.
-* {prf:ref}`prop-finite-family-summable`: a finitely supported family.
-* {prf:ref}`prop-sum-of-summable`: the sum of two summable families.
-* {prf:ref}`lem-nonnegative-families`: nonnegative real families.
-* {prf:ref}`thm-cauchy-criterion-sum`: the Cauchy criterion.
-* {prf:ref}`prop-summable-tendsto-zero`: the terms tend to zero.
+This page contains
 
-Throughout, a finite sum in a commutative monoid is independent of the order of the summands, and the empty sum is the identity element, written $0$ in additive notation. The set of finite subsets of an index set $I$ is ordered by inclusion. Any two finite sets are contained in a third, namely their union, so this ordered set has a filter of sections ({prf:ref}`def-filter-convergence`).
+* the definitions of a family that has a sum ({prf:ref}`def-has-sum`), of summable families ({prf:ref}`def-summable`), and of the sum of a summable family in a Hausdorff space ({prf:ref}`def-tsum`);
+* the sum of a family with only finitely many nonzero members ({prf:ref}`prop-finite-family-summable`), and the sum of two families ({prf:ref}`prop-sum-of-summable`);
+* the convergence of the series whose terms form a summable family ({prf:ref}`prop-summable-series`);
+* families of nonnegative real numbers, which are summable if and only if their finite partial sums are bounded ({prf:ref}`lem-nonnegative-families`);
+* Cauchy's criterion for families in complete commutative topological groups ({prf:ref}`thm-cauchy-criterion-sum`), and the fact that the members of a summable family tend to $0$ ({prf:ref}`prop-summable-tendsto-zero`).
 
-:::{prf:definition} A family has a sum
+The sum of a family is a limit along a directed set, a notion defined on [](#sec-filter-convergence). For the terms of a series in a Banach space, summability is the unconditional convergence of {prf:ref}`def-unconditional-convergence`. Monoids and groups are commutative on this page and are written additively, and the empty sum is $0$. The finite subsets of a set $I$ are ordered by inclusion. Two of them are contained in their union, so sums over finite subsets of $I$ form a net, and limits of this net are limits along the filter of sections ({prf:ref}`def-filter-convergence`).
+
+:::{prf:definition} Families with a sum
 :label: def-has-sum
 
-Let $M$ be a commutative monoid equipped with a topology, and let $f$ be a family of elements of $M$ indexed by a set $I$. The family $f$ *has sum* $a\in M$ if the net of finite sums $\sum_{i\in s}f(i)$, indexed by the finite subsets $s$ of $I$, converges to $a$. Equivalently, for every neighbourhood $U$ of $a$ there is a finite set $F\subseteq I$ such that $\sum_{i\in G}f(i)\in U$ whenever $G$ is a finite set containing $F$. Addition in $M$ is not assumed to be continuous.
+Let $M$ be a commutative monoid with a topology, and let $f$ be a family of elements of $M$ indexed by a set $I$. The family $f$ *has the sum* $a\in M$ if the net of the finite sums $\sum_{i\in G}f(i)$, where $G$ runs through the finite subsets of $I$, converges to $a$. This means that for every neighbourhood $U$ of $a$ there is a finite set $F\subseteq I$ such that $\sum_{i\in G}f(i)\in U$ for every finite set $G$ with $F\subseteq G\subseteq I$.
 :::
 
-:::{prf:definition} Summable family
+The addition of $M$ is not assumed to be continuous.
+
+:::{prf:definition} Summable families
 :label: def-summable
 
-A family $f$ as in {prf:ref}`def-has-sum` is *summable* if it has a sum.
+Let $M$ be a commutative monoid with a topology. A family of elements of $M$ is *summable* if it has a sum in $M$.
 :::
 
-:::{prf:definition} Sum of a family
+:::{prf:definition} Sum of a summable family
 :label: def-tsum
 
-Let $f$ be a summable family in a commutative monoid $M$ equipped with a Hausdorff topology. The *sum* of $f$, written $\sum_{i\in I}f(i)$, is the unique element of $M$ which $f$ has as a sum. Uniqueness is the fact that a proper filter on a Hausdorff space has at most one limit ({prf:ref}`thm-hausdorff-criteria`).
+Let $M$ be a commutative monoid with a Hausdorff topology, and let $f$ be a summable family in $M$ indexed by $I$. By {prf:ref}`thm-hausdorff-criteria` a net in a Hausdorff space has at most one limit, so $f$ has exactly one sum. It is called *the sum* of $f$ and is written $\sum_{i\in I}f(i)$.
 :::
 
-:::{prf:proposition} Finitely supported families
+:::{prf:proposition} Families with finitely many nonzero members
 :label: prop-finite-family-summable
 
-Let $M$ be a commutative monoid equipped with a topology, and let $f$ be a family in $M$ indexed by $I$. Suppose that there is a finite set $s\subseteq I$ such that $f(i)=0$ for every $i\notin s$. Then $f$ has sum $\sum_{i\in s}f(i)$. In particular every family indexed by a finite set is summable, and its finite sum is a sum in the sense of {prf:ref}`def-has-sum`. If the topology is Hausdorff, the sum of $f$ equals this finite sum.
+Let $M$ be a commutative monoid with a topology, let $f$ be a family in $M$ indexed by $I$, and let $s\subseteq I$ be a finite set such that $f(i)=0$ for every $i\in I\setminus s$. Then $f$ has the sum $\sum_{i\in s}f(i)$. In particular, every family with a finite index set is summable, and if $M$ is a Hausdorff space, its sum is the usual finite sum.
 :::
 
 :::{prf:proof}
-Let $a=\sum_{i\in s}f(i)$. If $G$ is a finite set containing $s$, the summands indexed by $G\setminus s$ are $0$, so $\sum_{i\in G}f(i)=a$. Thus the net of finite sums is eventually constant, and $f$ has sum $a$. The last claim is {prf:ref}`def-tsum`.
+If $G$ is a finite set with $s\subseteq G\subseteq I$, then $\sum_{i\in G}f(i)=\sum_{i\in s}f(i)$. So the net of the finite sums is constant from $s$ on.
 :::
 
 :::{prf:proposition} Sum of two families
 :label: prop-sum-of-summable
 
-Let $M$ be a commutative monoid equipped with a topology in which addition $M\times M\to M$ is continuous. If a family $f$ has sum $a$ and a family $g$, with the same index set, has sum $b$, then $f+g$ has sum $a+b$. In particular the sum of two summable families is summable. If the topology is Hausdorff, the sum of $f+g$ is the sum of the sums.
+Let $M$ be a commutative monoid with a topology for which the addition $M\times M\to M$ is continuous. If the families $f$ and $g$ in $M$ have the same index set and have the sums $a$ and $b$, then $f+g$ has the sum $a+b$. So $f+g$ is summable if $f$ and $g$ are summable, and if $M$ is a Hausdorff space, the sum of $f+g$ is the sum of $f$ plus the sum of $g$.
 :::
 
 :::{prf:proof}
-Let $W$ be a neighbourhood of $a+b$. By continuity of addition there are a neighbourhood $U$ of $a$ and a neighbourhood $V$ of $b$ such that $x+y\in W$ whenever $x\in U$ and $y\in V$. Choose a finite set $F$ large enough that every finite $G\supseteq F$ satisfies $\sum_{i\in G}f(i)\in U$ and $\sum_{i\in G}g(i)\in V$. The sum of $f+g$ over $G$ is the sum of those two sums, hence lies in $W$. The last claim is {prf:ref}`def-tsum`.
+Let $W$ be a neighbourhood of $a+b$. Since the addition is continuous, there are neighbourhoods $U$ of $a$ and $V$ of $b$ with $U+V\subseteq W$. There is a finite set $F$ of indices such that $\sum_{i\in G}f(i)\in U$ and $\sum_{i\in G}g(i)\in V$ for every finite set $G$ of indices that contains $F$. The sum of $f+g$ over such a set $G$ is the sum of these two elements, so it lies in $W$.
 :::
 
-:::{prf:lemma} Nonnegative real families
+:::{prf:proposition} Series of a summable family
+:label: prop-summable-series
+
+Let $M$ be a commutative monoid with a topology, and let $f$ be a family in $M$ indexed by $\mathbb{N}$. If $f$ has the sum $a$, then the partial sums $\sum_{i=0}^{n-1}f(i)$ converge to $a$ as $n$ tends to infinity.
+:::
+
+:::{prf:proof}
+Let $U$ be a neighbourhood of $a$. There is a finite set $F\subseteq\mathbb{N}$ such that $\sum_{i\in G}f(i)\in U$ for every finite set $G$ of natural numbers that contains $F$. For all sufficiently large $n$ the set $\{0,\ldots,n-1\}$ contains $F$, and then the partial sum lies in $U$.
+:::
+
+:::{prf:lemma} Families of nonnegative real numbers
 :label: lem-nonnegative-families
 
-Let $f$ be a family of nonnegative real numbers, indexed by a set $I$.
+Let $f$ be a family of nonnegative real numbers indexed by a set $I$.
 
-1. The finite sums of $f$ are bounded above if and only if $f$ is summable. The sum is then the supremum of the finite sums.
-1. If $0\le g(i)\le f(i)$ for every $i$ and $f$ is summable, then $g$ is summable and $\sum_i g(i)\le\sum_i f(i)$.
-1. If $I=\mathbb{N}$, then $f$ is summable if and only if the partial sums $s_n=\sum_{k=0}^{n-1}f(k)$ converge in $\mathbb{R}$, and the sum equals that limit. The partial sums tend to $+\infty$ if and only if $f$ is not summable.
+1. The family $f$ is summable if and only if its finite sums $\sum_{i\in G}f(i)$ have a common upper bound. The sum of $f$ is then the supremum of the finite sums.
+1. If $f$ is summable and $g$ is a family with $0\leq g(i)\leq f(i)$ for every $i\in I$, then $g$ is summable and $\sum_{i\in I}g(i)\leq\sum_{i\in I}f(i)$.
+1. Let $I=\mathbb{N}$ and $s_n=\sum_{k=0}^{n-1}f(k)$. If $f$ is summable, the sequence $(s_n)$ converges to the sum of $f$. If $f$ is not summable, then for every $y\in\mathbb{R}$ there is $N\in\mathbb{N}$ with $s_n>y$ for all $n\geq N$.
 
 :::
 
 :::{prf:proof}
-The real line is a linear continuum, so every nonempty set of reals that is bounded above has a supremum ({prf:ref}`ex-complete-linear-orders` and {prf:ref}`def-complete-linear-order`). Write $\sigma(G)=\sum_{i\in G}f(i)$.
+(1) The members of $f$ are nonnegative, so $G\mapsto\sum_{i\in G}f(i)$ is an increasing net of real numbers. The real line is Dedekind complete ({prf:ref}`ex-complete-linear-orders`). By {prf:ref}`thm-monotone-convergence` the net converges if and only if it is bounded above, and its limit is then its supremum.
 
-(1) Suppose that the finite sums are bounded above, and let $a$ be their supremum. For $\varepsilon>0$ there is a finite set $F$ with $\sigma(F)>a-\varepsilon$. If $G\supseteq F$, then $\sigma(F)\le\sigma(G)\le a$ because the remaining summands are nonnegative, so $|\sigma(G)-a|<\varepsilon$. Thus $f$ has sum $a$. Conversely, suppose that $f$ has sum $a$. There is a finite set $F$ such that $\sigma(G)<a+1$ whenever $G\supseteq F$. For an arbitrary finite set $H$ one has $\sigma(H)\le\sigma(H\cup F)<a+1$, so the finite sums are bounded above. By the first half they have a supremum $s$ which is a sum of $f$, and $s=a$ because $\mathbb{R}$ is Hausdorff.
+(2) Every finite sum of $g$ is at most the sum of $f$ over the same set, which is at most $\sum_{i\in I}f(i)$. So the claim follows from (1).
 
-(2) Every finite sum of $g$ is at most the corresponding finite sum of $f$, hence at most the sum of $f$. Part (1) gives the claim.
-
-(3) The partial sums are increasing, and every finite set of natural numbers is contained in an initial segment $\{0,\ldots,n-1\}$. So the partial sums and the finite sums have the same upper bounds and the same supremum. If they are bounded above, the partial sums converge to that supremum ({prf:ref}`thm-monotone-convergence`), and (1) says that this supremum is the sum. If they are not bounded above, then for every real $y$ some partial sum exceeds $y$, and so do all later ones ({prf:ref}`thm-monotone-convergence`); by (1) the family is not summable.
+(3) Every finite set of natural numbers is contained in $\{0,\ldots,n-1\}$ for some $n$. So the numbers $s_n$ have the same upper bounds as the finite sums. The sequence $(s_n)$ is increasing, and both claims follow from (1) and {prf:ref}`thm-monotone-convergence`.
 :::
 
-:::{prf:theorem} Cauchy criterion for sums
+:::{prf:theorem} Cauchy's criterion for sums
 :label: thm-cauchy-criterion-sum
 
-Let $G$ be a commutative topological group which is Hausdorff and complete: every Cauchy net converges ({prf:ref}`def-raikov-weil-complete`). For an abelian group the left, right, and two-sided uniformities agree, so completeness is unambiguous. Let $f$ be a family in $G$. The following are equivalent.
+Let $A$ be a commutative topological group, let $f$ be a family in $A$ indexed by $I$, and consider the following conditions.
 
 1. The family $f$ is summable.
-1. The net of its finite sums is a Cauchy net.
-1. For every neighbourhood $U$ of $0$ there is a finite set $s$ of indices such that $\sum_{i\in t}f(i)\in U$ whenever $t$ is a finite set of indices disjoint from $s$.
+1. The net of the finite sums of $f$ is a Cauchy net.
+1. For every neighbourhood $U$ of $0$ there is a finite set $s\subseteq I$ such that $\sum_{i\in t}f(i)\in U$ for every finite set $t\subseteq I\setminus s$.
 
-A summable family then has a unique sum.
+Then (1) implies (2), and (2) and (3) are equivalent. If $A$ is complete, the three conditions are equivalent.
 :::
 
 :::{prf:proof}
-Write $\sigma(G)=\sum_{i\in G}f(i)$ for a finite set $G$ of indices; the letter $G$ is not used for the group in this proof. Let the group be called $A$. By {prf:ref}`thm-identity-neighbourhoods`, for every neighbourhood $U$ of $0$ there is a neighbourhood $V$ of $0$ with $V-V\subseteq U$. Indeed, there is $U_1$ with $U_1+U_1\subseteq U$ and $U_2$ with $-U_2\subseteq U_1$, and $V=U_1\cap U_2$ has the required property.
+Write $\sigma(G)=\sum_{i\in G}f(i)$ for finite sets $G\subseteq I$. Let $U$ be a neighbourhood of $0$. By {prf:ref}`thm-identity-neighbourhoods` there is a neighbourhood $V$ of $0$ with $V-V\subseteq U$.
 
-(1) implies (2). Suppose that $\sigma$ converges to $a$. Let $U$ be a neighbourhood of $0$ and choose $V$ with $V-V\subseteq U$. There is a finite set $s$ such that $\sigma(G)\in a+V$ whenever $G\supseteq s$. If $G_1$ and $G_2$ both contain $s$, then $\sigma(G_1)-\sigma(G_2)\in V-V\subseteq U$. So the net is Cauchy ({prf:ref}`def-cauchy-nets`).
+(1) implies (2). Let $f$ have the sum $a$. There is a finite set $s$ with $\sigma(G)\in a+V$ for every finite set $G\supseteq s$. If $G$ and $H$ are finite sets that contain $s$, then $\sigma(G)-\sigma(H)\in V-V\subseteq U$.
 
-(2) implies (3). Let $U$ be a neighbourhood of $0$, and choose a finite set $s$ such that $\sigma(G_1)-\sigma(G_2)\in U$ whenever $G_1$ and $G_2$ contain $s$. If $t$ is finite and disjoint from $s$, then $\sigma(s\cup t)-\sigma(s)$ is the sum over $t$, and both $s\cup t$ and $s$ contain $s$.
+(2) implies (3). There is a finite set $s$ such that $\sigma(G)-\sigma(H)\in U$ for all finite sets $G$ and $H$ that contain $s$. If $t$ is finite and disjoint from $s$, then $\sum_{i\in t}f(i)=\sigma(s\cup t)-\sigma(s)\in U$.
 
-(3) implies (2). Let $U$ be a neighbourhood of $0$ and choose $V$ with $V-V\subseteq U$. By (3) there is a finite set $s$ such that a finite sum indexed by a set disjoint from $s$ lies in $V$. If $G_1$ and $G_2$ contain $s$, then
-
+(3) implies (2). Let $s$ be a finite set such that $\sigma(t)\in V$ for every finite set $t$ disjoint from $s$. If $G$ and $H$ are finite sets that contain $s$, then
 $$
-\sigma(G_1)-\sigma(G_2)=\sigma(G_1\setminus G_2)-\sigma(G_2\setminus G_1),
+\sigma(G)-\sigma(H)=\sigma(G\setminus H)-\sigma(H\setminus G)\in V-V\subseteq U.
 $$
 
-and both differences of sets are disjoint from $s$. So the difference of the sums lies in $V-V\subseteq U$.
-
-(2) implies (1). A Cauchy net in the complete group $A$ converges, so the net of finite sums has a limit.
-
-The filter of sections of the finite sets is proper, and a proper filter on a Hausdorff space has at most one limit ({prf:ref}`thm-hausdorff-criteria`).
+If $A$ is complete, every Cauchy net in $A$ converges, so (2) implies (1).
 :::
 
-:::{prf:proposition} Terms of a summable family
+:::{prf:proposition} Members of a summable family
 :label: prop-summable-tendsto-zero
 
-Let $G$ be a commutative topological group, not necessarily complete or Hausdorff, and let $f$ be a summable family in $G$. For every neighbourhood $U$ of $0$ there is a finite set $s$ of indices such that $f(i)\in U$ for every index $i\notin s$.
+Let $f$ be a summable family in a commutative topological group $A$, indexed by $I$. For every neighbourhood $U$ of $0$ the set of the indices $i\in I$ with $f(i)\notin U$ is finite.
 :::
 
 :::{prf:proof}
-Let $f$ have sum $a$, and let $U$ be a neighbourhood of $0$. As in the proof of {prf:ref}`thm-cauchy-criterion-sum`, there is a neighbourhood $V$ of $0$ with $V-V\subseteq U$. There is a finite set $s$ such that $\sum_{i\in G}f(i)\in a+V$ whenever $G$ is a finite set containing $s$. If $i\notin s$, the difference of the sums over $s\cup\{i\}$ and over $s$ is $f(i)$, and that difference lies in $V-V\subseteq U$.
+Condition (3) of {prf:ref}`thm-cauchy-criterion-sum` follows from summability in every commutative topological group. For the finite set $s$ that belongs to $U$ and for $t=\{i\}$ with $i\in I\setminus s$, it says that $f(i)\in U$.
 :::
 
 % history
 
-This page does not attribute the definition of a family that has a sum, the definition of a summable family,
-the definition of the sum of a summable family, the proposition on finitely supported families, the
-proposition on the sum of two families, the lemma on nonnegative real families, the Cauchy criterion for
-sums, or the proposition that the terms of a summable family tend to zero.
+In his textbook of 1821 Cauchy calls a series convergent if the sums of its first $n$ terms approach a limit, which he calls the sum of the series (Chapter VI, §1, p. 123 of {cite}`Cauchy1821`). He gives the criterion that is named after him, that the sum of any number of terms from a certain place on becomes as small as one likes (Chapter VI, §1, pp. 125–126 of {cite}`Cauchy1821`), and he regards it as evident (Historical Note to Chapter IV, p. 413 of {cite}`Bourbaki1989`). He also deduces that a series of real numbers converges if the series of the absolute values converges (Chapter VI, §3, p. 142 of {cite}`Cauchy1821`).
 
-The Cauchy criterion, {prf:ref}`thm-cauchy-criterion-sum`, is not attributed to the *Résumé* cited on
-[the geometric series](#sec-geometric-series). That statement was not on the printed page 149 of the 38th lesson that was read.
+The definitions of the page are those of Bourbaki, who takes the limit of the finite sums along the finite sets of indices, for families of any size in a Hausdorff commutative topological group. He remarks that the definition makes sense in every Hausdorff space with an associative and commutative addition (Chapter III, §5, no. 1, Definition 1 and Remark 3 of {cite}`Bourbaki1989`). This page does not assume that the topology is Hausdorff. For a sequence in a Hausdorff commutative topological group, summability is equivalent to the convergence of the series in every order of its terms (Chapter III, §5, no. 7, Proposition 9 of {cite}`Bourbaki1989`), and for real numbers it is equivalent to absolute convergence (Chapter IV, §7, no. 6, Proposition 4 of {cite}`Bourbaki1989`). Limits along directed sets have their own history, which is on [](#sec-filter-convergence). The proofs of {prf:ref}`prop-summable-series`, {prf:ref}`lem-nonnegative-families` (1), {prf:ref}`thm-cauchy-criterion-sum`, and {prf:ref}`prop-summable-tendsto-zero` are those of Bourbaki.
 
 % formalisation-note
 
-The formalisation note is written in a later pass.
+The definitions and statements are formalised in Mathlib, in the files `Defs.lean` (Johannes Hölzl), `Basic.lean` (Johannes Hölzl and Mitchell Lee), `Group.lean`, `NatInt.lean`, and `Order.lean` (Johannes Hölzl), `Real.lean` (Sébastien Gouëzel and Yury Kudryashov), and `ENNReal.lean` (Johannes Hölzl and Edward van de Meent) of the folder `Topology/Algebra/InfiniteSum`. Most of them are written there for products in multiplicative monoids, and the versions for sums are derived from these automatically.

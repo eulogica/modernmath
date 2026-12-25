@@ -2,167 +2,128 @@
 # (see formal/README.md).
 
 prop:gamma-integral-converges:
-  - decl: [Complex.GammaIntegral_convergent, Real.GammaIntegral_convergent]
+  - decl: [Complex.GammaIntegral_convergent, Real.GammaIntegral_convergent,
+      Real.Gamma_pos_of_pos, Real.Gamma_eq_integral]
     match: same
     note: >-
-      Integrability over (0, ∞) of exp(−x) times x to the power s − 1. The complex
-      declaration assumes a positive real part, and its proof reduces to the real
-      declaration, which assumes s > 0. The integral is a Bochner integral and the page
-      uses an improper Riemann integral of a continuous function. For this integrand the
-      two absolute-convergence conditions agree.
-    checked: 2026-12-25
-  - decl: [Real.Gamma_pos_of_pos, Real.Gamma_eq_integral]
-    match: partial
-    note: >-
-      The last sentence. For s > 0 the real gamma value is positive, and it equals the
-      integral, whose integrand is positive.
+      The first two declarations are the integrability of exp(−x) x^(s − 1) over (0, ∞),
+      for complex s with positive real part and for real s > 0. The other two are the last
+      sentence of the page: the gamma function is positive for s > 0, and there it is the
+      integral.
     checked: 2026-12-25
 
 def:gamma-integral:
-  - decl: [Complex.Gamma, Complex.GammaIntegral, Complex.Gamma_eq_integral, Real.Gamma,
-      Real.Gamma_eq_integral]
+  - decl: [Complex.Gamma, Complex.Gamma_eq_integral, Real.Gamma, Real.Gamma_eq_integral]
     match: definition
     note: >-
-      Complex.GammaIntegral is the Bochner integral over (0, ∞) of exp(−x) times x to
-      the power s − 1, for every complex s. Complex.Gamma is defined for every complex s
-      by shifting into positive real part and dividing by the rising product, and it
-      equals that integral when the real part is positive. Real.Gamma s is the real part
-      of the complex value, and for s > 0 it is the real integral. The page defines Γ by
-      the same shifted integral only off the non-positive integers, as an improper
-      Riemann integral of a continuous function. Mathlib sets Gamma to 0 at the
-      non-positive integers, and the page leaves Γ undefined there.
+      Complex.Gamma s is defined for every complex s by Γ(s) = Γ(s + 1)/s from Euler's
+      integral, and it is the integral if the real part of s is positive. Real.Gamma s is
+      the real part of Complex.Gamma s. At the non-positive integers, where the page does
+      not define Γ, both have the value 0.
     checked: 2026-12-25
-  - decl: [Complex.Gamma_zero, Complex.Gamma_neg_nat_eq_zero, Real.Gamma_zero,
-      Real.Gamma_neg_nat_eq_zero]
+  - decl: [Complex.Gamma_neg_nat_eq_zero, Real.Gamma_neg_nat_eq_zero]
     match: related
-    note: >-
-      The value 0 at 0 and at −n, complex and real. The page does not assign a value at
-      those points.
+    note: The value 0 of Mathlib at the non-positive integers.
     checked: 2026-12-25
 
 thm:gamma-functional-equation:
-  - decl: [Complex.Gamma_add_one, Real.Gamma_add_one]
+  - decl: [Complex.Gamma_add_one, Real.Gamma_add_one, Complex.Gamma_one,
+      Complex.Gamma_ofReal, Real.Gamma_pos_of_pos]
     match: general
     note: >-
-      Γ(s + 1) = s Γ(s). Gamma_add_one in Lean assumes only s ≠ 0, and the page excludes
-      every non-positive integer. Off those points the two functions agree. At a negative
-      integer the identity in Lean is 0 = s · 0.
-    checked: 2026-12-25
-  - decl: [Complex.Gamma_one, Real.Gamma_one, Real.Gamma_pos_of_pos, Complex.Gamma_ofReal]
-    match: partial
-    note: >-
-      Γ(1) = 1, and positivity for positive real s. For every real s the complex value
-      equals Real.Gamma s, so it is real, including at the non-positive integers, where
-      both sides are 0 and the page does not define Γ.
+      The first two declarations are Γ(s + 1) = s Γ(s) for every s ≠ 0. At the negative
+      integers both sides are 0 in Mathlib. The other three are the other claims:
+      Γ(1) = 1, the values at the real numbers are real, and Γ(s) > 0 for s > 0.
     checked: 2026-12-25
 
 prop:gamma-factorial:
   - decl: [Complex.Gamma_nat_eq_factorial, Real.Gamma_nat_eq_factorial]
     match: same
-    note: >-
-      For every natural number n, including 0, Γ(n + 1) = n!, and 0! = 1. The complex
-      and real declarations state the same.
     checked: 2026-12-25
 
 thm:gamma-poles:
-  - decl: Complex.tendsto_self_mul_Gamma_nhds_zero
+  - decl: Complex.differentiableAt_Gamma
     match: partial
     note: >-
-      The case n = 0 of the limit: as s tends to 0 through nonzero values, s Γ(s) tends
-      to 1, which is (−1)⁰ / 0!. The page states the limit (s + n) Γ(s) → (−1)ⁿ / n! at
-      every non-positive integer, and that Γ admits no continuous extension there. That
-      limit for positive n is not a declaration in the files that were read. Mathlib sets
-      Gamma to 0 at the non-positive integers, and the page says those points are poles
-      and states the limit.
+      The first claim: Γ is complex differentiable at every s that is not a non-positive
+      integer.
     checked: 2026-12-25
-  - decl: [Complex.Gamma_neg_nat_eq_zero, Real.Gamma_neg_nat_eq_zero,
-      Complex.not_continuousAt_Gamma_neg_nat]
+  - decl: Complex.tendsto_self_mul_Gamma_nhds_zero
+    match: partial
+    note: 'The limit for n = 0: s Γ(s) tends to 1 as s tends to 0 with s ≠ 0.'
+    checked: 2026-12-25
+  - decl: Complex.not_continuousAt_Gamma_neg_nat
     match: related
     note: >-
-      The complex and real declarations set Γ(−n) to 0. They are not the limit.
-      not_continuousAt_Gamma_neg_nat says that this extension by 0 is not continuous at
-      −n, which is weaker than the limit and than the absence of any continuous
-      extension.
+      The gamma function of Mathlib, which has the value 0 at −n, is not continuous
+      there. This follows from the limit.
     checked: 2026-12-25
 
 thm:gamma-limit:
-  - decl: [Complex.GammaSeq, Complex.GammaSeq_tendsto_Gamma, Real.GammaSeq,
-      Real.GammaSeq_tendsto_Gamma]
+  - decl: [Complex.GammaSeq_tendsto_Gamma, Real.GammaSeq_tendsto_Gamma]
     match: general
     note: >-
-      The sequence sends n to n to the power s, times n!, divided by the product
-      s (s + 1) ⋯ (s + n). It tends to Γ(s) for every complex s, and the real
-      declarations state the same for every real s. The page states the limit only off
-      the non-positive integers. The limit formula in Lean holds at the poles by the
-      value 0, and the page excludes those points. For s = 0 the proof says that both
-      sides are zero.
+      The limit is stated for every s. At the non-positive integers it holds because both
+      sides are 0 in Mathlib.
+    checked: 2026-12-25
+
+prop:sine-product:
+  - decl: [Complex.tendsto_euler_sin_prod, Real.tendsto_euler_sin_prod]
+    match: same
+    note: The factors are indexed by j = k − 1.
     checked: 2026-12-25
 
 thm:gamma-reflection:
-  - decl: [Complex.Gamma_mul_Gamma_one_sub, Real.Gamma_mul_Gamma_one_sub]
+  - decl: [Complex.Gamma_mul_Gamma_one_sub, Real.Gamma_mul_Gamma_one_sub,
+      Real.Gamma_one_half_eq, Complex.Gamma_ne_zero]
     match: general
     note: >-
-      Γ(z) Γ(1 − z) = π / sin(π z), for every complex z, and the same identity for every
-      real s. The page excludes every integer. The reflection formula in Lean holds at
-      the poles by the value 0, and the page excludes those points: if z is an integer
-      then the sine vanishes, division by zero is 0, and one factor on the left is Γ at
-      a non-positive integer, which is 0.
+      The formula is stated for every z. At the integers both sides are 0 in Mathlib,
+      where division by 0 gives 0. The last two declarations are the value at 1/2 and the
+      claim that Γ has no zeros.
     checked: 2026-12-25
 
 thm:bohr-mollerup:
   - decl: [Real.convexOn_log_Gamma, Real.eq_Gamma_of_log_convex]
     match: same
-    note: >-
-      Bohr–Mollerup in Lean is uniqueness on (0, ∞). eq_Gamma_of_log_convex says that a
-      real function which is positive on (0, ∞), takes the value 1 at 1, satisfies
-      f(y + 1) = y f(y) for every y > 0, and has convex logarithm on (0, ∞), agrees with
-      Real.Gamma on (0, ∞). convexOn_log_Gamma is the first claim, log-convexity of Γ on
-      (0, ∞).
+    note: The two parts.
     checked: 2026-12-25
 
 thm:legendre-duplication:
-  - decl: Real.Gamma_mul_Gamma_add_half_of_pos
-    match: same
+  - decl: [Complex.Gamma_mul_Gamma_add_half, Real.Gamma_mul_Gamma_add_half]
+    match: general
     note: >-
-      The duplication linked is the positive-real case only. For every real s > 0,
-      Γ(s) Γ(s + 1/2) equals Γ(2s) times 2 to the power 1 − 2s times the square root of π.
+      The formula is stated for every s. If 2s is a non-positive integer, both sides are 0
+      in Mathlib.
     checked: 2026-12-25
 
 prop:beta-integral-converges:
   - decl: Complex.betaIntegral_convergent
     match: same
-    note: >-
-      For complex u and v of positive real part, x to the power u − 1 times (1 − x) to
-      the power v − 1 is interval-integrable on the interval from 0 to 1. The integral is
-      a Bochner integral and the page uses an improper Riemann integral of a continuous
-      function on (0, 1).
     checked: 2026-12-25
 
 def:beta-integral:
   - decl: Complex.betaIntegral
     match: definition
     note: >-
-      betaIntegral is defined for all complex u, v, as the integral from 0 to 1 of x to
-      the power u − 1 times (1 − x) to the power v − 1, and the integral is 0 when not
-      integrable, while the page defines B only for positive real parts. The page uses an
-      improper Riemann integral of a continuous function.
+      The integral over the interval from 0 to 1 for all complex u and v, with the value 0
+      if the function is not integrable.
+    checked: 2026-12-25
+  - decl: Complex.betaIntegral_symm
+    match: related
+    note: The symmetry B(u, v) = B(v, u), which the page states after the definition.
     checked: 2026-12-25
 
 thm:beta-gamma:
-  - decl: Complex.Gamma_mul_Gamma_eq_betaIntegral
+  - decl: [Complex.Gamma_mul_Gamma_eq_betaIntegral, Complex.betaIntegral_eq_Gamma_mul_div,
+      Complex.Gamma_ne_zero_of_re_pos]
     match: same
     note: >-
-      For complex s and t of positive real part, Γ(s) Γ(t) = Γ(s + t) times the beta
-      integral. The page has the same hypotheses and states the product, not a quotient.
-      The integral is a Bochner integral and the page uses an improper Riemann integral
-      of a continuous function.
+      The formula as a product and as a quotient, and the claim that the gamma function is
+      not 0 at a number with positive real part.
     checked: 2026-12-25
 
 prop:beta-positive-integer:
   - decl: Complex.betaIntegral_eval_nat_add_one_right
     match: same
-    note: >-
-      For complex u of positive real part and every natural number n, including 0, the
-      beta integral at (u, n + 1) equals n! divided by the product of (u + j) for j from
-      0 through n.
     checked: 2026-12-25

@@ -1,182 +1,143 @@
 (sec-p-series)=
 # The $p$-series
 
-The series of reciprocal powers of the positive integers converges precisely when the exponent is strictly greater than one. The harmonic series, the case of exponent one, diverges. The argument is Cauchy's condensation test, which replaces a decreasing nonnegative series by a series of the terms at the powers of two.
+The $p$-series is the series of the powers $n^{-p}$ of the positive integers $n$ with a fixed real exponent $-p$. It converges if and only if $p>1$. This follows from Cauchy's condensation test, which replaces a series with decreasing terms by the series of its terms at the powers of $2$, each multiplied by its index.
 
-This page contains the following statements.
+For example, $\sum_{n\geq1}\frac1{n^2}$ converges and the harmonic series $\sum_{n\geq1}\frac1n$ diverges. The condensation test replaces the first of them by the series of the numbers $2^k\cdot\frac1{4^k}=2^{-k}$ with $k\in\mathbb{N}$, and the second one by the series all of whose terms are $1$.
 
-* {prf:ref}`lem-cauchy-condensation`: Cauchy's condensation test.
-* {prf:ref}`def-rational-powers`: rational powers of a positive integer.
-* {prf:ref}`prop-rational-powers`: rules for rational powers.
-* {prf:ref}`def-real-powers`: real powers of a positive integer.
-* {prf:ref}`prop-real-powers`: rules for real powers.
-* {prf:ref}`thm-p-series`: the $p$-series.
-* {prf:ref}`cor-p-series-integer`: an integer exponent.
-* {prf:ref}`thm-harmonic-series`: the harmonic series.
+This page contains
 
-The powers $n^p$ used below, for an integer $n\ge1$ and a real exponent, are constructed on this page. The symbol $0^p$ is not defined. Throughout, $\mathbb{N}$ contains $0$, and an integer power of a positive real number is the usual product of repeated factors, with the zeroth power equal to $1$ and with negative powers taken to be reciprocals.
+* Cauchy's condensation test ({prf:ref}`lem-cauchy-condensation`);
+* the powers of a positive integer with rational exponents ({prf:ref}`def-rational-powers`) and with real exponents ({prf:ref}`def-real-powers`), and the rules for them ({prf:ref}`prop-rational-powers` and {prf:ref}`prop-real-powers`);
+* the exponents for which the $p$-series converges ({prf:ref}`thm-p-series`), and the case of integer exponents ({prf:ref}`cor-p-series-integer`);
+* a lower bound for the partial sums of the harmonic series, which tend to infinity ({prf:ref}`thm-harmonic-series`).
+
+Summable families are defined on [](#sec-summable-families). All series on this page have nonnegative terms, so by {prf:ref}`lem-nonnegative-families` their convergence is the summability of the family of their terms.
 
 :::{prf:lemma} Cauchy's condensation test
 :label: lem-cauchy-condensation
 
-Let $f$ be a family of real numbers indexed by $\mathbb{N}$. Suppose that $f(n)\ge0$ for every $n$, and that $f(n)\le f(m)$ whenever $0<m\le n$. Then $f$ is summable if and only if the condensed family $k\mapsto 2^k f(2^k)$ is summable.
+Let $f$ be a family of nonnegative real numbers indexed by $\mathbb{N}$ such that $f(n)\leq f(m)$ if $0<m\leq n$. Then $f$ is summable if and only if the family of the numbers $2^kf(2^k)$ with $k\in\mathbb{N}$ is summable.
 :::
 
 :::{prf:proof}
-Both families are nonnegative, so each is summable if and only if its finite sums are bounded ({prf:ref}`lem-nonnegative-families`). The value $f(0)$ never enters the estimates below. For each integer $j\ge0$, the integers $k$ with $2^j\le k\le 2^{j+1}-1$ are $2^j$ consecutive integers, each at least $1$, and $f(k)\le f(2^j)$ for each of them. The integers $k$ with $2^j+1\le k\le 2^{j+1}$ are also $2^j$ consecutive integers, and $f(k)\ge f(2^{j+1})$ for each of them. Therefore, for every integer $m\ge1$,
-
+Let $m\geq1$. There are $2^j$ integers $n$ with $2^j\leq n<2^{j+1}$, and for each of them $f(n)\leq f(2^j)$. There are also $2^j$ integers $n$ with $2^j<n\leq2^{j+1}$, and for each of them $f(n)\geq f(2^{j+1})$. We add these inequalities for $j=0,\ldots,m-1$ and get
 $$
-\sum_{n=1}^{2^m-1}f(n)=\sum_{j=0}^{m-1}\sum_{k=2^j}^{2^{j+1}-1}f(k)\le\sum_{j=0}^{m-1}2^j f(2^j)
+\sum_{n=1}^{2^m-1}f(n)\leq\sum_{j=0}^{m-1}2^jf(2^j),\qquad
+\sum_{n=2}^{2^m}f(n)\geq\sum_{j=0}^{m-1}2^jf(2^{j+1})=\frac12\sum_{j=1}^{m}2^jf(2^j).
 $$
-
-and
-
-$$
-\sum_{n=2}^{2^m}f(n)=\sum_{j=0}^{m-1}\sum_{k=2^j+1}^{2^{j+1}}f(k)\ge\sum_{j=0}^{m-1}2^j f(2^{j+1})=\frac12\sum_{j=1}^{m}2^j f(2^j).
-$$
-
-If the condensed family is summable, the first inequality bounds the partial sums of $f$, so $f$ is summable. If $f$ is summable, the second inequality bounds the partial sums of the condensed family, so that family is summable.
+So the finite sums of one of the two families have a common upper bound if and only if those of the other one do, and the claim follows from {prf:ref}`lem-nonnegative-families` (1).
 :::
 
 :::{prf:definition} Rational powers of a positive integer
 :label: def-rational-powers
 
-Let $n$ be an integer, $n\ge1$. For each integer $k\ge1$, the *$k$-th root* $n^{1/k}$ is the unique positive real number whose $k$-th power is $n$. It exists because $x\mapsto x^k$ is a strictly increasing homeomorphism of $[0,\infty]$ onto itself ({prf:ref}`thm-extended-multiplication`), and $n$ lies in $(0,\infty)$. For an integer $m\ge0$, the power $n^m$ is the product of $m$ factors equal to $n$, and $n^0=1$. For $m<0$, $n^m=1/n^{-m}$.
-
-Let $r$ be rational, and choose integers $a$ and $k$ with $k\ge1$ and $r=a/k$. The *rational power* $n^r$ is the integer power $(n^{1/k})^a$ of the positive real number $n^{1/k}$. {prf:ref}`prop-rational-powers` shows that this number does not depend on the choice of $a$ and $k$.
+Let $n\geq1$ be an integer. For an integer $k\geq1$ let $n^{1/k}$ be the positive real number whose $k$-th power is $n$. There is exactly one, because $x\mapsto x^k$ is a strictly increasing bijection of $[0,\infty)$ onto itself ({prf:ref}`thm-extended-multiplication`). Let $r$ be a rational number, and write $r=\frac ak$ with integers $a$ and $k\geq1$. The *rational power* $n^r$ is the integer power $(n^{1/k})^a$.
 :::
+
+The number $n^r$ does not depend on the choice of $a$ and $k$, by part (1) of the next proposition.
 
 :::{prf:proposition} Rules for rational powers
 :label: prop-rational-powers
 
-Let $n\ge1$ be an integer, and let $r$ and $s$ be rational.
+Let $n\geq1$ be an integer, and let $r$ and $s$ be rational numbers.
 
-1. If $a/k=a'/k'$ with integers $k,k'\ge1$, then $(n^{1/k})^a=(n^{1/k'})^{a'}$.
-1. The power $n^r$ is positive. If $n=1$, then $n^r=1$. If $r$ is an integer, the rational power agrees with the integer power.
-1. One has $n^{r+s}=n^r n^s$ and $n^{-r}=1/n^r$.
-1. If $r\le s$, then $n^r\le n^s$. If $n\ge2$ and $r<s$, then $n^r<n^s$.
-1. For every integer $k\ge1$, $(n^k)^r=n^{kr}$. Here $n^k$ on the left is the integer power of $n$, and the outer operation is the rational power of that integer.
+1. If $\frac ak=\frac bl$ with integers $a,b$ and $k,l\geq1$, then $(n^{1/k})^a=(n^{1/l})^b$.
+1. The power $n^r$ is positive, and $1^r=1$. If $r$ is an integer, $n^r$ is the usual integer power.
+1. We have $n^{r+s}=n^rn^s$ and $n^{-r}=\frac1{n^r}$.
+1. If $r\leq s$, then $n^r\leq n^s$. If $n\geq2$ and $r<s$, then $n^r<n^s$.
+1. For every integer $k\geq0$ we have $(n^k)^r=n^{kr}$.
 
 :::
 
 :::{prf:proof}
-For a positive real number $c$ and integers $u,v\ge0$, $(c^u)^v=c^{uv}$, by grouping the factors. The identity persists for negative exponents, because $c^{-m}=1/c^m$ for $m>0$ and both sides of the identity are replaced by their reciprocals when an exponent changes sign.
+(1) Let $c=n^{1/(kl)}$. The number $c^l$ is positive and its $k$-th power is $n$, so $c^l=n^{1/k}$. In the same way $c^k=n^{1/l}$. Since $al=bk$, we get $(n^{1/k})^a=c^{al}=c^{bk}=(n^{1/l})^b$.
 
-(1) Let $b=n^{1/(kk')}$. Then $(b^{k'})^k=b^{kk'}=n$, so uniqueness of positive roots gives $b^{k'}=n^{1/k}$. Likewise $b^k=n^{1/k'}$. Since $ak'=a'k$,
+(2) This follows from the definition, with $k=1$ for the last claim.
 
-$$
-(n^{1/k})^a=(b^{k'})^a=b^{ak'}=b^{a'k}=(b^k)^{a'}=(n^{1/k'})^{a'}.
-$$
+(3) By (1) we may write $r$ and $s$ with the same denominator $k$. Then both claims are rules for integer powers of $n^{1/k}$.
 
-(2) An integer power of a positive real number is positive. If $n=1$, then $1^{1/k}=1$ and $1^a=1$. If $r=m/1$, then $n^{1/1}=n$, so the rational power is the integer power $n^m$.
+(4) Since $n^s=n^rn^{s-r}$ by (3), it is enough to show that $n^t\geq1$ for rational $t\geq0$, and that $n^t>1$ if $n\geq2$ and $t>0$. The function $x\mapsto x^k$ is strictly increasing on $[0,\infty)$, so $n^{1/k}\geq1$, and $n^{1/k}>1$ if $n\geq2$. The integer powers of $n^{1/k}$ with positive exponents have the same property.
 
-(3) Write $r=a/k$ and $s=b/k$ with a common positive denominator. Then $n^r n^s=(n^{1/k})^{a+b}=n^{(a+b)/k}=n^{r+s}$. Taking $s=-r$ and using $n^0=1$ gives $n^{-r}=1/n^r$.
-
-(4) If $c>1$ and $a\ge1$ is an integer, then $c^a>1$ by induction on $a$, and if $0<c<1$ then $c^a<1$. Let $r=a/k>0$. The root $n^{1/k}$ is at least $1$, because its $k$-th power is $n\ge1$ and $x\mapsto x^k$ is strictly increasing. So $n^r\ge1$. If $n\ge2$, the root is greater than $1$, for otherwise its $k$-th power would be at most $1$. So $n^r>1$. For $r\le s$, the identity $n^s=n^r n^{s-r}$ and the sign of $s-r$ give both claims.
-
-(5) Let $r=a/b$ with $b\ge1$. The positive number $(n^{1/b})^k$ has $b$-th power $n^k$, so it equals $(n^k)^{1/b}$. Raising to the $a$-th power gives $(n^k)^r=(n^{1/b})^{ka}=n^{kr}$.
+(5) For $k=0$ both sides are $1$. Let $k\geq1$ and $r=\frac al$ with $l\geq1$. The number $(n^{1/l})^k$ is positive and its $l$-th power is $n^k$, so it is $(n^k)^{1/l}$. Hence $(n^k)^r=(n^{1/l})^{ka}=n^{kr}$.
 :::
 
 :::{prf:definition} Real powers of a positive integer
 :label: def-real-powers
 
-Let $n\ge1$ be an integer and let $p$ be a real number. The set of rational powers $n^r$ with $r\le p$ is nonempty: if $p\ge0$ it contains $n^0=1$, and if $p<0$ the Archimedean property of $\mathbb{R}$ ({prf:ref}`def-archimedean`) supplies a positive integer $m$ with $-p<m$, so that the rational number $-m$ is at most $p$. The set is bounded above: the same property supplies an integer $m>p$, and then $n^r\le n^m$ whenever $r\le p$, by {prf:ref}`prop-rational-powers`. The real line is a linear continuum, so this nonempty set has a supremum in $\mathbb{R}$ ({prf:ref}`ex-complete-linear-orders` and {prf:ref}`def-complete-linear-order`). The *real power* $n^p$ is that supremum. If $p$ is rational, this supremum is the rational power $n^p$, which is the largest element of the set.
+Let $n\geq1$ be an integer and let $p$ be a real number. The *real power* $n^p$ is the supremum of the rational powers $n^r$ with $r\in\mathbb{Q}$ and $r\leq p$.
 :::
+
+The supremum exists. Since $\mathbb{R}$ is Archimedean, there is an integer $m$ with $-m\leq p\leq m$, so the set of these powers contains $n^{-m}$, and $n^m$ is an upper bound of it by {prf:ref}`prop-rational-powers` (4). If $p$ is rational, the rational power $n^p$ is the greatest element of the set, so the two definitions of $n^p$ agree.
+
+This power is also the number $\exp(p\ln n)$ with which powers are defined in {prf:ref}`lem-exponential-logarithm`. For a rational number $r=\frac ak$ the $k$-th power of the positive number $\exp(\frac1k\ln n)$ is $n$, so $\exp(r\ln n)=n^r$. The function $p\mapsto\exp(p\ln n)$ is increasing and continuous, so its value at $p$ is the supremum of its values at the rational numbers $r\leq p$.
 
 :::{prf:proposition} Rules for real powers
 :label: prop-real-powers
 
-Let $n\ge1$ be an integer, and let $p$ and $q$ be real numbers.
+Let $n\geq1$ be an integer, and let $p$ and $q$ be real numbers.
 
-1. The power $n^p$ is positive, $1^p=1$, and $n^0=1$. If $p$ is an integer, the real power agrees with the integer power.
-1. If $p\le q$, then $n^p\le n^q$. If $n\ge2$ and $p<q$, then $n^p<n^q$.
-1. One has $n^{p+q}=n^p n^q$ and $n^{-p}=1/n^p$. For every integer $k\ge0$, $n^{kp}=(n^p)^k$ and $(n^k)^p=n^{kp}$.
-1. If $p\ge0$ and $1\le m\le n$, then $m^p\le n^p$. The map sending each positive integer to its power $-p$ is therefore decreasing.
-1. One has $2^t<1$ if and only if $t<0$, $2^t=1$ if and only if $t=0$, and $2^t>1$ if and only if $t>0$.
+1. The power $n^p$ is positive, and $1^p=1$. If $p$ is an integer, $n^p$ is the usual integer power.
+1. If $p\leq q$, then $n^p\leq n^q$. If $n\geq2$ and $p<q$, then $n^p<n^q$.
+1. We have $n^{p+q}=n^pn^q$ and $n^{-p}=\frac1{n^p}$. For every integer $k\geq0$ we have $(n^p)^k=n^{kp}=(n^k)^p$.
+1. If $p\geq0$ and $m$ is an integer with $1\leq m\leq n$, then $m^p\leq n^p$, and so $n^{-p}\leq m^{-p}$.
 
 :::
 
 :::{prf:proof}
-(1) Every rational power is positive, and at least one rational exponent is at most $p$, so the supremum is positive. If $n=1$, every rational power is $1$. The rational power $n^0=1$ is the largest rational power with exponent at most $0$, so the real power $n^0$ equals $1$. An integer is rational, and {prf:ref}`def-real-powers` already identifies the two powers in that case. {prf:ref}`prop-rational-powers` identifies the rational power with the integer power.
+(1) This follows from {prf:ref}`prop-rational-powers` (2).
 
-(2) If $p\le q$, every rational at most $p$ is at most $q$, so the first supremum is at most the second. Suppose that $n\ge2$ and $p<q$. The rationals are dense ({prf:ref}`prop-rationals-irrationals-dense`), so there are rationals $w,u,v$ with $p<w<u<v<q$. For every rational $r\le p$ one has $r<w$, hence $n^r\le n^w$, and $n^w<n^u$ by {prf:ref}`prop-rational-powers`. Thus $n^p\le n^w<n^u<n^v\le n^q$.
+(2) The first claim is clear from the definition. If $n\geq2$ and $p<q$, there are rational numbers $r$ and $s$ with $p<r<s<q$ ({prf:ref}`prop-rationals-irrationals-dense`), and $n^p\leq n^r<n^s\leq n^q$ by the first claim and {prf:ref}`prop-rational-powers` (4).
 
-(3) Let $r$ be rational. The rational numbers $t\le p+r$ are exactly the numbers $u+r$ with $u$ rational and $u\le p$, and $n^{u+r}=n^u n^r$. The supremum of a set of positive reals multiplied by the positive constant $n^r$ is $n^r$ times the supremum, so $n^{p+r}=n^p n^r$.
+(3) We first show that $n^p$ is also the supremum of the powers $n^r$ with $r\in\mathbb{Q}$ and $r<p$. This is clear if $p$ is irrational. Let $p$ be rational, and let $k\geq1$ be an integer. Then $n^{p-1/k}=\frac{n^p}{n^{1/k}}$. If $\delta=n^{1/k}-1\geq0$, then $n=(1+\delta)^k\geq1+k\delta$ by induction on $k$. So $0\leq\delta\leq\frac{n-1}k$, and $n^{p-1/k}$ is arbitrarily close to $n^p$ if $k$ is large.
 
-The roots of $n$ tend to $1$. If $n=1$ they are equal to $1$. If $n\ge2$, then $n^{1/k}>1$. Let $\varepsilon>0$. The inequality $(1+\varepsilon)^k\ge1+k\varepsilon$ was established in the proof of {prf:ref}`thm-geometric-series`. Since $\mathbb{R}$ is Archimedean, $1+k\varepsilon>n$ for large $k$, and therefore $n^{1/k}<1+\varepsilon$.
+The rational numbers $t<p+q$ are the sums $r+s$ of rational numbers $r<p$ and $s<q$. Indeed, for such a $t$ there is a rational number $r$ with $t-q<r<p$, and $s=t-r$ is smaller than $q$. So $n^{p+q}$ is the supremum of the products $n^rn^s$ with rational $r<p$ and $s<q$. Multiplication by a positive number preserves suprema, so this supremum is $n^pn^q$. The equation $n^{-p}=\frac1{n^p}$ follows from $n^pn^{-p}=n^0=1$, and $(n^p)^k=n^{kp}$ follows by induction on $k$. For $k=0$ we have $(n^k)^p=1=n^{kp}$. For $k\geq1$ the rational numbers $s\leq kp$ are the numbers $kr$ with $r\in\mathbb{Q}$ and $r\leq p$, and $(n^k)^r=n^{kr}$ by {prf:ref}`prop-rational-powers` (5). So $(n^k)^p=n^{kp}$.
 
-The reciprocal rule follows. The rational exponents at most $-p$ are the numbers $-s$ with $s$ rational and $s\ge p$, so $n^{-p}$ is the supremum of the numbers $1/n^s$ for such $s$. Part (2) gives $n^s\ge n^p$, hence $1/n^s\le1/n^p$. In the other direction, the rational shift already proved yields $n^{p+1/k}=n^p\,n^{1/k}$, so $1/n^{p+1/k}=1/(n^p\,n^{1/k})$. Continuity of multiplication on the reals gives $n^p\,n^{1/k}\to n^p$ ({prf:ref}`thm-extended-multiplication`), and the limit is positive. The map $x\mapsto 1/x$ is continuous at every positive real ({prf:ref}`prop-extended-inversion`), so these reciprocals tend to $1/n^p$. Each of them is one of the numbers $1/n^s$, hence is at most $n^{-p}$. If $n^{-p}$ were strictly less than $1/n^p$, the reciprocals could not eventually lie within half that difference of $1/n^p$. Thus $n^{-p}\ge 1/n^p$, and the two bounds give equality.
-
-For the sum of exponents, first let $r\le q$ be rational. Then $p+r\le p+q$, so $n^{p+r}=n^p n^r\le n^{p+q}$ by the weak comparison in (2). The power $n^q$ is the supremum of the rational powers $n^r$ with $r\le q$. For every real $\delta>0$ there is therefore a rational $r\le q$ with $n^q-\delta<n^r$. Multiplying by the positive constant $n^p$ gives $n^p n^q-n^p\delta<n^p n^r=n^{p+r}\le n^{p+q}$. Since $\delta$ is arbitrary, $n^p n^q\le n^{p+q}$.
-
-For the reverse inequality, take a rational $t\le p+q$. Suppose first that $t<p+q$. Density of the rationals supplies a rational $r$ with $t-p<r<q$ ({prf:ref}`prop-rationals-irrationals-dense`). Then $t-r<p$, so $t-r\le p$, and $r\le q$. The rational rule and (2) give $n^t=n^{t-r}n^r\le n^p n^q$. Suppose now that $t=p+q$, so that this sum is itself rational. If $n=1$, then $n^t=1=n^p n^q$. If $n\ge2$, the rational rule gives $n^t=n^{t-1/k}n^{1/k}$ for every integer $k\ge1$. The exponent $t-1/k$ is rational and strictly less than $p+q$, so the case already treated yields $n^{t-1/k}\le n^p n^q$, and therefore $n^t\le n^p n^q\,n^{1/k}$. The roots $n^{1/k}$ tend to $1$. If $n^t>n^p n^q$, the ratio $n^t/(n^p n^q)$ would be a real number strictly greater than $1$, and it would exceed $n^{1/k}$ for every large $k$, which is impossible. Thus $n^t\le n^p n^q$. Every rational power with exponent at most $p+q$ is therefore at most $n^p n^q$, and $n^{p+q}\le n^p n^q$.
-
-The rule $n^{kp}=(n^p)^k$ for an integer $k\ge0$ follows by induction from the addition formula. For the remaining identity, if $k=0$ then $n^k=1$ and $kp=0$, so both sides equal $1$ by (1). Now let $k\ge1$. The rational case is {prf:ref}`prop-rational-powers`. For a real exponent,
-
-$$
-(n^k)^p=\sup\bigl\{(n^k)^r:r\le p,\; r\text{ rational}\bigr\}=\sup\bigl\{n^{kr}:r\le p,\; r\text{ rational}\bigr\},
-$$
-
-The two sets are equal by {prf:ref}`prop-rational-powers`.
-If $r\le p$, then $kr\le kp$, so the supremum is at most $n^{kp}$. If $s\le kp$ is rational, then $s/k\le p$ and $n^s=(n^k)^{s/k}\le(n^k)^p$. So $n^{kp}\le(n^k)^p$.
-
-(4) Let $p\ge0$ and $1\le m\le n$. For an integer $l\ge0$, $m^l\le n^l$ by induction. For a rational $r=a/b\ge0$, the inequality $m^{1/b}\le n^{1/b}$ holds because $x\mapsto x^b$ is strictly increasing, and raising to the $a$-th power preserves it. If $r\le0$, then $m^r\le m^0=1=n^0\le n^p$. If $0<r\le p$, then $m^r\le n^r\le n^p$. Every rational power of $m$ with exponent at most $p$ is at most $n^p$, so $m^p\le n^p$. The reciprocal powers $n^{-p}=1/n^p$ are therefore decreasing in the positive integer $n$.
-
-(5) If $t<0$, then $2^t=1/2^{-t}$ and $-t>0$, so $2^{-t}>2^0=1$ by (2). Thus $2^t<1$. The case $t=0$ is (1), and if $t>0$ then $2^t>1$ by (2).
+(4) Let $r=\frac ak$ be rational with $r\leq p$ and $k\geq1$. If $r\leq0$, then $m^r\leq1\leq n^p$ by (2). If $r>0$, then $m^{1/k}\leq n^{1/k}$ because $x\mapsto x^k$ is strictly increasing on $[0,\infty)$, and so $m^r\leq n^r\leq n^p$. The supremum of the numbers $m^r$ is therefore at most $n^p$. The second claim follows with (3).
 :::
 
-:::{prf:theorem} The $p$-series
+:::{prf:theorem} Convergence of the $p$-series
 :label: thm-p-series
 
-Let $p$ be a real number. The family $n\mapsto n^{-p}$, indexed by the positive integers, is summable if and only if $p>1$.
+Let $p$ be a real number. The family of the numbers $n^{-p}$, where $n$ runs through the positive integers, is summable if and only if $p>1$.
 :::
 
 :::{prf:proof}
-The terms are positive by {prf:ref}`prop-real-powers`.
+If $p\leq0$, then $n^{-p}\geq1$ for every $n\geq1$ by {prf:ref}`prop-real-powers` (2), and the family is not summable by {prf:ref}`prop-summable-tendsto-zero`.
 
-Suppose that $p<0$. For every integer $n\ge1$, the exponent $-p$ is positive, so {prf:ref}`prop-real-powers` gives $n^{-p}\ge1^{-p}=1$. The terms do not tend to $0$. The codomain is a commutative topological group, so the family is not summable ({prf:ref}`prop-summable-tendsto-zero`). Also $p>1$ is false.
-
-Suppose that $p\ge0$. Let $f$ be the family indexed by $\mathbb{N}$ with $f(0)=0$ and $f(n)=n^{-p}$ for $n\ge1$. Every finite sum of $f$ equals the sum of $n\mapsto n^{-p}$ over the positive indices in that finite set, and every finite sum of the family on the positive integers arises in this way. The two nonnegative families therefore have the same finite sums, so one is summable if and only if the other is ({prf:ref}`lem-nonnegative-families`). On the positive integers the map $n\mapsto n^{-p}$ is decreasing ({prf:ref}`prop-real-powers`), and $f$ is nonnegative, so $f(n)\le f(m)$ whenever $0<m\le n$. Cauchy's condensation test applies to $f$ ({prf:ref}`lem-cauchy-condensation`). The condensed term of index $k$ is
-
+Let $p>0$. Let $f(0)=0$, and let $f(n)=n^{-p}$ for $n\geq1$. The finite sums of $f$ are those of the family in the theorem. By {prf:ref}`lem-nonnegative-families` (1) one of the two families is summable if and only if the other one is. By {prf:ref}`prop-real-powers` (4) the family $f$ satisfies the hypothesis of {prf:ref}`lem-cauchy-condensation`. By the rules of {prf:ref}`prop-real-powers` (3),
 $$
-2^k\cdot f(2^k)=2^k\cdot(2^k)^{-p}=2^k/(2^k)^p=2^k/2^{kp}=2^{k(1-p)}=(2^{1-p})^k,
+2^kf(2^k)=2^k(2^k)^{-p}=2^k2^{-kp}=(2^{1-p})^k
 $$
-
-where $2^k\ge1$ and the identities are the rules of {prf:ref}`prop-real-powers`. By the same proposition, $0<2^{1-p}<1$ if and only if $p>1$, while $2^{1-p}\ge1$ if $0\le p\le1$. If $p>1$, the condensed family is a convergent geometric series ({prf:ref}`thm-geometric-series`), so $f$ is summable, and therefore so is the family on the positive integers. If $0\le p\le1$, the condensed terms are at least $1$ and do not tend to $0$, so neither the condensed family nor $f$ is summable, and neither is the family on the positive integers.
+for every $k\in\mathbb{N}$. If $p>1$, then $0<2^{1-p}<1$, and these numbers form a summable family by {prf:ref}`thm-geometric-series`. If $p\leq1$, they are all at least $1$, and they do not form a summable family by {prf:ref}`prop-summable-tendsto-zero`. So the claim follows from {prf:ref}`lem-cauchy-condensation`.
 :::
 
-:::{prf:corollary} An integer exponent
+:::{prf:corollary} Integer exponents
 :label: cor-p-series-integer
 
-Let $p$ be a natural number. The series $\sum_{n=1}^{\infty}1/n^p$, in which $n^p$ is the ordinary integer power and the summand is $1$ when $p=0$, converges if and only if $p>1$.
+Let $p\in\mathbb{N}$. The series $\sum_{n=1}^{\infty}\frac1{n^p}$ converges if and only if $p\geq2$.
 :::
 
 :::{prf:proof}
-For each integer $n\ge1$, the integer power $n^p$ equals the real power ({prf:ref}`prop-real-powers`), so $1/n^p=n^{-p}$. {prf:ref}`thm-p-series` gives the criterion. In particular the series converges if and only if $p\ge2$.
+By {prf:ref}`prop-real-powers` the terms are the real powers $n^{-p}$. So the claim follows from {prf:ref}`thm-p-series` and {prf:ref}`lem-nonnegative-families` (3).
 :::
 
 :::{prf:theorem} The harmonic series
 :label: thm-harmonic-series
 
-The ordered partial sums $\sum_{k=1}^{n}1/k$ are unbounded above. For every real number $y$ there is an integer $N$ such that the partial sum is greater than $y$ whenever $n\ge N$. The family $k\mapsto 1/k$, indexed by the positive integers, is not summable.
+Let $H_n=\sum_{k=1}^{n}\frac1k$ for $n\geq1$. Then $H_{2^m}\geq1+\frac m2$ for every $m\in\mathbb{N}$. So for every $y\in\mathbb{R}$ there is $N\in\mathbb{N}$ with $H_n>y$ for all $n\geq N$, and the family of the numbers $\frac1k$, where $k$ runs through the positive integers, is not summable.
 :::
 
 :::{prf:proof}
-Let $H_n=\sum_{k=1}^{n}1/k$. This sequence increases. For each integer $m\ge0$ and each $k$ with $2^m+1\le k\le 2^{m+1}$, one has $1/k\ge1/2^{m+1}$, and the block contains $2^m$ such integers, so its sum is at least $1/2$. Starting from $H_1=1$ and adding the $m$ blocks that end at $2,4,\ldots,2^m$ gives $H_{2^m}\ge1+m/2$. The order of $\mathbb{R}$ is Archimedean ({prf:ref}`def-archimedean`), so these lower bounds are not bounded above. For every real $y$ there is therefore an index beyond which $H_n>y$ ({prf:ref}`thm-monotone-convergence`).
-
-The sums $H_n$ are finite sums of the nonnegative family $k\mapsto 1/k$. They are not bounded above, so the finite sums of this family are not bounded above. The family is therefore not summable ({prf:ref}`lem-nonnegative-families`).
+There are $2^m$ integers $k$ with $2^m<k\leq2^{m+1}$, and $\frac1k\geq\frac1{2^{m+1}}$ for each of them. So $H_{2^{m+1}}\geq H_{2^m}+\frac12$, and the first claim follows by induction on $m$, because $H_1=1$. The sequence $(H_n)$ is increasing, and it is not bounded because $\mathbb{R}$ is Archimedean, so the second claim follows. The numbers $H_n$ are finite sums of the family, and the last claim follows from {prf:ref}`lem-nonnegative-families` (1).
 :::
 
 % history
 
-This page does not attribute the rational powers of a positive integer, the rules for those powers, the
-real powers of a positive integer, the rules for those powers, the $p$-series, the case of an integer
-exponent, or the harmonic series.
+Cauchy's textbook of 1821 shows that the harmonic series diverges, although its terms tend to $0$ (Chapter VI, §1, pp. 127–128 of {cite}`Cauchy1821`). He gives two proofs, and the second one is the bound $H_{2^m}\geq1+\frac m2$ of {prf:ref}`thm-harmonic-series`. The condensation test is one of the theorems with which he treats the series of positive terms for which the root test is not decisive (Chapter VI, §2, Theorem 3, pp. 135–136 of {cite}`Cauchy1821`). The $p$-series is the example that he derives from it (Chapter VI, §2, Corollary to Theorem 3, p. 137 of {cite}`Cauchy1821`). The page follows these proofs, which are also those of Rudin. Cauchy assumes in the condensation test that each term is smaller than the one before it, and Rudin, who assumes only that the terms do not increase, treats the exponents $p\leq0$ of the $p$-series separately (Theorems 3.27 and 3.28 of {cite}`Rudin1976`). For integer exponents $p>1$ and for the harmonic series Bourbaki gives similar estimates (Chapter IV, §7, no. 1, Examples 3 and 4 of {cite}`Bourbaki1989`).
 
-The name Cauchy's condensation test is the name of {prf:ref}`lem-cauchy-condensation`. This scan of the
-38th lesson cited on [the geometric series](#sec-geometric-series) was not the source of that lemma. The page does not
-attribute the lemma or the $p$-series to that lesson: those statements were not on the page that was read.
+Powers with positive fractional exponents appear in the 14th century, in the work of Oresme, who also states the rules for them, and they were taken up again by Stifel, who has negative exponents too (Historical Note to Chapter V of {cite}`Bourbaki1989b`). Bourbaki defines the powers of a positive real number $a$ with real exponents as the values of the continuous homomorphism from the additive group of real numbers to the multiplicative group of positive real numbers that has the value $a$ at $1$ (Chapter V, §4, no. 1 of {cite}`Bourbaki1989b`). The definition by suprema on this page is that of an exercise of Rudin, for a real base greater than $1$, which also contains the rule for the sum of two exponents (Chapter 1, Exercise 6 of {cite}`Rudin1976`).
 
 % formalisation-note
 
-The formalisation note is written in a later pass.
+The statements on series are formalised in Mathlib, in the file `PSeries.lean` (Yury Kudryashov) of the folder `Analysis`, except the lower bound for $H_{2^m}$ in {prf:ref}`thm-harmonic-series`. The real powers of Mathlib are defined with the exponential function and the logarithm.

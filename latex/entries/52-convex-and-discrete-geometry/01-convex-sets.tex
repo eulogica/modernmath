@@ -1,80 +1,95 @@
 \section{Convex sets and convex hulls}\label{sec:convex-sets}
 
-A subset of a module is convex when it contains the segment between any two of its points. The convex sets are closed under arbitrary intersections, and the convex hull of a set is the smallest convex set that contains it. Over an ordered field, that hull consists of the convex combinations of finitely many points of the set.
+A subset of a real vector space is convex if it contains the segment between any two of its points. Intersections of convex sets are convex, so every set is contained in a least convex set, its convex hull. The convex hull of a set consists of the convex combinations of its points, that is, of the weighted means of finitely many of them. The definitions of convex sets and of convex hulls need only scalars with an order, and they are stated here for semimodules over a semiring.
 
-This page contains the definition of a convex set (Definition~\ref{def:convex-set}), the intersection of convex sets (Proposition~\ref{prop:intersection-convex}) and the Minkowski sum of two convex sets (Proposition~\ref{prop:sum-convex}), the convex hull (Definition~\ref{def:convex-hull}), centres of mass and convex combinations (Definition~\ref{def:convex-combination}), and the description of the convex hull by convex combinations (Theorem~\ref{thm:convex-hull-combinations}).
+For example, the closed unit disc in the plane is convex. The circle that bounds the disc is not convex, because the midpoint of two opposite points of the circle is the centre. The convex hull of the circle is the disc, since every point of the disc lies on a chord of the circle.
 
-The empty set and every singleton are convex, and so is the whole module. There is no pair of points in the empty set. If $a+b=1$, then $a\cdot c+b\cdot c=(a+b)\cdot c=c$. Every scalar multiple of a point of the module is again a point of the module.
+This page contains
+\begin{itemize}
+\item the definition of a convex subset of a semimodule (Definition~\ref{def:convex-set}), and the proofs that intersections of convex sets are convex (Proposition~\ref{prop:intersection-convex}) and that the sum of two convex sets is convex (Proposition~\ref{prop:sum-convex});
+\item the definition of the convex hull of a set (Definition~\ref{def:convex-hull});
+\item the definitions of centres of mass and of convex combinations in a vector space over an ordered field (Definition~\ref{def:convex-combination}), and the theorem that the convex hull of a set is the set of the convex combinations of its points (Theorem~\ref{thm:convex-hull-combinations}).
+\end{itemize}
+
+Page~\ref{sec:caratheodory-radon-helly} bounds the number of points that a convex combination needs, and Page~\ref{sec:convex-functions} is about convex functions. The extreme points of compact convex sets are on Page~\ref{sec:extreme-points}.
 
 \begin{definition}[Convex set]\label{def:convex-set}
-\uses{def:semiring}
-Let $K$ be a semiring with a partial order, and let $E$ be a module over $K$. A subset $s$ of $E$ is \emph{convex} when, for all $x,y\in s$ and all $a,b\in K$ with $a\geq 0$, $b\geq 0$, and $a+b=1$, the point $a\cdot x+b\cdot y$ lies in $s$.
+\uses{def:semiring, def:semimodule}
+\origin{\cite[p.~1]{Zalinescu2002}; \cite[Definition~1.1, p.~4]{Krantz2015}}
+Let $K$ be a semiring with a partial order, and let $E$ be a semimodule over $K$. A subset $s$ of $E$ is \emph{convex} if $a\cdot x+b\cdot y\in s$ for all $x,y\in s$ and all $a,b\in K$ with $a\geq 0$, $b\geq 0$, and $a+b=1$.
 \end{definition}
+
+The empty set is convex, and so is every set $\{c\}$ with one point, because $a\cdot c+b\cdot c=(a+b)\cdot c=c$ if $a+b=1$. The order of $K$ need not be compatible with the operations of $K$. If $K$ is an ordered field, then $E$ is a vector space, and the points $a\cdot x+b\cdot y$ form the \emph{segment} between $x$ and $y$. Over the semiring $\mathbb{N}$ of the natural numbers with the usual order every set is convex, because $a+b=1$ holds in $\mathbb{N}$ only if one of $a$ and $b$ is $0$ and the other one is $1$.
 
 \begin{proposition}[Intersections of convex sets]\label{prop:intersection-convex}
 \uses{def:convex-set}
-Let $E$ be a module over a semiring $K$ with a partial order, and let $(s_i)_{i\in I}$ be any family of convex subsets of $E$. The intersection $\bigcap_{i\in I}s_i$ is convex. In particular $E$ itself is convex, as the intersection of the empty family.
+\origin{\cite[p.~2]{Zalinescu2002}}
+Let $E$ be a semimodule over a semiring $K$ with a partial order, and let $(s_i)_{i\in I}$ be a family of convex subsets of $E$. The intersection $\bigcap_{i\in I}s_i$ is convex. In particular $E$ itself is convex, as the intersection of the empty family.
 \end{proposition}
 
 \begin{proof}
 \uses{def:convex-set}
-Let $x$ and $y$ lie in every $s_i$, and let $a,b\in K$ satisfy $a\geq 0$, $b\geq 0$, and $a+b=1$. Then $a\cdot x+b\cdot y$ lies in every $s_i$, because each $s_i$ is convex, and therefore lies in the intersection. If $I$ is empty, the intersection is $E$, and $a\cdot x+b\cdot y$ lies in $E$.
+Let $x$ and $y$ lie in every $s_i$, and let $a,b\in K$ satisfy $a\geq 0$, $b\geq 0$, and $a+b=1$. Each $s_i$ is convex, so $a\cdot x+b\cdot y$ lies in every $s_i$, and therefore in the intersection. If $I$ is empty, the intersection is $E$, which contains $a\cdot x+b\cdot y$.
 \end{proof}
 
 \begin{proposition}[Minkowski sum of convex sets]\label{prop:sum-convex}
 \uses{def:convex-set}
-Let $E$ be a module over a semiring $K$ with a partial order, and let $s$ and $t$ be convex subsets of $E$. The Minkowski sum $s+t=\{u+v:u\in s,\ v\in t\}$ is convex.
+Let $E$ be a semimodule over a semiring $K$ with a partial order, and let $s$ and $t$ be convex subsets of $E$. The \emph{Minkowski sum} $s+t=\{u+v:u\in s,\ v\in t\}$ is convex.
 \end{proposition}
 
 \begin{proof}
-\uses{def:convex-set}
-Let $x=u_1+v_1$ and $y=u_2+v_2$ with $u_1,u_2\in s$ and $v_1,v_2\in t$, and let $a,b\in K$ satisfy $a\geq 0$, $b\geq 0$, and $a+b=1$. The module axioms give
+\uses{def:convex-set, def:semimodule}
+Let $x=u_1+v_1$ and $y=u_2+v_2$ with $u_1,u_2\in s$ and $v_1,v_2\in t$, and let $a,b\in K$ satisfy $a\geq 0$, $b\geq 0$, and $a+b=1$. Then
 \[
 a\cdot x+b\cdot y=(a\cdot u_1+b\cdot u_2)+(a\cdot v_1+b\cdot v_2).
 \]
-The first summand lies in $s$ and the second lies in $t$, so the point lies in $s+t$.
+The first summand lies in $s$, and the second one lies in $t$. So $a\cdot x+b\cdot y$ lies in $s+t$.
 \end{proof}
 
 \begin{definition}[Convex hull]\label{def:convex-hull}
 \uses{def:convex-set, prop:intersection-convex}
-Let $E$ be a module over a semiring $K$ with a partial order, and let $s$ be a subset of $E$. The \emph{convex hull} $\operatorname{conv}_K(s)$ is the intersection of all convex subsets of $E$ that contain $s$. It is convex, it contains $s$, and it is contained in every convex subset of $E$ that contains $s$.
+\origin{\cite[p.~2]{Zalinescu2002}; \cite[Definition~1.2, p.~6]{Krantz2015}}
+Let $E$ be a semimodule over a semiring $K$ with a partial order, and let $s$ be a subset of $E$. The \emph{convex hull} $\operatorname{conv}_K(s)$ of $s$ is the intersection of all convex subsets of $E$ that contain $s$. It is convex by Proposition~\ref{prop:intersection-convex}, so it is the least convex subset of $E$ that contains $s$.
 \end{definition}
 
 \begin{definition}[Centres of mass and convex combinations]\label{def:convex-combination}
 \uses{def:ordered-field}
-Let $K$ be an ordered field, let $E$ be a vector space over $K$, and let $t$ be a finite set. For a family of points $(z_i)_{i\in t}$ in $E$ and a family of scalars $(w_i)_{i\in t}$, the \emph{centre of mass} is
+Let $K$ be an ordered field, let $E$ be a vector space over $K$, and let $t$ be a finite set. Let $(z_i)_{i\in t}$ be a family of points of $E$, and let $(w_i)_{i\in t}$ be a family of scalars with $\sum_{i\in t}w_i\neq 0$. The \emph{centre of mass} of the points $z_i$ with the weights $w_i$ is
 \[
-\Bigl(\sum_{i\in t}w_i\Bigr)^{-1}\cdot\sum_{i\in t}w_i\cdot z_i
+\Bigl(\sum_{i\in t}w_i\Bigr)^{-1}\cdot\sum_{i\in t}w_i\cdot z_i.
 \]
-whenever $\sum_{i\in t}w_i\neq 0$. The scalars $(w_i)_{i\in t}$ are \emph{convex weights} when $w_i\geq 0$ for every $i\in t$ and $\sum_{i\in t}w_i=1$. The point $\sum_{i\in t}w_i\cdot z_i$ is then a \emph{convex combination} of the points $z_i$; it equals the centre of mass, and the sum of the weights is not zero.
+The scalars $w_i$ are \emph{convex weights} if $w_i\geq 0$ for every $i\in t$ and $\sum_{i\in t}w_i=1$. In this case the centre of mass is $\sum_{i\in t}w_i\cdot z_i$, and it is called a \emph{convex combination} of the points $z_i$.
 \end{definition}
 
 \begin{theorem}[Convex hulls and convex combinations]\label{thm:convex-hull-combinations}
-\uses{def:convex-hull, def:convex-combination, def:convex-set, def:ordered-field}
-Let $K$ be an ordered field, let $E$ be a vector space over $K$, and let $s$ be a subset of $E$. A point $x$ of $E$ lies in $\operatorname{conv}_K(s)$ if and only if there exist a finite set $t$, points $z_i\in s$, and convex weights $w_i$ such that $x=\sum_{i\in t}w_i\cdot z_i$.
+\uses{def:convex-hull, def:convex-combination, def:ordered-field}
+\origin{\cite[p.~2]{Zalinescu2002}}
+Let $K$ be an ordered field, let $E$ be a vector space over $K$, and let $s$ be a subset of $E$. A point $x$ of $E$ lies in $\operatorname{conv}_K(s)$ if and only if there are a finite set $t$, points $z_i\in s$, and convex weights $w_i$, for $i\in t$, such that $x=\sum_{i\in t}w_i\cdot z_i$.
 \end{theorem}
 
 \begin{proof}
 \uses{def:convex-set, def:convex-hull, def:convex-combination, def:ordered-field}
-Write $C$ for the set of all such convex combinations of points of $s$. If $x\in s$, then $x=1\cdot x$, so $s\subseteq C$.
+Let $C$ be the set of the convex combinations of points of $s$. If $x\in s$, then $x=1\cdot x$. So $s\subseteq C$.
 
-Let $F$ be a convex set containing $s$, and let $x=\sum_{i\in t}w_i\cdot z_i$ be a convex combination of points of $s$. Dropping the indices with weight zero does not change the sum, so one may assume that every weight is positive. Proceed by induction on the number $m$ of indices. The sum of the weights is $1$, so $m\geq 1$. If $m=1$, then $x$ equals the corresponding point of $s$, hence lies in $F$. If $m\geq 2$, every weight is strictly less than $1$, because the other weights are positive and the weights sum to $1$. Choose $i_0$, and set $\sigma=1-w_{i_0}>0$ and
+Let $F$ be a convex set that contains $s$, and let $x=\sum_{i\in t}w_i\cdot z_i$ be a convex combination of points of $s$. We show by induction on the number $m$ of the elements of $t$ that $x\in F$. The indices with weight $0$ do not change the sum, so every weight may be assumed to be positive. The sum of the weights is $1$, so $m\geq 1$. If $m=1$, then $x$ is a point of $s$ and lies in $F$. Let $m\geq 2$. Every weight is smaller than $1$, because the other weights are positive and the sum is $1$. Choose $j\in t$, and let $\sigma=1-w_j>0$ and
 \[
-y=\sum_{i\neq i_0}(w_i/\sigma)\cdot z_i.
+y=\sum_{i\neq j}(w_i/\sigma)\cdot z_i.
 \]
-The scalars $w_i/\sigma$ are convex weights on a family of $m-1$ points of $s$, so $y\in F$ by induction. Then $w_{i_0}+\sigma=1$ and $x=w_{i_0}\cdot z_{i_0}+\sigma\cdot y$, so $x\in F$. Thus $C$ is contained in every convex set that contains $s$, and $C\subseteq\operatorname{conv}_K(s)$.
+The scalars $w_i/\sigma$ with $i\neq j$ are convex weights, so $y\in F$ by the inductive hypothesis. Since $w_j+\sigma=1$ and $x=w_j\cdot z_j+\sigma\cdot y$, the point $x$ lies in $F$. So $C$ is contained in every convex set that contains $s$, and $C\subseteq\operatorname{conv}_K(s)$.
 
-It remains to show that $C$ is convex. Let $x=\sum_{i\in t}w_i\cdot z_i$ and $y=\sum_{j\in u}v_j\cdot y_j$ be points of $C$, and let $a,b\geq 0$ satisfy $a+b=1$. Form the disjoint union of the two index sets, keep the points $z_i$ and $y_j$, and give them the weights $aw_i$ and $bv_j$. These weights are nonnegative and sum to $a+b=1$, and
+It remains to show that $C$ is convex, because then $\operatorname{conv}_K(s)\subseteq C$. Let $x=\sum_{i\in t}w_i\cdot z_i$ and $x'=\sum_{j\in t'}w'_j\cdot z'_j$ be points of $C$, where $t$ and $t'$ may be assumed to be disjoint, and let $a,b\geq 0$ satisfy $a+b=1$. Then
 \[
-a\cdot x+b\cdot y=\sum_{i\in t}(aw_i)\cdot z_i+\sum_{j\in u}(bv_j)\cdot y_j.
+a\cdot x+b\cdot x'=\sum_{i\in t}(aw_i)\cdot z_i+\sum_{j\in t'}(bw'_j)\cdot z'_j.
 \]
-So $a\cdot x+b\cdot y$ lies in $C$. The set $C$ is a convex set containing $s$, and therefore $\operatorname{conv}_K(s)\subseteq C$.
+The weights $aw_i$ and $bw'_j$ are nonnegative, and their sum is $a+b=1$. So $a\cdot x+b\cdot x'$ lies in $C$.
 \end{proof}
 
 \history
 
-The convex hull is stated for a semiring and, from the combinations onward, for an ordered field. The convex combination is stated for an ordered field. The centre of mass is undefined when the weights sum to zero. No source for these statements was opened, so the page does not attribute them. Extreme points are not restated here and are on Page~\ref{sec:extreme-points}.
+In 1896 Minkowski studied convex bodies in his book on the geometry of numbers. He calls them nowhere concave bodies. They are the sets of points of the space of $n$ dimensions that meet every line in the empty set, in a point, or in a segment, and that contain $n+1$ points which do not lie in a hyperplane. He shows that a set has the first property if and only if it is closed and bounded and contains with any two of its points the segment between them \cite[Section~52, pp.~200--201]{Minkowski1896}. Krantz calls this the first specific definition of convexity \cite[Preface]{Krantz2015}. Carathéodory took over Minkowski's definition in 1907, with the word convex, and he determined the smallest convex body that contains a certain curve \cite[pp.~99 and~110]{Caratheodory1907b}.
+
+The page follows Zălinescu \cite[pp.~1--2]{Zalinescu2002} and Krantz \cite[Section~1.1]{Krantz2015}, who define convex sets and convex hulls in real vector spaces. Zălinescu states Proposition~\ref{prop:intersection-convex} and Theorem~\ref{thm:convex-hull-combinations} as exercises. The definitions for semimodules over a semiring with a partial order are those of the library Mathlib.
 
 % formalisation-note
 
-The formalisation note is written in a later pass.
+The statements are formalised in Mathlib, in the files \texttt{Basic.lean} (Alexander Bentkamp, Yury Kudryashov, and Yaël Dillies), \texttt{Hull.lean} (Yury Kudryashov and Yaël Dillies), and \texttt{Combination.lean} (Yury Kudryashov) of the folder \texttt{Analysis/Convex}.

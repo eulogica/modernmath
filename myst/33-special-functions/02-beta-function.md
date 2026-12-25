@@ -1,137 +1,84 @@
 (sec-beta-function)=
 # The beta function
 
-The beta function is the integral over the unit interval of a product of two powers. For parameters of positive real part, that integral equals a ratio of values of the gamma function.
+The beta function is the integral $B(u,v)=\int_0^1x^{u-1}(1-x)^{v-1}\,dx$ for complex numbers $u$ and $v$ with positive real parts. It is expressed in terms of the gamma function: $B(u,v)=\Gamma(u)\Gamma(v)/\Gamma(u+v)$.
 
-This page contains the following statements.
-* Proposition {prf:ref}`prop-beta-integral-converges`: convergence of the beta integral.
-* Definition {prf:ref}`def-beta-integral`: the beta function.
-* Theorem {prf:ref}`thm-beta-gamma`: the expression by gamma values.
-* Proposition {prf:ref}`prop-beta-positive-integer`: the values at positive integers.
+For example, $B(\frac12,\frac12)=\Gamma(\frac12)^2/\Gamma(1)=\pi$, and $B(2,3)=\frac{1!\,2!}{4!}=\frac1{12}$.
 
-Throughout, the exponential, the powers $x^{s}=\exp(s\ln x)$ for $x>0$, and the improper Riemann integral are those of Lemma {prf:ref}`lem-exponential-logarithm`, and $\Gamma$ is the gamma function of Definition {prf:ref}`def-gamma-integral`. A complex-valued integrand is integrated by separating the real and imaginary parts.
+This page contains
+
+* the integrability of the integrand ({prf:ref}`prop-beta-integral-converges`) and the definition of $B$ ({prf:ref}`def-beta-integral`);
+* the formula $\Gamma(s)\Gamma(t)=\Gamma(s+t)B(s,t)$ ({prf:ref}`thm-beta-gamma`);
+* the values $B(u,n+1)=n!/(u(u+1)\cdots(u+n))$ for $n\in\mathbb{N}$ ({prf:ref}`prop-beta-positive-integer`).
+
+The gamma function $\Gamma$ is that of {prf:ref}`def-gamma-integral`. The values at the positive integers give the limit formula for the gamma function ({prf:ref}`thm-gamma-limit`). Integrals are Lebesgue integrals, and the powers with complex exponents are those of {prf:ref}`lem-exponential-logarithm`.
 
 :::{prf:proposition} Convergence of the beta integral
 :label: prop-beta-integral-converges
 
-Let $u,v\in\mathbb{C}$ satisfy $\operatorname{Re}u>0$ and $\operatorname{Re}v>0$. The improper Riemann integral $\int_0^{1}x^{u-1}(1-x)^{v-1}\,dx$, of the continuous function $x\mapsto x^{u-1}(1-x)^{v-1}$ on $(0,1)$, converges absolutely. 
+Let $u,v\in\mathbb{C}$ with $\operatorname{Re}u>0$ and $\operatorname{Re}v>0$. Then the function $x\mapsto x^{u-1}(1-x)^{v-1}$ is integrable on $(0,1)$.
 :::
 
 :::{prf:proof}
-Let $\sigma=\operatorname{Re}u$ and $\tau=\operatorname{Re}v$. For $x\in(0,1)$, $|x^{u-1}(1-x)^{v-1}|=x^{\sigma-1}(1-x)^{\tau-1}$. On $(0,1/2]$ the factor $(1-x)^{\tau-1}$ is the value of the continuous function $w\mapsto w^{\tau-1}$ on $[1/2,1]$, hence is bounded, say by $M$. Lemma {prf:ref}`lem-exponential-logarithm`(1) and (3) give $\int_{\varepsilon}^{1/2}x^{\sigma-1}\,dx=\bigl((1/2)^{\sigma}-\varepsilon^{\sigma}\bigr)/\sigma$, which stays bounded as $\varepsilon\downarrow 0$. The comparison of Lemma {prf:ref}`lem-exponential-logarithm`(4) yields absolute convergence on $(0,1/2]$.
-
-On $[1/2,1)$ the factor $x^{\sigma-1}$ is bounded, say by $M'$. The substitution $w=1-x$ gives $\int_{1/2}^{1-\varepsilon}(1-x)^{\tau-1}\,dx=\int_{\varepsilon}^{1/2}w^{\tau-1}\,dw$, which stays bounded as $\varepsilon\downarrow 0$. Absolute convergence on $[1/2,1)$ follows, and the two pieces give the improper integral on $(0,1)$.
+Let $\sigma=\operatorname{Re}u$ and $\tau=\operatorname{Re}v$. The function is continuous, and its absolute value is $x^{\sigma-1}(1-x)^{\tau-1}$ by {prf:ref}`lem-exponential-logarithm` (1). On $(0,\frac12]$ the second factor is bounded, and $x^{\sigma-1}$ is integrable, because it is the derivative of $\frac1\sigma x^\sigma$ and $x^\sigma\to0$ as $x\to0$. The substitution of $1-x$ for $x$ exchanges $u$ and $v$, so the function is also integrable on $[\frac12,1)$.
 :::
 
-:::{prf:definition} The beta integral
+:::{prf:definition} The beta function
 :label: def-beta-integral
 
-Let $u,v\in\mathbb{C}$ satisfy $\operatorname{Re}u>0$ and $\operatorname{Re}v>0$. The *beta function* at the pair $(u,v)$ is
-
+Let $u,v\in\mathbb{C}$ with $\operatorname{Re}u>0$ and $\operatorname{Re}v>0$. The *beta function* has at $(u,v)$ the value
 $$
-B(u,v)=\int_0^{1}x^{u-1}(1-x)^{v-1}\,dx,
+B(u,v)=\int_0^1x^{u-1}(1-x)^{v-1}\,dx.
 $$
-
-the improper Riemann integral of Proposition {prf:ref}`prop-beta-integral-converges`, of $x\mapsto x^{u-1}(1-x)^{v-1}$ on $(0,1)$. 
 :::
 
-:::{prf:theorem} The beta function by gamma values
+The substitution of $1-x$ for $x$ shows that $B(u,v)=B(v,u)$.
+
+:::{prf:theorem} Beta and gamma functions
 :label: thm-beta-gamma
 
-Let $s,t\in\mathbb{C}$ satisfy $\operatorname{Re}s>0$ and $\operatorname{Re}t>0$. Then $\Gamma(s)\Gamma(t)=\Gamma(s+t)\,B(s,t)$. 
+Let $s,t\in\mathbb{C}$ with $\operatorname{Re}s>0$ and $\operatorname{Re}t>0$. Then $\Gamma(s)\Gamma(t)=\Gamma(s+t)B(s,t)$, and $\Gamma(s+t)\neq0$, so
+$$
+B(s,t)=\frac{\Gamma(s)\Gamma(t)}{\Gamma(s+t)}.
+$$
 :::
 
 :::{prf:proof}
-Write $\sigma=\operatorname{Re}s$, $\tau=\operatorname{Re}t$, and $\rho=\sigma+\tau=\operatorname{Re}(s+t)>0$. For $b\in\mathbb{C}$ with $\operatorname{Re}b>0$ and for $x>0$, write $f_b(x)=e^{-x}x^{b-1}$. Thus $\Gamma(b)=\int_0^{\infty}f_b$ by Definition {prf:ref}`def-gamma-integral`.
-
-Let $F$ be continuous and complex-valued on a compact rectangle $[a,b]\times[c,d]$. The two iterated integrals $\int_c^d\int_a^b F(x,u)\,dx\,du$ and $\int_a^b\int_c^d F(x,u)\,du\,dx$ exist: for each fixed outer variable the inner integrand is continuous, and the inner integral depends continuously on the outer variable by uniform continuity of $F$. They are equal. Indeed, uniform continuity supplies, for every $\eta>0$, a grid of subrectangles on each of which the oscillation of $F$ is less than $\eta$. The function that takes the value of $F$ at the lower-left corner of each subrectangle is a finite sum of products $\varphi(x)\psi(u)$, and for each such product the two iterated integrals both equal $\bigl(\int_a^b\varphi\bigr)\bigl(\int_c^d\psi\bigr)$. Each iterated integral of $F$ differs from the corresponding iterated integral of this grid function by at most $(b-a)(d-c)\eta$. Therefore the two iterated integrals of $F$ differ by at most $2(b-a)(d-c)\eta$. Since $\eta$ is arbitrary, they agree.
-
-For $u>0$ the substitution $w=(1+u)x$ of Lemma {prf:ref}`lem-exponential-logarithm`(3), first on a compact subinterval of $(0,\infty)$ and then by the improper limit, gives
+We write the product $\Gamma(s)\Gamma(t)$ as an iterated integral, substitute $z-x$ for the second variable, and exchange the integrals:
 
 $$
-\int_0^{\infty}e^{-(1+u)x}x^{s+t-1}\,dx=(1+u)^{-(s+t)}\Gamma(s+t),
+\begin{aligned}
+\Gamma(s)\Gamma(t)&=\int_0^\infty\int_0^\infty e^{-x-y}x^{s-1}y^{t-1}\,dy\,dx=\int_0^\infty\int_x^\infty e^{-z}x^{s-1}(z-x)^{t-1}\,dz\,dx\\
+&=\int_0^\infty e^{-z}\int_0^zx^{s-1}(z-x)^{t-1}\,dx\,dz.
+\end{aligned}
 $$
-
-because $x=w/(1+u)$ contributes the factor $(1+u)^{-(s+t)}$. The same identity with the positive exponents $\sigma$ and $\tau$ gives $\int_0^{\infty}e^{-(1+u)x}x^{\rho-1}\,dx=(1+u)^{-\rho}\Gamma(\rho)$.
-
-Let $0<\varepsilon<R$ and $0<\alpha<\beta$. The integrand $(x,u)\mapsto u^{s-1}e^{-(1+u)x}x^{s+t-1}$ is continuous on $[\varepsilon,R]\times[\alpha,\beta]$. The equality of iterated integrals yields
-
+Fubini's theorem allows the exchange. Indeed, the absolute value of the integrand arises when $s$ and $t$ are replaced by $\operatorname{Re}s$ and $\operatorname{Re}t$ ({prf:ref}`lem-exponential-logarithm` (1)), and the first two integrals are then equal to $\Gamma(\operatorname{Re}s)\Gamma(\operatorname{Re}t)$, which is finite. In the inner integral on the right-hand side we substitute $x=zw$. It becomes
 $$
-\int_{\alpha}^{\beta}u^{s-1}\Biggl(\int_{\varepsilon}^{R}e^{-(1+u)x}x^{s+t-1}\,dx\Biggr)du=\int_{\varepsilon}^{R}e^{-x}x^{s+t-1}\Biggl(\int_{\alpha}^{\beta}e^{-ux}u^{s-1}\,du\Biggr)dx.
+\int_0^zx^{s-1}(z-x)^{t-1}\,dx=z^{s+t-1}\int_0^1w^{s-1}(1-w)^{t-1}\,dw=z^{s+t-1}B(s,t).
 $$
-
-The substitution $w=ux$ gives $\int_{\alpha}^{\beta}e^{-ux}u^{s-1}\,du=x^{-s}\int_{\alpha x}^{\beta x}e^{-w}w^{s-1}\,dw$. As $\alpha\downarrow 0$ and $\beta\to\infty$, the integral on the right tends to $x^{-s}\Gamma(s)$. The convergence is uniform for $x\in[\varepsilon,R]$: the missing tails satisfy
-
-$$
-\Bigl|\int_0^{\alpha x}e^{-w}w^{s-1}\,dw\Bigr|\leq\int_0^{\alpha R}w^{\sigma-1}\,dw=\frac{(\alpha R)^{\sigma}}{\sigma},
-$$
-
-and $\int_{\beta x}^{\infty}e^{-w}w^{\sigma-1}\,dw\leq\int_{\beta\varepsilon}^{\infty}e^{-w}w^{\sigma-1}\,dw$, which tends to $0$ as $\beta\to\infty$ by Proposition {prf:ref}`prop-gamma-integral-converges`, while $x^{-\sigma}$ is bounded on $[\varepsilon,R]$. Passing to the limit in the proper integral over $[\varepsilon,R]$ gives
-
-$$
-\int_0^{\infty}u^{s-1}\Biggl(\int_{\varepsilon}^{R}e^{-(1+u)x}x^{s+t-1}\,dx\Biggr)du=\Gamma(s)\int_{\varepsilon}^{R}e^{-x}x^{t-1}\,dx.
-$$
-
-The improper integral in $u$ on the left converges absolutely for these fixed $\varepsilon$ and $R$: one has $e^{-(1+u)x}\leq e^{-\varepsilon u}e^{-x}$ for $x\geq\varepsilon$, so the inner integral is at most $e^{-\varepsilon u}$ times $\int_{\varepsilon}^{R}e^{-x}x^{\rho-1}\,dx$, and $u^{\sigma-1}e^{-\varepsilon u}$ is integrable on $(0,\infty)$ by the comparison of Lemma {prf:ref}`lem-exponential-logarithm`(4) on $(0,1]$ and on $[1,\infty)$.
-
-Now let $\varepsilon\downarrow 0$ and $R\to\infty$. The right-hand side tends to $\Gamma(s)\Gamma(t)$. For the left-hand side, the inner integral tends to $(1+u)^{-(s+t)}\Gamma(s+t)$ for each $u>0$, and
-
-$$
-\Bigl|\int_{\varepsilon}^{R}e^{-(1+u)x}x^{s+t-1}\,dx\Bigr|\leq(1+u)^{-\rho}\Gamma(\rho).
-$$
-
-The comparison function $u^{\sigma-1}(1+u)^{-\rho}$ is integrable on $(0,\infty)$: near $0$ it is bounded by a multiple of $u^{\sigma-1}$, and on $[1,\infty)$ it is bounded by $u^{\sigma-1-\rho}=u^{-\tau-1}$. Split the difference of the $u$-integrals into $u\in(0,A]$ and $u>A$. The integral over $u>A$ of the comparison function is arbitrarily small with $A$, uniformly in $\varepsilon$ and $R$. On $(0,A]$, the inner tails $\int_0^{\varepsilon}e^{-x}x^{\rho-1}\,dx$ and $\int_R^{\infty}e^{-x}x^{\rho-1}\,dx$ are independent of $u$, because $e^{-(1+u)x}\leq e^{-x}$, and both tend to $0$. Thus
-
-$$
-\Gamma(s)\Gamma(t)=\Gamma(s+t)\int_0^{\infty}\frac{u^{s-1}}{(1+u)^{s+t}}\,du.
-$$
-
-It remains to identify the integral. For $0<\alpha<\beta<1$ the substitution $u=v/(1-v)$ is continuously differentiable on $[\alpha,\beta]$, with $1+u=1/(1-v)$ and $du=dv/(1-v)^{2}$. It gives
-
-$$
-\int_{u(\alpha)}^{u(\beta)}\frac{u^{s-1}}{(1+u)^{s+t}}\,du=\int_{\alpha}^{\beta}v^{s-1}(1-v)^{t-1}\,dv,
-$$
-
-because the powers of $1-v$ are $(1-v)^{1-s}$ from $u^{s-1}$, $(1-v)^{s+t}$ from $(1+u)^{-(s+t)}$, and $(1-v)^{-2}$ from $du$, and $1-s+s+t-2=t-1$. As $\alpha\downarrow 0$ and $\beta\uparrow 1$, the right-hand side tends to $B(s,t)$ by Proposition {prf:ref}`prop-beta-integral-converges` and Definition {prf:ref}`def-beta-integral`, and the left-hand side tends to the improper integral just obtained. Therefore $\Gamma(s)\Gamma(t)=\Gamma(s+t)\,B(s,t)$.
+So $\Gamma(s)\Gamma(t)=B(s,t)\int_0^\infty e^{-z}z^{s+t-1}\,dz=B(s,t)\Gamma(s+t)$. The gamma function has no zeros by {prf:ref}`thm-gamma-reflection`, so $\Gamma(s+t)\neq0$.
 :::
 
-:::{prf:proposition} Beta values at positive integers
+:::{prf:proposition} Values at the positive integers
 :label: prop-beta-positive-integer
 
-Let $u\in\mathbb{C}$ satisfy $\operatorname{Re}u>0$, and let $n\geq 0$ be an integer. Then
-
+Let $u\in\mathbb{C}$ with $\operatorname{Re}u>0$, and let $n\in\mathbb{N}$. Then
 $$
-B(u,n+1)=\frac{n!}{\prod_{j=0}^{n}(u+j)},
+B(u,n+1)=\frac{n!}{u(u+1)\cdots(u+n)}.
 $$
-
-where $0!=1$ and the denominator is not zero, because $\operatorname{Re}(u+j)>0$. 
 :::
 
 :::{prf:proof}
-For $\operatorname{Re}u>0$, the derivative of $x^{u}$ is $u x^{u-1}$. Integrating from $\varepsilon$ to $1-\varepsilon$ and using $(1-\varepsilon)^{u}\to 1$ and $\varepsilon^{u}\to 0$ gives $B(u,1)=\int_0^{1}x^{u-1}\,dx=1/u$, which is the case $n=0$.
-
-Let $\operatorname{Re}u>0$ and $\operatorname{Re}v>0$, and set $F(x)=x^{u}(1-x)^{v}$ for $x\in(0,1)$. The product rule and the chain rule give
-
+We use induction on $n$, for all $u$ at the same time. Since $\frac1ux^u$ has the derivative $x^{u-1}$ and tends to $0$ as $x\to0$ ({prf:ref}`lem-exponential-logarithm`), we have $B(u,1)=\frac1u$. Now let $n\geq1$. The function $x^u(1-x)^n$ tends to $0$ as $x\to0$ and as $x\to1$, and its derivative is $ux^{u-1}(1-x)^n-nx^u(1-x)^{n-1}$. So the integral of the derivative over $(0,1)$ is $0$, which means $uB(u,n+1)=nB(u+1,n)$. By the induction hypothesis
 $$
-F'(x)=u x^{u-1}(1-x)^{v}-v x^{u}(1-x)^{v-1}.
+B(u,n+1)=\frac nu\cdot\frac{(n-1)!}{(u+1)(u+2)\cdots(u+n)}=\frac{n!}{u(u+1)\cdots(u+n)}.
 $$
-
-Integrate from $\varepsilon$ to $1-\varepsilon$. The boundary terms are $F(1-\varepsilon)-F(\varepsilon)$. Their absolute values are $(1-\varepsilon)^{\operatorname{Re}u}\varepsilon^{\operatorname{Re}v}$ and $\varepsilon^{\operatorname{Re}u}(1-\varepsilon)^{\operatorname{Re}v}$, both of which tend to $0$ as $\varepsilon\downarrow 0$. The two integrals that remain are beta integrals, absolutely convergent because $\operatorname{Re}(v+1)>0$ and $\operatorname{Re}(u+1)>0$. Therefore $u B(u,v+1)=v B(u+1,v)$.
-
-The identity is proved for every $u$ of positive real part by induction on $n$. The case $n=0$ is the evaluation $B(u,1)=1/u$. Assume the identity for $n$ and for every complex number of positive real part. The recurrence with this $u$ and with $v=n+1$ gives
-
-$$
-u B(u,n+2)=(n+1)B(u+1,n+1)=(n+1)\frac{n!}{\prod_{j=0}^{n}(u+1+j)},
-$$
-
-where the second equality is the inductive hypothesis at $u+1$. Since $u\neq 0$, dividing by $u$ produces $B(u,n+2)=(n+1)!/\prod_{j=0}^{n+1}(u+j)$.
 :::
 
 % history
 
-The beta integral is stated only for positive real parts. No source for these statements was opened
-for this page, so the page does not attribute them.
+Euler starts from the values of {prf:ref}`prop-beta-positive-integer` in the paper that contains the integral for the factorial (Section 1.2.1.1 of {cite}`Aycock2019`). The formula of {prf:ref}`thm-beta-gamma` is stated in Euler's paper of 1772 with the reflection formula, and proved there for positive integers. The first rigorous proofs are those of Jacobi, of 1834, and of Dirichlet, of 1839, and both use double integrals (Section 1.5.3.5 of {cite}`Aycock2019`). Aycock reproduces the three arguments (Section 1.9.2 of {cite}`Aycock2019`). Rudin gives a proof by the theorem of Bohr and Mollerup (Theorem 8.20 of {cite}`Rudin1976`). The page follows Jacobi's proof, but changes the two variables one after the other.
 
 % formalisation-note
 
-The formalisation note is written in a later pass.
+The statements are formalised in Mathlib, in the file `Beta.lean` (David Loeffler) of the folder `Analysis/SpecialFunctions/Gamma`.

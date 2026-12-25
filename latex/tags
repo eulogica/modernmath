@@ -9699,3 +9699,6 @@ T00D prop:beta-integral-converges
 T00E def:beta-integral
 T00F thm:beta-gamma
 T00G prop:beta-positive-integer
+T00H prop:sine-product
+U00P prop:summable-series
+W00M def:ordered-vector-space
