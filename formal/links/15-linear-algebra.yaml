@@ -1,0 +1,141 @@
+# Formalisations of statements of the area Linear and multilinear algebra; matrix theory (15-XX)
+# (see formal/README.md).
+
+# 01-bases-and-dimension
+
+def:vector-space-basis:
+  - decl: [LinearIndependent, LinearIndepOn, Submodule.span, Module.Basis]
+    match: definition
+    note: >-
+      Linear independence and bases are defined for families of vectors in modules
+      over a semiring. A Basis is given by its coordinates, a linear isomorphism onto
+      the finitely supported functions. The subsets of the page are the families of
+      their elements.
+    checked: 2026-12-24
+
+lem:adding-a-vector:
+  - decl: LinearIndepOn.id_insert
+    match: same
+    note: >-
+      For vector spaces over a division ring.
+    checked: 2026-12-24
+
+prop:basis-characterisations:
+  - decl: Module.Basis.maximal
+    match: partial
+    note: >-
+      A basis is maximal among the linearly independent families, which is the
+      implication from (1) to (3). The equivalence of (1) and (2) is the definition of
+      a basis in Mathlib.
+    checked: 2026-12-24
+
+thm:existence-of-bases:
+  - decl: [Module.Basis.extendLe, Module.Basis.subset_extendLe,
+      Module.Basis.extendLe_subset, Module.Basis.ofVectorSpace]
+    match: same
+    note: >-
+      The basis between an independent and a spanning set, with the two inclusions,
+      and a basis of the whole space, for vector spaces over a division ring.
+    checked: 2026-12-24
+
+prop:linear-maps-on-a-basis:
+  - decl: [Module.Basis.constr, Module.Basis.constr_basis, Module.Basis.ext,
+      Module.Basis.constr_range]
+    match: partial
+    note: >-
+      The linear map with given values on a basis, its uniqueness, and its image,
+      which gives the criterion for surjectivity. The criterion for injectivity is not
+      one of these declarations.
+    checked: 2026-12-24
+
+cor:linear-complements:
+  - decl: [Submodule.exists_isCompl, LinearMap.exists_leftInverse_of_injective,
+      LinearMap.exists_rightInverse_of_surjective]
+    match: same
+    note: >-
+      The last declaration holds for a linear map onto any projective module.
+    checked: 2026-12-24
+
+lem:steinitz-exchange:
+  - decl: [exists_of_linearIndepOn_of_finite_span, linearIndependent_le_span]
+    match: partial
+    note: >-
+      The first declaration gives, for an independent set s in the span of a finite
+      set t, a finite set with as many elements as t that contains s and is contained
+      in s ∪ t; it does not state that this set has the same span. The second is the
+      inequality, for families in modules over a ring with the strong rank condition.
+    checked: 2026-12-24
+
+thm:invariance-of-dimension:
+  - decl: mk_eq_mk_of_basis
+    match: general
+    note: >-
+      For modules over any ring with the invariant basis number property, which
+      division rings have.
+    checked: 2026-12-24
+
+def:dimension:
+  - decl: [Module.rank, Module.finrank]
+    match: definition
+    note: >-
+      Module.rank is the supremum of the cardinalities of the linearly independent
+      sets, which for a vector space is the dimension. Module.finrank is the natural
+      number equal to the dimension if this is finite, and 0 otherwise.
+    checked: 2026-12-24
+
+ex:vector-space-examples:
+  - decl: [rank_finsupp_self, Module.finrank_fin_fun]
+    match: partial
+    note: >-
+      The dimensions of K^(X) and of K^n. The basis of the space of polynomials is not
+      one of these declarations.
+    checked: 2026-12-24
+
+thm:classification-by-dimension:
+  - decl: Module.nonempty_linearEquiv_iff_rank_eq
+    match: general
+    note: >-
+      For free modules over any ring with the strong rank condition.
+    checked: 2026-12-24
+
+prop:dimension-of-subspaces:
+  - decl: [LinearIndependent.cardinal_le_rank', basisOfLinearIndependentOfCardEqFinrank,
+      basisOfTopLeSpanOfCardEqFinrank, Submodule.rank_le,
+      Submodule.eq_top_of_finrank_eq]
+    match: partial
+    note: >-
+      The first declaration is the inequality for independent sets in (1). The next
+      two are (2), and the last two are (3). The inequality for spanning sets is not
+      one of these declarations.
+    checked: 2026-12-24
+
+thm:rank-nullity:
+  - decl: LinearMap.rank_range_add_rank_ker
+    match: general
+    note: >-
+      For modules over any ring with the property HasRankNullity, which division rings
+      have. The two spaces are in the same universe.
+    checked: 2026-12-24
+
+cor:dimension-formulas:
+  - decl: [Submodule.rank_quotient_add_rank, Submodule.rank_sup_add_rank_inf_eq]
+    match: general
+    note: >-
+      For modules over any ring with the property HasRankNullity, which division rings
+      have.
+    checked: 2026-12-24
+
+cor:injective-surjective:
+  - decl: LinearMap.injective_iff_surjective_of_finrank_eq_finrank
+    match: same
+    note: >-
+      For vector spaces over a division ring.
+    checked: 2026-12-24
+
+ex:reals-over-the-rationals:
+  - decl: Real.rank_rat_real
+    match: partial
+    note: >-
+      The dimension of ℝ over ℚ is the cardinality of the continuum. The discontinuous
+      additive functions are not covered.
+    checked: 2026-12-24
