@@ -140,9 +140,9 @@ L(f,s)=s\int_1^\infty A(x)\,x^{-s-1}\,dx,\qquad|L(f,s)|\leq\frac{C|s|}{\operator
 \begin{proof}
 \uses{thm:weierstrass-convergence, prop:holomorphic-rules}
 Let $X\geq1$ be an integer. For $n\leq X$ we have $n^{-s}=X^{-s}+s\int_n^Xx^{-s-1}\,dx$. We multiply by $f(n)$ and sum over $n\leq X$. This gives
-\begin{equation}\label{eq:partial-summation}
+\[
 \sum_{n=1}^Xf(n)n^{-s}=A(X)X^{-s}+s\int_1^XA(x)\,x^{-s-1}\,dx.
-\end{equation}
+\]
 Let $\delta>0$ and $\operatorname{Re}s\geq r+\delta$. Then $|A(X)X^{-s}|\leq CX^{-\delta}$, and
 \[
 \int_X^\infty|A(x)x^{-s-1}|\,dx\leq C\int_X^\infty x^{-\delta-1}\,dx=\frac C\delta X^{-\delta}.

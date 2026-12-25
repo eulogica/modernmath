@@ -36,7 +36,7 @@ integers $m\geq1$.
 
 \begin{proof}
 \uses{prop:multiplicative-functions, prop:valuation-rules}
-The function $r=\chi*\iota_0$ is multiplicative by Proposition~\ref{prop:multiplicative-functions}(2). So it suffices to consider powers of prime
+The function $r$ is the Dirichlet convolution of $\chi$ and the constant function $1$. So it is multiplicative by Proposition~\ref{prop:multiplicative-functions}(2). So it suffices to consider powers of prime
 numbers. We have $r(p^k)=1+\chi(p)+\chi(p)^2+\dots+\chi(p)^k$. This is $k+1$ if $\chi(p)=1$, it is $1$ if $\chi(p)=0$, and it is $1$ or $0$ if
 $\chi(p)=-1$ and $k$ is even or odd. In all cases it is nonnegative, and it is at least $1$ if $k$ is even. The exponents in the
 factorisation of $m^2$ are even.
@@ -94,7 +94,7 @@ with a constant $C$, and the left-hand side tends to $0$. This contradicts Lemma
 
 \begin{theorem}[No zeros on the line $\operatorname{Re}s=1$]\label{thm:l-function-line-one}
 \uses{def:dirichlet-l-function, thm:dirichlet-l-function-continuation}
-\origin{\cite[Chapter~13, pp.~84--85]{Davenport1980} for $\zeta$}
+\origin{\cite[Chapter~13, pp.~84--85, and Chapter~14, p.~93]{Davenport1980} for $\zeta$ and for $\chi\neq\chi_0$, with larger regions without zeros}
 We have $L(s,\chi)\neq0$ for all $s$ with $\operatorname{Re}s\geq1$, where $s\neq1$ if $\chi=\chi_0$. In particular $\zeta(1+it)\neq0$ for all
 real numbers $t\neq0$.
 \end{theorem}
@@ -274,7 +274,7 @@ of de la Vallée Poussin uses a Dirichlet series with nonnegative coefficients. 
 prime numbers in a residue class \cite[Chapter~VI, Sections~3.4 and~4]{Serre1973}.
 
 Hadamard and de la Vallée Poussin proved independently in 1896 that $\zeta$ has no zeros on the line $\operatorname{Re}s=1$. This was a vital step in
-their proofs of the prime number theorem. The inequality $3+4\cos\beta+\cos2\beta\geq0$ in the proof was introduced by Mertens in 1898
+their proofs of the prime number theorem. The form of the proof with the inequality $3+4\cos\beta+\cos2\beta\geq0$ is due to Mertens, in 1898
 \cite[Chapter~13, p.~84]{Davenport1980}.
 
 % formalisation-note
