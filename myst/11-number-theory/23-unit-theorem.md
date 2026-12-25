@@ -226,11 +226,14 @@ note. A determinant of logarithms then shows that $h-1$ of the solutions are ind
 
 In his eleventh supplement to the fourth edition of Dirichlet's lectures on number theory, which
 appeared in 1894, Dedekind proves the theorem for all number fields (Supplement XI, Section 183,
-pp. 590–603 of {cite}`Dirichlet1894`). There he uses the name regulator (Supplement XI, Section
-183, p. 597 of {cite}`Dirichlet1894`), and he shows that the regulator of a system of independent
-units, divided by the number of the classes of units modulo the group that the system generates,
-does not depend on the system (Supplement XI, Section 183, p. 602 of {cite}`Dirichlet1894`). This
-is the formula of {prf:ref}`prop-regulator-index`.
+pp. 590–603 of {cite}`Dirichlet1894`). By his notice of 1871 the second edition already contains
+the theory of units in a somewhat generalised form (p. 407 of the reprint of
+{cite}`Dedekind1871`). This edition was not consulted for this page. In the fourth edition he uses
+the name regulator (Supplement XI, Section 183, p. 597 of {cite}`Dirichlet1894`), and he states,
+with a hint at the proof, that the regulator of a system of $r_1+r_2-1$ independent units, divided
+by the number of the classes of units modulo the group that the system generates, does not depend
+on the system (Supplement XI, Section 183, p. 602 of {cite}`Dirichlet1894`). The formula of
+{prf:ref}`prop-regulator-index` follows from this.
 
 In the *Geometrie der Zahlen* of 1896 Minkowski proves the theorem for every order of a number
 field, with his theorem on convex bodies (Section 44, pp. 137–147 of {cite}`Minkowski1896`). He
@@ -245,11 +248,14 @@ bounded set by the elements of the unit lattice cover $H$ (Chapter I, Theorem 7.
 {cite}`Neukirch1999`). He notes that $x^2-dy^2=\pm4$ is called Pell's equation (Chapter I, Section
 7, Exercise 1, p. 43 of {cite}`Neukirch1999`).
 
-{prf:ref}`cor-pell-equation` is older than the unit theorem. Dirichlet recalls it as the known
-case of degree $2$ (p. 642 of the reprint of {cite}`Dirichlet1846`), and Minkowski writes that
-Lagrange's method for Pell's equation gives the units of the real quadratic fields (Section 44,
-pp. 146–147 of {cite}`Minkowski1896`). The solutions of $x^2-my^2=1$ for $m=a^2-1$ are also in
-{prf:ref}`thm-pell-solutions`, where they serve for the construction of Diophantine sets.
+{prf:ref}`cor-pell-equation` is older than the unit theorem. Dedekind writes that Lagrange was the
+first to prove that the equation $t^2-Du^2=4$, where $D$ is the discriminant of a real quadratic
+field, has solutions with $u\neq0$ (Supplement XI, Section 183, p. 590 of {cite}`Dirichlet1894`).
+Dirichlet recalls the description of all solutions as the known case of degree $2$ (p. 642 of the
+reprint of {cite}`Dirichlet1846`), and Minkowski writes that Lagrange's method for Pell's equation
+gives the units of the real quadratic fields (Section 44, pp. 146–147 of {cite}`Minkowski1896`).
+The solutions of $x^2-my^2=1$ for $m=a^2-1$ are also in {prf:ref}`thm-pell-solutions`, where they
+serve for the construction of Diophantine sets.
 
 % formalisation-note
 

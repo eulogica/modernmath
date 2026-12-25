@@ -180,7 +180,8 @@ der Zahlen* Minkowski states that the sign of the discriminant is $(-1)^{r_2}$ (
 of {cite}`Minkowski1896`).
 
 Kronecker proved in 1857 that the roots of a monic polynomial with integral coefficients are roots
-of unity if all of them have the absolute value $1$. As in the proof on this page, he uses that
+of unity if none of them is real and all of them have the absolute value $1$. (The only real
+numbers with this absolute value are $1$ and $-1$.) As in the proof on this page, he uses that
 there are only finitely many such polynomials of a given degree, so that the powers of the roots
 with two different exponents belong to the same polynomial (Theorem I, pp. 173–174 of
 {cite}`Kronecker1857`). Minkowski also proves the theorem. His proof uses congruences modulo $2$,

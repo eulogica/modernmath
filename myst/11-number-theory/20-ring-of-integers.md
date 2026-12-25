@@ -207,7 +207,7 @@ a number field have a basis over the integers, and that the discriminant of such
 smallest one in absolute value. He calls it the discriminant or the fundamental number
 (“Grundzahl”) of the field, and he adds that the discriminant of any $n$ algebraic integers of the
 field is the product of this number and a square (p. 402 of the reprint of {cite}`Dedekind1871`).
-The proofs are in his eleventh supplement to the fourth edition of the lectures (Supplement XI,
+Proofs are in his eleventh supplement to the fourth edition of the lectures (Supplement XI,
 Section 175, pp. 537–538 of {cite}`Dirichlet1894`). The second edition was not consulted for this
 page.
 
@@ -215,7 +215,7 @@ The notice of 1871 also contains the field of {prf:ref}`ex-rings-of-integers`(3)
 algebraic integers whose product is $4$ and with the discriminant $-503$. Dedekind had looked for
 an algebraic integer $\omega$ in every number field for which the index of $\mathbb{Z}[\omega]$ is
 not divisible by a given prime number. In this field the index is even for every $\omega$ that
-generates it, and $2$ is the product of three different prime ideals (pp. 405–406 of the reprint
+generates it, and $2$ is the product of three different prime ideals (pp. 404–406 of the reprint
 of {cite}`Dedekind1871`).
 
 In the *Geometrie der Zahlen* of 1896 Minkowski gives another proof that a number field has an

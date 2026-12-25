@@ -237,32 +237,37 @@ In a notice of 1871 on the second edition of Dirichlet's lectures on number theo
 had added his theory of ideals, Dedekind defines the norm of an ideal as the number of the residue
 classes and writes that it is multiplicative (p. 403 of the reprint of {cite}`Dedekind1871`), and
 that the ideals of a number field form finitely many classes (p. 406 of the reprint of
-{cite}`Dedekind1871`). The proofs are in his eleventh supplement to the fourth edition of the
-lectures (Supplement XI, Section 180, p. 564, and Section 181, p. 575 of {cite}`Dirichlet1894`).
-His proof of the finiteness does not use volumes. It finds an element of small norm in an ideal by
-comparing the number of the residue classes with the number of the linear combinations of an
-integral basis with small coefficients. Marcus gives a proof of this kind too (Chapter 5, Theorem
-35, pp. 91–92 of {cite}`Marcus2018`). For the bound Dedekind refers in a footnote to Minkowski.
-This page does not trace the bound of {prf:ref}`thm-minkowski-bound` for the ideals in a class to
-its first proof.
+{cite}`Dedekind1871`). Proofs are in his eleventh supplement to the fourth edition of the lectures
+(Supplement XI, Section 180, p. 564, and Section 181, p. 575 of {cite}`Dirichlet1894`). His proof
+of the finiteness does not use volumes. It finds an element of small norm in an ideal by comparing
+the number of the residue classes with the number of the linear combinations of an integral basis
+with small coefficients. Marcus gives a proof of this kind too (Chapter 5, Theorem 35, pp. 91–92
+of {cite}`Marcus2018`). For a bound on the norm of an ideal in every class Dedekind refers in a
+footnote to Minkowski (Supplement XI, Section 181, p. 575 of {cite}`Dirichlet1894`).
 
-In 1891 Minkowski proved, in a letter to Hermite, that the discriminant of a number field of
-degree $n\geq2$ is never $1$ or $-1$. He gave the lower bound in
-{prf:ref}`thm-discriminant-lower-bound`(1), and he concluded that a given number is the
+In 1891 Minkowski proved for number fields of degree $n\geq2$ that every ideal class contains an
+ideal whose norm is less than $\sqrt{|d_K|}$. This gives a new proof that there are only finitely
+many classes, a theorem that he traces back to Kronecker in a footnote (p. 258 of the reprint of
+{cite}`Minkowski1891a`). He concludes that the discriminant of such a field is never $1$ or $-1$,
+and he writes that Kronecker had stated this and that no proof had been published (p. 259 of the
+reprint of {cite}`Minkowski1891a`). In a letter to Hermite of the same year he gave the lower
+bound in {prf:ref}`thm-discriminant-lower-bound`(1), and he concluded that a given number is the
 discriminant of fields of only finitely many degrees (p. 262 of the reprint of
-{cite}`Minkowski1891`). These theorems are also in his *Geometrie der Zahlen* of 1896 (Section 41,
-pp. 130–133, and Section 42, pp. 133–135 of {cite}`Minkowski1896`).
+{cite}`Minkowski1891`). This page does not trace the constant $M_K$ in
+{prf:ref}`thm-minkowski-bound` to its first proof. The theorems on the discriminant are also in
+his *Geometrie der Zahlen* of 1896 (Section 41, pp. 130–133, and Section 42, pp. 133–135 of
+{cite}`Minkowski1896`).
 
 Neukirch calls {prf:ref}`thm-finitely-many-fields` Hermite's theorem (Chapter III, Theorem 2.16,
 p. 206 of {cite}`Neukirch1999`). In 1854 Hermite proved that the roots of all equations with
-integral coefficients, a given degree, and a given discriminant can be reduced to finitely many
-irrational numbers (p. 225 of the reprint of {cite}`Hermite1854`). In 1857 he proved the same for
-equations whose coefficients are Gaussian integers (pp. 415 and 428 of the reprint of
-{cite}`Hermite1857`). These theorems are about the discriminant of an equation and not about the
-discriminant of a field. This page does not trace {prf:ref}`thm-finitely-many-fields` to its first
-proof. Lang gives the name of Hermite to a similar theorem on the number fields of bounded degree
-that are unramified outside a given finite set of prime numbers (Chapter V, Section 4, Corollary,
-p. 122 of {cite}`Lang1994`).
+integral coefficients, a given degree, and a given discriminant can be expressed by rational
+substitutions through finitely many irrational numbers (p. 225 of the reprint of
+{cite}`Hermite1854`). In 1857 he proved the same for equations whose coefficients are Gaussian
+integers (pp. 415 and 428 of the reprint of {cite}`Hermite1857`). These theorems are about the
+discriminant of an equation and not about the discriminant of a field. This page does not trace
+{prf:ref}`thm-finitely-many-fields` to its first proof. Lang gives the name of Hermite to a
+similar theorem on the number fields of bounded degree that are unramified outside a given finite
+set of prime numbers (Chapter V, Section 4, Corollary, p. 122 of {cite}`Lang1994`).
 
 The proof of {prf:ref}`thm-minkowski-bound` is that of the books of Marcus and Lang (Chapter 5,
 Theorem 37, pp. 95–99 of {cite}`Marcus2018`; Chapter V, Sections 3 and 4, pp. 116–119 of

@@ -81,7 +81,7 @@ groups in 2008 {cite:p}`Tao2008`.
 Picard studied the group of the matrices of determinant one over the Gaussian integers in 1884 {cite:p}`Picard1884`. Bianchi determined a fundamental domain of it in 1891 {cite:p}`Bianchi1891`, and treated all imaginary quadratic fields in 1892 {cite:p}`Bianchi1892`.
 
 Dirichlet stated his theorem on units in 1846 (pp. 641–642 of the reprint of {cite}`Dirichlet1846`). In 1891 Minkowski proved that the discriminant
-of a number field of degree at least $2$ is never $1$ or $-1$ (p. 262 of the reprint of {cite}`Minkowski1891`). His *Geometrie der Zahlen* of 1896
+of a number field of degree at least $2$ is never $1$ or $-1$ (p. 259 of the reprint of {cite}`Minkowski1891a`; p. 262 of the reprint of {cite}`Minkowski1891`). His *Geometrie der Zahlen* of 1896
 contains this theorem and a new proof of the unit theorem, both with his theorem on convex bodies
 (Sections 41 and 44, pp. 130–133 and 137–147 of {cite}`Minkowski1896`).
 
