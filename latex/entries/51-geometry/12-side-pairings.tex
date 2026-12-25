@@ -30,7 +30,7 @@ orientation are identified with the elements of $\operatorname{PSL}_2(\mathbb{R}
 
 \begin{definition}[Side pairing]\label{def:side-pairing}
 \uses{def:hyperbolic-convex-polygon, prop:hyperbolic-ideal-points}
-\origin{\cite[Section~IV]{Poincare1882}}
+\origin{\cite[Section~I]{Poincare1881b}; \cite[Section~IV]{Poincare1882}}
 \source{\cite[Section~37.3.3]{Voight2021}; \cite[pp.~49--51]{deRham1971}}
 A \emph{side pairing} of $P$ consists of a permutation $\sigma$ of the indices with $\sigma(\sigma(i))=i$ for all $i$, and of isometries $g_0,\dots,g_{n-1}$ that preserve the orientation, such that for every $i$
 \[
@@ -48,7 +48,7 @@ In particular $g_i\ne1$. If $\sigma(i)=i$, then $g_i^2=1$, so $g_i$ is a rotatio
 
 \begin{definition}[Cycles of vertices]\label{def:vertex-cycles}
 \uses{def:side-pairing}
-\origin{\cite[Section~V]{Poincare1882}}
+\origin{\cite[Section~I]{Poincare1881b}; \cite[Section~V]{Poincare1882}}
 \source{\cite[Section~37.3.10]{Voight2021}}
 Let $(\sigma,g_0,\dots,g_{n-1})$ be a side pairing of $P$. The map $\tau(j)=\sigma(j)+1$ is a permutation of the indices, and $g_jv_j=v_{\tau(j)}$. The \emph{cycles} are the sets $\{v_j,v_{\tau(j)},v_{\tau(\tau(j))},\dots\}$ of vertices. Let $\ell\ge1$ be the smallest number with $\tau^\ell(j)=j$. The \emph{cycle transformation} at $v_j$ and the \emph{angle sum} of the cycle are
 \[
@@ -254,7 +254,7 @@ In the following theorem $1/\infty$ means $0$, and a relator with the exponent $
 
 \begin{theorem}[Triangle groups]\label{thm:triangle-groups}
 \uses{def:hyperbolic-convex-polygon, thm:hyperbolic-reflections, prop:coarea, def:finitely-presented-group, thm:triangles-ideal-vertices}
-\source{see also \cite[Section~VII, Example~I]{Poincare1882}}
+\source{see also \cite{Poincare1881a}; \cite[Section~VII, Example~I]{Poincare1882}}
 Let $p,q,r\in\{2,3,4,\dots\}\cup\{\infty\}$ with
 \[
 \frac1p+\frac1q+\frac1r<1.
@@ -354,7 +354,7 @@ Let $\lambda\ne1$. Then $c_0=g_0$ is hyperbolic. So the condition (ii) of the th
 \history
 
 Poincar\'e stated the theorem in a note of June 1881, with the condition that the sum of the angles of every cycle of vertices in the half-plane is an aliquot part of $2\pi$, that is, $2\pi/m$ with a positive integer $m$ \cite[Section~I]{Poincare1881b}. The memoir of 1882 contains a proof. He says there that he had first given the rule for the formation of the groups, with a proof, in a memoir submitted to the Academy of Sciences in 1880 \cite[Section~XIII]{Poincare1882}. In the memoir of 1882, a polygon whose sides are matched in pairs by real linear fractional substitutions is called a generating polygon \cite[Section~IV]{Poincare1882}. The vertices are arranged in cycles, and the sum of the angles of a cycle in the half-plane is shown to be such a part of $2\pi$ \cite[Section~V]{Poincare1882}. Conversely, every
-polygon with this property generates a Fuchsian group \cite[Section~VI]{Poincare1882}, and the fundamental relations between the generators correspond to the cycles \cite[Section~X]{Poincare1882}. Among the examples are an octagon whose sides are paired as in Example~\ref{ex:surface-groups} \cite[Section~V, Example~IV]{Poincare1882}, and polygons that consist of a triangle and its mirror image \cite[Section~VII]{Poincare1882}. He notes that Schwarz had found the discontinuity of the groups of the last example before, in a paper in volume~75 of Crelle's Journal \cite[Section~XIII]{Poincare1882}.
+polygon with this property generates a Fuchsian group \cite[Section~VI]{Poincare1882}, and the fundamental relations between the generators correspond to the cycles \cite[Section~X]{Poincare1882}. Among the examples are an octagon whose sides are paired as in Example~\ref{ex:surface-groups} \cite[Section~V, Example~IV]{Poincare1882}, and polygons that consist of a triangle and its mirror image \cite[Section~VII]{Poincare1882}. He notes that Schwarz had found the discontinuity of the groups of the last example before, in a paper in volume~75 of Crelle's Journal \cite[Section~XIII]{Poincare1882}. Poincar\'e had described these groups, for three integers that may be infinite, in a note of February 1881 \cite{Poincare1881a}.
 
 The proofs of the theorem were discussed for a long time. In a paper of 1971 de Rham proved it for polygons that may have ideal vertices \cite[pp.~51--60]{deRham1971}. The strip between the lines $\{\operatorname{Re}z=1\}$ and $\{\operatorname{Re}z=2\}$, whose sides are paired by $z\mapsto2z$, shows there that conditions on the angles are not enough
 \cite[pp.~54--56]{deRham1971}. Voight's book describes the history of the proofs. It names a proof of Siegel of 1965 under restrictive conditions and a more general theorem of Maskit of 1971, and it quotes the opinion of Epstein and Petronio that the version of de Rham is particularly careful and easy to read \cite[Theorem~37.6.4 and Remark~37.6.5]{Voight2021}.
