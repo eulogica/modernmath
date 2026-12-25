@@ -80,7 +80,7 @@ $$
 :::{prf:definition} Real powers of a positive integer
 :label: def-real-powers
 
-Let $n\ge1$ be an integer and let $p$ be a real number. The set of rational powers $n^r$ with $r\le p$ is nonempty: if $p\ge0$ it contains $n^0=1$, and if $p<0$ the Archimedean property of $\mathbb{R}$ ({prf:ref}`def-archimedean`) supplies a positive integer $m$ with $-p<m$, so that the rational number $-m$ is at most $p$. The set is bounded above: the same property supplies an integer $m>p$, and then $n^r\le n^m$ whenever $r\le p$, by {prf:ref}`prop-rational-powers`. The *real power* $n^p$ is the supremum of the set. If $p$ is rational, this supremum is the rational power $n^p$, which is the largest element of the set.
+Let $n\ge1$ be an integer and let $p$ be a real number. The set of rational powers $n^r$ with $r\le p$ is nonempty: if $p\ge0$ it contains $n^0=1$, and if $p<0$ the Archimedean property of $\mathbb{R}$ ({prf:ref}`def-archimedean`) supplies a positive integer $m$ with $-p<m$, so that the rational number $-m$ is at most $p$. The set is bounded above: the same property supplies an integer $m>p$, and then $n^r\le n^m$ whenever $r\le p$, by {prf:ref}`prop-rational-powers`. The real line is a linear continuum, so this nonempty set has a supremum in $\mathbb{R}$ ({prf:ref}`ex-complete-linear-orders` and {prf:ref}`def-complete-linear-order`). The *real power* $n^p$ is that supremum. If $p$ is rational, this supremum is the rational power $n^p$, which is the largest element of the set.
 :::
 
 :::{prf:proposition} Rules for real powers
@@ -105,13 +105,13 @@ Let $n\ge1$ be an integer, and let $p$ and $q$ be real numbers.
 
 The roots of $n$ tend to $1$. If $n=1$ they are equal to $1$. If $n\ge2$, then $n^{1/k}>1$. Let $\varepsilon>0$. The inequality $(1+\varepsilon)^k\ge1+k\varepsilon$ was established in the proof of {prf:ref}`thm-geometric-series`. Since $\mathbb{R}$ is Archimedean, $1+k\varepsilon>n$ for large $k$, and therefore $n^{1/k}<1+\varepsilon$.
 
-The reciprocal rule follows. The rational exponents at most $-p$ are the numbers $-s$ with $s$ rational and $s\ge p$, so $n^{-p}$ is the supremum of the numbers $1/n^s$ for such $s$. Part (2) gives $n^s\ge n^p$, hence $1/n^s\le1/n^p$. In the other direction, the rational shift already proved yields $n^{p+1/k}=n^p\,n^{1/k}$, so $1/n^{p+1/k}=1/(n^p\,n^{1/k})$. These numbers occur among the $1/n^s$ and tend to $1/n^p$, because $n^{1/k}$ tends to $1$ and multiplication is continuous on the reals ({prf:ref}`thm-extended-multiplication`). So the supremum equals $1/n^p$.
+The reciprocal rule follows. The rational exponents at most $-p$ are the numbers $-s$ with $s$ rational and $s\ge p$, so $n^{-p}$ is the supremum of the numbers $1/n^s$ for such $s$. Part (2) gives $n^s\ge n^p$, hence $1/n^s\le1/n^p$. In the other direction, the rational shift already proved yields $n^{p+1/k}=n^p\,n^{1/k}$, so $1/n^{p+1/k}=1/(n^p\,n^{1/k})$. Continuity of multiplication on the reals gives $n^p\,n^{1/k}\to n^p$ ({prf:ref}`thm-extended-multiplication`), and the limit is positive. The map $x\mapsto 1/x$ is continuous at every positive real ({prf:ref}`prop-extended-inversion`), so these reciprocals tend to $1/n^p$. Each of them is one of the numbers $1/n^s$, hence is at most $n^{-p}$. If $n^{-p}$ were strictly less than $1/n^p$, the reciprocals could not eventually lie within half that difference of $1/n^p$. Thus $n^{-p}\ge 1/n^p$, and the two bounds give equality.
 
 For the sum of exponents, first let $r\le q$ be rational. Then $p+r\le p+q$, so $n^{p+r}=n^p n^r\le n^{p+q}$ by the weak comparison in (2). The power $n^q$ is the supremum of the rational powers $n^r$ with $r\le q$. For every real $\delta>0$ there is therefore a rational $r\le q$ with $n^q-\delta<n^r$. Multiplying by the positive constant $n^p$ gives $n^p n^q-n^p\delta<n^p n^r=n^{p+r}\le n^{p+q}$. Since $\delta$ is arbitrary, $n^p n^q\le n^{p+q}$.
 
 For the reverse inequality, take a rational $t\le p+q$. Suppose first that $t<p+q$. Density of the rationals supplies a rational $r$ with $t-p<r<q$ ({prf:ref}`prop-rationals-irrationals-dense`). Then $t-r<p$, so $t-r\le p$, and $r\le q$. The rational rule and (2) give $n^t=n^{t-r}n^r\le n^p n^q$. Suppose now that $t=p+q$, so that this sum is itself rational. If $n=1$, then $n^t=1=n^p n^q$. If $n\ge2$, the rational rule gives $n^t=n^{t-1/k}n^{1/k}$ for every integer $k\ge1$. The exponent $t-1/k$ is rational and strictly less than $p+q$, so the case already treated yields $n^{t-1/k}\le n^p n^q$, and therefore $n^t\le n^p n^q\,n^{1/k}$. The roots $n^{1/k}$ tend to $1$. If $n^t>n^p n^q$, the ratio $n^t/(n^p n^q)$ would be a real number strictly greater than $1$, and it would exceed $n^{1/k}$ for every large $k$, which is impossible. Thus $n^t\le n^p n^q$. Every rational power with exponent at most $p+q$ is therefore at most $n^p n^q$, and $n^{p+q}\le n^p n^q$.
 
-The rule $n^{kp}=(n^p)^k$ for an integer $k\ge0$ follows by induction from the addition formula. For the remaining identity, the rational case is {prf:ref}`prop-rational-powers`. For a real exponent,
+The rule $n^{kp}=(n^p)^k$ for an integer $k\ge0$ follows by induction from the addition formula. For the remaining identity, if $k=0$ then $n^k=1$ and $kp=0$, so both sides equal $1$ by (1). Now let $k\ge1$. The rational case is {prf:ref}`prop-rational-powers`. For a real exponent,
 
 $$
 (n^k)^p=\sup\bigl\{(n^k)^r:r\le p,\; r\text{ rational}\bigr\}=\sup\bigl\{n^{kr}:r\le p,\; r\text{ rational}\bigr\},
@@ -132,17 +132,17 @@ Let $p$ be a real number. The family $n\mapsto n^{-p}$, indexed by the positive 
 :::
 
 :::{prf:proof}
-The terms are positive by {prf:ref}`prop-real-powers`. Extend the family to $\mathbb{N}$ by giving it the value $0$ at $0$. Changing or removing the single term at $0$ does not affect summability: the difference is finitely supported ({prf:ref}`prop-finite-family-summable` and {prf:ref}`prop-sum-of-summable`). It is enough to test the extension, still written $n\mapsto n^{-p}$ for $n\ge1$ and $0$ at $0$.
+The terms are positive by {prf:ref}`prop-real-powers`.
 
 Suppose that $p<0$. For every integer $n\ge1$, the exponent $-p$ is positive, so {prf:ref}`prop-real-powers` gives $n^{-p}\ge1^{-p}=1$. The terms do not tend to $0$. The codomain is a commutative topological group, so the family is not summable ({prf:ref}`prop-summable-tendsto-zero`). Also $p>1$ is false.
 
-Suppose that $p\ge0$. On the positive integers the map $n\mapsto n^{-p}$ is decreasing ({prf:ref}`prop-real-powers`), and the extension is nonnegative, so Cauchy's condensation test applies ({prf:ref}`lem-cauchy-condensation`). The condensed term of index $k$ is
+Suppose that $p\ge0$. Let $f$ be the family indexed by $\mathbb{N}$ with $f(0)=0$ and $f(n)=n^{-p}$ for $n\ge1$. Every finite sum of $f$ equals the sum of $n\mapsto n^{-p}$ over the positive indices in that finite set, and every finite sum of the family on the positive integers arises in this way. The two nonnegative families therefore have the same finite sums, so one is summable if and only if the other is ({prf:ref}`lem-nonnegative-families`). On the positive integers the map $n\mapsto n^{-p}$ is decreasing ({prf:ref}`prop-real-powers`), and $f$ is nonnegative, so $f(n)\le f(m)$ whenever $0<m\le n$. Cauchy's condensation test applies to $f$ ({prf:ref}`lem-cauchy-condensation`). The condensed term of index $k$ is
 
 $$
-2^k\cdot(2^k)^{-p}=2^k/(2^k)^p=2^k/2^{kp}=2^{k(1-p)}=(2^{1-p})^k,
+2^k\cdot f(2^k)=2^k\cdot(2^k)^{-p}=2^k/(2^k)^p=2^k/2^{kp}=2^{k(1-p)}=(2^{1-p})^k,
 $$
 
-where the identities are the rules of {prf:ref}`prop-real-powers`. By the same proposition, $0<2^{1-p}<1$ if and only if $p>1$, while $2^{1-p}\ge1$ if $0\le p\le1$. If $p>1$, the condensed family is a convergent geometric series ({prf:ref}`thm-geometric-series`), so the original family is summable. If $0\le p\le1$, the condensed terms are at least $1$ and do not tend to $0$, so neither the condensed family nor the original family is summable.
+where $2^k\ge1$ and the identities are the rules of {prf:ref}`prop-real-powers`. By the same proposition, $0<2^{1-p}<1$ if and only if $p>1$, while $2^{1-p}\ge1$ if $0\le p\le1$. If $p>1$, the condensed family is a convergent geometric series ({prf:ref}`thm-geometric-series`), so $f$ is summable, and therefore so is the family on the positive integers. If $0\le p\le1$, the condensed terms are at least $1$ and do not tend to $0$, so neither the condensed family nor $f$ is summable, and neither is the family on the positive integers.
 :::
 
 :::{prf:corollary} An integer exponent
@@ -164,7 +164,7 @@ The ordered partial sums $\sum_{k=1}^{n}1/k$ are unbounded above. For every real
 :::{prf:proof}
 Let $H_n=\sum_{k=1}^{n}1/k$. This sequence increases. For each integer $m\ge0$ and each $k$ with $2^m+1\le k\le 2^{m+1}$, one has $1/k\ge1/2^{m+1}$, and the block contains $2^m$ such integers, so its sum is at least $1/2$. Starting from $H_1=1$ and adding the $m$ blocks that end at $2,4,\ldots,2^m$ gives $H_{2^m}\ge1+m/2$. The order of $\mathbb{R}$ is Archimedean ({prf:ref}`def-archimedean`), so these lower bounds are not bounded above. For every real $y$ there is therefore an index beyond which $H_n>y$ ({prf:ref}`thm-monotone-convergence`).
 
-Extend the family by the value $0$ at $0$. For each $n\ge1$, the sum $\sum_{i=0}^{n-1}1/(i+1)$ equals $H_n$. These partial sums eventually exceed every real number, so the nonnegative family on $\mathbb{N}$ is not summable ({prf:ref}`lem-nonnegative-families`). Deleting the term at $0$ does not alter that conclusion ({prf:ref}`prop-finite-family-summable`).
+The sums $H_n$ are finite sums of the nonnegative family $k\mapsto 1/k$. They are not bounded above, so the finite sums of this family are not bounded above. The family is therefore not summable ({prf:ref}`lem-nonnegative-families`).
 :::
 
 % history

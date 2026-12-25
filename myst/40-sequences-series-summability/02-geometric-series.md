@@ -116,7 +116,7 @@ $$
 s_{2m}=f(0)-\sum_{j=0}^{m-2}\bigl(f(2j+1)-f(2j+2)\bigr)-f(2m-1)
 $$
 
-when $m\ge1$, with the sum omitted if $m=1$, and every term that is subtracted is nonnegative. An increasing sequence that is bounded above converges to its supremum ({prf:ref}`thm-monotone-convergence`). Let $\ell$ be that limit. The odd partial sums satisfy $s_{2m+1}=s_{2m}+f(2m)$. The extra term tends to $0$, so $s_{2m+1}\to\ell$. For every $\varepsilon>0$ there is $M$ such that both the even and the odd partial sums of index at least $M$ lie within $\varepsilon$ of $\ell$. Thus $s_n\to\ell$.
+when $m\ge1$, with the sum omitted if $m=1$, and every term that is subtracted is nonnegative. The real line is a linear continuum, so the set of even partial sums, being nonempty and bounded above, has a supremum in $\mathbb{R}$ ({prf:ref}`ex-complete-linear-orders` and {prf:ref}`def-complete-linear-order`). The increasing sequence of even partial sums converges to that supremum ({prf:ref}`thm-monotone-convergence`). Let $\ell$ be that limit. The odd partial sums satisfy $s_{2m+1}=s_{2m}+f(2m)$. The extra term tends to $0$, so $s_{2m+1}\to\ell$. For every $\varepsilon>0$ there is $M$ such that both the even and the odd partial sums of index at least $M$ lie within $\varepsilon$ of $\ell$. Thus $s_n\to\ell$.
 :::
 
 :::{prf:proposition} Dirichlet's test
