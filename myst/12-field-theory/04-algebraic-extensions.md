@@ -32,8 +32,8 @@ irreducible polynomial is not constant.
 
 Let $K$ be a field.
 
-1. An *extension* $L/K$ is a field $L$ together with a homomorphism $K\to L$, by which we regard $K$ as a subfield of $L$. A field
-   $E$ with $K\subseteq E\subseteq L$ is called an *intermediate field* of $L/K$.
+1. An *extension* $L/K$ is a field $L$ together with a homomorphism $K\to L$, by which we regard $K$ as a subfield of $L$. A subfield
+   $E$ of $L$ with $K\subseteq E$ is called an *intermediate field* of $L/K$.
 1. The *degree* $[L:K]$ is the dimension of $L$ as a vector space over $K$, that is, the cardinality of a basis. The extension is
    *finite* if its degree is finite.
 1. Let $S\subseteq L$. We write $K[S]$ for the smallest subring of $L$ that contains $K$ and $S$, and $K(S)$ for the smallest intermediate
@@ -167,7 +167,8 @@ In this case $K(S)=K[S]$.
 Let every element of $S$ be algebraic over $K$, and let $U$ be the union of the fields $K(F)$, where $F$ is a finite subset of $S$. Any two of
 these fields are contained in a third one, so $U$ is a field. Hence $U=K(S)$. By {prf:ref}`thm-finite-extensions` each extension $K(F)/K$ is
 finite and therefore algebraic. So $K(S)/K$ is algebraic. We show by induction on $|F|$ that $K(F)=K[F]$. This is clear if $F$ is empty. Let
-$F=F'\cup\{a\}$ with $K(F')=K[F']$. Then $K(F)=K(F')(a)=K(F')[a]=K[F]$ by {prf:ref}`thm-simple-algebraic-extension`(1). So $K(S)=K[S]$. The
+$F=F'\cup\{a\}$ with $K(F')=K[F']$. The element $a$ is algebraic over $K(F')$ by {prf:ref}`prop-minimal-polynomial`(4). Hence $K(F)=K(F')(a)=K(F')[a]=K[F]$ by
+{prf:ref}`thm-simple-algebraic-extension`(1). So $K(S)=K[S]$. The
 other implication is clear.
 :::
 
@@ -246,7 +247,7 @@ $\sigma$ and satisfies $\varphi(a)=b$. The last claim holds because a nonzero po
    is an algebraic extension of $\mathbb{Q}$ that is not finite.
 1. The degree of $\mathbb{Q}(\sqrt2,\sqrt[3]{2})$ over $\mathbb{Q}$ is $6$. Indeed it is divisible by $2$ and by $3$, and it is at most $6$, by
    {prf:ref}`thm-finite-extensions`.
-1. The polynomial $X^3-2$ has only one real root. So the identity is the only homomorphism from $\mathbb{Q}(\sqrt[3]{2})$ to $\mathbb{R}$, by
+1. The polynomial $X^3-2$ has only one real root. So the inclusion is the only homomorphism from $\mathbb{Q}(\sqrt[3]{2})$ to $\mathbb{R}$, by
    {prf:ref}`prop-simple-extension-homomorphisms`.
 1. Let $K(X)$ be the field of rational functions over a field $K$. The element $X$ is transcendental over $K$. The subring $K[X]$ is not a
    field, and the $K$-homomorphism $f(X)\mapsto f(X^2)$ from $K(X)$ to $K(X)$ is not surjective, because $X$ is not in its image. So in

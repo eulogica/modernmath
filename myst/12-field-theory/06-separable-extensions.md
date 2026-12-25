@@ -34,8 +34,8 @@ Let $K$ be a field. A nonzero polynomial $f\in K[X]$ is *separable* if it has no
 divides $f$ in $L[X]$.
 :::
 
-A nonzero constant polynomial is separable, and every divisor of a separable polynomial is separable. Some authors call a polynomial separable if its irreducible factors are separable in the sense of this
-definition.
+A nonzero constant polynomial is separable, and every divisor of a separable polynomial is separable. The word separable is also used in a weaker sense, for all polynomials whose irreducible factors are separable in
+the sense of this definition.
 
 :::{prf:proposition} Properties of separable polynomials
 :label: prop-separable-polynomials

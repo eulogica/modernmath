@@ -191,11 +191,11 @@ exactly those whose values are known. He then studied how this group becomes sma
 quantities are adjoined (pp. 33–50, Propositions I to IV of {cite}`Galois1897`).
 
 Steinitz found that the theorems of Galois theory hold without restriction over the perfect
-fields, and he called it a special feature of the finite fields that some of the proofs must be
-arranged in a different way for them (p. 169 of {cite}`Steinitz1910`). For extensions of the first
-kind, which are now called separable, he defined the Galois group of a finite normal extension. He
-showed that different intermediate fields belong to different subgroups of it, and he concluded
-that there are only finitely many intermediate fields (§ 13, pp. 236–237 of {cite}`Steinitz1910`).
+fields, and he noted that for the finite fields some of the proofs must be arranged in a different
+way (p. 169 of {cite}`Steinitz1910`). For extensions of the first kind, which are now called
+separable, he defined the Galois group of a finite normal extension. He showed that different
+intermediate fields belong to different subgroups of it, and he concluded that there are only
+finitely many intermediate fields (§ 13, pp. 236–237 of {cite}`Steinitz1910`).
 
 According to Lang, the theorem on the fixed field of a finite group of automorphisms is due to
 Artin, and the proof on this page, which uses the theorem of the primitive element, follows Lang

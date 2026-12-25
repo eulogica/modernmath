@@ -17,7 +17,7 @@ This page contains the following statements.
 * {prf:ref}`thm-finite-field-subfields`: the subfields of a finite field, and the homomorphisms between finite fields.
 * {prf:ref}`thm-irreducible-polynomials-finite-fields`: irreducible polynomials over a finite field.
 * {prf:ref}`lem-finite-field-power-sums`: sums of powers.
-* {prf:ref}`thm-chevalley-warning`: the theorem of Chevalley and Warning.
+* {prf:ref}`thm-chevalley-warning`: the Chevalley–Warning theorem, on the number of common zeros of polynomials.
 * {prf:ref}`ex-frobenius-not-closed`: the algebraic closure of a finite field.
 
 Fields are commutative, and the multiplicative group of the nonzero elements of a field $K$ is denoted by $K^*$. For a prime number $p$ we write
@@ -194,7 +194,7 @@ Let $S$ be the sum. For $i=0$ it is $q\cdot1=0$. Let $i\geq1$. If $q-1$ divides 
 {prf:ref}`thm-finite-multiplicative-subgroups` there is a generator $a$ of $K^*$, and $a^i\neq1$. The map $x\mapsto ax$ is a permutation of $K$. So $S=\sum_x(ax)^i=a^iS$, and $S=0$.
 :::
 
-:::{prf:theorem} Theorem of Chevalley and Warning
+:::{prf:theorem} Chevalley–Warning theorem
 :label: thm-chevalley-warning
 
 Let $K$ be a finite field of characteristic $p$, and let $f_1,\dots,f_r\in K[X_1,\dots,X_n]$ be nonzero polynomials with $\deg f_1+\dots+\deg f_r<n$. Then the number of the points $x\in K^n$ with
@@ -261,5 +261,5 @@ and the argument for the number of the zeros is due to Warning (Chapter IV, Exer
 
 Finite fields are treated in Mathlib in the files under `Mathlib/FieldTheory/Finite`. The sums of powers, the number of elements, and the Frobenius automorphism are in
 `Mathlib/FieldTheory/Finite/Basic.lean` by Chris Hughes, Joey van Langen, and Casper Putz. The existence and the uniqueness are in `Mathlib/FieldTheory/Finite/GaloisField.lean` by Aaron Anderson, Alex J.
-Best, Johan Commelin, Eric Rodriguez, and Ruben Van de Velde, and the irreducible polynomials in `Mathlib/FieldTheory/Finite/Extension.lean` by Kenny Lau and Kevin Buzzard. The theorem of Chevalley
-and Warning is in `Mathlib/FieldTheory/ChevalleyWarning.lean` by Johan Commelin.
+Best, Johan Commelin, Eric Rodriguez, and Ruben Van de Velde, and the irreducible polynomials in `Mathlib/FieldTheory/Finite/Extension.lean` by Kenny Lau and Kevin Buzzard. The Chevalley–Warning
+theorem is in `Mathlib/FieldTheory/ChevalleyWarning.lean` by Johan Commelin.
