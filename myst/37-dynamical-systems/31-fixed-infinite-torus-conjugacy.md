@@ -17,6 +17,9 @@ fine samples produce the required lift.
 
 Throughout, $D=[0,1]^{\mathbb N}$ is equipped with the product Lebesgue measure and the metric $d(v,w)=\sum_{n\ge1}2^{-n}|v_n-w_n|$. Its Vietoris hyperspace of non-empty compact subsets, denoted by $\mathcal K(D)$, parametrises all non-empty compact metric spaces up to homeomorphism. For $j\geq1$ let $V_j$ index the grid of points whose first $j$ coordinates belong to $\{0,2^{-j},\ldots,1\}$ and whose remaining coordinates equal $1/2$. Write its nodes as $v_{j,i}$, $i\in V_j$. These grids are nested.
 
+(sec-fixed-torus-symmetries)=
+## Finite samples and symmetries
+
 :::{prf:lemma} Matching finite samples
 :label: lem-fixed-torus-grid-matching
 
@@ -140,6 +143,9 @@ dense $G_\delta$ sets. Projection gives minimality and uniform rigidity of
 $S$, and $M$ is an infinite torus by coordinate reindexing.
 
 :::
+
+(sec-fixed-torus-charts)=
+## Affine charts and probability paths
 
 Apply {prf:ref}`lem-fixed-torus-symmetries` with $P_j=\operatorname{Sym}(V_j)$ and with the auxiliary
 rotation on $V\times\mathbb T$, where $V=\mathbb T^{\mathbb N}$. Choose real lifts of $\alpha$,
@@ -346,6 +352,9 @@ $j$. A single finite initial cube therefore supports all the paths
 at that level, including their isotopies and the fixed endpoint charts. The stabilisations also give the finitely many paths from the identity required at level one.
 
 :::
+
+(sec-fixed-torus-quotients)=
+## Quotients of the torus
 
 We next collapse a Hilbert cube inside a torus. The regular part of the quotient forces the map between two fibres over matched points. The finite-coordinate paths control this map as it approaches a collapsed cube.
 
@@ -558,6 +567,9 @@ Transported evaluation at each member of a fixed countable dense set is conseque
 both maps, and these evaluations generate the indicated Borel structure.
 
 :::
+
+(sec-fixed-torus-reduction)=
+## The reduction
 
 An additional circle coordinate marks the Dirac measures supported on the input compactum. At a fixed ordinate, exactly those measures have singleton circle fibres. A conjugacy that descends to time zero must preserve this marked set.
 

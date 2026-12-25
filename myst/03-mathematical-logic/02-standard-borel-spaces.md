@@ -17,6 +17,9 @@ generated ones that separate points
 space every measurable set is a union of atoms
 ({prf:ref}`prop-measurable-atoms`).
 
+(sec-countably-generated-spaces)=
+## Borel sets and countably generated spaces
+
 :::{prf:definition} Borel sets and Borel maps
 :label: def-borel-sets
 
@@ -192,6 +195,9 @@ $\mu(A)\geq\mu(B)=1$. If $x\notin A$, then $\mu(A)\leq\mu(X\setminus B)=0$. If $
 the Dirac measure at $y$, then $\mu(\{x\})=1$ gives $y=x$.
 :::
 
+(sec-borel-subsets-injective-maps)=
+## Borel subsets and injective Borel maps
+
 :::{prf:theorem}
 :label: thm-clopen-topology
 
@@ -250,6 +256,9 @@ and $D$ is countable. The set $A'=A\setminus g^{-1}(D)$ is Borel and $g$ is inje
 is a standard Borel space ({prf:ref}`cor-borel-subspace-standard`), $g(A')$ is Borel by
 {prf:ref}`thm-lusin-souslin`, and so is $g(A)=g(A')\cup D$.
 :::
+
+(sec-borel-isomorphism-theorem)=
+## The isomorphism theorem
 
 :::{prf:theorem} Borel Schröder–Bernstein theorem
 :label: thm-borel-schroeder-bernstein

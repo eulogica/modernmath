@@ -31,6 +31,9 @@ of $X$ and ${}^{X}Y$ is the set of all functions from $X$ to $Y$; the letters
 $\kappa,\lambda,\mu,\nu$ stand for cardinals. The supremum of a set $A$ of ordinals
 is $\sup A=\bigcup A$, so $\sup\emptyset=0$.
 
+(sec-cardinality-comparison)=
+## Comparison of cardinalities
+
 :::{prf:theorem} Schröder–Bernstein theorem
 :label: thm-schroeder-bernstein
 
@@ -168,6 +171,9 @@ $\kappa\leq|\sigma|$ by {prf:ref}`prop-cardinality-basic`(5), a
 contradiction. So $\sigma$ is a cardinal, and it is the least ordinal, hence the
 least cardinal, that bounds $A$.
 :::
+
+(sec-cardinal-operations)=
+## Sums, products, and powers
 
 :::{prf:definition} Sums, products, and powers of cardinals
 :label: def-cardinal-operations
@@ -339,6 +345,9 @@ is at most the sum. The last inequality is
 {prf:ref}`prop-cardinality-set-operations`(4) with $X_i=\kappa_i$.
 :::
 
+(sec-cantor-koenig)=
+## Cantor's theorem and König's theorem
+
 :::{prf:theorem} Cantor's theorem
 :label: thm-cantor-cardinality
 
@@ -413,6 +422,9 @@ would be a surjective function $S\to P$ by
 Cantor's inequality $\kappa<2^{\kappa}$ is the case $I=\kappa$, $\kappa_i=1$, and
 $\lambda_i=2$ of {prf:ref}`thm-koenig-sum-product`, and the empty family gives
 $0<1$.
+
+(sec-successor-limit-cardinals)=
+## Successor and limit cardinals
 
 :::{prf:definition} Successor cardinal, limit cardinal
 :label: def-successor-cardinal
@@ -575,6 +587,9 @@ $\kappa^{\lambda}$.
 $0^{0}=1$ and, for $0<\mu<\lambda$, over $0^{\mu}=0$, by
 {prf:ref}`prop-cardinal-operations-laws`(2).
 :::
+
+(sec-finite-countable-sets)=
+## Finite and countable sets
 
 :::{prf:definition} Number of elements
 :label: def-number-of-elements

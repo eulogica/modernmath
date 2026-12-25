@@ -33,7 +33,7 @@ in the area of functional analysis, and they are found by the methods of the cal
 Gauss, Thomson, and Dirichlet solved boundary value problems by assuming that an integral has a minimum. According to Hilbert, Weierstrass was the first to see that
 this inference is inadmissible, and Hilbert gave a rigorous proof for potential functions on Riemann surfaces in a memoir of 1901, reprinted in 1904
 {cite:p}`Hilbert1904`. Stampacchia treated elliptic equations with discontinuous coefficients in 1965 {cite:p}`Stampacchia1965`, with weak solutions and boundary values in the
-sense of Sobolev spaces. The page gives its own history.
+sense of Sobolev spaces. The pages give their own histories.
 
 % formalisation-note
 

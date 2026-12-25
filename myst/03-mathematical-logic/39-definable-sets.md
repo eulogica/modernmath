@@ -19,7 +19,7 @@ language ({prf:ref}`prop-definable-parameters`) come the Boolean operations
 show that a set is not definable: definable sets are invariant under automorphisms
 ({prf:ref}`prop-definable-automorphisms` and
 {prf:ref}`ex-definable-pure-set`), and there are few of them
-({prf:ref}`prop-number-of-definable-sets`). The second part treats functions with
+({prf:ref}`prop-number-of-definable-sets`). The last section treats functions with
 a definable graph ({prf:ref}`def-definable-function` and
 {prf:ref}`prop-definable-map-graph` and {prf:ref}`prop-definable-functions`), with
 the images of definable sets ({prf:ref}`cor-definable-images`), and the functions
@@ -38,6 +38,9 @@ every element of $A$, and $M_A$ is $M$ as an $L(A)$-structure in which the const
 denotes $a$ ({prf:ref}`def-language-expansion`). For disjoint sets $I$ and $J$, an
 element of $M^{I\cup J}$ is written $(b,c)$ with $b\in M^I$ and $c\in M^J$, and $I\sqcup J$
 is the disjoint union of any two sets.
+
+(sec-definability-parameters)=
+## Definition, examples, and parameters
 
 :::{prf:definition} Definable set
 :label: def-definable-set
@@ -119,6 +122,9 @@ the argument of (4). The converse is (4).
 (6) An $L(A)$-formula is an $L'(A)$-formula, and $M_A$ is a reduct of $M'_A$. Apply
 {prf:ref}`prop-satisfaction-expansion`(1) again.
 :::
+
+(sec-definable-sets-operations)=
+## Operations on definable sets
 
 :::{prf:proposition} Boolean operations
 :label: prop-definable-sets-boolean-algebra
@@ -224,6 +230,9 @@ and {prf:ref}`prop-definable-sets-boolean-algebra`(2). Its image under the proje
 is $\{c\circ f:c\in E\}$, so (1) applies.
 :::
 
+(sec-definable-sets-automorphisms)=
+## Automorphisms and counting
+
 :::{prf:proposition} Automorphisms
 :label: prop-definable-automorphisms
 
@@ -278,6 +287,9 @@ $|L(A)|=|L|+|A|$ by {prf:ref}`prop-language-expansion-basic`(3),
 (2) By (1) with $A=M$, at most $|M|$ subsets of $M$ are definable, and $M$ has
 $2^{|M|}>|M|$ subsets, by Cantor's theorem ({prf:ref}`thm-cantor-cardinality`).
 :::
+
+(sec-definable-functions)=
+## Definable functions, terms, and polynomials
 
 :::{prf:definition} Definable function
 :label: def-definable-function

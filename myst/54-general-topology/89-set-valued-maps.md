@@ -14,6 +14,9 @@ along surjective continuous linear maps of Banach spaces ({prf:ref}`cor-continuo
 A subset $C$ of a real or complex vector space is convex if $tx+(1-t)y\in C$ for all $x,y\in C$ and $t\in[0,1]$. Topological vector spaces and Fréchet spaces are on
 [](#sec-locally-convex-spaces), and paracompact spaces and partitions of unity on [](#sec-paracompact-spaces) and [](#sec-partitions-of-unity).
 
+(sec-hemicontinuity)=
+## Upper and lower hemicontinuity
+
 :::{prf:definition} Set-valued map, graph, selection
 :label: def-set-valued-map
 
@@ -142,6 +145,9 @@ there is $n_k$ with $F(x_n)\cap U_k\neq\emptyset$ for all $n\ge n_k$, and we can
 $n<n_0$. The sequence $(y_n)$ converges to $y$.
 :::
 
+(sec-set-valued-graphs)=
+## Closed graphs, open graphs, and uniform limits
+
 :::{prf:theorem} Set-valued maps with closed graph
 :label: thm-set-valued-closed-graph
 
@@ -213,6 +219,9 @@ $w\in W(y)\subseteq U$, and $F(x')$ meets $U$.
 $V(V(F(x)))$ is a neighbourhood of every point of $V(F(x))$. So the set of the $x'\in X$ with $F_i(x')\subseteq V(V(F(x)))$ is a neighbourhood of $x$. For these $x'$ we have
 $F(x')\subseteq V(F_i(x'))\subseteq V(V(V(F(x))))\subseteq W(F(x))\subseteq U$.
 :::
+
+(sec-continuous-selections)=
+## Continuous selections
 
 :::{prf:theorem} Selections of maps with open lower sections
 :label: thm-selection-open-lower-sections

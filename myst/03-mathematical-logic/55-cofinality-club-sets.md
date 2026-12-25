@@ -21,7 +21,7 @@ cardinal ({prf:ref}`prop-strong-limit-small-subsets`); those for functions are
 the infinite pigeonhole principle ({prf:ref}`thm-infinite-pigeonhole`), the theorem
 that monotone functions with few values are eventually constant
 ({prf:ref}`prop-eventually-constant`), and a bound for iterated functions
-({prf:ref}`prop-iteration-below-cofinality`). The second part treats closed
+({prf:ref}`prop-iteration-below-cofinality`). The last two sections treat closed
 unbounded and stationary sets ({prf:ref}`def-club-stationary`,
 {prf:ref}`prop-club-basics`), the correspondence between closed unbounded sets
 and normal functions ({prf:ref}`prop-club-enumeration`), the intersections of
@@ -40,6 +40,9 @@ $\kappa^{\lambda}$ are those of cardinals ({prf:ref}`def-cardinal-operations`),
 except in {prf:ref}`prop-cofinality-ordinals`(5). The rules for infinite cardinals
 of {prf:ref}`thm-cardinal-absorption` are used throughout; in particular, if $\mu$ is
 infinite and $\kappa,\lambda<\mu$, then $\kappa\cdot\lambda<\mu$.
+
+(sec-cofinality-orders)=
+## Cofinality of ordered sets and ordinals
 
 :::{prf:definition} Cofinal subset, cofinality
 :label: def-cofinality
@@ -197,6 +200,9 @@ $\xi\mapsto\alpha\cdot\xi$ is a normal function
 ordinal; and $\alpha\cdot0=0$.
 :::
 
+(sec-regular-cardinals)=
+## Regular, singular, and inaccessible cardinals
+
 :::{prf:definition} Regular, singular, and inaccessible cardinals
 :label: def-regular-cardinal
 
@@ -326,6 +332,9 @@ called weakly inaccessible. If ZFC is consistent, the existence of weakly inacce
 cardinals cannot be proved from its axioms, and so neither can the existence
 of inaccessible ones.
 :::
+
+(sec-cofinality-consequences)=
+## Consequences for powers and functions
 
 :::{prf:theorem}
 :label: thm-koenig-cofinality
@@ -471,6 +480,9 @@ $\max(|I|,\aleph_0)<\operatorname{cf}(\delta)$ of them by
 {prf:ref}`thm-finite-sequences-cardinality`(1). So
 {prf:ref}`prop-cofinality-ordinals`(2) applies.
 :::
+
+(sec-club-sets)=
+## Club sets
 
 :::{prf:definition} Club sets, stationary sets
 :label: def-club-stationary
@@ -631,6 +643,9 @@ fixed point at least $\gamma$. Otherwise $\sigma=\sup_{n\in\mathbb{N}}\gamma_n$ 
 $\delta$, as $\operatorname{cf}(\delta)>\omega$, and
 $f(\sigma)=\sup_{n\in\mathbb{N}}f(\gamma_n)=\sup_{n\in\mathbb{N}}\gamma_{n+1}=\sigma$.
 :::
+
+(sec-stationary-sets)=
+## Stationary sets and Fodor's theorem
 
 :::{prf:proposition}
 :label: prop-stationary-basics

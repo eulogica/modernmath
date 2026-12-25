@@ -11,6 +11,9 @@ The results are stated for pseudometrics where this is possible; they hold in pa
 have the same neighbourhoods. We write $B(x,r)$ for open balls and $B[x,r]$ for closed balls. Topological spaces whose topology comes from a metric, and products of infinitely many metric
 spaces, are not studied here.
 
+(sec-metric-balls)=
+## Balls, convergence, and continuity
+
 :::{prf:definition} Pseudometric, metric
 :label: def-metric-space
 
@@ -138,6 +141,9 @@ both cases $t\mapsto d(f(t),x)$ is continuous, with the value $0$ at $t_0$. So $
 let $\mathcal{T}$ be a topology on $X$ for which all these functions are continuous. The identity map from $(X,\mathcal{T})$ to $X$ with the topology of $d$ is continuous by the second criterion.
 :::
 
+(sec-distance-to-set)=
+## Distance to a set and normality
+
 :::{prf:definition} Distance to a set
 :label: def-distance-to-set
 
@@ -189,6 +195,9 @@ normal. As $A$ is the intersection of the open sets $f^{-1}([0,\frac1n))$ with $
 only if $d$ is a metric. If $d$ is a metric, $X$ is a perfectly normal $T_0$ space by (1), that is, a $T_6$ space, and it is a Hausdorff space, because the balls $B(x,r)$ and $B(y,r)$ with $r=\frac12d(x,y)$
 are disjoint for $x\ne y$ ({prf:ref}`prop-metric-balls`(4)). Hausdorff spaces are $T_0$ spaces ({prf:ref}`prop-hausdorff-hierarchy`).
 :::
+
+(sec-metric-constructions)=
+## Quotients, subspaces, and products
 
 :::{prf:proposition} Metric identification
 :label: prop-metric-identification
@@ -274,6 +283,9 @@ Let $d$ be an extended pseudometric on a set $X$.
 (3) The triangle inequality $d(x,z)\le d(x,y)+d(y,z)$ is clear if $x$, $y$, and $z$ lie in the same space, and otherwise the right-hand side is $\infty$. For $x\in X_i$ and $r\in\mathbb{R}$ the open ball with centre
 $x$ and radius $r$ is that of $X_i$. So a set $U$ is open if and only if $U\cap X_i$ is open in $X_i$ for every $i\in I$.
 :::
+
+(sec-metric-separability)=
+## Separability and paracompactness
 
 :::{prf:proposition} Uniformly discrete sets
 :label: prop-uniformly-discrete

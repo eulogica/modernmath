@@ -19,7 +19,8 @@ with its sub-areas and subjects. *06Axx Ordered sets* contains
 [incidence algebras and Möbius inversion](#sec-incidence-algebras).
 *06Fxx Ordered structures* runs from
 [partially ordered groups](#sec-po-groups) through
-[bi-orderable groups](#sec-bi-orderable),
+[bi-orderable groups](#sec-bi-orderable), among them
+[Chehata's group](#sec-chehatas-group),
 [Archimedean groups](#sec-archimedean), and
 [convex subgroups and Hahn's embedding theorem](#sec-convex-subgroups) to
 [lattice-ordered groups](#sec-l-groups), and then treats

@@ -10,6 +10,9 @@ The page treats the behaviour of these sets under maps and in subspaces, and loc
 set is constructible ({prf:ref}`thm-locally-constructible-sets`). Spectral spaces have these properties ([](#sec-spectral-spaces)).
 A *compact* space is not assumed to be a Hausdorff space.
 
+(sec-retrocompact-sets)=
+## Retrocompact sets and quasi-separated spaces
+
 :::{prf:definition} Retrocompact set
 :label: def-retrocompact-set
 
@@ -121,6 +124,9 @@ open set that contains $a$ or $b$ contains almost all elements of $\mathbb{N}$. 
 $\{a\}\cup(\mathbb{N}\setminus F)$ and $\{b\}\cup(\mathbb{N}\setminus F)$ with finite $F\subseteq\mathbb{N}$ form a base of compact open sets, so $X$ is prespectral.
 :::
 
+(sec-constructible-sets-properties)=
+## Constructible sets
+
 :::{prf:definition} Constructible set
 :label: def-constructible-set
 
@@ -225,6 +231,9 @@ $A\cap F=A\cap G$ is constructible, a contradiction. Otherwise $A\cap F$ contain
 
 (3) All open subsets of $Y$ are retrocompact by (1). So we can apply {prf:ref}`prop-constructible-maps`(1).
 :::
+
+(sec-locally-constructible-sets)=
+## Locally constructible sets
 
 :::{prf:definition} Locally constructible set
 :label: def-locally-constructible-set

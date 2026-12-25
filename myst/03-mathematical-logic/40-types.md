@@ -39,6 +39,9 @@ $(M,b)$, in which $c_i$ is interpreted by $b_i$, of the nonempty models $M$ of $
 families $b\in M^I$ with $M\models\varphi[b]$ for all $\varphi\in\Phi$
 ({prf:ref}`prop-satisfaction-expansion`).
 
+(sec-complete-types)=
+## Complete types and their realisation
+
 :::{prf:definition} Complete type
 :label: def-complete-type
 
@@ -258,6 +261,9 @@ $\mathbb{N}$ omits $\Phi$ and $p$. The types of the elements $n$ of $\mathbb{N}$
 formulas $x_1=\underline{n}$, and they are different from each other and from $p$.
 :::
 
+(sec-type-space-topology)=
+## The topology of the type space
+
 :::{prf:definition} Type space
 :label: def-type-space
 
@@ -402,6 +408,9 @@ algebra of the open and closed subsets of $S_I(T)$, and $S_I(T)$ is the Stone sp
 algebra. See also
 {prf:ref}`rem-stone-duality`.
 :::
+
+(sec-isolated-omitting-types)=
+## Isolated types and omitting types
 
 :::{prf:definition} Isolated type
 :label: def-isolated-type

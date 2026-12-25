@@ -31,6 +31,8 @@ On this page and on the other pages about matroids, the \emph{size} $|X|$ of a s
 $|X|=\infty$ if $X$ is infinite. So sizes are elements of $\mathbb N\cup\{\infty\}$, with the usual order and addition. Two infinite sets
 have the same size in this sense, even if there is no bijection between them.
 
+\subsection{Bases, independent sets, and rank}\label{sec:matroid-bases}
+
 \begin{definition}[Matroid, base, independent set]\label{def:matroid}
 \origin{\cite[Section~1.2]{BruhnEtAl2013}}
 Let $E$ be a set and let $\mathcal B$ be a nonempty set of subsets of $E$. A subset of $E$ is called \emph{independent} if it is contained
@@ -166,6 +168,8 @@ ground set such that all finite subsets of $X$ are independent. Then every finit
 finite, and therefore it is independent.
 \end{proof}
 
+\subsection{Bases of subsets and restriction}\label{sec:matroid-restriction}
+
 \begin{definition}[Basis of a subset]\label{def:matroid-basis-of-set}
 \uses{def:matroid}
 Let $M$ be a matroid on $E$ and let $X\subseteq E$. A \emph{basis of $X$} in $M$ is a maximal element of the set of all independent sets
@@ -264,6 +268,8 @@ not a basis of $I\cup J$ by (1). Therefore there is an element $x\in(I\cup J)\se
 $x\in J\setminus I$.
 \end{proof}
 
+\subsection{Axioms for finitary and finite matroids}\label{sec:matroid-finitary-axioms}
+
 For finitary matroids it is enough to know the augmentation of finite independent sets.
 
 \begin{theorem}[Axioms for finitary matroids]\label{thm:matroid-finitary-axioms}
@@ -332,6 +338,8 @@ the members of $\mathcal B$ have at most $r$ elements. If $I$ is such a subset a
 member of $\mathcal B$ with $I\subseteq J\subseteq X$ and the largest possible number of elements is maximal. So the maximality property
 holds.
 \end{proof}
+
+\subsection{Examples}\label{sec:matroid-examples}
 
 \begin{proposition}[Matroids with one base]\label{prop:matroid-one-base}
 \uses{def:matroid}

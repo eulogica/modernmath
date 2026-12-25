@@ -44,6 +44,9 @@ that contain $A$. Thus $X\setminus\overline{A}=\operatorname{int}(X\setminus A)$
 open set is disjoint from $A$ if and only if its complement is a closed set that contains
 $A$.
 
+(sec-heyting-implication)=
+## Lattices, implication, and pseudocomplement
+
 :::{prf:definition} Lattice, Boolean algebra
 :label: def-lattice
 
@@ -226,6 +229,9 @@ $(\neg\neg a\Rightarrow\neg\neg b)\wedge\neg(a\Rightarrow b)\leq
 and therefore $\neg\neg a\Rightarrow\neg\neg b\leq\neg\neg(a\Rightarrow b)$.
 :::
 
+(sec-boolean-frames-open-sets)=
+## Boolean algebras, frames, and open sets
+
 :::{prf:proposition} Examples of Heyting algebras
 :label: prop-heyting-examples
 
@@ -393,6 +399,9 @@ $\neg\neg h=1\neq h$ and $h\vee\neg h=h\neq1$. By {prf:ref}`thm-boolean-heyting`
 neither $\mathcal{O}(\mathbb{R})$ nor this chain is a Boolean algebra.
 :::
 
+(sec-heyting-regular-elements)=
+## Homomorphisms and regular elements
+
 :::{prf:definition} Homomorphism of Heyting algebras
 :label: def-heyting-homomorphism
 
@@ -480,6 +489,9 @@ the regular elements of $\mathcal{O}(X)$ are the regular open sets, and
 $\neg\neg(U\cup V)=\operatorname{int}(\overline{U\cup V})$ and the complement
 $\neg U=X\setminus\overline{U}$.
 :::
+
+(sec-heyting-representation)=
+## Prime filters and representation
 
 :::{prf:definition} Filter in a lattice
 :label: def-lattice-filter
