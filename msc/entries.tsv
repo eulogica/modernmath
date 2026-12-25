@@ -287,6 +287,11 @@ stem	primary	secondary	note
 26-real-functions/06-frechet-derivative	26B05	46G05 58C20	derivatives of maps between normed spaces (46G05, 58C20)
 26-real-functions/07-inverse-implicit-functions	26B10	58C15 47J07 46G05	implicit function theorems in Banach spaces (58C15, 47J07); derivatives of maps between Banach spaces (46G05)
 28-measure-and-integration/01-measures-and-extension	28A12	28A05	sigma-algebras and measurable sets (28A05)
+28-measure-and-integration/02-constructions-of-measurable-spaces	28A05	28A20	
+28-measure-and-integration/03-contents-on-rings-of-sets	28A12	28A05 60A10	
+28-measure-and-integration/04-null-sets	28A12	28A20 28A60	
+28-measure-and-integration/05-operations-on-measures	28A12	28A33 28D05	
+28-measure-and-integration/06-sigma-finite-measures-and-atoms	28A12	28C15 28E15	
 30-complex-variable/01-riemann-surfaces	30F20	03E15 32Q99	conformal equivalence under Borel reducibility, as Hjorth and Kechris
 30-complex-variable/02-schwarz-lemma	30C80	30F45	the Schwarz--Pick lemma and the pseudo-hyperbolic distance (30F45)
 30-complex-variable/03-fuchsian-cusps	30F35	20H10 51M10 11F06	cusps of Fuchsian groups, with congruence subgroups (11F06)
