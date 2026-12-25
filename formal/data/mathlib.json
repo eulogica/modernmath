@@ -651,6 +651,14 @@
    "start": 207,
    "kind": "instance"
   },
+  "AlgEquiv.lpBCF": {
+   "file": "Mathlib/Analysis/Normed/Lp/LpEquiv.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.LpEquiv",
+   "line": 179,
+   "end": 180,
+   "start": 178,
+   "kind": "def"
+  },
   "AlgEquiv.quasispectrum_eq": {
    "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",
    "module": "Mathlib.Algebra.Algebra.Spectrum.Quasispectrum",
@@ -16419,6 +16427,14 @@
    "start": 412,
    "kind": "def"
   },
+  "Finsupp.dist_def": {
+   "file": "Mathlib/Analysis/Normed/Lp/Finsupp.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.Finsupp",
+   "line": 84,
+   "end": 86,
+   "start": 84,
+   "kind": "lemma"
+  },
   "Fintype.all_card_le_filter_rel_iff_exists_injective": {
    "file": "Mathlib/Combinatorics/Hall/Basic.lean",
    "module": "Mathlib.Combinatorics.Hall.Basic",
@@ -31630,6 +31646,14 @@
    "start": 137,
    "kind": "theorem"
   },
+  "Isometry.withLpProdMap": {
+   "file": "Mathlib/Analysis/Normed/Lp/ProdLp.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.ProdLp",
+   "line": 1146,
+   "end": 1152,
+   "start": 1145,
+   "kind": "theorem"
+  },
   "IsometryEquiv": {
    "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
    "module": "Mathlib.Topology.MetricSpace.Isometry",
@@ -32240,6 +32264,14 @@
    "start": 247,
    "kind": "def"
   },
+  "LinearIsometry.piLpExtendByZero": {
+   "file": "Mathlib/Analysis/Normed/Lp/PiLp.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.PiLp",
+   "line": 985,
+   "end": 995,
+   "start": 981,
+   "kind": "def"
+  },
   "LinearIsometry.rTensor": {
    "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
@@ -32296,6 +32328,30 @@
    "start": 114,
    "kind": "theorem"
   },
+  "LinearIsometryEquiv.piLpCongrLeft": {
+   "file": "Mathlib/Analysis/Normed/Lp/PiLp.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.PiLp",
+   "line": 895,
+   "end": 905,
+   "start": 893,
+   "kind": "def"
+  },
+  "LinearIsometryEquiv.piLpCongrRight": {
+   "file": "Mathlib/Analysis/Normed/Lp/PiLp.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.PiLp",
+   "line": 939,
+   "end": 952,
+   "start": 935,
+   "kind": "def"
+  },
+  "LinearIsometryEquiv.piLpCurry": {
+   "file": "Mathlib/Analysis/Normed/Lp/PiLp.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.PiLp",
+   "line": 1019,
+   "end": 1031,
+   "start": 1018,
+   "kind": "def"
+  },
   "LinearIsometryEquiv.symm_conjStarAlgEquiv_apply_apply": {
    "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.Adjoint",
@@ -32311,6 +32367,14 @@
    "end": 965,
    "start": 962,
    "kind": "theorem"
+  },
+  "LinearIsometryEquiv.withLpProdAssoc": {
+   "file": "Mathlib/Analysis/Normed/Lp/ProdLp.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.ProdLp",
+   "line": 1262,
+   "end": 1266,
+   "start": 1260,
+   "kind": "def"
   },
   "LinearMap.IsPositive": {
    "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
@@ -33750,6 +33814,14 @@
    "start": 678,
    "kind": "lemma"
   },
+  "LipschitzOnWith.coordinate": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 1398,
+   "end": 1413,
+   "start": 1398,
+   "kind": "theorem"
+  },
   "LipschitzOnWith.extend_lp_infty": {
    "file": "Mathlib/Topology/MetricSpace/Kuratowski.lean",
    "module": "Mathlib.Topology.MetricSpace.Kuratowski",
@@ -33820,6 +33892,14 @@
    "line": 191,
    "end": 192,
    "start": 190,
+   "kind": "theorem"
+  },
+  "LipschitzWith.coordinate": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 1415,
+   "end": 1418,
+   "start": 1415,
    "kind": "theorem"
   },
   "LipschitzWith.diam_image_le": {
@@ -33956,6 +34036,14 @@
    "line": 94,
    "end": 98,
    "start": 92,
+   "kind": "lemma"
+  },
+  "LipschitzWith.uniformly_bounded": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 1384,
+   "end": 1396,
+   "start": 1384,
    "kind": "lemma"
   },
   "LipschitzWith.weaken": {
@@ -34929,6 +35017,22 @@
    "start": 196,
    "kind": "lemma"
   },
+  "Matrix.linfty_opNorm_def": {
+   "file": "Mathlib/Analysis/Matrix/Normed.lean",
+   "module": "Mathlib.Analysis.Matrix.Normed",
+   "line": 311,
+   "end": 314,
+   "start": 311,
+   "kind": "theorem"
+  },
+  "Matrix.linfty_opNorm_eq_opNorm": {
+   "file": "Mathlib/Analysis/Matrix/Normed.lean",
+   "module": "Mathlib.Analysis.Matrix.Normed",
+   "line": 505,
+   "end": 507,
+   "start": 505,
+   "kind": "lemma"
+  },
   "Matrix.mem_unitaryGroup_iff": {
    "file": "Mathlib/LinearAlgebra/UnitaryGroup.lean",
    "module": "Mathlib.LinearAlgebra.UnitaryGroup",
@@ -34959,6 +35063,38 @@
    "line": 116,
    "end": 155,
    "start": 112,
+   "kind": "theorem"
+  },
+  "Matrix.toLpLin": {
+   "file": "Mathlib/Analysis/Normed/Lp/Matrix.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.Matrix",
+   "line": 33,
+   "end": 36,
+   "start": 32,
+   "kind": "def"
+  },
+  "Matrix.toLpLinAlgEquiv": {
+   "file": "Mathlib/Analysis/Normed/Lp/Matrix.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.Matrix",
+   "line": 81,
+   "end": 82,
+   "start": 79,
+   "kind": "def"
+  },
+  "Matrix.toLpLin_mul": {
+   "file": "Mathlib/Analysis/Normed/Lp/Matrix.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.Matrix",
+   "line": 58,
+   "end": 60,
+   "start": 57,
+   "kind": "theorem"
+  },
+  "Matrix.toLpLin_one": {
+   "file": "Mathlib/Analysis/Normed/Lp/Matrix.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.Matrix",
+   "line": 55,
+   "end": 55,
+   "start": 54,
    "kind": "theorem"
   },
   "Matrix.toQuiver": {
@@ -37031,6 +37167,14 @@
    "start": 166,
    "kind": "def"
   },
+  "MeasureTheory.MemLp.exist_eLpNorm_sub_le": {
+   "file": "Mathlib/Analysis/Normed/Lp/SmoothApprox.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.SmoothApprox",
+   "line": 89,
+   "end": 102,
+   "start": 87,
+   "kind": "theorem"
+  },
   "MeasureTheory.SimpleFunc": {
    "file": "Mathlib/MeasureTheory/Function/SimpleFunc.lean",
    "module": "Mathlib.MeasureTheory.Function.SimpleFunc",
@@ -37421,6 +37565,38 @@
    "end": 275,
    "start": 273,
    "kind": "lemma"
+  },
+  "Memℓp": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 75,
+   "end": 78,
+   "start": 71,
+   "kind": "def"
+  },
+  "Memℓp.holder": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpHolder.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpHolder",
+   "line": 165,
+   "end": 184,
+   "start": 165,
+   "kind": "lemma"
+  },
+  "Memℓp.mono": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 164,
+   "end": 178,
+   "start": 164,
+   "kind": "theorem"
+  },
+  "Memℓp.of_exponent_ge": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 198,
+   "end": 234,
+   "start": 198,
+   "kind": "theorem"
   },
   "Metric.AreSeparated": {
    "file": "Mathlib/Topology/MetricSpace/MetricSeparated.lean",
@@ -47638,12 +47814,36 @@
    "start": 944,
    "kind": "def"
   },
+  "PiLp": {
+   "file": "Mathlib/Analysis/Normed/Lp/PiLp.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.PiLp",
+   "line": 87,
+   "end": 88,
+   "start": 83,
+   "kind": "abbrev"
+  },
   "PiLp.antilipschitzWith_ofLp": {
    "file": "Mathlib/Analysis/Normed/Lp/PiLp.lean",
    "module": "Mathlib.Analysis.Normed.Lp.PiLp",
    "line": 672,
    "end": 674,
    "start": 672,
+   "kind": "theorem"
+  },
+  "PiLp.completeSpace": {
+   "file": "Mathlib/Analysis/Normed/Lp/PiLp.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.PiLp",
+   "line": 595,
+   "end": 597,
+   "start": 595,
+   "kind": "instance"
+  },
+  "PiLp.dist_eq_iSup": {
+   "file": "Mathlib/Analysis/Normed/Lp/PiLp.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.PiLp",
+   "line": 331,
+   "end": 331,
+   "start": 331,
    "kind": "theorem"
   },
   "PiLp.dist_eq_sum": {
@@ -47654,6 +47854,22 @@
    "start": 326,
    "kind": "theorem"
   },
+  "PiLp.dist_single_same": {
+   "file": "Mathlib/Analysis/Normed/Lp/PiLp.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.PiLp",
+   "line": 1113,
+   "end": 1115,
+   "start": 1112,
+   "kind": "lemma"
+  },
+  "PiLp.homeomorph": {
+   "file": "Mathlib/Analysis/Normed/Lp/PiLp.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.PiLp",
+   "line": 550,
+   "end": 551,
+   "start": 549,
+   "kind": "def"
+  },
   "PiLp.lipschitzWith_ofLp": {
    "file": "Mathlib/Analysis/Normed/Lp/PiLp.lean",
    "module": "Mathlib.Analysis.Normed.Lp.PiLp",
@@ -47661,6 +47877,38 @@
    "end": 666,
    "start": 664,
    "kind": "lemma"
+  },
+  "PiLp.norm_single": {
+   "file": "Mathlib/Analysis/Normed/Lp/PiLp.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.PiLp",
+   "line": 1102,
+   "end": 1103,
+   "start": 1101,
+   "kind": "lemma"
+  },
+  "PiLp.norm_toLp_const'": {
+   "file": "Mathlib/Analysis/Normed/Lp/PiLp.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.PiLp",
+   "line": 1165,
+   "end": 1168,
+   "start": 1162,
+   "kind": "lemma"
+  },
+  "PiLp.sumPiLpEquivProdLpPiLp": {
+   "file": "Mathlib/Analysis/Normed/Lp/PiLp.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.PiLp",
+   "line": 1054,
+   "end": 1069,
+   "start": 1052,
+   "kind": "def"
+  },
+  "PiLp.uniformEquiv": {
+   "file": "Mathlib/Analysis/Normed/Lp/PiLp.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.PiLp",
+   "line": 582,
+   "end": 585,
+   "start": 581,
+   "kind": "def"
   },
   "PiNat.completeSpace": {
    "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
@@ -51816,6 +52064,14 @@
    "end": 718,
    "start": 717,
    "kind": "theorem"
+  },
+  "RingEquiv.lpBCF": {
+   "file": "Mathlib/Analysis/Normed/Lp/LpEquiv.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.LpEquiv",
+   "line": 163,
+   "end": 165,
+   "start": 162,
+   "kind": "def"
   },
   "SchwartzMap": {
    "file": "Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean",
@@ -66645,6 +66901,14 @@
    "start": 31,
    "kind": "instance"
   },
+  "WithLp.instProdNormedSpace": {
+   "file": "Mathlib/Analysis/Normed/Lp/ProdLp.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.ProdLp",
+   "line": 1036,
+   "end": 1038,
+   "start": 1035,
+   "kind": "instance"
+  },
   "WithLp.instUnitizationNormedAlgebra": {
    "file": "Mathlib/Analysis/Normed/Algebra/UnitizationL1.lean",
    "module": "Mathlib.Analysis.Normed.Algebra.UnitizationL1",
@@ -66660,6 +66924,22 @@
    "end": 134,
    "start": 127,
    "kind": "instance"
+  },
+  "WithLp.prod_antilipschitzWith_ofLp": {
+   "file": "Mathlib/Analysis/Normed/Lp/ProdLp.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.ProdLp",
+   "line": 666,
+   "end": 668,
+   "start": 666,
+   "kind": "lemma"
+  },
+  "WithLp.prod_lipschitzWith_ofLp": {
+   "file": "Mathlib/Analysis/Normed/Lp/ProdLp.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.ProdLp",
+   "line": 658,
+   "end": 660,
+   "start": 658,
+   "kind": "lemma"
   },
   "WithLp.unitization_isometry_inr": {
    "file": "Mathlib/Analysis/Normed/Algebra/UnitizationL1.lean",
@@ -75274,6 +75554,30 @@
    "start": 1364,
    "kind": "instance"
   },
+  "lp.dualPairing": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpHolder.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpHolder",
+   "line": 264,
+   "end": 267,
+   "start": 255,
+   "kind": "def"
+  },
+  "lp.evalCLM": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 1273,
+   "end": 1276,
+   "start": 1272,
+   "kind": "def"
+  },
+  "lp.ext_continuousLinearMap": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 1220,
+   "end": 1227,
+   "start": 1220,
+   "kind": "theorem"
+  },
   "lp.hasSum_inner": {
    "file": "Mathlib/Analysis/InnerProductSpace/l2Space.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.l2Space",
@@ -75288,6 +75592,78 @@
    "line": 474,
    "end": 477,
    "start": 474,
+   "kind": "theorem"
+  },
+  "lp.hasSum_single": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 1178,
+   "end": 1198,
+   "start": 1176,
+   "kind": "theorem"
+  },
+  "lp.holder": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpHolder.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpHolder",
+   "line": 193,
+   "end": 197,
+   "start": 190,
+   "kind": "def"
+  },
+  "lp.holderL": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpHolder.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpHolder",
+   "line": 208,
+   "end": 245,
+   "start": 207,
+   "kind": "def"
+  },
+  "lp.holderₗ": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpHolder.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpHolder",
+   "line": 201,
+   "end": 203,
+   "start": 199,
+   "kind": "def"
+  },
+  "lp.inftyCStarRing": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 899,
+   "end": 904,
+   "start": 899,
+   "kind": "instance"
+  },
+  "lp.inftyNormedAlgebra": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 1003,
+   "end": 1004,
+   "start": 1003,
+   "kind": "instance"
+  },
+  "lp.inftyNormedRing": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 962,
+   "end": 963,
+   "start": 962,
+   "kind": "instance"
+  },
+  "lp.inftyStarRing": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 895,
+   "end": 897,
+   "start": 895,
+   "kind": "instance"
+  },
+  "lp.infty_coeFn_mul": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 864,
+   "end": 865,
+   "start": 863,
    "kind": "theorem"
   },
   "lp.inner_eq_tsum": {
@@ -75306,6 +75682,190 @@
    "start": 116,
    "kind": "instance"
   },
+  "lp.instNormedSpace": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 788,
+   "end": 789,
+   "start": 788,
+   "kind": "instance"
+  },
+  "lp.isometry_single": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 1126,
+   "end": 1128,
+   "start": 1126,
+   "kind": "theorem"
+  },
+  "lp.linearMapOfLE": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 1237,
+   "end": 1240,
+   "start": 1236,
+   "kind": "def"
+  },
+  "lp.mapCLM": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpHolder.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpHolder",
+   "line": 45,
+   "end": 59,
+   "start": 42,
+   "kind": "def"
+  },
+  "lp.memℓp_of_tendsto": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 1335,
+   "end": 1344,
+   "start": 1334,
+   "kind": "theorem"
+  },
+  "lp.monotone": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 410,
+   "end": 411,
+   "start": 410,
+   "kind": "theorem"
+  },
+  "lp.nonUnitalNormedCommRing": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 878,
+   "end": 880,
+   "start": 878,
+   "kind": "instance"
+  },
+  "lp.nonUnitalNormedRing": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 871,
+   "end": 876,
+   "start": 871,
+   "kind": "instance"
+  },
+  "lp.norm_apply_le_norm": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 605,
+   "end": 612,
+   "start": 605,
+   "kind": "theorem"
+  },
+  "lp.norm_compl_sum_single": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 1172,
+   "end": 1174,
+   "start": 1172,
+   "kind": "theorem"
+  },
+  "lp.norm_const_smul": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 775,
+   "end": 780,
+   "start": 775,
+   "kind": "theorem"
+  },
+  "lp.norm_dualPairing": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpHolder.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpHolder",
+   "line": 275,
+   "end": 285,
+   "start": 275,
+   "kind": "lemma"
+  },
+  "lp.norm_holderL_le": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpHolder.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpHolder",
+   "line": 247,
+   "end": 250,
+   "start": 247,
+   "kind": "lemma"
+  },
+  "lp.norm_le_of_forall_sum_le": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 644,
+   "end": 646,
+   "start": 644,
+   "kind": "theorem"
+  },
+  "lp.norm_le_of_tendsto": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 1322,
+   "end": 1332,
+   "start": 1320,
+   "kind": "theorem"
+  },
+  "lp.norm_mapCLM_le": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpHolder.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpHolder",
+   "line": 61,
+   "end": 64,
+   "start": 61,
+   "kind": "lemma"
+  },
+  "lp.norm_mono": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 648,
+   "end": 657,
+   "start": 648,
+   "kind": "lemma"
+  },
+  "lp.norm_sum_single": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 1094,
+   "end": 1103,
+   "start": 1094,
+   "kind": "theorem"
+  },
+  "lp.norm_tsumCLM_le": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpHolder.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpHolder",
+   "line": 68,
+   "end": 71,
+   "start": 68,
+   "kind": "lemma"
+  },
+  "lp.normedAddCommGroup": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 550,
+   "end": 578,
+   "start": 550,
+   "kind": "instance"
+  },
+  "lp.singleContinuousLinearMap": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 1144,
+   "end": 1146,
+   "start": 1143,
+   "kind": "def"
+  },
+  "lp.star_apply": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 818,
+   "end": 819,
+   "start": 817,
+   "kind": "theorem"
+  },
+  "lp.sum_rpow_le_norm_rpow": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 620,
+   "end": 625,
+   "start": 620,
+   "kind": "theorem"
+  },
   "lp.summable_inner": {
    "file": "Mathlib/Analysis/InnerProductSpace/l2Space.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.l2Space",
@@ -75313,6 +75873,38 @@
    "end": 114,
    "start": 108,
    "kind": "theorem"
+  },
+  "lp.tendsto_lp_of_tendsto_pi": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 1348,
+   "end": 1360,
+   "start": 1346,
+   "kind": "theorem"
+  },
+  "lp.tsumCLM": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 757,
+   "end": 767,
+   "start": 755,
+   "kind": "def"
+  },
+  "lpBCFₗᵢ": {
+   "file": "Mathlib/Analysis/Normed/Lp/LpEquiv.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.LpEquiv",
+   "line": 144,
+   "end": 147,
+   "start": 143,
+   "kind": "def"
+  },
+  "lpSubmodule": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 687,
+   "end": 688,
+   "start": 685,
+   "kind": "def"
   },
   "manyOneReducible_refl": {
    "file": "Mathlib/Computability/Reduce.lean",
@@ -75656,6 +76248,30 @@
    "line": 401,
    "end": 421,
    "start": 398,
+   "kind": "theorem"
+  },
+  "memℓp_gen_iff": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 91,
+   "end": 95,
+   "start": 91,
+   "kind": "theorem"
+  },
+  "memℓp_infty_iff": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 86,
+   "end": 87,
+   "start": 86,
+   "kind": "theorem"
+  },
+  "memℓp_zero_iff": {
+   "file": "Mathlib/Analysis/Normed/Lp/lpSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.lpSpace",
+   "line": 80,
+   "end": 82,
+   "start": 80,
    "kind": "theorem"
   },
   "metricSpaceEMetricBall": {

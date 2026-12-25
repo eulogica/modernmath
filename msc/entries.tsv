@@ -301,6 +301,9 @@ stem	primary	secondary	note
 46-functional-analysis/11-schauder-bases	46B15	46B28	
 46-functional-analysis/12-unconditional-bases	46B15	46B03	
 46-functional-analysis/13-classical-sequence-spaces	46B45	46B25 46B03	
+46-functional-analysis/125-sums-normed-spaces	46B45	46B10 46E40	
+46-functional-analysis/126-operators-sums	46B45	47B37 46B28	
+46-functional-analysis/127-finite-products-lp-norms	46B45	54E35 15A60	
 46-functional-analysis/14-subspace-structure	46B03	46B20 46B15	
 46-functional-analysis/15-uniform-convexity	46B20	46B10	
 46-functional-analysis/16-superreflexivity	46B07	46B10 46B20	finite representability is local theory
@@ -351,6 +354,7 @@ stem	primary	secondary	note
 46-functional-analysis/105-projections-extreme-points	46L05	46B20	
 46-functional-analysis/106-hilbert-cstar-modules	46L08	46L05	
 46-functional-analysis/107-matrices-over-cstar-algebras	46L05	46L07	
+46-functional-analysis/128-products-cstar-algebras	46L05	46H05 46B45	
 46-functional-analysis/27-von-neumann	46L10	46L05	
 46-functional-analysis/28-representations	46L05		
 46-functional-analysis/29-states	46L30	46L05	

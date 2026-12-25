@@ -4568,13 +4568,14 @@ def:bochner-lp:
     checked: 2026-12-25
 
 thm:bochner-lp:
-  - decl: [MeasureTheory.Lp.instCompleteSpace, MeasureTheory.tendstoInMeasure_of_tendsto_Lp, MeasureTheory.TendstoInMeasure.exists_seq_tendsto_ae, MeasureTheory.Lp.simpleFunc.denseRange, MeasureTheory.Lp.dense_hasCompactSupport_contDiff, ContinuousLinearMap.memLp_of_bilin, MeasureTheory.eLpNorm_le_eNorm_mul_eLpNorm_mul_eLpNorm, MeasureTheory.L2.innerProductSpace]
+  - decl: [MeasureTheory.Lp.instCompleteSpace, MeasureTheory.tendstoInMeasure_of_tendsto_Lp, MeasureTheory.TendstoInMeasure.exists_seq_tendsto_ae, MeasureTheory.Lp.simpleFunc.denseRange, MeasureTheory.Lp.dense_hasCompactSupport_contDiff, MeasureTheory.MemLp.exist_eLpNorm_sub_le, ContinuousLinearMap.memLp_of_bilin, MeasureTheory.eLpNorm_le_eNorm_mul_eLpNorm_mul_eLpNorm, MeasureTheory.L2.innerProductSpace]
     match: partial
     note: >-
-      The first three are item (1). The next two are the density of the simple
-      functions and, on a whole space of finite dimension, of the smooth
-      functions with compact support and values in X. The statement of item
-      (2) for a general set 𝒟 is not there. The sixth and the seventh one are
+      The first three are item (1). The next three are the density of the
+      simple functions and, on a whole space of finite dimension, of the
+      smooth functions with compact support and values in X, also as a
+      statement on functions instead of classes. The statement of item (2)
+      for a general set 𝒟 is not there. The seventh and the eighth one are
       item (3), for any continuous bilinear map. The last one is item (4).
     checked: 2026-12-25
   - decl: [MeasureTheory.Lp.curryEquiv, MeasureTheory.Lp.ae_ae_curryₗᵢ_apply]
@@ -5145,4 +5146,235 @@ prop:powers-contraction:
     match: partial
     note: >-
       The first two declarations are (1). The last one is (2) for natural numbers as exponents.
+    checked: 2026-12-25
+
+# 04 and 05 Direct sums and sequence spaces
+
+prop:direct-sums-banach:
+  - decl: [WithLp.instProdNormedSpace, WithLp.instProdCompleteSpace, WithLp.prod_lipschitzWith_ofLp, WithLp.prod_antilipschitzWith_ofLp]
+    match: partial
+    note: >-
+      WithLp p (X × Y) is the product with the norm of the exponent p. The last two declarations compare this
+      norm with the maximum norm, with the constants 1 and 2^(1/p). The comparison with the norm for p = 1 is
+      not stated separately.
+    checked: 2026-12-25
+
+ex:sequence-spaces:
+  - decl: [lp, lp.instNormedSpace, lp.completeSpace, lp.monotone]
+    match: partial
+    note: >-
+      For a constant family of copies of 𝕜, lp is the space ℓ^p(Γ) for an arbitrary index set. The last
+      declaration is the inclusion of ℓ^p in ℓ^q for p ≤ q. The spaces c and c_0 and the inequality of the
+      norms are not treated there.
+    checked: 2026-12-25
+
+# 125 Sums of families of normed spaces
+
+def:lp-sum:
+  - decl: [lp, Memℓp, memℓp_gen_iff, memℓp_infty_iff, memℓp_zero_iff]
+    match: definition
+    note: >-
+      lp E p is the ℓ^p-sum for an exponent in [0,∞], and Memℓp is the condition that a family belongs to it.
+      For p = 0 it consists of the families with finite support. The c_0-sum is not defined in Mathlib.
+    checked: 2026-12-25
+
+prop:lp-sum-rules:
+  - decl: [Memℓp.mono, lp.norm_mono, lp.norm_apply_le_norm, lp.norm_const_smul, lp.sum_rpow_le_norm_rpow, lp.norm_le_of_forall_sum_le, lpSubmodule]
+    match: partial
+    note: >-
+      The declarations are (1), (2), (3), and the claim on the ℓ^p-sums in (5). They are stated for elements
+      of the ℓ^p-sum. The inequality (4) for p ≤ 1 and the claims on the c_0-sum are not stated.
+    checked: 2026-12-25
+
+prop:lp-sum-norm:
+  - decl: [lp.normedAddCommGroup, lp.instNormedSpace, lp.evalCLM, lp.norm_apply_le_norm, lp.singleContinuousLinearMap, lp.isometry_single]
+    match: partial
+    note: >-
+      The declarations are the claims on the ℓ^p-sums. lp.evalCLM is the projection π_j and
+      lp.singleContinuousLinearMap is the embedding ι_j. The c_0-sum is not treated.
+    checked: 2026-12-25
+
+prop:lp-sum-inclusions:
+  - decl: [Memℓp.of_exponent_ge, lp.monotone, lp.linearMapOfLE]
+    match: partial
+    note: >-
+      The declarations are the inclusion of the ℓ^p-sum in the ℓ^q-sum, also as a linear map. The inequality
+      of the norms and the claim on the c_0-sum are not stated.
+    checked: 2026-12-25
+
+prop:lp-sum-pointwise-limits:
+  - decl: [lp.norm_le_of_tendsto, lp.memℓp_of_tendsto, lp.tendsto_lp_of_tendsto_pi]
+    match: same
+    note: >-
+      The first declaration is the inequality in (1) for a limit that is known to belong to the ℓ^p-sum. The
+      second one says that the limit of a bounded family belongs to it. The last one is (2).
+    checked: 2026-12-25
+
+thm:lp-sum-complete:
+  - decl: lp.completeSpace
+    match: partial
+    note: >-
+      The declaration says that the ℓ^p-sum of complete spaces is complete. The converse and the claims on the
+      c_0-sum are not stated.
+    checked: 2026-12-25
+
+prop:lp-sum-finite-support:
+  - decl: [lp.norm_sum_single, lp.norm_compl_sum_single, lp.hasSum_single, lp.ext_continuousLinearMap]
+    match: partial
+    note: >-
+      The first two declarations are (1), and the others are (2) and (4) for the ℓ^p-sums with p < ∞. The
+      c_0-sum is not treated.
+    checked: 2026-12-25
+
+prop:lp-sum-rearrangement:
+  - decl: [LinearIsometryEquiv.piLpCongrLeft, LinearIsometryEquiv.piLpCurry, PiLp.sumPiLpEquivProdLpPiLp, LinearIsometryEquiv.withLpProdAssoc, LinearIsometry.piLpExtendByZero]
+    match: partial
+    note: >-
+      The declarations are for finite index sets. The first one is (1) for copies of one space. The next three
+      are (2) for a sum of sums, for a union of two sets, and for three spaces. The last one is the isometry
+      in (3) from the sum over J into the sum over I, for copies of one space.
+    checked: 2026-12-25
+
+thm:lp-sum-dual:
+  - decl: [lp.dualPairing, lp.norm_dualPairing]
+    match: partial
+    note: >-
+      For the evaluations of functionals the first declaration is the map Φ, for all conjugate exponents, and
+      the second one says that its norm is at most 1. That Φ is isometric and surjective is not stated.
+    checked: 2026-12-25
+
+# 126 Operators on sums of normed spaces
+
+thm:lp-sum-holder:
+  - decl: [Memℓp.holder, lp.holder, lp.holderₗ, lp.holderL, lp.norm_holderL_le]
+    match: partial
+    note: >-
+      The first three declarations say that the family z belongs to the ℓ^r-sum and that it is bilinear in x
+      and y. The exponents may be any elements of [0,∞]. The inequality for the norms is stated for exponents
+      that are at least 1. The claim on the c_0-sum is not stated.
+    checked: 2026-12-25
+
+prop:lp-sum-pairing:
+  - decl: [lp.tsumCLM, lp.norm_tsumCLM_le, lp.dualPairing, lp.norm_dualPairing]
+    match: same
+    note: >-
+      The first two declarations are (1), and the other two are (2). The pairing is given there as a bounded
+      operator with values in a space of bounded operators.
+    checked: 2026-12-25
+
+prop:diagonal-operators-sums:
+  - decl: [lp.mapCLM, lp.norm_mapCLM_le, LinearIsometryEquiv.piLpCongrRight]
+    match: partial
+    note: >-
+      The first two declarations define the operator T of a bounded family on the ℓ^p-sums and say that its
+      norm is at most the bound of the family. The last one is the second claim of (3) for finite index sets.
+      The equality in (1), the statement (2), and the c_0-sums are not treated.
+    checked: 2026-12-25
+
+thm:universal-property-sums:
+  - decl: [lp.mapCLM, lp.tsumCLM, lp.ext_continuousLinearMap]
+    match: partial
+    note: >-
+      The composite of the first two maps is the operator T in (1), and the last declaration is its
+      uniqueness. The isometric isomorphisms and (2) are not stated.
+    checked: 2026-12-25
+
+prop:lipschitz-into-sums:
+  - decl: [LipschitzWith.uniformly_bounded, LipschitzWith.coordinate, LipschitzOnWith.coordinate]
+    match: partial
+    note: >-
+      The declarations are for real functions, that is, for the space ℓ^∞(I) with real scalars.
+    checked: 2026-12-25
+
+# 127 Finite products with the ℓ^p-norms
+
+prop:finite-lp-comparison:
+  - decl: [PiLp.lipschitzWith_ofLp, PiLp.antilipschitzWith_ofLp, PiLp.norm_single, PiLp.norm_toLp_const', PiLp.completeSpace]
+    match: partial
+    note: >-
+      The first two declarations compare the norm of the exponent p with the maximum norm, which is the case q
+      = ∞. The next two are the norms in (1) and (2), for a family with one non-zero coordinate and for a
+      constant family. The last one is the claim on completeness in one direction.
+    checked: 2026-12-25
+
+def:lp-product-metric:
+  - decl: [PiLp, PiLp.dist_eq_sum, PiLp.dist_eq_iSup]
+    match: definition
+    note: >-
+      PiLp p X is the product of the finite family X with the distance d_p.
+    checked: 2026-12-25
+
+prop:lp-product-metric:
+  - decl: [PiLp.lipschitzWith_ofLp, PiLp.antilipschitzWith_ofLp, PiLp.homeomorph, PiLp.uniformEquiv, PiLp.completeSpace, PiLp.dist_single_same, Isometry.withLpProdMap]
+    match: partial
+    note: >-
+      The first four declarations are (2). The identity from the product with the distance d_p to the usual
+      product is a homeomorphism and an isomorphism of uniform spaces. The fifth one is one direction of (3).
+      The sixth one is (4) for normed spaces, and the last one is the claim on isometries for two factors.
+    checked: 2026-12-25
+
+prop:lp-metric-finite-support:
+  - decl: Finsupp.dist_def
+    match: partial
+    note: >-
+      The declaration is the formula for the distance. The spaces X_i are equal to one space X with one marked
+      point, and p < ∞. That this is a pseudometric, and a metric if X is a metric space, is part of the
+      instances in the same file.
+    checked: 2026-12-25
+
+def:matrix-lp-norms:
+  - decl: Matrix.toLpLin
+    match: definition
+    note: >-
+      The declaration is the linear map of the matrix between the two spaces. Its norm has no name of its own.
+    checked: 2026-12-25
+
+prop:matrix-lp-norms-rules:
+  - decl: [Matrix.toLpLin, Matrix.toLpLin_mul, Matrix.toLpLin_one, Matrix.toLpLinAlgEquiv]
+    match: partial
+    note: >-
+      The declarations say that matrices correspond to linear maps and products to composites, over every
+      commutative ring. The norms and the transpose are not treated.
+    checked: 2026-12-25
+
+thm:matrix-column-row-norms:
+  - decl: [Matrix.linfty_opNorm_def, Matrix.linfty_opNorm_eq_opNorm]
+    match: partial
+    note: >-
+      The declarations are the formula for the norm for p = q = ∞ in (3). The first one defines the maximum of
+      the row sums as a norm on matrices, and the second one says that it is the norm of the operator. The
+      other formulas are not stated.
+    checked: 2026-12-25
+
+# 128 Products and direct sums of C*-algebras
+
+def:product-normed-algebras:
+  - decl: [lp, lp.infty_coeFn_mul, lp.star_apply]
+    match: definition
+    note: >-
+      The product is lp A ∞, with the operations in each coordinate. The direct sum is not defined in Mathlib.
+    checked: 2026-12-25
+
+prop:product-normed-algebras:
+  - decl: [lp.nonUnitalNormedRing, lp.nonUnitalNormedCommRing, lp.inftyNormedRing, lp.inftyNormedAlgebra, lp.completeSpace]
+    match: partial
+    note: >-
+      The declarations are the claims on the product, in one direction. For algebras with units they assume
+      that the units have norm 1. The direct sum is not treated.
+    checked: 2026-12-25
+
+prop:product-cstar-algebras:
+  - decl: [lp.inftyStarRing, lp.inftyCStarRing, lp.inftyNormedRing]
+    match: partial
+    note: >-
+      The declarations are the involution, the C*-identity, and the unit of the product. The direct sum is not
+      treated.
+    checked: 2026-12-25
+
+ex:bounded-families-algebra:
+  - decl: [lpBCFₗᵢ, RingEquiv.lpBCF, AlgEquiv.lpBCF]
+    match: partial
+    note: >-
+      The declarations identify ℓ^∞(I,E) with the bounded continuous functions on the discrete space I, as
+      normed spaces, as rings, and as algebras. The space c_0(I,E) is not treated.
     checked: 2026-12-25
