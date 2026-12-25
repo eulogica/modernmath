@@ -115,7 +115,10 @@ Then $\operatorname{ad}u=q(\operatorname{ad}z)$ on each $H_{ij}$, and so on $\ma
 $(\operatorname{ad}z)(B)\subseteq A\subseteq B$, it follows that $(\operatorname{ad}u)(B)\subseteq A$. This proves the claim.
 
 On $V_i$ the only eigenvalue of $zu$ is $\lambda_if(\lambda_i)$. So
-$0=\operatorname{tr}(zu)=\sum_i\dim(V_i)f(\lambda_i)\lambda_i$. This is a relation in $E$ with coefficients
+\[
+0=\operatorname{tr}(zu)=\sum_i\dim(V_i)f(\lambda_i)\lambda_i.
+\]
+This is a relation in $E$ with coefficients
 in $\mathbb{Q}$. We apply $f$ to it and obtain $\sum_i\dim(V_i)f(\lambda_i)^2=0$ in $\mathbb{Q}$. Hence $f(\lambda_i)=0$ for all $i$, and $f=0$. Since $f$ was arbitrary, $E=0$. So
 $0$ is the only eigenvalue of $z$, and $z$ is nilpotent.
 \end{proof}
@@ -393,8 +396,8 @@ sum of simple Lie algebras, and there are simple Lie algebras whose Killing form
 
 Mathlib has separate names for the three properties in the chain of implications of Remark~\ref{rem:lie-semisimple-terminology}, all
 over commutative rings. A non-degenerate Killing form is called
-\texttt{LieAlgebra.IsKilling}, a direct sum of simple ideals \texttt{LieAlgebra.IsSemisimple}, and radical zero
-\texttt{LieAlgebra.HasTrivialRadical}. They are treated in the folder \nolinkurl{Mathlib/Algebra/Lie/Semisimple} by Oliver Nash and Johan
+\nolinkurl{LieAlgebra.IsKilling}, a direct sum of simple ideals \nolinkurl{LieAlgebra.IsSemisimple}, and radical zero
+\nolinkurl{LieAlgebra.HasTrivialRadical}. They are treated in the folder \nolinkurl{Mathlib/Algebra/Lie/Semisimple} by Oliver Nash and Johan
 Commelin, and in the file \nolinkurl{Killing.lean} of \nolinkurl{Mathlib/Algebra/Lie} by Oliver Nash. In the same folder the decomposition by an
 invariant form is by Johan Commelin, Cartan's criteria are by Janos Wolosz, and the theorem on derivations is by Frédéric Marbach. Of
 Theorem~\ref{thm:cartan-solvability} only the direction from the Killing form to solvability is stated there. The simplicity of

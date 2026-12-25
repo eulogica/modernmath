@@ -12,10 +12,10 @@ This page contains the following statements.
 * {prf:ref}`def-lie-derived-series` and {prf:ref}`prop-lie-solvable-permanence`: solvable Lie algebras.
 * {prf:ref}`def-lie-radical` and {prf:ref}`prop-lie-radical`: the radical.
 * {prf:ref}`def-lie-lower-central-series` and {prf:ref}`prop-lie-nilpotent`: nilpotent modules and nilpotent Lie algebras.
-* {prf:ref}`ex-triangular-lie-algebras` and {prf:ref}`ex-lie-infinite-sum`: triangular matrices, and an example of infinite
-  dimension.
+* {prf:ref}`ex-triangular-lie-algebras`: triangular matrices.
 * {prf:ref}`lem-ad-nilpotent`, {prf:ref}`lem-engel-step`, {prf:ref}`thm-engel`, {prf:ref}`cor-engel-ad`, and
   {prf:ref}`cor-engel-flag`: Engel's theorem.
+* {prf:ref}`ex-lie-infinite-sum`: an example of infinite dimension.
 * {prf:ref}`lem-lie-weight-invariance`, {prf:ref}`thm-lie`, {prf:ref}`cor-lie-flag`, and
   {prf:ref}`cor-lie-derived-nilpotent`: Lie's theorem.
 * {prf:ref}`ex-lie-characteristic-p`: the failure of Lie's theorem in positive characteristic.
@@ -133,16 +133,6 @@ $E_{ij}E_{jl}=E_{il}$ and all other products of matrix units are $0$.
    $Ry$ and the quotient $L/Ry$ are abelian. So the analogue of {prf:ref}`prop-lie-solvable-permanence`(2) for nilpotent Lie algebras is false.
 :::
 
-:::{prf:example} A Lie algebra that is equal to its radical and is not solvable
-:label: ex-lie-infinite-sum
-
-Let $L=\bigoplus_{n\geq1}\mathfrak{n}_n(K)$, a direct sum of nilpotent Lie algebras ({prf:ref}`prop-lie-direct-sum`). An element $x$ of $L$ has
-only finitely many non-zero components, so $\operatorname{ad}x$ is nilpotent. Every summand $\mathfrak{n}_n(K)$ is a solvable ideal of $L$, so $\operatorname{rad}L=L$. But $L$
-is not solvable. For we have $E_{ij}\in\mathfrak{n}_n(K)^{(k)}$ if $j-i=2^k$. This holds for $k=0$, and if $j-i=2^{k+1}$, then
-$E_{ij}=[E_{il},E_{lj}]$ with $l=i+2^k$. So $\mathfrak{n}_n(K)^{(k)}\neq0$ for $n>2^k$, and $L^{(k)}\neq0$ for all $k$. Hence the hypothesis that $L$ is noetherian cannot be
-omitted in {prf:ref}`prop-lie-radical`(1), nor in {prf:ref}`thm-engel` and {prf:ref}`cor-engel-ad` below.
-:::
-
 :::{prf:lemma} Commutators with a nilpotent element
 :label: lem-ad-nilpotent
 
@@ -209,6 +199,17 @@ Let $L$ be a Lie algebra over $R$ that is noetherian as an $R$-module.
 :::{prf:proof}
 {prf:ref}`thm-engel` for the adjoint module is (1). By {prf:ref}`lem-ad-nilpotent`(2) the hypothesis of (2) implies that
 $\operatorname{ad}x$ is nilpotent for all $x\in L$.
+:::
+
+:::{prf:example} A Lie algebra that is equal to its radical and is not solvable
+:label: ex-lie-infinite-sum
+
+Let $L=\bigoplus_{n\geq1}\mathfrak{n}_n(K)$, a direct sum of nilpotent Lie algebras ({prf:ref}`prop-lie-direct-sum`). An element $x$ of $L$ has
+only finitely many non-zero components, so $\operatorname{ad}x$ is nilpotent. Every summand $\mathfrak{n}_n(K)$ is a solvable ideal of $L$, so $\operatorname{rad}L=L$. But $L$
+is not solvable. For we have $E_{ij}\in\mathfrak{n}_n(K)^{(k)}$ if $j-i=2^k$. This holds for $k=0$, and if $j-i=2^{k+1}$, then
+$E_{ij}=[E_{il},E_{lj}]$ with $l=i+2^k$. So $\mathfrak{n}_n(K)^{(k)}\neq0$ for $n>2^k$, and $L^{(k)}\neq0$ for all $k$. Hence the hypothesis that $L$ is
+noetherian cannot be omitted in {prf:ref}`prop-lie-radical`(1) and in {prf:ref}`cor-engel-ad`(1), nor can the hypothesis of
+{prf:ref}`thm-engel` that $L$ or $M$ is noetherian.
 :::
 
 :::{prf:corollary} Lie algebras of nilpotent matrices

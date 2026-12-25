@@ -11,10 +11,10 @@ This page contains the following statements.
 \item Definition~\ref{def:lie-derived-series} and Proposition~\ref{prop:lie-solvable-permanence}: solvable Lie algebras.
 \item Definition~\ref{def:lie-radical} and Proposition~\ref{prop:lie-radical}: the radical.
 \item Definition~\ref{def:lie-lower-central-series} and Proposition~\ref{prop:lie-nilpotent}: nilpotent modules and nilpotent Lie algebras.
-\item Example~\ref{ex:triangular-lie-algebras} and Example~\ref{ex:lie-infinite-sum}: triangular matrices, and an example of infinite
-dimension.
+\item Example~\ref{ex:triangular-lie-algebras}: triangular matrices.
 \item Lemma~\ref{lem:ad-nilpotent}, Lemma~\ref{lem:engel-step}, Theorem~\ref{thm:engel}, Corollary~\ref{cor:engel-ad}, and
 Corollary~\ref{cor:engel-flag}: Engel's theorem.
+\item Example~\ref{ex:lie-infinite-sum}: an example of infinite dimension.
 \item Lemma~\ref{lem:lie-weight-invariance}, Theorem~\ref{thm:lie}, Corollary~\ref{cor:lie-flag}, and
 Corollary~\ref{cor:lie-derived-nilpotent}: Lie's theorem.
 \item Example~\ref{ex:lie-characteristic-p}: the failure of Lie's theorem in positive characteristic.
@@ -140,15 +140,6 @@ $Ry$ and the quotient $L/Ry$ are abelian. So the analogue of Proposition~\ref{pr
 \end{enumerate}
 \end{example}
 
-\begin{example}[A Lie algebra that is equal to its radical and is not solvable]\label{ex:lie-infinite-sum}
-\uses{ex:triangular-lie-algebras, prop:lie-direct-sum, prop:lie-radical}
-Let $L=\bigoplus_{n\geq1}\mathfrak{n}_n(K)$, a direct sum of nilpotent Lie algebras (Proposition~\ref{prop:lie-direct-sum}). An element $x$ of $L$ has
-only finitely many non-zero components, so $\operatorname{ad}x$ is nilpotent. Every summand $\mathfrak{n}_n(K)$ is a solvable ideal of $L$, so $\operatorname{rad}L=L$. But $L$
-is not solvable. For we have $E_{ij}\in\mathfrak{n}_n(K)^{(k)}$ if $j-i=2^k$. This holds for $k=0$, and if $j-i=2^{k+1}$, then
-$E_{ij}=[E_{il},E_{lj}]$ with $l=i+2^k$. So $\mathfrak{n}_n(K)^{(k)}\neq0$ for $n>2^k$, and $L^{(k)}\neq0$ for all $k$. Hence the hypothesis that $L$ is noetherian cannot be
-omitted in Proposition~\ref{prop:lie-radical}(1), nor in Theorem~\ref{thm:engel} and Corollary~\ref{cor:engel-ad} below.
-\end{example}
-
 \begin{lemma}[Commutators with a nilpotent element]\label{lem:ad-nilpotent}
 \uses{prop:commutator-lie-algebra, prop:adjoint-representation, def:lie-module}
 \source{\cite[Chapter~I, \S~4, no.~2, Lemma~1]{BourbakiLie1}}
@@ -223,6 +214,16 @@ Let $L$ be a Lie algebra over $R$ that is noetherian as an $R$-module.
 Theorem~\ref{thm:engel} for the adjoint module is (1). By Lemma~\ref{lem:ad-nilpotent}(2) the hypothesis of (2) implies that
 $\operatorname{ad}x$ is nilpotent for all $x\in L$.
 \end{proof}
+
+\begin{example}[A Lie algebra that is equal to its radical and is not solvable]\label{ex:lie-infinite-sum}
+\uses{ex:triangular-lie-algebras, prop:lie-direct-sum, prop:lie-radical, thm:engel, cor:engel-ad}
+Let $L=\bigoplus_{n\geq1}\mathfrak{n}_n(K)$, a direct sum of nilpotent Lie algebras (Proposition~\ref{prop:lie-direct-sum}). An element $x$ of $L$ has
+only finitely many non-zero components, so $\operatorname{ad}x$ is nilpotent. Every summand $\mathfrak{n}_n(K)$ is a solvable ideal of $L$, so $\operatorname{rad}L=L$. But $L$
+is not solvable. For we have $E_{ij}\in\mathfrak{n}_n(K)^{(k)}$ if $j-i=2^k$. This holds for $k=0$, and if $j-i=2^{k+1}$, then
+$E_{ij}=[E_{il},E_{lj}]$ with $l=i+2^k$. So $\mathfrak{n}_n(K)^{(k)}\neq0$ for $n>2^k$, and $L^{(k)}\neq0$ for all $k$. Hence the hypothesis that $L$ is
+noetherian cannot be omitted in Proposition~\ref{prop:lie-radical}(1) and in Corollary~\ref{cor:engel-ad}(1), nor can the hypothesis of
+Theorem~\ref{thm:engel} that $L$ or $M$ is noetherian.
+\end{example}
 
 \begin{corollary}[Lie algebras of nilpotent matrices]\label{cor:engel-flag}
 \uses{ex:linear-lie-algebras}
@@ -328,7 +329,7 @@ $\operatorname{ad}x$ is nilpotent on $L$, and also on its ideal $[L,L]$. By Coro
 \end{proof}
 
 \begin{example}[Lie's theorem in positive characteristic]\label{ex:lie-characteristic-p}
-\uses{thm:lie, cor:lie-flag, cor:lie-derived-nilpotent, prop:lie-nilpotent, prop:lie-solvable-permanence}
+\uses{lem:lie-weight-invariance, thm:lie, cor:lie-flag, cor:lie-derived-nilpotent, prop:lie-nilpotent, prop:lie-solvable-permanence}
 \source{\cite[Chapter~I, \S~4, Exercise~17]{BourbakiLie1}}
 The proofs of Lemma~\ref{lem:lie-weight-invariance}, Theorem~\ref{thm:lie}, and Corollary~\ref{cor:lie-flag} also apply in characteristic $p>\dim V$. This bound cannot be
 improved. Let $K$ be a field of characteristic $p>0$, and let $V=K[t]/(t^p)$, a vector space of dimension $p$. The derivative of

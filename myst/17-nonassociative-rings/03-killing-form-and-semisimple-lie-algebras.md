@@ -111,7 +111,10 @@ Then $\operatorname{ad}u=q(\operatorname{ad}z)$ on each $H_{ij}$, and so on $\ma
 $(\operatorname{ad}z)(B)\subseteq A\subseteq B$, it follows that $(\operatorname{ad}u)(B)\subseteq A$. This proves the claim.
 
 On $V_i$ the only eigenvalue of $zu$ is $\lambda_if(\lambda_i)$. So
-$0=\operatorname{tr}(zu)=\sum_i\dim(V_i)f(\lambda_i)\lambda_i$. This is a relation in $E$ with coefficients
+$$
+0=\operatorname{tr}(zu)=\sum_i\dim(V_i)f(\lambda_i)\lambda_i.
+$$
+This is a relation in $E$ with coefficients
 in $\mathbb{Q}$. We apply $f$ to it and obtain $\sum_i\dim(V_i)f(\lambda_i)^2=0$ in $\mathbb{Q}$. Hence $f(\lambda_i)=0$ for all $i$, and $f=0$. Since $f$ was arbitrary, $E=0$. So
 $0$ is the only eigenvalue of $z$, and $z$ is nilpotent.
 :::
