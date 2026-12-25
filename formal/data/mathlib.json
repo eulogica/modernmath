@@ -6187,6 +6187,62 @@
    "start": 320,
    "kind": "lemma"
   },
+  "CircleDeg1Lift": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 129,
+   "end": 130,
+   "start": 128,
+   "kind": "structure"
+  },
+  "CircleDeg1Lift.dist_map_map_zero_lt": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 449,
+   "end": 451,
+   "start": 449,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.dist_map_zero_translationNumber_le": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 592,
+   "end": 595,
+   "start": 592,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.tendsto_translationNumber": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 685,
+   "end": 689,
+   "start": 683,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.translationNumber": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 550,
+   "end": 551,
+   "start": 547,
+   "kind": "def"
+  },
+  "CircleDeg1Lift.translationNumber_of_eq_add_int": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 728,
+   "end": 730,
+   "start": 726,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.translationNumber_translate": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 699,
+   "end": 702,
+   "start": 699,
+   "kind": "theorem"
+  },
   "Classical.allZFSetDefinable": {
    "file": "Mathlib/SetTheory/ZFC/Basic.lean",
    "module": "Mathlib.SetTheory.ZFC.Basic",

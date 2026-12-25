@@ -187,7 +187,10 @@ and Pedersen ranks are determined in the area Topological groups, Lie groups
 ([](#sec-ranks-moore-groups)). The last page of the sub-area measures the
 [classification of separable operator algebras](#sec-operator-algebra-classification) by Borel
 reducibility: AF algebras are classified by countable structures, simple nuclear C\*-algebras
-are not, and isomorphism of separable C\*-algebras is a complete orbit equivalence relation.
+are not, and isomorphism of separable C\*-algebras is a complete orbit equivalence relation. *46Mxx Methods of category theory in functional analysis*
+treats [chain complexes of normed spaces](#sec-normed-chain-complexes), the seminorm on their homology, and their bounded
+cohomology, with applications to the [bounded cohomology of groups](#sec-bounded-cohomology-of-groups) in the area
+Group theory and generalizations.
 
 The pages on Banach spaces use the Baire category theorem
 ({prf:ref}`thm-baire-category`), in the area
