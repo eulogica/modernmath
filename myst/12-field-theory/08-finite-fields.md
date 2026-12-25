@@ -35,7 +35,7 @@ order $d$, for each divisor $d$ of $n$. So there are exactly $\varphi(d)$ elemen
 
 Let $G$ be a subgroup of $K^*$ of order $n$, and let $\psi(d)$ be the number of its elements of order $d$. Suppose that $G$ has an element $a$ of order $d$. The $d$ elements of the
 subgroup $\langle a\rangle$ are roots of $X^d-1$. This polynomial has at most $d$ roots in $K$. So all elements of order $d$ of $G$ belong to $\langle a\rangle$, and
-$\psi(d)=\varphi(d)$. Hence $\psi(d)\leq\varphi(d)$ for each divisor $d$ of $n$. Now
+$\psi(d)=\varphi(d)$. Hence $\psi(d)\leq\varphi(d)$ for each divisor $d$ of $n$. By {prf:ref}`thm-lagrange`(3) the order of every element of $G$ divides $n$. So
 
 $$
 n=\sum_{d\mid n}\psi(d)\leq\sum_{d\mid n}\varphi(d)=n.
@@ -59,8 +59,8 @@ Let $K$ be a finite field with $q$ elements.
 (1) The kernel of the homomorphism $\mathbb{Z}\to K$ is a prime ideal, and it is not $0$, because $K$ is finite. So it is $p\mathbb{Z}$ for a prime number $p$, and $K$ is an
 extension of $\mathbb{F}_p$. The degree $n$ of this extension is finite. By means of a basis we see that $K$ has $p^n$ elements.
 
-(2) The group $K^*$ has order $q-1$. So $x^{q-1}=1$ for $x\in K^*$, and $x^q=x$ for all $x\in K$. So the $q$ elements of $K$ are roots of the monic polynomial $X^q-X$ of
-degree $q$, and the second claim follows.
+(2) The group $K^*$ has order $q-1$. So $x^{q-1}=1$ for $x\in K^*$ by {prf:ref}`thm-lagrange`(3), and $x^q=x$ for all $x\in K$. So the $q$ elements of $K$ are roots of
+the monic polynomial $X^q-X$ of degree $q$, and the second claim follows.
 
 (3) In a field of characteristic $p$ we have $(x+y)^p=x^p+y^p$, because $p$ divides the binomial coefficients $\binom pi$ for $0<i<p$. We apply this $n$ times and obtain
 $(x+y)^q=x^q+y^q$. So the map is a homomorphism of rings. By (2) it is the identity on $K$. The equation $x^q=x$ has at most $q$ solutions in $L$, so its solutions are the
