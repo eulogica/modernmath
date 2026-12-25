@@ -164,7 +164,7 @@ and $\ell^p$ ({cite}`Hilbert1906`; {cite}`Riesz1910`; {cite}`Riesz1913`), and Ba
 1932 treats it in general Banach spaces, for elements and for functionals {cite:p}`Banach1932`.
 Von Neumann introduced the weak topology on Hilbert space in 1929
 {cite:p}`vonNeumann1929Algebra`. The weak topologies of arbitrary normed spaces were studied by
-Bourbaki in 1938 and Alaoglu in 1940 ({cite}`Bourbaki1938`; {cite}`Alaoglu1940`). Mazur proved
+Bourbaki in 1938 and Alaoglu in 1940 (pp. 1702–1704 of {cite}`Bourbaki1938`; {cite}`Alaoglu1940`). Mazur proved
 in 1933 that closed convex sets are weakly sequentially closed, by a method that also gives
 {prf:ref}`thm-mazur` {cite:p}`Mazur1933`; see Theorem 2.5.16 of {cite}`Megginson1998`.
 

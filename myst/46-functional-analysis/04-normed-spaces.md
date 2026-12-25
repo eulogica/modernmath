@@ -130,6 +130,8 @@ $\|(x,y)\|_\infty\leq\|(x,y)\|_p\leq\|(x,y)\|_1\leq2\|(x,y)\|_\infty$; so all
 these norms are equivalent.
 :::
 
+Sums of arbitrary families of normed spaces are treated on [the page on sums](#sec-sums-normed-spaces).
+
 % history
 
 Function spaces were studied with a distance before there was a general definition. Fréchet

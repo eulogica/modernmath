@@ -1,5 +1,5 @@
 ---
-description: "Category theory and homological algebra, including functors, the Yoneda lemma, limits, adjunctions, abelian categories, and sheaves."
+description: "Category theory and homological algebra, including functors, the Yoneda lemma, limits, adjunctions, abelian categories, sheaves, and chain complexes."
 ---
 
 (sec-about-category-theory)=
@@ -10,8 +10,8 @@ Mathematics Subject Classification. Its pages treat the fundamentals of
 category theory: categories, functors, and natural transformations, the Yoneda
 lemma, limits and colimits, adjunctions and monads, additive, abelian, exact,
 and quasi-abelian categories, and their non-additive analogues, with their
-application to categories of Polish groups, and sheaves on a space and on a
-site. The other areas use its language, such as the categories of modules of
+application to categories of Polish groups, sheaves on a space and on a
+site, and chain complexes with their homology. The other areas use its language, such as the categories of modules of
 the area [Associative rings and algebras](#sec-about-associative-rings) and the
 categories of topological groups of the area
 [Topological groups, Lie groups](#sec-about-topological-groups). Permanent
@@ -47,6 +47,10 @@ same way. *18Fxx Categories in geometry and topology* treats
 [the associated sheaf, sheaves of abelian groups, and étale spaces](#sec-sheafification),
 [Grothendieck topologies and sites](#sec-sites), and
 [sheaves on a site, Grothendieck toposes, and Giraud's theorem](#sec-grothendieck-toposes).
+*18Gxx Homological algebra in category theory, derived categories and functors* treats
+[chain complexes](#sec-chain-complexes), chain homotopies, projective resolutions, and the functors $\mathrm{Tor}$ and
+$\mathrm{Ext}$. The [homology of groups](#sec-homology-of-groups) and the
+[singular homology of spaces](#sec-singular-homology) are treated in the areas of group theory and of algebraic topology.
 
 [](#sec-quasi-abelian-categories) and [](#sec-regular-categories) are applied to categories of
 topological groups in [](#sec-left-heart-polish) and [](#sec-exact-completion-polish), and in
@@ -94,7 +98,8 @@ the axioms of homology in this language. Kan {cite:p}`Kan1958` introduced adjoin
 defined the limits of functors on small categories. The categories of algebras of a monad were
 found by Eilenberg and Moore {cite:p}`EilenbergMoore1965`.
 
-Buchsbaum {cite:p}`Buchsbaum1955` and Grothendieck {cite:p}`Grothendieck1957` gave the axioms of
+Projective resolutions and derived functors appeared in the book of Cartan and Eilenberg of 1956
+(Section 3.3 of {cite}`Weibel1999`). Buchsbaum {cite:p}`Buchsbaum1955` and Grothendieck {cite:p}`Grothendieck1957` gave the axioms of
 abelian categories, so that homological algebra applied to sheaves as well as to modules. Weaker
 axioms followed. Raikov {cite:p}`Raikov1969` described the categories that Schneiders
 {cite:p}`Schneiders1999` later called quasi-abelian, Barr {cite:p}`Barr1971` studied regular and

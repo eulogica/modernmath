@@ -11,7 +11,8 @@ is therefore amenable with respect to every Borel probability measure, while a
 free measure-preserving action of a countable group can be amenable only if the
 group is. The free group $F_2$ is not amenable, and its shift action carries
 an invariant probability measure on its free part, so $E_\infty$ is not
-hyperfinite ({prf:ref}`thm-e-infinity-not-hyperfinite`).
+hyperfinite ({prf:ref}`thm-e-infinity-not-hyperfinite`). Amenable groups that need not be
+countable are treated in [](#sec-amenable-groups).
 
 :::{prf:definition} Amenable groups
 :label: def-amenable-group
@@ -41,6 +42,20 @@ A countable group that satisfies the Reiter condition satisfies the Følner
 condition, and a countable group that satisfies the Følner condition is
 amenable. For countable groups,
 both conditions are in fact equivalent to amenability.
+:::
+
+:::{prf:proof}
+By {prf:ref}`prop-means`(2) a countable group is amenable in the sense of
+{prf:ref}`def-amenable-group` if and only if it is amenable in the sense of
+{prf:ref}`def-amenable-discrete-group`. So {prf:ref}`thm-amenable-folner` shows
+that amenability is equivalent to the Følner condition and to the Reiter condition for
+functions with finite support. It remains to see that the support can be made finite. Let
+$f\colon G\to\mathbb{R}_{\geq0}$ satisfy $\sum_{g\in G}f(g)=1$ and
+$\sum_{g\in G}|f(g)-f(g_i^{-1}g)|<\varepsilon$ for $1\leq i\leq n$. For finite sets
+$F\subseteq G$ let $f_F$ be the function that is equal to $f$ on $F$ and zero outside $F$,
+divided by $\sum_{g\in F}f(g)$. As $F$ increases to $G$, the sums
+$\sum_{g\in G}|f(g)-f_F(g)|$ tend to zero. So the same inequalities hold for $f_F$ if $F$ is
+large enough.
 :::
 
 :::{prf:example}
