@@ -91,7 +91,7 @@ The index set is nonempty. Fix $i_0\in\iota$. Each $F_i$ is a compact subset of 
 
 % history
 
-The History is written in a later pass, from history-facts.md.
+Carathéodory's theorem, Radon's theorem, and Helly's theorem are stated for an ordered field, from the combinations onward. No source for these statements was opened, so the page does not attribute them. Extreme points are not restated here and are on [](#sec-extreme-points).
 
 % formalisation-note
 

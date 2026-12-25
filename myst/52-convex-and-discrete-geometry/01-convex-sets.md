@@ -77,7 +77,7 @@ So $a\cdot x+b\cdot y$ lies in $C$. The set $C$ is a convex set containing $s$, 
 
 % history
 
-The History is written in a later pass, from history-facts.md.
+The convex hull is stated for a semiring and, from the combinations onward, for an ordered field. The convex combination is stated for an ordered field. The centre of mass is undefined when the weights sum to zero. No source for these statements was opened, so the page does not attribute them. Extreme points are not restated here and are on [](#sec-extreme-points).
 
 % formalisation-note
 

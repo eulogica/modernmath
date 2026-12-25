@@ -25,6 +25,10 @@ with its sub-areas and subjects.
 [0-9]*
 ```
 
+% history
+
+The convex hull is stated for a semiring and, from the combinations onward, for an ordered field, and the convex combination is stated for an ordered field. The centre of mass is undefined when the weights sum to zero. No source for these statements was opened, so the pages do not attribute them. No source for Carathéodory's theorem, Radon's theorem, Helly's theorem, or Jensen's inequality was opened, so the pages do not attribute those statements. Extreme points are not restated here and are on [](#sec-extreme-points).
+
 % formalisation-note
 
 % begin mathlib (msc/tools/mathlib.py)
