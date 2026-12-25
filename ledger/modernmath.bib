@@ -1,11 +1,18 @@
 % modernmath.bib: the ledger of missing sources of ModernMath (biblatex).
 %
 % Works that a part of the encyclopaedia needs, or would use, but whose full
-% text cannot be read through the Zotero connector. Nothing in the
-% encyclopaedia
-% cites these keys or depends on these works; the bibliographies the parts cite
-% are in references/. An entry is removed as soon as its full text is readable
-% in Zotero (see AGENTS.md, "Rules for content").
+% text is not readable: it can be read neither through the Zotero connector nor
+% by anyone in a stable public repository, such as the Internet Archive, Numdam,
+% or the archive of a university or an academy. Unauthorised copies, previews,
+% and works that can only be borrowed do not count as readable. Nothing in the
+% encyclopaedia cites these keys or depends on these works; the bibliographies
+% the parts cite are in references/. An entry is removed as soon as its full
+% text is readable; if it is read online, its Zotero record links to the copy
+% (see AGENTS.md, "Rules for content"). Until 25 December 2026 only a text
+% readable in Zotero counted, and the checks logged below before that date
+% follow that rule.
+%
+% The statuses below apply to works with no readable copy online.
 %
 % Each entry has
 %   keywords   = {<status>, <part>}, where <status> is
@@ -915,6 +922,11 @@
 % found at the Internet Archive, with the second part of Stone1948Weierstrass. The passages
 % that the pages cite were read in these scans, and for Stone in the first part, which is
 % in Zotero. The five works left this file, and their records in Zotero link to the scans.
+%
+% Added on 25 December 2026 (Europe/Rome), for the import of Mathlib's functional
+% analysis (batch G, issue 240, pages 46/121 to 46/124 and 47/07): BendatSherman1955 and
+% Pedersen1972b, which have no record in Zotero. The pages follow other works that were
+% read.
 
 % ----------------------------------------------------------------- missing
 
@@ -3205,4 +3217,38 @@
                   uncountable families, of page 03/64, according to Jech 2003
                   (Historical Notes to Chapter 9) and Kunen 2011 (p. 171).
                   Data from zbMATH.},
+}
+
+@article{BendatSherman1955,
+  author       = {Bendat, Julius and Sherman, Seymour},
+  title        = {Monotone and convex operator functions},
+  journaltitle = {Transactions of the American Mathematical Society},
+  volume       = {79},
+  number       = {1},
+  pages        = {58--71},
+  date         = {1955},
+  doi          = {10.1090/s0002-9947-1955-0082655-4},
+  keywords     = {missing, operator-theory},
+  annotation   = {No record in Zotero on 25 December 2026. The paper is free on
+                  the site of the publisher, which asks for a human check.
+                  Pedersen 2018 cites it, after 1.3.12, for the theory of
+                  operator monotone and operator convex functions, for the
+                  History of page 47/07. Data checked on Crossref.},
+}
+
+@article{Pedersen1972b,
+  author       = {Pedersen, Gert K.},
+  title        = {Some operator monotone functions},
+  journaltitle = {Proceedings of the American Mathematical Society},
+  volume       = {36},
+  number       = {1},
+  pages        = {309--310},
+  date         = {1972},
+  doi          = {10.1090/s0002-9939-1972-0306957-4},
+  keywords     = {missing, operator-theory},
+  annotation   = {No record in Zotero on 25 December 2026. The paper is free on
+                  the site of the publisher, which asks for a human check.
+                  Takesaki 1979 credits to it a proof of Theorem
+                  thm:loewner-heinz of page 47/07. Data checked on Crossref,
+                  which gives only the first page.},
 }
