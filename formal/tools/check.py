@@ -5,8 +5,9 @@ every record of formal/upstream.yaml names a file or declaration of formal/lean,
 and a link where the stage needs one; and ModernMath holds no copy of another library's
 code (copy_problems); and no note shows raw TeX to readers (raw_tex); and the files of
 formal/lean/ModernMath keep the rules of lean_guards.py on options, metaprogramming and
-imports, and its Lake project has the pins of formal/sources.yaml (pin_problems). Run by
-the build workflow.
+imports, and its Lake project has the pins of formal/sources.yaml (pin_problems); and the
+data of the Lean extraction are in the form that lean_data.py writes, with the short lists
+of dependencies (lean_data.problems). Run by the build workflow.
 
     python3 formal/tools/check.py
 """
@@ -18,6 +19,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import formal  # noqa: E402
+import lean_data  # noqa: E402
 import lean_guards  # noqa: E402
 import ledger  # noqa: E402
 
@@ -69,7 +71,8 @@ def pin_problems(sources, lean=ledger.LEAN):
 # What latex/tools/check_site.py takes for raw TeX on a page of the built site. A copy, so
 # that this check needs no more than PyYAML; latex/tools/tests/test_link_notes.py keeps the
 # two the same.
-TEX = re.compile(r"\\[A-Za-z]{2,}|\\[()\[\]]|\$(?!\s)[^$]+?(?<!\s)\$|[_^]\{")
+TEX = re.compile(r"\\[A-Za-z]{2,}|\\[()\[\]]|\$(?!\s)[^$]+?(?<!\s)\$|[_^]\{|"
+                 r"\\['`\"^~=.]\{?\\?[A-Za-z]|\\[uvHtcdbkr]\s?(?:\{|\\[ij](?![A-Za-z]))|\\[oOlLij](?![A-Za-z])")
 # What the sites make into a link in a note (formal.note_html, formal.note_markdown).
 NOTE_REF = re.compile(r"\w+~\\ref\{[^}]+\}")
 PLAIN = "readers see notes as plain text, so write formulas in Unicode, such as 2⁻ᴺ or xₙ₋₁"
@@ -168,6 +171,7 @@ def main():
     problems += upstream_problems(native)
     problems += lean_guards.problems()
     problems += pin_problems(sources)
+    problems += lean_data.problems()
     for p in problems:
         print(p)
     if problems:

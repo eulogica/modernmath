@@ -17,7 +17,7 @@ This page contains
 
 The gamma function is used on [](#sec-beta-function) to evaluate the beta function.
 
-**Conventions.** Integrals are Lebesgue integrals. The *non-positive integers* are $0,-1,-2,\dots$. The exponential function is that of {prf:ref}`def-banach-exponential` for the Banach algebra $\mathbb{C}$, and we also write $e^z$ for $\exp(z)$. An empty product is $1$.
+**Conventions.** Integrals are Lebesgue integrals. The *non-positive integers* are $0,-1,-2,\dots$. The exponential function is that of {prf:ref}`def-banach-exponential` for the Banach algebra $\mathbb{C}$, and we also write $e^z$ for $\exp(z)$. The logarithm $\ln$ is its inverse function on $(0,\infty)$, and the number $\pi$ is that of {prf:ref}`prop-exponential-logarithm-powers`. An empty product is $1$.
 
 :::{prf:lemma} Powers with complex exponents
 :label: lem-exponential-logarithm
@@ -31,9 +31,9 @@ For a real number $x>0$ and $s\in\mathbb{C}$ let $x^s=\exp(s\ln x)$. Let $x,y>0$
 :::
 
 :::{prf:proof}
-(1) The last two equalities follow from {prf:ref}`thm-exponential-sum` (1) and $\ln(xy)=\ln x+\ln y$, and with $x^1=x$ the second one gives the claim on integers. For $w\in\mathbb{C}$ we have $|\exp(w)|^2=\exp(w)\exp(\overline w)=\exp(2\operatorname{Re}w)$, so $|\exp(w)|=\exp(\operatorname{Re}w)$. This is the first equality for $w=s\ln x$.
+(1) The last two equalities follow from {prf:ref}`thm-exponential-sum` (1) and $\ln(xy)=\ln x+\ln y$ ({prf:ref}`prop-exponential-logarithm-powers` (2)), and with $x^1=x$ the second one gives the claim on integers. For $w\in\mathbb{C}$ we have $|\exp(w)|=\exp(\operatorname{Re}w)$ by {prf:ref}`prop-complex-exponential` (3). This is the first equality for $w=s\ln x$.
 
-(2) The logarithm is differentiable with the derivative $\frac1x$, and the exponential function is continuous ({prf:ref}`prop-exponential-continuous`) and is its own derivative ({prf:ref}`thm-exponential-derivative`). So the claims follow from the chain rule, because $\exp(s\ln x)\cdot\frac sx=sx^{s-1}$.
+(2) The logarithm is differentiable with the derivative $\frac1x$ ({prf:ref}`prop-exponential-logarithm-powers` (2)), and the exponential function is continuous ({prf:ref}`prop-exponential-continuous`) and is its own derivative ({prf:ref}`prop-complex-exponential` (1)). So the claims follow from the chain rule ({prf:ref}`prop-holomorphic-rules` (3)), because $\exp(s\ln x)\cdot\frac sx=sx^{s-1}$.
 
 (3) If $\operatorname{Re}s>0$, then $|x^s|=\exp(\operatorname{Re}s\cdot\ln x)\to0$ as $x\to0$, because $\ln x\to-\infty$. Now let $s$ be arbitrary, and let $n\in\mathbb{N}$ with $n>\operatorname{Re}s$. The exponential series gives $e^{cx}\geq(cx)^n/n!$. So $|x^se^{-cx}|\leq n!\,c^{-n}x^{\operatorname{Re}s-n}$, and this tends to $0$ as $x\to\infty$.
 :::
@@ -139,7 +139,7 @@ The number that corresponds to $s+1$ is $m-1$, so $a_n(s+1)\to\Gamma(s+1)$ by th
 :::{prf:proposition} Euler's product for the sine
 :label: prop-sine-product
 
-For every $z\in\mathbb{C}$ we have
+For $z\in\mathbb{C}$ let $\sin z=\frac1{2i}(e^{iz}-e^{-iz})$ and $\cos z=\frac12(e^{iz}+e^{-iz})$. For every $z\in\mathbb{C}$ we have
 $$
 \sin(\pi z)=\pi z\lim_{n\to\infty}\prod_{k=1}^n\Bigl(1-\frac{z^2}{k^2}\Bigr).
 $$
@@ -192,7 +192,7 @@ and the product of the numerators is $n(n!)^2$. So
 $$
 a_n(z)a_n(1-z)=\frac n{n+1-z}\cdot\frac1{z\prod_{k=1}^n\bigl(1-\frac{z^2}{k^2}\bigr)}.
 $$
-As $n\to\infty$, the left-hand side tends to $\Gamma(z)\Gamma(1-z)$ by {prf:ref}`thm-gamma-limit`. We have $\sin(\pi z)\neq0$, because $z$ is not an integer. So the right-hand side tends to $\pi/\sin(\pi z)$ by {prf:ref}`prop-sine-product`.
+As $n\to\infty$, the left-hand side tends to $\Gamma(z)\Gamma(1-z)$ by {prf:ref}`thm-gamma-limit`. We have $\sin(\pi z)\neq0$, because $z$ is not an integer and so $e^{2\pi iz}\neq1$ ({prf:ref}`prop-complex-exponential` (4)). So the right-hand side tends to $\pi/\sin(\pi z)$ by {prf:ref}`prop-sine-product`.
 
 For $z=\frac12$ we get $\Gamma(\frac12)^2=\pi$, and $\Gamma(\frac12)>0$ by {prf:ref}`thm-gamma-functional-equation`. The formula also shows that $\Gamma(s)\neq0$ if $s$ is not an integer, and for a positive integer $s$ we have $\Gamma(s)=(s-1)!\neq0$ by {prf:ref}`prop-gamma-factorial`.
 :::
@@ -251,7 +251,7 @@ $$
 $$
 The function $\ln\varphi$ is the sum of $\ln\Gamma(\frac x2)$, $\ln\Gamma(\frac{x+1}2)$, and a function of the form $\alpha x+\beta$. The first two are convex by {prf:ref}`thm-bohr-mollerup` (1), because $\frac x2$ and $\frac{x+1}2$ are affine functions of $x$, and the third one is affine. A sum of convex functions is convex, so $\ln\varphi$ is convex. Hence $\varphi=\Gamma$ by {prf:ref}`thm-bohr-mollerup` (2). For $x=2s$ this is the claim for real $s>0$.
 
-Let $D$ be the set of all $s\in\mathbb{C}$ for which $2s$ is not a non-positive integer. This is a connected open set, and none of the numbers $s$, $s+\frac12$, and $2s$ with $s\in D$ is a non-positive integer. So both sides of the claim are holomorphic functions on $D$ by {prf:ref}`thm-gamma-poles`. They agree on $(0,\infty)$, hence on $D$ by the identity theorem.
+Let $D$ be the set of all $s\in\mathbb{C}$ for which $2s$ is not a non-positive integer. This is a connected open set, and none of the numbers $s$, $s+\frac12$, and $2s$ with $s\in D$ is a non-positive integer. So both sides of the claim are holomorphic functions on $D$ by {prf:ref}`thm-gamma-poles`. They agree on $(0,\infty)$, hence on $D$ by the identity theorem ({prf:ref}`thm-identity-theorem`).
 :::
 
 % history

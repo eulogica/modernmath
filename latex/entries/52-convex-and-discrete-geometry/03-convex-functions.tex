@@ -15,7 +15,7 @@ This page contains
 \item the maximum principle, by which the value of a convex function at a point of the convex hull of a set is at most its value at some point of the set, if the values lie in a totally ordered space (Theorem~\ref{thm:convex-maximum-principle}), and the case of an interval (Proposition~\ref{prop:convex-on-interval}).
 \end{itemize}
 
-Convex sets, convex hulls, and convex combinations are defined on Page~\ref{sec:convex-sets}. The functions on this page have values in an ordered vector space over an ordered field. The main example is the field $\mathbb{R}$ itself.
+Convex sets, convex hulls, and convex combinations are defined on Page~\ref{sec:convex-sets}. The functions on this page have values in an ordered vector space over an ordered field. The main example is the field $\mathbb{R}$ itself. Convex functions of one real variable, their derivatives, and the inequalities between means that follow from Jensen's inequality are on Page~\ref{sec:convex-functions-line}.
 
 \begin{definition}[Ordered vector space]\label{def:ordered-vector-space}
 \uses{def:ordered-field, def:po-group}
@@ -75,6 +75,8 @@ f\Bigl(\sum_{i\in t}w_i\cdot p_i\Bigr)\leq w_j\cdot f(p_j)+\sigma\cdot f(y)\leq\
 
 If $f$ is concave on $s$, then $-f$ is convex on $s$, and the inequalities for $-f$ are the opposite inequalities for $f$.
 \end{proof}
+
+For $\beta=K=\mathbb{R}$ part~(1) is the inequality of Theorem~\ref{thm:jensen}.
 
 \begin{theorem}[Equality in Jensen's inequality]\label{thm:jensen-equality}
 \uses{def:strictly-convex-function, def:convex-combination, def:ordered-field, def:ordered-vector-space}
@@ -137,7 +139,7 @@ If $x=y$, then $z=x$. If $x<y$, let $a=(y-z)/(y-x)$ and $b=(z-x)/(y-x)$. Then $a
 
 \history
 
-Jensen introduced convex functions in 1905 \cite[Preface]{Krantz2015}. The inequality for finite convex combinations bears his name.
+The inequality for finite convex combinations bears the name of Jensen. The history of convex functions and of this inequality is on Page~\ref{sec:convex-functions-line}.
 
 The page follows Zălinescu's book, where the functions are defined on a real vector space and may take the values $\pm\infty$ \cite[pp.~39--41]{Zalinescu2002}. There Theorems~\ref{thm:jensen-ordered-field} and~\ref{thm:jensen-equality} are parts of one theorem on characterisations of convex functions, and the inequality is derived from the convexity of the epigraph, the set of the points on or above the graph. The page uses induction on the number of points instead. Zălinescu also considers functions with values in an ordered vector space over the real numbers \cite[p.~42]{Zalinescu2002}. The generality of the page, with an arbitrary ordered field, is that of the library Mathlib.
 

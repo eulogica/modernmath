@@ -70,7 +70,7 @@ Let $n\geq1$ be an integer and let $p$ be a real number. The *real power* $n^p$ 
 
 The supremum exists. Since $\mathbb{R}$ is Archimedean, there is an integer $m$ with $-m\leq p\leq m$, so the set of these powers contains $n^{-m}$, and $n^m$ is an upper bound of it by {prf:ref}`prop-rational-powers` (4). If $p$ is rational, the rational power $n^p$ is the greatest element of the set, so the two definitions of $n^p$ agree.
 
-This power is also the number $\exp(p\ln n)$ with which powers are defined in {prf:ref}`lem-exponential-logarithm`. For a rational number $r=\frac ak$ the $k$-th power of the positive number $\exp(\frac1k\ln n)$ is $n$, so $\exp(r\ln n)=n^r$. The function $p\mapsto\exp(p\ln n)$ is increasing and continuous, so its value at $p$ is the supremum of its values at the rational numbers $r\leq p$.
+This power is also the number $\exp(p\ln n)$ with which powers are defined in {prf:ref}`prop-exponential-logarithm-powers` (3), and for complex exponents in {prf:ref}`lem-exponential-logarithm`. For a rational number $r=\frac ak$ the $k$-th power of the positive number $\exp(\frac1k\ln n)$ is $n$, so $\exp(r\ln n)=n^r$. The function $p\mapsto\exp(p\ln n)$ is increasing and continuous, so its value at $p$ is the supremum of its values at the rational numbers $r\leq p$.
 
 :::{prf:proposition} Rules for real powers
 :label: prop-real-powers

@@ -10,7 +10,7 @@ The definition is stated here for all topological spaces, and not only for regul
 
 \begin{definition}[Small inductive dimension]\label{def:small-inductive-dimension}
 \uses{def:topological-space, def:interior-closure, def:subspace, def:neighbourhood}
-\origin{\cite[Definition~1.1.1]{Engelking1978}; \cite[Definition~III~1]{HurewiczWallman1948}}
+\origin{\cite[Definition~1.1.1]{Engelking1978}; \cite[Definition~III~1]{HurewiczWallman1948}; see also \cite[Definitions~1 to~3, p.~441]{Urysohn1922Cantoriennes} and \cite[pp.~157--158]{Menger1923}}
 For every integer $n\ge-1$ we define by recursion the topological spaces of \emph{small inductive dimension at most} $n$. The empty space is the only space of small inductive dimension at most $-1$. If $n\ge0$, a topological space $X$ has small inductive dimension at most $n$ if for every $x\in X$ and every neighbourhood $V$ of $x$ there is an open set $U$ with $x\in U\subseteq V$ whose
 frontier $\partial U$ has small inductive dimension at most $n-1$.
 
@@ -42,7 +42,7 @@ Let $X$ be a topological space.
 
 \begin{theorem}[Subspaces]\label{thm:ind-subspaces}
 \uses{def:small-inductive-dimension, def:embedding, def:homeomorphism}
-\origin{\cite[Theorem~1.1.2]{Engelking1978}; \cite[Theorem~III~1]{HurewiczWallman1948}}
+\origin{\cite[Theorem~1.1.2]{Engelking1978}; \cite[Theorem~III~1]{HurewiczWallman1948}; see also \cite[p.~159]{Menger1923}}
 Let $X$ and $Y$ be topological spaces and $f\colon Y\to X$ an inducing map. Then $\operatorname{ind}Y\le\operatorname{ind}X$. In particular $\operatorname{ind}A\le\operatorname{ind}X$ for every subspace $A$ of $X$, and homeomorphic spaces have the same small inductive dimension.
 \end{theorem}
 
@@ -137,8 +137,12 @@ This proves the first claim. By Proposition~\ref{prop:upper-set-topology-chains}
 
 \history
 
-According to the notes in Engelking's book, the first definition of a dimension function was given by Brouwer in 1913, for compact metric spaces. It was inductive as well, and used closed sets that cut the space between two disjoint closed sets. The small inductive dimension was defined by Urysohn in 1922 and, independently, by Menger in 1923, and both papers contain the theorem on subspaces.
-Tumarkin and Hurewicz extended the theory from compact metric spaces to separable metric spaces between 1925 and 1927 \cite[Section~1.1, historical and bibliographic notes]{Engelking1978}. The dimension is also called the Menger--Urysohn dimension, and it is usually defined for regular spaces only \cite[Definition~1.1.1]{Engelking1978}. The book of Hurewicz and Wallman, first published in 1941, treats separable metric spaces \cite[Chapter~III]{HurewiczWallman1948}.
+According to the notes in Engelking's book, the first definition of a dimension function was given by Brouwer in 1913, for compact metric spaces. It was inductive as well, and used closed sets that cut the space between two disjoint closed sets. The small inductive dimension was defined by Urysohn in 1922, for the subsets of a compact metric space \cite[p.~441]{Urysohn1922Cantoriennes}, and, independently, by Menger in 1923. The notes say that both papers contain the theorem on subspaces, but the note of Urysohn, which has eight theorems without proofs, does not state it \cite[pp.~441--442]{Urysohn1922Cantoriennes}.
+Tumarkin and Hurewicz extended the theory from compact metric spaces to separable metric spaces between 1925 and 1927 \cite[Section~1.1, historical and bibliographic notes]{Engelking1978}. Menger's definition is for the subsets of a metric space, and uses the intersections of a subset with the frontiers of neighbourhoods in the space
+\cite[pp.~157--158]{Menger1923}. The theorem on subspaces is noted as a consequence of the definition \cite[p.~159]{Menger1923}. The last note of the paper says that its definitions and main results were deposited with the Academy of Sciences in Vienna in the autumn of 1921, and that the theory of Urysohn,
+announced without proofs in September 1922, agrees with it in essentials \cite[p.~160, note~13]{Menger1923}.
+
+The dimension is also called the Menger--Urysohn dimension, and it is usually defined for regular spaces only \cite[Definition~1.1.1]{Engelking1978}. The book of Hurewicz and Wallman, first published in 1941, treats separable metric spaces \cite[Chapter~III]{HurewiczWallman1948}.
 
 The fundamental theorem of dimension theory states that $\operatorname{ind}\mathbb{R}^n=n$ for every $n$. By Proposition~\ref{prop:ind-euclidean} only the inequality $\operatorname{ind}\mathbb{R}^n\ge n$ has to be shown, and it is much more difficult than the other one \cite[Theorem~1.8.2]{Engelking1978}; \cite[Theorem~IV~1]{HurewiczWallman1948}. It also gives the
 dimension of the cube and of the sphere \cite[Corollary~1.8.3]{Engelking1978}. The small inductive dimension of Alexandrov-discrete spaces was studied by Wiederhold and Wilson for applications to digital images. They called it the Alexandroff dimension, and proved in 1993 that it is given by the lengths of chains. In 1996 they showed that it is also equal to a Krull dimension that is defined by lattices of closed sets, and not by chains of irreducible closed sets as on

@@ -23,7 +23,8 @@ $E$-class is meagre.
 \uses{def:properly-generically-ergodic, def:baire-property, cor:comeagre-translates}
 \source{\cite[Propositions~10.1.1 and~10.1.2]{Gao2009}; \cite[Theorem~3.2]{Hjorth2000}}
 Let $G$ be a Polish group and $X$ a Polish $G$-space such that $E^X_G$ is
-generically ergodic, and let $f$ be a Baire measurable map from a comeagre
+generically ergodic, and let $f$ be a Baire measurable map
+(Definition~\ref{def:baire-property}) from a comeagre
 subset of $X$ to $2^{\mathbb{N}}$ that is $G$-invariant, that is,
 $f(x)=f(y)$ whenever $x\mathrel{E^X_G}y$. Then $f$ is constant on a comeagre
 subset of $X$. The same holds for Baire measurable invariant maps into $\mathbb{R}$ when every orbit
@@ -82,7 +83,7 @@ ergodic if and only if it is generically $\mathrm{id}(2^{\mathbb{N}})$-ergodic.
 \end{proposition}
 
 \begin{lemma}\label{lem:generic-ergodicity-nonreduction}
-\uses{def:generically-f-ergodic}
+\uses{def:generically-f-ergodic, def:baire-property, def:borel-reduction}
 \source{\cite[Lemma~10.1.7]{Gao2009}}
 Let $E$ and $F$ be equivalence relations on Polish spaces $X$ and $Y$, with $X$
 nonempty. If $E$ is
@@ -92,13 +93,14 @@ particular $E\not\leq_BF$.
 \end{lemma}
 
 \begin{proof}
-\uses{thm:baire-category}
+\uses{thm:baire-category, prop:baire-property}
 If $f$ were a Baire measurable reduction of $E$ to $F$, it would be a
 homomorphism, so $f(x_1)\mathrel{F}f(x_2)$ for all $x_1,x_2$ in some comeagre set
 $C$. Since $X$ is a nonempty Polish space, $C$ is not meagre, and in particular
 not empty (Theorem~\ref{thm:baire-category}). As $f$ is a reduction, $C$ would
 lie in the $E$-class of any of its points, which is meagre, a contradiction.
-The same argument applies on a comeagre subset of $X$.
+The same argument applies on a comeagre subset of $X$. A Borel reduction is Baire
+measurable (Proposition~\ref{prop:baire-property}~(1)), so $E\not\leq_BF$.
 \end{proof}
 
 \begin{remark}\label{rem:generic-ergodicity-uses}

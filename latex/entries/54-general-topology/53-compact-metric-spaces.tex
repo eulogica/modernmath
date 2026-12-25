@@ -6,14 +6,14 @@ subsequence (Theorem~\ref{thm:totally-bounded-criteria}). For sets in pseudometr
 
 \begin{definition}[Totally bounded set]\label{def:totally-bounded}
 \uses{def:metric-topology}
-\source{\cite[Section~4.3, p.~266]{Engelking1989}; \cite[p.~311]{Hausdorff1914}}
+\origin{\cite[Section~4.3, p.~266]{Engelking1989}; \cite[p.~311]{Hausdorff1914}}
 Let $X$ be a pseudometric space. A set $A\subseteq X$ is \emph{totally bounded} if for every $\varepsilon>0$ there is a finite set $F\subseteq X$ with $A\subseteq\bigcup_{x\in F}B(x,\varepsilon)$. The space $X$ is \emph{totally bounded} if the set $X$ is totally
 bounded.
 \end{definition}
 
 \begin{proposition}[Totally bounded sets]\label{prop:totally-bounded-sets}
 \uses{def:totally-bounded, def:bounded-set, def:separable, def:interior-closure, def:compact-space, def:proper-metric-space, prop:metric-convergence, prop:finite-product-metric, def:subspace}
-\source{\cite[Theorem~4.3.2]{Engelking1989}; \cite[Theorem~4.3.27]{Engelking1989};
+\origin{\cite[Theorem~4.3.2]{Engelking1989}; \cite[Theorem~4.3.27]{Engelking1989};
   \cite[Exercise~4.3.A(b)]{Engelking1989}}
 Let $X$ be a pseudometric space and $A\subseteq X$.
 \begin{enumerate}
@@ -47,7 +47,7 @@ increase distances.
 
 \begin{theorem}[Criteria for total boundedness]\label{thm:totally-bounded-criteria}
 \uses{def:totally-bounded, def:bounded-set, def:cauchy-sequence}
-\source{\cite[Exercise~4.3.A(a)]{Engelking1989}; \cite[Theorem~I, p.~311]{Hausdorff1914}}
+\origin{\cite[Exercise~4.3.A(a)]{Engelking1989}; \cite[Theorem~I, p.~311]{Hausdorff1914}}
 Let $X$ be a pseudometric space. For a set $A\subseteq X$ the following are equivalent:
 \begin{enumerate}
 \item[(a)] $A$ is totally bounded;
@@ -74,7 +74,7 @@ is infinite, and it contradicts (d).
 
 \begin{theorem}[Compactness in pseudometric spaces]\label{thm:compact-metric-spaces}
 \uses{def:metric-topology, def:compact-space, def:countably-compact, def:sequentially-compact, def:cauchy-sequence, def:totally-bounded, def:countability-axioms}
-\source{\cite[Theorem~4.1.17]{Engelking1989}; \cite[Theorems~4.3.27--4.3.29]{Engelking1989}}
+\origin{\cite[Theorem~4.1.17]{Engelking1989}; \cite[Theorems~4.3.27--4.3.29]{Engelking1989}}
 Let $X$ be a pseudometric space. For a set $A\subseteq X$ the following are equivalent:
 \begin{enumerate}
 \item[(a)] $A$ is compact;
@@ -100,7 +100,7 @@ A compact pseudometric space is separable by (d) and Proposition~\ref{prop:total
 
 \begin{corollary}[Compact sets in complete spaces]\label{cor:compact-closure-complete}
 \uses{def:cauchy-sequence, def:totally-bounded, def:compact-space, def:interior-closure}
-\source{\cite[Corollary~4.3.30]{Engelking1989}}
+\origin{\cite[Corollary~4.3.30]{Engelking1989}}
 Let $X$ be a complete pseudometric space and $A\subseteq X$. Then $\overline{A}$ is compact if and only if $A$ is totally bounded. If $X$ is a metric space, $A$ is compact if and only if it is closed and totally bounded.
 \end{corollary}
 
@@ -112,7 +112,7 @@ metric space and $A$ is compact, then $A$ is complete, hence closed (Proposition
 
 \begin{theorem}[Lebesgue numbers]\label{thm:lebesgue-number}
 \uses{def:metric-topology, def:compact-space, def:bounded-set}
-\source{\cite[Theorem~4.3.31]{Engelking1989}}
+\origin{\cite[Theorem~4.3.31]{Engelking1989}}
 Let $X$ be a pseudometric space, $K\subseteq X$ a compact set, and $(U_i)_{i\in I}$ a family of open subsets of $X$ with $K\subseteq\bigcup_{i\in I}U_i$. There is $\varepsilon>0$ such that for every $x\in K$ there is $i\in I$ with $B(x,\varepsilon)\subseteq U_i$. In particular every set
 $A\subseteq X$ that meets $K$ and has a diameter less than $\varepsilon$ is contained in some $U_i$.
 \end{theorem}
@@ -126,7 +126,7 @@ $A\subseteq B(y,\varepsilon)$.
 
 \begin{example}\label{ex:compact-metric-spaces}
 \uses{def:totally-bounded, def:cauchy-sequence, def:bounded-set, thm:compact-metric-spaces, ex:metric-spaces, ex:proper-spaces, ex:complete-metric-spaces}
-\source{\cite[Examples~4.3.1 and~4.3.7]{Engelking1989}}
+\origin{\cite[Examples~4.3.1 and~4.3.7]{Engelking1989}}
 \begin{enumerate}
 \item The interval $(0,1)$ with the metric $|x-y|$ is bounded in the proper space $\mathbb{R}$, so it is totally bounded. It is not complete, and it is not compact.
 \item An infinite set with the discrete metric is complete and bounded, but it is not totally bounded, because it is not covered by finitely many balls of radius $1$.

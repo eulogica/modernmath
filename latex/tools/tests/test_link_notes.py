@@ -25,6 +25,8 @@ RAW = ("for the bounds 2^{-N} it contains that (b) implies (a).",
        "genericMonicPoly n is the polynomial x^n + y_{n-1}x^{n-1} + ... + y_0 with variables",
        "the map $x \\mapsto x^2$ is continuous",
        "a space \\mathbb{R} with its usual topology",
+       "written by Fr\\'ed\\'eric Dupuis",
+       "the \\v{C}ech complex",
        "the statement of \\ref{thm:tychonoff}, without a word before it")
 SHOWN = ("for the bounds 2⁻ᴺ it contains that (b) implies (a).",
          "the polynomial xⁿ + yₙ₋₁xⁿ⁻¹ + … + y₀",

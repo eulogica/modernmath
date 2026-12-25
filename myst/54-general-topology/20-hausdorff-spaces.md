@@ -65,12 +65,21 @@ Let $X$ be a topological space.
 1. The space $X$ is a *Hausdorff space*, or a *$T_2$ space*, if every two
    distinct points of $X$ have disjoint neighbourhoods.
 1. The space $X$ is an *$R_1$ space*, or *preregular*, if every two points of $X$ that are
-   not inseparable have disjoint neighbourhoods. Equivalently, the closures of two points
-   have disjoint neighbourhoods if they do not coincide.
+   not inseparable have disjoint neighbourhoods. Equivalently, if two points of $X$ have
+   different closures, then these closures have disjoint neighbourhoods.
 1. The space $X$ is a *$T_{2\frac12}$ space*, or a *Urysohn space*, if every
    two distinct points of $X$ have neighbourhoods $U$ and $V$ with
    $\overline{U}\cap\overline{V}=\emptyset$.
 
+The two conditions in (2) are equivalent. Two points are inseparable if and only if their closures coincide
+({prf:ref}`prop-inseparable-points`), and disjoint
+neighbourhoods of the closures are disjoint neighbourhoods of the points. Conversely, let
+$X$ be an $R_1$ space, and let $U$ be an open set that contains a point $x$. If
+$z\in\overline{\{x\}}$, then every neighbourhood of $z$ contains $x$
+({prf:ref}`prop-specialisation-criteria`), so $x$ and $z$ have no disjoint
+neighbourhoods; hence they are inseparable, and $z\in U$. So
+$\overline{\{x\}}\subseteq U$. Two points with different closures are not inseparable, so
+they have disjoint open neighbourhoods, and these are neighbourhoods of the closures.
 :::
 
 :::{prf:theorem} Characterisations of Hausdorff spaces

@@ -24,7 +24,8 @@ $E$-class is meagre.
 :label: thm-invariant-maps-constant
 
 Let $G$ be a Polish group and $X$ a Polish $G$-space such that $E^X_G$ is
-generically ergodic, and let $f$ be a Baire measurable map from a comeagre
+generically ergodic, and let $f$ be a Baire measurable map
+({prf:ref}`def-baire-property`) from a comeagre
 subset of $X$ to $2^{\mathbb{N}}$ that is $G$-invariant, that is,
 $f(x)=f(y)$ whenever $x\mathrel{E^X_G}y$. Then $f$ is constant on a comeagre
 subset of $X$. The same holds for Baire measurable invariant maps into $\mathbb{R}$ when every orbit
@@ -97,7 +98,8 @@ homomorphism, so $f(x_1)\mathrel{F}f(x_2)$ for all $x_1,x_2$ in some comeagre se
 $C$. Since $X$ is a nonempty Polish space, $C$ is not meagre, and in particular
 not empty ({prf:ref}`thm-baire-category`). As $f$ is a reduction, $C$ would
 lie in the $E$-class of any of its points, which is meagre, a contradiction.
-The same argument applies on a comeagre subset of $X$.
+The same argument applies on a comeagre subset of $X$. A Borel reduction is Baire
+measurable ({prf:ref}`prop-baire-property` (1)), so $E\not\leq_BF$.
 :::
 
 :::{prf:remark}

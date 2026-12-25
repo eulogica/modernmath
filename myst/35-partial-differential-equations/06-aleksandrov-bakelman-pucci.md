@@ -1,5 +1,5 @@
 (sec-aleksandrov-bakelman-pucci)=
-# The Aleksandrov–Bakelman--Pucci estimate
+# The Aleksandrov–Bakelman–Pucci estimate
 
 The Aleksandrov–Bakelman–Pucci estimate bounds a function by its boundary values and by an integral of the determinant of its second derivatives. The integral extends only over the points at which the graph of the function lies below a tangent hyperplane.
 For a solution of an elliptic equation in non-divergence form the determinant can be compared with the right-hand side of the equation. If for example $-\Delta u\le f$ in a bounded open set and $u\le0$ on the boundary, then $u$ is at most a constant multiple of the $L^n$ norm of $f^+$. The constant depends only on the dimension

@@ -88,7 +88,7 @@ the following are equivalent:
    homomorphism $\sigma\colon L\to G$, and a liftable homomorphism
    $\psi\colon L\to H$ with $\varphi=\psi\circ\sigma^{-1}$;
 1. the graph of $\varphi$ is an analytic subgroup of $G\oplus H$;
-1. $\varphi$ has a Baire measurable lift.
+1. $\varphi$ has a Baire measurable lift ({prf:ref}`def-baire-property`).
 
 If $\hat G$ is non-Archimedean, these conditions are also equivalent to
 $\varphi$ being continuously definable.

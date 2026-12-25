@@ -6,10 +6,11 @@ description: "Group theory and geometric group theory, including profinite and h
 # Group theory and generalizations
 
 This area of [ModernMath](#sec-modernmath) is the area 20-XX of MSC2020, the
-Mathematics Subject Classification. Its pages treat automorphism groups of
+Mathematics Subject Classification. Its pages treat group actions, Sylow's theorems on
+finite groups, solvable and nilpotent groups, the simplicity of the alternating groups, automorphism groups of
 countable structures, profinite groups, groups acting on trees, and one-sided orders on
 groups, generators and relations, the geometric group theory of small cancellation, quasi-isometries,
-hyperbolic groups, word metrics, and growth, the homology and cohomology of groups, and the classification of finitely generated groups and of
+hyperbolic groups, word metrics, and growth, the homology and cohomology of groups, their bounded cohomology, and the classification of finitely generated groups and of
 countable abelian groups, measured by Borel reducibility.
 Permanent tags assigned in this area begin with E; items that already had a
 tag keep it.
@@ -18,11 +19,15 @@ Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes;
 the [front page](#sec-modernmath) shows these groups, and the
 [tree of ModernMath](https://modernmath.com/msc/20-XX/) shows the area with its sub-areas and
 subjects. *20Bxx Permutation groups* treats
-[automorphism groups of countable structures](#sec-automorphism-groups). *20Exx Structure and
+[group actions](#sec-group-actions), with the orbit–stabiliser theorem, the class equation, and Cauchy's theorem,
+[primitive permutation groups and the simplicity of the alternating groups](#sec-primitive-groups), and
+[automorphism groups of countable structures](#sec-automorphism-groups). *20Dxx Abstract finite groups* treats
+[finite $p$-groups and Sylow's theorems](#sec-sylow-theorems). *20Exx Structure and
 classification of infinite or finite groups* treats
 [groups acting on trees](#sec-groups-acting-on-trees), with amalgamated free products, HNN
 extensions, and graphs of groups, and [profinite groups](#sec-profinite). *20Fxx Special aspects
-of infinite or finite groups* turns to [left-orderable groups](#sec-left-orderable) and
+of infinite or finite groups* begins with [solvable groups, composition series, and the Jordan–Hölder theorem](#sec-solvable-groups)
+and with [nilpotent groups and the Frattini subgroup](#sec-nilpotent-groups). It turns to [left-orderable groups](#sec-left-orderable) and
 [the criteria for left-orderability](#sec-orderability-criteria), the
 [realisation of orders by actions on the line](#sec-dynamical-realisation),
 [Conradian orders](#sec-conradian), and [spaces of orders](#sec-spaces-of-orders); then to
@@ -33,11 +38,14 @@ of infinite or finite groups* turns to [left-orderable groups](#sec-left-orderab
 [Cayley graphs and word metrics](#sec-cayley-graphs), and the [growth of groups](#sec-growth-of-groups), and ends with the
 [classification of finitely generated groups](#sec-fg-groups-classification) up to isomorphism,
 commensurability, virtual isomorphism, and quasi-isometry. *20Jxx Connections of group theory with homological algebra and category theory* treats the
-[homology and cohomology of groups](#sec-homology-of-groups). *20Kxx Abelian groups* treats the
+[homology and cohomology of groups](#sec-homology-of-groups), their [bounded cohomology](#sec-bounded-cohomology-of-groups) and
+[$\ell^1$-homology](#sec-l1-homology-of-groups), which rest on the [normed chain complexes](#sec-normed-chain-complexes) of the area
+Functional analysis, and [quasimorphisms](#sec-quasimorphisms). *20Kxx Abelian groups* treats the
 [classification of countable abelian groups](#sec-abelian-classification), from the Ulm
 invariants and the types of the groups of rank one to the torsion-free groups of finite rank and
 the Borel completeness of torsion-free abelian groups.
 
+[](#sec-sylow-theorems) treats the finite case of Sylow's theorems for [profinite groups](#sec-profinite).
 [](#sec-automorphism-groups) continues the
 [non-Archimedean groups](#sec-non-archimedean) of the area
 [Topological groups, Lie groups](#sec-about-topological-groups), and
@@ -54,7 +62,10 @@ pages on classification rest on the
 [classification by countable structures](#sec-countable-structures) of the area
 [Mathematical logic and foundations](#sec-about-mathematical-logic).
 
-**Conventions.** On the pages about orders, groups are written
+**Conventions.** In [](#sec-group-actions), [](#sec-sylow-theorems), [](#sec-solvable-groups), [](#sec-nilpotent-groups),
+and [](#sec-primitive-groups), groups are written multiplicatively, with identity $1$, and they may be infinite unless a statement
+says that they are finite. They act from the left, and permutations are composed from right to left. Commutators are
+$[g,h]=ghg^{-1}h^{-1}$. On the pages about orders, groups are written
 multiplicatively, with identity $1$, except that abelian groups may be written
 additively. An order on a group $G$ is a strict total order $<$ of its
 elements; it is a *left order* if $g<h$ implies $fg<fh$, a *right order* if
@@ -73,7 +84,7 @@ graphs are those of {prf:ref}`def-serre-graph`, with an
 inverse for every edge; metric graphs, such as Cayley graphs, have edges of length one;
 and actions of groups on metric spaces are by isometries. In [](#sec-cayley-graphs)
 graphs are those of {prf:ref}`def-graph`, without loops and multiple edges.
-In [](#sec-homology-of-groups) modules over a group are left modules.
+In [](#sec-homology-of-groups) and the three pages after it modules over a group are left modules.
 
 ```{toctree}
 :maxdepth: 1
@@ -83,6 +94,11 @@ In [](#sec-homology-of-groups) modules over a group are left modules.
 ```
 
 % history
+
+Burnside's book of 1897 is an early account of the theory of finite groups. According to its preface, this theory may be said to date from the time of Cauchy,
+and Galois introduced normal subgroups and the division of groups into simple and composite ones (Preface of {cite}`Burnside1897`). Sylow
+published his theorems on the subgroups of prime power order in 1872 {cite:p}`Sylow1872`, and in 1885 Frattini introduced the subgroup that bears his name {cite:p}`Frattini1885`.
+The pages on these subjects follow the book of Robinson {cite:p}`Robinson1996`.
 
 Schreier and Ulam determined the normal subgroups of the group of all permutations of
 $\mathbb{N}$ in 1933 {cite:p}`SchreierUlam1933`. That the topology of this group comes from its
@@ -112,7 +128,8 @@ Acylindrically hyperbolic groups, defined by Osin in 2016 {cite:p}`Osin2016`, ex
 methods to a much larger class.
 
 The homology and cohomology groups of a group were defined between 1943 and 1945, by Eilenberg and Mac Lane
-{cite:p}`EilenbergMacLane1945` and independently by Freudenthal, Hopf, and Eckmann (Section 2.2 of {cite}`Weibel1999`).
+{cite:p}`EilenbergMacLane1945Relations` and independently by Freudenthal, Hopf, and Eckmann (Section 2.2 of {cite}`Weibel1999`). Bounded cohomology goes back to Johnson {cite:p}`Johnson1972` and
+Trauber, and the paper of Gromov of 1982 {cite:p}`Gromov1982` made it a subject of its own (Introduction of {cite}`Frigerio2017`).
 
 Ulm classified the countable torsion abelian groups in 1933 {cite:p}`Ulm1933`, and Baer the
 torsion-free groups of rank one in 1937 {cite:p}`Baer1937`. The theory of Borel reducibility

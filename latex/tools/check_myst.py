@@ -1,0 +1,431 @@
+#!/usr/bin/env python3
+r"""Find LaTeX that stands outside formulas in the MyST pages, where readers would see it.
+
+MyST typesets LaTeX in formulas only. Elsewhere it shows a command as it is written, and it
+drops the backslash before a punctuation mark, so that Fr\'ed\'eric becomes Fr'ed'eric.
+check_site.py reads the built site, at the end of a build of more than an hour, and cannot
+recognise what has lost its backslash. This check reads the sources, in a few seconds, at the
+start of the build. In the text, the titles, the captions, the alternative texts and the front
+matter of the pages it finds
+
+* reference: \ref, \eqref, \cref, \cite..., \label;
+* accent: accents and letters written as commands, such as \'e, \v{C}, \u{\i}, \o, \ss;
+* display: \[...\], \(...\), and environments that MyST does not read as formulas;
+* formula: a $ or $$ without its partner, and _{ or ^{ outside formulas;
+* label: the label of a display that comes straight after a line of text, which MyST shows
+  as text: it needs a blank line before the display;
+* command: any other command, \, and \; among them.
+
+It splits a page into blocks, and a block into text, formulas and code, by the rules of mystmd
+(markdown-it with its plugins), because these rules decide what is a formula:
+
+* \begin{equation*} and the other environments of ENVIRONMENTS are formulas by themselves, with no
+  $$ around them, also straight after a line of text;
+* for the same reason a display straight after a line of text is cut if one of its lines begins
+  with one of them, such as \begin{pmatrix}: MyST takes the matrix out of the paragraph and leaves
+  the two $$. A line that opens a list ("- b"), a heading ("=" alone) or another block cuts it in
+  the same way. A display after a blank line is safe from this, but a blank line inside it ends it.
+
+Usage: python3 latex/tools/check_myst.py [PAGE ...]    # such as 54-general-topology/19-t0-t1-spaces
+"""
+import collections
+import re
+import sys
+from pathlib import Path
+
+MYST = Path(__file__).resolve().parents[2] / "myst"
+
+# The environments that MyST reads as formulas without $$ (markdown-it-amsmath).
+ENVIRONMENTS = ("equation", "multline", "gather", "align", "alignat", "flalign", "matrix", "pmatrix",
+                "bmatrix", "Bmatrix", "vmatrix", "Vmatrix", "eqnarray")
+ENVIRONMENT = re.compile(r"\\begin\{((?:%s)\*?)\}" % "|".join(ENVIRONMENTS))
+LABELLED = re.compile(r"\$\$\s*\([^)$]+\)$")   # the last line of a display with a label
+# Directives whose body is not MyST, and those whose argument is not text.
+LITERAL = {"code", "code-block", "code-cell", "sourcecode", "math", "raw", "toctree", "bibliography",
+           "mermaid", "iframe", "image", "include", "literalinclude", "embed", "anywidget"}
+ADDRESS = LITERAL | {"figure"}
+SHOWN_OPTIONS = {"alt", "title", "caption"}
+DIRECTIVE = re.compile(r"\{\s*([^}\s]+)[^}]*\}\s*(.*)")
+OPTION = re.compile(r":([\w-]+):(.*)")
+FENCE = re.compile(r"(:{3,}|~{3,}|`{3,}(?=[^`]*$))(.*)")
+ITEM = re.compile(r"(?:[-+*]|(\d{1,9})[.)])(?= |$)")
+DEFINITION = re.compile(r"[:~] +(?=\S)")
+UNDERLINE = re.compile(r"=+|-+")
+REFERENCE = re.compile(r"\[[^\]]+\]:\s*\S+(?:\s+(?:\"[^\"]*\"|'[^']*'|\([^)]*\)))?")
+HTML_BLOCKS = """address article aside base basefont blockquote body caption center col colgroup dd details
+dialog dir div dl dt fieldset figcaption figure footer form frame frameset h1 h2 h3 h4 h5 h6 head header hr
+html iframe legend li link main menu menuitem nav noframes ol optgroup option p param section source summary
+table tbody td tfoot th thead title tr track ul""".split()
+TAG = (r"<(?:[A-Za-z][\w-]*(?:\s+[A-Za-z_:][\w:.-]*(?:\s*=\s*(?:[^\s\"'=<>`]+|'[^']*'|\"[^\"]*\"))?)*\s*/?"
+       r"|/[A-Za-z][\w-]*\s*)>")
+# The lines that end the paragraph before them, by what they open. Tables and lists have conditions
+# of their own (Page.opens).
+OPENS = re.compile(r"""
+    (?P<fence>:{3,}|~{3,}|`{3,}[^`]*$)
+  | (?P<comment>%%)
+  | (?P<quotation>>)
+  | (?P<break>\+(?:\ *\+){2,})
+  | (?P<target>\([\w|@<>*./+:-]{1,100}\)=$)
+  | (?P<rule>([-*_])(?:\ *\7){2,}$)
+  | (?P<heading>\#{1,6}(?:\ |$))
+  | (?P<footnote>\[\^[^\s\]]+\]:)
+  | (?P<html><(?:(?i:script|pre|style|textarea)(?=[\s>]|$)|!--|\?|![A-Z]|!\[CDATA\[|/?(?i:%s)(?=\s|/?>|$)))
+""" % "|".join(HTML_BLOCKS), re.X)
+NAMES = {"fence": "a directive or code", "comment": "a comment", "quotation": "a quotation",
+         "break": "a break", "target": "the label of a section", "rule": "a line across the page",
+         "heading": "a heading", "footnote": "a footnote", "html": "HTML"}
+
+# The parts of a text that MyST does not show as they are written.
+SPECIAL = re.compile(r"[\\$`{<\]]")
+ROLE = re.compile(r"\{\s*([^}]+?)\s*\}(`+)(?!`)(.+?)(?<!`)\2(?!`)", re.S)
+HTML = re.compile(TAG + r"|<!--.*?-->|<[A-Za-z][\w+.-]{1,31}:[^<>\s]*>", re.S)
+ADDRESS_OF_LINK = re.compile(r"\]\(\s*(?:<[^<>\n]*>|(?:[^\s()\\]|\\.|\([^\s()]*\))*)"
+                             r"(?:\s+(?:\"[^\"]*\"|'[^']*'|\([^()]*\)))?\s*\)")
+MARKS = "'`\"^~=.[](),;/-"   # the marks that follow the backslash in a command that FAULT knows
+DISPLAY = "\ufffc"   # stands for the end of a display
+FAULT = re.compile(r"""
+    (?P<reference>\\(?:[Cc]ite[A-Za-z]*|(?:eq|c|C|auto|page|cpage|name|Name|v|V)?ref|label|tag)(?![A-Za-z]))
+  | (?P<accent>\\(?:['`"^~=.]|[uvHtcdbkr](?![A-Za-z])\s*)(?:\{\\?[^\W\d_]+\}|\{?\\?[^\W\d_])
+      | \\(?:[oOlLij]|ss|SS|ae|AE|oe|OE|aa|AA|dh|DH|th|TH|dj|DJ|ng|NG)(?![A-Za-z]))
+  | (?P<display>\\[\[\]()] | \\(?:begin|end)(?![A-Za-z]))
+  | (?P<command>\\[A-Za-z]+ | \\[,;/] | (?<=[A-Za-z])\\-(?=[A-Za-z]))
+  | (?P<formula>\$ | [_^]\{)
+  | (?P<label>\ufffc[ ]*\([\w.:]+-[\w.:-]+\)[ ]*$)
+""", re.X | re.M)
+ADVICE = {
+    "reference": "write {prf:ref}`thm-a`, [](#sec-a), {eq}`eq-a` or {cite:p}`Key` (AGENTS.md, \"MyST version\")",
+    "accent": "write the letter itself, such as é or Č",
+    "display": "MyST reads formulas between $...$ or $$...$$",
+    "command": "MyST shows commands outside formulas as they are written",
+    "formula": "a $ without its partner in this paragraph, or a part of a formula outside one",
+    "label": "MyST shows this label as text: leave a blank line before the display",
+}
+
+# A piece of text: its first line, what ended it before its paragraph did (the line and its name),
+# whether it follows the block before it with no blank line, and, where MyST typesets no formulas,
+# the reason.
+Piece = collections.namedtuple("Piece", "line text cut follows plain", defaults=(None, False, ""))
+
+
+class Page:
+    """The pieces of text of a page or of the body of a directive, by the rules of mystmd for blocks.
+    A method that reads a block returns the line after it."""
+
+    def __init__(self, lines, first, pieces, follows=False):
+        self.lines = [line.expandtabs(4).rstrip() for line in lines]
+        self.text = [line.strip() for line in self.lines]
+        self.column = [len(line) - len(text) for line, text in zip(self.lines, self.text)]
+        self.first, self.pieces, self.follows = first, pieces, follows
+        self.definitions = 0   # how many definitions of a definition list are open
+        self.blocks(0, len(lines), 0)
+
+    def add(self, i, text, cut=None, plain=""):
+        follows = bool(self.text[i - 1]) if i else self.follows
+        self.pieces.append(Piece(self.first + i, text, cut, follows, plain))
+
+    def blocks(self, i, end, indent):
+        """The blocks from line i on that are indented by indent or more: the content of a list item,
+        or the whole page."""
+        while i < end and (not self.text[i] or self.column[i] >= indent):
+            i = self.block(i, end, indent) if self.text[i] else i + 1
+        return i
+
+    def block(self, i, end, indent):
+        text = self.text[i]
+        if self.table(i, end, indent):
+            return self.rows(i, end, indent)
+        if self.column[i] - indent >= 4:
+            k = i
+            while k < end and (not self.text[k] or self.column[k] - indent >= 4):
+                k += 1
+            self.add(i, "\n".join(self.text[i:k]), plain="a line indented by four spaces or more is code")
+            return k
+        if m := FENCE.match(text):
+            return self.fence(i, end, indent, *m.groups())
+        if text.startswith("$$") and (k := self.display(i, end)):
+            return k
+        if (m := ENVIRONMENT.match(text)) and (k := self.environment(i, m.group(1))):
+            return k
+        opens = OPENS.match(text)
+        kind = opens.lastgroup if opens else ""
+        if kind in ("comment", "break", "target", "rule"):
+            return i + 1
+        if kind == "heading":
+            self.add(i, " " * opens.end() + text[opens.end():])
+            return i + 1
+        if kind == "quotation":
+            k = i
+            while k < end and self.text[k]:
+                if self.text[k][0] != ">" and self.opens(k, end, indent, paragraph=False):
+                    break
+                k += 1
+            lines = [re.sub(r"^> ?", "", line) for line in self.text[i:k]]
+            Page(lines, self.first + i, self.pieces, follows=i > 0 and bool(self.text[i - 1]))
+            return k
+        if kind == "footnote":
+            self.text[i], self.column[i] = text[opens.end():].lstrip(), indent + 4
+            return self.blocks(i, end, indent + 4)
+        if m := ITEM.match(text):
+            content = text[m.end():].lstrip()
+            gap = len(text) - m.end() - len(content)
+            inner = self.column[i] + m.end() + (gap if content and gap <= 4 else 1)
+            self.text[i], self.column[i] = content, self.column[i] + m.end() + gap
+            if not content and i + 1 < end and not self.text[i + 1]:
+                return i + 2
+            return self.blocks(i, end, inner)
+        if REFERENCE.fullmatch(text):
+            return i + 1
+        if kind == "html" or re.fullmatch(TAG, text):
+            return self.html(i, end, indent)
+        return self.paragraph(i, end, indent)
+
+    def opens(self, i, end, indent, paragraph=True):
+        """What line i opens, if it ends the paragraph (or else the quotation or table) before it."""
+        text, deep = self.text[i], self.column[i] - indent
+        if deep >= 4:
+            return None
+        if paragraph and self.table(i, end, indent):
+            return "a table"
+        if (m := ENVIRONMENT.match(text)) and self.environment(i, m.group(1)):
+            return "a formula of its own"
+        if m := OPENS.match(text):
+            return NAMES[m.lastgroup]
+        m = ITEM.match(text)
+        if m and (deep < 0 or not paragraph or m.group(1) in (None, "1") and text[m.end():]):
+            return "an item of a list"
+        return "a definition" if self.definitions and DEFINITION.match(text) else None
+
+    def paragraph(self, i, end, indent):
+        """A paragraph, a heading underlined with = or -, or a term with its definitions."""
+        k, cut = i + 1, None
+        while k < end and self.text[k]:
+            if self.column[k] - indent < 4:
+                if self.column[k] >= indent and UNDERLINE.fullmatch(self.text[k]):
+                    self.add(i, "\n".join(self.text[i:k]), (self.first + k, "the underline of a heading"))
+                    return k + 1
+                cut = self.opens(k, end, indent)
+                if cut:
+                    break
+            k += 1
+        d = i + 1 if i + 1 < end and self.text[i + 1] else i + 2
+        if d < end and self.column[d] >= indent and DEFINITION.match(self.text[d]):
+            self.add(i, self.text[i], (self.first + d, "a definition"))
+            self.definitions += 1
+            while d < end and self.column[d] >= indent and (m := DEFINITION.match(self.text[d])):
+                inner = self.column[d] + 2
+                self.text[d], self.column[d] = self.text[d][m.end():], self.column[d] + m.end()
+                d = self.blocks(d, end, inner)
+            self.definitions -= 1
+            return d
+        self.add(i, "\n".join(self.text[i:k]), cut and (self.first + k, cut))
+        return k
+
+    def display(self, i, end):
+        """The line after the display that $$ opens on line i, or None if nothing closes it."""
+        text = self.text[i]
+        if len(text) > 3 and (text.endswith("$$") or LABELLED.search(text)):
+            return i + 1
+        for k in range(i + 1, end):
+            if self.text[k].endswith("$$") or LABELLED.search(self.text[k]):
+                return k + 1
+            if not self.text[k]:
+                return None
+        return None
+
+    def environment(self, i, name):
+        """The line after the \\end{name} that closes the environment of line i, or None."""
+        close = "\\end{%s}" % name
+        return next((k + 1 for k in range(i, len(self.text)) if close in self.text[k]), None)
+
+    def fence(self, i, end, indent, fence, info):
+        """A directive or code between fences."""
+        k, after = i + 1, None
+        while k < end and (not self.text[k] or self.column[k] >= indent):
+            if (len(self.text[k]) >= len(fence) and self.text[k].strip(fence[0]) == ""
+                    and self.column[k] - indent < 4):
+                after = k + 1
+                break
+            k += 1
+        after = after or k
+        m = DIRECTIVE.match(info.strip())
+        if not m:
+            if fence[0] == ":":
+                body = "\n".join(["", *self.text[i + 1:k]])
+                self.add(i, body, plain="::: without the name of a directive opens code")
+            return after
+        name, argument = m.groups()
+        if name not in ADDRESS and argument:
+            self.add(i, argument)
+        start = i + 1
+        if start < k and self.text[start] == "---":   # options in YAML
+            start = next((n + 1 for n in range(start + 1, k) if self.text[n] == "---"), k)
+        while start < k and (m := OPTION.match(self.text[start])):
+            if m.group(1) in SHOWN_OPTIONS:
+                self.add(start, m.group(2), plain=f"the option :{m.group(1)}: is plain text")
+            start += 1
+        if name not in LITERAL and start < k:
+            Page([line[min(self.column[i], len(line) - len(line.lstrip())):] for line in self.lines[start:k]],
+                 self.first + start, self.pieces)
+        return after
+
+    def html(self, i, end, indent):
+        """A block of HTML, to a blank line or, for a comment, a script and the like, to its end."""
+        text = self.text[i]
+        m = re.match(r"<(?:(script|pre|style|textarea)\b|!--|\?|!\[CDATA\[|!)", text, re.I)
+        close = m and (f"</{m.group(1).lower()}>" if m.group(1) else
+                       {"<!--": "-->", "<?": "?>", "<![CDATA[": "]]>", "<!": ">"}[m.group(0)])
+        k = i
+        while k < end and (not self.text[k] or self.column[k] >= indent):
+            if close and close in self.text[k].lower():
+                return k + 1
+            if not close and not self.text[k]:
+                break
+            k += 1
+        if not close:
+            words = re.sub(r"<[^>]*>", lambda m: re.sub(r"[^\n]", " ", m.group(0)), "\n".join(self.text[i:k]))
+            self.add(i, words, plain="MyST reads no formulas in HTML")
+        return max(k, i + 1)
+
+    def table(self, i, end, indent):
+        """The number of columns of the table that line i opens, or 0."""
+        if i + 1 >= end or "|" not in self.text[i] or not re.fullmatch(r"(?:[|:]|-[-|:])[-|: ]+", self.text[i + 1]):
+            return 0
+        if not 0 <= self.column[i + 1] - indent < 4 or self.column[i] - indent >= 4:
+            return 0
+        rule = self.text[i + 1].strip("|").split("|")
+        good = all(re.fullmatch(r"\s*:?-+:?\s*", cell) for cell in rule)
+        return len(rule) if good and len(rule) == len(cells(self.text[i])) else 0
+
+    def rows(self, i, end, indent):
+        columns = self.table(i, end, indent)
+        k = i
+        while k < end and self.text[k] and 0 <= self.column[k] - indent < 4:
+            if k > i + 1 and self.opens(k, end, indent, paragraph=False):
+                break
+            for cell in cells(self.text[k])[:columns] if k != i + 1 else ():
+                self.add(k, cell)
+            k += 1
+        return k
+
+
+def cells(row):
+    """The cells of a row of a table: a | in a formula divides them too, unless it is written \\|."""
+    found = [cell.replace("\\|", "|") for cell in re.split(r"(?<!\\)\|", row)]
+    return found[not found[0]:len(found) - (not found[-1])]
+
+
+def closing(text, at, mark):
+    """The place after the mark, $ or $$, that closes a formula whose content begins at at, or 0."""
+    k = text.find("$", at)
+    while k >= 0:
+        back = k
+        while back > 0 and text[back - 1] == "\\":
+            back -= 1
+        if (k - back) % 2 == 0 and text.startswith(mark, k):
+            return k + len(mark) if k > at else 0
+        k = text.find("$", k + 1)
+    return 0
+
+
+def blank(text):
+    return re.sub(r"[^\n]", " ", text)
+
+
+def shown(text):
+    """The text of a piece, with spaces for its formulas, its code, its tags, the names of its roles,
+    the addresses of its links and the marks that are escaped. A $ that remains opens no formula."""
+    out, at, brackets = [], 0, 0
+    while m := SPECIAL.search(text, at):
+        k, c = m.start(), m.group(0)
+        out.append(text[at:k])
+        brackets += out[-1].count("[")
+        to, instead = k + 1, c
+        if c == "\\":
+            follows = text[k + 1:k + 2]
+            if follows == "\\":
+                to, instead = k + 2, " \\"
+            elif follows and not follows.isalnum() and not follows.isspace():
+                to = k + 2
+                instead = c + follows if follows in MARKS else "  "
+        elif c == "$":
+            mark = "$$" if text.startswith("$$", k) else "$"
+            if end := closing(text, k + len(mark), mark):
+                to, instead = end, blank(text[k:end - 1]) + (DISPLAY if mark == "$$" else " ")
+        elif c == "`":
+            run = re.compile(r"`+").match(text, k).group(0)
+            to, instead = k + len(run), run
+            if end := re.compile(r"(?<!`)" + run + r"(?!`)").search(text, to):
+                to, instead = end.end(), blank(text[k:end.end()])
+        elif c == "{" and (role := ROLE.match(text, k)) and text[k - 1:k] != "\\":
+            to, instead = role.end(), blank(role.group(0))
+            if role.group(1).split()[0] not in ("math", "code", "raw"):   # the words of a reference are text
+                a, b = role.start(3) - k, role.end(3) - k
+                instead = instead[:a] + role.group(3) + instead[b:]
+        elif c == "<" and (tag := HTML.match(text, k)):
+            to, instead = tag.end(), blank(tag.group(0))
+        elif c == "]" and brackets:
+            brackets -= 1
+            if link := ADDRESS_OF_LINK.match(text, k):
+                to, instead = link.end(), blank(link.group(0))
+        out.append(instead)
+        at = to
+    return "".join(out) + text[at:]
+
+
+def pieces(text):
+    """The pieces of text of a page, its front matter first."""
+    found = []
+    lines = text.split("\n")
+    first = 0
+    if lines[0].rstrip() == "---" and "---" in (rest := [line.rstrip() for line in lines[1:]]):
+        first = rest.index("---") + 2
+        found += [Piece(n, line.replace('\\"', "  "), plain="the front matter is plain text")
+                  for n, line in enumerate(lines[1:first - 1], 2)]
+    Page(lines[first:], first + 1, found)
+    return found
+
+
+def faults(text):
+    """[(line, kind, words, advice)] for the LaTeX outside formulas in the text of a page."""
+    found = []
+    broken = False   # whether a formula was cut just before: its other half is not a new fault
+    for piece in pieces(text):
+        broken = broken and piece.follows
+        seen = piece.text if piece.plain else shown(piece.text)
+        for m in FAULT.finditer(seen) if "\\" in seen or "$" in seen or "{" in seen or DISPLAY in seen else ():
+            kind, dollar = m.lastgroup, m.group(0) == "$"
+            if dollar and broken:
+                break
+            line = piece.line + seen.count("\n", 0, m.start())
+            words = " ".join(piece.text[max(0, m.start() - 30):m.end() + 40].split())
+            advice = ADVICE[kind]
+            if piece.plain:
+                advice = piece.plain + (": " + advice if kind == "accent" else "")
+            elif dollar and piece.cut:
+                advice = (f"MyST reads line {piece.cut[0]} as {piece.cut[1]}, which cuts the formula: leave a blank "
+                          "line before the $$, or begin that line with something else")
+            found.append((line, kind, words, advice))
+            if dollar:   # what follows it is a formula, or half of one
+                broken = not piece.plain
+                break
+    return found
+
+
+def main(argv):
+    pages = ([MYST / f"{page}.md" for page in argv] if argv else
+             [path for path in sorted([*MYST.glob("*.md"), *MYST.glob("[0-9]*/*.md")])])
+    if missing := [path.relative_to(MYST) for path in pages if not path.is_file()]:
+        sys.exit("no such page: " + ", ".join(map(str, missing)))
+    count = collections.Counter()
+    for path in pages:
+        for line, kind, words, advice in faults(path.read_text(encoding="utf-8")):
+            print(f"myst/{path.relative_to(MYST).as_posix()}:{line}: {kind}: …{words}…: {advice}")
+            count[kind] += 1
+    if count:
+        sys.exit("LaTeX outside formulas in the MyST pages (latex/tools/check_myst.py): "
+                 + ", ".join(f"{n} {kind}" for kind, n in count.most_common()))
+    print(f"No LaTeX outside formulas on the {len(pages)} MyST pages")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])

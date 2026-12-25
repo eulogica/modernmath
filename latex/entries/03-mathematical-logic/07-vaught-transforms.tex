@@ -7,16 +7,20 @@ $A$, the points $x$ such that $g\cdot x\in A$ for many $g$, turn sets into
 invariant sets of the same Borel class.
 
 \begin{definition}[Meagre sets and the Baire property]\label{def:baire-property}
-\uses{thm:baire-category, def:nowhere-dense}
-\source{\cite[Section~2.3]{Gao2009}; \cite[Theorem~2.53]{Hjorth2000};
+\uses{thm:baire-category, def:nowhere-dense, def:analytic}
+\source{\cite[Section~2.3]{Gao2009}; \cite[Definition~8.37]{Kechris1995};
+  \cite[Theorem~21.6]{Kechris1995}; \cite[Theorem~2.53]{Hjorth2000};
   \cite[Section~3.2]{Gao2009}}
 A subset of a topological space $X$ is \emph{meagre} if it is contained in a
 countable union of nowhere dense sets (Definition~\ref{def:nowhere-dense}),
 \emph{non-meagre} if it is not meagre, and \emph{comeagre} if its complement is
 meagre. A set $A\subseteq X$ has the \emph{Baire property} if there is an open
 set $U\subseteq X$ such that the symmetric difference
-$(A\setminus U)\cup(U\setminus A)$ is meagre. Every analytic or coanalytic set
-has the Baire property. For $A\subseteq X$
+$(A\setminus U)\cup(U\setminus A)$ is meagre. If $X$ is a Polish space, every
+analytic and every coanalytic subset of $X$ (Definition~\ref{def:analytic}) has the
+Baire property. A map $f\colon X\to Y$ to a topological space $Y$ is \emph{Baire
+measurable} if $f^{-1}(V)$ has the Baire property for every open set
+$V\subseteq Y$. For $A\subseteq X$
 one writes $\forall^*x\,A(x)$, or $\forall^*x\in X\,A(x)$, if $A$ is comeagre in
 $X$, and $\exists^*x\,A(x)$ if $A$ is non-meagre in $X$.
 \end{definition}

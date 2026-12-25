@@ -184,7 +184,7 @@ uniform limit of continuous maps $K\to Z\setminus A$, a condition that is also t
 extend the map to $Q$ by Dugundji's extension theorem.
 :::
 
-:::{prf:definition} Universal and strongly universal spaces {}
+:::{prf:definition} Universal and strongly universal spaces
 :label: def-toi-universal
 
 Let $\mathcal C$ be a class of separable metrizable spaces. A space $Z$ is

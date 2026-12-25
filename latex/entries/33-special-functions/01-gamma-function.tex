@@ -17,10 +17,10 @@ This page contains
 
 The gamma function is used on Page~\ref{sec:beta-function} to evaluate the beta function.
 
-\paragraph{Conventions.} Integrals are Lebesgue integrals. The \emph{non-positive integers} are $0,-1,-2,\dots$. The exponential function is that of Definition~\ref{def:banach-exponential} for the Banach algebra $\mathbb{C}$, and we also write $e^z$ for $\exp(z)$. An empty product is $1$.
+\paragraph{Conventions.} Integrals are Lebesgue integrals. The \emph{non-positive integers} are $0,-1,-2,\dots$. The exponential function is that of Definition~\ref{def:banach-exponential} for the Banach algebra $\mathbb{C}$, and we also write $e^z$ for $\exp(z)$. The logarithm $\ln$ is its inverse function on $(0,\infty)$, and the number $\pi$ is that of Proposition~\ref{prop:exponential-logarithm-powers}. An empty product is $1$.
 
 \begin{lemma}[Powers with complex exponents]\label{lem:exponential-logarithm}
-\uses{def:banach-exponential}
+\uses{def:banach-exponential, prop:exponential-logarithm-powers, def:holomorphic-function}
 For a real number $x>0$ and $s\in\mathbb{C}$ let $x^s=\exp(s\ln x)$. Let $x,y>0$ and $s,t\in\mathbb{C}$.
 \begin{enumerate}
 \item We have $|x^s|=x^{\operatorname{Re}s}$, $x^{s+t}=x^sx^t$, and $(xy)^s=x^sy^s$. If $s$ is an integer, then $x^s$ is the usual power.
@@ -30,10 +30,10 @@ For a real number $x>0$ and $s\in\mathbb{C}$ let $x^s=\exp(s\ln x)$. Let $x,y>0$
 \end{lemma}
 
 \begin{proof}
-\uses{prop:exponential-continuous, thm:exponential-sum, thm:exponential-derivative}
-(1) The last two equalities follow from Theorem~\ref{thm:exponential-sum}~(1) and $\ln(xy)=\ln x+\ln y$, and with $x^1=x$ the second one gives the claim on integers. For $w\in\mathbb{C}$ we have $|\exp(w)|^2=\exp(w)\exp(\overline w)=\exp(2\operatorname{Re}w)$, so $|\exp(w)|=\exp(\operatorname{Re}w)$. This is the first equality for $w=s\ln x$.
+\uses{prop:exponential-logarithm-powers, prop:exponential-continuous, thm:exponential-sum, prop:complex-exponential, prop:holomorphic-rules}
+(1) The last two equalities follow from Theorem~\ref{thm:exponential-sum}~(1) and $\ln(xy)=\ln x+\ln y$ (Proposition~\ref{prop:exponential-logarithm-powers}~(2)), and with $x^1=x$ the second one gives the claim on integers. For $w\in\mathbb{C}$ we have $|\exp(w)|=\exp(\operatorname{Re}w)$ by Proposition~\ref{prop:complex-exponential}~(3). This is the first equality for $w=s\ln x$.
 
-(2) The logarithm is differentiable with the derivative $\frac1x$, and the exponential function is continuous (Proposition~\ref{prop:exponential-continuous}) and is its own derivative (Theorem~\ref{thm:exponential-derivative}). So the claims follow from the chain rule, because $\exp(s\ln x)\cdot\frac sx=sx^{s-1}$.
+(2) The logarithm is differentiable with the derivative $\frac1x$ (Proposition~\ref{prop:exponential-logarithm-powers}~(2)), and the exponential function is continuous (Proposition~\ref{prop:exponential-continuous}) and is its own derivative (Proposition~\ref{prop:complex-exponential}~(1)). So the claims follow from the chain rule (Proposition~\ref{prop:holomorphic-rules}~(3)), because $\exp(s\ln x)\cdot\frac sx=sx^{s-1}$.
 
 (3) If $\operatorname{Re}s>0$, then $|x^s|=\exp(\operatorname{Re}s\cdot\ln x)\to0$ as $x\to0$, because $\ln x\to-\infty$. Now let $s$ be arbitrary, and let $n\in\mathbb{N}$ with $n>\operatorname{Re}s$. The exponential series gives $e^{cx}\geq(cx)^n/n!$. So $|x^se^{-cx}|\leq n!\,c^{-n}x^{\operatorname{Re}s-n}$, and this tends to $0$ as $x\to\infty$.
 \end{proof}
@@ -89,7 +89,7 @@ By Theorem~\ref{thm:gamma-functional-equation} we have $\Gamma(1)=1=0!$ and $\Ga
 \end{proof}
 
 \begin{theorem}[Poles of the gamma function]\label{thm:gamma-poles}
-\uses{def:gamma-integral}
+\uses{def:gamma-integral, def:holomorphic-function}
 \origin{\cite[Theorems~1.3.1 and~1.3.2]{Aycock2019}}
 The gamma function is holomorphic on the set of the complex numbers that are not non-positive integers. For every $n\in\mathbb{N}$ we have
 \[
@@ -99,7 +99,7 @@ So $\Gamma$ has a simple pole with residue $(-1)^n/n!$ at $-n$, and $|\Gamma(s)|
 \end{theorem}
 
 \begin{proof}
-\uses{lem:exponential-logarithm, prop:gamma-integral-converges, thm:gamma-functional-equation}
+\uses{lem:exponential-logarithm, prop:gamma-integral-converges, thm:gamma-functional-equation, prop:holomorphic-rules}
 We first show that $\Gamma$ is holomorphic for $\operatorname{Re}s>0$. Let $0<a<b$, and let $a<\operatorname{Re}s<b$. The derivative of $e^{-x}x^{s-1}$ with respect to $s$ is $e^{-x}x^{s-1}\ln x$. Let $c=\frac a2$. For $x>0$ we have $|\ln x|\leq\frac1c(x^c+x^{-c})$, because $r\leq e^r$ for every real number $r$, in particular for $r=\pm c\ln x$. So
 \[
 \bigl|e^{-x}x^{s-1}\ln x\bigr|\leq\frac1c\,e^{-x}(x^{a-1}+x^{b-1})(x^c+x^{-c}).
@@ -142,14 +142,16 @@ The number that corresponds to $s+1$ is $m-1$, so $a_n(s+1)\to\Gamma(s+1)$ by th
 \end{proof}
 
 \begin{proposition}[Euler's product for the sine]\label{prop:sine-product}
+\uses{prop:exponential-logarithm-powers, prop:complex-exponential}
 \origin{\cite[Section~1.9.4.1]{Aycock2019}}
-For every $z\in\mathbb{C}$ we have
+For $z\in\mathbb{C}$ let $\sin z=\frac1{2i}(e^{iz}-e^{-iz})$ and $\cos z=\frac12(e^{iz}+e^{-iz})$. For every $z\in\mathbb{C}$ we have
 \[
 \sin(\pi z)=\pi z\lim_{n\to\infty}\prod_{k=1}^n\Bigl(1-\frac{z^2}{k^2}\Bigr).
 \]
 \end{proposition}
 
 \begin{proof}
+\uses{prop:exponential-logarithm-powers, prop:complex-exponential}
 Both sides are $0$ for $z=0$, so let $z\neq0$. For $n\in\mathbb{N}$ let
 \[
 C_n=\int_0^{\pi/2}\cos(2zx)\cos^nx\,dx,\qquad I_n=\int_0^{\pi/2}\cos^nx\,dx.
@@ -174,7 +176,7 @@ The last fraction tends to $0$ as $n\to\infty$, because $\cos\delta<\cos\frac\de
 \end{proof}
 
 \begin{theorem}[Euler's reflection formula]\label{thm:gamma-reflection}
-\uses{def:gamma-integral}
+\uses{def:gamma-integral, prop:exponential-logarithm-powers, prop:sine-product}
 \origin{\cite[Theorem~1.9.2]{Aycock2019}; \cite[Section~8.21]{Rudin1976} (the value at $\frac12$)}
 Let $z\in\mathbb{C}$ not be an integer. Then
 \[
@@ -184,7 +186,7 @@ In particular $\Gamma(\frac12)=\sqrt\pi$. Moreover $\Gamma(s)\neq0$ for every $s
 \end{theorem}
 
 \begin{proof}
-\uses{thm:gamma-limit, prop:sine-product, thm:gamma-functional-equation, prop:gamma-factorial}
+\uses{thm:gamma-limit, prop:sine-product, prop:complex-exponential, thm:gamma-functional-equation, prop:gamma-factorial}
 Let $a_n(s)=n^sn!/(s(s+1)\cdots(s+n))$ as in Theorem~\ref{thm:gamma-limit}. The product of the denominators of $a_n(z)$ and $a_n(1-z)$ is
 \[
 \begin{aligned}
@@ -196,7 +198,7 @@ and the product of the numerators is $n(n!)^2$. So
 \[
 a_n(z)a_n(1-z)=\frac n{n+1-z}\cdot\frac1{z\prod_{k=1}^n\bigl(1-\frac{z^2}{k^2}\bigr)}.
 \]
-As $n\to\infty$, the left-hand side tends to $\Gamma(z)\Gamma(1-z)$ by Theorem~\ref{thm:gamma-limit}. We have $\sin(\pi z)\neq0$, because $z$ is not an integer. So the right-hand side tends to $\pi/\sin(\pi z)$ by Proposition~\ref{prop:sine-product}.
+As $n\to\infty$, the left-hand side tends to $\Gamma(z)\Gamma(1-z)$ by Theorem~\ref{thm:gamma-limit}. We have $\sin(\pi z)\neq0$, because $z$ is not an integer and so $e^{2\pi iz}\neq1$ (Proposition~\ref{prop:complex-exponential}~(4)). So the right-hand side tends to $\pi/\sin(\pi z)$ by Proposition~\ref{prop:sine-product}.
 
 For $z=\frac12$ we get $\Gamma(\frac12)^2=\pi$, and $\Gamma(\frac12)>0$ by Theorem~\ref{thm:gamma-functional-equation}. The formula also shows that $\Gamma(s)\neq0$ if $s$ is not an integer, and for a positive integer $s$ we have $\Gamma(s)=(s-1)!\neq0$ by Proposition~\ref{prop:gamma-factorial}.
 \end{proof}
@@ -246,7 +248,7 @@ Let $s\in\mathbb{C}$ be such that $2s$ is not a non-positive integer. Then
 \end{theorem}
 
 \begin{proof}
-\uses{thm:gamma-functional-equation, thm:gamma-poles, thm:gamma-reflection, thm:bohr-mollerup, def:convex-function}
+\uses{thm:gamma-functional-equation, thm:gamma-poles, thm:gamma-reflection, thm:bohr-mollerup, def:convex-function, thm:identity-theorem}
 For $x>0$ let
 \[
 \varphi(x)=\frac{2^{x-1}}{\sqrt\pi}\,\Gamma\Bigl(\frac x2\Bigr)\Gamma\Bigl(\frac{x+1}2\Bigr).
@@ -257,7 +259,7 @@ Then $\varphi(x)>0$, and $\varphi(1)=\frac1{\sqrt\pi}\Gamma(\frac12)\Gamma(1)=1$
 \]
 The function $\ln\varphi$ is the sum of $\ln\Gamma(\frac x2)$, $\ln\Gamma(\frac{x+1}2)$, and a function of the form $\alpha x+\beta$. The first two are convex by Theorem~\ref{thm:bohr-mollerup}~(1), because $\frac x2$ and $\frac{x+1}2$ are affine functions of $x$, and the third one is affine. A sum of convex functions is convex, so $\ln\varphi$ is convex. Hence $\varphi=\Gamma$ by Theorem~\ref{thm:bohr-mollerup}~(2). For $x=2s$ this is the claim for real $s>0$.
 
-Let $D$ be the set of all $s\in\mathbb{C}$ for which $2s$ is not a non-positive integer. This is a connected open set, and none of the numbers $s$, $s+\frac12$, and $2s$ with $s\in D$ is a non-positive integer. So both sides of the claim are holomorphic functions on $D$ by Theorem~\ref{thm:gamma-poles}. They agree on $(0,\infty)$, hence on $D$ by the identity theorem.
+Let $D$ be the set of all $s\in\mathbb{C}$ for which $2s$ is not a non-positive integer. This is a connected open set, and none of the numbers $s$, $s+\frac12$, and $2s$ with $s\in D$ is a non-positive integer. So both sides of the claim are holomorphic functions on $D$ by Theorem~\ref{thm:gamma-poles}. They agree on $(0,\infty)$, hence on $D$ by the identity theorem (Theorem~\ref{thm:identity-theorem}).
 \end{proof}
 
 \history
