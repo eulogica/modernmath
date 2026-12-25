@@ -11312,6 +11312,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ChartedSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Manifold/ChartedSpace.lean",
+  "kind": "class",
+  "line": 141,
+  "labels": [
+   "def:topological-manifold"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Circle.isCoveringMap_exp",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean",
@@ -88557,6 +88570,110 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SSet",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Basic.lean",
+  "kind": "abbrev",
+  "line": 35,
+  "labels": [
+   "def:simplicial-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.Homotopy",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Homotopy.lean",
+  "kind": "def",
+  "line": 52,
+  "labels": [
+   "def:simplicial-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.KanComplex",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/KanComplex.lean",
+  "kind": "abbrev",
+  "line": 39,
+  "labels": [
+   "def:simplicial-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.KanComplex.hornFilling",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/KanComplex.lean",
+  "kind": "lemma",
+  "line": 44,
+  "labels": [
+   "def:simplicial-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.boundary",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Boundary.lean",
+  "kind": "def",
+  "line": 41,
+  "labels": [
+   "def:simplicial-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.horn",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/Horn.lean",
+  "kind": "def",
+  "line": 32,
+  "labels": [
+   "def:simplicial-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.stdSimplex",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SimplicialSet/StdSimplex.lean",
+  "kind": "def",
+  "line": 39,
+  "labels": [
+   "def:simplicial-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SSet.toTop",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SingularSet.lean",
+  "kind": "def",
+  "line": 65,
+  "labels": [
+   "def:simplicial-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SchwartzMap",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean",
@@ -100822,6 +100939,19 @@
   "line": 38,
   "labels": [
    "prop:singular-homology-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopCat.toSSet",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SingularSet.lean",
+  "kind": "def",
+  "line": 49,
+  "labels": [
+   "def:simplicial-set"
   ],
   "sha256": null,
   "group": 2,
@@ -131344,6 +131474,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "sSetTopAdj",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SingularSet.lean",
+  "kind": "def",
+  "line": 73,
+  "labels": [
+   "prop:singular-simplicial-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "sSupHom.continuous",
   "source": "mathlib",
   "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
@@ -135939,6 +136082,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "HomotopyGroup.bijective_hurewicz",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Homotopy/Hurewicz/Absolute.lean",
+  "kind": "theorem",
+  "line": 164,
+  "labels": [
+   "thm:hurewicz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "HomotopyGroup.bijective_hurewiczIntHom_of_simplyConnectedSpace",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Homotopy/Hurewicz/Absolute.lean",
+  "kind": "theorem",
+  "line": 218,
+  "labels": [
+   "thm:hurewicz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "HomotopyGroup.hurewiczAddEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Homotopy/Hurewicz/Absolute.lean",
+  "kind": "def",
+  "line": 182,
+  "labels": [
+   "thm:hurewicz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "IsCompactOperator.exists_eLpNorm_le_mul_eLpNorm_add_mul_eLpNorm",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Operator/Compact/Ehrling.lean",
@@ -136813,12 +136995,26 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "SSet.chainL1Norm",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SimplicialSet/Homology/L1Norm.lean",
+  "kind": "def",
+  "line": 83,
+  "labels": [
+   "def:bounded-cohomology-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "SSet.homologyL1Seminorm",
   "source": "tauceti",
   "file": "TauCeti/AlgebraicTopology/SimplicialSet/Homology/L1Norm.lean",
   "kind": "def",
   "line": 153,
   "labels": [
+   "def:bounded-cohomology-space",
    "def:homology-seminorm"
   ],
   "sha256": null,
@@ -136833,6 +137029,19 @@
   "line": 273,
   "labels": [
    "prop:homology-seminorm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SSet.homologyL1Seminorm_homologyMap_le",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SimplicialSet/Homology/L1Norm.lean",
+  "kind": "theorem",
+  "line": 243,
+  "labels": [
+   "prop:bounded-cohomology-spaces-functoriality"
   ],
   "sha256": null,
   "group": 2,
@@ -136872,6 +137081,19 @@
   "line": 349,
   "labels": [
    "prop:homology-seminorm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SSet.toTopCWComplex",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SimplicialSet/Realization/CWComplex.lean",
+  "kind": "def",
+  "line": 101,
+  "labels": [
+   "prop:singular-simplicial-set"
   ],
   "sha256": null,
   "group": 2,
@@ -137890,6 +138112,162 @@
   "line": 252,
   "labels": [
    "thm:universal-coefficients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ConnectedSum",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/ConnectedSum/Basic.lean",
+  "kind": "def",
+  "line": 212,
+  "labels": [
+   "def:connected-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ConnectedSum.compactSpace",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/ConnectedSum/Topology.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "prop:gluing-along-spheres"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ConnectedSum.connectedSpace",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/ConnectedSum/Topology.lean",
+  "kind": "theorem",
+  "line": 131,
+  "labels": [
+   "prop:gluing-along-spheres"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ConnectedSum.fundamentalGroupMulEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/ConnectedSum/FundamentalGroup.lean",
+  "kind": "def",
+  "line": 165,
+  "labels": [
+   "prop:connected-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ConnectedSum.orientation",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/ConnectedSum/Orientation.lean",
+  "kind": "def",
+  "line": 152,
+  "labels": [
+   "prop:gluing-along-spheres"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ConvexRetract",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Convex/ConvexRetract.lean",
+  "kind": "structure",
+  "line": 49,
+  "labels": [
+   "prop:straightening"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ConvexRetract.cylinderMap_comp_toSSet_map",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/Straightening.lean",
+  "kind": "theorem",
+  "line": 209,
+  "labels": [
+   "prop:straightening"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ConvexRetract.straightSimplex",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Convex/ConvexRetract.lean",
+  "kind": "def",
+  "line": 112,
+  "labels": [
+   "prop:straightening"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ConvexRetract.straighten",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/Straightening.lean",
+  "kind": "def",
+  "line": 80,
+  "labels": [
+   "prop:straightening"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ConvexRetract.straightenHomotopy",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/Straightening.lean",
+  "kind": "def",
+  "line": 155,
+  "labels": [
+   "prop:straightening"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ConvexRetract.straighten_comp_straighten",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/Straightening.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "prop:straightening"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ConvexRetract.straighten_comp_toSSet_map",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/Straightening.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "prop:straightening"
   ],
   "sha256": null,
   "group": 2,
@@ -139064,6 +139442,279 @@
   "line": 592,
   "labels": [
    "prop:vector-sobolev-interval"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HomologicalOrientation",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/Orientation/Homological.lean",
+  "kind": "structure",
+  "line": 83,
+  "labels": [
+   "def:orientation-manifold"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HomologicalOrientation.abs_mul_simplicialVolume_le",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/SimplicialVolume.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "prop:simplicial-volume-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HomologicalOrientation.comap",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/Orientation/OpenEmbedding.lean",
+  "kind": "def",
+  "line": 181,
+  "labels": [
+   "prop:orientations-coverings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HomologicalOrientation.degree",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/Degree.lean",
+  "kind": "def",
+  "line": 270,
+  "labels": [
+   "def:degree-manifolds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HomologicalOrientation.degree_comp",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/Degree.lean",
+  "kind": "theorem",
+  "line": 442,
+  "labels": [
+   "prop:degree-manifolds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HomologicalOrientation.degree_eq_of_homotopy",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/Degree.lean",
+  "kind": "theorem",
+  "line": 623,
+  "labels": [
+   "prop:degree-manifolds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HomologicalOrientation.degree_id",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/Degree.lean",
+  "kind": "theorem",
+  "line": 337,
+  "labels": [
+   "prop:degree-manifolds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HomologicalOrientation.eq_fundamentalClass",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/FundamentalClass.lean",
+  "kind": "theorem",
+  "line": 424,
+  "labels": [
+   "thm:fundamental-class"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HomologicalOrientation.eq_of_apply_eq",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/Orientation/Homological.lean",
+  "kind": "theorem",
+  "line": 136,
+  "labels": [
+   "prop:orientations-coverings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HomologicalOrientation.eq_or_eq_neg",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/Orientation/Homological.lean",
+  "kind": "theorem",
+  "line": 149,
+  "labels": [
+   "prop:orientations-coverings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HomologicalOrientation.fundamentalClass",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/FundamentalClass.lean",
+  "kind": "def",
+  "line": 409,
+  "labels": [
+   "thm:fundamental-class"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HomologicalOrientation.fundamentalClassEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/FundamentalClass.lean",
+  "kind": "def",
+  "line": 648,
+  "labels": [
+   "thm:fundamental-class"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HomologicalOrientation.fundamentalClass_prod",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/Orientation/Prod/Homological.lean",
+  "kind": "theorem",
+  "line": 303,
+  "labels": [
+   "prop:fundamental-class-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HomologicalOrientation.localDegree_eq_sum",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/Degree.lean",
+  "kind": "theorem",
+  "line": 500,
+  "labels": [
+   "prop:degree-manifolds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HomologicalOrientation.mapFundamentalClass_eq_degree_smul",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/Degree.lean",
+  "kind": "theorem",
+  "line": 654,
+  "labels": [
+   "def:degree-manifolds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HomologicalOrientation.nonempty_of_simplyConnectedSpace",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/Orientation/Homological.lean",
+  "kind": "theorem",
+  "line": 243,
+  "labels": [
+   "prop:orientations-coverings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HomologicalOrientation.realFundamentalClass",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/FundamentalClass.lean",
+  "kind": "def",
+  "line": 460,
+  "labels": [
+   "thm:fundamental-class"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HomologicalOrientation.simplicialVolume",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/SimplicialVolume.lean",
+  "kind": "def",
+  "line": 84,
+  "labels": [
+   "def:simplicial-volume"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HomologicalOrientation.simplicialVolume_eq_of_homotopyEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/SimplicialVolume.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "prop:simplicial-volume-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HomologicalOrientation.simplicialVolume_eq_zero_of_one_lt_abs",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/SimplicialVolume.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "prop:simplicial-volume-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HomologicalOrientation.surjective_of_degree_ne_zero",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/Degree.lean",
+  "kind": "theorem",
+  "line": 321,
+  "labels": [
+   "prop:degree-manifolds"
   ],
   "sha256": null,
   "group": 2,
@@ -144781,6 +145432,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.degree_toHomologicalOrientation_zpow_circle",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/Shriek/Circle.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "ex:degree-spheres-tori"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.eLpNorm_normed_convolution_le",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean",
@@ -144859,6 +145523,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.eq_zero_of_forall_localHomologyRestriction_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/Compact.lean",
+  "kind": "theorem",
+  "line": 287,
+  "labels": [
+   "lem:homology-compact-subset-manifold"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.eq_zero_of_trace_iteratedGradient_eq_zero_of_hasC11GraphBoundary",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/Regularity/Hessian/Dirichlet/Existence.lean",
@@ -144880,6 +145557,19 @@
   "labels": [
    "thm:disc-automorphisms",
    "thm:poincare-disc-isometries"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.existsUnique_localHomologyRestriction_eq_of_isCompact",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/Compact.lean",
+  "kind": "theorem",
+  "line": 383,
+  "labels": [
+   "lem:homology-compact-subset-manifold"
   ],
   "sha256": null,
   "group": 2,
@@ -145538,6 +146228,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.hyperboloidConvexRetract",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Hyperbolic/Hyperboloid/Basic.lean",
+  "kind": "def",
+  "line": 221,
+  "labels": [
+   "def:closed-hyperbolic-manifold"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.instContractibleSpaceUniversalGSpace",
   "source": "tauceti",
   "file": "TauCeti/AlgebraicTopology/ClassifyingSpace/Contractible.lean",
@@ -145772,6 +146475,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isIso_singularHomologyMap_compl_of_chart",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/Basic.lean",
+  "kind": "theorem",
+  "line": 588,
+  "labels": [
+   "prop:local-homology-manifolds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isLeast_hyperbolicLength",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/Conformal/Hyperbolic/Length.lean",
@@ -145876,6 +146592,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isZero_localHomology_of_isCompact",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/Compact.lean",
+  "kind": "theorem",
+  "line": 279,
+  "labels": [
+   "lem:homology-compact-subset-manifold"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isZero_reducedSingularHomologyFunctor_sphere_of_ne",
   "source": "tauceti",
   "file": "TauCeti/AlgebraicTopology/Singular/Sphere.lean",
@@ -145909,6 +146638,32 @@
   "line": 61,
   "labels": [
    "thm:homology-homotopy-invariance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isZero_singularHomology_complSingleton_of_ne",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/Basic.lean",
+  "kind": "theorem",
+  "line": 388,
+  "labels": [
+   "prop:local-homology-manifolds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isZero_singularHomology_of_compactSpace",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/Compact.lean",
+  "kind": "theorem",
+  "line": 396,
+  "labels": [
+   "thm:fundamental-class"
   ],
   "sha256": null,
   "group": 2,
@@ -146644,6 +147399,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.singularHomologyComplSingletonFinrankIso",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/Basic.lean",
+  "kind": "def",
+  "line": 515,
+  "labels": [
+   "prop:local-homology-manifolds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.sinh_hyperbolicDist",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/Conformal/Hyperbolic/ClosedForm.lean",
@@ -146703,6 +147471,19 @@
   "line": 124,
   "labels": [
    "thm:small-chains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.subsingleton_singularHomology_of_isEmpty_homologicalOrientation",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/Orientation/TopHomology.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "thm:fundamental-class"
   ],
   "sha256": null,
   "group": 2,
@@ -147191,6 +147972,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TopCat.kanComplex_toSSet_obj",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/SimplicialSet/KanComplex.lean",
+  "kind": "instance",
+  "line": 48,
+  "labels": [
+   "prop:singular-simplicial-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TopCat.mayerVietoris_exact₁",
   "source": "tauceti",
   "file": "TauCeti/AlgebraicTopology/Singular/MayerVietoris/Basic.lean",
@@ -147250,6 +148044,19 @@
   "line": 371,
   "labels": [
    "thm:mayer-vietoris"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopCat.shuffle",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/Shuffle.lean",
+  "kind": "def",
+  "line": 77,
+  "labels": [
+   "prop:fundamental-class-product"
   ],
   "sha256": null,
   "group": 2,
@@ -147347,6 +148154,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TopCat.singularHomologyCross",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/CrossProduct.lean",
+  "kind": "def",
+  "line": 108,
+  "labels": [
+   "prop:fundamental-class-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TopCat.singularKronecker",
   "source": "tauceti",
   "file": "TauCeti/AlgebraicTopology/Cohomology/Kronecker.lean",
@@ -147406,6 +148226,19 @@
   "line": 449,
   "labels": [
    "prop:singular-universal-coefficients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopCat.ιChainComplex_tensorHom_ιChainComplex_shuffle_f",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/Shuffle.lean",
+  "kind": "lemma",
+  "line": 94,
+  "labels": [
+   "prop:fundamental-class-product"
   ],
   "sha256": null,
   "group": 2,
