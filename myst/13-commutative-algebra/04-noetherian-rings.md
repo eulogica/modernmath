@@ -319,9 +319,10 @@ of 1921 on commutative rings, which need not have an identity element there. She
 ascending chain condition from it, for which she names Dedekind as the first to use it for
 modules, and shows that every primary ideal contains a power of its radical, a case of
 {prf:ref}`prop-power-of-the-radical` (Introduction and Sections 1 and 4 of {cite}`Noether1921`).
-Krull considered in 1929 the minimal prime ideals over an arbitrary ideal, without a condition of
-finiteness, and proved the first part of {prf:ref}`prop-minimal-primes`(2) (Satz 4, p. 735 of
-{cite}`Krull1929`).
+Krull considered in 1929 the minimal prime ideals over an ideal without a condition of finiteness.
+He proved that an ideal that is equal to its radical is the intersection of the prime ideals that
+are minimal over it, and that every prime ideal that contains the ideal contains one of these,
+which gives {prf:ref}`prop-minimal-primes` (Satz 4, p. 735 of {cite}`Krull1929`).
 
 The theorem that an Artinian ring is Noetherian was proved for commutative rings by Akizuki in
 1935 and, for noncommutative rings, by Hopkins four years later, according to the book of
