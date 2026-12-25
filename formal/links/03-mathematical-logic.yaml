@@ -5932,3 +5932,426 @@ thm:filters-separative-forcing:
       The first two declarations are (1), and the third is (2). The last one says that the
       conditions with images in U form a filter, as in the proof.
     checked: 2026-12-25
+
+def:boolean-valued-name:
+  - decl: [TauCeti.Forcing.BName, TauCeti.Forcing.BName.Index, TauCeti.Forcing.BName.child, TauCeti.Forcing.BName.weight, TauCeti.Forcing.BName.rank]
+    source: tauceti
+    match: definition
+    note: >-
+      A name is a well-founded tree: a type of indices with a name and a weight for every
+      index. So a name can occur several times, with different weights, where the page takes a
+      function on the set of the names. The names are formed over an arbitrary type B, and
+      their index types belong to a fixed universe. The rank is defined by the formula of
+      prop:names-induction (2); the sets V^B_α do not occur.
+    checked: 2026-12-25
+
+prop:names-induction:
+  - decl: [TauCeti.Forcing.BName.rank_def, TauCeti.Forcing.BName.rank_child_lt, TauCeti.Forcing.BName.rank_le_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the formula for the rank in (2), and the others are
+      consequences. Part (3) is the induction principle of the inductive type BName. The
+      statements on the sets V^B_α have no counterpart.
+    checked: 2026-12-25
+
+def:boolean-value-atomic:
+  - decl: [TauCeti.Forcing.BName.eqVal, TauCeti.Forcing.BName.memVal, TauCeti.Forcing.BName.eqVal_mk_mk, TauCeti.Forcing.BName.memVal_def]
+    source: tauceti
+    match: definition
+    note: >-
+      Stated over a frame. The last two declarations are the equations on the page. The value
+      of an inclusion has no name in Tau Ceti; where it is needed, it is written out as the
+      infimum on the page.
+    checked: 2026-12-25
+
+ex:weights-values:
+  - decl: TauCeti.Forcing.SeparatedBName.exists_eqVal_eq
+    source: tauceti
+    match: partial
+    note: >-
+      Every element of the frame B is the value of an equality of names, here of names up to
+      equality of value ⊤. This is the last statement of (1) for equalities. The other
+      statements are not in Tau Ceti.
+    checked: 2026-12-25
+
+prop:boolean-values-rules:
+  - decl: [TauCeti.Forcing.BName.eqVal_comm, TauCeti.Forcing.BName.eqVal_eq_iInf_himp_memVal, TauCeti.Forcing.BName.le_eqVal_iff, TauCeti.Forcing.BName.eqVal_self, TauCeti.Forcing.BName.weight_le_memVal_child, TauCeti.Forcing.BName.compl_eqVal]
+    source: tauceti
+    match: same
+    note: >-
+      The first two declarations are (1), the third contains (2) for both inclusions, the next
+      two are (3), and the last one is (4). All but the last one are stated over a frame.
+    checked: 2026-12-25
+
+thm:boolean-equality-laws:
+  - decl: [TauCeti.Forcing.BName.eqVal_trans, TauCeti.Forcing.BName.memVal_congr_right, TauCeti.Forcing.BName.memVal_congr_left, TauCeti.Forcing.BName.eqVal_eq_of_eqVal_eq_top, TauCeti.Forcing.BName.memVal_eq_of_eqVal_eq_top]
+    source: tauceti
+    match: same
+    note: >-
+      Stated over a frame. The declarations are, in this order, (1), (2), (3), and the
+      statements of (4) on equality and membership; the one on inclusion is not stated.
+    checked: 2026-12-25
+
+thm:boolean-extensionality:
+  - decl: [TauCeti.Forcing.BName.truth_allMem_of_child_mem, TauCeti.Forcing.BName.eqVal_eq_iInf_himp_memVal, TauCeti.Forcing.BName.memVal_congr_right]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration, for the formula x ∈ y, gives (1) if D is a set of names that
+      contains the two names. One implication of (2) is the third declaration, and the other
+      follows from the second one. The theorem is not stated in this form.
+    checked: 2026-12-25
+
+def:name-from-family:
+  - decl: [TauCeti.Forcing.BName, TauCeti.Forcing.BName.mix, TauCeti.Forcing.BName.mix_def]
+    source: tauceti
+    match: definition
+    note: >-
+      A name given by a family is the constructor BName.mk of the type of names, and mix is
+      the mixture. As a name can occur several times in Tau Ceti, no suprema of weights are
+      needed.
+    checked: 2026-12-25
+
+prop:names-from-families:
+  - decl: [TauCeti.Forcing.BName.memVal_mk, TauCeti.Forcing.BName.memVal_mix]
+    source: tauceti
+    match: partial
+    note: >-
+      The declarations are the values of membership in (1) and (2). The value of the inclusion
+      and the rank of a mixture are not stated.
+    checked: 2026-12-25
+
+thm:mixing-lemma:
+  - decl: [TauCeti.Forcing.BName.le_eqVal_mix, TauCeti.Forcing.BName.le_eqVal_mix_of_pairwise_disjoint, TauCeti.Forcing.BName.iSup_le_eqVal_of_forall_le, TauCeti.Forcing.BName.eqVal_mix_eq_top]
+    source: tauceti
+    match: same
+    note: >-
+      Stated over a frame. The first two declarations are (1), the third is (2), and the last
+      one is the uniqueness at the end.
+    checked: 2026-12-25
+
+def:closed-disjoint-mixtures:
+  - decl: TauCeti.Forcing.BName.exists_mem_eq_biSup
+    source: tauceti
+    match: related
+    note: >-
+      Tau Ceti has no name for this property. The hypothesis hD of this theorem says that D
+      contains the mixture itself for all disjoint coefficients, which is more than the page
+      asks.
+    checked: 2026-12-25
+
+thm:maximum-principle:
+  - decl: [TauCeti.Forcing.BName.exists_mem_eq_biSup, TauCeti.Forcing.BName.exists_eq_iSup]
+    source: tauceti
+    match: partial
+    note: >-
+      The declarations are (2), for a set D that contains the mixtures of its elements, and
+      for the type of all names. The algebra B is assumed to be small for the universe of the
+      index types. That the sets V^B_(α+1) are closed under mixtures, in (1), is not stated.
+    checked: 2026-12-25
+
+cor:witness-membership:
+  - decl: TauCeti.Forcing.BName.exists_memVal_eq_iSup
+    source: tauceti
+    match: partial
+    note: >-
+      The value of the supremum in terms of the weights is not stated.
+    checked: 2026-12-25
+
+def:canonical-name:
+  - decl: [PSet.toBName, PSet.toBName_def]
+    source: tauceti
+    match: definition
+    note: >-
+      Defined for the pre-sets of Mathlib (PSet) in place of sets.
+    checked: 2026-12-25
+
+thm:canonical-names:
+  - decl: [TauCeti.Forcing.BName.memVal_toBName_eq_iSup, TauCeti.Forcing.BName.eqVal_toBName, TauCeti.Forcing.BName.memVal_toBName, TauCeti.Forcing.BName.disjoint_eqVal_toBName_of_not_equiv]
+    source: tauceti
+    match: partial
+    note: >-
+      Stated over a frame, with pre-sets up to extensional equivalence in place of sets. The
+      first declaration is the first formula of (1), the next two are (2) for equality and
+      membership, and the last one is (3). The statements on inclusion and on the rank are not
+      there.
+    checked: 2026-12-25
+
+def:image-name:
+  - decl: [TauCeti.Forcing.BName.map, TauCeti.Forcing.BName.map_def]
+    source: tauceti
+    match: definition
+    note: >-
+      Defined for an arbitrary map of the types of weights. As a name can occur several times
+      in Tau Ceti, no suprema of weights are needed.
+    checked: 2026-12-25
+
+thm:image-names:
+  - decl: [TauCeti.Forcing.BName.eqVal_map, TauCeti.Forcing.BName.memVal_map, TauCeti.Forcing.BName.map_toBName, TauCeti.Forcing.BName.map_id, TauCeti.Forcing.BName.map_map]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are (1) for equality and membership, over frames, for maps
+      that preserve all suprema, all infima, and the implication. The third is (2), and the
+      last two are (3), for arbitrary maps. The statement on inclusion is not there.
+    checked: 2026-12-25
+
+def:language-set-theory:
+  - decl: [FirstOrder.Language.set, FirstOrder.Language.setRel]
+    source: tauceti
+    match: definition
+    note: >-
+      A set of sets is an L-structure by the instances in the file
+      ModelTheory/SetTheory/ZFSet.lean.
+    checked: 2026-12-25
+
+def:delta-zero-formula:
+  - decl: [FirstOrder.Language.BoundedFormula.allMem, FirstOrder.Language.BoundedFormula.exMem, FirstOrder.Language.BoundedFormula.exMem_def, FirstOrder.Language.BoundedFormula.IsDeltaZero]
+    source: tauceti
+    match: definition
+    note: >-
+      The formulas are the bounded formulas of Mathlib, in which bound variables are numbered.
+      The bound is a term, which is a variable in this language.
+    checked: 2026-12-25
+
+prop:delta-zero-absolute:
+  - decl: [FirstOrder.Language.BoundedFormula.IsDeltaZero.realize_embedding, FirstOrder.Language.BoundedFormula.IsDeltaZero.realize_val_comp]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is stated for an embedding of structures with the property on the
+      page. The second compares a transitive class of sets with the universe of sets.
+    checked: 2026-12-25
+
+ex:delta-zero-formulas:
+  - decl: [FirstOrder.Language.set.isTransitiveFormula, FirstOrder.Language.set.isOrdinalFormula, FirstOrder.Language.set.isDeltaZero_isTransitiveFormula, FirstOrder.Language.set.isDeltaZero_isOrdinalFormula, ZFSet.realize_isTransitiveFormula, ZFSet.realize_isOrdinalFormula]
+    source: tauceti
+    match: partial
+    note: >-
+      These declarations are (3) and (4). The formula for ordinals says there that the set and
+      all its elements are transitive.
+    checked: 2026-12-25
+
+def:boolean-value-formula:
+  - decl: [TauCeti.Forcing.BName.truth, TauCeti.Forcing.BName.truth_equal, TauCeti.Forcing.BName.truth_rel, TauCeti.Forcing.BName.truth_bot, TauCeti.Forcing.BName.truth_imp, TauCeti.Forcing.BName.truth_all]
+    source: tauceti
+    match: definition
+    note: >-
+      Defined over a frame, for a set D of names and for the bounded formulas of Mathlib. The
+      other declarations are the equations on the page.
+    checked: 2026-12-25
+
+prop:boolean-value-connectives:
+  - decl: [TauCeti.Forcing.BName.truth_top, TauCeti.Forcing.BName.truth_not, TauCeti.Forcing.BName.truth_inf, TauCeti.Forcing.BName.truth_sup, TauCeti.Forcing.BName.truth_iff, TauCeti.Forcing.BName.truth_ex, TauCeti.Forcing.BName.truth_subst]
+    source: tauceti
+    match: partial
+    note: >-
+      The first six declarations are (2), and the last one is (3). Parts (1) and (4) have no
+      counterpart, because the variables are given by types and bound variables are numbered.
+    checked: 2026-12-25
+
+thm:boolean-value-extensionality:
+  - decl: [TauCeti.Forcing.BName.inf_truth_le_truth, TauCeti.Forcing.BName.truth_congr]
+    source: tauceti
+    match: same
+    note: >-
+      Stated over a frame. The first declaration is one of the two inequalities, and the other
+      follows by symmetry. The second one is the last statement.
+    checked: 2026-12-25
+
+cor:one-point-rules:
+  - decl: [TauCeti.Forcing.BName.iInf_eqVal_himp_truth, TauCeti.Forcing.BName.iSup_eqVal_inf_truth]
+    source: tauceti
+    match: same
+    note: >-
+      Stated over a frame.
+    checked: 2026-12-25
+
+prop:change-names-class:
+  - decl: TauCeti.Forcing.BName.truth_eq_truth_of_eqVal_eq_top
+    source: tauceti
+    match: same
+    note: >-
+      Stated over a frame.
+    checked: 2026-12-25
+
+prop:bounded-quantifiers-values:
+  - decl: [TauCeti.Forcing.BName.truth_allMem, TauCeti.Forcing.BName.truth_exMem, TauCeti.Forcing.BName.truth_allMem_of_child_mem, TauCeti.Forcing.BName.truth_exMem_of_child_mem, TauCeti.Forcing.BName.truth_allMem_of_eq_toBName, TauCeti.Forcing.BName.truth_exMem_of_eq_toBName]
+    source: tauceti
+    match: same
+    note: >-
+      The declarations are, two by two, (1), (2), and (3). In (3) the canonical names are
+      those of pre-sets.
+    checked: 2026-12-25
+
+thm:formulas-canonical-names:
+  - decl: [TauCeti.Forcing.BName.truth_eq_ite_of_isDeltaZero, TauCeti.Forcing.BName.truth_eq_top_iff_of_isDeltaZero, TauCeti.Forcing.BName.truth_eq_bot_iff_of_isDeltaZero, TauCeti.Forcing.BName.truth_iff_realize_closure]
+    source: tauceti
+    match: partial
+    note: >-
+      The first three declarations are (2) over a frame, for a transitive set S of pre-sets.
+      The truth of the formula is expressed there by its value over the algebra Prop with two
+      elements, which the last declaration compares with satisfaction by sets. Part (1) is not
+      stated.
+    checked: 2026-12-25
+
+thm:image-names-formulas:
+  - decl: TauCeti.Forcing.BName.truth_map
+    source: tauceti
+    match: same
+    note: >-
+      Stated for maps of frames that preserve all suprema, all infima, and the implication.
+    checked: 2026-12-25
+
+cor:automorphisms-values:
+  - decl: [TauCeti.Forcing.BName.truth_map, TauCeti.Forcing.BName.map_toBName]
+    source: tauceti
+    match: partial
+    note: >-
+      The corollary follows from these declarations, but it is not stated in Tau Ceti.
+    checked: 2026-12-25
+
+prop:names-modulo-filter:
+  - decl: [TauCeti.Forcing.BName.FilterQuotient.mk_eq_mk, TauCeti.Forcing.BName.inf_truth_le_truth]
+    source: tauceti
+    match: partial
+    note: >-
+      That the relation is an equivalence relation is part of the construction of the
+      quotient. Part (2) follows from the second declaration and is not stated.
+    checked: 2026-12-25
+
+def:names-filter-quotient:
+  - decl: [TauCeti.Forcing.BName.FilterQuotient, TauCeti.Forcing.BName.FilterQuotient.mk, TauCeti.Forcing.BName.FilterQuotient.mk_eq_mk, TauCeti.Forcing.BName.FilterQuotient.instStructure, TauCeti.Forcing.BName.FilterQuotient.relMap_mk]
+    source: tauceti
+    match: definition
+    note: >-
+      The last three declarations are the descriptions of equality and membership on the page.
+      Filters are those of Mathlib (Order.PFilter), over a frame.
+    checked: 2026-12-25
+
+def:full-set-names:
+  - decl: [TauCeti.Forcing.BName.IsFull, TauCeti.Forcing.BName.IsFull.exists_truth_eq_iSup]
+    source: tauceti
+    match: definition
+    note: >-
+      The definition is stated for formulas whose parameters are elements of D, and the second
+      declaration extends it to arbitrary assignments.
+    checked: 2026-12-25
+
+thm:fullness-names:
+  - decl: [TauCeti.Forcing.BName.isFull_of_forall_mix_mem, TauCeti.Forcing.BName.isFull_univ, TauCeti.Forcing.BName.isFull_of_nonempty, TauCeti.Forcing.BName.IsFull.exists_truth_eq_iInf]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is (1) for a set D that contains the mixtures of its elements,
+      with B small for the universe of the index types, and the second is the case of all
+      names of a universe. The others are (2) and (3). The sets V^B_(α+1) do not occur.
+    checked: 2026-12-25
+
+thm:los-names:
+  - decl: [TauCeti.Forcing.BName.FilterQuotient.realize_mk_iff_truth_mem_of_isAtomic, TauCeti.Forcing.BName.FilterQuotient.realize_mk_iff_truth_mem, TauCeti.Forcing.BName.FilterQuotient.realize_formula_mk_iff, TauCeti.Forcing.BName.FilterQuotient.realize_sentence_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is the case of atomic formulas, for a filter in a frame. The
+      others are the theorem for full sets and prime filters in complete Boolean algebras.
+    checked: 2026-12-25
+
+def:name-valuation:
+  - decl: [TauCeti.Forcing.BName.val, TauCeti.Forcing.BName.val_def]
+    source: tauceti
+    match: definition
+    note: >-
+      The valuation of a name is a pre-set. Defined for an arbitrary type of weights.
+    checked: 2026-12-25
+
+prop:valuation-rules:
+  - decl: [PSet.toBName_val_equiv, TauCeti.Forcing.BName.val_map, TauCeti.Forcing.BName.val_map_image]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is (1), up to extensional equivalence of pre-sets. The others are
+      (2). The map f need not be injective or a homomorphism in the second one, because a name
+      can occur several times in Tau Ceti.
+    checked: 2026-12-25
+
+thm:two-valued-names:
+  - decl: [TauCeti.Forcing.BName.toZFSet_eq_toZFSet_iff, TauCeti.Forcing.BName.toZFSet_mem_toZFSet_iff, TauCeti.Forcing.BName.eqVal_toBName_val, TauCeti.Forcing.BName.FilterQuotient.toZFSet, TauCeti.Forcing.BName.FilterQuotient.range_toZFSet, TauCeti.Forcing.BName.truth_iff_realize_closure, TauCeti.Forcing.BName.truth_iff_realize]
+    source: tauceti
+    match: same
+    note: >-
+      The algebra with two elements is the type Prop, and toZFSet x is the set v(x). The first
+      two declarations are (1) for equality and membership, the third is (2), the next two are
+      (3), and the last two are (4), for nonempty sets of names. The statement on inclusion is
+      not there.
+    checked: 2026-12-25
+
+def:possible-value:
+  - decl: TauCeti.Forcing.BName.exists_subset_pairwise_disjoint_eqVal_le_memVal
+    source: tauceti
+    match: related
+    note: >-
+      Tau Ceti has no name for possible values. The members of the pre-set y in this theorem
+      are the possible values of τ below b.
+    checked: 2026-12-25
+
+prop:possible-values:
+  - decl: [TauCeti.Forcing.BName.exists_subset_pairwise_disjoint_eqVal_le_memVal, TauCeti.Forcing.BName.iSup_inf_eqVal_toBName_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration gives (1), the disjointness in (2), and one implication of (3) for
+      Z = Y. The second gives the supremum in (2). The other implication of (3) is not stated.
+    checked: 2026-12-25
+
+prop:mixtures-canonical-names:
+  - decl: TauCeti.Forcing.BName.iSup_inf_eqVal_mix_toBName
+    source: tauceti
+    match: partial
+    note: >-
+      Stated over a frame. The last statement is not there.
+    checked: 2026-12-25
+
+thm:possible-values-bounds:
+  - decl: [TauCeti.Forcing.BName.exists_subset_lift_mk_lt_le_memVal, TauCeti.Forcing.BName.exists_subset_lift_mk_lt_forall_le_memVal, TauCeti.Forcing.BName.exists_subset_lift_mk_le_forall_le_memVal, TauCeti.Forcing.BName.exists_subset_countable_le_memVal, TauCeti.Forcing.BName.exists_subset_mk_le_forall_le_memVal]
+    source: tauceti
+    match: same
+    note: >-
+      Stated over a frame, as the existence of a sub-pre-set with the bound. The first two
+      declarations are (1), and the third contains (2). The last two are the countable case
+      for one name and for a family.
+    checked: 2026-12-25
+
+cor:possible-values-forcing:
+  - decl: [TauCeti.Forcing.CompletionMap.exists_subset_lift_mk_lt_forall_le_exists_le_eqVal, TauCeti.Forcing.IsCCC.exists_subset_countable_forall_le_exists_le_eqVal]
+    source: tauceti
+    match: same
+    note: >-
+      The second declaration is the case of the countable chain condition.
+    checked: 2026-12-25
+
+thm:distributive-law-names:
+  - decl: [TauCeti.Forcing.IsLtDistributiveLaw.iInf_memVal_toBName_eq_iSup, TauCeti.Forcing.isLtDistributiveLaw_iff_iInf_memVal_toBName_le]
+    source: tauceti
+    match: same
+    note: >-
+      The first declaration is the implication from (1) to (2), over a frame. The second is
+      the equivalence, with the inequality that is not immediate, for a complete Boolean
+      algebra that is small for the universe of the index types.
+    checked: 2026-12-25
+
+cor:deciding-sequences:
+  - decl: TauCeti.Forcing.CompletionMap.exists_le_forall_le_eqVal_toBName
+    source: tauceti
+    match: same
+    checked: 2026-12-25
+
+thm:no-new-subsets:
+  - decl: [TauCeti.Forcing.IsLtDistributiveLaw.iInf_himp_memVal_toBName_le_iSup_eqVal, TauCeti.Forcing.IsLtDistributiveLaw.iInf_himp_memVal_toBName_le_iSup_eqVal_of_countable]
+    source: tauceti
+    match: same
+    note: >-
+      The value of the inclusion is written out as an infimum, and only the inequality that is
+      not immediate is stated. The second declaration is the case of countable sets.
+    checked: 2026-12-25
