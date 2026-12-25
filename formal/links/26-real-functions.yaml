@@ -765,7 +765,7 @@ ex:convex-functions:
       is strictly convex, for all even exponents n ≠ 0. The other claims are not covered.
     checked: 2026-12-25
 
-def:frechet-derivative:
+def:differentiability-normed-spaces:
   - decl: [HasFDerivAt, DifferentiableAt, fderiv, HasStrictFDerivAt]
     match: definition
     note: >-

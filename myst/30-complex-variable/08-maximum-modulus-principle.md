@@ -122,7 +122,7 @@ Let $U$ be bounded and not empty, with closure $\overline U$ and boundary $\part
 :::
 
 :::{prf:proof}
-(1) The set $\overline U$ is compact, so $\|f\|$ has a maximum $M$ on $\overline U$, and the set $A=\{z\in\overline U:\|f(z)\|=M\}$ is compact and not empty. Let $z_0$ be a point of $A$ with the largest real part. If $z_0\in U$, then $\|f\|=M$ on a disc with centre $z_0$ by {prf:ref}`thm-maximum-modulus`(1). This disc contains points with a larger real part, a contradiction. So $z_0\in\partial U$.
+(1) The set $\overline U$ is compact ({prf:ref}`thm-heine-borel`(3)), so $\|f\|$ has a maximum $M$ on $\overline U$ ({prf:ref}`thm-extreme-values`), and the set $A=\{z\in\overline U:\|f(z)\|=M\}$ is compact and not empty. Let $z_0$ be a point of $A$ with the largest real part. If $z_0\in U$, then $\|f\|=M$ on a disc with centre $z_0$ by {prf:ref}`thm-maximum-modulus`(1). This disc contains points with a larger real part, a contradiction. So $z_0\in\partial U$.
 
 (2) By (1) the maximum of $\|f-g\|$ is $0$.
 :::
@@ -160,7 +160,7 @@ Let $U$ be connected, and let $f\colon U\to\mathbb{C}$ be a holomorphic function
 :::
 
 :::{prf:proof}
-Let $c\in V$. The function $f-f(c)$ is not identically $0$, so its order at $c$ is finite by {prf:ref}`thm-identity-theorem`. By {prf:ref}`prop-zero-factorisation`(2) there is $r>0$ such that $\overline B(c,r)\subseteq V$ and $f(z)\ne f(c)$ for $0<|z-c|\le r$. The continuous function $|f-f(c)|$ has a minimum $\varepsilon>0$ on the circle $|z-c|=r$. By {prf:ref}`lem-image-of-disc` the set $f(V)$ contains the disc $B(f(c),\frac\varepsilon2)$.
+Let $c\in V$. The function $f-f(c)$ is not identically $0$, so its order at $c$ is finite by {prf:ref}`thm-identity-theorem`. By {prf:ref}`prop-zero-factorisation`(2) there is $r>0$ such that $\overline B(c,r)\subseteq V$ and $f(z)\ne f(c)$ for $0<|z-c|\le r$. The continuous function $|f-f(c)|$ has a minimum $\varepsilon>0$ on the circle $|z-c|=r$ ({prf:ref}`thm-heine-borel`(3) and {prf:ref}`thm-extreme-values`). By {prf:ref}`lem-image-of-disc` the set $f(V)$ contains the disc $B(f(c),\frac\varepsilon2)$.
 :::
 
 The theorem has no analogue for differentiable functions of a real variable: the function $x\mapsto x^2$ maps $(-1,1)$ to $[0,1)$. It should not be confused with the open mapping theorem for linear maps between Banach spaces ({prf:ref}`thm-open-mapping`).

@@ -16,6 +16,7 @@ This page contains:
 \subsection{Complex derivatives}
 
 \begin{definition}[Holomorphic function]\label{def:holomorphic-function}
+\uses{def:normed-space}
 \origin{\cite[Definition~2.1.1]{Lebl2026} (complex-valued functions); \cite[Definition~3.30(b)]{Rudin1991} (functions with values in a topological vector space)}
 A function $f\colon U\to E$ is \emph{complex differentiable} at $z\in U$ if the limit
 \[
@@ -24,19 +25,22 @@ f'(z)=\lim_{h\to0}\frac{f(z+h)-f(z)}h
 exists in $E$, where $h$ runs through the nonzero complex numbers with $z+h\in U$. Then $f'(z)$ is the \emph{derivative} of $f$ at $z$. The function $f$ is \emph{holomorphic} if it is complex differentiable at every point of $U$. An \emph{entire} function is a holomorphic function on $\mathbb{C}$. If $f$ is holomorphic and $f'\colon U\to E$ is holomorphic too, then $f''=(f')'$ is the second derivative of $f$. The higher derivatives $f^{(n)}$, with $f^{(0)}=f$, are defined in the same way as long as they exist.
 \end{definition}
 
+Every linear map from $\mathbb{C}$ to $E$ is of the form $h\mapsto hv$ with $v\in E$. So $f$ is complex differentiable at $z$ if and only if it is Fr\'echet differentiable at $z$ in the sense of Definition~\ref{def:frechet-derivative}, for normed spaces over $\mathbb{C}$, and then $Df(z)h=hf'(z)$. The derivative of a function on an interval of $\mathbb{R}$ (Definition~\ref{def:derivative}) is the limit of the same quotients for real $h$.
+
 \begin{proposition}[Rules for complex derivatives]\label{prop:holomorphic-rules}
-\uses{def:holomorphic-function}
+\uses{def:holomorphic-function, def:derivative, def:operator-norm}
 \origin{\cite[Propositions~2.1.2, 2.1.3, and~2.2.2--2.2.5]{Lebl2026} (complex-valued functions)}
 \begin{enumerate}
 \item If $f\colon U\to E$ is complex differentiable at $z$, then $f$ is continuous at $z$.
 \item Let $f,g\colon U\to E$ and $\varphi\colon U\to\mathbb{C}$ be complex differentiable at $z$, and let $a,b\in\mathbb{C}$. Then $af+bg$ and $\varphi f$ are complex differentiable at $z$, with derivatives $af'(z)+bg'(z)$ and $\varphi'(z)f(z)+\varphi(z)f'(z)$. If $\varphi(z)\ne0$, then $1/\varphi$ is complex differentiable at $z$ with derivative $-\varphi'(z)/\varphi(z)^2$.
-\item (Chain rule) Let $V\subseteq\mathbb{C}$ be open, let $\varphi\colon V\to U$ be complex differentiable at $w$, and let $f\colon U\to E$ be complex differentiable at $\varphi(w)$. Then $(f\circ\varphi)'(w)=\varphi'(w)f'(\varphi(w))$. The same holds if $\varphi$ is a function from an interval of $\mathbb{R}$ to $U$ that is differentiable at the point $w$ of the interval.
+\item (Chain rule) Let $V\subseteq\mathbb{C}$ be open, let $\varphi\colon V\to U$ be complex differentiable at $w$, and let $f\colon U\to E$ be complex differentiable at $\varphi(w)$. Then $(f\circ\varphi)'(w)=\varphi'(w)f'(\varphi(w))$. The same holds if $\varphi$ is a function from an interval of $\mathbb{R}$ to $U$ that is differentiable at the point $w$ of the interval (Definition~\ref{def:derivative}).
 \item If $T$ is a bounded linear map from $E$ to a complex Banach space $F$ and $f\colon U\to E$ is complex differentiable at $z$, then $(Tf)'(z)=T(f'(z))$.
 \item For $n\ge1$ the function $z\mapsto z^n$ is entire with derivative $nz^{n-1}$. So every polynomial is an entire function, and the quotient $P/Q$ of two polynomials is holomorphic on the set where $Q$ is not zero.
 \end{enumerate}
 \end{proposition}
 
 \begin{proof}
+\uses{prop:bounded-operators}
 (1) We have $f(z+h)-f(z)=h\cdot\frac{f(z+h)-f(z)}h\to0\cdot f'(z)=0$ as $h\to0$.
 
 (2) The claim for $af+bg$ is clear. For the product we write
@@ -57,7 +61,7 @@ and use that $f$ is continuous at $z$. If $\varphi(z)\ne0$, then $\varphi$ is no
 \]
 Since $\varphi$ is continuous at $w$, the right-hand side tends to $\varphi'(w)f'(z)$. The argument is the same for a function $\varphi$ on an interval.
 
-(4) This follows from $\frac{Tf(z+h)-Tf(z)}h=T\bigl(\frac{f(z+h)-f(z)}h\bigr)$ and the continuity of $T$.
+(4) This follows from $\frac{Tf(z+h)-Tf(z)}h=T\bigl(\frac{f(z+h)-f(z)}h\bigr)$ and the continuity of $T$ (Proposition~\ref{prop:bounded-operators}).
 
 (5) The function $z\mapsto z$ has derivative $1$, and the claim for $z^n$ follows from the product rule by induction on $n$. The rest follows from (2).
 \end{proof}
@@ -65,9 +69,9 @@ Since $\varphi$ is continuous at $w$, the right-hand side tends to $\varphi'(w)f
 \subsection{The Cauchy--Riemann equations}
 
 \begin{theorem}[Cauchy--Riemann equations]\label{thm:cauchy-riemann}
-\uses{def:holomorphic-function}
+\uses{def:holomorphic-function, def:differentiability-normed-spaces}
 \origin{\cite[Article~4]{Riemann1851} (complex-valued functions); \cite[Proposition~2.1.4]{Lebl2026} (complex-valued functions); \cite[Section~5.12, Example~2, p.~84]{WhittakerWatson1920} (the equations are necessary)}
-Let $f\colon U\to E$ be a function, and let $z\in U$. The function $f$ is \emph{real differentiable} at $z$ if it is differentiable as a function of two real variables, that is, if there is a real-linear map $L\colon\mathbb{C}\to E$ with $\|f(z+h)-f(z)-L(h)\|/|h|\to0$ as $h\to0$. In this case $L$ is unique. It is the \emph{real derivative} of $f$ at $z$, and $\partial_xf(z)=L(1)$ and $\partial_yf(z)=L(i)$ are the partial derivatives of $f$ at $z$. The function $f$ is complex differentiable at $z$ if and only if it is real differentiable at $z$ and
+Let $f\colon U\to E$ be a function, and let $z\in U$. The function $f$ is \emph{real differentiable} at $z$ if it is differentiable as a function of two real variables (Definition~\ref{def:differentiability-normed-spaces}), that is, if there is a real-linear map $L\colon\mathbb{C}\to E$ with $\|f(z+h)-f(z)-L(h)\|/|h|\to0$ as $h\to0$. In this case $L$ is unique. It is the \emph{real derivative} of $f$ at $z$, and $\partial_xf(z)=L(1)$ and $\partial_yf(z)=L(i)$ are the partial derivatives of $f$ at $z$. The function $f$ is complex differentiable at $z$ if and only if it is real differentiable at $z$ and
 \[
 \partial_yf(z)=i\,\partial_xf(z).
 \]
@@ -134,11 +138,13 @@ Let $U$ be connected, and let $f\colon U\to E$ be a holomorphic function with $f
 \end{proposition}
 
 \begin{proof}
-\uses{prop:holomorphic-rules, cor:norming-functionals}
-Let $B(c,r)\subseteq U$ and $z\in B(c,r)$, and let $T\in E^*$ be a continuous linear functional. By Proposition~\ref{prop:holomorphic-rules}(3) and~(4) the function $t\mapsto T(f(c+t(z-c)))$ on $[0,1]$ has derivative $0$. Its real and imaginary parts are constant by the mean value theorem, so $T(f(z)-f(c))=0$. This holds for all $T\in E^*$, and therefore $f(z)=f(c)$ (Corollary~\ref{cor:norming-functionals}).
+\uses{prop:holomorphic-rules, cor:norming-functionals, thm:mean-value, prop:differentiable-continuous}
+Let $B(c,r)\subseteq U$ and $z\in B(c,r)$, and let $T\in E^*$ be a continuous linear functional. By Proposition~\ref{prop:holomorphic-rules}(3) and~(4) the function $t\mapsto T(f(c+t(z-c)))$ on $[0,1]$ has derivative $0$. Its real and imaginary parts are constant by the mean value theorem (Theorem~\ref{thm:mean-value}(1)), so $T(f(z)-f(c))=0$. This holds for all $T\in E^*$, and therefore $f(z)=f(c)$ (Corollary~\ref{cor:norming-functionals}).
 
 So $f$ is constant on every disc in $U$. For $c\in U$ the set $\{z\in U:f(z)=f(c)\}$ is therefore open, and its complement in $U$ is open too. Since $U$ is connected, this set is $U$.
 \end{proof}
+
+Corollary~\ref{cor:zero-derivative}(2) is the analogue for differentiable maps on connected open subsets of real normed spaces.
 
 \subsection{Power series}
 
@@ -218,9 +224,9 @@ So analytic functions are holomorphic. The converse is true (Theorem~\ref{thm:ho
 \subsection{The exponential function}
 
 \begin{proposition}[Complex exponential function]\label{prop:complex-exponential}
-\uses{def:holomorphic-function}
+\uses{def:holomorphic-function, def:banach-exponential, prop:exponential-logarithm-powers}
 \origin{\cite[Proposition~2.4.6]{Lebl2026} (item (1))}
-For $z\in\mathbb{C}$ let $\exp(z)=e^z=\sum_{n=0}^\infty\frac{z^n}{n!}$.
+For $z\in\mathbb{C}$ let $\exp(z)=e^z=\sum_{n=0}^\infty\frac{z^n}{n!}$. This is the exponential of Definition~\ref{def:banach-exponential} in the Banach algebra $\mathbb{C}$.
 \begin{enumerate}
 \item The series converges for every $z\in\mathbb{C}$. The function $\exp$ is entire, and $\exp'=\exp$.
 \item For $z,w\in\mathbb{C}$ we have $e^{z+w}=e^ze^w$. In particular $e^z\ne0$.
@@ -230,14 +236,14 @@ For $z\in\mathbb{C}$ let $\exp(z)=e^z=\sum_{n=0}^\infty\frac{z^n}{n!}$.
 \end{proposition}
 
 \begin{proof}
-\uses{thm:cauchy-hadamard, thm:power-series-derivative, prop:holomorphic-rules, prop:zero-derivative-constant}
+\uses{thm:cauchy-hadamard, thm:power-series-derivative, prop:holomorphic-rules, prop:zero-derivative-constant, prop:exponential-logarithm-powers}
 (1) For every $r\ge0$ the sequence $r^n/n!$ is bounded. So the radius of convergence is $\infty$, and the claim follows from Theorems~\ref{thm:cauchy-hadamard} and~\ref{thm:power-series-derivative}(1).
 
 (2) Let $a\in\mathbb{C}$, and let $g(\zeta)=e^\zeta e^{a-\zeta}$. By Proposition~\ref{prop:holomorphic-rules} the function $g$ is entire, and $g'(\zeta)=e^\zeta e^{a-\zeta}-e^\zeta e^{a-\zeta}=0$. By Proposition~\ref{prop:zero-derivative-constant} $g$ is constant, and its value is $g(0)=e^a$. For $a=z+w$ and $\zeta=z$ we get $e^ze^w=e^{z+w}$. For $w=-z$ the product is $1$, so $e^z\ne0$.
 
-(3) By (2) $e^{x+iy}=e^xe^{iy}$. The terms of the series of $e^{iy}$ with even $n$ are $(-1)^ky^{2k}/(2k)!$, and those with odd $n$ are $i(-1)^ky^{2k+1}/(2k+1)!$. Their sums are $\cos y$ and $i\sin y$. As $|\cos y+i\sin y|=1$ and $e^x>0$, we get $|e^{x+iy}|=e^x$.
+(3) By (2) $e^{x+iy}=e^xe^{iy}$. The terms of the series of $e^{iy}$ with even $n$ are $(-1)^ky^{2k}/(2k)!$, and those with odd $n$ are $i(-1)^ky^{2k+1}/(2k+1)!$. Their sums are $\cos y$ and $i\sin y$. As $|\cos y+i\sin y|=1$ and $e^x>0$ (Proposition~\ref{prop:exponential-logarithm-powers}(4) and~(1)), we get $|e^{x+iy}|=e^x$.
 
-(4) By (2) the equation $e^z=e^w$ means $e^{z-w}=1$. Let $z-w=x+iy$. By (3) the number $e^{x+iy}$ is $1$ if and only if $x=0$, $\cos y=1$, and $\sin y=0$, that is, if $x=0$ and $y\in2\pi\mathbb{Z}$. A complex number $\zeta\ne0$ is $\zeta=|\zeta|(\cos y+i\sin y)$ for some $y\in\mathbb{R}$, and $|\zeta|=e^x$ for some $x\in\mathbb{R}$. So $\zeta=e^{x+iy}$.
+(4) By (2) the equation $e^z=e^w$ means $e^{z-w}=1$, and by Proposition~\ref{prop:exponential-logarithm-powers}(5) this is the case if and only if $z-w=2\pi ik$ for an integer $k$. Let $\zeta\ne0$. By Proposition~\ref{prop:exponential-logarithm-powers}(1) we have $|\zeta|=e^x$ for some $x\in\mathbb{R}$, and by part (6) $\zeta/|\zeta|=e^{iy}$ for some $y\in\mathbb{R}$. So $\zeta=e^{x+iy}$.
 \end{proof}
 
 \history

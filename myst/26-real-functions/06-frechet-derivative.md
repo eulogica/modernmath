@@ -8,7 +8,7 @@ variable extend to this setting, and the mean value theorem becomes an inequalit
 
 This page contains the following statements.
 
-* {prf:ref}`def-frechet-derivative`: differentiable, strictly differentiable, and continuously differentiable maps.
+* {prf:ref}`def-differentiability-normed-spaces`: differentiable, strictly differentiable, and continuously differentiable maps.
 * {prf:ref}`prop-frechet-derivative-basic`: continuity, directional derivatives, and local extrema.
 * {prf:ref}`prop-derivative-linear-bilinear`: linear maps, bilinear maps, pairs, and sums.
 * {prf:ref}`thm-chain-rule-normed` and {prf:ref}`cor-product-rule`: the chain rule and the product rule.
@@ -28,8 +28,8 @@ $\|(x_1,\dots,x_n)\|=\max_i\|x_i\|$. If one passes to equivalent norms, neither 
 $[x,y]$ is the set of the points $x+t(y-x)$ with $0\le t\le1$. For $f\colon W\to Y$, $x\in W$, and $u\in X$, the *directional derivative* of
 $f$ at $x$ in the direction $u$ is the limit $f'(x;u)=\lim_{t\to0}\frac{f(x+tu)-f(x)}t$, if it exists, as in {prf:ref}`def-gateaux-derivative`.
 
-:::{prf:definition} Fréchet derivative
-:label: def-frechet-derivative
+:::{prf:definition} Differentiable maps between normed spaces
+:label: def-differentiability-normed-spaces
 
 Let $f\colon W\to Y$ be a map and $x\in W$.
 
@@ -54,12 +54,15 @@ Let $f\colon W\to Y$ be a map and $x\in W$.
    if moreover the map $Df\colon W\to B(X,Y)$ is continuous.
 :::
 
+Item (1) is the Fréchet differentiability of {prf:ref}`def-frechet-derivative` for real scalars, and $Df(x)$ is the same operator there. A map between complex normed
+spaces that is Fréchet differentiable at $x$ in the sense of that definition is also differentiable at $x$ as a map between real normed spaces, with the same derivative.
+
 :::{prf:proposition} First properties of the derivative
 :label: prop-frechet-derivative-basic
 
 Let $f\colon W\to Y$ be a map and $x\in W$.
 
-1. If $T\in B(X,Y)$ satisfies the condition in {prf:ref}`def-frechet-derivative`(1), then $f'(x;u)=Tu$ for all $u\in X$. If $X$ and $Y$ are
+1. If $T\in B(X,Y)$ satisfies the condition in {prf:ref}`def-differentiability-normed-spaces`(1), then $f'(x;u)=Tu$ for all $u\in X$. If $X$ and $Y$ are
    Banach spaces and $f$ is differentiable at $x$, then $f$ is Gâteaux differentiable at $x$ with the same derivative.
 1. If $f$ is differentiable at $x$ and $C>\|Df(x)\|$, then $\|f(y)-f(x)\|\le C\|y-x\|$ for all $y$ near $x$. So $f$ is continuous at $x$. If $f$ is strictly
    differentiable at $x$, then $f$ is $C$-Lipschitz on a neighbourhood of $x$.
@@ -115,6 +118,9 @@ with the derivative $L(x,y)$.
 (4) follows from the triangle inequality.
 :::
 
+The bilinear maps in (2) are the bounded bilinear maps of {prf:ref}`def-bounded-multilinear-map`, by {prf:ref}`prop-bounded-multilinear-maps`. The derivatives of bounded
+multilinear maps in any number of variables are given in {prf:ref}`thm-derivative-multilinear-map`.
+
 :::{prf:theorem} Chain rule
 :label: thm-chain-rule-normed
 
@@ -139,7 +145,7 @@ $$
 where $e_1=g(f(y))-g(f(z))-S(f(y)-f(z))$ and $e_2=f(y)-f(z)-T(y-z)$. Let $\varepsilon>0$. We first take $z=x$. If $y$ is near $x$, then $\|f(y)-f(x)\|\le(\|T\|+1)\|y-x\|$ by {prf:ref}`prop-frechet-derivative-basic`(2), and $f(y)$ is near $f(x)$. So $\|e_1\|\le\varepsilon(\|T\|+1)\|y-x\|$ and $\|Se_2\|\le\|S\|\varepsilon\|y-x\|$. This proves the first claim. If the maps are strictly
 differentiable, the same estimates hold for all $y$ and $z$ near $x$, with $\|y-z\|$ in place of $\|y-x\|$.
 
-The composition of operators is a bilinear map from $B(Y,Z)\times B(X,Y)$ to $B(X,Z)$ with $\|RQ\|\le\|R\|\,\|Q\|$. It is continuous by
+The composition of operators is a bilinear map from $B(Y,Z)\times B(X,Y)$ to $B(X,Z)$ with $\|RQ\|\le\|R\|\,\|Q\|$ ({prf:ref}`prop-composition-bilinear`(1)). It is continuous by
 {prf:ref}`prop-derivative-linear-bilinear`(2) and {prf:ref}`prop-frechet-derivative-basic`(2). So if $f$ and $g$ are of class $C^1$, then $x\mapsto Dg(f(x))\circ Df(x)$ is continuous.
 :::
 
@@ -209,10 +215,10 @@ $\|f'(w;y-z)-T(x)(y-z)\|\le\varepsilon\|y-z\|$ for $w\in[z,y]$. So
 $\|f(y)-f(z)-T(x)(y-z)\|\le\varepsilon\|y-z\|$ by {prf:ref}`thm-mean-value-inequality-normed`(1).
 
 (2) If $Df$ is continuous at $x$, the claim follows from (1) with $T(z)=Df(z)$. Conversely, let $f$ be strictly differentiable at $x$, let $\varepsilon>0$, and let $\delta$ be as in
-{prf:ref}`def-frechet-derivative`(2), so small that $f$ is differentiable at all points of the open ball $B$ with the centre $x$ and the radius $\delta$. For $z\in B$, $u\in X$, and small $t\ne0$ we have
+{prf:ref}`def-differentiability-normed-spaces`(2), so small that $f$ is differentiable at all points of the open ball $B$ with the centre $x$ and the radius $\delta$. For $z\in B$, $u\in X$, and small $t\ne0$ we have
 $\bigl\|\frac{f(z+tu)-f(z)}t-Df(x)u\bigr\|\le\varepsilon\|u\|$. As $t$ tends to $0$, this gives $\|Df(z)u-Df(x)u\|\le\varepsilon\|u\|$. Hence $\|Df(z)-Df(x)\|\le\varepsilon$.
 
-(3) If $f$ is of class $C^1$ in the sense of {prf:ref}`def-frechet-derivative`, then it is so in the sense of {prf:ref}`def-gateaux-derivative` by {prf:ref}`prop-frechet-derivative-basic`(1). The
+(3) If $f$ is of class $C^1$ in the sense of {prf:ref}`def-differentiability-normed-spaces`, then it is so in the sense of {prf:ref}`def-gateaux-derivative` by {prf:ref}`prop-frechet-derivative-basic`(1). The
 converse follows from (1).
 :::
 
@@ -265,7 +271,10 @@ $$
 It satisfies $\|D^2f(x)(h,k)\|\le\|D(Df)(x)\|\,\|h\|\,\|k\|$.
 :::
 
-For $k=1$ this is the class $C^1$ of {prf:ref}`def-frechet-derivative`.
+For $k=1$ this is the class $C^1$ of {prf:ref}`def-differentiability-normed-spaces`. If $W$ is an open interval of $\mathbb{R}$, the classes $C^k$ are those of
+{prf:ref}`def-higher-derivatives`, because $v\mapsto(t\mapsto tv)$ is an isometric isomorphism of $Y$ onto $B(\mathbb{R},Y)$ that takes $f'(x)$ to $Df(x)$. With the identifications in
+{prf:ref}`thm-multilinear-currying`, the map $f$ is of class $C^k$ if and only if the derivative $D^kf$ of {prf:ref}`def-frechet-derivative` is defined on $W$ and continuous; for $k=2$ it is
+the second derivative above, and the maps of class $C^\infty$ are the maps that are called smooth there.
 
 :::{prf:proposition} Operations on maps of class $C^k$
 :label: prop-ck-maps
@@ -291,7 +300,7 @@ derivative of a bilinear map $b$ is an operator in $B(X\times Y,B(X\times Y,Z))$
 hypothesis shows that $D(T\circ f)$ is of class $C^k$. If $f_1$ and $f_2$ are of class $C^{k+1}$, then $D(f_1,f_2)$ is the composition of $(Df_1,Df_2)$, which is of class $C^k$ by the
 inductive hypothesis, with the operator from $B(X,Y)\times B(X,Z)$ to $B(X,Y\times Z)$ that takes $(R_1,R_2)$ to $h\mapsto(R_1h,R_2h)$. So $(f_1,f_2)$ is of class $C^{k+1}$. The converse follows by composition with the projections.
 
-(4) For $k=0$ this is clear. Let $f$ and $g$ be of class $C^{k+1}$. By {prf:ref}`thm-chain-rule-normed`, $D(g\circ f)$ is the composition of $((Dg)\circ f,Df)$ with the bilinear map $(R,Q)\mapsto RQ$. By (1) and the
+(4) For $k=0$ this is clear. Let $f$ and $g$ be of class $C^{k+1}$. By {prf:ref}`thm-chain-rule-normed`, $D(g\circ f)$ is the composition of $((Dg)\circ f,Df)$ with the bilinear map $(R,Q)\mapsto RQ$, which is bounded ({prf:ref}`prop-composition-bilinear`(1)). By (1) and the
 inductive hypothesis $(Dg)\circ f$ is of class $C^k$, so the pair is of class $C^k$ by (3). The bilinear map is of class $C^k$ by (2), and the inductive hypothesis shows that $D(g\circ f)$ is of class $C^k$.
 :::
 
@@ -339,7 +348,7 @@ $\partial_1\partial_2F(0)=(D(Df)(x)h)k=D^2f(x)(h,k)$ and $\partial_2\partial_1F(
 :::{prf:example}
 :label: ex-frechet-derivative
 
-1. Let $H$ be a real inner product space. By {prf:ref}`cor-product-rule` the function $f(x)=\langle x,x\rangle=\|x\|^2$ on $H$ has the derivative $Df(x)h=2\langle x,h\rangle$. Its second derivative is $D^2f(x)(h,k)=2\langle h,k\rangle$.
+1. Let $H$ be a real inner product space ({prf:ref}`def-hilbert-space`). By {prf:ref}`cor-product-rule` and the Cauchy–Schwarz inequality ({prf:ref}`prop-cauchy-schwarz`) the function $f(x)=\langle x,x\rangle=\|x\|^2$ on $H$ has the derivative $Df(x)h=2\langle x,h\rangle$. Its second derivative is $D^2f(x)(h,k)=2\langle h,k\rangle$.
 1. Let $f(x,y)=\frac{x^2y}{x^2+y^2}$ for $(x,y)\ne(0,0)$ and $f(0,0)=0$. Since $f(tu)=tf(u)$ for $t\in\mathbb{R}$ and $u\in\mathbb{R}^2$, all directional derivatives at $0$ exist, and $f'(0;u)=f(u)$. This is not linear in
    $u$, so $f$ is not differentiable at $0$.
 1. Let $f(x,y)=1$ if $x\ne0$ and $y=x^2$, and $f(x,y)=0$ otherwise. Every line through $0$ meets the parabola in at most one point other than $0$. So $f$ is Gâteaux differentiable at $0$ with the derivative $0$, but it is not continuous at

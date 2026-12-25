@@ -33,7 +33,7 @@ By {prf:ref}`prop-complex-exponential`(3) the real part of this number is
 $$
 \tfrac12\bigl(e^{-\lambda y}+e^{\lambda y}\bigr)\cos(\lambda(x-m))\ge\tfrac\delta2e^{\lambda|y|}\quad\text{with }\delta=\cos\bigl(\tfrac{\lambda(b-a)}2\bigr)>0,
 $$
-because $\lambda|x-m|\le\frac{\lambda(b-a)}2<\frac\pi2$ for $z\in S$. For $\varepsilon>0$ let $g_\varepsilon(z)=\exp(-\varepsilon\cos(\lambda(z-m)))f(z)$. This function is continuous on $S$ and holomorphic on the interior, and
+because $\lambda|x-m|\le\frac{\lambda(b-a)}2<\frac\pi2$ for $z\in S$ ({prf:ref}`prop-exponential-logarithm-powers`(4)–(6)). For $\varepsilon>0$ let $g_\varepsilon(z)=\exp(-\varepsilon\cos(\lambda(z-m)))f(z)$. This function is continuous on $S$ and holomorphic on the interior, and
 $$
 \|g_\varepsilon(z)\|\le\exp\bigl(-\tfrac{\varepsilon\delta}2e^{\lambda|y|}\bigr)\|f(z)\|\le A\exp\bigl(Be^{\kappa|y|}-\tfrac{\varepsilon\delta}2e^{\lambda|y|}\bigr).
 $$
@@ -130,7 +130,7 @@ Let $a<b$, let $S=\{z\in\mathbb{C}:a\le\operatorname{Re}z\le b\}$, let $f\colon 
 $$
 M\bigl((1-t)x_0+tx_1\bigr)\le M(x_0)^{1-t}M(x_1)^t.
 $$
-So if $f$ is not identically $0$, then $M(x)>0$ for all $x\in[a,b]$, and $\log M$ is a convex function on $[a,b]$.
+So if $f$ is not identically $0$, then $M(x)>0$ for all $x\in[a,b]$, and $\log M$ is a convex function on $[a,b]$ ({prf:ref}`def-convex-functional`).
 :::
 
 :::{prf:proof}

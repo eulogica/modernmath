@@ -26,7 +26,8 @@ Throughout, $I$ is an interval of $\mathbb{R}$ with more than one point, which m
 real normed space ({prf:ref}`def-normed-space`); a complex normed space is also a real one. The case $Y=\mathbb{R}$ is the
 classical one, and $Y=\mathbb{R}^n$ is the case of curves. A function $f\colon I\to\mathbb{R}$ is *increasing* if $f(s)\le f(t)$ for
 $s<t$, and *strictly increasing* if $f(s)<f(t)$ for $s<t$; *decreasing* and *strictly decreasing* functions are defined
-similarly. Derivatives of maps that are defined on open sets of normed spaces are treated on [](#sec-frechet-derivative).
+similarly. Derivatives of maps that are defined on open sets of normed spaces are treated on [](#sec-frechet-derivative), and
+derivatives with respect to a complex variable on [](#sec-holomorphic-functions).
 
 :::{prf:definition} Derivative
 :label: def-derivative

@@ -48,8 +48,8 @@ Let $f\colon\mathbb{C}\to E$ be an entire function, and let $a\in E$ with $f(z)\
 \end{corollary}
 
 \begin{proof}
-\uses{thm:liouville}
-There is $R>0$ with $\|f(z)\|\le\|a\|+1$ for $|z|>R$, and the continuous function $\|f\|$ is bounded on the compact disc $\overline B(0,R)$. So $f$ is bounded, and it is constant by Theorem~\ref{thm:liouville}. The constant is the limit $a$.
+\uses{thm:liouville, thm:heine-borel, thm:extreme-values}
+There is $R>0$ with $\|f(z)\|\le\|a\|+1$ for $|z|>R$, and the continuous function $\|f\|$ is bounded on the compact disc $\overline B(0,R)$ (Theorems~\ref{thm:heine-borel}(3) and~\ref{thm:extreme-values}). So $f$ is bounded, and it is constant by Theorem~\ref{thm:liouville}. The constant is the limit $a$.
 \end{proof}
 
 \begin{theorem}[Entire functions of polynomial growth]\label{thm:entire-polynomial-growth}
@@ -68,8 +68,9 @@ The same proof applies to functions with values in $E$, and it gives a polynomia
 \subsection{The fundamental theorem of algebra}
 
 \begin{theorem}[Fundamental theorem of algebra]\label{thm:fundamental-theorem-algebra}
+\uses{def:algebraically-closed}
 \origin{\cite[Theorem~3.3.11]{Lebl2026}}
-Every nonconstant polynomial $P$ with complex coefficients has a zero in $\mathbb{C}$. So if $P$ has degree $n\ge1$ and leading coefficient $a$, then there are $z_1,\dots,z_n\in\mathbb{C}$ with $P(z)=a(z-z_1)\cdots(z-z_n)$.
+Every nonconstant polynomial $P$ with complex coefficients has a zero in $\mathbb{C}$. In other words, the field $\mathbb{C}$ is algebraically closed (Definition~\ref{def:algebraically-closed}). So if $P$ has degree $n\ge1$ and leading coefficient $a$, then there are $z_1,\dots,z_n\in\mathbb{C}$ with $P(z)=a(z-z_1)\cdots(z-z_n)$.
 \end{theorem}
 
 \begin{proof}
@@ -82,6 +83,8 @@ so $|P(z)|\to\infty$ as $|z|\to\infty$. If $P$ had no zero, then $1/P$ would be 
 
 So $P$ has a zero $z_1$. Division by $z-z_1$ with remainder gives $P(z)=(z-z_1)P_1(z)$ with a polynomial $P_1$ of degree $n-1$ and leading coefficient $a_n$, and the factorisation follows by induction on $n$.
 \end{proof}
+
+Since $\mathbb{C}$ is the field $\mathbb{R}[X]/(X^2+1)$, it follows that $\mathbb{R}$ is a real closed field (Theorem~\ref{thm:real-closed-characterisations}; see also Example~\ref{ex:real-closed-fields}).
 
 \begin{corollary}[Factorisation of real polynomials]\label{cor:real-polynomial-factors}
 \origin{\cite[Articles~2 and~4, pp.~4 and~6--7]{Gauss1799} (the second claim)}
@@ -140,8 +143,8 @@ Let $f_1,f_2,\ldots\colon U\to E$ be holomorphic functions that converge locally
 \end{theorem}
 
 \begin{proof}
-\uses{thm:cauchy-integral-formula, prop:path-integral-properties, prop:cauchy-type-integral, thm:cauchy-estimates, prop:holomorphic-rules, prop:locally-uniform-convergence}
-Let $c\in U$, and let $r>0$ be so small that $\overline B(c,2r)\subseteq U$ and the functions $f_n$ converge uniformly on $\overline B(c,2r)$. Then $f$ is continuous on this disc. By Theorem~\ref{thm:cauchy-integral-formula} we have for $|z-c|<2r$
+\uses{thm:cauchy-integral-formula, prop:path-integral-properties, prop:cauchy-type-integral, thm:cauchy-estimates, prop:holomorphic-rules, prop:locally-uniform-convergence, thm:uniform-limits}
+Let $c\in U$, and let $r>0$ be so small that $\overline B(c,2r)\subseteq U$ and the functions $f_n$ converge uniformly on $\overline B(c,2r)$. Then $f$ is continuous on this disc (Theorem~\ref{thm:uniform-limits}(1)). By Theorem~\ref{thm:cauchy-integral-formula} we have for $|z-c|<2r$
 \[
 f_n(z)=\frac1{2\pi i}\oint_{|w-c|=2r}\frac{f_n(w)}{w-z}\,dw.
 \]
@@ -168,7 +171,7 @@ For $m<m'$ and $z\in U$ we have $\bigl\|\sum_{n=m+1}^{m'}f_n(z)\bigr\|\le\sum_{n
 \end{proof}
 
 \begin{example}[The zeta function on a half-plane]\label{ex:zeta-half-plane}
-\uses{def:holomorphic-function, cor:holomorphic-series, prop:complex-exponential, prop:holomorphic-rules}
+\uses{def:holomorphic-function, cor:holomorphic-series, prop:complex-exponential, prop:holomorphic-rules, prop:exponential-logarithm-powers}
 \source{\cite[Section~5.3, pp.~91--92]{WhittakerWatson1920} (the theorem on series that is used here)}
 Let $U=\{s\in\mathbb{C}:\operatorname{Re}s>1\}$, and let $n^{-s}=e^{-s\log n}$ for $n\ge1$. These functions are entire, with derivative $-(\log n)\,n^{-s}$ and $|n^{-s}|=n^{-\operatorname{Re}s}$. For every $\sigma>1$ Corollary~\ref{cor:holomorphic-series} applies on the half-plane $\{s:\operatorname{Re}s>\sigma\}$ with $u_n=n^{-\sigma}$. So
 \[

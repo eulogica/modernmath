@@ -16,9 +16,9 @@ This page contains:
 \subsection{Integrals along paths}
 
 \begin{definition}[Integral along a path]\label{def:path-integral}
-\uses{def:bochner-integral, prop:strongly-measurable-operations, thm:bochner-integrability}
+\uses{def:bochner-integral, prop:strongly-measurable-operations, thm:bochner-integrability, def:derivative, def:higher-derivatives, prop:complex-exponential}
 \origin{\cite[Definitions~3.1.1 and~3.1.3]{Lebl2026} (for paths whose derivative has no zeros, and complex-valued functions)}
-A \emph{path} is a continuous function $\gamma\colon[a,b]\to\mathbb{C}$ on a compact interval that is \emph{piecewise continuously differentiable}: there are $a=t_0<t_1<\dots<t_m=b$ such that $\gamma$ is continuously differentiable on every interval $[t_{j-1},t_j]$. It is \emph{closed} if $\gamma(a)=\gamma(b)$, and its \emph{length} is $\ell(\gamma)=\int_a^b|\gamma'(t)|\,dt$. The \emph{integral} of a continuous function $f\colon\gamma([a,b])\to E$ along $\gamma$ is
+A \emph{path} is a continuous function $\gamma\colon[a,b]\to\mathbb{C}$ on a compact interval that is \emph{piecewise continuously differentiable}: there are $a=t_0<t_1<\dots<t_m=b$ such that $\gamma$ is continuously differentiable on every interval $[t_{j-1},t_j]$, that is, of class $C^1$ in the sense of Definition~\ref{def:higher-derivatives}. It is \emph{closed} if $\gamma(a)=\gamma(b)$, and its \emph{length} is $\ell(\gamma)=\int_a^b|\gamma'(t)|\,dt$. The \emph{integral} of a continuous function $f\colon\gamma([a,b])\to E$ along $\gamma$ is
 \[
 \int_\gamma f(z)\,dz=\int_a^bf(\gamma(t))\,\gamma'(t)\,dt.
 \]
@@ -90,8 +90,8 @@ Let $Q$ be a closed rectangle, and let $f\colon Q\to E$ be a continuous function
 \end{theorem}
 
 \begin{proof}
-\uses{prop:path-integral-properties, prop:holomorphic-rules}
-(a) Assume first that $f$ is the restriction of a holomorphic function on an open set that contains $Q$. Let $I=\bigl\|\int_{\partial Q}f(z)\,dz\bigr\|$. We divide $Q$ into four rectangles by the two lines that halve its sides. The integral over $\partial Q$ is the sum of the integrals over the boundaries of the four rectangles, because the integrals along the common sides cancel. So for one of them, $Q_1$, the integral over $\partial Q_1$ has norm at least $\frac14I$. We continue in this way and get rectangles $Q\supseteq Q_1\supseteq Q_2\supseteq\cdots$ such that $\bigl\|\int_{\partial Q_n}f(z)\,dz\bigr\|\ge4^{-n}I$. If $d$ and $\ell$ are the diameter and the perimeter of $Q$, then those of $Q_n$ are $2^{-n}d$ and $2^{-n}\ell$. By compactness there is a point $z_0$ that belongs to all $Q_n$. Since $f$ is complex differentiable at $z_0$, we can write
+\uses{prop:path-integral-properties, prop:holomorphic-rules, thm:compact-criteria, thm:heine-borel, thm:heine-cantor}
+(a) Assume first that $f$ is the restriction of a holomorphic function on an open set that contains $Q$. Let $I=\bigl\|\int_{\partial Q}f(z)\,dz\bigr\|$. We divide $Q$ into four rectangles by the two lines that halve its sides. The integral over $\partial Q$ is the sum of the integrals over the boundaries of the four rectangles, because the integrals along the common sides cancel. So for one of them, $Q_1$, the integral over $\partial Q_1$ has norm at least $\frac14I$. We continue in this way and get rectangles $Q\supseteq Q_1\supseteq Q_2\supseteq\cdots$ such that $\bigl\|\int_{\partial Q_n}f(z)\,dz\bigr\|\ge4^{-n}I$. If $d$ and $\ell$ are the diameter and the perimeter of $Q$, then those of $Q_n$ are $2^{-n}d$ and $2^{-n}\ell$. By compactness (Theorem~\ref{thm:compact-criteria}) there is a point $z_0$ that belongs to all $Q_n$. Since $f$ is complex differentiable at $z_0$, we can write
 \[
 f(z)=f(z_0)+(z-z_0)f'(z_0)+(z-z_0)\rho(z)\qquad\text{for }z\in Q,
 \]
@@ -105,7 +105,7 @@ So $I\le\ell d\sup_{z\in Q_n}\|\rho(z)\|$, and the right-hand side tends to $0$ 
 \[
 0=\int_{\partial Q_s}f(z)\,dz=s\int_{\partial Q}f(m+s(z-m))\,dz.
 \]
-As $f$ is uniformly continuous on $Q$, the functions $z\mapsto f(m+s(z-m))$ converge to $f$ uniformly on $Q$ as $s\to1$. So the integral of $f$ over $\partial Q$ is $0$ by Proposition~\ref{prop:path-integral-properties}(2).
+As $f$ is uniformly continuous on the compact set $Q$ (Theorem~\ref{thm:heine-cantor}(1)), the functions $z\mapsto f(m+s(z-m))$ converge to $f$ uniformly on $Q$ as $s\to1$. So the integral of $f$ over $\partial Q$ is $0$ by Proposition~\ref{prop:path-integral-properties}(2).
 
 (c) In the general case we divide $Q$ into finitely many closed rectangles by the horizontal and the vertical lines through the exceptional points. Then $f$ is holomorphic on the interior of each of them, and the integrals over their boundaries are $0$ by (b). Their sum is the integral over $\partial Q$, because the integrals along the common sides cancel.
 \end{proof}
@@ -222,7 +222,7 @@ So a function on $U$ is holomorphic if and only if it is analytic.
 Let $B(c,R)\subseteq U$ and $0<r<R$. By Theorem~\ref{thm:cauchy-integral-formula}, applied to the closed disc $\overline B(c,r)$, the function $f$ is on $B(c,r)$ an integral of Cauchy type over the circle $|w-c|=r$. So it has derivatives of all orders on $B(c,r)$, and the formula in (2) holds for $|z-c|<r$ by Proposition~\ref{prop:cauchy-type-integral} with $z_0=c$. The coefficients do not depend on $r$, and $r<R$ is arbitrary. Every point of $U$ is the centre of a disc in $U$, so this proves (1) and (2). By (2) holomorphic functions are analytic, and analytic functions are holomorphic by Theorem~\ref{thm:power-series-derivative}.
 \end{proof}
 
-In particular every entire function is the sum of a power series that converges on the whole plane. The disc in (2) can be the largest disc with centre $c$ in $U$. For instance, the Taylor series of $\frac1{1+z^2}$ at $0$ has radius of convergence $1$, although the function is infinitely differentiable on the whole real line: the function is holomorphic on $\mathbb{C}\setminus\{i,-i\}$ and unbounded near the points $\pm i$.
+In particular every entire function is the sum of a power series that converges on the whole plane. The disc in (2) can be the largest disc with centre $c$ in $U$. For instance, the Taylor series of $\frac1{1+z^2}$ at $0$ has radius of convergence $1$, although the function is infinitely differentiable on the whole real line: the function is holomorphic on $\mathbb{C}\setminus\{i,-i\}$ and unbounded near the points $\pm i$. For a function of a real variable, derivatives of all orders are not enough: Example~\ref{ex:taylor}(3) gives a function of class $C^\infty$ that is not the sum of its Taylor series.
 
 \begin{theorem}[Cauchy's integral formula for derivatives]\label{thm:cauchy-formula-derivatives}
 \uses{def:path-integral, def:holomorphic-function}

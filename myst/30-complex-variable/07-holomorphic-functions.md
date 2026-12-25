@@ -25,12 +25,14 @@ $$
 exists in $E$, where $h$ runs through the nonzero complex numbers with $z+h\in U$. Then $f'(z)$ is the *derivative* of $f$ at $z$. The function $f$ is *holomorphic* if it is complex differentiable at every point of $U$. An *entire* function is a holomorphic function on $\mathbb{C}$. If $f$ is holomorphic and $f'\colon U\to E$ is holomorphic too, then $f''=(f')'$ is the second derivative of $f$. The higher derivatives $f^{(n)}$, with $f^{(0)}=f$, are defined in the same way as long as they exist.
 :::
 
+Every linear map from $\mathbb{C}$ to $E$ is of the form $h\mapsto hv$ with $v\in E$. So $f$ is complex differentiable at $z$ if and only if it is Fréchet differentiable at $z$ in the sense of {prf:ref}`def-frechet-derivative`, for normed spaces over $\mathbb{C}$, and then $Df(z)h=hf'(z)$. The derivative of a function on an interval of $\mathbb{R}$ ({prf:ref}`def-derivative`) is the limit of the same quotients for real $h$.
+
 :::{prf:proposition} Rules for complex derivatives
 :label: prop-holomorphic-rules
 
 1. If $f\colon U\to E$ is complex differentiable at $z$, then $f$ is continuous at $z$.
 1. Let $f,g\colon U\to E$ and $\varphi\colon U\to\mathbb{C}$ be complex differentiable at $z$, and let $a,b\in\mathbb{C}$. Then $af+bg$ and $\varphi f$ are complex differentiable at $z$, with derivatives $af'(z)+bg'(z)$ and $\varphi'(z)f(z)+\varphi(z)f'(z)$. If $\varphi(z)\ne0$, then $1/\varphi$ is complex differentiable at $z$ with derivative $-\varphi'(z)/\varphi(z)^2$.
-1. (Chain rule) Let $V\subseteq\mathbb{C}$ be open, let $\varphi\colon V\to U$ be complex differentiable at $w$, and let $f\colon U\to E$ be complex differentiable at $\varphi(w)$. Then $(f\circ\varphi)'(w)=\varphi'(w)f'(\varphi(w))$. The same holds if $\varphi$ is a function from an interval of $\mathbb{R}$ to $U$ that is differentiable at the point $w$ of the interval.
+1. (Chain rule) Let $V\subseteq\mathbb{C}$ be open, let $\varphi\colon V\to U$ be complex differentiable at $w$, and let $f\colon U\to E$ be complex differentiable at $\varphi(w)$. Then $(f\circ\varphi)'(w)=\varphi'(w)f'(\varphi(w))$. The same holds if $\varphi$ is a function from an interval of $\mathbb{R}$ to $U$ that is differentiable at the point $w$ of the interval ({prf:ref}`def-derivative`).
 1. If $T$ is a bounded linear map from $E$ to a complex Banach space $F$ and $f\colon U\to E$ is complex differentiable at $z$, then $(Tf)'(z)=T(f'(z))$.
 1. For $n\ge1$ the function $z\mapsto z^n$ is entire with derivative $nz^{n-1}$. So every polynomial is an entire function, and the quotient $P/Q$ of two polynomials is holomorphic on the set where $Q$ is not zero.
 
@@ -57,7 +59,7 @@ $$
 $$
 Since $\varphi$ is continuous at $w$, the right-hand side tends to $\varphi'(w)f'(z)$. The argument is the same for a function $\varphi$ on an interval.
 
-(4) This follows from $\frac{Tf(z+h)-Tf(z)}h=T\bigl(\frac{f(z+h)-f(z)}h\bigr)$ and the continuity of $T$.
+(4) This follows from $\frac{Tf(z+h)-Tf(z)}h=T\bigl(\frac{f(z+h)-f(z)}h\bigr)$ and the continuity of $T$ ({prf:ref}`prop-bounded-operators`).
 
 (5) The function $z\mapsto z$ has derivative $1$, and the claim for $z^n$ follows from the product rule by induction on $n$. The rest follows from (2).
 :::
@@ -67,7 +69,7 @@ Since $\varphi$ is continuous at $w$, the right-hand side tends to $\varphi'(w)f
 :::{prf:theorem} Cauchy–Riemann equations
 :label: thm-cauchy-riemann
 
-Let $f\colon U\to E$ be a function, and let $z\in U$. The function $f$ is *real differentiable* at $z$ if it is differentiable as a function of two real variables, that is, if there is a real-linear map $L\colon\mathbb{C}\to E$ with $\|f(z+h)-f(z)-L(h)\|/|h|\to0$ as $h\to0$. In this case $L$ is unique. It is the *real derivative* of $f$ at $z$, and $\partial_xf(z)=L(1)$ and $\partial_yf(z)=L(i)$ are the partial derivatives of $f$ at $z$. The function $f$ is complex differentiable at $z$ if and only if it is real differentiable at $z$ and
+Let $f\colon U\to E$ be a function, and let $z\in U$. The function $f$ is *real differentiable* at $z$ if it is differentiable as a function of two real variables ({prf:ref}`def-differentiability-normed-spaces`), that is, if there is a real-linear map $L\colon\mathbb{C}\to E$ with $\|f(z+h)-f(z)-L(h)\|/|h|\to0$ as $h\to0$. In this case $L$ is unique. It is the *real derivative* of $f$ at $z$, and $\partial_xf(z)=L(1)$ and $\partial_yf(z)=L(i)$ are the partial derivatives of $f$ at $z$. The function $f$ is complex differentiable at $z$ if and only if it is real differentiable at $z$ and
 $$
 \partial_yf(z)=i\,\partial_xf(z).
 $$
@@ -132,10 +134,12 @@ Let $U$ be connected, and let $f\colon U\to E$ be a holomorphic function with $f
 :::
 
 :::{prf:proof}
-Let $B(c,r)\subseteq U$ and $z\in B(c,r)$, and let $T\in E^*$ be a continuous linear functional. By {prf:ref}`prop-holomorphic-rules`(3) and (4) the function $t\mapsto T(f(c+t(z-c)))$ on $[0,1]$ has derivative $0$. Its real and imaginary parts are constant by the mean value theorem, so $T(f(z)-f(c))=0$. This holds for all $T\in E^*$, and therefore $f(z)=f(c)$ ({prf:ref}`cor-norming-functionals`).
+Let $B(c,r)\subseteq U$ and $z\in B(c,r)$, and let $T\in E^*$ be a continuous linear functional. By {prf:ref}`prop-holomorphic-rules`(3) and (4) the function $t\mapsto T(f(c+t(z-c)))$ on $[0,1]$ has derivative $0$. Its real and imaginary parts are constant by the mean value theorem ({prf:ref}`thm-mean-value`(1)), so $T(f(z)-f(c))=0$. This holds for all $T\in E^*$, and therefore $f(z)=f(c)$ ({prf:ref}`cor-norming-functionals`).
 
 So $f$ is constant on every disc in $U$. For $c\in U$ the set $\{z\in U:f(z)=f(c)\}$ is therefore open, and its complement in $U$ is open too. Since $U$ is connected, this set is $U$.
 :::
+
+{prf:ref}`cor-zero-derivative`(2) is the analogue for differentiable maps on connected open subsets of real normed spaces.
 
 ## Power series
 
@@ -217,7 +221,7 @@ So analytic functions are holomorphic. The converse is true ({prf:ref}`thm-holom
 :::{prf:proposition} Complex exponential function
 :label: prop-complex-exponential
 
-For $z\in\mathbb{C}$ let $\exp(z)=e^z=\sum_{n=0}^\infty\frac{z^n}{n!}$.
+For $z\in\mathbb{C}$ let $\exp(z)=e^z=\sum_{n=0}^\infty\frac{z^n}{n!}$. This is the exponential of {prf:ref}`def-banach-exponential` in the Banach algebra $\mathbb{C}$.
 
 1. The series converges for every $z\in\mathbb{C}$. The function $\exp$ is entire, and $\exp'=\exp$.
 1. For $z,w\in\mathbb{C}$ we have $e^{z+w}=e^ze^w$. In particular $e^z\ne0$.
@@ -231,9 +235,9 @@ For $z\in\mathbb{C}$ let $\exp(z)=e^z=\sum_{n=0}^\infty\frac{z^n}{n!}$.
 
 (2) Let $a\in\mathbb{C}$, and let $g(\zeta)=e^\zeta e^{a-\zeta}$. By {prf:ref}`prop-holomorphic-rules` the function $g$ is entire, and $g'(\zeta)=e^\zeta e^{a-\zeta}-e^\zeta e^{a-\zeta}=0$. By {prf:ref}`prop-zero-derivative-constant` $g$ is constant, and its value is $g(0)=e^a$. For $a=z+w$ and $\zeta=z$ we get $e^ze^w=e^{z+w}$. For $w=-z$ the product is $1$, so $e^z\ne0$.
 
-(3) By (2) $e^{x+iy}=e^xe^{iy}$. The terms of the series of $e^{iy}$ with even $n$ are $(-1)^ky^{2k}/(2k)!$, and those with odd $n$ are $i(-1)^ky^{2k+1}/(2k+1)!$. Their sums are $\cos y$ and $i\sin y$. As $|\cos y+i\sin y|=1$ and $e^x>0$, we get $|e^{x+iy}|=e^x$.
+(3) By (2) $e^{x+iy}=e^xe^{iy}$. The terms of the series of $e^{iy}$ with even $n$ are $(-1)^ky^{2k}/(2k)!$, and those with odd $n$ are $i(-1)^ky^{2k+1}/(2k+1)!$. Their sums are $\cos y$ and $i\sin y$. As $|\cos y+i\sin y|=1$ and $e^x>0$ ({prf:ref}`prop-exponential-logarithm-powers`(4) and (1)), we get $|e^{x+iy}|=e^x$.
 
-(4) By (2) the equation $e^z=e^w$ means $e^{z-w}=1$. Let $z-w=x+iy$. By (3) the number $e^{x+iy}$ is $1$ if and only if $x=0$, $\cos y=1$, and $\sin y=0$, that is, if $x=0$ and $y\in2\pi\mathbb{Z}$. A complex number $\zeta\ne0$ is $\zeta=|\zeta|(\cos y+i\sin y)$ for some $y\in\mathbb{R}$, and $|\zeta|=e^x$ for some $x\in\mathbb{R}$. So $\zeta=e^{x+iy}$.
+(4) By (2) the equation $e^z=e^w$ means $e^{z-w}=1$, and by {prf:ref}`prop-exponential-logarithm-powers`(5) this is the case if and only if $z-w=2\pi ik$ for an integer $k$. Let $\zeta\ne0$. By {prf:ref}`prop-exponential-logarithm-powers`(1) we have $|\zeta|=e^x$ for some $x\in\mathbb{R}$, and by part (6) $\zeta/|\zeta|=e^{iy}$ for some $y\in\mathbb{R}$. So $\zeta=e^{x+iy}$.
 :::
 
 % history

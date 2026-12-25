@@ -229,7 +229,7 @@ $$
 $$
 
 Equality holds if and only if there are $\lambda,\mu\ge0$, not both $0$, with $\lambda|a_i|^p=\mu|b_i|^q$ for all $i$. For $p=q=2$ this is the
-Cauchy–Schwarz inequality.
+Cauchy–Schwarz inequality (compare {prf:ref}`prop-cauchy-schwarz`).
 :::
 
 :::{prf:proof}

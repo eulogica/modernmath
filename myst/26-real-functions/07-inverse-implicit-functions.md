@@ -204,7 +204,7 @@ By {prf:ref}`prop-derivative-linear-bilinear`(3) the map $F=(f,\varphi)\colon W\
 (1) If $h\in X$ satisfies $Df(a)h=0$, then $D\varphi(a)h=0$. Otherwise the range of $S$ contains $\{0\}\times\mathbb{R}$, and since $Df(a)$ is surjective, $S$ is surjective. So there is a linear functional $\Lambda$ on $Y$ with $\Lambda(Df(a)h)=D\varphi(a)h$ for all
 $h\in X$, and it is unique. By {prf:ref}`thm-open-mapping` there is $M$ such that every $y\in Y$ is of the form $Df(a)h$ with $\|h\|\le M\|y\|$. Then $|\Lambda(y)|\le\|D\varphi(a)\|M\|y\|$, so $\Lambda$ is bounded.
 
-(2) The range of $S$ is a proper subspace of $\mathbb{R}^{n+1}$. So there is a nonzero linear functional $(y_1,\dots,y_n,s)\mapsto\lambda_1y_1+\dots+\lambda_ny_n+\lambda_0s$ that vanishes on it. This is the first claim. If the $Df_i(a)$ are linearly
+(2) The range of $S$ is a proper subspace of $\mathbb{R}^{n+1}$. So there is a nonzero linear functional $(y_1,\dots,y_n,s)\mapsto\lambda_1y_1+\dots+\lambda_ny_n+\lambda_0s$ that vanishes on it, by {prf:ref}`thm-bilinear-orthogonal-complement`(3) for the standard inner product. This is the first claim. If the $Df_i(a)$ are linearly
 independent, then $\lambda_0\ne0$, and one can solve for $D\varphi(a)$.
 :::
 
@@ -214,14 +214,14 @@ independent, then $\lambda_0\ne0$, and one can solve for $D\varphi(a)$.
 1. Let $f(x,y)=x^2+y^2$ on $\mathbb{R}^2$, and let $a^2+b^2=1$. If $b\ne0$, then $D_2f(a,b)$ is the multiplication by $2b$, and {prf:ref}`thm-implicit-function` applies. The map $g$ is $x\mapsto\sqrt{1-x^2}$ or $x\mapsto-\sqrt{1-x^2}$ near $a$, and
    $g'(a)=-\frac ab$. At the point $(1,0)$ the theorem does not apply. For $x<1$ near $1$ the equation $x^2+y^2=1$ has two solutions $y$ near $0$, and for $x>1$ it has none.
 1. The map $\exp\colon\mathbb{C}\to\mathbb{C}$ has at $z$ the derivative $h\mapsto\exp(z)h$ ({prf:ref}`thm-exponential-derivative`(3)). It is of class $C^1$ for the real normed space $\mathbb{C}$, and its derivatives are invertible. So it is an open map
-   by {prf:ref}`cor-diffeomorphisms`, and it is injective near every point, but not on $\mathbb{C}$, because $\exp(z+2\pi i)=\exp(z)$ ({prf:ref}`prop-exponential-logarithm-powers`(5)).
+   by {prf:ref}`cor-diffeomorphisms` (compare {prf:ref}`thm-open-mapping-holomorphic`), and it is injective near every point, but not on $\mathbb{C}$, because $\exp(z+2\pi i)=\exp(z)$ ({prf:ref}`prop-exponential-logarithm-powers`(5)).
 1. Let $f(t)=t+2t^2\sin\frac1t$ for $t\ne0$ and $f(0)=0$. By {prf:ref}`ex-derivatives`(2) this function is differentiable on $\mathbb{R}$, with $f'(0)=1$ and $f'(t)=1+4t\sin\frac1t-2\cos\frac1t$ for $t\ne0$. For $n\ge1$ we have
    $f'(\frac1{2\pi n})=-1$ and $f'(\frac1{(2n+1)\pi})=3$. So $f$ is not monotone in any neighbourhood of $0$ ({prf:ref}`thm-derivative-monotone`(1)), and hence it is not injective there ({prf:ref}`thm-injective-continuous-order`). In {prf:ref}`thm-inverse-function` it
    is not enough that $f$ is differentiable.
 1. The function $f(t)=t^3$ is a homeomorphism from $\mathbb{R}$ onto $\mathbb{R}$, although $f'(0)=0$. Its inverse is not differentiable at $0$ ({prf:ref}`thm-derivative-inverse-function`).
 1. Let $A$ be a real symmetric $n\times n$ matrix with $n\ge1$, and let $\varphi(x)=\langle Ax,x\rangle$ and $f(x)=\langle x,x\rangle$ on $\mathbb{R}^n$. The unit sphere is compact, so $\varphi$ takes its greatest value on it at a point $a$ ({prf:ref}`thm-heine-borel`
    and {prf:ref}`thm-extreme-values`). Here $D\varphi(a)h=2\langle Aa,h\rangle$ and $Df(a)h=2\langle a,h\rangle$, and $Df(a)\neq0$. By {prf:ref}`thm-lagrange-multipliers` there is $\lambda\in\mathbb{R}$ with $Aa=\lambda a$. So every real symmetric matrix has a real
-   eigenvalue.
+   eigenvalue ({prf:ref}`def-eigenvalue`); compare {prf:ref}`thm-finite-dimensional-spectral-theorem`.
 :::
 
 % history

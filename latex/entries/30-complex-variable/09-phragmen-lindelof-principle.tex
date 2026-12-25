@@ -14,7 +14,7 @@ This page contains:
 \subsection{Strips}
 
 \begin{theorem}[Phragm\'en--Lindel\"of principle for a strip]\label{thm:phragmen-lindelof-strip}
-\uses{def:holomorphic-function}
+\uses{def:holomorphic-function, prop:exponential-logarithm-powers}
 \origin{\cite[Section~6, p.~388]{PhragmenLindelof1908} (for complex-valued functions, regions inside a strip, and a weaker condition on the growth)}
 Let $a<b$, let $S=\{z\in\mathbb{C}:a\le\operatorname{Re}z\le b\}$, and let $f\colon S\to E$ be a continuous function that is holomorphic on the interior of $S$. Assume that
 \begin{enumerate}
@@ -25,7 +25,7 @@ Then $\|f(z)\|\le C$ for all $z\in S$.
 \end{theorem}
 
 \begin{proof}
-\uses{cor:maximum-modulus-boundary, prop:complex-exponential, prop:holomorphic-rules}
+\uses{cor:maximum-modulus-boundary, prop:complex-exponential, prop:holomorphic-rules, prop:exponential-logarithm-powers}
 Let $m=\frac{a+b}2$, and let $\lambda$ be a number with $\kappa<\lambda<\frac\pi{b-a}$. For $z=x+iy$ let
 \[
 \cos(\lambda(z-m))=\tfrac12\bigl(e^{i\lambda(z-m)}+e^{-i\lambda(z-m)}\bigr).
@@ -34,7 +34,7 @@ By Proposition~\ref{prop:complex-exponential}(3) the real part of this number is
 \[
 \tfrac12\bigl(e^{-\lambda y}+e^{\lambda y}\bigr)\cos(\lambda(x-m))\ge\tfrac\delta2e^{\lambda|y|}\quad\text{with }\delta=\cos\bigl(\tfrac{\lambda(b-a)}2\bigr)>0,
 \]
-because $\lambda|x-m|\le\frac{\lambda(b-a)}2<\frac\pi2$ for $z\in S$. For $\varepsilon>0$ let $g_\varepsilon(z)=\exp(-\varepsilon\cos(\lambda(z-m)))f(z)$. This function is continuous on $S$ and holomorphic on the interior, and
+because $\lambda|x-m|\le\frac{\lambda(b-a)}2<\frac\pi2$ for $z\in S$ (Proposition~\ref{prop:exponential-logarithm-powers}(4)--(6)). For $\varepsilon>0$ let $g_\varepsilon(z)=\exp(-\varepsilon\cos(\lambda(z-m)))f(z)$. This function is continuous on $S$ and holomorphic on the interior, and
 \[
 \|g_\varepsilon(z)\|\le\exp\bigl(-\tfrac{\varepsilon\delta}2e^{\lambda|y|}\bigr)\|f(z)\|\le A\exp\bigl(Be^{\kappa|y|}-\tfrac{\varepsilon\delta}2e^{\lambda|y|}\bigr).
 \]
@@ -44,7 +44,7 @@ Since $\lambda>\kappa$, the right-hand side tends to $0$ as $|y|\to\infty$. Let 
 In particular a function that satisfies (2) and is $0$ on the boundary of the strip is $0$ on the strip. It is enough to assume (2) for $|\operatorname{Im}z|\ge t_0$, because $f$ is bounded on the rest of the strip. The theorem for a horizontal strip $a\le\operatorname{Im}z\le b$, with $|\operatorname{Re}z|$ in the growth condition, follows if one replaces $f(z)$ by $f(iz)$.
 
 \begin{example}[The growth condition is sharp]\label{ex:phragmen-lindelof-sharp}
-\uses{thm:phragmen-lindelof-strip}
+\uses{thm:phragmen-lindelof-strip, prop:complex-exponential}
 \origin{\cite[Section~1.11, Remark~1.11.4]{Tao2010} (that a condition on the growth is needed, with a similar function)}
 Let $a=-\frac\pi2$ and $b=\frac\pi2$, so that $\frac\pi{b-a}=1$, and let $f(z)=\exp(\cos z)$ with $\cos z=\frac12(e^{iz}+e^{-iz})$. For $z=\pm\frac\pi2+iy$ the number $\cos z=\mp i\sinh y$ is purely imaginary, so $|f(z)|=1$ on the boundary of the strip. But $f(iy)=\exp(\cosh y)$ is unbounded. Here $|f(z)|\le\exp(e^{|\operatorname{Im}z|})$, which is condition (2) of Theorem~\ref{thm:phragmen-lindelof-strip} with $\kappa=1=\frac\pi{b-a}$. So in this condition $\kappa=\frac\pi{b-a}$ cannot be allowed.
 \end{example}
@@ -52,7 +52,7 @@ Let $a=-\frac\pi2$ and $b=\frac\pi2$, so that $\frac\pi{b-a}=1$, and let $f(z)=\
 \subsection{Sectors and half-planes}
 
 \begin{theorem}[Phragm\'en--Lindel\"of principle for a sector]\label{thm:phragmen-lindelof-sector}
-\uses{def:holomorphic-function}
+\uses{def:holomorphic-function, prop:exponential-logarithm-powers}
 \origin{\cite[Section~4, pp.~384--385]{PhragmenLindelof1908} (for complex-valued functions); \cite[Section~5, pp.~385--387]{PhragmenLindelof1908} (with the weaker condition that $e^{-\varepsilon|z|^\alpha}f(z)\to0$ uniformly in the angle as $|z|\to\infty$, for every $\varepsilon>0$)}
 Let $\alpha>\frac12$, and let $S_\alpha=\{0\}\cup\{re^{i\theta}:r>0,\ |\theta|\le\frac\pi{2\alpha}\}$ be the closed sector with vertex $0$ and opening angle $\frac\pi\alpha<2\pi$ that is symmetric about the positive real half-line. Its boundary consists of the numbers $re^{i\theta}$ with $r\ge0$ and $\theta=\pm\frac\pi{2\alpha}$. Let $f\colon S_\alpha\to E$ be a continuous function that is holomorphic on the interior of $S_\alpha$. Assume that $\|f(z)\|\le C$ for all $z$ on the boundary of $S_\alpha$, and that there are constants $A,B,\beta\ge0$ with $\beta<\alpha$ and
 \[
@@ -73,7 +73,7 @@ Since $\beta<\alpha=\pi/\frac\pi\alpha$, Theorem~\ref{thm:phragmen-lindelof-stri
 For $\alpha=1$ the sector is the closed right half-plane. By a rotation and a translation the theorem holds for every closed sector with opening angle $\frac\pi\alpha$ and any vertex. A quadrant is the case $\alpha=2$. As in the theorem for strips, it is enough to assume the growth condition for large $|z|$. The function $\exp(z^\alpha)$, where $z^\alpha=r^\alpha e^{i\alpha\theta}$ for $z=re^{i\theta}$, has absolute value $1$ on the boundary of $S_\alpha$ and is unbounded on the positive half-line. So $\beta=\alpha$ cannot be allowed.
 
 \begin{theorem}[Phragm\'en--Lindel\"of principle for a half-plane]\label{thm:phragmen-lindelof-half-plane}
-\uses{def:holomorphic-function}
+\uses{def:holomorphic-function, prop:exponential-logarithm-powers}
 Let $H=\{z\in\mathbb{C}:\operatorname{Re}z\ge0\}$, and let $f\colon H\to E$ be a continuous function that is holomorphic on the interior of $H$. Assume that
 \begin{enumerate}
 \item $\|f(iy)\|\le C$ for all $y\in\mathbb{R}$;
@@ -89,7 +89,7 @@ Let $M$ be the supremum of $\|f\|$ on $[0,\infty)$. The half-plane $H$ is the un
 \end{proof}
 
 \begin{theorem}[Functions with fast decay on a half-line]\label{thm:superexponential-decay-half-plane}
-\uses{def:holomorphic-function}
+\uses{def:holomorphic-function, prop:exponential-logarithm-powers}
 Let $H=\{z\in\mathbb{C}:\operatorname{Re}z\ge0\}$, and let $f\colon H\to E$ be a continuous function that is holomorphic on the interior of $H$. Assume that $f$ is bounded on the imaginary axis, that $\|f(z)\|\le A\exp(B|z|^\beta)$ for all $z\in H$ with constants $A,B,\beta\ge0$ and $\beta<2$, and that $e^{nx}\|f(x)\|\to0$ as $x\to\infty$ along the real numbers, for every $n\ge1$. Then $f=0$.
 \end{theorem}
 
@@ -107,7 +107,7 @@ The condition on the decay is needed for all $n$: for $N\ge1$ the function $e^{-
 \subsection{The three lines theorem}
 
 \begin{theorem}[Hadamard three lines theorem]\label{thm:three-lines}
-\uses{def:holomorphic-function}
+\uses{def:holomorphic-function, prop:exponential-logarithm-powers}
 \origin{\cite[Section~1.11, Theorem~1.11.3]{Tao2010} (for complex-valued functions and the strip $0\le\operatorname{Re}z\le1$, with a weaker condition on the growth)}
 Let $a<b$, let $S=\{z\in\mathbb{C}:a\le\operatorname{Re}z\le b\}$, and let $f\colon S\to E$ be a bounded continuous function that is holomorphic on the interior of $S$. Let $M_a,M_b\ge0$ with $\|f(z)\|\le M_a$ if $\operatorname{Re}z=a$, and $\|f(z)\|\le M_b$ if $\operatorname{Re}z=b$. Then for $a<\operatorname{Re}z<b$
 \[
@@ -127,13 +127,13 @@ By Proposition~\ref{prop:complex-exponential}(3) the exponential factor has abso
 If one of the numbers $M_a$ and $M_b$ is $0$, then the theorem says that $f=0$. The assumption that $f$ is bounded can be replaced by condition (2) of Theorem~\ref{thm:phragmen-lindelof-strip}, with the same proof.
 
 \begin{corollary}[Convexity on vertical lines]\label{cor:three-lines-convexity}
-\uses{def:holomorphic-function}
+\uses{def:holomorphic-function, prop:exponential-logarithm-powers, def:convex-functional}
 \origin{\cite[Section~1.11, Exercise~1.11.2]{Tao2010} (for complex-valued functions and the strip $0\le\operatorname{Re}z\le1$, with a weaker condition on the growth)}
 Let $a<b$, let $S=\{z\in\mathbb{C}:a\le\operatorname{Re}z\le b\}$, let $f\colon S\to E$ be a bounded continuous function that is holomorphic on the interior of $S$, and let $M(x)=\sup_{y\in\mathbb{R}}\|f(x+iy)\|$ for $a\le x\le b$. Then for $a\le x_0<x_1\le b$ and $0<t<1$
 \[
 M\bigl((1-t)x_0+tx_1\bigr)\le M(x_0)^{1-t}M(x_1)^t.
 \]
-So if $f$ is not identically $0$, then $M(x)>0$ for all $x\in[a,b]$, and $\log M$ is a convex function on $[a,b]$.
+So if $f$ is not identically $0$, then $M(x)>0$ for all $x\in[a,b]$, and $\log M$ is a convex function on $[a,b]$ (Definition~\ref{def:convex-functional}).
 \end{corollary}
 
 \begin{proof}
@@ -142,7 +142,7 @@ The inequality is Theorem~\ref{thm:three-lines} for the strip $x_0\le\operatorna
 \end{proof}
 
 \begin{corollary}[Hadamard three circles theorem]\label{cor:three-circles}
-\uses{def:holomorphic-function}
+\uses{def:holomorphic-function, prop:exponential-logarithm-powers, def:convex-functional}
 \origin{\cite[\S21, pp.~76--77]{Landau1916} (for complex-valued functions; the inequality for functions that are holomorphic on the closed annulus)}
 Let $0<r<R$, and let $f\colon\{z\in\mathbb{C}:r\le|z|\le R\}\to E$ be a continuous function that is holomorphic on the open annulus $\{z:r<|z|<R\}$. For $r\le\varrho\le R$ let $M(\varrho)=\max_{|z|=\varrho}\|f(z)\|$. Then for $r<\varrho<R$
 \[

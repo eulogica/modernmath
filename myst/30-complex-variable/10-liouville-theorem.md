@@ -46,7 +46,7 @@ Let $f\colon\mathbb{C}\to E$ be an entire function, and let $a\in E$ with $f(z)\
 :::
 
 :::{prf:proof}
-There is $R>0$ with $\|f(z)\|\le\|a\|+1$ for $|z|>R$, and the continuous function $\|f\|$ is bounded on the compact disc $\overline B(0,R)$. So $f$ is bounded, and it is constant by {prf:ref}`thm-liouville`. The constant is the limit $a$.
+There is $R>0$ with $\|f(z)\|\le\|a\|+1$ for $|z|>R$, and the continuous function $\|f\|$ is bounded on the compact disc $\overline B(0,R)$ ({prf:ref}`thm-heine-borel`(3) and {prf:ref}`thm-extreme-values`). So $f$ is bounded, and it is constant by {prf:ref}`thm-liouville`. The constant is the limit $a$.
 :::
 
 :::{prf:theorem} Entire functions of polynomial growth
@@ -66,7 +66,7 @@ The same proof applies to functions with values in $E$, and it gives a polynomia
 :::{prf:theorem} Fundamental theorem of algebra
 :label: thm-fundamental-theorem-algebra
 
-Every nonconstant polynomial $P$ with complex coefficients has a zero in $\mathbb{C}$. So if $P$ has degree $n\ge1$ and leading coefficient $a$, then there are $z_1,\dots,z_n\in\mathbb{C}$ with $P(z)=a(z-z_1)\cdots(z-z_n)$.
+Every nonconstant polynomial $P$ with complex coefficients has a zero in $\mathbb{C}$. In other words, the field $\mathbb{C}$ is algebraically closed ({prf:ref}`def-algebraically-closed`). So if $P$ has degree $n\ge1$ and leading coefficient $a$, then there are $z_1,\dots,z_n\in\mathbb{C}$ with $P(z)=a(z-z_1)\cdots(z-z_n)$.
 :::
 
 :::{prf:proof}
@@ -78,6 +78,8 @@ so $|P(z)|\to\infty$ as $|z|\to\infty$. If $P$ had no zero, then $1/P$ would be 
 
 So $P$ has a zero $z_1$. Division by $z-z_1$ with remainder gives $P(z)=(z-z_1)P_1(z)$ with a polynomial $P_1$ of degree $n-1$ and leading coefficient $a_n$, and the factorisation follows by induction on $n$.
 :::
+
+Since $\mathbb{C}$ is the field $\mathbb{R}[X]/(X^2+1)$, it follows that $\mathbb{R}$ is a real closed field ({prf:ref}`thm-real-closed-characterisations`; see also {prf:ref}`ex-real-closed-fields`).
 
 :::{prf:corollary} Factorisation of real polynomials
 :label: cor-real-polynomial-factors
@@ -135,7 +137,7 @@ Let $f_1,f_2,\ldots\colon U\to E$ be holomorphic functions that converge locally
 :::
 
 :::{prf:proof}
-Let $c\in U$, and let $r>0$ be so small that $\overline B(c,2r)\subseteq U$ and the functions $f_n$ converge uniformly on $\overline B(c,2r)$. Then $f$ is continuous on this disc. By {prf:ref}`thm-cauchy-integral-formula` we have for $|z-c|<2r$
+Let $c\in U$, and let $r>0$ be so small that $\overline B(c,2r)\subseteq U$ and the functions $f_n$ converge uniformly on $\overline B(c,2r)$. Then $f$ is continuous on this disc ({prf:ref}`thm-uniform-limits`(1)). By {prf:ref}`thm-cauchy-integral-formula` we have for $|z-c|<2r$
 $$
 f_n(z)=\frac1{2\pi i}\oint_{|w-c|=2r}\frac{f_n(w)}{w-z}\,dw.
 $$

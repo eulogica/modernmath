@@ -76,7 +76,7 @@ continuous by Proposition~\ref{prop:lipschitz-maps}(1).
 \end{proof}
 
 \begin{theorem}[Inverse function theorem]\label{thm:inverse-function}
-\uses{def:frechet-derivative, def:higher-frechet-derivatives, def:invertible-operator}
+\uses{def:differentiability-normed-spaces, def:higher-frechet-derivatives, def:invertible-operator}
 \origin{\cite[Theorem~11.22 and Corollary~11.35]{Freed2019}; \cite[Theorem~4.4]{BenyaminiLindenstrauss2000}; see also \cite[Theorem~9.24]{Rudin1976}}
 Let $W\subseteq X$ be open, $a\in W$, and let $f\colon W\to Y$ be a map that is strictly differentiable at $a$, for example a map of class $C^1$. Suppose that $Df(a)$ is invertible.
 \begin{enumerate}
@@ -120,7 +120,7 @@ neighbourhood of $f(x)$ for every $x\in O$.
 \end{proof}
 
 \begin{theorem}[Maps with a surjective derivative]\label{thm:surjective-derivative}
-\uses{def:frechet-derivative}
+\uses{def:differentiability-normed-spaces}
 \origin{\cite[Theorems~1.2 and~1.3]{Dontchev1996}}
 Let $W\subseteq X$ be open, $a\in W$, and let $f\colon W\to Y$ be strictly differentiable at $a$ such that $Df(a)\colon X\to Y$ is surjective. Then there are $K,\rho>0$ such that for every $y\in Y$ with
 $\|y-f(a)\|\le\rho$ there is $x\in W$ with
@@ -146,7 +146,7 @@ The sequence $(x_n)$ is a Cauchy sequence. Its limit $x$ satisfies $\|x-a\|\le2M
 \end{proof}
 
 \begin{theorem}[Implicit function theorem]\label{thm:implicit-function}
-\uses{def:frechet-derivative, thm:partial-derivatives, def:higher-frechet-derivatives, def:invertible-operator}
+\uses{def:differentiability-normed-spaces, thm:partial-derivatives, def:higher-frechet-derivatives, def:invertible-operator}
 \origin{\cite[Theorem~13.20]{Freed2019}; \cite[Theorem~4.5]{BenyaminiLindenstrauss2000}; see also \cite[Theorem~9.28]{Rudin1976}}
 Let $W\subseteq X\times Y$ be open, $(a,b)\in W$, and let $f\colon W\to Z$ be a map that is strictly differentiable at $(a,b)$, for example a map of class $C^1$. Suppose that the partial derivative $D_2f(a,b)\in B(Y,Z)$ is
 invertible.
@@ -177,7 +177,7 @@ $D_1f(x,g(x))+D_2f(x,g(x))\circ Dg(x)=0$. This is the formula for $Dg(x)$.
 \end{proof}
 
 \begin{theorem}[Lagrange multipliers]\label{thm:lagrange-multipliers}
-\uses{def:frechet-derivative, def:local-extremum}
+\uses{def:differentiability-normed-spaces, def:local-extremum, def:vector-space-basis}
 \origin{see also \cite[Theorem~8.21]{Freed2019}}
 Let $W\subseteq X$ be open, $a\in W$, and let $f\colon W\to Y$ and $\varphi\colon W\to\mathbb{R}$ be strictly differentiable at $a$. Suppose that the restriction of $\varphi$ to the set $\{x\in W:f(x)=f(a)\}$ has a local extremum at $a$.
 \begin{enumerate}
@@ -191,31 +191,31 @@ Let $W\subseteq X$ be open, $a\in W$, and let $f\colon W\to Y$ and $\varphi\colo
 \end{theorem}
 
 \begin{proof}
-\uses{thm:surjective-derivative, prop:derivative-linear-bilinear, thm:open-mapping}
+\uses{thm:surjective-derivative, prop:derivative-linear-bilinear, thm:open-mapping, thm:bilinear-orthogonal-complement, prop:dimension-of-subspaces}
 By Proposition~\ref{prop:derivative-linear-bilinear}(3) the map $F=(f,\varphi)\colon W\to Y\times\mathbb{R}$ is strictly differentiable at $a$ with the derivative $S=(Df(a),D\varphi(a))$. We claim that $S$ is not surjective. Otherwise
 Theorem~\ref{thm:surjective-derivative} shows that for every small $s\in\mathbb{R}$ there is $x_s\in W$ with $f(x_s)=f(a)$ and $\varphi(x_s)=\varphi(a)+s$, and $x_s$ tends to $a$ as $s$ tends to $0$. Since $s$ can be positive and negative, this contradicts the hypothesis.
 
 (1) If $h\in X$ satisfies $Df(a)h=0$, then $D\varphi(a)h=0$. Otherwise the range of $S$ contains $\{0\}\times\mathbb{R}$, and since $Df(a)$ is surjective, $S$ is surjective. So there is a linear functional $\Lambda$ on $Y$ with $\Lambda(Df(a)h)=D\varphi(a)h$ for all
 $h\in X$, and it is unique. By Theorem~\ref{thm:open-mapping} there is $M$ such that every $y\in Y$ is of the form $Df(a)h$ with $\|h\|\le M\|y\|$. Then $|\Lambda(y)|\le\|D\varphi(a)\|M\|y\|$, so $\Lambda$ is bounded.
 
-(2) The range of $S$ is a proper subspace of $\mathbb{R}^{n+1}$. So there is a nonzero linear functional $(y_1,\dots,y_n,s)\mapsto\lambda_1y_1+\dots+\lambda_ny_n+\lambda_0s$ that vanishes on it. This is the first claim. If the $Df_i(a)$ are linearly
+(2) The range of $S$ is a proper subspace of $\mathbb{R}^{n+1}$. So there is a nonzero linear functional $(y_1,\dots,y_n,s)\mapsto\lambda_1y_1+\dots+\lambda_ny_n+\lambda_0s$ that vanishes on it, by Theorem~\ref{thm:bilinear-orthogonal-complement}(3) for the standard inner product. This is the first claim. If the $Df_i(a)$ are linearly
 independent, then $\lambda_0\ne0$, and one can solve for $D\varphi(a)$.
 \end{proof}
 
 \begin{example}\label{ex:inverse-implicit-functions}
-\uses{thm:inverse-function, thm:implicit-function, thm:lagrange-multipliers, cor:diffeomorphisms, thm:exponential-derivative, thm:derivative-inverse-function, thm:derivative-monotone, thm:injective-continuous-order, thm:extreme-values, thm:heine-borel, ex:frechet-derivative, ex:derivatives, prop:exponential-logarithm-powers}
+\uses{thm:inverse-function, thm:implicit-function, thm:lagrange-multipliers, cor:diffeomorphisms, thm:exponential-derivative, thm:derivative-inverse-function, thm:derivative-monotone, thm:injective-continuous-order, thm:extreme-values, thm:heine-borel, ex:frechet-derivative, ex:derivatives, prop:exponential-logarithm-powers, cor:product-rule, def:eigenvalue}
 \begin{enumerate}
 \item Let $f(x,y)=x^2+y^2$ on $\mathbb{R}^2$, and let $a^2+b^2=1$. If $b\ne0$, then $D_2f(a,b)$ is the multiplication by $2b$, and Theorem~\ref{thm:implicit-function} applies. The map $g$ is $x\mapsto\sqrt{1-x^2}$ or $x\mapsto-\sqrt{1-x^2}$ near $a$, and
   $g'(a)=-\frac ab$. At the point $(1,0)$ the theorem does not apply. For $x<1$ near $1$ the equation $x^2+y^2=1$ has two solutions $y$ near $0$, and for $x>1$ it has none.
 \item The map $\exp\colon\mathbb{C}\to\mathbb{C}$ has at $z$ the derivative $h\mapsto\exp(z)h$ (Theorem~\ref{thm:exponential-derivative}(3)). It is of class $C^1$ for the real normed space $\mathbb{C}$, and its derivatives are invertible. So it is an open map
-  by Corollary~\ref{cor:diffeomorphisms}, and it is injective near every point, but not on $\mathbb{C}$, because $\exp(z+2\pi i)=\exp(z)$ (Proposition~\ref{prop:exponential-logarithm-powers}(5)).
+  by Corollary~\ref{cor:diffeomorphisms} (compare Theorem~\ref{thm:open-mapping-holomorphic}), and it is injective near every point, but not on $\mathbb{C}$, because $\exp(z+2\pi i)=\exp(z)$ (Proposition~\ref{prop:exponential-logarithm-powers}(5)).
 \item Let $f(t)=t+2t^2\sin\frac1t$ for $t\ne0$ and $f(0)=0$. By Example~\ref{ex:derivatives}(2) this function is differentiable on $\mathbb{R}$, with $f'(0)=1$ and $f'(t)=1+4t\sin\frac1t-2\cos\frac1t$ for $t\ne0$. For $n\ge1$ we have
   $f'(\frac1{2\pi n})=-1$ and $f'(\frac1{(2n+1)\pi})=3$. So $f$ is not monotone in any neighbourhood of $0$ (Theorem~\ref{thm:derivative-monotone}(1)), and hence it is not injective there (Theorem~\ref{thm:injective-continuous-order}). In Theorem~\ref{thm:inverse-function} it
   is not enough that $f$ is differentiable.
 \item The function $f(t)=t^3$ is a homeomorphism from $\mathbb{R}$ onto $\mathbb{R}$, although $f'(0)=0$. Its inverse is not differentiable at $0$ (Theorem~\ref{thm:derivative-inverse-function}).
 \item Let $A$ be a real symmetric $n\times n$ matrix with $n\ge1$, and let $\varphi(x)=\langle Ax,x\rangle$ and $f(x)=\langle x,x\rangle$ on $\mathbb{R}^n$. The unit sphere is compact, so $\varphi$ takes its greatest value on it at a point $a$ (Theorems~\ref{thm:heine-borel}
   and~\ref{thm:extreme-values}). Here $D\varphi(a)h=2\langle Aa,h\rangle$ and $Df(a)h=2\langle a,h\rangle$, and $Df(a)\neq0$. By Theorem~\ref{thm:lagrange-multipliers} there is $\lambda\in\mathbb{R}$ with $Aa=\lambda a$. So every real symmetric matrix has a real
-  eigenvalue.
+  eigenvalue (Definition~\ref{def:eigenvalue}); compare Theorem~\ref{thm:finite-dimensional-spectral-theorem}.
 \end{enumerate}
 \end{example}
 
