@@ -642,4 +642,5 @@ stem	primary	secondary	note
 57-manifolds-and-cell-complexes/05-orientations-and-fundamental-classes	57N65	55M25 55N10	degree of maps (55M25); local singular homology (55N10)
 57-manifolds-and-cell-complexes/06-simplicial-volume	57N65	53C23 55N35 57K20 57K32	volume and straight simplices (53C23); bounded cohomology (55N35); surfaces (57K20) and hyperbolic manifolds (57K32)
 58-global-analysis/01-smooth-manifolds	58A05	57R55	differentiable structures in differential topology (57R55)
+58-global-analysis/02-smooth-maps-diffeomorphisms	58A05	58C25 57R50	differentiable maps on manifolds (58C25); diffeomorphisms in differential topology (57R50)
 60-probability/01-probability-spaces-and-independence	60A10	60A05 60F20	axioms and conditional probability (60A05); zero-one laws (60F20)
