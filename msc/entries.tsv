@@ -647,5 +647,5 @@ stem	primary	secondary	note
 57-manifolds-and-cell-complexes/05-orientations-and-fundamental-classes	57N65	55M25 55N10	degree of maps (55M25); local singular homology (55N10)
 57-manifolds-and-cell-complexes/06-simplicial-volume	57N65	53C23 55N35 57K20 57K32	volume and straight simplices (53C23); bounded cohomology (55N35); surfaces (57K20) and hyperbolic manifolds (57K32)
 57-manifolds-and-cell-complexes/07-hyperbolic-manifolds	57N16	53C20 22E40 57M10 30F40	curvature and completeness (53C20); discrete groups of isometries (22E40); universal coverings (57M10); Kleinian groups (30F40)
-57-manifolds-and-cell-complexes/08-rigidity-and-volume	57K32	53C24 57N16 57K35 20F34	rigidity (53C24); hyperbolic manifolds of higher dimension (57N16); Haken manifolds (57K35); fundamental groups (20F34)
+57-manifolds-and-cell-complexes/08-rigidity-and-volume	57K32	53C24 57N16 57K30 20F34	rigidity (53C24); hyperbolic manifolds of higher dimension (57N16); Haken manifolds (57K30); fundamental groups (20F34)
 60-probability/01-probability-spaces-and-independence	60A10	60A05 60F20	axioms and conditional probability (60A05); zero-one laws (60F20)

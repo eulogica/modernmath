@@ -5406,6 +5406,14 @@
    "start": 301,
    "kind": "theorem"
   },
+  "TauCeti.FlatTorus.riemannianVolume_univ": {
+   "file": "TauCeti/Geometry/Manifold/Riemannian/FlatTorus/Basic.lean",
+   "module": "TauCeti.Geometry.Manifold.Riemannian.FlatTorus.Basic",
+   "line": 378,
+   "end": 383,
+   "start": 376,
+   "kind": "theorem"
+  },
   "TauCeti.Forcing.CompletionMap": {
    "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
    "module": "TauCeti.SetTheory.Forcing.RegularCompletion",
@@ -7740,6 +7748,14 @@
    "line": 140,
    "end": 145,
    "start": 138,
+   "kind": "theorem"
+  },
+  "TauCeti.Manifold.christoffelMap_opens_eq_christoffelSecondKind": {
+   "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita/Opens.lean",
+   "module": "TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Opens",
+   "line": 106,
+   "end": 140,
+   "start": 104,
    "kind": "theorem"
   },
   "TauCeti.Manifold.christoffelSecondKind": {

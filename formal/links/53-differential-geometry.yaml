@@ -101,6 +101,14 @@ thm:levi-civita-connection:
       coordinates, with the inverse of the metric; its components in a basis are the
       functions Γ of the page.
     checked: 2026-12-25
+  - decl: TauCeti.Manifold.christoffelMap_opens_eq_christoffelSecondKind
+    source: tauceti
+    match: partial
+    note: >-
+      The same functions Γ for a Riemannian metric on an open subset of the vector
+      space, which is the setting of the page. The two vectors on which Γ depends
+      are in the other order.
+    checked: 2026-12-25
 
 prop:conformal-levi-civita-connection:
   - decl: [Bundle.ContMDiffRiemannianMetric.leviCivitaConnection_rescale_apply, TauCeti.Manifold.conformalConnectionTensor_exp_two_mul_apply, TauCeti.Manifold.leviCivitaConnection_eq_fderiv_model_space]
@@ -110,8 +118,9 @@ prop:conformal-levi-civita-connection:
       The first theorem compares the connections of f · g and g on a manifold, for a
       function f > 0. The second gives the difference for f = exp(2φ): it is dφ(w) v
       + dφ(v) w - ⟨v, w⟩ grad φ. The third says that the connection of the Euclidean
-      metric is the derivative. Together they give the formula of the page, with φ
-      for its function f.
+      metric is the derivative, on the whole vector space. Together they give the
+      formula of the page, with φ for its function f. On an open subset the last
+      step follows by restriction.
     checked: 2026-12-25
 
 def:riemann-curvature-tensor:
@@ -182,6 +191,7 @@ prop:euclidean-metric:
     match: partial
     note: >-
       The connection and the curvature of the Euclidean metric on the whole space.
+      The page has an open subset U of it.
       That the Riemannian distance of the whole space is the Euclidean distance is
       an unnamed instance of IsRiemannianManifold in Mathlib.
     checked: 2026-12-25
@@ -287,8 +297,9 @@ thm:local-isometry-uniqueness:
     source: tauceti
     match: partial
     note: >-
-      The first theorem is the statement for two Riemannian isometries. In the
-      second one the manifold need not be connected, and the two isometries agree on
+      The first theorem is the statement for two Riemannian isometries. The
+      statement for local isometries is not among these declarations. In the second
+      theorem the manifold need not be connected, and the two isometries agree on
       the connected component of the point.
     checked: 2026-12-25
 
@@ -304,9 +315,9 @@ def:riemannian-manifold-curvature:
     source: tauceti
     match: definition
     note: >-
-      The curvatures are defined for every connection on the tangent bundle that is
-      compatible with the metric. On a surface the scalar curvature is twice the
-      Gauss curvature.
+      The curvatures are defined for every connection on the tangent bundle. Only
+      the sectional curvature needs that the connection is compatible with the
+      metric. On a surface the scalar curvature is twice the Gauss curvature.
     checked: 2026-12-25
 
 prop:local-isometry-curvature:
@@ -358,6 +369,8 @@ prop:riemannian-covering-complete:
       The first theorem says that M is complete if N is complete. The second one is
       an equivalence for another notion of completeness: all geodesics from f(x) can
       be prolonged indefinitely if and only if this holds for the geodesics from x.
+      That N is complete if M is complete, as metric spaces, is not among these
+      declarations.
     checked: 2026-12-25
 
 prop:riemannian-covering-metric:
@@ -369,18 +382,20 @@ prop:riemannian-covering-metric:
       The first one is the metric in item (1). The second and the third are the
       metric on the image of a surjective local diffeomorphism and its uniqueness,
       for a metric that is the same at all points of a fibre. The last three are the
-      metric on the space of the orbits in item (2). The formula for the distance in
-      item (3) is not among these declarations.
+      metric on the space of the orbits in item (2). The existence and the
+      uniqueness of the smooth structures, that the projection onto the space of the
+      orbits is a covering map, and item (3) are not among these declarations.
     checked: 2026-12-25
 
 prop:riemannian-manifold-volume:
   - decl: [TauCeti.riemannianVolume, TauCeti.eq_riemannianVolume_iff, TauCeti.isOpenPosMeasure_riemannianVolume, TauCeti.isLocallyFiniteMeasure_riemannianVolume, TauCeti.RiemannianIsometry.measurePreserving_riemannianVolume]
     source: tauceti
-    match: same
+    match: partial
     note: >-
-      The second theorem is the uniqueness in item (1), for the preferred charts.
-      The next two are item (2), and the last one is item (3). They assume that the
-      manifold is a Lindelöf space, which holds for second countable spaces.
+      The second theorem is the formula and the uniqueness in item (1), but only for
+      the preferred charts. On the page the formula holds for every chart. The next
+      two are item (2), and the last one is item (3). They assume that the manifold
+      is a Lindelöf space, which holds for second countable spaces.
     checked: 2026-12-25
 
 prop:riemannian-covering-volume:
@@ -393,12 +408,12 @@ prop:riemannian-covering-volume:
     checked: 2026-12-25
 
 ex:riemannian-manifolds:
-  - decl: [TauCeti.FlatTorus, TauCeti.FlatTorus.flatMetric, TauCeti.FlatTorus.isCoveringMap_mk]
+  - decl: [TauCeti.FlatTorus, TauCeti.FlatTorus.flatMetric, TauCeti.FlatTorus.isCoveringMap_mk, TauCeti.FlatTorus.riemannianVolume_univ]
     source: tauceti
     match: partial
     note: >-
-      The torus ℝⁿ/ℤⁿ of item (1) with its flat metric, and the projection as a
-      covering map.
+      The torus ℝⁿ/ℤⁿ of item (1) with its flat metric, the projection as a covering
+      map, and the volume 1. Item (2) is not among these declarations.
     checked: 2026-12-25
 
 def:laplace-beltrami:
@@ -466,8 +481,9 @@ lem:semilinear-comparison:
     source: tauceti
     match: same
     note: >-
-      The first theorem is the comparison of u and w. The second one is the
-      uniqueness for the curvature equation of the page.
+      The first theorem is the comparison of u and w. The uniqueness for a general F
+      follows when it is applied twice. The second theorem is the uniqueness for the
+      curvature equation of the page.
     checked: 2026-12-25
 
 thm:curvature-equation:
@@ -478,7 +494,9 @@ thm:curvature-equation:
       The first theorem gives the existence and the uniqueness of the smooth
       solution on compact connected manifolds of dimension two, if the integral of κ
       is negative. The second one is the uniqueness among the functions that are
-      twice continuously differentiable, in every dimension.
+      twice continuously differentiable, in every dimension. That the integral of κ
+      is negative if a solution exists, and the existence in dimensions other than
+      two, are not among these declarations.
     checked: 2026-12-25
 
 thm:hyperbolic-metric-conformal-class:

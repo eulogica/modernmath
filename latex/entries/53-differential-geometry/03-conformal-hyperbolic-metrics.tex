@@ -50,7 +50,7 @@ Let $f$ be a twice continuously differentiable function on $M$, and let $X$ be a
 \operatorname{div}X=\frac1{\sqrt G}\sum_{i=1}^n\partial_i\bigl(\sqrt G\,X_i\bigr),\qquad
 \Delta f=\frac1{\sqrt G}\sum_{i,j=1}^n\partial_i\bigl(\sqrt G\,g^{ij}\,\partial_jf\bigr).
 \]
-\item We have $\operatorname{div}(fX)=f\operatorname{div}X+g(\nabla f,X)$.
+\item We have $\operatorname{div}(fX)=f\operatorname{div}X+g(\nabla f,X)$. Here it is enough that $f$ is continuously differentiable.
 \item If $\pi\colon N\to M$ is a local isometry, then $\Delta(f\circ\pi)=(\Delta f)\circ\pi$.
 \item If $f$ has a local maximum at $p$, then $\nabla f(p)=0$ and $\Delta f(p)\le0$.
 \end{enumerate}
@@ -265,7 +265,7 @@ on $B$. The functions $w_{k+1}$ and the right-hand sides are bounded on $B$ by a
 
 \begin{theorem}[Hyperbolic metrics in a conformal class]\label{thm:hyperbolic-metric-conformal-class}
 \uses{def:hyperbolic-manifold, prop:conformal-change-surface}
-\source{\cite[Sections~1 and~8]{MazzeoTaylor2002} (for Riemann surfaces); see also \cite{Poincare1898}}
+\source{\cite[Sections~1 and~8]{MazzeoTaylor2002} (for Riemann surfaces); see also \cite[Sections~X and~XI]{Poincare1898}}
 Let $M$ be a compact surface with the Riemannian metric $g$ and the Gauss curvature $K$.
 \begin{enumerate}
 \item There is a hyperbolic metric that is conformal to $g$ if and only if $\int_MK\,d\!\operatorname{vol}<0$. In this case there is exactly one.
@@ -293,7 +293,7 @@ Let $M$ be a compact orientable surface with a Riemannian metric $g$ of negative
 Let $e^{2u}g$ be the hyperbolic metric of Theorem~\ref{thm:hyperbolic-metric-conformal-class}. By Proposition~\ref{prop:orientable-hyperbolic-manifolds}(2) $M$ with this metric is isometric to $\Gamma\backslash\mathbb{H}$ for a torsion-free Fuchsian group $\Gamma$. By Theorem~\ref{thm:hyperbolic-surfaces-genus} $\gamma\ge2$, and the area is $4\pi(\gamma-1)$. It is also $-\int_MK\,d\!\operatorname{vol}$.
 \end{proof}
 
-A Riemann surface $S$ is a smooth manifold of dimension two, because the transition maps between its holomorphic charts are smooth. A Riemannian metric on $S$ is a \emph{conformal metric} if in every holomorphic chart $z$ it has the form $\varrho(z)^2\,v\cdot w$ with a positive function $\varrho$. Such metrics exist: we add the Euclidean metrics of finitely many holomorphic charts, multiplied by suitable smooth functions with nonnegative values.
+A Riemann surface $S$ is a smooth manifold of dimension two, because the transition maps between its holomorphic charts are smooth. A Riemannian metric on $S$ is a \emph{conformal metric} if in every holomorphic chart $z$ it has the form $\varrho(z)^2\,v\cdot w$ with a positive function $\varrho$. If $S$ is compact, such metrics exist: we add the Euclidean metrics of finitely many holomorphic charts, multiplied by suitable smooth functions with nonnegative values.
 
 \begin{corollary}[Compact Riemann surfaces with negative total curvature]\label{cor:riemann-surface-uniformisation}
 \uses{thm:hyperbolic-metric-conformal-class, thm:fuchsian-quotient-riemann-surface}
@@ -318,7 +318,7 @@ Let $\Gamma$ be the group of the deck transformations of $\pi$. By Theorem~\ref{
 
 \history
 
-In 1898 Poincaré studied the equation $\Delta u=\theta e^u-\varphi$ on Riemann surfaces, in order to prove that they can be represented by Fuchsian functions. He proved the uniqueness of the solution by a comparison at the maximum and the minimum of the difference of two solutions \cite[Section~V]{Poincare1898}. He made the existence of the solution plausible by the minimum of an integral \cite[Section~IX]{Poincare1898}, and then proved it rigorously with power series in a parameter \cite[Section~X]{Poincare1898}. Mazzeo and Taylor treat the equation on compact and on noncompact Riemann surfaces, and deduce the uniformisation theorem from it. For compact surfaces of negative Euler characteristic they credit the solution to Melvyn Berger, and describe it as the minimum of an integral on a set of functions in $H^1(M)$ \cite[Section~8]{MazzeoTaylor2002}. The behaviour of the curvature under a conformal change of the metric is in the book of Petersen, for all dimensions \cite[Exercise~4.7.14]{Petersen2016}. Martelli derives the area of a hyperbolic surface from its Euler characteristic \cite[Proposition~6.2.13]{Martelli2022}. The proof of Theorem~\ref{thm:curvature-equation} on this page uses a monotone sequence of solutions of linear equations instead.
+Picard solved the equation $\Delta u=ke^u$ with a constant $k>0$ on a closed Riemann surface in 1893, for solutions with given logarithmic singularities, by the alternating method of Schwarz \cite[pp.~273--275]{Picard1893}. Poincaré wanted to avoid this method \cite[Section~I, pp.~138--139]{Poincare1898}, and in 1898 studied the equation $\Delta u=\theta e^u-\varphi$ on Riemann surfaces, in order to prove that they can be represented by Fuchsian functions. He proved the uniqueness of the solution by a comparison at the maximum and the minimum of the difference of two solutions \cite[Section~V]{Poincare1898}. He made the existence of the solution plausible by the minimum of an integral \cite[Section~IX]{Poincare1898}, and then proved it rigorously with power series in a parameter \cite[Section~X]{Poincare1898}. Mazzeo and Taylor treat the equation on compact and on noncompact Riemann surfaces, and deduce the uniformisation theorem from it. For compact surfaces of negative Euler characteristic they credit the solution to Melvyn Berger, and describe it as the minimum of an integral on a set of functions in $H^1(M)$ \cite[Section~8]{MazzeoTaylor2002}. The behaviour of the curvature under a conformal change of the metric is in the book of Petersen, for all dimensions \cite[Exercise~4.7.14]{Petersen2016}. Martelli derives the area of a hyperbolic surface from its Euler characteristic \cite[Proposition~6.2.13]{Martelli2022}. The proof of Theorem~\ref{thm:curvature-equation} on this page uses a monotone sequence of solutions of linear equations instead.
 
 % formalisation-note
 

@@ -613,7 +613,8 @@ def:hyperbolic-manifold:
       A hyperbolic metric is a smooth Riemannian metric that is complete and whose
       curvature tensor is that of constant curvature −1. By the last theorem its
       sectional curvature is −1. IsHyperbolic says that a manifold has such a
-      metric. That the manifold is connected is a separate hypothesis.
+      metric. The manifold is assumed to be preconnected, so it is connected or
+      empty. It may have a boundary, and every dimension is allowed.
     checked: 2026-12-25
 
 prop:hyperboloid-model:
@@ -631,8 +632,8 @@ prop:hyperbolic-isometry-group:
     source: tauceti
     match: partial
     note: >-
-      Item (3), for every proper action of a topological group on a locally compact
-      space.
+      The first sentence of item (3), for every proper action of a topological group
+      on a locally compact space. The second sentence is not part of it.
     checked: 2026-12-25
   - decl: [TauCeti.UpperHalfSpace.pslToIsom, TauCeti.UpperHalfSpace.pslToIsom_injective]
     source: tauceti
@@ -691,9 +692,9 @@ prop:hyperbolic-manifold-volume:
     source: tauceti
     match: partial
     note: >-
-      The second theorem is item (2). hypVolumeOfMetric is the volume of a
-      hyperbolic metric on a compact manifold, and the last theorem is item (4) for
-      two metrics on the same compact manifold.
+      The second theorem is item (2). Item (1) is not among these declarations.
+      hypVolumeOfMetric is the volume of a hyperbolic metric on a compact manifold,
+      and the last theorem is item (4) for two metrics on the same compact manifold.
     checked: 2026-12-25
   - decl: IsQuotientCoveringMap.riemannianVolume_preimage
     source: tauceti
@@ -710,8 +711,8 @@ thm:hyperbolic-homotopy-equivalences:
     note: >-
       The last sentence of the theorem for compact manifolds: any two hyperbolic
       metrics on a compact connected manifold of dimension at least three are
-      isometric. It is stated in Lean, and not proved. Item (2) and manifolds that
-      are not compact are not part of it.
+      isometric. It is stated in Lean, and not proved. Items (1) and (2) and
+      manifolds that are not compact are not part of it.
     checked: 2026-12-25
 
 thm:weeks-manifold:
@@ -723,8 +724,8 @@ thm:weeks-manifold:
       defined by surgery on the Whitehead link. The statement says that it has a
       hyperbolic metric, that its volume is the smallest among the compact
       orientable hyperbolic manifolds of dimension three, and that a manifold with
-      the same volume is homeomorphic to it. The value of the volume is not part of
-      it.
+      the same volume is homeomorphic to it. The value of the volume and the last
+      sentence, with the bound 0.943, are not part of it.
     checked: 2026-12-25
 
 def:haken-manifold:

@@ -172044,6 +172044,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.FlatTorus.riemannianVolume_univ",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/FlatTorus/Basic.lean",
+  "kind": "theorem",
+  "line": 378,
+  "labels": [
+   "ex:riemannian-manifolds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Forcing.CompletionMap",
   "source": "tauceti",
   "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
@@ -175856,6 +175869,19 @@
   "line": 140,
   "labels": [
    "thm:hyperbolic-developing-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Manifold.christoffelMap_opens_eq_christoffelSecondKind",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita/Opens.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "thm:levi-civita-connection"
   ],
   "sha256": null,
   "group": 2,

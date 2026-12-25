@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 12375 | 2389 | 0 | 14764 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 12375 | 2391 | 0 | 14766 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -13180,6 +13180,7 @@ group.
 | `TauCeti.FlatTorus` | Tau Ceti | def | `TauCeti/Geometry/Manifold/Riemannian/FlatTorus/Basic.lean`, line 174 | `ex:riemannian-manifolds` | Tau Ceti |  |
 | `TauCeti.FlatTorus.flatMetric` | Tau Ceti | def | `TauCeti/Geometry/Manifold/Riemannian/FlatTorus/Basic.lean`, line 193 | `ex:riemannian-manifolds` | Tau Ceti |  |
 | `TauCeti.FlatTorus.isCoveringMap_mk` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/FlatTorus/Basic.lean`, line 302 | `ex:riemannian-manifolds` | Tau Ceti |  |
+| `TauCeti.FlatTorus.riemannianVolume_univ` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/FlatTorus/Basic.lean`, line 378 | `ex:riemannian-manifolds` | Tau Ceti |  |
 | `TauCeti.Forcing.CompletionMap` | Tau Ceti | structure | `TauCeti/SetTheory/Forcing/RegularCompletion.lean`, line 206 | `def:boolean-completion-map` | Tau Ceti |  |
 | `TauCeti.Forcing.CompletionMap.apply_le_apply_himp_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion.lean`, line 328 | `thm:boolean-completion-operations` | Tau Ceti |  |
 | `TauCeti.Forcing.CompletionMap.apply_le_apply_iff_of_separative` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion.lean`, line 302 | `prop:boolean-completion-map-order` | Tau Ceti |  |
@@ -13472,6 +13473,7 @@ group.
 | `TauCeti.Manifold.cartanHadamard_isAspherical` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/Covering/CartanHadamard.lean`, line 381 | `cor:hyperbolic-manifold-homotopy` | Tau Ceti |  |
 | `TauCeti.Manifold.cartanHadamard_isCoveringMap` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/Covering/CartanHadamard.lean`, line 127 | `thm:hyperbolic-developing-map` | Tau Ceti |  |
 | `TauCeti.Manifold.cartanHadamard_surjective` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/Covering/CartanHadamard.lean`, line 140 | `thm:hyperbolic-developing-map` | Tau Ceti |  |
+| `TauCeti.Manifold.christoffelMap_opens_eq_christoffelSecondKind` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita/Opens.lean`, line 106 | `thm:levi-civita-connection` | Tau Ceti |  |
 | `TauCeti.Manifold.christoffelSecondKind` | Tau Ceti | def | `TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita/Christoffel/Basic.lean`, line 193 | `thm:levi-civita-connection` | Tau Ceti |  |
 | `TauCeti.Manifold.conformalConnectionTensor_exp_two_mul_apply` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita/Conformal.lean`, line 158 | `prop:conformal-levi-civita-connection` | Tau Ceti |  |
 | `TauCeti.Manifold.covariantDerivative_eq_add_christoffelForm` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/LocalFrame.lean`, line 409 | `prop:hyperbolic-levi-civita-connection` | Tau Ceti |  |

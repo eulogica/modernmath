@@ -2,7 +2,7 @@
 
 The volume of a hyperbolic manifold is defined by its metric. In dimension at least three, however, a manifold of finite volume has at most one hyperbolic metric up to isometry, and this metric is determined by the fundamental group (Theorem~\ref{thm:mostow-rigidity}). So the volume, like every other quantity that is defined by the metric, is a topological invariant of the manifold.
 
-For example, there is a compact hyperbolic manifold of dimension three with the volume $0.9427\ldots$ Every manifold that is homotopy equivalent to it and has a hyperbolic metric is isometric to it. No compact orientable hyperbolic manifold of dimension three has a smaller volume (Theorem~\ref{thm:weeks-manifold}).
+For example, there is a compact hyperbolic manifold of dimension three with the volume $0.9427\ldots$ Every compact manifold of dimension three that is homotopy equivalent to it and has a hyperbolic metric is isometric to it. No compact orientable hyperbolic manifold of dimension three has a smaller volume (Theorem~\ref{thm:weeks-manifold}).
 
 This page contains:
 \begin{itemize}
@@ -37,7 +37,7 @@ Let $\varphi\in\operatorname{Isom}(\mathbb{H}^n)$.
 
 \begin{proof}
 \uses{prop:hyperboloid-model}
-(1) We use the hyperboloid model $\mathbb{L}^n$, in which $\varphi$ is given by a linear map $A\in\operatorname{O}^+(n,1)$ (Proposition~\ref{prop:hyperbolic-isometry-group}). Let $e=(1,0,\dots,0)$, let $u\in\mathbb{R}^n$ be a unit vector, and let $\ell=(1,u)$ and $\ell'=(1,-u)$. Then $q(\ell)=0$, and for $t\ge0$ the point
+(1) We use the hyperboloid model $\mathbb{L}^n$, in which $\varphi$ is given by a linear map $A\in\operatorname{O}^+(n,1)$ (Proposition~\ref{prop:hyperbolic-isometry-group}). Let $u\in\mathbb{R}^n$ be a unit vector, and let $\ell=(1,u)$ and $\ell'=(1,-u)$. Then $q(\ell)=0$, and for $t\ge0$ the point
 \[
 x_t=\tfrac12e^t\ell+\tfrac12e^{-t}\ell'
 \]
@@ -79,7 +79,7 @@ Let $p\in\mathbb{H}^n$, and let $r$ be a number such that every orbit of $\Gamma
 \begin{theorem}[Rigidity]\label{thm:mostow-rigidity}
 \uses{thm:hyperbolic-manifold-quotient, prop:hyperbolic-manifold-volume}
 \origin{\cite[Theorem~12.1 and Corollary~12.2]{Mostow1968} (for groups whose quotients are quasi-conformally homeomorphic)}
-\source{\cite[Theorems~5.7.1 and~5.7.2]{Thurston2002}; see also \cite[Theorem~13.3.1]{Martelli2022}}
+\source{\cite[Theorems~5.7.1 and~5.7.2]{Thurston2002}; see also \cite[Theorem~13.3.1]{Martelli2022} (for closed orientable manifolds of dimension three)}
 Let $n\ge3$. Let $\Gamma$ and $\Gamma'$ be discrete subgroups of $\operatorname{Isom}(\mathbb{H}^n)$ that act freely, such that $\Gamma\backslash\mathbb{H}^n$ and $\Gamma'\backslash\mathbb{H}^n$ have finite volume. Let $\theta\colon\Gamma\to\Gamma'$ be an isomorphism.
 \begin{enumerate}
 \item There is $\varphi\in\operatorname{Isom}(\mathbb{H}^n)$ with $\theta(\gamma)=\varphi\gamma\varphi^{-1}$ for all $\gamma\in\Gamma$.
@@ -92,7 +92,7 @@ The theorem is given here without proof. If the quotients are compact, (2) is a 
 \begin{theorem}[Homotopy equivalences and isometries]\label{thm:hyperbolic-homotopy-equivalences}
 \uses{def:hyperbolic-manifold, prop:hyperbolic-manifold-volume, def:homotopy-type}
 \origin{\cite[Corollaries~12.2 and~12.3]{Mostow1968} (for quasi-conformal homeomorphisms, and for compact manifolds that are diffeomorphic)}
-\source{\cite[Theorem~5.7.2 and Corollary~5.7.3]{Thurston2002}; \cite[Theorem~13.3.6]{Martelli2022}}
+\source{\cite[Theorem~5.7.2 and Corollary~5.7.3]{Thurston2002}; \cite[Theorem~13.3.6]{Martelli2022} (for closed orientable manifolds of dimension three)}
 Let $n\ge3$, and let $M$ and $N$ be hyperbolic manifolds of dimension $n$ with finite volume.
 \begin{enumerate}
 \item If the fundamental groups of $M$ and $N$ are isomorphic, then $M$ and $N$ are isometric.
@@ -126,7 +126,7 @@ For a group $\Gamma$ let $\operatorname{Out}(\Gamma)$ be the quotient of the gro
 
 \begin{corollary}[Isometries and outer automorphisms]\label{cor:hyperbolic-outer-automorphisms}
 \uses{thm:hyperbolic-manifold-quotient, prop:hyperbolic-manifold-volume}
-\source{\cite[Corollary~5.7.4]{Thurston2002} (which shows also that the groups are finite if the volume is finite); \cite[Corollary~13.3.7]{Martelli2022}}
+\source{\cite[Corollary~5.7.4]{Thurston2002} (which shows also that the groups are finite if the volume is finite); \cite[Corollary~13.3.7]{Martelli2022} (for closed orientable manifolds of dimension three)}
 Let $n\ge3$, and let $M=\Gamma\backslash\mathbb{H}^n$ be a hyperbolic manifold of finite volume. For an isometry $g$ of $M$ that is induced by $\varphi$ let $\Theta(g)$ be the class of the automorphism $\gamma\mapsto\varphi\gamma\varphi^{-1}$ of $\Gamma$. Then $\Theta$ is an isomorphism from $\operatorname{Isom}(M)$ onto $\operatorname{Out}(\Gamma)$. If $M$ is compact, both groups are finite.
 \end{corollary}
 
@@ -138,10 +138,10 @@ By Proposition~\ref{prop:hyperbolic-manifold-isometries} $g$ determines $\varphi
 The groups $\operatorname{Isom}(M)$ and $\operatorname{Out}(\Gamma)$ are finite also if $M$ has finite volume and is not compact. This is not proved here.
 
 \begin{example}[Surfaces are not rigid]\label{ex:rigidity-dimension-two}
-\uses{prop:orientable-hyperbolic-manifolds, prop:hyperbolic-manifold-volume, def:fuchsian-cusp, ex:congruence-subgroup-cusps, ex:modular-group-cusps, ex:modular-group-presentation, prop:cusps-finite-index, lem:free-product-subgroup-rank, ex:hyperbolic-manifolds}
-Hyperbolic surfaces of finite area with isomorphic fundamental groups need not be isometric (compare Theorem~\ref{thm:hyperbolic-homotopy-equivalences}). The modular group $\operatorname{PSL}_2(\mathbb{Z})$ is the free product of its subgroups generated by $S$, of order $2$, and by $U=ST$, of order $3$, where $T$ is the class of $z\mapsto z+1$ (Example~\ref{ex:modular-group-presentation}). Let $\Gamma(2)$ be the principal congruence subgroup of level $2$, and let $\Delta$ be the commutator subgroup of the modular group. The quotient by $\Delta$ is the direct product of cyclic groups of the orders $2$ and $3$. So both subgroups are normal and have the index $6$. Neither of them contains an element of finite order except $1$. For $\Gamma(2)$ this is shown in Example~\ref{ex:hyperbolic-manifolds}(3). An element of finite order in a free product is conjugate to an element of a factor, and the factors are mapped injectively to the quotient by $\Delta$. So Lemma~\ref{lem:free-product-subgroup-rank} shows that both groups are free groups of rank $1+6(1-\frac12-\frac13)=2$.
+\uses{prop:orientable-hyperbolic-manifolds, prop:hyperbolic-manifold-volume, def:fuchsian-cusp, ex:congruence-subgroup-cusps, ex:modular-group-cusps, ex:modular-group-presentation, prop:cusps-finite-index, lem:free-product-subgroup-rank, thm:kurosh, ex:hyperbolic-manifolds, thm:hyperbolic-manifold-quotient}
+Hyperbolic surfaces of finite area with isomorphic fundamental groups need not be isometric (compare Theorem~\ref{thm:hyperbolic-homotopy-equivalences}). The modular group $\operatorname{PSL}_2(\mathbb{Z})$ is the free product of its subgroups generated by $S$, of order $2$, and by $U=ST$, of order $3$, where $T$ is the class of $z\mapsto z+1$ (Example~\ref{ex:modular-group-presentation}). Let $\Gamma(2)$ be the principal congruence subgroup of level $2$, and let $\Delta$ be the commutator subgroup of the modular group. The quotient by $\Delta$ is the direct product of cyclic groups of the orders $2$ and $3$. So both subgroups are normal and have the index $6$. Neither of them contains an element of finite order except $1$. For $\Gamma(2)$ this is shown in Example~\ref{ex:hyperbolic-manifolds}(3). An element of finite order in a free product is conjugate to an element of a factor (Theorem~\ref{thm:kurosh}, applied to the cyclic group that it generates), and the factors are mapped injectively to the quotient by $\Delta$. So Lemma~\ref{lem:free-product-subgroup-rank} shows that both groups are free groups of rank $1+6(1-\frac12-\frac13)=2$.
 
-Hence $\Gamma(2)\backslash\mathbb{H}$ and $\Delta\backslash\mathbb{H}$ are hyperbolic surfaces of the area $2\pi$ with isomorphic fundamental groups. The group $\Gamma(2)$ has three classes of equivalent cusps (Example~\ref{ex:congruence-subgroup-cusps}). The class of $T=S^{-1}U$ in the quotient by $\Delta$ has the order $6$. So the stabiliser of $\infty$ in $\Delta$ has the index $6$ in the stabiliser in the modular group, and $\Delta$ has only one class of cusps (Proposition~\ref{prop:cusps-finite-index}(3)). Conjugation by an isometry of $\mathbb{H}$ maps parabolic elements to parabolic elements. So the two groups are not conjugate in $\operatorname{Isom}(\mathbb{H})$, and the surfaces are not isometric.
+Hence $\Gamma(2)\backslash\mathbb{H}$ and $\Delta\backslash\mathbb{H}$ are hyperbolic surfaces of the area $2\pi$ with isomorphic fundamental groups. The group $\Gamma(2)$ has three classes of equivalent cusps (Example~\ref{ex:congruence-subgroup-cusps}). The class of $T=S^{-1}U$ in the quotient by $\Delta$ has the order $6$. So the stabiliser of $\infty$ in $\Delta$ has the index $6$ in the stabiliser in the modular group, and $\Delta$ has only one class of cusps (Proposition~\ref{prop:cusps-finite-index}(3)). Conjugation by an isometry of $\mathbb{H}$ maps parabolic elements to parabolic elements. So the two groups are not conjugate in $\operatorname{Isom}(\mathbb{H})$, and the surfaces are not isometric (Theorem~\ref{thm:hyperbolic-manifold-quotient}(4)).
 \end{example}
 
 Compact surfaces are not rigid either: on every compact orientable surface of genus $g\ge2$ there are infinitely many hyperbolic metrics of which no two are isometric. This is not proved here.
@@ -150,7 +150,7 @@ Compact surfaces are not rigid either: on every compact orientable surface of ge
 
 \begin{theorem}[Degree and volume]\label{thm:hyperbolic-degree-volume}
 \uses{def:hyperbolic-manifold, prop:hyperbolic-manifold-volume, def:degree-manifolds}
-\source{\cite[Corollary~6.2.1]{Thurston2002}; \cite[Corollaries~13.2.20 and~13.2.21]{Martelli2022}}
+\source{\cite[Corollary~6.2.1]{Thurston2002}; \cite[Corollaries~13.2.20 and~13.2.21]{Martelli2022} (for closed manifolds of dimension three)}
 Let $M$ and $N$ be compact oriented hyperbolic manifolds of dimension $n\ge2$.
 \begin{enumerate}
 \item Every continuous map $f\colon M\to N$ satisfies $|\deg(f)|\operatorname{vol}(N)\le\operatorname{vol}(M)$.
@@ -168,7 +168,7 @@ A compact orientable hyperbolic surface of genus $g$ has the area $4\pi(g-1)$ (T
 
 \begin{theorem}[Volumes in dimension three]\label{thm:hyperbolic-volumes-dimension-three}
 \uses{def:hyperbolic-manifold, prop:hyperbolic-manifold-volume}
-\origin{\cite[Corollaries~6.6.1 and~6.6.2]{Thurston2002}}
+\origin{\cite[Section~6.6]{Thurston2002}}
 \source{\cite[Section~1]{Gromov1981Bourbaki}}
 Let $V$ be the set of the volumes of the hyperbolic manifolds of dimension three with finite volume.
 \begin{enumerate}
@@ -193,7 +193,7 @@ Both theorems are given here without proof. By the second one the volumes in a d
 Up to isometry there is exactly one compact orientable hyperbolic manifold of dimension three with the smallest volume. It is called the \emph{Weeks manifold}, and its volume is $0.9427\ldots$ Every compact orientable hyperbolic manifold of dimension three whose volume is at most $0.943$ is isometric to it.
 \end{theorem}
 
-The theorem is given here without proof. Its proof uses computations with interval arithmetic. The sources state that the manifolds are homeomorphic, and Theorem~\ref{thm:hyperbolic-homotopy-equivalences} shows that they are isometric.
+The theorem is given here without proof. Its proof uses computer calculations with rigorous bounds for the errors of the floating-point arithmetic. By Theorem~\ref{thm:hyperbolic-homotopy-equivalences} compact hyperbolic manifolds of dimension three that are homeomorphic are isometric. So it is enough to determine the manifold up to homeomorphism.
 
 \subsection{Surfaces in manifolds of dimension three}
 
@@ -227,11 +227,11 @@ Both theorems are given here without proof. The map in the second theorem need n
 
 \history
 
-Mostow proved in 1968 that two hyperbolic manifolds of finite volume and of the same dimension $n\ge3$ are isometric if there is a quasi-conformal homeomorphism between them. In particular, this holds for compact manifolds that are diffeomorphic. He remarked that it is false in dimension two \cite[Corollaries~12.2 and~12.3]{Mostow1968}. There the hyperbolic metrics on a compact orientable surface of genus $g\ge2$ are described by $6g-6$ real parameters \cite[Section~5.3]{Thurston2002}. Thurston states the theorem for all isomorphisms of the fundamental groups, credits it to Mostow, and writes that Prasad completed the proof for the manifolds that are not compact \cite[Section~5.7]{Thurston2002}. Gromov found another proof, which uses the simplicial volume. Thurston gives it for dimension three \cite[Chapter~6]{Thurston2002}. The proof of Gromov extends to all higher dimensions by the theorem of Haagerup and Munkholm on the simplices of largest volume \cite[Section~13.3.5]{Martelli2022}.
+Mostow proved in 1968 that two hyperbolic manifolds of finite volume and of the same dimension $n\ge3$ are isometric if there is a quasi-conformal homeomorphism between them. In particular, this holds for compact manifolds that are diffeomorphic \cite[Corollaries~12.2 and~12.3]{Mostow1968}. Mostow remarked that the theorem is false in dimension two \cite[Section~12, p.~102]{Mostow1968}. There the hyperbolic metrics on a compact orientable surface of genus $g\ge2$ are described by $6g-6$ real parameters \cite[Section~5.3]{Thurston2002}. Thurston states the theorem for all isomorphisms of the fundamental groups, credits it to Mostow, and writes that Prasad completed the proof for the manifolds that are not compact \cite[Section~5.7]{Thurston2002}. Gromov found another proof, which uses the simplicial volume. Thurston gives it for dimension three \cite[Chapter~6]{Thurston2002}. The proof of Gromov extends to all higher dimensions by the theorem of Haagerup and Munkholm on the simplices of largest volume \cite[Section~13.3.5]{Martelli2022}.
 
-Theorem~\ref{thm:hyperbolic-volumes-dimension-three} is due to Thurston, who used a theorem of J\o rgensen on the convergence of hyperbolic manifolds \cite[Section~6.6]{Thurston2002}. Gromov credits Theorem~\ref{thm:hyperbolic-volumes-finiteness} to Wang \cite[Section~0]{Gromov1981Bourbaki}. The Weeks manifold is obtained from the complement of the Whitehead link by Dehn filling with the coefficients $(5,1)$ and $(5,2)$. Gabai, Meyerhoff, and Milley proved that a smaller manifold would be a Dehn filling of one of finitely many manifolds with a cusp \cite[Corollary~1.3]{GabaiMeyerhoffMilley2009}, and Milley examined these fillings \cite[Theorem~1.3]{Milley2009}.
+Theorem~\ref{thm:hyperbolic-volumes-dimension-three} is due to Thurston, who used a theorem of J\o rgensen on the convergence of hyperbolic manifolds \cite[Section~6.6]{Thurston2002}. Gromov credits Theorem~\ref{thm:hyperbolic-volumes-finiteness} to Wang \cite[Section~0]{Gromov1981Bourbaki}. The Weeks manifold is obtained from the complement of the Whitehead link by Dehn filling with the coefficients $(5,1)$ and $(5,2)$ \cite[Section~1]{GabaiMeyerhoffMilley2009}. Gabai, Meyerhoff, and Milley proved that a smaller compact orientable manifold would be a Dehn filling of one of finitely many manifolds with cusps \cite[Section~1, before Corollary~1.3]{GabaiMeyerhoffMilley2009}, \cite[Theorem~1.1]{Milley2009}. Milley examined these fillings \cite[Theorem~1.3]{Milley2009}. Together this gives Theorem~\ref{thm:weeks-manifold}, which is stated there up to homeomorphism.
 
-Agol proved Theorem~\ref{thm:virtual-haken} for all compact aspherical manifolds of dimension three, and says that it resolves a question of Waldhausen \cite[Theorem~9.1]{Agol2013}. The proof rests on the surfaces that Kahn and Markovic constructed for Theorem~\ref{thm:hyperbolic-surface-subgroups} \cite{KahnMarkovic2012}.
+Agol proved Theorem~\ref{thm:virtual-haken} for all compact aspherical manifolds of dimension three, and says that it resolves a question of Waldhausen \cite[Theorem~9.1]{Agol2013}. The proof rests on the surfaces that Kahn and Markovic constructed for Theorem~\ref{thm:hyperbolic-surface-subgroups} \cite{KahnMarkovic2012}, on a theorem of Bergeron and Wise, by which the fundamental group acts freely and cocompactly on a $\operatorname{CAT}(0)$ cube complex \cite[Theorem~9.3]{Agol2013}, and on results of Haglund and Wise on cube complexes \cite{Agol2013}.
 
 % formalisation-note
 
