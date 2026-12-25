@@ -1,0 +1,351 @@
+(sec-prime-numbers)=
+# Prime numbers
+
+A prime number is an integer greater than $1$ whose only positive divisors are $1$ and itself. Every positive integer is a product of prime
+numbers in exactly one way, up to the order of the factors. There are infinitely many prime numbers, and for every integer $n\geq1$ there is
+one among the numbers $n+1,\dots,2n$. The factorisation of factorials and of binomial coefficients can be read off from the digits in
+base $p$, and this is the main tool for the last result.
+
+This page contains the following statements.
+
+* {prf:ref}`def-greatest-common-divisor`: greatest common divisors and coprime integers.
+* {prf:ref}`thm-bezout-identity`: Bézout's identity.
+* {prf:ref}`prop-coprime-divisibility`: divisibility and coprime integers.
+* {prf:ref}`def-prime-number`: prime numbers.
+* {prf:ref}`prop-least-prime-divisor`: the least prime divisor.
+* {prf:ref}`thm-euclid-lemma`: Euclid's lemma.
+* {prf:ref}`thm-infinitely-many-primes`: there are infinitely many prime numbers.
+* {prf:ref}`thm-fundamental-theorem-arithmetic`: the fundamental theorem of arithmetic.
+* {prf:ref}`def-p-adic-valuation`: the $p$-adic valuation of an integer.
+* {prf:ref}`prop-valuation-rules`: divisibility in terms of valuations.
+* {prf:ref}`thm-legendre-formula`: Legendre's formula for factorials.
+* {prf:ref}`thm-kummer-binomial`: Kummer's theorem on binomial coefficients.
+* {prf:ref}`lem-prime-factors-binomial`: bounds for the prime powers in binomial coefficients.
+* {prf:ref}`lem-primorial-bound`: a bound for the product of the first prime numbers.
+* {prf:ref}`thm-bertrand-postulate`: Bertrand's postulate.
+
+For integers $a$ and $b$ we write $a\mid b$ if $a$ divides $b$, that is, if $b=ac$ for an integer $c$. So every integer divides $0$. If
+$n\geq1$ and $a$ are integers, there are unique integers $q$ and $r$ with $a=qn+r$ and $0\leq r<n$, and we write $r=a\bmod n$. For a real
+number $x$ let $\lfloor x\rfloor$ be the largest integer that is at most $x$. A product without factors is $1$. Products and sums over $p$
+are over prime numbers.
+
+:::{prf:definition} Greatest common divisor
+:label: def-greatest-common-divisor
+
+Let $a$ and $b$ be integers. If they are not both $0$, their *greatest common divisor* $\gcd(a,b)$ is the largest integer that divides
+both $a$ and $b$. Moreover $\gcd(0,0)=0$. The integers $a$ and $b$ are *coprime* if $\gcd(a,b)=1$. If $a$ and $b$ are positive, their
+*least common multiple* $\operatorname{lcm}(a,b)$ is the smallest positive integer that is divisible by $a$ and by $b$.
+:::
+
+:::{prf:theorem} Bézout's identity
+:label: thm-bezout-identity
+
+Let $a$ and $b$ be integers. There are integers $x$ and $y$ with $ax+by=\gcd(a,b)$. An integer divides both $a$ and $b$ if and only if it
+divides $\gcd(a,b)$.
+:::
+
+:::{prf:proof}
+If $a=b=0$, then $\gcd(a,b)=0$, and both claims are clear. Otherwise let $I$ be the set of all integers $ax+by$ with integers $x$ and $y$.
+It contains $a$, $b$, $-a$, and $-b$, so it has a positive element. Let $e=ax+by$ be the smallest positive element of $I$, and write
+$a=qe+r$ with $0\leq r<e$. Then $r=a-qe$ belongs to $I$, so $r=0$ by the choice of $e$, and $e$ divides $a$. In the same way $e$ divides
+$b$. Conversely, an integer that divides $a$ and $b$ divides $ax+by=e$. So the common divisors of $a$ and $b$ are the divisors of $e$. The
+largest one is $e$, that is, $e=\gcd(a,b)$.
+:::
+
+:::{prf:proposition} Divisibility and coprime integers
+:label: prop-coprime-divisibility
+
+Let $a$, $b$, $c$, and $n$ be integers.
+
+1. The integers $a$ and $b$ are coprime if and only if there are integers $x$ and $y$ with $ax+by=1$.
+1. If $a\mid bc$ and $a$ and $b$ are coprime, then $a\mid c$.
+1. If $a\mid c$ and $b\mid c$ and $a$ and $b$ are coprime, then $ab\mid c$.
+1. If $a$ and $b$ are both coprime to $n$, then $ab$ is coprime to $n$.
+1. If $d=\gcd(a,b)$ is not $0$, then $\frac ad$ and $\frac bd$ are coprime.
+:::
+
+:::{prf:proof}
+(1) If $a$ and $b$ are coprime, we use {prf:ref}`thm-bezout-identity`. If $ax+by=1$, then $a$ and $b$ are not both $0$, and every common
+divisor of $a$ and $b$ divides $1$.
+
+(2) and (3) Let $ax+by=1$. Then $c=acx+bcy$. If $a\mid bc$, then $a$ divides both terms. If $a\mid c$ and $b\mid c$, then $ab$ divides both
+terms.
+
+(4) Let $ax+ny=1$ and $bx'+ny'=1$. The product of these equations has the form $ab\,xx'+nz=1$ with an integer $z$, so (1) applies.
+
+(5) We divide an equation $ax+by=d$ by $d$ and apply (1).
+:::
+
+:::{prf:definition} Prime number
+:label: def-prime-number
+
+A *prime number*, or a *prime*, is an integer $p\geq2$ whose only positive divisors are $1$ and $p$. An integer $n\geq2$ that is
+not a prime number is called *composite*.
+:::
+
+:::{prf:proposition} Least prime divisor
+:label: prop-least-prime-divisor
+
+Let $n\geq2$ be an integer, and let $p$ be the smallest divisor of $n$ that is greater than $1$. Then $p$ is a prime number. If $n$ is
+composite, then $p^2\leq n$. So $n$ is a prime number if it is not divisible by a prime number $q$ with $q^2\leq n$.
+:::
+
+:::{prf:proof}
+A divisor of $p$ is also a divisor of $n$, so $p$ has no divisor $d$ with $1<d<p$. Let $n$ be composite. Then $p\neq n$, so $m=\frac np$ is
+a divisor of $n$ that is greater than $1$. Hence $p\leq m$ and $p^2\leq pm=n$. The last claim follows with $q=p$.
+:::
+
+:::{prf:theorem} Euclid's lemma
+:label: thm-euclid-lemma
+
+1. If a prime number divides a product of finitely many integers, then it divides one of the factors.
+1. Let $p\geq2$ be an integer such that for all integers $a$ and $b$ with $p\mid ab$ we have $p\mid a$ or $p\mid b$. Then $p$ is a prime
+   number.
+:::
+
+:::{prf:proof}
+(1) Let $p$ be a prime number with $p\mid ab$, and suppose that $p$ does not divide $a$. Then $\gcd(p,a)$ is a positive divisor of $p$
+different from $p$, so it is $1$. By {prf:ref}`prop-coprime-divisibility`(2) we get $p\mid b$. This is the case of two factors. The
+general case follows by induction on the number of factors, because $p$ does not divide the empty product $1$.
+
+(2) Let $p=cd$ with positive integers $c$ and $d$. Then $p\mid cd$, so $p$ divides one of the two factors, say $c$. Since $c\leq p$, we have
+$c=p$ and $d=1$. So $1$ and $p$ are the only positive divisors of $p$.
+:::
+
+:::{prf:theorem} Infinitely many primes
+:label: thm-infinitely-many-primes
+
+For every integer $n\geq0$ there is a prime number $p>n$. So there are infinitely many prime numbers.
+:::
+
+:::{prf:proof}
+By {prf:ref}`prop-least-prime-divisor` there is a prime number $p$ that divides $n!+1\geq2$. If $p\leq n$, then $p$ divides $n!$,
+and so it divides $1$, which is impossible.
+:::
+
+:::{prf:theorem} Fundamental theorem of arithmetic
+:label: thm-fundamental-theorem-arithmetic
+
+Every positive integer is a product of prime numbers. The factors are determined up to their order: if
+$p_1p_2\cdots p_r=q_1q_2\cdots q_s$ with prime numbers $p_i$ and $q_j$, then $r=s$, and $q_1,\dots,q_s$ is a rearrangement of
+$p_1,\dots,p_r$.
+:::
+
+:::{prf:proof}
+The integer $1$ is the empty product. Let $n\geq2$. By {prf:ref}`prop-least-prime-divisor` there is a prime divisor $p$ of $n$, and
+$\frac np<n$ is a product of prime numbers by induction. So $n$ is one too.
+
+For the uniqueness we use induction on $r$. If $r=0$, the product is $1$, so $s=0$. Let $r\geq1$. Then $s\geq1$, and by
+{prf:ref}`thm-euclid-lemma`(1) the prime number $p_r$ divides one of the numbers $q_j$. The only divisor of $q_j$ that is greater than
+$1$ is $q_j$, so $p_r=q_j$. We cancel this factor on both sides and apply the induction hypothesis.
+:::
+
+:::{prf:definition} Valuation
+:label: def-p-adic-valuation
+
+Let $p$ be a prime number and let $n\geq1$ be an integer. The *$p$-adic valuation* $v_p(n)$ is the number of times that $p$ occurs in
+the factorisation of $n$ into prime numbers ({prf:ref}`thm-fundamental-theorem-arithmetic`).
+:::
+
+So $v_p(n)=0$ for all but finitely many $p$, and $n=\prod_pp^{v_p(n)}$. By the uniqueness of the factorisation, $n$ is determined by the
+numbers $v_p(n)$, and every family of nonnegative integers that has only finitely many nonzero members occurs.
+
+:::{prf:proposition} Divisibility and valuations
+:label: prop-valuation-rules
+
+Let $m$ and $n$ be positive integers.
+
+1. We have $v_p(mn)=v_p(m)+v_p(n)$ for all prime numbers $p$.
+1. We have $m\mid n$ if and only if $v_p(m)\leq v_p(n)$ for all prime numbers $p$. In particular, $p^k\mid n$ if and only if
+   $k\leq v_p(n)$.
+1. We have $v_p(\gcd(m,n))=\min(v_p(m),v_p(n))$ and $v_p(\operatorname{lcm}(m,n))=\max(v_p(m),v_p(n))$ for all prime numbers $p$. So
+   $\gcd(m,n)\operatorname{lcm}(m,n)=mn$, and $m$ and $n$ are coprime if and only if no prime number divides both of them.
+1. The integer $n$ is the square of an integer if and only if $v_p(n)$ is even for all prime numbers $p$.
+:::
+
+:::{prf:proof}
+(1) The product of a factorisation of $m$ and one of $n$ is a factorisation of $mn$. By {prf:ref}`thm-fundamental-theorem-arithmetic` it
+is the only one.
+
+(2) If $n=mk$, then $v_p(n)=v_p(m)+v_p(k)\geq v_p(m)$ by (1). Conversely, let $v_p(m)\leq v_p(n)$ for all $p$, and let
+$k=\prod_pp^{v_p(n)-v_p(m)}$. Then $mk=n$. The second claim is the case $m=p^k$.
+
+(3) Let $d=\prod_pp^{\min(v_p(m),v_p(n))}$. By (2) the positive common divisors of $m$ and $n$ are the positive divisors of $d$, and the
+largest one is $d$. Let $l=\prod_pp^{\max(v_p(m),v_p(n))}$. By (2) the positive common multiples of $m$ and $n$ are the positive multiples
+of $l$, and the smallest one is $l$. Since $\min(i,j)+\max(i,j)=i+j$, the formula for the product follows from (1). We have $d=1$ if and
+only if $\min(v_p(m),v_p(n))=0$ for all $p$, and by (2) this says that no $p$ divides both $m$ and $n$.
+
+(4) If $n=m^2$, then $v_p(n)=2v_p(m)$. If all $v_p(n)$ are even, then $n$ is the square of $\prod_pp^{v_p(n)/2}$.
+:::
+
+:::{prf:theorem} Legendre's formula
+:label: thm-legendre-formula
+
+Let $p$ be a prime number, let $n\geq0$ be an integer, and let $s_p(n)$ be the sum of the digits of $n$ in base $p$. Then
+
+$$
+v_p(n!)=\sum_{i=1}^\infty\Bigl\lfloor\frac n{p^i}\Bigr\rfloor=\frac{n-s_p(n)}{p-1}.
+$$
+
+The terms of the sum with $p^i>n$ are $0$.
+:::
+
+:::{prf:proof}
+By {prf:ref}`prop-valuation-rules`(2), $v_p(m)$ is the number of integers $i\geq1$ with $p^i\mid m$. We sum over $m=1,\dots,n$. By
+{prf:ref}`prop-valuation-rules`(1) the result is $v_p(n!)$. On the other hand, for each $i\geq1$ exactly
+$\lfloor\frac n{p^i}\rfloor$ of the numbers $1,\dots,n$ are divisible by $p^i$. This gives the first equation.
+
+Let $n=\sum_{j=0}^ka_jp^j$ with digits $0\leq a_j\leq p-1$. Since $\sum_{j<i}a_jp^j<p^i$, we have
+$\lfloor\frac n{p^i}\rfloor=\sum_{j=i}^ka_jp^{j-i}$. So the sum over all $i\geq1$ is
+
+$$
+\sum_{j=1}^ka_j(1+p+\dots+p^{j-1})=\sum_{j=0}^ka_j\frac{p^j-1}{p-1}=\frac{n-s_p(n)}{p-1}.
+$$
+:::
+
+:::{prf:theorem} Kummer's theorem
+:label: thm-kummer-binomial
+
+Let $p$ be a prime number and let $0\leq k\leq n$ be integers. Then $v_p\bigl(\binom nk\bigr)$ is the number of integers $i\geq1$ with
+
+$$
+(k\bmod p^i)+\bigl((n-k)\bmod p^i\bigr)\geq p^i.
+$$
+
+This is the number of carries when $k$ and $n-k$ are added in base $p$.
+:::
+
+:::{prf:proof}
+We have $n!=\binom nkk!(n-k)!$. By {prf:ref}`prop-valuation-rules`(1) and {prf:ref}`thm-legendre-formula`,
+
+$$
+v_p\Bigl(\binom nk\Bigr)=\sum_{i=1}^\infty\Bigl(\Bigl\lfloor\frac n{p^i}\Bigr\rfloor-\Bigl\lfloor\frac k{p^i}\Bigr\rfloor
+-\Bigl\lfloor\frac{n-k}{p^i}\Bigr\rfloor\Bigr).
+$$
+
+Let $r=k\bmod p^i$ and $s=(n-k)\bmod p^i$. Then $n=p^i\bigl(\lfloor\frac k{p^i}\rfloor+\lfloor\frac{n-k}{p^i}\rfloor\bigr)+r+s$ and
+$0\leq r+s<2p^i$. So the term with the index $i$ is $1$ if $r+s\geq p^i$, and it is $0$ otherwise. The numbers $r$ and $s$ are formed by the
+last $i$ digits of $k$ and $n-k$. So $r+s\geq p^i$ says that there is a carry to the digit at $p^i$.
+:::
+
+:::{prf:lemma} Prime powers in binomial coefficients
+:label: lem-prime-factors-binomial
+
+Let $p$ be a prime number and let $n\geq1$ be an integer.
+
+1. Let $0\leq k\leq n$ and $e=v_p\bigl(\binom nk\bigr)$. Then $p^e\leq n$. So $e\leq1$ if $p^2>n$.
+1. If $n\geq3$ and $\frac{2n}3<p\leq n$, then $p$ does not divide $\binom{2n}n$.
+:::
+
+:::{prf:proof}
+(1) An integer $i\geq1$ as in {prf:ref}`thm-kummer-binomial` satisfies $p^i\leq k+(n-k)=n$. So if $j\geq0$ is the largest integer with
+$p^j\leq n$, there are at most $j$ such integers $i$, and $e\leq j$.
+
+(2) We have $p>2$, because $\frac{2n}3\geq2$. We apply {prf:ref}`thm-kummer-binomial` to $\binom{2n}n$. Since $p\leq n<\frac{3p}2$, we
+have $n\bmod p=n-p$, and $2(n-p)<p$. So $i=1$ does not count. For $i\geq2$ we have $p^i\geq p^2\geq3p>2n\geq2(n\bmod p^i)$, so $i$ does not
+count either. Hence $v_p\bigl(\binom{2n}n\bigr)=0$.
+:::
+
+:::{prf:lemma} Product of the primes up to a bound
+:label: lem-primorial-bound
+
+For every integer $n\geq0$,
+
+$$
+\prod_{p\leq n}p\leq4^n.
+$$
+:::
+
+:::{prf:proof}
+We use induction on $n$. The products for $n=0,1,2$ are $1$, $1$, and $2$. Let $n\geq3$. If $n$ is even, it is not a prime number, so the
+product is the same as for $n-1$. Let $n=2m+1$ with $m\geq1$. The integer
+
+$$
+\binom{2m+1}m=\frac{(2m+1)\cdot2m\cdots(m+2)}{m!}
+$$
+
+is divisible by every prime number $p$ with $m+2\leq p\leq2m+1$. Indeed, $p$ divides the numerator, which is the product of the binomial
+coefficient and $m!$, and by {prf:ref}`thm-euclid-lemma` it does not divide $m!$. So it is divisible by the product of these prime
+numbers, by {prf:ref}`prop-coprime-divisibility`(3) and (4). The numbers $\binom{2m+1}m$ and $\binom{2m+1}{m+1}$ are equal, and both
+are terms of the binomial expansion of $(1+1)^{2m+1}$. Hence $\binom{2m+1}m\leq\frac12\cdot2^{2m+1}=4^m$. With the induction hypothesis for
+$m+1<n$ we obtain
+
+$$
+\prod_{p\leq2m+1}p\leq4^{m+1}\binom{2m+1}m\leq4^{m+1}4^m=4^{2m+1}.
+$$
+:::
+
+:::{prf:theorem} Bertrand's postulate
+:label: thm-bertrand-postulate
+
+For every integer $n\geq1$ there is a prime number $p$ with $n<p\leq2n$. In particular, if $p$ is a prime number and $q$ is the next one,
+then $q<2p$.
+:::
+
+:::{prf:proof}
+First let $n<512$. In the sequence
+
+$$
+2,\ 3,\ 5,\ 7,\ 13,\ 23,\ 43,\ 83,\ 163,\ 317,\ 631
+$$
+
+of prime numbers each one is smaller than twice the preceding one. Let $p$ be the first number of the sequence with $p>n$. If $p=2$, then
+$n=1$ and $p=2n$. Otherwise the number $p'$ before $p$ satisfies $p'\leq n$, and so $p<2p'\leq2n$.
+
+Now let $n\geq512$, and suppose that there is no prime number $p$ with $n<p\leq2n$. Let $N=\binom{2n}n$. It is the largest of the binomial
+coefficients $\binom{2n}k$. The sum of these numbers is $4^n$, and $\binom{2n}0+\binom{2n}{2n}=2\leq N$. So $4^n\leq2nN$. A prime divisor
+$p$ of $N$ divides $(2n)!$, so $p\leq2n$. By the assumption $p\leq n$, and by {prf:ref}`lem-prime-factors-binomial`(2) we have
+$p\leq\frac{2n}3$. By {prf:ref}`lem-prime-factors-binomial`(1) the exact power of $p$ that divides $N$ is at most $2n$, and it is $p$ if
+$p>\sqrt{2n}$. There are at most $\sqrt{2n}-1$ prime numbers $p\leq\sqrt{2n}$, because $1$ is not a prime number. With
+{prf:ref}`lem-primorial-bound` we get
+
+$$
+4^n\leq2nN\leq2n\cdot(2n)^{\sqrt{2n}-1}\cdot\prod_{p\leq2n/3}p\leq(2n)^{\sqrt{2n}}\,4^{2n/3}.
+$$
+
+Let $x=\sqrt{2n}\geq32$. Then $4^{n/3}=2^{x^2/3}$ and $(2n)^{\sqrt{2n}}=x^{2x}$. So $2^{x^2/3}\leq x^{2x}$, that is, $2^{x/6}\leq x$. But
+the function $\frac{2^{x/6}}x$ is increasing for $x\geq\frac6{\log2}$, in particular for $x\geq32$, and its value at $32$ is $2^{1/3}>1$.
+This is a contradiction.
+
+For the last claim take $n=p$. There is a prime number in $p+1,\dots,2p$, and it is not $2p$, because $2p$ is composite.
+:::
+
+% history
+
+Prime numbers, greatest common divisors, and coprime numbers are treated in the Elements of
+Euclid. Book VII contains the construction of the greatest common divisor by repeated subtraction
+(Book VII, Proposition 2, p. 298 of {cite}`EuclidHeath1908`), and the statement that a prime
+number which divides a product divides one of the factors (Book VII, Proposition 30, p. 331 of
+{cite}`EuclidHeath1908`). Book IX contains the proof that there are more prime numbers than any
+given multitude of them: a prime divisor of the least common multiple of given prime numbers,
+increased by $1$, is a new one (Book IX, Proposition 20, p. 412 of {cite}`EuclidHeath1908`). It
+also contains the statement that the least number which is divisible by given prime numbers is
+divisible by no other prime number (Book IX, Proposition 14, p. 402 of {cite}`EuclidHeath1908`).
+Gauss stated and proved in 1801 that a composite number can be decomposed into prime factors in
+only one way (Art. 16 of {cite}`Gauss1801`), after a proof of the lemma of Euclid (Arts. 13–15 of
+{cite}`Gauss1801`). Textbooks such as the one of Shoup prove these results with Bézout's identity
+(Sections 1.1–1.3 of {cite}`Shoup2008`).
+
+According to Dickson, the formula for the exponent of a prime number in a factorial, with the sum
+of the digits, is in the book of Legendre on the theory of numbers, in the edition of 1808
+(Chapter IX, p. 263 of {cite}`Dickson1919`), and Kummer determined the exponent of a prime number
+in a binomial coefficient by the carries in 1852 (Chapter IX, pp. 270–271 of {cite}`Dickson1919`).
+
+Bertrand verified for the numbers $n$ with $6<n<6\,000\,000$ that there is a prime number between
+$\frac n2$ and $n-2$, and Chebyshev deduced from his bounds for the products of prime numbers that
+there is one between $x$ and $2x-2$ for all $x>3$ (Chapter XVIII, p. 435 of {cite}`Dickson1919`).
+Erdős found in 1932 the proof with the binomial coefficient $\binom{2n}n$ that is given here, in
+which he sharpened an idea of Landau (pp. 194–198 of {cite}`Erdos1932`). He bounds the product of
+the prime numbers up to $n$ by an iteration instead of {prf:ref}`lem-primorial-bound`, and he
+reaches a contradiction for $n>4000$.
+
+% formalisation-note
+
+The results of this page are formalised in Mathlib. The files on prime numbers, such as `Mathlib/Data/Nat/Prime/Basic.lean`,
+`Mathlib/Data/Nat/Prime/Infinite.lean`, and `Mathlib/Data/Nat/Factors.lean`, are by Leonardo de Moura, Jeremy Avigad, and
+Mario Carneiro. Bézout's identity is in `Mathlib/Data/Int/GCD.lean` by Sangwoo Jo, Guy Leroy, Johannes Hölzl, and Mario Carneiro. The
+valuations are the values of the function `Nat.factorization` in `Mathlib/Data/Nat/Factorization/Defs.lean` and
+`Mathlib/Data/Nat/Factorization/Basic.lean` by Stuart Presnell. The theorems on factorials and binomial coefficients are in
+`Mathlib/Data/Nat/Choose/Factorization.lean` by Bolton Bailey, Patrick Stevens, and Thomas Browning. Bertrand's postulate is proved
+in `Mathlib/NumberTheory/Bertrand.lean` by Patrick Stevens and Bolton Bailey, with the bound of {prf:ref}`lem-primorial-bound` from
+`Mathlib/NumberTheory/Primorial.lean` by Patrick Stevens, Yury Kudryashov, and Bhavik Mehta.
