@@ -308,6 +308,6 @@ after Young. The book of Brezis proves the case $r=1$ and leaves the general one
 
 % formalisation-note
 
-The definitions and results of this page are formalised in Mathlib, in the folder `Mathlib/Analysis`. Tempered distributions, Fourier multipliers, and the Fourier transform on $L^2$ are by Moritz Doll, in the files `TemperedDistribution.lean` and `FourierMultiplier.lean` of the folder `Distribution` and in `Fourier/LpSpace.lean`. Rapidly decreasing functions and their Fourier transforms are by
+The definitions and most results of this page are formalised in Mathlib, in the folder `Mathlib/Analysis`. Tempered distributions, Fourier multipliers, and the Fourier transform on $L^2$ are by Moritz Doll, in the files `TemperedDistribution.lean` and `FourierMultiplier.lean` of the folder `Distribution` and in `Fourier/LpSpace.lean`. Rapidly decreasing functions and their Fourier transforms are by
 Sébastien Gouëzel and Moritz Doll, in the folder `Distribution/SchwartzSpace`, and the density of the functions with compact support is by Terence Tao. The inversion theorem for integrable functions is by Sébastien Gouëzel, and the Riemann–Lebesgue lemma is by David Loeffler. In Mathlib the Fourier transform has the kernel $e^{-2\pi i\,x\cdot\xi}$ and no factor before the integral, $\mathbb{R}^n$ is replaced by
-a real inner product space of finite dimension, and the functions have values in a complex normed space.
+a real inner product space of finite dimension, and the functions have values in a complex normed space. {prf:ref}`prop-young-convolution` and some results on integrable functions and on Fourier multipliers are formalised in Tau Ceti by the Tau Ceti contributors.

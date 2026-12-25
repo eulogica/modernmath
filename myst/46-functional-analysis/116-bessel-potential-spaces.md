@@ -265,14 +265,16 @@ $\langle\cdot,w\rangle$ with $w\in H^{-s,p'}$ and $\|w\|_{H^{-s,p'}}\le C$, and 
 
 % history
 
-Aronszajn and Smith introduced the kernels $G_a$ for all $a>0$ in 1961. They call the functions
-$G_a*f$ Bessel potentials of order $a$, because $G_a$ is given by a modified Bessel function.
-Their aim was to replace the Riesz kernels, multiples of $|x|^{a-n}$, which are restricted to
-$a<n$, by kernels that behave in the same way near $0$ and decrease exponentially at infinity.
-They study the potentials of functions in $L^2$, whose spaces are Hilbert spaces, for applications
-to differential problems, and in one section the potentials of functions in $L^p$. There they
-prove {prf:ref}`thm-bessel-potential-embedding`(1) with Young's inequality for convolutions, and
-they derive (2) from a theorem of Sobolev on Riesz potentials {cite:p}`AronszajnSmith1961`.
+Aronszajn and Smith studied the kernels $G_a$ for all $a>0$ in 1961. They remark that Schwartz had
+introduced functions from which $G_a$ arises by a dilation and a constant factor. They call the
+functions $G_a*f$ Bessel potentials of order $a$, because $G_a$ is given by a modified Bessel
+function. Their aim was to replace the Riesz kernels, multiples of $|x|^{a-n}$, which are
+restricted to $a<n$, by kernels that behave in the same way near $0$ and decrease exponentially at
+infinity. They study the potentials of functions in $L^2$, whose spaces are Hilbert spaces, for
+applications to differential problems, and in one section the potentials of functions in $L^p$.
+There they prove {prf:ref}`thm-bessel-potential-embedding`(1) with Young's inequality for
+convolutions, and they derive (2) from a theorem of Sobolev on Riesz potentials
+{cite:p}`AronszajnSmith1961`.
 
 For orders that are not integers there are several ways to extend the definition of the Sobolev
 spaces that are not equivalent. Behzadan and Holst compare the spaces of Slobodeckij, which for
@@ -286,5 +288,5 @@ solutions of elliptic equations are regular (Theorem 8.12 of {cite}`Rudin1991`).
 
 % formalisation-note
 
-The definitions of this page are formalised in Mathlib by Moritz Doll, in the files `Distribution/Sobolev.lean` and `FunctionalSpaces/BesselPotentialSpace.lean` of the folder `Mathlib/Analysis`. The results are formalised in Tau Ceti by the Tau Ceti contributors, in the folder `TauCeti/Analysis/Sobolev/BesselPotential`. This includes {prf:ref}`thm-bessel-potential-integer-order`, {prf:ref}`rem-bessel-potential-exponents`, and
+The definitions of this page are formalised in Mathlib by Moritz Doll, in the files `Distribution/Sobolev.lean` and `FunctionalSpaces/BesselPotentialSpace.lean` of the folder `Mathlib/Analysis`. Most results are formalised in Tau Ceti by the Tau Ceti contributors, in the folder `TauCeti/Analysis/Sobolev/BesselPotential`. Items (3) and (5) of {prf:ref}`thm-bessel-kernel` and item (3) of {prf:ref}`thm-bessel-potential-fourier` are not among them. This includes {prf:ref}`thm-bessel-potential-integer-order`, {prf:ref}`rem-bessel-potential-exponents`, and
 {prf:ref}`thm-bessel-potential-embedding`(2), which are given here without proof. In both libraries the Fourier transform has the kernel $e^{-2\pi i\,x\cdot\xi}$, and the symbol is again $(1+|\xi|^2)^{s/2}$. So the operator there is $(1-(2\pi)^{-2}\Delta)^{s/2}$, and the spaces are the same with equivalent norms.

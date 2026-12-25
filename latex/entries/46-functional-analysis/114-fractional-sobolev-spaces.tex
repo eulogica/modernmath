@@ -91,7 +91,7 @@ If $[u]_{s,p}=0$ or $u=0$, then $[u]_{r,p}=0$, as we see for $R\to\infty$. Other
 
 \begin{proposition}[Operations on fractional Sobolev functions]\label{prop:fractional-sobolev-operations}
 \uses{def:fractional-sobolev-space, def:lipschitz-map}
-\origin{\cite[Lemmas~5.1, 5.2, and~5.3]{DiNezzaPalatucciValdinoci2012} (items (2), (3) for functions that vanish outside a compact subset of $N\subseteq\Omega=\mathbb{R}^n$, and (5))}
+\origin{\cite[Lemmas~5.1, 5.2, and~5.3]{DiNezzaPalatucciValdinoci2012} (item (2) for $0\le\zeta\le1$ and without the form of the constant, item (3) for functions that vanish outside a compact subset of $N\subseteq\Omega=\mathbb{R}^n$, and item (5))}
 Let $u\in W^{s,p}(\Omega)$.
 \begin{enumerate}
 \item If $G\colon\mathbb{R}\to\mathbb{R}$ is $L$-Lipschitz, then $[G\circ u]_{s,p}\le L\,[u]_{s,p}$.
@@ -190,7 +190,7 @@ and this is the case if and only if $sp<1$. So the functions in $W^{s,p}(\mathbb
 
 \begin{theorem}[Extension of fractional Sobolev functions]\label{thm:fractional-extension}
 \uses{def:fractional-sobolev-space, def:lipschitz-domain}
-\origin{\cite[Theorem~5.4]{DiNezzaPalatucciValdinoci2012}}
+\origin{\cite[Theorem~5.4]{DiNezzaPalatucciValdinoci2012} (the second estimate, without the linearity, the compact set, and the independence of $s$ and $p$)}
 Let $\Omega$ be a bounded Lipschitz domain. There are a linear map $E\colon L^1(\Omega)\to L^1(\mathbb{R}^n)$ and a compact set $L\subseteq\mathbb{R}^n$, both independent of $s$ and $p$, and a constant $C$ such that for all $u\in L^1(\Omega)$ we have $Eu=u$ almost everywhere on $\Omega$ and $Eu=0$ almost everywhere on $\mathbb{R}^n\setminus L$, and such that
 \[
 \|Eu\|_p\le C\,\|u\|_p\quad\text{for }u\in L^p(\Omega)\qquad\text{and}\qquad\|Eu\|_{s,p}\le C\,\|u\|_{s,p}\quad\text{for }u\in W^{s,p}(\Omega).
@@ -243,7 +243,7 @@ For $sp<n$ let $p_s^*=\frac{np}{n-sp}$, so that $\frac1{p_s^*}=\frac1p-\frac sn$
 
 \begin{theorem}[Fractional Sobolev inequality]\label{thm:fractional-sobolev-inequality}
 \uses{def:fractional-sobolev-space}
-\origin{\cite[Theorem~6.5]{DiNezzaPalatucciValdinoci2012}}
+\origin{\cite[Theorem~6.5]{DiNezzaPalatucciValdinoci2012} (the inequality for functions with compact support)}
 Let $sp<n$. There is a constant $C$ that depends only on $n$, $s$, and $p$ such that $W^{s,p}(\mathbb{R}^n)\subseteq L^{p_s^*}(\mathbb{R}^n)$ and
 \[
 \|u\|_{p_s^*}\le C\,[u]_{s,p}\qquad\text{for all }u\in W^{s,p}(\mathbb{R}^n).
@@ -274,7 +274,7 @@ For general $u$ let $u_k=\max(-k,\min(u,k))$. By Proposition~\ref{prop:fractiona
 
 \begin{theorem}[Embeddings of fractional Sobolev spaces]\label{thm:fractional-embeddings}
 \uses{def:fractional-sobolev-space, def:lipschitz-domain, def:holder-map}
-\origin{\cite[Theorems~6.5, 6.7, 6.9, 6.10, and~8.2]{DiNezzaPalatucciValdinoci2012} (without the limit at infinity in (3))}
+\origin{\cite[Theorems~6.5, 6.7, 6.9, 6.10, and~8.2]{DiNezzaPalatucciValdinoci2012} (without the limit at infinity in (3) and without the estimate by $[u]_{s,p}$)}
 Let $\Omega$ be $\mathbb{R}^n$ or a bounded Lipschitz domain.
 \begin{enumerate}
 \item If $sp<n$ and $p\le q\le p_s^*$, then $W^{s,p}(\Omega)\subseteq L^q(\Omega)$, and there is a constant $C$ with $\|u\|_q\le C\,\|u\|_{s,p}$ for all $u\in W^{s,p}(\Omega)$.
@@ -341,7 +341,7 @@ Let $n\ge2$ and $H=\{x\in\mathbb{R}^n:x_n>0\}$, and let $T_H\colon W^{1,p}(H)\to
 
 \begin{theorem}[Traces of Sobolev functions on a half-space]\label{thm:fractional-trace-space}
 \uses{def:fractional-sobolev-space, thm:half-space-trace}
-\origin{\cite[Theorem~1.I, pp.~289--290]{Gagliardo1957} (for bounded Lipschitz domains)}
+\origin{\cite[Theorem~1.I, pp.~289--290]{Gagliardo1957} (for bounded Lipschitz domains, with the full norms in the inequality, and without the linearity of $S$)}
 Let $n\ge2$ and $1<p<\infty$. The image of the trace operator $T_H$ of $W^{1,p}(H)$ is $W^{1-1/p,p}(\mathbb{R}^{n-1})$. There is a constant $C$ that depends only on $n$ and $p$ with
 \[
 [T_Hu]_{1-1/p,p}\le C\,\|\nabla u\|_p\qquad\text{for all }u\in W^{1,p}(H),
@@ -410,9 +410,9 @@ The spaces $W^{s,p}(\Omega)$ are named after Aronszajn, Gagliardo, and Slobodeck
 $p>1$ the traces are the functions on the boundary for which the double integral of Definition~\ref{def:fractional-sobolev-space} with $s=1-1/p$ is finite. For $p=1$ he proves that every integrable function on the boundary is a trace \cite{Gagliardo1957}.
 
 Di Nezza, Palatucci, and Valdinoci gave in 2012 an introduction to these spaces that avoids Besov spaces and interpolation theory. They give a bounded open set on which not every function in $W^{1,p}$ belongs to $W^{s,p}$ for $sp>1$, and another one for which the inclusion of $W^{s,2}$ in $L^2$ is not compact. So the condition on the boundary cannot be omitted. They
-also state that for $u\in W^{1,p}(\Omega)$ the numbers $(1-s)\,[u]_{s,p}^p$ converge to a multiple of $\|\nabla u\|_p^p$ for $s\to1$, a result of Bourgain, Brezis, and Mironescu that needs a condition on the boundary of $\Omega$ like the one on this page, and they credit Proposition~\ref{prop:gagliardo-energy-order-one} to Brezis \cite{DiNezzaPalatucciValdinoci2012}.
+also state that for $u\in W^{1,p}(\Omega)$ the numbers $(1-s)\,[u]_{s,p}^p$ converge to a multiple of $\|\nabla u\|_p^p$ for $s\to1$, with a reference to Bourgain, Brezis, and Mironescu. They name no condition on the boundary of $\Omega$ there, but the first of these examples shows that one is needed. They credit Proposition~\ref{prop:gagliardo-energy-order-one} to Brezis \cite{DiNezzaPalatucciValdinoci2012}.
 
 % formalisation-note
 
-The space of Definition~\ref{def:fractional-sobolev-space}, its completeness, and Proposition~\ref{prop:fractional-sobolev-comparison}(1) are formalised in Tau Ceti by the Tau Ceti contributors, in the file \texttt{Fractional/Basic.lean} of the folder \texttt{TauCeti/Analysis/Sobolev}. There Lebesgue measure on an open set is replaced by a measure on a normed space of finite dimension, and the functions have
+The space of Definition~\ref{def:fractional-sobolev-space}, its completeness, and Proposition~\ref{prop:fractional-sobolev-comparison}(1) are formalised in Tau Ceti by the Tau Ceti contributors, in the file \texttt{Fractional/Basic.lean} of the folder \texttt{TauCeti/Analysis/Sobolev}. There Lebesgue measure on an open set is replaced by a measure on a normed space, and the functions have
 values in a normed space. The other results of this page are not formalised there. The file \texttt{Fractional/RealInterpolation.lean} proves another way to obtain functions in $W^{s,p}$, from the spaces between $L^p$ and $W^{1,p}$ that are defined by real interpolation.

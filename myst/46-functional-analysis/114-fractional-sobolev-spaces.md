@@ -408,11 +408,12 @@ spaces and interpolation theory. They give a bounded open set on which not every
 $W^{1,p}$ belongs to $W^{s,p}$ for $sp>1$, and another one for which the inclusion of $W^{s,2}$ in
 $L^2$ is not compact. So the condition on the boundary cannot be omitted. They also state that for
 $u\in W^{1,p}(\Omega)$ the numbers $(1-s)\,[u]_{s,p}^p$ converge to a multiple of $\|\nabla
-u\|_p^p$ for $s\to1$, a result of Bourgain, Brezis, and Mironescu that needs a condition on the
-boundary of $\Omega$ like the one on this page, and they credit
-{prf:ref}`prop-gagliardo-energy-order-one` to Brezis {cite:p}`DiNezzaPalatucciValdinoci2012`.
+u\|_p^p$ for $s\to1$, with a reference to Bourgain, Brezis, and Mironescu. They name no condition
+on the boundary of $\Omega$ there, but the first of these examples shows that one is needed. They
+credit {prf:ref}`prop-gagliardo-energy-order-one` to Brezis
+{cite:p}`DiNezzaPalatucciValdinoci2012`.
 
 % formalisation-note
 
-The space of {prf:ref}`def-fractional-sobolev-space`, its completeness, and {prf:ref}`prop-fractional-sobolev-comparison`(1) are formalised in Tau Ceti by the Tau Ceti contributors, in the file `Fractional/Basic.lean` of the folder `TauCeti/Analysis/Sobolev`. There Lebesgue measure on an open set is replaced by a measure on a normed space of finite dimension, and the functions have
+The space of {prf:ref}`def-fractional-sobolev-space`, its completeness, and {prf:ref}`prop-fractional-sobolev-comparison`(1) are formalised in Tau Ceti by the Tau Ceti contributors, in the file `Fractional/Basic.lean` of the folder `TauCeti/Analysis/Sobolev`. There Lebesgue measure on an open set is replaced by a measure on a normed space, and the functions have
 values in a normed space. The other results of this page are not formalised there. The file `Fractional/RealInterpolation.lean` proves another way to obtain functions in $W^{s,p}$, from the spaces between $L^p$ and $W^{1,p}$ that are defined by real interpolation.

@@ -82092,6 +82092,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.fourier_iteratedFDeriv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Fourier/FourierTransformDeriv.lean",
+  "kind": "theorem",
+  "line": 723,
+  "labels": [
+   "prop:fourier-schwartz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.fourier_mul_convolution_eq",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Fourier/Convolution.lean",
@@ -82216,6 +82229,19 @@
   "line": 34,
   "labels": [
    "prop:rationals-irrationals-dense"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.iteratedFDeriv_fourier",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Fourier/FourierTransformDeriv.lean",
+  "kind": "theorem",
+  "line": 715,
+  "labels": [
+   "prop:fourier-schwartz"
   ],
   "sha256": null,
   "group": 2,
@@ -126905,6 +126931,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "BesselPotentialSpace.norm_conjPostcomp_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Conjugation.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "thm:bessel-potential-integer-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "BesselPotentialSpace.norm_inclusionLp_apply_le",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Inclusion.lean",
@@ -127001,6 +127040,19 @@
   "file": "TauCeti/Analysis/Sobolev/BesselPotential/SobolevEmbedding.lean",
   "kind": "def",
   "line": 204,
+  "labels": [
+   "thm:bessel-potential-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "BesselPotentialSpace.toCkHolderSpace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Holder.lean",
+  "kind": "def",
+  "line": 128,
   "labels": [
    "thm:bessel-potential-embedding"
   ],
@@ -127685,6 +127737,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.Integrable.ae_eq_zero_of_fourier_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fourier/IntegrableUniqueness.lean",
+  "kind": "theorem",
+  "line": 42,
+  "labels": [
+   "thm:fourier-inversion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.Integrable.coeFn_fourier_toLp",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Fourier/LpSpace.lean",
@@ -127692,6 +127757,45 @@
   "line": 83,
   "labels": [
    "thm:fourier-plancherel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Lp.ae_eq_fourierInv_of_fourier_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Distribution/TemperedDistribution/Lp.lean",
+  "kind": "theorem",
+  "line": 504,
+  "labels": [
+   "thm:fourier-inversion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Lp.coeFn_fourierInv",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fourier/LpSpace.lean",
+  "kind": "theorem",
+  "line": 183,
+  "labels": [
+   "thm:fourier-plancherel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Lp.fourier_toTemperedDistribution_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Distribution/TemperedDistribution/Lp.lean",
+  "kind": "theorem",
+  "line": 464,
+  "labels": [
+   "thm:fourier-tempered"
   ],
   "sha256": null,
   "group": 2,
@@ -127874,7 +127978,8 @@
   "kind": "theorem",
   "line": 221,
   "labels": [
-   "prop:bessel-potential-structure"
+   "prop:bessel-potential-structure",
+   "thm:bessel-potential-duality"
   ],
   "sha256": null,
   "group": 2,
@@ -131013,6 +131118,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Wkp.exists_memSobolev_value_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/NormEquivalence/Basic.lean",
+  "kind": "theorem",
+  "line": 248,
+  "labels": [
+   "thm:bessel-potential-integer-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Wkp.exists_mem_wkp0Submodule_value_ae_eq_mul",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/Wkp/MeyersSerrin.lean",
@@ -131330,6 +131448,32 @@
   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Plancherel.lean",
   "kind": "theorem",
   "line": 200,
+  "labels": [
+   "thm:bessel-potential-fourier"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Wkp.norm_toBesselPotentialSpace_sq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Plancherel.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "thm:bessel-potential-fourier"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Wkp.norm_toBesselPotentialSpace_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Plancherel.lean",
+  "kind": "theorem",
+  "line": 91,
   "labels": [
    "thm:bessel-potential-fourier"
   ],
@@ -132061,6 +132205,19 @@
   "line": 138,
   "labels": [
    "def:weak-derivative-higher-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hasWeakLineDerivOn_iff_lineDerivOp_toTemperedDistribution_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/WeakDeriv/TemperedDistribution.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "thm:fourier-tempered"
   ],
   "sha256": null,
   "group": 2,
@@ -132828,6 +132985,19 @@
   "line": 468,
   "labels": [
    "thm:bessel-potential-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TemperedDistribution.MemSobolev.exists_wkp_value_ae_eq_comp",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/NormEquivalence/Basic.lean",
+  "kind": "theorem",
+  "line": 367,
+  "labels": [
+   "thm:bessel-potential-integer-order"
   ],
   "sha256": null,
   "group": 2,

@@ -50015,6 +50015,14 @@
    "start": 434,
    "kind": "lemma"
   },
+  "Real.fourier_iteratedFDeriv": {
+   "file": "Mathlib/Analysis/Fourier/FourierTransformDeriv.lean",
+   "module": "Mathlib.Analysis.Fourier.FourierTransformDeriv",
+   "line": 723,
+   "end": 728,
+   "start": 721,
+   "kind": "theorem"
+  },
   "Real.fourier_mul_convolution_eq": {
    "file": "Mathlib/Analysis/Fourier/Convolution.lean",
    "module": "Mathlib.Analysis.Fourier.Convolution",
@@ -50093,6 +50101,14 @@
    "line": 34,
    "end": 44,
    "start": 34,
+   "kind": "theorem"
+  },
+  "Real.iteratedFDeriv_fourier": {
+   "file": "Mathlib/Analysis/Fourier/FourierTransformDeriv.lean",
+   "module": "Mathlib.Analysis.Fourier.FourierTransformDeriv",
+   "line": 715,
+   "end": 719,
+   "start": 713,
    "kind": "theorem"
   },
   "Real.norm_fourier_le_integral_norm": {

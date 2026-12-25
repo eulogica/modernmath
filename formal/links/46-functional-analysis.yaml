@@ -4116,12 +4116,14 @@ prop:schwartz-space:
     checked: 2026-12-25
 
 prop:fourier-schwartz:
-  - decl: [SchwartzMap.fourierTransformCLM, SchwartzMap.fourier_lineDerivOp_eq, SchwartzMap.lineDerivOp_fourier_eq]
+  - decl: [SchwartzMap.fourierTransformCLM, SchwartzMap.fourier_lineDerivOp_eq, SchwartzMap.lineDerivOp_fourier_eq, Real.fourier_iteratedFDeriv, Real.iteratedFDeriv_fourier]
     match: same
     note: >-
-      The formulas are for one derivative in any direction, and those for
-      multi-indices follow by induction. The factor is 2πi in the place of i,
-      because of the other kernel.
+      The second and the third one are the formulas for one derivative in any
+      direction. The last two are the formulas for derivatives of all orders,
+      for functions with integrable derivatives or with integrable products
+      with powers of ‖x‖. The factor is 2πi in the place of i, because of the
+      other kernel.
     checked: 2026-12-25
 
 lem:fourier-gaussian:
@@ -4141,6 +4143,14 @@ thm:fourier-inversion:
       other, and they form a continuous linear equivalence. The next one is
       the formula of item (2) at the points where f is continuous.
     checked: 2026-12-25
+  - decl: [MeasureTheory.Lp.ae_eq_fourierInv_of_fourier_eq, MeasureTheory.Integrable.ae_eq_zero_of_fourier_eq_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      The formula of item (2) almost everywhere, and the last claim: an
+      integrable function whose Fourier transform is 0 vanishes almost
+      everywhere.
+    checked: 2026-12-25
 
 thm:fourier-plancherel:
   - decl: [MeasureTheory.Lp.fourierTransformₗᵢ, MeasureTheory.Lp.norm_fourier_eq, MeasureTheory.Lp.inner_fourier_eq]
@@ -4149,20 +4159,21 @@ thm:fourier-plancherel:
       The surjective isometry and the formula for the inner products. The
       operator is defined there as the extension from the Schwartz space.
     checked: 2026-12-25
-  - decl: [MeasureTheory.Integrable.coeFn_fourier_toLp]
+  - decl: [MeasureTheory.Integrable.coeFn_fourier_toLp, MeasureTheory.Lp.coeFn_fourierInv]
     source: tauceti
     match: partial
     note: >-
       The operator agrees with the integral formula on the functions that are
-      both integrable and square integrable.
+      both integrable and square integrable, and its inverse is given by the
+      reflection.
     checked: 2026-12-25
 
 def:tempered-distribution:
   - decl: [TemperedDistribution]
     match: definition
     note: >-
-      The continuous linear maps from the Schwartz space to a complex normed
-      space, with the topology of pointwise convergence.
+      The continuous linear maps from the Schwartz space to a complex
+      topological vector space, with the topology of pointwise convergence.
     checked: 2026-12-25
 
 prop:functions-tempered-distributions:
@@ -4190,6 +4201,13 @@ thm:fourier-tempered:
       The first five are item (1), without the claim for integrable functions,
       and the last two are item (2) for one derivative in any direction, with
       the factor 2πi in the place of i. Item (3) is not stated there.
+    checked: 2026-12-25
+  - decl: [MeasureTheory.Lp.fourier_toTemperedDistribution_apply, TauCeti.hasWeakLineDerivOn_iff_lineDerivOp_toTemperedDistribution_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is the claim of item (1) for integrable functions. The
+      second one is item (3) for one derivative of functions in Lᵖ and L^q.
     checked: 2026-12-25
 
 ex:fourier-delta:
@@ -4239,7 +4257,8 @@ prop:bessel-potential-structure:
     match: partial
     note: >-
       The first four are item (1), and the last one is the first claim of item
-      (3).
+      (3). The completeness in item (2) is an instance without a name in the
+      same file.
     checked: 2026-12-25
   - decl: [SchwartzMap.denseRange_toBesselPotentialSpaceCLM, BesselPotentialSpace.continuous_toDistr]
     source: tauceti
@@ -4256,8 +4275,10 @@ thm:bessel-kernel:
     note: >-
       The first five are the definition and item (1), the next one is item
       (2), and the last two are item (4) for a < n and finite q, with the
-      bound that is used in the proof. The kernel is that of the page after a
-      dilation, because of the other kernel of the Fourier transform. Items
+      bound that is used in the proof. The kernel at x is (2π)ⁿ times that of
+      the page at 2πx, because of the other kernel of the Fourier transform.
+      The second declaration states only that the kernel is not negative, and
+      for a ≤ n its value at 0 is 0, as that of a divergent integral. Items
       (3) and (5) are not stated there.
     checked: 2026-12-25
 
@@ -4267,7 +4288,9 @@ cor:bessel-potential-inclusions:
     match: same
     note: >-
       The third one is the formula with the kernel, and the last two are the
-      special case r = 0.
+      special case r = 0. The norms are those of the Fourier transform with
+      the other kernel, and a dilation carries the inequality over to the
+      norms of the page.
     checked: 2026-12-25
 
 thm:bessel-potential-embedding:
@@ -4279,30 +4302,42 @@ thm:bessel-potential-embedding:
       over. The third one is item (1) for 1 < p < q < ∞, as an inequality for
       rapidly decreasing functions. The last four are item (3) for p = 2.
     checked: 2026-12-25
+  - decl: [BesselPotentialSpace.toCkHolderSpace]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (3) for all p, without the limit at infinity. The derivatives of
+      order k are even Hölder continuous.
+    checked: 2026-12-25
 
 thm:bessel-potential-fourier:
   - decl: [TemperedDistribution.memSobolev_iff_exists_smulLeftCLM_fourier, BesselPotentialSpace.norm_fourier_toLp_eq]
     match: partial
     note: >-
-      Item (1), without the completeness.
+      Item (1). The completeness and the inner product are instances without
+      names in the same file.
     checked: 2026-12-25
-  - decl: [MeasureTheory.Lp.memSobolev_natCast_iff_exists_wkp_value_eq, TauCeti.Wkp.norm_toBesselPotentialSpace_le_sqrt_pow_mul_norm, TauCeti.Wkp.norm_le_two_mul_pi_pow_mul_norm_toBesselPotentialSpace]
+  - decl: [MeasureTheory.Lp.memSobolev_natCast_iff_exists_wkp_value_eq, TauCeti.Wkp.norm_toBesselPotentialSpace_le_sqrt_pow_mul_norm, TauCeti.Wkp.norm_le_two_mul_pi_pow_mul_norm_toBesselPotentialSpace, TauCeti.Wkp.norm_toBesselPotentialSpace_zero, TauCeti.Wkp.norm_toBesselPotentialSpace_sq]
     source: tauceti
     match: partial
     note: >-
       Item (2) for real-valued functions, with explicit constants for the
-      equivalence of the norms. Item (3) is not stated there.
+      equivalence of the norms. The last two are the formulas for the norm of
+      orders 0 and 1. Because of the other kernel the square of the norm of
+      the gradient has the factor (2π)⁻² there. Item (3) is not stated there.
     checked: 2026-12-25
 
 thm:bessel-potential-integer-order:
-  - decl: [MeasureTheory.Lp.memSobolev_natCast_iff_exists_wkp_value_eq, TauCeti.Wkp.toBesselPotentialSpace, TauCeti.Wkp.exists_norm_le_mul_norm_toBesselPotentialSpace]
+  - decl: [MeasureTheory.Lp.memSobolev_natCast_iff_exists_wkp_value_eq, TauCeti.Wkp.toBesselPotentialSpace, TauCeti.Wkp.exists_norm_le_mul_norm_toBesselPotentialSpace, TauCeti.Wkp.exists_memSobolev_value_smul, TemperedDistribution.MemSobolev.exists_wkp_value_ae_eq_comp, BesselPotentialSpace.norm_conjPostcomp_apply]
     source: tauceti
     match: same
     note: >-
-      For real-valued functions. The statement for complex-valued functions
-      follows by consideration of the real and imaginary parts. The second one
-      is the continuous inclusion, and the third one is the bound for its
-      inverse.
+      The first three are the theorem for real-valued functions: the equality
+      of the spaces, the continuous inclusion, and the bound for its inverse.
+      The next two are the two directions for the real and imaginary parts v
+      and w of a function with complex values. By the last one the conjugation
+      preserves the norm of the Bessel potential space, so the norms of v and
+      w there are at most that of u.
     checked: 2026-12-25
 
 rem:bessel-potential-exponents:
@@ -4329,6 +4364,9 @@ thm:bessel-potential-algebra:
   - decl: [TemperedDistribution.MemSobolev.mul, TemperedDistribution.exists_norm_toBesselPotentialSpace_mul_le]
     source: tauceti
     match: same
+    note: >-
+      The norms are those of the Fourier transform with the other kernel. This
+      changes only the constant.
     checked: 2026-12-25
 
 thm:bessel-potential-rellich:
@@ -4341,9 +4379,13 @@ thm:bessel-potential-rellich:
     checked: 2026-12-25
 
 thm:bessel-potential-duality:
-  - decl: [BesselPotentialSpace.dualEquiv, BesselPotentialSpace.dualEquiv_apply_eq_integral, BesselPotentialSpace.toDistr_apply_eq_besselPotentialPairing_left, BesselPotentialSpace.norm_toDistr_apply_le, TemperedDistribution.memSobolev_neg_of_norm_le]
+  - decl: [BesselPotentialSpace.dualEquiv, BesselPotentialSpace.dualEquiv_apply_eq_integral, BesselPotentialSpace.toDistr_apply_eq_besselPotentialPairing_left, BesselPotentialSpace.norm_toDistr_apply_le, TemperedDistribution.memSobolev_neg_of_norm_le, SchwartzMap.denseRange_toBesselPotentialSpaceCLM]
     source: tauceti
     match: general
     note: >-
-      For functions with values in a complex Hilbert space.
+      The first two are the isometry and its formula, for functions with
+      values in a complex Hilbert space. The next three are the formula on the
+      Schwartz space and the criterion, the latter for distributions with
+      complex values. The claim on the smallest constant follows from the
+      isometry and the density of the Schwartz space, which is the last one.
     checked: 2026-12-25

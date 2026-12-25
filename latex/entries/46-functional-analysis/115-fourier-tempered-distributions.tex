@@ -31,7 +31,7 @@ We also write $\mathcal{F}f$ for $\widehat f$.
 
 \begin{proposition}[Norms of convolutions]\label{prop:young-convolution}
 \uses{thm:lp-spaces}
-\origin{\cite[Theorems~4.15 and~4.33]{Brezis2011} (without proof for $r>1$)}
+\origin{\cite[Theorems~4.15 and~4.33]{Brezis2011} (for $r>1$ as an exercise with a solution)}
 Let $1\le p,q,r\le\infty$ with $\frac1p+\frac1r=1+\frac1q$, and let $f\in L^r$ and $g\in L^p$. For almost every $x$ the function $y\mapsto f(x-y)\,g(y)$ is integrable, and the \emph{convolution}
 \[
 (f*g)(x)=\int_{\mathbb{R}^n}f(x-y)\,g(y)\,dy=\int_{\mathbb{R}^n}f(y)\,g(x-y)\,dy
@@ -93,7 +93,7 @@ A linear map $T\colon\mathcal{S}\to\mathcal{S}$ is continuous if and only if for
 
 \begin{proposition}[Properties of the Schwartz space]\label{prop:schwartz-space}
 \uses{def:schwartz-space, def:frechet-space, thm:lp-spaces}
-\origin{\cite[Theorems~7.4 and~7.10, and p.~189]{Rudin1991} (with polynomials and rapidly decreasing functions $m$)}
+\origin{\cite[Theorems~7.4 and~7.10, and pp.~184, 185, and~189]{Rudin1991} (with polynomials and rapidly decreasing functions $m$, and item (3) only as density for $p=1$ and $p=2$)}
 \begin{enumerate}
 \item The space $\mathcal{S}$ is a Fréchet space, and $C_c^\infty$ is dense in $\mathcal{S}$.
 \item For every multi-index $\alpha$ and every function $m$ of temperate growth, $f\mapsto\partial^\alpha f$ and $f\mapsto mf$ are continuous linear maps of $\mathcal{S}$ into $\mathcal{S}$.
@@ -175,7 +175,7 @@ By (1) every test function is of the form $\widehat g$. So $f=f_0$ almost everyw
 
 \begin{theorem}[Plancherel theorem]\label{thm:fourier-plancherel}
 \uses{def:fourier-transform, thm:lp-spaces, def:hilbert-space}
-\origin{\cite[Theorem~7.9]{Rudin1991}}
+\origin{\cite[Theorem~7.9 and pp.~188--189]{Rudin1991} (without the formula for the inverse)}
 There is exactly one bounded linear operator $\mathcal{F}\colon L^2\to L^2$ with $\mathcal{F}f=\widehat f$ for all $f\in L^1\cap L^2$. It is a surjective isometry, and
 \[
 \int_{\mathbb{R}^n}\mathcal{F}f\;\overline{\mathcal{F}g}\,d\xi=\int_{\mathbb{R}^n}f\,\overline g\,dx\qquad\text{for all }f,g\in L^2.
@@ -208,7 +208,7 @@ So a linear functional $u$ on $\mathcal{S}$ is a tempered distribution if and on
 
 \begin{proposition}[Functions as tempered distributions]\label{prop:functions-tempered-distributions}
 \uses{def:tempered-distribution, thm:lp-spaces}
-\origin{\cite[Examples~7.12(c) and~(d)]{Rudin1991}}
+\origin{\cite[Examples~7.12(c) and~(d)]{Rudin1991} (without the uniqueness of $f$ and the last claim)}
 Let $f$ be a measurable function on $\mathbb{R}^n$ such that $(1+|x|^2)^{-N}f$ is integrable for some $N$. Then $u_f(\varphi)=\int f\varphi\,dx$ defines a tempered distribution $u_f$, and $f$ is determined by $u_f$ up to equality almost everywhere. This applies to all $f\in L^p$ with $1\le p\le\infty$, and to all measurable functions $f$ with $|f(x)|\le C\,(1+|x|^2)^K$ for some $C$ and $K$. If
 $f_j\to f$ in $L^p$, then $u_{f_j}\to u_f$ in $\mathcal{S}'$.
 \end{proposition}
@@ -223,7 +223,7 @@ We identify $f$ with $u_f$. So $L^p\subseteq\mathcal{S}'$, and we say that a tem
 
 \begin{definition}[Operations on tempered distributions]\label{def:tempered-operations}
 \uses{def:tempered-distribution, prop:schwartz-space, prop:fourier-schwartz, thm:fourier-inversion}
-\origin{\cite[Theorem~7.13 and Definition~7.14, p.~192]{Rudin1991} (with polynomials and rapidly decreasing functions $m$)}
+\origin{\cite[Theorem~7.13 and Definition~7.14, p.~192]{Rudin1991} (with polynomials and rapidly decreasing functions $m$, and without $\check u$)}
 Let $u\in\mathcal{S}'$, let $\alpha$ be a multi-index, and let $m$ be a function of temperate growth. The tempered distributions $\partial^\alpha u$, $mu$, the \emph{Fourier transform} $\widehat u=\mathcal{F}u$, and $\check u$ are defined for $\varphi\in\mathcal{S}$ by
 \[
 (\partial^\alpha u)(\varphi)=(-1)^{|\alpha|}\,u(\partial^\alpha\varphi),\quad(mu)(\varphi)=u(m\varphi),\quad\widehat u(\varphi)=u(\widehat\varphi),\quad\check u(\varphi)=u(\check\varphi).
@@ -275,7 +275,7 @@ Let $m$ be a function of temperate growth on $\mathbb{R}^n$. The \emph{Fourier m
 
 \begin{proposition}[Properties of Fourier multipliers]\label{prop:fourier-multipliers}
 \uses{def:fourier-multiplier, prop:young-convolution, prop:functions-tempered-distributions}
-\origin{\cite[Theorem~7.15(b)]{Rudin1991} (the last equation in (2)); \cite[Theorem~8.9(c)]{Rudin1991} (item (3)); \cite[Theorem~7.19(c)]{Rudin1991} (item (4) for $k\in\mathcal{S}$)}
+\origin{\cite[Theorem~7.15(b)]{Rudin1991} (the claim on differential operators in (2)); \cite[Theorem~8.9(c)]{Rudin1991} (item (3), without the bound); \cite[Theorem~7.19(c)]{Rudin1991} (item (4) for $k\in\mathcal{S}$, without the bound)}
 Let $m$ and $m'$ be functions of temperate growth.
 \begin{enumerate}
 \item The map $m(D)$ is continuous on $\mathcal{S}'$, and it maps $\mathcal{S}$ into $\mathcal{S}$ continuously. For $u\in\mathcal{S}'$ and $\varphi\in\mathcal{S}$ we have $(m(D)u)(\varphi)=u(m(-D)\varphi)$, where $m(-D)$ is the Fourier multiplier with symbol $\xi\mapsto m(-\xi)$.
@@ -310,6 +310,6 @@ The path from the Gaussian function to the inversion theorem and to the Plancher
 
 % formalisation-note
 
-The definitions and results of this page are formalised in Mathlib, in the folder \texttt{Mathlib/Analysis}. Tempered distributions, Fourier multipliers, and the Fourier transform on $L^2$ are by Moritz Doll, in the files \texttt{TemperedDistribution.lean} and \texttt{FourierMultiplier.lean} of the folder \texttt{Distribution} and in \texttt{Fourier/LpSpace.lean}. Rapidly decreasing functions and their Fourier transforms are by
+The definitions and most results of this page are formalised in Mathlib, in the folder \texttt{Mathlib/Analysis}. Tempered distributions, Fourier multipliers, and the Fourier transform on $L^2$ are by Moritz Doll, in the files \texttt{TemperedDistribution.lean} and \texttt{FourierMultiplier.lean} of the folder \texttt{Distribution} and in \texttt{Fourier/LpSpace.lean}. Rapidly decreasing functions and their Fourier transforms are by
 Sébastien Gouëzel and Moritz Doll, in the folder \texttt{Distribution/SchwartzSpace}, and the density of the functions with compact support is by Terence Tao. The inversion theorem for integrable functions is by Sébastien Gouëzel, and the Riemann--Lebesgue lemma is by David Loeffler. In Mathlib the Fourier transform has the kernel $e^{-2\pi i\,x\cdot\xi}$ and no factor before the integral, $\mathbb{R}^n$ is replaced by
-a real inner product space of finite dimension, and the functions have values in a complex normed space.
+a real inner product space of finite dimension, and the functions have values in a complex normed space. Proposition~\ref{prop:young-convolution} and some results on integrable functions and on Fourier multipliers are formalised in Tau Ceti by the Tau Ceti contributors.

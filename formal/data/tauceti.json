@@ -99,6 +99,14 @@
    "start": 356,
    "kind": "theorem"
   },
+  "BesselPotentialSpace.norm_conjPostcomp_apply": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Conjugation.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Conjugation",
+   "line": 113,
+   "end": 118,
+   "start": 111,
+   "kind": "theorem"
+  },
   "BesselPotentialSpace.norm_inclusionLp_apply_le": {
    "file": "TauCeti/Analysis/Sobolev/BesselPotential/Inclusion.lean",
    "module": "TauCeti.Analysis.Sobolev.BesselPotential.Inclusion",
@@ -161,6 +169,14 @@
    "line": 204,
    "end": 222,
    "start": 200,
+   "kind": "def"
+  },
+  "BesselPotentialSpace.toCkHolderSpace": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Holder.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Holder",
+   "line": 128,
+   "end": 130,
+   "start": 124,
    "kind": "def"
   },
   "BesselPotentialSpace.toDistr_apply_eq_besselPotentialPairing_left": {
@@ -579,12 +595,44 @@
    "start": 99,
    "kind": "theorem"
   },
+  "MeasureTheory.Integrable.ae_eq_zero_of_fourier_eq_zero": {
+   "file": "TauCeti/Analysis/Fourier/IntegrableUniqueness.lean",
+   "module": "TauCeti.Analysis.Fourier.IntegrableUniqueness",
+   "line": 42,
+   "end": 56,
+   "start": 41,
+   "kind": "theorem"
+  },
   "MeasureTheory.Integrable.coeFn_fourier_toLp": {
    "file": "TauCeti/Analysis/Fourier/LpSpace.lean",
    "module": "TauCeti.Analysis.Fourier.LpSpace",
    "line": 83,
    "end": 88,
    "start": 81,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Lp.ae_eq_fourierInv_of_fourier_eq": {
+   "file": "TauCeti/Analysis/Distribution/TemperedDistribution/Lp.lean",
+   "module": "TauCeti.Analysis.Distribution.TemperedDistribution.Lp",
+   "line": 504,
+   "end": 512,
+   "start": 501,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Lp.coeFn_fourierInv": {
+   "file": "TauCeti/Analysis/Fourier/LpSpace.lean",
+   "module": "TauCeti.Analysis.Fourier.LpSpace",
+   "line": 183,
+   "end": 200,
+   "start": 181,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Lp.fourier_toTemperedDistribution_apply": {
+   "file": "TauCeti/Analysis/Distribution/TemperedDistribution/Lp.lean",
+   "module": "TauCeti.Analysis.Distribution.TemperedDistribution.Lp",
+   "line": 464,
+   "end": 477,
+   "start": 460,
    "kind": "theorem"
   },
   "MeasureTheory.Lp.memSobolev_natCast_iff_exists_wkp_value_eq": {
@@ -2619,6 +2667,14 @@
    "start": 204,
    "kind": "theorem"
   },
+  "TauCeti.Wkp.exists_memSobolev_value_smul": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/NormEquivalence/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.NormEquivalence.Basic",
+   "line": 248,
+   "end": 259,
+   "start": 246,
+   "kind": "theorem"
+  },
   "TauCeti.Wkp.exists_mem_wkp0Submodule_value_ae_eq_mul": {
    "file": "TauCeti/Analysis/Sobolev/Wkp/MeyersSerrin.lean",
    "module": "TauCeti.Analysis.Sobolev.Wkp.MeyersSerrin",
@@ -2817,6 +2873,22 @@
    "line": 200,
    "end": 206,
    "start": 198,
+   "kind": "theorem"
+  },
+  "TauCeti.Wkp.norm_toBesselPotentialSpace_sq": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Plancherel.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Plancherel",
+   "line": 145,
+   "end": 152,
+   "start": 142,
+   "kind": "theorem"
+  },
+  "TauCeti.Wkp.norm_toBesselPotentialSpace_zero": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Plancherel.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.Plancherel",
+   "line": 91,
+   "end": 108,
+   "start": 90,
    "kind": "theorem"
   },
   "TauCeti.Wkp.norm_toZeroAtInftyOne_le": {
@@ -3265,6 +3337,14 @@
    "line": 138,
    "end": 146,
    "start": 134,
+   "kind": "theorem"
+  },
+  "TauCeti.hasWeakLineDerivOn_iff_lineDerivOp_toTemperedDistribution_eq": {
+   "file": "TauCeti/Analysis/Sobolev/WeakDeriv/TemperedDistribution.lean",
+   "module": "TauCeti.Analysis.Sobolev.WeakDeriv.TemperedDistribution",
+   "line": 140,
+   "end": 145,
+   "start": 137,
    "kind": "theorem"
   },
   "TauCeti.hasWeakLineDerivOn_of_tendsto_inner_toLp": {
@@ -3737,6 +3817,14 @@
    "line": 468,
    "end": 473,
    "start": 466,
+   "kind": "theorem"
+  },
+  "TemperedDistribution.MemSobolev.exists_wkp_value_ae_eq_comp": {
+   "file": "TauCeti/Analysis/Sobolev/BesselPotential/NormEquivalence/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.BesselPotential.NormEquivalence.Basic",
+   "line": 367,
+   "end": 373,
+   "start": 365,
    "kind": "theorem"
   },
   "TemperedDistribution.MemSobolev.exists_zeroAtInftyContinuousMap_ae_eq": {

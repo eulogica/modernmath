@@ -51,7 +51,7 @@ Let $s,t\in\mathbb{R}$ and $1\le p\le\infty$.
 
 \begin{theorem}[Bessel kernels]\label{thm:bessel-kernel}
 \uses{def:bessel-potential-space, def:fourier-transform, prop:young-convolution, def:weak-derivative-higher-order, thm:lp-spaces}
-\origin{\cite[Chapter~II, Section~4, (4,1)--(4,7)]{AronszajnSmith1961} (with a Bessel function instead of the integral, and without items (2) and~(5))}
+\origin{\cite[Chapter~II, Section~4, (4,1)--(4,7)]{AronszajnSmith1961} (with a Bessel function instead of the integral, and without items (2), (4), and~(5)); \cite[Chapter~II, Section~10, p.~471]{AronszajnSmith1961} (item (4))}
 For $a>0$ and $x\in\mathbb{R}^n$ let
 \[
 G_a(x)=\frac1{\Gamma(a/2)}\int_0^\infty t^{a/2-1}\,e^{-t}\,h_t(x)\,dt,\qquad\text{where }h_t(x)=(4\pi t)^{-n/2}\,e^{-|x|^2/(4t)}.
@@ -99,7 +99,7 @@ and the right-hand side is $(-1)^{|\alpha|}\int\partial^\alpha G_a\,\varphi\,dx$
 
 \begin{corollary}[Inclusions for decreasing order]\label{cor:bessel-potential-inclusions}
 \uses{def:bessel-potential-space}
-\origin{\cite[Section~8.8]{Rudin1991} (for $p=2$)}
+\origin{\cite[Section~8.8]{Rudin1991} (for $p=2$, without the inequality of the norms)}
 Let $r\le s$ and $1\le p\le\infty$. Then $H^{s,p}\subseteq H^{r,p}$, and $\|u\|_{H^{r,p}}\le\|u\|_{H^{s,p}}$ for all $u\in H^{s,p}$. In particular $H^{s,p}\subseteq L^p$ for $s\ge0$.
 \end{corollary}
 
@@ -110,7 +110,7 @@ Let $r<s$ and $a=s-r$. For $u\in H^{s,p}$ we have $\Lambda^ru=\Lambda^{-a}\Lambd
 
 \begin{theorem}[Embeddings of Bessel potential spaces]\label{thm:bessel-potential-embedding}
 \uses{def:bessel-potential-space, thm:lp-spaces}
-\origin{\cite[Chapter~II, Section~10, 1)]{AronszajnSmith1961} (items (1) and~(2)); \cite[Chapter~II, Section~5, 4)]{AronszajnSmith1961} (item (3) for $p=2$)}
+\origin{\cite[Chapter~II, Section~10, 1)]{AronszajnSmith1961} (items (1) and~(2)); \cite[Chapter~II, Section~5, 4)]{AronszajnSmith1961} (item (3) for $p=2$, without the estimate and the limit at infinity)}
 Let $s>0$ and $1\le p\le\infty$.
 \begin{enumerate}
 \item If $p\le q\le\infty$ and $\frac1q>\frac1p-\frac sn$, then $H^{s,p}\subseteq L^q$, and there is a constant $C$ with $\|u\|_q\le C\,\|u\|_{H^{s,p}}$ for all $u\in H^{s,p}$.
@@ -141,7 +141,7 @@ infinity. As $u_j\to u$ in $L^p$ (Corollary~\ref{cor:bessel-potential-inclusions
 
 \begin{theorem}[Bessel potential spaces for the exponent two]\label{thm:bessel-potential-fourier}
 \uses{def:bessel-potential-space, def:hilbert-space, def:sobolev-space-higher-order, def:fractional-sobolev-space}
-\origin{\cite[Section~8.8]{Rudin1991} (item (1)); \cite[Chapter~II, Section~11, p.~474]{AronszajnSmith1961} (item (2)); \cite[Proposition~3.4]{DiNezzaPalatucciValdinoci2012} (item (3))}
+\origin{\cite[Section~8.8]{Rudin1991} (item (1)); \cite[Chapter~II, Section~11, p.~474]{AronszajnSmith1961} (item (2), without proof and without the equality for $k\le1$); \cite[Proposition~3.4]{DiNezzaPalatucciValdinoci2012} (item (3))}
 Let $s\in\mathbb{R}$.
 \begin{enumerate}
 \item A tempered distribution $u$ belongs to $H^{s,2}$ if and only if $\widehat u$ is a measurable function with $\int(1+|\xi|^2)^s\,|\widehat u(\xi)|^2\,d\xi<\infty$. This integral is $\|u\|_{H^{s,2}}^2$, and $H^{s,2}$ is a Hilbert space.
@@ -253,7 +253,7 @@ $H^{r,2}$ itself is not compact: the translates $u(\cdot-je_1)$ of a function $u
 
 \begin{theorem}[Duals of Bessel potential spaces]\label{thm:bessel-potential-duality}
 \uses{def:bessel-potential-space, thm:lp-duals}
-\origin{\cite[Section~2, p.~279]{BehzadanHolst2021} (for $1<p<\infty$, without proof)}
+\origin{\cite[Section~2, p.~279]{BehzadanHolst2021} (the dual space for $1<p<\infty$, without proof and without the isometry, the formula, and the criterion)}
 Let $s\in\mathbb{R}$ and $1\le p<\infty$. For $u\in H^{s,p}$ and $v\in H^{-s,p'}$ let
 \[
 \langle u,v\rangle=\int_{\mathbb{R}^n}\Lambda^su\;\Lambda^{-s}v\,dx.
@@ -273,7 +273,7 @@ $\langle\cdot,w\rangle$ with $w\in H^{-s,p'}$ and $\|w\|_{H^{-s,p'}}\le C$, and 
 
 \history
 
-Aronszajn and Smith introduced the kernels $G_a$ for all $a>0$ in 1961. They call the functions $G_a*f$ Bessel potentials of order $a$, because $G_a$ is given by a modified Bessel function. Their aim was to replace the Riesz kernels, multiples of $|x|^{a-n}$, which are restricted to $a<n$, by kernels that behave in the same way near $0$ and decrease exponentially at infinity. They study
+Aronszajn and Smith studied the kernels $G_a$ for all $a>0$ in 1961. They remark that Schwartz had introduced functions from which $G_a$ arises by a dilation and a constant factor. They call the functions $G_a*f$ Bessel potentials of order $a$, because $G_a$ is given by a modified Bessel function. Their aim was to replace the Riesz kernels, multiples of $|x|^{a-n}$, which are restricted to $a<n$, by kernels that behave in the same way near $0$ and decrease exponentially at infinity. They study
 the potentials of functions in $L^2$, whose spaces are Hilbert spaces, for applications to differential problems, and in one section the potentials of functions in $L^p$. There they prove Theorem~\ref{thm:bessel-potential-embedding}(1) with Young's inequality for convolutions, and they derive (2) from a theorem of Sobolev on Riesz potentials \cite{AronszajnSmith1961}.
 
 For orders that are not integers there are several ways to extend the definition of the Sobolev spaces that are not equivalent. Behzadan and Holst compare the spaces of Slobodeckij, which for $0<s<1$ are those of Page~\ref{sec:fractional-sobolev-spaces}, with the Bessel potential spaces. The two definitions agree for all orders if $p=2$, and for integers if $1<p<\infty$. The rules for products are simpler for the Bessel
@@ -281,5 +281,5 @@ potential spaces \cite[Sections~2 and~5]{BehzadanHolst2021}. The formula of Theo
 
 % formalisation-note
 
-The definitions of this page are formalised in Mathlib by Moritz Doll, in the files \texttt{Distribution/Sobolev.lean} and \texttt{FunctionalSpaces/BesselPotentialSpace.lean} of the folder \texttt{Mathlib/Analysis}. The results are formalised in Tau Ceti by the Tau Ceti contributors, in the folder \texttt{TauCeti/Analysis/Sobolev/BesselPotential}. This includes Theorem~\ref{thm:bessel-potential-integer-order}, Remark~\ref{rem:bessel-potential-exponents}, and
+The definitions of this page are formalised in Mathlib by Moritz Doll, in the files \texttt{Distribution/Sobolev.lean} and \texttt{FunctionalSpaces/BesselPotentialSpace.lean} of the folder \texttt{Mathlib/Analysis}. Most results are formalised in Tau Ceti by the Tau Ceti contributors, in the folder \texttt{TauCeti/Analysis/Sobolev/BesselPotential}. Items (3) and~(5) of Theorem~\ref{thm:bessel-kernel} and item (3) of Theorem~\ref{thm:bessel-potential-fourier} are not among them. This includes Theorem~\ref{thm:bessel-potential-integer-order}, Remark~\ref{rem:bessel-potential-exponents}, and
 Theorem~\ref{thm:bessel-potential-embedding}(2), which are given here without proof. In both libraries the Fourier transform has the kernel $e^{-2\pi i\,x\cdot\xi}$, and the symbol is again $(1+|\xi|^2)^{s/2}$. So the operator there is $(1-(2\pi)^{-2}\Delta)^{s/2}$, and the spaces are the same with equivalent norms.
