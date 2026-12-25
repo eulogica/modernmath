@@ -185,10 +185,10 @@ back to a paper of 1921 {cite:p}`Lebesgue1921`, and its history is in
 
 The results on uniform spaces are due to Weil. A note of 1936 announced that a compact Hausdorff
 space has exactly one uniformity that induces its topology, and that the topology of a Hausdorff
-uniform space is a Tychonoff topology {cite:p}`Weil1936`. The memoir of 1937 contains the proofs,
-and the converse of the second theorem {cite:p}`Weil1937`. The proof that these topologies are
-completely regular extends an unpublished argument of Pontryagin for topological groups (notes to
-Sections 8.1 and 8.3 of {cite}`Engelking1989`).
+uniform space is a Tychonoff topology. The memoir of 1937 contains the proofs, and the converse
+of the second theorem. The proof that these topologies are completely regular extends an
+unpublished argument of Pontryagin for topological groups (notes to Sections 8.1 and 8.3 of
+{cite}`Engelking1989`).
 
 The text follows Bourbaki (Chapter II, §4 of {cite}`Bourbaki1989`), Kelley (Chapter 6 of
 {cite}`Kelley1975`), and Engelking (Chapter 8 of {cite}`Engelking1989`). The first and the last

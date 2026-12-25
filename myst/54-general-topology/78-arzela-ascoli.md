@@ -149,13 +149,13 @@ from {prf:ref}`thm-arzela-ascoli`(3).
 % history
 
 Ascoli introduced equicontinuity in 1883 and proved the theorem that characterises the compact
-sets of continuous functions ({cite}`Ascoli1883`; Historical Note to Chapter X, p. 347 of
-{cite}`Bourbaki1989b`). For functions on a closed interval the theorem was also proved by Arzelà
-in 1895 ({cite}`Arzela1895`; notes to Section 43, p. 320 of {cite}`Willard1970`). Montel made the
-theorem popular with his theory of normal families, which are the relatively compact sets of
-analytic functions (Historical Note to Chapter X, p. 347 of {cite}`Bourbaki1989b`). In 1906
-Fréchet generalised Arzelà's theorem to real-valued functions on compact sets of an abstract kind
-that contain a dense countable subset (nos. 18 and 19, pp. 13–14 of {cite}`Frechet1906`).
+sets of continuous functions (Historical Note to Chapter X, p. 347 of {cite}`Bourbaki1989b`). For
+functions on a closed interval the theorem was also proved by Arzelà in 1895 ({cite}`Arzela1895`;
+notes to Section 43, p. 320 of {cite}`Willard1970`). Montel made the theorem popular with his
+theory of normal families, which are the relatively compact sets of analytic functions
+(Historical Note to Chapter X, p. 347 of {cite}`Bourbaki1989b`). In 1906 Fréchet generalised
+Arzelà's theorem to real-valued functions on compact sets of an abstract kind that contain a
+dense countable subset (nos. 18 and 19, pp. 13–14 of {cite}`Frechet1906`).
 
 Myers proved in 1946 a theorem on sets of continuous maps from a space $X$ to a metric space $Y$,
 with the compact-open topology. If $X$ is locally compact or first countable, every relatively

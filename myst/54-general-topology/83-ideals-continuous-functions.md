@@ -298,7 +298,7 @@ and 1950 with the results on the maximal ideals of $C(X,\mathbb{R})$ and $C_b(X,
 Tychonoff spaces $X$. One of them is that the maximal ideals of each of these rings, with a
 suitable topology, form the Stone–Čech compactification of $X$. Another one is that a compact
 Hausdorff space is determined by its ring of continuous functions (Problem 3.12.22 of
-{cite}`Engelking1989`; {cite}`GelfandKolmogorov1939`; {cite}`Hewitt1948`).
+{cite}`Engelking1989`; {cite}`Hewitt1948`).
 
 The page follows Kelley (Chapter 7, Problem S of {cite}`Kelley1975`), Stone (Theorems 80 to 86
 of {cite}`Stone1937`), and Conway (Sections V.6, VII.3, VII.8, and IX.7 of {cite}`Conway1985`).

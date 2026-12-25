@@ -276,9 +276,9 @@ by algebraic operations and absolute values. The second one is the approximation
 polynomials (p. 467 of {cite}`Stone1937`). Stone also proved that the closure of an algebra
 consists of the functions that factor through the quotient of the space on which the algebra
 separates the points (Theorem 84 of {cite}`Stone1937`). He gave a simpler proof in a paper of
-1947–1948 (notes to Section 3.2 of {cite}`Engelking1989`; {cite}`Stone1948Weierstrass`). The
-approach through lattices of functions develops an idea that Lebesgue used in a proof of
-Weierstrass's theorem (Chapter X, Historical Note of {cite}`Bourbaki1989b`).
+1947–1948 (notes to Section 3.2 of {cite}`Engelking1989`). The approach through lattices of
+functions develops an idea that Lebesgue used in a proof of Weierstrass's theorem (Chapter X,
+Historical Note of {cite}`Bourbaki1989b`).
 
 In 1947 Hewitt published a version for the bounded continuous functions on a completely regular
 space, in which the condition on points is replaced by a condition on the pairs of closed sets
