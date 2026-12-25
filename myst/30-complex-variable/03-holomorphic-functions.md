@@ -1,7 +1,7 @@
 (sec-holomorphic-functions)=
 # Holomorphic functions
 
-A holomorphic function is a function of a complex variable, defined on an open set, that has a complex derivative at every point. The condition is much stronger than the existence of partial derivatives, because the difference quotient must have the same limit from all directions. For a function that is real differentiable, it is equivalent to a pair of partial differential equations, the Cauchy–Riemann equations. For instance, polynomials and the exponential function are holomorphic on the whole plane, but $z\mapsto\overline z$ has no complex derivative at any point. A convergent power series is holomorphic in its disc of convergence, and [](#sec-cauchy-integral-formula) shows that all holomorphic functions arise in this way locally.
+A holomorphic function is a function of a complex variable, defined on an open set, that has a complex derivative at every point. The condition is much stronger than the existence of partial derivatives, because the difference quotient must have the same limit from all directions. For a function that is real differentiable, the condition is equivalent to a pair of partial differential equations, the Cauchy–Riemann equations. For instance, polynomials and the exponential function are holomorphic on the whole plane, but $z\mapsto\overline z$ has no complex derivative at any point. The sum of a convergent power series is holomorphic in the disc of convergence, and [](#sec-cauchy-integral-formula) shows that, conversely, every holomorphic function is locally the sum of a power series.
 
 This page contains:
 
@@ -238,22 +238,15 @@ For $z\in\mathbb{C}$ let $\exp(z)=e^z=\sum_{n=0}^\infty\frac{z^n}{n!}$.
 
 % history
 
-Cauchy determined the convergence of power series in a complex variable in 1821: with the largest
-limit $A$ of the $n$th root of the absolute value of the $n$th coefficient, the series converges
-for $|x|<\frac1A$ and diverges for $|x|>\frac1A$ (Chapter IX, §2, Theorem 1 of
-{cite}`Cauchy1821`). He treats real coefficients. According to Cartwright, the thesis of Hadamard
-on Taylor series begins with a proof of this test and with a clear definition of the upper limit,
-with only vague references to Abel and Cauchy (p. 732 of {cite}`Cartwright1965`).
-
 Whittaker and Watson attribute the definition of an analytic function by the difference quotient
 to Cauchy, and the pair of equations of {prf:ref}`thm-cauchy-riemann` to Riemann (Section 5.12 of
 {cite}`WhittakerWatson1920`). According to Lebl, the equations first appeared in the work of
-d'Alembert, and Euler was the first who connected them with analytic functions (Section 2.1, p. 28
-of {cite}`Lebl2026`). In his dissertation of 1851 Riemann takes the condition that the
-differential quotient does not depend on the direction as the definition of a function of a
-complex variable. He shows that the corresponding map is then a similarity in the smallest parts,
-with exceptions where the derivative is zero or infinite, and that the pair of equations is
-necessary and sufficient (Articles 1, 3, and 4 of {cite}`Riemann1851`).
+d'Alembert, and Euler was the first to connect them with analytic functions (Section 2.1, p. 28 of
+{cite}`Lebl2026`). In his dissertation of 1851 Riemann defines a function of a complex variable by
+the condition that the differential quotient does not depend on the direction. He shows that the
+corresponding map is then a similarity in the smallest parts, with exceptions where the derivative
+is zero or infinite, and that the pair of equations is necessary and sufficient for the condition
+(Articles 1, 3, and 4 of {cite}`Riemann1851`).
 
 Whittaker and Watson mention *regular* and *holomorphic* as other words for *analytic*. They
 report that Borel, for functions with infinitely many singularities, distinguished monogenic
@@ -261,14 +254,23 @@ functions, which have a complex derivative, from analytic ones (p. 84 and Sectio
 {cite}`WhittakerWatson1920`). On an open set the two notions agree by
 {prf:ref}`thm-holomorphic-analytic`.
 
-Functions with values in a topological vector space are treated by Rudin (Chapter 3 of
-{cite}`Rudin1991`). He calls the functions of {prf:ref}`def-holomorphic-function` strongly
-holomorphic, and a function $f$ weakly holomorphic if $T\circ f$ is holomorphic for every
-continuous linear functional $T$. For values in a Banach space the two notions agree, and Rudin
-attributes this result to Dunford, with a paper of 1938 (Appendix B, p. 401 of {cite}`Rudin1991`).
-The page follows the textbook of Lebl {cite:p}`Lebl2026` for complex-valued functions. Most proofs
+In 1821 Cauchy determined where a power series in a complex variable converges (compare
+{prf:ref}`thm-cauchy-hadamard`): if $A$ is the largest limit of the $n$th root of the absolute
+value of the $n$th coefficient, then the series converges for $|x|<\frac1A$ and diverges for
+$|x|>\frac1A$ (Chapter IX, §2, Theorem 1 of {cite}`Cauchy1821`). He treats real coefficients.
+According to Cartwright, the thesis of Hadamard on Taylor series begins with a proof of this test
+and a clear definition of the upper limit, with only vague references to Abel and Cauchy (p. 732
+of {cite}`Cartwright1965`).
+
+Rudin treats functions with values in a topological vector space (Chapter 3 of {cite}`Rudin1991`).
+He calls the functions of {prf:ref}`def-holomorphic-function` strongly holomorphic, and a function
+$f$ weakly holomorphic if $T\circ f$ is holomorphic for every continuous linear functional $T$.
+For values in a Banach space the two notions agree, and Rudin attributes this result to a paper of
+Dunford of 1938 (Appendix B, p. 401 of {cite}`Rudin1991`).
+
+For complex-valued functions the page follows the textbook of Lebl {cite:p}`Lebl2026`. Most proofs
 are the same for functions with values in a Banach space; {prf:ref}`prop-zero-derivative-constant`
-is reduced to complex-valued functions by continuous linear functionals.
+is reduced to the case of complex-valued functions by means of continuous linear functionals.
 
 % formalisation-note
 

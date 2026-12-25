@@ -35,12 +35,12 @@ surfaces is Borel bireducible with the universal countable Borel equivalence
 relation.
 
 The pages on holomorphic functions rest on the basic theory of Banach spaces and of the
-integral with values in them ([](#sec-hahn-banach) and [](#sec-bochner-integral)). The
-order in which they should be read is [](#sec-holomorphic-functions),
-[](#sec-cauchy-integral-formula), [](#sec-liouville-theorem),
-[](#sec-maximum-modulus-principle), [](#sec-phragmen-lindelof-principle). They are
-used in the spectral theory of the area
-[Functional analysis](#sec-about-functional-analysis), for instance on [](#sec-banach-algebras).
+integral of functions with values in them ([](#sec-hahn-banach) and
+[](#sec-bochner-integral)). They should be read in this order:
+[](#sec-holomorphic-functions), [](#sec-cauchy-integral-formula),
+[](#sec-liouville-theorem), [](#sec-maximum-modulus-principle), and
+[](#sec-phragmen-lindelof-principle). They are used in the spectral theory of
+the area [Functional analysis](#sec-about-functional-analysis), for instance on [](#sec-banach-algebras).
 
 [](#sec-riemann-surfaces-classification) rests on the
 [countable Borel equivalence relations](#sec-countable-borel) and the
@@ -52,7 +52,7 @@ the [classification of finitely generated groups](#sec-fg-groups-classification)
 in the area [Group theory and generalizations](#sec-about-group-theory) meet the same
 benchmarks.
 
-**Conventions.** On the pages on holomorphic functions $U$ is an open subset of
+**Conventions.** On the pages on holomorphic functions, $U$ is an open subset of
 $\mathbb{C}$, and the functions have values in a complex Banach space $E$. The main case is
 $E=\mathbb{C}$. The open and the closed disc with centre $c$ and radius $R$ are $B(c,R)$ and
 $\overline B(c,R)$. A Riemann surface is a connected complex manifold of
@@ -70,15 +70,13 @@ disc.
 
 % history
 
-Cauchy's textbook of 1821 contains the
-criterion for the convergence of a power series (Chapter IX, §2, Theorem 1 of {cite}`Cauchy1821`), and
-Whittaker and Watson trace the integral theorem to a memoir of 1825 and attribute the equations
-between the partial derivatives to Riemann (Sections 5.12 and 5.2 of
-{cite}`WhittakerWatson1920`).
-According to Lebl, these equations first appeared in the work of d'Alembert
-(Section 2.1, p. 28 of {cite}`Lebl2026`). In 1900 Goursat explained that the integral theorem needs only the existence of the derivative
-{cite:p}`Goursat1900`. Phragmén and Lindelöf extended the maximum principle to unbounded regions in
-1908 {cite:p}`PhragmenLindelof1908`.
+Cauchy's textbook of 1821 contains the criterion for the convergence of a power series (Chapter
+IX, §2, Theorem 1 of {cite}`Cauchy1821`). Whittaker and Watson trace the integral theorem to a
+memoir of Cauchy of 1825, and they attribute the Cauchy–Riemann equations to Riemann (Sections
+5.12 and 5.2 of {cite}`WhittakerWatson1920`). According to Lebl, these equations first appeared
+in the work of d'Alembert (Section 2.1, p. 28 of {cite}`Lebl2026`). In 1900 Goursat explained that
+the integral theorem needs only the existence of the derivative {cite:p}`Goursat1900`.
+Phragmén and Lindelöf extended the maximum principle to unbounded regions in 1908 {cite:p}`PhragmenLindelof1908`.
 
 Riemann surfaces are named after Riemann, whose paper of 1857 on Abelian functions rests on them
 {cite:p}`Riemann1857`. The basic theorem on them is the uniformisation theorem: a simply

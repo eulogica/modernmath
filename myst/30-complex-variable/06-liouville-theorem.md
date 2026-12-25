@@ -1,7 +1,7 @@
 (sec-liouville-theorem)=
 # Liouville's theorem and removable singularities
 
-Liouville's theorem says that a bounded function that is holomorphic on the whole complex plane is constant. It follows from Cauchy's estimates, which bound the derivatives of a holomorphic function at the centre of a disc by the values of the function on the boundary circle. The best known consequence is the fundamental theorem of algebra: a nonconstant polynomial $P$ without zeros would give the bounded entire function $1/P$. The function $\sin z$ is bounded on the real line and is not constant, so it cannot be bounded on the plane.
+Liouville's theorem says that a bounded function that is holomorphic on the whole complex plane is constant. For instance, the function $\sin z$ is bounded on the real line and is not constant, so it cannot be bounded on the plane. The theorem follows from Cauchy's estimates, which bound the derivatives of a holomorphic function at the centre of a disc by the values of the function on the boundary circle. Its best-known consequence is the fundamental theorem of algebra: a nonconstant polynomial $P$ without zeros would give the bounded entire function $1/P$.
 
 This page contains:
 
@@ -148,7 +148,7 @@ $$
 The right-hand side does not depend on $z$, and it tends to $0$ as $n\to\infty$. So $f_n^{(k)}\to f^{(k)}$ uniformly on $\overline B(c,r)$.
 :::
 
-For differentiable functions of a real variable this is false: the functions $\frac1n\sin(n^2x)$ converge uniformly to $0$, but their derivatives $n\cos(n^2x)$ do not converge.
+The analogue for differentiable functions of a real variable is false: the functions $\frac1n\sin(n^2x)$ converge uniformly to $0$, but their derivatives $n\cos(n^2x)$ do not converge.
 
 :::{prf:corollary} Series of holomorphic functions
 :label: cor-holomorphic-series
@@ -179,10 +179,10 @@ heard the theorem in the lectures of Liouville in 1847 (Section 5.63 of
 {cite}`WhittakerWatson1920`). Lebl also says that Cauchy proved this theorem, and that Liouville
 proved a different but similar one (Section 3.3 of {cite}`Lebl2026`).
 
-Rudin states the theorem for functions with values in a topological vector space whose continuous
-linear functionals separate the points (Theorem 3.32 of {cite}`Rudin1991`). He reports that A. E.
-Taylor used it in 1938 to prove that the spectrum of every bounded operator on a complex Banach
-space is not empty (Appendix B, p. 401 of {cite}`Rudin1991`).
+Rudin states Liouville's theorem for functions with values in a topological vector space whose
+continuous linear functionals separate the points (Theorem 3.32 of {cite}`Rudin1991`). He reports
+that A. E. Taylor used it in 1938 to prove that the spectrum of every bounded operator on a
+complex Banach space is not empty (Appendix B, p. 401 of {cite}`Rudin1991`).
 
 In 1799 Gauss published a proof that every polynomial in one variable with real coefficients is a
 product of real factors of degree $1$ and $2$ (Articles 2 and 4 of {cite}`Gauss1799`). He also
@@ -192,10 +192,9 @@ gap, which they fill in an elementary way {cite:p}`BasuVelleman2017`.
 
 In his dissertation of 1851 Riemann proves that a function $w$ of a complex variable $z$ is finite
 and continuous, together with all its derivatives, if it is not discontinuous along a line and if
-$(z-z')w$ becomes infinitely small near every point $z'$. Discontinuities that can be removed by a
-change of a single value are excluded there from the beginning (Article 12 of
-{cite}`Riemann1851`). The assumption on $(z-z')w$ is the condition (d) of
-{prf:ref}`thm-removable-singularity`.
+$(z-z')w$ becomes infinitely small near every point $z'$. Discontinuities that can be removed by
+changing a single value are excluded there from the beginning (Article 12 of {cite}`Riemann1851`).
+The assumption on $(z-z')w$ is condition (d) of {prf:ref}`thm-removable-singularity`.
 
 According to Bottazzini, Weierstrass proved in 1841 the Laurent expansion of a function in an
 annulus, without knowledge of the related results of Cauchy. In a later paper he proved estimates
@@ -203,14 +202,14 @@ for the coefficients of a Laurent series and the theorem on double series that i
 and he obtained from it the theorem on the differentiation of uniformly convergent series. These
 papers remained in manuscript at the time (Section 1, pp. 925–926 of {cite}`Bottazzini2002`).
 
-The proof of the fundamental theorem of algebra by Liouville's theorem and the proof of
+The proofs of {prf:ref}`thm-fundamental-theorem-algebra` by Liouville's theorem and of
 {prf:ref}`thm-removable-singularity` by the function $(z-c)^2f(z)$ are those of the textbook of
-Lebl (Sections 3.3 and 5.2 of {cite}`Lebl2026`). Whittaker and Watson prove the theorem on limits
-for uniformly convergent series of analytic functions (Section 5.3 of
-{cite}`WhittakerWatson1920`). They derive {prf:ref}`cor-entire-limit-infinity` from Liouville's
-theorem for complex-valued functions that are analytic everywhere, including infinity (Section
-5.64, p. 106 of {cite}`WhittakerWatson1920`).
+Lebl (Sections 3.3 and 5.2 of {cite}`Lebl2026`). Whittaker and Watson prove
+{prf:ref}`thm-weierstrass-convergence` for uniformly convergent series of analytic functions
+(Section 5.3 of {cite}`WhittakerWatson1920`). They derive {prf:ref}`cor-entire-limit-infinity`
+from Liouville's theorem for complex-valued functions that are analytic everywhere, including
+infinity (Section 5.64, p. 106 of {cite}`WhittakerWatson1920`).
 
 % formalisation-note
 
-These results are formalised in Mathlib. Cauchy's estimates and Liouville's theorem are in the file `Mathlib/Analysis/Complex/Liouville.lean`, and removable singularities are in `Mathlib/Analysis/Complex/RemovableSingularity.lean`, both by Yury Kudryashov. The fundamental theorem of algebra is in `Mathlib/Analysis/Complex/Polynomial/Basic.lean` by Chris Hughes, Junyan Xu, and Yury Kudryashov, and locally uniform limits are in `Mathlib/Analysis/Complex/LocallyUniformLimit.lean` by Vincent Beffara. Liouville's theorem is stated there for functions on an arbitrary complex normed space, and neither it nor the estimate of the first derivative needs the completeness of $E$. For a series of holomorphic functions as in {prf:ref}`cor-holomorphic-series`, Mathlib states the formula for the first derivative, and Tau Ceti states it for all derivatives, in `TauCeti/Analysis/Complex/IteratedDeriv.lean` by the Tau Ceti contributors.
+These results are formalised in Mathlib. Cauchy's estimates and Liouville's theorem are in the file `Mathlib/Analysis/Complex/Liouville.lean`, and removable singularities are in `Mathlib/Analysis/Complex/RemovableSingularity.lean`, both by Yury Kudryashov. The fundamental theorem of algebra is in `Mathlib/Analysis/Complex/Polynomial/Basic.lean` by Chris Hughes, Junyan Xu, and Yury Kudryashov, and locally uniform limits are in `Mathlib/Analysis/Complex/LocallyUniformLimit.lean` by Vincent Beffara. Mathlib states Liouville's theorem for functions on an arbitrary complex normed space, and neither the theorem nor the estimate of the first derivative needs the completeness of $E$. For a series of holomorphic functions as in {prf:ref}`cor-holomorphic-series`, Mathlib states the formula for the first derivative, and Tau Ceti states it for all derivatives, in `TauCeti/Analysis/Complex/IteratedDeriv.lean` by the Tau Ceti contributors.

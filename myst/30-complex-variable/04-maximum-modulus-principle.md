@@ -1,7 +1,7 @@
 (sec-maximum-modulus-principle)=
 # The maximum modulus principle
 
-The maximum modulus principle says that the absolute value of a nonconstant holomorphic function on a connected open set has no maximum. On a bounded set the values inside are therefore controlled by the values on the boundary. Behind the principle stands the identity theorem, which says that the zeros of a holomorphic function on a connected open set that is not identically zero have no accumulation point in this set. For instance, the function $e^z$ on the closed unit disc satisfies $|e^z|=e^{\operatorname{Re}z}\le e$, and it has the absolute value $e$ only at the boundary point $z=1$. Consequences are the open mapping theorem and a bound for a holomorphic function by its real part.
+The maximum modulus principle says that the absolute value of a nonconstant holomorphic function on a connected open set has no maximum. On a bounded set the values inside are therefore controlled by the values on the boundary. For instance, the function $e^z$ on the closed unit disc satisfies $|e^z|=e^{\operatorname{Re}z}\le e$, and it has the absolute value $e$ only at the boundary point $z=1$. The principle rests on the identity theorem: if a holomorphic function on a connected open set is not identically zero, then its zeros have no accumulation point in this set. Consequences of the principle are the open mapping theorem and a bound for a holomorphic function in terms of its real part.
 
 This page contains:
 
@@ -109,7 +109,7 @@ $$
 So $f(z)=f(c)$. If $U$ is connected, then $f-f(c)$ is $0$ on $U$ by {prf:ref}`thm-identity-theorem`.
 :::
 
-Hilbert spaces are strictly convex, by the same equation as for $\mathbb{C}$. Without strict convexity $f$ need not be constant. For $\mathbb{C}^2$ with the norm $\max(|x|,|y|)$ the function $f(z)=(1,z)$ on the open unit disc is holomorphic with $\|f(z)\|=1$ for all $z$.
+Every Hilbert space is strictly convex, by the parallelogram law ({prf:ref}`prop-parallelogram-law`). Without strict convexity $f$ need not be constant: for $E=\mathbb{C}^2$ with the norm $\max(|x|,|y|)$ the function $f(z)=(1,z)$ on the open unit disc is holomorphic with $\|f(z)\|=1$ for all $z$.
 
 :::{prf:corollary} Maximum modulus principle for bounded sets
 :label: cor-maximum-modulus-boundary
@@ -127,7 +127,7 @@ Let $U$ be bounded and not empty, with closure $\overline U$ and boundary $\part
 (2) By (1) the maximum of $\|f-g\|$ is $0$.
 :::
 
-For unbounded sets this is false: the function $e^z$ on the half-plane $\{z:\operatorname{Re}z>0\}$ has absolute value $1$ on the boundary, and it is unbounded. The theorems of [](#sec-phragmen-lindelof-principle) replace the corollary in this case.
+For unbounded sets the corollary is false: the function $e^z$ on the half-plane $\{z:\operatorname{Re}z>0\}$ has absolute value $1$ on the boundary, and it is unbounded. The theorems of [](#sec-phragmen-lindelof-principle) replace the corollary in this case.
 
 :::{prf:corollary} Minimum modulus principle
 :label: cor-minimum-modulus
@@ -151,7 +151,7 @@ Let $f\colon\overline B(c,r)\to\mathbb{C}$ be a continuous function that is holo
 Let $|w-f(c)|<\frac\varepsilon2$. For $|z-c|=r$ we have $|f(z)-w|\ge|f(z)-f(c)|-|w-f(c)|>\frac\varepsilon2$. Assume that $f(z)\ne w$ for all $z\in B(c,r)$. Then the function $h=\frac1{f-w}$ is continuous on $\overline B(c,r)$ and holomorphic on $B(c,r)$, with $|h|<\frac2\varepsilon$ on the circle $|z-c|=r$ and $|h(c)|>\frac2\varepsilon$. This contradicts {prf:ref}`cor-maximum-modulus-boundary`(1).
 :::
 
-The number $\frac\varepsilon2$ is not the best one: counting zeros shows that $f$ takes every value $w$ with $|w-f(c)|<\varepsilon$ on $B(c,r)$. The lemma is enough for the next theorem.
+The number $\frac\varepsilon2$ is not the best possible: counting zeros shows that $f$ takes every value $w$ with $|w-f(c)|<\varepsilon$ on $B(c,r)$. The lemma is enough for the next theorem.
 
 :::{prf:theorem} Open mapping theorem for holomorphic functions
 :label: thm-open-mapping-holomorphic
@@ -177,7 +177,7 @@ We can assume that $U$ is not empty. The set $f(U)$ is contained in a line or in
 
 ## The Borel–Carathéodory theorem
 
-The next theorem bounds a holomorphic function by an upper bound of its real part. The proof uses the Schwarz lemma for discs, which is another consequence of the maximum modulus principle.
+The next theorem bounds a holomorphic function in terms of an upper bound for its real part. The proof uses the Schwarz lemma for discs, which is another consequence of the maximum modulus principle.
 
 :::{prf:theorem} Borel–Carathéodory theorem
 :label: thm-borel-caratheodory
@@ -203,8 +203,8 @@ $$
 
 % history
 
-The dissertation of Riemann of 1851 contains early forms of the theorems of this page. He proves
-that a function of a complex variable that is constant along a line is constant everywhere, and he
+Riemann's dissertation of 1851 contains early forms of the theorems of this page. He proves that a
+function of a complex variable that is constant along a line is constant everywhere, and he
 describes the values of a nonconstant function as a surface that is spread over the plane without
 folds (Article 15 of {cite}`Riemann1851`). For the real part $u$ of such a function, which
 satisfies the equation $\partial_x^2u+\partial_y^2u=0$, he shows that $u$ has neither a maximum
@@ -219,10 +219,10 @@ of 1909 Landau proves an inequality almost like the one of {prf:ref}`thm-borel-c
 pp. 299–301 of {cite}`Landau1909`). He attributes it to Carathéodory, who had communicated it to
 him in a letter, and he says that Hadamard had worked with a less sharp estimate (p. 894 of
 {cite}`Landau1909`). In his book of 1916 he gives a weaker form, also as a lemma of Carathéodory,
-and refers to a letter of 1905 (p. 89 of {cite}`Landau1916`). If $f(0)=0$, his proof uses the
-function $h=\frac f{f-2M}$ with $|h|\le1$, and the bound $\frac1R$ for $\frac{|h(z)|}{|z|}$ passes
-from the circle $|z|=R$ to the smaller circles (pp. 300–301 of {cite}`Landau1909`). The proof
-given here uses the function $-h$ and the Schwarz lemma, as in Mathlib.
+and refers to a letter of 1905 (p. 89 of {cite}`Landau1916`). If $f(0)=0$, his proof of 1909 uses
+the function $h=\frac f{f-2M}$ with $|h|\le1$, and the bound $\frac1R$ for $\frac{|h(z)|}{|z|}$
+passes from the circle $|z|=R$ to the smaller circles (pp. 300–301 of {cite}`Landau1909`). The
+proof given here uses the function $-h$ and the Schwarz lemma, as in Mathlib.
 
 The proofs of the identity theorem and of the maximum modulus principle follow the textbook of
 Lebl {cite:p}`Lebl2026`, who treats complex-valued functions. He proves the open mapping theorem
@@ -231,4 +231,4 @@ maximum modulus principle, as in Mathlib.
 
 % formalisation-note
 
-These results are formalised in Mathlib. The maximum modulus principle is in the file `Mathlib/Analysis/Complex/AbsMax.lean` by Yury Kudryashov, the open mapping theorem is in `Mathlib/Analysis/Complex/OpenMapping.lean` by Vincent Beffara, and the Borel–Carathéodory theorem is in `Mathlib/Analysis/Complex/BorelCaratheodory.lean` by Maksym Radziwill. The isolated zeros of analytic functions and the identity theorem are in the folder `Mathlib/Analysis/Analytic`, by Vincent Beffara, Stefan Kebekus, and Sébastien Gouëzel. The maximum modulus principle is proved there for functions on an arbitrary complex normed space, and a condition on a neighbourhood of a point is expressed by a filter. The factorisation of {prf:ref}`prop-zero-factorisation` is in Mathlib near the zero, and with a holomorphic factor on the whole open set it is in Tau Ceti, in the file `TauCeti/Analysis/Analytic/ExtractZeros.lean` by the Tau Ceti contributors.
+These results are formalised in Mathlib. The maximum modulus principle is in the file `Mathlib/Analysis/Complex/AbsMax.lean` by Yury Kudryashov, the open mapping theorem is in `Mathlib/Analysis/Complex/OpenMapping.lean` by Vincent Beffara, and the Borel–Carathéodory theorem is in `Mathlib/Analysis/Complex/BorelCaratheodory.lean` by Maksym Radziwill. The isolated zeros of analytic functions and the identity theorem are in the folder `Mathlib/Analysis/Analytic`, by Vincent Beffara, Stefan Kebekus, and Sébastien Gouëzel. Mathlib proves the maximum modulus principle for functions on an arbitrary complex normed space, and it expresses conditions on a neighbourhood of a point by filters. The factorisation of {prf:ref}`prop-zero-factorisation` is in Mathlib near the zero; with a factor that is holomorphic on the whole open set, it is in Tau Ceti, in the file `TauCeti/Analysis/Analytic/ExtractZeros.lean` by the Tau Ceti contributors.

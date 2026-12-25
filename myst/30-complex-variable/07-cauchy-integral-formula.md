@@ -1,7 +1,7 @@
 (sec-cauchy-integral-formula)=
 # Cauchy's integral theorem and integral formula
 
-Cauchy's integral theorem says that the integral of a holomorphic function along the boundary of a disc or a rectangle on which the function is defined is zero. It gives Cauchy's integral formula, which expresses the values of a holomorphic function inside a circle by its values on the circle. The formula has a surprising consequence: a function with one complex derivative has derivatives of all orders and is the sum of its Taylor series. The simplest integral that is not zero is $\oint_{|z|=1}\frac{dz}z=2\pi i$, where the function is not defined at the centre of the circle.
+Cauchy's integral theorem says that the integral of a holomorphic function along the boundary of a disc or a rectangle on which the function is defined is zero. The simplest example of an integral that is not zero is $\oint_{|z|=1}\frac{dz}z=2\pi i$, where the function $\frac1z$ is not defined at the centre of the circle. The theorem gives Cauchy's integral formula, which expresses the values of a holomorphic function inside a circle by its values on the circle. The formula implies that a function with one complex derivative on an open set has derivatives of all orders and is locally the sum of its Taylor series.
 
 This page contains:
 
@@ -213,7 +213,7 @@ So a function on $U$ is holomorphic if and only if it is analytic.
 Let $B(c,R)\subseteq U$ and $0<r<R$. By {prf:ref}`thm-cauchy-integral-formula`, applied to the closed disc $\overline B(c,r)$, the function $f$ is on $B(c,r)$ an integral of Cauchy type over the circle $|w-c|=r$. So it has derivatives of all orders on $B(c,r)$, and the formula in (2) holds for $|z-c|<r$ by {prf:ref}`prop-cauchy-type-integral` with $z_0=c$. The coefficients do not depend on $r$, and $r<R$ is arbitrary. Every point of $U$ is the centre of a disc in $U$, so this proves (1) and (2). By (2) holomorphic functions are analytic, and analytic functions are holomorphic by {prf:ref}`thm-power-series-derivative`.
 :::
 
-In particular every entire function is the sum of a power series that converges on the whole plane. The disc in (2) can be the largest disc with centre $c$ in $U$. For instance, the Taylor series of $\frac1{1+z^2}$ at $0$ has the radius of convergence $1$, although the function is infinitely differentiable on the whole real line: the function is holomorphic on $\mathbb{C}\setminus\{i,-i\}$ and unbounded near the points $\pm i$.
+In particular every entire function is the sum of a power series that converges on the whole plane. The disc in (2) can be the largest disc with centre $c$ in $U$. For instance, the Taylor series of $\frac1{1+z^2}$ at $0$ has radius of convergence $1$, although the function is infinitely differentiable on the whole real line: the function is holomorphic on $\mathbb{C}\setminus\{i,-i\}$ and unbounded near the points $\pm i$.
 
 :::{prf:theorem} Cauchy's integral formula for derivatives
 :label: thm-cauchy-formula-derivatives
@@ -271,7 +271,7 @@ Since $f$ is continuous at $z$, this proves $F'(z)=f(z)$.
 (2) By {prf:ref}`thm-cauchy-goursat-rectangle` the function $f$ satisfies the condition of (1), so it has a primitive $F$. The derivative $F'=f$ is continuous, and the claim on the integrals follows from {prf:ref}`prop-path-integral-properties`(3).
 :::
 
-On an open set that is not a disc a holomorphic function need not have a primitive. The function $\frac1z$ on $\mathbb{C}\setminus\{0\}$ has none, because its integral over the circle $|z|=1$ is $2\pi i$.
+On an open set that is not a disc, a holomorphic function need not have a primitive. The function $\frac1z$ on $\mathbb{C}\setminus\{0\}$ has none, because its integral over the circle $|z|=1$ is $2\pi i$.
 
 :::{prf:theorem} Morera's theorem
 :label: thm-morera
@@ -289,25 +289,27 @@ Whittaker and Watson trace the integral theorem to a memoir of Cauchy of 1825 (S
 {cite}`WhittakerWatson1920`). They note that Cauchy assumed that the derivative is continuous, and
 that a proof of Riemann made an equivalent assumption. Goursat removed this assumption. In a note
 of 1900 he says that his proof of 1884 did not use the continuity of the derivative, and he
-supplies the lemma by which its existence is enough, by a repeated subdivision of the region (pp.
-14–16 of {cite}`Goursat1900`). According to Whittaker and Watson, the first proof assumed that the
-function is uniformly differentiable (p. 85 of {cite}`WhittakerWatson1920`). Part (a) of the proof
-of {prf:ref}`thm-cauchy-goursat-rectangle` also uses a repeated subdivision.
+supplies, by a repeated subdivision of the region, the lemma that makes the existence of the
+derivative sufficient (pp. 14–16 of {cite}`Goursat1900`). According to Whittaker and Watson, his
+first proof assumed that the function is uniformly differentiable (p. 85 of
+{cite}`WhittakerWatson1920`). Part (a) of the proof of {prf:ref}`thm-cauchy-goursat-rectangle`
+also uses a repeated subdivision.
 
 For the converse, that a continuous function whose integrals over closed curves are zero is
-analytic, Whittaker and Watson refer to Morera, in 1889, and to Osgood, in 1896 (Section 5.2, p.
-87 of {cite}`WhittakerWatson1920`). The proof of the Taylor expansion by the integral formula is
-due to Cauchy, according to the same book (Section 5.4 of {cite}`WhittakerWatson1920`).
+analytic (compare {prf:ref}`thm-morera`), Whittaker and Watson refer to Morera, in 1889, and to
+Osgood, in 1896 (Section 5.2, p. 87 of {cite}`WhittakerWatson1920`). According to the same book,
+the proof of the Taylor expansion by the integral formula is due to Cauchy (Section 5.4 of
+{cite}`WhittakerWatson1920`).
 
 For functions with values in a Fréchet space, Rudin deduces the integral theorem and the integral
-formula from the case of complex-valued functions by continuous linear functionals (Theorem 3.31
-of {cite}`Rudin1991`). Here the proofs are given directly for functions with values in a Banach
-space. The deduction of the theorem for annuli from the one for rectangles, by the exponential
-function, is the one that Mathlib uses. The textbook of Lebl obtains the integral formula from the
-integral theorem for star-shaped open sets, and it also proves the versions for general closed
-curves in terms of winding numbers and homotopies, which are not treated here (Chapters 3 and 4 of
-{cite}`Lebl2026`).
+formula from the case of complex-valued functions by means of continuous linear functionals
+(Theorem 3.31 of {cite}`Rudin1991`). Here the proofs are given directly for functions with values
+in a Banach space. {prf:ref}`thm-cauchy-annulus` is deduced from
+{prf:ref}`thm-cauchy-goursat-rectangle` by means of the exponential function, as in Mathlib. The
+textbook of Lebl obtains the integral formula from the integral theorem for star-shaped open sets,
+and it also proves the versions for general closed curves in terms of winding numbers and
+homotopies, which are not treated here (Chapters 3 and 4 of {cite}`Lebl2026`).
 
 % formalisation-note
 
-The integral theorem and the integral formula are formalised in Mathlib by Yury Kudryashov, in the files `Mathlib/MeasureTheory/Integral/CircleIntegral.lean` and `Mathlib/Analysis/Complex/CauchyIntegral.lean`. They are proved there from a version of the divergence theorem for functions whose derivative need not be continuous, and they allow a countable set of points at which the function is only continuous. The circle integral of Mathlib is defined for every function, and it has the value $0$ if the function is not integrable over the circle. Primitives and Morera's theorem are in the file `Mathlib/Analysis/Complex/HasPrimitives.lean` by Ian Jauslin, Alex Kontorovich, and Oliver Nash. For differential forms, the integral along a path is defined by Yury Kudryashov in the file `Mathlib/MeasureTheory/Integral/CurveIntegral/Basic.lean`. The properties of {prf:ref}`prop-path-integral-properties` for arbitrary paths are in Tau Ceti, in the folder `TauCeti/Analysis/Contour/Curve` by the Tau Ceti contributors, and they include the integrals along closed paths in {prf:ref}`thm-primitive-disc`.
+The integral theorem and the integral formula are formalised in Mathlib by Yury Kudryashov, in the files `Mathlib/MeasureTheory/Integral/CircleIntegral.lean` and `Mathlib/Analysis/Complex/CauchyIntegral.lean`. They are proved there from a version of the divergence theorem for functions whose derivative need not be continuous, and they allow a countable set of points at which the function is only continuous. The circle integral of Mathlib is defined for every function, and it has the value $0$ if the function is not integrable over the circle. Primitives and Morera's theorem are in the file `Mathlib/Analysis/Complex/HasPrimitives.lean` by Ian Jauslin, Alex Kontorovich, and Oliver Nash. For differential forms, the integral along a path is defined by Yury Kudryashov in the file `Mathlib/MeasureTheory/Integral/CurveIntegral/Basic.lean`. The properties of {prf:ref}`prop-path-integral-properties` for arbitrary paths are in Tau Ceti, in the folder `TauCeti/Analysis/Contour/Curve` by the Tau Ceti contributors, and they include the claim on closed paths in {prf:ref}`thm-primitive-disc`.

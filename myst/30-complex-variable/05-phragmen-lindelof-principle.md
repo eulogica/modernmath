@@ -1,11 +1,11 @@
 (sec-phragmen-lindelof-principle)=
 # The Phragmén–Lindelöf principle and the three lines theorem
 
-The Phragmén–Lindelöf principle extends the maximum modulus principle to unbounded regions such as strips, sectors, and half-planes. A holomorphic function that is bounded by a constant on the boundary is bounded by the same constant inside, if it does not grow too fast at infinity. How fast it may grow depends on the width of the strip or on the angle of the sector. For instance, $e^z$ has absolute value $1$ on the imaginary axis and is unbounded on the right half-plane, but a function that satisfies $|f(z)|\le Ae^{B|z|^\beta}$ there with $\beta<1$ and is bounded on the imaginary axis is bounded. A refinement for strips is the three lines theorem, which is used in the interpolation of operators.
+The Phragmén–Lindelöf principle extends the maximum modulus principle to unbounded regions such as strips, sectors, and half-planes. A holomorphic function that is bounded by a constant on the boundary is bounded by the same constant inside, if it does not grow too fast at infinity. How fast it may grow depends on the width of the strip or on the angle of the sector. For instance, $e^z$ has absolute value $1$ on the imaginary axis and is unbounded on the right half-plane. By contrast, a holomorphic function $f$ that is bounded on the imaginary axis is bounded on the whole half-plane if $|f(z)|\le Ae^{B|z|^\beta}$ there with constants $A,B\ge0$ and $0\le\beta<1$. A refinement for strips is the three lines theorem, which is used in the interpolation of operators.
 
 This page contains:
 
-* the principle for a strip ({prf:ref}`thm-phragmen-lindelof-strip`), and an example that shows that the growth condition is sharp ({prf:ref}`ex-phragmen-lindelof-sharp`);
+* the principle for a strip ({prf:ref}`thm-phragmen-lindelof-strip`), and an example showing that the growth condition is sharp ({prf:ref}`ex-phragmen-lindelof-sharp`);
 * the principle for a sector ({prf:ref}`thm-phragmen-lindelof-sector`) and for a half-plane ({prf:ref}`thm-phragmen-lindelof-half-plane`), and a uniqueness theorem for functions that decay quickly on a half-line ({prf:ref}`thm-superexponential-decay-half-plane`);
 * the three lines theorem ({prf:ref}`thm-three-lines`), the convexity of the logarithm of the supremum on vertical lines ({prf:ref}`cor-three-lines-convexity`), and the three circles theorem ({prf:ref}`cor-three-circles`).
 
@@ -68,7 +68,7 @@ $$
 Since $\beta<\alpha=\pi/\frac\pi\alpha$, {prf:ref}`thm-phragmen-lindelof-strip` gives $\|g\|\le C$ on $S$, that is, $\|f\|\le C$ on $S_\alpha\setminus\{0\}$. The point $0$ belongs to the boundary.
 :::
 
-For $\alpha=1$ the sector is the closed right half-plane. By a rotation the theorem holds for every closed sector with opening angle $\frac\pi\alpha$ and any vertex. For a quadrant $\alpha=2$. As in the theorem for strips, it is enough to assume the growth condition for large $|z|$. The function $\exp(z^\alpha)$, where $z^\alpha=r^\alpha e^{i\alpha\theta}$ for $z=re^{i\theta}$, has absolute value $1$ on the boundary of $S_\alpha$ and is unbounded on the positive half-line. So $\beta=\alpha$ cannot be allowed.
+For $\alpha=1$ the sector is the closed right half-plane. By a rotation and a translation the theorem holds for every closed sector with opening angle $\frac\pi\alpha$ and any vertex. A quadrant is the case $\alpha=2$. As in the theorem for strips, it is enough to assume the growth condition for large $|z|$. The function $\exp(z^\alpha)$, where $z^\alpha=r^\alpha e^{i\alpha\theta}$ for $z=re^{i\theta}$, has absolute value $1$ on the boundary of $S_\alpha$ and is unbounded on the positive half-line. So $\beta=\alpha$ cannot be allowed.
 
 :::{prf:theorem} Phragmén–Lindelöf principle for a half-plane
 :label: thm-phragmen-lindelof-half-plane
@@ -121,7 +121,7 @@ $$
 By {prf:ref}`prop-complex-exponential`(3) the exponential factor has absolute value $M_a^{-(1-t)}M_b^{-t}$ with $t=\operatorname{Re}\tau(z)\in[0,1]$. So $g$ is bounded on $S$, and $\|g\|\le1$ on the boundary. By {prf:ref}`thm-phragmen-lindelof-strip` with $\kappa=0$ we have $\|g\|\le1$ on $S$, and this is the claim. If $M_a$ or $M_b$ is $0$, we apply this to $M_a+\eta$ and $M_b+\eta$ for $\eta>0$ and let $\eta\to0$.
 :::
 
-If one of the numbers $M_a$ and $M_b$ is $0$, then the theorem says that $f=0$. The assumption that $f$ is bounded can be replaced by condition (2) of {prf:ref}`thm-phragmen-lindelof-strip`, by the same proof.
+If one of the numbers $M_a$ and $M_b$ is $0$, then the theorem says that $f=0$. The assumption that $f$ is bounded can be replaced by condition (2) of {prf:ref}`thm-phragmen-lindelof-strip`, with the same proof.
 
 :::{prf:corollary} Convexity on vertical lines
 :label: cor-three-lines-convexity
@@ -153,14 +153,14 @@ The function $g(w)=f(e^w)$ is continuous and bounded on the strip $\log r\le\ope
 
 % history
 
-Phragmén and Lindelöf published the principle in 1908, as an extension of a classical principle
-of analysis: if the absolute value of a regular function has an upper bound on the contour of a
+Phragmén and Lindelöf published the principle in 1908, as an extension of a classical principle of
+analysis: if the absolute value of a regular function has an upper bound on the contour of a
 region, then the same bound holds inside (p. 381 of {cite}`PhragmenLindelof1908`). They begin with
 an abstract form of the principle, in which the function is multiplied by small powers of an
 auxiliary function without zeros, and this is also the idea of the proof of
 {prf:ref}`thm-phragmen-lindelof-strip`. Then they treat angles, and they obtain strips from angles
-by the logarithm (Sections 4–6 of {cite}`PhragmenLindelof1908`). Here the order is the opposite
-one, as in Mathlib. To divide an angle by its middle half-line, as in the proof of
+by the logarithm (Sections 4–6 of {cite}`PhragmenLindelof1908`). Here the order is reversed, as in
+Mathlib. Dividing an angle by its middle half-line, as in the proof of
 {prf:ref}`thm-phragmen-lindelof-half-plane`, is also an idea of their paper (pp. 386–387 of
 {cite}`PhragmenLindelof1908`). They quote an earlier paper of Phragmén that extends a classical
 theorem of the theory of functions.
@@ -169,16 +169,18 @@ According to Cartwright, Hadamard stated the three circles theorem in a note on 
 of 1896, and he does not seem to have thought a proof necessary until others had given theirs (p.
 733 of {cite}`Cartwright1965`). Landau reports in 1916 that Blumenthal and Faber found it again
 independently, and that Hadamard published his proof later, in a text of 1912 (pp. 14 and 105 of
-{cite}`Landau1916`). Landau states the inequality for three circles and remarks that it says that
-$\log M(\varrho)$ is a convex function of $\log\varrho$. He proves it by the maximum modulus
-principle for the functions $z^\alpha f(z)$ with a real number $\alpha$ (§21, pp. 76–77 of
-{cite}`Landau1916`). Tao calls the theorem for a strip Lindelöf's theorem, and he proves it
-under a condition on the growth like the one of {prf:ref}`thm-phragmen-lindelof-strip` (Section
-1.11 of {cite}`Tao2010`). Cwikel names Hadamard for the three circles theorem and Doetsch for its
-variant for three lines (p. 11 of {cite}`Cwikel2014`). In these lecture notes, which are on arXiv
-and have not been refereed, he proves the three lines theorem with the auxiliary function
-$e^{\varepsilon z^2}$, for functions with at most linear growth, and he uses it for the complex
-interpolation spaces of Calderón.
+{cite}`Landau1916`). Landau states the inequality for three circles and remarks that it expresses
+the convexity of $\log M(\varrho)$ as a function of $\log\varrho$. He proves it by applying the
+maximum modulus principle to the functions $z^\alpha f(z)$ with a real number $\alpha$ (§21, pp.
+76–77 of {cite}`Landau1916`).
+
+Tao calls the theorem for a strip Lindelöf's theorem, and he proves it under a condition on the
+growth like the one of {prf:ref}`thm-phragmen-lindelof-strip` (Section 1.11 of {cite}`Tao2010`).
+Cwikel names Hadamard for the three circles theorem and Doetsch for its variant for three lines
+(p. 11 of {cite}`Cwikel2014`). In these lecture notes, which are on arXiv and have not been
+refereed, he proves the three lines theorem with the auxiliary function $e^{\varepsilon z^2}$, for
+functions with at most linear growth, and he uses it for the complex interpolation spaces of
+Calderón.
 
 % formalisation-note
 
