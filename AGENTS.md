@@ -615,7 +615,15 @@ way upstream").
   ``{cite:p}`Ellis1960` `` after what the work is cited for, ``(Theorem 2.1 of
   {cite}`Ellis1960`)`` with a locator. The `\origin` and `\source` lines of the LaTeX version
   have no counterpart here.
-* Math between `$...$` or `$$...$$`, standard LaTeX only.
+* Math between `$...$` or `$$...$$`, standard LaTeX only. No LaTeX outside formulas: write
+  the letters themselves (Čech and Frédéric, not `\v{C}ech` and `Fr\'ed\'eric`) and the
+  references of MyST. Leave a blank line before a display (`$$`) if it has a label, or if one
+  of its lines begins with `\begin{pmatrix}` or another environment that MyST reads as a
+  formula of its own (`equation`, `align`, `gather`, `matrix` and the like, but not `aligned`
+  or `cases`), begins with `- ` or `+ `, or is a single `=`. Straight after a line of text MyST
+  takes such a line out of the display and shows the `$$`.
+  `python3 latex/tools/check_myst.py [PAGE ...]` finds all this in a few seconds: run it before
+  you push.
 * There are no dependency lists or permanent tags in this version.
 * Do not write numbers in the MyST files. Before `myst build`,
   `myst/tools/site_map.py` gives every statement the number of its LaTeX twin
@@ -822,10 +830,11 @@ way upstream").
 * Besides building, the workflow fails if a label has no tag or an item has two
   labels, if `latex/tags` changes, moves or drops a line of the base, or if the tag
   blocks or the registration of the areas are wrong (`latex/tools/tags.py check
-  --base`); if a MyST statement has no LaTeX twin or
+  --base`); if LaTeX stands outside formulas in a MyST page (`latex/tools/check_myst.py`, in
+  the first minutes of the build); if a MyST statement has no LaTeX twin or
   the proofs of a page are not in the LaTeX order (`myst/tools/site_map.py`);
   or if raw TeX shows anywhere on the built site, such as maths in a MyST page
-  title or a stray `\label` in a MyST file, a `\ref` shows as "??", or a formula of the
+  title, a stray `\label` or an accent written as a command, a `\ref` shows as "??", or a formula of the
   LaTeX site has a command or an environment that MathJax does not know, or a command
   inside `\text{...}`, which it shows as it is written (`latex/tools/check_site.py`; the
   names that it knows are in `latex/tools/mathjax_names.py`, and `mend_formulas` in

@@ -58,7 +58,7 @@ $f^{-1}(V)$ are disjoint open sets that contain $f^{-1}(A)$ and $f^{-1}(B)$.
 \end{proof}
 
 \begin{definition}[Hausdorff, $R_1$, and $T_{2\frac12}$ spaces]\label{def:hausdorff-space}
-\uses{def:neighbourhood, def:interior-closure, def:specialisation}
+\uses{def:neighbourhood, def:interior-closure, def:specialisation, prop:inseparable-points, prop:specialisation-criteria}
 \origin{\cite[Chapter~I, \S8, no.~1, Definition~1]{Bourbaki1989};
   \cite[Definition~13.5]{Willard1970}; \cite[pp.~889--890]{Davis1961};
   \cite[Section~5, p.~267]{Urysohn1925}; \cite[Problem~14F]{Willard1970}}
@@ -67,12 +67,22 @@ Let $X$ be a topological space.
 \item The space $X$ is a \emph{Hausdorff space}, or a \emph{$T_2$ space}, if every two
   distinct points of $X$ have disjoint neighbourhoods.
 \item The space $X$ is an \emph{$R_1$ space}, or \emph{preregular}, if every two points of
-  $X$ that are not inseparable have disjoint neighbourhoods. Equivalently,
-the closures of two points have disjoint neighbourhoods if they do not coincide.
+  $X$ that are not inseparable have disjoint neighbourhoods. Equivalently, if two points
+  of $X$ have different closures, then these closures have disjoint neighbourhoods.
 \item The space $X$ is a \emph{$T_{2\frac12}$ space}, or a \emph{Urysohn space}, if every
   two distinct points of $X$ have neighbourhoods $U$ and $V$ with
   $\overline{U}\cap\overline{V}=\emptyset$.
 \end{enumerate}
+
+The two conditions in (2) are equivalent. Two points are inseparable if and only if their
+closures coincide (Proposition~\ref{prop:inseparable-points}), and disjoint
+neighbourhoods of the closures are disjoint neighbourhoods of the points. Conversely, let
+$X$ be an $R_1$ space, and let $U$ be an open set that contains a point $x$. If
+$z\in\overline{\{x\}}$, then every neighbourhood of $z$ contains $x$
+(Proposition~\ref{prop:specialisation-criteria}), so $x$ and $z$ have no disjoint
+neighbourhoods; hence they are inseparable, and $z\in U$. So
+$\overline{\{x\}}\subseteq U$. Two points with different closures are not inseparable, so
+they have disjoint open neighbourhoods, and these are neighbourhoods of the closures.
 \end{definition}
 
 \begin{theorem}[Characterisations of Hausdorff spaces]\label{thm:hausdorff-criteria}

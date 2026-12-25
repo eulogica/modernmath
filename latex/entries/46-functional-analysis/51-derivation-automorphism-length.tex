@@ -1907,8 +1907,8 @@ operator topology.
 \end{enumerate}
 \end{lemma}
 \begin{proof}
-\source{\cite[Theorem 8.6.5]{Pedersen2018}; \cite[Lemma 8.6.12]{Pedersen2018};
-  \cite[Theorem 15.1]{Kechris1995}; \cite[Theorem 9.10]{Kechris1995}}
+\uses{thm:automatic-continuity, thm:lusin-souslin}
+\source{\cite[Theorem 8.6.5]{Pedersen2018}; \cite[Lemma 8.6.12]{Pedersen2018}}
 (1) For $k\in \mathbb{N}$ let $V_{k}$ be the set of inner derivations of $A$ of
 the form $\mathrm{ad}\left( ix\right) $ for some $x\in A_{\mathrm{sa}}$ with 
 $\left\Vert x\right\Vert \leq 2^{-(k+1)}$. Then $\left( V_{k}\right) $ is a
@@ -1954,10 +1954,10 @@ is closed in the product of $\mathrm{Ph}^{1}\mathrm{aut}\left( A\right) $
 endowed with $\tau $ and the same group endowed with $\tau _{0}$. Thus $
 \Gamma $ is a Polish group, and its two coordinate projections are
 continuous bijective homomorphisms onto the two Polish groups. By the
-Lusin--Souslin theorem, the
+Lusin--Souslin theorem (Theorem~\ref{thm:lusin-souslin}), the
 inverses of these projections are Borel. Therefore the identity map between
-the two topologies is Borel in both directions. A Borel---hence Baire measurable---group
-homomorphism between Polish groups is continuous, so $\tau =\tau _{0}$.
+the two topologies is Borel in both directions. A Borel homomorphism between Polish
+groups is continuous (Theorem~\ref{thm:automatic-continuity}), so $\tau =\tau _{0}$.
 \end{proof}
 The first phantom subgroup $\mathrm{Ph}^1\mathrm{aut}(A)$ is a separable Banach
 space and $\mathrm{Ph}^1\mathrm{out}(A)$ is a phantom Banach space.
