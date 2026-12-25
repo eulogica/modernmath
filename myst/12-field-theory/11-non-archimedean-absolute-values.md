@@ -2,8 +2,8 @@
 # Non-Archimedean absolute values
 
 A non-Archimedean absolute value on a field is an absolute value with $|x+y|\leq\max\{|x|,|y|\}$. Such absolute values are the valuations with real values, written multiplicatively. For example, the absolute values of the field
-$\mathbb{Q}$ that are not trivial are the powers of the usual absolute value and the powers of the $p$-adic absolute values, for the prime numbers $p$. This is Ostrowski's theorem. In a field that is complete for a discrete absolute value every element is the sum of a
-power series in a uniformiser, just as a real number is given by its decimal digits.
+$\mathbb{Q}$ that are not trivial are the powers $|x|^s$ of the usual absolute value with $0<s\leq1$ and all powers of the $p$-adic absolute values with positive exponents, for the prime numbers $p$. This is Ostrowski's theorem. In a field that is complete for a discrete absolute value every element of the valuation ring is the sum of a
+power series in a uniformiser, and the other elements are sums of such series with finitely many negative powers. In the same way a real number is given by its decimal digits.
 
 This page contains
 
@@ -77,6 +77,8 @@ positive and does not depend on $n$. Then $|n|=n^s$ for all $n\geq1$, and $|x|=|
 
 For a prime number $p$ we have $|p|_p<1$, whereas $|p|_\infty>1$ and $|p|_q=1$ for all prime numbers $q\neq p$. So the last statement follows from {prf:ref}`prop-absolute-value-basics`(2).
 :::
+
+That every Archimedean absolute value on $\mathbb{Q}$ defines the usual topology is also a part of {prf:ref}`thm-archimedean-complete-fields`, which describes the complete fields with an Archimedean absolute value.
 
 :::{prf:theorem} Absolute values of $k(X)$
 :label: thm-absolute-values-rational-functions
@@ -233,21 +235,25 @@ $\Gamma=\mathbb{Z}\gamma$, because $\delta-n\gamma\in\Gamma$ is in the interval 
 ({prf:ref}`prop-complete-subspaces`). So $\mathcal{O}$ is compact by {prf:ref}`thm-compact-metric-spaces`. The sets $x+\pi^n\mathcal{O}$ are then compact, and they form a basis of neighbourhoods of $x$. So $K$ is locally compact.
 :::
 
-By {prf:ref}`thm-compact-valuation-ring` the field $k((X))$ is locally compact if and only if $k$ is finite. The fields $\mathbb{Q}_p$ of $p$-adic numbers, which are the topic of [](#sec-p-adic-numbers), are locally compact.
+By {prf:ref}`thm-compact-valuation-ring` the field $k((X))$ is locally compact if and only if $k$ is finite. The fields $\mathbb{Q}_p$ of $p$-adic numbers, which are the topic of [](#sec-p-adic-numbers), are locally compact. These examples are also in {prf:ref}`thm-locally-compact-fields`, which describes the connected locally compact fields.
 
 % history
 
-Roquette reports that Kürschák introduced the axioms for absolute values in a paper of 1913
-{cite:p}`Kuerschak1913`, and that Ostrowski determined in the paper {cite:p}`Ostrowski1916`, dated
-April 1916, all absolute values of $\mathbb{Q}$ and all complete fields with an Archimedean
-absolute value (Sections 2.1 and 2.2.3 of {cite}`Roquette2002`). According to Roquette, the terms
-Archimedean and non-Archimedean for absolute values were introduced by Ostrowski in another paper,
-which was published in 1917, and in which Ostrowski also used the additive notation $-\log|x|$.
+Kürschák introduced the axioms for absolute values in a paper of 1913, with the $p$-adic absolute
+values as an example (pp. 211–212 of {cite}`Kuerschak1913`). Ostrowski determined all absolute
+values of $\mathbb{Q}$ in a paper that is dated April 1916 (Sections 3 and 4, pp. 273–277 of
+{cite}`Ostrowski1916`). He also proved there that a field with an Archimedean absolute value is
+isomorphic to a subfield of $\mathbb{C}$ with a power of the usual absolute value (p. 272 and
+Section 8, pp. 282–284 of {cite}`Ostrowski1916`). In the same paper he distinguished Archimedean
+and non-Archimedean absolute values (pp. 272–273 of {cite}`Ostrowski1916`), and for the latter he
+passed to an additive notation by means of the logarithm (p. 274 of {cite}`Ostrowski1916`).
+Roquette remarks that the minus sign is missing there (Section 2.2.3 of {cite}`Roquette2002`).
+
 The proof of Ostrowski's theorem in the text, which compares the expansions of powers of one
-integer in the base of another, is in the books of Neukirch (Chapter II, Proposition 3.7 of
-{cite}`Neukirch1999`) and Robert (Chapter 2, Section 2.4 of {cite}`Robert2000`). Roquette writes
-that the proof that is usual today is due to Artin, in a paper of 1932, and uses essentially the
-ideas of Ostrowski (Section 2.2.3 of {cite}`Roquette2002`).
+integer in the base of another, is due to Artin, who simplified the argument of Ostrowski in a
+paper of 1932 (pp. 157–158 of {cite}`Artin1932`). It is also in the books of Neukirch (Chapter II,
+Proposition 3.7 of {cite}`Neukirch1999`) and Robert (Chapter 2, Section 2.4 of
+{cite}`Robert2000`).
 
 The product formula is in the book of Neukirch (Chapter II, Proposition 2.1 of
 {cite}`Neukirch1999`). The statements on completions and expansions follow the books of Engler and

@@ -309,18 +309,24 @@ Engler and Prestel attribute the theorem on valuation rings with a given centre,
 {cite}`EnglerPrestel2005`). In the book of Atiyah and Macdonald the existence of extensions is
 reached by homomorphisms into an algebraically closed field (Theorem 5.21, p. 66 of
 {cite}`AtiyahMacdonald1969`), and {prf:ref}`thm-maximal-local-subrings` is an exercise (Exercise
-5.27 of {cite}`AtiyahMacdonald1969`).
+5.27 of {cite}`AtiyahMacdonald1969`). Krull proved in 1932 that a proper subring of a field is an
+intersection of valuation rings if and only if it is integrally closed (Satz 7, p. 169 of
+{cite}`Krull1932`), and Jacobson names the first statement of
+{prf:ref}`thm-integral-closure-valuation-rings` after him (Theorem 10.8, pp. 634–635 of
+{cite}`Jacobson1989`).
 
 The text follows the books of Matsumura (Section 10 of {cite}`Matsumura1986`) and of Engler and
 Prestel (Sections 2.2, 3.1, and 3.2 of {cite}`EnglerPrestel2005`). Engler and Prestel prove the
-statements on the valuation rings of an algebraic extension in another order: they first show that
-two such rings are not comparable, by passing to a residue field, and derive an approximation
-theorem for finitely many incomparable valuation rings, from which the bound on their number and
-the relation with the maximal ideals of the integral closure follow. Here this relation is proved
-first, by a direct computation, and the other statements are deduced from it. For finitely many
-extensions $w_1,\dots,w_r$ of a valuation $v$ to a finite extension $L/K$ there is a stronger form
-of the inequality $ef\leq[L:K]$, in which the left side is the sum of the products
-$e(w_i/v)f(w_i/v)$ (Section 3.3, pp. 71–72 of {cite}`EnglerPrestel2005`); it is not treated here.
+statements on the valuation rings of an algebraic extension in another order: they first prove an
+approximation theorem for finitely many valuation rings of a field none of which contains another
+(Lemma 3.2.6 and Theorem 3.2.7, pp. 63–64 of {cite}`EnglerPrestel2005`). Then they show that two
+of the rings in question are not comparable, by passing to a residue field, and apply the
+approximation theorem to them. The bound on their number and the relation with the maximal ideals
+of the integral closure follow. Here this relation is proved first, by a direct computation, and
+the other statements are deduced from it. For finitely many extensions $w_1,\dots,w_r$ of a
+valuation $v$ to a finite extension $L/K$ there is a stronger form of the inequality
+$ef\leq[L:K]$, in which the left side is the sum of the products $e(w_i/v)f(w_i/v)$ (Section 3.3,
+pp. 71–72 of {cite}`EnglerPrestel2005`); it is not treated here.
 
 % formalisation-note
 

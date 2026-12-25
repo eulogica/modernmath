@@ -32,6 +32,7 @@ valuation satisfies $|xy|=|x||y|$ and $|x+y|\leq\max\{|x|,|y|\}$, and $|x|\leq1$
 
 \begin{definition}[Valuations]\label{def:valuation}
 \uses{def:bi-order}
+\origin{\cite[p.~164]{Krull1932} for valuations that are not trivial}
 \source{\cite[Section~2.1, pp.~27--28, and Section~1.3, p.~23]{EnglerPrestel2005}; \cite[Section~10, p.~75]{Matsumura1986}}
 Let $K$ be a field, and let $\Gamma$ be an ordered abelian group. A \emph{valuation} of $K$ with values in $\Gamma$ is a map $v\colon K\to\Gamma\cup\{\infty\}$ such that
 \begin{enumerate}
@@ -47,6 +48,8 @@ discrete, an element of $K$ whose value is the least positive element of $\Gamma
 \end{definition}
 
 \begin{definition}[Valuation rings]\label{def:valuation-ring}
+\uses{def:localisation}
+\origin{\cite[p.~164 and Satz~1, p.~165]{Krull1932}}
 \source{\cite[Section~10, p.~71]{Matsumura1986}; \cite[Chapter~5, p.~65]{AtiyahMacdonald1969}}
 Let $K$ be a field. A \emph{valuation ring} of $K$ is a subring $A$ of $K$ such that $x\in A$ or $x^{-1}\in A$ for every $x\in K^\times$. An integral domain is a \emph{valuation ring} if it is a valuation ring of its field of
 fractions.
@@ -60,8 +63,8 @@ If $A$ is a valuation ring of $K$, then $K$ is the field of fractions of $A$, si
 Let $v$ be a valuation of a field $K$, and let $x,x_1,\dots,x_n\in K$ with $n\geq1$.
 \begin{enumerate}
 \item If $x^m=1$ for some $m\geq1$, then $v(x)=0$. In particular $v(1)=v(-1)=0$ and $v(-x)=v(x)$ for all $x\in K$. If $x\neq0$, then $v(x^{-1})=-v(x)$.
-\item We have $v(x_1+\cdots+x_n)\geq\min\{v(x_1),\dots,v(x_n)\}$. Equality holds if the minimum is attained by exactly one of the elements $x_1,\dots,x_n$.
-\item If $n\geq2$, $x_1+\cdots+x_n=0$, and not all $x_i$ are $0$, then the minimum of $v(x_1),\dots,v(x_n)$ is attained by at least two of the elements $x_1,\dots,x_n$.
+\item We have $v(x_1+\cdots+x_n)\geq\min\{v(x_1),\dots,v(x_n)\}$. Equality holds if the minimum is attained for exactly one index $i$.
+\item If $n\geq2$, $x_1+\cdots+x_n=0$, and not all $x_i$ are $0$, then the minimum of $v(x_1),\dots,v(x_n)$ is attained for at least two indices $i$.
 \end{enumerate}
 \end{proposition}
 
@@ -69,10 +72,10 @@ Let $v$ be a valuation of a field $K$, and let $x,x_1,\dots,x_n\in K$ with $n\ge
 \uses{def:valuation}
 (1) By (2) of Definition~\ref{def:valuation} the map $v\colon K^\times\to\Gamma$ is a homomorphism of groups. If $x^m=1$, then $mv(x)=0$, and $v(x)=0$, because $\gamma>0$ implies $m\gamma>0$ and $\gamma<0$ implies $m\gamma<0$. The other statements follow.
 
-(2) The inequality follows from (3) of Definition~\ref{def:valuation} by induction. Let the minimum be attained by $x_1$ only, and let $y=x_2+\cdots+x_n$, so that $v(y)>v(x_1)$; this includes the case $n=1$, with $y=0$. If $v(x_1+y)>v(x_1)$, then $v(x_1)=v((x_1+y)-y)\geq\min\{v(x_1+y),v(y)\}>v(x_1)$, a
+(2) The inequality follows from (3) of Definition~\ref{def:valuation} by induction. Let the minimum be attained only for $i=1$, and let $y=x_2+\cdots+x_n$, so that $v(y)>v(x_1)$; this includes the case $n=1$, with $y=0$. If $v(x_1+y)>v(x_1)$, then $v(x_1)=v((x_1+y)-y)\geq\min\{v(x_1+y),v(y)\}>v(x_1)$, a
 contradiction.
 
-(3) If the minimum were attained by only one element, it would be equal to $v(0)=\infty$, by (2). Then all $x_i$ would be $0$.
+(3) If the minimum were attained for only one index, it would be equal to $v(0)=\infty$, by (2). Then all $x_i$ would be $0$.
 \end{proof}
 
 \begin{lemma}[Extension to the field of fractions]\label{lem:valuations-and-fractions}
@@ -91,7 +94,7 @@ $w(a/b+c/b)=v(a+c)-v(b)\geq\min\{v(a),v(c)\}-v(b)=\min\{w(a/b),w(c/b)\}$.
 
 \begin{proposition}[The ring of a valuation]\label{prop:ring-of-a-valuation}
 \uses{def:valuation, def:valuation-ring, def:local-ring}
-\source{\cite[Proposition~2.1.2, p.~28]{EnglerPrestel2005}; \cite[Section~10, p.~75]{Matsumura1986}; \cite[Chapter~II, Proposition~3.8, p.~120]{Neukirch1999}}
+\source{\cite[Section~1.3, p.~19, and Section~2.1, p.~28]{EnglerPrestel2005}; \cite[Section~10, p.~75]{Matsumura1986}; \cite[Chapter~II, Proposition~3.8, p.~120]{Neukirch1999}}
 Let $v$ be a valuation of a field $K$.
 \begin{enumerate}
 \item $\mathcal{O}_v$ is a valuation ring of $K$, and $\mathcal{O}_v^\times=\{x\in K:v(x)=0\}$.
@@ -113,9 +116,12 @@ or $v(x^{-1})\geq0$, and both hold if and only if $v(x)=0$.
 (4) If $\mathcal{O}_v=K$, then $K^\times=\mathcal{O}_v^\times$, and $\Gamma_v=0$ by (1). The converse is clear.
 \end{proof}
 
+For the valuation of a non-Archimedean absolute value the first two parts are also in Proposition~\ref{prop:valuation-ring}.
+
 \begin{theorem}[Characterisations of valuation rings]\label{thm:valuation-ring-characterisations}
 \uses{def:valuation-ring, def:local-ring}
-\source{\cite[Section~10, p.~71, and Exercise~10.1, p.~77]{Matsumura1986} and \cite[Exercise~5.28, p.~72]{AtiyahMacdonald1969} for (1), (3), and the implication from (1) to (4)}
+\origin{\cite[Satz~1, p.~165]{Krull1932} for the equivalence of (1) and (2)}
+\source{\cite[Section~10, p.~71, and Exercise~10.1, p.~77]{Matsumura1986} and \cite[Exercise~5.28, p.~72]{AtiyahMacdonald1969} for (1), (3), and the implication from (1) to (4); \cite[Lemma~IV.7.1, p.~201]{LombardiQuitte2015} for the equivalence of (2) and (4)}
 Let $A$ be an integral domain. The following are equivalent:
 \begin{enumerate}
 \item $A$ is a valuation ring;
@@ -141,6 +147,7 @@ $1=ra'+sb'$. Since $A$ is local, $ra'$ or $sb'$ is invertible, by Proposition~\r
 
 \begin{theorem}[The valuation of a valuation ring]\label{thm:valuation-of-a-valuation-ring}
 \uses{def:valuation, def:valuation-ring}
+\origin{\cite[Satz~1, p.~165]{Krull1932}}
 \source{\cite[Proposition~2.1.2, pp.~28--29]{EnglerPrestel2005}; \cite[Section~10, p.~75]{Matsumura1986}; \cite[Exercises~5.30 and~5.31, p.~72]{AtiyahMacdonald1969}}
 Let $A$ be a valuation ring of a field $K$. The group $\Gamma_A=K^\times/A^\times$, written additively, is an ordered abelian group with
 \[
@@ -166,6 +173,7 @@ Two valuations $v$ and $w$ of a field $K$ are \emph{equivalent} if $\mathcal{O}_
 
 \begin{theorem}[Equivalence of valuations]\label{thm:equivalent-valuations}
 \uses{def:equivalent-valuations, def:valuation-ring}
+\origin{\cite[pp.~164--165]{Krull1932} for the implication from (1) to (3) and the last statement}
 \source{\cite[Proposition~2.1.3, p.~29]{EnglerPrestel2005}; \cite[Section~10, pp.~72 and~75]{Matsumura1986}}
 Let $v$ and $w$ be valuations of a field $K$. The following are equivalent:
 \begin{enumerate}
@@ -218,6 +226,7 @@ ideals of $A$ are totally ordered by Theorem~\ref{thm:valuation-ring-characteris
 
 \begin{theorem}[Convex subgroups and prime ideals]\label{thm:convex-subgroups-and-prime-ideals}
 \uses{def:valuation, def:convex-subgroup, prop:convex-quotient, thm:overrings-of-a-valuation-ring}
+\origin{\cite[Satz~3, p.~167]{Krull1932} for the bijection in (1)}
 \source{\cite[Lemma~2.3.1 and pp.~43--45]{EnglerPrestel2005}; \cite[Exercise~5.32, p.~72]{AtiyahMacdonald1969}}
 Let $v$ be a valuation of a field $K$ with ring $A$ and value group $\Gamma$. For a convex subgroup $\Delta$ of $\Gamma$ let
 \[
@@ -324,6 +333,7 @@ $u\in A^\times$, and $I\subseteq\{x\in K:v(x)\geq n\}=\pi^nA$ by Proposition~\re
 
 \begin{proposition}[Valuation rings that contain a Dedekind domain]\label{prop:valuation-rings-over-dedekind-domain}
 \uses{def:valuation-ring, def:dedekind-domain, def:localisation, def:discrete-valuation-ring}
+\source{\cite[Section~10.4, p.~635, and Proposition~10.10(1), p.~636]{Jacobson1989}}
 Let $A$ be a Dedekind domain with field of fractions $K$. The valuation rings of $K$ that contain $A$ are $K$ and the localisations $A_P$ at the nonzero prime ideals $P$ of $A$. The rings $A_P$ are discrete valuation rings, and they are pairwise different.
 \end{proposition}
 
@@ -365,7 +375,8 @@ $a_n\neq0$, then $w(a_nX^n)=-n$, and the other summands have larger values. So $
 \end{proof}
 
 \begin{example}[Valuations with given value groups]\label{ex:monomial-valuations}
-\uses{def:valuation, lem:valuations-and-fractions, thm:convex-subgroups-and-prime-ideals, thm:noetherian-valuation-rings, prop:rank-one-valuations, def:chain-conditions, thm:overrings-of-a-valuation-ring, prop:elementary-valuation-rules, prop:ring-of-a-valuation}
+\uses{def:valuation, lem:valuations-and-fractions, thm:convex-subgroups-and-prime-ideals, thm:noetherian-valuation-rings, prop:rank-one-valuations, def:chain-conditions, thm:overrings-of-a-valuation-ring, prop:elementary-valuation-rules, prop:ring-of-a-valuation, cor:valuations-of-rational-numbers-and-functions, thm:composition-of-valuations}
+\origin{\cite[p.~164]{Krull1932} for the first construction}
 \source{\cite[Exercise~5.33, pp.~72--73]{AtiyahMacdonald1969} for the first construction}
 Let $k$ be a field and $\Gamma$ an ordered abelian group. Let $R$ be the group algebra of $\Gamma$ over $k$, with the basis $X^\gamma$ for $\gamma\in\Gamma$ and the products $X^\gamma X^\delta=X^{\gamma+\delta}$. For $f=\sum_\gamma a_\gamma X^\gamma\neq0$ let $v(f)$ be the least $\gamma$ with $a_\gamma\neq0$, and let $v(0)=\infty$. If
 $v(f)=\gamma$ and $v(g)=\delta$, then the coefficient of $X^{\gamma+\delta}$ in $fg$ is the product of the coefficients of $X^\gamma$ in $f$ and of $X^\delta$ in $g$, and the coefficients of all smaller elements are $0$. So $R$ is an integral domain, and $v(fg)=v(f)+v(g)$. It is clear that $v(f+g)\geq\min\{v(f),v(g)\}$. By
@@ -383,13 +394,16 @@ element of $\Gamma$. The valuation $v_\Delta$ takes $X$ to $1$ and is trivial on
 
 \history
 
-Matsumura writes that valuation theory began with Hensel's $p$-adic numbers, that its main object was at first the valuations that generalise the absolute value of a number, and that Krull defined and studied valuation rings from a more ring-theoretic point of view \cite[Chapter~4, p.~71]{Matsumura1986}. The
-paper of Krull to which he refers is \cite{Krull1932}. Roquette ascribes the axioms for valuations with real values to K\"ursch\'ak, in a paper of 1913 \cite{Kuerschak1913}, and the general concept of a valuation of arbitrary rank to Krull \cite[Introduction and Section~2.1]{Roquette2002}. These valuations with real values are the absolute values of
-Definition~\ref{def:absolute-value}.
+Matsumura writes that valuation theory began with Hensel's $p$-adic numbers, that its main object was at first the valuations that generalise the absolute value of a number, and that Krull defined and studied valuation rings from a more ring-theoretic point of view \cite[Chapter~4, p.~71]{Matsumura1986}.
+K\"ursch\'ak gave the axioms for these valuations with real values, which are the absolute values of Definition~\ref{def:absolute-value}, in a paper of 1913 \cite[pp.~211--212]{Kuerschak1913}. Roquette ascribes the general concept of a valuation of arbitrary rank to Krull \cite[Introduction and Section~2.1]{Roquette2002}.
 
-The text follows the books of Engler and Prestel \cite[Chapter~2]{EnglerPrestel2005} and Matsumura \cite[Sections~10 and~11]{Matsumura1986}. Engler and Prestel require that a valuation maps the field onto the ordered group and $\infty$, so that the group is the value group. Matsumura defines a discrete valuation ring as a valuation ring whose value group is isomorphic to $\mathbb{Z}$, and
+In his paper of 1932 Krull defines the valuations of a field with values in any linearly ordered abelian group, without the trivial one, and calls the ring of the elements with a value that is not negative the valuation ring \cite[p.~164]{Krull1932}. The paper contains the characterisation by divisibility in Theorem~\ref{thm:valuation-ring-characterisations}
+and the construction of the valuation in Theorem~\ref{thm:valuation-of-a-valuation-ring} \cite[Satz~1, p.~165]{Krull1932}, the uniqueness of this valuation, the bijection between the prime ideals and the convex subgroups of the value group, which Krull calls isolated subgroups \cite[Satz~3, p.~167]{Krull1932}, and the construction of a field with a given value group in
+Example~\ref{ex:monomial-valuations} \cite[p.~164]{Krull1932}.
+
+The text follows the books of Engler and Prestel \cite[Chapter~2]{EnglerPrestel2005} and Matsumura \cite[Sections~10 and~11]{Matsumura1986}. Engler and Prestel require that a valuation maps the field onto the ordered group and $\infty$, so that the group is the value group. They call an ordered group discrete if it has a least positive element \cite[p.~27, footnote]{EnglerPrestel2005}, whereas the value group of a discrete valuation is isomorphic to $\mathbb{Z}$ on this page. Matsumura defines a discrete valuation ring as a valuation ring whose value group is isomorphic to $\mathbb{Z}$, and
 Theorem~\ref{thm:noetherian-valuation-rings} shows that it is the same as a discrete valuation ring in the sense of Definition~\ref{def:discrete-valuation-ring}. The exercises of Atiyah and Macdonald contain the relation between valuations, valuation rings, and convex subgroups, which they call isolated subgroups, and the construction of a valuation with a given value group
-\cite[Exercises~5.27--5.33, pp.~71--73]{AtiyahMacdonald1969}. Neukirch treats valuations with values in $\mathbb{R}$ \cite[Chapter~II, Section~3]{Neukirch1999}. That a local integral domain in which every finitely generated ideal is principal is a valuation ring is in the Stacks Project \cite[Tag~090Q]{StacksProject}.
+\cite[Exercises~5.27--5.33, pp.~72--73]{AtiyahMacdonald1969}. Neukirch treats valuations with values in $\mathbb{R}$ \cite[Chapter~II, Section~3]{Neukirch1999}. That a local integral domain in which every finitely generated ideal is principal is a valuation ring is contained in a lemma of Lombardi and Quitt\'e \cite[Lemma~IV.7.1, p.~201]{LombardiQuitte2015}, and it is also in the Stacks Project \cite[Tag~090Q]{StacksProject}. Proposition~\ref{prop:valuation-rings-over-dedekind-domain} is in the book of Jacobson \cite[Section~10.4, pp.~635--636]{Jacobson1989}.
 
 % formalisation-note
 

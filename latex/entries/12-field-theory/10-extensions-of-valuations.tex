@@ -62,7 +62,7 @@ By (4) the residue field $k_v$ is regarded as a subfield of $k_w$.
 
 \begin{lemma}[A proper ideal in a simple extension]\label{lem:maximal-ideal-in-simple-extension}
 \uses{def:local-ring}
-\source{\cite[Lemma~5.20, p.~66]{AtiyahMacdonald1969}; \cite[proof of Theorem~10.2, p.~73]{Matsumura1986}}
+\source{\cite[Lemma~5.20, pp.~65--66]{AtiyahMacdonald1969}; \cite[proof of Theorem~10.2, p.~73]{Matsumura1986}}
 Let $R$ be a local subring of a field $K$ with maximal ideal $M$, and let $x\in K^\times$. Then $MR[x]\neq R[x]$ or $MR[x^{-1}]\neq R[x^{-1}]$.
 \end{lemma}
 
@@ -111,7 +111,8 @@ $M_A\cap R=M_A\cap R_P\cap R=P$.
 
 \begin{theorem}[Integral closure and valuation rings]\label{thm:integral-closure-valuation-rings}
 \uses{def:integral-element, def:valuation-ring, thm:valuation-of-a-valuation-ring}
-\source{\cite[Theorem~10.4, p.~73, and Exercise~10.3, p.~77]{Matsumura1986}; \cite[Theorem~3.1.3, pp.~59--60]{EnglerPrestel2005}; \cite[Corollary~5.22, p.~66]{AtiyahMacdonald1969}}
+\origin{\cite[Satz~7, p.~169]{Krull1932} for subrings that are integrally closed in $K$}
+\source{\cite[Theorem~10.4, p.~73, and Exercise~10.3, p.~77]{Matsumura1986}; \cite[Theorem~3.1.3, pp.~59--60]{EnglerPrestel2005}; \cite[Corollary~5.22, p.~66]{AtiyahMacdonald1969}; \cite[Theorem~10.8, pp.~634--635]{Jacobson1989} for the first statement}
 Let $R$ be a subring of a field $K$, and let $C$ be the integral closure of $R$ in $K$. Then $C$ is the intersection of the valuation rings of $K$ that contain $R$. It is also the intersection of the valuation rings $A$ of $K$ with $R\subseteq A$ for which $M_A\cap R$ is a maximal ideal of $R$.
 \end{theorem}
 
@@ -141,7 +142,7 @@ $L$ for which $M_B\cap A$ is a maximal ideal of $A$. So (2) is a case of Theorem
 
 \begin{theorem}[Extensions to rational functions]\label{thm:gauss-extension}
 \uses{def:extension-of-a-valuation, prop:extensions-and-domination, def:algebraic-element}
-\source{\cite[Theorem~2.2.1, pp.~31--33, and Corollary~2.2.2, p.~34]{EnglerPrestel2005} for (1) and (2)}
+\source{\cite[Theorem~2.2.1, pp.~31--33, and Corollary~2.2.2, p.~34]{EnglerPrestel2005} for (1) and (2); \cite[Remark~4.1.2, p.~87]{EnglerPrestel2005} for the first statement of (3)}
 Let $v$ be a valuation of a field $K$ with ring $A$, let $\Gamma'$ be an ordered abelian group that contains $\Gamma_v$ as a subgroup with the induced order, and let $\gamma\in\Gamma'$. For a polynomial $f=\sum_{i=0}^na_iX^i\in K[X]$ let
 \[
 w_\gamma(f)=\min_{0\leq i\leq n}\bigl(v(a_i)+i\gamma\bigr).
@@ -199,7 +200,7 @@ $w(z_i)=v(c)$. The elements $x_iz_i$ that are not $0$ have values in different c
 
 \begin{theorem}[Value groups and residue fields in algebraic extensions]\label{thm:algebraic-extensions-of-valuations}
 \uses{def:extension-of-a-valuation, def:algebraic-element, def:convex-subgroup, def:algebraically-closed, prop:rank-one-valuations}
-\source{\cite[Theorem~3.2.4 and Corollary~3.2.5, pp.~62--63]{EnglerPrestel2005} for (1)--(3)}
+\source{\cite[Theorem~3.2.4 and Corollary~3.2.5, pp.~62--63]{EnglerPrestel2005} for (1)--(3); \cite[Theorem~3.2.11, pp.~66--67]{EnglerPrestel2005} for (4)}
 Let $L/K$ be an algebraic extension of fields, and let $w$ be a valuation of $L$ that extends a valuation $v$ of $K$.
 \begin{enumerate}
 \item For every $\gamma\in\Gamma_w$ there is $n\geq1$ with $n\gamma\in\Gamma_v$.
@@ -262,7 +263,7 @@ division, $a_i\in A$ for all $i$ and $a_j=1$ for some $j$. But this sum is in $1
 
 \begin{theorem}[Conjugate extensions]\label{thm:conjugate-extensions}
 \uses{def:valuation-ring, def:extension-of-a-valuation, def:normal-extension, def:galois-extension, def:purely-inseparable, def:ramification-index-residue-degree}
-\source{\cite[Corollary~3.2.10, p.~66, and Theorems~3.2.14 and~3.2.15, pp.~68--70]{EnglerPrestel2005} for (1) and (3)}
+\source{\cite[Corollary~3.2.10, p.~66, and Theorems~3.2.14 and~3.2.15, pp.~68--70]{EnglerPrestel2005} for (1) and (3); \cite[Proposition~3.2.16(1) and~(4), p.~70]{EnglerPrestel2005} for (2)}
 Let $L/K$ be a normal extension of fields, and let $A$ be a valuation ring of $K$.
 \begin{enumerate}
 \item If $B$ and $B'$ are valuation rings of $L$ with $B\cap K=B'\cap K=A$, then there is $\sigma\in\operatorname{Aut}_K(L)$ with $\sigma(B)=B'$.
@@ -308,10 +309,10 @@ $\mathcal{O}_w$ is not Noetherian, although $w$ has rank one, by Theorem~\ref{th
 \history
 
 Engler and Prestel attribute the theorem on valuation rings with a given centre, Corollary~\ref{cor:valuation-rings-with-given-centre}, to Chevalley \cite[Theorem~3.1.1]{EnglerPrestel2005}. In the book of Atiyah and Macdonald the existence of extensions is reached by homomorphisms into an algebraically closed field \cite[Theorem~5.21, p.~66]{AtiyahMacdonald1969}, and Theorem~\ref{thm:maximal-local-subrings} is an
-exercise \cite[Exercise~5.27]{AtiyahMacdonald1969}.
+exercise \cite[Exercise~5.27]{AtiyahMacdonald1969}. Krull proved in 1932 that a proper subring of a field is an intersection of valuation rings if and only if it is integrally closed \cite[Satz~7, p.~169]{Krull1932}, and Jacobson names the first statement of Theorem~\ref{thm:integral-closure-valuation-rings} after him \cite[Theorem~10.8, pp.~634--635]{Jacobson1989}.
 
-The text follows the books of Matsumura \cite[Section~10]{Matsumura1986} and of Engler and Prestel \cite[Sections~2.2, 3.1, and~3.2]{EnglerPrestel2005}. Engler and Prestel prove the statements on the valuation rings of an algebraic extension in another order: they first show that two such rings are not comparable, by passing to a residue field, and derive an
-approximation theorem for finitely many incomparable valuation rings, from which the bound on their number and the relation with the maximal ideals of the integral closure follow. Here this relation is proved first, by a direct computation, and the other statements are deduced from it. For finitely many extensions $w_1,\dots,w_r$ of a valuation $v$ to a finite extension $L/K$ there is a stronger form of the inequality $ef\leq[L:K]$,
+The text follows the books of Matsumura \cite[Section~10]{Matsumura1986} and of Engler and Prestel \cite[Sections~2.2, 3.1, and~3.2]{EnglerPrestel2005}. Engler and Prestel prove the statements on the valuation rings of an algebraic extension in another order: they first prove an
+approximation theorem for finitely many valuation rings of a field none of which contains another \cite[Lemma~3.2.6 and Theorem~3.2.7, pp.~63--64]{EnglerPrestel2005}. Then they show that two of the rings in question are not comparable, by passing to a residue field, and apply the approximation theorem to them. The bound on their number and the relation with the maximal ideals of the integral closure follow. Here this relation is proved first, by a direct computation, and the other statements are deduced from it. For finitely many extensions $w_1,\dots,w_r$ of a valuation $v$ to a finite extension $L/K$ there is a stronger form of the inequality $ef\leq[L:K]$,
 in which the left side is the sum of the products $e(w_i/v)f(w_i/v)$ \cite[Section~3.3, pp.~71--72]{EnglerPrestel2005}; it is not treated here.
 
 % formalisation-note

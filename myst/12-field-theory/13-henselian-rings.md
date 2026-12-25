@@ -1,7 +1,7 @@
 (sec-henselian-rings)=
 # Hensel's lemma and Henselian rings
 
-Hensel's lemma says that a polynomial with coefficients in a complete valuation ring has a zero near every element at which its value is small compared with the value of its derivative. A local ring with this property for simple zeros modulo the maximal ideal is called Henselian. For example, $3^2\equiv2$ modulo $7$ and the derivative
+Hensel's lemma says that, in a field that is complete for a non-Archimedean absolute value, a polynomial with coefficients in the valuation ring has a zero near every element of this ring at which its value is small compared with the square of the value of its derivative. A local ring with this property for simple zeros modulo the maximal ideal is called Henselian. For example, $3^2\equiv2$ modulo $7$ and the derivative
 $2\cdot3$ of $X^2-2$ at $3$ is invertible modulo $7$, so there is exactly one $7$-adic integer $x=3+1\cdot7+2\cdot7^2+\cdots$ with $x^2=2$ and $x\equiv3$ modulo $7$. In this way many questions on the field $\mathbb{Q}_p$ become questions on congruences modulo $p$ or modulo a small power of $p$.
 
 This page contains
@@ -142,7 +142,7 @@ If these conditions hold, then the element $b$ in (d) satisfies $v(b-a)=v(f(a))-
 :::
 
 :::{prf:proof}
-(a) implies (d): Let $d=f'(a)$. Then $d\neq0$, and $c=f(a)/d^2\in\mathcal{M}_v$. As in the proof of {prf:ref}`thm-hensel-lemma`, there is $r\in A[Y]$ with $f(a+dY)=d^2g$, where $g=c+Y+Y^2r$. Since $g(0)=c\in\mathcal{M}_v$ and $g'(0)=1$, there is exactly one $y\in\mathcal{M}_v$ with $g(y)=0$, by {prf:ref}`prop-henselian-local-rings`(1). So $b=a+dy$ is the only element as in (d). Since
+(a) implies (d): Let $d=f'(a)$. Then $d\neq0$, and $c=f(a)/d^2\in\mathcal{M}_v$. By the formula in the conventions there is $r\in A[Y]$ with $f(a+dY)=d^2g$, where $g=c+Y+Y^2r$. Since $g(0)=c\in\mathcal{M}_v$ and $g'(0)=1$, there is exactly one $y\in\mathcal{M}_v$ with $g(y)=0$, by {prf:ref}`prop-henselian-local-rings`(1). So $b=a+dy$ is the only element as in (d). Since
 $c=-y(1+yr(y))$, we have $v(y)=v(c)$ and $v(b-a)=v(d)+v(c)=v(f(a))-v(d)$.
 
 (d) implies (a): If $f(a)\in\mathcal{M}_v$ and $f'(a)\notin\mathcal{M}_v$, then $v(f(a))>0=2v(f'(a))$, and (d) gives a zero $b$ with $v(b-a)>0$.
@@ -154,7 +154,7 @@ $c=-y(1+yr(y))$, we have $v(y)=v(c)$ and $v(b-a)=v(d)+v(c)=v(f(a))-v(d)$.
 
 Let $E$ be the fixed field of $H$ in $L$. By {prf:ref}`thm-artin-fixed-field` the extension $L/E$ is a Galois extension with the group $H$. If $\sigma\in G$ and $\sigma(B)\cap E=B\cap E$, then by {prf:ref}`thm-conjugate-extensions`(1), applied to $L/E$, there is $\tau\in H$ with $\sigma(B)=\tau(B)=B$, and so $\sigma\in H$. Let $C$ be the integral closure of $A$ in $E$. By
 {prf:ref}`thm-valuation-rings-in-algebraic-extensions` there are only finitely many valuation rings $D$ of $E$ with $D\cap K=A$, and the ideals $M_D\cap C$ are different maximal ideals of $C$. By {prf:ref}`thm-chinese-remainder` there is $c\in C$ with $c-1\in M_{B\cap E}$ and $c\in M_D$ for all these $D\neq B\cap E$. For every $q\geq1$ the power $c^q$ has the same properties. So we may assume that $c$ is separable
-over $K$, by {prf:ref}`thm-purely-inseparable`. If $\sigma\in H$, then $\sigma(c)=c$. If $\sigma\in G\setminus H$, then $D=\sigma^{-1}(B)\cap E$ is different from $B\cap E$. So $c\in M_D\subseteq\sigma^{-1}(M_B)$, and $\sigma(c)\in M_B$. In particular $\sigma(c)\neq c$, because $c\notin M_B$. Since $H\neq G$, it follows that $c\notin K$.
+over $K$, by {prf:ref}`thm-separable-closure` and {prf:ref}`thm-purely-inseparable`. If $\sigma\in H$, then $\sigma(c)=c$. If $\sigma\in G\setminus H$, then $D=\sigma^{-1}(B)\cap E$ is different from $B\cap E$. So $c\in M_D\subseteq\sigma^{-1}(M_B)$, and $\sigma(c)\in M_B$. In particular $\sigma(c)\neq c$, because $c\notin M_B$. Since $H\neq G$, it follows that $c\notin K$.
 
 Let $f$ be the minimal polynomial of $c$ over $K$, and let $m\geq2$ be its degree. By {prf:ref}`prop-integral-minimal-polynomial` we have $f\in A[X]$. The polynomial $f$ is the product of the polynomials $X-c_i$ with different elements $c_1=c,c_2,\dots,c_m$ of $L$. By {prf:ref}`cor-conjugate-elements` the elements $c_2,\dots,c_m$ are of the form $\sigma(c)$ with $\sigma\in G$, and
 $\sigma\notin H$ because $c_i\neq c$. So they are in $M_B$. It follows that $\overline f=(X-1)X^{m-1}$ over the residue field of $B$, and so over $k$. By (a) the simple zero $1$ of $\overline f$ is the class of a zero of $f$ in $A$. This contradicts the irreducibility of $f$ over $K$.
@@ -170,6 +170,11 @@ Now let $f$, $g_0$, and $h_0$ be as in (c). If $f$ is constant, let $g\in A$ hav
 common irreducible factor with $g_0$, and let $h_1$ be the product of the others. Then $\overline{g_1}\,\overline{h_1}=g_0h_0$. By the statement on the polynomials $q_j$ all irreducible factors of $\overline{g_1}$ divide $g_0$, and no irreducible factor of $\overline{h_1}$ divides $g_0$. Since $g_0$ and $h_0$ are coprime, it follows that $g_0=e\overline{g_1}$ and $h_0=e^{-1}\overline{h_1}$ for some $e\in k^\times$. Let $u\in A$ have the class $e$. Then
 $u$ is invertible, and $g=ug_1$ and $h=u^{-1}h_1$ are as required, because $\deg g_1=\deg\overline{g_1}$.
 :::
+
+For a valuation $v$ of a field $K$ the sets $\{x\in K:v(x)>\gamma\}$ with $\gamma\in\Gamma_v$ form a basis of neighbourhoods of $0$ for a topology on $K$. If $v$ does not have rank one, then $K$ can be complete for this topology although $v$ is not Henselian. For example, let $K$ be the field $\mathbb{Q}((t))$ of formal Laurent series, let $p$ be a prime number, and let
+$A=\{f\in\mathbb{Q}[[t]]:f(0)\in\mathbb{Z}_{(p)}\}$. By {prf:ref}`thm-composition-of-valuations` this is a valuation ring of $K$. Let $M$ be its maximal ideal, and let $v$ be a valuation with the ring $A$. For $x\in K^\times$ the set $\{y\in K:v(y)>v(x)\}$ is $xM$, and if $x$ is the product of $t^n$ and an invertible element of $\mathbb{Q}[[t]]$, then $t^{n+1}\mathbb{Q}[[t]]\subseteq xM\subseteq t^n\mathbb{Q}[[t]]$. So $v$ defines the topology of the $t$-adic
+absolute value, and $K$ is complete for it, by {prf:ref}`ex-laurent-series-fields`. The polynomial $X^2+X+p$ has the simple zeros $0$ and $-1$
+modulo $M$. But it has no zero $b\in A$, because then $b(0)$ would be a rational zero, and the discriminant $1-4p$ is negative.
 
 :::{prf:proposition} Extensions of Henselian valuations
 :label: prop-extensions-of-henselian-fields
@@ -187,7 +192,7 @@ Let $v$ be a Henselian valuation of a field $K$, let $L/K$ be an algebraic exten
 
 (2) Let $L'$ be an algebraic closure of $L$. By {prf:ref}`thm-extension-of-valuations` there is a valuation $w'$ of $L'$ that extends $w$. The statement follows from {prf:ref}`lem-unique-extension-conjugates`(2) for $L'/K$ and $w'$.
 
-(3) If $a_0=0$, then $n=1$, and there is nothing to prove. Otherwise let $L$ be an algebraic closure of $K$, let $x\in L$ be a zero of $f$, and let $\gamma=w(x)$. By {prf:ref}`lem-unique-extension-conjugates`(2) we have $v(a_i)\geq v(a_n)+(n-i)\gamma$ for all $i$, with equality for $i=0$. If $\gamma\geq0$, then $v(a_i)\geq v(a_n)$. If $\gamma<0$, then $v(a_i)\geq v(a_n)+n\gamma=v(a_0)$.
+(3) If $a_0=0$, then $n=1$, and there is nothing to prove. Otherwise let $L$ now be an algebraic closure of $K$, with a valuation $w$ that extends $v$, let $x\in L$ be a zero of $f$, and let $\gamma=w(x)$. By {prf:ref}`lem-unique-extension-conjugates`(2) we have $v(a_i)\geq v(a_n)+(n-i)\gamma$ for all $i$, with equality for $i=0$. If $\gamma\geq0$, then $v(a_i)\geq v(a_n)$. If $\gamma<0$, then $v(a_i)\geq v(a_n)+n\gamma=v(a_0)$.
 :::
 
 :::{prf:theorem} Extension of complete absolute values
@@ -325,25 +330,36 @@ If $q\neq p$, then $q\in\mathbb{Z}_p^\times$, but $v_q(\varphi(q))=v_q(q)=1$. Th
 
 Roquette describes how the lemma became a theorem on valued fields. According to him Rychlík
 proved Hensel's lemma for complete non-Archimedean fields in a paper of 1919 and, in German, in
-one of 1923, and the form with the square of the derivative is only in the Czech version (Section
-2.3 of {cite}`Roquette2002`). For a complete field the extension of the absolute value by the
-formula $|x|=|N(x)|^{1/m}$ is already in the paper of Kürschák that appeared in 1913, and
-Ostrowski proved in a paper of 1917 that the extension to the algebraic closure is unique
-(Sections 2.1 and 2.2 of {cite}`Roquette2002`).
+one of 1923, and the form with the square of the derivative is mentioned explicitly only in the
+Czech version (Section 2.3 of {cite}`Roquette2002`). For a complete field the extension of the
+absolute value by the formula $|x|=|N(x)|^{1/m}$ is already in the paper of Kürschák that appeared
+in 1913 (Sections 2.1 and 2.2 of {cite}`Roquette2002`). Ostrowski gives it in the form
+$|x|=|a_0|^{1/n}$, with a reference to Kürschák, and proves in a paper of 1917 that there is no
+other extension (pp. 196–197 of {cite}`Ostrowski1917`). For valuations of higher rank Hensel's
+lemma can fail in the completion of a field. Engler and Prestel give an example (Remark 2.4.6, p.
+53, and p. 85 of {cite}`EnglerPrestel2005`).
 
 Fields for which Hensel's lemma holds without completeness were studied by Ostrowski in a paper of
 1934, under the name “relativ perfekt”. Azumaya introduced the notion of a Henselian ring for
-local rings in 1951 (Section 5.1 of {cite}`Roquette2002`). The definitions in the literature are
-different, but equivalent for valuation rings. Engler and Prestel define Henselian fields by the
-uniqueness of extensions (Section 4.1, p. 86 of {cite}`EnglerPrestel2005`), and Neukirch by the
-lifting of factorisations (Chapter II, Section 6 of {cite}`Neukirch1999`). The definition by
-simple zeros on this page is the one of the Stacks Project (Tag 04GF of {cite}`StacksProject`).
-Matsumura states Hensel's lemma for complete local rings (Theorem 8.3 of {cite}`Matsumura1986`).
+local rings in 1951 (Section 5.1 of {cite}`Roquette2002`; p. 125, footnote of {cite}`EGAIV4`). The
+definitions in the literature are different, but equivalent for valuation rings. Engler and
+Prestel define Henselian fields by the uniqueness of extensions (Section 4.1, p. 86 of
+{cite}`EnglerPrestel2005`), and Neukirch by the lifting of factorisations (Chapter II, Section 6
+of {cite}`Neukirch1999`). Grothendieck defines Henselian local rings by the decomposition of the
+finite algebras over them (18.5.8, p. 130 of {cite}`EGAIV4`). The definition by simple zeros on
+this page is the one of Alonso, Lombardi, and Perdry (Definition 5.1 of
+{cite}`AlonsoLombardiPerdry2008`) and of the Stacks Project (Tag 04GF of {cite}`StacksProject`),
+and Alonso, Lombardi, and Perdry also prove that then simple zeros of all polynomials can be
+lifted (Proposition 5.4 and Corollary 5.5 of {cite}`AlonsoLombardiPerdry2008`). Matsumura states
+Hensel's lemma for complete local rings (Theorem 8.3 of {cite}`Matsumura1986`), and Eisenbud for
+all rings that are complete for the powers of an ideal (Theorem 7.3, p. 183 of
+{cite}`Eisenbud1995`). The form for complete fields is also in an appendix of the article of
+Cassels on global fields (Appendix C of {cite}`Cassels1967`).
 
-Krasner's lemma is already in a paper of Ostrowski of 1917, according to Roquette (Section 2.2 of
-{cite}`Roquette2002`). The proofs of {prf:ref}`thm-squares-p-adic` and
-{prf:ref}`thm-automorphisms-of-p-adic-numbers` follow the book of Robert (Chapter 1, Section 6 of
-{cite}`Robert2000`).
+Krasner's lemma is already in the paper of Ostrowski of 1917, for complete fields (Hilfssatz, p.
+197 of {cite}`Ostrowski1917`), as Roquette remarks (Section 2.2 of {cite}`Roquette2002`). The
+proofs of {prf:ref}`thm-squares-p-adic` and {prf:ref}`thm-automorphisms-of-p-adic-numbers` follow
+the book of Robert (Chapter 1, Section 6 of {cite}`Robert2000`).
 
 % formalisation-note
 

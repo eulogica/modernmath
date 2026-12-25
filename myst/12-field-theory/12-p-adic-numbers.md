@@ -209,6 +209,8 @@ $|x-x_p|_p=p^j|a-P^jx_p|_p\leq p^{-n}<\varepsilon$. If $q\notin S$, then $|P|_q=
 (2) Let $y$ be a rational number as in (1). We choose an integer $l\geq1$ with $l\equiv1$ modulo $P$ and $P^n/l<\varepsilon$. There is an integer $c$ with $|y+cP^n/l-x_\infty|_\infty<\varepsilon$. Let $x=y+cP^n/l$. For $p\in S$ the prime number $p$ does not divide $l$, so $|cP^n/l|_p\leq p^{-n}<\varepsilon$, and $|x-x_p|_p\leq\max\{|y-x_p|_p,|cP^n/l|_p\}<\varepsilon$.
 :::
 
+The second part also follows from {prf:ref}`thm-approximation-theorem`, because $\mathbb{Q}$ is dense in its completions. The first part contains in addition a condition for the prime numbers that are not in $S$.
+
 % history
 
 Neukirch and Roquette ascribe the $p$-adic numbers to Hensel (Chapter II, Section 1, p. 99 of
@@ -225,7 +227,11 @@ defines the $p$-adic integers by their digits and $\mathbb{Q}_p$ as the field of
 $\mathbb{Z}_p$ (Chapter 1, Sections 1 and 5 of {cite}`Robert2000`). The proof of
 {prf:ref}`prop-rational-p-adic-expansions` differs from that of Robert, who follows the digits in
 the multiplication by the denominator. It is suggested by an exercise in the book of Neukirch
-(Chapter II, Section 1, Exercise 1, p. 106 of {cite}`Neukirch1999`).
+(Chapter II, Section 1, Exercise 1, p. 106 of {cite}`Neukirch1999`). The first part of
+{prf:ref}`prop-simultaneous-approximation-rational-numbers` is the strong approximation theorem
+for $\mathbb{Q}$, which Cassels proves for all global fields (Section 15 of {cite}`Cassels1967`).
+The second part is a case of an approximation theorem that Engler and Prestel ascribe to Artin and
+Whaples (Theorem 1.1.3 of {cite}`EnglerPrestel2005`).
 
 % formalisation-note
 

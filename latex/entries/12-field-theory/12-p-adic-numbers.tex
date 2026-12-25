@@ -155,7 +155,7 @@ $t_n=a_0+a_1p+\cdots+a_{n-1}p^{n-1}$ is in $p^n\mathbb{Z}_p$, so it is divisible
 
 \begin{proposition}[Solutions modulo all powers of $p$]\label{prop:solutions-modulo-powers}
 \uses{def:p-adic-numbers}
-\source{\cite[Chapter~II, Proposition~1.4, pp.~105--106]{Neukirch1999} and \cite[Chapter~1, Section~6.1, pp.~45--46]{Robert2000} for one polynomial in (1)}
+\source{\cite[Chapter~1, Section~6.1, pp.~45--46]{Robert2000} for (1); \cite[Chapter~II, Proposition~1.4, pp.~105--106]{Neukirch1999} for one polynomial in (1)}
 Let $(F_j)_{j\in J}$ be a family of polynomials in $\mathbb{Z}_p[X_1,\dots,X_m]$ with $m\geq1$.
 \begin{enumerate}
 \item There is $x\in\mathbb{Z}_p^m$ with $F_j(x)=0$ for all $j\in J$ if and only if for every $n\geq1$ there is $x\in\mathbb{Z}_p^m$ with $F_j(x)\in p^n\mathbb{Z}_p$ for all $j\in J$.
@@ -196,6 +196,7 @@ kernel $U_{n+1}$.
 
 \begin{proposition}[Simultaneous approximation]\label{prop:simultaneous-approximation-rational-numbers}
 \uses{def:p-adic-numbers}
+\source{\cite[Section~15, pp.~67--68]{Cassels1967} and \cite[Chapter~III, Section~1, Exercise~1, p.~193]{Neukirch1999} for (1); \cite[Theorem~1.1.3, p.~8]{EnglerPrestel2005} and \cite[Chapter~II, Theorem~3.4, pp.~117--118]{Neukirch1999} for (2) with rational numbers $x_p$ and $x_\infty$}
 Let $S$ be a finite set of prime numbers, let $x_p\in\mathbb{Q}_p$ for $p\in S$, and let $\varepsilon>0$.
 \begin{enumerate}
 \item There is $x\in\mathbb{Q}$ with $|x-x_p|_p<\varepsilon$ for all $p\in S$ and $|x|_q\leq1$ for all prime numbers $q\notin S$.
@@ -214,13 +215,16 @@ $|x-x_p|_p=p^j|a-P^jx_p|_p\leq p^{-n}<\varepsilon$. If $q\notin S$, then $|P|_q=
 (2) Let $y$ be a rational number as in (1). We choose an integer $l\geq1$ with $l\equiv1$ modulo $P$ and $P^n/l<\varepsilon$. There is an integer $c$ with $|y+cP^n/l-x_\infty|_\infty<\varepsilon$. Let $x=y+cP^n/l$. For $p\in S$ the prime number $p$ does not divide $l$, so $|cP^n/l|_p\leq p^{-n}<\varepsilon$, and $|x-x_p|_p\leq\max\{|y-x_p|_p,|cP^n/l|_p\}<\varepsilon$.
 \end{proof}
 
+The second part also follows from Theorem~\ref{thm:approximation-theorem}, because $\mathbb{Q}$ is dense in its completions. The first part contains in addition a condition for the prime numbers that are not in $S$.
+
 \history
 
 Neukirch and Roquette ascribe the $p$-adic numbers to Hensel \cite[Chapter~II, Section~1, p.~99]{Neukirch1999}, \cite[Introduction]{Roquette2002}. The history of Page~\ref{sec:topological-fields} says more on his work. Roquette writes that the main motive of K\"ursch\'ak's axioms for absolute values was to provide a solid foundation for the $p$-adic fields of Hensel
 \cite[abstract]{Roquette2002}.
 
 The books cited here introduce the $p$-adic numbers in different ways. Engler and Prestel define $\mathbb{Q}_p$ as the completion of $\mathbb{Q}$ \cite[Section~1.3]{EnglerPrestel2005}, as this page does. Neukirch starts with formal series of residue classes and then gives the completion and the inverse limit \cite[Chapter~II, Sections~1 and~2]{Neukirch1999}. Robert defines the $p$-adic integers by their digits and
-$\mathbb{Q}_p$ as the field of fractions of $\mathbb{Z}_p$ \cite[Chapter~1, Sections~1 and~5]{Robert2000}. The proof of Proposition~\ref{prop:rational-p-adic-expansions} differs from that of Robert, who follows the digits in the multiplication by the denominator. It is suggested by an exercise in the book of Neukirch \cite[Chapter~II, Section~1, Exercise~1, p.~106]{Neukirch1999}.
+$\mathbb{Q}_p$ as the field of fractions of $\mathbb{Z}_p$ \cite[Chapter~1, Sections~1 and~5]{Robert2000}. The proof of Proposition~\ref{prop:rational-p-adic-expansions} differs from that of Robert, who follows the digits in the multiplication by the denominator. It is suggested by an exercise in the book of Neukirch \cite[Chapter~II, Section~1, Exercise~1, p.~106]{Neukirch1999}. The first part of Proposition~\ref{prop:simultaneous-approximation-rational-numbers} is the strong approximation theorem for $\mathbb{Q}$, which Cassels proves for all global fields \cite[Section~15]{Cassels1967}.
+The second part is a case of an approximation theorem that Engler and Prestel ascribe to Artin and Whaples \cite[Theorem~1.1.3]{EnglerPrestel2005}.
 
 % formalisation-note
 
