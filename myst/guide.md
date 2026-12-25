@@ -268,7 +268,7 @@ subjects of the area.
 [Measure and integration](#sec-about-measure-and-integration) treats
 $\sigma$-algebras and measures, with products and other constructions of measurable spaces; the
 extension of a measure from a semiring of sets to the $\sigma$-algebra that the semiring
-generates, and the question when this extension is unique; and Lebesgue measure on the line. It
+generates, and the question of when this extension is unique; and Lebesgue measure on the line. It
 also treats contents, which are finitely additive, and the conditions under which they are
 countably additive; null sets and the metric space of measurable sets; images, restrictions,
 and sums of measures; and $\sigma$-finite measures and atoms.
