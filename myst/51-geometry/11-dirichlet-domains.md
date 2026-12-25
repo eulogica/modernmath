@@ -361,7 +361,7 @@ The set $D(p)$ is the convex polygon with the vertices $e^{2\pi i/3}$, $e^{\pi i
 
 % history
 
-Poincaré introduced Fuchsian groups in a note of February 1881, as the discontinuous groups of linear fractional substitutions that preserve a circle {cite}`Poincare1881a`, and he treated them at length in the memoir of 1882. A group of real linear fractional substitutions is called discontinuous there if it contains no infinitely small substitutions, and the name *Fuchsian group* is given to the discontinuous ones (Section III of {cite}`Poincare1882`). The plane is divided there into regions that the group permutes, and the group is studied through the
+Poincaré introduced Fuchsian groups in a note of February 1881, as the discontinuous groups of linear fractional substitutions that preserve a circle {cite:p}`Poincare1881a`, and he treated them at length in the memoir of 1882. A group of real linear fractional substitutions is called discontinuous there if it contains no infinitely small substitutions, and the name *Fuchsian group* is given to the discontinuous ones (Section III of {cite}`Poincare1882`). The plane is divided there into regions that the group permutes, and the group is studied through the
 polygon that bounds one of them.
 
 The domains of this page are defined by the distance from the points of an orbit. They are also called Voronoi domains (Remark 37.4.22 of {cite}`Voight2021`). The page follows the lecture notes of Katok, who proves that these regions are fundamental regions, that they are locally finite, and that the elements that take one side to another generate the group (Theorems 10.3, 11.2, and 11.8 of {cite}`Katok2010`). The sum of the
