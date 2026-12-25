@@ -546,3 +546,5 @@ stem	primary	secondary	note
 57-manifolds-and-cell-complexes/03-deck-transformations	57M10	55Q52 57S30	fundamental groups of projective spaces (55Q52); discontinuous groups of transformations (57S30)
 57-manifolds-and-cell-complexes/04-relative-cw-complexes	57Q05	54B17 57M15	adjunction spaces (54B17); relations of low-dimensional topology with graph theory (57M15)
 60-probability/01-probability-spaces-and-independence	60A10	60A05 60F20	axioms and conditional probability (60A05); zero-one laws (60F20)
+94-information-and-communication-theory/01-prefix-free-codes	94A45		prefix-free codes and uniquely decodable codes
+94-information-and-communication-theory/02-hamming-distance	94B99		Hamming distance

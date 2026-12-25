@@ -25557,6 +25557,78 @@
    "start": 460,
    "kind": "theorem"
   },
+  "InformationTheory.IsPrefixFree": {
+   "file": "Mathlib/InformationTheory/Coding/PrefixFree.lean",
+   "module": "Mathlib.InformationTheory.Coding.PrefixFree",
+   "line": 39,
+   "end": 40,
+   "start": 37,
+   "kind": "def"
+  },
+  "InformationTheory.IsPrefixFree.finsetSum_one_div_card_pow_length_le_one": {
+   "file": "Mathlib/InformationTheory/Coding/Kraft.lean",
+   "module": "Mathlib.InformationTheory.Coding.Kraft",
+   "line": 43,
+   "end": 50,
+   "start": 42,
+   "kind": "theorem"
+  },
+  "InformationTheory.IsPrefixFree.isUniquelyDecodable": {
+   "file": "Mathlib/InformationTheory/Coding/PrefixFree.lean",
+   "module": "Mathlib.InformationTheory.Coding.PrefixFree",
+   "line": 53,
+   "end": 80,
+   "start": 52,
+   "kind": "theorem"
+  },
+  "InformationTheory.IsPrefixFree.isUniquelyDecodable_of_nontrivial": {
+   "file": "Mathlib/InformationTheory/Coding/PrefixFree.lean",
+   "module": "Mathlib.InformationTheory.Coding.PrefixFree",
+   "line": 83,
+   "end": 86,
+   "start": 82,
+   "kind": "theorem"
+  },
+  "InformationTheory.IsPrefixFree.summable_one_div_card_pow_length": {
+   "file": "Mathlib/InformationTheory/Coding/Kraft.lean",
+   "module": "Mathlib.InformationTheory.Coding.Kraft",
+   "line": 64,
+   "end": 67,
+   "start": 63,
+   "kind": "theorem"
+  },
+  "InformationTheory.IsPrefixFree.tsum_one_div_card_pow_length_le_one": {
+   "file": "Mathlib/InformationTheory/Coding/Kraft.lean",
+   "module": "Mathlib.InformationTheory.Coding.Kraft",
+   "line": 71,
+   "end": 75,
+   "start": 69,
+   "kind": "theorem"
+  },
+  "InformationTheory.IsUniquelyDecodable": {
+   "file": "Mathlib/InformationTheory/Coding/UniquelyDecodable.lean",
+   "module": "Mathlib.InformationTheory.Coding.UniquelyDecodable",
+   "line": 39,
+   "end": 42,
+   "start": 38,
+   "kind": "def"
+  },
+  "InformationTheory.IsUniquelyDecodable.epsilon_notMem": {
+   "file": "Mathlib/InformationTheory/Coding/UniquelyDecodable.lean",
+   "module": "Mathlib.InformationTheory.Coding.UniquelyDecodable",
+   "line": 52,
+   "end": 55,
+   "start": 48,
+   "kind": "lemma"
+  },
+  "InformationTheory.IsUniquelyDecodable.finsetSum_one_div_card_pow_length_le_one": {
+   "file": "Mathlib/InformationTheory/Coding/KraftMcMillan.lean",
+   "module": "Mathlib.InformationTheory.Coding.KraftMcMillan",
+   "line": 146,
+   "end": 163,
+   "start": 144,
+   "kind": "theorem"
+  },
   "InitialSeg": {
    "file": "Mathlib/Order/InitialSeg.lean",
    "module": "Mathlib.Order.InitialSeg",
@@ -73280,6 +73352,14 @@
    "start": 388,
    "kind": "lemma"
   },
+  "eq_of_hammingDist_eq_zero": {
+   "file": "Mathlib/InformationTheory/Hamming.lean",
+   "module": "Mathlib.InformationTheory.Hamming",
+   "line": 86,
+   "end": 88,
+   "start": 85,
+   "kind": "theorem"
+  },
   "eq_of_tendsto_nhds": {
    "file": "Mathlib/Topology/Separation/Basic.lean",
    "module": "Mathlib.Topology.Separation.Basic",
@@ -74752,6 +74832,78 @@
    "line": 59,
    "end": 60,
    "start": 58,
+   "kind": "def"
+  },
+  "hammingDist": {
+   "file": "Mathlib/InformationTheory/Hamming.lean",
+   "module": "Mathlib.InformationTheory.Hamming",
+   "line": 42,
+   "end": 42,
+   "start": 41,
+   "kind": "def"
+  },
+  "hammingDist_comm": {
+   "file": "Mathlib/InformationTheory/Hamming.lean",
+   "module": "Mathlib.InformationTheory.Hamming",
+   "line": 56,
+   "end": 57,
+   "start": 55,
+   "kind": "theorem"
+  },
+  "hammingDist_eq_hammingNorm": {
+   "file": "Mathlib/InformationTheory/Hamming.lean",
+   "module": "Mathlib.InformationTheory.Hamming",
+   "line": 201,
+   "end": 203,
+   "start": 200,
+   "kind": "theorem"
+  },
+  "hammingDist_eq_zero": {
+   "file": "Mathlib/InformationTheory/Hamming.lean",
+   "module": "Mathlib.InformationTheory.Hamming",
+   "line": 92,
+   "end": 95,
+   "start": 90,
+   "kind": "theorem"
+  },
+  "hammingDist_nonneg": {
+   "file": "Mathlib/InformationTheory/Hamming.lean",
+   "module": "Mathlib.InformationTheory.Hamming",
+   "line": 52,
+   "end": 53,
+   "start": 51,
+   "kind": "theorem"
+  },
+  "hammingDist_self": {
+   "file": "Mathlib/InformationTheory/Hamming.lean",
+   "module": "Mathlib.InformationTheory.Hamming",
+   "line": 46,
+   "end": 48,
+   "start": 44,
+   "kind": "theorem"
+  },
+  "hammingDist_triangle": {
+   "file": "Mathlib/InformationTheory/Hamming.lean",
+   "module": "Mathlib.InformationTheory.Hamming",
+   "line": 60,
+   "end": 66,
+   "start": 59,
+   "kind": "theorem"
+  },
+  "hammingDist_zero_right": {
+   "file": "Mathlib/InformationTheory/Hamming.lean",
+   "module": "Mathlib.InformationTheory.Hamming",
+   "line": 143,
+   "end": 144,
+   "start": 141,
+   "kind": "theorem"
+  },
+  "hammingNorm": {
+   "file": "Mathlib/InformationTheory/Hamming.lean",
+   "module": "Mathlib.InformationTheory.Hamming",
+   "line": 139,
+   "end": 139,
+   "start": 138,
    "kind": "def"
   },
   "hasBasis_nhds_closure": {

@@ -9638,3 +9638,17 @@ H6FK thm:product-spectrum
 H6FL ex:product-spectrum
 H6FM prop:product-functional-calculus
 H6FN thm:product-modulo-sum
+ZI01 sec:prefix-free-codes
+ZI02 def:words
+ZI03 def:prefix-free
+ZI04 def:uniquely-decodable
+ZI05 lem:uniquely-decodable-no-empty
+ZI06 thm:prefix-free-uniquely-decodable
+ZI07 lem:words-of-given-length
+ZI08 thm:kraft
+ZI09 thm:kraft-mcmillan
+ZI0A sec:hamming-distance
+ZI0B def:hamming-distance
+ZI0C prop:hamming-metric
+ZI0D def:hamming-weight
+ZI0E prop:hamming-distance-weight

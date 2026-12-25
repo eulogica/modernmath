@@ -42542,6 +42542,123 @@
   "review": "Mathlib"
  },
  {
+  "decl": "InformationTheory.IsPrefixFree",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/Coding/PrefixFree.lean",
+  "kind": "def",
+  "line": 39,
+  "labels": [
+   "def:prefix-free"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InformationTheory.IsPrefixFree.finsetSum_one_div_card_pow_length_le_one",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/Coding/Kraft.lean",
+  "kind": "theorem",
+  "line": 43,
+  "labels": [
+   "thm:kraft"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InformationTheory.IsPrefixFree.isUniquelyDecodable",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/Coding/PrefixFree.lean",
+  "kind": "theorem",
+  "line": 53,
+  "labels": [
+   "thm:prefix-free-uniquely-decodable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InformationTheory.IsPrefixFree.isUniquelyDecodable_of_nontrivial",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/Coding/PrefixFree.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "thm:prefix-free-uniquely-decodable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InformationTheory.IsPrefixFree.summable_one_div_card_pow_length",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/Coding/Kraft.lean",
+  "kind": "theorem",
+  "line": 64,
+  "labels": [
+   "thm:kraft"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InformationTheory.IsPrefixFree.tsum_one_div_card_pow_length_le_one",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/Coding/Kraft.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "thm:kraft"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InformationTheory.IsUniquelyDecodable",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/Coding/UniquelyDecodable.lean",
+  "kind": "def",
+  "line": 39,
+  "labels": [
+   "def:uniquely-decodable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InformationTheory.IsUniquelyDecodable.epsilon_notMem",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/Coding/UniquelyDecodable.lean",
+  "kind": "lemma",
+  "line": 52,
+  "labels": [
+   "lem:uniquely-decodable-no-empty"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InformationTheory.IsUniquelyDecodable.finsetSum_one_div_card_pow_length_le_one",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/Coding/KraftMcMillan.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "thm:kraft-mcmillan"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "InitialSeg",
   "source": "mathlib",
   "file": "Mathlib/Order/InitialSeg.lean",
@@ -119719,6 +119836,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "eq_of_hammingDist_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/Hamming.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "prop:hamming-metric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "eq_of_tendsto_nhds",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/Basic.lean",
@@ -122032,6 +122162,123 @@
   "line": 59,
   "labels": [
    "def:distinct-representatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "hammingDist",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/Hamming.lean",
+  "kind": "def",
+  "line": 42,
+  "labels": [
+   "def:hamming-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "hammingDist_comm",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/Hamming.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "prop:hamming-metric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "hammingDist_eq_hammingNorm",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/Hamming.lean",
+  "kind": "theorem",
+  "line": 201,
+  "labels": [
+   "prop:hamming-distance-weight"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "hammingDist_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/Hamming.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "prop:hamming-metric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "hammingDist_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/Hamming.lean",
+  "kind": "theorem",
+  "line": 52,
+  "labels": [
+   "prop:hamming-metric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "hammingDist_self",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/Hamming.lean",
+  "kind": "theorem",
+  "line": 46,
+  "labels": [
+   "prop:hamming-metric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "hammingDist_triangle",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/Hamming.lean",
+  "kind": "theorem",
+  "line": 60,
+  "labels": [
+   "prop:hamming-metric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "hammingDist_zero_right",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/Hamming.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "def:hamming-weight"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "hammingNorm",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/Hamming.lean",
+  "kind": "def",
+  "line": 139,
+  "labels": [
+   "def:hamming-weight"
   ],
   "sha256": null,
   "group": 2,
