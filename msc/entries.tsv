@@ -12,6 +12,7 @@ stem	primary	secondary	note
 03-mathematical-logic/40-types	03C07	54H30	
 03-mathematical-logic/41-categoricity-dense-linear-orders	03C35	03C64 06A05	
 03-mathematical-logic/42-fraisse-limits	03C15	03C50	
+03-mathematical-logic/67-projective-fraisse-limits	03C15	54F15 03C98	projective Fraïssé limits (03C15); the pseudo-arc as a quotient of a limit (54F15); applications of model theory (03C98)
 03-mathematical-logic/43-model-theory-algebraically-closed-fields	03C60	12L12 14A99	
 03-mathematical-logic/44-automata-regular-languages	03D05	68Q45	
 03-mathematical-logic/45-primitive-recursive-functions	03D20		
@@ -464,6 +465,10 @@ stem	primary	secondary	note
 54-general-topology/97-alexandrov-discrete-spaces	54F05	54D10 06A06	topologies determined by a preorder (54F05, 06A06); separation properties and specialisation (54D10)
 54-general-topology/42-zero-dimensional-spaces	54F45	54D30 54D15	zero-dimensional spaces (54F45); compact zero-dimensional spaces (54D30); completely regular spaces (54D15)
 54-general-topology/100-small-inductive-dimension	54F45	54F50 54D05	the small inductive dimension (54F45); spaces of dimension at most one, such as the line and the circle (54F50); connected spaces have positive dimension (54D05)
+54-general-topology/102-indecomposable-continua	54F15	54F16 54D05	continua and indecomposable continua (54F15); the space of subcontinua (54F16); components of closed subsets of continua (54D05)
+54-general-topology/103-chainable-continua	54F15	54B35 54H25	chainable continua (54F15); limits of inverse sequences (54B35); the fixed-point property (54H25)
+54-general-topology/104-hereditarily-indecomposable-continua	54F15	54B35 54C10	hereditarily indecomposable continua (54F15); inverse limits of intervals (54B35); maps onto chainable continua (54C10)
+54-general-topology/105-pseudo-arc	54F15	54F65 54F16 54E52	the pseudo-arc (54F15); its characterisations (54F65); most continua are pseudo-arcs (54F16, 54E52)
 54-general-topology/43-extremally-disconnected-spaces	54G05	54D30 54D35	extremally disconnected spaces (54G05); projective compact Hausdorff spaces (54D30); compactifications of discrete spaces (54D35)
 54-general-topology/44-connected-spaces	54D05	54D10 54D35	connected spaces (54D05); connected spaces with separation axioms (54D10); connected compactifications (54D35)
 54-general-topology/45-connected-components	54D05	54B15 54D30	connected components and quasi-components (54D05); the space of components (54B15); components of compact Hausdorff spaces (54D30)

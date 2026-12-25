@@ -20,7 +20,7 @@ had a tag keep it.
   calculus, and the decidability of theories.
 * [03Cxx Model theory](https://modernmath.com/msc/03Cxx/): first-order structures and
   formulas, ultraproducts and the compactness theorem, elementary substructures,
-  definable sets, types, categorical theories, Fraïssé limits, and algebraically closed
+  definable sets, types, categorical theories, Fraïssé limits, projective Fraïssé limits, and algebraically closed
   fields.
 * [03Dxx Computability and recursion theory](https://modernmath.com/msc/03Dxx/):
   automata and formal languages, primitive recursive and partial recursive functions,
