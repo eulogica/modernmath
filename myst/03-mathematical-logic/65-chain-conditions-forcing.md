@@ -11,8 +11,10 @@ large sets of conditions contain large sets of pairwise compatible conditions, o
 notion is a countable union of sets of compatible conditions. {prf:ref}`thm-chain-condition-hierarchy`
 puts them in order:
 $$
-\text{countable}\;\Rightarrow\;\sigma\text{-centred}\;\Rightarrow\;\sigma\text{-linked}\;\Rightarrow\;
-\text{Knaster property}\;\Rightarrow\;\text{countable chain condition}.
+\begin{aligned}
+\text{countable}&\;\Rightarrow\;\sigma\text{-centred}\;\Rightarrow\;\sigma\text{-linked}\\
+&\;\Rightarrow\;\text{Knaster property}\;\Rightarrow\;\text{countable chain condition}.
+\end{aligned}
 $$
 The main example is {prf:ref}`thm-partial-functions-knaster`: by the $\Delta$-system lemma, the
 finite partial functions with values in a countable set have the Knaster property.
@@ -184,6 +186,8 @@ the conditions $\{(i,j)\}$, for $j\in J$, form an uncountable antichain, by
 :::{prf:example} Two implications that cannot be reversed
 :label: ex-chain-conditions-strict
 
+The converses of parts (1) and (3) of {prf:ref}`thm-chain-condition-hierarchy` fail.
+
 1. In a linearly ordered set every finite nonempty subset has a least element, so the whole set is
    centred. Hence an uncountable linearly ordered set is a $\sigma$-centred forcing notion that is not
    countable.
@@ -274,8 +278,8 @@ forcing notion (Lemma III.3.50 of {cite}`Kunen2011`).
 
 % formalisation-note
 
-The general results on this page are formalised in Tau Ceti, in
-`TauCeti/SetTheory/Forcing/ChainCondition.lean` (by the Tau Ceti contributors), for the conditions
+The general results on this page are formalised in Tau Ceti by the Tau Ceti contributors, in the file
+`ChainCondition.lean` of the folder `TauCeti/SetTheory/Forcing`, for the conditions
 in an arbitrary preordered set. The statements on finite partial functions are not formalised there, but
 the combinatorial part of the proof of {prf:ref}`thm-partial-functions-knaster` is, as
 {prf:ref}`thm-delta-system-agreement`.

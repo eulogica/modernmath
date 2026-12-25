@@ -186,6 +186,7 @@ Proposition~\ref{prop:delta-system-basic}(4) applies to the subfamily $(A_i)_{i\
 \uses{def:delta-system, thm:delta-system-lemma, thm:delta-system-fixed-size, def:regular-cardinal,
   def:cofinality}
 \source{\cite[p.~167 and Exercise~III.2.7]{Kunen2011}}
+The hypotheses on $\kappa$ in the $\Delta$-system lemma cannot be dropped.
 \begin{enumerate}
 \item Let $A_n=\{0,\dots,n-1\}$ for $n\in\mathbb{N}$. If $l<m<n$, then $A_l\cap A_m=A_l$ and
   $A_m\cap A_n=A_m\neq A_l$. So no three of these sets form a $\Delta$-system, and
@@ -229,8 +230,8 @@ of C$^*$-algebras \cite[Propositions~6.6.2 and~6.6.3]{Farah2026}.
 
 % formalisation-note
 
-The results on this page are formalised in Tau Ceti, in
-\texttt{TauCeti/SetTheory/Cardinal/DeltaSystem.lean} (by the Tau Ceti contributors), for families
+The results on this page are formalised in Tau Ceti by the Tau Ceti contributors, in the file
+\texttt{DeltaSystem.lean} of the folder \texttt{TauCeti/SetTheory/Cardinal}, for families
 indexed by a subset of a type. The proofs are those given here, except that a maximal pairwise
 disjoint subfamily replaces the transfinite recursion in the proof of
 Lemma~\ref{lem:disjoint-subfamily}. The examples that show that the hypotheses are needed are not

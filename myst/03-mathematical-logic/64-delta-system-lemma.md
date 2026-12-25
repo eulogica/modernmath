@@ -178,6 +178,8 @@ cardinality $\kappa$. The functions $f_i$, $i\in B$, agree on $R$, so
 :::{prf:example} The hypotheses of the $\Delta$-system lemma
 :label: ex-delta-system-hypotheses
 
+The hypotheses on $\kappa$ in the $\Delta$-system lemma cannot be dropped.
+
 1. Let $A_n=\{0,\dots,n-1\}$ for $n\in\mathbb{N}$. If $l<m<n$, then $A_l\cap A_m=A_l$ and
    $A_m\cap A_n=A_m\neq A_l$. So no three of these sets form a $\Delta$-system, and
    {prf:ref}`thm-delta-system-lemma` does not hold for $\kappa=\aleph_0$.
@@ -220,8 +222,8 @@ and 6.6.3 of {cite}`Farah2026`).
 
 % formalisation-note
 
-The results on this page are formalised in Tau Ceti, in
-`TauCeti/SetTheory/Cardinal/DeltaSystem.lean` (by the Tau Ceti contributors), for families
+The results on this page are formalised in Tau Ceti by the Tau Ceti contributors, in the file
+`DeltaSystem.lean` of the folder `TauCeti/SetTheory/Cardinal`, for families
 indexed by a subset of a type. The proofs are those given here, except that a maximal pairwise
 disjoint subfamily replaces the transfinite recursion in the proof of
 {prf:ref}`lem-disjoint-subfamily`. The examples that show that the hypotheses are needed are not

@@ -46,6 +46,8 @@ conditions is a condition $r$ with $r\leq p$ for every $p\in A$. Two conditions 
 :::{prf:example} Orders, open sets, and Boolean algebras
 :label: ex-forcing-notions
 
+Orders, topological spaces, and Boolean algebras give forcing notions.
+
 1. In a nonempty linearly ordered set any two conditions are compatible, since the smaller of
    the two is a common strengthening.
 1. Let $X$ be a nonempty topological space. The nonempty open subsets of $X$, ordered by
@@ -332,13 +334,13 @@ embeddings as is done here (Definitions II.2.1 and II.2.2, Chapter II, Section 2
 
 % formalisation-note
 
-Preorders, lower sets, and cofinal sets, which are the dense sets of the opposite order, are defined
-in Mathlib. Its filters on preordered sets are in `Mathlib/Order/PFilter.lean` (by Mathieu
-Guay-Paquet), and the Rasiowa–Sikorski lemma is in `Mathlib/Order/Ideal.lean` (by David
-Wärn), for the opposite order: the larger conditions are the stronger ones, and the lemma gives an
-ideal. The description of filters used here is in `TauCeti/Order/PFilter.lean` (by the Tau
-Ceti contributors). Tau Ceti has no name for forcing notions or dense embeddings; its files on forcing
+Preorders, lower sets, and cofinal sets, which are the dense sets of the opposite order, are
+defined in Mathlib. Its filters on preordered sets are in `Mathlib/Order/PFilter.lean` (by Mathieu
+Guay-Paquet), and the Rasiowa–Sikorski lemma is in `Mathlib/Order/Ideal.lean` (by David Wärn), for
+the opposite order: the larger conditions are the stronger ones, and the lemma gives an ideal. The
+description of filters used here is in `TauCeti/Order/PFilter.lean` (by the Tau Ceti
+contributors). Tau Ceti has no name for forcing notions or dense embeddings; its files on forcing
 state the properties of the preorder or the map that they need, and part (2) of
-{prf:ref}`prop-forcing-dense-embeddings` follows from a lemma in
-`TauCeti/SetTheory/Forcing/ChainCondition.lean`. The finite partial functions, and
+{prf:ref}`prop-forcing-dense-embeddings` follows from a lemma in the file `ChainCondition.lean` of
+the folder `TauCeti/SetTheory/Forcing`. The finite partial functions, and
 {prf:ref}`prop-no-filter-all-dense`, are not formalised in these libraries.

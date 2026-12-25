@@ -127,6 +127,7 @@ case $\kappa=\aleph_1$, by Proposition~\ref{prop:closed-distributive-basic}(2).
 \begin{example}[Forcing notions that are not countably distributive]\label{ex:not-distributive}
 \uses{def:closed-distributive-forcing, def:finite-partial-functions, prop:dense-partial-functions,
   def:forcing-chain-conditions, thm:closed-distributive}
+The following forcing notions are not countably distributive.
 \begin{enumerate}
 \item Let $P$ be the set $\mathbb{N}$ with the order in which $m$ is stronger than $n$ if $m\geq n$. The
   sets $D_n=\{m\in\mathbb{N}:m\geq n\}$ are dense lower sets in $P$, and
@@ -193,6 +194,7 @@ Theorem~\ref{thm:distributive-dense-embeddings}(3).
 \begin{example}[Dependence on the presentation]\label{ex:closed-presentation}
 \uses{def:closed-distributive-forcing, def:forcing-dense-embedding, cor:closed-dense-subset,
   thm:distributive-dense-embeddings, ex:not-distributive}
+The following examples show how the two properties depend on the presentation.
 \begin{enumerate}
 \item A forcing notion with a closed dense subset need not be closed. Let $P$ consist of distinct
   conditions $d_n$ and $x_n$, for $n\in\mathbb{N}$, where the strengthenings of $x_n$ are the conditions
@@ -229,8 +231,8 @@ distributivity passes between a complete Boolean algebra and its dense subsets \
 
 % formalisation-note
 
-The general results on this page are formalised in Tau Ceti, in
-\texttt{TauCeti/SetTheory/Forcing/Distributive.lean} (by the Tau Ceti contributors), for the conditions in
+The general results on this page are formalised in Tau Ceti by the Tau Ceti contributors, in the file
+\texttt{Distributive.lean} of the folder \texttt{TauCeti/SetTheory/Forcing}, for the conditions in
 an arbitrary preordered set; the decreasing families are there indexed by nonempty well-ordered types. The
 file also contains the first part of Example~\ref{ex:not-distributive}, and relates distributivity to
 distributive laws in complete Boolean algebras. Examples~\ref{ex:small-partial-functions-closed}

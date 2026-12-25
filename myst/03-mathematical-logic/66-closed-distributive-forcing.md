@@ -125,6 +125,8 @@ case $\kappa=\aleph_1$, by {prf:ref}`prop-closed-distributive-basic`(2).
 :::{prf:example} Forcing notions that are not countably distributive
 :label: ex-not-distributive
 
+The following forcing notions are not countably distributive.
+
 1. Let $P$ be the set $\mathbb{N}$ with the order in which $m$ is stronger than $n$ if $m\geq n$. The
    sets $D_n=\{m\in\mathbb{N}:m\geq n\}$ are dense lower sets in $P$, and
    $\bigcap_{n\in\mathbb{N}}D_n=\emptyset$. So $P$ is not countably distributive. Any two conditions are
@@ -191,6 +193,8 @@ The dense subset is $<\kappa$-distributive by {prf:ref}`thm-closed-distributive`
 :::{prf:example} Dependence on the presentation
 :label: ex-closed-presentation
 
+The following examples show how the two properties depend on the presentation.
+
 1. A forcing notion with a closed dense subset need not be closed. Let $P$ consist of distinct
    conditions $d_n$ and $x_n$, for $n\in\mathbb{N}$, where the strengthenings of $x_n$ are the conditions
    $x_m$ and $d_m$ with $m\geq n$, and $d_n$ has no strengthening other than itself. The set
@@ -227,9 +231,9 @@ its dense subsets (p. 228 of {cite}`Jech2003`).
 
 % formalisation-note
 
-The general results on this page are formalised in Tau Ceti, in
-`TauCeti/SetTheory/Forcing/Distributive.lean` (by the Tau Ceti contributors), for the conditions
-in an arbitrary preordered set; the decreasing families are there indexed by nonempty well-ordered
+The general results on this page are formalised in Tau Ceti by the Tau Ceti contributors, in the
+file `Distributive.lean` of the folder `TauCeti/SetTheory/Forcing`, for the conditions in an
+arbitrary preordered set; the decreasing families are there indexed by nonempty well-ordered
 types. The file also contains the first part of {prf:ref}`ex-not-distributive`, and relates
 distributivity to distributive laws in complete Boolean algebras.
 {prf:ref}`ex-small-partial-functions-closed` and {prf:ref}`ex-closed-presentation` are not

@@ -44,6 +44,7 @@ conditions is a condition $r$ with $r\leq p$ for every $p\in A$. Two conditions 
 \begin{example}[Orders, open sets, and Boolean algebras]\label{ex:forcing-notions}
 \uses{def:forcing-notion, def:topological-space, def:lattice}
 \source{\cite[Chapter~II, Section~2, Examples~1, 3, and~4]{Kunen1980}}
+Orders, topological spaces, and Boolean algebras give forcing notions.
 \begin{enumerate}
 \item In a nonempty linearly ordered set any two conditions are compatible, since the smaller of
   the two is a common strengthening.
@@ -353,5 +354,5 @@ ideal. The description of filters used here is in \texttt{TauCeti/Order/PFilter.
 Ceti contributors). Tau Ceti has no name for forcing notions or dense embeddings; its files on forcing
 state the properties of the preorder or the map that they need, and part (2) of
 Proposition~\ref{prop:forcing-dense-embeddings} follows from a lemma in
-\texttt{TauCeti/SetTheory/Forcing/ChainCondition.lean}. The finite partial functions, and
+the file \texttt{ChainCondition.lean} of the folder \texttt{TauCeti/SetTheory/Forcing}. The finite partial functions, and
 Proposition~\ref{prop:no-filter-all-dense}, are not formalised in these libraries.
