@@ -266,9 +266,16 @@ convergence, and showed that the functions with values in $[-k,k]$ form a subspa
 homeomorphic to a product of closed intervals, and so is a compact Hausdorff space (pp. 762–763 of
 {cite}`Tychonoff1935`). According to Willard, the uniformities of pointwise and of uniform
 convergence were first defined explicitly by Tukey (notes to Section 42, p. 320 of
-{cite}`Willard1970`; {cite}`Tukey1940`). Engelking refers to Bourbaki's book of 1949 for the
+{cite}`Willard1970`). Tukey's book of 1940 defines both by means of coverings, for the functions
+from a set to a Hausdorff uniform space: the first is the uniformity of a product of equal factors,
+and the second is shown to be complete if the space of values is complete (Chapter VII, §3, pp.
+73–74 of {cite}`Tukey1940`). Engelking refers to Bourbaki's book of 1949 for the
 uniformity of uniform convergence, and to a paper of Arens of 1946 for the uniformity of compact
-convergence (notes to Section 8.2 of {cite}`Engelking1989`; {cite}`Arens1946Topology`).
+convergence (notes to Section 8.2 of {cite}`Engelking1989`). Arens defined it for the maps from a
+Hausdorff space to a Hausdorff uniform space (Section 12, p. 489 of {cite}`Arens1946Topology`). The
+paper also shows that the space of all these maps is complete if the space of values is complete,
+and that the same holds for the continuous maps on a space that is locally compact or first
+countable (Lemma 1, Theorem 10, and note 16, pp. 489–490 of {cite}`Arens1946Topology`).
 
 The section follows Bourbaki, who treats all these uniformities together as uniformities of
 $\mathfrak{S}$-convergence (Chapter X, §1 of {cite}`Bourbaki1989b`). Kelley has the same

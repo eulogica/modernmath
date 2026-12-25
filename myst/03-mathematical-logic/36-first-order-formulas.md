@@ -35,6 +35,9 @@ abbreviations. An assignment gives values to the variables in a set that contain
 least the free variables of the formula considered, so that no element of the structure
 is needed to speak of the truth of a formula without free variables.
 
+(sec-terms-formulas)=
+## Terms and formulas
+
 :::{prf:definition} Term
 :label: def-first-order-term
 
@@ -146,6 +149,9 @@ and then substituting $t_i$ for $x_i$ for $1\leq i\leq n$.
 
 Elsewhere other connectives and the quantifier $\exists$ are often taken as basic.
 :::
+
+(sec-satisfaction)=
+## Satisfaction
 
 :::{prf:definition} Satisfaction
 :label: def-satisfaction
@@ -347,6 +353,9 @@ $M\models\varphi'[t_1^M[a],\dots,t_n^M[a]]$, and by part (1) this is equivalent 
 $M\models\varphi[t_1^M[a],\dots,t_n^M[a]]$.
 :::
 
+(sec-formulas-homomorphisms)=
+## Formulas and homomorphisms
+
 :::{prf:lemma} Homomorphisms and atomic formulas
 :label: lem-homomorphisms-atomic-formulas
 
@@ -450,6 +459,9 @@ hypothesis. Hence $M\models(\forall x\,\varphi)[a]$.
 The last statement is (2) for the inclusion map.
 :::
 
+(sec-theories-models)=
+## Theories and models
+
 :::{prf:definition} Theory, model
 :label: def-first-order-theory
 
@@ -533,6 +545,9 @@ adjacency. This theory has a nonempty model, the graph with one vertex, and by
 {prf:ref}`prop-universal-theories` every substructure of a graph, that is, every
 induced subgraph, is a graph.
 :::
+
+(sec-semantic-consequence)=
+## Consequence, satisfiable and complete theories
 
 :::{prf:definition} Consequence, equivalence modulo a theory
 :label: def-semantic-consequence
@@ -631,6 +646,9 @@ nonempty model, only one of the two holds, by
 theory $\mathrm{Th}(M)$ is complete: $M$ is a model of it, and for every sentence
 $\varphi$ one of $\varphi$ and $\neg\varphi$ belongs to it.
 :::
+
+(sec-formulas-normal-forms)=
+## Normal forms, language maps, and cardinality
 
 :::{prf:theorem} Prenex normal form
 :label: thm-prenex-normal-form
@@ -867,8 +885,10 @@ considered here. Hilbert treated first-order logic as a system of its own in lec
 The idea that a set of sentences singles out a class of structures comes from the foundations of
 geometry at the end of the nineteenth century, as in Hilbert's book of 1899
 {cite:p}`Hilbert1899`. How the truth of a sentence is defined was made explicit by Tarski in a
-long paper on the concept of truth, written in 1930 and 1931 {cite:p}`Tarski1935`. There the
-satisfaction of a formula by an assignment is defined by recursion on the formula, as in
+long paper on the concept of truth. Its results date for the most part from 1929, and it was
+presented to the Warsaw Society of Sciences in 1931 (footnote 2, p. 267 of {cite}`Tarski1935`).
+There the satisfaction of a formula by an assignment is defined by recursion on the formula
+(Definition 22, p. 311 of {cite}`Tarski1935`), as in
 {prf:ref}`def-satisfaction`, but not yet for arbitrary structures of a given language. The
 definition for structures was in use for some years before Tarski and Vaught printed it in full
 in 1957 (Definitions 1.1 and 1.3 of {cite}`TarskiVaught1957`); see p. 82 of {cite}`Hodges1993`.

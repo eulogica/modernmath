@@ -16,6 +16,9 @@ turns every space into a $T_0$ space with the same open sets, its separation quo
 For a point $x$ of a topological space, $\mathcal{N}(x)$ is its neighbourhood filter
 ({prf:ref}`def-neighbourhood`), and a point is *isolated* if $\{x\}$ is open.
 
+(sec-specialisation)=
+## Specialisation and inseparable points
+
 :::{prf:definition} Specialisation, inseparable points
 :label: def-specialisation
 
@@ -243,6 +246,9 @@ $x\in\ker(\{y\})=\prod_{i\in I}\ker(\{y_i\})$, that is, if and only if
 $x_i\rightsquigarrow y_i$ for every $i$.
 :::
 
+(sec-t0-t1-characterisations)=
+## Characterisations and permanence
+
 :::{prf:definition} $T_0$, $R_0$, and $T_1$ spaces
 :label: def-t0-t1-spaces
 
@@ -427,6 +433,9 @@ the descriptions of the three classes by these relations
 $T_0$ space. Then $y\in U$, and $x$ and $y$ are inseparable in $U$ by
 {prf:ref}`prop-specialisation-maps`, so $x=y$.
 :::
+
+(sec-separation-quotient)=
+## The separation quotient
 
 :::{prf:definition} Separation quotient
 :label: def-separation-quotient

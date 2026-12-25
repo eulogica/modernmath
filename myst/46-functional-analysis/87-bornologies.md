@@ -8,6 +8,9 @@ The complements of the bounded sets form a filter, which describes what it means
 
 Topological vector spaces are over a field $\mathbb{F}$ that is $\mathbb{R}$ or $\mathbb{C}$, as on [](#sec-bounded-sets). For a family $(X_i)_{i\in I}$ of sets, $\mathrm{pr}_i$ is the projection of $\prod_{i\in I}X_i$ to $X_i$.
 
+(sec-bornology-bases)=
+## Bases and the cobounded filter
+
 :::{prf:definition} Bornology
 :label: def-bornology
 
@@ -70,6 +73,9 @@ uniqueness. Conversely, if $\mathcal{B}_0$ has the three properties, then the se
 1. The bounded subsets of a topological vector space $E$ over $\mathbb{F}$ in the sense of {prf:ref}`def-von-neumann-bounded` form a bornology by {prf:ref}`prop-tvs-bounded-sets`(1), the *von Neumann bornology* of $E$. If $E$ is a normed space, it is the metric bornology ({prf:ref}`prop-bounded-seminorms`).
 
 :::
+
+(sec-bornologous-maps)=
+## Bornologous maps, subspaces, and products
 
 :::{prf:definition} Bornologous map
 :label: def-bornologous-map
@@ -148,6 +154,9 @@ Let $X$ be a bornological set and $Y\subseteq X$. The *induced bornology* on $Y$
 
 (4) Let $d_i$ be the pseudometric of $X_i$ and $d(x,y)=\max_{i\in I}d_i(x_i,y_i)$. For a set $A\subseteq X$ and $C\in\mathbb{R}$ we have $d(x,y)\le C$ for all $x,y\in A$ if and only if $d_i(s,t)\le C$ for all $i\in I$ and $s,t\in\mathrm{pr}_i(A)$. As $I$ is finite, $A$ is bounded for $d$ if and only if every $\mathrm{pr}_i(A)$ is bounded.
 :::
+
+(sec-metrizable-bornologies)=
+## Metrizable bornologies
 
 :::{prf:proposition} Characteristic functions of a bornology
 :label: prop-bornology-characteristic-function
@@ -236,6 +245,9 @@ $\overline{B}\subseteq K_n\subseteq\operatorname{int}(K_{n+1})$. Now (2) follows
 
 :::
 
+(sec-bornological-groups)=
+## Order bornologies and bornological groups
+
 :::{prf:definition} Order bornology
 :label: def-order-bornology
 
@@ -319,6 +331,20 @@ the topology is isomorphic to a subset of a Hilbert space with its bounded sets 
 13.2, and 13.3 of {cite}`Hu1949`). Vroegrijk states the characterisation for metrizable spaces in
 the form of {prf:ref}`thm-metrizable-bornologies`, and attributes it to Hu (Section 1 of
 {cite}`Vroegrijk2009`).
+
+Vaughan proved in 1937 that a Hausdorff space is homeomorphic to a metric space in which every
+closed bounded set is compact if and only if it is locally compact and has a countable base, and
+called such metric spaces totally complete (Theorem 2, p. 532 of {cite}`Vaughan1937`). For
+metrizable spaces this is the equivalence of (1) and (3) in
+{prf:ref}`cor-compatible-proper-metric`, because a locally compact metrizable space has a countable
+base if and only if it is $\sigma$-compact. Williamson and Janos, who attribute the theorem to
+Vaughan, call a metric for which every closed bounded set is compact a Heine–Borel metric. They
+proved in 1987 that every $\sigma$-compact, locally compact, metrizable space has a compatible
+metric of this kind, and remarked that the converse is obvious (p. 567 and Theorem 1, p. 568 of
+{cite}`WilliamsonJanos1987`). If the given metric is complete, the new one can be chosen to
+coincide with it near every point (Theorem 2, p. 568 of {cite}`WilliamsonJanos1987`). Condition (2)
+of {prf:ref}`cor-compatible-proper-metric`, on the compact bornology, is in neither of the two
+papers; the corollary is derived here from {prf:ref}`thm-metrizable-bornologies`.
 
 In functional analysis the bounded sets of a topological vector space were defined by von Neumann
 in 1935, and convergence with respect to bounded sets has been studied systematically by Mackey

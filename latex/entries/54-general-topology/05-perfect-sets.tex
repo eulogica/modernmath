@@ -44,6 +44,8 @@ are open. With $2=\{0,1\}$, $2^{\mathbb{N}}$ is the Cantor space
 space $(X,d)$ is $\operatorname{diam}(A)=\sup\{d(x,y):x,y\in A\}\in[0,\infty]$, with
 $\operatorname{diam}(\emptyset)=0$ (Definition~\ref{def:bounded-set}).
 
+\subsection{Accumulation points and perfect sets}\label{sec:accumulation-points}
+
 \begin{definition}[Accumulation point, isolated point]\label{def:accumulation-point}
 \source{\cite[Exercise~4.20]{Kechris1995}; \cite[Section~6.A]{Kechris1995}}
 Let $X$ be a topological space, $C\subseteq X$, and $x\in X$. The point $x$ is an
@@ -146,6 +148,8 @@ not disjoint, so $x\in\overline{U\setminus\{x\}}$: every neighbourhood of $x$
 meets $U$ in a point different from $x$, and $x$ is an accumulation point of
 $U$. For $U=X$ this says that $X$ is perfect.
 \end{proof}
+
+\subsection{Splitting and schemes}\label{sec:perfect-splitting-schemes}
 
 \begin{lemma}\label{lem:perfect-splitting}
 \uses{def:perfect-set}
@@ -296,6 +300,8 @@ Hausdorff, so a continuous injection $f\colon2^{\mathbb{N}}\to X$ is a
 homeomorphism onto its image, which is compact and hence closed. The last assertion is the case $C=X$.
 \end{proof}
 
+\subsection{The Cantor--Bendixson theorem}\label{sec:cantor-bendixson-perfect-sets}
+
 \begin{theorem}[Cantor--Bendixson theorem in second countable spaces]\label{thm:cantor-bendixson-second-countable}
 \uses{def:perfect-set}
 Let $X$ be a second countable topological space (one with a countable basis of
@@ -393,6 +399,8 @@ $\mathbb{N}^{\mathbb{N}}$ (Theorem~\ref{thm:baire-space-surjection}), a set of
 cardinality $\aleph_0^{\aleph_0}=2^{\aleph_0}$, so it has cardinality at most
 $2^{\aleph_0}$.
 \end{proof}
+
+\subsection{The Cantor set}\label{sec:cantor-set}
 
 \begin{definition}[Cantor set]\label{def:cantor-set}
 The \emph{pre-Cantor sets} $C_n\subseteq\mathbb{R}$, for $n\in\mathbb{N}$, are
@@ -506,6 +514,8 @@ topology is the coarsest topology for which the coordinate maps to $2$ are
 continuous, and the map and its inverse carry the coordinates
 $x\mapsto x(p(m,k))$ and $(x_m)_m\mapsto x_m(k)$ to each other.
 \end{proof}
+
+\subsection{Continuous images of the Cantor space}\label{sec:cantor-space-images}
 
 \begin{lemma}[Binary expansions]\label{lem:binary-expansions}
 \uses{ex:polish-spaces, def:product-topology, def:continuous-map}

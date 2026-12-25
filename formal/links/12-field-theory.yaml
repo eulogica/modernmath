@@ -1,0 +1,11 @@
+# Formalisations of statements of the area Field theory and polynomials (12-XX)
+# (see formal/README.md).
+
+thm:archimedean-complete-fields:
+  - decl: NormedAlgebra.Real.nonempty_algEquiv_or
+    match: partial
+    note: >-
+      The declaration says that a commutative field with a multiplicative norm that is a normed algebra
+      over the real numbers is isomorphic to the real or to the complex numbers. This is the second
+      sentence of the theorem. The other parts are not contained in this declaration.
+    checked: 2026-12-24

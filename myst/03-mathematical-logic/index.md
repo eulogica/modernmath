@@ -20,13 +20,14 @@ had a tag keep it.
   calculus, and the decidability of theories.
 * [03Cxx Model theory](https://modernmath.com/msc/03Cxx/): first-order structures and
   formulas, ultraproducts and the compactness theorem, elementary substructures,
-  definable sets, types, categorical theories, Fraïssé limits, and algebraically closed
+  definable sets, types, categorical theories, Fraïssé limits, projective Fraïssé limits, and algebraically closed
   fields.
 * [03Dxx Computability and recursion theory](https://modernmath.com/msc/03Dxx/):
   automata and formal languages, primitive recursive and partial recursive functions,
   Turing machines, enumerable sets, the Turing degrees, and Diophantine sets.
 * [03Exx Set theory](https://modernmath.com/msc/03Exx/): ordinals, cardinals, and
-  Zermelo–Fraenkel set theory, and descriptive set theory: actions of Polish groups, standard Borel
+  Zermelo–Fraenkel set theory; forcing notions with their generic filters and chain conditions,
+  and the $\Delta$-system lemma; and descriptive set theory: actions of Polish groups, standard Borel
   spaces and the Borel hierarchy, the classification of equivalence relations by Borel
   reducibility, and ideals on the natural numbers.
 * [03Fxx Proof theory and constructive mathematics](https://modernmath.com/msc/03Fxx/):
@@ -73,7 +74,7 @@ countable model {cite:p}`Loewenheim1915`, and Skolem extended this to countable 
 sentences in 1920 {cite:p}`Skolem1920`. Gödel proved the completeness theorem in 1930, and with
 it the compactness theorem for countable sets of sentences {cite:p}`Goedel1930`; Mal'cev treated
 sets of any cardinality in 1936 {cite:p}`Malcev1936`. Tarski defined truth in formal languages
-{cite:p}`Tarski1935`, and the paper with Vaught of 1957 gave the definitions for arbitrary
+(Definition 23, p. 313 of {cite}`Tarski1935`), and the paper with Vaught of 1957 gave the definitions for arbitrary
 structures {cite:p}`TarskiVaught1957`. Morley proved in 1965 that a theory in a countable
 language which is categorical in one uncountable cardinal is categorical in all of them
 {cite:p}`Morley1965`.
@@ -87,7 +88,9 @@ completed the work of Davis, Putnam, and Robinson {cite:p}`Matiyasevich1970`.
 Set theory began with Cantor, who proved in 1874 that the real numbers cannot be enumerated
 {cite:p}`Cantor1874` and introduced the transfinite ordinals in 1883 {cite:p}`Cantor1883`.
 Zermelo derived the well-ordering of every set from the axiom of choice in 1904
-{cite:p}`Zermelo1904` and gave the first system of axioms in 1908 {cite:p}`Zermelo1908`.
+{cite:p}`Zermelo1904` and gave the first system of axioms in 1908 {cite:p}`Zermelo1908`. Cohen
+introduced forcing in 1963 to prove that the continuum hypothesis does not follow from the axioms
+{cite:p}`Cohen1963`.
 Descriptive set theory grew out of Lebesgue's memoir of 1905 on the Borel sets
 {cite:p}`Lebesgue1905`, in which Souslin found an error that led to the analytic sets
 {cite:p}`Souslin1917`. Borel reducibility of equivalence relations was introduced at the end of
@@ -98,7 +101,8 @@ the theory for the actions of Polish groups, and that of Hjorth the theory of tu
 
 In proof theory, Gentzen proved the consistency of arithmetic in 1936 by an induction up to the
 ordinal $\varepsilon_0$ {cite:p}`Gentzen1936`. Presburger had shown a few years before that the
-arithmetic of addition alone is complete and decidable {cite:p}`Presburger1930`. The algebras of
+arithmetic of addition alone is complete and decidable ({cite}`Presburger1930`;
+pp. 67–68 of {cite}`Haase2018`). The algebras of
 intuitionistic logic are named after Heyting, whose formal system dates from 1930
 {cite:p}`Heyting1930`, and the hyperreal numbers became the basis of nonstandard analysis in the
 work of Robinson from 1961 {cite:p}`Robinson1961`.

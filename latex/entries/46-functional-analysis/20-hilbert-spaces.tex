@@ -55,10 +55,13 @@ over $\mathbb{F}$ is spanned by the elementary tensors $v\otimes w$, and for eve
 bilinear map $\beta$ from $V\times W$ to a vector space $U$ there is a unique
 linear map $L\colon V\otimes W\to U$ with $L(v\otimes w)=\beta(v,w)$.
 
+\subsection{Inner products and norms}\label{sec:inner-products}
+
 \begin{definition}[Inner products and Hilbert spaces]\label{def:hilbert-space}
 \source{\cite[Example~2.1.5]{Davidson2025}; \cite[Section~2.3]{Davidson2025};
   \cite[Section~5.1]{Brezis2011};
-  \cite[Chapter~V, \S1, Definitions~2, 4, and~5]{Bourbaki1987TVS}}
+  \cite[Chapter~V, \S1, Definitions~2, 4, and~5]{Bourbaki1987TVS};
+  see also \cite[Section~II.1, pp.~36 and~39]{ReedSimon1980}}
 A \emph{semi-inner product} on a vector space $V$ over $\mathbb{F}$ is a map
 $\langle\cdot,\cdot\rangle\colon V\times V\to\mathbb{F}$, linear in the first
 variable, with $\langle y,x\rangle=\overline{\langle x,y\rangle}$ and
@@ -76,7 +79,8 @@ $\|x_n-x_m\|\to0$ as $m,n\to\infty$ there is $x\in V$ with $\|x_n-x\|\to0$.
 \uses{def:hilbert-space}
 \source{\cite[Example~2.1.5]{Davidson2025};
   \cite[Chapter~V, \S1, Proposition~2, and Remark~1 after Proposition~3]{Bourbaki1987TVS};
-  \cite[Theorem~12.2]{Rudin1991}}
+  \cite[Theorem~12.2]{Rudin1991};
+  see also \cite[Section~II.1, p.~38]{ReedSimon1980}}
 Let $\langle\cdot,\cdot\rangle$ be a semi-inner product on a vector space $V$,
 for instance the inner product of an inner product space. Then
 $|\langle x,y\rangle|\leq\|x\|\,\|y\|$, that is,
@@ -153,7 +157,8 @@ the identities of (2) for $Tx,Ty$ and for $x,y$ agree.
 
 \begin{proposition}[Parallelogram law]\label{prop:parallelogram-law}
 \uses{prop:polarization}
-\source{\cite[Section~5.1]{Brezis2011}; \cite[Theorem~1.2]{Weidmann1980}}
+\source{\cite[Section~5.1]{Brezis2011}; \cite[Theorem~1.2]{Weidmann1980};
+  see also \cite[Section~II.1, p.~38]{ReedSimon1980}}
 Let $\langle\cdot,\cdot\rangle$ be a semi-inner product on a vector space $V$,
 for instance the inner product of an inner product space. Then
 $\|x+y\|^2+\|x-y\|^2=2\|x\|^2+2\|y\|^2$ for all $x,y\in V$; equivalently,
@@ -170,7 +175,8 @@ first form. Since $\|\lambda x\|^2=\langle\lambda x,\lambda x\rangle
 
 \begin{proposition}[The norm of an inner product]\label{prop:inner-product-norm}
 \uses{def:hilbert-space, def:normed-space}
-\source{\cite[Chapter~V, \S1, Proposition~3 and Corollary~1 of Proposition~2]{Bourbaki1987TVS}}
+\source{\cite[Chapter~V, \S1, Proposition~3 and Corollary~1 of Proposition~2]{Bourbaki1987TVS};
+  see also \cite[Theorem~II.2, p.~38]{ReedSimon1980}}
 Let $\langle\cdot,\cdot\rangle$ be a semi-inner product on a vector space $V$.
 \begin{enumerate}
 \item $\|\lambda x\|=|\lambda|\,\|x\|$ and $\|x+y\|\leq\|x\|+\|y\|$ for
@@ -214,7 +220,7 @@ $\langle x+N,x+N\rangle=\|x\|^2$ vanishes only for $x\in N$.
 \begin{theorem}[Fréchet--von Neumann--Jordan theorem]\label{thm:jordan-von-neumann}
 \uses{def:normed-space, def:hilbert-space}
 \source{\cite[Theorem~1.6]{Weidmann1980};
-  \cite[Comments on Chapter~5, item~1, Theorem~5.12]{Brezis2011}}
+  \cite[Comments on Chapter~5, item~1, Theorem~5.12]{Brezis2011}; \cite[Theorem~I]{JordanVonNeumann1935}}
 Let $X$ be a normed space over $\mathbb{F}$ whose norm satisfies the
 parallelogram law $\|x+y\|^2+\|x-y\|^2=2\|x\|^2+2\|y\|^2$ for all $x,y\in X$.
 Then there is a unique inner product on $X$ with $\langle x,x\rangle=\|x\|^2$
@@ -272,9 +278,12 @@ $\langle x,x\rangle=\|x\|^2$. Its norm is the given norm, so $X$ is a Hilbert
 space when it is complete.
 \end{proof}
 
+\subsection{Orthogonality and orthonormal families}\label{sec:orthogonality}
+
 \begin{definition}[Orthogonality, orthonormal sets, and bases]\label{def:orthonormal-basis}
 \uses{def:hilbert-space, def:normed-space}
-\source{\cite[Definitions~2.3.1, 2.3.2, and~2.3.4]{Davidson2025}}
+\source{\cite[Definitions~2.3.1, 2.3.2, and~2.3.4]{Davidson2025};
+  see also \cite[Section~II.1, p.~37, and Section~II.3, p.~44]{ReedSimon1980}}
 Vectors $x,y$ of an inner product space $V$ are \emph{orthogonal}, $x\perp y$,
 if $\langle x,y\rangle=0$; subsets $S,T$ of $V$ are orthogonal, $S\perp T$, if
 $x\perp y$ for all $x\in S$ and $y\in T$; and
@@ -368,7 +377,8 @@ are nonzero and pairwise orthogonal.
 \begin{theorem}[Gram--Schmidt process]\label{thm:gram-schmidt}
 \uses{def:orthonormal-basis}
 \source{\cite[Chapter~V, \S2, Proposition~6]{Bourbaki1987TVS};
-  \cite[Theorem~3.5]{Weidmann1980}}
+  \cite[Theorem~3.5]{Weidmann1980};
+  see also \cite[Section~II.3, p.~46]{ReedSimon1980}}
 Let $(x_n)_{n\in I}$ be a sequence in an inner product space $V$, indexed by
 $I=\{1,\dots,N\}$ or $I=\{1,2,3,\dots\}$, and define recursively
 \[
@@ -408,6 +418,8 @@ multiple of $u_k$, while the omitted $u_k$ are zero; so (3) follows from (1).
 (4) If $u_n=0$, then $x_n\in V_{n-1}$, which contradicts linear independence;
 the rest is (3).
 \end{proof}
+
+\subsection{Hilbert sums and completions}\label{sec:hilbert-sums}
 
 \begin{definition}[Hilbert sums]\label{def:hilbert-sum}
 \uses{def:hilbert-space}
@@ -503,7 +515,8 @@ metric is that of Proposition~\ref{prop:inner-product-norm}(1).
 \begin{proposition}[Completion]\label{prop:hilbert-completion}
 \uses{prop:inner-product-norm}
 \source{\cite[Chapter~V, \S1, Proposition~4 and its Corollary]{Bourbaki1987TVS};
-  \cite[Theorem~4.11]{Weidmann1980}}
+  \cite[Theorem~4.11]{Weidmann1980};
+  see also \cite[Section~II.1, p.~39]{ReedSimon1980}}
 Let $V$ be an inner product space. There are a Hilbert space $H$ and a linear
 map $j\colon V\to H$ with $\langle jx,jy\rangle=\langle x,y\rangle$ for all
 $x,y\in V$ and $j(V)$ dense in $H$. In particular $j$ is an isometry.
@@ -529,6 +542,8 @@ with $\|\xi_k-jv_k\|<1/k$. Then $\|v_k-v_l\|=\|jv_k-jv_l\|
 $\|(v+N)-jv_k\|^2=\lim_l\|v_l-v_k\|^2\to0$ as $k\to\infty$. Hence
 $\|\xi_k-(v+N)\|\leq1/k+\|jv_k-(v+N)\|\to0$, and $H$ is complete.
 \end{proof}
+
+\subsection{Projections and orthogonal complements}\label{sec:orthogonal-projections}
 
 \begin{theorem}[Projection onto a closed convex set]\label{thm:closed-convex-projection}
 \uses{def:hilbert-space, def:orthonormal-basis, def:operator-norm}
@@ -589,7 +604,8 @@ operator on $V$.
 \begin{proposition}[Orthogonal complements]\label{prop:orthogonal-complement}
 \uses{def:orthonormal-basis}
 \source{\cite[Chapter~V, \S1, Theorem~2]{Bourbaki1987TVS}; \cite[Theorem~12.4]{Rudin1991};
-  \cite[Section~5.2, Remark~5]{Brezis2011}}
+  \cite[Section~5.2, Remark~5]{Brezis2011};
+  see also \cite[Theorem~II.3, p.~42]{ReedSimon1980}}
 Let $M$ be a complete subspace of an inner product space $V$, for instance a
 closed subspace of a Hilbert space.
 \begin{enumerate}
@@ -829,6 +845,8 @@ isometric image is complete, hence closed, and equals the closed linear span.
 (3) The closed linear span is then $H$.
 \end{proof}
 
+\subsection{Orthonormal bases and dimension}\label{sec:orthonormal-bases}
+
 \begin{theorem}[Orthonormal families]\label{thm:orthonormal-sets}
 \uses{def:orthonormal-basis, def:orthogonal-projection}
 \source{\cite[Theorem~2.3.3]{Davidson2025};
@@ -880,7 +898,8 @@ Proposition~\ref{prop:orthogonal-complement}(1).
 \uses{thm:orthonormal-sets, def:hilbert-sum, def:schauder-basis,
 def:unconditional-basis}
 \source{\cite[Chapter~V, \S2, Proposition~5]{Bourbaki1987TVS};
-  \cite[Corollary~5.10]{Brezis2011}}
+  \cite[Corollary~5.10]{Brezis2011};
+  see also \cite[Theorem~II.6, p.~45]{ReedSimon1980}}
 Let $\{e_\alpha:\alpha\in A\}$ be an orthonormal family in a Hilbert space $H$.
 The following are equivalent:
 \begin{enumerate}
@@ -953,7 +972,8 @@ and~\ref{def:unconditional-basis}.
 \begin{theorem}[Existence of orthonormal bases]\label{thm:orthonormal-basis-existence}
 \uses{thm:orthonormal-basis-characterisation, def:orthonormal-basis}
 \source{\cite[Proposition~2.3.5]{Davidson2025};
-  \cite[Chapter~V, \S2, Theorem~2]{Bourbaki1987TVS}}
+  \cite[Chapter~V, \S2, Theorem~2]{Bourbaki1987TVS};
+  see also \cite[Theorem~II.5, p.~44]{ReedSimon1980}}
 \begin{enumerate}
 \item Every orthonormal subset of an inner product space $V$ is contained in a
   maximal orthonormal subset of $V$.
@@ -988,7 +1008,8 @@ so it equals its closed span $V$.
 \begin{corollary}[Separable Hilbert spaces]\label{cor:separable-orthonormal-basis}
 \uses{thm:gram-schmidt, def:orthonormal-basis}
 \source{\cite[Theorem~5.11]{Brezis2011};
-  \cite[Chapter~V, \S2, Corollary of Proposition~6]{Bourbaki1987TVS}}
+  \cite[Chapter~V, \S2, Corollary of Proposition~6]{Bourbaki1987TVS};
+  see also \cite[Theorem~II.7, p.~47]{ReedSimon1980}}
 Every separable Hilbert space has a countable orthonormal basis, obtained by the
 Gram--Schmidt process.
 \end{corollary}
@@ -1057,10 +1078,13 @@ $h\in H$ if and only if $x=0$, so $(H\oplus0)^\perp=0\oplus K$, and similarly
 $(0\oplus K)^\perp=H\oplus0$.
 \end{proof}
 
+\subsection{Functionals, forms, and tensor products}\label{sec:hilbert-functionals-forms}
+
 \begin{theorem}[Riesz--Fréchet representation theorem]\label{thm:riesz-frechet}
 \uses{def:operator-norm, def:hilbert-space}
 \source{\cite[Theorem~2.3.6]{Davidson2025};
-  \cite[Theorem~5.5 and Proposition~11.27]{Brezis2011}; \cite[Theorem~12.5]{Rudin1991}}
+  \cite[Theorem~5.5 and Proposition~11.27]{Brezis2011}; \cite[Theorem~12.5]{Rudin1991};
+  see also \cite[Theorem~II.4, p.~43]{ReedSimon1980}}
 Let $V$ be an inner product space. For $y\in V$ the functional
 $f_y(x)=\langle x,y\rangle$ lies in $V^*$ with $\|f_y\|=\|y\|$, and $y\mapsto
 f_y$ is a conjugate linear isometry of $V$ into $V^*$. If $V=H$ is a Hilbert
@@ -1095,7 +1119,8 @@ norm of $H^*$, which is complete because $H$ is.
 
 \begin{proposition}[Bounded sesquilinear forms]\label{prop:bounded-sesquilinear-forms}
 \uses{thm:riesz-frechet, def:operator-norm}
-\source{\cite[Proposition~4.2.2]{Davidson2025}; \cite[Theorem~12.8]{Rudin1991}}
+\source{\cite[Proposition~4.2.2]{Davidson2025}; \cite[Theorem~12.8]{Rudin1991};
+  see also \cite[Section~II.2, Corollary, p.~44]{ReedSimon1980}}
 Let $H$ be a Hilbert space and $b\colon H\times H\to\mathbb{F}$ a map, linear in
 the first variable and conjugate linear in the second, with $|b(x,y)|\leq
 C\|x\|\,\|y\|$ for some constant $C$ and all $x,y$. Then there is a unique
@@ -1151,7 +1176,8 @@ $v$, then $\langle A(u-u'),v\rangle=0$ for all $v$, so $A(u-u')=0$ and $u=u'$.
 
 \begin{proposition}[Tensor products]\label{prop:tensor-product-inner-product}
 \uses{def:hilbert-space, def:orthonormal-basis}
-\source{\cite[Chapter~V, \S3, Proposition~1, and Corollary~1 of Proposition~3]{Bourbaki1987TVS}}
+\source{\cite[Chapter~V, \S3, Proposition~1, and Corollary~1 of Proposition~3]{Bourbaki1987TVS};
+  see also \cite[Section~II.4, Proposition~1, p.~49]{ReedSimon1980}}
 Let $V$ and $W$ be inner product spaces over $\mathbb{F}$. There is an inner
 product on the algebraic tensor product $V\otimes W$ with $\langle a\otimes
 b,c\otimes d\rangle=\langle a,c\rangle\langle b,d\rangle$ for $a,c\in V$ and
@@ -1234,13 +1260,13 @@ separability by an argument that Levi had used for Dirichlet's principle \cite{R
 
 Fr\'echet proved in 1935 that a separable complete normed space can be identified with Hilbert space
 if and only if this is so for its three-dimensional subspaces and the three-dimensional Euclidean
-space \cite{Frechet1935}. Jordan and von Neumann showed that two-dimensional subspaces suffice, by
-means of the parallelogram law \cite{JordanVonNeumann1935}. Theorem~\ref{thm:jordan-von-neumann} is
-therefore attributed to Fr\'echet, von Neumann, and Jordan
-\cite[Comments on Chapter~5, item~1, Theorem~5.12]{Brezis2011}. The second statement of
-Remark~\ref{rem:hilbert-characterisations} is a theorem of Lindenstrauss and Tzafriri of 1971
-\cite[Theorem~1]{LindenstraussTzafriri1971}; there is an account in the book of Albiac and Kalton
-\cite[Theorem~12.4.4]{AlbiacKalton2006}.
+space \cite[pp.~710 and~717--718]{Frechet1935}. Jordan and von Neumann showed that two-dimensional
+subspaces suffice, by means of the parallelogram law \cite[Theorem~I and
+Section~4]{JordanVonNeumann1935}. Theorem~\ref{thm:jordan-von-neumann} is therefore attributed to
+Fr\'echet, von Neumann, and Jordan \cite[Comments on Chapter~5, item~1, Theorem~5.12]{Brezis2011}.
+The second statement of Remark~\ref{rem:hilbert-characterisations} is a theorem of Lindenstrauss and
+Tzafriri of 1971 \cite[Theorem~1]{LindenstraussTzafriri1971}; there is an account in the book of
+Albiac and Kalton \cite[Theorem~12.4.4]{AlbiacKalton2006}.
 
 In the book of Brezis the Lax--Milgram theorem is a corollary of a theorem of Stampacchia on closed
 convex sets, and the proof of Theorem~\ref{thm:lax-milgram} is the direct argument that the book
@@ -1254,9 +1280,11 @@ The text follows the books of Davidson \cite{Davidson2025} and Brezis \cite{Brez
 product spaces that need not be complete, Hilbert sums, and orthogonal families of subspaces are
 treated in the chapter on Hilbert spaces of Bourbaki \cite[Chapter~V]{Bourbaki1987TVS}, whose
 prehilbertian spaces carry what is called here a semi-inner product, and orthogonal projections also
-in the books of Rudin \cite[Chapter~12]{Rudin1991} and Weidmann \cite[Chapter~4]{Weidmann1980}. The
-inner products of Bourbaki and Weidmann are linear in the second variable and conjugate linear in
-the first.
+in the books of Rudin \cite[Chapter~12]{Rudin1991} and Weidmann \cite[Chapter~4]{Weidmann1980}. Many
+of the results on Hilbert spaces are also in the book of Reed and Simon, for complex scalars
+\cite[Sections~II.1 to~II.4]{ReedSimon1980}; an orthonormal basis is there a maximal orthonormal set,
+as in Theorem~\ref{thm:orthonormal-basis-characterisation}. The inner products of Bourbaki, Weidmann,
+and Reed and Simon are linear in the second variable and conjugate linear in the first.
 
 % formalisation-note
 

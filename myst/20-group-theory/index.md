@@ -8,8 +8,8 @@ description: "Group theory and geometric group theory, including profinite and h
 This area of [ModernMath](#sec-modernmath) is the area 20-XX of MSC2020, the
 Mathematics Subject Classification. Its pages treat automorphism groups of
 countable structures, profinite groups, groups acting on trees, and one-sided orders on
-groups, the geometric group theory of small cancellation, quasi-isometries, and
-hyperbolic groups, and the classification of finitely generated groups and of
+groups, generators and relations, the geometric group theory of small cancellation, quasi-isometries,
+hyperbolic groups, word metrics, and growth, the homology and cohomology of groups, their bounded cohomology, and the classification of finitely generated groups and of
 countable abelian groups, measured by Borel reducibility.
 Permanent tags assigned in this area begin with E; items that already had a
 tag keep it.
@@ -26,12 +26,16 @@ of infinite or finite groups* turns to [left-orderable groups](#sec-left-orderab
 [the criteria for left-orderability](#sec-orderability-criteria), the
 [realisation of orders by actions on the line](#sec-dynamical-realisation),
 [Conradian orders](#sec-conradian), and [spaces of orders](#sec-spaces-of-orders); then to
-[small cancellation](#sec-small-cancellation),
+[generators and relations](#sec-generators-and-relations), [small cancellation](#sec-small-cancellation),
 [quasi-isometries of finitely generated groups](#sec-quasi-isometries),
-[hyperbolic groups and patterns of geodesics](#sec-hyperbolic-groups), and
-[acylindrically hyperbolic groups](#sec-acylindrically-hyperbolic), and ends with the
+[hyperbolic groups and patterns of geodesics](#sec-hyperbolic-groups),
+[acylindrically hyperbolic groups](#sec-acylindrically-hyperbolic),
+[Cayley graphs and word metrics](#sec-cayley-graphs), and the [growth of groups](#sec-growth-of-groups), and ends with the
 [classification of finitely generated groups](#sec-fg-groups-classification) up to isomorphism,
-commensurability, virtual isomorphism, and quasi-isometry. *20Kxx Abelian groups* treats the
+commensurability, virtual isomorphism, and quasi-isometry. *20Jxx Connections of group theory with homological algebra and category theory* treats the
+[homology and cohomology of groups](#sec-homology-of-groups), their [bounded cohomology](#sec-bounded-cohomology-of-groups) and
+[$\ell^1$-homology](#sec-l1-homology-of-groups), which rest on the [normed chain complexes](#sec-normed-chain-complexes) of the area
+Functional analysis, and [quasimorphisms](#sec-quasimorphisms). *20Kxx Abelian groups* treats the
 [classification of countable abelian groups](#sec-abelian-classification), from the Ulm
 invariants and the types of the groups of rank one to the torsion-free groups of finite rank and
 the Borel completeness of torsion-free abelian groups.
@@ -69,7 +73,9 @@ In [](#sec-groups-acting-on-trees), in [](#sec-small-cancellation), and from
 [](#sec-left-orderable) to [](#sec-acylindrically-hyperbolic),
 graphs are those of {prf:ref}`def-serre-graph`, with an
 inverse for every edge; metric graphs, such as Cayley graphs, have edges of length one;
-and actions of groups on metric spaces are by isometries.
+and actions of groups on metric spaces are by isometries. In [](#sec-cayley-graphs)
+graphs are those of {prf:ref}`def-graph`, without loops and multiple edges.
+In [](#sec-homology-of-groups) and the three pages after it modules over a group are left modules.
 
 ```{toctree}
 :maxdepth: 1
@@ -97,7 +103,8 @@ topology of the space of orders were found from the 1970s on, by Burns and Hale
 {cite:p}`BurnsHale1972`, Brodskiĭ {cite:p}`Brodskii1984`, Sikora {cite:p}`Sikora2004`, Navas
 {cite:p}`Navas2010`, and others.
 
-Dehn stated the word problem in 1911 and solved it for surface groups by means of hyperbolic
+Von Dyck studied groups that are given by generators and relations in 1882 {cite:p}`Dyck1882`, and Milnor
+compared the growth of fundamental groups with the curvature of manifolds in 1968 {cite:p}`Milnor1968`. Dehn stated the word problem in 1911 and solved it for surface groups by means of hyperbolic
 geometry ({cite}`Dehn1911`; {cite}`Dehn1912`). Small cancellation theory made the algebraic side
 of this method general, in the work of Tartakovskiĭ {cite:p}`Tartakovskii1949`, Greendlinger
 {cite:p}`Greendlinger1960`, and Lyndon {cite:p}`Lyndon1966`. The geometric side became a subject
@@ -105,6 +112,10 @@ of its own with Gromov, who made quasi-isometry the basic relation between finit
 groups {cite:p}`Gromov1984` and introduced hyperbolic groups {cite:p}`Gromov1987`.
 Acylindrically hyperbolic groups, defined by Osin in 2016 {cite:p}`Osin2016`, extend many of the
 methods to a much larger class.
+
+The homology and cohomology groups of a group were defined between 1943 and 1945, by Eilenberg and Mac Lane
+{cite:p}`EilenbergMacLane1945` and independently by Freudenthal, Hopf, and Eckmann (Section 2.2 of {cite}`Weibel1999`). Bounded cohomology goes back to Johnson {cite:p}`Johnson1972` and
+Trauber, and the paper of Gromov of 1982 {cite:p}`Gromov1982` made it a subject of its own (Introduction of {cite}`Frigerio2017`).
 
 Ulm classified the countable torsion abelian groups in 1933 {cite:p}`Ulm1933`, and Baer the
 torsion-free groups of rank one in 1937 {cite:p}`Baer1937`. The theory of Borel reducibility

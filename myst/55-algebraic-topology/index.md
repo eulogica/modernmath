@@ -1,5 +1,5 @@
 ---
-description: "Algebraic topology, the area 55-XX of MSC2020 in ModernMath, with the Borsuk–Ulam theorem, equivariant CW complexes, infinite loop spaces, homotopy groups, and CW complexes."
+description: "Algebraic topology, the area 55-XX of MSC2020 in ModernMath, with the Borsuk–Ulam theorem, singular homology, equivariant CW complexes, infinite loop spaces, homotopy equivalences, homotopy groups, CW complexes, the fundamental groupoid, loop spaces, H-spaces, the fundamental group of the circle, fibre bundles, and vector bundles."
 ---
 
 (sec-about-algebraic-topology)=
@@ -8,10 +8,19 @@ description: "Algebraic topology, the area 55-XX of MSC2020 in ModernMath, with 
 This area of [ModernMath](#sec-modernmath) is the area 55-XX of MSC2020, the
 Mathematics Subject Classification. Its pages treat, in the sub-area 55Mxx Classical topics in algebraic
 topology, [the Borsuk–Ulam theorem](#sec-borsuk-ulam) and its version for free actions of finite groups;
-in the sub-area 55Pxx Homotopy theory, [equivariant CW complexes](#sec-equivariant-cw-complexes) and
-[infinite loop spaces](#sec-infinite-loop-spaces) with their maps to finite complexes; and, in the
+in the sub-area 55Nxx Homology and cohomology theories in algebraic topology, [singular homology and cohomology](#sec-singular-homology);
+in the sub-area 55Pxx Homotopy theory, [equivariant CW complexes](#sec-equivariant-cw-complexes),
+[infinite loop spaces](#sec-infinite-loop-spaces) with their maps to finite complexes,
+[homotopy equivalences](#sec-homotopy-equivalences) with contractible and locally contractible spaces, and
+[H-spaces](#sec-h-spaces); in the
 sub-area 55Qxx Homotopy groups, [homotopy groups and CW complexes](#sec-homotopy-groups), with the
-contractibility of the unitary group of a Hilbert space. Permanent tags assigned in this area begin
+contractibility of the unitary group of a Hilbert space, [the fundamental groupoid](#sec-fundamental-groupoid) of a space,
+[the fundamental group](#sec-fundamental-group) with simply connected spaces, [loop spaces](#sec-loop-spaces) with the
+higher homotopy groups, and [the fundamental group of the circle](#sec-fundamental-group-circle) with winding numbers; and, in the sub-area 55Rxx Fiber spaces and
+bundles in algebraic topology, [fibre bundles](#sec-fibre-bundles) with their local trivialisations and coordinate changes,
+[their pullbacks, products, and construction from coordinate changes](#sec-fibre-bundle-constructions),
+[vector bundles](#sec-vector-bundles) with their homomorphisms and frames, and
+[direct sums, bundles of linear maps, and Riemannian metrics](#sec-vector-bundle-constructions). Permanent tags assigned in this area begin
 with X.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
@@ -33,12 +42,16 @@ results are applied to the actions of topological groups on compact spaces in
 % history
 
 The fundamental group was introduced by Poincaré in 1895 {cite:p}`Poincare1895`, and CW complexes by Whitehead in 1949
-{cite:p}`Whitehead1949`. Borsuk published the theorem on maps from spheres to Euclidean spaces in 1933 {cite:p}`Borsuk1933`, and
+{cite:p}`Whitehead1949`. Hurewicz defined the homotopy type of a compact space in 1936 {cite:p}`Hurewicz1936`. Borsuk published the theorem on maps from spheres to Euclidean spaces in 1933 {cite:p}`Borsuk1933`, and
 Dold gave a short proof of a version for all finite groups in 1983 {cite:p}`Dold1983`.
+
+Singular homology in its present form was defined by Eilenberg in 1944 (Section 1.4 of {cite}`Weibel1999`), and Eilenberg and Steenrod
+based homology theory on axioms in their book of 1952 {cite:p}`EilenbergSteenrod1952`.
 
 Bott proved in 1959 that the homotopy groups of the infinite classical groups are periodic {cite:p}`Bott1959`. Miller proved in
 1984 that maps from the classifying space of a finite group to a finite complex are trivial up to homotopy {cite:p}`Miller1984`, and
-McGibbon deduced a theorem on maps from infinite loop spaces in 1996 {cite:p}`McGibbon1996`. Each page gives its own history.
+McGibbon deduced a theorem on maps from infinite loop spaces in 1996 {cite:p}`McGibbon1996`. The first general definition of a fibre bundle with a
+structure group was given by Ehresmann and Feldbau in 1941 (p. 611 of {cite}`Zisman1999`). Each page gives its own history.
 
 % formalisation-note
 

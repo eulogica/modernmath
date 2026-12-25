@@ -31,6 +31,9 @@ seminorms and linear maps in these terms ({prf:ref}`prop-seminorm-hausdorff` and
 ({prf:ref}`thm-locally-convex-metrizable`) and Fréchet spaces ({prf:ref}`def-frechet-space`);
 and examples ({prf:ref}`ex-locally-convex-spaces`).
 
+(sec-balanced-neighbourhoods)=
+## Balanced and convex neighbourhoods
+
 :::{prf:definition} Topological vector spaces
 :label: def-topological-vector-space
 
@@ -195,6 +198,9 @@ $V'$ inside a closed neighbourhood of $0$ contained in $U$, as in the proof of
 {prf:ref}`prop-balanced-neighbourhoods`, its closure lies in $U$.
 :::
 
+(sec-minkowski-functionals)=
+## Seminorms and Minkowski functionals
+
 :::{prf:definition} Seminorms
 :label: def-seminorm
 
@@ -292,6 +298,9 @@ $\{g_A\leq1\}$ is closed and contains $A$, so it contains the closure of $A$; if
 $g_A(x)\leq1$, then $tx\in\{g_A<1\}\subseteq A$ for $0<t<1$, and $tx\to x$ as $t\to1$, so
 $x$ lies in the closure of $A$.
 :::
+
+(sec-seminorm-topologies)=
+## Topologies defined by seminorms
 
 :::{prf:definition} Topology defined by a family of seminorms
 :label: def-seminorm-topology
@@ -418,6 +427,9 @@ $q_j(Tx_\lambda-Tx)=(q_j\circ T)(x_\lambda-x)\to0$ for every $j$, so $Tx_\lambda
 $q_j\circ T$ by (3).
 :::
 
+(sec-frechet-spaces)=
+## Metrizable spaces and Fréchet spaces
+
 :::{prf:theorem} Metrizable locally convex spaces
 :label: thm-locally-convex-metrizable
 
@@ -477,27 +489,33 @@ Every Banach space is a Fréchet space.
 
 Banach's book of 1932 treats, besides the normed spaces, complete vector spaces with an
 invariant metric (Chapter III of {cite}`Banach1932`). Two years later Kolmogorov considered a
-vector space with a topology for which addition and multiplication by scalars are continuous,
-and proved that such a space is regular as soon as its points are closed
-{cite:p}`Kolmogorov1934`. Von Neumann started in 1935 from a system of neighbourhoods of the
-origin, and called the space convex if $U+U\subseteq2U$ for these neighbourhoods
-{cite:p}`vonNeumann1935Complete`; the notion of a locally convex space is traced to this paper
-(Chapter II, introduction of {cite}`Schaefer1966`). Wehausen showed in 1938 that the definitions
-of Kolmogorov and von Neumann agree {cite:p}`Wehausen1938`. Tychonoff's fixed point theorem for
-compact convex sets in locally convex spaces is from 1935 {cite:p}`Tychonoff1935Fixpunkt`.
+real vector space with a topology in which points are closed and for which addition and
+multiplication by scalars are continuous (p. 29 of {cite}`Kolmogorov1934`), and proved that such
+a space, like every topological group, is regular (§1, p. 31 of {cite}`Kolmogorov1934`). Von
+Neumann started in 1935 from a system of neighbourhoods of the
+origin, and called the space convex if $U+U\subseteq2U$ for these neighbourhoods (Definition 2b,
+p. 4 of {cite}`vonNeumann1935Complete`); the notion of a locally convex space is traced to this
+paper (Chapter II, introduction of {cite}`Schaefer1966`). The definition also asks for a
+sequence of the neighbourhoods with only the origin in common. In a convex space von Neumann
+described the topology by the functionals $\|f\|_U=\inf\{a>0:f\in aU\}$ (Definition 13 and
+Theorems 25 and 26, pp. 18–19 of {cite}`vonNeumann1935Complete`). Wehausen, who leaves out the
+condition on sequences, showed in 1938 that the definitions of Kolmogorov and von Neumann agree,
+and that the convex spaces are the same as the locally convex spaces of Tychonoff (Theorem 1 and
+Corollary, p. 158 of {cite}`Wehausen1938`). Tychonoff's fixed point theorem for compact convex
+sets in locally convex spaces is from 1935 {cite:p}`Tychonoff1935Fixpunkt`.
 
 The functional of {prf:ref}`def-minkowski-functional` has its origin in Minkowski's geometry of
 numbers. The book of 1896 studies distance functions on the space of $n$ dimensions that are
 compatible with translations and with positive multiples, among them those that satisfy the
 triangle inequality, together with the surface of the points at distance $1$ from the origin
-{cite:p}`Minkowski1896`.
+(Sections 1 and 7, pp. 1–2 and 9 of {cite}`Minkowski1896`).
 
-Mazur and Orlicz gave in 1948 a systematic account of the complete metrizable spaces whose
-topology is defined by an increasing sequence of seminorms, as spaces of type $(B_0)$
-{cite:p}`MazurOrlicz1948`. Dieudonné and Schwartz studied them at about the same time as spaces
-$(\mathcal{F})$ {cite:p}`DieudonneSchwartz1949`. They are the spaces of
-{prf:ref}`def-frechet-space`. The metric of Mazur and Orlicz is $\sum_n2^{-n}p_n/(1+p_n)$, which
-is also that of Osborne (p. 77 of {cite}`Osborne2014`); Rudin uses $\max_nc_np_n/(1+p_n)$
+Dieudonné and Schwartz studied the complete metrizable spaces whose topology is defined by an
+increasing sequence of seminorms in 1949, as spaces $(\mathcal{F})$
+{cite:p}`DieudonneSchwartz1949`. They are the spaces of {prf:ref}`def-frechet-space`. In a note
+added in proof the authors report that Mazur and Orlicz had already obtained three of their
+results for these spaces (p. 101 of {cite}`DieudonneSchwartz1949`). Osborne uses the metric
+$\sum_n2^{-n}p_n/(1+p_n)$ (p. 77 of {cite}`Osborne2014`); Rudin uses $\max_nc_np_n/(1+p_n)$
 for a sequence $c_n\to0$ of positive numbers (Remark 1.38(c) of {cite}`Rudin1991`).
 
 The text follows the books of Osborne {cite:p}`Osborne2014` and Rudin {cite:p}`Rudin1991`, and

@@ -30,6 +30,8 @@ Adds, on top of plasTeX + plastexdepgraph:
     licence, and the works it cites (page_foot());
   * on every page, and on that of every area and of its introduction, the page in the
     MyST version as the canonical address, with a link to it;
+  * the few formulas that MathJax cannot typeset as plasTeX writes them, in a form that it
+    can (mend_formulas());
   * extra navigation links and a small stylesheet;
   * the interactive proof tree of the whole encyclopaedia, written by
     proof_tree_page.py to proof-tree/index.html beside SITE_DIR (so at
@@ -45,6 +47,7 @@ import re
 import shutil
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 from bs4 import BeautifulSoup
@@ -289,6 +292,7 @@ NOT_STATEMENTS = HEADINGS | {"Figure", "Table", "Equation", "Item"}
 TREE_SKIP = NOT_STATEMENTS | {"Remark", "Example"}
 LONGEST_LIST = 12  # longer lists of links after a statement end with a link to its tag page
 MAX_TREE = 120
+DRAW_LIMIT = 30 * 60  # seconds that Graphviz gets for one drawing (draw)
 
 
 def read_tags():
@@ -301,11 +305,42 @@ def read_tags():
     return pairs
 
 
+# What plasTeX writes in a formula and MathJax does not typeset (mend_formulas).
+GROUP_LINE = re.compile(r"\\(?:begin|end)\s*\{bgroup\}")
+QEDHERE = re.compile(r"\\qedhere(?![A-Za-z])")
+TEXT_IN_FORMULA = re.compile(r"\\text\s*\{((?:[^{}]|\{[^{}]*\})*)\}")
+QUAD = re.compile(r"\\(q?quad)(?![A-Za-z])\s*")
+UPRIGHT = re.compile(r"\\textup\s*\{([^{}]*)\}")
+
+
+def mend_text(m):
+    """MathJax shows a command inside \\text{...} as it is written. Put the spaces \\quad and
+    \\qquad beside the text, and leave out \\textup, since MathJax sets the text upright."""
+    words = UPRIGHT.sub(r"\1", m.group(1))
+    pieces = QUAD.split(words) if "$" not in words and "\\(" not in words else [words]
+    if len(pieces) == 1:
+        return m.group(0) if words == m.group(1) else f"\\text{{{words}}}"
+    # The odd pieces are the names of the spaces. The braces keep the whole one argument.
+    return "{" + "".join(f"\\{piece} " if i % 2 else f"\\text{{{piece}}}" if piece else ""
+                         for i, piece in enumerate(pieces)) + "}"
+
+
+def mend_formulas(page):
+    """The HTML of a page as plasTeX wrote it, with the formulas in a form that MathJax
+    typesets. The sources are right: the PDF and the MyST version show these formulas well.
+      * plasTeX writes the second line of some \\substack, as of one in an array, as an
+        environment "bgroup", and MathJax shows an error message in place of the formula.
+      * \\qedhere places the end mark of a proof in the PDF; MathJax shows its name in red.
+      * Commands inside \\text{...}: see mend_text().
+    check_site.py stops the build at a formula with another name that MathJax does not know."""
+    return TEXT_IN_FORMULA.sub(mend_text, QEDHERE.sub("", GROUP_LINE.sub("", page)))
+
+
 def load_pages():
     pages = {}
     for path in sorted(SITE.glob("*.html")):
         if path.name not in SKIP:
-            pages[path.name] = BeautifulSoup(path.read_text(encoding="utf-8"), "html.parser")
+            pages[path.name] = BeautifulSoup(mend_formulas(path.read_text(encoding="utf-8")), "html.parser")
     return pages
 
 
@@ -714,6 +749,22 @@ def page_foot(stem, main_text, works, changed):
     main_text.append(foot)
 
 
+def draw(dot, what, limit=DRAW_LIMIT):
+    """What Graphviz makes of the graph `dot`: the finished process, with the SVG in its
+    `stdout`. A drawing that is not ready after `limit` seconds ends the build with a message
+    that names it. A drawing that takes more than ten seconds is reported in the log."""
+    start = time.monotonic()
+    try:
+        drawn = subprocess.run(["dot", "-Tsvg"], input=dot, capture_output=True, text=True, encoding="utf-8",
+                               timeout=limit)
+    except subprocess.TimeoutExpired:
+        sys.exit(f"error: Graphviz had not finished {what} after {limit} seconds")
+    seconds = time.monotonic() - start
+    if seconds > 10:
+        print(f"Graphviz drew {what} in {seconds:.0f} seconds", flush=True)
+    return drawn
+
+
 def extract_dot():
     page = (SITE / "dep_graph_document.html").read_text(encoding="utf-8")
     m = re.search(r"renderDot\(`(.*?)`\)", page, re.S)
@@ -735,7 +786,8 @@ def skip_optional_arg(body):
 
 
 def result_cites(text):
-    """(key, locator) of each citation of a numbered result of another work, not of pointers."""
+    """(key, locator) of each citation of a numbered result of another work, not of pointers.
+    The locators are plain text, since the proof trees show them as they are."""
     out = []
     for m in CITE_RE.finditer(text):
         loc = " ".join(m.group(1).replace("~", " ").split())
@@ -747,7 +799,7 @@ def result_cites(text):
             continue
         for key in m.group(2).split(","):
             if key.strip():
-                out.append((key.strip(), loc))
+                out.append((key.strip(), site_map.locator(loc)))
     return out
 
 
@@ -882,7 +934,7 @@ def proof_tree_svg(root, items, uses, cites, bib, name_of, tag_prefix="", bib_pr
         lines.append(f'"{u}" -> "{v}"{" [style=dashed]" if u.startswith("cite:") else ""};')
     lines.append("}")
     dot = "\n".join(lines)
-    drawn = subprocess.run(["dot", "-Tsvg"], input=dot, capture_output=True, text=True, encoding="utf-8")
+    drawn = draw(dot, f"the proof tree of {root}")
     if drawn.returncode != 0:
         print(f"warning: no proof tree for {root}: {drawn.stderr.strip()}", file=sys.stderr)
         return None
@@ -1802,8 +1854,7 @@ def main():
             here = u in rests_on_all(v)
             lines.append(f'"{u}" -> "{v}"{"" if here else " [style=dashed]"};')
         lines.append("}")
-        drawn = subprocess.run(["dot", "-Tsvg"], input="\n".join(lines), capture_output=True, text=True,
-                               encoding="utf-8")
+        drawn = draw("\n".join(lines), "the graph of the formalisations")
         if drawn.returncode == 0:
             nodes += frag(
                 '<h2>How the formalisations depend on each other</h2>'
@@ -1894,8 +1945,9 @@ def main():
         dot = re.sub(r'"([^"]+)"\s*\[label=[^\]]*\]', relabel, dot)
         dot = dot.replace("graph [bgcolor=transparent];",
                           "graph [bgcolor=transparent, rankdir=TB, nodesep=0.25, ranksep=0.45];")
-        svg = subprocess.run(["dot", "-Tsvg"], input=dot, capture_output=True, text=True, encoding="utf-8",
-                             check=True).stdout
+        drawn = draw(dot, "the dependency graph")
+        drawn.check_returncode()
+        svg = drawn.stdout
         svg = svg[svg.find("<svg"):]
         soup = copy.deepcopy(pages["index.html"])
         legend = "".join(f'<span><i style="background:{c}"></i>{k}</span>'
@@ -1925,7 +1977,7 @@ def main():
     # The plugin's interactive graph page gets the same navigation.
     dg = SITE / "dep_graph_document.html"
     if dg.exists():
-        soup = BeautifulSoup(dg.read_text(encoding="utf-8"), "html.parser")
+        soup = BeautifulSoup(mend_formulas(dg.read_text(encoding="utf-8")), "html.parser")
         the_menu.put(soup)
         add_chrome(soup, 0)
         dg.write_text(str(soup), encoding="utf-8", newline="\n")

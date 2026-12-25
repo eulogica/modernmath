@@ -35,6 +35,7 @@ linear spaces and Banach spaces; Banach lattices* introduces
 [the duals of the classical spaces and adjoint operators](#sec-duality),
 [the weak and weak\* topologies, with the Banach–Alaoglu theorem, Goldstine's theorem,
 and the Krein–Šmulian theorem](#sec-weak-topologies),
+[the weak-star derived sets of subspaces and convex sets](#sec-weak-star-derived-sets),
 [reflexivity, with the Eberlein–Šmulian theorem and James's theorem](#sec-reflexivity), and
 [separable spaces and universal spaces](#sec-separability); then
 [Schauder bases and basic sequences and a separable space without a
@@ -42,6 +43,9 @@ basis](#sec-schauder-bases),
 [unconditional bases and the James space](#sec-unconditional-bases),
 [the subspaces and complemented subspaces of $c_0$ and
 $\ell^p$](#sec-sequence-spaces-structure),
+[the sums of a family of normed spaces for an exponent $p$](#sec-sums-normed-spaces), with
+[the operators between them](#sec-operators-sums) and
+[the case of finitely many spaces](#sec-finite-products-lp-norms),
 and
 [Rosenthal's $\ell^1$ theorem, Tsirelson's space, and hereditarily indecomposable
 spaces](#sec-subspace-structure);
@@ -72,25 +76,61 @@ and
 homomorphisms](#sec-projective-banach-lattices).
 *46Cxx Inner product spaces and their generalizations, Hilbert spaces* treats
 [Hilbert spaces](#sec-hilbert-spaces). *46Exx Linear function spaces and their duals* treats
-[reproducing kernel Hilbert spaces and their kernels](#sec-reproducing-kernels).
+[reproducing kernel Hilbert spaces and their kernels](#sec-reproducing-kernels), and
+[Sobolev spaces](#sec-sobolev-spaces) of functions with weak derivatives, with their
+embeddings into [Lebesgue spaces](#sec-sobolev-inequalities) and into
+[spaces of continuous functions](#sec-morrey-inequality) and the
+[borderline case](#sec-trudinger-inequality) between them, their
+[extension from Lipschitz domains](#sec-sobolev-lipschitz-domains), their
+[traces on the boundary](#sec-traces-sobolev-functions), the
+[spaces of functions with weak derivatives of higher order](#sec-sobolev-spaces-higher-order) with
+their [embeddings](#sec-sobolev-embeddings-higher-order), the
+[approximation of their elements by polynomials](#sec-polynomial-approximation-sobolev), their
+[difference quotients](#sec-difference-quotients), their
+[truncations](#sec-truncations-sobolev-functions), and the
+Sobolev spaces of fractional order, which are defined by
+[the differences of a function](#sec-fractional-sobolev-spaces) or by
+[its Fourier transform](#sec-bessel-potential-spaces). For functions with values in a Banach space it
+treats [the Bochner integral](#sec-bochner-integral),
+[weak derivatives with respect to the time](#sec-weak-time-derivatives), and
+[the Aubin–Lions lemma](#sec-aubin-lions).
+*46Fxx Distributions, generalized functions, distribution spaces* treats
+[the Fourier transform of functions and of tempered distributions](#sec-fourier-tempered-distributions).
 *46Gxx Measures, integration, derivative, holomorphy (all
 involving infinite-dimensional spaces)* treats
 [the derivatives of
 bi-Lipschitz maps and the complexity
 of the set of points at which the range of the derivative contains a given vector](#sec-bilipschitz-derivatives).
 *46Hxx Topological algebras, normed rings and algebras, Banach algebras* treats
-[Banach algebras and the spectrum](#sec-banach-algebras). *46Lxx Selfadjoint operator algebras
+[Banach algebras and the spectrum](#sec-banach-algebras). It continues with
+[spectra in algebras over a field](#sec-spectra-in-algebras),
+[algebras without unit](#sec-unitisation-quasi-spectrum),
+[ideals and characters](#sec-ideals-characters-banach-algebras),
+[the Gelfand radius and the resolvent](#sec-gelfand-radius),
+[spectra in closed subalgebras](#sec-spectra-closed-subalgebras),
+[the exponential function](#sec-exponential-banach-algebras), and
+[the Gelfand–Mazur theorem on normed division algebras](#sec-gelfand-mazur).
+*46Lxx Selfadjoint operator algebras
 (C\*-algebras, von Neumann (W\*-) algebras, etc.)* runs from
 [the C\*-identity](#sec-cstar-algebras) through
 [commutative C\*-algebras and the functional calculus](#sec-commutative) and
 [positivity](#sec-positivity) to [ideals and quotients](#sec-ideals) and to
 [hereditary subalgebras, $\sigma$-unital algebras, and the comparison of
-projections and positive elements](#sec-hereditary-subalgebras);
-it treats [von Neumann algebras and the density theorems](#sec-von-neumann),
+projections and positive elements](#sec-hereditary-subalgebras). Five pages treat
+[the unitary group](#sec-unitary-group-cstar),
+[projections and the extreme points of the unit ball](#sec-projections-extreme-points),
+[Hilbert C\*-modules](#sec-hilbert-cstar-modules),
+[matrices over a C\*-algebra](#sec-matrices-over-cstar-algebras), and
+[the products and direct sums of families of C\*-algebras](#sec-products-cstar-algebras). The sub-area then treats [von Neumann algebras and the density theorems](#sec-von-neumann),
 [irreducible representations](#sec-representations), and
 [states and the Gelfand–Naimark theorem](#sec-states). The theory of von Neumann algebras
 continues with [the spectral theorem and the Borel functional
 calculus](#sec-spectral-theorem),
+[normal elements of C\*-algebras and commutation](#sec-normal-elements),
+the continuous functional calculus in more detail, with [its rules](#sec-rules-functional-calculus),
+[its continuity](#sec-continuity-functional-calculus),
+[powers and logarithms](#sec-powers-logarithms-cstar), and
+[the relation between order and norm](#sec-order-norm-cstar),
 [normal functionals and the
 predual
 ([](#sec-normal-functionals)), the characterisation of
@@ -109,7 +149,8 @@ them the hyperfinite factor of type II$_1$](#sec-factors). The
 pages then treat [compact operators](#sec-compact-operators),
 [symmetric operator ideals, with Lipschitz embeddings of their unit balls into Hilbert space](#sec-symmetric-operator-ideals),
 [AF algebras](#sec-af-algebras), [multiplier algebras and extensions](#sec-multipliers),
-[completely positive maps](#sec-completely-positive), [tensor products](#sec-tensor-products),
+[completely positive maps](#sec-completely-positive),
+[positive linear maps and their norms](#sec-positive-linear-maps), [tensor products](#sec-tensor-products),
 and [Cuntz algebras](#sec-cuntz-algebras). The primitive ideal space and the classes of
 C*-algebras defined by their irreducible representations ([](#sec-primitive-ideal-space)) lead
 to [the Pedersen ideal and prime and simple
@@ -123,7 +164,8 @@ ideals of the corona and multiplier algebras of simple AF algebras are studied w
 ([](#sec-corona-ideals)). Two further pages treat the derivation length and automorphism
 length of separable unital C*-algebras ([](#sec-derivation-automorphism-length)) and their
 dependence on the primitive ideal space ([](#sec-lengths-primitive-ideal-space)). Cartan pairs
-and their model by twisted groupoids ([](#sec-cartan-pairs)) lead to the relative lengths of a
+and their model by twisted groupoids ([](#sec-cartan-pairs)), with normaliser correction for
+them ([](#sec-normaliser-correction-cartan-pairs)), lead to the relative lengths of a
 Cartan pair, which grade its derivations and automorphisms that preserve the diagonal
 ([](#sec-relative-lengths-cartan-pairs)), and to its dynamical length, which compares the
 cohomological lengths of its Weyl groupoid with these lengths
@@ -139,9 +181,9 @@ treats the C*-algebras and factors that are not isomorphic to their opposite alg
 unitaries. The page after it describes AF algebras, their ideals, their type, and their
 $K_0$-groups by the paths in directed graphs ([](#sec-graph-models-af)). The structure of
 homogeneous algebras, the topology of the primitive ideal space of a separable C*-algebra, and
-Hilbert modules ([](#sec-homogeneous-algebras)) lead to the Fell and Pedersen ranks of
-preliminary algebras and their joint classification with the automorphism length
-([](#sec-spectral-ranks)). Matrix bundles and their classification by nonabelian Čech
+Morita equivalence ([](#sec-homogeneous-algebras)) lead to the Fell and Pedersen ranks of
+preliminary algebras ([](#sec-spectral-ranks)), and to their joint classification with the
+automorphism length ([](#sec-dynamical-lengths-preliminary-algebras)). Matrix bundles and their classification by nonabelian Čech
 cohomology, prestacks and stacks, and the primitive ideal space of an extension
 ([](#sec-matrix-bundles)) lead to the exact classification of the separable preliminary algebras
 with a prescribed weighted spectrum, by recursion along a canonical filtration and by admissible
@@ -150,7 +192,10 @@ and Pedersen ranks are determined in the area Topological groups, Lie groups
 ([](#sec-ranks-moore-groups)). The last page of the sub-area measures the
 [classification of separable operator algebras](#sec-operator-algebra-classification) by Borel
 reducibility: AF algebras are classified by countable structures, simple nuclear C\*-algebras
-are not, and isomorphism of separable C\*-algebras is a complete orbit equivalence relation.
+are not, and isomorphism of separable C\*-algebras is a complete orbit equivalence relation. *46Mxx Methods of category theory in functional analysis*
+treats [chain complexes of normed spaces](#sec-normed-chain-complexes), the seminorm on their homology, and their bounded
+cohomology, with applications to the [bounded cohomology of groups](#sec-bounded-cohomology-of-groups) in the area
+Group theory and generalizations.
 
 The pages on Banach spaces use the Baire category theorem
 ({prf:ref}`thm-baire-category`), in the area
@@ -214,7 +259,7 @@ these spaces a subject of their own in the thesis of 1922 {cite:p}`Banach1922` a
 of 1932 {cite:p}`Banach1932`. Hahn proved the extension theorem in 1927 {cite:p}`Hahn1927`, and
 Banach found it again two years later {cite:p}`Banach1929`. General topological vector spaces
 were defined by Kolmogorov in 1934 and by von Neumann in 1935
-{cite:p}`Kolmogorov1934, vonNeumann1935Complete`. In 1940 Alaoglu published the theorem on the
+(p. 29 of {cite}`Kolmogorov1934`; {cite}`vonNeumann1935Complete`). In 1940 Alaoglu published the theorem on the
 compactness of the dual ball {cite:p}`Alaoglu1940`, and Krein and Milman the one on extreme
 points {cite:p}`KreinMilman1940`. Hu studied boundedness in general topological spaces in 1949
 {cite:p}`Hu1949`. Choquet announced the theory of integral representations by
@@ -241,7 +286,8 @@ states and representations {cite:p}`Segal1947`. Kaplansky studied C*-algebras by
 ideals in 1951 {cite:p}`Kaplansky1951Structure`. In 1961 Fell introduced continuous trace
 {cite:p}`Fell1961`, and Glimm characterised the algebras of type I {cite:p}`Glimm1961`. Kadison
 and Sakai proved in 1966 that the derivations of von Neumann algebras are inner
-{cite:p}`Kadison1966, Sakai1966`. Busby classified extensions in 1968 {cite:p}`Busby1968`.
+{cite:p}`Kadison1966, Sakai1966`. Busby classified extensions in 1968 {cite:p}`Busby1968`,
+and Paschke set out the theory of Hilbert C*-modules in 1973 {cite:p}`Paschke1973`.
 Bratteli introduced AF algebras in 1972 {cite:p}`Bratteli1972`, which Elliott classified in 1976
 {cite:p}`Elliott1976`, and Cuntz the algebras that bear Cuntz's name in 1977
 {cite:p}`Cuntz1977`. Renault described Cartan pairs by twisted groupoids in 2008

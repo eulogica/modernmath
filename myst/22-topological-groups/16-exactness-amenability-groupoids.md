@@ -1314,7 +1314,7 @@ weak-$*$ continuity of $\nu_z$. This argument places no
 metric requirement on $Z$. The support is contained in
 the closed pullback of the compact projection of
 $\operatorname{supp} f_i$ inside $Z\times G$, and is compact.
-Tonelli gives fibre masses at most one; their convergence
+Tonelli's theorem gives fibre masses at most one; their convergence
 to one is uniform since $Y$ is compact. Equivariance gives
 
 $$
@@ -2152,7 +2152,7 @@ Thus $f(w)\leq\|\mathsf K(e,w)\|_{\mathrm{HS}}$,
 also at $e$, and $f$ is square summable.
 Take $\mathsf K=\mathsf K(e,e)$; the product estimate follows from
 the operator norm and the estimate for $B$ from
-Cauchy–Schwarz.
+the Cauchy–Schwarz inequality.
 :::
 
 :::{prf:lemma} Removing conjugating stems
@@ -3013,7 +3013,7 @@ Cyclic reduction only shortens an arbitrary
 reduced relation. Consequently the marked
 groups converge to $F_d$.
 
-For a selected walk, Tonelli and quotient return
+For a selected walk, Tonelli's theorem and quotient return
 probabilities give
 
 $$

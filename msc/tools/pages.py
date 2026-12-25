@@ -515,9 +515,8 @@ def areas_html():
 def class_title(t, code):
     """The code and the title of a class of MSC2020 as plain text, for the menus and the
     breadcrumbs: its maths in Unicode, as in the tooltips of the tree ("46L05 General theory
-    of C*-algebras"), and TeX's quotation marks as typographic ones."""
-    title = t.title(code).replace("``", "“").replace("''", "”")
-    return f"{code} {plain(title)}"
+    of C*-algebras")."""
+    return f"{code} {plain(t.title(code))}"
 
 
 def menu(t):

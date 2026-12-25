@@ -1,11 +1,30 @@
+---
+description: "A Polish space is a separable topological space admitting a compatible complete metric. Examples, Gδ subspaces, the Baire category theorem, and continuous images."
+---
+
 (sec-polish-spaces)=
 # Polish spaces
 
-Polish spaces are the setting of descriptive set theory. They include the
-spaces of classical analysis, and they are closed under the countable
-operations that the theory needs: countable products, closed and $G_\delta$
-subspaces. Every Polish space is a continuous image of a single space, the
-Baire space.
+A *Polish space* is a topological space with a countable dense subset and a
+compatible complete metric ({prf:ref}`def-polish-space`). Completeness is
+required for some compatible metric, not necessarily for every compatible
+metric. For example, the open interval $(0,1)$ is Polish although its usual
+metric is not complete ({prf:ref}`ex-polish-spaces`).
+
+Polish spaces are the setting of descriptive set theory. They include
+Euclidean spaces, the Cantor and Baire spaces, and separable Banach spaces.
+They are closed under countable products, closed subspaces, and $G_\delta$
+subspaces. Every nonempty Polish space is a continuous image of the Baire
+space.
+
+This page contains:
+
+- {prf:ref}`def-polish-space` and {prf:ref}`ex-polish-spaces`: the definition and examples;
+- {prf:ref}`prop-polish-operations`: completions, closed subspaces, products, and sums;
+- {prf:ref}`thm-gdelta-polish` and {prf:ref}`thm-hilbert-cube`: the characterisation by $G_\delta$ sets;
+- {prf:ref}`thm-baire-category`: the Baire category theorem;
+- {prf:ref}`thm-baire-space-surjection`: continuous images of the Baire space;
+- {prf:ref}`thm-zero-dimensional`: zero-dimensional Polish spaces.
 
 :::{prf:definition} Polish space
 :label: def-polish-space

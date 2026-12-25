@@ -49,6 +49,8 @@ f\colon R^n\to R^n,\qquad f(\bar a)=(f_1(\bar a),\dots,f_n(\bar a)),
 is a \emph{polynomial map}. For $e=(e_1,\dots,e_n)\in\mathbb{N}^n$ one writes
 $\bar X^e=X_1^{e_1}\cdots X_n^{e_n}$.
 
+\subsection{The language of rings and the axioms}\label{sec:acf-axioms}
+
 \begin{definition}[Language of rings]\label{def:language-of-rings}
 \uses{def:first-order-language, def:first-order-structure,
 def:structure-homomorphism}
@@ -167,6 +169,8 @@ algebraically closed field of characteristic $p$, and a nonempty model of
 $\mathrm{ACF}_p$ by (3).
 \end{proof}
 
+\subsection{Classification of algebraically closed fields}\label{sec:acf-classification}
+
 The next two results are the algebra behind the classification.
 
 \begin{proposition}[Cardinality and transcendence bases]\label{prop:acf-transcendence-cardinality}
@@ -245,6 +249,8 @@ $|B|=|K|=|L|=|C|$. So $K$ and $L$ are isomorphic by
 Theorem~\ref{thm:acf-transcendence-isomorphism}.
 \end{proof}
 
+\subsection{Categoricity and completeness}\label{sec:acf-completeness}
+
 \begin{theorem}[Categoricity]\label{thm:acf-categorical}
 \uses{def:theory-acf, def:categorical-theory}
 Let $p$ be $0$ or a prime number. The theory $\mathrm{ACF}_p$ is $\kappa$-categorical
@@ -320,6 +326,8 @@ Theorem~\ref{thm:acf-complete} says that the characteristic is the only invarian
 two algebraically closed fields are elementarily equivalent if and only if they have
 the same characteristic.
 
+\subsection{The Lefschetz principle}\label{sec:lefschetz-principle}
+
 \begin{theorem}[Lefschetz principle]\label{thm:lefschetz-principle}
 \uses{def:theory-acf, def:semantic-consequence, def:satisfaction}
 For every $L_{\mathrm{ring}}$-sentence $\varphi$ the following conditions are
@@ -375,6 +383,8 @@ sentences $\neg(\underline{q}=0)$, for all prime numbers $q$, all hold in
 $\mathbb{C}$, and there is no algebraically closed field of positive characteristic
 in which all of them hold.
 \end{example}
+
+\subsection{The Ax--Grothendieck theorem}\label{sec:ax-grothendieck}
 
 The following lemma contains the only use of finite sets in the proof of the
 Ax--Grothendieck theorem: an injective map from a finite set to itself is surjective.
@@ -573,8 +583,8 @@ completeness without elimination of quantifiers
 \cite[Theorem~5.8.1, p.~59]{RobinsonA1951}, and deduced that a sentence which is true in the algebraically closed
 fields of characteristic $0$ is true in those of characteristic $p$ for all large $p$
 \cite{RobinsonA1951}. The proof from categoricity in Theorem~\ref{thm:acf-complete} became
-possible with the test of Łoś and Vaught of 1954 \cite{Los1954Categoricity}, \cite{Vaught1954}. It is
-the proof given by Marker, who also explains how decidability follows from completeness
+possible with the test of Łoś and Vaught of 1954 \cite{Los1954Categoricity}, \cite{Vaught1954},
+\cite[p.~319]{Hodges1993}. It is the proof given by Marker, who also explains how decidability follows from completeness
 \cite[Section~2.2]{Marker2002}. Tent and Ziegler mention this proof \cite[p.~25]{TentZiegler2012} and
 also obtain the completeness from the elimination of quantifiers
 \cite[Corollary~3.3.13]{TentZiegler2012}.

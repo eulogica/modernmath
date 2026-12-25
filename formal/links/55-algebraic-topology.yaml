@@ -1,0 +1,1009 @@
+# Formalisations of statements of the area Algebraic topology (55-XX)
+# (see formal/README.md).
+
+# Batch B1 of the import of general topology from Mathlib (issue 247): homotopy.
+
+def:homotopy:
+  - decl: [ContinuousMap.Homotopy, ContinuousMap.Homotopic, ContinuousMap.HomotopyRel, ContinuousMap.HomotopicRel, ContinuousMap.Nullhomotopic, ContinuousMap.HomotopyEquiv]
+    match: definition
+    note: >-
+      In Mathlib the parameter comes first: a homotopy is a continuous map on the product of the unit
+      interval and X. A homotopy equivalence is a structure that contains a homotopy inverse. The type
+      of the homotopies is distinguished from the proposition that there is one.
+    checked: 2026-12-24
+
+def:contractible-space:
+  - decl: [ContractibleSpace, contractible_iff_id_nullhomotopic]
+    match: definition
+    note: >-
+      Mathlib defines a contractible space to be a space that is homotopy equivalent to a one-point
+      space. The second declaration is the equivalence with the definition given here. A
+      null-homotopic identity map contains the choice of a point, so the space is not empty.
+    checked: 2026-12-24
+
+def:homotopy-groups:
+  - decl: [HomotopyGroup, HomotopyGroup.Pi, Cube.boundary, GenLoop.Homotopic, HomotopyGroup.group]
+    match: partial
+    note: >-
+      The groups for all n, with the coordinates of the cube indexed by an arbitrary set N. The product
+      has the opposite order.
+    checked: 2026-12-24
+  - decl: [FundamentalGroup]
+    match: partial
+    note: >-
+      The case n = 1. The fundamental group is defined as the group of the endomorphisms of a point in
+      the fundamental groupoid. So its product is that of the opposite group, by
+      FundamentalGroup.mul_def.
+    checked: 2026-12-24
+  - decl: [FundamentalGroup.map, FundamentalGroup.mapOfEq]
+    match: partial
+    note: >-
+      The induced homomorphisms for n = 1. The second declaration is for a point y with f(x) = y.
+    checked: 2026-12-24
+
+def:n-connected-space:
+  - decl: [SimplyConnectedSpace]
+    match: partial
+    note: >-
+      Simply connected spaces only. Mathlib defines them by the condition that the fundamental groupoid
+      is equivalent to the category with one object and one morphism.
+    checked: 2026-12-24
+
+def:cw-complex:
+  - decl: [Topology.CWComplex, Topology.RelCWComplex.skeleton, Topology.RelCWComplex.Subcomplex, Topology.RelCWComplex.Finite]
+    match: definition
+    note: >-
+      In Mathlib a CW complex is a subset of a topological space X, which need not be a Hausdorff space.
+      If it is one, then the subset is closed. The characteristic maps are defined on the unit balls of
+      the maximum norm. The skeletons and the subcomplexes are defined for relative CW complexes, and an
+      absolute CW complex is one with an empty base. A subcomplex is a closed set that is a union of
+      open cells. Mathlib has no name for the dimension of a CW complex.
+    checked: 2026-12-24
+
+prop:cw-basic:
+  - decl: [Topology.CWComplex.Subcomplex.mk', Topology.CWComplex.Subcomplex.instCWComplex]
+    match: partial
+    note: >-
+      Part (iii). The first declaration shows that a set is closed if it is the union of a family of
+      closed cells and of the open cells of the same family. In Mathlib a subcomplex is closed by
+      definition.
+    checked: 2026-12-24
+
+def:homotopy-in-class:
+  - decl: [ContinuousMap.HomotopyWith, ContinuousMap.HomotopicWith, ContinuousMap.HomotopyRel, ContinuousMap.HomotopicRel]
+    match: definition
+    note: >-
+      The set P is a predicate on the continuous maps. Homotopies relative to a set are defined as a
+      special case, with the predicate that the map agrees with the first map on the set.
+    checked: 2026-12-24
+  - decl: [ContinuousMap.HomotopicRel.fst_eq_snd, ContinuousMap.homotopicRel_empty]
+    match: partial
+    note: >-
+      The two remarks at the end: maps that are homotopic relative to A agree on A, and the case of the
+      empty set.
+    checked: 2026-12-24
+
+prop:homotopy-operations:
+  - decl: [ContinuousMap.Homotopic.equivalence, ContinuousMap.HomotopicRel.equivalence, ContinuousMap.HomotopicWith.refl, ContinuousMap.HomotopicWith.symm, ContinuousMap.HomotopicWith.trans]
+    match: partial
+    note: >-
+      Item (1). For homotopies in a class of maps the three properties are separate declarations.
+    checked: 2026-12-24
+  - decl: [ContinuousMap.Homotopic.comp, ContinuousMap.HomotopicRel.comp_continuousMap]
+    match: partial
+    note: >-
+      Item (2) without a set A, and for homotopies relative to A the case of equal maps g and g'.
+    checked: 2026-12-24
+  - decl: [ContinuousMap.Homotopic.pi, ContinuousMap.HomotopyRel.pi, ContinuousMap.Homotopic.prodMk, ContinuousMap.HomotopyRel.prod]
+    match: partial
+    note: >-
+      Item (3). The declarations for relative homotopies construct the homotopy. The last two are the
+      case of two factors.
+    checked: 2026-12-24
+  - decl: [ContinuousMap.Homotopic.piMap, ContinuousMap.Homotopic.prodMap]
+    match: partial
+    note: >-
+      Item (4), for arbitrary families and for two maps.
+    checked: 2026-12-24
+
+prop:homotopies-paths-of-maps:
+  - decl: [ContinuousMap.Homotopy.curry, ContinuousMap.Homotopy.curry_zero, ContinuousMap.Homotopy.curry_one]
+    match: partial
+    note: >-
+      Item (1): the continuous map from the unit interval to the space of continuous maps, and its two
+      end points. Item (2) is not stated for homotopies.
+    checked: 2026-12-24
+
+def:homotopy-type:
+  - decl: [ContinuousMap.HomotopyEquiv]
+    match: definition
+    note: >-
+      The structure consists of a map, a homotopy inverse, and the proofs that the two composites are
+      homotopic to the identity maps. Two spaces have the same homotopy type if this type is not empty.
+    checked: 2026-12-24
+
+prop:homotopy-equivalences:
+  - decl: [Homeomorph.toHomotopyEquiv, ContinuousMap.HomotopyEquiv.refl, ContinuousMap.HomotopyEquiv.symm, ContinuousMap.HomotopyEquiv.trans]
+    match: partial
+    note: >-
+      Item (1), without the claim on maps that are homotopic to f.
+    checked: 2026-12-24
+  - decl: [ContinuousMap.HomotopyEquiv.piCongrRight, ContinuousMap.HomotopyEquiv.prodCongr]
+    match: partial
+    note: >-
+      Item (4), for arbitrary families and for two maps. Items (2), (3), and (5) are not formalised.
+    checked: 2026-12-24
+
+prop:null-homotopic-maps:
+  - decl: [ContinuousMap.Nullhomotopic.comp_right, ContinuousMap.Nullhomotopic.comp_left]
+    match: partial
+    note: >-
+      Item (1).
+    checked: 2026-12-24
+  - decl: [ContinuousMap.homotopic_const_iff]
+    match: partial
+    note: >-
+      Item (2).
+    checked: 2026-12-24
+  - decl: [homotopic_of_indiscrete, nullhomotopic_of_indiscrete]
+    match: partial
+    note: >-
+      Item (3), and the consequence that a map into a nonempty space with the indiscrete topology is
+      null-homotopic.
+    checked: 2026-12-24
+
+thm:contractible-characterisations:
+  - decl: [contractible_iff_id_nullhomotopic, ContractibleSpace.hequiv_unit]
+    match: partial
+    note: >-
+      The equivalence of (a) and (b). Mathlib takes (b) as the definition. Conditions (c), (d), and (e)
+      are not formalised.
+    checked: 2026-12-24
+
+prop:contractible-permanence:
+  - decl: [ContinuousMap.HomotopyEquiv.contractibleSpace, ContinuousMap.HomotopyEquiv.contractibleSpace_iff, Homeomorph.contractibleSpace, Homeomorph.contractibleSpace_iff, ContractibleSpace.hequiv]
+    match: partial
+    note: >-
+      Item (2). The last declaration says that two contractible spaces are homotopy equivalent, not that
+      every continuous map between them is a homotopy equivalence. Item (1), item (4) for two factors,
+      and item (5) are instances without a name.
+    checked: 2026-12-24
+  - decl: [nullhomotopic_of_indiscrete]
+    match: partial
+    note: >-
+      Applied to the identity map this is item (5).
+    checked: 2026-12-24
+
+thm:star-convex-contractible:
+  - decl: [ContinuousMap.Homotopy.affine]
+    match: partial
+    note: >-
+      The homotopy of item (1) for the whole vector space in place of S, and without the set A.
+    checked: 2026-12-24
+  - decl: [StarConvex.contractibleSpace]
+    match: partial
+    note: >-
+      The contractibility in item (3). In Mathlib the centre of a star-convex set need not belong to the
+      set, which matters only for the empty set. That the homotopy fixes the centre is not stated.
+    checked: 2026-12-24
+  - decl: [Convex.contractibleSpace, RealTopologicalVectorSpace.contractibleSpace, Metric.contractibleSpace_ball, Metric.contractibleSpace_closedBall]
+    match: partial
+    note: >-
+      Item (4). The balls are those of a real seminormed space. Item (2) is not formalised.
+    checked: 2026-12-24
+
+def:locally-contractible-space:
+  - decl: [LocallyContractibleSpace, StronglyLocallyContractibleSpace]
+    match: definition
+    note: >-
+      The two definitions, with the same names.
+    checked: 2026-12-24
+
+prop:locally-contractible-spaces:
+  - decl: [StronglyLocallyContractibleSpace.locallyContractible, instLocallyPathConnectedSpace]
+    match: partial
+    note: >-
+      Item (1), where the second claim is formalised for strongly locally contractible spaces only.
+    checked: 2026-12-24
+  - decl: [Topology.IsOpenEmbedding.stronglyLocallyContractibleSpace, IsOpen.stronglyLocallyContractibleSpace]
+    match: partial
+    note: >-
+      Item (2) for strongly locally contractible spaces. The product of two such spaces is an instance
+      without a name. The rest of item (3) and item (4) are not formalised.
+    checked: 2026-12-24
+
+def:path-homotopy:
+  - decl: [Path.Homotopy, Path.Homotopic, Path.Homotopic.Quotient]
+    match: definition
+    note: >-
+      The parameter of the homotopy comes first, and the paths have fixed end points in their type. The
+      last declaration is the type of the homotopy classes of the paths from x to y.
+    checked: 2026-12-24
+
+prop:path-homotopy-operations:
+  - decl: [Path.Homotopic.equivalence]
+    match: partial
+    note: >-
+      Item (1).
+    checked: 2026-12-24
+  - decl: [Path.Homotopic.hcomp, Path.Homotopic.symm₂]
+    match: partial
+    note: >-
+      Item (2), for the concatenation and for the reversed paths.
+    checked: 2026-12-24
+  - decl: [Path.Homotopic.map]
+    match: partial
+    note: >-
+      Item (3).
+    checked: 2026-12-24
+  - decl: [Path.Homotopy.reparam]
+    match: partial
+    note: >-
+      Item (4), as the construction of a homotopy.
+    checked: 2026-12-24
+  - decl: [Path.Homotopic.piHomotopy, Path.Homotopic.proj_pi, Path.Homotopic.pi_proj]
+    match: partial
+    note: >-
+      Item (5). The first declaration is the construction of the homotopy. The other two say that the
+      homotopy classes of the paths in the product correspond to the families of homotopy classes in the
+      factors.
+    checked: 2026-12-24
+
+prop:path-homotopy-laws:
+  - decl: [Path.Homotopy.transAssoc, Path.Homotopic.Quotient.trans_assoc]
+    match: partial
+    note: >-
+      Item (1), for paths and for homotopy classes.
+    checked: 2026-12-24
+  - decl: [Path.Homotopy.reflTrans, Path.Homotopy.transRefl, Path.Homotopic.Quotient.refl_trans, Path.Homotopic.Quotient.trans_refl]
+    match: partial
+    note: >-
+      Item (2).
+    checked: 2026-12-24
+  - decl: [Path.Homotopy.reflTransSymm, Path.Homotopy.reflSymmTrans, Path.Homotopic.Quotient.trans_symm, Path.Homotopic.Quotient.symm_trans]
+    match: partial
+    note: >-
+      Item (3).
+    checked: 2026-12-24
+
+def:fundamental-groupoid:
+  - decl: [FundamentalGroupoid, FundamentalGroupoid.comp_eq, FundamentalGroupoid.id_eq_path_refl]
+    match: definition
+    note: >-
+      Mathlib writes the composite in the order of the paths. The structure of a groupoid is an instance
+      without a name.
+    checked: 2026-12-24
+  - decl: [FundamentalGroup, FundamentalGroup.one_def, FundamentalGroup.mul_def, FundamentalGroup.inv_def]
+    match: definition
+    note: >-
+      The isotropy group. Mathlib uses it as the definition of the fundamental group, with the product of
+      the groupoid, in which the second factor is traversed first.
+    checked: 2026-12-24
+
+ex:fundamental-groupoids:
+  - decl: [FundamentalGroupoid.punitEquivDiscretePUnit]
+    match: partial
+    note: >-
+      The case of a one-point space.
+    checked: 2026-12-24
+
+thm:fundamental-groupoid-functor:
+  - decl: [FundamentalGroupoid.map, FundamentalGroupoid.map_id, FundamentalGroupoid.map_comp, FundamentalGroupoid.fundamentalGroupoidFunctor]
+    match: partial
+    note: >-
+      Item (1).
+    checked: 2026-12-24
+  - decl: [Path.Homotopic.map_trans_evalAt, FundamentalGroupoidFunctor.homotopicMapsNatIso]
+    match: partial
+    note: >-
+      Item (2). The second declaration is the natural transformation; that it is an isomorphism is an
+      instance without a name.
+    checked: 2026-12-24
+  - decl: [FundamentalGroupoidFunctor.equivOfHomotopyEquiv]
+    match: partial
+    note: >-
+      The first claim of item (3), for two spaces in the same universe.
+    checked: 2026-12-24
+
+prop:fundamental-groupoid-products:
+  - decl: [FundamentalGroupoidFunctor.piIso, FundamentalGroupoidFunctor.prodIso]
+    match: same
+    note: >-
+      The isomorphism goes from the product of the groupoids to the groupoid of the product. Its inverse
+      is the functor given by the projections. The second declaration is the case of two factors.
+    checked: 2026-12-24
+
+prop:change-of-base-point:
+  - decl: [FundamentalGroup.fundamentalGroupMulEquivOfPath, FundamentalGroup.fundamentalGroupMulEquivOfPathConnected]
+    match: partial
+    note: >-
+      The isomorphism of item (1), and item (2). The other claims are not formalised.
+    checked: 2026-12-24
+
+thm:simply-connected-characterisations:
+  - decl: [SimplyConnectedSpace]
+    match: partial
+    note: >-
+      Condition (f), which is the definition in Mathlib.
+    checked: 2026-12-24
+  - decl: [simply_connected_iff_unique_homotopic, simply_connected_iff_paths_homotopic, simply_connected_iff_paths_homotopic', simply_connected_iff_loops_nullhomotopic]
+    match: partial
+    note: >-
+      The equivalence of (f) with (e), with (d), in two forms, and with (c). Conditions (a) and (b),
+      with the fundamental group, are not stated.
+    checked: 2026-12-24
+
+prop:simply-connected-permanence:
+  - decl: [ContinuousMap.HomotopyEquiv.simplyConnectedSpace, ContinuousMap.HomotopyEquiv.simplyConnectedSpace_iff]
+    match: partial
+    note: >-
+      Item (1).
+    checked: 2026-12-24
+  - decl: [SimplyConnectedSpace.ofContractible]
+    match: partial
+    note: >-
+      Item (2). Items (3) and (4) are not formalised.
+    checked: 2026-12-24
+
+def:simply-connected-set:
+  - decl: [IsSimplyConnected]
+    match: definition
+    note: >-
+      The same definition.
+    checked: 2026-12-24
+
+prop:simply-connected-sets:
+  - decl: [isSimplyConnected_iff_exists_homotopy_refl_forall_mem]
+    match: partial
+    note: >-
+      Item (1).
+    checked: 2026-12-24
+  - decl: [Topology.IsEmbedding.isSimplyConnected_image, Homeomorph.isSimplyConnected_image, Homeomorph.isSimplyConnected_preimage]
+    match: partial
+    note: >-
+      Item (2).
+    checked: 2026-12-24
+  - decl: [isSimplyConnected_smul_set_iff, isSimplyConnected_smul_set₀_iff]
+    match: partial
+    note: >-
+      Item (3), for a group that acts by homeomorphisms, and for the nonzero elements of a group with
+      zero. The first declaration has an additive version, which Lean generates from it and which gives
+      the translations.
+    checked: 2026-12-24
+
+# Second part of batch B1: loop spaces, homotopy groups, and H-spaces.
+
+def:loop-space:
+  - decl: [GenLoop, GenLoop.const, GenLoop.transAt, GenLoop.symmAt]
+    match: definition
+    note: >-
+      Mathlib indexes the coordinates of the cube by an arbitrary set N in place of the numbers from 1
+      to n. The topology is that of a subspace of the space of continuous maps with the compact-open
+      topology.
+    checked: 2026-12-24
+  - decl: [LoopSpace, genLoopEquivOfUnique]
+    match: partial
+    note: >-
+      The case n = 1. The loop space is defined as the space of the paths from x to x, and the second
+      declaration is its bijection with the 1-dimensional loops.
+    checked: 2026-12-24
+  - decl: [genLoopHomeoOfIsEmpty]
+    match: partial
+    note: >-
+      The remark after the definition: the 0-dimensional loops form a space that is homeomorphic to X.
+    checked: 2026-12-24
+
+prop:loop-space-maps:
+  - decl: [GenLoop.instContinuousEval, Path.continuous_uncurry_iff]
+    match: partial
+    note: >-
+      Item (1). The first declaration is the continuity of the evaluation map. The second is the
+      criterion for the continuity of a map into a loop space, for n = 1 and more generally for spaces
+      of paths.
+    checked: 2026-12-24
+  - decl: [GenLoop.congr]
+    match: partial
+    note: >-
+      The second claim of item (2), for a map that permutes the coordinates.
+    checked: 2026-12-24
+  - decl: [Path.continuous_trans, Path.continuous_symm]
+    match: partial
+    note: >-
+      Item (3) for n = 1, and more generally for spaces of paths.
+    checked: 2026-12-24
+  - decl: [GenLoop.transAt_distrib]
+    match: partial
+    note: >-
+      Item (5).
+    checked: 2026-12-24
+
+thm:iterated-loop-spaces:
+  - decl: [GenLoop.genLoopGenLoopEquiv]
+    match: partial
+    note: >-
+      The homeomorphism of item (1). Its compatibility with the operations is not stated.
+    checked: 2026-12-24
+  - decl: [GenLoop.toLoop, GenLoop.fromLoop, GenLoop.loopHomeo, GenLoop.fromLoop_trans_toLoop, GenLoop.fromLoop_symm_toLoop]
+    match: partial
+    note: >-
+      Item (2). The last two declarations are the compatibility with the operations.
+    checked: 2026-12-24
+
+prop:homotopy-classes-loop-spaces:
+  - decl: [homotopyGroupEquivZerothHomotopyOfIsEmpty, HomotopyGroup.pi0EquivZerothHomotopy]
+    match: partial
+    note: >-
+      Item (1) for n = 0.
+    checked: 2026-12-24
+  - decl: [GenLoop.homotopicTo, GenLoop.homotopicFrom, homotopyGroupEquivFundamentalGroup]
+    match: partial
+    note: >-
+      Item (2). The first two declarations are the two directions of the equivalence.
+    checked: 2026-12-24
+
+thm:eckmann-hilton:
+  - decl: [EckmannHilton.one, EckmannHilton.mul, EckmannHilton.mul_comm, EckmannHilton.mul_assoc, EckmannHilton.commMonoid, EckmannHilton.commGroup]
+    match: same
+    note: >-
+      The six declarations are the equality of the units, the equality of the operations, commutativity,
+      associativity, and the structures of a commutative monoid and of a commutative group.
+    checked: 2026-12-24
+
+thm:homotopy-group-structure:
+  - decl: [HomotopyGroup.auxGroup, HomotopyGroup.group, HomotopyGroup.one_def, HomotopyGroup.mul_spec, HomotopyGroup.inv_spec]
+    match: partial
+    note: >-
+      Item (1). The first declaration is the structure for the coordinate i. The product has the
+      opposite order: the product of the classes of p and q is the class of the loop that is given by q
+      and then by p.
+    checked: 2026-12-24
+  - decl: [HomotopyGroup.auxGroup_indep, HomotopyGroup.transAt_indep, HomotopyGroup.symmAt_indep]
+    match: partial
+    note: >-
+      Item (2).
+    checked: 2026-12-24
+  - decl: [HomotopyGroup.commGroup]
+    match: partial
+    note: >-
+      Item (3).
+    checked: 2026-12-24
+  - decl: [homotopyGroupEquivFundamentalGroup, HomotopyGroup.pi1MulEquivFundamentalGroup, HomotopyGroup.homotopyGroupOfUniqueMulEquivFundamentalGroup]
+    match: partial
+    note: >-
+      The first claim of item (4). The group structure is defined by transport along the first
+      declaration. The other two are the isomorphism with the fundamental group of X for n = 1.
+    checked: 2026-12-24
+
+prop:homotopy-groups-functorial:
+  - decl: [FundamentalGroup.map]
+    match: partial
+    note: >-
+      Item (1) for n = 1.
+    checked: 2026-12-24
+
+def:h-space:
+  - decl: [HSpace]
+    match: partial
+    note: >-
+      The definition of an H-space. Homotopy associativity, homotopy commutativity, and homotopy
+      inverses are not in Mathlib.
+    checked: 2026-12-24
+
+prop:h-space-constructions:
+  - decl: [IsTopologicalGroup.toHSpace, IsTopologicalGroup.hSpace, IsTopologicalGroup.one_eq_hSpace_e]
+    match: partial
+    note: >-
+      Item (1), except for the claims on associativity and inverses. The first declaration is for a
+      continuous multiplication with a unit, the second for a topological group.
+    checked: 2026-12-24
+  - decl: [HSpace.prod]
+    match: partial
+    note: >-
+      The first claim of item (2), for two factors.
+    checked: 2026-12-24
+
+thm:loop-space-h-group:
+  - decl: [Path.delayReflRight, Path.continuous_delayReflRight, Path.delayReflRight_zero, Path.delayReflRight_one, Path.delayReflLeft, Path.continuous_delayReflLeft, Path.delayReflLeft_zero, Path.delayReflLeft_one]
+    match: partial
+    note: >-
+      The claim of item (1) that the loop space is an H-space, for n = 1. The declarations are the
+      homotopies to the identity map. The structure of an H-space that is made of them is an instance
+      without a name.
+    checked: 2026-12-24
+
+thm:covering-homotopy:
+  - decl: [IsCoveringMap.exists_path_lifts, IsCoveringMap.eq_liftPath_iff, IsCoveringMap.liftPath_apply_one_eq_of_homotopicRel]
+    match: partial
+    note: >-
+      Part (i).
+    checked: 2026-12-24
+  - decl: [IsCoveringMap.injective_path_homotopic_map]
+    match: partial
+    note: >-
+      The case n = 1 of the first assertion of part (ii).
+    checked: 2026-12-24
+  - decl: [IsQuotientCoveringMap.fundamentalGroupToMulOpposite, IsQuotientCoveringMap.fundamentalGroupToMulOpposite_surjective, IsQuotientCoveringMap.ker_fundamentalGroupToMulOpposite, IsQuotientCoveringMap.ker_monodromyPerm]
+    match: partial
+    note: >-
+      The second assertion of part (ii), for the quotient map of a group action that is a covering map; the
+      group need not be finite. The homomorphism has values in the opposite group of G, because the product
+      of the fundamental group in Mathlib is that of the opposite group.
+    checked: 2026-12-24
+
+def:winding-number:
+  - decl: [AddCircle.windingNumber, AddCircle.windingNumber_eq_div]
+    match: partial
+    note: >-
+      The winding number of a loop in the circle of length p. In Mathlib it is defined on the
+      fundamental group, by an isomorphism with the integers, and the formula with a
+      lift is a theorem. Loops in the plane are not included.
+    checked: 2026-12-24
+
+thm:fundamental-group-circle:
+  - decl: [AddCircle.windingNumberIso, AddCircle.windingNumber_eq_div]
+    match: partial
+    note: >-
+      Part (1).
+    checked: 2026-12-24
+  - decl: [AddCircle.zsmulLoop, AddCircle.windingNumber_zsmulLoop]
+    match: partial
+    note: >-
+      The first assertion of part (2).
+    checked: 2026-12-24
+
+def:local-trivialisation:
+  - decl: [Bundle.Trivialization, Bundle.Trivialization.sourceHomeomorphBaseSetProd, Bundle.Trivialization.restrOpen]
+    match: definition
+    note: >-
+      The structure contains the open set U, which is called the base set, and an open partial
+      homeomorphism from E to the product of B and F whose source is the inverse image of U. The second
+      declaration is the homeomorphism of the definition, and the third is the restriction to a smaller
+      open set.
+    checked: 2026-12-24
+  - decl: [IsHomeomorphicTrivialFiberBundle]
+    match: partial
+    note: >-
+      The notion of a map that is trivial with fibre F.
+    checked: 2026-12-24
+
+def:fibre-bundle:
+  - decl: [FiberBundle]
+    match: definition
+    note: >-
+      In Mathlib the fibres are a family of topological spaces, the total space is the type of pairs that
+      consist of a point b of B and an element of the fibre over b, and the inclusions of the fibres are
+      required to be inducing maps. A set of local trivialisations and the choice of one of them at every
+      point of B are part of the structure.
+    checked: 2026-12-24
+
+prop:fibre-bundle-projection:
+  - decl: [FiberBundle.continuous_proj, FiberBundle.isOpenMap_proj, FiberBundle.surjective_proj, FiberBundle.isQuotientMap_proj]
+    match: partial
+    note: >-
+      Part (1).
+    checked: 2026-12-24
+  - decl: [Bundle.Trivialization.preimageSingletonHomeomorph, FiberBundle.homeomorphAt, FiberBundle.t0Space, FiberBundle.t1Space, FiberBundle.t2Space, FiberBundle.t3Space]
+    match: partial
+    note: >-
+      Part (2). The homeomorphism in the second declaration comes from the chosen local trivialisation at b.
+    checked: 2026-12-24
+  - decl: [FiberBundle.totalSpaceMk_isClosedEmbedding]
+    match: partial
+    note: >-
+      Part (3): the inclusion of the fibre in the total space is a closed embedding.
+    checked: 2026-12-24
+  - decl: [FiberBundle.isCoveringMap, IsFiberBundle.isCoveringMap]
+    match: partial
+    note: >-
+      The first assertion of part (5). The second declaration is about a map that has local
+      trivialisations at all points of the base.
+    checked: 2026-12-24
+
+prop:fibre-bundle-continuity:
+  - decl: [Bundle.Trivialization.tendsto_nhds_iff, FiberBundle.continuousAt_totalSpace, FiberBundle.continuousWithinAt_totalSpace]
+    match: partial
+    note: >-
+      Part (1). The first declaration is the assertion for limits along a filter and an arbitrary local
+      trivialisation. The other two use the chosen local trivialisation at the image of the point.
+    checked: 2026-12-24
+  - decl: [FiberBundle.continuousAt_section, FiberBundle.continuousWithinAt_section]
+    match: partial
+    note: >-
+      Part (2), for the chosen local trivialisation at the point.
+    checked: 2026-12-24
+  - decl: [Bundle.Trivialization.continuousAt_of_comp_right]
+    match: partial
+    note: >-
+      Part (3), one direction, at a point: if the composite of g and the inverse of h is continuous at the
+      image of a point, then g is continuous at this point.
+    checked: 2026-12-24
+
+prop:coordinate-changes:
+  - decl: [Bundle.Trivialization.coordChange, Bundle.Trivialization.coordChange_same, Bundle.Trivialization.coordChange_coordChange, Bundle.Trivialization.coordChange_apply_snd, Bundle.Trivialization.continuous_coordChange, Bundle.Trivialization.coordChangeHomeomorph]
+    match: partial
+    note: >-
+      The coordinate change at a point b, the identities (i) and (ii), and the homeomorphism of F. The
+      continuity is that for a fixed point b.
+    checked: 2026-12-24
+
+lem:gluing-trivialisations:
+  - decl: [Bundle.Trivialization.piecewise, Bundle.Trivialization.piecewiseLe, Bundle.Trivialization.disjointUnion]
+    match: partial
+    note: >-
+      The first declaration glues two local trivialisations that agree over the frontier of a set. The
+      second is the case in which B is linearly ordered and the sets A and A' meet in one point. The third
+      is the case of two disjoint open sets.
+    checked: 2026-12-24
+
+thm:bundles-over-intervals:
+  - decl: [FiberBundle.exists_trivialization_Icc_subset]
+    match: partial
+    note: >-
+      Part (1), for a conditionally complete linear order with the order topology.
+    checked: 2026-12-24
+
+def:pullback-bundle:
+  - decl: [Bundle.Pullback, Pullback.TotalSpace.topologicalSpace, Bundle.Pullback.lift, FiberBundle.Prod.topologicalSpace]
+    match: partial
+    note: >-
+      The pullback and the fibre product of families of fibres, with the topologies on their total spaces.
+      The topology of the pullback is the coarsest one for which the projection and the canonical map are
+      continuous. The restriction to a set is treated in Mathlib as the restriction of a map to an inverse image.
+    checked: 2026-12-24
+
+prop:pullback-bundles:
+  - decl: [inducing_pullbackTotalSpaceEmbedding, Pullback.continuous_proj, Pullback.continuous_lift]
+    match: partial
+    note: >-
+      The map from the pullback to the product of the new base and E is an inducing map. This is the
+      first assertion of part (1).
+    checked: 2026-12-24
+  - decl: [Bundle.Trivialization.pullback, FiberBundle.pullback]
+    match: partial
+    note: >-
+      Part (3), for nonempty fibres.
+    checked: 2026-12-24
+  - decl: [Bundle.Trivialization.restrictPreimage]
+    match: partial
+    note: >-
+      The restriction of a local trivialisation over U to a set A that meets U, as in the second assertion of part (5).
+    checked: 2026-12-24
+
+prop:products-of-fibre-bundles:
+  - decl: [Bundle.Trivialization.prod, FiberBundle.prod]
+    match: partial
+    note: >-
+      The first two assertions of part (2).
+    checked: 2026-12-24
+  - decl: [Bundle.Trivialization.compHomeomorph, Bundle.Trivialization.homeomorphComp, Bundle.Trivialization.transFiberHomeomorph]
+    match: partial
+    note: >-
+      Part (3), for one local trivialisation and one homeomorphism at a time.
+    checked: 2026-12-24
+
+def:system-of-coordinate-changes:
+  - decl: [FiberBundleCore]
+    match: definition
+    note: >-
+      In Mathlib the coordinate changes are maps on all of B and F, with conditions only over the
+      intersections, and an index i with b in the i-th set is chosen for every point b of B.
+    checked: 2026-12-24
+
+thm:bundle-from-coordinate-changes:
+  - decl: [FiberBundleCore.fiberBundle, FiberBundleCore.localTriv, FiberBundleCore.toTopologicalSpace]
+    match: partial
+    note: >-
+      Part (1). In Mathlib every fibre is F, and the total space is the product set with the topology that
+      is generated by the open sets of the local trivialisations.
+    checked: 2026-12-24
+
+prop:sections-from-coordinate-changes:
+  - decl: [FiberBundleCore.continuous_const_section]
+    match: partial
+    note: >-
+      Part (2), for the fibre bundle that is constructed from the coordinate changes.
+    checked: 2026-12-24
+
+thm:topology-from-trivialisations:
+  - decl: [FiberPrebundle, FiberPrebundle.totalSpaceTopology, FiberPrebundle.trivializationOfMemPretrivializationAtlas, FiberPrebundle.toFiberBundle]
+    match: partial
+    note: >-
+      The existence in part (1), with part (3) as a condition of the structure: in Mathlib the fibres have
+      topologies, and the inclusions of the fibres followed by the local trivialisations are inducing maps.
+    checked: 2026-12-24
+  - decl: [FiberPrebundle.continuousOn_of_comp_right]
+    match: partial
+    note: >-
+      Part (2), the assertion that g is continuous, for an open set A.
+    checked: 2026-12-24
+
+lem:operator-norm-continuity:
+  - decl: [Continuous.clm_comp, Continuous.clm_apply]
+    match: general
+    note: >-
+      Part (1), over an arbitrary nontrivially normed field.
+    checked: 2026-12-24
+  - decl: [continuous_clm_apply]
+    match: general
+    note: >-
+      Part (2), over a complete nontrivially normed field. The declaration states an equivalence.
+    checked: 2026-12-24
+  - decl: [ContinuousLinearEquiv.isOpen, contDiffAt_map_inverse, ContinuousLinearEquiv.ofBijective]
+    match: general
+    note: >-
+      Part (3), for the identity map of the space of operators in the place of S. The second declaration
+      says that the inversion is a smooth function near every invertible operator, so it is continuous
+      there, and the third contains the fact that a bijective operator is invertible.
+    checked: 2026-12-24
+
+def:vector-bundle:
+  - decl: [Bundle.Trivialization.IsLinear, VectorBundle, Bundle.Trivial.vectorBundle]
+    match: definition
+    note: >-
+      The class VectorBundle is a property of a fibre bundle whose fibres are vector spaces: the elements
+      of its atlas are linear, and the coordinate changes are continuous for the operator norm. The
+      scalars form a nontrivially normed field. The last declaration is the product bundle. The rank and
+      the compatibility of a local trivialisation with an atlas have no names in Mathlib.
+    checked: 2026-12-24
+
+prop:linear-coordinate-changes:
+  - decl: [Bundle.Trivialization.coordChangeL, Bundle.Trivialization.coe_coordChangeL', Bundle.Trivialization.mk_coordChangeL]
+    match: partial
+    note: >-
+      Part (1). In Mathlib the coordinate change at a point outside the intersection of the two open sets
+      is the identity map.
+    checked: 2026-12-24
+
+prop:vector-bundle-fibres:
+  - decl: [Bundle.Trivialization.continuousLinearEquivAt, VectorBundle.continuousLinearEquivAt, VectorBundle.completeSpace]
+    match: partial
+    note: >-
+      Part (1): the linear homeomorphism of a fibre onto F, and the completeness of the fibres.
+    checked: 2026-12-24
+  - decl: [VectorBundle.finrank_eq, VectorBundle.finiteDimensional]
+    match: partial
+    note: >-
+      Part (2).
+    checked: 2026-12-24
+  - decl: [Bundle.zeroSection, Bundle.Trivialization.continuous_zeroSection]
+    match: partial
+    note: >-
+      The zero section of part (4).
+    checked: 2026-12-24
+
+thm:vector-bundle-from-trivialisations:
+  - decl: [VectorPrebundle, VectorPrebundle.toFiberBundle, VectorPrebundle.toVectorBundle, VectorPrebundle.totalSpaceTopology]
+    match: partial
+    note: >-
+      The existence of the topology. In Mathlib the fibres have topologies, and the inclusions of the
+      fibres followed by the local trivialisations are inducing maps.
+    checked: 2026-12-24
+
+thm:vector-bundle-from-coordinate-changes:
+  - decl: [VectorBundleCore, VectorBundleCore.fiberBundle, VectorBundleCore.vectorBundle, VectorBundleCore.localTriv, VectorBundleCore.localTriv_coordChange_eq]
+    match: partial
+    note: >-
+      The existence. In Mathlib every fibre is F, and an index i with b in the i-th set is chosen for
+      every point b of B. The last declaration says that the bundle has the given coordinate changes.
+    checked: 2026-12-24
+
+prop:pullback-vector-bundles:
+  - decl: [Bundle.Trivialization.pullback_linear, VectorBundle.pullback]
+    match: partial
+    note: >-
+      Part (1). The formula for the coordinate changes is in the proof of the second declaration.
+    checked: 2026-12-24
+
+def:direct-sum-vector-bundles:
+  - decl: [VectorBundle.prod]
+    match: definition
+    note: >-
+      The direct sum of two families of vector spaces with the topology of the fibre product on its total
+      space. The norm on the product of the two model fibres is the maximum of the norms.
+    checked: 2026-12-24
+
+prop:direct-sums-vector-bundles:
+  - decl: [Bundle.Trivialization.prod.isLinear, VectorBundle.prod, Bundle.Trivialization.coordChangeL_prod]
+    match: partial
+    note: >-
+      Part (1).
+    checked: 2026-12-24
+
+thm:bundle-of-linear-maps:
+  - decl: [Bundle.ContinuousLinearMap.vectorPrebundle, Bundle.ContinuousLinearMap.vectorBundle, Bundle.Pretrivialization.continuousLinearMapCoordChange_apply]
+    match: partial
+    note: >-
+      Part (1) without the uniqueness of the topology, also for semilinear maps.
+    checked: 2026-12-24
+  - decl: [continuousAt_hom_bundle, Continuous.clm_bundle_apply]
+    match: partial
+    note: >-
+      The first declaration is the criterion that is used for part (2): a map to the bundle of linear maps
+      is continuous at a point if and only if its projection and its expression in the local
+      trivialisations are. The second declaration is the evaluation in part (3), for continuous families
+      of linear maps and of vectors.
+    checked: 2026-12-24
+
+def:dual-vector-bundle:
+  - decl: [Bundle.ContinuousLinearMap.topologicalSpaceTotalSpace, Bundle.ContinuousLinearMap.vectorBundle]
+    match: definition
+    note: >-
+      The bundle of linear maps. The dual bundle is the case in which the second bundle is the product
+      bundle with the field as its fibre. It has no name of its own in Mathlib.
+    checked: 2026-12-24
+
+prop:bundle-of-alternating-maps:
+  - decl: [Bundle.ContinuousAlternatingMap.vectorPrebundle, Bundle.ContinuousAlternatingMap.instVectorBundle, Bundle.Pretrivialization.continuousAlternatingMapCoordChange_apply]
+    match: partial
+    note: >-
+      Part (1) without the uniqueness of the topology, for a finite index set in the place of the numbers
+      from 1 to k.
+    checked: 2026-12-24
+
+def:riemannian-metric-vector-bundle:
+  - decl: [Bundle.ContinuousRiemannianMetric, IsContinuousRiemannianBundle]
+    match: definition
+    note: >-
+      In the first structure, condition (i) says that the unit ball of the inner product on a fibre is
+      bounded in the topology of the fibre, and condition (ii) says that the inner products form a
+      continuous section of the bundle of linear maps from E to its dual bundle. The second declaration is
+      the same condition for fibres that are given as inner product spaces.
+    checked: 2026-12-24
+
+prop:riemannian-metric-continuity:
+  - decl: [Continuous.inner_bundle, ContinuousAt.inner_bundle]
+    match: partial
+    note: >-
+      Part (2), for two continuous maps from a topological space to E with the same projection to B.
+    checked: 2026-12-24
+
+prop:riemannian-metric-comparison:
+  - decl: [eventually_norm_symmL_trivializationAt_self_comp_lt, eventually_norm_symmL_trivializationAt_comp_self_lt]
+    match: general
+    note: >-
+      Part (1). The norms of the linear homeomorphism from the fibre over b onto the fibre over b_0 that
+      is given by h, and of its inverse, are less than r for all b near b_0. In Mathlib h is the element of
+      the atlas that is chosen for b_0 in the structure of a fibre bundle, and every element of the atlas
+      over an open set that contains b_0 can be chosen.
+    checked: 2026-12-24
+  - decl: [eventually_norm_trivializationAt_lt, eventually_norm_symmL_trivializationAt_lt]
+    match: general
+    note: >-
+      Part (2), with two constants.
+    checked: 2026-12-24
+
+# Background for the import of l1-homology and bounded cohomology.
+
+def:singular-homology:
+  - decl: [AlgebraicTopology.singularChainComplexFunctor, AlgebraicTopology.singularHomologyFunctor]
+    match: partial
+    note: >-
+      Homology only, with coefficients in an object of a category with coproducts. The complex is
+      defined through the singular simplicial set of the space.
+    checked: 2026-12-25
+  - decl: [TopCat.singularCochainComplex, TopCat.singularCohomology, TopCat.singularCohomologyMap]
+    source: tauceti
+    match: general
+    note: >-
+      Cohomology, as the cohomology of the morphisms from the singular chains to a coefficient
+      object.
+    checked: 2026-12-25
+
+prop:singular-homology-components:
+  - decl: [TopCat.singularHomology₀Iso, AlgebraicTopology.singularChainComplexFunctorIsoOfTotallyDisconnectedSpace]
+    match: partial
+    note: >-
+      The first declaration is part (2) for homology. The second one computes the complex of a
+      totally disconnected space, such as a point.
+    checked: 2026-12-25
+  - decl: [TauCeti.isColimitCofanSingularHomology, TauCeti.isLimitFanSingularCohomology, TauCeti.singularCohomologyPointZeroIso]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are the analogues of part (1) for a disjoint union of spaces, which
+      is the space itself only if its path components are open. The third one is part of (3), for
+      cohomology in degree zero.
+    checked: 2026-12-25
+
+thm:homology-homotopy-invariance:
+  - decl: TopCat.Homotopy.congr_homologyMap_singularChainComplexFunctor
+    match: partial
+    note: >-
+      Part (2) for homology.
+    checked: 2026-12-25
+  - decl: [ContinuousMap.Homotopic.homologyMap_eq, ContinuousMap.HomotopyEquiv.singularHomologyIso, TauCeti.isZero_singularHomologyFunctor_of_contractibleSpace, TopCat.Homotopy.congr_singularCohomologyMap, ContinuousMap.HomotopyEquiv.singularCohomologyIso, TauCeti.isZero_singularCohomology_of_contractibleSpace]
+    source: tauceti
+    match: partial
+    note: >-
+      Parts (2) and (3), and the vanishing in positive degrees in part (4), for homology and for
+      cohomology.
+    checked: 2026-12-25
+
+def:relative-homology:
+  - decl: [TopPair.singularChainComplex, TopPair.singularCohomology]
+    source: tauceti
+    match: same
+    note: >-
+      A pair is an embedding of spaces. The relative cochains are the morphisms from the relative
+      chains to the coefficient object, which are the cochains that vanish on the subspace.
+    checked: 2026-12-25
+
+prop:relative-homology:
+  - decl: [TopPair.singularHomologyδ, TopPair.singularHomology_exact_subspace, TopPair.singularHomology_exact_space, TopPair.singularHomology_exact_relative, TopPair.singularHomologyδ_naturality, TopPair.singularCohomology_exact_relative, TopPair.singularCohomology_exact_space, TopPair.singularCohomology_exact_subspace, TopPair.singularCohomologyδ_naturality, TopPair.Homotopy.congr_singularHomologyMap, TopPair.Homotopy.congr_singularCohomologyMap]
+    source: tauceti
+    match: same
+    note: >-
+      Exactness is stated at the three kinds of terms separately, for homology and for cohomology.
+      The last two declarations are part (2).
+    checked: 2026-12-25
+
+thm:small-chains:
+  - decl: [TauCeti.smallSingularChainHomotopyEquiv, TauCeti.smallSingularHomologyIso]
+    source: tauceti
+    match: partial
+    note: >-
+      For an open cover. Here it is enough that the interiors of the sets cover the space.
+    checked: 2026-12-25
+
+thm:excision:
+  - decl: [TopPair.isIso_singularHomologyMap_excisionMap, TopPair.isIso_singularHomologyMap_excisionMap_compl, TopPair.isIso_singularCohomologyMap_excisionMap, TopPair.isIso_singularCohomologyMap_excisionMap_compl]
+    source: tauceti
+    match: same
+    note: >-
+      The two forms of excision, for homology and for cohomology.
+    checked: 2026-12-25
+
+thm:mayer-vietoris:
+  - decl: [TopCat.mayerVietorisδ, TopCat.mayerVietoris_exact₁, TopCat.mayerVietoris_exact₂, TopCat.mayerVietoris_exact₃, TopCat.mayerVietorisδ_naturality, TopCat.singularCohomologyMayerVietorisδ, TopCat.singularCohomologyMayerVietoris_exact₁, TopCat.singularCohomologyMayerVietoris_exact₂, TopCat.singularCohomologyMayerVietoris_exact₃]
+    source: tauceti
+    match: partial
+    note: >-
+      For two open sets that cover the space. Here it is enough that their interiors cover it.
+    checked: 2026-12-25
+
+prop:homology-spheres:
+  - decl: [TauCeti.reducedSingularHomologySphereIso, TauCeti.isZero_reducedSingularHomologyFunctor_sphere_of_ne, TauCeti.isEmpty_homotopyEquiv_sphere_of_contractibleSpace]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1) in terms of reduced homology, which differs from homology in degree zero only, for
+      the unit sphere of a real inner product space of finite dimension. The third declaration is
+      the first statement of part (2).
+    checked: 2026-12-25
+
+thm:first-homology-fundamental-group:
+  - decl: [TauCeti.HurewiczOne.hurewiczHomologyAddEquiv, TauCeti.HurewiczOne.hurewiczHomologyAddEquiv_ofMul_of_mk]
+    source: tauceti
+    match: same
+    note: >-
+      The isomorphism from the abelianisation of the fundamental group, for a path-connected space,
+      and its value on the class of a loop.
+    checked: 2026-12-25
+
+prop:singular-universal-coefficients:
+  - decl: [TopCat.singularKronecker, TopCat.singularKronecker_naturality, TopCat.singularKronecker_surjective, TopCat.exact_singularExtToCohomology_singularKronecker, TopCat.singularUniversalCoefficientEquiv, TopCat.singularKroneckerEquivOne]
+    source: tauceti
+    match: partial
+    note: >-
+      For spaces without a subspace. The exact sequence holds over hereditary commutative rings, and
+      the last declaration is the isomorphism in degree one with the homomorphisms on the first
+      homology.
+    checked: 2026-12-25
+
+prop:singular-chains-covering:
+  - decl: [IsQuotientCoveringMap.singularChainsRepCoinvariantsTensorIso, IsQuotientCoveringMap.singularCochainComplexIsoLinearYonedaObj]
+    source: tauceti
+    match: partial
+    note: >-
+      The two isomorphisms of complexes. In the first one the coefficients are the ring, and in the
+      second one an arbitrary module.
+    checked: 2026-12-25
+
+thm:homology-aspherical-spaces:
+  - decl: [IsQuotientCoveringMap.singularHomologyIsoGroupHomology, IsQuotientCoveringMap.singularCohomologyIsoGroupCohomology, TauCeti.isQuotientCoveringMap_classifyingSpaceProj, TauCeti.instContractibleSpaceUniversalGSpace, TauCeti.classifyingSpaceFundamentalGroupMulEquiv]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are part (1), where the coefficients in homology are the ring. The
+      others are part (2), with the space constructed by Milnor, and its fundamental group.
+    checked: 2026-12-25

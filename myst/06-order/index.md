@@ -19,7 +19,8 @@ with its sub-areas and subjects. *06Axx Ordered sets* contains
 [incidence algebras and Möbius inversion](#sec-incidence-algebras).
 *06Fxx Ordered structures* runs from
 [partially ordered groups](#sec-po-groups) through
-[bi-orderable groups](#sec-bi-orderable),
+[bi-orderable groups](#sec-bi-orderable), among them
+[Chehata's group](#sec-chehatas-group),
 [Archimedean groups](#sec-archimedean), and
 [convex subgroups and Hahn's embedding theorem](#sec-convex-subgroups) to
 [lattice-ordered groups](#sec-l-groups), and then treats
@@ -77,8 +78,8 @@ chains {cite:p}`Holland1963`. The orders of fields had been treated by Artin and
 1927 {cite:p}`ArtinSchreier1927`, and lattice-ordered rings by Birkhoff and Pierce in 1956
 {cite:p}`BirkhoffPierce1956`.
 
-The Möbius function of a partially ordered set was found by Weisner in 1935, and Rota's paper of
-1964 began its systematic use in combinatorics (Notes to Chapter 3 of {cite}`Stanley2012`). More is
+The Möbius function of a partially ordered set was found by Weisner in 1935
+{cite:p}`Weisner1935`, and Rota's paper of 1964 began its systematic use in combinatorics (Notes to Chapter 3 of {cite}`Stanley2012`). More is
 said on the page about [incidence algebras](#sec-incidence-algebras).
 
 Fuchs collected the theory of ordered algebraic structures in a book of 1963 {cite:p}`Fuchs1963`,

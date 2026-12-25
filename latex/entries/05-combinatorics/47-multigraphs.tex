@@ -1,0 +1,217 @@
+\section{Multigraphs}\label{sec:multigraphs}
+
+In a multigraph two vertices can be joined by several edges, and an edge can join a vertex to itself. So an edge is not determined by its
+ends, and the edges are given as a set of their own. This page contains the definition of multigraphs, their subgraphs and the operations
+that produce them, the images under maps of the vertices, and the relation to graphs without loops and multiple edges.
+
+This page contains the following statements.
+\begin{itemize}
+\item Definition~\ref{def:multigraph}: multigraphs.
+\item Proposition~\ref{prop:multigraph-incidence}: a multigraph is determined by the incidence of vertices and edges.
+\item Example~\ref{ex:multigraphs}: multigraphs with one or two vertices, and the multigraph of a quiver.
+\item Definition~\ref{def:submultigraph}: subgraphs of multigraphs.
+\item Proposition~\ref{prop:submultigraph-compatible}: characterisation of subgraphs.
+\item Definition~\ref{def:multigraph-deletion}: restriction, deletion, and induced subgraphs.
+\item Proposition~\ref{prop:multigraph-deletion}: rules for these operations.
+\item Proposition~\ref{prop:closed-subgraph}: closed subgraphs.
+\item Proposition~\ref{prop:multigraph-meet}: the intersection of two multigraphs.
+\item Definition~\ref{def:multigraph-image}: the image of a multigraph under a map.
+\item Proposition~\ref{prop:multigraph-image}: rules for images.
+\item Definition~\ref{def:simple-multigraph}: simple multigraphs and the underlying graph.
+\item Proposition~\ref{prop:simple-multigraph}: simple multigraphs and graphs.
+\end{itemize}
+
+\begin{definition}[Multigraph]\label{def:multigraph}
+\origin{\cite[Section~1.10]{Diestel2025}}
+A \emph{multigraph} $G$ consists of a set $V(G)$ of \emph{vertices}, a set $E(G)$ of \emph{edges}, and a map that assigns to every edge
+$e$ a set of one or two vertices, the \emph{ends} of $e$. We say that $e$ is \emph{incident} with its ends, and that $e$ \emph{joins} $x$
+and $y$ if $\{x,y\}$ is the set of the ends of $e$. An edge with only one end $x$ is a \emph{loop} at $x$. Two edges are \emph{parallel}
+if they have the same ends. Two vertices $x$ and $y$ are \emph{adjacent} if there is an edge that joins $x$ and $y$. So a vertex is
+adjacent to itself if and only if there is a loop at this vertex. The multigraph is \emph{finite} if $V(G)$ and $E(G)$ are finite.
+\end{definition}
+
+\begin{proposition}[Incidence]\label{prop:multigraph-incidence}
+\uses{def:multigraph}
+Let $G$ and $H$ be multigraphs with the same set of vertices and the same set of edges. If every edge is incident in $G$ and in $H$ with
+the same vertices, then $G=H$.
+\end{proposition}
+
+\begin{proof}
+The set of the ends of an edge is the set of the vertices with which it is incident.
+\end{proof}
+
+\begin{example}[Small multigraphs, and the multigraph of a quiver]\label{ex:multigraphs}
+\uses{def:multigraph, def:quiver}
+\begin{enumerate}
+\item For every set $X$ there is the multigraph with the set $X$ of vertices and without edges.
+\item Let $u$ and $v$ be vertices, and let $F$ be a set. There is a multigraph with the set $\{u,v\}$ of vertices and the set $F$ of edges
+  in which every edge joins $u$ and $v$. For $u\neq v$ all its edges are parallel, and it has no loops. For $u=v$ all its edges are loops,
+  and it is called a \emph{bouquet}. A multigraph with exactly one vertex is a bouquet, because every edge has at least one end.
+\item Every quiver $Q$ gives a multigraph with the same vertices whose edges are the arrows of $Q$. The ends of an arrow are its source
+  and its target. Every multigraph arises in this way: for every edge that is not a loop we can choose which of its ends is the source.
+\end{enumerate}
+\end{example}
+
+\begin{definition}[Subgraph of a multigraph]\label{def:submultigraph}
+\uses{def:multigraph}
+\origin{\cite[Chapter~1, Section~1.2]{HandbookCombinatorics1995} for subgraphs and spanning subgraphs of finite graphs}
+Let $G$ be a multigraph. A \emph{subgraph} of $G$ is a multigraph $H$ with $V(H)\subseteq V(G)$ and $E(H)\subseteq E(G)$ such that every
+edge of $H$ has the same ends in $H$ and in $G$. We write $H\leq G$. The subgraph $H$ is
+\begin{itemize}
+\item \emph{spanning} if $V(H)=V(G)$;
+\item \emph{induced} if every edge of $G$ whose ends belong to $V(H)$ is an edge of $H$;
+\item \emph{closed} if every edge of $G$ that is incident with a vertex of $H$ is an edge of $H$.
+\end{itemize}
+\end{definition}
+
+The relation $\leq$ is a partial order. A closed subgraph is induced, because every edge has an end. A spanning subgraph that is induced
+is equal to $G$. Every component of a graph is a closed subgraph of it.
+
+\begin{proposition}[Characterisation of subgraphs]\label{prop:submultigraph-compatible}
+\uses{def:submultigraph}
+We call two multigraphs $G$ and $H$ \emph{compatible} if every element of $E(G)\cap E(H)$ has the same ends in $G$ and in $H$.
+\begin{enumerate}
+\item We have $H\leq G$ if and only if $G$ and $H$ are compatible, $V(H)\subseteq V(G)$, and $E(H)\subseteq E(G)$.
+\item Any two subgraphs of the same multigraph are compatible. So if $H$ and $K$ are subgraphs of $G$, then $H\leq K$ if and only if
+  $V(H)\subseteq V(K)$ and $E(H)\subseteq E(K)$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) If $E(H)\subseteq E(G)$, then $E(G)\cap E(H)=E(H)$, so the compatibility is the condition on the ends in
+Definition~\ref{def:submultigraph}. (2) An edge that belongs to two subgraphs of $G$ has in both of them the same ends as in $G$. The
+second statement follows from (1).
+\end{proof}
+
+\begin{definition}[Restriction, deletion, induced subgraph]\label{def:multigraph-deletion}
+\uses{def:submultigraph}
+\origin{\cite[Chapter~1, Section~1.2]{HandbookCombinatorics1995} for the deletion of edges and vertices from finite graphs}
+Let $G$ be a multigraph, let $F$ be a set, and let $X\subseteq V(G)$.
+\begin{enumerate}
+\item The \emph{restriction} $G|F$ is the spanning subgraph of $G$ with the edge set $E(G)\cap F$.
+\item The graph $G-F$ is the spanning subgraph of $G$ with the edge set $E(G)\setminus F$. We write $G-e$ for $G-\{e\}$.
+\item The \emph{induced subgraph} $G[X]$ is the subgraph of $G$ with the vertex set $X$ whose edges are the edges of $G$ with all ends in
+  $X$. We write $G-X$ for $G[V(G)\setminus X]$.
+\end{enumerate}
+\end{definition}
+
+It is always clear from the context whether $G-F$ refers to a set of edges or to a set of vertices.
+
+\begin{proposition}[Rules for restriction and deletion]\label{prop:multigraph-deletion}
+\uses{def:multigraph-deletion}
+Let $G$ and $H$ be multigraphs, and let $F$ and $F'$ be sets.
+\begin{enumerate}
+\item We have $G|F=G-(E(G)\setminus F)$ and $G-F=G|(E(G)\setminus F)$.
+\item We have $(G|F)|F'=G|(F\cap F')$ and $(G-F)-F'=G-(F\cup F')$.
+\item We have $G|F=G$ if and only if $E(G)\subseteq F$.
+\item If $H\leq G$, then $H|F\leq G|F$ and $H-F\leq G-F$. If $F\subseteq F'$, then $G|F\leq G|F'$.
+\item We have $G[V(G)]=G$ and $G-\emptyset=G$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:submultigraph-compatible}
+In (1), (2), (3), and (5) all multigraphs are subgraphs of $G$. By Proposition~\ref{prop:submultigraph-compatible} it is enough to compare
+their sets of vertices and edges, and this is a statement about sets. In (4) all multigraphs are subgraphs of $G$ as well, and the
+inclusions are clear.
+\end{proof}
+
+\begin{proposition}[Closed subgraphs]\label{prop:closed-subgraph}
+\uses{def:submultigraph, def:multigraph-deletion}
+Let $H$ be a subgraph of a multigraph $G$.
+\begin{enumerate}
+\item Suppose that $H$ is closed, and let $e$ be an edge of $G$ that joins $x$ and $y$. Then $x\in V(H)$ if and only if $y\in V(H)$, and
+  also if and only if $e\in E(H)$.
+\item Suppose that $H$ is induced. Then $H$ is closed if and only if no vertex of $H$ is adjacent in $G$ to a vertex that does not belong
+  to $H$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) If $x\in V(H)$, then $e\in E(H)$, because $H$ is closed. If $e\in E(H)$, then the ends of $e$ belong to $V(H)$. The same holds for
+$y$.
+
+(2) If $H$ is closed, then the condition holds by (1). Conversely, let $e$ be an edge of $G$ that is incident with a vertex $x$ of $H$,
+and let it join $x$ and $y$. By the condition $y\in V(H)$. Since $H$ is induced, $e\in E(H)$.
+\end{proof}
+
+\begin{proposition}[Intersection]\label{prop:multigraph-meet}
+\uses{def:submultigraph, prop:submultigraph-compatible}
+Let $G$ and $H$ be multigraphs. Let $G\wedge H$ be the multigraph with the vertex set $V(G)\cap V(H)$ whose edges are the elements of
+$E(G)\cap E(H)$ that have the same ends in $G$ and in $H$. Then $G\wedge H$ is a subgraph of $G$ and of $H$, and every multigraph that is
+a subgraph of $G$ and of $H$ is a subgraph of $G\wedge H$. If $G$ and $H$ are compatible, then $E(G\wedge H)=E(G)\cap E(H)$.
+\end{proposition}
+
+\begin{proof}
+The ends of an edge of $G\wedge H$ belong to $V(G)$ and to $V(H)$, so $G\wedge H$ is a multigraph, and it is a subgraph of $G$ and of $H$.
+If $K\leq G$ and $K\leq H$, then every edge of $K$ has the same ends in $G$, in $H$, and in $K$. So it is an edge of $G\wedge H$, and
+$K\leq G\wedge H$. The last statement is clear.
+\end{proof}
+
+So any two multigraphs have a greatest lower bound for the order $\leq$. In general they have no upper bound: if some element of
+$E(G)\cap E(H)$ has different ends in $G$ and in $H$, then no multigraph contains both.
+
+\begin{definition}[Image of a multigraph]\label{def:multigraph-image}
+\uses{def:multigraph}
+Let $G$ be a multigraph, and let $f\colon V(G)\to W$ be a map. The \emph{image} $f(G)$ is the multigraph with the vertex set $f(V(G))$ and
+the edge set $E(G)$ in which an edge that joins $x$ and $y$ in $G$ joins $f(x)$ and $f(y)$.
+\end{definition}
+
+So $f$ identifies vertices, and no edge gets lost. An edge that joins different vertices $x$ and $y$ becomes a loop if $f(x)=f(y)$.
+
+\begin{proposition}[Rules for images]\label{prop:multigraph-image}
+\uses{def:multigraph-image, def:submultigraph}
+Let $G$ be a multigraph, and let $f\colon V(G)\to W$ and $g\colon W\to W'$ be maps.
+\begin{enumerate}
+\item We have $g(f(G))=(g\circ f)(G)$, where $g(f(G))$ is the image of $f(G)$ under the restriction of $g$ to $f(V(G))$. The image of $G$
+  under the identity map of $V(G)$ is $G$.
+\item An edge $e$ is incident with $x$ in $f(G)$ if and only if it is incident in $G$ with some vertex $v$ such that $f(v)=x$. Two
+  elements $x$ and $y$ of $W$ are adjacent in $f(G)$ if and only if there are adjacent vertices $v$ and $w$ of $G$ with $f(v)=x$ and
+  $f(w)=y$.
+\item If $H\leq G$, then the image of $H$ under the restriction of $f$ to $V(H)$ is a subgraph of $f(G)$. It is a spanning subgraph if $H$
+  is a spanning subgraph of $G$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+If $\{v,w\}$ is the set of the ends of $e$ in $G$, then $\{f(v),f(w)\}$ is the set of its ends in $f(G)$. All statements follow from this.
+\end{proof}
+
+\begin{definition}[Simple multigraph, underlying graph]\label{def:simple-multigraph}
+\uses{def:multigraph, def:graph}
+A multigraph is \emph{simple} if it has no loops and no two different parallel edges. The \emph{underlying graph} of a multigraph $G$ is
+the graph with the vertex set $V(G)$ in which two different vertices are adjacent if they are adjacent in $G$.
+\end{definition}
+
+\begin{proposition}[Simple multigraphs and graphs]\label{prop:simple-multigraph}
+\uses{def:simple-multigraph, def:submultigraph, def:subgraph}
+\origin{\cite[Section~1.10]{Diestel2025} for the second part}
+\begin{enumerate}
+\item Every subgraph of a multigraph without loops has no loops, and every subgraph of a simple multigraph is simple.
+\item Every graph $\Gamma$ is a simple multigraph, in which the ends of an edge $\{x,y\}$ are $x$ and $y$. Its underlying graph is
+  $\Gamma$. If $G$ is a simple multigraph and $\Gamma$ is its underlying graph, then the map that assigns to every edge of $G$ the set of
+  its ends is a bijection from $E(G)$ to $E(\Gamma)$.
+\item If $H$ is a spanning subgraph of a multigraph $G$, then the underlying graph of $H$ is a subgraph of the underlying graph of $G$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) and (3) hold because an edge of a subgraph has the same ends in the larger multigraph. In (2) the first two statements are clear. If
+$G$ is simple, then every edge has two ends, and these are adjacent in $\Gamma$. The map is injective, because there are no two different
+parallel edges, and it is surjective by the definition of $\Gamma$.
+\end{proof}
+
+\history
+
+In the book of Diestel, a graph has no loops and no multiple edges, and multigraphs are introduced as a different notion. He allows
+multigraphs where they arise more naturally than graphs, for example when an edge is contracted, because parallel edges and loops can
+arise in this way \cite[Section~1.10]{Diestel2025}. The words are not used uniformly. In the \emph{Handbook of Combinatorics} a graph can
+have loops and multiple edges, a multigraph is a graph without loops, and a graph with neither loops nor multiple edges is called simple
+\cite[Chapter~1, Section~1.1]{HandbookCombinatorics1995}.
+
+% formalisation-note
+
+The results of this page are formalised in Mathlib by Peter Nelson and Jun Kwon in the folder \texttt{Mathlib/Combinatorics/Graph}, in the
+files \texttt{Basic.lean}, \texttt{Subgraph.lean}, \texttt{Delete.lean}, \texttt{Lattice.lean}, \texttt{Maps.lean}, and
+\texttt{Simple.lean}. The vertices and the edges of a multigraph are given there by subsets of two types, and the ends of the edges by a
+relation between edges and pairs of vertices.

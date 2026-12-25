@@ -60,7 +60,8 @@ of $B_0$ in $G$. So they are disjoint, and $G$ contains a copy of $K_{s,t}$, a c
 
 \begin{theorem}[Upper bound for the Zarankiewicz numbers]\label{thm:zarankiewicz-bound}
 \uses{def:zarankiewicz-number}
-\origin{\cite[Chapter~23, Lemma~1.3.1 and Theorem~1.3.2]{HandbookCombinatorics1995}}
+\origin{\cite[Chapter~23, Lemma~1.3.1 and Theorem~1.3.2]{HandbookCombinatorics1995};
+  see also \cite[(1.5), p.~50, and Section~4, pp.~53--54]{KovariSosTuran1954}}
 Let $m\geq1$, $s,t\geq1$, and $n\geq t$ be integers. Then
 \[
 z(m,n;s,t)\leq(s-1)^{1/t}(n-t+1)\,m^{1-1/t}+(t-1)\,m.
@@ -93,7 +94,7 @@ So $y\leq(s-1)^{1/t}(n-t+1)\,m^{-1/t}+t-1$, and the assertion follows because $z
 
 \begin{corollary}[Kővári--Sós--Turán theorem]\label{cor:kovari-sos-turan}
 \uses{def:extremal-number, def:turan-density, def:bipartite-graph}
-\origin{\cite[Theorems~1.4.2 and~1.4.3]{Zhao2023}}
+\origin{\cite[Theorems~1.4.2 and~1.4.3]{Zhao2023}; see also \cite[(3.1), p.~52]{KovariSosTuran1954}}
 \begin{enumerate}
 \item Let $s,t\geq1$ and $n\geq t$ be integers. Then
   \[
@@ -118,16 +119,31 @@ $n^{2-1/t}$ and $\binom n2$ converges to $0$.
 \history
 
 According to the \emph{Handbook of combinatorics}, Zarankiewicz asked in 1951 for the numbers in the cases $s=t=3$ and
-$m=n=4,5,6$, and the general problem was named after him \cite[Chapter~23, Section~1.3]{HandbookCombinatorics1995}. Zhao
-attributes the bound of Corollary~\ref{cor:kovari-sos-turan} to a paper of Kővári, Sós, and Turán from 1954
-\cite[Section~1.4]{Zhao2023}. We have not seen the papers of 1951 and 1954. The proof given here, which counts the pairs
-$(x,T)$, is the one of the \emph{Handbook}. There only one of the two positions of $K_{s,t}$ is forbidden, and the proof
-bounds this larger number. Definition~\ref{def:zarankiewicz-number}, in which both positions are forbidden, is the one of
-Diestel \cite[Chapter~7, Exercise~11]{Diestel2025}.
+$m=n=4,5,6$, and the general problem was named after him \cite[Chapter~23, Section~1.3]{HandbookCombinatorics1995}. We
+have not seen the paper of 1951.
 
-The \emph{Handbook} says that Theorem~\ref{thm:zarankiewicz-bound} is conjectured to be essentially best possible for
-$m=n$ and $s=t$ \cite[Chapter~23, Section~1.3]{HandbookCombinatorics1995}. Zhao states a conjecture of the same kind for the
-extremal numbers of $K_{s,t}$ \cite[Conjecture~1.4.4]{Zhao2023}.
+Kővári, Sós, and Turán treated the case $m=n$ and $s=t$ in 1954. For $2\leq t\leq n-1$ they proved that
+$z(n,n;t,t)\leq(t-1)^{1/t}n^{2-1/t}+tn$ \cite[(1.5), p.~50, and Section~4, pp.~53--54]{KovariSosTuran1954}. In their
+inequality (1.5) the exponent $1/t$ is printed as $t$; it is right in (4.1), at the beginning of the proof. The bound of
+Theorem~\ref{thm:zarankiewicz-bound} for $m=n$ and $s=t$ has the same main term and is slightly smaller. They deduced that
+a graph with $n\geq2t$ vertices that contains no copy of $K_{t,t}$ has at most
+$\frac12\bigl((t-1)^{1/t}n^{2-1/t}+tn+1\bigr)$ edges \cite[(3.1), p.~52]{KovariSosTuran1954}. This is the case $s=t$ of
+Corollary~\ref{cor:kovari-sos-turan}(1), again with a slightly larger term of lower order. They remark, without
+proof, that the same reasoning applies to other values of $m$, $n$, $s$, and $t$
+\cite[pp.~51--52]{KovariSosTuran1954}. Corollary~\ref{cor:kovari-sos-turan}(2) is not in the paper. A note says that Erdős found most of the results independently
+\cite[p.~50, note~3]{KovariSosTuran1954}. Zhao attributes the bound of Corollary~\ref{cor:kovari-sos-turan} to this paper
+\cite[Section~1.4]{Zhao2023}.
+
+The proof given here, which counts the pairs $(x,T)$, is the one of the \emph{Handbook}. There only one of the two
+positions of $K_{s,t}$ is forbidden, and the proof bounds this larger number. The proof of 1954 counts the same pairs, with
+Hölder's inequality in place of the convexity of $f$. Definition~\ref{def:zarankiewicz-number}, in which both positions are
+forbidden, is the one of Diestel \cite[Chapter~7, Exercise~11]{Diestel2025}.
+
+Kővári, Sós, and Turán proved that $z(n,n;2,2)/n^{3/2}$ converges to $1$, and thought it very probable that the exponent
+$2-1/t$ is the right one for $z(n,n;t,t)$ also if $t>2$ \cite[(1.3), p.~50, and Sections~5 and~6,
+pp.~54--56]{KovariSosTuran1954}. The \emph{Handbook} says that Theorem~\ref{thm:zarankiewicz-bound} is conjectured to be
+essentially best possible for $m=n$ and $s=t$ \cite[Chapter~23, Section~1.3]{HandbookCombinatorics1995}. Zhao states a
+conjecture of the same kind for the extremal numbers of $K_{s,t}$ \cite[Conjecture~1.4.4]{Zhao2023}.
 
 % formalisation-note
 

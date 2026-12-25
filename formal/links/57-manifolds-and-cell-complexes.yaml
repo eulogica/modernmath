@@ -1,0 +1,445 @@
+# Formalisations of statements of the area Manifolds and cell complexes (57-XX)
+# (see formal/README.md).
+
+# Batch B2 of the import of general topology from Mathlib (issue 247): covering maps.
+
+def:evenly-covered-set:
+  - decl: [IsEvenlyCovered, IsCoveringMapOn, IsCoveringMap]
+    match: definition
+    note: >-
+      In Mathlib a point x is evenly covered by p with a discrete space I if it has an open
+      neighbourhood U whose inverse image is open and homeomorphic, over U, to the product of U with I.
+      This is equivalent to the condition given here, by the first part of the next proposition. The map
+      is a covering map over a set if every point of the set is evenly covered with its own fibre.
+    checked: 2026-12-24
+
+prop:local-triviality:
+  - decl: [IsEvenlyCovered.fiberHomeomorph, IsEvenlyCovered.discreteTopology_fiber, IsEvenlyCovered.to_isEvenlyCovered_preimage, IsEvenlyCovered.of_trivialization]
+    match: partial
+    note: >-
+      Part (1): if a point is evenly covered with a discrete space I, then I is homeomorphic to its
+      fibre, the fibre is discrete, and one can take the fibre for I. A trivialisation with a discrete
+      fibre gives an evenly covered neighbourhood.
+    checked: 2026-12-24
+
+prop:covering-map-properties:
+  - decl: [IsCoveringMap.isLocalHomeomorph, IsCoveringMap.continuous, IsCoveringMap.isOpenMap, IsCoveringMapOn.isLocalHomeomorphOn]
+    match: partial
+    note: >-
+      Part (1).
+    checked: 2026-12-24
+  - decl: [IsCoveringMap.isSeparatedMap, IsLocalHomeomorph.isLocallyInjective]
+    match: partial
+    note: >-
+      Part (2). Local injectivity is stated for all local homeomorphisms.
+    checked: 2026-12-24
+  - decl: [IsCoveringMap.isQuotientMap]
+    match: partial
+    note: >-
+      The last assertion of part (3).
+    checked: 2026-12-24
+
+prop:covering-map-constructions:
+  - decl: [IsCoveringMap.of_discreteTopology]
+    match: partial
+    note: >-
+      The last assertion of part (1), on maps between discrete spaces.
+    checked: 2026-12-24
+  - decl: [IsCoveringMapOn.comp_homeomorph, IsCoveringMapOn.homeomorph_comp, IsCoveringMap.comp_homeomorph, IsCoveringMap.homeomorph_comp]
+    match: partial
+    note: >-
+      Part (2), with one homeomorphism at a time.
+    checked: 2026-12-24
+  - decl: [IsCoveringMapOn.restrictPreimage, IsCoveringMap.restrictPreimage, IsCoveringMapOn.isCoveringMap_restrictPreimage, IsCoveringMapOn.of_isCoveringMap_restrictPreimage]
+    match: partial
+    note: >-
+      Part (3). The converse is stated for a map that is a covering map over all of Y.
+    checked: 2026-12-24
+
+thm:closed-local-homeomorphisms:
+  - decl: [IsClosedMap.isCoveringMapOn_of_isLocalHomeomorphOn, IsClosedMap.isEvenlyCovered_of_openPartialHomeomorph]
+    match: partial
+    note: >-
+      Part (1). The second declaration is the statement for one point.
+    checked: 2026-12-24
+  - decl: [IsCoveringMapOn.of_isLocalHomeomorphOn]
+    match: partial
+    note: >-
+      Part (2) for a compact Hausdorff space E and a Hausdorff space X.
+    checked: 2026-12-24
+  - decl: [isLocalHomeomorph_iff_isCoveringMap]
+    match: partial
+    note: >-
+      Part (3).
+    checked: 2026-12-24
+
+prop:polynomial-coverings:
+  - decl: [Polynomial.isCoveringMapOn_eval]
+    match: partial
+    note: >-
+      Part (1) without the number of sheets. The field is a nontrivially normed field whose closed
+      balls are compact.
+    checked: 2026-12-24
+  - decl: [isCoveringMap_zpow, isCoveringMap_npow, isCoveringMapOn_zpow, isCoveringMapOn_npow]
+    match: partial
+    note: >-
+      Part (2), also for the map on the field as a covering map over the set of the nonzero elements.
+    checked: 2026-12-24
+
+ex:covering-maps:
+  - decl: [Circle.isCoveringMap_exp]
+    match: partial
+    note: >-
+      Part (1), for the map that sends a real number t to exp(it), of period 2π.
+    checked: 2026-12-24
+  - decl: [Circle.isQuotientCoveringMap_zpow, Complex.isQuotientCoveringMap_npow]
+    match: partial
+    note: >-
+      Part (2) for the circle, and for the nonzero complex numbers with n > 0, without the number of
+      sheets. Mathlib proves more, namely that the maps are the quotient maps of the actions of their kernels.
+    checked: 2026-12-24
+  - decl: [Complex.isCoveringMap_exp, Complex.isCoveringMapOn_exp]
+    match: partial
+    note: >-
+      Part (3).
+    checked: 2026-12-24
+
+thm:uniqueness-of-lifts:
+  - decl: [IsSeparatedMap.eq_of_comp_eq, IsSeparatedMap.const_of_comp, IsCoveringMap.eq_of_comp_eq, IsCoveringMap.const_of_comp]
+    match: same
+    note: >-
+      The first two declarations are for separated locally injective maps, the others for covering maps.
+      The space A is only assumed to be preconnected.
+    checked: 2026-12-24
+
+lem:continuity-of-lifts:
+  - decl: [IsLocalHomeomorph.exists_lift_nhds, IsLocalHomeomorph.continuous_lift]
+    match: same
+    note: >-
+      The two parts. In Mathlib the parameter comes first, so that h is a map on the product of the unit
+      interval and A.
+    checked: 2026-12-24
+
+thm:path-lifting:
+  - decl: [IsCoveringMap.exists_path_lifts, IsCoveringMap.liftPath, IsCoveringMap.eq_liftPath_iff]
+    match: partial
+    note: >-
+      Part (1). The lift is a function of the path and of its initial point, and it is characterised by
+      its properties.
+    checked: 2026-12-24
+  - decl: [IsCoveringMap.liftPath_trans, IsCoveringMap.liftPath_const]
+    match: partial
+    note: >-
+      Part (2), without the reversed path.
+    checked: 2026-12-24
+  - decl: [IsCoveringMap.comp_subtypeVal_pathComponent_surjective]
+    match: partial
+    note: >-
+      Part (3) for a path-connected space X.
+    checked: 2026-12-24
+
+thm:homotopy-lifting:
+  - decl: [IsCoveringMap.liftHomotopy, IsCoveringMap.liftHomotopy_lifts, IsCoveringMap.liftHomotopy_zero, IsCoveringMap.eq_liftHomotopy_iff]
+    match: same
+    note: >-
+      The lifted homotopy is defined with the lifts of the paths, as here. The last declaration
+      contains the uniqueness.
+    checked: 2026-12-24
+
+thm:monodromy-theorem:
+  - decl: [IsLocalHomeomorph.monodromy_theorem, IsLocalHomeomorph.continuous_lift]
+    match: same
+    note: >-
+      The first declaration is the assertion on the end points. The second gives the continuity of the
+      homotopy of the lifted paths.
+    checked: 2026-12-24
+
+prop:lifts-of-homotopic-maps:
+  - decl: [IsCoveringMap.homotopicRel_iff_comp, IsCoveringMap.homotopicRel_liftPath, IsCoveringMap.liftPath_apply_one_eq_of_homotopicRel]
+    match: same
+    note: >-
+      The first declaration is part (1), for a preconnected space A. The others are part (2).
+    checked: 2026-12-24
+
+def:monodromy:
+  - decl: [IsCoveringMap.monodromy, IsCoveringMap.coe_monodromy_mk]
+    match: definition
+    note: >-
+      A map between the fibres for every homotopy class of paths.
+    checked: 2026-12-24
+
+thm:monodromy-functor:
+  - decl: [IsCoveringMap.monodromy_refl, IsCoveringMap.monodromy_trans_apply, IsCoveringMap.monodromyFunctor, IsCoveringMap.monodromy_bijective, IsCoveringMap.monodromyPerm]
+    match: partial
+    note: >-
+      Part (1). The last declaration is the action of the fundamental group on a fibre, as a
+      homomorphism to the group of its permutations. It is a left action, because the product of the
+      fundamental group in Mathlib is that of the opposite group.
+    checked: 2026-12-24
+  - decl: [IsCoveringMap.monodromy_map, IsCoveringMap.monodromy_eq_of_map_eq, IsCoveringMap.map_liftPathQuotient]
+    match: partial
+    note: >-
+      Part (2), with homotopy classes of paths in E.
+    checked: 2026-12-24
+
+thm:covering-fundamental-group:
+  - decl: [IsCoveringMap.injective_path_homotopic_map]
+    match: partial
+    note: >-
+      Part (1), as the injectivity of the map between the sets of homotopy classes of paths.
+    checked: 2026-12-24
+
+lem:lifts-along-paths:
+  - decl: [IsLocalHomeomorph.existsUnique_continuousMap_lifts]
+    match: same
+    note: >-
+      The conditions are the hypotheses ex and uniq.
+    checked: 2026-12-24
+
+thm:lifting-criterion:
+  - decl: [IsCoveringMap.existsUnique_continuousMap_lifts_of_range_le]
+    match: partial
+    note: >-
+      Part (1), without the assertion that the condition is necessary.
+    checked: 2026-12-24
+  - decl: [IsCoveringMapOn.existsUnique_continuousMap_lifts, IsCoveringMap.existsUnique_continuousMap_lifts]
+    match: partial
+    note: >-
+      Part (2). The second declaration is the case of a covering map.
+    checked: 2026-12-24
+
+def:quotient-covering-map:
+  - decl: [IsQuotientCoveringMap]
+    match: definition
+    checked: 2026-12-24
+
+prop:quotient-covering-maps:
+  - decl: [IsQuotientCoveringMap.isCoveringMap, IsQuotientCoveringMap.isOpenQuotientMap, Topology.IsQuotientMap.trivializationOfSMulDisjoint]
+    match: partial
+    note: >-
+      Part (1). The sheets are given by a trivialisation of p over p(U) with the fibre G.
+    checked: 2026-12-24
+  - decl: [isQuotientCoveringMap_iff_isCoveringMap_and]
+    match: partial
+    note: >-
+      Part (2).
+    checked: 2026-12-24
+  - decl: [IsQuotientCoveringMap.fiberEquivGroup]
+    match: partial
+    note: >-
+      The first assertion of part (3). The bijection goes from the fibre to G.
+    checked: 2026-12-24
+
+prop:discrete-kernel-covering:
+  - decl: [Subgroup.isQuotientCoveringMap, Topology.IsQuotientMap.isQuotientCoveringMap_of_subgroup, Topology.IsQuotientMap.isQuotientCoveringMap_of_subgroupOp]
+    match: partial
+    note: >-
+      Part (1), for every quotient map whose fibres are the right cosets or the left cosets of the
+      subgroup. On the left cosets the opposite group of the subgroup acts by right multiplication.
+    checked: 2026-12-24
+  - decl: [Topology.IsQuotientMap.isQuotientCoveringMap_of_isDiscrete_ker_monoidHom]
+    match: partial
+    note: >-
+      Part (2), for a quotient map with a discrete kernel. The converse is not included.
+    checked: 2026-12-24
+
+ex:quotient-covering-maps:
+  - decl: [AddCircle.isAddQuotientCoveringMap_coe]
+    match: partial
+    note: >-
+      Item (1), for a topological abelian group and an element p that generates a discrete subgroup.
+    checked: 2026-12-24
+  - decl: [AddCircle.isAddQuotientCoveringMap_zsmul_of_ne_zero]
+    match: partial
+    note: >-
+      Item (2), without the number of elements of the group.
+    checked: 2026-12-24
+  - decl: [Complex.isAddQuotientCoveringMap_exp, Complex.isQuotientCoveringMap_npow, isQuotientCoveringMap_zpow]
+    match: partial
+    note: >-
+      Item (3). The statement for negative exponents is a case of the third declaration, which is about
+      fields in which the power map is surjective.
+    checked: 2026-12-24
+
+def:deck-transformation:
+  - decl: [deck]
+    match: partial
+    note: >-
+      The group of the deck transformations. Normal covering maps are not defined in Mathlib.
+    checked: 2026-12-24
+
+thm:fundamental-group-orbit-space:
+  - decl: [IsQuotientCoveringMap.monodromy_toPermFiber]
+    match: partial
+    note: >-
+      Part (1).
+    checked: 2026-12-24
+  - decl: [IsQuotientCoveringMap.fundamentalGroupToMulOpposite, IsQuotientCoveringMap.unop_fundamentalGroupToMulOpposite_smul, IsQuotientCoveringMap.ker_fundamentalGroupToMulOpposite, IsQuotientCoveringMap.ker_monodromyPerm]
+    match: partial
+    note: >-
+      Part (2). The homomorphism has values in the opposite group of G, because the product of the
+      fundamental group in Mathlib is that of the opposite group.
+    checked: 2026-12-24
+  - decl: [IsQuotientCoveringMap.fundamentalGroupToMulOpposite_surjective]
+    match: partial
+    note: >-
+      The first assertion of part (3).
+    checked: 2026-12-24
+  - decl: [IsQuotientCoveringMap.fundamentalGroupEquiv]
+    match: partial
+    note: >-
+      Part (4), if E is simply connected. The converse is not included.
+    checked: 2026-12-24
+  - decl: [IsQuotientCoveringMap.fundamentalGroupToMulOpposite_toPermFiber, IsQuotientCoveringMap.fundamentalGroupToMulOpposite_eq]
+    match: partial
+    note: >-
+      Part (5).
+    checked: 2026-12-24
+
+# Batch B4 of the import of general topology from Mathlib (issue 247): CW complexes.
+
+def:relative-cw-complex:
+  - decl: [Topology.RelCWComplex, Topology.CWComplex.instRelCWComplex, Topology.RelCWComplex.toCWComplex, Topology.RelCWComplex.openCell, Topology.RelCWComplex.closedCell, Topology.RelCWComplex.cellFrontier, Topology.RelCWComplex.skeleton]
+    match: definition
+    note: >-
+      In Mathlib a relative CW complex is a subset C of a topological space X, which need not be a
+      Hausdorff space, with a base D that is closed in X. The set C is closed if X is a Hausdorff space.
+      The statement here is the case in which X is a Hausdorff space and C is X. The characteristic maps
+      are defined on the unit balls of the maximum norm, that is, on cubes. Closure finiteness and the
+      weak topology are stated with the images of the closed balls, the closed cells. The second and the
+      third declaration compare an absolute CW complex with a relative one whose base is empty. The
+      skeletons are indexed by the natural numbers and infinity.
+    checked: 2026-12-24
+
+prop:cw-closed-cells:
+  - decl: [Topology.RelCWComplex.closure_openCell_eq_closedCell, Topology.RelCWComplex.cellFrontier_union_openCell_eq_closedCell, Topology.RelCWComplex.isCompact_closedCell, Topology.RelCWComplex.isCompact_cellFrontier, Topology.RelCWComplex.cellFrontier_subset_skeletonLT, Topology.RelCWComplex.disjoint_skeletonLT_openCell, Topology.RelCWComplex.closedCell_zero_eq_singleton, Topology.RelCWComplex.cellFrontier_one_eq]
+    match: same
+    note: >-
+      Part (1). In Mathlib the closed cell and the frontier are defined as the images of the closed ball
+      and of the sphere under the characteristic map. The fifth and the sixth declaration show that the
+      frontier is disjoint from the open cell.
+    checked: 2026-12-24
+  - decl: [Topology.RelCWComplex.closed]
+    match: same
+    note: >-
+      Part (2).
+    checked: 2026-12-24
+  - decl: [Topology.RelCWComplex.isClosed_of_isClosed_inter_openCell_or_isClosed_inter_closedCell, Topology.RelCWComplex.isClosed_of_disjoint_openCell_or_isClosed_inter_closedCell]
+    match: same
+    note: >-
+      Part (3). The second declaration is the case of sets that are disjoint from some of the cells.
+    checked: 2026-12-24
+  - decl: [Topology.RelCWComplex.disjoint_interior_base_closedCell]
+    match: same
+    note: >-
+      Part (4).
+    checked: 2026-12-24
+
+def:relative-cw-subcomplex:
+  - decl: [Topology.RelCWComplex.Subcomplex, Topology.RelCWComplex.Subcomplex.mk']
+    match: definition
+    note: >-
+      In Mathlib a subcomplex is a closed set that is the union of the base and of a family of open
+      cells. The second declaration constructs a subcomplex from the condition used here, for Hausdorff
+      spaces.
+    checked: 2026-12-24
+
+prop:cw-subcomplexes:
+  - decl: [Topology.RelCWComplex.disjointBase, Topology.RelCWComplex.disjoint_openCell_of_ne, Topology.RelCWComplex.Subcomplex.disjoint_openCell_subcomplex_of_notMem]
+    match: same
+    note: >-
+      The first assertion: different cells are disjoint, and the cells are disjoint from the base. The
+      last declaration is the assertion for subcomplexes.
+    checked: 2026-12-24
+  - decl: [Topology.RelCWComplex.Subcomplex.mk', Topology.RelCWComplex.Subcomplex.closedCell_subset_of_mem]
+    match: same
+    note: >-
+      The equivalence of (a) and (b).
+    checked: 2026-12-24
+  - decl: [Topology.RelCWComplex.Subcomplex.instRelCWComplex, Topology.RelCWComplex.Subcomplex.mk'']
+    match: partial
+    note: >-
+      The implication from (b) to (c). The second declaration is a converse for a structure of a
+      relative CW complex on Y as a subset of X. In Mathlib such a structure contains more than the
+      condition (c) here, namely a criterion for the closed subsets of X that are contained in Y.
+    checked: 2026-12-24
+
+prop:cw-skeletons:
+  - decl: [Topology.RelCWComplex.skeletonLT_zero_eq_base, Topology.RelCWComplex.skeleton_monotone, Topology.RelCWComplex.iUnion_skeleton_eq_complex, Topology.RelCWComplex.iUnion_openCell_eq_skeleton]
+    match: partial
+    note: >-
+      Part (1). In Mathlib the skeletons are defined as subcomplexes, by means of the closed cells. The
+      last declaration describes them with open cells.
+    checked: 2026-12-24
+  - decl: [Topology.RelCWComplex.skeletonLT_union_iUnion_closedCell_eq_skeletonLT_succ, Topology.RelCWComplex.skeleton_union_iUnion_closedCell_eq_skeleton_succ]
+    match: partial
+    note: >-
+      Part (2).
+    checked: 2026-12-24
+  - decl: [Topology.RelCWComplex.disjoint_skeleton_openCell, Topology.RelCWComplex.skeleton_inter_closedCell_eq_skeleton_inter_cellFrontier]
+    match: partial
+    note: >-
+      Part (3).
+    checked: 2026-12-24
+
+def:finite-cw-complex:
+  - decl: [Topology.RelCWComplex.Finite, Topology.RelCWComplex.FiniteType, Topology.RelCWComplex.FiniteDimensional]
+    match: definition
+    note: >-
+      In Mathlib a relative CW complex is finite if it is of finite type and finite-dimensional. This is
+      equivalent to the condition here by the next proposition.
+    checked: 2026-12-24
+
+prop:finite-cw-complexes:
+  - decl: [Topology.RelCWComplex.finite_iff_finite_cells]
+    match: same
+    note: >-
+      Part (1).
+    checked: 2026-12-24
+  - decl: [Topology.RelCWComplex.Subcomplex.finite_subcomplex_of_finite, Topology.RelCWComplex.Subcomplex.finiteType_subcomplex_of_finiteType, Topology.RelCWComplex.Subcomplex.finiteDimensional_subcomplex_of_finiteDimensional]
+    match: same
+    note: >-
+      Part (2).
+    checked: 2026-12-24
+  - decl: [Topology.RelCWComplex.mkFiniteType, Topology.RelCWComplex.finiteType_mkFiniteType, Topology.RelCWComplex.mkFinite, Topology.RelCWComplex.finite_mkFinite]
+    match: general
+    note: >-
+      Part (3). The space need not be a Hausdorff space.
+    checked: 2026-12-24
+
+ex:relative-cw-complexes:
+  - decl: [Topology.CWComplex.OfDiscreteClosed, Topology.CWComplex.ofDiscreteTopology]
+    match: partial
+    note: >-
+      The first assertion of part (1). The first declaration is about closed subsets of a topological
+      space whose subspace topology is discrete.
+    checked: 2026-12-24
+
+def:one-skeleton-multigraph:
+  - decl: [Topology.CWComplex.exists_cellFrontier_one_eq, Topology.CWComplex.OneSkeletonGraph]
+    match: definition
+    note: >-
+      The first declaration says that the frontier of a 1-cell consists of one or two 0-cells.
+    checked: 2026-12-24
+
+prop:one-skeleton-multigraph:
+  - decl: [Topology.CWComplex.OneSkeletonGraph.isLink_iff_pair, Topology.CWComplex.OneSkeletonGraph.adj_iff]
+    match: partial
+    note: >-
+      Part (1).
+    checked: 2026-12-24
+  - decl: [Topology.CWComplex.OneSkeletonGraph.exists_isLoopAt_iff, Topology.CWComplex.OneSkeletonGraph.exists_isLoopAt_iff_subsingleton]
+    match: partial
+    note: >-
+      Part (2).
+    checked: 2026-12-24
+
+def:cw-decomposition:
+  - decl: [TopCat.RelativeCWComplex, TopCat.CWComplex]
+    match: definition
+    note: >-
+      The structure is given on a continuous map from A to X. It consists of a sequence of spaces that
+      begins with A, in which every space is obtained from the preceding one by attaching discs, that
+      is, by a pushout of a sum of the inclusions of spheres into discs, and of an isomorphism of X with
+      the colimit of the sequence.
+    checked: 2026-12-24

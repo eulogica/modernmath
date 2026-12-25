@@ -35,6 +35,8 @@ addition, and it is partially ordered by $x\leq y$ if $x_i\leq y_i$ for all $i$,
 $y=x+z$ for some $z\in\mathbb{N}^n$. For $x\in\mathbb{N}^n$ let $|x|=x_1+\dots+x_n$. The case
 $n=0$ is included; $\mathbb{N}^0$ has one element.
 
+\subsection{Semilinear sets and linear equations}\label{sec:semilinear-sets}
+
 \begin{definition}[Linear and semilinear sets]\label{def:semilinear-set}
 \source{\cite[p.~286]{GinsburgSpanier1966}}
 Let $M$ be a commutative monoid. A subset $S$ of $M$ is \emph{linear} if there are $a\in M$
@@ -231,6 +233,8 @@ under the homomorphism $(x,y)\mapsto x$. The monoid $M\times\mathbb{N}^m$ is fin
 generated, and $(x,y)\mapsto f(x)$ and $(x,y)\mapsto g(y)$ are homomorphisms. So (1) and
 Proposition~\ref{prop:semilinear-basic}(4) give the claim.
 \end{proof}
+
+\subsection{Proper linear sets and closure properties}\label{sec:semilinear-closure}
 
 For the complement of a linear set one needs periods that are independent.
 
@@ -434,6 +438,8 @@ the linear sets $r+\langle p\rangle$ for $r\in S$ with $k\leq r<k+p$, and it is 
 Proposition~\ref{prop:semilinear-basic}(2) and~(4).
 \end{proof}
 
+\subsection{Definable sets}\label{sec:presburger-definable-sets}
+
 \begin{definition}[Presburger arithmetic]\label{def:presburger-arithmetic}
 \uses{def:first-order-language, def:first-order-structure, def:satisfaction, def:definable-set}
 The \emph{language of Presburger arithmetic} $L_{\mathrm{Pr}}$ has two constants $0$ and $1$, a
@@ -614,9 +620,9 @@ structure $(\mathbb{N},+,\cdot)$, whose theory is not decidable, has more defina
 
 Presburger, a student of Tarski, presented at the congress of the mathematicians of the Slavic
 countries in 1929 a proof that the theory of the integers with addition is complete, and that
-finitely many steps decide whether a sentence is a theorem of it \cite{Presburger1930}. The proof
-reduces sentences to a normal form by the elimination of quantifiers, a method that Skolem and
-Langford had used before. Presburger states that the result remains true when the order is added.
+finitely many steps decide whether a sentence is a theorem of it \cite{Presburger1930},
+\cite[pp.~67--68]{Haase2018}. The proof reduces sentences to a normal form by the elimination of quantifiers, a method that Skolem and
+Langford had used before \cite[p.~50, note~11]{Tarski1951Decision}. Presburger states that the result remains true when the order is added.
 Haase's survey \cite{Haase2018} describes the origin of the work and later decision procedures.
 
 Semilinear sets come from the theory of formal languages. Parikh found them in a report of 1961,

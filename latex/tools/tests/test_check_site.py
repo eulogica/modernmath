@@ -35,6 +35,50 @@ class CheckSite(unittest.TestCase):
         self.assertEqual(len(self.problems("<p>a stray \\label{sec:a}</p>")), 1)
 
 
+class Formulas(unittest.TestCase):
+    """The formulas of the pages that MathJax typesets in the browser."""
+
+    def problems(self, body, head='<script src="https://cdn.example/mathjax@3/es5/tex-svg.js"></script>'):
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "page.html"
+            path.write_text(f"<html><head><title>Page</title>{head}</head><body>{body}</body></html>",
+                            encoding="utf-8")
+            return check_site.problems(path)
+
+    def test_formulas_that_mathjax_knows(self):
+        self.assertEqual(self.problems(
+            r"<p>\(\boldsymbol {\Sigma }^0_1\) and \(\left\lVert x\right\rVert \{ 0\} \)</p>"
+            r'<div class="displaymath">\[ \begin{array}{c|c} \text{for $x\quad y$}&amp;1\\'
+            r"\text{the next line of \eqref{eq:a}}&amp;2 \end{array} \]</div>"
+            r'<div class="equation"><div class="equation_content">\begin{equation} '
+            r"\bigcap _{\substack {0{\lt}a\\b\leq c}}H \label{eq:a}\end{equation}</div></div>"), [])
+
+    def test_unknown_environment(self):
+        found = self.problems(r'<div class="displaymath">\[ \substack {a\\ \begin{bgroup} b \end{bgroup}} \]</div>')
+        self.assertEqual(len(found), 1, found)
+        self.assertIn("the environment bgroup", found[0])
+
+    def test_unknown_command(self):
+        for formula in (r"\( x=y.\qedhere \)", r"\begin{equation*} x=y.\qedhere \end{equation*}"):
+            found = self.problems(f"<p>{formula}</p>")
+            self.assertEqual(len(found), 1, found)
+            self.assertIn("does not know \\qedhere", found[0])
+
+    def test_command_in_text(self):
+        found = self.problems(r"<p>\(x\text{\quad for }y\) and \(\text{as in \textup{(2)}}\)</p>")
+        self.assertEqual(len(found), 2, found)
+        self.assertIn("shows \\quad inside", found[0])
+        self.assertIn("shows \\textup inside", found[1])
+
+    def test_code_and_pages_without_mathjax(self):
+        self.assertEqual(self.problems(r"<pre>\(x\qedhere\)</pre><script>'\\(\\foo\\)'</script>"), [])
+        found = self.problems(r'<span class="katex"><annotation>\begin{foo}\end{foo}</annotation></span>')
+        self.assertEqual(found, [])
+
+    def test_names_are_those_of_the_version_of_the_site(self):
+        self.assertIn("/mathjax@3/es5/tex-svg.js", (ROOT / "latex" / "build.sh").read_text(encoding="utf-8"))
+
+
 class SectionNumbers(unittest.TestCase):
     def test_website_numbers_sections_as_the_pdf(self):
         """The class of the PDF numbers sections to depth 3; plasTeX must do the same."""

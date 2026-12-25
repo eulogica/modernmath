@@ -118,12 +118,15 @@ $\mathbb{Z}^{\aleph_1}$ of discrete groups is not.
 % history
 
 Van Dantzig proved in 1932 that topological groups with a countable base are regular
-{cite:p}`VanDantzig1932`. Weil showed in 1937 that every uniform space is completely regular,
-and treated topological groups as uniform spaces {cite:p}`Weil1937`. In the historical comments
-of their book, Arhangel'skii and Tkachenko attribute the regularity of all topological groups to
-Kolmogorov, on the word of Pontrjagin, and their complete regularity
-({prf:ref}`thm-groups-completely-regular`) to Pontrjagin's book ({cite}`Pontrjagin1939`;
-Sections 1.10 and 3.9 of {cite}`ArhangelskiiTkachenko2008`).
+{cite:p}`VanDantzig1932`. In 1934 Kolmogorov proved the regularity of all topological groups (§1,
+p. 31 of {cite}`Kolmogorov1934`). Points are closed in the spaces of that paper, but the proof
+does not use this. Weil showed in 1937 that every uniform space is completely regular, by an
+extension of an unpublished argument of Pontrjagin for topological groups (notes to Section 8.1 of
+{cite}`Engelking1989`; notes to Section 38, p. 317 of {cite}`Willard1970`). In the historical
+comments of their book, Arhangel'skii and Tkachenko also attribute the regularity of all
+topological groups to Kolmogorov, on the word of Pontrjagin, and their complete regularity
+({prf:ref}`thm-groups-completely-regular`) to Pontrjagin's book ({cite}`Pontrjagin1939`; Sections
+1.10 and 3.9 of {cite}`ArhangelskiiTkachenko2008`).
 
 Metrics on groups that are invariant on both sides were studied by van Dantzig
 {cite:p}`VanDantzig1932`. In 1936 Birkhoff and Kakutani showed that a Hausdorff group is

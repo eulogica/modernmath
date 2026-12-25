@@ -2,8 +2,8 @@
 
 The axiom of regularity says that membership is a well-founded relation. So sets can be
 studied by induction along $\in$, and every set is obtained from the empty set by iterating
-the power set operation transfinitely. The first part of the page develops this picture. It
-contains induction on sets (Theorem~\ref{thm:membership-induction}), transitive sets
+the power set operation transfinitely. The first three sections develop this picture. They
+contain induction on sets (Theorem~\ref{thm:membership-induction}), transitive sets
 (Proposition~\ref{prop:transitive-sets}), the rank of a set, and the cumulative hierarchy of the
 sets $V_\alpha$ (Definition~\ref{def:von-neumann-hierarchy}, Proposition~\ref{prop:rank-rules},
 Theorem~\ref{thm:von-neumann-hierarchy}, and Proposition~\ref{prop:hierarchy-cardinality}), the
@@ -13,7 +13,7 @@ and~\ref{prop:ordinals-order-types}), ordered pairs and functions
 (Proposition~\ref{prop:kuratowski-pairs}), and hereditary properties
 (Proposition~\ref{prop:hereditary-classes}).
 
-The second part constructs a model of set theory from well-founded trees. Let $\kappa$ be an
+The fourth section constructs a model of set theory from well-founded trees. Let $\kappa$ be an
 inaccessible cardinal. A pre-set is a family of pre-sets indexed by an ordinal less than
 $\kappa$ (Definition~\ref{def:pre-set}), and two pre-sets are equivalent if they have the same
 members up to equivalence (Definition~\ref{def:extensional-equivalence} and
@@ -33,6 +33,8 @@ property, possibly with sets as parameters. The power set of $x$ is denoted by
 $\mathcal{P}(x)$, and $\bigcup x$ is the union of the elements of $x$. Ordinals are denoted by
 $\alpha,\beta,\lambda$; as in Definition~\ref{def:ordinal}, an ordinal is a transitive set that
 is well-ordered by $\in$. The supremum of an empty set of ordinals is $0$.
+
+\subsection{Induction on sets and transitive sets}\label{sec:membership-induction}
 
 \begin{lemma}\label{lem:least-transitive-set}
 \uses{def:ordinal, def:well-founded-relation}
@@ -100,6 +102,8 @@ $u\in\mathcal{P}(x)$ and $v\in u$, then $v\in x$, hence $v\subseteq x$ and $v\in
 Finally let all elements of $x$ be transitive, and let $v\in u\in\bigcup x$. There is $y\in x$
 with $u\in y$, and $v\in y\subseteq\bigcup x$.
 \end{proof}
+
+\subsection{Rank and the cumulative hierarchy}\label{sec:cumulative-hierarchy}
 
 \begin{definition}[Rank, cumulative hierarchy]\label{def:von-neumann-hierarchy}
 \uses{def:ordinal, lem:least-transitive-set, def:rank-function-relation,
@@ -369,6 +373,8 @@ $|\lambda|\leq\beth_\lambda$ by Proposition~\ref{prop:beth-numbers}(2) and
 $|V_{\omega+\alpha}|=\beth_\alpha\leq\beth_\lambda$ for $\alpha<\lambda$.
 \end{proof}
 
+\subsection{Pairs, functions, and hereditary properties}\label{sec:hereditary-properties}
+
 \begin{definition}[Ordered pair, product, function]\label{def:kuratowski-pair}
 \source{\cite[p.~7]{Jech2003}}
 The \emph{ordered pair} of the sets $a$ and $b$ is $(a,b)=\{\{a\},\{a,b\}\}$. The \emph{product} $x\times y$ of two sets consists of the pairs $(a,b)$
@@ -474,6 +480,8 @@ a set of ordinals less than $\kappa$ with $|X|\leq|x|<\kappa=\operatorname{cf}(\
 $\operatorname{rank}(x)=\sup\{\xi+1:\xi\in X\}<\kappa$ by
 Proposition~\ref{prop:cofinality-ordinals}(2), and $x\in V_\kappa$.
 \end{proof}
+
+\subsection{A model of set theory from pre-sets}\label{sec:pre-set-model}
 
 \begin{definition}[Pre-set]\label{def:pre-set}
 \uses{def:regular-cardinal, def:ordinal, thm:transfinite-induction}
@@ -809,6 +817,8 @@ assumption in this part of the page. If $\kappa$ is the least inaccessible cardi
 $V_\kappa$ is a model of ZFC in which there is no inaccessible cardinal.
 \end{remark}
 
+\subsection{Sets and proper classes}\label{sec:proper-classes}
+
 \begin{definition}[Class over $V_\kappa$]\label{def:class-of-sets}
 \uses{def:von-neumann-hierarchy, def:regular-cardinal}
 Let $\kappa$ be an inaccessible cardinal. A \emph{class} over $V_\kappa$ is a subset $A$
@@ -869,6 +879,8 @@ By Theorem~\ref{thm:classes-over-v-kappa}(1) and
 Proposition~\ref{prop:inaccessible-hierarchy}(1), all proper classes over $V_\kappa$ have the
 same cardinality $\kappa$: a class over $V_\kappa$ is proper if and
 only if there is a bijection between it and the class $V_\kappa$ of all sets.
+
+\subsection{Hereditarily finite lists}\label{sec:hereditarily-finite-lists}
 
 \begin{definition}[Hereditarily finite list]\label{def:hereditarily-finite-list}
 \uses{def:well-founded-relation, thm:well-founded-induction}
@@ -974,8 +986,8 @@ membership relation on a transitive set.
 
 Zermelo gave the first system of axioms in 1908: extensionality, the existence of the empty set, of
 singletons, and of pairs, separation, power set, union, choice, and infinity \cite{Zermelo1908}. In
-1922 Fraenkel \cite{Fraenkel1922} and Skolem, in a lecture at Helsinki \cite{Skolem1923}, pointed out
-that these axioms do not yield certain large sets. The axiom of replacement fills the gap; its
+1922 Fraenkel \cite{Fraenkel1922} and Skolem, in a lecture at Helsinki \cite{Skolem1923},
+\cite[p.~61]{Kanamori2012}, pointed out that these axioms do not yield certain large sets. The axiom of replacement fills the gap; its
 history is told by Kanamori \cite{Kanamori2012}. The ordered pair of
 Definition~\ref{def:kuratowski-pair} was defined by Kuratowski in 1921 \cite[p.~171]{Kuratowski1921}.
 
@@ -1010,7 +1022,8 @@ the axiom of foundation, that they are the sets $V_\kappa$ with $\kappa$ inacces
 \cite{Williams1969}.
 
 The model of sets as trees of types comes from Aczel, who used it in 1978 to interpret a constructive
-set theory in Martin-Löf's type theory \cite{Aczel1978}. Werner adapted the construction in 1997 to
+set theory in Martin-Löf's type theory \cite{Aczel1978},
+\cite[pp.~17 and~23]{Aczel1986}. Werner adapted the construction in 1997 to
 the calculus of inductive constructions, on which Coq is based, and interpreted ZFC in it with the
 help of an axiom of choice for types. With the converse interpretation this compares universes of types
 with inaccessible cardinals \cite{Werner1997}. Definitions~\ref{def:pre-set}

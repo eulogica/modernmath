@@ -192,11 +192,12 @@ Scott introduced the topology that bears his name in his paper on continuous lat
 partially ordered sets. He called it the induced topology (Section 2 of {cite}`Scott1972`).
 {prf:ref}`thm-scott-continuous` is there for complete lattices (Proposition 2.5 of
 {cite}`Scott1972`). Day and Kelly had defined this topology in 1970 on the lattice of the open
-sets of a topological space, and Isbell was the first to use the name Scott topology, in 1975,
-according to the notes in the book of Gierz, Hofmann, Keimel, Lawson, Mislove, and Scott (Section
-II-1, p. 155 of {cite}`GierzEtAl2003`). The statements above on partially ordered sets are as in
-Goubault-Larrecq's book (Propositions 4.2.18 and 4.3.5 of {cite}`GoubaultLarrecq2013`); the book
-of Gierz and his co-authors states them for sets in which every directed subset has a supremum.
+sets of a topological space $Z$, in order to describe the spaces $Z$ for which the product of every
+quotient map with the identity map of $Z$ is a quotient map (p. 554 of {cite}`DayKelly1970`). This
+is pointed out in the notes in the book of Gierz, Hofmann, Keimel, Lawson, Mislove, and Scott,
+according to which Isbell was the first to use the name Scott topology, in 1975 (Section II-1, p.
+155 of {cite}`GierzEtAl2003`). The statements above on partially ordered sets are as in Goubault-Larrecq's book (Propositions 4.2.18 and 4.3.5 of
+{cite}`GoubaultLarrecq2013`); the book of Gierz and his co-authors states them for sets in which every directed subset has a supremum.
 
 The topology of a compact Hausdorff topological lattice is determined by the order, as Lawson
 proved in 1973 (Theorem 10 of {cite}`Lawson1973`). The definition of the Lawson topology evolved

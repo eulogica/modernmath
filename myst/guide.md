@@ -125,7 +125,7 @@ and a tag always leads to the same page or statement.
 
 ## The areas
 
-The pages of ModernMath lie in fifteen areas of MSC2020, which come in the
+The pages of ModernMath lie in nineteen areas of MSC2020, which come in the
 order of MSC2020. Each area opens with an introduction that describes its
 pages and fixes its conventions.
 
@@ -151,11 +151,11 @@ its results, reproduced from the paper in which they appear.
 
 [Combinatorics](#sec-about-combinatorics) treats questions of
 counting, with the inclusion–exclusion principle, the Stirling, Bell, and
-Catalan numbers, and the partitions of integers; graphs, with their paths, trees, colourings, and matchings, and
-with extremal graph theory from Turán's theorem to Szemerédi's regularity lemma;
+Catalan numbers, and the partitions of integers; matroids; block designs, projective planes, and tilings; graphs, with their paths, trees, colourings, and matchings, and
+with extremal graph theory from Turán's theorem to Szemerédi's regularity lemma; quivers, multigraphs, and hypergraphs;
 Kőnig's infinity lemma, by which an infinite connected graph whose vertices have
-finitely many neighbours contains an infinite path; the theorems of Hindman, of
-Hales and Jewett, and of Hall; and extremal set theory. Its introduction also lists
+finitely many neighbours contains an infinite path; the ends of infinite graphs; the theorems of Hindman, of
+Hales and Jewett, and of Hall; extremal set theory; the combinatorial Nullstellensatz; and Young diagrams and tableaux. Its introduction also lists
 the folders and files of Mathlib on the subjects of the area.
 
 [Order, lattices, ordered algebraic structures](#sec-about-order) treats
@@ -207,8 +207,10 @@ sheaves on a space and on a site, Grothendieck toposes, and Giraud's theorem.
 [Group theory and generalizations](#sec-about-group-theory) treats
 automorphism groups of countable structures, profinite groups, and one-sided
 orders on groups: the criteria for their existence, their realisation by
-actions on the real line, Conradian orders, and spaces of orders. It also
-measures the classification of finitely generated groups and of countable
+actions on the real line, Conradian orders, and spaces of orders. It treats
+generators and relations, with Schreier's lemma and finitely presented groups, small
+cancellation, quasi-isometries, hyperbolic groups, Cayley graphs with their word
+metrics, and the growth of groups. It also measures the classification of finitely generated groups and of countable
 abelian groups by Borel reducibility.
 
 [Topological groups, Lie groups](#sec-about-topological-groups) studies groups
@@ -238,6 +240,12 @@ of Mathlib on the subjects of the area.
 classification of Riemann surfaces up to conformal equivalence: by a theorem of
 Hjorth and Kechris it is Borel bireducible with the universal countable Borel
 equivalence relation.
+
+[Partial differential equations](#sec-about-partial-differential-equations) treats the Dirichlet problem for elliptic
+equations: uniformly elliptic operators in divergence form, weak solutions in Sobolev spaces
+and their relation to classical solutions, their existence and uniqueness, and Dirichlet's
+principle. Its introduction also lists the folders and files of Mathlib on the subjects of
+the area.
 
 [Dynamical systems and ergodic theory](#sec-about-dynamical-systems) holds the
 pages on the classification of measure-preserving actions, and on topological
@@ -279,7 +287,8 @@ their lengths, Cartan pairs, whose dynamical length compares these lengths
 with the cohomological lengths of the Weyl groupoid, Fell algebras and the
 dynamical spectra of AF and scattered algebras, and the spectral ranks and the recursive
 classification of preliminary algebras, and the Borel complexity of the
-classification of separable operator algebras.
+classification of separable operator algebras. It also treats Sobolev spaces, with the Poincaré inequality and
+the Rellich–Kondrachov compactness theorem.
 
 [Operator theory](#sec-about-operator-theory) treats bounded operators between
 Banach spaces: invertible operators, left and right inverses, and the spectrum of an
@@ -289,6 +298,12 @@ and the spectrum of a compact operator. It also treats operators on Hilbert spac
 adjoint of a bounded operator, self-adjoint, normal, positive, and unitary operators and
 their spectra, and partially defined operators with their adjoints and closures.
 
+[Calculus of variations and optimal control; optimization](#sec-about-calculus-of-variations) treats the existence of
+minima: the direct method, with coercive and weakly lower semicontinuous functionals on
+reflexive spaces and integral functionals with convex integrands, and variational inequalities, with
+the first variation, Stampacchia's theorem, and the obstacle problem. Its introduction also
+lists the folders and files of Mathlib on the subjects of the area.
+
 [General topology](#sec-about-general-topology) treats Polish spaces, with the
 Baire category theorem, the classification of compact metrizable spaces by
 Borel reducibility, and Baire category and automatic continuity for Polish
@@ -296,8 +311,13 @@ groups.
 
 [Algebraic topology](#sec-about-algebraic-topology) treats the Borsuk–Ulam theorem and its
 version for free actions of finite groups, equivariant CW complexes, infinite loop spaces
-and their maps to finite complexes, and homotopy groups, with the contractibility of the
-unitary group of a Hilbert space.
+and their maps to finite complexes, homotopy equivalences and contractible spaces, homotopy groups, with the
+contractibility of the unitary group of a Hilbert space, the fundamental groupoid, simply connected spaces, loop
+spaces, H-spaces, the fundamental group of the circle with winding numbers, fibre bundles, and vector bundles.
+
+[Manifolds and cell complexes](#sec-about-manifolds-and-cell-complexes) treats covering maps, with the lifting of paths, homotopies,
+and maps, the action of the fundamental group on the fibres, the homotopy groups of covering spaces, deck transformations, and
+relative CW complexes.
 
 Each area can be read on its own, and their subjects meet. Many of the groups
 whose universal minimal flows are computed in Dynamical systems and ergodic
@@ -307,7 +327,7 @@ The pages on descriptive set theory rely on those on Polish groups for these
 groups and their actions, and study the orbit equivalence relations of the
 actions under Borel reducibility.
 
-Twenty-nine other areas of MSC2020 open with an introduction that lists the folders
+Twenty-six other areas of MSC2020 open with an introduction that lists the folders
 and files of Mathlib on their subjects, by sub-area and subject:
 [Commutative
 algebra](#sec-about-commutative-algebra), [Algebraic
@@ -318,19 +338,16 @@ integration](#sec-about-measure-and-integration), [Potential
 theory](#sec-about-potential-theory), [Several complex variables and analytic
 spaces](#sec-about-several-complex-variables), [Special
 functions](#sec-about-special-functions), [Ordinary differential
-equations](#sec-about-ordinary-differential-equations), [Partial differential
-equations](#sec-about-partial-differential-equations), [Difference and functional
+equations](#sec-about-ordinary-differential-equations), [Difference and functional
 equations](#sec-about-difference-and-functional-equations), [Sequences, series,
 summability](#sec-about-sequences-series-summability), [Approximations and
 expansions](#sec-about-approximations-and-expansions), [Harmonic analysis on
 Euclidean spaces](#sec-about-harmonic-analysis), [Abstract harmonic
 analysis](#sec-about-abstract-harmonic-analysis), [Integral transforms, operational
-calculus](#sec-about-integral-transforms), [Calculus of variations and optimal
-control; optimization](#sec-about-calculus-of-variations),
+calculus](#sec-about-integral-transforms),
 [Geometry](#sec-about-geometry), [Convex and discrete
 geometry](#sec-about-convex-and-discrete-geometry), [Differential
-geometry](#sec-about-differential-geometry), [Manifolds and cell
-complexes](#sec-about-manifolds-and-cell-complexes), [Global analysis, analysis on
+geometry](#sec-about-differential-geometry), [Global analysis, analysis on
 manifolds](#sec-about-global-analysis), [Probability theory and stochastic
 processes](#sec-about-probability), [Statistics](#sec-about-statistics), [Numerical
 analysis](#sec-about-numerical-analysis), [Computer

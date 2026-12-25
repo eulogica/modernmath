@@ -25,7 +25,8 @@ Corollary~\ref{cor:closed-convex-hull-compact}).
 \begin{definition}[Bounded sets and bounded linear maps]\label{def:von-neumann-bounded}
 \uses{def:topological-vector-space, def:balanced-absorbent}
 \source{\cite[Section~1.6]{Rudin1991};
-  \cite[Definition~2.6 and Proposition~2.7(a)]{Osborne2014}; \cite[Section~1.31]{Rudin1991}}
+  \cite[Definition~2.6 and Proposition~2.7(a)]{Osborne2014}; \cite[Section~1.31]{Rudin1991};
+  \cite[Definition~5]{vonNeumann1935Complete}}
 A subset $B$ of a topological vector space $E$ over $\mathbb{F}$ is \emph{bounded}, or
 \emph{von Neumann bounded}, if every neighbourhood of $0$ absorbs $B$, that is, if for
 every neighbourhood $V$ of $0$ there is $r>0$ with $B\subseteq cV$ for every
@@ -59,7 +60,8 @@ and $|c|\geq r$. Then $|c_0/c|\leq1$, so $c_0W=c(c_0/c)W\subseteq cW\subseteq cV
 
 \begin{proposition}[Operations on bounded sets]\label{prop:tvs-bounded-sets}
 \uses{def:von-neumann-bounded, lem:bounded-scalars, prop:balanced-sets}
-\source{\cite[Proposition~2.7(c) and~(d) and Proposition~2.18]{Osborne2014}}
+\source{\cite[Proposition~2.7(c) and~(d) and Proposition~2.18]{Osborne2014};
+  see also \cite[Theorem~2, p.~77]{Hyers1938}}
 Let $E$ and $G$ be topological vector spaces over $\mathbb{F}$.
 \begin{enumerate}
 \item Subsets of bounded sets, finite unions of bounded sets, and finite sets are bounded.
@@ -106,7 +108,8 @@ $cW\subseteq cV$.
 
 \begin{proposition}[Sequential criterion]\label{prop:tvs-bounded-sequences}
 \uses{def:von-neumann-bounded, lem:bounded-scalars, prop:balanced-neighbourhoods}
-\source{\cite[Proposition~2.7(e)]{Osborne2014}; \cite[Theorem~1.30]{Rudin1991}}
+\source{\cite[Proposition~2.7(e)]{Osborne2014}; \cite[Theorem~1.30]{Rudin1991};
+  see also \cite[Definition, p.~30]{Kolmogorov1934} and \cite[Theorem~1, p.~76]{Hyers1938}}
 For a subset $B$ of a topological vector space $E$ over $\mathbb{F}$ the following are
 equivalent:
 \begin{enumerate}
@@ -152,6 +155,7 @@ norm (Proposition~\ref{prop:seminorm-topology}(6)).
 
 \begin{theorem}[Kolmogorov's normability criterion]\label{thm:kolmogorov-normability}
 \uses{def:seminorm-topology, def:von-neumann-bounded, prop:bounded-seminorms, prop:minkowski-functionals, prop:minkowski-functional-continuity, prop:balanced-neighbourhoods, prop:balanced-hulls}
+\origin{\cite[Satz, p.~30, and \S2, pp.~31--33]{Kolmogorov1934} for real Hausdorff spaces}
 \source{\cite[Theorem~1.39]{Rudin1991}}
 A topological vector space $E$ over $\mathbb{F}$ is normable, that is, its topology is
 defined by a single seminorm, if and only if $0$ has a convex bounded neighbourhood. In that
@@ -180,7 +184,7 @@ a norm.
 \begin{proposition}[Continuity and boundedness of linear maps]\label{prop:bounded-continuity}
 \uses{def:von-neumann-bounded, prop:tvs-bounded-sets, prop:tvs-bounded-sequences, lem:bounded-scalars}
 \source{\cite[Proposition~2.18]{Osborne2014}; \cite[Theorem~1.18]{Rudin1991};
-  \cite[Theorem~1.32]{Rudin1991}}
+  \cite[Theorem~1.32]{Rudin1991}; \cite[Theorem~2]{Wehausen1938}}
 Let $T\colon E\to G$ be a linear map between topological vector spaces over $\mathbb{F}$.
 \begin{enumerate}
 \item If $T$ is continuous, it is bounded.
@@ -254,7 +258,7 @@ neighbourhood of $0$, which contains such a $U$.
 
 \begin{proposition}[Totally bounded sets]\label{prop:tvs-totally-bounded-sets}
 \uses{def:quasi-complete, def:locally-convex-space, def:von-neumann-bounded}
-\source{\cite[Theorem~4.28]{Osborne2014}}
+\source{\cite[Theorem~4.28]{Osborne2014}; see also \cite[Theorems~10, 11, and~14]{vonNeumann1935Complete}}
 Let $E$ be a Hausdorff locally convex space over $\mathbb{F}$.
 \begin{enumerate}
 \item Compact subsets of $E$ are totally bounded, and the range of a Cauchy sequence is
@@ -324,19 +328,26 @@ smallest closed convex set containing the compact set.
 \history
 
 Kolmogorov defined the bounded subsets of a topological vector space in 1934, by the condition on
-sequences in Proposition~\ref{prop:tvs-bounded-sequences}(2), and proved
-Theorem~\ref{thm:kolmogorov-normability} by measuring vectors with the multiples of a bounded convex
-neighbourhood of the origin \cite{Kolmogorov1934}. Rudin remarks that this may well be the first
+sequences in Proposition~\ref{prop:tvs-bounded-sequences}(2), with a reference to a paper of Mazur and
+Orlicz of 1933 \cite[p.~30 and note~4]{Kolmogorov1934}. For real spaces in which points are closed,
+Kolmogorov proved Theorem~\ref{thm:kolmogorov-normability} by measuring vectors with the multiples of a
+bounded convex neighbourhood of the origin \cite[Satz, p.~30, and \S2,
+pp.~31--33]{Kolmogorov1934}. Rudin remarks that this may well be the first
 theorem about locally convex spaces \cite[Appendix~B, notes to Chapter~1]{Rudin1991}. Wehausen proved
 in 1938 that continuous linear maps take bounded sets to bounded sets, and that the converse holds when
-the first space has a bounded open set \cite{Wehausen1938}. In the same year Hyers studied the
-spaces with a bounded open set, which are metrizable but need not be normable \cite{Hyers1938}. The
-locally convex spaces on which every bounded linear map into a locally convex space is continuous
-were described by Mackey in 1946 \cite{Mackey1946}, \cite[\S28, no.~2]{Koethe1969}.
+the first space has a bounded open set \cite[Theorems~2 and~3, p.~159]{Wehausen1938}. In the same year
+Hyers studied the real Hausdorff spaces with a bounded open set. They are metrizable but need not be
+normable: an example is the space of the sequences $(x_n)$ with $\sum_n|x_n|^{1/2}<\infty$, which is
+not locally convex by a result of Tychonoff \cite[Corollary~4 and the text after it,
+p.~80]{Hyers1938}. The paper also shows that Kolmogorov's condition on sequences is equivalent to the
+one on the neighbourhoods of the origin, and that compact sets are bounded \cite[Theorems~1 and~2,
+pp.~76--77]{Hyers1938}. The locally convex spaces on which every bounded linear map into a locally convex
+space is continuous were described by Mackey in 1946 \cite{Mackey1946}, \cite[\S28, no.~2]{Koethe1969}.
 
-Totally bounded sets in topological vector spaces are in the paper of von Neumann of 1935, which calls
-a space topologically complete if the closure of every totally bounded set is compact
-\cite{vonNeumann1935Complete}. By Theorem~\ref{thm:quasi-complete-compact} the Hausdorff
+The paper of von Neumann of 1935 defines bounded sets by the neighbourhoods of the origin. It also
+treats totally bounded sets in topological vector spaces, and calls a space topologically complete if
+the closure of every totally bounded set is compact \cite[Definitions~5, 6,
+and~10]{vonNeumann1935Complete}. By Theorem~\ref{thm:quasi-complete-compact} the Hausdorff
 quasi-complete locally convex spaces have this property. That the closed convex hull of a compact set
 is compact was proved by Mazur in 1930 for Banach spaces \cite{Mazur1930}.
 

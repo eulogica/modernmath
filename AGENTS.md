@@ -7,7 +7,8 @@ changing anything. (CLAUDE.md and similar files should simply point here.)
 ## What this is
 
 **ModernMath**, a living, hypertextual encyclopaedia of modern mathematics,
-published at <https://modernmath.com>. Editor: LogicArtificialis. Its pages lie in
+published at <https://modernmath.com>. Its subtitle is "Mathematics Encyclopaedia"
+(`SUBTITLE` in `latex/tools/layout.py`). Editor: LogicArtificialis. Its pages lie in
 the **areas** of MSC2020 (see "Areas and parallel work" below). It currently has **two
 parallel versions of the same pages**, kept so the two toolchains can be
 compared:
@@ -176,12 +177,34 @@ note stays at the old place (see "MyST version" below). Do not copy a proof by h
    Put it in `references/shared.bib` when pages of several of the former parts
    cite it, and otherwise in the `.bib` file of the former part whose pages cite
    it (a new subject: `references/shared.bib`); a key is defined in one file only.
-   A work a page needs but whose full text cannot be read through the Zotero
-   connector (no file, a DjVu file, a PDF that Zotero has not indexed, or an
-   incomplete scan) goes in `ledger/modernmath.bib`, the single ledger of
-   missing sources (biblatex, with its status in `keywords` and the Zotero
-   records in `annotation`; see the header of the file). Nothing cites its
-   keys. Remove an entry as soon as its full text is readable in Zotero.
+   Look for the **full text** of a work in these places, in this order, and stop at
+   the first that has it:
+   * **Zotero**, through the Zotero connector;
+   * **public repositories online** that are stable and open to anyone, such as arXiv,
+     the Internet Archive, Numdam, or the archive of a university or an academy. The
+     Zotero record of the work links to the copy;
+   * **the licensed access of the University of Bologna**, with the university account
+     of Martino Lupini: AlmaStart (<https://almastart.unibo.it>) for books and the
+     holdings of journals, and MathSciNet, whose record of a work links to the
+     publisher's copy. Work in a browser where that account is signed in. If a page
+     asks for a sign-in, or checks that you are not a robot, leave it to Martino Lupini:
+     never type, ask for, or store the password or a code. Download only the works that
+     a page needs, one at a time, as the licence allows, and attach each to its Zotero
+     record. Keep links that pass through the university's proxy out of the repository.
+
+   A work counts as **readable** if its full text can be read in one of these places;
+   the page cites the exact place in the version that was read. Unauthorised copies,
+   previews, and works that can only be borrowed do not count.
+   A work a page needs but whose full text is not readable (no such copy online or
+   through the university, and in Zotero no file, or only a DjVu file, a PDF that Zotero
+   has not indexed, or an incomplete scan) goes in `ledger/modernmath.bib`, the single
+   ledger of missing sources (biblatex, with its status in `keywords` and the Zotero
+   records in `annotation`; see the header of the file). If one of the three places
+   could not be tried, for instance because nobody was there to sign in, the
+   `annotation` says which. A History may cite a work in the ledger only if a work that
+   was read reports the claim, and is cited beside it with the exact place; the work then
+   has the same key in `references/` and in the ledger. Nothing else cites the keys of the
+   ledger. Remove an entry as soon as its full text is readable.
 3. **Keep the two versions in sync** while both exist: the same page, the same
    statements, the same wording.
 4. Language: British English ("neighbourhood", "colouring", "encyclopaedia"), with the
@@ -310,10 +333,9 @@ search of the site lead readers to it. Read it before writing. In short:
 * **A page stays under 2 MB on the web**, the part that Google reads: a MyST file under
   250 KB, split by topic before 330 KB (`wc -c myst/<area>/<entry>.md`; the page is about
   six times the file). Never add to a page that is over the limit: put the new material
-  on a page of its own topic. On 23 December 2026 one page is over it, 58 of
-  `46-functional-analysis`, and three are close to it, 51, 54, and 73 of the same area
-  (54 and 73, and 56 and 88, are the halves of split pages: see
-  `legacy/split-pages.tsv`).
+  on a page of its own topic. On 24 December 2026 no page is over it, and three are
+  close to it, 51, 54, and 73 of `46-functional-analysis` (54 and 73, 56 and 88, and 58
+  and 89, are the halves of split pages: see `legacy/split-pages.tsv`).
 * The title is the usual name of the topic; the first sentence says what the topic is and
   makes sense alone, in plain text of at most 300 characters, or the front matter has a
   `description`; named results carry their name, on one line.
@@ -487,7 +509,9 @@ Lean code for every definition, and Lean code and certificates for every result,
 ModernMath's own Lean library. That code is released under the Apache License 2.0,
 Mathlib's licence (`formal/lean/LICENSE`), and is written to Mathlib's standards
 (its file header, naming conventions, style and documentation guidelines) so that
-it can be submitted to Mathlib.
+it can be submitted to Mathlib. The workflow `certify.yml` enforces them, with Tau Ceti's
+audits: run `bash formal/lean/scripts/check.sh` after changing a Lean file, and mend the
+code rather than switch off a linter (formal/README.md, "The checks of the Lean code").
 
 `formal/LEDGER.md` keeps the ledger of the Lean code by provenance and human review:
 (1) native to ModernMath, not reviewed by a person; (2) native and reviewed by a person,
@@ -751,8 +775,8 @@ way upstream").
   version, which are not MyST pages. Right after the MyST build, `myst/tools/head_tags.py`
   completes the head of every MyST page: `og:image` as a full address (the area's
   card on the pages of an area that have no picture of their own),
-  `twitter:card`, `og:url`, `og:description` (the page's `description`, otherwise the
-  subtitle of ModernMath), `<link rel="canonical">`, the home-screen icon
+  `twitter:card`, `og:url`, `og:description` (the page's `description`, otherwise
+  `DESCRIPTION` in `latex/tools/layout.py`), `<link rel="canonical">`, the home-screen icon
   `/apple-touch-icon.png` (from `images/modernmath/apple-touch-icon.png`), and a small
   script that opens links to modernmath.com in the same tab (links to other sites,
   downloads and clicks with a modifier key keep their behaviour); `myst/encyclopaedia.css`
@@ -766,7 +790,7 @@ way upstream").
   same link previews: the card of the page's area where it has one (from the source
   file of a LaTeX page or tag page, the code of a class, or the graph's area),
   otherwise the social card, and as description a tag page's "How to cite" line, the
-  page's own description or the subtitle, always in Unicode, never TeX.
+  page's own description or `DESCRIPTION`, always in Unicode, never TeX.
 * mystmd writes each formula four times (MathML and the HTML of KaTeX, in the page and again
   in the data of the theme). `myst/tools/light_pages.py`, which runs after `head_tags.py`,
   rewrites the pages of more than 2 MB so that each formula is there as MathML only, drops
@@ -817,8 +841,11 @@ way upstream").
   --base`); if a MyST statement has no LaTeX twin or
   the proofs of a page are not in the LaTeX order (`myst/tools/site_map.py`);
   or if raw TeX shows anywhere on the built site, such as maths in a MyST page
-  title or a stray `\label` in a MyST file, or a `\ref` shows as "??"
-  (`latex/tools/check_site.py`).
+  title or a stray `\label` in a MyST file, a `\ref` shows as "??", or a formula of the
+  LaTeX site has a command or an environment that MathJax does not know, or a command
+  inside `\text{...}`, which it shows as it is written (`latex/tools/check_site.py`; the
+  names that it knows are in `latex/tools/mathjax_names.py`, and `mend_formulas` in
+  `latex/tools/postprocess.py` rewrites the ones that are right in the source).
 * The dependency graph of each area (`/depgraph/<area>/`) is written by
   `latex/tools/depgraph.py` from the same `\uses` lists as the proof trees, with the
   links implied by others removed; the same step zips the Obsidian vaults of

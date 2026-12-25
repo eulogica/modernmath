@@ -7,6 +7,8 @@ The complements of the bounded sets form a filter, which describes what it means
 
 Topological vector spaces are over a field $\mathbb{F}$ that is $\mathbb{R}$ or $\mathbb{C}$, as on Page~\ref{sec:bounded-sets}. For a family $(X_i)_{i\in I}$ of sets, $\mathrm{pr}_i$ is the projection of $\prod_{i\in I}X_i$ to $X_i$.
 
+\subsection{Bases and the cobounded filter}\label{sec:bornology-bases}
+
 \begin{definition}[Bornology]\label{def:bornology}
 \origin{\cite[Section~1:1.1]{HogbeNlend1977}; \cite[Section~1.1]{Protasov2018}}
 Let $X$ be a set. A \emph{bornology} on $X$ is a set $\mathcal{B}$ of subsets of $X$ with the following properties.
@@ -70,6 +72,8 @@ uniqueness. Conversely, if $\mathcal{B}_0$ has the three properties, then the se
 \item The bounded subsets of a topological vector space $E$ over $\mathbb{F}$ in the sense of Definition~\ref{def:von-neumann-bounded} form a bornology by Proposition~\ref{prop:tvs-bounded-sets}(1), the \emph{von Neumann bornology} of $E$. If $E$ is a normed space, it is the metric bornology (Proposition~\ref{prop:bounded-seminorms}).
 \end{enumerate}
 \end{example}
+
+\subsection{Bornologous maps, subspaces, and products}\label{sec:bornologous-maps}
 
 \begin{definition}[Bornologous map]\label{def:bornologous-map}
 \uses{def:bornology}
@@ -153,6 +157,8 @@ Let $X$ be a bornological set and $Y\subseteq X$. The \emph{induced bornology} o
 (4) Let $d_i$ be the pseudometric of $X_i$ and $d(x,y)=\max_{i\in I}d_i(x_i,y_i)$. For a set $A\subseteq X$ and $C\in\mathbb{R}$ we have $d(x,y)\le C$ for all $x,y\in A$ if and only if $d_i(s,t)\le C$ for all $i\in I$ and $s,t\in\mathrm{pr}_i(A)$. As $I$ is finite, $A$ is bounded for $d$ if and only if every $\mathrm{pr}_i(A)$ is bounded.
 \end{proof}
 
+\subsection{Metrizable bornologies}\label{sec:metrizable-bornologies}
+
 \begin{proposition}[Characteristic functions of a bornology]\label{prop:bornology-characteristic-function}
 \uses{def:bornology, def:interior-closure, def:normal-space, def:continuous-map}
 \origin{\cite[Theorem~13.2]{Hu1949}}
@@ -218,6 +224,7 @@ The metric bornology of a metric space has a countable base by Example~\ref{ex:b
 
 \begin{corollary}[Compatible proper metrics]\label{cor:compatible-proper-metric}
 \uses{def:metrizable-space, def:proper-metric-space, ex:bornologies, def:locally-compact-space, def:sigma-compact, def:compact-space}
+\origin{\cite[Theorem~2, p.~532]{Vaughan1937} and \cite[p.~567 and Theorem~1, p.~568]{WilliamsonJanos1987} for the equivalence of (1) and (3)}
 Let $X$ be a metrizable topological space. The following are equivalent.
 \begin{enumerate}
 \item There is a compatible metric on $X$ for which $X$ is a proper metric space.
@@ -243,6 +250,8 @@ By Proposition~\ref{prop:bounded-seminorms} the product bornology is the von Neu
 \item The compact bornology of the metrizable space $\mathbb{Q}$ is not the metric bornology of a compatible metric. This follows from Corollary~\ref{cor:compatible-proper-metric}: the space $\mathbb{Q}$ is countable, and hence $\sigma$-compact, but it is not locally compact, because every nonempty open subset of $\mathbb{Q}$ contains a sequence that converges in $\mathbb{R}$ to an irrational number.
 \end{enumerate}
 \end{example}
+
+\subsection{Order bornologies and bornological groups}\label{sec:bornological-groups}
 
 \begin{definition}[Order bornology]\label{def:order-bornology}
 \uses{def:bornology, def:chain-partial-order, def:lattice}
@@ -317,6 +326,11 @@ $\|xy\|\le\|x\|\,\|y\|$ for all $x,y\in R$. If $\|x\|\le r$ for all $x\in A$ and
 Hu wrote in 1949 that Alexander had introduced the notion of boundedness into general topology in 1939, as a part of the definition of a topological space, and that nobody had taken it up since. Hu separated the two notions: a \emph{universe} is a topological space together with a family of bounded sets that is closed under subsets and finite unions \cite[Introduction and Section~1]{Hu1949}. It is not required there that the sets $\{x\}$ are bounded, so some statements of Hu's paper have the additional hypothesis that
 every point has a bounded neighbourhood. The paper shows that the bornology of a metrizable universe has the two properties in Theorem~\ref{thm:metrizable-bornologies}, constructs characteristic functions, and proves that a normal universe with these properties, with bounded neighbourhoods, and with a countable base of the topology is isomorphic to a subset of a Hilbert space with its bounded sets \cite[Theorems~10.2, 13.2, and~13.3]{Hu1949}. Vroegrijk states the characterisation for metrizable spaces
 in the form of Theorem~\ref{thm:metrizable-bornologies}, and attributes it to Hu \cite[Section~1]{Vroegrijk2009}.
+
+Vaughan proved in 1937 that a Hausdorff space is homeomorphic to a metric space in which every closed bounded set is compact if and only if it is locally compact and has a countable base, and called such metric spaces totally complete \cite[Theorem~2, p.~532]{Vaughan1937}. For metrizable spaces this is the equivalence of (1) and (3) in
+Corollary~\ref{cor:compatible-proper-metric}, because a locally compact metrizable space has a countable base if and only if it is $\sigma$-compact. Williamson and Janos, who attribute the theorem to Vaughan, call a metric for which every closed bounded set is compact a Heine--Borel metric. They proved in 1987 that every $\sigma$-compact, locally compact, metrizable space has a compatible metric of this kind, and remarked that the converse is obvious
+\cite[p.~567 and Theorem~1, p.~568]{WilliamsonJanos1987}. If the given metric is complete, the new one can be chosen to coincide with it near every point \cite[Theorem~2, p.~568]{WilliamsonJanos1987}. Condition~(2) of Corollary~\ref{cor:compatible-proper-metric}, on the compact bornology, is in neither of the two papers; the corollary is derived here from
+Theorem~\ref{thm:metrizable-bornologies}.
 
 In functional analysis the bounded sets of a topological vector space were defined by von Neumann in 1935, and convergence with respect to bounded sets has been studied systematically by Mackey since 1942 \cite[Sections~1:3 and~1:4]{HogbeNlend1977}. The book of Hogbe-Nlend treats bornological vector spaces, in which the addition and the multiplication by scalars are bornologous, and duality theories based on them. Group bornologies, and their relation to coarse structures and uniformities, are surveyed by Protasov
 \cite{Protasov2018}.

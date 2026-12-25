@@ -35,6 +35,9 @@ form of $\alpha$ to the base $\omega$ ({prf:ref}`thm-cantor-normal-form`), which
 meant when no base is mentioned. For a function $f\colon\mathbb{N}\to\mathbb{N}$ the
 $n$-th iterate is $f^n$, so that $f^0(x)=x$ and $f^{n+1}(x)=f(f^n(x))$.
 
+(sec-ordinal-notation-values)=
+## Notations and their values
+
 :::{prf:definition} Ordinal notation, value, normal form
 :label: def-ordinal-notation
 
@@ -160,6 +163,9 @@ that of $n$ and $m$.
 (3) This follows from {prf:ref}`thm-ordinal-notation-values`(1), and the relation
 $\operatorname{val}(f)<\operatorname{val}(c)$ is decided by (2).
 :::
+
+(sec-ordinal-notation-arithmetic)=
+## Arithmetic of notations
 
 :::{prf:proposition} Arithmetic with Cantor normal forms
 :label: prop-cantor-normal-form-arithmetic
@@ -385,6 +391,9 @@ $(\omega2+3)^{\omega+2}=\omega^\omega(\omega2+3)(\omega2+3)=
 \omega^\omega(\omega^22+\omega6+3)=\omega^{\omega+2}2+\omega^{\omega+1}6+\omega^\omega3$.
 :::
 
+(sec-fundamental-sequences)=
+## Fundamental sequences
+
 :::{prf:definition} Fundamental sequence
 :label: def-fundamental-sequence
 
@@ -557,6 +566,9 @@ The computation is a recursion on the construction of $a$. For $a=0$ the value i
 By (1) and (2) the result for
 $a=\langle e,n,a'\rangle$ is obtained from the results for $a'$ and $e$.
 :::
+
+(sec-fast-growing-hierarchy)=
+## The fast-growing hierarchy
 
 :::{prf:definition} Fast-growing hierarchy
 :label: def-fast-growing-hierarchy

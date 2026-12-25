@@ -33,6 +33,9 @@ addition, and it is partially ordered by $x\leq y$ if $x_i\leq y_i$ for all $i$,
 $y=x+z$ for some $z\in\mathbb{N}^n$. For $x\in\mathbb{N}^n$ let $|x|=x_1+\dots+x_n$. The case
 $n=0$ is included; $\mathbb{N}^0$ has one element.
 
+(sec-semilinear-sets)=
+## Semilinear sets and linear equations
+
 :::{prf:definition} Linear and semilinear sets
 :label: def-semilinear-set
 
@@ -227,6 +230,9 @@ under the homomorphism $(x,y)\mapsto x$. The monoid $M\times\mathbb{N}^m$ is fin
 generated, and $(x,y)\mapsto f(x)$ and $(x,y)\mapsto g(y)$ are homomorphisms. So (1) and
 {prf:ref}`prop-semilinear-basic`(4) give the claim.
 :::
+
+(sec-semilinear-closure)=
+## Proper linear sets and closure properties
 
 For the complement of a linear set one needs periods that are independent.
 
@@ -430,6 +436,9 @@ the linear sets $r+\langle p\rangle$ for $r\in S$ with $k\leq r<k+p$, and it is 
 {prf:ref}`prop-semilinear-basic`(2) and (4).
 :::
 
+(sec-presburger-definable-sets)=
+## Definable sets
+
 :::{prf:definition} Presburger arithmetic
 :label: def-presburger-arithmetic
 
@@ -603,9 +612,9 @@ structure $(\mathbb{N},+,\cdot)$, whose theory is not decidable, has more defina
 
 Presburger, a student of Tarski, presented at the congress of the mathematicians of the Slavic
 countries in 1929 a proof that the theory of the integers with addition is complete, and that
-finitely many steps decide whether a sentence is a theorem of it {cite:p}`Presburger1930`. The
-proof reduces sentences to a normal form by the elimination of quantifiers, a method that Skolem
-and Langford had used before. Presburger states that the result remains true when the order is
+finitely many steps decide whether a sentence is a theorem of it ({cite}`Presburger1930`;
+pp. 67–68 of {cite}`Haase2018`). The proof reduces sentences to a normal form by the elimination of quantifiers, a method that Skolem
+and Langford had used before (p. 50, note 11 of {cite}`Tarski1951Decision`). Presburger states that the result remains true when the order is
 added. Haase's survey {cite:p}`Haase2018` describes the origin of the work and later decision
 procedures.
 

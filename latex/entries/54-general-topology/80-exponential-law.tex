@@ -51,7 +51,8 @@ neighbourhood of $x$ with $f(L_x)\subseteq U$.
 \begin{theorem}[Continuity of curried maps]\label{thm:compact-open-curry}
 \uses{def:curried-map, def:compact-open-topology, def:locally-compact-space, def:hausdorff-space, def:continuous-map, def:product-topology}
 \source{\cite[Chapter~X, \S3, no.~4, Theorem~3]{Bourbaki1989b}; \cite[Theorems~3.4.1 and~3.4.3]{Engelking1989};
-  \cite[Theorems~4.21 and~4.71]{ArensDugundji1951}; \cite[Lemma~3]{Morita1956}}
+  \cite[Theorems~4.21 and~4.71]{ArensDugundji1951}; \cite[Lemma~3]{Morita1956};
+  \cite[Lemma~1 and Theorem~1]{Fox1945}}
 Let $X$, $Y$, and $Z$ be topological spaces.
 \begin{enumerate}
 \item If $f\colon X\times Y\to Z$ is continuous, the curried map $\Lambda(f)\colon X\to C_c(Y,Z)$ is continuous. In
@@ -83,7 +84,8 @@ first claim it is surjective.
 \uses{def:curried-map, def:compact-open-topology, def:finer-topology, def:locally-compact-space, def:hausdorff-space, def:completely-regular, def:continuous-map, def:product-topology}
 \source{\cite[Chapter~X, \S3, no.~4, Corollary~1 to Theorem~3]{Bourbaki1989b};
   \cite[Propositions~2.6.11 and~2.6.12, Theorem~3.4.3, and Exercise~3.4.A]{Engelking1989};
-  \cite[Theorems~4.71 and~6.01]{ArensDugundji1951}; \cite[Chapter~7, Theorem~5]{Kelley1975}}
+  \cite[Theorems~4.71 and~6.01]{ArensDugundji1951}; \cite[Chapter~7, Theorem~5]{Kelley1975};
+  see also \cite[Theorem~2, p.~482, and Theorem~3, p.~483]{Arens1946Topology}}
 Let $X$ and $Y$ be topological spaces and $H\subseteq C(X,Y)$.
 \begin{enumerate}
 \item Every topology on $H$ for which the evaluation map $H\times X\to Y$ is continuous is finer than the topology
@@ -140,7 +142,8 @@ neighbourhood of $(f_0,g_0)$.
 \begin{theorem}[Exponential law]\label{thm:exponential-law}
 \uses{def:curried-map, def:compact-open-topology, def:embedding, def:homeomorphism, def:locally-compact-space, def:hausdorff-space, def:compactly-coherent-space, def:product-topology, def:countability-axioms}
 \source{\cite[Chapter~X, \S3, no.~4, Corollary~2 to Theorem~3]{Bourbaki1989b};
-  \cite[Theorems~3.4.7, 3.4.8, and~3.4.9, and Corollary~3.4.10]{Engelking1989}; \cite[Theorems~1 and~2]{Morita1956}}
+  \cite[Theorems~3.4.7, 3.4.8, and~3.4.9, and Corollary~3.4.10]{Engelking1989}; \cite[Theorems~1 and~2]{Morita1956};
+  \cite[Theorem~1.1 and Corollary~1.3]{Jackson1952Products}}
 Let $X$, $Y$, and $Z$ be topological spaces. The exponential map
 \[
 \Lambda\colon C_c(X\times Y,Z)\to C_c(X,C_c(Y,Z)),\qquad\Lambda(f)(x)(y)=f(x,y),
@@ -201,7 +204,8 @@ Theorem~\ref{thm:compact-open-curry}(1) the inverse of $\Lambda$ is continuous.
 
 \begin{theorem}[Products of quotient maps]\label{thm:quotient-map-product}
 \uses{def:quotient-map, def:locally-compact-space, def:product-topology, def:continuous-map}
-\source{\cite[Theorem~3.3.17]{Engelking1989}}
+\source{\cite[Theorem~3.3.17]{Engelking1989};
+  see also \cite[Theorem~3, p.~554, and Proposition~5, p.~555]{DayKelly1970}}
 Let $q\colon X\to Y$ be a quotient map.
 \begin{enumerate}
 \item Let $T$ be a locally compact space. Then $q\times\mathrm{id}_T\colon X\times T\to Y\times T$ is a quotient map. So
@@ -252,29 +256,36 @@ $C(X\times Y,Z)\to C(X,C_c(Y,Z))$ is not surjective.
 \history
 
 The correspondence between continuous maps on a product and continuous maps into a space of maps was the subject of Fox's
-paper of 1945 \cite{Fox1945}. According to Morita, Fox proved that the exponential map $\Lambda$ is a bijection of
-$C(X\times Y,Z)$ onto $C(X,C_c(Y,Z))$ for Hausdorff spaces $X$ and $Y$ if $Y$ is locally compact, or if $X$ and $Y$ are
-first countable \cite[p.~671]{Morita1956}. Fox also proved that a separable metrizable space $Y$ is locally compact if
-$C(Y,\mathbb{R})$ has a topology with the following property: for every space $X$, a map $X\to C(Y,\mathbb{R})$ is
-continuous if and only if its uncurried map is continuous \cite[Theorem~6.1]{ArensDugundji1951}. In 1946 Arens proved that
-a completely regular space $Y$ is locally compact if there is a coarsest topology on $C(Y,[0,1])$ for which the evaluation
-map is continuous \cite[Theorem~6.2]{ArensDugundji1951}, \cite{Arens1946Topology}.
+paper of 1945. Fox proved that the curried map of every continuous map is continuous, and that the exponential map
+$\Lambda$ is a bijection of $C(X\times Y,Z)$ onto $C(X,C_c(Y,Z))$ if $Y$ is regular and locally compact, or if $X$ and $Y$
+are first countable \cite[Lemma~1 and Theorems~1 and~2, p.~430]{Fox1945}. Fox also proved that a separable metrizable
+space $Y$ is locally compact if $C(Y,\mathbb{R})$ has a topology with the following property: for every space $X$, a map
+$X\to C(Y,\mathbb{R})$ is continuous if and only if its uncurried map is continuous \cite[Theorem~3, p.~430]{Fox1945}.
+Hurewicz had asked Fox for a topology with this property for spaces that are not locally compact \cite[p.~429]{Fox1945}.
+In 1946 Arens proved that every topology on $C(Y,Z)$ for which the evaluation map is continuous is finer than the
+compact-open topology, and that the evaluation map is continuous for the compact-open topology if $Y$ is a locally
+compact Hausdorff space \cite[Theorem~2, p.~482]{Arens1946Topology}. Conversely, a completely regular space $Y$ is
+locally compact if there is a coarsest topology on $C(Y,[0,1])$ for which the evaluation map is continuous
+\cite[Theorem~3, p.~483]{Arens1946Topology}, \cite[Theorem~6.2]{ArensDugundji1951}.
 
-Engelking credits a paper of Jackson of 1952 with the theorem that $\Lambda$ is an embedding for Hausdorff spaces $X$ and
-$Y$, and a homeomorphism if in addition $Y$ is locally compact \cite[notes to Section~3.4]{Engelking1989},
-\cite{Jackson1952Products}. In 1956 Morita proved the first of these results again, and showed that $\Lambda$ is a
+Jackson proved in 1952 that $\Lambda$ is an embedding for Hausdorff spaces $X$ and $Y$, and a homeomorphism if in
+addition $Y$ is locally compact \cite[Theorem~1.1 and Corollary~1.3, p.~327]{Jackson1952Products}, \cite[notes to
+Section~3.4]{Engelking1989}. In 1956 Morita proved the first of these results again, and showed that $\Lambda$ is a
 homeomorphism if $X\times Y$ is a $k$-space \cite[Theorems~1 and~2]{Morita1956}. He was interested in the case in which
 one of the spaces is a CW complex and the other one is a compact Hausdorff space.
 
 Arens and Dugundji call a topology on $C(Y,Z)$ \emph{proper} if the curried map of every continuous map is continuous,
-and \emph{admissible} if the evaluation map is continuous \cite[Section~2]{ArensDugundji1951}. Engelking uses these terms
-too \cite[Section~2.6]{Engelking1989}. Kelley calls an admissible topology \emph{jointly continuous}
+and \emph{admissible} if the evaluation map is continuous \cite[Section~2]{ArensDugundji1951}. The second term is already
+in Arens's paper of 1946 \cite[p.~482]{Arens1946Topology}. Engelking uses both terms \cite[Section~2.6]{Engelking1989}. Kelley calls an admissible topology \emph{jointly continuous}
 \cite[Chapter~7, p.~223]{Kelley1975}.
 
 Theorem~\ref{thm:quotient-map-product}(1) was proved by J.~H.~C.~Whitehead in 1948, for locally compact Hausdorff spaces
 $T$ \cite[notes to Section~3.3]{Engelking1989}, \cite{Whitehead1948}. In 1968 Michael showed that a regular space $T$ is
 locally compact if the product of $\mathrm{id}_T$ with every quotient map is a quotient map
-\cite[Problem~3.12.14(b)]{Engelking1989}, \cite{Michael1968}.
+\cite[Problem~3.12.14(b)]{Engelking1989}, \cite{Michael1968}. Day and Kelly found in 1970 a condition on the open sets of
+$T$ that is necessary and sufficient for this property of the products, for all spaces $T$. It holds if every point of
+$T$ has arbitrarily small compact neighbourhoods, and for regular spaces it is equivalent to this
+\cite[Theorem~3, p.~554, and Proposition~5, p.~555]{DayKelly1970}.
 
 The page follows Bourbaki \cite[Chapter~X, \S3, no.~4]{Bourbaki1989b} and Engelking \cite[Section~3.4]{Engelking1989},
 who treat Hausdorff spaces $X$ and locally compact Hausdorff spaces $Y$ in Theorem~\ref{thm:exponential-law}.

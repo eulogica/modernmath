@@ -40,6 +40,9 @@ increasing* if $x<y$ implies $f(x)<f(y)$; such a map is injective, and $f(x)<f(y
 implies $x<y$, since $y\le x$ would give $f(y)\le f(x)$. An *isomorphism* of
 linearly ordered sets is a strictly increasing bijection.
 
+(sec-los-vaught-test)=
+## Categorical theories and the Łoś–Vaught test
+
 :::{prf:definition} Categorical theory
 :label: def-categorical-theory
 
@@ -116,6 +119,9 @@ two elements. A second example is the theory of the Abelian groups in which $x+x
 for every element $x$: it is categorical in every infinite cardinal and not complete.
 :::
 
+(sec-order-axioms)=
+## Axioms for orders
+
 :::{prf:definition} Theories of orders
 :label: def-order-language
 
@@ -173,6 +179,9 @@ $M\models\theta[f(\bar a)]$, and embeddings reflect quantifier-free formulas
 $\forall\bar x\,\theta(\bar x)$ holds in $N$. The inclusion of a substructure is an
 embedding.
 :::
+
+(sec-dense-linear-orders)=
+## Dense linear orders without endpoints
 
 :::{prf:definition} Dense linear orders without endpoints
 :label: def-dense-linear-order-theory
@@ -303,6 +312,9 @@ $f\colon P\to I\subseteq Q$. Any two elements of $P$ lie in the domain of some $
 so $f$ is strictly increasing. It is an isomorphism from $P$ to its image.
 :::
 
+(sec-dense-linear-orders-completeness)=
+## Completeness and uncountable models
+
 :::{prf:theorem} Completeness of $\mathrm{DLO}$
 :label: thm-dlo-complete
 
@@ -370,8 +382,8 @@ Hodges attributes the back-and-forth argument to Huntington and Hausdorff
 Cantor, he alternated between the two enumerations, skipping points already
 paired (§45, p. 178 of {cite}`Huntington1905`). His rule for finding the
 next partner assumes that the first $n$ points of one enumeration are paired
-with the first $n$ of the other. The earlier choices need not have this property, as
-Plotkin showed by an example in 1993 (§3 of {cite}`Plotkin1993`).
+with the first $n$ of the other. The earlier choices need not have this property. For the
+history of the argument Hodges refers to Plotkin (p. 128 of {cite}`Hodges1993`).
 The proof of {prf:ref}`thm-cantor-dense-orders` uses all the pairs already chosen
 to determine the interval in which the next partner must lie. Hausdorff also
 used the method in his treatise of 1914 {cite:p}`Hausdorff1914`.
@@ -386,7 +398,7 @@ $\mathrm{DLO}$ in {prf:ref}`thm-dlo-complete`, without the use of countable mode
 
 Categoricity in a cardinal was introduced in 1954 by Łoś {cite:p}`Los1954Categoricity` and by
 Vaught ({cite}`Vaught1954`; p. 650 of {cite}`Hodges1993`). Both pointed out
-{prf:ref}`thm-vaught-test` (p. 315, footnote 17 of {cite}`Vaught1961`; p. 318 of
+{prf:ref}`thm-vaught-test` (p. 315, footnote 17 of {cite}`Vaught1961`; p. 319 of
 {cite}`Hodges1993`). Łoś also asked whether a theory in a countable language that is categorical
 in one uncountable cardinal is categorical in all of them. Morley proved this in 1965
 ({cite}`Morley1965`; p. 650 of {cite}`Hodges1993`).

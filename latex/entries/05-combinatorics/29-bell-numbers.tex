@@ -33,7 +33,7 @@ B(0)=1,\quad B(1)=1,\quad B(2)=2,\quad B(3)=5,\quad B(4)=15,\quad B(5)=52,\quad 
 
 \begin{theorem}[Number of partitions of a set]\label{thm:bell-number-partitions}
 \uses{def:bell-number, def:set-partition, def:stirling-second}
-\origin{\cite[Section~1.9]{Stanley2012}; \cite[Section~II.3.1]{FlajoletSedgewick2009}}
+\origin{\cite[Section~1.9]{Stanley2012}; \cite[Section~II.3.1]{FlajoletSedgewick2009}; see also \cite[p.~48]{Peirce1880}}
 The number of partitions of a set with $n$ elements is $B(n)$. In particular, $B(n)=\sum_{k=0}^nS(n,k)$.
 \end{theorem}
 
@@ -158,10 +158,11 @@ nonnegative, and the sum is $e^{e^{|x|}}$.
 
 The $52$ partitions of a set with five elements appear as pictures above the chapters in some editions of the Tale of Genji by Lady
 Murasaki, who lived around the year 1000 \cite[Chapter~1, notes]{Stanley2012}. Dobinski found his formula in 1877
-\cite[Section~II.3.1]{FlajoletSedgewick2009}. A triangular scheme for the computation of the Bell numbers was given by Peirce in 1880
-\cite[Chapter~1, Exercise~154]{Stanley2012}. We have not seen the papers of Dobinski and Peirce. The numbers bear the name of Eric Temple
-Bell. In 1934 he studied the numbers $a_n$ in the expansions $e^{f(x)-f(0)}=\sum_na_nx^n/n!$ for arbitrary power series $f$ and called
-them exponential numbers \cite{Bell1934}. The Bell numbers are the case $f(x)=e^x$. We know this paper only from its review in zbMATH. In
+\cite[Section~II.3.1]{FlajoletSedgewick2009}. We have not seen this paper. A triangular scheme for the computation of the Bell numbers
+was given by Peirce in 1880, with the values up to $B(6)=203$ and without a proof. It counts the possible forms of the individuals in a
+relation with several places, which differ in the places that have the same entry, and so correspond to the partitions of the set of the
+places \cite[p.~48]{Peirce1880}, \cite[Chapter~1, Exercise~154]{Stanley2012}. The numbers bear the name of Eric Temple Bell. In 1934 he studied the numbers $a_n$ in the expansions $e^{f(x)-f(0)}=\sum_na_nx^n/n!$ for arbitrary power series $f$ and called
+them exponential numbers \cite[p.~411]{Bell1934}. The Bell numbers are the case $f(x)=e^x$. In
 Stanley's book the Bell numbers are defined as numbers of partitions \cite[Section~1.9]{Stanley2012}, and in the Handbook of Combinatorics
 by the generating function $e^{e^x-1}$ \cite[Chapter~21, Section~9]{HandbookCombinatorics1995}. The definition by the recurrence is that
 of Mathlib.

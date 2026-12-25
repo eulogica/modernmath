@@ -230,14 +230,14 @@ The nonempty spaces in (2) are the continuous images of the Cantor space in Haus
 In 1906 Fréchet introduced the spaces in which the distance of two points is defined
 {cite:p}`Frechet1906`, and Hausdorff treated them in 1914 as a special case of the topological
 spaces defined there {cite:p}`Hausdorff1914`. When a topology comes from a metric is a question
-of the years that followed. Chittenden showed in 1917 that for the existence of a metric it is
-enough to have a function of two points that satisfies a weaker condition in the place of the
-triangle inequality {cite:p}`Chittenden1917`; for a long time this theorem was the usual first
-step in proofs of metrisation theorems (pp. 335–336 of {cite}`Engelking1989`). In 1919
-Chittenden and Pitcher gave a topological characterisation of the compact metrizable spaces
-{cite:p}`ChittendenPitcher1919`, and in 1923 Alexandroff and Urysohn gave a necessary and
-sufficient condition for metrizability in a note in the *Comptes Rendus* (notes to Section 8.1
-of {cite}`Engelking1989`).
+of the years that followed. Chittenden showed in 1917 that a symmetric function of two points
+that satisfies a weaker condition in the place of the triangle inequality can be replaced by a
+metric with the same convergent sequences (nos. 1 and 2, p. 161 of {cite}`Chittenden1917`); for
+a long time this theorem was the usual first step in proofs of metrisation theorems (pp.
+335–336 of {cite}`Engelking1989`). In 1919 Chittenden and Pitcher gave a topological
+characterisation of the compact metrizable spaces {cite:p}`ChittendenPitcher1919`, and in 1923
+Alexandroff and Urysohn gave a necessary and sufficient condition for metrizability in a note
+in the *Comptes Rendus* (notes to Section 8.1 of {cite}`Engelking1989`).
 
 Urysohn found much simpler conditions for spaces with a countable base. The first, of 1924, is
 that a compact Hausdorff space is metrizable if and only if it is second countable, the
@@ -252,12 +252,15 @@ images of compact metric spaces are compact and metrizable (Satz VI, p. 562 of
 {cite}`Alexandroff1927`).
 
 {prf:ref}`thm-metrizable-uniformity` joins this development to the uniform spaces, which Weil
-introduced in 1937 {cite:p}`Weil1937`. According to Kelley, its second part goes back to the
-note of Alexandroff and Urysohn; the uniform form was first proved by Chittenden, with proofs
-simplified by A. H. Frink {cite:p}`Frink1937` and by Aronszajn; and the first part appears in
-the present form first in Weil's monograph (Chapter 6, Note 14 of {cite}`Kelley1975`). Birkhoff
-{cite:p}`Birkhoff1936` and Kakutani {cite:p}`Kakutani1936` proved the corresponding theorem for
-topological groups in 1936, and its history is in [](#sec-polish-groups).
+introduced in 1937 (notes to Section 35, p. 316 of {cite}`Willard1970`). According to Kelley,
+its second part goes back to the note of Alexandroff and Urysohn; the uniform form was first
+proved by Chittenden, with proofs simplified by A. H. Frink {cite:p}`Frink1937` and by
+Aronszajn; and the first part appears in the present form first in Weil's monograph (Chapter
+6, Note 14 of {cite}`Kelley1975`). Frink defines the metric by the infimum of
+{prf:ref}`lem-chain-pseudometric`, for a condition on three points in the place of four and
+with the constant $4$ in the place of $2$ (Section 2 of {cite}`Frink1937`). Birkhoff
+{cite:p}`Birkhoff1936` and Kakutani {cite:p}`Kakutani1936` proved the corresponding theorem
+for topological groups in 1936, and its history is in [](#sec-polish-groups).
 
 The text follows Kelley (Chapters 4 and 6 of {cite}`Kelley1975`) for pseudometrics and
 uniformities, with the construction of {prf:ref}`lem-chain-pseudometric`, and Engelking (Chapter

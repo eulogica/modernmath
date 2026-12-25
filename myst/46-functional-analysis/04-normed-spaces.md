@@ -1,16 +1,30 @@
 ---
-description: "Normed spaces and Banach spaces, with the definition of completeness, bounded linear operators, operator norms, closed subspaces, quotients, and direct sums."
+description: "A Banach space is a complete normed space. Learn about completeness, examples, bounded and compact operators, equivalent norms, quotients, and direct sums."
 ---
 
 (sec-normed-spaces)=
 # Normed spaces, Banach spaces, and operators
 
-A Banach space is a vector space with a complete norm. The continuous linear
-maps between normed spaces are the bounded ones; with the operator norm they
-form a normed space, complete when the target is complete. Closed subspaces,
-quotients by closed subspaces, and finite direct sums of Banach spaces are
-Banach spaces, and two norms are equivalent when the identity map is an
-isomorphism between them.
+A normed space is a vector space with a norm, which measures lengths and
+defines the distance between two vectors. A Banach space is a normed space
+in which every Cauchy sequence converges to a vector in the space ({prf:ref}`def-normed-space`).
+For example, the space $c_0$ of scalar sequences tending to zero, with
+the supremum norm, is a Banach space, but its proper dense subspace of
+finitely supported sequences is not complete ({prf:ref}`ex-continuous-function-spaces`).
+
+The continuous linear maps between normed spaces are the bounded ones; with
+the operator norm they form a normed space, complete when the target is
+complete. Closed subspaces, quotients by closed subspaces, and finite direct
+sums of Banach spaces are Banach spaces. Two norms are equivalent when
+the identity map is an isomorphism between them.
+
+This page contains:
+
+- {prf:ref}`def-normed-space`: normed and Banach spaces;
+- {prf:ref}`prop-bounded-operators`, {prf:ref}`def-operator-norm`, {prf:ref}`prop-operator-space-complete`: bounded linear maps, operator norms, and dual spaces;
+- {prf:ref}`def-compact-operator`, {prf:ref}`prop-compact-operators`: compact operators;
+- {prf:ref}`def-equivalent-norms`: equivalent norms, isomorphisms, and isometries;
+- {prf:ref}`prop-quotient-space`, {prf:ref}`prop-direct-sums-banach`: quotients and direct sums.
 
 :::{prf:definition} Normed and Banach spaces
 :label: def-normed-space
@@ -115,6 +129,8 @@ $\|(x,y)\|_\infty=\max\{\|x\|,\|y\|\}$, is a Banach space, and
 $\|(x,y)\|_\infty\leq\|(x,y)\|_p\leq\|(x,y)\|_1\leq2\|(x,y)\|_\infty$; so all
 these norms are equivalent.
 :::
+
+Sums of arbitrary families of normed spaces are treated on [the page on sums](#sec-sums-normed-spaces).
 
 % history
 

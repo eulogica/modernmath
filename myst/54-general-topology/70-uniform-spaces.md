@@ -315,19 +315,21 @@ Let $X$ be a set.
 % history
 
 Weil introduced uniform spaces. A note of 1936 announced the main results, for uniformities that
-were described by systems of coverings {cite:p}`Weil1936`, and a memoir of 1937 developed the
-theory in another, equivalent form ({cite}`Weil1937`; notes to Section 8.1 of
-{cite}`Engelking1989`). The memoir contains the topology of a uniformity, the uniformly continuous
-maps and the uniform isomorphisms, and the subspaces and products of uniform spaces (notes to
-Sections 8.1 and 8.2 of {cite}`Engelking1989`). Until then the notions and results on uniformity
-were available only for metric spaces (Historical Note to Chapter II, p. 217 of
-{cite}`Bourbaki1989`). L. W. Cohen, Graves, and Kurepa also studied notions of uniformity in 1936
-and 1937 (notes to Section 8.1 of {cite}`Engelking1989`).
+were described by systems of coverings (pp. 1003–1004 of {cite}`Weil1936`), and a memoir of 1937
+developed the theory in another, equivalent form (notes to Section 8.1 of {cite}`Engelking1989`;
+notes to Section 35, p. 316 of {cite}`Willard1970`). The memoir contains the topology of a
+uniformity, the uniformly continuous maps and the uniform isomorphisms, and the subspaces and
+products of uniform spaces (notes to Sections 8.1 and 8.2 of {cite}`Engelking1989`). Until then
+the notions and results on uniformity were available only for metric spaces (Historical Note to
+Chapter II, p. 217 of {cite}`Bourbaki1989`). L. W. Cohen, Graves, and Kurepa also studied notions
+of uniformity in 1936 and 1937 (notes to Section 8.1 of {cite}`Engelking1989`).
 
 Bourbaki gave the first systematic exposition of the theory in 1940 {cite:p}`Bourbaki1940`. In the
 same year Tukey published an account in terms of coverings, with axioms that are easier to use
-than those of Weil's note ({cite}`Tukey1940`; notes to Section 8.1 of {cite}`Engelking1989`). In
-1948 Bourbaki described uniformities by families of pseudometrics ({cite}`Bourbaki1948`; notes to
+than those of Weil's note (Chapter VI, §2, p. 55 of {cite}`Tukey1940`; notes to Section 8.1 of
+{cite}`Engelking1989`). Tukey used open coverings, where Weil's memoir has neighbourhoods of the
+diagonal, and credited the majority of the results to Weil (Chapter VI, §10, pp. 69–70 of
+{cite}`Tukey1940`). In 1948 Bourbaki described uniformities by families of pseudometrics ({cite}`Bourbaki1948`; notes to
 Section 8.1 of {cite}`Engelking1989`).
 
 The text follows Bourbaki (Chapter II, §§1–2 of {cite}`Bourbaki1989`), where a uniformity is a

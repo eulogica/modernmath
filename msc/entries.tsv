@@ -12,6 +12,7 @@ stem	primary	secondary	note
 03-mathematical-logic/40-types	03C07	54H30	
 03-mathematical-logic/41-categoricity-dense-linear-orders	03C35	03C64 06A05	
 03-mathematical-logic/42-fraisse-limits	03C15	03C50	
+03-mathematical-logic/67-projective-fraisse-limits	03C15	54F15 03C98	projective Fraïssé limits (03C15); the pseudo-arc as a quotient of a limit (54F15); applications of model theory (03C98)
 03-mathematical-logic/43-model-theory-algebraically-closed-fields	03C60	12L12 14A99	
 03-mathematical-logic/44-automata-regular-languages	03D05	68Q45	
 03-mathematical-logic/45-primitive-recursive-functions	03D20		
@@ -62,6 +63,10 @@ stem	primary	secondary	note
 03-mathematical-logic/33-compact-realisations	03E15	46B45	ℓ^p equivalence relations on the Hilbert cube and on a dyadic grid; Gao's reduction to ℓ^∞
 03-mathematical-logic/34-reducibility-map	03E15	20F65 20K15 37B05 37B10	A map of Borel reducibility among benchmarks and classification problems from algebra, dynamics and geometric group theory
 03-mathematical-logic/62-ideals-natural-numbers	03E15	03E05 28A12 54H05	Ideals on the natural numbers: Borel classes, lower semicontinuous submeasures, P-ideals and P⁺-ideals
+03-mathematical-logic/63-forcing-notions	03E40	06A06	forcing notions, dense sets, generic filters, and the Rasiowa–Sikorski lemma
+03-mathematical-logic/64-delta-system-lemma	03E05	05D05	families of finite sets; 05D05 for sunflowers
+03-mathematical-logic/65-chain-conditions-forcing	03E40	03E05 06E10	countable chain condition, Knaster property, σ-linked and σ-centred forcing notions
+03-mathematical-logic/66-closed-distributive-forcing	03E40	06A06	closed and distributive forcing notions
 03-mathematical-logic/58-ordinal-notations	03F15	03D20 03E10	
 03-mathematical-logic/59-presburger-arithmetic	03F30	03C10 20M14	
 03-mathematical-logic/61-heyting-algebras	03G25	06D20 06D22	
@@ -76,7 +81,18 @@ stem	primary	secondary	note
 05-combinatorics/32-integer-compositions	05A17	05A15	the number of compositions (05A15)
 05-combinatorics/33-integer-partitions	05A17	11P81 05A15	Euler's theorem on odd and distinct parts (11P81); generating functions (05A15)
 05-combinatorics/34-pentagonal-number-theorem	05A17	11P81 05A15	Euler's recurrence for the numbers of partitions (11P81); the expansion of an infinite product (05A15)
+05-combinatorics/53-young-diagrams	05A17	06D05	the distributive lattice of Young diagrams (06D05)
+05-combinatorics/35-matroids	05B35	05C05	the cycle matroid of a graph (05C05)
+05-combinatorics/36-matroid-duality-minors	05B35		
+05-combinatorics/37-matroid-closure	05B35	06A15	closure operators (06A15)
+05-combinatorics/38-matroid-circuits	05B35	05C38	the cycles of a graph (05C38)
+05-combinatorics/39-matroid-rank	05B35	03E35	the cardinalities of bases in models of set theory (03E35)
+05-combinatorics/40-matroid-loops-sums	05B35		
+05-combinatorics/50-incidence-systems-and-designs	05B05	05B07 05C65	Steiner triple systems (05B07); hypergraphs (05C65)
+05-combinatorics/51-projective-planes	05B25	51E15 51A05	finite projective planes (51E15); configurations of points and lines (51A05)
+05-combinatorics/52-tiles-and-tilings	05B45	52C22	tilings in the discrete setting and the extension theorem (52C22)
 05-combinatorics/01-koenig-infinity-lemma	05C63	05C15 03E05 06A07	rays in infinite, locally finite graphs (05C63); colourings of countable graphs (05C15); trees of finite sequences (03E05); the version for ordered sets (06A07)
+05-combinatorics/56-ends-of-graphs	05C63	05C05 05C40	the ends of trees (05C05); the components outside a finite set of vertices (05C40)
 05-combinatorics/02-hindman-theorem	05D10	11B75 54D80 22A15	finite sums of integers (11B75); proof by idempotent ultrafilters (54D80, 22A15)
 05-combinatorics/03-hales-jewett-theorem	05D10	11B25 91A46	van der Waerden's theorem on arithmetic progressions (11B25); noughts and crosses in many dimensions (91A46)
 05-combinatorics/04-hall-marriage-theorem	05D15	05C70 05C15 05C63	matchings in bipartite graphs (05C70); the De Bruijn-Erdős theorem on colourings of infinite graphs (05C15, 05C63)
@@ -85,6 +101,8 @@ stem	primary	secondary	note
 05-combinatorics/07-kruskal-katona-theorem	05D05	06A07	the colexicographic order (06A07)
 05-combinatorics/08-intersecting-families	05D05	05A20 06D99	correlation inequalities (05A20); the four functions theorem for distributive lattices (06D99)
 05-combinatorics/09-vapnik-chervonenkis-dimension	05D05	68Q32	the Vapnik-Chervonenkis dimension of a class of sets (68Q32)
+05-combinatorics/55-combinatorial-nullstellensatz	05D40	13B25 05C70	polynomials that vanish on a product of finite sets (13B25); regular subgraphs of multigraphs (05C70)
+05-combinatorics/54-semistandard-tableaux	05E10	05E05	Kostka numbers and their symmetry (05E05)
 05-combinatorics/10-graphs-and-degrees	05C07	05C60	homomorphisms, embeddings, and isomorphisms of graphs (05C60)
 05-combinatorics/11-walks-paths-cycles	05C38	05C50	the adjacency matrix and its powers (05C50)
 05-combinatorics/12-connected-graphs	05C40		
@@ -100,9 +118,19 @@ stem	primary	secondary	note
 05-combinatorics/22-zarankiewicz-problem	05C35		
 05-combinatorics/23-szemeredi-regularity-lemma	05C35	05C42	the edge density (05C42)
 05-combinatorics/24-triangle-removal-lemma	05C35	05C42	the edge density (05C42)
+05-combinatorics/41-quivers	05C20	18A10	morphisms of quivers and diagram schemes (18A10)
+05-combinatorics/42-paths-in-quivers	05C38	05C20 18A10	paths in directed graphs (05C20); the free category of a quiver (18A10)
+05-combinatorics/43-connected-quivers	05C40	05C20	strongly connected directed graphs (05C20)
+05-combinatorics/44-arborescences	05C05	05C20	trees with a root in directed graphs (05C20)
+05-combinatorics/45-coverings-of-quivers	05C25	05C20 20F65	coverings of directed graphs (05C20); Schreier graphs of group actions (20F65)
+05-combinatorics/46-digraphs-of-matrices	05C50	05C20 15B48	the digraph of a matrix (05C20); irreducible and primitive nonnegative matrices (15B48)
+05-combinatorics/47-multigraphs	05C76		
+05-combinatorics/48-edge-cuts-and-bonds	05C40	05B35	the cocircuits of the cycle matroid (05B35)
+05-combinatorics/49-hypergraphs	05C65		
 06-order/08-incidence-algebras	06A07	06A11 05A19 11A25	an algebra of functions on a partially ordered set (06A11); the principle of inclusion and exclusion (05A19); Möbius inversion for the divisors of an integer (11A25)
 06-order/01-partially-ordered-groups	06F15	20F60	
 06-order/02-bi-orderable-groups	06F15	20F60	
+06-order/09-chehata-group	06F15	20F60 20E32	
 06-order/03-archimedean-groups	06F15	06F20	Hölder: Archimedean groups are abelian
 06-order/04-convex-subgroups	06F15	06F20 20F60	Hahn's embedding theorem is for ordered abelian groups
 06-order/05-lattice-ordered-groups	06F15	06F20	
@@ -123,12 +151,15 @@ stem	primary	secondary	note
 12-field-theory/01-real-closed-fields	12D15	12J15 03C10	Tarski–Seidenberg under quantifier elimination
 12-field-theory/02-ordered-fields	12J15	12D15	
 12-field-theory/03-topological-fields	12J10	12J05 12J20	
+13-commutative-algebra/01-prime-ideals-and-localisation	13A15	13B30	rings of fractions (13B30)
+15-linear-algebra/01-bases-and-dimension	15A03	15A04	linear maps, rank and nullity (15A04)
 16-associative-rings/01-semisimple-modules	16D60		
 16-associative-rings/02-wedderburn-artin	16D60	16P20 16S50	semisimple Artinian rings sit in 16D60 and 16P20
 16-associative-rings/03-density-theorem	16D60	16N60	MSC puts primitive rings in 16D60
 16-associative-rings/04-regular-rings	16E50		
 16-associative-rings/05-principal-right-ideals	16E50	06C20	coordinatisation of continuous geometries
 16-associative-rings/06-unit-regular	16E50	16U60 16D70	
+16-associative-rings/23-separative-exchange-rings	16E50	16D70 16U60	
 16-associative-rings/07-division-rings	16K40	16K20 12E15	
 16-associative-rings/08-maximal-subfields	16K20	16K50	
 16-associative-rings/09-central-simple-algebras	16K50	16K20	
@@ -165,6 +196,7 @@ stem	primary	secondary	note
 18-category-theory/18-sheafification	18F20	54B40 18A40	
 18-category-theory/19-sites	18F10	18F20	
 18-category-theory/20-grothendieck-toposes	18F10	18B25	
+18-category-theory/21-chain-complexes	18G35	18G10 18G15 55U15	resolutions, Tor and Ext (18G10, 18G15); chain complexes in algebraic topology (55U15)
 20-group-theory/01-automorphism-groups	20B27	03C15 22F50	
 20-group-theory/02-groups-acting-on-trees	20E08	20E05 20E06	amalgams, HNN extensions, graphs of groups and their Bass-Serre trees
 20-group-theory/03-profinite-groups	20E18	22C05 12F10	
@@ -179,6 +211,13 @@ stem	primary	secondary	note
 20-group-theory/12-acylindrically-hyperbolic-groups	20F67	20F65 20E07	acylindrical hyperbolicity, hyperbolically embedded subgroups, malnormal embeddings
 20-group-theory/13-finitely-generated-groups	20F05	03E15 20F65 20F67 20E08 20F06	isomorphism, commensurability, virtual isomorphism and quasi-isometry under Borel reducibility
 20-group-theory/14-countable-abelian-groups	20K15	20K10 20K20 03E15	Ulm and Baer invariants, finite rank, Borel completeness
+20-group-theory/15-generators-and-relations	20F05	20E07 20F24	Schreier's lemma, finite presentability, groups with finitely many commutators
+20-group-theory/16-cayley-graphs	20F65	05C25 20F05	word length and word metrics, Cayley graphs, the Gromov product
+20-group-theory/17-growth-of-groups	20F69	20F65 20F05	growth functions, Fekete's lemma, exponential and polynomial growth
+20-group-theory/18-homology-of-groups	20J06	20J05 18G15	bar resolution, low degrees, induced modules, finite groups
+20-group-theory/19-bounded-cohomology-of-groups	20J06	43A07 46M18	relatively injective modules, strong resolutions; amenable groups (43A07)
+20-group-theory/20-l1-homology-of-groups	20J06	43A07 46M18	duality with bounded cohomology, degree one, amenable normal subgroups (43A07)
+20-group-theory/21-quasimorphisms	20J06	20E05 20F12 37E45	free groups (20E05), commutators (20F12), translation numbers (37E45)
 22-topological-groups/01-topological-groups	22A05	54H11	
 22-topological-groups/02-subgroups-quotients-products	22A05	54H11	
 22-topological-groups/03-separation	22A05	54H11 54D10	
@@ -212,7 +251,15 @@ stem	primary	secondary	note
 22-topological-groups/27-ultrafilter-semigroups	22A15	54D80 05D10	idempotents in compact right topological semigroups; the ultrafilters on a semigroup (54D80), used for Hindman's theorem (05D10)
 26-real-functions/01-topology-of-the-line	26A03	54F65 54D35 12J99 22B05	subspaces of the line (54F65); the one-point compactification of the rational numbers (54D35); closed subfields of the complex numbers (12J99); subgroups of the line (22B05)
 26-real-functions/02-extended-real-numbers	26A03	40A05 54F05 54E35	limits superior of sequences (40A05); order topologies (54F05); extended pseudometrics (54E35)
+28-measure-and-integration/01-measures-and-extension	28A12	28A05	sigma-algebras and measurable sets (28A05)
 30-complex-variable/01-riemann-surfaces	30F20	03E15 32Q99	conformal equivalence under Borel reducibility, as Hjorth and Kechris
+30-complex-variable/02-schwarz-lemma	30C80	30F45	the Schwarz--Pick lemma and the pseudo-hyperbolic distance (30F45)
+35-partial-differential-equations/04-classical-maximum-principles	35B50	35J15 35B51 35B45	maximum principles for elliptic equations of second order (35J15); comparison principles (35B51); bounds for solutions (35B45)
+35-partial-differential-equations/05-maximum-principle-weak-solutions	35B50	35J25 35D30 35B45 35B51	the maximum principle for weak solutions (35D30); the Dirichlet problem (35J25); bounds for solutions (35B45); comparison principles (35B51)
+35-partial-differential-equations/06-aleksandrov-bakelman-pucci	35B50	35J15 35B45 28A75	the maximum principle for strong solutions of elliptic equations in non-divergence form (35J15), with estimates (35B45); the measure of the image of a contact set (28A75)
+35-partial-differential-equations/01-dirichlet-problem	35J25	35J20 35D30 35A15	Dirichlet's principle (35J20, 35A15); weak solutions (35D30)
+35-partial-differential-equations/02-interior-regularity	35J15	35B65 35B45 35D30	interior regularity of weak solutions (35B65, 35D30); estimates of the derivatives (35B45)
+35-partial-differential-equations/03-boundary-regularity	35J25	35B65 35B45	regularity up to the boundary for the Dirichlet problem (35B65), with estimates (35B45)
 37-dynamical-systems/01-measure-preserving-classification	37A35	37A20 03E15	conjugacy and orbit equivalence under Borel reducibility
 37-dynamical-systems/02-flows	37B05	54H15	
 37-dynamical-systems/03-minimal-flows	37B05		
@@ -244,6 +291,7 @@ stem	primary	secondary	note
 37-dynamical-systems/35-meagre-orbits	37B05	22A05 54H11 54E52	minimal flows with meagre orbits (54E52)
 37-dynamical-systems/36-bohr-recurrence	37B20	11B05 05C15 22A05	difference sets of syndetic sets (11B05); chromatic numbers of Cayley graphs of the integers (05C15); monothetic groups (22A05)
 37-dynamical-systems/30-periodic-points	37C25	37B02	
+43-abstract-harmonic-analysis/01-amenable-groups	43A07	20F65 20F69	means, Følner and Reiter conditions, permanence, subexponential growth (20F69)
 46-functional-analysis/01-hahn-banach	46A22	46B10 46A20	
 46-functional-analysis/02-baire-principles	46A30	46A08	uniform boundedness under barrelled spaces
 46-functional-analysis/79-locally-convex-spaces	46A03	46A04	
@@ -261,11 +309,15 @@ stem	primary	secondary	note
 46-functional-analysis/06-finite-dimension	46B20		
 46-functional-analysis/07-duality	46B10	47A05 46E30	
 46-functional-analysis/08-weak-topologies	46B10	46A20 46B50	
+46-functional-analysis/109-weak-star-derived-sets	46B10	46B20	
 46-functional-analysis/09-reflexivity	46B10	46B50	
 46-functional-analysis/10-separability	46B20	46B04	universal separable spaces (isometric)
 46-functional-analysis/11-schauder-bases	46B15	46B28	
 46-functional-analysis/12-unconditional-bases	46B15	46B03	
 46-functional-analysis/13-classical-sequence-spaces	46B45	46B25 46B03	
+46-functional-analysis/125-sums-normed-spaces	46B45	46B10 46E40	
+46-functional-analysis/128-operators-sums	46B45	47B37 46B28	
+46-functional-analysis/129-finite-products-lp-norms	46B45	54E35 15A60	
 46-functional-analysis/14-subspace-structure	46B03	46B20 46B15	
 46-functional-analysis/15-uniform-convexity	46B20	46B10	
 46-functional-analysis/16-superreflexivity	46B07	46B10 46B20	finite representability is local theory
@@ -282,17 +334,51 @@ stem	primary	secondary	note
 46-functional-analysis/20-hilbert-spaces	46C05		
 46-functional-analysis/84-finite-dimensional-inner-product-spaces	46C05	15A63 15B10	orthonormal bases, unitary and orthogonal matrices (15B10)
 46-functional-analysis/83-reproducing-kernels	46E22	46C05	
+46-functional-analysis/97-sobolev-spaces	46E35	46B50 35A23	Sobolev spaces of first order; the Rellich–Kondrachov theorem (46B50); the Poincaré inequality (35A23)
+46-functional-analysis/98-sobolev-inequalities	46E35	26D10 46B50	embeddings of Sobolev spaces into Lebesgue spaces; inequalities with derivatives (26D10); compact embeddings (46B50)
+46-functional-analysis/99-morrey-inequality	46E35	26B35 26D10	continuity of Sobolev functions; Hölder and Lipschitz functions (26B35); inequalities with derivatives (26D10)
+46-functional-analysis/100-trudinger-inequality	46E35	26D10 46E30 42B35	the borderline case of the embeddings; inequalities with derivatives (26D10); exponential integrability (46E30); bounded mean oscillation (42B35)
+46-functional-analysis/101-sobolev-lipschitz-domains	46E35	46B50 26D10	extension of Sobolev functions from Lipschitz domains; compact embeddings (46B50); the Poincaré–Wirtinger inequality (26D10)
+46-functional-analysis/102-traces-sobolev-functions	46E35	26B20 26D10	boundary values of Sobolev functions; the divergence formula and Green's formula (26B20); the Poincaré–Friedrichs inequality (26D10)
+46-functional-analysis/111-sobolev-spaces-higher-order	46E35		weak derivatives and Sobolev spaces of higher order
+46-functional-analysis/112-sobolev-embeddings-higher-order	46E35	46B50 26D10 46J10	embeddings of Sobolev spaces of higher order; compact embeddings (46B50); inequalities between derivatives (26D10); algebras of Sobolev functions (46J10)
+46-functional-analysis/113-polynomial-approximation-sobolev	46E35	41A10 65D05	approximation of Sobolev functions by polynomials (41A10); the error of linear interpolation (65D05)
+46-functional-analysis/117-difference-quotients-sobolev	46E35	35B65	difference quotients of Sobolev functions, a tool for the regularity of weak solutions (35B65)
+46-functional-analysis/126-truncations-sobolev-functions	46E35	35B50	positive parts and truncations of Sobolev functions, and inequalities on the boundary, for maximum principles (35B50)
+46-functional-analysis/114-fractional-sobolev-spaces	46E35	46B50	fractional Sobolev spaces; compact embeddings (46B50)
+46-functional-analysis/116-bessel-potential-spaces	46E35	42B35 46F12	Bessel potential spaces; function spaces defined by the Fourier transform (42B35), Fourier multipliers on tempered distributions (46F12)
+46-functional-analysis/118-bochner-integral	46E40	46G10 28B05	Lebesgue spaces of functions with values in a Banach space; the Bochner integral (46G10, 28B05)
+46-functional-analysis/119-weak-time-derivatives	46E40	46E35 35K90	Sobolev spaces of functions on an interval with values in a Banach space (46E35); Gelfand triples, for abstract parabolic equations (35K90)
+46-functional-analysis/120-aubin-lions-lemma	46E40	46B50 46E35 35K90	compact sets of functions with values in a Banach space (46B50); sequences of Sobolev functions that depend on the time (46E35, 35K90)
+46-functional-analysis/115-fourier-tempered-distributions	46F12	42B10 46F05	the Fourier transform of tempered distributions; the Fourier transform of integrable and of square integrable functions (42B10); the Schwartz space and its dual (46F05)
 46-functional-analysis/64-bilipschitz-derivatives	46G05	03E15 46T20	
 46-functional-analysis/21-banach-algebras	46H05	46J05 47A10	
+46-functional-analysis/90-spectra-in-algebras	46H05	16U60 15A18	
+46-functional-analysis/91-unitisation-quasi-spectrum	46H05	16U60	
+46-functional-analysis/92-ideals-characters-banach-algebras	46H10	46H40 46J20	
+46-functional-analysis/93-gelfand-radius	46H05	47A10	
+46-functional-analysis/94-spectra-closed-subalgebras	46H10	47A10 46J10	
+46-functional-analysis/95-exponential-banach-algebras	46H30		
+46-functional-analysis/96-gelfand-mazur	46H20	12J05	
 46-functional-analysis/22-cstar-algebras	46L05		
 46-functional-analysis/23-commutative	46L05	46J10 47A60	
 46-functional-analysis/24-positivity	46L05		
 46-functional-analysis/25-ideals	46L05	46H10	
 46-functional-analysis/26-hereditary-subalgebras	46L05		
+46-functional-analysis/103-unitary-group-cstar	46L05	22A05	
+46-functional-analysis/105-projections-extreme-points	46L05	46B20	
+46-functional-analysis/106-hilbert-cstar-modules	46L08	46L05	
+46-functional-analysis/107-matrices-over-cstar-algebras	46L05	46L07	
+46-functional-analysis/130-products-cstar-algebras	46L05	46H05 46B45	
 46-functional-analysis/27-von-neumann	46L10	46L05	
 46-functional-analysis/28-representations	46L05		
 46-functional-analysis/29-states	46L30	46L05	
 46-functional-analysis/30-spectral-theorem	46L10	47B15 47A60	
+46-functional-analysis/104-normal-elements	46L05	47B15 47A62	
+46-functional-analysis/121-rules-functional-calculus	46L05	47A60	
+46-functional-analysis/122-continuity-functional-calculus	46L05	47A60	
+46-functional-analysis/123-powers-logarithms-cstar	46L05	47A60	
+46-functional-analysis/124-order-norm-cstar	46L05	47A60	
 46-functional-analysis/31-normal-functionals	46L10	46L30	
 46-functional-analysis/32-w-star-algebras	46L10	46L05	Sakai's characterisation, the enveloping von Neumann algebra
 46-functional-analysis/33-abelian-von-neumann	46L10		
@@ -308,6 +394,7 @@ stem	primary	secondary	note
 46-functional-analysis/41-af-algebras	46L35	46L05 19K14	Elliott's classification, dimension groups
 46-functional-analysis/42-multipliers-extensions	46L05	19K33	
 46-functional-analysis/43-completely-positive	46L07	46L05	
+46-functional-analysis/108-positive-linear-maps	46L05	46L30 46L07	
 46-functional-analysis/44-tensor-products	46L06	46L05	
 46-functional-analysis/45-cuntz-algebras	46L05	46L35	
 46-functional-analysis/46-primitive-ideal-space	46L05	46L45 54D10	
@@ -319,6 +406,7 @@ stem	primary	secondary	note
 46-functional-analysis/51-derivation-automorphism-length	46L57	46L40 03E15 22A05	
 46-functional-analysis/52-lengths-primitive-ideal-space	46L40	46L57 03E15 54H05	
 46-functional-analysis/53-cartan-pairs	46L05	22A22 46L55	
+46-functional-analysis/110-normaliser-correction-cartan-pairs	46L05	46L40 46L57 22A22	
 46-functional-analysis/73-relative-lengths-cartan-pairs	46L40	46L57 22A22 03E15	
 46-functional-analysis/54-dynamical-length-cartan-pairs	46L40	46L57 22A22 03E15 54H05	
 46-functional-analysis/55-fell-algebras	46L05	46L35 46L45	
@@ -328,16 +416,27 @@ stem	primary	secondary	note
 46-functional-analysis/56-dynamical-spectra-af	46L40	46L57 46L35 22A22 03E15	
 46-functional-analysis/88-fractional-dynamical-lengths-af	46L40	46L57 46L35 46E15 03E15	
 46-functional-analysis/57-homogeneous-algebras	46L05	46L08 46L35 54E52	
-46-functional-analysis/58-spectral-ranks	46L40	46L05 46L35 46L57 03E15 54H05 54G12	
+46-functional-analysis/58-spectral-ranks	46L05	46L35 46L40 54G12	
+46-functional-analysis/89-dynamical-lengths-preliminary-algebras	46L40	46L57 46L35 03E15 54H05	
 46-functional-analysis/59-matrix-bundles	46L05	46L35 55R15 18F20	
 46-functional-analysis/60-recursive-classification	46L35	46L05 18F20	
 46-functional-analysis/61-operator-algebra-classification	46L35	46L40 46L36 03E15	Borel complexity of isomorphism of separable operator algebras
+46-functional-analysis/127-normed-chain-complexes	46M18	18G35 20J06	seminorms on homology, uniform boundary condition, bounded cohomology of chain complexes
 47-operator-theory/01-invertible-operators	47A05	47A10	invertible operators, one-sided inverses and the spectrum of an operator (47A10)
 47-operator-theory/02-fredholm-operators	47A53	47B07	
 47-operator-theory/06-tensor-products-operators	47A80	46M05 46C05	
+47-operator-theory/07-operator-monotone-functions	47A63	47A60 46L05	operator monotone and operator convex functions; it uses the C*-algebras of area 46
 47-operator-theory/03-compact-operators	47B07	47A10 47A53	the Riesz theory of compact operators and the Fredholm alternative; their spectrum (47A10)
 47-operator-theory/04-hilbert-space-operators	47B02	47A05 47B15 47B65 47A35 46C05	
 47-operator-theory/05-unbounded-operators	47B25	47A05 46C05	partially defined operators; after the bounded ones, which it uses
+49-calculus-of-variations/01-direct-method	49J45	49J27 49J10 46B10	minima of functionals on reflexive Banach spaces (49J27, 46B10); integral functionals (49J10)
+49-calculus-of-variations/02-variational-inequalities	49J40	49K27 46C05	the first variation at a minimum on a convex set (49K27); projections in Hilbert spaces (46C05)
+51-geometry/01-hyperbolic-plane	51M10	30F45	the upper half-plane model and its distance (30F45)
+51-geometry/02-isometries-hyperbolic-plane	51M10	51N30 22F30	the action of PGL(2,R) on the upper half-plane (51N30, 22F30)
+51-geometry/03-geodesics-hyperbolic-plane	51M10	51M09 53C22	lines, parallels, half-planes and reflections (51M09); geodesics (53C22)
+51-geometry/04-hyperbolic-triangles	51M10	51M09 51M25	hyperbolic trigonometry (51M09); the area of a triangle and of a disc (51M25)
+51-geometry/05-poincare-disc	51M10	30F45 30C80	the disc model and its distance (30F45); holomorphic maps do not increase it (30C80)
+51-geometry/06-lines-poincare-disc	51M10	51M09	lines and circles in the disc (51M09)
 54-general-topology/08-topological-spaces	54A05		open and closed sets, neighbourhoods, interior, closure, frontier and dense sets
 54-general-topology/09-filter-convergence	54A20		limits and cluster points of filters, maps, sequences and nets
 54-general-topology/10-comparison-of-topologies	54A10		finer and coarser topologies, generated topologies, the lattice of topologies, discrete and indiscrete spaces
@@ -396,6 +495,10 @@ stem	primary	secondary	note
 54-general-topology/97-alexandrov-discrete-spaces	54F05	54D10 06A06	topologies determined by a preorder (54F05, 06A06); separation properties and specialisation (54D10)
 54-general-topology/42-zero-dimensional-spaces	54F45	54D30 54D15	zero-dimensional spaces (54F45); compact zero-dimensional spaces (54D30); completely regular spaces (54D15)
 54-general-topology/100-small-inductive-dimension	54F45	54F50 54D05	the small inductive dimension (54F45); spaces of dimension at most one, such as the line and the circle (54F50); connected spaces have positive dimension (54D05)
+54-general-topology/102-indecomposable-continua	54F15	54F16 54D05	continua and indecomposable continua (54F15); the space of subcontinua (54F16); components of closed subsets of continua (54D05)
+54-general-topology/103-chainable-continua	54F15	54B35 54H25	chainable continua (54F15); limits of inverse sequences (54B35); the fixed-point property (54H25)
+54-general-topology/104-hereditarily-indecomposable-continua	54F15	54B35 54C10	hereditarily indecomposable continua (54F15); inverse limits of intervals (54B35); maps onto chainable continua (54C10)
+54-general-topology/105-pseudo-arc	54F15	54F65 54F16 54E52	the pseudo-arc (54F15); its characterisations (54F65); most continua are pseudo-arcs (54F16, 54E52)
 54-general-topology/43-extremally-disconnected-spaces	54G05	54D30 54D35	extremally disconnected spaces (54G05); projective compact Hausdorff spaces (54D30); compactifications of discrete spaces (54D35)
 54-general-topology/44-connected-spaces	54D05	54D10 54D35	connected spaces (54D05); connected spaces with separation axioms (54D10); connected compactifications (54D35)
 54-general-topology/45-connected-components	54D05	54B15 54D30	connected components and quasi-components (54D05); the space of components (54B15); components of compact Hausdorff spaces (54D30)
@@ -443,3 +546,19 @@ stem	primary	secondary	note
 55-algebraic-topology/02-equivariant-cw-complexes	55P91	57S15 55N91	equivariant homotopy theory (55P91); compact Lie groups of transformations (57S15)
 55-algebraic-topology/03-infinite-loop-spaces	55P47	55S37 55P60 55R35	maps from infinite loop spaces to finite complexes (55S37); profinite completions (55P60); classifying spaces of groups (55R35)
 55-algebraic-topology/04-homotopy-groups-cw-complexes	55Q05	55P10 58B05	homotopy equivalences (55P10); the unitary group of a Hilbert space (58B05)
+55-algebraic-topology/05-homotopy-equivalences	55P10	54C35 57N17	spaces of continuous maps (54C35); topology of topological vector spaces (57N17)
+55-algebraic-topology/06-fundamental-groupoid	55Q05	18B40 20L05	the fundamental groupoid (18B40, 20L05)
+55-algebraic-topology/07-fundamental-group	55Q05	55P10 20L05	homotopy equivalences (55P10); groupoids (20L05)
+55-algebraic-topology/08-loop-spaces	55Q05	55P35 54C35	loop spaces (55P35); spaces of continuous maps (54C35)
+55-algebraic-topology/09-h-spaces	55P45	55P35 55Q05 22A05	loop spaces (55P35); homotopy groups (55Q05); topological groups (22A05)
+55-algebraic-topology/10-fundamental-group-of-the-circle	55Q52	55M20 55M25 57M10	fixed points (55M20); degree and winding number (55M25); covering spaces (57M10)
+55-algebraic-topology/11-fibre-bundles	55R10	55R05 57M10	fibre spaces (55R05); covering spaces (57M10)
+55-algebraic-topology/12-constructions-of-fibre-bundles	55R10	55R05 55R15	fibre spaces (55R05); classification of fibre bundles (55R15)
+55-algebraic-topology/13-vector-bundles	55R25	46M20 57R22	methods of algebraic topology in functional analysis (46M20); topology of vector bundles (57R22)
+55-algebraic-topology/14-constructions-of-vector-bundles	55R25	46M20 57R22	methods of algebraic topology in functional analysis (46M20); topology of vector bundles (57R22)
+55-algebraic-topology/15-singular-homology	55N10	55U15 55P20 20J06	Hurewicz theorem in degree one; aspherical spaces (55P20) and the homology of groups (20J06)
+57-manifolds-and-cell-complexes/01-covering-maps	57M10	54C10	local homeomorphisms and proper maps (54C10)
+57-manifolds-and-cell-complexes/02-covering-lifts	57M10	55Q05 55R05	homotopy groups (55Q05); lifting of homotopies in fibre spaces (55R05)
+57-manifolds-and-cell-complexes/03-deck-transformations	57M10	55Q52 57S30	fundamental groups of projective spaces (55Q52); discontinuous groups of transformations (57S30)
+57-manifolds-and-cell-complexes/04-relative-cw-complexes	57Q05	54B17 57M15	adjunction spaces (54B17); relations of low-dimensional topology with graph theory (57M15)
+60-probability/01-probability-spaces-and-independence	60A10	60A05 60F20	axioms and conditional probability (60A05); zero-one laws (60F20)

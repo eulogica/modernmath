@@ -7,9 +7,11 @@
 % strand: 04-normed-spaces 46Bxx Normed linear spaces and Banach spaces; Banach lattices
 % strand: 20-hilbert-spaces 46Cxx Inner product spaces and their generalizations, Hilbert spaces
 % strand: 83-reproducing-kernels 46Exx Linear function spaces and their duals
+% strand: 115-fourier-tempered-distributions 46Fxx Distributions, generalized functions, distribution spaces
 % strand: 64-bilipschitz-derivatives 46Gxx Measures, integration, derivative, holomorphy (all involving infinite-dimensional spaces)
 % strand: 21-banach-algebras 46Hxx Topological algebras, normed rings and algebras, Banach algebras
 % strand: 22-cstar-algebras 46Lxx Selfadjoint operator algebras (C*-algebras, von Neumann (W*-) algebras, etc.)
+% strand: 127-normed-chain-complexes 46Mxx Methods of category theory in functional analysis
 
 \input{entries/46-functional-analysis/00-about}
 \input{entries/46-functional-analysis/01-hahn-banach}
@@ -29,11 +31,15 @@
 \input{entries/46-functional-analysis/06-finite-dimension}
 \input{entries/46-functional-analysis/07-duality}
 \input{entries/46-functional-analysis/08-weak-topologies}
+\input{entries/46-functional-analysis/109-weak-star-derived-sets}
 \input{entries/46-functional-analysis/09-reflexivity}
 \input{entries/46-functional-analysis/10-separability}
 \input{entries/46-functional-analysis/11-schauder-bases}
 \input{entries/46-functional-analysis/12-unconditional-bases}
 \input{entries/46-functional-analysis/13-classical-sequence-spaces}
+\input{entries/46-functional-analysis/125-sums-normed-spaces}
+\input{entries/46-functional-analysis/128-operators-sums}
+\input{entries/46-functional-analysis/129-finite-products-lp-norms}
 \input{entries/46-functional-analysis/14-subspace-structure}
 \input{entries/46-functional-analysis/15-uniform-convexity}
 \input{entries/46-functional-analysis/16-superreflexivity}
@@ -50,17 +56,51 @@
 \input{entries/46-functional-analysis/20-hilbert-spaces}
 \input{entries/46-functional-analysis/84-finite-dimensional-inner-product-spaces}
 \input{entries/46-functional-analysis/83-reproducing-kernels}
+\input{entries/46-functional-analysis/97-sobolev-spaces}
+\input{entries/46-functional-analysis/98-sobolev-inequalities}
+\input{entries/46-functional-analysis/99-morrey-inequality}
+\input{entries/46-functional-analysis/100-trudinger-inequality}
+\input{entries/46-functional-analysis/101-sobolev-lipschitz-domains}
+\input{entries/46-functional-analysis/102-traces-sobolev-functions}
+\input{entries/46-functional-analysis/111-sobolev-spaces-higher-order}
+\input{entries/46-functional-analysis/112-sobolev-embeddings-higher-order}
+\input{entries/46-functional-analysis/113-polynomial-approximation-sobolev}
+\input{entries/46-functional-analysis/117-difference-quotients-sobolev}
+\input{entries/46-functional-analysis/126-truncations-sobolev-functions}
+\input{entries/46-functional-analysis/114-fractional-sobolev-spaces}
+\input{entries/46-functional-analysis/116-bessel-potential-spaces}
+\input{entries/46-functional-analysis/118-bochner-integral}
+\input{entries/46-functional-analysis/119-weak-time-derivatives}
+\input{entries/46-functional-analysis/120-aubin-lions-lemma}
+\input{entries/46-functional-analysis/115-fourier-tempered-distributions}
 \input{entries/46-functional-analysis/64-bilipschitz-derivatives}
 \input{entries/46-functional-analysis/21-banach-algebras}
+\input{entries/46-functional-analysis/90-spectra-in-algebras}
+\input{entries/46-functional-analysis/91-unitisation-quasi-spectrum}
+\input{entries/46-functional-analysis/92-ideals-characters-banach-algebras}
+\input{entries/46-functional-analysis/93-gelfand-radius}
+\input{entries/46-functional-analysis/94-spectra-closed-subalgebras}
+\input{entries/46-functional-analysis/95-exponential-banach-algebras}
+\input{entries/46-functional-analysis/96-gelfand-mazur}
 \input{entries/46-functional-analysis/22-cstar-algebras}
 \input{entries/46-functional-analysis/23-commutative}
 \input{entries/46-functional-analysis/24-positivity}
 \input{entries/46-functional-analysis/25-ideals}
 \input{entries/46-functional-analysis/26-hereditary-subalgebras}
+\input{entries/46-functional-analysis/103-unitary-group-cstar}
+\input{entries/46-functional-analysis/105-projections-extreme-points}
+\input{entries/46-functional-analysis/106-hilbert-cstar-modules}
+\input{entries/46-functional-analysis/107-matrices-over-cstar-algebras}
+\input{entries/46-functional-analysis/130-products-cstar-algebras}
 \input{entries/46-functional-analysis/27-von-neumann}
 \input{entries/46-functional-analysis/28-representations}
 \input{entries/46-functional-analysis/29-states}
 \input{entries/46-functional-analysis/30-spectral-theorem}
+\input{entries/46-functional-analysis/104-normal-elements}
+\input{entries/46-functional-analysis/121-rules-functional-calculus}
+\input{entries/46-functional-analysis/122-continuity-functional-calculus}
+\input{entries/46-functional-analysis/123-powers-logarithms-cstar}
+\input{entries/46-functional-analysis/124-order-norm-cstar}
 \input{entries/46-functional-analysis/31-normal-functionals}
 \input{entries/46-functional-analysis/32-w-star-algebras}
 \input{entries/46-functional-analysis/33-abelian-von-neumann}
@@ -76,6 +116,7 @@
 \input{entries/46-functional-analysis/41-af-algebras}
 \input{entries/46-functional-analysis/42-multipliers-extensions}
 \input{entries/46-functional-analysis/43-completely-positive}
+\input{entries/46-functional-analysis/108-positive-linear-maps}
 \input{entries/46-functional-analysis/44-tensor-products}
 \input{entries/46-functional-analysis/45-cuntz-algebras}
 \input{entries/46-functional-analysis/46-primitive-ideal-space}
@@ -87,6 +128,7 @@
 \input{entries/46-functional-analysis/51-derivation-automorphism-length}
 \input{entries/46-functional-analysis/52-lengths-primitive-ideal-space}
 \input{entries/46-functional-analysis/53-cartan-pairs}
+\input{entries/46-functional-analysis/110-normaliser-correction-cartan-pairs}
 \input{entries/46-functional-analysis/73-relative-lengths-cartan-pairs}
 \input{entries/46-functional-analysis/54-dynamical-length-cartan-pairs}
 \input{entries/46-functional-analysis/55-fell-algebras}
@@ -97,6 +139,8 @@
 \input{entries/46-functional-analysis/88-fractional-dynamical-lengths-af}
 \input{entries/46-functional-analysis/57-homogeneous-algebras}
 \input{entries/46-functional-analysis/58-spectral-ranks}
+\input{entries/46-functional-analysis/89-dynamical-lengths-preliminary-algebras}
 \input{entries/46-functional-analysis/59-matrix-bundles}
 \input{entries/46-functional-analysis/60-recursive-classification}
 \input{entries/46-functional-analysis/61-operator-algebra-classification}
+\input{entries/46-functional-analysis/127-normed-chain-complexes}

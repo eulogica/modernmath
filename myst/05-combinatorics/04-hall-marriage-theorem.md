@@ -184,18 +184,19 @@ edge in $M$ that contains $v$ is injective, and its values belong to $N(F)$.
 
 % history
 
-Philip Hall proved the theorem in 1935 for finitely many sets {cite:p}`Hall1935`. In 1948 Marshall Hall extended it to
-infinitely many finite sets, and gave {prf:ref}`ex-hall-infinite-set`, in which one set is infinite
-(Section 1 and Theorem 1 of {cite}`Hall1948`). The version for maps is called Hall's selection theorem by Whyte, who used it in
-1999 for quasi-isometries (Theorem 4.3 of {cite}`Whyte1999`). The version for matchings is stated as in the book of
-Ceccherini-Silberstein and Coornaert, which also has the proof given here for finitely many sets
-(Appendix H of {cite}`CeccheriniSilbersteinCoornaert2010`).
+Philip Hall proved the theorem in 1935 for finitely many sets, which need not be finite, and generalised with it a theorem of
+Kőnig on common representatives of two divisions of a set into classes of the same size (Theorems 1 and 3 of {cite}`Hall1935`).
+In 1948 Marshall Hall extended it to infinitely many finite sets, and gave {prf:ref}`ex-hall-infinite-set`, in which one set is
+infinite (Section 1 and Theorem 1 of {cite}`Hall1948`). The version for maps is called Hall's selection theorem by Whyte, who
+used it in 1999 for quasi-isometries (Theorem 4.3 of {cite}`Whyte1999`). The version for matchings is stated as in the book of
+Ceccherini-Silberstein and Coornaert, which also has the proof given here for finitely many sets (Appendix H of
+{cite}`CeccheriniSilbersteinCoornaert2010`).
 
-The selection principle is from a paper of Rado of 1949 on rank in infinite sets {cite:p}`Rado1949`. Gottschalk proved it in
-1951 by Tychonoff's theorem {cite:p}`Gottschalk1951`, as Hales and Jewett report (Section 2 of {cite}`HalesJewett1963`). In the same
-year De Bruijn and Erdős published their theorem on colourings of infinite graphs. They deduced it from the principle of
-Rado, which had appeared in the meantime, and report that Szekeres had simplified their original proof and that Rabson and
-Stone had indicated another one, by Tychonoff's theorem (Section 1 of {cite}`DeBruijnErdos1951`).
+The selection principle is from a paper of Rado of 1949 on rank in infinite sets (Lemma 1, p. 338 of {cite}`Rado1949`). Gottschalk
+deduced it in 1951 from Tychonoff's theorem (p. 172 of {cite}`Gottschalk1951`; Section 2 of {cite}`HalesJewett1963`). In the same
+year De Bruijn and Erdős published their theorem on colourings of infinite graphs. They deduced it from the principle of Rado, which
+had appeared in the meantime, and report that Szekeres had simplified their original proof and that Rabson and Stone had indicated
+another one, by Tychonoff's theorem (Section 1 of {cite}`DeBruijnErdos1951`).
 
 % formalisation-note
 

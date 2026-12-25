@@ -275,18 +275,20 @@ interval is a uniform limit of functions that are obtained from the variable and
 by algebraic operations and absolute values. The second one is the approximation of $|t|$ by
 polynomials (p. 467 of {cite}`Stone1937`). Stone also proved that the closure of an algebra
 consists of the functions that factor through the quotient of the space on which the algebra
-separates the points (Theorem 84 of {cite}`Stone1937`). He gave a simpler proof in a paper of
-1947–1948 (notes to Section 3.2 of {cite}`Engelking1989`; {cite}`Stone1948Weierstrass`). The
-approach through lattices of functions develops an idea that Lebesgue used in a proof of
-Weierstrass's theorem (Chapter X, Historical Note of {cite}`Bourbaki1989b`).
+separates the points (Theorem 84 of {cite}`Stone1937`). He gave a simpler proof in a paper of 1948
+(Theorem 5, pp. 177–178 of {cite}`Stone1948Weierstrass`; notes to Section 3.2 of
+{cite}`Engelking1989`). The approach through lattices of functions develops an idea that Lebesgue
+used in a proof of Weierstrass's theorem (Chapter X, Historical Note of {cite}`Bourbaki1989b`).
 
 In 1947 Hewitt published a version for the bounded continuous functions on a completely regular
-space, in which the condition on points is replaced by a condition on the zero sets of functions
-(Problem 44A and p. 321 of {cite}`Willard1970`). He also showed that a completely regular space
-for which the theorem holds in its original form is compact (Exercise 3.2.K of
-{cite}`Engelking1989`; {cite}`Hewitt1947`). In 1959 de Branges gave a proof with measures and the
-Krein–Milman theorem, which is the one in Conway's book (Theorem V.8.1 of {cite}`Conway1985`;
-{cite}`deBranges1959`).
+space, in which the condition on points is replaced by a condition on the pairs of closed sets
+that a continuous function separates completely (Theorem 1, p. 421 of {cite}`Hewitt1947`; Problem
+44A and p. 321 of {cite}`Willard1970`). He also showed that the theorem fails in its original
+form for every completely regular space that is not compact (Theorem 3, p. 423 of
+{cite}`Hewitt1947`; Exercise 3.2.K of {cite}`Engelking1989`). In 1959 de Branges gave a proof
+with measures and the Krein–Milman theorem, for the complex-valued functions that vanish at
+infinity on a locally compact Hausdorff space (pp. 822–824 of {cite}`deBranges1959`). It is the
+one in Conway's book (Theorem V.8.1 of {cite}`Conway1985`).
 
 The page follows Bourbaki (Chapter X, §4 of {cite}`Bourbaki1989b`), Engelking (Section 3.2 of
 {cite}`Engelking1989`), and Rudin (Theorems 7.26 to 7.33 of {cite}`Rudin1976`). Kelley calls the

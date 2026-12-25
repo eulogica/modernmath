@@ -35,7 +35,10 @@ LATEX = ROOT / "latex"
 MYST = ROOT / "myst"
 
 TITLE = "ModernMath"
-SUBTITLE = "A living, hypertextual encyclopaedia of modern mathematics"
+SUBTITLE = "Mathematics Encyclopaedia"
+# What ModernMath is, in one line: the description, in link previews, of a page without
+# one of its own (myst/tools/head_tags.py).
+DESCRIPTION = "A living, hypertextual encyclopaedia of modern mathematics"
 SITE = "https://modernmath.com"
 # The licence of the text, the figures and the data (LICENSE; README.md, "Licence").
 LICENCE = "CC BY 4.0"
