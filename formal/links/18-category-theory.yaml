@@ -475,6 +475,65 @@ def:monad:
     match: definition
     checked: 2026-11-29
 
+prop:monad-from-adjunction:
+  - decl: CategoryTheory.Adjunction.toMonad
+    match: same
+    note: >-
+      The monad L ⋙ R of an adjunction L ⊣ R, with the unit of the adjunction
+      as unit and the multiplication given by the counit.
+    checked: 2026-12-25
+
+def:eilenberg-moore:
+  - decl: [CategoryTheory.Monad.Algebra, CategoryTheory.Monad.Algebra.Hom, CategoryTheory.Monad.forget, CategoryTheory.Monad.free, CategoryTheory.Monad.adj, CategoryTheory.Adjunction.adjToMonadIso]
+    match: definition
+    note: >-
+      Algebra and Algebra.Hom are the algebras and their morphisms, whose
+      category structure is an instance without a name; free and forget are the
+      two functors, adj their adjunction, and adjToMonadIso the isomorphism of
+      the monad that it induces with T.
+    checked: 2026-12-25
+
+def:kleisli:
+  - decl: [CategoryTheory.Kleisli, CategoryTheory.Kleisli.category, CategoryTheory.Kleisli.Adjunction.adj, CategoryTheory.Kleisli.Adjunction.toKleisliCompFromKleisliIsoSelf]
+    match: definition
+    note: >-
+      The category, its adjunction with C, and the isomorphism of the composite
+      of the two adjoints with the functor T. The equivalence with the full
+      subcategory of free algebras is not in Mathlib.
+    checked: 2026-12-25
+
+prop:comparison-functor:
+  - decl: [CategoryTheory.Monad.comparison, CategoryTheory.Monad.comparisonForget, CategoryTheory.Monad.left_comparison]
+    match: partial
+    note: >-
+      Only the comparison with the Eilenberg-Moore category: the functor K with
+      the formula given here, an isomorphism of its composite with the
+      forgetful functor with U, and the equality of its composite with the left
+      adjoint with the free algebra functor. Missing are the functor from the
+      Kleisli category and the uniqueness of both.
+    checked: 2026-12-25
+
+def:monadic:
+  - decl: [CategoryTheory.MonadicRightAdjoint, CategoryTheory.monadicOfReflective]
+    match: definition
+    note: >-
+      MonadicRightAdjoint R is a structure with a chosen left adjoint whose
+      comparison functor is an equivalence. monadicOfReflective is the
+      statement on reflective subcategories.
+    checked: 2026-12-25
+
+def:split-coequaliser:
+  - decl: [CategoryTheory.IsSplitEqualizer, CategoryTheory.IsSplitEqualizer.isEqualizer, CategoryTheory.IsSplitEqualizer.map, CategoryTheory.Functor.IsCosplitPair, CategoryTheory.Monad.CreatesColimitOfIsSplitPair]
+    match: definition
+    note: >-
+      Mathlib writes out the dual notion, a split equaliser, with the proof
+      that it is an equaliser and that every functor preserves it, and
+      generates IsSplitCoequalizer, its isCoequalizer and map, and
+      Functor.IsSplitPair from it. The two retractions satisfy the equations
+      given here. CreatesColimitOfIsSplitPair is the creation of the
+      coequalisers of split pairs.
+    checked: 2026-12-25
+
 thm:beck-monadicity:
   - decl: [CategoryTheory.Monad.monadicOfCreatesGSplitCoequalizers, CategoryTheory.Monad.createsGSplitCoequalizersOfMonadic]
     match: same
@@ -482,6 +541,40 @@ thm:beck-monadicity:
       Both directions, for a functor with a left adjoint, between categories
       whose morphisms lie in the same universe.
     checked: 2026-11-29
+
+prop:monadic-properties:
+  - decl: [CategoryTheory.monadicCreatesLimits, CategoryTheory.monadicCreatesColimitOfPreservesColimit, CategoryTheory.Monad.forget_reflects_iso]
+    match: partial
+    note: >-
+      The first two are (2). Of (1), forget_reflects_iso is the case of the
+      forgetful functor from the category of algebras, from which the general
+      case follows because the comparison functor is an equivalence. Statement
+      (3), on finitary monads, is not in Mathlib.
+    checked: 2026-12-25
+
+def:additive-category:
+  - decl: [CategoryTheory.Preadditive, CategoryTheory.Functor.Additive, CategoryTheory.Limits.BinaryBicone, CategoryTheory.Limits.isBinaryBilimitOfTotal, CategoryTheory.Limits.HasBinaryBiproduct.of_hasBinaryProduct, CategoryTheory.Limits.HasBinaryBiproduct.of_hasBinaryCoproduct, CategoryTheory.Limits.HasBinaryBiproducts, CategoryTheory.Functor.additive_of_preservesBinaryBiproducts, CategoryTheory.Functor.preservesFiniteProductsOfAdditive]
+    match: definition
+    note: >-
+      Mathlib has no single class for additive categories: they are preadditive
+      categories with HasZeroObject and HasBinaryBiproducts, or with
+      HasFiniteProducts. A BinaryBicone carries the four morphisms, and
+      isBinaryBilimitOfTotal says that the equation with the identity makes it
+      a biproduct. The last two compare additive functors with those that
+      preserve biproducts or finite products; the first of them assumes that
+      the functor preserves zero morphisms.
+    checked: 2026-12-25
+
+prop:additive-structure-unique:
+  - decl: CategoryTheory.subsingleton_preadditive_of_hasBinaryBiproducts
+    match: same
+    note: >-
+      In a category with zero morphisms and binary biproducts any two
+      preadditive structures are equal. Mathlib computes the sum of two
+      morphisms from the biproducts; the description of the difference by the
+      cokernel of the diagonal, through which the statement argues, is not
+      there.
+    checked: 2026-12-25
 
 def:abelian-category:
   - decl: [CategoryTheory.Abelian, CategoryTheory.Abelian.ofCoimageImageComparisonIsIso]
@@ -493,6 +586,70 @@ def:abelian-category:
       abelian category from Grothendieck's description.
     checked: 2026-11-29
 
+thm:abelian-properties:
+  - decl: [CategoryTheory.Abelian.hasFiniteLimits, CategoryTheory.Abelian.hasFiniteColimits, CategoryTheory.isIso_iff_mono_and_epi, CategoryTheory.Preadditive.mono_iff_isZero_kernel, CategoryTheory.Abelian.image.fac, CategoryTheory.Abelian.imageStrongEpiMonoFactorisation, CategoryTheory.Abelian.monoIsKernelOfCokernel, CategoryTheory.Abelian.epiIsCokernelOfKernel, CategoryTheory.Abelian.mono_inl_of_isColimit]
+    match: partial
+    note: >-
+      In the order of the statement; (1) is an instance without a name, in the
+      file Mathlib/CategoryTheory/Abelian/Opposite.lean, and
+      isIso_iff_mono_and_epi holds in every balanced category. The image is
+      defined as the kernel of the cokernel, and mono_inl_of_isColimit is the
+      first half of (5). That the pushout square of a monomorphism is also a
+      pullback is missing.
+    checked: 2026-12-25
+
+def:exact-sequence:
+  - decl: [CategoryTheory.ShortComplex.Exact, CategoryTheory.ShortComplex.exact_iff_isIso_imageToKernel, CategoryTheory.ComposableArrows.Exact, CategoryTheory.ShortComplex.ShortExact, CategoryTheory.ShortComplex.Splitting]
+    match: definition
+    note: >-
+      A ShortComplex is a composable pair with zero composite, and it is exact
+      if its homology is zero; exact_iff_isIso_imageToKernel is the description
+      by the image of f and the kernel of g. ComposableArrows.Exact is
+      exactness of a finite sequence. A Splitting is a retraction of f and a
+      section of g with the equation that makes the middle object a biproduct.
+    checked: 2026-12-25
+
+thm:diagram-lemmas:
+  - decl: [CategoryTheory.Abelian.isIso_of_epi_of_isIso_of_isIso_of_mono, CategoryTheory.ShortComplex.isIso₂_of_shortExact_of_isIso₁₃, CategoryTheory.ShortComplex.SnakeInput.snake_lemma, CategoryTheory.ShortComplex.SnakeInput.δ, CategoryTheory.Abelian.Pseudoelement]
+    match: partial
+    note: >-
+      The five lemma, the short five lemma, the snake lemma with its connecting
+      morphism, and pseudo-elements. The nine lemma and the Noether isomorphism
+      theorems are not in Mathlib.
+    checked: 2026-12-25
+  - decl: [TauCeti.ExactStructure.conflation_X₁_iff_conflation_X₃, TauCeti.ExactStructure.conflation_X₂_of_conflation_X₁_of_conflation_X₃, TauCeti.ExactStructure.exists_conflation_of_conflation_comp, TauCeti.ExactStructure.abelian]
+    source: tauceti
+    match: partial
+    note: >-
+      The nine lemma, in its versions for an outer row and for the middle row,
+      and the Noether isomorphism C/B ≅ (C/A)/(B/A) for A ≤ B ≤ C, as a short
+      exact sequence of cokernels. They are proved in every Quillen exact
+      category (Definition~\ref{def:exact-structure}), and
+      ExactStructure.abelian is the exact structure of all short exact
+      sequences of an abelian category.
+    checked: 2026-12-25
+
+def:exact-functor-abelian:
+  - decl: [CategoryTheory.Functor.preservesFiniteLimits_tfae, CategoryTheory.Functor.preservesFiniteColimits_tfae, CategoryTheory.Functor.exact_tfae]
+    match: definition
+    note: >-
+      Mathlib calls a functor left exact, right exact, or exact when it
+      preserves finite limits, finite colimits, or both. The three theorems are
+      the equivalences with the preservation of exact sequences, for additive
+      functors between abelian categories.
+    checked: 2026-12-25
+
+cor:adjoints-abelian:
+  - decl: [CategoryTheory.Functor.additive_of_preserves_binary_products, CategoryTheory.Adjunction.left_adjoint_additive, CategoryTheory.Adjunction.rightAdjoint_preservesLimits, CategoryTheory.Adjunction.leftAdjoint_preservesColimits]
+    match: partial
+    note: >-
+      The exactness is the last two declarations. The additivity is not stated
+      for an adjoint functor as such. It follows from the first, for a functor
+      that preserves binary products and zero morphisms, as a right adjoint
+      does, and then from the second, that the left adjoint of an additive
+      functor is additive.
+    checked: 2026-12-25
+
 thm:freyd-mitchell:
   - decl: CategoryTheory.Abelian.freyd_mitchell
     match: general
@@ -502,6 +659,226 @@ thm:freyd-mitchell:
       preserves finite limits and finite colimits.
     checked: 2026-11-29
 
+def:grothendieck-axioms:
+  - decl: [CategoryTheory.Limits.HasCoproducts, CategoryTheory.AB4, CategoryTheory.AB4Star, CategoryTheory.AB5, CategoryTheory.AB5Star, CategoryTheory.IsGrothendieckAbelian, CategoryTheory.ObjectProperty.IsSeparating, CategoryTheory.IsSeparator]
+    match: definition
+    note: >-
+      AB 3) is HasCoproducts. AB4 and AB5 are stated as the exactness of
+      coproducts and of filtered colimits, given that these exist; the
+      formulation of AB 5) by subobjects is not there. Generators are called
+      separators and are defined by the faithfulness of the functors Hom(U, -),
+      which is equivalent in an abelian category. IsGrothendieckAbelian is
+      relative to a universe. That categories of modules are examples is an
+      instance without a name, in the file
+      Mathlib/Algebra/Category/ModuleCat/AB.lean.
+    checked: 2026-12-25
+
+thm:grothendieck-injectives:
+  - decl: [CategoryTheory.IsGrothendieckAbelian.enoughInjectives, CategoryTheory.Injective, CategoryTheory.Injective.injective_iff_preservesEpimorphisms_preadditiveYoneda_obj]
+    match: same
+    note: >-
+      Every object of a Grothendieck abelian category has a monomorphism to an
+      injective object. The hypotheses are AB 5) for filtered colimits indexed
+      by small categories and a separator, and the category may be locally
+      small relative to that universe only. Injective is defined by the
+      extension of morphisms along monomorphisms; the last declaration relates
+      it to the functor Hom(-, M).
+    checked: 2026-12-25
+
+def:exact-structure:
+  - decl: [TauCeti.ExactStructure, TauCeti.ConflationClass, TauCeti.IsKernelCokernelPair, TauCeti.ExactStructure.IsInflation, TauCeti.ExactStructure.IsDeflation, TauCeti.ExactStructure.op]
+    source: tauceti
+    match: definition
+    note: >-
+      The members of the class are called conflations, the admissible monics
+      inflations, and the admissible epics deflations. The axioms are those
+      given here, for a preadditive category with a zero object and binary
+      biproducts; the existence of the pushouts and pullbacks is part of them.
+      op is the opposite exact structure.
+    checked: 2026-12-25
+
+prop:exact-structure-properties:
+  - decl: [TauCeti.ExactStructure.conflation_of_splitting, TauCeti.ExactStructure.conflation_biprod, TauCeti.ExactStructure.conflation_shortComplex_iff_isPushout, TauCeti.ExactStructure.isPullback_of_isPushout_of_isInflation, TauCeti.ExactStructure.isIso₂_of_conflation_of_isIso₁₃]
+    source: tauceti
+    match: partial
+    note: >-
+      These are, in order, the split sequences of (1), then (2), the two claims
+      of (3), and (5). In (3) only the upper horizontal arrow is assumed to be
+      an admissible monic. Statement (4), on a morphism with a cokernel that is
+      the first factor of an admissible monic, is missing.
+    checked: 2026-12-25
+
+def:exact-functor-exact-categories:
+  - decl: [TauCeti.ExactStructure.IsConflationExact, TauCeti.ExactStructure.ReflectsConflations, TauCeti.ExactStructure.IsConflationExact.map_isPushout, TauCeti.ExactStructure.IsConflationExact.map_isPullback]
+    source: tauceti
+    match: definition
+    note: >-
+      IsConflationExact is exactness and ReflectsConflations the reflection of
+      exactness, for an additive functor and chosen exact structures on its
+      source and target. The other two are the last claim, on pushouts along
+      admissible monics and pullbacks along admissible epics.
+    checked: 2026-12-25
+
+def:strict-morphism:
+  - decl: [CategoryTheory.Abelian.image, CategoryTheory.Abelian.coimageImageComparison, CategoryTheory.Abelian.coimage_image_factorisation]
+    match: partial
+    note: >-
+      The image, the coimage, and the canonical morphism between them with its
+      factorisation of f, in any category with zero morphisms, kernels, and
+      cokernels. Mathlib has no name for a strict morphism, one whose canonical
+      morphism is an isomorphism, and does not have the claim that this
+      morphism is monic and epic in a quasi-abelian category.
+    checked: 2026-12-25
+
+def:projective-injective:
+  - decl: [TauCeti.ExactStructure.isProjective, TauCeti.ExactStructure.isInjective, TauCeti.ExactStructure.EnoughProjectives, TauCeti.ExactStructure.EnoughInjectives]
+    source: tauceti
+    match: partial
+    note: >-
+      The notions relative to an exact structure
+      (Definition~\ref{def:exact-structure}), by the lifting of morphisms along
+      admissible epics and their extension along admissible monics. That the
+      class of all kernel-cokernel pairs of a quasi-abelian category is an
+      exact structure is not there, and neither is the homological dimension.
+    checked: 2026-12-25
+
+def:regular-category:
+  - decl: [CategoryTheory.RegularEpi, CategoryTheory.Regular, CategoryTheory.Regular.strongEpiMonoFactorisation]
+    match: definition
+    note: >-
+      Mathlib's regular categories have all finite limits, the stronger of the
+      two conventions mentioned here. RegularEpi f is data, a pair of morphisms
+      with f as coequaliser. strongEpiMonoFactorisation is the factorisation
+      through the coequaliser of the kernel pair. Regular functors and regular
+      subcategories have no name in Mathlib.
+    checked: 2026-12-25
+
+def:barr-exact-category:
+  - decl: [CategoryTheory.JointlyMono₂, CategoryTheory.EquivalenceRelation, CategoryTheory.IsEquivalenceRelation, CategoryTheory.IsKernelPair.equivalenceRelation, CategoryTheory.EffectiveEquivalenceRelation, CategoryTheory.IsEffectiveEquivalenceRelation, CategoryTheory.EffectiveEquivalenceRelation.isCoequalizer]
+    match: partial
+    note: >-
+      Relations on an object and equivalence relations, given by reflexivity,
+      symmetry, and transitivity morphisms instead of by the relations on the
+      sets of morphisms. An effective equivalence relation is the kernel pair
+      of a morphism that is also its coequaliser, which in a regular category
+      is the notion here. Relations between two objects and Barr-exact
+      categories are not defined in Mathlib.
+    checked: 2026-12-25
+
+def:presheaf:
+  - decl: [TopCat.Presheaf, TopCat.Presheaf.restrict]
+    match: definition
+    note: >-
+      Presheaves on X with values in any category C, as functors on the
+      opposite of the category Opens X, with natural transformations as
+      morphisms.
+    checked: 2026-12-25
+
+def:sheaf-on-space:
+  - decl: [TopCat.Sheaf, TopCat.Presheaf.IsSheaf, TopCat.Presheaf.isSheaf_iff_isSheafUniqueGluing_types, TopCat.Presheaf.isSheaf_iff_isSheafEqualizerProducts]
+    match: definition
+    note: >-
+      Mathlib defines a sheaf on X, with values in any category, as a sheaf for
+      the topology of open covers on Opens X
+      (Definition~\ref{def:sheaf-on-site}). The two theorems are the
+      equivalences with the unique gluing of sections, for presheaves of sets,
+      and with the equaliser diagram, for values in a category with products.
+    checked: 2026-12-25
+
+def:stalk:
+  - decl: [TopCat.Presheaf.stalk, TopCat.Presheaf.germ, TopCat.Presheaf.stalkFunctor, TopCat.Presheaf.exists_germ_eq, TopCat.Presheaf.germ_eq]
+    match: definition
+    note: >-
+      The stalk is the colimit over the open neighbourhoods, for presheaves
+      with values in a category with colimits. exists_germ_eq and germ_eq are
+      its description by sections, for values in a concrete category whose
+      forgetful functor preserves filtered colimits.
+    checked: 2026-12-25
+
+prop:stalks-detect-isomorphisms:
+  - decl: TopCat.Presheaf.isIso_iff_stalkFunctor_map_iso
+    match: general
+    note: >-
+      For sheaves with values in any concrete category whose forgetful functor
+      preserves limits and filtered colimits and reflects isomorphisms, such as
+      sets and abelian groups.
+    checked: 2026-12-25
+
+def:etale-space:
+  - decl: [IsLocalHomeomorph, TopCat.Presheaf.EtaleSpace]
+    match: definition
+    note: >-
+      The points of EtaleSpace F are the pairs of a point of X and a germ
+      there. Its topology is generated by the sets of germs of the sections
+      over open sets, which is the final topology described here.
+    checked: 2026-12-25
+
+thm:sheafification-space:
+  - decl: [CategoryTheory.sheafificationAdjunction, CategoryTheory.HasSheafify, TopCat.Presheaf.stalkFunctor_map_unit_toSheafify_isIso]
+    match: same
+    note: >-
+      The adjunction is stated for any site and any category of values for
+      which the left adjoint exists (HasWeakSheafify), and HasSheafify adds
+      that it preserves finite limits. Both hold for sets and for abelian
+      groups on a small site by instances without a name in the file
+      Mathlib/CategoryTheory/Sites/LeftExact.lean. The last declaration is the
+      statement on stalks.
+    checked: 2026-12-25
+
+thm:sheaves-abelian:
+  - decl: [CategoryTheory.sheafIsAbelian, CategoryTheory.Sheaf.createsLimits, CategoryTheory.Sheaf.isColimitSheafifyCocone, TopCat.Sheaf.exact_iff_stalkFunctor_map_exact, TopCat.Sheaf.sections_exact_of_left_exact]
+    match: same
+    note: >-
+      sheafIsAbelian is for sheaves on any site with values in an abelian
+      category that admits sheafification. The next two are the computation of
+      limits as in presheaves and of colimits by sheafification, of which
+      kernels and cokernels are the cases used here. The fourth is the
+      exactness criterion on stalks, and the last the left exactness of
+      sections over an open set.
+    checked: 2026-12-25
+
+def:direct-inverse-image:
+  - decl: [TopCat.Sheaf.pushforward, TopCat.Presheaf.pullback, TopCat.Sheaf.pullback, TopCat.Sheaf.pullbackIso]
+    match: definition
+    note: >-
+      For sheaves with values in a concrete category under conditions that hold
+      for sets and abelian groups. The presheaf pullback is defined as a left
+      Kan extension, whose values are the colimits written here, and
+      pullbackIso says that the inverse image is the sheaf associated with it.
+    checked: 2026-12-25
+
+prop:direct-inverse-image:
+  - decl: [TopCat.Sheaf.pullbackPushforwardAdjunction, TopCat.Presheaf.stalkPullbackIso]
+    match: partial
+    note: >-
+      The adjunction for sheaves, and the isomorphism of stalks for the inverse
+      image of a presheaf, before sheafification. The exactness of the inverse
+      image and the description of the two functors for the map to a point are
+      not stated.
+    checked: 2026-12-25
+
+thm:sheaves-injectives:
+  - decl: [CategoryTheory.IsGrothendieckAbelian.enoughInjectives, CategoryTheory.Sheaf.isGrothendieckAbelian_of_essentiallySmall]
+    match: partial
+    note: >-
+      Enough injectives for every Grothendieck abelian category, with the
+      second declaration for sheaves of abelian groups on a space. For sheaves
+      of modules over a sheaf of rings, that they form a Grothendieck abelian
+      category is an instance without a name, in the file
+      Mathlib/CategoryTheory/Abelian/GrothendieckAxioms/SheafOfModules.lean.
+      The failure of enough projectives is not in Mathlib.
+    checked: 2026-12-25
+
+def:sieve:
+  - decl: [CategoryTheory.Sieve, CategoryTheory.Sieve.functor, CategoryTheory.Sieve.functorInclusion, CategoryTheory.Sieve.pullback, CategoryTheory.Sieve.generate, CategoryTheory.Subfunctor.orderIsoSubobject]
+    match: definition
+    note: >-
+      A sieve is a predicate on the morphisms with codomain X. functor and
+      functorInclusion give the subfunctor of the representable presheaf; the
+      bijection with its subobjects is stated only for the subfunctors of a
+      functor to sets, by the last declaration.
+    checked: 2026-12-25
+
 def:grothendieck-topology:
   - decl: CategoryTheory.GrothendieckTopology
     match: definition
@@ -509,3 +886,64 @@ def:grothendieck-topology:
       By sieves, with the same three axioms (the maximal sieve covers;
       stability under pull-back; local character, called transitivity).
     checked: 2026-11-29
+
+def:pretopology:
+  - decl: [CategoryTheory.Pretopology, CategoryTheory.Precoverage.toGrothendieck, CategoryTheory.Precoverage.toGrothendieck_eq_sInf, CategoryTheory.Pretopology.toGrothendieck, CategoryTheory.Pretopology.gi]
+    match: definition
+    note: >-
+      For a category with pullbacks, and with every family of a single
+      isomorphism as a covering, where the definition here asks only for
+      identities. A Precoverage is any set of families of morphisms, and
+      toGrothendieck_eq_sInf says that the topology it generates is the
+      smallest one. gi is the Galois insertion that gives the last claim.
+    checked: 2026-12-25
+
+def:sheaf-on-site:
+  - decl: [CategoryTheory.Presieve.IsSheaf, CategoryTheory.Presieve.IsSeparated, CategoryTheory.Presieve.isSheafFor_iff_yonedaSheafCondition, CategoryTheory.Sheaf, CategoryTheory.isSheaf_iff_isSheaf_of_type, CategoryTheory.Presieve.isSheaf_pretopology, CategoryTheory.Equalizer.Presieve.sheaf_condition, CategoryTheory.Presheaf.IsSheaf, Opens.pretopology_toGrothendieck]
+    match: definition
+    note: >-
+      For presheaves of sets, IsSheaf and IsSeparated are stated by compatible
+      families on covering sieves, and isSheafFor_iff_yonedaSheafCondition is
+      the equivalence with the extension of morphisms R → F.
+      isSheaf_pretopology and sheaf_condition are the reduction to a
+      pretopology and the equaliser. A presheaf with values in A is a sheaf if
+      all the presheaves of sets Hom(E, F(-)) are.
+    checked: 2026-12-25
+
+thm:associated-sheaf:
+  - decl: [CategoryTheory.sheafificationAdjunction, CategoryTheory.HasSheafify, CategoryTheory.GrothendieckTopology.plusFunctor, CategoryTheory.plusPlusAdjunction, CategoryTheory.GrothendieckTopology.isIso_toSheafify, CategoryTheory.GrothendieckTopology.Plus.inj_of_sep]
+    match: partial
+    note: >-
+      The adjunction, with the preservation of finite limits (HasSheafify), and
+      the construction by applying twice the functor L, called plus. The
+      morphism from a sheaf to its associated sheaf is an isomorphism, and for
+      a separated presheaf the morphism to LF is injective. The converse for
+      separated presheaves is not stated. For sheaves of sets the theorem needs
+      types in a universe that contains the site.
+    checked: 2026-12-25
+
+prop:topos-properties:
+  - decl: [CategoryTheory.Sheaf.createsLimits, CategoryTheory.Sheaf.isColimitSheafifyCocone, CategoryTheory.SheafOfTypes.finitary_extensive, CategoryTheory.SheafOfTypes.balanced, CategoryTheory.Sheaf.classifier]
+    match: partial
+    note: >-
+      For the category of sheaves of sets on a site: limits are computed as in
+      presheaves and colimits by sheafification, finite coproducts are disjoint
+      and universal, a morphism that is monic and epic is an isomorphism, and
+      there is a subobject classifier, which makes every monomorphism regular.
+      Not found in Mathlib are the universality of all colimits, the regularity
+      of epimorphisms, the effectiveness of equivalence relations, and local
+      presentability.
+    checked: 2026-12-25
+
+thm:abelian-sheaves-site:
+  - decl: [PresheafOfModules.sheafificationAdjunction, SheafOfModules.forgetPreservesLimitsOfSize, CategoryTheory.sheafIsAbelian, CategoryTheory.Sheaf.isGrothendieckAbelian_of_essentiallySmall, CategoryTheory.IsGrothendieckAbelian.enoughInjectives]
+    match: same
+    note: >-
+      For a sheaf of rings, not necessarily commutative, in place of a sheaf of
+      k-algebras. That its sheaves of modules form an abelian category, and a
+      Grothendieck abelian one on a small site, are instances without a name,
+      in the files Mathlib/Algebra/Category/ModuleCat/Sheaf/Abelian.lean and
+      Mathlib/CategoryTheory/Abelian/GrothendieckAxioms/SheafOfModules.lean; so
+      is the exactness of the associated sheaf functor. The third and fourth
+      declarations are the case of sheaves of abelian groups.
+    checked: 2026-12-25
