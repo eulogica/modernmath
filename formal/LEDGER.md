@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 12498 | 2307 | 0 | 14805 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 12509 | 2335 | 0 | 14844 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -4759,6 +4759,8 @@ group.
 | `IsMulFreimanIso.subset` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/FreimanHom.lean`, line 262 | `prop:freiman-homomorphism` | Mathlib |  |
 | `IsMulFreimanIso.symm` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/FreimanHom.lean`, line 147 | `prop:freiman-homomorphism` | Mathlib |  |
 | `IsMulFreimanIso.threeGPFree_congr` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 146 | `prop:progression-free-freiman` | Mathlib |  |
+| `IsMulIndecomposable.baseOf` | Mathlib | def | `Mathlib/Algebra/Group/Irreducible/Indecomposable.lean`, line 44 | `thm:root-system-bases-exist` | Mathlib |  |
+| `IsMulIndecomposable.mem_or_inv_mem_closure_baseOf` | Mathlib | lemma | `Mathlib/Algebra/Group/Irreducible/Indecomposable.lean`, line 174 | `thm:root-system-bases-exist` | Mathlib |  |
 | `IsNoetherian` | Mathlib | class | `Mathlib/RingTheory/Noetherian/Defs.lean`, line 61 | `def:chain-conditions` | Mathlib |  |
 | `IsNoetherianRing` | Mathlib | abbrev | `Mathlib/RingTheory/Noetherian/Defs.lean`, line 190 | `def:chain-conditions` | Mathlib |  |
 | `IsNoetherianRing.exists_relSeries_isQuotientEquivQuotientPrime` | Mathlib | theorem | `Mathlib/RingTheory/Ideal/AssociatedPrime/Finiteness.lean`, line 87 | `thm:prime-filtration` | Mathlib |  |
@@ -5768,6 +5770,9 @@ group.
 | `Matrix.IsElliptic` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/FinTwo.lean`, line 138 | `def:elliptic-parabolic-hyperbolic` | Mathlib |  |
 | `Matrix.IsFiniteCartan.det_pos` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Cartan/Basic.lean`, line 700 | `prop:root-system-cartan-matrix` | Mathlib |  |
 | `Matrix.IsFiniteCartan.mul_lt_four` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Cartan/Basic.lean`, line 747 | `prop:root-system-cartan-matrix` | Mathlib |  |
+| `Matrix.IsFiniteCartan.rootPairingBase` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/Cartan/Realisation.lean`, line 667 | `ex:classical-cartan-matrices` | Mathlib |  |
+| `Matrix.IsFiniteCartan.rootPairingBase_cartanMatrix_eq` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Cartan/Realisation.lean`, line 675 | `ex:classical-cartan-matrices` | Mathlib |  |
+| `Matrix.IsFiniteCartan.toRootPairing` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/Cartan/Realisation.lean`, line 650 | `ex:classical-cartan-matrices` | Mathlib |  |
 | `Matrix.IsHermitian` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/Hermitian.lean`, line 44 | `def:positive-semidefinite-kernel` | Mathlib |  |
 | `Matrix.IsHyperbolic` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/FinTwo.lean`, line 135 | `def:elliptic-parabolic-hyperbolic` | Mathlib |  |
 | `Matrix.IsIrreducible` | Mathlib | structure | `Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean`, line 83 | `def:irreducible-matrix` | Mathlib |  |
@@ -6644,6 +6649,7 @@ group.
 | `Module.Finite.trans` | Mathlib | theorem | `Mathlib/RingTheory/Finiteness/Basic.lean`, line 365 | `thm:tower-law` | Mathlib |  |
 | `Module.annihilator` | Mathlib | def | `Mathlib/RingTheory/Ideal/Maps.lean`, line 868 | `def:jacobson-radical` | Mathlib |  |
 | `Module.associatedPrimes.minimalPrimes_annihilator_subset_associatedPrimes` | Mathlib | lemma | `Mathlib/RingTheory/Ideal/AssociatedPrime/Localization.lean`, line 129 | `prop:minimal-primes-are-associated` | Mathlib |  |
+| `Module.exists_dual_forall_apply_ne_zero` | Mathlib | lemma | `Mathlib/Algebra/Module/Submodule/Union.lean`, line 114 | `thm:root-system-bases-exist` | Mathlib |  |
 | `Module.finrank` | Mathlib | def | `Mathlib/LinearAlgebra/Dimension/Finrank.lean`, line 61 | `def:dimension`, `def:field-extension` | Mathlib |  |
 | `Module.finrank_fin_fun` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Constructions.lean`, line 325 | `ex:vector-space-examples` | Mathlib |  |
 | `Module.finrank_mul_finrank` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Free.lean`, line 77 | `thm:tower-law` | Mathlib |  |
@@ -8557,6 +8563,7 @@ group.
 | `RootPairing.Equiv.mk'` | Mathlib | def | `Mathlib/LinearAlgebra/RootSystem/Hom.lean`, line 499 | `prop:root-system-coroots` | Mathlib |  |
 | `RootPairing.Equiv.weightEquiv_symm_conj_reflection` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Hom.lean`, line 551 | `prop:root-system-coroots` | Mathlib |  |
 | `RootPairing.InvariantForm.apply_eq_or` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Finite/Lemmas.lean`, line 340 | `thm:root-lengths` | Mathlib |  |
+| `RootPairing.InvariantForm.apply_weylGroup_smul` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/WeylGroup.lean`, line 148 | `thm:root-system-canonical-form` | Mathlib |  |
 | `RootPairing.InvariantForm.exists_apply_eq_or` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Finite/Lemmas.lean`, line 354 | `thm:root-lengths` | Mathlib |  |
 | `RootPairing.InvariantForm.pairing_mul_eq_pairing_mul_swap` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/RootPositive.lean`, line 73 | `thm:two-roots` | Mathlib |  |
 | `RootPairing.InvariantForm.two_mul_apply_root_root` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/RootPositive.lean`, line 66 | `thm:euclidean-root-systems` | Mathlib |  |
@@ -8578,6 +8585,7 @@ group.
 | `RootPairing.coroot_eq_neg_iff` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Defs.lean`, line 436 | `prop:root-system-coroots` | Mathlib |  |
 | `RootPairing.coroot_mem_or_neg_mem_closure_of_root` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/BaseExists.lean`, line 278 | `prop:dual-base` | Mathlib |  |
 | `RootPairing.coroot_reflectionPerm` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Defs.lean`, line 307 | `prop:root-system-coroots` | Mathlib |  |
+| `RootPairing.coxeterWeightIn_eq_four_iff_not_linearIndependent` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Reduced.lean`, line 276 | `prop:root-system-coroots` | Mathlib |  |
 | `RootPairing.coxeterWeightIn_mem_set_of_isCrystallographic` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Finite/Lemmas.lean`, line 74 | `thm:two-roots` | Mathlib |  |
 | `RootPairing.eq_baseOf_iff` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/BaseExists.lean`, line 185 | `thm:root-system-bases-exist` | Mathlib |  |
 | `RootPairing.eq_zero_iff_forall_coroot'_eq_zero` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Irreducible.lean`, line 70 | `thm:root-system-canonical-form` | Mathlib |  |
@@ -8587,25 +8595,28 @@ group.
 | `RootPairing.flip_flip` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Defs.lean`, line 138 | `prop:dual-root-system` | Mathlib |  |
 | `RootPairing.instFlipIsReduced` | Mathlib | instance | `Mathlib/LinearAlgebra/RootSystem/Reduced.lean`, line 201 | `prop:dual-root-system` | Mathlib |  |
 | `RootPairing.isIrreducible_iff_invtRootSubmodule` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Irreducible.lean`, line 236 | `prop:irreducible-root-system-criteria` | Mathlib |  |
-| `RootPairing.isRootSystem_mk''` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Basic.lean`, line 272 | `prop:root-pairings-root-systems` | Mathlib |  |
+| `RootPairing.isRootSystem_mk''` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Basic.lean`, line 272 | `prop:root-pairings-root-systems`, `thm:euclidean-root-systems` | Mathlib |  |
 | `RootPairing.linearIndepOn_root_baseOf` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/BaseExists.lean`, line 117 | `thm:root-system-bases-exist` | Mathlib |  |
 | `RootPairing.linearIndependent_iff_coxeterWeightIn_ne_four` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Reduced.lean`, line 271 | `thm:two-roots` | Mathlib |  |
-| `RootPairing.mk''` | Mathlib | def | `Mathlib/LinearAlgebra/RootSystem/Basic.lean`, line 263 | `prop:root-pairings-root-systems` | Mathlib |  |
+| `RootPairing.mk''` | Mathlib | def | `Mathlib/LinearAlgebra/RootSystem/Basic.lean`, line 263 | `prop:root-pairings-root-systems`, `thm:euclidean-root-systems` | Mathlib |  |
 | `RootPairing.neg_root_mem` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Defs.lean`, line 453 | `prop:root-system-coroots` | Mathlib |  |
 | `RootPairing.nonempty_base` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/BaseExists.lean`, line 322 | `thm:root-system-bases-exist` | Mathlib |  |
 | `RootPairing.ofBilinear` | Mathlib | def | `Mathlib/LinearAlgebra/RootSystem/OfBilinear.lean`, line 122 | `thm:euclidean-root-systems` | Mathlib |  |
 | `RootPairing.pairingIn_eq_zero_of_add_notMem_of_sub_notMem` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Finite/Lemmas.lean`, line 231 | `cor:root-sums` | Mathlib |  |
-| `RootPairing.pairingIn_pairingIn_mem_set_of_isCrystallographic` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Finite/Lemmas.lean`, line 91 | `thm:two-roots` | Mathlib |  |
+| `RootPairing.pairingIn_neg_one_neg_four_iff` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Reduced.lean`, line 307 | `prop:root-system-coroots` | Mathlib |  |
+| `RootPairing.pairingIn_neg_two_neg_two_iff` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Reduced.lean`, line 294 | `prop:root-system-coroots` | Mathlib |  |
+| `RootPairing.pairingIn_one_four_iff` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Reduced.lean`, line 301 | `prop:root-system-coroots` | Mathlib |  |
+| `RootPairing.pairingIn_pairingIn_mem_set_of_isCrystallographic` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Finite/Lemmas.lean`, line 91 | `prop:root-system-coroots`, `thm:two-roots` | Mathlib |  |
+| `RootPairing.pairingIn_two_two_iff` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Reduced.lean`, line 288 | `prop:root-system-coroots` | Mathlib |  |
 | `RootPairing.pairing_eq_zero_iff` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Defs.lean`, line 634 | `thm:two-roots` | Mathlib |  |
 | `RootPairing.posRootForm_rootFormIn_posDef` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Finite/Nondegenerate.lean`, line 209 | `thm:root-system-canonical-form` | Mathlib |  |
 | `RootPairing.range_weylGroupToPerm` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/WeylGroup.lean`, line 131 | `prop:root-system-weyl-group` | Mathlib |  |
 | `RootPairing.range_weylGroup_weightHom` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/WeylGroup.lean`, line 118 | `def:root-system-weyl-group` | Mathlib |  |
 | `RootPairing.restrictScalars` | Mathlib | abbrev | `Mathlib/LinearAlgebra/RootSystem/BaseChange.lean`, line 126 | `thm:euclidean-root-systems` | Mathlib |  |
-| `RootPairing.restrictScalars'` | Mathlib | def | `Mathlib/LinearAlgebra/RootSystem/BaseChange.lean`, line 71 | `prop:root-pairings-root-systems` | Mathlib |  |
 | `RootPairing.restrictScalarsRat` | Mathlib | abbrev | `Mathlib/LinearAlgebra/RootSystem/BaseChange.lean`, line 132 | `thm:root-system-canonical-form` | Mathlib |  |
-| `RootPairing.rootForm_anisotropic` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Finite/Nondegenerate.lean`, line 437 | `thm:euclidean-root-systems` | Mathlib |  |
 | `RootPairing.rootForm_apply_apply` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Finite/CanonicalBilinear.lean`, line 94 | `thm:root-system-canonical-form` | Mathlib |  |
 | `RootPairing.rootForm_nondegenerate` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Finite/Nondegenerate.lean`, line 262 | `thm:root-system-canonical-form` | Mathlib |  |
+| `RootPairing.rootForm_pos_of_ne_zero` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Finite/Nondegenerate.lean`, line 431 | `thm:euclidean-root-systems` | Mathlib |  |
 | `RootPairing.rootForm_reflection_reflection_apply` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Finite/CanonicalBilinear.lean`, line 143 | `thm:root-system-canonical-form` | Mathlib |  |
 | `RootPairing.rootForm_self_smul_coroot` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Finite/CanonicalBilinear.lean`, line 294 | `thm:root-system-canonical-form` | Mathlib |  |
 | `RootPairing.rootForm_symmetric` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Finite/CanonicalBilinear.lean`, line 138 | `thm:root-system-canonical-form` | Mathlib |  |
@@ -8613,7 +8624,7 @@ group.
 | `RootPairing.root_add_root_mem_of_pairingIn_neg` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Finite/Lemmas.lean`, line 224 | `cor:root-sums` | Mathlib |  |
 | `RootPairing.root_add_zsmul_mem_range_iff` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Chain.lean`, line 186 | `prop:root-strings` | Mathlib |  |
 | `RootPairing.root_eq_neg_iff` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Defs.lean`, line 429 | `prop:root-system-coroots` | Mathlib |  |
-| `RootPairing.root_sub_root_mem_of_pairingIn_pos` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Finite/Lemmas.lean`, line 183 | `cor:root-sums` | Mathlib |  |
+| `RootPairing.root_sub_root_mem_of_pairingIn_pos` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Finite/Lemmas.lean`, line 183 | `cor:root-sums`, `prop:simple-roots` | Mathlib |  |
 | `RootPairing.smul_coroot_eq_of_root_eq_smul` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Defs.lean`, line 462 | `prop:root-system-coroots` | Mathlib |  |
 | `RootPairing.span_orbit_eq_top` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Irreducible.lean`, line 261 | `thm:root-lengths` | Mathlib |  |
 | `RootPairing.toLinearMap_apply_apply_Polarization` | Mathlib | lemma | `Mathlib/LinearAlgebra/RootSystem/Finite/CanonicalBilinear.lean`, line 102 | `thm:root-system-canonical-form` | Mathlib |  |
@@ -12756,9 +12767,11 @@ group.
 | `CoxeterMatrix.geometricForm_single_single` | Tau Ceti | theorem | `TauCeti/GroupTheory/Coxeter/Geometric/Basic.lean`, line 143 | `def:coxeter-bilinear-form` | Tau Ceti |  |
 | `CoxeterMatrix.geometricReflection` | Tau Ceti | def | `TauCeti/GroupTheory/Coxeter/Geometric/Basic.lean`, line 189 | `def:coxeter-bilinear-form` | Tau Ceti |  |
 | `CoxeterMatrix.geometricReflection_apply` | Tau Ceti | theorem | `TauCeti/GroupTheory/Coxeter/Geometric/Basic.lean`, line 196 | `def:coxeter-bilinear-form` | Tau Ceti |  |
+| `CoxeterMatrix.pow_preReflection_mul_eq_one_iff` | Tau Ceti | theorem | `TauCeti/GroupTheory/Coxeter/Geometric/Integral.lean`, line 928 | `lem:coxeter-rank-two` | Tau Ceti |  |
 | `CoxeterSystem.BraidEquivalent` | Tau Ceti | def | `TauCeti/GroupTheory/Coxeter/BraidEquivalence.lean`, line 63 | `def:exchange-condition` | Tau Ceti |  |
 | `CoxeterSystem.IsBraidMove` | Tau Ceti | inductive | `TauCeti/GroupTheory/Coxeter/BraidEquivalence.lean`, line 56 | `def:exchange-condition` | Tau Ceti |  |
-| `CoxeterSystem.deletionCondition` | Tau Ceti | theorem | `TauCeti/GroupTheory/Coxeter/StrongExchange.lean`, line 527 | `cor:coxeter-deletion` | Tau Ceti |  |
+| `CoxeterSystem.bijOn_geometricReflection_geometricRoots` | Tau Ceti | theorem | `TauCeti/GroupTheory/Coxeter/Geometric/Sign.lean`, line 219 | `prop:coxeter-roots-reflections` | Tau Ceti |  |
+| `CoxeterSystem.deletionCondition` | Tau Ceti | theorem | `TauCeti/GroupTheory/Coxeter/StrongExchange.lean`, line 527 | `cor:coxeter-deletion`, `rem:deletion-condition` | Tau Ceti |  |
 | `CoxeterSystem.exchangeCondition_right` | Tau Ceti | theorem | `TauCeti/GroupTheory/Coxeter/StrongExchange.lean`, line 467 | `thm:exchange-characterisation` | Tau Ceti |  |
 | `CoxeterSystem.existsUnique_isMinimalCosetRep_mul` | Tau Ceti | theorem | `TauCeti/GroupTheory/Coxeter/Parabolic/Basic.lean`, line 415 | `thm:parabolic-subgroups-coxeter` | Tau Ceti |  |
 | `CoxeterSystem.exists_isReduced_sublist` | Tau Ceti | theorem | `TauCeti/GroupTheory/Coxeter/StrongExchange.lean`, line 569 | `cor:coxeter-deletion` | Tau Ceti |  |
@@ -12770,7 +12783,7 @@ group.
 | `CoxeterSystem.geometricRepresentation` | Tau Ceti | def | `TauCeti/GroupTheory/Coxeter/Geometric/Basic.lean`, line 508 | `prop:coxeter-geometric-representation` | Tau Ceti |  |
 | `CoxeterSystem.geometricRepresentation_alternatingWord` | Tau Ceti | theorem | `TauCeti/GroupTheory/Coxeter/Geometric/RankTwo.lean`, line 118 | `lem:coxeter-rank-two` | Tau Ceti |  |
 | `CoxeterSystem.geometricRepresentation_injective` | Tau Ceti | theorem | `TauCeti/GroupTheory/Coxeter/Geometric/Sign.lean`, line 117 | `cor:coxeter-faithful`, `thm:finite-coxeter-groups` | Tau Ceti |  |
-| `CoxeterSystem.geometricRepresentation_simple` | Tau Ceti | theorem | `TauCeti/GroupTheory/Coxeter/Geometric/Basic.lean`, line 514 | `prop:coxeter-geometric-representation`, `thm:finite-coxeter-groups` | Tau Ceti |  |
+| `CoxeterSystem.geometricRepresentation_simple` | Tau Ceti | theorem | `TauCeti/GroupTheory/Coxeter/Geometric/Basic.lean`, line 514 | `lem:coxeter-rank-two`, `prop:coxeter-geometric-representation`, `thm:finite-coxeter-groups` | Tau Ceti |  |
 | `CoxeterSystem.geometricRepresentation_single_neg_iff` | Tau Ceti | theorem | `TauCeti/GroupTheory/Coxeter/Geometric/Sign.lean`, line 111 | `thm:coxeter-root-signs` | Tau Ceti |  |
 | `CoxeterSystem.geometricRepresentation_single_pos_iff` | Tau Ceti | theorem | `TauCeti/GroupTheory/Coxeter/Geometric/Sign.lean`, line 104 | `thm:coxeter-root-signs` | Tau Ceti |  |
 | `CoxeterSystem.geometricRoots` | Tau Ceti | def | `TauCeti/GroupTheory/Coxeter/Geometric/Sign.lean`, line 129 | `prop:coxeter-roots-reflections` | Tau Ceti |  |
@@ -12779,8 +12792,10 @@ group.
 | `CoxeterSystem.length_ofExchange` | Tau Ceti | theorem | `TauCeti/GroupTheory/Coxeter/ExchangeCondition.lean`, line 430 | `thm:exchange-characterisation` | Tau Ceti |  |
 | `CoxeterSystem.length_parabolicHom` | Tau Ceti | theorem | `TauCeti/GroupTheory/Coxeter/Restriction.lean`, line 141 | `thm:parabolic-subgroups-coxeter` | Tau Ceti |  |
 | `CoxeterSystem.mem_leftInvSeq_iff_isLeftInversion` | Tau Ceti | theorem | `TauCeti/GroupTheory/Coxeter/StrongExchange.lean`, line 424 | `thm:strong-exchange` | Tau Ceti |  |
+| `CoxeterSystem.neg_mem_geometricRoots_iff` | Tau Ceti | theorem | `TauCeti/GroupTheory/Coxeter/Geometric/Sign.lean`, line 159 | `prop:coxeter-roots-reflections` | Tau Ceti |  |
 | `CoxeterSystem.ofExchange` | Tau Ceti | def | `TauCeti/GroupTheory/Coxeter/ExchangeCondition.lean`, line 395 | `thm:exchange-characterisation` | Tau Ceti |  |
-| `CoxeterSystem.orderOf_simple_mul_simple` | Tau Ceti | theorem | `TauCeti/GroupTheory/Coxeter/Geometric/Basic.lean`, line 554 | `lem:coxeter-rank-two`, `prop:coxeter-geometric-representation` | Tau Ceti |  |
+| `CoxeterSystem.orderOf_simple` | Tau Ceti | theorem | `TauCeti/GroupTheory/Coxeter/Length.lean`, line 92 | `prop:coxeter-geometric-representation` | Tau Ceti |  |
+| `CoxeterSystem.orderOf_simple_mul_simple` | Tau Ceti | theorem | `TauCeti/GroupTheory/Coxeter/Geometric/Basic.lean`, line 554 | `prop:coxeter-geometric-representation` | Tau Ceti |  |
 | `CoxeterSystem.parabolic` | Tau Ceti | def | `TauCeti/GroupTheory/Coxeter/Parabolic/Basic.lean`, line 129 | `thm:parabolic-subgroups-coxeter` | Tau Ceti |  |
 | `CoxeterSystem.parabolicHom_injective` | Tau Ceti | theorem | `TauCeti/GroupTheory/Coxeter/Restriction.lean`, line 148 | `thm:parabolic-subgroups-coxeter` | Tau Ceti |  |
 | `CoxeterSystem.parabolicProdComplMulEquiv` | Tau Ceti | def | `TauCeti/GroupTheory/Coxeter/Product.lean`, line 157 | `thm:parabolic-subgroups-coxeter` | Tau Ceti |  |
@@ -12792,6 +12807,7 @@ group.
 | `CoxeterSystem.simple_mem_parabolic_of_isReduced` | Tau Ceti | theorem | `TauCeti/GroupTheory/Coxeter/Parabolic/Basic.lean`, line 243 | `thm:parabolic-subgroups-coxeter` | Tau Ceti |  |
 | `CoxeterSystem.strongExchange` | Tau Ceti | theorem | `TauCeti/GroupTheory/Coxeter/StrongExchange.lean`, line 433 | `thm:strong-exchange` | Tau Ceti |  |
 | `CoxeterSystem.strongExchange_right` | Tau Ceti | theorem | `TauCeti/GroupTheory/Coxeter/StrongExchange.lean`, line 442 | `thm:strong-exchange` | Tau Ceti |  |
+| `CoxeterSystem.wordProd_mem_parabolic` | Tau Ceti | theorem | `TauCeti/GroupTheory/Coxeter/Parabolic/Basic.lean`, line 151 | `thm:parabolic-subgroups-coxeter` | Tau Ceti |  |
 | `DiffContOnCl.convexOn_log_iSup_norm_sphere` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Annulus/ThreeCircles.lean`, line 259 | `cor:three-circles` | Tau Ceti |  |
 | `DifferentiableAt.fderiv_clm_inverse` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/ContinuousLinearMapInverse.lean`, line 321 | `prop:inversion-differentiable` | Tau Ceti |  |
 | `Equiv.Perm.center_eq_bot` | Tau Ceti | theorem | `TauCeti/GroupTheory/Perm/Centralizer/Basic.lean`, line 114 | `ex:nilpotent-groups` | Tau Ceti |  |
@@ -13020,17 +13036,23 @@ group.
 | `RootPairing.Base.componentEquiv` | Tau Ceti | def | `TauCeti/LinearAlgebra/RootSystem/Component/Base.lean`, line 193 | `prop:irreducible-root-system-criteria` | Tau Ceti |  |
 | `RootPairing.Base.diagramGraph_cartanMatrix_eq_comap` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/Component/Base.lean`, line 98 | `prop:irreducible-root-system-criteria` | Tau Ceti |  |
 | `RootPairing.Base.existsUnique_basedAut_of_cartanMatrix` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/Weyl/BasedAut.lean`, line 233 | `thm:cartan-matrix-determines-root-system` | Tau Ceti |  |
-| `RootPairing.Base.existsUnique_map_eq` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/Weyl/Bases.lean`, line 170 | `cor:weyl-group-simply-transitive`, `prop:root-system-cartan-matrix`, `thm:weyl-group-simple-reflections` | Tau Ceti |  |
+| `RootPairing.Base.existsUnique_map_eq` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/Weyl/Bases.lean`, line 170 | `cor:weyl-group-simply-transitive`, `prop:root-system-cartan-matrix`, `thm:cartan-matrix-determines-root-system`, `thm:weyl-group-simple-reflections` | Tau Ceti |  |
 | `RootPairing.Base.exists_mapsTo_posRoots` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/Weyl/Bases.lean`, line 135 | `thm:weyl-group-simple-reflections` | Tau Ceti |  |
 | `RootPairing.Base.exists_weylGroupToPerm_eq_of_isSimplyLaced` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/Weyl/Orbit/Basic.lean`, line 135 | `thm:root-lengths` | Tau Ceti |  |
 | `RootPairing.Base.isComplement'_weylGroup_basedAut` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/Weyl/BasedAut.lean`, line 213 | `thm:cartan-matrix-determines-root-system` | Tau Ceti |  |
+| `RootPairing.Base.isPos_flip_iff` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/Positive.lean`, line 1014 | `prop:dual-base` | Tau Ceti |  |
+| `RootPairing.Base.nonempty_equiv_iff_classifiedDynkinType_eq` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/FiniteType/Classification.lean`, line 222 | `ex:classical-cartan-matrices` | Tau Ceti |  |
 | `RootPairing.Base.semidirectProductMulEquiv` | Tau Ceti | def | `TauCeti/LinearAlgebra/RootSystem/Weyl/BasedAut.lean`, line 251 | `thm:cartan-matrix-determines-root-system` | Tau Ceti |  |
 | `RootPairing.Component` | Tau Ceti | abbrev | `TauCeti/LinearAlgebra/RootSystem/Component/Basic.lean`, line 97 | `thm:root-system-decomposition` | Tau Ceti |  |
 | `RootPairing.Equiv.indexHom_injective` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/Weyl/Group.lean`, line 157 | `prop:root-system-weyl-group` | Tau Ceti |  |
+| `RootPairing.Hom.rootForm_weightMap` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/InvariantForm/Hom.lean`, line 61 | `thm:root-system-canonical-form` | Tau Ceti |  |
 | `RootPairing.InvariantForm.existsUnique_form_eq_smul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/InvariantForm/UniqueScale.lean`, line 93 | `prop:invariant-forms-irreducible` | Tau Ceti |  |
 | `RootPairing.RootPositiveForm.rootLength_weylGroupToPerm` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/Weyl/Orbit/Basic.lean`, line 203 | `thm:root-lengths` | Tau Ceti |  |
 | `RootPairing.baseChange` | Tau Ceti | def | `TauCeti/LinearAlgebra/RootSystem/BaseChange/Basic.lean`, line 133 | `thm:euclidean-root-systems` | Tau Ceti |  |
 | `RootPairing.baseChange_pairing` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/BaseChange/Basic.lean`, line 185 | `thm:euclidean-root-systems` | Tau Ceti |  |
+| `RootPairing.chainBotCoeff_add_chainTopCoeff_le_three_of_isCrystallographic` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/Chain.lean`, line 49 | `prop:root-strings` | Tau Ceti |  |
+| `RootPairing.coe_rationalRootSystem_coroot` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/BaseChange/Rational.lean`, line 122 | `prop:root-pairings-root-systems` | Tau Ceti |  |
+| `RootPairing.coe_rationalRootSystem_root` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/BaseChange/Rational.lean`, line 116 | `prop:root-pairings-root-systems` | Tau Ceti |  |
 | `RootPairing.coe_weylGroupFlipEquiv_apply` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/Flip.lean`, line 370 | `prop:dual-root-system` | Tau Ceti |  |
 | `RootPairing.componentPairing` | Tau Ceti | def | `TauCeti/LinearAlgebra/RootSystem/Component/Pairing.lean`, line 83 | `thm:root-system-decomposition` | Tau Ceti |  |
 | `RootPairing.componentSpace` | Tau Ceti | def | `TauCeti/LinearAlgebra/RootSystem/Component/Basic.lean`, line 107 | `thm:root-system-decomposition` | Tau Ceti |  |
@@ -13045,15 +13067,18 @@ group.
 | `RootPairing.indivisible_root` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/Indivisible.lean`, line 134 | `prop:indivisible-roots` | Tau Ceti |  |
 | `RootPairing.instIsReducedIndivisible` | Tau Ceti | instance | `TauCeti/LinearAlgebra/RootSystem/Indivisible.lean`, line 194 | `prop:indivisible-roots` | Tau Ceti |  |
 | `RootPairing.instIsRootSystemIndivisible` | Tau Ceti | instance | `TauCeti/LinearAlgebra/RootSystem/Indivisible.lean`, line 306 | `prop:indivisible-roots` | Tau Ceti |  |
+| `RootPairing.isCrystallographic_rationalRootSystem` | Tau Ceti | instance | `TauCeti/LinearAlgebra/RootSystem/BaseChange/Rational.lean`, line 79 | `prop:root-pairings-root-systems` | Tau Ceti |  |
 | `RootPairing.isInternal_componentSpace` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/Component/Basic.lean`, line 207 | `thm:root-system-decomposition` | Tau Ceti |  |
 | `RootPairing.isIrreducible_componentPairing` | Tau Ceti | instance | `TauCeti/LinearAlgebra/RootSystem/Component/Pairing.lean`, line 158 | `thm:root-system-decomposition` | Tau Ceti |  |
 | `RootPairing.isIrreducible_iff_connected_nonorthogonalGraph` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/Component/Basic.lean`, line 527 | `prop:irreducible-root-system-criteria`, `thm:root-system-decomposition` | Tau Ceti |  |
 | `RootPairing.isRootSystem_baseChange` | Tau Ceti | instance | `TauCeti/LinearAlgebra/RootSystem/BaseChange/Basic.lean`, line 300 | `thm:euclidean-root-systems` | Tau Ceti |  |
 | `RootPairing.isRootSystem_componentPairing` | Tau Ceti | instance | `TauCeti/LinearAlgebra/RootSystem/Component/Pairing.lean`, line 147 | `thm:root-system-decomposition` | Tau Ceti |  |
+| `RootPairing.isRootSystem_rationalRootSystem` | Tau Ceti | instance | `TauCeti/LinearAlgebra/RootSystem/BaseChange/Rational.lean`, line 76 | `prop:root-pairings-root-systems` | Tau Ceti |  |
 | `RootPairing.nonorthogonalGraph` | Tau Ceti | def | `TauCeti/LinearAlgebra/RootSystem/Component/Basic.lean`, line 79 | `thm:root-system-decomposition` | Tau Ceti |  |
 | `RootPairing.range_weylGroup_weightHom_indivisible` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/Indivisible.lean`, line 260 | `prop:indivisible-roots` | Tau Ceti |  |
+| `RootPairing.rationalRootSystem` | Tau Ceti | def | `TauCeti/LinearAlgebra/RootSystem/BaseChange/Rational.lean`, line 72 | `prop:root-pairings-root-systems` | Tau Ceti |  |
+| `RootPairing.rationalRootSystem_pairing` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/BaseChange/Rational.lean`, line 87 | `prop:root-pairings-root-systems` | Tau Ceti |  |
 | `RootPairing.reflection_eq_of_root_eq_smul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/ProportionalRoot.lean`, line 32 | `prop:root-system-coroots` | Tau Ceti |  |
-| `RootPairing.rootForm_posDef` | Tau Ceti | lemma | `TauCeti/LinearAlgebra/RootSystem/InvariantForm/UniqueScale.lean`, line 127 | `thm:euclidean-root-systems` | Tau Ceti |  |
 | `RootPairing.root_mem_or_neg_mem_closure_indivisible` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/Indivisible.lean`, line 267 | `prop:indivisible-roots` | Tau Ceti |  |
 | `RootPairing.weylGroupFlipEquiv` | Tau Ceti | def | `TauCeti/LinearAlgebra/RootSystem/Flip.lean`, line 358 | `prop:dual-root-system` | Tau Ceti |  |
 | `RootPairing.weylGroupFlipEquiv_smul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/Flip.lean`, line 384 | `prop:dual-root-system` | Tau Ceti |  |
@@ -13281,6 +13306,7 @@ group.
 | `TauCeti.BrauerGroup.mk_op` | Tau Ceti | theorem | `TauCeti/Algebra/BrauerGroup/Group.lean`, line 203 | `thm:brauer-group` | Tau Ceti |  |
 | `TauCeti.BrauerGroup.mk_tensorProduct` | Tau Ceti | theorem | `TauCeti/Algebra/BrauerGroup/Group.lean`, line 192 | `def:brauer-group` | Tau Ceti |  |
 | `TauCeti.CalkinAlgebra.isUnit_mk_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Fredholm/Calkin.lean`, line 52 | `thm:fredholm-characterisations` | Tau Ceti |  |
+| `TauCeti.CartanRealization.sub_smul_mem_root_hull` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Cartan/Realization/Weyl/TitsCone.lean`, line 154 | `thm:dominant-vectors` | Tau Ceti |  |
 | `TauCeti.CategoryTheory.isEquivalenceRelation_iff` | Tau Ceti | theorem | `TauCeti/CategoryTheory/EquivalenceRelation.lean`, line 98 | `def:barr-exact-category` | Tau Ceti |  |
 | `TauCeti.CategoryTheory.quotientSheaf.kernelPair` | Tau Ceti | theorem | `TauCeti/CategoryTheory/Sites/QuotientSheaf.lean`, line 195 | `prop:topos-properties` | Tau Ceti |  |
 | `TauCeti.ChainComplex.exact_extToHomology_kronecker` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/UniversalCoefficient/Basic.lean`, line 224 | `thm:universal-coefficients` | Tau Ceti |  |
@@ -13324,10 +13350,13 @@ group.
 | `TauCeti.CuspidalCurveExample.param_injective` | Tau Ceti | theorem | `TauCeti/Examples/AlgebraicGeometry/Scheme/CuspidalCurveNotNormal.lean`, line 121 | `ex:integral-extensions` | Tau Ceti |  |
 | `TauCeti.DynkinType.g2SimplyConnectedBase` | Tau Ceti | def | `TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/G2/Basic.lean`, line 324 | `ex:rank-two-root-systems` | Tau Ceti |  |
 | `TauCeti.DynkinType.g2SimplyConnectedRootDatum` | Tau Ceti | def | `TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/G2/Basic.lean`, line 204 | `ex:rank-two-root-systems` | Tau Ceti |  |
+| `TauCeti.DynkinType.hasCartanType_rationalRootSystem` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/Rational.lean`, line 272 | `ex:classical-cartan-matrices` | Tau Ceti |  |
 | `TauCeti.DynkinType.hasCartanType_typeASimplyConnectedRootDatum` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/A/Basic.lean`, line 601 | `ex:classical-cartan-matrices` | Tau Ceti |  |
 | `TauCeti.DynkinType.hasCartanType_typeBSimplyConnectedRootDatum` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/B/Datum.lean`, line 725 | `ex:classical-cartan-matrices` | Tau Ceti |  |
 | `TauCeti.DynkinType.hasCartanType_typeCSimplyConnectedRootDatum` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/C/Datum.lean`, line 632 | `ex:classical-cartan-matrices` | Tau Ceti |  |
 | `TauCeti.DynkinType.hasCartanType_typeDSimplyConnectedRootDatum` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/D/Basic.lean`, line 508 | `ex:classical-cartan-matrices` | Tau Ceti |  |
+| `TauCeti.DynkinType.instIsIrreducibleRationalRootSystem` | Tau Ceti | instance | `TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/Rational.lean`, line 278 | `ex:classical-cartan-matrices` | Tau Ceti |  |
+| `TauCeti.DynkinType.rationalRootSystem` | Tau Ceti | def | `TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/Rational.lean`, line 82 | `ex:classical-root-systems` | Tau Ceti |  |
 | `TauCeti.DynkinType.typeASimplyConnectedBase` | Tau Ceti | def | `TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/A/Basic.lean`, line 526 | `ex:classical-bases` | Tau Ceti |  |
 | `TauCeti.DynkinType.typeASimplyConnectedRootDatum` | Tau Ceti | def | `TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/A/Basic.lean`, line 310 | `ex:classical-root-systems` | Tau Ceti |  |
 | `TauCeti.DynkinType.typeAWeylGroupEquiv` | Tau Ceti | def | `TauCeti/LinearAlgebra/RootSystem/Weyl/TypeA/Basic.lean`, line 112 | `ex:classical-root-systems` | Tau Ceti |  |
@@ -13337,6 +13366,7 @@ group.
 | `TauCeti.DynkinType.typeCSimplyConnectedRootDatum` | Tau Ceti | def | `TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/C/Datum.lean`, line 341 | `ex:classical-root-systems` | Tau Ceti |  |
 | `TauCeti.DynkinType.typeDSimplyConnectedBase` | Tau Ceti | def | `TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/D/Basic.lean`, line 397 | `ex:classical-bases` | Tau Ceti |  |
 | `TauCeti.DynkinType.typeDSimplyConnectedRootDatum` | Tau Ceti | def | `TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/D/Basic.lean`, line 211 | `ex:classical-root-systems` | Tau Ceti |  |
+| `TauCeti.DynkinType.typeDWeylGroupEquiv` | Tau Ceti | def | `TauCeti/LinearAlgebra/RootSystem/Weyl/TypeD/Basic.lean`, line 298 | `ex:classical-root-systems` | Tau Ceti |  |
 | `TauCeti.EvolutionSpace` | Tau Ceti | abbrev | `TauCeti/Analysis/Sobolev/EvolutionSpace/Basic.lean`, line 74 | `def:energy-space` | Tau Ceti |  |
 | `TauCeti.EvolutionSpace.forall_exists_continuousOn_ae_eq_iff` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Parabolic/InitialValue.lean`, line 97 | `thm:energy-space` | Tau Ceti |  |
 | `TauCeti.EvolutionSpace.integral_timeDeriv_value_eq_sub` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/EvolutionSpace/IntegrationByParts.lean`, line 63 | `thm:energy-space` | Tau Ceti |  |
@@ -13873,6 +13903,8 @@ group.
 | `TauCeti.SubharmonicOn.le_of_le_frontier` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Harmonic/Subharmonic.lean`, line 224 | `prop:subharmonic-characterisations` | Tau Ceti |  |
 | `TauCeti.SubharmonicOn.le_of_le_frontier_of_isBoundedUnder` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Harmonic/RemovableSingularity.lean`, line 159 | `thm:subharmonic-maximum-principle` | Tau Ceti |  |
 | `TauCeti.SubharmonicOn.sup` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Harmonic/Subharmonic.lean`, line 187 | `prop:subharmonic-properties` | Tau Ceti |  |
+| `TauCeti.Symplectic.diagonalRootDatum` | Tau Ceti | def | `TauCeti/Algebra/AlgebraicGroup/Symplectic/DiagonalTorus/RootDatum.lean`, line 267 | `ex:classical-root-systems` | Tau Ceti |  |
+| `TauCeti.Symplectic.diagonalWreathProductMulEquivWeylGroup` | Tau Ceti | def | `TauCeti/Algebra/AlgebraicGroup/Symplectic/DiagonalTorus/WeylGroup.lean`, line 265 | `ex:classical-root-systems` | Tau Ceti |  |
 | `TauCeti.TriangleOrder.IsHyperbolic` | Tau Ceti | def | `TauCeti/Analysis/Complex/Fuchsian/TriangleOrder/Basic.lean`, line 246 | `thm:triangle-groups` | Tau Ceti |  |
 | `TauCeti.TriangleOrder.isHyperbolic_iff_exists_interiorAngle_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/TriangleOrder/Polygon.lean`, line 38 | `thm:triangle-groups` | Tau Ceti |  |
 | `TauCeti.UniversalEnvelopingAlgebra.asLieModule` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/UniversalEnveloping/Module.lean`, line 221 | `prop:enveloping-modules` | Tau Ceti |  |
@@ -14391,6 +14423,8 @@ group.
 | `TauCeti.derivedSeries_le_nilradical_of_isSolvable` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Solvable/Derived.lean`, line 118 | `cor:lie-derived-nilpotent` | Tau Ceti |  |
 | `TauCeti.derivedSeries_one_eq_top_of_isKilling` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Killing/Perfect.lean`, line 62 | `prop:semisimple-lie-ideals` | Tau Ceti |  |
 | `TauCeti.differentiableAt_toReal_iff_subsingleton_subdifferential` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/Subgradient/Image.lean`, line 295 | `thm:convex-one-sided-derivatives` | Tau Ceti |  |
+| `TauCeti.dihedralGroupMulEquiv` | Tau Ceti | def | `TauCeti/GroupTheory/SpecificGroups/Dihedral/Basic.lean`, line 474 | `ex:coxeter-groups` | Tau Ceti |  |
+| `TauCeti.dihedralHomEquiv` | Tau Ceti | def | `TauCeti/GroupTheory/SpecificGroups/Dihedral/Basic.lean`, line 791 | `ex:coxeter-groups` | Tau Ceti |  |
 | `TauCeti.dirichletDomain` | Tau Ceti | def | `TauCeti/MeasureTheory/Group/DirichletDomain/Basic.lean`, line 79 | `def:dirichlet-domain`, `def:kleinian-dirichlet-domain` | Tau Ceti |  |
 | `TauCeti.dirichletFace` | Tau Ceti | def | `TauCeti/MeasureTheory/Group/DirichletDomain/Faces.lean`, line 49 | `def:dirichlet-faces` | Tau Ceti |  |
 | `TauCeti.dirichletFace_eq_inter_smul` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/DirichletDomain/Faces.lean`, line 119 | `prop:dirichlet-faces` | Tau Ceti |  |
@@ -14406,6 +14440,7 @@ group.
 | `TauCeti.eqOn_closure_perronSolution_of_continuousOn` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Perron/Basic.lean`, line 272 | `prop:perron-solution-properties`, `thm:dirichlet-problem-barriers` | Tau Ceti |  |
 | `TauCeti.eqOn_id_of_isFixedPt_of_isFixedPt` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/SchwarzPick/FixedPoint.lean`, line 57 | `cor:disc-fixed-points` | Tau Ceti |  |
 | `TauCeti.eq_frobeniusFixedSubfield_of_natCard` | Tau Ceti | theorem | `TauCeti/FieldTheory/Finite/SepClosedSubfield.lean`, line 100 | `ex:frobenius-not-closed`, `thm:finite-field-subfields` | Tau Ceti |  |
+| `TauCeti.eq_longestElement_iff` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/LongestElement.lean`, line 227 | `cor:weyl-group-simply-transitive` | Tau Ceti |  |
 | `TauCeti.eq_longestElement_iff_ncard_inversions` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/LongestElement.lean`, line 297 | `cor:weyl-group-simply-transitive` | Tau Ceti |  |
 | `TauCeti.eq_newtonianKernel_convolution_of_laplacian_eq_neg` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Potential.lean`, line 507 | `prop:newtonian-potential-infinity` | Tau Ceti |  |
 | `TauCeti.eq_one_of_mapsTo_posRoots` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/Inversions/StrongExchange.lean`, line 153 | `cor:weyl-group-simply-transitive` | Tau Ceti |  |
@@ -14616,6 +14651,7 @@ group.
 | `TauCeti.isLittleO_atTop_of_hasDerivAt` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/Deriv/Growth.lean`, line 109 | `thm:lhopital` | Tau Ceti |  |
 | `TauCeti.isLittleO_map_val_atTop_of_hasDerivAt` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/Deriv/Growth.lean`, line 67 | `thm:lhopital` | Tau Ceti |  |
 | `TauCeti.isLittleO_sub_taylor_two_of_hasFDerivAt` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/SecondOrderExpansion.lean`, line 96 | `thm:taylor-peano` | Tau Ceti |  |
+| `TauCeti.isLongest_permCoxeterSystem_revPerm` | Tau Ceti | theorem | `TauCeti/GroupTheory/Perm/LongestElement.lean`, line 53 | `ex:classical-bases` | Tau Ceti |  |
 | `TauCeti.isMulTorsionFree_bianchiGamma_of_absNorm` | Tau Ceti | theorem | `TauCeti/NumberTheory/Bianchi/Torsion.lean`, line 31 | `thm:bianchi-congruence-torsion` | Tau Ceti |  |
 | `TauCeti.isMulTorsionFree_bianchiGamma_of_finrank_le_two` | Tau Ceti | theorem | `TauCeti/NumberTheory/Bianchi/Torsion.lean`, line 45 | `thm:bianchi-congruence-torsion` | Tau Ceti |  |
 | `TauCeti.isNilpotent_derivedSeries_of_isSolvable` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Solvable/Derived.lean`, line 90 | `cor:lie-derived-nilpotent`, `cor:lie-flag`, `thm:cartan-solvability` | Tau Ceti |  |
@@ -14729,6 +14765,7 @@ group.
 | `TauCeti.orthogonalCircleRadius` | Tau Ceti | def | `TauCeti/Analysis/Complex/Conformal/Poincare/OrthogonalCircle.lean`, line 202 | `thm:poincare-disc-lines` | Tau Ceti |  |
 | `TauCeti.permCoxeterSystem` | Tau Ceti | def | `TauCeti/GroupTheory/Perm/Coxeter.lean`, line 220 | `ex:classical-bases`, `ex:coxeter-groups` | Tau Ceti |  |
 | `TauCeti.permCoxeterSystem_length_eq_card_inversion` | Tau Ceti | theorem | `TauCeti/GroupTheory/Perm/Coxeter.lean`, line 318 | `ex:classical-bases`, `ex:coxeter-groups` | Tau Ceti |  |
+| `TauCeti.permCoxeterSystem_length_revPerm` | Tau Ceti | theorem | `TauCeti/GroupTheory/Perm/LongestElement.lean`, line 41 | `ex:classical-bases` | Tau Ceti |  |
 | `TauCeti.permCoxeterSystem_simple` | Tau Ceti | theorem | `TauCeti/GroupTheory/Perm/Coxeter.lean`, line 231 | `ex:classical-bases`, `ex:coxeter-groups` | Tau Ceti |  |
 | `TauCeti.perronFamily` | Tau Ceti | def | `TauCeti/Analysis/PDE/Perron/Basic.lean`, line 146 | `def:perron-solution` | Tau Ceti |  |
 | `TauCeti.perronSolution` | Tau Ceti | def | `TauCeti/Analysis/PDE/Perron/Basic.lean`, line 170 | `def:perron-solution` | Tau Ceti |  |
@@ -14742,6 +14779,7 @@ group.
 | `TauCeti.planarGreenKernel_pos` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/GreenFunction/Planar.lean`, line 137 | `prop:green-function-properties` | Tau Ceti |  |
 | `TauCeti.planarNewtonianKernel` | Tau Ceti | def | `TauCeti/Analysis/PDE/FundamentalSolution/Planar/Basic.lean`, line 63 | `def:newtonian-kernel` | Tau Ceti |  |
 | `TauCeti.polar_binaryQuadraticForm_of_charTwo` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/QuadraticForm/CharTwo.lean`, line 205 | `ex:quadratic-forms` | Tau Ceti |  |
+| `TauCeti.posRoots_flip` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/Positive.lean`, line 1047 | `prop:dual-base` | Tau Ceti |  |
 | `TauCeti.powerMean` | Tau Ceti | def | `TauCeti/Analysis/MeanInequalities/PowerMean.lean`, line 81 | `thm:power-means` | Tau Ceti |  |
 | `TauCeti.powerMean_def` | Tau Ceti | theorem | `TauCeti/Analysis/MeanInequalities/PowerMean.lean`, line 85 | `thm:power-means` | Tau Ceti |  |
 | `TauCeti.powerMean_eq_powerMean_iff` | Tau Ceti | theorem | `TauCeti/Analysis/MeanInequalities/PowerMean.lean`, line 341 | `thm:power-means` | Tau Ceti |  |
@@ -14794,6 +14832,7 @@ group.
 | `TauCeti.smallSingularHomologyIso` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Singular/Subdivision/Small/Equiv.lean`, line 124 | `thm:small-chains` | Tau Ceti |  |
 | `TauCeti.smul_dirichletDomain` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/DirichletDomain/Basic.lean`, line 220 | `thm:dirichlet-domain-half-planes`, `thm:kleinian-dirichlet-domain` | Tau Ceti |  |
 | `TauCeti.smul_mem_thickPart_iff` | Tau Ceti | theorem | `TauCeti/Topology/MetricSpace/ThickPart.lean`, line 65 | `def:kleinian-thick-part`, `def:thick-part` | Tau Ceti |  |
+| `TauCeti.soOddRootDatum` | Tau Ceti | def | `TauCeti/Algebra/AlgebraicGroup/Symplectic/DiagonalTorus/RootDatum.lean`, line 752 | `ex:classical-root-systems` | Tau Ceti |  |
 | `TauCeti.soThreeEquiv` | Tau Ceti | def | `TauCeti/Algebra/Lie/Orthogonal/CrossProduct.lean`, line 140 | `ex:cross-product` | Tau Ceti |  |
 | `TauCeti.stabilizer_eq_closure_wallReflections` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/RootSystem/FundamentalDomain.lean`, line 195 | `thm:dominant-vectors` | Tau Ceti |  |
 | `TauCeti.strictUpperTriangular` | Tau Ceti | def | `TauCeti/Algebra/Lie/GeneralLinear/Borel.lean`, line 199 | `ex:linear-lie-algebras` | Tau Ceti |  |

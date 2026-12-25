@@ -1,7 +1,7 @@
 (sec-cartan-matrices-root-systems)=
 # Cartan matrices and irreducible root systems
 
-The Cartan matrix of a root system is the integral matrix of the numbers $\langle\alpha_i,\alpha_j^\vee\rangle$, where $\alpha_1,\dots,\alpha_n$ are the simple roots.
+The Cartan matrix of a root system is the matrix of the integers that describe how the reflections of the simple roots act on the simple roots. If $\alpha_1,\dots,\alpha_n$ are the simple roots, then its entries are the numbers $\langle\alpha_i,\alpha_j^\vee\rangle$.
 For example, the vertices of a regular hexagon form a root system with two simple roots at the angle $\frac{2\pi}{3}$, and the Cartan matrix is
 $$
 A=\begin{pmatrix}2&-1\\-1&2\end{pmatrix}.
@@ -71,7 +71,7 @@ Let $\Phi$ and $\Phi'$ be reduced root systems in vector spaces $V$ and $V'$ ove
 $$
 f(s_\alpha(\beta))=\varphi(\beta)-\langle\beta,\alpha^\vee\rangle\varphi(\alpha)=\varphi(\beta)-\langle\varphi(\beta),\varphi(\alpha)^\vee\rangle\varphi(\alpha)=s_{\varphi(\alpha)}(f(\beta)).
 $$
-So $f\circ s_\alpha\circ f^{-1}=s_{\varphi(\alpha)}$ for all $\alpha\in\Delta$. By {prf:ref}`thm-weyl-group-simple-reflections`(1) the group $f\circ W\circ f^{-1}$ is the Weyl group $W'$ of $\Phi'$. By part (2) of the same theorem every root of $\Phi$ is $w(\alpha)$ with $w\in W$ and $\alpha\in\Delta$, and the same holds for $\Phi'$. So
+So $f\circ s_\alpha\circ f^{-1}=s_{\varphi(\alpha)}$ for all $\alpha\in\Delta$. By {prf:ref}`thm-weyl-group-simple-reflections`(1) the group $f\circ W\circ f^{-1}$ is the Weyl group $W'$ of $\Phi'$. Since $\Phi$ is reduced, all its roots are indivisible. So by part (2) of the same theorem every root of $\Phi$ is $w(\alpha)$ with $w\in W$ and $\alpha\in\Delta$, and the same holds for $\Phi'$. So
 $f(\Phi)=\Phi'$.
 
 (2) This follows from (1) and {prf:ref}`prop-root-system-cartan-matrix`(3).
@@ -80,7 +80,7 @@ $f(\Phi)=\Phi'$.
 $w(g(\Delta))=\Delta$. Hence $g=w^{-1}(wg)\in WE$.
 :::
 
-The theorem is not true without the assumption that the root systems are reduced. A root system and the set of its indivisible roots have the same bases by {prf:ref}`prop-indivisible-roots`, and hence the same Cartan matrix.
+The theorem is not true without the assumption that the root systems are reduced. A root system and the set of its indivisible roots have the same bases by {prf:ref}`prop-indivisible-roots`, and hence the same Cartan matrix. For example, the root systems $A_1$ and $BC_1$ have the Cartan matrix $(2)$, and they are not isomorphic, because they have two and four elements.
 
 ## Irreducible root systems
 
@@ -231,11 +231,22 @@ According to Bourbaki's historical note, Killing and Cartan reduced the classifi
 systems to that of certain matrices with integral coefficients, which were later called Cartan
 matrices, and van der Waerden showed that the classification of the complex semisimple Lie
 algebras is equivalent to that of the reduced root systems (Historical Note to Chapters IV to VI,
-pp. 249–254 of {cite}`BourbakiLie2002`). The result of the classification is that an irreducible
-reduced root system is isomorphic to one of the root systems $A_n$, $B_n$, $C_n$, and $D_n$ of
-{prf:ref}`ex-classical-cartan-matrices` or to one of five exceptional ones, which are called
-$E_6$, $E_7$, $E_8$, $F_4$, and $G_2$. Serre describes them and states the theorem (Chapter V,
-Sections 14 to 16 of {cite}`Serre1987Lie`). It is not proved here.
+pp. 250–252 of {cite}`BourbakiLie2002`). In the introduction to the second part of his memoir
+Killing considers $l$ roots of a Lie algebra of rank $l$ of which all roots are linear
+combinations, and the integers $a_{\iota\kappa}$ that belong to them. He describes how a system of
+such integers is simple or decomposes into simple systems: one starts from an index, adds all
+indices that are joined to it by integers different from $0$, and repeats this step. The result
+that he states is that there are four forms for every $l$ and special simple groups for
+$l=2,4,6,7,8$ (p. 3 of {cite}`Killing1888b`). Van der Waerden reduces the classification of the
+simple Lie groups to that of certain indecomposable finite sets of vectors in a Euclidean space
+(pp. 448–449 of {cite}`VanDerWaerden1933`). He finds four infinite series and five exceptional
+groups (§ 20, p. 461 of {cite}`VanDerWaerden1933`).
+
+The result of the classification is that an irreducible reduced root system is isomorphic to one
+of the root systems $A_n$, $B_n$, $C_n$, and $D_n$ of {prf:ref}`ex-classical-cartan-matrices` or
+to one of five exceptional ones, which are called $E_6$, $E_7$, $E_8$, $F_4$, and $G_2$. Serre
+describes them and states the theorem (Chapter V, Sections 14 to 16 of {cite}`Serre1987Lie`). It
+is not proved here.
 
 The proof of {prf:ref}`thm-cartan-matrix-determines-root-system` is that of Serre (Chapter V,
 Section 11 of {cite}`Serre1987Lie`). The results on invariant forms and on the lengths of roots
@@ -248,7 +259,8 @@ construction of the classical root systems with their simple roots (Section 2.10
 In Mathlib the Cartan matrix of a base and {prf:ref}`thm-cartan-matrix-determines-root-system`(1) are in `Mathlib/LinearAlgebra/RootSystem/CartanMatrix.lean`,
 irreducible root pairings are in `Mathlib/LinearAlgebra/RootSystem/Irreducible.lean`, and the lengths of roots are in `Mathlib/LinearAlgebra/RootSystem/Finite/Lemmas.lean`,
 all by Oliver Nash. There a root pairing is irreducible if no submodule of $M$ or of $N$ except $0$ and the whole module is mapped to itself by all reflections. The matrices of
-{prf:ref}`ex-classical-cartan-matrices` are in `Mathlib/LinearAlgebra/Matrix/Cartan/Basic.lean`, by Oliver Nash and Jonathan Reich.
+{prf:ref}`ex-classical-cartan-matrices` are in `Mathlib/LinearAlgebra/Matrix/Cartan/Basic.lean`, by Oliver Nash and Jonathan Reich. For every finite Cartan matrix a reduced root system with a base that
+has this Cartan matrix is constructed in `Mathlib/LinearAlgebra/Matrix/Cartan/Realisation.lean`, by Oliver Nash.
 
 The automorphism group as a semidirect product, the decomposition into irreducible root systems, and the uniqueness of the invariant form were not found in Mathlib, but they are in Tau Ceti, by the Tau Ceti contributors, in the files `Weyl/BasedAut.lean`, `Component/Basic.lean`, `Component/Pairing.lean`, and
 `InvariantForm/UniqueScale.lean` of the folder `TauCeti/LinearAlgebra/RootSystem`. The classification of the Cartan matrices is in the folder `FiniteType` there.

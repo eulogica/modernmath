@@ -37780,6 +37780,22 @@
    "start": 143,
    "kind": "lemma"
   },
+  "IsMulIndecomposable.baseOf": {
+   "file": "Mathlib/Algebra/Group/Irreducible/Indecomposable.lean",
+   "module": "Mathlib.Algebra.Group.Irreducible.Indecomposable",
+   "line": 44,
+   "end": 45,
+   "start": 39,
+   "kind": "def"
+  },
+  "IsMulIndecomposable.mem_or_inv_mem_closure_baseOf": {
+   "file": "Mathlib/Algebra/Group/Irreducible/Indecomposable.lean",
+   "module": "Mathlib.Algebra.Group.Irreducible.Indecomposable",
+   "line": 174,
+   "end": 184,
+   "start": 173,
+   "kind": "lemma"
+  },
   "IsNoetherian": {
    "file": "Mathlib/RingTheory/Noetherian/Defs.lean",
    "module": "Mathlib.RingTheory.Noetherian.Defs",
@@ -45955,6 +45971,30 @@
    "start": 745,
    "kind": "lemma"
   },
+  "Matrix.IsFiniteCartan.rootPairingBase": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Cartan/Realisation.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Cartan.Realisation",
+   "line": 667,
+   "end": 668,
+   "start": 666,
+   "kind": "def"
+  },
+  "Matrix.IsFiniteCartan.rootPairingBase_cartanMatrix_eq": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Cartan/Realisation.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Cartan.Realisation",
+   "line": 675,
+   "end": 678,
+   "start": 675,
+   "kind": "lemma"
+  },
+  "Matrix.IsFiniteCartan.toRootPairing": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Cartan/Realisation.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Cartan.Realisation",
+   "line": 650,
+   "end": 650,
+   "start": 648,
+   "kind": "def"
+  },
   "Matrix.IsHermitian": {
    "file": "Mathlib/LinearAlgebra/Matrix/Hermitian.lean",
    "module": "Mathlib.LinearAlgebra.Matrix.Hermitian",
@@ -53079,6 +53119,14 @@
    "line": 129,
    "end": 146,
    "start": 129,
+   "kind": "lemma"
+  },
+  "Module.exists_dual_forall_apply_ne_zero": {
+   "file": "Mathlib/Algebra/Module/Submodule/Union.lean",
+   "module": "Mathlib.Algebra.Module.Submodule.Union",
+   "line": 114,
+   "end": 119,
+   "start": 114,
    "kind": "lemma"
   },
   "Module.finrank": {
@@ -68645,6 +68693,14 @@
    "start": 338,
    "kind": "lemma"
   },
+  "RootPairing.InvariantForm.apply_weylGroup_smul": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/WeylGroup.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.WeylGroup",
+   "line": 148,
+   "end": 157,
+   "start": 147,
+   "kind": "lemma"
+  },
   "RootPairing.InvariantForm.exists_apply_eq_or": {
    "file": "Mathlib/LinearAlgebra/RootSystem/Finite/Lemmas.lean",
    "module": "Mathlib.LinearAlgebra.RootSystem.Finite.Lemmas",
@@ -68816,6 +68872,14 @@
    "start": 306,
    "kind": "lemma"
   },
+  "RootPairing.coxeterWeightIn_eq_four_iff_not_linearIndependent": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/Reduced.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.Reduced",
+   "line": 276,
+   "end": 278,
+   "start": 276,
+   "kind": "lemma"
+  },
   "RootPairing.coxeterWeightIn_mem_set_of_isCrystallographic": {
    "file": "Mathlib/LinearAlgebra/RootSystem/Finite/Lemmas.lean",
    "module": "Mathlib.LinearAlgebra.RootSystem.Finite.Lemmas",
@@ -68952,12 +69016,44 @@
    "start": 231,
    "kind": "lemma"
   },
+  "RootPairing.pairingIn_neg_one_neg_four_iff": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/Reduced.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.Reduced",
+   "line": 307,
+   "end": 311,
+   "start": 307,
+   "kind": "lemma"
+  },
+  "RootPairing.pairingIn_neg_two_neg_two_iff": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/Reduced.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.Reduced",
+   "line": 294,
+   "end": 297,
+   "start": 293,
+   "kind": "lemma"
+  },
+  "RootPairing.pairingIn_one_four_iff": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/Reduced.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.Reduced",
+   "line": 301,
+   "end": 305,
+   "start": 301,
+   "kind": "lemma"
+  },
   "RootPairing.pairingIn_pairingIn_mem_set_of_isCrystallographic": {
    "file": "Mathlib/LinearAlgebra/RootSystem/Finite/Lemmas.lean",
    "module": "Mathlib.LinearAlgebra.RootSystem.Finite.Lemmas",
    "line": 91,
    "end": 97,
    "start": 91,
+   "kind": "lemma"
+  },
+  "RootPairing.pairingIn_two_two_iff": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/Reduced.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.Reduced",
+   "line": 288,
+   "end": 291,
+   "start": 287,
    "kind": "lemma"
   },
   "RootPairing.pairing_eq_zero_iff": {
@@ -69000,14 +69096,6 @@
    "start": 125,
    "kind": "abbrev"
   },
-  "RootPairing.restrictScalars'": {
-   "file": "Mathlib/LinearAlgebra/RootSystem/BaseChange.lean",
-   "module": "Mathlib.LinearAlgebra.RootSystem.BaseChange",
-   "line": 71,
-   "end": 89,
-   "start": 68,
-   "kind": "def"
-  },
   "RootPairing.restrictScalarsRat": {
    "file": "Mathlib/LinearAlgebra/RootSystem/BaseChange.lean",
    "module": "Mathlib.LinearAlgebra.RootSystem.BaseChange",
@@ -69015,14 +69103,6 @@
    "end": 135,
    "start": 131,
    "kind": "abbrev"
-  },
-  "RootPairing.rootForm_anisotropic": {
-   "file": "Mathlib/LinearAlgebra/RootSystem/Finite/Nondegenerate.lean",
-   "module": "Mathlib.LinearAlgebra.RootSystem.Finite.Nondegenerate",
-   "line": 437,
-   "end": 439,
-   "start": 437,
-   "kind": "lemma"
   },
   "RootPairing.rootForm_apply_apply": {
    "file": "Mathlib/LinearAlgebra/RootSystem/Finite/CanonicalBilinear.lean",
@@ -69038,6 +69118,14 @@
    "line": 262,
    "end": 265,
    "start": 262,
+   "kind": "lemma"
+  },
+  "RootPairing.rootForm_pos_of_ne_zero": {
+   "file": "Mathlib/LinearAlgebra/RootSystem/Finite/Nondegenerate.lean",
+   "module": "Mathlib.LinearAlgebra.RootSystem.Finite.Nondegenerate",
+   "line": 431,
+   "end": 435,
+   "start": 431,
    "kind": "lemma"
   },
   "RootPairing.rootForm_reflection_reflection_apply": {

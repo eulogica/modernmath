@@ -667,13 +667,14 @@ def:root-system:
     checked: 2026-12-25
 
 prop:root-system-coroots:
-  - decl: [RootPairing.Equiv.mk', RootPairing.Equiv.weightEquiv_symm_conj_reflection, RootPairing.Equiv.coroot'_weightEquiv, RootPairing.coroot_reflectionPerm, RootPairing.coreflection_apply_coroot, RootPairing.neg_root_mem, RootPairing.root_eq_neg_iff, RootPairing.coroot_eq_neg_iff, RootPairing.smul_coroot_eq_of_root_eq_smul]
+  - decl: [RootPairing.Equiv.mk', RootPairing.Equiv.weightEquiv_symm_conj_reflection, RootPairing.Equiv.coroot'_weightEquiv, RootPairing.coroot_reflectionPerm, RootPairing.coreflection_apply_coroot, RootPairing.neg_root_mem, RootPairing.root_eq_neg_iff, RootPairing.coroot_eq_neg_iff, RootPairing.smul_coroot_eq_of_root_eq_smul, RootPairing.pairingIn_pairingIn_mem_set_of_isCrystallographic, RootPairing.coxeterWeightIn_eq_four_iff_not_linearIndependent, RootPairing.pairingIn_two_two_iff, RootPairing.pairingIn_neg_two_neg_two_iff, RootPairing.pairingIn_one_four_iff, RootPairing.pairingIn_neg_one_neg_four_iff]
     match: partial
     note: >-
       Parts (1), (2), and (3), and the coroots of proportional roots in part (4). For part (1), an
       isomorphism of modules that maps the roots of a root system to those of another one gives an
       isomorphism of the root pairings (Equiv.mk'). The possible factors in part (4) are not
-      stated.
+      stated as a list. They follow from the list of the pairs of Cartan integers and from the
+      last five declarations, which treat the pairs with the product 4.
     checked: 2026-12-25
   - decl: [RootPairing.reflection_eq_of_root_eq_smul, RootPairing.exists_isIndivisible_root_eq_or_eq_two_smul]
     source: tauceti
@@ -707,15 +708,23 @@ prop:root-system-weyl-group:
     checked: 2026-12-25
 
 thm:root-system-canonical-form:
-  - decl: [RootPairing.RootForm, RootPairing.rootForm_apply_apply, RootPairing.rootForm_symmetric, RootPairing.rootForm_reflection_reflection_apply, RootPairing.RootFormIn, RootPairing.algebraMap_rootFormIn, RootPairing.posRootForm_rootFormIn_posDef, RootPairing.rootForm_self_smul_coroot, RootPairing.toLinearMap_apply_apply_Polarization, RootPairing.restrictScalarsRat, RootPairing.finrank_rootSpanIn, RootPairing.rootForm_nondegenerate, RootPairing.rootSpan_eq_top_iff, RootPairing.eq_zero_iff_forall_coroot'_eq_zero]
+  - decl: [RootPairing.RootForm, RootPairing.rootForm_apply_apply, RootPairing.rootForm_symmetric, RootPairing.rootForm_reflection_reflection_apply, RootPairing.InvariantForm.apply_weylGroup_smul, RootPairing.RootFormIn, RootPairing.algebraMap_rootFormIn, RootPairing.posRootForm_rootFormIn_posDef, RootPairing.rootForm_self_smul_coroot, RootPairing.toLinearMap_apply_apply_Polarization, RootPairing.restrictScalarsRat, RootPairing.finrank_rootSpanIn, RootPairing.rootForm_nondegenerate, RootPairing.rootSpan_eq_top_iff, RootPairing.eq_zero_iff_forall_coroot'_eq_zero]
     match: partial
     note: >-
-      Everything except the invariance under all automorphisms, which is stated for the
-      reflections. RootFormIn for ℚ is the form on the rational span of the roots, and it is
+      Everything except the invariance under all automorphisms, which is stated for the elements
+      of the Weyl group. RootFormIn for ℚ is the form on the rational span of the roots, and it is
       positive definite. The formula for the coroots is obtained from the two declarations on the
       polarization, which is the map x ↦ B(x, ·). For part (3), restrictScalarsRat is the root
       system over ℚ, and the dimensions over ℚ and over K are equal. A vector on which all coroots
       vanish is 0; this is the last claim of part (4).
+    checked: 2026-12-25
+  - decl: RootPairing.Hom.rootForm_weightMap
+    source: tauceti
+    match: partial
+    note: >-
+      The invariance under all automorphisms, and more generally under the morphisms of root
+      pairings with finitely many roots. With the declarations of Mathlib this gives the whole
+      statement.
     checked: 2026-12-25
 
 prop:dual-root-system:
@@ -734,33 +743,36 @@ prop:dual-root-system:
     checked: 2026-12-25
 
 thm:euclidean-root-systems:
-  - decl: [LinearMap.IsReflective.coroot, LinearMap.IsReflective.coroot_apply_self, LinearMap.IsReflective.reflective_reflection, LinearMap.IsReflective.isOrthogonal_reflection, RootPairing.ofBilinear, RootPairing.InvariantForm.two_mul_apply_root_root, RootPairing.rootForm_anisotropic, RootPairing.restrictScalars]
+  - decl: [LinearMap.IsReflective.coroot, LinearMap.IsReflective.coroot_apply_self, LinearMap.IsReflective.reflective_reflection, LinearMap.IsReflective.isOrthogonal_reflection, RootPairing.ofBilinear, RootPairing.mk'', RootPairing.isRootSystem_mk'', RootPairing.InvariantForm.two_mul_apply_root_root, RootPairing.rootForm_pos_of_ne_zero, RootPairing.restrictScalars]
     match: partial
     note: >-
-      Part (1) for one root system: for a nondegenerate symmetric form on a reflexive module,
-      ofBilinear is the root pairing whose roots are all vectors x such that B(x, x) is regular
-      and divides 2B(x, y) for all y. The formula for the coroots by an invariant form is stated
-      for every root pairing. For part (2), the canonical form is anisotropic over an ordered
-      field. Smaller sets of roots, and extension of scalars in part (3), are not treated.
+      Part (1) for one root system: for a nondegenerate symmetric form on a reflexive module over
+      a ring in which 2 is regular, ofBilinear is the root pairing whose roots are all vectors x
+      such that B(x, x) is regular and divides 2B(x, y) for all y. A smaller set of roots is
+      treated by mk'', where the coroots are given and not constructed from the form. The formula
+      for the coroots by an invariant form is stated for every root pairing. For part (2), the
+      canonical form is positive on the vectors ≠ 0 of the span of the roots over an ordered ring.
+      The extension of scalars in part (3) is not treated.
     checked: 2026-12-25
-  - decl: [RootPairing.rootForm_posDef, RootPairing.baseChange, RootPairing.baseChange_pairing, RootPairing.isRootSystem_baseChange]
+  - decl: [RootPairing.baseChange, RootPairing.baseChange_pairing, RootPairing.isRootSystem_baseChange]
     source: tauceti
     match: partial
     note: >-
-      The canonical form is positive definite over an ordered field, and a root system stays a
-      root system after an extension of scalars. With restrictScalars of Mathlib this gives part
-      (3).
+      A root system stays a root system after an extension of scalars. With restrictScalars of
+      Mathlib this gives part (3).
     checked: 2026-12-25
 
 ex:classical-root-systems:
-  - decl: [TauCeti.DynkinType.typeASimplyConnectedRootDatum, TauCeti.DynkinType.typeBSimplyConnectedRootDatum, TauCeti.DynkinType.typeCSimplyConnectedRootDatum, TauCeti.DynkinType.typeDSimplyConnectedRootDatum, TauCeti.DynkinType.typeAWeylGroupEquiv]
+  - decl: [TauCeti.DynkinType.typeASimplyConnectedRootDatum, TauCeti.DynkinType.typeBSimplyConnectedRootDatum, TauCeti.DynkinType.typeCSimplyConnectedRootDatum, TauCeti.DynkinType.typeDSimplyConnectedRootDatum, TauCeti.DynkinType.rationalRootSystem, TauCeti.Symplectic.diagonalRootDatum, TauCeti.soOddRootDatum, TauCeti.DynkinType.typeAWeylGroupEquiv, TauCeti.Symplectic.diagonalWreathProductMulEquivWeylGroup, TauCeti.DynkinType.typeDWeylGroupEquiv]
     source: tauceti
     match: partial
     note: >-
-      Root data over ℤ of the types A, B, C, and D, in the coordinates of the fundamental weights
-      and not in those of the page, and the isomorphism of the Weyl group of type A with the
-      symmetric group. The root systems BC_n, the numbers of roots, and the other Weyl groups are
-      not covered by these declarations.
+      Root data over ℤ of the types A, B, C, and D (for D only with n ≥ 4), in the coordinates of
+      the fundamental weights. The sets of indices give the numbers of roots, and
+      rationalRootSystem is the root system over ℚ. The root data of the diagonal tori of Sp(2n)
+      and SO(2n+1) are C_n and B_n in the coordinates of the page. The Weyl groups are given for
+      A, C, and D; that of B_n is the one of C_n by duality. The root systems BC_n are not
+      covered.
     checked: 2026-12-25
 
 def:root-pairing:
@@ -772,13 +784,20 @@ def:root-pairing:
     checked: 2026-12-25
 
 prop:root-pairings-root-systems:
-  - decl: [RootPairing.mk'', RootPairing.isRootSystem_mk'', RootPairing.ext, RootPairing.IsRootSystem.ext, RootPairing.restrictScalars']
+  - decl: [RootPairing.mk'', RootPairing.isRootSystem_mk'', RootPairing.ext, RootPairing.IsRootSystem.ext]
     match: partial
     note: >-
       Part (1): over a field of characteristic 0, finitely many roots that span M and coroots
       whose reflections permute the roots give a root pairing, and it is a root system if the
-      pairings are integers. In part (2), the uniqueness of the coroots. Part (3) is not stated.
-      The restriction of scalars, which is used for it, is stated for fields.
+      pairings are integers. It is a hypothesis there that different roots have different coroots.
+      In part (2), the uniqueness of the coroots.
+    checked: 2026-12-25
+  - decl: [RootPairing.rationalRootSystem, RootPairing.isRootSystem_rationalRootSystem, RootPairing.isCrystallographic_rationalRootSystem, RootPairing.coe_rationalRootSystem_root, RootPairing.coe_rationalRootSystem_coroot, RootPairing.rationalRootSystem_pairing]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (3). The coroots are the vectors 1 ⊗ α_i^∨ in the span of the coroots, which is dual to
+      the span of the roots.
     checked: 2026-12-25
 
 thm:two-roots:
@@ -808,7 +827,15 @@ prop:root-strings:
     match: partial
     note: >-
       Parts (1) and (2), where q is chainBotCoeff and p is chainTopCoeff, and part (3) for reduced
-      root pairings. That the reflection reverses the string is not stated separately.
+      root pairings. That the reflection reverses the string is not stated separately. It follows
+      from the formula for q − p.
+    checked: 2026-12-25
+  - decl: RootPairing.chainBotCoeff_add_chainTopCoeff_le_three_of_isCrystallographic
+    source: tauceti
+    match: partial
+    note: >-
+      Part (3) for all finite crystallographic root pairings over an integral domain of
+      characteristic 0.
     checked: 2026-12-25
 
 def:root-system-base:
@@ -839,24 +866,25 @@ lem:obtuse-vectors:
     checked: 2026-12-25
 
 thm:root-system-bases-exist:
-  - decl: [RootPairing.linearIndepOn_root_baseOf, RootPairing.eq_baseOf_iff, RootPairing.Base.mk', RootPairing.nonempty_base]
+  - decl: [IsMulIndecomposable.baseOf, IsMulIndecomposable.mem_or_inv_mem_closure_baseOf, RootPairing.linearIndepOn_root_baseOf, RootPairing.eq_baseOf_iff, Module.exists_dual_forall_apply_ne_zero, RootPairing.Base.mk', RootPairing.nonempty_base]
     match: partial
     note: >-
-      In these declarations baseOf is the set of the page, for an additive map f from M to ℚ. For
-      reduced root systems over a field of characteristic 0 a base exists. Part (2) is stated for
-      the function f with the value 1 on the base.
+      The first two declarations are used in the additive form that Mathlib generates from them
+      (to_additive). Then baseOf is the set of the page, for an additive map f from M to ℚ. Parts
+      (1) and (3) for all root systems over a field of characteristic 0. For reduced root systems
+      the base is also a base in the sense of Mathlib. Part (2) is stated for a function f with
+      the value 1 on the base.
     checked: 2026-12-25
   - decl: RootPairing.exists_base_indivisible_forall_pos_iff
     source: tauceti
     match: partial
     note: >-
       For the system of the indivisible roots, over an ordered field: every linear form that is
-      not 0 at a root is positive exactly at the positive roots of a base. This covers parts (1)
-      and (3) for root systems that are not reduced.
+      not 0 at a root is positive exactly at the positive roots of a base.
     checked: 2026-12-25
 
 prop:simple-roots:
-  - decl: [RootPairing.Base.sub_notMem_range_root, RootPairing.Base.pairingIn_le_zero_of_ne, RootPairing.Base.IsPos.exists_mem_support_pos_pairingIn, RootPairing.Base.IsPos.sub, RootPairing.Base.exists_eq_sum_and_forall_sum_mem_of_isPos]
+  - decl: [RootPairing.Base.sub_notMem_range_root, RootPairing.Base.pairingIn_le_zero_of_ne, RootPairing.root_sub_root_mem_of_pairingIn_pos, RootPairing.Base.IsPos.exists_mem_support_pos_pairingIn, RootPairing.Base.IsPos.sub, RootPairing.Base.exists_eq_sum_and_forall_sum_mem_of_isPos]
     match: partial
     note: >-
       For reduced root systems, since bases in the sense of Mathlib exist only for them. That the
@@ -884,12 +912,13 @@ thm:weyl-group-length:
     source: tauceti
     match: partial
     note: >-
-      Parts (2) and (3), and part (1) for the numbers of elements. The list of the elements of
-      N(w) in part (4) is not stated in this form.
+      For reduced root systems: parts (2) and (3), and part (1) for the numbers of elements. Part
+      (4) is not stated in this form, but it follows: by the last declaration every element of
+      N(w) is one of the q roots of the list, and N(w) has q elements.
     checked: 2026-12-25
 
 cor:weyl-group-simply-transitive:
-  - decl: [RootPairing.Base.existsUnique_map_eq, TauCeti.eq_one_of_mapsTo_posRoots, TauCeti.longestElement, TauCeti.inversions_longestElement, TauCeti.longestElement_sq, TauCeti.ncard_inversions_longestElement, TauCeti.ncard_inversions_mul_longestElement_add_ncard_inversions, TauCeti.eq_longestElement_iff_ncard_inversions]
+  - decl: [RootPairing.Base.existsUnique_map_eq, TauCeti.eq_one_of_mapsTo_posRoots, TauCeti.longestElement, TauCeti.inversions_longestElement, TauCeti.eq_longestElement_iff, TauCeti.longestElement_sq, TauCeti.ncard_inversions_longestElement, TauCeti.ncard_inversions_mul_longestElement_add_ncard_inversions, TauCeti.eq_longestElement_iff_ncard_inversions]
     source: tauceti
     match: partial
     note: >-
@@ -908,13 +937,15 @@ thm:weyl-group-coxeter:
     checked: 2026-12-25
 
 thm:dominant-vectors:
-  - decl: [RootPairing.dominantChamber, TauCeti.existsUnique_mem_orbit_inter_dominantChamber, TauCeti.wallReflections, TauCeti.stabilizer_eq_closure_wallReflections, TauCeti.sub_weylGroup_smul_mem_posRootCone_of_dominantIntegral]
+  - decl: [RootPairing.dominantChamber, TauCeti.existsUnique_mem_orbit_inter_dominantChamber, TauCeti.wallReflections, TauCeti.stabilizer_eq_closure_wallReflections, TauCeti.sub_weylGroup_smul_mem_posRootCone_of_dominantIntegral, TauCeti.CartanRealization.sub_smul_mem_root_hull]
     source: tauceti
     match: partial
     note: >-
       Parts (1) and (3) for reduced root systems, over every linearly ordered commutative ring.
-      Part (2) only for vectors x for which the numbers ⟨x, α^∨⟩ for the simple roots α are
-      natural numbers.
+      Part (2) in two forms: for root systems, if the numbers ⟨x, α^∨⟩ for the simple roots α are
+      natural numbers; and for every dominant vector over an ordered field, but for the Weyl group
+      of a realization of a generalized Cartan matrix. The simple roots and coroots of a reduced
+      root system are such a realization. This step was not found as a declaration.
     checked: 2026-12-25
 
 prop:dual-base:
@@ -924,15 +955,23 @@ prop:dual-base:
       The coroots of a base form a base of the dual root system. That the coroots of the positive
       roots are the positive roots of this base is not stated.
     checked: 2026-12-25
-
-ex:classical-bases:
-  - decl: [TauCeti.DynkinType.typeASimplyConnectedBase, TauCeti.DynkinType.typeBSimplyConnectedBase, TauCeti.DynkinType.typeCSimplyConnectedBase, TauCeti.DynkinType.typeDSimplyConnectedBase, TauCeti.permCoxeterSystem, TauCeti.permCoxeterSystem_simple, TauCeti.permCoxeterSystem_length_eq_card_inversion]
+  - decl: [RootPairing.Base.isPos_flip_iff, TauCeti.posRoots_flip]
     source: tauceti
     match: partial
     note: >-
-      Bases of the root data of the types A, B, C, and D in Tau Ceti, whose coordinates are those
-      of the fundamental weights, and in part (2) the presentation of the symmetric group and the
-      length as the number of inversions. The longest permutation is not stated.
+      A root is positive if and only if its coroot is positive for the base of the coroots. With
+      the declarations of Mathlib this gives the whole statement.
+    checked: 2026-12-25
+
+ex:classical-bases:
+  - decl: [TauCeti.DynkinType.typeASimplyConnectedBase, TauCeti.DynkinType.typeBSimplyConnectedBase, TauCeti.DynkinType.typeCSimplyConnectedBase, TauCeti.DynkinType.typeDSimplyConnectedBase, TauCeti.permCoxeterSystem, TauCeti.permCoxeterSystem_simple, TauCeti.permCoxeterSystem_length_eq_card_inversion, TauCeti.isLongest_permCoxeterSystem_revPerm, TauCeti.permCoxeterSystem_length_revPerm]
+    source: tauceti
+    match: partial
+    note: >-
+      Bases of the root data of the types A, B, C, and D in Tau Ceti (for D only with n ≥ 4),
+      whose coordinates are those of the fundamental weights. In part (2) the presentation of the
+      symmetric group, the length as the number of inversions, and the longest permutation with
+      its length. The type BC is not covered.
     checked: 2026-12-25
 
 def:root-system-cartan-matrix:
@@ -963,14 +1002,17 @@ thm:cartan-matrix-determines-root-system:
   - decl: [RootPairing.Base.equivOfCartanMatrixEq, RootPairing.Base.map_equiv_cartanMatrix]
     match: partial
     note: >-
-      Part (1), over an integral domain of characteristic 0, and the converse in part (2).
+      Part (1), over an integral domain of characteristic 0. For the converse in part (2), only
+      that an isomorphism takes the Cartan matrix of a base to that of its image. For two
+      arbitrary bases one needs in addition that the Weyl group is transitive on the bases.
     checked: 2026-12-25
-  - decl: [RootPairing.Base.basedAut, RootPairing.Base.existsUnique_basedAut_of_cartanMatrix, RootPairing.Base.isComplement'_weylGroup_basedAut, RootPairing.Base.semidirectProductMulEquiv]
+  - decl: [RootPairing.Base.existsUnique_map_eq, RootPairing.Base.basedAut, RootPairing.Base.existsUnique_basedAut_of_cartanMatrix, RootPairing.Base.isComplement'_weylGroup_basedAut, RootPairing.Base.semidirectProductMulEquiv]
     source: tauceti
     match: partial
     note: >-
-      Part (3). That the elements of E preserve the Cartan matrix follows from the declarations of
-      Mathlib, and the two items together give the whole statement.
+      The first declaration is the transitivity on the bases that is needed for part (2). The
+      others are part (3). That the elements of E preserve the Cartan matrix follows from the
+      declarations of Mathlib, and the two items together give the whole statement.
     checked: 2026-12-25
 
 def:irreducible-root-system:
@@ -1024,6 +1066,7 @@ thm:root-lengths:
     match: partial
     note: >-
       The first claim of part (1), over any commutative ring in which 2 is not 0, and part (3).
+      The second claim of part (1) is not stated. It follows from the first one.
     checked: 2026-12-25
   - decl: [RootPairing.RootPositiveForm.rootLength_weylGroupToPerm, RootPairing.Base.exists_weylGroupToPerm_eq_of_isSimplyLaced]
     source: tauceti
@@ -1043,17 +1086,21 @@ ex:rank-two-root-systems:
     checked: 2026-12-25
 
 ex:classical-cartan-matrices:
-  - decl: [CartanMatrix.A, CartanMatrix.B, CartanMatrix.C, CartanMatrix.D, CartanMatrix.B_transpose, CartanMatrix.B_two, CartanMatrix.C_two, CartanMatrix.D_two, CartanMatrix.D_three']
+  - decl: [CartanMatrix.A, CartanMatrix.B, CartanMatrix.C, CartanMatrix.D, CartanMatrix.B_transpose, CartanMatrix.B_two, CartanMatrix.C_two, CartanMatrix.D_two, CartanMatrix.D_three', Matrix.IsFiniteCartan.toRootPairing, Matrix.IsFiniteCartan.rootPairingBase, Matrix.IsFiniteCartan.rootPairingBase_cartanMatrix_eq]
     match: partial
     note: >-
       The matrices, where the vertex of D_n that is joined to three others is at the beginning,
-      the transposition that interchanges the types B and C, and the case n = 3 of type D. That
-      they are Cartan matrices of root systems is not stated.
+      the transposition that interchanges the types B and C, and the case n = 3 of type D. By the
+      last three declarations every finite Cartan matrix is the Cartan matrix of a reduced root
+      system. That the matrices of the types A, B, C, and D are finite Cartan matrices is not
+      stated.
     checked: 2026-12-25
-  - decl: [TauCeti.DynkinType.hasCartanType_typeASimplyConnectedRootDatum, TauCeti.DynkinType.hasCartanType_typeBSimplyConnectedRootDatum, TauCeti.DynkinType.hasCartanType_typeCSimplyConnectedRootDatum, TauCeti.DynkinType.hasCartanType_typeDSimplyConnectedRootDatum]
+  - decl: [TauCeti.DynkinType.hasCartanType_typeASimplyConnectedRootDatum, TauCeti.DynkinType.hasCartanType_typeBSimplyConnectedRootDatum, TauCeti.DynkinType.hasCartanType_typeCSimplyConnectedRootDatum, TauCeti.DynkinType.hasCartanType_typeDSimplyConnectedRootDatum, TauCeti.DynkinType.hasCartanType_rationalRootSystem, TauCeti.DynkinType.instIsIrreducibleRationalRootSystem, RootPairing.Base.nonempty_equiv_iff_classifiedDynkinType_eq]
     source: tauceti
     match: partial
     note: >-
-      The matrices are Cartan matrices of root data over ℤ. The numbers of the short and long
-      roots, and the type BC, are not covered.
+      The matrices are Cartan matrices of root data over ℤ and of irreducible root systems over ℚ
+      (for D only with n ≥ 4). By the last declaration, irreducible reduced root systems are
+      isomorphic if and only if they have the same type; so B_n and C_n are not isomorphic for n ≥
+      3. The numbers of the short and long roots, and the type BC, are not covered.
     checked: 2026-12-25

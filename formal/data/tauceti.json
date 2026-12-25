@@ -1030,6 +1030,14 @@
    "start": 194,
    "kind": "theorem"
   },
+  "CoxeterMatrix.pow_preReflection_mul_eq_one_iff": {
+   "file": "TauCeti/GroupTheory/Coxeter/Geometric/Integral.lean",
+   "module": "TauCeti.GroupTheory.Coxeter.Geometric.Integral",
+   "line": 928,
+   "end": 940,
+   "start": 925,
+   "kind": "theorem"
+  },
   "CoxeterSystem.BraidEquivalent": {
    "file": "TauCeti/GroupTheory/Coxeter/BraidEquivalence.lean",
    "module": "TauCeti.GroupTheory.Coxeter.BraidEquivalence",
@@ -1045,6 +1053,14 @@
    "end": 60,
    "start": 54,
    "kind": "inductive"
+  },
+  "CoxeterSystem.bijOn_geometricReflection_geometricRoots": {
+   "file": "TauCeti/GroupTheory/Coxeter/Geometric/Sign.lean",
+   "module": "TauCeti.GroupTheory.Coxeter.Geometric.Sign",
+   "line": 219,
+   "end": 235,
+   "start": 218,
+   "kind": "theorem"
   },
   "CoxeterSystem.deletionCondition": {
    "file": "TauCeti/GroupTheory/Coxeter/StrongExchange.lean",
@@ -1214,6 +1230,14 @@
    "start": 421,
    "kind": "theorem"
   },
+  "CoxeterSystem.neg_mem_geometricRoots_iff": {
+   "file": "TauCeti/GroupTheory/Coxeter/Geometric/Sign.lean",
+   "module": "TauCeti.GroupTheory.Coxeter.Geometric.Sign",
+   "line": 159,
+   "end": 164,
+   "start": 157,
+   "kind": "theorem"
+  },
   "CoxeterSystem.ofExchange": {
    "file": "TauCeti/GroupTheory/Coxeter/ExchangeCondition.lean",
    "module": "TauCeti.GroupTheory.Coxeter.ExchangeCondition",
@@ -1221,6 +1245,14 @@
    "end": 404,
    "start": 389,
    "kind": "def"
+  },
+  "CoxeterSystem.orderOf_simple": {
+   "file": "TauCeti/GroupTheory/Coxeter/Length.lean",
+   "module": "TauCeti.GroupTheory.Coxeter.Length",
+   "line": 92,
+   "end": 93,
+   "start": 90,
+   "kind": "theorem"
   },
   "CoxeterSystem.orderOf_simple_mul_simple": {
    "file": "TauCeti/GroupTheory/Coxeter/Geometric/Basic.lean",
@@ -1316,6 +1348,14 @@
    "line": 442,
    "end": 448,
    "start": 441,
+   "kind": "theorem"
+  },
+  "CoxeterSystem.wordProd_mem_parabolic": {
+   "file": "TauCeti/GroupTheory/Coxeter/Parabolic/Basic.lean",
+   "module": "TauCeti.GroupTheory.Coxeter.Parabolic.Basic",
+   "line": 151,
+   "end": 158,
+   "start": 150,
    "kind": "theorem"
   },
   "DiffContOnCl.convexOn_log_iSup_norm_sphere": {
@@ -3174,6 +3214,22 @@
    "start": 210,
    "kind": "theorem"
   },
+  "RootPairing.Base.isPos_flip_iff": {
+   "file": "TauCeti/LinearAlgebra/RootSystem/Positive.lean",
+   "module": "TauCeti.LinearAlgebra.RootSystem.Positive",
+   "line": 1014,
+   "end": 1039,
+   "start": 1012,
+   "kind": "theorem"
+  },
+  "RootPairing.Base.nonempty_equiv_iff_classifiedDynkinType_eq": {
+   "file": "TauCeti/LinearAlgebra/RootSystem/FiniteType/Classification.lean",
+   "module": "TauCeti.LinearAlgebra.RootSystem.FiniteType.Classification",
+   "line": 222,
+   "end": 227,
+   "start": 220,
+   "kind": "theorem"
+  },
   "RootPairing.Base.semidirectProductMulEquiv": {
    "file": "TauCeti/LinearAlgebra/RootSystem/Weyl/BasedAut.lean",
    "module": "TauCeti.LinearAlgebra.RootSystem.Weyl.BasedAut",
@@ -3196,6 +3252,14 @@
    "line": 157,
    "end": 160,
    "start": 156,
+   "kind": "theorem"
+  },
+  "RootPairing.Hom.rootForm_weightMap": {
+   "file": "TauCeti/LinearAlgebra/RootSystem/InvariantForm/Hom.lean",
+   "module": "TauCeti.LinearAlgebra.RootSystem.InvariantForm.Hom",
+   "line": 61,
+   "end": 65,
+   "start": 59,
    "kind": "theorem"
   },
   "RootPairing.InvariantForm.existsUnique_form_eq_smul": {
@@ -3228,6 +3292,30 @@
    "line": 185,
    "end": 189,
    "start": 184,
+   "kind": "theorem"
+  },
+  "RootPairing.chainBotCoeff_add_chainTopCoeff_le_three_of_isCrystallographic": {
+   "file": "TauCeti/LinearAlgebra/RootSystem/Chain.lean",
+   "module": "TauCeti.LinearAlgebra.RootSystem.Chain",
+   "line": 49,
+   "end": 67,
+   "start": 43,
+   "kind": "theorem"
+  },
+  "RootPairing.coe_rationalRootSystem_coroot": {
+   "file": "TauCeti/LinearAlgebra/RootSystem/BaseChange/Rational.lean",
+   "module": "TauCeti.LinearAlgebra.RootSystem.BaseChange.Rational",
+   "line": 122,
+   "end": 124,
+   "start": 120,
+   "kind": "theorem"
+  },
+  "RootPairing.coe_rationalRootSystem_root": {
+   "file": "TauCeti/LinearAlgebra/RootSystem/BaseChange/Rational.lean",
+   "module": "TauCeti.LinearAlgebra.RootSystem.BaseChange.Rational",
+   "line": 116,
+   "end": 118,
+   "start": 114,
    "kind": "theorem"
   },
   "RootPairing.coe_weylGroupFlipEquiv_apply": {
@@ -3342,6 +3430,14 @@
    "start": 304,
    "kind": "instance"
   },
+  "RootPairing.isCrystallographic_rationalRootSystem": {
+   "file": "TauCeti/LinearAlgebra/RootSystem/BaseChange/Rational.lean",
+   "module": "TauCeti.LinearAlgebra.RootSystem.BaseChange.Rational",
+   "line": 79,
+   "end": 80,
+   "start": 79,
+   "kind": "instance"
+  },
   "RootPairing.isInternal_componentSpace": {
    "file": "TauCeti/LinearAlgebra/RootSystem/Component/Basic.lean",
    "module": "TauCeti.LinearAlgebra.RootSystem.Component.Basic",
@@ -3382,6 +3478,14 @@
    "start": 147,
    "kind": "instance"
   },
+  "RootPairing.isRootSystem_rationalRootSystem": {
+   "file": "TauCeti/LinearAlgebra/RootSystem/BaseChange/Rational.lean",
+   "module": "TauCeti.LinearAlgebra.RootSystem.BaseChange.Rational",
+   "line": 76,
+   "end": 77,
+   "start": 76,
+   "kind": "instance"
+  },
   "RootPairing.nonorthogonalGraph": {
    "file": "TauCeti/LinearAlgebra/RootSystem/Component/Basic.lean",
    "module": "TauCeti.LinearAlgebra.RootSystem.Component.Basic",
@@ -3398,6 +3502,22 @@
    "start": 258,
    "kind": "theorem"
   },
+  "RootPairing.rationalRootSystem": {
+   "file": "TauCeti/LinearAlgebra/RootSystem/BaseChange/Rational.lean",
+   "module": "TauCeti.LinearAlgebra.RootSystem.BaseChange.Rational",
+   "line": 72,
+   "end": 74,
+   "start": 71,
+   "kind": "def"
+  },
+  "RootPairing.rationalRootSystem_pairing": {
+   "file": "TauCeti/LinearAlgebra/RootSystem/BaseChange/Rational.lean",
+   "module": "TauCeti.LinearAlgebra.RootSystem.BaseChange.Rational",
+   "line": 87,
+   "end": 88,
+   "start": 85,
+   "kind": "theorem"
+  },
   "RootPairing.reflection_eq_of_root_eq_smul": {
    "file": "TauCeti/LinearAlgebra/RootSystem/ProportionalRoot.lean",
    "module": "TauCeti.LinearAlgebra.RootSystem.ProportionalRoot",
@@ -3405,14 +3525,6 @@
    "end": 36,
    "start": 30,
    "kind": "theorem"
-  },
-  "RootPairing.rootForm_posDef": {
-   "file": "TauCeti/LinearAlgebra/RootSystem/InvariantForm/UniqueScale.lean",
-   "module": "TauCeti.LinearAlgebra.RootSystem.InvariantForm.UniqueScale",
-   "line": 127,
-   "end": 129,
-   "start": 125,
-   "kind": "lemma"
   },
   "RootPairing.root_mem_or_neg_mem_closure_indivisible": {
    "file": "TauCeti/LinearAlgebra/RootSystem/Indivisible.lean",
@@ -5230,6 +5342,14 @@
    "start": 49,
    "kind": "theorem"
   },
+  "TauCeti.CartanRealization.sub_smul_mem_root_hull": {
+   "file": "TauCeti/LinearAlgebra/Matrix/Cartan/Realization/Weyl/TitsCone.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.Cartan.Realization.Weyl.TitsCone",
+   "line": 154,
+   "end": 157,
+   "start": 152,
+   "kind": "theorem"
+  },
   "TauCeti.CategoryTheory.isEquivalenceRelation_iff": {
    "file": "TauCeti/CategoryTheory/EquivalenceRelation.lean",
    "module": "TauCeti.CategoryTheory.EquivalenceRelation",
@@ -5574,6 +5694,14 @@
    "start": 199,
    "kind": "def"
   },
+  "TauCeti.DynkinType.hasCartanType_rationalRootSystem": {
+   "file": "TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/Rational.lean",
+   "module": "TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Rational",
+   "line": 272,
+   "end": 274,
+   "start": 269,
+   "kind": "theorem"
+  },
   "TauCeti.DynkinType.hasCartanType_typeASimplyConnectedRootDatum": {
    "file": "TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/A/Basic.lean",
    "module": "TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.A.Basic",
@@ -5605,6 +5733,22 @@
    "end": 511,
    "start": 506,
    "kind": "theorem"
+  },
+  "TauCeti.DynkinType.instIsIrreducibleRationalRootSystem": {
+   "file": "TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/Rational.lean",
+   "module": "TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Rational",
+   "line": 278,
+   "end": 279,
+   "start": 276,
+   "kind": "instance"
+  },
+  "TauCeti.DynkinType.rationalRootSystem": {
+   "file": "TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/Rational.lean",
+   "module": "TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Rational",
+   "line": 82,
+   "end": 85,
+   "start": 79,
+   "kind": "def"
   },
   "TauCeti.DynkinType.typeASimplyConnectedBase": {
    "file": "TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/A/Basic.lean",
@@ -5676,6 +5820,14 @@
    "line": 211,
    "end": 223,
    "start": 205,
+   "kind": "def"
+  },
+  "TauCeti.DynkinType.typeDWeylGroupEquiv": {
+   "file": "TauCeti/LinearAlgebra/RootSystem/Weyl/TypeD/Basic.lean",
+   "module": "TauCeti.LinearAlgebra.RootSystem.Weyl.TypeD.Basic",
+   "line": 298,
+   "end": 303,
+   "start": 295,
    "kind": "def"
   },
   "TauCeti.EvolutionSpace": {
@@ -9966,6 +10118,22 @@
    "start": 186,
    "kind": "theorem"
   },
+  "TauCeti.Symplectic.diagonalRootDatum": {
+   "file": "TauCeti/Algebra/AlgebraicGroup/Symplectic/DiagonalTorus/RootDatum.lean",
+   "module": "TauCeti.Algebra.AlgebraicGroup.Symplectic.DiagonalTorus.RootDatum",
+   "line": 267,
+   "end": 271,
+   "start": 264,
+   "kind": "def"
+  },
+  "TauCeti.Symplectic.diagonalWreathProductMulEquivWeylGroup": {
+   "file": "TauCeti/Algebra/AlgebraicGroup/Symplectic/DiagonalTorus/WeylGroup.lean",
+   "module": "TauCeti.Algebra.AlgebraicGroup.Symplectic.DiagonalTorus.WeylGroup",
+   "line": 265,
+   "end": 270,
+   "start": 260,
+   "kind": "def"
+  },
   "TauCeti.TriangleOrder.IsHyperbolic": {
    "file": "TauCeti/Analysis/Complex/Fuchsian/TriangleOrder/Basic.lean",
    "module": "TauCeti.Analysis.Complex.Fuchsian.TriangleOrder.Basic",
@@ -14110,6 +14278,22 @@
    "start": 290,
    "kind": "theorem"
   },
+  "TauCeti.dihedralGroupMulEquiv": {
+   "file": "TauCeti/GroupTheory/SpecificGroups/Dihedral/Basic.lean",
+   "module": "TauCeti.GroupTheory.SpecificGroups.Dihedral.Basic",
+   "line": 474,
+   "end": 478,
+   "start": 468,
+   "kind": "def"
+  },
+  "TauCeti.dihedralHomEquiv": {
+   "file": "TauCeti/GroupTheory/SpecificGroups/Dihedral/Basic.lean",
+   "module": "TauCeti.GroupTheory.SpecificGroups.Dihedral.Basic",
+   "line": 791,
+   "end": 797,
+   "start": 787,
+   "kind": "def"
+  },
   "TauCeti.dirichletDomain": {
    "file": "TauCeti/MeasureTheory/Group/DirichletDomain/Basic.lean",
    "module": "TauCeti.MeasureTheory.Group.DirichletDomain.Basic",
@@ -14228,6 +14412,14 @@
    "line": 100,
    "end": 111,
    "start": 94,
+   "kind": "theorem"
+  },
+  "TauCeti.eq_longestElement_iff": {
+   "file": "TauCeti/LinearAlgebra/RootSystem/LongestElement.lean",
+   "module": "TauCeti.LinearAlgebra.RootSystem.LongestElement",
+   "line": 227,
+   "end": 229,
+   "start": 226,
    "kind": "theorem"
   },
   "TauCeti.eq_longestElement_iff_ncard_inversions": {
@@ -15910,6 +16102,14 @@
    "start": 93,
    "kind": "theorem"
   },
+  "TauCeti.isLongest_permCoxeterSystem_revPerm": {
+   "file": "TauCeti/GroupTheory/Perm/LongestElement.lean",
+   "module": "TauCeti.GroupTheory.Perm.LongestElement",
+   "line": 53,
+   "end": 83,
+   "start": 50,
+   "kind": "theorem"
+  },
   "TauCeti.isMulTorsionFree_bianchiGamma_of_absNorm": {
    "file": "TauCeti/NumberTheory/Bianchi/Torsion.lean",
    "module": "TauCeti.NumberTheory.Bianchi.Torsion",
@@ -16814,6 +17014,14 @@
    "start": 316,
    "kind": "theorem"
   },
+  "TauCeti.permCoxeterSystem_length_revPerm": {
+   "file": "TauCeti/GroupTheory/Perm/LongestElement.lean",
+   "module": "TauCeti.GroupTheory.Perm.LongestElement",
+   "line": 41,
+   "end": 48,
+   "start": 39,
+   "kind": "theorem"
+  },
   "TauCeti.permCoxeterSystem_simple": {
    "file": "TauCeti/GroupTheory/Perm/Coxeter.lean",
    "module": "TauCeti.GroupTheory.Perm.Coxeter",
@@ -16916,6 +17124,14 @@
    "line": 205,
    "end": 207,
    "start": 202,
+   "kind": "theorem"
+  },
+  "TauCeti.posRoots_flip": {
+   "file": "TauCeti/LinearAlgebra/RootSystem/Positive.lean",
+   "module": "TauCeti.LinearAlgebra.RootSystem.Positive",
+   "line": 1047,
+   "end": 1049,
+   "start": 1045,
    "kind": "theorem"
   },
   "TauCeti.powerMean": {
@@ -17333,6 +17549,14 @@
    "end": 74,
    "start": 64,
    "kind": "theorem"
+  },
+  "TauCeti.soOddRootDatum": {
+   "file": "TauCeti/Algebra/AlgebraicGroup/Symplectic/DiagonalTorus/RootDatum.lean",
+   "module": "TauCeti.Algebra.AlgebraicGroup.Symplectic.DiagonalTorus.RootDatum",
+   "line": 752,
+   "end": 755,
+   "start": 750,
+   "kind": "def"
   },
   "TauCeti.soThreeEquiv": {
    "file": "TauCeti/Algebra/Lie/Orthogonal/CrossProduct.lean",

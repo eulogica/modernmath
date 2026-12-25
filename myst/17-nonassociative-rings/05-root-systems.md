@@ -436,27 +436,39 @@ $\langle\beta+r\alpha,\alpha^\vee\rangle\geq0$ and $\langle\beta+t\alpha,\alpha^
 
 % history
 
-This account follows Bourbaki's historical note (Historical Note to Chapters IV to VI, pp. 249–254
+This account follows Bourbaki's historical note (Historical Note to Chapters IV to VI, pp. 250–251
 of {cite}`BourbakiLie2002`). The roots appeared in the work of Killing and Cartan on complex
 semisimple Lie algebras. In this work they are linear forms on a Cartan subalgebra, and the name
 comes from the fact that their values are the roots of a characteristic equation. In the
 introduction to the first part of his memoir Killing considers this equation for an arbitrary
 element $X$ of a Lie algebra. If the roots $\omega_i$ different from $0$ are distinct, he chooses
-elements $X_i$ with $[X,X_i]=\omega_iX_i$ (pp. 254–255 of {cite}`Killing1888`). In modern terms,
-the properties that Killing and Cartan established say that the roots form a reduced root system.
-They also attached to each root an involutive permutation of the roots, but at first they did not
-consider the group that these permutations generate. Weyl had the idea of regarding the
-permutations as reflections, and the group is named after him. Root systems that are not reduced
-appeared first in Cartan's work on symmetric spaces.
+elements $X_i$ with $[X,X_i]=\omega_iX_i$ (pp. 254–255 of {cite}`Killing1888`). In the
+introduction to the second part he calls the equation characteristic. He supposes that no element
+except $0$ commutes with all others and that the roots different from $0$ are distinct. Then all
+roots are linear combinations with rational coefficients of $l$ of them. For any two of these $l$
+roots, $\omega_\iota$ and $\omega_\kappa$, there is an integer $a_{\iota\kappa}$ such that
+$\omega_\iota+a\omega_\kappa$ is a root for every integer $a$ between $0$ and $a_{\iota\kappa}$
+(pp. 2–3 of {cite}`Killing1888b`).
+
+In modern terms, the properties that Killing and Cartan established say that the roots form a
+reduced root system. They also attached to each root an involutive permutation of the roots, but
+at first they did not consider the group that these permutations generate. Weyl assigns to every
+root $\alpha$ the reflection in the hyperplane $\alpha=0$, and he shows that these reflections
+generate a finite group that maps the set of roots to itself (§ 4, pp. 367–368 of
+{cite}`Weyl1926`). The group is now named after him. Van der Waerden studies finite sets of
+vectors of a Euclidean space with conditions that are equivalent to those of a reduced root system
+in the span of the vectors, and he determines the angles between two of these vectors and the
+quotients of their lengths (pp. 448–449 of {cite}`VanDerWaerden1933`). According to Bourbaki's
+note, root systems that are not reduced appeared first in Cartan's work on symmetric spaces.
 
 The definition with a vector and a linear form, in which the vector space and its dual play
 separate roles, is that of Bourbaki (Chapter VI, § 1, no. 1 of {cite}`BourbakiLie2002`). Serre
 compares it with the older definition by a scalar product (Chapter V, Section 5 of
-{cite}`Serre1987Lie`). Humphreys also calls root systems those finite sets of vectors in a
-Euclidean space that satisfy the conditions of a reduced root system except integrality, and he
-calls the root systems of this page crystallographic (Sections 1.2 and 2.9 of
-{cite}`Humphreys1990`). In the seminar SGA 3 Demazure defines root data over $\mathbb{Z}$ by
-conditions in which roots and coroots have equal parts (Definition 1.1.1 of
+{cite}`Serre1987Lie`). Humphreys also calls root systems those finite sets of non-zero vectors in
+a Euclidean space that satisfy the conditions of a reduced root system except integrality and the
+condition that they span the space. He calls them crystallographic if they satisfy integrality
+(Sections 1.2 and 2.9 of {cite}`Humphreys1990`). In the seminar SGA 3 Demazure defines root data
+over $\mathbb{Z}$ by conditions in which roots and coroots have equal parts (Definition 1.1.1 of
 {cite}`Demazure1970Root`). Milne defines them by the roots and compares the two definitions
 (Definitions C.28 and C.37 of {cite}`Milne2017`). The books treat reflections of vector spaces and
 of free modules over $\mathbb{Z}$. The root pairings of {prf:ref}`def-root-pairing` over any
@@ -473,5 +485,6 @@ a Lie algebra with a nondegenerate Killing form is in `Mathlib/Algebra/Lie/Weigh
 
 {prf:ref}`prop-root-system-weyl-group` and part (2) of {prf:ref}`thm-two-roots` were not found in Mathlib, but they are in Tau Ceti, by the Tau Ceti
 contributors. In `TauCeti/LinearAlgebra` they are in the folder `RootSystem` and in the file `Reflection.lean`. Root data of the types $A_n$, $B_n$,
-$C_n$, and $D_n$ were not found in Mathlib either. They are in the folder `SimplyConnectedRootDatum` of Tau Ceti. The angles in part (3) of {prf:ref}`thm-two-roots`
+$C_n$, and $D_n$ were not found in Mathlib either. They are in the folder `SimplyConnectedRootDatum` of Tau Ceti. Part (3) of {prf:ref}`prop-root-pairings-root-systems` is in
+the file `RootSystem/BaseChange/Rational.lean` there. The angles in part (3) of {prf:ref}`thm-two-roots`
 and the root systems $BC_n$ were found in neither of the two libraries.

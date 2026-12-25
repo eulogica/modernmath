@@ -10993,3 +10993,4 @@ E17N prop:weyl-geometric-representation
 E17O thm:finite-coxeter-groups
 E17P eq:coxeter-invariant-product
 E17Q ex:three-generator-coxeter-groups
+E17R rem:deletion-condition
