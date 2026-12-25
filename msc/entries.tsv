@@ -645,4 +645,5 @@ stem	primary	secondary	note
 58-global-analysis/02-smooth-maps-diffeomorphisms	58A05	58C25 57R50	differentiable maps on manifolds (58C25); diffeomorphisms in differential topology (57R50)
 58-global-analysis/03-tangent-bundle	58A05	58C20 58C15 57R22	differentiation on manifolds (58C20); the inverse function theorem (58C15); vector bundles in differential topology (57R22)
 58-global-analysis/04-smooth-partitions-of-unity	58A05	57R40 57R42 57R12	embeddings (57R40) and immersions (57R42) in differential topology; smooth approximations (57R12)
+58-global-analysis/05-vector-fields-integral-curves	58A05	57R25 37C10 34A12	vector fields (57R25); flows induced by ordinary differential equations (37C10); initial value problems, existence and uniqueness of solutions (34A12)
 60-probability/01-probability-spaces-and-independence	60A10	60A05 60F20	axioms and conditional probability (60A05); zero-one laws (60F20)
