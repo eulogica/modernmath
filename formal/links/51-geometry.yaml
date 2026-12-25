@@ -698,3 +698,429 @@ prop:hyperbolic-plane-in-three-space:
       The map, the equality of the distances, and the compatibility with the actions
       of SL(2, ℝ) and SL(2, ℂ).
     checked: 2026-12-25
+
+def:hyperbolic-ideal-points:
+  - decl: [TauCeti.UpperHalfPlane.idealBoundary, TauCeti.UpperHalfPlane.extGeodesicSegment, TauCeti.UpperHalfPlane.leftHalfPlane]
+    source: tauceti
+    match: definition
+    note: >-
+      A point of ℍ ∪ ∂ℍ is an element of the disjoint sum ℍ ⊕ OnePoint ℝ, without a
+      topology. idealBoundary is the set of the points at infinity in the closure of
+      a set, extGeodesicSegment p q is the set [p, q] of the page, a subset of ℍ,
+      and leftHalfPlane g is the open half-plane on the left of the image under g of
+      the imaginary half-line, directed upwards. A horodisc at a point ξ is written
+      {z | A < (g • z).im} with an element g that takes ξ to ∞.
+    checked: 2026-12-25
+
+prop:hyperbolic-ideal-points:
+  - decl: [TauCeti.UpperHalfPlane.idealBoundary_range_geodesicLine, TauCeti.UpperHalfPlane.idealBoundary_smul, TauCeti.UpperHalfPlane.range_geodesicLine_eq_extGeodesicSegment]
+    source: tauceti
+    match: partial
+    note: >-
+      The end points of a line, their images under an element of PSL(2, ℝ), and the
+      fact that the line is determined by them. The extension of the isometries to a
+      homeomorphism is not part of these theorems.
+    checked: 2026-12-25
+
+thm:klein-model:
+  - decl: [UpperHalfPlane.parabolaMap, UpperHalfPlane.parabolaHomeomorph, UpperHalfPlane.range_parabolaMap, UpperHalfPlane.convex_parabolaMap_image_iInter_closure_leftHalfPlane]
+    source: tauceti
+    match: partial
+    note: >-
+      Lean uses the map z ↦ (Re z, |z|²), a homeomorphism from ℍ onto the open
+      region above a parabola, which also takes lines to straight segments. A
+      projective map takes this region to the disc of the page: κ(z) is obtained
+      from (x, s) = (Re z, |z|²) as (2x, s - 1)/(s + 1). The points at infinity are
+      not included.
+    checked: 2026-12-25
+
+def:hyperbolic-convex-polygon:
+  - decl: [TauCeti.UpperHalfPlane.ConvexPolygon, TauCeti.UpperHalfPlane.ConvexPolygon.carrier, TauCeti.UpperHalfPlane.ConvexPolygon.side, TauCeti.UpperHalfPlane.ConvexPolygon.interiorAngle]
+    source: tauceti
+    match: definition
+    note: >-
+      The vertices are a function on Fin n with values in ℍ ⊕ OnePoint ℝ, with the
+      conditions of the page: 3 ≤ n, consecutive vertices are different, and every
+      other vertex lies strictly on the left of each directed edge. The set P is
+      carrier, the sides are side i, and interiorAngle is 0 at an ideal vertex.
+    checked: 2026-12-25
+
+thm:convex-polygon-sides:
+  - decl: [TauCeti.UpperHalfPlane.ConvexPolygon.vertex_injective, TauCeti.UpperHalfPlane.ConvexPolygon.isClosed_carrier, TauCeti.UpperHalfPlane.ConvexPolygon.geodesicSegment_subset_carrier, TauCeti.UpperHalfPlane.ConvexPolygon.interior_carrier, TauCeti.UpperHalfPlane.ConvexPolygon.nonempty_interior_carrier, TauCeti.UpperHalfPlane.ConvexPolygon.closure_interior_carrier, TauCeti.UpperHalfPlane.ConvexPolygon.carrier_inter_range_sideGeodesic, TauCeti.UpperHalfPlane.ConvexPolygon.frontier_carrier, TauCeti.UpperHalfPlane.ConvexPolygon.eq_of_mem_side_of_mem_side, TauCeti.UpperHalfPlane.ConvexPolygon.eq_or_eq_add_one_of_vertex_eq_inl_of_mem_side, TauCeti.UpperHalfPlane.ConvexPolygon.carrier_subset_closure_leftHalfPlane_of_forall, TauCeti.UpperHalfPlane.ConvexPolygon.isCompact_carrier_diff_iUnion]
+    source: tauceti
+    match: same
+    note: >-
+      The first six theorems are item (1), the next two are item (2), and the two
+      after them say that a common point of two different sides is a vertex at which
+      both end, item (3). The first statement of item (4) is
+      carrier_subset_closure_leftHalfPlane_of_forall. The second one, on the closure
+      in ℍ ∪ ∂ℍ, is expressed by the last theorem: P becomes compact when
+      arbitrarily small horodiscs at the ideal vertices are removed.
+    checked: 2026-12-25
+
+prop:convex-polygon-truncation:
+  - decl: [TauCeti.UpperHalfPlane.ConvexPolygon.isCompact_carrier_diff_iUnion, TauCeti.UpperHalfPlane.CompactConvexPolygon.isCompact_carrier, TauCeti.UpperHalfPlane.ConvexPolygon.exists_eq_toConvexPolygon]
+    source: tauceti
+    match: same
+    note: >-
+      The first theorem is the first statement. The horodiscs are given by elements
+      g i of PSL(2, ℝ) that take the ideal vertices to ∞ and by heights A i. A
+      polygon whose vertices all belong to ℍ is a CompactConvexPolygon by the third
+      theorem, and it is compact by the second one. That a polygon with an ideal
+      vertex is not compact is clear, since the side that ends there is not bounded.
+    checked: 2026-12-25
+
+thm:convex-polygon-disc:
+  - decl: [TauCeti.UpperHalfPlane.ConvexPolygon.exists_equiv_closedBall, TauCeti.UpperHalfPlane.CompactConvexPolygon.exists_homeomorph_closedBall]
+    source: tauceti
+    match: same
+    note: >-
+      In the first theorem the ideal vertices are adjoined to P as a disjoint sum,
+      and the bijection onto the closed disc is an open embedding of P and takes the
+      points of small horodiscs at an ideal vertex to a neighbourhood of its image.
+      This describes the topology of the set P ∪ {ideal vertices} of the page. The
+      second theorem is the case without ideal vertices.
+    checked: 2026-12-25
+
+thm:gauss-bonnet-polygons:
+  - decl: [TauCeti.UpperHalfPlane.ConvexPolygon.volume_carrier, TauCeti.UpperHalfPlane.ConvexPolygon.toReal_volume_carrier]
+    source: tauceti
+    match: same
+    note: >-
+      The area is the measure volume of ℍ, with values in [0, ∞]. The sum runs over
+      the n interior angles, which are 0 at the ideal vertices.
+    checked: 2026-12-25
+
+cor:ideal-polygons:
+  - decl: [TauCeti.UpperHalfPlane.ConvexPolygon.sum_interiorAngle_lt, TauCeti.UpperHalfPlane.ConvexPolygon.volume_carrier, TauCeti.UpperHalfPlane.ConvexPolygon.volume_carrier_of_forall_eq_inr, TauCeti.UpperHalfPlane.ConvexPolygon.interiorAngle_eq_zero_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The first theorem is the inequality for the angles, and the third one is the
+      area of a polygon whose vertices are all ideal. Since an angle is 0 only at an
+      ideal vertex, the second and the fourth theorem give the converse and the
+      bound for the area.
+    checked: 2026-12-25
+
+thm:triangles-ideal-vertices:
+  - decl: TauCeti.UpperHalfPlane.ConvexPolygon.exists_interiorAngle_eq_iff
+    source: tauceti
+    match: same
+    note: >-
+      For three real numbers α, β, γ. The condition that they are not negative is
+      part of the equivalence in Lean.
+    checked: 2026-12-25
+
+thm:half-plane-intersections:
+  - decl: [TauCeti.UpperHalfPlane.exists_convexPolygon_carrier_eq_iInter_closure_leftHalfPlane, TauCeti.UpperHalfPlane.exists_compactConvexPolygon_carrier_eq_iInter_closure_leftHalfPlane, TauCeti.UpperHalfPlane.ConvexPolygon.isCompact_carrier_diff_iUnion]
+    source: tauceti
+    match: same
+    note: >-
+      The first theorem is one implication in item (1) and the first two statements
+      of item (2). The second one is the case of a bounded intersection. The third
+      one gives the other implication in item (1).
+    checked: 2026-12-25
+
+def:fuchsian-group:
+  - decl: Subgroup.IsCofinite
+    source: tauceti
+    match: definition
+    note: >-
+      A Fuchsian group is a subgroup Γ of PSL(2, ℝ) with the instance
+      DiscreteTopology Γ; there is no separate name. IsCofinite says that Γ is
+      discrete and that its coarea is finite.
+    checked: 2026-12-25
+
+prop:fuchsian-groups-action:
+  - decl: Subgroup.instIsCyclicStabilizer
+    source: tauceti
+    match: partial
+    note: >-
+      The stabilisers are cyclic. That a discrete subgroup acts properly
+      discontinuously is an instance without a name in the file ProperAction.lean of
+      the folder TauCeti/Analysis/Complex/Fuchsian.
+    checked: 2026-12-25
+
+prop:fuchsian-trivial-stabiliser:
+  - decl: [Subgroup.instCountableOfDiscreteTopology, Subgroup.countable_compl_freeLocus, Subgroup.freeLocus_nonempty]
+    source: tauceti
+    match: same
+    note: >-
+      freeLocus is the set of the points with a trivial stabiliser. The second
+      theorem says that its complement is countable. So every nonempty open set,
+      which is not countable, contains points of it.
+    checked: 2026-12-25
+
+def:dirichlet-domain:
+  - decl: TauCeti.dirichletDomain
+    source: tauceti
+    match: definition
+    note: >-
+      For a group that acts on any set with a distance. The page takes a Fuchsian
+      group and the hyperbolic plane.
+    checked: 2026-12-25
+
+thm:dirichlet-domain-half-planes:
+  - decl: [TauCeti.UpperHalfPlane.dirichletDomain_eq_iInter_closure_leftHalfPlane, TauCeti.isClosed_dirichletDomain, TauCeti.UpperHalfPlane.geodesicSegment_subset_dirichletDomain, TauCeti.self_mem_dirichletDomain, TauCeti.finite_dirichletCompetitors, TauCeti.exists_finset_dirichletDomain_inter_eq, TauCeti.smul_dirichletDomain]
+    source: tauceti
+    match: general
+    note: >-
+      For any group that acts on ℍ by isometries, and for the last four theorems on
+      any metric space, with an action that is properly discontinuous where it is
+      needed. The first three theorems and the description of the interior in the
+      next statement of the page are item (1), the two before the last are item (2),
+      and the last one is item (3).
+    checked: 2026-12-25
+
+def:hyperbolic-fundamental-domain:
+  - decl: MeasureTheory.IsFundamentalDomain
+    match: definition
+    note: >-
+      Defined for a measurable set in a space with a measure: the images cover
+      almost every point, and the images under different elements have an
+      intersection of measure 0. The fundamental domains of the page have these
+      properties, and they are also closed and cover every point.
+    checked: 2026-12-25
+
+thm:dirichlet-fundamental-domain:
+  - decl: [TauCeti.iUnion_smul_dirichletDomain, TauCeti.locallyFinite_smul_dirichletDomain, TauCeti.UpperHalfPlane.mem_interior_dirichletDomain_iff, TauCeti.UpperHalfPlane.frontier_dirichletDomain_eq_iUnion_dirichletFace, TauCeti.UpperHalfPlane.disjoint_smul_interior_dirichletDomain, Subgroup.isFundamentalDomain_dirichletDomain, Subgroup.exists_isFundamentalDomain_dirichletDomain]
+    source: tauceti
+    match: same
+    note: >-
+      The first two theorems are item (1). The third and the fourth one describe the
+      interior and the boundary, which is a countable union of subsets of lines,
+      item (2). The fifth one is item (3). The last two theorems are the final
+      statements, with the measurable fundamental domains of Mathlib.
+    checked: 2026-12-25
+
+prop:coarea:
+  - decl: [MeasureTheory.IsFundamentalDomain.measure_eq, MeasureTheory.covolume]
+    match: partial
+    note: >-
+      The first theorem is item (1), for any countable group and any invariant
+      measure. covolume is the measure of a fundamental domain.
+    checked: 2026-12-25
+  - decl: [Subgroup.isCofinite_iff_covolume_ne_top, Subgroup.isCofinite_iff_isCofinite_and_finiteIndex]
+    source: tauceti
+    match: partial
+    note: >-
+      For a subgroup Δ of Γ: Δ has finite coarea if and only if Γ has finite coarea
+      and the index is finite. This is a consequence of item (3).
+    checked: 2026-12-25
+
+def:dirichlet-faces:
+  - decl: TauCeti.dirichletFace
+    source: tauceti
+    match: definition
+    note: >-
+      The face of g is defined in Lean as the part of D(p) whose points have equal
+      distances from p and gp. Sides are the faces with more than one point, written
+      (dirichletFace p g).Nontrivial, and there is no separate name for the
+      vertices.
+    checked: 2026-12-25
+
+prop:dirichlet-faces:
+  - decl: [TauCeti.dirichletFace_eq_inter_smul, TauCeti.UpperHalfPlane.dirichletFace_eq_inter_range_geodesicLine, TauCeti.inv_smul_dirichletFace, TauCeti.UpperHalfPlane.frontier_dirichletDomain_eq_iUnion_dirichletFace, TauCeti.finite_setOf_dirichletFace_inter_nonempty, TauCeti.UpperHalfPlane.smul_eq_of_nontrivial_dirichletFace_inter, TauCeti.UpperHalfPlane.ConvexPolygon.exists_side_eq_dirichletFace, TauCeti.UpperHalfPlane.ConvexPolygon.exists_side_eq_dirichletFace_of_nontrivial]
+    source: tauceti
+    match: partial
+    note: >-
+      The first three theorems are item (1), the two after them are item (2), then
+      comes item (3), and the last two are the statement on the sides in item (5).
+      Item (4) has no counterpart in this form.
+    checked: 2026-12-25
+
+thm:dirichlet-generators:
+  - decl: Subgroup.IsCofinite.exists_sidePairing_closure_range_map_eq
+    source: tauceti
+    match: partial
+    note: >-
+      For a group of finite coarea: the Dirichlet polygon has a side pairing in Γ
+      whose isometries generate Γ. The page does not assume that the coarea is
+      finite.
+    checked: 2026-12-25
+
+prop:dirichlet-angle-sums:
+  - decl: TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.natCard_stabilizer_mul_cycleAngleSum
+    source: tauceti
+    match: partial
+    note: >-
+      For a convex polygon with a side pairing in Γ whose images have disjoint
+      interiors: the order of the stabiliser of a vertex times the sum of the angles
+      over its cycle is 2π. This is the case of the page in which the point is a
+      vertex and the centre has a trivial stabiliser.
+    checked: 2026-12-25
+
+thm:dirichlet-compact:
+  - decl: TauCeti.UpperHalfPlane.exists_compactConvexPolygon_carrier_eq_dirichletDomain_of_compactSpace
+    source: tauceti
+    match: partial
+    note: >-
+      If the quotient is compact, the Dirichlet domain is a convex polygon with
+      vertices in ℍ, for any group that acts properly discontinuously by isometries.
+      The other implication of the page is the remark that the quotient is the image
+      of the domain.
+    checked: 2026-12-25
+
+thm:siegel-polygon:
+  - decl: Subgroup.isCofinite_iff_exists_convexPolygon_carrier_eq_dirichletDomain
+    source: tauceti
+    match: same
+    note: >-
+      For a discrete subgroup Γ of PSL(2, ℝ) and any centre p.
+    checked: 2026-12-25
+
+thm:dirichlet-ideal-vertices:
+  - decl: [Subgroup.IsCofinite.exists_convexPolygon_carrier_eq_dirichletDomain, TauCeti.UpperHalfPlane.ConvexPolygon.isParabolic_of_smul_eq_self_of_locallyFinite]
+    source: tauceti
+    match: partial
+    note: >-
+      The first theorem says that each ideal vertex of the Dirichlet polygon is a
+      cusp of Γ, that is, a fixed point of a parabolic element. The second one says
+      that all elements ≠ 1 that fix an ideal vertex are parabolic, for a polygon
+      with locally finite images. That they form a cyclic group is not part of these
+      theorems.
+    checked: 2026-12-25
+
+cor:cocompact-no-parabolic:
+  - decl: Subgroup.compactSpace_quotient_iff_isCofinite_and_isEmpty_cuspOrbit
+    source: tauceti
+    match: same
+    note: >-
+      A cusp is a fixed point of a parabolic element. So the condition that there
+      are no orbits of cusps means that Γ contains no parabolic elements.
+    checked: 2026-12-25
+
+ex:modular-group-domain:
+  - decl: [TauCeti.ModularGroup.isFundamentalDomain_fdo_psl2zToPSL2RRange, TauCeti.ModularGroup.covolume_psl2zToPSL2RRange]
+    source: tauceti
+    match: partial
+    note: >-
+      The open set |Re z| < 1/2, |z| > 1 is a measurable fundamental domain of the
+      modular group, and the coarea is π/3. That its closure is a Dirichlet domain
+      is not part of these theorems.
+    checked: 2026-12-25
+  - decl: [ModularGroup.fd, ModularGroup.exists_smul_mem_fd, ModularGroup.eq_smul_self_of_mem_fdo_mem_fdo]
+    match: partial
+    note: >-
+      The set of the example, the fact that its images under SL(2, ℤ) cover ℍ, and
+      the fact that two of its interior points in the same orbit are equal.
+    checked: 2026-12-25
+
+def:side-pairing:
+  - decl: TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing
+    source: tauceti
+    match: definition
+    note: >-
+      The involution σ is the field pair, and the isometries g_i are the values of
+      the field map, elements of PSL(2, ℝ). The three conditions are those of the
+      page.
+    checked: 2026-12-25
+
+def:vertex-cycles:
+  - decl: [TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.next, TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.cycleLength, TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.cycleMap, TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.cycleAngleSum]
+    source: tauceti
+    match: definition
+    note: >-
+      next is the permutation τ. The other three declarations are the length of a
+      cycle, the transformation c_j, and the sum θ_j of the angles.
+    checked: 2026-12-25
+
+prop:cycle-transformations:
+  - decl: [TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.cycleMap_smul_vertex, TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.cycleMap_ne_one_of_vertex_eq_inr]
+    source: tauceti
+    match: partial
+    note: >-
+      The transformation of a cycle fixes the vertex, and at an ideal vertex it is
+      not 1. The other statements of the page are used in Lean in the proofs on
+      tilings.
+    checked: 2026-12-25
+
+thm:dirichlet-side-pairing:
+  - decl: [TauCeti.UpperHalfPlane.ConvexPolygon.existsUnique_sidePairing_of_carrier_eq_dirichletDomain, Subgroup.IsCofinite.exists_sidePairing_of_mem_freeLocus, Subgroup.IsCofinite.exists_sidePairing_closure_range_map_eq]
+    source: tauceti
+    match: same
+    note: >-
+      The first theorem is existence and uniqueness for a Dirichlet domain that is a
+      convex polygon. The second one adds that the domain is a polygon if the coarea
+      is finite, and the third one that the isometries generate Γ. freeLocus is the
+      set of the points with a trivial stabiliser.
+    checked: 2026-12-25
+
+prop:fundamental-polygon-cycles:
+  - decl: [TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.cycleAngleSum_eq_two_pi_div, TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.orderOf_cycleMap_mul_cycleAngleSum, TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.map_stabilizer_eq_zpowers_cycleMap, TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.isParabolic_cycleMap_of_locallyFinite]
+    source: tauceti
+    match: partial
+    note: >-
+      The first three theorems are item (1), with m_j the order of c_j. The local
+      finiteness is not needed for them. The last one says that c_j is parabolic at
+      an ideal vertex. That c_j generates the stabiliser of an ideal vertex is not
+      part of these theorems.
+    checked: 2026-12-25
+
+prop:fundamental-polygon-stabilisers:
+  - decl: [TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.exists_vertex_or_self_paired_side_of_stabilizer_ne_bot, TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.ellipticOrbitEquiv, TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.existsUnique_mem_side_map_smul_eq_self_of_pair_eq_self]
+    source: tauceti
+    match: same
+    note: >-
+      The second declaration is a bijection from the disjoint union of the set of
+      the cycles in ℍ with c_j ≠ 1 and the set of the sides that are paired with
+      themselves onto the set of the orbits with nontrivial stabilisers.
+    checked: 2026-12-25
+
+thm:poincare-polygon:
+  - decl: [TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.disjoint_smul_interior_carrier_and_locallyFinite_iff, TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.isFundamentalDomain_carrier_of_isParabolic, TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.isCofinite_of_isParabolic, TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.relatorQuotientTo_bijective_of_isParabolic, TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.normalClosure_relatorsAt_cycleRepresentatives]
+    source: tauceti
+    match: same
+    note: >-
+      The condition on the angles is written as: the order of c_j times θ_j is 2π.
+      Since c_j is the rotation by θ_j, this means that θ_j = 2π/m for a positive
+      integer m, and m is the order of c_j. The first theorem is the equivalence of
+      (i) and (ii), where (i) is expressed by the images of P: their interiors are
+      disjoint and they are locally finite. The next two theorems say that they
+      cover the plane and that the group is discrete. The fourth one is the
+      presentation, and the last one says that one vertex from each cycle is enough.
+    checked: 2026-12-25
+
+thm:finite-coarea-presentation:
+  - decl: Subgroup.IsCofinite.exists_sidePairing_relatorQuotientTo_bijective
+    source: tauceti
+    match: same
+    note: >-
+      For every point p with a trivial stabiliser. relatorQuotientTo is the
+      homomorphism from the group with the generators x_i and the relators of the
+      page to Γ.
+    checked: 2026-12-25
+
+prop:coarea-formula:
+  - decl: [TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.covolume_eq, TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.covolume_eq_two_pi_mul]
+    source: tauceti
+    match: same
+    note: >-
+      The two expressions for the coarea. The sum runs over the orbits with
+      nontrivial stabilisers. The hypotheses are that the isometries of the side
+      pairing belong to Γ, that the images of P are locally finite, and that their
+      interiors are disjoint.
+    checked: 2026-12-25
+
+thm:triangle-groups:
+  - decl: [TauCeti.UpperHalfPlane.ConvexPolygon.triangleGroup, TauCeti.UpperHalfPlane.ConvexPolygon.isCofinite_triangleGroup, TauCeti.UpperHalfPlane.ConvexPolygon.covolume_triangleGroup, TauCeti.UpperHalfPlane.ConvexPolygon.triangleGroupEquiv, TauCeti.TriangleOrder.IsHyperbolic, TauCeti.TriangleOrder.isHyperbolic_iff_exists_interiorAngle_eq]
+    source: tauceti
+    match: same
+    note: >-
+      The numbers p, q, r are elements of TriangleOrder, which are integers of at
+      least 2 or a cusp. IsHyperbolic is the inequality for their reciprocals, and
+      the last theorem gives the triangle. The fourth declaration is the
+      presentation. Lean uses the relator z y x, because its transformations at the
+      vertices are the inverses of those of the page.
+    checked: 2026-12-25
+
+ex:modular-group-presentation:
+  - decl: [TauCeti.ModularGroup.triangleGroup_triangle, TauCeti.ModularGroup.modularEquiv, TauCeti.ModularGroup.psl2zEquivCoprod]
+    source: tauceti
+    match: partial
+    note: >-
+      The modular group is a triangle group with the numbers 3, 2, ∞, which gives
+      the presentation. The third declaration is an isomorphism with the free
+      product of the cyclic groups of the orders 2 and 3, generated by S and ST,
+      which says the same as the presentation with the generators S and U = ST.
+    checked: 2026-12-25

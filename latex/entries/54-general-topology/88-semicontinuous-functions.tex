@@ -159,6 +159,7 @@ the set of the points at which $f$ has the value $a$.
 
 \begin{theorem}[Countable subfamilies with the same supremum]\label{thm:semicontinuous-countable-subfamily}
 \uses{def:semicontinuous, def:lindelof, def:order-topology, def:countability-axioms, def:cardinality}
+\origin{\cite[Chapter~IX, Appendix~1, Proposition~3, pp.~TG~IX.76--77]{Bourbaki1974} (for functions with values in $[-\infty,\infty]$)}
 Let $X$ be a hereditarily Lindelöf space, for example a second countable space, let $E$ be a second countable linearly ordered space, and let $(f_i)_{i\in I}$ be a family of lower
 semicontinuous maps $X\to E$ such that $\sup_{i\in I}f_i(x)$ exists in $E$ for every $x\in X$. There is a countable set $J\subseteq I$ with
 \[
@@ -230,10 +231,14 @@ $(0,1]$ for $a=0$. So $f$ is lower semicontinuous. It is not bounded above. So i
 Baire introduced semicontinuous functions in a paper of 1899, for real functions of $n$ real variables. He defined upper and lower semicontinuity at a point, and showed that the function
 whose value at a point $x$ is the infimum over the neighbourhoods $V$ of $x$ of the supremum of a given function on $V$ is upper semicontinuous \cite[\S\S5--7, pp.~6--7]{Baire1899}. He also stated that a sum of upper
 semicontinuous functions is upper semicontinuous, that such a function attains its greatest value on a domain, and that the sets on which it is at least a given number are closed \cite[\S8, p.~8]{Baire1899}. The
-historical note of Bourbaki's book says that he was the first to study these functions \cite[Historical Note to Chapter~IV, p.~416]{Bourbaki1989}. Fort proved in 1955 that a semicontinuous real-valued function on a topological
-space is continuous at all points of the intersection of some sequence of dense open sets. Baire had proved this for functions on the real line \cite[Problem~1.7.14(b)]{Engelking1989}.
+historical note of Bourbaki's book says that he was the first to study these functions \cite[Historical Note to Chapter~IV, p.~416]{Bourbaki1989}. Engelking credits Fort, in a paper of 1955, with the theorem that a semicontinuous
+real-valued function on a topological space is continuous at all points of the intersection of some sequence of dense open sets. Baire had proved this for functions on the real line \cite[Problem~1.7.14(b)]{Engelking1989}.
+Fort calls the theorem well known and derives it from a more general one. The paper deduces from it that the pointwise limit of a sequence of continuous maps from a topological space to a metric space is also continuous at all points of such
+an intersection \cite[\S3, Theorems~1 and~2, p.~278]{Fort1955}.
 
-The page follows Bourbaki \cite[Chapter~IV, \S6]{Bourbaki1989}, who considers functions with values in $[-\infty,\infty]$ and extends the results to linearly ordered sets in an exercise. Engelking attributes
+The page follows Bourbaki \cite[Chapter~IV, \S6]{Bourbaki1989}, who considers functions with values in $[-\infty,\infty]$ and extends the results to linearly ordered sets in an exercise. For such functions
+Theorem~\ref{thm:semicontinuous-countable-subfamily} is in an appendix of the French edition, which also shows that its conclusion holds only for hereditarily Lindelöf spaces
+\cite[Chapter~IX, Appendix~1, Proposition~3, pp.~TG~IX.76--77]{Bourbaki1974}. Engelking attributes
 Theorem~\ref{thm:semicontinuous-continuous-suprema}(1) to Bourbaki. For metrizable spaces $X$ part~(2) is a proposition of Bourbaki \cite[Chapter~IX, \S2, no.~7, Proposition~11]{Bourbaki1989b}. A
 related theorem of Tong and Katětov characterises the normal spaces among the $T_1$ spaces: they are those in which there is a continuous function between $f$ and $g$ whenever $f\le g$, $f$ is upper
 semicontinuous, and $g$ is lower semicontinuous. It was proved for metric spaces by Hahn and for paracompact spaces by Dieudonné before \cite[Problem~1.7.15(b)]{Engelking1989}.

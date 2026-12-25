@@ -6,7 +6,7 @@ A complete metric and an incomplete metric can have the same topology. The prope
 
 \begin{definition}[Completely pseudometrizable space]\label{def:completely-pseudometrizable}
 \uses{def:metrizable-space, def:cauchy-sequence, def:polish-space, def:metric-space}
-\source{\cite[Section~4.3, p.~268]{Engelking1989}}
+\origin{\cite[Section~4.3, p.~268]{Engelking1989}}
 A topological space $X$ is \emph{completely pseudometrizable} if there is a compatible pseudometric on $X$ for which $X$ is complete. It is completely metrizable (Definition~\ref{def:polish-space}) if there is such a metric.
 \end{definition}
 
@@ -29,7 +29,7 @@ second property holds if and only if $X$ is complete for $d$.
 
 \begin{proposition}[Permanence of complete metrizability]\label{prop:completely-metrizable-permanence}
 \uses{def:completely-pseudometrizable, def:open-closed-embedding, def:product-topology, def:sum-topology}
-\source{\cite[Theorem~4.3.11]{Engelking1989}; \cite[Theorem~4.3.12]{Engelking1989};
+\origin{\cite[Theorem~4.3.11]{Engelking1989}; \cite[Theorem~4.3.12]{Engelking1989};
   \cite[Section~4.3, p.~270]{Engelking1989}}
 \begin{enumerate}
 \item If there is a closed embedding of $X$ into a completely metrizable space, then $X$ is completely metrizable. In particular closed subspaces of completely metrizable spaces are completely metrizable.
@@ -71,7 +71,7 @@ $(x_n)$ converges to $x$ for $d'$.
 
 \begin{lemma}[$G_\delta$ sets as closed subspaces]\label{lem:gdelta-closed-embedding}
 \uses{def:distance-to-set, def:open-closed-embedding, def:product-topology, def:metric-space, def:subspace}
-\source{\cite[Lemma~4.3.22]{Engelking1989}}
+\origin{\cite[Lemma~4.3.22]{Engelking1989}}
 Let $X$ be a metric space, $(U_i)_{i\in I}$ a family of open subsets of $X$, and $G=\bigcap_{i\in I}U_i$. For $x\in G$ let $h_i(x)=1/d(x,X\setminus U_i)$ if $U_i\ne X$, and $h_i(x)=0$ if $U_i=X$. The map
 \[
 G\to X\times[0,\infty)^I,\qquad x\mapsto\bigl(x,(h_i(x))_{i\in I}\bigr)

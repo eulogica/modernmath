@@ -1160,3 +1160,51 @@ thm:lagrange-four-squares:
     note: >-
       The squares are squares of natural numbers.
     checked: 2026-12-25
+
+def:bianchi-group:
+  - decl: [TauCeti.bianchi, TauCeti.bianchiMap, TauCeti.mem_bianchi_iff, TauCeti.ker_bianchiMap]
+    source: tauceti
+    match: definition
+    note: >-
+      The definition is for every number field F with an embedding into ℂ.
+      bianchiMap is the homomorphism from SL(2, 𝓞 F) to PSL(2, ℂ), and bianchi is
+      its image. The last theorem says that the kernel is the centre of SL(2, 𝓞 F).
+    checked: 2026-12-25
+
+thm:bianchi-discrete:
+  - decl: [TauCeti.discreteTopology_bianchi_of_isTotallyComplex, TauCeti.discreteTopology_bianchi]
+    source: tauceti
+    match: same
+    note: >-
+      The first theorem is the statement of the page. The second one is for all
+      number fields with a single infinite place.
+    checked: 2026-12-25
+
+def:bianchi-congruence-subgroup:
+  - decl: [TauCeti.bianchiGamma, TauCeti.mem_bianchiGamma_iff_exists_forall_sub_mem, TauCeti.bianchiMap_mem_bianchiGamma_iff, TauCeti.bianchiGamma_normal_subgroupOf_bianchi, TauCeti.bianchiGamma_mono, TauCeti.bianchiGamma_bot, TauCeti.bianchiGamma_top]
+    source: tauceti
+    match: definition
+    note: >-
+      The definition is for every number field with an embedding into ℂ. The
+      theorems are the remarks after the definition: the congruences, the normality,
+      the monotonicity, and the cases I = 0 and I = 𝓞.
+    checked: 2026-12-25
+
+thm:bianchi-congruence-torsion:
+  - decl: [TauCeti.isMulTorsionFree_bianchiGamma_of_absNorm, TauCeti.isMulTorsionFree_bianchiGamma_of_finrank_le_two]
+    source: tauceti
+    match: general
+    note: >-
+      The first theorem is for every number field K, with the lower bound 2^[K : ℚ]
+      for the norm, which is 4 on the page. It includes the zero ideal, whose norm
+      is 0 by convention. The second theorem is the last sentence of the statement.
+    checked: 2026-12-25
+
+cor:bianchi-congruence-kleinian:
+  - decl: TauCeti.isTorsionFreeKleinian_bianchiGamma
+    source: tauceti
+    match: same
+    note: >-
+      IsTorsionFreeKleinian says that the group acts properly discontinuously and
+      freely.
+    checked: 2026-12-25

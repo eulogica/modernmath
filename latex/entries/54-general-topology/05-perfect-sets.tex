@@ -47,7 +47,7 @@ $\operatorname{diam}(\emptyset)=0$ (Definition~\ref{def:bounded-set}).
 \subsection{Accumulation points and perfect sets}\label{sec:accumulation-points}
 
 \begin{definition}[Accumulation point, isolated point]\label{def:accumulation-point}
-\source{\cite[Exercise~4.20]{Kechris1995}; \cite[Section~6.A]{Kechris1995}}
+\origin{\cite[Exercise~4.20]{Kechris1995}; \cite[Section~6.A]{Kechris1995}}
 Let $X$ be a topological space, $C\subseteq X$, and $x\in X$. The point $x$ is an
 \emph{accumulation point} of $C$ if every neighbourhood of $x$ contains a point of
 $C$ different from $x$. The point $x$ is \emph{isolated} in $X$ if $\{x\}$ is open. A point of $X$ that is not isolated is a
@@ -68,7 +68,7 @@ preperfect.
 
 \begin{definition}[Perfect set, perfect space]\label{def:perfect-set}
 \uses{def:preperfect}
-\source{\cite[Section~6.A]{Kechris1995}}
+\origin{\cite[Section~6.A]{Kechris1995}}
 A subset $C$ of a topological space $X$ is \emph{perfect} if it is closed and
 preperfect, that is, closed and without isolated points in the relative topology. The space $X$ is \emph{perfect} if $X$ is a
 perfect subset of itself, that is, if no point of $X$ is isolated. The empty set
@@ -192,7 +192,7 @@ $\operatorname{diam}(C_i)=\operatorname{diam}(B(x_i,\varepsilon/2)\cap D_i)\leq
 \end{proof}
 
 \begin{definition}[Scheme]\label{def:scheme}
-\source{\cite[Definitions~6.1 and~7.5]{Kechris1995}}
+\origin{\cite[Definitions~6.1 and~7.5]{Kechris1995}}
 Let $\beta$ and $X$ be sets. A \emph{$\beta$-scheme} on $X$ is a family
 $(A_s)_{s\in\beta^{<\mathbb{N}}}$ of subsets of $X$; the sets $A_{s^\frown a}$, for
 $a\in\beta$, are the \emph{children} of $A_s$. The scheme is
@@ -214,7 +214,7 @@ $\mathbb{N}$-scheme a \emph{Lusin scheme}.
 
 \begin{definition}[Induced map of a scheme]\label{def:induced-map}
 \uses{def:scheme}
-\source{\cite[Section~7.C]{Kechris1995}}
+\origin{\cite[Section~7.C]{Kechris1995}}
 Let $(A_s)_{s\in\beta^{<\mathbb{N}}}$ be a $\beta$-scheme on a set $X$. Its
 \emph{domain} is the set
 \[
@@ -230,7 +230,7 @@ this case $f$ is the associated map.
 
 \begin{proposition}\label{prop:induced-map}
 \uses{def:scheme, def:induced-map}
-\source{for Lusin schemes \cite[Proposition~7.6(i)]{Kechris1995}}
+\origin{for Lusin schemes \cite[Proposition~7.6(i)]{Kechris1995}}
 Let $(A_s)_{s\in\beta^{<\mathbb{N}}}$ be a $\beta$-scheme on a set $X$, with domain
 $D$ and induced map $f\colon D\to X$.
 \begin{enumerate}
@@ -270,7 +270,7 @@ diameter is continuous and injective; the injectivity needs only that the scheme
 
 \begin{theorem}\label{thm:perfect-cantor}
 \uses{def:perfect-set, def:polish-space, ex:polish-spaces}
-\source{\cite[Theorem~6.2]{Kechris1995}}
+\origin{\cite[Theorem~6.2]{Kechris1995}}
 Let $X$ be a completely metrizable space and $C\subseteq X$ a nonempty perfect
 set. There is a continuous injection $f\colon2^{\mathbb{N}}\to X$ with
 $f(2^{\mathbb{N}})\subseteq C$, and every continuous injection
@@ -339,7 +339,7 @@ otherwise $F=V$ would be countable.
 
 \begin{theorem}[Cantor--Bendixson theorem]\label{thm:cantor-bendixson}
 \uses{def:perfect-set, def:polish-space}
-\source{\cite[Theorem~6.4]{Kechris1995}}
+\origin{\cite[Theorem~6.4]{Kechris1995}}
 Let $X$ be a Polish space. There are a perfect set $P\subseteq X$ and a countable
 open set $C\subseteq X$ with $X=P\cup C$ and $P\cap C=\emptyset$, and they are
 unique.
@@ -370,7 +370,7 @@ $C=X\setminus P=X\setminus P_1=C_1$.
 
 \begin{remark}\label{rem:cantor-bendixson-history}
 \uses{thm:cantor-bendixson, def:accumulation-point}
-\source{\cite[p.~419]{Bendixson1883}}
+\origin{\cite[p.~419]{Bendixson1883}}
 For derived sets the theorem takes the following form. If $P$ is a set of points of a
 Euclidean space whose derived set $P'$ (the set of accumulation points of $P$) is
 uncountable, then $P'$ can be written in exactly one way as the union $P'=R\cup S$ of
@@ -379,7 +379,7 @@ disjoint sets, where $S$ is perfect and $R$ is countable.
 
 \begin{corollary}\label{cor:uncountable-polish}
 \uses{def:polish-space, ex:polish-spaces}
-\source{\cite[Corollary~6.5]{Kechris1995}}
+\origin{\cite[Corollary~6.5]{Kechris1995}}
 Let $X$ be a Polish space and $F\subseteq X$ an uncountable closed set. Then $F$
 contains a homeomorphic copy of $2^{\mathbb{N}}$. In particular, every uncountable
 Polish space contains a homeomorphic copy of $2^{\mathbb{N}}$, and so has
@@ -445,7 +445,7 @@ $1/4=(3/4)/3$ and $3/4=(2+1/4)/3$) for every $n$.
 
 \begin{theorem}\label{thm:cantor-set-ternary}
 \uses{def:cantor-set}
-\source{see also \cite[Exercise~3.4]{Kechris1995}}
+\origin{see also \cite[Exercise~3.4]{Kechris1995}}
 For a sequence $a=(a_i)_{i\in\mathbb{N}}$ of digits $a_i\in\{0,1,2\}$, put
 $\langle a\rangle=\sum_{i=0}^{\infty}a_i3^{-(i+1)}$. A real number $x$ belongs to
 the Cantor set $C$ if and only if $x=\langle a\rangle$ for a sequence $a$ of digits
@@ -480,7 +480,7 @@ so $\langle a\rangle\neq\langle b\rangle$.
 
 \begin{theorem}\label{thm:cantor-set-homeomorphic}
 \uses{thm:cantor-set-ternary, ex:polish-spaces}
-\source{\cite[Exercise~3.4]{Kechris1995}}
+\origin{\cite[Exercise~3.4]{Kechris1995}}
 The map $h\colon2^{\mathbb{N}}\to C$,
 $h(y)=\sum_{i=0}^{\infty}2y(i)3^{-(i+1)}$, is a homeomorphism of the Cantor space
 onto the Cantor set.
@@ -499,7 +499,7 @@ Hausdorff, the continuous bijection $h$ is a homeomorphism.
 
 \begin{proposition}\label{prop:cantor-space-power}
 \uses{ex:polish-spaces}
-\source{\cite[proof of Theorem~4.18]{Kechris1995}}
+\origin{\cite[proof of Theorem~4.18]{Kechris1995}}
 The Cantor space $2^{\mathbb{N}}$ is homeomorphic to the product
 $(2^{\mathbb{N}})^{\mathbb{N}}$ of countably many copies of itself.
 \end{proposition}
@@ -519,7 +519,7 @@ $x\mapsto x(p(m,k))$ and $(x_m)_m\mapsto x_m(k)$ to each other.
 
 \begin{lemma}[Binary expansions]\label{lem:binary-expansions}
 \uses{ex:polish-spaces, def:product-topology, def:continuous-map}
-\source{\cite[proof of Theorem~4.18]{Kechris1995}}
+\origin{\cite[proof of Theorem~4.18]{Kechris1995}}
 The map $\varphi\colon2^{\mathbb{N}}\to[0,1]$,
 $\varphi(x)=\sum_{i=0}^{\infty}x(i)2^{-(i+1)}$, is continuous and surjective. The
 map $(2^{\mathbb{N}})^{\mathbb{N}}\to[0,1]^{\mathbb{N}}$,
@@ -539,7 +539,7 @@ gives the last claim.
 
 \begin{theorem}[Hausdorff--Alexandroff theorem]\label{thm:hausdorff-alexandroff}
 \uses{def:metrizable-space, def:compact-space, ex:polish-spaces, def:continuous-map}
-\source{\cite[Satz~VII, p.~563]{Alexandroff1927}; \cite[Theorem~4.18]{Kechris1995}}
+\origin{\cite[Satz~VII, p.~563]{Alexandroff1927}; \cite[Theorem~4.18]{Kechris1995}}
 Every nonempty compact metrizable space is a continuous image of the Cantor space
 $2^{\mathbb{N}}$.
 \end{theorem}
@@ -557,7 +557,7 @@ $x\mapsto g(r(x))$ is continuous, and its image is $g(F)=X$.
 
 \begin{corollary}\label{cor:images-of-cantor-space}
 \uses{def:metrizable-space, def:compact-space, def:hausdorff-space, ex:polish-spaces, def:continuous-map}
-\source{\cite[p.~567]{Alexandroff1927}}
+\origin{\cite[p.~567]{Alexandroff1927}}
 A nonempty Hausdorff space is a continuous image of $2^{\mathbb{N}}$ if and only if
 it is compact and metrizable.
 \end{corollary}

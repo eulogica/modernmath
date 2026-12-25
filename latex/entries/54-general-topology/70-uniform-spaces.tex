@@ -16,7 +16,7 @@ Definition~\ref{def:initial-uniformity}.
 
 \begin{definition}[Relations, fundamental system of entourages]\label{def:entourage-base}
 \uses{def:uniform-structure}
-\source{\cite[Chapter~II, \S1, no.~1, Definition~2]{Bourbaki1989}}
+\origin{\cite[Chapter~II, \S1, no.~1, Definition~2]{Bourbaki1989}}
 Let $X$ be a set. For $A,B\subseteq X\times X$ put $A^{-1}=\{(y,x):(x,y)\in A\}$ and
 \[
 A\circ B=\{(x,z)\in X\times X:\text{there is }y\in X\text{ with }(x,y)\in B\text{ and }(y,z)\in A\},
@@ -30,7 +30,7 @@ $\mathcal{B}\subseteq\mathcal{U}$ such that every entourage contains a set of $\
 
 \begin{proposition}[Fundamental systems of entourages]\label{prop:entourage-bases}
 \uses{def:entourage-base, def:uniform-structure}
-\source{\cite[Chapter~6, Theorem~2]{Kelley1975}; \cite[Chapter~II, \S1, no.~1]{Bourbaki1989};
+\origin{\cite[Chapter~6, Theorem~2]{Kelley1975}; \cite[Chapter~II, \S1, no.~1]{Bourbaki1989};
   \cite[Proposition~8.1.22]{Engelking1989}}
 \begin{enumerate}
 \item Let $X$ be a set and $\mathcal{B}$ a nonempty set of subsets of $X\times X$. There is a uniformity on $X$ with
@@ -72,7 +72,7 @@ entourage of $Y$ contains a set of $\mathcal{C}$.
 
 \begin{proposition}[Topology of a uniform space]\label{prop:uniform-topology}
 \uses{def:entourage-base, def:uniform-structure, def:neighbourhood, def:interior-closure, def:dense, def:product-topology}
-\source{\cite[Chapter~6, Theorem~4]{Kelley1975}; \cite[Proposition~8.1.2]{Engelking1989};
+\origin{\cite[Chapter~6, Theorem~4]{Kelley1975}; \cite[Proposition~8.1.2]{Engelking1989};
   \cite[Chapter~II, \S1, no.~2, Proposition~2 and Corollary~1]{Bourbaki1989};
   \cite[Chapter~6, Theorem~7]{Kelley1975};
   \cite[Chapter~II, \S1, no.~2, Corollary~2 to Proposition~2]{Bourbaki1989};
@@ -120,7 +120,7 @@ $W$, the closure of $W'$ is contained in $V$.
 
 \begin{proposition}[Separation in uniform spaces]\label{prop:uniform-separation}
 \uses{def:uniform-structure, def:entourage-base, def:specialisation, def:t0-t1-spaces, def:hausdorff-space, def:regular-space, def:interior-closure}
-\source{\cite[Chapter~II, \S1, no.~2, Proposition~3 and Corollary~3 to Proposition~2]{Bourbaki1989}}
+\origin{\cite[Chapter~II, \S1, no.~2, Proposition~3 and Corollary~3 to Proposition~2]{Bourbaki1989}}
 Let $X$ be a uniform space and let $N\subseteq X\times X$ be the intersection of all entourages.
 \begin{enumerate}
 \item Two points $x,y\in X$ are inseparable if and only if $(x,y)\in N$. For every $x\in X$ the closure of $\{x\}$ is
@@ -153,7 +153,7 @@ $s\in W'(x)$. Hence $(x,s)\in N$, and $x=s\in S$ by (2).
 
 \begin{definition}[Finer uniformities, initial uniformity]\label{def:initial-uniformity}
 \uses{def:uniform-structure, def:entourage-base}
-\source{\cite[Chapter~II, \S2, no.~2, Definition~2 and Proposition~3]{Bourbaki1989};
+\origin{\cite[Chapter~II, \S2, no.~2, Definition~2 and Proposition~3]{Bourbaki1989};
   \cite[Chapter~II, \S2, no.~3, Proposition~4]{Bourbaki1989};
   \cite[Chapter~II, \S2, no.~4, Definition~3]{Bourbaki1989};
   \cite[Chapter~II, \S2, no.~6, Definition~4]{Bourbaki1989}; \cite[Chapter~II, \S2, no.~5]{Bourbaki1989}}
@@ -187,7 +187,7 @@ Proposition~\ref{prop:initial-uniformity}(1).
 
 \begin{proposition}[Initial uniformities]\label{prop:initial-uniformity}
 \uses{def:initial-uniformity, def:uniform-structure, def:induced-coinduced, def:subspace, def:product-topology, def:finer-topology}
-\source{\cite[Chapter~II, \S2, no.~3, Proposition~4]{Bourbaki1989}; \cite[Proposition~8.2.1]{Engelking1989};
+\origin{\cite[Chapter~II, \S2, no.~3, Proposition~4]{Bourbaki1989}; \cite[Proposition~8.2.1]{Engelking1989};
   \cite[Chapter~6, Theorem~10]{Kelley1975};
   \cite[Chapter~II, \S2, no.~3, Corollary to Proposition~4]{Bourbaki1989};
   \cite[Chapter~II, \S2, no.~3, Proposition~5]{Bourbaki1989};
@@ -241,7 +241,7 @@ continuous (Definition~\ref{def:uniform-structure}).
 
 \begin{definition}[Uniform isomorphism, uniform embedding]\label{def:uniform-embedding}
 \uses{def:uniform-structure, def:initial-uniformity}
-\source{\cite[Chapter~II, \S2, no.~1, Proposition~2]{Bourbaki1989}; \cite[Chapter~6, p.~181]{Kelley1975}}
+\origin{\cite[Chapter~II, \S2, no.~1, Proposition~2]{Bourbaki1989}; \cite[Chapter~6, p.~181]{Kelley1975}}
 Let $X$ and $Y$ be uniform spaces and $f\colon X\to Y$ a map.
 \begin{enumerate}
 \item The map $f$ is a \emph{uniform isomorphism} if it is bijective and $f$ and $f^{-1}$ are uniformly continuous.
@@ -257,7 +257,7 @@ and the inclusion of a subspace of a uniform space is a uniform embedding.
 
 \begin{proposition}[Uniform embeddings]\label{prop:uniform-embeddings}
 \uses{def:uniform-embedding, def:initial-uniformity, def:embedding, def:t0-t1-spaces, def:homeomorphism}
-\source{\cite[Chapter~6, Theorem~9]{Kelley1975}}
+\origin{\cite[Chapter~6, Theorem~9]{Kelley1975}}
 Let $f\colon X\to Y$ and $g\colon Y\to Z$ be maps of uniform spaces.
 \begin{enumerate}
 \item A uniformly inducing map is uniformly continuous, and it is an inducing map of topological spaces. A uniform
@@ -303,7 +303,7 @@ $\prod_iY_i$ is the initial uniformity for the maps $\mathrm{pr}_i\circ f=f_i\ci
 
 \begin{example}\label{ex:uniformities}
 \uses{def:entourage-base, prop:entourage-bases, prop:uniform-topology, def:initial-uniformity, def:uniform-structure, prop:metric-balls}
-\source{\cite[Chapter~II, \S1, no.~1]{Bourbaki1989}; \cite[Example~8.1.6]{Engelking1989};
+\origin{\cite[Chapter~II, \S1, no.~1]{Bourbaki1989}; \cite[Example~8.1.6]{Engelking1989};
   \cite[Chapter~II, \S2, no.~2, Remark~1]{Bourbaki1989}; \cite[Chapter~II, \S2, no.~1]{Bourbaki1989}}
 Let $X$ be a set.
 \begin{enumerate}

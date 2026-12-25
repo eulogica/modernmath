@@ -67,6 +67,9 @@ stem	primary	secondary	note
 03-mathematical-logic/64-delta-system-lemma	03E05	05D05	families of finite sets; 05D05 for sunflowers
 03-mathematical-logic/65-chain-conditions-forcing	03E40	03E05 06E10	countable chain condition, Knaster property, σ-linked and σ-centred forcing notions
 03-mathematical-logic/66-closed-distributive-forcing	03E40	06A06	closed and distributive forcing notions
+03-mathematical-logic/68-boolean-completions	03E40	06E10 03G05	regular cuts and Boolean completions of forcing notions; 06E10 for complete Boolean algebras
+03-mathematical-logic/69-forcing-equivalence	03E40	06E10	forcing equivalence, chain conditions and distributive laws in the completion
+03-mathematical-logic/70-generic-filters-boolean-completions	03E40	06E10	filters on a forcing notion and on its Boolean completion
 03-mathematical-logic/58-ordinal-notations	03F15	03D20 03E10	
 03-mathematical-logic/59-presburger-arithmetic	03F30	03C10 20M14	
 03-mathematical-logic/61-heyting-algebras	03G25	06D20 06D22	
@@ -154,6 +157,7 @@ stem	primary	secondary	note
 11-number-theory/15-quadratic-reciprocity	11A15	11A07	congruences modulo a prime number (11A07)
 11-number-theory/16-arithmetic-functions	11A25	11A41	Mersenne primes (11A41)
 11-number-theory/17-sums-of-squares	11E25	11A15 11P05	the quadratic character of -1 (11A15); every nonnegative integer is a sum of four squares (11P05)
+11-number-theory/18-bianchi-groups	11F06	20H05 22E40 30F40 57K32	groups of matrices over the integers of imaginary quadratic fields, as discrete groups (22E40, 30F40) with congruence subgroups (20H05) that define hyperbolic 3-manifolds (57K32)
 12-field-theory/01-real-closed-fields	12D15	12J15 03C10	Tarski–Seidenberg under quantifier elimination
 12-field-theory/02-ordered-fields	12J15	12D15	
 12-field-theory/03-topological-fields	12J10	12J05 12J20	
@@ -170,6 +174,11 @@ stem	primary	secondary	note
 13-commutative-algebra/06-nullstellensatz	13F20	14A05	the Nullstellensatz as commutative algebra of algebraic geometry (14A05)
 14-algebraic-geometry/01-prime-spectrum	14A05	13A15 14A15	prime and radical ideals (13A15); structure sheaf (14A15)
 15-linear-algebra/01-bases-and-dimension	15A03	15A04	linear maps, rank and nullity (15A04)
+15-linear-algebra/02-determinants	15A15	15A09 15A06 15A69	inverse matrices (15A09); Cramer's rule (15A06); alternating maps (15A69)
+15-linear-algebra/03-eigenvalues	15A18	15A15 15A24	traces (15A15); the Cayley–Hamilton theorem (15A24)
+15-linear-algebra/04-diagonalisation	15A20	15A18 15A27	generalised eigenspaces (15A18); commuting families (15A27)
+15-linear-algebra/05-bilinear-forms	15A63	11E39 15A21	normal forms of alternating forms (15A21)
+15-linear-algebra/06-quadratic-forms	15A63	11E04 11E10	forms over ordered fields (11E10)
 16-associative-rings/01-semisimple-modules	16D60		
 16-associative-rings/02-wedderburn-artin	16D60	16P20 16S50	semisimple Artinian rings sit in 16D60 and 16P20
 16-associative-rings/03-density-theorem	16D60	16N60	MSC puts primitive rings in 16D60
@@ -193,6 +202,10 @@ stem	primary	secondary	note
 16-associative-rings/20-dg-near-rings	16Y30		
 16-associative-rings/21-semirings	16Y60		
 16-associative-rings/22-semiring-ideals	16Y60		
+17-nonassociative-rings/01-lie-algebras	17B05	17B10 17B40 17B60	commutators in associative algebras (17B60)
+17-nonassociative-rings/02-solvable-and-nilpotent-lie-algebras	17B30	17B05 17B10	theorems of Engel and Lie
+17-nonassociative-rings/03-killing-form-and-semisimple-lie-algebras	17B20	17B05 17B40 17B50	Cartan's criteria; derivations (17B40); characteristic p (17B50)
+17-nonassociative-rings/04-universal-enveloping-algebras	17B35	16S30 17B10	Poincaré-Birkhoff-Witt theorem
 18-category-theory/01-categories	18A05	18A20	
 18-category-theory/02-functors	18A22	18A05	
 18-category-theory/03-natural-transformations	18A23	18A25	
@@ -236,6 +249,11 @@ stem	primary	secondary	note
 20-group-theory/19-bounded-cohomology-of-groups	20J06	43A07 46M18	relatively injective modules, strong resolutions; amenable groups (43A07)
 20-group-theory/20-l1-homology-of-groups	20J06	43A07 46M18	duality with bounded cohomology, degree one, amenable normal subgroups (43A07)
 20-group-theory/21-quasimorphisms	20J06	20E05 20F12 37E45	free groups (20E05), commutators (20F12), translation numbers (37E45)
+20-group-theory/22-group-actions	20B05	20D60 20E45	orbits and stabilisers, the class equation, Cauchy's theorem
+20-group-theory/23-sylow-theorems	20D20	20D15	finite p-groups, Sylow's theorems, the Frattini argument
+20-group-theory/24-solvable-groups	20F16	20D10 20E15 20F14	derived series, composition series, the Jordan-Hölder theorem
+20-group-theory/25-nilpotent-groups	20F18	20D15 20D25 20F14	central series, finite nilpotent groups, the Frattini subgroup
+20-group-theory/26-primitive-groups	20B15	20B35 20D06 20B20 20E32	blocks, Iwasawa's criterion, simplicity of the alternating groups
 22-topological-groups/01-topological-groups	22A05	54H11	
 22-topological-groups/02-subgroups-quotients-products	22A05	54H11	
 22-topological-groups/03-separation	22A05	54H11 54D10	
@@ -269,9 +287,30 @@ stem	primary	secondary	note
 22-topological-groups/27-ultrafilter-semigroups	22A15	54D80 05D10	idempotents in compact right topological semigroups; the ultrafilters on a semigroup (54D80), used for Hindman's theorem (05D10)
 26-real-functions/01-topology-of-the-line	26A03	54F65 54D35 12J99 22B05	subspaces of the line (54F65); the one-point compactification of the rational numbers (54D35); closed subfields of the complex numbers (12J99); subgroups of the line (22B05)
 26-real-functions/02-extended-real-numbers	26A03	40A05 54F05 54E35	limits superior of sequences (40A05); order topologies (54F05); extended pseudometrics (54E35)
+26-real-functions/03-derivatives-one-variable	26A24	26A06 26A48 26A09	one-variable calculus (26A06); monotone functions (26A48); the exponential function, the logarithm, and powers (26A09)
+26-real-functions/04-taylor-theorem	26A24	41A58 26A06	Taylor polynomials and series expansions (41A58); one-variable calculus (26A06)
+26-real-functions/05-convex-functions	26A51	26D15 26E60	inequalities for sums (26D15); means (26E60)
+26-real-functions/06-frechet-derivative	26B05	46G05 58C20	derivatives of maps between normed spaces (46G05, 58C20)
+26-real-functions/07-inverse-implicit-functions	26B10	58C15 47J07 46G05	implicit function theorems in Banach spaces (58C15, 47J07); derivatives of maps between Banach spaces (46G05)
 28-measure-and-integration/01-measures-and-extension	28A12	28A05	sigma-algebras and measurable sets (28A05)
+28-measure-and-integration/02-constructions-of-measurable-spaces	28A05	28A20	
+28-measure-and-integration/03-contents-on-rings-of-sets	28A12	28A05 60A10	
+28-measure-and-integration/04-null-sets	28A12	28A20 28A60	
+28-measure-and-integration/05-operations-on-measures	28A12	28A33 28D05	
+28-measure-and-integration/06-sigma-finite-measures-and-atoms	28A12	28C15 28E15	
 30-complex-variable/01-riemann-surfaces	30F20	03E15 32Q99	conformal equivalence under Borel reducibility, as Hjorth and Kechris
 30-complex-variable/02-schwarz-lemma	30C80	30F45	the Schwarz--Pick lemma and the pseudo-hyperbolic distance (30F45)
+30-complex-variable/03-fuchsian-cusps	30F35	20H10 51M10 11F06	cusps of Fuchsian groups, with congruence subgroups (11F06)
+30-complex-variable/04-jorgensen-inequality	30F35	20H10 51M10 30F40	Jørgensen's inequality and the thick part
+30-complex-variable/05-limit-sets-fuchsian	30F35	20H10 51M10 30F40	limit sets of Fuchsian groups
+30-complex-variable/06-fuchsian-riemann-surfaces	30F35	30F10 20H10 11F06	quotients by Fuchsian groups, signature, and genus
+30-complex-variable/07-holomorphic-functions	30A05	30B10 30C35	holomorphic functions, the Cauchy-Riemann equations, power series, the exponential function
+30-complex-variable/08-maximum-modulus-principle	30C80	30C15	identity theorem, maximum modulus principle, open mapping theorem, Borel-Caratheodory theorem
+30-complex-variable/09-phragmen-lindelof-principle	30C80	30D15	Phragmen-Lindelof principle for strips, sectors, and half-planes, three lines theorem
+30-complex-variable/10-liouville-theorem	30D20	30C10 12D05	Liouville's theorem, fundamental theorem of algebra, removable singularities, limits
+30-complex-variable/11-cauchy-integral-formula	30E20	30B10	Cauchy's integral theorem and formula, Taylor series, Morera's theorem
+30-complex-variable/12-kleinian-groups	30F40	20H10 22E40 51M10	discrete groups of isometries of hyperbolic three-space (22E40, 51M10) and their quotients
+30-complex-variable/13-covolume-kleinian-groups	30F40	22E40 51M10 51M25	fundamental domains and the volume of the quotient (51M25)
 31-potential-theory/01-harmonic-functions	31B05	35J05 35B65 31A05	the Laplace equation (35J05), with the regularity of its weak solutions (35B65); harmonic functions of two variables (31A05)
 31-potential-theory/02-poisson-integral	31B10	31B05 31A10 35J05	the Dirichlet problem for the Laplace equation (35J05) on balls and half-spaces; Harnack's inequality and removable singularities (31B05); the formula for a disc (31A10)
 31-potential-theory/03-newtonian-potentials	31B10	35A08 35J08 35J05 31B15	fundamental solutions (35A08); Green functions (35J08); Poisson's equation (35J05); potentials (31B15)
@@ -282,11 +321,14 @@ stem	primary	secondary	note
 35-partial-differential-equations/09-holder-continuity-weak-solutions	35B65	35J15 35B45 35D30	the Hölder continuity of weak solutions (35D30) of elliptic equations of second order (35J15), with local bounds and estimates (35B45)
 35-partial-differential-equations/10-harnack-inequality-weak-solutions	35B45	35J15 35B50 35D30	Harnack's inequality and the weak Harnack inequality for weak solutions (35D30) of elliptic equations of second order (35J15); the strong maximum principle (35B50)
 35-partial-differential-equations/11-holder-continuity-boundary	35B65	35J25 35B45 35D30	the Hölder continuity of weak solutions (35D30) of the Dirichlet problem (35J25) up to the boundary, with estimates (35B45)
+35-partial-differential-equations/12-holder-continuity-gradient	35B65	35J15 35J25 35B45 35D30	the Hölder continuity of the gradient of weak solutions (35D30) of elliptic equations in divergence form (35J15) and of the Dirichlet problem (35J25), with estimates (35B45)
+35-partial-differential-equations/13-schauder-estimates	35B45	35B65 35J15	estimates in Hölder spaces for the second derivatives of solutions of elliptic equations in non-divergence form (35J15), and their regularity (35B65)
 35-partial-differential-equations/01-dirichlet-problem	35J25	35J20 35D30 35A15	Dirichlet's principle (35J20, 35A15); weak solutions (35D30)
 35-partial-differential-equations/02-interior-regularity	35J15	35B65 35B45 35D30	interior regularity of weak solutions (35B65, 35D30); estimates of the derivatives (35B45)
 35-partial-differential-equations/03-boundary-regularity	35J25	35B65 35B45	regularity up to the boundary for the Dirichlet problem (35B65), with estimates (35B45)
 35-partial-differential-equations/07-neumann-problem	35J25	35D30 35J20 35P15	weak solutions (35D30); Dirichlet's principle for the Neumann and the mixed problem (35J20); the least positive Neumann eigenvalue (35P15)
 35-partial-differential-equations/08-elliptic-fredholm-alternative	35J25	47A53 35D30 35J05 35P05	Fredholm operators (47A53); weak solutions (35D30); Poisson's equation on the whole space (35J05); the discrete set of exceptional values (35P05)
+35-partial-differential-equations/14-dirichlet-problem-holder-spaces	35J25	35B65 35J05 47A53	the Dirichlet problem in Hölder spaces; the regularity of solutions up to the boundary (35B65); Poisson's equation (35J05); Fredholm operators (47A53)
 37-dynamical-systems/01-measure-preserving-classification	37A35	37A20 03E15	conjugacy and orbit equivalence under Borel reducibility
 37-dynamical-systems/02-flows	37B05	54H15	
 37-dynamical-systems/03-minimal-flows	37B05		
@@ -374,6 +416,7 @@ stem	primary	secondary	note
 46-functional-analysis/113-polynomial-approximation-sobolev	46E35	41A10 65D05	approximation of Sobolev functions by polynomials (41A10); the error of linear interpolation (65D05)
 46-functional-analysis/117-difference-quotients-sobolev	46E35	35B65	difference quotients of Sobolev functions, a tool for the regularity of weak solutions (35B65)
 46-functional-analysis/126-truncations-sobolev-functions	46E35	35B50	positive parts and truncations of Sobolev functions, and inequalities on the boundary, for maximum principles (35B50)
+46-functional-analysis/136-holder-spaces	46E15	46E35 46B50 26B35	Hölder spaces and Campanato spaces; compact inclusions (46B50); the characterisation of Hölder functions by mean oscillation (26B35, 46E35)
 46-functional-analysis/114-fractional-sobolev-spaces	46E35	46B50	fractional Sobolev spaces; compact embeddings (46B50)
 46-functional-analysis/116-bessel-potential-spaces	46E35	42B35 46F12	Bessel potential spaces; function spaces defined by the Fourier transform (42B35), Fourier multipliers on tempered distributions (46F12)
 46-functional-analysis/118-bochner-integral	46E40	46G10 28B05	Lebesgue spaces of functions with values in a Banach space; the Bochner integral (46G10, 28B05)
@@ -473,6 +516,9 @@ stem	primary	secondary	note
 51-geometry/07-hyperbolic-space	51M10	51M09	the half-space and ball models in any dimension; lines and isometries (51M09)
 51-geometry/08-hyperbolic-space-riemannian	51M10	53B20 53A35	the Riemannian metric and its curvature (53B20); non-Euclidean differential geometry (53A35)
 51-geometry/09-hyperbolic-three-space	51M10	20H10 30F40	the action of SL(2,C) and its discrete subgroups (20H10); Kleinian groups (30F40)
+51-geometry/10-hyperbolic-polygons	51M10	52A55 51M25	convexity in hyperbolic geometry (52A55); area of polygons (51M25)
+51-geometry/11-dirichlet-domains	51M10	20H10 30F35	Fuchsian groups (20H10, 30F35)
+51-geometry/12-side-pairings	51M10	20H10 52C20 30F35	presentations of Fuchsian groups and triangle groups (20H10, 30F35); tilings of the hyperbolic plane (52C20)
 53-differential-geometry/01-riemannian-metrics	53B20	53B05	Riemannian metrics and curvature on open sets of Euclidean space (53B20); the Levi-Civita connection (53B05)
 54-general-topology/08-topological-spaces	54A05		open and closed sets, neighbourhoods, interior, closure, frontier and dense sets
 54-general-topology/09-filter-convergence	54A20		limits and cluster points of filters, maps, sequences and nets
