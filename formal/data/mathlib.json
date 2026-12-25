@@ -723,6 +723,38 @@
    "start": 53,
    "kind": "def"
   },
+  "AnalyticAt.harmonicAt_im": {
+   "file": "Mathlib/Analysis/InnerProductSpace/Harmonic/Constructions.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.Harmonic.Constructions",
+   "line": 61,
+   "end": 63,
+   "start": 58,
+   "kind": "theorem"
+  },
+  "AnalyticAt.harmonicAt_log_norm": {
+   "file": "Mathlib/Analysis/InnerProductSpace/Harmonic/Constructions.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.Harmonic.Constructions",
+   "line": 110,
+   "end": 125,
+   "start": 107,
+   "kind": "theorem"
+  },
+  "AnalyticAt.harmonicAt_re": {
+   "file": "Mathlib/Analysis/InnerProductSpace/Harmonic/Constructions.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.Harmonic.Constructions",
+   "line": 55,
+   "end": 56,
+   "start": 52,
+   "kind": "theorem"
+  },
+  "AnalyticOnNhd.eqOn_of_preconnected_of_eventuallyEq": {
+   "file": "Mathlib/Analysis/Analytic/Uniqueness.lean",
+   "module": "Mathlib.Analysis.Analytic.Uniqueness",
+   "line": 224,
+   "end": 229,
+   "start": 220,
+   "kind": "theorem"
+  },
   "AntilipschitzWith": {
    "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
    "module": "Mathlib.Topology.MetricSpace.Antilipschitz",
@@ -23384,6 +23416,22 @@
    "start": 79,
    "kind": "instance"
   },
+  "HarmonicAt.analyticAt": {
+   "file": "Mathlib/Analysis/Complex/Harmonic/Analytic.lean",
+   "module": "Mathlib.Analysis.Complex.Harmonic.Analytic",
+   "line": 139,
+   "end": 144,
+   "start": 139,
+   "kind": "theorem"
+  },
+  "HarmonicContOnCl.circleAverage_eq": {
+   "file": "Mathlib/Analysis/Complex/Harmonic/MeanValue.lean",
+   "module": "Mathlib.Analysis.Complex.Harmonic.MeanValue",
+   "line": 122,
+   "end": 122,
+   "start": 121,
+   "kind": "alias"
+  },
   "HasCardinalLT.exists_regular_cardinal_forall": {
    "file": "Mathlib/SetTheory/Cardinal/HasCardinalLT.lean",
    "module": "Mathlib.SetTheory.Cardinal.HasCardinalLT",
@@ -25672,6 +25720,38 @@
    "start": 401,
    "kind": "def"
   },
+  "InnerProductSpace.HarmonicContOnCl.circleAverage_poissonKernel_smul": {
+   "file": "Mathlib/Analysis/Complex/Harmonic/Poisson.lean",
+   "module": "Mathlib.Analysis.Complex.Harmonic.Poisson",
+   "line": 103,
+   "end": 108,
+   "start": 99,
+   "kind": "theorem"
+  },
+  "InnerProductSpace.HarmonicOnNhd": {
+   "file": "Mathlib/Analysis/InnerProductSpace/Harmonic/Basic.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.Harmonic.Basic",
+   "line": 48,
+   "end": 48,
+   "start": 44,
+   "kind": "def"
+  },
+  "InnerProductSpace.HarmonicOnNhd.exists_analyticOnNhd_ball_re_eq": {
+   "file": "Mathlib/Analysis/Complex/Harmonic/Analytic.lean",
+   "module": "Mathlib.Analysis.Complex.Harmonic.Analytic",
+   "line": 74,
+   "end": 104,
+   "start": 74,
+   "kind": "theorem"
+  },
+  "InnerProductSpace.HarmonicOnNhd.exists_analyticOnNhd_univ_re_eq": {
+   "file": "Mathlib/Analysis/Complex/Harmonic/Analytic.lean",
+   "module": "Mathlib.Analysis.Complex.Harmonic.Analytic",
+   "line": 109,
+   "end": 133,
+   "start": 106,
+   "kind": "theorem"
+  },
   "InnerProductSpace.adjoint_rankOne": {
    "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.Adjoint",
@@ -25679,6 +25759,14 @@
    "end": 333,
    "start": 331,
    "kind": "lemma"
+  },
+  "InnerProductSpace.bounded_harmonic_on_complex_plane_is_constant": {
+   "file": "Mathlib/Analysis/Complex/Harmonic/Liouville.lean",
+   "module": "Mathlib.Analysis.Complex.Harmonic.Liouville",
+   "line": 52,
+   "end": 61,
+   "start": 48,
+   "kind": "theorem"
   },
   "InnerProductSpace.comp_rankOne": {
    "file": "Mathlib/Analysis/InnerProductSpace/LinearMap.lean",
@@ -25767,6 +25855,14 @@
    "end": 345,
    "start": 343,
    "kind": "lemma"
+  },
+  "InnerProductSpace.instLaplacian": {
+   "file": "Mathlib/Analysis/InnerProductSpace/Laplacian.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.Laplacian",
+   "line": 138,
+   "end": 139,
+   "start": 138,
+   "kind": "instance"
   },
   "InnerProductSpace.isIdempotentElem_rankOne_self_iff": {
    "file": "Mathlib/Analysis/InnerProductSpace/LinearMap.lean",
@@ -79945,6 +80041,14 @@
    "end": 136,
    "start": 131,
    "kind": "instance"
+  },
+  "poissonKernel": {
+   "file": "Mathlib/Analysis/Complex/Poisson.lean",
+   "module": "Mathlib.Analysis.Complex.Poisson",
+   "line": 54,
+   "end": 55,
+   "start": 51,
+   "kind": "def"
   },
   "polynomialFunctions.starClosure_topologicalClosure": {
    "file": "Mathlib/Topology/ContinuousMap/StoneWeierstrass.lean",
