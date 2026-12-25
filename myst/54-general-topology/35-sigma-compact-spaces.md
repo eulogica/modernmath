@@ -128,11 +128,11 @@ compact sets cover $X$.
 
 Locally compact Hausdorff spaces that are countable unions of compact sets were called
 *dénombrables à l'infini*, countable at infinity. Dieudonné recalled the notion in 1944 and
-referred for it to the book in which Weil introduced uniform spaces in 1937 {cite:p}`Weil1937`.
-Dieudonné covered such a space by relatively compact open sets, each of which contains the
-closure of the preceding one, in order to show that it is paracompact, and remarked that the
-argument is close to Weil's; the same place contains the second part of
-{prf:ref}`thm-locally-compact-sigma-compact` for Hausdorff spaces (no. 5 of
+referred for it to the book in which Weil introduced uniform spaces in 1937 (notes to Section
+35, p. 316 of {cite}`Willard1970`). Dieudonné covered such a space by relatively compact open
+sets, each of which contains the closure of the preceding one, in order to show that it is
+paracompact, and remarked that the argument is close to Weil's; the same place contains the
+second part of {prf:ref}`thm-locally-compact-sigma-compact` for Hausdorff spaces (no. 5 of
 {cite}`Dieudonne1944`).
 
 A related notion does not need local compactness. In 1946 Arens studied, in connection with

@@ -163,8 +163,9 @@ Cantor and Méray constructed the real numbers from sequences of rational number
 the condition of Cauchy. In 1914 Hausdorff applied their method to an arbitrary metric space,
 and so obtained a complete metric space that contains it as a dense subset (Chapter VIII, §6,
 pp. 315–316 of {cite}`Hausdorff1914`). That this space is unique was noted in Hausdorff's book
-of 1927 ({cite}`Hausdorff1927`; notes to Section 4.3 of {cite}`Engelking1989`). Weil extended
-the theory to uniform spaces in 1937 {cite:p}`Weil1937`.
+of 1927 ({cite}`Hausdorff1927`; notes to Section 4.3 of {cite}`Engelking1989`). Weil announced
+the corresponding theorem for uniform spaces in 1936 (p. 1004 of {cite}`Weil1936`; notes to
+Section 8.3 of {cite}`Engelking1989`).
 
 The proof of {prf:ref}`thm-metric-completion` does not use classes of Cauchy sequences. It takes
 the closure of the space in a space of bounded functions, by the embedding of
