@@ -15,7 +15,7 @@ This page contains the following statements.
 - {prf:ref}`prop-finite-abelian-characters`: extension of characters, their number, and duality.
 - {prf:ref}`thm-character-orthogonality`: orthogonality of characters.
 - {prf:ref}`def-dirichlet-character`: Dirichlet characters.
-- {prf:ref}`prop-dirichlet-characters`: Dirichlet characters modulo $N$ and characters of $(\mathbb{Z}/N\mathbb{Z})^\times$.
+- {prf:ref}`prop-dirichlet-characters`: the group of the Dirichlet characters modulo $N$.
 - {prf:ref}`thm-dirichlet-character-orthogonality`: orthogonality of Dirichlet characters, and their partial sums.
 - {prf:ref}`def-dirichlet-conductor`: induced moduli, the conductor, and primitive characters.
 - {prf:ref}`prop-induced-modulus`: a criterion for induced moduli.
@@ -287,8 +287,10 @@ $a$ that are coprime to $N$. By the same criterion $\chi$ and $\overline\chi$ ha
 
 Let $\varphi^*(N)$ be the number of the primitive Dirichlet characters modulo $N$. Then
 $$
-\varphi(N)=\sum_{d\mid N}\varphi^*(d),
-\qquad
+\varphi(N)=\sum_{d\mid N}\varphi^*(d)
+$$
+and
+$$
 \varphi^*(N)=\sum_{d\mid N}\mu\Bigl(\frac Nd\Bigr)\varphi(d)
 =N\prod_{p\mid N,\ p^2\nmid N}\Bigl(1-\frac2p\Bigr)\prod_{p^2\mid N}\Bigl(1-\frac1p\Bigr)^2.
 $$
@@ -415,9 +417,10 @@ and, for additive groups, in `Mathlib/Analysis/Fourier/FiniteAbelian/PontryaginD
 Dirichlet characters, their conductors, and the primitive characters are in `Mathlib/NumberTheory/DirichletCharacter/Basic.lean`
 (by Ashvni Narayanan, Moritz Firsching, and Michael Stoll). A Dirichlet character is there a function on the ring $\mathbb{Z}/N\mathbb{Z}$,
 and it is a special case of the multiplicative characters of a ring in `Mathlib/NumberTheory/MulChar/Basic.lean` (by Michael
-Stoll). The orthogonality relations are in `Mathlib/NumberTheory/DirichletCharacter/Orthogonality.lean`, and the characters modulo
-$4$ and $8$ and the quadratic character of a finite field are in the folder `Mathlib/NumberTheory/LegendreSymbol` (all by Michael
-Stoll). The decomposition of a character according to coprime factors of the modulus, the Jacobi symbol as a character, and the character
-$\chi_D$ of {prf:ref}`prop-jacobi-dirichlet-character` are in Tau Ceti (by the Tau Ceti contributors), in the folders
-`TauCeti/NumberTheory/DirichletCharacter` and `TauCeti/NumberTheory/LegendreSymbol`.
-{prf:ref}`prop-number-primitive-characters` was not found in Mathlib or in Tau Ceti at these commits.
+Stoll). The orthogonality relations are in the file `Orthogonality.lean` of the same folder
+`Mathlib/NumberTheory/DirichletCharacter`, and the characters modulo $4$ and $8$ and the quadratic character of a finite field are
+in the folder `Mathlib/NumberTheory/LegendreSymbol` (all by Michael Stoll). The decomposition of a character according to coprime
+factors of the modulus, the Jacobi symbol as a character, and the character $\chi_D$ of {prf:ref}`prop-jacobi-dirichlet-character`
+are in Tau Ceti (by the Tau Ceti contributors), in the folders `TauCeti/NumberTheory/DirichletCharacter` and
+`TauCeti/NumberTheory/LegendreSymbol`. {prf:ref}`prop-number-primitive-characters` was not found in Mathlib or in Tau Ceti
+at these commits.

@@ -39,9 +39,10 @@ $\zeta(s)=\sum_{n=1}^\infty n^{-s}$.
 \begin{proposition}[Dirichlet $L$-functions for $\operatorname{Re}s>1$]\label{prop:dirichlet-l-function-half-plane}
 \uses{def:dirichlet-l-function, def:dirichlet-conductor, def:von-mangoldt-function, def:number-theoretic-moebius}
 \origin{\cite[Section~3.2]{IwaniecKowalski2004} for (2); \cite[Chapter~5, p.~37]{Davenport1980} for (3)}
+Let $\chi$ be a Dirichlet character modulo $N$.
 \begin{enumerate}
-\item The series $\sum_n\chi(n)n^{-s}$ converges absolutely if and only if $\operatorname{Re}s>1$. The function $L(s,\chi)$ is
-  holomorphic for these $s$.
+\item The series $\sum_n\chi(n)n^{-s}$ converges absolutely for $\operatorname{Re}s>1$ and for no other $s$. The function $L(s,\chi)$ is
+  holomorphic on this half-plane.
 \item For $\operatorname{Re}s>1$ we have $L(s,\chi)\neq0$ and
   \[
   L(s,\chi)=\prod_p\frac1{1-\chi(p)p^{-s}},\qquad\frac1{L(s,\chi)}=\sum_{n=1}^\infty\frac{\mu(n)\chi(n)}{n^s},
@@ -140,10 +141,13 @@ All series converge absolutely.
 absolutely and uniformly on bounded intervals. Hence $F$ is continuously differentiable, its derivative can be computed term by term, and $F(x+1)=F(x)$. For an
 integer $k$ the $k$-th Fourier coefficient of $F$ is
 \[
-\int_0^1F(x)\,e^{-2\pi ikx}\,dx=\sum_{n\in\mathbb{Z}}\int_0^1e^{-\pi(n+x)^2t}\,e^{-2\pi ik(n+x)}\,dx
-=\int_{-\infty}^\infty e^{-\pi tx^2}\,e^{-2\pi ikx}\,dx,
+\int_0^1F(x)\,e^{-2\pi ikx}\,dx=\sum_{n\in\mathbb{Z}}\int_0^1e^{-\pi(n+x)^2t}\,e^{-2\pi ik(n+x)}\,dx,
 \]
-and this is $t^{-1/2}e^{-\pi k^2/t}$ by Lemma~\ref{lem:fourier-gaussian} in dimension $1$, with $\pi t$ in place of $t$ and with $\xi=2\pi k$. The function $G(x)$ on the right-hand side
+which is the integral over the whole line
+\[
+\int_{-\infty}^\infty e^{-\pi tx^2}\,e^{-2\pi ikx}\,dx.
+\]
+Its value is $t^{-1/2}e^{-\pi k^2/t}$ by Lemma~\ref{lem:fourier-gaussian} in dimension $1$, with $\pi t$ in place of $t$ and with $\xi=2\pi k$. The function $G(x)$ on the right-hand side
 of (1) is given by an absolutely and uniformly convergent series. So it is continuous with $G(x+1)=G(x)$, and it has the same Fourier
 coefficients as $F$. Let $h=F-G$. All Fourier coefficients of $h$ are $0$, so $\int_0^1h(x)\overline{q(x)}\,dx=0$ for all
 trigonometric polynomials $q(x)=\sum_{|k|\leq K}c_ke^{2\pi ikx}$. These are dense in the space of the continuous functions with period $1$, with
@@ -373,7 +377,9 @@ Dirichlet studied the series $L(s,\chi)$ in 1837 for real $s>1$ and their limits
 progressions \cite{Dirichlet1837}. Their functional equation was given by Hurwitz in 1882, for real characters. The proof with theta functions,
 which extends Riemann's second proof, is due to de la Vallée Poussin, in 1896 \cite[Chapter~9, p.~65]{Davenport1980}. The presentation here
 follows Davenport's and Neukirch's books. The continuation to the half-plane $\operatorname{Re}s>0$ by partial summation is the one in Davenport's
-book \cite[Chapter~4, pp.~32--33]{Davenport1980}; the book of Neukirch writes both functional equations as cases of one theorem on Mellin
+book \cite[Chapter~4, pp.~32--33]{Davenport1980}, and Serre's book also treats it as a step in the proof of Dirichlet's theorem
+\cite[Chapter~VI, Sections~3.2 and~3.3]{Serre1973}. The formulas of Proposition~\ref{prop:dirichlet-l-function-half-plane}(2) are in the book
+of Iwaniec and Kowalski \cite[Section~3.2]{IwaniecKowalski2004}. The book of Neukirch writes both functional equations as cases of one theorem on Mellin
 transforms \cite[Chapter~VII, Sections~1 and~2]{Neukirch1999}.
 
 % formalisation-note

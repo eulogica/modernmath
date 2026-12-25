@@ -45,7 +45,9 @@ numbers $\sigma$ with $\sum_{n=1}^\infty|f(n)|n^{-\sigma}<\infty$. It is $\infty
 :::{prf:proposition} Half-plane of absolute convergence
 :label: prop-dirichlet-series-convergence
 
-1. The series $L(f,s)$ converges absolutely if $\operatorname{Re}s>\sigma_{\mathrm a}(f)$, and it does not converge absolutely if
+Let $f$ be an arithmetic function.
+
+1. The series $L(f,s)$ converges absolutely for $\operatorname{Re}s>\sigma_{\mathrm a}(f)$, but not for
    $\operatorname{Re}s<\sigma_{\mathrm a}(f)$.
 1. Let $r$ and $C$ be real numbers with $|f(n)|\leq Cn^r$ for all $n\geq1$. Then $\sigma_{\mathrm a}(f)\leq r+1$.
 1. If the series $L(f,s_0)$ converges, not necessarily absolutely, then there is a number $C$ with
@@ -313,6 +315,11 @@ uniform convergence in angular regions to Cahen (Chapter II, pp. 3–4 of {cite}
 for Dirichlet series by Landau, in a paper of 1905 on a theorem of Chebyshev (Chapter II, p. 10,
 and the bibliography of {cite}`HardyRiesz1915`). The proof given here is the one of their tract.
 
+The book of Serre develops the part of the theory of Dirichlet series and Euler products that the
+proof of Dirichlet's theorem needs (Chapter VI, Sections 2 and 3 of {cite}`Serre1973`).
+{prf:ref}`prop-dirichlet-series-completely-multiplicative` is, for Dirichlet characters, in the
+book of Iwaniec and Kowalski (Section 3.2 of {cite}`IwaniecKowalski2004`).
+
 % formalisation-note
 
 The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib Dirichlet series are called $L$-series. Their definition
@@ -324,5 +331,6 @@ the derivatives, the convolution, and the uniqueness of the coefficients are in 
 `Mathlib/NumberTheory/EulerProduct/Basic.lean` (by Michael Stoll), for functions with values in a complete normed ring. Tau Ceti
 (by the Tau Ceti contributors) has the series that do not converge absolutely, in `TauCeti/NumberTheory/LSeries/Convergence.lean`,
 Landau's theorem, in `TauCeti/NumberTheory/LSeries/Landau/Basic.lean`, and the Dirichlet series of the divisor functions and of
-Euler's function, in the same folder. The completely multiplicative arithmetic functions are in
-`TauCeti/NumberTheory/ArithmeticFunction/CompletelyMultiplicative.lean` (by Arend Mellendijk and the Tau Ceti contributors).
+Euler's function, in the same folder. The file `CompletelyMultiplicative.lean` of the folder
+`TauCeti/NumberTheory/ArithmeticFunction` (by Arend Mellendijk and the Tau Ceti contributors) treats the completely multiplicative
+arithmetic functions.
