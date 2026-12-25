@@ -203,6 +203,22 @@
    "start": 44,
    "kind": "theorem"
   },
+  "Complex.tendsto_sum_range_taylorSeries_neg_log": {
+   "file": "TauCeti/Analysis/SpecialFunctions/Complex/Log/UnitCircle.lean",
+   "module": "TauCeti.Analysis.SpecialFunctions.Complex.Log.UnitCircle",
+   "line": 61,
+   "end": 110,
+   "start": 57,
+   "kind": "theorem"
+  },
+  "ContDiffOn.exists_isOpen_contDiffOn_implicitFunction": {
+   "file": "TauCeti/Analysis/Calculus/ImplicitFunction/Basic.lean",
+   "module": "TauCeti.Analysis.Calculus.ImplicitFunction.Basic",
+   "line": 132,
+   "end": 185,
+   "start": 124,
+   "kind": "theorem"
+  },
   "ContDiffOn.hasWeakFDerivOn_fderiv": {
    "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Basic.lean",
    "module": "TauCeti.Analysis.Sobolev.WeakDeriv.Basic",
@@ -475,6 +491,14 @@
    "start": 71,
    "kind": "theorem"
   },
+  "DifferentiableAt.fderiv_clm_inverse": {
+   "file": "TauCeti/Analysis/Calculus/ContinuousLinearMapInverse.lean",
+   "module": "TauCeti.Analysis.Calculus.ContinuousLinearMapInverse",
+   "line": 321,
+   "end": 325,
+   "start": 319,
+   "kind": "theorem"
+  },
   "FirstOrder.Language.BoundedFormulaInf": {
    "file": "TauCeti/ModelTheory/Infinitary/Syntax.lean",
    "module": "TauCeti.ModelTheory.Infinitary.Syntax",
@@ -490,6 +514,22 @@
    "end": 94,
    "start": 92,
    "kind": "abbrev"
+  },
+  "HasFDerivAt.clm_inverse_of_completeSpace": {
+   "file": "TauCeti/Analysis/Calculus/ContinuousLinearMapInverse.lean",
+   "module": "TauCeti.Analysis.Calculus.ContinuousLinearMapInverse",
+   "line": 311,
+   "end": 317,
+   "start": 309,
+   "kind": "theorem"
+  },
+  "HasStrictFDerivAt.continuousAt_of_eventually_hasFDerivAt": {
+   "file": "TauCeti/Analysis/Calculus/ContDiff/Differentiable.lean",
+   "module": "TauCeti.Analysis.Calculus.ContDiff.Differentiable",
+   "line": 114,
+   "end": 123,
+   "start": 112,
+   "kind": "theorem"
   },
   "IsCompactOperator.exists_eLpNorm_le_mul_eLpNorm_add_mul_eLpNorm": {
    "file": "TauCeti/Analysis/Normed/Operator/Compact/Ehrling.lean",
@@ -4275,12 +4315,44 @@
    "start": 131,
    "kind": "theorem"
   },
+  "TauCeti.contDiffOn_one_of_hasDerivAt_single": {
+   "file": "TauCeti/Analysis/Calculus/FDeriv/PartialDerivatives.lean",
+   "module": "TauCeti.Analysis.Calculus.FDeriv.PartialDerivatives",
+   "line": 279,
+   "end": 285,
+   "start": 276,
+   "kind": "theorem"
+  },
+  "TauCeti.continuousAt_powerMean_zero": {
+   "file": "TauCeti/Analysis/MeanInequalities/PowerMean.lean",
+   "module": "TauCeti.Analysis.MeanInequalities.PowerMean",
+   "line": 368,
+   "end": 390,
+   "start": 366,
+   "kind": "theorem"
+  },
+  "TauCeti.continuousOn_fderiv_single_of_contDiffOn": {
+   "file": "TauCeti/Analysis/Calculus/FDeriv/PartialDerivatives.lean",
+   "module": "TauCeti.Analysis.Calculus.FDeriv.PartialDerivatives",
+   "line": 344,
+   "end": 347,
+   "start": 342,
+   "kind": "theorem"
+  },
   "TauCeti.countable_infEquivAt_nat_iff_iso": {
    "file": "TauCeti/ModelTheory/BackAndForth/Karp.lean",
    "module": "TauCeti.ModelTheory.BackAndForth.Karp",
    "line": 397,
    "end": 402,
    "start": 394,
+   "kind": "theorem"
+  },
+  "TauCeti.deriv_deriv_nonneg_of_isLocalMin": {
+   "file": "TauCeti/Analysis/Calculus/DerivativeTest.lean",
+   "module": "TauCeti.Analysis.Calculus.DerivativeTest",
+   "line": 116,
+   "end": 120,
+   "start": 114,
    "kind": "theorem"
   },
   "TauCeti.eLpNorm_normed_convolution_le": {
@@ -4323,12 +4395,36 @@
    "start": 223,
    "kind": "theorem"
   },
+  "TauCeti.eq_zero_of_isBigO_sum_pow_smul": {
+   "file": "TauCeti/Analysis/Asymptotics/TruncatedPowerSeries.lean",
+   "module": "TauCeti.Analysis.Asymptotics.TruncatedPowerSeries",
+   "line": 189,
+   "end": 215,
+   "start": 187,
+   "kind": "theorem"
+  },
   "TauCeti.eq_zero_of_trace_iteratedGradient_eq_zero_of_hasC11GraphBoundary": {
    "file": "TauCeti/Analysis/PDE/Regularity/Hessian/Dirichlet/Existence.lean",
    "module": "TauCeti.Analysis.PDE.Regularity.Hessian.Dirichlet.Existence",
    "line": 450,
    "end": 475,
    "start": 444,
+   "kind": "theorem"
+  },
+  "TauCeti.eventually_gt_of_deriv_deriv_neg": {
+   "file": "TauCeti/Analysis/Calculus/DerivativeTest.lean",
+   "module": "TauCeti.Analysis.Calculus.DerivativeTest",
+   "line": 205,
+   "end": 207,
+   "start": 202,
+   "kind": "theorem"
+  },
+  "TauCeti.eventually_lt_of_deriv_deriv_pos": {
+   "file": "TauCeti/Analysis/Calculus/DerivativeTest.lean",
+   "module": "TauCeti.Analysis.Calculus.DerivativeTest",
+   "line": 197,
+   "end": 200,
+   "start": 194,
    "kind": "theorem"
   },
   "TauCeti.exists_contDiffOn_ae_eq_of_forall_wkp": {
@@ -4547,12 +4643,28 @@
    "start": 349,
    "kind": "theorem"
   },
+  "TauCeti.hasDerivAt_single_of_differentiableAt": {
+   "file": "TauCeti/Analysis/Calculus/FDeriv/PartialDerivatives.lean",
+   "module": "TauCeti.Analysis.Calculus.FDeriv.PartialDerivatives",
+   "line": 335,
+   "end": 340,
+   "start": 332,
+   "kind": "theorem"
+  },
   "TauCeti.hasRNP_iff_forall_locallyLipschitz_ae_differentiableAt": {
    "file": "TauCeti/MeasureTheory/VectorMeasure/RadonNikodymProperty/LipschitzCurve.lean",
    "module": "TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.LipschitzCurve",
    "line": 202,
    "end": 205,
    "start": 199,
+   "kind": "theorem"
+  },
+  "TauCeti.hasStrictFDerivAt_of_hasDerivAt_single": {
+   "file": "TauCeti/Analysis/Calculus/FDeriv/PartialDerivatives.lean",
+   "module": "TauCeti.Analysis.Calculus.FDeriv.PartialDerivatives",
+   "line": 267,
+   "end": 274,
+   "start": 264,
    "kind": "theorem"
   },
   "TauCeti.hasWeakFDerivOn_logLogInterior": {
@@ -4763,6 +4875,30 @@
    "start": 81,
    "kind": "theorem"
   },
+  "TauCeti.isLittleO_atTop_of_hasDerivAt": {
+   "file": "TauCeti/Analysis/Calculus/Deriv/Growth.lean",
+   "module": "TauCeti.Analysis.Calculus.Deriv.Growth",
+   "line": 109,
+   "end": 117,
+   "start": 106,
+   "kind": "theorem"
+  },
+  "TauCeti.isLittleO_map_val_atTop_of_hasDerivAt": {
+   "file": "TauCeti/Analysis/Calculus/Deriv/Growth.lean",
+   "module": "TauCeti.Analysis.Calculus.Deriv.Growth",
+   "line": 67,
+   "end": 104,
+   "start": 61,
+   "kind": "theorem"
+  },
+  "TauCeti.isLittleO_sub_taylor_two_of_hasFDerivAt": {
+   "file": "TauCeti/Analysis/Calculus/SecondOrderExpansion.lean",
+   "module": "TauCeti.Analysis.Calculus.SecondOrderExpansion",
+   "line": 96,
+   "end": 111,
+   "start": 93,
+   "kind": "theorem"
+  },
   "TauCeti.lowerSemicontinuous_norm_rpow_comp_toWeakSpace_symm": {
    "file": "TauCeti/Analysis/LocallyConvex/WeakSpace/Norm.lean",
    "module": "TauCeti.Analysis.LocallyConvex.WeakSpace.Norm",
@@ -4811,12 +4947,28 @@
    "start": 162,
    "kind": "theorem"
   },
+  "TauCeti.norm_map_add_sub_sum_iteratedFDeriv_le": {
+   "file": "TauCeti/Analysis/Calculus/Taylor/Integral.lean",
+   "module": "TauCeti.Analysis.Calculus.Taylor.Integral",
+   "line": 161,
+   "end": 203,
+   "start": 157,
+   "kind": "theorem"
+  },
   "TauCeti.norm_normedBumpLp_le_one": {
    "file": "TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean",
    "module": "TauCeti.MeasureTheory.Function.Lp.ApproximateIdentity.Basic",
    "line": 182,
    "end": 185,
    "start": 180,
+   "kind": "theorem"
+  },
+  "TauCeti.norm_sub_taylorWithinEval_Icc_le": {
+   "file": "TauCeti/Analysis/Calculus/Taylor/Basic.lean",
+   "module": "TauCeti.Analysis.Calculus.Taylor.Basic",
+   "line": 124,
+   "end": 164,
+   "start": 119,
    "kind": "theorem"
   },
   "TauCeti.normedBumpLp": {
@@ -4931,6 +5083,38 @@
    "start": 315,
    "kind": "theorem"
   },
+  "TauCeti.powerMean": {
+   "file": "TauCeti/Analysis/MeanInequalities/PowerMean.lean",
+   "module": "TauCeti.Analysis.MeanInequalities.PowerMean",
+   "line": 81,
+   "end": 82,
+   "start": 80,
+   "kind": "def"
+  },
+  "TauCeti.powerMean_def": {
+   "file": "TauCeti/Analysis/MeanInequalities/PowerMean.lean",
+   "module": "TauCeti.Analysis.MeanInequalities.PowerMean",
+   "line": 85,
+   "end": 87,
+   "start": 84,
+   "kind": "theorem"
+  },
+  "TauCeti.powerMean_eq_powerMean_iff": {
+   "file": "TauCeti/Analysis/MeanInequalities/PowerMean.lean",
+   "module": "TauCeti.Analysis.MeanInequalities.PowerMean",
+   "line": 341,
+   "end": 353,
+   "start": 339,
+   "kind": "theorem"
+  },
+  "TauCeti.powerMean_le_powerMean": {
+   "file": "TauCeti/Analysis/MeanInequalities/PowerMean.lean",
+   "module": "TauCeti.Analysis.MeanInequalities.PowerMean",
+   "line": 331,
+   "end": 337,
+   "start": 330,
+   "kind": "theorem"
+  },
   "TauCeti.realize_scottSentence_iff": {
    "file": "TauCeti/ModelTheory/Scott/Isomorphism.lean",
    "module": "TauCeti.ModelTheory.Scott.Isomorphism",
@@ -5017,6 +5201,14 @@
    "line": 212,
    "end": 218,
    "start": 204,
+   "kind": "theorem"
+  },
+  "TauCeti.tendsto_powerMean_atTop_atBot": {
+   "file": "TauCeti/Analysis/MeanInequalities/PowerMean.lean",
+   "module": "TauCeti.Analysis.MeanInequalities.PowerMean",
+   "line": 555,
+   "end": 565,
+   "start": 552,
    "kind": "theorem"
   },
   "TauCeti.tendsto_toWeakSpace_of_seqLowerSemicontinuousOn_of_unique_isMinOn": {

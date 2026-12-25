@@ -366,8 +366,11 @@ derivative of a differentiable map between Banach spaces is continuous at a poin
 
 % formalisation-note
 
-In Mathlib the derivative is defined in the folder `Mathlib/Analysis/Calculus/FDeriv`, for maps between normed spaces over a nontrivially normed field, by Jeremy Avigad, Sébastien Gouëzel, and Yury Kudryashov. The
+In Mathlib the derivative is defined in the folder `Mathlib/Analysis/Calculus/FDeriv`, for maps between topological vector spaces over a nontrivially normed field, by Jeremy Avigad, Sébastien Gouëzel, and Yury Kudryashov. The
 function `fderiv` has the value $0$ at points at which the map is not differentiable. The predicate `HasStrictFDerivAt` is the strict differentiability of this page. The mean value inequality is in the
 file `MeanValue.lean` by Sébastien Gouëzel and Yury Kudryashov, the symmetry of the second derivative in `FDeriv/Symmetric.lean` by Sébastien Gouëzel, and the theorem on partial derivatives, for products of two spaces, in
 `FDeriv/Partial.lean` by A. Tucker. The classes $C^k$ are defined there by Taylor series, in the folder `ContDiff`, and `ContDiff` is shown to be equivalent to the inductive condition of
 {prf:ref}`def-higher-frechet-derivatives`.
+
+Two parts of this page were not found in Mathlib, but they are in Tau Ceti, in the folder `TauCeti/Analysis/Calculus`, by the Tau Ceti contributors. That a strict derivative is continuous at its point ({prf:ref}`thm-continuous-derivatives`(2)) is in
+`ContDiff/Differentiable.lean`, and {prf:ref}`thm-partial-derivatives`(3) for maps on $\mathbb{R}^n$ is in `FDeriv/PartialDerivatives.lean`.

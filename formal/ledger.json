@@ -2780,6 +2780,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AntitoneOn.derivWithin_nonpos",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/Deriv/Slope.lean",
+  "kind": "lemma",
+  "line": 203,
+  "labels": [
+   "thm:derivative-monotone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ApproximatesLinearOn",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Calculus/InverseFunctionTheorem/ApproximatesLinearOn.lean",
@@ -2812,7 +2825,8 @@
   "kind": "theorem",
   "line": 143,
   "labels": [
-   "lem:perturbed-isomorphism"
+   "lem:perturbed-isomorphism",
+   "thm:surjective-derivative"
   ],
   "sha256": null,
   "group": 2,
@@ -12452,11 +12466,63 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Complex.exp_eq_exp_iff_exists_int",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Complex/Log.lean",
+  "kind": "theorem",
+  "line": 195,
+  "labels": [
+   "prop:exponential-logarithm-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.exp_eq_exp_ℂ",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Exponential.lean",
+  "kind": "theorem",
+  "line": 209,
+  "labels": [
+   "prop:exponential-logarithm-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Complex.exp_eq_one_iff",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/Complex/Log.lean",
   "kind": "theorem",
   "line": 165,
+  "labels": [
+   "prop:exponential-logarithm-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.exp_ofReal_mul_I_im",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
+  "kind": "theorem",
+  "line": 574,
+  "labels": [
+   "prop:exponential-logarithm-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.exp_ofReal_mul_I_re",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
+  "kind": "theorem",
+  "line": 570,
   "labels": [
    "prop:exponential-logarithm-powers"
   ],
@@ -12590,6 +12656,19 @@
   "line": 903,
   "labels": [
    "ex:finite-orthonormal-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.norm_eq_one_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Complex/Arg.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "prop:exponential-logarithm-powers"
   ],
   "sha256": null,
   "group": 2,
@@ -14198,26 +14277,13 @@
   "review": "Mathlib"
  },
  {
-  "decl": "ContDiffAt.toOpenPartialHomeomorph",
-  "source": "mathlib",
-  "file": "Mathlib/Analysis/Calculus/InverseFunctionTheorem/ContDiff.lean",
-  "kind": "def",
-  "line": 34,
-  "labels": [
-   "thm:inverse-function"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
   "decl": "ContDiffAt.to_localInverse",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Calculus/InverseFunctionTheorem/ContDiff.lean",
   "kind": "theorem",
   "line": 69,
   "labels": [
-   "thm:inverse-function"
+   "cor:diffeomorphisms"
   ],
   "sha256": null,
   "group": 2,
@@ -16403,7 +16469,8 @@
   "line": 563,
   "labels": [
    "prop:inversion-differentiable",
-   "prop:invertible-operators-open"
+   "prop:invertible-operators-open",
+   "thm:inverse-function"
   ],
   "sha256": null,
   "group": 2,
@@ -16665,6 +16732,19 @@
   "line": 121,
   "labels": [
    "cor:positive-functional-norm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.nonlinearRightInverseOfSurjective",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/Banach.lean",
+  "kind": "def",
+  "line": 300,
+  "labels": [
+   "thm:surjective-derivative"
   ],
   "sha256": null,
   "group": 2,
@@ -19043,7 +19123,21 @@
   "kind": "theorem",
   "line": 859,
   "labels": [
+   "thm:derivative-inverse-function",
    "thm:injective-continuous-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousOn.strictMonoOn_of_injOn_Ioo",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/IntermediateValue.lean",
+  "kind": "theorem",
+  "line": 880,
+  "labels": [
+   "thm:derivative-inverse-function"
   ],
   "sha256": null,
   "group": 2,
@@ -19539,6 +19633,7 @@
   "kind": "lemma",
   "line": 485,
   "labels": [
+   "prop:support-lines",
    "thm:convex-one-sided-derivatives"
   ],
   "sha256": null,
@@ -19630,6 +19725,7 @@
   "kind": "lemma",
   "line": 481,
   "labels": [
+   "prop:support-lines",
    "thm:convex-one-sided-derivatives"
   ],
   "sha256": null,
@@ -19643,7 +19739,21 @@
   "kind": "lemma",
   "line": 571,
   "labels": [
+   "prop:support-lines",
    "thm:convex-one-sided-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexOn.secant_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Slope.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "prop:convex-slopes"
   ],
   "sha256": null,
   "group": 2,
@@ -19656,6 +19766,7 @@
   "kind": "lemma",
   "line": 631,
   "labels": [
+   "prop:support-lines",
    "thm:convex-one-sided-derivatives"
   ],
   "sha256": null,
@@ -19670,19 +19781,6 @@
   "line": 656,
   "labels": [
    "thm:convex-derivative"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
-  "decl": "ConvexOn.slope_mono",
-  "source": "mathlib",
-  "file": "Mathlib/Analysis/Convex/Deriv.lean",
-  "kind": "lemma",
-  "line": 368,
-  "labels": [
-   "prop:convex-slopes"
   ],
   "sha256": null,
   "group": 2,
@@ -24240,6 +24338,19 @@
   "line": 332,
   "labels": [
    "ex:finite-orthonormal-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Even.strictConvexOn_pow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/SpecificFunctions/Deriv.lean",
+  "kind": "theorem",
+  "line": 52,
+  "labels": [
+   "ex:convex-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -39323,19 +39434,6 @@
   "review": "Mathlib"
  },
  {
-  "decl": "HasDerivAt.unique",
-  "source": "mathlib",
-  "file": "Mathlib/Analysis/Calculus/Deriv/Basic.lean",
-  "kind": "theorem",
-  "line": 396,
-  "labels": [
-   "def:derivative"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
   "decl": "HasDerivWithinAt",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Calculus/Deriv/Basic.lean",
@@ -39440,6 +39538,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "HasDerivWithinAt.union",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/Deriv/Basic.lean",
+  "kind": "theorem",
+  "line": 407,
+  "labels": [
+   "def:derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "HasFDerivAt",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Calculus/FDeriv/Defs.lean",
@@ -39518,11 +39629,37 @@
   "review": "Mathlib"
  },
  {
+  "decl": "HasFDerivAt.fst",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/FDeriv/Prod.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "prop:derivative-linear-bilinear"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "HasFDerivAt.hasLineDerivAt",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Calculus/LineDeriv/Basic.lean",
   "kind": "lemma",
   "line": 275,
+  "labels": [
+   "prop:frechet-derivative-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HasFDerivAt.isBigO_sub",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/FDeriv/Basic.lean",
+  "kind": "theorem",
+  "line": 837,
   "labels": [
    "prop:frechet-derivative-basic"
   ],
@@ -39544,6 +39681,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "HasFDerivAt.snd",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/FDeriv/Prod.lean",
+  "kind": "theorem",
+  "line": 235,
+  "labels": [
+   "prop:derivative-linear-bilinear"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "HasFDerivAt.unique",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Calculus/FDeriv/Basic.lean",
@@ -39551,6 +39701,19 @@
   "line": 172,
   "labels": [
    "def:frechet-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HasFDerivWithinAt.of_local_left_inverse",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/FDeriv/OfCompLeft.lean",
+  "kind": "theorem",
+  "line": 179,
+  "labels": [
+   "thm:derivative-inverse-function"
   ],
   "sha256": null,
   "group": 2,
@@ -39674,6 +39837,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "HasStrictFDerivAt.approximates_deriv_on_nhds",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/InverseFunctionTheorem/FDeriv.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "thm:surjective-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "HasStrictFDerivAt.comp",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Calculus/FDeriv/Comp.lean",
@@ -39707,6 +39883,19 @@
   "line": 880,
   "labels": [
    "prop:frechet-derivative-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HasStrictFDerivAt.fst",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/FDeriv/Prod.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "prop:derivative-linear-bilinear"
   ],
   "sha256": null,
   "group": 2,
@@ -39752,6 +39941,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "HasStrictFDerivAt.localInverse_unique",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/InverseFunctionTheorem/FDeriv.lean",
+  "kind": "theorem",
+  "line": 180,
+  "labels": [
+   "cor:diffeomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HasStrictFDerivAt.map_nhds_eq_of_equiv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/InverseFunctionTheorem/FDeriv.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "cor:diffeomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "HasStrictFDerivAt.map_nhds_eq_of_surj",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Calculus/InverseFunctionTheorem/FDeriv.lean",
@@ -39778,12 +39993,26 @@
   "review": "Mathlib"
  },
  {
+  "decl": "HasStrictFDerivAt.snd",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/FDeriv/Prod.lean",
+  "kind": "theorem",
+  "line": 226,
+  "labels": [
+   "prop:derivative-linear-bilinear"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "HasStrictFDerivAt.toOpenPartialHomeomorph",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Calculus/InverseFunctionTheorem/FDeriv.lean",
   "kind": "def",
   "line": 118,
   "labels": [
+   "cor:diffeomorphisms",
    "thm:inverse-function"
   ],
   "sha256": null,
@@ -43688,7 +43917,8 @@
   "kind": "theorem",
   "line": 189,
   "labels": [
-   "prop:ck-maps"
+   "prop:ck-maps",
+   "prop:derivative-linear-bilinear"
   ],
   "sha256": null,
   "group": 2,
@@ -54912,6 +55142,7 @@
   "kind": "theorem",
   "line": 327,
   "labels": [
+   "ex:inverse-implicit-functions",
    "thm:rayleigh-quotient"
   ],
   "sha256": null,
@@ -66448,6 +66679,7 @@
   "kind": "lemma",
   "line": 176,
   "labels": [
+   "thm:convex-derivative",
    "thm:derivative-monotone"
   ],
   "sha256": null,
@@ -71097,7 +71329,7 @@
   "kind": "theorem",
   "line": 888,
   "labels": [
-   "cor:diffeomorphisms"
+   "thm:inverse-function"
   ],
   "sha256": null,
   "group": 2,
@@ -71137,6 +71369,19 @@
   "line": 202,
   "labels": [
    "prop:partial-homeomorphism-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OpenPartialHomeomorph.hasFDerivAt_symm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/FDeriv/OfCompLeft.lean",
+  "kind": "theorem",
+  "line": 215,
+  "labels": [
+   "thm:inverse-function"
   ],
   "sha256": null,
   "group": 2,
@@ -85183,6 +85428,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.cos_pi_div_two",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "prop:exponential-logarithm-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.cos_pos_of_mem_Ioo",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+  "kind": "theorem",
+  "line": 475,
+  "labels": [
+   "prop:exponential-logarithm-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.diam_Icc",
   "source": "mathlib",
   "file": "Mathlib/Topology/Instances/ENNReal/Lemmas.lean",
@@ -85294,6 +85565,32 @@
   "line": 87,
   "labels": [
    "prop:rationals-irrationals-dense"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.exp_eq_exp_ℝ",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Exponential.lean",
+  "kind": "theorem",
+  "line": 214,
+  "labels": [
+   "prop:exponential-logarithm-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.exp_log",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Log/Basic.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "prop:exponential-logarithm-powers"
   ],
   "sha256": null,
   "group": 2,
@@ -85639,6 +85936,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.log_exp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Log/Basic.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "prop:exponential-logarithm-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.log_mul",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/Log/Basic.lean",
@@ -85646,6 +85956,19 @@
   "line": 135,
   "labels": [
    "prop:exponential-logarithm-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.lyapunov_inequality_of_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/MeanInequalities.lean",
+  "kind": "theorem",
+  "line": 1007,
+  "labels": [
+   "thm:power-means"
   ],
   "sha256": null,
   "group": 2,
@@ -85717,13 +86040,13 @@
   "review": "Mathlib"
  },
  {
-  "decl": "Real.rpow_arith_mean_le_arith_mean_rpow",
+  "decl": "Real.rpow_def_of_pos",
   "source": "mathlib",
-  "file": "Mathlib/Analysis/MeanInequalitiesPow.lean",
+  "file": "Mathlib/Analysis/SpecialFunctions/Pow/Real.lean",
   "kind": "theorem",
-  "line": 78,
+  "line": 50,
   "labels": [
-   "thm:power-means"
+   "prop:exponential-logarithm-powers"
   ],
   "sha256": null,
   "group": 2,
@@ -85906,6 +86229,19 @@
   "line": 543,
   "labels": [
    "prop:young-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.zero_rpow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Pow/Real.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "prop:exponential-logarithm-powers"
   ],
   "sha256": null,
   "group": 2,
@@ -94868,6 +95204,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "StrictConvexOn.rightDeriv_lt_slope",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Deriv.lean",
+  "kind": "lemma",
+  "line": 744,
+  "labels": [
+   "thm:convex-one-sided-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConvexOn.secant_strict_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Slope.lean",
+  "kind": "theorem",
+  "line": 247,
+  "labels": [
+   "prop:convex-slopes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConvexOn.slope_lt_leftDeriv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Deriv.lean",
+  "kind": "lemma",
+  "line": 796,
+  "labels": [
+   "thm:convex-one-sided-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "StrictConvexOn.strictMonoOn_deriv",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Deriv.lean",
@@ -94913,7 +95288,8 @@
   "kind": "theorem",
   "line": 328,
   "labels": [
-   "prop:order-topology-subspace"
+   "prop:order-topology-subspace",
+   "thm:derivative-inverse-function"
   ],
   "sha256": null,
   "group": 2,
@@ -108640,6 +109016,20 @@
   "review": "Mathlib"
  },
  {
+  "decl": "UniqueDiffWithinAt.eq_deriv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/Deriv/Basic.lean",
+  "kind": "theorem",
+  "line": 249,
+  "labels": [
+   "def:derivative",
+   "thm:darboux"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Unitary.argSelfAdjoint",
   "source": "mathlib",
   "file": "Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean",
@@ -115898,6 +116288,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "contDiffOn_infty",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/ContDiff/Defs.lean",
+  "kind": "theorem",
+  "line": 549,
+  "labels": [
+   "def:higher-frechet-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "contDiffOn_nat_iff_continuousOn_differentiableOn_deriv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/IteratedDeriv/Defs.lean",
+  "kind": "theorem",
+  "line": 177,
+  "labels": [
+   "def:higher-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "contDiffOn_succ_iff_fderiv_of_isOpen",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Calculus/ContDiff/Defs.lean",
@@ -115944,6 +116360,19 @@
   "line": 63,
   "labels": [
    "def:continuous-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "continuousAt_dslope_same",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/DSlope.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "prop:differentiable-continuous"
   ],
   "sha256": null,
   "group": 2,
@@ -116953,6 +117382,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "convexOn_univ_norm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/Convex.lean",
+  "kind": "theorem",
+  "line": 55,
+  "labels": [
+   "ex:convex-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "convex_setOfPred_holderWith",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Holder.lean",
@@ -117808,6 +118250,32 @@
   "line": 516,
   "labels": [
    "thm:mean-value-inequality-normed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dslope",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/DSlope.lean",
+  "kind": "def",
+  "line": 41,
+  "labels": [
+   "prop:differentiable-continuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dslope_same",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/DSlope.lean",
+  "kind": "theorem",
+  "line": 45,
+  "labels": [
+   "prop:differentiable-continuous"
   ],
   "sha256": null,
   "group": 2,
@@ -119886,13 +120354,13 @@
   "review": "Mathlib"
  },
  {
-  "decl": "hasDerivAt_of_hasDerivAt_of_ne",
+  "decl": "hasDerivAt_taylorWithinEval_succ",
   "source": "mathlib",
-  "file": "Mathlib/Analysis/Calculus/FDeriv/Extend.lean",
+  "file": "Mathlib/Analysis/Calculus/Taylor.lean",
   "kind": "theorem",
-  "line": 179,
+  "line": 226,
   "labels": [
-   "cor:limit-of-derivatives"
+   "prop:taylor-polynomial-derivatives"
   ],
   "sha256": null,
   "group": 2,
@@ -119905,7 +120373,8 @@
   "kind": "theorem",
   "line": 110,
   "labels": [
-   "cor:limit-of-derivatives"
+   "cor:limit-of-derivatives",
+   "thm:darboux"
   ],
   "sha256": null,
   "group": 2,
@@ -119918,7 +120387,8 @@
   "kind": "theorem",
   "line": 144,
   "labels": [
-   "cor:limit-of-derivatives"
+   "cor:limit-of-derivatives",
+   "thm:darboux"
   ],
   "sha256": null,
   "group": 2,
@@ -119958,6 +120428,19 @@
   "line": 64,
   "labels": [
    "def:derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "hasDerivWithinAt_pow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/Deriv/Pow.lean",
+  "kind": "theorem",
+  "line": 136,
+  "labels": [
+   "prop:derivative-rules"
   ],
   "sha256": null,
   "group": 2,
@@ -120023,6 +120506,19 @@
   "line": 645,
   "labels": [
    "prop:inversion-differentiable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "hasFDerivAt_update",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/FDeriv/Pi.lean",
+  "kind": "theorem",
+  "line": 25,
+  "labels": [
+   "thm:partial-derivatives"
   ],
   "sha256": null,
   "group": 2,
@@ -123098,19 +123594,6 @@
   "line": 502,
   "labels": [
    "prop:open-map-criteria"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
-  "decl": "isOpenMap_of_hasStrictFDerivAt_equiv",
-  "source": "mathlib",
-  "file": "Mathlib/Analysis/Calculus/InverseFunctionTheorem/FDeriv.lean",
-  "kind": "theorem",
-  "line": 205,
-  "labels": [
-   "cor:diffeomorphisms"
   ],
   "sha256": null,
   "group": 2,
@@ -126568,6 +127051,33 @@
   "review": "Mathlib"
  },
  {
+  "decl": "norm_sub_le_mul_volume_of_norm_deriv_le_of_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/DistLEIntegral.lean",
+  "kind": "lemma",
+  "line": 85,
+  "labels": [
+   "thm:mean-value-inequality",
+   "thm:mean-value-inequality-normed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "norm_sub_le_mul_volume_of_norm_lineDeriv_le",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/DistLEIntegral.lean",
+  "kind": "lemma",
+  "line": 122,
+  "labels": [
+   "thm:mean-value-inequality-normed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "norm_sub_sq",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/Basic.lean",
@@ -126647,11 +127157,11 @@
   "review": "Mathlib"
  },
  {
-  "decl": "not_differentiableAt_of_local_left_inverse_hasDerivAt_zero",
+  "decl": "not_differentiableWithinAt_of_local_left_inverse_hasDerivWithinAt_zero",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Calculus/Deriv/Inverse.lean",
   "kind": "theorem",
-  "line": 173,
+  "line": 166,
   "labels": [
    "thm:derivative-inverse-function"
   ],
@@ -129594,6 +130104,7 @@
   "kind": "theorem",
   "line": 445,
   "labels": [
+   "thm:darboux",
    "thm:derivative-monotone"
   ],
   "sha256": null,
@@ -129672,7 +130183,21 @@
   "kind": "theorem",
   "line": 377,
   "labels": [
+   "thm:darboux",
    "thm:derivative-monotone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "sub_smul_dslope",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/DSlope.lean",
+  "kind": "theorem",
+  "line": 73,
+  "labels": [
+   "prop:differentiable-continuous"
   ],
   "sha256": null,
   "group": 2,
@@ -130135,19 +130660,6 @@
   "review": "Mathlib"
  },
  {
-  "decl": "taylorWithinEval_succ",
-  "source": "mathlib",
-  "file": "Mathlib/Analysis/Calculus/Taylor.lean",
-  "kind": "theorem",
-  "line": 88,
-  "labels": [
-   "def:taylor-polynomial"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
   "decl": "taylor_isLittleO",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Calculus/Taylor.lean",
@@ -130207,6 +130719,19 @@
   "line": 269,
   "labels": [
    "thm:taylor-peano"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "taylor_within_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/Taylor.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "def:taylor-polynomial"
   ],
   "sha256": null,
   "group": 2,
@@ -132393,6 +132918,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Complex.tendsto_sum_range_taylorSeries_neg_log",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/SpecialFunctions/Complex/Log/UnitCircle.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "ex:taylor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContDiffOn.exists_isOpen_contDiffOn_implicitFunction",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/ImplicitFunction/Basic.lean",
+  "kind": "theorem",
+  "line": 132,
+  "labels": [
+   "thm:implicit-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "ContDiffOn.hasWeakFDerivOn_fderiv",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Basic.lean",
@@ -132835,6 +133386,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "DifferentiableAt.fderiv_clm_inverse",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/ContinuousLinearMapInverse.lean",
+  "kind": "theorem",
+  "line": 321,
+  "labels": [
+   "prop:inversion-differentiable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "FirstOrder.Language.BoundedFormulaInf",
   "source": "tauceti",
   "file": "TauCeti/ModelTheory/Infinitary/Syntax.lean",
@@ -132855,6 +133419,32 @@
   "line": 94,
   "labels": [
    "def:infinitary-logic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "HasFDerivAt.clm_inverse_of_completeSpace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/ContinuousLinearMapInverse.lean",
+  "kind": "theorem",
+  "line": 311,
+  "labels": [
+   "prop:inversion-differentiable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "HasStrictFDerivAt.continuousAt_of_eventually_hasFDerivAt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/ContDiff/Differentiable.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "thm:continuous-derivatives"
   ],
   "sha256": null,
   "group": 2,
@@ -139031,6 +139621,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.contDiffOn_one_of_hasDerivAt_single",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/FDeriv/PartialDerivatives.lean",
+  "kind": "theorem",
+  "line": 279,
+  "labels": [
+   "thm:partial-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.continuousAt_powerMean_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/MeanInequalities/PowerMean.lean",
+  "kind": "theorem",
+  "line": 368,
+  "labels": [
+   "thm:power-means"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.continuousOn_fderiv_single_of_contDiffOn",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/FDeriv/PartialDerivatives.lean",
+  "kind": "theorem",
+  "line": 344,
+  "labels": [
+   "thm:partial-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.countable_infEquivAt_nat_iff_iso",
   "source": "tauceti",
   "file": "TauCeti/ModelTheory/BackAndForth/Karp.lean",
@@ -139038,6 +139667,19 @@
   "line": 397,
   "labels": [
    "lem:karp"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.deriv_deriv_nonneg_of_isLocalMin",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/DerivativeTest.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "thm:higher-derivative-test"
   ],
   "sha256": null,
   "group": 2,
@@ -139109,6 +139751,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.eq_zero_of_isBigO_sum_pow_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Asymptotics/TruncatedPowerSeries.lean",
+  "kind": "theorem",
+  "line": 189,
+  "labels": [
+   "thm:taylor-peano"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.eq_zero_of_trace_iteratedGradient_eq_zero_of_hasC11GraphBoundary",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/Regularity/Hessian/Dirichlet/Existence.lean",
@@ -139116,6 +139771,32 @@
   "line": 450,
   "labels": [
    "cor:poisson-regularity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.eventually_gt_of_deriv_deriv_neg",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/DerivativeTest.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "thm:higher-derivative-test"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.eventually_lt_of_deriv_deriv_pos",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/DerivativeTest.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "thm:higher-derivative-test"
   ],
   "sha256": null,
   "group": 2,
@@ -139474,6 +140155,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.hasDerivAt_single_of_differentiableAt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/FDeriv/PartialDerivatives.lean",
+  "kind": "theorem",
+  "line": 335,
+  "labels": [
+   "thm:partial-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.hasRNP_iff_forall_locallyLipschitz_ae_differentiableAt",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/VectorMeasure/RadonNikodymProperty/LipschitzCurve.lean",
@@ -139481,6 +140175,19 @@
   "line": 202,
   "labels": [
    "ex:lipschitz-no-weak-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.hasStrictFDerivAt_of_hasDerivAt_single",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/FDeriv/PartialDerivatives.lean",
+  "kind": "theorem",
+  "line": 267,
+  "labels": [
+   "thm:partial-derivatives"
   ],
   "sha256": null,
   "group": 2,
@@ -139826,6 +140533,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isLittleO_atTop_of_hasDerivAt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/Deriv/Growth.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "thm:lhopital"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isLittleO_map_val_atTop_of_hasDerivAt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/Deriv/Growth.lean",
+  "kind": "theorem",
+  "line": 67,
+  "labels": [
+   "thm:lhopital"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isLittleO_sub_taylor_two_of_hasFDerivAt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/SecondOrderExpansion.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "thm:taylor-peano"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.lowerSemicontinuous_norm_rpow_comp_toWeakSpace_symm",
   "source": "tauceti",
   "file": "TauCeti/Analysis/LocallyConvex/WeakSpace/Norm.lean",
@@ -139904,6 +140650,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.norm_map_add_sub_sum_iteratedFDeriv_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/Taylor/Integral.lean",
+  "kind": "theorem",
+  "line": 161,
+  "labels": [
+   "thm:taylor-bound"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.norm_normedBumpLp_le_one",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean",
@@ -139911,6 +140670,19 @@
   "line": 182,
   "labels": [
    "lem:mollification"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.norm_sub_taylorWithinEval_Icc_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/Taylor/Basic.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "thm:taylor-bound"
   ],
   "sha256": null,
   "group": 2,
@@ -140099,6 +140871,58 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.powerMean",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/MeanInequalities/PowerMean.lean",
+  "kind": "def",
+  "line": 81,
+  "labels": [
+   "thm:power-means"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.powerMean_def",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/MeanInequalities/PowerMean.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "thm:power-means"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.powerMean_eq_powerMean_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/MeanInequalities/PowerMean.lean",
+  "kind": "theorem",
+  "line": 341,
+  "labels": [
+   "thm:power-means"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.powerMean_le_powerMean",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/MeanInequalities/PowerMean.lean",
+  "kind": "theorem",
+  "line": 331,
+  "labels": [
+   "thm:power-means"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.realize_scottSentence_iff",
   "source": "tauceti",
   "file": "TauCeti/ModelTheory/Scott/Isomorphism.lean",
@@ -140236,6 +141060,19 @@
   "line": 212,
   "labels": [
    "lem:mollification"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.tendsto_powerMean_atTop_atBot",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/MeanInequalities/PowerMean.lean",
+  "kind": "theorem",
+  "line": 555,
+  "labels": [
+   "thm:power-means"
   ],
   "sha256": null,
   "group": 2,

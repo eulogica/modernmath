@@ -239,6 +239,9 @@ differentiable at the given point are those of Mathlib.
 
 % formalisation-note
 
-The files and folders of Mathlib that are named here are in the folder `Mathlib/Analysis/Calculus`. The inverse function theorem is in the folder `InverseFunctionTheorem`, by Yury Kudryashov and Sébastien Gouëzel. The maps in {prf:ref}`lem-perturbed-isomorphism` are called `ApproximatesLinearOn` there. The implicit function theorem is in the
-file `Implicit.lean` by Yury Kudryashov, for surjective derivatives with a complemented kernel, and in the folder `ImplicitFunction` by A. Tucker, where the case of a map on a product is deduced. The theorem on Lagrange multipliers is in
-`LagrangeMultipliers.lean` by Yury Kudryashov. All these results are proved for maps that are strictly differentiable at one point.
+The files and folders of Mathlib that are named here are in the folder `Mathlib/Analysis/Calculus`. The inverse function theorem is in the folder `InverseFunctionTheorem`, by Yury Kudryashov and Sébastien Gouëzel and, for maps of class $C^k$, by Heather Macbeth. The maps in {prf:ref}`lem-perturbed-isomorphism` are called `ApproximatesLinearOn` there. The implicit function theorem is in the
+file `Implicit.lean` by Yury Kudryashov, for surjective derivatives with a complemented kernel, and in the folder `ImplicitFunction` by A. Tucker, where the case of a map on a product is deduced. For maps of class $C^k$ it is in `ImplicitContDiff.lean` by Winston Yin. The theorem on Lagrange multipliers is in
+`LagrangeMultipliers.lean` by Yury Kudryashov. Except for the versions for the classes $C^k$, these theorems are proved for maps that are strictly differentiable at one point.
+
+Two parts of this page were not found in Mathlib, but they are in Tau Ceti, in the folder `TauCeti/Analysis/Calculus`, by the Tau Ceti contributors. The formula for the derivative of the inversion on $B(X,Y)$ ({prf:ref}`prop-inversion-differentiable`) is in
+`ContinuousLinearMapInverse.lean`, and that for a map of class $C^\infty$ the implicit function is of class $C^\infty$ on a neighbourhood of the point ({prf:ref}`thm-implicit-function`(2)) is in `ImplicitFunction/Basic.lean`.

@@ -259,6 +259,8 @@ decreasing functions consider $-f$. A constant function is increasing and decrea
    $\cos'=-\sin$, and $\sin'=\cos$.
 1. There is a least number $\pi>0$ with $\sin\pi=0$. We have $\sin t>0$ for $0<t<\pi$, and $\exp(i\pi)=-1$. The function $\exp\colon\mathbb{C}\to\mathbb{C}$ has the
    period $2\pi i$, that is, $\exp(z+2\pi i)=\exp(z)$ for all $z\in\mathbb{C}$, and $\exp(z)=1$ if and only if $z=2\pi ik$ with $k\in\mathbb{Z}$.
+1. We have $\cos\frac\pi2=0$, and $\cos t>0$ for $|t|<\frac\pi2$. The function $t\mapsto\exp(it)$ is a bijection from $[0,2\pi)$ onto the set of the complex
+   numbers of absolute value $1$.
 :::
 
 :::{prf:proof}
@@ -291,6 +293,14 @@ By {prf:ref}`thm-derivative-monotone`(2), $\cos$ is strictly decreasing on $[0,\
 {prf:ref}`thm-exponential-sum` it follows that $\exp(2\pi i)=(-1)^2=1$ and $\exp(z+2\pi i)=\exp(z)$. In particular $\exp(2\pi ik)=1$ for $k\in\mathbb{Z}$. Conversely, let $\exp(z)=1$ and
 $z=x+iy$ with $x,y\in\mathbb{R}$. Then $1=|\exp(x)\exp(iy)|=\exp(x)$ by (4), and so $x=0$ by (1). Let $y=2\pi k+s$ with $k\in\mathbb{Z}$ and $0\le s<2\pi$. Then $\exp(is/2)^2=\exp(is)=1$, so
 $\exp(is/2)=\pm1$ and $\sin(s/2)=0$. Since $0\le s/2<\pi$, this gives $s=0$.
+
+(6) By (5) we have $\exp(i\frac\pi2)^2=\exp(i\pi)=-1$. So $\exp(i\frac\pi2)=\pm i$, and $\cos\frac\pi2=0$. The function $\cos$ is even, because $\exp(-it)$ is the complex conjugate of $\exp(it)$. It is
+strictly decreasing on $[0,\pi]$ by {prf:ref}`thm-derivative-monotone`(2), because $\cos'=-\sin$ is negative on $(0,\pi)$. So $\cos t>\cos\frac\pi2=0$ for $0\le t<\frac\pi2$, and hence for $|t|<\frac\pi2$.
+
+By (4) we have $|\exp(it)|=1$ for all $t\in\mathbb{R}$. Let $a,b\in\mathbb{R}$ with $a^2+b^2=1$. Since $\cos0=1$ and $\cos\pi=-1$, there is $t\in[0,\pi]$ with $\cos t=a$ by
+{prf:ref}`thm-intermediate-value-order`(2). Then $\sin t\ge0$ by (5) and $\sin^2t=1-a^2=b^2$ by (4), so $\sin t=|b|$. If $b\ge0$, this says that $\exp(it)=a+ib$. If $b<0$, then $\sin t\ne0$, so $0<t<\pi$ and
+$\pi<2\pi-t<2\pi$, and $\exp(i(2\pi-t))=\exp(-it)=a-i|b|=a+ib$. So every complex number of absolute value $1$ is a value of the function on $[0,2\pi)$. Finally, let $0\le s\le t<2\pi$ and $\exp(is)=\exp(it)$. Then
+$\exp(i(t-s))=1$, so $t-s$ is an integer multiple of $2\pi$ by (5). Since $0\le t-s<2\pi$, this gives $s=t$.
 :::
 
 :::{prf:theorem} Mean value inequality
@@ -435,9 +445,12 @@ is proved without linear functionals.
 % formalisation-note
 
 The files of Mathlib that are named here are in the folder `Mathlib/Analysis/Calculus`. The derivative is defined in `Deriv/Basic.lean`
-for functions on a nontrivially normed field with values in a normed space over it. The function `deriv f` has the value $0$ at the points at which $f$ is not differentiable, and the predicate `HasDerivAt` says that
+for functions on a nontrivially normed field with values in a topological vector space over it. The function `deriv f` has the value $0$ at the points at which $f$ is not differentiable, and the predicate `HasDerivAt` says that
 $f$ is differentiable with a given derivative. Derivatives relative to a subset, such as the interval $I$, are `HasDerivWithinAt` and
-`derivWithin`. The theorems of this page are in the files
+`derivWithin`. Most theorems of this page are in the files
 `LocalExtr/Rolle.lean` by Yury Kudryashov and Anatole Dedecker, `MeanValue.lean` and `Deriv/MeanValue.lean` by Sébastien Gouëzel and Yury Kudryashov,
-`Darboux.lean` by Yury Kudryashov, `LHopital.lean` by Anatole Dedecker, and `FDeriv/Extend.lean` by Sébastien Gouëzel. There L'Hôpital's rule is proved for quotients of the form $\frac00$. The case (2) of
-{prf:ref}`thm-lhopital`, in which the denominator tends to $\pm\infty$, was not found in Mathlib.
+`Darboux.lean` by Yury Kudryashov, `LHopital.lean` by Anatole Dedecker, and `FDeriv/Extend.lean` by Sébastien Gouëzel. The chain rule, the derivative of the inverse function, and local extrema are in `Deriv/Comp.lean`, `Deriv/Inverse.lean`, and
+`LocalExtr/Basic.lean`. The functions in {prf:ref}`prop-exponential-logarithm-powers` are treated in the folder `Mathlib/Analysis/SpecialFunctions`.
+
+L'Hôpital's rule is proved in Mathlib for quotients of the form $\frac00$. The case (2) of
+{prf:ref}`thm-lhopital`, in which the denominator tends to $\pm\infty$, was not found in Mathlib. For the limit $0$ it is in Tau Ceti, in the file `TauCeti/Analysis/Calculus/Deriv/Growth.lean` by the Tau Ceti contributors.

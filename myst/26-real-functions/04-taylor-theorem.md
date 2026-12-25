@@ -244,3 +244,7 @@ In Mathlib, Taylor polynomials are treated in the file `Taylor.lean` of the fold
 points where they do not exist. The file contains the theorem with the three remainders and a bound for functions with values in a normed space, with the
 constant $\frac C{n!}$ in place of $\frac C{(n+1)!}$. The test with the second derivative is in the file `DerivativeTest.lean` in the same folder. The function in
 {prf:ref}`ex-taylor`(3) is studied in the file `SmoothTransition.lean` on special functions.
+
+Some parts of this page were not found in Mathlib, but they are in Tau Ceti, in the folder `TauCeti/Analysis/Calculus`. The bound for functions of class $C^{n+1}$ with values in a normed space and with the constant $\frac C{(n+1)!}$ is in the
+files `Taylor/Basic.lean` and `Taylor/Integral.lean`, and the case $n=2$ of {prf:ref}`thm-taylor-peano` is in `SecondOrderExpansion.lean`, by the Tau Ceti contributors. The test with the second derivative for strict extrema is in
+`DerivativeTest.lean` by the Tau Ceti contributors, Axel Delaval, Zhiyuan Zhang, Leheng Chen, Giada Franz, and Riccardo Brasca. The test with derivatives of order $n>2$ was found in neither library.

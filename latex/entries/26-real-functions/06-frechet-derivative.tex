@@ -360,8 +360,11 @@ Theorem~\ref{thm:continuous-derivatives}(2). The case of maps between the spaces
 
 % formalisation-note
 
-In Mathlib the derivative is defined in the folder \texttt{Mathlib/Analysis/Calculus/FDeriv}, for maps between normed spaces over a nontrivially normed field, by Jeremy Avigad, Sébastien Gouëzel, and Yury Kudryashov. The
+In Mathlib the derivative is defined in the folder \texttt{Mathlib/Analysis/Calculus/FDeriv}, for maps between topological vector spaces over a nontrivially normed field, by Jeremy Avigad, Sébastien Gouëzel, and Yury Kudryashov. The
 function \texttt{fderiv} has the value $0$ at points at which the map is not differentiable. The predicate \texttt{HasStrictFDerivAt} is the strict differentiability of this page. The mean value inequality is in the
 file \texttt{MeanValue.lean} by Sébastien Gouëzel and Yury Kudryashov, the symmetry of the second derivative in \texttt{FDeriv/Symmetric.lean} by Sébastien Gouëzel, and the theorem on partial derivatives, for products of two spaces, in
 \texttt{FDeriv/Partial.lean} by A. Tucker. The classes $C^k$ are defined there by Taylor series, in the folder \texttt{ContDiff}, and \texttt{ContDiff} is shown to be equivalent to the inductive condition of
 Definition~\ref{def:higher-frechet-derivatives}.
+
+Two parts of this page were not found in Mathlib, but they are in Tau Ceti, in the folder \texttt{TauCeti/Analysis/Calculus}, by the Tau Ceti contributors. That a strict derivative is continuous at its point (Theorem~\ref{thm:continuous-derivatives}(2)) is in
+\texttt{ContDiff/Differentiable.lean}, and Theorem~\ref{thm:partial-derivatives}(3) for maps on $\mathbb{R}^n$ is in \texttt{FDeriv/PartialDerivatives.lean}.

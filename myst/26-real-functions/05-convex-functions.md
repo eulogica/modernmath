@@ -347,7 +347,8 @@ derivatives of convex functions (Section 4.1, p. 85 of {cite}`BenyaminiLindenstr
 
 % formalisation-note
 
-In Mathlib, convex functions are defined on convex subsets of modules over an ordered field, in the file `Function.lean` of the folder `Mathlib/Analysis/Convex`. The results on slopes and derivatives are in the files
+In Mathlib, convex functions are defined on convex subsets of modules over an ordered semiring, in the file `Function.lean` of the folder `Mathlib/Analysis/Convex`. The results on slopes and derivatives are in the files
 `Slope.lean` by Yury Kudryashov and Malo Jaffré and `Deriv.lean` by Sébastien Gouëzel, Yury Kudryashov, and David Loeffler, and Jensen's inequality is in `Jensen.lean` by Alexander Bentkamp and Yury Kudryashov,
-in the same folder. The inequalities for sums are in the files `MeanInequalities.lean` and `MeanInequalitiesPow.lean` by Yury Kudryashov, Sébastien Gouëzel, Rémy Degenne, and, for the first file, Jireh Loreaux. That a convex function is differentiable outside a countable set, the
-cases of equality in the inequalities of Hölder and Minkowski, and the full comparison of power means were not found in Mathlib.
+in the same folder. The inequalities for sums are in the files `MeanInequalities.lean` and `MeanInequalitiesPow.lean` by Yury Kudryashov, Sébastien Gouëzel, Rémy Degenne, and, for the first file, Jireh Loreaux. The full
+comparison of power means was not found in Mathlib, but it is in Tau Ceti, in the file `TauCeti/Analysis/MeanInequalities/PowerMean.lean` by the Tau Ceti contributors. That a convex function is differentiable outside a countable set, and the
+cases of equality in the inequalities of Hölder and Minkowski, were found in neither library.
