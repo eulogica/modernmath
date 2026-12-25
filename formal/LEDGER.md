@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 10175 | 844 | 0 | 11019 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 10209 | 844 | 0 | 11053 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -996,6 +996,23 @@ group.
 | `CompletelyRegularSpace.instRegularSpace` | Mathlib | instance | `Mathlib/Topology/Separation/CompletelyRegular.lean`, line 85 | `prop:completely-regular` | Mathlib |  |
 | `CompletelyRegularSpace.of_isTopologicalBasis_clopens` | Mathlib | theorem | `Mathlib/Topology/Separation/CompletelyRegular.lean`, line 204 | `prop:zero-dimensional-spaces` | Mathlib |  |
 | `CompletelyRegularSpace.zeroDimensionalSpace_of_cardinalMk_lt_continuum` | Mathlib | theorem | `Mathlib/Topology/Separation/CompletelyRegular.lean`, line 210 | `prop:small-completely-regular`, `prop:totally-separated-spaces` | Mathlib |  |
+| `Complex.Gamma` | Mathlib | def | `Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean`, line 287 | `def:gamma-integral` | Mathlib |  |
+| `Complex.GammaIntegral` | Mathlib | def | `Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean`, line 110 | `def:gamma-integral` | Mathlib |  |
+| `Complex.GammaIntegral_convergent` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean`, line 87 | `prop:gamma-integral-converges` | Mathlib |  |
+| `Complex.GammaSeq` | Mathlib | def | `Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean`, line 230 | `thm:gamma-limit` | Mathlib |  |
+| `Complex.GammaSeq_tendsto_Gamma` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean`, line 332 | `thm:gamma-limit` | Mathlib |  |
+| `Complex.Gamma_add_one` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean`, line 312 | `thm:gamma-functional-equation` | Mathlib |  |
+| `Complex.Gamma_eq_integral` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean`, line 319 | `def:gamma-integral` | Mathlib |  |
+| `Complex.Gamma_mul_Gamma_eq_betaIntegral` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean`, line 124 | `thm:beta-gamma` | Mathlib |  |
+| `Complex.Gamma_mul_Gamma_one_sub` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean`, line 395 | `thm:gamma-reflection` | Mathlib |  |
+| `Complex.Gamma_nat_eq_factorial` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean`, line 325 | `prop:gamma-factorial` | Mathlib |  |
+| `Complex.Gamma_neg_nat_eq_zero` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean`, line 344 | `def:gamma-integral`, `thm:gamma-poles` | Mathlib |  |
+| `Complex.Gamma_ofReal` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean`, line 419 | `thm:gamma-functional-equation` | Mathlib |  |
+| `Complex.Gamma_one` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean`, line 323 | `thm:gamma-functional-equation` | Mathlib |  |
+| `Complex.Gamma_zero` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean`, line 340 | `def:gamma-integral` | Mathlib |  |
+| `Complex.betaIntegral` | Mathlib | def | `Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean`, line 60 | `def:beta-integral` | Mathlib |  |
+| `Complex.betaIntegral_convergent` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean`, line 78 | `prop:beta-integral-converges` | Mathlib |  |
+| `Complex.betaIntegral_eval_nat_add_one_right` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean`, line 199 | `prop:beta-positive-integer` | Mathlib |  |
 | `Complex.isAddQuotientCoveringMap_exp` | Mathlib | theorem | `Mathlib/Analysis/Complex/CoveringMap.lean`, line 35 | `ex:quotient-covering-maps` | Mathlib |  |
 | `Complex.isAlgClosed` | Mathlib | instance | `Mathlib/Analysis/Complex/Polynomial/Basic.lean`, line 56 | `thm:lefschetz-principle` | Mathlib |  |
 | `Complex.isCoveringMapOn_exp` | Mathlib | theorem | `Mathlib/Analysis/Complex/CoveringMap.lean`, line 50 | `ex:covering-maps` | Mathlib |  |
@@ -1003,8 +1020,10 @@ group.
 | `Complex.isQuotientCoveringMap_npow` | Mathlib | theorem | `Mathlib/Analysis/Complex/CoveringMap.lean`, line 124 | `ex:covering-maps`, `ex:quotient-covering-maps` | Mathlib |  |
 | `Complex.isometryOfOrthonormal` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 887 | `ex:finite-orthonormal-bases` | Mathlib |  |
 | `Complex.isometryOfOrthonormal_apply` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 903 | `ex:finite-orthonormal-bases` | Mathlib |  |
+| `Complex.not_continuousAt_Gamma_neg_nat` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/Deriv.lean`, line 115 | `thm:gamma-poles` | Mathlib |  |
 | `Complex.orthonormalBasisOneI` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 860 | `ex:finite-orthonormal-bases` | Mathlib |  |
 | `Complex.subfield_eq_of_closed` | Mathlib | theorem | `Mathlib/Topology/Instances/Complex.lean`, line 32 | `thm:closed-subfields-complex` | Mathlib |  |
+| `Complex.tendsto_self_mul_Gamma_nhds_zero` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/Deriv.lean`, line 103 | `thm:gamma-poles` | Mathlib |  |
 | `Complex.uniformContinuous_ringHom_eq_id_or_conj` | Mathlib | theorem | `Mathlib/Topology/Instances/Complex.lean`, line 56 | `thm:closed-subfields-complex` | Mathlib |  |
 | `Composition` | Mathlib | structure | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 101 | `def:integer-composition` | Mathlib |  |
 | `Composition.append` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Composition.lean`, line 604 | `prop:composition-join-reverse` | Mathlib |  |
@@ -6666,9 +6685,23 @@ group.
 | `Rat.not_firstCountableTopology_opc` | Mathlib | theorem | `Mathlib/Topology/Instances/RatLemmas.lean`, line 73 | `thm:rationals-one-point` | Mathlib |  |
 | `Rat.not_secondCountableTopology_opc` | Mathlib | theorem | `Mathlib/Topology/Instances/RatLemmas.lean`, line 77 | `thm:rationals-one-point` | Mathlib |  |
 | `Rat.uniformSpace_eq` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/CompareReals.lean`, line 61 | `ex:completion-rationals` | Mathlib |  |
+| `Real.Gamma` | Mathlib | def | `Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean`, line 402 | `def:gamma-integral` | Mathlib |  |
+| `Real.GammaIntegral_convergent` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean`, line 66 | `prop:gamma-integral-converges` | Mathlib |  |
+| `Real.GammaSeq` | Mathlib | def | `Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean`, line 495 | `thm:gamma-limit` | Mathlib |  |
+| `Real.GammaSeq_tendsto_Gamma` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean`, line 499 | `thm:gamma-limit` | Mathlib |  |
+| `Real.Gamma_add_one` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean`, line 410 | `thm:gamma-functional-equation` | Mathlib |  |
+| `Real.Gamma_eq_integral` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean`, line 405 | `def:gamma-integral`, `prop:gamma-integral-converges` | Mathlib |  |
+| `Real.Gamma_mul_Gamma_add_half_of_pos` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/BohrMollerup.lean`, line 447 | `thm:legendre-duplication` | Mathlib |  |
+| `Real.Gamma_mul_Gamma_one_sub` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean`, line 509 | `thm:gamma-reflection` | Mathlib |  |
+| `Real.Gamma_nat_eq_factorial` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean`, line 422 | `prop:gamma-factorial` | Mathlib |  |
+| `Real.Gamma_neg_nat_eq_zero` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean`, line 439 | `def:gamma-integral`, `thm:gamma-poles` | Mathlib |  |
+| `Real.Gamma_one` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean`, line 416 | `thm:gamma-functional-equation` | Mathlib |  |
+| `Real.Gamma_pos_of_pos` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean`, line 443 | `prop:gamma-integral-converges`, `thm:gamma-functional-equation` | Mathlib |  |
+| `Real.Gamma_zero` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean`, line 433 | `def:gamma-integral` | Mathlib |  |
 | `Real.Lp.fourierTransformCLM` | Mathlib | def | `Mathlib/Analysis/Fourier/FourierTransform.lean`, line 536 | `def:fourier-transform` | Mathlib |  |
 | `Real.ball_eq_Ioo` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Pseudo/Defs.lean`, line 1181 | `ex:metric-spaces` | Mathlib |  |
 | `Real.closedBall_eq_Icc` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Pseudo/Defs.lean`, line 1189 | `ex:metric-spaces` | Mathlib |  |
+| `Real.convexOn_log_Gamma` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/BohrMollerup.lean`, line 111 | `thm:bohr-mollerup` | Mathlib |  |
 | `Real.diam_Icc` | Mathlib | theorem | `Mathlib/Topology/Instances/ENNReal/Lemmas.lean`, line 733 | `prop:bounded-real-sets` | Mathlib |  |
 | `Real.diam_Ico` | Mathlib | theorem | `Mathlib/Topology/Instances/ENNReal/Lemmas.lean`, line 736 | `prop:bounded-real-sets` | Mathlib |  |
 | `Real.diam_Ioc` | Mathlib | theorem | `Mathlib/Topology/Instances/ENNReal/Lemmas.lean`, line 739 | `prop:bounded-real-sets` | Mathlib |  |
@@ -6676,6 +6709,7 @@ group.
 | `Real.diam_eq` | Mathlib | theorem | `Mathlib/Topology/Instances/ENNReal/Lemmas.lean`, line 707 | `prop:bounded-real-sets` | Mathlib |  |
 | `Real.dist_eq` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Pseudo/Defs.lean`, line 1164 | `ex:metric-spaces` | Mathlib |  |
 | `Real.ediam_eq` | Mathlib | theorem | `Mathlib/Topology/Instances/ENNReal/Lemmas.lean`, line 694 | `prop:bounded-real-sets` | Mathlib |  |
+| `Real.eq_Gamma_of_log_convex` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gamma/BohrMollerup.lean`, line 307 | `thm:bohr-mollerup` | Mathlib |  |
 | `Real.exists_seq_rat_strictAnti_tendsto` | Mathlib | theorem | `Mathlib/Topology/Instances/Real/Lemmas.lean`, line 91 | `prop:rationals-irrationals-dense` | Mathlib |  |
 | `Real.exists_seq_rat_strictMono_tendsto` | Mathlib | theorem | `Mathlib/Topology/Instances/Real/Lemmas.lean`, line 87 | `prop:rationals-irrationals-dense` | Mathlib |  |
 | `Real.fourier_eq` | Mathlib | lemma | `Mathlib/Analysis/Fourier/FourierTransform.lean`, line 434 | `def:fourier-transform` | Mathlib |  |

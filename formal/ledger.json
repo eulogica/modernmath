@@ -12764,6 +12764,228 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Complex.Gamma",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+  "kind": "def",
+  "line": 287,
+  "labels": [
+   "def:gamma-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.GammaIntegral",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+  "kind": "def",
+  "line": 110,
+  "labels": [
+   "def:gamma-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.GammaIntegral_convergent",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "prop:gamma-integral-converges"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.GammaSeq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+  "kind": "def",
+  "line": 230,
+  "labels": [
+   "thm:gamma-limit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.GammaSeq_tendsto_Gamma",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+  "kind": "theorem",
+  "line": 332,
+  "labels": [
+   "thm:gamma-limit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.Gamma_add_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+  "kind": "theorem",
+  "line": 312,
+  "labels": [
+   "thm:gamma-functional-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.Gamma_eq_integral",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+  "kind": "theorem",
+  "line": 319,
+  "labels": [
+   "def:gamma-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.Gamma_mul_Gamma_eq_betaIntegral",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "thm:beta-gamma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.Gamma_mul_Gamma_one_sub",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+  "kind": "theorem",
+  "line": 395,
+  "labels": [
+   "thm:gamma-reflection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.Gamma_nat_eq_factorial",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+  "kind": "theorem",
+  "line": 325,
+  "labels": [
+   "prop:gamma-factorial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.Gamma_neg_nat_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+  "kind": "theorem",
+  "line": 344,
+  "labels": [
+   "def:gamma-integral",
+   "thm:gamma-poles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.Gamma_ofReal",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+  "kind": "theorem",
+  "line": 419,
+  "labels": [
+   "thm:gamma-functional-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.Gamma_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+  "kind": "theorem",
+  "line": 323,
+  "labels": [
+   "thm:gamma-functional-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.Gamma_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+  "kind": "theorem",
+  "line": 340,
+  "labels": [
+   "def:gamma-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.betaIntegral",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+  "kind": "def",
+  "line": 60,
+  "labels": [
+   "def:beta-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.betaIntegral_convergent",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "prop:beta-integral-converges"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.betaIntegral_eval_nat_add_one_right",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+  "kind": "theorem",
+  "line": 199,
+  "labels": [
+   "prop:beta-positive-integer"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Complex.isAddQuotientCoveringMap_exp",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Complex/CoveringMap.lean",
@@ -12856,6 +13078,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Complex.not_continuousAt_Gamma_neg_nat",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Deriv.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "thm:gamma-poles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Complex.orthonormalBasisOneI",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
@@ -12876,6 +13111,19 @@
   "line": 32,
   "labels": [
    "thm:closed-subfields-complex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.tendsto_self_mul_Gamma_nhds_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Deriv.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "thm:gamma-poles"
   ],
   "sha256": null,
   "group": 2,
@@ -86866,6 +87114,178 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.Gamma",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+  "kind": "def",
+  "line": 402,
+  "labels": [
+   "def:gamma-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.GammaIntegral_convergent",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+  "kind": "theorem",
+  "line": 66,
+  "labels": [
+   "prop:gamma-integral-converges"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.GammaSeq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+  "kind": "def",
+  "line": 495,
+  "labels": [
+   "thm:gamma-limit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.GammaSeq_tendsto_Gamma",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+  "kind": "theorem",
+  "line": 499,
+  "labels": [
+   "thm:gamma-limit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.Gamma_add_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+  "kind": "theorem",
+  "line": 410,
+  "labels": [
+   "thm:gamma-functional-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.Gamma_eq_integral",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+  "kind": "theorem",
+  "line": 405,
+  "labels": [
+   "def:gamma-integral",
+   "prop:gamma-integral-converges"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.Gamma_mul_Gamma_add_half_of_pos",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/BohrMollerup.lean",
+  "kind": "theorem",
+  "line": 447,
+  "labels": [
+   "thm:legendre-duplication"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.Gamma_mul_Gamma_one_sub",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+  "kind": "theorem",
+  "line": 509,
+  "labels": [
+   "thm:gamma-reflection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.Gamma_nat_eq_factorial",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+  "kind": "theorem",
+  "line": 422,
+  "labels": [
+   "prop:gamma-factorial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.Gamma_neg_nat_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+  "kind": "theorem",
+  "line": 439,
+  "labels": [
+   "def:gamma-integral",
+   "thm:gamma-poles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.Gamma_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+  "kind": "theorem",
+  "line": 416,
+  "labels": [
+   "thm:gamma-functional-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.Gamma_pos_of_pos",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+  "kind": "theorem",
+  "line": 443,
+  "labels": [
+   "prop:gamma-integral-converges",
+   "thm:gamma-functional-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.Gamma_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+  "kind": "theorem",
+  "line": 433,
+  "labels": [
+   "def:gamma-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.Lp.fourierTransformCLM",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Fourier/FourierTransform.lean",
@@ -86899,6 +87319,19 @@
   "line": 1189,
   "labels": [
    "ex:metric-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.convexOn_log_Gamma",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/BohrMollerup.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "thm:bohr-mollerup"
   ],
   "sha256": null,
   "group": 2,
@@ -86990,6 +87423,19 @@
   "line": 694,
   "labels": [
    "prop:bounded-real-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.eq_Gamma_of_log_convex",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gamma/BohrMollerup.lean",
+  "kind": "theorem",
+  "line": 307,
+  "labels": [
+   "thm:bohr-mollerup"
   ],
   "sha256": null,
   "group": 2,
