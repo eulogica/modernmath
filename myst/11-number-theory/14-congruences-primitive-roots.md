@@ -286,8 +286,8 @@ Chinese work of Sun-Tsu, which he places in about the first century. He attribut
 of the rule to moduli that need not be relatively prime to Yih-hing, a priest of the early eighth
 century, and he describes the method that Ch'in Chiu-shao gave in about 1247 for any number of
 moduli that are relatively prime in pairs. In Europe, a German manuscript of the fifteenth century
-proved a corresponding general rule, Beveridge gave the rule for two and for three relatively
-prime moduli in 1669, and Euler gave it for any number of them at the end of a paper for the years
+proved a general rule that corresponds to the Chinese one, Beveridge gave the rule for two and for
+three relatively prime moduli in 1669, and Euler gave it for any number of them at the end of a paper for the years
 1734 and 1735 (Chapter II, pp. 57–61 of {cite}`Dickson1920`; pp. 19–20 of {cite}`Euler1849`).
 Gauss treats arbitrary moduli, then moduli that are relatively prime in pairs, and the same rule
 for them (Arts. 32–36 of {cite}`Gauss1801`).

@@ -293,8 +293,8 @@ is not a primitive root modulo $n$.
 Dickson reports a rule for finding a number from its remainders modulo $3$, $5$, and $7$ in the Chinese work of Sun-Tsu, which he places in
 about the first century. He attributes the extension of the rule to moduli that need not be relatively prime to Yih-hing, a priest of the
 early eighth century, and he describes the method that Ch'in Chiu-shao gave in about 1247 for any number of moduli that are relatively prime
-in pairs. In Europe, a German manuscript of the fifteenth century proved a corresponding general rule, Beveridge gave the rule for two and
-for three relatively prime moduli in 1669, and Euler gave it for any number of them at the end of a paper for the years 1734 and 1735
+in pairs. In Europe, a German manuscript of the fifteenth century proved a general rule that corresponds to the Chinese one, Beveridge gave
+the rule for two and for three relatively prime moduli in 1669, and Euler gave it for any number of them at the end of a paper for the years 1734 and 1735
 \cite[Chapter~II, pp.~57--61]{Dickson1920}, \cite[pp.~19--20]{Euler1849}. Gauss treats arbitrary moduli, then moduli that are relatively
 prime in pairs, and the same rule for them \cite[Arts.~32--36]{Gauss1801}.
 
@@ -319,12 +319,12 @@ primitive roots modulo a prime number, as products of integers whose orders are 
 % formalisation-note
 
 The results of this page are formalised in Mathlib. The ring of residue classes is the type \texttt{ZMod n}. The Chinese remainder theorem
-is in \texttt{Mathlib/Data/ZMod/Basic.lean} by Chris Hughes, for two moduli, and in \texttt{Mathlib/Data/ZMod/QuotientRing.lean} by Anne
-Baanen, for finitely many. Euler's totient function is in \texttt{Mathlib/Data/Nat/Totient.lean} by Chris Hughes, and the theorems of Fermat
-and Euler are in \texttt{Mathlib/FieldTheory/Finite/Basic.lean} by Chris Hughes, Joey van Langen, and Casper Putz. Wilson's theorem is in
-\texttt{Mathlib/NumberTheory/Wilson.lean} by John Nicol, Haobo Ma, and Wenlin Zhang. The orders of elements and the cyclic groups are
-treated in \texttt{Mathlib/GroupTheory/OrderOfElement.lean} by Johannes Hölzl and Julian Kuelshammer, and in
-\texttt{Mathlib/GroupTheory/SpecificGroups/Cyclic.lean} by Johannes Hölzl. The moduli with primitive roots are determined in
-\texttt{Mathlib/RingTheory/ZMod/UnitsCyclic.lean} by Antoine Chambert-Loir and Junyan Xu, where a primitive root is a generator of the group
+is in \nolinkurl{Mathlib/Data/ZMod/Basic.lean} by Chris Hughes, for two moduli, and in \nolinkurl{Mathlib/Data/ZMod/QuotientRing.lean} by Anne
+Baanen, for finitely many. Euler's totient function is in \nolinkurl{Mathlib/Data/Nat/Totient.lean} by Chris Hughes, and the theorems of Fermat
+and Euler are in \nolinkurl{Mathlib/FieldTheory/Finite/Basic.lean} by Chris Hughes, Joey van Langen, and Casper Putz. Wilson's theorem is in
+\nolinkurl{Mathlib/NumberTheory/Wilson.lean} by John Nicol, Haobo Ma, and Wenlin Zhang. The orders of elements and the cyclic groups are
+treated in \nolinkurl{Mathlib/GroupTheory/OrderOfElement.lean} by Johannes Hölzl and Julian Kuelshammer, and in
+\nolinkurl{Mathlib/GroupTheory/SpecificGroups/Cyclic.lean} by Johannes Hölzl. The moduli with primitive roots are determined in
+\nolinkurl{Mathlib/RingTheory/ZMod/UnitsCyclic.lean} by Antoine Chambert-Loir and Junyan Xu, where a primitive root is a generator of the group
 $(\mathbb{Z}/n\mathbb{Z})^\times$. The congruence for the powers of odd integers in Theorem~\ref{thm:units-power-of-two} comes from the
-values of the Carmichael function in \texttt{Mathlib/NumberTheory/ArithmeticFunction/Carmichael.lean} by Snir Broshi.
+values of the Carmichael function in \nolinkurl{Mathlib/NumberTheory/ArithmeticFunction/Carmichael.lean} by Snir Broshi.
