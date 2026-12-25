@@ -293,10 +293,10 @@ finitely generated. In her paper the primary ideals are defined as in
 {prf:ref}`def-primary-ideal`, every ideal is an intersection of finitely many irreducible ideals,
 these are primary, and the prime ideals of the components and the isolated components are
 determined by the ideal (Sections 2, 4, 5, and 7 of {cite}`Noether1921`). The ideal $(X^2,XY)$ is
-an example in this paper, which Noether owes to Hentzelt. She names Lasker and Macaulay as her
-predecessors for polynomial rings (Introduction of {cite}`Noether1921`). In 1927 she gave a
-simpler proof that every ideal is an intersection of primary ideals, which is due to Artin and
-also corrects an oversight in the first one (p. 27 and Section 6, pp. 45–48 of
+an example in this paper, and Noether writes that she owes it to Hentzelt. She names Lasker and
+Macaulay as her predecessors for polynomial rings (Introduction of {cite}`Noether1921`). In 1927
+she gave a simpler proof that every ideal is an intersection of primary ideals, which is due to
+Artin and also corrects an oversight in the first one (p. 27 and Section 6, pp. 45–48 of
 {cite}`Noether1927`).
 
 The text on this page follows the books of Atiyah and Macdonald (Chapter 4 of

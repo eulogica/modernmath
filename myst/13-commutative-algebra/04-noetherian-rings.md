@@ -325,11 +325,13 @@ He proved that an ideal that is equal to its radical is the intersection of the 
 are minimal over it, and that every prime ideal that contains the ideal contains one of these,
 which gives {prf:ref}`prop-minimal-primes` (Satz 4, p. 735 of {cite}`Krull1929`).
 
-The theorem that an Artinian ring is Noetherian was proved for commutative rings by Akizuki in
-1935 {cite:p}`Akizuki1935` and, for noncommutative rings, by Hopkins four years later
-{cite:p}`Hopkins1939`, according to the book of Matsumura (Theorem 3.2 and Remark, p. 16 of
-{cite}`Matsumura1986`). For noncommutative rings it is a part of {prf:ref}`thm-hopkins-levitzki`.
-The same book attributes {prf:ref}`thm-cohen-noetherian` to I. S. Cohen and
+Akizuki proved in 1935 that in a commutative ring with an element that is not a zero divisor the
+descending chain condition modulo every nonzero ideal implies the ascending chain condition (Satz
+A, p. 337 and pp. 342–345 of {cite}`Akizuki1935`). In particular every commutative Artinian ring
+is Noetherian. For noncommutative rings the theorem that an Artinian ring is Noetherian was proved
+by Hopkins four years later {cite:p}`Hopkins1939`, according to the book of Matsumura (Theorem 3.2
+and Remark, p. 16 of {cite}`Matsumura1986`); it is a part of {prf:ref}`thm-hopkins-levitzki`. The
+same book attributes {prf:ref}`thm-cohen-noetherian` to I. S. Cohen and
 {prf:ref}`thm-krull-intersection`(1) to Krull (Theorems 3.4 and 8.9 of {cite}`Matsumura1986`). The
 function $e^{-1/x^2}$ in {prf:ref}`ex-krull-intersection` is taken from the book of Atiyah and
 Macdonald, who consider the ring of all infinitely differentiable functions on the real line (p.

@@ -336,5 +336,5 @@ Minimal polynomials over integrally closed domains are in `Mathlib/FieldTheory/M
 and the integers of quadratic fields in `Mathlib/Algebra/QuadraticAlgebra/Int.lean` (by Xavier Roblot). Mathlib states the results for algebras over a ring rather than for subrings.
 
 The going down theorem is an instance without a name in Mathlib, so the link of {prf:ref}`thm-going-down` goes to its form in Tau Ceti, in `TauCeti/RingTheory/IntegralClosure/GoingDown.lean`.
-That the lengths of the chains of prime ideals have the same supremum in $A$ and in $B$ was not found in Mathlib, but it is in Tau Ceti, in `TauCeti/RingTheory/KrullDimension/Integral.lean`. The ring $k[T^2,T^3]$ is treated in
+That the lengths of the chains of prime ideals have the same supremum in $A$ and in $B$ was not found in Mathlib, but it is in Tau Ceti, in `TauCeti/RingTheory/KrullDimension/Integral.lean`. The ring $k[T^2,T^3]$ is treated, as the coordinate ring of the curve $y^2+x^3=0$, in
 `TauCeti/Examples/AlgebraicGeometry/Scheme/CuspidalCurveNotNormal.lean`. These three files are by the Tau Ceti contributors.
