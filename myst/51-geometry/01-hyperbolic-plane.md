@@ -1,5 +1,5 @@
 ---
-description: "The upper half-plane model of the hyperbolic plane: formulas for the hyperbolic distance, the triangle inequality, hyperbolic discs, topology and completeness."
+description: "The upper half-plane model of the hyperbolic plane: formulas for the hyperbolic distance, the triangle inequality, hyperbolic discs, topology, and completeness."
 ---
 
 (sec-hyperbolic-plane)=

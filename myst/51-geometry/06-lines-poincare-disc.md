@@ -211,13 +211,14 @@ $|z-a|>t|1-\bar az|$, so $|z-c|>\rho$. So all points of the closed disc with cen
 
 % history
 
-Poincaré described the lines of the upper half-plane in 1882, as the semicircles with centre on the real axis and the vertical half-lines, and he
-noted that they satisfy the theorems of Lobachevsky's geometry (Section II of {cite}`Poincare1882`). A linear fractional map that takes the
+Poincaré described the lines of the upper half-plane in 1882 as the circles with centre on the real axis, and he
+noted that they satisfy the theorems of Lobachevsky's geometry (Section II of {cite}`Poincare1882`). Vertical half-lines occur in the same
+memoir as sides of a triangle with a vertex at infinity (Section VII, p. 38 of {cite}`Poincare1882`). A linear fractional map that takes the
 half-plane to the disc takes circles and lines to circles and lines and preserves angles. This is how Voight obtains the lines of the disc
 from those of the half-plane (Section 33.7 of {cite}`Voight2021`).
 
 In a paper dated February 1915, Pick measured distances in the unit disc so that the circles orthogonal to the unit circle are the shortest lines. He
-defined the distance, ``in the known way'', as the logarithm of a cross-ratio: that of the two points and the two points where the line through them
+defined the distance, “in the known way”, as the logarithm of a cross-ratio: that of the two points and the two points where the line through them
 meets the unit circle (p. 1 of {cite}`Pick1915`).
 
 Beardon and Minda define the lines of the disc by orthogonal circles, and leave the centre and the radius of a hyperbolic disc as an exercise

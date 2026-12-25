@@ -128,7 +128,7 @@ $$
 so $m_F\in K_{S,\varepsilon}$. Finitely many sets $K_{S_i,\varepsilon_i}$ contain $K_{S,\varepsilon}$ for $S=\bigcup_iS_i$ and $\varepsilon=\min_i\varepsilon_i$, so their intersection is not empty. Since the set of the means is weak* compact by {prf:ref}`prop-means`(3), there is a mean in the intersection of all sets $K_{S,\varepsilon}$. It is invariant.
 :::
 
-The condition (c) is the *Følner condition*, and (b) is the *Reiter condition*. For countable groups they are the conditions of {prf:ref}`def-folner`.
+The condition (c) is the *Følner condition*, and (b) is the *Reiter condition*. For countable groups they are equivalent to the conditions of {prf:ref}`def-folner`, because all these conditions are equivalent to amenability ({prf:ref}`thm-reiter-folner-amenable`).
 
 ## Constructions and examples
 
@@ -213,11 +213,11 @@ $$
 because $m$ is invariant on both sides. So $P(\varphi)$ is invariant, and $P(g\varphi)=P(\varphi)$.
 :::
 
-If $G$ is finite, $P(\varphi)$ is the average $|G|^{-1}\sum_{g\in G}g\varphi$. This is the average in the proof that the homology of a finite group with real coefficients vanishes in positive degrees ({prf:ref}`thm-homology-finite-groups`). For infinite amenable groups the averages exist only for bounded functions with values in dual spaces.
+If $G$ is finite, $P(\varphi)$ is the average $|G|^{-1}\sum_{g\in G}g\varphi$. A similar average is used in the proof that the homology of a finite group with real coefficients vanishes in positive degrees ({prf:ref}`thm-homology-finite-groups`). For infinite amenable groups the construction applies to bounded functions with values in dual spaces.
 
 % history
 
-Von Neumann introduced and studied the groups with an invariant finitely additive measure in 1929, in connection with the paradox of Banach and Tarski {cite:p}`vonNeumann1929`. He determined the algebraic constructions that preserve this property (Chapter 0, before Proposition 0.16 of {cite}`Paterson1988`), and he proved that solvable groups have it (Section 4 of {cite}`Day1957`). The treatment by means on spaces of bounded functions is due to Day, who introduced the word “amenable” as a pun in 1950 (Chapter 0, p. 1 of {cite}`Paterson1988`). His paper of 1957 collects the permanence properties for semigroups and groups {cite:p}`Day1957`.
+Von Neumann introduced and studied the groups with an invariant finitely additive measure in 1929, in connection with the paradox of Banach and Tarski {cite:p}`vonNeumann1929`. He determined the algebraic constructions that preserve this property (Chapter 0, before Proposition 0.16 of {cite}`Paterson1988`), and he proved that solvable groups have it (Section 4 of {cite}`Day1957`). The treatment by means on spaces of bounded functions is due to Day, who introduced the word “amenable” as a pun (Chapter 0, p. 1 of {cite}`Paterson1988`), first in an announcement of 1949 and then in a paper of 1950 {cite:p}`BuhlerKaimanovich2021`, {cite:p}`Day1950`. His paper of 1957 collects the permanence properties for semigroups and groups {cite:p}`Day1957`.
 
 Følner proved in 1955 that a group is amenable if and only if it has almost invariant finite sets {cite:p}`Folner1955`. The condition on functions is named after Reiter. Day proved for discrete groups that an invariant mean gives almost invariant functions, and Namioka found a short proof by convexity (Section 2.4 of {cite}`Greenleaf1969`). In the proof given here the convexity argument is applied directly to the translates of points.
 

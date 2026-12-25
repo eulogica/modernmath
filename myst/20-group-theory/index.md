@@ -114,7 +114,7 @@ Acylindrically hyperbolic groups, defined by Osin in 2016 {cite:p}`Osin2016`, ex
 methods to a much larger class.
 
 The homology and cohomology groups of a group were defined between 1943 and 1945, by Eilenberg and Mac Lane
-{cite:p}`EilenbergMacLane1945` and independently by Freudenthal, Hopf, and Eckmann (Section 2.2 of {cite}`Weibel1999`). Bounded cohomology goes back to Johnson {cite:p}`Johnson1972` and
+{cite:p}`EilenbergMacLane1945Relations` and independently by Freudenthal, Hopf, and Eckmann (Section 2.2 of {cite}`Weibel1999`). Bounded cohomology goes back to Johnson {cite:p}`Johnson1972` and
 Trauber, and the paper of Gromov of 1982 {cite:p}`Gromov1982` made it a subject of its own (Introduction of {cite}`Frigerio2017`).
 
 Ulm classified the countable torsion abelian groups in 1933 {cite:p}`Ulm1933`, and Baer the

@@ -24,7 +24,7 @@ Throughout, the scalar field $\mathbb{F}$ is $\mathbb{R}$ or $\mathbb{C}$.
 
 \begin{definition}[Sums of a family of normed spaces]\label{def:lp-sum}
 \uses{def:normed-space, ex:sequence-spaces}
-\source{\cite[Section~III.4, p.~74]{Conway1990}; \cite[\S26, no.~8]{Koethe1969}}
+\source{\cite[Section~III.4, p.~72]{Conway1990}; \cite[\S26, no.~8]{Koethe1969}}
 Let $(E_i)_{i\in I}$ be a family of normed spaces over $\mathbb{F}$. For $x=(x_i)_{i\in I}\in\prod_{i\in I}E_i$ and $0<p<\infty$ let
 \[
 \|x\|_p=\Bigl(\sum_{i\in I}\|x_i\|^p\Bigr)^{1/p}\in[0,\infty]\qquad\text{and}\qquad\|x\|_\infty=\sup_{i\in I}\|x_i\|\in[0,\infty].
@@ -302,7 +302,9 @@ $x$ in $X^{**}$.
 \end{proof}
 
 The dual of the $\ell^\infty$-sum is in general larger than the $\ell^1$-sum of the dual spaces. This is already the case for
-$\ell^\infty$ (Remark~\ref{rem:linfty-dual}).
+$\ell^\infty$. By the Hahn--Banach theorem (Theorem~\ref{thm:hahn-banach}) the functional $(x_n)\mapsto\lim_nx_n$ on the space of convergent
+sequences has a continuous extension $f$ to $\ell^\infty$. It is not zero, but it is zero on every sequence with only one coordinate
+different from $0$. So no $y\in\ell^1$ satisfies $f(x)=\sum_ny_nx_n$ for all $x\in\ell^\infty$.
 
 \history
 
@@ -315,7 +317,7 @@ maximum of the norms, and in an analogous way those that belong to $\ell^\infty$
 Day proved in 1941 that there are reflexive spaces that are not isomorphic to uniformly convex spaces \cite{Day1941}. Köthe gives as an
 example the $\ell^p$-sum, for $p>1$, of the spaces $\mathbb{F}^n$, $n\geq1$, with the maximum norm \cite[\S26, no.~9, (1)]{Koethe1969}.
 
-The definitions follow Conway \cite[Section~III.4]{Conway1990}, where sums over an arbitrary index set are defined and the proofs of
+The definitions follow Conway \cite[Section~III.4]{Conway1990}, where the $\ell^p$-sums over an arbitrary index set and the $c_0$-sum of a sequence are defined and the proofs of
 Theorem~\ref{thm:lp-sum-complete} and Proposition~\ref{prop:lp-sum-separable} are exercises. Köthe treats sequences of Banach spaces
 \cite[\S26, no.~8]{Koethe1969}. The proof of Theorem~\ref{thm:lp-sum-dual} is a variant of the proof given there.
 
