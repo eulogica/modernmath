@@ -35777,12 +35777,28 @@
    "start": 60,
    "kind": "lemma"
   },
+  "Matrix.IsElliptic": {
+   "file": "Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/FinTwo.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.FinTwo",
+   "line": 138,
+   "end": 138,
+   "start": 137,
+   "kind": "def"
+  },
   "Matrix.IsHermitian": {
    "file": "Mathlib/LinearAlgebra/Matrix/Hermitian.lean",
    "module": "Mathlib.LinearAlgebra.Matrix.Hermitian",
    "line": 44,
    "end": 44,
    "start": 42,
+   "kind": "def"
+  },
+  "Matrix.IsHyperbolic": {
+   "file": "Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/FinTwo.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.FinTwo",
+   "line": 135,
+   "end": 135,
+   "start": 134,
    "kind": "def"
   },
   "Matrix.IsIrreducible": {
@@ -35808,6 +35824,14 @@
    "end": 221,
    "start": 206,
    "kind": "theorem"
+  },
+  "Matrix.IsParabolic": {
+   "file": "Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/FinTwo.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.FinTwo",
+   "line": 38,
+   "end": 38,
+   "start": 37,
+   "kind": "def"
   },
   "Matrix.IsPrimitive": {
    "file": "Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean",
@@ -68006,6 +68030,166 @@
    "start": 121,
    "kind": "lemma"
   },
+  "UpperHalfPlane": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Basic.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Basic",
+   "line": 28,
+   "end": 31,
+   "start": 26,
+   "kind": "structure"
+  },
+  "UpperHalfPlane.coe_smul": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/MoebiusAction.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.MoebiusAction",
+   "line": 189,
+   "end": 190,
+   "start": 189,
+   "kind": "lemma"
+  },
+  "UpperHalfPlane.cosh_dist": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Metric",
+   "line": 70,
+   "end": 72,
+   "start": 70,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.cosh_dist'": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Metric",
+   "line": 126,
+   "end": 129,
+   "start": 126,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.cosh_half_dist": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Metric",
+   "line": 52,
+   "end": 59,
+   "start": 52,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.dist_comm": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Metric",
+   "line": 84,
+   "end": 85,
+   "start": 84,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.dist_eq": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Metric",
+   "line": 45,
+   "end": 46,
+   "start": 45,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.dist_log_im_le": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Metric",
+   "line": 218,
+   "end": 226,
+   "start": 216,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.dist_of_re_eq": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Metric",
+   "line": 206,
+   "end": 214,
+   "start": 204,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.dist_triangle": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Metric",
+   "line": 101,
+   "end": 107,
+   "start": 101,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.exp_half_dist": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Metric",
+   "line": 66,
+   "end": 68,
+   "start": 66,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.forall_smul_eq_self_iff_mem_center": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/FixedPoints.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.FixedPoints",
+   "line": 183,
+   "end": 202,
+   "start": 181,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.glAction": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/MoebiusAction.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.MoebiusAction",
+   "line": 182,
+   "end": 187,
+   "start": 180,
+   "kind": "instance"
+  },
+  "UpperHalfPlane.gl_smul_eq_self_iff_eq_fixedPt": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/FixedPoints.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.FixedPoints",
+   "line": 152,
+   "end": 169,
+   "start": 150,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.im_div_exp_dist_le": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Metric",
+   "line": 232,
+   "end": 233,
+   "start": 232,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.im_le_im_mul_exp_dist": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Metric",
+   "line": 228,
+   "end": 230,
+   "start": 228,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.im_smul_eq_div_normSq": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/MoebiusAction.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.MoebiusAction",
+   "line": 220,
+   "end": 221,
+   "start": 220,
+   "kind": "lemma"
+  },
+  "UpperHalfPlane.image_coe_ball": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Metric",
+   "line": 292,
+   "end": 299,
+   "start": 292,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.image_coe_closedBall": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Metric",
+   "line": 283,
+   "end": 290,
+   "start": 283,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.image_coe_sphere": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Metric",
+   "line": 301,
+   "end": 308,
+   "start": 301,
+   "kind": "theorem"
+  },
   "UpperHalfPlane.instContinuousSMulSL2R": {
    "file": "Mathlib/Analysis/Complex/UpperHalfPlane/ProperAction.lean",
    "module": "Mathlib.Analysis.Complex.UpperHalfPlane.ProperAction",
@@ -68021,6 +68205,86 @@
    "end": 132,
    "start": 127,
    "kind": "instance"
+  },
+  "UpperHalfPlane.isElliptic_of_exists_smul_eq_self": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/FixedPoints.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.FixedPoints",
+   "line": 120,
+   "end": 136,
+   "start": 118,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.isPretransitiveSL2R": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/MoebiusAction.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.MoebiusAction",
+   "line": 362,
+   "end": 363,
+   "start": 361,
+   "kind": "instance"
+  },
+  "UpperHalfPlane.isometry_vertical_line": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Metric",
+   "line": 315,
+   "end": 318,
+   "start": 315,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.metricSpaceAux": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Metric",
+   "line": 116,
+   "end": 122,
+   "start": 113,
+   "kind": "def"
+  },
+  "UpperHalfPlane.mul_smul'": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/MoebiusAction.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.MoebiusAction",
+   "line": 161,
+   "end": 178,
+   "start": 161,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.sinh_half_dist": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Metric",
+   "line": 48,
+   "end": 50,
+   "start": 48,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.sinh_half_dist_add_dist": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Metric",
+   "line": 74,
+   "end": 82,
+   "start": 74,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.tanh_half_dist": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Metric",
+   "line": 61,
+   "end": 64,
+   "start": 61,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.volume_def": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Measure.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Measure",
+   "line": 48,
+   "end": 51,
+   "start": 48,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.volume_eq_lintegral": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Measure.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Measure",
+   "line": 76,
+   "end": 85,
+   "start": 74,
+   "kind": "lemma"
   },
   "UpperHemicontinuous": {
    "file": "Mathlib/Topology/Semicontinuity/Defs.lean",

@@ -59013,6 +59013,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Matrix.IsElliptic",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/FinTwo.lean",
+  "kind": "def",
+  "line": 138,
+  "labels": [
+   "def:elliptic-parabolic-hyperbolic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Matrix.IsHermitian",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Matrix/Hermitian.lean",
@@ -59020,6 +59033,19 @@
   "line": 44,
   "labels": [
    "def:positive-semidefinite-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsHyperbolic",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/FinTwo.lean",
+  "kind": "def",
+  "line": 135,
+  "labels": [
+   "def:elliptic-parabolic-hyperbolic"
   ],
   "sha256": null,
   "group": 2,
@@ -59059,6 +59085,19 @@
   "line": 207,
   "labels": [
    "prop:irreducible-matrix-transpose"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsParabolic",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/FinTwo.lean",
+  "kind": "def",
+  "line": 38,
+  "labels": [
+   "def:elliptic-parabolic-hyperbolic"
   ],
   "sha256": null,
   "group": 2,
@@ -111183,6 +111222,267 @@
   "review": "Mathlib"
  },
  {
+  "decl": "UpperHalfPlane",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Basic.lean",
+  "kind": "structure",
+  "line": 28,
+  "labels": [
+   "def:hyperbolic-plane"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHalfPlane.coe_smul",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/UpperHalfPlane/MoebiusAction.lean",
+  "kind": "lemma",
+  "line": 189,
+  "labels": [
+   "def:moebius-half-plane"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHalfPlane.cosh_dist",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+  "kind": "theorem",
+  "line": 70,
+  "labels": [
+   "prop:hyperbolic-distance-formulas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHalfPlane.cosh_dist'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "prop:hyperbolic-distance-formulas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHalfPlane.cosh_half_dist",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+  "kind": "theorem",
+  "line": 52,
+  "labels": [
+   "prop:hyperbolic-distance-formulas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHalfPlane.dist_comm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "thm:hyperbolic-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHalfPlane.dist_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+  "kind": "theorem",
+  "line": 45,
+  "labels": [
+   "def:hyperbolic-plane"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHalfPlane.dist_log_im_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+  "kind": "theorem",
+  "line": 218,
+  "labels": [
+   "prop:hyperbolic-vertical-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHalfPlane.dist_of_re_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+  "kind": "theorem",
+  "line": 206,
+  "labels": [
+   "prop:hyperbolic-vertical-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHalfPlane.dist_triangle",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+  "kind": "theorem",
+  "line": 101,
+  "labels": [
+   "thm:hyperbolic-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHalfPlane.exp_half_dist",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+  "kind": "theorem",
+  "line": 66,
+  "labels": [
+   "prop:hyperbolic-distance-formulas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHalfPlane.forall_smul_eq_self_iff_mem_center",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/UpperHalfPlane/FixedPoints.lean",
+  "kind": "theorem",
+  "line": 183,
+  "labels": [
+   "prop:moebius-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHalfPlane.glAction",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/UpperHalfPlane/MoebiusAction.lean",
+  "kind": "instance",
+  "line": 182,
+  "labels": [
+   "def:moebius-half-plane",
+   "prop:moebius-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHalfPlane.gl_smul_eq_self_iff_eq_fixedPt",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/UpperHalfPlane/FixedPoints.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "thm:classification-half-plane-isometries"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHalfPlane.im_div_exp_dist_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+  "kind": "theorem",
+  "line": 232,
+  "labels": [
+   "prop:hyperbolic-vertical-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHalfPlane.im_le_im_mul_exp_dist",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+  "kind": "theorem",
+  "line": 228,
+  "labels": [
+   "prop:hyperbolic-vertical-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHalfPlane.im_smul_eq_div_normSq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/UpperHalfPlane/MoebiusAction.lean",
+  "kind": "lemma",
+  "line": 220,
+  "labels": [
+   "prop:moebius-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHalfPlane.image_coe_ball",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+  "kind": "theorem",
+  "line": 292,
+  "labels": [
+   "thm:hyperbolic-discs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHalfPlane.image_coe_closedBall",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+  "kind": "theorem",
+  "line": 283,
+  "labels": [
+   "thm:hyperbolic-discs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHalfPlane.image_coe_sphere",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+  "kind": "theorem",
+  "line": 301,
+  "labels": [
+   "thm:hyperbolic-discs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "UpperHalfPlane.instContinuousSMulSL2R",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/ProperAction.lean",
@@ -111203,6 +111503,136 @@
   "line": 128,
   "labels": [
    "prop:discrete-subgroups-half-plane"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHalfPlane.isElliptic_of_exists_smul_eq_self",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/UpperHalfPlane/FixedPoints.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "thm:classification-half-plane-isometries"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHalfPlane.isPretransitiveSL2R",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/UpperHalfPlane/MoebiusAction.lean",
+  "kind": "instance",
+  "line": 362,
+  "labels": [
+   "prop:half-plane-transitivity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHalfPlane.isometry_vertical_line",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+  "kind": "theorem",
+  "line": 315,
+  "labels": [
+   "prop:hyperbolic-vertical-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHalfPlane.metricSpaceAux",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+  "kind": "def",
+  "line": 116,
+  "labels": [
+   "thm:hyperbolic-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHalfPlane.mul_smul'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/UpperHalfPlane/MoebiusAction.lean",
+  "kind": "theorem",
+  "line": 161,
+  "labels": [
+   "prop:moebius-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHalfPlane.sinh_half_dist",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "prop:hyperbolic-distance-formulas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHalfPlane.sinh_half_dist_add_dist",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "thm:hyperbolic-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHalfPlane.tanh_half_dist",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "prop:hyperbolic-distance-formulas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHalfPlane.volume_def",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Measure.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "def:hyperbolic-area"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHalfPlane.volume_eq_lintegral",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Measure.lean",
+  "kind": "lemma",
+  "line": 76,
+  "labels": [
+   "def:hyperbolic-area"
   ],
   "sha256": null,
   "group": 2,
@@ -135562,6 +135992,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Isometry.existsUnique_pgl_smul_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Isometry.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "thm:isometry-group-hyperbolic-plane"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Isometry.exists_psl_smul_eq_iff_mdifferentiable",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Isometry/Orientation.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "thm:isometry-group-hyperbolic-plane"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "LinearMap.HasFiniteRange.isCompactOperator",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Operator/Compact/Finite/Rank.lean",
@@ -135621,6 +136077,71 @@
   "line": 43,
   "labels": [
    "ex:lipschitz-domains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.SpecialLinearGroup.abs_le_dist_dilation_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Displacement.lean",
+  "kind": "theorem",
+  "line": 344,
+  "labels": [
+   "prop:hyperbolic-displacement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.SpecialLinearGroup.cosh_dist_dilation_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Displacement.lean",
+  "kind": "theorem",
+  "line": 331,
+  "labels": [
+   "prop:hyperbolic-displacement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.SpecialLinearGroup.cosh_dist_smul_of_smul_eq_self",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Displacement.lean",
+  "kind": "theorem",
+  "line": 168,
+  "labels": [
+   "prop:hyperbolic-displacement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.SpecialLinearGroup.dist_dilation_smul_I",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Displacement.lean",
+  "kind": "theorem",
+  "line": 352,
+  "labels": [
+   "prop:hyperbolic-displacement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.SpecialLinearGroup.smul_I_eq_I_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Rotation.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "prop:half-plane-transitivity"
   ],
   "sha256": null,
   "group": 2,
@@ -140030,6 +140551,544 @@
   "line": 70,
   "labels": [
    "def:weakly-lower-semicontinuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.exists_interiorAngle_eq_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex/Triangle/Basic.lean",
+  "kind": "theorem",
+  "line": 273,
+  "labels": [
+   "thm:triangle-with-given-angles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.sum_interiorAngle_lt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex/GaussBonnet.lean",
+  "kind": "theorem",
+  "line": 243,
+  "labels": [
+   "thm:gauss-bonnet-triangles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.closure_rightHalfPlane",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/HalfPlane.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "thm:hyperbolic-half-planes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.disjoint_rightHalfPlane_leftHalfPlane",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/HalfPlane.lean",
+  "kind": "theorem",
+  "line": 169,
+  "labels": [
+   "thm:hyperbolic-half-planes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.eq_geodesicBetween_of_geodesicLine_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Between.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "prop:half-plane-transitivity",
+   "thm:hyperbolic-geodesic-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.exists_eq_conj_dilation_of_two_lt_abs_trace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Endpoint.lean",
+  "kind": "theorem",
+  "line": 508,
+  "labels": [
+   "thm:classification-half-plane-isometries"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.exists_geodesicLine_zero_eq_and_dist_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic.lean",
+  "kind": "theorem",
+  "line": 262,
+  "labels": [
+   "prop:half-plane-transitivity",
+   "thm:hyperbolic-geodesic-lines",
+   "thm:line-through-two-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.geodesicLine",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic.lean",
+  "kind": "def",
+  "line": 89,
+  "labels": [
+   "def:hyperbolic-line"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.geodesicReflection",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Reflection.lean",
+  "kind": "def",
+  "line": 158,
+  "labels": [
+   "thm:hyperbolic-reflections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.geodesicReflection_apply_eq_self_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Reflection.lean",
+  "kind": "theorem",
+  "line": 224,
+  "labels": [
+   "thm:hyperbolic-reflections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.geodesicReflection_geodesicReflection",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Reflection.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "thm:hyperbolic-reflections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.geodesicReflection_mem_leftHalfPlane_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Reflection.lean",
+  "kind": "theorem",
+  "line": 254,
+  "labels": [
+   "thm:hyperbolic-reflections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.geodesicSegment_subset_closure_rightHalfPlane",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Segment.lean",
+  "kind": "theorem",
+  "line": 404,
+  "labels": [
+   "thm:hyperbolic-half-planes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.geodesicSegment_subset_rightHalfPlane",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Segment.lean",
+  "kind": "theorem",
+  "line": 397,
+  "labels": [
+   "thm:hyperbolic-half-planes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.geodesicSegment_subset_triangle",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Triangle/Convex.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "prop:triangles-compact-convex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.interiorAngle_lt_pi",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Orientation.lean",
+  "kind": "theorem",
+  "line": 284,
+  "labels": [
+   "prop:hyperbolic-angles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.interiorAngle_pos",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Orientation.lean",
+  "kind": "theorem",
+  "line": 278,
+  "labels": [
+   "prop:hyperbolic-angles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.interiorAngle_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/InteriorAngle.lean",
+  "kind": "theorem",
+  "line": 60,
+  "labels": [
+   "prop:hyperbolic-angles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.isCompact_triangle",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Triangle/Convex.lean",
+  "kind": "theorem",
+  "line": 208,
+  "labels": [
+   "prop:triangles-compact-convex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.isOpen_rightHalfPlane",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/HalfPlane.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "thm:hyperbolic-half-planes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.isPreconnected_rightHalfPlane",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/HalfPlane.lean",
+  "kind": "theorem",
+  "line": 156,
+  "labels": [
+   "thm:hyperbolic-half-planes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.isometry_J_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/ProperAction.lean",
+  "kind": "theorem",
+  "line": 70,
+  "labels": [
+   "thm:moebius-isometries"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.isometry_geodesicLine",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic.lean",
+  "kind": "theorem",
+  "line": 112,
+  "labels": [
+   "thm:hyperbolic-geodesic-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.leftHalfPlane",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/HalfPlane.lean",
+  "kind": "def",
+  "line": 93,
+  "labels": [
+   "thm:hyperbolic-half-planes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.mdifferentiable_pgl_smul_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Isometry/Orientation.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "thm:isometry-group-hyperbolic-plane"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.mem_leftHalfPlane_perpBisector_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Bisector/Geometry.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "thm:hyperbolic-reflections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.mem_range_geodesicLine_geodesicBetween_iff_of_re_ne",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Semicircle.lean",
+  "kind": "theorem",
+  "line": 347,
+  "labels": [
+   "thm:line-through-two-points",
+   "thm:shape-hyperbolic-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.mem_range_geodesicLine_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic.lean",
+  "kind": "theorem",
+  "line": 176,
+  "labels": [
+   "thm:shape-hyperbolic-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.mem_range_geodesicLine_iff_normSq_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Endpoint.lean",
+  "kind": "theorem",
+  "line": 385,
+  "labels": [
+   "thm:shape-hyperbolic-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.mem_range_geodesicLine_perpBisector_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Bisector/Geometry.lean",
+  "kind": "theorem",
+  "line": 158,
+  "labels": [
+   "thm:hyperbolic-reflections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.mem_rightHalfPlane_perpBisector_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Bisector/Geometry.lean",
+  "kind": "theorem",
+  "line": 151,
+  "labels": [
+   "thm:hyperbolic-reflections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.pglEquivIsometryEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Isometry.lean",
+  "kind": "def",
+  "line": 154,
+  "labels": [
+   "thm:isometry-group-hyperbolic-plane",
+   "thm:moebius-isometries"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.range_geodesicLine",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "thm:shape-hyperbolic-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.range_geodesicLine_eq_of_mem",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Between.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "thm:line-through-two-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.rightHalfPlane",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/HalfPlane.lean",
+  "kind": "def",
+  "line": 89,
+  "labels": [
+   "thm:hyperbolic-half-planes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.rightHalfPlane_union_range_geodesicLine_union_leftHalfPlane",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/HalfPlane.lean",
+  "kind": "theorem",
+  "line": 198,
+  "labels": [
+   "thm:hyperbolic-half-planes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.smul_triangle",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Triangle.lean",
+  "kind": "theorem",
+  "line": 279,
+  "labels": [
+   "prop:hyperbolic-angles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.volume_idealRegion",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/IdealRegion.lean",
+  "kind": "theorem",
+  "line": 158,
+  "labels": [
+   "lem:area-above-arc"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.volume_idealRegionAbove",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/IdealRegion.lean",
+  "kind": "theorem",
+  "line": 263,
+  "labels": [
+   "lem:area-above-arc"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.volume_idealRegion_neg_one_one",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/IdealRegion.lean",
+  "kind": "theorem",
+  "line": 213,
+  "labels": [
+   "lem:area-above-arc"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.volume_triangle",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Triangle.lean",
+  "kind": "theorem",
+  "line": 712,
+  "labels": [
+   "thm:gauss-bonnet-triangles"
   ],
   "sha256": null,
   "group": 2,
@@ -145291,6 +146350,71 @@
   "line": 903,
   "labels": [
    "prop:relative-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "UpperHalfPlane.geodesicSegment",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Segment.lean",
+  "kind": "def",
+  "line": 59,
+  "labels": [
+   "def:hyperbolic-line"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "UpperHalfPlane.geodesicSegment_subset_range_geodesicLine",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Segment.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "thm:line-through-two-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "UpperHalfPlane.interiorAngle",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/InteriorAngle.lean",
+  "kind": "def",
+  "line": 35,
+  "labels": [
+   "def:hyperbolic-triangle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "UpperHalfPlane.triangle",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Triangle.lean",
+  "kind": "def",
+  "line": 146,
+  "labels": [
+   "def:hyperbolic-triangle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "UpperHalfPlane.triangle_def",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Triangle.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "def:hyperbolic-triangle"
   ],
   "sha256": null,
   "group": 2,
