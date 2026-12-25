@@ -2,93 +2,112 @@
 # (see formal/README.md).
 
 def:has-sum:
-  - decl: HasSum
+  - decl: HasProd
     match: definition
     note: >-
-      A family in a commutative monoid with a topology has a sum when the finite
-      sums converge along the atTop filter on the finite subsets, ordered by
-      inclusion. Summable and HasSum are these cofinite finite-subset sums, not
-      the unconditional convergence of a Banach series by permutations in area 46.
-      Addition is not assumed continuous.
+      The declaration written in the source is HasProd: the finite products converge to
+      the claimed value along the summation filter. By default the filter is the
+      unconditional one, atTop on the finite subsets ordered by inclusion. The attribute
+      to_additive on that definition generates HasSum, which is not a separate source
+      declaration; the attribute's docstring states the same condition for sums. The
+      section assumes a commutative monoid with a topology, and does not assume that the
+      operation is continuous. HasSum is these cofinite finite-subset sums, not the
+      unconditional convergence of a Banach series by permutations in area 46.
     checked: 2026-12-25
 
 def:summable:
-  - decl: Summable
+  - decl: Multipliable
     match: definition
     note: >-
-      A family is summable when it has a sum in the sense of HasSum. The default
-      filter is again atTop on the finite subsets ordered by inclusion, the
-      cofinite finite-subset sums, not the unconditional convergence of a Banach
+      The declaration written in the source is Multipliable: there is some value to which
+      the finite products converge. The attribute to_additive generates Summable, which is
+      not a separate source declaration; the attribute's docstring says that the family
+      has some infinite sum. The default filter is again the unconditional one. Summable
+      is these cofinite finite-subset sums, not the unconditional convergence of a Banach
       series by permutations in area 46.
     checked: 2026-12-25
 
 def:tsum:
-  - decl: tsum
+  - decl: tprod
     match: definition
     note: >-
-      The sum of a summable family. The page names that sum only when the family
-      is summable and the monoid is Hausdorff, so that the sum is unique. The
-      declaration is defined without a Hausdorff hypothesis: a finite support uses
-      the finite sum, a sum equal to 0 is preferred, and otherwise a value is
-      chosen. When the family is not summable the value is 0, and that junk value
-      is not in the statement.
+      The declaration written in the source is tprod. It does not assume a Hausdorff
+      topology. If the family is multipliable and the relevant support is finite, it uses
+      the finite product; if the product of one exists, it prefers one; otherwise it
+      chooses a value. If the family is not multipliable, the value is one. The attribute
+      to_additive generates tsum, which is not a separate source declaration. The
+      attribute's docstring says that the generated sum is zero when the family is not
+      summable, and that a finite support uses the finite sum. The page names that sum
+      only when the family is summable and the monoid is Hausdorff, so that the sum is
+      unique, and the junk value is not in the statement.
     checked: 2026-12-25
 
 prop:finite-family-summable:
-  - decl: [hasSum_sum_of_ne_finset_zero, hasSum_fintype, HasSum.tsum_eq]
+  - decl: [hasProd_prod_of_ne_finset_one, hasProd_fintype, HasProd.tprod_eq]
     match: same
     note: >-
-      If the family vanishes outside a finite set, it has that finite sum as a
-      sum, along any summation filter coarser than atTop, including the default.
-      If the index type itself is finite, the family has its finite sum as a sum.
-      Those two declarations do not use a Hausdorff hypothesis. HasSum.tsum_eq
-      is the last sentence: in a Hausdorff monoid, and for a nontrivial summation
-      filter, tsum equals any sum the family has. The value 0 that tsum takes
-      when the family is not summable is not in the statement. Summable and
-      HasSum are cofinite finite-subset sums, not the unconditional convergence
-      of a Banach series by permutations in area 46.
-    checked: 2026-12-25
-
-prop:sum-of-summable:
-  - decl: [HasSum.add, Summable.tsum_add]
-    match: same
-    note: >-
-      HasSum.add is the sum of two families that have sums: the sum has the sum
-      of the sums, so the sum of two summable families is summable. It assumes
-      jointly continuous addition and does not assume a Hausdorff topology.
-      Summable.tsum_add is the Hausdorff sentence, the equality of the sums. It
-      also assumes a nontrivial summation filter. The value 0 that tsum takes
-      when a family is not summable is not in the statement. Summable and HasSum
-      are cofinite finite-subset sums, not the unconditional convergence of a
+      The declarations written in the source are the product forms. The attribute
+      to_additive generates the sum forms, which are not separate source declarations;
+      the file header names the third of them HasSum.tsum_eq. If the family equals one
+      outside a finite set, and the summation filter is finer than atTop (its filter
+      contains every set of atTop), it has that finite product as a product. The default
+      unconditional filter is such a filter. If the index type itself is finite and the
+      filter is finer than atTop, the family has its finite product as a product. Those
+      two do not use a Hausdorff hypothesis. HasProd.tprod_eq needs a Hausdorff monoid
+      and a nontrivial summation filter, and concludes that tprod equals any product the
+      family has. The page states the generated sum forms. The value zero that the
+      generated tsum takes when the family is not summable is not in the statement.
+      HasSum is the cofinite finite-subset sum, not the unconditional convergence of a
       Banach series by permutations in area 46.
     checked: 2026-12-25
 
+prop:sum-of-summable:
+  - decl: [HasProd.mul, Multipliable.tprod_mul]
+    match: same
+    note: >-
+      The declarations written in the source are HasProd.mul and Multipliable.tprod_mul.
+      The attribute to_additive generates HasSum.add and Summable.tsum_add, which are not
+      separate source declarations; the page states those. HasProd.mul is the product of
+      two families that have products, under continuous multiplication, with no Hausdorff
+      hypothesis. Multipliable.tprod_mul is the equality of the products. It also assumes
+      a Hausdorff topology and a nontrivial summation filter. The value zero that the
+      generated tsum takes when a family is not summable is not in the statement. HasSum
+      is the cofinite finite-subset sum, not the unconditional convergence of a Banach
+      series by permutations in area 46.
+    checked: 2026-12-25
+
 thm:cauchy-criterion-sum:
-  - decl: [summable_iff_cauchySeq_finset, cauchySeq_finset_iff_sum_vanishing, summable_iff_vanishing, HasSum.unique]
+  - decl: [multipliable_iff_cauchySeq_finset, cauchySeq_finset_iff_prod_vanishing, multipliable_iff_vanishing, HasProd.unique]
     match: general
     note: >-
-      The first declaration equates summability with the finset sums being a
-      Cauchy sequence, in a complete uniform commutative monoid: no Hausdorff
-      hypothesis and no continuity of addition. The second equates that Cauchy
-      condition with the vanishing of sums over finite sets disjoint from a fixed
-      finite set, in a commutative uniform group. The third is summability
-      together with that vanishing, in a complete commutative uniform group.
-      Lean's equivalence does not use Hausdorff. HasSum.unique is the last
-      sentence, uniqueness of a sum in a Hausdorff commutative monoid for a
-      nontrivial summation filter, with no completeness assumed. Summable and
-      HasSum are cofinite finite-subset sums, not the unconditional convergence
-      of a Banach series by permutations in area 46.
+      The declarations written in the source are the product forms. The attribute
+      to_additive generates summable_iff_cauchySeq_finset,
+      cauchySeq_finset_iff_sum_vanishing, summable_iff_vanishing, and HasSum.unique,
+      which are not separate source declarations; the page is bounded by those. The
+      first equates multipliability with the finite products being a Cauchy sequence, in
+      a complete uniform commutative monoid: the section supplies a uniform space, and
+      the statement adds a commutative monoid and completeness. It assumes neither a
+      Hausdorff topology nor continuous multiplication. The second equates that Cauchy
+      condition with the vanishing of products over finite sets disjoint from a fixed
+      finite set, in a commutative uniform group. The third is multipliability together
+      with that vanishing, in a complete commutative uniform group. Neither equivalence
+      uses a Hausdorff hypothesis. HasProd.unique is uniqueness of a product in a
+      Hausdorff commutative monoid for a nontrivial summation filter, with no
+      completeness assumed. HasSum is the cofinite finite-subset sum, not the
+      unconditional convergence of a Banach series by permutations in area 46.
     checked: 2026-12-25
 
 prop:summable-tendsto-zero:
-  - decl: Summable.tendsto_cofinite_zero
+  - decl: Multipliable.tendsto_cofinite_one
     match: same
     note: >-
-      In a commutative topological group, with no completeness and no Hausdorff
-      hypothesis, the terms of a summable family tend to zero along the cofinite
-      filter: outside a finite set of indices they lie in any neighbourhood of
-      zero. Summable is the cofinite finite-subset sum, not the unconditional
-      convergence of a Banach series by permutations in area 46.
+      The declaration written in the source is Multipliable.tendsto_cofinite_one, in a
+      commutative topological group, with no completeness and no Hausdorff hypothesis.
+      The attribute to_additive generates Summable.tendsto_cofinite_zero, which is not a
+      separate source declaration. The page states that generated form: the terms of a
+      summable family tend to zero along the cofinite filter. Summable is the cofinite
+      finite-subset sum, not the unconditional convergence of a Banach series by
+      permutations in area 46.
     checked: 2026-12-25
 
 thm:geometric-series:

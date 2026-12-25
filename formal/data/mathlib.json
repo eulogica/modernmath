@@ -843,6 +843,14 @@
    "start": 125,
    "kind": "lemma"
   },
+  "Antitone.tendsto_alternating_series_of_tendsto_zero": {
+   "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+   "module": "Mathlib.Analysis.SpecificLimits.Normed",
+   "line": 986,
+   "end": 989,
+   "start": 985,
+   "kind": "theorem"
+  },
   "ArchimedeanClass.FiniteElement": {
    "file": "Mathlib/Algebra/Order/Ring/StandardPart.lean",
    "module": "Mathlib.Algebra.Order.Ring.StandardPart",
@@ -23440,6 +23448,38 @@
    "start": 1082,
    "kind": "theorem"
   },
+  "HasProd": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Defs",
+   "line": 107,
+   "end": 108,
+   "start": 75,
+   "kind": "def"
+  },
+  "HasProd.mul": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Basic.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Basic",
+   "line": 314,
+   "end": 318,
+   "start": 313,
+   "kind": "theorem"
+  },
+  "HasProd.tprod_eq": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Defs",
+   "line": 336,
+   "end": 337,
+   "start": 335,
+   "kind": "theorem"
+  },
+  "HasProd.unique": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Defs",
+   "line": 331,
+   "end": 333,
+   "start": 330,
+   "kind": "theorem"
+  },
   "HasSeparatingCover": {
    "file": "Mathlib/Topology/Separation/SeparatedNhds.lean",
    "module": "Mathlib.Topology.Separation.SeparatedNhds",
@@ -41442,6 +41482,30 @@
    "start": 307,
    "kind": "lemma"
   },
+  "Multipliable": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Defs",
+   "line": 115,
+   "end": 116,
+   "start": 110,
+   "kind": "def"
+  },
+  "Multipliable.tendsto_cofinite_one": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Group.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Group",
+   "line": 363,
+   "end": 368,
+   "start": 359,
+   "kind": "theorem"
+  },
+  "Multipliable.tprod_mul": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Basic.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Basic",
+   "line": 725,
+   "end": 728,
+   "start": 724,
+   "kind": "theorem"
+  },
   "Multiset.IsDershowitzMannaLT": {
    "file": "Mathlib/Data/Multiset/DershowitzManna.lean",
    "module": "Mathlib.Data.Multiset.DershowitzManna",
@@ -41658,6 +41722,21 @@
    "start": 349,
    "kind": "theorem"
   },
+  "NNReal.hasSum_geometric": {
+   "file": "Mathlib/Analysis/SpecificLimits/Basic.lean",
+   "module": "Mathlib.Analysis.SpecificLimits.Basic",
+   "line": 385,
+   "end": 389,
+   "start": 384,
+   "kind": "theorem",
+   "lists": [
+    [
+     "100",
+     "66",
+     "Sum of a Geometric Series"
+    ]
+   ]
+  },
   "NNReal.instTietzeExtension": {
    "file": "Mathlib/Topology/TietzeExtension.lean",
    "module": "Mathlib.Topology.TietzeExtension",
@@ -41665,6 +41744,14 @@
    "end": 528,
    "start": 524,
    "kind": "instance"
+  },
+  "NNReal.tsum_geometric": {
+   "file": "Mathlib/Analysis/SpecificLimits/Basic.lean",
+   "module": "Mathlib.Analysis.SpecificLimits.Basic",
+   "line": 394,
+   "end": 395,
+   "start": 394,
+   "kind": "theorem"
   },
   "NONote": {
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
@@ -53233,6 +53320,14 @@
    "start": 441,
    "kind": "theorem"
   },
+  "Real.not_summable_one_div_natCast": {
+   "file": "Mathlib/Analysis/PSeries.lean",
+   "module": "Mathlib.Analysis.PSeries",
+   "line": 355,
+   "end": 356,
+   "start": 354,
+   "kind": "theorem"
+  },
   "Real.rank_rat_real": {
    "file": "Mathlib/LinearAlgebra/Complex/FiniteDimensional.lean",
    "module": "Mathlib.LinearAlgebra.Complex.FiniteDimensional",
@@ -53272,6 +53367,53 @@
    "end": 85,
    "start": 81,
    "kind": "theorem"
+  },
+  "Real.summable_nat_pow_inv": {
+   "file": "Mathlib/Analysis/PSeries.lean",
+   "module": "Mathlib.Analysis.PSeries",
+   "line": 322,
+   "end": 324,
+   "start": 319,
+   "kind": "theorem"
+  },
+  "Real.summable_nat_rpow_inv": {
+   "file": "Mathlib/Analysis/PSeries.lean",
+   "module": "Mathlib.Analysis.PSeries",
+   "line": 278,
+   "end": 306,
+   "start": 275,
+   "kind": "theorem"
+  },
+  "Real.summable_one_div_nat_pow": {
+   "file": "Mathlib/Analysis/PSeries.lean",
+   "module": "Mathlib.Analysis.PSeries",
+   "line": 328,
+   "end": 330,
+   "start": 326,
+   "kind": "theorem"
+  },
+  "Real.summable_one_div_nat_rpow": {
+   "file": "Mathlib/Analysis/PSeries.lean",
+   "module": "Mathlib.Analysis.PSeries",
+   "line": 315,
+   "end": 317,
+   "start": 313,
+   "kind": "theorem"
+  },
+  "Real.tendsto_sum_range_one_div_nat_succ_atTop": {
+   "file": "Mathlib/Analysis/PSeries.lean",
+   "module": "Mathlib.Analysis.PSeries",
+   "line": 359,
+   "end": 363,
+   "start": 358,
+   "kind": "theorem",
+   "lists": [
+    [
+     "100",
+     "34",
+     "Divergence of the Harmonic Series"
+    ]
+   ]
   },
   "Real.volume_Icc": {
    "file": "Mathlib/MeasureTheory/Measure/Lebesgue/Basic.lean",
@@ -70900,6 +71042,14 @@
    "start": 64,
    "kind": "theorem"
   },
+  "cauchySeq_finset_iff_prod_vanishing": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Group.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Group",
+   "line": 209,
+   "end": 231,
+   "start": 208,
+   "kind": "theorem"
+  },
   "cauchySeq_iff": {
    "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
    "module": "Mathlib.Topology.UniformSpace.Cauchy",
@@ -74817,6 +74967,22 @@
     ]
    ]
   },
+  "hasProd_fintype": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Defs",
+   "line": 265,
+   "end": 267,
+   "start": 264,
+   "kind": "theorem"
+  },
+  "hasProd_prod_of_ne_finset_one": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Defs",
+   "line": 300,
+   "end": 303,
+   "start": 297,
+   "kind": "theorem"
+  },
   "hasSeparatingCovers_iff_separatedNhds": {
    "file": "Mathlib/Topology/Separation/SeparatedNhds.lean",
    "module": "Mathlib.Topology.Separation.SeparatedNhds",
@@ -74839,6 +75005,22 @@
    "line": 114,
    "end": 117,
    "start": 114,
+   "kind": "theorem"
+  },
+  "hasSum_geometric_of_abs_lt_one": {
+   "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+   "module": "Mathlib.Analysis.SpecificLimits.Normed",
+   "line": 514,
+   "end": 516,
+   "start": 514,
+   "kind": "theorem"
+  },
+  "hasSum_geometric_of_lt_one": {
+   "file": "Mathlib/Analysis/SpecificLimits/Basic.lean",
+   "module": "Mathlib.Analysis.SpecificLimits.Basic",
+   "line": 317,
+   "end": 323,
+   "start": 317,
    "kind": "theorem"
   },
   "himp_bot": {
@@ -78761,6 +78943,22 @@
    "start": 181,
    "kind": "theorem"
   },
+  "multipliable_iff_cauchySeq_finset": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Group.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Group",
+   "line": 202,
+   "end": 204,
+   "start": 199,
+   "kind": "theorem"
+  },
+  "multipliable_iff_vanishing": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Group.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Group",
+   "line": 257,
+   "end": 260,
+   "start": 256,
+   "kind": "theorem"
+  },
   "nhds": {
    "file": "Mathlib/Topology/Defs/Filter.lean",
    "module": "Mathlib.Topology.Defs.Filter",
@@ -81088,12 +81286,28 @@
    "start": 126,
    "kind": "theorem"
   },
+  "summable_condensed_iff_of_nonneg": {
+   "file": "Mathlib/Analysis/PSeries.lean",
+   "module": "Mathlib.Analysis.PSeries",
+   "line": 231,
+   "end": 240,
+   "start": 230,
+   "kind": "theorem"
+  },
   "summable_iff_vanishing_norm": {
    "file": "Mathlib/Analysis/Normed/Group/InfiniteSum.lean",
    "module": "Mathlib.Analysis.Normed.Group.InfiniteSum",
    "line": 54,
    "end": 56,
    "start": 54,
+   "kind": "theorem"
+  },
+  "summable_one_div_pow_of_le": {
+   "file": "Mathlib/Analysis/SpecificLimits/Basic.lean",
+   "module": "Mathlib.Analysis.SpecificLimits.Basic",
+   "line": 577,
+   "end": 584,
+   "start": 576,
    "kind": "theorem"
   },
   "sup_compl_eq_top": {
@@ -81853,12 +82067,36 @@
    "start": 387,
    "kind": "theorem"
   },
+  "tprod": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Defs",
+   "line": 144,
+   "end": 149,
+   "start": 124,
+   "kind": "def"
+  },
   "tsum_geometric_le_of_norm_lt_one": {
    "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
    "module": "Mathlib.Analysis.SpecificLimits.Normed",
    "line": 430,
    "end": 439,
    "start": 428,
+   "kind": "theorem"
+  },
+  "tsum_geometric_of_abs_lt_one": {
+   "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+   "module": "Mathlib.Analysis.SpecificLimits.Normed",
+   "line": 521,
+   "end": 522,
+   "start": 521,
+   "kind": "theorem"
+  },
+  "tsum_geometric_of_lt_one": {
+   "file": "Mathlib/Analysis/SpecificLimits/Basic.lean",
+   "module": "Mathlib.Analysis.SpecificLimits.Basic",
+   "line": 330,
+   "end": 331,
+   "start": 330,
    "kind": "theorem"
   },
   "two_mul_natCast_pentagonal": {
