@@ -49590,6 +49590,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "HolderOnWith.interpolate",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Holder.lean",
+  "kind": "lemma",
+  "line": 161,
+  "labels": [
+   "prop:holder-space-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "HolderWith",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Holder.lean",
@@ -162095,6 +162108,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "ContinuousLinearMap.exists_norm_compCkHolderOn₂OfIsLipschitzDomain_apply_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Holder/LipschitzDomain.lean",
+  "kind": "theorem",
+  "line": 437,
+  "labels": [
+   "prop:holder-space-lipschitz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "ContinuousLinearMap.gelfandDual",
   "source": "tauceti",
   "file": "TauCeti/Analysis/InnerProductSpace/GelfandTriple.lean",
@@ -162375,6 +162401,19 @@
   "line": 374,
   "labels": [
    "prop:quadratic-functional"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousLinearMap.surjective_iff_of_forall_norm_le_lineMap",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Operator/MethodOfContinuity.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "thm:method-of-continuity"
   ],
   "sha256": null,
   "group": 2,
@@ -162895,6 +162934,19 @@
   "line": 114,
   "labels": [
    "thm:continuous-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "HolderOnWith.clm_inverse_of_norm_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Holder/Inverse.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "prop:holder-space-basic"
   ],
   "sha256": null,
   "group": 2,
@@ -163694,6 +163746,32 @@
   "line": 91,
   "labels": [
    "thm:first-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsPreconnected.isInvertible_of_forall_norm_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Operator/MethodOfContinuity.lean",
+  "kind": "theorem",
+  "line": 132,
+  "labels": [
+   "thm:method-of-continuity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsPreconnected.surjective_iff_of_forall_norm_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Operator/MethodOfContinuity.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "thm:method-of-continuity"
   ],
   "sha256": null,
   "group": 2,
@@ -165764,6 +165842,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Set.HasC2HolderBoundary",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Holder/C2HolderBoundary/Basic.lean",
+  "kind": "def",
+  "line": 44,
+  "labels": [
+   "def:boundary-class-ck-alpha"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.HasC2HolderBoundary.exists_isChangeOfVariables_halfSpace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Holder/C2HolderBoundary/Flattening.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "lem:holder-boundary-flattening"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Set.IsCentered",
   "source": "tauceti",
   "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
@@ -166038,6 +166142,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Set.IsLipschitzDomain.exists_holderOnWith_of_norm_fderiv_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Holder/LipschitzDomain.lean",
+  "kind": "theorem",
+  "line": 101,
+  "labels": [
+   "prop:holder-space-lipschitz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Set.IsLipschitzDomain.exists_isBarrier",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/Perron/ExteriorCone.lean",
@@ -166045,6 +166162,32 @@
   "line": 297,
   "labels": [
    "cor:lipschitz-dirichlet-problem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.IsLipschitzDomain.exists_norm_fderiv_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Holder/LipschitzDomain.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "cor:holder-interpolation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.IsLipschitzDomain.exists_norm_iteratedFDeriv_two_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Holder/LipschitzDomain.lean",
+  "kind": "theorem",
+  "line": 149,
+  "labels": [
+   "cor:holder-interpolation"
   ],
   "sha256": null,
   "group": 2,
@@ -166084,6 +166227,19 @@
   "line": 274,
   "labels": [
    "prop:lipschitz-domain-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.IsLipschitzDomain.exists_pos_mul_measure_closedBall_le_measure_closedBall_inter",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/MeasureDensity.lean",
+  "kind": "theorem",
+  "line": 260,
+  "labels": [
+   "lem:interior-density"
   ],
   "sha256": null,
   "group": 2,
@@ -166149,6 +166305,19 @@
   "line": 108,
   "labels": [
    "prop:delta-system-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Set.hasC2HolderBoundary_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Holder/C2HolderBoundary/Basic.lean",
+  "kind": "theorem",
+  "line": 52,
+  "labels": [
+   "def:boundary-class-ck-alpha"
   ],
   "sha256": null,
   "group": 2,
@@ -168503,6 +168672,175 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.CkHolderSpaceOn",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Holder/OpenSet/Basic.lean",
+  "kind": "def",
+  "line": 140,
+  "labels": [
+   "def:holder-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.CkHolderSpaceOn.existsUnique_sub_mem_vanishingOnFrontierSubmodule_and_nonDivergenceOperatorL_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/Hessian/Schauder/Solvability.lean",
+  "kind": "theorem",
+  "line": 373,
+  "labels": [
+   "thm:dirichlet-problem-holder"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.CkHolderSpaceOn.exists_apply_eq_of_sum_mul_fderiv_fderiv_add_sum_mul_fderiv_add_mul_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/Hessian/Schauder/Solvability.lean",
+  "kind": "theorem",
+  "line": 507,
+  "labels": [
+   "cor:classical-solution-boundary-regularity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.CkHolderSpaceOn.exists_lipschitzOnWith_of_isLipschitzDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Holder/LipschitzDomain.lean",
+  "kind": "theorem",
+  "line": 330,
+  "labels": [
+   "prop:holder-space-lipschitz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.CkHolderSpaceOn.exists_norm_le_mul_norm_nonDivergenceOperatorL_add_norm",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/Hessian/Schauder/Solvability.lean",
+  "kind": "theorem",
+  "line": 222,
+  "labels": [
+   "thm:dirichlet-problem-holder"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.CkHolderSpaceOn.inclusionSuccLOfIsLipschitzDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Holder/LipschitzDomain.lean",
+  "kind": "def",
+  "line": 367,
+  "labels": [
+   "prop:holder-space-lipschitz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.CkHolderSpaceOn.instCompleteSpace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Holder/OpenSet/Basic.lean",
+  "kind": "instance",
+  "line": 926,
+  "labels": [
+   "prop:holder-space-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.CkHolderSpaceOn.isCompactOperator_inclusionL",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Holder/OpenSet/Compact.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "thm:holder-compact-inclusion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.CkHolderSpaceOn.isCompactOperator_inclusionL_of_convex",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Holder/OpenSet/Compact.lean",
+  "kind": "theorem",
+  "line": 164,
+  "labels": [
+   "thm:holder-compact-inclusion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.CkHolderSpaceOn.isCompactOperator_inclusionSuccL",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Holder/OpenSet/Compact.lean",
+  "kind": "theorem",
+  "line": 132,
+  "labels": [
+   "thm:holder-compact-inclusion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.CkHolderSpaceOn.norm_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Holder/OpenSet/Basic.lean",
+  "kind": "theorem",
+  "line": 379,
+  "labels": [
+   "def:holder-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.CkHolderSpaceOn.norm_inclusionL_le_three",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Holder/Inclusion.lean",
+  "kind": "theorem",
+  "line": 423,
+  "labels": [
+   "prop:holder-space-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.CkHolderSpaceOn.surjective_laplacianL_comp_subtypeL",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/Hessian/Schauder/Kellogg.lean",
+  "kind": "theorem",
+  "line": 224,
+  "labels": [
+   "thm:kellogg"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Complex.iSup_norm_sphere_le_rpow_mul_rpow",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/Annulus/ThreeCircles.lean",
@@ -170473,6 +170811,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.HolderSpace.nnHolderNorm_le_interpolate",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Holder/Inclusion.lean",
+  "kind": "theorem",
+  "line": 209,
+  "labels": [
+   "prop:holder-space-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HolderSpace.one_le_norm_truncatedCusp_sub_of_differentiableAt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Holder/Little/Cusp.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "ex:holder-cusp"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.HomologicalOrientation",
   "source": "tauceti",
   "file": "TauCeti/AlgebraicTopology/Singular/LocalHomology/Orientation/Homological.lean",
@@ -171353,6 +171717,110 @@
   "line": 190,
   "labels": [
    "thm:amenable-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.MeasureTheory.campanatoSeminormPow",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/Campanato.lean",
+  "kind": "def",
+  "line": 1065,
+  "labels": [
+   "def:campanato-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.MeasureTheory.campanatoSeminormPow_le_of_holderOnWith",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/Campanato.lean",
+  "kind": "theorem",
+  "line": 1196,
+  "labels": [
+   "thm:campanato"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.MeasureTheory.dist_preciseRepresentative_restrict_le_of_setAverage_norm_sub_le",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/Campanato.lean",
+  "kind": "theorem",
+  "line": 474,
+  "labels": [
+   "lem:campanato-means"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.MeasureTheory.exists_ae_eq_const_iff_campanatoSeminormPow_ne_top",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/Campanato.lean",
+  "kind": "theorem",
+  "line": 1318,
+  "labels": [
+   "thm:campanato"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.MeasureTheory.exists_holderOnWith_ae_eq_iff_campanatoSeminormPow_ne_top",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/Campanato.lean",
+  "kind": "theorem",
+  "line": 1285,
+  "labels": [
+   "thm:campanato"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.MeasureTheory.exists_holderSpace_ae_eq_and_enorm_le_mul_eLpNorm_add_campanatoSeminormPow_rpow",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/Campanato/HolderSpace.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "thm:campanato"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.MeasureTheory.norm_setAverage_closedBall_restrict_sub_preciseRepresentative_le",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/Campanato.lean",
+  "kind": "theorem",
+  "line": 449,
+  "labels": [
+   "lem:campanato-means"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.MeasureTheory.tendsto_setAverage_closedBall_restrict_preciseRepresentative_of_setAverage_norm_sub_le",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Function/Campanato.lean",
+  "kind": "theorem",
+  "line": 421,
+  "labels": [
+   "lem:campanato-means"
   ],
   "sha256": null,
   "group": 2,
@@ -172454,6 +172922,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.PDE.cuspCoefficient",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/CuspCoefficient.lean",
+  "kind": "def",
+  "line": 69,
+  "labels": [
+   "ex:gradient-exponent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.PDE.energyFormH1",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/EnergyForm/Sobolev.lean",
@@ -172638,6 +173119,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.PDE.existsUnique_sub_mem_w1p0Submodule_forall_energyFormH1_eq_and_holderOnWith_gradient_closure",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/DivergenceFormSchauder/BoundaryData.lean",
+  "kind": "theorem",
+  "line": 271,
+  "labels": [
+   "thm:global-gradient-holder"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.PDE.existsUnique_sub_mem_w1pVanishingOnSubmodule_forall_energyFormH1_eq",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/MixedProblem.lean",
@@ -172659,6 +173153,19 @@
   "line": 405,
   "labels": [
    "thm:mixed-dirichlet-principle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.exists_abs_le_and_holderOnWith_iteratedFDeriv_two_closure_of_eqOn_frontier_of_nonpos",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/Hessian/Schauder/BoundaryValues.lean",
+  "kind": "theorem",
+  "line": 273,
+  "labels": [
+   "thm:global-schauder"
   ],
   "sha256": null,
   "group": 2,
@@ -172912,13 +173419,53 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.PDE.exists_contDiffOn_laplacian_eq_and_holderOnWith_iteratedFDeriv_two",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/Hessian/Schauder/Kellogg.lean",
+  "kind": "theorem",
+  "line": 183,
+  "labels": [
+   "thm:kellogg"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.PDE.exists_contDiffOn_laplacian_eq_continuousOn_closure_eqOn_frontier",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/Perron/Poisson.lean",
   "kind": "theorem",
   "line": 139,
   "labels": [
+   "cor:poisson-dirichlet-holder",
    "cor:poisson-dirichlet-problem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.exists_contDiff_neg_laplacian_eq_and_holderWith_and_not_holderOnWith",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/Hessian/Schauder/Sharpness.lean",
+  "kind": "theorem",
+  "line": 53,
+  "labels": [
+   "ex:schauder-exponents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.exists_energyFormH1_cuspCoefficient_eq_zero_and_holderWith_and_not_holderOnWith_gradient",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/CuspCoefficient.lean",
+  "kind": "theorem",
+  "line": 279,
+  "labels": [
+   "ex:gradient-exponent"
   ],
   "sha256": null,
   "group": 2,
@@ -173003,6 +173550,71 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.PDE.exists_holderOnWith_gradient_closure_of_sub_mem_w1p0Submodule_of_mass",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/DivergenceFormSchauder/ZeroOrder.lean",
+  "kind": "theorem",
+  "line": 195,
+  "labels": [
+   "thm:global-gradient-holder"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.exists_holderOnWith_iteratedFDeriv_two_closedBall_inter_of_sum_smul_fderiv_fderiv_of_graph",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/Hessian/Schauder/CurvedBoundary.lean",
+  "kind": "theorem",
+  "line": 548,
+  "labels": [
+   "thm:flat-boundary-schauder"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.exists_holderOnWith_iteratedFDeriv_two_closedBall_of_sum_smul_fderiv_fderiv",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/Hessian/Schauder/Interior.lean",
+  "kind": "theorem",
+  "line": 149,
+  "labels": [
+   "prop:second-derivative-holder"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.exists_holderOnWith_iteratedFDeriv_two_closedBall_of_sum_smul_fderiv_fderiv_add_fderiv_add_mul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/Hessian/Schauder/Scaled.lean",
+  "kind": "theorem",
+  "line": 534,
+  "labels": [
+   "thm:interior-schauder"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.exists_holderOnWith_iteratedFDeriv_two_closure_and_norm_le_of_eqOn_frontier",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/Hessian/Schauder/BoundaryValues.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "thm:global-schauder"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.PDE.exists_holderOnWith_preciseRepresentative_drift",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/Regularity/HolderContinuity.lean",
@@ -173010,6 +173622,32 @@
   "line": 89,
   "labels": [
    "thm:de-giorgi"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.exists_holderOnWith_preciseRepresentative_gradient_ball_and_mul_norm_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/DivergenceFormSchauder/Scaled.lean",
+  "kind": "theorem",
+  "line": 679,
+  "labels": [
+   "thm:interior-gradient-holder"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.exists_holderOnWith_preciseRepresentative_gradient_of_holderOnWith_matrixBilinearForm_of_memLp",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/DivergenceFormSchauder/Basic.lean",
+  "kind": "theorem",
+  "line": 480,
+  "labels": [
+   "thm:interior-gradient-holder"
   ],
   "sha256": null,
   "group": 2,
@@ -173036,6 +173674,32 @@
   "line": 197,
   "labels": [
    "thm:de-giorgi"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.exists_holderOnWith_preciseRepresentative_restrict_gradient_of_holderOnWith_of_memLp",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/DivergenceFormSchauder/FlatBoundary.lean",
+  "kind": "theorem",
+  "line": 901,
+  "labels": [
+   "thm:flat-boundary-gradient-holder"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.exists_holderWith_iteratedFDeriv_two_of_holderWith_laplacian",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/Hessian/Schauder/Laplacian.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "cor:laplacian-hessian-holder"
   ],
   "sha256": null,
   "group": 2,
@@ -173146,6 +173810,46 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.PDE.exists_mem_nhds_holderOnWith_iteratedFDeriv_two_inter_of_laplacian_of_continuousOn",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/Hessian/Schauder/FlatBoundary/Basic.lean",
+  "kind": "theorem",
+  "line": 398,
+  "labels": [
+   "thm:flat-boundary-schauder"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.exists_mem_nhds_holderOnWith_iteratedFDeriv_two_of_sum_smul_fderiv_fderiv",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/Hessian/Schauder/Regularity.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "prop:second-derivative-holder"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.exists_mem_nhds_holderOnWith_iteratedFDeriv_two_of_sum_smul_fderiv_fderiv_add_fderiv_add_mul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/Hessian/Schauder/Regularity.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "thm:interior-schauder",
+   "thm:schauder-higher-regularity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.PDE.exists_ne_zero_forall_energyFormH1_eq_iff_intervalDomain",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/Spectrum/Interval/Basic.lean",
@@ -173218,6 +173922,58 @@
   "line": 827,
   "labels": [
    "prop:positive-powers-supersolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.exists_setIntegral_ball_inter_norm_gradient_sq_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/Boundary/ConstantCoefficientDecay.lean",
+  "kind": "theorem",
+  "line": 747,
+  "labels": [
+   "lem:constant-coefficient-decay"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.exists_setIntegral_ball_inter_norm_gradient_sub_inner_setAverage_div_smul_sq_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/Boundary/ConstantCoefficientDecay.lean",
+  "kind": "theorem",
+  "line": 807,
+  "labels": [
+   "lem:constant-coefficient-decay"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.exists_setIntegral_norm_gradient_sub_setAverage_sq_le_of_holderOnWith",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/DivergenceFormSchauder/Basic.lean",
+  "kind": "theorem",
+  "line": 361,
+  "labels": [
+   "prop:gradient-decay"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.exists_sub_mem_vanishingOnFrontierSubmodule_value_ae_eq_extend_of_contDiffOn",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/Hessian/Schauder/DivergenceForm.lean",
+  "kind": "theorem",
+  "line": 387,
+  "labels": [
+   "prop:weak-solution-c2-alpha"
   ],
   "sha256": null,
   "group": 2,
@@ -173927,6 +174683,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.PDE.not_exists_contDiffOn_laplacian_eq_laplacianQuadraticSqrtNegLog",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/Hessian/Schauder/ContinuousData.lean",
+  "kind": "theorem",
+  "line": 659,
+  "labels": [
+   "ex:schauder-exponents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.PDE.not_exists_forall_holderOnWith_preciseRepresentative_closedBall",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/Regularity/HolderContinuity/Scaling.lean",
@@ -174090,6 +174859,71 @@
   "line": 173,
   "labels": [
    "lem:elliptic-change-of-variables"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.setIntegral_ball_norm_gradient_sq_le_of_forall_energyFormH1_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/ConstantCoefficientDecay.lean",
+  "kind": "theorem",
+  "line": 286,
+  "labels": [
+   "lem:constant-coefficient-decay"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.setIntegral_ball_norm_gradient_sub_setAverage_sq_le_add_of_forall_energyFormH1_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/ConstantCoefficientDecay.lean",
+  "kind": "theorem",
+  "line": 395,
+  "labels": [
+   "lem:frozen-coefficients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.setIntegral_ball_norm_gradient_sub_setAverage_sq_le_of_forall_energyFormH1_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/ConstantCoefficientDecay.lean",
+  "kind": "theorem",
+  "line": 351,
+  "labels": [
+   "lem:constant-coefficient-decay"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.setIntegral_norm_gradient_sq_le_add_of_frozen",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/ConstantCoefficientDecay.lean",
+  "kind": "theorem",
+  "line": 460,
+  "labels": [
+   "lem:frozen-coefficients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.PDE.setIntegral_norm_gradient_sub_setAverage_sq_le_add_of_frozen",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/Regularity/ConstantCoefficientDecay.lean",
+  "kind": "theorem",
+  "line": 504,
+  "labels": [
+   "lem:frozen-coefficients"
   ],
   "sha256": null,
   "group": 2,
@@ -181662,6 +182496,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.contDiff_newtonianKernel_convolution_of_holderWith",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Schauder.lean",
+  "kind": "theorem",
+  "line": 349,
+  "labels": [
+   "prop:newtonian-potential-holder"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.contDiff_planarNewtonianKernel_convolution",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Planar/Potential.lean",
@@ -182066,6 +182913,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.eqOn_closure_of_laplacian_eq_of_eqOn_frontier",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/Subharmonic.lean",
+  "kind": "theorem",
+  "line": 269,
+  "labels": [
+   "cor:poisson-dirichlet-holder"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.eqOn_closure_perronSolution_of_continuousOn",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/Perron/Basic.lean",
@@ -182446,6 +183306,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_holderWith_iteratedFDeriv_two_newtonianKernel_convolution",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Schauder.lean",
+  "kind": "theorem",
+  "line": 368,
+  "labels": [
+   "prop:newtonian-potential-holder"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_isBarrier_iff_of_inter_eq",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/Perron/Regular.lean",
@@ -182622,6 +183495,19 @@
   "line": 100,
   "labels": [
    "thm:commuting-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_le_mul_div_rpow_mul_add_mul_rpow_of_le_mul_add",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/SpecificLimits/DecayIteration.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "lem:decay-iteration"
   ],
   "sha256": null,
   "group": 2,
@@ -185037,6 +185923,19 @@
   "line": 100,
   "labels": [
    "thm:newtonian-potential"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.laplacian_newtonianKernel_convolution_of_holderWith",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Schauder.lean",
+  "kind": "theorem",
+  "line": 358,
+  "labels": [
+   "prop:newtonian-potential-holder"
   ],
   "sha256": null,
   "group": 2,

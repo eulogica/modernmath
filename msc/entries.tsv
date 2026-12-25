@@ -310,11 +310,14 @@ stem	primary	secondary	note
 35-partial-differential-equations/09-holder-continuity-weak-solutions	35B65	35J15 35B45 35D30	the Hölder continuity of weak solutions (35D30) of elliptic equations of second order (35J15), with local bounds and estimates (35B45)
 35-partial-differential-equations/10-harnack-inequality-weak-solutions	35B45	35J15 35B50 35D30	Harnack's inequality and the weak Harnack inequality for weak solutions (35D30) of elliptic equations of second order (35J15); the strong maximum principle (35B50)
 35-partial-differential-equations/11-holder-continuity-boundary	35B65	35J25 35B45 35D30	the Hölder continuity of weak solutions (35D30) of the Dirichlet problem (35J25) up to the boundary, with estimates (35B45)
+35-partial-differential-equations/12-holder-continuity-gradient	35B65	35J15 35J25 35B45 35D30	the Hölder continuity of the gradient of weak solutions (35D30) of elliptic equations in divergence form (35J15) and of the Dirichlet problem (35J25), with estimates (35B45)
+35-partial-differential-equations/13-schauder-estimates	35B45	35B65 35J15	estimates in Hölder spaces for the second derivatives of solutions of elliptic equations in non-divergence form (35J15), and their regularity (35B65)
 35-partial-differential-equations/01-dirichlet-problem	35J25	35J20 35D30 35A15	Dirichlet's principle (35J20, 35A15); weak solutions (35D30)
 35-partial-differential-equations/02-interior-regularity	35J15	35B65 35B45 35D30	interior regularity of weak solutions (35B65, 35D30); estimates of the derivatives (35B45)
 35-partial-differential-equations/03-boundary-regularity	35J25	35B65 35B45	regularity up to the boundary for the Dirichlet problem (35B65), with estimates (35B45)
 35-partial-differential-equations/07-neumann-problem	35J25	35D30 35J20 35P15	weak solutions (35D30); Dirichlet's principle for the Neumann and the mixed problem (35J20); the least positive Neumann eigenvalue (35P15)
 35-partial-differential-equations/08-elliptic-fredholm-alternative	35J25	47A53 35D30 35J05 35P05	Fredholm operators (47A53); weak solutions (35D30); Poisson's equation on the whole space (35J05); the discrete set of exceptional values (35P05)
+35-partial-differential-equations/14-dirichlet-problem-holder-spaces	35J25	35B65 35J05 47A53	the Dirichlet problem in Hölder spaces; the regularity of solutions up to the boundary (35B65); Poisson's equation (35J05); Fredholm operators (47A53)
 37-dynamical-systems/01-measure-preserving-classification	37A35	37A20 03E15	conjugacy and orbit equivalence under Borel reducibility
 37-dynamical-systems/02-flows	37B05	54H15	
 37-dynamical-systems/03-minimal-flows	37B05		
@@ -402,6 +405,7 @@ stem	primary	secondary	note
 46-functional-analysis/113-polynomial-approximation-sobolev	46E35	41A10 65D05	approximation of Sobolev functions by polynomials (41A10); the error of linear interpolation (65D05)
 46-functional-analysis/117-difference-quotients-sobolev	46E35	35B65	difference quotients of Sobolev functions, a tool for the regularity of weak solutions (35B65)
 46-functional-analysis/126-truncations-sobolev-functions	46E35	35B50	positive parts and truncations of Sobolev functions, and inequalities on the boundary, for maximum principles (35B50)
+46-functional-analysis/136-holder-spaces	46E15	46E35 46B50 26B35	Hölder spaces and Campanato spaces; compact inclusions (46B50); the characterisation of Hölder functions by mean oscillation (26B35, 46E35)
 46-functional-analysis/114-fractional-sobolev-spaces	46E35	46B50	fractional Sobolev spaces; compact embeddings (46B50)
 46-functional-analysis/116-bessel-potential-spaces	46E35	42B35 46F12	Bessel potential spaces; function spaces defined by the Fourier transform (42B35), Fourier multipliers on tempered distributions (46F12)
 46-functional-analysis/118-bochner-integral	46E40	46G10 28B05	Lebesgue spaces of functions with values in a Banach space; the Bochner integral (46G10, 28B05)

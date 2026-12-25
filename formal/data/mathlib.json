@@ -30063,6 +30063,14 @@
    "start": 53,
    "kind": "def"
   },
+  "HolderOnWith.interpolate": {
+   "file": "Mathlib/Topology/MetricSpace/Holder.lean",
+   "module": "Mathlib.Topology.MetricSpace.Holder",
+   "line": 161,
+   "end": 174,
+   "start": 158,
+   "kind": "lemma"
+  },
   "HolderWith": {
    "file": "Mathlib/Topology/MetricSpace/Holder.lean",
    "module": "Mathlib.Topology.MetricSpace.Holder",
