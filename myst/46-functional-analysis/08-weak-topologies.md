@@ -175,7 +175,7 @@ book (Chapter VIII, Theorem 3 of {cite}`Banach1932`). The general theorem was pr
 that a subspace of the dual of a separable space is weak\* closed as soon as it is weak\*
 sequentially closed (p. 124 of {cite}`Banach1932`). Krein and Šmulian proved the criterion by
 balls for convex sets in 1940 {cite:p}`KreinSmulian1940`. Dieudonné gave it for subspaces in a
-general study of duality in 1942 {cite:p}`Dieudonne1942Duality`, and in 1950 studied the bounded
+general study of duality in 1942 (Theorem 23, p. 129 of {cite}`Dieudonne1942Duality`), and in 1950 studied the bounded
 weak\* topology, which leads to another proof {cite:p}`Dieudonne1950`. Brezis names the theorem
 after all four authors.
 

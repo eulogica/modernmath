@@ -212,12 +212,13 @@ Infinite graphs were introduced by Dénes Kőnig in a paper of 1916 on graphs an
 applications to determinants and to set theory (§3 of {cite}`Koenig1916`). The infinity lemma
 came out of the analysis of a proof in set theory that Kőnig had given together with Stephan
 Valkó {cite:p}`KoenigValko1926`. It first appeared in 1926, in a paper on correspondences
-between sets (§3 of {cite}`Koenig1926`), and a paper of 1927 is devoted to it
-{cite:p}`Koenig1927`. This account of the origin of the lemma is Kőnig's own (p. 121 of
+between sets. There it is the statement for sequences of finite sets,
+{prf:ref}`cor-koenig-finite-sets`, and the proof rests on an idea of Valkó (§3, Theorem E, pp.
+120–122 of {cite}`Koenig1926`). A paper of 1927 is devoted to the lemma {cite:p}`Koenig1927`. This account of the origin of the lemma is Kőnig's own (p. 121 of
 {cite}`Koenig1927`).
 
-The paper of 1927 begins with the statement for sequences of finite sets, called Lemma A there,
-which is {prf:ref}`cor-koenig-finite-sets`. It deduces the lemma for graphs,
+The paper of 1927 begins with the same statement for sequences of finite sets, called Lemma A
+there. It deduces the lemma for graphs,
 {prf:ref}`thm-koenig-infinity-lemma`, and shows with a star and with a disjoint union of
 polygons, as in {prf:ref}`ex-koenig-hypotheses`, that neither of the two hypotheses can be left
 out. The other sections give four applications (§§2–5 of {cite}`Koenig1927`). The first is a

@@ -1196,7 +1196,9 @@ and Weidmann (Chapter 4 of {cite}`Weidmann1980`). Many of the results on Hilbert
 in the book of Reed and Simon, for complex scalars (Sections II.1 to II.4 of
 {cite}`ReedSimon1980`); an orthonormal basis is there a maximal orthonormal set, as in
 {prf:ref}`thm-orthonormal-basis-characterisation`. The inner products of Bourbaki, Weidmann, and
-Reed and Simon are linear in the second variable and conjugate linear in the first.
+Reed and Simon are linear in the second variable and conjugate linear in the first. For
+{prf:ref}`thm-riesz-frechet` Mathlib refers to the book of Einsiedler and Ward (Corollary 3.19, pp.
+80–81 of {cite}`EinsiedlerWard2017`).
 
 % formalisation-note
 

@@ -189,8 +189,8 @@ problem in Engelking's book (Problem 6.3.23 of {cite}`Engelking1989`). The space
 points of Hilbert space is studied in a paper of 1940 in which Erdős showed that it has dimension
 $1$ (Theorem, p. 734 of {cite}`Erdos1940`).
 
-That all these notions agree in compact metric spaces was proved by Menger {cite:p}`Menger1923`
-and Urysohn {cite:p}`Urysohn1925Cantoriennes`, in papers on the theory of dimension. Vedenissoff
+That all these notions agree in compact metric spaces was proved by Menger (Theorem VIII, p.
+159 of {cite}`Menger1923`) and Urysohn {cite:p}`Urysohn1925Cantoriennes`, in papers on the theory of dimension. Vedenissoff
 proved it for compact Hausdorff spaces in 1939 {cite:p}`Vedenissoff1939`, and
 {prf:ref}`thm-locally-compact-totally-disconnected` is the version for locally compact spaces in
 the books of Engelking and Willard. Meanwhile M. H. Stone had shown in 1937 that the totally
