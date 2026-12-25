@@ -405,24 +405,6 @@ tail algebra of such a state only the degrees $k$ with $k^2\equiv0$ modulo the o
 (sec-reversed-families)=
 ## Families with the reversed relations
 
-:::{prf:lemma} $\Delta$-system lemma
-:label: lem-delta-system
-
-Let $(S_\alpha)_{\alpha\in I}$ be a family of finite sets with an uncountable index set $I$. There are an
-uncountable set $I'\subseteq I$, a finite set $F$, and a number $n$ such that $S_\alpha$ has $n$ elements for
-every $\alpha\in I'$ and $S_\alpha\cap S_\beta=F$ for all distinct $\alpha,\beta\in I'$.
-:::
-
-:::{prf:proof}
-Since there are countably many numbers $n$, we may assume that every $S_\alpha$ has $n$ elements. We argue by
-induction on $n$; for $n=0$ there is nothing to prove. Let $n\geq1$. If a point $x$ belongs to
-$S_\alpha$ for uncountably many $\alpha$, apply the inductive hypothesis to the sets $S_\alpha\setminus\{x\}$ for
-these $\alpha$, and add $x$ to the set $F$ obtained. Otherwise every countable set meets $S_\alpha$ for only
-countably many $\alpha$. So we can choose recursively indices $\alpha_\xi$, $\xi<\omega_1$, such that
-$S_{\alpha_\xi}$ is disjoint from $\bigcup_{\eta<\xi}S_{\alpha_\eta}$, and the assertion holds with
-$F=\varnothing$.
-:::
-
 :::{prf:lemma}
 :label: lem-identical-templates
 
@@ -648,8 +630,8 @@ the proofs given here follow it for all the primes at once, with the conditional
 Farah and Manhal. It proves {prf:ref}`cor-no-anti-isometry` also directly (Proposition 6.3 of
 {cite}`LupiniOpposite2026`).
 
-The definitions from set theory follow the book of Farah (Definitions 6.2.6 and 8.3.1, and
-Propositions 6.6.2 and 6.6.3 of {cite}`Farah2026`). Under Jensen's principle the book shows that
+The definitions from set theory follow the book of Farah (Definitions 6.2.6 and 8.3.1 of
+{cite}`Farah2026`). Under Jensen's principle the book shows that
 the property of {prf:ref}`cor-opposite-separable-subalgebras` does not reflect to separable
 subalgebras, with the CAR algebra in place of the algebra used here, and notes that this was not
 known without additional axioms (Definition 7.3.1 and Example 7.3.8(2) of {cite}`Farah2026`).

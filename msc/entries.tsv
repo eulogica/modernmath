@@ -62,6 +62,10 @@ stem	primary	secondary	note
 03-mathematical-logic/33-compact-realisations	03E15	46B45	ℓ^p equivalence relations on the Hilbert cube and on a dyadic grid; Gao's reduction to ℓ^∞
 03-mathematical-logic/34-reducibility-map	03E15	20F65 20K15 37B05 37B10	A map of Borel reducibility among benchmarks and classification problems from algebra, dynamics and geometric group theory
 03-mathematical-logic/62-ideals-natural-numbers	03E15	03E05 28A12 54H05	Ideals on the natural numbers: Borel classes, lower semicontinuous submeasures, P-ideals and P⁺-ideals
+03-mathematical-logic/63-forcing-notions	03E40	06A06	forcing notions, dense sets, generic filters, and the Rasiowa–Sikorski lemma
+03-mathematical-logic/64-delta-system-lemma	03E05	05D05	families of finite sets; 05D05 for sunflowers
+03-mathematical-logic/65-chain-conditions	03E40	03E05 06E10	countable chain condition, Knaster property, σ-linked and σ-centred forcing notions
+03-mathematical-logic/66-closed-distributive-forcing	03E40	06A06	closed and distributive forcing notions
 03-mathematical-logic/58-ordinal-notations	03F15	03D20 03E10	
 03-mathematical-logic/59-presburger-arithmetic	03F30	03C10 20M14	
 03-mathematical-logic/61-heyting-algebras	03G25	06D20 06D22	

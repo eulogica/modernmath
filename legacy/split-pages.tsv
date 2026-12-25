@@ -1308,3 +1308,6 @@
 /latex/sec-spectral-ranks.html	/latex/sec-dynamical-lengths-preliminary-algebras.html	thm:spr-unital-dynamics
 /latex/sec-spectral-ranks.html	/latex/sec-dynamical-lengths-preliminary-algebras.html	thm:spr-ur-gapindices
 /latex/sec-spectral-ranks.html	/latex/sec-dynamical-lengths-preliminary-algebras.html	thm:spr-ur-terminalm
+# The delta-system lemma left the entry on opposite algebras for the entry of its subject (issue 410).
+/functional-analysis/opposite-algebras/	/mathematical-logic/delta-system-lemma/	lem-delta-system
+/latex/sec-opposite-algebras.html	/latex/sec-delta-system-lemma.html	lem:delta-system
