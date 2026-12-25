@@ -35,6 +35,7 @@ linear spaces and Banach spaces; Banach lattices* introduces
 [the duals of the classical spaces and adjoint operators](#sec-duality),
 [the weak and weak\* topologies, with the Banach–Alaoglu theorem, Goldstine's theorem,
 and the Krein–Šmulian theorem](#sec-weak-topologies),
+[the weak-star derived sets of subspaces and convex sets](#sec-weak-star-derived-sets),
 [reflexivity, with the Eberlein–Šmulian theorem and James's theorem](#sec-reflexivity), and
 [separable spaces and universal spaces](#sec-separability); then
 [Schauder bases and basic sequences and a separable space without a
@@ -80,8 +81,17 @@ embeddings into [Lebesgue spaces](#sec-sobolev-inequalities) and into
 [extension from Lipschitz domains](#sec-sobolev-lipschitz-domains), their
 [traces on the boundary](#sec-traces-sobolev-functions), the
 [spaces of functions with weak derivatives of higher order](#sec-sobolev-spaces-higher-order) with
-their [embeddings](#sec-sobolev-embeddings-higher-order), and the
-[approximation of their elements by polynomials](#sec-polynomial-approximation-sobolev).
+their [embeddings](#sec-sobolev-embeddings-higher-order), the
+[approximation of their elements by polynomials](#sec-polynomial-approximation-sobolev), their
+[difference quotients](#sec-difference-quotients), and the
+Sobolev spaces of fractional order, which are defined by
+[the differences of a function](#sec-fractional-sobolev-spaces) or by
+[its Fourier transform](#sec-bessel-potential-spaces). For functions with values in a Banach space it
+treats [the Bochner integral](#sec-bochner-integral),
+[weak derivatives with respect to the time](#sec-weak-time-derivatives), and
+[the Aubin–Lions lemma](#sec-aubin-lions).
+*46Fxx Distributions, generalized functions, distribution spaces* treats
+[the Fourier transform of functions and of tempered distributions](#sec-fourier-tempered-distributions).
 *46Gxx Measures, integration, derivative, holomorphy (all
 involving infinite-dimensional spaces)* treats
 [the derivatives of
@@ -149,7 +159,8 @@ ideals of the corona and multiplier algebras of simple AF algebras are studied w
 ([](#sec-corona-ideals)). Two further pages treat the derivation length and automorphism
 length of separable unital C*-algebras ([](#sec-derivation-automorphism-length)) and their
 dependence on the primitive ideal space ([](#sec-lengths-primitive-ideal-space)). Cartan pairs
-and their model by twisted groupoids ([](#sec-cartan-pairs)) lead to the relative lengths of a
+and their model by twisted groupoids ([](#sec-cartan-pairs)), with normaliser correction for
+them ([](#sec-normaliser-correction-cartan-pairs)), lead to the relative lengths of a
 Cartan pair, which grade its derivations and automorphisms that preserve the diagonal
 ([](#sec-relative-lengths-cartan-pairs)), and to its dynamical length, which compares the
 cohomological lengths of its Weyl groupoid with these lengths

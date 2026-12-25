@@ -40,6 +40,9 @@ the pointwise operations. Kernels are vector-valued: the functions take values i
 space $V$ and the kernel in $B(V)$; for $V=\mathbb{F}$ one recovers scalar kernels
 $K\colon X\times X\to\mathbb{F}$.
 
+(sec-reproducing-property)=
+## The reproducing property
+
 :::{prf:definition} Reproducing kernel Hilbert space
 :label: def-reproducing-kernel-hilbert-space
 
@@ -115,6 +118,9 @@ operator of $V$, and $K(x,y)=0$ for $x\neq y$. For $V=\mathbb{F}$ this is the sp
 $\ell^2(X)$ of {prf:ref}`ex-sequence-spaces`, with the kernel $K(x,x)=1$ and $K(x,y)=0$
 for $x\neq y$.
 :::
+
+(sec-representer-theorem)=
+## Convergence, continuity, and the representer theorem
 
 :::{prf:proposition} Norms of kernels
 :label: prop-rkhs-kernel-norms
@@ -258,6 +264,9 @@ $\Omega(\|f\|)\leq\Omega(\|Pf\|)$. Since $\Omega$ is strictly increasing on $[0,
 it follows that $\|f\|\leq\|Pf\|$. As $\langle Pf,f-Pf\rangle=0$, expanding the inner
 product gives $\|f\|^2=\|Pf\|^2+\|f-Pf\|^2$. Hence $\|f-Pf\|=0$ and $f=Pf\in M$.
 :::
+
+(sec-moore-aronszajn)=
+## Positive semidefinite kernels and the Moore–Aronszajn theorem
 
 :::{prf:definition} Positive semidefinite kernel
 :label: def-positive-semidefinite-kernel
@@ -470,6 +479,9 @@ functions span a dense subspace by {prf:ref}`prop-rkhs-kernel-functions-dense`(2
 and $\langle k_yw,k_xv\rangle=\langle K(x,y)w,v\rangle$ by
 {prf:ref}`prop-rkhs-reproducing`(3).
 :::
+
+(sec-rkhs-subspaces-sums)=
+## Subspaces, rank-one kernels, and sums
 
 :::{prf:proposition} Closed subspaces
 :label: prop-rkhs-closed-subspace

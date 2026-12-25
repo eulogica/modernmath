@@ -27,6 +27,8 @@ This page contains the following statements.
 
 The number of elements of a finite set $A$ is denoted by $|A|$.
 
+\subsection{Configurations of points and lines}\label{sec:configurations}
+
 \begin{definition}[Configuration of points and lines]\label{def:configuration}
 \uses{def:incidence-system}
 A \emph{configuration} $C=(P,L)$ consists of a set $P$, whose elements are called \emph{points}, a set $L$, whose elements are called
@@ -70,6 +72,8 @@ condition does not change. (2) is clear. (3) follows from the third condition.
 \end{proof}
 
 By this proposition, every statement about nondegenerate configurations has a dual statement, in which points and lines are exchanged.
+
+\subsection{The De Bruijn--Erdős theorem}\label{sec:de-bruijn-erdos-lines}
 
 \begin{lemma}[An injective map from the lines to the points]\label{lem:configuration-injection}
 \uses{def:configuration}
@@ -168,6 +172,8 @@ does not contain all points of $S$ by assumption, and there is only one line thr
 $p\in S$. Then $S$ contains a point $q\neq p$ and a point $s$ outside the line through $p$ and $q$. The line through $q$ and $s$ does not
 pass through $p$. So $|S|\leq|L|$ by Theorem~\ref{thm:de-bruijn-erdos-lines}.
 \end{proof}
+
+\subsection{Axioms, duality, and order}\label{sec:projective-plane-order}
 
 \begin{definition}[Projective plane]\label{def:projective-plane}
 \uses{def:configuration}
@@ -325,6 +331,8 @@ is nondegenerate, any two points are joined, and $|P|=|L|$. By Theorem~\ref{thm:
 different lines have only one common point because the configuration is nondegenerate. There are at least two lines, and every line has
 $n+1\geq3$ points. So $(P,L)$ is a projective plane by Proposition~\ref{prop:projective-plane-conditions}, and its order is $n$.
 \end{proof}
+
+\subsection{Planes over fields}\label{sec:projective-planes-fields}
 
 \begin{theorem}[Projective plane over a field]\label{thm:projective-plane-field}
 \uses{def:projective-plane, def:projective-plane-order}

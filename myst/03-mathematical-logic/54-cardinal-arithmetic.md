@@ -40,6 +40,9 @@ cardinalities of unions, products, and sets of functions
 an injective function $X\to Y$ or a surjective function $Y\to X$
 ({prf:ref}`prop-cardinality-basic`).
 
+(sec-aleph-numbers)=
+## Aleph numbers, sums, and products
+
 :::{prf:definition} Aleph numbers
 :label: def-aleph-numbers
 
@@ -337,6 +340,9 @@ $\kappa=\pi^{n}$ is finite, then $\pi\leq\pi^{n}$ is finite, so it is a prime nu
 (4) $\kappa=\kappa\cdot\kappa$.
 :::
 
+(sec-cardinality-free-constructions)=
+## Finite sequences and free constructions
+
 :::{prf:theorem}
 :label: thm-finite-sequences-cardinality
 
@@ -426,6 +432,9 @@ $S_n$ or of $S_n\times S_n$. Hence $|K|\leq\mu$ by
 {prf:ref}`thm-cardinal-absorption`(3). If $S$ is infinite, then
 $|S|\leq|K|\leq\mu=|S|$.
 :::
+
+(sec-cardinal-powers-continuum)=
+## Powers, the continuum, and beth numbers
 
 :::{prf:proposition} Powers with infinite base or exponent
 :label: prop-infinite-cardinal-powers
@@ -608,6 +617,9 @@ holds if and only if $\beth_\alpha=\aleph_\alpha$ for every $\alpha$. Indeed, if
 the two functions satisfy the same recursion; and if $\beth_\alpha=\aleph_\alpha$ for every
 $\alpha$, then $2^{\aleph_\alpha}=2^{\beth_\alpha}=\beth_{\alpha+1}=\aleph_{\alpha+1}$.
 :::
+
+(sec-cardinality-covers-limits)=
+## Covers, direct limits, and ordinal operations
 
 :::{prf:proposition}
 :label: prop-countable-cover-cardinality

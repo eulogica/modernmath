@@ -18,7 +18,7 @@ number ({prf:ref}`thm-number-of-ultrafilters` and
 {prf:ref}`ex-principal-ultraproduct`) and proves the theorem of Łoś
 ({prf:ref}`lem-ultraproduct-terms`, {prf:ref}`thm-los`,
 {prf:ref}`rem-los-empty-factor`, {prf:ref}`cor-ultrapower-elementary`, and
-{prf:ref}`ex-ultraproduct-finite-fields`). The third part treats satisfiable
+{prf:ref}`ex-ultraproduct-finite-fields`). The next two sections treat satisfiable
 theories ({prf:ref}`prop-satisfiable-theories`), the compactness theorem
 ({prf:ref}`thm-compactness-first-order` and {prf:ref}`rem-compactness-history`),
 its forms for consequences and for unions of theories
@@ -43,6 +43,9 @@ $x_j$ occur in $\varphi$. A theory is satisfiable if it has a nonempty model
 nonempty model of $T$ satisfies $\varphi$ under every assignment
 ({prf:ref}`def-semantic-consequence`). For a set $I$, $\mathcal{P}(I)$ is the set
 of its subsets.
+
+(sec-filters-ultrafilters)=
+## Filters and ultrafilters
 
 :::{prf:definition} Filter, ultrafilter
 :label: def-ultrafilter
@@ -316,6 +319,9 @@ intersection of finitely many of them and of the complements of finitely many ot
 nonempty.
 :::
 
+(sec-ultraproducts-los)=
+## Ultraproducts and Łoś's theorem
+
 :::{prf:lemma}
 :label: lem-ultraproduct-relation
 
@@ -509,6 +515,9 @@ that there are at least $n$ elements holds in $\mathbb{F}_p$ for all $p\geq n$, 
 $K$.
 :::
 
+(sec-compactness-theorem)=
+## The compactness theorem
+
 :::{prf:proposition}
 :label: prop-satisfiable-theories
 
@@ -608,6 +617,9 @@ $K\neq\emptyset$ is used if $F$ is empty. So $\Delta$ is satisfiable in both cas
 $T$ is satisfiable by {prf:ref}`thm-compactness-first-order`.
 :::
 
+(sec-large-nonstandard-models)=
+## Large and nonstandard models
+
 :::{prf:lemma}
 :label: lem-distinct-constants
 
@@ -705,6 +717,9 @@ holds in $\mathbb{N}$ if $c$ is interpreted by a number greater than all these $
 {prf:ref}`thm-compactness-first-order`, $T$ has a model, and its reduct to $L$ is
 $M$.
 :::
+
+(sec-complete-maximal-theories)=
+## Complete and maximal theories
 
 :::{prf:proposition} Complete theories
 :label: prop-complete-theories

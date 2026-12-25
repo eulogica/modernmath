@@ -33,6 +33,9 @@ may be empty; elsewhere they are often required to be nonempty. Relation symbols
 are allowed; elsewhere they are often excluded. A structure and its underlying set are denoted
 by the same letter.
 
+(sec-structures-definitions)=
+## Definitions and examples
+
 :::{prf:definition} First-order language
 :label: def-first-order-language
 
@@ -79,6 +82,9 @@ Every nonempty set $M$ carries an $L$-structure for every language $L$: fix $m\i
 every function symbol be interpreted by the constant map with value $m$, and every
 relation symbol of arity $n$ by the whole set $M^n$.
 :::
+
+(sec-structure-homomorphisms)=
+## Homomorphisms, embeddings, and isomorphisms
 
 :::{prf:definition} Homomorphism, embedding, isomorphism
 :label: def-structure-homomorphism
@@ -177,6 +183,9 @@ Since $L$ has no symbols, every map $M\to N$ is a homomorphism, the embeddings a
 injective maps, and the isomorphisms are the bijections. An injection $M\to N$ exists if
 and only if $|M|\leq|N|$, and a bijection exists if and only if $|M|=|N|$.
 :::
+
+(sec-substructures)=
+## Substructures
 
 :::{prf:definition} Substructure
 :label: def-substructure
@@ -409,6 +418,9 @@ many finite subsets, since each of them is the set of entries of a finite sequen
 the set of finite sequences is a countable union of the countable sets $M^n$
 ({prf:ref}`prop-countable-sets`).
 :::
+
+(sec-structure-expansions-quotients)=
+## Expansions and quotients
 
 :::{prf:definition} Language maps, reducts, expansions, parameters
 :label: def-language-expansion

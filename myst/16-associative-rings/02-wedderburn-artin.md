@@ -8,6 +8,9 @@ classification theorems of abstract algebra and the cornerstone of noncommutativ
 Simple rings with a minimal left ideal are matrix rings over division rings, by a short argument
 with double centralisers; simple rings in general can be far from artinian.
 
+(sec-semisimple-rings)=
+## Semisimple rings
+
 :::{prf:definition} Semisimple ring
 :label: def-semisimple-ring
 
@@ -58,6 +61,9 @@ and every element of $R$ is a multiple of $1$, so $I$ is finite. The chain of
 partial sums is then a composition series of ${}_RR$, so ${}_RR$ is noetherian and
 artinian by {prf:ref}`prop-chain-conditions`.
 :::
+
+(sec-semisimple-structure)=
+## The structure theorem
 
 :::{prf:lemma}
 :label: lem-matrix-ideals
@@ -144,6 +150,9 @@ minimal ideals of $R$, called its *simple components* or
 *Wedderburn components*, and $B_i$ is the sum of the minimal left ideals
 of $R$ isomorphic to a given one.
 :::
+
+(sec-simple-artinian-rings)=
+## Simple rings, algebras, and examples
 
 :::{prf:theorem}
 :label: thm-simple-artinian
@@ -235,6 +244,9 @@ of the union is a UHF algebra ({prf:ref}`def-af-algebra`); UHF algebras
 are simple C*-algebras, without closed ideals other than $0$ and the whole
 algebra ({prf:ref}`cor-uhf-simple`).
 :::
+
+(sec-semisimple-von-neumann-regular)=
+## Von Neumann regular rings
 
 :::{prf:definition} Von Neumann regular ring
 :label: def-von-neumann-regular

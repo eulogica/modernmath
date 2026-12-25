@@ -40,6 +40,8 @@ Definitions~\ref{def:normal-function}, \ref{def:enumerating-function},
 and~\ref{def:supremum-ordinals}. For a function $F$ the $n$-th iterate is $F^n$, so that
 $F^0(\alpha)=\alpha$ and $F^{n+1}(\alpha)=F(F^n(\alpha))$.
 
+\subsection{Fixed points and derivatives}\label{sec:normal-function-fixed-points}
+
 \begin{theorem}[Fixed points of normal functions]\label{thm:normal-function-fixed-points}
 \uses{def:normal-function, def:supremum-ordinals, def:enumerating-function}
 \source{\cite[Exercise~2.7]{Jech2003}}
@@ -170,6 +172,8 @@ $\alpha^\omega\beta<\alpha^\omega\beta+\gamma\leq\alpha^\omega\beta+\alpha^\omeg
 $\delta\geq\beta+1$, and $\alpha^\omega(\beta+1)$ is the least such fixed point.
 The last statement is the case $\beta=0$, $\gamma=1$.
 \end{proof}
+
+\subsection{Principal ordinals}\label{sec:principal-ordinals}
 
 \begin{definition}[Principal ordinal]\label{def:principal-ordinal}
 \uses{def:ordinal, def:ordinal-arithmetic}
@@ -408,6 +412,8 @@ Theorem~\ref{thm:multiplicatively-principal}(1), and for $\delta=\omega^\delta$ 
 shown above.
 \end{proof}
 
+\subsection{Cantor normal form}\label{sec:cantor-normal-form}
+
 \begin{theorem}[Cantor normal form]\label{thm:cantor-normal-form}
 \uses{def:ordinal-arithmetic, thm:ordinal-division}
 \source{\cite[Theorem~2.26]{Jech2003}; \cite[Exercise~3.3.13]{Pohlers2009}}
@@ -509,6 +515,8 @@ $\omega^\alpha=\alpha$, then $\omega^\alpha$ is the normal form of $\alpha$ to t
 $\omega$. The least such ordinal is $\varepsilon_0$, see also
 Proposition~\ref{prop:epsilon-numbers}.
 \end{example}
+
+\subsection{Veblen functions}\label{sec:veblen-functions}
 
 \begin{definition}[Veblen functions]\label{def:veblen-functions}
 \uses{def:normal-function, def:enumerating-function, def:ordinal-arithmetic,
@@ -645,6 +653,8 @@ $\varphi_\xi$, and it is a value of $\varphi_\alpha$. If $\xi>\alpha$, then a va
 $\delta$ of $\varphi_\xi$ would satisfy $\varphi_\alpha(\delta)=\delta$, which is not the
 case.
 \end{proof}
+
+\subsection{Epsilon numbers and strongly critical ordinals}\label{sec:epsilon-numbers}
 
 \begin{definition}[Epsilon numbers, strongly critical ordinals]\label{def:epsilon-gamma-numbers}
 \uses{def:veblen-functions, prop:veblen-functions, def:derivative-normal-function}
@@ -823,6 +833,8 @@ $\varphi^F_\eta(\gamma)=\varphi^F_\eta(\varphi^F_\beta(\gamma))=
 \varphi^F_\beta(\gamma)=\gamma$ for $\eta<\beta$ as well. For example, the functions that
 start with $\alpha\mapsto\varepsilon_\alpha$ are the functions $\varphi_{1+\alpha}$.
 \end{remark}
+
+\subsection{The order topology and transfinite iteration}\label{sec:ordinals-order-topology}
 
 \begin{definition}[Order topology of an ordinal]\label{def:order-topology-ordinals}
 \uses{def:order-topology, def:ordinal}

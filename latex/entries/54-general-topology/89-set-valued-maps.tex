@@ -13,6 +13,8 @@ along surjective continuous linear maps of Banach spaces (Corollary~\ref{cor:con
 A subset $C$ of a real or complex vector space is convex if $tx+(1-t)y\in C$ for all $x,y\in C$ and $t\in[0,1]$. Topological vector spaces and Fréchet spaces are on
 Page~\ref{sec:locally-convex-spaces}, and paracompact spaces and partitions of unity on Pages~\ref{sec:paracompact-spaces} and~\ref{sec:partitions-of-unity}.
 
+\subsection{Upper and lower hemicontinuity}\label{sec:hemicontinuity}
+
 \begin{definition}[Set-valued map, graph, selection]\label{def:set-valued-map}
 \uses{def:topological-space, def:product-topology}
 \origin{\cite[Definition~17.1, pp.~556--557, and Definition~17.62]{AliprantisBorder2006}}
@@ -145,6 +147,8 @@ there is $n_k$ with $F(x_n)\cap U_k\neq\emptyset$ for all $n\ge n_k$, and we can
 $n<n_0$. The sequence $(y_n)$ converges to $y$.
 \end{proof}
 
+\subsection{Closed graphs, open graphs, and uniform limits}\label{sec:set-valued-graphs}
+
 \begin{theorem}[Set-valued maps with closed graph]\label{thm:set-valued-closed-graph}
 \uses{def:set-valued-map, def:hemicontinuous, def:compact-space, def:hausdorff-space}
 \origin{\cite[Theorem~17.11]{AliprantisBorder2006}; see also \cite[Lemma, p.~285]{Browder1968}}
@@ -218,6 +222,8 @@ $w\in W(y)\subseteq U$, and $F(x')$ meets $U$.
 $V(V(F(x)))$ is a neighbourhood of every point of $V(F(x))$. So the set of the $x'\in X$ with $F_i(x')\subseteq V(V(F(x)))$ is a neighbourhood of $x$. For these $x'$ we have
 $F(x')\subseteq V(F_i(x'))\subseteq V(V(V(F(x))))\subseteq W(F(x))\subseteq U$.
 \end{proof}
+
+\subsection{Continuous selections}\label{sec:continuous-selections}
 
 \begin{theorem}[Selections of maps with open lower sections]\label{thm:selection-open-lower-sections}
 \uses{def:set-valued-map, def:paracompact-space, def:normal-space, def:hausdorff-space, def:topological-vector-space, def:continuous-map}

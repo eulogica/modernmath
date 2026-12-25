@@ -4047,6 +4047,747 @@ thm:polynomial-approximation-sobolev:
       Taylor polynomials: an inequality like that of item (1), and item (3).
     checked: 2026-12-25
 
+def:fractional-sobolev-space:
+  - decl: [TauCeti.slobodeckijEnergy, TauCeti.FractionalSobolev, TauCeti.FractionalSobolev.toLp, TauCeti.FractionalSobolev.mem_range_toLp_iff, TauCeti.FractionalSobolev.norm_eq]
+    source: tauceti
+    match: definition
+    note: >-
+      For functions with values in a normed space and any measure on a real
+      normed space, such as Lebesgue measure on Ω. The space is the set of the
+      pairs of a function u in Lᵖ and its difference field u(x) − u(y), and
+      the next declarations identify it with the functions of finite energy.
+      The norm is ‖u‖ₚ + [u]ₛ,ₚ, which is equivalent to that of the page.
+    checked: 2026-12-25
+
+prop:fractional-sobolev-comparison:
+  - decl: [TauCeti.slobodeckijEnergy_eq_lintegral_eLpNorm_rpow]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1), for a measure that is invariant under translations.
+    checked: 2026-12-25
+
+def:fourier-transform:
+  - decl: [Real.instFourierTransform, Real.fourier_eq, Real.Lp.fourierTransformCLM]
+    match: definition
+    note: >-
+      The Fourier transform of f is ∫ exp(−2πi⟨v, w⟩) f(v) dv there, without a
+      factor before the integral. So its value at w is (2π)ⁿᐟ² times the value
+      of the Fourier transform of the page at 2πw.
+    checked: 2026-12-25
+
+prop:young-convolution:
+  - decl: [MeasureTheory.eLpNorm_convolution_le_of_inv_add_inv_eq, MeasureTheory.MemLp.memLp_convolution, MeasureTheory.MemLp.ae_convolutionExistsAt]
+    source: tauceti
+    match: general
+    note: >-
+      For vector-valued functions on a commutative group with an invariant
+      measure and for any continuous bilinear map in the place of the product.
+      The exponents p and r are exchanged there.
+    checked: 2026-12-25
+
+prop:fourier-rules:
+  - decl: [VectorFourier.fourierIntegral_continuous, Real.norm_fourier_le_integral_norm, tendsto_integral_exp_inner_smul_cocompact, VectorFourier.fourierIntegral_comp_add_right, Real.fourier_mul_convolution_eq, VectorFourier.integral_fourierIntegral_smul_eq_flip]
+    match: partial
+    note: >-
+      The first three are item (1), the next one is the first rule of item
+      (2), and the last two are items (3) and (4). With the kernel of Mathlib
+      no powers of 2π occur in them. The other two rules of item (2) are not
+      among these statements.
+    checked: 2026-12-25
+
+def:schwartz-space:
+  - decl: [SchwartzMap, schwartzSeminormFamily, schwartz_withSeminorms, Function.HasTemperateGrowth]
+    match: definition
+    note: >-
+      For functions between normed spaces. The seminorms are the suprema of
+      ‖x‖ᵏ ‖Dⁿf(x)‖ for all k and n, which define the same topology as those
+      of the page. The last declaration is the notion of temperate growth,
+      with a bound C(1 + ‖x‖)ᵏ.
+    checked: 2026-12-25
+
+prop:schwartz-space:
+  - decl: [SchwartzMap.dense_hasCompactSupport, SchwartzMap.smulLeftCLM, SchwartzMap.smulLeftCLM_apply, SchwartzMap.fderivCLM, SchwartzMap.toLpCLM, SchwartzMap.denseRange_toLpCLM]
+    match: partial
+    note: >-
+      The first one is the density in item (1), the next three are item (2)
+      for derivatives of first order, and the last two are item (3). The
+      completeness is not stated there.
+    checked: 2026-12-25
+
+prop:fourier-schwartz:
+  - decl: [SchwartzMap.fourierTransformCLM, SchwartzMap.fourier_lineDerivOp_eq, SchwartzMap.lineDerivOp_fourier_eq, Real.fourier_iteratedFDeriv, Real.iteratedFDeriv_fourier]
+    match: same
+    note: >-
+      The second and the third one are the formulas for one derivative in any
+      direction. The last two are the formulas for derivatives of all orders,
+      for functions with integrable derivatives or with integrable products
+      with powers of ‖x‖. The factor is 2πi in the place of i, because of the
+      other kernel.
+    checked: 2026-12-25
+
+lem:fourier-gaussian:
+  - decl: [fourier_gaussian_innerProductSpace]
+    match: general
+    note: >-
+      For the function exp(−b‖v‖²) with a complex number b of positive real
+      part. The other kernel gives the factor (π/b)ⁿᐟ² and the exponent
+      −π²‖w‖²/b.
+    checked: 2026-12-25
+
+thm:fourier-inversion:
+  - decl: [SchwartzMap.instFourierPair, SchwartzMap.instFourierInvPair, FourierTransform.fourierCLE, MeasureTheory.Integrable.fourierInv_fourier_eq, Continuous.fourierInv_fourier_eq]
+    match: partial
+    note: >-
+      The first three are item (1): the two transforms are inverse to each
+      other, and they form a continuous linear equivalence. The next one is
+      the formula of item (2) at the points where f is continuous.
+    checked: 2026-12-25
+  - decl: [MeasureTheory.Lp.ae_eq_fourierInv_of_fourier_eq, MeasureTheory.Integrable.ae_eq_zero_of_fourier_eq_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      The formula of item (2) almost everywhere, and the last claim: an
+      integrable function whose Fourier transform is 0 vanishes almost
+      everywhere.
+    checked: 2026-12-25
+
+thm:fourier-plancherel:
+  - decl: [MeasureTheory.Lp.fourierTransformₗᵢ, MeasureTheory.Lp.norm_fourier_eq, MeasureTheory.Lp.inner_fourier_eq]
+    match: partial
+    note: >-
+      The surjective isometry and the formula for the inner products. The
+      operator is defined there as the extension from the Schwartz space.
+    checked: 2026-12-25
+  - decl: [MeasureTheory.Integrable.coeFn_fourier_toLp, MeasureTheory.Lp.coeFn_fourierInv]
+    source: tauceti
+    match: partial
+    note: >-
+      The operator agrees with the integral formula on the functions that are
+      both integrable and square integrable, and its inverse is given by the
+      reflection.
+    checked: 2026-12-25
+
+def:tempered-distribution:
+  - decl: [TemperedDistribution]
+    match: definition
+    note: >-
+      The continuous linear maps from the Schwartz space to a complex
+      topological vector space, with the topology of pointwise convergence.
+    checked: 2026-12-25
+
+prop:functions-tempered-distributions:
+  - decl: [MeasureTheory.Lp.toTemperedDistribution, MeasureTheory.Lp.toTemperedDistribution_apply, MeasureTheory.Lp.toTemperedDistributionCLM, MeasureTheory.Lp.ker_toTemperedDistributionCLM_eq_bot, Function.HasTemperateGrowth.toTemperedDistribution]
+    match: partial
+    note: >-
+      The functions in Lᵖ with 1 ≤ p ≤ ∞, the injectivity, and the continuity.
+      The last one is for functions of temperate growth, which are infinitely
+      differentiable.
+    checked: 2026-12-25
+
+def:tempered-operations:
+  - decl: [TemperedDistribution.lineDerivOp_apply_apply, TemperedDistribution.smulLeftCLM, TemperedDistribution.smulLeftCLM_apply_apply, TemperedDistribution.fourier_apply, TemperedDistribution.fourierInv_apply]
+    match: definition
+    note: >-
+      The derivative is taken in one direction, and the derivatives of higher
+      order are iterated. The product with a function that does not have
+      temperate growth is 0 there.
+    checked: 2026-12-25
+
+thm:fourier-tempered:
+  - decl: [TemperedDistribution.instFourierPair, TemperedDistribution.instFourierPairInv, TemperedDistribution.instContinuousFourier, TemperedDistribution.instContinuousFourierInv, MeasureTheory.Lp.fourier_toTemperedDistribution_eq, TemperedDistribution.fourier_lineDerivOp_eq, TemperedDistribution.lineDerivOp_fourier_eq]
+    match: partial
+    note: >-
+      The first five are item (1), without the claim for integrable functions,
+      and the last two are item (2) for one derivative in any direction, with
+      the factor 2πi in the place of i. Item (3) is not stated there.
+    checked: 2026-12-25
+  - decl: [MeasureTheory.Lp.fourier_toTemperedDistribution_apply, TauCeti.hasWeakLineDerivOn_iff_lineDerivOp_toTemperedDistribution_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is the claim of item (1) for integrable functions. The
+      second one is item (3) for one derivative of functions in Lᵖ and L^q.
+    checked: 2026-12-25
+
+ex:fourier-delta:
+  - decl: [TemperedDistribution.delta, TemperedDistribution.delta_apply, TemperedDistribution.fourier_delta_zero]
+    match: partial
+    note: >-
+      The Fourier transform of the Dirac distribution is the constant function
+      1, because of the other kernel. The other claims are not stated there.
+    checked: 2026-12-25
+
+def:fourier-multiplier:
+  - decl: [TemperedDistribution.fourierMultiplierCLM, TemperedDistribution.fourierMultiplierCLM_apply]
+    match: definition
+    note: >-
+      The symbol m of Mathlib corresponds to the symbol ξ ↦ m(ξ/2π) of the
+      page, because of the other kernel of the Fourier transform.
+    checked: 2026-12-25
+
+prop:fourier-multipliers:
+  - decl: [TemperedDistribution.fourierMultiplierCLM_apply_apply, TemperedDistribution.fourierMultiplierCLM_toTemperedDistributionCLM_eq, TemperedDistribution.fourierMultiplierCLM_fourierMultiplierCLM_apply, TemperedDistribution.fourierMultiplierCLM_const, TemperedDistribution.lineDeriv_eq_fourierMultiplierCLM]
+    match: partial
+    note: >-
+      The first two are item (1), and the last three are item (2) for a
+      derivative of first order.
+    checked: 2026-12-25
+  - decl: [MeasureTheory.Lp.norm_fourierMultiplierCLM_toLp_le, TemperedDistribution.exists_fourierMultiplierCLM_toTemperedDistribution_eq_of_eLpNorm_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is item (3), also for bounded measurable symbols. The
+      second one gives item (4), with the convolution inequality for the bound
+      that it assumes.
+    checked: 2026-12-25
+
+def:bessel-potential-space:
+  - decl: [TemperedDistribution.besselPotential, TemperedDistribution.MemSobolev, BesselPotentialSpace]
+    match: definition
+    note: >-
+      The symbol is (1 + ‖ξ‖²)ˢᐟ² too, but for the Fourier transform with the
+      kernel exp(−2πi⟨v, w⟩). So the operator is (1 − (2π)⁻²Δ)ˢᐟ², and the
+      spaces are the same with equivalent norms. The norm is that of the
+      function in Lᵖ, as on the page.
+    checked: 2026-12-25
+
+prop:bessel-potential-structure:
+  - decl: [TemperedDistribution.besselPotential_besselPotential_apply, TemperedDistribution.memSobolev_zero_iff, TemperedDistribution.memSobolev_besselPotential_iff, BesselPotentialSpace.toLpₗᵢ, SchwartzMap.memSobolev]
+    match: partial
+    note: >-
+      The first four are item (1), and the last one is the first claim of item
+      (3). The completeness in item (2) is an instance without a name in the
+      same file.
+    checked: 2026-12-25
+  - decl: [SchwartzMap.denseRange_toBesselPotentialSpaceCLM, BesselPotentialSpace.continuous_toDistr]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is the density of the Schwartz space for p < ∞, and the
+      second one is the last claim of item (2).
+    checked: 2026-12-25
+
+thm:bessel-kernel:
+  - decl: [TauCeti.besselKernel, TauCeti.besselKernel_nonneg, TauCeti.integrable_besselKernel, TauCeti.integral_besselKernel, TauCeti.fourier_besselKernel, TemperedDistribution.exists_besselPotential_neg_eq_and_norm_le_norm, TauCeti.besselKernel_le_mul_norm_rpow, TauCeti.memLp_besselKernel]
+    source: tauceti
+    match: partial
+    note: >-
+      The first five are the definition and item (1), the next one is item
+      (2), and the last two are item (4) for a < n and finite q, with the
+      bound that is used in the proof. The kernel at x is (2π)ⁿ times that of
+      the page at 2πx, because of the other kernel of the Fourier transform.
+      The second declaration states only that the kernel is not negative, and
+      for a ≤ n its value at 0 is 0, as that of a divergent integral. Items
+      (3) and (5) are not stated there.
+    checked: 2026-12-25
+
+cor:bessel-potential-inclusions:
+  - decl: [BesselPotentialSpace.inclusion, BesselPotentialSpace.norm_inclusion_apply_le, BesselPotentialSpace.coeFn_toLp_inclusion_ae_eq_convolution, BesselPotentialSpace.inclusionLp, BesselPotentialSpace.norm_inclusionLp_apply_le]
+    source: tauceti
+    match: same
+    note: >-
+      The third one is the formula with the kernel, and the last two are the
+      special case r = 0. The norms are those of the Fourier transform with
+      the other kernel, and a dilation carries the inequality over to the
+      norms of the page.
+    checked: 2026-12-25
+
+thm:bessel-potential-embedding:
+  - decl: [TemperedDistribution.MemSobolev.of_add_of_inv_eq, BesselPotentialSpace.sobolevEmbedding, SchwartzMap.exists_norm_toBesselPotentialSpaceCLM_le_of_lt, TemperedDistribution.MemSobolev.exists_zeroAtInftyContinuousMap_ae_eq, TemperedDistribution.MemSobolev.exists_contDiff_ae_eq, TemperedDistribution.exists_norm_iteratedFDeriv_le_mul_norm_toBesselPotentialSpace, TemperedDistribution.MemSobolev.tendsto_iteratedFDeriv_cocompact_of_ae_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are item (2), also with an order of differentiability left
+      over. The third one is item (1) for 1 < p < q < ∞, as an inequality for
+      rapidly decreasing functions. The last four are item (3) for p = 2.
+    checked: 2026-12-25
+  - decl: [BesselPotentialSpace.toCkHolderSpace]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (3) for all p, without the limit at infinity. The derivatives of
+      order k are even Hölder continuous.
+    checked: 2026-12-25
+
+thm:bessel-potential-fourier:
+  - decl: [TemperedDistribution.memSobolev_iff_exists_smulLeftCLM_fourier, BesselPotentialSpace.norm_fourier_toLp_eq]
+    match: partial
+    note: >-
+      Item (1). The completeness and the inner product are instances without
+      names in the same file.
+    checked: 2026-12-25
+  - decl: [MeasureTheory.Lp.memSobolev_natCast_iff_exists_wkp_value_eq, TauCeti.Wkp.norm_toBesselPotentialSpace_le_sqrt_pow_mul_norm, TauCeti.Wkp.norm_le_two_mul_pi_pow_mul_norm_toBesselPotentialSpace, TauCeti.Wkp.norm_toBesselPotentialSpace_zero, TauCeti.Wkp.norm_toBesselPotentialSpace_sq]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2) for real-valued functions, with explicit constants for the
+      equivalence of the norms. The last two are the formulas for the norm of
+      orders 0 and 1. Because of the other kernel the square of the norm of
+      the gradient has the factor (2π)⁻² there. Item (3) is not stated there.
+    checked: 2026-12-25
+
+thm:bessel-potential-integer-order:
+  - decl: [MeasureTheory.Lp.memSobolev_natCast_iff_exists_wkp_value_eq, TauCeti.Wkp.toBesselPotentialSpace, TauCeti.Wkp.exists_norm_le_mul_norm_toBesselPotentialSpace, TauCeti.Wkp.exists_memSobolev_value_smul, TemperedDistribution.MemSobolev.exists_wkp_value_ae_eq_comp, BesselPotentialSpace.norm_conjPostcomp_apply]
+    source: tauceti
+    match: same
+    note: >-
+      The first three are the theorem for real-valued functions: the equality
+      of the spaces, the continuous inclusion, and the bound for its inverse.
+      The next two are the two directions for the real and imaginary parts v
+      and w of a function with complex values. By the last one the conjugation
+      preserves the norm of the Bessel potential space, so the norms of v and
+      w there are at most that of u.
+    checked: 2026-12-25
+
+rem:bessel-potential-exponents:
+  - decl: [TauCeti.exists_memSobolev_one_one_and_not_exists_wkp_value_eq, TauCeti.exists_memSobolev_one_top_and_not_exists_wkp_value_eq]
+    source: tauceti
+    match: same
+    checked: 2026-12-25
+
+prop:bessel-potential-operations:
+  - decl: [TemperedDistribution.MemSobolev.lineDerivOp]
+    match: partial
+    note: >-
+      The first claim of item (1) for a derivative of first order.
+    checked: 2026-12-25
+  - decl: [BesselPotentialSpace.norm_lineDerivCLM_apply_le, BesselPotentialSpace.smulLeftCLM, BesselPotentialSpace.toDistr_smulLeftCLM, BesselPotentialSpace.norm_smulLeftCLM_apply_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is the bound in item (1) for a derivative of first order,
+      with the factor 2π. The last three are item (2).
+    checked: 2026-12-25
+
+thm:bessel-potential-algebra:
+  - decl: [TemperedDistribution.MemSobolev.mul, TemperedDistribution.exists_norm_toBesselPotentialSpace_mul_le]
+    source: tauceti
+    match: same
+    note: >-
+      The norms are those of the Fourier transform with the other kernel. This
+      changes only the constant.
+    checked: 2026-12-25
+
+thm:bessel-potential-rellich:
+  - decl: [BesselPotentialSpace.isCompactOperator_inclusion_comp_smulLeftCLM, BesselPotentialSpace.isCompact_closure_image_inclusion_of_smulLeftCLM_eq, BesselPotentialSpace.not_isCompactOperator_inclusion]
+    source: tauceti
+    match: general
+    note: >-
+      For functions with values in a complex inner product space of finite
+      dimension. The other two declarations are the remarks after the theorem.
+    checked: 2026-12-25
+
+thm:bessel-potential-duality:
+  - decl: [BesselPotentialSpace.dualEquiv, BesselPotentialSpace.dualEquiv_apply_eq_integral, BesselPotentialSpace.toDistr_apply_eq_besselPotentialPairing_left, BesselPotentialSpace.norm_toDistr_apply_le, TemperedDistribution.memSobolev_neg_of_norm_le, SchwartzMap.denseRange_toBesselPotentialSpaceCLM]
+    source: tauceti
+    match: general
+    note: >-
+      The first two are the isometry and its formula, for functions with
+      values in a complex Hilbert space. The next three are the formula on the
+      Schwartz space and the criterion, the latter for distributions with
+      complex values. The claim on the smallest constant follows from the
+      isometry and the density of the Schwartz space, which is the last one.
+    checked: 2026-12-25
+
+def:difference-quotient:
+  - decl: [TauCeti.W1p.differenceQuotient]
+    source: tauceti
+    match: definition
+    note: >-
+      For functions in W¹ᵖ(Ω), any direction w, and an open set V such that V
+      and V + tw are contained in Ω, as an element of W¹ᵖ(V). The theorems on
+      functions without weak derivatives write the quotient out.
+    checked: 2026-12-25
+
+prop:difference-quotient-rules:
+  - decl: [TauCeti.integral_smul_inv_smul_sub_eq, TauCeti.HasWeakFDerivOn.differenceQuotient]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is item (2) on the whole space, for a locally integrable
+      function and a continuous function φ with compact support. The second
+      one is item (3), for functions that have all weak derivatives of first
+      order.
+    checked: 2026-12-25
+
+lem:weak-derivative-increments:
+  - decl: [TauCeti.HasWeakLineDerivOn.ae_restrict_comp_add_sub_eq_intervalIntegral]
+    source: tauceti
+    match: partial
+    note: >-
+      The formula, for functions with values in a Banach space and on an open
+      set V such that the segments from x to x + h with x in V lie in Ω. That
+      the function t ↦ g(x + th) is integrable for almost every x is not part
+      of the statement.
+    checked: 2026-12-25
+
+thm:difference-quotient-bound:
+  - decl: [TauCeti.HasWeakLineDerivOn.eLpNorm_restrict_comp_add_sub_le, TauCeti.HasWeakLineDerivOn.eLpNorm_inv_smul_comp_add_smul_sub_le, TauCeti.W1p.tendsto_eLpNorm_inv_mul_value_comp_add_smul_sub_sub_inner_gradient]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is item (1), as an estimate of the increment for the weak
+      derivative in the direction h, and the second one is item (1) on the
+      whole space. The last one is item (2) for functions in W¹ᵖ(Ω) on a
+      convex open set that is mapped into itself by all translations in the
+      direction.
+    checked: 2026-12-25
+
+thm:difference-quotient-criterion:
+  - decl: [TauCeti.exists_norm_le_hasWeakLineDerivOn_of_frequently_eLpNorm_inv_mul_sub_le, TauCeti.HasRNP.exists_hasWeakLineDerivOn_of_frequently_eLpNorm_inv_smul_sub_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is the theorem for p = 2, with compact subsets K of Ω in
+      the place of ω and a bound that need only hold for arbitrarily small
+      steps, which may depend on K. The second one is for 1 < p ≤ ∞ on the
+      whole space, for functions with values in a Banach space with the
+      Radon–Nikodým property.
+    checked: 2026-12-25
+
+cor:sobolev-translation-criterion:
+  - decl: [TauCeti.HasWeakLineDerivOn.eLpNorm_restrict_comp_add_sub_le]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1), with the norm of the weak derivative in the direction h, which
+      is at most |h| times the norm of the gradient. Item (2) is linked at
+      Theorem~\ref{thm:difference-quotient-criterion}.
+    checked: 2026-12-25
+
+ex:difference-quotients-l1:
+  - decl: [TauCeti.exists_memLp_one_eLpNorm_inv_smul_comp_add_sub_le_not_hasWeakLineDerivOn, TauCeti.not_hasWeakLineDerivOn_indicator_Ioo]
+    source: tauceti
+    match: same
+    note: >-
+      For the open interval (0, 1), and with a unit vector of any real normed
+      space as the value.
+    checked: 2026-12-25
+
+prop:bounded-derivative-multiplication:
+  - decl: [TauCeti.HasWeakLineDerivOn.exists_norm_le_lipschitzOnWith_smul, TauCeti.Wkp.hasWeakLineDerivOn_value_mul_top, TauCeti.Wkp.exists_value_ae_eq_mul_top, TauCeti.Wkp.seminorm_le_pow_mul_sum_choose_mul_of_value_ae_eq_mul]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is item (1) for a bounded Lipschitz function a, with an
+      estimate, and the second one is the formula of item (1) for functions a
+      and u with weak derivatives in the Lebesgue spaces with exponents ∞ and
+      p. The last two are item (2), first the product and then the estimate.
+      Item (3) is not stated there.
+    checked: 2026-12-25
+
+def:strongly-measurable:
+  - decl: [MeasureTheory.AEStronglyMeasurable, MeasureTheory.AEFinStronglyMeasurable, MeasureTheory.StronglyMeasurable, MeasureTheory.SimpleFunc]
+    match: definition
+    note: >-
+      The first one is the notion of the page if the measure is σ-finite: the
+      function is equal almost everywhere to a pointwise limit of functions
+      that are measurable and have finitely many values. The second one asks
+      moreover that these functions vanish outside sets of finite measure, as
+      the simple functions of the page do.
+    checked: 2026-12-25
+
+thm:pettis-measurability:
+  - decl: [TauCeti.aestronglyMeasurable_iff_scalar_tests, TauCeti.aefinStronglyMeasurable_iff_scalar_tests, TauCeti.aestronglyMeasurable_iff_separating_tests, TauCeti.aefinStronglyMeasurable_iff_separating_tests, MeasureTheory.AEFinStronglyMeasurable.exists_simpleFunc_norm_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are the equivalence of (a) and (b), for any measure and
+      also for complex Banach spaces. The next two are the equivalence of (a)
+      and (c) for functionals that separate the points of a separable
+      subspace. The last one gives simple functions with ‖gₖ‖ ≤ ‖f‖. The
+      inequality for ‖gₖ − f‖ is not stated there.
+    checked: 2026-12-25
+  - decl: [MeasureTheory.SimpleFunc.tendsto_approxOn, MeasureTheory.SimpleFunc.norm_approxOn_zero_le, MeasureTheory.SimpleFunc.edist_approxOn_le]
+    match: partial
+    note: >-
+      Simple functions that converge to f, with ‖gₖ‖ ≤ 2‖f‖ and ‖gₖ − f‖ ≤
+      ‖f‖, for a measurable function f with values in the closure of a
+      separable set that contains 0.
+    checked: 2026-12-25
+
+prop:strongly-measurable-operations:
+  - decl: [aestronglyMeasurable_of_tendsto_ae, Continuous.comp_aestronglyMeasurable₂, Continuous.aestronglyMeasurable]
+    match: partial
+    note: >-
+      Items (1), (2), and (3), in this order, with values in metrisable
+      topological spaces.
+    checked: 2026-12-25
+  - decl: [TauCeti.ae_eq_of_separating_tests]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (4), for functions that have their values in a separable subspace
+      almost everywhere.
+    checked: 2026-12-25
+
+def:bochner-integral:
+  - decl: [MeasureTheory.integral, MeasureTheory.Integrable, MeasureTheory.SimpleFunc.integral]
+    match: definition
+    note: >-
+      A function is integrable there if it is almost everywhere strongly
+      measurable and its norm has a finite integral. The integral is the
+      continuous extension of the integral of simple functions to the space
+      L¹, and it is 0 for functions that are not integrable.
+    checked: 2026-12-25
+
+thm:bochner-integrability:
+  - decl: [MeasureTheory.integral_add, MeasureTheory.integral_smul, MeasureTheory.integrable_norm_iff, MeasureTheory.norm_integral_le_integral_norm]
+    match: partial
+    note: >-
+      The first two are the linearity, and the last two are item (2). There
+      the integrability of the norm is part of the definition, so the
+      existence of the approximating functions of the page is not part of
+      these statements.
+    checked: 2026-12-25
+
+prop:bochner-integral-properties:
+  - decl: [ContinuousLinearMap.integrable_comp, ContinuousLinearMap.integral_comp_comm, MeasureTheory.hasFiniteIntegral_of_dominated_convergence, MeasureTheory.tendsto_lintegral_norm_of_dominated_convergence, MeasureTheory.tendsto_integral_of_dominated_convergence, Convex.set_average_mem, MeasureTheory.hasSum_integral_iUnion, MeasureTheory.ae_eq_zero_of_forall_setIntegral_eq_of_sigmaFinite]
+    match: partial
+    note: >-
+      The first two are item (1), the next three item (2), and the last three
+      items (3), (4), and (5). The uniqueness in item (1) and the absolute
+      convergence of the series in item (4) are not part of these statements.
+    checked: 2026-12-25
+
+thm:bochner-closed-operators:
+  - decl: [LinearPMap.integral_mem_domain, LinearPMap.apply_integral, LinearPMap.integral_mem_graph]
+    source: tauceti
+    match: general
+    note: >-
+      For real and complex Banach spaces and any measure.
+    checked: 2026-12-25
+
+def:bochner-lp:
+  - decl: [MeasureTheory.Lp, MeasureTheory.MemLp, MeasureTheory.eLpNorm, MeasureTheory.LocallyIntegrableOn]
+    match: definition
+    note: >-
+      Also for exponents p < 1. The last one is the local integrability on a
+      set.
+    checked: 2026-12-25
+
+thm:bochner-lp:
+  - decl: [MeasureTheory.Lp.instCompleteSpace, MeasureTheory.tendstoInMeasure_of_tendsto_Lp, MeasureTheory.TendstoInMeasure.exists_seq_tendsto_ae, MeasureTheory.Lp.simpleFunc.denseRange, MeasureTheory.Lp.dense_hasCompactSupport_contDiff, ContinuousLinearMap.memLp_of_bilin, MeasureTheory.eLpNorm_le_eNorm_mul_eLpNorm_mul_eLpNorm, MeasureTheory.L2.innerProductSpace]
+    match: partial
+    note: >-
+      The first three are item (1). The next two are the density of the simple
+      functions and, on a whole space of finite dimension, of the smooth
+      functions with compact support and values in X. The statement of item
+      (2) for a general set 𝒟 is not there. The sixth and the seventh one are
+      item (3), for any continuous bilinear map. The last one is item (4).
+    checked: 2026-12-25
+  - decl: [MeasureTheory.Lp.curryEquiv, MeasureTheory.Lp.ae_ae_curryₗᵢ_apply]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (5), for functions with values in a Banach space.
+    checked: 2026-12-25
+
+prop:bochner-mollification:
+  - decl: [HasCompactSupport.contDiff_convolution_left, HasCompactSupport.hasFDerivAt_convolution_left, MeasureTheory.Lp.compMeasurePreserving_continuous, IsOpen.ae_eq_zero_of_integral_contDiff_smul_eq_zero]
+    match: partial
+    note: >-
+      The first two are the differentiability in item (1). The third one is
+      the continuity of f ∘ g in f and in the measure-preserving map g, which
+      contains the continuity of translations in item (2). The last one is
+      item (3), on an open set of a space of finite dimension.
+    checked: 2026-12-25
+  - decl: [TauCeti.eLpNorm_normed_convolution_le, TauCeti.tendsto_eLpNorm_normed_convolution_sub]
+    source: tauceti
+    match: partial
+    note: >-
+      The inequality for the norms in item (1) for p < ∞, and the convergence
+      of the mollified functions in item (2), for normalised bump functions in
+      the place of the functions ϱ_ε.
+    checked: 2026-12-25
+
+thm:bochner-lebesgue-points:
+  - decl: [VitaliFamily.ae_tendsto_average_norm_sub, VitaliFamily.ae_tendsto_average, Besicovitch.vitaliFamily, IsUnifLocDoublingMeasure.ae_tendsto_average_norm_sub, IsUnifLocDoublingMeasure.ae_tendsto_average]
+    match: partial
+    note: >-
+      The first two are the two limits for any Vitali family, and the closed
+      balls about a point form such a family by the third one. The last two
+      are for closed balls in a space with a doubling measure, whose centres
+      need not be the point x. In all of them f is locally integrable on the
+      whole space. For an open set Ω one can apply them to the functions that
+      are f on a compact subset of Ω and 0 outside.
+    checked: 2026-12-25
+
+def:weak-time-derivative:
+  - decl: [TauCeti.HasWeakLineDerivOn, TauCeti.WeakDerivStep]
+    source: tauceti
+    match: definition
+    note: >-
+      The first one is the weak derivative of a function on an open set of a
+      normed space in a direction, here ℝ and 1. The second one is the space
+      of the functions in Lᵖ with a weak derivative in Lᵖ, as a closed
+      subspace of a product. It is W¹ᵖ(a,b;X) if the bounded operator in its
+      definition is the identity, and its norm is √(‖u‖² + ‖u′‖²), which is
+      equivalent to the norm of the page.
+    checked: 2026-12-25
+
+thm:weak-time-derivative-primitive:
+  - decl: [TauCeti.hasWeakLineDerivOn_Ioo_iff_exists_ae_eq_add_intervalIntegral, TauCeti.HasWeakLineDerivOn.exists_continuousOn_ae_eq, TauCeti.HasWeakLineDerivOn.integral_eq_sub, TauCeti.HasWeakLineDerivOn.ae_hasDerivAt, TauCeti.HasWeakLineDerivOn.clm_comp, TauCeti.hasWeakLineDerivOn_of_forall_clm_comp]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is the equivalence of (a) and (b), with a point of the
+      open interval in the place of a. The next three are the continuous
+      representative, the formula for its increments, and the
+      differentiability almost everywhere. The last two give the equivalence
+      with (c), for any family of bounded operators that separates the points
+      and functions u and g that are locally integrable. The uniqueness of the
+      continuous function is not stated there.
+    checked: 2026-12-25
+
+prop:vector-sobolev-interval:
+  - decl: [TauCeti.HasWeakLineDerivOn.norm_sub_le_rpow_mul_eLpNorm, TauCeti.HasWeakLineDerivOn.norm_le_setAverage_add_integral]
+    source: tauceti
+    match: partial
+    note: >-
+      Items (1) and (2). The completeness of the space in item (3) is an
+      instance without a name in
+      TauCeti/Analysis/Sobolev/GraphStep/Basic.lean. The inclusion in
+      C([a,b];X) in item (3) is not part of these statements.
+    checked: 2026-12-25
+
+prop:smooth-approximation-time:
+  - decl: [TauCeti.HasWeakFDerivOn.exists_seq_contDiff_hasCompactSupport_tendsto_eLpNorm_sub]
+    source: tauceti
+    match: related
+    note: >-
+      The case of the whole space instead of an interval, with X₀ = X₁ and p =
+      q, for functions of several variables.
+    checked: 2026-12-25
+  - decl: [TauCeti.W1p.dense_contDiff_representatives_Ioo]
+    source: tauceti
+    match: partial
+    note: >-
+      The last claim for real-valued functions. The approximating functions
+      are smooth on ℝ, and a compact support is not asked for.
+    checked: 2026-12-25
+
+ex:lipschitz-no-weak-derivative:
+  - decl: [TauCeti.hasRNP_iff_forall_locallyLipschitz_ae_differentiableAt]
+    source: tauceti
+    match: partial
+    note: >-
+      The characterisation of the Radon–Nikodým property in the last sentence,
+      with locally Lipschitz functions on ℝ. The function of the example is
+      not there.
+    checked: 2026-12-25
+
+def:gelfand-triple:
+  - decl: [ContinuousLinearMap.gelfandDual, ContinuousLinearMap.gelfandDual_apply]
+    source: tauceti
+    match: definition
+    note: >-
+      The operator from H to the dual space of V, for any bounded operator
+      from V to H in the place of the inclusion.
+    checked: 2026-12-25
+
+prop:gelfand-triple:
+  - decl: [ContinuousLinearMap.norm_gelfandDual, ContinuousLinearMap.gelfandDual_injective]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1).
+    checked: 2026-12-25
+
+def:energy-space:
+  - decl: [TauCeti.EvolutionSpace, TauCeti.EvolutionSpace.value, TauCeti.EvolutionSpace.timeDeriv, TauCeti.EvolutionSpace.norm_sq_eq_norm_value_sq_add_norm_timeDeriv_sq]
+    source: tauceti
+    match: definition
+    note: >-
+      For any bounded operator from V to H in the place of the inclusion. The
+      last one is the formula for the norm.
+    checked: 2026-12-25
+
+thm:energy-space:
+  - decl: [TauCeti.EvolutionSpace.toContinuousMap, TauCeti.EvolutionSpace.value_ae_eq_toContinuousMap, TauCeti.HasWeakLineDerivOn.norm_sq_le_of_gelfandDual, TauCeti.EvolutionSpace.integral_timeDeriv_value_eq_sub, TauCeti.EvolutionSpace.norm_sq_sub_norm_sq_eq_integral, TauCeti.hasWeakLineDerivOn_of_forall_clm_comp, TauCeti.EvolutionSpace.forall_exists_continuousOn_ae_eq_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The first three are item (4), and the next two are item (5). The sixth
+      one, for the operators of evaluation at the elements of V, gives the
+      sufficiency in item (2). The last one says that all elements are
+      continuous with values in V only if V = H, for a Gelfand triple of
+      Hilbert spaces, which is the remark after the theorem. The completeness
+      in item (1) is an instance without a name in
+      TauCeti/Analysis/Sobolev/EvolutionSpace/Basic.lean. The inner product in
+      item (1) and the density in item (3) are not part of these statements.
+    checked: 2026-12-25
+
+lem:compact-inclusion-inequality:
+  - decl: [IsCompactOperator.exists_norm_le_mul_norm_add_mul_norm, IsCompactOperator.exists_eLpNorm_le_mul_eLpNorm_add_mul_eLpNorm]
+    source: tauceti
+    match: general
+    note: >-
+      Items (1) and (2), for a compact operator and an injective bounded
+      operator in the place of the inclusions, and for any measure in the
+      place of Lebesgue measure on an interval.
+    checked: 2026-12-25
+
+thm:compactness-bochner-lp:
+  - decl: [TauCeti.isCompact_closure_of_comp_add_sub_of_unifTight]
+    source: tauceti
+    match: related
+    note: >-
+      That the conditions are sufficient, in the analogous criterion for
+      functions on a normed space of finite dimension with values in a space
+      of finite dimension. There condition (i) is replaced by a bound for the
+      norms, and a condition at infinity is added.
+    checked: 2026-12-25
+
+thm:aubin-lions:
+  - decl: [IsCompactOperator.exists_subseq_tendsto_eLpNorm_of_hasWeakLineDerivOn]
+    source: tauceti
+    match: partial
+    note: >-
+      For sequences, 1 ≤ p ≤ ∞, and derivatives that are bounded in Lʳ with r
+      > 1. For p < ∞ this is item (1) without the case r = 1, and for p = ∞ it
+      is the convergence in item (2). The continuity of the functions with
+      values in X is not part of it. The first inclusion is replaced by a
+      compact operator and the second one by an injective bounded operator.
+    checked: 2026-12-25
+  - decl: [TauCeti.WeakDerivStep.isCompactOperator_restrictBaseL_compLpL]
+    source: tauceti
+    match: partial
+    note: >-
+      The compactness in Lᵖ for X = X₁ and derivatives that are bounded in Lᵖ,
+      for 1 ≤ p ≤ ∞, as a statement on a compact operator.
+    checked: 2026-12-25
+
+cor:aubin-lions-gelfand:
+  - decl: [IsCompactOperator.exists_subseq_tendsto_eLpNorm_of_hasWeakLineDerivOn_gelfandDual]
+    source: tauceti
+    match: partial
+    note: >-
+      The convergence in L² in item (1), also for other exponents. The
+      convergence for almost every t is not part of it. The operator m there
+      is the identity for the statement of the page.
+    checked: 2026-12-25
+
+thm:aubin-lions-whole-space:
+  - decl: [TauCeti.exists_subseq_forall_isBounded_tendsto_eLpNorm_restrictOfSubsetL_of_hasWeakLineDerivOn]
+    source: tauceti
+    match: partial
+    note: >-
+      For derivatives that are bounded in Lʳ with r > 1, and for 1 ≤ p ≤ ∞.
+      The limit is given there for each bounded set B separately.
+    checked: 2026-12-25
+
+ex:aubin-lions-hypotheses:
+  - decl: [TauCeti.Examples.AubinLions.not_exists_tendsto_eLpNorm_sin_mul_smul_sub, TauCeti.Examples.AubinLions.not_exists_tendsto_eLpNorm_value_translate_sub]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is item (1) for p = 2. The second one is about the
+      translates in item (2), as functions on the whole space without the
+      time.
+    checked: 2026-12-25
+
 # 23 and 24 The functional calculus and positivity
 
 cor:normal-element:

@@ -39,6 +39,8 @@ the pointwise operations. Kernels are vector-valued: the functions take values i
 space $V$ and the kernel in $B(V)$; for $V=\mathbb{F}$ one recovers scalar kernels
 $K\colon X\times X\to\mathbb{F}$.
 
+\subsection{The reproducing property}\label{sec:reproducing-property}
+
 \begin{definition}[Reproducing kernel Hilbert space]\label{def:reproducing-kernel-hilbert-space}
 \uses{def:hilbert-space, def:operator-norm}
 \source{\cite[Definitions~1.1 and~6.1]{PaulsenRaghupathi2016};
@@ -118,6 +120,8 @@ operator of $V$, and $K(x,y)=0$ for $x\neq y$. For $V=\mathbb{F}$ this is the sp
 $\ell^2(X)$ of Example~\ref{ex:sequence-spaces}, with the kernel $K(x,x)=1$ and $K(x,y)=0$
 for $x\neq y$.
 \end{example}
+
+\subsection{Convergence, continuity, and the representer theorem}\label{sec:representer-theorem}
 
 \begin{proposition}[Norms of kernels]\label{prop:rkhs-kernel-norms}
 \uses{def:rkhs-kernel}
@@ -272,6 +276,8 @@ $\Omega(\|f\|)\leq\Omega(\|Pf\|)$. Since $\Omega$ is strictly increasing on $[0,
 it follows that $\|f\|\leq\|Pf\|$. As $\langle Pf,f-Pf\rangle=0$, expanding the inner
 product gives $\|f\|^2=\|Pf\|^2+\|f-Pf\|^2$. Hence $\|f-Pf\|=0$ and $f=Pf\in M$.
 \end{proof}
+
+\subsection{Positive semidefinite kernels and the Moore--Aronszajn theorem}\label{sec:moore-aronszajn}
 
 \begin{definition}[Positive semidefinite kernel]\label{def:positive-semidefinite-kernel}
 \uses{def:hilbert-adjoint}
@@ -490,6 +496,8 @@ functions span a dense subspace by Proposition~\ref{prop:rkhs-kernel-functions-d
 and $\langle k_yw,k_xv\rangle=\langle K(x,y)w,v\rangle$ by
 Proposition~\ref{prop:rkhs-reproducing}(3).
 \end{proof}
+
+\subsection{Subspaces, rank-one kernels, and sums}\label{sec:rkhs-subspaces-sums}
 
 \begin{proposition}[Closed subspaces]\label{prop:rkhs-closed-subspace}
 \uses{def:rkhs-kernel, thm:closed-convex-projection, def:orthonormal-basis}

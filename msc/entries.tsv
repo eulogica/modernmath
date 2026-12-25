@@ -125,6 +125,7 @@ stem	primary	secondary	note
 06-order/08-incidence-algebras	06A07	06A11 05A19 11A25	an algebra of functions on a partially ordered set (06A11); the principle of inclusion and exclusion (05A19); Möbius inversion for the divisors of an integer (11A25)
 06-order/01-partially-ordered-groups	06F15	20F60	
 06-order/02-bi-orderable-groups	06F15	20F60	
+06-order/09-chehata-group	06F15	20F60 20E32	
 06-order/03-archimedean-groups	06F15	06F20	Hölder: Archimedean groups are abelian
 06-order/04-convex-subgroups	06F15	06F20 20F60	Hahn's embedding theorem is for ordered abelian groups
 06-order/05-lattice-ordered-groups	06F15	06F20	
@@ -151,6 +152,7 @@ stem	primary	secondary	note
 16-associative-rings/04-regular-rings	16E50		
 16-associative-rings/05-principal-right-ideals	16E50	06C20	coordinatisation of continuous geometries
 16-associative-rings/06-unit-regular	16E50	16U60 16D70	
+16-associative-rings/23-separative-exchange-rings	16E50	16D70 16U60	
 16-associative-rings/07-division-rings	16K40	16K20 12E15	
 16-associative-rings/08-maximal-subfields	16K20	16K50	
 16-associative-rings/09-central-simple-algebras	16K50	16K20	
@@ -239,6 +241,8 @@ stem	primary	secondary	note
 26-real-functions/02-extended-real-numbers	26A03	40A05 54F05 54E35	limits superior of sequences (40A05); order topologies (54F05); extended pseudometrics (54E35)
 30-complex-variable/01-riemann-surfaces	30F20	03E15 32Q99	conformal equivalence under Borel reducibility, as Hjorth and Kechris
 35-partial-differential-equations/01-dirichlet-problem	35J25	35J20 35D30 35A15	Dirichlet's principle (35J20, 35A15); weak solutions (35D30)
+35-partial-differential-equations/02-interior-regularity	35J15	35B65 35B45 35D30	interior regularity of weak solutions (35B65, 35D30); estimates of the derivatives (35B45)
+35-partial-differential-equations/03-boundary-regularity	35J25	35B65 35B45	regularity up to the boundary for the Dirichlet problem (35B65), with estimates (35B45)
 37-dynamical-systems/01-measure-preserving-classification	37A35	37A20 03E15	conjugacy and orbit equivalence under Borel reducibility
 37-dynamical-systems/02-flows	37B05	54H15	
 37-dynamical-systems/03-minimal-flows	37B05		
@@ -287,6 +291,7 @@ stem	primary	secondary	note
 46-functional-analysis/06-finite-dimension	46B20		
 46-functional-analysis/07-duality	46B10	47A05 46E30	
 46-functional-analysis/08-weak-topologies	46B10	46A20 46B50	
+46-functional-analysis/109-weak-star-derived-sets	46B10	46B20	
 46-functional-analysis/09-reflexivity	46B10	46B50	
 46-functional-analysis/10-separability	46B20	46B04	universal separable spaces (isometric)
 46-functional-analysis/11-schauder-bases	46B15	46B28	
@@ -317,6 +322,13 @@ stem	primary	secondary	note
 46-functional-analysis/111-sobolev-spaces-higher-order	46E35		weak derivatives and Sobolev spaces of higher order
 46-functional-analysis/112-sobolev-embeddings-higher-order	46E35	46B50 26D10 46J10	embeddings of Sobolev spaces of higher order; compact embeddings (46B50); inequalities between derivatives (26D10); algebras of Sobolev functions (46J10)
 46-functional-analysis/113-polynomial-approximation-sobolev	46E35	41A10 65D05	approximation of Sobolev functions by polynomials (41A10); the error of linear interpolation (65D05)
+46-functional-analysis/117-difference-quotients-sobolev	46E35	35B65	difference quotients of Sobolev functions, a tool for the regularity of weak solutions (35B65)
+46-functional-analysis/114-fractional-sobolev-spaces	46E35	46B50	fractional Sobolev spaces; compact embeddings (46B50)
+46-functional-analysis/116-bessel-potential-spaces	46E35	42B35 46F12	Bessel potential spaces; function spaces defined by the Fourier transform (42B35), Fourier multipliers on tempered distributions (46F12)
+46-functional-analysis/118-bochner-integral	46E40	46G10 28B05	Lebesgue spaces of functions with values in a Banach space; the Bochner integral (46G10, 28B05)
+46-functional-analysis/119-weak-time-derivatives	46E40	46E35 35K90	Sobolev spaces of functions on an interval with values in a Banach space (46E35); Gelfand triples, for abstract parabolic equations (35K90)
+46-functional-analysis/120-aubin-lions-lemma	46E40	46B50 46E35 35K90	compact sets of functions with values in a Banach space (46B50); sequences of Sobolev functions that depend on the time (46E35, 35K90)
+46-functional-analysis/115-fourier-tempered-distributions	46F12	42B10 46F05	the Fourier transform of tempered distributions; the Fourier transform of integrable and of square integrable functions (42B10); the Schwartz space and its dual (46F05)
 46-functional-analysis/64-bilipschitz-derivatives	46G05	03E15 46T20	
 46-functional-analysis/21-banach-algebras	46H05	46J05 47A10	
 46-functional-analysis/90-spectra-in-algebras	46H05	16U60 15A18	
@@ -371,6 +383,7 @@ stem	primary	secondary	note
 46-functional-analysis/51-derivation-automorphism-length	46L57	46L40 03E15 22A05	
 46-functional-analysis/52-lengths-primitive-ideal-space	46L40	46L57 03E15 54H05	
 46-functional-analysis/53-cartan-pairs	46L05	22A22 46L55	
+46-functional-analysis/110-normaliser-correction-cartan-pairs	46L05	46L40 46L57 22A22	
 46-functional-analysis/73-relative-lengths-cartan-pairs	46L40	46L57 22A22 03E15	
 46-functional-analysis/54-dynamical-length-cartan-pairs	46L40	46L57 22A22 03E15 54H05	
 46-functional-analysis/55-fell-algebras	46L05	46L35 46L45	

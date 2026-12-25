@@ -31,6 +31,9 @@ seminorms and linear maps in these terms ({prf:ref}`prop-seminorm-hausdorff` and
 ({prf:ref}`thm-locally-convex-metrizable`) and Fréchet spaces ({prf:ref}`def-frechet-space`);
 and examples ({prf:ref}`ex-locally-convex-spaces`).
 
+(sec-balanced-neighbourhoods)=
+## Balanced and convex neighbourhoods
+
 :::{prf:definition} Topological vector spaces
 :label: def-topological-vector-space
 
@@ -195,6 +198,9 @@ $V'$ inside a closed neighbourhood of $0$ contained in $U$, as in the proof of
 {prf:ref}`prop-balanced-neighbourhoods`, its closure lies in $U$.
 :::
 
+(sec-minkowski-functionals)=
+## Seminorms and Minkowski functionals
+
 :::{prf:definition} Seminorms
 :label: def-seminorm
 
@@ -292,6 +298,9 @@ $\{g_A\leq1\}$ is closed and contains $A$, so it contains the closure of $A$; if
 $g_A(x)\leq1$, then $tx\in\{g_A<1\}\subseteq A$ for $0<t<1$, and $tx\to x$ as $t\to1$, so
 $x$ lies in the closure of $A$.
 :::
+
+(sec-seminorm-topologies)=
+## Topologies defined by seminorms
 
 :::{prf:definition} Topology defined by a family of seminorms
 :label: def-seminorm-topology
@@ -417,6 +426,9 @@ $q_j(Tx_\lambda-Tx)=(q_j\circ T)(x_\lambda-x)\to0$ for every $j$, so $Tx_\lambda
 {prf:ref}`prop-seminorm-topology`(3); and the bounds imply continuity of each
 $q_j\circ T$ by (3).
 :::
+
+(sec-frechet-spaces)=
+## Metrizable spaces and Fréchet spaces
 
 :::{prf:theorem} Metrizable locally convex spaces
 :label: thm-locally-convex-metrizable

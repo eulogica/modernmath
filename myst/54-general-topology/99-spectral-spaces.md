@@ -8,6 +8,9 @@ and its specialisation order. In this way spectral spaces correspond to Priestle
 
 Quasi-separated spaces, prespectral spaces, and constructible sets are treated on [](#sec-constructible-sets), and sober spaces on [](#sec-sober-spaces). A *compact* space is not assumed to be a Hausdorff space. For points $x$ and $y$ of a topological space, $x\rightsquigarrow y$ means that $y\in\overline{\{x\}}$.
 
+(sec-spectral-maps)=
+## Examples and spectral maps
+
 :::{prf:definition} Spectral space
 :label: def-spectral-space
 
@@ -46,6 +49,9 @@ Let $X$ and $Y$ be topological spaces. A map $f\colon X\to Y$ is *spectral* if i
 
 (3) Inverse images of compact sets under proper maps are compact by {prf:ref}`prop-proper-map-compact`. The last claim is {prf:ref}`thm-compact-to-hausdorff`(1).
 :::
+
+(sec-constructible-topology)=
+## The constructible topology
 
 :::{prf:definition} Constructible topology
 :label: def-constructible-topology
@@ -145,6 +151,9 @@ For $x\in X$ let $\mathcal{B}_x$ be the set of all compact open sets that contai
 (3) Suppose that $x$ and $y$ have no disjoint open neighbourhoods. Then the sets $U\cap V$ with $U\in\mathcal{B}_x$ and $V\in\mathcal{B}_y$ are not empty. They are closed in $X_{\mathrm{c}}$, and the intersection of finitely many of them is such a set again. So they have a common point $z$, and $z\rightsquigarrow x$ and $z\rightsquigarrow y$.
 :::
 
+(sec-spectral-subspaces-products)=
+## Maps, subspaces, and products
+
 :::{prf:theorem} Criteria for spectral maps
 :label: thm-spectral-map-criteria
 
@@ -232,6 +241,9 @@ are open in $X_{\mathrm{c}}$, because the first one belongs to $\mathcal{B}$ and
 $f(x)$ with index $U$ is $1$ if $x\in U$ and $0$ otherwise. For finite $J\subseteq I$ let $W_J$ be the set of all $w\in S^I$ with $w_U=1$ for every $U\in J$. The sets $W_J$ form a base of $S^I$, and so every compact open subset of $S^I$ is a finite union of them. The set $f^{-1}(W_J)=\bigcap_{U\in J}U$ is compact and open, because $X$ is compact and quasi-separated. So $f$ is continuous and spectral. The sets $f^{-1}(W_J)$ form a base of $X$, and so $f$ is inducing. It is injective, because $X$ is a $T_0$ space. By {prf:ref}`thm-spectral-map-criteria`
 the set $f(X)$ is closed in the constructible topology of $S^I$, and $f$ is a homeomorphism of $X$ onto $f(X)$ ({prf:ref}`prop-embeddings`(3)).
 :::
+
+(sec-spectral-duality)=
+## Priestley spaces and distributive lattices
 
 :::{prf:theorem} Spectral spaces and Priestley spaces
 :label: thm-spectral-priestley

@@ -41,6 +41,9 @@ $s=(s(0),\dots,s(k-1))$ of elements of $X$; the *length* of $s$ is $|s|=k\geq0$,
 the empty sequence is $()$, and $s^\frown t$ is $s$ followed by $t$. A set is
 *countable* if it is finite or countably infinite.
 
+(sec-primitive-recursive-closure)=
+## Pairing, definition, and closure properties
+
 :::{prf:definition} Pairing function
 :label: def-pairing-function
 
@@ -372,6 +375,9 @@ functions are easiest to code by numbers: compare
 {prf:ref}`def-recursive-index`. There is a related description, with iteration in place
 of primitive recursion.
 
+(sec-encoded-sets)=
+## Encoded sets and standard codings
+
 :::{prf:proposition} Encoded sets
 :label: prop-primitive-recursive-encoded
 
@@ -675,6 +681,9 @@ $v(n+1,z)=v(n,z)^\frown(f(n,z))$, so
 {prf:ref}`prop-primitive-recursive-encoded`(4) applies.
 :::
 
+(sec-forms-of-recursion)=
+## Forms of recursion
+
 :::{prf:proposition} Course-of-values recursion
 :label: prop-course-of-values-recursion
 
@@ -757,6 +766,9 @@ $f$ is primitive recursive by
 :::
 
 There is also a version with finite sets in place of sequences.
+
+(sec-ackermann-function)=
+## The Ackermann function
 
 :::{prf:definition} Ackermann function
 :label: def-ackermann-function
@@ -901,6 +913,9 @@ is impossible. If $A$ were primitive recursive, so would be $n\mapsto A(n,n)$, b
 
 The Ackermann function is nevertheless computable: compare
 {prf:ref}`prop-ackermann-computable`.
+
+(sec-goedel-beta)=
+## Gödel's function $\beta$
 
 :::{prf:definition} Gödel's function $\beta$
 :label: def-goedel-beta-function
