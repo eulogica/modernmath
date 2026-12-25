@@ -197,18 +197,24 @@ lem:fekete:
 # group actions, Sylow's theorems, solvable groups, nilpotent groups, and primitive groups.
 
 thm:lagrange:
-  - decl: [Subgroup.card_mul_index, Subgroup.card_subgroup_dvd_card, Subgroup.groupEquivQuotientProdSubgroup]
+  - decl:
+      - Subgroup.leftCosetEquivSubgroup
+      - Subgroup.card_mul_index
+      - Subgroup.card_subgroup_dvd_card
+      - Subgroup.groupEquivQuotientProdSubgroup
     match: same
     note: >-
-      Part (1). In Mathlib the order of a group and the index of a subgroup are natural numbers, which are
-      0 if the group or the set of cosets is infinite. The third declaration is a bijection from G to the
-      product of G/H and H, and so gives the equation of cardinal numbers for infinite groups.
+      Part (1). The first declaration is a bijection from a left coset of H to H. In Mathlib the order of
+      a group and the index of a subgroup are natural numbers, which are 0 if the group or the set of
+      cosets is infinite. The last declaration is a bijection from G to the product of G/H and H, and so
+      gives the equation of cardinal numbers for infinite groups.
     checked: 2026-12-25
   - decl: [Subgroup.relIndex_mul_index, Subgroup.quotientEquivProdOfLE]
     match: same
     note: >-
-      Part (2). The number H.relIndex K is the index of H ∩ K in K. The second declaration is the
-      bijection that gives the equation for infinite indices.
+      Part (2). In Mathlib the smaller subgroup is H and the larger one is K, and H.relIndex K is the
+      index of H ∩ K in K. The second declaration is the bijection that gives the equation for infinite
+      indices.
     checked: 2026-12-25
   - decl: [orderOf_dvd_natCard, pow_card_eq_one']
     match: same
@@ -237,11 +243,13 @@ thm:orbit-stabiliser:
       - MulAction.orbitEquivQuotientStabilizer
       - MulAction.index_stabilizer
       - MulAction.card_orbit_mul_card_stabilizer_eq_card_group
+      - MulAction.orbitProdStabilizerEquivGroup
     match: same
     note: >-
       Part (1). The first declaration is the bijection from the orbit to the cosets of the stabiliser. The
-      second one is the equation for the index, where an infinite number is replaced by 0, and the third
-      one is the equation for the order of a finite group.
+      second one is the equation for the index, where an infinite number is replaced by 0. The third one
+      is the equation for the order of a finite group, and the last one is the bijection that gives it for
+      infinite groups.
     checked: 2026-12-25
   - decl:
       - MulAction.selfEquivSigmaOrbitsQuotientStabilizer'
@@ -259,21 +267,29 @@ prop:transitive-actions-cosets:
       - MulAction.stabilizer_smul_eq_stabilizer_map_conj
     match: partial
     note: >-
-      Part (1). The second declaration is the stabiliser of the coset H, and the third one gives the
-      stabilisers of the other cosets.
+      Part (1), in full. The second declaration is the stabiliser of the coset H, and the third one gives
+      the stabilisers of the other cosets.
     checked: 2026-12-25
-  - decl: [MulAction.orbitEquivQuotientStabilizer, MulAction.orbitEquivQuotientStabilizer_symm_apply]
+  - decl:
+      - MulAction.orbitEquivQuotientStabilizer
+      - MulAction.orbitEquivQuotientStabilizer_symm_apply
+      - MulAction.ofQuotientStabilizer_smul
     match: partial
     note: >-
-      The bijection of part (2), without the statement that it is a G-map. Part (3) was not found in
-      Mathlib.
+      Part (2), in full. The bijection is between G/Gₓ and the orbit of x, which is X if the action is
+      transitive. The last declaration says that it is a G-map. Part (3) was not found in Mathlib.
     checked: 2026-12-25
 
 prop:subgroup-core:
-  - decl: [Subgroup.normalCore, Subgroup.normalCore_eq_ker, Subgroup.normal_le_normalCore]
+  - decl:
+      - Subgroup.normalCore
+      - Subgroup.normalCore_eq_iInf_map_conj
+      - Subgroup.normalCore_eq_ker
+      - Subgroup.normal_le_normalCore
     match: same
     note: >-
-      Part (1). In Mathlib the core consists of the elements all of whose conjugates are in H.
+      Part (1). In Mathlib the core consists of the elements all of whose conjugates are in H. The second
+      declaration says that this is the intersection of the conjugates of H.
     checked: 2026-12-25
   - decl: [Subgroup.index_normalCore_dvd_factorial_index, QuotientGroup.kerLift_injective]
     match: same
@@ -349,8 +365,21 @@ thm:cauchy-prime-order:
   - decl: exists_prime_orderOf_dvd_card'
     match: partial
     note: >-
-      The last sentence. That the number of solutions of the equation gᵖ = 1 is divisible by p is not
-      stated in Mathlib.
+      The last sentence. That the number of solutions of the equation gᵖ = 1 is divisible by p was not
+      found in Mathlib.
+    checked: 2026-12-25
+
+ex:alternating-group-four:
+  - decl:
+      - alternatingGroup.card_of_card_eq_four
+      - alternatingGroup.coe_kleinFour_of_card_eq_four
+      - alternatingGroup.kleinFour_card_of_card_eq_four
+      - alternatingGroup.normal_kleinFour
+    match: partial
+    note: >-
+      The order 12 of the group, and from part (2) the normal subgroup V of order 4 with its elements. The
+      class equation, the statement that there are no other normal subgroups, and part (3) were not found
+      in Mathlib.
     checked: 2026-12-25
 
 def:p-group:
@@ -521,7 +550,7 @@ def:solvable-group:
   - decl: [Subgroup.derivedSeries, Group.IsSolvable, Group.IsPerfect]
     match: definition
     note: >-
-      Mathlib has no name for the derived length.
+      A name for the derived length of a group was not found in Mathlib.
     checked: 2026-12-25
 
 prop:derived-series:
@@ -556,7 +585,8 @@ thm:solvable-extensions:
   - decl: Group.isSolvable_iff_commutator_lt
     match: partial
     note: >-
-      Part (4), for all groups in which every descending sequence of subgroups is eventually constant.
+      Part (4), in full, and for all groups in which every descending sequence of subgroups is eventually
+      constant.
     checked: 2026-12-25
 
 def:composition-series:
@@ -569,8 +599,10 @@ def:composition-series:
     match: related
     note: >-
       The first two declarations treat the subgroups that are terms of a subnormal series. In Mathlib a
-      composition series is a chain in a lattice in which all steps are maximal in a given sense. Mathlib
-      has an instance for the submodules of a module, and none for the subgroups of a group.
+      composition series is a chain in a lattice in which all steps are maximal in a given sense. This
+      applies to every modular lattice, for example to the submodules of a module and to the subgroups of
+      a commutative group. For the subgroups of an arbitrary group, where a step is a maximal normal
+      subgroup, the file Order/JordanHolder.lean names the instance as still to be done.
     checked: 2026-12-25
 
 prop:composition-series-existence:
@@ -584,17 +616,17 @@ thm:jordan-holder-groups:
   - decl: CompositionSeries.jordan_holder
     match: related
     note: >-
-      The theorem of Jordan and Hölder for a lattice with a notion of isomorphic intervals. Mathlib
-      applies it to the submodules of a module. The subgroups of a group are named in the file as an
-      example, but the instance is not there.
+      The theorem of Jordan and Hölder for a lattice with a notion of isomorphic intervals. In Mathlib it
+      applies to the submodules of a module and to the subgroups of a commutative group. For the subgroups
+      of an arbitrary group the file Order/JordanHolder.lean names the instance as still to be done.
     checked: 2026-12-25
 
 thm:solvable-composition-factors:
-  - decl: [IsSimpleGroup.comm_iff_isSolvable, Group.is_simple_iff_prime_card]
+  - decl: [IsSimpleGroup.comm_iff_isSolvable, Group.is_simple_iff_prime_card, isCyclic_of_prime_card]
     match: partial
     note: >-
-      Part (1): a simple group is solvable if and only if it is commutative, and a commutative group is
-      simple if and only if its order is a prime number.
+      Part (1), in full: a simple group is solvable if and only if it is commutative, a commutative group
+      is simple if and only if its order is a prime number, and a group of prime order is cyclic.
     checked: 2026-12-25
   - decl: [IsPGroup.isNilpotent, Group.IsNilpotent.to_isSolvable, IsPGroup.isSimpleGroup_iff_card_eq]
     match: partial
@@ -603,14 +635,29 @@ thm:solvable-composition-factors:
       if and only if its order is p. Part (2) was not found in Mathlib.
     checked: 2026-12-25
 
+ex:solvable-groups:
+  - decl: [Equiv.Perm.isSolvable, alternatingGroup.kleinFour_eq_commutator, IsKleinFour.not_isCyclic]
+    match: partial
+    note: >-
+      From part (1): the symmetric group of degree 4 is solvable, and V is the commutator subgroup of the
+      alternating group of degree 4. From part (2): the product of two groups of order 2 is not cyclic.
+      The composition series, the derived lengths, and part (4) were not found in Mathlib.
+    checked: 2026-12-25
+
 def:nilpotent-group:
-  - decl: [Group.IsNilpotent, Subgroup.upperCentralSeries, Subgroup.lowerCentralSeries, Group.nilpotencyClass]
+  - decl:
+      - Group.IsNilpotent
+      - Subgroup.upperCentralSeries
+      - Subgroup.lowerCentralSeries
+      - Group.nilpotencyClass
+      - Subgroup.IsAscendingCentralSeries
     match: definition
     note: >-
       In Mathlib a group is nilpotent if its upper central series reaches the whole group. This is
       equivalent by Theorem~\ref{thm:central-series-comparison}. The lower central series starts with the
       index 0, so γᵢ₊₁(G) is the term with index i, and it is defined for every subgroup of a group. The
-      class of a group that is not nilpotent is 0 in Mathlib.
+      class of a group that is not nilpotent is 0 in Mathlib. The last declaration is the notion of a
+      central series, numbered by all natural numbers and without the condition that it reaches the group.
     checked: 2026-12-25
 
 thm:central-series-comparison:
@@ -623,13 +670,17 @@ thm:central-series-comparison:
       Part (1). That the terms of the upper central series are characteristic is an instance without a
       name in the same file.
     checked: 2026-12-25
-  - decl: [Subgroup.ascending_central_series_le_upper, Subgroup.descending_central_series_ge_lower]
+  - decl:
+      - Subgroup.ascending_central_series_le_upper
+      - Subgroup.descending_central_series_ge_lower
+      - Subgroup.is_descending_rev_series_of_is_ascending
     match: same
     note: >-
       Part (2). Mathlib numbers ascending and descending central series separately, by all natural
-      numbers.
+      numbers. The third declaration reverses the numbering.
     checked: 2026-12-25
   - decl:
+      - Subgroup.lowerCentralSeries_eq_bot_iff_upperCentralSeries_eq_top
       - Subgroup.upperCentralSeries_eq_top_iff_nilpotencyClass_le
       - Subgroup.lowerCentralSeries_eq_bot_iff_nilpotencyClass_le
       - Subgroup.nilpotent_iff_lowerCentralSeries
@@ -637,8 +688,10 @@ thm:central-series-comparison:
       - Subgroup.least_ascending_central_series_length_eq_nilpotencyClass
     match: same
     note: >-
-      Part (3). The first two declarations assume that G is nilpotent. The others say that this holds if
-      one of the series is finite, and that the class is the smallest length of a central series.
+      Part (3). The first declaration is the equivalence of the last two conditions for every group. The
+      next two assume that G is nilpotent. The others say that this holds if the lower central series
+      reaches the trivial subgroup, or an ascending central series the whole group, and that the class is
+      the smallest length of a central series.
     checked: 2026-12-25
 
 prop:nilpotent-permanence:
@@ -659,8 +712,7 @@ prop:nilpotent-permanence:
   - decl: [Subgroup.isNilpotent_of_ker_le_center, Group.nilpotencyClass_le_of_ker_le_center]
     match: same
     note: >-
-      Part (3), for a surjective homomorphism, or any other homomorphism, whose kernel is contained in the
-      centre.
+      Part (3), for any homomorphism whose kernel is contained in the centre.
     checked: 2026-12-25
   - decl: [Group.IsNilpotent.to_isSolvable, Subgroup.derivedSeries_le_lowerCentralSeries_top]
     match: same
@@ -712,7 +764,7 @@ cor:nilpotent-subgroup-orders:
     match: partial
     note: >-
       A finite nilpotent group has a normal subgroup of every order that divides its order. The converse
-      is not stated in Mathlib.
+      was not found in Mathlib.
     checked: 2026-12-25
 
 def:frattini-subgroup:
@@ -791,8 +843,8 @@ prop:normal-subgroups-primitive:
       - MulAction.IsBlock.orbit_of_normal
     match: same
     note: >-
-      Mathlib calls an action quasipreprimitive if every normal subgroup acts transitively or fixes every
-      point. The first declaration says that primitive actions have this property.
+      Mathlib calls a transitive action quasipreprimitive if every normal subgroup acts transitively or
+      fixes every point. The first declaration says that primitive actions have this property.
     checked: 2026-12-25
 
 thm:iwasawa-criterion:
@@ -803,16 +855,19 @@ thm:iwasawa-criterion:
     match: general
     note: >-
       The first declaration is the family of the subgroups T(x). The other two are parts (1) and (2). They
-      assume only that every normal subgroup acts transitively or fixes every point, which holds for
-      primitive actions by Proposition~\ref{prop:normal-subgroups-primitive}.
+      assume only that the action is transitive and that every normal subgroup acts transitively or fixes
+      every point, which holds for primitive actions by Proposition~\ref{prop:normal-subgroups-primitive}.
     checked: 2026-12-25
 
 def:alternating-group:
-  - decl: [Equiv.Perm.sign, alternatingGroup]
+  - decl: [Equiv.Perm.sign, alternatingGroup, Equiv.Perm.signAux, Equiv.Perm.signAux_eq_signAux2]
     match: definition
     note: >-
-      For the permutations of any finite set. Mathlib defines the sign by counting inversions in a list of
-      the elements, and proves that it is the homomorphism with the value -1 on the transpositions.
+      For the permutations of any finite set. Mathlib defines the sign by a recursion along a list of the
+      elements, in which every multiplication by a transposition changes the sign, and proves that it is a
+      homomorphism with the value -1 on the transpositions. The third declaration is the sign by
+      inversions, as on this page, for the permutations of {0, ..., n-1}. The last one says that the two
+      agree.
     checked: 2026-12-25
 
 prop:alternating-generators:
@@ -852,7 +907,7 @@ thm:alternating-group-simple:
   - decl: alternatingGroup.isSimpleGroup
     match: same
     note: >-
-      Part (1), with the same proof.
+      Part (1), also by Iwasawa's criterion, with the same subgroups T(s).
     checked: 2026-12-25
   - decl: [Equiv.Perm.alternatingGroup_le_of_normal, alternatingGroup.index_eq_two]
     match: same
@@ -866,11 +921,11 @@ cor:symmetric-group-solvable:
     note: >-
       The first sentence. The set X in the second declaration may be infinite.
     checked: 2026-12-25
-  - decl: [alternatingGroup.isSolvable, commutator_alternatingGroup_eq_top]
+  - decl: [alternatingGroup.isSolvable, commutator_alternatingGroup_eq_top, Group.IsPerfect.not_isSolvable]
     match: same
     note: >-
       The second sentence. For n ≥ 5 the alternating group is perfect and not trivial, so it is not
-      solvable by Proposition~\ref{prop:derived-series}(3).
+      solvable by the last declaration.
     checked: 2026-12-25
 
 thm:jordan-primitive-cycle:
@@ -879,7 +934,9 @@ thm:jordan-primitive-cycle:
     note: >-
       Part (1).
     checked: 2026-12-25
-  - decl: Equiv.Perm.alternatingGroup_le_of_isPreprimitive_of_isThreeCycle_mem
+  - decl:
+      - Equiv.Perm.alternatingGroup_le_of_isPreprimitive_of_isThreeCycle_mem
+      - alternatingGroup.index_eq_two
     match: same
     note: >-
       Part (2): the group contains the alternating group, and this has index at most 2.
@@ -894,6 +951,22 @@ thm:schreier:
       The first sentence. The declaration is an instance that says that a subgroup of a free group is free.
       In Mathlib the proof uses groupoids and spanning trees, and not actions on trees.
     checked: 2026-12-24
+
+thm:galois-profinite:
+  - decl:
+      - krullTopology
+      - InfiniteGalois.krullTopology_mem_nhds_one_iff_of_isGalois
+      - InfiniteGalois.profiniteGalGrp
+      - InfiniteGalois.continuousMulEquivToLimit
+      - InfiniteGalois.IntermediateFieldEquivClosedSubgroup
+    match: same
+    note: >-
+      The first declaration is the topology, defined by the finite intermediate extensions, and the second
+      one says that the finite Galois extensions give a basis of neighbourhoods of the identity. The next
+      two are the profinite group and the isomorphism with the inverse limit of the finite Galois groups.
+      The last one is the correspondence with the closed subgroups, as an isomorphism of ordered sets that
+      reverses the order.
+    checked: 2026-12-25
 
 def:word-metric:
   - decl: [Group.Generators.normedGroup, Group.Generators.wordLength]

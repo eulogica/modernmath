@@ -308,5 +308,6 @@ series and of solvable groups are also taken from that book (Section 5.1 of {cit
 
 % formalisation-note
 
-The derived series and solvable groups were formalised in Mathlib by Jordan Brown, Thomas Browning, and Patrick Lutz. Mathlib proves a theorem of Jordan and Hölder in
-the more general setting of lattices with a notion of isomorphic intervals, but it applies this theorem only to submodules of a module, and not to subgroups of a group.
+The derived series and solvable groups were formalised in Mathlib by Jordan Brown, Thomas Browning, and Patrick Lutz. Chris Hughes formalised a theorem of Jordan and
+Hölder in the more general setting of lattices with a notion of isomorphic intervals. It applies to the submodules of a module and to the subgroups of a commutative group, but
+Mathlib does not yet connect it with the composition series of arbitrary groups.

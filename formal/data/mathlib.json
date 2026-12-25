@@ -13900,6 +13900,22 @@
    "start": 355,
    "kind": "def"
   },
+  "Equiv.Perm.signAux": {
+   "file": "Mathlib/GroupTheory/Perm/Sign.lean",
+   "module": "Mathlib.GroupTheory.Perm.Sign",
+   "line": 176,
+   "end": 177,
+   "start": 174,
+   "kind": "def"
+  },
+  "Equiv.Perm.signAux_eq_signAux2": {
+   "file": "Mathlib/GroupTheory/Perm/Sign.lean",
+   "module": "Mathlib.GroupTheory.Perm.Sign",
+   "line": 292,
+   "end": 317,
+   "start": 292,
+   "kind": "theorem"
+  },
   "Equiv.Perm.subgroup_eq_top_of_isPreprimitive_of_isSwap_mem": {
    "file": "Mathlib/GroupTheory/GroupAction/Jordan.lean",
    "module": "Mathlib.GroupTheory.GroupAction.Jordan",
@@ -25271,6 +25287,38 @@
    "start": 460,
    "kind": "theorem"
   },
+  "InfiniteGalois.IntermediateFieldEquivClosedSubgroup": {
+   "file": "Mathlib/FieldTheory/Galois/Infinite.lean",
+   "module": "Mathlib.FieldTheory.Galois.Infinite",
+   "line": 195,
+   "end": 206,
+   "start": 194,
+   "kind": "def"
+  },
+  "InfiniteGalois.continuousMulEquivToLimit": {
+   "file": "Mathlib/FieldTheory/Galois/Profinite.lean",
+   "module": "Mathlib.FieldTheory.Galois.Profinite",
+   "line": 330,
+   "end": 334,
+   "start": 327,
+   "kind": "def"
+  },
+  "InfiniteGalois.krullTopology_mem_nhds_one_iff_of_isGalois": {
+   "file": "Mathlib/FieldTheory/Galois/Profinite.lean",
+   "module": "Mathlib.FieldTheory.Galois.Profinite",
+   "line": 298,
+   "end": 302,
+   "start": 298,
+   "kind": "lemma"
+  },
+  "InfiniteGalois.profiniteGalGrp": {
+   "file": "Mathlib/FieldTheory/Galois/Profinite.lean",
+   "module": "Mathlib.FieldTheory.Galois.Profinite",
+   "line": 341,
+   "end": 342,
+   "start": 339,
+   "kind": "def"
+  },
   "InitialSeg": {
    "file": "Mathlib/Order/InitialSeg.lean",
    "module": "Mathlib.Order.InitialSeg",
@@ -28531,6 +28579,14 @@
    "end": 68,
    "start": 67,
    "kind": "theorem"
+  },
+  "IsKleinFour.not_isCyclic": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/KleinFour.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.KleinFour",
+   "line": 99,
+   "end": 100,
+   "start": 98,
+   "kind": "lemma"
   },
   "IsLUB.exists_seq_monotone_tendsto": {
    "file": "Mathlib/Topology/Order/IsLUB.lean",
@@ -40396,6 +40452,14 @@
    "start": 117,
    "kind": "instance"
   },
+  "MulAction.ofQuotientStabilizer_smul": {
+   "file": "Mathlib/GroupTheory/GroupAction/Quotient.lean",
+   "module": "Mathlib.GroupTheory.GroupAction.Quotient",
+   "line": 154,
+   "end": 156,
+   "start": 153,
+   "kind": "theorem"
+  },
   "MulAction.orbitEquivQuotientStabilizer": {
    "file": "Mathlib/GroupTheory/GroupAction/Quotient.lean",
    "module": "Mathlib.GroupTheory.GroupAction.Quotient",
@@ -40418,6 +40482,14 @@
    "end": 192,
    "start": 189,
    "kind": "theorem"
+  },
+  "MulAction.orbitProdStabilizerEquivGroup": {
+   "file": "Mathlib/GroupTheory/GroupAction/Quotient.lean",
+   "module": "Mathlib.GroupTheory.GroupAction.Quotient",
+   "line": 177,
+   "end": 179,
+   "start": 175,
+   "kind": "def"
   },
   "MulAction.period": {
    "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
@@ -57826,6 +57898,14 @@
    "start": 34,
    "kind": "instance"
   },
+  "Subgroup.IsAscendingCentralSeries": {
+   "file": "Mathlib/GroupTheory/Nilpotent.lean",
+   "module": "Mathlib.GroupTheory.Nilpotent",
+   "line": 277,
+   "end": 278,
+   "start": 273,
+   "kind": "def"
+  },
   "Subgroup.IsFinitelyNormallyGenerated": {
    "file": "Mathlib/GroupTheory/FinitelyPresentedGroup.lean",
    "module": "Mathlib.GroupTheory.FinitelyPresentedGroup",
@@ -58203,6 +58283,14 @@
    "start": 328,
    "kind": "lemma"
   },
+  "Subgroup.is_descending_rev_series_of_is_ascending": {
+   "file": "Mathlib/GroupTheory/Nilpotent.lean",
+   "module": "Mathlib.GroupTheory.Nilpotent",
+   "line": 321,
+   "end": 333,
+   "start": 320,
+   "kind": "theorem"
+  },
   "Subgroup.is_normal_topologicalClosure": {
    "file": "Mathlib/Topology/Algebra/Group/Subgroup.lean",
    "module": "Mathlib.Topology.Algebra.Group.Subgroup",
@@ -58218,6 +58306,14 @@
    "end": 458,
    "start": 445,
    "kind": "theorem"
+  },
+  "Subgroup.leftCosetEquivSubgroup": {
+   "file": "Mathlib/GroupTheory/Coset/Basic.lean",
+   "module": "Mathlib.GroupTheory.Coset.Basic",
+   "line": 321,
+   "end": 324,
+   "start": 319,
+   "kind": "def"
   },
   "Subgroup.lowerCentralSeries": {
    "file": "Mathlib/GroupTheory/Nilpotent/LowerCentralSeries.lean",
@@ -58249,6 +58345,14 @@
    "line": 503,
    "end": 512,
    "start": 502,
+   "kind": "theorem"
+  },
+  "Subgroup.lowerCentralSeries_eq_bot_iff_upperCentralSeries_eq_top": {
+   "file": "Mathlib/GroupTheory/Nilpotent.lean",
+   "module": "Mathlib.GroupTheory.Nilpotent",
+   "line": 516,
+   "end": 524,
+   "start": 515,
    "kind": "theorem"
   },
   "Subgroup.map_derivedSeries_eq": {
@@ -58298,6 +58402,14 @@
    "end": 737,
    "start": 729,
    "kind": "def"
+  },
+  "Subgroup.normalCore_eq_iInf_map_conj": {
+   "file": "Mathlib/Algebra/Group/Subgroup/Basic.lean",
+   "module": "Mathlib.Algebra.Group.Subgroup.Basic",
+   "line": 775,
+   "end": 786,
+   "start": 774,
+   "kind": "theorem"
   },
   "Subgroup.normalCore_eq_ker": {
    "file": "Mathlib/GroupTheory/GroupAction/Quotient.lean",
@@ -69516,6 +69628,22 @@
     "Q438814"
    ]
   },
+  "alternatingGroup.card_of_card_eq_four": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/Alternating/KleinFour.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.Alternating.KleinFour",
+   "line": 94,
+   "end": 100,
+   "start": 94,
+   "kind": "theorem"
+  },
+  "alternatingGroup.coe_kleinFour_of_card_eq_four": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/Alternating/KleinFour.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.Alternating.KleinFour",
+   "line": 160,
+   "end": 165,
+   "start": 160,
+   "kind": "theorem"
+  },
   "alternatingGroup.commutator_perm_eq": {
    "file": "Mathlib/GroupTheory/SpecificGroups/Alternating/Centralizer.lean",
    "module": "Mathlib.GroupTheory.SpecificGroups.Alternating.Centralizer",
@@ -69570,6 +69698,30 @@
    "line": 193,
    "end": 197,
    "start": 193,
+   "kind": "theorem"
+  },
+  "alternatingGroup.kleinFour_card_of_card_eq_four": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/Alternating/KleinFour.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.Alternating.KleinFour",
+   "line": 155,
+   "end": 158,
+   "start": 155,
+   "kind": "theorem"
+  },
+  "alternatingGroup.kleinFour_eq_commutator": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/Alternating/KleinFour.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.Alternating.KleinFour",
+   "line": 191,
+   "end": 230,
+   "start": 191,
+   "kind": "theorem"
+  },
+  "alternatingGroup.normal_kleinFour": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/Alternating/KleinFour.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.Alternating.KleinFour",
+   "line": 150,
+   "end": 153,
+   "start": 150,
    "kind": "theorem"
   },
   "antilipschitzWith_iff_le_mul_dist": {
@@ -75021,6 +75173,14 @@
    "start": 86,
    "kind": "theorem"
   },
+  "isCyclic_of_prime_card": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic/Subgroup.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.Cyclic.Subgroup",
+   "line": 125,
+   "end": 130,
+   "start": 123,
+   "kind": "theorem"
+  },
   "isDenseEmbedding_pure": {
    "file": "Mathlib/Topology/Compactification/StoneCech.lean",
    "module": "Mathlib.Topology.Compactification.StoneCech",
@@ -76342,6 +76502,14 @@
      "Jacobson density theorem"
     ]
    ]
+  },
+  "krullTopology": {
+   "file": "Mathlib/FieldTheory/KrullTopology.lean",
+   "module": "Mathlib.FieldTheory.KrullTopology",
+   "line": 134,
+   "end": 136,
+   "start": 132,
+   "kind": "instance"
   },
   "kstar_mul_le_self": {
    "file": "Mathlib/Algebra/Order/Kleene.lean",

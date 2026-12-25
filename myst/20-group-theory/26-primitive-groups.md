@@ -344,4 +344,5 @@ and 7.2 of {cite}`Robinson1996`).
 % formalisation-note
 
 Blocks, primitive actions, multiple transitivity, Iwasawa's criterion, and Jordan's theorems were formalised in Mathlib by Antoine Chambert-Loir, who also proved there that the alternating
-groups are simple, by the method of this page. The file on the alternating groups is by Aaron Anderson and Antoine Chambert-Loir.
+groups are simple, by Iwasawa's criterion as on this page. The file on the alternating groups is by Aaron Anderson and Antoine Chambert-Loir, and the file on the
+sign of a permutation is by Chris Hughes.

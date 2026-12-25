@@ -23703,7 +23703,8 @@
   "kind": "theorem",
   "line": 220,
   "labels": [
-   "cor:symmetric-group-solvable"
+   "cor:symmetric-group-solvable",
+   "ex:solvable-groups"
   ],
   "sha256": null,
   "group": 2,
@@ -23728,6 +23729,32 @@
   "file": "Mathlib/GroupTheory/Perm/Sign.lean",
   "kind": "def",
   "line": 358,
+  "labels": [
+   "def:alternating-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Equiv.Perm.signAux",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Perm/Sign.lean",
+  "kind": "def",
+  "line": 176,
+  "labels": [
+   "def:alternating-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Equiv.Perm.signAux_eq_signAux2",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Perm/Sign.lean",
+  "kind": "theorem",
+  "line": 292,
   "labels": [
    "def:alternating-group"
   ],
@@ -38652,6 +38679,7 @@
   "kind": "lemma",
   "line": 95,
   "labels": [
+   "cor:symmetric-group-solvable",
    "prop:derived-series"
   ],
   "sha256": null,
@@ -42085,6 +42113,58 @@
   "line": 460,
   "labels": [
    "prop:finite-cardinals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InfiniteGalois.IntermediateFieldEquivClosedSubgroup",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/Galois/Infinite.lean",
+  "kind": "def",
+  "line": 195,
+  "labels": [
+   "thm:galois-profinite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InfiniteGalois.continuousMulEquivToLimit",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/Galois/Profinite.lean",
+  "kind": "def",
+  "line": 330,
+  "labels": [
+   "thm:galois-profinite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InfiniteGalois.krullTopology_mem_nhds_one_iff_of_isGalois",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/Galois/Profinite.lean",
+  "kind": "lemma",
+  "line": 298,
+  "labels": [
+   "thm:galois-profinite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InfiniteGalois.profiniteGalGrp",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/Galois/Profinite.lean",
+  "kind": "def",
+  "line": 341,
+  "labels": [
+   "thm:galois-profinite"
   ],
   "sha256": null,
   "group": 2,
@@ -47316,6 +47396,19 @@
   "line": 67,
   "labels": [
    "prop:irreducible-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsKleinFour.not_isCyclic",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/SpecificGroups/KleinFour.lean",
+  "kind": "lemma",
+  "line": 99,
+  "labels": [
+   "ex:solvable-groups"
   ],
   "sha256": null,
   "group": 2,
@@ -66475,6 +66568,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MulAction.ofQuotientStabilizer_smul",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/Quotient.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "prop:transitive-actions-cosets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MulAction.orbitEquivQuotientStabilizer",
   "source": "mathlib",
   "file": "Mathlib/GroupTheory/GroupAction/Quotient.lean",
@@ -66496,6 +66602,19 @@
   "line": 190,
   "labels": [
    "prop:transitive-actions-cosets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.orbitProdStabilizerEquivGroup",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/Quotient.lean",
+  "kind": "def",
+  "line": 177,
+  "labels": [
+   "thm:orbit-stabiliser"
   ],
   "sha256": null,
   "group": 2,
@@ -94721,6 +94840,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Subgroup.IsAscendingCentralSeries",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Nilpotent.lean",
+  "kind": "def",
+  "line": 277,
+  "labels": [
+   "def:nilpotent-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Subgroup.IsFinitelyNormallyGenerated",
   "source": "mathlib",
   "file": "Mathlib/GroupTheory/FinitelyPresentedGroup.lean",
@@ -95295,6 +95427,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Subgroup.is_descending_rev_series_of_is_ascending",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Nilpotent.lean",
+  "kind": "theorem",
+  "line": 321,
+  "labels": [
+   "thm:central-series-comparison"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Subgroup.is_normal_topologicalClosure",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Subgroup.lean",
@@ -95315,6 +95460,19 @@
   "line": 449,
   "labels": [
    "thm:central-series-comparison"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.leftCosetEquivSubgroup",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Coset/Basic.lean",
+  "kind": "def",
+  "line": 321,
+  "labels": [
+   "thm:lagrange"
   ],
   "sha256": null,
   "group": 2,
@@ -95365,6 +95523,19 @@
   "file": "Mathlib/GroupTheory/Nilpotent.lean",
   "kind": "theorem",
   "line": 503,
+  "labels": [
+   "thm:central-series-comparison"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.lowerCentralSeries_eq_bot_iff_upperCentralSeries_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Nilpotent.lean",
+  "kind": "theorem",
+  "line": 516,
   "labels": [
    "thm:central-series-comparison"
   ],
@@ -95443,6 +95614,19 @@
   "file": "Mathlib/Algebra/Group/Subgroup/Basic.lean",
   "kind": "def",
   "line": 733,
+  "labels": [
+   "prop:subgroup-core"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.normalCore_eq_iInf_map_conj",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Group/Subgroup/Basic.lean",
+  "kind": "theorem",
+  "line": 775,
   "labels": [
    "prop:subgroup-core"
   ],
@@ -113649,6 +113833,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "alternatingGroup.card_of_card_eq_four",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/SpecificGroups/Alternating/KleinFour.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "ex:alternating-group-four"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "alternatingGroup.coe_kleinFour_of_card_eq_four",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/SpecificGroups/Alternating/KleinFour.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "ex:alternating-group-four"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "alternatingGroup.commutator_perm_eq",
   "source": "mathlib",
   "file": "Mathlib/GroupTheory/SpecificGroups/Alternating/Centralizer.lean",
@@ -113681,7 +113891,8 @@
   "kind": "theorem",
   "line": 115,
   "labels": [
-   "thm:alternating-group-simple"
+   "thm:alternating-group-simple",
+   "thm:jordan-primitive-cycle"
   ],
   "sha256": null,
   "group": 2,
@@ -113734,6 +113945,45 @@
   "line": 193,
   "labels": [
    "prop:alternating-generators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "alternatingGroup.kleinFour_card_of_card_eq_four",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/SpecificGroups/Alternating/KleinFour.lean",
+  "kind": "theorem",
+  "line": 155,
+  "labels": [
+   "ex:alternating-group-four"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "alternatingGroup.kleinFour_eq_commutator",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/SpecificGroups/Alternating/KleinFour.lean",
+  "kind": "theorem",
+  "line": 191,
+  "labels": [
+   "ex:solvable-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "alternatingGroup.normal_kleinFour",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/SpecificGroups/Alternating/KleinFour.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "ex:alternating-group-four"
   ],
   "sha256": null,
   "group": 2,
@@ -122398,6 +122648,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isCyclic_of_prime_card",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic/Subgroup.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "thm:solvable-composition-factors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isDenseEmbedding_pure",
   "source": "mathlib",
   "file": "Mathlib/Topology/Compactification/StoneCech.lean",
@@ -124535,6 +124798,19 @@
   "line": 567,
   "labels": [
    "thm:jacobson-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "krullTopology",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/KrullTopology.lean",
+  "kind": "instance",
+  "line": 134,
+  "labels": [
+   "thm:galois-profinite"
   ],
   "sha256": null,
   "group": 2,
