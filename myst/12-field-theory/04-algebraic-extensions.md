@@ -269,8 +269,8 @@ algebraic elements form a field, and the transitivity of algebraic extensions (Â
 
 The proofs on this page follow the book of Lang (Chapter V, Section 1 of {cite}`Lang2002`) and the
 Stacks Project (Tag 09FA of {cite}`StacksProject`). Lang's book also contains the facts about
-polynomials and about bases of vector spaces that are used here (Chapters III and IV of
-{cite}`Lang2002`).
+polynomials that are used here (Chapter IV of {cite}`Lang2002`). Bases of vector spaces are treated
+on [](#sec-bases-and-dimension).
 
 % formalisation-note
 

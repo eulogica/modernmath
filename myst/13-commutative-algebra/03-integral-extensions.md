@@ -189,6 +189,8 @@ Let $B$ be a field and let $a\in A$ be nonzero. The element $a^{-1}$ of $B$ sati
 $a^{-1}=-(a_1+a_2a+\cdots+a_na^{n-1})\in A$.
 :::
 
+If $A$ is a field, the lemma contains {prf:ref}`prop-algebraic-subrings`(1).
+
 :::{prf:theorem} Lying over and going up
 :label: thm-lying-over
 
