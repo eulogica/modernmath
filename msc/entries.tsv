@@ -210,11 +210,11 @@ stem	primary	secondary	note
 20-group-theory/15-generators-and-relations	20F05	20E07 20F24	Schreier's lemma, finite presentability, groups with finitely many commutators
 20-group-theory/16-cayley-graphs	20F65	05C25 20F05	word length and word metrics, Cayley graphs, the Gromov product
 20-group-theory/17-growth-of-groups	20F69	20F65 20F05	growth functions, Fekete's lemma, exponential and polynomial growth
-20-group-theory/19-group-actions	20B05	20D60 20E45	orbits and stabilisers, the class equation, Cauchy's theorem
-20-group-theory/20-sylow-theorems	20D20	20D15	finite p-groups, Sylow's theorems, the Frattini argument
-20-group-theory/21-solvable-groups	20F16	20D10 20E15 20F14	derived series, composition series, the Jordan-Hölder theorem
-20-group-theory/22-nilpotent-groups	20F18	20D15 20D25 20F14	central series, finite nilpotent groups, the Frattini subgroup
-20-group-theory/23-primitive-groups	20B15	20B35 20D06 20B20 20E32	blocks, Iwasawa's criterion, simplicity of the alternating groups
+20-group-theory/22-group-actions	20B05	20D60 20E45	orbits and stabilisers, the class equation, Cauchy's theorem
+20-group-theory/23-sylow-theorems	20D20	20D15	finite p-groups, Sylow's theorems, the Frattini argument
+20-group-theory/24-solvable-groups	20F16	20D10 20E15 20F14	derived series, composition series, the Jordan-Hölder theorem
+20-group-theory/25-nilpotent-groups	20F18	20D15 20D25 20F14	central series, finite nilpotent groups, the Frattini subgroup
+20-group-theory/26-primitive-groups	20B15	20B35 20D06 20B20 20E32	blocks, Iwasawa's criterion, simplicity of the alternating groups
 22-topological-groups/01-topological-groups	22A05	54H11	
 22-topological-groups/02-subgroups-quotients-products	22A05	54H11	
 22-topological-groups/03-separation	22A05	54H11 54D10	
