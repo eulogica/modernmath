@@ -1,5 +1,5 @@
 ---
-description: "Convex and discrete geometry, the area 52-XX of MSC2020 in ModernMath: its sub-areas and subjects, and the folders and files of Mathlib on them."
+description: "Convex and discrete geometry, the area 52-XX of MSC2020: convex sets, convex hulls, the theorems of Carathéodory, Radon, and Helly, and Jensen's inequality."
 ---
 
 (sec-about-convex-and-discrete-geometry)=
@@ -14,6 +14,10 @@ codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/52-XX/) shows the area
 with its sub-areas and subjects. The folders and files of Mathlib on these
 subjects are listed at the foot of the page.
+
+*52Axx General convexity* treats [convex sets and convex hulls](#sec-convex-sets), the theorems of Carathéodory, Radon, and Helly ([Carathéodory's theorem, Radon's theorem, and Helly's theorem](#sec-caratheodory-radon-helly)), and [convex functions, with Jensen's inequality](#sec-convex-functions). Extreme points of compact convex sets in topological vector spaces are on the page on [extreme points and dual spaces](#sec-extreme-points).
+
+**Conventions.** A *module* over a semiring $K$ ({prf:ref}`def-semiring`) is a commutative monoid $E$, written additively, with a scalar multiplication $K\times E\to E$, written $(a,x)\mapsto a\cdot x$, such that $1\cdot x=x$, $(ab)\cdot x=a\cdot(b\cdot x)$, $(a+b)\cdot x=a\cdot x+b\cdot x$, and $a\cdot(x+y)=a\cdot x+a\cdot y$. A *vector space* is a module over a field whose additive monoid is a group. The dimension of a vector space is that of {prf:ref}`def-dimension`. An ordered field is that of {prf:ref}`def-ordered-field`; its order is a total order. On a page that names a partial order on a semiring, the order is not assumed to be compatible with the operations of the semiring unless the semiring is an ordered field or an ordered ring. A *partially ordered abelian group* is an abelian group whose order makes it a partially ordered group ({prf:ref}`def-po-group`); translation is then an isomorphism of the order, and $x\leq y$ if and only if $-y\leq -x$. The convex hull of a set $s$ is written $\operatorname{conv}_K(s)$.
 
 ```{toctree}
 :maxdepth: 1
