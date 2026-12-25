@@ -109,3 +109,351 @@ cor:disc-fixed-points:
       For a function f on ℂ that is holomorphic on the open unit disc and maps it to
       itself; the conclusion is that f agrees with the identity on the disc.
     checked: 2026-12-25
+
+def:fuchsian-cusp:
+  - decl: [Subgroup.IsCuspPoint, Subgroup.cuspPoints, Subgroup.CuspOrbit]
+    source: tauceti
+    match: definition
+    note: >-
+      The points of ∂ℍ are the elements of OnePoint ℝ. CuspOrbit is the set of the
+      classes of equivalent cusps, and the number of cusps is its cardinality.
+    checked: 2026-12-25
+
+thm:cusp-stabiliser:
+  - decl: [Subgroup.IsCuspPoint.exists_cuspDatum, Subgroup.CuspDatum.mem_stabilizer_iff_conj, Subgroup.CuspDatum.isParabolic_of_mem_stabilizer_of_ne_one, Subgroup.CuspDatum.orderOf_generator_eq_zero, Subgroup.commute_of_smul_parabolicFixedPoint]
+    source: tauceti
+    match: same
+    note: >-
+      A CuspDatum consists of a cusp, a scaling, a generator of the stabiliser, and
+      the width. The first theorem says that it exists for every cusp and every
+      scaling. upperRightHom t is the translation T_t. The uniqueness of the width
+      is clear from the second theorem.
+    checked: 2026-12-25
+
+def:cusp-width:
+  - decl: [Subgroup.CuspDatum, TauCeti.Subgroup.CuspDatum.horodisc]
+    source: tauceti
+    match: definition
+    note: >-
+      The width of a cusp with respect to a scaling is the field width of the
+      structure CuspDatum. horodisc D A is defined for all real numbers A.
+    checked: 2026-12-25
+
+prop:cusp-horodiscs:
+  - decl: [TauCeti.Subgroup.CuspDatum.smul_horodisc_of_mem_stabilizer, TauCeti.Subgroup.CuspDatum.iUnion_smul_horodiscStrip, TauCeti.Subgroup.CuspDatum.volume_horodiscStrip, TauCeti.Subgroup.CuspDatum.sinh_half_dist_generator_zpow_smul, TauCeti.Subgroup.CuspDatum.mem_horodisc_iff_exists_dist_smul_lt]
+    source: tauceti
+    match: same
+    note: >-
+      The first three theorems are item (1), the next one is item (2), and the last
+      one is item (3). The strip is horodiscStrip D A.
+    checked: 2026-12-25
+
+thm:shimizu-lemma:
+  - decl: [Subgroup.inv_le_abs_apply_one_zero_of_upperRightHom_mem, Subgroup.im_smul_mul_im_le_abs_mul_of_upperRightHom_mem, Subgroup.im_smul_mul_im_le_sq_of_upperRightHom_mem]
+    source: tauceti
+    match: same
+    note: >-
+      Item (1) is the first theorem, where A 1 0 is the lower left entry. The other
+      two are item (2). upperRightHom w is the translation T_w.
+    checked: 2026-12-25
+
+thm:cusp-horodiscs-disjoint:
+  - decl: [TauCeti.Subgroup.CuspDatum.im_scaling_smul_smul_mul_im_scaling_smul_le, TauCeti.Subgroup.CuspDatum.disjoint_smul_horodisc_horodisc, TauCeti.Subgroup.CuspDatum.mem_stabilizer_of_mem_horodisc_of_smul_mem_horodisc, TauCeti.Subgroup.CuspDatum.stabilizer_eq_bot_of_mem_horodisc, TauCeti.Subgroup.CuspDatum.pairwise_disjoint_smul_horodiscStrip]
+    source: tauceti
+    match: same
+    note: >-
+      The first theorem is item (1), the second one is item (2), and the other three
+      are item (3).
+    checked: 2026-12-25
+
+thm:number-of-cusps:
+  - decl: [Subgroup.card_cuspOrbit_le_covolume, Subgroup.IsCofinite.finite_cuspOrbit]
+    source: tauceti
+    match: same
+    note: >-
+      The first theorem is an inequality in [0, ∞], so it includes groups with
+      infinitely many classes of cusps and groups of infinite coarea.
+    checked: 2026-12-25
+
+prop:cusps-finite-index:
+  - decl: [Subgroup.isCuspPoint_iff_of_isFiniteRelIndex, TauCeti.Subgroup.CuspDatum.width_eq_widthIndex_mul, TauCeti.Subgroup.CuspDatum.widthIndex_eq_relIndex, Subgroup.sum_localMultiplicity_compactifiedQuotientMap_fiber_ofCusp, Subgroup.CompactifiedQuotient.localMultiplicity_compactifiedQuotientMap_ofCusp_eq_widthIndex]
+    source: tauceti
+    match: same
+    note: >-
+      The first theorem is item (1), and the next two are item (2). In Lean, item
+      (3) is stated for the map of the compactified quotients: the sum of its
+      multiplicities at the cusps over a given cusp is the index, and the
+      multiplicity is the index of the stabilisers by the last theorem.
+    checked: 2026-12-25
+
+prop:cusp-coordinate:
+  - decl: [TauCeti.Subgroup.CuspDatum.qCoordinate, TauCeti.Subgroup.CuspDatum.isOpenQuotientMap_qCoordinate, TauCeti.Subgroup.CuspDatum.mdifferentiable_qCoordinate, TauCeti.Subgroup.CuspDatum.hasDerivAt_coordinate, TauCeti.Subgroup.CuspDatum.orbitRel_iff_qCoordinate_eq, TauCeti.Subgroup.CuspDatum.norm_qCoordinate_lt_iff, TauCeti.Subgroup.CuspDatum.quotientMk_eq_iff_qCoordinate_eq, TauCeti.Subgroup.CuspDatum.coordinate_pow_eq]
+    source: tauceti
+    match: same
+    note: >-
+      The first five declarations are item (1). qCoordinate has its values in the
+      unit disc without 0, and coordinate is the same function with values in ℂ. The
+      last three theorems are items (2), (3), and (4).
+    checked: 2026-12-25
+
+thm:cusps-ideal-vertices:
+  - decl: [TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.isCuspPoint_of_vertex_eq_inr, TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.exists_vertex_eq_inr_smul_of_isCuspPoint, TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.idealVertexCycleEquiv, TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.natCard_cuspOrbit]
+    source: tauceti
+    match: same
+    note: >-
+      The first two theorems are item (1). The third declaration is a bijection from
+      the set of the cycles of ideal vertices onto the set of the classes of cusps,
+      which is item (2). The hypotheses are that the isometries of the side pairing
+      belong to Γ, that the images of P are locally finite, and that their interiors
+      are disjoint.
+    checked: 2026-12-25
+
+ex:modular-group-cusps:
+  - decl: [Subgroup.isCuspPoint_map_sl2zToPSL2R_iff_rat, TauCeti.ModularGroup.instUniqueCuspOrbit, TauCeti.ModularGroup.cuspDatumInfty_width]
+    source: tauceti
+    match: partial
+    note: >-
+      The cusps of a subgroup of finite index of the modular group are ∞ and the
+      rational numbers, the modular group has one class of cusps, and the width of ∞
+      is 1. The discs that touch the real axis are not part of these declarations.
+    checked: 2026-12-25
+
+ex:congruence-subgroup-cusps:
+  - decl: [TauCeti.isCuspPoint_Gamma_iff_rat, TauCeti.isCuspPoint_Gamma0_iff_rat, TauCeti.cuspDatumInftyGamma_width, TauCeti.mul_card_cuspOrbit_Gamma, TauCeti.card_cuspOrbit_Gamma_two, TauCeti.cuspDatumGamma0_width, TauCeti.cuspWidthGamma0_def, CongruenceSubgroup.Gamma0_prime_index]
+    source: tauceti
+    match: partial
+    note: >-
+      The cusps and the widths of the two groups, the number of cusps of Γ(N), and
+      the index of Γ₀(p). The groups are defined as subgroups of SL(2, ℤ), and their
+      images in PSL(2, ℝ) are used. That Γ₀(p) has two cusps is not among these
+      declarations.
+    checked: 2026-12-25
+
+thm:jorgensen-inequality:
+  - decl: Subgroup.one_le_abs_trace_sq_sub_four_add_abs_trace_commutatorElement_sub_two
+    source: tauceti
+    match: same
+    note: >-
+      ⁅A, B⁆ is the commutator ABA⁻¹B⁻¹. The cases in which A is hyperbolic,
+      elliptic, or parabolic are separate theorems in the same file.
+    checked: 2026-12-25
+
+prop:elliptic-point-distance:
+  - decl: Subgroup.one_le_four_sub_trace_sq_mul_cosh_sq_of_smul_eq_self
+    source: tauceti
+    match: same
+    note: >-
+      The same inequality. The element g of the page is B in Lean.
+    checked: 2026-12-25
+
+lem:displacement-traces:
+  - decl: [Matrix.SpecialLinearGroup.trace_sq_sub_four_le, Matrix.SpecialLinearGroup.abs_trace_commutatorElement_sub_two_le]
+    source: tauceti
+    match: same
+    note: >-
+      The two inequalities, for matrices in SL(2, ℝ).
+    checked: 2026-12-25
+
+thm:margulis-lemma-fuchsian:
+  - decl: Subgroup.conj_eq_or_conj_eq_inv_of_dist_le
+    source: tauceti
+    match: same
+    note: >-
+      The same statement, with g and h for f and g.
+    checked: 2026-12-25
+
+thm:short-hyperbolic-elements:
+  - decl: [Subgroup.IsCofinite.exists_pos_le_dist_smul_of_two_lt_abs_trace, Subgroup.IsCofinite.exists_pos_exists_smul_eq_or_isParabolic_of_dist_smul_lt]
+    source: tauceti
+    match: same
+    note: >-
+      The hyperbolic elements are those whose trace has an absolute value greater
+      than 2. The second theorem is the last sentence of the page.
+    checked: 2026-12-25
+
+thm:finitely-many-elliptic-orbits:
+  - decl: [Subgroup.IsCofinite.finite_ellipticOrbits, Subgroup.IsCofinite.exists_pos_le_dist_smul_of_smul_eq_self]
+    source: tauceti
+    match: same
+    note: >-
+      ellipticOrbits is the set of the orbits of points with a nontrivial
+      stabiliser. The second theorem is item (2).
+    checked: 2026-12-25
+
+def:thick-part:
+  - decl: [TauCeti.thickPart, TauCeti.smul_mem_thickPart_iff]
+    source: tauceti
+    match: definition
+    note: >-
+      For a group that acts on a metric space. The invariance is the second
+      declaration, for an action by isometries.
+    checked: 2026-12-25
+
+thm:thick-part-compact:
+  - decl: [Subgroup.IsCofinite.isBounded_dirichletDomain_inter_thickPart, TauCeti.isClosed_thickPart, Subgroup.IsCofinite.isCompact_image_thickPart]
+    source: tauceti
+    match: same
+    note: >-
+      The first theorem says that the intersection is bounded. It is closed by the
+      second one, so it is compact. The third theorem is the statement on the
+      quotient.
+    checked: 2026-12-25
+
+def:limit-set-fuchsian:
+  - decl: [Subgroup.limitSet, Subgroup.coe_mem_limitSet_iff, Subgroup.infty_mem_limitSet_iff]
+    source: tauceti
+    match: definition
+    note: >-
+      For every subgroup of PSL(2, ℝ), as the set of the points of OnePoint ℝ in the
+      closure of the orbit of i. The two theorems describe the points of ℝ and the
+      point ∞ of this set.
+    checked: 2026-12-25
+
+prop:limit-set-properties:
+  - decl: [Subgroup.limitSet_eq_idealBoundary_orbit, Subgroup.isClosed_limitSet, Subgroup.limitSet_conjAct_smul, Subgroup.smul_limitSet, Subgroup.limitSet_mono, Subgroup.limitSet_eq_empty_of_finite]
+    source: tauceti
+    match: same
+    note: >-
+      The first two theorems are items (1) and (2), the next two are item (3), and
+      the last two are items (4) and (5). Lean does not suppose that the group is
+      discrete.
+    checked: 2026-12-25
+
+prop:limit-set-fixed-points:
+  - decl: [Subgroup.limitSet_zpowers_of_isParabolic, Subgroup.limitSet_zpowers_of_two_lt_abs_trace, Subgroup.mem_limitSet_of_smul_eq, Subgroup.IsCuspPoint.mem_limitSet, Subgroup.infinite_limitSet_of_isParabolic]
+    source: tauceti
+    match: same
+    note: >-
+      The first two theorems are item (1), the next two are item (2), and the last
+      one is item (3). The hyperbolic elements are those whose trace has an absolute
+      value greater than 2.
+    checked: 2026-12-25
+
+thm:finite-coarea-first-kind:
+  - decl: Subgroup.limitSet_eq_univ_of_dense_setOf_isCuspPoint
+    source: tauceti
+    match: partial
+    note: >-
+      Only the step from the density of the cusps to the statement that the limit
+      set is all of ∂ℍ.
+    checked: 2026-12-25
+
+ex:limit-set-modular-group:
+  - decl: [TauCeti.ModularGroup.limitSet_psl2zToPSL2RRange, Subgroup.limitSet_map_sl2zToPSL2R]
+    source: tauceti
+    match: same
+    note: >-
+      The modular group and its subgroups of finite index.
+    checked: 2026-12-25
+
+thm:fuchsian-quotient-riemann-surface:
+  - decl: [Subgroup.instChartedSpaceOrbitRelQuotient, Subgroup.instIsManifoldOrbitRelQuotient, Subgroup.mdifferentiable_quotientMk, Subgroup.localMultiplicity_quotientMk, Subgroup.mdifferentiableAt_of_eventually_mdifferentiableAt_comp_quotientMk]
+    source: tauceti
+    match: same
+    note: >-
+      The first two declarations are the atlas and the statement that its transition
+      maps are analytic, for a group that acts properly discontinuously. With the
+      third one they are item (1). The last two theorems are items (2) and (3), and
+      item (3) holds for maps into every complex manifold.
+    checked: 2026-12-25
+
+def:compactified-quotient:
+  - decl: [Subgroup.CompactifiedQuotient, Subgroup.CompactifiedQuotient.cuspNhd, Subgroup.CompactifiedQuotient.isOpen_iff]
+    source: tauceti
+    match: definition
+    note: >-
+      An inductive type with one constructor for the orbits in ℍ and one for the
+      classes of cusps. The open sets are described by the last declaration, as on
+      the page.
+    checked: 2026-12-25
+
+thm:compactified-quotient-riemann-surface:
+  - decl: [Subgroup.CompactifiedQuotient.instT2Space, Subgroup.CompactifiedQuotient.instConnectedSpace, Subgroup.CompactifiedQuotient.instSecondCountableTopology, Subgroup.CompactifiedQuotient.isOpenEmbedding_ofQuotient, Subgroup.CompactifiedQuotient.dense_range_ofQuotient, Subgroup.CompactifiedQuotient.cuspChart, Subgroup.CompactifiedQuotient.cuspChart_target, Subgroup.CompactifiedQuotient.cuspChart_ofQuotient_mk, Subgroup.CompactifiedQuotient.instChartedSpace, Subgroup.CompactifiedQuotient.instIsManifold]
+    source: tauceti
+    match: same
+    note: >-
+      The first five declarations are item (1), the next three are item (2), and the
+      last two are item (3). cuspChart is a homeomorphism from the open set cuspNhd
+      D A onto the disc whose radius is cuspRadius D A.
+    checked: 2026-12-25
+
+thm:compactified-quotient-compact:
+  - decl: [Subgroup.IsCofinite.compactSpace_compactifiedQuotient, Subgroup.compactSpace_quotient_iff_isCofinite_and_isEmpty_cuspOrbit]
+    source: tauceti
+    match: same
+    note: >-
+      The first theorem is the statement of the page. The second one says that the
+      quotient Γ\ℍ itself is compact if and only if Γ has finite coarea and no
+      cusps.
+    checked: 2026-12-25
+
+def:fuchsian-signature:
+  - decl: [TauCeti.RiemannSurface.genus, Subgroup.ellipticOrbits, Subgroup.CuspOrbit]
+    source: tauceti
+    match: definition
+    note: >-
+      Lean does not have the signature as an object of its own. Its theorems use the
+      genus, which is defined by the Euler characteristic as (2 - χ)/2, the set of
+      the orbits with nontrivial stabilisers, the orders of these stabilisers, and
+      the number of classes of cusps.
+    checked: 2026-12-25
+
+thm:fuchsian-signature-area:
+  - decl: [Subgroup.IsCofinite.covolume_eq_two_pi_mul_signature, Subgroup.IsCofinite.two_mul_genus_compactifiedQuotient_sub_two_add_pos]
+    source: tauceti
+    match: same
+    note: >-
+      The sum runs over the set of the orbits with nontrivial stabilisers. The
+      second theorem says that the number in the brackets is positive.
+    checked: 2026-12-25
+
+prop:triangle-group-signature:
+  - decl: [TauCeti.UpperHalfPlane.ConvexPolygon.genus_compactifiedQuotient_triangleGroup, TauCeti.UpperHalfPlane.ConvexPolygon.natCard_ellipticOrbits_triangleGroup, TauCeti.UpperHalfPlane.ConvexPolygon.natCard_cuspOrbit_triangleGroup, TauCeti.UpperHalfPlane.ConvexPolygon.natCard_stabilizer_of_doubleTriangle_of_eq_elliptic]
+    source: tauceti
+    match: same
+    note: >-
+      The genus is 0, the orbits with nontrivial stabilisers correspond to the
+      finite numbers among p, q, r, and the cusps to those that are ∞. The last
+      theorem gives the orders of the stabilisers.
+    checked: 2026-12-25
+
+thm:least-coarea:
+  - decl: [Subgroup.pi_div_twentyOne_le_covolume, Subgroup.IsCofinite.covolume_eq_pi_div_twentyOne_iff, TauCeti.isLeast_covolume, Subgroup.pi_div_three_le_covolume, Subgroup.IsCofinite.covolume_eq_pi_div_three_iff, TauCeti.isLeast_covolume_of_nonempty_cuspOrbit, TauCeti.ModularGroup.covolume_psl2zToPSL2RRange]
+    source: tauceti
+    match: same
+    note: >-
+      The first three theorems are item (1), and the others are item (2). The
+      conditions on the signature are stated for the genus, the number of cusps, and
+      the number of the orbits with stabilisers of each order.
+    checked: 2026-12-25
+
+thm:riemann-hurwitz-fuchsian:
+  - decl: [Subgroup.CompactifiedQuotient.mdifferentiable_compactifiedQuotientMap, Subgroup.CompactifiedQuotient.localMultiplicity_compactifiedQuotientMap_ofQuotient_eq_ellipticRamificationIndex, Subgroup.CompactifiedQuotient.localMultiplicity_compactifiedQuotientMap_ofCusp_cuspOrbitMk, Subgroup.fiberMultiplicitySum_compactifiedQuotientMap, TauCeti.Fuchsian.two_mul_genus_compactifiedQuotient_sub_two_eq_index_mul_add_ramificationDegree, TauCeti.Fuchsian.two_mul_genus_compactifiedQuotient_sub_two_eq_index_mul_add_interior_add_cusps]
+    source: tauceti
+    match: same
+    note: >-
+      The first three theorems are item (1), and the fourth one is item (2). The
+      other two are item (3). In the last one the sum is written with the indices of
+      the stabilisers, separately for the points of Δ\ℍ and for the cusps.
+    checked: 2026-12-25
+
+cor:genus-modular-subgroups:
+  - decl: [Subgroup.IsCofinite.eulerChar_sub_finsum_mem_ellipticOrbits_sub_cusps_eq_index_mul, Subgroup.IsCofinite.eulerChar_compactifiedQuotient_eq_two_sub_two_mul_genus, TauCeti.ModularGroup.genus_compactifiedQuotient, TauCeti.ModularGroup.finsum_mem_ellipticOrbits_psl2zToPSL2RRange, TauCeti.ModularGroup.instUniqueCuspOrbit, Subgroup.exists_smul_eq_of_card_stabilizer_ne_one]
+    source: tauceti
+    match: general
+    note: >-
+      The first theorem is for a subgroup Δ of finite index in any group Γ of finite
+      coarea: the number χ(X(Δ)) - Σ(1 - 1/m) - c(Δ) is the product of the index and
+      the same number for Γ. For the modular group the genus is 0, the sum is 7/6,
+      and there is one cusp, by the next declarations, so that this number is -1/6.
+      By the last theorem the orders of the nontrivial stabilisers are 2 and 3. The
+      formula of the page is this special case.
+    checked: 2026-12-25
+
+ex:signatures-modular-subgroups:
+  - decl: [TauCeti.card_cuspOrbit_Gamma_two, CongruenceSubgroup.Gamma0_prime_index]
+    source: tauceti
+    match: partial
+    note: >-
+      The number of cusps of Γ(2), and the index of Γ₀(p) for a prime number p.
+    checked: 2026-12-25

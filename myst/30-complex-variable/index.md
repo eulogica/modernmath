@@ -7,8 +7,9 @@ description: "Complex analysis and Riemann surfaces, including the Schwarz lemma
 
 This area of [ModernMath](#sec-modernmath) is the area 30-XX of MSC2020, the
 Mathematics Subject Classification. Its pages treat the holomorphic maps of the unit
-disc into itself, and the classification of Riemann surfaces up to conformal
-equivalence, measured by Borel reducibility.
+disc into itself, the classification of Riemann surfaces up to conformal
+equivalence, measured by Borel reducibility, and the Riemann surfaces and limit
+sets of Fuchsian groups.
 Permanent tags assigned in this area begin with I; items that already had a tag
 keep it.
 
@@ -21,11 +22,18 @@ automorphisms of the disc. *30Fxx Riemann surfaces* treats the
 [classification of Riemann surfaces](#sec-riemann-surfaces-classification),
 whose main result is that conformal equivalence of Riemann
 surfaces is Borel bireducible with the universal countable Borel equivalence
-relation.
+relation. It also treats the discrete groups of isometries of the hyperbolic plane,
+the Fuchsian groups: their [cusps](#sec-fuchsian-cusps), [Jørgensen's
+inequality and the thick part](#sec-jorgensen-inequality), their
+[limit sets](#sec-limit-sets-fuchsian), and the
+[compact Riemann surfaces that they define](#sec-fuchsian-riemann-surfaces),
+with the genus and the area.
 
 The Schwarz–Pick lemma says that holomorphic maps do not increase the hyperbolic distance
 of the disc. This distance is treated in the area Geometry, on the page on the
-[Poincaré disc](#sec-poincare-disc).
+[Poincaré disc](#sec-poincare-disc). The pages on Fuchsian groups rest on the fundamental
+domains and polygons of the same area, [](#sec-dirichlet-domains) and
+[](#sec-side-pairings).
 
 [](#sec-riemann-surfaces-classification) rests on the
 [countable Borel equivalence relations](#sec-countable-borel) and the
@@ -69,3 +77,6 @@ reducibility {cite:p}`HjorthKechris2000`. Their proof starts from the uniformisa
 
 The Schwarz lemma goes back to a paper of Schwarz of 1869–70 on conformal maps, and Carathéodory stated it for
 all bounded holomorphic functions in 1912 {cite:p}`Caratheodory1912`. Pick found the invariant form in 1915 {cite:p}`Pick1915`.
+
+Poincaré introduced the Fuchsian groups and their genus in the memoir of 1882 {cite:p}`Poincare1882`. The formula for the area in terms of the genus and the orders of the
+stabilisers, and the least possible area, are attributed to Siegel in Martin's survey {cite:p}`Martin2013`.
