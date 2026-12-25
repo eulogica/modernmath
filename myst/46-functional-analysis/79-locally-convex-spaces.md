@@ -508,7 +508,7 @@ The functional of {prf:ref}`def-minkowski-functional` has its origin in Minkowsk
 numbers. The book of 1896 studies distance functions on the space of $n$ dimensions that are
 compatible with translations and with positive multiples, among them those that satisfy the
 triangle inequality, together with the surface of the points at distance $1$ from the origin
-{cite:p}`Minkowski1896`.
+(Sections 1 and 7, pp. 1–2 and 9 of {cite}`Minkowski1896`).
 
 Dieudonné and Schwartz studied the complete metrizable spaces whose topology is defined by an
 increasing sequence of seminorms in 1949, as spaces $(\mathcal{F})$

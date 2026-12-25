@@ -365,7 +365,7 @@ the separation of a compact and a closed convex set Megginson refers to papers o
 
 Von Neumann introduced the weak topology on Hilbert space in 1929
 {cite:p}`vonNeumann1929Algebra`, and Bourbaki in 1938 and Alaoglu in 1940 studied the weak
-topologies of normed spaces ({cite}`Bourbaki1938`; {cite}`Alaoglu1940`). In 1942 Dieudonné
+topologies of normed spaces (pp. 1702–1704 of {cite}`Bourbaki1938`; {cite}`Alaoglu1940`). In 1942 Dieudonné
 started from two vector spaces and a bilinear form that separates the points of both, defined
 the weak topologies $\sigma(E,F)$ and $\sigma(F,E)$, identified their continuous linear
 functionals as in {prf:ref}`thm-weak-dual-representation`, and proved that the weak closure of a
