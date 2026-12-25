@@ -13,8 +13,8 @@ Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes;
 [front page](#sec-modernmath) shows these groups, and the
 [tree of ModernMath](https://modernmath.com/msc/17-XX/) shows the area with its sub-areas and
 subjects. *17Bxx Lie algebras and Lie superalgebras* treats [Lie algebras with their ideals,
-modules, and derivations](#sec-lie-algebras), [solvable and nilpotent Lie algebras with the
-theorems of Engel and Lie](#sec-solvable-lie-algebras), [the Killing form, Cartan's criteria,
+modules, and derivations](#sec-lie-algebras), [solvable and nilpotent Lie algebras with
+Engel's theorem and Lie's theorem](#sec-solvable-lie-algebras), [the Killing form, Cartan's criteria,
 and semisimple Lie algebras](#sec-semisimple-lie-algebras), and [universal enveloping algebras
 with the Poincaré–Birkhoff–Witt theorem](#sec-enveloping-algebras-lie).
 
