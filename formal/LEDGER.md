@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 9801 | 586 | 0 | 10387 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 9963 | 586 | 0 | 10549 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -215,7 +215,7 @@ group.
 | `AlgEquiv.spectrum_eq` | Mathlib | theorem | `Mathlib/Algebra/Algebra/Spectrum/Basic.lean`, line 442 | `prop:spectrum-homomorphisms` | Mathlib |  |
 | `AlgHom.apply_mem_spectrum` | Mathlib | theorem | `Mathlib/Algebra/Algebra/Spectrum/Basic.lean`, line 430 | `prop:spectrum-homomorphisms` | Mathlib |  |
 | `AlgHom.norm_toStrongDual_toNonUnitalAlgHom` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/Spectrum.lean`, line 831 | `prop:characters-contractive`, `thm:characters` | Mathlib |  |
-| `AlgHom.spectrum_apply_subset` | Mathlib | theorem | `Mathlib/Algebra/Algebra/Spectrum/Basic.lean`, line 416 | `prop:spectrum-homomorphisms` | Mathlib |  |
+| `AlgHom.spectrum_apply_subset` | Mathlib | theorem | `Mathlib/Algebra/Algebra/Spectrum/Basic.lean`, line 416 | `prop:functional-calculus-homomorphisms`, `prop:spectrum-homomorphisms` | Mathlib |  |
 | `AntilipschitzWith` | Mathlib | def | `Mathlib/Topology/MetricSpace/Antilipschitz.lean`, line 39 | `def:invertible-operator`, `def:lipschitz-map` | Mathlib |  |
 | `AntilipschitzWith.comp` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Antilipschitz.lean`, line 126 | `prop:antilipschitz-maps` | Mathlib |  |
 | `AntilipschitzWith.ediam_preimage_le` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Antilipschitz.lean`, line 115 | `prop:antilipschitz-maps` | Mathlib |  |
@@ -415,17 +415,96 @@ group.
 | `Bundle.Trivialization.tendsto_nhds_iff` | Mathlib | theorem | `Mathlib/Topology/FiberBundle/Trivialization.lean`, line 520 | `prop:fibre-bundle-continuity` | Mathlib |  |
 | `Bundle.Trivialization.transFiberHomeomorph` | Mathlib | def | `Mathlib/Topology/FiberBundle/Trivialization.lean`, line 737 | `prop:products-of-fibre-bundles` | Mathlib |  |
 | `Bundle.zeroSection` | Mathlib | def | `Mathlib/Topology/VectorBundle/Basic.lean`, line 354 | `prop:vector-bundle-fibres` | Mathlib |  |
+| `CFC.abs` | Mathlib | def | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean`, line 45 | `def:absolute-value-cstar` | Mathlib |  |
+| `CFC.abs_eq_cfcₙ_coe_norm` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean`, line 191 | `prop:absolute-value-normal` | Mathlib |  |
+| `CFC.abs_mul_abs` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean`, line 63 | `prop:absolute-value-cstar-rules` | Mathlib |  |
+| `CFC.abs_nonneg` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean`, line 52 | `prop:absolute-value-cstar-rules` | Mathlib |  |
+| `CFC.abs_of_nonneg` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean`, line 119 | `prop:absolute-value-cstar-rules` | Mathlib |  |
+| `CFC.abs_smul` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean`, line 182 | `prop:absolute-value-cstar-rules` | Mathlib |  |
+| `CFC.abs_star` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean`, line 54 | `prop:absolute-value-normal` | Mathlib |  |
+| `CFC.commute_abs_self` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean`, line 91 | `prop:absolute-value-normal` | Mathlib |  |
+| `CFC.concaveOn_cfcₙ_rpowIntegrand₀₁` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/IntegralRepresentation.lean`, line 718 | `cor:resolvent-functions` | Mathlib |  |
+| `CFC.concaveOn_log` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Order.lean`, line 106 | `thm:logarithm-operator-monotone` | Mathlib |  |
+| `CFC.concaveOn_nnrpow` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Order.lean`, line 106 | `thm:powers-operator-convex` | Mathlib |  |
+| `CFC.concaveOn_rpow` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Order.lean`, line 151 | `thm:powers-operator-convex` | Mathlib |  |
+| `CFC.continuousOn_log` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean`, line 178 | `thm:logarithm-exponential` | Mathlib |  |
+| `CFC.continuousOn_nnrpow` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Isometric.lean`, line 63 | `thm:powers-rules` | Mathlib |  |
+| `CFC.continuousOn_rpow` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Isometric.lean`, line 88 | `thm:powers-rules` | Mathlib |  |
+| `CFC.continuous_abs` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean`, line 293 | `prop:absolute-value-cstar-rules` | Mathlib |  |
+| `CFC.exists_measure_nnrpow_eq_integral_cfcₙ_rpowIntegrand₀₁` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/IntegralRepresentation.lean`, line 545 | `prop:power-integrals-elements` | Mathlib |  |
+| `CFC.exists_measure_nnrpow_eq_integral_cfcₙ_rpowIntegrand₁₂` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/IntegralRepresentation.lean`, line 589 | `prop:power-integrals-elements` | Mathlib |  |
+| `CFC.exists_measure_rpow_eq_integral_cfc_rpowIntegrand₁₀` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/IntegralRepresentation.lean`, line 644 | `prop:power-integrals-elements` | Mathlib |  |
+| `CFC.exists_pos_algebraMap_le_iff` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean`, line 133 | `thm:positive-invertible` | Mathlib |  |
+| `CFC.exp_eq_normedSpace_exp` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean`, line 68 | `prop:functional-calculus-power-series` | Mathlib |  |
+| `CFC.exp_log` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean`, line 170 | `thm:logarithm-exponential` | Mathlib |  |
+| `CFC.isUnit_rpow_iff` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 544 | `thm:powers-rules` | Mathlib |  |
+| `CFC.log` | Mathlib | def | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean`, line 120 | `def:logarithm-positive` | Mathlib |  |
+| `CFC.log_algebraMap` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean`, line 130 | `prop:logarithm-rules` | Mathlib |  |
+| `CFC.log_exp` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean`, line 163 | `thm:logarithm-exponential` | Mathlib |  |
+| `CFC.log_monotoneOn` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Order.lean`, line 80 | `thm:logarithm-operator-monotone` | Mathlib |  |
+| `CFC.log_pow'` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean`, line 156 | `prop:logarithm-rules` | Mathlib |  |
+| `CFC.log_smul'` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean`, line 143 | `prop:logarithm-rules` | Mathlib |  |
+| `CFC.monotoneOn_cfcₙ_rpowIntegrand₀₁` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/IntegralRepresentation.lean`, line 700 | `cor:resolvent-functions` | Mathlib |  |
+| `CFC.monotone_nnrpow` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Order.lean`, line 64 | `thm:loewner-heinz` | Mathlib |  |
+| `CFC.monotone_rpow` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Order.lean`, line 132 | `thm:loewner-heinz` | Mathlib |  |
+| `CFC.monotone_sqrt` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Order.lean`, line 79 | `thm:loewner-heinz` | Mathlib |  |
+| `CFC.negPart_nonneg` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/PosPart/Basic.lean`, line 143 | `cor:positive-decomposition` | Mathlib |  |
+| `CFC.nnrpow` | Mathlib | def | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 86 | `def:powers-positive` | Mathlib |  |
+| `CFC.nnrpow_add` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 110 | `thm:powers-rules` | Mathlib |  |
+| `CFC.nnrpow_inv_eq` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 168 | `thm:powers-rules` | Mathlib |  |
+| `CFC.nnrpow_nnrpow` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 147 | `thm:powers-rules` | Mathlib |  |
+| `CFC.norm_abs` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean`, line 314 | `prop:absolute-value-cstar-rules` | Mathlib |  |
+| `CFC.norm_nnrpow` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Isometric.lean`, line 45 | `thm:powers-rules` | Mathlib |  |
+| `CFC.posPart_add_negPart` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean`, line 131 | `thm:positive-negative-parts` | Mathlib |  |
+| `CFC.posPart_mul_negPart` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/PosPart/Basic.lean`, line 57 | `cor:positive-decomposition`, `thm:positive-negative-parts` | Mathlib |  |
+| `CFC.posPart_negPart_unique` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/PosPart/Basic.lean`, line 231 | `thm:positive-negative-parts` | Mathlib |  |
+| `CFC.posPart_nonneg` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/PosPart/Basic.lean`, line 138 | `cor:positive-decomposition` | Mathlib |  |
+| `CFC.posPart_sub_negPart` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/PosPart/Basic.lean`, line 76 | `cor:positive-decomposition`, `thm:positive-negative-parts` | Mathlib |  |
+| `CFC.quasispectrum_abs` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean`, line 204 | `prop:absolute-value-normal` | Mathlib |  |
+| `CFC.rpow` | Mathlib | def | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 394 | `def:powers-positive` | Mathlib |  |
+| `CFC.rpow_add` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 451 | `thm:powers-rules` | Mathlib |  |
+| `CFC.rpow_neg` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 510 | `thm:powers-rules` | Mathlib |  |
+| `CFC.rpow_rpow` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 460 | `thm:powers-rules` | Mathlib |  |
+| `CFC.spectrum_rpow` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 537 | `thm:powers-rules` | Mathlib |  |
+| `CFC.sqrt` | Mathlib | def | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 229 | `cor:square-root` | Mathlib |  |
+| `CFC.sqrt_le_sqrt` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Order.lean`, line 90 | `rem:squares-not-monotone` | Mathlib |  |
+| `CFC.sqrt_mul_sqrt_self` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 258 | `cor:square-root` | Mathlib |  |
+| `CFC.sqrt_nonneg` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 232 | `cor:square-root` | Mathlib |  |
+| `CFC.sqrt_unique` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 276 | `cor:square-root`, `prop:absolute-value-cstar-rules` | Mathlib |  |
+| `CFC.tendsto_cfc_rpow_sub_one_log` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Order.lean`, line 44 | `prop:logarithm-limit` | Mathlib |  |
 | `CStarAlgebra` | Mathlib | class | `Mathlib/Analysis/CStarAlgebra/Classes.lean`, line 37 | `def:cstar-algebra` | Mathlib |  |
+| `CStarAlgebra.antitoneOn_ringInverse` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean`, line 411 | `prop:inverse-operator-convex` | Mathlib |  |
 | `CStarAlgebra.approximateUnit` | Mathlib | def | `Mathlib/Analysis/CStarAlgebra/ApproximateUnit.lean`, line 217 | `thm:approximate-unit` | Mathlib |  |
+| `CStarAlgebra.convexOn_ringInverse` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/RingInverseOrder.lean`, line 39 | `prop:inverse-operator-convex`, `thm:powers-operator-convex` | Mathlib |  |
+| `CStarAlgebra.convexOn_ringInverse_algebraMap_add` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/RingInverseOrder.lean`, line 94 | `cor:resolvent-functions` | Mathlib |  |
 | `CStarAlgebra.directedOn_nonneg_ball` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ApproximateUnit.lean`, line 104 | `thm:approximate-unit` | Mathlib |  |
 | `CStarAlgebra.exists_sum_four_nonneg` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/SpecialFunctions/PosPart.lean`, line 63 | `lem:four-positive-elements` | Mathlib |  |
 | `CStarAlgebra.exists_sum_four_unitary` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Unitary/Span.lean`, line 88 | `cor:four-unitaries` | Mathlib |  |
 | `CStarAlgebra.hasBasis_approximateUnit` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ApproximateUnit.lean`, line 222 | `thm:approximate-unit` | Mathlib |  |
 | `CStarAlgebra.increasingApproximateUnit` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ApproximateUnit.lean`, line 324 | `thm:approximate-unit` | Mathlib |  |
+| `CStarAlgebra.inv_le_inv` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean`, line 339 | `lem:inverse-order` | Mathlib |  |
+| `CStarAlgebra.inv_le_inv_iff` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean`, line 354 | `lem:inverse-order` | Mathlib |  |
+| `CStarAlgebra.isBounded_of_bddAbove_of_bddBelow` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean`, line 514 | `prop:positive-cone-closed` | Mathlib |  |
+| `CStarAlgebra.isClosed_nonneg` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean`, line 522 | `prop:positive-cone-closed` | Mathlib |  |
 | `CStarAlgebra.isMulCommutative_nonUnital_adjoin` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Fuglede.lean`, line 206 | `thm:commuting-normal-elements` | Mathlib |  |
 | `CStarAlgebra.isMulCommutative_nonUnital_adjoin_pair` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Fuglede.lean`, line 211 | `thm:commuting-normal-elements` | Mathlib |  |
+| `CStarAlgebra.isStrictlyPositive_tfae` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 804 | `thm:positive-invertible` | Mathlib |  |
+| `CStarAlgebra.mul_self_le_of_nonneg_of_norm_le_one` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean`, line 613 | `prop:powers-contraction` | Mathlib |  |
+| `CStarAlgebra.nnrpow_le_nnrpow_of_nonneg_of_norm_le_one` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean`, line 596 | `prop:powers-contraction` | Mathlib |  |
 | `CStarAlgebra.nonneg_iff_eq_star_mul_self` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 375 | `prop:positive-spectrum` | Mathlib |  |
+| `CStarAlgebra.nonneg_iff_exists_isSelfAdjoint_and_eq_mul_self` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 373 | `lem:positivity-criteria` | Mathlib |  |
+| `CStarAlgebra.norm_le_iff_le_algebraMap` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean`, line 208 | `cor:spectral-bounds` | Mathlib |  |
+| `CStarAlgebra.norm_le_norm_of_le_of_nonneg` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean`, line 440 | `prop:order-norm` | Mathlib |  |
+| `CStarAlgebra.norm_mem_spectrum_of_nonneg` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean`, line 204 | `cor:spectral-bounds` | Mathlib |  |
+| `CStarAlgebra.norm_or_neg_norm_mem_spectrum` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean`, line 186 | `cor:spectral-bounds` | Mathlib |  |
+| `CStarAlgebra.norm_posPart_mono` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean`, line 478 | `prop:order-norm` | Mathlib |  |
+| `CStarAlgebra.norm_sub_le_max_of_nonneg` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean`, line 507 | `prop:order-norm` | Mathlib |  |
+| `CStarAlgebra.pow_monotone` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean`, line 639 | `prop:powers-contraction` | Mathlib |  |
+| `CStarAlgebra.rpow_neg_one_le_rpow_neg_one` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean`, line 380 | `thm:loewner-heinz` | Mathlib |  |
 | `CStarAlgebra.span_unitary` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Unitary/Span.lean`, line 108 | `cor:four-unitaries` | Mathlib |  |
+| `CStarAlgebra.spectralOrder` | Mathlib | def | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Basic.lean`, line 358 | `prop:positive-cone-closed` | Mathlib |  |
+| `CStarAlgebra.spectralOrderedRing` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Basic.lean`, line 379 | `thm:astar-a-positive` | Mathlib |  |
+| `CStarAlgebra.star_left_conjugate_le_norm_smul` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean`, line 463 | `prop:order-norm` | Mathlib |  |
 | `CStarAlgebra.toReal_spectralRadius_star_mul_self_eq_norm_sq` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/Spectrum.lean`, line 158 | `cor:unique-norm` | Mathlib |  |
 | `CStarMatrix` | Mathlib | def | `Mathlib/Analysis/CStarAlgebra/CStarMatrix.lean`, line 45 | `def:matrices-over-cstar-algebra` | Mathlib |  |
 | `CStarMatrix.inner_toCLM_conjTranspose_left` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/CStarMatrix.lean`, line 568 | `thm:matrices-cstar-algebra` | Mathlib |  |
@@ -817,11 +896,16 @@ group.
 | `Combinatorics.Subspace.exists_mono_in_high_dimension_fin` | Mathlib | theorem | `Mathlib/Combinatorics/HalesJewett.lean`, line 504 | `thm:hales-jewett-multidimensional` | Mathlib |  |
 | `Combinatorics.Subspace.toFun` | Mathlib | def | `Mathlib/Combinatorics/HalesJewett.lean`, line 106 | `def:combinatorial-line` | Mathlib |  |
 | `Combinatorics.exists_mono_homothetic_copy` | Mathlib | theorem | `Mathlib/Combinatorics/HalesJewett.lean`, line 459 | `cor:homothetic-copies`, `thm:van-der-waerden` | Mathlib |  |
+| `Commute.cfc` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Commute.lean`, line 76 | `prop:functional-calculus-commutation` | Mathlib |  |
+| `Commute.cfcAbs_cfcAbs` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean`, line 86 | `prop:absolute-value-normal` | Mathlib |  |
+| `Commute.cfcAbs_mul_eq` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean`, line 95 | `prop:absolute-value-normal` | Mathlib |  |
+| `Commute.cfcₙ` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Commute.lean`, line 161 | `prop:functional-calculus-commutation` | Mathlib |  |
 | `Commute.expUnitary` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/Exponential.lean`, line 61 | `lem:exponential-self-adjoint` | Mathlib |  |
 | `Commute.expUnitary_add` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/Exponential.lean`, line 55 | `lem:exponential-self-adjoint` | Mathlib |  |
 | `Commute.exp_right` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/Exponential.lean`, line 229 | `prop:exponential-homomorphisms` | Mathlib |  |
 | `Commute.gelfandRadius_add_le` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean`, line 186 | `prop:gelfand-radius-commuting` | Mathlib |  |
 | `Commute.gelfandRadius_mul_le` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean`, line 197 | `prop:gelfand-radius-commuting` | Mathlib |  |
+| `Commute.mul_nonneg` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Instances.lean`, line 432 | `prop:powers-commuting` | Mathlib |  |
 | `CompHaus.projectivePresentation` | Mathlib | def | `Mathlib/Topology/Category/CompHaus/Projective.lean`, line 60 | `prop:projective-compact-spaces` | Mathlib |  |
 | `CompHaus.projective_ultrafilter` | Mathlib | instance | `Mathlib/Topology/Category/CompHaus/Projective.lean`, line 39 | `prop:projective-compact-spaces` | Mathlib |  |
 | `CompactCoherentification` | Mathlib | def | `Mathlib/Topology/Compactness/CompactlyCoherentSpace.lean`, line 123 | `def:compact-coherentification` | Mathlib |  |
@@ -1025,6 +1109,7 @@ group.
 | `ContextFreeRule.rewrites_iff` | Mathlib | theorem | `Mathlib/Computability/ContextFreeGrammar.lean`, line 104 | `def:context-free-grammar` | Mathlib |  |
 | `Continuous` | Mathlib | structure | `Mathlib/Topology/Defs/Basic.lean`, line 158 | `def:continuous-map` | Mathlib |  |
 | `Continuous.aestronglyMeasurable` | Mathlib | theorem | `Mathlib/MeasureTheory/Function/StronglyMeasurable/AEStronglyMeasurable.lean`, line 241 | `prop:strongly-measurable-operations` | Mathlib |  |
+| `Continuous.cfc_fun` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Continuity.lean`, line 140 | `cor:functional-calculus-parameters` | Mathlib |  |
 | `Continuous.clm_apply` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/BoundedLinearMaps.lean`, line 471 | `lem:operator-norm-continuity` | Mathlib |  |
 | `Continuous.clm_bundle_apply` | Mathlib | lemma | `Mathlib/Topology/VectorBundle/Hom.lean`, line 453 | `thm:bundle-of-linear-maps` | Mathlib |  |
 | `Continuous.clm_comp` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/BoundedLinearMaps.lean`, line 448 | `lem:operator-norm-continuity` | Mathlib |  |
@@ -1361,6 +1446,9 @@ group.
 | `ContinuousMulEquiv.piUnits` | Mathlib | def | `Mathlib/Topology/Algebra/Group/Units.lean`, line 41 | `prop:units-products` | Mathlib |  |
 | `ContinuousMulEquiv.quotientKerEquivRange` | Mathlib | def | `Mathlib/Topology/Maps/Strict/Group.lean`, line 66 | `prop:strict-morphisms` | Mathlib |  |
 | `ContinuousOn` | Mathlib | def | `Mathlib/Topology/Defs/Filter.lean`, line 194 | `def:relative-continuity` | Mathlib |  |
+| `ContinuousOn.cfc` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Continuity.lean`, line 314 | `cor:functional-calculus-continuous-sets` | Mathlib |  |
+| `ContinuousOn.cfc'` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Continuity.lean`, line 327 | `cor:functional-calculus-continuous-sets` | Mathlib |  |
+| `ContinuousOn.cfc_of_mem_nhdsSet` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Continuity.lean`, line 344 | `cor:functional-calculus-continuous-sets` | Mathlib |  |
 | `ContinuousOn.comp` | Mathlib | theorem | `Mathlib/Topology/ContinuousOn.lean`, line 511 | `prop:relative-continuity` | Mathlib |  |
 | `ContinuousOn.image_Icc` | Mathlib | theorem | `Mathlib/Topology/Order/Compact.lean`, line 546 | `prop:extreme-values-order` | Mathlib |  |
 | `ContinuousOn.isSeparable_image` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Pseudo/Basic.lean`, line 275 | `prop:separable-pseudometrizable` | Mathlib |  |
@@ -3497,6 +3585,7 @@ group.
 | `IsGenericPoint.mem_closed_set_iff` | Mathlib | theorem | `Mathlib/Topology/Sober.lean`, line 87 | `prop:generic-points` | Mathlib |  |
 | `IsGenericPoint.mem_open_set_iff` | Mathlib | theorem | `Mathlib/Topology/Sober.lean`, line 81 | `prop:generic-points` | Mathlib |  |
 | `IsGreatest.csSup_eq` | Mathlib | theorem | `Mathlib/Order/ConditionallyCompletePartialOrder/Basic.lean`, line 70 | `prop:supremum-ordinals` | Mathlib |  |
+| `IsGreatest.norm_cfc` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Isometric.lean`, line 72 | `prop:functional-calculus-rules` | Mathlib |  |
 | `IsGδ` | Mathlib | def | `Mathlib/Topology/GDelta/Basic.lean`, line 65 | `def:gdelta` | Mathlib |  |
 | `IsGδ.baireSpace_of_dense` | Mathlib | theorem | `Mathlib/Topology/Baire/Lemmas.lean`, line 86 | `prop:baire-subspaces` | Mathlib |  |
 | `IsGδ.baireSpace_of_t2Space_locallyCompactSpace` | Mathlib | theorem | `Mathlib/Topology/Baire/LocallyCompactRegular.lean`, line 66 | `thm:baire-locally-compact` | Mathlib |  |
@@ -3801,14 +3890,22 @@ group.
 | `IsRightUniformGroup.completeSpace_of_weaklyLocallyCompactSpace` | Mathlib | theorem | `Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean`, line 114 | `prop:locally-compact-complete` | Mathlib |  |
 | `IsSelfAdjoint` | Mathlib | def | `Mathlib/Algebra/Star/SelfAdjoint.lean`, line 54 | `def:cstar-algebra`, `def:self-adjoint-operator`, `def:unbounded-self-adjoint` | Mathlib |  |
 | `IsSelfAdjoint.adjoint_conj` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 378 | `prop:self-adjoint-symmetric` | Mathlib |  |
+| `IsSelfAdjoint.commute_cfc` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Commute.lean`, line 86 | `prop:functional-calculus-commutation` | Mathlib |  |
+| `IsSelfAdjoint.commute_cfcₙ` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Commute.lean`, line 171 | `prop:functional-calculus-commutation` | Mathlib |  |
 | `IsSelfAdjoint.conj_adjoint` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 371 | `prop:self-adjoint-symmetric` | Mathlib |  |
 | `IsSelfAdjoint.dense_domain` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/LinearPMap.lean`, line 240 | `def:unbounded-self-adjoint`, `prop:self-adjoint-closed` | Mathlib |  |
 | `IsSelfAdjoint.exp` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/Exponential.lean`, line 225 | `prop:exponential-involution` | Mathlib |  |
+| `IsSelfAdjoint.exp_nonneg` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean`, line 91 | `prop:functional-calculus-power-series`, `thm:logarithm-exponential` | Mathlib |  |
 | `IsSelfAdjoint.hasEigenvector_of_isMaxOn` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Rayleigh.lean`, line 278 | `thm:rayleigh-quotient` | Mathlib |  |
 | `IsSelfAdjoint.hasEigenvector_of_isMinOn` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Rayleigh.lean`, line 297 | `thm:rayleigh-quotient` | Mathlib |  |
 | `IsSelfAdjoint.isClosed` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/LinearPMap.lean`, line 339 | `prop:self-adjoint-closed` | Mathlib |  |
+| `IsSelfAdjoint.le_algebraMap_norm_self` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean`, line 155 | `cor:spectral-bounds` | Mathlib |  |
+| `IsSelfAdjoint.log` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean`, line 123 | `prop:logarithm-rules`, `thm:logarithm-exponential` | Mathlib |  |
 | `IsSelfAdjoint.map'` | Mathlib | lemma | `Mathlib/Algebra/Order/Star/Basic.lean`, line 534 | `prop:positive-map-bounded` | Mathlib |  |
 | `IsSelfAdjoint.mem_spectrum_eq_re` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/Spectrum.lean`, line 178 | `cor:spectrum-special`, `prop:positive-spectrum` | Mathlib |  |
+| `IsSelfAdjoint.neg_algebraMap_norm_le_self` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean`, line 163 | `cor:spectral-bounds` | Mathlib |  |
+| `IsSelfAdjoint.norm_eq_max_norm_posPart_negPart` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/PosPart/Isometric.lean`, line 44 | `thm:positive-negative-parts` | Mathlib |  |
+| `IsSelfAdjoint.norm_le_max_of_le_of_le` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean`, line 500 | `prop:order-norm` | Mathlib |  |
 | `IsSelfAdjoint.norm_pow_two_pow` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/Basic.lean`, line 291 | `prop:normal-norm` | Mathlib |  |
 | `IsSelfAdjoint.self_add_I_smul_cfcSqrt_sub_sq_mem_unitary` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Unitary/Span.lean`, line 37 | `prop:self-adjoint-contraction-unitary` | Mathlib |  |
 | `IsSelfAdjoint.smul_mem_skewAdjoint` | Mathlib | theorem | `Mathlib/Algebra/Star/SelfAdjoint.lean`, line 641 | `prop:exponential-involution` | Mathlib |  |
@@ -3860,7 +3957,7 @@ group.
 | `IsSpectralMap` | Mathlib | structure | `Mathlib/Topology/Spectral/Hom.lean`, line 42 | `def:spectral-map` | Mathlib |  |
 | `IsSpectralMap.comp` | Mathlib | theorem | `Mathlib/Topology/Spectral/Hom.lean`, line 58 | `prop:spectral-maps` | Mathlib |  |
 | `IsStarNormal` | Mathlib | class | `Mathlib/Algebra/Star/SelfAdjoint.lean`, line 59 | `def:cstar-algebra`, `def:self-adjoint-operator` | Mathlib |  |
-| `IsStarNormal.commute_star_left` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Fuglede.lean`, line 183 | `cor:fuglede-putnam-cstar` | Mathlib |  |
+| `IsStarNormal.commute_star_left` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Fuglede.lean`, line 183 | `cor:fuglede-putnam-cstar`, `prop:functional-calculus-commutation` | Mathlib |  |
 | `IsStarNormal.commute_star_right` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Fuglede.lean`, line 177 | `cor:fuglede-putnam-cstar`, `thm:fuglede-putnam` | Mathlib |  |
 | `IsStarNormal.spectralRadius_eq_nnNorm` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/Spectrum.lean`, line 137 | `prop:normal-norm` | Mathlib |  |
 | `IsStarOrtho` | Mathlib | structure | `Mathlib/Algebra/Star/Basic.lean`, line 668 | `def:projection-cstar` | Mathlib |  |
@@ -3874,6 +3971,7 @@ group.
 | `IsStationary.isCofinal` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Cofinality/Club.lean`, line 311 | `prop:stationary-basics` | Mathlib |  |
 | `IsStationary.mono` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Cofinality/Club.lean`, line 297 | `prop:stationary-basics` | Mathlib |  |
 | `IsStationary.of_not_isCofinal_compl` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Cofinality/Club.lean`, line 324 | `prop:stationary-basics` | Mathlib |  |
+| `IsStrictlyPositive.of_le` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean`, line 393 | `thm:positive-invertible` | Mathlib |  |
 | `IsStronglyAtomic` | Mathlib | class | `Mathlib/Order/Atoms.lean`, line 321 | `thm:koenig-ordered-sets` | Mathlib |  |
 | `IsTopologicalGroup` | Mathlib | class | `Mathlib/Topology/Algebra/Group/Defs.lean`, line 110 | `def:topological-group` | Mathlib |  |
 | `IsTopologicalGroup.completeSpace_rightUniformSpace_iff_leftUniformSpace` | Mathlib | lemma | `Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean`, line 374 | `def:raikov-weil-complete` | Mathlib |  |
@@ -4714,6 +4812,7 @@ group.
 | `MeasureTheory.integral` | Mathlib | def | `Mathlib/MeasureTheory/Integral/Bochner/Basic.lean`, line 157 | `def:bochner-integral` | Mathlib |  |
 | `MeasureTheory.integral_add` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Bochner/Basic.lean`, line 238 | `thm:bochner-integrability` | Mathlib |  |
 | `MeasureTheory.integral_biUnion_eq_sum_powerset` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Bochner/Set.lean`, line 199 | `thm:inclusion-exclusion-integral` | Mathlib |  |
+| `MeasureTheory.integral_monotoneOn_of_integrand_ae` | Mathlib | lemma | `Mathlib/MeasureTheory/Integral/Bochner/Basic.lean`, line 691 | `prop:integrals-order` | Mathlib |  |
 | `MeasureTheory.integral_smul` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Bochner/Basic.lean`, line 274 | `thm:bochner-integrability` | Mathlib |  |
 | `MeasureTheory.isClopenable_iff_measurableSet` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 903 | `cor:clopenable-borel` | Mathlib |  |
 | `MeasureTheory.lintegral_mul_prod_lintegral_pow_le` | Mathlib | theorem | `Mathlib/Analysis/FunctionalSpaces/SobolevInequality.lean`, line 260 | `lem:products-omitting-variables` | Mathlib |  |
@@ -5226,6 +5325,7 @@ group.
 | `NonUnitalCStarAlgebra` | Mathlib | class | `Mathlib/Analysis/CStarAlgebra/Classes.lean`, line 29 | `def:cstar-algebra` | Mathlib |  |
 | `NonUnitalNormedRing` | Mathlib | class | `Mathlib/Analysis/Normed/Ring/Basic.lean`, line 68 | `def:banach-algebra`, `def:normed-algebra` | Mathlib |  |
 | `NonUnitalStarAlgHom.isometry` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Hom.lean`, line 129 | `thm:homomorphisms` | Mathlib |  |
+| `NonUnitalStarAlgHom.map_cfcₙ` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unique.lean`, line 443 | `prop:functional-calculus-homomorphisms` | Mathlib |  |
 | `NonUnitalStarAlgHom.map_le_map_iff` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Hom.lean`, line 88 | `prop:homomorphism-order` | Mathlib |  |
 | `NonUnitalStarAlgHom.norm_apply_le` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Spectrum.lean`, line 289 | `thm:homomorphisms` | Mathlib |  |
 | `NonUnitalStarAlgHom.norm_map` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Hom.lean`, line 104 | `thm:homomorphisms` | Mathlib |  |
@@ -5250,7 +5350,7 @@ group.
 | `NormedSpace.equicontinuous_tfae` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/NormedSpace.lean`, line 351 | `ex:equicontinuous` | Mathlib |  |
 | `NormedSpace.exp` | Mathlib | def | `Mathlib/Analysis/Normed/Algebra/Exponential.lean`, line 128 | `def:banach-exponential` | Mathlib |  |
 | `NormedSpace.exp_add_of_commute` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/Exponential.lean`, line 520 | `thm:exponential-sum` | Mathlib |  |
-| `NormedSpace.exp_continuous` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/Exponential.lean`, line 507 | `prop:exponential-continuous` | Mathlib |  |
+| `NormedSpace.exp_continuous` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/Exponential.lean`, line 507 | `prop:exponential-continuous`, `thm:logarithm-exponential` | Mathlib |  |
 | `NormedSpace.exp_eq_tsum` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/Exponential.lean`, line 164 | `def:banach-exponential` | Mathlib |  |
 | `NormedSpace.exp_mem` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/Exponential.lean`, line 213 | `prop:exponential-homomorphisms` | Mathlib |  |
 | `NormedSpace.exp_mem_unitary_of_mem_skewAdjoint` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/Exponential.lean`, line 539 | `prop:exponential-involution` | Mathlib |  |
@@ -5261,7 +5361,7 @@ group.
 | `NormedSpace.exp_zero` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/Exponential.lean`, line 186 | `prop:exponential-continuous` | Mathlib |  |
 | `NormedSpace.inclusionInDoubleDualLi` | Mathlib | def | `Mathlib/Analysis/Normed/Module/DoubleDual.lean`, line 87 | `def:bidual` | Mathlib |  |
 | `NormedSpace.invOf_exp` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/Exponential.lean`, line 532 | `thm:exponential-sum` | Mathlib |  |
-| `NormedSpace.isUnit_exp` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/Exponential.lean`, line 529 | `thm:exponential-sum` | Mathlib |  |
+| `NormedSpace.isUnit_exp` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/Exponential.lean`, line 529 | `thm:exponential-sum`, `thm:logarithm-exponential` | Mathlib |  |
 | `NormedSpace.isVonNBounded_iff` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Bounded.lean`, line 516 | `prop:bounded-seminorms` | Mathlib |  |
 | `NormedSpace.log` | Mathlib | def | `Mathlib/Analysis/Normed/Algebra/Logarithm.lean`, line 90 | `thm:banach-logarithm` | Mathlib |  |
 | `NormedSpace.log_eq_tsum` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/Logarithm.lean`, line 135 | `thm:banach-logarithm` | Mathlib |  |
@@ -5997,8 +6097,8 @@ group.
 | `Pi.locallyPathConnectedSpace_iff` | Mathlib | theorem | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 366 | `prop:locally-path-connected-permanence` | Mathlib |  |
 | `Pi.orderClosedTopology'` | Mathlib | instance | `Mathlib/Topology/Order/OrderClosed.lean`, line 765 | `prop:closed-order-constructions` | Mathlib |  |
 | `Pi.orthonormalBasis` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 657 | `prop:orthonormal-basis-direct-sum` | Mathlib |  |
-| `Pi.quasispectrum_eq` | Mathlib | lemma | `Mathlib/Algebra/Algebra/Spectrum/Pi.lean`, line 86 | `prop:quasi-spectrum-rules` | Mathlib |  |
-| `Pi.spectrum_eq` | Mathlib | lemma | `Mathlib/Algebra/Algebra/Spectrum/Pi.lean`, line 74 | `prop:spectrum-products` | Mathlib |  |
+| `Pi.quasispectrum_eq` | Mathlib | lemma | `Mathlib/Algebra/Algebra/Spectrum/Pi.lean`, line 86 | `cor:functional-calculus-products`, `prop:quasi-spectrum-rules` | Mathlib |  |
+| `Pi.spectrum_eq` | Mathlib | lemma | `Mathlib/Algebra/Algebra/Spectrum/Pi.lean`, line 74 | `cor:functional-calculus-products`, `prop:spectrum-products` | Mathlib |  |
 | `Pi.t2Space` | Mathlib | instance | `Mathlib/Topology/Separation/Hausdorff.lean`, line 393 | `prop:hausdorff-permanence` | Mathlib |  |
 | `Pi.topologicalSpace` | Mathlib | instance | `Mathlib/Topology/Constructions.lean`, line 64 | `def:product-topology` | Mathlib |  |
 | `Pi.totallyDisconnectedSpace` | Mathlib | instance | `Mathlib/Topology/Connected/TotallyDisconnected.lean`, line 67 | `prop:totally-disconnected-spaces` | Mathlib |  |
@@ -6489,11 +6589,15 @@ group.
 | `Real.instFourierTransform` | Mathlib | instance | `Mathlib/Analysis/Fourier/FourierTransform.lean`, line 428 | `def:fourier-transform` | Mathlib |  |
 | `Real.instIsOrderBornology` | Mathlib | instance | `Mathlib/Topology/Bornology/Real.lean`, line 26 | `prop:order-bornology` | Mathlib |  |
 | `Real.instTietzeExtension` | Mathlib | instance | `Mathlib/Topology/TietzeExtension.lean`, line 518 | `prop:tietze-extension-property` | Mathlib |  |
+| `Real.integral_rpowIntegrand₀₁_one_pos` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/IntegralRepresentation.lean`, line 331 | `lem:power-integrals` | Mathlib |  |
 | `Real.isScalarTower` | Mathlib | instance | `Mathlib/Topology/Instances/RealVectorSpace.lean`, line 59 | `thm:continuous-additive-linear` | Mathlib |  |
 | `Real.isTopologicalBasis_Ioo_rat` | Mathlib | theorem | `Mathlib/Topology/Instances/Real/Lemmas.lean`, line 34 | `prop:rationals-irrationals-dense` | Mathlib |  |
 | `Real.iteratedFDeriv_fourier` | Mathlib | theorem | `Mathlib/Analysis/Fourier/FourierTransformDeriv.lean`, line 715 | `prop:fourier-schwartz` | Mathlib |  |
 | `Real.norm_fourier_le_integral_norm` | Mathlib | theorem | `Mathlib/Analysis/Fourier/FourierTransform.lean`, line 441 | `prop:fourier-rules` | Mathlib |  |
 | `Real.rank_rat_real` | Mathlib | lemma | `Mathlib/LinearAlgebra/Complex/FiniteDimensional.lean`, line 69 | `ex:reals-over-the-rationals` | Mathlib |  |
+| `Real.rpow_eq_const_mul_integral` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/IntegralRepresentation.lean`, line 340 | `lem:power-integrals` | Mathlib |  |
+| `Real.rpow_eq_const_mul_integral_rpowIntegrandNeg` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/IntegralRepresentation.lean`, line 484 | `lem:power-integrals` | Mathlib |  |
+| `Real.rpow_eq_const_mul_integral_rpowIntegrand₁₂` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/IntegralRepresentation.lean`, line 412 | `lem:power-integrals` | Mathlib |  |
 | `Real.subfield_eq_of_closed` | Mathlib | theorem | `Mathlib/Topology/Instances/Real/Lemmas.lean`, line 81 | `thm:closed-subfields-complex` | Mathlib |  |
 | `Real.volume_Icc` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Lebesgue/Basic.lean`, line 87 | `thm:lebesgue-measure` | Mathlib |  |
 | `Real.volume_Ico` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Lebesgue/Basic.lean`, line 77 | `thm:lebesgue-measure` | Mathlib |  |
@@ -7139,6 +7243,9 @@ group.
 | `Specializes.map_of_continuousAt` | Mathlib | theorem | `Mathlib/Topology/Inseparable.lean`, line 172 | `prop:specialisation-maps` | Mathlib |  |
 | `Specializes.trans` | Mathlib | theorem | `Mathlib/Topology/Inseparable.lean`, line 144 | `prop:specialisation-criteria` | Mathlib |  |
 | `SpectralSpace` | Mathlib | class | `Mathlib/Topology/Spectral/Basic.lean`, line 38 | `def:spectral-space` | Mathlib |  |
+| `SpectrumRestricts.nnReal_iff_nnNorm` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Basic.lean`, line 227 | `lem:positivity-criteria` | Mathlib |  |
+| `SpectrumRestricts.nnreal_add` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Basic.lean`, line 240 | `cor:positive-cone` | Mathlib |  |
+| `SpectrumRestricts.smul_of_nonneg` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Basic.lean`, line 269 | `cor:positive-cone` | Mathlib |  |
 | `StableUnderGeneralization` | Mathlib | def | `Mathlib/Topology/Inseparable.lean`, line 258 | `def:specialisation` | Mathlib |  |
 | `StableUnderGeneralization.preimage` | Mathlib | lemma | `Mathlib/Topology/Inseparable.lean`, line 355 | `prop:stable-under-specialisation` | Mathlib |  |
 | `StableUnderSpecialization` | Mathlib | def | `Mathlib/Topology/Inseparable.lean`, line 253 | `def:specialisation` | Mathlib |  |
@@ -7152,6 +7259,7 @@ group.
 | `StandardSubspace.symplComp` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean`, line 210 | `prop:standard-symplectic-complement` | Mathlib |  |
 | `StandardSubspace.symplComp_symplComp_eq` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean`, line 218 | `prop:standard-symplectic-complement` | Mathlib |  |
 | `StarAlgEquiv.norm_map` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Spectrum.lean`, line 315 | `cor:unique-norm` | Mathlib |  |
+| `StarAlgHom.map_cfc` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unique.lean`, line 492 | `prop:functional-calculus-homomorphisms` | Mathlib |  |
 | `StarConvex.contractibleSpace` | Mathlib | theorem | `Mathlib/Analysis/Convex/Contractible.lean`, line 27 | `thm:star-convex-contractible` | Mathlib |  |
 | `StarModule` | Mathlib | class | `Mathlib/Algebra/Star/Basic.lean`, line 421 | `def:banach-algebra` | Mathlib |  |
 | `StarOrderedRing.nonneg_iff_spectrum_nonneg` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean`, line 942 | `prop:positive-spectrum` | Mathlib |  |
@@ -8259,6 +8367,7 @@ group.
 | `Unitization` | Mathlib | structure | `Mathlib/Algebra/Algebra/Unitization.lean`, line 65 | `def:algebra-unitisation` | Mathlib |  |
 | `Unitization.algHom_ext''` | Mathlib | lemma | `Mathlib/Algebra/Algebra/Unitization.lean`, line 732 | `prop:unitisation-universal` | Mathlib |  |
 | `Unitization.antilipschitzWith_addEquiv` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/Unitization.lean`, line 173 | `prop:regular-unitisation` | Mathlib |  |
+| `Unitization.cfcₙ_eq_cfc_inr` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Basic.lean`, line 425 | `thm:functional-calculus-without-unit` | Mathlib |  |
 | `Unitization.fstHom` | Mathlib | def | `Mathlib/Algebra/Algebra/Unitization.lean`, line 675 | `def:algebra-unitisation` | Mathlib |  |
 | `Unitization.fst_mul` | Mathlib | theorem | `Mathlib/Algebra/Algebra/Unitization.lean`, line 446 | `def:algebra-unitisation` | Mathlib |  |
 | `Unitization.inl` | Mathlib | def | `Mathlib/Algebra/Algebra/Unitization.lean`, line 117 | `def:algebra-unitisation` | Mathlib |  |
@@ -8596,6 +8705,7 @@ group.
 | `alexandrovDiscrete_iSup` | Mathlib | lemma | `Mathlib/Topology/AlexandrovDiscrete.lean`, line 134 | `prop:alexandrov-constructions` | Mathlib |  |
 | `alexandrovDiscrete_iff_isClosed` | Mathlib | lemma | `Mathlib/Topology/AlexandrovDiscrete.lean`, line 45 | `thm:alexandrov-discrete-criteria` | Mathlib |  |
 | `alexandrovDiscrete_iff_nhds` | Mathlib | lemma | `Mathlib/Topology/AlexandrovDiscrete.lean`, line 188 | `thm:alexandrov-discrete-criteria` | Mathlib |  |
+| `algebraMap_le_iff_le_spectrum` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean`, line 1064 | `cor:spectral-bounds` | Mathlib |  |
 | `antilipschitzWith_iff_le_mul_dist` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Antilipschitz.lean`, line 70 | `def:lipschitz-map` | Mathlib |  |
 | `archimedean_iff_nat_lt` | Mathlib | theorem | `Mathlib/Algebra/Order/Archimedean/Basic.lean`, line 312 | `prop:archimedean-infinitesimals` | Mathlib |  |
 | `argSelfAdjoint_expUnitary` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean`, line 144 | `thm:unitary-logarithm` | Mathlib |  |
@@ -8661,6 +8771,37 @@ group.
 | `cauchy_iInf_uniformSpace'` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 103 | `prop:cauchy-filters` | Mathlib |  |
 | `cauchy_nhds` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 77 | `prop:cauchy-filters` | Mathlib |  |
 | `cauchy_pi_iff'` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/Pi.lean`, line 99 | `prop:cauchy-filters` | Mathlib |  |
+| `cfcHom` | Mathlib | def | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean`, line 237 | `cor:functional-calculus` | Mathlib |  |
+| `cfcHom_eq_of_continuous_of_map_id` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean`, line 262 | `prop:functional-calculus-uniqueness` | Mathlib |  |
+| `cfcHom_id` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean`, line 248 | `cor:functional-calculus` | Mathlib |  |
+| `cfc_add` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean`, line 483 | `prop:functional-calculus-rules` | Mathlib |  |
+| `cfc_comp` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean`, line 605 | `cor:functional-calculus` | Mathlib |  |
+| `cfc_const` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean`, line 397 | `prop:functional-calculus-rules` | Mathlib |  |
+| `cfc_const_mul` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean`, line 537 | `prop:functional-calculus-rules` | Mathlib |  |
+| `cfc_eq_cfc_iff_eqOn` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean`, line 444 | `prop:functional-calculus-rules` | Mathlib |  |
+| `cfc_imaginaryPart` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/RealImaginaryPart.lean`, line 148 | `prop:functional-calculus-real-part` | Mathlib |  |
+| `cfc_integral` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Integral.lean`, line 170 | `prop:functional-calculus-integrals` | Mathlib |  |
+| `cfc_integral'` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Integral.lean`, line 131 | `prop:functional-calculus-integrals` | Mathlib |  |
+| `cfc_inv` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean`, line 783 | `prop:functional-calculus-rules` | Mathlib |  |
+| `cfc_le_iff` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean`, line 1038 | `prop:functional-calculus-order` | Mathlib |  |
+| `cfc_map_pi` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Pi.lean`, line 99 | `cor:functional-calculus-products` | Mathlib |  |
+| `cfc_map_prod` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Pi.lean`, line 122 | `cor:functional-calculus-products` | Mathlib |  |
+| `cfc_map_spectrum` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean`, line 392 | `cor:functional-calculus` | Mathlib |  |
+| `cfc_mul` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean`, line 469 | `prop:functional-calculus-rules` | Mathlib |  |
+| `cfc_nonneg_iff` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean`, line 936 | `thm:special-spectrum` | Mathlib |  |
+| `cfc_polynomial` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean`, line 595 | `prop:functional-calculus-rules` | Mathlib |  |
+| `cfc_realPart` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/RealImaginaryPart.lean`, line 142 | `prop:functional-calculus-real-part` | Mathlib |  |
+| `cfc_star` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean`, line 542 | `prop:functional-calculus-rules` | Mathlib |  |
+| `cfc_unitary_iff` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unitary.lean`, line 27 | `thm:special-spectrum` | Mathlib |  |
+| `cfc_zpow` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean`, line 840 | `prop:functional-calculus-rules` | Mathlib |  |
+| `cfcₙHom` | Mathlib | def | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/NonUnital.lean`, line 134 | `thm:functional-calculus-without-unit` | Mathlib |  |
+| `cfcₙHom_eq_of_continuous_of_map_id` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/NonUnital.lean`, line 158 | `thm:functional-calculus-without-unit` | Mathlib |  |
+| `cfcₙ_comp` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/NonUnital.lean`, line 479 | `thm:functional-calculus-without-unit` | Mathlib |  |
+| `cfcₙ_eq_cfc` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/NonUnital.lean`, line 889 | `cor:functional-calculus`, `thm:functional-calculus-without-unit` | Mathlib |  |
+| `cfcₙ_map_pi` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Pi.lean`, line 41 | `cor:functional-calculus-products` | Mathlib |  |
+| `cfcₙ_map_prod` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Pi.lean`, line 69 | `cor:functional-calculus-products` | Mathlib |  |
+| `cfcₙ_map_quasispectrum` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/NonUnital.lean`, line 333 | `thm:functional-calculus-without-unit` | Mathlib |  |
+| `cfcₙ_mem_elemental` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Range.lean`, line 204 | `cor:functional-calculus` | Mathlib |  |
 | `closedAbsConvexHull` | Mathlib | def | `Mathlib/Analysis/LocallyConvex/AbsConvex.lean`, line 156 | `def:balanced-hull` | Mathlib |  |
 | `closedAbsConvexHull_eq_closure_absConvexHull` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/AbsConvex.lean`, line 197 | `prop:balanced-hulls` | Mathlib |  |
 | `closedBall_pi'` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Pseudo/Pi.lean`, line 149 | `prop:finite-product-metric` | Mathlib |  |
@@ -8704,6 +8845,7 @@ group.
 | `codiscrete_eq_cofinite` | Mathlib | theorem | `Mathlib/Topology/DiscreteSubset.lean`, line 549 | `prop:codiscrete-sets` | Mathlib |  |
 | `coinduced_compose` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 515 | `prop:final-topologies` | Mathlib |  |
 | `coinduced_le_iff_le_induced` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 441 | `prop:final-topologies` | Mathlib |  |
+| `commute_iff_mul_nonneg` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Instances.lean`, line 443 | `prop:product-positive` | Mathlib |  |
 | `compactCovering` | Mathlib | def | `Mathlib/Topology/Compactness/SigmaCompact.lean`, line 204 | `prop:sigma-compact-products` | Mathlib |  |
 | `compactOperator` | Mathlib | def | `Mathlib/Analysis/Normed/Operator/Compact/Basic.lean`, line 256 | `prop:compact-operators` | Mathlib |  |
 | `compactSpace_generateFrom` | Mathlib | theorem | `Mathlib/Topology/Compactness/Compact.lean`, line 833 | `thm:alexander-subbase` | Mathlib |  |
@@ -8774,7 +8916,11 @@ group.
 | `continuousAt_of_tendsto_nhds` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 813 | `prop:t1-spaces` | Mathlib |  |
 | `continuousAt_pi` | Mathlib | theorem | `Mathlib/Topology/Constructions.lean`, line 838 | `prop:product-continuity` | Mathlib |  |
 | `continuousAt_sign_of_ne_zero` | Mathlib | theorem | `Mathlib/Topology/Instances/Sign.lean`, line 52 | `prop:bounded-real-sets` | Mathlib |  |
+| `continuousFunctionalCalculus` | Mathlib | def | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Basic.lean`, line 115 | `cor:normal-element` | Mathlib |  |
+| `continuousFunctionalCalculus_map_id` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Basic.lean`, line 120 | `cor:normal-element` | Mathlib |  |
 | `continuousLinearMapOfTendsto` | Mathlib | def | `Mathlib/Analysis/LocallyConvex/Barrelled.lean`, line 208 | `cor:barrelled-pointwise-limit` | Mathlib |  |
+| `continuousOn_cfc` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Continuity.lean`, line 233 | `thm:functional-calculus-jointly-continuous` | Mathlib |  |
+| `continuousOn_cfc_setProd` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Continuity.lean`, line 253 | `cor:functional-calculus-parameters`, `thm:functional-calculus-jointly-continuous` | Mathlib |  |
 | `continuousOn_closure_inter_setOf` | Mathlib | lemma | `Mathlib/Topology/Separation/Regular.lean`, line 301 | `prop:regular-continuity` | Mathlib |  |
 | `continuousOn_extendFrom` | Mathlib | theorem | `Mathlib/Topology/ExtendFrom.lean`, line 63 | `thm:extension-by-continuity` | Mathlib |  |
 | `continuousOn_iff'` | Mathlib | theorem | `Mathlib/Topology/ContinuousOn.lean`, line 129 | `prop:relative-continuity` | Mathlib |  |
@@ -9114,6 +9260,7 @@ group.
 | `instTopologicalSpaceSum` | Mathlib | instance | `Mathlib/Topology/Constructions/SumProd.lean`, line 50 | `def:sum-topology` | Mathlib |  |
 | `instUniformSpaceProd` | Mathlib | instance | `Mathlib/Topology/UniformSpace/Basic.lean`, line 880 | `def:uniform-structure` | Mathlib |  |
 | `instUniformSpaceSubtype` | Mathlib | instance | `Mathlib/Topology/UniformSpace/Basic.lean`, line 780 | `def:initial-uniformity` | Mathlib |  |
+| `integrable_cfc` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Integral.lean`, line 98 | `prop:functional-calculus-integrals` | Mathlib |  |
 | `interior` | Mathlib | def | `Mathlib/Topology/Defs/Basic.lean`, line 122 | `def:interior-closure` | Mathlib |  |
 | `interior_Icc` | Mathlib | theorem | `Mathlib/Topology/Order/DenselyOrdered.lean`, line 107 | `prop:densely-ordered-spaces` | Mathlib |  |
 | `interior_biUnion_of_isClosed` | Mathlib | theorem | `Mathlib/Topology/Baire/Lemmas.lean`, line 160 | `prop:baire-countable` | Mathlib |  |
@@ -9344,6 +9491,7 @@ group.
 | `isQuotientCoveringMap_quotientMk_of_properlyDiscontinuousSMul` | Mathlib | lemma | `Mathlib/Topology/Covering/Quotient.lean`, line 287 | `thm:properly-discontinuous-covering` | Mathlib |  |
 | `isQuotientCoveringMap_zpow` | Mathlib | theorem | `Mathlib/Analysis/Complex/CoveringMap.lean`, line 128 | `ex:quotient-covering-maps` | Mathlib |  |
 | `isQuotientMap_quotient_mk'` | Mathlib | theorem | `Mathlib/Topology/Constructions.lean`, line 762 | `prop:quotient-maps` | Mathlib |  |
+| `isSelfAdjoint_iff_isStarNormal_and_quasispectrumRestricts` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Instances.lean`, line 341 | `thm:special-spectrum` | Mathlib |  |
 | `isSemilinearSet_iff` | Mathlib | theorem | `Mathlib/ModelTheory/Arithmetic/Presburger/Semilinear/Defs.lean`, line 113 | `def:semilinear-set` | Mathlib |  |
 | `isSemilinearSet_image_iff` | Mathlib | theorem | `Mathlib/ModelTheory/Arithmetic/Presburger/Semilinear/Defs.lean`, line 203 | `prop:semilinear-basic` | Mathlib |  |
 | `isSemilinearSet_setOfPred_eq` | Mathlib | theorem | `Mathlib/ModelTheory/Arithmetic/Presburger/Semilinear/Basic.lean`, line 176 | `prop:linear-equations-semilinear` | Mathlib |  |
@@ -9376,16 +9524,21 @@ group.
 | `isTotallyDisconnected_of_image` | Mathlib | theorem | `Mathlib/Topology/Connected/TotallyDisconnected.lean`, line 153 | `prop:totally-disconnected-spaces` | Mathlib |  |
 | `isUniformGroup_iff_left_right` | Mathlib | theorem | `Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean`, line 502 | `prop:uniform-groups` | Mathlib |  |
 | `isUniformGroup_of_commGroup` | Mathlib | theorem | `Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean`, line 708 | `prop:uniform-groups`, `prop:uniformities-properties` | Mathlib |  |
+| `isUnit_cfc_iff` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean`, line 743 | `prop:functional-calculus-rules` | Mathlib |  |
+| `isometry_cfcHom` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Isometric.lean`, line 45 | `cor:functional-calculus`, `cor:normal-element` | Mathlib |  |
+| `isometry_cfcₙHom` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Isometric.lean`, line 264 | `thm:functional-calculus-without-unit` | Mathlib |  |
 | `isometry_iff_dist_eq` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Isometry.lean`, line 51 | `def:isometric-map` | Mathlib |  |
 | `jacobsonSpace_iff_locallyClosed` | Mathlib | lemma | `Mathlib/Topology/JacobsonSpace.lean`, line 80 | `prop:jacobson-criteria` | Mathlib |  |
 | `jacobson_density` | Mathlib | theorem | `Mathlib/RingTheory/SimpleModule/Basic.lean`, line 567 | `thm:jacobson-density` | Mathlib |  |
 | `kstar_mul_le_self` | Mathlib | theorem | `Mathlib/Algebra/Order/Kleene.lean`, line 184 | `prop:language-operations` | Mathlib |  |
 | `latticeClosure_constructibleTopologySubbasis` | Mathlib | lemma | `Mathlib/Topology/Spectral/ConstructibleTopology.lean`, line 106 | `prop:constructible-topology` | Mathlib |  |
+| `le_algebraMap_iff_spectrum_le` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean`, line 1059 | `cor:spectral-bounds` | Mathlib |  |
 | `le_compl_compl` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 666 | `prop:pseudocomplement-rules` | Mathlib |  |
 | `le_compl_iff_disjoint_right` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 572 | `prop:heyting-adjunction` | Mathlib |  |
 | `le_himp` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 206 | `prop:implication-rules` | Mathlib |  |
 | `le_himp_iff` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 193 | `def:heyting-algebra`, `prop:heyting-adjunction` | Mathlib |  |
 | `le_iff_nhds` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 672 | `prop:finer-topology` | Mathlib |  |
+| `le_iff_norm_sqrt_mul_rpow` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean`, line 302 | `lem:conjugation-square-root` | Mathlib |  |
 | `le_mulRothNumber_product` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 314 | `prop:roth-number` | Mathlib |  |
 | `le_nhds_iff_adhp_of_cauchy` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 148 | `prop:cauchy-filters` | Mathlib |  |
 | `le_nhds_of_cauchy_adhp` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 140 | `prop:cauchy-sequences` | Mathlib |  |
@@ -9399,6 +9552,7 @@ group.
 | `lindelofSpace_of_countable_subfamily_closed` | Mathlib | theorem | `Mathlib/Topology/Compactness/Lindelof.lean`, line 510 | `thm:lindelof-criteria` | Mathlib |  |
 | `linearIndependent_le_span` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/StrongRankCondition.lean`, line 222 | `lem:steinitz-exchange` | Mathlib |  |
 | `linearIndependent_of_ne_zero_of_inner_eq_zero` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Basic.lean`, line 351 | `prop:orthogonality` | Mathlib |  |
+| `lipschitzOnWith_cfc_fun` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Continuity.lean`, line 161 | `thm:functional-calculus-jointly-continuous` | Mathlib |  |
 | `lipschitzOnWith_closure_iff` | Mathlib | lemma | `Mathlib/Topology/Instances/ENNReal/Lemmas.lean`, line 685 | `prop:extended-distance` | Mathlib |  |
 | `lipschitzWith_iff_dist_le_mul` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Lipschitz.lean`, line 44 | `def:lipschitz-map` | Mathlib |  |
 | `lipschitzWith_thickenedIndicator` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/ThickenedIndicator.lean`, line 257 | `prop:thickened-indicator` | Mathlib |  |
@@ -9530,6 +9684,7 @@ group.
 | `nonempty_innerProductSpace` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/OfNorm.lean`, line 223 | `thm:jordan-von-neumann` | Mathlib |  |
 | `nonempty_interior_of_iUnion_of_closed` | Mathlib | theorem | `Mathlib/Topology/Baire/Lemmas.lean`, line 287 | `thm:baire-closed-cover` | Mathlib |  |
 | `nonempty_of_not_isMeagre` | Mathlib | lemma | `Mathlib/Topology/GDelta/Basic.lean`, line 351 | `prop:meagre` | Mathlib |  |
+| `nonneg_iff_isSelfAdjoint_and_quasispectrumRestricts` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Instances.lean`, line 417 | `thm:special-spectrum` | Mathlib |  |
 | `norm_add_sq` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Basic.lean`, line 401 | `prop:polarization` | Mathlib |  |
 | `norm_add_sq_eq_norm_sq_add_norm_sq_of_inner_eq_zero` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Basic.lean`, line 586 | `prop:polarization` | Mathlib |  |
 | `norm_eq_iInf_iff_real_inner_le_zero` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/Minimal.lean`, line 145 | `thm:closed-convex-projection` | Mathlib |  |
@@ -9628,6 +9783,8 @@ group.
 | `quasispectrum_eq_spectrum_union_zero` | Mathlib | lemma | `Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean`, line 384 | `thm:quasi-spectrum-unitisation` | Mathlib |  |
 | `quasispectrum_smul` | Mathlib | theorem | `Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean`, line 308 | `prop:quasi-spectrum-rules` | Mathlib |  |
 | `r1Space_iff_inseparable_or_disjoint_nhds` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 969 | `def:hausdorff-space` | Mathlib |  |
+| `range_cfcHom` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Range.lean`, line 54 | `cor:functional-calculus` | Mathlib |  |
+| `range_cfcₙHom` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Range.lean`, line 167 | `cor:normal-element`, `thm:functional-calculus-without-unit` | Mathlib |  |
 | `range_stereographic_symm` | Mathlib | theorem | `Mathlib/Geometry/Manifold/Instances/Sphere.lean`, line 299 | `thm:one-point-sphere` | Mathlib |  |
 | `rank_finsupp_self` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Constructions.lean`, line 184 | `ex:vector-space-examples` | Mathlib |  |
 | `rationalCauSeqPkg` | Mathlib | def | `Mathlib/Topology/UniformSpace/CompareReals.lean`, line 69 | `ex:completion-rationals` | Mathlib |  |
@@ -9744,6 +9901,9 @@ group.
 | `spectrum.unit_smul_eq_smul` | Mathlib | theorem | `Mathlib/Algebra/Algebra/Spectrum/Basic.lean`, line 236 | `prop:spectrum-translations` | Mathlib |  |
 | `spectrum.units_conjugate` | Mathlib | lemma | `Mathlib/Algebra/Algebra/Spectrum/Basic.lean`, line 455 | `prop:spectrum-homomorphisms` | Mathlib |  |
 | `spectrum.zero_notMem_iff` | Mathlib | theorem | `Mathlib/Algebra/Algebra/Spectrum/Basic.lean`, line 125 | `prop:spectrum-translations` | Mathlib |  |
+| `spectrum_imaginaryPart` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/RealImaginaryPart.lean`, line 132 | `prop:functional-calculus-real-part` | Mathlib |  |
+| `spectrum_realPart` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/RealImaginaryPart.lean`, line 124 | `prop:functional-calculus-real-part` | Mathlib |  |
+| `spectrum_star_mul_self_nonneg` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Basic.lean`, line 284 | `thm:astar-a-positive` | Mathlib |  |
 | `stableUnderGeneralization_iff_exists_sInter_eq` | Mathlib | lemma | `Mathlib/Topology/Inseparable.lean`, line 342 | `prop:stable-under-specialisation` | Mathlib |  |
 | `stableUnderGeneralization_sInter` | Mathlib | lemma | `Mathlib/Topology/Inseparable.lean`, line 302 | `prop:stable-under-specialisation` | Mathlib |  |
 | `stableUnderGeneralization_sUnion` | Mathlib | lemma | `Mathlib/Topology/Inseparable.lean`, line 298 | `prop:stable-under-specialisation` | Mathlib |  |
@@ -9752,6 +9912,7 @@ group.
 | `stableUnderSpecialization_iff_exists_sUnion_eq` | Mathlib | lemma | `Mathlib/Topology/Inseparable.lean`, line 333 | `prop:stable-under-specialisation` | Mathlib |  |
 | `stableUnderSpecialization_sInter` | Mathlib | lemma | `Mathlib/Topology/Inseparable.lean`, line 294 | `prop:stable-under-specialisation` | Mathlib |  |
 | `stableUnderSpecialization_sUnion` | Mathlib | lemma | `Mathlib/Topology/Inseparable.lean`, line 290 | `prop:stable-under-specialisation` | Mathlib |  |
+| `star_left_conjugate_le_conjugate` | Mathlib | theorem | `Mathlib/Algebra/Order/Star/Basic.lean`, line 264 | `cor:order-conjugation` | Mathlib |  |
 | `stdOrthonormalBasis` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 1060 | `prop:finite-orthonormal-bases` | Mathlib |  |
 | `stereoInvFun` | Mathlib | def | `Mathlib/Geometry/Manifold/Instances/Sphere.lean`, line 176 | `thm:one-point-sphere` | Mathlib |  |
 | `stereographic` | Mathlib | def | `Mathlib/Geometry/Manifold/Instances/Sphere.lean`, line 248 | `thm:one-point-sphere` | Mathlib |  |
@@ -9895,6 +10056,7 @@ group.
 | `uniformly_extend_unique` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 506 | `thm:uniform-extension`, `thm:uniform-space-extension` | Mathlib |  |
 | `unique_uniformity_of_compact` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Compact.lean`, line 189 | `thm:compact-uniformity` | Mathlib |  |
 | `unitary` | Mathlib | def | `Mathlib/Algebra/Star/Unitary.lean`, line 38 | `def:cstar-algebra`, `def:self-adjoint-operator`, `def:unitary-group-cstar` | Mathlib |  |
+| `unitary_iff_isStarNormal_and_spectrum_subset_unitary` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unitary.lean`, line 42 | `thm:special-spectrum` | Mathlib |  |
 | `upgradeStandardBorel` | Mathlib | def | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 101 | `def:standard-borel` | Mathlib |  |
 | `upperBounds_closure` | Mathlib | lemma | `Mathlib/Topology/Order/OrderClosed.lean`, line 143 | `prop:suprema-closure` | Mathlib |  |
 | `upperHemicontinuousAt_iff_forall_isOpen` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 53 | `def:hemicontinuous` | Mathlib |  |
