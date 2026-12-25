@@ -3,7 +3,8 @@
 
 A Lie algebra is a module over a commutative ring with a bilinear product $[x,y]$, called the bracket, for which $[x,x]=0$ and the
 Jacobi identity hold. The model is the commutator $[x,y]=xy-yx$ of two square matrices. The bracket is in general neither associative nor
-commutative. The Jacobi identity says instead that the map $y\mapsto[x,y]$ satisfies the product rule, as a derivation does.
+commutative. Instead, the Jacobi identity says that for every $x$ the map $y\mapsto[x,y]$ satisfies the product rule
+$[x,[y,z]]=[[x,y],z]+[y,[x,z]]$, as a derivation does.
 
 This page contains the following statements.
 
@@ -326,13 +327,13 @@ generating set, and it is equal to $L$.
 
 % history
 
-Lie algebras arose in the study of continuous groups of transformations by Lie, who worked with
+Lie algebras arose in Lie's study of continuous groups of transformations, in which he worked with
 the infinitesimal transformations of such a group. Killing, Engel, and Cartan developed the theory
-of the complex Lie algebras between 1888 and 1894. The name Lie algebra was introduced by Weyl in
-1934, who had spoken of infinitesimal groups before. In 1935 Jacobson showed that the great
+of complex Lie algebras between 1888 and 1894. The name Lie algebra was introduced in 1934 by
+Weyl, who had spoken of infinitesimal groups before. In 1935 Jacobson showed that the great
 majority of the classical results on the structure of Lie algebras remain true over every field of
-characteristic zero. This is told in Bourbaki's historical note (Historical Note to Chapters I to
-III, part IV of {cite}`BourbakiLie1`).
+characteristic zero. This is the account in Bourbaki's historical note (Historical Note to
+Chapters I to III, part IV of {cite}`BourbakiLie1`).
 
 The statements on this page are the first results of the theory. A systematic account over a
 commutative ring is given by Bourbaki (Chapter I, §§ 1 and 3 of {cite}`BourbakiLie1`). Kaplansky's
@@ -342,7 +343,7 @@ of the adjoint representation, which it calls the regular representation (pp. 11
 
 % formalisation-note
 
-In Mathlib the definitions and results of this page are in the folder `Mathlib/Algebra/Lie`. The files on Lie algebras,
+The definitions and results of this page that Mathlib contains are in the folder `Mathlib/Algebra/Lie`. The files on Lie algebras,
 modules, ideals, quotients, direct sums, and extension of scalars are by Oliver Nash, and the files on derivations are by Frédéric Marbach.
 The vector product is in `Mathlib/LinearAlgebra/CrossProduct.lean` by Martin Dvorak, Kyle Miller, and Eric Wieser. The correspondence of the subalgebras of a quotient with those that contain the kernel was not found there.
 

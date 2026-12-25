@@ -2,10 +2,11 @@
 # The Killing form and semisimple Lie algebras
 
 The Killing form of a Lie algebra $L$ of finite dimension over a field is the symmetric bilinear form
-$\kappa(x,y)=\operatorname{tr}(\operatorname{ad}x\operatorname{ad}y)$ on $L$. In characteristic $0$ it recognises the solvable and the semisimple Lie
-algebras. By Cartan's criteria, $L$ is solvable if and only if $[L,L]$ is orthogonal to $L$ for $\kappa$, and $L$ is a direct sum of simple Lie algebras
-if and only if $\kappa$ is non-degenerate. For instance, the Killing form of the Lie algebra $\mathfrak{sl}_n(\mathbb{C})$ of matrices of trace $0$ is
-$2n\operatorname{tr}(xy)$. It is non-degenerate, and $\mathfrak{sl}_n(\mathbb{C})$ is simple for $n\geq2$.
+$\kappa(x,y)=\operatorname{tr}(\operatorname{ad}x\operatorname{ad}y)$ on $L$, where $\operatorname{ad}x$ is the map $z\mapsto[x,z]$. In characteristic $0$
+it recognises the solvable and the semisimple Lie algebras: by Cartan's criteria, $L$ is solvable if and only if $[L,L]$ is orthogonal to $L$ for $\kappa$,
+and $L$ is a direct sum of simple Lie algebras if and only if $\kappa$ is non-degenerate. For instance, the Killing form of the Lie algebra
+$\mathfrak{sl}_n(\mathbb{C})$ of complex $n\times n$ matrices of trace $0$ is $2n\operatorname{tr}(xy)$. It is non-degenerate, and
+$\mathfrak{sl}_n(\mathbb{C})$ is simple for $n\geq2$.
 
 This page contains the following statements.
 
@@ -391,32 +392,32 @@ similar. There the ring is called semisimple if it is a direct sum of simple mod
 
 % history
 
-Killing called a Lie algebra semisimple if its radical is zero, proved that such complex Lie
-algebras are products of simple ones, and determined the simple complex Lie algebras by means of
-the characteristic polynomial of $\operatorname{ad}x$. The form that is now named after Killing
-was introduced by Cartan in a doctoral thesis, together with the two criteria,
-{prf:ref}`thm-cartan-solvability` and {prf:ref}`thm-cartan-semisimplicity`. This work belongs to
-the years from 1888 to 1894. In 1935 Jacobson showed that the great majority of these results hold
+Killing called a Lie algebra semisimple if its radical is zero, proved that the complex Lie
+algebras with this property are products of simple ones, and determined the simple complex Lie
+algebras by means of the characteristic polynomial of $\operatorname{ad}x$. The form that is now
+named after Killing was introduced by Cartan in his doctoral thesis, together with the two criteria
+in {prf:ref}`thm-cartan-solvability` and {prf:ref}`thm-cartan-semisimplicity`. These results date
+from the years 1888 to 1894. In 1935 Jacobson showed that the great majority of these results hold
 over every field of characteristic zero. This is the account in Bourbaki's historical note
 (Historical Note to Chapters I to III, part IV of {cite}`BourbakiLie1`).
 
-Bourbaki and Serre define semisimple Lie algebras by the absence of abelian ideals, or by the
-radical, and obtain the decomposition into simple ideals from the Killing form (Chapter I, § 6 of
-{cite}`BourbakiLie1`; Chapter II of {cite}`Serre1987Lie`). Both state this decomposition and the
+Bourbaki and Serre define semisimple Lie algebras by the absence of non-zero abelian ideals, or by
+the vanishing of the radical, and obtain the decomposition into simple ideals from the Killing form
+(Chapter I, § 6 of {cite}`BourbakiLie1`; Chapter II of {cite}`Serre1987Lie`). Both state this decomposition and the
 theorem on derivations for Lie algebras of finite dimension in characteristic $0$.
 {prf:ref}`thm-invariant-form-decomposition`, {prf:ref}`cor-killing-nondegenerate`, and
 {prf:ref}`thm-derivations-inner` hold in every characteristic, except for the last claim of
 {prf:ref}`thm-derivations-inner`, which needs characteristic $0$. Kaplansky describes the same
-path for Lie algebras of characteristic $0$, and remarked in 1963 that for those with radical zero
-no direct proof of the decomposition had been found (p. 123 of {cite}`Kaplansky1963Lie`).
+path for Lie algebras of characteristic $0$, and remarked in 1963 that no direct proof of the
+decomposition had been found for those with radical zero (p. 123 of {cite}`Kaplansky1963Lie`).
 
-Kaplansky's survey also discusses the characteristic $p$: the Lie algebra of all $p\times p$
-matrices modulo the scalar matrices has radical zero and is no direct sum of simple Lie algebras,
+Kaplansky's survey also discusses characteristic $p$: the Lie algebra of all $p\times p$ matrices
+modulo the scalar matrices has radical zero and is not a direct sum of simple Lie algebras,
 and there are simple Lie algebras whose Killing form is zero (pp. 129–130 of
 {cite}`Kaplansky1963Lie`). The survey does not exclude $p=2$, where the first of these Lie
-algebras is solvable. Bourbaki treats the ideals of $\mathfrak{gl}_n(K)$ in every characteristic
-$p$, without the case $n=p=2$, and the simple Lie algebras of dimension $3$, which have
-derivations that are not inner if $p=2$, in two exercises (Chapter I, § 6, Exercises 23 and 24 of
+algebras is solvable. In two exercises Bourbaki treats the ideals of $\mathfrak{gl}_n(K)$ in every
+characteristic $p$, except in the case $n=p=2$, and the simple Lie algebras of dimension $3$, which
+have derivations that are not inner if $p=2$ (Chapter I, § 6, Exercises 23 and 24 of
 {cite}`BourbakiLie1`).
 
 % formalisation-note

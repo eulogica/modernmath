@@ -3,8 +3,8 @@
 A Lie algebra $L$ is solvable if the series $L$, $[L,L]$, $[[L,L],[L,L]]$, \dots{} reaches $0$ after finitely many steps, and nilpotent if the
 series $L$, $[L,L]$, $[L,[L,L]]$, \dots{} does. The upper triangular matrices form a solvable Lie algebra, and the upper triangular matrices with
 zero diagonal form a nilpotent one. The theorems of Engel and Lie show that these examples are typical: a Lie algebra of nilpotent matrices
-over a field is strictly upper triangular in a suitable basis, and a solvable Lie algebra of complex matrices is upper triangular in a suitable
-basis.
+over a field is upper triangular with zero diagonal in a suitable basis, and a solvable Lie algebra of complex matrices is upper triangular in a
+suitable basis.
 
 This page contains the following statements.
 \begin{itemize}
@@ -14,7 +14,7 @@ This page contains the following statements.
 \item Example~\ref{ex:triangular-lie-algebras}: triangular matrices.
 \item Lemma~\ref{lem:ad-nilpotent}, Lemma~\ref{lem:engel-step}, Theorem~\ref{thm:engel}, Corollary~\ref{cor:engel-ad}, and
 Corollary~\ref{cor:engel-flag}: Engel's theorem.
-\item Example~\ref{ex:lie-infinite-sum}: an example of infinite dimension.
+\item Example~\ref{ex:lie-infinite-sum}: a Lie algebra of infinite dimension that is equal to its radical and is not solvable.
 \item Lemma~\ref{lem:lie-weight-invariance}, Theorem~\ref{thm:lie}, Corollary~\ref{cor:lie-flag}, and
 Corollary~\ref{cor:lie-derived-nilpotent}: Lie's theorem.
 \item Example~\ref{ex:lie-characteristic-p}: the failure of Lie's theorem in positive characteristic.
@@ -354,16 +354,17 @@ fails in characteristic $p$.
 
 \history
 
-The notion of a solvable Lie algebra is due to Lie, who proved the reduction of solvable Lie algebras of complex matrices to triangular form. Killing observed that a Lie algebra has a
-largest solvable ideal, whose quotient has radical zero. Killing also proved that $\operatorname{ad}x$ is nilpotent for the elements $x$ of the derived ideal of a solvable
-Lie algebra, and Engel showed almost at once that Lie algebras with this property for all elements are solvable, which is in essence the theorem named after him. This is
-the account in Bourbaki's historical note \cite[Historical Note to Chapters~I to~III, part~IV]{BourbakiLie1}.
+The notion of a solvable Lie algebra is due to Lie, who proved that solvable Lie algebras of complex matrices can be reduced to triangular form. Killing observed that a Lie
+algebra has a largest solvable ideal, and that the quotient by this ideal has radical zero. He also proved that $\operatorname{ad}x$ is nilpotent for every element $x$ of the
+derived ideal of a solvable Lie algebra. Engel showed almost at once that a Lie algebra is solvable if $\operatorname{ad}x$ is nilpotent for all its elements $x$, which is in
+essence the theorem named after him. This is the account in Bourbaki's historical note \cite[Historical Note to Chapters~I to~III, part~IV]{BourbakiLie1}.
 
-The theorems are stated for Lie algebras of finite dimension by Bourbaki \cite[Chapter~I, \S\S~4 and~5]{BourbakiLie1}, Kaplansky \cite[pp.~122--123]{Kaplansky1963Lie}, and Serre
-\cite[Chapter~I]{Serre1987Lie}. Engel's theorem has forms without a field. According to Amayo, Zorn proved that a Lie ring with the maximal condition for subrings is nilpotent if
-for every element $y$ there is a number $n$ with $(\operatorname{ad}y)^n=0$, and Amayo weakened these hypotheses \cite[p.~1]{Amayo1974}. The operators $t$ and
-$\frac{d}{dt}$ of Example~\ref{ex:lie-characteristic-p} are in an exercise of Bourbaki \cite[Chapter~I, \S~4, Exercise~17]{BourbakiLie1}. The solvable Lie algebra
-in part~(3) of the example is in another exercise for $p=2$, where $L$ is the Lie algebra of all $2\times2$ matrices of trace $0$
+The theorems of Engel and Lie are stated for Lie algebras of finite dimension by Bourbaki \cite[Chapter~I, \S\S~4 and~5]{BourbakiLie1} and Serre \cite[Chapter~I]{Serre1987Lie}. Kaplansky
+states Engel's theorem for sets of nilpotent matrices that are closed under commutators \cite[Theorem~I, p.~122]{Kaplansky1963Lie}. Engel's theorem also has forms without a field. According to Amayo, Zorn proved that a Lie ring with the maximal condition for subrings is nilpotent if
+for every element $y$ there is a number $n$ with $(\operatorname{ad}y)^n=0$, and Amayo weakened these hypotheses \cite[p.~1]{Amayo1974}.
+
+The operators $t$ and $\frac{d}{dt}$ of Example~\ref{ex:lie-characteristic-p} appear in an exercise of Bourbaki \cite[Chapter~I, \S~4, Exercise~17]{BourbakiLie1}. The
+solvable Lie algebra in part~(3) of the example appears in another exercise, for $p=2$, where $L$ is the Lie algebra of all $2\times2$ matrices of trace $0$
 \cite[Chapter~I, \S~5, Exercise~15]{BourbakiLie1}.
 
 % formalisation-note
