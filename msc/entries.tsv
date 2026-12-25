@@ -312,6 +312,14 @@ stem	primary	secondary	note
 46-functional-analysis/84-finite-dimensional-inner-product-spaces	46C05	15A63 15B10	orthonormal bases, unitary and orthogonal matrices (15B10)
 46-functional-analysis/83-reproducing-kernels	46E22	46C05	
 46-functional-analysis/97-sobolev-spaces	46E35	46B50 35A23	Sobolev spaces of first order; the Rellich–Kondrachov theorem (46B50); the Poincaré inequality (35A23)
+46-functional-analysis/98-sobolev-inequalities	46E35	26D10 46B50	embeddings of Sobolev spaces into Lebesgue spaces; inequalities with derivatives (26D10); compact embeddings (46B50)
+46-functional-analysis/99-morrey-inequality	46E35	26B35 26D10	continuity of Sobolev functions; Hölder and Lipschitz functions (26B35); inequalities with derivatives (26D10)
+46-functional-analysis/100-trudinger-inequality	46E35	26D10 46E30 42B35	the borderline case of the embeddings; inequalities with derivatives (26D10); exponential integrability (46E30); bounded mean oscillation (42B35)
+46-functional-analysis/101-sobolev-lipschitz-domains	46E35	46B50 26D10	extension of Sobolev functions from Lipschitz domains; compact embeddings (46B50); the Poincaré–Wirtinger inequality (26D10)
+46-functional-analysis/102-traces-sobolev-functions	46E35	26B20 26D10	boundary values of Sobolev functions; the divergence formula and Green's formula (26B20); the Poincaré–Friedrichs inequality (26D10)
+46-functional-analysis/111-sobolev-spaces-higher-order	46E35		weak derivatives and Sobolev spaces of higher order
+46-functional-analysis/112-sobolev-embeddings-higher-order	46E35	46B50 26D10 46J10	embeddings of Sobolev spaces of higher order; compact embeddings (46B50); inequalities between derivatives (26D10); algebras of Sobolev functions (46J10)
+46-functional-analysis/113-polynomial-approximation-sobolev	46E35	41A10 65D05	approximation of Sobolev functions by polynomials (41A10); the error of linear interpolation (65D05)
 46-functional-analysis/64-bilipschitz-derivatives	46G05	03E15 46T20	
 46-functional-analysis/21-banach-algebras	46H05	46J05 47A10	
 46-functional-analysis/90-spectra-in-algebras	46H05	16U60 15A18	
@@ -326,10 +334,15 @@ stem	primary	secondary	note
 46-functional-analysis/24-positivity	46L05		
 46-functional-analysis/25-ideals	46L05	46H10	
 46-functional-analysis/26-hereditary-subalgebras	46L05		
+46-functional-analysis/103-unitary-group-cstar	46L05	22A05	
+46-functional-analysis/105-projections-extreme-points	46L05	46B20	
+46-functional-analysis/106-hilbert-cstar-modules	46L08	46L05	
+46-functional-analysis/107-matrices-over-cstar-algebras	46L05	46L07	
 46-functional-analysis/27-von-neumann	46L10	46L05	
 46-functional-analysis/28-representations	46L05		
 46-functional-analysis/29-states	46L30	46L05	
 46-functional-analysis/30-spectral-theorem	46L10	47B15 47A60	
+46-functional-analysis/104-normal-elements	46L05	47B15 47A62	
 46-functional-analysis/31-normal-functionals	46L10	46L30	
 46-functional-analysis/32-w-star-algebras	46L10	46L05	Sakai's characterisation, the enveloping von Neumann algebra
 46-functional-analysis/33-abelian-von-neumann	46L10		
@@ -345,6 +358,7 @@ stem	primary	secondary	note
 46-functional-analysis/41-af-algebras	46L35	46L05 19K14	Elliott's classification, dimension groups
 46-functional-analysis/42-multipliers-extensions	46L05	19K33	
 46-functional-analysis/43-completely-positive	46L07	46L05	
+46-functional-analysis/108-positive-linear-maps	46L05	46L30 46L07	
 46-functional-analysis/44-tensor-products	46L06	46L05	
 46-functional-analysis/45-cuntz-algebras	46L05	46L35	
 46-functional-analysis/46-primitive-ideal-space	46L05	46L45 54D10	

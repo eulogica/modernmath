@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 9391 | 198 | 0 | 9589 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 9517 | 425 | 0 | 9942 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -411,7 +411,37 @@ group.
 | `Bundle.Trivialization.tendsto_nhds_iff` | Mathlib | theorem | `Mathlib/Topology/FiberBundle/Trivialization.lean`, line 520 | `prop:fibre-bundle-continuity` | Mathlib |  |
 | `Bundle.Trivialization.transFiberHomeomorph` | Mathlib | def | `Mathlib/Topology/FiberBundle/Trivialization.lean`, line 737 | `prop:products-of-fibre-bundles` | Mathlib |  |
 | `Bundle.zeroSection` | Mathlib | def | `Mathlib/Topology/VectorBundle/Basic.lean`, line 354 | `prop:vector-bundle-fibres` | Mathlib |  |
+| `CStarAlgebra` | Mathlib | class | `Mathlib/Analysis/CStarAlgebra/Classes.lean`, line 37 | `def:cstar-algebra` | Mathlib |  |
+| `CStarAlgebra.approximateUnit` | Mathlib | def | `Mathlib/Analysis/CStarAlgebra/ApproximateUnit.lean`, line 217 | `thm:approximate-unit` | Mathlib |  |
+| `CStarAlgebra.directedOn_nonneg_ball` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ApproximateUnit.lean`, line 104 | `thm:approximate-unit` | Mathlib |  |
+| `CStarAlgebra.exists_sum_four_nonneg` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/SpecialFunctions/PosPart.lean`, line 63 | `lem:four-positive-elements` | Mathlib |  |
+| `CStarAlgebra.exists_sum_four_unitary` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Unitary/Span.lean`, line 88 | `cor:four-unitaries` | Mathlib |  |
+| `CStarAlgebra.hasBasis_approximateUnit` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ApproximateUnit.lean`, line 222 | `thm:approximate-unit` | Mathlib |  |
+| `CStarAlgebra.increasingApproximateUnit` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ApproximateUnit.lean`, line 324 | `thm:approximate-unit` | Mathlib |  |
+| `CStarAlgebra.isMulCommutative_nonUnital_adjoin` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Fuglede.lean`, line 206 | `thm:commuting-normal-elements` | Mathlib |  |
+| `CStarAlgebra.isMulCommutative_nonUnital_adjoin_pair` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Fuglede.lean`, line 211 | `thm:commuting-normal-elements` | Mathlib |  |
 | `CStarAlgebra.nonneg_iff_eq_star_mul_self` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 375 | `prop:positive-spectrum` | Mathlib |  |
+| `CStarAlgebra.span_unitary` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Unitary/Span.lean`, line 108 | `cor:four-unitaries` | Mathlib |  |
+| `CStarAlgebra.toReal_spectralRadius_star_mul_self_eq_norm_sq` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/Spectrum.lean`, line 158 | `cor:unique-norm` | Mathlib |  |
+| `CStarMatrix` | Mathlib | def | `Mathlib/Analysis/CStarAlgebra/CStarMatrix.lean`, line 45 | `def:matrices-over-cstar-algebra` | Mathlib |  |
+| `CStarMatrix.inner_toCLM_conjTranspose_left` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/CStarMatrix.lean`, line 568 | `thm:matrices-cstar-algebra` | Mathlib |  |
+| `CStarMatrix.instNonUnitalCStarAlgebra` | Mathlib | instance | `Mathlib/Analysis/CStarAlgebra/CStarMatrix.lean`, line 799 | `thm:matrices-cstar-algebra` | Mathlib |  |
+| `CStarMatrix.map_injective` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/CStarMatrix.lean`, line 88 | `prop:matrix-homomorphisms` | Mathlib |  |
+| `CStarMatrix.mapₙₐ` | Mathlib | def | `Mathlib/Analysis/CStarAlgebra/CStarMatrix.lean`, line 447 | `prop:matrix-homomorphisms` | Mathlib |  |
+| `CStarMatrix.norm_def` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/CStarMatrix.lean`, line 585 | `thm:matrices-cstar-algebra` | Mathlib |  |
+| `CStarMatrix.norm_entry_le_norm` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/CStarMatrix.lean`, line 597 | `thm:matrices-cstar-algebra` | Mathlib |  |
+| `CStarMatrix.toCLM` | Mathlib | def | `Mathlib/Analysis/CStarAlgebra/CStarMatrix.lean`, line 488 | `def:matrices-over-cstar-algebra` | Mathlib |  |
+| `CStarMatrix.toCLM_apply_eq_sum` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/CStarMatrix.lean`, line 509 | `def:matrices-over-cstar-algebra` | Mathlib |  |
+| `CStarMatrix.toCLM_injective` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/CStarMatrix.lean`, line 546 | `thm:matrices-cstar-algebra` | Mathlib |  |
+| `CStarMatrix.uniformEmbedding_ofMatrix` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/CStarMatrix.lean`, line 833 | `thm:matrices-cstar-algebra` | Mathlib |  |
+| `CStarModule` | Mathlib | class | `Mathlib/Analysis/CStarAlgebra/Module/Defs.lean`, line 73 | `def:hilbert-module` | Mathlib |  |
+| `CStarModule.continuous_inner` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Module/Defs.lean`, line 313 | `prop:hilbert-module-norm` | Mathlib |  |
+| `CStarModule.inner_mul_inner_swap_le` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Module/Defs.lean`, line 203 | `thm:module-cauchy-schwarz` | Mathlib |  |
+| `CStarModule.norm_eq_csSup` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Module/Defs.lean`, line 280 | `prop:hilbert-module-norm` | Mathlib |  |
+| `CStarModule.norm_inner_le` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Module/Defs.lean`, line 233 | `thm:module-cauchy-schwarz` | Mathlib |  |
+| `CStarModule.norm_sq_eq` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Module/Defs.lean`, line 181 | `def:hilbert-module` | Mathlib |  |
+| `CStarModule.norm_triangle` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Module/Defs.lean`, line 249 | `prop:hilbert-module-norm` | Mathlib |  |
+| `CStarModule.normedSpaceCore` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Module/Defs.lean`, line 267 | `prop:hilbert-module-norm` | Mathlib |  |
 | `CantorBendixson.isClosed_iteratedDerivedSet` | Mathlib | alias | `Mathlib/Topology/CantorBendixson.lean`, line 127 | `prop:cantor-bendixson-derivatives` | Mathlib |  |
 | `CantorBendixson.isClosed_perfectKernel` | Mathlib | alias | `Mathlib/Topology/CantorBendixson.lean`, line 194 | `thm:perfect-kernel` | Mathlib |  |
 | `CantorBendixson.iteratedDerivedSet` | Mathlib | alias | `Mathlib/Topology/CantorBendixson.lean`, line 71 | `def:cantor-bendixson-derivative` | Mathlib |  |
@@ -783,6 +813,8 @@ group.
 | `Combinatorics.Subspace.exists_mono_in_high_dimension_fin` | Mathlib | theorem | `Mathlib/Combinatorics/HalesJewett.lean`, line 504 | `thm:hales-jewett-multidimensional` | Mathlib |  |
 | `Combinatorics.Subspace.toFun` | Mathlib | def | `Mathlib/Combinatorics/HalesJewett.lean`, line 106 | `def:combinatorial-line` | Mathlib |  |
 | `Combinatorics.exists_mono_homothetic_copy` | Mathlib | theorem | `Mathlib/Combinatorics/HalesJewett.lean`, line 459 | `cor:homothetic-copies`, `thm:van-der-waerden` | Mathlib |  |
+| `Commute.expUnitary` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/Exponential.lean`, line 61 | `lem:exponential-self-adjoint` | Mathlib |  |
+| `Commute.expUnitary_add` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/Exponential.lean`, line 55 | `lem:exponential-self-adjoint` | Mathlib |  |
 | `Commute.exp_right` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/Exponential.lean`, line 229 | `prop:exponential-homomorphisms` | Mathlib |  |
 | `Commute.gelfandRadius_add_le` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean`, line 186 | `prop:gelfand-radius-commuting` | Mathlib |  |
 | `Commute.gelfandRadius_mul_le` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean`, line 197 | `prop:gelfand-radius-commuting` | Mathlib |  |
@@ -841,6 +873,8 @@ group.
 | `CompleteType.isTopologicalBasis_range_typesWith` | Mathlib | lemma | `Mathlib/ModelTheory/Topology/Types.lean`, line 39 | `def:type-space`, `prop:type-space-basis`, `thm:type-space-compact` | Mathlib |  |
 | `CompletelyNormalSpace` | Mathlib | class | `Mathlib/Topology/Separation/Regular.lean`, line 666 | `def:completely-normal` | Mathlib |  |
 | `CompletelyNormalSpace.of_regularSpace_secondCountableTopology` | Mathlib | instance | `Mathlib/Topology/Separation/Regular.lean`, line 742 | `thm:regular-lindelof-normal` | Mathlib |  |
+| `CompletelyPositiveMap` | Mathlib | structure | `Mathlib/Analysis/CStarAlgebra/CompletelyPositiveMap.lean`, line 51 | `def:completely-positive` | Mathlib |  |
+| `CompletelyPositiveMapClass` | Mathlib | class | `Mathlib/Analysis/CStarAlgebra/CompletelyPositiveMap.lean`, line 66 | `def:completely-positive` | Mathlib |  |
 | `CompletelyRegularSpace` | Mathlib | class | `Mathlib/Topology/Separation/CompletelyRegular.lean`, line 69 | `def:completely-regular` | Mathlib |  |
 | `CompletelyRegularSpace.exists_uniformSpace` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Uniformizable.lean`, line 115 | `thm:uniformisable-spaces` | Mathlib |  |
 | `CompletelyRegularSpace.instRegularSpace` | Mathlib | instance | `Mathlib/Topology/Separation/CompletelyRegular.lean`, line 85 | `prop:completely-regular` | Mathlib |  |
@@ -1142,6 +1176,8 @@ group.
 | `ContinuousLinearMap.le_def` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/Positive.lean`, line 478 | `def:positive-operator` | Mathlib |  |
 | `ContinuousLinearMap.lipschitz` | Mathlib | alias | `Mathlib/Analysis/Normed/Operator/NNNorm.lean`, line 140 | `prop:bounded-operators` | Mathlib |  |
 | `ContinuousLinearMap.mem_invtSubmodule_adjoint_iff` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 496 | `prop:invariant-subspaces` | Mathlib |  |
+| `ContinuousLinearMap.monotone_iff_opNorm_eq_map_one` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/PositiveLinearFunctional.lean`, line 136 | `cor:positive-functional-norm` | Mathlib |  |
+| `ContinuousLinearMap.monotone_iff_tendsto_nhds_opNorm` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/PositiveLinearFunctional.lean`, line 121 | `cor:positive-functional-norm` | Mathlib |  |
 | `ContinuousLinearMap.nonneg_iff_isPositive` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/Positive.lean`, line 485 | `prop:positive-spectrum` | Mathlib |  |
 | `ContinuousLinearMap.norm_abs` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Abs.lean`, line 108 | `prop:operator-absolute-value` | Mathlib |  |
 | `ContinuousLinearMap.norm_abs_apply` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Abs.lean`, line 99 | `prop:operator-absolute-value` | Mathlib |  |
@@ -1528,6 +1564,8 @@ group.
 | `Disjoint.hasSeparatingCover_closed_gdelta_right` | Mathlib | theorem | `Mathlib/Topology/Separation/GDelta.lean`, line 69 | `prop:perfectly-normal` | Mathlib |  |
 | `DistribLattice` | Mathlib | class | `Mathlib/Order/Defs/Lattice.lean`, line 293 | `def:lattice` | Mathlib |  |
 | `DistribLattice.prime_ideal_of_disjoint_filter_ideal` | Mathlib | theorem | `Mathlib/Order/PrimeSeparator.lean`, line 46 | `lem:prime-filter` | Mathlib |  |
+| `DoubleCentralizer` | Mathlib | structure | `Mathlib/Analysis/CStarAlgebra/Multiplier.lean`, line 68 | `def:multipliers` | Mathlib |  |
+| `DoubleCentralizer.coeHom` | Mathlib | def | `Mathlib/Analysis/CStarAlgebra/Multiplier.lean`, line 466 | `def:multipliers` | Mathlib |  |
 | `Down.card_compression` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/Compression/Down.lean`, line 263 | `prop:down-compression` | Mathlib |  |
 | `Down.compression` | Mathlib | def | `Mathlib/Combinatorics/SetFamily/Compression/Down.lean`, line 215 | `def:down-compression` | Mathlib |  |
 | `Down.compression_idem` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/Compression/Down.lean`, line 254 | `prop:down-compression` | Mathlib |  |
@@ -1748,6 +1786,7 @@ group.
 | `Filter.HasBasis.tendsto_right_iff` | Mathlib | theorem | `Mathlib/Order/Filter/Bases/Basic.lean`, line 663 | `prop:continuity-at-point`, `prop:map-limits` | Mathlib |  |
 | `Filter.HasBasis.uniformContinuous_iff` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Defs.lean`, line 716 | `prop:entourage-bases` | Mathlib |  |
 | `Filter.HasBasis.uniformity_closure` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Basic.lean`, line 219 | `prop:uniform-topology` | Mathlib |  |
+| `Filter.IsIncreasingApproximateUnit` | Mathlib | structure | `Mathlib/Analysis/CStarAlgebra/ApproximateUnit.lean`, line 143 | `def:approximate-unit` | Mathlib |  |
 | `Filter.NeBot` | Mathlib | class | `Mathlib/Order/Filter/Defs.lean`, line 271 | `def:ultrafilter` | Mathlib |  |
 | `Filter.Product` | Mathlib | def | `Mathlib/Order/Filter/Germ/Basic.lean`, line 91 | `def:ultraproduct` | Mathlib |  |
 | `Filter.Tendsto` | Mathlib | def | `Mathlib/Order/Filter/Defs.lean`, line 416 | `def:filter-convergence`, `def:relative-limit` | Mathlib |  |
@@ -3702,7 +3741,7 @@ group.
 | `IsRightContinuous.separableSpace_range` | Mathlib | lemma | `Mathlib/Topology/Order/Cadlag.lean`, line 329 | `prop:cadlag` | Mathlib |  |
 | `IsRightUniformGroup` | Mathlib | class | `Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean`, line 81 | `def:group-uniformities` | Mathlib |  |
 | `IsRightUniformGroup.completeSpace_of_weaklyLocallyCompactSpace` | Mathlib | theorem | `Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean`, line 114 | `prop:locally-compact-complete` | Mathlib |  |
-| `IsSelfAdjoint` | Mathlib | def | `Mathlib/Algebra/Star/SelfAdjoint.lean`, line 54 | `def:self-adjoint-operator`, `def:unbounded-self-adjoint` | Mathlib |  |
+| `IsSelfAdjoint` | Mathlib | def | `Mathlib/Algebra/Star/SelfAdjoint.lean`, line 54 | `def:cstar-algebra`, `def:self-adjoint-operator`, `def:unbounded-self-adjoint` | Mathlib |  |
 | `IsSelfAdjoint.adjoint_conj` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 378 | `prop:self-adjoint-symmetric` | Mathlib |  |
 | `IsSelfAdjoint.conj_adjoint` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 371 | `prop:self-adjoint-symmetric` | Mathlib |  |
 | `IsSelfAdjoint.dense_domain` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/LinearPMap.lean`, line 240 | `def:unbounded-self-adjoint`, `prop:self-adjoint-closed` | Mathlib |  |
@@ -3710,8 +3749,12 @@ group.
 | `IsSelfAdjoint.hasEigenvector_of_isMaxOn` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Rayleigh.lean`, line 278 | `thm:rayleigh-quotient` | Mathlib |  |
 | `IsSelfAdjoint.hasEigenvector_of_isMinOn` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Rayleigh.lean`, line 297 | `thm:rayleigh-quotient` | Mathlib |  |
 | `IsSelfAdjoint.isClosed` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/LinearPMap.lean`, line 339 | `prop:self-adjoint-closed` | Mathlib |  |
-| `IsSelfAdjoint.mem_spectrum_eq_re` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/Spectrum.lean`, line 178 | `prop:positive-spectrum` | Mathlib |  |
+| `IsSelfAdjoint.map'` | Mathlib | lemma | `Mathlib/Algebra/Order/Star/Basic.lean`, line 534 | `prop:positive-map-bounded` | Mathlib |  |
+| `IsSelfAdjoint.mem_spectrum_eq_re` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/Spectrum.lean`, line 178 | `cor:spectrum-special`, `prop:positive-spectrum` | Mathlib |  |
+| `IsSelfAdjoint.norm_pow_two_pow` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/Basic.lean`, line 291 | `prop:normal-norm` | Mathlib |  |
+| `IsSelfAdjoint.self_add_I_smul_cfcSqrt_sub_sq_mem_unitary` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Unitary/Span.lean`, line 37 | `prop:self-adjoint-contraction-unitary` | Mathlib |  |
 | `IsSelfAdjoint.smul_mem_skewAdjoint` | Mathlib | theorem | `Mathlib/Algebra/Star/SelfAdjoint.lean`, line 641 | `prop:exponential-involution` | Mathlib |  |
+| `IsSelfAdjoint.spectralRadius_eq_nnNorm` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/Spectrum.lean`, line 119 | `prop:normal-norm` | Mathlib |  |
 | `IsSemilinearSet` | Mathlib | def | `Mathlib/ModelTheory/Arithmetic/Presburger/Semilinear/Defs.lean`, line 109 | `def:semilinear-set` | Mathlib |  |
 | `IsSemilinearSet.add` | Mathlib | theorem | `Mathlib/ModelTheory/Arithmetic/Presburger/Semilinear/Defs.lean`, line 189 | `prop:semilinear-basic` | Mathlib |  |
 | `IsSemilinearSet.biInter` | Mathlib | theorem | `Mathlib/ModelTheory/Arithmetic/Presburger/Semilinear/Basic.lean`, line 328 | `thm:semilinear-closure` | Mathlib |  |
@@ -3758,8 +3801,17 @@ group.
 | `IsSimplyConnected` | Mathlib | def | `Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean`, line 137 | `def:simply-connected-set` | Mathlib |  |
 | `IsSpectralMap` | Mathlib | structure | `Mathlib/Topology/Spectral/Hom.lean`, line 42 | `def:spectral-map` | Mathlib |  |
 | `IsSpectralMap.comp` | Mathlib | theorem | `Mathlib/Topology/Spectral/Hom.lean`, line 58 | `prop:spectral-maps` | Mathlib |  |
-| `IsStarNormal` | Mathlib | class | `Mathlib/Algebra/Star/SelfAdjoint.lean`, line 59 | `def:self-adjoint-operator` | Mathlib |  |
-| `IsStarProjection` | Mathlib | structure | `Mathlib/Algebra/Star/StarProjection.lean`, line 29 | `def:self-adjoint-operator` | Mathlib |  |
+| `IsStarNormal` | Mathlib | class | `Mathlib/Algebra/Star/SelfAdjoint.lean`, line 59 | `def:cstar-algebra`, `def:self-adjoint-operator` | Mathlib |  |
+| `IsStarNormal.commute_star_left` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Fuglede.lean`, line 183 | `cor:fuglede-putnam-cstar` | Mathlib |  |
+| `IsStarNormal.commute_star_right` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Fuglede.lean`, line 177 | `cor:fuglede-putnam-cstar`, `thm:fuglede-putnam` | Mathlib |  |
+| `IsStarNormal.spectralRadius_eq_nnNorm` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/Spectrum.lean`, line 137 | `prop:normal-norm` | Mathlib |  |
+| `IsStarOrtho` | Mathlib | structure | `Mathlib/Algebra/Star/Basic.lean`, line 668 | `def:projection-cstar` | Mathlib |  |
+| `IsStarOrtho.nnNorm_sum` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean`, line 248 | `prop:orthogonal-elements-norm` | Mathlib |  |
+| `IsStarOrtho.norm_add` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean`, line 228 | `prop:orthogonal-elements-norm` | Mathlib |  |
+| `IsStarOrtho.norm_sub` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean`, line 241 | `prop:orthogonal-elements-norm` | Mathlib |  |
+| `IsStarProjection` | Mathlib | structure | `Mathlib/Algebra/Star/StarProjection.lean`, line 29 | `def:projection-cstar`, `def:self-adjoint-operator` | Mathlib |  |
+| `IsStarProjection.nonneg` | Mathlib | theorem | `Mathlib/Algebra/Order/Star/Basic.lean`, line 226 | `prop:projection-criteria` | Mathlib |  |
+| `IsStarProjection.norm_le` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/Basic.lean`, line 297 | `prop:projection-criteria` | Mathlib |  |
 | `IsStationary` | Mathlib | def | `Mathlib/SetTheory/Cardinal/Cofinality/Club.lean`, line 290 | `def:club-stationary` | Mathlib |  |
 | `IsStationary.isCofinal` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Cofinality/Club.lean`, line 311 | `prop:stationary-basics` | Mathlib |  |
 | `IsStationary.mono` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Cofinality/Club.lean`, line 297 | `prop:stationary-basics` | Mathlib |  |
@@ -4261,8 +4313,11 @@ group.
 | `Matrix.SpecialLinearGroup.isClosedEmbedding_val` | Mathlib | lemma | `Mathlib/Topology/Algebra/Group/Matrix.lean`, line 118 | `prop:special-linear-groups` | Mathlib |  |
 | `Matrix.SpecialLinearGroup.isEmbedding_toGL` | Mathlib | lemma | `Mathlib/Topology/Algebra/Group/Matrix.lean`, line 155 | `prop:special-linear-groups` | Mathlib |  |
 | `Matrix.SpecialLinearGroup.isTopologicalGroup` | Mathlib | instance | `Mathlib/Topology/Algebra/Group/Matrix.lean`, line 129 | `prop:special-linear-groups` | Mathlib |  |
+| `Matrix.instCStarAlgebra` | Mathlib | def | `Mathlib/Analysis/CStarAlgebra/Matrix.lean`, line 307 | `ex:cstar-algebras` | Mathlib |  |
 | `Matrix.isIrreducible_iff_exists_pow_pos` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean`, line 160 | `thm:irreducible-matrix-powers` | Mathlib |  |
 | `Matrix.isIrreducible_transpose_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean`, line 224 | `prop:irreducible-matrix-transpose` | Mathlib |  |
+| `Matrix.l2_opNorm_conjTranspose_mul_self` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Matrix.lean`, line 210 | `ex:cstar-algebras` | Mathlib |  |
+| `Matrix.l2_opNorm_def` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Matrix.lean`, line 196 | `ex:cstar-algebras` | Mathlib |  |
 | `Matrix.mem_unitaryGroup_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/UnitaryGroup.lean`, line 117 | `def:unitary-matrix` | Mathlib |  |
 | `Matrix.mem_unitaryGroup_iff'` | Mathlib | theorem | `Mathlib/LinearAlgebra/UnitaryGroup.lean`, line 121 | `def:unitary-matrix` | Mathlib |  |
 | `Matrix.orthogonalGroup` | Mathlib | abbrev | `Mathlib/LinearAlgebra/UnitaryGroup.lean`, line 319 | `def:unitary-matrix` | Mathlib |  |
@@ -4506,11 +4561,15 @@ group.
 | `MeasureTheory.Measure.sigmaFinite_haarMeasure` | Mathlib | instance | `Mathlib/MeasureTheory/Measure/Haar/Basic.lean`, line 565 | `thm:haar` | Mathlib |  |
 | `MeasureTheory.analyticSet_iff_exists_polishSpace_range` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 213 | `def:analytic` | Mathlib |  |
 | `MeasureTheory.borel_eq_borel_of_le` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 891 | `thm:borel-continuous`, `thm:clopen-topology` | Mathlib |  |
+| `MeasureTheory.eLpNorm_le_eLpNorm_fderiv_of_eq` | Mathlib | theorem | `Mathlib/Analysis/FunctionalSpaces/SobolevInequality.lean`, line 602 | `thm:gagliardo-nirenberg-sobolev` | Mathlib |  |
+| `MeasureTheory.eLpNorm_le_eLpNorm_fderiv_one` | Mathlib | theorem | `Mathlib/Analysis/FunctionalSpaces/SobolevInequality.lean`, line 440 | `thm:gagliardo-nirenberg-sobolev` | Mathlib |  |
 | `MeasureTheory.embeddingReal` | Mathlib | def | `Mathlib/MeasureTheory/Constructions/Polish/EmbeddingReal.lean`, line 67 | `cor:standard-borel-real` | Mathlib |  |
 | `MeasureTheory.exists_measurableEmbedding_real` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/EmbeddingReal.lean`, line 61 | `cor:standard-borel-real` | Mathlib |  |
 | `MeasureTheory.exists_subset_real_measurableEquiv` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/EmbeddingReal.lean`, line 46 | `cor:standard-borel-real` | Mathlib |  |
 | `MeasureTheory.integral_biUnion_eq_sum_powerset` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Bochner/Set.lean`, line 199 | `thm:inclusion-exclusion-integral` | Mathlib |  |
 | `MeasureTheory.isClopenable_iff_measurableSet` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 903 | `cor:clopenable-borel` | Mathlib |  |
+| `MeasureTheory.lintegral_mul_prod_lintegral_pow_le` | Mathlib | theorem | `Mathlib/Analysis/FunctionalSpaces/SobolevInequality.lean`, line 260 | `lem:products-omitting-variables` | Mathlib |  |
+| `MeasureTheory.lintegral_prod_lintegral_pow_le` | Mathlib | theorem | `Mathlib/Analysis/FunctionalSpaces/SobolevInequality.lean`, line 273 | `lem:products-omitting-variables` | Mathlib |  |
 | `MeasureTheory.measurableEmbedding_embeddingReal` | Mathlib | lemma | `Mathlib/MeasureTheory/Constructions/Polish/EmbeddingReal.lean`, line 70 | `cor:standard-borel-real` | Mathlib |  |
 | `MeasureTheory.measurableSet_exists_tendsto` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 997 | `prop:convergence-set` | Mathlib |  |
 | `MeasureTheory.measurableSet_range_of_continuous_injective` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 662 | `thm:lusin-souslin` | Mathlib |  |
@@ -4990,7 +5049,15 @@ group.
 | `NonUnitalAlgHom.norm_toStrongDual_le` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/Spectrum.lean`, line 809 | `prop:characters-contractive` | Mathlib |  |
 | `NonUnitalAlgHom.quasispectrum_apply_subset` | Mathlib | lemma | `Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean`, line 349 | `prop:quasi-spectrum-rules` | Mathlib |  |
 | `NonUnitalAlgHom.toAlgHom` | Mathlib | def | `Mathlib/Algebra/Algebra/Unitization.lean`, line 751 | `prop:unitisation-universal` | Mathlib |  |
+| `NonUnitalCStarAlgebra` | Mathlib | class | `Mathlib/Analysis/CStarAlgebra/Classes.lean`, line 29 | `def:cstar-algebra` | Mathlib |  |
 | `NonUnitalNormedRing` | Mathlib | class | `Mathlib/Analysis/Normed/Ring/Basic.lean`, line 68 | `def:banach-algebra`, `def:normed-algebra` | Mathlib |  |
+| `NonUnitalStarAlgHom.isometry` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Hom.lean`, line 129 | `thm:homomorphisms` | Mathlib |  |
+| `NonUnitalStarAlgHom.map_le_map_iff` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Hom.lean`, line 88 | `prop:homomorphism-order` | Mathlib |  |
+| `NonUnitalStarAlgHom.norm_apply_le` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Spectrum.lean`, line 289 | `thm:homomorphisms` | Mathlib |  |
+| `NonUnitalStarAlgHom.norm_map` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Hom.lean`, line 104 | `thm:homomorphisms` | Mathlib |  |
+| `NonUnitalStarAlgHom.toOrderEmbedding` | Mathlib | def | `Mathlib/Analysis/CStarAlgebra/Hom.lean`, line 74 | `prop:homomorphism-order` | Mathlib |  |
+| `NonUnitalStarAlgHomClass.instCompletelyPositiveMapClass` | Mathlib | instance | `Mathlib/Analysis/CStarAlgebra/CompletelyPositiveMap.lean`, line 154 | `ex:completely-positive` | Mathlib |  |
+| `NonUnitalStarSubalgebra.isMulCommutative_topologicalClosure` | Mathlib | instance | `Mathlib/Topology/Algebra/NonUnitalStarAlgebra.lean`, line 69 | `thm:commuting-normal-elements` | Mathlib |  |
 | `NoncompactSpace` | Mathlib | class | `Mathlib/Topology/Defs/Filter.lean`, line 307 | `def:compact-space` | Mathlib |  |
 | `NormalSpace` | Mathlib | class | `Mathlib/Topology/Separation/Regular.lean`, line 512 | `def:normal-space` | Mathlib |  |
 | `NormalSpace.instCompletelyRegularSpace` | Mathlib | instance | `Mathlib/Topology/Separation/CompletelyRegular.lean`, line 94 | `cor:normal-completely-regular` | Mathlib |  |
@@ -5828,6 +5895,16 @@ group.
 | `PolynormableSpace` | Mathlib | class | `Mathlib/Analysis/LocallyConvex/WithSeminorms.lean`, line 309 | `def:seminorm-topology` | Mathlib |  |
 | `PolynormableSpace.banach_steinhaus` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Barrelled.lean`, line 192 | `thm:barrelled-banach-steinhaus` | Mathlib |  |
 | `PolynormableSpace.withSeminorms` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/WithSeminorms.lean`, line 320 | `thm:locally-convex-seminorms` | Mathlib |  |
+| `PositiveContinuousLinearMap.norm_map_sq_le_opNorm_mul` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/PositiveLinearFunctional.lean`, line 43 | `prop:positive-functional-estimates` | Mathlib |  |
+| `PositiveContinuousLinearMap.ofReal_opNorm_eq_map_one` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/PositiveLinearFunctional.lean`, line 80 | `lem:positive-continuous` | Mathlib |  |
+| `PositiveContinuousLinearMap.tendsto_nhds_opNorm` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/PositiveLinearFunctional.lean`, line 54 | `lem:positive-continuous` | Mathlib |  |
+| `PositiveLinearMap` | Mathlib | structure | `Mathlib/Algebra/Order/Module/PositiveLinearMap.lean`, line 33 | `def:completely-positive`, `def:state`, `prop:positive-map-bounded` | Mathlib |  |
+| `PositiveLinearMap.GNS` | Mathlib | abbrev | `Mathlib/Analysis/CStarAlgebra/GelfandNaimarkSegal.lean`, line 146 | `thm:gns` | Mathlib |  |
+| `PositiveLinearMap.exists_norm_apply_le` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/PositiveLinearMap.lean`, line 65 | `lem:positive-continuous`, `prop:positive-map-bounded` | Mathlib |  |
+| `PositiveLinearMap.gnsNonUnitalStarAlgHom` | Mathlib | def | `Mathlib/Analysis/CStarAlgebra/GelfandNaimarkSegal.lean`, line 195 | `thm:gns` | Mathlib |  |
+| `PositiveLinearMap.gnsStarAlgHom` | Mathlib | def | `Mathlib/Analysis/CStarAlgebra/GelfandNaimarkSegal.lean`, line 245 | `thm:gns` | Mathlib |  |
+| `PositiveLinearMap.norm_apply_le_of_nonneg` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/PositiveLinearMap.lean`, line 50 | `thm:positive-map-norm` | Mathlib |  |
+| `PositiveLinearMap.norm_map_star_mul_sq_le` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/GelfandNaimarkSegal.lean`, line 119 | `def:state` | Mathlib |  |
 | `PowerSeries.WithPiTopology.hasProd_one_sub_X_pow` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Pentagonal/PowerSeries.lean`, line 183 | `thm:pentagonal-number-theorem` | Mathlib |  |
 | `PowerSeries.WithPiTopology.hasSum_pentagonalSeries` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Pentagonal/PowerSeries.lean`, line 113 | `thm:pentagonal-number-theorem` | Mathlib |  |
 | `PowerSeries.catalanSeries` | Mathlib | def | `Mathlib/RingTheory/PowerSeries/Catalan.lean`, line 39 | `thm:catalan-generating-function` | Mathlib |  |
@@ -6275,6 +6352,7 @@ group.
 | `SecondCountableTopology` | Mathlib | class | `Mathlib/Topology/Bases.lean`, line 789 | `def:countability-axioms` | Mathlib |  |
 | `SecondCountableTopology.of_separableSpace_orderTopology` | Mathlib | theorem | `Mathlib/Topology/Order/Basic.lean`, line 554 | `thm:order-topology-countability` | Mathlib |  |
 | `SecondCountableTopology.toHereditarilyLindelof` | Mathlib | instance | `Mathlib/Topology/Compactness/Lindelof.lean`, line 731 | `thm:second-countable-lindelof` | Mathlib |  |
+| `SemiconjBy.star_right` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Fuglede.lean`, line 166 | `cor:fuglede-putnam-cstar`, `thm:fuglede-putnam` | Mathlib |  |
 | `SemilinearMapClass.bound_of_continuous` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/Basic.lean`, line 113 | `prop:bounded-operators` | Mathlib |  |
 | `Seminorm` | Mathlib | structure | `Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean`, line 50 | `def:seminorm` | Mathlib |  |
 | `Seminorm.absorbent_ball_zero` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean`, line 939 | `prop:seminorm-properties` | Mathlib |  |
@@ -6830,6 +6908,7 @@ group.
 | `SimpleGraph.«end»` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean`, line 275 | `def:graph-end` | Mathlib |  |
 | `SimplyConnectedSpace` | Mathlib | class | `Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean`, line 41 | `def:n-connected-space`, `thm:simply-connected-characterisations` | Mathlib |  |
 | `SimplyConnectedSpace.ofContractible` | Mathlib | instance | `Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean`, line 82 | `prop:simply-connected-permanence` | Mathlib |  |
+| `SmoothPartitionOfUnity.exists_isSubordinate` | Mathlib | theorem | `Mathlib/Geometry/Manifold/PartitionOfUnity.lean`, line 559 | `lem:smooth-partition-of-unity` | Mathlib |  |
 | `Specialization.isOpen_toEquiv_preimage` | Mathlib | lemma | `Mathlib/Topology/Specialization.lean`, line 73 | `thm:alexandrov-preorders` | Mathlib |  |
 | `Specializes` | Mathlib | def | `Mathlib/Topology/Defs/Filter.lean`, line 210 | `def:specialisation` | Mathlib |  |
 | `Specializes.joinedIn` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 246 | `prop:paths` | Mathlib |  |
@@ -6849,10 +6928,14 @@ group.
 | `StandardSubspace.mulI` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean`, line 204 | `prop:standard-symplectic-complement` | Mathlib |  |
 | `StandardSubspace.symplComp` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean`, line 210 | `prop:standard-symplectic-complement` | Mathlib |  |
 | `StandardSubspace.symplComp_symplComp_eq` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean`, line 218 | `prop:standard-symplectic-complement` | Mathlib |  |
+| `StarAlgEquiv.norm_map` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Spectrum.lean`, line 315 | `cor:unique-norm` | Mathlib |  |
 | `StarConvex.contractibleSpace` | Mathlib | theorem | `Mathlib/Analysis/Convex/Contractible.lean`, line 27 | `thm:star-convex-contractible` | Mathlib |  |
 | `StarModule` | Mathlib | class | `Mathlib/Algebra/Star/Basic.lean`, line 421 | `def:banach-algebra` | Mathlib |  |
 | `StarOrderedRing.nonneg_iff_spectrum_nonneg` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean`, line 942 | `prop:positive-spectrum` | Mathlib |  |
 | `StarRing` | Mathlib | class | `Mathlib/Algebra/Star/Basic.lean`, line 293 | `def:banach-algebra` | Mathlib |  |
+| `StarRingHomClass.instOrderHomClass` | Mathlib | instance | `Mathlib/Algebra/Order/Star/Basic.lean`, line 515 | `prop:homomorphism-order` | Mathlib |  |
+| `StarSubalgebra.coe_isUnit` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Spectrum.lean`, line 236 | `cor:spectral-permanence` | Mathlib |  |
+| `StarSubalgebra.spectrum_eq` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Spectrum.lean`, line 256 | `cor:spectral-permanence` | Mathlib |  |
 | `StateTransition.EvalsTo` | Mathlib | structure | `Mathlib/Computability/StateTransition.lean`, line 259 | `def:transition-system` | Mathlib |  |
 | `StateTransition.EvalsToInTime` | Mathlib | structure | `Mathlib/Computability/StateTransition.lean`, line 269 | `def:transition-system` | Mathlib |  |
 | `StateTransition.FRespects` | Mathlib | def | `Mathlib/Computability/StateTransition.lean`, line 230 | `def:simulation-transition-systems` | Mathlib |  |
@@ -7897,7 +7980,21 @@ group.
 | `UniformSpace.toTopologicalSpace_top` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Basic.lean`, line 630 | `ex:uniformities` | Mathlib |  |
 | `UniformSpace.to_regularSpace` | Mathlib | instance | `Mathlib/Topology/UniformSpace/Separation.lean`, line 116 | `prop:uniform-separation` | Mathlib |  |
 | `Unique.instTietzeExtension` | Mathlib | instance | `Mathlib/Topology/TietzeExtension.lean`, line 136 | `prop:tietze-extension-property` | Mathlib |  |
+| `Unitary.argSelfAdjoint` | Mathlib | def | `Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean`, line 124 | `thm:unitary-logarithm` | Mathlib |  |
+| `Unitary.instLocallyPathConnectedSpace` | Mathlib | instance | `Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean`, line 331 | `thm:unitary-paths` | Mathlib |  |
+| `Unitary.isPathConnected_ball` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean`, line 317 | `thm:unitary-paths` | Mathlib |  |
 | `Unitary.linearIsometryEquiv` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 968 | `prop:isometries-unitaries` | Mathlib |  |
+| `Unitary.map` | Mathlib | def | `Mathlib/Algebra/Star/Unitary.lean`, line 354 | `prop:unitary-group-cstar` | Mathlib |  |
+| `Unitary.mem_pathComponentOne_iff` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean`, line 337 | `thm:unitary-group-component` | Mathlib |  |
+| `Unitary.mulLeft` | Mathlib | def | `Mathlib/Analysis/CStarAlgebra/Unitary/Maps.lean`, line 25 | `prop:unitary-group-cstar` | Mathlib |  |
+| `Unitary.mulRight` | Mathlib | def | `Mathlib/Analysis/CStarAlgebra/Unitary/Maps.lean`, line 59 | `prop:unitary-group-cstar` | Mathlib |  |
+| `Unitary.norm_argSelfAdjoint` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean`, line 194 | `thm:unitary-logarithm` | Mathlib |  |
+| `Unitary.norm_expUnitary_smul_argSelfAdjoint_sub_one_le` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean`, line 200 | `thm:unitary-paths` | Mathlib |  |
+| `Unitary.norm_sub_eq` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean`, line 276 | `prop:distance-unitary-unit`, `prop:unitary-group-cstar` | Mathlib |  |
+| `Unitary.norm_sub_one_lt_two_iff` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean`, line 91 | `prop:distance-unitary-unit` | Mathlib |  |
+| `Unitary.norm_sub_one_sq_eq` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean`, line 75 | `prop:distance-unitary-unit` | Mathlib |  |
+| `Unitary.openPartialHomeomorph` | Mathlib | def | `Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean`, line 247 | `thm:unitary-logarithm` | Mathlib |  |
+| `Unitary.path` | Mathlib | def | `Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean`, line 303 | `thm:unitary-paths` | Mathlib |  |
 | `Unitization` | Mathlib | structure | `Mathlib/Algebra/Algebra/Unitization.lean`, line 65 | `def:algebra-unitisation` | Mathlib |  |
 | `Unitization.algHom_ext''` | Mathlib | lemma | `Mathlib/Algebra/Algebra/Unitization.lean`, line 732 | `prop:unitisation-universal` | Mathlib |  |
 | `Unitization.antilipschitzWith_addEquiv` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/Unitization.lean`, line 173 | `prop:regular-unitisation` | Mathlib |  |
@@ -7906,6 +8003,7 @@ group.
 | `Unitization.inl` | Mathlib | def | `Mathlib/Algebra/Algebra/Unitization.lean`, line 117 | `def:algebra-unitisation` | Mathlib |  |
 | `Unitization.inr` | Mathlib | def | `Mathlib/Algebra/Algebra/Unitization.lean`, line 122 | `def:algebra-unitisation` | Mathlib |  |
 | `Unitization.inrNonUnitalAlgHom` | Mathlib | def | `Mathlib/Algebra/Algebra/Unitization.lean`, line 690 | `def:algebra-unitisation` | Mathlib |  |
+| `Unitization.instCStarAlgebra` | Mathlib | instance | `Mathlib/Analysis/CStarAlgebra/Unitization.lean`, line 182 | `prop:unitisation` | Mathlib |  |
 | `Unitization.instCompleteSpace` | Mathlib | instance | `Mathlib/Analysis/Normed/Algebra/Unitization.lean`, line 223 | `prop:regular-unitisation` | Mathlib |  |
 | `Unitization.instNormOneClass` | Mathlib | instance | `Mathlib/Analysis/Normed/Algebra/Unitization.lean`, line 249 | `prop:regular-unitisation` | Mathlib |  |
 | `Unitization.instNormedAlgebra` | Mathlib | instance | `Mathlib/Analysis/Normed/Algebra/Unitization.lean`, line 246 | `prop:regular-unitisation` | Mathlib |  |
@@ -7967,16 +8065,24 @@ group.
 | `VectorPrebundle.toFiberBundle` | Mathlib | def | `Mathlib/Topology/VectorBundle/Basic.lean`, line 922 | `thm:vector-bundle-from-trivialisations` | Mathlib |  |
 | `VectorPrebundle.toVectorBundle` | Mathlib | theorem | `Mathlib/Topology/VectorBundle/Basic.lean`, line 932 | `thm:vector-bundle-from-trivialisations` | Mathlib |  |
 | `VectorPrebundle.totalSpaceTopology` | Mathlib | def | `Mathlib/Topology/VectorBundle/Basic.lean`, line 886 | `thm:vector-bundle-from-trivialisations` | Mathlib |  |
+| `VonNeumannAlgebra` | Mathlib | structure | `Mathlib/Analysis/VonNeumannAlgebra/Basic.lean`, line 70 | `def:von-neumann-algebra` | Mathlib |  |
+| `VonNeumannAlgebra.IsIdempotentElem.mem_iff` | Mathlib | theorem | `Mathlib/Analysis/VonNeumannAlgebra/Basic.lean`, line 148 | `prop:projections-commutant` | Mathlib |  |
+| `VonNeumannAlgebra.IsStarProjection.mem_iff` | Mathlib | theorem | `Mathlib/Analysis/VonNeumannAlgebra/Basic.lean`, line 157 | `prop:projections-commutant` | Mathlib |  |
+| `VonNeumannAlgebra.commutant` | Mathlib | def | `Mathlib/Analysis/VonNeumannAlgebra/Basic.lean`, line 126 | `def:von-neumann-algebra` | Mathlib |  |
+| `VonNeumannAlgebra.commutant_commutant` | Mathlib | theorem | `Mathlib/Analysis/VonNeumannAlgebra/Basic.lean`, line 142 | `thm:double-commutant` | Mathlib |  |
+| `WStarAlgebra` | Mathlib | class | `Mathlib/Analysis/VonNeumannAlgebra/Basic.lean`, line 48 | `def:w-star-algebra` | Mathlib |  |
 | `WeakBilin` | Mathlib | def | `Mathlib/Topology/Algebra/Module/Spaces/WeakBilin.lean`, line 66 | `def:dual-pair` | Mathlib |  |
 | `WeakBilin.locallyConvexSpace` | Mathlib | instance | `Mathlib/Analysis/LocallyConvex/WeakDual.lean`, line 232 | `prop:weak-topology` | Mathlib |  |
 | `WeakDual` | Mathlib | def | `Mathlib/Topology/Algebra/Module/Spaces/WeakDual.lean`, line 56 | `def:dual-pair`, `def:weak-star-topology` | Mathlib |  |
+| `WeakDual.CharacterSpace.compContinuousMap` | Mathlib | def | `Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean`, line 392 | `thm:gelfand-duality` | Mathlib |  |
+| `WeakDual.CharacterSpace.compContinuousMap_comp` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean`, line 408 | `thm:gelfand-duality` | Mathlib |  |
 | `WeakDual.CharacterSpace.continuousMapEval_bijective` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Ideals.lean`, line 406 | `thm:characters-continuous` | Mathlib |  |
 | `WeakDual.CharacterSpace.equivAlgHom` | Mathlib | def | `Mathlib/Analysis/Normed/Algebra/Spectrum.lean`, line 844 | `def:character-space` | Mathlib |  |
 | `WeakDual.CharacterSpace.exists_apply_eq_zero` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean`, line 100 | `thm:gelfand-transform` | Mathlib |  |
 | `WeakDual.CharacterSpace.ext` | Mathlib | theorem | `Mathlib/Topology/Algebra/Module/Spaces/CharacterSpace.lean`, line 75 | `thm:gelfand-transform` | Mathlib |  |
 | `WeakDual.CharacterSpace.ext_ker` | Mathlib | theorem | `Mathlib/Topology/Algebra/Module/Spaces/CharacterSpace.lean`, line 188 | `prop:character-kernels`, `thm:characters` | Mathlib |  |
-| `WeakDual.CharacterSpace.homeoEval` | Mathlib | def | `Mathlib/Topology/ContinuousMap/Ideals.lean`, line 424 | `thm:characters-continuous` | Mathlib |  |
-| `WeakDual.CharacterSpace.homeoEval_naturality` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean`, line 471 | `thm:homomorphisms-continuous` | Mathlib |  |
+| `WeakDual.CharacterSpace.homeoEval` | Mathlib | def | `Mathlib/Topology/ContinuousMap/Ideals.lean`, line 424 | `thm:characters-continuous`, `thm:gelfand-duality` | Mathlib |  |
+| `WeakDual.CharacterSpace.homeoEval_naturality` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean`, line 471 | `thm:gelfand-duality`, `thm:homomorphisms-continuous` | Mathlib |  |
 | `WeakDual.CharacterSpace.instNonUnitalAlgHomClass` | Mathlib | instance | `Mathlib/Topology/Algebra/Module/Spaces/CharacterSpace.lean`, line 87 | `def:character-space` | Mathlib |  |
 | `WeakDual.CharacterSpace.isClosed` | Mathlib | theorem | `Mathlib/Topology/Algebra/Module/Spaces/CharacterSpace.lean`, line 172 | `cor:maximal-ideal-space`, `thm:character-space-compact` | Mathlib |  |
 | `WeakDual.CharacterSpace.mem_spectrum_iff_exists` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean`, line 108 | `thm:gelfand-transform` | Mathlib |  |
@@ -8020,6 +8126,12 @@ group.
 | `WellOrderingRel.isWellOrder` | Mathlib | instance | `Mathlib/SetTheory/Cardinal/Order.lean`, line 524 | `thm:well-ordering` | Mathlib |  |
 | `WellQuasiOrderedLE.finite_of_isAntichain` | Mathlib | theorem | `Mathlib/Order/WellQuasiOrder.lean`, line 158 | `lem:minimal-elements-natural-tuples` | Mathlib |  |
 | `WideSubquiver` | Mathlib | def | `Mathlib/Combinatorics/Quiver/Subquiver.lean`, line 28 | `def:wide-subquiver` | Mathlib |  |
+| `WithCStarModule.inner_def` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Module/Constructions.lean`, line 91 | `ex:hilbert-modules` | Mathlib |  |
+| `WithCStarModule.instCStarModuleComplex` | Mathlib | instance | `Mathlib/Analysis/CStarAlgebra/Module/Constructions.lean`, line 352 | `ex:hilbert-modules` | Mathlib |  |
+| `WithCStarModule.norm_apply_le_norm` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Module/Constructions.lean`, line 273 | `prop:hilbert-module-sums` | Mathlib |  |
+| `WithCStarModule.pi_inner` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Module/Constructions.lean`, line 250 | `prop:hilbert-module-sums` | Mathlib |  |
+| `WithCStarModule.pi_norm_le_sum_norm` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Module/Constructions.lean`, line 227 | `prop:hilbert-module-sums` | Mathlib |  |
+| `WithCStarModule.pi_norm_sq` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Module/Constructions.lean`, line 223 | `prop:hilbert-module-sums` | Mathlib |  |
 | `WithConstructibleTopology` | Mathlib | abbrev | `Mathlib/Topology/Spectral/ConstructibleTopology.lean`, line 48 | `def:constructible-topology` | Mathlib |  |
 | `WithLp.instCompleteSpace` | Mathlib | instance | `Mathlib/Analysis/Normed/Algebra/UnitizationL1.lean`, line 55 | `prop:l1-unitisation` | Mathlib |  |
 | `WithLp.instProdCompleteSpace` | Mathlib | instance | `Mathlib/Analysis/Normed/Lp/ProdLp.lean`, line 541 | `prop:hilbert-dimension` | Mathlib |  |
@@ -8218,6 +8330,7 @@ group.
 | `alexandrovDiscrete_iff_nhds` | Mathlib | lemma | `Mathlib/Topology/AlexandrovDiscrete.lean`, line 188 | `thm:alexandrov-discrete-criteria` | Mathlib |  |
 | `antilipschitzWith_iff_le_mul_dist` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Antilipschitz.lean`, line 70 | `def:lipschitz-map` | Mathlib |  |
 | `archimedean_iff_nat_lt` | Mathlib | theorem | `Mathlib/Algebra/Order/Archimedean/Basic.lean`, line 312 | `prop:archimedean-infinitesimals` | Mathlib |  |
+| `argSelfAdjoint_expUnitary` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean`, line 144 | `thm:unitary-logarithm` | Mathlib |  |
 | `ax_grothendieck_of_definable` | Mathlib | theorem | `Mathlib/FieldTheory/AxGrothendieck.lean`, line 199 | `thm:ax-grothendieck` | Mathlib |  |
 | `ax_grothendieck_of_locally_finite` | Mathlib | theorem | `Mathlib/FieldTheory/AxGrothendieck.lean`, line 45 | `lem:polynomial-maps-locally-finite` | Mathlib |  |
 | `ax_grothendieck_univ` | Mathlib | theorem | `Mathlib/FieldTheory/AxGrothendieck.lean`, line 239 | `thm:ax-grothendieck` | Mathlib |  |
@@ -8607,6 +8720,7 @@ group.
 | `exists_subset_nhds_of_isCompact` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 625 | `thm:compact-sets-hausdorff` | Mathlib |  |
 | `exists_subset_nhds_of_isCompact'` | Mathlib | theorem | `Mathlib/Topology/Compactness/Compact.lean`, line 532 | `prop:compact-intersections` | Mathlib |  |
 | `exists_wellFoundedLT` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Order.lean`, line 532 | `thm:well-ordering` | Mathlib |  |
+| `expUnitary_argSelfAdjoint` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean`, line 171 | `thm:unitary-logarithm` | Mathlib |  |
 | `exp_mem_spectrum_exp` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/Spectrum.lean`, line 976 | `thm:exponential-spectrum` | Mathlib |  |
 | `ext_inner_left` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Basic.lean`, line 323 | `prop:orthogonality` | Mathlib |  |
 | `ext_inner_map` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/LinearMap.lean`, line 98 | `prop:quadratic-form` | Mathlib |  |
@@ -8643,7 +8757,8 @@ group.
 | `gelfandRadius_nonneg` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean`, line 64 | `def:gelfand-radius`, `prop:gelfand-radius-rules` | Mathlib |  |
 | `gelfandRadius_pow_of_ne_zero` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean`, line 103 | `prop:gelfand-radius-rules` | Mathlib |  |
 | `gelfandRadius_smul` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean`, line 97 | `prop:gelfand-radius-rules` | Mathlib |  |
-| `gelfandStarTransform` | Mathlib | def | `Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean`, line 191 | `thm:commutative-gelfand-naimark` | Mathlib |  |
+| `gelfandStarTransform` | Mathlib | def | `Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean`, line 191 | `thm:commutative-gelfand-naimark`, `thm:gelfand-duality` | Mathlib |  |
+| `gelfandStarTransform_naturality` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean`, line 442 | `thm:gelfand-duality` | Mathlib |  |
 | `genLoopEquivOfUnique` | Mathlib | def | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 495 | `def:loop-space` | Mathlib |  |
 | `genLoopHomeoOfIsEmpty` | Mathlib | def | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 466 | `def:loop-space` | Mathlib |  |
 | `generalized_tube_lemma` | Mathlib | theorem | `Mathlib/Topology/Compactness/Compact.lean`, line 748 | `thm:tube-lemma` | Mathlib |  |
@@ -8970,7 +9085,12 @@ group.
 | `isSimplyConnected_smul_set_iff` | Mathlib | theorem | `Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean`, line 191 | `prop:simply-connected-sets` | Mathlib |  |
 | `isSimplyConnected_smul_set₀_iff` | Mathlib | theorem | `Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean`, line 197 | `prop:simply-connected-sets` | Mathlib |  |
 | `isSpectralMap_id` | Mathlib | theorem | `Mathlib/Topology/Spectral/Hom.lean`, line 54 | `prop:spectral-maps` | Mathlib |  |
+| `isStarNormal_iff_forall_exp_mul_exp_mem_unitary` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Fuglede.lean`, line 106 | `prop:normality-exponentials` | Mathlib |  |
 | `isStarProjection_iff_eq_starProjection_range` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 512 | `prop:projections` | Mathlib |  |
+| `isStarProjection_iff_isIdempotentElem_and_isStarNormal` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/Projection.lean`, line 50 | `prop:projection-criteria` | Mathlib |  |
+| `isStarProjection_iff_mem_extremePoints_setOfPred_nonneg_inter_unitClosedBall` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/Extreme.lean`, line 27 | `thm:extreme-positive-ball` | Mathlib |  |
+| `isStarProjection_iff_quasispectrum_subset_and_isStarNormal` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/Projection.lean`, line 54 | `prop:projection-criteria` | Mathlib |  |
+| `isStarProjection_iff_spectrum_subset_and_isStarNormal` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/Projection.lean`, line 71 | `prop:projection-criteria` | Mathlib |  |
 | `isStarProjection_starProjection` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 506 | `prop:projections` | Mathlib |  |
 | `isStationary_iUnion_iff` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Cofinality/Club.lean`, line 391 | `prop:stationary-basics` | Mathlib |  |
 | `isTopologicalBasis_isClopen` | Mathlib | theorem | `Mathlib/Topology/InductiveDimension/Classes.lean`, line 130 | `prop:zero-dimensional-spaces` | Mathlib |  |
@@ -9272,7 +9392,12 @@ group.
 | `schnirelmannDensity_setOfPred_modeq_one` | Mathlib | lemma | `Mathlib/Combinatorics/Schnirelmann.lean`, line 272 | `prop:schnirelmann-density-examples` | Mathlib |  |
 | `schnirelmannDensity_setOfPred_prime` | Mathlib | lemma | `Mathlib/Combinatorics/Schnirelmann.lean`, line 223 | `prop:schnirelmann-density-examples` | Mathlib |  |
 | `secondCountable_of_proper` | Mathlib | instance | `Mathlib/Topology/MetricSpace/ProperSpace.lean`, line 66 | `prop:proper-metric-spaces` | Mathlib |  |
-| `selfAdjoint.expUnitary` | Mathlib | def | `Mathlib/Analysis/CStarAlgebra/Exponential.lean`, line 37 | `prop:exponential-involution` | Mathlib |  |
+| `selfAdjoint.continuous_expUnitary` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Exponential.lean`, line 50 | `lem:exponential-self-adjoint` | Mathlib |  |
+| `selfAdjoint.expUnitary` | Mathlib | def | `Mathlib/Analysis/CStarAlgebra/Exponential.lean`, line 37 | `lem:exponential-self-adjoint`, `prop:exponential-involution` | Mathlib |  |
+| `selfAdjoint.norm_sq_expUnitary_sub_one` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean`, line 127 | `thm:unitary-logarithm` | Mathlib |  |
+| `selfAdjoint.realPart_unitarySelfAddISMul` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Unitary/Span.lean`, line 66 | `prop:self-adjoint-contraction-unitary` | Mathlib |  |
+| `selfAdjoint.star_coe_unitarySelfAddISMul` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Unitary/Span.lean`, line 62 | `prop:self-adjoint-contraction-unitary` | Mathlib |  |
+| `selfAdjoint.unitarySelfAddISMul` | Mathlib | def | `Mathlib/Analysis/CStarAlgebra/Unitary/Span.lean`, line 57 | `prop:self-adjoint-contraction-unitary` | Mathlib |  |
 | `self_mem_nhdsWithin` | Mathlib | theorem | `Mathlib/Topology/NhdsWithin.lean`, line 149 | `prop:neighbourhood-axioms` | Mathlib |  |
 | `separatedNhds_iff_disjoint` | Mathlib | theorem | `Mathlib/Topology/Separation/SeparatedNhds.lean`, line 50 | `prop:separated-by-neighbourhoods` | Mathlib |  |
 | `separatesPoints_continuous_of_t35Space_Icc` | Mathlib | lemma | `Mathlib/Topology/Separation/CompletelyRegular.lean`, line 277 | `prop:completely-regular` | Mathlib |  |
@@ -9329,6 +9454,7 @@ group.
 | `spectrum.singleton_add_eq` | Mathlib | theorem | `Mathlib/Algebra/Algebra/Spectrum/Basic.lean`, line 307 | `prop:spectrum-translations` | Mathlib |  |
 | `spectrum.smul_eq_smul` | Mathlib | theorem | `Mathlib/Algebra/Algebra/Spectrum/Basic.lean`, line 380 | `prop:spectrum-translations` | Mathlib |  |
 | `spectrum.spectralRadius_eq_gelfandRadius` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/GelfandFormula.lean`, line 149 | `thm:spectral-radius-gelfand-radius` | Mathlib |  |
+| `spectrum.subset_circle_of_unitary` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/Spectrum.lean`, line 88 | `cor:spectrum-special` | Mathlib |  |
 | `spectrum.subset_closedBall_norm` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/Spectrum.lean`, line 332 | `prop:operator-spectrum-compact`, `thm:spectrum-compact` | Mathlib |  |
 | `spectrum.subset_polynomial_aeval` | Mathlib | theorem | `Mathlib/FieldTheory/IsAlgClosed/Spectrum.lean`, line 81 | `thm:algebra-spectral-mapping` | Mathlib |  |
 | `spectrum.subset_subalgebra` | Mathlib | theorem | `Mathlib/Algebra/Algebra/Spectrum/Basic.lean`, line 302 | `prop:spectrum-homomorphisms`, `thm:spectrum-closed-subalgebra` | Mathlib |  |
@@ -9484,7 +9610,7 @@ group.
 | `uniformly_extend_spec` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 469 | `thm:uniform-extension`, `thm:uniform-space-extension` | Mathlib |  |
 | `uniformly_extend_unique` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 506 | `thm:uniform-extension`, `thm:uniform-space-extension` | Mathlib |  |
 | `unique_uniformity_of_compact` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Compact.lean`, line 189 | `thm:compact-uniformity` | Mathlib |  |
-| `unitary` | Mathlib | def | `Mathlib/Algebra/Star/Unitary.lean`, line 38 | `def:self-adjoint-operator` | Mathlib |  |
+| `unitary` | Mathlib | def | `Mathlib/Algebra/Star/Unitary.lean`, line 38 | `def:cstar-algebra`, `def:self-adjoint-operator`, `def:unitary-group-cstar` | Mathlib |  |
 | `upgradeStandardBorel` | Mathlib | def | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 101 | `def:standard-borel` | Mathlib |  |
 | `upperBounds_closure` | Mathlib | lemma | `Mathlib/Topology/Order/OrderClosed.lean`, line 143 | `prop:suprema-closure` | Mathlib |  |
 | `upperHemicontinuousAt_iff_forall_isOpen` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 53 | `def:hemicontinuous` | Mathlib |  |
@@ -9527,6 +9653,7 @@ group.
 | `BaireMeasurableSet.eventually_eventually_right_iff_mem_residual` | Tau Ceti | theorem | `TauCeti/Topology/Baire/KuratowskiUlam.lean`, line 224 | `thm:kuratowski-ulam` | Tau Ceti |  |
 | `Bornology.IsBounded.hasBoundedSublevelsOn` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/BoundedSublevels.lean`, line 45 | `ex:coercive` | Tau Ceti |  |
 | `ContDiffOn.hasWeakFDerivOn_fderiv` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Basic.lean`, line 990 | `prop:weak-derivative-properties` | Tau Ceti |  |
+| `ContDiffOn.hasWeakIteratedLineDerivOn_iteratedFDeriv` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Iterated.lean`, line 389 | `prop:higher-weak-derivative-properties` | Tau Ceti |  |
 | `ContinuousLinearMap.IsFredholm.add_of_isCompactOperator` | Tau Ceti | theorem | `TauCeti/Analysis/Fredholm/CompactPerturbation.lean`, line 277 | `cor:compact-perturbation` | Tau Ceti |  |
 | `ContinuousLinearMap.IsFredholm.of_finite_ker_coker` | Tau Ceti | theorem | `TauCeti/Analysis/Fredholm/ClosedRange.lean`, line 109 | `prop:fredholm-closed-range` | Tau Ceti |  |
 | `ContinuousLinearMap.continuous_quadraticEnergy` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/QuadraticEnergy.lean`, line 191 | `prop:quadratic-functional` | Tau Ceti |  |
@@ -9557,6 +9684,7 @@ group.
 | `ConvexOn.isMinOn_of_hasFDerivWithinAt_of_forall_apply_sub_nonneg` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/FirstVariation.lean`, line 74 | `prop:convex-variational-inequality` | Tau Ceti |  |
 | `FirstOrder.Language.BoundedFormulaInf` | Tau Ceti | inductive | `TauCeti/ModelTheory/Infinitary/Syntax.lean`, line 75 | `def:infinitary-logic` | Tau Ceti |  |
 | `FirstOrder.Language.BoundedFormulaω` | Tau Ceti | abbrev | `TauCeti/ModelTheory/Infinitary/Syntax.lean`, line 94 | `def:infinitary-logic` | Tau Ceti |  |
+| `IsCompactOperator.exists_norm_le_mul_norm_add_mul_norm` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Compact/Ehrling.lean`, line 87 | `lem:compact-operator-interpolation` | Tau Ceti |  |
 | `IsCompactOperator.exists_succ_eq_of_ascending_chain` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Compact/RieszTheory.lean`, line 159 | `lem:key-lemma` | Tau Ceti |  |
 | `IsCompactOperator.finiteDimensional_ker_one_sub` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Compact/RieszTheory.lean`, line 105 | `thm:riesz-compact` | Tau Ceti |  |
 | `IsCompactOperator.finiteDimensional_quotient_range_one_sub` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Compact/RieszTheory.lean`, line 278 | `thm:riesz-compact` | Tau Ceti |  |
@@ -9567,6 +9695,7 @@ group.
 | `IsLocalMinOn.hasFDerivWithinAt_apply_sub_nonneg` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/FirstVariation.lean`, line 66 | `thm:first-variation` | Tau Ceti |  |
 | `IsLocalMinOn.nonneg_of_hasDerivWithinAt_add_smul_sub` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/FirstVariation.lean`, line 91 | `thm:first-variation` | Tau Ceti |  |
 | `LinearMap.HasFiniteRange.isCompactOperator` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Compact/Finite/Rank.lean`, line 52 | `prop:compact-operators` | Tau Ceti |  |
+| `LipschitzWith.isLipschitzDomainWith_normalEpigraph` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Epigraph.lean`, line 43 | `ex:lipschitz-domains` | Tau Ceti |  |
 | `MeasurableSet.exists_nat_bool_injection_of_not_countable` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/Perfect.lean`, line 51 | `thm:perfect-set-borel` | Tau Ceti |  |
 | `MeasurableSet.mk_eq_continuum_of_not_countable` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/Perfect.lean`, line 63 | `thm:perfect-set-borel` | Tau Ceti |  |
 | `MeasurableSet.vaughtTransform` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/VaughtTransform.lean`, line 153 | `thm:vaught` | Tau Ceti |  |
@@ -9582,6 +9711,22 @@ group.
 | `QuasiconvexOn.lowerSemicontinuous_comp_toWeakSpace_symm` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakSpace/Basic.lean`, line 86 | `thm:convex-weakly-lsc` | Tau Ceti |  |
 | `SeminormFamily.frechetSeminorm` | Tau Ceti | def | `TauCeti/Analysis/LocallyConvex/SeminormMetric.lean`, line 62 | `thm:locally-convex-metrizable` | Tau Ceti |  |
 | `Set.Countable.exists_polishSpace_forall_isClopen` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/BooleanSubalgebra.lean`, line 60 | `thm:change-of-topology` | Tau Ceti |  |
+| `Set.IsLipschitzChart` | Tau Ceti | structure | `TauCeti/Analysis/Sobolev/LipschitzDomain/Basic.lean`, line 204 | `def:lipschitz-domain` | Tau Ceti |  |
+| `Set.IsLipschitzChart.exists_ball_subset_inter_ball` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/MeasureDensity.lean`, line 115 | `prop:lipschitz-domain-properties` | Tau Ceti |  |
+| `Set.IsLipschitzChart.image_frontier_inter_normalCylinder` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Basic.lean`, line 239 | `prop:lipschitz-domain-properties` | Tau Ceti |  |
+| `Set.IsLipschitzChartWith.lintegral_frontier_inter_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/SurfaceMeasure.lean`, line 338 | `prop:surface-measure` | Tau Ceti |  |
+| `Set.IsLipschitzDomain` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/LipschitzDomain/Basic.lean`, line 441 | `def:lipschitz-domain` | Tau Ceti |  |
+| `Set.IsLipschitzDomain.compl_closure` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Basic.lean`, line 490 | `prop:lipschitz-domain-properties` | Tau Ceti |  |
+| `Set.IsLipschitzDomain.euclideanHausdorffMeasure_frontier_inter_lt_top` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/SurfaceMeasure.lean`, line 266 | `prop:surface-measure` | Tau Ceti |  |
+| `Set.IsLipschitzDomain.euclideanHausdorffMeasure_frontier_inter_ne_zero` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/SurfaceMeasure.lean`, line 364 | `prop:surface-measure` | Tau Ceti |  |
+| `Set.IsLipschitzDomain.euclideanHausdorffMeasure_frontier_lt_top` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/SurfaceMeasure.lean`, line 290 | `def:surface-measure` | Tau Ceti |  |
+| `Set.IsLipschitzDomain.exists_finite_cover` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Basic.lean`, line 520 | `prop:lipschitz-domain-properties` | Tau Ceti |  |
+| `Set.IsLipschitzDomain.exists_pos_mul_measure_ball_le_measure_ball_inter` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/MeasureDensity.lean`, line 242 | `prop:lipschitz-domain-properties` | Tau Ceti |  |
+| `Set.IsLipschitzDomain.exists_pos_mul_measure_ball_le_measure_ball_sdiff_closure` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/MeasureDensity.lean`, line 274 | `prop:lipschitz-domain-properties` | Tau Ceti |  |
+| `Set.IsLipschitzDomain.finite_connectedComponents` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/ConnectedComponents.lean`, line 139 | `prop:lipschitz-domain-properties` | Tau Ceti |  |
+| `Set.IsLipschitzDomain.finite_connectedComponents_of_isBounded` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/ConnectedComponents.lean`, line 146 | `prop:lipschitz-domain-properties` | Tau Ceti |  |
+| `Set.IsLipschitzDomain.frontier_closure` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Basic.lean`, line 515 | `prop:lipschitz-domain-properties` | Tau Ceti |  |
+| `Set.IsLipschitzDomain.interior_closure` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Basic.lean`, line 497 | `prop:lipschitz-domain-properties` | Tau Ceti |  |
 | `Set.smul_vaughtTransform` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/VaughtTransform.lean`, line 232 | `prop:vaught-algebra` | Tau Ceti |  |
 | `Set.smul_vaughtTransform_univ` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/VaughtTransform.lean`, line 238 | `prop:vaught-invariant` | Tau Ceti |  |
 | `Set.vaughtTransform` | Tau Ceti | def | `TauCeti/SetTheory/Descriptive/VaughtTransform.lean`, line 103 | `def:vaught-transform` | Tau Ceti |  |
@@ -9620,9 +9765,18 @@ group.
 | `TauCeti.HasWeakFDerivOn.ae_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Basic.lean`, line 1111 | `prop:weak-derivative-properties` | Tau Ceti |  |
 | `TauCeti.HasWeakFDerivOn.const_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Basic.lean`, line 453 | `prop:weak-derivative-properties` | Tau Ceti |  |
 | `TauCeti.HasWeakFDerivOn.contDiffOn_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Leibniz.lean`, line 193 | `prop:weak-derivative-properties` | Tau Ceti |  |
+| `TauCeti.HasWeakFDerivOn.contDiff_comp_of_lipschitzWith` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/ChainRule.lean`, line 288 | `lem:weak-chain-rule` | Tau Ceti |  |
 | `TauCeti.HasWeakFDerivOn.fderiv_convolution_right` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Mollification/Basic.lean`, line 156 | `prop:weak-derivative-properties` | Tau Ceti |  |
 | `TauCeti.HasWeakFDerivOn.mono` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Basic.lean`, line 360 | `prop:weak-derivative-properties` | Tau Ceti |  |
+| `TauCeti.HasWeakIteratedLineDerivOn` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/WeakDeriv/Iterated.lean`, line 100 | `def:weak-derivative-higher-order` | Tau Ceti |  |
+| `TauCeti.HasWeakIteratedLineDerivOn.add` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Iterated.lean`, line 253 | `prop:higher-weak-derivative-properties` | Tau Ceti |  |
+| `TauCeti.HasWeakIteratedLineDerivOn.ae_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Iterated.lean`, line 354 | `prop:higher-weak-derivative-properties` | Tau Ceti |  |
+| `TauCeti.HasWeakIteratedLineDerivOn.const_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Iterated.lean`, line 227 | `prop:higher-weak-derivative-properties` | Tau Ceti |  |
+| `TauCeti.HasWeakIteratedLineDerivOn.hasWeakLineDerivOn_of_snoc` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Iterated.lean`, line 196 | `prop:higher-weak-derivative-properties` | Tau Ceti |  |
+| `TauCeti.HasWeakIteratedLineDerivOn.mono` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Iterated.lean`, line 149 | `prop:higher-weak-derivative-properties` | Tau Ceti |  |
+| `TauCeti.HasWeakIteratedLineDerivOn.snoc` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Iterated.lean`, line 184 | `prop:higher-weak-derivative-properties` | Tau Ceti |  |
 | `TauCeti.HasWeakLineDerivOn` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/WeakDeriv/Basic.lean`, line 280 | `def:weak-derivative` | Tau Ceti |  |
+| `TauCeti.MemBMO` | Tau Ceti | def | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation.lean`, line 217 | `def:bounded-mean-oscillation` | Tau Ceti |  |
 | `TauCeti.PDE.IsWeakSolutionDirichlet` | Tau Ceti | def | `TauCeti/Analysis/PDE/DirichletProblem.lean`, line 272 | `def:weak-solution-dirichlet` | Tau Ceti |  |
 | `TauCeti.PDE.UniformlyEllipticOn` | Tau Ceti | def | `TauCeti/Analysis/PDE/Ellipticity/Basic.lean`, line 97 | `def:uniformly-elliptic` | Tau Ceti |  |
 | `TauCeti.PDE.UniformlyEllipticOn.existsUnique_isWeakSolutionDirichlet_of_subset_slab` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/DirichletProblem/Poincare.lean`, line 86 | `thm:dirichlet-problem` | Tau Ceti |  |
@@ -9664,57 +9818,256 @@ group.
 | `TauCeti.VariationalChecks.not_seqLowerSemicontinuous_neg_norm_comp_toWeakSpace_symm` | Tau Ceti | theorem | `TauCeti/Examples/Analysis/Variational/WeakLowerSemicontinuity.lean`, line 127 | `ex:negative-norm` | Tau Ceti |  |
 | `TauCeti.VariationalChecks.not_seqLowerSemicontinuous_neg_norm_sq_comp_toWeakSpace_symm` | Tau Ceti | theorem | `TauCeti/Examples/Analysis/Variational/WeakLowerSemicontinuity.lean`, line 149 | `ex:negative-norm` | Tau Ceti |  |
 | `TauCeti.W1p` | Tau Ceti | abbrev | `TauCeti/Analysis/Sobolev/W1p/Basic.lean`, line 399 | `def:sobolev-space` | Tau Ceti |  |
+| `TauCeti.W1p.abs_intervalRepresentativeL_sub_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/Interval/Representative.lean`, line 280 | `thm:sobolev-one-variable` | Tau Ceti |  |
+| `TauCeti.W1p.ae_norm_gradient_le_of_lipschitzOnWith` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/Lipschitz.lean`, line 124 | `thm:sobolev-lipschitz` | Tau Ceti |  |
+| `TauCeti.W1p.bmoSeminorm_value_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/BoundedMeanOscillation.lean`, line 197 | `thm:sobolev-bmo` | Tau Ceti |  |
+| `TauCeti.W1p.compGraphFlatteningEquivL` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/W1p/Shear.lean`, line 256 | `lem:graph-flattening` | Tau Ceti |  |
 | `TauCeti.W1p.const_notMem_w1p0Submodule` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Poincare/W1p0.lean`, line 144 | `cor:poincare-boundary-values` | Tau Ceti |  |
+| `TauCeti.W1p.continuousOn_preciseRepresentative` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/InteriorMorrey.lean`, line 211 | `thm:morrey-inequality` | Tau Ceti |  |
+| `TauCeti.W1p.denseRange_restrictL_ofTestFunctionₗ_normalHalfSpace` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Trace/Extension.lean`, line 291 | `thm:half-space-trace` | Tau Ceti |  |
+| `TauCeti.W1p.denseRange_restrictL_ofTestFunctionₗ_top_of_isLipschitzDomain` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Trace/Intrinsic.lean`, line 268 | `cor:density-smooth-functions-lipschitz` | Tau Ceti |  |
+| `TauCeti.W1p.dist_preciseRepresentative_le_of_setIntegral_norm_gradient_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/DirichletGrowth.lean`, line 132 | `thm:morrey-dirichlet-growth` | Tau Ceti |  |
 | `TauCeti.W1p.eLpNorm_value_comp_add_sub_value_le_mul_enorm_gradient` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Translation.lean`, line 133 | `prop:sobolev-translations` | Tau Ceti |  |
+| `TauCeti.W1p.eLpNorm_value_four_le_of_finrank_eq_three` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/GagliardoNirenberg/L2.lean`, line 334 | `cor:ladyzhenskaya-inequality` | Tau Ceti |  |
+| `TauCeti.W1p.eLpNorm_value_four_sq_le_of_finrank_eq_two` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Ladyzhenskaya/Basic.lean`, line 227 | `cor:ladyzhenskaya-inequality` | Tau Ceti |  |
+| `TauCeti.W1p.eLpNorm_value_le_max_mul_enorm` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Embedding.lean`, line 745 | `cor:sobolev-embeddings` | Tau Ceti |  |
+| `TauCeti.W1p.eLpNorm_value_le_mul_enorm_gradient_of_isBounded` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Embedding.lean`, line 543 | `cor:sobolev-embeddings` | Tau Ceti |  |
+| `TauCeti.W1p.eLpNorm_value_le_mul_enorm_value_rpow_mul_enorm_gradient_rpow` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/GagliardoNirenberg/L2.lean`, line 310 | `thm:gagliardo-nirenberg-interpolation` | Tau Ceti |  |
+| `TauCeti.W1p.eLpNorm_value_le_mul_enorm_value_rpow_mul_enorm_gradient_rpow_of_finrank_eq_two` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/GagliardoNirenberg/Planar.lean`, line 324 | `thm:gagliardo-nirenberg-interpolation` | Tau Ceti |  |
+| `TauCeti.W1p.eLpNorm_value_le_mul_measure_rpow_mul_enorm_gradient` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Trudinger.lean`, line 409 | `thm:sobolev-finite-measure` | Tau Ceti |  |
+| `TauCeti.W1p.eLpNorm_value_le_mul_measure_rpow_mul_enorm_gradient_of_lt` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/FiniteMeasure.lean`, line 167 | `thm:sobolev-finite-measure` | Tau Ceti |  |
+| `TauCeti.W1p.eLpNorm_value_le_sobolevConst_mul_enorm_gradient` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Embedding.lean`, line 491 | `thm:gagliardo-nirenberg-sobolev` | Tau Ceti |  |
+| `TauCeti.W1p.eLpNorm_value_sub_setAverage_le_of_convex` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Poincare/Wirtinger/W1p.lean`, line 325 | `thm:poincare-wirtinger-inequality` | Tau Ceti |  |
+| `TauCeti.W1p.eLpNorm_value_sub_setAverage_le_of_eq_ball` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Poincare/Wirtinger/W1p.lean`, line 487 | `thm:poincare-wirtinger-inequality` | Tau Ceti |  |
+| `TauCeti.W1p.eq_frontierTraceOfIsLipschitzDomain` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Trace/Intrinsic.lean`, line 357 | `thm:trace-theorem` | Tau Ceti |  |
+| `TauCeti.W1p.exists_continuousOn_frontierTraceOfIsLipschitzDomain_ae_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Morrey.lean`, line 343 | `prop:trace-properties` | Tau Ceti |  |
+| `TauCeti.W1p.exists_dist_preciseRepresentative_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/InteriorMorrey.lean`, line 138 | `thm:morrey-inequality` | Tau Ceti |  |
+| `TauCeti.W1p.exists_eLpNorm_value_le_of_isCompact_closure` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/SobolevEmbedding.lean`, line 239 | `cor:sobolev-embeddings` | Tau Ceti |  |
+| `TauCeti.W1p.exists_eLpNorm_value_le_of_isLipschitzDomain` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/SobolevEmbedding.lean`, line 224 | `thm:sobolev-embeddings-lipschitz` | Tau Ceti |  |
+| `TauCeti.W1p.exists_eLpNorm_value_le_of_subcritical_gain_of_isLipschitzDomain` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/SobolevEmbedding.lean`, line 271 | `thm:sobolev-embeddings-lipschitz` | Tau Ceti |  |
+| `TauCeti.W1p.exists_eLpNorm_value_sub_setAverage_le_of_isLipschitzDomain` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/RellichKondrachov.lean`, line 190 | `thm:poincare-wirtinger-lipschitz` | Tau Ceti |  |
+| `TauCeti.W1p.exists_extensionL_of_isLipschitzDomain` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/GlobalExtension.lean`, line 360 | `thm:sobolev-extension` | Tau Ceti |  |
+| `TauCeti.W1p.exists_forall_ae_eq_not_lipschitzOnWith_slitUnitDisc` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/SlitDisc.lean`, line 175 | `ex:not-lipschitz-domains` | Tau Ceti |  |
+| `TauCeti.W1p.exists_forall_holderOnWith_preciseRepresentative_of_isCompact` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/InteriorMorrey.lean`, line 350 | `thm:morrey-inequality` | Tau Ceti |  |
+| `TauCeti.W1p.exists_forall_norm_preciseRepresentative_le_of_isCompact` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/InteriorMorrey.lean`, line 315 | `thm:morrey-inequality` | Tau Ceti |  |
+| `TauCeti.W1p.exists_frontierTrace_of_isLipschitzDomain` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Trace/Intrinsic.lean`, line 285 | `thm:trace-theorem` | Tau Ceti |  |
+| `TauCeti.W1p.exists_isCompactOperator_holder_of_isLipschitzDomain` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Morrey.lean`, line 316 | `cor:morrey-compact-embedding`, `thm:rellich-kondrachov-lipschitz` | Tau Ceti |  |
+| `TauCeti.W1p.exists_isCompactOperator_of_isLipschitzDomain` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/RellichKondrachov.lean`, line 236 | `thm:rellich-kondrachov-lipschitz`, `thm:sobolev-compact-embeddings` | Tau Ceti |  |
+| `TauCeti.W1p.exists_lipschitzWith_ae_eq_of_isLipschitzDomain` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Trace/Infinity.lean`, line 465 | `thm:sobolev-embeddings-lipschitz` | Tau Ceti |  |
+| `TauCeti.W1p.exists_logLogTraceExample` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/LogLogTraceExample.lean`, line 203 | `ex:trace-limits` | Tau Ceti |  |
+| `TauCeti.W1p.exists_morreyEmbeddingL_of_isLipschitzDomain` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Morrey.lean`, line 298 | `thm:sobolev-embeddings-lipschitz` | Tau Ceti |  |
+| `TauCeti.W1p.exists_norm_value_le_mul_norm_gradient_of_mem_w1pVanishingOnSubmodule` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/BoundaryPart.lean`, line 226 | `thm:poincare-friedrichs-inequality` | Tau Ceti |  |
+| `TauCeti.W1p.exists_seq_norm_ofTestFunctionₗ_le_and_le_norm_testFunctionLp_sub_of_pairwise_disjoint` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/DisjointBalls.lean`, line 90 | `prop:sobolev-embeddings-not-compact` | Tau Ceti |  |
+| `TauCeti.W1p.exists_sobolevEmbeddingL_of_inv_sub_inv_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/SobolevEmbedding.lean`, line 364 | `cor:sobolev-embeddings` | Tau Ceti |  |
 | `TauCeti.W1p.exists_tendsto_value_subseq_of_sub_mem_w1p0Submodule` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/RellichKondrachov.lean`, line 166 | `cor:rellich-boundary-values` | Tau Ceti |  |
+| `TauCeti.W1p.exists_value_ae_eq_const_of_gradient_eq_zero` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Poincare/Wirtinger/W1p.lean`, line 612 | `cor:zero-weak-gradient` | Tau Ceti |  |
+| `TauCeti.W1p.exists_value_gradient_ae_eq_of_lipschitzOnWith` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/Lipschitz.lean`, line 67 | `thm:sobolev-lipschitz` | Tau Ceti |  |
+| `TauCeti.W1p.extendByReflectionL` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/Trace/Extension.lean`, line 202 | `lem:reflection-extension` | Tau Ceti |  |
+| `TauCeti.W1p.extendByZeroₗᵢ_mem_w1pSubmodule_iff_halfSpaceTrace_eq_zero` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Trace/IntegrationByParts.lean`, line 285 | `prop:half-space-trace-kernel`, `prop:zero-extension-lipschitz` | Tau Ceti |  |
+| `TauCeti.W1p.frontierTraceOfIsLipschitzDomain` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/LipschitzDomain/Trace/Intrinsic.lean`, line 309 | `thm:trace-theorem` | Tau Ceti |  |
+| `TauCeti.W1p.frontierTraceOfIsLipschitzDomain_ae_eq_of_continuousOn` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Trace/Intrinsic.lean`, line 316 | `prop:trace-properties` | Tau Ceti |  |
+| `TauCeti.W1p.frontierTraceOfIsLipschitzDomain_ae_eq_of_value_ae_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Trace/Exponent.lean`, line 100 | `prop:trace-properties` | Tau Ceti |  |
+| `TauCeti.W1p.frontierTraceOfIsLipschitzDomain_ae_eq_zero_of_mem_w1pVanishingOnSubmodule` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/BoundaryPart.lean`, line 475 | `prop:sobolev-partial-boundary` | Tau Ceti |  |
+| `TauCeti.W1p.frontierTraceOfIsLipschitzDomain_contDiffSMul_ae` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Trace/Intrinsic.lean`, line 327 | `prop:trace-properties` | Tau Ceti |  |
+| `TauCeti.W1p.gradient_compGraphFlatteningEquivL_ae` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/Shear.lean`, line 275 | `lem:graph-flattening` | Tau Ceti |  |
+| `TauCeti.W1p.gradient_extendByReflectionL_ae` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Trace/Extension.lean`, line 259 | `lem:reflection-extension` | Tau Ceti |  |
+| `TauCeti.W1p.gradient_localizeL_ae` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/Localization.lean`, line 127 | `lem:local-extension-by-zero` | Tau Ceti |  |
+| `TauCeti.W1p.halfSpaceTrace` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/Trace/Extension.lean`, line 330 | `thm:half-space-trace` | Tau Ceti |  |
+| `TauCeti.W1p.halfSpaceTrace_restrictL` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Trace/Extension.lean`, line 382 | `thm:half-space-trace` | Tau Ceti |  |
+| `TauCeti.W1p.hasWeakFDerivOn_comp` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/ChainRule.lean`, line 277 | `lem:weak-chain-rule` | Tau Ceti |  |
+| `TauCeti.W1p.holderOnWith_preciseRepresentative_of_setIntegral_norm_gradient_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/DirichletGrowth.lean`, line 168 | `thm:morrey-dirichlet-growth` | Tau Ceti |  |
+| `TauCeti.W1p.holderWith_preciseRepresentative_of_setIntegral_norm_gradient_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/DirichletGrowth.lean`, line 191 | `thm:morrey-dirichlet-growth` | Tau Ceti |  |
 | `TauCeti.W1p.inner_eq_inner_value_add_inner_gradient` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/Basic.lean`, line 685 | `def:sobolev-space` | Tau Ceti |  |
+| `TauCeti.W1p.integrableOn_exp_mul_abs_value` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Trudinger.lean`, line 473 | `cor:trudinger-all-multiples` | Tau Ceti |  |
+| `TauCeti.W1p.integral_gradient_eq_intervalRepresentativeL_sub` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/Interval/Representative.lean`, line 225 | `thm:sobolev-one-variable` | Tau Ceti |  |
+| `TauCeti.W1p.intervalRepresentativeL` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/W1p/Interval/Representative.lean`, line 136 | `thm:sobolev-one-variable` | Tau Ceti |  |
+| `TauCeti.W1p.isCompactOperator_value_of_isLipschitzDomain` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/RellichKondrachov.lean`, line 159 | `thm:rellich-kondrachov-lipschitz` | Tau Ceti |  |
+| `TauCeti.W1p.ker_frontierTraceOfIsLipschitzDomain` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Trace/Intrinsic.lean`, line 341 | `thm:trace-kernel` | Tau Ceti |  |
+| `TauCeti.W1p.ker_halfSpaceTrace` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Trace/Kernel.lean`, line 243 | `prop:half-space-trace-kernel`, `prop:zero-extension-lipschitz` | Tau Ceti |  |
+| `TauCeti.W1p.lipschitzOnWith_preciseRepresentative_of_convex` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/Convex.lean`, line 246 | `thm:sobolev-lipschitz` | Tau Ceti |  |
+| `TauCeti.W1p.lipschitzRepresentativeL` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/W1p/LipschitzRepresentative.lean`, line 184 | `thm:sobolev-lipschitz` | Tau Ceti |  |
+| `TauCeti.W1p.lipschitzWith_lipschitzRepresentativeL` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/LipschitzRepresentative.lean`, line 228 | `thm:sobolev-lipschitz` | Tau Ceti |  |
+| `TauCeti.W1p.localizeL` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/W1p/Localization.lean`, line 92 | `lem:local-extension-by-zero` | Tau Ceti |  |
+| `TauCeti.W1p.memBMO_value` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/BoundedMeanOscillation.lean`, line 212 | `thm:sobolev-bmo` | Tau Ceti |  |
+| `TauCeti.W1p.mem_w1p0Submodule_iff_frontierTraceOfIsLipschitzDomain_eq_zero` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Trace/Intrinsic.lean`, line 348 | `cor:equal-traces`, `thm:trace-kernel` | Tau Ceti |  |
+| `TauCeti.W1p.mem_w1p0Submodule_of_continuousOn_closure` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/VanishingBoundary.lean`, line 153 | `prop:continuous-zero-boundary` | Tau Ceti |  |
 | `TauCeti.W1p.mem_w1p0Submodule_of_isCompact` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/CompactSupport.lean`, line 154 | `prop:sobolev-zero-boundary` | Tau Ceti |  |
+| `TauCeti.W1p.mem_w1pVanishingOnSubmodule_iff_frontierTrace_ae_eq_zero_of_disjoint_closure` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/BoundaryPart.lean`, line 372 | `prop:sobolev-partial-boundary` | Tau Ceti |  |
+| `TauCeti.W1p.morreyEmbedding` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/W1p/HolderEmbedding.lean`, line 180 | `thm:morrey-inequality` | Tau Ceti |  |
+| `TauCeti.W1p.norm_compGraphFlatteningEquivL_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/Shear.lean`, line 292 | `lem:graph-flattening` | Tau Ceti |  |
+| `TauCeti.W1p.norm_intervalRepresentativeL_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/Interval/Representative.lean`, line 191 | `thm:sobolev-one-variable` | Tau Ceti |  |
+| `TauCeti.W1p.norm_sobolevEmbeddingTopL_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/SobolevEmbedding.lean`, line 125 | `thm:gagliardo-nirenberg-sobolev` | Tau Ceti |  |
 | `TauCeti.W1p.norm_sq_eq_norm_value_sq_add_norm_gradient_sq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/Basic.lean`, line 678 | `def:sobolev-space` | Tau Ceti |  |
 | `TauCeti.W1p.norm_sq_le_mul_norm_gradient_sq_of_norm_value_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/Basic.lean`, line 694 | `cor:poincare-boundary-values` | Tau Ceti |  |
 | `TauCeti.W1p.norm_value_le_mul_norm_gradient_of_subset_ball` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Poincare/W1p0.lean`, line 127 | `thm:poincare-inequality` | Tau Ceti |  |
 | `TauCeti.W1p.norm_value_le_mul_norm_gradient_of_subset_slab` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Poincare/W1p0.lean`, line 107 | `thm:poincare-inequality` | Tau Ceti |  |
+| `TauCeti.W1p.opNorm_extendByReflectionL_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Trace/Extension.lean`, line 314 | `lem:reflection-extension` | Tau Ceti |  |
+| `TauCeti.W1p.opNorm_halfSpaceTrace_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Trace/Extension.lean`, line 361 | `thm:half-space-trace` | Tau Ceti |  |
+| `TauCeti.W1p.restrictL_extendByReflectionL` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Trace/Extension.lean`, line 275 | `lem:reflection-extension` | Tau Ceti |  |
+| `TauCeti.W1p.setIntegral_directionalProductIntegrand_normalHalfSpace` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Trace/Green.lean`, line 97 | `thm:green-formula-traces`, `thm:half-space-trace` | Tau Ceti |  |
+| `TauCeti.W1p.setIntegral_fderiv_mul_value_add_mul_inner_gradient` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Trace/IntegrationByParts.lean`, line 169 | `thm:green-formula-traces`, `thm:half-space-trace` | Tau Ceti |  |
+| `TauCeti.W1p.setLAverage_enorm_value_sub_setAverage_ball_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/BoundedMeanOscillation.lean`, line 160 | `thm:sobolev-bmo` | Tau Ceti |  |
+| `TauCeti.W1p.setLIntegral_exp_abs_value_div_rpow_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Trudinger.lean`, line 442 | `thm:trudinger-inequality` | Tau Ceti |  |
+| `TauCeti.W1p.sub_mem_w1p0Submodule_iff_eqOn_frontier_of_isLipschitzDomain` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Trace/Intrinsic.lean`, line 378 | `cor:equal-traces` | Tau Ceti |  |
+| `TauCeti.W1p.value_ae_eq_intervalRepresentativeL` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/Interval/Representative.lean`, line 142 | `thm:sobolev-one-variable` | Tau Ceti |  |
+| `TauCeti.W1p.value_ae_eq_morreyEmbedding` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/HolderEmbedding.lean`, line 199 | `thm:morrey-inequality` | Tau Ceti |  |
+| `TauCeti.W1p.value_compGraphFlatteningEquivL_ae` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/Shear.lean`, line 264 | `lem:graph-flattening` | Tau Ceti |  |
+| `TauCeti.W1p.value_extendByReflectionL_ae` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Trace/Extension.lean`, line 241 | `lem:reflection-extension` | Tau Ceti |  |
+| `TauCeti.W1p.value_localizeL_ae` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/Localization.lean`, line 116 | `lem:local-extension-by-zero` | Tau Ceti |  |
 | `TauCeti.W1p0` | Tau Ceti | abbrev | `TauCeti/Analysis/Sobolev/W1p/Zero.lean`, line 327 | `def:sobolev-zero-boundary` | Tau Ceti |  |
+| `TauCeti.W1p0.exists_holderWith_morreyEmbedding` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/HolderEmbedding.lean`, line 328 | `cor:morrey-zero-boundary` | Tau Ceti |  |
+| `TauCeti.W1p0.exists_norm_morreyEmbedding_apply_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/HolderEmbedding.lean`, line 351 | `cor:morrey-zero-boundary` | Tau Ceti |  |
 | `TauCeti.W1p0.gradient_extendByZeroL_ae` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/Extension.lean`, line 408 | `prop:sobolev-zero-boundary` | Tau Ceti |  |
 | `TauCeti.W1p0.isCompactOperator_valueL` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/RellichKondrachov.lean`, line 139 | `thm:rellich-kondrachov` | Tau Ceti |  |
+| `TauCeti.W1p0.lpEmbeddingL` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/Embedding.lean`, line 772 | `cor:sobolev-embeddings` | Tau Ceti |  |
+| `TauCeti.W1p0.morreyEmbedding` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/W1p/HolderEmbedding.lean`, line 261 | `cor:morrey-zero-boundary` | Tau Ceti |  |
+| `TauCeti.W1p0.morreyEmbedding_apply_of_notMem` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/HolderEmbedding.lean`, line 303 | `cor:morrey-zero-boundary` | Tau Ceti |  |
 | `TauCeti.W1p0.norm_extendByZeroL` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/Extension.lean`, line 275 | `prop:sobolev-zero-boundary` | Tau Ceti |  |
+| `TauCeti.W1p0.not_isCompactOperator_of_apply_eq_of_pairwise_disjoint` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/DisjointBalls.lean`, line 136 | `prop:sobolev-embeddings-not-compact` | Tau Ceti |  |
+| `TauCeti.W1p0.not_isCompactOperator_sobolevEmbeddingL` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/Concentration.lean`, line 492 | `prop:sobolev-embeddings-not-compact` | Tau Ceti |  |
+| `TauCeti.W1p0.planarLpEmbeddingL` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/GagliardoNirenberg/Planar.lean`, line 359 | `cor:sobolev-embeddings` | Tau Ceti |  |
+| `TauCeti.W1p0.sobolevEmbeddingL` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/Embedding.lean`, line 676 | `thm:gagliardo-nirenberg-sobolev` | Tau Ceti |  |
 | `TauCeti.W1p0.value_extendByZeroL_ae` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/Extension.lean`, line 390 | `prop:sobolev-zero-boundary` | Tau Ceti |  |
+| `TauCeti.Wkp` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/Wkp/Basic.lean`, line 171 | `def:sobolev-space-higher-order` | Tau Ceti |  |
+| `TauCeti.Wkp.IsChangeOfVariables` | Tau Ceti | structure | `TauCeti/Analysis/Sobolev/Wkp/ChangeOfVariables.lean`, line 125 | `prop:sobolev-change-of-variables` | Tau Ceti |  |
+| `TauCeti.Wkp.compLEquiv` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/Wkp/ChangeOfVariables.lean`, line 1179 | `prop:sobolev-change-of-variables` | Tau Ceti |  |
+| `TauCeti.Wkp.compLEquiv_apply` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/ChangeOfVariables.lean`, line 1187 | `prop:sobolev-change-of-variables` | Tau Ceti |  |
+| `TauCeti.Wkp.contDiff_toZeroAtInftyOne` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/CriticalEmbedding.lean`, line 317 | `thm:critical-embedding-order-n` | Tau Ceti |  |
+| `TauCeti.Wkp.denseRange_restrictL_ofTestFunctionₗ_top_of_isLipschitzDomainWith` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Wkp/Density.lean`, line 213 | `thm:density-smooth-lipschitz-higher-order` | Tau Ceti |  |
+| `TauCeti.Wkp.dense_contDiffOn_representatives` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/MeyersSerrin.lean`, line 317 | `thm:meyers-serrin` | Tau Ceti |  |
+| `TauCeti.Wkp.exists_bramble_hilbert` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/BrambleHilbert.lean`, line 266 | `thm:polynomial-approximation-sobolev` | Tau Ceti |  |
+| `TauCeti.Wkp.exists_contDiffOn_ae_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/ContDiffRepresentative.lean`, line 155 | `prop:sobolev-interior-continuity` | Tau Ceti |  |
+| `TauCeti.Wkp.exists_contDiffOn_ae_eq_of_finrank_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/ContDiffRepresentative.lean`, line 172 | `prop:sobolev-interior-continuity` | Tau Ceti |  |
+| `TauCeti.Wkp.exists_contDiffOn_approximation` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/MeyersSerrin.lean`, line 303 | `thm:meyers-serrin` | Tau Ceti |  |
+| `TauCeti.Wkp.exists_contDiffOn_holderOnWith_iteratedFDeriv_of_isLipschitzDomainWith_image` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Wkp/ContDiff.lean`, line 67 | `thm:sobolev-embeddings-higher-order` | Tau Ceti |  |
+| `TauCeti.Wkp.exists_eLpNorm_value_le_mul_enorm_iteratedGradient_of_mem_wkp0Submodule` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/SobolevEmbedding.lean`, line 172 | `thm:sobolev-inequality-higher-order` | Tau Ceti |  |
+| `TauCeti.Wkp.exists_eLpNorm_value_le_mul_enorm_iteratedGradient_top` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/SobolevEmbedding.lean`, line 222 | `thm:sobolev-inequality-higher-order` | Tau Ceti |  |
+| `TauCeti.Wkp.exists_isCompactOperator_morrey_of_isLipschitzDomainWith` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Wkp/Morrey.lean`, line 109 | `thm:compact-embeddings-higher-order` | Tau Ceti |  |
+| `TauCeti.Wkp.exists_lpEmbeddingL_of_isLipschitzDomainWith` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Wkp/Embedding.lean`, line 208 | `thm:sobolev-embeddings-higher-order` | Tau Ceti |  |
+| `TauCeti.Wkp.exists_mem_wkp0Submodule_value_ae_eq_mul` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/MeyersSerrin.lean`, line 201 | `prop:sobolev-zero-higher-order` | Tau Ceti |  |
+| `TauCeti.Wkp.exists_norm_iteratedFDeriv_toZeroAtInftyOne_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/CriticalEmbedding.lean`, line 323 | `thm:critical-embedding-order-n` | Tau Ceti |  |
+| `TauCeti.Wkp.exists_norm_lowerOrder_le_of_isLipschitzDomainWith_image` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Wkp/Ehrling.lean`, line 103 | `thm:interpolation-lipschitz-domains` | Tau Ceti |  |
+| `TauCeti.Wkp.exists_norm_mul_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/Algebra.lean`, line 322 | `thm:sobolev-algebra` | Tau Ceti |  |
+| `TauCeti.Wkp.exists_polynomialProjection_norm_sub_le_of_isLipschitzDomainWith_image` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Wkp/DenyLions.lean`, line 138 | `thm:polynomial-approximation-sobolev` | Tau Ceti |  |
+| `TauCeti.Wkp.exists_sobolevEmbeddingL_of_isLipschitzDomainWith` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Wkp/Embedding.lean`, line 92 | `thm:sobolev-embeddings-higher-order` | Tau Ceti |  |
+| `TauCeti.Wkp.exists_sobolevEmbeddingL_top` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/SobolevEmbedding.lean`, line 94 | `thm:sobolev-embeddings-higher-order` | Tau Ceti |  |
+| `TauCeti.Wkp.exists_value_ae_eq_mul_of_bddDerivOn` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/BoundedMultiplication.lean`, line 75 | `prop:sobolev-smooth-multiplication` | Tau Ceti |  |
+| `TauCeti.Wkp.exists_value_eq_iff_forall_exists_hasWeakLineDerivOn` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/LineDeriv/Basic.lean`, line 577 | `prop:sobolev-higher-order-recursion` | Tau Ceti |  |
+| `TauCeti.Wkp.exists_w1pEmbeddingL_of_isLipschitzDomainWith` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Wkp/Embedding.lean`, line 145 | `thm:sobolev-embeddings-higher-order` | Tau Ceti |  |
+| `TauCeti.Wkp.instCompleteSpace` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/Basic.lean`, line 191 | `thm:sobolev-higher-order-banach` | Tau Ceti |  |
+| `TauCeti.Wkp.instSecondCountableTopology` | Tau Ceti | instance | `TauCeti/Analysis/Sobolev/Wkp/Basic.lean`, line 199 | `thm:sobolev-higher-order-banach` | Tau Ceti |  |
+| `TauCeti.Wkp.isCompactOperator_lowerOrderL_of_isLipschitzDomainWith` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Wkp/RellichKondrachov.lean`, line 64 | `thm:compact-embeddings-higher-order` | Tau Ceti |  |
+| `TauCeti.Wkp.isCompactOperator_toOrderL_of_isLipschitzDomainWith_image` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Wkp/LinearIsometry.lean`, line 103 | `thm:compact-embeddings-higher-order` | Tau Ceti |  |
+| `TauCeti.Wkp.iteratedGradient_eq_zero_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/Kernel.lean`, line 214 | `prop:vanishing-higher-derivatives` | Tau Ceti |  |
+| `TauCeti.Wkp.le_opNorm_mul_seminorm` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/BrambleHilbert.lean`, line 330 | `thm:polynomial-approximation-sobolev` | Tau Ceti |  |
+| `TauCeti.Wkp.lineDerivL` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/Wkp/LineDeriv/Basic.lean`, line 281 | `prop:sobolev-higher-order-recursion` | Tau Ceti |  |
+| `TauCeti.Wkp.mulOfFinrankLtL` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/Wkp/Algebra.lean`, line 370 | `thm:sobolev-algebra` | Tau Ceti |  |
+| `TauCeti.Wkp.norm_iteratedGradient_lowerOrder_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/Interpolation.lean`, line 339 | `thm:interpolation-zero-boundary-higher-order` | Tau Ceti |  |
+| `TauCeti.Wkp.norm_iteratedGradient_lowerOrder_le_of_mem_wkp0Submodule` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/Interpolation.lean`, line 285 | `thm:interpolation-zero-boundary-higher-order` | Tau Ceti |  |
+| `TauCeti.Wkp.norm_le_norm_value_add_sum_norm_lineDerivL` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/LineDeriv/Assembly.lean`, line 85 | `prop:sobolev-higher-order-recursion` | Tau Ceti |  |
+| `TauCeti.Wkp.norm_lineDerivL_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/LineDeriv/Basic.lean`, line 1055 | `prop:sobolev-higher-order-recursion` | Tau Ceti |  |
+| `TauCeti.Wkp.norm_toZeroAtInftyOne_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/CriticalEmbedding.lean`, line 186 | `thm:critical-embedding-order-n` | Tau Ceti |  |
+| `TauCeti.Wkp.not_dense_contDiffOn_representatives_top` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/Nonseparable.lean`, line 383 | `prop:sobolev-infinity-not-separable` | Tau Ceti |  |
+| `TauCeti.Wkp.not_separableSpace_top` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/Nonseparable.lean`, line 344 | `prop:sobolev-infinity-not-separable` | Tau Ceti |  |
+| `TauCeti.Wkp.seminorm` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/Wkp/Seminorm.lean`, line 99 | `def:sobolev-space-higher-order` | Tau Ceti |  |
+| `TauCeti.Wkp.seminorm_top_eq_zero_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/Polynomial.lean`, line 181 | `prop:vanishing-higher-derivatives` | Tau Ceti |  |
+| `TauCeti.Wkp.tendsto_iteratedFDeriv_toZeroAtInftyOne` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/CriticalEmbedding.lean`, line 331 | `thm:critical-embedding-order-n` | Tau Ceti |  |
+| `TauCeti.Wkp.toCkHolderSpace` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/BesselPotential/Holder.lean`, line 275 | `thm:sobolev-embeddings-higher-order` | Tau Ceti |  |
+| `TauCeti.Wkp.toCkHolderSpaceOne` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/Wkp/LipschitzRepresentative.lean`, line 88 | `thm:sobolev-embeddings-higher-order` | Tau Ceti |  |
+| `TauCeti.Wkp.toZeroAtInftyOne` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/Wkp/CriticalEmbedding.lean`, line 161 | `thm:critical-embedding-order-n` | Tau Ceti |  |
+| `TauCeti.Wkp.value_ae_eq_toCkHolderSpace` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Holder.lean`, line 284 | `thm:sobolev-embeddings-higher-order` | Tau Ceti |  |
+| `TauCeti.Wkp.value_ae_eq_toCkHolderSpaceOne` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/LipschitzRepresentative.lean`, line 92 | `thm:sobolev-embeddings-higher-order` | Tau Ceti |  |
+| `TauCeti.Wkp.value_ae_eq_toZeroAtInftyOne` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/CriticalEmbedding.lean`, line 166 | `thm:critical-embedding-order-n` | Tau Ceti |  |
+| `TauCeti.Wkp.value_compL_ae` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/ChangeOfVariables.lean`, line 975 | `prop:sobolev-change-of-variables` | Tau Ceti |  |
+| `TauCeti.Wkp.value_mulOfFinrankLtL_ae` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/Algebra.lean`, line 379 | `thm:sobolev-algebra` | Tau Ceti |  |
+| `TauCeti.Wkp0` | Tau Ceti | abbrev | `TauCeti/Analysis/Sobolev/Wkp/Zero.lean`, line 437 | `def:sobolev-zero-higher-order` | Tau Ceti |  |
+| `TauCeti.Wkp0.extendByZeroₗᵢ` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/Wkp/Extension.lean`, line 130 | `prop:sobolev-zero-higher-order` | Tau Ceti |  |
+| `TauCeti.Wkp0.iteratedGradient_extendByZeroₗᵢ` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/Extension.lean`, line 176 | `prop:sobolev-zero-higher-order` | Tau Ceti |  |
+| `TauCeti.Wkp0.value_extendByZeroₗᵢ` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/Extension.lean`, line 152 | `prop:sobolev-zero-higher-order` | Tau Ceti |  |
 | `TauCeti.analyticSet_graph_iff_measurable` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/Graph.lean`, line 189 | `thm:borel-graph` | Tau Ceti |  |
+| `TauCeti.bmoSeminorm` | Tau Ceti | def | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation.lean`, line 117 | `def:bounded-mean-oscillation` | Tau Ceti |  |
+| `TauCeti.bmoSeminorm_add_le` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation.lean`, line 187 | `prop:bmo-properties` | Tau Ceti |  |
+| `TauCeti.bmoSeminorm_comp_add_right` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation.lean`, line 652 | `prop:bmo-properties` | Tau Ceti |  |
+| `TauCeti.bmoSeminorm_comp_smul` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation.lean`, line 681 | `prop:bmo-properties` | Tau Ceti |  |
+| `TauCeti.bmoSeminorm_const_smul` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation.lean`, line 175 | `prop:bmo-properties` | Tau Ceti |  |
+| `TauCeti.bmoSeminorm_eq_zero_iff` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation.lean`, line 268 | `prop:bmo-properties` | Tau Ceti |  |
+| `TauCeti.bmoSeminorm_le_two_mul_eLpNorm_top` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation.lean`, line 201 | `prop:bmo-properties` | Tau Ceti |  |
+| `TauCeti.bmoSeminorm_log_norm_le` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation/Log.lean`, line 261 | `ex:log-bmo` | Tau Ceti |  |
+| `TauCeti.coe_w1pVanishingOnSubmodule` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/BoundaryPart.lean`, line 133 | `def:sobolev-partial-boundary` | Tau Ceti |  |
 | `TauCeti.countable_infEquivAt_nat_iff_iso` | Tau Ceti | theorem | `TauCeti/ModelTheory/BackAndForth/Karp.lean`, line 397 | `lem:karp` | Tau Ceti |  |
 | `TauCeti.eZero` | Tau Ceti | def | `TauCeti/SetTheory/Descriptive/EZero.lean`, line 86 | `def:e0` | Tau Ceti |  |
+| `TauCeti.enorm_le_lintegral_enorm_fderiv_mul_enorm_sub_rpow` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Poincare/Potential.lean`, line 267 | `lem:potential-representation` | Tau Ceti |  |
+| `TauCeti.enorm_sub_setAverage_le_of_convex` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Poincare/Potential.lean`, line 252 | `lem:potential-mean-value` | Tau Ceti |  |
+| `TauCeti.enorm_sub_setAverage_le_of_starConvex` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Poincare/Potential.lean`, line 228 | `lem:potential-mean-value` | Tau Ceti |  |
+| `TauCeti.exists_contDiffOn_ae_eq_of_forall_wkp` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/ContDiffRepresentative.lean`, line 184 | `prop:sobolev-interior-continuity` | Tau Ceti |  |
+| `TauCeti.exists_eLpNorm_le_mul_eLpNorm_rpow_mul_eLpNorm_rpow_of_hasWeakFDerivOn` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/GagliardoNirenberg/Holder.lean`, line 73 | `thm:gagliardo-nirenberg-interpolation` | Tau Ceti |  |
 | `TauCeti.exists_hasWeakLineDerivOn_and_norm_le_of_tendsto` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/WeakLimit.lean`, line 135 | `prop:sobolev-weak-limits` | Tau Ceti |  |
 | `TauCeti.exists_isMinOn_of_isSeqClosed_of_isBounded_sublevel` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/MinimizingSequence.lean`, line 282 | `thm:minimising-sequences` | Tau Ceti |  |
 | `TauCeti.exists_isMinOn_of_weak_closed` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/DirectMethod.lean`, line 92 | `thm:direct-method` | Tau Ceti |  |
 | `TauCeti.exists_isMinOn_of_weak_closed_of_isBounded_sublevel` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/DirectMethod.lean`, line 73 | `thm:direct-method` | Tau Ceti |  |
 | `TauCeti.exists_subseq_tendsto_toWeakSpace_isMinOn_of_seqLowerSemicontinuousOn` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/MinimizingSequence.lean`, line 136 | `thm:minimising-sequences` | Tau Ceti |  |
 | `TauCeti.exists_tendsto_sum_smul_of_tendsto_weak` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/Mazur.lean`, line 97 | `cor:weak-convex-combinations`, `thm:mazur` | Tau Ceti |  |
+| `TauCeti.exists_w1p_value_eq_log_log_not_memLp_top` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Local/LogLogExample.lean`, line 348 | `ex:log-log-sobolev` | Tau Ceti |  |
 | `TauCeti.hasBoundedSublevelsOn_iff_forall_exists_le_of_le_norm` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/BoundedSublevels.lean`, line 336 | `prop:coercive-criteria` | Tau Ceti |  |
 | `TauCeti.hasBoundedSublevelsOn_iff_seq` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/BoundedSublevels.lean`, line 310 | `prop:coercive-criteria` | Tau Ceti |  |
 | `TauCeti.hasBoundedSublevelsOn_iff_tendsto` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/BoundedSublevels.lean`, line 60 | `prop:coercive-criteria` | Tau Ceti |  |
 | `TauCeti.hasBoundedSublevelsOn_norm_pow` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/BoundedSublevels.lean`, line 350 | `ex:coercive` | Tau Ceti |  |
+| `TauCeti.hasWeakFDerivOn_logLogInterior` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Local/LogLogExample.lean`, line 317 | `ex:log-log-sobolev` | Tau Ceti |  |
 | `TauCeti.hasWeakFDerivOn_of_tendsto_lintegral_enorm_sub` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Limit.lean`, line 89 | `prop:weak-derivative-properties` | Tau Ceti |  |
+| `TauCeti.hasWeakIteratedLineDerivOn_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Iterated.lean`, line 138 | `def:weak-derivative-higher-order` | Tau Ceti |  |
 | `TauCeti.hasWeakLineDerivOn_of_tendsto_inner_toLp` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/WeakLimit.lean`, line 89 | `prop:sobolev-weak-limits` | Tau Ceti |  |
+| `TauCeti.hasWeakLineDerivOn_of_tendsto_lintegral_enorm_sub` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Limit.lean`, line 49 | `prop:higher-weak-derivative-properties` | Tau Ceti |  |
 | `TauCeti.instSeparatingDualOfLocallyConvexSpace` | Tau Ceti | instance | `TauCeti/Analysis/LocallyConvex/Separation.lean`, line 63 | `cor:separating-dual` | Tau Ceti |  |
+| `TauCeti.integral_hyperplane_norm_rpow_le_integral_halfSpace` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Trace/Hyperplane.lean`, line 124 | `lem:half-space-trace-inequality` | Tau Ceti |  |
+| `TauCeti.isBounded_roomsAndPassages` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/RoomsAndPassages.lean`, line 206 | `ex:rooms-and-passages` | Tau Ceti |  |
 | `TauCeti.isCompact_toWeakSpace_minimizers_of_isBounded` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/DirectMethod.lean`, line 104 | `thm:direct-method` | Tau Ceti |  |
+| `TauCeti.isConnected_roomsAndPassages` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/RoomsAndPassages.lean`, line 212 | `ex:rooms-and-passages` | Tau Ceti |  |
 | `TauCeti.isFredholm_iff_exists_isCompactOperator_comp_sub_one` | Tau Ceti | theorem | `TauCeti/Analysis/Fredholm/CompactPerturbation.lean`, line 268 | `thm:fredholm-characterisations` | Tau Ceti |  |
 | `TauCeti.isFredholm_iff_finite_ker_coker` | Tau Ceti | theorem | `TauCeti/Analysis/Fredholm/ClosedRange.lean`, line 134 | `def:fredholm-operator` | Tau Ceti |  |
 | `TauCeti.isFredholm_one_sub` | Tau Ceti | theorem | `TauCeti/Analysis/Fredholm/CompactPerturbation.lean`, line 111 | `prop:identity-minus-compact-index` | Tau Ceti |  |
+| `TauCeti.isLipschitzDomainWith_normalHalfSpace` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Epigraph.lean`, line 71 | `ex:lipschitz-domains` | Tau Ceti |  |
+| `TauCeti.isLipschitzDomainWith_openUnitSquare` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/Planar.lean`, line 283 | `ex:lipschitz-domains` | Tau Ceti |  |
+| `TauCeti.isLipschitzDomainWith_unitDisc` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/Disc.lean`, line 80 | `ex:lipschitz-domains` | Tau Ceti |  |
+| `TauCeti.isLipschitzDomain_of_contDiffAt` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/ContDiff.lean`, line 85 | `ex:lipschitz-domains` | Tau Ceti |  |
 | `TauCeti.lowerSemicontinuous_norm_rpow_comp_toWeakSpace_symm` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakSpace/Norm.lean`, line 93 | `cor:norm-weakly-lsc` | Tau Ceti |  |
 | `TauCeti.measurableSet_graph_iff_measurable` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/Graph.lean`, line 160 | `thm:borel-graph` | Tau Ceti |  |
+| `TauCeti.memBMO_log_norm` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation/Log.lean`, line 280 | `ex:log-bmo` | Tau Ceti |  |
+| `TauCeti.memLp_fderiv_logLogInterior` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Local/LogLogExample.lean`, line 237 | `ex:log-log-sobolev` | Tau Ceti |  |
 | `TauCeti.mycielski` | Tau Ceti | theorem | `TauCeti/Topology/Baire/Mycielski.lean`, line 166 | `thm:mycielski` | Tau Ceti |  |
 | `TauCeti.norm_normedBumpLp_le_one` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean`, line 182 | `lem:mollification` | Tau Ceti |  |
 | `TauCeti.normedBumpLp` | Tau Ceti | def | `TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean`, line 139 | `lem:mollification` | Tau Ceti |  |
 | `TauCeti.normedBumpLp_ae_eq_convolution` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean`, line 166 | `lem:mollification` | Tau Ceti |  |
+| `TauCeti.not_continuousAt_of_ae_eq_logLogInterior` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Local/LogLogExample.lean`, line 142 | `ex:log-log-sobolev` | Tau Ceti |  |
 | `TauCeti.not_exists_eLpNorm_le_const_mul_eLpNorm_fderiv` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Poincare/WholeSpace.lean`, line 96 | `ex:poincare-whole-space` | Tau Ceti |  |
 | `TauCeti.not_exists_eLpNorm_le_const_mul_eLpNorm_fderiv_euclideanSpace` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Poincare/WholeSpace.lean`, line 126 | `ex:poincare-whole-space` | Tau Ceti |  |
+| `TauCeti.not_exists_eLpNorm_value_sub_setAverage_le_roomsAndPassages` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/RoomsAndPassages.lean`, line 695 | `ex:rooms-and-passages` | Tau Ceti |  |
+| `TauCeti.not_exists_forall_exists_eLpNorm_value_sub_le_roomsAndPassages` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/RoomsAndPassages.lean`, line 677 | `ex:rooms-and-passages` | Tau Ceti |  |
+| `TauCeti.not_isLipschitzDomain_roomsAndPassages` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/RoomsAndPassages.lean`, line 720 | `ex:rooms-and-passages` | Tau Ceti |  |
+| `TauCeti.not_isLipschitzDomain_slitUnitDisc` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/Planar.lean`, line 514 | `ex:not-lipschitz-domains` | Tau Ceti |  |
+| `TauCeti.not_isLipschitzDomain_sqrtAbsCusp` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/Planar.lean`, line 609 | `ex:not-lipschitz-domains` | Tau Ceti |  |
 | `TauCeti.not_isSmooth_eZero` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/EZero.lean`, line 207 | `prop:e0-not-smooth` | Tau Ceti |  |
+| `TauCeti.not_memLp_top_log_norm` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation/Log.lean`, line 149 | `ex:log-bmo` | Tau Ceti |  |
+| `TauCeti.ofReal_le_setLAverage_enorm_log_norm_sub_setAverage_ball_zero` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation/Log.lean`, line 318 | `ex:log-bmo` | Tau Ceti |  |
 | `TauCeti.realize_scottSentence_iff` | Tau Ceti | theorem | `TauCeti/ModelTheory/Scott/Isomorphism.lean`, line 79 | `thm:scott` | Tau Ceti |  |
+| `TauCeti.roomsAndPassages` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/RoomsAndPassages.lean`, line 111 | `ex:rooms-and-passages` | Tau Ceti |  |
 | `TauCeti.scott_isomorphism` | Tau Ceti | theorem | `TauCeti/ModelTheory/Scott/Isomorphism.lean`, line 92 | `thm:scott` | Tau Ceti |  |
+| `TauCeti.setLAverage_enorm_log_norm_sub_setAverage_ball_zero_eq` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation/Log.lean`, line 334 | `ex:log-bmo` | Tau Ceti |  |
+| `TauCeti.setLAverage_enorm_sub_setAverage_le` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Integral/Average/Oscillation.lean`, line 111 | `prop:bmo-properties` | Tau Ceti |  |
+| `TauCeti.setLIntegral_mul_enorm_sub_rpow_one_sub_finrank_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Morrey/Basic.lean`, line 104 | `lem:riesz-potential-bounds` | Tau Ceti |  |
+| `TauCeti.tendsto_logLogInterior` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Local/LogLogExample.lean`, line 136 | `ex:log-log-sobolev` | Tau Ceti |  |
 | `TauCeti.tendsto_normedBumpLp` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean`, line 212 | `lem:mollification` | Tau Ceti |  |
 | `TauCeti.tendsto_toWeakSpace_of_seqLowerSemicontinuousOn_of_unique_isMinOn` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/MinimizingSequence.lean`, line 226 | `thm:minimising-sequences` | Tau Ceti |  |
 | `TauCeti.vitaliRel` | Tau Ceti | def | `TauCeti/SetTheory/Descriptive/Vitali.lean`, line 76 | `def:e0` | Tau Ceti |  |
 | `TauCeti.w1p0Submodule` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/W1p/Zero.lean`, line 246 | `def:sobolev-zero-boundary` | Tau Ceti |  |
+| `TauCeti.w1p0Submodule_le_w1pVanishingOnSubmodule` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/BoundaryPart.lean`, line 294 | `prop:sobolev-partial-boundary` | Tau Ceti |  |
 | `TauCeti.w1p0Submodule_top_eq_top` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/Density.lean`, line 303 | `prop:sobolev-zero-boundary` | Tau Ceti |  |
 | `TauCeti.w1pSubmodule` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/W1p/Basic.lean`, line 354 | `thm:sobolev-space-banach` | Tau Ceti |  |
+| `TauCeti.w1pVanishingOnSubmodule` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/W1p/BoundaryPart.lean`, line 125 | `def:sobolev-partial-boundary` | Tau Ceti |  |
+| `TauCeti.w1pVanishingOnSubmodule_antitone` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/BoundaryPart.lean`, line 239 | `prop:sobolev-partial-boundary` | Tau Ceti |  |
+| `TauCeti.w1pVanishingOnSubmodule_empty_of_isLipschitzDomain` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/BoundaryPart.lean`, line 142 | `prop:sobolev-partial-boundary` | Tau Ceti |  |
+| `TauCeti.w1pVanishingOnSubmodule_frontier` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/BoundaryPart.lean`, line 303 | `prop:sobolev-partial-boundary` | Tau Ceti |  |
+| `TauCeti.wkp0Submodule` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/Wkp/Zero.lean`, line 393 | `def:sobolev-zero-higher-order` | Tau Ceti |  |
+| `TauCeti.wkp0Submodule_top_eq_top` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/Density.lean`, line 139 | `prop:sobolev-zero-higher-order` | Tau Ceti |  |
 | `WeakDual.isCompact_polar_of_mem_nhds` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakDual/BanachAlaoglu.lean`, line 73 | `thm:tvs-banach-alaoglu` | Tau Ceti |  |
 | `WithSeminorms.hasBasis_frechetSeminorm_lt` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/SeminormMetric.lean`, line 146 | `thm:locally-convex-metrizable` | Tau Ceti |  |
 | `WithSeminorms.toNormedAddCommGroup` | Tau Ceti | abbrev | `TauCeti/Analysis/LocallyConvex/SeminormMetric.lean`, line 220 | `thm:locally-convex-metrizable` | Tau Ceti |  |

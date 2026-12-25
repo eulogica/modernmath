@@ -212,8 +212,9 @@ Stampacchia treated in this way elliptic equations with discontinuous coefficien
 elliptic operator with bounded coefficients on a bounded open set has a unique weak solution under
 a condition on the signs of the coefficients, which for the operators of this page is $c\ge0$,
 without the smallness condition of {prf:ref}`thm-dirichlet-problem` on $b$
-{cite:p}`GilbargTrudinger2001`. The estimates for the bilinear forms and the existence theorem on
-this page follow the lecture notes of Hunter {cite:p}`Hunter2014`, and Dirichlet's principle is
+{cite:p}`GilbargTrudinger2001`. Showalter adds a multiple of the identity to an elliptic form to make
+it coercive, by an estimate like the inequality of Gårding here {cite:p}`Showalter1994`. The estimates
+for the bilinear forms and the existence theorem on this page follow the lecture notes of Hunter {cite:p}`Hunter2014`, and Dirichlet's principle is
 stated as in the book of Brezis {cite:p}`Brezis2011` and in the lecture notes of Cristoferi and
 Sonner {cite:p}`CristoferiSonner2023`.
 

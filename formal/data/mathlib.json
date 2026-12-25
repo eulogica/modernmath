@@ -2293,6 +2293,78 @@
    "start": 353,
    "kind": "def"
   },
+  "CStarAlgebra": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Classes.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Classes",
+   "line": 37,
+   "end": 38,
+   "start": 36,
+   "kind": "class"
+  },
+  "CStarAlgebra.approximateUnit": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ApproximateUnit.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ApproximateUnit",
+   "line": 217,
+   "end": 218,
+   "start": 215,
+   "kind": "def"
+  },
+  "CStarAlgebra.directedOn_nonneg_ball": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ApproximateUnit.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ApproximateUnit",
+   "line": 104,
+   "end": 133,
+   "start": 104,
+   "kind": "lemma"
+  },
+  "CStarAlgebra.exists_sum_four_nonneg": {
+   "file": "Mathlib/Analysis/CStarAlgebra/SpecialFunctions/PosPart.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.SpecialFunctions.PosPart",
+   "line": 63,
+   "end": 82,
+   "start": 63,
+   "kind": "lemma"
+  },
+  "CStarAlgebra.exists_sum_four_unitary": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Unitary/Span.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Unitary.Span",
+   "line": 88,
+   "end": 103,
+   "start": 86,
+   "kind": "lemma"
+  },
+  "CStarAlgebra.hasBasis_approximateUnit": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ApproximateUnit.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ApproximateUnit",
+   "line": 222,
+   "end": 224,
+   "start": 220,
+   "kind": "lemma"
+  },
+  "CStarAlgebra.increasingApproximateUnit": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ApproximateUnit.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ApproximateUnit",
+   "line": 324,
+   "end": 337,
+   "start": 322,
+   "kind": "lemma"
+  },
+  "CStarAlgebra.isMulCommutative_nonUnital_adjoin": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Fuglede.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Fuglede",
+   "line": 206,
+   "end": 209,
+   "start": 206,
+   "kind": "lemma"
+  },
+  "CStarAlgebra.isMulCommutative_nonUnital_adjoin_pair": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Fuglede.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Fuglede",
+   "line": 211,
+   "end": 214,
+   "start": 211,
+   "kind": "lemma"
+  },
   "CStarAlgebra.nonneg_iff_eq_star_mul_self": {
    "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
    "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic",
@@ -2300,6 +2372,174 @@
    "end": 376,
    "start": 375,
    "kind": "theorem"
+  },
+  "CStarAlgebra.span_unitary": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Unitary/Span.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Unitary.Span",
+   "line": 108,
+   "end": 112,
+   "start": 107,
+   "kind": "lemma"
+  },
+  "CStarAlgebra.toReal_spectralRadius_star_mul_self_eq_norm_sq": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Spectrum.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Spectrum",
+   "line": 158,
+   "end": 161,
+   "start": 158,
+   "kind": "theorem"
+  },
+  "CStarMatrix": {
+   "file": "Mathlib/Analysis/CStarAlgebra/CStarMatrix.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.CStarMatrix",
+   "line": 45,
+   "end": 45,
+   "start": 43,
+   "kind": "def"
+  },
+  "CStarMatrix.inner_toCLM_conjTranspose_left": {
+   "file": "Mathlib/Analysis/CStarAlgebra/CStarMatrix.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.CStarMatrix",
+   "line": 568,
+   "end": 573,
+   "start": 568,
+   "kind": "lemma"
+  },
+  "CStarMatrix.instNonUnitalCStarAlgebra": {
+   "file": "Mathlib/Analysis/CStarAlgebra/CStarMatrix.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.CStarMatrix",
+   "line": 799,
+   "end": 802,
+   "start": 798,
+   "kind": "instance"
+  },
+  "CStarMatrix.map_injective": {
+   "file": "Mathlib/Analysis/CStarAlgebra/CStarMatrix.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.CStarMatrix",
+   "line": 88,
+   "end": 90,
+   "start": 88,
+   "kind": "theorem"
+  },
+  "CStarMatrix.mapₙₐ": {
+   "file": "Mathlib/Analysis/CStarAlgebra/CStarMatrix.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.CStarMatrix",
+   "line": 447,
+   "end": 459,
+   "start": 444,
+   "kind": "def"
+  },
+  "CStarMatrix.norm_def": {
+   "file": "Mathlib/Analysis/CStarAlgebra/CStarMatrix.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.CStarMatrix",
+   "line": 585,
+   "end": 585,
+   "start": 585,
+   "kind": "lemma"
+  },
+  "CStarMatrix.norm_entry_le_norm": {
+   "file": "Mathlib/Analysis/CStarAlgebra/CStarMatrix.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.CStarMatrix",
+   "line": 597,
+   "end": 607,
+   "start": 597,
+   "kind": "lemma"
+  },
+  "CStarMatrix.toCLM": {
+   "file": "Mathlib/Analysis/CStarAlgebra/CStarMatrix.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.CStarMatrix",
+   "line": 488,
+   "end": 504,
+   "start": 487,
+   "kind": "def"
+  },
+  "CStarMatrix.toCLM_apply_eq_sum": {
+   "file": "Mathlib/Analysis/CStarAlgebra/CStarMatrix.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.CStarMatrix",
+   "line": 509,
+   "end": 512,
+   "start": 509,
+   "kind": "lemma"
+  },
+  "CStarMatrix.toCLM_injective": {
+   "file": "Mathlib/Analysis/CStarAlgebra/CStarMatrix.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.CStarMatrix",
+   "line": 546,
+   "end": 553,
+   "start": 546,
+   "kind": "lemma"
+  },
+  "CStarMatrix.uniformEmbedding_ofMatrix": {
+   "file": "Mathlib/Analysis/CStarAlgebra/CStarMatrix.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.CStarMatrix",
+   "line": 833,
+   "end": 836,
+   "start": 833,
+   "kind": "lemma"
+  },
+  "CStarModule": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Module/Defs.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Module.Defs",
+   "line": 73,
+   "end": 82,
+   "start": 70,
+   "kind": "class"
+  },
+  "CStarModule.continuous_inner": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Module/Defs.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Module.Defs",
+   "line": 313,
+   "end": 315,
+   "start": 312,
+   "kind": "lemma"
+  },
+  "CStarModule.inner_mul_inner_swap_le": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Module/Defs.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Module.Defs",
+   "line": 203,
+   "end": 228,
+   "start": 202,
+   "kind": "lemma"
+  },
+  "CStarModule.norm_eq_csSup": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Module/Defs.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Module.Defs",
+   "line": 280,
+   "end": 290,
+   "start": 280,
+   "kind": "lemma"
+  },
+  "CStarModule.norm_inner_le": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Module/Defs.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Module.Defs",
+   "line": 233,
+   "end": 245,
+   "start": 232,
+   "kind": "lemma"
+  },
+  "CStarModule.norm_sq_eq": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Module/Defs.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Module.Defs",
+   "line": 181,
+   "end": 181,
+   "start": 181,
+   "kind": "lemma"
+  },
+  "CStarModule.norm_triangle": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Module/Defs.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Module.Defs",
+   "line": 249,
+   "end": 261,
+   "start": 249,
+   "kind": "lemma"
+  },
+  "CStarModule.normedSpaceCore": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Module/Defs.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Module.Defs",
+   "line": 267,
+   "end": 271,
+   "start": 265,
+   "kind": "lemma"
   },
   "CantorBendixson.isClosed_iteratedDerivedSet": {
    "file": "Mathlib/Topology/CantorBendixson.lean",
@@ -5361,6 +5601,22 @@
     ]
    ]
   },
+  "Commute.expUnitary": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Exponential.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Exponential",
+   "line": 61,
+   "end": 63,
+   "start": 61,
+   "kind": "theorem"
+  },
+  "Commute.expUnitary_add": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Exponential.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Exponential",
+   "line": 55,
+   "end": 59,
+   "start": 55,
+   "kind": "theorem"
+  },
   "Commute.exp_right": {
    "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
    "module": "Mathlib.Analysis.Normed.Algebra.Exponential",
@@ -5837,6 +6093,22 @@
    "end": 744,
    "start": 742,
    "kind": "instance"
+  },
+  "CompletelyPositiveMap": {
+   "file": "Mathlib/Analysis/CStarAlgebra/CompletelyPositiveMap.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.CompletelyPositiveMap",
+   "line": 51,
+   "end": 55,
+   "start": 42,
+   "kind": "structure"
+  },
+  "CompletelyPositiveMapClass": {
+   "file": "Mathlib/Analysis/CStarAlgebra/CompletelyPositiveMap.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.CompletelyPositiveMap",
+   "line": 66,
+   "end": 70,
+   "start": 57,
+   "kind": "class"
   },
   "CompletelyRegularSpace": {
    "file": "Mathlib/Topology/Separation/CompletelyRegular.lean",
@@ -8283,6 +8555,22 @@
    "line": 496,
    "end": 500,
    "start": 496,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.monotone_iff_opNorm_eq_map_one": {
+   "file": "Mathlib/Analysis/CStarAlgebra/PositiveLinearFunctional.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.PositiveLinearFunctional",
+   "line": 136,
+   "end": 140,
+   "start": 136,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.monotone_iff_tendsto_nhds_opNorm": {
+   "file": "Mathlib/Analysis/CStarAlgebra/PositiveLinearFunctional.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.PositiveLinearFunctional",
+   "line": 121,
+   "end": 134,
+   "start": 121,
    "kind": "theorem"
   },
   "ContinuousLinearMap.nonneg_iff_isPositive": {
@@ -11406,6 +11694,22 @@
     ]
    ]
   },
+  "DoubleCentralizer": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Multiplier.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Multiplier",
+   "line": 68,
+   "end": 72,
+   "start": 64,
+   "kind": "structure"
+  },
+  "DoubleCentralizer.coeHom": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Multiplier.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Multiplier",
+   "line": 466,
+   "end": 477,
+   "start": 463,
+   "kind": "def"
+  },
   "Down.card_compression": {
    "file": "Mathlib/Combinatorics/SetFamily/Compression/Down.lean",
    "module": "Mathlib.Combinatorics.SetFamily.Compression.Down",
@@ -13174,6 +13478,14 @@
    "end": 221,
    "start": 219,
    "kind": "theorem"
+  },
+  "Filter.IsIncreasingApproximateUnit": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ApproximateUnit.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ApproximateUnit",
+   "line": 143,
+   "end": 145,
+   "start": 141,
+   "kind": "structure"
   },
   "Filter.NeBot": {
    "file": "Mathlib/Order/Filter/Defs.lean",
@@ -29073,6 +29385,14 @@
    "start": 338,
    "kind": "theorem"
   },
+  "IsSelfAdjoint.map'": {
+   "file": "Mathlib/Algebra/Order/Star/Basic.lean",
+   "module": "Mathlib.Algebra.Order.Star.Basic",
+   "line": 534,
+   "end": 542,
+   "start": 528,
+   "kind": "lemma"
+  },
   "IsSelfAdjoint.mem_spectrum_eq_re": {
    "file": "Mathlib/Analysis/CStarAlgebra/Spectrum.lean",
    "module": "Mathlib.Analysis.CStarAlgebra.Spectrum",
@@ -29081,12 +29401,36 @@
    "start": 177,
    "kind": "theorem"
   },
+  "IsSelfAdjoint.norm_pow_two_pow": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Basic.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Basic",
+   "line": 291,
+   "end": 293,
+   "start": 291,
+   "kind": "theorem"
+  },
+  "IsSelfAdjoint.self_add_I_smul_cfcSqrt_sub_sq_mem_unitary": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Unitary/Span.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Unitary.Span",
+   "line": 37,
+   "end": 53,
+   "start": 33,
+   "kind": "lemma"
+  },
   "IsSelfAdjoint.smul_mem_skewAdjoint": {
    "file": "Mathlib/Algebra/Star/SelfAdjoint.lean",
    "module": "Mathlib.Algebra.Star.SelfAdjoint",
    "line": 641,
    "end": 644,
    "start": 639,
+   "kind": "theorem"
+  },
+  "IsSelfAdjoint.spectralRadius_eq_nnNorm": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Spectrum.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Spectrum",
+   "line": 119,
+   "end": 125,
+   "start": 119,
    "kind": "theorem"
   },
   "IsSemilinearSet": {
@@ -29479,6 +29823,62 @@
    "start": 57,
    "kind": "class"
   },
+  "IsStarNormal.commute_star_left": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Fuglede.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Fuglede",
+   "line": 183,
+   "end": 185,
+   "start": 181,
+   "kind": "lemma"
+  },
+  "IsStarNormal.commute_star_right": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Fuglede.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Fuglede",
+   "line": 177,
+   "end": 179,
+   "start": 175,
+   "kind": "lemma"
+  },
+  "IsStarNormal.spectralRadius_eq_nnNorm": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Spectrum.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Spectrum",
+   "line": 137,
+   "end": 151,
+   "start": 137,
+   "kind": "theorem"
+  },
+  "IsStarOrtho": {
+   "file": "Mathlib/Algebra/Star/Basic.lean",
+   "module": "Mathlib.Algebra.Star.Basic",
+   "line": 668,
+   "end": 670,
+   "start": 662,
+   "kind": "structure"
+  },
+  "IsStarOrtho.nnNorm_sum": {
+   "file": "Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.GelfandDuality",
+   "line": 248,
+   "end": 258,
+   "start": 248,
+   "kind": "lemma"
+  },
+  "IsStarOrtho.norm_add": {
+   "file": "Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.GelfandDuality",
+   "line": 228,
+   "end": 236,
+   "start": 228,
+   "kind": "lemma"
+  },
+  "IsStarOrtho.norm_sub": {
+   "file": "Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.GelfandDuality",
+   "line": 241,
+   "end": 242,
+   "start": 241,
+   "kind": "lemma"
+  },
   "IsStarProjection": {
    "file": "Mathlib/Algebra/Star/StarProjection.lean",
    "module": "Mathlib.Algebra.Star.StarProjection",
@@ -29486,6 +29886,22 @@
    "end": 31,
    "start": 27,
    "kind": "structure"
+  },
+  "IsStarProjection.nonneg": {
+   "file": "Mathlib/Algebra/Order/Star/Basic.lean",
+   "module": "Mathlib.Algebra.Order.Star.Basic",
+   "line": 226,
+   "end": 227,
+   "start": 224,
+   "kind": "theorem"
+  },
+  "IsStarProjection.norm_le": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Basic.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Basic",
+   "line": 297,
+   "end": 300,
+   "start": 297,
+   "kind": "theorem"
   },
   "IsStationary": {
    "file": "Mathlib/SetTheory/Cardinal/Cofinality/Club.lean",
@@ -33525,6 +33941,14 @@
    "start": 128,
    "kind": "instance"
   },
+  "Matrix.instCStarAlgebra": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Matrix.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Matrix",
+   "line": 307,
+   "end": 308,
+   "start": 306,
+   "kind": "def"
+  },
   "Matrix.isIrreducible_iff_exists_pow_pos": {
    "file": "Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean",
    "module": "Mathlib.LinearAlgebra.Matrix.Irreducible.Defs",
@@ -33540,6 +33964,22 @@
    "end": 240,
    "start": 223,
    "kind": "theorem"
+  },
+  "Matrix.l2_opNorm_conjTranspose_mul_self": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Matrix.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Matrix",
+   "line": 210,
+   "end": 214,
+   "start": 210,
+   "kind": "lemma"
+  },
+  "Matrix.l2_opNorm_def": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Matrix.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Matrix",
+   "line": 196,
+   "end": 197,
+   "start": 196,
+   "kind": "lemma"
   },
   "Matrix.mem_unitaryGroup_iff": {
    "file": "Mathlib/LinearAlgebra/UnitaryGroup.lean",
@@ -35502,6 +35942,22 @@
    "start": 890,
    "kind": "theorem"
   },
+  "MeasureTheory.eLpNorm_le_eLpNorm_fderiv_of_eq": {
+   "file": "Mathlib/Analysis/FunctionalSpaces/SobolevInequality.lean",
+   "module": "Mathlib.Analysis.FunctionalSpaces.SobolevInequality",
+   "line": 602,
+   "end": 641,
+   "start": 594,
+   "kind": "theorem"
+  },
+  "MeasureTheory.eLpNorm_le_eLpNorm_fderiv_one": {
+   "file": "Mathlib/Analysis/FunctionalSpaces/SobolevInequality.lean",
+   "module": "Mathlib.Analysis.FunctionalSpaces.SobolevInequality",
+   "line": 440,
+   "end": 449,
+   "start": 436,
+   "kind": "theorem"
+  },
   "MeasureTheory.embeddingReal": {
    "file": "Mathlib/MeasureTheory/Constructions/Polish/EmbeddingReal.lean",
    "module": "Mathlib.MeasureTheory.Constructions.Polish.EmbeddingReal",
@@ -35540,6 +35996,22 @@
    "line": 903,
    "end": 914,
    "start": 902,
+   "kind": "theorem"
+  },
+  "MeasureTheory.lintegral_mul_prod_lintegral_pow_le": {
+   "file": "Mathlib/Analysis/FunctionalSpaces/SobolevInequality.lean",
+   "module": "Mathlib.Analysis.FunctionalSpaces.SobolevInequality",
+   "line": 260,
+   "end": 269,
+   "start": 247,
+   "kind": "theorem"
+  },
+  "MeasureTheory.lintegral_prod_lintegral_pow_le": {
+   "file": "Mathlib/Analysis/FunctionalSpaces/SobolevInequality.lean",
+   "module": "Mathlib.Analysis.FunctionalSpaces.SobolevInequality",
+   "line": 273,
+   "end": 288,
+   "start": 271,
    "kind": "theorem"
   },
   "MeasureTheory.measurableEmbedding_embeddingReal": {
@@ -39437,6 +39909,14 @@
    "start": 746,
    "kind": "def"
   },
+  "NonUnitalCStarAlgebra": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Classes.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Classes",
+   "line": 29,
+   "end": 30,
+   "start": 28,
+   "kind": "class"
+  },
   "NonUnitalNormedRing": {
    "file": "Mathlib/Analysis/Normed/Ring/Basic.lean",
    "module": "Mathlib.Analysis.Normed.Ring.Basic",
@@ -39444,6 +39924,62 @@
    "end": 72,
    "start": 66,
    "kind": "class"
+  },
+  "NonUnitalStarAlgHom.isometry": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Hom.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Hom",
+   "line": 129,
+   "end": 130,
+   "start": 129,
+   "kind": "lemma"
+  },
+  "NonUnitalStarAlgHom.map_le_map_iff": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Hom.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Hom",
+   "line": 88,
+   "end": 90,
+   "start": 87,
+   "kind": "lemma"
+  },
+  "NonUnitalStarAlgHom.norm_apply_le": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Spectrum.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Spectrum",
+   "line": 289,
+   "end": 290,
+   "start": 288,
+   "kind": "lemma"
+  },
+  "NonUnitalStarAlgHom.norm_map": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Hom.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Hom",
+   "line": 104,
+   "end": 121,
+   "start": 103,
+   "kind": "lemma"
+  },
+  "NonUnitalStarAlgHom.toOrderEmbedding": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Hom.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Hom",
+   "line": 74,
+   "end": 85,
+   "start": 73,
+   "kind": "def"
+  },
+  "NonUnitalStarAlgHomClass.instCompletelyPositiveMapClass": {
+   "file": "Mathlib/Analysis/CStarAlgebra/CompletelyPositiveMap.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.CompletelyPositiveMap",
+   "line": 154,
+   "end": 157,
+   "start": 153,
+   "kind": "instance"
+  },
+  "NonUnitalStarSubalgebra.isMulCommutative_topologicalClosure": {
+   "file": "Mathlib/Topology/Algebra/NonUnitalStarAlgebra.lean",
+   "module": "Mathlib.Topology.Algebra.NonUnitalStarAlgebra",
+   "line": 69,
+   "end": 71,
+   "start": 69,
+   "kind": "instance"
   },
   "NoncompactSpace": {
    "file": "Mathlib/Topology/Defs/Filter.lean",
@@ -46190,6 +46726,86 @@
    "start": 320,
    "kind": "theorem"
   },
+  "PositiveContinuousLinearMap.norm_map_sq_le_opNorm_mul": {
+   "file": "Mathlib/Analysis/CStarAlgebra/PositiveLinearFunctional.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.PositiveLinearFunctional",
+   "line": 43,
+   "end": 45,
+   "start": 43,
+   "kind": "theorem"
+  },
+  "PositiveContinuousLinearMap.ofReal_opNorm_eq_map_one": {
+   "file": "Mathlib/Analysis/CStarAlgebra/PositiveLinearFunctional.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.PositiveLinearFunctional",
+   "line": 80,
+   "end": 82,
+   "start": 80,
+   "kind": "theorem"
+  },
+  "PositiveContinuousLinearMap.tendsto_nhds_opNorm": {
+   "file": "Mathlib/Analysis/CStarAlgebra/PositiveLinearFunctional.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.PositiveLinearFunctional",
+   "line": 54,
+   "end": 78,
+   "start": 54,
+   "kind": "theorem"
+  },
+  "PositiveLinearMap": {
+   "file": "Mathlib/Algebra/Order/Module/PositiveLinearMap.lean",
+   "module": "Mathlib.Algebra.Order.Module.PositiveLinearMap",
+   "line": 33,
+   "end": 52,
+   "start": 32,
+   "kind": "structure"
+  },
+  "PositiveLinearMap.GNS": {
+   "file": "Mathlib/Analysis/CStarAlgebra/GelfandNaimarkSegal.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.GelfandNaimarkSegal",
+   "line": 146,
+   "end": 146,
+   "start": 143,
+   "kind": "abbrev"
+  },
+  "PositiveLinearMap.exists_norm_apply_le": {
+   "file": "Mathlib/Analysis/CStarAlgebra/PositiveLinearMap.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.PositiveLinearMap",
+   "line": 65,
+   "end": 112,
+   "start": 62,
+   "kind": "lemma"
+  },
+  "PositiveLinearMap.gnsNonUnitalStarAlgHom": {
+   "file": "Mathlib/Analysis/CStarAlgebra/GelfandNaimarkSegal.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.GelfandNaimarkSegal",
+   "line": 195,
+   "end": 215,
+   "start": 190,
+   "kind": "def"
+  },
+  "PositiveLinearMap.gnsStarAlgHom": {
+   "file": "Mathlib/Analysis/CStarAlgebra/GelfandNaimarkSegal.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.GelfandNaimarkSegal",
+   "line": 245,
+   "end": 248,
+   "start": 238,
+   "kind": "def"
+  },
+  "PositiveLinearMap.norm_apply_le_of_nonneg": {
+   "file": "Mathlib/Analysis/CStarAlgebra/PositiveLinearMap.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.PositiveLinearMap",
+   "line": 50,
+   "end": 59,
+   "start": 50,
+   "kind": "lemma"
+  },
+  "PositiveLinearMap.norm_map_star_mul_sq_le": {
+   "file": "Mathlib/Analysis/CStarAlgebra/GelfandNaimarkSegal.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.GelfandNaimarkSegal",
+   "line": 119,
+   "end": 121,
+   "start": 119,
+   "kind": "lemma"
+  },
   "PowerSeries.WithPiTopology.hasProd_one_sub_X_pow": {
    "file": "Mathlib/Combinatorics/Enumerative/Pentagonal/PowerSeries.lean",
    "module": "Mathlib.Combinatorics.Enumerative.Pentagonal.PowerSeries",
@@ -49784,6 +50400,14 @@
    "end": 739,
    "start": 731,
    "kind": "instance"
+  },
+  "SemiconjBy.star_right": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Fuglede.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Fuglede",
+   "line": 166,
+   "end": 171,
+   "start": 164,
+   "kind": "lemma"
   },
   "SemilinearMapClass.bound_of_continuous": {
    "file": "Mathlib/Analysis/Normed/Operator/Basic.lean",
@@ -54258,6 +54882,14 @@
    "start": 82,
    "kind": "instance"
   },
+  "SmoothPartitionOfUnity.exists_isSubordinate": {
+   "file": "Mathlib/Geometry/Manifold/PartitionOfUnity.lean",
+   "module": "Mathlib.Geometry.Manifold.PartitionOfUnity",
+   "line": 559,
+   "end": 570,
+   "start": 557,
+   "kind": "theorem"
+  },
   "Specialization.isOpen_toEquiv_preimage": {
    "file": "Mathlib/Topology/Specialization.lean",
    "module": "Mathlib.Topology.Specialization",
@@ -54416,6 +55048,14 @@
    "start": 217,
    "kind": "theorem"
   },
+  "StarAlgEquiv.norm_map": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Spectrum.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Spectrum",
+   "line": 315,
+   "end": 316,
+   "start": 315,
+   "kind": "lemma"
+  },
   "StarConvex.contractibleSpace": {
    "file": "Mathlib/Analysis/Convex/Contractible.lean",
    "module": "Mathlib.Analysis.Convex.Contractible",
@@ -54447,6 +55087,30 @@
    "end": 295,
    "start": 290,
    "kind": "class"
+  },
+  "StarRingHomClass.instOrderHomClass": {
+   "file": "Mathlib/Algebra/Order/Star/Basic.lean",
+   "module": "Mathlib.Algebra.Order.Star.Basic",
+   "line": 515,
+   "end": 517,
+   "start": 515,
+   "kind": "instance"
+  },
+  "StarSubalgebra.coe_isUnit": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Spectrum.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Spectrum",
+   "line": 236,
+   "end": 249,
+   "start": 234,
+   "kind": "lemma"
+  },
+  "StarSubalgebra.spectrum_eq": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Spectrum.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Spectrum",
+   "line": 256,
+   "end": 257,
+   "start": 254,
+   "kind": "lemma"
   },
   "StateTransition.EvalsTo": {
    "file": "Mathlib/Computability/StateTransition.lean",
@@ -62862,12 +63526,124 @@
    "start": 136,
    "kind": "instance"
   },
+  "Unitary.argSelfAdjoint": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Unitary.Connected",
+   "line": 124,
+   "end": 125,
+   "start": 119,
+   "kind": "def"
+  },
+  "Unitary.instLocallyPathConnectedSpace": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Unitary.Connected",
+   "line": 331,
+   "end": 333,
+   "start": 330,
+   "kind": "instance"
+  },
+  "Unitary.isPathConnected_ball": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Unitary.Connected",
+   "line": 317,
+   "end": 328,
+   "start": 316,
+   "kind": "lemma"
+  },
   "Unitary.linearIsometryEquiv": {
    "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.Adjoint",
    "line": 968,
    "end": 985,
    "start": 966,
+   "kind": "def"
+  },
+  "Unitary.map": {
+   "file": "Mathlib/Algebra/Star/Unitary.lean",
+   "module": "Mathlib.Algebra.Star.Unitary",
+   "line": 354,
+   "end": 358,
+   "start": 351,
+   "kind": "def"
+  },
+  "Unitary.mem_pathComponentOne_iff": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Unitary.Connected",
+   "line": 337,
+   "end": 353,
+   "start": 335,
+   "kind": "lemma"
+  },
+  "Unitary.mulLeft": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Unitary/Maps.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Unitary.Maps",
+   "line": 25,
+   "end": 30,
+   "start": 24,
+   "kind": "def"
+  },
+  "Unitary.mulRight": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Unitary/Maps.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Unitary.Maps",
+   "line": 59,
+   "end": 61,
+   "start": 58,
+   "kind": "def"
+  },
+  "Unitary.norm_argSelfAdjoint": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Unitary.Connected",
+   "line": 194,
+   "end": 197,
+   "start": 194,
+   "kind": "lemma"
+  },
+  "Unitary.norm_expUnitary_smul_argSelfAdjoint_sub_one_le": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Unitary.Connected",
+   "line": 200,
+   "end": 213,
+   "start": 200,
+   "kind": "lemma"
+  },
+  "Unitary.norm_sub_eq": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Unitary.Connected",
+   "line": 276,
+   "end": 279,
+   "start": 276,
+   "kind": "lemma"
+  },
+  "Unitary.norm_sub_one_lt_two_iff": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Unitary.Connected",
+   "line": 91,
+   "end": 108,
+   "start": 91,
+   "kind": "lemma"
+  },
+  "Unitary.norm_sub_one_sq_eq": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Unitary.Connected",
+   "line": 75,
+   "end": 89,
+   "start": 75,
+   "kind": "lemma"
+  },
+  "Unitary.openPartialHomeomorph": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Unitary.Connected",
+   "line": 247,
+   "end": 274,
+   "start": 244,
+   "kind": "def"
+  },
+  "Unitary.path": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Unitary.Connected",
+   "line": 303,
+   "end": 308,
+   "start": 300,
    "kind": "def"
   },
   "Unitization": {
@@ -62933,6 +63709,14 @@
    "end": 696,
    "start": 687,
    "kind": "def"
+  },
+  "Unitization.instCStarAlgebra": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Unitization.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Unitization",
+   "line": 182,
+   "end": 183,
+   "start": 182,
+   "kind": "instance"
   },
   "Unitization.instCompleteSpace": {
    "file": "Mathlib/Analysis/Normed/Algebra/Unitization.lean",
@@ -63422,6 +64206,54 @@
    "start": 884,
    "kind": "def"
   },
+  "VonNeumannAlgebra": {
+   "file": "Mathlib/Analysis/VonNeumannAlgebra/Basic.lean",
+   "module": "Mathlib.Analysis.VonNeumannAlgebra.Basic",
+   "line": 70,
+   "end": 73,
+   "start": 56,
+   "kind": "structure"
+  },
+  "VonNeumannAlgebra.IsIdempotentElem.mem_iff": {
+   "file": "Mathlib/Analysis/VonNeumannAlgebra/Basic.lean",
+   "module": "Mathlib.Analysis.VonNeumannAlgebra.Basic",
+   "line": 148,
+   "end": 152,
+   "start": 146,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.IsStarProjection.mem_iff": {
+   "file": "Mathlib/Analysis/VonNeumannAlgebra/Basic.lean",
+   "module": "Mathlib.Analysis.VonNeumannAlgebra.Basic",
+   "line": 157,
+   "end": 163,
+   "start": 155,
+   "kind": "theorem"
+  },
+  "VonNeumannAlgebra.commutant": {
+   "file": "Mathlib/Analysis/VonNeumannAlgebra/Basic.lean",
+   "module": "Mathlib.Analysis.VonNeumannAlgebra.Basic",
+   "line": 126,
+   "end": 128,
+   "start": 125,
+   "kind": "def"
+  },
+  "VonNeumannAlgebra.commutant_commutant": {
+   "file": "Mathlib/Analysis/VonNeumannAlgebra/Basic.lean",
+   "module": "Mathlib.Analysis.VonNeumannAlgebra.Basic",
+   "line": 142,
+   "end": 143,
+   "start": 141,
+   "kind": "theorem"
+  },
+  "WStarAlgebra": {
+   "file": "Mathlib/Analysis/VonNeumannAlgebra/Basic.lean",
+   "module": "Mathlib.Analysis.VonNeumannAlgebra.Basic",
+   "line": 48,
+   "end": 53,
+   "start": 35,
+   "kind": "class"
+  },
   "WeakBilin": {
    "file": "Mathlib/Topology/Algebra/Module/Spaces/WeakBilin.lean",
    "module": "Mathlib.Topology.Algebra.Module.Spaces.WeakBilin",
@@ -63445,6 +64277,22 @@
    "end": 58,
    "start": 54,
    "kind": "def"
+  },
+  "WeakDual.CharacterSpace.compContinuousMap": {
+   "file": "Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.GelfandDuality",
+   "line": 392,
+   "end": 397,
+   "start": 389,
+   "kind": "def"
+  },
+  "WeakDual.CharacterSpace.compContinuousMap_comp": {
+   "file": "Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.GelfandDuality",
+   "line": 408,
+   "end": 410,
+   "start": 406,
+   "kind": "theorem"
   },
   "WeakDual.CharacterSpace.continuousMapEval_bijective": {
    "file": "Mathlib/Topology/ContinuousMap/Ideals.lean",
@@ -63852,6 +64700,54 @@
    "end": 29,
    "start": 24,
    "kind": "def"
+  },
+  "WithCStarModule.inner_def": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Module/Constructions.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Module.Constructions",
+   "line": 91,
+   "end": 91,
+   "start": 91,
+   "kind": "lemma"
+  },
+  "WithCStarModule.instCStarModuleComplex": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Module/Constructions.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Module.Constructions",
+   "line": 352,
+   "end": 363,
+   "start": 346,
+   "kind": "instance"
+  },
+  "WithCStarModule.norm_apply_le_norm": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Module/Constructions.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Module.Constructions",
+   "line": 273,
+   "end": 278,
+   "start": 273,
+   "kind": "lemma"
+  },
+  "WithCStarModule.pi_inner": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Module/Constructions.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Module.Constructions",
+   "line": 250,
+   "end": 250,
+   "start": 250,
+   "kind": "lemma"
+  },
+  "WithCStarModule.pi_norm_le_sum_norm": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Module/Constructions.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Module.Constructions",
+   "line": 227,
+   "end": 231,
+   "start": 227,
+   "kind": "lemma"
+  },
+  "WithCStarModule.pi_norm_sq": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Module/Constructions.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Module.Constructions",
+   "line": 223,
+   "end": 224,
+   "start": 223,
+   "kind": "lemma"
   },
   "WithConstructibleTopology": {
    "file": "Mathlib/Topology/Spectral/ConstructibleTopology.lean",
@@ -65443,6 +66339,14 @@
    "end": 315,
    "start": 312,
    "kind": "theorem"
+  },
+  "argSelfAdjoint_expUnitary": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Unitary.Connected",
+   "line": 144,
+   "end": 169,
+   "start": 144,
+   "kind": "lemma"
   },
   "ax_grothendieck_of_definable": {
    "file": "Mathlib/FieldTheory/AxGrothendieck.lean",
@@ -68633,6 +69537,14 @@
     ]
    ]
   },
+  "expUnitary_argSelfAdjoint": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Unitary.Connected",
+   "line": 171,
+   "end": 183,
+   "start": 171,
+   "kind": "lemma"
+  },
   "exp_mem_spectrum_exp": {
    "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
    "module": "Mathlib.Analysis.Normed.Algebra.Spectrum",
@@ -68938,6 +69850,14 @@
    "end": 195,
    "start": 188,
    "kind": "def"
+  },
+  "gelfandStarTransform_naturality": {
+   "file": "Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.GelfandDuality",
+   "line": 442,
+   "end": 446,
+   "start": 419,
+   "kind": "theorem"
   },
   "genLoopEquivOfUnique": {
    "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
@@ -71596,12 +72516,52 @@
    "start": 54,
    "kind": "theorem"
   },
+  "isStarNormal_iff_forall_exp_mul_exp_mem_unitary": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Fuglede.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Fuglede",
+   "line": 106,
+   "end": 156,
+   "start": 105,
+   "kind": "lemma"
+  },
   "isStarProjection_iff_eq_starProjection_range": {
    "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.Adjoint",
    "line": 512,
    "end": 516,
    "start": 511,
+   "kind": "theorem"
+  },
+  "isStarProjection_iff_isIdempotentElem_and_isStarNormal": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Projection.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Projection",
+   "line": 50,
+   "end": 52,
+   "start": 48,
+   "kind": "theorem"
+  },
+  "isStarProjection_iff_mem_extremePoints_setOfPred_nonneg_inter_unitClosedBall": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Extreme.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Extreme",
+   "line": 27,
+   "end": 83,
+   "start": 25,
+   "kind": "theorem"
+  },
+  "isStarProjection_iff_quasispectrum_subset_and_isStarNormal": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Projection.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Projection",
+   "line": 54,
+   "end": 57,
+   "start": 54,
+   "kind": "theorem"
+  },
+  "isStarProjection_iff_spectrum_subset_and_isStarNormal": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Projection.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Projection",
+   "line": 71,
+   "end": 75,
+   "start": 71,
    "kind": "theorem"
   },
   "isStarProjection_starProjection": {
@@ -74046,12 +75006,52 @@
    "start": 65,
    "kind": "instance"
   },
+  "selfAdjoint.continuous_expUnitary": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Exponential.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Exponential",
+   "line": 50,
+   "end": 53,
+   "start": 49,
+   "kind": "lemma"
+  },
   "selfAdjoint.expUnitary": {
    "file": "Mathlib/Analysis/CStarAlgebra/Exponential.lean",
    "module": "Mathlib.Analysis.CStarAlgebra.Exponential",
    "line": 37,
    "end": 40,
    "start": 34,
+   "kind": "def"
+  },
+  "selfAdjoint.norm_sq_expUnitary_sub_one": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Unitary.Connected",
+   "line": 127,
+   "end": 142,
+   "start": 127,
+   "kind": "lemma"
+  },
+  "selfAdjoint.realPart_unitarySelfAddISMul": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Unitary/Span.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Unitary.Span",
+   "line": 66,
+   "end": 68,
+   "start": 66,
+   "kind": "lemma"
+  },
+  "selfAdjoint.star_coe_unitarySelfAddISMul": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Unitary/Span.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Unitary.Span",
+   "line": 62,
+   "end": 64,
+   "start": 62,
+   "kind": "lemma"
+  },
+  "selfAdjoint.unitarySelfAddISMul": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Unitary/Span.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Unitary.Span",
+   "line": 57,
+   "end": 60,
+   "start": 55,
    "kind": "def"
   },
   "self_mem_nhdsWithin": {
@@ -74503,6 +75503,14 @@
    "line": 149,
    "end": 152,
    "start": 147,
+   "kind": "theorem"
+  },
+  "spectrum.subset_circle_of_unitary": {
+   "file": "Mathlib/Analysis/CStarAlgebra/Spectrum.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.Spectrum",
+   "line": 88,
+   "end": 90,
+   "start": 88,
    "kind": "theorem"
   },
   "spectrum.subset_closedBall_norm": {

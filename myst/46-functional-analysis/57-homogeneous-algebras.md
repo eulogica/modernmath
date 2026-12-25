@@ -82,19 +82,13 @@ $\pi(B)H$, and every irreducible representation of $B$ extends uniquely; for the
 topologies one writes $B=L\cap L^*$ for a closed left ideal $L$ and compares the
 hull–kernel closures.
 
-:::{prf:definition} Hilbert modules
-:label: def-hilbert-module
+:::{prf:definition} Imprimitivity bimodules and Morita equivalence
+:label: def-imprimitivity-bimodule
 
-Let $B$ be a C*-algebra. An *inner product $B$-module* is a right $B$-module
-$E$ with a map $\langle\cdot,\cdot\rangle\colon E\times E\to B$ that is linear in
-the second variable and satisfies $\langle\xi,\eta b\rangle=\langle\xi,\eta\rangle b$,
-$\langle\xi,\eta\rangle^*=\langle\eta,\xi\rangle$, $\langle\xi,\xi\rangle\geq0$, and
-$\langle\xi,\xi\rangle=0$ only for $\xi=0$.
-It is a *Hilbert $B$-module* if it is complete in the norm
-$\|\xi\|=\|\langle\xi,\xi\rangle\|^{1/2}$, and it is *full* if the inner
-products span a dense subspace of $B$.
-The algebra $\mathcal K(E)$ of *compact operators* on $E$ is the closed span
-of the operators $\theta_{\xi,\eta}\colon\zeta\mapsto\xi\langle\eta,\zeta\rangle$. An *$A$–$B$-imprimitivity
+Let $A$ and $B$ be C*-algebras. A *left Hilbert $A$-module* is a left $A$-module with
+an inner product ${}_A\langle\cdot,\cdot\rangle$ in $A$ that satisfies the conditions of
+{prf:ref}`def-hilbert-module` with left and right exchanged; so it is linear in the first
+variable, and ${}_A\langle a\xi,\eta\rangle=a\,{}_A\langle\xi,\eta\rangle$. An *$A$–$B$-imprimitivity
 bimodule* is an $A$–$B$-bimodule that is a full left Hilbert $A$-module and a full
 right Hilbert $B$-module, with compatible actions and
 ${}_A\langle\xi,\eta\rangle\zeta=\xi\langle\eta,\zeta\rangle_B$; $A$ and $B$ are *Morita equivalent*
@@ -105,7 +99,7 @@ if there is such a bimodule.
 :label: thm-rieffel-homeomorphism
 
 1. Every full Hilbert $B$-module $E$ is a $\mathcal K(E)$–$B$-imprimitivity
-   bimodule, with
+   bimodule, where $\mathcal K(E)$ is the algebra of the compact operators of $E$ ({prf:ref}`prop-module-compact-operators`), with
    ${}_{\mathcal K(E)}\langle\xi,\eta\rangle=\theta_{\xi,\eta}$; in particular
    $\mathcal K(E)$ is Morita equivalent to $B$.
 2. If $X$ is an $A$–$B$-imprimitivity bimodule, induction along $X$ carries
@@ -177,9 +171,8 @@ spaces by Baire subspaces is from a note of Hofmann of 1980 (Proposition 1.8 and
 of {cite}`Hofmann1980`). The statements on hereditary subalgebras follow 4.1.9 and 4.1.10, with
 their proofs of {cite}`Pedersen2018`.
 
-Modules with an inner product in an operator algebra appear in Kaplansky's paper of 1953, for
-commutative algebras {cite:p}`Kaplansky1953Modules`. Paschke set out the general theory in 1973
-{cite:p}`Paschke1973`. Rieffel used such modules in 1974 to construct induced representations of
+The origin of Hilbert modules is told in the History of [](#sec-hilbert-cstar-modules).
+Rieffel used such modules in 1974 to construct induced representations of
 C*-algebras, a framework for the theory of Mackey for locally compact groups
 {cite:p}`Rieffel1974Induced`, and carried Morita equivalence over from rings to C*-algebras
 {cite:p}`Rieffel1974Morita`. The text follows the book of Raeburn and Williams
