@@ -2400,6 +2400,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AddSubgroup.index_eq_natAbs_det",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/FreeModule/Finite/CardQuotient.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "lem:subgroups-free-abelian-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AddSubgroup.tendsto_zmultiples_subtype_cofinite",
   "source": "mathlib",
   "file": "Mathlib/Topology/Instances/ZMultiples.lean",
@@ -2634,6 +2647,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AlgHom.card",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/PrimitiveElement.lean",
+  "kind": "theorem",
+  "line": 359,
+  "labels": [
+   "thm:trace-norm-embeddings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AlgHom.liftNormal",
   "source": "mathlib",
   "file": "Mathlib/FieldTheory/Normal/Basic.lean",
@@ -2748,6 +2774,19 @@
   "line": 499,
   "labels": [
    "prop:algebraic-subrings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.IsAlgebraic.exists_integral_multiples",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Algebraic/Integral.lean",
+  "kind": "theorem",
+  "line": 176,
+  "labels": [
+   "prop:ring-of-integers"
   ],
   "sha256": null,
   "group": 2,
@@ -2924,6 +2963,176 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Algebra.PowerBasis.norm_gen_eq_coeff_zero_minpoly",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Norm/Basic.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "thm:trace-norm-minimal-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.discr",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Discriminant.lean",
+  "kind": "def",
+  "line": 68,
+  "labels": [
+   "def:trace-form-discriminant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.discr_eq_det_embeddingsMatrixReindex_pow_two",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Discriminant.lean",
+  "kind": "theorem",
+  "line": 144,
+  "labels": [
+   "thm:discriminant-embeddings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.discr_eq_discr_of_algEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Discriminant.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "prop:discriminant-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.discr_isIntegral",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Discriminant.lean",
+  "kind": "theorem",
+  "line": 243,
+  "labels": [
+   "prop:discriminant-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.discr_mul_isIntegral_mem_adjoin",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Discriminant.lean",
+  "kind": "theorem",
+  "line": 251,
+  "labels": [
+   "prop:discriminant-integral-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.discr_not_zero_of_basis",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Discriminant.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "thm:discriminant-embeddings",
+   "thm:trace-form-separable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.discr_of_matrix_vecMul",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Discriminant.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "prop:discriminant-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.discr_powerBasis_eq_norm",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Discriminant.lean",
+  "kind": "theorem",
+  "line": 198,
+  "labels": [
+   "thm:discriminant-embeddings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.discr_powerBasis_eq_prod",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Discriminant.lean",
+  "kind": "theorem",
+  "line": 151,
+  "labels": [
+   "thm:discriminant-embeddings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.discr_reindex",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Discriminant.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "prop:discriminant-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.discr_zero_of_not_linearIndependent",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Discriminant.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "prop:discriminant-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.dvd_algebraMap_intNorm_self",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/IntegralClosure/IntegralRestrict.lean",
+  "kind": "theorem",
+  "line": 502,
+  "labels": [
+   "prop:trace-norm-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Algebra.finite_iff_isIntegral_and_finiteType",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/IntegralClosure/IsIntegralClosure/Basic.lean",
@@ -2931,6 +3140,45 @@
   "line": 108,
   "labels": [
    "cor:integral-closure-is-a-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.intNorm",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/IntegralClosure/IntegralRestrict.lean",
+  "kind": "def",
+  "line": 374,
+  "labels": [
+   "prop:trace-norm-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.isIntegral_norm",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Norm/Transitivity.lean",
+  "kind": "theorem",
+  "line": 208,
+  "labels": [
+   "prop:trace-norm-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.isIntegral_trace",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Trace/Basic.lean",
+  "kind": "theorem",
+  "line": 159,
+  "labels": [
+   "prop:trace-norm-integral"
   ],
   "sha256": null,
   "group": 2,
@@ -2957,6 +3205,255 @@
   "line": 641,
   "labels": [
    "thm:separable-generation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.norm",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Norm/Defs.lean",
+  "kind": "def",
+  "line": 60,
+  "labels": [
+   "def:field-trace-norm",
+   "prop:trace-norm-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.norm_algebraMap",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Norm/Defs.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "prop:trace-norm-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.norm_apply",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Norm/Defs.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "def:field-trace-norm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.norm_eq_norm_adjoin",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Norm/Transitivity.lean",
+  "kind": "theorem",
+  "line": 224,
+  "labels": [
+   "thm:trace-norm-minimal-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.norm_eq_of_algEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Norm/Basic.lean",
+  "kind": "lemma",
+  "line": 209,
+  "labels": [
+   "prop:trace-norm-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.norm_eq_prod_automorphisms",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Norm/Transitivity.lean",
+  "kind": "theorem",
+  "line": 267,
+  "labels": [
+   "thm:trace-norm-embeddings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.norm_eq_prod_embeddings",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Norm/Transitivity.lean",
+  "kind": "theorem",
+  "line": 258,
+  "labels": [
+   "thm:trace-norm-embeddings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.norm_eq_prod_roots",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Norm/Transitivity.lean",
+  "kind": "theorem",
+  "line": 248,
+  "labels": [
+   "thm:trace-norm-minimal-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.norm_eq_zero_iff",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Norm/Basic.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "prop:trace-norm-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.norm_norm",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Norm/Transitivity.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "thm:trace-norm-tower"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.trace",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Trace/Defs.lean",
+  "kind": "def",
+  "line": 69,
+  "labels": [
+   "def:field-trace-norm",
+   "prop:trace-norm-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.traceForm",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Trace/Defs.lean",
+  "kind": "def",
+  "line": 169,
+  "labels": [
+   "def:trace-form-discriminant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.traceMatrix",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Trace/Basic.lean",
+  "kind": "def",
+  "line": 338,
+  "labels": [
+   "def:trace-form-discriminant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.trace_algebraMap",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Trace/Defs.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "prop:trace-norm-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.trace_apply",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Trace/Defs.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "def:field-trace-norm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.trace_eq_of_algEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Trace/Basic.lean",
+  "kind": "lemma",
+  "line": 171,
+  "labels": [
+   "prop:trace-norm-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.trace_eq_zero_of_not_isSeparable",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Trace/Basic.lean",
+  "kind": "lemma",
+  "line": 275,
+  "labels": [
+   "thm:trace-norm-embeddings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.trace_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Trace/Basic.lean",
+  "kind": "theorem",
+  "line": 514,
+  "labels": [
+   "thm:trace-form-separable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.trace_trace",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Trace/Defs.lean",
+  "kind": "theorem",
+  "line": 136,
+  "labels": [
+   "thm:trace-norm-tower"
   ],
   "sha256": null,
   "group": 2,
@@ -43892,6 +44389,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "FractionalIdeal.absNorm",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/FractionalIdeal/Norm.lean",
+  "kind": "def",
+  "line": 62,
+  "labels": [
+   "thm:ideal-norm-multiplicative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FractionalIdeal.absNorm_span_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/FractionalIdeal/Norm.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "prop:ideal-norm-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FractionalIdeal.abs_det_basis_change",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/FractionalIdeal/Norm.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "prop:ideal-norm-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FractionalIdeal.coeIdeal_absNorm",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/FractionalIdeal/Norm.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "thm:ideal-norm-multiplicative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "FractionalIdeal.count_finsuppProd",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/DedekindDomain/Factorization.lean",
@@ -51555,6 +52104,59 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Ideal.absNorm",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/Norm/AbsNorm.lean",
+  "kind": "def",
+  "line": 261,
+  "labels": [
+   "def:ideal-norm",
+   "thm:ideal-norm-multiplicative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.absNorm_eq_natCard",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/Norm/AbsNorm.lean",
+  "kind": "theorem",
+  "line": 295,
+  "labels": [
+   "def:ideal-norm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.absNorm_eq_one_iff",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/Norm/AbsNorm.lean",
+  "kind": "theorem",
+  "line": 332,
+  "labels": [
+   "def:ideal-norm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.absNorm_mem",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/Norm/AbsNorm.lean",
+  "kind": "theorem",
+  "line": 361,
+  "labels": [
+   "prop:ideal-norm-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Ideal.closure",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Ring/Ideal.lean",
@@ -51725,6 +52327,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Ideal.exists_prime_and_absNorm_eq_pow",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/Norm/AbsNorm.lean",
+  "kind": "lemma",
+  "line": 536,
+  "labels": [
+   "prop:prime-ideal-norms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Ideal.exists_radical_pow_le_of_fg",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Finiteness/Ideal.lean",
@@ -51732,6 +52347,19 @@
   "line": 58,
   "labels": [
    "prop:power-of-the-radical"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.finiteQuotientOfFreeOfNeBot",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/FreeModule/IdealQuotient.lean",
+  "kind": "theorem",
+  "line": 45,
+  "labels": [
+   "thm:integral-bases"
   ],
   "sha256": null,
   "group": 2,
@@ -51868,6 +52496,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Ideal.isPrime_of_irreducible_absNorm",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/Norm/AbsNorm.lean",
+  "kind": "theorem",
+  "line": 350,
+  "labels": [
+   "prop:prime-ideal-norms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Ideal.isPrime_of_maximally_disjoint",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Ideal/Maximal.lean",
@@ -51985,6 +52626,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Ideal.pow_inertiaDeg",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/RamificationInertia/Inertia.lean",
+  "kind": "theorem",
+  "line": 215,
+  "labels": [
+   "prop:prime-ideal-norms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Ideal.prod_eq_iInf_of_pairwise_isCoprime",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Ideal/Operations.lean",
@@ -52096,6 +52750,19 @@
   "line": 1055,
   "labels": [
    "prop:prime-avoidance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.sum_ramification_inertia_eq_finrank",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/RamificationInertia/Basic.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "prop:prime-ideal-norms"
   ],
   "sha256": null,
   "group": 2,
@@ -53625,6 +54292,19 @@
   "line": 551,
   "labels": [
    "prop:specialisation-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Int.IsFundamentalDiscr",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/FundamentalDiscriminant.lean",
+  "kind": "def",
+  "line": 44,
+  "labels": [
+   "thm:quadratic-fields"
   ],
   "sha256": null,
   "group": 2,
@@ -59671,6 +60351,7 @@
   "kind": "theorem",
   "line": 220,
   "labels": [
+   "prop:ring-of-integers",
    "thm:dedekind-integral-closure"
   ],
   "sha256": null,
@@ -59684,6 +60365,7 @@
   "kind": "theorem",
   "line": 416,
   "labels": [
+   "prop:ring-of-integers",
    "thm:dedekind-integral-closure"
   ],
   "sha256": null,
@@ -59698,6 +60380,19 @@
   "line": 74,
   "labels": [
    "def:integral-element"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsIntegrallyClosed.isIntegral_iff",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/IntegralClosure/IntegrallyClosed.lean",
+  "kind": "theorem",
+  "line": 248,
+  "labels": [
+   "prop:ring-of-integers"
   ],
   "sha256": null,
   "group": 2,
@@ -66391,6 +67086,19 @@
   "line": 272,
   "labels": [
    "def:well-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsZLattice",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/ZLattice/Basic.lean",
+  "kind": "class",
+  "line": 434,
+  "labels": [
+   "def:canonical-embedding"
   ],
   "sha256": null,
   "group": 2,
@@ -85367,6 +86075,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.Basis.traceDual",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Trace/Basic.lean",
+  "kind": "def",
+  "line": 546,
+  "labels": [
+   "prop:trace-dual-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.Basis.traceDual_powerBasis_eq",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Trace/Basic.lean",
+  "kind": "lemma",
+  "line": 603,
+  "labels": [
+   "prop:trace-dual-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.Basis.trace_traceDual_mul",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Trace/Basic.lean",
+  "kind": "theorem",
+  "line": 559,
+  "labels": [
+   "prop:trace-dual-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Module.Dual.exists_continuous_extension_of_le_seminorm",
   "source": "mathlib",
   "file": "Mathlib/Analysis/LocallyConvex/HahnBanach.lean",
@@ -91083,6 +91830,1127 @@
   "line": 535,
   "labels": [
    "ex:bornologies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Basic.lean",
+  "kind": "class",
+  "line": 47,
+  "labels": [
+   "def:number-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.ComplexEmbedding.IsReal",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Embeddings.lean",
+  "kind": "abbrev",
+  "line": 211,
+  "labels": [
+   "def:embeddings-number-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.ComplexEmbedding.conjugate",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Embeddings.lean",
+  "kind": "abbrev",
+  "line": 192,
+  "labels": [
+   "def:embeddings-number-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.ComplexEmbedding.isReal_iff",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Embeddings.lean",
+  "kind": "theorem",
+  "line": 213,
+  "labels": [
+   "def:embeddings-number-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.Embeddings.card",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Embeddings.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "prop:embeddings-number-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.Embeddings.finite_of_norm_le",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Embeddings.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "thm:integers-bounded-conjugates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.Embeddings.pow_eq_one_of_norm_le_one",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Embeddings.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "thm:integers-bounded-conjugates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.Embeddings.range_eval_eq_rootSet_minpoly",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Embeddings.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "prop:embeddings-number-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.InfinitePlace",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Basic.lean",
+  "kind": "def",
+  "line": 56,
+  "labels": [
+   "def:infinite-places"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.InfinitePlace.IsComplex",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Basic.lean",
+  "kind": "def",
+  "line": 189,
+  "labels": [
+   "def:infinite-places"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.InfinitePlace.IsReal",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Basic.lean",
+  "kind": "def",
+  "line": 186,
+  "labels": [
+   "def:infinite-places"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.InfinitePlace.card_add_two_mul_card_eq_rank",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Basic.lean",
+  "kind": "theorem",
+  "line": 476,
+  "labels": [
+   "prop:embeddings-number-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.InfinitePlace.card_complex_embeddings",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Basic.lean",
+  "kind": "theorem",
+  "line": 459,
+  "labels": [
+   "def:embeddings-number-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.InfinitePlace.card_eq_nrRealPlaces_add_nrComplexPlaces",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Basic.lean",
+  "kind": "theorem",
+  "line": 448,
+  "labels": [
+   "def:infinite-places"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.InfinitePlace.card_real_embeddings",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Basic.lean",
+  "kind": "theorem",
+  "line": 445,
+  "labels": [
+   "def:embeddings-number-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.InfinitePlace.denseRange_algebraMap_pi",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Basic.lean",
+  "kind": "theorem",
+  "line": 622,
+  "labels": [
+   "cor:canonical-embedding-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.InfinitePlace.eq_one_of_rpow_eq",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Basic.lean",
+  "kind": "theorem",
+  "line": 595,
+  "labels": [
+   "prop:equal-infinite-places"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.InfinitePlace.mk_eq_iff",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Basic.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "prop:equal-infinite-places"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.InfinitePlace.mult",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Basic.lean",
+  "kind": "def",
+  "line": 275,
+  "labels": [
+   "def:infinite-places"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.InfinitePlace.nrRealPlaces_pos_of_odd_finrank",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Basic.lean",
+  "kind": "theorem",
+  "line": 506,
+  "labels": [
+   "prop:embeddings-number-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.InfinitePlace.prod_eq_abs_norm",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Basic.lean",
+  "kind": "theorem",
+  "line": 371,
+  "labels": [
+   "prop:infinite-places-norm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.InfinitePlace.sum_mult_eq",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Basic.lean",
+  "kind": "theorem",
+  "line": 336,
+  "labels": [
+   "def:infinite-places"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.IsTotallyComplex",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/TotallyRealComplex.lean",
+  "kind": "class",
+  "line": 219,
+  "labels": [
+   "def:embeddings-number-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.IsTotallyReal",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/TotallyRealComplex.lean",
+  "kind": "class",
+  "line": 49,
+  "labels": [
+   "def:embeddings-number-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.RingOfIntegers",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Basic.lean",
+  "kind": "def",
+  "line": 106,
+  "labels": [
+   "def:number-field",
+   "prop:ring-of-integers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.RingOfIntegers.basis",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Basic.lean",
+  "kind": "def",
+  "line": 338,
+  "labels": [
+   "thm:integral-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.RingOfIntegers.instFintypeClassGroup",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/ClassNumber.lean",
+  "kind": "instance",
+  "line": 73,
+  "labels": [
+   "thm:class-number-finite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.RingOfIntegers.isPrincipalIdealRing_of_isPrincipal_of_norm_le_of_isPrime",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/ClassNumber.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "thm:class-number-finite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.RingOfIntegers.rank",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Basic.lean",
+  "kind": "theorem",
+  "line": 443,
+  "labels": [
+   "thm:integral-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.Units.abs_det_eq_abs_det",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Units/Regulator.lean",
+  "kind": "theorem",
+  "line": 189,
+  "labels": [
+   "def:regulator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.Units.basisUnitLattice",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean",
+  "kind": "def",
+  "line": 472,
+  "labels": [
+   "thm:dirichlet-unit-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.Units.dirichletUnitTheorem.exists_unit",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean",
+  "kind": "theorem",
+  "line": 294,
+  "labels": [
+   "lem:unit-large-at-one-place"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.Units.dirichletUnitTheorem.logEmbedding_eq_zero_iff",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "prop:logarithmic-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.Units.dirichletUnitTheorem.unitLattice_inter_ball_finite",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean",
+  "kind": "theorem",
+  "line": 180,
+  "labels": [
+   "prop:logarithmic-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.Units.dirichletUnitTheorem.unitLattice_span_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean",
+  "kind": "theorem",
+  "line": 319,
+  "labels": [
+   "thm:dirichlet-unit-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.Units.exist_unique_eq_mul_prod",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean",
+  "kind": "theorem",
+  "line": 507,
+  "labels": [
+   "thm:dirichlet-unit-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.Units.finiteIndex_iff_sup_torsion_finiteIndex",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Units/Regulator.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "prop:regulator-index"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.Units.fundSystem",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean",
+  "kind": "def",
+  "line": 477,
+  "labels": [
+   "thm:dirichlet-unit-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.Units.isMaxRank_iff_closure_finiteIndex",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Units/Regulator.lean",
+  "kind": "theorem",
+  "line": 110,
+  "labels": [
+   "prop:regulator-index"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.Units.logEmbedding",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean",
+  "kind": "def",
+  "line": 85,
+  "labels": [
+   "def:logarithmic-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.Units.mem_torsion",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Units/Basic.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "thm:integers-bounded-conjugates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.Units.rank",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean",
+  "kind": "def",
+  "line": 360,
+  "labels": [
+   "thm:dirichlet-unit-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.Units.regOfFamily",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Units/Regulator.lean",
+  "kind": "def",
+  "line": 144,
+  "labels": [
+   "def:regulator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.Units.regOfFamily_div_regulator",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Units/Regulator.lean",
+  "kind": "theorem",
+  "line": 363,
+  "labels": [
+   "prop:regulator-index"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.Units.regOfFamily_eq_det",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Units/Regulator.lean",
+  "kind": "theorem",
+  "line": 226,
+  "labels": [
+   "def:regulator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.Units.regOfFamily_ne_zero_iff",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Units/Regulator.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "prop:regulator-index"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.Units.regulator",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Units/Regulator.lean",
+  "kind": "def",
+  "line": 268,
+  "labels": [
+   "def:regulator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.Units.regulator_eq_det",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Units/Regulator.lean",
+  "kind": "theorem",
+  "line": 305,
+  "labels": [
+   "def:regulator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.Units.regulator_eq_regOfFamily_fundSystem",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Units/Regulator.lean",
+  "kind": "theorem",
+  "line": 282,
+  "labels": [
+   "def:regulator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.Units.regulator_pos",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Units/Regulator.lean",
+  "kind": "theorem",
+  "line": 288,
+  "labels": [
+   "prop:regulator-index"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.Units.sum_mult_mul_log",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Units/Basic.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "def:logarithmic-embedding",
+   "prop:logarithmic-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.Units.torsion",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Units/Basic.lean",
+  "kind": "def",
+  "line": 147,
+  "labels": [
+   "thm:integers-bounded-conjugates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.Units.torsionOrder_eq_two_of_odd_finrank",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Units/Basic.lean",
+  "kind": "theorem",
+  "line": 255,
+  "labels": [
+   "thm:integers-bounded-conjugates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.Units.unitLattice",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean",
+  "kind": "def",
+  "line": 175,
+  "labels": [
+   "def:logarithmic-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.Units.unitLattice_rank",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean",
+  "kind": "theorem",
+  "line": 386,
+  "labels": [
+   "thm:dirichlet-unit-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.abs_discr_ge",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Discriminant/Basic.lean",
+  "kind": "theorem",
+  "line": 245,
+  "labels": [
+   "thm:discriminant-lower-bound"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.abs_discr_ge'",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Discriminant/Basic.lean",
+  "kind": "theorem",
+  "line": 211,
+  "labels": [
+   "thm:discriminant-lower-bound"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.abs_discr_gt_two",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Discriminant/Basic.lean",
+  "kind": "theorem",
+  "line": 276,
+  "labels": [
+   "thm:discriminant-lower-bound"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.basisOfFractionalIdeal",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/FractionalIdeal.lean",
+  "kind": "def",
+  "line": 80,
+  "labels": [
+   "thm:integral-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.classNumber",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/ClassNumber.lean",
+  "kind": "def",
+  "line": 79,
+  "labels": [
+   "thm:class-number-finite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.classNumber_eq_one_iff",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/ClassNumber.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "thm:class-number-finite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.discr",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Discriminant/Defs.lean",
+  "kind": "abbrev",
+  "line": 40,
+  "labels": [
+   "def:discriminant-number-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.discr_eq_discr",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Discriminant/Defs.lean",
+  "kind": "theorem",
+  "line": 49,
+  "labels": [
+   "def:discriminant-number-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.discr_eq_discr_of_ringEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Discriminant/Defs.lean",
+  "kind": "theorem",
+  "line": 67,
+  "labels": [
+   "prop:discriminant-index"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.discr_ne_zero",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Discriminant/Defs.lean",
+  "kind": "theorem",
+  "line": 45,
+  "labels": [
+   "prop:discriminant-index"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.exists_ideal_in_class_of_norm_le",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/ClassNumber.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "thm:minkowski-bound"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.exists_ne_zero_mem_ideal_of_norm_le_mul_sqrt_discr",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Discriminant/Basic.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "thm:minkowski-bound"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.finite_of_discr_bdd",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Discriminant/Basic.lean",
+  "kind": "theorem",
+  "line": 497,
+  "labels": [
+   "thm:finitely-many-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.fractionalIdeal_rank",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/FractionalIdeal.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "thm:integral-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.integralBasis",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Basic.lean",
+  "kind": "def",
+  "line": 425,
+  "labels": [
+   "thm:integral-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.isUnit_iff_norm",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Units/Basic.lean",
+  "kind": "theorem",
+  "line": 60,
+  "labels": [
+   "prop:units-norm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.is_primitive_element_of_infinitePlace_lt",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Basic.lean",
+  "kind": "theorem",
+  "line": 398,
+  "labels": [
+   "lem:one-large-place"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.mem_span_basisOfFractionalIdeal",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/FractionalIdeal.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "thm:integral-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.minkowskiNormBound",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/ClassNumber.lean",
+  "kind": "def",
+  "line": 64,
+  "labels": [
+   "thm:minkowski-bound"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.mixedEmbedding",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/CanonicalEmbedding/Basic.lean",
+  "kind": "def",
+  "line": 194,
+  "labels": [
+   "def:canonical-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.mixedEmbedding.convexBodySum",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/CanonicalEmbedding/ConvexBody.lean",
+  "kind": "abbrev",
+  "line": 318,
+  "labels": [
+   "lem:volume-trace-body"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.mixedEmbedding.convexBodySumFactor",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/CanonicalEmbedding/ConvexBody.lean",
+  "kind": "abbrev",
+  "line": 367,
+  "labels": [
+   "lem:volume-trace-body"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.mixedEmbedding.convexBodySum_compact",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/CanonicalEmbedding/ConvexBody.lean",
+  "kind": "theorem",
+  "line": 358,
+  "labels": [
+   "lem:volume-trace-body"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.mixedEmbedding.convexBodySum_convex",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/CanonicalEmbedding/ConvexBody.lean",
+  "kind": "theorem",
+  "line": 345,
+  "labels": [
+   "lem:volume-trace-body"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.mixedEmbedding.convexBodySum_neg_mem",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/CanonicalEmbedding/ConvexBody.lean",
+  "kind": "theorem",
+  "line": 340,
+  "labels": [
+   "lem:volume-trace-body"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.mixedEmbedding.convexBodySum_volume",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/CanonicalEmbedding/ConvexBody.lean",
+  "kind": "theorem",
+  "line": 377,
+  "labels": [
+   "lem:volume-trace-body"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.mixedEmbedding.covolume_idealLattice",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Discriminant/Basic.lean",
+  "kind": "theorem",
+  "line": 137,
+  "labels": [
+   "prop:ideal-norm-rules",
+   "thm:canonical-embedding-covolume"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.mixedEmbedding.covolume_integerLattice",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Discriminant/Basic.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "thm:canonical-embedding-covolume"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.mixedEmbedding.mixedSpace",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/CanonicalEmbedding/Basic.lean",
+  "kind": "abbrev",
+  "line": 190,
+  "labels": [
+   "def:canonical-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.mixedEmbedding_injective",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/CanonicalEmbedding/Basic.lean",
+  "kind": "theorem",
+  "line": 223,
+  "labels": [
+   "def:canonical-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.sign_discr",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/Discriminant/Basic.lean",
+  "kind": "theorem",
+  "line": 59,
+  "labels": [
+   "thm:canonical-embedding-covolume"
   ],
   "sha256": null,
   "group": 2,
@@ -100056,6 +101924,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Pell.IsFundamental",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Pell.lean",
+  "kind": "def",
+  "line": 431,
+  "labels": [
+   "cor:pell-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Pell.IsFundamental.eq_zpow_or_neg_zpow",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Pell.lean",
+  "kind": "theorem",
+  "line": 611,
+  "labels": [
+   "cor:pell-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Pell.IsFundamental.exists_of_not_isSquare",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Pell.lean",
+  "kind": "theorem",
+  "line": 458,
+  "labels": [
+   "cor:pell-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Pell.IsFundamental.y_le_y",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Pell.lean",
+  "kind": "theorem",
+  "line": 532,
+  "labels": [
+   "cor:pell-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Pell.IsFundamental.zpow_eq_one_iff",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Pell.lean",
+  "kind": "theorem",
+  "line": 511,
+  "labels": [
+   "cor:pell-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Pell.dvd_of_ysq_dvd",
   "source": "mathlib",
   "file": "Mathlib/NumberTheory/PellMatiyasevic.lean",
@@ -100102,6 +102035,19 @@
   "line": 813,
   "labels": [
    "thm:power-pell-criterion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Pell.exists_of_not_isSquare",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Pell.lean",
+  "kind": "theorem",
+  "line": 324,
+  "labels": [
+   "cor:pell-equation"
   ],
   "sha256": null,
   "group": 2,
@@ -102854,6 +104800,19 @@
   "line": 119,
   "labels": [
    "def:state"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PowerBasis.liftEquiv'",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/PowerBasis.lean",
+  "kind": "def",
+  "line": 327,
+  "labels": [
+   "thm:discriminant-embeddings"
   ],
   "sha256": null,
   "group": 2,
@@ -105675,7 +107634,8 @@
   "kind": "theorem",
   "line": 254,
   "labels": [
-   "ex:integral-extensions"
+   "ex:integral-extensions",
+   "thm:quadratic-fields"
   ],
   "sha256": null,
   "group": 2,
@@ -105689,6 +107649,32 @@
   "line": 269,
   "labels": [
    "ex:integral-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuadraticAlgebra.Rat.exists_squarefree_algEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/QuadraticAlgebra/Rat.lean",
+  "kind": "theorem",
+  "line": 38,
+  "labels": [
+   "thm:quadratic-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuadraticAlgebra.Rat.nonempty_algEquiv_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/QuadraticAlgebra/Rat.lean",
+  "kind": "theorem",
+  "line": 51,
+  "labels": [
+   "thm:quadratic-fields"
   ],
   "sha256": null,
   "group": 2,
@@ -110469,6 +112455,19 @@
   "line": 78,
   "labels": [
    "cor:integral-chains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ring.HasFiniteQuotients.finite_absNorm_le",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/Norm/AbsNorm.lean",
+  "kind": "theorem",
+  "line": 304,
+  "labels": [
+   "prop:prime-ideal-norms"
   ],
   "sha256": null,
   "group": 2,
@@ -120972,6 +122971,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Submodule.finiteQuotient_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/FreeModule/Finite/Quotient.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "lem:subgroups-free-abelian-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Submodule.finrank_add_finrank_orthogonal",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/Projection/FiniteDimensional.lean",
@@ -121230,6 +123242,32 @@
   "line": 271,
   "labels": [
    "thm:unbounded-adjoint-closed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.natAbs_det_basis_change",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/FreeModule/Finite/CardQuotient.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "lem:subgroups-free-abelian-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.nonempty_basis_of_pid",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/FreeModule/PID.lean",
+  "kind": "theorem",
+  "line": 277,
+  "labels": [
+   "lem:subgroups-free-abelian-group"
   ],
   "sha256": null,
   "group": 2,
@@ -121573,6 +123611,19 @@
   "line": 157,
   "labels": [
    "prop:reflection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.smithNormalForm",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/FreeModule/PID.lean",
+  "kind": "def",
+  "line": 507,
+  "labels": [
+   "lem:subgroups-free-abelian-group"
   ],
   "sha256": null,
   "group": 2,
@@ -139221,6 +141272,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ZLattice.covolume",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/ZLattice/Covolume.lean",
+  "kind": "def",
+  "line": 72,
+  "labels": [
+   "def:canonical-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ZMod",
   "source": "mathlib",
   "file": "Mathlib/Data/ZMod/Defs.lean",
@@ -141248,6 +143312,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "cardQuot_mul",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/Norm/AbsNorm.lean",
+  "kind": "theorem",
+  "line": 194,
+  "labels": [
+   "thm:ideal-norm-multiplicative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "card_classGroup_eq_one_iff",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/ClassGroup/Basic.lean",
@@ -141948,6 +144025,19 @@
   "line": 109,
   "labels": [
    "thm:chevalley-warning"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "charpoly_leftMulMatrix",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Charpoly/Minpoly.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "thm:trace-norm-minimal-polynomial"
   ],
   "sha256": null,
   "group": 2,
@@ -156250,7 +158340,8 @@
   "kind": "theorem",
   "line": 56,
   "labels": [
-   "prop:integral-minimal-polynomial"
+   "prop:integral-minimal-polynomial",
+   "prop:ring-of-integers"
   ],
   "sha256": null,
   "group": 2,
@@ -162055,6 +164146,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "traceForm_dualSubmodule_adjoin",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/DedekindDomain/Different.lean",
+  "kind": "lemma",
+  "line": 602,
+  "labels": [
+   "prop:discriminant-integral-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "traceForm_nondegenerate_tfae",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Trace/Basic.lean",
+  "kind": "theorem",
+  "line": 503,
+  "labels": [
+   "thm:trace-form-separable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "trace_eq_finrank_mul_minpoly_nextCoeff",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Trace/Basic.lean",
+  "kind": "theorem",
+  "line": 137,
+  "labels": [
+   "thm:trace-norm-minimal-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "trace_eq_sum_automorphisms",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Trace/Basic.lean",
+  "kind": "theorem",
+  "line": 260,
+  "labels": [
+   "thm:trace-norm-embeddings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "trace_eq_sum_embeddings",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Trace/Basic.lean",
+  "kind": "theorem",
+  "line": 249,
+  "labels": [
+   "thm:trace-norm-embeddings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "trace_eq_sum_roots",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Trace/Basic.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "thm:trace-norm-minimal-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "tsum_geometric_le_of_norm_lt_one",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
@@ -166716,6 +168885,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Module.Basis.exists_discr_eq_sq_sub_four_mul_of_isIntegral",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/Discriminant/Stickelberger.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "thm:discriminant-modulo-four"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Module.Basis.finrank_eigenspace_eq_card",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/Eigenspace/DiagonalBasis.lean",
@@ -166996,6 +169178,189 @@
   "line": 49,
   "labels": [
    "cor:maximal-ideals-polynomial-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "NumberField.Units.exists_closure_sup_torsion_eq_top_of_rank_eq_one",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/Units/Dirichlet.lean",
+  "kind": "theorem",
+  "line": 252,
+  "labels": [
+   "thm:units-quadratic-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "NumberField.Units.rank_eq_one_of_finrank_eq_two_of_isReal",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/Units/Dirichlet.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "cor:unit-rank",
+   "thm:units-quadratic-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "NumberField.Units.rank_eq_zero_iff_card_infinitePlace_eq_one",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/Units/Dirichlet.lean",
+  "kind": "theorem",
+  "line": 166,
+  "labels": [
+   "cor:unit-rank"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "NumberField.Units.rank_eq_zero_of_finrank_eq_one",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/Units/Dirichlet.lean",
+  "kind": "theorem",
+  "line": 173,
+  "labels": [
+   "cor:unit-rank"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "NumberField.Units.rank_eq_zero_of_isTotallyComplex_of_finrank_eq_two",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/Units/Dirichlet.lean",
+  "kind": "theorem",
+  "line": 180,
+  "labels": [
+   "cor:unit-rank"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "NumberField.adjoin_gen_eq_top_of_mod_four_ne_one",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/Quadratic/RingOfIntegers.lean",
+  "kind": "theorem",
+  "line": 483,
+  "labels": [
+   "thm:quadratic-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "NumberField.adjoin_halfGen_eq_top_of_mod_four_eq_one",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/Quadratic/RingOfIntegers.lean",
+  "kind": "theorem",
+  "line": 339,
+  "labels": [
+   "thm:quadratic-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "NumberField.discr_eq_four_mul_of_mod_four_ne_one",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/Quadratic/RingOfIntegers.lean",
+  "kind": "theorem",
+  "line": 497,
+  "labels": [
+   "thm:quadratic-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "NumberField.discr_eq_of_squarefree_of_mod_four_eq_one",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/Quadratic/RingOfIntegers.lean",
+  "kind": "theorem",
+  "line": 399,
+  "labels": [
+   "thm:quadratic-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "NumberField.existsUnique_squarefree_algEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/Quadratic/Radicand.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "thm:quadratic-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "NumberField.fieldUnitSignature_surjective",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/Units/Signature/Surjective.lean",
+  "kind": "theorem",
+  "line": 57,
+  "labels": [
+   "cor:canonical-embedding-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "NumberField.isTotallyComplex_iff_neg_of_minpoly_eq_X_sq_sub_C",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/Quadratic/InfinitePlace.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "thm:quadratic-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "NumberField.isTotallyComplex_of_minpoly_eq_X_sq_sub_C_of_neg",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/Quadratic/InfinitePlace.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "ex:infinite-places"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "NumberField.isTotallyReal_of_minpoly_eq_X_sq_sub_C_of_nonneg",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/Quadratic/InfinitePlace.lean",
+  "kind": "theorem",
+  "line": 66,
+  "labels": [
+   "ex:infinite-places"
   ],
   "sha256": null,
   "group": 2,
@@ -169971,6 +172336,19 @@
   "line": 76,
   "labels": [
    "prop:subtractive-kernels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Submodule.discr_eq_cardQuot_sq_mul_discr",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/Discriminant/OfIntegralBasis.lean",
+  "kind": "theorem",
+  "line": 178,
+  "labels": [
+   "prop:discriminant-index"
   ],
   "sha256": null,
   "group": 2,
@@ -173838,6 +176216,136 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.NumberField.Cubic23.adjoin_eq_top",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/WorkedExamples/Cubic23/Invariants.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "ex:rings-of-integers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.NumberField.Cubic23.cubicUnitEliminationCertificate_sound",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/WorkedExamples/Cubic23/Units.lean",
+  "kind": "theorem",
+  "line": 422,
+  "labels": [
+   "ex:fundamental-units"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.NumberField.Cubic23.discr_eq_neg_twenty_three",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/WorkedExamples/Cubic23/Invariants.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "ex:rings-of-integers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.NumberField.Cubic23.nrComplexPlaces_eq_one",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/WorkedExamples/Cubic23/Invariants.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "ex:infinite-places"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.NumberField.Cubic23.nrRealPlaces_eq_one",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/WorkedExamples/Cubic23/Invariants.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "ex:infinite-places"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.NumberField.IntegralPrimitiveElement.discr_minpoly_eq_index_sq_mul_discr",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/Index/Discriminant.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "prop:discriminant-index"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.NumberField.IntegralPrimitiveElement.index_eq_one_of_squarefree_discr",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/Index/Discriminant.lean",
+  "kind": "theorem",
+  "line": 112,
+  "labels": [
+   "prop:discriminant-index"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.NumberField.Sqrt2.closure_sup_torsion_eq_top",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/WorkedExamples/Sqrt2/Units.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "ex:fundamental-units"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.NumberField.Sqrt5.closure_sup_torsion_eq_top",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/WorkedExamples/Sqrt5/Units.lean",
+  "kind": "theorem",
+  "line": 57,
+  "labels": [
+   "ex:fundamental-units"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.NumberField.SqrtNegFive.classNumber_eq_two",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/WorkedExamples/SqrtNegFive/ClassNumber.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "ex:class-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.NumberField.SqrtNegFive.isDedekindDomain",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/NumberField/WorkedExamples/SqrtNegFive/ClassNumber.lean",
@@ -173897,6 +176405,176 @@
   "line": 197,
   "labels": [
    "ex:dedekind-domains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.NumberField.Units.card_units_of_isTotallyComplex_of_discr",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/Quadratic/Units.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [
+   "thm:units-quadratic-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.NumberField.Units.torsionOrder_eq_two_of_isReal",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/Units/Basic.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "thm:integers-bounded-conjugates",
+   "thm:units-quadratic-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.NumberField.Units.torsion_eq_one_or_neg_one_of_torsionOrder_eq_two",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/Units/Basic.lean",
+  "kind": "theorem",
+  "line": 166,
+  "labels": [
+   "thm:integers-bounded-conjugates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.NumberField.Units.torsion_eq_top_of_isTotallyComplex",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/Quadratic/Units.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "thm:units-quadratic-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.NumberField.closure_classGroupMk_image_absNorm_le_eq_top",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/ClassNumber/Minkowski.lean",
+  "kind": "theorem",
+  "line": 156,
+  "labels": [
+   "thm:class-number-finite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.NumberField.dedekindCubic_discr_eq_neg_five_hundred_three",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/WorkedExamples/DedekindCubic/Invariants.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "ex:rings-of-integers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.NumberField.dedekindCubic_not_isMonogenic",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/WorkedExamples/DedekindCubic/PrimesOverTwo.lean",
+  "kind": "theorem",
+  "line": 547,
+  "labels": [
+   "ex:rings-of-integers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.NumberField.dedekindCubic_nrComplexPlaces_eq_one",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/WorkedExamples/DedekindCubic/Invariants.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "ex:infinite-places"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.NumberField.dedekindCubic_nrRealPlaces_eq_one",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/WorkedExamples/DedekindCubic/Invariants.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "ex:infinite-places"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.NumberField.dedekindIntegralBasis",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/Index/DedekindCubic/RingOfIntegers.lean",
+  "kind": "def",
+  "line": 145,
+  "labels": [
+   "ex:rings-of-integers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.NumberField.discr_emod_four_eq_zero_or_one",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/Discriminant/Stickelberger.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "thm:discriminant-modulo-four"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.NumberField.isPrincipalIdealRing_of_finrank_eq_two_of_natAbs_discr_le_nine",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/ClassNumber/SmallDiscriminant.lean",
+  "kind": "theorem",
+  "line": 49,
+  "labels": [
+   "ex:class-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.NumberField.isPrincipalIdealRing_of_finrank_eq_two_of_nrComplexPlaces_eq_zero_of_natAbs_discr_le_fifteen",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/ClassNumber/SmallDiscriminant.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "ex:class-numbers"
   ],
   "sha256": null,
   "group": 2,
