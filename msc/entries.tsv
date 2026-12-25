@@ -528,6 +528,11 @@ stem	primary	secondary	note
 51-geometry/10-hyperbolic-polygons	51M10	52A55 51M25	convexity in hyperbolic geometry (52A55); area of polygons (51M25)
 51-geometry/11-dirichlet-domains	51M10	20H10 30F35	Fuchsian groups (20H10, 30F35)
 51-geometry/12-side-pairings	51M10	20H10 52C20 30F35	presentations of Fuchsian groups and triangle groups (20H10, 30F35); tilings of the hyperbolic plane (52C20)
+51-geometry/13-euclidean-affine-spaces	51M05	51N20 51N10 51F25	Cartesian coordinates (51N20); affine combinations and barycentric coordinates (51N10); isometries (51F25)
+51-geometry/14-euclidean-triangles	51M04	51M05 15A63	angles in inner product spaces of any dimension (51M05, 15A63)
+51-geometry/15-euclidean-spheres	51M04	51M05 51N20	spheres in any dimension (51M05); circles in coordinates (51N20)
+51-geometry/16-triangle-centres	51M04	51M20 51M05	simplices, their circumscribed sphere, centroid and Monge point (51M20, 51M05)
+51-geometry/17-inversion-ptolemy	51M04	51B10 51M16 26B05	inversions (51B10); Ptolemy's inequality (51M16); the derivative of an inversion (26B05)
 53-differential-geometry/01-riemannian-metrics	53B20	53B05	Riemannian metrics and curvature on open sets of Euclidean space (53B20); the Levi-Civita connection (53B05)
 54-general-topology/08-topological-spaces	54A05		open and closed sets, neighbourhoods, interior, closure, frontier and dense sets
 54-general-topology/09-filter-convergence	54A20		limits and cluster points of filters, maps, sequences and nets
