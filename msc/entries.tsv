@@ -242,6 +242,8 @@ stem	primary	secondary	note
 28-measure-and-integration/01-measures-and-extension	28A12	28A05	sigma-algebras and measurable sets (28A05)
 30-complex-variable/01-riemann-surfaces	30F20	03E15 32Q99	conformal equivalence under Borel reducibility, as Hjorth and Kechris
 35-partial-differential-equations/01-dirichlet-problem	35J25	35J20 35D30 35A15	Dirichlet's principle (35J20, 35A15); weak solutions (35D30)
+35-partial-differential-equations/02-interior-regularity	35J15	35B65 35B45 35D30	interior regularity of weak solutions (35B65, 35D30); estimates of the derivatives (35B45)
+35-partial-differential-equations/03-boundary-regularity	35J25	35B65 35B45	regularity up to the boundary for the Dirichlet problem (35B65), with estimates (35B45)
 37-dynamical-systems/01-measure-preserving-classification	37A35	37A20 03E15	conjugacy and orbit equivalence under Borel reducibility
 37-dynamical-systems/02-flows	37B05	54H15	
 37-dynamical-systems/03-minimal-flows	37B05		
@@ -320,6 +322,13 @@ stem	primary	secondary	note
 46-functional-analysis/111-sobolev-spaces-higher-order	46E35		weak derivatives and Sobolev spaces of higher order
 46-functional-analysis/112-sobolev-embeddings-higher-order	46E35	46B50 26D10 46J10	embeddings of Sobolev spaces of higher order; compact embeddings (46B50); inequalities between derivatives (26D10); algebras of Sobolev functions (46J10)
 46-functional-analysis/113-polynomial-approximation-sobolev	46E35	41A10 65D05	approximation of Sobolev functions by polynomials (41A10); the error of linear interpolation (65D05)
+46-functional-analysis/117-difference-quotients-sobolev	46E35	35B65	difference quotients of Sobolev functions, a tool for the regularity of weak solutions (35B65)
+46-functional-analysis/114-fractional-sobolev-spaces	46E35	46B50	fractional Sobolev spaces; compact embeddings (46B50)
+46-functional-analysis/116-bessel-potential-spaces	46E35	42B35 46F12	Bessel potential spaces; function spaces defined by the Fourier transform (42B35), Fourier multipliers on tempered distributions (46F12)
+46-functional-analysis/118-bochner-integral	46E40	46G10 28B05	Lebesgue spaces of functions with values in a Banach space; the Bochner integral (46G10, 28B05)
+46-functional-analysis/119-weak-time-derivatives	46E40	46E35 35K90	Sobolev spaces of functions on an interval with values in a Banach space (46E35); Gelfand triples, for abstract parabolic equations (35K90)
+46-functional-analysis/120-aubin-lions-lemma	46E40	46B50 46E35 35K90	compact sets of functions with values in a Banach space (46B50); sequences of Sobolev functions that depend on the time (46E35, 35K90)
+46-functional-analysis/115-fourier-tempered-distributions	46F12	42B10 46F05	the Fourier transform of tempered distributions; the Fourier transform of integrable and of square integrable functions (42B10); the Schwartz space and its dual (46F05)
 46-functional-analysis/64-bilipschitz-derivatives	46G05	03E15 46T20	
 46-functional-analysis/21-banach-algebras	46H05	46J05 47A10	
 46-functional-analysis/90-spectra-in-algebras	46H05	16U60 15A18	
