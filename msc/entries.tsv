@@ -195,6 +195,7 @@ stem	primary	secondary	note
 18-category-theory/18-sheafification	18F20	54B40 18A40	
 18-category-theory/19-sites	18F10	18F20	
 18-category-theory/20-grothendieck-toposes	18F10	18B25	
+18-category-theory/21-chain-complexes	18G35	18G10 18G15 55U15	resolutions, Tor and Ext (18G10, 18G15); chain complexes in algebraic topology (55U15)
 20-group-theory/01-automorphism-groups	20B27	03C15 22F50	
 20-group-theory/02-groups-acting-on-trees	20E08	20E05 20E06	amalgams, HNN extensions, graphs of groups and their Bass-Serre trees
 20-group-theory/03-profinite-groups	20E18	22C05 12F10	
@@ -212,6 +213,7 @@ stem	primary	secondary	note
 20-group-theory/15-generators-and-relations	20F05	20E07 20F24	Schreier's lemma, finite presentability, groups with finitely many commutators
 20-group-theory/16-cayley-graphs	20F65	05C25 20F05	word length and word metrics, Cayley graphs, the Gromov product
 20-group-theory/17-growth-of-groups	20F69	20F65 20F05	growth functions, Fekete's lemma, exponential and polynomial growth
+20-group-theory/18-homology-of-groups	20J06	20J05 18G15	bar resolution, low degrees, induced modules, finite groups
 22-topological-groups/01-topological-groups	22A05	54H11	
 22-topological-groups/02-subgroups-quotients-products	22A05	54H11	
 22-topological-groups/03-separation	22A05	54H11 54D10	
@@ -247,6 +249,9 @@ stem	primary	secondary	note
 26-real-functions/02-extended-real-numbers	26A03	40A05 54F05 54E35	limits superior of sequences (40A05); order topologies (54F05); extended pseudometrics (54E35)
 28-measure-and-integration/01-measures-and-extension	28A12	28A05	sigma-algebras and measurable sets (28A05)
 30-complex-variable/01-riemann-surfaces	30F20	03E15 32Q99	conformal equivalence under Borel reducibility, as Hjorth and Kechris
+35-partial-differential-equations/04-classical-maximum-principles	35B50	35J15 35B51 35B45	maximum principles for elliptic equations of second order (35J15); comparison principles (35B51); bounds for solutions (35B45)
+35-partial-differential-equations/05-maximum-principle-weak-solutions	35B50	35J25 35D30 35B45 35B51	the maximum principle for weak solutions (35D30); the Dirichlet problem (35J25); bounds for solutions (35B45); comparison principles (35B51)
+35-partial-differential-equations/06-aleksandrov-bakelman-pucci	35B50	35J15 35B45 28A75	the maximum principle for strong solutions of elliptic equations in non-divergence form (35J15), with estimates (35B45); the measure of the image of a contact set (28A75)
 35-partial-differential-equations/01-dirichlet-problem	35J25	35J20 35D30 35A15	Dirichlet's principle (35J20, 35A15); weak solutions (35D30)
 35-partial-differential-equations/02-interior-regularity	35J15	35B65 35B45 35D30	interior regularity of weak solutions (35B65, 35D30); estimates of the derivatives (35B45)
 35-partial-differential-equations/03-boundary-regularity	35J25	35B65 35B45	regularity up to the boundary for the Dirichlet problem (35B65), with estimates (35B45)
@@ -281,6 +286,7 @@ stem	primary	secondary	note
 37-dynamical-systems/35-meagre-orbits	37B05	22A05 54H11 54E52	minimal flows with meagre orbits (54E52)
 37-dynamical-systems/36-bohr-recurrence	37B20	11B05 05C15 22A05	difference sets of syndetic sets (11B05); chromatic numbers of Cayley graphs of the integers (05C15); monothetic groups (22A05)
 37-dynamical-systems/30-periodic-points	37C25	37B02	
+43-abstract-harmonic-analysis/01-amenable-groups	43A07	20F65 20F69	means, Følner and Reiter conditions, permanence, subexponential growth (20F69)
 46-functional-analysis/01-hahn-banach	46A22	46B10 46A20	
 46-functional-analysis/02-baire-principles	46A30	46A08	uniform boundedness under barrelled spaces
 46-functional-analysis/79-locally-convex-spaces	46A03	46A04	
@@ -333,6 +339,7 @@ stem	primary	secondary	note
 46-functional-analysis/112-sobolev-embeddings-higher-order	46E35	46B50 26D10 46J10	embeddings of Sobolev spaces of higher order; compact embeddings (46B50); inequalities between derivatives (26D10); algebras of Sobolev functions (46J10)
 46-functional-analysis/113-polynomial-approximation-sobolev	46E35	41A10 65D05	approximation of Sobolev functions by polynomials (41A10); the error of linear interpolation (65D05)
 46-functional-analysis/117-difference-quotients-sobolev	46E35	35B65	difference quotients of Sobolev functions, a tool for the regularity of weak solutions (35B65)
+46-functional-analysis/126-truncations-sobolev-functions	46E35	35B50	positive parts and truncations of Sobolev functions, and inequalities on the boundary, for maximum principles (35B50)
 46-functional-analysis/114-fractional-sobolev-spaces	46E35	46B50	fractional Sobolev spaces; compact embeddings (46B50)
 46-functional-analysis/116-bessel-potential-spaces	46E35	42B35 46F12	Bessel potential spaces; function spaces defined by the Fourier transform (42B35), Fourier multipliers on tempered distributions (46F12)
 46-functional-analysis/118-bochner-integral	46E40	46G10 28B05	Lebesgue spaces of functions with values in a Banach space; the Bochner integral (46G10, 28B05)
@@ -533,6 +540,7 @@ stem	primary	secondary	note
 55-algebraic-topology/12-constructions-of-fibre-bundles	55R10	55R05 55R15	fibre spaces (55R05); classification of fibre bundles (55R15)
 55-algebraic-topology/13-vector-bundles	55R25	46M20 57R22	methods of algebraic topology in functional analysis (46M20); topology of vector bundles (57R22)
 55-algebraic-topology/14-constructions-of-vector-bundles	55R25	46M20 57R22	methods of algebraic topology in functional analysis (46M20); topology of vector bundles (57R22)
+55-algebraic-topology/15-singular-homology	55N10	55U15 55P20 20J06	Hurewicz theorem in degree one; aspherical spaces (55P20) and the homology of groups (20J06)
 57-manifolds-and-cell-complexes/01-covering-maps	57M10	54C10	local homeomorphisms and proper maps (54C10)
 57-manifolds-and-cell-complexes/02-covering-lifts	57M10	55Q05 55R05	homotopy groups (55Q05); lifting of homotopies in fibre spaces (55R05)
 57-manifolds-and-cell-complexes/03-deck-transformations	57M10	55Q52 57S30	fundamental groups of projective spaces (55Q52); discontinuous groups of transformations (57S30)
