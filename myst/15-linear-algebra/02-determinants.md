@@ -397,10 +397,14 @@ Proposition 5.3 of {cite}`Lang2002`).
 
 % formalisation-note
 
-The formalisation links on this page point to the directory `Mathlib/LinearAlgebra` of Mathlib. Multilinear and alternating maps are in
+The formalisation links on this page point to the directory `Mathlib/LinearAlgebra` of Mathlib, except for two declarations on
+surjective endomorphisms, which are in `Mathlib/RingTheory/OrzechProperty.lean` (by Jz Pan) and in
+`Mathlib/Algebra/Module/Equiv` (by Nathaniel Thomas, Jeremy Avigad, and others). Multilinear and alternating maps are in
 `Multilinear` (by Sébastien Gouëzel) and `Alternating` (by Eric Wieser and Zhangir Azerbayev). Determinants of matrices, the
-adjugate, and the inverse matrix are in `Matrix/Determinant`, `Matrix/Adjugate`, `Matrix/Block`, and
-`Matrix/NonsingularInverse` (by Kenny Lau, Chris Hughes, Anne Baanen, Lu-Ming Zhang, Johannes Hölzl, Patrick Massot, Casper Putz, and
-Wen Yang), determinants of endomorphisms in `Determinant` (by Johannes Hölzl, Patrick Massot, Casper Putz, and Anne Baanen), and the
-Vandermonde matrix in `Vandermonde` (by Anne Baanen and Peter Nelson). Mathlib indexes the rows and columns by arbitrary finite sets,
-defines the adjugate by Cramer's rule, and gives an endomorphism of a module without a finite basis the determinant $1$.
+adjugate, and the inverse matrix are in `Matrix/Determinant`, `Matrix/Adjugate`, `Matrix/Block`,
+`Matrix/NonsingularInverse`, and `Matrix/ToLinearEquiv` (by Kenny Lau, Chris Hughes, Anne Baanen, Lu-Ming Zhang,
+Johannes Hölzl, Patrick Massot, Casper Putz, and Wen Yang), determinants of endomorphisms in `Determinant` (by Johannes Hölzl,
+Patrick Massot, Casper Putz, and Anne Baanen), and the Vandermonde matrix in `Vandermonde` (by Anne Baanen and Peter Nelson). The
+statements on bases of free modules are in `Dimension/StrongRankCondition` (by Kim Morrison) and
+`Dimension/OrzechProperty` (by Anne Baanen and Junyan Xu). Mathlib indexes the rows and columns by arbitrary finite sets, defines
+the adjugate by Cramer's rule, and gives an endomorphism of a module without a finite basis the determinant $1$.

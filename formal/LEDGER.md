@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 10164 | 654 | 0 | 10818 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 10187 | 654 | 0 | 10841 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -221,6 +221,11 @@ group.
 | `AlternatingMap.map_linearDependent` | Mathlib | theorem | `Mathlib/LinearAlgebra/Alternating/Basic.lean`, line 786 | `prop:alternating-maps` | Mathlib |  |
 | `AlternatingMap.map_perm` | Mathlib | theorem | `Mathlib/LinearAlgebra/Alternating/Basic.lean`, line 675 | `prop:alternating-maps` | Mathlib |  |
 | `AlternatingMap.map_swap` | Mathlib | theorem | `Mathlib/LinearAlgebra/Alternating/Basic.lean`, line 672 | `prop:alternating-maps` | Mathlib |  |
+| `AlternatingMap.map_update_add` | Mathlib | theorem | `Mathlib/LinearAlgebra/Alternating/Basic.lean`, line 158 | `prop:alternating-maps` | Mathlib |  |
+| `AlternatingMap.map_update_self` | Mathlib | theorem | `Mathlib/LinearAlgebra/Alternating/Basic.lean`, line 651 | `prop:alternating-maps` | Mathlib |  |
+| `AlternatingMap.map_update_smul` | Mathlib | theorem | `Mathlib/LinearAlgebra/Alternating/Basic.lean`, line 173 | `prop:alternating-maps` | Mathlib |  |
+| `AlternatingMap.map_update_sum` | Mathlib | theorem | `Mathlib/LinearAlgebra/Alternating/Basic.lean`, line 627 | `prop:alternating-maps` | Mathlib |  |
+| `AlternatingMap.smulRight` | Mathlib | def | `Mathlib/LinearAlgebra/Alternating/Basic.lean`, line 264 | `thm:determinant-alternating-form` | Mathlib |  |
 | `AntilipschitzWith` | Mathlib | def | `Mathlib/Topology/MetricSpace/Antilipschitz.lean`, line 39 | `def:invertible-operator`, `def:lipschitz-map` | Mathlib |  |
 | `AntilipschitzWith.comp` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Antilipschitz.lean`, line 126 | `prop:antilipschitz-maps` | Mathlib |  |
 | `AntilipschitzWith.ediam_preimage_le` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Antilipschitz.lean`, line 115 | `prop:antilipschitz-maps` | Mathlib |  |
@@ -4139,6 +4144,7 @@ group.
 | `Lattice` | Mathlib | class | `Mathlib/Order/Defs/Lattice.lean`, line 225 | `def:lattice` | Mathlib |  |
 | `LatticeHom` | Mathlib | structure | `Mathlib/Order/Hom/Lattice.lean`, line 65 | `def:lattice` | Mathlib |  |
 | `LeftOrdContinuous.continuousWithinAt_Iic` | Mathlib | lemma | `Mathlib/Topology/Order/Basic.lean`, line 790 | `prop:monotone-maps-suprema` | Mathlib |  |
+| `LieModule.exists_nontrivial_weightSpace_of_isNilpotent` | Mathlib | lemma | `Mathlib/Algebra/Lie/Weights/Linear.lean`, line 237 | `thm:commuting-endomorphisms` | Mathlib |  |
 | `LindelofSpace` | Mathlib | class | `Mathlib/Topology/Compactness/Lindelof.lean`, line 487 | `def:lindelof` | Mathlib |  |
 | `LindelofSpace.compactSpace` | Mathlib | theorem | `Mathlib/Topology/Compactness/CountablyCompact.lean`, line 356 | `thm:compact-countably-compact` | Mathlib |  |
 | `LindelofSpace.elim_nhds_subcover` | Mathlib | theorem | `Mathlib/Topology/Compactness/Lindelof.lean`, line 504 | `prop:lindelof-spaces`, `prop:locally-compact-lindelof` | Mathlib |  |
@@ -4188,7 +4194,7 @@ group.
 | `LinearMap.BilinForm.restrict_nondegenerate_iff_isCompl_orthogonal` | Mathlib | theorem | `Mathlib/LinearAlgebra/BilinearForm/Orthogonal.lean`, line 285 | `thm:bilinear-orthogonal-complement` | Mathlib |  |
 | `LinearMap.BilinForm.toDual` | Mathlib | def | `Mathlib/LinearAlgebra/BilinearForm/Properties.lean`, line 350 | `thm:nondegenerate-bilinear-forms` | Mathlib |  |
 | `LinearMap.BilinForm.toMatrix` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/BilinearForm.lean`, line 186 | `def:bilinear-form`, `prop:gram-matrix` | Mathlib |  |
-| `LinearMap.BilinForm.toMatrix_mul_basis_toMatrix` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/BilinearForm.lean`, line 264 | `prop:gram-matrix` | Mathlib |  |
+| `LinearMap.BilinForm.toMatrix_mul_basis_toMatrix` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/BilinearForm.lean`, line 264 | `prop:gram-matrix`, `thm:orthogonal-bases` | Mathlib |  |
 | `LinearMap.BilinMap.polar_toQuadraticMap` | Mathlib | theorem | `Mathlib/LinearAlgebra/QuadraticForm/Basic.lean`, line 758 | `prop:quadratic-and-bilinear-forms` | Mathlib |  |
 | `LinearMap.BilinMap.toQuadraticMap` | Mathlib | def | `Mathlib/LinearAlgebra/QuadraticForm/Basic.lean`, line 668 | `prop:quadratic-and-bilinear-forms` | Mathlib |  |
 | `LinearMap.BilinMap.toQuadraticMap_surjective` | Mathlib | theorem | `Mathlib/LinearAlgebra/QuadraticForm/Basis.lean`, line 119 | `prop:quadratic-and-bilinear-forms` | Mathlib |  |
@@ -4264,6 +4270,7 @@ group.
 | `LinearMap.finrank_range_adjoint` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 680 | `prop:adjoint-finite-dimensional` | Mathlib |  |
 | `LinearMap.hasBasis_weakBilin` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/WeakDual.lean`, line 221 | `prop:weak-topology` | Mathlib |  |
 | `LinearMap.hasEigenvalue_adjoint_comp_self_sq_singularValues` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/SingularValues.lean`, line 137 | `prop:singular-values` | Mathlib |  |
+| `LinearMap.hasEigenvalue_zero_tfae` | Mathlib | lemma | `Mathlib/LinearAlgebra/Eigenspace/Zero.lean`, line 90 | `prop:nilpotent-endomorphisms` | Mathlib |  |
 | `LinearMap.index` | Mathlib | def | `Mathlib/Algebra/Module/LinearMap/Index.lean`, line 38 | `def:fredholm-operator` | Mathlib |  |
 | `LinearMap.index_comp` | Mathlib | lemma | `Mathlib/Algebra/Module/LinearMap/Index.lean`, line 112 | `thm:index-product` | Mathlib |  |
 | `LinearMap.index_of_bijective` | Mathlib | lemma | `Mathlib/Algebra/Module/LinearMap/Index.lean`, line 78 | `prop:invertible-fredholm` | Mathlib |  |
@@ -4271,7 +4278,7 @@ group.
 | `LinearMap.injective_iff_surjective_of_finrank_eq_finrank` | Mathlib | theorem | `Mathlib/LinearAlgebra/FiniteDimensional/Lemmas.lean`, line 204 | `cor:injective-surjective` | Mathlib |  |
 | `LinearMap.instIsOrderedModule` | Mathlib | instance | `Mathlib/Analysis/InnerProductSpace/Positive.lean`, line 188 | `prop:hilbert-positive-operators` | Mathlib |  |
 | `LinearMap.instLoewnerPartialOrder` | Mathlib | instance | `Mathlib/Analysis/InnerProductSpace/Positive.lean`, line 168 | `def:positive-operator`, `prop:hilbert-positive-operators` | Mathlib |  |
-| `LinearMap.isIntegral` | Mathlib | theorem | `Mathlib/LinearAlgebra/Charpoly/Basic.lean`, line 92 | `def:minimal-polynomial-endomorphism` | Mathlib |  |
+| `LinearMap.isAlt_iff_eq_neg_flip` | Mathlib | theorem | `Mathlib/LinearAlgebra/SesquilinearForm/Basic.lean`, line 287 | `prop:gram-matrix` | Mathlib |  |
 | `LinearMap.isNilpotent_trace_of_isNilpotent` | Mathlib | lemma | `Mathlib/LinearAlgebra/Trace.lean`, line 359 | `prop:nilpotent-endomorphisms` | Mathlib |  |
 | `LinearMap.isPositive_iff` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Positive.lean`, line 92 | `def:positive-operator` | Mathlib |  |
 | `LinearMap.isPositive_iff_complex` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Positive.lean`, line 79 | `prop:hilbert-positive-operators` | Mathlib |  |
@@ -4541,7 +4548,7 @@ group.
 | `Matrix.SpecialLinearGroup.isTopologicalGroup` | Mathlib | instance | `Mathlib/Topology/Algebra/Group/Matrix.lean`, line 129 | `prop:special-linear-groups` | Mathlib |  |
 | `Matrix.adjugate` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/Adjugate.lean`, line 187 | `def:adjugate` | Mathlib |  |
 | `Matrix.adjugate_fin_succ_eq_det_submatrix` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Adjugate.lean`, line 366 | `def:adjugate` | Mathlib |  |
-| `Matrix.adjugate_mul` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Adjugate.lean`, line 268 | `thm:adjugate-inverse` | Mathlib |  |
+| `Matrix.adjugate_mul` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Adjugate.lean`, line 268 | `thm:adjugate-inverse`, `thm:cramers-rule` | Mathlib |  |
 | `Matrix.aeval_self_charpoly` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Charpoly/Basic.lean`, line 233 | `thm:cayley-hamilton` | Mathlib |  |
 | `Matrix.charpoly` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/Charpoly/Basic.lean`, line 146 | `def:characteristic-polynomial` | Mathlib |  |
 | `Matrix.charpoly_coeff_eq_sum_minors` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Charpoly/Coeff.lean`, line 455 | `prop:characteristic-polynomial` | Mathlib |  |
@@ -4586,15 +4593,18 @@ group.
 | `Matrix.det_vandermonde` | Mathlib | theorem | `Mathlib/LinearAlgebra/Vandermonde.lean`, line 223 | `prop:vandermonde-determinant` | Mathlib |  |
 | `Matrix.det_vandermonde_ne_zero_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/Vandermonde.lean`, line 237 | `prop:vandermonde-determinant` | Mathlib |  |
 | `Matrix.exists_mulVec_eq_zero_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/ToLinearEquiv.lean`, line 180 | `cor:invertible-matrices` | Mathlib |  |
+| `Matrix.iSup_eigenspace_toLin_diagonal_eq_top` | Mathlib | lemma | `Mathlib/LinearAlgebra/Eigenspace/Matrix.lean`, line 106 | `thm:diagonalisable-endomorphisms` | Mathlib |  |
 | `Matrix.instCStarAlgebra` | Mathlib | def | `Mathlib/Analysis/CStarAlgebra/Matrix.lean`, line 307 | `ex:cstar-algebras` | Mathlib |  |
 | `Matrix.inv_def` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/NonsingularInverse.lean`, line 170 | `cor:invertible-matrices` | Mathlib |  |
 | `Matrix.isIrreducible_iff_exists_pow_pos` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean`, line 160 | `thm:irreducible-matrix-powers` | Mathlib |  |
 | `Matrix.isIrreducible_transpose_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean`, line 224 | `prop:irreducible-matrix-transpose` | Mathlib |  |
+| `Matrix.isSymm_toBilin'_iff_isSymm` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/BilinearForm.lean`, line 304 | `thm:orthogonal-bases` | Mathlib |  |
 | `Matrix.isUnit_det_of_left_inverse` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/NonsingularInverse.lean`, line 140 | `cor:invertible-matrices` | Mathlib |  |
 | `Matrix.isUnit_det_of_right_inverse` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/NonsingularInverse.lean`, line 143 | `cor:invertible-matrices` | Mathlib |  |
 | `Matrix.isUnit_iff_isUnit_det` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/NonsingularInverse.lean`, line 125 | `cor:invertible-matrices` | Mathlib |  |
 | `Matrix.l2_opNorm_conjTranspose_mul_self` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Matrix.lean`, line 210 | `ex:cstar-algebras` | Mathlib |  |
 | `Matrix.l2_opNorm_def` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/Matrix.lean`, line 196 | `ex:cstar-algebras` | Mathlib |  |
+| `Matrix.maxGenEigenspace_toLin_diagonal_eq_eigenspace` | Mathlib | lemma | `Mathlib/LinearAlgebra/Eigenspace/Matrix.lean`, line 122 | `thm:commuting-endomorphisms` | Mathlib |  |
 | `Matrix.mem_unitaryGroup_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/UnitaryGroup.lean`, line 117 | `def:unitary-matrix` | Mathlib |  |
 | `Matrix.mem_unitaryGroup_iff'` | Mathlib | theorem | `Mathlib/LinearAlgebra/UnitaryGroup.lean`, line 121 | `def:unitary-matrix` | Mathlib |  |
 | `Matrix.mulVec_cramer` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Adjugate.lean`, line 283 | `thm:cramers-rule` | Mathlib |  |
@@ -5217,6 +5227,7 @@ group.
 | `Module.Dual.exists_continuous_extension_of_le_seminorm` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/HahnBanach.lean`, line 82 | `thm:locally-convex-hahn-banach` | Mathlib |  |
 | `Module.Dual.exists_extension_of_le_seminorm` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/HahnBanach.lean`, line 50 | `thm:locally-convex-hahn-banach` | Mathlib |  |
 | `Module.End.HasEigenvalue` | Mathlib | abbrev | `Mathlib/LinearAlgebra/Eigenspace/Basic.lean`, line 443 | `def:eigenvalue`, `def:operator-spectrum` | Mathlib |  |
+| `Module.End.HasEigenvalue.isNilpotent_of_isNilpotent` | Mathlib | lemma | `Mathlib/LinearAlgebra/Eigenspace/Basic.lean`, line 513 | `prop:nilpotent-endomorphisms` | Mathlib |  |
 | `Module.End.HasEigenvector` | Mathlib | abbrev | `Mathlib/LinearAlgebra/Eigenspace/Basic.lean`, line 435 | `def:eigenvalue` | Mathlib |  |
 | `Module.End.HasUnifEigenvalue.lt` | Mathlib | lemma | `Mathlib/LinearAlgebra/Eigenspace/Basic.lean`, line 337 | `prop:generalised-eigenspaces` | Mathlib |  |
 | `Module.End.IsSemisimple` | Mathlib | def | `Mathlib/LinearAlgebra/Semisimple.lean`, line 55 | `def:semisimple-endomorphism` | Mathlib |  |
@@ -5228,8 +5239,11 @@ group.
 | `Module.End.IsSemisimple.of_mem_adjoin_pair` | Mathlib | theorem | `Mathlib/LinearAlgebra/Semisimple.lean`, line 274 | `prop:commuting-semisimple-endomorphisms` | Mathlib |  |
 | `Module.End.IsSemisimple.restrict` | Mathlib | lemma | `Mathlib/LinearAlgebra/Semisimple.lean`, line 164 | `thm:semisimple-endomorphisms` | Mathlib |  |
 | `Module.End.IsSemisimple.sub_of_commute` | Mathlib | theorem | `Mathlib/LinearAlgebra/Semisimple.lean`, line 308 | `prop:commuting-semisimple-endomorphisms` | Mathlib |  |
+| `Module.End.apply_eq_of_mem_of_comm_of_isFinitelySemisimple_of_isNil` | Mathlib | lemma | `Mathlib/LinearAlgebra/Eigenspace/Semisimple.lean`, line 41 | `prop:decomposition-triangularisable` | Mathlib |  |
+| `Module.End.det_eq_prod_roots_charpoly_of_splits` | Mathlib | lemma | `Mathlib/LinearAlgebra/Eigenspace/Charpoly.lean`, line 53 | `cor:trace-determinant-eigenvalues` | Mathlib |  |
 | `Module.End.eigenspace` | Mathlib | abbrev | `Mathlib/LinearAlgebra/Eigenspace/Basic.lean`, line 423 | `def:eigenvalue` | Mathlib |  |
-| `Module.End.eigenspaces_iSupIndep` | Mathlib | theorem | `Mathlib/LinearAlgebra/Eigenspace/Basic.lean`, line 736 | `thm:independence-of-eigenvectors` | Mathlib |  |
+| `Module.End.eigenspace_le_maxGenEigenspace` | Mathlib | theorem | `Mathlib/LinearAlgebra/Eigenspace/Basic.lean`, line 599 | `prop:generalised-eigenspaces` | Mathlib |  |
+| `Module.End.eigenspaces_iSupIndep` | Mathlib | theorem | `Mathlib/LinearAlgebra/Eigenspace/Basic.lean`, line 736 | `thm:diagonalisable-endomorphisms`, `thm:independence-of-eigenvectors` | Mathlib |  |
 | `Module.End.eigenvectors_linearIndependent'` | Mathlib | theorem | `Mathlib/LinearAlgebra/Eigenspace/Basic.lean`, line 742 | `thm:independence-of-eigenvectors` | Mathlib |  |
 | `Module.End.eq_zero_of_isNilpotent_isSemisimple` | Mathlib | lemma | `Mathlib/LinearAlgebra/Semisimple.lean`, line 126 | `thm:semisimple-endomorphisms` | Mathlib |  |
 | `Module.End.exists_eigenvalue` | Mathlib | theorem | `Mathlib/LinearAlgebra/Eigenspace/Triangularizable.lean`, line 62 | `thm:eigenvalues-as-zeros` | Mathlib |  |
@@ -5237,20 +5251,24 @@ group.
 | `Module.End.exists_isNilpotent_isSemisimple_of_separable_of_dvd_pow` | Mathlib | theorem | `Mathlib/LinearAlgebra/JordanChevalley.lean`, line 48 | `prop:decomposition-triangularisable` | Mathlib |  |
 | `Module.End.genEigenspace_restrict_eq_top` | Mathlib | theorem | `Mathlib/LinearAlgebra/Eigenspace/Triangularizable.lean`, line 235 | `thm:diagonalisable-endomorphisms`, `thm:triangularisable-endomorphisms` | Mathlib |  |
 | `Module.End.hasEigenvalue_iff_isRoot` | Mathlib | theorem | `Mathlib/LinearAlgebra/Eigenspace/Minpoly.lean`, line 98 | `thm:eigenvalues-as-zeros` | Mathlib |  |
-| `Module.End.hasEigenvalue_iff_isRoot_charpoly` | Mathlib | lemma | `Mathlib/LinearAlgebra/Eigenspace/Charpoly.lean`, line 44 | `thm:eigenvalues-as-zeros` | Mathlib |  |
+| `Module.End.hasEigenvalue_iff_isRoot_charpoly` | Mathlib | lemma | `Mathlib/LinearAlgebra/Eigenspace/Charpoly.lean`, line 44 | `cor:trace-determinant-eigenvalues`, `thm:eigenvalues-as-zeros` | Mathlib |  |
 | `Module.End.hasEigenvalue_iff_mem_spectrum` | Mathlib | theorem | `Mathlib/LinearAlgebra/Eigenspace/Basic.lean`, line 523 | `thm:eigenvalues-as-zeros` | Mathlib |  |
 | `Module.End.iSup_iInf_maxGenEigenspace_eq_top_of_iSup_maxGenEigenspace_eq_top_of_commute` | Mathlib | theorem | `Mathlib/LinearAlgebra/Eigenspace/Pi.lean`, line 197 | `thm:commuting-endomorphisms` | Mathlib |  |
 | `Module.End.iSup_maxGenEigenspace_eq_top` | Mathlib | theorem | `Mathlib/LinearAlgebra/Eigenspace/Triangularizable.lean`, line 74 | `thm:triangularisable-endomorphisms` | Mathlib |  |
 | `Module.End.independent_maxGenEigenspace` | Mathlib | theorem | `Mathlib/LinearAlgebra/Eigenspace/Basic.lean`, line 730 | `prop:generalised-eigenspaces`, `thm:triangularisable-endomorphisms` | Mathlib |  |
 | `Module.End.invtSubmodule.inf_mem` | Mathlib | lemma | `Mathlib/Algebra/Module/Submodule/Invariant.lean`, line 96 | `prop:invariant-subspaces` | Mathlib |  |
 | `Module.End.isFinitelySemisimple_iff` | Mathlib | lemma | `Mathlib/LinearAlgebra/Semisimple.lean`, line 101 | `prop:invariant-subspaces` | Mathlib |  |
+| `Module.End.isIntegral` | Mathlib | instance | `Mathlib/RingTheory/IntegralClosure/Algebra/Basic.lean`, line 65 | `def:minimal-polynomial-endomorphism` | Mathlib |  |
 | `Module.End.isNilpotent_isSemisimple_unique` | Mathlib | theorem | `Mathlib/LinearAlgebra/JordanChevalley.lean`, line 87 | `thm:jordan-chevalley-decomposition` | Mathlib |  |
 | `Module.End.isSemisimple_iff` | Mathlib | lemma | `Mathlib/LinearAlgebra/Semisimple.lean`, line 73 | `def:semisimple-endomorphism` | Mathlib |  |
 | `Module.End.isSemisimple_of_squarefree_aeval_eq_zero` | Mathlib | theorem | `Mathlib/LinearAlgebra/Semisimple.lean`, line 217 | `thm:semisimple-endomorphisms` | Mathlib |  |
+| `Module.End.isUnit_iff` | Mathlib | theorem | `Mathlib/Algebra/Module/Equiv/Basic.lean`, line 62 | `prop:determinant-endomorphism` | Mathlib |  |
+| `Module.End.ker_pow_le_ker_pow_finrank` | Mathlib | theorem | `Mathlib/LinearAlgebra/FiniteDimensional/Lemmas.lean`, line 442 | `prop:nilpotent-endomorphisms` | Mathlib |  |
 | `Module.End.mapsTo_genEigenspace_of_comm` | Mathlib | lemma | `Mathlib/LinearAlgebra/Eigenspace/Basic.lean`, line 385 | `prop:generalised-eigenspaces` | Mathlib |  |
 | `Module.End.maxGenEigenspace` | Mathlib | abbrev | `Mathlib/LinearAlgebra/Eigenspace/Basic.lean`, line 555 | `def:generalised-eigenspace` | Mathlib |  |
 | `Module.End.maxGenEigenspace_eq_genEigenspace_finrank` | Mathlib | theorem | `Mathlib/LinearAlgebra/Eigenspace/Basic.lean`, line 618 | `prop:generalised-eigenspaces` | Mathlib |  |
 | `Module.End.mem_maxGenEigenspace` | Mathlib | theorem | `Mathlib/LinearAlgebra/Eigenspace/Basic.lean`, line 567 | `def:generalised-eigenspace` | Mathlib |  |
+| `Module.End.trace_eq_sum_roots_charpoly_of_splits` | Mathlib | lemma | `Mathlib/LinearAlgebra/Eigenspace/Charpoly.lean`, line 58 | `cor:trace-determinant-eigenvalues` | Mathlib |  |
 | `Module.finrank` | Mathlib | def | `Mathlib/LinearAlgebra/Dimension/Finrank.lean`, line 61 | `def:dimension` | Mathlib |  |
 | `Module.finrank_fin_fun` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Constructions.lean`, line 325 | `ex:vector-space-examples` | Mathlib |  |
 | `Module.nonempty_linearEquiv_iff_rank_eq` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/Free.lean`, line 240 | `thm:classification-by-dimension` | Mathlib |  |
@@ -6113,6 +6131,7 @@ group.
 | `OrthonormalBasis.toMatrix_orthonormalBasis_conjTranspose_mul_self` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 924 | `prop:orthonormal-change-of-basis` | Mathlib |  |
 | `OrthonormalBasis.toMatrix_orthonormalBasis_mem_orthogonal` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 974 | `prop:orthonormal-change-of-basis` | Mathlib |  |
 | `OrthonormalBasis.toMatrix_orthonormalBasis_mem_unitary` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 947 | `prop:orthonormal-change-of-basis` | Mathlib |  |
+| `OrzechProperty.bijective_of_surjective_endomorphism` | Mathlib | theorem | `Mathlib/RingTheory/OrzechProperty.lean`, line 102 | `prop:determinant-endomorphism` | Mathlib |  |
 | `PFun.fix` | Mathlib | def | `Mathlib/Data/PFun.lean`, line 257 | `prop:partial-recursive-closure` | Mathlib |  |
 | `PSet` | Mathlib | structure | `Mathlib/SetTheory/ZFC/PSet.lean`, line 45 | `def:pre-set` | Mathlib |  |
 | `PSet.Equiv` | Mathlib | def | `Mathlib/SetTheory/ZFC/PSet.lean`, line 66 | `def:extensional-equivalence` | Mathlib |  |
@@ -6555,15 +6574,17 @@ group.
 | `QuadraticForm` | Mathlib | abbrev | `Mathlib/LinearAlgebra/QuadraticForm/Basic.lean`, line 161 | `def:quadratic-form` | Mathlib |  |
 | `QuadraticForm.equivalent_of_isAlgClosed` | Mathlib | theorem | `Mathlib/LinearAlgebra/QuadraticForm/AlgClosed.lean`, line 62 | `thm:classification-of-quadratic-forms` | Mathlib |  |
 | `QuadraticForm.equivalent_one_zero_neg_one_weighted_sum_squared` | Mathlib | theorem | `Mathlib/LinearAlgebra/QuadraticForm/Real.lean`, line 89 | `thm:classification-of-quadratic-forms` | Mathlib |  |
-| `QuadraticForm.equivalent_weightedSumSquares` | Mathlib | theorem | `Mathlib/LinearAlgebra/QuadraticForm/IsometryEquiv.lean`, line 175 | `thm:diagonalisation-of-quadratic-forms` | Mathlib |  |
+| `QuadraticForm.equivalent_weightedSumSquares_of_isAlgClosed` | Mathlib | theorem | `Mathlib/LinearAlgebra/QuadraticForm/AlgClosed.lean`, line 52 | `thm:classification-of-quadratic-forms` | Mathlib |  |
+| `QuadraticForm.finrank_radical_of_equiv_weightedSumSquares` | Mathlib | lemma | `Mathlib/LinearAlgebra/QuadraticForm/Radical.lean`, line 197 | `thm:diagonalisation-of-quadratic-forms` | Mathlib |  |
 | `QuadraticForm.isometryEquivSumSquares` | Mathlib | def | `Mathlib/LinearAlgebra/QuadraticForm/AlgClosed.lean`, line 33 | `thm:classification-of-quadratic-forms` | Mathlib |  |
+| `QuadraticForm.isometryEquivWeightedSumSquares` | Mathlib | def | `Mathlib/LinearAlgebra/QuadraticForm/IsometryEquiv.lean`, line 162 | `thm:diagonalisation-of-quadratic-forms`, `thm:sylvester-law-of-inertia` | Mathlib |  |
 | `QuadraticForm.isometryEquivWeightedSumSquaresWeightedSumSquares` | Mathlib | def | `Mathlib/LinearAlgebra/QuadraticForm/IsometryEquiv.lean`, line 201 | `thm:diagonalisation-of-quadratic-forms` | Mathlib |  |
-| `QuadraticForm.radical_weightedSumSquares` | Mathlib | lemma | `Mathlib/LinearAlgebra/QuadraticForm/Radical.lean`, line 183 | `thm:diagonalisation-of-quadratic-forms` | Mathlib |  |
 | `QuadraticForm.sigNeg_of_equiv_weightedSumSquares` | Mathlib | lemma | `Mathlib/LinearAlgebra/QuadraticForm/Signature.lean`, line 250 | `thm:sylvester-law-of-inertia` | Mathlib |  |
 | `QuadraticForm.sigPos_add_sigNeg_add_radical` | Mathlib | lemma | `Mathlib/LinearAlgebra/QuadraticForm/Signature.lean`, line 231 | `thm:sylvester-law-of-inertia` | Mathlib |  |
 | `QuadraticForm.sigPos_of_equiv_weightedSumSquares` | Mathlib | lemma | `Mathlib/LinearAlgebra/QuadraticForm/Signature.lean`, line 242 | `thm:sylvester-law-of-inertia` | Mathlib |  |
 | `QuadraticMap` | Mathlib | structure | `Mathlib/LinearAlgebra/QuadraticForm/Basic.lean`, line 147 | `def:quadratic-form` | Mathlib |  |
 | `QuadraticMap.Equivalent` | Mathlib | def | `Mathlib/LinearAlgebra/QuadraticForm/IsometryEquiv.lean`, line 49 | `def:quadratic-form` | Mathlib |  |
+| `QuadraticMap.Equivalent.sigNeg_eq` | Mathlib | lemma | `Mathlib/LinearAlgebra/QuadraticForm/Signature.lean`, line 132 | `thm:classification-of-quadratic-forms` | Mathlib |  |
 | `QuadraticMap.Equivalent.sigPos_eq` | Mathlib | lemma | `Mathlib/LinearAlgebra/QuadraticForm/Signature.lean`, line 121 | `thm:classification-of-quadratic-forms` | Mathlib |  |
 | `QuadraticMap.IsometryEquiv` | Mathlib | structure | `Mathlib/LinearAlgebra/QuadraticForm/IsometryEquiv.lean`, line 42 | `def:quadratic-form` | Mathlib |  |
 | `QuadraticMap.Nondegenerate` | Mathlib | structure | `Mathlib/LinearAlgebra/QuadraticForm/Radical.lean`, line 115 | `def:quadratic-radical` | Mathlib |  |
@@ -7564,6 +7585,7 @@ group.
 | `Submodule.exists_isCompl` | Mathlib | theorem | `Mathlib/LinearAlgebra/Basis/VectorSpace.lean`, line 280 | `cor:linear-complements` | Mathlib |  |
 | `Submodule.exists_norm_eq_iInf_of_complete_subspace` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/Minimal.lean`, line 237 | `thm:closed-convex-projection` | Mathlib |  |
 | `Submodule.finrank_add_finrank_orthogonal` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/FiniteDimensional.lean`, line 110 | `prop:orthonormal-basis-direct-sum` | Mathlib |  |
+| `Submodule.iSup_torsionBy_eq_torsionBy_prod` | Mathlib | theorem | `Mathlib/Algebra/Module/Torsion/Basic.lean`, line 486 | `prop:kernels-of-coprime-polynomials` | Mathlib |  |
 | `Submodule.inf_orthogonal_eq_bot` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Orthogonal.lean`, line 112 | `prop:invariant-subspaces`, `prop:orthogonality` | Mathlib |  |
 | `Submodule.innerProductSpace` | Mathlib | instance | `Mathlib/Analysis/InnerProductSpace/Subspace.lean`, line 36 | `ex:hilbert-spaces` | Mathlib |  |
 | `Submodule.inner_quotient_eq` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/ProdL2.lean`, line 188 | `prop:orthogonal-decomposition` | Mathlib |  |
@@ -7618,6 +7640,7 @@ group.
 | `Submodule.starProjection_orthogonal` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean`, line 218 | `prop:orthogonal-complement`, `prop:orthogonal-projection` | Mathlib |  |
 | `Submodule.starProjection_tendsto_closure_iSup` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/Submodule.lean`, line 138 | `prop:projection-limits` | Mathlib |  |
 | `Submodule.starProjection_tendsto_self` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/Submodule.lean`, line 166 | `prop:projection-limits` | Mathlib |  |
+| `Submodule.supIndep_torsionBy` | Mathlib | theorem | `Mathlib/Algebra/Module/Torsion/Basic.lean`, line 498 | `prop:kernels-of-coprime-polynomials` | Mathlib |  |
 | `Submodule.sup_orthogonal_inf_of_hasOrthogonalProjection` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/Submodule.lean`, line 39 | `prop:invariant-subspaces` | Mathlib |  |
 | `Submodule.sup_orthogonal_of_hasOrthogonalProjection` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/Submodule.lean`, line 52 | `thm:orthonormal-sets` | Mathlib |  |
 | `Submodule.toLinearPMap` | Mathlib | def | `Mathlib/LinearAlgebra/LinearPMap.lean`, line 997 | `prop:partially-defined-graph` | Mathlib |  |

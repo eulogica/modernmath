@@ -200,8 +200,9 @@ the book of Axler {cite:p}`Axler2024`.
 % formalisation-note
 
 The formalisation links on this page point to the directory `Mathlib/LinearAlgebra/QuadraticForm` of Mathlib. Quadratic forms,
-more generally quadratic maps with values in a module, are in `Basic` (by Anne Baanen, Kexing Ying, and Eric Wieser), and isometries
-and the diagonalisation in `IsometryEquiv` (by Kexing Ying and Eric Wieser). The classification over algebraically closed fields is
-in `AlgClosed`, and the normal form over the real numbers in `Real` (by Anne Baanen, Kexing Ying, and Eric Wieser). The
-radical and the signature over an ordered field, with the uniqueness in the law of inertia, are in `Radical` and `Signature`
-(by David Loeffler).
+more generally quadratic maps with values in a module, and the existence of an orthogonal basis are in `Basic` (by Anne Baanen,
+Kexing Ying, and Eric Wieser), the formula with coefficients in `Basis` (by Eric Wieser), and isometries and sums of squares with
+coefficients in `IsometryEquiv` (by Kexing Ying and Eric Wieser). The classification over algebraically closed fields is in
+`AlgClosed`, and the normal form over the real numbers in `Real` (by Anne Baanen, Kexing Ying, and Eric Wieser). The radical
+and the signature over an ordered field, with the uniqueness in the law of inertia, are in `Radical` and `Signature` (by David
+Loeffler).

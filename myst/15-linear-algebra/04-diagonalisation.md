@@ -367,9 +367,11 @@ over algebraically closed fields, and in Chapters 5 and 8 of the book of Axler
 % formalisation-note
 
 The formalisation links on this page point to the directory `Mathlib/LinearAlgebra` of Mathlib, except for the kernels of coprime
-polynomials, which are in `Mathlib/RingTheory/Polynomial/Basic.lean` (by Kenny Lau). Generalised eigenspaces are in
-`Eigenspace/Basic` and `Eigenspace/Triangularizable` (by Alexander Bentkamp), their dimension in `Eigenspace/Zero` (by
-Johan Commelin). Semisimple endomorphisms, commuting families, and the Jordan–Chevalley decomposition are in `Semisimple`,
-`Eigenspace/Semisimple`, `Eigenspace/Pi`, and `JordanChevalley` (by Oliver Nash). Mathlib has no definition of
-triangularisable and diagonalisable endomorphisms; the theorems there assume instead that the generalised eigenspaces or the eigenspaces
-span the space.
+polynomials, which are in `Mathlib/RingTheory/Polynomial/Basic.lean` (by Kenny Lau) and `Mathlib/Algebra/Module/Torsion`
+(by Pierre-Alexandre Bazin), and a common eigenvector, which is in `Mathlib/Algebra/Lie/Weights` (by Oliver Nash). Generalised
+eigenspaces are in `Eigenspace/Basic` and `Eigenspace/Triangularizable` (by Alexander Bentkamp), their dimension in
+`Eigenspace/Zero` (by Johan Commelin), and the eigenspaces of diagonal matrices in `Eigenspace/Matrix` (by Jon Bannon
+and Jireh Loreaux). Semisimple endomorphisms, commuting families, and the Jordan–Chevalley decomposition are in `Semisimple`,
+`Eigenspace/Semisimple`, `Eigenspace/Pi`, and `JordanChevalley` (by Oliver Nash). A definition of
+triangularisable and diagonalisable endomorphisms was not found in Mathlib; the linked theorems are stated with the condition that the
+generalised eigenspaces or the eigenspaces span the space.

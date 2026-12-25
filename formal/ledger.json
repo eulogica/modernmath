@@ -2649,6 +2649,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AlternatingMap.map_update_add",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Alternating/Basic.lean",
+  "kind": "theorem",
+  "line": 158,
+  "labels": [
+   "prop:alternating-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AlternatingMap.map_update_self",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Alternating/Basic.lean",
+  "kind": "theorem",
+  "line": 651,
+  "labels": [
+   "prop:alternating-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AlternatingMap.map_update_smul",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Alternating/Basic.lean",
+  "kind": "theorem",
+  "line": 173,
+  "labels": [
+   "prop:alternating-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AlternatingMap.map_update_sum",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Alternating/Basic.lean",
+  "kind": "theorem",
+  "line": 627,
+  "labels": [
+   "prop:alternating-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AlternatingMap.smulRight",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Alternating/Basic.lean",
+  "kind": "def",
+  "line": 264,
+  "labels": [
+   "thm:determinant-alternating-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AntilipschitzWith",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
@@ -53809,6 +53874,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LieModule.exists_nontrivial_weightSpace_of_isNilpotent",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Weights/Linear.lean",
+  "kind": "lemma",
+  "line": 237,
+  "labels": [
+   "thm:commuting-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LindelofSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
@@ -54457,7 +54535,8 @@
   "kind": "theorem",
   "line": 264,
   "labels": [
-   "prop:gram-matrix"
+   "prop:gram-matrix",
+   "thm:orthogonal-bases"
   ],
   "sha256": null,
   "group": 2,
@@ -55440,6 +55519,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LinearMap.hasEigenvalue_zero_tfae",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Eigenspace/Zero.lean",
+  "kind": "lemma",
+  "line": 90,
+  "labels": [
+   "prop:nilpotent-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LinearMap.index",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Module/LinearMap/Index.lean",
@@ -55532,13 +55624,13 @@
   "review": "Mathlib"
  },
  {
-  "decl": "LinearMap.isIntegral",
+  "decl": "LinearMap.isAlt_iff_eq_neg_flip",
   "source": "mathlib",
-  "file": "Mathlib/LinearAlgebra/Charpoly/Basic.lean",
+  "file": "Mathlib/LinearAlgebra/SesquilinearForm/Basic.lean",
   "kind": "theorem",
-  "line": 92,
+  "line": 287,
   "labels": [
-   "def:minimal-polynomial-endomorphism"
+   "prop:gram-matrix"
   ],
   "sha256": null,
   "group": 2,
@@ -59074,7 +59166,8 @@
   "kind": "theorem",
   "line": 268,
   "labels": [
-   "thm:adjugate-inverse"
+   "thm:adjugate-inverse",
+   "thm:cramers-rule"
   ],
   "sha256": null,
   "group": 2,
@@ -59653,6 +59746,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Matrix.iSup_eigenspace_toLin_diagonal_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Eigenspace/Matrix.lean",
+  "kind": "lemma",
+  "line": 106,
+  "labels": [
+   "thm:diagonalisable-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Matrix.instCStarAlgebra",
   "source": "mathlib",
   "file": "Mathlib/Analysis/CStarAlgebra/Matrix.lean",
@@ -59699,6 +59805,19 @@
   "line": 224,
   "labels": [
    "prop:irreducible-matrix-transpose"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.isSymm_toBilin'_iff_isSymm",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/BilinearForm.lean",
+  "kind": "lemma",
+  "line": 304,
+  "labels": [
+   "thm:orthogonal-bases"
   ],
   "sha256": null,
   "group": 2,
@@ -59764,6 +59883,19 @@
   "line": 196,
   "labels": [
    "ex:cstar-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.maxGenEigenspace_toLin_diagonal_eq_eigenspace",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Eigenspace/Matrix.lean",
+  "kind": "lemma",
+  "line": 122,
+  "labels": [
+   "thm:commuting-endomorphisms"
   ],
   "sha256": null,
   "group": 2,
@@ -67887,6 +68019,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.End.HasEigenvalue.isNilpotent_of_isNilpotent",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Eigenspace/Basic.lean",
+  "kind": "lemma",
+  "line": 513,
+  "labels": [
+   "prop:nilpotent-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Module.End.HasEigenvector",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Eigenspace/Basic.lean",
@@ -68030,6 +68175,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.End.apply_eq_of_mem_of_comm_of_isFinitelySemisimple_of_isNil",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Eigenspace/Semisimple.lean",
+  "kind": "lemma",
+  "line": 41,
+  "labels": [
+   "prop:decomposition-triangularisable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.det_eq_prod_roots_charpoly_of_splits",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Eigenspace/Charpoly.lean",
+  "kind": "lemma",
+  "line": 53,
+  "labels": [
+   "cor:trace-determinant-eigenvalues"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Module.End.eigenspace",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Eigenspace/Basic.lean",
@@ -68043,12 +68214,26 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.End.eigenspace_le_maxGenEigenspace",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Eigenspace/Basic.lean",
+  "kind": "theorem",
+  "line": 599,
+  "labels": [
+   "prop:generalised-eigenspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Module.End.eigenspaces_iSupIndep",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Eigenspace/Basic.lean",
   "kind": "theorem",
   "line": 736,
   "labels": [
+   "thm:diagonalisable-endomorphisms",
    "thm:independence-of-eigenvectors"
   ],
   "sha256": null,
@@ -68154,6 +68339,7 @@
   "kind": "lemma",
   "line": 44,
   "labels": [
+   "cor:trace-determinant-eigenvalues",
    "thm:eigenvalues-as-zeros"
   ],
   "sha256": null,
@@ -68240,6 +68426,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.End.isIntegral",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/IntegralClosure/Algebra/Basic.lean",
+  "kind": "instance",
+  "line": 65,
+  "labels": [
+   "def:minimal-polynomial-endomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Module.End.isNilpotent_isSemisimple_unique",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/JordanChevalley.lean",
@@ -68273,6 +68472,32 @@
   "line": 217,
   "labels": [
    "thm:semisimple-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.isUnit_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/Equiv/Basic.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "prop:determinant-endomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.ker_pow_le_ker_pow_finrank",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/FiniteDimensional/Lemmas.lean",
+  "kind": "theorem",
+  "line": 442,
+  "labels": [
+   "prop:nilpotent-endomorphisms"
   ],
   "sha256": null,
   "group": 2,
@@ -68325,6 +68550,19 @@
   "line": 567,
   "labels": [
    "def:generalised-eigenspace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.trace_eq_sum_roots_charpoly_of_splits",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Eigenspace/Charpoly.lean",
+  "kind": "lemma",
+  "line": 58,
+  "labels": [
+   "cor:trace-determinant-eigenvalues"
   ],
   "sha256": null,
   "group": 2,
@@ -79615,6 +79853,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "OrzechProperty.bijective_of_surjective_endomorphism",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/OrzechProperty.lean",
+  "kind": "theorem",
+  "line": 102,
+  "labels": [
+   "prop:determinant-endomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "PFun.fix",
   "source": "mathlib",
   "file": "Mathlib/Data/PFun.lean",
@@ -85402,11 +85653,24 @@
   "review": "Mathlib"
  },
  {
-  "decl": "QuadraticForm.equivalent_weightedSumSquares",
+  "decl": "QuadraticForm.equivalent_weightedSumSquares_of_isAlgClosed",
   "source": "mathlib",
-  "file": "Mathlib/LinearAlgebra/QuadraticForm/IsometryEquiv.lean",
+  "file": "Mathlib/LinearAlgebra/QuadraticForm/AlgClosed.lean",
   "kind": "theorem",
-  "line": 175,
+  "line": 52,
+  "labels": [
+   "thm:classification-of-quadratic-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuadraticForm.finrank_radical_of_equiv_weightedSumSquares",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/QuadraticForm/Radical.lean",
+  "kind": "lemma",
+  "line": 197,
   "labels": [
    "thm:diagonalisation-of-quadratic-forms"
   ],
@@ -85428,24 +85692,25 @@
   "review": "Mathlib"
  },
  {
-  "decl": "QuadraticForm.isometryEquivWeightedSumSquaresWeightedSumSquares",
+  "decl": "QuadraticForm.isometryEquivWeightedSumSquares",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/QuadraticForm/IsometryEquiv.lean",
   "kind": "def",
-  "line": 201,
+  "line": 162,
   "labels": [
-   "thm:diagonalisation-of-quadratic-forms"
+   "thm:diagonalisation-of-quadratic-forms",
+   "thm:sylvester-law-of-inertia"
   ],
   "sha256": null,
   "group": 2,
   "review": "Mathlib"
  },
  {
-  "decl": "QuadraticForm.radical_weightedSumSquares",
+  "decl": "QuadraticForm.isometryEquivWeightedSumSquaresWeightedSumSquares",
   "source": "mathlib",
-  "file": "Mathlib/LinearAlgebra/QuadraticForm/Radical.lean",
-  "kind": "lemma",
-  "line": 183,
+  "file": "Mathlib/LinearAlgebra/QuadraticForm/IsometryEquiv.lean",
+  "kind": "def",
+  "line": 201,
   "labels": [
    "thm:diagonalisation-of-quadratic-forms"
   ],
@@ -85513,6 +85778,19 @@
   "line": 49,
   "labels": [
    "def:quadratic-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuadraticMap.Equivalent.sigNeg_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/QuadraticForm/Signature.lean",
+  "kind": "lemma",
+  "line": 132,
+  "labels": [
+   "thm:classification-of-quadratic-forms"
   ],
   "sha256": null,
   "group": 2,
@@ -98567,6 +98845,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Submodule.iSup_torsionBy_eq_torsionBy_prod",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/Torsion/Basic.lean",
+  "kind": "theorem",
+  "line": 486,
+  "labels": [
+   "prop:kernels-of-coprime-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Submodule.inf_orthogonal_eq_bot",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/Orthogonal.lean",
@@ -99276,6 +99567,19 @@
   "line": 166,
   "labels": [
    "prop:projection-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.supIndep_torsionBy",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/Torsion/Basic.lean",
+  "kind": "theorem",
+  "line": 498,
+  "labels": [
+   "prop:kernels-of-coprime-polynomials"
   ],
   "sha256": null,
   "group": 2,

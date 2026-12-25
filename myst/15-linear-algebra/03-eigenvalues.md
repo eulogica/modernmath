@@ -290,9 +290,13 @@ and the complex numbers.
 
 % formalisation-note
 
-The formalisation links on this page point to the directory `Mathlib/LinearAlgebra` of Mathlib. The characteristic polynomial is in
-`Matrix/Charpoly` (by Kim Morrison, Aaron Anderson, Jalex Stark, Slava Naprienko, and others) for matrices and in `Charpoly`
-(by Riccardo Brasca) for endomorphisms, and the trace is in `Matrix/Trace` and `Trace` (by Johannes Hölzl, Patrick Massot,
-Casper Putz, Anne Baanen, and Antoine Labelle). Eigenvalues and eigenspaces are in `Eigenspace` (by Alexander Bentkamp, Lawrence Wu,
-Johan Commelin, and others). There the eigenspaces are defined for endomorphisms of modules over a commutative ring, as a case of the
-generalised eigenspaces.
+The formalisation links on this page point to the directory `Mathlib/LinearAlgebra` of Mathlib, except for the minimal polynomial,
+which is in `Mathlib/FieldTheory/Minpoly` (by Chris Hughes, Johan Commelin, and Riccardo Brasca), and its existence, which is in
+`Mathlib/RingTheory/IntegralClosure` (by Kenny Lau). The characteristic polynomial is in `Matrix/Charpoly` (by Kim
+Morrison, Aaron Anderson, Jalex Stark, Slava Naprienko, and others) for matrices and in `Charpoly` (by Riccardo Brasca) for
+endomorphisms, and the trace is in `Matrix/Trace` and `Trace` (by Johannes Hölzl, Patrick Massot, Casper Putz, Anne Baanen,
+and Antoine Labelle). The formula for $\det(1+AB)$ is in `Matrix/SchurComplement` (by Alexander Bentkamp, Eric Wieser, Jeremy
+Avigad, and Johan Commelin). Eigenvalues and eigenspaces are in `Eigenspace` (by Alexander Bentkamp, Lawrence Wu, Johan Commelin, and
+others), and two statements on dimensions in `Dimension/Finite` (by Mario Carneiro, Johannes Hölzl, Sander Dahmen, and Kim
+Morrison) and `FiniteDimensional/Lemmas` (by Chris Hughes). In Mathlib the eigenspaces are defined for endomorphisms of modules
+over a commutative ring, as a case of the generalised eigenspaces.
