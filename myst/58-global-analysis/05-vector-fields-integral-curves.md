@@ -319,18 +319,20 @@ maps $c_i=\varphi_i^{-1}\colon\mathbb{R}\to M$ are integral curves of it. We hav
 In a work that was published from his papers in 1862 Jacobi shows for two differential expressions
 $A(f)=\sum_iA_i\,\partial f/\partial x_i$ and $B(f)=\sum_iB_i\,\partial f/\partial x_i$ that
 $A(B(f))-B(A(f))$ contains no second derivatives of $f$ and is again an expression of this form
-(§23 of {cite}`Jacobi1862`). He also states an identity for the brackets of three functions (§26,
-Theorem V of {cite}`Jacobi1862`). Lie and Engel regard expressions such as $A(f)$ as infinitesimal
+(§23 of {cite}`Jacobi1862`). He derives from this the identity
+$[[f,\varphi],\psi]+[[\varphi,\psi],f]+[[\psi,f],\varphi]=0$ for functions of variables $q_i$ and $p_i$, where
+$[R,S]=\sum_i\bigl(\frac{\partial R}{\partial q_i}\frac{\partial S}{\partial p_i}-\frac{\partial R}{\partial p_i}\frac{\partial S}{\partial q_i}\bigr)$
+(§26, Theorem V of {cite}`Jacobi1862`). Lie and Engel regard expressions such as $A(f)$ as infinitesimal
 transformations. In their book of 1888 they introduce a symbol for the bracket $X(Yf)-Y(Xf)$ and
 verify the identity $[[X,Y],Z]+[[Y,Z],X]+[[Z,X],Y]=0$, which they call a special case of the
 identity of Jacobi (§26 of {cite}`LieEngel1888`).
 
-Picard proved in 1890 by successive approximations that a differential equation $y'=f(x,y)$ has a
-solution with a given initial value, if $f$ is continuous and satisfies a Lipschitz condition in
-$y$ (Chapter V, no. 1, pp. 197–200 of {cite}`Picard1890`). Lindelöf treated systems of equations
-in 1894 under the same conditions. He proved that there is at most one solution with given initial
-values, and he derived the existence from the method of Picard (nos. 1 and 2, pp. 118–122 of
-{cite}`Lindelof1894`).
+In 1890 Picard gave a proof by successive approximations of what he calls the fundamental theorem
+on the existence of solutions: the equation $y'=f(x,y)$ has a solution near $x_0$ with a given
+value at $x_0$, if $f$ is continuous and satisfies a Lipschitz condition in $y$ (Chapter V, no. 1,
+pp. 197–200 of {cite}`Picard1890`). Lindelöf treated systems of equations in 1894 under the same
+conditions. He proved that there is at most one solution with given initial values, and he derived
+the existence from the method of Picard (nos. 1 and 2, pp. 118–122 of {cite}`Lindelof1894`).
 
 The proof of the local existence with a contraction of a space of curves and the statement on
 compact sets in {prf:ref}`thm-maximal-integral-curves`(4) are found in the textbook of Lang
