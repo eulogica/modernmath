@@ -746,7 +746,7 @@ thm:bertrand-postulate:
   - decl: Nat.exists_prime_lt_and_le_two_mul
     match: same
     note: >-
-      The hypothesis is n ≠ 0. The last sentence of the theorem is not stated separately.
+      The hypothesis is n ≠ 0. No separate statement of the last sentence of the theorem was found.
     checked: 2026-12-25
 
 # 14 Congruences and primitive roots
@@ -901,10 +901,11 @@ prop:legendre-symbol-properties:
     match: partial
     note: >-
       The first two declarations are (1), and the third one is (2). The next three are for (3). The
-      number of quadratic residues is not stated as such. It is a case of the fourth declaration, on
-      the number of d-th powers in a finite cyclic group, for d = 2 and the group of units of ZMod
-      p. The sixth one says that the sum is 0 in every finite field of odd characteristic. The last
-      three are (4), where the power of −1 is the value of the character ZMod.χ₄ of ZMod 4.
+      number of quadratic residues was not found as a statement of its own. It is a case of the
+      fourth declaration, on the number of d-th powers in a finite cyclic group, for d = 2 and the
+      group of units of ZMod p. The sixth one says that the sum is 0 in every finite field of odd
+      characteristic. The last three are (4), where the power of −1 is the value of the character
+      ZMod.χ₄ of ZMod 4.
     checked: 2026-12-25
   - decl: TauCeti.FiniteField.two_mul_natCard_range_powMonoidHom_two
     source: tauceti
@@ -957,7 +958,10 @@ ex:reciprocity-three-five:
       The first declaration is the last claim of (2), on the quadratic character of 5. The second
       one says that (p*/q) = (q/p) for odd prime numbers p and q, where p* is p if p ≡ 1 modulo 4
       and −p otherwise. For p = 3 it is the equation (−3/q) = (q/3) in (1). The criteria for 3 and
-      −3 by congruences are not stated.
+      −3 by congruences were not found. The declaration ZMod.exists_sq_add_add_one_eq_zero_iff of
+      Tau Ceti says that t² + t + 1 has a root modulo a prime number q if and only if q is not
+      congruent to 2 modulo 3. For q > 3 the criterion for −3 follows from it by completing the
+      square, which is the step that is left.
     checked: 2026-12-25
 
 def:jacobi-symbol:
@@ -1013,8 +1017,8 @@ prop:multiplicative-functions:
     match: partial
     note: >-
       The first two declarations are (1), and the third one is (2). The last one gives the inverse
-      in (3), because f(1) = 1. That the inverse is multiplicative does not seem to be in Mathlib,
-      but it is in Tau Ceti.
+      in (3), because f(1) = 1. That the inverse is multiplicative was not found in Mathlib, but it
+      is in Tau Ceti.
     checked: 2026-12-25
   - decl: ArithmeticFunction.IsMultiplicative.of_mul_eq_one
     source: tauceti
@@ -1054,7 +1058,7 @@ prop:divisor-functions:
     note: >-
       The first three declarations are (1), and the next two are (2), where the factors for σ are
       written as sums of powers of p. The last one is the first equation of (3). The other two
-      equations of (3) are not stated in Mathlib, where the totient function is not an arithmetic
+      equations of (3) were not found in Mathlib, where the totient function is not an arithmetic
       function in the sense of this page. The second one is in Tau Ceti.
     checked: 2026-12-25
   - decl: [ArithmeticFunction.jordanTotient_def, ArithmeticFunction.jordanTotient_apply, ArithmeticFunction.jordanTotient_one_apply]
@@ -1063,7 +1067,7 @@ prop:divisor-functions:
     note: >-
       This is the second equation of (3), φ = μ * ι₁, with the formula for φ(n) as a sum over the
       divisors of n. The function jordanTotient k is μ * ι_k, with values in ℤ, and jordanTotient 1
-      is φ. The equation φ * τ = σ is not stated in either library.
+      is φ. The equation φ * τ = σ was not found in either library.
     checked: 2026-12-25
 
 def:von-mangoldt-function:
@@ -1094,9 +1098,9 @@ thm:euclid-euler:
     match: partial
     note: >-
       The declaration is (1), for every natural number a and every exponent that is not 1. The
-      characterisation of the even perfect numbers in (2) is not in the library itself. It is
-      Theorems100.Nat.even_and_perfect_iff in the file Archive/Wiedijk100Theorems/PerfectNumbers.lean
-      of the repository of Mathlib.
+      characterisation of the even perfect numbers in (2) was not found in the library itself. It is
+      Theorems100.Nat.even_and_perfect_iff in the file
+      Archive/Wiedijk100Theorems/PerfectNumbers.lean of the repository of Mathlib.
     checked: 2026-12-25
 
 # 17 Sums of two and four squares
@@ -1131,8 +1135,8 @@ thm:fermat-two-squares:
     match: partial
     note: >-
       The first declaration says that a prime number that is not congruent to 3 modulo 4 is a sum of
-      two squares. The other implication is a case of the second one. The uniqueness does not seem to
-      be in Mathlib.
+      two squares. The other implication is a case of the second one. The uniqueness was not found
+      in Mathlib.
     checked: 2026-12-25
 
 thm:sums-two-squares:

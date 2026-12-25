@@ -282,17 +282,21 @@ is not a primitive root modulo $n$.
 % history
 
 Dickson reports a rule for finding a number from its remainders modulo $3$, $5$, and $7$ in the
-Chinese work of Sun-Tsu, which he places in about the first century. Beveridge gave the general
-rule for two and for three relatively prime moduli in 1669, and Euler gave it for any number of
-them at the end of a paper for the years 1734 and 1735 (Chapter II, pp. 57–61 of
-{cite}`Dickson1920`; pp. 19–20 of {cite}`Euler1849`). Gauss treats arbitrary moduli, then moduli
-that are relatively prime in pairs, and the same rule for them (Arts. 32–36 of {cite}`Gauss1801`).
+Chinese work of Sun-Tsu, which he places in about the first century. He attributes the extension
+of the rule to moduli that need not be relatively prime to Yih-hing, a priest of the early eighth
+century, and he describes the method that Ch'in Chiu-shao gave in about 1247 for any number of
+moduli that are relatively prime in pairs. In Europe, a German manuscript of the fifteenth century
+proved a corresponding general rule, Beveridge gave the rule for two and for three relatively
+prime moduli in 1669, and Euler gave it for any number of them at the end of a paper for the years
+1734 and 1735 (Chapter II, pp. 57–61 of {cite}`Dickson1920`; pp. 19–20 of {cite}`Euler1849`).
+Gauss treats arbitrary moduli, then moduli that are relatively prime in pairs, and the same rule
+for them (Arts. 32–36 of {cite}`Gauss1801`).
 
 Fermat stated in a letter of 1640 that a prime number $p$ divides $a^{p-1}-1$ if it does not
 divide $a$. The first published proof is the one of Euler in a volume for the year 1736, and later
 he extended the theorem to all moduli $n$. For this he studied the number $\varphi(n)$ in a paper
 for the years 1760 and 1761, with the rule for products and the value at prime powers (Chapter
-III, pp. 59–61, and Chapter V, p. 113 of {cite}`Dickson1919`; pp. 21–23 and 279–280 of
+III, pp. 59–61, and Chapter V, p. 113 of {cite}`Dickson1919`; pp. 21–23, 277, and 279–280 of
 {cite}`Euler1849`). The notation $\varphi$ is due to Gauss, who also proved
 {prf:ref}`prop-totient-values`(4) (Arts. 38 and 39 of {cite}`Gauss1801`). Lagrange reports that he
 found the theorem on $(p-1)!$ in a book of Waring of 1770, and he gave the first proof and the

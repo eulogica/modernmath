@@ -132,8 +132,8 @@ has the value $\mu(\frac nd)$ at $(d,n)$ if $d$ divides $n$. We regard $\mu$ as 
 (1) Let $m$ and $n$ be coprime positive integers. If one of them is divisible by the square of a prime number, so is $mn$. If they are
 products of $r$ and $s$ different prime numbers, then $mn$ is a product of $r+s$ different prime numbers. If $mn$ is divisible by $p^2$,
 then $p^2$ divides $m$ or $n$, because $v_p(m)+v_p(n)\geq2$ and one of the two valuations is $0$ ({prf:ref}`prop-valuation-rules`).
-So $\mu$ is multiplicative. The other claims are the case $f=\iota_0$ of (2), because the product
-$\prod_{p\mid n}(1-1)$ is $1$ for $n=1$ and $0$ for $n\geq2$, when $n$ has a prime divisor ({prf:ref}`prop-least-prime-divisor`).
+So $\mu$ is multiplicative. The other claims are the case $f=\iota_0$ of (2): the product $\prod_{p\mid n}(1-1)$ is $1$ for $n=1$,
+and it is $0$ for $n\geq2$, because then $n$ has a prime divisor ({prf:ref}`prop-least-prime-divisor`).
 
 (2) The pointwise product $\mu f$ is multiplicative, because $\mu$ and $f$ are, and so is $\mu f*\iota_0$ by
 {prf:ref}`prop-multiplicative-functions`(2). Its value at $p^k$ with $k\geq1$ is $\sum_{i=0}^k\mu(p^i)f(p^i)=1-f(p)$. So
@@ -244,11 +244,11 @@ give the perfect numbers $6$, $28$, $496$, and $8128$.
 % history
 
 Euclid proved that $2^{k-1}(2^k-1)$ is perfect if $2^k-1$ is a prime number, which he writes as
-the sum $1+2+\dots+2^{k-1}$ (Book IX, Proposition 36, p. 421 of {cite}`EuclidHeath1908`). Fermat
-stated in a letter to Mersenne of 1640 that $2^n-1$ is composite if $n$ is composite. Descartes
-wrote in 1638 that he could prove that every even perfect number has this form. The proof of Euler
-was published after his death, and the short proof given here is due to Dickson (Chapter I, pp.
-12, 19, and 30 of {cite}`Dickson1919`).
+the sum $1+2+\dots+2^{k-1}$ (Book IX, Proposition 36, p. 421 of {cite}`EuclidHeath1908`).
+Descartes wrote in 1638 that he could prove that every even perfect number has this form. The
+proof of Euler was published after his death, and the short proof given here is due to Dickson.
+Fermat stated in a letter to Mersenne of 1640 that $2^n-1$ is composite if $n$ is composite
+(Chapter I, pp. 12, 19, and 30 of {cite}`Dickson1919`).
 
 The rule for the totient function of a product goes back to Euler (Chapter V, p. 113 of
 {cite}`Dickson1919`). Möbius introduced in 1832 the coefficients $\mu(n)$. He looked for the
@@ -271,9 +271,9 @@ Most results of this page are formalised in Mathlib, in the folder `Mathlib/Numb
 `Defs.lean`, `Misc.lean`, `Moebius.lean`, and `Zeta.lean` are by Aaron Anderson, and `VonMangoldt.lean`
 is by Bhavik Mehta. An arithmetic function in Mathlib is a function on the natural numbers with $f(0)=0$. Perfect numbers are defined in
 `Mathlib/NumberTheory/Divisors.lean` by Aaron Anderson. {prf:ref}`thm-euclid-euler`(1) is in
-`Mathlib/NumberTheory/Fermat.lean` by Moritz Firsching and Ralf Stephan. The characterisation of the even perfect numbers is not in
-the library itself, but it is proved in the file `Archive/Wiedijk100Theorems/PerfectNumbers.lean` of its repository, by Aaron
-Anderson. That the inverse of a multiplicative function is multiplicative does not seem to be in Mathlib, but it is formalised in Tau Ceti
+`Mathlib/NumberTheory/Fermat.lean` by Moritz Firsching and Ralf Stephan. The characterisation of the even perfect numbers was not
+found in the library itself, but it is proved in the file `Archive/Wiedijk100Theorems/PerfectNumbers.lean` of its repository, by
+Aaron Anderson. That the inverse of a multiplicative function is multiplicative was not found in Mathlib, but it is formalised in Tau Ceti
 by the Tau Ceti contributors, in `Inverse.lean` in the folder `TauCeti/NumberTheory/ArithmeticFunction`. The equation
 $\varphi=\mu*\iota_1$ in {prf:ref}`prop-divisor-functions`(3) is in `JordanTotient.lean` in the same folder. The equation
-$\varphi*\tau=\sigma$ does not seem to be stated in either library.
+$\varphi*\tau=\sigma$ was not found in either library.

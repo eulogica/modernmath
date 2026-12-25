@@ -237,14 +237,20 @@ sum of two or three squares that are not all divisible by it, but did not succee
 the proof. The memoir of Lagrange contains the first published proof (pp. 189–201 of
 {cite}`Lagrange1772Quatre`; Preface, p. x of {cite}`Dickson1920`). A simpler proof was published
 by Euler in the next year, and the proof of {prf:ref}`thm-lagrange-four-squares` given here is in
-the main his: he reduces the four numbers modulo the cofactor of the prime number, treats the case
-that all four are odd separately, and descends with the identity of
+the main his: he reduces the four numbers modulo the cofactor of the divisor, treats the case that
+all four are odd separately, and descends with the identity of
 {prf:ref}`lem-square-sum-identities`(2) (pp. 543–544 of {cite}`Euler1849`; Chapter VIII, p. 281 of
-{cite}`Dickson1920`). Lagrange, and Euler for $a=-1$, prove
-{prf:ref}`lem-two-squares-modulo-prime` in other ways. Dickson reports the counting of residue
-classes for Cauchy, in 1813, and for Minding, in 1832 (Chapter VIII, pp. 285–286 of
-{cite}`Dickson1920`). Girard remarked that some numbers, such as $7$, $15$, $23$, and $28$, are
-not sums of three squares (Chapter VIII, p. 276 of {cite}`Dickson1920`).
+{cite}`Dickson1920`). Lagrange proves {prf:ref}`lem-two-squares-modulo-prime`, for $a$ not
+divisible by $p$, in another way (pp. 198–200 of {cite}`Lagrange1772Quatre`). Euler proves it for
+$a=-1$. He also gives an argument for all $a$ that are not divisible by $p$, in which he does not
+consider the case that one of the two squares is divisible by $p$ (Theorems 5 and 6, pp. 544–548
+of {cite}`Euler1849`). Dickson reports the counting of residue classes for Cauchy, in 1813, and
+for Minding, in 1832 (Chapter VIII, pp. 285–286 of {cite}`Dickson1920`). Girard remarked that some
+numbers, such as $7$, $15$, $23$, and $28$, are not sums of three squares (Chapter VIII, p. 276 of
+{cite}`Dickson1920`). According to Dickson, Diophantus stated in effect that no number of the form
+$8j+7$ is a sum of three squares, and Fermat gave in effect the criterion that a number is a sum
+of three squares if and only if it is not of the form $4^k(8j+7)$ (Preface, p. ix of
+{cite}`Dickson1920`).
 
 % formalisation-note
 
@@ -252,7 +258,7 @@ The results on sums of two squares are formalised in `Mathlib/NumberTheory/SumTw
 theorem on prime numbers is derived there from the factorisation in the ring of the Gaussian integers. Another proof of it, by involutions
 of a finite set, is in the file `Archive/ZagierTwoSquares.lean` of the repository of Mathlib, by Jeremy Tan and Thomas Browning. The
 four-square theorem is formalised in `Mathlib/NumberTheory/SumFourSquares.lean` by Chris Hughes, with the proof that is given here.
-{prf:ref}`lem-thue` does not seem to be in Mathlib, but it is formalised in Tau Ceti by the Tau Ceti contributors, in
-`TauCeti/Data/ZMod/Thue.lean`. Three results do not seem to be in either library: that the two integers in
+{prf:ref}`lem-thue` was not found in Mathlib, but it is formalised in Tau Ceti by the Tau Ceti contributors, in
+`TauCeti/Data/ZMod/Thue.lean`. Three results were not found in either library: that the two integers in
 {prf:ref}`prop-primitive-two-squares` can be chosen coprime, the uniqueness in {prf:ref}`thm-fermat-two-squares`, and
 {prf:ref}`prop-not-three-squares`.

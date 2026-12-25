@@ -274,9 +274,9 @@ Most results of this page are formalised in Mathlib, in the folder `Mathlib/Numb
 symbol and the law of quadratic reciprocity are in the files `Basic.lean` and `QuadraticReciprocity.lean` by Chris Hughes and
 Michael Stoll, and the lemmas of Gauss and Eisenstein are in `GaussEisensteinLemmas.lean` by Chris Hughes. The proof of the law in
 Mathlib uses Gauss sums instead of these lemmas. The Jacobi symbol is in `JacobiSymbol.lean` by Michael Stoll, Thomas Zhu, and Mario
-Carneiro. The number of quadratic residues in {prf:ref}`prop-legendre-symbol-properties`(3) does not seem to be stated in Mathlib,
-where it is a case of a theorem on the powers in a finite cyclic group. It is formalised in Tau Ceti by the Tau Ceti contributors, for all
-finite fields of odd characteristic, in `TauCeti/FieldTheory/Finite/EulerCriterion.lean`. Two claims of
+Carneiro. The number of quadratic residues in {prf:ref}`prop-legendre-symbol-properties`(3) was not found as a statement of its own
+in Mathlib, where it is a case of a theorem on the powers in a finite cyclic group. It is formalised in Tau Ceti by the Tau Ceti
+contributors, for all finite fields of odd characteristic, in `TauCeti/FieldTheory/Finite/EulerCriterion.lean`. Two claims of
 {prf:ref}`ex-reciprocity-three-five` are also in Tau Ceti, in the folder `TauCeti/NumberTheory`: the quadratic character of $5$ in
 `LegendreSymbol/Five.lean`, and the equation $\bigl(\frac{-3}p\bigr)=\bigl(\frac p3\bigr)$, as a case of a general one, in
 `Multiquadratic/Legendre/PrimeDiscriminant/Basic.lean`.
