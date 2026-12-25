@@ -33,6 +33,9 @@ $\{X\leq x\}$, $\{X<Y\}$, and so on. The intersection of events is also written 
 $P(X\in B,\,Y\in C)$. A product over the empty set of indices is $1$, and an intersection of events
 over the empty set of indices is $\Omega$.
 
+(sec-random-variables-distributions)=
+## Random variables and their distributions
+
 :::{prf:definition} Probability spaces and random variables
 :label: def-probability-space
 
@@ -95,6 +98,9 @@ probability space, and the identity map of $\mathbb{R}$ is a random variable on 
 function $F$.
 :::
 
+(sec-conditional-probability)=
+## Conditional probability
+
 :::{prf:definition} Conditional probability
 :label: def-conditional-probability
 
@@ -127,6 +133,9 @@ By definition $P(A\mid B_n)P(B_n)=P(A\cap B_n)$, and $A$ is the disjoint union o
 $A\cap B_n$; this gives (1). In (2) the numerator is $P(A\cap B_k)$, and the denominator is $P(A)$ by
 (1).
 :::
+
+(sec-independent-events-variables)=
+## Independence
 
 :::{prf:definition} Independence
 :label: def-independence
@@ -248,6 +257,9 @@ applies.
 (2) We have $\{f_i\circ X_i\in B\}=\{X_i\in f_i^{-1}(B)\}$, so
 $\sigma(f_i\circ X_i)\subseteq\sigma(X_i)$.
 :::
+
+(sec-tail-events-zero-one-laws)=
+## Tail events and zero-one laws
 
 :::{prf:definition} Tail events
 :label: def-tail-sigma-algebra

@@ -92,6 +92,10 @@ NAMED = {
     "Fell point": "a point of the spectrum of a C*-algebra; the word after the name is also a verb",
     "Pedersen point": "in the name of a rank of C*-algebras",
     "Stone point": "a point of a Stone space",
+    "Cauchy--Schwarz": "the name of the inequality, often without that word",
+    "Gauss--Bonnet": "the name of the formula",
+    "Gauss–Bonnet": "the same, in the MyST version",
+    "Perron's method": "the name of a method for the Dirichlet problem; the word after the name is also one for writings",
     "right Ore": "a domain is right Ore",
     "is McDuff": "a factor is McDuff",
     "weakly Lindelöf determined": "the name of a class of Banach spaces",
@@ -180,7 +184,7 @@ class Names:
             said = m.group(0).replace("\u200b", "")
             own = re.match(r"(?:'s?|’s?)(?=\W)", rest)
             after = rest[own.end():] if own else rest
-            nxt = re.match(r"\s*(?:\([^()]{0,40}\)\s*)?([A-Za-z]+|·|--?-?\w+)?", after).group(1)
+            nxt = re.match(r"\s*(?:\([^()]{0,40}\)\s*)?([A-Za-z]+|·|(?:--?-?|–)\w+)?", after).group(1)
             alone = nxt is None
             low = (nxt or "").lower()
             single = re.split(r"\W+", said)[-1]

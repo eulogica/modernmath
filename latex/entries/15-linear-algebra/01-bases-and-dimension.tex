@@ -29,6 +29,8 @@ multiples. The cardinality $|X|$ of a set $X$ is that of Definition~\ref{def:car
 cardinals are those of Definition~\ref{def:cardinal-operations}. For finite sets they are the number of
 elements and the usual sum.
 
+\subsection{Linear independence and bases}\label{sec:linear-independence-bases}
+
 \begin{definition}[Linear independence, spanning sets, and bases]\label{def:vector-space-basis}
 \source{\cite[Chapter~III, Section~5]{Lang2002}; \cite[Chapter~2]{Axler2015}}
 Let $V$ be a vector space over $K$ and let $S$ be a subset of $V$. A \emph{linear combination} of $S$ is a vector
@@ -101,6 +103,8 @@ Lemma~\ref{lem:adding-a-vector}. So $\operatorname{span}(B)$ contains $\operator
 basis. The other statements are the cases $L=\varnothing$ and $E=V$.
 \end{proof}
 
+\subsection{Linear maps and complements}\label{sec:linear-maps-complements}
+
 \begin{proposition}[Linear maps and bases]\label{prop:linear-maps-on-a-basis}
 \uses{def:vector-space-basis}
 \source{\cite[Result~3.5]{Axler2015}; \cite[Chapter~III, Theorem~4.1 and Corollaries~4.2 and~4.3]{Lang2002}}
@@ -141,6 +145,8 @@ Proposition~\ref{prop:linear-maps-on-a-basis}, and it is contained in a basis $C
 $b\in B$ and $S(c)=0$ for $c\in C\setminus T(B)$. If $T$ is surjective, let $C$ be a basis of $W$ and let $S$ be the linear map that
 takes each $c\in C$ to a chosen $v\in V$ with $T(v)=c$. In both cases the composition is the identity on a basis.
 \end{proof}
+
+\subsection{The dimension of a vector space}\label{sec:dimension-of-a-vector-space}
 
 \begin{lemma}[Exchange lemma]\label{lem:steinitz-exchange}
 \uses{def:vector-space-basis}
@@ -211,6 +217,8 @@ An isomorphism takes a basis to a basis by Proposition~\ref{prop:linear-maps-on-
 $W$ with $|B|=|C|$, and let $f\colon B\to C$ be a bijection. By the same proposition $f$ extends to an isomorphism from $V$ to $W$. The
 last statement follows from Example~\ref{ex:vector-space-examples}.
 \end{proof}
+
+\subsection{Subspaces and the rank--nullity theorem}\label{sec:subspaces-rank-nullity}
 
 \begin{proposition}[Dimension and subspaces]\label{prop:dimension-of-subspaces}
 \uses{def:dimension}
