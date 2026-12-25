@@ -16,8 +16,7 @@ Its pages treat linear recurrence sequences. In the sub-area 39Axx, a linear rec
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/39-XX/) shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed at the foot of the page.
+with its sub-areas and subjects.
 
 ```{toctree}
 :maxdepth: 1
