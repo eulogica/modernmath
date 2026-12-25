@@ -2569,6 +2569,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AlgCat.tensorAlgebra",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Category/AlgCat/TensorAlgebra.lean",
+  "kind": "def",
+  "line": 36,
+  "labels": [
+   "thm:tensor-algebra-universal-property"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AlgEquiv.lpBCF",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Lp/LpEquiv.lean",
@@ -2628,6 +2641,32 @@
   "line": 430,
   "labels": [
    "prop:spectrum-homomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AlgHom.liftEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/TensorProduct/Basic.lean",
+  "kind": "def",
+  "line": 711,
+  "labels": [
+   "prop:tensor-product-of-algebras-isomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AlgHom.liftEquiv_tmul",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/TensorProduct/Basic.lean",
+  "kind": "lemma",
+  "line": 723,
+  "labels": [
+   "prop:tensor-product-of-algebras-isomorphisms"
   ],
   "sha256": null,
   "group": 2,
@@ -2963,19 +3002,6 @@
   "review": "Mathlib"
  },
  {
-  "decl": "Algebra.TensorProduct.ext_ring",
-  "source": "mathlib",
-  "file": "Mathlib/RingTheory/TensorProduct/Basic.lean",
-  "kind": "lemma",
-  "line": 730,
-  "labels": [
-   "prop:tensor-product-of-algebras-isomorphisms"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
   "decl": "Algebra.TensorProduct.includeLeft",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/TensorProduct/Basic.lean",
@@ -3041,19 +3067,6 @@
   "review": "Mathlib"
  },
  {
-  "decl": "Algebra.TensorProduct.leftAlgebra",
-  "source": "mathlib",
-  "file": "Mathlib/RingTheory/TensorProduct/Basic.lean",
-  "kind": "instance",
-  "line": 230,
-  "labels": [
-   "prop:tensor-product-of-algebras-isomorphisms"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
   "decl": "Algebra.TensorProduct.lid",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/TensorProduct/Maps.lean",
@@ -3073,7 +3086,6 @@
   "kind": "def",
   "line": 151,
   "labels": [
-   "prop:tensor-product-of-algebras-isomorphisms",
    "thm:tensor-product-of-algebras-universal-property"
   ],
   "sha256": null,
@@ -3297,7 +3309,8 @@
   "line": 786,
   "labels": [
    "prop:alternating-characterisations",
-   "prop:alternating-maps"
+   "prop:alternating-maps",
+   "thm:exterior-product-linear-independence"
   ],
   "sha256": null,
   "group": 2,
@@ -16931,7 +16944,34 @@
   "kind": "def",
   "line": 327,
   "labels": [
+   "prop:clifford-exterior-isomorphism",
    "thm:clifford-algebra-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CliffordAlgebra.changeForm_one",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/CliffordAlgebra/Contraction.lean",
+  "kind": "theorem",
+  "line": 270,
+  "labels": [
+   "prop:clifford-exterior-isomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CliffordAlgebra.changeForm_ι_mul",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/CliffordAlgebra/Contraction.lean",
+  "kind": "theorem",
+  "line": 278,
+  "labels": [
+   "prop:clifford-exterior-isomorphism"
   ],
   "sha256": null,
   "group": 2,
@@ -17087,6 +17127,7 @@
   "kind": "theorem",
   "line": 182,
   "labels": [
+   "prop:clifford-algebra-relations",
    "thm:clifford-algebra-universal-property"
   ],
   "sha256": null,
@@ -17354,13 +17395,27 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CliffordAlgebraDualNumber.equiv",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/CliffordAlgebra/Equivs.lean",
+  "kind": "def",
+  "line": 347,
+  "labels": [
+   "ex:clifford-algebras-rank-one"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CliffordAlgebraQuaternion.equiv",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/CliffordAlgebra/Equivs.lean",
   "kind": "def",
   "line": 316,
   "labels": [
-   "ex:clifford-algebras-rank-two"
+   "ex:clifford-algebras-rank-two",
+   "prop:even-clifford-algebra"
   ],
   "sha256": null,
   "group": 2,
@@ -18891,6 +18946,19 @@
   "line": 770,
   "labels": [
    "thm:holomorphic-analytic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.basisOneI",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Complex/Module.lean",
+  "kind": "def",
+  "line": 143,
+  "labels": [
+   "ex:extension-of-scalars"
   ],
   "sha256": null,
   "group": 2,
@@ -71267,7 +71335,9 @@
   "kind": "theorem",
   "line": 119,
   "labels": [
-   "prop:quadratic-and-bilinear-forms"
+   "prop:clifford-exterior-isomorphism",
+   "prop:quadratic-and-bilinear-forms",
+   "thm:clifford-algebra-basis"
   ],
   "sha256": null,
   "group": 2,
@@ -86529,6 +86599,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.Basis.dualBasis_apply_self",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Basis.lean",
+  "kind": "theorem",
+  "line": 136,
+  "labels": [
+   "prop:dual-of-tensor-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Module.Basis.ext",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Basis/Defs.lean",
@@ -86705,6 +86788,7 @@
   "kind": "theorem",
   "line": 48,
   "labels": [
+   "prop:dual-of-tensor-product",
    "thm:tensor-product-free-modules"
   ],
   "sha256": null,
@@ -125379,6 +125463,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TensorAlgebra.adjoin_range_ι",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/TensorAlgebra/Basic.lean",
+  "kind": "theorem",
+  "line": 215,
+  "labels": [
+   "thm:tensor-algebra-universal-property"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TensorAlgebra.equivDirectSum",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/TensorAlgebra/ToTensorPower.lean",
@@ -125462,6 +125559,19 @@
   "file": "Mathlib/LinearAlgebra/TensorAlgebra/Basic.lean",
   "kind": "theorem",
   "line": 161,
+  "labels": [
+   "thm:tensor-algebra-universal-property"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorAlgebra.range_lift",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/TensorAlgebra/Basic.lean",
+  "kind": "theorem",
+  "line": 224,
   "labels": [
    "thm:tensor-algebra-universal-property"
   ],
@@ -125561,6 +125671,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TensorProduct.AlgebraTensorModule.distribBaseChange_tmul",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/TensorProduct/Tower.lean",
+  "kind": "theorem",
+  "line": 458,
+  "labels": [
+   "prop:extension-of-scalars"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TensorProduct.adjoint_map",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
@@ -125646,6 +125769,19 @@
   "line": 355,
   "labels": [
    "prop:tensor-canonical-unitaries"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.comm_tmul",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/TensorProduct/Basic.lean",
+  "kind": "theorem",
+  "line": 269,
+  "labels": [
+   "prop:tensor-product-isomorphisms"
   ],
   "sha256": null,
   "group": 2,
@@ -125788,6 +125924,7 @@
   "kind": "def",
   "line": 132,
   "labels": [
+   "ex:extension-of-scalars",
    "thm:tensor-product-free-modules"
   ],
   "sha256": null,
@@ -125801,6 +125938,7 @@
   "kind": "lemma",
   "line": 165,
   "labels": [
+   "ex:extension-of-scalars",
    "thm:tensor-product-free-modules"
   ],
   "sha256": null,
@@ -125948,6 +126086,19 @@
   "line": 385,
   "labels": [
    "prop:tensor-canonical-unitaries"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.lid_tmul",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/TensorProduct/Associator.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "prop:tensor-product-isomorphisms"
   ],
   "sha256": null,
   "group": 2,
@@ -149570,6 +149721,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "exteriorPower.coe_map",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/ExteriorPower/Basic.lean",
+  "kind": "theorem",
+  "line": 308,
+  "labels": [
+   "thm:exterior-algebra-universal-property"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "exteriorPower.finrank_eq",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/ExteriorPower/Basis.lean",
@@ -161384,11 +161548,11 @@
   "review": "Mathlib"
  },
  {
-  "decl": "rank_tensorProduct'",
+  "decl": "rank_tensorProduct",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Dimension/Constructions.lean",
   "kind": "theorem",
-  "line": 363,
+  "line": 354,
   "labels": [
    "cor:tensor-product-vector-spaces"
   ],
@@ -166446,6 +166610,7 @@
   "kind": "theorem",
   "line": 138,
   "labels": [
+   "prop:clifford-exterior-isomorphism",
    "thm:clifford-algebra-basis"
   ],
   "sha256": null,
@@ -166472,6 +166637,20 @@
   "kind": "theorem",
   "line": 301,
   "labels": [
+   "thm:clifford-algebra-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CliffordAlgebra.instFree",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/CliffordAlgebra/Dimension.lean",
+  "kind": "instance",
+  "line": 130,
+  "labels": [
+   "prop:clifford-exterior-isomorphism",
    "thm:clifford-algebra-basis"
   ],
   "sha256": null,
@@ -167462,6 +167641,19 @@
   "line": 373,
   "labels": [
    "prop:transitive-actions-cosets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ExteriorAlgebra.ιMulti_mem_span_of_mem_span",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/ExteriorAlgebra/Subspace.lean",
+  "kind": "theorem",
+  "line": 44,
+  "labels": [
+   "thm:exterior-product-linear-independence"
   ],
   "sha256": null,
   "group": 2,
@@ -169690,6 +169882,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Module.Basis.symmetricAlgebraHomogeneous",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/SymmetricAlgebra/BasisComparison.lean",
+  "kind": "def",
+  "line": 195,
+  "labels": [
+   "thm:symmetric-algebra-of-free-module"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Module.Basis.toMatrix_exteriorPower_map",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/ExteriorPower/Basis.lean",
@@ -169945,6 +170150,32 @@
   "line": 93,
   "labels": [
    "cor:index-homotopy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "PiTensorProduct.finSnocEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/PiTensorProduct/Fin.lean",
+  "kind": "def",
+  "line": 98,
+  "labels": [
+   "prop:tensor-product-isomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "PiTensorProduct.finSnocEquiv_tmul",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/PiTensorProduct/Fin.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "prop:tensor-product-isomorphisms"
   ],
   "sha256": null,
   "group": 2,
@@ -173707,6 +173938,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.CliffordAlgebra.evenProdSMulSqEquiv_symm_ι",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/CliffordAlgebra/Even/Scaling.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "prop:even-clifford-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Complex.iSup_norm_sphere_le_rpow_mul_rpow",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/Annulus/ThreeCircles.lean",
@@ -173949,6 +174193,32 @@
   "line": 121,
   "labels": [
    "ex:integral-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.DeligneTorus.tautologicalSplitting",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/AlgebraicGroup/DeligneTorus/Tautological.lean",
+  "kind": "def",
+  "line": 186,
+  "labels": [
+   "ex:tensor-products-of-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.DeligneTorus.tautologicalSplitting_tmul",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/AlgebraicGroup/DeligneTorus/Tautological.lean",
+  "kind": "theorem",
+  "line": 190,
+  "labels": [
+   "ex:tensor-products-of-fields"
   ],
   "sha256": null,
   "group": 2,
@@ -174425,11 +174695,11 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "TauCeti.ExteriorAlgebra.contractLeft_ιMulti",
+  "decl": "TauCeti.ExteriorAlgebra.contractLeft_mem_exteriorPower",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/ExteriorAlgebra/Contraction.lean",
   "kind": "theorem",
-  "line": 434,
+  "line": 404,
   "labels": [
    "prop:contraction-exterior-algebra"
   ],
@@ -174438,13 +174708,13 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "TauCeti.ExteriorAlgebra.finrank_eq_two_pow",
+  "decl": "TauCeti.ExteriorAlgebra.contractLeft_ιMulti",
   "source": "tauceti",
-  "file": "TauCeti/LinearAlgebra/ExteriorAlgebra/Dimension.lean",
+  "file": "TauCeti/LinearAlgebra/ExteriorAlgebra/Contraction.lean",
   "kind": "theorem",
-  "line": 82,
+  "line": 434,
   "labels": [
-   "thm:exterior-power-basis"
+   "prop:contraction-exterior-algebra"
   ],
   "sha256": null,
   "group": 2,
@@ -180682,6 +180952,21 @@
   "kind": "def",
   "line": 176,
   "labels": [
+   "cor:clifford-algebra-hyperbolic-ring",
+   "thm:clifford-algebra-hyperbolic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SpinPolarizationData.cliffordEquivEnd_apply",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Spin/Structure.lean",
+  "kind": "theorem",
+  "line": 182,
+  "labels": [
+   "cor:clifford-algebra-hyperbolic-ring",
    "thm:clifford-algebra-hyperbolic"
   ],
   "sha256": null,
@@ -180695,6 +180980,7 @@
   "kind": "def",
   "line": 190,
   "labels": [
+   "cor:clifford-algebra-hyperbolic-ring",
    "thm:clifford-algebra-hyperbolic"
   ],
   "sha256": null,
@@ -180708,6 +180994,7 @@
   "kind": "def",
   "line": 82,
   "labels": [
+   "cor:clifford-algebra-hyperbolic-ring",
    "thm:clifford-algebra-hyperbolic"
   ],
   "sha256": null,
@@ -181112,6 +181399,19 @@
   "line": 90,
   "labels": [
    "thm:symmetric-algebra-of-free-module"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SymmetricAlgebra.map_mem_homogeneousSubmodule",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/SymmetricAlgebra/Semilinear.lean",
+  "kind": "theorem",
+  "line": 159,
+  "labels": [
+   "thm:symmetric-algebra-universal-property"
   ],
   "sha256": null,
   "group": 2,
@@ -187518,19 +187818,6 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "TauCeti.complexTensorProductEquivProd",
-  "source": "tauceti",
-  "file": "TauCeti/RingTheory/TensorProduct/Complex.lean",
-  "kind": "def",
-  "line": 135,
-  "labels": [
-   "ex:tensor-products-of-fields"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
   "decl": "TauCeti.contDiffOn_one_of_hasDerivAt_single",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Calculus/FDeriv/PartialDerivatives.lean",
@@ -189072,6 +189359,20 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.gradedTensorGrading",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/GradedAlgebra/TensorProduct.lean",
+  "kind": "def",
+  "line": 275,
+  "labels": [
+   "def:graded-tensor-product",
+   "thm:clifford-algebra-orthogonal-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.groupCohomology.map_eq_id_of_inner",
   "source": "tauceti",
   "file": "TauCeti/RepresentationTheory/Homological/GroupCohomology/InnerConjugation.lean",
@@ -189958,6 +190259,20 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.instGradedAlgebraGradedTensorGrading",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/GradedAlgebra/TensorProduct.lean",
+  "kind": "instance",
+  "line": 359,
+  "labels": [
+   "def:graded-tensor-product",
+   "thm:clifford-algebra-orthogonal-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.instSeparatingDualOfLocallyConvexSpace",
   "source": "tauceti",
   "file": "TauCeti/Analysis/LocallyConvex/Separation.lean",
@@ -190186,6 +190501,19 @@
   "line": 129,
   "labels": [
    "prop:dirichlet-faces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isAddTorsion_iff_subsingleton_rat_tensorProduct",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Module/Torsion/Localization.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "ex:tensor-products-of-cyclic-groups"
   ],
   "sha256": null,
   "group": 2,
@@ -191927,6 +192255,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.not_isReduced_tensorProduct_of_pow_char_mem_range",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/TensorProduct/Reduced.lean",
+  "kind": "theorem",
+  "line": 263,
+  "labels": [
+   "ex:tensor-products-of-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.not_isSmooth_eZero",
   "source": "tauceti",
   "file": "TauCeti/SetTheory/Descriptive/EZero.lean",
@@ -192454,7 +192795,8 @@
   "kind": "def",
   "line": 1037,
   "labels": [
-   "ex:clifford-algebras-rank-two"
+   "ex:clifford-algebras-rank-two",
+   "prop:even-clifford-algebra"
   ],
   "sha256": null,
   "group": 2,
@@ -192958,6 +193300,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.spinAction_ι_contract",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Spin/Polarization/CliffordAction.lean",
+  "kind": "theorem",
+  "line": 276,
+  "labels": [
+   "thm:clifford-algebra-hyperbolic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.spinAction_ι_wedge",
   "source": "tauceti",
   "file": "TauCeti/RepresentationTheory/Spin/Polarization/CliffordAction.lean",
@@ -193226,6 +193581,33 @@
   "labels": [
    "def:kleinian-thick-part",
    "def:thick-part"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.tmul_mem_gradedTensorGrading",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/GradedAlgebra/TensorProduct.lean",
+  "kind": "theorem",
+  "line": 285,
+  "labels": [
+   "def:graded-tensor-product",
+   "thm:clifford-algebra-orthogonal-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.tmul_one_add_smul_one_tmul_ne_zero",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/TensorProduct/IsDomain.lean",
+  "kind": "theorem",
+  "line": 212,
+  "labels": [
+   "ex:tensor-products-of-fields"
   ],
   "sha256": null,
   "group": 2,

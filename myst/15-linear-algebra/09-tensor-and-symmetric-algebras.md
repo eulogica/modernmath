@@ -235,6 +235,10 @@ $1\otimes x$ have degree $1$ on both sides, so $h$ and $k$ respect the degrees. 
 $R'\otimes_RS(M)$ are commutative.
 :::
 
+For the enveloping algebras of Lie algebras the statements that correspond to {prf:ref}`prop-symmetric-algebra-direct-sum` and to the
+second isomorphism of {prf:ref}`prop-tensor-algebra-extension-of-scalars` are {prf:ref}`cor-enveloping-functor`(3) and (4). For
+Lie algebras with the bracket $0$ they are these two statements, without the degrees.
+
 % history
 
 The page follows Sections 7 and 8 of Chapter XVI of the book of Lang {cite:p}`Lang2002` and
@@ -242,18 +246,21 @@ Section 3.9 of the book of Jacobson {cite:p}`Jacobson1989`, which treats the ten
 symmetric algebra, the exterior algebra, and the enveloping algebras of Lie algebras as quotients
 of tensor algebras. Lang describes the symmetric powers by their universal property for symmetric
 multilinear maps, and Jacobson the symmetric algebra by its universal property for maps into
-commutative algebras. Free algebras and polynomial rings in infinitely many variables are obtained
-from the tensor algebra in Section B-5.4 of the book of Rotman {cite:p}`Rotman2015`. Lang and
-Rowen (Section 1.9 of {cite}`Rowen1991`) consider gradings by a monoid. The formulas for extension
-of scalars and for the symmetric algebra of a direct sum are in Section A2.3 of the book of
-Eisenbud {cite:p}`Eisenbud1995`.
+commutative algebras. Free algebras and polynomial rings are obtained from the tensor algebra in
+the section *Tensor Algebra* of Chapter B-5 of the book of Rotman (pp. 556–559 of
+{cite}`Rotman2015`). Lang and Rowen (Section 1.9 of {cite}`Rowen1991`) consider gradings by a
+monoid. The formulas for extension of scalars and for the symmetric algebra of a direct sum are in
+Section A2.3 of the book of Eisenbud {cite:p}`Eisenbud1995`. The places named here do not say who
+first considered the tensor algebra or the symmetric algebra of a module, and no other source that
+says it was found.
 
 % formalisation-note
 
 The formalisation links to Mathlib on this page point to the directories `Mathlib/LinearAlgebra` and
 `Mathlib/RingTheory/GradedAlgebra`. Graded algebras are in `Basic` (by Eric Wieser, Kevin Buzzard, Jujian Zhang, and
 Fangming Li) of the second directory. The tensor algebra is in `TensorAlgebra/Basic` (by Adam Topaz), where it is defined as a
-quotient of a free algebra. Its grading, the comparison with the tensor powers, and its basis for a free module are in the files
+quotient of a free algebra; the functor $M\mapsto T(M)$ is in `Mathlib/Algebra/Category/AlgCat/TensorAlgebra` (by Christian
+Merten). Its grading, the comparison with the tensor powers, and its basis for a free module are in the files
 `Grading`, `ToTensorPower`, and `Basis` (by Eric Wieser) of the same folder, and the basis of a tensor power is in
 `PiTensorProduct/Basis` (by Daniel Morrison and Sophie Morel). The symmetric algebra is in the files `Basic` and
 `Basis` of the folder `SymmetricAlgebra` (by Raphael Douglas Giles, Zhixuan Dai, Zhenyan Fu, Yiming Fu, Jingting Wang, and
@@ -263,5 +270,6 @@ Quotients by homogeneous two-sided ideals, the grading of the symmetric algebra,
 ranks, and the symmetric algebra of a direct sum were not found in Mathlib, but they are in Tau Ceti (by the Tau Ceti contributors): the
 first in the folders `TauCeti/RingTheory/TwoSidedIdeal` and `TauCeti/RingTheory/GradedAlgebra`, and the others in the
 folders `SymmetricAlgebra` and `SymmetricPower` of `TauCeti/LinearAlgebra`. The symmetric algebra after extension of
-scalars is in `TauCeti/Algebra/Bialgebra/SymmetricAlgebra/BaseChange.lean`. The same statement for the tensor algebra, and
+scalars is in `TauCeti/Algebra/Bialgebra/SymmetricAlgebra/BaseChange.lean`, and its degrees in
+`TauCeti/LinearAlgebra/SymmetricAlgebra/BaseChange.lean` (by Codex). The same statement for the tensor algebra, and
 {prf:ref}`ex-tensor-algebras`, were found in neither of them.

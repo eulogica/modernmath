@@ -422,6 +422,14 @@
    "start": 296,
    "kind": "theorem"
   },
+  "CliffordAlgebra.instFree": {
+   "file": "TauCeti/LinearAlgebra/CliffordAlgebra/Dimension.lean",
+   "module": "TauCeti.LinearAlgebra.CliffordAlgebra.Dimension",
+   "line": 130,
+   "end": 134,
+   "start": 129,
+   "kind": "instance"
+  },
   "CliffordAlgebra.span_prod_map_ι_sublist_eq_top": {
    "file": "TauCeti/LinearAlgebra/CliffordAlgebra/Monomials.lean",
    "module": "TauCeti.LinearAlgebra.CliffordAlgebra.Monomials",
@@ -1028,6 +1036,14 @@
    "line": 373,
    "end": 401,
    "start": 370,
+   "kind": "theorem"
+  },
+  "ExteriorAlgebra.ιMulti_mem_span_of_mem_span": {
+   "file": "TauCeti/LinearAlgebra/ExteriorAlgebra/Subspace.lean",
+   "module": "TauCeti.LinearAlgebra.ExteriorAlgebra.Subspace",
+   "line": 44,
+   "end": 60,
+   "start": 42,
    "kind": "theorem"
   },
   "FirstOrder.Language.BoundedFormulaInf": {
@@ -2390,6 +2406,14 @@
    "start": 129,
    "kind": "theorem"
   },
+  "Module.Basis.symmetricAlgebraHomogeneous": {
+   "file": "TauCeti/LinearAlgebra/SymmetricAlgebra/BasisComparison.lean",
+   "module": "TauCeti.LinearAlgebra.SymmetricAlgebra.BasisComparison",
+   "line": 195,
+   "end": 200,
+   "start": 193,
+   "kind": "def"
+  },
   "Module.Basis.toMatrix_exteriorPower_map": {
    "file": "TauCeti/LinearAlgebra/ExteriorPower/Basis.lean",
    "module": "TauCeti.LinearAlgebra.ExteriorPower.Basis",
@@ -2548,6 +2572,22 @@
    "line": 93,
    "end": 97,
    "start": 92,
+   "kind": "theorem"
+  },
+  "PiTensorProduct.finSnocEquiv": {
+   "file": "TauCeti/LinearAlgebra/PiTensorProduct/Fin.lean",
+   "module": "TauCeti.LinearAlgebra.PiTensorProduct.Fin",
+   "line": 98,
+   "end": 109,
+   "start": 96,
+   "kind": "def"
+  },
+  "PiTensorProduct.finSnocEquiv_tmul": {
+   "file": "TauCeti/LinearAlgebra/PiTensorProduct/Fin.lean",
+   "module": "TauCeti.LinearAlgebra.PiTensorProduct.Fin",
+   "line": 113,
+   "end": 117,
+   "start": 111,
    "kind": "theorem"
   },
   "Polynomial.mem_normalizedFactors_X_pow_card_pow_sub_X_iff": {
@@ -4854,6 +4894,14 @@
    "start": 122,
    "kind": "def"
   },
+  "TauCeti.CliffordAlgebra.evenProdSMulSqEquiv_symm_ι": {
+   "file": "TauCeti/LinearAlgebra/CliffordAlgebra/Even/Scaling.lean",
+   "module": "TauCeti.LinearAlgebra.CliffordAlgebra.Even.Scaling",
+   "line": 148,
+   "end": 154,
+   "start": 145,
+   "kind": "theorem"
+  },
   "TauCeti.Complex.iSup_norm_sphere_le_rpow_mul_rpow": {
    "file": "TauCeti/Analysis/Complex/Annulus/ThreeCircles.lean",
    "module": "TauCeti.Analysis.Complex.Annulus.ThreeCircles",
@@ -5004,6 +5052,22 @@
    "line": 121,
    "end": 134,
    "start": 119,
+   "kind": "theorem"
+  },
+  "TauCeti.DeligneTorus.tautologicalSplitting": {
+   "file": "TauCeti/Algebra/AlgebraicGroup/DeligneTorus/Tautological.lean",
+   "module": "TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Tautological",
+   "line": 186,
+   "end": 187,
+   "start": 182,
+   "kind": "def"
+  },
+  "TauCeti.DeligneTorus.tautologicalSplitting_tmul": {
+   "file": "TauCeti/Algebra/AlgebraicGroup/DeligneTorus/Tautological.lean",
+   "module": "TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Tautological",
+   "line": 190,
+   "end": 192,
+   "start": 189,
    "kind": "theorem"
   },
   "TauCeti.EvolutionSpace": {
@@ -5294,20 +5358,20 @@
    "start": 49,
    "kind": "theorem"
   },
+  "TauCeti.ExteriorAlgebra.contractLeft_mem_exteriorPower": {
+   "file": "TauCeti/LinearAlgebra/ExteriorAlgebra/Contraction.lean",
+   "module": "TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction",
+   "line": 404,
+   "end": 421,
+   "start": 402,
+   "kind": "theorem"
+  },
   "TauCeti.ExteriorAlgebra.contractLeft_ιMulti": {
    "file": "TauCeti/LinearAlgebra/ExteriorAlgebra/Contraction.lean",
    "module": "TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction",
    "line": 434,
    "end": 451,
    "start": 432,
-   "kind": "theorem"
-  },
-  "TauCeti.ExteriorAlgebra.finrank_eq_two_pow": {
-   "file": "TauCeti/LinearAlgebra/ExteriorAlgebra/Dimension.lean",
-   "module": "TauCeti.LinearAlgebra.ExteriorAlgebra.Dimension",
-   "line": 82,
-   "end": 86,
-   "start": 81,
    "kind": "theorem"
   },
   "TauCeti.ExteriorAlgebra.mul_eq_neg_one_pow_smul_mul_of_mem": {
@@ -9134,6 +9198,14 @@
    "start": 173,
    "kind": "def"
   },
+  "TauCeti.SpinPolarizationData.cliffordEquivEnd_apply": {
+   "file": "TauCeti/RepresentationTheory/Spin/Structure.lean",
+   "module": "TauCeti.RepresentationTheory.Spin.Structure",
+   "line": 182,
+   "end": 185,
+   "start": 180,
+   "kind": "theorem"
+  },
   "TauCeti.SpinPolarizationData.cliffordEquivMatrix": {
    "file": "TauCeti/RepresentationTheory/Spin/Structure.lean",
    "module": "TauCeti.RepresentationTheory.Spin.Structure",
@@ -9396,6 +9468,14 @@
    "line": 90,
    "end": 102,
    "start": 88,
+   "kind": "theorem"
+  },
+  "TauCeti.SymmetricAlgebra.map_mem_homogeneousSubmodule": {
+   "file": "TauCeti/LinearAlgebra/SymmetricAlgebra/Semilinear.lean",
+   "module": "TauCeti.LinearAlgebra.SymmetricAlgebra.Semilinear",
+   "line": 159,
+   "end": 164,
+   "start": 158,
    "kind": "theorem"
   },
   "TauCeti.SymmetricAlgebra.map_scalarTensorBialgEquiv_baseChange_homogeneousSubmodule": {
@@ -13318,14 +13398,6 @@
    "start": 308,
    "kind": "theorem"
   },
-  "TauCeti.complexTensorProductEquivProd": {
-   "file": "TauCeti/RingTheory/TensorProduct/Complex.lean",
-   "module": "TauCeti.RingTheory.TensorProduct.Complex",
-   "line": 135,
-   "end": 139,
-   "start": 131,
-   "kind": "def"
-  },
   "TauCeti.contDiffOn_one_of_hasDerivAt_single": {
    "file": "TauCeti/Analysis/Calculus/FDeriv/PartialDerivatives.lean",
    "module": "TauCeti.Analysis.Calculus.FDeriv.PartialDerivatives",
@@ -14270,6 +14342,14 @@
    "start": 367,
    "kind": "theorem"
   },
+  "TauCeti.gradedTensorGrading": {
+   "file": "TauCeti/RingTheory/GradedAlgebra/TensorProduct.lean",
+   "module": "TauCeti.RingTheory.GradedAlgebra.TensorProduct",
+   "line": 275,
+   "end": 277,
+   "start": 273,
+   "kind": "def"
+  },
   "TauCeti.groupCohomology.map_eq_id_of_inner": {
    "file": "TauCeti/RepresentationTheory/Homological/GroupCohomology/InnerConjugation.lean",
    "module": "TauCeti.RepresentationTheory.Homological.GroupCohomology.InnerConjugation",
@@ -14814,6 +14894,14 @@
    "start": 33,
    "kind": "instance"
   },
+  "TauCeti.instGradedAlgebraGradedTensorGrading": {
+   "file": "TauCeti/RingTheory/GradedAlgebra/TensorProduct.lean",
+   "module": "TauCeti.RingTheory.GradedAlgebra.TensorProduct",
+   "line": 359,
+   "end": 361,
+   "start": 357,
+   "kind": "instance"
+  },
   "TauCeti.instSeparatingDualOfLocallyConvexSpace": {
    "file": "TauCeti/Analysis/LocallyConvex/Separation.lean",
    "module": "TauCeti.Analysis.LocallyConvex.Separation",
@@ -14956,6 +15044,14 @@
    "line": 129,
    "end": 133,
    "start": 126,
+   "kind": "theorem"
+  },
+  "TauCeti.isAddTorsion_iff_subsingleton_rat_tensorProduct": {
+   "file": "TauCeti/Algebra/Module/Torsion/Localization.lean",
+   "module": "TauCeti.Algebra.Module.Torsion.Localization",
+   "line": 129,
+   "end": 131,
+   "start": 128,
    "kind": "theorem"
   },
   "TauCeti.isAmenable_iff_forall_subsingleton_hochschildBimoduleCohomology_one": {
@@ -16022,6 +16118,14 @@
    "start": 608,
    "kind": "theorem"
   },
+  "TauCeti.not_isReduced_tensorProduct_of_pow_char_mem_range": {
+   "file": "TauCeti/RingTheory/TensorProduct/Reduced.lean",
+   "module": "TauCeti.RingTheory.TensorProduct.Reduced",
+   "line": 263,
+   "end": 275,
+   "start": 260,
+   "kind": "theorem"
+  },
   "TauCeti.not_isSmooth_eZero": {
    "file": "TauCeti/SetTheory/Descriptive/EZero.lean",
    "module": "TauCeti.SetTheory.Descriptive.EZero",
@@ -16654,6 +16758,14 @@
    "start": 136,
    "kind": "def"
   },
+  "TauCeti.spinAction_ι_contract": {
+   "file": "TauCeti/RepresentationTheory/Spin/Polarization/CliffordAction.lean",
+   "module": "TauCeti.RepresentationTheory.Spin.Polarization.CliffordAction",
+   "line": 276,
+   "end": 279,
+   "start": 274,
+   "kind": "theorem"
+  },
   "TauCeti.spinAction_ι_wedge": {
    "file": "TauCeti/RepresentationTheory/Spin/Polarization/CliffordAction.lean",
    "module": "TauCeti.RepresentationTheory.Spin.Polarization.CliffordAction",
@@ -16821,6 +16933,22 @@
    "end": 44,
    "start": 40,
    "kind": "def"
+  },
+  "TauCeti.tmul_mem_gradedTensorGrading": {
+   "file": "TauCeti/RingTheory/GradedAlgebra/TensorProduct.lean",
+   "module": "TauCeti.RingTheory.GradedAlgebra.TensorProduct",
+   "line": 285,
+   "end": 291,
+   "start": 284,
+   "kind": "theorem"
+  },
+  "TauCeti.tmul_one_add_smul_one_tmul_ne_zero": {
+   "file": "TauCeti/RingTheory/TensorProduct/IsDomain.lean",
+   "module": "TauCeti.RingTheory.TensorProduct.IsDomain",
+   "line": 212,
+   "end": 228,
+   "start": 209,
+   "kind": "theorem"
   },
   "TauCeti.toModuleEnd_moduleEnd_bijective_of_isGenerator": {
    "file": "TauCeti/Algebra/Module/Generator.lean",

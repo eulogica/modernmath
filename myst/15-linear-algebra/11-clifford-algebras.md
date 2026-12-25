@@ -9,10 +9,12 @@ $2^n$.
 This page contains the Clifford algebra ({prf:ref}`def-clifford-algebra`) and its universal property
 ({prf:ref}`thm-clifford-algebra-universal-property`); the relations between elements of $M$, the grading, and the reversal
 ({prf:ref}`prop-clifford-algebra-relations`); the basis of the Clifford algebra of a form on a free module
-({prf:ref}`thm-clifford-algebra-basis`), without a condition on the characteristic; the forms in one and in two variables
-({prf:ref}`ex-clifford-algebras-rank-one` and {prf:ref}`ex-clifford-algebras-rank-two`); orthogonal sums
-({prf:ref}`thm-clifford-algebra-orthogonal-sum`); the even part ({prf:ref}`prop-even-clifford-algebra`); and hyperbolic forms,
-whose Clifford algebras are matrix algebras ({prf:ref}`thm-clifford-algebra-hyperbolic`).
+({prf:ref}`thm-clifford-algebra-basis`), without a condition on the characteristic, and its isomorphism with the module $\Lambda(M)$
+({prf:ref}`prop-clifford-exterior-isomorphism`); a module that is not contained in its Clifford algebra
+({prf:ref}`ex-clifford-algebra-not-injective`); the forms in one and in two variables ({prf:ref}`ex-clifford-algebras-rank-one`
+and {prf:ref}`ex-clifford-algebras-rank-two`); orthogonal sums ({prf:ref}`thm-clifford-algebra-orthogonal-sum`); the even part
+({prf:ref}`prop-even-clifford-algebra`); and hyperbolic forms, whose Clifford algebras are matrix algebras
+({prf:ref}`thm-clifford-algebra-hyperbolic` and {prf:ref}`cor-clifford-algebra-hyperbolic-ring`).
 
 **Conventions.** On this page $R$ is a commutative ring with unit element, possibly the zero ring, and $K$ is a field of any
 characteristic. Modules are $R$-modules, and algebras have a unit element, as on [](#sec-tensor-products-of-algebras). An element $a$
@@ -141,11 +143,70 @@ $\operatorname{Cl}(Q)$ is the direct sum of these modules. For $n\geq1$ the map 
 removes it if it is, is a bijection between the even and the odd subsets of $\{1,\dots,n\}$. So there are $2^{n-1}$ of each kind.
 :::
 
-By the proof, $\sigma$ is an isomorphism of modules $\operatorname{Cl}(Q)\to\Lambda(M)$. It depends on the choice of $B$. If $M$ has an
-infinite basis, indexed by a totally ordered set, the theorem holds with the same proof for the finite subsets $H$ of the index set. A
-bilinear form $B$ is then given by $B(e_i,e_i)=Q(e_i)$, $B(e_i,e_j)=P_Q(e_i,e_j)$ for $i<j$, and $B(e_i,e_j)=0$ for $i>j$.
+The map $\sigma$ in this proof is an isomorphism, also for modules with an infinite basis.
 
-For a module with a finite basis we identify $M$ with $\iota(M)$ and write $x$ for $\iota(x)$.
+:::{prf:proposition} Clifford algebra and exterior algebra
+:label: prop-clifford-exterior-isomorphism
+
+Let $M$ be a module with a finite or infinite basis $(e_i)_{i\in I}$, let $I$ be totally ordered, and let $Q$ be a quadratic form on $M$.
+
+1. There is a bilinear form $B$ on $M$ with $B(x,x)=Q(x)$ for all $x\in M$.
+1. Let $B$ be such a form, and for $x\in M$ let $\beta_x\in M^*$ be the linear form $y\mapsto B(x,y)$. There is exactly one linear map
+   $\sigma\colon\operatorname{Cl}(Q)\to\Lambda(M)$ with $\sigma(1)=1$ and
+
+   $$
+   \sigma(\iota(x)c)=x\wedge\sigma(c)+i_{\beta_x}(\sigma(c))\qquad(x\in M,\ c\in\operatorname{Cl}(Q)).
+   $$
+
+   It is an isomorphism of modules.
+1. For a finite subset $H=\{i_1<\dots<i_k\}$ of $I$ let $e_H=\iota(e_{i_1})\cdots\iota(e_{i_k})$, with $e_\emptyset=1$. The elements $e_H$
+   form a basis of the module $\operatorname{Cl}(Q)$. In particular $\iota\colon M\to\operatorname{Cl}(Q)$ is injective.
+
+:::
+
+:::{prf:proof}
+(1) Let $B$ be the bilinear form with $B(e_i,e_i)=Q(e_i)$, with $B(e_i,e_j)=P_Q(e_i,e_j)$ for $i<j$, and with $B(e_i,e_j)=0$ for $i>j$. Since
+$Q(y+z)=Q(y)+Q(z)+P_Q(y,z)$, induction on the number of summands gives, for $x=\sum_ix_ie_i$,
+$$
+Q(x)=\sum_ix_i^2Q(e_i)+\sum_{i<j}x_ix_jP_Q(e_i,e_j)=B(x,x).
+$$
+
+(2) The construction of $\varphi$ and $\Phi$ in the proof of {prf:ref}`thm-clifford-algebra-basis`(1) needs only the form $B$. So there is a
+homomorphism of algebras $\Phi$ from $\operatorname{Cl}(Q)$ to the endomorphisms of $\Lambda(M)$ that takes $\iota(x)$ to the map
+$\varphi(x)\colon a\mapsto x\wedge a+i_{\beta_x}(a)$. The map $\sigma(c)=\Phi(c)(1)$ has the stated properties. It is the only one, since the
+products $\iota(x_1)\cdots\iota(x_k)$ with $k\geq0$ and $x_1,\dots,x_k\in M$ generate the module $\operatorname{Cl}(Q)$. The map
+$\varphi(x)$ is the sum of $x\wedge\cdot$, which raises the degree by $1$, and a map that lowers it by $1$. So
+$\sigma(\iota(x_1)\cdots\iota(x_k))$ is the sum of $x_1\wedge\dots\wedge x_k$ and elements of degree less than $k$. By induction on $k$, the
+image of $\sigma$ contains $\Lambda^k(M)$ for every $k\geq0$, so $\sigma$ is surjective. It is injective by the proof of (3).
+
+(3) The first part of the proof of {prf:ref}`thm-clifford-algebra-basis`(1) holds for every totally ordered set $I$, so the elements $e_H$
+generate the module $\operatorname{Cl}(Q)$. Let $c=\sum_Ha_He_H$ be a finite sum in which not all coefficients are $0$, and let $k$ be the
+largest number $\lvert H\rvert$ with $a_H\neq0$. By the proof of (2) the component of degree $k$ of $\sigma(c)$ is
+$\sum_{\lvert H\rvert=k}a_H\,e_{i_1}\wedge\dots\wedge e_{i_k}$, where $H=\{i_1<\dots<i_k\}$, and by {prf:ref}`thm-exterior-power-basis` it
+is not $0$. So $\sigma(c)\neq0$, and in particular $c\neq0$. Hence the elements $e_H$ form a basis, and $\sigma$ is injective. The elements
+$\iota(e_i)$ belong to this basis, so $\iota$ is injective.
+:::
+
+The isomorphism $\sigma$ depends on the choice of $B$. If $Q\neq0$, it is not a homomorphism of algebras, since
+$\sigma(\iota(x)^2)=Q(x)$ and $\sigma(\iota(x))\wedge\sigma(\iota(x))=x\wedge x=0$. Without a basis of $M$ the map $\iota$ need not be injective.
+
+:::{prf:example} A module that is not contained in its Clifford algebra
+:label: ex-clifford-algebra-not-injective
+
+Let $R=\mathbb{F}_2[a,q]/(a^2)$, a quotient of the ring of the polynomials in two variables over the field $\mathbb{F}_2=\mathbb{Z}/2$, let
+$M=R/aR\oplus R$, and let $Q(r+aR,t)=r^2q$. Then $Q$ is a quadratic form on $M$. In $R$ we have $aq\neq0$, but $aq\cdot1=0$ in
+$\operatorname{Cl}(Q)$ and $\iota(0,aq)=0$. So neither the map $R\to\operatorname{Cl}(Q)$, $c\mapsto c\cdot1$, nor the map
+$\iota\colon M\to\operatorname{Cl}(Q)$ is injective.
+:::
+
+:::{prf:proof}
+For $r,s\in R$ we have $(r+as)^2=r^2+2ars+a^2s^2=r^2$, since $2=0$ and $a^2=0$ in $R$. So $Q$ is well defined. We have $Q(cz)=c^2Q(z)$ for
+$c\in R$ and $z\in M$, and the polar form of $Q$ is $0$, since $(r+r')^2=r^2+r'^2$. So $Q$ is a quadratic form. The elements $q^j$ and $aq^j$
+with $j\geq0$ form a basis of the vector space $R$ over $\mathbb{F}_2$, so $aq\neq0$. Let $x=(1+aR,0)$. Then $Q(x)=q$ and $ax=0$, so
+$aq\cdot1=a\,\iota(x)^2=\iota(ax)\iota(x)=0$ in $\operatorname{Cl}(Q)$, and $\iota(0,aq)=aq\,\iota(0,1)=0$.
+:::
+
+For a module with a basis we identify $M$ with $\iota(M)$ and write $x$ for $\iota(x)$.
 
 :::{prf:example} Forms in one variable
 :label: ex-clifford-algebras-rank-one
@@ -232,24 +293,36 @@ element of degree $1$.
 :::{prf:proposition} Even Clifford algebras
 :label: prop-even-clifford-algebra
 
-Let $Q$ be a quadratic form on a vector space $V$ over $K$ of finite dimension, let $a\in K$ be nonzero, and let $Q'(x,t)=Q(x)+at^2$ on
-$V\oplus K$. There is an isomorphism of algebras
+Let $Q$ be a quadratic form on a module $M$, let $a$ be a unit of $R$, and let $Q'(x,t)=Q(x)+at^2$ on $M\oplus R$. There is an isomorphism of
+algebras
 $$
-\operatorname{Cl}(-aQ)\to\operatorname{Cl}_0(Q'),\qquad x\mapsto(x,0)(0,1)\quad(x\in V).
+\operatorname{Cl}(-aQ)\to\operatorname{Cl}_0(Q'),\qquad\iota_{-aQ}(x)\mapsto\iota_{Q'}(x,0)\,\iota_{Q'}(0,1)\quad(x\in M).
 $$
 In particular the even Clifford algebra of the form $-x_1^2-x_2^2-x_3^2$ on $\mathbb{R}^3$ is isomorphic to $\mathbb{H}$.
 :::
 
 :::{prf:proof}
-Let $u=(0,1)\in V\oplus K$. In $\operatorname{Cl}(Q')$ we have $u^2=a$, and $xu=-ux$ for $x\in V$, since the polar form of $Q'$ is $0$ at
-$x$ and $u$. So $(xu)^2=-x^2u^2=-aQ(x)$, and by {prf:ref}`thm-clifford-algebra-universal-property`(1) there is a homomorphism
-$h\colon\operatorname{Cl}(-aQ)\to\operatorname{Cl}_0(Q')$ with $h(x)=xu$. The algebra $\operatorname{Cl}_0(Q')$ is generated by the products
-of two elements of $V\oplus K$. For $x,y\in V$ and $s,t\in K$ we have
+In $\operatorname{Cl}(Q')$ let $u=\iota_{Q'}(0,1)$, and write $x$ for $\iota_{Q'}(x,0)$ if $x\in M$. We have $u^2=a$, and $xu=-ux$ for
+$x\in M$, since the polar form of $Q'$ is $0$ at $(x,0)$ and $(0,1)$. So $(xu)^2=-x^2u^2=-aQ(x)$, and by
+{prf:ref}`thm-clifford-algebra-universal-property`(1) there is a homomorphism $h\colon\operatorname{Cl}(-aQ)\to\operatorname{Cl}_0(Q')$
+with $h(\iota_{-aQ}(x))=xu$. The algebra $\operatorname{Cl}_0(Q')$ is generated by the products of two elements of $\iota_{Q'}(M\oplus R)$.
+For $x,y\in M$ and $s,t\in R$ we have
 $$
 (x+su)(y+tu)=xy+t\,xu-s\,yu+sta,\qquad xy=-a^{-1}(xu)(yu).
 $$
-So $h$ is surjective. If $\dim V=n$, then both algebras have dimension $2^n$ by {prf:ref}`thm-clifford-algebra-basis`, so $h$ is an
-isomorphism. For $K=\mathbb{R}$, $a=-1$, and $Q(x_1,x_2)=-x_1^2-x_2^2$ we have $-aQ=Q$, and $\operatorname{Cl}(Q)\cong\mathbb{H}$ by
+So $h$ is surjective.
+
+Let $A=\operatorname{Cl}(-aQ)$. For $(x,t)\in M\oplus R$ let $y=\iota_{-aQ}(x)$, and let
+$$
+f(x,t)=\begin{pmatrix}0&y+ta\\t-a^{-1}y&0\end{pmatrix}\in M_2(A).
+$$
+Since $y^2=-aQ(x)$, both products of the two entries $y+ta$ and $t-a^{-1}y$ are $t^2a-a^{-1}y^2=Q(x)+at^2$. So $f(x,t)^2=Q'(x,t)$, and
+{prf:ref}`thm-clifford-algebra-universal-property`(1) gives a homomorphism $g\colon\operatorname{Cl}(Q')\to M_2(A)$ with
+$g(\iota_{Q'}(x,t))=f(x,t)$. The matrix $g(xu)=f(x,0)f(0,1)$ is diagonal with the entries $y$ and $-y$. So $g(h(c))$ is a diagonal matrix
+with the first entry $c$ if $c=\iota_{-aQ}(x)$ with $x\in M$, and hence for all $c\in A$, since these elements generate $A$. So $h$ is
+injective.
+
+For $R=\mathbb{R}$, $a=-1$, and $Q(x_1,x_2)=-x_1^2-x_2^2$ we have $-aQ=Q$, and $\operatorname{Cl}(Q)\cong\mathbb{H}$ by
 {prf:ref}`ex-clifford-algebras-rank-two`(1).
 :::
 
@@ -283,17 +356,31 @@ and otherwise it is $\pm e_{(E\setminus T)\cup L}$. So the map $m_S\,c\,m_{E\set
 $L\neq T$ to $0$. These maps, for all $S$ and $T$, generate the vector space $\operatorname{End}_K(\Lambda(W))$. So $F$ is surjective.
 :::
 
-For $r=1$ this says that the Clifford algebra of the form $xy$ on $K^2$ is isomorphic to $M_2(K)$, in every characteristic. The proof uses
-only that $W$ has a finite basis and that a surjective linear map between free modules of the same finite rank is bijective, which holds
-over $R$ by {prf:ref}`prop-determinant-endomorphism`(3). So the theorem holds for a module $W$ with a finite basis over any
-commutative ring.
+For $r=1$ this says that the Clifford algebra of the form $xy$ on $K^2$ is isomorphic to $M_2(K)$, in every characteristic.
+
+:::{prf:corollary} Hyperbolic forms over commutative rings
+:label: cor-clifford-algebra-hyperbolic-ring
+
+Let $W$ be a module over $R$ with a basis of $r$ elements. Then $h(w,\varphi)=\varphi(w)$ is a quadratic form on $W\oplus W^*$, and there is an
+isomorphism of algebras from $\operatorname{Cl}(h)$ to the algebra $\operatorname{End}_R(\Lambda(W))$ of the endomorphisms of the module
+$\Lambda(W)$, which takes $\iota(w,\varphi)$ to the map $a\mapsto w\wedge a+i_\varphi(a)$. So $\operatorname{Cl}(h)$ is isomorphic to the
+algebra of the matrices with $2^r$ rows and columns over $R$.
+:::
+
+:::{prf:proof}
+In the proof of {prf:ref}`thm-clifford-algebra-hyperbolic` the homomorphism $F$ is defined for every module $W$, and the proof that $F$ is
+surjective uses only a basis of $W$ with $r$ elements. So $F$ exists and is surjective over $R$. The module $W\oplus W^*$ has a basis of $2r$
+elements, so by {prf:ref}`thm-clifford-algebra-basis` and {prf:ref}`thm-exterior-power-basis` the modules $\operatorname{Cl}(h)$ and
+$\operatorname{End}_R(\Lambda(W))$ are free of rank $2^{2r}$. By {prf:ref}`prop-determinant-endomorphism`(3) a surjective linear map
+between two free modules of the same finite rank is bijective, since its composite with an isomorphism is a surjective endomorphism.
+:::
 
 % history
 
 Clifford introduced these algebras in 1878, in a paper that applies Grassmann's outer
 multiplication and connects it with Hamilton's quaternions and with his own biquaternions (p. 350
 of {cite}`Clifford1878`). He considers $n$ units that anticommute and have the square $-1$ (pp.
-352 and 355 of {cite}`Clifford1878`). In the present terms this is the Clifford algebra of
+352 and 354 of {cite}`Clifford1878`). In the present terms this is the Clifford algebra of
 $-x_1^2-\dots-x_n^2$. The products of an even number of units form the algebra that he calls the
 $n$-way geometric algebra. He shows that for $n=2m+1$ it is a compound of $m$ algebras of
 quaternions whose units commute with each other (pp. 356–357 of {cite}`Clifford1878`). For $n=3$
@@ -305,28 +392,54 @@ orthogonal groups for the first time in 1884, and the case $n=4$ appears in the 
 The definition for a quadratic form on a module over a commutative ring, the universal property,
 and the basis follow Section 2.2 of the article of Bruinier {cite:p}`Bruinier2008`. Elman,
 Karpenko, and Merkurjev {cite:p}`ElmanKarpenkoMerkurjev2008` and Voight {cite:p}`Voight2021` treat
-vector spaces of finite dimension over a field of any characteristic. The even Clifford algebra
-and the hyperbolic form are treated as in Section 11 of the former book, where the operators
-$a\mapsto w\wedge a+i_\varphi(a)$ occur; the proof of {prf:ref}`thm-clifford-algebra-basis` uses
-such operators for any quadratic form. Lang and Jacobson prove that the products of the elements
-of a basis are linearly independent for fields of characteristic different from $2$ (Chapter XIX,
-Theorem 4.1 of {cite}`Lang2002`; Theorem 4.13 of {cite}`Jacobson1989`). Orthogonal sums and the
-real examples are in Sections 4 and 5 of Chapter 12 of the book of Husemoller
-{cite:p}`Husemoller1994`. There one finds also all Clifford algebras of the nondegenerate real
-forms, which have the period $8$ in the number of variables.
+vector spaces of finite dimension over a field of any characteristic. The proof of the basis
+theorem in the latter book starts from an orthogonal basis of the space (Lemma 5.3.14 of
+{cite}`Voight2021`), and Lang and Jacobson, too, prove that the products of the elements of a
+basis are linearly independent for fields of characteristic different from $2$ (Chapter XIX,
+Theorem 4.1 of {cite}`Lang2002`; Theorem 4.13 of {cite}`Jacobson1989`). The proof of
+{prf:ref}`thm-clifford-algebra-basis` needs no such condition, since it uses a bilinear form that
+need not be symmetric. For a finite basis, {prf:ref}`prop-clifford-exterior-isomorphism` is
+contained in a note of Grinberg, who constructs the isomorphism with the exterior algebra for
+every module with a bilinear form (Theorems 1 and 2 of {cite}`Grinberg2026`). According to him,
+both statements follow from results in Section 9 of Chapter IX of Bourbaki's *Algèbre*.
+
+The even Clifford algebra is treated in Section 11 of the book of Elman, Karpenko, and Merkurjev,
+which also states that the Clifford algebra of a hyperbolic form is a matrix algebra. The proof of
+{prf:ref}`prop-even-clifford-algebra` given here holds for modules that need not have a basis. The
+isomorphism given by the operators $a\mapsto w\wedge a+i_\varphi(a)$ is Proposition (8.3) of *The
+book of involutions* of Knus, Merkurjev, Rost, and Tignol {cite:p}`KnusMerkurjevRostTignol1998`,
+for vector spaces, and Ruether describes it for free modules of finite rank over any base scheme
+(Example 1.5 of the arXiv version of {cite}`Ruether2026`).
+
+Orthogonal sums and the real examples are in Sections 4 and 5 of Chapter 12 of the book of
+Husemoller {cite:p}`Husemoller1994`. He proves {prf:ref}`thm-clifford-algebra-orthogonal-sum` for
+the forms $Q(x)=f(x,x)$ with a symmetric bilinear form $f$. The form $xy$ on $\mathbb{Z}^2$ is not
+one of them. The proof here needs no such $f$. In Section 5 one finds also the Clifford algebras
+of the positive definite and of the negative definite real forms. When the number of variables
+grows by $8$, the algebra is replaced by its tensor product with $M_{16}(\mathbb{R})$ (Chapter 12,
+Corollary 5.8 of {cite}`Husemoller1994`).
 
 % formalisation-note
 
 The formalisation links to Mathlib on this page point to the directory `Mathlib/LinearAlgebra/CliffordAlgebra`. Clifford algebras
 are defined in `Basic` (by Eric Wieser and Utensil Song), for quadratic forms on modules over commutative rings. The other files are
 by Eric Wieser: the grading is in `Grading`, the reversal in `Conjugation`, the inverses of vectors in `Inversion`,
-orthogonal sums in `Prod`, the comparison with the exterior algebra in `Contraction`, the complex numbers and the quaternions
-in `Equivs`, and the even Clifford algebra in `EvenEquiv`.
+orthogonal sums in `Prod`, the comparison with the exterior algebra in `Contraction`, the dual numbers, the complex numbers,
+and the quaternions in `Equivs`, and the even Clifford algebra in `EvenEquiv`. That every quadratic form on a free module comes
+from a bilinear form is in `Mathlib/LinearAlgebra/QuadraticForm/Basis` (by Eric Wieser). That the isomorphism of
+{prf:ref}`thm-clifford-algebra-orthogonal-sum` respects the degrees was not found in Mathlib.
 
 The rank of the Clifford algebra of a free module over an arbitrary commutative ring, the real examples $\mathbb{R}\times\mathbb{R}$ and
 $M_2(\mathbb{R})$, the even Clifford algebra for general $a$, and the Clifford algebra of a hyperbolic form were not found in Mathlib, but
 they are in Tau Ceti (by the Tau Ceti contributors). In the directory `TauCeti/LinearAlgebra/CliffordAlgebra` they are in the
-files `Dimension.lean`, `Monomials.lean`, `RealForm/Basic.lean`, `RealForm/Pauli.lean`, and
-`Even/Scaling.lean`. The hyperbolic form is in `TauCeti/RepresentationTheory/Spin`, in the files
-`Polarization/Hyperbolic.lean` and `Structure.lean`, which treat all forms with a decomposition into two subspaces of
-this kind. The isomorphism with $R[X]/(X^2-a)$ in {prf:ref}`ex-clifford-algebras-rank-one` was found in neither of them.
+files `Dimension.lean`, `Monomials.lean`, `OrthogonalBasis.lean`, `RealForm/Basic.lean`,
+`RealForm/Pauli.lean`, and `Even/Scaling.lean`. The hyperbolic form is in
+`TauCeti/RepresentationTheory/Spin`, in the files `Polarization/Hyperbolic.lean`,
+`Polarization/CliffordAction.lean`, and `Structure.lean`, which treat all forms with a decomposition into two subspaces
+of this kind, over fields. The degrees of a graded tensor product are in `TauCeti/RingTheory/GradedAlgebra/TensorProduct.lean`.
+In Tau Ceti the elements $e_H$ of an orthogonal basis, finite or infinite, form a basis of the Clifford algebra if $2$ is a unit. The
+isomorphism with $R[X]/(X^2-a)$ in {prf:ref}`ex-clifford-algebras-rank-one` and {prf:ref}`prop-clifford-exterior-isomorphism`(3)
+without these two conditions were found in neither of them. That the map $R\to\operatorname{Cl}(Q)$ need not be injective, as in
+{prf:ref}`ex-clifford-algebra-not-injective`, is shown outside the library itself, in the file
+`Counterexamples/CliffordAlgebraNotInjective.lean` of the repository of Mathlib (by Eric Wieser), with another ring and another
+module, after an answer of Darij Grinberg on the website MathOverflow.

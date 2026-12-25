@@ -686,6 +686,14 @@
    "start": 207,
    "kind": "instance"
   },
+  "AlgCat.tensorAlgebra": {
+   "file": "Mathlib/Algebra/Category/AlgCat/TensorAlgebra.lean",
+   "module": "Mathlib.Algebra.Category.AlgCat.TensorAlgebra",
+   "line": 36,
+   "end": 38,
+   "start": 34,
+   "kind": "def"
+  },
   "AlgEquiv.lpBCF": {
    "file": "Mathlib/Analysis/Normed/Lp/LpEquiv.lean",
    "module": "Mathlib.Analysis.Normed.Lp.LpEquiv",
@@ -725,6 +733,22 @@
    "end": 435,
    "start": 430,
    "kind": "theorem"
+  },
+  "AlgHom.liftEquiv": {
+   "file": "Mathlib/RingTheory/TensorProduct/Basic.lean",
+   "module": "Mathlib.RingTheory.TensorProduct.Basic",
+   "line": 711,
+   "end": 719,
+   "start": 703,
+   "kind": "def"
+  },
+  "AlgHom.liftEquiv_tmul": {
+   "file": "Mathlib/RingTheory/TensorProduct/Basic.lean",
+   "module": "Mathlib.RingTheory.TensorProduct.Basic",
+   "line": 723,
+   "end": 724,
+   "start": 723,
+   "kind": "lemma"
   },
   "AlgHom.liftNormal": {
    "file": "Mathlib/FieldTheory/Normal/Basic.lean",
@@ -950,14 +974,6 @@
    "start": 294,
    "kind": "theorem"
   },
-  "Algebra.TensorProduct.ext_ring": {
-   "file": "Mathlib/RingTheory/TensorProduct/Basic.lean",
-   "module": "Mathlib.RingTheory.TensorProduct.Basic",
-   "line": 730,
-   "end": 734,
-   "start": 729,
-   "kind": "lemma"
-  },
   "Algebra.TensorProduct.includeLeft": {
    "file": "Mathlib/RingTheory/TensorProduct/Basic.lean",
    "module": "Mathlib.RingTheory.TensorProduct.Basic",
@@ -996,14 +1012,6 @@
    "line": 403,
    "end": 406,
    "start": 403,
-   "kind": "instance"
-  },
-  "Algebra.TensorProduct.leftAlgebra": {
-   "file": "Mathlib/RingTheory/TensorProduct/Basic.lean",
-   "module": "Mathlib.RingTheory.TensorProduct.Basic",
-   "line": 230,
-   "end": 238,
-   "start": 230,
    "kind": "instance"
   },
   "Algebra.TensorProduct.lid": {
@@ -9739,6 +9747,22 @@
    "start": 323,
    "kind": "def"
   },
+  "CliffordAlgebra.changeForm_one": {
+   "file": "Mathlib/LinearAlgebra/CliffordAlgebra/Contraction.lean",
+   "module": "Mathlib.LinearAlgebra.CliffordAlgebra.Contraction",
+   "line": 270,
+   "end": 271,
+   "start": 269,
+   "kind": "theorem"
+  },
+  "CliffordAlgebra.changeForm_ι_mul": {
+   "file": "Mathlib/LinearAlgebra/CliffordAlgebra/Contraction.lean",
+   "module": "Mathlib.LinearAlgebra.CliffordAlgebra.Contraction",
+   "line": 278,
+   "end": 280,
+   "start": 278,
+   "kind": "theorem"
+  },
   "CliffordAlgebra.contractLeft": {
    "file": "Mathlib/LinearAlgebra/CliffordAlgebra/Contraction.lean",
    "module": "Mathlib.LinearAlgebra.CliffordAlgebra.Contraction",
@@ -9994,6 +10018,14 @@
    "end": 140,
    "start": 138,
    "kind": "theorem"
+  },
+  "CliffordAlgebraDualNumber.equiv": {
+   "file": "Mathlib/LinearAlgebra/CliffordAlgebra/Equivs.lean",
+   "module": "Mathlib.LinearAlgebra.CliffordAlgebra.Equivs",
+   "line": 347,
+   "end": 354,
+   "start": 345,
+   "kind": "def"
   },
   "CliffordAlgebraQuaternion.equiv": {
    "file": "Mathlib/LinearAlgebra/CliffordAlgebra/Equivs.lean",
@@ -10972,6 +11004,14 @@
    "end": 772,
    "start": 769,
    "kind": "theorem"
+  },
+  "Complex.basisOneI": {
+   "file": "Mathlib/LinearAlgebra/Complex/Module.lean",
+   "module": "Mathlib.LinearAlgebra.Complex.Module",
+   "line": 143,
+   "end": 152,
+   "start": 142,
+   "kind": "def"
   },
   "Complex.borelCaratheodory": {
    "file": "Mathlib/Analysis/Complex/BorelCaratheodory.lean",
@@ -53065,6 +53105,14 @@
    "start": 611,
    "kind": "theorem"
   },
+  "Module.Basis.dualBasis_apply_self": {
+   "file": "Mathlib/LinearAlgebra/Dual/Basis.lean",
+   "module": "Mathlib.LinearAlgebra.Dual.Basis",
+   "line": 136,
+   "end": 139,
+   "start": 135,
+   "kind": "theorem"
+  },
   "Module.Basis.ext": {
    "file": "Mathlib/LinearAlgebra/Basis/Defs.lean",
    "module": "Mathlib.LinearAlgebra.Basis.Defs",
@@ -77218,6 +77266,14 @@
    "start": 63,
    "kind": "def"
   },
+  "TensorAlgebra.adjoin_range_ι": {
+   "file": "Mathlib/LinearAlgebra/TensorAlgebra/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.TensorAlgebra.Basic",
+   "line": 215,
+   "end": 221,
+   "start": 214,
+   "kind": "theorem"
+  },
   "TensorAlgebra.equivDirectSum": {
    "file": "Mathlib/LinearAlgebra/TensorAlgebra/ToTensorPower.lean",
    "module": "Mathlib.LinearAlgebra.TensorAlgebra.ToTensorPower",
@@ -77272,6 +77328,14 @@
    "line": 161,
    "end": 164,
    "start": 160,
+   "kind": "theorem"
+  },
+  "TensorAlgebra.range_lift": {
+   "file": "Mathlib/LinearAlgebra/TensorAlgebra/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.TensorAlgebra.Basic",
+   "line": 224,
+   "end": 227,
+   "start": 223,
    "kind": "theorem"
   },
   "TensorAlgebra.tprod_apply": {
@@ -77330,6 +77394,14 @@
    "start": 436,
    "kind": "def"
   },
+  "TensorProduct.AlgebraTensorModule.distribBaseChange_tmul": {
+   "file": "Mathlib/LinearAlgebra/TensorProduct/Tower.lean",
+   "module": "Mathlib.LinearAlgebra.TensorProduct.Tower",
+   "line": 458,
+   "end": 460,
+   "start": 457,
+   "kind": "theorem"
+  },
   "TensorProduct.adjoint_map": {
    "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
@@ -77385,6 +77457,14 @@
    "end": 356,
    "start": 354,
    "kind": "def"
+  },
+  "TensorProduct.comm_tmul": {
+   "file": "Mathlib/LinearAlgebra/TensorProduct/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.TensorProduct.Basic",
+   "line": 269,
+   "end": 270,
+   "start": 268,
+   "kind": "theorem"
   },
   "TensorProduct.congr": {
    "file": "Mathlib/LinearAlgebra/TensorProduct/Map.lean",
@@ -77569,6 +77649,14 @@
    "end": 386,
    "start": 384,
    "kind": "def"
+  },
+  "TensorProduct.lid_tmul": {
+   "file": "Mathlib/LinearAlgebra/TensorProduct/Associator.lean",
+   "module": "Mathlib.LinearAlgebra.TensorProduct.Associator",
+   "line": 48,
+   "end": 49,
+   "start": 47,
+   "kind": "theorem"
   },
   "TensorProduct.lift": {
    "file": "Mathlib/LinearAlgebra/TensorProduct/Basic.lean",
@@ -92208,6 +92296,14 @@
    "start": 182,
    "kind": "lemma"
   },
+  "exteriorPower.coe_map": {
+   "file": "Mathlib/LinearAlgebra/ExteriorPower/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.ExteriorPower.Basic",
+   "line": 308,
+   "end": 309,
+   "start": 307,
+   "kind": "theorem"
+  },
   "exteriorPower.finrank_eq": {
    "file": "Mathlib/LinearAlgebra/ExteriorPower/Basis.lean",
    "module": "Mathlib.LinearAlgebra.ExteriorPower.Basis",
@@ -99568,12 +99664,12 @@
    "start": 183,
    "kind": "theorem"
   },
-  "rank_tensorProduct'": {
+  "rank_tensorProduct": {
    "file": "Mathlib/LinearAlgebra/Dimension/Constructions.lean",
    "module": "Mathlib.LinearAlgebra.Dimension.Constructions",
-   "line": 363,
-   "end": 364,
-   "start": 361,
+   "line": 354,
+   "end": 359,
+   "start": 352,
    "kind": "theorem"
   },
   "rationalCauSeqPkg": {

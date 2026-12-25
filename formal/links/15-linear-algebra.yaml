@@ -1074,15 +1074,18 @@ ex:tensor-products-of-cyclic-groups:
   - decl: [TensorProduct.quotTensorQuotEquivQuotSup,
       TensorProduct.quotTensorQuotEquivQuotSup_mk_tmul_mk,
       TauCeti.subsingleton_zmod_tensorProduct_iff,
-      TauCeti.subsingleton_tensorProduct_zmod_iff]
+      TauCeti.subsingleton_tensorProduct_zmod_iff,
+      TauCeti.isAddTorsion_iff_subsingleton_rat_tensorProduct]
     source: tauceti
     match: partial
     note: >-
       The first two are the isomorphism (R/I) ⊗ (R/J) ≅ R/(I + J) with its
-      values; for R = ℤ, I = mℤ, and J = nℤ this is (1). By the last two ℤ/n ⊗
+      values; for R = ℤ, I = mℤ, and J = nℤ this is (1). By the next two ℤ/n ⊗
       G is zero if and only if nG = G, which contains the case T = ℤ/n of (2).
-      The general case of (2) and part (3) are not among these declarations.
-    checked: 2026-12-25
+      By the last one ℚ ⊗ T is zero if and only if T is a torsion group, which
+      contains the case E = ℚ of (2). The general case of (2) and part (3) are
+      not among these declarations.
+    checked: 2026-12-26
 
 prop:tensor-product-of-maps:
   - decl: [TensorProduct.map, TensorProduct.map_tmul, TensorProduct.ext',
@@ -1096,17 +1099,25 @@ prop:tensor-product-of-maps:
     checked: 2026-12-25
 
 prop:tensor-product-isomorphisms:
-  - decl: [TensorProduct.lid, TensorProduct.comm, TensorProduct.assoc,
-      TensorProduct.assoc_tmul, TensorProduct.map_map_assoc,
-      PiTensorProduct.tprod, PiTensorProduct.lift, PiTensorProduct.lift.tprod,
-      PiTensorProduct.lift.unique]
+  - decl: [TensorProduct.lid, TensorProduct.lid_tmul, TensorProduct.comm,
+      TensorProduct.comm_tmul, TensorProduct.assoc, TensorProduct.assoc_tmul,
+      TensorProduct.map_map_assoc, PiTensorProduct.tprod, PiTensorProduct.lift,
+      PiTensorProduct.lift.tprod, PiTensorProduct.lift.unique]
     match: partial
     note: >-
       The first declarations give (1), over commutative semirings. The
       declarations on PiTensorProduct are the universal property in (2) for
       the tensor product of a family of modules, which Mathlib constructs
       directly, and not as an iterated tensor product of two factors.
-    checked: 2026-12-25
+    checked: 2026-12-26
+  - decl: [PiTensorProduct.finSnocEquiv, PiTensorProduct.finSnocEquiv_tmul]
+    source: tauceti
+    match: partial
+    note: >-
+      The isomorphism of (M₁ ⊗ … ⊗ Mₙ₋₁) ⊗ Mₙ with M₁ ⊗ … ⊗ Mₙ for the tensor
+      product of a family of modules, with its values. By induction the
+      iterated tensor product of (2) is the one of Mathlib.
+    checked: 2026-12-26
 
 prop:tensor-product-direct-sums:
   - decl: [TensorProduct.directSumLeft, TensorProduct.directSumLeft_tmul,
@@ -1128,7 +1139,7 @@ thm:tensor-product-free-modules:
     checked: 2026-12-25
 
 cor:tensor-product-vector-spaces:
-  - decl: [rank_tensorProduct', TensorProduct.sum_tmul_basis_right_eq_zero,
+  - decl: [rank_tensorProduct, TensorProduct.sum_tmul_basis_right_eq_zero,
       LinearIndependent.tmul_of_flat_left,
       Module.Flat.tensorProduct_mapIncl_injective_of_right]
     match: partial
@@ -1137,8 +1148,9 @@ cor:tensor-product-vector-spaces:
       strong rank condition, which every field has. The second one is (2) if
       the vectors w₁, …, wₙ belong to a given basis, and the third one
       contains v ⊗ w ≠ 0 for nonzero v and w. The last one is (3). Part (2)
-      for a linearly independent family was not found in this form.
-    checked: 2026-12-25
+      for a linearly independent family was not found in this form; it follows
+      by completing the family to a basis.
+    checked: 2026-12-26
 
 prop:hom-tensor-adjunction:
   - decl: [TensorProduct.lift.equiv, TensorProduct.lift.equiv_apply,
@@ -1147,9 +1159,11 @@ prop:hom-tensor-adjunction:
     note: >-
       The first three give the isomorphisms of modules, over commutative
       semirings; the module of the bilinear maps is by definition the last
-      module of the page. The last declaration is the bijection that belongs
-      to the adjunction of N ⊗ − and Hom(N, −) in the category of modules.
-    checked: 2026-12-25
+      module of the page. The last declaration is the bijection of the
+      adjunction of N ⊗ − and Hom(N, −) in the category of modules. The
+      adjunction is an instance without a name in the same file, for modules
+      in the universe of R.
+    checked: 2026-12-26
 
 thm:tensor-product-right-exact:
   - decl: [rTensor_exact, lTensor_exact, LinearMap.rTensor_surjective,
@@ -1173,8 +1187,9 @@ prop:tensor-product-with-quotient-ring:
     match: partial
     note: >-
       The isomorphism (R/I) ⊗ (R/J) ≅ R/(I + J), with its values on pure
-      tensors.
-    checked: 2026-12-25
+      tensors. Together with the declarations of Mathlib this is the whole
+      statement.
+    checked: 2026-12-26
 
 def:flat-module:
   - decl: [Module.Flat, Module.Flat.iff_rTensor_preserves_injective_linearMap]
@@ -1214,8 +1229,9 @@ ex:non-flat-modules:
     note: >-
       By the first declaration a flat module over a domain is torsion-free,
       which contains the first sentence of (1); by the second one ℚ is flat
-      over ℤ. That ℚ is not free was not found.
-    checked: 2026-12-25
+      over ℤ. The map in the second sentence of (1) is not in these
+      declarations, and that ℚ is not free was not found.
+    checked: 2026-12-26
 
 prop:linear-maps-as-tensors:
   - decl: [dualTensorHom, dualTensorHom_apply, dualTensorHomEquivOfBasis,
@@ -1228,21 +1244,23 @@ prop:linear-maps-as-tensors:
 
 prop:dual-of-tensor-product:
   - decl: [TensorProduct.dualDistribEquiv,
-      TensorProduct.dualDistribEquiv_tmul_tmul]
-    match: partial
+      TensorProduct.dualDistribEquiv_tmul_tmul,
+      Module.Basis.tensorProduct_apply, Module.Basis.dualBasis_apply_self]
+    match: general
     note: >-
-      The isomorphism with its values, for finitely generated projective
-      modules. The statement on the dual basis was not found.
-    checked: 2026-12-25
+      The first two are the isomorphism with its values, for finitely
+      generated projective modules over commutative semirings. The statement
+      on the dual basis is the case of these values on the elements of the
+      bases, which the last two describe.
+    checked: 2026-12-26
 
 prop:kronecker-product:
   - decl: [TensorProduct.toMatrix_map, Matrix.kroneckerMap_apply,
       LinearMap.trace_tensorProduct', Matrix.trace_kronecker]
     match: general
     note: >-
-      The first declaration is the matrix, also for linear maps between
-      different modules, and the third one is the trace.
-    checked: 2026-12-25
+      The first two declarations are (1), and the others give (2).
+    checked: 2026-12-26
 
 def:extension-of-scalars:
   - decl: [TensorProduct.leftModule, LinearMap.baseChange]
@@ -1258,8 +1276,9 @@ thm:extension-of-scalars-universal-property:
     match: general
     note: >-
       The first two give the isomorphism and its values, over commutative
-      semirings; the last one is the adjunction, for commutative rings.
-    checked: 2026-12-25
+      semirings; the last one is the adjunction, for commutative rings and for
+      modules in one universe that contains those of the two rings.
+    checked: 2026-12-26
 
 prop:extension-of-scalars:
   - decl: [Module.Basis.baseChange, Module.Basis.baseChange_apply,
@@ -1267,22 +1286,28 @@ prop:extension-of-scalars:
       TensorProduct.AlgebraTensorModule.cancelBaseChange,
       TensorProduct.AlgebraTensorModule.cancelBaseChange_tmul,
       TensorProduct.AlgebraTensorModule.distribBaseChange,
+      TensorProduct.AlgebraTensorModule.distribBaseChange_tmul,
       Module.Flat.baseChange]
     match: general
     note: >-
-      In this order (1) by four declarations, (2), (3), and (4), over
-      commutative semirings.
-    checked: 2026-12-25
+      In this order (1) by four declarations, (2) by two, (3) by two, and (4),
+      over commutative semirings. That the isomorphism of (2) is natural
+      follows from its values.
+    checked: 2026-12-26
 
 ex:extension-of-scalars:
-  - decl: [Module.rank_baseChange,
+  - decl: [Module.rank_baseChange, TensorProduct.equivFinsuppOfBasisLeft,
+      TensorProduct.equivFinsuppOfBasisLeft_symm_apply, Complex.basisOneI,
       IsLocalization.tensorProduct_isLocalizedModule,
       IsLocalizedModule.eq_zero_iff]
-    match: partial
+    match: general
     note: >-
-      The first declaration is (1). The other two give (3), since ℚ ⊗ M is the
-      localisation of M at the nonzero integers.
-    checked: 2026-12-25
+      The first declaration is (1). The next two say that every element of M ⊗
+      N is a sum of eᵢ ⊗ yᵢ with unique yᵢ if (eᵢ) is a basis of M; for M = ℂ
+      and the basis (1, i), which is the fourth declaration, this is (2). The
+      last two give (3), since ℚ ⊗ M is the localisation of M at the nonzero
+      integers.
+    checked: 2026-12-26
   - decl: [LinearMap.isBaseChange_complex_iff,
       TauCeti.exists_one_tmul_add_I_tmul]
     source: tauceti
@@ -1311,18 +1336,17 @@ thm:tensor-product-of-algebras-universal-property:
     note: >-
       The first two give (1), the next three (2), and the last two (3). The
       homomorphisms may be linear over a larger algebra S, and the rings may
-      be semirings, except in the statement on the coproduct.
-    checked: 2026-12-25
+      be semirings, except in the statement on the coproduct, which is for
+      commutative rings and for algebras in one universe.
+    checked: 2026-12-26
 
 prop:tensor-product-of-algebras-isomorphisms:
   - decl: [Algebra.TensorProduct.lid, Algebra.TensorProduct.comm,
-      Algebra.TensorProduct.assoc, Algebra.TensorProduct.leftAlgebra,
-      Algebra.TensorProduct.lift, Algebra.TensorProduct.ext_ring]
+      Algebra.TensorProduct.assoc, AlgHom.liftEquiv, AlgHom.liftEquiv_tmul]
     match: general
     note: >-
-      The first three give (1). The last three give (2): the homomorphism of
-      S-algebras is the one that belongs to the map S → D and to f.
-    checked: 2026-12-25
+      The first three give (1), and the last two give (2).
+    checked: 2026-12-26
 
 prop:tensor-products-of-standard-algebras:
   - decl: [MvPolynomial.algebraTensorAlgEquiv,
@@ -1337,17 +1361,20 @@ prop:tensor-products-of-standard-algebras:
     checked: 2026-12-25
 
 ex:tensor-products-of-fields:
-  - decl: [TauCeti.complexTensorProductEquivProd,
+  - decl: [TauCeti.DeligneTorus.tautologicalSplitting,
+      TauCeti.DeligneTorus.tautologicalSplitting_tmul,
+      TauCeti.tmul_one_add_smul_one_tmul_ne_zero,
+      TauCeti.not_isReduced_tensorProduct_of_pow_char_mem_range,
       TauCeti.Quaternion.complexTensorAlgEquivMatrix]
     source: tauceti
     match: partial
     note: >-
-      The first declaration is the isomorphism ℂ ⊗ A ≅ A × A for a complex
-      algebra A, with a ⊗ x ↦ (ax, āx), where ā is the complex conjugate; for
-      A = ℂ this is (1), up to the conjugation of the second component. The
-      second one is an isomorphism as in (3), without its values. Part (2) is
-      not among these declarations.
-    checked: 2026-12-25
+      The first two are (1), with the values of the page. By the third one,
+      for c = −1, the element u of (2) is not zero, and the fourth one says
+      that L ⊗ L has a nonzero nilpotent element; its proof shows that u is
+      one, but the equation uᵖ = 0 is not stated. The last one is an
+      isomorphism as in (3), without its values.
+    checked: 2026-12-26
 
 def:graded-algebra:
   - decl: [GradedAlgebra, GradedAlgHom]
@@ -1359,12 +1386,13 @@ def:graded-algebra:
 
 prop:homogeneous-ideals:
   - decl: [Ideal.homogeneous_span]
-    match: related
+    match: partial
     note: >-
       A left ideal generated by homogeneous elements is homogeneous, that is,
       it contains the homogeneous components of its elements. For a
-      commutative algebra this is the first statement.
-    checked: 2026-12-25
+      commutative algebra this is the first statement. The quotient was not
+      found.
+    checked: 2026-12-26
   - decl: [TwoSidedIdeal.homogeneous_span,
       TauCeti.GradedAlgebra.isInternal_quotientPiece,
       TauCeti.GradedAlgebra.gradedAlgebraQuotientPiece]
@@ -1389,13 +1417,16 @@ def:tensor-algebra:
 
 thm:tensor-algebra-universal-property:
   - decl: [TensorAlgebra.lift, TensorAlgebra.lift_ι_apply,
-      TensorAlgebra.hom_ext, TensorAlgebra.tprod_apply]
+      TensorAlgebra.hom_ext, TensorAlgebra.tprod_apply, AlgCat.tensorAlgebra,
+      TensorAlgebra.range_lift, TensorAlgebra.adjoin_range_ι]
     match: partial
     note: >-
-      Part (1), over commutative semirings. The homomorphism T(f) of (2) is
-      the one that (1) gives for x ↦ f(x); it has no name in Mathlib, and the
-      rules for it were not found.
-    checked: 2026-12-25
+      The first four give (1), over commutative semirings. The fifth one is
+      the functor M ↦ T(M), over commutative rings; it contains T(f) and the
+      rules for the identity and for compositions. By the last two T(f) is
+      surjective if f is. That T(f) respects the degrees was not found; it
+      follows from the values in (1).
+    checked: 2026-12-26
 
 thm:tensor-algebra-of-free-module:
   - decl: [Module.Basis.tensorAlgebra, TensorAlgebra.equivFreeAlgebra,
@@ -1404,10 +1435,11 @@ thm:tensor-algebra-of-free-module:
     match: general
     note: >-
       Over commutative semirings. The first declaration is the basis of T(M),
-      indexed by the elements of the free monoid on I, the last two give the
-      basis of Tⁿ(M), indexed by the maps from n elements to I, and the others
-      give (2).
-    checked: 2026-12-25
+      indexed by the elements of the free monoid on I; by its definition the
+      basis elements are the products of the page. The last two give the basis
+      of Tⁿ(M), indexed by the maps from n elements to I, and the others give
+      (2).
+    checked: 2026-12-26
 
 def:symmetric-algebra:
   - decl: [SymmetricAlgebra, SymmetricPower]
@@ -1436,13 +1468,14 @@ thm:symmetric-algebra-universal-property:
     checked: 2026-12-25
   - decl: [SymmetricAlgebra.map, SymmetricAlgebra.map_unique,
       SymmetricAlgebra.map_id, SymmetricAlgebra.map_comp_map,
+      TauCeti.SymmetricAlgebra.map_mem_homogeneousSubmodule,
       SymmetricPower.lift, SymmetricPower.lift_tprod, SymmetricPower.ext]
     source: tauceti
     match: partial
     note: >-
-      The first four give (2) without the statement on the degrees, and the
-      last three give (3).
-    checked: 2026-12-25
+      The first five give (2), and the last three give (3). Together with the
+      declarations of Mathlib this is the whole theorem.
+    checked: 2026-12-26
 
 thm:symmetric-algebra-of-free-module:
   - decl: [SymmetricAlgebra.equivMvPolynomial,
@@ -1453,14 +1486,17 @@ thm:symmetric-algebra-of-free-module:
       The statements on the degree n were not found.
     checked: 2026-12-25
   - decl: [TauCeti.SymmetricAlgebra.map_homogeneousSubmodule_equivMvPolynomial,
+      Module.Basis.symmetricAlgebraHomogeneous,
       TauCeti.SymmetricAlgebra.finrank_homogeneousSubmodule]
     source: tauceti
     match: partial
     note: >-
       The statements on the degree n: the image of Sⁿ(M) is the module of the
-      homogeneous polynomials of degree n, and its rank is the number of the
-      multisets with n elements from a set with r elements.
-    checked: 2026-12-25
+      homogeneous polynomials of degree n, Sⁿ(M) has the basis of the page,
+      and its rank is the number of the multisets with n elements from a set
+      with r elements. Together with the declarations of Mathlib this is the
+      whole theorem.
+    checked: 2026-12-26
 
 prop:symmetric-algebra-direct-sum:
   - decl: [SymmetricAlgebra.prodEquiv, SymmetricAlgebra.prodEquiv_ι]
@@ -1514,13 +1550,14 @@ thm:exterior-algebra-universal-property:
       ExteriorAlgebra.hom_ext, ExteriorAlgebra.map, ExteriorAlgebra.map_apply_ι,
       ExteriorAlgebra.map_id, ExteriorAlgebra.map_comp_map,
       ExteriorAlgebra.map_surjective_iff, exteriorPower.map,
-      exteriorPower.map_apply_ιMulti, exteriorPower.alternatingMapLinearEquiv,
+      exteriorPower.map_apply_ιMulti, exteriorPower.coe_map,
+      exteriorPower.alternatingMapLinearEquiv,
       exteriorPower.alternatingMapLinearEquiv_apply_ιMulti]
     match: same
     note: >-
-      The first three give (1), the next seven (2), and the last two (3), for
+      The first three give (1), the next eight (2), and the last two (3), for
       n = 0 too.
-    checked: 2026-12-25
+    checked: 2026-12-26
 
 prop:contraction-exterior-algebra:
   - decl: [CliffordAlgebra.contractLeft, CliffordAlgebra.contractLeft_one,
@@ -1533,12 +1570,15 @@ prop:contraction-exterior-algebra:
       φ; the page is the case of the form 0. The formula for the product of n
       vectors was not found.
     checked: 2026-12-25
-  - decl: [TauCeti.ExteriorAlgebra.contractLeft_ιMulti]
+  - decl: [TauCeti.ExteriorAlgebra.contractLeft_mem_exteriorPower,
+      TauCeti.ExteriorAlgebra.contractLeft_ιMulti]
     source: tauceti
     match: partial
     note: >-
-      The formula for the contraction of x₁ ∧ … ∧ xₙ.
-    checked: 2026-12-25
+      That the contraction maps Λⁿ⁺¹(M) to Λⁿ(M), and the formula for the
+      contraction of x₁ ∧ … ∧ xₙ. With the declarations of Mathlib this is the
+      whole statement except the uniqueness, which follows by induction.
+    checked: 2026-12-26
 
 thm:exterior-power-basis:
   - decl: [Module.Basis.ExteriorAlgebra, ExteriorAlgebra.basis_apply,
@@ -1549,12 +1589,6 @@ thm:exterior-power-basis:
     note: >-
       The basis of Λ(M) is indexed by the finite subsets of I, which gives the
       rank 2ʳ, and the basis of Λⁿ(M) by those with n elements.
-    checked: 2026-12-25
-  - decl: [TauCeti.ExteriorAlgebra.finrank_eq_two_pow]
-    source: tauceti
-    match: partial
-    note: >-
-      The rank 2ʳ of Λ(M).
     checked: 2026-12-25
 
 thm:determinant-top-exterior-power:
@@ -1573,9 +1607,10 @@ thm:determinant-top-exterior-power:
     note: >-
       The first declaration is the isomorphism of Λⁿ(M) with R that takes the
       exterior product of n vectors to their determinant. The second one is
-      the formula of (1), and the third one is (2). The criterion for bases in
-      (1) follows with the declaration of Mathlib, but it is not stated.
-    checked: 2026-12-25
+      the formula of (1), and the third one is (2). Together with the
+      declaration of Mathlib this gives the whole theorem: the criterion for
+      bases in (1) follows from the formula in one step, but it is not stated.
+    checked: 2026-12-26
 
 prop:minors-exterior-power:
   - decl: [Module.Basis.toMatrix_exteriorPower_map,
@@ -1584,25 +1619,33 @@ prop:minors-exterior-power:
     match: general
     note: >-
       The first declaration is (1), for modules with bases that are indexed by
-      finite linearly ordered sets. The second one is the Cauchy–Binet formula
-      for any k rows and k columns, and the third one states it for the
-      matrices of all minors of order k.
-    checked: 2026-12-25
+      finite linearly ordered sets; it writes the determinant of the
+      transposed minor, which has the same value. The second one is the
+      Cauchy–Binet formula for any k rows and k columns, and the third one
+      states it for the matrices of all minors of order k.
+    checked: 2026-12-26
 
 thm:exterior-product-linear-independence:
-  - decl: [exteriorPower.ιMulti_family_linearIndependent_field]
+  - decl: [exteriorPower.ιMulti_family_linearIndependent_field,
+      AlternatingMap.map_linearDependent]
     match: partial
     note: >-
-      For a linearly independent family of vectors the exterior products of k
-      of them are linearly independent. This contains one direction of (1).
-    checked: 2026-12-25
+      Part (1). By the first declaration the exterior products of k members of
+      a linearly independent family are linearly independent, so they are not
+      zero; by the second one an alternating map is zero on linearly dependent
+      vectors. Parts (2) and (3) were not found.
+    checked: 2026-12-26
   - decl: [exteriorPower.ιMulti_ne_zero_iff,
-      TauCeti.exteriorPower.mem_span_range_iff_ι_mul_ιMulti_eq_zero]
+      TauCeti.exteriorPower.mem_span_range_iff_ι_mul_ιMulti_eq_zero,
+      ExteriorAlgebra.ιMulti_mem_span_of_mem_span]
     source: tauceti
     match: partial
     note: >-
-      Parts (1) and (2). Part (3) is not among these declarations.
-    checked: 2026-12-25
+      The first two are (1) and (2). By the last one w₁ ∧ … ∧ wₖ is a multiple
+      of v₁ ∧ … ∧ vₖ if all wᵢ lie in the span of the vectors vᵢ, which with
+      (1) is one direction of (3). The other direction follows from (2), but
+      it is not stated.
+    checked: 2026-12-26
 
 ex:decomposable-vectors:
   - decl: [exteriorPower.mem_range_ιMulti_iff_forall_ι_contract_mul_eq_zero]
@@ -1639,6 +1682,15 @@ def:graded-tensor-product:
       with exponents in ι are defined, for example ℕ or ℤ/2. The degrees of
       the graded tensor product itself are not among these declarations.
     checked: 2026-12-25
+  - decl: [TauCeti.gradedTensorGrading, TauCeti.tmul_mem_gradedTensorGrading,
+      TauCeti.instGradedAlgebraGradedTensorGrading]
+    source: tauceti
+    match: definition
+    note: >-
+      The degrees of the graded tensor product: its elements of degree n are
+      the sums of elements a ⊗ b of degrees p and q with p + q = n, and it is
+      a graded algebra.
+    checked: 2026-12-26
 
 prop:exterior-algebra-direct-sum:
   - decl: [ExteriorAlgebra.prodEquivTensor,
@@ -1657,8 +1709,9 @@ prop:exterior-algebra-direct-sum:
     note: >-
       The isomorphism of Λⁿ(M ⊕ N) with the direct sum of the modules Λᵖ(M) ⊗
       Λ^q(N) for p + q = n, as the part of degree n of the isomorphism of
-      Mathlib.
-    checked: 2026-12-25
+      Mathlib. Together with the declarations of Mathlib this is the whole
+      statement.
+    checked: 2026-12-26
 
 def:clifford-algebra:
   - decl: [CliffordAlgebra, CliffordAlgebra.ι, CliffordAlgebra.ι_sq_scalar,
@@ -1684,41 +1737,71 @@ prop:clifford-algebra-relations:
       CliffordAlgebra.gradedAlgebra, CliffordAlgebra.evenOdd_isCompl,
       CliffordAlgebra.reverse, CliffordAlgebra.reverse_ι,
       CliffordAlgebra.reverse.map_one, CliffordAlgebra.reverse.map_mul,
-      CliffordAlgebra.reverse_reverse]
+      CliffordAlgebra.reverse_reverse, CliffordAlgebra.hom_ext]
     match: same
     note: >-
-      The first three give (1), the next three (2), and the others (3).
-    checked: 2026-12-25
+      The first three give (1), the next three (2), and the others (3). The
+      uniqueness in (3) is the last declaration for homomorphisms to the
+      opposite algebra.
+    checked: 2026-12-26
 
 thm:clifford-algebra-basis:
-  - decl: [CliffordAlgebra.changeFormEquiv, CliffordAlgebra.equivExterior]
+  - decl: [CliffordAlgebra.changeFormEquiv,
+      LinearMap.BilinMap.toQuadraticMap_surjective,
+      CliffordAlgebra.equivExterior]
     match: partial
     note: >-
       By the first declaration Cl(Q) and Cl(Q′) are isomorphic modules if Q′ −
-      Q comes from a bilinear form, and by the second one Cl(Q) is isomorphic
-      to the module Λ(M) if 2 is a unit. The basis was not found.
-    checked: 2026-12-25
+      Q comes from a bilinear form, and by the second one this is so for all
+      quadratic forms on a free module. So Cl(Q) is isomorphic to the module
+      Λ(M). The third one is this isomorphism for every module M if 2 is a
+      unit. That the elements e_H form a basis was not found.
+    checked: 2026-12-26
   - decl: [CliffordAlgebra.span_prod_map_ι_sublist_eq_top,
-      CliffordAlgebra.finrank_eq_two_pow, CliffordAlgebra.finrank_evenOdd,
-      CliffordAlgebra.basis_eq_prod_map_sort]
+      CliffordAlgebra.instFree, CliffordAlgebra.finrank_eq_two_pow,
+      CliffordAlgebra.finrank_evenOdd, CliffordAlgebra.basis_eq_prod_map_sort]
     source: tauceti
     match: partial
     note: >-
       The first declaration says that the elements e_H generate the module,
-      and the second one that Cl(Q) has the rank 2ⁿ, over every nontrivial
-      commutative ring and for every quadratic form; together they give the
-      basis. The third one is the rank 2ⁿ⁻¹ of the two parts of the grading,
-      over a field. The last one gives the basis itself if 2 is a unit and the
-      basis of M is orthogonal.
-    checked: 2026-12-25
+      and by the next two Cl(Q) is free of rank 2ⁿ, over every nontrivial
+      commutative ring and for every quadratic form. Together they give the
+      basis, since 2ⁿ generators of a free module of rank 2ⁿ form a basis. The
+      fourth one is the rank 2ⁿ⁻¹ of the two parts of the grading, over a
+      field. The last one gives the basis itself if 2 is a unit and the basis
+      of M is orthogonal.
+    checked: 2026-12-26
 
-ex:clifford-algebras-rank-one:
-  - decl: [CliffordAlgebraComplex.equiv, CliffordAlgebraComplex.toComplex_ι]
+prop:clifford-exterior-isomorphism:
+  - decl: [LinearMap.BilinMap.toQuadraticMap_surjective,
+      CliffordAlgebra.changeFormEquiv, CliffordAlgebra.changeForm_one,
+      CliffordAlgebra.changeForm_ι_mul]
     match: partial
     note: >-
-      Part (1). The isomorphism with R[X]/(X² − a) and part (2) were not
-      found.
-    checked: 2026-12-25
+      The first declaration is (1). The others give (2) without the
+      uniqueness, which follows by induction: for Q′ = 0 and the bilinear form
+      −B the isomorphism has the values of the page. They hold for every
+      module with a bilinear form B with B(x, x) = Q(x). That the elements e_H
+      form a basis was not found.
+    checked: 2026-12-26
+  - decl: [CliffordAlgebra.instFree, CliffordAlgebra.basis_eq_prod_map_sort]
+    source: tauceti
+    match: partial
+    note: >-
+      For a module with a finite or infinite basis the module Cl(Q) is free.
+      The second declaration is (3) if 2 is a unit and the basis of M is
+      orthogonal.
+    checked: 2026-12-26
+
+ex:clifford-algebras-rank-one:
+  - decl: [CliffordAlgebraComplex.equiv, CliffordAlgebraComplex.toComplex_ι,
+      CliffordAlgebraDualNumber.equiv]
+    match: partial
+    note: >-
+      The first two give (1), and the last one is the isomorphism with
+      R[X]/(X² − a) for a = 0. This isomorphism for general a and part (2)
+      were not found.
+    checked: 2026-12-26
   - decl: [TauCeti.realCliffordZeroOneEquivComplex,
       TauCeti.realCliffordOneZeroEquivProd,
       TauCeti.realCliffordOneZeroEquivProd_ι]
@@ -1746,35 +1829,57 @@ ex:clifford-algebras-rank-two:
     source: tauceti
     match: partial
     note: >-
-      The first declaration is (1), and the other two give (2).
-    checked: 2026-12-25
+      The first declaration is (1), and the other two give (2). Together with
+      the declarations of Mathlib this is the whole example.
+    checked: 2026-12-26
 
 thm:clifford-algebra-orthogonal-sum:
   - decl: [CliffordAlgebra.prodEquiv, CliffordAlgebra.ofProd_ι_mk]
-    match: same
-    note: >-
-      The isomorphism of algebras with its values on the vectors, from which
-      it follows that it respects the degrees.
-    checked: 2026-12-25
-
-prop:even-clifford-algebra:
-  - decl: [CliffordAlgebra.equivEven]
     match: partial
     note: >-
-      The case a = −1, for modules over commutative rings.
-    checked: 2026-12-25
-  - decl: [TauCeti.CliffordAlgebra.evenProdSMulSqEquiv]
+      The isomorphism of algebras with its values on the vectors, over
+      commutative rings. That it respects the degrees was not found. It
+      follows from the values, since both sides are generated by the vectors,
+      which have degree 1.
+    checked: 2026-12-26
+  - decl: [TauCeti.gradedTensorGrading, TauCeti.tmul_mem_gradedTensorGrading,
+      TauCeti.instGradedAlgebraGradedTensorGrading]
+    source: tauceti
+    match: related
+    note: >-
+      The degrees of the graded tensor product of two graded algebras, which
+      make it a graded algebra. The isomorphism of the page is not among these
+      declarations.
+    checked: 2026-12-26
+
+prop:even-clifford-algebra:
+  - decl: [CliffordAlgebra.equivEven, CliffordAlgebraQuaternion.equiv]
+    match: partial
+    note: >-
+      The case a = −1, for modules over commutative rings. The second
+      declaration identifies the Clifford algebra of −x² − y² with the
+      quaternions, so the two give the statement on ℝ³. The case of a general
+      a was not found.
+    checked: 2026-12-26
+  - decl: [TauCeti.CliffordAlgebra.evenProdSMulSqEquiv,
+      TauCeti.CliffordAlgebra.evenProdSMulSqEquiv_symm_ι,
+      TauCeti.realCliffordZeroTwoEquivQuaternion]
     source: tauceti
     match: general
     note: >-
-      For a unit a of a commutative ring the even Clifford algebra of Q(x) +
-      at² is isomorphic to Cl(−a⁻¹Q). The form −aQ of the page is isometric to
-      −a⁻¹Q by x ↦ ax.
-    checked: 2026-12-25
+      For a module over a commutative ring and a unit a the even Clifford
+      algebra of Q(x) + at² is isomorphic to Cl(−a⁻¹Q), and the vector x of
+      the latter belongs to −a⁻¹(0, 1)(x, 0). The form −aQ of the page is
+      isometric to −a⁻¹Q by x ↦ ax, and this gives the values of the page. The
+      statement on ℝ³ is the case a = −1 and Q = −x² − y², with the last
+      declaration.
+    checked: 2026-12-26
 
 thm:clifford-algebra-hyperbolic:
   - decl: [TauCeti.SpinPolarizationData.hyperbolic,
-      TauCeti.SpinPolarizationData.cliffordEquivEnd, TauCeti.spinAction_ι_wedge,
+      TauCeti.SpinPolarizationData.cliffordEquivEnd,
+      TauCeti.SpinPolarizationData.cliffordEquivEnd_apply,
+      TauCeti.spinAction_ι_wedge, TauCeti.spinAction_ι_contract,
       TauCeti.SpinPolarizationData.cliffordEquivMatrix]
     source: tauceti
     match: general
@@ -1783,7 +1888,19 @@ thm:clifford-algebra-hyperbolic:
       endomorphisms of Λ(W) for every quadratic form Q on a space of dimension
       2r that is the direct sum of two subspaces W and W′ on which Q is zero,
       where the polar form identifies W′ with the dual of W. By the first one
-      the form of the page is such a form. The vectors of W act by the
-      exterior product, and those of W′ by contraction. The last declaration
-      is the isomorphism with the matrices.
-    checked: 2026-12-25
+      the form of the page, on W* ⊕ W in this order, is such a form. By the
+      next three the vectors of W act by the exterior product, and those of W′
+      by contraction. The last declaration is the isomorphism with the
+      matrices.
+    checked: 2026-12-26
+
+cor:clifford-algebra-hyperbolic-ring:
+  - decl: [TauCeti.SpinPolarizationData.hyperbolic,
+      TauCeti.SpinPolarizationData.cliffordEquivEnd,
+      TauCeti.SpinPolarizationData.cliffordEquivEnd_apply,
+      TauCeti.SpinPolarizationData.cliffordEquivMatrix]
+    source: tauceti
+    match: partial
+    note: >-
+      The case in which R is a field.
+    checked: 2026-12-26

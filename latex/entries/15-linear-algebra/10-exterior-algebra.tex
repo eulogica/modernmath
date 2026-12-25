@@ -145,7 +145,7 @@ $\varphi+\psi$ it follows that $i_\varphi i_\psi+i_\psi i_\varphi=0$.
 
 \begin{theorem}[Exterior algebra of a free module]\label{thm:exterior-power-basis}
 \uses{def:exterior-algebra}
-\origin{\cite[Chapter~1, Exercise~5, p.~117]{Rowen1991}; \cite[Chapter~XIX, Proposition~1.1]{Lang2002}; \cite[Corollary~A2.3(d), p.~573]{Eisenbud1995}}
+\origin{\cite[Exercises for Section~1.9, Tensor Algebras, Exercise~5, p.~117]{Rowen1991}; \cite[Chapter~XIX, Proposition~1.1]{Lang2002}; \cite[Corollary~A2.3(d), p.~573]{Eisenbud1995}}
 Let $M$ be a module with a basis $(e_i)_{i\in I}$, and let $I$ be totally ordered. For a finite subset $H=\{i_1<\dots<i_n\}$ of $I$ let
 $e_H=e_{i_1}\wedge\dots\wedge e_{i_n}$, with $e_\emptyset=1$. Then the elements $e_H$ form a basis of the module $\Lambda(M)$, and those
 with $\lvert H\rvert=n$ form a basis of $\Lambda^n(M)$. If $I$ has $r$ elements, then $\Lambda^n(M)$ is free of rank $\binom rn$, in
@@ -173,6 +173,7 @@ Every set has a total order by the axiom of choice. A different order changes on
 \begin{theorem}[Determinants and the highest exterior power]\label{thm:determinant-top-exterior-power}
 \uses{thm:exterior-algebra-universal-property, def:determinant-endomorphism, def:determinant}
 \origin{\cite[Chapter~XIX, Section~1, pp.~731--735]{Lang2002}; \cite[pp.~576--578]{Rotman2015}}
+\source{\cite[Chapter~XIII, Proposition~4.18]{Lang2002}}
 Let $n\geq1$, and let $M$ be a module with a basis $(e_1,\dots,e_n)$. Then $\Lambda^n(M)$ is free with the basis element $e_1\wedge\dots\wedge e_n$.
 \begin{enumerate}
 \item If $x_j=\sum_{i=1}^na_{ij}e_i$ for $j=1,\dots,n$ and $A=(a_{ij})$, then $x_1\wedge\dots\wedge x_n=\det(A)\,e_1\wedge\dots\wedge e_n$.
@@ -258,7 +259,7 @@ correspond to the lines in $\Lambda^k(V)$ that are spanned by nonzero decomposab
 
 \begin{example}[Decomposable elements of degree two]\label{ex:decomposable-vectors}
 \uses{def:exterior-algebra, def:dimension}
-\origin{\cite[Nos.~77 and~88]{Grassmann1862}}
+\origin{\cite[Nos.~77b and~88]{Grassmann1862}}
 Let $V$ be a vector space over $K$.
 \begin{enumerate}
 \item If $e_1,e_2,e_3,e_4\in V$ are linearly independent, then $e_1\wedge e_2+e_3\wedge e_4$ is not decomposable.
@@ -285,7 +286,7 @@ $0=v_2\wedge\omega=-b\,v_1\wedge v_2\wedge v_3$, so $b=c=0$ and $\omega=(av_1)\w
 
 \begin{proposition}[Exterior powers of the dual module]\label{prop:exterior-power-duality}
 \uses{def:exterior-algebra, def:determinant}
-\origin{\cite[Chapter~XIX, Proposition~1.5]{Lang2002}}
+\origin{\cite[Chapter~XIX, Proposition~1.5 and Exercise~3]{Lang2002}}
 Let $M$ be a module and $n\geq1$. There is exactly one bilinear map $\Lambda^n(M^*)\times\Lambda^n(M)\to R$ with
 \[
 \langle\varphi_1\wedge\dots\wedge\varphi_n,\,x_1\wedge\dots\wedge x_n\rangle=\det\bigl(\varphi_i(x_j)\bigr)\qquad(\varphi_i\in M^*,\ x_j\in M).
@@ -334,14 +335,17 @@ $M'\times M'\to\mathbb{Z}/p$ that is not zero. It factors through $\Lambda^2(M')
 \end{proof}
 
 \begin{definition}[Graded tensor product]\label{def:graded-tensor-product}
-\uses{def:graded-algebra, prop:tensor-product-direct-sums}
+\uses{def:graded-algebra, prop:tensor-product-direct-sums, def:tensor-product-of-algebras}
 \origin{\cite[Chapter~XVI, Section~6, p.~632]{Lang2002}; \cite[Definition~19.3]{GortzWedhorn2023}; \cite[Chapter~12, Section~4, pp.~157--158]{Husemoller1994}}
 Let $G$ be $\mathbb{N}$ or $\mathbb{Z}/2$, and let $A$ and $B$ be $G$-graded algebras. The \emph{graded tensor product}
 $A\mathbin{\widehat\otimes}B$ is the module $A\otimes B=\bigoplus_{g,h}A_g\otimes B_h$ with the bilinear multiplication for which
 \[
 (a\otimes b)(a'\otimes b')=(-1)^{qp'}aa'\otimes bb'
 \]
-if $b\in B$ has degree $q$ and $a'\in A$ has degree $p'$. The sign depends only on the parity of $q$ and of $p'$. If $a$, $a'$, $a''$ and
+if $b\in B$ has degree $q$ and $a'\in A$ has degree $p'$. The sign depends only on the parity of $q$ and of $p'$. Such a multiplication
+exists, and there is only one: on $(A_g\otimes B_h)\times(A_{g'}\otimes B_{h'})$ it is the multiplication of the algebra $A\otimes B$ of
+Definition~\ref{def:tensor-product-of-algebras} times the sign that belongs to $h$ and $g'$, and $A\otimes B$ is the direct sum of the modules
+$A_g\otimes B_h$. If $a$, $a'$, $a''$ and
 $b$, $b'$, $b''$ are homogeneous of degrees $p$, $p'$, $p''$ and $q$, $q'$, $q''$, then both products of $a\otimes b$, $a'\otimes b'$, and
 $a''\otimes b''$ have the sign $(-1)^{qp'+qp''+q'p''}$. So the multiplication is associative, and $A\mathbin{\widehat\otimes}B$ is a
 $G$-graded algebra with the unit element $1\otimes1$. Its elements of degree $n$ form the sum of the modules $A_g\otimes B_h$ with $g+h=n$.
@@ -391,17 +395,20 @@ homomorphisms are inverse to each other on the elements $1\otimes x$, which gene
 Grassmann introduced a product of this kind in 1844. In his \emph{outer multiplication} of line segments two factors can be interchanged
 only with a change of the sign, and a product is zero if its factors are dependent \cite[\S\S~32 to~37]{Grassmann1844}. In the second
 version of the theory, of 1862, he gives the rule for linear expressions: the product of $n$ linear combinations of $n$ quantities is the
-determinant of the coefficients times the product of the quantities \cite[No.~63]{Grassmann1862}. He proves that a product is zero if and
-only if its factors are linearly dependent and that two nonzero products are proportional if and only if they belong to the same subspace
+determinant of the coefficients times the product of the quantities \cite[No.~63]{Grassmann1862}. The product of $m$ linear combinations of
+$n$ quantities is a linear combination of the products of $m$ of the quantities, and its coefficients are minors
+\cite[No.~65]{Grassmann1862}, as in Proposition~\ref{prop:minors-exterior-power}(1). If the quantities are linearly independent, then so are
+these products \cite[No.~69]{Grassmann1862}, as in Theorem~\ref{thm:exterior-power-basis}. He proves that a product is zero if and only if its
+factors are linearly dependent and that two nonzero products are proportional if and only if they belong to the same subspace
 \cite[Nos.~61, 66, and~70]{Grassmann1862}. This is Theorem~\ref{thm:exterior-product-linear-independence}. He calls a product of $m$ vectors
 a \emph{simple} quantity of the $m$th order, and the sum in Example~\ref{ex:decomposable-vectors}(1) is his example of one that is not
-simple \cite[No.~77]{Grassmann1862}. According to Dorier, Grassmann's work was a source for the exterior algebra of Cartan
+simple, in the remark after No.~77b \cite[p.~51]{Grassmann1862}. According to Dorier, Grassmann's work was a source for the exterior algebra of Cartan
 \cite[pp.~242--245]{Dorier1995}. Theorems on the product of two determinants, of which the Cauchy--Binet formula is one, are older: Binet
 and Cauchy found them in 1812, independently of each other \cite[pp.~80--131]{Muir1906}.
 
 The definition as a quotient of the tensor algebra and the universal property for algebras follow Section~3.9 of the book of Jacobson
-\cite{Jacobson1989}. The universal property for alternating maps, the determinant, and the duality are treated as in Section~1 of
-Chapter~XIX of the book of Lang \cite{Lang2002}, and the statements on linear independence, injective maps, and determinants as in the
+\cite{Jacobson1989}. The universal property for alternating maps, the determinant, and the duality are treated as in Section~1 and the
+exercises of Chapter~XIX of the book of Lang \cite{Lang2002}, and the statements on linear independence, injective maps, and determinants as in the
 sections on exterior algebra in Chapter~B-5 of the book of Rotman \cite{Rotman2015}. Minors, direct sums, and extension of scalars are in
 Section~A2.3 of the book of Eisenbud \cite{Eisenbud1995}, and an exercise in the book of Rowen \cite{Rowen1991} treats free modules of any
 rank. Graded tensor products are defined in Section~4 of Chapter~12 of the book of Husemoller \cite{Husemoller1994}. Lombardi and Quitt\'e
@@ -415,15 +422,20 @@ The formalisation links to Mathlib on this page point to the directory \nolinkur
 \nolinkurl{ExteriorAlgebra/Basic} (by Zhangir Azerbayev, Adam Topaz, and Eric Wieser), as the Clifford algebra of the quadratic form $0$.
 The same folder contains its grading (\texttt{Grading}, by Eric Wieser), its basis for a free module (\texttt{Basis}, by Daniel Morrison),
 and direct sums and extension of scalars (\texttt{Product} and \texttt{BaseChange}, by Nailin Guan). The exterior powers are in the files
-\texttt{Basic} (by Sophie Morel and Jo\"el Riou), \texttt{Basis} (by Sophie Morel and Daniel Morrison), and \texttt{Pairing} (by Jo\"el Riou
-and Sophie Morel) of the folder \texttt{ExteriorPower}, the contraction in \nolinkurl{CliffordAlgebra/Contraction} (by Eric Wieser), and the
-graded tensor product in \nolinkurl{TensorProduct/Graded/Internal} (by Eric Wieser).
+\texttt{Basic} (by Sophie Morel and Jo\"el Riou), \texttt{Basis} (by Sophie Morel and Daniel Morrison), \texttt{Pairing} (by Jo\"el Riou
+and Sophie Morel), and \texttt{BaseChange} (by Nailin Guan) of the folder \texttt{ExteriorPower}, the contraction in
+\nolinkurl{CliffordAlgebra/Contraction} (by Eric Wieser), and the graded tensor product in \nolinkurl{TensorProduct/Graded/Internal} (by
+Eric Wieser). That an alternating map is zero on linearly dependent vectors is in \nolinkurl{Alternating/Basic} (by Eric Wieser and Zhangir
+Azerbayev).
 
 The formula for the contraction of a product, the rule $a\wedge b=(-1)^{pq}\,b\wedge a$ for all elements of degrees $p$ and $q$,
 Theorem~\ref{thm:determinant-top-exterior-power}, Proposition~\ref{prop:minors-exterior-power}, and
 Theorem~\ref{thm:exterior-product-linear-independence}(2) were not found in Mathlib, but they are in Tau Ceti, in the directory
 \nolinkurl{TauCeti/LinearAlgebra} (by the Tau Ceti contributors). They are in the files \texttt{Basic}, \texttt{Basis}, and \texttt{Plucker}
 of the folder \texttt{ExteriorPower}, in \nolinkurl{ExteriorAlgebra/Contraction.lean}, and in \nolinkurl{Matrix/Compound.lean}, which
-contains the Cauchy--Binet formula. The rule $a\wedge a=0$ for elements of odd degree,
-Theorem~\ref{thm:exterior-product-linear-independence}(3), and Example~\ref{ex:exterior-powers-injective-maps}(2) were found in neither of
+contains the Cauchy--Binet formula. The files \texttt{Decomposable} and \nolinkurl{Prod/Basic} of the folder \texttt{ExteriorPower} contain a
+criterion for decomposable elements and the exterior powers of a direct sum, and the degrees of a graded tensor product are in
+\nolinkurl{TauCeti/RingTheory/GradedAlgebra/TensorProduct.lean}. One direction of
+Theorem~\ref{thm:exterior-product-linear-independence}(3) is in \nolinkurl{ExteriorAlgebra/Subspace.lean} (by Codex), and the other one follows
+from (2). The rule $a\wedge a=0$ for elements of odd degree and Example~\ref{ex:exterior-powers-injective-maps}(2) were found in neither of
 them.

@@ -277,7 +277,9 @@ Morrison and Eric Wieser). Extension of scalars is in the files `Tower` (by Kim 
 `Mathlib/Algebra/Category/ModuleCat/ChangeOfRings` (by Jujian Zhang). The coproduct of commutative algebras is in
 `Mathlib/Algebra/Category/CommAlgCat/Monoidal` (by Yaël Dillies, Christian Merten, Michał Mrugała, and Andrew Yang).
 
-The uniqueness of $x$ and $y$ in {prf:ref}`ex-extension-of-scalars`(2) and the examples of $\mathbb{C}\otimes\mathbb{C}$ and
-$\mathbb{C}\otimes\mathbb{H}$ in {prf:ref}`ex-tensor-products-of-fields` were not found in Mathlib, but they are in Tau Ceti (by the Tau
-Ceti contributors), in the files `TauCeti/LinearAlgebra/Complex/RealForm.lean`, `TauCeti/RingTheory/TensorProduct/Complex.lean`,
-and `TauCeti/Algebra/CentralSimple/Quaternion.lean`. The example with nilpotent elements was found in neither of them.
+{prf:ref}`ex-tensor-products-of-fields` was not found in Mathlib, but it is in Tau Ceti (by the Tau Ceti contributors): $\mathbb{C}\otimes\mathbb{C}$
+in `TauCeti/Algebra/AlgebraicGroup/DeligneTorus/Tautological.lean`, the example with nilpotent elements in `Reduced` and
+`IsDomain` of the folder `TauCeti/RingTheory/TensorProduct`, and $\mathbb{C}\otimes\mathbb{H}$ in
+`TauCeti/Algebra/CentralSimple/Quaternion.lean`. Real forms of complex vector spaces, as in
+{prf:ref}`ex-extension-of-scalars`(2), are in `Conjugation` and `RealForm` of the folder
+`TauCeti/LinearAlgebra/Complex`.

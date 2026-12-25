@@ -24,8 +24,9 @@ $M^*=\operatorname{Hom}_R(M,R)$. A *basis* of a module $M$ is a family $(e_i)_{i
 expression $x=\sum_{i\in I}a_ie_i$ with $a_i\in R$ and $a_i=0$ for all but finitely many $i$. The index set may be infinite or empty. A module
 with a basis is *free*. For every family $(z_i)_{i\in I}$ in a module $N$ there is exactly one linear map $M\to N$ with $e_i\mapsto z_i$ for
 all $i$. Exact sequences of modules are those of {prf:ref}`def-exact-sequence`: $M'\xrightarrow{f}M\xrightarrow{g}M''$ is exact if the
-image of $f$ is the kernel of $g$. The tensor products of Banach spaces ([](#sec-projective-tensor-norm)) and of C*-algebras
-([](#sec-tensor-products)) are completions of the tensor product of this page with respect to suitable norms.
+image of $f$ is the kernel of $g$. The tensor products of Hilbert spaces ({prf:ref}`def-hilbert-tensor-product`), of Banach spaces
+([](#sec-projective-tensor-norm)), and of C*-algebras ([](#sec-tensor-products)) are completions of the tensor product of this
+page with respect to suitable norms.
 
 (sec-tensor-products-universal-property)=
 ## The universal property
@@ -43,8 +44,9 @@ $$
 (ax,y)-a(x,y),\qquad(x,ay)-a(x,y)
 \end{gathered}
 $$
-with $x,x'\in M$, $y,y'\in N$, and $a\in R$. The *tensor product* of $M$ and $N$ over $R$ is the module $M\otimes_RN=F/D$. It is also written
-$M\otimes N$. The class of the basis element $(x,y)$ is denoted by $x\otimes y$, and the elements of this form are the *pure tensors*.
+with $x,x'\in M$, $y,y'\in N$, and $a\in R$. The *tensor product* of $M$ and $N$ over $R$ is the module $M\otimes_RN=F/D$. It is also
+written $M\otimes N$. The class of the basis element $(x,y)$ is denoted by $x\otimes y$, and the elements of this form are the
+*pure tensors*, which are also called *elementary tensors*.
 :::
 
 :::{prf:theorem} Universal property of the tensor product
@@ -159,9 +161,10 @@ Let $M$, $N$, $P$ be modules.
    and each of them is the only linear map with these values. They are natural: they commute with the maps $f\otimes g$ of
    {prf:ref}`prop-tensor-product-of-maps`.
 1. Let $n\geq1$, let $M_1,\dots,M_n$ be modules, and let $M_1\otimes\dots\otimes M_n=(M_1\otimes\dots\otimes M_{n-1})\otimes M_n$, with
-   $x_1\otimes\dots\otimes x_n=(x_1\otimes\dots\otimes x_{n-1})\otimes x_n$. The map $(x_1,\dots,x_n)\mapsto x_1\otimes\dots\otimes x_n$ is
-   multilinear, that is, linear in each variable. For every module $P$ and every multilinear map $\mu\colon M_1\times\dots\times M_n\to P$
-   there is exactly one linear map $f\colon M_1\otimes\dots\otimes M_n\to P$ with $f(x_1\otimes\dots\otimes x_n)=\mu(x_1,\dots,x_n)$.
+   $x_1\otimes\dots\otimes x_n=(x_1\otimes\dots\otimes x_{n-1})\otimes x_n$. For $n=1$ this is the module $M_1$ with its elements $x_1$. The
+   map $(x_1,\dots,x_n)\mapsto x_1\otimes\dots\otimes x_n$ is multilinear, that is, linear in each variable. For every module $P$ and every
+   multilinear map $\mu\colon M_1\times\dots\times M_n\to P$ there is exactly one linear map $f\colon M_1\otimes\dots\otimes M_n\to P$ with
+   $f(x_1\otimes\dots\otimes x_n)=\mu(x_1,\dots,x_n)$.
 
 :::
 
@@ -466,20 +469,29 @@ $e_k\otimes f_l$. So a basis is mapped to a basis.
 :::{prf:proposition} Kronecker products
 :label: prop-kronecker-product
 
-Let $M$ and $N$ be modules with finite bases $(e_1,\dots,e_m)$ and $(f_1,\dots,f_n)$, let $f$ be an endomorphism of $M$ with the matrix
-$A=(a_{ij})$, and let $g$ be an endomorphism of $N$ with the matrix $B=(b_{kl})$. With respect to the basis $(e_i\otimes f_k)$ the entry of
-the matrix of $f\otimes g$ in the row $(i,k)$ and the column $(j,l)$ is $a_{ij}b_{kl}$. In the lexicographic order of the pairs this matrix
-is the *Kronecker product*
-$$
-A\otimes B=\begin{pmatrix}a_{11}B&\cdots&a_{1m}B\\\vdots&&\vdots\\a_{m1}B&\cdots&a_{mm}B\end{pmatrix}.
-$$
-We have $\operatorname{tr}(f\otimes g)=\operatorname{tr}(f)\operatorname{tr}(g)$.
+Let $M$, $M'$, $N$, and $N'$ be modules with the finite bases $(e_1,\dots,e_m)$, $(e'_1,\dots,e'_p)$, $(f_1,\dots,f_n)$, and
+$(f'_1,\dots,f'_q)$. Let $f\colon M\to M'$ be a linear map with the matrix $A=(a_{ij})$, that is, $f(e_j)=\sum_ia_{ij}e'_i$, and let
+$g\colon N\to N'$ be a linear map with the matrix $B=(b_{kl})$.
+
+1. With respect to the bases $(e_j\otimes f_l)$ and $(e'_i\otimes f'_k)$ the entry of the matrix of $f\otimes g$ in the row $(i,k)$ and
+   the column $(j,l)$ is $a_{ij}b_{kl}$. In the lexicographic order of the pairs this matrix is the *Kronecker product*
+
+   $$
+   A\otimes B=\begin{pmatrix}a_{11}B&\cdots&a_{1m}B\\\vdots&&\vdots\\a_{p1}B&\cdots&a_{pm}B\end{pmatrix}.
+   $$
+
+1. If $M'=M$ and $N'=N$, then $\operatorname{tr}(f\otimes g)=\operatorname{tr}(f)\operatorname{tr}(g)$.
+
 :::
 
 :::{prf:proof}
-We have $(f\otimes g)(e_j\otimes f_l)=f(e_j)\otimes g(f_l)=\sum_{i,k}a_{ij}b_{kl}\,e_i\otimes f_k$. The trace is
+(1) We have $(f\otimes g)(e_j\otimes f_l)=f(e_j)\otimes g(f_l)=\sum_{i,k}a_{ij}b_{kl}\,e'_i\otimes f'_k$.
+
+(2) By (1), with $e'_i=e_i$ and $f'_k=f_k$, the trace is
 $\sum_{i,k}a_{ii}b_{kk}=\bigl(\sum_ia_{ii}\bigr)\bigl(\sum_kb_{kk}\bigr)$.
 :::
+
+For Hilbert spaces of finite dimension with orthonormal bases, part (1) is {prf:ref}`cor-kronecker-product`.
 
 % history
 
@@ -497,15 +509,17 @@ exactness, flat modules, linear maps, and duals follow Sections 1 to 3 and 5 of 
 book of Lang {cite:p}`Lang2002` and Chapter 2 of the book of Atiyah and Macdonald
 {cite:p}`AtiyahMacdonald1969`, whose Chapter 3 contains the results on rings of fractions. The
 kernel of a tensor product of two surjective maps is described in Appendix A of the book of
-Matsumura {cite:p}`Matsumura1986`. The examples of torsion groups and divisible groups, and the
-Kronecker product, are in Chapter 2 of the book of Rotman {cite:p}`Rotman2009`. Lang, who takes
-the word *flat* from Serre, and Atiyah and Macdonald define flat modules by the exactness of the
-tensor product, and they state the equivalence with {prf:ref}`def-flat-module`, which is
-{prf:ref}`prop-flat-modules`(1).
+Matsumura {cite:p}`Matsumura1986`. That an element $a$ of $R$ that is not a zero divisor acts
+injectively on every flat module is in the book of Eisenbud, for every commutative ring (Corollary
+6.3 of {cite}`Eisenbud1995`). The examples of torsion groups and divisible groups, and the
+Kronecker product for endomorphisms of vector spaces, are in Chapter 2 of the book of Rotman
+{cite:p}`Rotman2009`. Lang, who takes the word *flat* from Serre, and Atiyah and Macdonald define
+flat modules by the exactness of the tensor product, and they state the equivalence with
+{prf:ref}`def-flat-module`, which is {prf:ref}`prop-flat-modules`(1).
 
 % formalisation-note
 
-The formalisation links to Mathlib on this page point to the directories `Mathlib/LinearAlgebra` and
+The formalisation links to Mathlib on this page point mainly to the directories `Mathlib/LinearAlgebra` and
 `Mathlib/RingTheory/Flat`. The tensor product, its universal property, and the tensor product of linear maps are in the files
 `Defs`, `Basic`, `Map`, and `Associator` of the folder `TensorProduct` (by Kenny Lau and Mario Carneiro),
 for modules over commutative semirings. The same folder contains the right exactness (`RightExactness`, by Antoine Chambert-Loir), the
@@ -514,11 +528,15 @@ Jujian Zhang). Direct sums are in `DirectSum/TensorProduct` (by Kenny Lau, Mario
 product of a family of modules in `PiTensorProduct/Basic` (by Frédéric Dupuis and Eric Wieser), and linear maps, duals, and the
 contraction in `Contraction` (by Oliver Nash and Antoine Labelle). Flat modules are in `Basic` (by Johan Commelin, Jujian
 Zhang, and Yongle Hu), `TorsionFree` (by Matthew Jasper and Kevin Buzzard), and `Localization` (by Junyan Xu) of the second
-directory.
+directory. The modules of fractions are in `Mathlib/Algebra/Module/LocalizedModule/Basic` and
+`Mathlib/RingTheory/Localization/BaseChange` (by Andrew Yang and Jujian Zhang), the submodule generated by the values of a bilinear
+map is in `Mathlib/Algebra/Module/Submodule/Bilinear` (by Kenny Lau and Eric Wieser), and the adjunction in the category of modules
+is in `Mathlib/Algebra/Category/ModuleCat/Monoidal/Closed` (by Kevin Buzzard, Kim Morrison, and Jakob von Raumer).
 
-That the universal property determines the tensor product was not found in Mathlib, and neither were the statements on the dual basis in
-{prf:ref}`prop-dual-of-tensor-product` and on the group $\mathbb{Q}$, which is not free, in {prf:ref}`ex-non-flat-modules`. The
-isomorphism $(R/I)\otimes(R/J)\cong R/(I+J)$, which contains the first part of {prf:ref}`ex-tensor-products-of-cyclic-groups`, was not
-found in Mathlib in this form, but it is in Tau Ceti (by the Tau Ceti contributors), in the file
-`TauCeti/LinearAlgebra/TensorProduct/Quotient.lean`. The file `TauCeti/Algebra/Module/ZMod/TensorProduct.lean` shows when
-the tensor product of a finite cyclic group with an abelian group is zero.
+That the universal property determines the tensor product was not found in Mathlib, and neither was the statement in
+{prf:ref}`ex-non-flat-modules` that the group $\mathbb{Q}$ is not free. The isomorphism $(R/I)\otimes(R/J)\cong R/(I+J)$, which contains
+the first part of {prf:ref}`ex-tensor-products-of-cyclic-groups`, was not found in Mathlib in this form, but it is in Tau Ceti (by the
+Tau Ceti contributors), in the file `TauCeti/LinearAlgebra/TensorProduct/Quotient.lean`. The file
+`TauCeti/Algebra/Module/ZMod/TensorProduct.lean` shows when the tensor product of a finite cyclic group with an abelian group is
+zero, and `TauCeti/Algebra/Module/Torsion/Localization.lean` does this for the group $\mathbb{Q}$. The comparison of the iterated
+tensor product of $n$ modules with the tensor product of a family is in `TauCeti/LinearAlgebra/PiTensorProduct/Fin.lean`.

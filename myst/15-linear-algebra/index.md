@@ -30,8 +30,9 @@ Vector spaces may have infinite dimension, and the area uses Zorn's lemma, on th
 The linearly independent subsets of a set of vectors are the independent sets of a
 [matroid](#sec-matroids). Vector spaces with a norm, and bases with infinite sums, are in the area
 [Functional analysis](#sec-about-functional-analysis), with [normed spaces](#sec-normed-spaces)
-and [Schauder bases](#sec-schauder-bases). This holds also for tensor products of [Banach
-spaces](#sec-projective-tensor-norm) and of [C*-algebras](#sec-tensor-products), which are
+and [Schauder bases](#sec-schauder-bases). This holds also for [tensor products of
+Banach spaces](#sec-projective-tensor-norm). These, the [tensor products of Hilbert
+spaces](#sec-tensor-products-operators), and those of [C*-algebras](#sec-tensor-products) are
 completions of the tensor products of this area. The [spectral theorem](#sec-hilbert-space-operators) for
 symmetric operators on a finite-dimensional inner product space is in the area Operator theory.
 

@@ -11009,3 +11009,6 @@ P04N thm:clifford-algebra-orthogonal-sum
 P04O prop:even-clifford-algebra
 P04P sec:clifford-algebras-hyperbolic
 P04Q thm:clifford-algebra-hyperbolic
+P04R prop:clifford-exterior-isomorphism
+P04S ex:clifford-algebra-not-injective
+P04T cor:clifford-algebra-hyperbolic-ring
