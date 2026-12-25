@@ -3,6 +3,8 @@
 
 Grönwall's inequality bounds a continuous curve by an explicit function of time, the Grönwall bound, when the norm of a right derivative grows at most linearly with the norm of the curve.
 
+For example, if at every time from $a$ on the norm of the right derivative is at most the norm of the curve, then at every time $t\ge a$ the norm of the curve is at most $\exp(t-a)$ times its norm at the time $a$. The function $t\mapsto\exp(t-a)$ attains this bound.
+
 This page contains the following statements.
 
 * {prf:ref}`def-gronwall-bound`: the Grönwall bound.

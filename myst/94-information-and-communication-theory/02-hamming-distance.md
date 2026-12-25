@@ -61,14 +61,14 @@ where $(-x+y)_i=-x_i+y_i$, and where the Hamming weight uses the elements $0_i$.
 The two sides count indices, so it is enough to show that $x_i\neq y_i$ if and only if $-x_i+y_i\neq 0_i$. If $x_i=y_i$, then $-x_i+y_i=-x_i+x_i=0_i$. Conversely, if $-x_i+y_i=0_i$, then
 
 $$
-\begin{align*}
+\begin{aligned}
 y_i
 &=0_i+y_i
 =(x_i+(-x_i))+y_i
 =x_i+((-x_i)+y_i)
 =x_i+0_i
 =x_i,
-\end{align*}
+\end{aligned}
 $$
 
 where the third equality is associativity. Thus $x_i=y_i$.

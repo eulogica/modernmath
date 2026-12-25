@@ -138,13 +138,13 @@ The integers $s$ from $r$ to $rM$ number $rM-r+1$. Since $r\geq 1$, this number 
 It remains to rule out $K>1$. The inequality $(1+\delta)^n\geq 1+n\delta+n(n-1)\delta^2/2$, for $\delta\geq 0$ and every integer $n\geq 0$, holds for $n=0$ and $n=1$, and if it holds for some $n$ then
 
 $$
-\begin{align*}
+\begin{aligned}
 (1+\delta)^{n+1}
 &=(1+\delta)(1+\delta)^n\\
 &\geq(1+\delta)\Bigl(1+n\delta+\frac{n(n-1)}{2}\delta^2\Bigr)\\
 &=1+(n+1)\delta+\frac{(n+1)n}{2}\delta^2+\frac{n(n-1)}{2}\delta^3\\
 &\geq 1+(n+1)\delta+\frac{(n+1)n}{2}\delta^2,
-\end{align*}
+\end{aligned}
 $$
 
 where the last step uses $\delta\geq 0$. Thus the inequality holds for every $n\geq 0$, by induction.
