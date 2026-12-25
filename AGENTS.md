@@ -162,12 +162,17 @@ note stays at the old place (see "MyST version" below). Do not copy a proof by h
    Put it in `references/shared.bib` when pages of several of the former parts
    cite it, and otherwise in the `.bib` file of the former part whose pages cite
    it (a new subject: `references/shared.bib`); a key is defined in one file only.
-   A work a page needs but whose full text cannot be read through the Zotero
-   connector (no file, a DjVu file, a PDF that Zotero has not indexed, or an
+   A work counts as **readable** if its full text can be read through the Zotero
+   connector, or by anyone in a stable public repository, such as the Internet
+   Archive, Numdam, or the archive of a university or an academy. For a text read
+   online, its Zotero record links to the copy, and the page cites the exact place.
+   Unauthorised copies, previews, and works that can only be borrowed do not count.
+   A work a page needs but whose full text is not readable (no such copy online, and
+   in Zotero no file, or only a DjVu file, a PDF that Zotero has not indexed, or an
    incomplete scan) goes in `ledger/modernmath.bib`, the single ledger of
    missing sources (biblatex, with its status in `keywords` and the Zotero
    records in `annotation`; see the header of the file). Nothing cites its
-   keys. Remove an entry as soon as its full text is readable in Zotero.
+   keys. Remove an entry as soon as its full text is readable.
 3. **Keep the two versions in sync** while both exist: the same page, the same
    statements, the same wording.
 4. Language: British English ("neighbourhood", "colouring", "encyclopaedia"), with the
