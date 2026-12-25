@@ -1,0 +1,191 @@
+# Formalisations of statements of the area Sequences, series, summability (40-XX)
+# (see formal/README.md).
+
+def:has-sum:
+  - decl: HasSum
+    match: definition
+    note: >-
+      A family in a commutative monoid with a topology has a sum when the finite
+      sums converge along the atTop filter on the finite subsets, ordered by
+      inclusion. Summable and HasSum are these cofinite finite-subset sums, not
+      the unconditional convergence of a Banach series by permutations in area 46.
+      Addition is not assumed continuous.
+    checked: 2026-12-25
+
+def:summable:
+  - decl: Summable
+    match: definition
+    note: >-
+      A family is summable when it has a sum in the sense of HasSum. The default
+      filter is again atTop on the finite subsets ordered by inclusion, the
+      cofinite finite-subset sums, not the unconditional convergence of a Banach
+      series by permutations in area 46.
+    checked: 2026-12-25
+
+def:tsum:
+  - decl: tsum
+    match: definition
+    note: >-
+      The sum of a summable family. The page names that sum only when the family
+      is summable and the monoid is Hausdorff, so that the sum is unique. The
+      declaration is defined without a Hausdorff hypothesis: a finite support uses
+      the finite sum, a sum equal to 0 is preferred, and otherwise a value is
+      chosen. When the family is not summable the value is 0, and that junk value
+      is not in the statement.
+    checked: 2026-12-25
+
+prop:finite-family-summable:
+  - decl: [hasSum_sum_of_ne_finset_zero, hasSum_fintype, HasSum.tsum_eq]
+    match: same
+    note: >-
+      If the family vanishes outside a finite set, it has that finite sum as a
+      sum, along any summation filter coarser than atTop, including the default.
+      If the index type itself is finite, the family has its finite sum as a sum.
+      Those two declarations do not use a Hausdorff hypothesis. HasSum.tsum_eq
+      is the last sentence: in a Hausdorff monoid, and for a nontrivial summation
+      filter, tsum equals any sum the family has. The value 0 that tsum takes
+      when the family is not summable is not in the statement. Summable and
+      HasSum are cofinite finite-subset sums, not the unconditional convergence
+      of a Banach series by permutations in area 46.
+    checked: 2026-12-25
+
+prop:sum-of-summable:
+  - decl: [HasSum.add, Summable.tsum_add]
+    match: same
+    note: >-
+      HasSum.add is the sum of two families that have sums: the sum has the sum
+      of the sums, so the sum of two summable families is summable. It assumes
+      jointly continuous addition and does not assume a Hausdorff topology.
+      Summable.tsum_add is the Hausdorff sentence, the equality of the sums. It
+      also assumes a nontrivial summation filter. The value 0 that tsum takes
+      when a family is not summable is not in the statement. Summable and HasSum
+      are cofinite finite-subset sums, not the unconditional convergence of a
+      Banach series by permutations in area 46.
+    checked: 2026-12-25
+
+thm:cauchy-criterion-sum:
+  - decl: [summable_iff_cauchySeq_finset, cauchySeq_finset_iff_sum_vanishing, summable_iff_vanishing, HasSum.unique]
+    match: general
+    note: >-
+      The first declaration equates summability with the finset sums being a
+      Cauchy sequence, in a complete uniform commutative monoid: no Hausdorff
+      hypothesis and no continuity of addition. The second equates that Cauchy
+      condition with the vanishing of sums over finite sets disjoint from a fixed
+      finite set, in a commutative uniform group. The third is summability
+      together with that vanishing, in a complete commutative uniform group.
+      Lean's equivalence does not use Hausdorff. HasSum.unique is the last
+      sentence, uniqueness of a sum in a Hausdorff commutative monoid for a
+      nontrivial summation filter, with no completeness assumed. Summable and
+      HasSum are cofinite finite-subset sums, not the unconditional convergence
+      of a Banach series by permutations in area 46.
+    checked: 2026-12-25
+
+prop:summable-tendsto-zero:
+  - decl: Summable.tendsto_cofinite_zero
+    match: same
+    note: >-
+      In a commutative topological group, with no completeness and no Hausdorff
+      hypothesis, the terms of a summable family tend to zero along the cofinite
+      filter: outside a finite set of indices they lie in any neighbourhood of
+      zero. Summable is the cofinite finite-subset sum, not the unconditional
+      convergence of a Banach series by permutations in area 46.
+    checked: 2026-12-25
+
+thm:geometric-series:
+  - decl: [hasSum_geometric_of_abs_lt_one, tsum_geometric_of_abs_lt_one]
+    match: same
+    note: >-
+      For a real number whose absolute value is strictly less than 1, the powers,
+      indexed by the natural numbers, have sum the inverse of one minus that
+      number. HasSum is convergence of the finite sums along atTop on the finite
+      subsets, not the unconditional convergence of a Banach series by
+      permutations in area 46. The tsum equality is that sum; the value 0 that
+      tsum takes when a family is not summable is not in the statement. The same
+      sum computed in the nonnegative reals is the next declaration.
+    checked: 2026-12-25
+  - decl: [hasSum_geometric_of_lt_one, tsum_geometric_of_lt_one, NNReal.hasSum_geometric, NNReal.tsum_geometric]
+    match: partial
+    note: >-
+      The real geometric series in Lean for hasSum_geometric_of_lt_one, and for
+      the tsum form, is only the case 0 ≤ r < 1, while the page is the absolute
+      value strictly less than 1. NNReal.hasSum_geometric and NNReal.tsum_geometric
+      are that same sum computed in the nonnegative reals, for a ratio strictly
+      less than 1.
+    checked: 2026-12-25
+
+prop:geometric-comparison:
+  - decl: summable_one_div_pow_of_le
+    match: partial
+    note: >-
+      Only the first claim. For a real number m > 1 and a map f from the natural
+      numbers to themselves with i ≤ f(i) for every i, the family of reciprocals
+      of m to the power f(i) is summable. This is not a general majorant test.
+      Summable is the cofinite finite-subset sum, not the unconditional
+      convergence of a Banach series by permutations in area 46.
+    checked: 2026-12-25
+
+thm:alternating-series:
+  - decl: Antitone.tendsto_alternating_series_of_tendsto_zero
+    match: same
+    note: >-
+      An antitone map from the natural numbers to the reals that tends to 0.
+      Leibniz is ordered partial sums, not Summable: there is a real limit of the
+      sums of (−1) to the i times f(i) over the initial segments starting at 0.
+      Antitone and the limit 0 force the values to be nonnegative, which is not
+      a separate hypothesis.
+    checked: 2026-12-25
+
+lem:cauchy-condensation:
+  - decl: summable_condensed_iff_of_nonneg
+    match: same
+    note: >-
+      Condensation requires nonnegativity including at 0. The inequality
+      f(n) ≤ f(m) is assumed only when 0 < m ≤ n. The condensed term of index k
+      is 2 to the power k times f of 2 to the power k, so the term at k = 0 is
+      f(1), not f(0). Summable is the cofinite finite-subset sum, not the
+      unconditional convergence of a Banach series by permutations in area 46.
+    checked: 2026-12-25
+
+thm:p-series:
+  - decl: [Real.summable_one_div_nat_rpow, Real.summable_nat_rpow_inv]
+    match: partial
+    note: >-
+      The p-series in Lean is indexed by the natural numbers, so the n = 0 term
+      is junk, and the page starts at the positive integers. The real power of
+      zero is 1 when the exponent is 0 and 0 otherwise; the page does not define
+      a power of zero. The criterion is that the real exponent is strictly
+      greater than 1. The two declarations are the reciprocal and the inverse
+      power. Summable is the cofinite finite-subset sum, not the unconditional
+      convergence of a Banach series by permutations in area 46.
+    checked: 2026-12-25
+
+cor:p-series-integer:
+  - decl: [Real.summable_one_div_nat_pow, Real.summable_nat_pow_inv]
+    match: partial
+    note: >-
+      A natural-number exponent and the ordinary power. The real power of a
+      natural-number exponent agrees with that ordinary power. The p-series in
+      Lean is indexed by the natural numbers, so the n = 0 term is junk, and the
+      page starts at the positive integers. The criterion is that the exponent
+      is strictly greater than 1.
+    checked: 2026-12-25
+
+thm:harmonic-series:
+  - decl: Real.tendsto_sum_range_one_div_nat_succ_atTop
+    match: partial
+    note: >-
+      The ordered partial sums of the reciprocal of i + 1, for i running through
+      the initial segment of length n, tend to positive infinity. Those are the
+      partial sums of 1/k from 1 to n, and the conclusion is stronger than a
+      failure of summability. The declaration does not say that the family is
+      not summable.
+    checked: 2026-12-25
+  - decl: Real.not_summable_one_div_natCast
+    match: partial
+    note: >-
+      The family of reciprocals of the natural numbers is not summable. The
+      p-series in Lean is indexed by the natural numbers, so the n = 0 term is
+      junk, and the page starts at the positive integers. Summable is the
+      cofinite finite-subset sum, not the unconditional convergence of a Banach
+      series by permutations in area 46.
+    checked: 2026-12-25
