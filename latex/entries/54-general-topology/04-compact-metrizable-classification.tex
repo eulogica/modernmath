@@ -12,15 +12,17 @@ smooth, while bi-Lipschitz homeomorphism is a complete $K_\sigma$ equivalence
 relation.
 
 \begin{definition}[Compact metrizable structures]\label{def:compact-metrizable-structure}
-\uses{thm:hilbert-cube, def:metric-codes, prop:homeomorphism-compact}
+\uses{thm:hilbert-cube, thm:compact-metrizable, thm:tychonoff, def:metric-codes, prop:homeomorphism-compact, def:vietoris-topology, thm:vietoris-compact, cor:hausdorff-vietoris}
 \origin{\cite[Section~1]{RosendalZielinski2018}}
-\source{\cite[Section~1.1]{Gao2009}}
 All spaces on this page are nonempty. Every compact metrizable space is homeomorphic
 to a compact subset of the Hilbert cube $Q=[0,1]^{\mathbb{N}}$
-(Theorem~\ref{thm:hilbert-cube}), and the space $K(Q)$ of nonempty compact subsets of
-$Q$, with the Vietoris topology (Proposition~\ref{prop:homeomorphism-compact}), is compact
-metrizable; so homeomorphism of compact metrizable
-spaces is an equivalence relation on $K(Q)$. For a countable relational language
+(Theorem~\ref{thm:compact-metrizable}). The cube is metrizable by
+Theorem~\ref{thm:hilbert-cube} and compact by Theorem~\ref{thm:tychonoff}. Hence the space
+$K(Q)$ of nonempty compact subsets of $Q$, with the Vietoris topology
+(Definition~\ref{def:vietoris-topology}), is compact by Theorem~\ref{thm:vietoris-compact}
+and metrizable by Corollary~\ref{cor:hausdorff-vietoris}, and homeomorphism of compact
+metrizable spaces is an equivalence relation on $K(Q)$
+(Proposition~\ref{prop:homeomorphism-compact}). For a countable relational language
 $L$, a \emph{compact metrizable $L$-structure} is a compact metrizable space $M$
 with a closed relation $R^M\subseteq M^n$ for each $n$-ary symbol $R$ of $L$; it is a
 \emph{compact metric structure} if a compatible metric is fixed. Two such
