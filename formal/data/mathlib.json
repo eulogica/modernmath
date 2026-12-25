@@ -2325,6 +2325,462 @@
    "start": 353,
    "kind": "def"
   },
+  "CFC.abs": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Abs",
+   "line": 45,
+   "end": 45,
+   "start": 44,
+   "kind": "def"
+  },
+  "CFC.abs_eq_cfcₙ_coe_norm": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Abs",
+   "line": 191,
+   "end": 195,
+   "start": 191,
+   "kind": "lemma"
+  },
+  "CFC.abs_mul_abs": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Abs",
+   "line": 63,
+   "end": 64,
+   "start": 63,
+   "kind": "lemma"
+  },
+  "CFC.abs_nonneg": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Abs",
+   "line": 52,
+   "end": 52,
+   "start": 51,
+   "kind": "lemma"
+  },
+  "CFC.abs_of_nonneg": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Abs",
+   "line": 119,
+   "end": 120,
+   "start": 118,
+   "kind": "lemma"
+  },
+  "CFC.abs_smul": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Abs",
+   "line": 182,
+   "end": 188,
+   "start": 181,
+   "kind": "lemma"
+  },
+  "CFC.abs_star": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Abs",
+   "line": 54,
+   "end": 55,
+   "start": 54,
+   "kind": "lemma"
+  },
+  "CFC.commute_abs_self": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Abs",
+   "line": 91,
+   "end": 93,
+   "start": 90,
+   "kind": "lemma"
+  },
+  "CFC.concaveOn_cfcₙ_rpowIntegrand₀₁": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/IntegralRepresentation.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.IntegralRepresentation",
+   "line": 718,
+   "end": 722,
+   "start": 717,
+   "kind": "lemma"
+  },
+  "CFC.concaveOn_log": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Order.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog.Order",
+   "line": 106,
+   "end": 126,
+   "start": 105,
+   "kind": "lemma"
+  },
+  "CFC.concaveOn_nnrpow": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Order.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Order",
+   "line": 106,
+   "end": 117,
+   "start": 105,
+   "kind": "lemma"
+  },
+  "CFC.concaveOn_rpow": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Order.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Order",
+   "line": 151,
+   "end": 159,
+   "start": 150,
+   "kind": "lemma"
+  },
+  "CFC.continuousOn_log": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog.Basic",
+   "line": 178,
+   "end": 182,
+   "start": 178,
+   "kind": "lemma"
+  },
+  "CFC.continuousOn_nnrpow": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Isometric.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Isometric",
+   "line": 63,
+   "end": 66,
+   "start": 63,
+   "kind": "lemma"
+  },
+  "CFC.continuousOn_rpow": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Isometric.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Isometric",
+   "line": 88,
+   "end": 92,
+   "start": 88,
+   "kind": "lemma"
+  },
+  "CFC.continuous_abs": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Abs",
+   "line": 293,
+   "end": 294,
+   "start": 293,
+   "kind": "lemma"
+  },
+  "CFC.exists_measure_nnrpow_eq_integral_cfcₙ_rpowIntegrand₀₁": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/IntegralRepresentation.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.IntegralRepresentation",
+   "line": 545,
+   "end": 585,
+   "start": 544,
+   "kind": "lemma"
+  },
+  "CFC.exists_measure_nnrpow_eq_integral_cfcₙ_rpowIntegrand₁₂": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/IntegralRepresentation.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.IntegralRepresentation",
+   "line": 589,
+   "end": 633,
+   "start": 588,
+   "kind": "lemma"
+  },
+  "CFC.exists_measure_rpow_eq_integral_cfc_rpowIntegrand₁₀": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/IntegralRepresentation.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.IntegralRepresentation",
+   "line": 644,
+   "end": 666,
+   "start": 643,
+   "kind": "lemma"
+  },
+  "CFC.exists_pos_algebraMap_le_iff": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order",
+   "line": 133,
+   "end": 145,
+   "start": 131,
+   "kind": "lemma"
+  },
+  "CFC.exp_eq_normedSpace_exp": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog.Basic",
+   "line": 68,
+   "end": 77,
+   "start": 68,
+   "kind": "lemma"
+  },
+  "CFC.exp_log": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog.Basic",
+   "line": 170,
+   "end": 176,
+   "start": 169,
+   "kind": "lemma"
+  },
+  "CFC.isUnit_rpow_iff": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic",
+   "line": 544,
+   "end": 556,
+   "start": 543,
+   "kind": "lemma"
+  },
+  "CFC.log": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog.Basic",
+   "line": 120,
+   "end": 120,
+   "start": 118,
+   "kind": "def"
+  },
+  "CFC.log_algebraMap": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog.Basic",
+   "line": 130,
+   "end": 131,
+   "start": 129,
+   "kind": "lemma"
+  },
+  "CFC.log_exp": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog.Basic",
+   "line": 163,
+   "end": 166,
+   "start": 162,
+   "kind": "lemma"
+  },
+  "CFC.log_monotoneOn": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Order.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog.Order",
+   "line": 80,
+   "end": 97,
+   "start": 79,
+   "kind": "lemma"
+  },
+  "CFC.log_pow'": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog.Basic",
+   "line": 156,
+   "end": 159,
+   "start": 155,
+   "kind": "lemma"
+  },
+  "CFC.log_smul'": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog.Basic",
+   "line": 143,
+   "end": 146,
+   "start": 142,
+   "kind": "lemma"
+  },
+  "CFC.monotoneOn_cfcₙ_rpowIntegrand₀₁": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/IntegralRepresentation.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.IntegralRepresentation",
+   "line": 700,
+   "end": 714,
+   "start": 699,
+   "kind": "lemma"
+  },
+  "CFC.monotone_nnrpow": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Order.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Order",
+   "line": 64,
+   "end": 76,
+   "start": 63,
+   "kind": "lemma"
+  },
+  "CFC.monotone_rpow": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Order.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Order",
+   "line": 132,
+   "end": 144,
+   "start": 131,
+   "kind": "lemma"
+  },
+  "CFC.monotone_sqrt": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Order.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Order",
+   "line": 79,
+   "end": 83,
+   "start": 78,
+   "kind": "lemma"
+  },
+  "CFC.negPart_nonneg": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/PosPart/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.PosPart.Basic",
+   "line": 143,
+   "end": 145,
+   "start": 142,
+   "kind": "lemma"
+  },
+  "CFC.nnrpow": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic",
+   "line": 86,
+   "end": 86,
+   "start": 85,
+   "kind": "def"
+  },
+  "CFC.nnrpow_add": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic",
+   "line": 110,
+   "end": 115,
+   "start": 110,
+   "kind": "lemma"
+  },
+  "CFC.nnrpow_inv_eq": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic",
+   "line": 168,
+   "end": 171,
+   "start": 168,
+   "kind": "lemma"
+  },
+  "CFC.nnrpow_nnrpow": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic",
+   "line": 147,
+   "end": 158,
+   "start": 146,
+   "kind": "lemma"
+  },
+  "CFC.norm_abs": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Abs",
+   "line": 314,
+   "end": 316,
+   "start": 313,
+   "kind": "lemma"
+  },
+  "CFC.norm_nnrpow": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Isometric.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Isometric",
+   "line": 45,
+   "end": 47,
+   "start": 45,
+   "kind": "lemma"
+  },
+  "CFC.posPart_add_negPart": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Abs",
+   "line": 131,
+   "end": 134,
+   "start": 131,
+   "kind": "lemma"
+  },
+  "CFC.posPart_mul_negPart": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/PosPart/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.PosPart.Basic",
+   "line": 57,
+   "end": 64,
+   "start": 56,
+   "kind": "lemma"
+  },
+  "CFC.posPart_negPart_unique": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/PosPart/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.PosPart.Basic",
+   "line": 231,
+   "end": 318,
+   "start": 228,
+   "kind": "lemma"
+  },
+  "CFC.posPart_nonneg": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/PosPart/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.PosPart.Basic",
+   "line": 138,
+   "end": 140,
+   "start": 137,
+   "kind": "lemma"
+  },
+  "CFC.posPart_sub_negPart": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/PosPart/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.PosPart.Basic",
+   "line": 76,
+   "end": 81,
+   "start": 76,
+   "kind": "lemma"
+  },
+  "CFC.quasispectrum_abs": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Abs",
+   "line": 204,
+   "end": 206,
+   "start": 204,
+   "kind": "lemma"
+  },
+  "CFC.rpow": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic",
+   "line": 394,
+   "end": 394,
+   "start": 393,
+   "kind": "def"
+  },
+  "CFC.rpow_add": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic",
+   "line": 451,
+   "end": 458,
+   "start": 451,
+   "kind": "lemma"
+  },
+  "CFC.rpow_neg": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic",
+   "line": 510,
+   "end": 519,
+   "start": 510,
+   "kind": "lemma"
+  },
+  "CFC.rpow_rpow": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic",
+   "line": 460,
+   "end": 467,
+   "start": 460,
+   "kind": "lemma"
+  },
+  "CFC.spectrum_rpow": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic",
+   "line": 537,
+   "end": 541,
+   "start": 537,
+   "kind": "lemma"
+  },
+  "CFC.sqrt": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic",
+   "line": 229,
+   "end": 229,
+   "start": 228,
+   "kind": "def"
+  },
+  "CFC.sqrt_le_sqrt": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Order.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Order",
+   "line": 90,
+   "end": 91,
+   "start": 89,
+   "kind": "lemma"
+  },
+  "CFC.sqrt_mul_sqrt_self": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic",
+   "line": 258,
+   "end": 259,
+   "start": 258,
+   "kind": "lemma"
+  },
+  "CFC.sqrt_nonneg": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic",
+   "line": 232,
+   "end": 232,
+   "start": 231,
+   "kind": "lemma"
+  },
+  "CFC.sqrt_unique": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic",
+   "line": 276,
+   "end": 278,
+   "start": 276,
+   "kind": "lemma"
+  },
+  "CFC.tendsto_cfc_rpow_sub_one_log": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Order.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog.Order",
+   "line": 44,
+   "end": 54,
+   "start": 44,
+   "kind": "lemma"
+  },
   "CStarAlgebra": {
    "file": "Mathlib/Analysis/CStarAlgebra/Classes.lean",
    "module": "Mathlib.Analysis.CStarAlgebra.Classes",
@@ -2333,6 +2789,14 @@
    "start": 36,
    "kind": "class"
   },
+  "CStarAlgebra.antitoneOn_ringInverse": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order",
+   "line": 411,
+   "end": 414,
+   "start": 411,
+   "kind": "lemma"
+  },
   "CStarAlgebra.approximateUnit": {
    "file": "Mathlib/Analysis/CStarAlgebra/ApproximateUnit.lean",
    "module": "Mathlib.Analysis.CStarAlgebra.ApproximateUnit",
@@ -2340,6 +2804,22 @@
    "end": 218,
    "start": 215,
    "kind": "def"
+  },
+  "CStarAlgebra.convexOn_ringInverse": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/RingInverseOrder.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.RingInverseOrder",
+   "line": 39,
+   "end": 91,
+   "start": 39,
+   "kind": "lemma"
+  },
+  "CStarAlgebra.convexOn_ringInverse_algebraMap_add": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/RingInverseOrder.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.RingInverseOrder",
+   "line": 94,
+   "end": 109,
+   "start": 94,
+   "kind": "lemma"
   },
   "CStarAlgebra.directedOn_nonneg_ball": {
    "file": "Mathlib/Analysis/CStarAlgebra/ApproximateUnit.lean",
@@ -2381,6 +2861,38 @@
    "start": 322,
    "kind": "lemma"
   },
+  "CStarAlgebra.inv_le_inv": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order",
+   "line": 339,
+   "end": 350,
+   "start": 338,
+   "kind": "lemma"
+  },
+  "CStarAlgebra.inv_le_inv_iff": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order",
+   "line": 354,
+   "end": 356,
+   "start": 352,
+   "kind": "lemma"
+  },
+  "CStarAlgebra.isBounded_of_bddAbove_of_bddBelow": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order",
+   "line": 514,
+   "end": 519,
+   "start": 512,
+   "kind": "lemma"
+  },
+  "CStarAlgebra.isClosed_nonneg": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order",
+   "line": 522,
+   "end": 534,
+   "start": 521,
+   "kind": "lemma"
+  },
   "CStarAlgebra.isMulCommutative_nonUnital_adjoin": {
    "file": "Mathlib/Analysis/CStarAlgebra/Fuglede.lean",
    "module": "Mathlib.Analysis.CStarAlgebra.Fuglede",
@@ -2397,6 +2909,30 @@
    "start": 211,
    "kind": "lemma"
   },
+  "CStarAlgebra.isStrictlyPositive_tfae": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic",
+   "line": 804,
+   "end": 825,
+   "start": 794,
+   "kind": "theorem"
+  },
+  "CStarAlgebra.mul_self_le_of_nonneg_of_norm_le_one": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order",
+   "line": 613,
+   "end": 614,
+   "start": 610,
+   "kind": "lemma"
+  },
+  "CStarAlgebra.nnrpow_le_nnrpow_of_nonneg_of_norm_le_one": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order",
+   "line": 596,
+   "end": 603,
+   "start": 596,
+   "kind": "lemma"
+  },
   "CStarAlgebra.nonneg_iff_eq_star_mul_self": {
    "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
    "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic",
@@ -2405,12 +2941,108 @@
    "start": 375,
    "kind": "theorem"
   },
+  "CStarAlgebra.nonneg_iff_exists_isSelfAdjoint_and_eq_mul_self": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic",
+   "line": 373,
+   "end": 374,
+   "start": 373,
+   "kind": "theorem"
+  },
+  "CStarAlgebra.norm_le_iff_le_algebraMap": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order",
+   "line": 208,
+   "end": 214,
+   "start": 208,
+   "kind": "lemma"
+  },
+  "CStarAlgebra.norm_le_norm_of_le_of_nonneg": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order",
+   "line": 440,
+   "end": 448,
+   "start": 440,
+   "kind": "lemma"
+  },
+  "CStarAlgebra.norm_mem_spectrum_of_nonneg": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order",
+   "line": 204,
+   "end": 206,
+   "start": 204,
+   "kind": "lemma"
+  },
+  "CStarAlgebra.norm_or_neg_norm_mem_spectrum": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order",
+   "line": 186,
+   "end": 190,
+   "start": 186,
+   "kind": "lemma"
+  },
+  "CStarAlgebra.norm_posPart_mono": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order",
+   "line": 478,
+   "end": 494,
+   "start": 478,
+   "kind": "theorem"
+  },
+  "CStarAlgebra.norm_sub_le_max_of_nonneg": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order",
+   "line": 507,
+   "end": 509,
+   "start": 507,
+   "kind": "lemma"
+  },
+  "CStarAlgebra.pow_monotone": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order",
+   "line": 639,
+   "end": 646,
+   "start": 639,
+   "kind": "lemma"
+  },
+  "CStarAlgebra.rpow_neg_one_le_rpow_neg_one": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order",
+   "line": 380,
+   "end": 386,
+   "start": 380,
+   "kind": "lemma"
+  },
   "CStarAlgebra.span_unitary": {
    "file": "Mathlib/Analysis/CStarAlgebra/Unitary/Span.lean",
    "module": "Mathlib.Analysis.CStarAlgebra.Unitary.Span",
    "line": 108,
    "end": 112,
    "start": 107,
+   "kind": "lemma"
+  },
+  "CStarAlgebra.spectralOrder": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Basic.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Basic",
+   "line": 358,
+   "end": 375,
+   "start": 352,
+   "kind": "def"
+  },
+  "CStarAlgebra.spectralOrderedRing": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Basic.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Basic",
+   "line": 379,
+   "end": 405,
+   "start": 378,
+   "kind": "lemma"
+  },
+  "CStarAlgebra.star_left_conjugate_le_norm_smul": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order",
+   "line": 463,
+   "end": 472,
+   "start": 463,
    "kind": "lemma"
   },
   "CStarAlgebra.toReal_spectralRadius_star_mul_self_eq_norm_sq": {
@@ -5633,6 +6265,38 @@
     ]
    ]
   },
+  "Commute.cfc": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Commute.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Commute",
+   "line": 76,
+   "end": 80,
+   "start": 71,
+   "kind": "theorem"
+  },
+  "Commute.cfcAbs_cfcAbs": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Abs",
+   "line": 86,
+   "end": 88,
+   "start": 86,
+   "kind": "lemma"
+  },
+  "Commute.cfcAbs_mul_eq": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Abs",
+   "line": 95,
+   "end": 100,
+   "start": 95,
+   "kind": "lemma"
+  },
+  "Commute.cfcₙ": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Commute.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Commute",
+   "line": 161,
+   "end": 165,
+   "start": 156,
+   "kind": "theorem"
+  },
   "Commute.expUnitary": {
    "file": "Mathlib/Analysis/CStarAlgebra/Exponential.lean",
    "module": "Mathlib.Analysis.CStarAlgebra.Exponential",
@@ -5672,6 +6336,14 @@
    "end": 202,
    "start": 197,
    "kind": "theorem"
+  },
+  "Commute.mul_nonneg": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Instances.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Instances",
+   "line": 432,
+   "end": 441,
+   "start": 431,
+   "kind": "lemma"
   },
   "CompHaus.projectivePresentation": {
    "file": "Mathlib/Topology/Category/CompHaus/Projective.lean",
@@ -7337,6 +8009,14 @@
    "line": 241,
    "end": 244,
    "start": 238,
+   "kind": "theorem"
+  },
+  "Continuous.cfc_fun": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Continuity.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Continuity",
+   "line": 140,
+   "end": 145,
+   "start": 138,
    "kind": "theorem"
   },
   "Continuous.clm_apply": {
@@ -10061,6 +10741,30 @@
    "end": 195,
    "start": 191,
    "kind": "def"
+  },
+  "ContinuousOn.cfc": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Continuity.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Continuity",
+   "line": 314,
+   "end": 322,
+   "start": 309,
+   "kind": "theorem"
+  },
+  "ContinuousOn.cfc'": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Continuity.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Continuity",
+   "line": 327,
+   "end": 334,
+   "start": 324,
+   "kind": "theorem"
+  },
+  "ContinuousOn.cfc_of_mem_nhdsSet": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Continuity.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Continuity",
+   "line": 344,
+   "end": 363,
+   "start": 336,
+   "kind": "theorem"
   },
   "ContinuousOn.comp": {
    "file": "Mathlib/Topology/ContinuousOn.lean",
@@ -27195,6 +27899,14 @@
    "start": 68,
    "kind": "theorem"
   },
+  "IsGreatest.norm_cfc": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Isometric.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Isometric",
+   "line": 72,
+   "end": 85,
+   "start": 72,
+   "kind": "lemma"
+  },
   "IsGδ": {
    "file": "Mathlib/Topology/GDelta/Basic.lean",
    "module": "Mathlib.Topology.GDelta.Basic",
@@ -29485,6 +30197,22 @@
    "start": 377,
    "kind": "theorem"
   },
+  "IsSelfAdjoint.commute_cfc": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Commute.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Commute",
+   "line": 86,
+   "end": 89,
+   "start": 82,
+   "kind": "theorem"
+  },
+  "IsSelfAdjoint.commute_cfcₙ": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Commute.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Commute",
+   "line": 171,
+   "end": 174,
+   "start": 167,
+   "kind": "theorem"
+  },
   "IsSelfAdjoint.conj_adjoint": {
    "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.Adjoint",
@@ -29508,6 +30236,14 @@
    "end": 227,
    "start": 224,
    "kind": "theorem"
+  },
+  "IsSelfAdjoint.exp_nonneg": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog.Basic",
+   "line": 91,
+   "end": 95,
+   "start": 90,
+   "kind": "lemma"
   },
   "IsSelfAdjoint.hasEigenvector_of_isMaxOn": {
    "file": "Mathlib/Analysis/InnerProductSpace/Rayleigh.lean",
@@ -29533,6 +30269,22 @@
    "start": 338,
    "kind": "theorem"
   },
+  "IsSelfAdjoint.le_algebraMap_norm_self": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order",
+   "line": 155,
+   "end": 161,
+   "start": 155,
+   "kind": "lemma"
+  },
+  "IsSelfAdjoint.log": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog.Basic",
+   "line": 123,
+   "end": 123,
+   "start": 122,
+   "kind": "lemma"
+  },
   "IsSelfAdjoint.map'": {
    "file": "Mathlib/Algebra/Order/Star/Basic.lean",
    "module": "Mathlib.Algebra.Order.Star.Basic",
@@ -29547,6 +30299,30 @@
    "line": 178,
    "end": 189,
    "start": 177,
+   "kind": "theorem"
+  },
+  "IsSelfAdjoint.neg_algebraMap_norm_le_self": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order",
+   "line": 163,
+   "end": 166,
+   "start": 163,
+   "kind": "lemma"
+  },
+  "IsSelfAdjoint.norm_eq_max_norm_posPart_negPart": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/PosPart/Isometric.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.PosPart.Isometric",
+   "line": 44,
+   "end": 56,
+   "start": 44,
+   "kind": "lemma"
+  },
+  "IsSelfAdjoint.norm_le_max_of_le_of_le": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order",
+   "line": 500,
+   "end": 505,
+   "start": 500,
    "kind": "theorem"
   },
   "IsSelfAdjoint.norm_pow_two_pow": {
@@ -30082,6 +30858,14 @@
    "end": 330,
    "start": 324,
    "kind": "theorem"
+  },
+  "IsStrictlyPositive.of_le": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order",
+   "line": 393,
+   "end": 395,
+   "start": 393,
+   "kind": "lemma"
   },
   "IsStronglyAtomic": {
    "file": "Mathlib/Order/Atoms.lean",
@@ -36455,6 +37239,14 @@
    "start": 195,
    "kind": "theorem"
   },
+  "MeasureTheory.integral_monotoneOn_of_integrand_ae": {
+   "file": "Mathlib/MeasureTheory/Integral/Bochner/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+   "line": 691,
+   "end": 697,
+   "start": 691,
+   "kind": "lemma"
+  },
   "MeasureTheory.integral_smul": {
    "file": "Mathlib/MeasureTheory/Integral/Bochner/Basic.lean",
    "module": "Mathlib.MeasureTheory.Integral.Bochner.Basic",
@@ -40443,6 +41235,14 @@
    "line": 129,
    "end": 130,
    "start": 129,
+   "kind": "lemma"
+  },
+  "NonUnitalStarAlgHom.map_cfcₙ": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unique.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Unique",
+   "line": 443,
+   "end": 447,
+   "start": 441,
    "kind": "lemma"
   },
   "NonUnitalStarAlgHom.map_le_map_iff": {
@@ -50521,6 +51321,14 @@
    "start": 516,
    "kind": "instance"
   },
+  "Real.integral_rpowIntegrand₀₁_one_pos": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/IntegralRepresentation.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.IntegralRepresentation",
+   "line": 331,
+   "end": 337,
+   "start": 331,
+   "kind": "lemma"
+  },
   "Real.isScalarTower": {
    "file": "Mathlib/Topology/Instances/RealVectorSpace.lean",
    "module": "Mathlib.Topology.Instances.RealVectorSpace",
@@ -50552,6 +51360,30 @@
    "end": 443,
    "start": 441,
    "kind": "theorem"
+  },
+  "Real.rpow_eq_const_mul_integral": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/IntegralRepresentation.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.IntegralRepresentation",
+   "line": 340,
+   "end": 350,
+   "start": 339,
+   "kind": "lemma"
+  },
+  "Real.rpow_eq_const_mul_integral_rpowIntegrandNeg": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/IntegralRepresentation.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.IntegralRepresentation",
+   "line": 484,
+   "end": 490,
+   "start": 483,
+   "kind": "lemma"
+  },
+  "Real.rpow_eq_const_mul_integral_rpowIntegrand₁₂": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/IntegralRepresentation.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.IntegralRepresentation",
+   "line": 412,
+   "end": 425,
+   "start": 411,
+   "kind": "lemma"
   },
   "Real.subfield_eq_of_closed": {
    "file": "Mathlib/Topology/Instances/Real/Lemmas.lean",
@@ -55693,6 +56525,30 @@
     "08YG"
    ]
   },
+  "SpectrumRestricts.nnReal_iff_nnNorm": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Basic.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Basic",
+   "line": 227,
+   "end": 235,
+   "start": 227,
+   "kind": "lemma"
+  },
+  "SpectrumRestricts.nnreal_add": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Basic.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Basic",
+   "line": 240,
+   "end": 248,
+   "start": 240,
+   "kind": "lemma"
+  },
+  "SpectrumRestricts.smul_of_nonneg": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Basic.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Basic",
+   "line": 269,
+   "end": 281,
+   "start": 269,
+   "kind": "lemma"
+  },
   "StableUnderGeneralization": {
    "file": "Mathlib/Topology/Inseparable.lean",
    "module": "Mathlib.Topology.Inseparable",
@@ -55798,6 +56654,14 @@
    "line": 315,
    "end": 316,
    "start": 315,
+   "kind": "lemma"
+  },
+  "StarAlgHom.map_cfc": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unique.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Unique",
+   "line": 492,
+   "end": 496,
+   "start": 490,
    "kind": "lemma"
   },
   "StarConvex.contractibleSpace": {
@@ -64646,6 +65510,14 @@
    "start": 173,
    "kind": "theorem"
   },
+  "Unitization.cfcₙ_eq_cfc_inr": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Basic.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Basic",
+   "line": 425,
+   "end": 437,
+   "start": 423,
+   "kind": "lemma"
+  },
   "Unitization.fstHom": {
    "file": "Mathlib/Algebra/Algebra/Unitization.lean",
    "module": "Mathlib.Algebra.Algebra.Unitization",
@@ -67588,6 +68460,14 @@
    "start": 188,
    "kind": "lemma"
   },
+  "algebraMap_le_iff_le_spectrum": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Unital",
+   "line": 1064,
+   "end": 1067,
+   "start": 1064,
+   "kind": "lemma"
+  },
   "antilipschitzWith_iff_le_mul_dist": {
    "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
    "module": "Mathlib.Topology.MetricSpace.Antilipschitz",
@@ -68100,6 +68980,254 @@
    "start": 99,
    "kind": "lemma"
   },
+  "cfcHom": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Unital",
+   "line": 237,
+   "end": 238,
+   "start": 226,
+   "kind": "def"
+  },
+  "cfcHom_eq_of_continuous_of_map_id": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Unital",
+   "line": 262,
+   "end": 266,
+   "start": 262,
+   "kind": "lemma"
+  },
+  "cfcHom_id": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Unital",
+   "line": 248,
+   "end": 250,
+   "start": 247,
+   "kind": "lemma"
+  },
+  "cfc_add": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Unital",
+   "line": 483,
+   "end": 489,
+   "start": 483,
+   "kind": "lemma"
+  },
+  "cfc_comp": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Unital",
+   "line": 605,
+   "end": 620,
+   "start": 605,
+   "kind": "lemma"
+  },
+  "cfc_const": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Unital",
+   "line": 397,
+   "end": 400,
+   "start": 397,
+   "kind": "lemma"
+  },
+  "cfc_const_mul": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Unital",
+   "line": 537,
+   "end": 540,
+   "start": 537,
+   "kind": "lemma"
+  },
+  "cfc_eq_cfc_iff_eqOn": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Unital",
+   "line": 444,
+   "end": 445,
+   "start": 444,
+   "kind": "lemma"
+  },
+  "cfc_imaginaryPart": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/RealImaginaryPart.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.RealImaginaryPart",
+   "line": 148,
+   "end": 153,
+   "start": 148,
+   "kind": "lemma"
+  },
+  "cfc_integral": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Integral.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Integral",
+   "line": 170,
+   "end": 180,
+   "start": 167,
+   "kind": "lemma"
+  },
+  "cfc_integral'": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Integral.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Integral",
+   "line": 131,
+   "end": 152,
+   "start": 128,
+   "kind": "lemma"
+  },
+  "cfc_inv": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Unital",
+   "line": 783,
+   "end": 786,
+   "start": 783,
+   "kind": "lemma"
+  },
+  "cfc_le_iff": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Unital",
+   "line": 1038,
+   "end": 1042,
+   "start": 1038,
+   "kind": "lemma"
+  },
+  "cfc_map_pi": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Pi.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Pi",
+   "line": 99,
+   "end": 105,
+   "start": 99,
+   "kind": "lemma"
+  },
+  "cfc_map_prod": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Pi.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Pi",
+   "line": 122,
+   "end": 132,
+   "start": 122,
+   "kind": "lemma"
+  },
+  "cfc_map_spectrum": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Unital",
+   "line": 392,
+   "end": 395,
+   "start": 391,
+   "kind": "lemma"
+  },
+  "cfc_mul": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Unital",
+   "line": 469,
+   "end": 475,
+   "start": 469,
+   "kind": "lemma"
+  },
+  "cfc_nonneg_iff": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Unital",
+   "line": 936,
+   "end": 940,
+   "start": 936,
+   "kind": "lemma"
+  },
+  "cfc_polynomial": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Unital",
+   "line": 595,
+   "end": 597,
+   "start": 595,
+   "kind": "lemma"
+  },
+  "cfc_realPart": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/RealImaginaryPart.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.RealImaginaryPart",
+   "line": 142,
+   "end": 146,
+   "start": 142,
+   "kind": "lemma"
+  },
+  "cfc_star": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Unital",
+   "line": 542,
+   "end": 547,
+   "start": 542,
+   "kind": "lemma"
+  },
+  "cfc_unitary_iff": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unitary.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Unitary",
+   "line": 27,
+   "end": 33,
+   "start": 27,
+   "kind": "lemma"
+  },
+  "cfc_zpow": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Unital",
+   "line": 840,
+   "end": 847,
+   "start": 840,
+   "kind": "lemma"
+  },
+  "cfcₙHom": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/NonUnital.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.NonUnital",
+   "line": 134,
+   "end": 135,
+   "start": 126,
+   "kind": "def"
+  },
+  "cfcₙHom_eq_of_continuous_of_map_id": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/NonUnital.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.NonUnital",
+   "line": 158,
+   "end": 162,
+   "start": 158,
+   "kind": "lemma"
+  },
+  "cfcₙ_comp": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/NonUnital.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.NonUnital",
+   "line": 479,
+   "end": 498,
+   "start": 479,
+   "kind": "lemma"
+  },
+  "cfcₙ_eq_cfc": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/NonUnital.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.NonUnital",
+   "line": 889,
+   "end": 899,
+   "start": 887,
+   "kind": "lemma"
+  },
+  "cfcₙ_map_pi": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Pi.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Pi",
+   "line": 41,
+   "end": 50,
+   "start": 41,
+   "kind": "lemma"
+  },
+  "cfcₙ_map_prod": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Pi.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Pi",
+   "line": 69,
+   "end": 83,
+   "start": 69,
+   "kind": "lemma"
+  },
+  "cfcₙ_map_quasispectrum": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/NonUnital.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.NonUnital",
+   "line": 333,
+   "end": 334,
+   "start": 332,
+   "kind": "lemma"
+  },
+  "cfcₙ_mem_elemental": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Range.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Range",
+   "line": 204,
+   "end": 207,
+   "start": 203,
+   "kind": "theorem"
+  },
   "closedAbsConvexHull": {
    "file": "Mathlib/Analysis/LocallyConvex/AbsConvex.lean",
    "module": "Mathlib.Analysis.LocallyConvex.AbsConvex",
@@ -68453,6 +69581,14 @@
    "end": 443,
    "start": 441,
    "kind": "theorem"
+  },
+  "commute_iff_mul_nonneg": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Instances.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Instances",
+   "line": 443,
+   "end": 446,
+   "start": 443,
+   "kind": "lemma"
   },
   "compactCovering": {
    "file": "Mathlib/Topology/Compactness/SigmaCompact.lean",
@@ -69017,6 +70153,22 @@
    "start": 52,
    "kind": "theorem"
   },
+  "continuousFunctionalCalculus": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Basic.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Basic",
+   "line": 115,
+   "end": 118,
+   "start": 110,
+   "kind": "def"
+  },
+  "continuousFunctionalCalculus_map_id": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Basic.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Basic",
+   "line": 120,
+   "end": 123,
+   "start": 120,
+   "kind": "theorem"
+  },
   "continuousLinearMapOfTendsto": {
    "file": "Mathlib/Analysis/LocallyConvex/Barrelled.lean",
    "module": "Mathlib.Analysis.LocallyConvex.Barrelled",
@@ -69024,6 +70176,22 @@
    "end": 226,
    "start": 202,
    "kind": "def"
+  },
+  "continuousOn_cfc": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Continuity.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Continuity",
+   "line": 233,
+   "end": 244,
+   "start": 231,
+   "kind": "theorem"
+  },
+  "continuousOn_cfc_setProd": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Continuity.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Continuity",
+   "line": 253,
+   "end": 258,
+   "start": 247,
+   "kind": "theorem"
   },
   "continuousOn_closure_inter_setOf": {
    "file": "Mathlib/Topology/Separation/Regular.lean",
@@ -71798,6 +72966,14 @@
    "start": 780,
    "kind": "instance"
   },
+  "integrable_cfc": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Integral.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Integral",
+   "line": 98,
+   "end": 108,
+   "start": 95,
+   "kind": "lemma"
+  },
   "interior": {
    "file": "Mathlib/Topology/Defs/Basic.lean",
    "module": "Mathlib.Topology.Defs.Basic",
@@ -73660,6 +74836,14 @@
    "start": 762,
    "kind": "theorem"
   },
+  "isSelfAdjoint_iff_isStarNormal_and_quasispectrumRestricts": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Instances.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Instances",
+   "line": 341,
+   "end": 353,
+   "start": 339,
+   "kind": "lemma"
+  },
   "isSemilinearSet_iff": {
    "file": "Mathlib/ModelTheory/Arithmetic/Presburger/Semilinear/Defs.lean",
    "module": "Mathlib.ModelTheory.Arithmetic.Presburger.Semilinear.Defs",
@@ -73916,6 +75100,30 @@
    "start": 707,
    "kind": "theorem"
   },
+  "isUnit_cfc_iff": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Unital",
+   "line": 743,
+   "end": 746,
+   "start": 743,
+   "kind": "lemma"
+  },
+  "isometry_cfcHom": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Isometric.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Isometric",
+   "line": 45,
+   "end": 47,
+   "start": 45,
+   "kind": "lemma"
+  },
+  "isometry_cfcₙHom": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Isometric.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Isometric",
+   "line": 264,
+   "end": 266,
+   "start": 264,
+   "kind": "lemma"
+  },
   "isometry_iff_dist_eq": {
    "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
    "module": "Mathlib.Topology.MetricSpace.Isometry",
@@ -73963,6 +75171,14 @@
    "start": 106,
    "kind": "lemma"
   },
+  "le_algebraMap_iff_spectrum_le": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Unital",
+   "line": 1059,
+   "end": 1062,
+   "start": 1059,
+   "kind": "lemma"
+  },
   "le_compl_compl": {
    "file": "Mathlib/Order/Heyting/Basic.lean",
    "module": "Mathlib.Order.Heyting.Basic",
@@ -74002,6 +75218,14 @@
    "end": 674,
    "start": 672,
    "kind": "theorem"
+  },
+  "le_iff_norm_sqrt_mul_rpow": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order",
+   "line": 302,
+   "end": 326,
+   "start": 302,
+   "kind": "lemma"
   },
   "le_mulRothNumber_product": {
    "file": "Mathlib/Combinatorics/Additive/AP/Three/Defs.lean",
@@ -74098,6 +75322,14 @@
    "end": 363,
    "start": 349,
    "kind": "theorem"
+  },
+  "lipschitzOnWith_cfc_fun": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Continuity.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Continuity",
+   "line": 161,
+   "end": 170,
+   "start": 158,
+   "kind": "lemma"
   },
   "lipschitzOnWith_closure_iff": {
    "file": "Mathlib/Topology/Instances/ENNReal/Lemmas.lean",
@@ -75125,6 +76357,14 @@
    "start": 350,
    "kind": "lemma"
   },
+  "nonneg_iff_isSelfAdjoint_and_quasispectrumRestricts": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Instances.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Instances",
+   "line": 417,
+   "end": 422,
+   "start": 417,
+   "kind": "lemma"
+  },
   "norm_add_sq": {
    "file": "Mathlib/Analysis/InnerProductSpace/Basic.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.Basic",
@@ -75921,6 +77161,22 @@
    "line": 969,
    "end": 972,
    "start": 969,
+   "kind": "theorem"
+  },
+  "range_cfcHom": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Range.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Range",
+   "line": 54,
+   "end": 60,
+   "start": 54,
+   "kind": "theorem"
+  },
+  "range_cfcₙHom": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Range.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Range",
+   "line": 167,
+   "end": 174,
+   "start": 167,
    "kind": "theorem"
   },
   "range_stereographic_symm": {
@@ -76849,6 +78105,30 @@
    "start": 125,
    "kind": "theorem"
   },
+  "spectrum_imaginaryPart": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/RealImaginaryPart.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.RealImaginaryPart",
+   "line": 132,
+   "end": 134,
+   "start": 132,
+   "kind": "lemma"
+  },
+  "spectrum_realPart": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/RealImaginaryPart.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.RealImaginaryPart",
+   "line": 124,
+   "end": 126,
+   "start": 124,
+   "kind": "lemma"
+  },
+  "spectrum_star_mul_self_nonneg": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Basic.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Basic",
+   "line": 284,
+   "end": 320,
+   "start": 283,
+   "kind": "lemma"
+  },
   "stableUnderGeneralization_iff_exists_sInter_eq": {
    "file": "Mathlib/Topology/Inseparable.lean",
    "module": "Mathlib.Topology.Inseparable",
@@ -76912,6 +78192,14 @@
    "end": 292,
    "start": 290,
    "kind": "lemma"
+  },
+  "star_left_conjugate_le_conjugate": {
+   "file": "Mathlib/Algebra/Order/Star/Basic.lean",
+   "module": "Mathlib.Algebra.Order.Star.Basic",
+   "line": 264,
+   "end": 269,
+   "start": 264,
+   "kind": "theorem"
   },
   "stdOrthonormalBasis": {
    "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
@@ -78085,6 +79373,14 @@
    "end": 50,
    "start": 35,
    "kind": "def"
+  },
+  "unitary_iff_isStarNormal_and_spectrum_subset_unitary": {
+   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unitary.lean",
+   "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Unitary",
+   "line": 42,
+   "end": 48,
+   "start": 42,
+   "kind": "lemma"
   },
   "upgradeStandardBorel": {
    "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
