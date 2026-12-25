@@ -129,7 +129,7 @@ For $t>0$ the function $x\mapsto e^{-t|x|^2}$ has the Fourier transform $(2t)^{-
 :::
 
 :::{prf:proof}
-Let $\gamma(x)=e^{-|x|^2/2}$, and first let $n=1$. We have $\gamma\in\mathcal{S}$ and $\gamma'(x)=-x\gamma(x)$. By {prf:ref}`prop-fourier-schwartz` it follows that $i\xi\,\widehat\gamma=-i\,\widehat\gamma\,'$, that is, $\widehat\gamma\,'(\xi)=-\xi\,\widehat\gamma(\xi)$. So $\widehat\gamma$ is a multiple of $\gamma$, and $\widehat\gamma(0)=(2\pi)^{-1/2}\int e^{-x^2/2}\,dx=1$. Hence $\widehat\gamma=\gamma$. For
+Let $\gamma(x)=e^{-|x|^2/2}$, and first let $n=1$. We have $\gamma\in\mathcal{S}$ and $\gamma'(x)=-x\gamma(x)$. By {prf:ref}`prop-fourier-schwartz` it follows that $i\xi\,\widehat\gamma=-i\,(\widehat\gamma)'$, that is, $(\widehat\gamma)'(\xi)=-\xi\,\widehat\gamma(\xi)$. So $\widehat\gamma$ is a multiple of $\gamma$, and $\widehat\gamma(0)=(2\pi)^{-1/2}\int e^{-x^2/2}\,dx=1$. Hence $\widehat\gamma=\gamma$. For
 $n>1$ the function $\gamma$ is a product of functions of one variable, and so is $\widehat\gamma$. The general case follows from {prf:ref}`prop-fourier-rules`(2) with $\lambda=(2t)^{-1/2}$.
 :::
 
