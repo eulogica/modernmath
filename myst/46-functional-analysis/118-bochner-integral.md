@@ -10,7 +10,7 @@ This page contains:
 * the spaces $L^p(\mu;X)$ ({prf:ref}`def-bochner-lp` and {prf:ref}`thm-bochner-lp`);
 * translations and mollification ({prf:ref}`prop-bochner-mollification`), and the Lebesgue differentiation theorem ({prf:ref}`thm-bochner-lebesgue-points`).
 
-**Conventions.** Throughout, $(S,\mathcal{S},\mu)$ is a $\sigma$-finite measure space, and $X$, $Y$, and $Z$ are real Banach spaces. A complex Banach space can be regarded as a real one, and then the integral commutes with the multiplication by $i$ ({prf:ref}`prop-bochner-integral-properties`(1)). We write $\langle x^*,x\rangle$ for the value of $x^*\in X^*$ at $x\in X$. A set $D\subseteq X^*$ *separates the points* of $X$ if for every $x\ne0$ in $X$ there is $x^*\in D$ with $\langle x^*,x\rangle\ne0$. The whole space $X^*$ has this property ({prf:ref}`cor-norming-functionals`). For $A\subseteq S$ the function $1_A$ is $1$ on $A$ and $0$ on $S\setminus A$. Functions that are equal almost everywhere are identified, and a function that is defined almost everywhere is extended by $0$. Accordingly, a real-valued function on $S$ is called measurable if it is equal almost everywhere to a function that is measurable for $\mathcal{S}$. We fix sets $S_1\subseteq S_2\subseteq\cdots$ in $\mathcal{S}$ of finite measure whose union is $S$. An open set $\Omega\subseteq\mathbb{R}^n$ carries Lebesgue measure, and the test functions on $\Omega$, the space $C_c^\infty(\Omega)$, and the functions $\varrho_\varepsilon$ are those of [](#sec-sobolev-spaces).
+**Conventions.** Throughout, $(S,\mathcal{S},\mu)$ is a $\sigma$-finite measure space, and $X$, $Y$, and $Z$ are real Banach spaces. A complex Banach space can be regarded as a real one, and then the integral commutes with the multiplication by $i$ ({prf:ref}`prop-bochner-integral-properties`(1)). We write $\langle x^*,x\rangle$ for the value of $x^*\in X^*$ at $x\in X$. A set $D\subseteq X^*$ *separates the points* of $X$ if for every $x\ne0$ in $X$ there is $x^*\in D$ with $\langle x^*,x\rangle\ne0$. The whole space $X^*$ has this property ({prf:ref}`cor-norming-functionals`). For $A\subseteq S$ the function $1_A$ is $1$ on $A$ and $0$ on $S\setminus A$. Functions that are equal almost everywhere are identified, and a function that is defined almost everywhere is extended by $0$. Accordingly, a real-valued function on $S$ is called measurable if it is equal almost everywhere to a function that is measurable for $\mathcal{S}$. For $1\le p\le\infty$ the number $p'$ is the conjugate exponent, $\frac1p+\frac1{p'}=1$. We fix sets $S_1\subseteq S_2\subseteq\cdots$ in $\mathcal{S}$ of finite measure whose union is $S$. An open set $\Omega\subseteq\mathbb{R}^n$ carries Lebesgue measure, and the test functions on $\Omega$, the space $C_c^\infty(\Omega)$, and the functions $\varrho_\varepsilon$ are those of [](#sec-sobolev-spaces). The derivatives of a function with values in $X$ are limits of difference quotients in the norm of $X$, and *infinitely differentiable* is meant in this sense.
 
 ## Strongly measurable functions
 
@@ -28,7 +28,7 @@ A function $g\colon S\to X$ is *simple* if there are $x_1,\dots,x_m\in X$ and se
 :::{prf:theorem} Pettis measurability theorem
 :label: thm-pettis-measurability
 
-Let $D\subseteq X^*$ be a set of functionals of norm at most $1$ such that $\|x\|=\sup_{x^*\in D}|\langle x^*,x\rangle|$ for every $x\in X$, for instance the unit ball of $X^*$. For a function $f\colon S\to X$ the following are equivalent:
+Let $D\subseteq X^*$ be a nonempty set of functionals of norm at most $1$ such that $\|x\|=\sup_{x^*\in D}|\langle x^*,x\rangle|$ for every $x\in X$, for instance the unit ball of $X^*$. For a function $f\colon S\to X$ the following are equivalent:
 
 - (a) $f$ is strongly measurable;
 - (b) $f$ is almost separably valued and weakly measurable;
@@ -72,7 +72,7 @@ So sums of strongly measurable functions, their products with measurable real-va
 
 (3) Let $f\colon\Omega\to X$ be continuous. The image of a countable dense subset of $\Omega$ is dense in $f(\Omega)$, so $f(\Omega)$ is contained in a separable closed subspace. For $x^*\in X^*$ the function $\langle x^*,f\rangle$ is continuous. So the claim follows from {prf:ref}`thm-pettis-measurability`.
 
-(4) By (2) the function $h=f-g$ is strongly measurable. By {prf:ref}`thm-pettis-measurability` there is a separable closed subspace $E$ with $h(s)\in E$ for almost every $s$. The open sets $\{x\in E:\langle x^*,x\rangle\ne0\}$ with $x^*\in D$ cover $E\setminus\{0\}$. Every open cover of a separable metric space has a countable subcover. So there are $x_1^*,x_2^*,\ldots\in D$ such that every $x\ne0$ in $E$ satisfies $\langle x_i^*,x\rangle\ne0$ for some $i$. For almost every $s$ we have $h(s)\in E$ and $\langle x_i^*,h(s)\rangle=0$ for all $i$, and therefore $h(s)=0$.
+(4) By (2) the function $h=f-g$ is strongly measurable. By {prf:ref}`thm-pettis-measurability` there is a separable closed subspace $E$ with $h(s)\in E$ for almost every $s$. The open sets $\{x\in E:\langle x^*,x\rangle\ne0\}$ with $x^*\in D$ cover $E\setminus\{0\}$. Every open cover of a separable metric space has a countable subcover. If $E=\{0\}$, there is nothing to prove. Otherwise there are $x_1^*,x_2^*,\ldots\in D$ such that every $x\ne0$ in $E$ satisfies $\langle x_i^*,x\rangle\ne0$ for some $i$. For almost every $s$ we have $h(s)\in E$ and $\langle x_i^*,h(s)\rangle=0$ for all $i$, and therefore $h(s)=0$.
 :::
 
 :::{prf:example} Weakly measurable functions that are not strongly measurable
@@ -98,7 +98,7 @@ The integral of a simple function $g=\sum_{i=1}^m1_{A_i}x_i$ is $\int_Sg\,d\mu=\
 $$
 \int_S\|f-g_k\|\,d\mu\to0,\qquad\text{and then}\qquad\int_Sf\,d\mu=\lim_{k\to\infty}\int_Sg_k\,d\mu
 $$
-is its *Bochner integral*. For $A\in\mathcal{S}$ let $\int_Af\,d\mu=\int_S1_Af\,d\mu$.
+is its *Bochner integral*. The functions $\|f-g_k\|$ are measurable by {prf:ref}`thm-pettis-measurability`. For $A\in\mathcal{S}$ let $\int_Af\,d\mu=\int_S1_Af\,d\mu$.
 :::
 
 The next theorem shows that the integral of a simple function does not depend on the way in which the function is written, and that the limit exists and does not depend on the sequence.
@@ -206,7 +206,7 @@ Let $1\le p\le\infty$.
 $$
 \int_S\|F(s,\cdot)\|_{L^p(\nu)}^p\,d\mu(s)=\|F\|_{L^p(\mu\otimes\nu)}^p.
 $$
-We write $JF$ for the map $s\mapsto F(s,\cdot)$. If $F=\sum_ic_i1_{A_i\times B_i}$ is a finite sum with $c_i\in\mathbb{R}$ and sets $A_i\in\mathcal{S}$ and $B_i\in\mathcal{T}$ of finite measure, then $JF=\sum_i1_{A_i}c_i1_{B_i}$ is a simple function with values in $L^p(\nu)$. These functions $F$ are dense in $L^p(\mu\otimes\nu)$. For a general $F$ we choose a sequence $(F_k)$ of them that converges to $F$. By the formula, applied to $F_k-F$, the functions $s\mapsto\|F_k(s,\cdot)-F(s,\cdot)\|_{L^p(\nu)}$ converge to $0$ in $L^p(\mu)$, so a subsequence converges to $0$ almost everywhere. Hence $JF$ is the limit almost everywhere of simple functions, that is, it is strongly measurable, and the formula shows that $J$ is a linear isometry into $L^p(\mu;L^p(\nu))$. Its image is closed. It contains the sums $\sum_i1_{A_i}x_i$ where $x_i$ is a simple function in $L^p(\nu)$. These are dense in $L^p(\mu;L^p(\nu))$, because the simple functions are dense in $L^p(\nu)$ and $\|1_{A}x-1_{A}y\|_p=\mu(A)^{1/p}\,\|x-y\|$. So $J$ is surjective.
+We write $JF$ for the map $s\mapsto F(s,\cdot)$. If $F=\sum_ic_i1_{A_i\times B_i}$ is a finite sum with $c_i\in\mathbb{R}$ and sets $A_i\in\mathcal{S}$ and $B_i\in\mathcal{T}$ of finite measure, then $JF=\sum_i1_{A_i}c_i1_{B_i}$ is a simple function with values in $L^p(\nu)$. These functions $F$ are dense in $L^p(\mu\otimes\nu)$, because every set of finite measure in the product $\sigma$-algebra can be approximated in measure by finite unions of such sets $A_i\times B_i$. For a general $F$ we choose a sequence $(F_k)$ of them that converges to $F$. By the formula, applied to $F_k-F$, the functions $s\mapsto\|F_k(s,\cdot)-F(s,\cdot)\|_{L^p(\nu)}$ converge to $0$ in $L^p(\mu)$, so a subsequence converges to $0$ almost everywhere. Hence $JF$ is the limit almost everywhere of simple functions, that is, it is strongly measurable, and the formula shows that $J$ is a linear isometry into $L^p(\mu;L^p(\nu))$. Its image is closed. It contains the sums $\sum_i1_{A_i}x_i$ where $x_i$ is a simple function in $L^p(\nu)$. These are dense in $L^p(\mu;L^p(\nu))$, because the simple functions are dense in $L^p(\nu)$ and $\|1_{A}x-1_{A}y\|_p=\mu(A)^{1/p}\,\|x-y\|$. So $J$ is surjective.
 :::
 
 For $p=\infty$ item (5) is false: for the function $F(s,t)=1_{\{t<s\}}$ in $L^\infty((0,1)\times(0,1))$ the map $s\mapsto F(s,\cdot)$ is not strongly measurable as a function with values in $L^\infty(0,1)$ ({prf:ref}`ex-weakly-not-strongly-measurable`(2)).

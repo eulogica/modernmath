@@ -11,7 +11,7 @@ This page contains:
 * Gelfand triples $V\subset H\subset V^*$ ({prf:ref}`def-gelfand-triple` and {prf:ref}`prop-gelfand-triple`), with an example ({prf:ref}`ex-gelfand-triple-dirichlet`);
 * the space $\mathcal{W}(a,b;V)$ of the functions in $L^2(a,b;V)$ with a weak derivative in $L^2(a,b;V^*)$ ({prf:ref}`def-energy-space`), whose elements are continuous functions with values in $H$ that satisfy an energy identity ({prf:ref}`thm-energy-space`).
 
-**Conventions.** The conventions of [](#sec-bochner-integral) are in force. Throughout, $-\infty<a<b<\infty$, all Banach spaces are real, and $X$ is a Banach space. The interval $(a,b)$ carries Lebesgue measure, and integrals of functions with values in $X$ are Bochner integrals. A *continuous inclusion* $X_0\subset X_1$ of Banach spaces means that $X_0$ is a linear subspace of $X_1$ and that there is a constant $C$ with $\|x\|_{X_1}\le C\|x\|_{X_0}$ for all $x\in X_0$. Then a strongly measurable function with values in $X_0$ is also strongly measurable as a function with values in $X_1$, and its integral is the same in both spaces ({prf:ref}`prop-bochner-integral-properties`(1)).
+**Conventions.** The conventions of [](#sec-bochner-integral) are in force. Throughout, $-\infty<a<b<\infty$, all Banach spaces are real, and $X$ is a Banach space. The interval $(a,b)$ carries Lebesgue measure, and integrals of functions with values in $X$ are Bochner integrals. A *continuous inclusion* $X_0\subset X_1$ of Banach spaces means that $X_0$ is a linear subspace of $X_1$ and that there is a constant $C$ with $\|x\|_{X_1}\le C\|x\|_{X_0}$ for all $x\in X_0$. Then a strongly measurable function with values in $X_0$ is also strongly measurable as a function with values in $X_1$ ({prf:ref}`prop-strongly-measurable-operations`(2)), and if it is integrable, its integral is the same in both spaces ({prf:ref}`prop-bochner-integral-properties`(1)).
 
 ## Weak derivatives
 
@@ -25,7 +25,7 @@ $$
 By {prf:ref}`prop-bochner-mollification`(3) there is at most one such function. For $1\le p\le\infty$ the space $W^{1,p}(a,b;X)$ consists of the functions $u\in L^p(a,b;X)$ that have a weak derivative $u'\in L^p(a,b;X)$, with the norm $\|u\|_p+\|u'\|_p$.
 :::
 
-For $X=\mathbb{R}$ this is the weak derivative of {prf:ref}`def-weak-derivative`, and $W^{1,p}(a,b;\mathbb{R})$ is the Sobolev space $W^{1,p}((a,b))$ with an equivalent norm. If $X_0\subset X_1$ is a continuous inclusion, a locally integrable function with values in $X_0$ can have a weak derivative as a function with values in $X_1$ without having one with values in $X_0$.
+For $X=\mathbb{R}$ this is the weak derivative of {prf:ref}`def-weak-derivative`, and $W^{1,p}(a,b;\mathbb{R})$ is the Sobolev space $W^{1,p}((a,b))$ with an equivalent norm. If $X_0\subset X_1$ is a continuous inclusion, a locally integrable function with values in $X_0$ can have a weak derivative as a function with values in $X_1$ without having one with values in $X_0$ ({prf:ref}`ex-lipschitz-no-weak-derivative`).
 
 :::{prf:theorem} Weak derivatives and primitives
 :label: thm-weak-time-derivative-primitive
@@ -127,7 +127,9 @@ A Lipschitz function on an interval with values in $\mathbb{R}$ has a bounded we
 
 Let $X=L^1(0,1)$ and $u(t)=1_{(0,t)}$ for $t\in(0,1)$. Then $\|u(t)-u(s)\|_1=|t-s|$, so $u$ is a Lipschitz function. It has no weak derivative. Otherwise let $0<a<b<1$. By {prf:ref}`thm-weak-time-derivative-primitive`, applied to $u$ on $(a,b)$, there is $t\in(a,b)$ at which $u$ is differentiable. For small $h>0$ let $d_h=\frac1h(u(t+h)-u(t))$. This function is $\frac1h$ on $[t,t+h)$ and $0$ elsewhere, so $d_h-d_{h/2}$ is $-\frac1h$ on $[t,t+\frac h2)$ and $\frac1h$ on $[t+\frac h2,t+h)$. Hence $\|d_h-d_{h/2}\|_1=1$ for all small $h$, and $d_h$ does not converge as $h\to0$.
 
-For every $x^*\in X^*$, on the other hand, the function $\langle x^*,u\rangle$ is a real-valued Lipschitz function, and so it has a bounded weak derivative. So in {prf:ref}`thm-weak-time-derivative-primitive`(c) it is essential that the weak derivatives of the functions $\langle x^*,u\rangle$ come from one function $g$. The spaces $X$ for which every Lipschitz function on an interval with values in $X$ is differentiable almost everywhere are those with the Radon–Nikodým property ({prf:ref}`def-rnp`).
+In the larger space $H^{-1}(0,1)$ the function $u$ has a weak derivative. Here $h\in L^1(0,1)$ is regarded as the functional $v\mapsto\int_0^1hv\,ds$ on $H^1_0(0,1)$, which is bounded because $|v|\le\|v\|_2+\|v'\|_2$ ({prf:ref}`thm-sobolev-one-variable`(3)). For $t\in(0,1)$ let $\delta_t\in H^{-1}(0,1)$ be the functional $v\mapsto v(t)$. By {prf:ref}`thm-sobolev-one-variable`(2) we have $|v(t)-v(s)|\le|t-s|^{1/2}\,\|v'\|_2$, so $t\mapsto\delta_t$ is a bounded continuous function with values in $H^{-1}(0,1)$. For $v\in H^1_0(0,1)$ the value of $u(t)$ at $v$ is $\int_0^tv(s)\,ds=\int_0^t\langle\delta_s,v\rangle\,ds$. So $u(t)=\int_0^t\delta_s\,ds$, and $\delta$ is the weak derivative of $u$ as a function with values in $H^{-1}(0,1)$.
+
+For every $x^*\in X^*$ the function $\langle x^*,u\rangle$ is a real-valued Lipschitz function, and so it has a bounded weak derivative. So in {prf:ref}`thm-weak-time-derivative-primitive`(c) it is essential that the weak derivatives of the functions $\langle x^*,u\rangle$ come from one function $g$. The spaces $X$ for which every Lipschitz function on an interval with values in $X$ is differentiable almost everywhere are those with the Radon–Nikodým property ({prf:ref}`def-rnp`).
 :::
 
 ## Gelfand triples

@@ -1,7 +1,7 @@
 (sec-aubin-lions)=
 # The Aubin–Lions lemma
 
-Approximate solutions $u_k$ of an equation that contains the time are often bounded in a space such as $L^2(0,T;H^1_0(\Omega))$. Then a subsequence converges weakly, and this is enough for the linear terms of the equation, but in general not for the nonlinear ones: from $u_k\rightharpoonup u$ one cannot conclude that $u_k^2$ converges to $u^2$. The Rellich–Kondrachov theorem does not help directly, because it gives compactness in the variable $x\in\Omega$ only, and the functions $u_k$ can oscillate in the time. The Aubin–Lions lemma says that a bound for the time derivatives, in a possibly much larger space such as $L^1(0,T;H^{-1}(\Omega))$, excludes these oscillations. The approximate solutions then have a subsequence that converges in the norm of $L^2(0,T;L^2(\Omega))$. The bound for the derivatives usually comes from the equation itself.
+Let $\Omega\subset\mathbb{R}^n$ be a bounded open set. Approximate solutions $u_k$ of an equation that contains the time are often bounded in a space such as $L^2(0,T;H^1_0(\Omega))$. Then a subsequence converges weakly, and this is enough for the linear terms of the equation, but in general not for the nonlinear ones: from $u_k\rightharpoonup u$ one cannot conclude that $u_k^2$ converges to $u^2$. The Rellich–Kondrachov theorem does not help directly, because it gives compactness in the variable $x\in\Omega$ only, and the functions $u_k$ can oscillate in the time. The Aubin–Lions lemma says that a bound for the time derivatives, in a possibly much larger space such as $L^1(0,T;H^{-1}(\Omega))$, excludes these oscillations. The approximate solutions then have a subsequence that converges in the norm of $L^2(0,T;L^2(\Omega))$. The bound for the derivatives usually comes from the equation itself.
 
 This page contains:
 
@@ -10,7 +10,7 @@ This page contains:
 * the Aubin–Lions lemma ({prf:ref}`thm-aubin-lions`), with its forms for Gelfand triples ({prf:ref}`cor-aubin-lions-gelfand`), for functions on bounded open sets ({prf:ref}`cor-aubin-lions-bounded-domains`), and for functions on $\mathbb{R}^n$ ({prf:ref}`thm-aubin-lions-whole-space`);
 * examples that show that the hypotheses are needed ({prf:ref}`ex-aubin-lions-hypotheses`).
 
-**Conventions.** The conventions of [](#sec-bochner-integral) and [](#sec-weak-time-derivatives) are in force. In particular $-\infty<a<b<\infty$. Throughout, $X_0\subset X\subset X_1$ are continuous inclusions of real Banach spaces, and the inclusion of $X_0$ in $X$ is a compact operator: every bounded sequence in $X_0$ has a subsequence that converges in $X$. A function with values in $X_0$ is also regarded as a function with values in $X$ and in $X_1$. For a function $f$ on $(a,b)$ and $0<h<b-a$ the function $f(\cdot+h)-f$ is defined on $(a,b-h)$. A subset of a metric space is *relatively compact* if its closure is compact. In a complete metric space this holds if and only if the subset is totally bounded, and also if and only if every sequence in it has a convergent subsequence ({prf:ref}`thm-totally-bounded-criteria`).
+**Conventions.** The conventions of [](#sec-bochner-integral) and [](#sec-weak-time-derivatives) are in force. In particular $-\infty<a<b<\infty$. Throughout, $X_0\subset X\subset X_1$ are continuous inclusions of real Banach spaces, and the inclusion of $X_0$ in $X$ is a compact operator: every bounded sequence in $X_0$ has a subsequence that converges in $X$. A function with values in $X_0$ is also regarded as a function with values in $X$ and in $X_1$. For a function $f$ on $(a,b)$ and $0<h<b-a$ the function $f(\cdot+h)-f$ is defined on $(a,b-h)$. A subset of a metric space is *relatively compact* if its closure is compact. In a complete metric space this holds if and only if the subset is totally bounded ({prf:ref}`cor-compact-closure-complete`), and also if and only if every sequence in it has a convergent subsequence ({prf:ref}`thm-totally-bounded-criteria`).
 
 ## An inequality for compact inclusions
 
@@ -20,14 +20,14 @@ This page contains:
 For every $\varepsilon>0$ there is a constant $C_\varepsilon$ with the following properties.
 
 1. $\|x\|_X\le\varepsilon\,\|x\|_{X_0}+C_\varepsilon\,\|x\|_{X_1}$ for all $x\in X_0$.
-1. $\|u\|_{L^p(a,b;X)}\le\varepsilon\,\|u\|_{L^p(a,b;X_0)}+C_\varepsilon\,\|u\|_{L^p(a,b;X_1)}$ for all $u\in L^p(a,b;X_0)$ and $1\le p\le\infty$.
+1. $\|u\|_{L^p(a,b;X)}\le\varepsilon\,\|u\|_{L^p(a,b;X_0)}+C_\varepsilon\,\|u\|_{L^p(a,b;X_1)}$ for all real numbers $a<b$, all $1\le p\le\infty$, and all $u\in L^p(a,b;X_0)$.
 
 :::
 
 :::{prf:proof}
 Suppose that there is no constant $C_\varepsilon$ for which (1) holds. Then for every $k\ge1$ there is $x_k\in X_0$ with $\|x_k\|_X>\varepsilon\|x_k\|_{X_0}+k\|x_k\|_{X_1}$. As $x_k\ne0$, we may assume that $\|x_k\|_{X_0}=1$. Because the inclusion of $X_0$ in $X$ is compact, we may also assume that $(x_k)$ converges in $X$ to an element $x$. The numbers $\|x_k\|_X$ are bounded, and $\|x_k\|_{X_1}<\frac1k\|x_k\|_X$, so $x_k\to0$ in $X_1$. But $x_k\to x$ in $X_1$ too, because the inclusion of $X$ in $X_1$ is continuous. Hence $x=0$. On the other hand $\|x_k\|_X>\varepsilon$ for all $k$, so $\|x\|_X\ge\varepsilon$, a contradiction.
 
-For (2) we apply (1) to $x=u(t)$ for almost every $t$ and use Minkowski's inequality ({prf:ref}`thm-lp-spaces`).
+For (2) we apply (1) to $x=u(t)$ for almost every $t$ and use Minkowski's inequality ({prf:ref}`thm-lp-spaces`). So every constant for which (1) holds also satisfies (2).
 :::
 
 ## Compact subsets of $L^p(a,b;X)$
@@ -55,7 +55,7 @@ We integrate over $t\in I_j$ and take the sum over $j$. Two points of the same i
 $$
 \|f-P_Nf\|_p^p\le\frac2\delta\int_0^\delta\int_a^{b-h}\|f(t+h)-f(t)\|^p\,dt\,dh\le2\sup_{0<h\le\delta}\|f(\cdot+h)-f\|_{L^p(a,b-h;X)}^p.
 $$
-By (ii) for every $\varepsilon>0$ there is $N$ with $\|f-P_Nf\|_p\le\varepsilon$ for all $f\in\mathcal{F}$. By (i) there are compact sets $K_1,\dots,K_N\subseteq X$ such that the value of $P_Nf$ on $I_j$ belongs to $K_j$ for every $f\in\mathcal{F}$ and every $j$. The map that assigns to $(x_1,\dots,x_N)\in X^N$ the function $\sum_j1_{I_j}x_j$ is continuous from $X^N$ to $L^p(a,b;X)$, so it maps $K_1\times\dots\times K_N$ to a compact set, and this set contains $P_N(\mathcal{F})$. So $P_N(\mathcal{F})$ is covered by finitely many balls of radius $\varepsilon$, and the balls of radius $2\varepsilon$ with the same centres cover $\mathcal{F}$. Hence $\mathcal{F}$ is totally bounded. As $L^p(a,b;X)$ is complete ({prf:ref}`thm-bochner-lp`(1)), $\mathcal{F}$ is relatively compact.
+By (ii) for every $\varepsilon>0$ there is $N$ with $\|f-P_Nf\|_p\le\varepsilon$ for all $f\in\mathcal{F}$. By (i) there are compact sets $K_1,\dots,K_N\subseteq X$ such that the value of $P_Nf$ on $I_j$ belongs to $K_j$ for every $f\in\mathcal{F}$ and every $j$. The map that assigns to $(x_1,\dots,x_N)\in X^N$ the function $\sum_j1_{I_j}x_j$ is continuous from $X^N$ to $L^p(a,b;X)$, so it maps $K_1\times\dots\times K_N$ to a compact set, and this set contains $P_N(\mathcal{F})$. So $P_N(\mathcal{F})$ is covered by finitely many balls of radius $\varepsilon$, and the balls of radius $2\varepsilon$ with the same centres cover $\mathcal{F}$. Hence $\mathcal{F}$ is totally bounded. As $L^p(a,b;X)$ is complete ({prf:ref}`thm-bochner-lp`(1)), $\mathcal{F}$ is relatively compact ({prf:ref}`cor-compact-closure-complete`).
 :::
 
 :::{prf:theorem} Compactness with increments in a larger space
@@ -69,7 +69,7 @@ Then $\mathcal{F}$ is relatively compact in $L^p(a,b;X)$.
 :::
 
 :::{prf:proof}
-Let $M=\sup_{f\in\mathcal{F}}\|f\|_{L^p(a,b;X_0)}$. We check the conditions of {prf:ref}`thm-compactness-bochner-lp`. For $a\le t_1<t_2\le b$ and $f\in\mathcal{F}$ the integral $\int_{t_1}^{t_2}f\,dt$ belongs to $X_0$, and its norm in $X_0$ is at most $(b-a)^{1-1/p}M$ by {prf:ref}`thm-bochner-integrability` and Hölder's inequality. As the inclusion of $X_0$ in $X$ is compact, (i) holds. Let $\varepsilon>0$. By {prf:ref}`lem-compact-inclusion-inequality`(2), applied on the interval $(a,b-h)$, we have for all $f\in\mathcal{F}$
+Let $M=\sup_{f\in\mathcal{F}}\|f\|_{L^p(a,b;X_0)}$. We check the conditions of {prf:ref}`thm-compactness-bochner-lp`. For $a\le t_1<t_2\le b$ and $f\in\mathcal{F}$ the integral $\int_{t_1}^{t_2}f\,dt$ is the same in $X_0$ and in $X$ ({prf:ref}`prop-bochner-integral-properties`(1)), and its norm in $X_0$ is at most $(b-a)^{1-1/p}M$ by {prf:ref}`thm-bochner-integrability` and Hölder's inequality. As the inclusion of $X_0$ in $X$ is compact, (i) holds. Let $\varepsilon>0$. By {prf:ref}`lem-compact-inclusion-inequality`(2), applied on the interval $(a,b-h)$, we have for all $f\in\mathcal{F}$
 $$
 \|f(\cdot+h)-f\|_{L^p(a,b-h;X)}\le2M\varepsilon+C_\varepsilon\,\|f(\cdot+h)-f\|_{L^p(a,b-h;X_1)}.
 $$
@@ -123,7 +123,7 @@ Let $V\subset H\subset V^*$ be a Gelfand triple such that the inclusion of $V$ i
 :::{prf:proof}
 (1) We apply {prf:ref}`thm-aubin-lions`(1) with $X_0=V$, $X=H$, $X_1=V^*$, and $p=2$. The inclusion of $H$ in $V^*$ is continuous by {prf:ref}`prop-gelfand-triple`(1), and a bounded set in $L^2(a,b;V^*)$ is bounded in $L^1(a,b;V^*)$. The last claim follows from {prf:ref}`thm-bochner-lp`(1).
 
-(2) By {prf:ref}`thm-energy-space`(1) $\mathcal{W}(a,b;V)$ is a Hilbert space, so it is reflexive ({prf:ref}`thm-riesz-frechet`), and a further subsequence converges weakly in $\mathcal{W}(a,b;V)$ to an element $w$ ({prf:ref}`thm-eberlein-smulian`). Bounded operators preserve weak convergence. So $u_k\rightharpoonup w$ in $L^2(a,b;H)$, and therefore $w=u$. The maps $v\mapsto v$, $v\mapsto v'$, and $v\mapsto v(t)$ are bounded operators from $\mathcal{W}(a,b;V)$ to $L^2(a,b;V)$, to $L^2(a,b;V^*)$, and to $H$, the last one by {prf:ref}`thm-energy-space`(4). This gives the other claims.
+(2) By {prf:ref}`thm-energy-space`(1) $\mathcal{W}(a,b;V)$ is a Hilbert space, so it is reflexive ({prf:ref}`ex-reflexive-spaces`), and a further subsequence converges weakly in $\mathcal{W}(a,b;V)$ to an element $w$ ({prf:ref}`thm-eberlein-smulian`). Bounded operators preserve weak convergence. So $u_k\rightharpoonup w$ in $L^2(a,b;H)$, and therefore $w=u$. The maps $v\mapsto v$, $v\mapsto v'$, and $v\mapsto v(t)$ are bounded operators from $\mathcal{W}(a,b;V)$ to $L^2(a,b;V)$, to $L^2(a,b;V^*)$, and to $H$, the last one by {prf:ref}`thm-energy-space`(4). This gives the other claims.
 :::
 
 :::{prf:corollary} Functions on bounded open sets
@@ -139,10 +139,10 @@ Let $\Omega\subseteq\mathbb{R}^n$ be a bounded open set and $1\le p<\infty$.
 :::{prf:proof}
 (1) We apply {prf:ref}`thm-aubin-lions`(1) to the spaces $H^1_0(\Omega)\subset L^2(\Omega)\subset H^{-1}(\Omega)$ of {prf:ref}`ex-gelfand-triple-dirichlet`. The first inclusion is compact by {prf:ref}`thm-rellich-kondrachov`. For $p=2$ the space $L^2(a,b;L^2(\Omega))$ is $L^2((a,b)\times\Omega)$ by {prf:ref}`thm-bochner-lp`(5).
 
-(2) The space $H^1(\Omega)$ contains the test functions, so it is dense in $L^2(\Omega)$, and $H^1(\Omega)\subset L^2(\Omega)\subset H^1(\Omega)^*$ is a Gelfand triple. The first inclusion is compact by {prf:ref}`thm-rellich-kondrachov-lipschitz`.
+(2) The space $H^1(\Omega)$ contains the test functions, so it is dense in $L^2(\Omega)$ ({prf:ref}`lem-mollification`(4)), and $H^1(\Omega)\subset L^2(\Omega)\subset H^1(\Omega)^*$ is a Gelfand triple. The first inclusion is compact by {prf:ref}`thm-rellich-kondrachov-lipschitz`.
 :::
 
-On $\mathbb{R}^n$ the inclusion of $H^1$ in $L^2$ is not compact, but we get convergence on every bounded set. We write $H^1(\mathbb{R}^n)=H^1_0(\mathbb{R}^n)$, and $H^{-1}(\mathbb{R}^n)$ is its dual space.
+On $\mathbb{R}^n$ the inclusion of $H^1$ in $L^2$ is not compact, but we get convergence on every bounded set. We recall that $H^1(\mathbb{R}^n)=H^1_0(\mathbb{R}^n)$ ({prf:ref}`prop-sobolev-zero-boundary`(3)), so $H^{-1}(\mathbb{R}^n)$ is the dual space of $H^1(\mathbb{R}^n)$. For a function $u$ with values in $L^2(\mathbb{R}^n)$ we write $u(t,x)$ for the value of $u(t)$ at $x$.
 
 :::{prf:theorem} Local convergence on $\mathbb{R}^n$
 :label: thm-aubin-lions-whole-space
@@ -166,7 +166,7 @@ We choose such subsequences successively for $m=1,2,\dots$, each one a subsequen
 :::{prf:example} The hypotheses are needed
 :label: ex-aubin-lions-hypotheses
 
-1. *A bound for the derivatives.* Let $x_0\ne0$ be an element of $X_0$ and $u_k(t)=\sin(kt)\,x_0$. This sequence is bounded in $L^\infty(a,b;X_0)$, but no subsequence converges in $L^p(a,b;X)$ for any $p\ge1$. Otherwise a subsequence of the functions $\sin(kt)$ would converge almost everywhere to a function $f$, and by dominated convergence also in $L^2(a,b)$. But $\int_a^b\sin(kt)\,\varphi(t)\,dt\to0$ for every $\varphi\in C_c^\infty(a,b)$, as one sees by partial integration, so $f=0$, while $\int_a^b\sin^2(kt)\,dt\to\frac{b-a}2$.
+1. *A bound for the derivatives.* Let $x_0\ne0$ be an element of $X_0$ and $u_k(t)=\sin(kt)\,x_0$. This sequence is bounded in $L^\infty(a,b;X_0)$, but no subsequence converges in $L^p(a,b;X)$ for any $p\ge1$. Otherwise a subsequence of the functions $\sin(kt)$ would converge almost everywhere to a function $f$ ({prf:ref}`thm-bochner-lp`(1)), and by dominated convergence also in $L^2(a,b)$. But $\int_a^b\sin(kt)\,\varphi(t)\,dt\to0$ for every $\varphi\in C_c^\infty(a,b)$, as one sees by partial integration, so $f=0$, while $\int_a^b\sin^2(kt)\,dt\to\frac{b-a}2$.
 1. *A compact inclusion.* Let $w\ne0$ be an element of $H^1(\mathbb{R}^n)$, let $e_1$ be the first unit vector, and let $u_k(t)(x)=w(x-ke_1)$ for all $t$. These functions do not depend on the time, so $u_k'=0$, and they are bounded in $L^\infty(a,b;H^1(\mathbb{R}^n))$. In the sense of {prf:ref}`thm-aubin-lions-whole-space` they converge to $0$, but no subsequence converges in $L^p(a,b;L^2(\mathbb{R}^n))$, because $\|u_k(t)\|_2=\|w\|_2$ for all $t$ and $k$.
 1. *The exponent $r>1$ in {prf:ref}`thm-aubin-lions`(2).* Let $(a,b)=(0,1)$, let $x_0\ne0$ be an element of $X_0$, and let $u_k(t)=\min(1,kt)\,x_0$. These functions are bounded in $L^\infty(0,1;X_0)$, and $\int_0^1\|u_k'(t)\|_{X_1}\,dt=\|x_0\|_{X_1}$ for all $k$. For $t=0$ we have $u_k(0)=0$, and for $t>0$ we have $u_k(t)\to x_0$. So no subsequence converges uniformly on $[0,1]$.
 
