@@ -2584,6 +2584,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AlternatingMap",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Alternating/Basic.lean",
+  "kind": "structure",
+  "line": 71,
+  "labels": [
+   "def:alternating-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AlternatingMap.eq_smul_basis_det",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Determinant.lean",
+  "kind": "theorem",
+  "line": 651,
+  "labels": [
+   "thm:determinant-alternating-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AlternatingMap.map_linearDependent",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Alternating/Basic.lean",
+  "kind": "theorem",
+  "line": 786,
+  "labels": [
+   "prop:alternating-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AlternatingMap.map_perm",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Alternating/Basic.lean",
+  "kind": "theorem",
+  "line": 675,
+  "labels": [
+   "prop:alternating-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AlternatingMap.map_swap",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Alternating/Basic.lean",
+  "kind": "theorem",
+  "line": 672,
+  "labels": [
+   "prop:alternating-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AntilipschitzWith",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
@@ -53875,6 +53940,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LinearIndependent.fintype_card_le_finrank",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dimension/Finite.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "thm:independence-of-eigenvectors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LinearIsometry",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Operator/LinearIsometry.lean",
@@ -54053,6 +54131,372 @@
   "line": 962,
   "labels": [
    "prop:matrices-of-isometries"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.BilinForm",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/BilinearMap.lean",
+  "kind": "abbrev",
+  "line": 539,
+  "labels": [
+   "def:bilinear-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.BilinForm.IsAlt",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/BilinearForm/Properties.lean",
+  "kind": "def",
+  "line": 236,
+  "labels": [
+   "def:bilinear-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.BilinForm.IsAlt.neg_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/BilinearForm/Properties.lean",
+  "kind": "theorem",
+  "line": 242,
+  "labels": [
+   "prop:gram-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.BilinForm.IsSymm",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/BilinearForm/Properties.lean",
+  "kind": "structure",
+  "line": 88,
+  "labels": [
+   "def:bilinear-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.BilinForm.Nondegenerate",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/BilinearForm/Properties.lean",
+  "kind": "abbrev",
+  "line": 291,
+  "labels": [
+   "def:nondegenerate-bilinear-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.BilinForm.Nondegenerate.ofSeparatingLeft",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/BilinearForm.lean",
+  "kind": "lemma",
+  "line": 521,
+  "labels": [
+   "thm:nondegenerate-bilinear-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.BilinForm.Nondegenerate.ofSeparatingRight",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/BilinearForm.lean",
+  "kind": "lemma",
+  "line": 529,
+  "labels": [
+   "thm:nondegenerate-bilinear-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.BilinForm.apply_eq_dotProduct_toMatrix_mulVec",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/BilinearForm.lean",
+  "kind": "lemma",
+  "line": 203,
+  "labels": [
+   "prop:gram-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.BilinForm.dualBasis",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/BilinearForm/Properties.lean",
+  "kind": "def",
+  "line": 373,
+  "labels": [
+   "thm:nondegenerate-bilinear-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.BilinForm.dualBasis_eq_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/BilinearForm/Properties.lean",
+  "kind": "theorem",
+  "line": 425,
+  "labels": [
+   "thm:nondegenerate-bilinear-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.BilinForm.dualBasis_repr_apply",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/BilinearForm/Properties.lean",
+  "kind": "theorem",
+  "line": 381,
+  "labels": [
+   "thm:nondegenerate-bilinear-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.BilinForm.exists_orthogonal_basis",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/QuadraticForm/Basic.lean",
+  "kind": "theorem",
+  "line": 1332,
+  "labels": [
+   "thm:diagonalisation-of-quadratic-forms",
+   "thm:orthogonal-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.BilinForm.finrank_add_finrank_orthogonal",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/BilinearForm/Orthogonal.lean",
+  "kind": "theorem",
+  "line": 234,
+  "labels": [
+   "thm:bilinear-orthogonal-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.BilinForm.finrank_orthogonal",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/BilinearForm/Orthogonal.lean",
+  "kind": "lemma",
+  "line": 240,
+  "labels": [
+   "thm:bilinear-orthogonal-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.BilinForm.iIsOrtho",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/BilinearForm/Orthogonal.lean",
+  "kind": "def",
+  "line": 65,
+  "labels": [
+   "def:bilinear-orthogonal-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.BilinForm.iIsOrtho.nondegenerate_iff_not_isOrtho_basis_self",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/BilinearForm/Orthogonal.lean",
+  "kind": "theorem",
+  "line": 163,
+  "labels": [
+   "thm:orthogonal-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.BilinForm.isCompl_orthogonal_iff_disjoint",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/BilinearForm/Orthogonal.lean",
+  "kind": "lemma",
+  "line": 254,
+  "labels": [
+   "thm:bilinear-orthogonal-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.BilinForm.isSymm_toMatrix_iff_isSymm",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/BilinearForm.lean",
+  "kind": "lemma",
+  "line": 290,
+  "labels": [
+   "prop:gram-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.BilinForm.nondegenerate_iff_det_ne_zero",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/BilinearForm.lean",
+  "kind": "theorem",
+  "line": 504,
+  "labels": [
+   "thm:nondegenerate-bilinear-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.BilinForm.orthogonal",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/BilinearForm/Orthogonal.lean",
+  "kind": "def",
+  "line": 102,
+  "labels": [
+   "def:bilinear-orthogonal-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.BilinForm.orthogonal_orthogonal",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/BilinearForm/Orthogonal.lean",
+  "kind": "lemma",
+  "line": 246,
+  "labels": [
+   "thm:bilinear-orthogonal-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.BilinForm.restrict_nondegenerate_iff_isCompl_orthogonal",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/BilinearForm/Orthogonal.lean",
+  "kind": "theorem",
+  "line": 285,
+  "labels": [
+   "thm:bilinear-orthogonal-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.BilinForm.toDual",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/BilinearForm/Properties.lean",
+  "kind": "def",
+  "line": 350,
+  "labels": [
+   "thm:nondegenerate-bilinear-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.BilinForm.toMatrix",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/BilinearForm.lean",
+  "kind": "def",
+  "line": 186,
+  "labels": [
+   "def:bilinear-form",
+   "prop:gram-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.BilinForm.toMatrix_mul_basis_toMatrix",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/BilinearForm.lean",
+  "kind": "theorem",
+  "line": 264,
+  "labels": [
+   "prop:gram-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.BilinMap.polar_toQuadraticMap",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/QuadraticForm/Basic.lean",
+  "kind": "theorem",
+  "line": 758,
+  "labels": [
+   "prop:quadratic-and-bilinear-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.BilinMap.toQuadraticMap",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/QuadraticForm/Basic.lean",
+  "kind": "def",
+  "line": 668,
+  "labels": [
+   "prop:quadratic-and-bilinear-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.BilinMap.toQuadraticMap_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/QuadraticForm/Basis.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "prop:quadratic-and-bilinear-forms"
   ],
   "sha256": null,
   "group": 2,
@@ -54658,6 +55102,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LinearMap.aeval_self_charpoly",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Charpoly/Basic.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "thm:cayley-hamilton"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LinearMap.card_support_singularValues",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/SingularValues.lean",
@@ -54665,6 +55122,45 @@
   "line": 174,
   "labels": [
    "prop:singular-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.charpoly",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Charpoly/Basic.lean",
+  "kind": "def",
+  "line": 42,
+  "labels": [
+   "def:characteristic-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.charpoly_nilpotent_tfae",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Eigenspace/Zero.lean",
+  "kind": "lemma",
+  "line": 60,
+  "labels": [
+   "prop:nilpotent-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.charpoly_toMatrix",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Charpoly/ToMatrix.lean",
+  "kind": "theorem",
+  "line": 41,
+  "labels": [
+   "def:characteristic-polynomial"
   ],
   "sha256": null,
   "group": 2,
@@ -54717,6 +55213,110 @@
   "line": 125,
   "labels": [
    "prop:bounded-continuity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.det",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Determinant.lean",
+  "kind": "def",
+  "line": 164,
+  "labels": [
+   "def:determinant-endomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.det_comp",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Determinant.lean",
+  "kind": "theorem",
+  "line": 240,
+  "labels": [
+   "prop:determinant-endomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.det_conj",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Determinant.lean",
+  "kind": "theorem",
+  "line": 300,
+  "labels": [
+   "prop:determinant-endomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.det_eq_det_mul_det",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Determinant.lean",
+  "kind": "theorem",
+  "line": 803,
+  "labels": [
+   "prop:determinant-endomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.det_eq_zero_iff_ker_ne_bot",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Determinant.lean",
+  "kind": "theorem",
+  "line": 352,
+  "labels": [
+   "prop:determinant-endomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.det_id",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Determinant.lean",
+  "kind": "theorem",
+  "line": 245,
+  "labels": [
+   "prop:determinant-endomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.det_smul",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Determinant.lean",
+  "kind": "theorem",
+  "line": 250,
+  "labels": [
+   "prop:determinant-endomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.det_toMatrix",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Determinant.lean",
+  "kind": "theorem",
+  "line": 203,
+  "labels": [
+   "def:determinant-endomorphism"
   ],
   "sha256": null,
   "group": 2,
@@ -54782,6 +55382,19 @@
   "line": 106,
   "labels": [
    "cor:linear-complements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.finrank_maxGenEigenspace_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Eigenspace/Zero.lean",
+  "kind": "lemma",
+  "line": 204,
+  "labels": [
+   "prop:generalised-eigenspaces"
   ],
   "sha256": null,
   "group": 2,
@@ -54919,6 +55532,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LinearMap.isIntegral",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Charpoly/Basic.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "def:minimal-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.isNilpotent_trace_of_isNilpotent",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Trace.lean",
+  "kind": "lemma",
+  "line": 359,
+  "labels": [
+   "prop:nilpotent-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LinearMap.isPositive_iff",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
@@ -54997,6 +55636,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LinearMap.isUnit_iff_isUnit_det",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Determinant.lean",
+  "kind": "lemma",
+  "line": 321,
+  "labels": [
+   "prop:determinant-endomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LinearMap.isometryOfOrthonormal",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/Orthonormal.lean",
@@ -55031,6 +55683,19 @@
   "line": 161,
   "labels": [
    "lem:span-functionals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.minpoly_dvd_charpoly",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Charpoly/Basic.lean",
+  "kind": "theorem",
+  "line": 95,
+  "labels": [
+   "prop:minimal-polynomial"
   ],
   "sha256": null,
   "group": 2,
@@ -55395,6 +56060,32 @@
   "line": 708,
   "labels": [
    "def:partially-defined-operator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.trace",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Trace.lean",
+  "kind": "def",
+  "line": 75,
+  "labels": [
+   "def:characteristic-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.trace_eq_matrix_trace",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Trace.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "def:characteristic-polynomial"
   ],
   "sha256": null,
   "group": 2,
@@ -58351,6 +59042,617 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Matrix.adjugate",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Adjugate.lean",
+  "kind": "def",
+  "line": 187,
+  "labels": [
+   "def:adjugate"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.adjugate_fin_succ_eq_det_submatrix",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Adjugate.lean",
+  "kind": "theorem",
+  "line": 366,
+  "labels": [
+   "def:adjugate"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.adjugate_mul",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Adjugate.lean",
+  "kind": "theorem",
+  "line": 268,
+  "labels": [
+   "thm:adjugate-inverse"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.aeval_self_charpoly",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Charpoly/Basic.lean",
+  "kind": "theorem",
+  "line": 233,
+  "labels": [
+   "thm:cayley-hamilton"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.charpoly",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Charpoly/Basic.lean",
+  "kind": "def",
+  "line": 146,
+  "labels": [
+   "def:characteristic-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.charpoly_coeff_eq_sum_minors",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Charpoly/Coeff.lean",
+  "kind": "theorem",
+  "line": 455,
+  "labels": [
+   "prop:characteristic-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.charpoly_fromBlocks_zero₁₂",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Charpoly/Basic.lean",
+  "kind": "lemma",
+  "line": 193,
+  "labels": [
+   "prop:characteristic-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.charpoly_fromBlocks_zero₂₁",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Charpoly/Basic.lean",
+  "kind": "lemma",
+  "line": 199,
+  "labels": [
+   "prop:characteristic-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.charpoly_map",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Charpoly/Basic.lean",
+  "kind": "lemma",
+  "line": 187,
+  "labels": [
+   "prop:characteristic-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.charpoly_monic",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Charpoly/Coeff.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "prop:characteristic-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.charpoly_mul_comm",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Charpoly/Basic.lean",
+  "kind": "theorem",
+  "line": 290,
+  "labels": [
+   "prop:characteristic-polynomials-of-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.charpoly_mul_comm'",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Charpoly/Basic.lean",
+  "kind": "theorem",
+  "line": 260,
+  "labels": [
+   "prop:characteristic-polynomials-of-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.charpoly_natDegree_eq_dim",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Charpoly/Coeff.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "prop:characteristic-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.charpoly_of_isUpperTriangular",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Charpoly/Basic.lean",
+  "kind": "lemma",
+  "line": 218,
+  "labels": [
+   "prop:characteristic-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.charpoly_transpose",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Charpoly/Basic.lean",
+  "kind": "theorem",
+  "line": 179,
+  "labels": [
+   "prop:characteristic-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.cramer",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Adjugate.lean",
+  "kind": "def",
+  "line": 93,
+  "labels": [
+   "thm:cramers-rule"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.cramer_apply",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Adjugate.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "thm:cramers-rule"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.cramer_eq_adjugate_mulVec",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Adjugate.lean",
+  "kind": "theorem",
+  "line": 244,
+  "labels": [
+   "thm:cramers-rule"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.det",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean",
+  "kind": "def",
+  "line": 62,
+  "labels": [
+   "def:determinant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.detRowAlternating",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean",
+  "kind": "def",
+  "line": 52,
+  "labels": [
+   "thm:determinant-alternating-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.det_apply",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "def:determinant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.det_conj",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/NonsingularInverse.lean",
+  "kind": "theorem",
+  "line": 783,
+  "labels": [
+   "thm:determinant-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.det_eq_prod_roots_charpoly",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Charpoly/Eigs.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "cor:trace-determinant-eigenvalues"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.det_eq_prod_roots_charpoly_of_splits",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Charpoly/Eigs.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "cor:trace-determinant-eigenvalues"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.det_eq_sign_charpoly_coeff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Charpoly/Coeff.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "prop:characteristic-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.det_fromBlocks_zero₁₂",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean",
+  "kind": "theorem",
+  "line": 753,
+  "labels": [
+   "prop:determinant-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.det_fromBlocks_zero₂₁",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean",
+  "kind": "theorem",
+  "line": 702,
+  "labels": [
+   "prop:determinant-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.det_mul",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "thm:determinant-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.det_mul_comm",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean",
+  "kind": "theorem",
+  "line": 182,
+  "labels": [
+   "thm:determinant-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.det_of_isLowerTriangular",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Block.lean",
+  "kind": "theorem",
+  "line": 614,
+  "labels": [
+   "prop:determinant-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.det_of_isUpperTriangular",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Block.lean",
+  "kind": "theorem",
+  "line": 607,
+  "labels": [
+   "prop:determinant-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.det_one",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "thm:determinant-alternating-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.det_one_add_mul_comm",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/SchurComplement.lean",
+  "kind": "theorem",
+  "line": 399,
+  "labels": [
+   "prop:characteristic-polynomials-of-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.det_permute",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean",
+  "kind": "theorem",
+  "line": 215,
+  "labels": [
+   "prop:determinant-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.det_permute'",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean",
+  "kind": "theorem",
+  "line": 220,
+  "labels": [
+   "prop:determinant-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.det_smul",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean",
+  "kind": "theorem",
+  "line": 274,
+  "labels": [
+   "prop:determinant-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.det_smul_inv_mulVec_eq_cramer",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/NonsingularInverse.lean",
+  "kind": "theorem",
+  "line": 668,
+  "labels": [
+   "thm:cramers-rule"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.det_succ_column",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean",
+  "kind": "theorem",
+  "line": 814,
+  "labels": [
+   "thm:laplace-expansion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.det_succ_row",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean",
+  "kind": "theorem",
+  "line": 798,
+  "labels": [
+   "thm:laplace-expansion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.det_transpose",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "prop:determinant-transpose"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.det_updateCol_add_smul_self",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean",
+  "kind": "theorem",
+  "line": 506,
+  "labels": [
+   "prop:determinant-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.det_updateCol_smul",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean",
+  "kind": "theorem",
+  "line": 429,
+  "labels": [
+   "prop:determinant-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.det_updateRow_add_smul_self",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean",
+  "kind": "theorem",
+  "line": 501,
+  "labels": [
+   "prop:determinant-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.det_updateRow_smul",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean",
+  "kind": "theorem",
+  "line": 425,
+  "labels": [
+   "prop:determinant-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.det_vandermonde",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Vandermonde.lean",
+  "kind": "theorem",
+  "line": 223,
+  "labels": [
+   "prop:vandermonde-determinant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.det_vandermonde_ne_zero_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Vandermonde.lean",
+  "kind": "theorem",
+  "line": 237,
+  "labels": [
+   "prop:vandermonde-determinant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.exists_mulVec_eq_zero_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/ToLinearEquiv.lean",
+  "kind": "theorem",
+  "line": 180,
+  "labels": [
+   "cor:invertible-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Matrix.instCStarAlgebra",
   "source": "mathlib",
   "file": "Mathlib/Analysis/CStarAlgebra/Matrix.lean",
@@ -58358,6 +59660,19 @@
   "line": 307,
   "labels": [
    "ex:cstar-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.inv_def",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/NonsingularInverse.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "cor:invertible-matrices"
   ],
   "sha256": null,
   "group": 2,
@@ -58384,6 +59699,45 @@
   "line": 224,
   "labels": [
    "prop:irreducible-matrix-transpose"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.isUnit_det_of_left_inverse",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/NonsingularInverse.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "cor:invertible-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.isUnit_det_of_right_inverse",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/NonsingularInverse.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "cor:invertible-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.isUnit_iff_isUnit_det",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/NonsingularInverse.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "cor:invertible-matrices"
   ],
   "sha256": null,
   "group": 2,
@@ -58442,6 +59796,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Matrix.mulVec_cramer",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Adjugate.lean",
+  "kind": "theorem",
+  "line": 283,
+  "labels": [
+   "thm:cramers-rule"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.mulVec_surjective_iff_isUnit",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/NonsingularInverse.lean",
+  "kind": "theorem",
+  "line": 347,
+  "labels": [
+   "cor:invertible-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.mul_adjugate",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Adjugate.lean",
+  "kind": "theorem",
+  "line": 263,
+  "labels": [
+   "thm:adjugate-inverse"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Matrix.orthogonalGroup",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/UnitaryGroup.lean",
@@ -58494,6 +59887,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Matrix.trace",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Trace.lean",
+  "kind": "def",
+  "line": 42,
+  "labels": [
+   "def:matrix-trace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.trace_eq_neg_charpoly_coeff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Charpoly/Coeff.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "prop:characteristic-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.trace_eq_sum_roots_charpoly",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Charpoly/Eigs.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "cor:trace-determinant-eigenvalues"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.trace_eq_sum_roots_charpoly_of_splits",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Charpoly/Eigs.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "cor:trace-determinant-eigenvalues"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.trace_mul_comm",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Trace.lean",
+  "kind": "theorem",
+  "line": 169,
+  "labels": [
+   "prop:trace-of-a-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.trace_units_conj'",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Trace.lean",
+  "kind": "theorem",
+  "line": 235,
+  "labels": [
+   "prop:trace-of-a-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Matrix.unitaryGroup",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/UnitaryGroup.lean",
@@ -58501,6 +59972,19 @@
   "line": 105,
   "labels": [
    "def:unitary-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.vandermonde",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Vandermonde.lean",
+  "kind": "def",
+  "line": 88,
+  "labels": [
+   "prop:vandermonde-determinant"
   ],
   "sha256": null,
   "group": 2,
@@ -66207,6 +67691,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.Basis.det",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Determinant.lean",
+  "kind": "def",
+  "line": 592,
+  "labels": [
+   "thm:determinant-alternating-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.Basis.det_comp",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Determinant.lean",
+  "kind": "theorem",
+  "line": 675,
+  "labels": [
+   "prop:determinant-endomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.Basis.det_self",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Determinant.lean",
+  "kind": "theorem",
+  "line": 611,
+  "labels": [
+   "thm:determinant-alternating-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Module.Basis.ext",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Basis/Defs.lean",
@@ -66214,6 +67737,19 @@
   "line": 314,
   "labels": [
    "prop:linear-maps-on-a-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.Basis.ext_alternating",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Alternating/Basic.lean",
+  "kind": "theorem",
+  "line": 906,
+  "labels": [
+   "thm:determinant-alternating-form"
   ],
   "sha256": null,
   "group": 2,
@@ -66240,6 +67776,19 @@
   "line": 118,
   "labels": [
    "thm:existence-of-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.Basis.is_basis_iff_det",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Determinant.lean",
+  "kind": "theorem",
+  "line": 626,
+  "labels": [
+   "prop:bases-of-free-modules"
   ],
   "sha256": null,
   "group": 2,
@@ -66330,7 +67879,335 @@
   "kind": "abbrev",
   "line": 443,
   "labels": [
+   "def:eigenvalue",
    "def:operator-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.HasEigenvector",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Eigenspace/Basic.lean",
+  "kind": "abbrev",
+  "line": 435,
+  "labels": [
+   "def:eigenvalue"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.HasUnifEigenvalue.lt",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Eigenspace/Basic.lean",
+  "kind": "lemma",
+  "line": 337,
+  "labels": [
+   "prop:generalised-eigenspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.IsSemisimple",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Semisimple.lean",
+  "kind": "def",
+  "line": 55,
+  "labels": [
+   "def:semisimple-endomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.IsSemisimple.add_of_commute",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Semisimple.lean",
+  "kind": "theorem",
+  "line": 305,
+  "labels": [
+   "prop:commuting-semisimple-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.IsSemisimple.iSup_eigenspace_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Eigenspace/Semisimple.lean",
+  "kind": "lemma",
+  "line": 93,
+  "labels": [
+   "thm:semisimple-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.IsSemisimple.iSup_maxGenEigenspace_eq_top_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Eigenspace/Semisimple.lean",
+  "kind": "lemma",
+  "line": 84,
+  "labels": [
+   "thm:semisimple-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.IsSemisimple.minpoly_squarefree",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Semisimple.lean",
+  "kind": "theorem",
+  "line": 241,
+  "labels": [
+   "thm:semisimple-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.IsSemisimple.mul_of_commute",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Semisimple.lean",
+  "kind": "theorem",
+  "line": 311,
+  "labels": [
+   "prop:commuting-semisimple-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.IsSemisimple.of_mem_adjoin_pair",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Semisimple.lean",
+  "kind": "theorem",
+  "line": 274,
+  "labels": [
+   "prop:commuting-semisimple-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.IsSemisimple.restrict",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Semisimple.lean",
+  "kind": "lemma",
+  "line": 164,
+  "labels": [
+   "thm:semisimple-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.IsSemisimple.sub_of_commute",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Semisimple.lean",
+  "kind": "theorem",
+  "line": 308,
+  "labels": [
+   "prop:commuting-semisimple-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.eigenspace",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Eigenspace/Basic.lean",
+  "kind": "abbrev",
+  "line": 423,
+  "labels": [
+   "def:eigenvalue"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.eigenspaces_iSupIndep",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Eigenspace/Basic.lean",
+  "kind": "theorem",
+  "line": 736,
+  "labels": [
+   "thm:independence-of-eigenvectors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.eigenvectors_linearIndependent'",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Eigenspace/Basic.lean",
+  "kind": "theorem",
+  "line": 742,
+  "labels": [
+   "thm:independence-of-eigenvectors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.eq_zero_of_isNilpotent_isSemisimple",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Semisimple.lean",
+  "kind": "lemma",
+  "line": 126,
+  "labels": [
+   "thm:semisimple-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.exists_eigenvalue",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Eigenspace/Triangularizable.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "thm:eigenvalues-as-zeros"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.exists_isNilpotent_isSemisimple",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/JordanChevalley.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "thm:jordan-chevalley-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.exists_isNilpotent_isSemisimple_of_separable_of_dvd_pow",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/JordanChevalley.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "prop:decomposition-triangularisable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.genEigenspace_restrict_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Eigenspace/Triangularizable.lean",
+  "kind": "theorem",
+  "line": 235,
+  "labels": [
+   "thm:diagonalisable-endomorphisms",
+   "thm:triangularisable-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.hasEigenvalue_iff_isRoot",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Eigenspace/Minpoly.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "thm:eigenvalues-as-zeros"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.hasEigenvalue_iff_isRoot_charpoly",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Eigenspace/Charpoly.lean",
+  "kind": "lemma",
+  "line": 44,
+  "labels": [
+   "thm:eigenvalues-as-zeros"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.hasEigenvalue_iff_mem_spectrum",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Eigenspace/Basic.lean",
+  "kind": "theorem",
+  "line": 523,
+  "labels": [
+   "thm:eigenvalues-as-zeros"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.iSup_iInf_maxGenEigenspace_eq_top_of_iSup_maxGenEigenspace_eq_top_of_commute",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Eigenspace/Pi.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "thm:commuting-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.iSup_maxGenEigenspace_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Eigenspace/Triangularizable.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "thm:triangularisable-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.independent_maxGenEigenspace",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Eigenspace/Basic.lean",
+  "kind": "theorem",
+  "line": 730,
+  "labels": [
+   "prop:generalised-eigenspaces",
+   "thm:triangularisable-endomorphisms"
   ],
   "sha256": null,
   "group": 2,
@@ -66357,6 +68234,97 @@
   "line": 101,
   "labels": [
    "prop:invariant-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.isNilpotent_isSemisimple_unique",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/JordanChevalley.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "thm:jordan-chevalley-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.isSemisimple_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Semisimple.lean",
+  "kind": "lemma",
+  "line": 73,
+  "labels": [
+   "def:semisimple-endomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.isSemisimple_of_squarefree_aeval_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Semisimple.lean",
+  "kind": "theorem",
+  "line": 217,
+  "labels": [
+   "thm:semisimple-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.mapsTo_genEigenspace_of_comm",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Eigenspace/Basic.lean",
+  "kind": "lemma",
+  "line": 385,
+  "labels": [
+   "prop:generalised-eigenspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.maxGenEigenspace",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Eigenspace/Basic.lean",
+  "kind": "abbrev",
+  "line": 555,
+  "labels": [
+   "def:generalised-eigenspace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.maxGenEigenspace_eq_genEigenspace_finrank",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Eigenspace/Basic.lean",
+  "kind": "theorem",
+  "line": 618,
+  "labels": [
+   "prop:generalised-eigenspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.mem_maxGenEigenspace",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Eigenspace/Basic.lean",
+  "kind": "theorem",
+  "line": 567,
+  "labels": [
+   "def:generalised-eigenspace"
   ],
   "sha256": null,
   "group": 2,
@@ -67086,6 +69054,19 @@
   "line": 307,
   "labels": [
    "prop:freiman-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MultilinearMap",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Multilinear/Basic.lean",
+  "kind": "structure",
+  "line": 91,
+  "labels": [
+   "def:alternating-map"
   ],
   "sha256": null,
   "group": 2,
@@ -80442,6 +82423,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Polynomial.disjoint_ker_aeval_of_isCoprime",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Basic.lean",
+  "kind": "theorem",
+  "line": 837,
+  "labels": [
+   "prop:kernels-of-coprime-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Polynomial.isCoveringMapOn_eval",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Complex/CoveringMap.lean",
@@ -80449,6 +82443,19 @@
   "line": 61,
   "labels": [
    "prop:polynomial-coverings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.sup_ker_aeval_eq_ker_aeval_mul_of_coprime",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Basic.lean",
+  "kind": "theorem",
+  "line": 869,
+  "labels": [
+   "prop:kernels-of-coprime-polynomials"
   ],
   "sha256": null,
   "group": 2,
@@ -83350,6 +85357,318 @@
   "line": 273,
   "labels": [
    "prop:pullback-bundles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuadraticForm",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/QuadraticForm/Basic.lean",
+  "kind": "abbrev",
+  "line": 161,
+  "labels": [
+   "def:quadratic-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuadraticForm.equivalent_of_isAlgClosed",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/QuadraticForm/AlgClosed.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "thm:classification-of-quadratic-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuadraticForm.equivalent_one_zero_neg_one_weighted_sum_squared",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/QuadraticForm/Real.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "thm:classification-of-quadratic-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuadraticForm.equivalent_weightedSumSquares",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/QuadraticForm/IsometryEquiv.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [
+   "thm:diagonalisation-of-quadratic-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuadraticForm.isometryEquivSumSquares",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/QuadraticForm/AlgClosed.lean",
+  "kind": "def",
+  "line": 33,
+  "labels": [
+   "thm:classification-of-quadratic-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuadraticForm.isometryEquivWeightedSumSquaresWeightedSumSquares",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/QuadraticForm/IsometryEquiv.lean",
+  "kind": "def",
+  "line": 201,
+  "labels": [
+   "thm:diagonalisation-of-quadratic-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuadraticForm.radical_weightedSumSquares",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/QuadraticForm/Radical.lean",
+  "kind": "lemma",
+  "line": 183,
+  "labels": [
+   "thm:diagonalisation-of-quadratic-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuadraticForm.sigNeg_of_equiv_weightedSumSquares",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/QuadraticForm/Signature.lean",
+  "kind": "lemma",
+  "line": 250,
+  "labels": [
+   "thm:sylvester-law-of-inertia"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuadraticForm.sigPos_add_sigNeg_add_radical",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/QuadraticForm/Signature.lean",
+  "kind": "lemma",
+  "line": 231,
+  "labels": [
+   "thm:sylvester-law-of-inertia"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuadraticForm.sigPos_of_equiv_weightedSumSquares",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/QuadraticForm/Signature.lean",
+  "kind": "lemma",
+  "line": 242,
+  "labels": [
+   "thm:sylvester-law-of-inertia"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuadraticMap",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/QuadraticForm/Basic.lean",
+  "kind": "structure",
+  "line": 147,
+  "labels": [
+   "def:quadratic-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuadraticMap.Equivalent",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/QuadraticForm/IsometryEquiv.lean",
+  "kind": "def",
+  "line": 49,
+  "labels": [
+   "def:quadratic-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuadraticMap.Equivalent.sigPos_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/QuadraticForm/Signature.lean",
+  "kind": "lemma",
+  "line": 121,
+  "labels": [
+   "thm:classification-of-quadratic-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuadraticMap.IsometryEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/QuadraticForm/IsometryEquiv.lean",
+  "kind": "structure",
+  "line": 42,
+  "labels": [
+   "def:quadratic-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuadraticMap.Nondegenerate",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/QuadraticForm/Radical.lean",
+  "kind": "structure",
+  "line": 115,
+  "labels": [
+   "def:quadratic-radical"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuadraticMap.PosDef",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/QuadraticForm/Basic.lean",
+  "kind": "def",
+  "line": 1091,
+  "labels": [
+   "def:quadratic-signature"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuadraticMap.associated_left_inverse",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/QuadraticForm/Basic.lean",
+  "kind": "theorem",
+  "line": 897,
+  "labels": [
+   "prop:quadratic-and-bilinear-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuadraticMap.associated_rightInverse",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/QuadraticForm/Basic.lean",
+  "kind": "theorem",
+  "line": 918,
+  "labels": [
+   "prop:quadratic-and-bilinear-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuadraticMap.mem_radical_iff'",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/QuadraticForm/Radical.lean",
+  "kind": "lemma",
+  "line": 48,
+  "labels": [
+   "def:quadratic-radical"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuadraticMap.nondegenerate_iff_radical_eq_bot",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/QuadraticForm/Radical.lean",
+  "kind": "lemma",
+  "line": 149,
+  "labels": [
+   "def:quadratic-radical"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuadraticMap.polar",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/QuadraticForm/Basic.lean",
+  "kind": "def",
+  "line": 97,
+  "labels": [
+   "def:quadratic-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuadraticMap.radical",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/QuadraticForm/Radical.lean",
+  "kind": "def",
+  "line": 35,
+  "labels": [
+   "def:quadratic-radical"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuadraticMap.radical_eq_ker_associated",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/QuadraticForm/Radical.lean",
+  "kind": "lemma",
+  "line": 138,
+  "labels": [
+   "def:quadratic-radical"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuadraticMap.sum_repr_sq_add_sum_repr_mul_polar",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/QuadraticForm/Basis.lean",
+  "kind": "theorem",
+  "line": 73,
+  "labels": [
+   "prop:quadratic-and-bilinear-forms"
   ],
   "sha256": null,
   "group": 2,
@@ -86945,6 +89264,19 @@
   "line": 717,
   "labels": [
    "prop:relation-closures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RingHom.map_det",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean",
+  "kind": "theorem",
+  "line": 320,
+  "labels": [
+   "prop:determinant-rules"
   ],
   "sha256": null,
   "group": 2,
@@ -113982,6 +116314,7 @@
   "kind": "def",
   "line": 56,
   "labels": [
+   "prop:bases-of-free-modules",
    "prop:dimension-of-subspaces"
   ],
   "sha256": null,
@@ -125785,12 +128118,65 @@
   "review": "Mathlib"
  },
  {
+  "decl": "minpoly",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/Minpoly/Basic.lean",
+  "kind": "def",
+  "line": 40,
+  "labels": [
+   "def:minimal-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "minpoly.dvd_iff",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/Minpoly/Field.lean",
+  "kind": "lemma",
+  "line": 82,
+  "labels": [
+   "prop:minimal-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "minpoly.min",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/Minpoly/Basic.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "def:minimal-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "minpoly.unique",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/Minpoly/Field.lean",
+  "kind": "theorem",
+  "line": 53,
+  "labels": [
+   "def:minimal-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "mk_eq_mk_of_basis",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Dimension/StrongRankCondition.lean",
   "kind": "theorem",
   "line": 64,
   "labels": [
+   "prop:bases-of-free-modules",
    "thm:invariance-of-dimension"
   ],
   "sha256": null,
@@ -128585,6 +130971,58 @@
   "line": 558,
   "labels": [
    "thm:connected-linear-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "sigNeg",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/QuadraticForm/Signature.lean",
+  "kind": "def",
+  "line": 98,
+  "labels": [
+   "def:quadratic-signature"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "sigNeg_isGreatest",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/QuadraticForm/Signature.lean",
+  "kind": "lemma",
+  "line": 101,
+  "labels": [
+   "def:quadratic-signature"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "sigPos",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/QuadraticForm/Signature.lean",
+  "kind": "def",
+  "line": 65,
+  "labels": [
+   "def:quadratic-signature"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "sigPos_isGreatest",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/QuadraticForm/Signature.lean",
+  "kind": "lemma",
+  "line": 78,
+  "labels": [
+   "def:quadratic-signature"
   ],
   "sha256": null,
   "group": 2,

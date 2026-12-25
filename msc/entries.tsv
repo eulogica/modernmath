@@ -152,6 +152,11 @@ stem	primary	secondary	note
 12-field-theory/03-topological-fields	12J10	12J05 12J20	
 13-commutative-algebra/01-prime-ideals-and-localisation	13A15	13B30	rings of fractions (13B30)
 15-linear-algebra/01-bases-and-dimension	15A03	15A04	linear maps, rank and nullity (15A04)
+15-linear-algebra/02-determinants	15A15	15A09 15A06 15A69	inverse matrices (15A09); Cramer's rule (15A06); alternating maps (15A69)
+15-linear-algebra/03-eigenvalues	15A18	15A15 15A24	traces (15A15); the Cayley–Hamilton theorem (15A24)
+15-linear-algebra/04-diagonalisation	15A20	15A18 15A27	generalised eigenspaces (15A18); commuting families (15A27)
+15-linear-algebra/05-bilinear-forms	15A63	11E39 15A21	normal forms of alternating forms (15A21)
+15-linear-algebra/06-quadratic-forms	15A63	11E04 11E10	forms over ordered fields (11E10)
 16-associative-rings/01-semisimple-modules	16D60		
 16-associative-rings/02-wedderburn-artin	16D60	16P20 16S50	semisimple Artinian rings sit in 16D60 and 16P20
 16-associative-rings/03-density-theorem	16D60	16N60	MSC puts primitive rings in 16D60

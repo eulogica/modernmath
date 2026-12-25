@@ -2,15 +2,15 @@
 
 A quadratic form is a function on a vector space that is given in coordinates by a homogeneous polynomial of degree $2$, such as
 $x^2+3xy-y^2$. Over a field of characteristic different from $2$ a change of coordinates brings it to the form $a_1x_1^2+\dots+a_nx_n^2$.
-Over the real numbers the numbers of positive and of negative coefficients are the same for all such coordinates, by Sylvester's law of
-inertia. For example $xy=\frac14(x+y)^2-\frac14(x-y)^2$ has one positive and one negative coefficient.
+Over the real numbers every such coordinate system gives the same number of positive and the same number of negative coefficients, by
+Sylvester's law of inertia. For example $xy=\frac14(x+y)^2-\frac14(x-y)^2$ has one positive and one negative coefficient.
 
 This page contains quadratic forms and isometries (Definition~\ref{def:quadratic-form}), with their relation to bilinear forms
 (Proposition~\ref{prop:quadratic-and-bilinear-forms}); the radical and the rank (Definition~\ref{def:quadratic-radical}); the
-diagonalisation of quadratic forms (Theorem~\ref{thm:diagonalisation-of-quadratic-forms}) and their classification over algebraically closed
-fields (Theorem~\ref{thm:quadratic-forms-algebraically-closed}); the signature over an ordered field
-(Definition~\ref{def:quadratic-signature}); Sylvester's law of inertia, with the classification over the real numbers
-(Theorem~\ref{thm:sylvester-law-of-inertia}); and examples (Example~\ref{ex:quadratic-forms}).
+diagonalisation of quadratic forms (Theorem~\ref{thm:diagonalisation-of-quadratic-forms}); the signature over an ordered field
+(Definition~\ref{def:quadratic-signature}) and Sylvester's law of inertia (Theorem~\ref{thm:sylvester-law-of-inertia}); the classification
+of the quadratic forms over the complex and over the real numbers (Theorem~\ref{thm:classification-of-quadratic-forms}); and examples
+(Example~\ref{ex:quadratic-forms}).
 
 \paragraph{Conventions.} On this page $R$ is a commutative ring with unit element and $K$ is a field. Bilinear forms, their matrices, and
 orthogonal bases are as on the page Bilinear forms (Section~\ref{sec:bilinear-forms}). The characteristic of $K$ is different from $2$ if
@@ -96,20 +96,6 @@ elements $b_i$ with $a_i=0$ form a basis of the radical by the same theorem, whi
 $c_1b_1,\dots,c_nb_n$.
 \end{proof}
 
-\begin{theorem}[Quadratic forms over algebraically closed fields]\label{thm:quadratic-forms-algebraically-closed}
-\uses{def:quadratic-form, def:quadratic-radical}
-Let $K$ be an algebraically closed field of characteristic different from $2$, and let $Q$ be a quadratic form of rank $r$ on a vector space
-over $K$ of finite dimension $n$. Then $Q$ is isometric to the form $x_1^2+\dots+x_r^2$ on $K^n$. Two quadratic forms on finite-dimensional
-vector spaces over $K$ are isometric if and only if the spaces have the same dimension and the forms have the same rank.
-\end{theorem}
-
-\begin{proof}
-\uses{def:quadratic-form, def:quadratic-radical, thm:diagonalisation-of-quadratic-forms}
-By Theorem~\ref{thm:diagonalisation-of-quadratic-forms} there is an orthogonal basis $b_1,\dots,b_n$ in which $a_i=Q(b_i)$ is not zero for
-$i\leq r$ and zero for $i>r$. For $i\leq r$ there is $c_i\in K$ with $c_i^2=a_i^{-1}$, and we multiply $b_i$ by $c_i$. Isometric forms have
-the same dimension and rank, and forms with the same dimension and rank are isometric to the same form on $K^n$.
-\end{proof}
-
 \begin{definition}[Definite forms and signature]\label{def:quadratic-signature}
 \uses{def:quadratic-form, def:dimension, def:ordered-field}
 \source{\cite[Chapter~XV, Section~4, p.~578]{Lang2002}; \cite[Section~1.3, p.~11]{GhysRanicki2016}}
@@ -120,15 +106,39 @@ is negative definite. The pair $(p(Q),q(Q))$ is the \emph{signature} of $Q$. Oft
 \end{definition}
 
 \begin{theorem}[Sylvester's law of inertia]\label{thm:sylvester-law-of-inertia}
-\uses{def:quadratic-signature, def:quadratic-radical, def:eigenvalue}
+\uses{def:quadratic-signature, def:quadratic-radical}
 \origin{\cite[Section~IV, Article~45]{Sylvester1853}}
-\source{\cite[Chapter~XV, Theorem~4.1 and Corollaries~4.2 and~4.3]{Lang2002}; \cite[Theorem~1.3]{GhysRanicki2016}}
-Let $K$ be an ordered field and let $Q$ be a quadratic form on a vector space $V$ over $K$ of finite dimension $n$.
+\source{\cite[Chapter~XV, Theorem~4.1]{Lang2002}; \cite[Theorem~1.3]{GhysRanicki2016}}
+Let $K$ be an ordered field and let $Q$ be a quadratic form on a vector space $V$ over $K$ of finite dimension $n$. If $b_1,\dots,b_n$ is
+any orthogonal basis of $V$ for $Q$, then $Q(b_i)>0$ for exactly $p(Q)$ of the indices $i$, and $Q(b_i)<0$ for exactly $q(Q)$ of them. In
+particular
+\[
+p(Q)+q(Q)+\dim\operatorname{rad}Q=n .
+\]
+\end{theorem}
+
+\begin{proof}
+\uses{def:quadratic-signature, thm:diagonalisation-of-quadratic-forms, cor:dimension-formulas}
+An ordered field has characteristic $0$, and the squares of its nonzero elements are positive. Let $p'$ be the number of the indices $i$
+with $Q(b_i)>0$. By Theorem~\ref{thm:diagonalisation-of-quadratic-forms} we have $Q(\sum_ix_ib_i)=\sum_iQ(b_i)x_i^2$. So $Q$ is positive
+definite on the subspace spanned by the $b_i$ with $Q(b_i)>0$, and $p(Q)\geq p'$. Let $N$ be the subspace spanned by the other $b_i$. It has
+dimension $n-p'$, and $Q(v)\leq0$ for $v\in N$. If $Q$ is positive definite on a subspace $U$, then $U\cap N=\{0\}$, and
+$\dim U+\dim N\leq n$ by Corollary~\ref{cor:dimension-formulas}. So $\dim U\leq p'$, and $p(Q)=p'$. The statement on $q(Q)$ follows if we
+apply this to $-Q$.
+
+An orthogonal basis exists by Theorem~\ref{thm:diagonalisation-of-quadratic-forms}, and by the same theorem the number of its elements with
+$Q(b_i)=0$ is $\dim\operatorname{rad}Q$. This gives the formula.
+\end{proof}
+
+\begin{theorem}[Classification over the complex and over the real numbers]\label{thm:classification-of-quadratic-forms}
+\uses{def:quadratic-form, def:quadratic-radical, def:quadratic-signature, def:eigenvalue}
+\source{\cite[Chapter~XV, Corollary~4.2]{Lang2002}}
+Let $Q$ be a quadratic form on a vector space $V$ over $K$ of finite dimension $n$.
 \begin{enumerate}
-\item If $b_1,\dots,b_n$ is any orthogonal basis of $V$ for $Q$, then $Q(b_i)>0$ for exactly $p(Q)$ of the indices $i$, and $Q(b_i)<0$ for
-  exactly $q(Q)$ of them.
-\item We have $p(Q)+q(Q)+\dim\operatorname{rad}Q=n$.
-\item Suppose that every positive element of $K$ is a square, for example that $K=\mathbb{R}$. Then $Q$ is isometric to the form
+\item Let $K$ be an algebraically closed field of characteristic different from $2$, for example $K=\mathbb{C}$. Then $Q$ is isometric to
+  the form $x_1^2+\dots+x_r^2$ on $K^n$, where $r$ is the rank of $Q$. Two quadratic forms on finite-dimensional vector spaces over $K$ are
+  isometric if and only if the spaces have the same dimension and the forms have the same rank.
+\item Let $K$ be an ordered field in which every positive element is a square, for example $K=\mathbb{R}$. Then $Q$ is isometric to the form
   \[
   x_1^2+\dots+x_p^2-x_{p+1}^2-\dots-x_{p+q}^2
   \]
@@ -141,31 +151,25 @@ Let $K$ be an ordered field and let $Q$ be a quadratic form on a vector space $V
 \end{theorem}
 
 \begin{proof}
-\uses{def:quadratic-signature, thm:diagonalisation-of-quadratic-forms, cor:dimension-formulas, thm:orthogonal-bases, thm:finite-dimensional-spectral-theorem, prop:gram-matrix}
-An ordered field has characteristic $0$, and the squares of its nonzero elements are positive.
+\uses{def:quadratic-signature, thm:diagonalisation-of-quadratic-forms, thm:sylvester-law-of-inertia, thm:finite-dimensional-spectral-theorem, prop:gram-matrix, prop:quadratic-and-bilinear-forms}
+(1) By Theorem~\ref{thm:diagonalisation-of-quadratic-forms} there is an orthogonal basis $b_1,\dots,b_n$ in which $a_i=Q(b_i)$ is not zero
+for $i\leq r$ and zero for $i>r$. For $i\leq r$ there is $c_i\in K$ with $c_i^2=a_i^{-1}$, and we multiply $b_i$ by $c_i$. Isometric forms
+have the same dimension and rank, and forms with the same dimension and rank are isometric to the same form on $K^n$.
 
-(1) Let $p'$ be the number of the indices $i$ with $Q(b_i)>0$. By Theorem~\ref{thm:diagonalisation-of-quadratic-forms}
-$Q(\sum_ix_ib_i)=\sum_iQ(b_i)x_i^2$. So $Q$ is positive definite on the subspace spanned by the $b_i$ with $Q(b_i)>0$, and $p(Q)\geq p'$.
-Let $N$ be the subspace spanned by the other $b_i$. It has dimension $n-p'$, and $Q(v)\leq0$ for $v\in N$. If $Q$ is
-positive definite on a subspace $U$, then $U\cap N=\{0\}$, and $\dim U+\dim N\leq n$ by Corollary~\ref{cor:dimension-formulas}. So
-$\dim U\leq p'$, and $p(Q)=p'$. The statement on $q(Q)$ follows if we apply this to $-Q$.
+(2) By Theorem~\ref{thm:sylvester-law-of-inertia} there is an orthogonal basis with $Q(b_i)>0$ for $i\leq p$, $Q(b_i)<0$ for $p<i\leq p+q$,
+and $Q(b_i)=0$ for $i>p+q$. For $i\leq p+q$ there is $c_i\in K$ with $c_i^2=|Q(b_i)|^{-1}$, and we multiply $b_i$ by $c_i$. An isometry
+preserves the dimension and the signature, by the definition of the signature, and forms with the same dimension and signature are isometric
+to the same form on $K^n$.
 
-(2) There is an orthogonal basis by Theorem~\ref{thm:diagonalisation-of-quadratic-forms}, and the number of its elements with $Q(b_i)=0$ is
-$\dim\operatorname{rad}Q$ by Theorem~\ref{thm:orthogonal-bases}.
-
-(3) Take an orthogonal basis with $Q(b_i)>0$ for $i\leq p$, $Q(b_i)<0$ for $p<i\leq p+q$, and $Q(b_i)=0$ for $i>p+q$. For $i\leq p+q$ there
-is $c_i\in K$ with $c_i^2=|Q(b_i)|^{-1}$, and we multiply $b_i$ by $c_i$. An isometry preserves the dimension and the signature, by the
-definition of the signature, and forms with the same dimension and signature are isometric to the same form on $K^n$.
-
-(4) By Proposition~\ref{prop:gram-matrix} the form $Q$ is isometric to the form $x\mapsto x^{\mathsf T}Gx$ on $\mathbb{R}^n$, and $G$ is
-symmetric. By Theorem~\ref{thm:finite-dimensional-spectral-theorem} there is an orthonormal basis $v_1,\dots,v_n$ of $\mathbb{R}^n$, for the
-usual inner product, with $Gv_i=\lambda_iv_i$ and $\lambda_i\in\mathbb{R}$, and each eigenvalue $\lambda$ occurs $\dim E_\lambda(G)$ times
-among the $\lambda_i$. Since $v_i^{\mathsf T}Gv_j=\lambda_jv_i^{\mathsf T}v_j$, this basis is orthogonal for the form, with the values
-$\lambda_i$. Now apply (1).
+(3) By Proposition~\ref{prop:gram-matrix} and Proposition~\ref{prop:quadratic-and-bilinear-forms}(3) the form $Q$ is isometric to the form
+$x\mapsto x^{\mathsf T}Gx$ on $\mathbb{R}^n$, and $G$ is symmetric. By Theorem~\ref{thm:finite-dimensional-spectral-theorem} there is an
+orthonormal basis $v_1,\dots,v_n$ of $\mathbb{R}^n$, for the usual inner product, with $Gv_i=\lambda_iv_i$ and $\lambda_i\in\mathbb{R}$, and
+each eigenvalue $\lambda$ occurs $\dim E_\lambda(G)$ times among the $\lambda_i$. Since $v_i^{\mathsf T}Gv_j=\lambda_jv_i^{\mathsf T}v_j$,
+this basis is orthogonal for the form, with the values $\lambda_i$. Now apply Theorem~\ref{thm:sylvester-law-of-inertia}.
 \end{proof}
 
 \begin{example}[Binary forms and the necessity of the hypotheses]\label{ex:quadratic-forms}
-\uses{thm:sylvester-law-of-inertia, thm:diagonalisation-of-quadratic-forms, prop:quadratic-and-bilinear-forms, prop:gram-matrix, thm:nondegenerate-bilinear-forms}
+\uses{thm:sylvester-law-of-inertia, thm:classification-of-quadratic-forms, thm:diagonalisation-of-quadratic-forms, prop:quadratic-and-bilinear-forms, prop:gram-matrix, thm:nondegenerate-bilinear-forms}
 \begin{enumerate}
 \item Let $Q(x,y)=ax^2+bxy+cy^2$ on $\mathbb{R}^2$. The matrix of the symmetric bilinear form of $Q$ has the rows $(a,\frac b2)$ and
   $(\frac b2,c)$ and the determinant $-\frac14(b^2-4ac)$. In an orthogonal basis the determinant is the product $a_1a_2$ of the
@@ -173,7 +177,7 @@ $\lambda_i$. Now apply (1).
   only if $b^2-4ac>0$, and $Q$ is positive or negative definite if and only if $b^2-4ac<0$; the sign of $a$ then tells which.
 \item The forms $x^2+y^2$ and $x^2+2y^2$ on $\mathbb{Q}^2$ have the same signature $(2,0)$, but they are not isometric. For the determinants
   $1$ and $2$ of their matrices differ by the factor $2$, which is not the square of a rational number. So the hypothesis on squares in
-  Theorem~\ref{thm:sylvester-law-of-inertia}(3) cannot be omitted.
+  Theorem~\ref{thm:classification-of-quadratic-forms}(2) cannot be omitted.
 \item Let $K$ be a field of characteristic $2$ and $Q(x,y)=xy$ on $K^2$. The polar form is $P_Q((x,y),(x',y'))=xy'+x'y$, which is not zero.
   The polar form of $a_1x_1^2+a_2x_2^2$ is zero, so $Q$ is not isometric to a form of this kind. And $Q$ is not of the form $Q_B$ with a
   symmetric $B$, since the polar form of $Q_B$ would be $2B=0$. Hence the characteristic has to be different from $2$ in
