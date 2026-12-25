@@ -133,7 +133,8 @@ TOPIC = {
 # the entry keeps its name, and the sub-area takes one that says what MSC2020 puts under
 # it and that TauCetiRoadmap does not use. TopologicalFieldTheory would read as a
 # topological quantum field theory.
-NAME = {"12Jxx": "TopologicalFieldsAndValuations", "30Fxx": "RiemannSurfaceTheory"}
+NAME = {"12Jxx": "TopologicalFieldsAndValuations", "13Exx": "ChainConditionsInCommutativeRings",
+        "30Fxx": "RiemannSurfaceTheory"}
 
 SUPPLIERS = {"mathlib": "Mathlib", "tauceti": "Tau Ceti"}
 SUPPLIED = ("same", "general", "definition")
