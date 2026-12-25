@@ -34,12 +34,12 @@ If instead $w_i\geq 0$ and $W=\sum_{i\in t}w_i>0$, then the same comparison hold
 \end{theorem}
 
 \begin{proof}
-\uses{def:convex-function, def:convex-combination, def:convex-set, def:ordered-field, def:po-group}
+\uses{def:convex-function, def:convex-combination, def:convex-set, def:convex-hull, thm:convex-hull-combinations, def:ordered-field, def:po-group}
 Consider the convex case and the weights of sum $1$. Indices of weight zero do not contribute, so one may assume that every weight is positive. Let $m$ be the number of indices, and proceed by induction on $m$. The sum of the weights is $1$, so $m\geq 1$. If $m=1$, both sides equal $f(p_i)$. If $m\geq 2$, each weight is strictly less than $1$. Choose $i_0$, set $\sigma=1-w_{i_0}>0$, and set
 \[
 y=\sum_{i\neq i_0}(w_i/\sigma)\cdot p_i.
 \]
-The scalars $w_i/\sigma$ are convex weights on $m-1$ points of $s$. By induction, $f(y)\leq\sum_{i\neq i_0}(w_i/\sigma)\cdot f(p_i)$. The point $x=\sum_{i\in t}w_i\cdot p_i$ equals $w_{i_0}\cdot p_{i_0}+\sigma\cdot y$, and $w_{i_0}+\sigma=1$, so convexity gives $f(x)\leq w_{i_0}\cdot f(p_{i_0})+\sigma\cdot f(y)$. Multiplication by $\sigma>0$ preserves the inductive inequality, and $\sigma\cdot((w_i/\sigma)\cdot f(p_i))=w_i\cdot f(p_i)$. Adding $w_{i_0}\cdot f(p_{i_0})$ yields the claim.
+The scalars $w_i/\sigma$ are convex weights on $m-1$ points of $s$, so $y$ is a convex combination of points of $s$. Theorem~\ref{thm:convex-hull-combinations} places $y$ in $\operatorname{conv}_K(s)$. The set $s$ is a convex set containing $s$, so Definition~\ref{def:convex-hull} gives $\operatorname{conv}_K(s)\subseteq s$, and therefore $y\in s$. By induction, $f(y)\leq\sum_{i\neq i_0}(w_i/\sigma)\cdot f(p_i)$. The point $x=\sum_{i\in t}w_i\cdot p_i$ equals $w_{i_0}\cdot p_{i_0}+\sigma\cdot y$, and $w_{i_0}+\sigma=1$. Both endpoints lie in $s$, so convexity gives $f(x)\leq w_{i_0}\cdot f(p_{i_0})+\sigma\cdot f(y)$. Multiplication by $\sigma>0$ preserves the inductive inequality, and $\sigma\cdot((w_i/\sigma)\cdot f(p_i))=w_i\cdot f(p_i)$. Adding $w_{i_0}\cdot f(p_{i_0})$ yields the claim.
 
 For a positive total weight $W$, the scalars $w_i/W$ are convex weights of sum $1$, and the convex combination they form is the centre of mass. The comparison already proved is the centre-of-mass form.
 
@@ -81,7 +81,7 @@ Assume in addition that the order of $\beta$ is total. Let $f$ be convex on a se
 
 \begin{proof}
 \uses{thm:jensen, thm:convex-hull-combinations, def:convex-function, def:ordered-field, def:po-group}
-By Theorem~\ref{thm:convex-hull-combinations}, $x=\sum_{i\in F}w_i\cdot p_i$ for a finite set $F$, points $p_i\in t$, and convex weights $w_i$. Theorem~\ref{thm:jensen} gives $f(x)\leq\sum_{i\in F}w_i\cdot f(p_i)$. Drop the indices of weight zero, so that every remaining weight is positive; at least one remains. If $f(p_i)<f(x)$ for every remaining index, multiplication by $w_i>0$ would give $w_i\cdot f(p_i)<w_i\cdot f(x)$, and summing these strict inequalities would give $\sum w_i\cdot f(p_i)<f(x)$, a contradiction. The order of $\beta$ is total, so the failure of $f(p_i)<f(x)$ is $f(x)\leq f(p_i)$. That point $p_i$ lies in $t$.
+By Theorem~\ref{thm:convex-hull-combinations}, $x=\sum_{i\in F}w_i\cdot p_i$ for a finite set $F$, points $p_i\in t$, and convex weights $w_i$. Theorem~\ref{thm:jensen} gives $f(x)\leq\sum_{i\in F}w_i\cdot f(p_i)$. Drop the indices of weight zero, so that every remaining weight is positive; at least one remains. If $f(p_i)<f(x)$ for every remaining index, multiplication by $w_i>0$ would give $w_i\cdot f(p_i)<w_i\cdot f(x)$. Each difference $w_i\cdot f(x)-w_i\cdot f(p_i)$ is then strictly positive. A sum of strictly positive elements of a partially ordered abelian group is strictly positive: translation is an isomorphism of the order, so $u>0$ and $v>0$ give $u+v>v>0$, and the claim follows by induction on the number of summands. The sum of these differences is therefore strictly positive, which means $\sum w_i\cdot f(p_i)<\sum w_i\cdot f(x)$. Scalar multiplication distributes over addition in the vector space $\beta$, so the right-hand side equals $\bigl(\sum w_i\bigr)\cdot f(x)$. The weights sum to $1$, and $1\cdot f(x)=f(x)$. Thus $\sum w_i\cdot f(p_i)<f(x)$, a contradiction. The order of $\beta$ is total, so the failure of $f(p_i)<f(x)$ is $f(x)\leq f(p_i)$. That point $p_i$ lies in $t$.
 
 If $f$ is concave, the inequality $f(a\cdot x+b\cdot y)\geq a\cdot f(x)+b\cdot f(y)$ negates to the inequality that says that $-f$ is convex on $s$. The convex case already proved gives $y\in t$ with $-f(x)\leq -f(y)$, that is, $f(y)\leq f(x)$.
 \end{proof}
