@@ -1318,6 +1318,14 @@
    "start": 237,
    "kind": "theorem"
   },
+  "Int.IsFundamentalDiscr.not_isSquare_rat": {
+   "file": "TauCeti/NumberTheory/FundamentalDiscriminant.lean",
+   "module": "TauCeti.NumberTheory.FundamentalDiscriminant",
+   "line": 99,
+   "end": 109,
+   "start": 97,
+   "kind": "theorem"
+  },
   "IntermediateField.eq_iff_finrank_eq_of_isCyclic": {
    "file": "TauCeti/FieldTheory/Galois/Cyclic.lean",
    "module": "TauCeti.FieldTheory.Galois.Cyclic",
@@ -2446,12 +2454,60 @@
    "start": 47,
    "kind": "theorem"
   },
+  "NumberField.InfiniteAdeleRing.coe_homeomorphMixedSpace": {
+   "file": "TauCeti/NumberTheory/NumberField/Global/Adeles/Basic.lean",
+   "module": "TauCeti.NumberTheory.NumberField.Global.Adeles.Basic",
+   "line": 153,
+   "end": 158,
+   "start": 152,
+   "kind": "theorem"
+  },
+  "NumberField.InfiniteAdeleRing.homeomorphMixedSpace": {
+   "file": "TauCeti/NumberTheory/NumberField/Global/Adeles/Basic.lean",
+   "module": "TauCeti.NumberTheory.NumberField.Global.Adeles.Basic",
+   "line": 81,
+   "end": 105,
+   "start": 77,
+   "kind": "def"
+  },
+  "NumberField.InfinitePlace.nrComplexPlaces_eq_one_of_discr_lt_zero": {
+   "file": "TauCeti/NumberTheory/NumberField/InfinitePlace/Basic.lean",
+   "module": "TauCeti.NumberTheory.NumberField.InfinitePlace.Basic",
+   "line": 265,
+   "end": 270,
+   "start": 263,
+   "kind": "theorem"
+  },
+  "NumberField.InfinitePlace.nrComplexPlaces_eq_zero_of_zero_lt_discr": {
+   "file": "TauCeti/NumberTheory/NumberField/InfinitePlace/Basic.lean",
+   "module": "TauCeti.NumberTheory.NumberField.InfinitePlace.Basic",
+   "line": 257,
+   "end": 261,
+   "start": 255,
+   "kind": "theorem"
+  },
   "NumberField.Units.exists_closure_sup_torsion_eq_top_of_rank_eq_one": {
    "file": "TauCeti/NumberTheory/NumberField/Units/Dirichlet.lean",
    "module": "TauCeti.NumberTheory.NumberField.Units.Dirichlet",
    "line": 252,
    "end": 259,
    "start": 251,
+   "kind": "theorem"
+  },
+  "NumberField.Units.rank_add_nrComplexPlaces_add_one": {
+   "file": "TauCeti/NumberTheory/NumberField/Units/Dirichlet.lean",
+   "module": "TauCeti.NumberTheory.NumberField.Units.Dirichlet",
+   "line": 155,
+   "end": 162,
+   "start": 149,
+   "kind": "theorem"
+  },
+  "NumberField.Units.rank_add_one_eq_nrRealPlaces_add_nrComplexPlaces": {
+   "file": "TauCeti/NumberTheory/NumberField/Units/Dirichlet.lean",
+   "module": "TauCeti.NumberTheory.NumberField.Units.Dirichlet",
+   "line": 144,
+   "end": 147,
+   "start": 142,
    "kind": "theorem"
   },
   "NumberField.Units.rank_eq_one_of_finrank_eq_two_of_isReal": {
@@ -2558,6 +2614,22 @@
    "start": 63,
    "kind": "theorem"
   },
+  "NumberField.norm_pos_of_isTotallyPositive": {
+   "file": "TauCeti/NumberTheory/NumberField/TotallyPositive.lean",
+   "module": "TauCeti.NumberTheory.NumberField.TotallyPositive",
+   "line": 376,
+   "end": 379,
+   "start": 372,
+   "kind": "theorem"
+  },
+  "NumberField.relIndex_fractionalIdeal_eq_absNorm_div_absNorm": {
+   "file": "TauCeti/NumberTheory/NumberField/FractionalIdeal.lean",
+   "module": "TauCeti.NumberTheory.NumberField.FractionalIdeal",
+   "line": 54,
+   "end": 71,
+   "start": 51,
+   "kind": "theorem"
+  },
   "Order.PFilter.isCentered": {
    "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
    "module": "TauCeti.SetTheory.Forcing.ChainCondition",
@@ -2620,6 +2692,14 @@
    "line": 71,
    "end": 92,
    "start": 69,
+   "kind": "theorem"
+  },
+  "QuadraticAlgebra.discr_eq_iff_isFundamentalDiscr": {
+   "file": "TauCeti/NumberTheory/QuadraticOrder/Field.lean",
+   "module": "TauCeti.NumberTheory.QuadraticOrder.Field",
+   "line": 67,
+   "end": 78,
+   "start": 65,
    "kind": "theorem"
   },
   "QuadraticForm.equivalent_iff_finrank_eq_and_sigPos_eq_and_sigNeg_eq": {
@@ -6750,12 +6830,28 @@
    "start": 38,
    "kind": "theorem"
   },
+  "TauCeti.Multiquadratic.isFundamentalDiscr_discr": {
+   "file": "TauCeti/NumberTheory/Multiquadratic/Quadratic/Discriminant.lean",
+   "module": "TauCeti.NumberTheory.Multiquadratic.Quadratic.Discriminant",
+   "line": 72,
+   "end": 76,
+   "start": 69,
+   "kind": "theorem"
+  },
   "TauCeti.Multiquadratic.legendreSym_oddPrimeDiscriminant_eq_legendreSym": {
    "file": "TauCeti/NumberTheory/Multiquadratic/Legendre/PrimeDiscriminant/Basic.lean",
    "module": "TauCeti.NumberTheory.Multiquadratic.Legendre.PrimeDiscriminant.Basic",
    "line": 68,
    "end": 81,
    "start": 65,
+   "kind": "theorem"
+  },
+  "TauCeti.Multiquadratic.nonempty_algEquiv_quadraticAlgebra_discr": {
+   "file": "TauCeti/NumberTheory/Multiquadratic/Quadratic/Discriminant.lean",
+   "module": "TauCeti.NumberTheory.Multiquadratic.Quadratic.Discriminant",
+   "line": 98,
+   "end": 102,
+   "start": 96,
    "kind": "theorem"
   },
   "TauCeti.NumberField.Cubic23.adjoin_eq_top": {
@@ -6796,6 +6892,22 @@
    "line": 99,
    "end": 102,
    "start": 98,
+   "kind": "theorem"
+  },
+  "TauCeti.NumberField.InfinitePlace.prod_embedding_of_isReal_eq_norm": {
+   "file": "TauCeti/NumberTheory/NumberField/InfinitePlace/Trace.lean",
+   "module": "TauCeti.NumberTheory.NumberField.InfinitePlace.Trace",
+   "line": 103,
+   "end": 119,
+   "start": 99,
+   "kind": "theorem"
+  },
+  "TauCeti.NumberField.InfinitePlace.sum_mult_mul_re_embedding_eq_trace": {
+   "file": "TauCeti/NumberTheory/NumberField/InfinitePlace/Trace.lean",
+   "module": "TauCeti.NumberTheory.NumberField.InfinitePlace.Trace",
+   "line": 77,
+   "end": 86,
+   "start": 75,
    "kind": "theorem"
   },
   "TauCeti.NumberField.IntegralPrimitiveElement.discr_minpoly_eq_index_sq_mul_discr": {
@@ -6886,6 +6998,22 @@
    "start": 172,
    "kind": "theorem"
   },
+  "TauCeti.NumberField.Units.generates_mod_torsion_iff_no_unit_between_real": {
+   "file": "TauCeti/NumberTheory/NumberField/Units/Normalization.lean",
+   "module": "TauCeti.NumberTheory.NumberField.Units.Normalization",
+   "line": 90,
+   "end": 129,
+   "start": 85,
+   "kind": "theorem"
+  },
+  "TauCeti.NumberField.Units.regulator_eq_mult_log_of_rank_eq_one": {
+   "file": "TauCeti/NumberTheory/NumberField/Units/Regulator/Basic.lean",
+   "module": "TauCeti.NumberTheory.NumberField.Units.Regulator.Basic",
+   "line": 242,
+   "end": 246,
+   "start": 240,
+   "kind": "theorem"
+  },
   "TauCeti.NumberField.Units.torsionOrder_eq_two_of_isReal": {
    "file": "TauCeti/NumberTheory/NumberField/Units/Basic.lean",
    "module": "TauCeti.NumberTheory.NumberField.Units.Basic",
@@ -6907,6 +7035,14 @@
    "module": "TauCeti.NumberTheory.NumberField.Quadratic.Units",
    "line": 133,
    "end": 136,
+   "start": 131,
+   "kind": "theorem"
+  },
+  "TauCeti.NumberField.classNumber_eq_one_of_mem_heegnerDiscriminants": {
+   "file": "TauCeti/NumberTheory/ClassNumberOne/HeegnerNumbers.lean",
+   "module": "TauCeti.NumberTheory.ClassNumberOne.HeegnerNumbers",
+   "line": 134,
+   "end": 138,
    "start": 131,
    "kind": "theorem"
   },
@@ -6980,6 +7116,22 @@
    "line": 63,
    "end": 69,
    "start": 61,
+   "kind": "theorem"
+  },
+  "TauCeti.NumberField.minkowskiDiscrBound": {
+   "file": "TauCeti/NumberTheory/NumberField/Discriminant/RootDiscr.lean",
+   "module": "TauCeti.NumberTheory.NumberField.Discriminant.RootDiscr",
+   "line": 60,
+   "end": 61,
+   "start": 57,
+   "kind": "def"
+  },
+  "TauCeti.NumberField.minkowskiDiscrBound_le_abs_discr": {
+   "file": "TauCeti/NumberTheory/NumberField/Discriminant/RootDiscr.lean",
+   "module": "TauCeti.NumberTheory.NumberField.Discriminant.RootDiscr",
+   "line": 96,
+   "end": 112,
+   "start": 94,
    "kind": "theorem"
   },
   "TauCeti.PDE.CaccioppoliAbove": {
@@ -8948,6 +9100,22 @@
    "line": 61,
    "end": 67,
    "start": 60,
+   "kind": "theorem"
+  },
+  "TauCeti.QuadraticOrder.basis": {
+   "file": "TauCeti/NumberTheory/QuadraticOrder/Basic.lean",
+   "module": "TauCeti.NumberTheory.QuadraticOrder.Basic",
+   "line": 183,
+   "end": 186,
+   "start": 182,
+   "kind": "def"
+  },
+  "TauCeti.QuadraticOrder.toSubalgebra_eq_integralClosure_iff": {
+   "file": "TauCeti/NumberTheory/QuadraticOrder/Basic.lean",
+   "module": "TauCeti.NumberTheory.QuadraticOrder.Basic",
+   "line": 277,
+   "end": 290,
+   "start": 273,
    "kind": "theorem"
   },
   "TauCeti.RelationalConfiguration": {
@@ -13269,6 +13437,14 @@
    "end": 253,
    "start": 245,
    "kind": "def"
+  },
+  "TauCeti.charpoly_lsmul_eq_minpoly_pow": {
+   "file": "TauCeti/LinearAlgebra/End/MulGenerator.lean",
+   "module": "TauCeti.LinearAlgebra.End.MulGenerator",
+   "line": 131,
+   "end": 147,
+   "start": 129,
+   "kind": "theorem"
   },
   "TauCeti.chartVolumeDensity": {
    "file": "TauCeti/Geometry/Manifold/Riemannian/VolumeDensity/Basic.lean",

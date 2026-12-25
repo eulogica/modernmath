@@ -587,6 +587,14 @@
    "start": 98,
    "kind": "theorem"
   },
+  "AddSubgroup.relIndex_eq_abs_det": {
+   "file": "Mathlib/LinearAlgebra/FreeModule/Finite/CardQuotient.lean",
+   "module": "Mathlib.LinearAlgebra.FreeModule.Finite.CardQuotient",
+   "line": 114,
+   "end": 123,
+   "start": 114,
+   "kind": "theorem"
+  },
   "AddSubgroup.tendsto_zmultiples_subtype_cofinite": {
    "file": "Mathlib/Topology/Instances/ZMultiples.lean",
    "module": "Mathlib.Topology.Instances.ZMultiples",
@@ -958,6 +966,22 @@
    "start": 61,
    "kind": "theorem"
   },
+  "Algebra.algebraMap_intNorm": {
+   "file": "Mathlib/RingTheory/IntegralClosure/IntegralRestrict.lean",
+   "module": "Mathlib.RingTheory.IntegralClosure.IntegralRestrict",
+   "line": 378,
+   "end": 387,
+   "start": 378,
+   "kind": "lemma"
+  },
+  "Algebra.coe_norm_int": {
+   "file": "Mathlib/NumberTheory/NumberField/Norm.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Norm",
+   "line": 42,
+   "end": 43,
+   "start": 42,
+   "kind": "theorem"
+  },
   "Algebra.discr": {
    "file": "Mathlib/RingTheory/Discriminant.lean",
    "module": "Mathlib.RingTheory.Discriminant",
@@ -1028,6 +1052,14 @@
    "line": 151,
    "end": 157,
    "start": 150,
+   "kind": "theorem"
+  },
+  "Algebra.discr_quadraticAlgebra": {
+   "file": "Mathlib/RingTheory/QuadraticAlgebra.lean",
+   "module": "Mathlib.RingTheory.QuadraticAlgebra",
+   "line": 73,
+   "end": 79,
+   "start": 71,
    "kind": "theorem"
   },
   "Algebra.discr_reindex": {
@@ -1180,12 +1212,28 @@
    "start": 92,
    "kind": "theorem"
   },
+  "Algebra.norm_ne_zero_iff": {
+   "file": "Mathlib/RingTheory/Norm/Basic.lean",
+   "module": "Mathlib.RingTheory.Norm.Basic",
+   "line": 110,
+   "end": 111,
+   "start": 110,
+   "kind": "theorem"
+  },
   "Algebra.norm_norm": {
    "file": "Mathlib/RingTheory/Norm/Transitivity.lean",
    "module": "Mathlib.RingTheory.Norm.Transitivity",
    "line": 197,
    "end": 200,
    "start": 195,
+   "kind": "theorem"
+  },
+  "Algebra.norm_quadraticAlgebra_apply": {
+   "file": "Mathlib/RingTheory/QuadraticAlgebra.lean",
+   "module": "Mathlib.RingTheory.QuadraticAlgebra",
+   "line": 67,
+   "end": 69,
+   "start": 65,
    "kind": "theorem"
   },
   "Algebra.trace": {
@@ -1218,6 +1266,14 @@
    "start": 336,
    "kind": "def"
   },
+  "Algebra.traceMatrix_of_basis": {
+   "file": "Mathlib/RingTheory/Trace/Basic.lean",
+   "module": "Mathlib.RingTheory.Trace.Basic",
+   "line": 377,
+   "end": 380,
+   "start": 377,
+   "kind": "theorem"
+  },
   "Algebra.trace_algebraMap": {
    "file": "Mathlib/RingTheory/Trace/Defs.lean",
    "module": "Mathlib.RingTheory.Trace.Defs",
@@ -1249,6 +1305,14 @@
    "end": 323,
    "start": 275,
    "kind": "lemma"
+  },
+  "Algebra.trace_quadraticAlgebra_apply": {
+   "file": "Mathlib/RingTheory/QuadraticAlgebra.lean",
+   "module": "Mathlib.RingTheory.QuadraticAlgebra",
+   "line": 59,
+   "end": 63,
+   "start": 57,
+   "kind": "theorem"
   },
   "Algebra.trace_surjective": {
    "file": "Mathlib/RingTheory/Trace/Basic.lean",
@@ -20407,6 +20471,14 @@
    "start": 542,
    "kind": "theorem"
   },
+  "FiniteDimensional.exists_is_basis_integral": {
+   "file": "Mathlib/RingTheory/DedekindDomain/IntegralClosure.lean",
+   "module": "Mathlib.RingTheory.DedekindDomain.IntegralClosure",
+   "line": 125,
+   "end": 145,
+   "start": 123,
+   "kind": "theorem"
+  },
   "FiniteDimensional.of_isCompact_closedBall₀": {
    "file": "Mathlib/Analysis/Normed/Module/FiniteDimension.lean",
    "module": "Mathlib.Analysis.Normed.Module.FiniteDimension",
@@ -31895,6 +31967,14 @@
    "line": 78,
    "end": 79,
    "start": 77,
+   "kind": "theorem"
+  },
+  "Ideal.map_algebraMap_eq_finsetProd_pow": {
+   "file": "Mathlib/RingTheory/DedekindDomain/Factorization.lean",
+   "module": "Mathlib.RingTheory.DedekindDomain.Factorization",
+   "line": 945,
+   "end": 960,
+   "start": 941,
    "kind": "theorem"
   },
   "Ideal.mem_iInf_smul_pow_eq_bot_iff": {
@@ -46709,6 +46789,14 @@
    "start": 196,
    "kind": "lemma"
   },
+  "Matrix.linearIndependent_cols_of_det_ne_zero": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+   "line": 520,
+   "end": 522,
+   "start": 520,
+   "kind": "theorem"
+  },
   "Matrix.linfty_opNorm_def": {
    "file": "Mathlib/Analysis/Matrix/Normed.lean",
    "module": "Mathlib.Analysis.Matrix.Normed",
@@ -52743,6 +52831,14 @@
    "start": 118,
    "kind": "theorem"
   },
+  "Module.Basis.extendOfIsFullLattice": {
+   "file": "Mathlib/Algebra/Module/Lattice/Full.lean",
+   "module": "Mathlib.Algebra.Module.Lattice.Full",
+   "line": 51,
+   "end": 56,
+   "start": 50,
+   "kind": "def"
+  },
   "Module.Basis.is_basis_iff_det": {
    "file": "Mathlib/LinearAlgebra/Determinant.lean",
    "module": "Mathlib.LinearAlgebra.Determinant",
@@ -56535,6 +56631,22 @@
    "line": 79,
    "end": 83,
    "start": 76,
+   "kind": "theorem"
+  },
+  "NumberField.InfiniteAdeleRing.denseRange_algebraMap": {
+   "file": "Mathlib/NumberTheory/NumberField/InfiniteAdeleRing.lean",
+   "module": "Mathlib.NumberTheory.NumberField.InfiniteAdeleRing",
+   "line": 113,
+   "end": 119,
+   "start": 108,
+   "kind": "theorem"
+  },
+  "NumberField.InfiniteAdeleRing.mixedEmbedding_eq_algebraMap_comp": {
+   "file": "Mathlib/NumberTheory/NumberField/InfiniteAdeleRing.lean",
+   "module": "Mathlib.NumberTheory.NumberField.InfiniteAdeleRing",
+   "line": 104,
+   "end": 106,
+   "start": 101,
    "kind": "theorem"
   },
   "NumberField.InfinitePlace": {
@@ -75556,6 +75668,22 @@
    "start": 55,
    "kind": "instance"
   },
+  "Submodule.IsFullLattice": {
+   "file": "Mathlib/Algebra/Module/Lattice/Full.lean",
+   "module": "Mathlib.Algebra.Module.Lattice.Full",
+   "line": 39,
+   "end": 41,
+   "start": 36,
+   "kind": "class"
+  },
+  "Submodule.IsFullLattice.span_range_basis": {
+   "file": "Mathlib/Algebra/Module/Lattice/Full.lean",
+   "module": "Mathlib.Algebra.Module.Lattice.Full",
+   "line": 91,
+   "end": 94,
+   "start": 90,
+   "kind": "instance"
+  },
   "Submodule.IsLasker.exists_isMinimalPrimaryDecomposition": {
    "file": "Mathlib/RingTheory/Lasker.lean",
    "module": "Mathlib.RingTheory.Lasker",
@@ -75733,6 +75861,14 @@
    "line": 237,
    "end": 241,
    "start": 232,
+   "kind": "theorem"
+  },
+  "Submodule.finiteQuotientOfFreeOfRankEq": {
+   "file": "Mathlib/LinearAlgebra/FreeModule/Finite/Quotient.lean",
+   "module": "Mathlib.LinearAlgebra.FreeModule.Finite.Quotient",
+   "line": 95,
+   "end": 102,
+   "start": 91,
    "kind": "theorem"
   },
   "Submodule.finiteQuotient_iff": {
