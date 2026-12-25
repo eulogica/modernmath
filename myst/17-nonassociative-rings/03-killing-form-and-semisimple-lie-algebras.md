@@ -355,23 +355,22 @@ similar. There the ring is called semisimple if it is a direct sum of simple mod
 
 % history
 
-Killing called a Lie algebra semisimple if its radical is zero, and proved that such complex Lie
-algebras are products of simple ones. He also introduced the characteristic polynomial of
-$\operatorname{ad}x$, and determined the simple complex Lie algebras. Cartan introduced the form
-that is now named after Killing in his thesis, and used it for the two criteria,
-{prf:ref}`thm-cartan-solvability` and {prf:ref}`thm-cartan-semisimplicity`. Killing's work
-appeared between 1888 and 1890, and the thesis of Cartan in 1894. All this is told in Bourbaki's
-historical note (Historical Note to Chapters I to III, part IV of {cite}`BourbakiLie1`). According
-to the same note, Jacobson showed in 1935 that most of these results hold over every field of
-characteristic zero.
+Killing called a Lie algebra semisimple if its radical is zero, proved that such complex Lie
+algebras are products of simple ones, and determined the simple complex Lie algebras by means of
+the characteristic polynomial of $\operatorname{ad}x$. The form that is now named after Killing
+was introduced by Cartan in a doctoral thesis, together with the two criteria,
+{prf:ref}`thm-cartan-solvability` and {prf:ref}`thm-cartan-semisimplicity`. This work belongs to
+the years from 1888 to 1894. In 1935 Jacobson showed that the great majority of these results hold
+over every field of characteristic zero. This is the account in Bourbaki's historical note
+(Historical Note to Chapters I to III, part IV of {cite}`BourbakiLie1`).
 
 Bourbaki and Serre define semisimple Lie algebras by the absence of abelian ideals, or by the
 radical, and obtain the decomposition into simple ideals from the Killing form (Chapter I, § 6 of
 {cite}`BourbakiLie1`; Chapter II of {cite}`Serre1987Lie`). Kaplansky describes the same path, and
 remarked in 1963 that no direct proof of the decomposition had been found (p. 123 of
-{cite}`Kaplansky1963Lie`). He also discusses the characteristic $p$: the Lie algebra of all
-$p\times p$ matrices modulo the scalar matrices has radical zero and is no direct sum of simple
-Lie algebras, and there are simple Lie algebras whose Killing form is zero (pp. 129–130 of
+{cite}`Kaplansky1963Lie`). The survey also discusses the characteristic $p$: the Lie algebra of
+all $p\times p$ matrices modulo the scalar matrices has radical zero and is no direct sum of
+simple Lie algebras, and there are simple Lie algebras whose Killing form is zero (pp. 129–130 of
 {cite}`Kaplansky1963Lie`).
 
 % formalisation-note

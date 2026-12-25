@@ -331,7 +331,7 @@ identity of $V$.
 
 The notion of a solvable Lie algebra is due to Lie, who proved the reduction of solvable Lie
 algebras of complex matrices to triangular form. Killing observed that a Lie algebra has a largest
-solvable ideal, whose quotient has radical zero. He also proved that $\operatorname{ad}x$ is
+solvable ideal, whose quotient has radical zero. Killing also proved that $\operatorname{ad}x$ is
 nilpotent for the elements $x$ of the derived ideal of a solvable Lie algebra, and Engel showed
 almost at once that Lie algebras with this property for all elements are solvable, which is in
 essence the theorem named after him. This is the account in Bourbaki's historical note (Historical
