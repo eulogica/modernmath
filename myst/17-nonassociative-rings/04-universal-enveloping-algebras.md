@@ -274,7 +274,7 @@ smallest number with $a\in U_n(L)$, and write $a=\sum_wa_w\iota(w)$ with ordered
 $\sigma(a)=\sum a_wt_w$, where the sum is over the words of length $n$ only, is homogeneous of degree $n$, and it is not $0$ by the
 choice of $n$ and {prf:ref}`thm-poincare-birkhoff-witt`. Let $b\neq0$ be another element, and let $m$ be the corresponding number. For
 ordered words $w$ and $w'$ of lengths $n$ and $m$ the element $\iota(w)\iota(w')$ is congruent modulo $U_{n+m-1}(L)$ to $\iota(w'')$, where
-$w''$ is the
+$U_{-1}(L)=0$ and $w''$ is the
 ordered word with the letters of $w$ and $w'$, and $t_{w''}=t_wt_{w'}$. Hence the coefficients of $ab$ at the ordered words of length $n+m$
 are those of the polynomial $\sigma(a)\sigma(b)\neq0$. So $ab\neq0$.
 :::
@@ -287,15 +287,19 @@ that certain symmetric functions of the elements of a basis of the Lie algebra f
 Birkhoff and Witt gave analogous proofs in 1937 (Historical Note to Chapters I to III, part IV of
 {cite}`BourbakiLie1`). Kaplansky quotes the theorem in the form that every Lie ring can be
 represented by commutators in an associative ring (p. 116 of {cite}`Kaplansky1963Lie`).
+{prf:ref}`cor-poincare-birkhoff-witt`(1) says this for the Lie rings whose additive group is a
+free abelian group, and not for all Lie rings.
 
 The definition by the tensor algebra and the results on enveloping algebras of quotients,
 products, and subalgebras are in Bourbaki (Chapter I, § 2 of {cite}`BourbakiLie1`). There the
 Poincaré–Birkhoff–Witt theorem says that the graded algebra associated with the submodules
-$U_n(L)$ is the symmetric algebra of $L$. Bourbaki also defines the Casimir element of an
-invariant bilinear form (Chapter I, § 3, no. 7 of {cite}`BourbakiLie1`). If $2$ is invertible in
-$R$, then the element $c$ of {prf:ref}`ex-enveloping-sl2` is $8$ times the element that the
-Killing form defines in this way. {prf:ref}`cor-irreducible-lie-modules` follows from the density
-theorem of [](#sec-density), whose history is told there.
+$U_n(L)$ is the symmetric algebra of $L$. Bourbaki attaches an element of the centre of $U(L)$ to
+every non-degenerate invariant bilinear form on a Lie algebra $L$ of finite dimension over a
+field, and calls it the Casimir element if the form is the trace form of a module (Chapter I, § 3,
+no. 7 of {cite}`BourbakiLie1`). If $2$ is invertible in $R$, then the element $c$ of
+{prf:ref}`ex-enveloping-sl2` is $8$ times the element that the same construction gives for the
+Killing form. {prf:ref}`cor-irreducible-lie-modules` follows from the density theorem of
+[](#sec-density), whose history is told there.
 
 % formalisation-note
 

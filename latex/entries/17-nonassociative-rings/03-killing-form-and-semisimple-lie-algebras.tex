@@ -8,8 +8,8 @@ $2n\operatorname{tr}(xy)$. It is non-degenerate, and $\mathfrak{sl}_n(\mathbb{C}
 
 This page contains the following statements.
 \begin{itemize}
-\item Definition~\ref{def:killing-form}, Proposition~\ref{prop:trace-form}, and Proposition~\ref{prop:killing-form-ideal}: trace forms and the
-Killing form.
+\item Definition~\ref{def:killing-form}, Proposition~\ref{prop:trace-form}, and Proposition~\ref{prop:killing-form-ideal}: invariant forms, trace
+forms, and the Killing form.
 \item Lemma~\ref{lem:cartan-trace} and Theorem~\ref{thm:cartan-solvability}: Cartan's criterion for solvability.
 \item Definition~\ref{def:semisimple-lie-algebra}, Proposition~\ref{prop:trivial-radical}, and Proposition~\ref{prop:semisimple-lie-ideals}: simple and
 semisimple Lie algebras, and Lie algebras with radical $0$.
@@ -19,18 +19,22 @@ invariant form.
 \item Theorem~\ref{thm:derivations-inner}: derivations are inner if the Killing form is non-degenerate.
 \item Proposition~\ref{prop:irreducible-lie-criterion}: Lie algebras with a faithful irreducible module.
 \item Example~\ref{ex:special-linear-lie-algebra}, Example~\ref{ex:lie-semisimple-characteristic-p}, and
-Remark~\ref{rem:lie-semisimple-terminology}: matrices of trace $0$, characteristic $p$, and terminology.
+Example~\ref{ex:lie-semisimple-characteristic-2}: matrices of trace $0$, and two examples in positive characteristic.
+\item Remark~\ref{rem:lie-semisimple-terminology}: the word semisimple.
 \end{itemize}
 
 \paragraph{Conventions.} As on Page~\ref{sec:lie-algebras}, $R$ is a commutative ring with $1$, and $K$ is a field. The hypotheses on the characteristic of $K$ are
 stated in each result. We write $\operatorname{tr}$ for the trace of an endomorphism of a free module of finite rank, which is the trace of its matrix in
-any basis. A symmetric bilinear form $B\colon L\times L\to R$ is \emph{invariant} if $B([x,y],z)=B(x,[y,z])$ for all $x,y,z\in L$. For a submodule $I$
-of $L$ let $I^\perp=\{x\in L:B(x,y)=0\text{ for all }y\in I\}$. The form is \emph{non-degenerate} if $L^\perp=0$.
+any basis.
 
-\begin{definition}[Trace forms and the Killing form]\label{def:killing-form}
+\begin{definition}[Invariant forms, trace forms, and the Killing form]\label{def:killing-form}
 \uses{def:lie-module, prop:lie-representation, prop:adjoint-representation}
-\source{\cite[Chapter~I, \S~3, no.~6, Definition~4]{BourbakiLie1}; \cite[Chapter~II, Section~2]{Serre1987Lie}; \cite[p.~123]{Kaplansky1963Lie}}
-Let $L$ be a Lie algebra over $R$, and let $M$ be an $L$-module that is free of finite rank over $R$, with representation $\rho\colon L\to\mathfrak{gl}(M)$. The
+\source{\cite[Chapter~I, \S~3, no.~6, formula~(13) and Definition~4]{BourbakiLie1}; \cite[Chapter~II, Section~2]{Serre1987Lie};
+\cite[p.~123]{Kaplansky1963Lie}}
+Let $L$ be a Lie algebra over $R$. A symmetric bilinear form $B\colon L\times L\to R$ is \emph{invariant} if $B([x,y],z)=B(x,[y,z])$ for all $x,y,z\in L$. For a
+submodule $I$ of $L$ let $I^\perp=\{x\in L:B(x,y)=0\text{ for all }y\in I\}$. The form $B$ is \emph{non-degenerate} if $L^\perp=0$.
+
+Let $M$ be an $L$-module that is free of finite rank over $R$, with representation $\rho\colon L\to\mathfrak{gl}(M)$. The
 \emph{trace form} of $M$ is the bilinear form
 \[
 B_M\colon L\times L\to R,\qquad B_M(x,y)=\operatorname{tr}(\rho(x)\rho(y)).
@@ -186,7 +190,8 @@ Proposition~\ref{prop:lie-solvable-permanence}(4) a non-zero solvable ideal cont
 
 \begin{proposition}[Ideals of a semisimple Lie algebra]\label{prop:semisimple-lie-ideals}
 \uses{def:semisimple-lie-algebra, def:lie-radical, def:lie-center}
-\source{\cite[Chapter~I, \S~6, no.~2, Corollary~1]{BourbakiLie1}; \cite[Chapter~II, Section~3, Theorem~4$'$ and Corollary]{Serre1987Lie}}
+\source{\cite[Chapter~I, \S~6, no.~1, Theorem~1, and no.~2, Lemma~1 and Corollary~1]{BourbakiLie1}; \cite[Chapter~II, Section~3, Theorem~3 and its
+Corollary, and Theorem~4$'$ and its Corollary]{Serre1987Lie}}
 Let $L=\bigoplus_{s\in S}I_s$ be a semisimple Lie algebra over $R$, where the ideals $I_s$ are simple Lie algebras.
 \begin{enumerate}
 \item Every ideal $J$ of $L$ is the direct sum of the ideals $I_s$ that are contained in $J$. So the ideals $I_s$ are the minimal non-zero ideals of $L$, and they are uniquely
@@ -207,7 +212,7 @@ contains none of the $I_s$, so it is $0$ by (1), and $\operatorname{rad}L=0$ by 
 \end{proof}
 
 \begin{theorem}[Decomposition by an invariant form]\label{thm:invariant-form-decomposition}
-\uses{def:semisimple-lie-algebra, prop:trace-form}
+\uses{def:semisimple-lie-algebra, def:killing-form, prop:trace-form}
 \source{\cite[Chapter~I, \S~3, no.~6, Proposition~7]{BourbakiLie1}; \cite[Chapter~II, Section~3, Theorem~3]{Serre1987Lie}; \cite[p.~123]{Kaplansky1963Lie}}
 Let $L$ be a Lie algebra of finite dimension over a field $K$ of any characteristic. Suppose that there is a non-degenerate invariant symmetric bilinear form $B$ on $L$,
 and that $0$ is the only ideal of $L$ that is abelian. Then $L=I\oplus I^\perp$ for every ideal $I$ of $L$, and $L$ is semisimple. Different minimal non-zero ideals of $L$ are
@@ -264,7 +269,7 @@ $N$ is solvable by Theorem~\ref{thm:cartan-solvability}(2), and $N\subseteq\oper
 
 \begin{corollary}[Radical, quotients, and extension of the field]\label{cor:semisimple-quotient}
 \uses{def:semisimple-lie-algebra, def:lie-radical}
-\source{\cite[Chapter~I, \S~5, no.~6]{BourbakiLie1}; \cite[Chapter~II, Section~1, Theorem~1(a)]{Serre1987Lie}}
+\source{\cite[Chapter~I, \S~5, no.~6, and \S~6, no.~10]{BourbakiLie1}; \cite[Chapter~II, Section~1, Theorem~1(a)]{Serre1987Lie}}
 Let $L$ be a Lie algebra of finite dimension over a field $K$ of characteristic $0$, and let $F$ be an extension field of $K$.
 \begin{enumerate}
 \item $L/\operatorname{rad}L$ is semisimple.
@@ -347,8 +352,8 @@ all $E_{kk}-E_{ll}=[E_{kl},E_{lk}]$, and $J=\mathfrak{sl}_n(K)$. This algebra is
 \end{enumerate}
 \end{example}
 
-\begin{example}[Two examples in characteristic $p$]\label{ex:lie-semisimple-characteristic-p}
-\uses{ex:special-linear-lie-algebra, prop:lie-quotient, prop:trivial-radical, prop:semisimple-lie-ideals, cor:killing-nondegenerate}
+\begin{example}[Matrices modulo scalar matrices in characteristic $p$]\label{ex:lie-semisimple-characteristic-p}
+\uses{ex:linear-lie-algebras, ex:special-linear-lie-algebra, prop:lie-quotient, prop:trivial-radical, prop:semisimple-lie-ideals, cor:killing-nondegenerate}
 \source{\cite[pp.~129--130]{Kaplansky1963Lie}; \cite[Chapter~I, \S~6, Exercise~24]{BourbakiLie1}}
 Let $K$ be a field of characteristic $p\geq3$. The scalar matrices $K1$ form an ideal of $\mathfrak{gl}_p(K)$, and they are contained in $\mathfrak{sl}_p(K)$, because $\operatorname{tr}(1)=p=0$. Let
 $G=\mathfrak{gl}_p(K)/K1$ and $S=\mathfrak{sl}_p(K)/K1$.
@@ -363,18 +368,48 @@ Corollary~\ref{cor:killing-nondegenerate} fails: a simple Lie algebra may have t
 \item $\operatorname{rad}G=0$ by Proposition~\ref{prop:trivial-radical}, because $S$ and $G$ are not abelian. But $G$ is not semisimple, because $[G,G]\subseteq S\neq G$, in contrast to
 Proposition~\ref{prop:semisimple-lie-ideals}(3).
 \end{enumerate}
+The case $p=2$ is different. Then $h=1$ in the basis $e,h,f$ of $\mathfrak{sl}_2(K)$ in Example~\ref{ex:linear-lie-algebras}(2), and $[h,e]=[h,f]=0$ and $[e,f]=1$. So
+$\mathfrak{sl}_2(K)/K1$ is abelian, and $\mathfrak{gl}_2(K)/K1$ is solvable.
+\end{example}
+
+\begin{example}[The vector product in characteristic $2$]\label{ex:lie-semisimple-characteristic-2}
+\uses{ex:cross-product, def:killing-form, def:semisimple-lie-algebra, prop:adjoint-representation, prop:lie-derivations, prop:trivial-radical, prop:semisimple-lie-ideals}
+\source{\cite[Chapter~I, \S~6, Exercise~23]{BourbakiLie1} (for (1) to (3))}
+Let $K$ be a field, let $S=K^3$ with the bracket $[x,y]=x\times y$ of Example~\ref{ex:cross-product}, and let $e_1,e_2,e_3$ be the standard basis of $K^3$. Then
+$e_1\times e_2=e_3$, $e_2\times e_3=e_1$, and $e_3\times e_1=e_2$.
+\begin{enumerate}
+\item $S$ is simple. It is not abelian. Let $J$ be an ideal of $S$, and let $x\neq0$ be an element of $J$. The formula $x\times(y\times z)=(x\cdot z)y-(x\cdot y)z$ of
+Example~\ref{ex:cross-product} gives
+\[
+e_1\times(e_2\times x)=x_1e_2,\qquad e_2\times(e_3\times x)=x_2e_3,\qquad e_3\times(e_1\times x)=x_3e_1.
+\]
+So $J$ contains one of the vectors $e_i$, and then also the other two, which are up to the sign its products with basis vectors. Hence $J=S$.
+\item The Killing form of $S$ is $\kappa(x,y)=-2(x\cdot y)$. For by the same formula $\operatorname{ad}x\operatorname{ad}y$ is the difference of the maps
+$z\mapsto(x\cdot z)y$ and $z\mapsto(x\cdot y)z$, which have the traces $x\cdot y$ and $3(x\cdot y)$. So if $K$ has characteristic $2$, then the Killing form of the simple Lie algebra
+$S$ is $0$.
+\item Let $K$ have characteristic $2$. The linear map $D$ with $De_1=0$, $De_2=e_2$, and $De_3=e_3$ is a derivation of $S$. For both sides of the equation
+$D[x,y]=[Dx,y]+[x,Dy]$ are bilinear, and they are $0$ if $x=y$. So it is sufficient to consider the pairs $(e_1,e_2)$, $(e_2,e_3)$, and $(e_3,e_1)$, for which the equation says that
+$e_3=e_3$, $0=2e_1$, and $e_2=e_2$. The derivation $D$ is not inner, because by Example~\ref{ex:cross-product} the matrix of $\operatorname{ad}x$ has zero diagonal for every
+$x\in S$.
+\item Let $K$ have characteristic $2$, and let $L=\operatorname{ad}S+KD$. Since $[D,\operatorname{ad}x]=\operatorname{ad}(Dx)$ by Proposition~\ref{prop:lie-derivations}(2),
+this is a subalgebra of $\operatorname{Der}(S)$, and $[L,L]\subseteq\operatorname{ad}S\neq L$. So $L$ is not semisimple, by Proposition~\ref{prop:semisimple-lie-ideals}(3). But
+$\operatorname{rad}L=0$. For let $A$ be an ideal of $L$ that is abelian. By (1) we have $Z(S)=0$, so $\operatorname{ad}S\cong S$ is simple, and its abelian ideal
+$A\cap\operatorname{ad}S$ is $0$. For $E\in A$ and $x\in S$ it follows that $\operatorname{ad}(Ex)=[E,\operatorname{ad}x]\in A\cap\operatorname{ad}S=0$, so $Ex\in Z(S)=0$. Hence $A=0$,
+and $\operatorname{rad}L=0$ by Proposition~\ref{prop:trivial-radical}.
+\end{enumerate}
 \end{example}
 
 \begin{remark}[The word semisimple]\label{rem:lie-semisimple-terminology}
-\uses{def:semisimple-lie-algebra, thm:cartan-semisimplicity, ex:lie-semisimple-characteristic-p, ex:special-linear-lie-algebra, rem:semisimple-terminology}
+\uses{def:semisimple-lie-algebra, thm:cartan-semisimplicity, ex:lie-semisimple-characteristic-p, ex:lie-semisimple-characteristic-2, ex:special-linear-lie-algebra, rem:semisimple-terminology}
 \source{\cite[Chapter~I, \S~6, no.~1, Definition~1]{BourbakiLie1}; \cite[Chapter~II, Section~1, Definition~1]{Serre1987Lie}; \cite[pp.~123 and~129]{Kaplansky1963Lie}}
 A semisimple Lie algebra is often defined as a Lie algebra $L$ of finite dimension over a field with $\operatorname{rad}L=0$. In characteristic $0$ this is the same as in
 Definition~\ref{def:semisimple-lie-algebra}, by Theorem~\ref{thm:cartan-semisimplicity}. In general, for a Lie algebra $L$ of finite dimension over a field, we have the implications
 \[
 \kappa_L\text{ is non-degenerate}\quad\Longrightarrow\quad L\text{ is semisimple}\quad\Longrightarrow\quad\operatorname{rad}L=0,
 \]
-and by Example~\ref{ex:lie-semisimple-characteristic-p} none of them can be reversed in characteristic $p\geq3$. Over a ring that is not a field the notions differ in characteristic $0$ as well. The Killing form of $L=\mathfrak{sl}_2(\mathbb{Z})$
-has the determinant $-128$, so $L^\perp=0$. Since $L$ is contained in the simple Lie algebra $\mathfrak{sl}_2(\mathbb{Q})$, and an abelian ideal of $L$ spans an abelian ideal there,
+and neither of them can be reversed in characteristic $p>0$. This is shown by Example~\ref{ex:lie-semisimple-characteristic-p} for $p\geq3$ and by
+Example~\ref{ex:lie-semisimple-characteristic-2} for $p=2$. Over a ring that is not a field the notions may differ also in characteristic $0$. For example, the Killing form of
+$L=\mathfrak{sl}_2(\mathbb{Z})$ has the determinant $-128$, so $L^\perp=0$. Since $L$ is contained in the simple Lie algebra $\mathfrak{sl}_2(\mathbb{Q})$, and an abelian ideal of $L$ spans an abelian ideal there,
 $\operatorname{rad}L=0$. But $L$ is not semisimple, because it has no minimal non-zero ideals: every non-zero ideal $I$ contains the smaller ideal $2I\neq0$. The situation for rings is
 similar. There the ring is called semisimple if it is a direct sum of simple modules, and J-semisimple if its radical is zero (Remark~\ref{rem:semisimple-terminology}).
 \end{remark}
@@ -388,9 +423,15 @@ the years from 1888 to 1894. In 1935 Jacobson showed that the great majority of 
 Chapters~I to~III, part~IV]{BourbakiLie1}.
 
 Bourbaki and Serre define semisimple Lie algebras by the absence of abelian ideals, or by the radical, and obtain the decomposition into simple ideals from the Killing form
-\cite[Chapter~I, \S~6]{BourbakiLie1}, \cite[Chapter~II]{Serre1987Lie}. Kaplansky describes the same path, and remarked in 1963 that no direct proof of the decomposition had been found
-\cite[p.~123]{Kaplansky1963Lie}. The survey also discusses the characteristic $p$: the Lie algebra of all $p\times p$ matrices modulo the scalar matrices has radical zero and is no direct
-sum of simple Lie algebras, and there are simple Lie algebras whose Killing form is zero \cite[pp.~129--130]{Kaplansky1963Lie}.
+\cite[Chapter~I, \S~6]{BourbakiLie1}, \cite[Chapter~II]{Serre1987Lie}. Both state this decomposition and the theorem on derivations for Lie algebras of
+finite dimension in characteristic $0$. The proofs of Theorem~\ref{thm:invariant-form-decomposition}, Corollary~\ref{cor:killing-nondegenerate}, and
+Theorem~\ref{thm:derivations-inner} on this page do not use this hypothesis. Kaplansky describes the same path for Lie algebras of characteristic $0$, and remarked in 1963 that for
+those with radical zero no direct proof of the decomposition had been found \cite[p.~123]{Kaplansky1963Lie}.
+
+Kaplansky's survey also discusses the characteristic $p$: the Lie algebra of all $p\times p$ matrices modulo the scalar matrices has radical zero and is no direct
+sum of simple Lie algebras, and there are simple Lie algebras whose Killing form is zero \cite[pp.~129--130]{Kaplansky1963Lie}. The survey does not exclude $p=2$, where the first
+of these Lie algebras is solvable. Bourbaki treats the ideals of $\mathfrak{gl}_n(K)$ in every characteristic $p$, without the case $n=p=2$, and the simple Lie algebras of
+dimension $3$, which have derivations that are not inner if $p=2$, in two exercises \cite[Chapter~I, \S~6, Exercises~23 and~24]{BourbakiLie1}.
 
 % formalisation-note
 
@@ -399,6 +440,7 @@ over commutative rings. A non-degenerate Killing form is called
 \nolinkurl{LieAlgebra.IsKilling}, a direct sum of simple ideals \nolinkurl{LieAlgebra.IsSemisimple}, and radical zero
 \nolinkurl{LieAlgebra.HasTrivialRadical}. They are treated in the folder \nolinkurl{Mathlib/Algebra/Lie/Semisimple} by Oliver Nash and Johan
 Commelin, and in the file \nolinkurl{Killing.lean} of \nolinkurl{Mathlib/Algebra/Lie} by Oliver Nash. In the same folder the decomposition by an
-invariant form is by Johan Commelin, Cartan's criteria are by Janos Wolosz, and the theorem on derivations is by Frédéric Marbach. Of
+invariant form, in \nolinkurl{InvariantForm.lean}, is by Johan Commelin. The documentation of this file says that it follows a paper of Dieudonné of 1953,
+\emph{On semi-simple Lie algebras}. Cartan's criteria are by Janos Wolosz, and the theorem on derivations is by Frédéric Marbach. Of
 Theorem~\ref{thm:cartan-solvability} only the direction from the Killing form to solvability is stated there. The simplicity of
 $\mathfrak{sl}_n(K)$ and the examples in characteristic $p$ are not stated.

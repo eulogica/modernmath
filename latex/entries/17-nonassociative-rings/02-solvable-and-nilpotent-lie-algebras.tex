@@ -38,21 +38,23 @@ is solvable.
 
 \begin{proposition}[Permanence of solvability]\label{prop:lie-solvable-permanence}
 \uses{def:lie-derived-series, prop:lie-base-change}
-\source{\cite[Chapter~I, \S~5, no.~1, Proposition~1]{BourbakiLie1}; \cite[Chapter~I, \S~1, no.~9]{BourbakiLie1}}
+\source{\cite[Chapter~I, \S~5, no.~1, Proposition~1]{BourbakiLie1}; \cite[Chapter~I, \S~5, no.~2 and no.~6]{BourbakiLie1};
+\cite[Chapter~I, \S~1, no.~9]{BourbakiLie1}}
 Let $L$ be a Lie algebra over $R$.
 \begin{enumerate}
 \item If $L$ is solvable, then every subalgebra of $L$ and every homomorphic image of $L$ is solvable.
 \item If $I$ is an ideal of $L$ such that $I$ and $L/I$ are solvable, then $L$ is solvable.
 \item If $I$ and $J$ are solvable ideals of $L$, then the ideal $I+J$ is solvable.
 \item Every non-zero solvable ideal $I$ of $L$ satisfies $[I,I]\neq I$, and it contains a non-zero ideal of $L$ that is abelian.
-\item Let $S$ be a commutative $R$-algebra. If $L$ is solvable, then $L_S=S\otimes_RL$ is solvable. The converse holds if $S$ is faithfully flat over $R$,
-for example if $R$ is a field and $S\neq0$.
+\item Let $S$ be a commutative $R$-algebra. If $L$ is solvable, then $L_S=S\otimes_RL$ is solvable. The converse holds if $S$ is
+\emph{faithfully flat} over $R$, that is, if $S\otimes_R-$ takes injective maps of $R$-modules to injective maps, and $S\otimes_RM=0$ only if $M=0$. For
+example, this is the case if $R$ is a field and $S\neq0$.
 \end{enumerate}
 \end{proposition}
 
 \begin{proof}
 \uses{prop:lie-ideal-bracket, prop:lie-quotient}
-For a subalgebra $S$ of $L$ we have $S^{(k)}\subseteq L^{(k)}$, and for a surjective homomorphism $f\colon L\to L'$ we have
+For a subalgebra $H$ of $L$ we have $H^{(k)}\subseteq L^{(k)}$, and for a surjective homomorphism $f\colon L\to L'$ we have
 $f(L^{(k)})=L'^{(k)}$ by Proposition~\ref{prop:lie-ideal-bracket}(4). This gives (1). In (2), if $(L/I)^{(k)}=0$, then $L^{(k)}\subseteq I$, and if
 moreover $I^{(l)}=0$, then $L^{(k+l)}\subseteq I^{(l)}=0$. In (3) the composite $J\to I+J\to(I+J)/I$ is a surjective homomorphism, so $(I+J)/I$ is solvable by (1).
 Then $I+J$ is solvable by (2). In (4), if $[I,I]=I$, then $I^{(k)}=I\neq0$ for all $k$. Let $k$ be the largest number with
@@ -100,7 +102,7 @@ $C^{k+1}(L)=[L,C^k(L)]$. The Lie algebra $L$ is \emph{nilpotent} if $C^k(L)=0$ f
 
 \begin{proposition}[Properties of nilpotent modules and Lie algebras]\label{prop:lie-nilpotent}
 \uses{def:lie-lower-central-series, def:lie-derived-series, def:lie-center}
-\source{\cite[Chapter~I, \S~4, no.~1, Propositions~1 to~3]{BourbakiLie1}}
+\source{\cite[Chapter~I, \S~4, no.~1, Propositions~1 and~2 and Corollary~1]{BourbakiLie1}; \cite[Chapter~I, \S~1, no.~5]{BourbakiLie1}}
 Let $L$ be a Lie algebra over $R$, and let $M$ be an $L$-module.
 \begin{enumerate}
 \item $L^kM$ is spanned by the elements $x_1x_2\cdots x_km$ with $x_1,\dots,x_k\in L$ and $m\in M$. So $M$ is nilpotent if and only if there is
@@ -126,7 +128,8 @@ $f(C^k(L))=C^k(f(L))$. This is (5). Finally $L^{(k)}\subseteq C^k(L)$ implies th
 
 \begin{example}[Triangular matrices]\label{ex:triangular-lie-algebras}
 \uses{ex:linear-lie-algebras, prop:lie-nilpotent, prop:lie-solvable-permanence}
-\source{\cite[Chapter~I, \S~4, no.~1]{BourbakiLie1}; \cite[Chapter~I, \S~5, no.~1]{BourbakiLie1}; \cite[p.~123]{Kaplansky1963Lie}}
+\source{\cite[Chapter~I, \S~4, no.~2, Example]{BourbakiLie1}; \cite[Chapter~I, \S~5, no.~1, Examples~I and~II]{BourbakiLie1};
+\cite[p.~123]{Kaplansky1963Lie}}
 Let $R\neq0$ and $n\geq1$. For $r\geq0$ let $N_r$ be the module of all $n\times n$ matrices over $R$ whose entry in row $i$ and column $j$ is $0$ if $j-i<r$. It has the basis
 of all matrices $E_{ij}$ with $j-i\geq r$. Then $N_0=\mathfrak{t}_n(R)$, $N_1=\mathfrak{n}_n(R)$, $N_n=0$, and $N_rN_s\subseteq N_{r+s}$, because
 $E_{ij}E_{jl}=E_{il}$ and all other products of matrix units are $0$.
@@ -216,11 +219,12 @@ $\operatorname{ad}x$ is nilpotent for all $x\in L$.
 \end{proof}
 
 \begin{example}[A Lie algebra that is equal to its radical and is not solvable]\label{ex:lie-infinite-sum}
-\uses{ex:triangular-lie-algebras, prop:lie-direct-sum, prop:lie-radical, thm:engel, cor:engel-ad}
+\uses{ex:triangular-lie-algebras, prop:lie-direct-sum, prop:lie-nilpotent, prop:lie-radical, thm:engel, cor:engel-ad}
 Let $L=\bigoplus_{n\geq1}\mathfrak{n}_n(K)$, a direct sum of nilpotent Lie algebras (Proposition~\ref{prop:lie-direct-sum}). An element $x$ of $L$ has
 only finitely many non-zero components, so $\operatorname{ad}x$ is nilpotent. Every summand $\mathfrak{n}_n(K)$ is a solvable ideal of $L$, so $\operatorname{rad}L=L$. But $L$
 is not solvable. For we have $E_{ij}\in\mathfrak{n}_n(K)^{(k)}$ if $j-i=2^k$. This holds for $k=0$, and if $j-i=2^{k+1}$, then
-$E_{ij}=[E_{il},E_{lj}]$ with $l=i+2^k$. So $\mathfrak{n}_n(K)^{(k)}\neq0$ for $n>2^k$, and $L^{(k)}\neq0$ for all $k$. Hence the hypothesis that $L$ is
+$E_{ij}=[E_{il},E_{lj}]$ with $l=i+2^k$. So $\mathfrak{n}_n(K)^{(k)}\neq0$ for $n>2^k$, and $L^{(k)}\neq0$ for all $k$. By
+Proposition~\ref{prop:lie-nilpotent}(6) the Lie algebra $L$ is not nilpotent either. Hence the hypothesis that $L$ is
 noetherian cannot be omitted in Proposition~\ref{prop:lie-radical}(1) and in Corollary~\ref{cor:engel-ad}(1), nor can the hypothesis of
 Theorem~\ref{thm:engel} that $L$ or $M$ is noetherian.
 \end{example}
@@ -274,7 +278,7 @@ that is, $xw\in W$.
 
 \begin{theorem}[Lie's theorem]\label{thm:lie}
 \uses{def:lie-derived-series, def:lie-module}
-\source{\cite[Chapter~I, Section~7, Theorem~3]{Serre1987Lie}; \cite[Chapter~I, \S~5, no.~3, Corollary~2]{BourbakiLie1}}
+\source{\cite[Chapter~I, Section~7, Theorem~3$''$]{Serre1987Lie}; \cite[Chapter~I, \S~5, no.~3, Corollary~2]{BourbakiLie1}}
 Let $K$ be a field of characteristic $0$, let $L$ be a solvable Lie algebra over $K$, and let $V\neq0$ be an $L$-module of finite dimension over $K$. Suppose that for
 every $x\in L$ the characteristic polynomial of $x$ on $V$ is a product of linear factors over $K$. This holds if $K$ is algebraically closed. Then there are a vector
 $v\neq0$ in $V$ and a linear form $\lambda\colon L\to K$ with
@@ -295,7 +299,7 @@ Since $L=Kx+I$, the vector $v$ is an eigenvector of every element of $L$, and it
 
 \begin{corollary}[Triangular form of solvable Lie algebras]\label{cor:lie-flag}
 \uses{def:lie-derived-series, def:lie-module, def:lie-lower-central-series}
-\source{\cite[Chapter~I, Section~7, Theorems~3$'$ and~3$''$]{Serre1987Lie}; \cite[Chapter~I, \S~5, no.~3, Corollary~2]{BourbakiLie1}}
+\source{\cite[Chapter~I, Section~7, Theorems~3 and~3$'$]{Serre1987Lie}; \cite[Chapter~I, \S~5, no.~3, Corollary~2]{BourbakiLie1}}
 Let $K$ be an algebraically closed field of characteristic $0$, let $L$ be a solvable Lie algebra over $K$, and let $V$ be an $L$-module of finite dimension $n$ over $K$.
 \begin{enumerate}
 \item There are $L$-submodules $0=V_0\subset V_1\subset\dots\subset V_n=V$ with $\dim V_i=i$. So there is a basis of $V$ in which every element of $L$ acts by an upper
@@ -330,7 +334,7 @@ $\operatorname{ad}x$ is nilpotent on $L$, and also on its ideal $[L,L]$. By Coro
 
 \begin{example}[Lie's theorem in positive characteristic]\label{ex:lie-characteristic-p}
 \uses{lem:lie-weight-invariance, thm:lie, cor:lie-flag, cor:lie-derived-nilpotent, prop:lie-nilpotent, prop:lie-solvable-permanence}
-\source{\cite[Chapter~I, \S~4, Exercise~17]{BourbakiLie1}}
+\source{\cite[Chapter~I, \S~4, Exercise~17]{BourbakiLie1}; \cite[Chapter~I, \S~5, Exercise~15]{BourbakiLie1} (for $p=2$)}
 The proofs of Lemma~\ref{lem:lie-weight-invariance}, Theorem~\ref{thm:lie}, and Corollary~\ref{cor:lie-flag} also apply in characteristic $p>\dim V$. This bound cannot be
 improved. Let $K$ be a field of characteristic $p>0$, and let $V=K[t]/(t^p)$, a vector space of dimension $p$. The derivative of
 $t^pg$ is $t^pg'$, so $g\mapsto g'$ induces an endomorphism $d$ of $V$. Let $m$ be the multiplication by $t$ on $V$. The product rule says that $[d,m]=1$, where $1$ is the
@@ -339,7 +343,7 @@ identity of $V$.
 \item The subspace $L$ of $\mathfrak{gl}(V)$ spanned by $d$, $m$, and $1$ is a nilpotent Lie algebra, because $[L,L]=K1$ and $[L,K1]=0$.
 \item The $L$-module $V$ is irreducible. For let $U\neq0$ be a submodule, and let $u\in U$ be the class of a polynomial of degree $r<p$ with leading coefficient $a\neq0$. Then
 $d^ru=r!\,a$ is a non-zero constant, so $U$ contains $1$ and all $m^i1=t^i$. So $U=V$. Since $\dim V=p>1$, there is no common eigenvector for $L$, and
-Theorem~\ref{thm:lie} and Corollary~\ref{cor:lie-flag} fail for $L$ and $V$, also if $K$ is algebraically closed.
+Theorem~\ref{thm:lie} and Corollary~\ref{cor:lie-flag} fail for $L$ and $V$ if $K$ is algebraically closed.
 \item Let $G$ be the set of all endomorphisms of $V\oplus K$ of the form $(w,c)\mapsto(xw+cv,0)$ with $x\in L$ and $v\in V$. We denote this endomorphism by $(x,v)$. Then
 $[(x,v),(y,w)]=([x,y],xw-yv)$, so $G$ is a subalgebra of $\mathfrak{gl}(V\oplus K)$, and the elements $(0,v)$ form an abelian ideal, which we
 identify with $V$. The quotient $G/V$ is isomorphic to $L$, so $G$ is solvable. The ideal $[G,G]$ contains $(1,0)=[(d,0),(m,0)]$, and it contains
@@ -358,7 +362,9 @@ the account in Bourbaki's historical note \cite[Historical Note to Chapters~I to
 The theorems are stated for Lie algebras of finite dimension by Bourbaki \cite[Chapter~I, \S\S~4 and~5]{BourbakiLie1}, Kaplansky \cite[pp.~122--123]{Kaplansky1963Lie}, and Serre
 \cite[Chapter~I]{Serre1987Lie}. Engel's theorem has forms without a field. According to Amayo, Zorn proved that a Lie ring with the maximal condition for subrings is nilpotent if
 for every element $y$ there is a number $n$ with $(\operatorname{ad}y)^n=0$, and Amayo weakened these hypotheses \cite[p.~1]{Amayo1974}. The operators $t$ and
-$\frac{d}{dt}$ of Example~\ref{ex:lie-characteristic-p} are in an exercise of Bourbaki \cite[Chapter~I, \S~4, Exercise~17]{BourbakiLie1}.
+$\frac{d}{dt}$ of Example~\ref{ex:lie-characteristic-p} are in an exercise of Bourbaki \cite[Chapter~I, \S~4, Exercise~17]{BourbakiLie1}. The solvable Lie algebra
+in part~(3) of the example is in another exercise for $p=2$, where $L$ is the Lie algebra of all $2\times2$ matrices of trace $0$
+\cite[Chapter~I, \S~5, Exercise~15]{BourbakiLie1}.
 
 % formalisation-note
 

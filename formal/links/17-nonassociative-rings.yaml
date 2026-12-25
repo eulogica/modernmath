@@ -241,11 +241,13 @@ thm:lie:
     checked: 2026-12-25
 
 def:killing-form:
-  - decl: [LieModule.traceForm, killingForm]
+  - decl: [LinearMap.BilinForm.lieInvariant, LieAlgebra.InvariantForm.orthogonal, LieModule.traceForm, killingForm]
     match: definition
     note: >-
-      Both are defined for all modules. The trace is 0 by convention if the
-      module has no finite basis.
+      Invariance is defined for bilinear forms on a module, which need not be
+      symmetric. The orthogonal submodule is defined for submodules under L and an
+      invariant form. The trace form and the Killing form are defined for all
+      modules. The trace is 0 by convention if the module has no finite basis.
     checked: 2026-12-25
 
 prop:trace-form:

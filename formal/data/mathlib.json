@@ -33415,6 +33415,14 @@
    "start": 962,
    "kind": "theorem"
   },
+  "LinearMap.BilinForm.lieInvariant": {
+   "file": "Mathlib/Algebra/Lie/InvariantForm.lean",
+   "module": "Mathlib.Algebra.Lie.InvariantForm",
+   "line": 54,
+   "end": 55,
+   "start": 50,
+   "kind": "def"
+  },
   "LinearMap.IsPositive": {
    "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.Positive",

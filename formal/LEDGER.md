@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 9958 | 654 | 0 | 10612 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 9959 | 654 | 0 | 10613 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -4108,7 +4108,7 @@ group.
 | `LieAlgebra.ExtendScalars.instLieModule` | Mathlib | instance | `Mathlib/Algebra/Lie/BaseChange.lean`, line 117 | `prop:lie-base-change` | Mathlib |  |
 | `LieAlgebra.HasTrivialRadical.instIsKilling` | Mathlib | instance | `Mathlib/Algebra/Lie/CartanCriterion.lean`, line 257 | `thm:derivations-inner` | Mathlib |  |
 | `LieAlgebra.InvariantForm.isSemisimple_of_nondegenerate` | Mathlib | theorem | `Mathlib/Algebra/Lie/InvariantForm.lean`, line 194 | `thm:invariant-form-decomposition` | Mathlib |  |
-| `LieAlgebra.InvariantForm.orthogonal` | Mathlib | def | `Mathlib/Algebra/Lie/InvariantForm.lean`, line 73 | `prop:trace-form` | Mathlib |  |
+| `LieAlgebra.InvariantForm.orthogonal` | Mathlib | def | `Mathlib/Algebra/Lie/InvariantForm.lean`, line 73 | `def:killing-form`, `prop:trace-form` | Mathlib |  |
 | `LieAlgebra.InvariantForm.orthogonal_isCompl` | Mathlib | lemma | `Mathlib/Algebra/Lie/InvariantForm.lean`, line 138 | `thm:invariant-form-decomposition` | Mathlib |  |
 | `LieAlgebra.IsKilling` | Mathlib | class | `Mathlib/Algebra/Lie/Killing.lean`, line 49 | `cor:killing-nondegenerate` | Mathlib |  |
 | `LieAlgebra.IsKilling.ideal_eq_bot_of_isLieAbelian` | Mathlib | lemma | `Mathlib/Algebra/Lie/Killing.lean`, line 69 | `cor:killing-nondegenerate` | Mathlib |  |
@@ -4247,6 +4247,7 @@ group.
 | `LinearIsometryEquiv.inner_map_map` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/LinearMap.lean`, line 116 | `prop:orthogonal-decomposition`, `thm:orthonormal-basis-characterisation` | Mathlib |  |
 | `LinearIsometryEquiv.symm_conjStarAlgEquiv_apply_apply` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 912 | `prop:unitary-conjugation` | Mathlib |  |
 | `LinearIsometryEquiv.toMatrix_mem_unitaryGroup` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 962 | `prop:matrices-of-isometries` | Mathlib |  |
+| `LinearMap.BilinForm.lieInvariant` | Mathlib | def | `Mathlib/Algebra/Lie/InvariantForm.lean`, line 54 | `def:killing-form` | Mathlib |  |
 | `LinearMap.IsPositive` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/Positive.lean`, line 61 | `def:positive-operator` | Mathlib |  |
 | `LinearMap.IsPositive.add` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Positive.lean`, line 126 | `prop:hilbert-positive-operators` | Mathlib |  |
 | `LinearMap.IsPositive.isPositive_smul_iff` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Positive.lean`, line 150 | `prop:hilbert-positive-operators` | Mathlib |  |

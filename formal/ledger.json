@@ -53411,6 +53411,7 @@
   "kind": "def",
   "line": 73,
   "labels": [
+   "def:killing-form",
    "prop:trace-form"
   ],
   "sha256": null,
@@ -55215,6 +55216,19 @@
   "line": 962,
   "labels": [
    "prop:matrices-of-isometries"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.BilinForm.lieInvariant",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/InvariantForm.lean",
+  "kind": "def",
+  "line": 54,
+  "labels": [
+   "def:killing-form"
   ],
   "sha256": null,
   "group": 2,

@@ -45,12 +45,13 @@ Let $L$ be a Lie algebra over $R$.
 1. If $I$ is an ideal of $L$ such that $I$ and $L/I$ are solvable, then $L$ is solvable.
 1. If $I$ and $J$ are solvable ideals of $L$, then the ideal $I+J$ is solvable.
 1. Every non-zero solvable ideal $I$ of $L$ satisfies $[I,I]\neq I$, and it contains a non-zero ideal of $L$ that is abelian.
-1. Let $S$ be a commutative $R$-algebra. If $L$ is solvable, then $L_S=S\otimes_RL$ is solvable. The converse holds if $S$ is faithfully flat over $R$,
-   for example if $R$ is a field and $S\neq0$.
+1. Let $S$ be a commutative $R$-algebra. If $L$ is solvable, then $L_S=S\otimes_RL$ is solvable. The converse holds if $S$ is
+   *faithfully flat* over $R$, that is, if $S\otimes_R-$ takes injective maps of $R$-modules to injective maps, and $S\otimes_RM=0$ only if $M=0$. For
+   example, this is the case if $R$ is a field and $S\neq0$.
 :::
 
 :::{prf:proof}
-For a subalgebra $S$ of $L$ we have $S^{(k)}\subseteq L^{(k)}$, and for a surjective homomorphism $f\colon L\to L'$ we have
+For a subalgebra $H$ of $L$ we have $H^{(k)}\subseteq L^{(k)}$, and for a surjective homomorphism $f\colon L\to L'$ we have
 $f(L^{(k)})=L'^{(k)}$ by {prf:ref}`prop-lie-ideal-bracket`(4). This gives (1). In (2), if $(L/I)^{(k)}=0$, then $L^{(k)}\subseteq I$, and if
 moreover $I^{(l)}=0$, then $L^{(k+l)}\subseteq I^{(l)}=0$. In (3) the composite $J\to I+J\to(I+J)/I$ is a surjective homomorphism, so $(I+J)/I$ is solvable by (1).
 Then $I+J$ is solvable by (2). In (4), if $[I,I]=I$, then $I^{(k)}=I\neq0$ for all $k$. Let $k$ be the largest number with
@@ -207,7 +208,8 @@ $\operatorname{ad}x$ is nilpotent for all $x\in L$.
 Let $L=\bigoplus_{n\geq1}\mathfrak{n}_n(K)$, a direct sum of nilpotent Lie algebras ({prf:ref}`prop-lie-direct-sum`). An element $x$ of $L$ has
 only finitely many non-zero components, so $\operatorname{ad}x$ is nilpotent. Every summand $\mathfrak{n}_n(K)$ is a solvable ideal of $L$, so $\operatorname{rad}L=L$. But $L$
 is not solvable. For we have $E_{ij}\in\mathfrak{n}_n(K)^{(k)}$ if $j-i=2^k$. This holds for $k=0$, and if $j-i=2^{k+1}$, then
-$E_{ij}=[E_{il},E_{lj}]$ with $l=i+2^k$. So $\mathfrak{n}_n(K)^{(k)}\neq0$ for $n>2^k$, and $L^{(k)}\neq0$ for all $k$. Hence the hypothesis that $L$ is
+$E_{ij}=[E_{il},E_{lj}]$ with $l=i+2^k$. So $\mathfrak{n}_n(K)^{(k)}\neq0$ for $n>2^k$, and $L^{(k)}\neq0$ for all $k$. By
+{prf:ref}`prop-lie-nilpotent`(6) the Lie algebra $L$ is not nilpotent either. Hence the hypothesis that $L$ is
 noetherian cannot be omitted in {prf:ref}`prop-lie-radical`(1) and in {prf:ref}`cor-engel-ad`(1), nor can the hypothesis of
 {prf:ref}`thm-engel` that $L$ or $M$ is noetherian.
 :::
@@ -320,7 +322,7 @@ identity of $V$.
 1. The subspace $L$ of $\mathfrak{gl}(V)$ spanned by $d$, $m$, and $1$ is a nilpotent Lie algebra, because $[L,L]=K1$ and $[L,K1]=0$.
 1. The $L$-module $V$ is irreducible. For let $U\neq0$ be a submodule, and let $u\in U$ be the class of a polynomial of degree $r<p$ with leading coefficient $a\neq0$. Then
    $d^ru=r!\,a$ is a non-zero constant, so $U$ contains $1$ and all $m^i1=t^i$. So $U=V$. Since $\dim V=p>1$, there is no common eigenvector for $L$, and
-   {prf:ref}`thm-lie` and {prf:ref}`cor-lie-flag` fail for $L$ and $V$, also if $K$ is algebraically closed.
+   {prf:ref}`thm-lie` and {prf:ref}`cor-lie-flag` fail for $L$ and $V$ if $K$ is algebraically closed.
 1. Let $G$ be the set of all endomorphisms of $V\oplus K$ of the form $(w,c)\mapsto(xw+cv,0)$ with $x\in L$ and $v\in V$. We denote this endomorphism by $(x,v)$. Then
    $[(x,v),(y,w)]=([x,y],xw-yv)$, so $G$ is a subalgebra of $\mathfrak{gl}(V\oplus K)$, and the elements $(0,v)$ form an abelian ideal, which we
    identify with $V$. The quotient $G/V$ is isomorphic to $L$, so $G$ is solvable. The ideal $[G,G]$ contains $(1,0)=[(d,0),(m,0)]$, and it contains
@@ -345,7 +347,9 @@ proved that a Lie ring with the maximal condition for subrings is nilpotent if f
 $y$ there is a number $n$ with $(\operatorname{ad}y)^n=0$, and Amayo weakened these hypotheses (p.
 1 of {cite}`Amayo1974`). The operators $t$ and $\frac{d}{dt}$ of
 {prf:ref}`ex-lie-characteristic-p` are in an exercise of Bourbaki (Chapter I, § 4, Exercise 17 of
-{cite}`BourbakiLie1`).
+{cite}`BourbakiLie1`). The solvable Lie algebra in part (3) of the example is in another exercise
+for $p=2$, where $L$ is the Lie algebra of all $2\times2$ matrices of trace $0$ (Chapter I, § 5,
+Exercise 15 of {cite}`BourbakiLie1`).
 
 % formalisation-note
 

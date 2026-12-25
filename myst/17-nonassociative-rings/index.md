@@ -20,8 +20,9 @@ with the Poincaré–Birkhoff–Witt theorem](#sec-enveloping-algebras-lie).
 
 A module over a Lie algebra is a module over its universal enveloping algebra, which is an associative
 algebra. So the pages use the area [Associative rings and algebras](#sec-about-associative-rings), above all [simple modules](#sec-semisimple-modules)
-and [the density theorem](#sec-density). The radical of a Lie algebra is its largest solvable
-ideal, and it plays the part of [the Jacobson radical](#sec-jacobson-radical) of a ring.
+and [the density theorem](#sec-density). The radical of a Lie algebra is the sum of
+its solvable ideals. In finite dimension over a field it is the largest solvable ideal
+({prf:ref}`prop-lie-radical`). It plays the part of [the Jacobson radical](#sec-jacobson-radical) of a ring.
 
 **Conventions.** $R$ is a commutative ring with $1$, and $K$ is a field. Associative algebras have
 an identity element, and homomorphisms of associative algebras preserve it. Lie algebras are defined over $R$, and they may
