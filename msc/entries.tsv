@@ -153,6 +153,7 @@ stem	primary	secondary	note
 11-number-theory/15-quadratic-reciprocity	11A15	11A07	congruences modulo a prime number (11A07)
 11-number-theory/16-arithmetic-functions	11A25	11A41	Mersenne primes (11A41)
 11-number-theory/17-sums-of-squares	11E25	11A15 11P05	the quadratic character of -1 (11A15); every nonnegative integer is a sum of four squares (11P05)
+11-number-theory/18-bianchi-groups	11F06	20H05 22E40 30F40 57K32	groups of matrices over the integers of imaginary quadratic fields, as discrete groups (22E40, 30F40) with congruence subgroups (20H05) that define hyperbolic 3-manifolds (57K32)
 12-field-theory/01-real-closed-fields	12D15	12J15 03C10	Tarski–Seidenberg under quantifier elimination
 12-field-theory/02-ordered-fields	12J15	12D15	
 12-field-theory/03-topological-fields	12J10	12J05 12J20	
@@ -297,6 +298,8 @@ stem	primary	secondary	note
 30-complex-variable/09-phragmen-lindelof-principle	30C80	30D15	Phragmen-Lindelof principle for strips, sectors, and half-planes, three lines theorem
 30-complex-variable/10-liouville-theorem	30D20	30C10 12D05	Liouville's theorem, fundamental theorem of algebra, removable singularities, limits
 30-complex-variable/11-cauchy-integral-formula	30E20	30B10	Cauchy's integral theorem and formula, Taylor series, Morera's theorem
+30-complex-variable/12-kleinian-groups	30F40	20H10 22E40 51M10	discrete groups of isometries of hyperbolic three-space (22E40, 51M10) and their quotients
+30-complex-variable/13-covolume-kleinian-groups	30F40	22E40 51M10 51M25	fundamental domains and the volume of the quotient (51M25)
 31-potential-theory/01-harmonic-functions	31B05	35J05 35B65 31A05	the Laplace equation (35J05), with the regularity of its weak solutions (35B65); harmonic functions of two variables (31A05)
 31-potential-theory/02-poisson-integral	31B10	31B05 31A10 35J05	the Dirichlet problem for the Laplace equation (35J05) on balls and half-spaces; Harnack's inequality and removable singularities (31B05); the formula for a disc (31A10)
 31-potential-theory/03-newtonian-potentials	31B10	35A08 35J08 35J05 31B15	fundamental solutions (35A08); Green functions (35J08); Poisson's equation (35J05); potentials (31B15)
