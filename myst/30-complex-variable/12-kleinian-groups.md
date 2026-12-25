@@ -166,9 +166,9 @@ this case $\Gamma\backslash\mathbb{H}^3$ is homeomorphic to the product of the s
 
 % history
 
-Kleinian groups are named after Klein. Poincaré studied them in a note of 1881 {cite:p}`Poincare1881` and in a memoir of 1883 {cite:p}`Poincare1883a`. In the memoir he extends the linear fractional substitutions of the plane to the half-space above it. He calls a group of such substitutions discontinuous if it does not
+Kleinian groups are named after Klein. Poincaré proposed the name in a note of 1881, in which he also extends the linear fractional substitutions of the plane to the half-space above it (pp. 44–45 of {cite}`Poincare1881`). He studied the groups in a memoir of 1883 {cite:p}`Poincare1883a`. There he calls a group of such substitutions discontinuous if it does not
 contain substitutions that are arbitrarily close to the identity, and distinguishes the discontinuous groups from the properly discontinuous ones. He attributes a clear form of this distinction to Klein (p. 57 of {cite}`Poincare1883a`). He then shows that a discontinuous group is properly discontinuous at every point of the half-space
-(p. 62 of {cite}`Poincare1883a`). This is the implication of {prf:ref}`thm-kleinian-action` that is not obvious.
+(pp. 60–62 of {cite}`Poincare1883a`). This is the implication of {prf:ref}`thm-kleinian-action` that is not obvious.
 
 Poincaré called a group Kleinian only if it is also properly discontinuous at some points of the plane, since only these groups are of use in the theory of functions (pp. 62–63 of {cite}`Poincare1883a`). Now the term is used for all discrete groups, as in Voight's book (Definition 36.4.2 of {cite}`Voight2021`). Some authors
 exclude the groups that have an abelian subgroup of finite index. An example is Martin's survey (Section 6.4 of {cite}`Martin2013`).

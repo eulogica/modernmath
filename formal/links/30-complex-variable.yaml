@@ -475,8 +475,9 @@ thm:kleinian-action:
     match: same
     note: >-
       The first theorem is item (1) for every proper action of a topological group
-      on a locally compact space, and the second declaration is the case of PSL(2,
-      ℂ) and ℍ³. The third one says that Γ is countable. The finiteness in item (2)
+      on a locally compact space, and the second declaration is the implication
+      from discrete to properly discontinuous for PSL(2, ℂ) and ℍ³. The third one
+      says that Γ is countable. The finiteness in item (2)
       is the definition of ProperlyDiscontinuousSMul, applied to a point and a
       closed ball.
     checked: 2026-12-25
@@ -511,7 +512,8 @@ thm:kleinian-quotient:
       distances d(x, gy) is a pseudometric on the space of the orbits, and its
       topology is the quotient topology. By the last theorem the projection takes
       the balls of the space onto the balls of the quotient. That the infimum is a
-      minimum, and items (2) and (3), are not among these declarations.
+      minimum, that the pseudometric is a metric, and items (2) and (3), are not
+      among these declarations.
     checked: 2026-12-25
 
 def:kleinian-fundamental-domain:
@@ -610,7 +612,10 @@ thm:kleinian-dirichlet-domain:
       spaces in which the closed balls are compact. They are item (1) without the
       convexity, item (2), one inclusion for the interior in item (3), and item (4).
       The last one has the hypothesis that the set of the points that are at the
-      same distance from two distinct points of the orbit has measure zero.
+      same distance from two distinct points of the orbit has measure zero. The
+      convexity, the other inclusion for the interior, the null boundary and the
+      disjoint interiors in item (3), and the proof that this hypothesis holds in ℍ³,
+      are not among these declarations.
     checked: 2026-12-25
 
 thm:kleinian-cocompact:

@@ -69,8 +69,7 @@ Plünnecke bounded the sizes of sums of several copies of a set in 1970, and Ruz
 a short proof in 2012 (Remark 7.3.2 of {cite}`Zhao2023`). Tao carried many of these results over to groups that are not abelian and introduced approximate
 groups in 2008 {cite:p}`Tao2008`.
 
-Picard studied the group of the matrices of determinant one over the Gaussian integers in 1884 {cite:p}`Picard1884`, and Bianchi the corresponding groups for other imaginary
-quadratic fields in 1892 {cite:p}`Bianchi1892`.
+Picard studied the group of the matrices of determinant one over the Gaussian integers in 1884 {cite:p}`Picard1884`. Bianchi determined a fundamental domain of it in 1891 {cite:p}`Bianchi1891`, and treated all imaginary quadratic fields in 1892 {cite:p}`Bianchi1892`.
 
 % formalisation-note
 

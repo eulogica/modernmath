@@ -254,7 +254,7 @@ But all balls of the radius $\varepsilon/2$ have the same positive volume, since
 ({prf:ref}`cor-hyperbolic-space-topology`). The images of $D(p)$ under $\Gamma$ cover $\mathbb{H}^3$, and $Y$ is invariant under $\Gamma$. So $\pi(Y)=\pi(D(p)\cap Y)$ is compact.
 :::
 
-Let $\Gamma$ be torsion-free with finite covolume, and let $\Gamma\ne1$. Then the quotient $\Gamma\backslash\mathbb{H}^3$ is compact if and only if there is $\varepsilon>0$ such that every $g\ne1$ in $\Gamma$ moves every point by at least $\varepsilon$. If there is such an $\varepsilon$, the thick part is the whole space, and the
+Let $\Gamma$ be torsion-free with finite covolume. Then $\Gamma\ne1$, since the volume of $\mathbb{H}^3$ is infinite. The quotient $\Gamma\backslash\mathbb{H}^3$ is compact if and only if there is $\varepsilon>0$ such that every $g\ne1$ in $\Gamma$ moves every point by at least $\varepsilon$. If there is such an $\varepsilon$, the thick part is the whole space, and the
 quotient is compact by the theorem. Conversely, the number $m(q)=\min\{d(gq,q):g\in\Gamma,\ g\ne1\}$ is positive, since $\Gamma$ acts freely. The function $m$ is continuous, because $|d(gq,q)-d(gq',q')|\le2d(q,q')$, and it is constant on the orbits. So it has a positive minimum if the quotient is compact.
 
 ## Examples
@@ -287,13 +287,13 @@ finite.
 % history
 
 The page takes the Dirichlet domains and the theorem on generators from Voight's book. There they are treated for discrete groups of isometries of metric spaces in which the closed balls are compact and any two points are joined by a geodesic, and then for hyperbolic space of the dimensions two and three
-(Sections 37.4 and 37.5 of {cite}`Voight2021`). The theorem on generators is stated there for locally finite fundamental sets (Theorem 37.4.2 of {cite}`Voight2021`). Its proof here differs only in the wording. Poincaré described how the half-space is divided into regions that correspond to the elements of a properly discontinuous
+(Sections 37.4 and 37.5 of {cite}`Voight2021`). The theorem on generators is stated there for locally finite fundamental sets (Theorem 37.4.2 of {cite}`Voight2021`). The proof here uses the same argument. Poincaré described how the half-space is divided into regions that correspond to the elements of a properly discontinuous
 group in the memoir of 1883 (p. 62 of {cite}`Poincare1883a`).
 
 By a theorem of Jørgensen and Thurston, there are only finitely many groups of finite covolume with a given covolume, up to conjugation, and the set of all covolumes is well-ordered. Martin's survey states this theorem, and says that the least covolume was found in the work of Gehring, Marshall, and Martin
-(Section 2 of {cite}`Martin2013`).
+(Theorems 2.3 and 2.5 and Corollary 2.6 of {cite}`Martin2013`).
 
 % formalisation-note
 
 The covolume of Kleinian groups is formalised in Tau Ceti (the Tau Ceti contributors), in the file `Covolume.lean` of the folder `TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Kleinian`. The fundamental domains are those of Mathlib, which are defined for a countable group that acts on a space with a measure. The covolume of a group without a
-fundamental domain is $0$ by convention, and the file proves that every discrete group has one. The Dirichlet domains and the thick part are defined for every group of isometries of a metric space, in the folder `TauCeti/MeasureTheory/Group/DirichletDomain`.
+fundamental domain is $0$ by convention, and the file proves that every discrete group has one. The Dirichlet domains are defined for every action on a metric space, in the folder `TauCeti/MeasureTheory/Group/DirichletDomain`, and the thick part in the file `TauCeti/Topology/MetricSpace/ThickPart.lean`. {prf:ref}`lem-hyperbolic-three-space-bisector` and {prf:ref}`thm-kleinian-generators` are not among the declarations linked here.
