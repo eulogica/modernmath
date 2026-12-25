@@ -108,9 +108,11 @@ for all continuously differentiable maps $F\colon\mathbb{R}^n\to\mathbb{R}^n$ wi
 :::{prf:proof}
 *Local formula.* Let $T$, $\gamma$, $r$, and $h$ form a Lipschitz chart, let $N=T(Z)$ be its cylinder, and let $K$ be a Lipschitz constant of $\gamma$ with $Kr<h$. By {prf:ref}`thm-sobolev-lipschitz`(2) we may choose $\nabla\gamma$ as a Borel map with $|\nabla\gamma|\le K$. By {prf:ref}`prop-lipschitz-domain-properties`(1) the
 map $\tau$ is a homeomorphism of $\{|x'|<r\}$ onto $\partial\Omega\cap N$. So the formulas in (1) define a Borel measure $\sigma_N$ on $\partial\Omega\cap N$ and a Borel map $\nu_N\colon\partial\Omega\cap N\to\mathbb{R}^n$ with $|\nu_N|=1$. The measure $\sigma_N$ is finite. We claim that
+
 $$
-\int_\Omega\operatorname{div}F\,dx=\int_{\partial\Omega\cap N}F\cdot\nu_N\,d\sigma_N\tag{$*$}
-$$
+\int_\Omega\operatorname{div}F\,dx=\int_{\partial\Omega\cap N}F\cdot\nu_N\,d\sigma_N
+$$ (eq-divergence-formula-chart)
+
 if $F$ is continuously differentiable with compact support contained in $N$. Let $G=A^{\mathsf T}(F\circ T)$. This map has compact support contained in $Z$, and $\operatorname{div}G=(\operatorname{div}F)\circ T$. Let $\Phi(x)=(x',x_n+\gamma(x'))$ and $g_i=G_i\circ\Phi$. By {prf:ref}`lem-graph-flattening` the functions $g_i$ belong to $W^{1,1}(\mathbb{R}^n)$,
 the map $\Phi$ preserves Lebesgue measure and maps $H$ onto $\{x_n>\gamma(x')\}$, and
 $$
@@ -121,7 +123,7 @@ function $\eta$ on $\mathbb{R}$ with values in $[0,1]$ such that $\eta(t)=0$ for
 $$
 \int_\Omega\operatorname{div}F\,dx=\int_{\{|x'|<r\}}G(x',\gamma(x'))\cdot(\nabla\gamma(x'),-1)\,dx',
 $$
-and this is $(*)$, because $A$ is orthogonal.
+and this is {eq}`eq-divergence-formula-chart`, because $A$ is orthogonal.
 
 *Uniqueness.* Let $N$ be any open set, and let $(\sigma,\nu)$ and $(\sigma',\nu')$ be pairs of a Borel measure on $\partial\Omega\cap N$ that is finite on compact sets and a Borel map to the unit sphere such that the divergence formula holds for all $F$ with compact support contained in $N$. Then $\int F\cdot\nu\,d\sigma=\int F\cdot\nu'\,d\sigma'$ for these $F$. By
 approximation ({prf:ref}`lem-mollification`) this holds for all continuous $F$ with compact support contained in $N$. Let $\lambda=\sigma+\sigma'$, and let $\varrho$ and $\varrho'$ be the densities of $\sigma$ and $\sigma'$ with respect to $\lambda$, which exist by the Radon–Nikodým theorem. Then $\varrho\nu=\varrho'\nu'$ holds $\lambda$-almost everywhere. Taking norms we get $\varrho=\varrho'$ $\lambda$-almost
@@ -130,9 +132,9 @@ everywhere, so $\sigma=\sigma'$, and $\nu=\nu'$ $\sigma$-almost everywhere.
 *Existence.* There are countably many Lipschitz charts whose cylinders $N_1,N_2,\dots$ cover $\partial\Omega$ ({prf:ref}`thm-second-countable-lindelof`). By uniqueness the pairs $(\sigma_{N_j},\nu_{N_j})$ and $(\sigma_{N_k},\nu_{N_k})$ agree on $\partial\Omega\cap N_j\cap N_k$. So there is exactly one Borel measure $\sigma$ on $\partial\Omega$ whose restriction to every $\partial\Omega\cap N_j$ is $\sigma_{N_j}$, and there is a
 Borel map $\nu$ that is equal to $\nu_{N_j}$ $\sigma$-almost everywhere on $\partial\Omega\cap N_j$ for every $j$. A compact subset of $\partial\Omega$ is covered by finitely many of the sets $N_j$, so $\sigma$ is finite on it. Let $F$ be continuously differentiable with compact support $M$. The compact set $M\cap\overline\Omega$ is covered by $\Omega$ and
 finitely many of the sets $N_j$, say $N_1,\dots,N_m$. Let $\zeta_0,\dots,\zeta_m$ be test functions as in {prf:ref}`lem-smooth-partition-of-unity` for this compact set and the open sets $\Omega,N_1,\dots,N_m$. On $\overline\Omega$ we have $F=\sum_j\zeta_jF$, and $\zeta_0F$ has compact support contained in $\Omega$, so $\int_\Omega\operatorname{div}(\zeta_0F)\,dx=0$. For $j\ge1$
-we apply $(*)$ to $\zeta_jF$. The sum of these equations is the divergence formula.
+we apply {eq}`eq-divergence-formula-chart` to $\zeta_jF$. The sum of these equations is the divergence formula.
 
-Finally, (1) follows from $(*)$ and the uniqueness on the cylinder of the chart, and (2) follows from (1), because $\sqrt{1+|\nabla\gamma|^2}\ge1$ and because the cylinders of the charts at a point of $V\cap\partial\Omega$ can be taken in $V$.
+Finally, (1) follows from {eq}`eq-divergence-formula-chart` and the uniqueness on the cylinder of the chart, and (2) follows from (1), because $\sqrt{1+|\nabla\gamma|^2}\ge1$ and because the cylinders of the charts at a point of $V\cap\partial\Omega$ can be taken in $V$.
 :::
 
 :::{prf:definition} Surface measure, outward unit normal
