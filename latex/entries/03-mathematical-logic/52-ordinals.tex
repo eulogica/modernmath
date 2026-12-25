@@ -45,6 +45,8 @@ ordinal $0$ is neither a successor nor a limit; elsewhere it is sometimes counte
 limit ordinal. The natural number $n$ is identified with the ordinal
 $\{0,1,\dots,n-1\}$, and $\mathbb{N}$ with $\omega$.
 
+\subsection{Well-ordered sets}\label{sec:well-ordered-sets}
+
 \begin{definition}[Well-ordered set, initial segment]\label{def:well-order}
 \source{\cite[Definition~2.3]{Jech2003}}
 A \emph{linear order} on a set $W$ is a binary relation $<$ on $W$ such that $x<x$
@@ -154,6 +156,8 @@ $y$ with $V\cong W_{<y}$; every proper initial segment has this form by
 Proposition~\ref{prop:well-order-rigidity}(2). The last statement is the case of the
 inclusion map of a subset.
 \end{proof}
+
+\subsection{Order types and transfinite induction}\label{sec:order-types-transfinite-induction}
 
 \begin{definition}[Ordinal, order type, successor, limit]\label{def:ordinal}
 \uses{def:well-order}
@@ -505,6 +509,8 @@ $G(x)=\emptyset$. A class function $F$ on $\mathrm{Ord}$ satisfies the three con
 if and only if it satisfies $F(\alpha)=G(F|\alpha)$ for every $\alpha$, so the
 statement follows from (3).
 \end{proof}
+
+\subsection{Ordinal arithmetic}\label{sec:ordinal-arithmetic}
 
 \begin{definition}[Ordinal arithmetic]\label{def:ordinal-arithmetic}
 \uses{def:ordinal, def:supremum-ordinals, thm:transfinite-induction}
@@ -1075,6 +1081,8 @@ are smaller than $\beta$, and by the induction hypothesis $\alpha=\gamma m$ and
 $\delta=\gamma k$ for some $\gamma$, $m$, and $k$. Hence $\beta=\gamma(m+k)$.
 \end{proof}
 
+\subsection{Enumerating functions}\label{sec:enumerating-functions}
+
 \begin{definition}[Enumerating function]\label{def:enumerating-function}
 \uses{def:ordinal, def:supremum-ordinals, thm:transfinite-induction}
 Let $C$ be an unbounded class of ordinals. The \emph{enumerating function} of $C$ is the
@@ -1129,6 +1137,8 @@ $\sup X$ and so is a nonempty set. By Proposition~\ref{prop:normal-function-basi
 $\sup X=F_C(\sup Y)\in C$.
 \end{proof}
 
+
+\subsection{The well-ordering theorem and Zorn's lemma}\label{sec:well-ordering-zorn}
 
 \begin{theorem}[Well-ordering theorem]\label{thm:well-ordering}
 \uses{def:well-order, def:ordinal}

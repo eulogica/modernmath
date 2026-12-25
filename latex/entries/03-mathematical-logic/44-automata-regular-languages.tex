@@ -38,6 +38,8 @@ automaton has a set of states that may be infinite too; it is called finite when
 set of states is finite. Elsewhere alphabets are usually assumed to be
 finite, and nondeterministic automata start in a single state $q_0$.
 
+\subsection{Words and languages}\label{sec:words-languages}
+
 \begin{definition}[Formal language]\label{def:formal-language}
 \source{\cite[Definition~2.2.1]{Downey2024}}
 Let $A$ be a set. A \emph{word} over $A$ is a finite sequence $w=a_1a_2\cdots a_n$ of
@@ -127,6 +129,8 @@ $w=\varepsilon w\in K^*M$. Otherwise $w\in KL$, so $w=uv$ with $u\in K$ and $v\i
 Since $\varepsilon\notin K$, $u\neq\varepsilon$ and $|v|<|w|$, so $v\in K^*M$ by the
 induction hypothesis, and $w\in KK^*M\subseteq K^*M$.
 \end{proof}
+
+\subsection{Deterministic automata}\label{sec:deterministic-automata}
 
 \begin{definition}[Deterministic automaton]\label{def:finite-automaton}
 \uses{def:formal-language}
@@ -226,6 +230,8 @@ $\delta'(q,b)=\delta(q,f(b))$ for $q\in Q$ and $b\in B$. By induction on $|w|$,
 $\delta'(q,w)=\delta(q,f(w))$ for $w\in B^*$, so the automaton $(Q,\delta',q_0,F)$ over
 $B$ accepts $\{w\in B^*:f(w)\in L\}$.
 \end{proof}
+
+\subsection{Nondeterministic automata}\label{sec:nondeterministic-automata}
 
 \begin{definition}[Nondeterministic automaton]\label{def:nondeterministic-automaton}
 \uses{def:formal-language}
@@ -455,6 +461,8 @@ letters $a_i$ with $f(a_i)=b_i$ and $(q_{i-1},a_i,q_i)\in\Delta$, so it is a run
 on a word $w$ with $f(w)=b_1\cdots b_n$. Hence $L(N_f)=f[L]$.
 \end{proof}
 
+\subsection{Regular expressions}\label{sec:regular-expressions}
+
 \begin{definition}[Regular expression]\label{def:regular-expression}
 \uses{def:formal-language}
 \source{see also \cite[Definitions~2.2.3 and~2.2.4]{Downey2024}}
@@ -593,6 +601,8 @@ If $A$ is infinite, (2) fails:
 the language $A^*$ is accepted by an automaton with one state, but the words that match
 a regular expression contain only letters that occur in it.
 
+\subsection{Left quotients and minimal automata}\label{sec:minimal-automata}
+
 \begin{definition}[Left quotient]\label{def:left-quotient}
 \uses{def:formal-language}
 \source{\cite[Definition~2.7.2]{Downey2024}}
@@ -653,6 +663,8 @@ deterministic automaton that accepts $L$, then by Theorem~\ref{thm:myhill-nerode
 left quotient $u^{-1}L$ depends only on the state $\delta(q_0,u)$, so there are at most
 $|Q|$ left quotients.
 \end{proof}
+
+\subsection{Context-free grammars}\label{sec:context-free-grammars}
 
 \begin{definition}[Context-free grammar]\label{def:context-free-grammar}
 \uses{def:formal-language}

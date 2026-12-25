@@ -40,6 +40,8 @@ increasing} if $x<y$ implies $f(x)<f(y)$; such a map is injective, and $f(x)<f(y
 implies $x<y$, since $y\le x$ would give $f(y)\le f(x)$. An \emph{isomorphism} of
 linearly ordered sets is a strictly increasing bijection.
 
+\subsection{Categorical theories and the Łoś--Vaught test}\label{sec:los-vaught-test}
+
 \begin{definition}[Categorical theory]\label{def:categorical-theory}
 \uses{def:first-order-theory, def:structure-homomorphism, def:cardinality}
 \source{\cite[Definition~2.2.3]{Marker2002}}
@@ -120,6 +122,8 @@ two elements. A second example is the theory of the Abelian groups in which $x+x
 for every element $x$: it is categorical in every infinite cardinal and not complete.
 \end{example}
 
+\subsection{Axioms for orders}\label{sec:order-axioms}
+
 \begin{definition}[Theories of orders]\label{def:order-language}
 \uses{def:first-order-language, def:first-order-structure,
 def:structure-homomorphism, def:first-order-theory}
@@ -178,6 +182,8 @@ $M\models\theta[f(\bar a)]$, and embeddings reflect quantifier-free formulas
 $\forall\bar x\,\theta(\bar x)$ holds in $N$. The inclusion of a substructure is an
 embedding.
 \end{proof}
+
+\subsection{Dense linear orders without endpoints}\label{sec:dense-linear-orders}
 
 \begin{definition}[Dense linear orders without endpoints]\label{def:dense-linear-order-theory}
 \uses{def:order-language}
@@ -307,6 +313,8 @@ $f\colon P\to I\subseteq Q$. Any two elements of $P$ lie in the domain of some $
 so $f$ is strictly increasing. It is an isomorphism from $P$ to its image.
 \end{proof}
 
+\subsection{Completeness and uncountable models}\label{sec:dense-linear-orders-completeness}
+
 \begin{theorem}[Completeness of $\mathrm{DLO}$]\label{thm:dlo-complete}
 \uses{def:dense-linear-order-theory, def:categorical-theory, def:complete-theory,
 def:elementary-equivalence}
@@ -381,8 +389,8 @@ Hodges attributes the back-and-forth argument to Huntington and Hausdorff
 Cantor, he alternated between the two enumerations, skipping points already
 paired \cite[\S45, p.~178]{Huntington1905}. His rule for finding the
 next partner assumes that the first $n$ points of one enumeration are paired
-with the first $n$ of the other. The earlier choices need not have this property, as
-Plotkin showed by an example in 1993 \cite[\S3]{Plotkin1993}.
+with the first $n$ of the other. The earlier choices need not have this property. For the
+history of the argument Hodges refers to Plotkin \cite[p.~128]{Hodges1993}.
 The proof of Theorem~\ref{thm:cantor-dense-orders} uses all the pairs already chosen
 to determine the interval in which the next partner must lie. Hausdorff also
 used the method in his treatise of 1914 \cite{Hausdorff1914}.
@@ -397,7 +405,7 @@ countable models.
 
 Categoricity in a cardinal was introduced in 1954 by Łoś \cite{Los1954Categoricity} and by Vaught
 \cite{Vaught1954}, \cite[p.~650]{Hodges1993}. Both pointed out Theorem~\ref{thm:vaught-test}
-\cite[p.~315, footnote~17]{Vaught1961}, \cite[p.~318]{Hodges1993}. Łoś also asked whether a theory in
+\cite[p.~315, footnote~17]{Vaught1961}, \cite[p.~319]{Hodges1993}. Łoś also asked whether a theory in
 a countable language that is categorical in one uncountable cardinal is categorical in all of them.
 Morley proved this in 1965 \cite{Morley1965}, \cite[p.~650]{Hodges1993}.
 

@@ -134,11 +134,25 @@ def read():
     return classes
 
 
+MATHS = re.compile(r"(\\\(.*?\\\))")
+QUOTED = re.compile(r"``(.*?)''")
+
+
+def typographic(text):
+    """The text with TeX's quotation marks and en dashes as typographic ones, since the
+    places that show it do not run TeX on it: "``smooth'' functions" is “smooth”
+    functions. Its maths, \\(...\\), stays as it is."""
+    text = QUOTED.sub("“\\1”", text)
+    return "".join(part if i % 2 else part.replace("--", "–")
+                   for i, part in enumerate(MATHS.split(text)))
+
+
 def title(code, record):
-    """The title of a class: its text, but for "99" classes the line that MSC prints."""
+    """The title of a class, for the reader (typographic): its text, but for "99" classes
+    the line that MSC prints."""
     if code.endswith("99") and record["description"].startswith("None of the above"):
-        return record["description"]
-    return record["text"]
+        return typographic(record["description"])
+    return typographic(record["text"])
 
 
 # --------------------------------------------------------------------- cross-references

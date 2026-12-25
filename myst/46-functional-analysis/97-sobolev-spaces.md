@@ -18,7 +18,7 @@ are equal almost everywhere are identified. We write $|x|$ for the Euclidean nor
 $p'$ is the conjugate exponent of $p$. For a measurable map $U\colon\Omega\to\mathbb{R}^m$ we write $\|U\|_p$ for the norm of $|U|$ in $L^p(\Omega)$, and $L^p(\Omega;\mathbb{R}^m)$ for the space of the maps for which it is
 finite. A *test function* on $\Omega$ is an infinitely differentiable function $\Omega\to\mathbb{R}$ with compact support contained in $\Omega$. The test functions form the vector space $C_c^\infty(\Omega)$, and we extend them by
 zero to $\mathbb{R}^n$. A measurable function is *locally integrable* on $\Omega$ if it is integrable on every compact subset of $\Omega$. By Hölder's inequality the functions in $L^p(\Omega)$ are locally integrable.
-Only derivatives of first order are treated, and no regularity of the boundary of $\Omega$ is assumed.
+Only derivatives of first order are treated here; those of higher order are the subject of [](#sec-sobolev-spaces-higher-order). No regularity of the boundary of $\Omega$ is assumed.
 
 ## Weak derivatives
 
@@ -190,6 +190,8 @@ $$
 are the functions in $W^{1,p}(\Omega)$ *with the boundary values of* $g$.
 :::
 
+If $\Omega$ is bounded and is, near each of its boundary points, the region on one side of the graph of a Lipschitz function, the functions in $W^{1,p}(\Omega)$ have traces on $\partial\Omega$, and $W^{1,p}_0(\Omega)$ consists of the functions with trace zero ([](#sec-traces-sobolev-functions)).
+
 :::{prf:proposition} Extension by zero
 :label: prop-sobolev-zero-boundary
 
@@ -345,7 +347,8 @@ mollification and the theorem of Arzelà. The weak compactness of sequences with
 boundary values and bounded gradients is a step in the proof of the existence of minima in the
 lecture notes of Cristoferi and Sonner {cite:p}`CristoferiSonner2023`. The definitions and proofs
 on this page follow the book of Brezis {cite:p}`Brezis2011` and the lecture notes of Hunter
-{cite:p}`Hunter2014`.
+{cite:p}`Hunter2014`. Showalter proves the Poincaré inequality for $p=2$ with the same constant, by
+means of the divergence theorem {cite:p}`Showalter1994`.
 
 % formalisation-note
 

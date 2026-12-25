@@ -129,15 +129,16 @@ equal. The last claim is contained in {prf:ref}`thm-metrizable-uniformity`(1).
 
 % history
 
-Monna introduced non-Archimedean uniformities in 1950 {cite:p}`Monna1950`, in connection with
-normed vector spaces over non-Archimedean valued fields (p. 21 of {cite}`vanRooij1970`), and
-noticed that non-Archimedean metrics induce uniformities of this kind (Section 1 of
-{cite}`Windisch2021`). In 1955 Banaschewski showed that a Hausdorff space has a compatible
-non-Archimedean uniformity if and only if it is zero-dimensional (Satz 1, p. 130 of
-{cite}`Banaschewski1955`; Section 3 of {cite}`Windisch2021`). Results close to
-{prf:ref}`thm-ultrametric-uniformity`, for Hausdorff uniformities and ultrametrics, were given
-by Monna, by Banaschewski (no. 1, p. 130 of {cite}`Banaschewski1955`), and in 1956 by de Groot
-({cite}`deGroot1956`; Section 1 of {cite}`Windisch2021`).
+Monna introduced non-Archimedean uniformities in 1950 (Definition 4, p. 481 of
+{cite}`Monna1950`), in connection with normed vector spaces over non-Archimedean valued fields
+(p. 21 of {cite}`vanRooij1970`), and noticed that non-Archimedean metrics induce uniformities
+of this kind (Theorem 10, p. 481 of {cite}`Monna1950`; Section 1 of {cite}`Windisch2021`). In
+1955 Banaschewski showed that a Hausdorff space has a compatible non-Archimedean uniformity if
+and only if it is zero-dimensional (Satz 1, p. 130 of {cite}`Banaschewski1955`; Section 3 of
+{cite}`Windisch2021`). Results close to {prf:ref}`thm-ultrametric-uniformity`, for Hausdorff
+uniformities and ultrametrics, were given by Monna, by Banaschewski (no. 1, p. 130 of
+{cite}`Banaschewski1955`), and in 1956 by de Groot ({cite}`deGroot1956`; Section 1 of
+{cite}`Windisch2021`).
 
 Van Rooij studied the completions of non-Archimedean uniform spaces in 1970
 {cite:p}`vanRooij1970`, and showed that they are non-Archimedean. In a paper of 2021, published in

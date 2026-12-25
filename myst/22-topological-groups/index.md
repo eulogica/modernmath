@@ -146,10 +146,11 @@ The continuous groups of Lie were studied before there was a general notion of t
 group. Schreier gave one in 1925 {cite:p}`Schreier1925`. Van Dantzig developed the theory from
 1931 on, for groups with a countable basis {cite:p}`VanDantzig1931, VanDantzig1932`. Birkhoff
 and Kakutani found in 1936 when a topological group is metrizable
-{cite:p}`Birkhoff1936, Kakutani1936`. Weil introduced uniform spaces in 1937 {cite:p}`Weil1937`,
-and in the book of 1940 on integration in topological groups gave an account of the theory
-without assumptions of countability {cite:p}`Weil1940`. Raikov proved in 1946 that every
-Hausdorff group has a completion for its two-sided uniformity {cite:p}`Raikov1946`.
+{cite:p}`Birkhoff1936, Kakutani1936`. Weil introduced uniform spaces in 1937 (notes to Section
+35, p. 316 of {cite}`Willard1970`), and in the book of 1940 on integration in topological groups
+gave an account of the theory without assumptions of countability {cite:p}`Weil1940`. Raikov
+proved in 1946 that every Hausdorff group has a completion for its two-sided uniformity
+{cite:p}`Raikov1946`.
 
 Haar constructed the invariant measure in 1933, on the locally compact groups with a countable
 basis {cite:p}`Haar1933`. In the following year Pontryagin published the duality between compact

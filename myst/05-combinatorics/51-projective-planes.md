@@ -27,6 +27,9 @@ This page contains the following statements.
 
 The number of elements of a finite set $A$ is denoted by $|A|$.
 
+(sec-configurations)=
+## Configurations of points and lines
+
 :::{prf:definition} Configuration of points and lines
 :label: def-configuration
 
@@ -71,6 +74,9 @@ condition does not change. (2) is clear. (3) follows from the third condition.
 :::
 
 By this proposition, every statement about nondegenerate configurations has a dual statement, in which points and lines are exchanged.
+
+(sec-de-bruijn-erdos-lines)=
+## The De Bruijn–Erdős theorem
 
 :::{prf:lemma} An injective map from the lines to the points
 :label: lem-configuration-injection
@@ -167,6 +173,9 @@ does not contain all points of $S$ by assumption, and there is only one line thr
 $p\in S$. Then $S$ contains a point $q\neq p$ and a point $s$ outside the line through $p$ and $q$. The line through $q$ and $s$ does not
 pass through $p$. So $|S|\leq|L|$ by {prf:ref}`thm-de-bruijn-erdos-lines`.
 :::
+
+(sec-projective-plane-order)=
+## Axioms, duality, and order
 
 :::{prf:definition} Projective plane
 :label: def-projective-plane
@@ -325,6 +334,9 @@ is nondegenerate, any two points are joined, and $|P|=|L|$. By {prf:ref}`thm-de-
 different lines have only one common point because the configuration is nondegenerate. There are at least two lines, and every line has
 $n+1\geq3$ points. So $(P,L)$ is a projective plane by {prf:ref}`prop-projective-plane-conditions`, and its order is $n$.
 :::
+
+(sec-projective-planes-fields)=
+## Planes over fields
 
 :::{prf:theorem} Projective plane over a field
 :label: thm-projective-plane-field

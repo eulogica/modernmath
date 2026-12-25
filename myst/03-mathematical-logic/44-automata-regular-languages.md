@@ -36,6 +36,9 @@ automaton has a set of states that may be infinite too; it is called finite when
 set of states is finite. Elsewhere alphabets are usually assumed to be
 finite, and nondeterministic automata start in a single state $q_0$.
 
+(sec-words-languages)=
+## Words and languages
+
 :::{prf:definition} Formal language
 :label: def-formal-language
 
@@ -126,6 +129,9 @@ $w=\varepsilon w\in K^*M$. Otherwise $w\in KL$, so $w=uv$ with $u\in K$ and $v\i
 Since $\varepsilon\notin K$, $u\neq\varepsilon$ and $|v|<|w|$, so $v\in K^*M$ by the
 induction hypothesis, and $w\in KK^*M\subseteq K^*M$.
 :::
+
+(sec-deterministic-automata)=
+## Deterministic automata
 
 :::{prf:definition} Deterministic automaton
 :label: def-finite-automaton
@@ -224,6 +230,9 @@ $\delta'(q,b)=\delta(q,f(b))$ for $q\in Q$ and $b\in B$. By induction on $|w|$,
 $\delta'(q,w)=\delta(q,f(w))$ for $w\in B^*$, so the automaton $(Q,\delta',q_0,F)$ over
 $B$ accepts $\{w\in B^*:f(w)\in L\}$.
 :::
+
+(sec-nondeterministic-automata)=
+## Nondeterministic automata
 
 :::{prf:definition} Nondeterministic automaton
 :label: def-nondeterministic-automaton
@@ -445,6 +454,9 @@ letters $a_i$ with $f(a_i)=b_i$ and $(q_{i-1},a_i,q_i)\in\Delta$, so it is a run
 on a word $w$ with $f(w)=b_1\cdots b_n$. Hence $L(N_f)=f[L]$.
 :::
 
+(sec-regular-expressions)=
+## Regular expressions
+
 :::{prf:definition} Regular expression
 :label: def-regular-expression
 
@@ -581,6 +593,9 @@ regular expressions, or of $0$ if $F=\emptyset$.
 If $A$ is infinite, (2) fails: the language $A^*$ is accepted by an automaton with one state,
 but the words that match a regular expression contain only letters that occur in it.
 
+(sec-minimal-automata)=
+## Left quotients and minimal automata
+
 :::{prf:definition} Left quotient
 :label: def-left-quotient
 
@@ -638,6 +653,9 @@ deterministic automaton that accepts $L$, then by {prf:ref}`thm-myhill-nerode`(1
 left quotient $u^{-1}L$ depends only on the state $\delta(q_0,u)$, so there are at most
 $|Q|$ left quotients.
 :::
+
+(sec-context-free-grammars)=
+## Context-free grammars
 
 :::{prf:definition} Context-free grammar
 :label: def-context-free-grammar

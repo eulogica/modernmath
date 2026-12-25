@@ -21,7 +21,7 @@ are equal almost everywhere are identified. We write $|x|$ for the Euclidean nor
 $p'$ is the conjugate exponent of $p$. For a measurable map $U\colon\Omega\to\mathbb{R}^m$ we write $\|U\|_p$ for the norm of $|U|$ in $L^p(\Omega)$, and $L^p(\Omega;\mathbb{R}^m)$ for the space of the maps for which it is
 finite. A \emph{test function} on $\Omega$ is an infinitely differentiable function $\Omega\to\mathbb{R}$ with compact support contained in $\Omega$. The test functions form the vector space $C_c^\infty(\Omega)$, and we extend them by
 zero to $\mathbb{R}^n$. A measurable function is \emph{locally integrable} on $\Omega$ if it is integrable on every compact subset of $\Omega$. By Hölder's inequality the functions in $L^p(\Omega)$ are locally integrable.
-Only derivatives of first order are treated, and no regularity of the boundary of $\Omega$ is assumed.
+Only derivatives of first order are treated here; those of higher order are the subject of Page~\ref{sec:sobolev-spaces-higher-order}. No regularity of the boundary of $\Omega$ is assumed.
 
 \subsection{Weak derivatives}
 
@@ -87,7 +87,7 @@ countable union of compact sets.
 
 \begin{proposition}[Properties of weak derivatives]\label{prop:weak-derivative-properties}
 \uses{def:weak-derivative}
-\origin{\cite[Section~3.1 and Proposition~3.16]{Hunter2014}; \cite[Section~9.1, Remarks~1, 2, and~4, and Lemma~9.1]{Brezis2011}}
+\origin{\cite[Section~7.3, pp.~150--151]{GilbargTrudinger2001}; \cite[Section~9.1, Remarks~1, 2, and~4, and Lemma~9.1]{Brezis2011}}
 \begin{enumerate}
 \item A locally integrable function on $\Omega$ has at most one weak gradient, up to equality almost everywhere. If $u$ and $v$ are weakly differentiable on $\Omega$ and $a,b\in\mathbb{R}$, then $au+bv$ is weakly differentiable with
 $\nabla(au+bv)=a\nabla u+b\nabla v$, and the restriction of $u$ to an open subset $\Omega'$ of $\Omega$ is weakly differentiable on $\Omega'$ with weak gradient the restriction of $\nabla u$.
@@ -201,9 +201,11 @@ g+W^{1,p}_0(\Omega)=\{u\in W^{1,p}(\Omega):u-g\in W^{1,p}_0(\Omega)\}
 are the functions in $W^{1,p}(\Omega)$ \emph{with the boundary values of} $g$.
 \end{definition}
 
+If $\Omega$ is bounded and is, near each of its boundary points, the region on one side of the graph of a Lipschitz function, the functions in $W^{1,p}(\Omega)$ have traces on $\partial\Omega$, and $W^{1,p}_0(\Omega)$ consists of the functions with trace zero (Page~\ref{sec:traces-sobolev-functions}).
+
 \begin{proposition}[Extension by zero]\label{prop:sobolev-zero-boundary}
 \uses{def:sobolev-zero-boundary, def:weak-topology}
-\origin{\cite[Section~9.4, Lemma~9.5 and Proposition~9.18, and Theorem~9.2]{Brezis2011}; \cite[Theorem~3.24]{Hunter2014}}
+\origin{\cite[Section~9.4, Lemma~9.5, Proposition~9.18, and Remarks~17 and~20]{Brezis2011}}
 Let $1\le p<\infty$.
 \begin{enumerate}
 \item If $u\in W^{1,p}_0(\Omega)$ and $\overline{u}$ and $\overline{\nabla u}$ are the extensions of $u$ and $\nabla u$ by zero to $\mathbb{R}^n$, then $\overline{u}\in W^{1,p}(\mathbb{R}^n)$ and $\nabla\overline{u}=\overline{\nabla u}$. In particular $\|\overline{u}\|_{1,p}=\|u\|_{1,p}$.
@@ -237,7 +239,7 @@ $\nabla(\zeta_ju)=\zeta_j\nabla u+u\nabla\zeta_j$, and $|\nabla\zeta_j|\le\frac1
 
 \begin{theorem}[Poincaré inequality]\label{thm:poincare-inequality}
 \uses{def:sobolev-zero-boundary}
-\origin{\cite[Theorem~4.9]{Hunter2014}; \cite[Corollary~9.19 and Section~9.4, Remark~21]{Brezis2011}}
+\origin{\cite[Corollary~9.19 and Section~9.4, Remark~21]{Brezis2011} (with a constant that is not specified); \cite[Theorem~II.2.4]{Showalter1994} (for $p=2$, with the constant given here)}
 Let $1\le p<\infty$, and let $\Omega$ lie between two parallel hyperplanes at distance $d>0$, that is, let there be a unit vector $e\in\mathbb{R}^n$ and $a\in\mathbb{R}$ with $a\le x\cdot e\le a+d$ for all $x\in\Omega$. Then
 \[
 \|u\|_p\le d\,\|\nabla u\|_p\qquad\text{for all }u\in W^{1,p}_0(\Omega).
@@ -256,7 +258,7 @@ We take the $p$-th power and integrate over $s\in[a,a+d]$ and $y\in\mathbb{R}^{n
 
 \begin{corollary}[Norms and boundary values]\label{cor:poincare-boundary-values}
 \uses{def:sobolev-zero-boundary, def:equivalent-norms}
-\source{\cite[Section~9.4, Remark~21]{Brezis2011}; \cite[Corollary~4.10]{Hunter2014}}
+\source{\cite[Corollary~9.19 and Section~9.4, Remark~21]{Brezis2011}}
 Let $1\le p<\infty$, and let $\Omega$ lie between two parallel hyperplanes at distance $d>0$.
 \begin{enumerate}
 \item For $u\in W^{1,p}_0(\Omega)$ we have $\|\nabla u\|_p\le\|u\|_{1,p}\le(1+d)\|\nabla u\|_p$, and $\|u\|_{1,2}^2\le(1+d^2)\|\nabla u\|_2^2$ if $p=2$. So $\|\nabla u\|_p$ is an equivalent norm on $W^{1,p}_0(\Omega)$.
@@ -319,7 +321,7 @@ balls of radius $\varepsilon$. By Proposition~\ref{prop:sobolev-translations} we
 
 \begin{corollary}[Compactness for prescribed boundary values]\label{cor:rellich-boundary-values}
 \uses{def:sobolev-zero-boundary, def:weak-topology}
-\source{\cite[Lemma~5.6 and its proof]{CristoferiSonner2023} (item (2))}
+\source{\cite[Theorems~3.7, 3.18, and~9.16, Corollary~9.19, and Section~9.4, Remark~20]{Brezis2011} (for $g=0$)}
 Let $\Omega$ be bounded, $1\le p<\infty$, $g\in W^{1,p}(\Omega)$, and let $(u_k)$ be a sequence in $g+W^{1,p}_0(\Omega)$.
 \begin{enumerate}
 \item If the sequence $(\|\nabla u_k\|_p)$ is bounded, then $(u_k)$ is bounded in $W^{1,p}(\Omega)$, and a subsequence of it converges in $L^p(\Omega)$ and almost everywhere on $\Omega$.
@@ -347,7 +349,7 @@ holds \cite{DenyLions1954}.
 Rellich proved in 1930 that every sequence of continuously differentiable functions on a plane domain that have uniformly bounded integrals of their squares and of the squares of their first derivatives has a subsequence that converges in mean, for domains bounded by finitely many piecewise smooth curves without cusps; the form
 of his proof was suggested by Friedrichs \cite{Rellich1930}. The compact inclusion of $W^{1,p}_0(\Omega)$ in $L^q(\Omega)$ for bounded $\Omega$, $p<n$, and $q<np/(n-p)$ is called the Kondrachov compactness theorem in the book of Gilbarg and Trudinger \cite{GilbargTrudinger2001}, and it is proved there, as here, by mollification and the
 theorem of Arzelà. The weak compactness of sequences with prescribed boundary values
-and bounded gradients is a step in the proof of the existence of minima in the lecture notes of Cristoferi and Sonner \cite{CristoferiSonner2023}. The definitions and proofs on this page follow the book of Brezis \cite{Brezis2011} and the lecture notes of Hunter \cite{Hunter2014}.
+and bounded gradients is a step in the proof of the existence of minima in the lecture notes of Cristoferi and Sonner \cite{CristoferiSonner2023}. The definitions and proofs on this page follow the book of Brezis \cite{Brezis2011} and the lecture notes of Hunter \cite{Hunter2014}. Showalter proves the Poincaré inequality for $p=2$ with the same constant, by means of the divergence theorem \cite{Showalter1994}.
 
 % formalisation-note
 

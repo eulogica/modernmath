@@ -207,15 +207,14 @@ that began in 1932 {cite:p}`VanDantzig1932`. Pontrjagin wrote a book on topologi
 of countability and uses filters in place of sequences {cite:p}`Weil1940`.
 
 Arhangel'skii and Tkachenko credit the axioms for the topology of a group, as in
-{prf:ref}`thm-identity-neighbourhoods`, to Weil's memoir of 1937 on uniform spaces
-{cite:p}`Weil1937`, in their historical comments (Section 1.10 of
-{cite}`ArhangelskiiTkachenko2008`). The linear topologies of {prf:ref}`ex-linear-topologies` are
-older. In 1928 Krull made the Galois group of an infinite algebraic extension a topological
-space, in which the subgroups that belong to the finite intermediate extensions, and their
-cosets, are the neighbourhoods {cite:p}`Krull1928`. Van Dantzig studied the topologies that
-decreasing sequences of normal subgroups define on countable groups {cite:p}`VanDantzig1936`.
-The topology of a free group given by its subgroups of finite index was introduced by M. Hall in
-1950 {cite:p}`HallM1950`.
+{prf:ref}`thm-identity-neighbourhoods`, to Weil's memoir of 1937 on uniform spaces, in their
+historical comments (Section 1.10 of {cite}`ArhangelskiiTkachenko2008`). The linear topologies
+of {prf:ref}`ex-linear-topologies` are older. In 1928 Krull made the Galois group of an infinite
+algebraic extension a topological space, in which the subgroups that belong to the finite
+intermediate extensions, and their cosets, are the neighbourhoods {cite:p}`Krull1928`. Van
+Dantzig studied the topologies that decreasing sequences of normal subgroups define on countable
+groups {cite:p}`VanDantzig1936`. The topology of a free group given by its subgroups of finite
+index was introduced by M. Hall in 1950 {cite:p}`HallM1950`.
 
 A finest group topology for which a given map is continuous
 ({prf:ref}`prop-final-group-topology`) occurs in the theory of free topological groups, which

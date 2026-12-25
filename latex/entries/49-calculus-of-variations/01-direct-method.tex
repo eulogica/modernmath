@@ -123,7 +123,7 @@ On the Hilbert space $\ell^2$ the functional $J(u)=-\|u\|$ is continuous for the
 
 \begin{theorem}[Direct method in the calculus of variations]\label{thm:direct-method}
 \uses{def:reflexive, def:weak-topology, def:weakly-lower-semicontinuous, def:coercive-functional}
-\source{\cite[Theorem~5.2 and Corollary~5.3]{CristoferiSonner2023}}
+\source{\cite[Theorem~5.2 and Corollary~5.3]{CristoferiSonner2023}; \cite[Theorem~VII.2.2]{Showalter1994} (item (1), for closed convex subsets of Hilbert spaces)}
 Let $X$ be a reflexive Banach space, $S\subseteq X$ a weakly closed set, and $J$ a weakly lower semicontinuous functional on $S$. Let $b\in\mathbb{R}$ be such that the set $\{u\in S:J(u)\le b\}$ is bounded and not empty. Such a number exists if $J$ is coercive on $S$ and not identically $\infty$.
 \begin{enumerate}
 \item The functional $J$ has a minimiser on $S$. In particular it is bounded below.
@@ -187,7 +187,7 @@ In the calculus of variations one minimises integrals that depend on a function 
 
 \begin{theorem}[Minima of integrals with convex integrands]\label{thm:convex-integrands}
 \uses{def:sobolev-zero-boundary, def:weakly-lower-semicontinuous, def:convex-functional}
-\origin{\cite[Theorems~5.7 and~5.8]{CristoferiSonner2023}}
+\origin{\cite[Theorem, pp.~77--78]{Eisen1979} (lower semicontinuity); see also \cite[Theorem~3.2]{Morrey1952} (minimisers for $p>n$)}
 Let $\Omega\subseteq\mathbb{R}^n$ be a nonempty bounded open set, $1<p<\infty$, and $g\in W^{1,p}(\Omega)$. Let $f\colon\overline{\Omega}\times\mathbb{R}\times\mathbb{R}^n\to\mathbb{R}$, $(x,y,z)\mapsto f(x,y,z)$, be a continuous function with the following properties:
 \begin{enumerate}
 \item[(a)] for all $x$ and $y$ the function $z\mapsto f(x,y,z)$ is convex and differentiable, and its gradient $\partial_zf$ is continuous on $\overline{\Omega}\times\mathbb{R}\times\mathbb{R}^n$;
@@ -258,7 +258,9 @@ proof to Dirichlet's problem, Hilbert, and Lebesgue, and he credited Baire with 
 positive function of $y$ that satisfies a further condition. He proved that they are lower semicontinuous, and that there is a minimum among the functions with given values at the end points \cite{Tonelli1915}. In 1934 he deduced further theorems on the existence of a minimum by showing that the functions of a minimising sequence are equally absolutely
 continuous \cite{Tonelli1934}.
 
-The form of the method for convex functionals on reflexive spaces is in the book of Brezis \cite{Brezis2011}. The theorem on integral functionals, its proof, and the examples of Weierstrass and Bolza follow the lecture notes of Cristoferi and Sonner \cite{CristoferiSonner2023}, where the integrand is assumed to be continuously differentiable.
+Morrey studied integrals of functions with several components in 1952. He replaced convexity by a weaker condition, quasi-convexity, which he showed to be necessary for lower semicontinuity, and he proved under further assumptions that there is a minimum among the functions with given boundary values if the growth exponent of the integrand is larger than the number of variables \cite{Morrey1952}. Eisen proved in 1979 that the integral of $f(x,y(x),u(x))$ is lower semicontinuous for the convergence of $y$ in measure and the weak convergence of $u$ in $L^1$, for functions $f$ that are measurable in $x$, continuous in $y$, convex in $u$, and bounded below by an integrable function of $x$; this strengthens a theorem of Berkovitz \cite{Eisen1979}. The lower semicontinuity in Theorem~\ref{thm:convex-integrands} is a special case.
+
+The form of the method for convex functionals on reflexive spaces is in the book of Brezis \cite{Brezis2011}, and Showalter gives it for lower semicontinuous functionals on convex subsets of Hilbert spaces \cite{Showalter1994}. The theorem on integral functionals, its proof, and the examples of Weierstrass and Bolza follow the lecture notes of Cristoferi and Sonner \cite{CristoferiSonner2023}, where the integrand is assumed to be continuously differentiable.
 
 % formalisation-note
 

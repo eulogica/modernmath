@@ -118,7 +118,7 @@ maps, to lines of descent, and to games such as chess {cite:p}`Koenig1927`. Its 
 Hall's marriage theorem was found by Philip Hall in 1935 for finitely many sets (Theorem 1 of
 {cite}`Hall1935`). In 1927 van der Waerden proved his theorem on arithmetic progressions
 {cite:p}`VanDerWaerden1927`, which Hales and Jewett derived in 1963 from a theorem on words
-{cite:p}`HalesJewett1963`. Hindman's theorem on finite sums is from 1974 {cite:p}`Hindman1974`.
+(Section 2 of {cite}`HalesJewett1963`). Hindman's theorem on finite sums is from 1974 {cite:p}`Hindman1974`.
 The histories of these theorems are told on the pages about
 [Hall's marriage theorem](#sec-hall-marriage-theorem),
 [the Hales–Jewett theorem](#sec-hales-jewett-theorem), and
@@ -127,7 +127,7 @@ The histories of these theorems are told on the pages about
 The first result of extremal set theory is Sperner's theorem of 1928 {cite:p}`Sperner1928`. Erdős,
 Ko, and Rado proved their theorem on intersecting families in 1938 and published it in 1961
 {cite:p}`ErdosKoRado1961`, and the theorem on shadows is due to Kruskal in 1963
-{cite:p}`Kruskal1963` and Katona in 1968 {cite:p}`Katona1968`. The bound for the size of a family of
+({cite}`Kruskal1963`; Chapter 24, p. 1296 of {cite}`HandbookCombinatorics1995`) and Katona in 1968 (Theorem 1, p. 189 of {cite}`Katona1968`). The bound for the size of a family of
 given Vapnik–Chervonenkis dimension was found several times around 1970, among others by Sauer
 {cite:p}`Sauer1972`. Alon published the combinatorial Nullstellensatz in 1999 {cite:p}`Alon1999`. More is said on the pages about [Sperner's theorem](#sec-sperner-theorem),
 [intersecting families](#sec-intersecting-families), the

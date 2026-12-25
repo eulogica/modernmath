@@ -252,15 +252,15 @@ images of compact metric spaces are compact and metrizable (Satz VI, p. 562 of
 {cite}`Alexandroff1927`).
 
 {prf:ref}`thm-metrizable-uniformity` joins this development to the uniform spaces, which Weil
-introduced in 1937 {cite:p}`Weil1937`. According to Kelley, its second part goes back to the
-note of Alexandroff and Urysohn; the uniform form was first proved by Chittenden, with proofs
-simplified by A. H. Frink {cite:p}`Frink1937` and by Aronszajn; and the first part appears in
-the present form first in Weil's monograph (Chapter 6, Note 14 of {cite}`Kelley1975`). Frink
-defines the metric by the infimum of {prf:ref}`lem-chain-pseudometric`, for a condition on
-three points in the place of four and with the constant $4$ in the place of $2$ (Section 2 of
-{cite}`Frink1937`). Birkhoff {cite:p}`Birkhoff1936` and Kakutani {cite:p}`Kakutani1936` proved
-the corresponding theorem for topological groups in 1936, and its history is in
-[](#sec-polish-groups).
+introduced in 1937 (notes to Section 35, p. 316 of {cite}`Willard1970`). According to Kelley,
+its second part goes back to the note of Alexandroff and Urysohn; the uniform form was first
+proved by Chittenden, with proofs simplified by A. H. Frink {cite:p}`Frink1937` and by
+Aronszajn; and the first part appears in the present form first in Weil's monograph (Chapter
+6, Note 14 of {cite}`Kelley1975`). Frink defines the metric by the infimum of
+{prf:ref}`lem-chain-pseudometric`, for a condition on three points in the place of four and
+with the constant $4$ in the place of $2$ (Section 2 of {cite}`Frink1937`). Birkhoff
+{cite:p}`Birkhoff1936` and Kakutani {cite:p}`Kakutani1936` proved the corresponding theorem
+for topological groups in 1936, and its history is in [](#sec-polish-groups).
 
 The text follows Kelley (Chapters 4 and 6 of {cite}`Kelley1975`) for pseudometrics and
 uniformities, with the construction of {prf:ref}`lem-chain-pseudometric`, and Engelking (Chapter

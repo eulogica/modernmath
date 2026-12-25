@@ -8,6 +8,9 @@ The complements of the bounded sets form a filter, which describes what it means
 
 Topological vector spaces are over a field $\mathbb{F}$ that is $\mathbb{R}$ or $\mathbb{C}$, as on [](#sec-bounded-sets). For a family $(X_i)_{i\in I}$ of sets, $\mathrm{pr}_i$ is the projection of $\prod_{i\in I}X_i$ to $X_i$.
 
+(sec-bornology-bases)=
+## Bases and the cobounded filter
+
 :::{prf:definition} Bornology
 :label: def-bornology
 
@@ -70,6 +73,9 @@ uniqueness. Conversely, if $\mathcal{B}_0$ has the three properties, then the se
 1. The bounded subsets of a topological vector space $E$ over $\mathbb{F}$ in the sense of {prf:ref}`def-von-neumann-bounded` form a bornology by {prf:ref}`prop-tvs-bounded-sets`(1), the *von Neumann bornology* of $E$. If $E$ is a normed space, it is the metric bornology ({prf:ref}`prop-bounded-seminorms`).
 
 :::
+
+(sec-bornologous-maps)=
+## Bornologous maps, subspaces, and products
 
 :::{prf:definition} Bornologous map
 :label: def-bornologous-map
@@ -148,6 +154,9 @@ Let $X$ be a bornological set and $Y\subseteq X$. The *induced bornology* on $Y$
 
 (4) Let $d_i$ be the pseudometric of $X_i$ and $d(x,y)=\max_{i\in I}d_i(x_i,y_i)$. For a set $A\subseteq X$ and $C\in\mathbb{R}$ we have $d(x,y)\le C$ for all $x,y\in A$ if and only if $d_i(s,t)\le C$ for all $i\in I$ and $s,t\in\mathrm{pr}_i(A)$. As $I$ is finite, $A$ is bounded for $d$ if and only if every $\mathrm{pr}_i(A)$ is bounded.
 :::
+
+(sec-metrizable-bornologies)=
+## Metrizable bornologies
 
 :::{prf:proposition} Characteristic functions of a bornology
 :label: prop-bornology-characteristic-function
@@ -235,6 +244,9 @@ $\overline{B}\subseteq K_n\subseteq\operatorname{int}(K_{n+1})$. Now (2) follows
 1. The compact bornology of the metrizable space $\mathbb{Q}$ is not the metric bornology of a compatible metric. This follows from {prf:ref}`cor-compatible-proper-metric`: the space $\mathbb{Q}$ is countable, and hence $\sigma$-compact, but it is not locally compact, because every nonempty open subset of $\mathbb{Q}$ contains a sequence that converges in $\mathbb{R}$ to an irrational number.
 
 :::
+
+(sec-bornological-groups)=
+## Order bornologies and bornological groups
 
 :::{prf:definition} Order bornology
 :label: def-order-bornology

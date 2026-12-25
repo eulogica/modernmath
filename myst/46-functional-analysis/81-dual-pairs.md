@@ -26,6 +26,9 @@ description of their continuous linear functionals ({prf:ref}`lem-span-functiona
 ({prf:ref}`thm-tvs-banach-alaoglu`); and Mazur's theorem
 ({prf:ref}`thm-locally-convex-mazur` and {prf:ref}`cor-weak-convex-combinations`).
 
+(sec-locally-convex-hahn-banach)=
+## The Hahn–Banach theorems
+
 :::{prf:definition} Dual of a topological vector space
 :label: def-topological-dual
 
@@ -137,6 +140,9 @@ choose $c$ with $|c|=1$ and $cf(x)=|f(x)|$; then $cx\in B$, as $B$ is balanced, 
 $|f(x)|=\operatorname{Re}f(cx)<1$.
 :::
 
+(sec-pairings-weak-topologies)=
+## Pairings and weak topologies
+
 :::{prf:definition} Pairings and weak topologies
 :label: def-dual-pair
 
@@ -228,6 +234,9 @@ $y=y'$. For the last assertions, apply this to the pairing of $E$ and $E^*$, whi
 points of $E^*$, and to the pairing of $E^*$ and $E$, which separates the points of $E$ when
 $E^*$ does.
 :::
+
+(sec-polars)=
+## Polars, compactness, and convex sets
 
 :::{prf:definition} Polars
 :label: def-polar
@@ -356,7 +365,7 @@ the separation of a compact and a closed convex set Megginson refers to papers o
 
 Von Neumann introduced the weak topology on Hilbert space in 1929
 {cite:p}`vonNeumann1929Algebra`, and Bourbaki in 1938 and Alaoglu in 1940 studied the weak
-topologies of normed spaces ({cite}`Bourbaki1938`; {cite}`Alaoglu1940`). In 1942 Dieudonné
+topologies of normed spaces (pp. 1702–1704 of {cite}`Bourbaki1938`; {cite}`Alaoglu1940`). In 1942 Dieudonné
 started from two vector spaces and a bilinear form that separates the points of both, defined
 the weak topologies $\sigma(E,F)$ and $\sigma(F,E)$, identified their continuous linear
 functionals as in {prf:ref}`thm-weak-dual-representation`, and proved that the weak closure of a

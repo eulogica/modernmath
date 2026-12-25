@@ -34,6 +34,8 @@ $f(x)\uparrow$ mean that it is defined or not defined at $x$, and
 $f(x)\simeq g(y)$ means that both sides are undefined or both are defined and equal. The
 elements of a disjoint union are named as in the sets of which it is formed.
 
+\subsection{Transition systems and simulations}\label{sec:transition-systems}
+
 \begin{definition}[Transition system]\label{def:transition-system}
 A \emph{transition system} is a pair $(X,\sigma)$ of a set $X$, whose elements are called
 configurations, and a partial function $\sigma\colon\subseteq X\to X$, the step function.
@@ -118,6 +120,8 @@ $\operatorname{eval}(y)=y'$. By (2) there are $x'$ and $y''$ with $x\to^*x'$, $y
 and $(x',y'')\in R$. As $y'$ is terminal, $y''=y'$. If $x'$ were not terminal, $y'$ would
 have a successor. So $x'$ is terminal and $\operatorname{eval}(x)=x'$.
 \end{proof}
+
+\subsection{Turing, program, and stack machines}\label{sec:machine-models}
 
 \begin{definition}[Turing machine]\label{def:turing-machine}
 \uses{def:transition-system, def:formal-language}
@@ -256,6 +260,8 @@ and the configurations $(h,v,S)$ are terminal. For $k\in K$ and $w\in\Gamma_k^*$
 $[w]_k$ be the family of stacks with the word $w$ at the place $k$ and $\varepsilon$ at all
 other places.
 \end{definition}
+
+\subsection{Simulations between the models}\label{sec:machine-simulations}
 
 \begin{proposition}\label{prop:program-to-turing-machine}
 \uses{def:program-machine, def:turing-machine, def:simulation-transition-systems}
@@ -609,6 +615,8 @@ of these letters is in $\Sigma$ or $\bot$, as $F(w)\in\Sigma^*$.) It is then in 
 $0$, and the tape is $T_{F(w)}$. So $P_2$ computes $F$.
 \end{proof}
 
+\subsection{Turing computable functions}\label{sec:turing-computable-functions}
+
 Theorem~\ref{thm:turing-model-equivalence} applies to functions of natural numbers after
 these have been written as words.
 
@@ -854,6 +862,8 @@ $y$. So $f(\bar x)$ is the least $y$ with $b(y)=B(t(\bar x),\bar x)$. So $f$ is
 partial recursive.
 \end{proof}
 
+
+\subsection{Computation in polynomial time}\label{sec:polynomial-time-computation}
 
 \begin{definition}[Encoding]\label{def:encoding-words}
 \uses{def:formal-language}

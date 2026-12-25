@@ -43,6 +43,9 @@ function of $A\subseteq X$ is $\chi_A\colon X\to\mathbb{N}$, with $\chi_A(x)=1$ 
 $x\in A$ and $\chi_A(x)=0$ for $x\notin A$. A subset $R$ of a product
 $X_1\times\dots\times X_n$ is also called a relation.
 
+(sec-computable-enumerable-sets)=
+## Computable and enumerable sets
+
 :::{prf:definition} Computable set
 :label: def-computable-set
 
@@ -197,6 +200,9 @@ $A\cap B$ is the domain of $x\mapsto f(x)+g(x)$, and $A\cup B$ is the domain of 
 function given by {prf:ref}`prop-merging-partial-functions`(1).
 :::
 
+(sec-enumerable-characterisations)=
+## Characterisations of enumerable sets
+
 :::{prf:theorem} Characterisation of enumerable sets
 :label: thm-enumerable-characterisation
 
@@ -293,6 +299,9 @@ function that extends $f$ and $g$ is $\chi_A$. It is partial recursive by
 computable.
 :::
 
+(sec-rice-halting-problem)=
+## Rice's theorem and the halting problem
+
 :::{prf:theorem} Rice's theorem
 :label: thm-rice
 
@@ -361,6 +370,9 @@ would be computable by {prf:ref}`thm-post-complementation`.
 {prf:ref}`thm-halting-problem` says that no algorithm decides, for a program $e$, whether its
 computation with the fixed input $x$ stops. The versions for the set of all pairs $(x,e)$ with
 $\varphi_e(x)\downarrow$, and for the input $x=e$, are in {prf:ref}`prop-halting-complete`.
+
+(sec-many-one-reducibility)=
+## Many-one reducibility
 
 :::{prf:definition} Many-one and one-one reducibility
 :label: def-many-one-reducibility
@@ -538,6 +550,9 @@ $d^{-1}(A)$, since $x\in A$ if and only if $d(\ulcorner x\urcorner)\in A$.
 (2) If $x_0\notin A$, then $d(n)\in A$ if and only if $n$ is the code of an element of
 $A$.
 :::
+
+(sec-many-one-degrees)=
+## Many-one degrees
 
 :::{prf:definition} Disjoint union of sets
 :label: def-many-one-join

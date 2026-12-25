@@ -31,6 +31,9 @@ On this page and on the other pages about matroids, the *size* $|X|$ of a set $X
 $|X|=\infty$ if $X$ is infinite. So sizes are elements of $\mathbb N\cup\{\infty\}$, with the usual order and addition. Two infinite sets
 have the same size in this sense, even if there is no bijection between them.
 
+(sec-matroid-bases)=
+## Bases, independent sets, and rank
+
 :::{prf:definition} Matroid, base, independent set
 :label: def-matroid
 
@@ -165,6 +168,9 @@ ground set such that all finite subsets of $X$ are independent. Then every finit
 finite, and therefore it is independent.
 :::
 
+(sec-matroid-restriction)=
+## Bases of subsets and restriction
+
 :::{prf:definition} Basis of a subset
 :label: def-matroid-basis-of-set
 
@@ -259,6 +265,9 @@ not a basis of $I\cup J$ by (1). Therefore there is an element $x\in(I\cup J)\se
 $x\in J\setminus I$.
 :::
 
+(sec-matroid-finitary-axioms)=
+## Axioms for finitary and finite matroids
+
 For finitary matroids it is enough to know the augmentation of finite independent sets.
 
 :::{prf:theorem} Axioms for finitary matroids
@@ -325,6 +334,9 @@ the members of $\mathcal B$ have at most $r$ elements. If $I$ is such a subset a
 member of $\mathcal B$ with $I\subseteq J\subseteq X$ and the largest possible number of elements is maximal. So the maximality property
 holds.
 :::
+
+(sec-matroid-examples)=
+## Examples
 
 :::{prf:proposition} Matroids with one base
 :label: prop-matroid-one-base

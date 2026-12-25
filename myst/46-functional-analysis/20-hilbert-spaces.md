@@ -56,6 +56,9 @@ over $\mathbb{F}$ is spanned by the elementary tensors $v\otimes w$, and for eve
 bilinear map $\beta$ from $V\times W$ to a vector space $U$ there is a unique
 linear map $L\colon V\otimes W\to U$ with $L(v\otimes w)=\beta(v,w)$.
 
+(sec-inner-products)=
+## Inner products and norms
+
 :::{prf:definition} Inner products and Hilbert spaces
 :label: def-hilbert-space
 
@@ -262,6 +265,9 @@ $\langle x,x\rangle=\|x\|^2$. Its norm is the given norm, so $X$ is a Hilbert
 space when it is complete.
 :::
 
+(sec-orthogonality)=
+## Orthogonality and orthonormal families
+
 :::{prf:definition} Orthogonality, orthonormal sets, and bases
 :label: def-orthonormal-basis
 
@@ -393,6 +399,9 @@ multiple of $u_k$, while the omitted $u_k$ are zero; so (3) follows from (1).
 the rest is (3).
 :::
 
+(sec-hilbert-sums)=
+## Hilbert sums and completions
+
 :::{prf:definition} Hilbert sums
 :label: def-hilbert-sum
 
@@ -505,6 +514,9 @@ with $\|\xi_k-jv_k\|<1/k$. Then $\|v_k-v_l\|=\|jv_k-jv_l\|
 $\|(v+N)-jv_k\|^2=\lim_l\|v_l-v_k\|^2\to0$ as $k\to\infty$. Hence
 $\|\xi_k-(v+N)\|\leq1/k+\|jv_k-(v+N)\|\to0$, and $H$ is complete.
 :::
+
+(sec-orthogonal-projections)=
+## Projections and orthogonal complements
 
 :::{prf:theorem} Projection onto a closed convex set
 :label: thm-closed-convex-projection
@@ -783,6 +795,9 @@ isometric image is complete, hence closed, and equals the closed linear span.
 (3) The closed linear span is then $H$.
 :::
 
+(sec-orthonormal-bases)=
+## Orthonormal bases and dimension
+
 :::{prf:theorem} Orthonormal families
 :label: thm-orthonormal-sets
 
@@ -985,6 +1000,9 @@ subspaces, and $\langle(x,y),(h,0)\rangle=\langle x,h\rangle$ vanishes for all
 $h\in H$ if and only if $x=0$, so $(H\oplus0)^\perp=0\oplus K$, and similarly
 $(0\oplus K)^\perp=H\oplus0$.
 :::
+
+(sec-hilbert-functionals-forms)=
+## Functionals, forms, and tensor products
 
 :::{prf:theorem} Riesz–Fréchet representation theorem
 :label: thm-riesz-frechet

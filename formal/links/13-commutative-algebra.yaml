@@ -1,0 +1,154 @@
+# Formalisations of statements of the area Commutative algebra (13-XX)
+# (see formal/README.md).
+
+# 01-prime-ideals-and-localisation
+
+def:prime-ideal:
+  - decl: [Ideal.IsPrime, Ideal.IsMaximal]
+    match: definition
+    note: >-
+      Both are defined for ideals of any semiring; for commutative rings they are the
+      definitions of the page.
+    checked: 2026-12-24
+
+prop:prime-ideal-quotients:
+  - decl: [Ideal.Quotient.isDomain_iff_prime,
+      Ideal.Quotient.maximal_ideal_iff_isField_quotient, Ideal.IsMaximal.isPrime,
+      Ideal.IsPrime.mul_le, Ideal.comap_isPrime, Ideal.relIsoOfSurjective]
+    match: partial
+    note: >-
+      The first three declarations are (1). IsPrime.mul_le is the implication of (2)
+      from prime ideals to products of ideals, comap_isPrime is (3), and
+      relIsoOfSurjective, for the quotient map, is the bijection of (4). The converse
+      in (2), and the statement of (4) on prime and maximal ideals, are not among
+      these declarations.
+    checked: 2026-12-24
+
+def:multiplicative-set:
+  - decl: Submonoid
+    match: definition
+    note: >-
+      A multiplicative set is a submonoid of the multiplicative monoid of the ring.
+    checked: 2026-12-24
+
+thm:prime-disjoint-from-multiplicative-set:
+  - decl: [Ideal.exists_le_prime_disjoint, Ideal.isPrime_of_maximally_disjoint]
+    match: partial
+    note: >-
+      The first declaration gives a prime ideal that contains I and is disjoint from
+      S, without saying that it is maximal among such ideals. The second says that an
+      ideal maximal among those disjoint from S is prime.
+    checked: 2026-12-24
+
+cor:maximal-ideals-exist:
+  - decl: [Ideal.exists_le_maximal, exists_max_ideal_of_mem_nonunits]
+    match: same
+    note: >-
+      The first declaration holds for every semiring. The second gives, for an element
+      that is not invertible, a maximal ideal that contains it.
+    checked: 2026-12-24
+
+def:radical-of-an-ideal:
+  - decl: [Ideal.radical, nilradical, IsReduced]
+    match: definition
+    note: >-
+      IsReduced is defined for every monoid with zero, by the absence of nonzero
+      nilpotent elements.
+    checked: 2026-12-24
+
+thm:radical-intersection-of-primes:
+  - decl: [Ideal.radical_eq_sInf, nilradical_eq_sInf]
+    match: same
+    note: >-
+      That the radical is an ideal is part of the definition of Ideal.radical.
+    checked: 2026-12-24
+
+prop:prime-avoidance:
+  - decl: [Ideal.subset_union_prime, Ideal.IsPrime.inf_le']
+    match: same
+    note: >-
+      In subset_union_prime all ideals but two, with the indices a and b, are supposed
+      to be prime.
+    checked: 2026-12-24
+
+thm:chinese-remainder:
+  - decl: [Ideal.quotientInfRingEquivPiQuotient, Ideal.quotientInfToPiQuotient_surj,
+      Ideal.prod_eq_iInf_of_pairwise_isCoprime]
+    match: partial
+    note: >-
+      The isomorphism, the surjectivity, and the equality of the product and the
+      intersection, for pairwise coprime ideals. That surjectivity implies that the
+      ideals are pairwise coprime is not one of these declarations.
+    checked: 2026-12-24
+
+def:local-ring:
+  - decl: [IsLocalRing, IsLocalRing.maximalIdeal, IsLocalRing.ResidueField]
+    match: definition
+    note: >-
+      Mathlib defines a local ring by the condition that a or b is invertible whenever
+      a + b = 1. For commutative rings this is equivalent to the definition of the
+      page, by the criterion for local rings.
+    checked: 2026-12-24
+
+prop:local-ring-criterion:
+  - decl: [IsLocalRing.of_unique_max_ideal, IsLocalRing.of_nonunits_add,
+      IsLocalRing.nonunits_add, IsLocalRing.isUnit_or_isUnit_of_isUnit_add,
+      IsLocalRing.mem_maximalIdeal]
+    match: same
+    note: >-
+      The declarations give the implications between the definition of Mathlib, which
+      is (3) for a + b = 1, and the conditions (1), (2), and (3).
+    checked: 2026-12-24
+
+def:localisation:
+  - decl: [Localization, Localization.AtPrime, Localization.Away, IsLocalization]
+    match: definition
+    note: >-
+      Localization S is the ring of fractions, constructed as an Ore localisation, and
+      AtPrime and Away are the two special cases of the page. IsLocalization is the
+      property of an R-algebra of being a ring of fractions with respect to S.
+    checked: 2026-12-24
+
+thm:localisation-universal-property:
+  - decl: [IsLocalization.lift, IsLocalization.lift_comp, IsLocalization.lift_unique,
+      IsLocalization.map_eq_zero_iff, IsLocalization.subsingleton_iff,
+      IsLocalization.injective]
+    match: same
+    note: >-
+      The first three declarations are the universal property (3), map_eq_zero_iff is
+      (2), and the last two are the statements on the zero ring and on injectivity,
+      where the hypothesis is that S contains no zero divisors. That the elements of S
+      become invertible is part of the definition of IsLocalization.
+    checked: 2026-12-24
+
+thm:primes-of-a-localisation:
+  - decl: [IsLocalization.mem_map_algebraMap_iff,
+      IsLocalization.map_algebraMap_ne_top_iff_disjoint, IsLocalization.map_under,
+      IsLocalization.orderIsoOfPrime]
+    match: same
+    note: >-
+      The first two declarations are (1), map_under is (2), and orderIsoOfPrime is
+      (3).
+    checked: 2026-12-24
+
+thm:localisation-at-a-prime:
+  - decl: [IsLocalization.AtPrime.isLocalRing, Localization.AtPrime.map_eq_maximalIdeal,
+      IsLocalization.AtPrime.orderIsoOfPrime, Ideal.ResidueField]
+    match: same
+    note: >-
+      The first two declarations are (1), and the third is (2). Ideal.ResidueField is
+      the residue field of the localisation, and Mathlib has an instance that makes it
+      a field of fractions of R/𝔭, which is (3).
+    checked: 2026-12-24
+
+prop:local-membership:
+  - decl: Ideal.mem_of_localization_maximal
+    match: same
+    checked: 2026-12-24
+
+ex:localisations-of-the-integers:
+  - decl: ZMod.equivPi
+    match: partial
+    note: >-
+      The decomposition of ℤ/n as a product over the prime divisors of n.
+    checked: 2026-12-24

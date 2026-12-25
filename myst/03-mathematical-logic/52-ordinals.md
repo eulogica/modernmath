@@ -46,6 +46,9 @@ ordinal $0$ is neither a successor nor a limit; elsewhere it is sometimes counte
 limit ordinal. The natural number $n$ is identified with the ordinal
 $\{0,1,\dots,n-1\}$, and $\mathbb{N}$ with $\omega$.
 
+(sec-well-ordered-sets)=
+## Well-ordered sets
+
 :::{prf:definition} Well-ordered set, initial segment
 :label: def-well-order
 
@@ -154,6 +157,9 @@ $y$ with $V\cong W_{<y}$; every proper initial segment has this form by
 {prf:ref}`prop-well-order-rigidity`(2). The last statement is the case of the
 inclusion map of a subset.
 :::
+
+(sec-order-types-transfinite-induction)=
+## Order types and transfinite induction
 
 :::{prf:definition} Ordinal, order type, successor, limit
 :label: def-ordinal
@@ -491,6 +497,9 @@ $G(x)=\emptyset$. A class function $F$ on $\mathrm{Ord}$ satisfies the three con
 if and only if it satisfies $F(\alpha)=G(F|\alpha)$ for every $\alpha$, so the
 statement follows from (3).
 :::
+
+(sec-ordinal-arithmetic)=
+## Ordinal arithmetic
 
 :::{prf:definition} Ordinal arithmetic
 :label: def-ordinal-arithmetic
@@ -1050,6 +1059,9 @@ are smaller than $\beta$, and by the induction hypothesis $\alpha=\gamma m$ and
 $\delta=\gamma k$ for some $\gamma$, $m$, and $k$. Hence $\beta=\gamma(m+k)$.
 :::
 
+(sec-enumerating-functions)=
+## Enumerating functions
+
 :::{prf:definition} Enumerating function
 :label: def-enumerating-function
 
@@ -1102,6 +1114,9 @@ By (1), $X=F_C(Y)$ for the class $Y=\{\alpha:F_C(\alpha)\in X\}$, which is bound
 $\sup X$ and so is a nonempty set. By {prf:ref}`prop-normal-function-basic`(4),
 $\sup X=F_C(\sup Y)\in C$.
 :::
+
+(sec-well-ordering-zorn)=
+## The well-ordering theorem and Zorn's lemma
 
 :::{prf:theorem} Well-ordering theorem
 :label: thm-well-ordering

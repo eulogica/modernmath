@@ -1,14 +1,16 @@
 ---
-description: "Partial differential equations, the area 35-XX of MSC2020 in ModernMath: weak solutions of the Dirichlet problem for elliptic equations of second order, and Dirichlet’s principle."
+description: "Partial differential equations, the area 35-XX of MSC2020 in ModernMath: weak solutions of the Dirichlet problem for elliptic equations of second order, Dirichlet’s principle, the regularity of weak solutions, and maximum principles."
 ---
 
 (sec-about-partial-differential-equations)=
 # Partial differential equations
 
 This area of [ModernMath](#sec-modernmath) is the area 35-XX of MSC2020, the
-Mathematics Subject Classification. Its page treats, in the
-sub-area 35Jxx Elliptic equations and elliptic systems, [the Dirichlet problem](#sec-dirichlet-problem) for elliptic equations of second order, with weak solutions
-and Dirichlet's principle. Permanent tags assigned in this area begin
+Mathematics Subject Classification. Its pages treat, in the
+sub-area 35Bxx Qualitative properties of solutions to partial differential equations, maximum principles for elliptic equations of second order, for [classical solutions](#sec-classical-maximum-principles),
+for [weak solutions](#sec-maximum-principle-weak-solutions), and for [functions with weak derivatives of second order in $L^n$](#sec-aleksandrov-bakelman-pucci), and in the sub-area 35Jxx Elliptic equations and elliptic systems, [the Dirichlet problem](#sec-dirichlet-problem) for elliptic equations of second order, with weak solutions
+and Dirichlet's principle, and the regularity of the weak solutions [in the interior](#sec-interior-regularity) and [up to
+the boundary](#sec-boundary-regularity). Permanent tags assigned in this area begin
 with Z3.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
@@ -18,7 +20,7 @@ with its sub-areas and subjects. Solutions are sought in [Sobolev spaces](#sec-s
 in the area of functional analysis, and they are found by the methods of the calculus of variations, in [](#sec-direct-method) and
 [](#sec-variational-inequalities).
 
-**Conventions.** Equations are considered on open subsets of $\mathbb{R}^n$, and functions are real-valued. No regularity of the boundary is assumed.
+**Conventions.** Equations are considered on open subsets of $\mathbb{R}^n$, and functions are real-valued. No regularity of the boundary is assumed unless this is stated.
 
 ```{toctree}
 :maxdepth: 1
@@ -32,7 +34,7 @@ in the area of functional analysis, and they are found by the methods of the cal
 Gauss, Thomson, and Dirichlet solved boundary value problems by assuming that an integral has a minimum. According to Hilbert, Weierstrass was the first to see that
 this inference is inadmissible, and Hilbert gave a rigorous proof for potential functions on Riemann surfaces in a memoir of 1901, reprinted in 1904
 {cite:p}`Hilbert1904`. Stampacchia treated elliptic equations with discontinuous coefficients in 1965 {cite:p}`Stampacchia1965`, with weak solutions and boundary values in the
-sense of Sobolev spaces. The page gives its own history.
+sense of Sobolev spaces. The pages give their own histories.
 
 % formalisation-note
 

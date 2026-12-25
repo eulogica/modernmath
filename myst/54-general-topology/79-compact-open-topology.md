@@ -15,6 +15,9 @@ topological vector space form a space of the same kind ({prf:ref}`prop-compact-o
 The continuity of the evaluation map and the exponential law are the subject of [](#sec-exponential-law).
 Compact spaces and locally compact spaces need not be Hausdorff spaces.
 
+(sec-compact-open-subbases)=
+## Subbases and compact convergence
+
 :::{prf:definition} Compact-open topology
 :label: def-compact-open-topology
 
@@ -122,6 +125,9 @@ uniformly to $f$, so it converges locally uniformly to $f$. The converse holds f
 (3) If $X$ is compact, $N(f,X,V)\subseteq N(f,K,V)$ for all $K$ and $V$, so the sets $N(f,X,V)$ form a fundamental
 system of neighbourhoods of $f$. The last claim is {prf:ref}`prop-uniform-metric`(1).
 :::
+
+(sec-compact-open-products)=
+## Separation axioms, products, and restrictions
 
 :::{prf:proposition} Separation axioms
 :label: prop-compact-open-separation
@@ -291,6 +297,9 @@ $C_c(L,Y)$. This is a Hausdorff space ({prf:ref}`prop-compact-open-separation`),
 family tends to $f$.
 :::
 
+(sec-compact-open-metrizability)=
+## Metrizability
+
 :::{prf:theorem} Countability and metrizability
 :label: thm-compact-open-metrizable
 
@@ -361,6 +370,9 @@ $x\in K\setminus K_n$. The set $K_n$ is closed ({prf:ref}`thm-compact-sets-hausd
 function $f\colon X\to[0,1]$ with $f(x)=1$ and $f(y)=0$ for all $y\in K_n$. Then $f\in N_n$, but $|f(x)|=1$, a
 contradiction. So $K\subseteq K_n$.
 :::
+
+(sec-compact-open-groups)=
+## Groups and vector spaces of maps
 
 :::{prf:proposition} Groups, rings, and vector spaces of maps
 :label: prop-compact-open-algebra

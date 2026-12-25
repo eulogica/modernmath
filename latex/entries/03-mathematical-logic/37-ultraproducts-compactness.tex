@@ -17,7 +17,7 @@ Remark~\ref{rem:number-of-ultrafilters}). It then defines ultraproducts
 Example~\ref{ex:principal-ultraproduct}) and proves the theorem of Łoś
 (Lemma~\ref{lem:ultraproduct-terms}, Theorem~\ref{thm:los},
 Remark~\ref{rem:los-empty-factor}, Corollary~\ref{cor:ultrapower-elementary}, and
-Example~\ref{ex:ultraproduct-finite-fields}). The third part treats satisfiable
+Example~\ref{ex:ultraproduct-finite-fields}). The next two sections treat satisfiable
 theories (Proposition~\ref{prop:satisfiable-theories}), the compactness theorem
 (Theorem~\ref{thm:compactness-first-order} and Remark~\ref{rem:compactness-history}),
 its forms for consequences and for unions of theories
@@ -42,6 +42,8 @@ $x_j$ occur in $\varphi$. A theory is satisfiable if it has a nonempty model
 nonempty model of $T$ satisfies $\varphi$ under every assignment
 (Definition~\ref{def:semantic-consequence}). For a set $I$, $\mathcal{P}(I)$ is the set
 of its subsets.
+
+\subsection{Filters and ultrafilters}\label{sec:filters-ultrafilters}
 
 \begin{definition}[Filter, ultrafilter]\label{def:ultrafilter}
 \source{\cite[Definition~7.3]{Jech2003}; \cite[Definition~7.1]{Jech2003}}
@@ -324,6 +326,8 @@ intersection of finitely many of them and of the complements of finitely many ot
 nonempty.
 \end{remark}
 
+\subsection{Ultraproducts and Łoś's theorem}\label{sec:ultraproducts-los}
+
 \begin{lemma}\label{lem:ultraproduct-relation}
 \uses{def:ultrafilter, def:first-order-structure}
 Let $I$ be a set, $\mathcal{U}$ an ultrafilter on $I$, $(M_i)_{i\in I}$ a family of
@@ -521,6 +525,8 @@ that there are at least $n$ elements holds in $\mathbb{F}_p$ for all $p\geq n$, 
 $K$.
 \end{example}
 
+\subsection{The compactness theorem}\label{sec:compactness-theorem}
+
 \begin{proposition}\label{prop:satisfiable-theories}
 \uses{def:satisfiable-theory, def:semantic-consequence}
 Let $T$ and $T'$ be $L$-theories.
@@ -625,6 +631,8 @@ $K\neq\emptyset$ is used if $F$ is empty. So $\Delta$ is satisfiable in both cas
 $T$ is satisfiable by Theorem~\ref{thm:compactness-first-order}.
 \end{proof}
 
+\subsection{Large and nonstandard models}\label{sec:large-nonstandard-models}
+
 \begin{lemma}\label{lem:distinct-constants}
 \uses{def:satisfiable-theory, def:language-expansion, def:cardinality}
 Let $C$ be a set of distinct constants that do not belong to $L$, let $L(C)$ be $L$ with
@@ -726,6 +734,8 @@ holds in $\mathbb{N}$ if $c$ is interpreted by a number greater than all these $
 Theorem~\ref{thm:compactness-first-order}, $T$ has a model, and its reduct to $L$ is
 $M$.
 \end{example}
+
+\subsection{Complete and maximal theories}\label{sec:complete-maximal-theories}
 
 \begin{proposition}[Complete theories]\label{prop:complete-theories}
 \uses{def:complete-theory, def:semantic-consequence, def:elementary-equivalence,

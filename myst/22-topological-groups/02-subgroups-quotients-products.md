@@ -13,6 +13,9 @@ quotient by it; the quotient by the closure of the commutator subgroup is the
 largest Hausdorff abelian quotient. The metrizable case, for Polish groups, is in
 [](#sec-subgroups-quotients).
 
+(sec-topological-subgroups)=
+## Subgroups
+
 :::{prf:proposition} Subgroups
 :label: prop-topological-subgroups
 
@@ -196,6 +199,9 @@ Hausdorff group with a dense cyclic subgroup is abelian. The
 centraliser of every subset of $G$, and so the centre of $G$, is closed.
 :::
 
+(sec-quotients-strict-morphisms)=
+## Quotients and strict morphisms
+
 :::{prf:proposition} Quotient groups
 :label: prop-quotient-groups
 
@@ -351,6 +357,9 @@ irrational, $H/(H\cap N)$ is discrete while $(H+N)/N$ is not. It is a topologica
 when $N$ is compact and $H$ is closed.
 :::
 
+(sec-topological-short-exact-sequences)=
+## Short exact sequences
+
 :::{prf:definition} Short exact sequences
 :label: def-short-exact-sequence-topological-groups
 
@@ -408,6 +417,9 @@ $\{e_B\}$ is closed in $N$, and $N$ is closed in $B$, so $\{e_B\}$ is closed in
 $B$, and $B$ is Hausdorff ({prf:ref}`prop-quotient-groups`, for the
 trivial subgroup).
 :::
+
+(sec-topological-abelianisation)=
+## The topological abelianisation
 
 :::{prf:definition} Topological abelianisation
 :label: def-topological-abelianisation
@@ -503,6 +515,9 @@ circle group $\mathrm{SO}_2(\mathbb{R})$, hence dense in it
 $\mathrm{SO}_2(\mathbb{Q})$, which is closed in $G$, as the kernel of the
 determinant.
 :::
+
+(sec-products-inverse-limits)=
+## Products and inverse limits
 
 :::{prf:proposition} Products
 :label: prop-product-groups
