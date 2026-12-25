@@ -32,7 +32,8 @@ This page contains:
 The case $n=2$ is the upper half-plane model of [](#sec-hyperbolic-plane). As there, the distance is defined
 by a formula, so that this page needs only elementary geometry. That it is the distance of a Riemannian metric, whose sectional curvature is
 $-1$, is shown on [](#sec-hyperbolic-space-riemannian). The case $n=3$ is treated in more detail on
-[](#sec-hyperbolic-three-space).
+[](#sec-hyperbolic-three-space). The hyperboloid model, a sheet of a hyperboloid in $\mathbb{R}^{n+1}$, is defined in
+{prf:ref}`def-closed-hyperbolic-manifold`, for the study of hyperbolic manifolds.
 
 Throughout, $n\ge2$. A point of $\mathbb{R}^n$ is written $p=(x,t)$ with $x\in\mathbb{R}^{n-1}$ and $t\in\mathbb{R}$, and $|p|$
 is the Euclidean norm, so $|p|^2=|x|^2+t^2$. An *orthogonal* map of $\mathbb{R}^{n-1}$ is a linear map $A$ with $|Ax|=|x|$ for all $x$. The set
