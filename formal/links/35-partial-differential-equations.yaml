@@ -105,3 +105,186 @@ cor:poisson-equation:
       the solution operator on L²(Ω) for a bounded set Ω and any coercive
       form. The two estimates are not included.
     checked: 2026-12-24
+
+def:weak-solution-equation:
+  - decl: [TauCeti.PDE.energyFormH1]
+    source: tauceti
+    match: definition
+    note: >-
+      The bilinear form of the equation. The condition that energyFormH1 a b c
+      u v is the integral of fv for all v in H¹₀(Ω) is written out in the
+      theorems.
+    checked: 2026-12-25
+
+prop:caccioppoli-inequality:
+  - decl: [TauCeti.PDE.UniformlyEllipticOn.setIntegral_sq_mul_norm_gradient_sq_le_lowerOrder]
+    source: tauceti
+    match: partial
+    note: >-
+      For smooth functions ζ with compact support, which is contained in Ω or
+      arbitrary if u belongs to H¹₀(Ω). The constants are 8Λ²/λ², 4β²/λ² +
+      4γ/λ, and 4/λ, and the last integral is that of ζ²fu without the
+      absolute value.
+    checked: 2026-12-25
+
+cor:interior-gradient-estimate:
+  - decl: [TauCeti.PDE.exists_toReal_eLpNorm_gradient_le_of_thickening]
+    source: tauceti
+    match: general
+    note: >-
+      The estimate is C(δ‖f‖/λ + ‖u‖/δ), with the norms on the set of the
+      points at distance less than δ from ω. The constant depends only on n
+      and on a number M with Λ ≤ Mλ, δβ ≤ Mλ, and δ²γ ≤ Mλ.
+    checked: 2026-12-25
+
+lem:elliptic-difference-quotients:
+  - decl: [TauCeti.PDE.UniformlyEllipticOn.norm_gradient_differenceQuotient_le_of_lipschitzOnWith_of_mapsTo]
+    source: tauceti
+    match: partial
+    note: >-
+      On an open set that is mapped into itself by the translations, for u in
+      H¹₀(Ω) and Lipschitz coefficients, without the function ζ.
+    checked: 2026-12-25
+
+thm:interior-h2-regularity:
+  - decl: [TauCeti.PDE.UniformlyEllipticOn.exists_lowerOrder_eq_restrictL_and_norm_le_of_thickening, TauCeti.PDE.UniformlyEllipticOn.exists_lowerOrder_eq_restrictL_of_locallyLipschitzOn]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is the estimate for coefficients that are Lipschitz on the
+      set of the points at distance less than δ from ω, with a constant that
+      depends on δ as on the page. The second one is the existence of the
+      second derivatives for coefficients that are locally Lipschitz on Ω. The
+      equation almost everywhere is not part of these statements.
+    checked: 2026-12-25
+
+thm:interior-higher-regularity:
+  - decl: [TauCeti.PDE.UniformlyEllipticOn.exists_value_eq_value_restrictL_and_seminorm_le_of_thickening, TauCeti.PDE.UniformlyEllipticOn.exists_value_eq_value_restrictL_of_wkp_top, TauCeti.PDE.UniformlyEllipticOn.exists_norm_le_of_value_eq_value_restrictL_of_wkp_top]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is the theorem for coefficients a that are moreover
+      Lipschitz on Ω, with an estimate for the derivatives of each order. The
+      other two are for open sets ω with compact closure in Ω, without this
+      condition: the second one is the existence of the derivatives, and the
+      last one is the estimate, with a constant that depends on ω, Ω, and the
+      coefficients.
+    checked: 2026-12-25
+
+cor:smooth-weak-solutions:
+  - decl: [TauCeti.PDE.UniformlyEllipticOn.exists_contDiffOn_ae_eq_of_contDiffOn]
+    source: tauceti
+    match: general
+    note: >-
+      The right-hand side f need only agree near each point of Ω with
+      functions that have weak derivatives of all orders in L².
+    checked: 2026-12-25
+
+ex:transmission-no-second-derivatives:
+  - decl: [TauCeti.PDE.exists_energyFormH1_jumpCoefficient_eq_zero_not_exists_wkp_two, TauCeti.PDE.energyFormH1_jumpCoefficient_eq_zero, TauCeti.PDE.not_exists_wkp_two_value_ae_eq_jumpSolution]
+    source: tauceti
+    match: same
+    note: >-
+      In every dimension, for bounded open sets, and with derivatives in Lᵖ
+      for all 1 ≤ p < ∞ in the place of L².
+    checked: 2026-12-25
+
+def:boundary-class-ck:
+  - decl: [Set.HasC1GraphBoundary]
+    source: tauceti
+    match: partial
+    note: >-
+      The case k = 1, with a function γ on the whole hyperplane that has a
+      bounded derivative, and with a ball in the place of the cylinder. For
+      higher k the condition is written out in the theorems, there also with a
+      function on the whole hyperplane.
+    checked: 2026-12-25
+
+lem:smooth-boundary-flattening:
+  - decl: [TauCeti.exists_isChangeOfVariables_normalHalfSpace_of_contDiff]
+    source: tauceti
+    match: partial
+    note: >-
+      For a function γ on the whole hyperplane that is k times continuously
+      differentiable, with a convex open neighbourhood of 0 in the place of
+      the ball.
+    checked: 2026-12-25
+
+lem:elliptic-change-of-variables:
+  - decl: [TauCeti.PDE.energyFormH1_compL_eq_setIntegral, TauCeti.PDE.UniformlyEllipticOn.pullbackPrincipal, TauCeti.PDE.pullbackPrincipal, TauCeti.PDE.pullbackDrift, TauCeti.PDE.pullbackDensity]
+    source: tauceti
+    match: general
+    note: >-
+      The first one is the equation in the new coordinates, for maps that are
+      differentiable with bounded derivatives and Jacobian determinants
+      bounded below, and the second one is the ellipticity with explicit
+      constants. The last three are the new coefficients.
+    checked: 2026-12-25
+
+lem:tangential-difference-quotients:
+  - decl: [TauCeti.W1p.differenceQuotient_mem_w1p0Submodule, TauCeti.W1p.mem_w1p0Submodule_of_hasWeakLineDerivOn]
+    source: tauceti
+    match: partial
+    note: >-
+      The counterparts of items (3) and (4) for functions in W₀¹ᵖ(Ω), on open
+      sets that are mapped into themselves by the translations, such as a
+      half-space, and without the function η. In the second one the set is
+      convex.
+    checked: 2026-12-25
+
+thm:flat-boundary-regularity:
+  - decl: [TauCeti.PDE.UniformlyEllipticOn.exists_lowerOrder_eq_restrictL_of_halfSpace, TauCeti.PDE.UniformlyEllipticOn.exists_value_eq_value_restrictL_of_halfSpace, TauCeti.PDE.exists_lowerOrder_eq_restrictL_and_norm_le_of_halfSpace]
+    source: tauceti
+    match: partial
+    note: >-
+      For an open set that agrees with a half-space on an open set U, and the
+      part of it in an open set with compact closure in U. The first one is
+      the case k = 0 without the estimate. The other two are without terms of
+      lower order: the second one for all k, with coefficients that are k + 1
+      times continuously differentiable and without the estimate, and the last
+      one is the estimate for k = 0, with the norm of u in H¹.
+    checked: 2026-12-25
+
+thm:global-regularity:
+  - decl: [TauCeti.PDE.UniformlyEllipticOn.exists_lowerOrder_eq_and_norm_le_of_locallyLipschitz_fderiv_graph, TauCeti.PDE.UniformlyEllipticOn.exists_value_eq_value_of_contDiff_graph, TauCeti.PDE.UniformlyEllipticOn.exists_norm_le_norm_value_of_value_eq_value_of_contDiff_graph]
+    source: tauceti
+    match: partial
+    note: >-
+      For boundary values zero. The first one is the case k = 0, also for
+      boundaries that are graphs of functions with Lipschitz derivatives, with
+      the norm of u in H¹ in the estimate; the same file has the estimate with
+      the norm in L². The other two are the theorem for all k with the
+      estimate, for coefficients a that are k + 1 times, and b and c that are
+      k times continuously differentiable on a neighbourhood of the closure of
+      Ω. The constant depends on the coefficients.
+    checked: 2026-12-25
+
+cor:poisson-regularity:
+  - decl: [TauCeti.exists_firstOrder_mem_w1p0Submodule_and_trace_iteratedGradient_ae_eq_of_hasC11GraphBoundary, TauCeti.eq_zero_of_trace_iteratedGradient_eq_zero_of_hasC11GraphBoundary]
+    source: tauceti
+    match: partial
+    note: >-
+      The case k = 0, on sets whose boundary is given by graphs of functions
+      with Lipschitz derivatives, and for derivatives in Lᵖ with 1 < p < ∞.
+      The first one is that the map is surjective, and the second one that it
+      is injective.
+    checked: 2026-12-25
+
+cor:smooth-up-to-boundary:
+  - decl: [TauCeti.Wkp.exists_contDiffOn_closure_ae_eq_of_forall_wkp_of_contDiff_graph]
+    source: tauceti
+    match: related
+    note: >-
+      The last step of the proof near a boundary point: a function with weak
+      derivatives of all orders in L² on one side of a smooth graph agrees
+      almost everywhere with a function that is smooth up to the graph.
+    checked: 2026-12-25
+
+ex:reentrant-corner:
+  - decl: [TauCeti.PDE.slitSolution, TauCeti.PDE.harmonicOnNhd_slitSolution_slitUnitDisc, TauCeti.PDE.exists_w1p_value_ae_eq_slitSolution_iff]
+    source: tauceti
+    match: related
+    note: >-
+      The function s for the angle ω = 2π, on the unit disc without a radius.
+      It is harmonic and belongs to W¹ᵖ exactly for p < 4.
+    checked: 2026-12-25

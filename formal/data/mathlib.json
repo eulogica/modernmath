@@ -1346,6 +1346,38 @@
    "start": 110,
    "kind": "def"
   },
+  "Besicovitch.vitaliFamily": {
+   "file": "Mathlib/MeasureTheory/Covering/Besicovitch.lean",
+   "module": "Mathlib.MeasureTheory.Covering.Besicovitch",
+   "line": 1021,
+   "end": 1054,
+   "start": 1019,
+   "kind": "def"
+  },
+  "BesselPotentialSpace": {
+   "file": "Mathlib/Analysis/FunctionalSpaces/BesselPotentialSpace.lean",
+   "module": "Mathlib.Analysis.FunctionalSpaces.BesselPotentialSpace",
+   "line": 47,
+   "end": 53,
+   "start": 41,
+   "kind": "structure"
+  },
+  "BesselPotentialSpace.norm_fourier_toLp_eq": {
+   "file": "Mathlib/Analysis/FunctionalSpaces/BesselPotentialSpace.lean",
+   "module": "Mathlib.Analysis.FunctionalSpaces.BesselPotentialSpace",
+   "line": 276,
+   "end": 277,
+   "start": 276,
+   "kind": "theorem"
+  },
+  "BesselPotentialSpace.toLpₗᵢ": {
+   "file": "Mathlib/Analysis/FunctionalSpaces/BesselPotentialSpace.lean",
+   "module": "Mathlib.Analysis.FunctionalSpaces.BesselPotentialSpace",
+   "line": 250,
+   "end": 255,
+   "start": 249,
+   "kind": "def"
+  },
   "BinaryTree": {
    "file": "Mathlib/Data/Tree/Basic.lean",
    "module": "Mathlib.Data.Tree.Basic",
@@ -7299,6 +7331,14 @@
     "Q170058"
    ]
   },
+  "Continuous.aestronglyMeasurable": {
+   "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/AEStronglyMeasurable.lean",
+   "module": "Mathlib.MeasureTheory.Function.StronglyMeasurable.AEStronglyMeasurable",
+   "line": 241,
+   "end": 244,
+   "start": 238,
+   "kind": "theorem"
+  },
   "Continuous.clm_apply": {
    "file": "Mathlib/Analysis/Normed/Operator/BoundedLinearMaps.lean",
    "module": "Mathlib.Analysis.Normed.Operator.BoundedLinearMaps",
@@ -7337,6 +7377,14 @@
    "line": 115,
    "end": 117,
    "start": 115,
+   "kind": "theorem"
+  },
+  "Continuous.comp_aestronglyMeasurable₂": {
+   "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/AEStronglyMeasurable.lean",
+   "module": "Mathlib.MeasureTheory.Function.StronglyMeasurable.AEStronglyMeasurable",
+   "line": 269,
+   "end": 274,
+   "start": 267,
    "kind": "theorem"
   },
   "Continuous.connectedComponentsLift": {
@@ -7466,6 +7514,26 @@
    "end": 519,
    "start": 516,
    "kind": "theorem"
+  },
+  "Continuous.fourierInv_fourier_eq": {
+   "file": "Mathlib/Analysis/Fourier/Inversion.lean",
+   "module": "Mathlib.Analysis.Fourier.Inversion",
+   "line": 175,
+   "end": 179,
+   "start": 172,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q179467",
+     "Fourier theorem"
+    ],
+    [
+     "1000",
+     "Q3984053",
+     "Fourier inversion theorem"
+    ]
+   ]
   },
   "Continuous.generalLinearGroup_map": {
    "file": "Mathlib/Topology/Algebra/Group/Matrix.lean",
@@ -8366,6 +8434,22 @@
    "start": 81,
    "kind": "instance"
   },
+  "ContinuousLinearMap.integrable_comp": {
+   "file": "Mathlib/MeasureTheory/Function/L1Space/Integrable.lean",
+   "module": "Mathlib.MeasureTheory.Function.L1Space.Integrable",
+   "line": 1222,
+   "end": 1226,
+   "start": 1221,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.integral_comp_comm": {
+   "file": "Mathlib/MeasureTheory/Integral/Bochner/ContinuousLinearMap.lean",
+   "module": "Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap",
+   "line": 74,
+   "end": 75,
+   "start": 74,
+   "kind": "theorem"
+  },
   "ContinuousLinearMap.isClosed_range_iff_antilipschitz_of_injective": {
    "file": "Mathlib/Analysis/Normed/Operator/Banach.lean",
    "module": "Mathlib.Analysis.Normed.Operator.Banach",
@@ -8548,6 +8632,14 @@
    "end": 140,
    "start": 139,
    "kind": "alias"
+  },
+  "ContinuousLinearMap.memLp_of_bilin": {
+   "file": "Mathlib/MeasureTheory/Function/Holder.lean",
+   "module": "Mathlib.MeasureTheory.Function.Holder",
+   "line": 57,
+   "end": 60,
+   "start": 57,
+   "kind": "theorem"
   },
   "ContinuousLinearMap.mem_invtSubmodule_adjoint_iff": {
    "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
@@ -10234,6 +10326,14 @@
    "line": 759,
    "end": 762,
    "start": 756,
+   "kind": "theorem"
+  },
+  "Convex.set_average_mem": {
+   "file": "Mathlib/Analysis/Convex/Integral.lean",
+   "module": "Mathlib.Analysis.Convex.Integral",
+   "line": 94,
+   "end": 98,
+   "start": 91,
    "kind": "theorem"
   },
   "Convex.toWeakSpace_closure": {
@@ -20100,6 +20200,14 @@
    "start": 48,
    "kind": "inductive"
   },
+  "FourierTransform.fourierCLE": {
+   "file": "Mathlib/Analysis/Fourier/Notation.lean",
+   "module": "Mathlib.Analysis.Fourier.Notation",
+   "line": 257,
+   "end": 258,
+   "start": 256,
+   "kind": "def"
+  },
   "FrechetUrysohnSpace": {
    "file": "Mathlib/Topology/Defs/Sequences.lean",
    "module": "Mathlib.Topology.Defs.Sequences",
@@ -20223,6 +20331,22 @@
    "end": 45,
    "start": 39,
    "kind": "theorem"
+  },
+  "Function.HasTemperateGrowth": {
+   "file": "Mathlib/Analysis/Distribution/TemperateGrowth.lean",
+   "module": "Mathlib.Analysis.Distribution.TemperateGrowth",
+   "line": 38,
+   "end": 39,
+   "start": 35,
+   "kind": "def"
+  },
+  "Function.HasTemperateGrowth.toTemperedDistribution": {
+   "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+   "module": "Mathlib.Analysis.Distribution.TemperedDistribution",
+   "line": 99,
+   "end": 100,
+   "start": 97,
+   "kind": "def"
   },
   "Function.Injective.IsLocallyInjective": {
    "file": "Mathlib/Topology/SeparatedMap.lean",
@@ -30271,6 +30395,22 @@
    "start": 74,
    "kind": "instance"
   },
+  "IsUnifLocDoublingMeasure.ae_tendsto_average": {
+   "file": "Mathlib/MeasureTheory/Covering/DensityTheorem.lean",
+   "module": "Mathlib.MeasureTheory.Covering.DensityTheorem",
+   "line": 159,
+   "end": 165,
+   "start": 157,
+   "kind": "theorem"
+  },
+  "IsUnifLocDoublingMeasure.ae_tendsto_average_norm_sub": {
+   "file": "Mathlib/MeasureTheory/Covering/DensityTheorem.lean",
+   "module": "Mathlib.MeasureTheory.Covering.DensityTheorem",
+   "line": 150,
+   "end": 155,
+   "start": 148,
+   "kind": "theorem"
+  },
   "IsUniformAddGroup": {
    "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
    "module": "Mathlib.Topology.Algebra.IsUniformGroup.Defs",
@@ -35743,6 +35883,22 @@
    "start": 290,
    "kind": "theorem"
   },
+  "MeasureTheory.AEFinStronglyMeasurable": {
+   "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/AEStronglyMeasurable.lean",
+   "module": "Mathlib.MeasureTheory.Function.StronglyMeasurable.AEStronglyMeasurable",
+   "line": 83,
+   "end": 85,
+   "start": 81,
+   "kind": "def"
+  },
+  "MeasureTheory.AEStronglyMeasurable": {
+   "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/AEStronglyMeasurable.lean",
+   "module": "Mathlib.MeasureTheory.Function.StronglyMeasurable.AEStronglyMeasurable",
+   "line": 68,
+   "end": 70,
+   "start": 62,
+   "kind": "def"
+  },
   "MeasureTheory.AnalyticSet": {
    "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
    "module": "Mathlib.MeasureTheory.Constructions.Polish.Basic",
@@ -35807,6 +35963,32 @@
    "start": 366,
    "kind": "lemma"
   },
+  "MeasureTheory.Integrable": {
+   "file": "Mathlib/MeasureTheory/Function/L1Space/Integrable.lean",
+   "module": "Mathlib.MeasureTheory.Function.L1Space.Integrable",
+   "line": 57,
+   "end": 59,
+   "start": 54,
+   "kind": "def",
+   "wikidata": [
+    "Q3153745"
+   ]
+  },
+  "MeasureTheory.Integrable.fourierInv_fourier_eq": {
+   "file": "Mathlib/Analysis/Fourier/Inversion.lean",
+   "module": "Mathlib.Analysis.Fourier.Inversion",
+   "line": 166,
+   "end": 170,
+   "start": 163,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q179467",
+     "Fourier theorem"
+    ]
+   ]
+  },
   "MeasureTheory.IsZeroOneMeasure": {
    "file": "Mathlib/MeasureTheory/Measure/Typeclasses/ZeroOne.lean",
    "module": "Mathlib.MeasureTheory.Measure.Typeclasses.ZeroOne",
@@ -35839,6 +36021,65 @@
    "start": 136,
    "kind": "theorem"
   },
+  "MeasureTheory.LocallyIntegrableOn": {
+   "file": "Mathlib/MeasureTheory/Function/LocallyIntegrable.lean",
+   "module": "Mathlib.MeasureTheory.Function.LocallyIntegrable",
+   "line": 50,
+   "end": 51,
+   "start": 43,
+   "kind": "def"
+  },
+  "MeasureTheory.Lp": {
+   "file": "Mathlib/MeasureTheory/Function/LpSpace/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Function.LpSpace.Basic",
+   "line": 89,
+   "end": 99,
+   "start": 88,
+   "kind": "def"
+  },
+  "MeasureTheory.Lp.compMeasurePreserving_continuous": {
+   "file": "Mathlib/MeasureTheory/Function/LpSpace/ContinuousCompMeasurePreserving.lean",
+   "module": "Mathlib.MeasureTheory.Function.LpSpace.ContinuousCompMeasurePreserving",
+   "line": 54,
+   "end": 70,
+   "start": 46,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Lp.dense_hasCompactSupport_contDiff": {
+   "file": "Mathlib/Analysis/Normed/Lp/SmoothApprox.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.SmoothApprox",
+   "line": 104,
+   "end": 118,
+   "start": 104,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Lp.fourierTransformₗᵢ": {
+   "file": "Mathlib/Analysis/Fourier/LpSpace.lean",
+   "module": "Mathlib.Analysis.Fourier.LpSpace",
+   "line": 49,
+   "end": 54,
+   "start": 47,
+   "kind": "def",
+   "wikidata": [
+    "Q6520159"
+   ]
+  },
+  "MeasureTheory.Lp.fourier_toTemperedDistribution_eq": {
+   "file": "Mathlib/Analysis/Fourier/LpSpace.lean",
+   "module": "Mathlib.Analysis.Fourier.LpSpace",
+   "line": 119,
+   "end": 128,
+   "start": 118,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Lp.inner_fourier_eq": {
+   "file": "Mathlib/Analysis/Fourier/LpSpace.lean",
+   "module": "Mathlib.Analysis.Fourier.LpSpace",
+   "line": 92,
+   "end": 93,
+   "start": 91,
+   "kind": "theorem"
+  },
   "MeasureTheory.Lp.instCompleteSpace": {
    "file": "Mathlib/MeasureTheory/Function/LpSpace/Complete.lean",
    "module": "Mathlib.MeasureTheory.Function.LpSpace.Complete",
@@ -35846,6 +36087,54 @@
    "end": 389,
    "start": 386,
    "kind": "instance"
+  },
+  "MeasureTheory.Lp.ker_toTemperedDistributionCLM_eq_bot": {
+   "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+   "module": "Mathlib.Analysis.Distribution.TemperedDistribution",
+   "line": 216,
+   "end": 228,
+   "start": 216,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Lp.norm_fourier_eq": {
+   "file": "Mathlib/Analysis/Fourier/LpSpace.lean",
+   "module": "Mathlib.Analysis.Fourier.LpSpace",
+   "line": 88,
+   "end": 89,
+   "start": 86,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Lp.simpleFunc.denseRange": {
+   "file": "Mathlib/MeasureTheory/Function/SimpleFuncDenseLp.lean",
+   "module": "Mathlib.MeasureTheory.Function.SimpleFuncDenseLp",
+   "line": 700,
+   "end": 702,
+   "start": 700,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Lp.toTemperedDistribution": {
+   "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+   "module": "Mathlib.Analysis.Distribution.TemperedDistribution",
+   "line": 161,
+   "end": 166,
+   "start": 160,
+   "kind": "def"
+  },
+  "MeasureTheory.Lp.toTemperedDistributionCLM": {
+   "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+   "module": "Mathlib.Analysis.Distribution.TemperedDistribution",
+   "line": 196,
+   "end": 208,
+   "start": 195,
+   "kind": "def"
+  },
+  "MeasureTheory.Lp.toTemperedDistribution_apply": {
+   "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+   "module": "Mathlib.Analysis.Distribution.TemperedDistribution",
+   "line": 170,
+   "end": 177,
+   "start": 169,
+   "kind": "theorem"
   },
   "MeasureTheory.MeasurablySeparable": {
    "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
@@ -35926,6 +36215,78 @@
    "start": 563,
    "kind": "instance"
   },
+  "MeasureTheory.MemLp": {
+   "file": "Mathlib/MeasureTheory/Function/LpSeminorm/Defs.lean",
+   "module": "Mathlib.MeasureTheory.Function.LpSeminorm.Defs",
+   "line": 168,
+   "end": 169,
+   "start": 166,
+   "kind": "def"
+  },
+  "MeasureTheory.SimpleFunc": {
+   "file": "Mathlib/MeasureTheory/Function/SimpleFunc.lean",
+   "module": "Mathlib.MeasureTheory.Function.SimpleFunc",
+   "line": 47,
+   "end": 51,
+   "start": 44,
+   "kind": "structure"
+  },
+  "MeasureTheory.SimpleFunc.edist_approxOn_le": {
+   "file": "Mathlib/MeasureTheory/Function/SimpleFuncDense.lean",
+   "module": "Mathlib.MeasureTheory.Function.SimpleFuncDense",
+   "line": 172,
+   "end": 174,
+   "start": 172,
+   "kind": "theorem"
+  },
+  "MeasureTheory.SimpleFunc.integral": {
+   "file": "Mathlib/MeasureTheory/Integral/Bochner/L1.lean",
+   "module": "Mathlib.MeasureTheory.Integral.Bochner.L1",
+   "line": 193,
+   "end": 194,
+   "start": 191,
+   "kind": "def"
+  },
+  "MeasureTheory.SimpleFunc.norm_approxOn_zero_le": {
+   "file": "Mathlib/MeasureTheory/Function/SimpleFuncDenseLp.lean",
+   "module": "Mathlib.MeasureTheory.Function.SimpleFuncDenseLp",
+   "line": 86,
+   "end": 90,
+   "start": 86,
+   "kind": "theorem"
+  },
+  "MeasureTheory.SimpleFunc.tendsto_approxOn": {
+   "file": "Mathlib/MeasureTheory/Function/SimpleFuncDense.lean",
+   "module": "Mathlib.MeasureTheory.Function.SimpleFuncDense",
+   "line": 154,
+   "end": 164,
+   "start": 154,
+   "kind": "theorem"
+  },
+  "MeasureTheory.StronglyMeasurable": {
+   "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Function.StronglyMeasurable.Basic",
+   "line": 65,
+   "end": 66,
+   "start": 63,
+   "kind": "def"
+  },
+  "MeasureTheory.TendstoInMeasure.exists_seq_tendsto_ae": {
+   "file": "Mathlib/MeasureTheory/Function/ConvergenceInMeasure.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConvergenceInMeasure",
+   "line": 270,
+   "end": 315,
+   "start": 268,
+   "kind": "theorem"
+  },
+  "MeasureTheory.ae_eq_zero_of_forall_setIntegral_eq_of_sigmaFinite": {
+   "file": "Mathlib/MeasureTheory/Function/AEEqOfIntegral.lean",
+   "module": "Mathlib.MeasureTheory.Function.AEEqOfIntegral",
+   "line": 257,
+   "end": 268,
+   "start": 257,
+   "kind": "theorem"
+  },
   "MeasureTheory.analyticSet_iff_exists_polishSpace_range": {
    "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
    "module": "Mathlib.MeasureTheory.Constructions.Polish.Basic",
@@ -35942,6 +36303,14 @@
    "start": 890,
    "kind": "theorem"
   },
+  "MeasureTheory.eLpNorm": {
+   "file": "Mathlib/MeasureTheory/Function/LpSeminorm/Defs.lean",
+   "module": "Mathlib.MeasureTheory.Function.LpSeminorm.Defs",
+   "line": 97,
+   "end": 102,
+   "start": 93,
+   "kind": "def"
+  },
   "MeasureTheory.eLpNorm_le_eLpNorm_fderiv_of_eq": {
    "file": "Mathlib/Analysis/FunctionalSpaces/SobolevInequality.lean",
    "module": "Mathlib.Analysis.FunctionalSpaces.SobolevInequality",
@@ -35956,6 +36325,14 @@
    "line": 440,
    "end": 449,
    "start": 436,
+   "kind": "theorem"
+  },
+  "MeasureTheory.eLpNorm_le_eNorm_mul_eLpNorm_mul_eLpNorm": {
+   "file": "Mathlib/MeasureTheory/Function/Holder.lean",
+   "module": "Mathlib.MeasureTheory.Function.Holder",
+   "line": 44,
+   "end": 48,
+   "start": 44,
    "kind": "theorem"
   },
   "MeasureTheory.embeddingReal": {
@@ -35982,12 +36359,60 @@
    "start": 45,
    "kind": "theorem"
   },
+  "MeasureTheory.hasFiniteIntegral_of_dominated_convergence": {
+   "file": "Mathlib/MeasureTheory/Function/L1Space/HasFiniteIntegral.lean",
+   "module": "Mathlib.MeasureTheory.Function.L1Space.HasFiniteIntegral",
+   "line": 413,
+   "end": 426,
+   "start": 413,
+   "kind": "theorem"
+  },
+  "MeasureTheory.hasSum_integral_iUnion": {
+   "file": "Mathlib/MeasureTheory/Integral/Bochner/Set.lean",
+   "module": "Mathlib.MeasureTheory.Integral.Bochner.Set",
+   "line": 321,
+   "end": 326,
+   "start": 321,
+   "kind": "theorem"
+  },
+  "MeasureTheory.integrable_norm_iff": {
+   "file": "Mathlib/MeasureTheory/Function/L1Space/Integrable.lean",
+   "module": "Mathlib.MeasureTheory.Function.L1Space.Integrable",
+   "line": 638,
+   "end": 640,
+   "start": 638,
+   "kind": "theorem"
+  },
+  "MeasureTheory.integral": {
+   "file": "Mathlib/MeasureTheory/Integral/Bochner/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+   "line": 157,
+   "end": 160,
+   "start": 156,
+   "kind": "def"
+  },
+  "MeasureTheory.integral_add": {
+   "file": "Mathlib/MeasureTheory/Integral/Bochner/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+   "line": 238,
+   "end": 241,
+   "start": 238,
+   "kind": "theorem"
+  },
   "MeasureTheory.integral_biUnion_eq_sum_powerset": {
    "file": "Mathlib/MeasureTheory/Integral/Bochner/Set.lean",
    "module": "Mathlib.MeasureTheory.Integral.Bochner.Set",
    "line": 199,
    "end": 222,
    "start": 195,
+   "kind": "theorem"
+  },
+  "MeasureTheory.integral_smul": {
+   "file": "Mathlib/MeasureTheory/Integral/Bochner/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+   "line": 274,
+   "end": 277,
+   "start": 269,
    "kind": "theorem"
   },
   "MeasureTheory.isClopenable_iff_measurableSet": {
@@ -36068,6 +36493,45 @@
    "line": 674,
    "end": 715,
    "start": 669,
+   "kind": "theorem"
+  },
+  "MeasureTheory.norm_integral_le_integral_norm": {
+   "file": "Mathlib/MeasureTheory/Integral/Bochner/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+   "line": 981,
+   "end": 989,
+   "start": 981,
+   "kind": "theorem"
+  },
+  "MeasureTheory.tendstoInMeasure_of_tendsto_Lp": {
+   "file": "Mathlib/MeasureTheory/Function/ConvergenceInMeasure.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConvergenceInMeasure",
+   "line": 458,
+   "end": 462,
+   "start": 457,
+   "kind": "theorem"
+  },
+  "MeasureTheory.tendsto_integral_of_dominated_convergence": {
+   "file": "Mathlib/MeasureTheory/Integral/DominatedConvergence.lean",
+   "module": "Mathlib.MeasureTheory.Integral.DominatedConvergence",
+   "line": 58,
+   "end": 65,
+   "start": 53,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q1067156",
+     "Dominated convergence theorem"
+    ]
+   ]
+  },
+  "MeasureTheory.tendsto_lintegral_norm_of_dominated_convergence": {
+   "file": "Mathlib/MeasureTheory/Function/L1Space/HasFiniteIntegral.lean",
+   "module": "Mathlib.MeasureTheory.Function.L1Space.HasFiniteIntegral",
+   "line": 429,
+   "end": 476,
+   "start": 428,
    "kind": "theorem"
   },
   "MemHolder": {
@@ -49761,6 +50225,14 @@
    "start": 59,
    "kind": "theorem"
   },
+  "Real.Lp.fourierTransformCLM": {
+   "file": "Mathlib/Analysis/Fourier/FourierTransform.lean",
+   "module": "Mathlib.Analysis.Fourier.FourierTransform",
+   "line": 536,
+   "end": 566,
+   "start": 534,
+   "kind": "def"
+  },
   "Real.ball_eq_Ioo": {
    "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
    "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
@@ -49849,6 +50321,30 @@
    "start": 87,
    "kind": "theorem"
   },
+  "Real.fourier_eq": {
+   "file": "Mathlib/Analysis/Fourier/FourierTransform.lean",
+   "module": "Mathlib.Analysis.Fourier.FourierTransform",
+   "line": 434,
+   "end": 435,
+   "start": 434,
+   "kind": "lemma"
+  },
+  "Real.fourier_iteratedFDeriv": {
+   "file": "Mathlib/Analysis/Fourier/FourierTransformDeriv.lean",
+   "module": "Mathlib.Analysis.Fourier.FourierTransformDeriv",
+   "line": 723,
+   "end": 728,
+   "start": 721,
+   "kind": "theorem"
+  },
+  "Real.fourier_mul_convolution_eq": {
+   "file": "Mathlib/Analysis/Fourier/Convolution.lean",
+   "module": "Mathlib.Analysis.Fourier.Convolution",
+   "line": 122,
+   "end": 125,
+   "start": 118,
+   "kind": "theorem"
+  },
   "Real.fromBinary": {
    "file": "Mathlib/Topology/MetricSpace/HausdorffAlexandroff.lean",
    "module": "Mathlib.Topology.MetricSpace.HausdorffAlexandroff",
@@ -49881,6 +50377,14 @@
    "start": 27,
    "kind": "instance"
   },
+  "Real.instFourierTransform": {
+   "file": "Mathlib/Analysis/Fourier/FourierTransform.lean",
+   "module": "Mathlib.Analysis.Fourier.FourierTransform",
+   "line": 428,
+   "end": 429,
+   "start": 428,
+   "kind": "instance"
+  },
   "Real.instIsOrderBornology": {
    "file": "Mathlib/Topology/Bornology/Real.lean",
    "module": "Mathlib.Topology.Bornology.Real",
@@ -49911,6 +50415,22 @@
    "line": 34,
    "end": 44,
    "start": 34,
+   "kind": "theorem"
+  },
+  "Real.iteratedFDeriv_fourier": {
+   "file": "Mathlib/Analysis/Fourier/FourierTransformDeriv.lean",
+   "module": "Mathlib.Analysis.Fourier.FourierTransformDeriv",
+   "line": 715,
+   "end": 719,
+   "start": 713,
+   "kind": "theorem"
+  },
+  "Real.norm_fourier_le_integral_norm": {
+   "file": "Mathlib/Analysis/Fourier/FourierTransform.lean",
+   "module": "Mathlib.Analysis.Fourier.FourierTransform",
+   "line": 441,
+   "end": 443,
+   "start": 441,
    "kind": "theorem"
   },
   "Real.subfield_eq_of_closed": {
@@ -50368,6 +50888,110 @@
    "end": 718,
    "start": 717,
    "kind": "theorem"
+  },
+  "SchwartzMap": {
+   "file": "Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean",
+   "module": "Mathlib.Analysis.Distribution.SchwartzSpace.Basic",
+   "line": 75,
+   "end": 81,
+   "start": 73,
+   "kind": "structure"
+  },
+  "SchwartzMap.denseRange_toLpCLM": {
+   "file": "Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean",
+   "module": "Mathlib.Analysis.Distribution.SchwartzSpace.Basic",
+   "line": 1405,
+   "end": 1418,
+   "start": 1404,
+   "kind": "theorem"
+  },
+  "SchwartzMap.dense_hasCompactSupport": {
+   "file": "Mathlib/Analysis/Distribution/SchwartzSpace/CompactSupport.lean",
+   "module": "Mathlib.Analysis.Distribution.SchwartzSpace.CompactSupport",
+   "line": 108,
+   "end": 117,
+   "start": 107,
+   "kind": "theorem"
+  },
+  "SchwartzMap.fderivCLM": {
+   "file": "Mathlib/Analysis/Distribution/SchwartzSpace/Deriv.lean",
+   "module": "Mathlib.Analysis.Distribution.SchwartzSpace.Deriv",
+   "line": 88,
+   "end": 89,
+   "start": 87,
+   "kind": "def"
+  },
+  "SchwartzMap.fourierTransformCLM": {
+   "file": "Mathlib/Analysis/Distribution/SchwartzSpace/Fourier.lean",
+   "module": "Mathlib.Analysis.Distribution.SchwartzSpace.Fourier",
+   "line": 53,
+   "end": 54,
+   "start": 48,
+   "kind": "def"
+  },
+  "SchwartzMap.fourier_lineDerivOp_eq": {
+   "file": "Mathlib/Analysis/Distribution/SchwartzSpace/Fourier.lean",
+   "module": "Mathlib.Analysis.Distribution.SchwartzSpace.Fourier",
+   "line": 197,
+   "end": 202,
+   "start": 195,
+   "kind": "theorem"
+  },
+  "SchwartzMap.instFourierInvPair": {
+   "file": "Mathlib/Analysis/Distribution/SchwartzSpace/Fourier.lean",
+   "module": "Mathlib.Analysis.Distribution.SchwartzSpace.Fourier",
+   "line": 139,
+   "end": 144,
+   "start": 139,
+   "kind": "instance"
+  },
+  "SchwartzMap.instFourierPair": {
+   "file": "Mathlib/Analysis/Distribution/SchwartzSpace/Fourier.lean",
+   "module": "Mathlib.Analysis.Distribution.SchwartzSpace.Fourier",
+   "line": 132,
+   "end": 137,
+   "start": 132,
+   "kind": "instance"
+  },
+  "SchwartzMap.lineDerivOp_fourier_eq": {
+   "file": "Mathlib/Analysis/Distribution/SchwartzSpace/Fourier.lean",
+   "module": "Mathlib.Analysis.Distribution.SchwartzSpace.Fourier",
+   "line": 186,
+   "end": 193,
+   "start": 184,
+   "kind": "theorem"
+  },
+  "SchwartzMap.memSobolev": {
+   "file": "Mathlib/Analysis/Distribution/Sobolev.lean",
+   "module": "Mathlib.Analysis.Distribution.Sobolev",
+   "line": 205,
+   "end": 212,
+   "start": 204,
+   "kind": "theorem"
+  },
+  "SchwartzMap.smulLeftCLM": {
+   "file": "Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean",
+   "module": "Mathlib.Analysis.Distribution.SchwartzSpace.Basic",
+   "line": 738,
+   "end": 741,
+   "start": 736,
+   "kind": "def"
+  },
+  "SchwartzMap.smulLeftCLM_apply": {
+   "file": "Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean",
+   "module": "Mathlib.Analysis.Distribution.SchwartzSpace.Basic",
+   "line": 743,
+   "end": 745,
+   "start": 743,
+   "kind": "theorem"
+  },
+  "SchwartzMap.toLpCLM": {
+   "file": "Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean",
+   "module": "Mathlib.Analysis.Distribution.SchwartzSpace.Basic",
+   "line": 1388,
+   "end": 1390,
+   "start": 1387,
+   "kind": "def"
   },
   "ScottContinuous": {
    "file": "Mathlib/Order/ScottContinuity.lean",
@@ -56890,6 +57514,238 @@
    "end": 134,
    "start": 133,
    "kind": "instance"
+  },
+  "TemperedDistribution": {
+   "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+   "module": "Mathlib.Analysis.Distribution.TemperedDistribution",
+   "line": 54,
+   "end": 54,
+   "start": 52,
+   "kind": "abbrev"
+  },
+  "TemperedDistribution.MemSobolev": {
+   "file": "Mathlib/Analysis/Distribution/Sobolev.lean",
+   "module": "Mathlib.Analysis.Distribution.Sobolev",
+   "line": 153,
+   "end": 155,
+   "start": 149,
+   "kind": "def"
+  },
+  "TemperedDistribution.MemSobolev.lineDerivOp": {
+   "file": "Mathlib/Analysis/Distribution/Sobolev.lean",
+   "module": "Mathlib.Analysis.Distribution.Sobolev",
+   "line": 320,
+   "end": 345,
+   "start": 319,
+   "kind": "theorem"
+  },
+  "TemperedDistribution.besselPotential": {
+   "file": "Mathlib/Analysis/Distribution/Sobolev.lean",
+   "module": "Mathlib.Analysis.Distribution.Sobolev",
+   "line": 73,
+   "end": 74,
+   "start": 68,
+   "kind": "def"
+  },
+  "TemperedDistribution.besselPotential_besselPotential_apply": {
+   "file": "Mathlib/Analysis/Distribution/Sobolev.lean",
+   "module": "Mathlib.Analysis.Distribution.Sobolev",
+   "line": 83,
+   "end": 94,
+   "start": 82,
+   "kind": "theorem"
+  },
+  "TemperedDistribution.delta": {
+   "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+   "module": "Mathlib.Analysis.Distribution.TemperedDistribution",
+   "line": 578,
+   "end": 580,
+   "start": 577,
+   "kind": "def"
+  },
+  "TemperedDistribution.delta_apply": {
+   "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+   "module": "Mathlib.Analysis.Distribution.TemperedDistribution",
+   "line": 583,
+   "end": 584,
+   "start": 582,
+   "kind": "theorem"
+  },
+  "TemperedDistribution.fourierInv_apply": {
+   "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+   "module": "Mathlib.Analysis.Distribution.TemperedDistribution",
+   "line": 498,
+   "end": 498,
+   "start": 497,
+   "kind": "theorem"
+  },
+  "TemperedDistribution.fourierMultiplierCLM": {
+   "file": "Mathlib/Analysis/Distribution/FourierMultiplier.lean",
+   "module": "Mathlib.Analysis.Distribution.FourierMultiplier",
+   "line": 144,
+   "end": 145,
+   "start": 143,
+   "kind": "def"
+  },
+  "TemperedDistribution.fourierMultiplierCLM_apply": {
+   "file": "Mathlib/Analysis/Distribution/FourierMultiplier.lean",
+   "module": "Mathlib.Analysis.Distribution.FourierMultiplier",
+   "line": 147,
+   "end": 149,
+   "start": 147,
+   "kind": "theorem"
+  },
+  "TemperedDistribution.fourierMultiplierCLM_apply_apply": {
+   "file": "Mathlib/Analysis/Distribution/FourierMultiplier.lean",
+   "module": "Mathlib.Analysis.Distribution.FourierMultiplier",
+   "line": 152,
+   "end": 154,
+   "start": 151,
+   "kind": "theorem"
+  },
+  "TemperedDistribution.fourierMultiplierCLM_const": {
+   "file": "Mathlib/Analysis/Distribution/FourierMultiplier.lean",
+   "module": "Mathlib.Analysis.Distribution.FourierMultiplier",
+   "line": 157,
+   "end": 160,
+   "start": 156,
+   "kind": "theorem"
+  },
+  "TemperedDistribution.fourierMultiplierCLM_fourierMultiplierCLM_apply": {
+   "file": "Mathlib/Analysis/Distribution/FourierMultiplier.lean",
+   "module": "Mathlib.Analysis.Distribution.FourierMultiplier",
+   "line": 162,
+   "end": 166,
+   "start": 162,
+   "kind": "theorem"
+  },
+  "TemperedDistribution.fourierMultiplierCLM_toTemperedDistributionCLM_eq": {
+   "file": "Mathlib/Analysis/Distribution/FourierMultiplier.lean",
+   "module": "Mathlib.Analysis.Distribution.FourierMultiplier",
+   "line": 191,
+   "end": 196,
+   "start": 191,
+   "kind": "theorem"
+  },
+  "TemperedDistribution.fourier_apply": {
+   "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+   "module": "Mathlib.Analysis.Distribution.TemperedDistribution",
+   "line": 483,
+   "end": 483,
+   "start": 482,
+   "kind": "theorem"
+  },
+  "TemperedDistribution.fourier_delta_zero": {
+   "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+   "module": "Mathlib.Analysis.Distribution.TemperedDistribution",
+   "line": 604,
+   "end": 606,
+   "start": 601,
+   "kind": "theorem"
+  },
+  "TemperedDistribution.fourier_lineDerivOp_eq": {
+   "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+   "module": "Mathlib.Analysis.Distribution.TemperedDistribution",
+   "line": 545,
+   "end": 549,
+   "start": 543,
+   "kind": "theorem"
+  },
+  "TemperedDistribution.instContinuousFourier": {
+   "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+   "module": "Mathlib.Analysis.Distribution.TemperedDistribution",
+   "line": 479,
+   "end": 480,
+   "start": 479,
+   "kind": "instance"
+  },
+  "TemperedDistribution.instContinuousFourierInv": {
+   "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+   "module": "Mathlib.Analysis.Distribution.TemperedDistribution",
+   "line": 494,
+   "end": 495,
+   "start": 494,
+   "kind": "instance"
+  },
+  "TemperedDistribution.instFourierPair": {
+   "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+   "module": "Mathlib.Analysis.Distribution.TemperedDistribution",
+   "line": 500,
+   "end": 501,
+   "start": 500,
+   "kind": "instance"
+  },
+  "TemperedDistribution.instFourierPairInv": {
+   "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+   "module": "Mathlib.Analysis.Distribution.TemperedDistribution",
+   "line": 503,
+   "end": 504,
+   "start": 503,
+   "kind": "instance"
+  },
+  "TemperedDistribution.lineDerivOp_apply_apply": {
+   "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+   "module": "Mathlib.Analysis.Distribution.TemperedDistribution",
+   "line": 368,
+   "end": 369,
+   "start": 367,
+   "kind": "theorem"
+  },
+  "TemperedDistribution.lineDerivOp_fourier_eq": {
+   "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+   "module": "Mathlib.Analysis.Distribution.TemperedDistribution",
+   "line": 537,
+   "end": 541,
+   "start": 535,
+   "kind": "theorem"
+  },
+  "TemperedDistribution.lineDeriv_eq_fourierMultiplierCLM": {
+   "file": "Mathlib/Analysis/Distribution/FourierMultiplier.lean",
+   "module": "Mathlib.Analysis.Distribution.FourierMultiplier",
+   "line": 202,
+   "end": 205,
+   "start": 202,
+   "kind": "theorem"
+  },
+  "TemperedDistribution.memSobolev_besselPotential_iff": {
+   "file": "Mathlib/Analysis/Distribution/Sobolev.lean",
+   "module": "Mathlib.Analysis.Distribution.Sobolev",
+   "line": 200,
+   "end": 202,
+   "start": 199,
+   "kind": "theorem"
+  },
+  "TemperedDistribution.memSobolev_iff_exists_smulLeftCLM_fourier": {
+   "file": "Mathlib/Analysis/Distribution/Sobolev.lean",
+   "module": "Mathlib.Analysis.Distribution.Sobolev",
+   "line": 222,
+   "end": 235,
+   "start": 220,
+   "kind": "theorem"
+  },
+  "TemperedDistribution.memSobolev_zero_iff": {
+   "file": "Mathlib/Analysis/Distribution/Sobolev.lean",
+   "module": "Mathlib.Analysis.Distribution.Sobolev",
+   "line": 157,
+   "end": 159,
+   "start": 157,
+   "kind": "theorem"
+  },
+  "TemperedDistribution.smulLeftCLM": {
+   "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+   "module": "Mathlib.Analysis.Distribution.TemperedDistribution",
+   "line": 249,
+   "end": 250,
+   "start": 248,
+   "kind": "def"
+  },
+  "TemperedDistribution.smulLeftCLM_apply_apply": {
+   "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+   "module": "Mathlib.Analysis.Distribution.TemperedDistribution",
+   "line": 253,
+   "end": 255,
+   "start": 252,
+   "kind": "theorem"
   },
   "TendstoLocallyUniformly": {
    "file": "Mathlib/Topology/UniformSpace/LocallyUniformConvergence.lean",
@@ -64174,6 +65030,30 @@
    "start": 748,
    "kind": "instance"
   },
+  "VectorFourier.fourierIntegral_comp_add_right": {
+   "file": "Mathlib/Analysis/Fourier/FourierTransform.lean",
+   "module": "Mathlib.Analysis.Fourier.FourierTransform",
+   "line": 106,
+   "end": 116,
+   "start": 105,
+   "kind": "theorem"
+  },
+  "VectorFourier.fourierIntegral_continuous": {
+   "file": "Mathlib/Analysis/Fourier/FourierTransform.lean",
+   "module": "Mathlib.Analysis.Fourier.FourierTransform",
+   "line": 162,
+   "end": 170,
+   "start": 161,
+   "kind": "theorem"
+  },
+  "VectorFourier.integral_fourierIntegral_smul_eq_flip": {
+   "file": "Mathlib/Analysis/Fourier/FourierTransform.lean",
+   "module": "Mathlib.Analysis.Fourier.FourierTransform",
+   "line": 241,
+   "end": 246,
+   "start": 240,
+   "kind": "theorem"
+  },
   "VectorPrebundle": {
    "file": "Mathlib/Topology/VectorBundle/Basic.lean",
    "module": "Mathlib.Topology.VectorBundle.Basic",
@@ -64205,6 +65085,22 @@
    "end": 887,
    "start": 884,
    "kind": "def"
+  },
+  "VitaliFamily.ae_tendsto_average": {
+   "file": "Mathlib/MeasureTheory/Covering/Differentiation.lean",
+   "module": "Mathlib.MeasureTheory.Covering.Differentiation",
+   "line": 867,
+   "end": 880,
+   "start": 865,
+   "kind": "theorem"
+  },
+  "VitaliFamily.ae_tendsto_average_norm_sub": {
+   "file": "Mathlib/MeasureTheory/Covering/Differentiation.lean",
+   "module": "Mathlib.MeasureTheory.Covering.Differentiation",
+   "line": 849,
+   "end": 863,
+   "start": 847,
+   "kind": "theorem"
   },
   "VonNeumannAlgebra": {
    "file": "Mathlib/Analysis/VonNeumannAlgebra/Basic.lean",
@@ -66282,6 +67178,14 @@
    "line": 156,
    "end": 166,
    "start": 156,
+   "kind": "theorem"
+  },
+  "aestronglyMeasurable_of_tendsto_ae": {
+   "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/AEStronglyMeasurable.lean",
+   "module": "Mathlib.MeasureTheory.Function.StronglyMeasurable.AEStronglyMeasurable",
+   "line": 706,
+   "end": 720,
+   "start": 704,
    "kind": "theorem"
   },
   "alexDiscEquivPreord": {
@@ -69631,6 +70535,14 @@
      "Four functions theorem"
     ]
    ]
+  },
+  "fourier_gaussian_innerProductSpace": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gaussian/FourierTransform.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform",
+   "line": 352,
+   "end": 355,
+   "start": 352,
+   "kind": "theorem"
   },
   "frontier": {
    "file": "Mathlib/Topology/Defs/Basic.lean",
@@ -74998,6 +75910,22 @@
    "start": 223,
    "kind": "lemma"
   },
+  "schwartzSeminormFamily": {
+   "file": "Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean",
+   "module": "Mathlib.Analysis.Distribution.SchwartzSpace.Basic",
+   "line": 455,
+   "end": 456,
+   "start": 454,
+   "kind": "def"
+  },
+  "schwartz_withSeminorms": {
+   "file": "Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean",
+   "module": "Mathlib.Analysis.Distribution.SchwartzSpace.Basic",
+   "line": 507,
+   "end": 511,
+   "start": 507,
+   "kind": "theorem"
+  },
   "secondCountable_of_proper": {
    "file": "Mathlib/Topology/MetricSpace/ProperSpace.lean",
    "module": "Mathlib.Topology.MetricSpace.ProperSpace",
@@ -76039,6 +76967,14 @@
    "line": 1249,
    "end": 1251,
    "start": 1249,
+   "kind": "theorem"
+  },
+  "tendsto_integral_exp_inner_smul_cocompact": {
+   "file": "Mathlib/Analysis/Fourier/RiemannLebesgueLemma.lean",
+   "module": "Mathlib.Analysis.Fourier.RiemannLebesgueLemma",
+   "line": 179,
+   "end": 204,
+   "start": 177,
    "kind": "theorem"
   },
   "tendsto_mulIndicator_cthickening_mulIndicator_closure": {
