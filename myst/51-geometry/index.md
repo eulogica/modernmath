@@ -1,19 +1,40 @@
 ---
-description: "Geometry, the area 51-XX of MSC2020 in ModernMath: its sub-areas and subjects, and the folders and files of Mathlib on them."
+description: "Geometry, the area 51-XX of MSC2020 in ModernMath: the hyperbolic plane, its distance, isometries, lines and triangles, with a formula for the area of a triangle."
 ---
 
 (sec-about-geometry)=
 # Geometry
 
 This area of [ModernMath](#sec-modernmath) is the area 51-XX of MSC2020, the
-Mathematics Subject Classification. Permanent tags assigned in this area begin
+Mathematics Subject Classification. Its pages treat the hyperbolic plane: its distance,
+its isometries, its lines, and its triangles. Permanent tags assigned in this area begin
 with V.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/51-XX/) shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed at the foot of the page.
+with its sub-areas and subjects.
+
+*51Mxx Real and complex geometry* begins with the [upper half-plane and the formula for
+the hyperbolic distance](#sec-hyperbolic-plane). The [isometries of the hyperbolic
+plane](#sec-isometries-hyperbolic-plane) are the transformations given by the group
+$\operatorname{PGL}_2(\mathbb{R})$. Its [lines](#sec-geodesics-hyperbolic-plane) are vertical half-lines and
+semicircles, and through a point outside a line there are infinitely many lines that do
+not meet it. The area of a [triangle](#sec-hyperbolic-triangles) is the difference
+between two right angles and the sum of its angles, and the angles determine the triangle
+up to an isometry.
+
+These pages rest on the theory of [metric spaces](#sec-metric-spaces) and their
+[isometries](#sec-isometries) in the area General topology. Discrete groups of isometries of
+the hyperbolic plane are examples of the
+[properly discontinuous actions](#sec-properly-discontinuous-actions) in the area Topological groups, Lie groups. In
+the area Group theory and generalizations, the [hyperbolic groups](#sec-hyperbolic-groups) are the groups
+whose large-scale geometry resembles that of the hyperbolic plane.
+
+**Conventions.** The hyperbolic plane is the upper half-plane
+$\mathbb{H}=\{z\in\mathbb{C}:\operatorname{Im}z>0\}$ with the hyperbolic distance, for which the
+curvature is $-1$. A map between metric spaces is isometric if it preserves the distances, and an isometry
+if it is also bijective. A line is the image of an isometric map $\mathbb{R}\to\mathbb{H}$.
 
 ```{toctree}
 :maxdepth: 1
@@ -21,6 +42,19 @@ subjects are listed at the foot of the page.
 
 [0-9]*
 ```
+
+% history
+
+Hyperbolic geometry arose from the question whether the parallel postulate follows from the other axioms of Euclid. After
+attempts by Wallis, Saccheri, and Lambert, among others, to prove it, Gauss, János Bolyai, and Lobachevsky developed a geometry in
+which it fails. Bolyai had the foundations by 1823, and Lobachevsky was the first to publish, in 1829
+(Section 2 of {cite}`CannonFloydKenyonParry1997`).
+
+In 1868 Beltrami showed that this geometry is the one of the surfaces and spaces of constant negative curvature, and gave
+analytic models of it {cite:p}`Beltrami1869`. Poincaré used the upper half-plane in his theory of Fuchsian groups, and noted
+that Lobachevsky's theorems hold in it (Section II of {cite}`Poincare1882`). The pages of this area follow the lecture notes of Katok
+{cite:p}`Katok2010` and the survey of Cannon, Floyd, Kenyon, and Parry {cite:p}`CannonFloydKenyonParry1997`. The History of each page gives the
+details.
 
 % formalisation-note
 

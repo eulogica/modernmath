@@ -1,0 +1,286 @@
+# Formalisations of statements of the area Geometry (51-XX)
+# (see formal/README.md).
+
+def:hyperbolic-plane:
+  - decl: [UpperHalfPlane, UpperHalfPlane.dist_eq]
+    match: definition
+    note: >-
+      ℍ is the type of complex numbers with positive imaginary part. Its distance
+      is an instance of Dist, defined by the formula of the page, and dist_eq
+      restates it: dist z w = 2 * arsinh (dist (z : ℂ) w / (2 * √(z.im * w.im))),
+      where the distance on the right is that of ℂ.
+    checked: 2026-12-25
+
+prop:hyperbolic-distance-formulas:
+  - decl: [UpperHalfPlane.sinh_half_dist, UpperHalfPlane.cosh_half_dist, UpperHalfPlane.tanh_half_dist, UpperHalfPlane.cosh_dist, UpperHalfPlane.cosh_dist', UpperHalfPlane.exp_half_dist]
+    match: same
+    note: >-
+      Item (1) is sinh_half_dist, cosh_half_dist and tanh_half_dist, item (2) is
+      cosh_dist and cosh_dist', and item (3) is exp_half_dist. The absolute values
+      are written as distances in ℂ, with conj w for the conjugate of w.
+    checked: 2026-12-25
+
+thm:hyperbolic-distance:
+  - decl: [UpperHalfPlane.metricSpaceAux, UpperHalfPlane.dist_triangle, UpperHalfPlane.dist_comm, UpperHalfPlane.sinh_half_dist_add_dist]
+    match: same
+    note: >-
+      metricSpaceAux is the metric space ℍ, with the topology of its distance;
+      the instance used elsewhere has the topology of the subspace of ℂ instead,
+      which is the same one. sinh_half_dist_add_dist is the formula for
+      sinh ((dist a b + dist b c) / 2) on which the proof of the triangle
+      inequality rests, as on the page.
+    checked: 2026-12-25
+
+prop:hyperbolic-vertical-distance:
+  - decl: [UpperHalfPlane.dist_of_re_eq, UpperHalfPlane.isometry_vertical_line, UpperHalfPlane.dist_log_im_le, UpperHalfPlane.im_le_im_mul_exp_dist, UpperHalfPlane.im_div_exp_dist_le]
+    match: same
+    note: >-
+      Item (1) is dist_of_re_eq and isometry_vertical_line, item (2) is
+      dist_log_im_le, with the two bounds im_le_im_mul_exp_dist and
+      im_div_exp_dist_le.
+    checked: 2026-12-25
+
+thm:hyperbolic-discs:
+  - decl: [UpperHalfPlane.image_coe_ball, UpperHalfPlane.image_coe_closedBall, UpperHalfPlane.image_coe_sphere]
+    match: same
+    note: >-
+      The image in ℂ of a hyperbolic ball, closed ball or sphere with centre z and
+      radius r is the Euclidean one with centre z.center r and radius
+      z.im * sinh r, where z.center r has the real part of z and the imaginary
+      part z.im * cosh r.
+    checked: 2026-12-25
+
+def:moebius-half-plane:
+  - decl: [UpperHalfPlane.glAction, UpperHalfPlane.coe_smul]
+    match: definition
+    note: >-
+      The transformation given by g is the action of g ∈ GL (Fin 2) ℝ on ℍ.
+      coe_smul gives its value as σ g (num g z / denom g z), where σ g is the
+      identity of ℂ if det g > 0 and the conjugation if det g < 0. Since the entries
+      of g are real, this is the formula of the page.
+    checked: 2026-12-25
+
+prop:moebius-action:
+  - decl: [UpperHalfPlane.im_smul_eq_div_normSq, UpperHalfPlane.mul_smul', UpperHalfPlane.glAction, UpperHalfPlane.forall_smul_eq_self_iff_mem_center]
+    match: same
+    note: >-
+      Item (1) is im_smul_eq_div_normSq, item (2) is mul_smul' and the action
+      glAction, and item (3) is forall_smul_eq_self_iff_mem_center: the centre of
+      GL (Fin 2) ℝ consists of the scalar matrices.
+    checked: 2026-12-25
+
+thm:moebius-isometries:
+  - decl: [TauCeti.UpperHalfPlane.pglEquivIsometryEquiv, TauCeti.UpperHalfPlane.isometry_J_smul]
+    source: tauceti
+    match: general
+    note: >-
+      pglEquivIsometryEquiv takes the class of an invertible real matrix g to the
+      isometry z ↦ g • z of ℍ onto itself; it says in addition that every isometry
+      is obtained in this way. isometry_J_smul is the case of z ↦ -conj z. Mathlib
+      has the case of SL(2, ℝ) as an unnamed instance.
+    checked: 2026-12-25
+
+prop:half-plane-transitivity:
+  - decl: [UpperHalfPlane.isPretransitiveSL2R]
+    match: partial
+    note: >-
+      The first claim of item (1): SL(2, ℝ) acts transitively on ℍ.
+    checked: 2026-12-25
+  - decl: [Matrix.SpecialLinearGroup.smul_I_eq_I_iff, TauCeti.UpperHalfPlane.exists_geodesicLine_zero_eq_and_dist_eq, TauCeti.UpperHalfPlane.eq_geodesicBetween_of_geodesicLine_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The matrices of SL(2, ℝ) that fix I are those with entries a, b, -b, a, which is
+      the second claim of item (1). The other two theorems give item (2) for
+      z' = I and w' = I * exp (dist z w): there is g in PSL(2, ℝ) with g • I = z and
+      g • w' = w, and it is unique if z ≠ w. The general case follows.
+    checked: 2026-12-25
+
+thm:isometry-group-hyperbolic-plane:
+  - decl: [Isometry.existsUnique_pgl_smul_eq, TauCeti.UpperHalfPlane.pglEquivIsometryEquiv, TauCeti.UpperHalfPlane.mdifferentiable_pgl_smul_iff, Isometry.exists_psl_smul_eq_iff_mdifferentiable]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) is existsUnique_pgl_smul_eq, for a map that is not assumed to be
+      bijective, and the isomorphism pglEquivIsometryEquiv of PGL(2, ℝ) with the
+      group of isometries. For item (2), the isometry given by c ∈ PGL(2, ℝ) is
+      holomorphic if and only if c lies in the image of PSL(2, ℝ). That this
+      subgroup has index two is not stated there.
+    checked: 2026-12-25
+
+def:elliptic-parabolic-hyperbolic:
+  - decl: [Matrix.IsElliptic, Matrix.IsParabolic, Matrix.IsHyperbolic]
+    match: definition
+    note: >-
+      The three types are defined for 2 × 2 matrices by the sign of the
+      discriminant tr² - 4 det of the characteristic polynomial, with the
+      condition that a parabolic matrix is not scalar. Mathlib does not require a
+      positive determinant; a matrix with a negative determinant is hyperbolic there.
+    checked: 2026-12-25
+
+thm:classification-half-plane-isometries:
+  - decl: [UpperHalfPlane.isElliptic_of_exists_smul_eq_self, UpperHalfPlane.gl_smul_eq_self_iff_eq_fixedPt]
+    match: partial
+    note: >-
+      The first claim of item (1), for matrices with positive determinant: a matrix
+      that is not scalar and has a fixed point in ℍ is elliptic, and an elliptic matrix
+      g has the point fixedPt g as its only fixed point.
+    checked: 2026-12-25
+  - decl: [TauCeti.UpperHalfPlane.exists_eq_conj_dilation_of_two_lt_abs_trace]
+    source: tauceti
+    match: partial
+    note: >-
+      The normal form of item (3): the class in PSL(2, ℝ) of a matrix with |tr| > 2 is
+      conjugate to the class of the matrix dilation s, which gives z ↦ exp s • z, for
+      some s ≠ 0.
+    checked: 2026-12-25
+
+prop:hyperbolic-displacement:
+  - decl: [Matrix.SpecialLinearGroup.cosh_dist_dilation_smul, Matrix.SpecialLinearGroup.abs_le_dist_dilation_smul, Matrix.SpecialLinearGroup.dist_dilation_smul_I, Matrix.SpecialLinearGroup.cosh_dist_smul_of_smul_eq_self]
+    source: tauceti
+    match: same
+    note: >-
+      Item (1) is cosh_dist_dilation_smul with the bound abs_le_dist_dilation_smul,
+      where dilation s • z = exp s * z. The case of equality is stated for z = I; for
+      all z with real part 0 it follows from the formula. Item (2) is
+      cosh_dist_smul_of_smul_eq_self.
+    checked: 2026-12-25
+
+def:hyperbolic-line:
+  - decl: [TauCeti.UpperHalfPlane.geodesicLine, UpperHalfPlane.geodesicSegment]
+    source: tauceti
+    match: definition
+    note: >-
+      geodesicLine g is the map t ↦ g • (I * exp t) for g ∈ PSL(2, ℝ), and
+      geodesicSegment z w is the part of the line through z and w with parameters
+      between 0 and dist z w. By the theorem on geodesic lines these are the
+      isometric maps of ℝ into ℍ and the segments of the page.
+    checked: 2026-12-25
+
+thm:hyperbolic-geodesic-lines:
+  - decl: [TauCeti.UpperHalfPlane.isometry_geodesicLine, TauCeti.UpperHalfPlane.exists_geodesicLine_zero_eq_and_dist_eq, TauCeti.UpperHalfPlane.eq_geodesicBetween_of_geodesicLine_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The maps t ↦ g • (I * exp t) preserve distances, and for z ≠ w exactly one of them
+      takes 0 to z and dist z w to w. That every isometric map of ℝ into ℍ has
+      this form, and the case of equality in the triangle inequality, are not among
+      these statements.
+    checked: 2026-12-25
+
+thm:shape-hyperbolic-lines:
+  - decl: [TauCeti.UpperHalfPlane.range_geodesicLine, TauCeti.UpperHalfPlane.mem_range_geodesicLine_iff, TauCeti.UpperHalfPlane.mem_range_geodesicLine_iff_normSq_eq, TauCeti.UpperHalfPlane.mem_range_geodesicLine_geodesicBetween_iff_of_re_ne]
+    source: tauceti
+    match: partial
+    note: >-
+      The line of g is the image of the imaginary half-line. If its endpoints are the real
+      numbers e₀ and e₁, it is given by |z|² = (e₀ + e₁) Re z - e₀ e₁, which is the
+      semicircle with these endpoints. The line through two points with different
+      real parts is a semicircle with its centre on the real axis.
+    checked: 2026-12-25
+
+thm:line-through-two-points:
+  - decl: [TauCeti.UpperHalfPlane.exists_geodesicLine_zero_eq_and_dist_eq, TauCeti.UpperHalfPlane.range_geodesicLine_eq_of_mem, UpperHalfPlane.geodesicSegment_subset_range_geodesicLine, TauCeti.UpperHalfPlane.mem_range_geodesicLine_geodesicBetween_iff_of_re_ne]
+    source: tauceti
+    match: partial
+    note: >-
+      Existence and uniqueness of the line through two distinct points, the segment
+      as a part of it, and its equation if the real parts are different. The centre
+      circleCenter z w is the number a of the page. The equation in the case of equal
+      real parts is not among these statements.
+    checked: 2026-12-25
+
+thm:hyperbolic-half-planes:
+  - decl: [TauCeti.UpperHalfPlane.rightHalfPlane, TauCeti.UpperHalfPlane.leftHalfPlane, TauCeti.UpperHalfPlane.rightHalfPlane_union_range_geodesicLine_union_leftHalfPlane, TauCeti.UpperHalfPlane.disjoint_rightHalfPlane_leftHalfPlane, TauCeti.UpperHalfPlane.isOpen_rightHalfPlane, TauCeti.UpperHalfPlane.isPreconnected_rightHalfPlane, TauCeti.UpperHalfPlane.closure_rightHalfPlane, TauCeti.UpperHalfPlane.geodesicSegment_subset_rightHalfPlane, TauCeti.UpperHalfPlane.geodesicSegment_subset_closure_rightHalfPlane]
+    source: tauceti
+    match: same
+    note: >-
+      The half-planes bounded by the line of g are the images under g of the sets
+      Re z > 0 and Re z < 0. They are open, connected and disjoint, they and the line
+      cover ℍ, the closure of each is its union with the line, and they and their
+      closures contain the segment between any two of their points. The statements for
+      the left half-plane have the same names with left in place of right. The
+      equations of the half-planes in item (1) follow from this description.
+    checked: 2026-12-25
+
+thm:hyperbolic-reflections:
+  - decl: [TauCeti.UpperHalfPlane.geodesicReflection, TauCeti.UpperHalfPlane.geodesicReflection_geodesicReflection, TauCeti.UpperHalfPlane.geodesicReflection_apply_eq_self_iff, TauCeti.UpperHalfPlane.geodesicReflection_mem_leftHalfPlane_iff, TauCeti.UpperHalfPlane.mem_range_geodesicLine_perpBisector_iff, TauCeti.UpperHalfPlane.mem_leftHalfPlane_perpBisector_iff, TauCeti.UpperHalfPlane.mem_rightHalfPlane_perpBisector_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The reflection in a line is an isometry and an involution, its fixed points are the
+      points of the line, and it exchanges the half-planes. The points with the same distance
+      from two distinct points form a line, and the half-planes bounded by it are as on the page.
+      The uniqueness in item (1), and that the reflection in the bisector exchanges the two
+      points, are not among these statements.
+    checked: 2026-12-25
+
+def:hyperbolic-area:
+  - decl: [UpperHalfPlane.volume_def, UpperHalfPlane.volume_eq_lintegral]
+    match: definition
+    note: >-
+      The volume of ℍ is the measure with density 1 / y² with respect to the Lebesgue
+      measure of ℂ, restricted to the half-plane.
+    checked: 2026-12-25
+
+def:hyperbolic-triangle:
+  - decl: [UpperHalfPlane.interiorAngle, UpperHalfPlane.triangle, UpperHalfPlane.triangle_def]
+    source: tauceti
+    match: definition
+    note: >-
+      interiorAngle A B C is the angle at A between the geodesic lines from A to B and
+      from A to C. triangle A B C is the intersection of the three closed half-planes
+      bounded by the line through two of the points and containing the third; it is
+      defined for all A, B, C, also for points on one line.
+    checked: 2026-12-25
+
+prop:hyperbolic-angles:
+  - decl: [TauCeti.UpperHalfPlane.interiorAngle_smul, TauCeti.UpperHalfPlane.smul_triangle, TauCeti.UpperHalfPlane.interiorAngle_pos, TauCeti.UpperHalfPlane.interiorAngle_lt_pi]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) for the isometries given by PSL(2, ℝ), and one direction of item (3): the angle
+      lies strictly between 0 and π if the points do not lie on one line.
+    checked: 2026-12-25
+
+lem:area-above-arc:
+  - decl: [TauCeti.UpperHalfPlane.volume_idealRegionAbove, TauCeti.UpperHalfPlane.volume_idealRegion, TauCeti.UpperHalfPlane.volume_idealRegion_neg_one_one]
+    source: tauceti
+    match: same
+    note: >-
+      The region above the semicircle with centre c and radius r between the verticals
+      Re z = a and Re z = b has the area arccos ((a - c) / r) - arccos ((b - c) / r). With
+      a = c + r cos θ₂ and b = c + r cos θ₁ this is θ₂ - θ₁. The case of the unit circle is
+      volume_idealRegion, and its ideal triangle has the area π.
+    checked: 2026-12-25
+
+thm:gauss-bonnet-triangles:
+  - decl: [TauCeti.UpperHalfPlane.volume_triangle, TauCeti.UpperHalfPlane.ConvexPolygon.sum_interiorAngle_lt]
+    source: tauceti
+    match: same
+    note: >-
+      volume_triangle is the formula for the area, for A ≠ B and C not on the line
+      through A and B. sum_interiorAngle_lt is the inequality for the sum of the angles, for
+      convex polygons with n vertices, some of which may be ideal points: the sum is less than
+      (n - 2) π.
+    checked: 2026-12-25
+
+prop:triangles-compact-convex:
+  - decl: [TauCeti.UpperHalfPlane.isCompact_triangle, TauCeti.UpperHalfPlane.geodesicSegment_subset_triangle]
+    source: tauceti
+    match: same
+    note: >-
+      Compactness is stated for A ≠ B and C not on the line through A and B; convexity
+      holds without this condition.
+    checked: 2026-12-25
+
+thm:triangle-with-given-angles:
+  - decl: [TauCeti.UpperHalfPlane.ConvexPolygon.exists_interiorAngle_eq_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (3) for triangles whose vertices may be ideal points: three real numbers are the
+      angles of such a triangle if and only if they are nonnegative with a sum less than π. The
+      ideal vertices are those with the angle 0. Items (1) and (2) are not among these
+      statements.
+    checked: 2026-12-25
