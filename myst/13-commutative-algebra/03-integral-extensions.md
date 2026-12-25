@@ -329,8 +329,12 @@ integers of quadratic fields is an exercise in that of Matsumura (Exercise 9.7, 
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib. Integral elements and integral closures are in the directory `Mathlib/RingTheory/IntegralClosure` (by Kenny Lau, Anne Baanen, and
+The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib integral elements and integral closures are in the directory `Mathlib/RingTheory/IntegralClosure` (by Kenny Lau, Anne Baanen, and
 others), their localisation is in `Mathlib/RingTheory/Localization/Integral.lean` (by Kenny Lau, Mario Carneiro, Johan Commelin, Amelia Livingston, and Anne Baanen), the lying over and going up theorems
-are in `Mathlib/RingTheory/Ideal/GoingUp.lean` (by Anne Baanen and Yongle Hu), and the going down theorem is in `Mathlib/RingTheory/IntegralClosure/GoingDown.lean` (by Andrew Yang).
-Minimal polynomials over integrally closed domains are in `Mathlib/FieldTheory/Minpoly/IsIntegrallyClosed.lean` (by Riccardo Brasca, Paul Lezeau, and Junyan Xu).
-Mathlib states them for algebras over a ring rather than for subrings.
+are in `Mathlib/RingTheory/Ideal/GoingUp.lean` (by Anne Baanen and Yongle Hu) and `Mathlib/RingTheory/Ideal/HasGoingUp.lean` (by Robert Shlyakhtenko), and the going down theorem is in `Mathlib/RingTheory/IntegralClosure/GoingDown.lean` (by Andrew Yang).
+Minimal polynomials over integrally closed domains are in `Mathlib/FieldTheory/Minpoly/IsIntegrallyClosed.lean` (by Riccardo Brasca, Paul Lezeau, and Junyan Xu),
+and the integers of quadratic fields in `Mathlib/Algebra/QuadraticAlgebra/Int.lean` (by Xavier Roblot). Mathlib states the results for algebras over a ring rather than for subrings.
+
+The going down theorem is an instance without a name in Mathlib, so the link of {prf:ref}`thm-going-down` goes to its form in Tau Ceti, in `TauCeti/RingTheory/IntegralClosure/GoingDown.lean`.
+That the lengths of the chains of prime ideals have the same supremum in $A$ and in $B$ was not found in Mathlib, but it is in Tau Ceti, in `TauCeti/RingTheory/KrullDimension/Integral.lean`. The ring $k[T^2,T^3]$ is treated in
+`TauCeti/Examples/AlgebraicGeometry/Scheme/CuspidalCurveNotNormal.lean`. These three files are by the Tau Ceti contributors.

@@ -219,5 +219,8 @@ The text on this page follows this book (Section 5 of {cite}`Matsumura1986`), th
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib. Noether's normalisation theorem is in `Mathlib/RingTheory/NoetherNormalization.lean` (by Riccardo Brasca, Sihan Su, Wan Lin, and Xiaoyang Su). The Nullstellensatz is in
+The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib Noether's normalisation theorem is in `Mathlib/RingTheory/NoetherNormalization.lean` (by Riccardo Brasca, Sihan Su, Wan Lin, and Xiaoyang Su). The Nullstellensatz is in
 `Mathlib/RingTheory/Nullstellensatz.lean`, and Jacobson rings are in `Mathlib/RingTheory/Jacobson/Ring.lean` (both by Devon Tuma).
+
+{prf:ref}`cor-maximal-ideals-polynomial-rings`(1), the generators of the ideals $\mathfrak{m}_a$, and the statement that $a$ is determined by $\mathfrak{m}_a$ were not found in Mathlib, but they are in Tau Ceti, in the files
+`Jacobson/FiniteType.lean`, `MvPolynomial/Ideal.lean`, `MvPolynomial/Ideal/Point.lean`, and `Nullstellensatz.lean` of the directory `TauCeti/RingTheory`. These files are by the Tau Ceti contributors.

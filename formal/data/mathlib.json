@@ -710,6 +710,17 @@
     "00HV"
    ]
   },
+  "Algebra.HasGoingUp.of_isIntegral": {
+   "file": "Mathlib/RingTheory/Ideal/HasGoingUp.lean",
+   "module": "Mathlib.RingTheory.Ideal.HasGoingUp",
+   "line": 128,
+   "end": 131,
+   "start": 126,
+   "kind": "instance",
+   "stacks": [
+    "00GU"
+   ]
+  },
   "Algebra.IsIntegral": {
    "file": "Mathlib/RingTheory/IntegralClosure/Algebra/Defs.lean",
    "module": "Mathlib.RingTheory.IntegralClosure.Algebra.Defs",
@@ -21049,12 +21060,36 @@
    "start": 670,
    "kind": "theorem"
   },
-  "FractionalIdeal.inv_eq": {
+  "FractionalIdeal.isFractional_div_of_ne_zero": {
+   "file": "Mathlib/RingTheory/FractionalIdeal/Operations.lean",
+   "module": "Mathlib.RingTheory.FractionalIdeal.Operations",
+   "line": 397,
+   "end": 400,
+   "start": 397,
+   "kind": "theorem"
+  },
+  "FractionalIdeal.isFractional_of_fg": {
+   "file": "Mathlib/RingTheory/FractionalIdeal/Operations.lean",
+   "module": "Mathlib.RingTheory.FractionalIdeal.Operations",
+   "line": 173,
+   "end": 178,
+   "start": 173,
+   "kind": "theorem"
+  },
+  "FractionalIdeal.isFractional_of_le_one": {
+   "file": "Mathlib/RingTheory/FractionalIdeal/Basic.lean",
+   "module": "Mathlib.RingTheory.FractionalIdeal.Basic",
+   "line": 249,
+   "end": 254,
+   "start": 249,
+   "kind": "theorem"
+  },
+  "FractionalIdeal.mem_inv_iff": {
    "file": "Mathlib/RingTheory/FractionalIdeal/Inverse.lean",
    "module": "Mathlib.RingTheory.FractionalIdeal.Inverse",
-   "line": 48,
-   "end": 48,
-   "start": 48,
+   "line": 64,
+   "end": 65,
+   "start": 64,
    "kind": "theorem"
   },
   "FractionalIdeal.right_inverse_eq": {
@@ -21065,6 +21100,14 @@
    "start": 86,
    "kind": "theorem"
   },
+  "FractionalIdeal.semifield": {
+   "file": "Mathlib/RingTheory/DedekindDomain/Ideal/Basic.lean",
+   "module": "Mathlib.RingTheory.DedekindDomain.Ideal.Basic",
+   "line": 346,
+   "end": 354,
+   "start": 346,
+   "kind": "instance"
+  },
   "FractionalIdeal.spanSingleton_mul_inv": {
    "file": "Mathlib/RingTheory/FractionalIdeal/Inverse.lean",
    "module": "Mathlib.RingTheory.FractionalIdeal.Inverse",
@@ -21072,6 +21115,14 @@
    "end": 126,
    "start": 124,
    "kind": "theorem"
+  },
+  "FractionalIdeal.sup_mul_inf": {
+   "file": "Mathlib/RingTheory/DedekindDomain/Ideal/Lemmas.lean",
+   "module": "Mathlib.RingTheory.DedekindDomain.Ideal.Lemmas",
+   "line": 361,
+   "end": 371,
+   "start": 361,
+   "kind": "lemma"
   },
   "FrechetUrysohnSpace": {
    "file": "Mathlib/Topology/Defs/Sequences.lean",
@@ -24833,6 +24884,14 @@
    "start": 212,
    "kind": "theorem"
   },
+  "Ideal.exists_ltSeries_of_hasGoingUp": {
+   "file": "Mathlib/RingTheory/Ideal/HasGoingUp.lean",
+   "module": "Mathlib.RingTheory.Ideal.HasGoingUp",
+   "line": 66,
+   "end": 86,
+   "start": 64,
+   "kind": "lemma"
+  },
   "Ideal.exists_minimalPrimes_le": {
    "file": "Mathlib/RingTheory/Ideal/MinimalPrime/Basic.lean",
    "module": "Mathlib.RingTheory.Ideal.MinimalPrime.Basic",
@@ -24887,6 +24946,14 @@
    "line": 414,
    "end": 421,
    "start": 414,
+   "kind": "theorem"
+  },
+  "Ideal.isMaximal_comap_of_isIntegral_of_isMaximal": {
+   "file": "Mathlib/RingTheory/Ideal/GoingUp.lean",
+   "module": "Mathlib.RingTheory.Ideal.GoingUp",
+   "line": 225,
+   "end": 229,
+   "start": 225,
    "kind": "theorem"
   },
   "Ideal.isMaximal_of_isIntegral_of_isMaximal_under": {
@@ -24977,6 +25044,14 @@
    "start": 164,
    "kind": "theorem"
   },
+  "Ideal.minimalPrimes_eq_subsingleton": {
+   "file": "Mathlib/RingTheory/Ideal/MinimalPrime/Basic.lean",
+   "module": "Mathlib.RingTheory.Ideal.MinimalPrime.Basic",
+   "line": 132,
+   "end": 139,
+   "start": 132,
+   "kind": "theorem"
+  },
   "Ideal.prod_eq_iInf_of_pairwise_isCoprime": {
    "file": "Mathlib/RingTheory/Ideal/Operations.lean",
    "module": "Mathlib.RingTheory.Ideal.Operations",
@@ -25026,6 +25101,14 @@
    "end": 960,
    "start": 926,
    "kind": "theorem"
+  },
+  "Ideal.radical_finset_inf": {
+   "file": "Mathlib/RingTheory/Ideal/Operations.lean",
+   "module": "Mathlib.RingTheory.Ideal.Operations",
+   "line": 901,
+   "end": 905,
+   "start": 901,
+   "kind": "lemma"
   },
   "Ideal.relIsoOfSurjective": {
    "file": "Mathlib/RingTheory/Ideal/Maps.lean",
@@ -25944,6 +26027,22 @@
    "start": 49,
    "kind": "theorem"
   },
+  "Int.isFundamentalDiscr_four_mul": {
+   "file": "Mathlib/NumberTheory/FundamentalDiscriminant.lean",
+   "module": "Mathlib.NumberTheory.FundamentalDiscriminant",
+   "line": 108,
+   "end": 110,
+   "start": 108,
+   "kind": "theorem"
+  },
+  "Int.isFundamentalDiscr_four_mul_add_one": {
+   "file": "Mathlib/NumberTheory/FundamentalDiscriminant.lean",
+   "module": "Mathlib.NumberTheory.FundamentalDiscriminant",
+   "line": 104,
+   "end": 106,
+   "start": 104,
+   "kind": "theorem"
+  },
   "Int.pairwise_one_le_dist": {
    "file": "Mathlib/Topology/Instances/Int.lean",
    "module": "Mathlib.Topology.Instances.Int",
@@ -26220,6 +26319,14 @@
    "end": 100,
    "start": 97,
    "kind": "def"
+  },
+  "IsAssociatedPrime.eq_radical": {
+   "file": "Mathlib/RingTheory/Ideal/AssociatedPrime/Basic.lean",
+   "module": "Mathlib.RingTheory.Ideal.AssociatedPrime.Basic",
+   "line": 272,
+   "end": 286,
+   "start": 272,
+   "kind": "theorem"
   },
   "IsBoundedLinearMap.isLinearMap_and_continuous_iff_isBoundedLinearMap": {
    "file": "Mathlib/Analysis/Normed/Operator/BoundedLinearMaps.lean",
@@ -28119,6 +28226,14 @@
    "start": 137,
    "kind": "class"
   },
+  "IsDedekindDomain.HeightOneSpectrum.multiplicity_sup": {
+   "file": "Mathlib/RingTheory/DedekindDomain/Factorization.lean",
+   "module": "Mathlib.RingTheory.DedekindDomain.Factorization",
+   "line": 991,
+   "end": 997,
+   "start": 991,
+   "kind": "lemma"
+  },
   "IsDedekindDomain.exists_add_spanSingleton_mul_eq": {
    "file": "Mathlib/RingTheory/DedekindDomain/Factorization.lean",
    "module": "Mathlib.RingTheory.DedekindDomain.Factorization",
@@ -28494,6 +28609,30 @@
    "end": 74,
    "start": 71,
    "kind": "def"
+  },
+  "IsFractional.inf_right": {
+   "file": "Mathlib/RingTheory/FractionalIdeal/Basic.lean",
+   "module": "Mathlib.RingTheory.FractionalIdeal.Basic",
+   "line": 475,
+   "end": 480,
+   "start": 475,
+   "kind": "theorem"
+  },
+  "IsFractional.mul": {
+   "file": "Mathlib/RingTheory/FractionalIdeal/Basic.lean",
+   "module": "Mathlib.RingTheory.FractionalIdeal.Basic",
+   "line": 552,
+   "end": 564,
+   "start": 552,
+   "kind": "theorem"
+  },
+  "IsFractional.sup": {
+   "file": "Mathlib/RingTheory/FractionalIdeal/Basic.lean",
+   "module": "Mathlib.RingTheory.FractionalIdeal.Basic",
+   "line": 463,
+   "end": 473,
+   "start": 463,
+   "kind": "theorem"
   },
   "IsGenericPoint": {
    "file": "Mathlib/Topology/Sober.lean",
@@ -32457,6 +32596,14 @@
    "line": 749,
    "end": 753,
    "start": 746,
+   "kind": "theorem"
+  },
+  "IsUnit.mul_iff": {
+   "file": "Mathlib/Algebra/Group/Units/Defs.lean",
+   "module": "Mathlib.Algebra.Group.Units.Defs",
+   "line": 481,
+   "end": 484,
+   "start": 480,
    "kind": "theorem"
   },
   "IsUpperSet": {
@@ -41015,6 +41162,14 @@
    "end": 104,
    "start": 99,
    "kind": "lemma"
+  },
+  "Module.End.isIntegral": {
+   "file": "Mathlib/RingTheory/IntegralClosure/Algebra/Basic.lean",
+   "module": "Mathlib.RingTheory.IntegralClosure.Algebra.Basic",
+   "line": 65,
+   "end": 67,
+   "start": 65,
+   "kind": "instance"
   },
   "Module.associatedPrimes.minimalPrimes_annihilator_subset_associatedPrimes": {
    "file": "Mathlib/RingTheory/Ideal/AssociatedPrime/Localization.lean",
@@ -51651,6 +51806,22 @@
    "start": 273,
    "kind": "theorem"
   },
+  "QuadraticAlgebra.Int.isIntegralClosure_iff": {
+   "file": "Mathlib/Algebra/QuadraticAlgebra/Int.lean",
+   "module": "Mathlib.Algebra.QuadraticAlgebra.Int",
+   "line": 254,
+   "end": 265,
+   "start": 252,
+   "kind": "theorem"
+  },
+  "QuadraticAlgebra.Int.isIntegrallyClosed_iff": {
+   "file": "Mathlib/Algebra/QuadraticAlgebra/Int.lean",
+   "module": "Mathlib.Algebra.QuadraticAlgebra.Int",
+   "line": 269,
+   "end": 273,
+   "start": 267,
+   "kind": "theorem"
+  },
   "QuasiCompleteSpace": {
    "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
    "module": "Mathlib.Analysis.LocallyConvex.Bounded",
@@ -59602,6 +59773,14 @@
    "start": 348,
    "kind": "theorem"
   },
+  "Submodule.colon_eq_top_iff_subset": {
+   "file": "Mathlib/RingTheory/Ideal/Colon.lean",
+   "module": "Mathlib.RingTheory.Ideal.Colon",
+   "line": 83,
+   "end": 84,
+   "start": 82,
+   "kind": "lemma"
+  },
   "Submodule.eq_bot_of_le_smul_of_le_jacobson": {
    "file": "Mathlib/RingTheory/Nakayama.lean",
    "module": "Mathlib.RingTheory.Nakayama",
@@ -59651,6 +59830,14 @@
    "line": 280,
    "end": 282,
    "start": 280,
+   "kind": "theorem"
+  },
+  "Submodule.exists_mem_and_smul_eq_self_of_fg_of_le_smul": {
+   "file": "Mathlib/RingTheory/Finiteness/Nakayama.lean",
+   "module": "Mathlib.RingTheory.Finiteness.Nakayama",
+   "line": 85,
+   "end": 89,
+   "start": 85,
    "kind": "theorem"
   },
   "Submodule.exists_norm_eq_iInf_of_complete_subspace": {
@@ -59708,6 +59895,14 @@
    "end": 185,
    "start": 179,
    "kind": "instance"
+  },
+  "Submodule.isAssociatedPrime_iff": {
+   "file": "Mathlib/RingTheory/Ideal/AssociatedPrime/Basic.lean",
+   "module": "Mathlib.RingTheory.Ideal.AssociatedPrime.Basic",
+   "line": 76,
+   "end": 84,
+   "start": 76,
+   "kind": "theorem"
   },
   "Submodule.isClosed_of_finiteDimensional": {
    "file": "Mathlib/Topology/Algebra/Module/FiniteDimension.lean",
@@ -76208,20 +76403,20 @@
    "start": 169,
    "kind": "lemma"
   },
+  "isIntegral_algHom_iff": {
+   "file": "Mathlib/RingTheory/IntegralClosure/IsIntegral/Basic.lean",
+   "module": "Mathlib.RingTheory.IntegralClosure.IsIntegral.Basic",
+   "line": 85,
+   "end": 87,
+   "start": 85,
+   "kind": "theorem"
+  },
   "isIntegral_localization": {
    "file": "Mathlib/RingTheory/Localization/Integral.lean",
    "module": "Mathlib.RingTheory.Localization.Integral",
    "line": 220,
    "end": 233,
    "start": 216,
-   "kind": "theorem"
-  },
-  "isIntegral_of_smul_mem_submodule": {
-   "file": "Mathlib/RingTheory/IntegralClosure/Algebra/Basic.lean",
-   "module": "Mathlib.RingTheory.IntegralClosure.Algebra.Basic",
-   "line": 99,
-   "end": 129,
-   "start": 97,
    "kind": "theorem"
   },
   "isIntegral_trans": {
@@ -76490,6 +76685,14 @@
    "end": 271,
    "start": 268,
    "kind": "lemma"
+  },
+  "isNoetherianRing_iff_ideal_fg": {
+   "file": "Mathlib/RingTheory/Noetherian/Defs.lean",
+   "module": "Mathlib.RingTheory.Noetherian.Defs",
+   "line": 197,
+   "end": 199,
+   "start": 196,
+   "kind": "theorem"
   },
   "isNoetherianRing_of_surjective": {
    "file": "Mathlib/RingTheory/Noetherian/Basic.lean",
@@ -78231,6 +78434,14 @@
    "line": 186,
    "end": 188,
    "start": 186,
+   "kind": "theorem"
+  },
+  "minpoly.isIntegrallyClosed_dvd": {
+   "file": "Mathlib/FieldTheory/Minpoly/IsIntegrallyClosed.lean",
+   "module": "Mathlib.FieldTheory.Minpoly.IsIntegrallyClosed",
+   "line": 68,
+   "end": 83,
+   "start": 65,
    "kind": "theorem"
   },
   "minpoly.isIntegrallyClosed_eq_field_fractions": {

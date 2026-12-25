@@ -339,9 +339,13 @@ Macdonald, who consider the ring of all infinitely differentiable functions on t
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib. The criterion for prime ideals is in
+The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib the criterion for prime ideals is in
 `Mathlib/RingTheory/Noetherian/OfPrime.lean` (by Anthony Fernandes and Marc Robin), Hilbert's basis theorem in
 `Mathlib/RingTheory/Polynomial/Basic.lean` (by Kenny Lau), minimal prime ideals in the directory
 `Mathlib/RingTheory/Ideal/MinimalPrime` (by Andrew Yang and Thomas Browning), Artinian rings in
 `Mathlib/RingTheory/Artinian` and `Mathlib/RingTheory/HopkinsLevitzki.lean` (by Chris Hughes, Junyan Xu, and Jujian Zhang), and the last
 two theorems in `Mathlib/RingTheory/Filtration.lean` (by Andrew Yang).
+
+Two statements were not found in Mathlib, but they are in Tau Ceti: that $R/\mathfrak{m}^k$ with $k\geq1$ is a local ring for every maximal ideal
+$\mathfrak{m}$ of $R$, in `TauCeti/RingTheory/Ideal/Quotient/Totient.lean`, and that a polynomial ring in infinitely many variables is not Noetherian, in
+`TauCeti/RingTheory/MvPolynomial/Ideal.lean`. These files are by the Tau Ceti contributors.

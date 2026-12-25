@@ -164,36 +164,52 @@ def:primary-ideal:
     checked: 2026-12-25
 
 prop:primary-ideals:
-  - decl: [Ideal.isPrime_radical, Ideal.isPrimary_of_isMaximal_radical,
-      Ideal.IsPrimary.inf, Ideal.isPrimary_finsetInf,
+  - decl: [Ideal.isPrime_radical, Ideal.minimalPrimes_eq_subsingleton,
+      Ideal.isPrimary_of_isMaximal_radical, Ideal.IsPrimary.inf, Ideal.isPrimary_finsetInf,
+      Ideal.radical_finset_inf, Submodule.colon_eq_top_iff_subset,
       Submodule.IsPrimary.radical_colon_singleton_of_notMem]
     match: partial
     note: >-
-      The first declaration is (1), the second is (2), and the next two are (3). Of (4) the
-      last declaration gives only that the radical of (Q:a) is 𝔭 for a ∉ Q, for submodules
-      in place of ideals.
+      The first two declarations are (1): √Q is the only prime ideal that is minimal over Q.
+      The third is (2), and the next three are (3). Of (4) the seventh declaration gives the
+      case a ∈ Q, and the last gives, for submodules in place of ideals, that the radical of
+      (Q:a) is 𝔭 for a ∉ Q. That (Q:a) is then primary, and that (Q:a) = Q for a ∉ 𝔭, was not
+      found in Mathlib.
     checked: 2026-12-25
 
 def:associated-prime-ideal:
   - decl: [IsAssociatedPrime, associatedPrimes, isAssociatedPrime_iff,
       isAssociatedPrime_iff_exists_injective_linearMap]
-    match: definition
+    match: partial
     note: >-
       Mathlib requires that the prime ideal is the radical of the annihilator of an element.
       For a Noetherian ring this is the definition of the page, by isAssociatedPrime_iff, and
-      the last declaration is the description by submodules isomorphic to R/𝔭.
+      the last declaration is the description by submodules isomorphic to R/𝔭. For other
+      rings the notions differ: if k is a field, then in k[X₁, X₂, …]/(X₁², X₂², …) the maximal
+      ideal is the radical of ann(1), but it is not the annihilator of an element.
+    checked: 2026-12-25
+  - decl: Ideal.FG.isAssociatedPrime_iff
+    source: tauceti
+    match: related
+    note: >-
+      For a finitely generated prime ideal of any commutative ring the definition of Mathlib
+      agrees with that of the page.
     checked: 2026-12-25
 
 prop:associated-primes:
   - decl: [exists_le_isAssociatedPrime_of_isNoetherianRing, associatedPrimes.nonempty,
       biUnion_associatedPrimes_eq_zero_divisors, associatedPrimes.subset_of_injective,
-      associatedPrimes.subset_union_of_exact, associatedPrimes.eq_singleton_of_isPrimary]
+      associatedPrimes.subset_union_of_exact, IsAssociatedPrime.eq_radical,
+      associatedPrimes.eq_singleton_of_isPrimary]
     match: partial
     note: >-
-      The first two declarations are (1), the third is (2), the next two are (3), and the
-      last gives (4) for primary ideals of a Noetherian ring. For a ring that is not
-      Noetherian, (3) is proved for the associated prime ideals in the sense of Mathlib,
-      which are defined with radicals, and (4) is not stated.
+      The first two declarations are (1), the third is (2), and the next two are (3), for the
+      associated prime ideals in the sense of Mathlib, which are defined with radicals; for a
+      Noetherian ring these are those of the page. The last two are about (4), for primary
+      ideals I in place of 𝔭: every associated prime ideal of R/I in the sense of Mathlib is √I,
+      for every commutative ring, and for a Noetherian ring √I is one. The second inclusion of
+      (3), with the definition of the page and for a ring that is not Noetherian, was not found
+      in Mathlib.
     checked: 2026-12-25
 
 thm:prime-filtration:
@@ -202,8 +218,7 @@ thm:prime-filtration:
     match: partial
     note: >-
       The declarations are the existence of the chain and the finiteness of Ass(M). That
-      Ass(M) is contained in the set of the prime ideals of the chain has no declaration of
-      its own.
+      Ass(M) is contained in the set of the prime ideals of the chain was not found in Mathlib.
     checked: 2026-12-25
 
 prop:minimal-primes-are-associated:
@@ -241,12 +256,14 @@ thm:lasker-noether:
 
 thm:primary-decomposition-first-uniqueness:
   - decl: [Submodule.IsMinimalPrimaryDecomposition.image_radical_eq_associated_primes,
+      Submodule.isAssociatedPrime_iff,
       Ideal.IsMinimalPrimaryDecomposition.minimalPrimes_subset_image_radical]
     match: general
     note: >-
-      The first declaration holds for submodules of modules over every commutative ring, with
-      the associated prime ideals defined by radicals; for a Noetherian ring these are those
-      of the page. The second shows that the prime ideals minimal over I occur among the
+      The first declaration holds for submodules N of modules over every commutative ring, with
+      the prime ideals that are radicals of ideals (N:x). By the second, for a Noetherian ring
+      these are the prime ideals of the form (N:x), and for N = I they are the associated prime
+      ideals of R/I. The third shows that the prime ideals minimal over I occur among the
       radicals, and so they are the minimal ones among them.
     checked: 2026-12-25
 
@@ -272,13 +289,14 @@ def:integral-element:
     checked: 2026-12-25
 
 thm:integral-finite-criterion:
-  - decl: [IsIntegral.fg_adjoin_singleton, IsIntegral.of_mem_of_fg,
-      isIntegral_of_smul_mem_submodule]
-    match: partial
+  - decl: [IsIntegral.fg_adjoin_singleton, IsIntegral.of_mem_of_fg, Module.End.isIntegral,
+      isIntegral_algHom_iff]
+    match: same
     note: >-
-      The first declaration is (1) ⇒ (2), and the second is (3) ⇒ (1). The third is a case of
-      (4) ⇒ (1): the ring B is an integral domain, and M is a submodule, not zero, of a
-      torsion-free module over B.
+      The first declaration is (1) ⇒ (2), and the second is (3) ⇒ (1). The last two together
+      give (4) ⇒ (1): the endomorphisms of a finitely generated A-module M are integral over A,
+      and if M is a faithful A[b]-module, then A[b] embeds into them. The implications
+      (2) ⇒ (3) ⇒ (4) are immediate, with C = A[b] and M = C.
     checked: 2026-12-25
 
 cor:integral-closure-is-a-ring:
@@ -295,9 +313,8 @@ prop:integral-quotients-fractions:
       isIntegral_localization]
     match: same
     note: >-
-      The first declaration says that B/J is integral over A; the subring A/(J ∩ A) of B/J is
-      the image of A. The others are (2), for every ring that has the property of being a ring
-      of fractions.
+      The first declaration is (1). The others are (2), for every ring that has the property of
+      being a ring of fractions.
     checked: 2026-12-25
 
 prop:integrally-closed-domains:
@@ -313,13 +330,14 @@ prop:integral-minimal-polynomial:
   - decl: [minpoly.isIntegrallyClosed_eq_field_fractions,
       minpoly.isIntegrallyClosed_eq_field_fractions',
       Polynomial.exists_monic_aeval_eq_zero_forall_mem_of_mem_map,
-      Polynomial.coeff_mem_radical_span_coeff_of_dvd]
+      minpoly.isIntegrallyClosed_dvd, Polynomial.coeff_mem_radical_span_coeff_of_dvd]
     match: partial
     note: >-
       The first two declarations are (1): the minimal polynomial over A of an integral element
-      is also its minimal polynomial over K. The last two are the two steps of the proof of
-      (2), an equation with coefficients in 𝔭 and the passage to a factor of it; (2) itself
-      is not stated.
+      is also its minimal polynomial over K; the other direction of (1) is immediate. The last
+      three are the steps of the proof of (2): an equation with coefficients in 𝔭, the
+      divisibility by the minimal polynomial, and the passage to a factor. (2) itself was not
+      found in Mathlib.
     checked: 2026-12-25
 
 lem:integral-extensions-of-fields:
@@ -330,22 +348,34 @@ lem:integral-extensions-of-fields:
 thm:lying-over:
   - decl: [Ideal.isMaximal_of_isIntegral_of_isMaximal_under,
       Ideal.isMaximal_under_of_isIntegral_of_isMaximal, Ideal.IsIntegral.under_lt_under,
-      Ideal.exists_ideal_over_prime_of_isIntegral]
+      Ideal.exists_ideal_over_prime_of_isIntegral, Algebra.HasGoingUp.of_isIntegral]
     match: same
     note: >-
       The first two declarations are the two directions of (1), and the third is (2): a
-      strict inclusion of prime ideals of B is strict after restriction to A. The last is (4)
-      for every ideal I of B with I ∩ A ⊆ 𝔭 in place of 𝔮, and for I = 0 it is (3).
+      strict inclusion of prime ideals of B is strict after restriction to A. The fourth, for
+      the ideal 0 of B, is (3), and the last is (4), as the property Algebra.HasGoingUp.
     checked: 2026-12-25
 
 cor:integral-chains:
   - decl: [Ideal.IsIntegral.under_lt_under, Ideal.exists_ideal_over_prime_of_isIntegral,
+      Algebra.HasGoingUp.of_isIntegral, Ideal.exists_ltSeries_of_hasGoingUp,
       Ring.DimensionLEOne.of_isIntegral]
     match: partial
     note: >-
-      The first two declarations are the steps from which the statement on chains follows, and
-      the third is the last statement of the corollary. Chains and their lengths are not
-      compared in Mathlib.
+      The first declaration says that a strict inclusion of prime ideals of B stays strict in
+      A. By the next three, every finite chain of prime ideals of A is the image of a chain of
+      the same length in B: the second gives a prime ideal over the first member, the third
+      says that integral extensions have the going up property, and the fourth lifts the
+      chain. The last declaration is the last statement of the corollary. The equality of the
+      suprema of the lengths was not found in Mathlib.
+    checked: 2026-12-25
+  - decl: TauCeti.ringKrullDim_eq_of_isIntegral_of_faithfulSMul
+    source: tauceti
+    match: partial
+    note: >-
+      The statement on the lengths: the suprema of the lengths of the chains of prime ideals,
+      that is, the Krull dimensions, are the same. Together with the declarations of Mathlib
+      this is the whole corollary.
     checked: 2026-12-25
 
 thm:going-down:
@@ -358,15 +388,49 @@ thm:going-down:
       property, which cannot be named here; there B is an integral domain and integral over
       A, and A is a subring of B and integrally closed.
     checked: 2026-12-25
+  - decl: Algebra.HasGoingDown.of_isIntegral_of_isTorsionFree
+    source: tauceti
+    match: general
+    note: >-
+      The theorem for every algebra B that is integral over A and torsion-free as an A-module;
+      an integral domain that contains A is a case. The conclusion is the property
+      Algebra.HasGoingDown of Mathlib. Mathlib proves the theorem for integral domains B, but
+      as an instance without a name, and therefore the link goes to Tau Ceti.
+    checked: 2026-12-25
+
+ex:integral-extensions:
+  - decl: [QuadraticAlgebra.Int.isIntegralClosure_iff,
+      QuadraticAlgebra.Int.isIntegrallyClosed_iff, Int.isFundamentalDiscr_four_mul_add_one,
+      Int.isFundamentalDiscr_four_mul]
+    match: partial
+    note: >-
+      The integral closure of ℤ in ℚ(√d). QuadraticAlgebra ℤ a b is the ring ℤ[ω] with
+      ω² = a + bω, and it is the integral closure if and only if b² + 4a is a fundamental
+      discriminant. For d = 4m + 1 one takes a = m and b = 1, so ω = (1 + √d)/2, and for the
+      other d one takes a = d and b = 0. The second declaration shows that ℤ[√5] is not
+      integrally closed. The prime ideals of ℤ[i] over (5) and the ring k[T², T³] are not
+      treated by these declarations.
+    checked: 2026-12-25
+  - decl: [TauCeti.CuspidalCurveExample.param, TauCeti.CuspidalCurveExample.param_injective,
+      TauCeti.CuspidalCurveExample.not_isIntegrallyClosed]
+    source: tauceti
+    match: partial
+    note: >-
+      The ring k[T², T³] is not integrally closed. It appears as k[x, y]/(y² + x³), the case
+      c = 0 and n = 3 of the declarations, with the injective homomorphism x ↦ −T², y ↦ T³ to
+      k[T], whose image is k[T², T³]. That k[T] is its integral closure is not among these
+      declarations.
+    checked: 2026-12-25
 
 # 04-noetherian-rings
 
 thm:cohen-noetherian:
-  - decl: IsNoetherianRing.of_prime
+  - decl: [IsNoetherianRing.of_prime, isNoetherianRing_iff_ideal_fg]
     match: same
     note: >-
-      The direction that is not immediate: a ring whose prime ideals are all finitely
-      generated is Noetherian.
+      The first declaration is the direction that is not immediate: a ring whose prime ideals
+      are all finitely generated is Noetherian. By the second all ideals of a Noetherian ring
+      are finitely generated, which is the other direction.
     checked: 2026-12-25
 
 thm:hilbert-basis:
@@ -382,6 +446,15 @@ cor:noetherian-permanence:
     match: same
     note: >-
       The three declarations are (1), (2), and (3), in this order.
+    checked: 2026-12-25
+
+ex:noetherian-rings:
+  - decl: MvPolynomial.not_isNoetherianRing
+    source: tauceti
+    match: partial
+    note: >-
+      The ring of polynomials in infinitely many variables over a nonzero commutative ring is not
+      Noetherian. This was not found in Mathlib.
     checked: 2026-12-25
 
 def:minimal-prime-ideal:
@@ -421,12 +494,22 @@ thm:commutative-artinian-rings:
   - decl: [isArtinianRing_iff_isNoetherianRing_krullDimLE_zero, Ring.krullDimLE_zero_iff,
       IsArtinianRing.setOfPred_isMaximal_finite, IsArtinianRing.isNilpotent_nilradical,
       IsArtinianRing.quotNilradicalPowEquivPi, IsArtinianRing.equivPi]
-    match: same
+    match: partial
     note: >-
       The first two declarations are (1), where the condition on the prime ideals is that the
       Krull dimension is at most 0. In (2) Mathlib states the isomorphism for the quotient by
       the kth power of the nilradical, which is zero for large k. The last declaration is the
-      case of reduced rings.
+      case of reduced rings. That the quotients of an Artinian ring are Artinian is an unnamed
+      instance in Mathlib/RingTheory/Artinian/Module.lean, and that the factors R/𝔪ᵏ are local
+      rings was not found in Mathlib.
+    checked: 2026-12-25
+  - decl: Ideal.isLocalRing_quotient_pow
+    source: tauceti
+    match: partial
+    note: >-
+      The part of (2) that was not found in Mathlib: R/𝔪ᵏ is a local ring for every maximal
+      ideal 𝔪 of a commutative ring and every k ≥ 1. Together with Mathlib this is the whole
+      theorem.
     checked: 2026-12-25
 
 thm:artin-rees:
@@ -435,12 +518,16 @@ thm:artin-rees:
     checked: 2026-12-25
 
 thm:krull-intersection:
-  - decl: [Ideal.mem_iInf_smul_pow_eq_bot_iff, Ideal.iInf_pow_smul_eq_bot_of_le_jacobson,
-      Ideal.iInf_pow_eq_bot_of_isLocalRing, Ideal.iInf_pow_eq_bot_of_isDomain]
+  - decl: [Ideal.mem_iInf_smul_pow_eq_bot_iff,
+      Submodule.exists_mem_and_smul_eq_self_of_fg_of_le_smul,
+      Ideal.iInf_pow_smul_eq_bot_of_le_jacobson, Ideal.iInf_pow_eq_bot_of_isLocalRing,
+      Ideal.iInf_pow_eq_bot_of_isDomain]
     match: partial
     note: >-
-      The first declaration is the second statement of (1), where a depends on x; that one a
-      serves for the whole of N is not stated. The next two are (2), and the last is (3).
+      The first declaration is the second statement of (1), where a depends on x. The second
+      gives one a for the whole of N from N = IN, which Mathlib shows in the proof of the
+      first; the first statement of (1) itself was not found in Mathlib. The next two are (2),
+      and the last is (3).
     checked: 2026-12-25
 
 # 05-dedekind-domains
@@ -463,8 +550,9 @@ thm:discrete-valuation-rings:
     note: >-
       The first declaration is the equivalence of (1), (2), (4), and (5), and contains further
       conditions, for instance that 𝔪/𝔪² has dimension 1 over A/𝔪. The next two are the
-      equivalence of (1) and (3), with an irreducible t, and the last three are the statements on t,
-      n, and u.
+      equivalence of (1) and (3), with an irreducible t; the page asks only that t is not
+      invertible, but such a t is irreducible, since 𝔪 ≠ 0. The last three are the statements
+      on t, n, and u.
     checked: 2026-12-25
 
 def:dedekind-domain:
@@ -481,26 +569,38 @@ thm:dedekind-localisation:
     match: partial
     note: >-
       The declarations are (1) and the first statement of (2). That it is enough to consider
-      the maximal ideals is not stated.
+      the maximal ideals was not found in Mathlib.
     checked: 2026-12-25
 
 def:fractional-ideal:
-  - decl: [FractionalIdeal, IsFractional, FractionalIdeal.inv_eq]
+  - decl: [FractionalIdeal, IsFractional, FractionalIdeal.mem_inv_iff]
     match: definition
     note: >-
       Mathlib defines fractional ideals for a ring R, a submonoid S, and a localisation of R at
-      S; the page treats the case of the nonzero elements of an integral domain. The inverse of
-      the zero ideal is zero in Mathlib, and an invertible fractional ideal is a unit of
-      the semiring of fractional ideals.
+      S; the page treats the case of the nonzero elements of an integral domain. The last
+      declaration is the formula of the page for I⁻¹. The inverse of the zero ideal is zero in
+      Mathlib, and an invertible fractional ideal is a unit of the semiring of fractional
+      ideals.
     checked: 2026-12-25
 
 prop:invertible-ideals:
-  - decl: [FractionalIdeal.right_inverse_eq, FractionalIdeal.fg_of_isUnit,
-      FractionalIdeal.spanSingleton_mul_inv]
+  - decl: [IsFractional.sup, IsFractional.mul, IsFractional.inf_right,
+      FractionalIdeal.isFractional_of_le_one, FractionalIdeal.isFractional_of_fg,
+      FractionalIdeal.isFractional_div_of_ne_zero, FractionalIdeal.right_inverse_eq,
+      FractionalIdeal.fg_of_isUnit, IsUnit.mul_iff, FractionalIdeal.spanSingleton_mul_inv]
     match: partial
     note: >-
-      The first two declarations are (2), and the third is the last statement of (3). The
-      statements (4) and (5) are not in Mathlib for arbitrary integral domains.
+      The first six declarations are (1), where the sixth is about quotients of fractional
+      ideals, of which I⁻¹ is a case. The next two are (2), and the last two are (3);
+      IsUnit.mul_iff holds in every commutative monoid. The statements (4) and (5) were not
+      found in Mathlib for arbitrary integral domains.
+    checked: 2026-12-25
+  - decl: Ideal.exists_isUnit_eq_mul_of_le
+    source: tauceti
+    match: partial
+    note: >-
+      A special case of (4), for ideals J ⊆ I of the ring that are both invertible; the ring
+      need not be an integral domain. The statement (5) was not found in Tau Ceti either.
     checked: 2026-12-25
 
 thm:dedekind-ideals:
@@ -509,19 +609,35 @@ thm:dedekind-ideals:
     note: >-
       The first declaration is the equivalence of (1) and (2), and the second is (3) for a
       Dedekind domain with the uniqueness, stated as unique factorisation in the monoid of the
-      ideals. That (3) implies (1) and (2) is not in Mathlib.
+      ideals. That (3) implies (1) and (2) was not found in Mathlib.
     checked: 2026-12-25
 
 cor:dedekind-fractional-ideals:
-  - decl: ["FractionalIdeal.finprod_heightOneSpectrum_factorization'",
+  - decl: [FractionalIdeal.semifield,
+      "FractionalIdeal.finprod_heightOneSpectrum_factorization'",
       FractionalIdeal.count_finsuppProd, FractionalIdeal.count_mul,
-      FractionalIdeal.count_mono, Ideal.dvd_iff_le]
+      FractionalIdeal.count_mono, Ideal.dvd_iff_le,
+      IsDedekindDomain.HeightOneSpectrum.multiplicity_sup, FractionalIdeal.sup_mul_inf]
     match: partial
     note: >-
-      The integers v_𝔭(I) are FractionalIdeal.count. The first two declarations are the
-      existence and the uniqueness of the exponents, and the third is (1). The next is one
-      direction of the first statement of (2), and the last is its second statement. The formulae
-      (3) are not stated for the integers v_𝔭(I).
+      The first declaration contains the group of the nonzero fractional ideals. The integers
+      v_𝔭(I) are FractionalIdeal.count; the next two declarations are the existence and the
+      uniqueness of the exponents, and the fourth is (1). The fifth is one direction of the
+      first statement of (2), and the sixth is its second statement. Of (3) the seventh gives
+      the minimum for ideals of A, and the last, (I+J)(I∩J) = IJ, links the two formulae. The
+      other direction of (2), and (3) for fractional ideals, were not found in Mathlib.
+    checked: 2026-12-25
+  - decl: [TauCeti.AlgebraicGeometry.WeilDivisor.fractionalIdealDivisorAddEquiv,
+      TauCeti.AlgebraicGeometry.WeilDivisor.coeff_fractionalIdealDivisor,
+      TauCeti.AlgebraicGeometry.WeilDivisor.fractionalIdealDivisor_nonneg_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the isomorphism of the group of the nonzero fractional ideals
+      with the free abelian group on the nonzero prime ideals, and by the second its
+      coefficients are the integers v_𝔭(I). The third says that I ⊆ A if and only if all
+      v_𝔭(I) are at least 0; for IJ⁻¹ in place of I this is the first statement of (2). The
+      formulae (3) were not found in Tau Ceti either.
     checked: 2026-12-25
 
 def:ideal-class-group:
@@ -539,7 +655,16 @@ prop:dedekind-two-generators:
     match: partial
     note: >-
       The first declaration, for a principal fractional ideal a and b = 1, is (2), and the
-      second is (2) for ideals of A. The statement (1) has no declaration of its own.
+      second is (2) for ideals of A. The statement (1) by itself was not found in Mathlib; it
+      follows from the first declaration for a = I𝔭₁⋯𝔭ₙ, b = 1, and c = I.
+    checked: 2026-12-25
+  - decl: FractionalIdeal.exists_coeIdeal_eq_spanSingleton_mul_and_sup_eq_top
+    source: tauceti
+    match: partial
+    note: >-
+      The statement (1) without the integers v_𝔭: for the inverse of I and the ideal
+      𝔞 = 𝔭₁⋯𝔭ₙ it gives b ≠ 0 such that bI⁻¹ is an ideal of A with bI⁻¹ + 𝔞 = A. So b is in
+      I, and v_𝔭ᵢ(bA) = v_𝔭ᵢ(I) for all i.
     checked: 2026-12-25
 
 prop:dedekind-principal:
@@ -549,7 +674,9 @@ prop:dedekind-principal:
       IsPrincipalIdealRing.of_finite_maximals]
     match: same
     note: >-
-      The first two declarations are (1), the next two are (2), and the last is (3).
+      The first two declarations are (1), the next two are (2), and the last is (3). The third
+      assumes that the ideal class group is finite and says when it has one element; nothing is
+      lost, since a trivial group is finite.
     checked: 2026-12-25
 
 thm:dedekind-integral-closure:
@@ -559,6 +686,22 @@ thm:dedekind-integral-closure:
     note: >-
       The declarations with IsIntegralClosure hold for every ring that has the property of
       being the integral closure of A in L.
+    checked: 2026-12-25
+
+ex:dedekind-domains:
+  - decl: [TauCeti.NumberField.SqrtNegFive.isDedekindDomain,
+      TauCeti.NumberField.SqrtNegFive.not_isPrincipal_span_two_omega_sub_one,
+      TauCeti.NumberField.SqrtNegFive.natCard_classGroup_eq_two,
+      TauCeti.NumberField.SqrtNegFive.two_mul_three_eq,
+      TauCeti.NumberField.SqrtNegFive.not_uniqueFactorizationMonoid]
+    source: tauceti
+    match: partial
+    note: >-
+      The ring ℤ[√−5], written as QuadraticAlgebra ℤ (-5) 0 with ω = √−5: it is a Dedekind
+      domain, the ideal 𝔭 = (2, ω − 1) = (2, 1 + ω) is not principal, the ideal class group has
+      two elements, 2 · 3 = (1 + ω)(1 − ω), and the ring is not a unique factorisation domain.
+      The factorisation of (6) into prime ideals and the rings k[X, Y] and k[T², T³] are not
+      treated by these declarations. The example was not found in Mathlib.
     checked: 2026-12-25
 
 # 06-nullstellensatz
@@ -583,8 +726,20 @@ cor:maximal-ideals-polynomial-rings:
   - decl: MvPolynomial.isMaximal_iff_eq_vanishingIdeal_singleton
     match: partial
     note: >-
-      The declaration is (2), where 𝔪ₐ is the ideal of the polynomials that vanish at a; its
-      generators are not given.
+      The declaration is (2), where 𝔪ₐ is the ideal of the polynomials that vanish at a. The
+      generators of 𝔪ₐ, the statement that a is determined by 𝔪ₐ, and the statement (1) were not
+      found in Mathlib.
+    checked: 2026-12-25
+  - decl: [Ideal.isMaximal_under_of_finiteType, MvPolynomial.ker_eval,
+      MvPolynomial.vanishingIdeal_singleton_eq_ker_eval,
+      MvPolynomial.vanishingIdeal_singleton_injective]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is (1), for algebras over a Jacobson ring in place of a field. The
+      next two say that the ideal of the polynomials that vanish at a is generated by the
+      Xᵢ − aᵢ, and the last that a is determined by this ideal. Together with the declaration
+      of Mathlib this is the whole corollary.
     checked: 2026-12-25
 
 def:algebraic-set:
@@ -593,8 +748,8 @@ def:algebraic-set:
     note: >-
       The two maps between ideals and sets of points, for an arbitrary set of variables and an
       extension K of k that need not be algebraically closed. zeroLocus is defined for ideals,
-      and zeroLocus_span gives the zeros of a set of polynomials. Mathlib has no name for the
-      sets that are irreducible over k in this setting.
+      and zeroLocus_span gives the zeros of a set of polynomials. A name for the sets that are
+      irreducible over k in this setting was not found in Mathlib.
     checked: 2026-12-25
 
 thm:nullstellensatz:
@@ -612,9 +767,11 @@ cor:nullstellensatz-correspondence:
       MvPolynomial.isMaximal_iff_eq_vanishingIdeal_singleton]
     match: partial
     note: >-
-      The first two declarations imply the bijection, and the last is the statement on the
-      maximal ideals. The correspondence between prime ideals and irreducible sets is not
-      stated for sets of points in Kⁿ.
+      The first two declarations imply the bijection. The third says that a prime ideal P is the
+      ideal of the set of its zeros, and the last is the statement on the maximal ideals. The
+      correspondence between prime ideals and irreducible sets was not found in Mathlib for sets
+      of points in Kⁿ; for sets of prime ideals it is
+      PrimeSpectrum.isIrreducible_iff_vanishingIdeal_isPrime.
     checked: 2026-12-25
 
 def:jacobson-ring:
@@ -627,10 +784,22 @@ def:jacobson-ring:
     checked: 2026-12-25
 
 thm:nullstellensatz-jacobson-rings:
-  - decl: [finite_of_finite_type_of_isJacobsonRing, isJacobsonRing_of_finiteType]
+  - decl: [finite_of_finite_type_of_isJacobsonRing,
+      Ideal.isMaximal_comap_of_isIntegral_of_isMaximal, isJacobsonRing_of_finiteType]
     match: partial
     note: >-
       The first declaration is the statement on the degree in (1), as A/𝔫 is a finitely
-      generated R-algebra and a field, and the second is (2). That the preimage of 𝔫 is
-      maximal and that ℤ is a Jacobson ring have no declarations of their own.
+      generated R-algebra and a field. So A/𝔫 is integral over R, and the second declaration
+      gives that 𝔪 is maximal; this itself was found in Mathlib only for schemes, as
+      AlgebraicGeometry.Scheme.Hom.closedPoints_subset_preimage_closedPoints. The third is (2).
+      That ℤ is a Jacobson ring, and that A/𝔫 is finite if A is a finitely generated ring, were
+      not found in Mathlib.
+    checked: 2026-12-25
+  - decl: Ideal.isMaximal_under_of_finiteType
+    source: tauceti
+    match: partial
+    note: >-
+      For A = R this is the statement of (1) that the preimage 𝔪 of 𝔫 is a maximal ideal. That ℤ
+      is a Jacobson ring, and that A/𝔫 is finite if A is a finitely generated ring, were not
+      found in Tau Ceti either.
     checked: 2026-12-25

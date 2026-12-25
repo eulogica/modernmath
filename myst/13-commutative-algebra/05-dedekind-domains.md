@@ -368,6 +368,11 @@ trace form are treated in the book of Lang (Chapter IV, Section 2, and Chapter V
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib. Discrete valuation rings are in the directory `Mathlib/RingTheory/DiscreteValuationRing` (by Kevin Buzzard and Andrew Yang). Dedekind domains, their fractional ideals, and their integral closures are in
-`Mathlib/RingTheory/DedekindDomain` and `Mathlib/RingTheory/FractionalIdeal` (by Kenji Nakagawa, Anne Baanen, Filippo A. E. Nuccio, María Inés de Frutos-Fernández, Yongle Hu, and Kenny Lau). In Mathlib, as on this page, every field is a
+The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib discrete valuation rings are in the directory `Mathlib/RingTheory/DiscreteValuationRing` (by Kevin Buzzard and Andrew Yang). Dedekind domains, their fractional ideals, and their integral closures are in
+`Mathlib/RingTheory/DedekindDomain` and `Mathlib/RingTheory/FractionalIdeal` (by Kenji Nakagawa, Anne Baanen, Filippo A. E. Nuccio, María Inés de Frutos-Fernández, Yongle Hu, and Kenny Lau), and the ideal class group is in
+`Mathlib/RingTheory/ClassGroup/Basic.lean` (by Anne Baanen). In Mathlib, as on this page, every field is a
 Dedekind domain.
+
+Some statements of this page were not found in Mathlib, but they are in Tau Ceti: the description of the inclusion of fractional ideals by the integers $v_{\mathfrak{p}}$ in {prf:ref}`cor-dedekind-fractional-ideals`(2), in the directory
+`TauCeti/AlgebraicGeometry/WeilDivisor/FractionalIdealDivisor`, a special case of {prf:ref}`prop-invertible-ideals`(4) and a form of {prf:ref}`prop-dedekind-two-generators`(1), in the files `Divisibility.lean` and
+`CoprimeRepresentative.lean` of the directory `TauCeti/RingTheory/FractionalIdeal`, and the class group of $\mathbb{Z}[\sqrt{-5}\,]$, in `TauCeti/NumberTheory/NumberField/WorkedExamples/SqrtNegFive/ClassNumber.lean`. These files are by the Tau Ceti contributors.

@@ -310,9 +310,10 @@ The text on this page follows the books of Atiyah and Macdonald \cite[Chapter~4]
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib. Primary submodules are in
+The formalisation links on this page point to Mathlib, and one of them points to Tau Ceti. In Mathlib primary submodules are in
 \nolinkurl{Mathlib/RingTheory/IsPrimary.lean} and primary ideals in \nolinkurl{Mathlib/RingTheory/Ideal/IsPrimary.lean} (by Kenny Lau and Yakov Pechersky), associated prime ideals are in
-the directory \nolinkurl{Mathlib/RingTheory/Ideal/AssociatedPrime} (by Andrew Yang and Jinzhao Pan), and primary decompositions are in
+the directory \nolinkurl{Mathlib/RingTheory/Ideal/AssociatedPrime} (by Andrew Yang, Jinzhao Pan, and Nailin Guan), and primary decompositions are in
 \nolinkurl{Mathlib/RingTheory/Lasker.lean} (by Thomas Browning and Yakov Pechersky). Mathlib treats submodules of a module, and it calls a prime ideal associated
 if it is the radical of an annihilator $\mathrm{ann}(x)$. For Noetherian rings this is the same as Definition~\ref{def:associated-prime-ideal}, and with it
-the first uniqueness theorem holds in every commutative ring.
+the first uniqueness theorem holds in every commutative ring. For finitely generated prime ideals of other commutative rings the agreement of the two notions was not found in Mathlib,
+but it is in Tau Ceti, in the file \nolinkurl{TauCeti/RingTheory/Ideal/AssociatedPrime/Basic.lean} (by the Tau Ceti contributors).
