@@ -1,0 +1,109 @@
+# Formalisations of statements of the area Probability theory and stochastic processes (60-XX)
+# (see formal/README.md).
+
+# 01-probability-spaces-and-independence
+
+def:probability-space:
+  - decl: MeasureTheory.IsProbabilityMeasure
+    match: definition
+    note: >-
+      A probability space is a measurable space with a measure of total mass 1.
+      Mathlib writes random variables as measurable, or almost everywhere measurable,
+      functions, and the distribution of X as the image measure
+      MeasureTheory.Measure.map X P.
+    checked: 2026-12-24
+
+prop:distribution-functions:
+  - decl: [ProbabilityTheory.cdf, ProbabilityTheory.monotone_cdf,
+      ProbabilityTheory.tendsto_cdf_atBot, ProbabilityTheory.tendsto_cdf_atTop,
+      ProbabilityTheory.cdf_eq_real, MeasureTheory.Measure.eq_of_cdf,
+      ProbabilityTheory.cdf_measure_stieltjesFunction]
+    match: same
+    note: >-
+      The statements are for probability measures on ℝ, that is, for the distributions
+      of real random variables. The distribution function is a StieltjesFunction,
+      which includes right continuity. eq_of_cdf is (2), and
+      cdf_measure_stieltjesFunction gives (3), with the identity function on ℝ as the
+      random variable.
+    checked: 2026-12-24
+
+def:conditional-probability:
+  - decl: [ProbabilityTheory.cond, ProbabilityTheory.cond_apply]
+    match: definition
+    note: >-
+      cond defines the conditional measure for any measure and any set, also if the
+      set has measure zero; cond_apply is the formula of the page.
+    checked: 2026-12-24
+
+prop:total-probability-bayes:
+  - decl: [ProbabilityTheory.sum_meas_smul_cond_fiber,
+      ProbabilityTheory.cond_eq_inv_mul_cond_mul]
+    match: partial
+    note: >-
+      sum_meas_smul_cond_fiber is the law of total probability for the partition into
+      the fibres of a random variable with finitely many values, as an equality of
+      measures. cond_eq_inv_mul_cond_mul is Bayes's theorem with P(A) in the
+      denominator. Infinite partitions are not covered.
+    checked: 2026-12-24
+
+def:independence:
+  - decl: [ProbabilityTheory.iIndepSets, ProbabilityTheory.iIndepSet,
+      ProbabilityTheory.iIndep, ProbabilityTheory.iIndepFun]
+    match: definition
+    note: >-
+      Independence of families of sets of events, of events, of σ-algebras, and of
+      random variables. iIndepSet is defined by the generated σ-algebras, and
+      iIndepSet_iff_meas_biInter is the formula of the page. These are special cases
+      of independence for a Markov kernel.
+    checked: 2026-12-24
+
+thm:independent-pi-systems:
+  - decl: ProbabilityTheory.iIndepSets.iIndep
+    match: same
+    note: >-
+      The σ-algebras are given with the equalities m i = generateFrom (π i).
+    checked: 2026-12-24
+
+cor:independence-criteria:
+  - decl: [ProbabilityTheory.iIndepSet_iff_meas_biInter,
+      ProbabilityTheory.iIndepFun_iff_measure_inter_preimage_eq_mul]
+    match: related
+    note: >-
+      The first declaration says that events are independent in the sense of the page
+      if and only if the σ-algebras they generate are, which is what (1) rests on. The
+      second is the criterion for independent random variables with all measurable
+      sets; the criterion of (2) with distribution functions is not one of these
+      declarations.
+    checked: 2026-12-24
+
+prop:independent-blocks:
+  - decl: [ProbabilityTheory.indep_iSup_of_disjoint, ProbabilityTheory.iIndepFun.comp]
+    match: partial
+    note: >-
+      indep_iSup_of_disjoint is (1) for two blocks. iIndepFun.comp is (2).
+    checked: 2026-12-24
+
+def:tail-sigma-algebra:
+  - decl: [Filter.limsup, Filter.limsup_eq_iInf_iSup_of_nat]
+    match: definition
+    note: >-
+      Mathlib uses one definition of the limit superior for both notions, in the
+      complete lattice of the subsets of Ω and in that of the σ-algebras on Ω. The
+      second declaration is the formula of the page.
+    checked: 2026-12-24
+
+thm:borel-cantelli:
+  - decl: [MeasureTheory.measure_limsup_atTop_eq_zero,
+      ProbabilityTheory.measure_limsup_eq_one]
+    match: general
+    note: >-
+      The first declaration is (1), for any measure. The second is (2).
+    checked: 2026-12-24
+
+thm:kolmogorov-zero-one:
+  - decl: ProbabilityTheory.measure_zero_or_one_of_measurableSet_limsup_atTop
+    match: general
+    note: >-
+      The sequence may be indexed by any nonempty directed ordered set without maximal
+      elements in which two elements have a supremum, instead of the natural numbers.
+    checked: 2026-12-24

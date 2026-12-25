@@ -382,8 +382,8 @@ Hodges attributes the back-and-forth argument to Huntington and Hausdorff
 Cantor, he alternated between the two enumerations, skipping points already
 paired (§45, p. 178 of {cite}`Huntington1905`). His rule for finding the
 next partner assumes that the first $n$ points of one enumeration are paired
-with the first $n$ of the other. The earlier choices need not have this property, as
-Plotkin showed by an example in 1993 (§3 of {cite}`Plotkin1993`).
+with the first $n$ of the other. The earlier choices need not have this property. For the
+history of the argument Hodges refers to Plotkin (p. 128 of {cite}`Hodges1993`).
 The proof of {prf:ref}`thm-cantor-dense-orders` uses all the pairs already chosen
 to determine the interval in which the next partner must lie. Hausdorff also
 used the method in his treatise of 1914 {cite:p}`Hausdorff1914`.
@@ -398,7 +398,7 @@ $\mathrm{DLO}$ in {prf:ref}`thm-dlo-complete`, without the use of countable mode
 
 Categoricity in a cardinal was introduced in 1954 by Łoś {cite:p}`Los1954Categoricity` and by
 Vaught ({cite}`Vaught1954`; p. 650 of {cite}`Hodges1993`). Both pointed out
-{prf:ref}`thm-vaught-test` (p. 315, footnote 17 of {cite}`Vaught1961`; p. 318 of
+{prf:ref}`thm-vaught-test` (p. 315, footnote 17 of {cite}`Vaught1961`; p. 319 of
 {cite}`Hodges1993`). Łoś also asked whether a theory in a countable language that is categorical
 in one uncountable cardinal is categorical in all of them. Morley proved this in 1965
 ({cite}`Morley1965`; p. 650 of {cite}`Hodges1993`).

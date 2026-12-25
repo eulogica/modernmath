@@ -171,8 +171,8 @@ Vershik introduced Cartan subalgebras of von Neumann algebras in 1971 {cite:p}`V
 Feldman and Moore showed in 1977 that they correspond to twisted measured equivalence relations
 {cite:p}`FeldmanMoore1977II`; see p. 29 and Definition 2.1 of {cite}`Renault2008`. For
 C*-algebras, Zeller-Meier had found in 1968 when a commutative algebra is maximal abelian in its
-reduced crossed product by a discrete group (Proposition 4.14 of {cite}`ZellerMeier1968`), and
-the diagonalisation of AF algebras is a method of Strătilă and Voiculescu
+reduced crossed product by a discrete group (Proposition 4.14 of {cite}`ZellerMeier1968`;
+p. 56 of {cite}`Renault2008`), and the diagonalisation of AF algebras is a method of Strătilă and Voiculescu
 {cite:p}`StratilaVoiculescu1975`. Kumjian introduced the normaliser, regular subalgebras, and
 C*-diagonals in 1986 and showed that the diagonals of separable C*-algebras correspond to the
 twists over principal groupoids {cite:p}`Kumjian1986`. The original definition (Definition

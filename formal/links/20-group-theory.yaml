@@ -218,3 +218,214 @@ def:gromov-hyperbolic:
     note: >-
       The Gromov product only, for pseudometric spaces. In Mathlib the base point is the first argument.
     checked: 2026-12-24
+
+# Background for the import of l1-homology and bounded cohomology.
+
+def:g-module:
+  - decl: [Rep, Representation.invariants, Representation.Coinvariants]
+    match: definition
+    note: >-
+      Representations of a monoid on modules over a commutative ring, with their category. The
+      submodule of invariants and the module of coinvariants are defined as here.
+    checked: 2026-12-25
+
+prop:invariants-coinvariants:
+  - decl: [Rep.coinvariantsAdjunction, Rep.coinvariantsFunctor]
+    match: partial
+    note: >-
+      The coinvariants are left adjoint to the functor that gives a module the trivial action, which
+      is part (2) for coinvariants and implies that they preserve cokernels, as in part (3).
+    checked: 2026-12-25
+
+def:standard-resolution:
+  - decl: [Rep.standardComplex, Rep.standardComplex.d_eq, Rep.standardComplex.ε, Rep.barComplex]
+    match: same
+    note: >-
+      The standard complex, with the formula for its differentials, and its augmentation. The bar
+      complex is the isomorphic complex of free modules on the powers of the group.
+    checked: 2026-12-25
+
+thm:standard-resolution:
+  - decl: [Rep.standardResolution, Rep.barResolution, Rep.barComplex.d_single, Rep.barComplex.isoStandardComplex]
+    match: partial
+    note: >-
+      Both complexes are projective resolutions of the trivial representation, and the third
+      declaration is the formula for the differential in terms of the bar symbols. The basis of the
+      standard complex appears in the isomorphism between the two.
+    checked: 2026-12-25
+
+def:group-homology:
+  - decl: [groupHomology, groupHomology.inhomogeneousChains, groupHomology.inhomogeneousChains.d_single, groupCohomology, groupCohomology.inhomogeneousCochains, inhomogeneousCochains.d]
+    match: same
+    note: >-
+      The same complexes with the same signs and the same action of the first group element. The
+      group and the ring are in the same universe.
+    checked: 2026-12-25
+
+thm:group-homology-resolutions:
+  - decl: [groupHomology.inhomogeneousChainsIso, groupCohomology.inhomogeneousCochainsIso, groupHomologyIso, groupCohomologyIso, groupHomologyIsoTor, groupCohomologyIsoExt]
+    match: same
+    note: >-
+      The six isomorphisms. Tor is here the functor for representations, defined with coinvariants
+      of tensor products, and Ext is taken in the category of representations.
+    checked: 2026-12-25
+
+prop:group-homology-exact-sequence:
+  - decl: [groupHomology.δ, groupHomology.mapShortComplex₁_exact, groupHomology.mapShortComplex₂_exact, groupHomology.mapShortComplex₃_exact, groupCohomology.δ, groupCohomology.mapShortComplex₁_exact, groupCohomology.mapShortComplex₂_exact, groupCohomology.mapShortComplex₃_exact, groupCohomology.δ_naturality]
+    match: same
+    note: >-
+      Exactness is stated at the three kinds of terms separately. The naturality of the connecting
+      homomorphisms is in Mathlib for cohomology.
+    checked: 2026-12-25
+  - decl: TauCeti.groupHomology.δ_naturality
+    source: tauceti
+    match: partial
+    note: >-
+      The naturality of the connecting homomorphisms in homology, also for a homomorphism of groups.
+    checked: 2026-12-25
+
+prop:group-homology-functoriality:
+  - decl: [groupHomology.chainsMap, groupHomology.map, groupHomology.map_id, groupHomology.map_comp, groupCohomology.cochainsMap, groupCohomology.map, groupCohomology.map_id, groupCohomology.map_comp]
+    match: partial
+    note: >-
+      Parts (1) to (3).
+    checked: 2026-12-25
+  - decl: TauCeti.groupCohomology.map_eq_id_of_inner
+    source: tauceti
+    match: partial
+    note: >-
+      Part (4) for cohomology. The statement for homology is not linked.
+    checked: 2026-12-25
+
+prop:group-homology-duality:
+  - decl: [Rep.groupCohomologyKronecker, Rep.groupCohomologyKronecker_naturality, Rep.groupCohomologyKronecker_π_π]
+    source: tauceti
+    match: partial
+    note: >-
+      The evaluation of cohomology on homology, with its naturality and its formula on cocycles and
+      cycles. The isomorphism of complexes in part (1) and the exact sequence in part (3) are not
+      stated for groups.
+    checked: 2026-12-25
+
+prop:group-homology-degree-zero:
+  - decl: [groupHomology.H0Iso, groupCohomology.H0Iso]
+    match: same
+    note: >-
+      The two natural isomorphisms.
+    checked: 2026-12-25
+
+def:crossed-homomorphism:
+  - decl: [groupCohomology.cocycles₁, groupCohomology.coboundaries₁, groupCohomology.IsCocycle₁, groupCohomology.IsCoboundary₁]
+    match: definition
+    note: >-
+      Under the names one-cocycle and one-coboundary, as submodules of the functions on the group
+      and as predicates.
+    checked: 2026-12-25
+
+thm:group-homology-degree-one:
+  - decl: [groupCohomology.H1Iso, groupCohomology.H1IsoOfIsTrivial, groupHomology.H1AddEquivOfIsTrivial]
+    match: same
+    note: >-
+      The three parts. The last isomorphism is stated as an isomorphism of abelian groups, with the
+      formula given here.
+    checked: 2026-12-25
+
+lem:augmentation-ideal:
+  - decl: [Rep.augmentationIdeal, Rep.augmentationSES_shortExact, TauCeti.AugmentationIdeal.singleSub, TauCeti.AugmentationIdeal.span_range_singleSub_eq_top]
+    source: tauceti
+    match: partial
+    note: >-
+      The augmentation ideal as a representation, its short exact sequence, and the elements g - 1,
+      which generate it. The isomorphism with the crossed homomorphisms is not linked.
+    checked: 2026-12-25
+
+prop:homology-free-groups:
+  - decl: [TauCeti.isZero_groupHomology_freeGroup, Representation.freeCocycleEquiv]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is part (2) for homology with trivial coefficients in the ring, proved
+      with a wedge of circles. The second one says that a crossed homomorphism on a free group is
+      determined by arbitrary values on the basis, which gives the second sequence in part (3).
+    checked: 2026-12-25
+
+ex:homology-cyclic-groups:
+  - decl: [Rep.FiniteCyclicGroup.groupHomologyIsoEven, Rep.FiniteCyclicGroup.groupHomologyIsoOdd, Rep.FiniteCyclicGroup.groupCohomologyIsoEven, Rep.FiniteCyclicGroup.groupCohomologyIsoOdd]
+    match: partial
+    note: >-
+      Part (2), for all coefficients.
+    checked: 2026-12-25
+  - decl: [Rep.InfiniteCyclicGroup.isZero_groupHomology_add_two, Rep.InfiniteCyclicGroup.groupHomologyIso₁, Rep.InfiniteCyclicGroup.isZero_groupCohomology_add_two, Rep.InfiniteCyclicGroup.groupCohomologyIso₁]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1), for all coefficients.
+    checked: 2026-12-25
+
+def:induced-module:
+  - decl: [Rep.ind, Rep.coind]
+    match: general
+    note: >-
+      For any homomorphism of groups in place of the inclusion of a subgroup. The induced
+      representation is defined by coinvariants of a tensor product.
+    checked: 2026-12-25
+
+thm:shapiro-lemma:
+  - decl: [groupHomology.indIso, groupCohomology.coindIso, Rep.indCoindIso]
+    match: partial
+    note: >-
+      Part (1), known as Shapiro's lemma, and part (3).
+    checked: 2026-12-25
+  - decl: [groupHomology.isZero_indBot_succ, groupCohomology.isZero_coindBot_succ]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2), with modules that are induced or coinduced from the trivial subgroup.
+    checked: 2026-12-25
+
+thm:homology-finite-groups:
+  - decl: [groupHomology.natCard_nsmul_eq_zero, groupCohomology.natCard_nsmul_eq_zero, groupHomology.subsingleton_of_bijective_nsmul, groupCohomology.subsingleton_of_bijective_nsmul, groupHomology.finite_succ]
+    source: tauceti
+    match: partial
+    note: >-
+      Parts (1) and (2), and part (3) for homology with the integers as the ring. The proofs use the
+      transfer in homology and the corestriction in cohomology.
+    checked: 2026-12-25
+
+# Bounded cohomology, ℓ¹-homology, and quasimorphisms.
+def:bounded-cohomology-group:
+  - decl: ContinuousLinearMap.hochschildBimoduleCohomology
+    source: tauceti
+    match: related
+    note: >-
+      The bounded Hochschild cohomology of a normed algebra with coefficients in a normed bimodule.
+      The definition of this page is the analogue for the functions on a group.
+    checked: 2026-12-25
+
+thm:bounded-cohomology-amenable:
+  - decl: [TauCeti.IsAmenable, TauCeti.isAmenable_iff_forall_subsingleton_hochschildBimoduleCohomology_one]
+    source: tauceti
+    match: related
+    note: >-
+      The analogue of the equivalence of (a) and (c) for normed algebras, where it is the definition
+      of amenability. The relation with the amenability of groups is not a part of the declarations.
+    checked: 2026-12-25
+
+prop:l1-chains-dual:
+  - decl: lp.bcfDualEquiv
+    source: tauceti
+    match: partial
+    note: >-
+      The case of real coefficients in one degree. The bounded functions on a discrete space are
+      isometrically isomorphic to the dual of its ℓ¹-space. The differentials are not considered.
+    checked: 2026-12-25
+
+ex:translation-number:
+  - decl: [CircleDeg1Lift, CircleDeg1Lift.translationNumber, CircleDeg1Lift.dist_map_map_zero_lt, CircleDeg1Lift.tendsto_translationNumber, CircleDeg1Lift.dist_map_zero_translationNumber_le, CircleDeg1Lift.translationNumber_translate, CircleDeg1Lift.translationNumber_of_eq_add_int]
+    match: partial
+    note: >-
+      Parts (1) and (2). The first declaration is the monoid of all monotone maps that commute with
+      the translation by one, and the group of the example consists of its invertible elements. The third
+      declaration is the estimate that makes the value at zero a quasimorphism. Part (3) is not
+      formalised.
+    checked: 2026-12-25
