@@ -346,7 +346,7 @@ definitions in the literature are different, but equivalent for valuation rings.
 Prestel define Henselian fields by the uniqueness of extensions (Section 4.1, p. 86 of
 {cite}`EnglerPrestel2005`), and Neukirch by the lifting of factorisations (Chapter II, Section 6
 of {cite}`Neukirch1999`). Grothendieck defines Henselian local rings by the decomposition of the
-finite algebras over them (18.5.8, p. 130 of {cite}`EGAIV4`). The definition by simple zeros on
+finite algebras over them (18.5.8 and 18.5.9(ii), p. 130 of {cite}`EGAIV4`). The definition by simple zeros on
 this page is the one of Alonso, Lombardi, and Perdry (Definition 5.1 of
 {cite}`AlonsoLombardiPerdry2008`) and of the Stacks Project (Tag 04GF of {cite}`StacksProject`),
 and Alonso, Lombardi, and Perdry also prove that then simple zeros of all polynomials can be
@@ -356,9 +356,10 @@ all rings that are complete for the powers of an ideal (Theorem 7.3, p. 183 of
 {cite}`Eisenbud1995`). The form for complete fields is also in an appendix of the article of
 Cassels on global fields (Appendix C of {cite}`Cassels1967`).
 
-Krasner's lemma is already in the paper of Ostrowski of 1917, for complete fields (Hilfssatz, p.
-197 of {cite}`Ostrowski1917`), as Roquette remarks (Section 2.2 of {cite}`Roquette2002`). The
-proofs of {prf:ref}`thm-squares-p-adic` and {prf:ref}`thm-automorphisms-of-p-adic-numbers` follow
+For complete fields Krasner's lemma is already in the paper of Ostrowski of 1917, with half of the
+least distance between two conjugates in the hypothesis (Hilfssatz, p. 197 of
+{cite}`Ostrowski1917`). Roquette remarks that the proof of Ostrowski gives the lemma with the
+least distance itself (Section 2.2 of {cite}`Roquette2002`). The proofs of {prf:ref}`thm-squares-p-adic` and {prf:ref}`thm-automorphisms-of-p-adic-numbers` follow
 the book of Robert (Chapter 1, Section 6 of {cite}`Robert2000`).
 
 % formalisation-note

@@ -129,7 +129,7 @@ If they do not hold, then there is a non-Archimedean absolute value on $K$ that 
 :::
 
 :::{prf:proof}
-(1)$\Rightarrow$(2),(3): As in the proof of {prf:ref}`thm-absolute-values-rational-functions`(2), every $x\in K^\times$ satisfies $x^n=1$ for some $n\geq1$. So $v(x)=0$ for every valuation $v$, by {prf:ref}`prop-elementary-valuation-rules`(1), and $|x|=1$ for every absolute value.
+(1)$\Rightarrow$(2),(3): Every $x\in K^\times$ lies in a finite subfield of $K$, by {prf:ref}`thm-finite-extensions`, so $x^n=1$ for some $n\geq1$. So $v(x)=0$ for every valuation $v$, by {prf:ref}`prop-elementary-valuation-rules`(1), and $|x|=1$ for every absolute value.
 
 Now suppose that (1) does not hold. We show that $K$ is an algebraic extension of a field $K_0$ with a discrete valuation. By {prf:ref}`thm-extension-of-valuations`(1) and {prf:ref}`thm-algebraic-extensions-of-valuations`(3) this valuation extends to a valuation of $K$ of rank one, and {prf:ref}`prop-absolute-values-and-valuations` gives a non-Archimedean
 absolute value on $K$ that is not trivial. So (2) and (3) do not hold, and the last statement is proved.

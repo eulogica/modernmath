@@ -101,7 +101,7 @@ f(b)=c_0+\sum_{i=1}^nc_ic_0^iz^{-i}=c_0z^{-n}g(z)=0.
 
 \begin{lemma}[Values of conjugate elements]\label{lem:unique-extension-conjugates}
 \uses{def:extension-of-a-valuation, def:valuation-ring, def:normal-extension, def:minimal-polynomial, def:galois-extension}
-\source{\cite[Proposition~3.2.16(1), p.~70]{EnglerPrestel2005} for (1); \cite[Remark~3.2.17, p.~71]{EnglerPrestel2005} for the value $w(x)$ in (2) if $L$ is a separable closure of $K$; \cite[Chapter~II, Section~6, pp.~146--147]{Neukirch1999} for the values of the zeros and of the coefficients in (2) if $\Gamma_v\subseteq\mathbb{R}$}
+\source{\cite[Proposition~3.2.16(1), p.~70]{EnglerPrestel2005} for (1) if $L/K$ is normal; \cite[Remark~3.2.17, p.~71]{EnglerPrestel2005} for the value $w(x)$ in (2) if $L$ is a separable closure of $K$; \cite[Chapter~II, Section~6, pp.~146--147]{Neukirch1999} for the values of the zeros and of the coefficients in (2) if $\Gamma_v\subseteq\mathbb{R}$}
 Let $L/K$ be an algebraic extension of fields, let $v$ be a valuation of $K$, and let $w$ be a valuation of $L$ that extends $v$. Suppose that $\mathcal{O}_w$ is the only valuation ring $B$ of $L$ with $B\cap K=\mathcal{O}_v$.
 \begin{enumerate}
 \item $w(\sigma(x))=w(x)$ for all $\sigma\in\operatorname{Aut}_K(L)$ and $x\in L$.
@@ -235,7 +235,7 @@ The local ring $\mathbb{Z}_{(p)}$ is not Henselian. The polynomial $X^2+X+p$ is 
 
 \begin{theorem}[Krasner's lemma]\label{thm:krasner-lemma}
 \uses{def:henselian-local-ring, def:extension-of-a-valuation, def:separable-extension, def:minimal-polynomial, def:algebraically-closed}
-\origin{\cite[Hilfssatz, p.~197]{Ostrowski1917} for complete fields}
+\origin{\cite[Hilfssatz, p.~197]{Ostrowski1917} for complete fields, if the distance of $b$ from $a$ is less than half of the least distance of $a$ from its conjugates}
 \source{\cite[Theorem~4.1.7, pp.~91--92]{EnglerPrestel2005}; \cite[Chapter~II, Section~6, Exercise~2, p.~152]{Neukirch1999} if $\Gamma_v\subseteq\mathbb{R}$}
 Let $v$ be a Henselian valuation of a field $K$, let $L$ be an algebraic closure of $K$, and let $w$ be a valuation of $L$ that extends $v$. Let $a\in L$ be separable over $K$, and let $b\in L$ satisfy
 \[
@@ -327,11 +327,11 @@ K\"ursch\'ak that appeared in 1913 \cite[Sections~2.1 and~2.2]{Roquette2002}. Os
 \cite[Remark~2.4.6, p.~53, and p.~85]{EnglerPrestel2005}.
 
 Fields for which Hensel's lemma holds without completeness were studied by Ostrowski in a paper of 1934, under the name ``relativ perfekt''. Azumaya introduced the notion of a Henselian ring for local rings in 1951 \cite[Section~5.1]{Roquette2002}, \cite[p.~125, footnote]{EGAIV4}. The definitions in the literature are different, but equivalent for valuation rings. Engler and Prestel define Henselian fields by the uniqueness of extensions \cite[Section~4.1, p.~86]{EnglerPrestel2005}, and
-Neukirch by the lifting of factorisations \cite[Chapter~II, Section~6]{Neukirch1999}. Grothendieck defines Henselian local rings by the decomposition of the finite algebras over them \cite[18.5.8, p.~130]{EGAIV4}. The definition by simple zeros on this page is the one of Alonso, Lombardi, and Perdry \cite[Definition~5.1]{AlonsoLombardiPerdry2008} and of the Stacks Project \cite[Tag~04GF]{StacksProject}, and
+Neukirch by the lifting of factorisations \cite[Chapter~II, Section~6]{Neukirch1999}. Grothendieck defines Henselian local rings by the decomposition of the finite algebras over them \cite[18.5.8 and 18.5.9(ii), p.~130]{EGAIV4}. The definition by simple zeros on this page is the one of Alonso, Lombardi, and Perdry \cite[Definition~5.1]{AlonsoLombardiPerdry2008} and of the Stacks Project \cite[Tag~04GF]{StacksProject}, and
 Alonso, Lombardi, and Perdry also prove that then simple zeros of all polynomials can be lifted \cite[Proposition~5.4 and Corollary~5.5]{AlonsoLombardiPerdry2008}. Matsumura states Hensel's lemma for complete local rings \cite[Theorem~8.3]{Matsumura1986}, and Eisenbud for all rings that are complete for the powers of an ideal \cite[Theorem~7.3, p.~183]{Eisenbud1995}. The form for complete fields is
 also in an appendix of the article of Cassels on global fields \cite[Appendix~C]{Cassels1967}.
 
-Krasner's lemma is already in the paper of Ostrowski of 1917, for complete fields \cite[Hilfssatz, p.~197]{Ostrowski1917}, as Roquette remarks \cite[Section~2.2]{Roquette2002}. The proofs of Theorems~\ref{thm:squares-p-adic} and~\ref{thm:automorphisms-of-p-adic-numbers} follow the book of Robert \cite[Chapter~1, Section~6]{Robert2000}.
+For complete fields Krasner's lemma is already in the paper of Ostrowski of 1917, with half of the least distance between two conjugates in the hypothesis \cite[Hilfssatz, p.~197]{Ostrowski1917}. Roquette remarks that the proof of Ostrowski gives the lemma with the least distance itself \cite[Section~2.2]{Roquette2002}. The proofs of Theorems~\ref{thm:squares-p-adic} and~\ref{thm:automorphisms-of-p-adic-numbers} follow the book of Robert \cite[Chapter~1, Section~6]{Robert2000}.
 
 % formalisation-note
 
