@@ -236,7 +236,7 @@ forms of the remainder are those in common use.
 
 % formalisation-note
 
-In Mathlib, Taylor polynomials are treated in the file `Mathlib/Analysis/Calculus/Taylor.lean` by Moritz Doll. They are defined there with derivatives relative to a set, which are $0$ at the
+In Mathlib, Taylor polynomials are treated in the file `Taylor.lean` of the folder `Mathlib/Analysis/Calculus`, by Moritz Doll. They are defined there with derivatives relative to a set, which are $0$ at the
 points where they do not exist. The file contains the theorem with the three remainders and a bound for functions with values in a normed space, with the
 constant $\frac C{n!}$ in place of $\frac C{(n+1)!}$. The test with the second derivative is in the file `DerivativeTest.lean` in the same folder. The function in
-{prf:ref}`ex-taylor`(3) is studied in `Mathlib/Analysis/SpecialFunctions/SmoothTransition.lean`.
+{prf:ref}`ex-taylor`(3) is studied in the file `SmoothTransition.lean` on special functions.

@@ -1,5 +1,5 @@
 ---
-description: "Real functions, the area 26-XX of MSC2020 in ModernMath: the topology of the real line and the extended real numbers."
+description: "Real functions, the area 26-XX of MSC2020 in ModernMath: the real line, derivatives, Taylor's theorem, convex functions, and the inverse and implicit function theorems."
 ---
 
 (sec-about-real-functions)=
@@ -8,8 +8,12 @@ description: "Real functions, the area 26-XX of MSC2020 in ModernMath: the topol
 This area of [ModernMath](#sec-modernmath) is the area 26-XX of MSC2020, the
 Mathematics Subject Classification. Its pages treat, in the sub-area 26Axx Functions of one variable,
 [the topology of the real line](#sec-topology-of-the-line), with the rational and the irrational numbers, the subgroups of the
-line, and the closed subfields of the complex numbers, and [the extended real numbers](#sec-extended-real-numbers), with the
-continuity of their operations and the rules for limits superior. Permanent tags assigned in this area begin
+line, and the closed subfields of the complex numbers, [the extended real numbers](#sec-extended-real-numbers), with the
+continuity of their operations and the rules for limits superior, [derivatives and the mean value theorem](#sec-derivatives-one-variable),
+[Taylor's theorem](#sec-taylor-theorem), and [convex functions](#sec-convex-functions-line), with the inequalities that follow from Jensen's
+inequality. In the sub-area 26Bxx Functions of several variables they treat
+[the derivative of maps between normed spaces](#sec-frechet-derivative) and
+[the inverse and implicit function theorems](#sec-inverse-implicit-functions). Permanent tags assigned in this area begin
 with R.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
@@ -41,6 +45,13 @@ Functions with many discontinuities appeared as examples in the theory of the in
 integrable function that is discontinuous at every rational number (§20 of {cite}`Thomae1875`). Kronecker studied in 1884 how
 well linear equations can be solved approximately in integers, and his first case shows when the integral combinations of two
 real numbers are dense (§1 of {cite}`Kronecker1884`). More is said on [](#sec-topology-of-the-line).
+
+Cauchy's lectures of 1823 on the infinitesimal calculus define the derivative by a limit and deduce the mean value theorem for functions with
+continuous derivative (Seventh lesson of {cite}`Cauchy1823`). Darboux showed in 1875 that every derivative takes all intermediate values
+(pp. 109–110 of {cite}`Darboux1875`). Jensen introduced convex functions in 1906 and derived the usual inequalities between means from them
+{cite:p}`Jensen1906`. For functions of several variables, Young gave the definition of the differential a central place in his tract of 1910
+(Article 17 of {cite}`Young1910`), and Fréchet extended it in 1925 to maps between normed spaces (p. 308 of {cite}`Frechet1925`). More is said on the
+pages on these subjects.
 
 % formalisation-note
 

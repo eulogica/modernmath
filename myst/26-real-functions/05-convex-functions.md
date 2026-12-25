@@ -69,7 +69,7 @@ Let $f\colon I\to\mathbb{R}$ be convex.
 1. At every $x\in J$ the one-sided derivatives exist, and $f'_-(x)\le f'_+(x)$. They are
 
    $$
-   f'_-(x)=\sup\{s_f(x,y):y\in I,\ y<x\},\qquad f'_+(x)=\inf\{s_f(x,y):y\in I,\ y>x\}.
+   f'_-(x)=\sup_{y\in I,\,y<x}s_f(x,y),\qquad f'_+(x)=\inf_{y\in I,\,y>x}s_f(x,y).
    $$
 
 1. If $x<y$ are points of $J$, then $f'_+(x)\le s_f(x,y)\le f'_-(y)$. So $f'_-$ and $f'_+$ are increasing on $J$. If $f$ is strictly convex, both
@@ -345,7 +345,7 @@ derivatives of convex functions (Section 4.1, p. 85 of {cite}`BenyaminiLindenstr
 
 % formalisation-note
 
-In Mathlib, convex functions are defined on convex subsets of modules over an ordered field, in the file `Mathlib/Analysis/Convex/Function.lean`. The results on slopes and derivatives are in the files
+In Mathlib, convex functions are defined on convex subsets of modules over an ordered field, in the file `Function.lean` of the folder `Mathlib/Analysis/Convex`. The results on slopes and derivatives are in the files
 `Slope.lean` by Yury Kudryashov and Malo Jaffré and `Deriv.lean` by Sébastien Gouëzel, Yury Kudryashov, and David Loeffler, and Jensen's inequality is in `Jensen.lean` by Alexander Bentkamp and Yury Kudryashov,
-in the same folder. The inequalities for sums are in `Mathlib/Analysis/MeanInequalities.lean` and `MeanInequalitiesPow.lean` by Yury Kudryashov, Sébastien Gouëzel, Rémy Degenne, and, for the first file, Jireh Loreaux. That a convex function is differentiable outside a countable set, the
+in the same folder. The inequalities for sums are in the files `MeanInequalities.lean` and `MeanInequalitiesPow.lean` by Yury Kudryashov, Sébastien Gouëzel, Rémy Degenne, and, for the first file, Jireh Loreaux. That a convex function is differentiable outside a countable set, the
 cases of equality in the inequalities of Hölder and Minkowski, and the full comparison of power means were not found in Mathlib.

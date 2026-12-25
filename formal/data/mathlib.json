@@ -811,6 +811,38 @@
    "start": 125,
    "kind": "lemma"
   },
+  "ApproximatesLinearOn": {
+   "file": "Mathlib/Analysis/Calculus/InverseFunctionTheorem/ApproximatesLinearOn.lean",
+   "module": "Mathlib.Analysis.Calculus.InverseFunctionTheorem.ApproximatesLinearOn",
+   "line": 71,
+   "end": 72,
+   "start": 65,
+   "kind": "def"
+  },
+  "ApproximatesLinearOn.antilipschitzWith": {
+   "file": "Mathlib/Analysis/Calculus/InverseFunctionTheorem/ApproximatesLinearOn.lean",
+   "module": "Mathlib.Analysis.Calculus.InverseFunctionTheorem.ApproximatesLinearOn",
+   "line": 317,
+   "end": 322,
+   "start": 317,
+   "kind": "theorem"
+  },
+  "ApproximatesLinearOn.surjOn_closedBall_of_nonlinearRightInverse": {
+   "file": "Mathlib/Analysis/Calculus/InverseFunctionTheorem/ApproximatesLinearOn.lean",
+   "module": "Mathlib.Analysis.Calculus.InverseFunctionTheorem.ApproximatesLinearOn",
+   "line": 143,
+   "end": 278,
+   "start": 140,
+   "kind": "theorem"
+  },
+  "ApproximatesLinearOn.toOpenPartialHomeomorph": {
+   "file": "Mathlib/Analysis/Calculus/InverseFunctionTheorem/ApproximatesLinearOn.lean",
+   "module": "Mathlib.Analysis.Calculus.InverseFunctionTheorem.ApproximatesLinearOn",
+   "line": 400,
+   "end": 407,
+   "start": 398,
+   "kind": "def"
+  },
   "ArchimedeanClass.FiniteElement": {
    "file": "Mathlib/Algebra/Order/Ring/StandardPart.lean",
    "module": "Mathlib.Algebra.Order.Ring.StandardPart",
@@ -6896,6 +6928,14 @@
    "start": 46,
    "kind": "theorem"
   },
+  "Complex.isOpenMap_exp": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Complex/LogDeriv.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv",
+   "line": 31,
+   "end": 32,
+   "start": 31,
+   "kind": "theorem"
+  },
   "Complex.isQuotientCoveringMap_npow": {
    "file": "Mathlib/Analysis/Complex/CoveringMap.lean",
    "module": "Mathlib.Analysis.Complex.CoveringMap",
@@ -7426,6 +7466,14 @@
    "start": 482,
    "kind": "theorem"
   },
+  "ConcaveOn.le_map_sum": {
+   "file": "Mathlib/Analysis/Convex/Jensen.lean",
+   "module": "Mathlib.Analysis.Convex.Jensen",
+   "line": 72,
+   "end": 75,
+   "start": 71,
+   "kind": "theorem"
+  },
   "ConditionallyCompleteLinearOrder": {
    "file": "Mathlib/Order/ConditionallyCompleteLattice/Defs.lean",
    "module": "Mathlib.Order.ConditionallyCompleteLattice.Defs",
@@ -7887,6 +7935,78 @@
    "end": 55,
    "start": 47,
    "kind": "instance"
+  },
+  "ContDiff": {
+   "file": "Mathlib/Analysis/Calculus/ContDiff/Defs.lean",
+   "module": "Mathlib.Analysis.Calculus.ContDiff.Defs",
+   "line": 1068,
+   "end": 1072,
+   "start": 1057,
+   "kind": "def"
+  },
+  "ContDiffAt.contDiffAt_implicitFunction": {
+   "file": "Mathlib/Analysis/Calculus/ImplicitContDiff.lean",
+   "module": "Mathlib.Analysis.Calculus.ImplicitContDiff",
+   "line": 91,
+   "end": 99,
+   "start": 89,
+   "kind": "theorem"
+  },
+  "ContDiffAt.implicitFunction": {
+   "file": "Mathlib/Analysis/Calculus/ImplicitContDiff.lean",
+   "module": "Mathlib.Analysis.Calculus.ImplicitContDiff",
+   "line": 55,
+   "end": 58,
+   "start": 54,
+   "kind": "def"
+  },
+  "ContDiffAt.toOpenPartialHomeomorph": {
+   "file": "Mathlib/Analysis/Calculus/InverseFunctionTheorem/ContDiff.lean",
+   "module": "Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff",
+   "line": 34,
+   "end": 36,
+   "start": 32,
+   "kind": "def"
+  },
+  "ContDiffAt.to_localInverse": {
+   "file": "Mathlib/Analysis/Calculus/InverseFunctionTheorem/ContDiff.lean",
+   "module": "Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff",
+   "line": 69,
+   "end": 76,
+   "start": 66,
+   "kind": "theorem"
+  },
+  "ContDiffOn": {
+   "file": "Mathlib/Analysis/Calculus/ContDiff/Defs.lean",
+   "module": "Mathlib.Analysis.Calculus.ContDiff.Defs",
+   "line": 472,
+   "end": 473,
+   "start": 460,
+   "kind": "def"
+  },
+  "ContDiffOn.comp": {
+   "file": "Mathlib/Analysis/Calculus/ContDiff/Comp.lean",
+   "module": "Mathlib.Analysis.Calculus.ContDiff.Comp",
+   "line": 125,
+   "end": 127,
+   "start": 124,
+   "kind": "theorem"
+  },
+  "ContDiffOn.of_le": {
+   "file": "Mathlib/Analysis/Calculus/ContDiff/Defs.lean",
+   "module": "Mathlib.Analysis.Calculus.ContDiff.Defs",
+   "line": 487,
+   "end": 488,
+   "start": 486,
+   "kind": "theorem"
+  },
+  "ContDiffOn.prodMk": {
+   "file": "Mathlib/Analysis/Calculus/ContDiff/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.ContDiff.Basic",
+   "line": 555,
+   "end": 557,
+   "start": 553,
+   "kind": "theorem"
   },
   "ContextFreeGrammar": {
    "file": "Mathlib/Computability/ContextFreeGrammar.lean",
@@ -8783,6 +8903,14 @@
    "start": 35,
    "kind": "def"
   },
+  "ContinuousLinearMap.IsInvertible.contDiffAt_map_inverse": {
+   "file": "Mathlib/Analysis/Calculus/ContDiff/Operations.lean",
+   "module": "Mathlib.Analysis.Calculus.ContDiff.Operations",
+   "line": 870,
+   "end": 873,
+   "start": 868,
+   "kind": "theorem"
+  },
   "ContinuousLinearMap.IsInvertible.isFredholm": {
    "file": "Mathlib/Analysis/Normed/Operator/Fredholm/Basic.lean",
    "module": "Mathlib.Analysis.Normed.Operator.Fredholm.Basic",
@@ -9042,6 +9170,14 @@
    "start": 287,
    "kind": "def"
   },
+  "ContinuousLinearMap.contDiff": {
+   "file": "Mathlib/Analysis/Calculus/ContDiff/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.ContDiff.Basic",
+   "line": 156,
+   "end": 157,
+   "start": 155,
+   "kind": "theorem"
+  },
   "ContinuousLinearMap.eq_adjoint_iff": {
    "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.Adjoint",
@@ -9064,6 +9200,22 @@
    "line": 212,
    "end": 218,
    "start": 210,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.hasFDerivAt_of_bilinear": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Bilinear.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Bilinear",
+   "line": 120,
+   "end": 124,
+   "start": 119,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.hasStrictFDerivAt": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Linear.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Linear",
+   "line": 53,
+   "end": 54,
+   "start": 52,
    "kind": "theorem"
   },
   "ContinuousLinearMap.index_continuousOn_isFredholm": {
@@ -11032,12 +11184,36 @@
    "start": 756,
    "kind": "theorem"
   },
+  "Convex.lipschitzOnWith_of_nnNorm_fderiv_le": {
+   "file": "Mathlib/Analysis/Calculus/MeanValue.lean",
+   "module": "Mathlib.Analysis.Calculus.MeanValue",
+   "line": 518,
+   "end": 521,
+   "start": 516,
+   "kind": "theorem"
+  },
+  "Convex.norm_image_sub_le_of_norm_hasFDerivWithin_le'": {
+   "file": "Mathlib/Analysis/Calculus/MeanValue.lean",
+   "module": "Mathlib.Analysis.Calculus.MeanValue",
+   "line": 543,
+   "end": 556,
+   "start": 540,
+   "kind": "theorem"
+  },
   "Convex.set_average_mem": {
    "file": "Mathlib/Analysis/Convex/Integral.lean",
    "module": "Mathlib.Analysis.Convex.Integral",
    "line": 94,
    "end": 98,
    "start": 91,
+   "kind": "theorem"
+  },
+  "Convex.sum_mem": {
+   "file": "Mathlib/Analysis/Convex/Combination.lean",
+   "module": "Mathlib.Analysis.Convex.Combination",
+   "line": 217,
+   "end": 220,
+   "start": 217,
    "kind": "theorem"
   },
   "Convex.toWeakSpace_closure": {
@@ -11055,6 +11231,142 @@
    "end": 59,
    "start": 56,
    "kind": "def"
+  },
+  "ConvexOn.continuousOn_interior": {
+   "file": "Mathlib/Analysis/Convex/Continuous.lean",
+   "module": "Mathlib.Analysis.Convex.Continuous",
+   "line": 217,
+   "end": 218,
+   "start": 217,
+   "kind": "lemma"
+  },
+  "ConvexOn.hasDerivWithinAt_leftDeriv_of_mem_interior": {
+   "file": "Mathlib/Analysis/Convex/Deriv.lean",
+   "module": "Mathlib.Analysis.Convex.Deriv",
+   "line": 477,
+   "end": 479,
+   "start": 477,
+   "kind": "lemma"
+  },
+  "ConvexOn.hasDerivWithinAt_rightDeriv_of_mem_interior": {
+   "file": "Mathlib/Analysis/Convex/Deriv.lean",
+   "module": "Mathlib.Analysis.Convex.Deriv",
+   "line": 473,
+   "end": 475,
+   "start": 473,
+   "kind": "lemma"
+  },
+  "ConvexOn.isMinOn_of_leftDeriv_nonpos_of_rightDeriv_nonneg": {
+   "file": "Mathlib/Analysis/Convex/Deriv.lean",
+   "module": "Mathlib.Analysis.Convex.Deriv",
+   "line": 691,
+   "end": 707,
+   "start": 691,
+   "kind": "lemma"
+  },
+  "ConvexOn.le_slope_of_hasDerivAt": {
+   "file": "Mathlib/Analysis/Convex/Deriv.lean",
+   "module": "Mathlib.Analysis.Convex.Deriv",
+   "line": 596,
+   "end": 599,
+   "start": 594,
+   "kind": "lemma"
+  },
+  "ConvexOn.leftDeriv_eq_sSup_slope_of_mem_interior": {
+   "file": "Mathlib/Analysis/Convex/Deriv.lean",
+   "module": "Mathlib.Analysis.Convex.Deriv",
+   "line": 485,
+   "end": 487,
+   "start": 485,
+   "kind": "lemma"
+  },
+  "ConvexOn.leftDeriv_le_rightDeriv_of_mem_interior": {
+   "file": "Mathlib/Analysis/Convex/Deriv.lean",
+   "module": "Mathlib.Analysis.Convex.Deriv",
+   "line": 528,
+   "end": 545,
+   "start": 528,
+   "kind": "lemma"
+  },
+  "ConvexOn.locallyLipschitzOn_interior": {
+   "file": "Mathlib/Analysis/Convex/Continuous.lean",
+   "module": "Mathlib.Analysis.Convex.Continuous",
+   "line": 209,
+   "end": 211,
+   "start": 209,
+   "kind": "lemma"
+  },
+  "ConvexOn.map_sum_le": {
+   "file": "Mathlib/Analysis/Convex/Jensen.lean",
+   "module": "Mathlib.Analysis.Convex.Jensen",
+   "line": 66,
+   "end": 69,
+   "start": 65,
+   "kind": "theorem"
+  },
+  "ConvexOn.monotoneOn_deriv": {
+   "file": "Mathlib/Analysis/Convex/Deriv.lean",
+   "module": "Mathlib.Analysis.Convex.Deriv",
+   "line": 684,
+   "end": 689,
+   "start": 682,
+   "kind": "theorem"
+  },
+  "ConvexOn.monotoneOn_leftDeriv": {
+   "file": "Mathlib/Analysis/Convex/Deriv.lean",
+   "module": "Mathlib.Analysis.Convex.Deriv",
+   "line": 509,
+   "end": 526,
+   "start": 509,
+   "kind": "lemma"
+  },
+  "ConvexOn.monotoneOn_rightDeriv": {
+   "file": "Mathlib/Analysis/Convex/Deriv.lean",
+   "module": "Mathlib.Analysis.Convex.Deriv",
+   "line": 489,
+   "end": 507,
+   "start": 489,
+   "kind": "lemma"
+  },
+  "ConvexOn.rightDeriv_eq_sInf_slope_of_mem_interior": {
+   "file": "Mathlib/Analysis/Convex/Deriv.lean",
+   "module": "Mathlib.Analysis.Convex.Deriv",
+   "line": 481,
+   "end": 483,
+   "start": 481,
+   "kind": "lemma"
+  },
+  "ConvexOn.rightDeriv_le_slope_of_mem_interior": {
+   "file": "Mathlib/Analysis/Convex/Deriv.lean",
+   "module": "Mathlib.Analysis.Convex.Deriv",
+   "line": 571,
+   "end": 575,
+   "start": 571,
+   "kind": "lemma"
+  },
+  "ConvexOn.slope_le_leftDeriv_of_mem_interior": {
+   "file": "Mathlib/Analysis/Convex/Deriv.lean",
+   "module": "Mathlib.Analysis.Convex.Deriv",
+   "line": 631,
+   "end": 635,
+   "start": 631,
+   "kind": "lemma"
+  },
+  "ConvexOn.slope_le_of_hasDerivAt": {
+   "file": "Mathlib/Analysis/Convex/Deriv.lean",
+   "module": "Mathlib.Analysis.Convex.Deriv",
+   "line": 656,
+   "end": 659,
+   "start": 654,
+   "kind": "lemma"
+  },
+  "ConvexOn.slope_mono": {
+   "file": "Mathlib/Analysis/Convex/Deriv.lean",
+   "module": "Mathlib.Analysis.Convex.Deriv",
+   "line": 368,
+   "end": 370,
+   "start": 366,
+   "kind": "lemma"
   },
   "Countable.LindelofSpace": {
    "file": "Mathlib/Topology/Compactness/Lindelof.lean",
@@ -11601,6 +11913,14 @@
    "line": 32,
    "end": 35,
    "start": 28,
+   "kind": "def"
+  },
+  "DifferentiableAt": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Defs.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Defs",
+   "line": 144,
+   "end": 145,
+   "start": 141,
    "kind": "def"
   },
   "Digraph": {
@@ -23160,6 +23480,198 @@
    "start": 79,
    "kind": "class"
   },
+  "HasDerivAt": {
+   "file": "Mathlib/Analysis/Calculus/Deriv/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.Deriv.Basic",
+   "line": 130,
+   "end": 131,
+   "start": 126,
+   "kind": "def"
+  },
+  "HasDerivAt.lhopital_zero_atBot_on_Iio": {
+   "file": "Mathlib/Analysis/Calculus/LHopital.lean",
+   "module": "Mathlib.Analysis.Calculus.LHopital",
+   "line": 163,
+   "end": 178,
+   "start": 163,
+   "kind": "theorem"
+  },
+  "HasDerivAt.lhopital_zero_atTop_on_Ioi": {
+   "file": "Mathlib/Analysis/Calculus/LHopital.lean",
+   "module": "Mathlib.Analysis.Calculus.LHopital",
+   "line": 134,
+   "end": 161,
+   "start": 134,
+   "kind": "theorem"
+  },
+  "HasDerivAt.lhopital_zero_left_on_Ioo": {
+   "file": "Mathlib/Analysis/Calculus/LHopital.lean",
+   "module": "Mathlib.Analysis.Calculus.LHopital",
+   "line": 103,
+   "end": 121,
+   "start": 103,
+   "kind": "theorem"
+  },
+  "HasDerivAt.lhopital_zero_right_on_Ioo": {
+   "file": "Mathlib/Analysis/Calculus/LHopital.lean",
+   "module": "Mathlib.Analysis.Calculus.LHopital",
+   "line": 54,
+   "end": 90,
+   "start": 54,
+   "kind": "theorem"
+  },
+  "HasDerivAt.of_local_left_inverse": {
+   "file": "Mathlib/Analysis/Calculus/Deriv/Inverse.lean",
+   "module": "Mathlib.Analysis.Calculus.Deriv.Inverse",
+   "line": 89,
+   "end": 92,
+   "start": 84,
+   "kind": "theorem"
+  },
+  "HasDerivAt.unique": {
+   "file": "Mathlib/Analysis/Calculus/Deriv/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.Deriv.Basic",
+   "line": 396,
+   "end": 397,
+   "start": 396,
+   "kind": "theorem"
+  },
+  "HasDerivWithinAt": {
+   "file": "Mathlib/Analysis/Calculus/Deriv/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.Deriv.Basic",
+   "line": 123,
+   "end": 124,
+   "start": 119,
+   "kind": "def"
+  },
+  "HasDerivWithinAt.add": {
+   "file": "Mathlib/Analysis/Calculus/Deriv/Add.lean",
+   "module": "Mathlib.Analysis.Calculus.Deriv.Add",
+   "line": 54,
+   "end": 56,
+   "start": 53,
+   "kind": "theorem"
+  },
+  "HasDerivWithinAt.const_smul": {
+   "file": "Mathlib/Analysis/Calculus/Deriv/Mul.lean",
+   "module": "Mathlib.Analysis.Calculus.Deriv.Mul",
+   "line": 185,
+   "end": 187,
+   "start": 184,
+   "kind": "theorem"
+  },
+  "HasDerivWithinAt.continuousWithinAt": {
+   "file": "Mathlib/Analysis/Calculus/Deriv/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.Deriv.Basic",
+   "line": 884,
+   "end": 886,
+   "start": 884,
+   "kind": "theorem"
+  },
+  "HasDerivWithinAt.div": {
+   "file": "Mathlib/Analysis/Calculus/Deriv/Inv.lean",
+   "module": "Mathlib.Analysis.Calculus.Deriv.Inv",
+   "line": 153,
+   "end": 156,
+   "start": 153,
+   "kind": "theorem"
+  },
+  "HasDerivWithinAt.pow": {
+   "file": "Mathlib/Analysis/Calculus/Deriv/Pow.lean",
+   "module": "Mathlib.Analysis.Calculus.Deriv.Pow",
+   "line": 108,
+   "end": 109,
+   "start": 108,
+   "kind": "theorem"
+  },
+  "HasDerivWithinAt.scomp": {
+   "file": "Mathlib/Analysis/Calculus/Deriv/Comp.lean",
+   "module": "Mathlib.Analysis.Calculus.Deriv.Comp",
+   "line": 89,
+   "end": 93,
+   "start": 89,
+   "kind": "theorem"
+  },
+  "HasDerivWithinAt.smul": {
+   "file": "Mathlib/Analysis/Calculus/Deriv/Mul.lean",
+   "module": "Mathlib.Analysis.Calculus.Deriv.Mul",
+   "line": 102,
+   "end": 104,
+   "start": 101,
+   "kind": "theorem"
+  },
+  "HasFDerivAt": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Defs.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Defs",
+   "line": 122,
+   "end": 123,
+   "start": 119,
+   "kind": "def"
+  },
+  "HasFDerivAt.add": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Add.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Add",
+   "line": 201,
+   "end": 203,
+   "start": 200,
+   "kind": "theorem"
+  },
+  "HasFDerivAt.comp": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Comp.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Comp",
+   "line": 103,
+   "end": 105,
+   "start": 101,
+   "kind": "theorem"
+  },
+  "HasFDerivAt.comp_hasDerivWithinAt": {
+   "file": "Mathlib/Analysis/Calculus/Deriv/Comp.lean",
+   "module": "Mathlib.Analysis.Calculus.Deriv.Comp",
+   "line": 364,
+   "end": 366,
+   "start": 364,
+   "kind": "theorem"
+  },
+  "HasFDerivAt.const_smul": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Add.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Add",
+   "line": 65,
+   "end": 67,
+   "start": 64,
+   "kind": "theorem"
+  },
+  "HasFDerivAt.continuousAt": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Basic",
+   "line": 650,
+   "end": 651,
+   "start": 650,
+   "kind": "theorem"
+  },
+  "HasFDerivAt.hasLineDerivAt": {
+   "file": "Mathlib/Analysis/Calculus/LineDeriv/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.LineDeriv.Basic",
+   "line": 275,
+   "end": 278,
+   "start": 275,
+   "kind": "lemma"
+  },
+  "HasFDerivAt.prodMk": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Prod.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Prod",
+   "line": 69,
+   "end": 71,
+   "start": 68,
+   "kind": "theorem"
+  },
+  "HasFDerivAt.unique": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Basic",
+   "line": 172,
+   "end": 174,
+   "start": 172,
+   "kind": "theorem"
+  },
   "HasOpenCGraph": {
    "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
    "module": "Mathlib.Topology.Semicontinuity.Defs",
@@ -23223,6 +23735,101 @@
    "end": 82,
    "start": 73,
    "kind": "theorem"
+  },
+  "HasStrictFDerivAt": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Defs.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Defs",
+   "line": 130,
+   "end": 131,
+   "start": 125,
+   "kind": "def"
+  },
+  "HasStrictFDerivAt.comp": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Comp.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Comp",
+   "line": 66,
+   "end": 69,
+   "start": 64,
+   "kind": "theorem"
+  },
+  "HasStrictFDerivAt.eventually_apply_eq_iff_implicitFunctionOfProdDomain": {
+   "file": "Mathlib/Analysis/Calculus/ImplicitFunction/ProdDomain.lean",
+   "module": "Mathlib.Analysis.Calculus.ImplicitFunction.ProdDomain",
+   "line": 103,
+   "end": 108,
+   "start": 103,
+   "kind": "theorem"
+  },
+  "HasStrictFDerivAt.exists_lipschitzOnWith_of_nnNorm_lt": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Basic",
+   "line": 880,
+   "end": 886,
+   "start": 878,
+   "kind": "theorem"
+  },
+  "HasStrictFDerivAt.hasFDerivAt": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Basic",
+   "line": 322,
+   "end": 325,
+   "start": 321,
+   "kind": "theorem"
+  },
+  "HasStrictFDerivAt.hasStrictFDerivAt_implicitFunctionOfProdDomain": {
+   "file": "Mathlib/Analysis/Calculus/ImplicitFunction/ProdDomain.lean",
+   "module": "Mathlib.Analysis.Calculus.ImplicitFunction.ProdDomain",
+   "line": 110,
+   "end": 119,
+   "start": 110,
+   "kind": "theorem"
+  },
+  "HasStrictFDerivAt.implicitFunctionOfProdDomain": {
+   "file": "Mathlib/Analysis/Calculus/ImplicitFunction/ProdDomain.lean",
+   "module": "Mathlib.Analysis.Calculus.ImplicitFunction.ProdDomain",
+   "line": 92,
+   "end": 95,
+   "start": 90,
+   "kind": "def"
+  },
+  "HasStrictFDerivAt.map_nhds_eq_of_surj": {
+   "file": "Mathlib/Analysis/Calculus/InverseFunctionTheorem/FDeriv.lean",
+   "module": "Mathlib.Analysis.Calculus.InverseFunctionTheorem.FDeriv",
+   "line": 88,
+   "end": 98,
+   "start": 88,
+   "kind": "theorem"
+  },
+  "HasStrictFDerivAt.prodMk": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Prod.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Prod",
+   "line": 57,
+   "end": 60,
+   "start": 57,
+   "kind": "theorem"
+  },
+  "HasStrictFDerivAt.toOpenPartialHomeomorph": {
+   "file": "Mathlib/Analysis/Calculus/InverseFunctionTheorem/FDeriv.lean",
+   "module": "Mathlib.Analysis.Calculus.InverseFunctionTheorem.FDeriv",
+   "line": 118,
+   "end": 125,
+   "start": 114,
+   "kind": "def"
+  },
+  "HasStrictFDerivAt.to_localInverse": {
+   "file": "Mathlib/Analysis/Calculus/InverseFunctionTheorem/FDeriv.lean",
+   "module": "Mathlib.Analysis.Calculus.InverseFunctionTheorem.FDeriv",
+   "line": 187,
+   "end": 191,
+   "start": 185,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q931001",
+     "Inverse function theorem"
+    ]
+   ]
   },
   "HereditarilyLindelof.to_Lindelof": {
    "file": "Mathlib/Topology/Compactness/Lindelof.lean",
@@ -25629,6 +26236,22 @@
    "end": 124,
    "start": 119,
    "kind": "lemma"
+  },
+  "IsBoundedBilinearMap.contDiff": {
+   "file": "Mathlib/Analysis/Calculus/ContDiff/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.ContDiff.Basic",
+   "line": 189,
+   "end": 190,
+   "start": 188,
+   "kind": "theorem"
+  },
+  "IsBoundedBilinearMap.hasStrictFDerivAt": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Bilinear.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Bilinear",
+   "line": 45,
+   "end": 68,
+   "start": 43,
+   "kind": "theorem"
   },
   "IsBoundedLinearMap.isLinearMap_and_continuous_iff_isBoundedLinearMap": {
    "file": "Mathlib/Analysis/Normed/Operator/BoundedLinearMaps.lean",
@@ -28367,6 +28990,61 @@
    "start": 94,
    "kind": "theorem"
   },
+  "IsLocalExtr": {
+   "file": "Mathlib/Topology/Order/LocalExtr.lean",
+   "module": "Mathlib.Topology.Order.LocalExtr",
+   "line": 69,
+   "end": 70,
+   "start": 68,
+   "kind": "def"
+  },
+  "IsLocalExtr.deriv_eq_zero": {
+   "file": "Mathlib/Analysis/Calculus/LocalExtr/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.LocalExtr.Basic",
+   "line": 261,
+   "end": 262,
+   "start": 260,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q727102",
+     "Fermat's theorem (stationary points)"
+    ]
+   ]
+  },
+  "IsLocalExtr.hasDerivAt_eq_zero": {
+   "file": "Mathlib/Analysis/Calculus/LocalExtr/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.LocalExtr.Basic",
+   "line": 257,
+   "end": 258,
+   "start": 256,
+   "kind": "theorem"
+  },
+  "IsLocalExtr.hasFDerivAt_eq_zero": {
+   "file": "Mathlib/Analysis/Calculus/LocalExtr/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.LocalExtr.Basic",
+   "line": 197,
+   "end": 198,
+   "start": 196,
+   "kind": "theorem"
+  },
+  "IsLocalExtrOn.exists_linear_map_of_hasStrictFDerivAt": {
+   "file": "Mathlib/Analysis/Calculus/LagrangeMultipliers.lean",
+   "module": "Mathlib.Analysis.Calculus.LagrangeMultipliers",
+   "line": 61,
+   "end": 79,
+   "start": 57,
+   "kind": "theorem"
+  },
+  "IsLocalExtrOn.exists_multipliers_of_hasStrictFDerivAt": {
+   "file": "Mathlib/Analysis/Calculus/LagrangeMultipliers.lean",
+   "module": "Mathlib.Analysis.Calculus.LagrangeMultipliers",
+   "line": 107,
+   "end": 120,
+   "start": 99,
+   "kind": "theorem"
+  },
   "IsLocalHomeomorph": {
    "file": "Mathlib/Topology/IsLocalHomeomorph.lean",
    "module": "Mathlib.Topology.IsLocalHomeomorph",
@@ -28534,6 +29212,14 @@
    "end": 141,
    "start": 133,
    "kind": "theorem"
+  },
+  "IsLocalMin": {
+   "file": "Mathlib/Topology/Order/LocalExtr.lean",
+   "module": "Mathlib.Topology.Order.LocalExtr",
+   "line": 65,
+   "end": 66,
+   "start": 62,
+   "kind": "def"
   },
   "IsLocallyClosed": {
    "file": "Mathlib/Topology/Defs/Basic.lean",
@@ -28841,6 +29527,14 @@
    "end": 312,
    "start": 309,
    "kind": "lemma"
+  },
+  "IsMinOn.of_isLocalMinOn_of_convexOn": {
+   "file": "Mathlib/Analysis/Convex/Extrema.lean",
+   "module": "Mathlib.Analysis.Convex.Extrema",
+   "line": 58,
+   "end": 74,
+   "start": 56,
+   "kind": "theorem"
   },
   "IsMulFreimanHom.comp": {
    "file": "Mathlib/Combinatorics/Additive/FreimanHom.lean",
@@ -29206,6 +29900,14 @@
    "line": 401,
    "end": 402,
    "start": 401,
+   "kind": "theorem"
+  },
+  "IsOpen.is_const_of_fderiv_eq_zero": {
+   "file": "Mathlib/Analysis/Calculus/MeanValue.lean",
+   "module": "Mathlib.Analysis.Calculus.MeanValue",
+   "line": 634,
+   "end": 638,
+   "start": 634,
    "kind": "theorem"
   },
   "IsOpen.locallyCompactSpace": {
@@ -39644,6 +40346,22 @@
    "start": 488,
    "kind": "theorem"
   },
+  "MonotoneOn.convexOn_of_deriv": {
+   "file": "Mathlib/Analysis/Convex/Deriv.lean",
+   "module": "Mathlib.Analysis.Convex.Deriv",
+   "line": 36,
+   "end": 56,
+   "start": 34,
+   "kind": "theorem"
+  },
+  "MonotoneOn.derivWithin_nonneg": {
+   "file": "Mathlib/Analysis/Calculus/Deriv/Slope.lean",
+   "module": "Mathlib.Analysis.Calculus.Deriv.Slope",
+   "line": 176,
+   "end": 182,
+   "start": 175,
+   "kind": "lemma"
+  },
   "MontelSpace": {
    "file": "Mathlib/Analysis/LocallyConvex/Montel.lean",
    "module": "Mathlib.Analysis.LocallyConvex.Montel",
@@ -42522,6 +43240,14 @@
    "end": 55,
    "start": 51,
    "kind": "structure"
+  },
+  "OpenPartialHomeomorph.contDiffAt_symm": {
+   "file": "Mathlib/Analysis/Calculus/ContDiff/Operations.lean",
+   "module": "Mathlib.Analysis.Calculus.ContDiff.Operations",
+   "line": 888,
+   "end": 939,
+   "start": 881,
+   "kind": "theorem"
   },
   "OpenPartialHomeomorph.continuousAt_iff_continuousAt_comp_left": {
    "file": "Mathlib/Topology/OpenPartialHomeomorph/Continuity.lean",
@@ -51129,6 +51855,30 @@
    "start": 534,
    "kind": "def"
   },
+  "Real.Lp_add_le": {
+   "file": "Mathlib/Analysis/MeanInequalities.lean",
+   "module": "Mathlib.Analysis.MeanInequalities",
+   "line": 961,
+   "end": 969,
+   "start": 959,
+   "kind": "theorem"
+  },
+  "Real.add_one_lt_exp": {
+   "file": "Mathlib/Analysis/Complex/Exponential.lean",
+   "module": "Mathlib.Analysis.Complex.Exponential",
+   "line": 650,
+   "end": 657,
+   "start": 650,
+   "kind": "theorem"
+  },
+  "Real.arith_mean_le_rpow_mean": {
+   "file": "Mathlib/Analysis/MeanInequalitiesPow.lean",
+   "module": "Mathlib.Analysis.MeanInequalitiesPow",
+   "line": 83,
+   "end": 92,
+   "start": 83,
+   "kind": "theorem"
+  },
   "Real.ball_eq_Ioo": {
    "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
    "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
@@ -51143,6 +51893,14 @@
    "line": 1189,
    "end": 1192,
    "start": 1189,
+   "kind": "theorem"
+  },
+  "Real.continuous_rpow_const": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Pow/Continuity.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Pow.Continuity",
+   "line": 221,
+   "end": 223,
+   "start": 220,
    "kind": "theorem"
   },
   "Real.diam_Icc": {
@@ -51217,6 +51975,14 @@
    "start": 87,
    "kind": "theorem"
   },
+  "Real.exp_strictMono": {
+   "file": "Mathlib/Analysis/Complex/Exponential.lean",
+   "module": "Mathlib.Analysis.Complex.Exponential",
+   "line": 326,
+   "end": 329,
+   "start": 325,
+   "kind": "theorem"
+  },
   "Real.fourier_eq": {
    "file": "Mathlib/Analysis/Fourier/FourierTransform.lean",
    "module": "Mathlib.Analysis.Fourier.FourierTransform",
@@ -51263,6 +52029,101 @@
    "line": 54,
    "end": 56,
    "start": 54,
+   "kind": "theorem"
+  },
+  "Real.geom_mean_eq_arith_mean_weighted_iff_of_pos": {
+   "file": "Mathlib/Analysis/MeanInequalities.lean",
+   "module": "Mathlib.Analysis.MeanInequalities",
+   "line": 267,
+   "end": 273,
+   "start": 263,
+   "kind": "theorem"
+  },
+  "Real.geom_mean_le_arith_mean_weighted": {
+   "file": "Mathlib/Analysis/MeanInequalities.lean",
+   "module": "Mathlib.Analysis.MeanInequalities",
+   "line": 131,
+   "end": 151,
+   "start": 129,
+   "kind": "theorem",
+   "lists": [
+    [
+     "100",
+     "38",
+     "Arithmetic Mean/Geometric Mean"
+    ]
+   ]
+  },
+  "Real.harm_mean_le_geom_mean_weighted": {
+   "file": "Mathlib/Analysis/MeanInequalities.lean",
+   "module": "Mathlib.Analysis.MeanInequalities",
+   "line": 493,
+   "end": 511,
+   "start": 491,
+   "kind": "theorem"
+  },
+  "Real.hasDerivAt_cos": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Deriv.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv",
+   "line": 372,
+   "end": 373,
+   "start": 372,
+   "kind": "theorem"
+  },
+  "Real.hasDerivAt_exp": {
+   "file": "Mathlib/Analysis/SpecialFunctions/ExpDeriv.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.ExpDeriv",
+   "line": 267,
+   "end": 268,
+   "start": 267,
+   "kind": "theorem"
+  },
+  "Real.hasDerivAt_log": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Log/Deriv.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Log.Deriv",
+   "line": 54,
+   "end": 55,
+   "start": 54,
+   "kind": "theorem"
+  },
+  "Real.hasDerivAt_rpow_const": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Pow/Deriv.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Pow.Deriv",
+   "line": 458,
+   "end": 466,
+   "start": 458,
+   "kind": "theorem"
+  },
+  "Real.hasDerivAt_sin": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Deriv.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv",
+   "line": 331,
+   "end": 332,
+   "start": 331,
+   "kind": "theorem"
+  },
+  "Real.hasSum_pow_div_log_of_abs_lt_one": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Log/Deriv.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Log.Deriv",
+   "line": 363,
+   "end": 385,
+   "start": 362,
+   "kind": "theorem"
+  },
+  "Real.hasSum_sin": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Series.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Series",
+   "line": 105,
+   "end": 107,
+   "start": 104,
+   "kind": "theorem"
+  },
+  "Real.inner_le_Lp_mul_Lq": {
+   "file": "Mathlib/Analysis/MeanInequalities.lean",
+   "module": "Mathlib.Analysis.MeanInequalities",
+   "line": 942,
+   "end": 945,
+   "start": 939,
    "kind": "theorem"
   },
   "Real.instCompleteSpace": {
@@ -51329,12 +52190,52 @@
    "start": 713,
    "kind": "theorem"
   },
+  "Real.log_mul": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Log/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+   "line": 135,
+   "end": 137,
+   "start": 134,
+   "kind": "theorem"
+  },
+  "Real.mul_rpow": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Pow/Real.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+   "line": 476,
+   "end": 483,
+   "start": 476,
+   "kind": "theorem"
+  },
   "Real.norm_fourier_le_integral_norm": {
    "file": "Mathlib/Analysis/Fourier/FourierTransform.lean",
    "module": "Mathlib.Analysis.Fourier.FourierTransform",
    "line": 441,
    "end": 443,
    "start": 441,
+   "kind": "theorem"
+  },
+  "Real.range_exp": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Exp.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Exp",
+   "line": 331,
+   "end": 332,
+   "start": 330,
+   "kind": "theorem"
+  },
+  "Real.rpow_add": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Pow/Real.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+   "line": 207,
+   "end": 208,
+   "start": 207,
+   "kind": "theorem"
+  },
+  "Real.rpow_arith_mean_le_arith_mean_rpow": {
+   "file": "Mathlib/Analysis/MeanInequalitiesPow.lean",
+   "module": "Mathlib.Analysis.MeanInequalitiesPow",
+   "line": 78,
+   "end": 81,
+   "start": 78,
    "kind": "theorem"
   },
   "Real.rpow_eq_const_mul_integral": {
@@ -51361,12 +52262,76 @@
    "start": 411,
    "kind": "lemma"
   },
+  "Real.rpow_mul": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Pow/Real.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+   "line": 414,
+   "end": 418,
+   "start": 414,
+   "kind": "theorem"
+  },
+  "Real.rpow_natCast": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Pow/Real.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+   "line": 61,
+   "end": 61,
+   "start": 60,
+   "kind": "theorem"
+  },
+  "Real.sin_sq_add_cos_sq": {
+   "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
+   "module": "Mathlib.Analysis.Complex.Trigonometric",
+   "line": 704,
+   "end": 705,
+   "start": 703,
+   "kind": "theorem"
+  },
+  "Real.strictConcaveOn_rpow": {
+   "file": "Mathlib/Analysis/Convex/SpecificFunctions/Pow.lean",
+   "module": "Mathlib.Analysis.Convex.SpecificFunctions.Pow",
+   "line": 71,
+   "end": 81,
+   "start": 71,
+   "kind": "lemma"
+  },
+  "Real.strictMonoOn_rpow_Ici_of_exponent_pos": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Pow/Real.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+   "line": 545,
+   "end": 547,
+   "start": 545,
+   "kind": "theorem"
+  },
   "Real.subfield_eq_of_closed": {
    "file": "Mathlib/Topology/Instances/Real/Lemmas.lean",
    "module": "Mathlib.Topology.Instances.Real.Lemmas",
    "line": 81,
    "end": 85,
    "start": 81,
+   "kind": "theorem"
+  },
+  "Real.tendsto_exp_div_pow_atTop": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Exp.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Exp",
+   "line": 260,
+   "end": 277,
+   "start": 259,
+   "kind": "theorem"
+  },
+  "Real.young_inequality_eq_iff_of_nonneg": {
+   "file": "Mathlib/Analysis/MeanInequalities.lean",
+   "module": "Mathlib.Analysis.MeanInequalities",
+   "line": 559,
+   "end": 563,
+   "start": 558,
+   "kind": "theorem"
+  },
+  "Real.young_inequality_of_nonneg": {
+   "file": "Mathlib/Analysis/MeanInequalities.lean",
+   "module": "Mathlib.Analysis.MeanInequalities",
+   "line": 543,
+   "end": 547,
+   "start": 542,
    "kind": "theorem"
   },
   "RealTopologicalVectorSpace.contractibleSpace": {
@@ -53168,6 +54133,21 @@
    "end": 93,
    "start": 87,
    "kind": "class"
+  },
+  "Set.OrdConnected.image_hasDerivWithinAt": {
+   "file": "Mathlib/Analysis/Calculus/Darboux.lean",
+   "module": "Mathlib.Analysis.Calculus.Darboux",
+   "line": 76,
+   "end": 90,
+   "start": 74,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q660799",
+     "Darboux's theorem (analysis)"
+    ]
+   ]
   },
   "Set.PairwiseDisjoint.countable_of_isOpen": {
    "file": "Mathlib/Topology/Bases.lean",
@@ -56864,6 +57844,14 @@
    "start": 29,
    "kind": "def"
   },
+  "StrictConcaveOn.map_sum_eq_iff": {
+   "file": "Mathlib/Analysis/Convex/Jensen.lean",
+   "module": "Mathlib.Analysis.Convex.Jensen",
+   "line": 264,
+   "end": 267,
+   "start": 259,
+   "kind": "lemma"
+  },
   "StrictConvexOn": {
    "file": "Mathlib/Analysis/Convex/Function.lean",
    "module": "Mathlib.Analysis.Convex.Function",
@@ -56878,6 +57866,22 @@
    "line": 1105,
    "end": 1114,
    "start": 1104,
+   "kind": "lemma"
+  },
+  "StrictConvexOn.map_sum_eq_iff": {
+   "file": "Mathlib/Analysis/Convex/Jensen.lean",
+   "module": "Mathlib.Analysis.Convex.Jensen",
+   "line": 244,
+   "end": 257,
+   "start": 239,
+   "kind": "lemma"
+  },
+  "StrictConvexOn.strictMonoOn_deriv": {
+   "file": "Mathlib/Analysis/Convex/Deriv.lean",
+   "module": "Mathlib.Analysis.Convex.Deriv",
+   "line": 846,
+   "end": 849,
+   "start": 844,
    "kind": "lemma"
   },
   "StrictMono": {
@@ -56934,6 +57938,14 @@
    "line": 258,
    "end": 260,
    "start": 257,
+   "kind": "theorem"
+  },
+  "StrictMonoOn.strictConvexOn_of_deriv": {
+   "file": "Mathlib/Analysis/Convex/Deriv.lean",
+   "module": "Mathlib.Analysis.Convex.Deriv",
+   "line": 157,
+   "end": 175,
+   "start": 153,
    "kind": "theorem"
   },
   "StrongDual": {
@@ -68212,6 +69224,14 @@
    "start": 70,
    "kind": "theorem"
   },
+  "antitoneOn_of_deriv_nonpos": {
+   "file": "Mathlib/Analysis/Calculus/Deriv/MeanValue.lean",
+   "module": "Mathlib.Analysis.Calculus.Deriv.MeanValue",
+   "line": 481,
+   "end": 485,
+   "start": 478,
+   "kind": "theorem"
+  },
   "archimedean_iff_nat_lt": {
    "file": "Mathlib/Algebra/Order/Archimedean/Basic.lean",
    "module": "Mathlib.Algebra.Order.Archimedean.Basic",
@@ -69777,6 +70797,14 @@
    "start": 745,
    "kind": "theorem"
   },
+  "constant_of_has_deriv_right_zero": {
+   "file": "Mathlib/Analysis/Calculus/MeanValue.lean",
+   "module": "Mathlib.Analysis.Calculus.MeanValue",
+   "line": 360,
+   "end": 364,
+   "start": 360,
+   "kind": "theorem"
+  },
   "constructibleTopology": {
    "file": "Mathlib/Topology/Spectral/ConstructibleTopology.lean",
    "module": "Mathlib.Topology.Spectral.ConstructibleTopology",
@@ -69807,6 +70835,22 @@
    "line": 851,
    "end": 866,
    "start": 848,
+   "kind": "theorem"
+  },
+  "contDiffOn_succ_iff_fderiv_of_isOpen": {
+   "file": "Mathlib/Analysis/Calculus/ContDiff/Defs.lean",
+   "module": "Mathlib.Analysis.Calculus.ContDiff.Defs",
+   "line": 892,
+   "end": 897,
+   "start": 890,
+   "kind": "theorem"
+  },
+  "contDiff_const": {
+   "file": "Mathlib/Analysis/Calculus/ContDiff/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.ContDiff.Basic",
+   "line": 98,
+   "end": 99,
+   "start": 96,
    "kind": "theorem"
   },
   "continuousAt_const": {
@@ -70425,6 +71469,22 @@
    "start": 322,
    "kind": "theorem"
   },
+  "convexOn_iff_slope_mono_adjacent": {
+   "file": "Mathlib/Analysis/Convex/Slope.lean",
+   "module": "Mathlib.Analysis.Convex.Slope",
+   "line": 136,
+   "end": 141,
+   "start": 134,
+   "kind": "theorem"
+  },
+  "convexOn_of_deriv2_nonneg": {
+   "file": "Mathlib/Analysis/Convex/Deriv.lean",
+   "module": "Mathlib.Analysis.Convex.Deriv",
+   "line": 215,
+   "end": 220,
+   "start": 213,
+   "kind": "theorem"
+  },
   "convex_setOfPred_holderWith": {
    "file": "Mathlib/Topology/MetricSpace/Holder.lean",
    "module": "Mathlib.Topology.MetricSpace.Holder",
@@ -70776,6 +71836,22 @@
    "start": 51,
    "kind": "def"
   },
+  "deriv": {
+   "file": "Mathlib/Analysis/Calculus/Deriv/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.Deriv.Basic",
+   "line": 153,
+   "end": 154,
+   "start": 148,
+   "kind": "def"
+  },
+  "derivWithin": {
+   "file": "Mathlib/Analysis/Calculus/Deriv/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.Deriv.Basic",
+   "line": 145,
+   "end": 146,
+   "start": 140,
+   "kind": "def"
+  },
   "derivedSet": {
    "file": "Mathlib/Topology/DerivedSet.lean",
    "module": "Mathlib.Topology.DerivedSet",
@@ -70935,6 +72011,14 @@
    "end": 55,
    "start": 55,
    "kind": "lemma"
+  },
+  "domain_mvt": {
+   "file": "Mathlib/Analysis/Calculus/Deriv/MeanValue.lean",
+   "module": "Mathlib.Analysis.Calculus.Deriv.MeanValue",
+   "line": 516,
+   "end": 536,
+   "start": 515,
+   "kind": "theorem"
   },
   "eHolderNorm": {
    "file": "Mathlib/Topology/MetricSpace/HolderNorm.lean",
@@ -71365,6 +72449,52 @@
    "start": 55,
    "kind": "theorem"
   },
+  "exists_hasDerivAt_eq_slope": {
+   "file": "Mathlib/Analysis/Calculus/Deriv/MeanValue.lean",
+   "module": "Mathlib.Analysis.Calculus.Deriv.MeanValue",
+   "line": 124,
+   "end": 129,
+   "start": 123,
+   "kind": "theorem"
+  },
+  "exists_hasDerivAt_eq_zero": {
+   "file": "Mathlib/Analysis/Calculus/LocalExtr/Rolle.lean",
+   "module": "Mathlib.Analysis.Calculus.LocalExtr.Rolle",
+   "line": 55,
+   "end": 58,
+   "start": 54,
+   "kind": "theorem"
+  },
+  "exists_hasDerivWithinAt_eq_of_gt_of_lt": {
+   "file": "Mathlib/Analysis/Calculus/Darboux.lean",
+   "module": "Mathlib.Analysis.Calculus.Darboux",
+   "line": 30,
+   "end": 62,
+   "start": 28,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q660799",
+     "Darboux's theorem (analysis)"
+    ]
+   ]
+  },
+  "exists_hasDerivWithinAt_eq_of_lt_of_gt": {
+   "file": "Mathlib/Analysis/Calculus/Darboux.lean",
+   "module": "Mathlib.Analysis.Calculus.Darboux",
+   "line": 66,
+   "end": 72,
+   "start": 64,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q660799",
+     "Darboux's theorem (analysis)"
+    ]
+   ]
+  },
   "exists_hilbertBasis": {
    "file": "Mathlib/Analysis/InnerProductSpace/l2Space.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.l2Space",
@@ -71626,6 +72756,14 @@
    "start": 105,
    "kind": "theorem"
   },
+  "exists_ratio_hasDerivAt_eq_ratio_slope": {
+   "file": "Mathlib/Analysis/Calculus/Deriv/MeanValue.lean",
+   "module": "Mathlib.Analysis.Calculus.Deriv.MeanValue",
+   "line": 85,
+   "end": 95,
+   "start": 84,
+   "kind": "theorem"
+  },
   "exists_retractionCantorSet": {
    "file": "Mathlib/Topology/MetricSpace/HausdorffAlexandroff.lean",
    "module": "Mathlib.Topology.MetricSpace.HausdorffAlexandroff",
@@ -71705,6 +72843,38 @@
     ]
    ]
   },
+  "expNegInvGlue": {
+   "file": "Mathlib/Analysis/SpecialFunctions/SmoothTransition.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.SmoothTransition",
+   "line": 40,
+   "end": 41,
+   "start": 35,
+   "kind": "def"
+  },
+  "expNegInvGlue.contDiff": {
+   "file": "Mathlib/Analysis/SpecialFunctions/SmoothTransition.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.SmoothTransition",
+   "line": 140,
+   "end": 141,
+   "start": 138,
+   "kind": "theorem"
+  },
+  "expNegInvGlue.not_analyticAt_zero": {
+   "file": "Mathlib/Analysis/SpecialFunctions/SmoothTransition.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.SmoothTransition",
+   "line": 72,
+   "end": 78,
+   "start": 71,
+   "kind": "theorem"
+  },
+  "expNegInvGlue.pos_of_pos": {
+   "file": "Mathlib/Analysis/SpecialFunctions/SmoothTransition.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.SmoothTransition",
+   "line": 52,
+   "end": 53,
+   "start": 51,
+   "kind": "theorem"
+  },
   "expUnitary_argSelfAdjoint": {
    "file": "Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean",
    "module": "Mathlib.Analysis.CStarAlgebra.Unitary.Connected",
@@ -71760,6 +72930,14 @@
    "end": 53,
    "start": 49,
    "kind": "theorem"
+  },
+  "fderiv": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Defs.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Defs",
+   "line": 161,
+   "end": 162,
+   "start": 159,
+   "kind": "def"
   },
   "finite_of_compact_of_discrete": {
    "file": "Mathlib/Topology/Compactness/Compact.lean",
@@ -72178,6 +73356,62 @@
    "start": 386,
    "kind": "theorem"
   },
+  "hasDerivAt_of_hasDerivAt_of_ne": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Extend.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Extend",
+   "line": 179,
+   "end": 208,
+   "start": 177,
+   "kind": "theorem"
+  },
+  "hasDerivWithinAt_Ici_of_tendsto_deriv": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Extend.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Extend",
+   "line": 110,
+   "end": 140,
+   "start": 108,
+   "kind": "theorem"
+  },
+  "hasDerivWithinAt_Iic_of_tendsto_deriv": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Extend.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Extend",
+   "line": 144,
+   "end": 175,
+   "start": 142,
+   "kind": "theorem"
+  },
+  "hasDerivWithinAt_const": {
+   "file": "Mathlib/Analysis/Calculus/Deriv/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.Deriv.Basic",
+   "line": 787,
+   "end": 788,
+   "start": 787,
+   "kind": "theorem"
+  },
+  "hasDerivWithinAt_forall_lt_or_forall_gt_of_forall_ne": {
+   "file": "Mathlib/Analysis/Calculus/Darboux.lean",
+   "module": "Mathlib.Analysis.Calculus.Darboux",
+   "line": 140,
+   "end": 146,
+   "start": 138,
+   "kind": "theorem"
+  },
+  "hasDerivWithinAt_iff_tendsto_slope": {
+   "file": "Mathlib/Analysis/Calculus/Deriv/Slope.lean",
+   "module": "Mathlib.Analysis.Calculus.Deriv.Slope",
+   "line": 64,
+   "end": 67,
+   "start": 64,
+   "kind": "theorem"
+  },
+  "hasDerivWithinAt_taylorWithinEval": {
+   "file": "Mathlib/Analysis/Calculus/Taylor.lean",
+   "module": "Mathlib.Analysis.Calculus.Taylor",
+   "line": 173,
+   "end": 199,
+   "start": 170,
+   "kind": "theorem"
+  },
   "hasFDerivAt_exp": {
    "file": "Mathlib/Analysis/SpecialFunctions/Exponential.lean",
    "module": "Mathlib.Analysis.SpecialFunctions.Exponential",
@@ -72192,6 +73426,22 @@
    "line": 164,
    "end": 165,
    "start": 162,
+   "kind": "theorem"
+  },
+  "hasFDerivAt_iff_hasDerivAt": {
+   "file": "Mathlib/Analysis/Calculus/Deriv/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.Deriv.Basic",
+   "line": 192,
+   "end": 193,
+   "start": 191,
+   "kind": "theorem"
+  },
+  "hasFDerivAt_ringInverse": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Mul.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Mul",
+   "line": 645,
+   "end": 649,
+   "start": 639,
    "kind": "theorem"
   },
   "hasProd_eulerFunction": {
@@ -72223,6 +73473,38 @@
    "line": 67,
    "end": 68,
    "start": 66,
+   "kind": "theorem"
+  },
+  "hasStrictFDerivAt_const": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Const.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Const",
+   "line": 59,
+   "end": 61,
+   "start": 58,
+   "kind": "theorem"
+  },
+  "hasStrictFDerivAt_norm_sq": {
+   "file": "Mathlib/Analysis/InnerProductSpace/Calculus.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.Calculus",
+   "line": 198,
+   "end": 203,
+   "start": 198,
+   "kind": "theorem"
+  },
+  "hasStrictFDerivAt_of_hasFDerivAt_of_continuousAt": {
+   "file": "Mathlib/Analysis/Calculus/MeanValue.lean",
+   "module": "Mathlib.Analysis.Calculus.MeanValue",
+   "line": 834,
+   "end": 853,
+   "start": 832,
+   "kind": "theorem"
+  },
+  "hasStrictFDerivAt_uncurry_coprod": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Partial.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Partial",
+   "line": 62,
+   "end": 105,
+   "start": 59,
    "kind": "theorem"
   },
   "hasSum_eulerFunction_pentagonal": {
@@ -72367,6 +73649,14 @@
    "line": 638,
    "end": 641,
    "start": 638,
+   "kind": "theorem"
+  },
+  "image_norm_le_of_norm_deriv_right_le_deriv_boundary'": {
+   "file": "Mathlib/Analysis/Calculus/MeanValue.lean",
+   "module": "Mathlib.Analysis.Calculus.MeanValue",
+   "line": 280,
+   "end": 286,
+   "start": 270,
    "kind": "theorem"
   },
   "image_subset_closure_compl_image_compl_of_isOpen": {
@@ -73908,6 +75198,22 @@
    "start": 181,
    "kind": "theorem"
   },
+  "isLocalMax_of_deriv_deriv_neg": {
+   "file": "Mathlib/Analysis/Calculus/DerivativeTest.lean",
+   "module": "Mathlib.Analysis.Calculus.DerivativeTest",
+   "line": 410,
+   "end": 412,
+   "start": 409,
+   "kind": "theorem"
+  },
+  "isLocalMin_of_deriv_deriv_pos": {
+   "file": "Mathlib/Analysis/Calculus/DerivativeTest.lean",
+   "module": "Mathlib.Analysis.Calculus.DerivativeTest",
+   "line": 404,
+   "end": 407,
+   "start": 401,
+   "kind": "theorem"
+  },
   "isLocallyClosed_iff_isOpen_coborder": {
    "file": "Mathlib/Topology/LocallyClosed.lean",
    "module": "Mathlib.Topology.LocallyClosed",
@@ -74058,6 +75364,14 @@
    "line": 502,
    "end": 503,
    "start": 502,
+   "kind": "theorem"
+  },
+  "isOpenMap_of_hasStrictFDerivAt_equiv": {
+   "file": "Mathlib/Analysis/Calculus/InverseFunctionTheorem/FDeriv.lean",
+   "module": "Mathlib.Analysis.Calculus.InverseFunctionTheorem.FDeriv",
+   "line": 205,
+   "end": 207,
+   "start": 204,
    "kind": "theorem"
   },
   "isOpenMap_snd": {
@@ -74866,6 +76180,30 @@
    "line": 51,
    "end": 53,
    "start": 50,
+   "kind": "theorem"
+  },
+  "iteratedDeriv": {
+   "file": "Mathlib/Analysis/Calculus/IteratedDeriv/Defs.lean",
+   "module": "Mathlib.Analysis.Calculus.IteratedDeriv.Defs",
+   "line": 55,
+   "end": 56,
+   "start": 54,
+   "kind": "def"
+  },
+  "iteratedDerivWithin": {
+   "file": "Mathlib/Analysis/Calculus/IteratedDeriv/Defs.lean",
+   "module": "Mathlib.Analysis.Calculus.IteratedDeriv.Defs",
+   "line": 60,
+   "end": 61,
+   "start": 58,
+   "kind": "def"
+  },
+  "iteratedDerivWithin_succ": {
+   "file": "Mathlib/Analysis/Calculus/IteratedDeriv/Defs.lean",
+   "module": "Mathlib.Analysis.Calculus.IteratedDeriv.Defs",
+   "line": 186,
+   "end": 198,
+   "start": 184,
    "kind": "theorem"
   },
   "jacobsonSpace_iff_locallyClosed": {
@@ -75690,6 +77028,14 @@
    "start": 186,
    "kind": "theorem"
   },
+  "monotoneOn_of_deriv_nonneg": {
+   "file": "Mathlib/Analysis/Calculus/Deriv/MeanValue.lean",
+   "module": "Mathlib.Analysis.Calculus.Deriv.MeanValue",
+   "line": 412,
+   "end": 416,
+   "start": 409,
+   "kind": "theorem"
+  },
   "mulDissociated_empty": {
    "file": "Mathlib/Combinatorics/Additive/Dissociation.lean",
    "module": "Mathlib.Combinatorics.Additive.Dissociation",
@@ -76125,6 +77471,14 @@
    "start": 143,
    "kind": "theorem"
   },
+  "norm_image_sub_le_of_norm_deriv_right_le_segment": {
+   "file": "Mathlib/Analysis/Calculus/MeanValue.lean",
+   "module": "Mathlib.Analysis.Calculus.MeanValue",
+   "line": 308,
+   "end": 321,
+   "start": 306,
+   "kind": "theorem"
+  },
   "norm_inner_eq_norm_tfae": {
    "file": "Mathlib/Analysis/InnerProductSpace/Basic.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.Basic",
@@ -76194,6 +77548,22 @@
    "line": 34,
    "end": 40,
    "start": 34,
+   "kind": "theorem"
+  },
+  "not_differentiableAt_abs_zero": {
+   "file": "Mathlib/Analysis/Calculus/Deriv/Abs.lean",
+   "module": "Mathlib.Analysis.Calculus.Deriv.Abs",
+   "line": 188,
+   "end": 196,
+   "start": 188,
+   "kind": "theorem"
+  },
+  "not_differentiableAt_of_local_left_inverse_hasDerivAt_zero": {
+   "file": "Mathlib/Analysis/Calculus/Deriv/Inverse.lean",
+   "module": "Mathlib.Analysis.Calculus.Deriv.Inverse",
+   "line": 173,
+   "end": 177,
+   "start": 173,
    "kind": "theorem"
   },
   "not_injective_of_ordinal": {
@@ -77286,6 +78656,14 @@
    "start": 65,
    "kind": "instance"
   },
+  "second_derivative_symmetric_of_eventually_of_real": {
+   "file": "Mathlib/Analysis/Calculus/FDeriv/Symmetric.lean",
+   "module": "Mathlib.Analysis.Calculus.FDeriv.Symmetric",
+   "line": 449,
+   "end": 457,
+   "start": 446,
+   "kind": "theorem"
+  },
   "selfAdjoint.continuous_expUnitary": {
    "file": "Mathlib/Analysis/CStarAlgebra/Exponential.lean",
    "module": "Mathlib.Analysis.CStarAlgebra.Exponential",
@@ -77993,6 +79371,62 @@
    "start": 360,
    "kind": "theorem"
   },
+  "strictAntiOn_of_deriv_neg": {
+   "file": "Mathlib/Analysis/Calculus/Deriv/MeanValue.lean",
+   "module": "Mathlib.Analysis.Calculus.Deriv.MeanValue",
+   "line": 445,
+   "end": 451,
+   "start": 442,
+   "kind": "theorem"
+  },
+  "strictConcaveOn_log_Ioi": {
+   "file": "Mathlib/Analysis/Convex/SpecificFunctions/Basic.lean",
+   "module": "Mathlib.Analysis.Convex.SpecificFunctions.Basic",
+   "line": 66,
+   "end": 93,
+   "start": 65,
+   "kind": "theorem"
+  },
+  "strictConvexOn_exp": {
+   "file": "Mathlib/Analysis/Convex/SpecificFunctions/Basic.lean",
+   "module": "Mathlib.Analysis.Convex.SpecificFunctions.Basic",
+   "line": 40,
+   "end": 59,
+   "start": 39,
+   "kind": "theorem"
+  },
+  "strictConvexOn_iff_slope_strict_mono_adjacent": {
+   "file": "Mathlib/Analysis/Convex/Slope.lean",
+   "module": "Mathlib.Analysis.Convex.Slope",
+   "line": 156,
+   "end": 162,
+   "start": 153,
+   "kind": "theorem"
+  },
+  "strictConvexOn_of_deriv2_pos": {
+   "file": "Mathlib/Analysis/Convex/Deriv.lean",
+   "module": "Mathlib.Analysis.Convex.Deriv",
+   "line": 267,
+   "end": 274,
+   "start": 263,
+   "kind": "theorem"
+  },
+  "strictConvexOn_rpow": {
+   "file": "Mathlib/Analysis/Convex/SpecificFunctions/Basic.lean",
+   "module": "Mathlib.Analysis.Convex.SpecificFunctions.Basic",
+   "line": 178,
+   "end": 204,
+   "start": 177,
+   "kind": "theorem"
+  },
+  "strictMonoOn_of_deriv_pos": {
+   "file": "Mathlib/Analysis/Calculus/Deriv/MeanValue.lean",
+   "module": "Mathlib.Analysis.Calculus.Deriv.MeanValue",
+   "line": 377,
+   "end": 383,
+   "start": 372,
+   "kind": "theorem"
+  },
   "subset_closure": {
    "file": "Mathlib/Topology/Closure.lean",
    "module": "Mathlib.Topology.Closure",
@@ -78255,6 +79689,94 @@
    "line": 786,
    "end": 788,
    "start": 783,
+   "kind": "theorem"
+  },
+  "taylorWithinEval": {
+   "file": "Mathlib/Analysis/Calculus/Taylor.lean",
+   "module": "Mathlib.Analysis.Calculus.Taylor",
+   "line": 77,
+   "end": 78,
+   "start": 76,
+   "kind": "def"
+  },
+  "taylorWithinEval_hasDerivAt_Ioo": {
+   "file": "Mathlib/Analysis/Calculus/Taylor.lean",
+   "module": "Mathlib.Analysis.Calculus.Taylor",
+   "line": 204,
+   "end": 212,
+   "start": 201,
+   "kind": "theorem"
+  },
+  "taylorWithinEval_succ": {
+   "file": "Mathlib/Analysis/Calculus/Taylor.lean",
+   "module": "Mathlib.Analysis.Calculus.Taylor",
+   "line": 88,
+   "end": 97,
+   "start": 87,
+   "kind": "theorem"
+  },
+  "taylor_isLittleO": {
+   "file": "Mathlib/Analysis/Calculus/Taylor.lean",
+   "module": "Mathlib.Analysis.Calculus.Taylor",
+   "line": 243,
+   "end": 262,
+   "start": 242,
+   "kind": "theorem"
+  },
+  "taylor_mean_remainder_bound": {
+   "file": "Mathlib/Analysis/Calculus/Taylor.lean",
+   "module": "Mathlib.Analysis.Calculus.Taylor",
+   "line": 390,
+   "end": 424,
+   "start": 385,
+   "kind": "theorem"
+  },
+  "taylor_mean_remainder_cauchy": {
+   "file": "Mathlib/Analysis/Calculus/Taylor.lean",
+   "module": "Mathlib.Analysis.Calculus.Taylor",
+   "line": 371,
+   "end": 383,
+   "start": 363,
+   "kind": "theorem",
+   "lists": [
+    [
+     "100",
+     "35",
+     "Taylor’s Theorem"
+    ],
+    [
+     "1000",
+     "Q1137206",
+     "Taylor's theorem"
+    ]
+   ]
+  },
+  "taylor_mean_remainder_lagrange": {
+   "file": "Mathlib/Analysis/Calculus/Taylor.lean",
+   "module": "Mathlib.Analysis.Calculus.Taylor",
+   "line": 330,
+   "end": 345,
+   "start": 322,
+   "kind": "theorem",
+   "lists": [
+    [
+     "100",
+     "35",
+     "Taylor’s Theorem"
+    ],
+    [
+     "1000",
+     "Q1137206",
+     "Taylor's theorem"
+    ]
+   ]
+  },
+  "taylor_tendsto": {
+   "file": "Mathlib/Analysis/Calculus/Taylor.lean",
+   "module": "Mathlib.Analysis.Calculus.Taylor",
+   "line": 269,
+   "end": 281,
+   "start": 268,
    "kind": "theorem"
   },
   "tendstoLocallyUniformlyOn_iff_forall_isCompact": {

@@ -411,11 +411,10 @@ is proved without linear functionals.
 
 % formalisation-note
 
-In Mathlib the derivative is defined in the file \texttt{Mathlib/Analysis/Calculus/Deriv/Basic.lean} for functions on a nontrivially normed field with values in a normed space
-over it. The function \texttt{deriv f} has the value $0$ at the points at which $f$ is not differentiable, and the predicate \texttt{HasDerivAt} says that
+The files of Mathlib that are named here are in the folder \texttt{Mathlib/Analysis/Calculus}. The derivative is defined in \texttt{Deriv/Basic.lean}
+for functions on a nontrivially normed field with values in a normed space over it. The function \texttt{deriv f} has the value $0$ at the points at which $f$ is not differentiable, and the predicate \texttt{HasDerivAt} says that
 $f$ is differentiable with a given derivative. Derivatives relative to a subset, such as the interval $I$, are \texttt{HasDerivWithinAt} and
 \texttt{derivWithin}. The theorems of this page are in the files
 \texttt{LocalExtr/Rolle.lean} by Yury Kudryashov and Anatole Dedecker, \texttt{MeanValue.lean} and \texttt{Deriv/MeanValue.lean} by S\'ebastien Gou\"ezel and Yury Kudryashov,
-\texttt{Darboux.lean} by Yury Kudryashov, \texttt{LHopital.lean} by Anatole Dedecker, and \texttt{FDeriv/Extend.lean} by S\'ebastien Gou\"ezel, all in the folder
-\texttt{Mathlib/Analysis/Calculus}. There L'H\^opital's rule is proved for quotients of the form $\frac00$. The case (2) of
+\texttt{Darboux.lean} by Yury Kudryashov, \texttt{LHopital.lean} by Anatole Dedecker, and \texttt{FDeriv/Extend.lean} by S\'ebastien Gou\"ezel. There L'H\^opital's rule is proved for quotients of the form $\frac00$. The case (2) of
 Theorem~\ref{thm:lhopital}, in which the denominator tends to $\pm\infty$, is not in Mathlib.

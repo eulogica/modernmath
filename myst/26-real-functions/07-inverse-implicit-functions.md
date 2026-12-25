@@ -235,6 +235,6 @@ differentiable at the given point are those of Mathlib.
 
 % formalisation-note
 
-In Mathlib the inverse function theorem is in the folder `Mathlib/Analysis/Calculus/InverseFunctionTheorem`, by Yury Kudryashov and Sébastien Gouëzel. The maps in {prf:ref}`lem-perturbed-isomorphism` are called `ApproximatesLinearOn` there. The implicit function theorem is in the
+The files and folders of Mathlib that are named here are in the folder `Mathlib/Analysis/Calculus`. The inverse function theorem is in the folder `InverseFunctionTheorem`, by Yury Kudryashov and Sébastien Gouëzel. The maps in {prf:ref}`lem-perturbed-isomorphism` are called `ApproximatesLinearOn` there. The implicit function theorem is in the
 file `Implicit.lean` by Yury Kudryashov, for surjective derivatives with a complemented kernel, and in the folder `ImplicitFunction` by A. Tucker, where the case of a map on a product is deduced. The theorem on Lagrange multipliers is in
 `LagrangeMultipliers.lean` by Yury Kudryashov. All these results are proved for maps that are strictly differentiable at one point.

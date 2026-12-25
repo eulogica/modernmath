@@ -9,7 +9,7 @@ variable extend to this setting, and the mean value theorem becomes an inequalit
 This page contains the following statements.
 
 * {prf:ref}`def-frechet-derivative`: differentiable, strictly differentiable, and continuously differentiable maps.
-* {prf:ref}`prop-frechet-derivative-basic`: uniqueness, continuity, directional derivatives, and local extrema.
+* {prf:ref}`prop-frechet-derivative-basic`: continuity, directional derivatives, and local extrema.
 * {prf:ref}`prop-derivative-linear-bilinear`: linear maps, bilinear maps, pairs, and sums.
 * {prf:ref}`thm-chain-rule-normed` and {prf:ref}`cor-product-rule`: the chain rule and the product rule.
 * {prf:ref}`thm-mean-value-inequality-normed` and {prf:ref}`cor-zero-derivative`: the mean value inequality, Lipschitz maps, and maps
@@ -32,17 +32,20 @@ $f$ at $x$ in the direction $u$ is the limit $f'(x;u)=\lim_{t\to0}\frac{f(x+tu)-
 
 Let $f\colon W\to Y$ be a map and $x\in W$.
 
-1. The map $f$ is *differentiable* at $x$ if there is an operator $T\in B(X,Y)$ such that for every $\varepsilon>0$ there is $\delta>0$ with
+1. The map $f$ is *differentiable* at $x$ if there is an operator $T\in B(X,Y)$ with the following property. For every $\varepsilon>0$ there is $\delta>0$ such that all $h\in X$ with
+   $\|h\|<\delta$ and $x+h\in W$ satisfy
 
    $$
-   \|f(x+h)-f(x)-Th\|\le\varepsilon\|h\|\qquad\text{for all }h\in X\text{ with }\|h\|<\delta\text{ and }x+h\in W.
+   \|f(x+h)-f(x)-Th\|\le\varepsilon\|h\|.
    $$
 
-   The operator $T$, which is unique by {prf:ref}`prop-frechet-derivative-basic`(1), is the *derivative*, or *Fréchet derivative*, of $f$ at $x$. It is denoted by $Df(x)$.
-1. The map $f$ is *strictly differentiable* at $x$ with the derivative $T$ if for every $\varepsilon>0$ there is $\delta>0$ with
+   There is at most one such $T$, because $Tu$ is the limit of $\frac{f(x+tu)-f(x)}t$ as $t\to0$, for every $u\in X$. The operator $T$ is the *derivative*, or
+   *Fréchet derivative*, of $f$ at $x$, and it is denoted by $Df(x)$.
+1. The map $f$ is *strictly differentiable* at $x$ with the derivative $T$ if for every $\varepsilon>0$ there is $\delta>0$ such that all $y,z\in W$ with
+   $\|y-x\|<\delta$ and $\|z-x\|<\delta$ satisfy
 
    $$
-   \|f(y)-f(z)-T(y-z)\|\le\varepsilon\|y-z\|\qquad\text{for all }y,z\in W\text{ with }\|y-x\|<\delta\text{ and }\|z-x\|<\delta.
+   \|f(y)-f(z)-T(y-z)\|\le\varepsilon\|y-z\|.
    $$
 
    The case $z=x$ shows that $f$ is then differentiable at $x$, with $Df(x)=T$.
@@ -55,7 +58,7 @@ Let $f\colon W\to Y$ be a map and $x\in W$.
 
 Let $f\colon W\to Y$ be a map and $x\in W$.
 
-1. If $T\in B(X,Y)$ satisfies the condition in {prf:ref}`def-frechet-derivative`(1), then $f'(x;u)=Tu$ for all $u\in X$. So $T$ is unique. If $X$ and $Y$ are
+1. If $T\in B(X,Y)$ satisfies the condition in {prf:ref}`def-frechet-derivative`(1), then $f'(x;u)=Tu$ for all $u\in X$. If $X$ and $Y$ are
    Banach spaces and $f$ is differentiable at $x$, then $f$ is Gâteaux differentiable at $x$ with the same derivative.
 1. If $f$ is differentiable at $x$ and $C>\|Df(x)\|$, then $\|f(y)-f(x)\|\le C\|y-x\|$ for all $y$ near $x$. So $f$ is continuous at $x$. If $f$ is strictly
    differentiable at $x$, then $f$ is $C$-Lipschitz on a neighbourhood of $x$.
@@ -66,7 +69,7 @@ Let $f\colon W\to Y$ be a map and $x\in W$.
 
 :::{prf:proof}
 (1) Let $\varepsilon>0$, $u\in X$, and let $\delta$ be as in the definition. For $t\ne0$ with $|t|\,\|u\|<\delta$ and $x+tu\in W$, the choice $h=tu$ gives
-$\bigl\|\frac{f(x+tu)-f(x)}t-Tu\bigr\|\le\varepsilon\|u\|$. So $f'(x;u)=Tu$. The other claims follow.
+$\bigl\|\frac{f(x+tu)-f(x)}t-Tu\bigr\|\le\varepsilon\|u\|$. So $f'(x;u)=Tu$. The second claim follows.
 
 (2) Take $\varepsilon=C-\|Df(x)\|$ in the two definitions.
 
@@ -100,10 +103,10 @@ $\|f(x+h)-f(x)-hv\|\le\varepsilon|h|$ means that the distance of the difference 
 $B(X\times Y,Z)$, and in particular it is continuous. For $(x',y')$ and $(x'',y'')$ in $X\times Y$ we have
 
 $$
-b(x',y')-b(x'',y'')-L(x,y)(x'-x'',y'-y'')=b(x'-x'',y'-y)+b(x''-x,y'-y'').
+b(x',y')-b(x'',y'')-L(x,y)(h,k)=b(h,y'-y)+b(x''-x,k)\qquad\text{with }h=x'-x''\text{ and }k=y'-y''.
 $$
 
-If $(x',y')$ and $(x'',y'')$ have distance less than $\delta$ from $(x,y)$, the norm of this is at most $2C\delta\,\|(x'-x'',y'-y'')\|$. So $b$ is strictly differentiable at $(x,y)$
+If $(x',y')$ and $(x'',y'')$ have distance less than $\delta$ from $(x,y)$, the norm of this is at most $2C\delta\,\|(h,k)\|$. So $b$ is strictly differentiable at $(x,y)$
 with the derivative $L(x,y)$.
 
 (3) follows from the definition of the norm on $Y\times Z$, because $T\in B(X,Y\times Z)$ is a pair of operators in $B(X,Y)$ and $B(X,Z)$.
@@ -129,11 +132,10 @@ $C^1$, then so is $g\circ f$.
 Let $T=Df(x)$ and $S=Dg(f(x))$. For $y,z\in W$ we have
 
 $$
-g(f(y))-g(f(z))-ST(y-z)=\bigl[g(f(y))-g(f(z))-S(f(y)-f(z))\bigr]+S\bigl[f(y)-f(z)-T(y-z)\bigr].
+g(f(y))-g(f(z))-ST(y-z)=e_1+Se_2,
 $$
 
-Let $0<\varepsilon\le1$. We first take $z=x$. If $y$ is near $x$, then $\|f(y)-f(x)\|\le(\|T\|+1)\|y-x\|$ by {prf:ref}`prop-frechet-derivative-basic`(2), and $f(y)$ is near $f(x)$. So the norm
-of the first bracket is at most $\varepsilon(\|T\|+1)\|y-x\|$, and the norm of the last summand is at most $\|S\|\varepsilon\|y-x\|$. This proves the first claim. If the maps are strictly
+where $e_1=g(f(y))-g(f(z))-S(f(y)-f(z))$ and $e_2=f(y)-f(z)-T(y-z)$. Let $\varepsilon>0$. We first take $z=x$. If $y$ is near $x$, then $\|f(y)-f(x)\|\le(\|T\|+1)\|y-x\|$ by {prf:ref}`prop-frechet-derivative-basic`(2), and $f(y)$ is near $f(x)$. So $\|e_1\|\le\varepsilon(\|T\|+1)\|y-x\|$ and $\|Se_2\|\le\|S\|\varepsilon\|y-x\|$. This proves the first claim. If the maps are strictly
 differentiable, the same estimates hold for all $y$ and $z$ near $x$, with $\|y-z\|$ in place of $\|y-x\|$.
 
 The composition of operators is a bilinear map from $B(Y,Z)\times B(X,Y)$ to $B(X,Z)$ with $\|RQ\|\le\|R\|\,\|Q\|$. It is continuous by

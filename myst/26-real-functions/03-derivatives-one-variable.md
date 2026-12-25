@@ -419,11 +419,10 @@ is proved without linear functionals.
 
 % formalisation-note
 
-In Mathlib the derivative is defined in the file `Mathlib/Analysis/Calculus/Deriv/Basic.lean` for functions on a nontrivially normed field with values in a normed space
-over it. The function `deriv f` has the value $0$ at the points at which $f$ is not differentiable, and the predicate `HasDerivAt` says that
+The files of Mathlib that are named here are in the folder `Mathlib/Analysis/Calculus`. The derivative is defined in `Deriv/Basic.lean`
+for functions on a nontrivially normed field with values in a normed space over it. The function `deriv f` has the value $0$ at the points at which $f$ is not differentiable, and the predicate `HasDerivAt` says that
 $f$ is differentiable with a given derivative. Derivatives relative to a subset, such as the interval $I$, are `HasDerivWithinAt` and
 `derivWithin`. The theorems of this page are in the files
 `LocalExtr/Rolle.lean` by Yury Kudryashov and Anatole Dedecker, `MeanValue.lean` and `Deriv/MeanValue.lean` by Sébastien Gouëzel and Yury Kudryashov,
-`Darboux.lean` by Yury Kudryashov, `LHopital.lean` by Anatole Dedecker, and `FDeriv/Extend.lean` by Sébastien Gouëzel, all in the folder
-`Mathlib/Analysis/Calculus`. There L'Hôpital's rule is proved for quotients of the form $\frac00$. The case (2) of
+`Darboux.lean` by Yury Kudryashov, `LHopital.lean` by Anatole Dedecker, and `FDeriv/Extend.lean` by Sébastien Gouëzel. There L'Hôpital's rule is proved for quotients of the form $\frac00$. The case (2) of
 {prf:ref}`thm-lhopital`, in which the denominator tends to $\pm\infty$, is not in Mathlib.
