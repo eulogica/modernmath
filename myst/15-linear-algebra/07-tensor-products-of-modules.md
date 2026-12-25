@@ -487,8 +487,10 @@ $g\colon N\to N'$ be a linear map with the matrix $B=(b_{kl})$.
 :::{prf:proof}
 (1) We have $(f\otimes g)(e_j\otimes f_l)=f(e_j)\otimes g(f_l)=\sum_{i,k}a_{ij}b_{kl}\,e'_i\otimes f'_k$.
 
-(2) By (1), with $e'_i=e_i$ and $f'_k=f_k$, the trace is
-$\sum_{i,k}a_{ii}b_{kk}=\bigl(\sum_ia_{ii}\bigr)\bigl(\sum_kb_{kk}\bigr)$.
+(2) By (1), with $e'_i=e_i$ and $f'_k=f_k$, we have
+$$
+\operatorname{tr}(f\otimes g)=\sum_{i,k}a_{ii}b_{kk}=\Bigl(\sum_ia_{ii}\Bigr)\Bigl(\sum_kb_{kk}\Bigr).
+$$
 :::
 
 For Hilbert spaces of finite dimension with orthonormal bases, part (1) is {prf:ref}`cor-kronecker-product`.
@@ -538,5 +540,5 @@ That the universal property determines the tensor product was not found in Mathl
 the first part of {prf:ref}`ex-tensor-products-of-cyclic-groups`, was not found in Mathlib in this form, but it is in Tau Ceti (by the
 Tau Ceti contributors), in the file `TauCeti/LinearAlgebra/TensorProduct/Quotient.lean`. The file
 `TauCeti/Algebra/Module/ZMod/TensorProduct.lean` shows when the tensor product of a finite cyclic group with an abelian group is
-zero, and `TauCeti/Algebra/Module/Torsion/Localization.lean` does this for the group $\mathbb{Q}$. The comparison of the iterated
+zero. For the group $\mathbb{Q}$ this is in `TauCeti/Algebra/Module/Torsion/Localization.lean`. The comparison of the iterated
 tensor product of $n$ modules with the tensor product of a family is in `TauCeti/LinearAlgebra/PiTensorProduct/Fin.lean`.

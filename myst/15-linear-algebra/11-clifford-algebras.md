@@ -398,10 +398,10 @@ theorem in the latter book starts from an orthogonal basis of the space (Lemma 5
 basis are linearly independent for fields of characteristic different from $2$ (Chapter XIX,
 Theorem 4.1 of {cite}`Lang2002`; Theorem 4.13 of {cite}`Jacobson1989`). The proof of
 {prf:ref}`thm-clifford-algebra-basis` needs no such condition, since it uses a bilinear form that
-need not be symmetric. For a finite basis, {prf:ref}`prop-clifford-exterior-isomorphism` is
-contained in a note of Grinberg, who constructs the isomorphism with the exterior algebra for
-every module with a bilinear form (Theorems 1 and 2 of {cite}`Grinberg2026`). According to him,
-both statements follow from results in Section 9 of Chapter IX of Bourbaki's *Algèbre*.
+need not be symmetric. The isomorphism of {prf:ref}`prop-clifford-exterior-isomorphism` is
+constructed in a note of Grinberg for every module with a bilinear form, and the basis for a
+module with a finite basis is there too (Theorems 1 and 2 of {cite}`Grinberg2026`). According to
+him, both statements follow from results in Section 9 of Chapter IX of Bourbaki's *Algèbre*.
 
 The even Clifford algebra is treated in Section 11 of the book of Elman, Karpenko, and Merkurjev,
 which also states that the Clifford algebra of a hyperbolic form is a matrix algebra. The proof of
