@@ -45,6 +45,9 @@ are open. With $2=\{0,1\}$, $2^{\mathbb{N}}$ is the Cantor space
 space $(X,d)$ is $\operatorname{diam}(A)=\sup\{d(x,y):x,y\in A\}\in[0,\infty]$, with
 $\operatorname{diam}(\emptyset)=0$ ({prf:ref}`def-bounded-set`).
 
+(sec-accumulation-points)=
+## Accumulation points and perfect sets
+
 :::{prf:definition} Accumulation point, isolated point
 :label: def-accumulation-point
 
@@ -147,6 +150,9 @@ not disjoint, so $x\in\overline{U\setminus\{x\}}$: every neighbourhood of $x$
 meets $U$ in a point different from $x$, and $x$ is an accumulation point of
 $U$. For $U=X$ this says that $X$ is perfect.
 :::
+
+(sec-perfect-splitting-schemes)=
+## Splitting and schemes
 
 :::{prf:lemma}
 :label: lem-perfect-splitting
@@ -295,6 +301,9 @@ Hausdorff, so a continuous injection $f\colon2^{\mathbb{N}}\to X$ is a
 homeomorphism onto its image, which is compact and hence closed. The last assertion is the case $C=X$.
 :::
 
+(sec-cantor-bendixson-perfect-sets)=
+## The Cantor–Bendixson theorem
+
 :::{prf:theorem} Cantor–Bendixson theorem in second countable spaces
 :label: thm-cantor-bendixson-second-countable
 
@@ -388,6 +397,9 @@ $\mathbb{N}^{\mathbb{N}}$ ({prf:ref}`thm-baire-space-surjection`), a set of
 cardinality $\aleph_0^{\aleph_0}=2^{\aleph_0}$, so it has cardinality at most
 $2^{\aleph_0}$.
 :::
+
+(sec-cantor-set)=
+## The Cantor set
 
 :::{prf:definition} Cantor set
 :label: def-cantor-set
@@ -496,6 +508,9 @@ topology is the coarsest topology for which the coordinate maps to $2$ are
 continuous, and the map and its inverse carry the coordinates
 $x\mapsto x(p(m,k))$ and $(x_m)_m\mapsto x_m(k)$ to each other.
 :::
+
+(sec-cantor-space-images)=
+## Continuous images of the Cantor space
 
 :::{prf:lemma} Binary expansions
 :label: lem-binary-expansions

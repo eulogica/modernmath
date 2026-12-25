@@ -33,6 +33,9 @@ map $h\colon M\to N$ and a tuple $\bar a=(a_1,\dots,a_n)$ of elements of $M$,
 $h(\bar a)=(h(a_1),\dots,h(a_n))$. If $\bar a\in M^n$ and $b\in M$, then
 $(\bar a,b)\in M^{n+1}$ is the tuple $\bar a$ followed by $b$.
 
+(sec-elementary-embeddings)=
+## Elementary embeddings and the Tarski–Vaught test
+
 :::{prf:definition} Elementary embedding
 :label: def-elementary-map
 
@@ -256,6 +259,9 @@ choose $d\in S$ different from $a_1,\dots,a_n$ and let $\alpha$ interchange $c$ 
 and fix all other elements. By (2), $S\preceq N$.
 :::
 
+(sec-elementary-unions-diagrams)=
+## Unions and diagrams
+
 :::{prf:theorem} Unions of elementary families
 :label: thm-elementary-directed-unions
 
@@ -333,6 +339,9 @@ An $L(M)$-structure $N'$ is $(N,h)$ for its reduct $N$ to $L$ and the map $h$ wi
 $h(a)=a^{N'}$, so the last statement is a special case.
 :::
 
+(sec-skolem-functions)=
+## Skolem functions
+
 :::{prf:definition} Skolem functions
 :label: def-skolem-functions
 
@@ -402,6 +411,9 @@ steps one obtains a language in which every formula has a Skolem function that i
 by a symbol or a term of the language itself. For the proof of the downward Löwenheim–Skolem theorem
 one step is enough.
 :::
+
+(sec-lowenheim-skolem)=
+## The Löwenheim–Skolem theorems
 
 :::{prf:theorem} Downward Löwenheim–Skolem theorem
 :label: thm-downward-lowenheim-skolem

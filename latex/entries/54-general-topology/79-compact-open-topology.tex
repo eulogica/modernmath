@@ -14,6 +14,8 @@ topological vector space form a space of the same kind (Proposition~\ref{prop:co
 The continuity of the evaluation map and the exponential law are the subject of Page~\ref{sec:exponential-law}.
 Compact spaces and locally compact spaces need not be Hausdorff spaces.
 
+\subsection{Subbases and compact convergence}\label{sec:compact-open-subbases}
+
 \begin{definition}[Compact-open topology]\label{def:compact-open-topology}
 \uses{def:generated-topology, def:compact-space, def:continuous-map, def:topological-space}
 \source{\cite[Chapter~X, \S3, no.~4, Definition~1 and Remark~1]{Bourbaki1989b}; \cite[Section~3.4, p.~157]{Engelking1989};
@@ -128,6 +130,8 @@ uniformly to $f$, so it converges locally uniformly to $f$. The converse holds f
 (3) If $X$ is compact, $N(f,X,V)\subseteq N(f,K,V)$ for all $K$ and $V$, so the sets $N(f,X,V)$ form a fundamental
 system of neighbourhoods of $f$. The last claim is Proposition~\ref{prop:uniform-metric}(1).
 \end{proof}
+
+\subsection{Separation axioms, products, and restrictions}\label{sec:compact-open-products}
 
 \begin{proposition}[Separation axioms]\label{prop:compact-open-separation}
 \uses{def:compact-open-topology, def:finer-topology, def:compact-space, def:interior-closure, def:connected-space, def:specialisation, def:t0-t1-spaces, def:hausdorff-space, def:regular-space, def:completely-regular, def:continuous-map}
@@ -305,6 +309,8 @@ $C_c(L,Y)$. This is a Hausdorff space (Proposition~\ref{prop:compact-open-separa
 family tends to $f$.
 \end{proof}
 
+\subsection{Metrizability}\label{sec:compact-open-metrizability}
+
 \begin{theorem}[Countability and metrizability]\label{thm:compact-open-metrizable}
 \uses{def:compact-open-topology, def:locally-compact-space, def:countability-axioms, def:separable, def:compact-space, def:metrizable-space, def:sigma-compact, def:compactly-coherent-space, def:completely-pseudometrizable, def:polish-space}
 \source{\cite[Theorem~3.4.16]{Engelking1989}; \cite[Exercises~4.2.H and~4.3.F(a)]{Engelking1989};
@@ -380,6 +386,8 @@ $x\in K\setminus K_n$. The set $K_n$ is closed (Theorem~\ref{thm:compact-sets-ha
 function $f\colon X\to[0,1]$ with $f(x)=1$ and $f(y)=0$ for all $y\in K_n$. Then $f\in N_n$, but $|f(x)|=1$, a
 contradiction. So $K\subseteq K_n$.
 \end{proof}
+
+\subsection{Groups and vector spaces of maps}\label{sec:compact-open-groups}
 
 \begin{proposition}[Groups, rings, and vector spaces of maps]\label{prop:compact-open-algebra}
 \uses{def:compact-open-topology, def:topological-group, def:topological-ring, def:topological-vector-space, def:locally-convex-space, def:seminorm-topology, def:compact-space, def:continuous-map}

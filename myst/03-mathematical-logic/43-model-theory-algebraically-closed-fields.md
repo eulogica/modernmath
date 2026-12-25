@@ -48,6 +48,9 @@ $$
 is a *polynomial map*. For $e=(e_1,\dots,e_n)\in\mathbb{N}^n$ one writes
 $\bar X^e=X_1^{e_1}\cdots X_n^{e_n}$.
 
+(sec-acf-axioms)=
+## The language of rings and the axioms
+
 :::{prf:definition} Language of rings
 :label: def-language-of-rings
 
@@ -158,6 +161,9 @@ algebraically closed field of characteristic $p$, and a nonempty model of
 $\mathrm{ACF}_p$ by (3).
 :::
 
+(sec-acf-classification)=
+## Classification of algebraically closed fields
+
 The next two results are the algebra behind the classification.
 
 :::{prf:proposition} Cardinality and transcendence bases
@@ -228,6 +234,9 @@ $L$ are uncountable, {prf:ref}`prop-acf-transcendence-cardinality`(2) gives
 $|B|=|K|=|L|=|C|$. So $K$ and $L$ are isomorphic by
 {prf:ref}`thm-acf-transcendence-isomorphism`.
 :::
+
+(sec-acf-completeness)=
+## Categoricity and completeness
 
 :::{prf:theorem} Categoricity
 :label: thm-acf-categorical
@@ -300,6 +309,9 @@ in the algebraically closed fields of characteristic $2$ and in no others.
 two algebraically closed fields are elementarily equivalent if and only if they have
 the same characteristic.
 
+(sec-lefschetz-principle)=
+## The Lefschetz principle
+
 :::{prf:theorem} Lefschetz principle
 :label: thm-lefschetz-principle
 
@@ -352,6 +364,9 @@ sentences $\neg(\underline{q}=0)$, for all prime numbers $q$, all hold in
 $\mathbb{C}$, and there is no algebraically closed field of positive characteristic
 in which all of them hold.
 :::
+
+(sec-ax-grothendieck)=
+## The Ax–Grothendieck theorem
 
 The following lemma contains the only use of finite sets in the proof of the
 Ax–Grothendieck theorem: an injective map from a finite set to itself is surjective.

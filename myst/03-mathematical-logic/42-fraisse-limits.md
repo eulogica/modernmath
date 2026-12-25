@@ -44,6 +44,9 @@ finite or countably infinite. A class $\mathcal{K}$ of structures *has countably
 many isomorphism types* if there is a countable subset of $\mathcal{K}$ such that
 every member of $\mathcal{K}$ is isomorphic to a structure in it.
 
+(sec-direct-limits-embeddings)=
+## Direct limits of embeddings
+
 :::{prf:definition} Direct limit of a system of embeddings
 :label: def-direct-limit-structures
 
@@ -171,6 +174,9 @@ $i$, and its image is $\bigcup_if'_i(e_i(G_i))=\bigcup_if'_i(G'_i)=G'$.
 $a$ and has the image $\bigcup_iS_i$, which is a substructure by
 {prf:ref}`prop-substructure-lattice`(4).
 :::
+
+(sec-back-and-forth)=
+## Partial equivalences and back and forth
 
 :::{prf:definition} Partial equivalence
 :label: def-partial-equivalence-structures
@@ -314,6 +320,9 @@ contains every $b_n$. So $\operatorname{dom}q=M$ and $\operatorname{cod}q=N$, an
 is an isomorphism that extends $p$.
 :::
 
+(sec-ages)=
+## Ages
+
 :::{prf:definition} Age
 :label: def-age
 
@@ -446,6 +455,9 @@ property. The empty set is an $L$-structure in a unique way, it is finitely
 generated, and it embeds in every structure. So it belongs to $\mathcal{K}$, and
 amalgamation over the empty structure is the joint embedding property.
 :::
+
+(sec-fraisse-theorem)=
+## Ultrahomogeneous structures and Fraïssé's theorem
 
 :::{prf:definition} Ultrahomogeneous structure, Fraïssé limit
 :label: def-ultrahomogeneous-structure

@@ -10,6 +10,8 @@ The results are stated for pseudometrics where this is possible; they hold in pa
 have the same neighbourhoods. We write $B(x,r)$ for open balls and $B[x,r]$ for closed balls. Topological spaces whose topology comes from a metric, and products of infinitely many metric
 spaces, are not studied here.
 
+\subsection{Balls, convergence, and continuity}\label{sec:metric-balls}
+
 \begin{definition}[Pseudometric, metric]\label{def:metric-space}
 \source{\cite[Section~4.1, p.~248]{Engelking1989}; \cite[no.~49]{Frechet1906}}
 Let $X$ be a set. A \emph{pseudometric} on $X$ is a map $d\colon X\times X\to[0,\infty)$ such that
@@ -122,6 +124,8 @@ both cases $t\mapsto d(f(t),x)$ is continuous, with the value $0$ at $t_0$. So $
 let $\mathcal{T}$ be a topology on $X$ for which all these functions are continuous. The identity map from $(X,\mathcal{T})$ to $X$ with the topology of $d$ is continuous by the second criterion.
 \end{proof}
 
+\subsection{Distance to a set and normality}\label{sec:distance-to-set}
+
 \begin{definition}[Distance to a set]\label{def:distance-to-set}
 \uses{def:metric-space}
 \source{\cite[Section~4.1, p.~253]{Engelking1989}}
@@ -176,6 +180,8 @@ normal. As $A$ is the intersection of the open sets $f^{-1}([0,\frac1n))$ with $
 only if $d$ is a metric. If $d$ is a metric, $X$ is a perfectly normal $T_0$ space by (1), that is, a $T_6$ space, and it is a Hausdorff space, because the balls $B(x,r)$ and $B(y,r)$ with $r=\frac12d(x,y)$
 are disjoint for $x\ne y$ (Proposition~\ref{prop:metric-balls}(4)). Hausdorff spaces are $T_0$ spaces (Proposition~\ref{prop:hausdorff-hierarchy}).
 \end{proof}
+
+\subsection{Quotients, subspaces, and products}\label{sec:metric-constructions}
 
 \begin{proposition}[Metric identification]\label{prop:metric-identification}
 \uses{def:metric-topology, def:separation-quotient}
@@ -256,6 +262,8 @@ $(x,y)$ if $x$ and $y$ lie in different spaces, is an extended pseudometric. Its
 (3) The triangle inequality $d(x,z)\le d(x,y)+d(y,z)$ is clear if $x$, $y$, and $z$ lie in the same space, and otherwise the right-hand side is $\infty$. For $x\in X_i$ and $r\in\mathbb{R}$ the open ball with centre
 $x$ and radius $r$ is that of $X_i$. So a set $U$ is open if and only if $U\cap X_i$ is open in $X_i$ for every $i\in I$.
 \end{proof}
+
+\subsection{Separability and paracompactness}\label{sec:metric-separability}
 
 \begin{proposition}[Uniformly discrete sets]\label{prop:uniformly-discrete}
 \uses{def:metric-topology, def:subspace, def:embedding}

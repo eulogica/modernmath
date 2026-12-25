@@ -40,6 +40,9 @@ increasing* if $x<y$ implies $f(x)<f(y)$; such a map is injective, and $f(x)<f(y
 implies $x<y$, since $y\le x$ would give $f(y)\le f(x)$. An *isomorphism* of
 linearly ordered sets is a strictly increasing bijection.
 
+(sec-los-vaught-test)=
+## Categorical theories and the Łoś–Vaught test
+
 :::{prf:definition} Categorical theory
 :label: def-categorical-theory
 
@@ -116,6 +119,9 @@ two elements. A second example is the theory of the Abelian groups in which $x+x
 for every element $x$: it is categorical in every infinite cardinal and not complete.
 :::
 
+(sec-order-axioms)=
+## Axioms for orders
+
 :::{prf:definition} Theories of orders
 :label: def-order-language
 
@@ -173,6 +179,9 @@ $M\models\theta[f(\bar a)]$, and embeddings reflect quantifier-free formulas
 $\forall\bar x\,\theta(\bar x)$ holds in $N$. The inclusion of a substructure is an
 embedding.
 :::
+
+(sec-dense-linear-orders)=
+## Dense linear orders without endpoints
 
 :::{prf:definition} Dense linear orders without endpoints
 :label: def-dense-linear-order-theory
@@ -302,6 +311,9 @@ the empty map, such that $f_{n+1}$ extends $f_n$. Their union is a map
 $f\colon P\to I\subseteq Q$. Any two elements of $P$ lie in the domain of some $f_n$,
 so $f$ is strictly increasing. It is an isomorphism from $P$ to its image.
 :::
+
+(sec-dense-linear-orders-completeness)=
+## Completeness and uncountable models
 
 :::{prf:theorem} Completeness of $\mathrm{DLO}$
 :label: thm-dlo-complete

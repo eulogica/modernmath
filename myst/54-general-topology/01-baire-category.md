@@ -36,6 +36,9 @@ subsets of $X$ are exactly the sets $f^{-1}(V)$ with $V\subseteq Y$ open; an
 *open embedding* is an injective inducing map with open image, that is, a
 homeomorphism onto an open subspace of $Y$.
 
+(sec-gdelta-sets)=
+## $G_\delta$ sets
+
 :::{prf:definition} $G_\delta$ set
 :label: def-gdelta
 
@@ -127,6 +130,9 @@ there is an open neighbourhood $U$ of $x$ with $f(U)$ of diameter less than
 $\varepsilon$, and then $\omega(y)<\varepsilon$ for every $y\in U$. So the set of
 points of continuity is $\bigcap_nA_{1/(n+1)}$.
 :::
+
+(sec-meagre-sets)=
+## Nowhere dense, meagre, and comeagre sets
 
 :::{prf:definition} Nowhere dense set
 :label: def-nowhere-dense
@@ -263,6 +269,9 @@ $\overline{A}\setminus A$ has empty interior and is nowhere dense by
 {prf:ref}`prop-nowhere-dense` (3), hence meagre by
 {prf:ref}`prop-meagre` (2).
 :::
+
+(sec-baire-spaces)=
+## Baire spaces
 
 :::{prf:definition} Baire space
 :label: def-baire-space
