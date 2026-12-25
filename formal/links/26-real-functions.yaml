@@ -259,3 +259,799 @@ prop:extended-distance:
     note: >-
       Item (5). It suffices that f is continuous on the closure of S.
     checked: 2026-12-23
+
+# Derivatives, Taylor's theorem, convex functions, and maps between normed spaces
+# (Mathlib/Analysis/Calculus and Mathlib/Analysis/Convex).
+
+def:derivative:
+  - decl: [HasDerivWithinAt, derivWithin, HasDerivAt, deriv]
+    match: definition
+    note: >-
+      The derivative relative to a set s and the derivative at a point, for functions on a
+      nontrivially normed field with values in a topological vector space over it; the first and the
+      third are the predicates "f has the derivative f' at x". The page takes for s the interval I,
+      the points t ≥ x, or the points t ≤ x. The functions derivWithin and deriv have the value 0
+      where the derivative does not exist.
+    checked: 2026-12-25
+  - decl: [hasDerivWithinAt_iff_tendsto_slope, UniqueDiffWithinAt.eq_deriv, HasDerivWithinAt.union]
+    match: partial
+    note: >-
+      The derivative relative to a set is the limit of the difference quotients over the other points
+      of the set, and it is unique if the set has enough points near x, as an interval has. By the
+      last declaration a function with equal left and right derivatives at x is differentiable at x.
+    checked: 2026-12-25
+
+prop:differentiable-continuous:
+  - decl: [dslope, sub_smul_dslope, dslope_same, continuousAt_dslope_same]
+    match: partial
+    note: >-
+      Item (1) for a function on the whole field. The function φ is dslope f x, which is continuous at
+      x if and only if f is differentiable at x.
+    checked: 2026-12-25
+  - decl: [HasDerivWithinAt.continuousWithinAt, HasFDerivAt.comp_hasDerivWithinAt]
+    match: partial
+    note: >-
+      Items (2) and (3), over a nontrivially normed field and relative to any set. In the second
+      declaration the outer map is any differentiable map; a bounded linear map is its own derivative.
+    checked: 2026-12-25
+
+prop:derivative-rules:
+  - decl: [HasDerivWithinAt.add, HasDerivWithinAt.const_smul, HasDerivWithinAt.smul, HasDerivWithinAt.div, hasDerivWithinAt_pow, HasDerivWithinAt.pow, hasDerivWithinAt_const]
+    match: general
+    note: >-
+      The rules hold over every nontrivially normed field and relative to any set. In the rule for
+      quotients the denominator is supposed to be nonzero only at the point x, because division by 0
+      gives 0 in Mathlib. The rule for powers is also stated for the powers of a differentiable
+      function.
+    checked: 2026-12-25
+
+thm:chain-rule-one-variable:
+  - decl: [HasDerivWithinAt.scomp]
+    match: general
+    note: >-
+      For functions on nontrivially normed fields and derivatives relative to two sets, of which the
+      first is mapped into the second.
+    checked: 2026-12-25
+
+thm:derivative-inverse-function:
+  - decl: [HasDerivAt.of_local_left_inverse, HasFDerivWithinAt.of_local_left_inverse, not_differentiableWithinAt_of_local_left_inverse_hasDerivWithinAt_zero]
+    match: partial
+    note: >-
+      The two claims on the derivative of g. The first declaration is the formula at an interior
+      point. The second one is the formula for derivatives relative to sets, with the derivative of f
+      given as an isomorphism, and it includes the end points. The function g is supposed to be a
+      right inverse of f near the point and, in the first two declarations, continuous there.
+    checked: 2026-12-25
+  - decl: ["ContinuousOn.strictMonoOn_of_injOn_Icc'", ContinuousOn.strictMonoOn_of_injOn_Ioo, StrictMono.isEmbedding_of_ordConnected]
+    match: partial
+    note: >-
+      The claim on f and the continuity of g, for the intervals [a, b] and (a, b): f is strictly
+      increasing or strictly decreasing. By the last declaration a strictly increasing function with
+      an interval as its image is a homeomorphism onto it, so the inverse function is continuous.
+    checked: 2026-12-25
+
+def:local-extremum:
+  - decl: [IsLocalMin, IsLocalExtr]
+    match: definition
+    note: >-
+      For functions on a topological space with values in a preordered set. The dual definition,
+      IsLocalMax, is generated from the first declaration. Strict local extrema are not defined there.
+    checked: 2026-12-25
+
+prop:derivative-local-extremum:
+  - decl: [IsLocalExtr.hasDerivAt_eq_zero, IsLocalExtr.deriv_eq_zero]
+    match: same
+    note: >-
+      For functions on the real line. The second declaration needs no differentiability, because
+      deriv is 0 where the derivative does not exist.
+    checked: 2026-12-25
+
+thm:rolle:
+  - decl: [exists_hasDerivAt_eq_zero]
+    match: same
+    checked: 2026-12-25
+
+thm:mean-value:
+  - decl: [exists_hasDerivAt_eq_slope, exists_ratio_hasDerivAt_eq_ratio_slope]
+    match: same
+    note: >-
+      Items (1) and (2). In the first declaration the conclusion is written as
+      f'(c) = (f(b) − f(a))/(b − a).
+    checked: 2026-12-25
+
+thm:derivative-monotone:
+  - decl: [monotoneOn_of_deriv_nonneg, antitoneOn_of_deriv_nonpos, MonotoneOn.derivWithin_nonneg, AntitoneOn.derivWithin_nonpos]
+    match: general
+    note: >-
+      Item (1); the last two declarations are the converses, for the derivative relative to any set.
+      Item (3) follows from item (1), because a function is constant if and only if it is increasing
+      and decreasing.
+    checked: 2026-12-25
+  - decl: [strictMonoOn_of_deriv_pos, strictAntiOn_of_deriv_neg]
+    match: general
+    note: >-
+      Item (2). Differentiability is not a hypothesis, because deriv is 0 where the derivative does
+      not exist.
+    checked: 2026-12-25
+
+prop:exponential-logarithm-powers:
+  - decl: [Real.exp_eq_exp_ℝ, Real.hasDerivAt_exp, Real.exp_strictMono, Real.range_exp]
+    match: same
+    note: >-
+      Item (1). By the first declaration the real exponential function of Mathlib is the one of
+      Banach algebras.
+    checked: 2026-12-25
+  - decl: [Real.exp_log, Real.log_exp, Real.hasDerivAt_log, Real.log_mul]
+    match: same
+    note: >-
+      Item (2). In Mathlib the logarithm is defined on the whole line, with log 0 = 0 and
+      log(−y) = log y, so the last two formulas hold for all nonzero arguments.
+    checked: 2026-12-25
+  - decl: [Real.rpow_def_of_pos, Real.zero_rpow, Real.hasDerivAt_rpow_const, Real.rpow_natCast, Real.rpow_add, Real.rpow_mul, Real.mul_rpow, Real.strictMonoOn_rpow_Ici_of_exponent_pos, Real.continuous_rpow_const]
+    match: same
+    note: >-
+      Item (3). The first two declarations are the definition of the page. In Mathlib the power is
+      also defined for negative bases, as a real part of a complex power.
+    checked: 2026-12-25
+  - decl: [Complex.exp_ofReal_mul_I_re, Complex.exp_ofReal_mul_I_im, Real.hasDerivAt_sin, Real.hasDerivAt_cos, Real.sin_sq_add_cos_sq]
+    match: same
+    note: >-
+      Item (4). The first two declarations are the definition of the page.
+    checked: 2026-12-25
+  - decl: [Complex.exp_eq_exp_ℂ, Real.pi_pos, Real.sin_pi, Real.sin_pos_of_pos_of_lt_pi, Complex.exp_pi_mul_I, Complex.exp_periodic, Complex.exp_eq_one_iff]
+    match: same
+    note: >-
+      Item (5). By the first declaration the complex exponential function of Mathlib is the one of
+      Banach algebras. In Mathlib π is defined as twice a zero of the cosine between 1 and 2; the next
+      three declarations say that it is the least positive zero of the sine.
+    checked: 2026-12-25
+  - decl: [Real.cos_pi_div_two, Real.cos_pos_of_mem_Ioo, Complex.norm_eq_one_iff, Complex.exp_eq_exp_iff_exists_int]
+    match: same
+    note: >-
+      Item (6). The bijection is given by the last two declarations: the numbers of absolute value 1
+      are the numbers exp(it) with t real, and exp(is) = exp(it) if and only if s − t is an integer
+      multiple of 2π. Every real number differs by such a multiple from exactly one number in
+      [0, 2π).
+    checked: 2026-12-25
+
+thm:mean-value-inequality:
+  - decl: ["image_norm_le_of_norm_deriv_right_le_deriv_boundary'"]
+    match: partial
+    note: >-
+      Item (1), in the following form. Only right derivatives are used, but they are supposed to exist
+      also at the point a. The bound for the norm of the derivative is the right derivative of a
+      continuous function B, and the conclusion is ‖f(x)‖ ≤ B(x) for all x in [a, b] if it holds for
+      x = a. For item (1), take f − f(a) and g − g(a).
+    checked: 2026-12-25
+  - decl: [norm_image_sub_le_of_norm_deriv_right_le_segment, constant_of_has_deriv_right_zero]
+    match: partial
+    note: >-
+      The two last claims of item (2), which are the case v = 0. Only right derivatives are used, but
+      also at the point a.
+    checked: 2026-12-25
+  - decl: [norm_sub_le_mul_volume_of_norm_deriv_le_of_le]
+    match: partial
+    note: >-
+      Item (2), with the hypotheses of the page; the bound is supposed only for almost all t. The
+      declaration is the case v = 0, with C times the measure of the set where the derivative is not 0
+      on the right-hand side, which is at most C(b − a). For any v, apply it to f(t) − tv.
+    checked: 2026-12-25
+
+cor:limit-of-derivatives:
+  - decl: [hasDerivWithinAt_Ici_of_tendsto_deriv, hasDerivWithinAt_Iic_of_tendsto_deriv]
+    match: same
+    note: >-
+      The two one-sided statements, for the right derivative and for the left derivative. For an
+      interior point x the corollary follows from both.
+    checked: 2026-12-25
+
+thm:darboux:
+  - decl: [exists_hasDerivWithinAt_eq_of_gt_of_lt, exists_hasDerivWithinAt_eq_of_lt_of_gt, Set.OrdConnected.image_hasDerivWithinAt]
+    match: same
+    note: >-
+      Item (1).
+    checked: 2026-12-25
+  - decl: [hasDerivWithinAt_forall_lt_or_forall_gt_of_forall_ne, strictMonoOn_of_deriv_pos, strictAntiOn_of_deriv_neg]
+    match: general
+    note: >-
+      Item (2). The first declaration is the first claim, with any real number m in place of 0. The
+      other two give that f is strictly monotone.
+    checked: 2026-12-25
+  - decl: [hasDerivWithinAt_Ici_of_tendsto_deriv, hasDerivWithinAt_Iic_of_tendsto_deriv, UniqueDiffWithinAt.eq_deriv]
+    match: general
+    note: >-
+      Item (3), for functions with values in a normed space. The first two declarations say that a
+      one-sided limit of the derivative at x is the one-sided derivative at x. By the last one it is
+      equal to f'(x) if f is differentiable at x.
+    checked: 2026-12-25
+
+thm:lhopital:
+  - decl: [HasDerivAt.lhopital_zero_right_on_Ioo, HasDerivAt.lhopital_zero_left_on_Ioo, HasDerivAt.lhopital_zero_atTop_on_Ioi, HasDerivAt.lhopital_zero_atBot_on_Iio]
+    match: partial
+    note: >-
+      The case (1), in which both functions tend to 0, at finite and infinite end points. The limit A
+      can be any filter, so ±∞ is included. That g(t) ≠ 0 near the end point is not part of the
+      conclusion, because division by 0 gives 0 in Mathlib. The case (2) was not found in Mathlib.
+    checked: 2026-12-25
+  - decl: [TauCeti.isLittleO_map_val_atTop_of_hasDerivAt, TauCeti.isLittleO_atTop_of_hasDerivAt]
+    source: tauceti
+    match: partial
+    note: >-
+      The case (2) for the limit A = 0, at the right end point of an interval and at ∞, for functions
+      f with values in a normed space. Here g tends to ∞ and g' is nonnegative near the end point. For
+      a real number A, take f − Ag, and for the left end point, the functions of −t. The limits
+      A = ±∞ are not stated.
+    checked: 2026-12-25
+
+ex:derivatives:
+  - decl: [not_differentiableAt_abs_zero, Real.tendsto_exp_div_pow_atTop]
+    match: partial
+    note: >-
+      In item (1), that |t| is not differentiable at 0, without the one-sided derivatives, and item
+      (5). The other items are not covered.
+    checked: 2026-12-25
+
+def:higher-derivatives:
+  - decl: [iteratedDeriv, iteratedDerivWithin, iteratedDerivWithin_succ, contDiffOn_nat_iff_continuousOn_differentiableOn_deriv]
+    match: definition
+    note: >-
+      The n-th derivative, also relative to a set, with the value 0 where a derivative does not
+      exist. It is defined by the n-th Fréchet derivative, and the third declaration is the recursion
+      that the page uses as the definition. The class C^n is expressed by ContDiffOn. By the last
+      declaration this means on an interval that the derivatives up to order n exist and are
+      continuous.
+    checked: 2026-12-25
+
+def:taylor-polynomial:
+  - decl: [taylorWithinEval, taylor_within_apply]
+    match: definition
+    note: >-
+      The value at x of the Taylor polynomial of order n at x₀, with derivatives relative to a set.
+      The second declaration is the formula of the page. The polynomial is defined for all functions,
+      because derivatives that do not exist are 0.
+    checked: 2026-12-25
+
+prop:taylor-polynomial-derivatives:
+  - decl: [hasDerivAt_taylorWithinEval_succ]
+    match: partial
+    note: >-
+      The first claim of item (1), for all functions, because derivatives that do not exist are 0. The
+      values of the derivatives of the Taylor polynomial at x₀ and its uniqueness were not found in
+      Mathlib.
+    checked: 2026-12-25
+  - decl: [hasDerivWithinAt_taylorWithinEval, taylorWithinEval_hasDerivAt_Ioo]
+    match: partial
+    note: >-
+      Item (2), for functions of class C^n on a set whose n-th derivative is differentiable at the
+      point.
+    checked: 2026-12-25
+
+thm:taylor-peano:
+  - decl: [taylor_isLittleO, taylor_tendsto]
+    match: partial
+    note: >-
+      The limit, for functions of class C^n on a convex set of real numbers. The page
+      supposes only that f is n times differentiable at x₀. The uniqueness of the polynomial is
+      not part of these declarations.
+    checked: 2026-12-25
+  - decl: [TauCeti.isLittleO_sub_taylor_two_of_hasFDerivAt, TauCeti.eq_zero_of_isBigO_sum_pow_smul]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the limit for n = 2 with the hypotheses of the page, at an interior
+      point of the interval, and for maps between normed spaces. The second one gives the uniqueness
+      for all n: if a polynomial of degree at most n is o(hⁿ), its coefficients of order less than n
+      are 0, and then also the last one.
+    checked: 2026-12-25
+
+thm:taylor-lagrange:
+  - decl: [taylor_mean_remainder_lagrange, taylor_mean_remainder_cauchy]
+    match: same
+    note: >-
+      Items (1) and (2), with derivatives relative to the closed interval between x₀ and x.
+    checked: 2026-12-25
+
+thm:taylor-bound:
+  - decl: [taylor_mean_remainder_bound]
+    match: partial
+    note: >-
+      A weaker form of item (1), with the constant C/n! in place of C/(n + 1)!, for x₀ < x and
+      functions of class Cⁿ⁺¹ on the closed interval. For real functions item (1) follows from
+      Lagrange's remainder. Item (2) was not found in Mathlib.
+    checked: 2026-12-25
+  - decl: [TauCeti.norm_sub_taylorWithinEval_Icc_le, TauCeti.norm_map_add_sub_sum_iteratedFDeriv_le]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) with the constant of the page, for functions of class Cⁿ⁺¹ with values in a normed
+      space. The first declaration is for x₀ < x on a closed interval. The second one is for maps
+      between normed spaces that are of class Cⁿ⁺¹ at each point of the segment; the bound is supposed
+      only strictly between the two points. Item (2) is not covered.
+    checked: 2026-12-25
+
+thm:higher-derivative-test:
+  - decl: [isLocalMin_of_deriv_deriv_pos, isLocalMax_of_deriv_deriv_neg]
+    match: partial
+    note: >-
+      Item (2), without the claim that the extremum is strict. Items (1) and (3) were not found in
+      Mathlib.
+    checked: 2026-12-25
+  - decl: [TauCeti.eventually_lt_of_deriv_deriv_pos, TauCeti.eventually_gt_of_deriv_deriv_neg, TauCeti.deriv_deriv_nonneg_of_isLocalMin]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2) with strict extrema, and in item (3) that the second derivative at a local minimum is
+      nonnegative. Item (1), for derivatives of any order n, is not covered.
+    checked: 2026-12-25
+
+ex:taylor:
+  - decl: [Real.hasSum_sin]
+    match: partial
+    note: >-
+      The series in item (1).
+    checked: 2026-12-25
+  - decl: [Real.hasSum_pow_div_log_of_abs_lt_one]
+    match: partial
+    note: >-
+      The series in item (2) for |t| < 1, written for −log(1 − x). The case t = 1 is not included.
+    checked: 2026-12-25
+  - decl: [expNegInvGlue, expNegInvGlue.contDiff, expNegInvGlue.not_analyticAt_zero, expNegInvGlue.pos_of_pos]
+    match: partial
+    note: >-
+      The function in item (3) is of class C^∞, it is positive for t > 0, and it is not the sum of a
+      power series near 0.
+    checked: 2026-12-25
+  - decl: [Complex.tendsto_sum_range_taylorSeries_neg_log]
+    source: tauceti
+    match: partial
+    note: >-
+      The series in item (2), with z = −t, for all complex numbers z ≠ 1 with |z| ≤ 1. For t = 1 it is
+      the series for log 2.
+    checked: 2026-12-25
+
+prop:convex-slopes:
+  - decl: [convexOn_iff_slope_mono_adjacent, strictConvexOn_iff_slope_strict_mono_adjacent, ConvexOn.secant_mono, StrictConvexOn.secant_strict_mono]
+    match: general
+    note: >-
+      For functions on a convex subset of a linearly ordered field. The first two declarations are the
+      equivalence of (1) and (2), and the last two are the implication from (1) to (4), for convex and
+      for strictly convex functions. The inequalities in (3) are cases of (4), and (2) is contained in
+      (3) and in (4).
+    checked: 2026-12-25
+
+thm:convex-one-sided-derivatives:
+  - decl: [ConvexOn.hasDerivWithinAt_leftDeriv_of_mem_interior, ConvexOn.hasDerivWithinAt_rightDeriv_of_mem_interior, ConvexOn.leftDeriv_eq_sSup_slope_of_mem_interior, ConvexOn.rightDeriv_eq_sInf_slope_of_mem_interior, ConvexOn.leftDeriv_le_rightDeriv_of_mem_interior]
+    match: partial
+    note: >-
+      Item (1).
+    checked: 2026-12-25
+  - decl: [ConvexOn.rightDeriv_le_slope_of_mem_interior, ConvexOn.slope_le_leftDeriv_of_mem_interior, ConvexOn.monotoneOn_leftDeriv, ConvexOn.monotoneOn_rightDeriv, StrictConvexOn.rightDeriv_lt_slope, StrictConvexOn.slope_lt_leftDeriv]
+    match: partial
+    note: >-
+      Item (2). For a strictly convex function the last two declarations and the inequality between
+      the left and the right derivative in item (1) give that both one-sided derivatives are strictly
+      increasing.
+    checked: 2026-12-25
+  - decl: [ConvexOn.locallyLipschitzOn_interior, ConvexOn.continuousOn_interior]
+    match: partial
+    note: >-
+      Item (3) without the constant, for convex functions on convex subsets of finite-dimensional
+      real normed spaces. Item (4) was not found in Mathlib.
+    checked: 2026-12-25
+  - decl: [TauCeti.exists_convexOn_forall_not_differentiableAt_iff, TauCeti.exists_countable_isCMinusCHypersurface_cover_not_subsingleton_subdifferential, TauCeti.differentiableAt_toReal_iff_subsingleton_subdifferential]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (4). The first declaration contains it for convex functions on the whole line: the points at
+      which a convex function on a finite-dimensional inner product space is not differentiable are
+      covered by countably many graphs over hyperplanes. In ℝ a hyperplane is {0}, and each graph is
+      one point. For a function on an interval this step is left: give the function the value ∞ outside
+      the interval. By the last declaration it is differentiable at a point of J if and only if it has
+      only one subgradient there, and the second declaration covers the points with two subgradients in
+      the same way.
+    checked: 2026-12-25
+
+prop:support-lines:
+  - decl: [ConvexOn.leftDeriv_eq_sSup_slope_of_mem_interior, ConvexOn.rightDeriv_eq_sInf_slope_of_mem_interior, ConvexOn.slope_le_leftDeriv_of_mem_interior, ConvexOn.rightDeriv_le_slope_of_mem_interior]
+    match: partial
+    note: >-
+      Item (1), in terms of slopes: the right derivative at x is the infimum of the slopes to the
+      right of x, and the left derivative is the supremum of the slopes to the left. Item (2) was not
+      found in Mathlib.
+    checked: 2026-12-25
+  - decl: [IsMinOn.of_isLocalMinOn_of_convexOn, ConvexOn.isMinOn_of_leftDeriv_nonpos_of_rightDeriv_nonneg]
+    match: partial
+    note: >-
+      Item (3). The claim that the one-sided derivatives at a minimum satisfy the inequalities is
+      item (1) for m = 0. The first declaration holds for convex functions on convex subsets of real
+      topological vector spaces.
+    checked: 2026-12-25
+
+thm:convex-derivative:
+  - decl: [MonotoneOn.convexOn_of_deriv, ConvexOn.monotoneOn_deriv, StrictMonoOn.strictConvexOn_of_deriv, StrictConvexOn.strictMonoOn_deriv]
+    match: partial
+    note: >-
+      Item (2) and the first equivalence in item (1). The second and the fourth declaration are
+      applied to the interior of the interval.
+    checked: 2026-12-25
+  - decl: [ConvexOn.le_slope_of_hasDerivAt, ConvexOn.slope_le_of_hasDerivAt]
+    match: partial
+    note: >-
+      The tangents of a convex function lie below its graph; this is one direction of the second
+      equivalence in item (1), written with slopes. That a function that lies above its tangents is
+      convex was not found in Mathlib.
+    checked: 2026-12-25
+  - decl: [convexOn_of_deriv2_nonneg, ConvexOn.monotoneOn_deriv, MonotoneOn.derivWithin_nonneg, strictConvexOn_of_deriv2_pos]
+    match: partial
+    note: >-
+      Item (3). If f is convex, its derivative is increasing on the interior of the interval by the
+      second declaration, and the derivative of an increasing function is nonnegative by the third
+      one.
+    checked: 2026-12-25
+
+prop:convex-elementary-functions:
+  - decl: [strictConvexOn_exp, Real.add_one_lt_exp, strictConcaveOn_log_Ioi, strictConvexOn_rpow, Real.strictConcaveOn_rpow]
+    match: partial
+    note: >-
+      All claims except the case p < 0 of item (3), for which Mathlib has the integer exponents
+      (strictConvexOn_zpow).
+    checked: 2026-12-25
+
+thm:jensen:
+  - decl: [Convex.sum_mem, ConvexOn.map_sum_le, ConcaveOn.le_map_sum]
+    match: general
+    note: >-
+      Item (1), for finite families in a module over a linearly ordered field, and functions with
+      values in an ordered module.
+    checked: 2026-12-25
+  - decl: [StrictConvexOn.map_sum_eq_iff, StrictConcaveOn.map_sum_eq_iff]
+    match: general
+    note: >-
+      Item (2). The condition is stated in the form that every point is equal to the weighted mean.
+    checked: 2026-12-25
+
+thm:weighted-am-gm:
+  - decl: [Real.geom_mean_le_arith_mean_weighted, Real.geom_mean_eq_arith_mean_weighted_iff_of_pos]
+    match: same
+    checked: 2026-12-25
+
+prop:young-inequality:
+  - decl: [Real.young_inequality_of_nonneg, Real.young_inequality_eq_iff_of_nonneg]
+    match: same
+    checked: 2026-12-25
+
+thm:hoelder-sums:
+  - decl: [Real.inner_le_Lp_mul_Lq]
+    match: partial
+    note: >-
+      The inequality for real numbers, with the sum of the products on the left-hand side; the
+      inequality of the page is the case of the absolute values. The case of equality is not included.
+    checked: 2026-12-25
+
+thm:minkowski-sums:
+  - decl: [Real.Lp_add_le]
+    match: partial
+    note: >-
+      The inequality for real numbers, without the case of equality. The complex case follows for the
+      numbers |a_i| and |b_i| by the triangle inequality.
+    checked: 2026-12-25
+
+thm:power-means:
+  - decl: [Real.arith_mean_le_rpow_mean, Real.lyapunov_inequality_of_nonneg]
+    match: partial
+    note: >-
+      The inequality in item (1) for 0 < r ≤ s, without the case of equality. The first declaration is
+      the case r = 1. The second one, for p = 0, q = s, and 1 − θ = r/s, gives the general case.
+    checked: 2026-12-25
+  - decl: [Real.harm_mean_le_geom_mean_weighted, Real.geom_mean_le_arith_mean_weighted]
+    match: partial
+    note: >-
+      The inequalities M₋₁ ≤ M₀ ≤ M₁ in item (1).
+    checked: 2026-12-25
+  - decl: [TauCeti.powerMean, TauCeti.powerMean_def, TauCeti.powerMean_le_powerMean, TauCeti.powerMean_eq_powerMean_iff, TauCeti.continuousAt_powerMean_zero, TauCeti.tendsto_powerMean_atTop_atBot]
+    source: tauceti
+    match: general
+    note: >-
+      Both items, for all real exponents. In item (1) the weights may be 0; then equality holds if and
+      only if the numbers with a positive weight are equal. The last two declarations are the limits
+      in item (2).
+    checked: 2026-12-25
+
+ex:convex-functions:
+  - decl: [convexOn_univ_norm, Even.strictConvexOn_pow]
+    match: partial
+    note: >-
+      In item (1), that |t| is convex, for the norm of any real normed space, and in item (3), that t⁴
+      is strictly convex, for all even exponents n ≠ 0. The other claims are not covered.
+    checked: 2026-12-25
+
+def:frechet-derivative:
+  - decl: [HasFDerivAt, DifferentiableAt, fderiv, HasStrictFDerivAt]
+    match: definition
+    note: >-
+      For maps between normed spaces, and more generally topological vector spaces, over a
+      nontrivially normed field. The first and the last are the predicates "f has the derivative T at
+      x" and "f has the strict derivative T at x". The function fderiv has the value 0 at
+      points at which the map is not differentiable. The class C^1 is ContDiffOn with n = 1.
+    checked: 2026-12-25
+  - decl: [HasFDerivAt.unique, HasStrictFDerivAt.hasFDerivAt]
+    match: partial
+    note: >-
+      The derivative is unique, and strictly differentiable maps are differentiable.
+    checked: 2026-12-25
+
+prop:frechet-derivative-basic:
+  - decl: [HasFDerivAt.hasLineDerivAt]
+    match: partial
+    note: >-
+      The formula in item (1). The implication from Fréchet to Gâteaux differentiability was not found
+      in this form; it says that the formula holds for all directions with a bounded linear map.
+    checked: 2026-12-25
+  - decl: [HasFDerivAt.isBigO_sub, HasFDerivAt.continuousAt, HasStrictFDerivAt.exists_lipschitzOnWith_of_nnNorm_lt]
+    match: partial
+    note: >-
+      Item (2). The first declaration is the first claim for some constant; that every C > ‖Df(x)‖ is
+      such a constant was not found in Mathlib. The other two are the last two claims.
+    checked: 2026-12-25
+  - decl: [hasFDerivAt_iff_hasDerivAt, IsLocalExtr.hasFDerivAt_eq_zero]
+    match: partial
+    note: >-
+      Items (3) and (4).
+    checked: 2026-12-25
+
+prop:derivative-linear-bilinear:
+  - decl: [hasStrictFDerivAt_const, ContinuousLinearMap.hasStrictFDerivAt, IsBoundedBilinearMap.hasStrictFDerivAt, IsBoundedBilinearMap.contDiff, HasStrictFDerivAt.prodMk, HasFDerivAt.prodMk, HasStrictFDerivAt.fst, HasStrictFDerivAt.snd, HasFDerivAt.fst, HasFDerivAt.snd, HasFDerivAt.add, HasFDerivAt.const_smul]
+    match: general
+    note: >-
+      All items, over a nontrivially normed field: the first two declarations are item (1), the next
+      two item (2) (a bounded bilinear map is of class C^n for all n), then item (3) with its
+      converse, and the last two are item (4).
+    checked: 2026-12-25
+
+thm:chain-rule-normed:
+  - decl: [HasFDerivAt.comp, HasStrictFDerivAt.comp, ContDiffOn.comp]
+    match: general
+    note: >-
+      Over a nontrivially normed field. The last declaration contains the claim on maps of
+      class C^1 and holds for all classes C^n.
+    checked: 2026-12-25
+
+cor:product-rule:
+  - decl: [ContinuousLinearMap.hasFDerivAt_of_bilinear]
+    match: general
+    note: >-
+      Over a nontrivially normed field. The bilinear map is given as a bounded linear map with values
+      in a space of bounded linear maps.
+    checked: 2026-12-25
+
+thm:mean-value-inequality-normed:
+  - decl: [norm_sub_le_mul_volume_of_norm_lineDeriv_le, norm_sub_le_mul_volume_of_norm_deriv_le_of_le]
+    match: partial
+    note: >-
+      Item (1). The first declaration is the case v = 0, with C times a measure that is at most 1 on
+      the right-hand side; only the directional derivatives in the direction y − x are used. For any
+      v, apply the second one to the function t ↦ f(x + t(y − x)) − tv on [0, 1].
+    checked: 2026-12-25
+  - decl: [domain_mvt]
+    match: partial
+    note: >-
+      Item (2) for a function that is differentiable relative to a convex set. The page supposes
+      only that the directional derivatives in the direction y − x exist.
+    checked: 2026-12-25
+  - decl: ["Convex.norm_image_sub_le_of_norm_hasFDerivWithin_le'"]
+    match: partial
+    note: >-
+      Item (3), for a map that is differentiable relative to a convex set, which can be the segment
+      [x, y].
+    checked: 2026-12-25
+
+cor:zero-derivative:
+  - decl: [Convex.lipschitzOnWith_of_nnNorm_fderiv_le, IsOpen.is_const_of_fderiv_eq_zero]
+    match: general
+    note: >-
+      Items (1) and (2). The convex set in the first declaration need not be open. The scalars are the
+      real or the complex numbers.
+    checked: 2026-12-25
+
+thm:continuous-derivatives:
+  - decl: [hasStrictFDerivAt_of_hasFDerivAt_of_continuousAt]
+    match: partial
+    note: >-
+      In item (2), the claim that continuity of the derivative at x implies strict differentiability.
+      Item (1), for directional derivatives, the converse in item (2), and item (3) are not covered.
+    checked: 2026-12-25
+  - decl: [HasStrictFDerivAt.continuousAt_of_eventually_hasFDerivAt]
+    source: tauceti
+    match: partial
+    note: >-
+      The converse in item (2): if f is differentiable near x and strictly differentiable at x, its
+      derivative is continuous at x. Together with the link to Mathlib this is item (2). Items (1) and
+      (3), for directional derivatives, are not covered.
+    checked: 2026-12-25
+
+thm:partial-derivatives:
+  - decl: [hasFDerivAt_update, hasStrictFDerivAt_uncurry_coprod]
+    match: partial
+    note: >-
+      The first declaration is the derivative of the map that replaces one coordinate of a point in a
+      product of n spaces; with the chain rule it gives item (1). The second one is item (2) for a
+      product of two spaces, over the real or the complex numbers. Item (2) for n factors and item (3)
+      are not covered.
+    checked: 2026-12-25
+  - decl: [TauCeti.hasStrictFDerivAt_of_hasDerivAt_single, TauCeti.contDiffOn_one_of_hasDerivAt_single, TauCeti.hasDerivAt_single_of_differentiableAt, TauCeti.continuousOn_fderiv_single_of_contDiffOn]
+    source: tauceti
+    match: partial
+    note: >-
+      Items (2) and (3) for the product of n factors ℝ, for maps with values in a normed space. The
+      first declaration is item (2), the second one the sufficient condition in item (3), and the last
+      two its converse. Products of n normed spaces are not covered.
+    checked: 2026-12-25
+
+def:higher-frechet-derivatives:
+  - decl: [ContDiffOn, ContDiff, contDiffOn_succ_iff_fderiv_of_isOpen, contDiffOn_infty]
+    match: definition
+    note: >-
+      Mathlib defines the class C^n on a set by the existence of a Taylor series up to order n near
+      each point, for n a natural number, ∞, or ω (analytic maps). The third declaration is the
+      inductive condition of the page for open sets. By the last one a map is of class C^∞ if and only
+      if it is of class C^n for all natural numbers n.
+    checked: 2026-12-25
+
+prop:ck-maps:
+  - decl: [ContDiffOn.of_le, contDiff_const, ContinuousLinearMap.contDiff, IsBoundedBilinearMap.contDiff, ContDiffOn.prodMk, ContDiffOn.comp]
+    match: general
+    note: >-
+      Items (1), (2), and (4), and in item (3) that a pair of maps of class C^k is of class C^k; the
+      other claims of item (3) are compositions with bounded linear maps. The scalars form a
+      nontrivially normed field, and the maps are defined on any sets.
+    checked: 2026-12-25
+
+thm:symmetric-second-derivative:
+  - decl: [second_derivative_symmetric_of_eventually_of_real]
+    match: partial
+    note: >-
+      Item (2). Item (1), which supposes only that the two partial derivatives are differentiable at
+      the point, was not found in Mathlib.
+    checked: 2026-12-25
+
+ex:frechet-derivative:
+  - decl: [hasStrictFDerivAt_norm_sq]
+    match: partial
+    note: >-
+      The derivative in item (1). The other items are not covered.
+    checked: 2026-12-25
+
+prop:inversion-differentiable:
+  - decl: [ContinuousLinearMap.isOpen_setOfPred_isInvertible, ContinuousLinearMap.IsInvertible.contDiffAt_map_inverse]
+    match: partial
+    note: >-
+      The invertible operators form an open set, and the inversion is of class C^n for all n; in
+      Mathlib the inverse of an operator that is not invertible is 0.
+    checked: 2026-12-25
+  - decl: [hasFDerivAt_ringInverse]
+    match: partial
+    note: >-
+      The formula for the derivative, for the inversion of the units of a complete normed algebra, such
+      as B(X).
+    checked: 2026-12-25
+  - decl: [HasFDerivAt.clm_inverse_of_completeSpace, DifferentiableAt.fderiv_clm_inverse]
+    source: tauceti
+    match: partial
+    note: >-
+      The formula for the derivative on B(X, Y), for a differentiable family of operators that is
+      invertible at the point; the proposition is the case of the identity map of B(X, Y). Together
+      with the first link to Mathlib this is the whole proposition.
+    checked: 2026-12-25
+
+lem:perturbed-isomorphism:
+  - decl: [ApproximatesLinearOn, ApproximatesLinearOn.antilipschitzWith, ApproximatesLinearOn.surjOn_closedBall_of_nonlinearRightInverse, ApproximatesLinearOn.toOpenPartialHomeomorph]
+    match: general
+    note: >-
+      The first declaration is the hypothesis on f, and the others are items (1), (2), and (3), over a
+      nontrivially normed field. The third one holds for a surjective operator T that has a right
+      inverse r, not necessarily linear, with ‖r(y)‖ ≤ m‖y‖.
+    checked: 2026-12-25
+
+thm:inverse-function:
+  - decl: [HasStrictFDerivAt.toOpenPartialHomeomorph, HasStrictFDerivAt.to_localInverse]
+    match: general
+    note: >-
+      Item (1), over a nontrivially normed field. Only X is supposed to be complete, and the
+      derivative at a is given as an isomorphism with a continuous inverse.
+    checked: 2026-12-25
+  - decl: [OpenPartialHomeomorph.contDiffAt_symm, OpenPartialHomeomorph.hasFDerivAt_symm, ContinuousLinearMap.isOpen_setOfPred_isInvertible]
+    match: general
+    note: >-
+      Item (2), over a nontrivially normed field. If f is a homeomorphism from U onto V, its inverse
+      is of class C^n at every point of V at whose preimage f is of class C^n with an invertible
+      derivative, and its derivative there is the inverse operator. The last declaration says that the
+      invertible operators form an open set; since Df is continuous, U can be made smaller so that
+      Df(x) is invertible for all x in U.
+    checked: 2026-12-25
+
+cor:diffeomorphisms:
+  - decl: [HasStrictFDerivAt.map_nhds_eq_of_equiv, HasStrictFDerivAt.toOpenPartialHomeomorph]
+    match: general
+    note: >-
+      Item (1), over a nontrivially normed field, applied at the points of W. The first declaration
+      says that f takes the neighbourhoods of a to the neighbourhoods of f(a).
+    checked: 2026-12-25
+  - decl: [HasStrictFDerivAt.localInverse_unique, ContDiffAt.to_localInverse]
+    match: general
+    note: >-
+      Item (2), over the real or the complex numbers. The inverse of f agrees near f(a) with the local
+      inverse of the inverse function theorem, which is of class C^n at f(a). This holds for all a
+      in W.
+    checked: 2026-12-25
+
+thm:surjective-derivative:
+  - decl: [HasStrictFDerivAt.map_nhds_eq_of_surj]
+    match: partial
+    note: >-
+      The last claim, over a nontrivially normed field. The estimate for ‖x − a‖ is not part of the
+      declaration.
+    checked: 2026-12-25
+  - decl: [HasStrictFDerivAt.approximates_deriv_on_nhds, ContinuousLinearMap.nonlinearRightInverseOfSurjective, ApproximatesLinearOn.surjOn_closedBall_of_nonlinearRightInverse]
+    match: partial
+    note: >-
+      The steps for the estimate. A surjective operator T has a right inverse r, not necessarily
+      linear, with ‖r(y)‖ ≤ m‖y‖, and near a the map f differs from T by a map with the Lipschitz
+      constant c = 1/(2m). By the last declaration every y near f(a) is a value of f on the closed
+      ball with centre a and radius 2m‖y − f(a)‖, so the estimate holds with K = 2m.
+    checked: 2026-12-25
+
+thm:implicit-function:
+  - decl: [HasStrictFDerivAt.implicitFunctionOfProdDomain, HasStrictFDerivAt.eventually_apply_eq_iff_implicitFunctionOfProdDomain, HasStrictFDerivAt.hasStrictFDerivAt_implicitFunctionOfProdDomain]
+    match: partial
+    note: >-
+      Item (1), over a nontrivially normed field. The solutions are described in the following form: for
+      all (x, y) near (a, b) the equation f(x, y) = f(a, b) is equivalent to y = g(x). The
+      neighbourhoods U and V are not constructed.
+    checked: 2026-12-25
+  - decl: [ContDiffAt.implicitFunction, ContDiffAt.contDiffAt_implicitFunction]
+    match: partial
+    note: >-
+      In item (2), the implicit function is of class C^n at the point a, over the real or the
+      complex numbers.
+    checked: 2026-12-25
+  - decl: [ContDiffOn.exists_isOpen_contDiffOn_implicitFunction]
+    source: tauceti
+    match: partial
+    note: >-
+      In item (2), the implicit function of Mathlib is of class C^n on an open neighbourhood of a, over
+      the real or the complex numbers. For finite n this also follows from the previous link; for
+      n = ∞ it does not. The formula for the derivative follows from item (1), applied at the points
+      (x, g(x)).
+    checked: 2026-12-25
+
+thm:lagrange-multipliers:
+  - decl: [IsLocalExtrOn.exists_multipliers_of_hasStrictFDerivAt]
+    match: partial
+    note: >-
+      Item (2). If λ₀ = 0, the relation is a nontrivial one between the derivatives Df_i(a), so the
+      last claim follows from the first one. Item (1), with exactly one bounded functional Λ, was not
+      found in Mathlib.
+    checked: 2026-12-25
+  - decl: [IsLocalExtrOn.exists_linear_map_of_hasStrictFDerivAt]
+    match: partial
+    note: >-
+      A form of item (1) without the hypothesis that the derivative of f is surjective. There are a
+      linear functional Λ on Y, which need not be bounded, and a number Λ₀, not both 0, with
+      Λ ∘ Df(a) + Λ₀ Dφ(a) = 0.
+    checked: 2026-12-25
+
+ex:inverse-implicit-functions:
+  - decl: [Complex.isOpenMap_exp]
+    match: partial
+    note: >-
+      In item (2), the complex exponential function is an open map. Items (1), (3), and (4) are not
+      covered.
+    checked: 2026-12-25
+  - decl: [IsSelfAdjoint.hasEigenvector_of_isMaxOn, LinearMap.IsSymmetric.hasEigenvalue_iSup_of_finiteDimensional]
+    match: partial
+    note: >-
+      Item (5). The first declaration is the argument, for bounded self-adjoint operators on real or
+      complex Hilbert spaces: a point of the sphere at which ⟨Tx, x⟩ is greatest is an eigenvector.
+      The second one is the conclusion, for symmetric operators on a nonzero real or complex inner
+      product space of finite dimension.
+    checked: 2026-12-25
