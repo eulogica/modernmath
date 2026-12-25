@@ -7718,6 +7718,14 @@
    "start": 148,
    "kind": "theorem"
   },
+  "TauCeti.Manifold.apply_eq_of_laplaceBeltrami_eq_zero": {
+   "file": "TauCeti/Geometry/Manifold/Riemannian/Harmonic.lean",
+   "module": "TauCeti.Geometry.Manifold.Riemannian.Harmonic",
+   "line": 60,
+   "end": 66,
+   "start": 58,
+   "kind": "theorem"
+  },
   "TauCeti.Manifold.cartanHadamardDiffeomorph": {
    "file": "TauCeti/Geometry/Manifold/Riemannian/Covering/CartanHadamard.lean",
    "module": "TauCeti.Geometry.Manifold.Riemannian.Covering.CartanHadamard",

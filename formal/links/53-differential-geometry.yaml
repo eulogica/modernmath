@@ -315,8 +315,8 @@ def:riemannian-manifold-curvature:
     source: tauceti
     match: definition
     note: >-
-      The curvatures are defined for every connection on the tangent bundle. Only
-      the sectional curvature needs that the connection is compatible with the
+      The curvatures are defined for every smooth connection on the tangent bundle.
+      Only the sectional curvature needs that the connection is compatible with the
       metric. On a surface the scalar curvature is twice the Gauss curvature.
     checked: 2026-12-25
 
@@ -413,7 +413,8 @@ ex:riemannian-manifolds:
     match: partial
     note: >-
       The torus ℝⁿ/ℤⁿ of item (1) with its flat metric, the projection as a covering
-      map, and the volume 1. Item (2) is not among these declarations.
+      map, and the volume 1. The distance, the curvature, and the completeness in
+      item (1), and item (2), are not among these declarations.
     checked: 2026-12-25
 
 def:laplace-beltrami:
@@ -470,14 +471,16 @@ prop:conformal-change-surface:
     checked: 2026-12-25
 
 lem:poisson-equation-manifold:
-  - decl: [TauCeti.Manifold.SobolevH1.exists_smooth_sub_laplaceBeltrami_eq, TauCeti.Manifold.SobolevH1.exists_neg_laplaceBeltrami_eq]
+  - decl: [TauCeti.Manifold.SobolevH1.exists_smooth_sub_laplaceBeltrami_eq, TauCeti.Manifold.SobolevH1.exists_neg_laplaceBeltrami_eq, TauCeti.Manifold.le_of_le_laplaceBeltrami_of_laplaceBeltrami_le, TauCeti.Manifold.integral_laplaceBeltrami_eq_zero, TauCeti.Manifold.apply_eq_of_laplaceBeltrami_eq_zero]
     source: tauceti
     match: partial
     note: >-
-      The existence of the solutions in item (1) and in item (2). The second theorem
-      gives a solution with the integral zero. The uniqueness in item (1), that the
-      integral of f is zero if there is a solution, and the form of all solutions in
-      item (2) are not among these declarations.
+      The first two theorems are the existence of the solutions in item (1) and in
+      item (2). The second one gives a solution with the integral zero. The other
+      three are more general or special results from which the rest follows: the
+      third one, applied twice, gives the uniqueness in item (1), the fourth says
+      that the integral of Δu is zero, and the last one says that u is constant if
+      Δu = 0, which gives the form of all solutions in item (2).
     checked: 2026-12-25
 
 lem:semilinear-comparison:

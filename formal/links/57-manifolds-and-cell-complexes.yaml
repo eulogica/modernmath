@@ -692,7 +692,7 @@ prop:hyperbolic-manifold-volume:
     source: tauceti
     match: partial
     note: >-
-      The second theorem is item (2). Item (1) is not among these declarations.
+      The second declaration is item (2). Item (1) is not among these declarations.
       hypVolumeOfMetric is the volume of a hyperbolic metric on a compact manifold,
       and the last theorem is item (4) for two metrics on the same compact manifold.
     checked: 2026-12-25

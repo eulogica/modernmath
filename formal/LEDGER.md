@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 12375 | 2391 | 0 | 14766 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 12375 | 2392 | 0 | 14767 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -13469,6 +13469,7 @@ group.
 | `TauCeti.LieModule.finrank_lieModuleHom_self` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Schur.lean`, line 210 | `cor:irreducible-lie-modules` | Tau Ceti |  |
 | `TauCeti.Manifold.SobolevH1.exists_neg_laplaceBeltrami_eq` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/Sobolev/Regularity.lean`, line 1466 | `lem:poisson-equation-manifold` | Tau Ceti |  |
 | `TauCeti.Manifold.SobolevH1.exists_smooth_sub_laplaceBeltrami_eq` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/Sobolev/Resolvent.lean`, line 149 | `lem:poisson-equation-manifold` | Tau Ceti |  |
+| `TauCeti.Manifold.apply_eq_of_laplaceBeltrami_eq_zero` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/Harmonic.lean`, line 60 | `lem:poisson-equation-manifold` | Tau Ceti |  |
 | `TauCeti.Manifold.cartanHadamardDiffeomorph` | Tau Ceti | def | `TauCeti/Geometry/Manifold/Riemannian/Covering/CartanHadamard.lean`, line 159 | `thm:hyperbolic-developing-map` | Tau Ceti |  |
 | `TauCeti.Manifold.cartanHadamard_isAspherical` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/Covering/CartanHadamard.lean`, line 381 | `cor:hyperbolic-manifold-homotopy` | Tau Ceti |  |
 | `TauCeti.Manifold.cartanHadamard_isCoveringMap` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/Covering/CartanHadamard.lean`, line 127 | `thm:hyperbolic-developing-map` | Tau Ceti |  |
@@ -13483,13 +13484,13 @@ group.
 | `TauCeti.Manifold.eq_of_neg_laplaceBeltrami_add_add_exp_eq_zero` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/CurvatureEquation.lean`, line 219 | `lem:semilinear-comparison`, `thm:curvature-equation` | Tau Ceti |  |
 | `TauCeti.Manifold.existsUnique_contMDiff_neg_laplaceBeltrami_add_add_exp_eq_zero` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/ClosedSurface.lean`, line 146 | `thm:curvature-equation` | Tau Ceti |  |
 | `TauCeti.Manifold.integral_divergence_eq_zero` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/DivergenceTheorem/Basic.lean`, line 146 | `prop:green-formula-manifold` | Tau Ceti |  |
-| `TauCeti.Manifold.integral_laplaceBeltrami_eq_zero` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/DivergenceTheorem/Basic.lean`, line 214 | `prop:green-formula-manifold` | Tau Ceti |  |
+| `TauCeti.Manifold.integral_laplaceBeltrami_eq_zero` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/DivergenceTheorem/Basic.lean`, line 214 | `lem:poisson-equation-manifold`, `prop:green-formula-manifold` | Tau Ceti |  |
 | `TauCeti.Manifold.integral_mul_laplaceBeltrami` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/DivergenceTheorem/Basic.lean`, line 240 | `prop:green-formula-manifold` | Tau Ceti |  |
 | `TauCeti.Manifold.integral_mul_laplaceBeltrami_of_hasCompactSupport_right` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/DivergenceTheorem/Basic.lean`, line 251 | `prop:green-formula-manifold` | Tau Ceti |  |
 | `TauCeti.Manifold.laplaceBeltrami` | Tau Ceti | def | `TauCeti/Geometry/Manifold/Riemannian/Laplacian.lean`, line 401 | `def:laplace-beltrami` | Tau Ceti |  |
 | `TauCeti.Manifold.laplaceBeltrami_eq_sum_chartInvGramMatrix_hessian` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/Laplacian/Chart.lean`, line 36 | `prop:laplace-beltrami-properties` | Tau Ceti |  |
 | `TauCeti.Manifold.laplaceBeltrami_nonpos_of_isLocalMax` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/MaximumPrinciple.lean`, line 129 | `prop:laplace-beltrami-properties` | Tau Ceti |  |
-| `TauCeti.Manifold.le_of_le_laplaceBeltrami_of_laplaceBeltrami_le` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/MaximumPrinciple.lean`, line 327 | `lem:semilinear-comparison` | Tau Ceti |  |
+| `TauCeti.Manifold.le_of_le_laplaceBeltrami_of_laplaceBeltrami_le` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/MaximumPrinciple.lean`, line 327 | `lem:poisson-equation-manifold`, `lem:semilinear-comparison` | Tau Ceti |  |
 | `TauCeti.Manifold.leviCivitaConnection_eq_fderiv_model_space` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita/VectorSpace.lean`, line 219 | `prop:conformal-levi-civita-connection`, `prop:euclidean-metric` | Tau Ceti |  |
 | `TauCeti.Manifold.leviCivitaConnection_model_space_eq_fderiv_add_christoffelSecondKind` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita/VectorSpace.lean`, line 190 | `thm:levi-civita-connection` | Tau Ceti |  |
 | `TauCeti.Manifold.mgradient` | Tau Ceti | def | `TauCeti/Geometry/Manifold/Riemannian/Gradient/Basic.lean`, line 94 | `def:laplace-beltrami` | Tau Ceti |  |

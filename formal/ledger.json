@@ -175823,6 +175823,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Manifold.apply_eq_of_laplaceBeltrami_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/Riemannian/Harmonic.lean",
+  "kind": "theorem",
+  "line": 60,
+  "labels": [
+   "lem:poisson-equation-manifold"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Manifold.cartanHadamardDiffeomorph",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Riemannian/Covering/CartanHadamard.lean",
@@ -176012,6 +176025,7 @@
   "kind": "theorem",
   "line": 214,
   "labels": [
+   "lem:poisson-equation-manifold",
    "prop:green-formula-manifold"
   ],
   "sha256": null,
@@ -176090,6 +176104,7 @@
   "kind": "theorem",
   "line": 327,
   "labels": [
+   "lem:poisson-equation-manifold",
    "lem:semilinear-comparison"
   ],
   "sha256": null,
