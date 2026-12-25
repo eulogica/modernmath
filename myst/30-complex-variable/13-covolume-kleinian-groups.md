@@ -290,7 +290,7 @@ The page takes the Dirichlet domains and the theorem on generators from Voight's
 (Sections 37.4 and 37.5 of {cite}`Voight2021`). The theorem on generators is stated there for locally finite fundamental sets (Theorem 37.4.2 of {cite}`Voight2021`). Its proof here differs only in the wording. Poincaré described how the half-space is divided into regions that correspond to the elements of a properly discontinuous
 group in the memoir of 1883 (p. 62 of {cite}`Poincare1883a`).
 
-By a theorem of J\o rgensen and Thurston, there are only finitely many groups of finite covolume with a given covolume, up to conjugation, and the set of all covolumes is well-ordered. Martin's survey states this theorem, and says that the least covolume was found in the work of Gehring, Marshall, and Martin
+By a theorem of Jørgensen and Thurston, there are only finitely many groups of finite covolume with a given covolume, up to conjugation, and the set of all covolumes is well-ordered. Martin's survey states this theorem, and says that the least covolume was found in the work of Gehring, Marshall, and Martin
 (Section 2 of {cite}`Martin2013`).
 
 % formalisation-note
