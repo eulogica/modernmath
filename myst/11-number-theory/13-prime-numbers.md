@@ -176,7 +176,8 @@ largest one is $d$. Let $l=\prod_pp^{\max(v_p(m),v_p(n))}$. By (2) the positive 
 of $l$, and the smallest one is $l$. Since $\min(i,j)+\max(i,j)=i+j$, the formula for the product follows from (1). We have $d=1$ if and
 only if $\min(v_p(m),v_p(n))=0$ for all $p$, and by (2) this says that no $p$ divides both $m$ and $n$.
 
-(4) If $n=m^2$, then $v_p(n)=2v_p(m)$. If all $v_p(n)$ are even, then $n$ is the square of $\prod_pp^{v_p(n)/2}$.
+(4) If $n=m^2$ with a positive integer $m$, then $v_p(n)=2v_p(m)$ by (1). If all $v_p(n)$ are even, then $n$ is the square of
+$\prod_pp^{v_p(n)/2}$.
 :::
 
 :::{prf:theorem} Legendre's formula
@@ -295,10 +296,11 @@ $n=1$ and $p=2n$. Otherwise the number $p'$ before $p$ satisfies $p'\leq n$, and
 
 Now let $n\geq512$, and suppose that there is no prime number $p$ with $n<p\leq2n$. Let $N=\binom{2n}n$. It is the largest of the binomial
 coefficients $\binom{2n}k$. The sum of these numbers is $4^n$, and $\binom{2n}0+\binom{2n}{2n}=2\leq N$. So $4^n\leq2nN$. A prime divisor
-$p$ of $N$ divides $(2n)!$, so $p\leq2n$. By the assumption $p\leq n$, and by {prf:ref}`lem-prime-factors-binomial`(2) we have
-$p\leq\frac{2n}3$. By {prf:ref}`lem-prime-factors-binomial`(1) the exact power of $p$ that divides $N$ is at most $2n$, and it is $p$ if
-$p>\sqrt{2n}$. There are at most $\sqrt{2n}-1$ prime numbers $p\leq\sqrt{2n}$, because $1$ is not a prime number. With
-{prf:ref}`lem-primorial-bound` we get
+$p$ of $N$ divides $(2n)!$, so $p\leq2n$ by {prf:ref}`thm-euclid-lemma`. By the assumption $p\leq n$, and by
+{prf:ref}`lem-prime-factors-binomial`(2) we have $p\leq\frac{2n}3$. By {prf:ref}`lem-prime-factors-binomial`(1) the exact power of $p$
+that divides $N$ is at most $2n$, and it is $p$ if $p>\sqrt{2n}$. There are at most $\sqrt{2n}-1$ prime numbers $p\leq\sqrt{2n}$, because
+$1$ is not a prime number. The integer $N$ is the product of the exact powers of its prime divisors
+({prf:ref}`thm-fundamental-theorem-arithmetic`). With {prf:ref}`lem-primorial-bound` we get
 
 $$
 4^n\leq2nN\leq2n\cdot(2n)^{\sqrt{2n}-1}\cdot\prod_{p\leq2n/3}p\leq(2n)^{\sqrt{2n}}\,4^{2n/3}.
@@ -338,7 +340,9 @@ there is one between $x$ and $2x-2$ for all $x>3$ (Chapter XVIII, p. 435 of {cit
 Erdős found in 1932 the proof with the binomial coefficient $\binom{2n}n$ that is given here, in
 which he sharpened an idea of Landau (pp. 194–198 of {cite}`Erdos1932`). He bounds the product of
 the prime numbers up to $n$ by an iteration instead of {prf:ref}`lem-primorial-bound`, and he
-reaches a contradiction for $n>4000$.
+reaches a contradiction for $n>4000$. The lemma is in the book of Shoup with the proof that is
+given here, together with a version of the proof of Bertrand's postulate (Theorems 5.6 and 5.8,
+pp. 107–110 of {cite}`Shoup2008`).
 
 % formalisation-note
 

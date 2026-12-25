@@ -10,7 +10,7 @@ This page contains the following statements.
 
 * {prf:ref}`def-integers-modulo-n`: congruences and residue classes.
 * {prf:ref}`prop-units-modulo-n`: invertible residue classes.
-* {prf:ref}`thm-chinese-remainder`: the Chinese remainder theorem.
+* {prf:ref}`thm-chinese-remainder-integers`: the Chinese remainder theorem for integers.
 * {prf:ref}`def-euler-totient`: Euler's totient function.
 * {prf:ref}`prop-totient-values`: values and sums of the totient function.
 * {prf:ref}`thm-euler-theorem`: Euler's theorem and Fermat's little theorem.
@@ -53,8 +53,8 @@ $\gcd(a,n)=1$, because the only other positive divisor of $n$ is $n$. So every n
 $1<c,d<n$, then the classes of $c$ and $d$ are not zero, but their product is zero, so $\mathbb{Z}/n\mathbb{Z}$ is not a field.
 :::
 
-:::{prf:theorem} Chinese remainder theorem
-:label: thm-chinese-remainder
+:::{prf:theorem} Chinese remainder theorem for integers
+:label: thm-chinese-remainder-integers
 
 Let $n_1,\dots,n_k$ be positive integers such that $n_i$ and $n_j$ are coprime for $i\neq j$, and let $N=n_1\cdots n_k$. The map
 
@@ -93,7 +93,7 @@ Let $\varphi(n)$ be the number of integers $a$ with $1\leq a\leq n$ that are cop
 (1) Every residue class contains exactly one of the integers $1,\dots,n$. So the claim is {prf:ref}`prop-units-modulo-n`(1).
 
 (2) An element of a product of two rings is invertible if and only if its two components are invertible. So by
-{prf:ref}`thm-chinese-remainder` the group $(\mathbb{Z}/mn\mathbb{Z})^\times$ has as many elements as
+{prf:ref}`thm-chinese-remainder-integers` the group $(\mathbb{Z}/mn\mathbb{Z})^\times$ has as many elements as
 $(\mathbb{Z}/m\mathbb{Z})^\times\times(\mathbb{Z}/n\mathbb{Z})^\times$, and we use (1).
 
 (3) If $p\nmid a$, then $a$ is coprime to $p$, and also to $p^k$ by {prf:ref}`prop-coprime-divisibility`(4). So the integers $a$ with
@@ -281,30 +281,38 @@ is not a primitive root modulo $n$.
 
 % history
 
-Fermat stated in letters of 1640 that a prime number $p$ divides $a^{p-1}-1$ if it does not divide
-$a$. The first published proof is the one of Euler in a volume for the year 1736, and later he
-extended the theorem to all moduli $n$. For this he studied the number $\varphi(n)$ in a paper for
-the years 1760 and 1761, with the rule for products and the value at prime powers (Chapter III,
-pp. 59–61, and Chapter V, p. 113 of {cite}`Dickson1919`). The notation $\varphi$ is due to Gauss,
-who also proved {prf:ref}`prop-totient-values`(4) (Arts. 38 and 39 of {cite}`Gauss1801`). Lagrange
-reports that he found the theorem on $(p-1)!$ in a book of Waring of 1770, and he gave the first
-proof and the converse in a paper that was read in 1771 (pp. 425 and 432 of
-{cite}`Lagrange1773Wilson`; Chapter III, p. 62 of {cite}`Dickson1919`). Gauss says that Waring
-attributed the theorem to Wilson (Art. 76 of {cite}`Gauss1801`). The proof with pairs of inverse
-classes is in the book of Gauss (Art. 77 of {cite}`Gauss1801`).
+Dickson reports a rule for finding a number from its remainders modulo $3$, $5$, and $7$ in the
+Chinese work of Sun-Tsu, which he places in about the first century. Beveridge gave the general
+rule for two and for three relatively prime moduli in 1669, and Euler gave it for any number of
+them at the end of a paper for the years 1734 and 1735 (Chapter II, pp. 57–61 of
+{cite}`Dickson1920`; pp. 19–20 of {cite}`Euler1849`). Gauss treats arbitrary moduli, then moduli
+that are relatively prime in pairs, and the same rule for them (Arts. 32–36 of {cite}`Gauss1801`).
+
+Fermat stated in a letter of 1640 that a prime number $p$ divides $a^{p-1}-1$ if it does not
+divide $a$. The first published proof is the one of Euler in a volume for the year 1736, and later
+he extended the theorem to all moduli $n$. For this he studied the number $\varphi(n)$ in a paper
+for the years 1760 and 1761, with the rule for products and the value at prime powers (Chapter
+III, pp. 59–61, and Chapter V, p. 113 of {cite}`Dickson1919`; pp. 21–23 and 279–280 of
+{cite}`Euler1849`). The notation $\varphi$ is due to Gauss, who also proved
+{prf:ref}`prop-totient-values`(4) (Arts. 38 and 39 of {cite}`Gauss1801`). Lagrange reports that he
+found the theorem on $(p-1)!$ in a book of Waring of 1770, and he gave the first proof and the
+converse in a paper that was read in 1771 (pp. 425 and 432 of {cite}`Lagrange1773Wilson`; Chapter
+III, p. 62 of {cite}`Dickson1919`). Gauss says that Waring attributed the theorem to Wilson (Art.
+76 of {cite}`Gauss1801`). The proof with pairs of inverse classes is in the book of Gauss (Art. 77
+of {cite}`Gauss1801`).
 
 Lambert stated in 1769 without proof that there are primitive roots modulo every prime number.
-Euler introduced the name in 1773, with a proof that is not complete, and Legendre proved in 1785
-that $\varphi(d)$ classes belong to the exponent $d$ (Chapter VII, pp. 181–182 of
-{cite}`Dickson1919`). Gauss gave two proofs, of which the first is the one of
-{prf:ref}`thm-primitive-roots-prime` (Arts. 52–55 of {cite}`Gauss1801`). For the number of
-solutions of a congruence of degree $m$ he refers to Lagrange (Art. 43 of {cite}`Gauss1801`). He
-also determined which moduli have primitive roots, and he used the powers of $5$ for the moduli
-$2^k$ (Arts. 82–92 of {cite}`Gauss1801`; Chapter VII, p. 183 of {cite}`Dickson1919`). The proof of
-{prf:ref}`lem-orders-prime-powers` follows Shoup (Section 7.5 of {cite}`Shoup2008`). The book of
-Stein uses {prf:ref}`prop-order-properties`(3) for another proof of the existence of primitive
-roots modulo a prime number, as products of integers whose orders are prime powers (Theorem 2.5.8
-of {cite}`Stein2017`).
+Euler introduced the name in 1773, with a proof that is not complete, and Legendre deduced in
+1785, without giving all the steps, that $\varphi(d)$ classes belong to the exponent $d$ (Chapter
+VII, pp. 181–182 of {cite}`Dickson1919`; p. 518 of {cite}`Euler1849`). Gauss gave two proofs, of
+which the first is the one of {prf:ref}`thm-primitive-roots-prime` (Arts. 52–55 of
+{cite}`Gauss1801`). For the number of solutions of a congruence of degree $m$ he refers to
+Lagrange (Art. 44 of {cite}`Gauss1801`). He also determined which moduli have primitive roots, and
+he used the powers of $5$ for the moduli $2^k$ (Arts. 82–92 of {cite}`Gauss1801`; Chapter VII, p.
+183 of {cite}`Dickson1919`). The proof of {prf:ref}`lem-orders-prime-powers` follows Shoup
+(Section 7.5 of {cite}`Shoup2008`). The book of Stein uses {prf:ref}`prop-order-properties`(3) for
+another proof of the existence of primitive roots modulo a prime number, as products of integers
+whose orders are prime powers (Theorem 2.5.8 of {cite}`Stein2017`).
 
 % formalisation-note
 

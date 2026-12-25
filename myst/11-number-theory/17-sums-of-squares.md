@@ -216,25 +216,35 @@ hypothesis.
 
 % history
 
-Girard determined which integers are sums of two squares, in terms of the prime numbers of the
-form $4n+1$, before Fermat. Fermat said that he could prove by descent that these prime numbers
-are sums of two squares, and that he had proved that an integer whose quotient by its largest
-square divisor has a prime divisor of the form $4n-1$ is not a sum of two squares. The first
-published proof for the prime numbers is due to Euler (Chapter VI, pp. 227–231 of
-{cite}`Dickson1920`). Gauss derived the theorem and the uniqueness from the theory of quadratic
-forms (Art. 182 of {cite}`Gauss1801`). The proof of {prf:ref}`prop-primitive-two-squares` extends
-the proof with Thue's lemma that Shoup gives for prime numbers (Theorem 2.34 of
-{cite}`Shoup2008`). The book of Stein uses continued fractions in the place of Thue's lemma
-(Section 5.7 of {cite}`Stein2017`).
+Diophantus uses an instance of {prf:ref}`lem-square-sum-identities`(1). Leonardo Pisano proved the
+identity in 1225, and Bachet stated and proved it (Chapter VI, pp. 225–227 of
+{cite}`Dickson1920`). Girard determined which integers are sums of two squares, in terms of the
+prime numbers of the form $4n+1$, before Fermat. Fermat said that he could prove by descent that
+these prime numbers are sums of two squares, and that he had proved that an integer whose quotient
+by its largest square divisor has a prime divisor of the form $4n-1$ is not a sum of two squares.
+The first published proof for the prime numbers is due to Euler (Chapter VI, pp. 227–231 of
+{cite}`Dickson1920`; pp. 210–212 of {cite}`Euler1849`). Gauss derived the theorem, the uniqueness,
+and the criterion of {prf:ref}`prop-primitive-two-squares` from the theory of quadratic forms
+(Art. 182 of {cite}`Gauss1801`). The proof of {prf:ref}`prop-primitive-two-squares` extends the
+proof with Thue's lemma that Shoup gives for prime numbers (Theorem 2.34 of {cite}`Shoup2008`).
+The book of Stein uses continued fractions in the place of Thue's lemma (Section 5.7 of
+{cite}`Stein2017`).
 
 Lagrange says that Bachet verified the theorem on four squares for the numbers up to $325$ and had
 no proof of it. According to him, Euler showed that a product of sums of four squares is a sum of
 four squares, so that it suffices to consider prime numbers, and that every prime number divides a
-sum of two or three squares that are not divisible by it, but did not succeed in completing the
-proof. The memoir of Lagrange contains the first published proof (pp. 189–201 of
-{cite}`Lagrange1772Quatre`; Preface of {cite}`Dickson1920`). A simpler proof was found by Euler
-(Chapter VIII, p. 281 of {cite}`Dickson1920`). Girard remarked that some numbers, such as $7$,
-$15$, $23$, and $28$, are not sums of three squares (Chapter VIII, p. 276 of {cite}`Dickson1920`).
+sum of two or three squares that are not all divisible by it, but did not succeed in completing
+the proof. The memoir of Lagrange contains the first published proof (pp. 189–201 of
+{cite}`Lagrange1772Quatre`; Preface, p. x of {cite}`Dickson1920`). A simpler proof was published
+by Euler in the next year, and the proof of {prf:ref}`thm-lagrange-four-squares` given here is in
+the main his: he reduces the four numbers modulo the cofactor of the prime number, treats the case
+that all four are odd separately, and descends with the identity of
+{prf:ref}`lem-square-sum-identities`(2) (pp. 543–544 of {cite}`Euler1849`; Chapter VIII, p. 281 of
+{cite}`Dickson1920`). Lagrange, and Euler for $a=-1$, prove
+{prf:ref}`lem-two-squares-modulo-prime` in other ways. Dickson reports the counting of residue
+classes for Cauchy, in 1813, and for Minding, in 1832 (Chapter VIII, pp. 285–286 of
+{cite}`Dickson1920`). Girard remarked that some numbers, such as $7$, $15$, $23$, and $28$, are
+not sums of three squares (Chapter VIII, p. 276 of {cite}`Dickson1920`).
 
 % formalisation-note
 

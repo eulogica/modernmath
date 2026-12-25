@@ -765,7 +765,7 @@ prop:units-modulo-n:
       stated there.
     checked: 2026-12-25
 
-thm:chinese-remainder:
+thm:chinese-remainder-integers:
   - decl: [ZMod.prodEquivPi, ZMod.chineseRemainder]
     match: same
     note: >-
@@ -893,11 +893,12 @@ prop:legendre-symbol-properties:
     checked: 2026-12-25
 
 lem:gauss-lemma-residues:
-  - decl: ZMod.gauss_lemma
+  - decl: [ZMod.Ico_map_valMinAbs_natAbs_eq_Ico_map_id, ZMod.gauss_lemma]
     match: same
     note: >-
-      The integers j are counted for which the representative of ja in ZMod p is greater than p / 2,
-      rounded down.
+      The two declarations are (1) and (2). In (1) the number s_j is the absolute value of the
+      representative of ja between −p/2 and p/2. In (2) the integers j are counted for which the
+      representative of ja in ZMod p is greater than p / 2, rounded down.
     checked: 2026-12-25
 
 prop:legendre-symbol-two:

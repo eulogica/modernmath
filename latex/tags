@@ -9430,7 +9430,7 @@ M035 thm:bertrand-postulate
 M036 sec:congruences-primitive-roots
 M037 def:integers-modulo-n
 M038 prop:units-modulo-n
-M039 thm:chinese-remainder
+M039 thm:chinese-remainder-integers
 M03A def:euler-totient
 M03B prop:totient-values
 M03C thm:euler-theorem

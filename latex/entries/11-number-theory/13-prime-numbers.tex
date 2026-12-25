@@ -83,7 +83,7 @@ not a prime number is called \emph{composite}.
 
 \begin{proposition}[Least prime divisor]\label{prop:least-prime-divisor}
 \uses{def:prime-number}
-\origin{\cite[Book~VII, Propositions~31 and~32, pp.~332--333]{EuclidHeath1908}}
+\origin{\cite[Book~VII, Propositions~31 and~32, pp.~332--333]{EuclidHeath1908} for the first claim}
 Let $n\geq2$ be an integer, and let $p$ be the smallest divisor of $n$ that is greater than $1$. Then $p$ is a prime number. If $n$ is
 composite, then $p^2\leq n$. So $n$ is a prime number if it is not divisible by a prime number $q$ with $q^2\leq n$.
 \end{proposition}
@@ -180,7 +180,8 @@ largest one is $d$. Let $l=\prod_pp^{\max(v_p(m),v_p(n))}$. By (2) the positive 
 of $l$, and the smallest one is $l$. Since $\min(i,j)+\max(i,j)=i+j$, the formula for the product follows from (1). We have $d=1$ if and
 only if $\min(v_p(m),v_p(n))=0$ for all $p$, and by (2) this says that no $p$ divides both $m$ and $n$.
 
-(4) If $n=m^2$, then $v_p(n)=2v_p(m)$. If all $v_p(n)$ are even, then $n$ is the square of $\prod_pp^{v_p(n)/2}$.
+(4) If $n=m^2$ with a positive integer $m$, then $v_p(n)=2v_p(m)$ by (1). If all $v_p(n)$ are even, then $n$ is the square of
+$\prod_pp^{v_p(n)/2}$.
 \end{proof}
 
 \begin{theorem}[Legendre's formula]\label{thm:legendre-formula}
@@ -250,6 +251,7 @@ count either. Hence $v_p\bigl(\binom{2n}n\bigr)=0$.
 
 \begin{lemma}[Product of the primes up to a bound]\label{lem:primorial-bound}
 \uses{def:prime-number}
+\origin{\cite[Theorem~5.6]{Shoup2008}}
 For every integer $n\geq0$,
 \[
 \prod_{p\leq n}p\leq4^n.
@@ -281,7 +283,7 @@ then $q<2p$.
 \end{theorem}
 
 \begin{proof}
-\uses{lem:prime-factors-binomial, lem:primorial-bound}
+\uses{lem:prime-factors-binomial, lem:primorial-bound, thm:euclid-lemma, thm:fundamental-theorem-arithmetic}
 First let $n<512$. In the sequence
 \[
 2,\ 3,\ 5,\ 7,\ 13,\ 23,\ 43,\ 83,\ 163,\ 317,\ 631
@@ -291,10 +293,11 @@ $n=1$ and $p=2n$. Otherwise the number $p'$ before $p$ satisfies $p'\leq n$, and
 
 Now let $n\geq512$, and suppose that there is no prime number $p$ with $n<p\leq2n$. Let $N=\binom{2n}n$. It is the largest of the binomial
 coefficients $\binom{2n}k$. The sum of these numbers is $4^n$, and $\binom{2n}0+\binom{2n}{2n}=2\leq N$. So $4^n\leq2nN$. A prime divisor
-$p$ of $N$ divides $(2n)!$, so $p\leq2n$. By the assumption $p\leq n$, and by Lemma~\ref{lem:prime-factors-binomial}(2) we have
-$p\leq\frac{2n}3$. By Lemma~\ref{lem:prime-factors-binomial}(1) the exact power of $p$ that divides $N$ is at most $2n$, and it is $p$ if
-$p>\sqrt{2n}$. There are at most $\sqrt{2n}-1$ prime numbers $p\leq\sqrt{2n}$, because $1$ is not a prime number. With
-Lemma~\ref{lem:primorial-bound} we get
+$p$ of $N$ divides $(2n)!$, so $p\leq2n$ by Theorem~\ref{thm:euclid-lemma}. By the assumption $p\leq n$, and by
+Lemma~\ref{lem:prime-factors-binomial}(2) we have $p\leq\frac{2n}3$. By Lemma~\ref{lem:prime-factors-binomial}(1) the exact power of $p$
+that divides $N$ is at most $2n$, and it is $p$ if $p>\sqrt{2n}$. There are at most $\sqrt{2n}-1$ prime numbers $p\leq\sqrt{2n}$, because
+$1$ is not a prime number. The integer $N$ is the product of the exact powers of its prime divisors
+(Theorem~\ref{thm:fundamental-theorem-arithmetic}). With Lemma~\ref{lem:primorial-bound} we get
 \[
 4^n\leq2nN\leq2n\cdot(2n)^{\sqrt{2n}-1}\cdot\prod_{p\leq2n/3}p\leq(2n)^{\sqrt{2n}}\,4^{2n/3}.
 \]
@@ -325,7 +328,8 @@ Bertrand verified for the numbers $n$ with $6<n<6\,000\,000$ that there is a pri
 deduced from his bounds for the products of prime numbers that there is one between $x$ and $2x-2$ for all $x>3$
 \cite[Chapter~XVIII, p.~435]{Dickson1919}. Erdős found in 1932 the proof with the binomial coefficient $\binom{2n}n$ that is given here, in
 which he sharpened an idea of Landau \cite[pp.~194--198]{Erdos1932}. He bounds the product of the prime numbers up to $n$ by an iteration
-instead of Lemma~\ref{lem:primorial-bound}, and he reaches a contradiction for $n>4000$.
+instead of Lemma~\ref{lem:primorial-bound}, and he reaches a contradiction for $n>4000$. The lemma is in the book of Shoup with the proof
+that is given here, together with a version of the proof of Bertrand's postulate \cite[Theorems~5.6 and~5.8, pp.~107--110]{Shoup2008}.
 
 % formalisation-note
 

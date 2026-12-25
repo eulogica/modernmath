@@ -21,7 +21,8 @@ A square is the square $x^2$ of an integer $x$, which may be $0$. Congruences ar
 is the valuation of Definition~\ref{def:p-adic-valuation}.
 
 \begin{lemma}[Identities for sums of squares]\label{lem:square-sum-identities}
-\origin{\cite[pp.~190 and~201]{Lagrange1772Quatre} for (2)}
+\origin{\cite[Chapter~VI, pp.~225--227]{Dickson1920} for (1); \cite[pp.~190 and~201]{Lagrange1772Quatre} and
+\cite[Lemma~4, p.~543]{Euler1849} for (2)}
 Let $a,b,c,d,w,x,y,z$ be elements of a commutative ring.
 \begin{enumerate}
 \item We have $(a^2+b^2)(x^2+y^2)=(ax-by)^2+(ay+bx)^2$.
@@ -63,6 +64,7 @@ absolute values of $x$ and $y$ are at most $k$.
 
 \begin{proposition}[Sums of two coprime squares]\label{prop:primitive-two-squares}
 \uses{def:greatest-common-divisor, def:integers-modulo-n}
+\origin{\cite[Art.~182]{Gauss1801}}
 Let $n\geq1$ be an integer. There are coprime integers $x$ and $y$ with $n=x^2+y^2$ if and only if there is an integer $b$ with
 $b^2\equiv-1\pmod n$.
 \end{proposition}
@@ -136,7 +138,7 @@ Proposition~\ref{prop:valuation-rules}(1).
 
 \begin{lemma}[Sums of two squares modulo a prime number]\label{lem:two-squares-modulo-prime}
 \uses{def:prime-number, def:integers-modulo-n}
-\origin{\cite[pp.~198--200]{Lagrange1772Quatre}}
+\origin{\cite[pp.~198--200]{Lagrange1772Quatre}; \cite[Chapter~VIII, pp.~285--286]{Dickson1920} for the proof}
 Let $p$ be a prime number and let $a$ be an integer. There are integers $x$ and $y$ with $0\leq x,y\leq\frac p2$ and
 $x^2+y^2\equiv a\pmod p$.
 \end{lemma}
@@ -151,7 +153,8 @@ $x^2\equiv a-y^2\pmod p$.
 \end{proof}
 
 \begin{theorem}[Lagrange's four-square theorem]\label{thm:lagrange-four-squares}
-\origin{\cite[pp.~189--201]{Lagrange1772Quatre}}
+\origin{\cite[pp.~189--201]{Lagrange1772Quatre}; \cite[Theorem~4, pp.~543--544]{Euler1849} and
+\cite[Chapter~VIII, p.~281]{Dickson1920} for the proof}
 Every nonnegative integer is a sum of four squares.
 \end{theorem}
 
@@ -200,20 +203,26 @@ hypothesis.
 
 \history
 
-Girard determined which integers are sums of two squares, in terms of the prime numbers of the form $4n+1$, before Fermat. Fermat said that
-he could prove by descent that these prime numbers are sums of two squares, and that he had proved that an integer whose quotient by its
-largest square divisor has a prime divisor of the form $4n-1$ is not a sum of two squares. The first published proof for the prime numbers
-is due to Euler \cite[Chapter~VI, pp.~227--231]{Dickson1920}. Gauss derived the theorem and the uniqueness from the theory of quadratic
-forms \cite[Art.~182]{Gauss1801}. The proof of Proposition~\ref{prop:primitive-two-squares} extends the proof with Thue's lemma that Shoup
-gives for prime numbers \cite[Theorem~2.34]{Shoup2008}. The book of Stein uses continued fractions in the place of Thue's lemma
-\cite[Section~5.7]{Stein2017}.
+Diophantus uses an instance of Lemma~\ref{lem:square-sum-identities}(1). Leonardo Pisano proved the identity in 1225, and Bachet stated and
+proved it \cite[Chapter~VI, pp.~225--227]{Dickson1920}. Girard determined which integers are sums of two squares, in terms of the prime
+numbers of the form $4n+1$, before Fermat. Fermat said that he could prove by descent that these prime numbers are sums of two squares, and
+that he had proved that an integer whose quotient by its largest square divisor has a prime divisor of the form $4n-1$ is not a sum of two
+squares. The first published proof for the prime numbers is due to Euler \cite[Chapter~VI, pp.~227--231]{Dickson1920},
+\cite[pp.~210--212]{Euler1849}. Gauss derived the theorem, the uniqueness, and the criterion of Proposition~\ref{prop:primitive-two-squares}
+from the theory of quadratic forms \cite[Art.~182]{Gauss1801}. The proof of Proposition~\ref{prop:primitive-two-squares} extends the proof
+with Thue's lemma that Shoup gives for prime numbers \cite[Theorem~2.34]{Shoup2008}. The book of Stein uses continued fractions in the place
+of Thue's lemma \cite[Section~5.7]{Stein2017}.
 
 Lagrange says that Bachet verified the theorem on four squares for the numbers up to $325$ and had no proof of it. According to him, Euler
 showed that a product of sums of four squares is a sum of four squares, so that it suffices to consider prime numbers, and that every prime
-number divides a sum of two or three squares that are not divisible by it, but did not succeed in completing the proof. The memoir of
-Lagrange contains the first published proof \cite[pp.~189--201]{Lagrange1772Quatre}, \cite[Preface]{Dickson1920}. A simpler proof was found
-by Euler \cite[Chapter~VIII, p.~281]{Dickson1920}. Girard remarked that some numbers, such as $7$, $15$, $23$, and $28$, are not sums of
-three squares \cite[Chapter~VIII, p.~276]{Dickson1920}.
+number divides a sum of two or three squares that are not all divisible by it, but did not succeed in completing the proof. The memoir of
+Lagrange contains the first published proof \cite[pp.~189--201]{Lagrange1772Quatre}, \cite[Preface, p.~x]{Dickson1920}. A simpler proof was
+published by Euler in the next year, and the proof of Theorem~\ref{thm:lagrange-four-squares} given here is in the main his: he reduces the
+four numbers modulo the cofactor of the prime number, treats the case that all four are odd separately, and descends with the identity of
+Lemma~\ref{lem:square-sum-identities}(2) \cite[pp.~543--544]{Euler1849}, \cite[Chapter~VIII, p.~281]{Dickson1920}. Lagrange, and Euler for
+$a=-1$, prove Lemma~\ref{lem:two-squares-modulo-prime} in other ways. Dickson reports the counting of residue classes for Cauchy, in 1813,
+and for Minding, in 1832 \cite[Chapter~VIII, pp.~285--286]{Dickson1920}. Girard remarked that some numbers, such as $7$, $15$, $23$, and
+$28$, are not sums of three squares \cite[Chapter~VIII, p.~276]{Dickson1920}.
 
 % formalisation-note
 

@@ -46,7 +46,7 @@ numbers than any given multitude of them (Book VII, Proposition 2, p. 298, and B
 {cite}`EuclidHeath1908`). The book of Gauss of 1801 contains the uniqueness of the factorisation of an integer into prime
 numbers, the theory of primitive roots, and the first complete proof of the law of quadratic reciprocity (Arts. 16, 52–55, 82–92,
 and 135–144 of {cite}`Gauss1801`; Art. 18, pp. 59–60 of {cite}`Smith1894`). Lagrange published in 1772 the first proof that every positive integer is a sum of four squares
-({cite}`Lagrange1772Quatre`; Preface of {cite}`Dickson1920`). More is said on the pages about [prime numbers](#sec-prime-numbers),
+({cite}`Lagrange1772Quatre`; Preface, p. x of {cite}`Dickson1920`). More is said on the pages about [prime numbers](#sec-prime-numbers),
 [congruences](#sec-congruences-primitive-roots), [quadratic reciprocity](#sec-quadratic-reciprocity),
 [arithmetic functions](#sec-arithmetic-functions), and [sums of squares](#sec-sums-of-squares).
 

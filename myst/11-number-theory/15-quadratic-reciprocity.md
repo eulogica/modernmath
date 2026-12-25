@@ -51,11 +51,12 @@ $$
 :::{prf:proof}
 If $p\mid a$, both sides are divisible by $p$. Let $p\nmid a$, and let $b=a^{(p-1)/2}$. By {prf:ref}`thm-euler-theorem` we have
 $b^2\equiv1$, so $p$ divides $(b-1)(b+1)$, and $b\equiv1$ or $b\equiv-1$ by {prf:ref}`thm-euclid-lemma`. Let $g$ be a primitive root
-modulo $p$ ({prf:ref}`thm-primitive-roots-prime`). By {prf:ref}`prop-order-properties`(1) there is an integer $k\geq0$ with
-$a\equiv g^k$. If $k$ is even, then $a$ is a quadratic residue. Conversely, let $a\equiv x^2$. Then $x\equiv g^i$ for some $i\geq0$, and
-$k\equiv2i\pmod{p-1}$ by {prf:ref}`prop-order-properties`(1), so $k$ is even, because $p-1$ is even. Finally $b\equiv g^{k(p-1)/2}$,
-and by the same proposition this is congruent to $1$ if and only if $p-1$ divides $\frac{k(p-1)}2$, that is, if and only if $k$ is even. So
-$b\equiv1$ if and only if $a$ is a quadratic residue.
+modulo $p$ ({prf:ref}`thm-primitive-roots-prime`). Its order is $\varphi(p)=p-1$ by {prf:ref}`prop-totient-values`(3). By
+{prf:ref}`prop-order-properties`(1) there is an integer $k\geq0$ with $a\equiv g^k$. If $k$ is even, then $a$ is a quadratic residue.
+Conversely, let $a\equiv x^2$. Then $x\equiv g^i$ for some $i\geq0$, and $k\equiv2i\pmod{p-1}$ by
+{prf:ref}`prop-order-properties`(1), so $k$ is even, because $p-1$ is even. Finally $b\equiv g^{k(p-1)/2}$, and by the same
+proposition this is congruent to $1$ if and only if $p-1$ divides $\frac{k(p-1)}2$, that is, if and only if $k$ is even. So $b\equiv1$ if
+and only if $a$ is a quadratic residue.
 :::
 
 :::{prf:proposition} Rules for the Legendre symbol
@@ -88,15 +89,19 @@ classes.
 :::{prf:lemma} Gauss's lemma on quadratic residues
 :label: lem-gauss-lemma-residues
 
-Let $a$ be an integer that is not divisible by $p$, and let $\mu$ be the number of integers $j$ with $1\leq j\leq\frac{p-1}2$ and
-$(ja\bmod p)>\frac p2$. Then $\bigl(\frac ap\bigr)=(-1)^\mu$.
+Let $a$ be an integer that is not divisible by $p$. For $1\leq j\leq\frac{p-1}2$ let $r_j=ja\bmod p$, and let $s_j=r_j$ if $r_j<\frac p2$
+and $s_j=p-r_j$ if $r_j>\frac p2$. Let $\mu$ be the number of these integers $j$ with $r_j>\frac p2$.
+
+1. The numbers $s_1,\dots,s_{(p-1)/2}$ are the numbers $1,\dots,\frac{p-1}2$ in some order.
+1. We have $\bigl(\frac ap\bigr)=(-1)^\mu$.
 :::
 
 :::{prf:proof}
-For $1\leq j\leq\frac{p-1}2$ let $r_j=ja\bmod p$, and let $s_j=r_j$ if $r_j<\frac p2$ and $s_j=p-r_j$ if $r_j>\frac p2$. Then
-$1\leq s_j\leq\frac{p-1}2$, and $s_j\equiv ja$ or $s_j\equiv-ja\pmod p$. If $s_i=s_j$, then $p$ divides $(i-j)a$ or $(i+j)a$, so it divides
-$i-j$ or $i+j$ by {prf:ref}`thm-euclid-lemma`. Since $0<i+j<p$ and $|i-j|<p$, this gives $i=j$. So the numbers $s_j$ are the numbers
-$1,\dots,\frac{p-1}2$ in some order. The product of all $s_j$ is
+(1) We have $1\leq r_j\leq p-1$, so $1\leq s_j\leq\frac{p-1}2$, and $s_j\equiv ja$ or $s_j\equiv-ja\pmod p$. If $s_i=s_j$, then $p$ divides
+$(i-j)a$ or $(i+j)a$, so it divides $i-j$ or $i+j$ by {prf:ref}`thm-euclid-lemma`. Since $0<i+j<p$ and $|i-j|<p$, this gives $i=j$. So
+the $\frac{p-1}2$ numbers $s_j$ are different, and they are the numbers $1,\dots,\frac{p-1}2$ in some order.
+
+(2) By (1) the product of all $s_j$ is
 
 $$
 \Bigl(\frac{p-1}2\Bigr)!\equiv(-1)^\mu a^{(p-1)/2}\Bigl(\frac{p-1}2\Bigr)!\pmod p.
@@ -133,10 +138,10 @@ $$
 :::
 
 :::{prf:proof}
-Let $r_j$ and $s_j$ be as in the proof of {prf:ref}`lem-gauss-lemma-residues`. Then $ja=p\lfloor\frac{ja}p\rfloor+r_j$. Since $a$ and $p$
+Let $r_j$, $s_j$, and $\mu$ be as in {prf:ref}`lem-gauss-lemma-residues`. Then $ja=p\lfloor\frac{ja}p\rfloor+r_j$. Since $a$ and $p$
 are odd, $j\equiv\lfloor\frac{ja}p\rfloor+r_j\pmod2$. Moreover $r_j=s_j$ if $r_j<\frac p2$, and $r_j=p-s_j\equiv1+s_j\pmod2$ if
-$r_j>\frac p2$. We sum over all $j$. The numbers $s_j$ are the numbers $j$ in another order, so their sums cancel, and
-$0\equiv s+\mu\pmod2$. Hence $(-1)^s=(-1)^\mu$.
+$r_j>\frac p2$. We sum over all $j$. By {prf:ref}`lem-gauss-lemma-residues`(1) the numbers $s_j$ are the numbers $j$ in some
+order, so their sums cancel, and $0\equiv s+\mu\pmod2$. Hence $(-1)^s=(-1)^\mu$, and the claim is {prf:ref}`lem-gauss-lemma-residues`(2).
 :::
 
 :::{prf:theorem} Law of quadratic reciprocity
@@ -256,8 +261,8 @@ which he left without proof, is equivalent to it. Legendre stated the law in a m
 numbers and was published by Gauss in 1801 (Arts. 135–144 and 151 of {cite}`Gauss1801`). He gave
 several other proofs. {prf:ref}`lem-gauss-lemma-residues` belongs to the third one, which he
 presented in 1808. Eisenstein simplified this proof by counting the points of a rectangle with
-integer coordinates, as in the proof of {prf:ref}`thm-quadratic-reciprocity` (Arts. 18 and 19, pp.
-59–61 of {cite}`Smith1894`). Here it is arranged as in the book of Shoup (Section 12.1 of
+integer coordinates, as in the proof of {prf:ref}`thm-quadratic-reciprocity` (Arts. 17–19, pp.
+59–62 of {cite}`Smith1894`). Here it is arranged as in the book of Shoup (Section 12.1 of
 {cite}`Shoup2008`).
 
 Gauss extended the law to composite odd numbers (Art. 133 of {cite}`Gauss1801`). Jacobi introduced

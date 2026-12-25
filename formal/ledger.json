@@ -112114,6 +112114,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ZMod.Ico_map_valMinAbs_natAbs_eq_Ico_map_id",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/GaussEisensteinLemmas.lean",
+  "kind": "theorem",
+  "line": 36,
+  "labels": [
+   "lem:gauss-lemma-residues"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ZMod.card_units_eq_totient",
   "source": "mathlib",
   "file": "Mathlib/Data/Nat/Totient.lean",
@@ -112146,7 +112159,7 @@
   "kind": "def",
   "line": 888,
   "labels": [
-   "thm:chinese-remainder"
+   "thm:chinese-remainder-integers"
   ],
   "sha256": null,
   "group": 2,
@@ -112447,7 +112460,7 @@
   "kind": "def",
   "line": 78,
   "labels": [
-   "thm:chinese-remainder"
+   "thm:chinese-remainder-integers"
   ],
   "sha256": null,
   "group": 2,

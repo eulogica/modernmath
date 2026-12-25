@@ -98,13 +98,14 @@ get $f*h'=\varepsilon$, so $h=h'$.
 \end{proof}
 
 \begin{definition}[Möbius function]\label{def:number-theoretic-moebius}
-\uses{def:prime-number, def:arithmetic-function}
+\uses{def:prime-number, def:arithmetic-function, thm:fundamental-theorem-arithmetic}
 The \emph{Möbius function} $\mu$ is the arithmetic function with $\mu(n)=(-1)^r$ if $n$ is a product of $r$ different prime numbers, and
-$\mu(n)=0$ if $n$ is divisible by the square of a prime number. In particular $\mu(1)=1$.
+$\mu(n)=0$ if $n$ is divisible by the square of a prime number. By Theorem~\ref{thm:fundamental-theorem-arithmetic} exactly one of the two
+cases occurs, and $n$ determines $r$. In particular $\mu(1)=1$.
 \end{definition}
 
-By Proposition~\ref{prop:moebius-function-examples}(3), $\mu(\frac nd)$ is the value at a divisor $d$ of $n$ and $n$ of the Möbius function
-of the set of the positive integers, ordered by divisibility. We regard $\mu$ as a function with values in any ring $R$.
+By Proposition~\ref{prop:moebius-function-examples}(3), the Möbius function of the set of the positive integers, ordered by divisibility,
+has the value $\mu(\frac nd)$ at $(d,n)$ if $d$ divides $n$. We regard $\mu$ as a function with values in any ring $R$.
 
 \begin{theorem}[Sums with the Möbius function]\label{thm:moebius-convolution}
 \uses{def:number-theoretic-moebius, def:multiplicative-function}
@@ -123,11 +124,12 @@ of the set of the positive integers, ordered by divisibility. We regard $\mu$ as
 \end{theorem}
 
 \begin{proof}
-\uses{prop:multiplicative-functions}
+\uses{prop:multiplicative-functions, prop:valuation-rules, prop:least-prime-divisor}
 (1) Let $m$ and $n$ be coprime positive integers. If one of them is divisible by the square of a prime number, so is $mn$. If they are
 products of $r$ and $s$ different prime numbers, then $mn$ is a product of $r+s$ different prime numbers. If $mn$ is divisible by $p^2$,
-then $p^2$ divides $m$ or $n$. So $\mu$ is multiplicative. The other claims are the case $f=\iota_0$ of (2), because the product
-$\prod_{p\mid n}(1-1)$ is $1$ for $n=1$ and $0$ for $n\geq2$.
+then $p^2$ divides $m$ or $n$, because $v_p(m)+v_p(n)\geq2$ and one of the two valuations is $0$ (Proposition~\ref{prop:valuation-rules}).
+So $\mu$ is multiplicative. The other claims are the case $f=\iota_0$ of (2), because the product
+$\prod_{p\mid n}(1-1)$ is $1$ for $n=1$ and $0$ for $n\geq2$, when $n$ has a prime divisor (Proposition~\ref{prop:least-prime-divisor}).
 
 (2) The pointwise product $\mu f$ is multiplicative, because $\mu$ and $f$ are, and so is $\mu f*\iota_0$ by
 Proposition~\ref{prop:multiplicative-functions}(2). Its value at $p^k$ with $k\geq1$ is $\sum_{i=0}^k\mu(p^i)f(p^i)=1-f(p)$. So
@@ -172,14 +174,15 @@ convolution with $\mu$ gives $\varphi=\iota_1*\mu$. Finally $\varphi*\tau=\varph
 \end{proof}
 
 \begin{definition}[Von Mangoldt function]\label{def:von-mangoldt-function}
-\uses{def:prime-number, def:arithmetic-function}
+\uses{def:prime-number, def:arithmetic-function, thm:fundamental-theorem-arithmetic}
 The \emph{von Mangoldt function} $\Lambda$ is the arithmetic function with real values such that $\Lambda(n)=\log p$ if $n=p^k$ for a prime
-number $p$ and an integer $k\geq1$, and $\Lambda(n)=0$ if $n$ is not of this form.
+number $p$ and an integer $k\geq1$, and $\Lambda(n)=0$ if $n$ is not of this form. By Theorem~\ref{thm:fundamental-theorem-arithmetic}
+the number $p$ is determined by $n$.
 \end{definition}
 
 \begin{proposition}[Logarithm as a sum over divisors]\label{prop:von-mangoldt-sum}
 \uses{def:von-mangoldt-function, def:number-theoretic-moebius}
-\origin{\cite[Exercise~2.51]{Shoup2008}}
+\origin{\cite[Chapter~XIX, p.~443]{Dickson1919}; \cite[Exercise~2.51]{Shoup2008}}
 For every integer $n\geq1$,
 \[
 \sum_{d\mid n}\Lambda(d)=\log n\qquad\text{and}\qquad\Lambda(n)=\sum_{d\mid n}\mu(d)\log\frac nd=-\sum_{d\mid n}\mu(d)\log d.
@@ -202,7 +205,8 @@ A positive integer $n$ is \emph{perfect} if it is the sum of its positive diviso
 
 \begin{theorem}[Mersenne primes and even perfect numbers]\label{thm:euclid-euler}
 \uses{def:perfect-number, def:prime-number}
-\origin{\cite[Book~IX, Proposition~36, p.~421]{EuclidHeath1908} and \cite[Chapter~I, pp.~19 and~30]{Dickson1919} for (2)}
+\origin{\cite[Chapter~I, p.~12]{Dickson1919} for (1) with $a=2$; \cite[Book~IX, Proposition~36, p.~421]{EuclidHeath1908} and
+\cite[Chapter~I, pp.~19 and~30]{Dickson1919} for (2)}
 \begin{enumerate}
 \item Let $a\geq2$ and $k\geq2$ be integers such that $a^k-1$ is a prime number. Then $a=2$, and $k$ is a prime number.
 \item An even positive integer $n$ is perfect if and only if $n=2^{k-1}(2^k-1)$ for an integer $k\geq2$ such that $2^k-1$ is a prime number.
@@ -233,15 +237,21 @@ give the perfect numbers $6$, $28$, $496$, and $8128$.
 \history
 
 Euclid proved that $2^{k-1}(2^k-1)$ is perfect if $2^k-1$ is a prime number, which he writes as the sum $1+2+\dots+2^{k-1}$
-\cite[Book~IX, Proposition~36, p.~421]{EuclidHeath1908}. Descartes wrote in 1638 that he could prove that every even perfect number has this
+\cite[Book~IX, Proposition~36, p.~421]{EuclidHeath1908}. Fermat stated in a letter to Mersenne of 1640 that $2^n-1$ is composite if $n$ is
+composite. Descartes wrote in 1638 that he could prove that every even perfect number has this
 form. The proof of Euler was published after his death, and the short proof given here is due to Dickson
 \cite[Chapter~I, pp.~12, 19, and~30]{Dickson1919}.
 
 The rule for the totient function of a product goes back to Euler \cite[Chapter~V, p.~113]{Dickson1919}. Möbius introduced in 1832 the
 coefficients $\mu(n)$. He looked for the coefficients $b_m$ in the expansion of $x$ as a sum of the terms $b_mf(x^m)$, where
 $f(x)=x+x^2+x^3+\cdots$, and he found their values from the equation $\sum_{d\mid n}\mu(d)=0$ for $n\geq2$ \cite[pp.~105--111]{Moebius1832}.
-The inversion formula for sums over divisors was stated at the same time by Dedekind and by Liouville
-\cite[Chapter~XIX, p.~441]{Dickson1919}. Textbooks such as the one of Shoup derive it from the ring structure of
+The inversion formula for sums over divisors was proved by Dedekind in 1857 and stated at the same time by Liouville
+\cite[Chapter~XIX, p.~441]{Dickson1919}.
+
+Bugaev considered in 1888 the function that is $\log p$ at the powers of a prime number $p$ and $0$ elsewhere, which is called the von
+Mangoldt function here, and he noted that the first formula of Proposition~\ref{prop:von-mangoldt-sum} implies
+$\Lambda(n)=-\sum_{d\mid n}\mu(d)\log d$ \cite[Chapter~XIX, p.~443]{Dickson1919}. For the Dirichlet convolution and the multiplicative
+functions this page follows the book of Shoup, which derives the inversion formula from the ring structure of
 Proposition~\ref{prop:dirichlet-convolution-ring} \cite[Section~2.9]{Shoup2008}.
 
 % formalisation-note

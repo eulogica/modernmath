@@ -68562,6 +68562,14 @@
    "start": 136,
    "kind": "def"
   },
+  "ZMod.Ico_map_valMinAbs_natAbs_eq_Ico_map_id": {
+   "file": "Mathlib/NumberTheory/LegendreSymbol/GaussEisensteinLemmas.lean",
+   "module": "Mathlib.NumberTheory.LegendreSymbol.GaussEisensteinLemmas",
+   "line": 36,
+   "end": 64,
+   "start": 33,
+   "kind": "theorem"
+  },
   "ZMod.card_units_eq_totient": {
    "file": "Mathlib/Data/Nat/Totient.lean",
    "module": "Mathlib.Data.Nat.Totient",
