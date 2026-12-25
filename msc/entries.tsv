@@ -168,6 +168,11 @@ stem	primary	secondary	note
 13-commutative-algebra/05-dedekind-domains	13F05	13C20 13F30	ideal class group (13C20), discrete valuation rings (13F30)
 13-commutative-algebra/06-nullstellensatz	13F20	14A05	the Nullstellensatz as commutative algebra of algebraic geometry (14A05)
 15-linear-algebra/01-bases-and-dimension	15A03	15A04	linear maps, rank and nullity (15A04)
+15-linear-algebra/02-determinants	15A15	15A09 15A06 15A69	inverse matrices (15A09); Cramer's rule (15A06); alternating maps (15A69)
+15-linear-algebra/03-eigenvalues	15A18	15A15 15A24	traces (15A15); the Cayley–Hamilton theorem (15A24)
+15-linear-algebra/04-diagonalisation	15A20	15A18 15A27	generalised eigenspaces (15A18); commuting families (15A27)
+15-linear-algebra/05-bilinear-forms	15A63	11E39 15A21	normal forms of alternating forms (15A21)
+15-linear-algebra/06-quadratic-forms	15A63	11E04 11E10	forms over ordered fields (11E10)
 16-associative-rings/01-semisimple-modules	16D60		
 16-associative-rings/02-wedderburn-artin	16D60	16P20 16S50	semisimple Artinian rings sit in 16D60 and 16P20
 16-associative-rings/03-density-theorem	16D60	16N60	MSC puts primitive rings in 16D60
@@ -191,6 +196,10 @@ stem	primary	secondary	note
 16-associative-rings/20-dg-near-rings	16Y30		
 16-associative-rings/21-semirings	16Y60		
 16-associative-rings/22-semiring-ideals	16Y60		
+17-nonassociative-rings/01-lie-algebras	17B05	17B10 17B40 17B60	commutators in associative algebras (17B60)
+17-nonassociative-rings/02-solvable-and-nilpotent-lie-algebras	17B30	17B05 17B10	theorems of Engel and Lie
+17-nonassociative-rings/03-killing-form-and-semisimple-lie-algebras	17B20	17B05 17B40 17B50	Cartan's criteria; derivations (17B40); characteristic p (17B50)
+17-nonassociative-rings/04-universal-enveloping-algebras	17B35	16S30 17B10	Poincaré-Birkhoff-Witt theorem
 18-category-theory/01-categories	18A05	18A20	
 18-category-theory/02-functors	18A22	18A05	
 18-category-theory/03-natural-transformations	18A23	18A25	
@@ -233,6 +242,11 @@ stem	primary	secondary	note
 20-group-theory/19-bounded-cohomology-of-groups	20J06	43A07 46M18	relatively injective modules, strong resolutions; amenable groups (43A07)
 20-group-theory/20-l1-homology-of-groups	20J06	43A07 46M18	duality with bounded cohomology, degree one, amenable normal subgroups (43A07)
 20-group-theory/21-quasimorphisms	20J06	20E05 20F12 37E45	free groups (20E05), commutators (20F12), translation numbers (37E45)
+20-group-theory/22-group-actions	20B05	20D60 20E45	orbits and stabilisers, the class equation, Cauchy's theorem
+20-group-theory/23-sylow-theorems	20D20	20D15	finite p-groups, Sylow's theorems, the Frattini argument
+20-group-theory/24-solvable-groups	20F16	20D10 20E15 20F14	derived series, composition series, the Jordan-Hölder theorem
+20-group-theory/25-nilpotent-groups	20F18	20D15 20D25 20F14	central series, finite nilpotent groups, the Frattini subgroup
+20-group-theory/26-primitive-groups	20B15	20B35 20D06 20B20 20E32	blocks, Iwasawa's criterion, simplicity of the alternating groups
 22-topological-groups/01-topological-groups	22A05	54H11	
 22-topological-groups/02-subgroups-quotients-products	22A05	54H11	
 22-topological-groups/03-separation	22A05	54H11 54D10	
@@ -266,9 +280,19 @@ stem	primary	secondary	note
 22-topological-groups/27-ultrafilter-semigroups	22A15	54D80 05D10	idempotents in compact right topological semigroups; the ultrafilters on a semigroup (54D80), used for Hindman's theorem (05D10)
 26-real-functions/01-topology-of-the-line	26A03	54F65 54D35 12J99 22B05	subspaces of the line (54F65); the one-point compactification of the rational numbers (54D35); closed subfields of the complex numbers (12J99); subgroups of the line (22B05)
 26-real-functions/02-extended-real-numbers	26A03	40A05 54F05 54E35	limits superior of sequences (40A05); order topologies (54F05); extended pseudometrics (54E35)
+26-real-functions/03-derivatives-one-variable	26A24	26A06 26A48 26A09	one-variable calculus (26A06); monotone functions (26A48); the exponential function, the logarithm, and powers (26A09)
+26-real-functions/04-taylor-theorem	26A24	41A58 26A06	Taylor polynomials and series expansions (41A58); one-variable calculus (26A06)
+26-real-functions/05-convex-functions	26A51	26D15 26E60	inequalities for sums (26D15); means (26E60)
+26-real-functions/06-frechet-derivative	26B05	46G05 58C20	derivatives of maps between normed spaces (46G05, 58C20)
+26-real-functions/07-inverse-implicit-functions	26B10	58C15 47J07 46G05	implicit function theorems in Banach spaces (58C15, 47J07); derivatives of maps between Banach spaces (46G05)
 28-measure-and-integration/01-measures-and-extension	28A12	28A05	sigma-algebras and measurable sets (28A05)
 30-complex-variable/01-riemann-surfaces	30F20	03E15 32Q99	conformal equivalence under Borel reducibility, as Hjorth and Kechris
 30-complex-variable/02-schwarz-lemma	30C80	30F45	the Schwarz--Pick lemma and the pseudo-hyperbolic distance (30F45)
+30-complex-variable/07-holomorphic-functions	30A05	30B10 30C35	holomorphic functions, the Cauchy-Riemann equations, power series, the exponential function
+30-complex-variable/08-maximum-modulus-principle	30C80	30C15	identity theorem, maximum modulus principle, open mapping theorem, Borel-Caratheodory theorem
+30-complex-variable/09-phragmen-lindelof-principle	30C80	30D15	Phragmen-Lindelof principle for strips, sectors, and half-planes, three lines theorem
+30-complex-variable/10-liouville-theorem	30D20	30C10 12D05	Liouville's theorem, fundamental theorem of algebra, removable singularities, limits
+30-complex-variable/11-cauchy-integral-formula	30E20	30B10	Cauchy's integral theorem and formula, Taylor series, Morera's theorem
 31-potential-theory/01-harmonic-functions	31B05	35J05 35B65 31A05	the Laplace equation (35J05), with the regularity of its weak solutions (35B65); harmonic functions of two variables (31A05)
 31-potential-theory/02-poisson-integral	31B10	31B05 31A10 35J05	the Dirichlet problem for the Laplace equation (35J05) on balls and half-spaces; Harnack's inequality and removable singularities (31B05); the formula for a disc (31A10)
 31-potential-theory/03-newtonian-potentials	31B10	35A08 35J08 35J05 31B15	fundamental solutions (35A08); Green functions (35J08); Poisson's equation (35J05); potentials (31B15)

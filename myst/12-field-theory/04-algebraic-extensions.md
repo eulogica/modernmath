@@ -82,6 +82,9 @@ degree in $K[X]$ that has the root $a$. It is unique, because the difference of 
 and so it is $0$. Its degree is called the *degree* of $a$ over $K$.
 :::
 
+The minimal polynomial of $a$ over $K$ is also the minimal polynomial, in the sense of {prf:ref}`def-minimal-polynomial-endomorphism`, of the
+endomorphism $x\mapsto ax$ of the vector space $L$ over $K$.
+
 :::{prf:proposition} Properties of the minimal polynomial
 :label: prop-minimal-polynomial
 

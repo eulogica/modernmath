@@ -9,7 +9,7 @@ $\mathbb{Q}\cap[0,1]$ and $[0,1]$ do.
 
 \begin{definition}[Gromov--Hausdorff distance]\label{def:gromov-hausdorff-distance}
 \uses{def:hausdorff-distance, def:isometric-map, def:compact-space}
-\source{\cite[\S6, p.~63]{Gromov1981};
+\origin{\cite[\S6, p.~63]{Gromov1981};
   \cite[Chapter~I.5, 5.35(2), (4)]{BridsonHaefliger1999}}
 Let $X$ and $Y$ be nonempty compact metric spaces. The \emph{Gromov--Hausdorff distance} of $X$ and $Y$ is
 \[
@@ -22,7 +22,7 @@ The infimum over the metrics on $X\sqcup Y$ that extend the metrics of $X$ and $
 
 \begin{theorem}[The infimum is attained]\label{thm:gromov-hausdorff-realised}
 \uses{def:gromov-hausdorff-distance}
-\source{\cite[\S6, p.~63]{Gromov1981};
+\origin{\cite[\S6, p.~63]{Gromov1981};
   \cite[Chapter~I.5, Proposition~5.36]{BridsonHaefliger1999}}
 Let $X$ and $Y$ be nonempty compact metric spaces.
 \begin{enumerate}
@@ -59,7 +59,7 @@ A \emph{correspondence} between two sets $X$ and $Y$ is a set $R\subseteq X\time
 
 \begin{proposition}[Correspondences]\label{prop:gromov-hausdorff-correspondences}
 \uses{def:gromov-hausdorff-distance}
-\source{\cite[Chapter~I.5, 5.33 and 5.35(5)]{BridsonHaefliger1999};
+\origin{\cite[Chapter~I.5, 5.33 and 5.35(5)]{BridsonHaefliger1999};
   \cite[Lemma~1]{Rouyer2011}}
 Let $X$ and $Y$ be nonempty compact metric spaces. Then $d_{GH}(X,Y)=\frac12\inf\operatorname{dis}(R)$, where the infimum is taken over all correspondences $R$ between $X$ and $Y$.
 \end{proposition}
@@ -98,7 +98,7 @@ form a set. We do not distinguish between a compact metric space and its isometr
 
 \begin{theorem}[The Gromov--Hausdorff space]\label{thm:gromov-hausdorff-space}
 \uses{def:gromov-hausdorff-space, def:metric-space, def:cauchy-sequence, def:separable, def:dense}
-\source{\cite[\S6, p.~63]{Gromov1981}; \cite[Theorem~0]{Rouyer2011}}
+\origin{\cite[\S6, p.~63]{Gromov1981}; \cite[Theorem~0]{Rouyer2011}}
 The map $d_{GH}$ is a metric on $\mathcal{GH}$. The metric space $\mathcal{GH}$ is complete, and it is separable: the isometry classes of finite metric spaces with rational distances are dense in it.
 \end{theorem}
 
@@ -127,7 +127,7 @@ By the definition of $d_{GH}$ we have $d_{GH}(K,L)\le d_H(K,L)$ for all $K,L\in\
 
 \begin{theorem}[Gromov's precompactness criterion]\label{thm:gromov-precompactness}
 \uses{def:gromov-hausdorff-space, def:totally-bounded, def:bounded-set, def:interior-closure, def:compact-space}
-\source{\cite[\S6, p.~64]{Gromov1981};
+\origin{\cite[\S6, p.~64]{Gromov1981};
   \cite[Chapter~I.5, Theorem~5.41]{BridsonHaefliger1999}}
 Let $\mathcal{X}\subseteq\mathcal{GH}$. Suppose that there is $C\ge0$ with $\operatorname{diam}X\le C$ for all $X\in\mathcal{X}$, and that for every $\varepsilon>0$ there is $N(\varepsilon)\in\mathbb{N}$ such that every $X\in\mathcal{X}$ is the union of at most $N(\varepsilon)$ balls of radius $\varepsilon$. Then $\mathcal{X}$ is totally bounded. So
 the closure of $\mathcal{X}$ in $\mathcal{GH}$ is compact, and every sequence in $\mathcal{X}$ has a subsequence that converges in $\mathcal{GH}$.
