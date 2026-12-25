@@ -840,9 +840,9 @@ def:ore-domain:
     note: >-
       Ore domains have no name. The first declaration, for S the set of
       non-zero elements of a domain, says that S is a left Ore set if and only
-      if for all a and all s in S there are b and t in S with ta = bs; the
-      second one covers the commutative rings. For right Ore domains, pass to
-      the opposite ring.
+      if for all a in the domain and s in S there are b in the domain and t in
+      S with ta = bs; the second one covers the commutative rings. For right
+      Ore domains, pass to the opposite ring.
     checked: 2026-12-25
 
 cor:ore-domain:
