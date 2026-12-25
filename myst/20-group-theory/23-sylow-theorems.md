@@ -108,9 +108,9 @@ number of its elements.
 :::
 
 Every $p$-subgroup $Q$ of a group $G$ is contained in a Sylow $p$-subgroup. For finite $G$ this is clear, and in general it follows from Zorn's
-lemma, because the union of a chain of $p$-subgroups is a $p$-subgroup. In particular $\operatorname{Syl}_p(G)$ is never empty. If $P$ is a Sylow
-$p$-subgroup and $\alpha$ is an automorphism of $G$, then $\alpha(P)$ is a Sylow $p$-subgroup. In particular the conjugates of $P$ are Sylow
-$p$-subgroups.
+lemma ({prf:ref}`thm-zorn-lemma`(2)), because the union of a chain of $p$-subgroups is a $p$-subgroup. In particular $\operatorname{Syl}_p(G)$
+is never empty. If $P$ is a Sylow $p$-subgroup and $\alpha$ is an automorphism of $G$, then $\alpha(P)$ is a Sylow $p$-subgroup. In particular
+the conjugates of $P$ are Sylow $p$-subgroups.
 
 :::{prf:theorem} Existence of subgroups of prime power order
 :label: thm-sylow-existence

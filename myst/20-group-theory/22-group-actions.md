@@ -273,7 +273,8 @@ One of these elements is $1$, so there are at least $p\ge2$ of them. An element 
 :label: ex-alternating-group-four
 
 Let $A_4$ be the subgroup of $S_4$ that consists of the identity, the eight cycles of length $3$, and the three elements $(1\,2)(3\,4)$,
-$(1\,3)(2\,4)$, and $(1\,4)(2\,3)$. These are the even permutations of $\{1,2,3,4\}$. The group $A_4$ has order $12$.
+$(1\,3)(2\,4)$, and $(1\,4)(2\,3)$. These are the even permutations of $\{1,2,3,4\}$ ({prf:ref}`def-alternating-group`). The group $A_4$ has
+order $12$.
 
 1. The centraliser of $x=(1\,2\,3)$ in $S_4$ is $\{1,x,x^2\}$. Indeed, if $g$ commutes with $x$, then $g$ maps the only point $4$ that
    $x$ fixes to itself. Since $g(x(i))=x(g(i))$, the element $g$ is determined by $g(1)$, so there are at most three possibilities. The same

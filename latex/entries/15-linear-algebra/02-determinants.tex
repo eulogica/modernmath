@@ -5,7 +5,7 @@ columns it is linear in each of them, vanishes when two of them are equal, and h
 determine it. For a matrix with two rows and two columns it is $a_{11}a_{22}-a_{12}a_{21}$. For example, the matrix with rows $(1,2)$ and
 $(3,4)$ has determinant $-2$; it is invertible over the rational numbers, where $-2$ has an inverse, but not over the integers.
 
-This page contains the definition of multilinear and alternating maps (Definition~\ref{def:alternating-map}), with the effect of
+This page contains the definition of multilinear and alternating maps (Definition~\ref{def:alternating-multilinear-map}), with the effect of
 operations on their arguments (Proposition~\ref{prop:alternating-maps}); the definition of the determinant by the Leibniz formula
 (Definition~\ref{def:determinant}) and the determinant of the transpose (Proposition~\ref{prop:determinant-transpose}); the description of
 all alternating maps in $n$ variables on a module with a basis of $n$ elements (Theorem~\ref{thm:determinant-alternating-form}); the
@@ -30,21 +30,23 @@ vectors in a vector space this means that they are distinct and that their set i
 Definition~\ref{def:vector-space-basis}.
 
 The set of permutations of $\{1,\dots,n\}$ is $S_n$. The \emph{sign} of $\sigma\in S_n$ is $\operatorname{sgn}(\sigma)=(-1)^k$, where $k$ is
-the number of pairs $i<j$ with $\sigma(i)>\sigma(j)$. We use that
-$\operatorname{sgn}(\sigma\tau)=\operatorname{sgn}(\sigma)\operatorname{sgn}(\tau)$, that a transposition, which interchanges two elements
-and fixes the others, has sign $-1$, and that every permutation is a product of transpositions.
+the number of pairs $i<j$ with $\sigma(i)>\sigma(j)$. For $n\geq1$ this is the sign of Definition~\ref{def:alternating-group}, because $k$ is the
+number of the negative factors in the product there. As is shown after that definition,
+$\operatorname{sgn}(\sigma\tau)=\operatorname{sgn}(\sigma)\operatorname{sgn}(\tau)$, and a transposition, which interchanges two elements
+and fixes the others, has sign $-1$. Every permutation is a product of transpositions (Proposition~\ref{prop:alternating-generators}(1)).
 
-\begin{definition}[Multilinear and alternating maps]\label{def:alternating-map}
+\begin{definition}[Multilinear and alternating maps]\label{def:alternating-multilinear-map}
 \source{\cite[Chapter~XIII, Section~4]{Lang2002}}
 Let $M$ and $N$ be modules. A map $f\colon M^n\to N$ is \emph{multilinear} if it is linear in each of its $n$ variables when the other
 variables are fixed. A multilinear map $f$ is \emph{alternating} if $f(v_1,\dots,v_n)=0$ whenever $v_i=v_j$ for two indices $i\neq j$. If
 $N=R$, then $f$ is called a multilinear \emph{form}, or an alternating form, on $M$.
 \end{definition}
 
-If $n=0$, then $M^n$ has one element, and every map $M^0\to N$ is alternating.
+If $n=0$, then $M^n$ has one element, and every map $M^0\to N$ is alternating. The alternating maps
+between normed spaces are treated on Page~\ref{sec:bounded-alternating-maps}.
 
 \begin{proposition}[Operations on the arguments of an alternating map]\label{prop:alternating-maps}
-\uses{def:alternating-map}
+\uses{def:alternating-multilinear-map, def:alternating-group}
 \source{\cite[Chapter~XIII, Proposition~4.1 and Corollary~4.2]{Lang2002}}
 Let $f\colon M^n\to N$ be an alternating map and let $v_1,\dots,v_n\in M$.
 \begin{enumerate}
@@ -57,7 +59,7 @@ Let $f\colon M^n\to N$ be an alternating map and let $v_1,\dots,v_n\in M$.
 \end{proposition}
 
 \begin{proof}
-\uses{def:alternating-map}
+\uses{def:alternating-multilinear-map, def:alternating-group, prop:alternating-generators}
 \source{\cite[Chapter~I, Proposition~5.3]{Lang2002}}
 (1) By linearity in the $i$-th variable the difference of the two values is $c$ times a value of $f$ at a family in which $v_j$ occurs
 twice.
@@ -80,6 +82,7 @@ $v_i$ are equal. So $f$ is alternating if $2y=0$ implies $y=0$ in $N$. This fail
 $(x,y)\mapsto xy$ is not alternating, though $xy=-yx$.
 
 \begin{definition}[Determinant]\label{def:determinant}
+\uses{def:alternating-group}
 \source{\cite[Chapter~XIII, Proposition~4.6]{Lang2002}}
 The \emph{determinant} of a matrix $A=(a_{ij})\in M_n(R)$ is the element
 \[
@@ -103,14 +106,14 @@ $\det A^{\mathsf T}=\det A$.
 \end{proposition}
 
 \begin{proof}
-\uses{def:determinant}
+\uses{def:determinant, def:alternating-group}
 The product $a_{\sigma(1)1}\cdots a_{\sigma(n)n}$ is equal to $a_{1\tau(1)}\cdots a_{n\tau(n)}$ with $\tau=\sigma^{-1}$, and
 $\operatorname{sgn}(\tau)=\operatorname{sgn}(\sigma)$, since $\operatorname{sgn}(\sigma)\operatorname{sgn}(\tau)=1$. As $\sigma$ runs through
 $S_n$, so does $\tau$, and the Leibniz formula for $A$ becomes the one for $A^{\mathsf T}$.
 \end{proof}
 
 \begin{theorem}[Alternating maps and the determinant]\label{thm:determinant-alternating-form}
-\uses{def:determinant, def:alternating-map}
+\uses{def:determinant, def:alternating-multilinear-map}
 \source{\cite[Chapter~XIII, Propositions~4.6 and~4.10, Theorem~4.11, and Corollary~4.12]{Lang2002}}
 \begin{enumerate}
 \item The determinant is an alternating form of the $n$ columns of a matrix in $M_n(R)$, and also of its $n$ rows, and $\det 1_n=1$.
@@ -127,7 +130,7 @@ $S_n$, so does $\tau$, and the Leibniz formula for $A$ becomes the one for $A^{\
 \end{theorem}
 
 \begin{proof}
-\uses{def:determinant, def:alternating-map, prop:alternating-maps, prop:determinant-transpose}
+\uses{def:determinant, def:alternating-multilinear-map, prop:alternating-maps, prop:determinant-transpose, def:alternating-group}
 (1) Every product in the Leibniz formula has exactly one factor from each column, so $\det$ is multilinear in the columns. Let the columns
 $j\neq k$ of $A$ be equal, and let $\tau$ be the transposition that interchanges $j$ and $k$. The products for $\sigma$ and for $\sigma\tau$
 are equal, since they differ only in the factors from the columns $j$ and $k$, which are $a_{\sigma(j)j}a_{\sigma(k)k}$ and
@@ -343,7 +346,7 @@ that Theorem~\ref{thm:determinant-product} applies; and for $R=0$ all determinan
 \end{definition}
 
 \begin{proposition}[Properties of the determinant of an endomorphism]\label{prop:determinant-endomorphism}
-\uses{def:determinant-endomorphism, def:alternating-map}
+\uses{def:determinant-endomorphism, def:alternating-multilinear-map}
 \source{\cite[Chapter~XIII, Propositions~4.18 and~4.19, and pp.~520--521]{Lang2002}; \cite[Chapter~XIV, Theorem~3.7]{Lang2002}}
 Let $M$ be a module with a basis of $n$ elements, and let $f$ and $g$ be endomorphisms of $M$.
 \begin{enumerate}

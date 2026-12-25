@@ -251,8 +251,8 @@ y(x^{i+1}w)=x(y(x^iw))+[y,x](x^iw).
 $$
 The first summand lies in $\lambda(y)x^{i+1}w+xU_i$, and $xU_i\subseteq U_{i+1}$. The second summand lies in $U_{i+1}$, because $[y,x]\in I$. This proves
 the claim. So $U$ is stable under $I$, and every $y\in I$ acts on $U$ by an upper triangular matrix with all diagonal entries equal to $\lambda(y)$. Hence it has the
-trace $n\lambda(y)$ on $U$. For $y\in I$ the element $[x,y]$ of $I$ acts on $U$ as the commutator of two endomorphisms of $U$, so its trace is $0$. Thus
-$n\lambda([x,y])=0$. Since $1\leq n\leq\dim V$, the number $n$ is invertible in $K$, and $\lambda([x,y])=0$. It follows that
+trace $n\lambda(y)$ on $U$. For $y\in I$ the element $[x,y]$ of $I$ acts on $U$ as the commutator of two endomorphisms of $U$, so its trace is $0$ by
+{prf:ref}`prop-trace-of-a-product`. Thus $n\lambda([x,y])=0$. Since $1\leq n\leq\dim V$, the number $n$ is invertible in $K$, and $\lambda([x,y])=0$. It follows that
 $$
 y(xw)=x(yw)+[y,x]w=\lambda(y)xw-\lambda([x,y])w=\lambda(y)xw\qquad\text{for all }y\in I,
 $$
@@ -275,7 +275,8 @@ The image of $L$ in $\mathfrak{gl}(V)$ is solvable by {prf:ref}`prop-lie-solvabl
 assume that $L\subseteq\mathfrak{gl}(V)$. Then $L$ has finite dimension, and we argue by induction on $\dim L$. The case $L=0$ is clear. If $L\neq0$, then $[L,L]\neq L$ by
 {prf:ref}`prop-lie-solvable-permanence`(4). Let $I$ be a subspace of codimension $1$ in $L$ that contains $[L,L]$. It is an ideal of $L$, and it is solvable.
 By induction there is a linear form $\lambda$ on $I$ for which the space $W$ of {prf:ref}`lem-lie-weight-invariance` is not $0$, and $W$ is an $L$-submodule by this
-lemma. Let $x\in L$ with $x\notin I$. The characteristic polynomial of $x$ on $W$ divides that on $V$, so it is a product of linear factors, and $x$ has an eigenvector $v\in W$.
+lemma. Let $x\in L$ with $x\notin I$. The characteristic polynomial of $x$ on $W$ divides that on $V$ by {prf:ref}`prop-characteristic-polynomial`(4), so it is a product
+of linear factors, and $x$ has an eigenvector $v\in W$ by {prf:ref}`thm-eigenvalues-as-zeros`(1).
 Since $L=Kx+I$, the vector $v$ is an eigenvector of every element of $L$, and its eigenvalue depends linearly on the element.
 :::
 
@@ -305,10 +306,11 @@ Let $L$ be a Lie algebra of finite dimension over a field $K$ of characteristic 
 
 :::{prf:proof}
 Let $[L,L]$ be nilpotent. Then $[L,L]$ is solvable by {prf:ref}`prop-lie-nilpotent`(6), and $L/[L,L]$ is abelian, so $L$ is solvable by
-{prf:ref}`prop-lie-solvable-permanence`(2). Conversely let $L$ be solvable, and let $\overline K$ be an algebraic closure of $K$. Then
-$L'=\overline K\otimes_KL$ is solvable by {prf:ref}`prop-lie-solvable-permanence`(5). By {prf:ref}`cor-lie-flag`(3) for the adjoint module of $L'$, every element
-of $[L',L']$ acts nilpotently on $L'$. For $x\in[L,L]$ we have $1\otimes x\in[L',L']$, and $\operatorname{ad}(1\otimes x)$ is the linear extension of $\operatorname{ad}x$. So
-$\operatorname{ad}x$ is nilpotent on $L$, and also on its ideal $[L,L]$. By {prf:ref}`cor-engel-ad`(1) the Lie algebra $[L,L]$ is nilpotent.
+{prf:ref}`prop-lie-solvable-permanence`(2). Conversely let $L$ be solvable, and let $\overline K$ be an algebraic closure of $K$
+({prf:ref}`thm-algebraic-closure-existence`). Then $L'=\overline K\otimes_KL$ is solvable by {prf:ref}`prop-lie-solvable-permanence`(5). By {prf:ref}`cor-lie-flag`(3)
+for the adjoint module of $L'$, every element of $[L',L']$ acts nilpotently on $L'$. For $x\in[L,L]$ we have $1\otimes x\in[L',L']$, and $\operatorname{ad}(1\otimes x)$
+is the linear extension of $\operatorname{ad}x$. So $\operatorname{ad}x$ is nilpotent on $L$, and also on its ideal $[L,L]$. By {prf:ref}`cor-engel-ad`(1) the Lie
+algebra $[L,L]$ is nilpotent.
 :::
 
 :::{prf:example} Lie's theorem in positive characteristic

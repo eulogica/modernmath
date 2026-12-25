@@ -120,6 +120,8 @@ every subgroup $H\ne1$. Since $G$ is finite, there is $n$ with $G^{(n+1)}=G^{(n)
 
 The proof of {prf:ref}`thm-solvable-extensions`(4) uses only that every descending sequence of subgroups of $G$ is eventually constant.
 
+Every solvable group is amenable ({prf:ref}`cor-amenable-solvable-free`(1)).
+
 :::{prf:definition} Subnormal series and composition series
 :label: def-composition-series
 

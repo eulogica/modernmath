@@ -28,10 +28,9 @@ all $v_i$ are zero, that is, if the sum of the $V_i$ is direct. Polynomials $p,q
 $ap+bq=1$. Every nonconstant polynomial is a product of irreducible polynomials, which are unique up to order and constant factors, and
 polynomials without a common irreducible factor are coprime.
 
-The field $K$ is \emph{perfect} if every irreducible polynomial $q\in K[t]$ is coprime to its derivative $q'$. If this fails for $q$, then
-$q$ divides $q'$, whose degree is smaller, so $q'=0$. Hence fields of characteristic $0$ and algebraically closed fields are perfect. Finite
-fields are perfect as well: in characteristic $p$ the condition $q'=0$ means that $q=\sum_ia_it^{pi}$. The map $x\mapsto x^p$ is injective,
-hence surjective on a finite field, so $a_i=b_i^p$ for some $b_i$, and $q=(\sum_ib_it^i)^p$ is not irreducible.
+Perfect fields are defined in Definition~\ref{def:separable-extension}(2). Fields of characteristic $0$, algebraically closed fields, and
+finite fields are perfect (Theorem~\ref{thm:perfect-fields}(1) and~(2)). If $K$ is perfect, then every irreducible polynomial $q\in K[t]$ is
+separable, that is, coprime to its derivative $q'$ (Proposition~\ref{prop:separable-polynomials}(1)).
 
 \begin{proposition}[Kernels of coprime polynomials]\label{prop:kernels-of-coprime-polynomials}
 \source{\cite[Chapter~XIV, Section~2]{Lang2002}}
@@ -101,7 +100,7 @@ upper triangular matrix.
 \end{definition}
 
 \begin{theorem}[Characterisation of triangularisable endomorphisms]\label{thm:triangularisable-endomorphisms}
-\uses{def:diagonalisable-endomorphism, def:characteristic-polynomial, def:minimal-polynomial-endomorphism, def:generalised-eigenspace}
+\uses{def:diagonalisable-endomorphism, def:characteristic-polynomial, def:minimal-polynomial-endomorphism, def:generalised-eigenspace, def:algebraically-closed}
 \source{\cite[Results~5.44, 5.47, 8.22, and~8.37]{Axler2024}; \cite[Chapter~XIV, Corollary~2.5]{Lang2002}}
 Let $V$ have finite dimension. The following are equivalent:
 \begin{enumerate}
@@ -116,7 +115,7 @@ endomorphism of $V$ is triangularisable.
 \end{theorem}
 
 \begin{proof}
-\uses{def:diagonalisable-endomorphism, prop:characteristic-polynomial, prop:minimal-polynomial-endomorphism, prop:kernels-of-coprime-polynomials, prop:generalised-eigenspaces, thm:existence-of-bases}
+\uses{def:diagonalisable-endomorphism, prop:characteristic-polynomial, prop:minimal-polynomial-endomorphism, prop:kernels-of-coprime-polynomials, prop:generalised-eigenspaces, thm:existence-of-bases, prop:algebraically-closed}
 Here the constant polynomial $1$ is the empty product. (1) implies (2) by Proposition~\ref{prop:characteristic-polynomial}(3). As $\chi_f$
 and $\mu_f$ have the same irreducible factors (Proposition~\ref{prop:minimal-polynomial-endomorphism}), (2) and (3) are equivalent. If
 $\mu_f=\prod_i(t-\lambda_i)^{k_i}$ with distinct $\lambda_i$, then by Proposition~\ref{prop:kernels-of-coprime-polynomials} the space
@@ -204,7 +203,7 @@ the multiplication $p\cdot v=p(f)(v)$ is semisimple (Definition~\ref{def:semisim
 \end{definition}
 
 \begin{theorem}[Semisimple endomorphisms and the minimal polynomial]\label{thm:semisimple-endomorphisms}
-\uses{def:semisimple-endomorphism, def:minimal-polynomial-endomorphism, def:diagonalisable-endomorphism}
+\uses{def:semisimple-endomorphism, def:minimal-polynomial-endomorphism, def:diagonalisable-endomorphism, def:algebraically-closed}
 \source{\cite[Section~2, Definition~1 and p.~10, and Section~5, p.~18]{CoutyEsterleZarouf2011}}
 Let $V$ have finite dimension.
 \begin{enumerate}
@@ -218,13 +217,14 @@ Let $V$ have finite dimension.
 \end{theorem}
 
 \begin{proof}
-\uses{def:semisimple-endomorphism, prop:semisimple-module, prop:kernels-of-coprime-polynomials, cor:linear-complements, thm:diagonalisable-endomorphisms, thm:triangularisable-endomorphisms, prop:minimal-polynomial-endomorphism}
+\uses{def:semisimple-endomorphism, prop:semisimple-module, prop:kernels-of-coprime-polynomials, cor:linear-complements, thm:diagonalisable-endomorphisms, thm:triangularisable-endomorphisms, prop:minimal-polynomial-endomorphism, thm:adjoining-root}
 (1) Let $\mu_f=q_1\cdots q_k$ with distinct irreducible monic polynomials $q_i$, and let $U$ be stable under $f$. By
 Proposition~\ref{prop:kernels-of-coprime-polynomials} $V$ is the direct sum of the spaces $V_i=\ker q_i(f)$, and the maps that send $v$ to
 its components are polynomials in $f$. So they map $U$ into itself, and $U$ is the direct sum of the spaces $U\cap V_i$. The ring
-$L_i=K[t]/(q_i)$ is a field, and $V_i$ is a vector space over $L_i$, where the class of $p$ acts as $p(f)$. The subspaces of $V_i$ over
-$L_i$ are the subspaces over $K$ that are stable under $f$. By Corollary~\ref{cor:linear-complements} the subspace $U\cap V_i$ has a
-complement $W_i$ in the vector space $V_i$ over $L_i$, and the sum of the $W_i$ is a complement of $U$ that is stable under $f$.
+$L_i=K[t]/(q_i)$ is a field (Theorem~\ref{thm:adjoining-root}(1)), and $V_i$ is a vector space over $L_i$, where the class of $p$ acts as
+$p(f)$. The subspaces of $V_i$ over $L_i$ are the subspaces over $K$ that are stable under $f$. By Corollary~\ref{cor:linear-complements} the
+subspace $U\cap V_i$ has a complement $W_i$ in the vector space $V_i$ over $L_i$, and the sum of the $W_i$ is a complement of $U$ that is stable
+under $f$.
 
 Now let $f$ be semisimple and suppose that $\mu_f=q^2r$ with a nonconstant $q$. Let $U=\ker q(f)$ and let $W$ be a stable complement. If
 $w\in W$, then $(qr)(f)w$ is in $U$, since $\mu_f(f)=0$, and in $W$, so it is $0$. As $(qr)(f)$ is also zero on $U$, we get $(qr)(f)=0$,
@@ -240,14 +240,14 @@ degree $1$ and squarefree. (4) If $f^k=0$, then $\mu_f$ divides $t^k$, and as it
 \end{proof}
 
 \begin{proposition}[Commuting semisimple endomorphisms]\label{prop:commuting-semisimple-endomorphisms}
-\uses{def:semisimple-endomorphism}
+\uses{def:semisimple-endomorphism, def:separable-extension}
 \source{\cite[Proposition~1]{CoutyEsterleZarouf2011}}
 Let $K$ be perfect, let $V$ have finite dimension, and let $f$ and $g$ be semisimple endomorphisms of $V$ with $fg=gf$. Then $f+g$, $f-g$,
 and $fg$ are semisimple, and so is every endomorphism $\sum_{i,j}c_{ij}f^ig^j$ with $c_{ij}\in K$.
 \end{proposition}
 
 \begin{proof}
-\uses{thm:semisimple-endomorphisms, prop:minimal-polynomial-endomorphism, thm:chinese-remainder}
+\uses{thm:semisimple-endomorphisms, prop:minimal-polynomial-endomorphism, thm:chinese-remainder, def:separable-extension, prop:separable-polynomials, thm:adjoining-root}
 We may assume that $V\neq\{0\}$. Let $A$ be the commutative ring of all endomorphisms $\sum_{i,j}c_{ij}f^ig^j$. We show first that $0$ is
 the only nilpotent element of $A$. Let $\mu_f=q_1\cdots q_k$ with distinct irreducible monic $q_i$
 (Theorem~\ref{thm:semisimple-endomorphisms}). By the Chinese remainder theorem (Theorem~\ref{thm:chinese-remainder})
@@ -269,7 +269,7 @@ Theorem~\ref{thm:semisimple-endomorphisms}.
 \end{proof}
 
 \begin{theorem}[Jordan--Chevalley decomposition]\label{thm:jordan-chevalley-decomposition}
-\uses{def:semisimple-endomorphism}
+\uses{def:semisimple-endomorphism, def:separable-extension}
 \source{\cite[Theorem~1 and Corollary~1]{CoutyEsterleZarouf2011}}
 Let $K$ be a perfect field and let $f$ be an endomorphism of a finite-dimensional vector space $V$ over $K$. There are unique endomorphisms
 $d$ and $n$ of $V$ such that $d$ is semisimple, $n$ is nilpotent, $dn=nd$, and
@@ -281,7 +281,7 @@ every subspace that is stable under $f$ is stable under $d$ and $n$.
 \end{theorem}
 
 \begin{proof}
-\uses{def:semisimple-endomorphism, thm:semisimple-endomorphisms, prop:commuting-semisimple-endomorphisms, prop:minimal-polynomial-endomorphism}
+\uses{def:semisimple-endomorphism, thm:semisimple-endomorphisms, prop:commuting-semisimple-endomorphisms, prop:minimal-polynomial-endomorphism, def:separable-extension, prop:separable-polynomials}
 \emph{Existence.} Let $P$ be the product of the distinct irreducible monic factors of $\mu_f$. As in the proof of
 Proposition~\ref{prop:commuting-semisimple-endomorphisms}, $P$ is coprime to $P'$, because $K$ is perfect. Let $A=\{p(f):p\in K[t]\}$, a
 commutative ring, and let $I$ be the ideal of $A$ generated by $P(f)$. If $k$ is at least as large as all exponents in the factorisation of
@@ -326,7 +326,7 @@ $d_1$, we get $d=d_1$ and $n=n_1$.
 \end{proof}
 
 \begin{example}[Two matrices and an endomorphism without a decomposition]\label{ex:jordan-chevalley-examples}
-\uses{thm:diagonalisable-endomorphisms, thm:jordan-chevalley-decomposition, thm:semisimple-endomorphisms, prop:minimal-polynomial-endomorphism, prop:decomposition-triangularisable}
+\uses{thm:diagonalisable-endomorphisms, thm:jordan-chevalley-decomposition, thm:semisimple-endomorphisms, prop:minimal-polynomial-endomorphism, prop:decomposition-triangularisable, def:separable-extension, thm:adjoining-root}
 Let $a,b\in K$, where $K$ is any field. The matrix $A$ with rows $(a,1)$ and $(0,b)$ is upper triangular and has the characteristic polynomial
 $(t-a)(t-b)$. By Proposition~\ref{prop:decomposition-triangularisable} it is in exactly one way a sum $D+N$ of a diagonalisable matrix $D$
 and a nilpotent matrix $N$ with $DN=ND$. If $a\neq b$, then $A$ is diagonalisable, so $D=A$ and $N=0$, and $D$ is not the diagonal matrix with the

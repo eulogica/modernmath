@@ -123,7 +123,7 @@ homomorphism $f$ of associative algebras satisfies $f(ab-ba)=f(a)f(b)-f(b)f(a)$,
 \end{proof}
 
 \begin{example}[Lie algebras of endomorphisms and matrices]\label{ex:linear-lie-algebras}
-\uses{prop:commutator-lie-algebra, def:lie-homomorphism}
+\uses{prop:commutator-lie-algebra, def:lie-homomorphism, def:matrix-trace, prop:trace-of-a-product}
 \source{\cite[Chapter~I, \S~1, no.~2, Example~2]{BourbakiLie1}; \cite[Chapter~I, \S~3, no.~4, Example~1]{BourbakiLie1}}
 For an $R$-module $M$, the algebra $\operatorname{End}_R(M)$ with the commutator as bracket is denoted by $\mathfrak{gl}(M)$. Likewise
 $\mathfrak{gl}_n(R)$ is the Lie algebra of all $n\times n$ matrices over $R$. A choice of basis of a free module $M$ of rank $n$ gives an isomorphism
@@ -132,9 +132,9 @@ $\mathfrak{gl}(M)\cong\mathfrak{gl}_n(R)$. Let $E_{ij}$ be the matrix with entry
 [E_{ij},E_{kl}]=\delta_{jk}E_{il}-\delta_{li}E_{kj}.
 \]
 \begin{enumerate}
-\item The \emph{special linear} Lie algebra $\mathfrak{sl}_n(R)$ consists of the matrices of trace $0$. Since $\operatorname{tr}(xy)=\operatorname{tr}(yx)$,
-every bracket of $\mathfrak{gl}_n(R)$ has trace $0$, so $\mathfrak{sl}_n(R)$ is an ideal of $\mathfrak{gl}_n(R)$. If $n\geq2$ and $R\neq0$, it is not abelian,
-because $[E_{12},E_{21}]=E_{11}-E_{22}\neq0$.
+\item The \emph{special linear} Lie algebra $\mathfrak{sl}_n(R)$ consists of the matrices of trace $0$. Since $\operatorname{tr}(xy)=\operatorname{tr}(yx)$ by
+  Proposition~\ref{prop:trace-of-a-product}, every bracket of $\mathfrak{gl}_n(R)$ has trace $0$, so $\mathfrak{sl}_n(R)$ is an ideal of $\mathfrak{gl}_n(R)$. If
+  $n\geq2$ and $R\neq0$, it is not abelian, because $[E_{12},E_{21}]=E_{11}-E_{22}\neq0$.
 \item The module $\mathfrak{sl}_2(R)$ is free with the basis $e=E_{12}$, $h=E_{11}-E_{22}$, $f=E_{21}$, and
 \[
 [h,e]=2e,\qquad[h,f]=-2f,\qquad[e,f]=h.

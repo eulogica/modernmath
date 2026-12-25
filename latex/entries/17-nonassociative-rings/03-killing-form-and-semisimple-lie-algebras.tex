@@ -26,10 +26,10 @@ Example~\ref{ex:lie-semisimple-characteristic-2}: matrices of trace $0$, and two
 
 \paragraph{Conventions.} As on Page~\ref{sec:lie-algebras}, $R$ is a commutative ring with $1$, and $K$ is a field. The hypotheses on the characteristic of $K$ are
 stated in each result. We write $\operatorname{tr}$ for the trace of an endomorphism of a free module of finite rank, which is the trace of its matrix in
-any basis.
+any basis (Definition~\ref{def:characteristic-polynomial}).
 
 \begin{definition}[Invariant forms, trace forms, and the Killing form]\label{def:killing-form}
-\uses{def:lie-module, prop:lie-representation, prop:adjoint-representation}
+\uses{def:lie-module, prop:lie-representation, prop:adjoint-representation, def:bilinear-form, def:characteristic-polynomial}
 \source{\cite[Chapter~I, \S~3, no.~6, formula~(13) and Definition~4]{BourbakiLie1}; \cite[Chapter~II, Section~2]{Serre1987Lie};
 \cite[p.~123]{Kaplansky1963Lie}}
 Let $L$ be a Lie algebra over $R$. A symmetric bilinear form $B\colon L\times L\to R$ is \emph{invariant} if $B([x,y],z)=B(x,[y,z])$ for all $x,y,z\in L$. For a
@@ -44,8 +44,11 @@ If $L$ is free of finite rank over $R$, then the trace form of the adjoint modul
 that $\kappa(x,y)=\operatorname{tr}(\operatorname{ad}x\operatorname{ad}y)$.
 \end{definition}
 
+If $R$ is a field, then $I^\perp$ is the orthogonal complement of Definition~\ref{def:bilinear-orthogonal-complement}, and $B$ is non-degenerate if and only if it is
+nondegenerate in the sense of Definition~\ref{def:nondegenerate-bilinear-form}, because $L^\perp$ is the radical of $B$.
+
 \begin{proposition}[Properties of trace forms]\label{prop:trace-form}
-\uses{def:killing-form, def:lie-lower-central-series, prop:lie-base-change}
+\uses{def:killing-form, def:lie-lower-central-series, prop:lie-base-change, def:bilinear-form, def:dimension}
 \source{\cite[Chapter~I, \S~3, no.~6, Propositions~7 and~8]{BourbakiLie1}; \cite[Chapter~I, \S~3, no.~8]{BourbakiLie1}; \cite[Chapter~I, \S~4, no.~1,
 Corollary~2]{BourbakiLie1}; \cite[Chapter~II, Section~2, Lemma]{Serre1987Lie}}
 Let $L$ be a Lie algebra over $R$, and let $M$ be an $L$-module that is free of finite rank over $R$.
@@ -60,20 +63,21 @@ non-degenerate.
 \end{proposition}
 
 \begin{proof}
-\uses{prop:lie-nilpotent, prop:lie-bracket-identities}
-Let $a,b,c\in\operatorname{End}_R(M)$. Then $\operatorname{tr}(ab)=\operatorname{tr}(ba)$, so $\operatorname{tr}(bac)=\operatorname{tr}(acb)$, and
+\uses{prop:lie-nilpotent, prop:lie-bracket-identities, def:characteristic-polynomial, prop:trace-of-a-product, prop:gram-matrix, thm:nondegenerate-bilinear-forms, prop:nilpotent-endomorphisms}
+Let $a,b,c\in\operatorname{End}_R(M)$. Then $\operatorname{tr}(ab)=\operatorname{tr}(ba)$ by Proposition~\ref{prop:trace-of-a-product}, so
+$\operatorname{tr}(bac)=\operatorname{tr}(acb)$, and
 \[
 \operatorname{tr}((ab-ba)c)=\operatorname{tr}(abc)-\operatorname{tr}(acb)=\operatorname{tr}(a(bc-cb)).
 \]
 This gives (1). For (2) let $x\in I^\perp$, $y\in L$, and $z\in I$. Then $[y,z]\in I$, so $B([x,y],z)=B(x,[y,z])=0$. Hence $[x,y]\in I^\perp$. For (3), let
 $(m_i)$ be a basis of $M$ over $R$. The elements $s\otimes x$ and $t\otimes y$ act on $S\otimes_RM$ in the basis $(1\otimes m_i)$ by the images of the matrices of $x$ and $y$,
-multiplied by $s$ and $t$. The form on $L$ is non-degenerate if and only if its matrix in a basis of $L$ has a non-zero determinant. The form on $F\otimes_KL$
-has the same matrix. For (4), if $L^kM=0$, then $(\rho(x)\rho(y))^k=0$ by Proposition~\ref{prop:lie-nilpotent}(1), and a nilpotent endomorphism of a vector space
-of finite dimension has trace $0$.
+multiplied by $s$ and $t$. The form on $L$ is non-degenerate if and only if its matrix in a basis of $L$ has a non-zero determinant
+(Theorem~\ref{thm:nondegenerate-bilinear-forms}). The form on $F\otimes_KL$ has the same matrix. For (4), if $L^kM=0$, then $(\rho(x)\rho(y))^k=0$ by
+Proposition~\ref{prop:lie-nilpotent}(1), and a nilpotent endomorphism of a vector space of finite dimension has trace $0$ by Proposition~\ref{prop:nilpotent-endomorphisms}.
 \end{proof}
 
 \begin{proposition}[Killing form of an ideal]\label{prop:killing-form-ideal}
-\uses{def:killing-form, def:lie-lower-central-series, prop:lie-ideal-bracket}
+\uses{def:killing-form, def:lie-lower-central-series, prop:lie-ideal-bracket, def:dimension}
 \source{\cite[Chapter~I, \S~3, no.~6, Proposition~9]{BourbakiLie1}; \cite[Chapter~I, \S~4, no.~4, Proposition~6]{BourbakiLie1}}
 Let $L$ be a Lie algebra of finite dimension over $K$, and let $I$ be an ideal of $L$.
 \begin{enumerate}
@@ -83,18 +87,20 @@ Let $L$ be a Lie algebra of finite dimension over $K$, and let $I$ be an ideal o
 \end{proposition}
 
 \begin{proof}
-If an endomorphism $a$ of $L$ maps a subspace $U$ into itself, then $\operatorname{tr}a$ is the sum of the traces of the endomorphisms of $U$ and $L/U$ induced by $a$. In (1)
-the endomorphism $a=\operatorname{ad}x\operatorname{ad}y$ maps $L$ into $I$. So it induces $0$ on $L/I$, and its trace is that of its restriction to $I$, which is $\kappa_I(x,y)$. In (2) the
+\uses{def:killing-form, def:lie-lower-central-series, prop:lie-ideal-bracket, def:characteristic-polynomial, prop:characteristic-polynomial, prop:nilpotent-endomorphisms}
+If an endomorphism $a$ of $L$ maps a subspace $U$ into itself, then $\operatorname{tr}a$ is the sum of the traces of the endomorphisms of $U$ and $L/U$ induced by $a$,
+by Proposition~\ref{prop:characteristic-polynomial}(4) and~(1). In (1) the endomorphism $a=\operatorname{ad}x\operatorname{ad}y$ maps $L$ into $I$. So it induces $0$ on
+$L/I$, and its trace is that of its restriction to $I$, which is $\kappa_I(x,y)$. In (2) the
 terms $C^k(I)$ of the lower central series of $I$ are ideals of $L$ by Proposition~\ref{prop:lie-ideal-bracket}(2). Let $a=\operatorname{ad}x\operatorname{ad}y$ with $x\in I$ and $y\in L$.
 Then $a(L)\subseteq I=C^0(I)$, and
 \[
 a(C^k(I))\subseteq[x,C^k(I)]\subseteq C^{k+1}(I)\qquad\text{for all }k.
 \]
-So $a$ is nilpotent, and $\operatorname{tr}a=0$.
+So $a$ is nilpotent, and $\operatorname{tr}a=0$ by Proposition~\ref{prop:nilpotent-endomorphisms}.
 \end{proof}
 
 \begin{lemma}[Nilpotence by traces]\label{lem:cartan-trace}
-\uses{ex:linear-lie-algebras}
+\uses{ex:linear-lie-algebras, def:algebraically-closed, def:dimension, def:characteristic-polynomial, prop:nilpotent-endomorphisms}
 \source{\cite[Chapter~I, \S~5, no.~4, Lemma~3]{BourbakiLie1}}
 Let $K$ be an algebraically closed field of characteristic $0$, let $V$ be a vector space of finite dimension over $K$, let $A\subseteq B$ be subspaces of $\mathfrak{gl}(V)$, and let
 \[
@@ -104,22 +110,25 @@ If $z\in T$ and $\operatorname{tr}(zu)=0$ for all $u\in T$, then $z$ is nilpoten
 \end{lemma}
 
 \begin{proof}
-We may assume that $V\neq0$. Let $\lambda_1,\dots,\lambda_m$ be the distinct eigenvalues of $z$, and let $V=\bigoplus_iV_i$ be the decomposition of $V$ into the generalised eigenspaces of $z$,
-so that $z-\lambda_i$ is nilpotent on $V_i$. Let $E$ be the subspace of the vector space $K$ over $\mathbb{Q}$ that is spanned by $\lambda_1,\dots,\lambda_m$. We have to show that $E=0$.
+\uses{ex:linear-lie-algebras, def:eigenvalue, def:generalised-eigenspace, thm:triangularisable-endomorphisms, prop:generalised-eigenspaces, thm:chinese-remainder, cor:trace-determinant-eigenvalues, thm:existence-of-bases, prop:linear-maps-on-a-basis}
+We may assume that $V\neq0$. Let $\lambda_1,\dots,\lambda_m$ be the distinct eigenvalues of $z$, and let $V=\bigoplus_iV_i$ be the decomposition of $V$ into the
+generalised eigenspaces of $z$ (Theorem~\ref{thm:triangularisable-endomorphisms}), so that $z-\lambda_i$ is nilpotent on $V_i$. Let $E$ be the subspace of the vector
+space $K$ over $\mathbb{Q}$ that is spanned by $\lambda_1,\dots,\lambda_m$. We have to show that $E=0$.
 For this let $f\colon E\to\mathbb{Q}$ be a $\mathbb{Q}$-linear map, and let $u$ be the endomorphism of $V$ that acts on $V_i$ as multiplication by $f(\lambda_i)$ for each $i$. We claim that
 $u\in T$.
 
 The space $\mathfrak{gl}(V)$ is the direct sum of the subspaces $H_{ij}=\operatorname{Hom}_K(V_j,V_i)$. On $H_{ij}$ the map $\operatorname{ad}z-(\lambda_i-\lambda_j)$ is
 $b\mapsto(z-\lambda_i)b-b(z-\lambda_j)$. This is a difference of two commuting nilpotent maps, so it is nilpotent. The map $\operatorname{ad}u$ acts on $H_{ij}$ as multiplication
 by $f(\lambda_i)-f(\lambda_j)=f(\lambda_i-\lambda_j)$. Let $\mu_1,\dots,\mu_r$ be the distinct elements among the differences $\lambda_i-\lambda_j$, and let $N$ be so large that
-$(\operatorname{ad}z-(\lambda_i-\lambda_j))^N=0$ on $H_{ij}$ for all $i$ and $j$. The polynomials $(X-\mu_k)^N$ are pairwise coprime. By the Chinese remainder theorem there is a polynomial $q\in K[X]$ with
+$(\operatorname{ad}z-(\lambda_i-\lambda_j))^N=0$ on $H_{ij}$ for all $i$ and $j$. The polynomials $(X-\mu_k)^N$ are pairwise coprime. By the Chinese remainder theorem
+(Theorem~\ref{thm:chinese-remainder}) there is a polynomial $q\in K[X]$ with
 \[
 q\equiv f(\mu_k)\pmod{(X-\mu_k)^N}\qquad\text{for }k=1,\dots,r.
 \]
 Then $\operatorname{ad}u=q(\operatorname{ad}z)$ on each $H_{ij}$, and so on $\mathfrak{gl}(V)$. One of the $\mu_k$ is $0$, and $f(0)=0$, so $X$ divides $q$. Since
 $(\operatorname{ad}z)(B)\subseteq A\subseteq B$, it follows that $(\operatorname{ad}u)(B)\subseteq A$. This proves the claim.
 
-On $V_i$ the only eigenvalue of $zu$ is $\lambda_if(\lambda_i)$. So
+On $V_i$ the only eigenvalue of $zu$ is $\lambda_if(\lambda_i)$. So by Corollary~\ref{cor:trace-determinant-eigenvalues}
 \[
 0=\operatorname{tr}(zu)=\sum_i\dim(V_i)f(\lambda_i)\lambda_i.
 \]
@@ -129,7 +138,7 @@ $0$ is the only eigenvalue of $z$, and $z$ is nilpotent.
 \end{proof}
 
 \begin{theorem}[Cartan's criterion for solvability]\label{thm:cartan-solvability}
-\uses{def:killing-form, def:lie-derived-series}
+\uses{def:killing-form, def:lie-derived-series, def:dimension}
 \source{\cite[Chapter~I, \S~5, no.~4, Theorem~2]{BourbakiLie1}; \cite[Chapter~I, \S~5, no.~5, Corollary~1]{BourbakiLie1}; \cite[Chapter~I, Section~8,
 Theorem~4]{Serre1987Lie}; \cite[Theorem~II]{Kaplansky1963Lie}}
 Let $K$ be a field of characteristic $0$, and let $L$ be a Lie algebra over $K$.
@@ -141,11 +150,12 @@ this case every element of $[L,L]$ acts nilpotently on $V$.
 \end{theorem}
 
 \begin{proof}
-\uses{lem:cartan-trace, prop:trace-form, prop:lie-solvable-permanence, prop:lie-base-change, cor:engel-ad, cor:lie-flag, prop:lie-nilpotent, prop:adjoint-representation, ex:triangular-lie-algebras, prop:lie-quotient}
-In (1) we may replace $L$ by its image, so let $L\subseteq\mathfrak{gl}(V)$. Let $F$ be an algebraic closure of $K$. The Lie algebra $L_F=F\otimes_KL$ is a subalgebra of
-$\mathfrak{gl}(F\otimes_KV)$, its derived ideal is $F\otimes_K[L,L]$ by Proposition~\ref{prop:lie-base-change}(3), and it is solvable if and only if $L$ is solvable by
-Proposition~\ref{prop:lie-solvable-permanence}(5). By Proposition~\ref{prop:trace-form}(3) the condition on the trace form holds for $L$ if and only if it holds for
-$L_F$. An element of $L$ is nilpotent if and only if its extension to $F\otimes_KV$ is nilpotent. So we may assume that $K$ is algebraically closed.
+\uses{lem:cartan-trace, prop:trace-form, prop:lie-solvable-permanence, prop:lie-base-change, cor:engel-ad, cor:lie-flag, prop:lie-nilpotent, prop:adjoint-representation, ex:triangular-lie-algebras, prop:lie-quotient, def:characteristic-polynomial, thm:algebraic-closure-existence}
+In (1) we may replace $L$ by its image, so let $L\subseteq\mathfrak{gl}(V)$. Let $F$ be an algebraic closure of $K$ (Theorem~\ref{thm:algebraic-closure-existence}). The
+Lie algebra $L_F=F\otimes_KL$ is a subalgebra of $\mathfrak{gl}(F\otimes_KV)$, its derived ideal is $F\otimes_K[L,L]$ by Proposition~\ref{prop:lie-base-change}(3), and
+it is solvable if and only if $L$ is solvable by Proposition~\ref{prop:lie-solvable-permanence}(5). By Proposition~\ref{prop:trace-form}(3) the condition on the trace
+form holds for $L$ if and only if it holds for $L_F$. An element of $L$ is nilpotent if and only if its extension to $F\otimes_KV$ is nilpotent. So we may assume that
+$K$ is algebraically closed.
 
 Suppose that $\operatorname{tr}(xy)=0$ for all $x\in[L,L]$ and $y\in L$. We apply Lemma~\ref{lem:cartan-trace} with $A=[L,L]$ and $B=L$. Then $L\subseteq T$. Let $z\in[L,L]$, say
 $z=\sum_i[x_i,y_i]$ with $x_i,y_i\in L$. For $u\in T$ we have $[y_i,u]\in[L,L]$, and as in the proof of Proposition~\ref{prop:trace-form}(1)
@@ -213,7 +223,7 @@ contains none of the $I_s$, so it is $0$ by (1), and $\operatorname{rad}L=0$ by 
 \end{proof}
 
 \begin{theorem}[Decomposition by an invariant form]\label{thm:invariant-form-decomposition}
-\uses{def:semisimple-lie-algebra, def:killing-form, prop:trace-form}
+\uses{def:semisimple-lie-algebra, def:killing-form, prop:trace-form, def:bilinear-form, def:dimension}
 \source{\cite[Chapter~I, \S~3, no.~6, Proposition~7]{BourbakiLie1}; \cite[Chapter~II, Section~3, Theorem~3]{Serre1987Lie}; \cite[p.~123]{Kaplansky1963Lie}}
 Let $L$ be a Lie algebra of finite dimension over a field $K$ of any characteristic. Suppose that there is a non-degenerate invariant symmetric bilinear form $B$ on $L$,
 and that $0$ is the only ideal of $L$ that is abelian. Then $L=I\oplus I^\perp$ for every ideal $I$ of $L$, and $L$ is semisimple. Different minimal non-zero ideals of $L$ are
@@ -221,10 +231,10 @@ orthogonal for $B$.
 \end{theorem}
 
 \begin{proof}
-\uses{prop:lie-direct-sum, prop:semisimple-lie-ideals}
+\uses{prop:lie-direct-sum, prop:semisimple-lie-ideals, thm:bilinear-orthogonal-complement, cor:dimension-formulas}
 Let $I$ be an ideal. Then $I^\perp$ is an ideal by Proposition~\ref{prop:trace-form}(2), and so is $J=I\cap I^\perp$. For $x,y\in J$ and $z\in L$ we have $[y,z]\in I$ and
-$x\in I^\perp$, so $B([x,y],z)=B(x,[y,z])=0$. Since $B$ is non-degenerate, $[x,y]=0$. So $J$ is abelian, and $J=0$. Since $\dim I+\dim I^\perp=\dim L$, it follows that
-$L=I\oplus I^\perp$.
+$x\in I^\perp$, so $B([x,y],z)=B(x,[y,z])=0$. Since $B$ is non-degenerate, $[x,y]=0$. So $J$ is abelian, and $J=0$. Since $\dim I+\dim I^\perp=\dim L$ by
+Theorem~\ref{thm:bilinear-orthogonal-complement}(3), it follows that $L=I\oplus I^\perp$.
 
 We show that $L$ is semisimple by induction on $\dim L$. If $L\neq0$, let $I$ be a minimal non-zero ideal of $L$. By Proposition~\ref{prop:lie-direct-sum}(2) every ideal of the
 Lie algebra $I$ or of the Lie algebra $I^\perp$ is an ideal of $L$. So $I$ has only the ideals $0$ and $I$, and it is not abelian by hypothesis. Hence $I$ is simple. The Lie
@@ -234,7 +244,7 @@ $[I',I]\subseteq I\cap I'=0$ by Proposition~\ref{prop:semisimple-lie-ideals}, so
 \end{proof}
 
 \begin{corollary}[Non-degenerate Killing form]\label{cor:killing-nondegenerate}
-\uses{def:semisimple-lie-algebra, def:killing-form}
+\uses{def:semisimple-lie-algebra, def:killing-form, def:dimension}
 \source{\cite[Chapter~I, \S~6, no.~1, Theorem~1]{BourbakiLie1}; \cite[p.~123]{Kaplansky1963Lie}}
 Let $L$ be a Lie algebra of finite dimension over a field $K$ of any characteristic. If the Killing form of $L$ is non-degenerate, then $0$ is the only abelian ideal of $L$, and
 $L$ is semisimple. Moreover $L=I\oplus I^\perp$ for every ideal $I$ of $L$, and the Killing form of $I$ is non-degenerate.
@@ -248,7 +258,7 @@ $\kappa_I$.
 \end{proof}
 
 \begin{theorem}[Cartan's criterion for semisimplicity]\label{thm:cartan-semisimplicity}
-\uses{def:semisimple-lie-algebra, def:killing-form, def:lie-radical}
+\uses{def:semisimple-lie-algebra, def:killing-form, def:lie-radical, def:dimension}
 \source{\cite[Chapter~I, \S~6, no.~1, Theorem~1]{BourbakiLie1}; \cite[Chapter~I, \S~6, no.~2, Proposition~2]{BourbakiLie1}; \cite[Chapter~II, Section~2, Theorem~2, and
 Section~3, Theorem~4]{Serre1987Lie}; \cite[p.~123]{Kaplansky1963Lie}}
 Let $L$ be a Lie algebra of finite dimension over a field $K$ of characteristic $0$. The following conditions are equivalent:
@@ -269,7 +279,7 @@ $N$ is solvable by Theorem~\ref{thm:cartan-solvability}(2), and $N\subseteq\oper
 \end{proof}
 
 \begin{corollary}[Radical, quotients, and extension of the field]\label{cor:semisimple-quotient}
-\uses{def:semisimple-lie-algebra, def:lie-radical, prop:lie-quotient, prop:lie-base-change}
+\uses{def:semisimple-lie-algebra, def:lie-radical, prop:lie-quotient, prop:lie-base-change, def:dimension}
 \source{\cite[Chapter~I, \S~5, no.~6, and \S~6, no.~10]{BourbakiLie1}; \cite[Chapter~II, Section~1, Theorem~1(a)]{Serre1987Lie}}
 Let $L$ be a Lie algebra of finite dimension over a field $K$ of characteristic $0$, and let $F$ be an extension field of $K$.
 \begin{enumerate}
@@ -288,7 +298,7 @@ $0$.
 \end{proof}
 
 \begin{theorem}[Derivations are inner]\label{thm:derivations-inner}
-\uses{prop:lie-derivations, def:killing-form}
+\uses{prop:lie-derivations, def:killing-form, def:dimension}
 \source{\cite[Chapter~I, \S~6, no.~1, Corollary~3]{BourbakiLie1}; \cite[Chapter~II, Section~4, Theorem~5]{Serre1987Lie}}
 Let $L$ be a Lie algebra of finite dimension over a field $K$ of any characteristic, and suppose that the Killing form of $L$ is non-degenerate. Then
 $\operatorname{ad}\colon L\to\operatorname{Der}(L)$ is an isomorphism of Lie algebras. In particular, every derivation of $L$ is inner. If $K$ has characteristic $0$, this holds for all
@@ -296,11 +306,12 @@ semisimple Lie algebras $L$ of finite dimension over $K$.
 \end{theorem}
 
 \begin{proof}
-\uses{cor:killing-nondegenerate, prop:adjoint-representation, prop:trace-form, thm:cartan-semisimplicity}
+\uses{cor:killing-nondegenerate, prop:adjoint-representation, prop:trace-form, thm:cartan-semisimplicity, def:characteristic-polynomial, thm:nondegenerate-bilinear-forms}
 The kernel of $\operatorname{ad}$ is the abelian ideal $Z(L)$, which is $0$ by Corollary~\ref{cor:killing-nondegenerate}. Let $D$ be a derivation of $L$. The map
-$y\mapsto\operatorname{tr}(D\operatorname{ad}y)$ is a linear form on $L$. Since $\kappa$ is non-degenerate, there is $x\in L$ with
-$\operatorname{tr}(D\operatorname{ad}y)=\kappa(x,y)$ for all $y\in L$. Let $E=D-\operatorname{ad}x$. This is a derivation, and $\operatorname{tr}(E\operatorname{ad}y)=0$ for all $y\in L$. By
-Proposition~\ref{prop:lie-derivations}(2) we have $\operatorname{ad}(Ey)=[E,\operatorname{ad}y]$. So for all $y,z\in L$
+$y\mapsto\operatorname{tr}(D\operatorname{ad}y)$ is a linear form on $L$. Since $\kappa$ is non-degenerate, by Theorem~\ref{thm:nondegenerate-bilinear-forms}(5) there is
+$x\in L$ with $\operatorname{tr}(D\operatorname{ad}y)=\kappa(x,y)$ for all $y\in L$. Let $E=D-\operatorname{ad}x$. This is a derivation, and
+$\operatorname{tr}(E\operatorname{ad}y)=0$ for all $y\in L$. By Proposition~\ref{prop:lie-derivations}(2) we have $\operatorname{ad}(Ey)=[E,\operatorname{ad}y]$. So for
+all $y,z\in L$
 \[
 \kappa(Ey,z)=\operatorname{tr}([E,\operatorname{ad}y]\operatorname{ad}z)=\operatorname{tr}(E[\operatorname{ad}y,\operatorname{ad}z])=\operatorname{tr}(E\operatorname{ad}[y,z])=0.
 \]
@@ -308,7 +319,7 @@ Hence $Ey=0$ for all $y$, and $D=\operatorname{ad}x$. The last claim follows fro
 \end{proof}
 
 \begin{proposition}[Faithful irreducible modules]\label{prop:irreducible-lie-criterion}
-\uses{def:lie-module, def:lie-radical, def:lie-center, def:semisimple-lie-algebra}
+\uses{def:lie-module, def:lie-radical, def:lie-center, def:semisimple-lie-algebra, def:dimension, def:algebraically-closed, def:characteristic-polynomial}
 \source{\cite[Chapter~I, \S~6, no.~4, Proposition~5]{BourbakiLie1}}
 Let $K$ be an algebraically closed field of characteristic $0$, and let $L$ be a Lie algebra over $K$ that has a faithful irreducible module $V$ of finite dimension over $K$.
 \begin{enumerate}
@@ -327,7 +338,7 @@ $\lambda$. Then $0=\dim(V)\lambda$, so $\lambda=0$, and $x=0$. By Theorem~\ref{t
 \end{proof}
 
 \begin{example}[Matrices of trace zero]\label{ex:special-linear-lie-algebra}
-\uses{ex:linear-lie-algebras, def:killing-form, prop:killing-form-ideal, def:semisimple-lie-algebra}
+\uses{ex:linear-lie-algebras, def:killing-form, prop:killing-form-ideal, def:semisimple-lie-algebra, def:matrix-trace, prop:trace-of-a-product, def:characteristic-polynomial, def:bilinear-form, def:determinant}
 \source{\cite[Chapter~I, \S~6, no.~7]{BourbakiLie1}; \cite[Chapter~I, \S~6, Exercise~24]{BourbakiLie1}; \cite[Chapter~II, Section~3]{Serre1987Lie}}
 Let $K$ be a field of any characteristic, and let $n\geq1$.
 \begin{enumerate}
@@ -354,7 +365,7 @@ all $E_{kk}-E_{ll}=[E_{kl},E_{lk}]$, and $J=\mathfrak{sl}_n(K)$. This algebra is
 \end{example}
 
 \begin{example}[Matrices modulo scalar matrices in characteristic $p$]\label{ex:lie-semisimple-characteristic-p}
-\uses{ex:linear-lie-algebras, ex:special-linear-lie-algebra, prop:lie-quotient, def:killing-form, prop:trivial-radical, prop:semisimple-lie-ideals, cor:killing-nondegenerate}
+\uses{ex:linear-lie-algebras, ex:special-linear-lie-algebra, prop:lie-quotient, def:killing-form, prop:trivial-radical, prop:semisimple-lie-ideals, cor:killing-nondegenerate, def:matrix-trace, def:characteristic-polynomial, prop:characteristic-polynomial}
 \source{\cite[pp.~129--130]{Kaplansky1963Lie}; \cite[Chapter~I, \S~6, Exercise~24]{BourbakiLie1}}
 Let $K$ be a field of characteristic $p\geq3$. The scalar matrices $K1$ form an ideal of $\mathfrak{gl}_p(K)$, and they are contained in $\mathfrak{sl}_p(K)$, because $\operatorname{tr}(1)=p=0$. Let
 $G=\mathfrak{gl}_p(K)/K1$ and $S=\mathfrak{sl}_p(K)/K1$.
@@ -374,7 +385,7 @@ $\mathfrak{sl}_2(K)/K1$ is abelian, and $\mathfrak{gl}_2(K)/K1$ is solvable.
 \end{example}
 
 \begin{example}[The vector product in characteristic $2$]\label{ex:lie-semisimple-characteristic-2}
-\uses{ex:cross-product, def:killing-form, def:semisimple-lie-algebra, prop:adjoint-representation, prop:lie-derivations, prop:trivial-radical, prop:semisimple-lie-ideals}
+\uses{ex:cross-product, def:killing-form, def:semisimple-lie-algebra, prop:adjoint-representation, prop:lie-derivations, prop:trivial-radical, prop:semisimple-lie-ideals, def:characteristic-polynomial}
 \source{\cite[Chapter~I, \S~6, Exercise~23]{BourbakiLie1} (for (1) to (3))}
 Let $K$ be a field, let $S=K^3$ with the bracket $[x,y]=x\times y$ of Example~\ref{ex:cross-product}, and let $e_1,e_2,e_3$ be the standard basis of $K^3$. Then
 $e_1\times e_2=e_3$, $e_2\times e_3=e_1$, and $e_3\times e_1=e_2$.
@@ -401,7 +412,7 @@ and $\operatorname{rad}L=0$ by Proposition~\ref{prop:trivial-radical}.
 \end{example}
 
 \begin{remark}[The word semisimple]\label{rem:lie-semisimple-terminology}
-\uses{def:semisimple-lie-algebra, def:killing-form, thm:cartan-semisimplicity, ex:lie-semisimple-characteristic-p, ex:lie-semisimple-characteristic-2, ex:special-linear-lie-algebra, rem:semisimple-terminology}
+\uses{def:semisimple-lie-algebra, def:killing-form, thm:cartan-semisimplicity, ex:lie-semisimple-characteristic-p, ex:lie-semisimple-characteristic-2, ex:special-linear-lie-algebra, rem:semisimple-terminology, def:dimension, prop:gram-matrix, cor:invertible-matrices}
 \source{\cite[Chapter~I, \S~6, no.~1, Definition~1]{BourbakiLie1}; \cite[Chapter~II, Section~1, Definition~1]{Serre1987Lie}; \cite[pp.~123 and~129]{Kaplansky1963Lie}}
 A semisimple Lie algebra is often defined as a Lie algebra $L$ of finite dimension over a field with $\operatorname{rad}L=0$. In characteristic $0$ this is the same as in
 Definition~\ref{def:semisimple-lie-algebra}, by Theorem~\ref{thm:cartan-semisimplicity}. In general, for a Lie algebra $L$ of finite dimension over a field, we have the implications
@@ -410,7 +421,8 @@ Definition~\ref{def:semisimple-lie-algebra}, by Theorem~\ref{thm:cartan-semisimp
 \]
 and neither of them can be reversed in characteristic $p>0$. This is shown by Example~\ref{ex:lie-semisimple-characteristic-p} for $p\geq3$ and by
 Example~\ref{ex:lie-semisimple-characteristic-2} for $p=2$. Over a ring that is not a field the notions may differ also in characteristic $0$. For example, the Killing form of
-$L=\mathfrak{sl}_2(\mathbb{Z})$ has the determinant $-128$, so $L^\perp=0$. Since $L$ is contained in the simple Lie algebra $\mathfrak{sl}_2(\mathbb{Q})$, and an abelian ideal of $L$ spans an abelian ideal there,
+$L=\mathfrak{sl}_2(\mathbb{Z})$ has the determinant $-128$, so $L^\perp=0$ by Corollary~\ref{cor:invertible-matrices}(2). Since $L$ is contained in the simple Lie
+algebra $\mathfrak{sl}_2(\mathbb{Q})$, and an abelian ideal of $L$ spans an abelian ideal there,
 $\operatorname{rad}L=0$. But $L$ is not semisimple, because it has no minimal non-zero ideals: every non-zero ideal $I$ contains the smaller ideal $2I\neq0$. The situation for rings is
 similar. There the ring is called semisimple if it is a direct sum of simple modules, and J-semisimple if its radical is zero (Remark~\ref{rem:semisimple-terminology}).
 \end{remark}

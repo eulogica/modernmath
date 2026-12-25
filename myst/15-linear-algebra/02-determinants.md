@@ -6,7 +6,7 @@ columns it is linear in each of them, vanishes when two of them are equal, and h
 determine it. For a matrix with two rows and two columns it is $a_{11}a_{22}-a_{12}a_{21}$. For example, the matrix with rows $(1,2)$ and
 $(3,4)$ has determinant $-2$; it is invertible over the rational numbers, where $-2$ has an inverse, but not over the integers.
 
-This page contains the definition of multilinear and alternating maps ({prf:ref}`def-alternating-map`), with the effect of
+This page contains the definition of multilinear and alternating maps ({prf:ref}`def-alternating-multilinear-map`), with the effect of
 operations on their arguments ({prf:ref}`prop-alternating-maps`); the definition of the determinant by the Leibniz formula
 ({prf:ref}`def-determinant`) and the determinant of the transpose ({prf:ref}`prop-determinant-transpose`); the description of
 all alternating maps in $n$ variables on a module with a basis of $n$ elements ({prf:ref}`thm-determinant-alternating-form`); the
@@ -29,19 +29,21 @@ element of $M$ is in exactly one way a sum $\sum_{i\in I}r_ic_i$ with $r_i\in R$
 vector space this means that they are distinct and that their set is a basis in the sense of {prf:ref}`def-vector-space-basis`.
 
 The set of permutations of $\{1,\dots,n\}$ is $S_n$. The *sign* of $\sigma\in S_n$ is $\operatorname{sgn}(\sigma)=(-1)^k$, where $k$ is the
-number of pairs $i<j$ with $\sigma(i)>\sigma(j)$. We use that
-$\operatorname{sgn}(\sigma\tau)=\operatorname{sgn}(\sigma)\operatorname{sgn}(\tau)$, that a transposition, which interchanges two elements
-and fixes the others, has sign $-1$, and that every permutation is a product of transpositions.
+number of pairs $i<j$ with $\sigma(i)>\sigma(j)$. For $n\geq1$ this is the sign of {prf:ref}`def-alternating-group`, because $k$ is the
+number of the negative factors in the product there. As is shown after that definition,
+$\operatorname{sgn}(\sigma\tau)=\operatorname{sgn}(\sigma)\operatorname{sgn}(\tau)$, and a transposition, which interchanges two elements
+and fixes the others, has sign $-1$. Every permutation is a product of transpositions ({prf:ref}`prop-alternating-generators`(1)).
 
 :::{prf:definition} Multilinear and alternating maps
-:label: def-alternating-map
+:label: def-alternating-multilinear-map
 
 Let $M$ and $N$ be modules. A map $f\colon M^n\to N$ is *multilinear* if it is linear in each of its $n$ variables when the other
 variables are fixed. A multilinear map $f$ is *alternating* if $f(v_1,\dots,v_n)=0$ whenever $v_i=v_j$ for two indices $i\neq j$. If
 $N=R$, then $f$ is called a multilinear *form*, or an alternating form, on $M$.
 :::
 
-If $n=0$, then $M^n$ has one element, and every map $M^0\to N$ is alternating.
+If $n=0$, then $M^n$ has one element, and every map $M^0\to N$ is alternating. The alternating maps
+between normed spaces are treated on [](#sec-bounded-alternating-maps).
 
 :::{prf:proposition} Operations on the arguments of an alternating map
 :label: prop-alternating-maps

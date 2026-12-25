@@ -29,10 +29,9 @@ all $v_i$ are zero, that is, if the sum of the $V_i$ is direct. Polynomials $p,q
 $ap+bq=1$. Every nonconstant polynomial is a product of irreducible polynomials, which are unique up to order and constant factors, and
 polynomials without a common irreducible factor are coprime.
 
-The field $K$ is *perfect* if every irreducible polynomial $q\in K[t]$ is coprime to its derivative $q'$. If this fails for $q$, then
-$q$ divides $q'$, whose degree is smaller, so $q'=0$. Hence fields of characteristic $0$ and algebraically closed fields are perfect. Finite
-fields are perfect as well: in characteristic $p$ the condition $q'=0$ means that $q=\sum_ia_it^{pi}$. The map $x\mapsto x^p$ is injective,
-hence surjective on a finite field, so $a_i=b_i^p$ for some $b_i$, and $q=(\sum_ib_it^i)^p$ is not irreducible.
+Perfect fields are defined in {prf:ref}`def-separable-extension`(2). Fields of characteristic $0$, algebraically closed fields, and
+finite fields are perfect ({prf:ref}`thm-perfect-fields`(1) and (2)). If $K$ is perfect, then every irreducible polynomial $q\in K[t]$ is
+separable, that is, coprime to its derivative $q'$ ({prf:ref}`prop-separable-polynomials`(1)).
 
 :::{prf:proposition} Kernels of coprime polynomials
 :label: prop-kernels-of-coprime-polynomials
@@ -216,9 +215,9 @@ Let $V$ have finite dimension.
 (1) Let $\mu_f=q_1\cdots q_k$ with distinct irreducible monic polynomials $q_i$, and let $U$ be stable under $f$. By
 {prf:ref}`prop-kernels-of-coprime-polynomials` $V$ is the direct sum of the spaces $V_i=\ker q_i(f)$, and the maps that send $v$ to
 its components are polynomials in $f$. So they map $U$ into itself, and $U$ is the direct sum of the spaces $U\cap V_i$. The ring
-$L_i=K[t]/(q_i)$ is a field, and $V_i$ is a vector space over $L_i$, where the class of $p$ acts as $p(f)$. The subspaces of $V_i$ over
-$L_i$ are the subspaces over $K$ that are stable under $f$. By {prf:ref}`cor-linear-complements` the subspace $U\cap V_i$ has a
-complement $W_i$ in the vector space $V_i$ over $L_i$, and the sum of the $W_i$ is a complement of $U$ that is stable under $f$.
+$L_i=K[t]/(q_i)$ is a field ({prf:ref}`thm-adjoining-root`(1)), and $V_i$ is a vector space over $L_i$, where the class of $p$ acts as $p(f)$.
+The subspaces of $V_i$ over $L_i$ are the subspaces over $K$ that are stable under $f$. By {prf:ref}`cor-linear-complements` the subspace
+$U\cap V_i$ has a complement $W_i$ in the vector space $V_i$ over $L_i$, and the sum of the $W_i$ is a complement of $U$ that is stable under $f$.
 
 Now let $f$ be semisimple and suppose that $\mu_f=q^2r$ with a nonconstant $q$. Let $U=\ker q(f)$ and let $W$ be a stable complement. If
 $w\in W$, then $(qr)(f)w$ is in $U$, since $\mu_f(f)=0$, and in $W$, so it is $0$. As $(qr)(f)$ is also zero on $U$, we get $(qr)(f)=0$,

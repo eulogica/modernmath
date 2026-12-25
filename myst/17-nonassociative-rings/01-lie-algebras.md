@@ -129,9 +129,9 @@ $$
 [E_{ij},E_{kl}]=\delta_{jk}E_{il}-\delta_{li}E_{kj}.
 $$
 
-1. The *special linear* Lie algebra $\mathfrak{sl}_n(R)$ consists of the matrices of trace $0$. Since $\operatorname{tr}(xy)=\operatorname{tr}(yx)$,
-   every bracket of $\mathfrak{gl}_n(R)$ has trace $0$, so $\mathfrak{sl}_n(R)$ is an ideal of $\mathfrak{gl}_n(R)$. If $n\geq2$ and $R\neq0$, it is not abelian,
-   because $[E_{12},E_{21}]=E_{11}-E_{22}\neq0$.
+1. The *special linear* Lie algebra $\mathfrak{sl}_n(R)$ consists of the matrices of trace $0$. Since $\operatorname{tr}(xy)=\operatorname{tr}(yx)$ by
+   {prf:ref}`prop-trace-of-a-product`, every bracket of $\mathfrak{gl}_n(R)$ has trace $0$, so $\mathfrak{sl}_n(R)$ is an ideal of $\mathfrak{gl}_n(R)$. If $n\geq2$ and
+   $R\neq0$, it is not abelian, because $[E_{12},E_{21}]=E_{11}-E_{22}\neq0$.
 1. The module $\mathfrak{sl}_2(R)$ is free with the basis $e=E_{12}$, $h=E_{11}-E_{22}$, $f=E_{21}$, and
    $$
    [h,e]=2e,\qquad[h,f]=-2f,\qquad[e,f]=h.

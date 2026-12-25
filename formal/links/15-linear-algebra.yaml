@@ -142,7 +142,7 @@ ex:reals-over-the-rationals:
 
 # 02-determinants
 
-def:alternating-map:
+def:alternating-multilinear-map:
   - decl: [MultilinearMap, AlternatingMap]
     match: definition
     note: >-

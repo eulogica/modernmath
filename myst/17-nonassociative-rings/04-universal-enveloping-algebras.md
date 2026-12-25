@@ -124,8 +124,8 @@ By {prf:ref}`prop-enveloping-modules`, $V$ is a simple module over the ring $U(L
 ring. So (1) is Schur's lemma, {prf:ref}`thm-schur`. In (2)
 let $d\in\operatorname{End}_L(V)$. The subalgebra $K[d]$ of the division ring $\operatorname{End}_L(V)$ is a commutative integral domain of
 finite dimension over $K$, so it is a finite extension field of $K$, and
-it is equal to $K$. By {prf:ref}`cor-density-finite` the map $U(L)\to\operatorname{End}_K(V)$ is surjective, which is the second claim.
-An element of the centre of $U(L)$ acts on $V$ by an
+it is equal to $K$ by {prf:ref}`thm-finite-extensions`(1) and {prf:ref}`prop-algebraically-closed`(1). By {prf:ref}`cor-density-finite` the map
+$U(L)\to\operatorname{End}_K(V)$ is surjective, which is the second claim. An element of the centre of $U(L)$ acts on $V$ by an
 element of $\operatorname{End}_L(V)=K$. In (3) the endomorphisms $v\mapsto xv$ commute with each other. So by (2) the ring
 $\operatorname{End}_K(V)$ is commutative, and $\dim V=1$.
 :::
@@ -252,7 +252,7 @@ The last claim of the theorem follows from the two parts of the proof.
 Let $L$ be a Lie algebra over $R$ that is free as an $R$-module.
 
 1. The homomorphism $\iota\colon L\to U(L)$ is injective. So $L$ is isomorphic to a Lie subalgebra of an associative algebra. This
-   applies to every Lie algebra over a field.
+   applies to every Lie algebra over a field, by {prf:ref}`thm-existence-of-bases`.
 1. Let $H$ be a subalgebra of $L$ such that $H$ and $L/H$ are free $R$-modules. Then the homomorphism $U(H)\to U(L)$ induced by the
    inclusion is injective, and $U(L)$ is a free left $U(H)$-module and a free right $U(H)$-module.
 1. If $R$ is an integral domain, then $ab\neq0$ for all non-zero $a,b\in U(L)$.
@@ -260,7 +260,7 @@ Let $L$ be a Lie algebra over $R$ that is free as an $R$-module.
 
 :::{prf:proof}
 The elements $\iota(x_i)$ are part of a basis of $U(L)$, which is (1). For (2), a basis $(x_i)_{i\in A}$ of $H$ together with elements
-$(x_i)_{i\in B}$ of $L$ whose images form a basis of $L/H$ is a basis of $L$. We order $A$ and $B$ totally, and put
+$(x_i)_{i\in B}$ of $L$ whose images form a basis of $L/H$ is a basis of $L$. We order $A$ and $B$ totally ({prf:ref}`thm-well-ordering`), and put
 the elements of $A$ before those of $B$. Then the basis of $U(L)$ in {prf:ref}`thm-poincare-birkhoff-witt` consists of all products $ab$,
 where $a$ is an ordered product of elements $\iota(x_i)$ with $i\in A$, and $b$ is one with $i\in B$. The elements $a$ are
 the images of a basis of $U(H)$. So $U(H)\to U(L)$ is injective, and the elements $b$ form a basis of the left $U(H)$-module $U(L)$. For

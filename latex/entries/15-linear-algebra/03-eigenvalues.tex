@@ -176,6 +176,10 @@ endomorphisms of the space form a vector space that is isomorphic to $M_n(K)$ an
 (Proposition~\ref{prop:dimension-of-subspaces}(1)).
 \end{definition}
 
+Let $L$ be an extension of $K$, and let $a\in L$ be algebraic over $K$. The minimal polynomial of $a$ over $K$
+(Definition~\ref{def:minimal-polynomial}) is the minimal polynomial of the endomorphism $f\colon x\mapsto ax$ of the vector space $L$ over $K$,
+because $p(f)$ is the map $x\mapsto p(a)x$ for every $p\in K[t]$.
+
 \begin{proposition}[Properties of the minimal polynomial of an endomorphism]\label{prop:minimal-polynomial-endomorphism}
 \uses{def:minimal-polynomial-endomorphism, def:characteristic-polynomial}
 \source{\cite[Chapter~XIV, Corollary~3.6]{Lang2002}; \cite[Result~5.29]{Axler2024}}
@@ -202,7 +206,7 @@ degree of $\chi_f$ is $n$.
 \end{proof}
 
 \begin{theorem}[Eigenvalues as zeros of the characteristic and of the minimal polynomial]\label{thm:eigenvalues-as-zeros}
-\uses{def:eigenvalue, def:characteristic-polynomial, def:minimal-polynomial-endomorphism}
+\uses{def:eigenvalue, def:characteristic-polynomial, def:minimal-polynomial-endomorphism, def:algebraically-closed}
 \source{\cite[Chapter~XIV, Theorem~3.2]{Lang2002}; \cite[Results~5.7, 5.19, and~5.27]{Axler2024}}
 Let $f$ be an endomorphism of a finite-dimensional vector space $V$ over $K$.
 \begin{enumerate}
@@ -224,7 +228,7 @@ Proposition~\ref{prop:minimal-polynomial-endomorphism}(2).
 \end{proof}
 
 \begin{corollary}[Trace, determinant, and eigenvalues]\label{cor:trace-determinant-eigenvalues}
-\uses{def:characteristic-polynomial, def:determinant-endomorphism}
+\uses{def:characteristic-polynomial, def:determinant-endomorphism, def:algebraically-closed, def:eigenvalue}
 \source{\cite[Chapter~XIV, Theorem~3.10]{Lang2002}}
 Let $M$ be a module over $R$ with a finite basis, let $f$ be an endomorphism of $M$, and suppose that $\chi_f=(t-\lambda_1)\cdots(t-\lambda_n)$ with
 $\lambda_1,\dots,\lambda_n\in R$. Then
@@ -236,7 +240,7 @@ its multiplicity as a zero of $\chi_f$.
 \end{corollary}
 
 \begin{proof}
-\uses{prop:characteristic-polynomial, thm:eigenvalues-as-zeros}
+\uses{prop:characteristic-polynomial, thm:eigenvalues-as-zeros, prop:algebraically-closed}
 Compare the coefficient of $t^{n-1}$, for $n\geq1$, and the constant term with those in Proposition~\ref{prop:characteristic-polynomial}(1).
 The last statement is Theorem~\ref{thm:eigenvalues-as-zeros}(1).
 \end{proof}

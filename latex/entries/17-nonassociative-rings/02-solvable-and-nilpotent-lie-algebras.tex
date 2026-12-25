@@ -230,7 +230,7 @@ Theorem~\ref{thm:engel} that $L$ or $M$ is noetherian.
 \end{example}
 
 \begin{corollary}[Lie algebras of nilpotent matrices]\label{cor:engel-flag}
-\uses{ex:linear-lie-algebras}
+\uses{ex:linear-lie-algebras, def:dimension, def:vector-space-basis}
 \source{\cite[Chapter~I, \S~4, no.~3, Proposition~5]{BourbakiLie1}; \cite[Chapter~I, Section~4, Theorem~2]{Serre1987Lie};
 \cite[Theorem~I]{Kaplansky1963Lie}}
 Let $V$ be a vector space of finite dimension $n$ over $K$, and let $L$ be a subalgebra of $\mathfrak{gl}(V)$ whose elements are nilpotent
@@ -239,14 +239,14 @@ $n$ elements of $L$ is $0$. If $V\neq0$, there is $v\neq0$ in $V$ with $xv=0$ fo
 \end{corollary}
 
 \begin{proof}
-\uses{thm:engel, prop:lie-nilpotent, ex:triangular-lie-algebras}
+\uses{thm:engel, prop:lie-nilpotent, ex:triangular-lie-algebras, cor:dimension-formulas}
 By Theorem~\ref{thm:engel} the $L$-module $V$ is nilpotent. So if $V\neq0$, then $V^L\neq0$ by Proposition~\ref{prop:lie-nilpotent}(4), which gives $v$. We
 put $v_1=v$. By induction on $n$ the quotient $V/Kv_1$ has a basis of the desired form, consisting of the images of $v_2,\dots,v_n$. Then
 $xv_i\in Kv_1+\dots+Kv_{i-1}$ for all $x\in L$ and all $i$. The product of $n$ such matrices is $0$ by Example~\ref{ex:triangular-lie-algebras}.
 \end{proof}
 
 \begin{lemma}[Common eigenvectors of an ideal]\label{lem:lie-weight-invariance}
-\uses{def:lie-module, def:lie-homomorphism}
+\uses{def:lie-module, def:lie-homomorphism, def:dimension}
 \source{\cite[Chapter~I, Section~7, Lemma]{Serre1987Lie}}
 Let $L$ be a Lie algebra over $K$, let $I$ be an ideal of $L$, let $V$ be an $L$-module of finite dimension over $K$, and let $\lambda\colon I\to K$ be a linear
 form. Suppose that the characteristic of $K$ is $0$ or larger than $\dim V$, and that the subspace
@@ -257,6 +257,7 @@ is not $0$. Then $\lambda([x,y])=0$ for all $x\in L$ and $y\in I$, and $W$ is an
 \end{lemma}
 
 \begin{proof}
+\uses{def:lie-module, def:lie-homomorphism, def:vector-space-basis, def:characteristic-polynomial, prop:trace-of-a-product, prop:dimension-of-subspaces}
 Let $x\in L$, and let $w\in W$ with $w\neq0$. Let $n\geq1$ be the largest number such that $w,xw,\dots,x^{n-1}w$ are linearly independent, and let $U$ be the
 span of these vectors. Then $xU\subseteq U$. Let $U_i$ be the span of $w,xw,\dots,x^{i-1}w$ for $0\leq i\leq n$. We claim that
 \[
@@ -268,8 +269,8 @@ y(x^{i+1}w)=x(y(x^iw))+[y,x](x^iw).
 \]
 The first summand lies in $\lambda(y)x^{i+1}w+xU_i$, and $xU_i\subseteq U_{i+1}$. The second summand lies in $U_{i+1}$, because $[y,x]\in I$. This proves
 the claim. So $U$ is stable under $I$, and every $y\in I$ acts on $U$ by an upper triangular matrix with all diagonal entries equal to $\lambda(y)$. Hence it has the
-trace $n\lambda(y)$ on $U$. For $y\in I$ the element $[x,y]$ of $I$ acts on $U$ as the commutator of two endomorphisms of $U$, so its trace is $0$. Thus
-$n\lambda([x,y])=0$. Since $1\leq n\leq\dim V$, the number $n$ is invertible in $K$, and $\lambda([x,y])=0$. It follows that
+trace $n\lambda(y)$ on $U$. For $y\in I$ the element $[x,y]$ of $I$ acts on $U$ as the commutator of two endomorphisms of $U$, so its trace is $0$ by
+Proposition~\ref{prop:trace-of-a-product}. Thus $n\lambda([x,y])=0$. Since $1\leq n\leq\dim V$, the number $n$ is invertible in $K$, and $\lambda([x,y])=0$. It follows that
 \[
 y(xw)=x(yw)+[y,x]w=\lambda(y)xw-\lambda([x,y])w=\lambda(y)xw\qquad\text{for all }y\in I,
 \]
@@ -277,7 +278,7 @@ that is, $xw\in W$.
 \end{proof}
 
 \begin{theorem}[Lie's theorem]\label{thm:lie}
-\uses{def:lie-derived-series, def:lie-module}
+\uses{def:lie-derived-series, def:lie-module, def:characteristic-polynomial, def:dimension, def:algebraically-closed, prop:algebraically-closed}
 \source{\cite[Chapter~I, Section~7, Theorem~3$''$]{Serre1987Lie}; \cite[Chapter~I, \S~5, no.~3, Corollary~2]{BourbakiLie1}}
 Let $K$ be a field of characteristic $0$, let $L$ be a solvable Lie algebra over $K$, and let $V\neq0$ be an $L$-module of finite dimension over $K$. Suppose that for
 every $x\in L$ the characteristic polynomial of $x$ on $V$ is a product of linear factors over $K$. This holds if $K$ is algebraically closed. Then there are a vector
@@ -288,17 +289,18 @@ xv=\lambda(x)v\qquad\text{for all }x\in L.
 \end{theorem}
 
 \begin{proof}
-\uses{prop:lie-solvable-permanence, prop:lie-ideal-bracket, lem:lie-weight-invariance}
+\uses{prop:lie-solvable-permanence, prop:lie-ideal-bracket, lem:lie-weight-invariance, prop:characteristic-polynomial, thm:eigenvalues-as-zeros, def:eigenvalue, thm:existence-of-bases, prop:dimension-of-subspaces}
 The image of $L$ in $\mathfrak{gl}(V)$ is solvable by Proposition~\ref{prop:lie-solvable-permanence}(1), and a linear form on the image gives one on $L$. So we may
 assume that $L\subseteq\mathfrak{gl}(V)$. Then $L$ has finite dimension, and we argue by induction on $\dim L$. The case $L=0$ is clear. If $L\neq0$, then $[L,L]\neq L$ by
 Proposition~\ref{prop:lie-solvable-permanence}(4). Let $I$ be a subspace of codimension $1$ in $L$ that contains $[L,L]$. It is an ideal of $L$, and it is solvable.
 By induction there is a linear form $\lambda$ on $I$ for which the space $W$ of Lemma~\ref{lem:lie-weight-invariance} is not $0$, and $W$ is an $L$-submodule by this
-lemma. Let $x\in L$ with $x\notin I$. The characteristic polynomial of $x$ on $W$ divides that on $V$, so it is a product of linear factors, and $x$ has an eigenvector $v\in W$.
+lemma. Let $x\in L$ with $x\notin I$. The characteristic polynomial of $x$ on $W$ divides that on $V$ by Proposition~\ref{prop:characteristic-polynomial}(4), so it is a
+product of linear factors, and $x$ has an eigenvector $v\in W$ by Theorem~\ref{thm:eigenvalues-as-zeros}(1).
 Since $L=Kx+I$, the vector $v$ is an eigenvector of every element of $L$, and its eigenvalue depends linearly on the element.
 \end{proof}
 
 \begin{corollary}[Triangular form of solvable Lie algebras]\label{cor:lie-flag}
-\uses{def:lie-derived-series, def:lie-module, def:lie-lower-central-series}
+\uses{def:lie-derived-series, def:lie-module, def:lie-lower-central-series, def:dimension, def:vector-space-basis, def:algebraically-closed}
 \source{\cite[Chapter~I, Section~7, Theorems~3 and~3$'$]{Serre1987Lie}; \cite[Chapter~I, \S~5, no.~3, Corollary~2]{BourbakiLie1}}
 Let $K$ be an algebraically closed field of characteristic $0$, let $L$ be a solvable Lie algebra over $K$, and let $V$ be an $L$-module of finite dimension $n$ over $K$.
 \begin{enumerate}
@@ -310,7 +312,7 @@ triangular matrix.
 \end{corollary}
 
 \begin{proof}
-\uses{thm:lie, ex:triangular-lie-algebras, prop:lie-nilpotent}
+\uses{thm:lie, ex:triangular-lie-algebras, prop:lie-nilpotent, cor:dimension-formulas}
 If $V\neq0$, then Theorem~\ref{thm:lie} gives a submodule $V_1$ of dimension $1$. By induction on $n$ the module $V/V_1$ has a chain of submodules as in (1), and their
 inverse images in $V$ complete the chain. For (2) take $V_1=V$. In a basis as in (1) the elements of $[L,L]$ act by matrices in
 $[\mathfrak{t}_n(K),\mathfrak{t}_n(K)]\subseteq\mathfrak{n}_n(K)$, and $K^n$ is a nilpotent $\mathfrak{n}_n(K)$-module by
@@ -318,22 +320,23 @@ Example~\ref{ex:triangular-lie-algebras}(1).
 \end{proof}
 
 \begin{corollary}[Solvability and the derived ideal]\label{cor:lie-derived-nilpotent}
-\uses{def:lie-derived-series, def:lie-lower-central-series}
+\uses{def:lie-derived-series, def:lie-lower-central-series, def:dimension}
 \source{\cite[Chapter~I, \S~5, no.~3, Corollary~5]{BourbakiLie1}}
 Let $L$ be a Lie algebra of finite dimension over a field $K$ of characteristic $0$. Then $L$ is solvable if and only if $[L,L]$ is nilpotent.
 \end{corollary}
 
 \begin{proof}
-\uses{prop:lie-solvable-permanence, prop:lie-nilpotent, cor:lie-flag, cor:engel-ad, prop:lie-quotient, prop:lie-base-change, prop:lie-ideal-bracket}
+\uses{prop:lie-solvable-permanence, prop:lie-nilpotent, cor:lie-flag, cor:engel-ad, prop:lie-quotient, prop:lie-base-change, prop:lie-ideal-bracket, thm:algebraic-closure-existence}
 Let $[L,L]$ be nilpotent. Then $[L,L]$ is solvable by Proposition~\ref{prop:lie-nilpotent}(6), and $L/[L,L]$ is abelian, so $L$ is solvable by
-Proposition~\ref{prop:lie-solvable-permanence}(2). Conversely let $L$ be solvable, and let $\overline K$ be an algebraic closure of $K$. Then
-$L'=\overline K\otimes_KL$ is solvable by Proposition~\ref{prop:lie-solvable-permanence}(5). By Corollary~\ref{cor:lie-flag}(3) for the adjoint module of $L'$, every element
-of $[L',L']$ acts nilpotently on $L'$. For $x\in[L,L]$ we have $1\otimes x\in[L',L']$, and $\operatorname{ad}(1\otimes x)$ is the linear extension of $\operatorname{ad}x$. So
-$\operatorname{ad}x$ is nilpotent on $L$, and also on its ideal $[L,L]$. By Corollary~\ref{cor:engel-ad}(1) the Lie algebra $[L,L]$ is nilpotent.
+Proposition~\ref{prop:lie-solvable-permanence}(2). Conversely let $L$ be solvable, and let $\overline K$ be an algebraic closure of $K$
+(Theorem~\ref{thm:algebraic-closure-existence}). Then $L'=\overline K\otimes_KL$ is solvable by Proposition~\ref{prop:lie-solvable-permanence}(5). By
+Corollary~\ref{cor:lie-flag}(3) for the adjoint module of $L'$, every element of $[L',L']$ acts nilpotently on $L'$. For $x\in[L,L]$ we have $1\otimes x\in[L',L']$, and
+$\operatorname{ad}(1\otimes x)$ is the linear extension of $\operatorname{ad}x$. So $\operatorname{ad}x$ is nilpotent on $L$, and also on its ideal $[L,L]$. By
+Corollary~\ref{cor:engel-ad}(1) the Lie algebra $[L,L]$ is nilpotent.
 \end{proof}
 
 \begin{example}[Lie's theorem in positive characteristic]\label{ex:lie-characteristic-p}
-\uses{lem:lie-weight-invariance, thm:lie, cor:lie-flag, cor:lie-derived-nilpotent, prop:lie-quotient, prop:lie-nilpotent, prop:lie-solvable-permanence}
+\uses{lem:lie-weight-invariance, thm:lie, cor:lie-flag, cor:lie-derived-nilpotent, prop:lie-quotient, prop:lie-nilpotent, prop:lie-solvable-permanence, def:dimension, def:eigenvalue, def:algebraically-closed}
 \source{\cite[Chapter~I, \S~4, Exercise~17]{BourbakiLie1}; \cite[Chapter~I, \S~5, Exercise~15]{BourbakiLie1} (for $p=2$)}
 The proofs of Lemma~\ref{lem:lie-weight-invariance}, Theorem~\ref{thm:lie}, and Corollary~\ref{cor:lie-flag} also apply in characteristic $p>\dim V$. This bound cannot be
 improved. Let $K$ be a field of characteristic $p>0$, and let $V=K[t]/(t^p)$, a vector space of dimension $p$. The derivative of

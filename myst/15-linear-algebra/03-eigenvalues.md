@@ -174,6 +174,10 @@ endomorphisms of the space form a vector space that is isomorphic to $M_n(K)$ an
 ({prf:ref}`prop-dimension-of-subspaces`(1)).
 :::
 
+Let $L$ be an extension of $K$, and let $a\in L$ be algebraic over $K$. The minimal polynomial of $a$ over $K$
+({prf:ref}`def-minimal-polynomial`) is the minimal polynomial of the endomorphism $f\colon x\mapsto ax$ of the vector space $L$ over $K$,
+because $p(f)$ is the map $x\mapsto p(a)x$ for every $p\in K[t]$.
+
 :::{prf:proposition} Properties of the minimal polynomial of an endomorphism
 :label: prop-minimal-polynomial-endomorphism
 

@@ -111,9 +111,9 @@ number of its elements.
 \end{definition}
 
 Every $p$-subgroup $Q$ of a group $G$ is contained in a Sylow $p$-subgroup. For finite $G$ this is clear, and in general it follows from Zorn's
-lemma, because the union of a chain of $p$-subgroups is a $p$-subgroup. In particular $\operatorname{Syl}_p(G)$ is never empty. If $P$ is a Sylow
-$p$-subgroup and $\alpha$ is an automorphism of $G$, then $\alpha(P)$ is a Sylow $p$-subgroup. In particular the conjugates of $P$ are Sylow
-$p$-subgroups.
+lemma (Theorem~\ref{thm:zorn-lemma}(2)), because the union of a chain of $p$-subgroups is a $p$-subgroup. In particular
+$\operatorname{Syl}_p(G)$ is never empty. If $P$ is a Sylow $p$-subgroup and $\alpha$ is an automorphism of $G$, then $\alpha(P)$ is a Sylow
+$p$-subgroup. In particular the conjugates of $P$ are Sylow $p$-subgroups.
 
 \begin{theorem}[Existence of subgroups of prime power order]\label{thm:sylow-existence}
 \uses{def:sylow-subgroup, def:conjugacy-class}
@@ -157,7 +157,7 @@ Let $G$ be a group with only finitely many Sylow $p$-subgroups. This holds in pa
 \end{theorem}
 
 \begin{proof}
-\uses{prop:p-group-permanence, thm:orbit-stabiliser}
+\uses{prop:p-group-permanence, thm:orbit-stabiliser, thm:zorn-lemma}
 We first show the following. Let $P$ and $R$ be Sylow $p$-subgroups of $G$. If $P\subseteq N_G(R)$, then $P=R$. Indeed, $PR$ is a $p$-subgroup by
 Proposition~\ref{prop:p-group-permanence}(4). It contains $P$ and $R$, and both are maximal. So $P=PR=R$.
 

@@ -26,7 +26,7 @@ This page contains the following statements.
 
 **Conventions.** As on [](#sec-lie-algebras), $R$ is a commutative ring with $1$, and $K$ is a field. The hypotheses on the characteristic of $K$ are
 stated in each result. We write $\operatorname{tr}$ for the trace of an endomorphism of a free module of finite rank, which is the trace of its matrix in
-any basis.
+any basis ({prf:ref}`def-characteristic-polynomial`).
 
 :::{prf:definition} Invariant forms, trace forms, and the Killing form
 :label: def-killing-form
@@ -43,6 +43,9 @@ If $L$ is free of finite rank over $R$, then the trace form of the adjoint modul
 that $\kappa(x,y)=\operatorname{tr}(\operatorname{ad}x\operatorname{ad}y)$.
 :::
 
+If $R$ is a field, then $I^\perp$ is the orthogonal complement of {prf:ref}`def-bilinear-orthogonal-complement`, and $B$ is non-degenerate if and only if it is
+nondegenerate in the sense of {prf:ref}`def-nondegenerate-bilinear-form`, because $L^\perp$ is the radical of $B$.
+
 :::{prf:proposition} Properties of trace forms
 :label: prop-trace-form
 
@@ -57,15 +60,16 @@ Let $L$ be a Lie algebra over $R$, and let $M$ be an $L$-module that is free of 
 :::
 
 :::{prf:proof}
-Let $a,b,c\in\operatorname{End}_R(M)$. Then $\operatorname{tr}(ab)=\operatorname{tr}(ba)$, so $\operatorname{tr}(bac)=\operatorname{tr}(acb)$, and
+Let $a,b,c\in\operatorname{End}_R(M)$. Then $\operatorname{tr}(ab)=\operatorname{tr}(ba)$ by {prf:ref}`prop-trace-of-a-product`, so
+$\operatorname{tr}(bac)=\operatorname{tr}(acb)$, and
 $$
 \operatorname{tr}((ab-ba)c)=\operatorname{tr}(abc)-\operatorname{tr}(acb)=\operatorname{tr}(a(bc-cb)).
 $$
 This gives (1). For (2) let $x\in I^\perp$, $y\in L$, and $z\in I$. Then $[y,z]\in I$, so $B([x,y],z)=B(x,[y,z])=0$. Hence $[x,y]\in I^\perp$. For (3), let
 $(m_i)$ be a basis of $M$ over $R$. The elements $s\otimes x$ and $t\otimes y$ act on $S\otimes_RM$ in the basis $(1\otimes m_i)$ by the images of the matrices of $x$ and $y$,
-multiplied by $s$ and $t$. The form on $L$ is non-degenerate if and only if its matrix in a basis of $L$ has a non-zero determinant. The form on $F\otimes_KL$
-has the same matrix. For (4), if $L^kM=0$, then $(\rho(x)\rho(y))^k=0$ by {prf:ref}`prop-lie-nilpotent`(1), and a nilpotent endomorphism of a vector space
-of finite dimension has trace $0$.
+multiplied by $s$ and $t$. The form on $L$ is non-degenerate if and only if its matrix in a basis of $L$ has a non-zero determinant
+({prf:ref}`thm-nondegenerate-bilinear-forms`). The form on $F\otimes_KL$ has the same matrix. For (4), if $L^kM=0$, then $(\rho(x)\rho(y))^k=0$ by
+{prf:ref}`prop-lie-nilpotent`(1), and a nilpotent endomorphism of a vector space of finite dimension has trace $0$ by {prf:ref}`prop-nilpotent-endomorphisms`.
 :::
 
 :::{prf:proposition} Killing form of an ideal
@@ -78,14 +82,15 @@ Let $L$ be a Lie algebra of finite dimension over $K$, and let $I$ be an ideal o
 :::
 
 :::{prf:proof}
-If an endomorphism $a$ of $L$ maps a subspace $U$ into itself, then $\operatorname{tr}a$ is the sum of the traces of the endomorphisms of $U$ and $L/U$ induced by $a$. In (1)
-the endomorphism $a=\operatorname{ad}x\operatorname{ad}y$ maps $L$ into $I$. So it induces $0$ on $L/I$, and its trace is that of its restriction to $I$, which is $\kappa_I(x,y)$. In (2) the
-terms $C^k(I)$ of the lower central series of $I$ are ideals of $L$ by {prf:ref}`prop-lie-ideal-bracket`(2). Let $a=\operatorname{ad}x\operatorname{ad}y$ with $x\in I$ and $y\in L$.
+If an endomorphism $a$ of $L$ maps a subspace $U$ into itself, then $\operatorname{tr}a$ is the sum of the traces of the endomorphisms of $U$ and $L/U$ induced by $a$,
+by {prf:ref}`prop-characteristic-polynomial`(4) and (1). In (1) the endomorphism $a=\operatorname{ad}x\operatorname{ad}y$ maps $L$ into $I$. So it induces $0$ on $L/I$,
+and its trace is that of its restriction to $I$, which is $\kappa_I(x,y)$. In (2) the terms $C^k(I)$ of the lower central series of $I$ are ideals of $L$ by
+{prf:ref}`prop-lie-ideal-bracket`(2). Let $a=\operatorname{ad}x\operatorname{ad}y$ with $x\in I$ and $y\in L$.
 Then $a(L)\subseteq I=C^0(I)$, and
 $$
 a(C^k(I))\subseteq[x,C^k(I)]\subseteq C^{k+1}(I)\qquad\text{for all }k.
 $$
-So $a$ is nilpotent, and $\operatorname{tr}a=0$.
+So $a$ is nilpotent, and $\operatorname{tr}a=0$ by {prf:ref}`prop-nilpotent-endomorphisms`.
 :::
 
 :::{prf:lemma} Nilpotence by traces
@@ -99,22 +104,24 @@ If $z\in T$ and $\operatorname{tr}(zu)=0$ for all $u\in T$, then $z$ is nilpoten
 :::
 
 :::{prf:proof}
-We may assume that $V\neq0$. Let $\lambda_1,\dots,\lambda_m$ be the distinct eigenvalues of $z$, and let $V=\bigoplus_iV_i$ be the decomposition of $V$ into the generalised eigenspaces of $z$,
-so that $z-\lambda_i$ is nilpotent on $V_i$. Let $E$ be the subspace of the vector space $K$ over $\mathbb{Q}$ that is spanned by $\lambda_1,\dots,\lambda_m$. We have to show that $E=0$.
+We may assume that $V\neq0$. Let $\lambda_1,\dots,\lambda_m$ be the distinct eigenvalues of $z$, and let $V=\bigoplus_iV_i$ be the decomposition of $V$ into the
+generalised eigenspaces of $z$ ({prf:ref}`thm-triangularisable-endomorphisms`), so that $z-\lambda_i$ is nilpotent on $V_i$. Let $E$ be the subspace of the vector space
+$K$ over $\mathbb{Q}$ that is spanned by $\lambda_1,\dots,\lambda_m$. We have to show that $E=0$.
 For this let $f\colon E\to\mathbb{Q}$ be a $\mathbb{Q}$-linear map, and let $u$ be the endomorphism of $V$ that acts on $V_i$ as multiplication by $f(\lambda_i)$ for each $i$. We claim that
 $u\in T$.
 
 The space $\mathfrak{gl}(V)$ is the direct sum of the subspaces $H_{ij}=\operatorname{Hom}_K(V_j,V_i)$. On $H_{ij}$ the map $\operatorname{ad}z-(\lambda_i-\lambda_j)$ is
 $b\mapsto(z-\lambda_i)b-b(z-\lambda_j)$. This is a difference of two commuting nilpotent maps, so it is nilpotent. The map $\operatorname{ad}u$ acts on $H_{ij}$ as multiplication
 by $f(\lambda_i)-f(\lambda_j)=f(\lambda_i-\lambda_j)$. Let $\mu_1,\dots,\mu_r$ be the distinct elements among the differences $\lambda_i-\lambda_j$, and let $N$ be so large that
-$(\operatorname{ad}z-(\lambda_i-\lambda_j))^N=0$ on $H_{ij}$ for all $i$ and $j$. The polynomials $(X-\mu_k)^N$ are pairwise coprime. By the Chinese remainder theorem there is a polynomial $q\in K[X]$ with
+$(\operatorname{ad}z-(\lambda_i-\lambda_j))^N=0$ on $H_{ij}$ for all $i$ and $j$. The polynomials $(X-\mu_k)^N$ are pairwise coprime. By the Chinese remainder theorem
+({prf:ref}`thm-chinese-remainder`) there is a polynomial $q\in K[X]$ with
 $$
 q\equiv f(\mu_k)\pmod{(X-\mu_k)^N}\qquad\text{for }k=1,\dots,r.
 $$
 Then $\operatorname{ad}u=q(\operatorname{ad}z)$ on each $H_{ij}$, and so on $\mathfrak{gl}(V)$. One of the $\mu_k$ is $0$, and $f(0)=0$, so $X$ divides $q$. Since
 $(\operatorname{ad}z)(B)\subseteq A\subseteq B$, it follows that $(\operatorname{ad}u)(B)\subseteq A$. This proves the claim.
 
-On $V_i$ the only eigenvalue of $zu$ is $\lambda_if(\lambda_i)$. So
+On $V_i$ the only eigenvalue of $zu$ is $\lambda_if(\lambda_i)$. So by {prf:ref}`cor-trace-determinant-eigenvalues`
 $$
 0=\operatorname{tr}(zu)=\sum_i\dim(V_i)f(\lambda_i)\lambda_i.
 $$
@@ -134,10 +141,10 @@ Let $K$ be a field of characteristic $0$, and let $L$ be a Lie algebra over $K$.
 :::
 
 :::{prf:proof}
-In (1) we may replace $L$ by its image, so let $L\subseteq\mathfrak{gl}(V)$. Let $F$ be an algebraic closure of $K$. The Lie algebra $L_F=F\otimes_KL$ is a subalgebra of
-$\mathfrak{gl}(F\otimes_KV)$, its derived ideal is $F\otimes_K[L,L]$ by {prf:ref}`prop-lie-base-change`(3), and it is solvable if and only if $L$ is solvable by
-{prf:ref}`prop-lie-solvable-permanence`(5). By {prf:ref}`prop-trace-form`(3) the condition on the trace form holds for $L$ if and only if it holds for
-$L_F$. An element of $L$ is nilpotent if and only if its extension to $F\otimes_KV$ is nilpotent. So we may assume that $K$ is algebraically closed.
+In (1) we may replace $L$ by its image, so let $L\subseteq\mathfrak{gl}(V)$. Let $F$ be an algebraic closure of $K$ ({prf:ref}`thm-algebraic-closure-existence`). The Lie
+algebra $L_F=F\otimes_KL$ is a subalgebra of $\mathfrak{gl}(F\otimes_KV)$, its derived ideal is $F\otimes_K[L,L]$ by {prf:ref}`prop-lie-base-change`(3), and it is
+solvable if and only if $L$ is solvable by {prf:ref}`prop-lie-solvable-permanence`(5). By {prf:ref}`prop-trace-form`(3) the condition on the trace form holds for $L$ if
+and only if it holds for $L_F$. An element of $L$ is nilpotent if and only if its extension to $F\otimes_KV$ is nilpotent. So we may assume that $K$ is algebraically closed.
 
 Suppose that $\operatorname{tr}(xy)=0$ for all $x\in[L,L]$ and $y\in L$. We apply {prf:ref}`lem-cartan-trace` with $A=[L,L]$ and $B=L$. Then $L\subseteq T$. Let $z\in[L,L]$, say
 $z=\sum_i[x_i,y_i]$ with $x_i,y_i\in L$. For $u\in T$ we have $[y_i,u]\in[L,L]$, and as in the proof of {prf:ref}`prop-trace-form`(1)
@@ -209,8 +216,8 @@ orthogonal for $B$.
 
 :::{prf:proof}
 Let $I$ be an ideal. Then $I^\perp$ is an ideal by {prf:ref}`prop-trace-form`(2), and so is $J=I\cap I^\perp$. For $x,y\in J$ and $z\in L$ we have $[y,z]\in I$ and
-$x\in I^\perp$, so $B([x,y],z)=B(x,[y,z])=0$. Since $B$ is non-degenerate, $[x,y]=0$. So $J$ is abelian, and $J=0$. Since $\dim I+\dim I^\perp=\dim L$, it follows that
-$L=I\oplus I^\perp$.
+$x\in I^\perp$, so $B([x,y],z)=B(x,[y,z])=0$. Since $B$ is non-degenerate, $[x,y]=0$. So $J$ is abelian, and $J=0$. Since $\dim I+\dim I^\perp=\dim L$ by
+{prf:ref}`thm-bilinear-orthogonal-complement`(3), it follows that $L=I\oplus I^\perp$.
 
 We show that $L$ is semisimple by induction on $\dim L$. If $L\neq0$, let $I$ be a minimal non-zero ideal of $L$. By {prf:ref}`prop-lie-direct-sum`(2) every ideal of the
 Lie algebra $I$ or of the Lie algebra $I^\perp$ is an ideal of $L$. So $I$ has only the ideals $0$ and $I$, and it is not abelian by hypothesis. Hence $I$ is simple. The Lie
@@ -277,9 +284,10 @@ semisimple Lie algebras $L$ of finite dimension over $K$.
 
 :::{prf:proof}
 The kernel of $\operatorname{ad}$ is the abelian ideal $Z(L)$, which is $0$ by {prf:ref}`cor-killing-nondegenerate`. Let $D$ be a derivation of $L$. The map
-$y\mapsto\operatorname{tr}(D\operatorname{ad}y)$ is a linear form on $L$. Since $\kappa$ is non-degenerate, there is $x\in L$ with
-$\operatorname{tr}(D\operatorname{ad}y)=\kappa(x,y)$ for all $y\in L$. Let $E=D-\operatorname{ad}x$. This is a derivation, and $\operatorname{tr}(E\operatorname{ad}y)=0$ for all $y\in L$. By
-{prf:ref}`prop-lie-derivations`(2) we have $\operatorname{ad}(Ey)=[E,\operatorname{ad}y]$. So for all $y,z\in L$
+$y\mapsto\operatorname{tr}(D\operatorname{ad}y)$ is a linear form on $L$. Since $\kappa$ is non-degenerate, by {prf:ref}`thm-nondegenerate-bilinear-forms`(5) there is
+$x\in L$ with $\operatorname{tr}(D\operatorname{ad}y)=\kappa(x,y)$ for all $y\in L$. Let $E=D-\operatorname{ad}x$. This is a derivation, and
+$\operatorname{tr}(E\operatorname{ad}y)=0$ for all $y\in L$. By {prf:ref}`prop-lie-derivations`(2) we have $\operatorname{ad}(Ey)=[E,\operatorname{ad}y]$. So for all
+$y,z\in L$
 $$
 \kappa(Ey,z)=\operatorname{tr}([E,\operatorname{ad}y]\operatorname{ad}z)=\operatorname{tr}(E[\operatorname{ad}y,\operatorname{ad}z])=\operatorname{tr}(E\operatorname{ad}[y,z])=0.
 $$
@@ -385,8 +393,9 @@ $$
 $$
 and neither of them can be reversed in characteristic $p>0$. This is shown by {prf:ref}`ex-lie-semisimple-characteristic-p` for $p\geq3$ and by
 {prf:ref}`ex-lie-semisimple-characteristic-2` for $p=2$. Over a ring that is not a field the notions may differ also in characteristic $0$. For example, the Killing form of
-$L=\mathfrak{sl}_2(\mathbb{Z})$ has the determinant $-128$, so $L^\perp=0$. Since $L$ is contained in the simple Lie algebra $\mathfrak{sl}_2(\mathbb{Q})$, and an abelian ideal of $L$ spans an abelian ideal there,
-$\operatorname{rad}L=0$. But $L$ is not semisimple, because it has no minimal non-zero ideals: every non-zero ideal $I$ contains the smaller ideal $2I\neq0$. The situation for rings is
+$L=\mathfrak{sl}_2(\mathbb{Z})$ has the determinant $-128$, so $L^\perp=0$ by {prf:ref}`cor-invertible-matrices`(2). Since $L$ is contained in the simple Lie algebra
+$\mathfrak{sl}_2(\mathbb{Q})$, and an abelian ideal of $L$ spans an abelian ideal there, $\operatorname{rad}L=0$. But $L$ is not semisimple, because it has no minimal
+non-zero ideals: every non-zero ideal $I$ contains the smaller ideal $2I\neq0$. The situation for rings is
 similar. There the ring is called semisimple if it is a direct sum of simple modules, and J-semisimple if its radical is zero ({prf:ref}`rem-semisimple-terminology`).
 :::
 
