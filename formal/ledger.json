@@ -2584,6 +2584,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AlgebraicTopology.singularChainComplexFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SingularHomology/Basic.lean",
+  "kind": "def",
+  "line": 39,
+  "labels": [
+   "def:singular-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AlgebraicTopology.singularChainComplexFunctorIsoOfTotallyDisconnectedSpace",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SingularHomology/Basic.lean",
+  "kind": "def",
+  "line": 107,
+  "labels": [
+   "prop:singular-homology-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AlgebraicTopology.singularHomologyFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SingularHomology/Basic.lean",
+  "kind": "def",
+  "line": 54,
+  "labels": [
+   "def:singular-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AntilipschitzWith",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
@@ -10425,6 +10464,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Abelian.Ext",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/Basic.lean",
+  "kind": "def",
+  "line": 117,
+  "labels": [
+   "def:tor-ext"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Abelian.Ext.addEquiv₀",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/Basic.lean",
+  "kind": "def",
+  "line": 316,
+  "labels": [
+   "prop:tor-ext"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Abelian.Ext.covariantSequence_exact",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/ExactSequences.lean",
+  "kind": "lemma",
+  "line": 146,
+  "labels": [
+   "prop:tor-ext"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Abelian.Ext.eq_zero_of_projective",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/EnoughProjectives.lean",
+  "kind": "lemma",
+  "line": 98,
+  "labels": [
+   "prop:tor-ext"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Abelian.freyd_mitchell",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Abelian/FreydMitchell.lean",
@@ -10523,6 +10614,19 @@
   "line": 40,
   "labels": [
    "def:functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Functor.mapHomotopy",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Homotopy.lean",
+  "kind": "def",
+  "line": 811,
+  "labels": [
+   "prop:chain-homotopy"
   ],
   "sha256": null,
   "group": 2,
@@ -10750,6 +10854,188 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.ProjectiveResolution",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Preadditive/Projective/Resolution.lean",
+  "kind": "structure",
+  "line": 43,
+  "labels": [
+   "def:projective-resolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ProjectiveResolution.extAddEquivCohomologyClass",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/Projective/Ext.lean",
+  "kind": "def",
+  "line": 89,
+  "labels": [
+   "def:tor-ext"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ProjectiveResolution.homotopyEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/Projective/Resolution.lean",
+  "kind": "def",
+  "line": 178,
+  "labels": [
+   "thm:comparison-of-resolutions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ProjectiveResolution.lift",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/Projective/Resolution.lean",
+  "kind": "def",
+  "line": 91,
+  "labels": [
+   "thm:comparison-of-resolutions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ProjectiveResolution.liftHomotopy",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/Projective/Resolution.lean",
+  "kind": "def",
+  "line": 160,
+  "labels": [
+   "thm:comparison-of-resolutions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ProjectiveResolution.lift_commutes",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/Projective/Resolution.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "thm:comparison-of-resolutions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ProjectiveResolution.of",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/Projective/Resolution.lean",
+  "kind": "def",
+  "line": 317,
+  "labels": [
+   "prop:free-resolutions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.ShortExact.homology_exact₁",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomologySequence.lean",
+  "kind": "lemma",
+  "line": 292,
+  "labels": [
+   "thm:long-exact-homology-sequence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.ShortExact.homology_exact₂",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomologySequence.lean",
+  "kind": "lemma",
+  "line": 297,
+  "labels": [
+   "thm:long-exact-homology-sequence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.ShortExact.homology_exact₃",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomologySequence.lean",
+  "kind": "lemma",
+  "line": 312,
+  "labels": [
+   "thm:long-exact-homology-sequence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.ShortExact.δ",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomologySequence.lean",
+  "kind": "def",
+  "line": 281,
+  "labels": [
+   "thm:long-exact-homology-sequence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.ShortComplex.ShortExact.δ_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomologySequence.lean",
+  "kind": "lemma",
+  "line": 322,
+  "labels": [
+   "thm:long-exact-homology-sequence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Tor",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Tor.lean",
+  "kind": "def",
+  "line": 46,
+  "labels": [
+   "def:tor-ext"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Tor'",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Tor.lean",
+  "kind": "def",
+  "line": 52,
+  "labels": [
+   "def:tor-ext"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.coyonedaEquiv",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Yoneda.lean",
@@ -10757,6 +11043,32 @@
   "line": 991,
   "labels": [
    "thm:yoneda"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.isZero_Tor'_succ_of_projective",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Tor.lean",
+  "kind": "lemma",
+  "line": 63,
+  "labels": [
+   "prop:tor-ext"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.isZero_Tor_succ_of_projective",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Monoidal/Tor.lean",
+  "kind": "lemma",
+  "line": 58,
+  "labels": [
+   "prop:tor-ext"
   ],
   "sha256": null,
   "group": 2,
@@ -10783,6 +11095,19 @@
   "line": 259,
   "labels": [
    "prop:category-quotient-free"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.projectiveResolution",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Abelian/Projective/Resolution.lean",
+  "kind": "abbrev",
+  "line": 200,
+  "labels": [
+   "prop:free-resolutions"
   ],
   "sha256": null,
   "group": 2,
@@ -10942,6 +11267,32 @@
    "prop:quasi-complete",
    "prop:totally-bounded-uniform",
    "prop:tvs-totally-bounded-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ChainComplex",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomologicalComplex.lean",
+  "kind": "abbrev",
+  "line": 165,
+  "labels": [
+   "def:chain-complex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ChainComplex.quasiIso_iff_of_projective",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/DerivedCategory/KProjective.lean",
+  "kind": "lemma",
+  "line": 102,
+  "labels": [
+   "thm:quasi-isomorphism-projective"
   ],
   "sha256": null,
   "group": 2,
@@ -40084,6 +40435,318 @@
   "review": "Mathlib"
  },
  {
+  "decl": "HomologicalComplex",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomologicalComplex.lean",
+  "kind": "structure",
+  "line": 59,
+  "labels": [
+   "def:chain-complex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.Acyclic",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean",
+  "kind": "def",
+  "line": 721,
+  "labels": [
+   "def:chain-complex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.Hom",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomologicalComplex.lean",
+  "kind": "structure",
+  "line": 201,
+  "labels": [
+   "def:chain-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.HomologySequence.quasiIso_τ₃",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomologySequenceLemmas.lean",
+  "kind": "lemma",
+  "line": 169,
+  "labels": [
+   "cor:quasi-isomorphism-two-of-three"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.HomologySequence.δ_naturality",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomologySequenceLemmas.lean",
+  "kind": "lemma",
+  "line": 57,
+  "labels": [
+   "thm:long-exact-homology-sequence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.cycles",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean",
+  "kind": "def",
+  "line": 130,
+  "labels": [
+   "def:chain-complex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.exact_iff_degreewise_exact",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomologicalComplexAbelian.lean",
+  "kind": "lemma",
+  "line": 61,
+  "labels": [
+   "prop:category-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.homology",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean",
+  "kind": "def",
+  "line": 126,
+  "labels": [
+   "def:chain-complex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.homologyFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean",
+  "kind": "def",
+  "line": 513,
+  "labels": [
+   "prop:homology-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.homologyMap",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean",
+  "kind": "def",
+  "line": 356,
+  "labels": [
+   "def:chain-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.homologyMap_add",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean",
+  "kind": "lemma",
+  "line": 817,
+  "labels": [
+   "prop:homology-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.homologyMap_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean",
+  "kind": "lemma",
+  "line": 396,
+  "labels": [
+   "prop:homology-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.homologyMap_id",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean",
+  "kind": "lemma",
+  "line": 382,
+  "labels": [
+   "prop:homology-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.homotopyCofiber",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomotopyCofiber.lean",
+  "kind": "def",
+  "line": 259,
+  "labels": [
+   "def:mapping-cone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomologicalComplex.shortExact_iff_degreewise_shortExact",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/HomologicalComplexAbelian.lean",
+  "kind": "lemma",
+  "line": 68,
+  "labels": [
+   "prop:category-of-complexes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homotopy",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Homotopy.lean",
+  "kind": "structure",
+  "line": 121,
+  "labels": [
+   "def:chain-homotopy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homotopy.compLeft",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Homotopy.lean",
+  "kind": "def",
+  "line": 197,
+  "labels": [
+   "prop:chain-homotopy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homotopy.compRight",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Homotopy.lean",
+  "kind": "def",
+  "line": 189,
+  "labels": [
+   "prop:chain-homotopy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homotopy.homologyMap_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Homotopy.lean",
+  "kind": "lemma",
+  "line": 889,
+  "labels": [
+   "prop:chain-homotopy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homotopy.refl",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Homotopy.lean",
+  "kind": "def",
+  "line": 152,
+  "labels": [
+   "prop:chain-homotopy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homotopy.symm",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Homotopy.lean",
+  "kind": "def",
+  "line": 157,
+  "labels": [
+   "prop:chain-homotopy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homotopy.trans",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Homotopy.lean",
+  "kind": "def",
+  "line": 165,
+  "labels": [
+   "prop:chain-homotopy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Homotopy.lean",
+  "kind": "structure",
+  "line": 692,
+  "labels": [
+   "def:chain-homotopy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HomotopyEquiv.toHomologyIso",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/Homotopy.lean",
+  "kind": "def",
+  "line": 894,
+  "labels": [
+   "prop:chain-homotopy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "HomotopyGroup",
   "source": "mathlib",
   "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
@@ -46467,6 +47130,19 @@
   "line": 421,
   "labels": [
    "prop:fibre-bundle-projection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsFoelner",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/FoelnerFilter.lean",
+  "kind": "structure",
+  "line": 91,
+  "labels": [
+   "thm:amenable-folner"
   ],
   "sha256": null,
   "group": 2,
@@ -83369,6 +84045,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "QuasiIso",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/QuasiIso.lean",
+  "kind": "class",
+  "line": 140,
+  "labels": [
+   "def:chain-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "QuasiSeparatedSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/QuasiSeparated.lean",
@@ -86945,6 +87634,266 @@
   "line": 717,
   "labels": [
    "prop:relation-closures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Rep",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Rep/Basic.lean",
+  "kind": "structure",
+  "line": 32,
+  "labels": [
+   "def:g-module"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Rep.FiniteCyclicGroup.groupCohomologyIsoEven",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/FiniteCyclic.lean",
+  "kind": "def",
+  "line": 82,
+  "labels": [
+   "ex:homology-cyclic-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Rep.FiniteCyclicGroup.groupCohomologyIsoOdd",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/FiniteCyclic.lean",
+  "kind": "def",
+  "line": 114,
+  "labels": [
+   "ex:homology-cyclic-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Rep.FiniteCyclicGroup.groupHomologyIsoEven",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupHomology/FiniteCyclic.lean",
+  "kind": "def",
+  "line": 85,
+  "labels": [
+   "ex:homology-cyclic-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Rep.FiniteCyclicGroup.groupHomologyIsoOdd",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupHomology/FiniteCyclic.lean",
+  "kind": "def",
+  "line": 121,
+  "labels": [
+   "ex:homology-cyclic-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Rep.barComplex",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/Resolution.lean",
+  "kind": "abbrev",
+  "line": 411,
+  "labels": [
+   "def:standard-resolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Rep.barComplex.d_single",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/Resolution.lean",
+  "kind": "lemma",
+  "line": 357,
+  "labels": [
+   "thm:standard-resolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Rep.barComplex.isoStandardComplex",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/Resolution.lean",
+  "kind": "def",
+  "line": 426,
+  "labels": [
+   "thm:standard-resolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Rep.barResolution",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/Resolution.lean",
+  "kind": "def",
+  "line": 436,
+  "labels": [
+   "thm:standard-resolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Rep.coind",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Coinduced.lean",
+  "kind": "abbrev",
+  "line": 128,
+  "labels": [
+   "def:induced-module"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Rep.coinvariantsAdjunction",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Coinvariants.lean",
+  "kind": "def",
+  "line": 388,
+  "labels": [
+   "prop:invariants-coinvariants"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Rep.coinvariantsFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Coinvariants.lean",
+  "kind": "def",
+  "line": 351,
+  "labels": [
+   "prop:invariants-coinvariants"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Rep.ind",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Induced.lean",
+  "kind": "abbrev",
+  "line": 101,
+  "labels": [
+   "def:induced-module"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Rep.indCoindIso",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/FiniteIndex.lean",
+  "kind": "def",
+  "line": 181,
+  "labels": [
+   "thm:shapiro-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Rep.standardComplex",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/Resolution.lean",
+  "kind": "def",
+  "line": 171,
+  "labels": [
+   "def:standard-resolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Rep.standardComplex.d_eq",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/Resolution.lean",
+  "kind": "theorem",
+  "line": 216,
+  "labels": [
+   "def:standard-resolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Rep.standardComplex.ε",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/Resolution.lean",
+  "kind": "def",
+  "line": 263,
+  "labels": [
+   "def:standard-resolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Rep.standardResolution",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/Resolution.lean",
+  "kind": "def",
+  "line": 324,
+  "labels": [
+   "thm:standard-resolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Representation.Coinvariants",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Coinvariants.lean",
+  "kind": "def",
+  "line": 59,
+  "labels": [
+   "def:g-module"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Representation.invariants",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Invariants.lean",
+  "kind": "def",
+  "line": 76,
+  "labels": [
+   "def:g-module"
   ],
   "sha256": null,
   "group": 2,
@@ -99183,6 +100132,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TopCat.Homotopy.congr_homologyMap_singularChainComplexFunctor",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SingularHomology/HomotopyInvariance.lean",
+  "kind": "lemma",
+  "line": 60,
+  "labels": [
+   "thm:homology-homotopy-invariance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TopCat.RelativeCWComplex",
   "source": "mathlib",
   "file": "Mathlib/Topology/CWComplex/Abstract/Basic.lean",
@@ -99190,6 +100152,19 @@
   "line": 72,
   "labels": [
    "def:cw-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopCat.singularHomology₀Iso",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicTopology/SingularHomology/HomologyZero.lean",
+  "kind": "def",
+  "line": 38,
+  "labels": [
+   "prop:singular-homology-components"
   ],
   "sha256": null,
   "group": 2,
@@ -120002,6 +120977,292 @@
   "review": "Mathlib"
  },
  {
+  "decl": "groupCohomology",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/Basic.lean",
+  "kind": "def",
+  "line": 181,
+  "labels": [
+   "def:group-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupCohomology.H0Iso",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/LowDegree.lean",
+  "kind": "def",
+  "line": 911,
+  "labels": [
+   "prop:group-homology-degree-zero"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupCohomology.H1Iso",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/LowDegree.lean",
+  "kind": "def",
+  "line": 963,
+  "labels": [
+   "thm:group-homology-degree-one"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupCohomology.H1IsoOfIsTrivial",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/LowDegree.lean",
+  "kind": "def",
+  "line": 996,
+  "labels": [
+   "thm:group-homology-degree-one"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupCohomology.IsCoboundary₁",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/LowDegree.lean",
+  "kind": "def",
+  "line": 547,
+  "labels": [
+   "def:crossed-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupCohomology.IsCocycle₁",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/LowDegree.lean",
+  "kind": "def",
+  "line": 496,
+  "labels": [
+   "def:crossed-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupCohomology.coboundaries₁",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/LowDegree.lean",
+  "kind": "def",
+  "line": 414,
+  "labels": [
+   "def:crossed-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupCohomology.cochainsMap",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/Functoriality.lean",
+  "kind": "def",
+  "line": 54,
+  "labels": [
+   "prop:group-homology-functoriality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupCohomology.cocycles₁",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/LowDegree.lean",
+  "kind": "def",
+  "line": 276,
+  "labels": [
+   "def:crossed-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupCohomology.coindIso",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/Shapiro.lean",
+  "kind": "def",
+  "line": 58,
+  "labels": [
+   "thm:shapiro-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupCohomology.inhomogeneousCochains",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/Basic.lean",
+  "kind": "abbrev",
+  "line": 119,
+  "labels": [
+   "def:group-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupCohomology.inhomogeneousCochainsIso",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/Basic.lean",
+  "kind": "def",
+  "line": 142,
+  "labels": [
+   "thm:group-homology-resolutions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupCohomology.map",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/Functoriality.lean",
+  "kind": "abbrev",
+  "line": 143,
+  "labels": [
+   "prop:group-homology-functoriality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupCohomology.mapShortComplex₁_exact",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/LongExactSequence.lean",
+  "kind": "lemma",
+  "line": 80,
+  "labels": [
+   "prop:group-homology-exact-sequence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupCohomology.mapShortComplex₂_exact",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/LongExactSequence.lean",
+  "kind": "lemma",
+  "line": 85,
+  "labels": [
+   "prop:group-homology-exact-sequence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupCohomology.mapShortComplex₃_exact",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/LongExactSequence.lean",
+  "kind": "lemma",
+  "line": 90,
+  "labels": [
+   "prop:group-homology-exact-sequence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupCohomology.map_comp",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/Functoriality.lean",
+  "kind": "lemma",
+  "line": 161,
+  "labels": [
+   "prop:group-homology-functoriality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupCohomology.map_id",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/Functoriality.lean",
+  "kind": "lemma",
+  "line": 158,
+  "labels": [
+   "prop:group-homology-functoriality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupCohomology.δ",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/LongExactSequence.lean",
+  "kind": "abbrev",
+  "line": 96,
+  "labels": [
+   "prop:group-homology-exact-sequence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupCohomology.δ_naturality",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/LongExactSequence.lean",
+  "kind": "theorem",
+  "line": 196,
+  "labels": [
+   "prop:group-homology-exact-sequence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupCohomologyIso",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/Basic.lean",
+  "kind": "def",
+  "line": 208,
+  "labels": [
+   "thm:group-homology-resolutions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupCohomologyIsoExt",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/Basic.lean",
+  "kind": "def",
+  "line": 199,
+  "labels": [
+   "thm:group-homology-resolutions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "groupFilterBasisOfComm",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/FilterBasis.lean",
@@ -120009,6 +121270,227 @@
   "line": 74,
   "labels": [
    "thm:identity-neighbourhoods"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupHomology",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupHomology/Basic.lean",
+  "kind": "def",
+  "line": 226,
+  "labels": [
+   "def:group-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupHomology.H0Iso",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupHomology/LowDegree.lean",
+  "kind": "def",
+  "line": 833,
+  "labels": [
+   "prop:group-homology-degree-zero"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupHomology.H1AddEquivOfIsTrivial",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupHomology/LowDegree.lean",
+  "kind": "def",
+  "line": 990,
+  "labels": [
+   "thm:group-homology-degree-one"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupHomology.chainsMap",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupHomology/Functoriality.lean",
+  "kind": "def",
+  "line": 57,
+  "labels": [
+   "prop:group-homology-functoriality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupHomology.indIso",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupHomology/Shapiro.lean",
+  "kind": "def",
+  "line": 67,
+  "labels": [
+   "thm:shapiro-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupHomology.inhomogeneousChains",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupHomology/Basic.lean",
+  "kind": "abbrev",
+  "line": 152,
+  "labels": [
+   "def:group-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupHomology.inhomogeneousChains.d_single",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupHomology/Basic.lean",
+  "kind": "theorem",
+  "line": 131,
+  "labels": [
+   "def:group-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupHomology.inhomogeneousChainsIso",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupHomology/Basic.lean",
+  "kind": "def",
+  "line": 180,
+  "labels": [
+   "thm:group-homology-resolutions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupHomology.map",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupHomology/Functoriality.lean",
+  "kind": "abbrev",
+  "line": 156,
+  "labels": [
+   "prop:group-homology-functoriality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupHomology.mapShortComplex₁_exact",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupHomology/LongExactSequence.lean",
+  "kind": "lemma",
+  "line": 77,
+  "labels": [
+   "prop:group-homology-exact-sequence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupHomology.mapShortComplex₂_exact",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupHomology/LongExactSequence.lean",
+  "kind": "lemma",
+  "line": 82,
+  "labels": [
+   "prop:group-homology-exact-sequence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupHomology.mapShortComplex₃_exact",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupHomology/LongExactSequence.lean",
+  "kind": "lemma",
+  "line": 87,
+  "labels": [
+   "prop:group-homology-exact-sequence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupHomology.map_comp",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupHomology/Functoriality.lean",
+  "kind": "lemma",
+  "line": 175,
+  "labels": [
+   "prop:group-homology-functoriality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupHomology.map_id",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupHomology/Functoriality.lean",
+  "kind": "lemma",
+  "line": 171,
+  "labels": [
+   "prop:group-homology-functoriality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupHomology.δ",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupHomology/LongExactSequence.lean",
+  "kind": "abbrev",
+  "line": 93,
+  "labels": [
+   "prop:group-homology-exact-sequence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupHomologyIso",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupHomology/Basic.lean",
+  "kind": "def",
+  "line": 253,
+  "labels": [
+   "thm:group-homology-resolutions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "groupHomologyIsoTor",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupHomology/Basic.lean",
+  "kind": "def",
+  "line": 245,
+  "labels": [
+   "thm:group-homology-resolutions"
   ],
   "sha256": null,
   "group": 2,
@@ -120354,6 +121836,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "homotopyEquivalences_le_quasiIso",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/QuasiIso.lean",
+  "kind": "lemma",
+  "line": 356,
+  "labels": [
+   "prop:chain-homotopy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "homotopyGroupEquivFundamentalGroup",
   "source": "mathlib",
   "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
@@ -120557,6 +122052,19 @@
   "line": 88,
   "labels": [
    "thm:frame-heyting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "inhomogeneousCochains.d",
+  "source": "mathlib",
+  "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/Basic.lean",
+  "kind": "def",
+  "line": 85,
+  "labels": [
+   "def:group-homology"
   ],
   "sha256": null,
   "group": 2,
@@ -125302,6 +126810,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "maxFoelner",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/FoelnerFilter.lean",
+  "kind": "def",
+  "line": 216,
+  "labels": [
+   "thm:amenable-folner"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "maximal_orthonormal_iff_orthogonalComplement_eq_bot",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/Projection/FiniteDimensional.lean",
@@ -127643,6 +129164,19 @@
   "line": 80,
   "labels": [
    "prop:cantor-set-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "quasiIsoAt_iff_isIso_homologyMap",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Homology/QuasiIso.lean",
+  "kind": "lemma",
+  "line": 68,
+  "labels": [
+   "def:chain-map"
   ],
   "sha256": null,
   "group": 2,
@@ -132171,6 +133705,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "ChainComplex.projective_cycles_of_projective_homology",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/Split.lean",
+  "kind": "theorem",
+  "line": 452,
+  "labels": [
+   "cor:acyclic-projective-contractible"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CochainComplex.quasiIso_iff_acyclic_mappingCone",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/HomotopyCategory/MappingCone.lean",
+  "kind": "theorem",
+  "line": 597,
+  "labels": [
+   "prop:mapping-cone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "ContDiffOn.hasWeakFDerivOn_fderiv",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Basic.lean",
@@ -132574,6 +134134,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "ContinuousMap.Homotopic.homologyMap_eq",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/Homotopy/Invariance.lean",
+  "kind": "theorem",
+  "line": 330,
+  "labels": [
+   "thm:homology-homotopy-invariance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousMap.HomotopyEquiv.singularCohomologyIso",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/HomotopyInvariance.lean",
+  "kind": "def",
+  "line": 149,
+  "labels": [
+   "thm:homology-homotopy-invariance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ContinuousMap.HomotopyEquiv.singularHomologyIso",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/Homotopy/Invariance.lean",
+  "kind": "def",
+  "line": 247,
+  "labels": [
+   "thm:homology-homotopy-invariance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "ContinuousOn.index_eq_of_isPreconnected",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Fredholm/ContinuousFamily.lean",
@@ -132633,6 +134232,45 @@
   "line": 94,
   "labels": [
    "def:infinitary-logic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "HomologicalComplex.Acyclic.nonempty_homotopy_id_zero_of_projective_cycles",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/Split.lean",
+  "kind": "theorem",
+  "line": 395,
+  "labels": [
+   "cor:acyclic-projective-contractible"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "HomologicalComplex.free_cycles_of_isPrincipalIdealRing",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/PrincipalIdealRing.lean",
+  "kind": "instance",
+  "line": 64,
+  "labels": [
+   "thm:universal-coefficients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "HomologicalComplex.isSplitMono_iCycles_of_isPrincipalIdealRing",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/PrincipalIdealRing.lean",
+  "kind": "instance",
+  "line": 72,
+  "labels": [
+   "thm:universal-coefficients"
   ],
   "sha256": null,
   "group": 2,
@@ -132803,6 +134441,58 @@
   "line": 91,
   "labels": [
    "thm:first-variation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsQuotientCoveringMap.singularChainsRepCoinvariantsTensorIso",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/ModuleChains/GroupHomology.lean",
+  "kind": "def",
+  "line": 215,
+  "labels": [
+   "prop:singular-chains-covering"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsQuotientCoveringMap.singularCochainComplexIsoLinearYonedaObj",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/GroupCohomology.lean",
+  "kind": "def",
+  "line": 153,
+  "labels": [
+   "prop:singular-chains-covering"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsQuotientCoveringMap.singularCohomologyIsoGroupCohomology",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/GroupCohomology.lean",
+  "kind": "def",
+  "line": 249,
+  "labels": [
+   "thm:homology-aspherical-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "IsQuotientCoveringMap.singularHomologyIsoGroupHomology",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/ModuleChains/GroupHomology.lean",
+  "kind": "def",
+  "line": 242,
+  "labels": [
+   "thm:homology-aspherical-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -133234,6 +134924,136 @@
   "line": 86,
   "labels": [
    "thm:convex-weakly-lsc"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Rep.InfiniteCyclicGroup.groupCohomologyIso₁",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Homological/GroupCohomology/InfiniteCyclic.lean",
+  "kind": "def",
+  "line": 92,
+  "labels": [
+   "ex:homology-cyclic-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Rep.InfiniteCyclicGroup.groupHomologyIso₁",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Homological/GroupHomology/InfiniteCyclic.lean",
+  "kind": "def",
+  "line": 193,
+  "labels": [
+   "ex:homology-cyclic-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Rep.InfiniteCyclicGroup.isZero_groupCohomology_add_two",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Homological/GroupCohomology/InfiniteCyclic.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "ex:homology-cyclic-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Rep.InfiniteCyclicGroup.isZero_groupHomology_add_two",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Homological/GroupHomology/InfiniteCyclic.lean",
+  "kind": "theorem",
+  "line": 159,
+  "labels": [
+   "ex:homology-cyclic-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Rep.augmentationIdeal",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Homological/Augmentation/Basic.lean",
+  "kind": "def",
+  "line": 109,
+  "labels": [
+   "lem:augmentation-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Rep.augmentationSES_shortExact",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Homological/Augmentation/Basic.lean",
+  "kind": "theorem",
+  "line": 165,
+  "labels": [
+   "lem:augmentation-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Rep.groupCohomologyKronecker",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Homological/GroupCohomology/Kronecker.lean",
+  "kind": "def",
+  "line": 62,
+  "labels": [
+   "prop:group-homology-duality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Rep.groupCohomologyKronecker_naturality",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Homological/GroupCohomology/Kronecker.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "prop:group-homology-duality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Rep.groupCohomologyKronecker_π_π",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Homological/GroupCohomology/Kronecker.lean",
+  "kind": "theorem",
+  "line": 198,
+  "labels": [
+   "prop:group-homology-duality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Representation.freeCocycleEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Homological/GroupCohomology/PresentedGroup.lean",
+  "kind": "def",
+  "line": 119,
+  "labels": [
+   "prop:homology-free-groups"
   ],
   "sha256": null,
   "group": 2,
@@ -134037,6 +135857,123 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Amenable",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Amenable/Basic.lean",
+  "kind": "class",
+  "line": 216,
+  "labels": [
+   "def:amenable-discrete-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Amenable.of_commGroup",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Amenable/Abelian.lean",
+  "kind": "instance",
+  "line": 90,
+  "labels": [
+   "thm:amenable-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Amenable.of_directed_of_iSup_eq_top",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Amenable/DirectedUnion.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "thm:amenable-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Amenable.of_finiteIndex",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Amenable/Extension.lean",
+  "kind": "theorem",
+  "line": 247,
+  "labels": [
+   "cor:amenable-solvable-free"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Amenable.of_forall_fg",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Amenable/DirectedUnion.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "thm:amenable-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Amenable.of_injective",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Amenable/Subgroup.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "thm:amenable-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Amenable.of_surjective",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Amenable/Discrete.lean",
+  "kind": "theorem",
+  "line": 240,
+  "labels": [
+   "thm:amenable-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.AugmentationIdeal.singleSub",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Homological/Augmentation/Basic.lean",
+  "kind": "def",
+  "line": 316,
+  "labels": [
+   "lem:augmentation-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.AugmentationIdeal.span_range_singleSub_eq_top",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Homological/Augmentation/Basic.lean",
+  "kind": "theorem",
+  "line": 380,
+  "labels": [
+   "lem:augmentation-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.CalkinAlgebra.isUnit_mk_iff",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Fredholm/Calkin.lean",
@@ -134044,6 +135981,97 @@
   "line": 52,
   "labels": [
    "thm:fredholm-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ChainComplex.exact_extToHomology_kronecker",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/UniversalCoefficient/Basic.lean",
+  "kind": "theorem",
+  "line": 224,
+  "labels": [
+   "thm:universal-coefficients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ChainComplex.extToHomology_injective",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/UniversalCoefficient/Basic.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "thm:universal-coefficients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ChainComplex.kronecker",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/Kronecker.lean",
+  "kind": "def",
+  "line": 107,
+  "labels": [
+   "prop:evaluation-pairing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ChainComplex.kronecker_homologyπ_homologyπ",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/Kronecker.lean",
+  "kind": "lemma",
+  "line": 321,
+  "labels": [
+   "prop:evaluation-pairing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ChainComplex.kronecker_naturality",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/Kronecker.lean",
+  "kind": "lemma",
+  "line": 125,
+  "labels": [
+   "prop:evaluation-pairing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ChainComplex.kronecker_surjective_of_isSplitMono",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/Kronecker.lean",
+  "kind": "theorem",
+  "line": 282,
+  "labels": [
+   "thm:universal-coefficients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ChainComplex.universalCoefficientEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Homology/UniversalCoefficient/Basic.lean",
+  "kind": "def",
+  "line": 252,
+  "labels": [
+   "thm:universal-coefficients"
   ],
   "sha256": null,
   "group": 2,
@@ -135223,6 +137251,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.HurewiczOne.hurewiczHomologyAddEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Homotopy/Hurewicz/One/Basic.lean",
+  "kind": "def",
+  "line": 797,
+  "labels": [
+   "thm:first-homology-fundamental-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HurewiczOne.hurewiczHomologyAddEquiv_ofMul_of_mk",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Homotopy/Hurewicz/One/Basic.lean",
+  "kind": "lemma",
+  "line": 808,
+  "labels": [
+   "thm:first-homology-fundamental-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsDeltaSystem",
   "source": "tauceti",
   "file": "TauCeti/SetTheory/Cardinal/DeltaSystem.lean",
@@ -135283,6 +137337,123 @@
   "line": 94,
   "labels": [
    "prop:delta-system-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Mean",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Amenable/Mean.lean",
+  "kind": "structure",
+  "line": 80,
+  "labels": [
+   "def:mean"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Mean.IsLeftInvariant",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Amenable/Basic.lean",
+  "kind": "def",
+  "line": 103,
+  "labels": [
+   "def:amenable-discrete-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Mean.abs_apply_le_norm",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Amenable/Mean.lean",
+  "kind": "theorem",
+  "line": 195,
+  "labels": [
+   "prop:means"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Mean.apply_le_ciSup",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Amenable/Mean.lean",
+  "kind": "theorem",
+  "line": 188,
+  "labels": [
+   "prop:means"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Mean.boundedContinuousFunctionEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Amenable/Discrete.lean",
+  "kind": "def",
+  "line": 57,
+  "labels": [
+   "def:mean"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Mean.ciInf_le_apply",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Amenable/Mean.lean",
+  "kind": "theorem",
+  "line": 182,
+  "labels": [
+   "prop:means"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Mean.contentEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Amenable/Content.lean",
+  "kind": "def",
+  "line": 156,
+  "labels": [
+   "prop:means"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Mean.isCompact_range_toWeakDual",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Amenable/WeakStar.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "prop:means"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Mean.isLeftInvariant_uniform",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Amenable/Finite.lean",
+  "kind": "theorem",
+  "line": 190,
+  "labels": [
+   "thm:amenable-permanence"
   ],
   "sha256": null,
   "group": 2,
@@ -138640,6 +140811,71 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.amenable_iff_exists_boundedContinuousFunction_mean",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Amenable/Discrete.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "def:amenable-discrete-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.amenable_iff_exists_finset",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Amenable/DiscreteFoelner.lean",
+  "kind": "theorem",
+  "line": 298,
+  "labels": [
+   "thm:amenable-folner"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.amenable_iff_exists_sum_tsum_abs_sub_lt",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Amenable/DiscreteFoelner.lean",
+  "kind": "theorem",
+  "line": 255,
+  "labels": [
+   "thm:amenable-folner"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.amenable_iff_hasFoelnerSets",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Amenable/DiscreteFoelner.lean",
+  "kind": "theorem",
+  "line": 286,
+  "labels": [
+   "thm:amenable-folner"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.amenable_iff_subgroup_quotient",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Amenable/Extension.lean",
+  "kind": "theorem",
+  "line": 220,
+  "labels": [
+   "thm:amenable-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.analyticSet_graph_iff_measurable",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Constructions/Polish/Graph.lean",
@@ -138790,6 +141026,19 @@
   "line": 261,
   "labels": [
    "ex:log-bmo"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.classifyingSpaceFundamentalGroupMulEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/ClassifyingSpace/EilenbergMacLane.lean",
+  "kind": "def",
+  "line": 67,
+  "labels": [
+   "thm:homology-aspherical-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -139200,6 +141449,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.groupCohomology.map_eq_id_of_inner",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Homological/GroupCohomology/InnerConjugation.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "prop:group-homology-functoriality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.groupHomology.δ_naturality",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Homological/GroupHomology/LongExactSequence.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "prop:group-homology-exact-sequence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.hasBoundedSublevelsOn_iff_forall_exists_le_of_le_norm",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Variational/BoundedSublevels.lean",
@@ -139370,6 +141645,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.instContractibleSpaceUniversalGSpace",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/ClassifyingSpace/Contractible.lean",
+  "kind": "instance",
+  "line": 36,
+  "labels": [
+   "thm:homology-aspherical-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.instSeparatingDualOfLocallyConvexSpace",
   "source": "tauceti",
   "file": "TauCeti/Analysis/LocallyConvex/Separation.lean",
@@ -139448,6 +141736,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isColimitCofanSingularHomology",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/Additivity.lean",
+  "kind": "def",
+  "line": 206,
+  "labels": [
+   "prop:singular-homology-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isCompact_closure_of_comp_add_sub_of_unifTight",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Function/Lp/FrechetKolmogorov.lean",
@@ -139513,6 +141814,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isEmpty_homotopyEquiv_sphere_of_contractibleSpace",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Sphere/Contractible.lean",
+  "kind": "theorem",
+  "line": 67,
+  "labels": [
+   "prop:homology-spheres"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isFredholm_iff_exists_isCompactOperator_comp_sub_one",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Fredholm/CompactPerturbation.lean",
@@ -139546,6 +141860,19 @@
   "line": 111,
   "labels": [
    "prop:identity-minus-compact-index"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isLimitFanSingularCohomology",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/Additivity/Basic.lean",
+  "kind": "def",
+  "line": 100,
+  "labels": [
+   "prop:singular-homology-components"
   ],
   "sha256": null,
   "group": 2,
@@ -139598,6 +141925,71 @@
   "line": 85,
   "labels": [
    "ex:lipschitz-domains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isQuotientCoveringMap_classifyingSpaceProj",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/ClassifyingSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "thm:homology-aspherical-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isZero_groupHomology_freeGroup",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/ClassifyingSpace/WedgeCircles.lean",
+  "kind": "theorem",
+  "line": 264,
+  "labels": [
+   "prop:homology-free-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isZero_reducedSingularHomologyFunctor_sphere_of_ne",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/Sphere.lean",
+  "kind": "theorem",
+  "line": 444,
+  "labels": [
+   "prop:homology-spheres"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isZero_singularCohomology_of_contractibleSpace",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/Point.lean",
+  "kind": "theorem",
+  "line": 272,
+  "labels": [
+   "thm:homology-homotopy-invariance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isZero_singularHomologyFunctor_of_contractibleSpace",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/Contractible.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "thm:homology-homotopy-invariance"
   ],
   "sha256": null,
   "group": 2,
@@ -139715,6 +142107,32 @@
   "line": 166,
   "labels": [
    "lem:mollification"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.not_amenable_freeGroup",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Amenable/FreeGroup.lean",
+  "kind": "theorem",
+  "line": 40,
+  "labels": [
+   "cor:amenable-solvable-free"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.not_amenable_of_injective_freeGroup",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Amenable/FreeGroup.lean",
+  "kind": "theorem",
+  "line": 46,
+  "labels": [
+   "cor:amenable-solvable-free"
   ],
   "sha256": null,
   "group": 2,
@@ -139890,6 +142308,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.reducedSingularHomologySphereIso",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/Sphere.lean",
+  "kind": "def",
+  "line": 503,
+  "labels": [
+   "prop:homology-spheres"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.roomsAndPassages",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/RoomsAndPassages.lean",
@@ -139955,6 +142386,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.singularCohomologyPointZeroIso",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/Point.lean",
+  "kind": "def",
+  "line": 127,
+  "labels": [
+   "prop:singular-homology-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.slobodeckijEnergy",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/Fractional/Basic.lean",
@@ -139975,6 +142419,32 @@
   "line": 184,
   "labels": [
    "prop:fractional-sobolev-comparison"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.smallSingularChainHomotopyEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/Subdivision/Small/Equiv.lean",
+  "kind": "def",
+  "line": 91,
+  "labels": [
+   "thm:small-chains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.smallSingularHomologyIso",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/Subdivision/Small/Equiv.lean",
+  "kind": "def",
+  "line": 124,
+  "labels": [
+   "thm:small-chains"
   ],
   "sha256": null,
   "group": 2,
@@ -140319,6 +142789,474 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TopCat.Homotopy.congr_singularCohomologyMap",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/HomotopyInvariance.lean",
+  "kind": "lemma",
+  "line": 89,
+  "labels": [
+   "thm:homology-homotopy-invariance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopCat.exact_singularExtToCohomology_singularKronecker",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/UniversalCoefficient.lean",
+  "kind": "theorem",
+  "line": 412,
+  "labels": [
+   "prop:singular-universal-coefficients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopCat.mayerVietoris_exact₁",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/MayerVietoris/Basic.lean",
+  "kind": "lemma",
+  "line": 232,
+  "labels": [
+   "thm:mayer-vietoris"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopCat.mayerVietoris_exact₂",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/MayerVietoris/Basic.lean",
+  "kind": "lemma",
+  "line": 246,
+  "labels": [
+   "thm:mayer-vietoris"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopCat.mayerVietoris_exact₃",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/MayerVietoris/Basic.lean",
+  "kind": "lemma",
+  "line": 260,
+  "labels": [
+   "thm:mayer-vietoris"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopCat.mayerVietorisδ",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/MayerVietoris/Basic.lean",
+  "kind": "def",
+  "line": 188,
+  "labels": [
+   "thm:mayer-vietoris"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopCat.mayerVietorisδ_naturality",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/MayerVietoris/Basic.lean",
+  "kind": "lemma",
+  "line": 371,
+  "labels": [
+   "thm:mayer-vietoris"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopCat.singularCochainComplex",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/Basic.lean",
+  "kind": "abbrev",
+  "line": 114,
+  "labels": [
+   "def:singular-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopCat.singularCohomology",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/Basic.lean",
+  "kind": "abbrev",
+  "line": 150,
+  "labels": [
+   "def:singular-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopCat.singularCohomologyMap",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/Basic.lean",
+  "kind": "abbrev",
+  "line": 156,
+  "labels": [
+   "def:singular-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopCat.singularCohomologyMayerVietoris_exact₁",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/MayerVietoris/Basic.lean",
+  "kind": "lemma",
+  "line": 497,
+  "labels": [
+   "thm:mayer-vietoris"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopCat.singularCohomologyMayerVietoris_exact₂",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/MayerVietoris/Basic.lean",
+  "kind": "lemma",
+  "line": 510,
+  "labels": [
+   "thm:mayer-vietoris"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopCat.singularCohomologyMayerVietoris_exact₃",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/MayerVietoris/Basic.lean",
+  "kind": "lemma",
+  "line": 524,
+  "labels": [
+   "thm:mayer-vietoris"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopCat.singularCohomologyMayerVietorisδ",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/MayerVietoris/Basic.lean",
+  "kind": "def",
+  "line": 463,
+  "labels": [
+   "thm:mayer-vietoris"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopCat.singularKronecker",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/Kronecker.lean",
+  "kind": "def",
+  "line": 86,
+  "labels": [
+   "prop:singular-universal-coefficients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopCat.singularKroneckerEquivOne",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/UniversalCoefficient.lean",
+  "kind": "def",
+  "line": 179,
+  "labels": [
+   "prop:singular-universal-coefficients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopCat.singularKronecker_naturality",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/Kronecker.lean",
+  "kind": "lemma",
+  "line": 110,
+  "labels": [
+   "prop:singular-universal-coefficients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopCat.singularKronecker_surjective",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/UniversalCoefficient.lean",
+  "kind": "theorem",
+  "line": 438,
+  "labels": [
+   "prop:singular-universal-coefficients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopCat.singularUniversalCoefficientEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/UniversalCoefficient.lean",
+  "kind": "def",
+  "line": 449,
+  "labels": [
+   "prop:singular-universal-coefficients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopPair.Homotopy.congr_singularCohomologyMap",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/HomotopyInvariance.lean",
+  "kind": "lemma",
+  "line": 200,
+  "labels": [
+   "prop:relative-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopPair.Homotopy.congr_singularHomologyMap",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/Homotopy/Invariance.lean",
+  "kind": "lemma",
+  "line": 123,
+  "labels": [
+   "prop:relative-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopPair.isIso_singularCohomologyMap_excisionMap",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/Excision.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "thm:excision"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopPair.isIso_singularCohomologyMap_excisionMap_compl",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/Excision.lean",
+  "kind": "theorem",
+  "line": 166,
+  "labels": [
+   "thm:excision"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopPair.isIso_singularHomologyMap_excisionMap",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/Excision.lean",
+  "kind": "theorem",
+  "line": 254,
+  "labels": [
+   "thm:excision"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopPair.isIso_singularHomologyMap_excisionMap_compl",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/Excision.lean",
+  "kind": "theorem",
+  "line": 265,
+  "labels": [
+   "thm:excision"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopPair.singularChainComplex",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/Relative.lean",
+  "kind": "abbrev",
+  "line": 201,
+  "labels": [
+   "def:relative-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopPair.singularCohomology",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/Relative.lean",
+  "kind": "abbrev",
+  "line": 251,
+  "labels": [
+   "def:relative-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopPair.singularCohomology_exact_relative",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/Relative.lean",
+  "kind": "lemma",
+  "line": 559,
+  "labels": [
+   "prop:relative-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopPair.singularCohomology_exact_space",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/Relative.lean",
+  "kind": "lemma",
+  "line": 587,
+  "labels": [
+   "prop:relative-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopPair.singularCohomology_exact_subspace",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/Relative.lean",
+  "kind": "lemma",
+  "line": 592,
+  "labels": [
+   "prop:relative-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopPair.singularCohomologyδ_naturality",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Cohomology/Relative.lean",
+  "kind": "lemma",
+  "line": 714,
+  "labels": [
+   "prop:relative-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopPair.singularHomology_exact_relative",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/Relative.lean",
+  "kind": "lemma",
+  "line": 827,
+  "labels": [
+   "prop:relative-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopPair.singularHomology_exact_space",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/Relative.lean",
+  "kind": "lemma",
+  "line": 822,
+  "labels": [
+   "prop:relative-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopPair.singularHomology_exact_subspace",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/Relative.lean",
+  "kind": "lemma",
+  "line": 817,
+  "labels": [
+   "prop:relative-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopPair.singularHomologyδ",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/Relative.lean",
+  "kind": "abbrev",
+  "line": 800,
+  "labels": [
+   "prop:relative-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TopPair.singularHomologyδ_naturality",
+  "source": "tauceti",
+  "file": "TauCeti/AlgebraicTopology/Singular/Relative.lean",
+  "kind": "lemma",
+  "line": 903,
+  "labels": [
+   "prop:relative-homology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "WeakDual.isCompact_polar_of_mem_nhds",
   "source": "tauceti",
   "file": "TauCeti/Analysis/LocallyConvex/WeakDual/BanachAlaoglu.lean",
@@ -140365,6 +143303,97 @@
   "line": 179,
   "labels": [
    "thm:locally-convex-metrizable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "groupCohomology.isZero_coindBot_succ",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Homological/GroupCohomology/Coinduced.lean",
+  "kind": "theorem",
+  "line": 53,
+  "labels": [
+   "thm:shapiro-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "groupCohomology.natCard_nsmul_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Homological/GroupCohomology/Corestriction.lean",
+  "kind": "theorem",
+  "line": 493,
+  "labels": [
+   "thm:homology-finite-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "groupCohomology.subsingleton_of_bijective_nsmul",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Homological/GroupCohomology/Corestriction.lean",
+  "kind": "theorem",
+  "line": 504,
+  "labels": [
+   "thm:homology-finite-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "groupHomology.finite_succ",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Homological/GroupHomology/Finiteness.lean",
+  "kind": "instance",
+  "line": 56,
+  "labels": [
+   "thm:homology-finite-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "groupHomology.isZero_indBot_succ",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Homological/GroupHomology/Induced.lean",
+  "kind": "theorem",
+  "line": 54,
+  "labels": [
+   "thm:shapiro-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "groupHomology.natCard_nsmul_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Homological/GroupHomology/Transfer/Basic.lean",
+  "kind": "theorem",
+  "line": 184,
+  "labels": [
+   "thm:homology-finite-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "groupHomology.subsingleton_of_bijective_nsmul",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/Homological/GroupHomology/Transfer/Basic.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "thm:homology-finite-groups"
   ],
   "sha256": null,
   "group": 2,
