@@ -1,0 +1,131 @@
+# Formalisations of statements of the area Ordinary differential equations (34-XX)
+# (see formal/README.md).
+
+def:integral-curve:
+  - decl: [IsIntegralCurve, IsIntegralCurveOn, IsIntegralCurveAt]
+    match: definition
+    note: >-
+      In that order: an integral curve on the whole line, on a set of times,
+      and at one time. The curve and the field are functions of a real time,
+      with values in a normed space over the reals, not necessarily complete.
+      A derivative within a set is a limit of difference quotients along that
+      set. At an isolated time the punctured neighbourhood within the set is
+      the empty filter, and a limit along the empty filter holds for every
+      value, so every vector is a derivative within the set. An integral curve at a
+      time is a derivative at every nearby time; the same file records that
+      this is an integral curve on some open interval about that time.
+    checked: 2026-12-25
+
+thm:picard-lindelof:
+  - decl: IsPicardLindelof.exists_eq_forall_mem_Icc_hasDerivWithinAt
+    match: same
+    note: >-
+      The space is a complete normed space over the reals. Every field of
+      IsPicardLindelof is a hypothesis: a Lipschitz condition in the state on
+      the closed ball, continuity in time, a bound on the norm, and the
+      inequality relating the length of the interval to the radii. The numbers
+      a, r, L, and K are nonnegative reals, and a − r is the truncated
+      subtraction, the maximum of the ordinary difference and zero. The page
+      uses ordinary subtraction. If r is larger than a and the product on the
+      left is zero, the inequality in Lean can hold and the written one
+      cannot. Whenever the written inequality holds, its right-hand side is
+      nonnegative, so the two subtractions agree. The curve is a function on
+      the whole line. The existence proof extends the fixed point by the
+      constant value at each endpoint outside the interval, and those values
+      do not enter a derivative within the interval. FunSpace consists of
+      Lipschitz curves. The written proof uses continuous curves with values
+      in the closed ball, and an iterate of the Picard operator. The argument
+      in Lean also uses an iterate, so the time interval is not shortened: the
+      Lipschitz constant of the field times the length of the interval need
+      not be smaller than one. The fixed point is a solution on the whole
+      interval.
+    checked: 2026-12-25
+
+thm:ode-uniqueness:
+  - decl: ODE_solution_unique
+    match: same
+    note: >-
+      The space is a normed space over the reals, not necessarily complete.
+      The field is Lipschitz in the state, with a nonnegative constant, at
+      every time and on the whole space. The two curves are functions on the
+      line, continuous on the closed interval, and ODE_solution_unique assumes
+      a right derivative along the closed ray of times at least t, for each t
+      in the half-open interval from a to b. The written curves are defined on
+      the closed interval, and the right derivative uses increments that
+      remain inside it. For t strictly less than b only small positive
+      increments enter the limit, so the two conditions are the same germ.
+    checked: 2026-12-25
+
+thm:picard-flow-lipschitz:
+  - decl: IsPicardLindelof.exists_forall_mem_closedBall_eq_hasDerivWithinAt_lipschitzOnWith
+    match: same
+    note: >-
+      The hypotheses are those of the Picard–Lindelöf theorem, including the
+      truncated subtraction a − r. One nonnegative Lipschitz constant works at
+      every time. The map on initial values is defined on the whole space, and
+      the stated properties use only the closed ball. Each curve is a function
+      on the line, extended by constants outside the interval, and those
+      values do not enter a derivative within the interval.
+    checked: 2026-12-25
+
+cor:picard-cont-diff:
+  - decl: IsPicardLindelof.of_contDiffAt_one
+    match: general
+    note: >-
+      Continuous differentiability of order one at the centre means that, on a
+      neighbourhood of that point, the field is differentiable and the
+      derivative is continuous. The declaration gives a positive ε and
+      nonnegative a, r, L, and K, with r positive, such that the
+      time-independent field satisfies IsPicardLindelof on the interval from
+      s − ε to s + ε for every initial time s. It does not use completeness.
+      It is not the stronger family
+      exists_forall_mem_closedBall_exists_eq_forall_mem_Ioo_hasDerivAt, a
+      curve for every nearby initial value, which is not stated.
+    checked: 2026-12-25
+  - decl: ContDiffAt.exists_forall_mem_closedBall_exists_eq_forall_mem_Ioo_hasDerivAt₀
+    match: same
+    note: >-
+      One integral curve through the centre, on an open interval, with a
+      two-sided derivative. The space is a complete normed space over the
+      reals. The stronger family of a curve for every nearby initial value is
+      not stated.
+    checked: 2026-12-25
+
+def:gronwall-bound:
+  - decl: gronwallBound
+    match: definition
+    note: >-
+      The same two formulas, the linear one when K is zero and the exponential
+      one otherwise.
+    checked: 2026-12-25
+  - decl: [gronwallBound_x0, gronwallBound_ε0]
+    match: same
+    note: >-
+      The value at time zero is δ, and the value with ε equal to zero is δ
+      times the exponential of K times the time.
+    checked: 2026-12-25
+
+lem:gronwall-scalar:
+  - decl: le_gronwallBound_of_liminf_deriv_right_le
+    match: same
+    note: >-
+      The function is defined on the whole line and continuous on the closed
+      interval. Lean assumes an auxiliary function whose value is at most K
+      times the function plus ε, and such that every number strictly above
+      that value is frequently strictly above a right difference quotient.
+      The lemma on the page assumes that the liminf of those quotients is at
+      most K times the function plus ε. The two formulations are equivalent.
+    checked: 2026-12-25
+
+thm:gronwall:
+  - decl: norm_le_gronwallBound_of_norm_deriv_right_le
+    match: same
+    note: >-
+      The curve takes values in a normed space over the reals, not necessarily
+      complete, and is continuous on the closed interval. The derivative is a
+      right derivative along the closed ray of times at least t. The
+      comparison for the norm reduces to the scalar inequality: the liminf of
+      the right quotients of the norm is at most the norm of that right
+      derivative, and the scalar formulations by an auxiliary function and by
+      the liminf are equivalent.
+    checked: 2026-12-25

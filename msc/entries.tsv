@@ -12,6 +12,7 @@ stem	primary	secondary	note
 03-mathematical-logic/40-types	03C07	54H30	
 03-mathematical-logic/41-categoricity-dense-linear-orders	03C35	03C64 06A05	
 03-mathematical-logic/42-fraisse-limits	03C15	03C50	
+03-mathematical-logic/67-projective-fraisse-limits	03C15	54F15 03C98	projective Fraïssé limits (03C15); the pseudo-arc as a quotient of a limit (54F15); applications of model theory (03C98)
 03-mathematical-logic/43-model-theory-algebraically-closed-fields	03C60	12L12 14A99	
 03-mathematical-logic/44-automata-regular-languages	03D05	68Q45	
 03-mathematical-logic/45-primitive-recursive-functions	03D20		
@@ -217,6 +218,9 @@ stem	primary	secondary	note
 20-group-theory/16-cayley-graphs	20F65	05C25 20F05	word length and word metrics, Cayley graphs, the Gromov product
 20-group-theory/17-growth-of-groups	20F69	20F65 20F05	growth functions, Fekete's lemma, exponential and polynomial growth
 20-group-theory/18-homology-of-groups	20J06	20J05 18G15	bar resolution, low degrees, induced modules, finite groups
+20-group-theory/19-bounded-cohomology-of-groups	20J06	43A07 46M18	relatively injective modules, strong resolutions; amenable groups (43A07)
+20-group-theory/20-l1-homology-of-groups	20J06	43A07 46M18	duality with bounded cohomology, degree one, amenable normal subgroups (43A07)
+20-group-theory/21-quasimorphisms	20J06	20E05 20F12 37E45	free groups (20E05), commutators (20F12), translation numbers (37E45)
 22-topological-groups/01-topological-groups	22A05	54H11	
 22-topological-groups/02-subgroups-quotients-products	22A05	54H11	
 22-topological-groups/03-separation	22A05	54H11 54D10	
@@ -252,6 +256,9 @@ stem	primary	secondary	note
 26-real-functions/02-extended-real-numbers	26A03	40A05 54F05 54E35	limits superior of sequences (40A05); order topologies (54F05); extended pseudometrics (54E35)
 28-measure-and-integration/01-measures-and-extension	28A12	28A05	sigma-algebras and measurable sets (28A05)
 30-complex-variable/01-riemann-surfaces	30F20	03E15 32Q99	conformal equivalence under Borel reducibility, as Hjorth and Kechris
+30-complex-variable/02-schwarz-lemma	30C80	30F45	the Schwarz--Pick lemma and the pseudo-hyperbolic distance (30F45)
+34-ordinary-differential-equations/01-picard-lindelof	34A12		the Picard--Lindelöf theorem
+34-ordinary-differential-equations/02-gronwall	34A40		Grönwall's inequality
 35-partial-differential-equations/04-classical-maximum-principles	35B50	35J15 35B51 35B45	maximum principles for elliptic equations of second order (35J15); comparison principles (35B51); bounds for solutions (35B45)
 35-partial-differential-equations/05-maximum-principle-weak-solutions	35B50	35J25 35D30 35B45 35B51	the maximum principle for weak solutions (35D30); the Dirichlet problem (35J25); bounds for solutions (35B45); comparison principles (35B51)
 35-partial-differential-equations/06-aleksandrov-bakelman-pucci	35B50	35J15 35B45 28A75	the maximum principle for strong solutions of elliptic equations in non-divergence form (35J15), with estimates (35B45); the measure of the image of a contact set (28A75)
@@ -289,6 +296,7 @@ stem	primary	secondary	note
 37-dynamical-systems/35-meagre-orbits	37B05	22A05 54H11 54E52	minimal flows with meagre orbits (54E52)
 37-dynamical-systems/36-bohr-recurrence	37B20	11B05 05C15 22A05	difference sets of syndetic sets (11B05); chromatic numbers of Cayley graphs of the integers (05C15); monothetic groups (22A05)
 37-dynamical-systems/30-periodic-points	37C25	37B02	
+39-difference-and-functional-equations/01-linear-recurrences	39A06		linear recurrence sequences
 43-abstract-harmonic-analysis/01-amenable-groups	43A07	20F65 20F69	means, Følner and Reiter conditions, permanence, subexponential growth (20F69)
 46-functional-analysis/01-hahn-banach	46A22	46B10 46A20	
 46-functional-analysis/02-baire-principles	46A30	46A08	uniform boundedness under barrelled spaces
@@ -419,6 +427,7 @@ stem	primary	secondary	note
 46-functional-analysis/59-matrix-bundles	46L05	46L35 55R15 18F20	
 46-functional-analysis/60-recursive-classification	46L35	46L05 18F20	
 46-functional-analysis/61-operator-algebra-classification	46L35	46L40 46L36 03E15	Borel complexity of isomorphism of separable operator algebras
+46-functional-analysis/127-normed-chain-complexes	46M18	18G35 20J06	seminorms on homology, uniform boundary condition, bounded cohomology of chain complexes
 47-operator-theory/01-invertible-operators	47A05	47A10	invertible operators, one-sided inverses and the spectrum of an operator (47A10)
 47-operator-theory/02-fredholm-operators	47A53	47B07	
 47-operator-theory/06-tensor-products-operators	47A80	46M05 46C05	
@@ -428,6 +437,12 @@ stem	primary	secondary	note
 47-operator-theory/05-unbounded-operators	47B25	47A05 46C05	partially defined operators; after the bounded ones, which it uses
 49-calculus-of-variations/01-direct-method	49J45	49J27 49J10 46B10	minima of functionals on reflexive Banach spaces (49J27, 46B10); integral functionals (49J10)
 49-calculus-of-variations/02-variational-inequalities	49J40	49K27 46C05	the first variation at a minimum on a convex set (49K27); projections in Hilbert spaces (46C05)
+51-geometry/01-hyperbolic-plane	51M10	30F45	the upper half-plane model and its distance (30F45)
+51-geometry/02-isometries-hyperbolic-plane	51M10	51N30 22F30	the action of PGL(2,R) on the upper half-plane (51N30, 22F30)
+51-geometry/03-geodesics-hyperbolic-plane	51M10	51M09 53C22	lines, parallels, half-planes and reflections (51M09); geodesics (53C22)
+51-geometry/04-hyperbolic-triangles	51M10	51M09 51M25	hyperbolic trigonometry (51M09); the area of a triangle and of a disc (51M25)
+51-geometry/05-poincare-disc	51M10	30F45 30C80	the disc model and its distance (30F45); holomorphic maps do not increase it (30C80)
+51-geometry/06-lines-poincare-disc	51M10	51M09	lines and circles in the disc (51M09)
 54-general-topology/08-topological-spaces	54A05		open and closed sets, neighbourhoods, interior, closure, frontier and dense sets
 54-general-topology/09-filter-convergence	54A20		limits and cluster points of filters, maps, sequences and nets
 54-general-topology/10-comparison-of-topologies	54A10		finer and coarser topologies, generated topologies, the lattice of topologies, discrete and indiscrete spaces
@@ -486,6 +501,10 @@ stem	primary	secondary	note
 54-general-topology/97-alexandrov-discrete-spaces	54F05	54D10 06A06	topologies determined by a preorder (54F05, 06A06); separation properties and specialisation (54D10)
 54-general-topology/42-zero-dimensional-spaces	54F45	54D30 54D15	zero-dimensional spaces (54F45); compact zero-dimensional spaces (54D30); completely regular spaces (54D15)
 54-general-topology/100-small-inductive-dimension	54F45	54F50 54D05	the small inductive dimension (54F45); spaces of dimension at most one, such as the line and the circle (54F50); connected spaces have positive dimension (54D05)
+54-general-topology/102-indecomposable-continua	54F15	54F16 54D05	continua and indecomposable continua (54F15); the space of subcontinua (54F16); components of closed subsets of continua (54D05)
+54-general-topology/103-chainable-continua	54F15	54B35 54H25	chainable continua (54F15); limits of inverse sequences (54B35); the fixed-point property (54H25)
+54-general-topology/104-hereditarily-indecomposable-continua	54F15	54B35 54C10	hereditarily indecomposable continua (54F15); inverse limits of intervals (54B35); maps onto chainable continua (54C10)
+54-general-topology/105-pseudo-arc	54F15	54F65 54F16 54E52	the pseudo-arc (54F15); its characterisations (54F65); most continua are pseudo-arcs (54F16, 54E52)
 54-general-topology/43-extremally-disconnected-spaces	54G05	54D30 54D35	extremally disconnected spaces (54G05); projective compact Hausdorff spaces (54D30); compactifications of discrete spaces (54D35)
 54-general-topology/44-connected-spaces	54D05	54D10 54D35	connected spaces (54D05); connected spaces with separation axioms (54D10); connected compactifications (54D35)
 54-general-topology/45-connected-components	54D05	54B15 54D30	connected components and quasi-components (54D05); the space of components (54B15); components of compact Hausdorff spaces (54D30)

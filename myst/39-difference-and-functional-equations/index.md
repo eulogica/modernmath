@@ -1,5 +1,5 @@
 ---
-description: "Difference and functional equations, the area 39-XX of MSC2020 in ModernMath: its sub-areas and subjects, and the folders and files of Mathlib on them."
+description: "Difference and functional equations, the area 39-XX of MSC2020 in ModernMath: linear recurrence sequences over a commutative semiring."
 ---
 
 (sec-about-difference-and-functional-equations)=
@@ -9,11 +9,14 @@ This area of [ModernMath](#sec-modernmath) is the area 39-XX of MSC2020, the
 Mathematics Subject Classification. Permanent tags assigned in this area begin
 with Z4.
 
+Its pages treat linear recurrence sequences. In the sub-area 39Axx, a linear recurrence over a commutative semiring has a unique solution for each tuple of initial values, and the solutions form a free semimodule of rank equal to the order; when the coefficients lie in a field, this rank is the dimension of the solution space ([linear recurrence sequences](#sec-linear-recurrences)).
+
+**Conventions.** A commutative semiring is a semiring, in the sense of {prf:ref}`def-semiring`, whose multiplication is commutative. A commutative ring is a commutative semiring in which every element has an additive inverse. Sequences are indexed by the natural numbers, beginning at $0$. The dimension of a vector space is that of {prf:ref}`def-dimension`.
+
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/39-XX/) shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed at the foot of the page.
+with its sub-areas and subjects.
 
 ```{toctree}
 :maxdepth: 1
@@ -21,6 +24,10 @@ subjects are listed at the foot of the page.
 
 [0-9]*
 ```
+
+% history
+
+On [linear recurrence sequences](#sec-linear-recurrences) a linear recurrence over a commutative semiring has a unique solution, and the solution semimodule is free of rank equal to the order. Over a commutative ring, a geometric sequence is a solution exactly when the ratio is a root of the characteristic polynomial. No source stating these hypotheses was opened, so the page does not attribute them.
 
 % formalisation-note
 

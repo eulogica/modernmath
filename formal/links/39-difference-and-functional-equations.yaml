@@ -1,0 +1,74 @@
+# Formalisations of statements of the area Difference and functional equations (39-XX)
+# (see formal/README.md).
+
+def:linear-recurrence:
+  - decl: LinearRecurrence
+    match: definition
+    note: >-
+      An order, which is a natural number, and a coefficient for each index
+      strictly less than the order, in a commutative semiring. Order 0 is
+      allowed, and then there are no coefficients. CommSemiring need not have
+      1 ≠ 0. The commutative semiring of the page is a semiring whose
+      multiplication is commutative, and that semiring requires 1 ≠ 0.
+    checked: 2026-12-25
+
+def:linear-recurrence-solution:
+  - decl: LinearRecurrence.IsSolution
+    match: definition
+    note: >-
+      A sequence satisfies the relation at every index: the term order steps
+      ahead is the sum of the coefficients times the intermediate terms. The
+      semiring is a CommSemiring, as for the linear recurrence, so it need not
+      have 1 ≠ 0. Order 0 is allowed, and the sum is then empty.
+    checked: 2026-12-25
+
+thm:linear-recurrence-unique:
+  - decl: [LinearRecurrence.mkSol, LinearRecurrence.is_sol_mkSol,
+      LinearRecurrence.mkSol_eq_init, LinearRecurrence.eq_mk_of_is_sol_of_eq_init']
+    match: general
+    note: >-
+      In that order: the sequence built from initial values, the fact that it
+      is a solution, the fact that it has those initial values, and the fact
+      that it is the only solution with those values. This holds for every
+      CommSemiring, which need not have 1 ≠ 0, and therefore for every
+      commutative semiring of the page, which does. Order 0 is allowed.
+    checked: 2026-12-25
+
+thm:linear-recurrence-dimension:
+  - decl: [LinearRecurrence.solSpace, LinearRecurrence.toInit]
+    match: partial
+    note: >-
+      The solutions form a subsemimodule of the sequences, and toInit is the
+      isomorphism of that semimodule with the n-tuples, over a commutative
+      semiring. CommSemiring need not have 1 ≠ 0, while the page requires it.
+      Over a field the dimension is n, the dimension of the n-tuples, carried
+      by this isomorphism. solSpace_rank is not that statement: it identifies
+      the module rank of the solution space with the order, for a commutative
+      ring with the strong rank condition, and the page does not state that
+      rank. Order 0 is allowed.
+    checked: 2026-12-25
+
+def:characteristic-polynomial:
+  - decl: LinearRecurrence.charPoly
+    match: definition
+    note: >-
+      The polynomial whose degree term is the order and whose lower
+      coefficients are the coefficients of the recurrence, each with a minus
+      sign, over a commutative ring. Order 0 is allowed, and the polynomial is
+      then the constant 1. A root is a point at which the polynomial evaluates
+      to zero. CommRing need not have 1 ≠ 0. The commutative ring of the page
+      is a commutative semiring with additive inverses, and that semiring
+      requires 1 ≠ 0.
+    checked: 2026-12-25
+
+thm:geometric-solution-root:
+  - decl: LinearRecurrence.geom_sol_iff_root_charPoly
+    match: general
+    note: >-
+      The geometric sequence with ratio q is a solution if and only if q is a
+      root of the characteristic polynomial, meaning that the polynomial
+      evaluates to zero at q. This holds for every commutative ring in the
+      library, which need not have 1 ≠ 0, and therefore for every commutative
+      ring of the page. Order 0 is allowed: the characteristic polynomial is
+      the constant 1, which has no root when 1 ≠ 0.
+    checked: 2026-12-25

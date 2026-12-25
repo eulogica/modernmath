@@ -6195,6 +6195,62 @@
    "start": 320,
    "kind": "lemma"
   },
+  "CircleDeg1Lift": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 129,
+   "end": 130,
+   "start": 128,
+   "kind": "structure"
+  },
+  "CircleDeg1Lift.dist_map_map_zero_lt": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 449,
+   "end": 451,
+   "start": 449,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.dist_map_zero_translationNumber_le": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 592,
+   "end": 595,
+   "start": 592,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.tendsto_translationNumber": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 685,
+   "end": 689,
+   "start": 683,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.translationNumber": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 550,
+   "end": 551,
+   "start": 547,
+   "kind": "def"
+  },
+  "CircleDeg1Lift.translationNumber_of_eq_add_int": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 728,
+   "end": 730,
+   "start": 726,
+   "kind": "theorem"
+  },
+  "CircleDeg1Lift.translationNumber_translate": {
+   "file": "Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean",
+   "module": "Mathlib.Dynamics.Circle.RotationNumber.TranslationNumber",
+   "line": 699,
+   "end": 702,
+   "start": 699,
+   "kind": "theorem"
+  },
   "Classical.allZFSetDefinable": {
    "file": "Mathlib/SetTheory/ZFC/Basic.lean",
    "module": "Mathlib.SetTheory.ZFC.Basic",
@@ -7102,6 +7158,22 @@
    "start": 210,
    "kind": "theorem"
   },
+  "Complex.affine_of_mapsTo_ball_of_exists_norm_dslope_eq_div'": {
+   "file": "Mathlib/Analysis/Complex/Schwarz.lean",
+   "module": "Mathlib.Analysis.Complex.Schwarz",
+   "line": 334,
+   "end": 340,
+   "start": 325,
+   "kind": "theorem"
+  },
+  "Complex.dist_le_div_mul_dist_of_mapsTo_ball": {
+   "file": "Mathlib/Analysis/Complex/Schwarz.lean",
+   "module": "Mathlib.Analysis.Complex.Schwarz",
+   "line": 189,
+   "end": 195,
+   "start": 184,
+   "kind": "theorem"
+  },
   "Complex.isAddQuotientCoveringMap_exp": {
    "file": "Mathlib/Analysis/Complex/CoveringMap.lean",
    "module": "Mathlib.Analysis.Complex.CoveringMap",
@@ -7166,6 +7238,30 @@
    "line": 903,
    "end": 905,
    "start": 903,
+   "kind": "theorem"
+  },
+  "Complex.norm_deriv_le_div_of_mapsTo_ball": {
+   "file": "Mathlib/Analysis/Complex/Schwarz.lean",
+   "module": "Mathlib.Analysis.Complex.Schwarz",
+   "line": 250,
+   "end": 254,
+   "start": 246,
+   "kind": "theorem"
+  },
+  "Complex.norm_deriv_le_one_of_mapsTo_ball": {
+   "file": "Mathlib/Analysis/Complex/Schwarz.lean",
+   "module": "Mathlib.Analysis.Complex.Schwarz",
+   "line": 261,
+   "end": 263,
+   "start": 256,
+   "kind": "theorem"
+  },
+  "Complex.norm_le_norm_of_mapsTo_ball": {
+   "file": "Mathlib/Analysis/Complex/Schwarz.lean",
+   "module": "Mathlib.Analysis.Complex.Schwarz",
+   "line": 234,
+   "end": 237,
+   "start": 230,
    "kind": "theorem"
   },
   "Complex.orthonormalBasisOneI": {
@@ -8135,6 +8231,14 @@
    "end": 55,
    "start": 47,
    "kind": "instance"
+  },
+  "ContDiffAt.exists_forall_mem_closedBall_exists_eq_forall_mem_Ioo_hasDerivAt₀": {
+   "file": "Mathlib/Analysis/ODE/ExistUnique.lean",
+   "module": "Mathlib.Analysis.ODE.ExistUnique",
+   "line": 157,
+   "end": 163,
+   "start": 155,
+   "kind": "theorem"
   },
   "ContextFreeGrammar": {
    "file": "Mathlib/Computability/ContextFreeGrammar.lean",
@@ -28868,6 +28972,30 @@
    "start": 163,
    "kind": "theorem"
   },
+  "IsIntegralCurve": {
+   "file": "Mathlib/Analysis/ODE/Basic.lean",
+   "module": "Mathlib.Analysis.ODE.Basic",
+   "line": 54,
+   "end": 55,
+   "start": 52,
+   "kind": "def"
+  },
+  "IsIntegralCurveAt": {
+   "file": "Mathlib/Analysis/ODE/Basic.lean",
+   "module": "Mathlib.Analysis.ODE.Basic",
+   "line": 49,
+   "end": 50,
+   "start": 47,
+   "kind": "def"
+  },
+  "IsIntegralCurveOn": {
+   "file": "Mathlib/Analysis/ODE/Basic.lean",
+   "module": "Mathlib.Analysis.ODE.Basic",
+   "line": 44,
+   "end": 45,
+   "start": 43,
+   "kind": "def"
+  },
   "IsIrreducible": {
    "file": "Mathlib/Topology/Irreducible.lean",
    "module": "Mathlib.Topology.Irreducible",
@@ -30510,6 +30638,37 @@
    "end": 74,
    "start": 70,
    "kind": "def"
+  },
+  "IsPicardLindelof.exists_eq_forall_mem_Icc_hasDerivWithinAt": {
+   "file": "Mathlib/Analysis/ODE/ExistUnique.lean",
+   "module": "Mathlib.Analysis.ODE.ExistUnique",
+   "line": 57,
+   "end": 68,
+   "start": 54,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q530152",
+     "Picard–Lindelöf theorem"
+    ]
+   ]
+  },
+  "IsPicardLindelof.exists_forall_mem_closedBall_eq_hasDerivWithinAt_lipschitzOnWith": {
+   "file": "Mathlib/Analysis/ODE/ExistUnique.lean",
+   "module": "Mathlib.Analysis.ODE.ExistUnique",
+   "line": 79,
+   "end": 110,
+   "start": 77,
+   "kind": "theorem"
+  },
+  "IsPicardLindelof.of_contDiffAt_one": {
+   "file": "Mathlib/Analysis/ODE/PicardLindelof.lean",
+   "module": "Mathlib.Analysis.ODE.PicardLindelof",
+   "line": 676,
+   "end": 709,
+   "start": 674,
+   "kind": "lemma"
   },
   "IsPoly": {
    "file": "Mathlib/NumberTheory/Dioph.lean",
@@ -34750,6 +34909,89 @@
    "start": 372,
    "kind": "theorem"
   },
+  "LinearRecurrence": {
+   "file": "Mathlib/Algebra/LinearRecurrence.lean",
+   "module": "Mathlib.Algebra.LinearRecurrence",
+   "line": 51,
+   "end": 55,
+   "start": 48,
+   "kind": "structure",
+   "wikidata": [
+    "Q364089"
+   ]
+  },
+  "LinearRecurrence.IsSolution": {
+   "file": "Mathlib/Algebra/LinearRecurrence.lean",
+   "module": "Mathlib.Algebra.LinearRecurrence",
+   "line": 68,
+   "end": 69,
+   "start": 66,
+   "kind": "def"
+  },
+  "LinearRecurrence.charPoly": {
+   "file": "Mathlib/Algebra/LinearRecurrence.lean",
+   "module": "Mathlib.Algebra.LinearRecurrence",
+   "line": 205,
+   "end": 206,
+   "start": 203,
+   "kind": "def"
+  },
+  "LinearRecurrence.eq_mk_of_is_sol_of_eq_init'": {
+   "file": "Mathlib/Algebra/LinearRecurrence.lean",
+   "module": "Mathlib.Algebra.LinearRecurrence",
+   "line": 110,
+   "end": 112,
+   "start": 107,
+   "kind": "theorem"
+  },
+  "LinearRecurrence.geom_sol_iff_root_charPoly": {
+   "file": "Mathlib/Algebra/LinearRecurrence.lean",
+   "module": "Mathlib.Algebra.LinearRecurrence",
+   "line": 225,
+   "end": 235,
+   "start": 223,
+   "kind": "theorem"
+  },
+  "LinearRecurrence.is_sol_mkSol": {
+   "file": "Mathlib/Algebra/LinearRecurrence.lean",
+   "module": "Mathlib.Algebra.LinearRecurrence",
+   "line": 82,
+   "end": 85,
+   "start": 81,
+   "kind": "theorem"
+  },
+  "LinearRecurrence.mkSol": {
+   "file": "Mathlib/Algebra/LinearRecurrence.lean",
+   "module": "Mathlib.Algebra.LinearRecurrence",
+   "line": 73,
+   "end": 79,
+   "start": 71,
+   "kind": "def"
+  },
+  "LinearRecurrence.mkSol_eq_init": {
+   "file": "Mathlib/Algebra/LinearRecurrence.lean",
+   "module": "Mathlib.Algebra.LinearRecurrence",
+   "line": 88,
+   "end": 91,
+   "start": 87,
+   "kind": "theorem"
+  },
+  "LinearRecurrence.solSpace": {
+   "file": "Mathlib/Algebra/LinearRecurrence.lean",
+   "module": "Mathlib.Algebra.LinearRecurrence",
+   "line": 115,
+   "end": 119,
+   "start": 114,
+   "kind": "def"
+  },
+  "LinearRecurrence.toInit": {
+   "file": "Mathlib/Algebra/LinearRecurrence.lean",
+   "module": "Mathlib.Algebra.LinearRecurrence",
+   "line": 128,
+   "end": 138,
+   "start": 126,
+   "kind": "def"
+  },
   "LipschitzOnWith": {
    "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
    "module": "Mathlib.Topology.EMetricSpace.Lipschitz",
@@ -35873,12 +36115,28 @@
    "start": 60,
    "kind": "lemma"
   },
+  "Matrix.IsElliptic": {
+   "file": "Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/FinTwo.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.FinTwo",
+   "line": 138,
+   "end": 138,
+   "start": 137,
+   "kind": "def"
+  },
   "Matrix.IsHermitian": {
    "file": "Mathlib/LinearAlgebra/Matrix/Hermitian.lean",
    "module": "Mathlib.LinearAlgebra.Matrix.Hermitian",
    "line": 44,
    "end": 44,
    "start": 42,
+   "kind": "def"
+  },
+  "Matrix.IsHyperbolic": {
+   "file": "Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/FinTwo.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.FinTwo",
+   "line": 135,
+   "end": 135,
+   "start": 134,
    "kind": "def"
   },
   "Matrix.IsIrreducible": {
@@ -35904,6 +36162,14 @@
    "end": 221,
    "start": 206,
    "kind": "theorem"
+  },
+  "Matrix.IsParabolic": {
+   "file": "Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/FinTwo.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.FinTwo",
+   "line": 38,
+   "end": 38,
+   "start": 37,
+   "kind": "def"
   },
   "Matrix.IsPrimitive": {
    "file": "Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean",
@@ -43376,6 +43642,14 @@
    "end": 125,
    "start": 118,
    "kind": "lemma"
+  },
+  "ODE_solution_unique": {
+   "file": "Mathlib/Analysis/ODE/ExistUnique.lean",
+   "module": "Mathlib.Analysis.ODE.ExistUnique",
+   "line": 327,
+   "end": 337,
+   "start": 325,
+   "kind": "theorem"
   },
   "ONote": {
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
@@ -68134,6 +68408,166 @@
    "start": 121,
    "kind": "lemma"
   },
+  "UpperHalfPlane": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Basic.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Basic",
+   "line": 28,
+   "end": 31,
+   "start": 26,
+   "kind": "structure"
+  },
+  "UpperHalfPlane.coe_smul": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/MoebiusAction.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.MoebiusAction",
+   "line": 189,
+   "end": 190,
+   "start": 189,
+   "kind": "lemma"
+  },
+  "UpperHalfPlane.cosh_dist": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Metric",
+   "line": 70,
+   "end": 72,
+   "start": 70,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.cosh_dist'": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Metric",
+   "line": 126,
+   "end": 129,
+   "start": 126,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.cosh_half_dist": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Metric",
+   "line": 52,
+   "end": 59,
+   "start": 52,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.dist_comm": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Metric",
+   "line": 84,
+   "end": 85,
+   "start": 84,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.dist_eq": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Metric",
+   "line": 45,
+   "end": 46,
+   "start": 45,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.dist_log_im_le": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Metric",
+   "line": 218,
+   "end": 226,
+   "start": 216,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.dist_of_re_eq": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Metric",
+   "line": 206,
+   "end": 214,
+   "start": 204,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.dist_triangle": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Metric",
+   "line": 101,
+   "end": 107,
+   "start": 101,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.exp_half_dist": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Metric",
+   "line": 66,
+   "end": 68,
+   "start": 66,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.forall_smul_eq_self_iff_mem_center": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/FixedPoints.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.FixedPoints",
+   "line": 183,
+   "end": 202,
+   "start": 181,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.glAction": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/MoebiusAction.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.MoebiusAction",
+   "line": 182,
+   "end": 187,
+   "start": 180,
+   "kind": "instance"
+  },
+  "UpperHalfPlane.gl_smul_eq_self_iff_eq_fixedPt": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/FixedPoints.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.FixedPoints",
+   "line": 152,
+   "end": 169,
+   "start": 150,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.im_div_exp_dist_le": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Metric",
+   "line": 232,
+   "end": 233,
+   "start": 232,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.im_le_im_mul_exp_dist": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Metric",
+   "line": 228,
+   "end": 230,
+   "start": 228,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.im_smul_eq_div_normSq": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/MoebiusAction.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.MoebiusAction",
+   "line": 220,
+   "end": 221,
+   "start": 220,
+   "kind": "lemma"
+  },
+  "UpperHalfPlane.image_coe_ball": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Metric",
+   "line": 292,
+   "end": 299,
+   "start": 292,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.image_coe_closedBall": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Metric",
+   "line": 283,
+   "end": 290,
+   "start": 283,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.image_coe_sphere": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Metric",
+   "line": 301,
+   "end": 308,
+   "start": 301,
+   "kind": "theorem"
+  },
   "UpperHalfPlane.instContinuousSMulSL2R": {
    "file": "Mathlib/Analysis/Complex/UpperHalfPlane/ProperAction.lean",
    "module": "Mathlib.Analysis.Complex.UpperHalfPlane.ProperAction",
@@ -68149,6 +68583,86 @@
    "end": 132,
    "start": 127,
    "kind": "instance"
+  },
+  "UpperHalfPlane.isElliptic_of_exists_smul_eq_self": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/FixedPoints.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.FixedPoints",
+   "line": 120,
+   "end": 136,
+   "start": 118,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.isPretransitiveSL2R": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/MoebiusAction.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.MoebiusAction",
+   "line": 362,
+   "end": 363,
+   "start": 361,
+   "kind": "instance"
+  },
+  "UpperHalfPlane.isometry_vertical_line": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Metric",
+   "line": 315,
+   "end": 318,
+   "start": 315,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.metricSpaceAux": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Metric",
+   "line": 116,
+   "end": 122,
+   "start": 113,
+   "kind": "def"
+  },
+  "UpperHalfPlane.mul_smul'": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/MoebiusAction.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.MoebiusAction",
+   "line": 161,
+   "end": 178,
+   "start": 161,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.sinh_half_dist": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Metric",
+   "line": 48,
+   "end": 50,
+   "start": 48,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.sinh_half_dist_add_dist": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Metric",
+   "line": 74,
+   "end": 82,
+   "start": 74,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.tanh_half_dist": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Metric",
+   "line": 61,
+   "end": 64,
+   "start": 61,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.volume_def": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Measure.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Measure",
+   "line": 48,
+   "end": 51,
+   "start": 48,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.volume_eq_lintegral": {
+   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/Measure.lean",
+   "module": "Mathlib.Analysis.Complex.UpperHalfPlane.Measure",
+   "line": 76,
+   "end": 85,
+   "start": 74,
+   "kind": "lemma"
   },
   "UpperHemicontinuous": {
    "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
@@ -74569,6 +75083,30 @@
    "start": 478,
    "kind": "theorem"
   },
+  "gronwallBound": {
+   "file": "Mathlib/Analysis/ODE/Gronwall.lean",
+   "module": "Mathlib.Analysis.ODE.Gronwall",
+   "line": 43,
+   "end": 44,
+   "start": 42,
+   "kind": "def"
+  },
+  "gronwallBound_x0": {
+   "file": "Mathlib/Analysis/ODE/Gronwall.lean",
+   "module": "Mathlib.Analysis.ODE.Gronwall",
+   "line": 72,
+   "end": 76,
+   "start": 72,
+   "kind": "theorem"
+  },
+  "gronwallBound_ε0": {
+   "file": "Mathlib/Analysis/ODE/Gronwall.lean",
+   "module": "Mathlib.Analysis.ODE.Gronwall",
+   "line": 78,
+   "end": 81,
+   "start": 78,
+   "kind": "theorem"
+  },
   "groupCohomology": {
    "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/Basic.lean",
    "module": "Mathlib.RepresentationTheory.Homological.GroupCohomology.Basic",
@@ -77721,6 +78259,14 @@
    "start": 571,
    "kind": "theorem"
   },
+  "le_gronwallBound_of_liminf_deriv_right_le": {
+   "file": "Mathlib/Analysis/ODE/Gronwall.lean",
+   "module": "Mathlib.Analysis.ODE.Gronwall",
+   "line": 112,
+   "end": 128,
+   "start": 105,
+   "kind": "theorem"
+  },
   "le_himp": {
    "file": "Mathlib/Order/Heyting/Basic.lean",
    "module": "Mathlib.Order.Heyting.Basic",
@@ -79328,6 +79874,14 @@
      "The Cauchy-Schwarz Inequality"
     ]
    ]
+  },
+  "norm_le_gronwallBound_of_norm_deriv_right_le": {
+   "file": "Mathlib/Analysis/ODE/Gronwall.lean",
+   "module": "Mathlib.Analysis.ODE.Gronwall",
+   "line": 134,
+   "end": 139,
+   "start": 130,
+   "kind": "theorem"
   },
   "norm_pow_le_mul_pow_of_gelfandRadius_lt": {
    "file": "Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean",
