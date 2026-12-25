@@ -19,6 +19,49 @@
    "start": 58,
    "kind": "theorem"
   },
+  "Algebra.HasGoingDown.of_isIntegral_of_isTorsionFree": {
+   "file": "TauCeti/RingTheory/IntegralClosure/GoingDown.lean",
+   "module": "TauCeti.RingTheory.IntegralClosure.GoingDown",
+   "line": 49,
+   "end": 71,
+   "start": 45,
+   "kind": "instance",
+   "stacks": [
+    "00H8"
+   ]
+  },
+  "ArithmeticFunction.IsMultiplicative.of_mul_eq_one": {
+   "file": "TauCeti/NumberTheory/ArithmeticFunction/Inverse.lean",
+   "module": "TauCeti.NumberTheory.ArithmeticFunction.Inverse",
+   "line": 31,
+   "end": 64,
+   "start": 29,
+   "kind": "theorem"
+  },
+  "ArithmeticFunction.jordanTotient_apply": {
+   "file": "TauCeti/NumberTheory/ArithmeticFunction/JordanTotient.lean",
+   "module": "TauCeti.NumberTheory.ArithmeticFunction.JordanTotient",
+   "line": 61,
+   "end": 68,
+   "start": 61,
+   "kind": "theorem"
+  },
+  "ArithmeticFunction.jordanTotient_def": {
+   "file": "TauCeti/NumberTheory/ArithmeticFunction/JordanTotient.lean",
+   "module": "TauCeti.NumberTheory.ArithmeticFunction.JordanTotient",
+   "line": 59,
+   "end": 59,
+   "start": 59,
+   "kind": "theorem"
+  },
+  "ArithmeticFunction.jordanTotient_one_apply": {
+   "file": "TauCeti/NumberTheory/ArithmeticFunction/JordanTotient.lean",
+   "module": "TauCeti.NumberTheory.ArithmeticFunction.JordanTotient",
+   "line": 138,
+   "end": 143,
+   "start": 136,
+   "kind": "theorem"
+  },
   "BaireMeasurableSet.eventually_eventually_left_iff_mem_residual": {
    "file": "TauCeti/Topology/Baire/KuratowskiUlam.lean",
    "module": "TauCeti.Topology.Baire.KuratowskiUlam",
@@ -555,6 +598,14 @@
    "start": 92,
    "kind": "abbrev"
   },
+  "FractionalIdeal.exists_coeIdeal_eq_spanSingleton_mul_and_sup_eq_top": {
+   "file": "TauCeti/RingTheory/FractionalIdeal/CoprimeRepresentative.lean",
+   "module": "TauCeti.RingTheory.FractionalIdeal.CoprimeRepresentative",
+   "line": 115,
+   "end": 148,
+   "start": 112,
+   "kind": "theorem"
+  },
   "HomologicalComplex.Acyclic.nonempty_homotopy_id_zero_of_projective_cycles": {
    "file": "TauCeti/Algebra/Homology/Split.lean",
    "module": "TauCeti.Algebra.Homology.Split",
@@ -578,6 +629,38 @@
    "end": 82,
    "start": 69,
    "kind": "instance"
+  },
+  "Ideal.FG.isAssociatedPrime_iff": {
+   "file": "TauCeti/RingTheory/Ideal/AssociatedPrime/Basic.lean",
+   "module": "TauCeti.RingTheory.Ideal.AssociatedPrime.Basic",
+   "line": 222,
+   "end": 271,
+   "start": 219,
+   "kind": "theorem"
+  },
+  "Ideal.exists_isUnit_eq_mul_of_le": {
+   "file": "TauCeti/RingTheory/FractionalIdeal/Divisibility.lean",
+   "module": "TauCeti.RingTheory.FractionalIdeal.Divisibility",
+   "line": 49,
+   "end": 61,
+   "start": 46,
+   "kind": "theorem"
+  },
+  "Ideal.isLocalRing_quotient_pow": {
+   "file": "TauCeti/RingTheory/Ideal/Quotient/Totient.lean",
+   "module": "TauCeti.RingTheory.Ideal.Quotient.Totient",
+   "line": 56,
+   "end": 65,
+   "start": 54,
+   "kind": "theorem"
+  },
+  "Ideal.isMaximal_under_of_finiteType": {
+   "file": "TauCeti/RingTheory/Jacobson/FiniteType.lean",
+   "module": "TauCeti.RingTheory.Jacobson.FiniteType",
+   "line": 31,
+   "end": 43,
+   "start": 29,
+   "kind": "theorem"
   },
   "InnerProductSpace.HarmonicOnNhd.analyticOnNhd": {
    "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/Analytic.lean",
@@ -673,6 +756,46 @@
    "line": 238,
    "end": 241,
    "start": 237,
+   "kind": "theorem"
+  },
+  "IntermediateField.eq_iff_finrank_eq_of_isCyclic": {
+   "file": "TauCeti/FieldTheory/Galois/Cyclic.lean",
+   "module": "TauCeti.FieldTheory.Galois.Cyclic",
+   "line": 34,
+   "end": 40,
+   "start": 32,
+   "kind": "theorem"
+  },
+  "IntermediateField.finrank_adjoin_range_le_prod": {
+   "file": "TauCeti/FieldTheory/IntermediateField/Adjoin/Finrank.lean",
+   "module": "TauCeti.FieldTheory.IntermediateField.Adjoin.Finrank",
+   "line": 86,
+   "end": 96,
+   "start": 84,
+   "kind": "theorem"
+  },
+  "IntermediateField.isGalois_fixedField_of_isAlgebraic": {
+   "file": "TauCeti/FieldTheory/Galois/FiniteIndex.lean",
+   "module": "TauCeti.FieldTheory.Galois.FiniteIndex",
+   "line": 221,
+   "end": 232,
+   "start": 217,
+   "kind": "instance"
+  },
+  "IntermediateField.mem_range_restrictNormalHomSupProd_iff": {
+   "file": "TauCeti/FieldTheory/Galois/FiberProduct.lean",
+   "module": "TauCeti.FieldTheory.Galois.FiberProduct",
+   "line": 201,
+   "end": 231,
+   "start": 196,
+   "kind": "theorem"
+  },
+  "IntermediateField.restrictNormalHomSupProd_bijective_of_inf_eq_bot": {
+   "file": "TauCeti/FieldTheory/Galois/FiberProduct.lean",
+   "module": "TauCeti.FieldTheory.Galois.FiberProduct",
+   "line": 235,
+   "end": 240,
+   "start": 233,
    "kind": "theorem"
   },
   "IsCoercive.fredholmAlternative_formPerturbation": {
@@ -1123,6 +1246,38 @@
    "start": 49,
    "kind": "instance"
   },
+  "MvPolynomial.ker_eval": {
+   "file": "TauCeti/RingTheory/MvPolynomial/Ideal.lean",
+   "module": "TauCeti.RingTheory.MvPolynomial.Ideal",
+   "line": 504,
+   "end": 510,
+   "start": 502,
+   "kind": "theorem"
+  },
+  "MvPolynomial.not_isNoetherianRing": {
+   "file": "TauCeti/RingTheory/MvPolynomial/Ideal.lean",
+   "module": "TauCeti.RingTheory.MvPolynomial.Ideal",
+   "line": 240,
+   "end": 242,
+   "start": 238,
+   "kind": "theorem"
+  },
+  "MvPolynomial.vanishingIdeal_singleton_eq_ker_eval": {
+   "file": "TauCeti/RingTheory/MvPolynomial/Ideal/Point.lean",
+   "module": "TauCeti.RingTheory.MvPolynomial.Ideal.Point",
+   "line": 35,
+   "end": 38,
+   "start": 34,
+   "kind": "theorem"
+  },
+  "MvPolynomial.vanishingIdeal_singleton_injective": {
+   "file": "TauCeti/RingTheory/Nullstellensatz.lean",
+   "module": "TauCeti.RingTheory.Nullstellensatz",
+   "line": 49,
+   "end": 55,
+   "start": 47,
+   "kind": "theorem"
+  },
   "Order.PFilter.isCentered": {
    "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
    "module": "TauCeti.SetTheory.Forcing.ChainCondition",
@@ -1145,6 +1300,46 @@
    "line": 93,
    "end": 97,
    "start": 92,
+   "kind": "theorem"
+  },
+  "Polynomial.mem_normalizedFactors_X_pow_card_pow_sub_X_iff": {
+   "file": "TauCeti/FieldTheory/Finite/Irreducible.lean",
+   "module": "TauCeti.FieldTheory.Finite.Irreducible",
+   "line": 56,
+   "end": 63,
+   "start": 53,
+   "kind": "theorem"
+  },
+  "Polynomial.natCard_gal_dvd_factorial_natDegree": {
+   "file": "TauCeti/FieldTheory/GaloisGroups/Degree.lean",
+   "module": "TauCeti.FieldTheory.GaloisGroups.Degree",
+   "line": 80,
+   "end": 86,
+   "start": 79,
+   "kind": "theorem"
+  },
+  "Polynomial.natCast_mul_ncard_monicIrreduciblesOfDegree": {
+   "file": "TauCeti/FieldTheory/Finite/Irreducible/Count.lean",
+   "module": "TauCeti.FieldTheory.Finite.Irreducible.Count",
+   "line": 115,
+   "end": 127,
+   "start": 113,
+   "kind": "theorem"
+  },
+  "Polynomial.separable_X_pow_card_pow_sub_X": {
+   "file": "TauCeti/FieldTheory/Finite/Polynomial.lean",
+   "module": "TauCeti.FieldTheory.Finite.Polynomial",
+   "line": 64,
+   "end": 67,
+   "start": 61,
+   "kind": "theorem"
+  },
+  "Polynomial.sum_divisors_mul_ncard_monicIrreduciblesOfDegree": {
+   "file": "TauCeti/FieldTheory/Finite/Irreducible/Count.lean",
+   "module": "TauCeti.FieldTheory.Finite.Irreducible.Count",
+   "line": 71,
+   "end": 92,
+   "start": 69,
    "kind": "theorem"
   },
   "QuasiconvexOn.exists_isMinOn_of_isClosed": {
@@ -1803,6 +1998,30 @@
    "start": 99,
    "kind": "theorem"
   },
+  "TauCeti.AlgebraicGeometry.WeilDivisor.coeff_fractionalIdealDivisor": {
+   "file": "TauCeti/AlgebraicGeometry/WeilDivisor/FractionalIdealDivisor/Basic.lean",
+   "module": "TauCeti.AlgebraicGeometry.WeilDivisor.FractionalIdealDivisor.Basic",
+   "line": 91,
+   "end": 96,
+   "start": 88,
+   "kind": "lemma"
+  },
+  "TauCeti.AlgebraicGeometry.WeilDivisor.fractionalIdealDivisorAddEquiv": {
+   "file": "TauCeti/AlgebraicGeometry/WeilDivisor/FractionalIdealDivisor/Basic.lean",
+   "module": "TauCeti.AlgebraicGeometry.WeilDivisor.FractionalIdealDivisor.Basic",
+   "line": 142,
+   "end": 145,
+   "start": 138,
+   "kind": "def"
+  },
+  "TauCeti.AlgebraicGeometry.WeilDivisor.fractionalIdealDivisor_nonneg_iff": {
+   "file": "TauCeti/AlgebraicGeometry/WeilDivisor/FractionalIdealDivisor/Effectivity.lean",
+   "module": "TauCeti.AlgebraicGeometry.WeilDivisor.FractionalIdealDivisor.Effectivity",
+   "line": 99,
+   "end": 103,
+   "start": 96,
+   "kind": "lemma"
+  },
   "TauCeti.Amenable": {
    "file": "TauCeti/GroupTheory/Amenable/Basic.lean",
    "module": "TauCeti.GroupTheory.Amenable.Basic",
@@ -1939,6 +2158,30 @@
    "start": 245,
    "kind": "def"
   },
+  "TauCeti.CuspidalCurveExample.not_isIntegrallyClosed": {
+   "file": "TauCeti/Examples/AlgebraicGeometry/Scheme/CuspidalCurveNotNormal.lean",
+   "module": "TauCeti.Examples.AlgebraicGeometry.Scheme.CuspidalCurveNotNormal",
+   "line": 159,
+   "end": 186,
+   "start": 156,
+   "kind": "theorem"
+  },
+  "TauCeti.CuspidalCurveExample.param": {
+   "file": "TauCeti/Examples/AlgebraicGeometry/Scheme/CuspidalCurveNotNormal.lean",
+   "module": "TauCeti.Examples.AlgebraicGeometry.Scheme.CuspidalCurveNotNormal",
+   "line": 89,
+   "end": 91,
+   "start": 87,
+   "kind": "def"
+  },
+  "TauCeti.CuspidalCurveExample.param_injective": {
+   "file": "TauCeti/Examples/AlgebraicGeometry/Scheme/CuspidalCurveNotNormal.lean",
+   "module": "TauCeti.Examples.AlgebraicGeometry.Scheme.CuspidalCurveNotNormal",
+   "line": 121,
+   "end": 134,
+   "start": 119,
+   "kind": "theorem"
+  },
   "TauCeti.EvolutionSpace": {
    "file": "TauCeti/Analysis/Sobolev/EvolutionSpace/Basic.lean",
    "module": "TauCeti.Analysis.Sobolev.EvolutionSpace.Basic",
@@ -2025,6 +2268,62 @@
    "line": 247,
    "end": 262,
    "start": 244,
+   "kind": "theorem"
+  },
+  "TauCeti.FiniteField.aroots_eq_map_pow_card_pow": {
+   "file": "TauCeti/FieldTheory/Finite/Minpoly/Orbit.lean",
+   "module": "TauCeti.FieldTheory.Finite.Minpoly.Orbit",
+   "line": 236,
+   "end": 251,
+   "start": 235,
+   "kind": "theorem"
+  },
+  "TauCeti.FiniteField.isIntegral_and_natDegree_minpoly_eq_of_orderOf_eq": {
+   "file": "TauCeti/FieldTheory/Finite/Minpoly/Orbit.lean",
+   "module": "TauCeti.FieldTheory.Finite.Minpoly.Orbit",
+   "line": 459,
+   "end": 481,
+   "start": 457,
+   "kind": "theorem"
+  },
+  "TauCeti.FiniteField.pow_card_eq_self_iff_mem_range_algebraMap": {
+   "file": "TauCeti/FieldTheory/Finite/FrobeniusFixed.lean",
+   "module": "TauCeti.FieldTheory.Finite.FrobeniusFixed",
+   "line": 112,
+   "end": 127,
+   "start": 109,
+   "kind": "theorem"
+  },
+  "TauCeti.FiniteField.pow_card_pow_injOn_of_aeval_eq_zero": {
+   "file": "TauCeti/FieldTheory/Finite/Minpoly/Orbit.lean",
+   "module": "TauCeti.FieldTheory.Finite.Minpoly.Orbit",
+   "line": 210,
+   "end": 218,
+   "start": 207,
+   "kind": "theorem"
+  },
+  "TauCeti.FiniteField.prod_X_sub_C_eq_X_pow_card_sub_X": {
+   "file": "TauCeti/FieldTheory/Finite/ProdXSubC.lean",
+   "module": "TauCeti.FieldTheory.Finite.ProdXSubC",
+   "line": 32,
+   "end": 39,
+   "start": 30,
+   "kind": "theorem"
+  },
+  "TauCeti.FiniteField.splits_minpoly": {
+   "file": "TauCeti/FieldTheory/Finite/Minpoly/Orbit.lean",
+   "module": "TauCeti.FieldTheory.Finite.Minpoly.Orbit",
+   "line": 445,
+   "end": 453,
+   "start": 441,
+   "kind": "theorem"
+  },
+  "TauCeti.FiniteField.two_mul_natCard_range_powMonoidHom_two": {
+   "file": "TauCeti/FieldTheory/Finite/EulerCriterion.lean",
+   "module": "TauCeti.FieldTheory.Finite.EulerCriterion",
+   "line": 100,
+   "end": 108,
+   "start": 97,
    "kind": "theorem"
   },
   "TauCeti.Forcing.IsCCC": {
@@ -2834,6 +3133,70 @@
    "end": 218,
    "start": 215,
    "kind": "def"
+  },
+  "TauCeti.Multiquadratic.card_aut_adjoin_sqrt_two_three": {
+   "file": "TauCeti/NumberTheory/Multiquadratic/Prime/GaloisGroup.lean",
+   "module": "TauCeti.NumberTheory.Multiquadratic.Prime.GaloisGroup",
+   "line": 91,
+   "end": 101,
+   "start": 89,
+   "kind": "theorem"
+  },
+  "TauCeti.Multiquadratic.card_quadratic_intermediateField_adjoin_sqrt_primes": {
+   "file": "TauCeti/NumberTheory/Multiquadratic/Prime/Subfield/Count.lean",
+   "module": "TauCeti.NumberTheory.Multiquadratic.Prime.Subfield.Count",
+   "line": 43,
+   "end": 48,
+   "start": 38,
+   "kind": "theorem"
+  },
+  "TauCeti.Multiquadratic.legendreSym_oddPrimeDiscriminant_eq_legendreSym": {
+   "file": "TauCeti/NumberTheory/Multiquadratic/Legendre/PrimeDiscriminant/Basic.lean",
+   "module": "TauCeti.NumberTheory.Multiquadratic.Legendre.PrimeDiscriminant.Basic",
+   "line": 68,
+   "end": 81,
+   "start": 65,
+   "kind": "theorem"
+  },
+  "TauCeti.NumberField.SqrtNegFive.isDedekindDomain": {
+   "file": "TauCeti/NumberTheory/NumberField/WorkedExamples/SqrtNegFive/ClassNumber.lean",
+   "module": "TauCeti.NumberTheory.NumberField.WorkedExamples.SqrtNegFive.ClassNumber",
+   "line": 84,
+   "end": 85,
+   "start": 83,
+   "kind": "instance"
+  },
+  "TauCeti.NumberField.SqrtNegFive.natCard_classGroup_eq_two": {
+   "file": "TauCeti/NumberTheory/NumberField/WorkedExamples/SqrtNegFive/ClassNumber.lean",
+   "module": "TauCeti.NumberTheory.NumberField.WorkedExamples.SqrtNegFive.ClassNumber",
+   "line": 96,
+   "end": 98,
+   "start": 95,
+   "kind": "theorem"
+  },
+  "TauCeti.NumberField.SqrtNegFive.not_isPrincipal_span_two_omega_sub_one": {
+   "file": "TauCeti/NumberTheory/NumberField/WorkedExamples/SqrtNegFive/ClassNumber.lean",
+   "module": "TauCeti.NumberTheory.NumberField.WorkedExamples.SqrtNegFive.ClassNumber",
+   "line": 107,
+   "end": 130,
+   "start": 105,
+   "kind": "theorem"
+  },
+  "TauCeti.NumberField.SqrtNegFive.not_uniqueFactorizationMonoid": {
+   "file": "TauCeti/NumberTheory/NumberField/WorkedExamples/SqrtNegFive/ClassNumber.lean",
+   "module": "TauCeti.NumberTheory.NumberField.WorkedExamples.SqrtNegFive.ClassNumber",
+   "line": 235,
+   "end": 236,
+   "start": 234,
+   "kind": "theorem"
+  },
+  "TauCeti.NumberField.SqrtNegFive.two_mul_three_eq": {
+   "file": "TauCeti/NumberTheory/NumberField/WorkedExamples/SqrtNegFive/ClassNumber.lean",
+   "module": "TauCeti.NumberTheory.NumberField.WorkedExamples.SqrtNegFive.ClassNumber",
+   "line": 197,
+   "end": 198,
+   "start": 196,
+   "kind": "theorem"
   },
   "TauCeti.PDE.IsUniformlyEllipticAE.existsUnique_frontierTraceOfIsLipschitzDomain_ae_eq_forall_energyFormH1_eq": {
    "file": "TauCeti/Analysis/PDE/MixedProblem.lean",
@@ -6795,6 +7158,14 @@
    "start": 259,
    "kind": "theorem"
   },
+  "TauCeti.card_frobeniusFixedSubfield": {
+   "file": "TauCeti/FieldTheory/Finite/SepClosedSubfield.lean",
+   "module": "TauCeti.FieldTheory.Finite.SepClosedSubfield",
+   "line": 124,
+   "end": 132,
+   "start": 119,
+   "kind": "theorem"
+  },
   "TauCeti.circleAverage_planarNewtonianKernel_sub_of_abs_le_norm_sub": {
    "file": "TauCeti/Analysis/PDE/FundamentalSolution/Planar/BallPotential.lean",
    "module": "TauCeti.Analysis.PDE.FundamentalSolution.Planar.BallPotential",
@@ -6937,6 +7308,14 @@
    "line": 57,
    "end": 74,
    "start": 51,
+   "kind": "theorem"
+  },
+  "TauCeti.eq_frobeniusFixedSubfield_of_natCard": {
+   "file": "TauCeti/FieldTheory/Finite/SepClosedSubfield.lean",
+   "module": "TauCeti.FieldTheory.Finite.SepClosedSubfield",
+   "line": 100,
+   "end": 111,
+   "start": 94,
    "kind": "theorem"
   },
   "TauCeti.eq_newtonianKernel_convolution_of_laplacian_eq_neg": {
@@ -7187,6 +7566,14 @@
    "start": 248,
    "kind": "theorem"
   },
+  "TauCeti.exists_mem_frobeniusFixedSubfield": {
+   "file": "TauCeti/FieldTheory/Finite/SepClosedSubfield.lean",
+   "module": "TauCeti.FieldTheory.Finite.SepClosedSubfield",
+   "line": 228,
+   "end": 240,
+   "start": 222,
+   "kind": "theorem"
+  },
   "TauCeti.exists_mem_lebesgueSpineDomain_mul_norm_le_inner": {
    "file": "TauCeti/Analysis/PDE/Perron/LebesgueSpine.lean",
    "module": "TauCeti.Analysis.PDE.Perron.LebesgueSpine",
@@ -7201,6 +7588,14 @@
    "line": 198,
    "end": 201,
    "start": 197,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_monic_irreducible_natDegree_eq": {
+   "file": "TauCeti/FieldTheory/Finite/Irreducible.lean",
+   "module": "TauCeti.FieldTheory.Finite.Irreducible",
+   "line": 100,
+   "end": 110,
+   "start": 98,
    "kind": "theorem"
   },
   "TauCeti.exists_norm_le_hasWeakLineDerivOn_of_frequently_eLpNorm_inv_mul_sub_le": {
@@ -7299,6 +7694,14 @@
    "start": 203,
    "kind": "theorem"
   },
+  "TauCeti.fixedField_zpowers_frobeniusAlgEquivOfAlgebraic": {
+   "file": "TauCeti/FieldTheory/Finite/SepClosedSubfield.lean",
+   "module": "TauCeti.FieldTheory.Finite.SepClosedSubfield",
+   "line": 157,
+   "end": 163,
+   "start": 156,
+   "kind": "theorem"
+  },
   "TauCeti.forall_mem_frontier_exists_isBarrier_iff": {
    "file": "TauCeti/Analysis/PDE/Perron/Regular.lean",
    "module": "TauCeti.Analysis.PDE.Perron.Regular",
@@ -7321,6 +7724,22 @@
    "line": 159,
    "end": 202,
    "start": 156,
+   "kind": "theorem"
+  },
+  "TauCeti.frobeniusFixedSubfield_inf": {
+   "file": "TauCeti/Algebra/CharP/Frobenius/Fixed.lean",
+   "module": "TauCeti.Algebra.CharP.Frobenius.Fixed",
+   "line": 379,
+   "end": 385,
+   "start": 376,
+   "kind": "theorem"
+  },
+  "TauCeti.frobeniusFixedSubfield_le_of_dvd": {
+   "file": "TauCeti/Algebra/CharP/Frobenius/Fixed.lean",
+   "module": "TauCeti.Algebra.CharP.Frobenius.Fixed",
+   "line": 370,
+   "end": 374,
+   "start": 367,
    "kind": "theorem"
   },
   "TauCeti.groupCohomology.map_eq_id_of_inner": {
@@ -8115,6 +8534,14 @@
    "start": 81,
    "kind": "theorem"
   },
+  "TauCeti.isPretransitive_iff_irreducible": {
+   "file": "TauCeti/FieldTheory/GaloisGroups/Orbits.lean",
+   "module": "TauCeti.FieldTheory.GaloisGroups.Orbits",
+   "line": 240,
+   "end": 255,
+   "start": 232,
+   "kind": "theorem"
+  },
   "TauCeti.isQuotientCoveringMap_classifyingSpaceProj": {
    "file": "TauCeti/AlgebraicTopology/ClassifyingSpace/Basic.lean",
    "module": "TauCeti.AlgebraicTopology.ClassifyingSpace.Basic",
@@ -8219,6 +8646,14 @@
    "start": 115,
    "kind": "def"
   },
+  "TauCeti.legendreSym_five_eq_one_iff": {
+   "file": "TauCeti/NumberTheory/LegendreSymbol/Five.lean",
+   "module": "TauCeti.NumberTheory.LegendreSymbol.Five",
+   "line": 33,
+   "end": 46,
+   "start": 30,
+   "kind": "theorem"
+  },
   "TauCeti.locallyIntegrable_fderiv_newtonianKernel": {
    "file": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Distribution.lean",
    "module": "TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Distribution",
@@ -8291,6 +8726,14 @@
    "start": 234,
    "kind": "theorem"
   },
+  "TauCeti.mem_frobeniusFixedSubfield": {
+   "file": "TauCeti/Algebra/CharP/Frobenius/Fixed.lean",
+   "module": "TauCeti.Algebra.CharP.Frobenius.Fixed",
+   "line": 349,
+   "end": 350,
+   "start": 347,
+   "kind": "theorem"
+  },
   "TauCeti.mem_unitDiscAut_iff": {
    "file": "TauCeti/Analysis/Complex/Conformal/UnitDisc/Automorphism/Group.lean",
    "module": "TauCeti.Analysis.Complex.Conformal.UnitDisc.Automorphism.Group",
@@ -8321,6 +8764,30 @@
    "line": 166,
    "end": 203,
    "start": 162,
+   "kind": "theorem"
+  },
+  "TauCeti.natCard_algEquiv_dvd_finrank": {
+   "file": "TauCeti/FieldTheory/Galois/FixedField.lean",
+   "module": "TauCeti.FieldTheory.Galois.FixedField",
+   "line": 843,
+   "end": 850,
+   "start": 842,
+   "kind": "theorem"
+  },
+  "TauCeti.natCard_frobeniusFixedSubring_of_splits": {
+   "file": "TauCeti/Algebra/CharP/Frobenius/Fixed.lean",
+   "module": "TauCeti.Algebra.CharP.Frobenius.Fixed",
+   "line": 257,
+   "end": 267,
+   "start": 252,
+   "kind": "theorem"
+  },
+  "TauCeti.natCard_gal_X_pow_three_sub_two": {
+   "file": "TauCeti/FieldTheory/GaloisGroups/Cubic.lean",
+   "module": "TauCeti.FieldTheory.GaloisGroups.Cubic",
+   "line": 277,
+   "end": 278,
+   "start": 276,
    "kind": "theorem"
   },
   "TauCeti.newtonianKernel": {
@@ -8386,6 +8853,22 @@
    "end": 224,
    "start": 216,
    "kind": "lemma"
+  },
+  "TauCeti.normalClosure_le_iff_le_of_normal": {
+   "file": "TauCeti/FieldTheory/Normal/Closure.lean",
+   "module": "TauCeti.FieldTheory.Normal.Closure",
+   "line": 80,
+   "end": 94,
+   "start": 75,
+   "kind": "theorem"
+  },
+  "TauCeti.normal_normalClosure_of_isAlgClosed": {
+   "file": "TauCeti/FieldTheory/Normal/Closure.lean",
+   "module": "TauCeti.FieldTheory.Normal.Closure",
+   "line": 145,
+   "end": 148,
+   "start": 143,
+   "kind": "instance"
   },
   "TauCeti.normedBumpLp": {
    "file": "TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean",
@@ -8762,6 +9245,14 @@
    "end": 505,
    "start": 491,
    "kind": "def"
+  },
+  "TauCeti.ringKrullDim_eq_of_isIntegral_of_faithfulSMul": {
+   "file": "TauCeti/RingTheory/KrullDimension/Integral.lean",
+   "module": "TauCeti.RingTheory.KrullDimension.Integral",
+   "line": 189,
+   "end": 192,
+   "start": 188,
+   "kind": "theorem"
   },
   "TauCeti.roomsAndPassages": {
    "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/RoomsAndPassages.lean",
@@ -9673,6 +10164,14 @@
    "line": 179,
    "end": 188,
    "start": 176,
+   "kind": "theorem"
+  },
+  "ZMod.exists_abs_le_sqrt_and_intCast_add_mul_eq_zero": {
+   "file": "TauCeti/Data/ZMod/Thue.lean",
+   "module": "TauCeti.Data.ZMod.Thue",
+   "line": 39,
+   "end": 56,
+   "start": 36,
    "kind": "theorem"
   },
   "groupCohomology.isZero_coindBot_succ": {

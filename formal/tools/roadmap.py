@@ -99,9 +99,9 @@ TOPIC = {
     "05Axx": "math.CO", "05Bxx": "math.CO", "05Cxx": "math.CO", "05Dxx": "math.CO",
     "05Exx": "math.CO",
     "06Axx": "math.CO", "06Fxx": "math.RA",
-    "11Bxx": "math.NT",
-    "12Dxx": "math.AC", "12Jxx": "math.AC",
-    "13Axx": "math.AC",
+    "11Axx": "math.NT", "11Bxx": "math.NT", "11Exx": "math.NT",
+    "12Dxx": "math.AC", "12Exx": "math.AC", "12Fxx": "math.AC", "12Jxx": "math.AC",
+    "13Axx": "math.AC", "13Bxx": "math.AC", "13Exx": "math.AC", "13Fxx": "math.AC",
     "15Axx": "math.RA",
     "16Dxx": "math.RA", "16Exx": "math.RA", "16Kxx": "math.RA", "16Nxx": "math.RA",
     "16Pxx": "math.RA", "16Sxx": "math.RA", "16Uxx": "math.RA", "16Wxx": "math.RA",
@@ -117,6 +117,7 @@ TOPIC = {
     "31Bxx": "math.AP",
     "35Bxx": "math.AP", "35Jxx": "math.AP",
     "37Axx": "math.DS", "37Bxx": "math.DS", "37Cxx": "math.DS",
+    "42Axx": "math.CA",
     "43Axx": "math.FA",
     "46Axx": "math.FA", "46Bxx": "math.FA", "46Cxx": "math.FA", "46Exx": "math.FA",
     "46Fxx": "math.FA", "46Gxx": "math.FA",
@@ -138,7 +139,8 @@ TOPIC = {
 # the entry keeps its name, and the sub-area takes one that says what MSC2020 puts under
 # it and that TauCetiRoadmap does not use. TopologicalFieldTheory would read as a
 # topological quantum field theory.
-NAME = {"12Jxx": "TopologicalFieldsAndValuations", "30Fxx": "RiemannSurfaceTheory"}
+NAME = {"12Jxx": "TopologicalFieldsAndValuations", "13Exx": "ChainConditionsInCommutativeRings",
+        "30Fxx": "RiemannSurfaceTheory"}
 
 SUPPLIERS = {"mathlib": "Mathlib", "tauceti": "Tau Ceti"}
 SUPPLIED = ("same", "general", "definition")
