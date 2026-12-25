@@ -418,8 +418,8 @@ functions. The thesis has the theorem that $\int f_n\to\int f$ if $f_n\to f$ and
 (no. 25, p. 259 of {cite}`Lebesgue1902`), with the remark that Osgood had proved it for continuous functions. In 1910 Lebesgue stated the
 theorem for increasing sequences, and he credits its general form, in which the limit of the integrals decides whether the limit function
 is integrable, to Beppo Levi (pp. 376 and 380 of {cite}`Lebesgue1910`). Kallenberg names the papers of Levi {cite:p}`Levi1906Serie` and Fatou
-{cite:p}`Fatou1906`, both of 1906, as the origins of the monotone convergence theorem and of Fatou's lemma (p. 853 of {cite}`Kallenberg2021`);
-neither of the two could be read for this page.
+{cite:p}`Fatou1906`, both of 1906, as the origins of the monotone convergence theorem and of Fatou's lemma (p. 853 of {cite}`Kallenberg2021`). We
+have not seen these two papers.
 
 Radon defined in 1913 the integral with respect to an additive set function in Euclidean space {cite:p}`Radon1913`. Fréchet observed in 1915
 that the space plays no part in the definition, and he defined the integral of a function on an abstract set with respect to a countably

@@ -393,8 +393,8 @@ Let $\lambda$ be Lebesgue measure.
 
 A first version of the theorem on iterated integrals is due to Lebesgue. In his thesis he computed the double integral of a bounded
 function by two successive simple integrals (nos. 37–39 of {cite}`Lebesgue1902`). For unbounded functions Fubini {cite:p}`Fubini1907` and Tonelli
-{cite:p}`Tonelli1909` extended the theorem, as Kallenberg reports (p. 853 of {cite}`Kallenberg2021`); in 1910 Lebesgue stated it for functions of
-several variables, with a proof that rests on monotone sequences (p. 430 of {cite}`Lebesgue1910`).
+{cite:p}`Tonelli1909` extended the theorem, as Kallenberg reports (p. 853 of {cite}`Kallenberg2021`). We have not seen these two papers. In 1910
+Lebesgue stated it for functions of several variables, with a proof that rests on monotone sequences (p. 430 of {cite}`Lebesgue1910`).
 
 The construction of the product by integrating the measures of the sections follows Cohn (Chapter 5 of {cite}`Cohn2013`) and Billingsley
 (Section 18 of {cite}`Billingsley1995`). The extension to s-finite measures is an exercise in Cohn's book, and Mathlib has the results in this
