@@ -2,7 +2,10 @@
 # The tag of a page is its primary MSC2020 code and its keyword, as 05C35+triangle-removal-lemma
 # (latex/tools/page_tags.py). The keyword is the label without "sec:", unless the page has a line here.
 # A keyword is permanent once it is published: never change or drop a line that is in main.
+sec:types	type-spaces
 sec:model-theory-acf	algebraically-closed-fields
+sec:primitive-recursive	primitive-recursive-functions
+sec:partial-recursive	partial-recursive-functions
 sec:actions	polish-group-actions
 sec:analytic	analytic-sets
 sec:dichotomies	silver-glimm-effros-dichotomies
@@ -16,16 +19,19 @@ sec:archimedean	archimedean-ordered-groups
 sec:l-groups	lattice-ordered-groups
 sec:l-rings	lattice-ordered-rings
 sec:density	jacobson-density-theorem
+sec:ore	ore-localisation
 sec:dg-near-rings	distributively-generated-near-rings
 sec:equivalences	equivalences-of-categories
 sec:limits	limits-colimits
 sec:profinite	profinite-groups
 sec:fg-groups-classification	finitely-generated-groups-classification
 sec:separation	hausdorff-reflection
+sec:connectedness	connected-topological-groups
 sec:universal	universal-polish-groups
 sec:tsi	two-sided-invariant-metrics
 sec:cli	complete-left-invariant-metrics
 sec:abelian	abelian-polish-groups
+sec:flows	topological-group-flows
 sec:minimal	minimal-flows
 sec:umf	universal-minimal-flow
 sec:ea	extreme-amenability
