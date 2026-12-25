@@ -17,6 +17,9 @@ This page contains the following statements.
 
 Graphs are defined in {prf:ref}`def-graph`. They have no loops and no multiple edges, and they may be infinite. If $K$ is a set of vertices of a graph $G$, then $G-K$ is the graph that remains when the vertices in $K$ and their edges are removed ({prf:ref}`def-subgraph`). The two vertices of an edge, and the first and the last vertex of a walk, are also called ends. On this page the word is used only for the ends of a graph, which are defined now.
 
+(sec-ends-components)=
+## Ends and infinite components
+
 :::{prf:definition} End of a graph
 :label: def-graph-end
 
@@ -58,6 +61,9 @@ Let $e$ be an end of a graph $G$. Then $e(K)$ is infinite for every finite set $
 :::{prf:proof}
 For every finite set $L$ with $K\subseteq L$ we have $e(L)\in\mathcal{C}_L$ and $e(L)\subseteq e(K)$. So $e(K)$ is infinite by {prf:ref}`prop-components-outside-finite-set`(2).
 :::
+
+(sec-ends-rays)=
+## Rays and the existence of ends
 
 :::{prf:proposition} Rays and ends
 :label: prop-rays-and-ends
@@ -109,6 +115,9 @@ Let $G$ be an infinite, connected, and locally finite graph ({prf:ref}`def-local
 The union of the elements of $\mathcal{C}_K$ is infinite, and $\mathcal{C}_K$ is finite by {prf:ref}`prop-components-outside-finite-set`(4). So at least one element of $\mathcal{C}_K$ is infinite. Let $C\in\mathcal{C}_K$ be infinite. The component $G[C]$ of $G-K$ is infinite, connected, and locally finite, so it contains a ray $r$ by {prf:ref}`thm-koenig-infinity-lemma`. All vertices of $r$ belong to $C$, so the end $e_r$ of {prf:ref}`prop-rays-and-ends`(1) satisfies $e_r(K)=C$.
 :::
 
+(sec-space-of-ends)=
+## The space and the number of ends
+
 :::{prf:theorem} The space of ends
 :label: thm-space-of-ends
 
@@ -130,6 +139,9 @@ Let $G$ be a connected and locally finite graph ({prf:ref}`def-locally-finite-gr
 :::{prf:proof}
 Suppose that $C_1,\dots,C_n$ are different infinite elements of $\mathcal{C}_K$. Then $G$ is infinite, and by {prf:ref}`thm-existence-of-ends` there are ends $e_1,\dots,e_n$ with $e_i(K)=C_i$. They are different. Conversely, let $e_1,\dots,e_n$ be different ends. For $i<j$ let $K_{ij}$ be a finite set of vertices that separates $e_i$ and $e_j$, and let $K$ be the union of these sets. Then $K$ separates any two of the ends, so $e_1(K),\dots,e_n(K)$ are different elements of $\mathcal{C}_K$. They are infinite by {prf:ref}`cor-end-components-infinite`.
 :::
+
+(sec-ends-trees)=
+## Trees and examples
 
 :::{prf:proposition} Ends of trees
 :label: prop-ends-of-trees

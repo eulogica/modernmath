@@ -35,6 +35,9 @@ $f(x)\uparrow$ mean that it is defined or not defined at $x$, and
 $f(x)\simeq g(y)$ means that both sides are undefined or both are defined and equal. The
 elements of a disjoint union are named as in the sets of which it is formed.
 
+(sec-transition-systems)=
+## Transition systems and simulations
+
 :::{prf:definition} Transition system
 :label: def-transition-system
 
@@ -121,6 +124,9 @@ $\operatorname{eval}(y)=y'$. By (2) there are $x'$ and $y''$ with $x\to^*x'$, $y
 and $(x',y'')\in R$. As $y'$ is terminal, $y''=y'$. If $x'$ were not terminal, $y'$ would
 have a successor. So $x'$ is terminal and $\operatorname{eval}(x)=x'$.
 :::
+
+(sec-machine-models)=
+## Turing, program, and stack machines
 
 :::{prf:definition} Turing machine
 :label: def-turing-machine
@@ -260,6 +266,9 @@ and the configurations $(h,v,S)$ are terminal. For $k\in K$ and $w\in\Gamma_k^*$
 $[w]_k$ be the family of stacks with the word $w$ at the place $k$ and $\varepsilon$ at all
 other places.
 :::
+
+(sec-machine-simulations)=
+## Simulations between the models
 
 :::{prf:proposition}
 :label: prop-program-to-turing-machine
@@ -610,6 +619,9 @@ of these letters is in $\Sigma$ or $\bot$, as $F(w)\in\Sigma^*$.) It is then in 
 $0$, and the tape is $T_{F(w)}$. So $P_2$ computes $F$.
 :::
 
+(sec-turing-computable-functions)=
+## Turing computable functions
+
 {prf:ref}`thm-turing-model-equivalence` applies to functions of natural numbers after
 these have been written as words.
 
@@ -854,6 +866,9 @@ $T_{\beta(y)}^+$, hence the word $\beta(y)$, in which the blank does not occur, 
 $y$. So $f(\bar x)$ is the least $y$ with $b(y)=B(t(\bar x),\bar x)$. So $f$ is
 partial recursive.
 :::
+
+(sec-polynomial-time-computation)=
+## Computation in polynomial time
 
 :::{prf:definition} Encoding
 :label: def-encoding-words

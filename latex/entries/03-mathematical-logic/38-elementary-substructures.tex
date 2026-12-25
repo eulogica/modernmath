@@ -36,6 +36,8 @@ map $h\colon M\to N$ and a tuple $\bar a=(a_1,\dots,a_n)$ of elements of $M$,
 $h(\bar a)=(h(a_1),\dots,h(a_n))$. If $\bar a\in M^n$ and $b\in M$, then
 $(\bar a,b)\in M^{n+1}$ is the tuple $\bar a$ followed by $b$.
 
+\subsection{Elementary embeddings and the Tarski--Vaught test}\label{sec:elementary-embeddings}
+
 \begin{definition}[Elementary embedding]\label{def:elementary-map}
 \uses{def:satisfaction, prop:satisfaction-basic}
 \source{\cite[p.~54]{Hodges1993}; \cite[Definition~2.3.1]{Marker2002}}
@@ -271,6 +273,8 @@ choose $d\in S$ different from $a_1,\dots,a_n$ and let $\alpha$ interchange $c$ 
 and fix all other elements. By (2), $S\preceq N$.
 \end{example}
 
+\subsection{Unions and diagrams}\label{sec:elementary-unions-diagrams}
+
 \begin{theorem}[Unions of elementary families]\label{thm:elementary-directed-unions}
 \uses{def:elementary-substructure}
 \source{\cite[Theorem~2.1.4]{TentZiegler2012}; \cite[Theorem~2.5.2]{Hodges1993}}
@@ -351,6 +355,8 @@ An $L(M)$-structure $N'$ is $(N,h)$ for its reduct $N$ to $L$ and the map $h$ wi
 $h(a)=a^{N'}$, so the last statement is a special case.
 \end{proof}
 
+\subsection{Skolem functions}\label{sec:skolem-functions}
+
 \begin{definition}[Skolem functions]\label{def:skolem-functions}
 \uses{def:satisfaction, def:language-expansion}
 \source{\cite[p.~88]{Hodges1993}}
@@ -424,6 +430,8 @@ steps one obtains a language in which every formula has a Skolem function that i
 by a symbol or a term of the language itself. For the proof of the downward Löwenheim--Skolem theorem
 one step is enough.
 \end{remark}
+
+\subsection{The Löwenheim--Skolem theorems}\label{sec:lowenheim-skolem}
 
 \begin{theorem}[Downward Löwenheim--Skolem theorem]\label{thm:downward-lowenheim-skolem}
 \uses{def:elementary-substructure, def:cardinality}

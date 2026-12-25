@@ -38,6 +38,8 @@ need not be defined on the whole space. For vector spaces $X$ and $Y$, $X\times 
 is the vector space of pairs $(x,y)$ with $x\in X$ and $y\in Y$. For a subset $A$ of
 a normed space or of a product of normed spaces, $\overline{A}$ is its closure.
 
+\subsection{Partially defined operators and their graphs}\label{sec:operator-graphs}
+
 \begin{definition}[Partially defined operator]\label{def:partially-defined-operator}
 \uses{def:normed-space}
 \source{\cite[Section~4.1]{Weidmann1980}; \cite[Definitions~1.1 and~1.2]{Schmudgen2012};
@@ -172,6 +174,8 @@ is injective and linear. Its graph is $G(T^{-1})=\{(y,x):(x,y)\in G(T)\}$, its
 range is $D(T)$, and it is injective.
 \end{definition}
 
+\subsection{Closed operators and closures}\label{sec:closed-operators}
+
 \begin{definition}[Closed and closable operators, closure]\label{def:closed-operator}
 \uses{def:partially-defined-operator, prop:partially-defined-graph}
 \source{\cite[Section~5.1]{Weidmann1980};
@@ -303,6 +307,8 @@ $(0,x)\in G(\overline{T^{-1}})$, and $x=0$ by
 Proposition~\ref{prop:partially-defined-graph}(1). So $\overline{T}$ is injective.
 \end{proof}
 
+\subsection{The adjoint}\label{sec:unbounded-adjoint}
+
 \begin{definition}[Formal adjoint]\label{def:formal-adjoint}
 \uses{def:partially-defined-operator, def:hilbert-space}
 \source{\cite[Section~4.4]{Weidmann1980}}
@@ -421,6 +427,8 @@ $v\mapsto\langle v,w\rangle$, which are continuous by the Cauchy--Schwarz
 inequality. So $G(T^*)$ is closed for the norm of $K\oplus_2H$, that is, in the
 product topology, and $T^*$ is closed (Definition~\ref{def:closed-operator}).
 \end{proof}
+
+\subsection{Symmetric and self-adjoint operators}\label{sec:unbounded-self-adjoint}
 
 \begin{definition}[Symmetric and self-adjoint operators]\label{def:unbounded-self-adjoint}
 \uses{def:formal-adjoint, def:unbounded-adjoint}

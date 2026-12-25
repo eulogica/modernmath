@@ -48,6 +48,8 @@ that contain $A$. Thus $X\setminus\overline{A}=\operatorname{int}(X\setminus A)$
 open set is disjoint from $A$ if and only if its complement is a closed set that contains
 $A$.
 
+\subsection{Lattices, implication, and pseudocomplement}\label{sec:heyting-implication}
+
 \begin{definition}[Lattice, Boolean algebra]\label{def:lattice}
 \uses{def:chain-partial-order}
 \source{\cite[Section~III.1, pp.~39--40]{Rasiowa1974};
@@ -233,6 +235,8 @@ $(\neg\neg a\Rightarrow\neg\neg b)\wedge\neg(a\Rightarrow b)\leq
 and therefore $\neg\neg a\Rightarrow\neg\neg b\leq\neg\neg(a\Rightarrow b)$.
 \end{proof}
 
+\subsection{Boolean algebras, frames, and open sets}\label{sec:boolean-frames-open-sets}
+
 \begin{proposition}[Examples of Heyting algebras]\label{prop:heyting-examples}
 \uses{def:heyting-algebra, def:lattice}
 \source{\cite[Theorem~VI.1.4, p.~112]{Rasiowa1974}}
@@ -405,6 +409,8 @@ $\neg\neg h=1\neq h$ and $h\vee\neg h=h\neq1$. By Theorem~\ref{thm:boolean-heyti
 neither $\mathcal{O}(\mathbb{R})$ nor this chain is a Boolean algebra.
 \end{example}
 
+\subsection{Homomorphisms and regular elements}\label{sec:heyting-regular-elements}
+
 \begin{definition}[Homomorphism of Heyting algebras]\label{def:heyting-homomorphism}
 \uses{def:heyting-algebra, def:lattice, def:frame}
 \source{\cite[Definition~C1.1.1 and Remark~C1.1.2, p.~472]{Johnstone2002Vol2}}
@@ -493,6 +499,8 @@ Theorem~\ref{thm:regular-boolean}(3) gives the Boolean algebra, with the join
 $\neg\neg(U\cup V)=\operatorname{int}(\overline{U\cup V})$ and the complement
 $\neg U=X\setminus\overline{U}$.
 \end{proof}
+
+\subsection{Prime filters and representation}\label{sec:heyting-representation}
 
 \begin{definition}[Filter in a lattice]\label{def:lattice-filter}
 \uses{def:lattice, def:ultrafilter}

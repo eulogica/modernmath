@@ -9,6 +9,9 @@ torsion-free nilpotent groups, and the free groups are all bi-orderable.
 Chehata's group, a bi-orderable group that is simple, and its bi-orders are the subject of
 [](#sec-chehatas-group).
 
+(sec-bi-order-definition)=
+## Definition and first properties
+
 :::{prf:definition} Bi-order
 :label: def-bi-order
 
@@ -60,6 +63,9 @@ $\langle a,b\mid a^2=b^2\rangle$, in which $a\neq b$ but $a^2=b^2$, so it does
 not have unique roots either.
 [](#sec-left-orderable) shows that it is left-orderable.
 :::
+
+(sec-bi-orderable-criterion)=
+## Ohnishi's criterion and abelian groups
 
 :::{prf:theorem} Ohnishi's criterion
 :label: thm-ohnishi
@@ -113,6 +119,9 @@ is one of the latter.
 
 Two bi-orders of $\mathbb{Z}^2$, as in {prf:ref}`ex-orders-z2`: (a) the order given by a vector $v$ of irrational slope, whose positive cone is the open half-plane on the side of $v$; (b) the lexicographic order, in which the line orthogonal to $v=(1,0)$ meets $\mathbb{Z}^2$ and its positive half is added to the cone.
 :::
+
+(sec-bi-orderable-classes)=
+## Nilpotent, free, and surface groups
 
 :::{prf:theorem}
 :label: thm-central-series

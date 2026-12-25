@@ -12,6 +12,9 @@ continua in the Hilbert cube that are locally star-convex. For the last class th
 a continuous reduction from homeomorphism of compact metric spaces whose values are all
 star-convex with the same centre.
 
+(sec-isometry-polish-metric-spaces)=
+## Codes and isometry
+
 :::{prf:definition} The Urysohn space
 :label: def-urysohn-space
 
@@ -130,6 +133,9 @@ isometry of connected locally compact Polish metric spaces is Borel bireducible
 with $E_\infty$.
 :::
 
+(sec-homeomorphism-compact-continua)=
+## Homeomorphism of compact spaces and continua
+
 :::{prf:definition} Other classifications of metric spaces
 :label: def-metric-equivalences
 
@@ -198,6 +204,9 @@ $K(Q)$ by the Ajtai–Becker theorem on path-connected compacta in
 $\mathbb{R}^3$ and a fixed embedding of $\mathbb{R}^3$ in $Q$. The path-connected assertion uses the
 trace Borel structure for both reductions.
 :::
+
+(sec-star-convex-continua)=
+## Star-convex and locally connected continua
 
 The statements from {prf:ref}`def-star-convex-continua` to {prf:ref}`cor-star-convex-continua`
 determine the complexity of homeomorphism on continua that are locally star-convex in the

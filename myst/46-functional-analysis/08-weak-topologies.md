@@ -9,6 +9,9 @@ This page collects their basic properties; reflexivity and separability are take
 iterates of the weak-star sequential closure, are the subject of
 [](#sec-weak-star-derived-sets).
 
+(sec-weak-convergence)=
+## Weak convergence and weakly closed sets
+
 :::{prf:definition} Weak topology
 :label: def-weak-topology
 
@@ -97,6 +100,9 @@ continuous for the weak\* topologies, and conversely every linear map $Y^*\to
 X^*$ that is continuous for the weak\* topologies is the adjoint of some
 $T\in B(X,Y)$.
 :::
+
+(sec-weak-star-unit-balls)=
+## Unit balls in the weak* topology
 
 :::{prf:theorem} Banach–Alaoglu theorem
 :label: thm-banach-alaoglu

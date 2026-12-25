@@ -36,6 +36,8 @@ of $X$ and ${}^{X}Y$ is the set of all functions from $X$ to $Y$; the letters
 $\kappa,\lambda,\mu,\nu$ stand for cardinals. The supremum of a set $A$ of ordinals
 is $\sup A=\bigcup A$, so $\sup\emptyset=0$.
 
+\subsection{Comparison of cardinalities}\label{sec:cardinality-comparison}
+
 \begin{theorem}[Schröder--Bernstein theorem]\label{thm:schroeder-bernstein}
 \source{\cite[Theorem~3.2]{Jech2003}}
 Let $X$ and $Y$ be sets and let $f\colon X\to Y$ and $g\colon Y\to X$ be injective
@@ -176,6 +178,8 @@ $\kappa\leq|\sigma|$ by Proposition~\ref{prop:cardinality-basic}(5), a
 contradiction. So $\sigma$ is a cardinal, and it is the least ordinal, hence the
 least cardinal, that bounds $A$.
 \end{proof}
+
+\subsection{Sums, products, and powers}\label{sec:cardinal-operations}
 
 \begin{definition}[Sums, products, and powers of cardinals]\label{def:cardinal-operations}
 \uses{def:cardinality}
@@ -346,6 +350,8 @@ is at most the sum. The last inequality is
 Proposition~\ref{prop:cardinality-set-operations}(4) with $X_i=\kappa_i$.
 \end{proof}
 
+\subsection{Cantor's theorem and König's theorem}\label{sec:cantor-koenig}
+
 \begin{theorem}[Cantor's theorem]\label{thm:cantor-cardinality}
 \uses{def:cardinal-operations}
 \source{\cite[Theorem~3.1]{Jech2003}}
@@ -424,6 +430,8 @@ Theorem~\ref{thm:cardinal-comparability}(1).
 Cantor's inequality $\kappa<2^{\kappa}$ is the case $I=\kappa$, $\kappa_i=1$, and
 $\lambda_i=2$ of Theorem~\ref{thm:koenig-sum-product}, and the empty family gives
 $0<1$.
+
+\subsection{Successor and limit cardinals}\label{sec:successor-limit-cardinals}
 
 \begin{definition}[Successor cardinal, limit cardinal]\label{def:successor-cardinal}
 \uses{def:cardinality, thm:cantor-cardinality, thm:cardinal-comparability}
@@ -588,6 +596,8 @@ $\kappa^{\lambda}$.
 $0^{0}=1$ and, for $0<\mu<\lambda$, over $0^{\mu}=0$, by
 Proposition~\ref{prop:cardinal-operations-laws}(2).
 \end{proof}
+
+\subsection{Finite and countable sets}\label{sec:finite-countable-sets}
 
 \begin{definition}[Number of elements]\label{def:number-of-elements}
 \uses{def:cardinality}
