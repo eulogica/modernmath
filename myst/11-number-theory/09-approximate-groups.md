@@ -223,7 +223,9 @@ Turjányi. His version of
 {prf:ref}`thm-small-tripling` holds for sets of finite measure in more general groups, and it does not specify the exponent of $K$
 (Section 3 of {cite}`Tao2008`). The exponent $3(m-2)$ is the one of Mathlib. Tointon ascribes the bound for symmetric sets to
 Ruzsa (Section 4 of {cite}`Tointon2020`). Ruzsa's covering lemma is from a paper of 1999, according to Zhao
-(Section 7.4 of {cite}`Zhao2023`). We have not seen the papers of Ruzsa.
+(Section 7.4 of {cite}`Zhao2023`). In this paper it is a step in the proof of a theorem on finite subsets of
+commutative groups in which the orders of the elements are bounded. It is not stated as a lemma, and the two sets there are $A+A-A$ and
+$-A$ in additive notation (p. 324 of {cite}`Ruzsa1999`). We have not seen the other papers of Ruzsa.
 
 The notion of an approximate group is due to Tao, who introduced it in the paper on product sets of 2008
 (Definition 3.8 of {cite}`Tao2008`). There he also requires that the translates of $A$ are given by elements of a symmetric subset of $A^2$, and he

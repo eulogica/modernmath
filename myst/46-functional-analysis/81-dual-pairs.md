@@ -369,7 +369,8 @@ topologies of normed spaces (pp. 1702–1704 of {cite}`Bourbaki1938`; {cite}`Ala
 started from two vector spaces and a bilinear form that separates the points of both, defined
 the weak topologies $\sigma(E,F)$ and $\sigma(F,E)$, identified their continuous linear
 functionals as in {prf:ref}`thm-weak-dual-representation`, and proved that the weak closure of a
-linear subspace is the orthogonal space of its orthogonal space {cite:p}`Dieudonne1942Duality`.
+linear subspace is the orthogonal space of its orthogonal space (§4, pp. 112–113, Theorem 2,
+p. 114, and Theorem 5, p. 116 of {cite}`Dieudonne1942Duality`).
 The locally convex topologies on $E$ with the dual $F$ were determined by Mackey in 1946 and by
 Arens in 1947 ({cite}`Mackey1946`; {cite}`Arens1947`; Chapter IV, §3 of {cite}`Schaefer1966`).
 Schaefer attributes the elaborate form that the theory of duality has today largely to Bourbaki
