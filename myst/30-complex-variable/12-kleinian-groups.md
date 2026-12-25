@@ -55,9 +55,9 @@ Let $K$ and $L$ be compact subsets of $\mathbb{H}^3$. The set $\{A\in\widetilde\
 
 The stabilisers in a Fuchsian group are cyclic. This does not hold for Kleinian groups. For example, the classes of the two matrices
 $$
-\begin{pmatrix}i&0\\0&-i\end{pmatrix}\qquad\text{and}\qquad\begin{pmatrix}0&-1\\1&0\end{pmatrix}
+A=\begin{pmatrix}i&0\\0&-i\end{pmatrix}\qquad\text{and}\qquad B=\begin{pmatrix}0&-1\\1&0\end{pmatrix}
 $$
-commute, and both have the order $2$. So they generate a group of order $4$ that is not cyclic. The two matrices are unitary, so the group fixes the point $j$ ({prf:ref}`prop-sl2c-stabiliser`).
+commute, since $AB=-BA$, and both have the order $2$. So they generate a group of order $4$ that is not cyclic. The two matrices are unitary, so the group fixes the point $j$ ({prf:ref}`prop-sl2c-stabiliser`).
 
 :::{prf:proposition} Fixed points and elements of finite order
 :label: prop-kleinian-torsion
