@@ -138,9 +138,10 @@ $$
 \lambda^{1+p}=\frac1{c_p}\int_0^\infty s^{p-1}\frac{\lambda^2}{s+\lambda}\,ds,
 $$
 
-\[
+$$
 \lambda^{p-1}=\frac1{c_p}\int_0^\infty\frac{s^{p-1}}{s+\lambda}\,ds
-\]
+$$
+
 for all $\lambda>0$. The first two formulas also hold for $\lambda=0$.
 :::
 
