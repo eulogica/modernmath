@@ -95,3 +95,176 @@ ex:moebius-inversion:
       The declaration is the third formula. The Möbius function of number theory is defined there without
       ordered sets.
     checked: 2026-12-23
+
+# 10–12 Galois connections, closure operators, and fixed points
+
+def:galois-connection:
+  - decl: GaloisConnection
+    match: definition
+    note: >-
+      Lean states the adjunction for preorders, and the page states it for partial orders. Neither
+      side is obtained by reversing an order: the lower adjoint is the left-hand map.
+    checked: 2026-12-25
+
+prop:galois-connection-inequalities:
+  - decl: [GaloisConnection.monotone_l, GaloisConnection.monotone_u, GaloisConnection.le_u_l, GaloisConnection.l_u_le]
+    match: same
+    note: >-
+      The orders are preorders in Lean and partial orders on the page. The first two declarations
+      are monotonicity of the two maps; monotone_l is the dual of the written monotone_u. The unit
+      is le_u_l, and the counit is l_u_le, the dual of le_u_l.
+    checked: 2026-12-25
+
+def:galois-insertion:
+  - decl: GaloisInsertion
+    match: definition
+    note: >-
+      The structure is for preorders. It stores a choice function, the connection, and the
+      inequality that every element is at most the lower adjoint of its upper adjoint, not the
+      equality. The page states that the lower adjoint after the upper adjoint is the identity, on
+      partial orders.
+    checked: 2026-12-25
+  - decl: GaloisInsertion.l_u_eq
+    match: same
+    note: >-
+      Once the codomain of the lower adjoint is a partial order, and the other side a preorder,
+      that composite is the identity. The page takes both sides to be partial orders and states
+      the equality.
+    checked: 2026-12-25
+
+def:galois-coinsertion:
+  - decl: GaloisCoinsertion
+    match: definition
+    note: >-
+      The structure is for preorders. It stores a choice function, the connection, and the
+      inequality that the upper adjoint after the lower adjoint lies below the argument. The page
+      states that this composite is the identity on partial orders. Equality is that inequality
+      together with the unit, once the domain of the lower adjoint is a partial order.
+    checked: 2026-12-25
+
+prop:order-iso-galois:
+  - decl: OrderIso.to_galoisConnection
+    match: general
+    note: >-
+      An order isomorphism of preorders, a bundled equivalence that preserves and reflects the
+      order, is a Galois connection whose upper adjoint is the inverse. Restricting to partial
+      orders gives the statement on the page.
+    checked: 2026-12-25
+
+def:closure-operator:
+  - decl: ClosureOperator
+    match: definition
+    note: >-
+      Lean uses a preorder and bundles monotonicity in an order homomorphism. The page uses a
+      partial order and the three properties of a monotone extensive idempotent map. The structure
+      also carries a predicate IsClosed, defaulting to the fixed points of the operator, which may
+      be overridden only when it stays equivalent to that equation.
+    checked: 2026-12-25
+
+def:closed-elements:
+  - decl: ClosureOperator.Closeds
+    match: definition
+    note: >-
+      This is the subtype of elements satisfying IsClosed, on a preorder. IsClosed defaults to
+      equality with the closure, which is the page's set of closed elements, and the subtype
+      carries the induced order. The page writes that set for a partial order, not a subtype.
+    checked: 2026-12-25
+
+prop:closed-elements-range:
+  - decl: ClosureOperator.setOfPred_isClosed_eq_range_closure
+    match: same
+    note: >-
+      On a preorder, the elements satisfying IsClosed are exactly the range. An override of
+      IsClosed is allowed only when it remains equivalent to being a fixed point, so the set is
+      still the range. The page states this for the fixed points of a closure operator on a
+      partial order.
+    checked: 2026-12-25
+
+thm:galois-connection-closure:
+  - decl: GaloisConnection.closureOperator
+    match: same
+    note: >-
+      The upper adjoint after the lower adjoint is a closure operator. Lean asks for a partial
+      order on the domain of the lower adjoint and only a preorder on the other side. The page
+      takes both sides to be partial orders.
+    checked: 2026-12-25
+
+thm:lower-adjoint-closure:
+  - decl: LowerAdjoint
+    match: definition
+    note: >-
+      A lower adjoint is a bundled map together with a Galois connection, for preorders. The page
+      defines a lower adjoint as a map that forms a Galois connection between partial orders.
+    checked: 2026-12-25
+  - decl: LowerAdjoint.closureOperator
+    match: same
+    note: >-
+      The composite is a closure operator when the codomain of the upper adjoint is a partial
+      order and the other side is a preorder. The page obtains the same composite by quoting the
+      previous theorem, for partial orders on both sides.
+    checked: 2026-12-25
+
+def:least-fixed-point:
+  - decl: OrderHom.lfp
+    match: definition
+    note: >-
+      On a complete lattice, the least fixed point of an order homomorphism is the infimum of the
+      set of a with f(a) ≤ a. OrderHom bundles the monotonicity that the page states separately,
+      and this operation is itself monotone in the map.
+    checked: 2026-12-25
+  - decl: [OrderHom.isFixedPt_lfp, OrderHom.isLeast_lfp]
+    match: same
+    note: >-
+      The first says that this infimum is a fixed point, by the equality that applying the map
+      returns it, and the second says that it is the least fixed point. The page proves both with
+      the definition.
+    checked: 2026-12-25
+
+def:greatest-fixed-point:
+  - decl: OrderHom.gfp
+    match: definition
+    note: >-
+      On a complete lattice, the greatest fixed point of an order homomorphism is the supremum of
+      the set of a with a ≤ f(a). OrderHom bundles monotonicity, as for the least fixed point.
+    checked: 2026-12-25
+  - decl: [OrderHom.isFixedPt_gfp, OrderHom.isGreatest_gfp]
+    match: same
+    note: >-
+      Both are the duals of the corresponding facts for the least fixed point. The supremum is a
+      fixed point, and it is the greatest one.
+    checked: 2026-12-25
+
+thm:knaster-tarski:
+  - decl: fixedPoints.completeLattice
+    match: same
+    note: >-
+      The fixed points of an order homomorphism on a complete lattice form a complete lattice, in
+      the induced order. OrderHom bundles monotonicity. The least element is the least fixed point
+      and the greatest element is the greatest fixed point, from the bounded order in the same
+      section. The supremum of a set of fixed points is not the supremum of the underlying values:
+      it is nextFixed of that supremum, the least fixed point of the map sending x to the join of
+      that supremum with f(x). The page states the lattice and its least and greatest elements, not
+      this formula.
+    checked: 2026-12-25
+
+thm:kleene-fixed-point:
+  - decl: fixedPoints.lfp_eq_sSup_iterate
+    match: same
+    note: >-
+      The map is an order homomorphism, so monotonicity is bundled. The hypothesis is ω-Scott
+      continuity along a chain, a monotone sequence indexed by the natural numbers: the map sends
+      the ω-supremum of the chain to the ω-supremum of the image. On a complete lattice that
+      ω-supremum is the supremum of the range, which is the preservation of suprema of monotone
+      sequences on the page. The least fixed point is the supremum of the iterates of the least
+      element, and the least element is the supremum of the empty set. The hypothesis is not
+      distributivity of countable joins.
+    checked: 2026-12-25
+
+cor:greatest-fixed-point-iterates:
+  - decl: fixedPoints.gfp_eq_sInf_iterate
+    match: same
+    note: >-
+      The hypothesis is ω-Scott continuity of the same order homomorphism read in the opposite
+      order. That is preservation of infima of antitone sequences, by the same reading of the
+      ω-supremum. The greatest fixed point is the infimum of the iterates of the greatest element.
+    checked: 2026-12-25
