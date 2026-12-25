@@ -6886,6 +6886,30 @@
    "start": 210,
    "kind": "theorem"
   },
+  "Complex.exp_eq_one_iff": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Complex/Log.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Complex.Log",
+   "line": 165,
+   "end": 174,
+   "start": 165,
+   "kind": "theorem"
+  },
+  "Complex.exp_periodic": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+   "line": 1221,
+   "end": 1222,
+   "start": 1221,
+   "kind": "theorem"
+  },
+  "Complex.exp_pi_mul_I": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+   "line": 1231,
+   "end": 1232,
+   "start": 1230,
+   "kind": "theorem"
+  },
   "Complex.isAddQuotientCoveringMap_exp": {
    "file": "Mathlib/Analysis/Complex/CoveringMap.lean",
    "module": "Mathlib.Analysis.Complex.CoveringMap",
@@ -52214,6 +52238,14 @@
    "start": 441,
    "kind": "theorem"
   },
+  "Real.pi_pos": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+   "line": 158,
+   "end": 159,
+   "start": 157,
+   "kind": "theorem"
+  },
   "Real.range_exp": {
    "file": "Mathlib/Analysis/SpecialFunctions/Exp.lean",
    "module": "Mathlib.Analysis.SpecialFunctions.Exp",
@@ -52276,6 +52308,22 @@
    "line": 61,
    "end": 61,
    "start": 60,
+   "kind": "theorem"
+  },
+  "Real.sin_pi": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+   "line": 217,
+   "end": 218,
+   "start": 216,
+   "kind": "theorem"
+  },
+  "Real.sin_pos_of_pos_of_lt_pi": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+   "line": 411,
+   "end": 413,
+   "start": 411,
    "kind": "theorem"
   },
   "Real.sin_sq_add_cos_sq": {

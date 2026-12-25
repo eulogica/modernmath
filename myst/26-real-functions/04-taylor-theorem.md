@@ -23,7 +23,7 @@ every $x_0\in\mathbb{R}$ it can be written as $\sum_{k=0}^n(t-x_0)^kd_k$ with $d
 :::{prf:definition} Higher derivatives
 :label: def-higher-derivatives
 
-Let $f\colon I\to Y$ be a function, and let $f^{(0)}=f$. For $n\ge1$ the function $f$ is *$n$ times differentiable* if it is $n-1$ times
+Let $f\colon I\to Y$ be a function, and let $f^{(0)}=f$. Every function is $0$ times differentiable, at every point of $I$. For $n\ge1$ the function $f$ is *$n$ times differentiable* if it is $n-1$ times
 differentiable and $f^{(n-1)}$ is differentiable, and then its *$n$-th derivative* is $f^{(n)}=(f^{(n-1)})'$. It is *$n$ times
 differentiable at* $x\in I$ if there is $\delta>0$ such that $f$ is $n-1$ times differentiable on the interval $I\cap(x-\delta,x+\delta)$ and
 $f^{(n-1)}$ is differentiable at $x$; the derivative of $f^{(n-1)}$ at $x$ is $f^{(n)}(x)$. We write $f''$ for $f^{(2)}$.
@@ -49,7 +49,7 @@ The difference $f(t)-T_{n,x_0}f(t)$, for $t\in I$, is the *remainder*.
 
 Let $f\colon I\to Y$ be a function and $n\ge0$.
 
-1. Let $f$ be $n$ times differentiable at $x_0\in I$, and let $P=T_{n,x_0}f$. If $n\ge1$, then $P'=T_{n-1,x_0}(f')$. For $0\le k\le n$ we have
+1. Let $f$ be $n$ times differentiable at $x_0\in I$, and let $P=T_{n,x_0}f$. If $n\ge2$, then $f'$ is defined at the points of $I$ near $x_0$, and $P'$ is its Taylor polynomial $T_{n-1,x_0}(f')$. For $0\le k\le n$ we have
    $P^{(k)}(x_0)=f^{(k)}(x_0)$, and $P$ is the only polynomial of degree at most $n$ with coefficients in $Y$ that has this property.
 1. Let $f$ be $n+1$ times differentiable at $x\in I$, and let $t\in\mathbb{R}$. The function $s\mapsto T_{n,s}f(t)$, which is defined for
    $s\in I$ near $x$, is differentiable at $x$ with the derivative
@@ -63,10 +63,10 @@ Let $f\colon I\to Y$ be a function and $n\ge0$.
 (1) For $k\ge1$ the derivative of $\frac{(t-x_0)^k}{k!}$ is $\frac{(t-x_0)^{k-1}}{(k-1)!}$, so
 
 $$
-P'(t)=\sum_{k=1}^n\frac{(t-x_0)^{k-1}}{(k-1)!}\,(f')^{(k-1)}(x_0)=T_{n-1,x_0}(f')(t).
+P'(t)=\sum_{k=1}^n\frac{(t-x_0)^{k-1}}{(k-1)!}\,f^{(k)}(x_0)=\sum_{j=0}^{n-1}\frac{(t-x_0)^j}{j!}\,f^{(j+1)}(x_0).
 $$
 
-By induction $P^{(k)}=T_{n-k,x_0}(f^{(k)})$ for $0\le k\le n$, and the value of this polynomial at $x_0$ is $f^{(k)}(x_0)$. A polynomial
+For $n\ge2$ this is $T_{n-1,x_0}(f')(t)$. By induction $P^{(k)}(t)=\sum_{j=0}^{n-k}\frac{(t-x_0)^j}{j!}f^{(j+k)}(x_0)$ for $0\le k\le n$, and the value at $t=x_0$ is $f^{(k)}(x_0)$. A polynomial
 $\sum_{k=0}^n(t-x_0)^kd_k$ has at $x_0$ the $k$-th derivative $k!\,d_k$. So its derivatives at $x_0$ up to the order $n$ determine it.
 
 (2) By {prf:ref}`prop-derivative-rules`(2) the summand $\frac{(t-s)^k}{k!}f^{(k)}(s)$ has at $s=x$ the derivative
@@ -171,7 +171,7 @@ If $x<x_0$, apply this to the function $\tilde f(t)=f(-t)$ and the points $-x_0<
 $T_{n,-x_0}\tilde f(-x)=T_{n,x_0}f(x)$.
 
 (2) By (1) the distance of $f(x)$ from the $n$-th partial sum is at most $M\frac{(R|x-x_0|)^{n+1}}{(n+1)!}$. This tends to $0$ as $n\to\infty$, because it
-is a multiple of a term of the convergent exponential series.
+is a multiple of a term of the exponential series, which converges ({prf:ref}`def-banach-exponential`).
 :::
 
 :::{prf:theorem} Local extrema and higher derivatives
@@ -229,10 +229,14 @@ he derived formulas for the error when the series is stopped, in which the deriv
 point (Part I, no. 40 of {cite}`Lagrange1813`). Cauchy, who defined derivatives by limits, proved such formulas in an addition to
 his lectures of 1823. He obtained them from the mean value theorem for two functions (Addition of {cite}`Cauchy1823`).
 
-In the textbook of Rudin the theorem with Lagrange's remainder has the hypotheses of this page (Theorem 5.15 of {cite}`Rudin1976`). Beals states it for functions with continuous
-derivatives and remarks that this is not needed (Theorem 8.23 and the Remark after it of {cite}`Beals2004`). He also shows that the Taylor polynomial is
-determined by its derivatives at the point (Proposition 8.22 of {cite}`Beals2004`). The names of Peano, Lagrange, and Cauchy for the three
-forms of the remainder are those in common use.
+Young's tract of 1910 contains the approximation in {prf:ref}`thm-taylor-peano` for real functions, with the same hypothesis that the $n$-th derivative exists at the point (Article 13 of {cite}`Young1910`). He deduces from it the test for maxima
+and minima with the first derivative that is not zero (Article 14 of {cite}`Young1910`). He also proves a form of the remainder with a parameter, which he names after Schlömilch and Roche, and obtains from it the form due to Cauchy and the one due to Lagrange
+(Article 28 of {cite}`Young1910`).
+
+In the textbook of Rudin the theorem with Lagrange's remainder has the hypotheses of this page (Theorem 5.15 of {cite}`Rudin1976`). Beals states it for complex-valued functions with continuous
+derivatives, and remarks that the continuity of the last one is not needed; his proof is valid for real functions (Theorem 8.23 and the Remark after it of {cite}`Beals2004`). He also shows that the Taylor polynomial is
+determined by its derivatives at the point (Proposition 8.22 of {cite}`Beals2004`). The name of Peano for the first form of the remainder is
+the one in common use.
 
 % formalisation-note
 

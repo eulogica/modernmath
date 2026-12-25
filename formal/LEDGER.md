@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 9988 | 654 | 0 | 10642 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 9994 | 654 | 0 | 10648 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -972,6 +972,9 @@ group.
 | `CompletelyRegularSpace.instRegularSpace` | Mathlib | instance | `Mathlib/Topology/Separation/CompletelyRegular.lean`, line 85 | `prop:completely-regular` | Mathlib |  |
 | `CompletelyRegularSpace.of_isTopologicalBasis_clopens` | Mathlib | theorem | `Mathlib/Topology/Separation/CompletelyRegular.lean`, line 204 | `prop:zero-dimensional-spaces` | Mathlib |  |
 | `CompletelyRegularSpace.zeroDimensionalSpace_of_cardinalMk_lt_continuum` | Mathlib | theorem | `Mathlib/Topology/Separation/CompletelyRegular.lean`, line 210 | `prop:small-completely-regular`, `prop:totally-separated-spaces` | Mathlib |  |
+| `Complex.exp_eq_one_iff` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Complex/Log.lean`, line 165 | `prop:exponential-logarithm-powers` | Mathlib |  |
+| `Complex.exp_periodic` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean`, line 1221 | `prop:exponential-logarithm-powers` | Mathlib |  |
+| `Complex.exp_pi_mul_I` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean`, line 1231 | `prop:exponential-logarithm-powers` | Mathlib |  |
 | `Complex.isAddQuotientCoveringMap_exp` | Mathlib | theorem | `Mathlib/Analysis/Complex/CoveringMap.lean`, line 35 | `ex:quotient-covering-maps` | Mathlib |  |
 | `Complex.isAlgClosed` | Mathlib | instance | `Mathlib/Analysis/Complex/Polynomial/Basic.lean`, line 56 | `thm:lefschetz-principle` | Mathlib |  |
 | `Complex.isCoveringMapOn_exp` | Mathlib | theorem | `Mathlib/Analysis/Complex/CoveringMap.lean`, line 50 | `ex:covering-maps` | Mathlib |  |
@@ -6572,6 +6575,7 @@ group.
 | `Real.log_mul` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Log/Basic.lean`, line 135 | `prop:exponential-logarithm-powers` | Mathlib |  |
 | `Real.mul_rpow` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Pow/Real.lean`, line 476 | `prop:exponential-logarithm-powers` | Mathlib |  |
 | `Real.norm_fourier_le_integral_norm` | Mathlib | theorem | `Mathlib/Analysis/Fourier/FourierTransform.lean`, line 441 | `prop:fourier-rules` | Mathlib |  |
+| `Real.pi_pos` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean`, line 158 | `prop:exponential-logarithm-powers` | Mathlib |  |
 | `Real.range_exp` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Exp.lean`, line 331 | `prop:exponential-logarithm-powers` | Mathlib |  |
 | `Real.rpow_add` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Pow/Real.lean`, line 207 | `prop:exponential-logarithm-powers` | Mathlib |  |
 | `Real.rpow_arith_mean_le_arith_mean_rpow` | Mathlib | theorem | `Mathlib/Analysis/MeanInequalitiesPow.lean`, line 78 | `thm:power-means` | Mathlib |  |
@@ -6580,6 +6584,8 @@ group.
 | `Real.rpow_eq_const_mul_integral_rpowIntegrand₁₂` | Mathlib | lemma | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/IntegralRepresentation.lean`, line 412 | `lem:power-integrals` | Mathlib |  |
 | `Real.rpow_mul` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Pow/Real.lean`, line 414 | `prop:exponential-logarithm-powers` | Mathlib |  |
 | `Real.rpow_natCast` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Pow/Real.lean`, line 61 | `prop:exponential-logarithm-powers` | Mathlib |  |
+| `Real.sin_pi` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean`, line 217 | `prop:exponential-logarithm-powers` | Mathlib |  |
+| `Real.sin_pos_of_pos_of_lt_pi` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean`, line 411 | `prop:exponential-logarithm-powers` | Mathlib |  |
 | `Real.sin_sq_add_cos_sq` | Mathlib | theorem | `Mathlib/Analysis/Complex/Trigonometric.lean`, line 704 | `prop:exponential-logarithm-powers` | Mathlib |  |
 | `Real.strictConcaveOn_rpow` | Mathlib | lemma | `Mathlib/Analysis/Convex/SpecificFunctions/Pow.lean`, line 71 | `prop:convex-elementary-functions` | Mathlib |  |
 | `Real.strictMonoOn_rpow_Ici_of_exponent_pos` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Pow/Real.lean`, line 545 | `prop:exponential-logarithm-powers` | Mathlib |  |

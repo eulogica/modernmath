@@ -359,8 +359,10 @@ Fréchet extended the notion to maps between spaces of functions and other gener
 spaces, and proved that it is unique, that a differentiable map is continuous, and that compositions have the expected differential (pp. 308–311 of {cite}`Frechet1925`). He mentions there that he had used such a
 differential for functionals already in 1911 (p. 296 of {cite}`Frechet1925`).
 
-The page follows the lecture notes of Freed (Lectures 5–8 and 13 of {cite}`Freed2019`) and the book of Benyamini and Lindenstrauss (Section 4.1 of {cite}`BenyaminiLindenstrauss2000`), where the relation between the derivatives of
-Gâteaux and Fréchet is discussed. The case of maps between the spaces $\mathbb{R}^n$ is in Chapter 9 of {cite}`Rudin1976`. Freed proves the symmetry of the second derivative directly for normed spaces; here it is reduced to Young's theorem.
+The page follows the lecture notes of Freed (Lectures 5–8, 11, and 13 of {cite}`Freed2019`) and the book of Benyamini and Lindenstrauss (Section 4.1 of {cite}`BenyaminiLindenstrauss2000`), where the relation between the derivatives of
+Gâteaux and Fréchet is discussed. That a Gâteaux derivative that is continuous at a point is a derivative there is also proved in the book of Andrews and Hopper (Proposition A.3 of {cite}`AndrewsHopper2011`). Arora, Browne, and Daners show that the
+derivative of a differentiable map between Banach spaces is continuous at a point $x$ if and only if the increments $f(z)-f(y)$ are of the form $\Phi(y,z)(z-y)$ with operators $\Phi(y,z)$ that depend continuously on $(y,z)$ at $(x,x)$ (Theorem 4.1 of {cite}`AroraBrowneDaners2021`); this contains
+{prf:ref}`thm-continuous-derivatives`(2). The case of maps between the spaces $\mathbb{R}^n$ is in Chapter 9 of {cite}`Rudin1976`. Freed proves the symmetry of the second derivative directly for normed spaces; here it is reduced to Young's theorem.
 
 % formalisation-note
 

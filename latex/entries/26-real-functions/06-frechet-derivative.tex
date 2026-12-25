@@ -189,7 +189,7 @@ $A=W$.
 
 \begin{theorem}[Continuous derivatives and strict differentiability]\label{thm:continuous-derivatives}
 \uses{def:frechet-derivative, def:gateaux-derivative}
-\origin{\cite[Proposition~4.2]{BenyaminiLindenstrauss2000}}
+\origin{\cite[Proposition~4.2]{BenyaminiLindenstrauss2000}; see also \cite[Proposition~A.3]{AndrewsHopper2011}; \cite[Theorem~4.1]{AroraBrowneDaners2021}}
 Let $f\colon W\to Y$ be a map and $x\in W$.
 \begin{enumerate}
 \item Suppose that for all $z$ in a neighbourhood of $x$ there is $T(z)\in B(X,Y)$ with $f'(z;u)=T(z)u$ for all $u\in X$, and that $z\mapsto T(z)$ is continuous at $x$. Then $f$ is strictly
@@ -250,7 +250,7 @@ $Y=\mathbb{R}^m$ and $f=(f_1,\dots,f_m)$, then $Df(x)$ is given by the \emph{Jac
 
 \begin{definition}[Higher derivatives, class $C^k$]\label{def:higher-frechet-derivatives}
 \uses{def:frechet-derivative}
-\origin{\cite[Definition~13.31]{Freed2019}; see also \cite[Definition~9.39]{Rudin1976}}
+\origin{\cite[Definitions~11.14 and~13.31]{Freed2019}; see also \cite[Definition~9.39]{Rudin1976}}
 A map $f\colon W\to Y$ is of \emph{class $C^0$} if it is continuous. For $k\ge1$ it is of \emph{class $C^k$} if it is differentiable and $Df\colon W\to B(X,Y)$ is of class $C^{k-1}$. It is of
 \emph{class $C^\infty$} if it is of class $C^k$ for all $k$.
 
@@ -264,7 +264,7 @@ It satisfies $\|D^2f(x)(h,k)\|\le\|D(Df)(x)\|\,\|h\|\,\|k\|$.
 For $k=1$ this is the class $C^1$ of Definition~\ref{def:frechet-derivative}.
 
 \begin{proposition}[Operations on maps of class $C^k$]\label{prop:ck-maps}
-\uses{def:higher-frechet-derivatives}
+\uses{def:higher-frechet-derivatives, prop:derivative-linear-bilinear}
 Let $0\le k\le\infty$.
 \begin{enumerate}
 \item Every map of class $C^{k+1}$ is of class $C^k$.
@@ -353,8 +353,10 @@ Fréchet extended the notion to maps between spaces of functions and other gener
 spaces, and proved that it is unique, that a differentiable map is continuous, and that compositions have the expected differential \cite[pp.~308--311]{Frechet1925}. He mentions there that he had used such a
 differential for functionals already in 1911 \cite[p.~296]{Frechet1925}.
 
-The page follows the lecture notes of Freed \cite[Lectures~5--8 and~13]{Freed2019} and the book of Benyamini and Lindenstrauss \cite[Section~4.1]{BenyaminiLindenstrauss2000}, where the relation between the derivatives of
-Gâteaux and Fréchet is discussed. The case of maps between the spaces $\mathbb{R}^n$ is in \cite[Chapter~9]{Rudin1976}. Freed proves the symmetry of the second derivative directly for normed spaces; here it is reduced to Young's theorem.
+The page follows the lecture notes of Freed \cite[Lectures~5--8, 11, and~13]{Freed2019} and the book of Benyamini and Lindenstrauss \cite[Section~4.1]{BenyaminiLindenstrauss2000}, where the relation between the derivatives of
+Gâteaux and Fréchet is discussed. That a Gâteaux derivative that is continuous at a point is a derivative there is also proved in the book of Andrews and Hopper \cite[Proposition~A.3]{AndrewsHopper2011}. Arora, Browne, and Daners show that the
+derivative of a differentiable map between Banach spaces is continuous at a point $x$ if and only if the increments $f(z)-f(y)$ are of the form $\Phi(y,z)(z-y)$ with operators $\Phi(y,z)$ that depend continuously on $(y,z)$ at $(x,x)$ \cite[Theorem~4.1]{AroraBrowneDaners2021}; this contains
+Theorem~\ref{thm:continuous-derivatives}(2). The case of maps between the spaces $\mathbb{R}^n$ is in \cite[Chapter~9]{Rudin1976}. Freed proves the symmetry of the second derivative directly for normed spaces; here it is reduced to Young's theorem.
 
 % formalisation-note
 

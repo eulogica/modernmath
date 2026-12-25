@@ -214,7 +214,7 @@ independent, then $\lambda_0\ne0$, and one can solve for $D\varphi(a)$.
 1. Let $f(x,y)=x^2+y^2$ on $\mathbb{R}^2$, and let $a^2+b^2=1$. If $b\ne0$, then $D_2f(a,b)$ is the multiplication by $2b$, and {prf:ref}`thm-implicit-function` applies. The map $g$ is $x\mapsto\sqrt{1-x^2}$ or $x\mapsto-\sqrt{1-x^2}$ near $a$, and
    $g'(a)=-\frac ab$. At the point $(1,0)$ the theorem does not apply. For $x<1$ near $1$ the equation $x^2+y^2=1$ has two solutions $y$ near $0$, and for $x>1$ it has none.
 1. The map $\exp\colon\mathbb{C}\to\mathbb{C}$ has at $z$ the derivative $h\mapsto\exp(z)h$ ({prf:ref}`thm-exponential-derivative`(3)). It is of class $C^1$ for the real normed space $\mathbb{C}$, and its derivatives are invertible. So it is an open map
-   by {prf:ref}`cor-diffeomorphisms`, and it is injective near every point, but not on $\mathbb{C}$, because $\exp(z+2\pi i)=\exp(z)$.
+   by {prf:ref}`cor-diffeomorphisms`, and it is injective near every point, but not on $\mathbb{C}$, because $\exp(z+2\pi i)=\exp(z)$ ({prf:ref}`prop-exponential-logarithm-powers`(5)).
 1. Let $f(t)=t+2t^2\sin\frac1t$ for $t\ne0$ and $f(0)=0$. By {prf:ref}`ex-derivatives`(2) this function is differentiable on $\mathbb{R}$, with $f'(0)=1$ and $f'(t)=1+4t\sin\frac1t-2\cos\frac1t$ for $t\ne0$. For $n\ge1$ we have
    $f'(\frac1{2\pi n})=-1$ and $f'(\frac1{(2n+1)\pi})=3$. So $f$ is not monotone in any neighbourhood of $0$ ({prf:ref}`thm-derivative-monotone`(1)), and hence it is not injective there ({prf:ref}`thm-injective-continuous-order`). In {prf:ref}`thm-inverse-function` it
    is not enough that $f$ is differentiable.
@@ -226,10 +226,14 @@ independent, then $\lambda_0\ne0$, and one can solve for $D\varphi(a)$.
 
 % history
 
-Goursat proved the existence of implicit functions in 1903 by successive approximations. He refers to the method that Picard had used for differential equations, and he assumes that the functions and their partial derivatives with respect to the unknowns are continuous
+In 1903 Goursat gave a proof by successive approximations of the known theorem on the existence of implicit functions. He refers to the method that Picard had used for differential equations, and he assumes that the functions and their partial derivatives with respect to the unknowns are continuous
 and that the functional determinant is not zero (pp. 184–192 of {cite}`Goursat1903`). The contraction principle is an abstract form of this method.
 
-The page follows the lecture notes of Freed, where the inverse function theorem and the implicit function theorem are proved for maps of class $C^1$ and $C^k$ between Banach spaces (Theorems 11.22 and 13.20, Corollary 11.35 of {cite}`Freed2019`). The same theorems are in the book of
+The history of {prf:ref}`thm-surjective-derivative` is reported here according to Dontchev. Lyusternik considered in 1934 a map between Banach spaces that is differentiable near a zero, with a derivative that is continuous and surjective at this point. He determined the
+tangent manifold of the set of zeros there, and he obtained from this an abstract form of the rule of Lagrange multipliers (p. 45 of {cite}`Dontchev1996`). Graves proved in 1950 a theorem that contains {prf:ref}`thm-surjective-derivative`, by an iteration like the one on this page, for a continuous map whose increments differ little from those of a surjective operator.
+Strict derivatives were formally introduced by Leach in 1961 (pp. 46–47 of {cite}`Dontchev1996`).
+
+The page follows the lecture notes of Freed, where the inverse function theorem and the implicit function theorem are proved for maps of class $C^1$ and $C^k$ between Banach spaces (Theorems 11.22 and 13.20, Corollary 11.35 of {cite}`Freed2019`). On Lagrange multipliers he proves the part that concerns linear maps: $D\varphi(a)$ vanishes on the kernel of $Df(a)$ if and only if it factors through $Df(a)$ (Theorem 8.21 of {cite}`Freed2019`). The same theorems are in the book of
 Benyamini and Lindenstrauss (Theorems 4.4 and 4.5 of {cite}`BenyaminiLindenstrauss2000`), and for maps between the spaces $\mathbb{R}^n$ in the textbook of Rudin (Theorems 9.24, 9.25, and 9.28 of {cite}`Rudin1976`). The versions in which the map is only strictly
 differentiable at the given point are those of Mathlib.
 

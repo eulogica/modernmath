@@ -332,12 +332,14 @@ Cauchy proved the inequality of the arithmetic and the geometric mean of $n$ num
 (p. 70 of {cite}`Maligranda1998`). Hölder proved in 1889 that a function $\varphi$ with increasing derivative satisfies the inequality that is now
 named after Jensen (Sections 1 and 2 of {cite}`Hoelder1889Mittelwerthssatz`). From the function $x^m$ he deduced a weighted inequality for sums, and he
 remarked that Rogers had found it before (Section 7 of {cite}`Hoelder1889Mittelwerthssatz`). The paper of Rogers appeared in 1888 and contains the inequality of the arithmetic and the geometric mean with weights (p. 70 of {cite}`Maligranda1998`). According to
-Maligranda, who compares the two papers, the form of the inequality with two conjugate exponents was first used by F. Riesz in 1910. He also attributes the usual proof of Minkowski's inequality, which is given
+Maligranda, who compares the two papers, the form of the inequality with two conjugate exponents was first used by F. Riesz in 1910. Maligranda also attributes the usual proof of Minkowski's inequality, which is given
 here, to Riesz, and the inequality itself to Minkowski's book of 1896 on the geometry of numbers (Remark 4 of {cite}`Maligranda1998`).
 
 Jensen introduced convex functions as a class of their own in 1906. He defined them by the inequality for the midpoint of two points, and proved the inequality for weighted means for
-continuous convex functions (Sections 1 and 2 of {cite}`Jensen1906`). He deduced the inequality of Hölder for several factors and the comparison of a power mean with the arithmetic mean (Section 3 of {cite}`Jensen1906`), and he showed that a convex function that is bounded
-above on an interval is continuous and has one-sided derivatives (Section 5 of {cite}`Jensen1906`). In an addition to the paper he acknowledged the priority of Hölder
+continuous convex functions (Sections 1 and 2 of {cite}`Jensen1906`). He deduced the inequality of Hölder for several factors, and he proved that the power means increase with the exponent and determined their limits at $0$ and at $\infty$ (Section 3 of {cite}`Jensen1906`). According to him, Schlömilch had
+found special cases of this in 1858, and Bienaymé had stated a very similar proposition without proof in 1840 (p. 184 of {cite}`Jensen1906`). Jensen also showed that a convex function that is bounded
+above on an interval is continuous and has one-sided derivatives (Section 5 of {cite}`Jensen1906`). The function in {prf:ref}`ex-convex-functions`(4) is a variant of one of his examples, which has the rational numbers of an interval as the
+points without a derivative (Section 7 of {cite}`Jensen1906`). In an addition to the paper he acknowledged the priority of Hölder
 for functions with a second derivative (Addition, p. 192 of {cite}`Jensen1906`). On this page convexity is defined by all points of a chord, so no continuity has to be assumed.
 
 The description of convex functions by slopes and by derivatives is a sequence of exercises in the textbook of Rudin (Chapter 4, Exercise 23; Chapter 5, Exercise 14; Chapter 6, Exercise 10 of {cite}`Rudin1976`). Benyamini and Lindenstrauss also discuss the one-sided

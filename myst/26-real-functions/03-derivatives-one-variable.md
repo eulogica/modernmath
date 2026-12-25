@@ -15,7 +15,7 @@ This page contains the following statements.
 * {prf:ref}`def-local-extremum` and {prf:ref}`prop-derivative-local-extremum`: local maxima and minima.
 * {prf:ref}`thm-rolle` and {prf:ref}`thm-mean-value`: Rolle's theorem and the mean value theorem for one and for two functions.
 * {prf:ref}`thm-derivative-monotone`: the sign of the derivative and monotonicity.
-* {prf:ref}`prop-exponential-logarithm-powers`: the exponential function, the logarithm, powers, sine, and cosine.
+* {prf:ref}`prop-exponential-logarithm-powers`: the exponential function, the logarithm, powers, sine, cosine, and the number $\pi$.
 * {prf:ref}`thm-mean-value-inequality` and {prf:ref}`cor-limit-of-derivatives`: the mean value inequality for functions with
   values in a normed space, and limits of derivatives.
 * {prf:ref}`thm-darboux`: derivatives take all intermediate values.
@@ -257,6 +257,8 @@ decreasing functions consider $-f$. A constant function is increasing and decrea
    continuous and strictly increasing on $[0,\infty)$.
 1. For $t\in\mathbb{R}$ let $\cos t$ and $\sin t$ be the real and the imaginary part of $\exp(it)$. Then $\cos^2t+\sin^2t=1$,
    $\cos'=-\sin$, and $\sin'=\cos$.
+1. There is a least number $\pi>0$ with $\sin\pi=0$. We have $\sin t>0$ for $0<t<\pi$, and $\exp(i\pi)=-1$. The function $\exp\colon\mathbb{C}\to\mathbb{C}$ has the
+   period $2\pi i$, that is, $\exp(z+2\pi i)=\exp(z)$ for all $z\in\mathbb{C}$, and $\exp(z)=1$ if and only if $z=2\pi ik$ with $k\in\mathbb{Z}$.
 :::
 
 :::{prf:proof}
@@ -278,6 +280,17 @@ $0<y<\varepsilon^{1/p}$ we have $y^p<\varepsilon$, so it is continuous at $0$.
 $i\exp(it)=-\sin t+i\cos t$. The real and the imaginary part are bounded real linear maps from $\mathbb{C}$ to $\mathbb{R}$, so
 {prf:ref}`prop-differentiable-continuous`(3) gives $\cos'$ and $\sin'$. The complex conjugate of $\exp(it)$ is $\exp(-it)$, because the
 coefficients of the exponential series are real. So $\cos^2t+\sin^2t=\exp(it)\exp(-it)=1$.
+
+(5) We have $\cos0=1$ and $\sin0=0$, because $\exp(0)=1$. Since $\sin'(0)=1$, there is $\delta>0$ with $\sin t>0$ for $0<t<\delta$. Suppose that $\sin$ has no zero in $(0,\infty)$. Then
+$\sin t>0$ for all $t>0$ by {prf:ref}`thm-intermediate-value-order`(2). If $\cos s<0$ for some $s>0$, then $\cos t\le\cos s$ for $t\ge s$, because $\cos'=-\sin<0$ on $(0,\infty)$. So
+$\sin t\le\sin s+(t-s)\cos s$ for $t\geq s$ by {prf:ref}`thm-mean-value`(1), and this is negative for large $t$. If $\cos t\ge0$ for all $t>0$, then $\sin$ is increasing on $(0,\infty)$,
+and in the same way $\cos t\le\cos1-(t-1)\sin1$ for $t\ge1$, which is negative for large $t$. Both cases are contradictions. So $\sin$ has zeros in $(0,\infty)$, and all of them are at least $\delta$. Since $\sin$ is continuous,
+their infimum $\pi$ is a zero. It is the least one, and $\sin t>0$ for $0<t<\pi$ by {prf:ref}`thm-intermediate-value-order`(2).
+
+By {prf:ref}`thm-derivative-monotone`(2), $\cos$ is strictly decreasing on $[0,\pi]$, so $\cos\pi<1$. Since $\cos^2\pi=1$ by (4), we have $\cos\pi=-1$, that is, $\exp(i\pi)=-1$. By
+{prf:ref}`thm-exponential-sum` it follows that $\exp(2\pi i)=(-1)^2=1$ and $\exp(z+2\pi i)=\exp(z)$. In particular $\exp(2\pi ik)=1$ for $k\in\mathbb{Z}$. Conversely, let $\exp(z)=1$ and
+$z=x+iy$ with $x,y\in\mathbb{R}$. Then $1=|\exp(x)\exp(iy)|=\exp(x)$ by (4), and so $x=0$ by (1). Let $y=2\pi k+s$ with $k\in\mathbb{Z}$ and $0\le s<2\pi$. Then $\exp(is/2)^2=\exp(is)=1$, so
+$\exp(is/2)=\pm1$ and $\sin(s/2)=0$. Since $0\le s/2<\pi$, this gives $s=0$.
 :::
 
 :::{prf:theorem} Mean value inequality
@@ -389,7 +402,7 @@ $\frac{f(s)}{g(s)}\ge\frac r2-1$. Since $r$ is arbitrary, the limit is $\infty$.
 1. Let $f(t)=t^2\sin\frac1t$ for $t\ne0$ and $f(0)=0$. The difference quotient of $f$ at $0$ is $t\sin\frac1t$, so $f'(0)=0$. For $t\neq0$ we have
    $f'(t)=2t\sin\frac1t-\cos\frac1t$, and this has no limit as $t$ tends to $0$. So a derivative need not be continuous, and the converse of
    {prf:ref}`cor-limit-of-derivatives` is false.
-1. The function $f(t)=\exp(it)$ from $[0,2\pi]$ to $\mathbb{C}$ satisfies $f(0)=f(2\pi)$, and $|f'(t)|=1$ for all $t$. So {prf:ref}`thm-mean-value` does not hold for
+1. The function $f(t)=\exp(it)$ from $[0,2\pi]$ to $\mathbb{C}$ satisfies $f(0)=f(2\pi)$ by {prf:ref}`prop-exponential-logarithm-powers`(5), and $|f'(t)|=1$ for all $t$. So {prf:ref}`thm-mean-value` does not hold for
    functions with values in $\mathbb{R}^2$. {prf:ref}`thm-mean-value-inequality` takes its place.
 1. The function $f(t)=t^3$ on $\mathbb{R}$ is strictly increasing, although $f'(0)=0$. So the converse of
    {prf:ref}`thm-derivative-monotone`(2) is false. The inverse function of $f$ is not differentiable at $0$, by {prf:ref}`thm-derivative-inverse-function`.
@@ -404,17 +417,19 @@ $\frac{f(s)}{g(s)}\ge\frac r2-1$. Since $r$ is arbitrary, the limit is $\infty$.
 
 The mean value theorem grew out of estimates for the difference quotient. Lagrange showed in his theory of analytic functions, whose second
 edition appeared in 1813, that a function with positive derivative is increasing, and deduced that $f(x)=f(0)+xf'(u)$ for some $u$ between $0$ and $x$
-(Part I, nos. 38–40 of {cite}`Lagrange1813`). Cauchy defined the derivative in his lectures of 1823 as the limit of the difference quotient. He
+(Part I, nos. 38–40 of {cite}`Lagrange1813`). Cauchy defined the derivative in his lectures of 1823 as the limit of the difference quotient (Third lesson of {cite}`Cauchy1823`). He
 showed there that the difference quotient of $f$ over an interval lies between the least and the greatest value of $f'$, and he deduced the mean value theorem for functions with
 continuous derivative (Seventh lesson of {cite}`Cauchy1823`). In an addition at the end of the book he proved the theorem for two functions, also
-for continuous derivatives, and applied it to quotients of the form $\frac00$ and to the remainder of Taylor's formula (Addition of {cite}`Cauchy1823`).
+for continuous derivatives, and applied it to quotients of the form $\frac00$ and to the remainder of Taylor's formula (Addition of {cite}`Cauchy1823`). In Young's tract of 1910 the mean
+value theorem is proved for functions that are differentiable inside the interval and continuous at its end points. Young begins with the case $f(a)=f(b)=0$, which he calls Rolle's theorem, and reduces the general case to it
+(Article 15 of {cite}`Young1910`).
 
 Darboux proved in 1875, in a memoir on discontinuous functions, that a derivative takes every value between two of its values, although it need
 not be continuous. His proof, like the one here, considers an extreme value of $f(x)-Mx$ (pp. 109–110 of {cite}`Darboux1875`).
 
 The page follows the textbook of Rudin (Chapter 5 of {cite}`Rudin1976`), who treats functions on an interval $[a,b]$ and, in Theorem 5.19, functions with values in $\mathbb{R}^n$; the
-functions $\exp$, $\log$, $\sin$, and $\cos$ are treated in Chapter 8 of {cite}`Rudin1976`. The derivative of the inverse function is a theorem in the textbook of Beals
-(Theorem 8.11 of {cite}`Beals2004`). The mean value inequality for functions with values in a normed space is Theorem 7.22 of {cite}`Freed2019`, where it
+functions $\exp$, $\log$, $\sin$, and $\cos$ are treated in Chapter 8 of {cite}`Rudin1976`, where $\pi$ is defined as twice the least positive zero of $\cos$. Rolle's theorem in the form given here and the derivative of
+the inverse function are theorems in the textbook of Beals (Theorems 8.3 and 8.11 of {cite}`Beals2004`). The mean value inequality for functions with values in a normed space is Theorem 7.22 of {cite}`Freed2019`, where it
 is proved without linear functionals.
 
 % formalisation-note

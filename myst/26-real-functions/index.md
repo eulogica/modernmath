@@ -47,7 +47,7 @@ well linear equations can be solved approximately in integers, and his first cas
 real numbers are dense (§1 of {cite}`Kronecker1884`). More is said on [](#sec-topology-of-the-line).
 
 Cauchy's lectures of 1823 on the infinitesimal calculus define the derivative by a limit and deduce the mean value theorem for functions with
-continuous derivative (Seventh lesson of {cite}`Cauchy1823`). Darboux showed in 1875 that every derivative takes all intermediate values
+continuous derivative (Third and Seventh lessons of {cite}`Cauchy1823`). Darboux showed in 1875 that every derivative takes all intermediate values
 (pp. 109–110 of {cite}`Darboux1875`). Jensen introduced convex functions in 1906 and derived the usual inequalities between means from them
 {cite:p}`Jensen1906`. For functions of several variables, Young gave the definition of the differential a central place in his tract of 1910
 (Article 17 of {cite}`Young1910`), and Fréchet extended it in 1925 to maps between normed spaces (p. 308 of {cite}`Frechet1925`). More is said on the

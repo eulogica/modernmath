@@ -12452,6 +12452,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Complex.exp_eq_one_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Complex/Log.lean",
+  "kind": "theorem",
+  "line": 165,
+  "labels": [
+   "prop:exponential-logarithm-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.exp_periodic",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+  "kind": "theorem",
+  "line": 1221,
+  "labels": [
+   "prop:exponential-logarithm-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.exp_pi_mul_I",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+  "kind": "theorem",
+  "line": 1231,
+  "labels": [
+   "prop:exponential-logarithm-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Complex.isAddQuotientCoveringMap_exp",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Complex/CoveringMap.lean",
@@ -85639,6 +85678,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.pi_pos",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+  "kind": "theorem",
+  "line": 158,
+  "labels": [
+   "prop:exponential-logarithm-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.range_exp",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/Exp.lean",
@@ -85735,6 +85787,32 @@
   "file": "Mathlib/Analysis/SpecialFunctions/Pow/Real.lean",
   "kind": "theorem",
   "line": 61,
+  "labels": [
+   "prop:exponential-logarithm-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.sin_pi",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+  "kind": "theorem",
+  "line": 217,
+  "labels": [
+   "prop:exponential-logarithm-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.sin_pos_of_pos_of_lt_pi",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+  "kind": "theorem",
+  "line": 411,
   "labels": [
    "prop:exponential-logarithm-powers"
   ],

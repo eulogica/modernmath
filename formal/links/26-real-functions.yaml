@@ -381,6 +381,11 @@ prop:exponential-logarithm-powers:
     note: >-
       The formulas in item (4).
     checked: 2026-12-25
+  - decl: [Real.pi_pos, Real.sin_pi, Real.sin_pos_of_pos_of_lt_pi, Complex.exp_pi_mul_I, Complex.exp_periodic, Complex.exp_eq_one_iff]
+    match: partial
+    note: >-
+      Item (5). In Mathlib π is defined as twice a zero of the cosine between 1 and 2.
+    checked: 2026-12-25
 
 thm:mean-value-inequality:
   - decl: [image_norm_le_of_norm_deriv_right_le_deriv_boundary']

@@ -32,7 +32,7 @@ of equality are determined.
 
 \begin{proposition}[Slopes of convex functions]\label{prop:convex-slopes}
 \uses{def:convex-functional}
-\origin{\cite[Chapter~4, Exercise~23]{Rudin1976}; see also \cite[Section~4.1, p.~85]{BenyaminiLindenstrauss2000}}
+\origin{see also \cite[Chapter~4, Exercise~23]{Rudin1976}; \cite[Section~4.1, p.~85]{BenyaminiLindenstrauss2000}}
 For a function $f\colon I\to\mathbb{R}$ the following are equivalent.
 \begin{enumerate}
 \item The function $f$ is convex.
@@ -115,7 +115,7 @@ claim follows from the formulas in Theorem~\ref{thm:convex-one-sided-derivatives
 
 \begin{theorem}[Convexity and derivatives]\label{thm:convex-derivative}
 \uses{def:convex-functional, def:higher-derivatives}
-\origin{\cite[Chapter~5, Exercise~14]{Rudin1976}}
+\origin{see also \cite[Chapter~5, Exercise~14]{Rudin1976}}
 Let $f\colon I\to\mathbb{R}$ be continuous, and differentiable at every point of $J$.
 \begin{enumerate}
 \item The function $f$ is convex if and only if $f'$ is increasing on $J$, and if and only if $f(y)\ge f(x)+f'(x)(y-x)$ for all $x\in J$ and
@@ -140,6 +140,7 @@ increasing if and only if $f''\ge0$ on $J$, and that it is strictly increasing i
 
 \begin{proposition}[Exponential function, logarithm, and powers]\label{prop:convex-elementary-functions}
 \uses{def:convex-functional, prop:exponential-logarithm-powers}
+\origin{see also \cite[Section~1]{Jensen1906}}
 \begin{enumerate}
 \item The function $\exp$ is strictly convex on $\mathbb{R}$. We have $\exp(t)\ge1+t$ for all $t\in\mathbb{R}$, with equality only for $t=0$.
 \item The function $\log$ is strictly concave on $(0,\infty)$.
@@ -266,7 +267,7 @@ similar.
 
 \begin{theorem}[Power means]\label{thm:power-means}
 \uses{prop:exponential-logarithm-powers}
-\origin{see also \cite[Section~3, formula~(6)]{Jensen1906}}
+\origin{\cite[Section~3, pp.~183--185]{Jensen1906}}
 Let $a_1,\dots,a_n>0$ and $w_1,\dots,w_n>0$ with $w_1+\dots+w_n=1$. For $r\in\mathbb{R}$ let
 \[
 M_r=\Bigl(\sum_{i=1}^nw_ia_i^r\Bigr)^{1/r}\quad\text{if }r\ne0,\qquad M_0=a_1^{w_1}\cdots a_n^{w_n}.
@@ -318,12 +319,14 @@ Cauchy proved the inequality of the arithmetic and the geometric mean of $n$ num
 \cite[p.~70]{Maligranda1998}. H\"older proved in 1889 that a function $\varphi$ with increasing derivative satisfies the inequality that is now
 named after Jensen \cite[Sections~1 and~2]{Hoelder1889Mittelwerthssatz}. From the function $x^m$ he deduced a weighted inequality for sums, and he
 remarked that Rogers had found it before \cite[Section~7]{Hoelder1889Mittelwerthssatz}. The paper of Rogers appeared in 1888 and contains the inequality of the arithmetic and the geometric mean with weights \cite[p.~70]{Maligranda1998}. According to
-Maligranda, who compares the two papers, the form of the inequality with two conjugate exponents was first used by F. Riesz in 1910. He also attributes the usual proof of Minkowski's inequality, which is given
+Maligranda, who compares the two papers, the form of the inequality with two conjugate exponents was first used by F. Riesz in 1910. Maligranda also attributes the usual proof of Minkowski's inequality, which is given
 here, to Riesz, and the inequality itself to Minkowski's book of 1896 on the geometry of numbers \cite[Remark~4]{Maligranda1998}.
 
 Jensen introduced convex functions as a class of their own in 1906. He defined them by the inequality for the midpoint of two points, and proved the inequality for weighted means for
-continuous convex functions \cite[Sections~1 and~2]{Jensen1906}. He deduced the inequality of H\"older for several factors and the comparison of a power mean with the arithmetic mean \cite[Section~3]{Jensen1906}, and he showed that a convex function that is bounded
-above on an interval is continuous and has one-sided derivatives \cite[Section~5]{Jensen1906}. In an addition to the paper he acknowledged the priority of H\"older
+continuous convex functions \cite[Sections~1 and~2]{Jensen1906}. He deduced the inequality of H\"older for several factors, and he proved that the power means increase with the exponent and determined their limits at $0$ and at $\infty$ \cite[Section~3]{Jensen1906}. According to him, Schlömilch had
+found special cases of this in 1858, and Bienaymé had stated a very similar proposition without proof in 1840 \cite[p.~184]{Jensen1906}. Jensen also showed that a convex function that is bounded
+above on an interval is continuous and has one-sided derivatives \cite[Section~5]{Jensen1906}. The function in Example~\ref{ex:convex-functions}(4) is a variant of one of his examples, which has the rational numbers of an interval as the
+points without a derivative \cite[Section~7]{Jensen1906}. In an addition to the paper he acknowledged the priority of H\"older
 for functions with a second derivative \cite[Addition, p.~192]{Jensen1906}. On this page convexity is defined by all points of a chord, so no continuity has to be assumed.
 
 The description of convex functions by slopes and by derivatives is a sequence of exercises in the textbook of Rudin \cite[Chapter~4, Exercise~23; Chapter~5, Exercise~14; Chapter~6, Exercise~10]{Rudin1976}. Benyamini and Lindenstrauss also discuss the one-sided
