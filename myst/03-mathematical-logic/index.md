@@ -74,7 +74,7 @@ countable model {cite:p}`Loewenheim1915`, and Skolem extended this to countable 
 sentences in 1920 {cite:p}`Skolem1920`. Gödel proved the completeness theorem in 1930, and with
 it the compactness theorem for countable sets of sentences {cite:p}`Goedel1930`; Mal'cev treated
 sets of any cardinality in 1936 {cite:p}`Malcev1936`. Tarski defined truth in formal languages
-{cite:p}`Tarski1935`, and the paper with Vaught of 1957 gave the definitions for arbitrary
+(Definition 23, p. 313 of {cite}`Tarski1935`), and the paper with Vaught of 1957 gave the definitions for arbitrary
 structures {cite:p}`TarskiVaught1957`. Morley proved in 1965 that a theory in a countable
 language which is categorical in one uncountable cardinal is categorical in all of them
 {cite:p}`Morley1965`.
