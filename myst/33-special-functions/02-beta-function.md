@@ -129,7 +129,8 @@ where the second equality is the inductive hypothesis at $u+1$. Since $u\neq 0$,
 
 % history
 
-The History is written in a later pass, from history-facts.md.
+The beta integral is stated only for positive real parts. No source for these statements was opened
+for this page, so the page does not attribute them.
 
 % formalisation-note
 

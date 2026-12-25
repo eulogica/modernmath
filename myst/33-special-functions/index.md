@@ -38,6 +38,14 @@ where it has simple poles, and it is not given a value at those points.
 [0-9]*
 ```
 
+% history
+
+The gamma function is introduced by the integral for positive real part and extended by dividing by
+the rising product ([the gamma function](#sec-gamma-function)). The non-positive integers are poles,
+described by the limit $(s+n)\Gamma(s)\to(-1)^n/n!$, rather than by assigning a value there. The beta
+integral is stated only for positive real parts ([the beta function](#sec-beta-function)). No source
+for these statements was opened for these pages, so the pages do not attribute them.
+
 % formalisation-note
 
 % begin mathlib (msc/tools/mathlib.py)
