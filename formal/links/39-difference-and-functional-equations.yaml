@@ -36,16 +36,20 @@ thm:linear-recurrence-unique:
 
 thm:linear-recurrence-dimension:
   - decl: [LinearRecurrence.solSpace, LinearRecurrence.toInit]
-    match: partial
+    match: general
     note: >-
       The solutions form a subsemimodule of the sequences, and toInit is the
       isomorphism of that semimodule with the n-tuples, over a commutative
       semiring. CommSemiring need not have 1 ≠ 0, while the page requires it.
-      Over a field the dimension is n, the dimension of the n-tuples, carried
-      by this isomorphism. solSpace_rank is not that statement: it identifies
-      the module rank of the solution space with the order, for a commutative
-      ring with the strong rank condition, and the page does not state that
-      rank. Order 0 is allowed.
+      Order 0 is allowed.
+    checked: 2026-12-25
+  - decl: LinearRecurrence.solSpace_rank
+    match: general
+    note: >-
+      The rank of the module of the solutions is the order, over a commutative
+      ring that satisfies the strong rank condition. A field satisfies this
+      condition, and there the statement is the last one of the page: the
+      dimension of the solution space is n.
     checked: 2026-12-25
 
 def:characteristic-polynomial:

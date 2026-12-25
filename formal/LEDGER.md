@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 10281 | 991 | 0 | 11272 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 10286 | 991 | 0 | 11277 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -2885,11 +2885,14 @@ group.
 | `GaloisConnection` | Mathlib | def | `Mathlib/Order/GaloisConnection/Defs.lean`, line 43 | `def:galois-connection` | Mathlib |  |
 | `GaloisConnection.closureOperator` | Mathlib | def | `Mathlib/Order/Closure.lean`, line 545 | `thm:galois-connection-closure` | Mathlib |  |
 | `GaloisConnection.cof_le` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Cofinality/Basic.lean`, line 174 | `prop:cofinality-orders` | Mathlib |  |
+| `GaloisConnection.exists_eq_u` | Mathlib | theorem | `Mathlib/Order/GaloisConnection/Defs.lean`, line 119 | `prop:galois-insertion-surjective` | Mathlib |  |
 | `GaloisConnection.isLUB_l_image` | Mathlib | theorem | `Mathlib/Order/GaloisConnection/Basic.lean`, line 73 | `prop:heyting-adjunction` | Mathlib |  |
 | `GaloisConnection.le_u_l` | Mathlib | theorem | `Mathlib/Order/GaloisConnection/Defs.lean`, line 80 | `prop:galois-connection-inequalities` | Mathlib |  |
 | `GaloisConnection.monotone_u` | Mathlib | theorem | `Mathlib/Order/GaloisConnection/Defs.lean`, line 84 | `prop:galois-connection-inequalities` | Mathlib |  |
 | `GaloisInsertion` | Mathlib | structure | `Mathlib/Order/GaloisConnection/Defs.lean`, line 207 | `def:galois-insertion` | Mathlib |  |
+| `GaloisInsertion.l_surjective` | Mathlib | theorem | `Mathlib/Order/GaloisConnection/Defs.lean`, line 279 | `prop:galois-insertion-surjective` | Mathlib |  |
 | `GaloisInsertion.l_u_eq` | Mathlib | theorem | `Mathlib/Order/GaloisConnection/Defs.lean`, line 265 | `def:galois-insertion` | Mathlib |  |
+| `GaloisInsertion.u_injective` | Mathlib | theorem | `Mathlib/Order/GaloisConnection/Defs.lean`, line 283 | `prop:galois-insertion-surjective` | Mathlib |  |
 | `GenLoop` | Mathlib | def | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 97 | `def:loop-space` | Mathlib |  |
 | `GenLoop.Homotopic` | Mathlib | def | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 233 | `def:homotopy-groups` | Mathlib |  |
 | `GenLoop.congr` | Mathlib | def | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 160 | `prop:loop-space-maps` | Mathlib |  |
@@ -4446,6 +4449,7 @@ group.
 | `LinearRecurrence.mkSol` | Mathlib | def | `Mathlib/Algebra/LinearRecurrence.lean`, line 73 | `thm:linear-recurrence-unique` | Mathlib |  |
 | `LinearRecurrence.mkSol_eq_init` | Mathlib | theorem | `Mathlib/Algebra/LinearRecurrence.lean`, line 88 | `thm:linear-recurrence-unique` | Mathlib |  |
 | `LinearRecurrence.solSpace` | Mathlib | def | `Mathlib/Algebra/LinearRecurrence.lean`, line 115 | `thm:linear-recurrence-dimension` | Mathlib |  |
+| `LinearRecurrence.solSpace_rank` | Mathlib | theorem | `Mathlib/Algebra/LinearRecurrence.lean`, line 194 | `thm:linear-recurrence-dimension` | Mathlib |  |
 | `LinearRecurrence.toInit` | Mathlib | def | `Mathlib/Algebra/LinearRecurrence.lean`, line 128 | `thm:linear-recurrence-dimension` | Mathlib |  |
 | `LipschitzOnWith` | Mathlib | def | `Mathlib/Topology/EMetricSpace/Lipschitz.lean`, line 63 | `def:lipschitz-map` | Mathlib |  |
 | `LipschitzOnWith.closure` | Mathlib | lemma | `Mathlib/Topology/Instances/ENNReal/Lemmas.lean`, line 678 | `prop:extended-distance`, `prop:lipschitz-maps` | Mathlib |  |
@@ -5251,6 +5255,7 @@ group.
 | `MonoidHom.transferCenterPow` | Mathlib | def | `Mathlib/GroupTheory/Transfer.lean`, line 230 | `thm:schur-centre` | Mathlib |  |
 | `MonoidHom.transferCenterPow_apply` | Mathlib | theorem | `Mathlib/GroupTheory/Transfer.lean`, line 236 | `thm:schur-centre` | Mathlib |  |
 | `MonoidHom.uniformContinuous_of_continuousAt_one` | Mathlib | theorem | `Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean`, line 565 | `prop:uniformities-properties` | Mathlib |  |
+| `Monotone` | Mathlib | def | `Mathlib/Order/Monotone/Defs.lean`, line 62 | `def:monotone-map` | Mathlib |  |
 | `Monotone.continuousAt_iff_leftLim_eq_rightLim` | Mathlib | theorem | `Mathlib/Topology/Order/LeftRightLim.lean`, line 302 | `thm:monotone-one-sided-limits` | Mathlib |  |
 | `Monotone.continuous_of_denseRange` | Mathlib | theorem | `Mathlib/Topology/Order/MonotoneContinuity.lean`, line 254 | `prop:monotone-dense-image` | Mathlib |  |
 | `Monotone.countable_not_continuousAt` | Mathlib | theorem | `Mathlib/Topology/Order/Monotone.lean`, line 168 | `thm:monotone-discontinuities` | Mathlib |  |
@@ -9384,7 +9389,7 @@ group.
 | `gauge_le_one_of_mem` | Mathlib | theorem | `Mathlib/Analysis/Convex/Gauge.lean`, line 199 | `prop:minkowski-functionals` | Mathlib |  |
 | `gauge_lt_one_iff_mem_interior` | Mathlib | theorem | `Mathlib/Analysis/Convex/Gauge.lean`, line 497 | `prop:minkowski-functional-continuity` | Mathlib |  |
 | `gauge_smul_of_nonneg` | Mathlib | theorem | `Mathlib/Analysis/Convex/Gauge.lean`, line 265 | `prop:minkowski-functionals` | Mathlib |  |
-| `gc_inf_himp` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 348 | `prop:heyting-adjunction` | Mathlib |  |
+| `gc_inf_himp` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 348 | `ex:subset-galois-connection`, `prop:heyting-adjunction` | Mathlib |  |
 | `gelfandRadius` | Mathlib | def | `Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean`, line 46 | `def:gelfand-radius` | Mathlib |  |
 | `gelfandRadius_add_le` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean`, line 225 | `prop:gelfand-radius-commuting` | Mathlib |  |
 | `gelfandRadius_le_norm` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean`, line 82 | `prop:gelfand-radius-rules` | Mathlib |  |
@@ -9472,7 +9477,7 @@ group.
 | `hasSmallInductiveDimensionLT_zero_iff` | Mathlib | theorem | `Mathlib/Topology/InductiveDimension/Classes.lean`, line 67 | `prop:ind-basic` | Mathlib |  |
 | `hasSum_eulerFunction_pentagonal` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Pentagonal/EulerFunction.lean`, line 114 | `thm:pentagonal-number-theorem-analytic` | Mathlib |  |
 | `himp_bot` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 536 | `def:heyting-algebra` | Mathlib |  |
-| `himp_eq` | Mathlib | theorem | `Mathlib/Order/BooleanAlgebra/Basic.lean`, line 431 | `prop:heyting-examples`, `thm:boolean-heyting` | Mathlib |  |
+| `himp_eq` | Mathlib | theorem | `Mathlib/Order/BooleanAlgebra/Basic.lean`, line 431 | `ex:subset-galois-connection`, `prop:heyting-examples`, `thm:boolean-heyting` | Mathlib |  |
 | `himp_eq_sSup` | Mathlib | theorem | `Mathlib/Order/CompleteBooleanAlgebra.lean`, line 455 | `thm:frame-heyting` | Mathlib |  |
 | `himp_eq_top_iff` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 241 | `prop:heyting-adjunction` | Mathlib |  |
 | `himp_himp` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 255 | `prop:implication-rules` | Mathlib |  |

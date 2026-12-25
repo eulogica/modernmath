@@ -22384,6 +22384,14 @@
    "start": 174,
    "kind": "theorem"
   },
+  "GaloisConnection.exists_eq_u": {
+   "file": "Mathlib/Order/GaloisConnection/Defs.lean",
+   "module": "Mathlib.Order.GaloisConnection.Defs",
+   "line": 119,
+   "end": 120,
+   "start": 117,
+   "kind": "theorem"
+  },
   "GaloisConnection.isLUB_l_image": {
    "file": "Mathlib/Order/GaloisConnection/Basic.lean",
    "module": "Mathlib.Order.GaloisConnection.Basic",
@@ -22416,12 +22424,28 @@
    "start": 204,
    "kind": "structure"
   },
+  "GaloisInsertion.l_surjective": {
+   "file": "Mathlib/Order/GaloisConnection/Defs.lean",
+   "module": "Mathlib.Order.GaloisConnection.Defs",
+   "line": 279,
+   "end": 280,
+   "start": 278,
+   "kind": "theorem"
+  },
   "GaloisInsertion.l_u_eq": {
    "file": "Mathlib/Order/GaloisConnection/Defs.lean",
    "module": "Mathlib.Order.GaloisConnection.Defs",
    "line": 265,
    "end": 266,
    "start": 264,
+   "kind": "theorem"
+  },
+  "GaloisInsertion.u_injective": {
+   "file": "Mathlib/Order/GaloisConnection/Defs.lean",
+   "module": "Mathlib.Order.GaloisConnection.Defs",
+   "line": 283,
+   "end": 284,
+   "start": 282,
    "kind": "theorem"
   },
   "GenLoop": {
@@ -35056,6 +35080,14 @@
    "start": 114,
    "kind": "def"
   },
+  "LinearRecurrence.solSpace_rank": {
+   "file": "Mathlib/Algebra/LinearRecurrence.lean",
+   "module": "Mathlib.Algebra.LinearRecurrence",
+   "line": 194,
+   "end": 195,
+   "start": 193,
+   "kind": "theorem"
+  },
   "LinearRecurrence.toInit": {
    "file": "Mathlib/Algebra/LinearRecurrence.lean",
    "module": "Mathlib.Algebra.LinearRecurrence",
@@ -41588,6 +41620,14 @@
    "end": 567,
    "start": 564,
    "kind": "theorem"
+  },
+  "Monotone": {
+   "file": "Mathlib/Order/Monotone/Defs.lean",
+   "module": "Mathlib.Order.Monotone.Defs",
+   "line": 62,
+   "end": 63,
+   "start": 61,
+   "kind": "def"
   },
   "Monotone.continuousAt_iff_leftLim_eq_rightLim": {
    "file": "Mathlib/Topology/Order/LeftRightLim.lean",

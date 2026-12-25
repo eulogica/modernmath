@@ -21,18 +21,20 @@ Let $I$ be a finite set. For each $i\in I$, let $X_i$ be a set. A *tuple* indexe
 :::{prf:proposition} The Hamming distance is a metric
 :label: prop-hamming-metric
 
-Let $I$ be a finite set, and for each $i\in I$ let $X_i$ be a set. For tuples $x$, $y$ and $z$ indexed by $I$, with values in the sets $X_i$, the Hamming distance has the following properties.
+Let $I$ be a finite set, and for each $i\in I$ let $X_i$ be a set. For tuples $x$, $y$, and $z$ indexed by $I$, with values in the sets $X_i$, the Hamming distance has the following properties.
 
 1. $d(x,y)$ is a nonnegative integer.
 1. $d(x,y)=d(y,x)$.
 1. $d(x,z)\leq d(x,y)+d(y,z)$.
 1. $d(x,y)=0$ if and only if $x=y$.
+
+So $d$ is a metric, in the sense of {prf:ref}`def-metric-space`, on the set of these tuples.
 :::
 
 :::{prf:proof}
 The distance is the number of elements of a subset of the finite set $I$, so it is a nonnegative integer. The condition $x_i\neq y_i$ is the same as $y_i\neq x_i$, so the sets of indices that are counted for $d(x,y)$ and for $d(y,x)$ are equal.
 
-For the triangle inequality, let $A=\{i\in I:x_i\neq z_i\}$, $B=\{i\in I:x_i\neq y_i\}$ and $C=\{i\in I:y_i\neq z_i\}$. If $i\in A$, then $x_i\neq z_i$, so it is not the case that both $x_i=y_i$ and $y_i=z_i$. Thus $i\in B$ or $i\in C$, and $A\subseteq B\cup C$. The set $B\cup C$ is the disjoint union of $B$ and of those elements of $C$ that do not lie in $B$. The number of elements of $B\cup C$ is therefore the number of elements of $B$ plus the number of those remaining elements of $C$, which is at most the number of elements of $B$ plus the number of elements of $C$. Hence the number of elements of $A$ is at most $d(x,y)+d(y,z)$.
+For the triangle inequality, let $A=\{i\in I:x_i\neq z_i\}$, $B=\{i\in I:x_i\neq y_i\}$, and $C=\{i\in I:y_i\neq z_i\}$. If $i\in A$, then $x_i\neq z_i$, so it is not the case that both $x_i=y_i$ and $y_i=z_i$. Thus $i\in B$ or $i\in C$, and $A\subseteq B\cup C$. The set $B\cup C$ is the disjoint union of $B$ and of those elements of $C$ that do not lie in $B$. The number of elements of $B\cup C$ is therefore the number of elements of $B$ plus the number of those remaining elements of $C$, which is at most the number of elements of $B$ plus the number of elements of $C$. Hence the number of elements of $A$ is at most $d(x,y)+d(y,z)$.
 
 The distance $d(x,y)$ is zero if and only if no index $i$ satisfies $x_i\neq y_i$, if and only if $x_i=y_i$ for every $i\in I$, if and only if $x=y$.
 :::
@@ -74,8 +76,14 @@ where the third equality is associativity. Thus $x_i=y_i$.
 
 % history
 
-The Hamming distance is a metric on an arbitrary finite product of sets, and is not yet the distance on a linear code. No source for these statements was opened, so the page does not attribute them.
+Hamming introduced the distance in 1950, in his paper on codes that detect or correct errors. He regarded the binary sequences
+of length $n$ as the vertices of a cube of dimension $n$, defined the distance of two of them as the number of coordinates
+in which they differ, and observed that it satisfies the conditions for a metric (Section 5, p. 155 of {cite}`Hamming1950`).
+
+{prf:ref}`def-hamming-distance` and {prf:ref}`prop-hamming-metric` are the same statements for a finite
+product of arbitrary sets, as in Mathlib. The weight, and the expression of the distance by the weight of a difference in
+{prf:ref}`prop-hamming-distance-weight`, are also stated as there.
 
 % formalisation-note
 
-The formalisation note is written in a later pass.
+The statements are formalised in Mathlib, in the file `InformationTheory/Hamming.lean`, by Wrenna Robson.

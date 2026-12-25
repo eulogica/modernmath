@@ -14,8 +14,8 @@ Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/94-XX/) shows the area
 with its sub-areas and subjects. *94Axx Communication, information* treats
-[prefix-free codes, unique decodability, and the inequalities of Kraft and of Kraft
-and McMillan](#sec-prefix-free-codes). *94Bxx Theory of
+[prefix-free codes, unique decodability, Kraft's inequality, and the Kraft–McMillan
+inequality](#sec-prefix-free-codes). *94Bxx Theory of
 error-correcting codes and error-detecting codes* treats [the Hamming distance and
 the Hamming weight on a finite product of sets](#sec-hamming-distance).
 
@@ -34,9 +34,15 @@ distance is compared with a weight, each of those sets is an additive group.
 
 % history
 
-The pages give Kraft's inequality for every prefix-free code, finite or not, and the same bound for every finite uniquely decodable code. A prefix-free code that does not contain the empty word is uniquely decodable. The Hamming distance is the number of places at which two tuples on a finite index set differ, and it is a metric; when each coordinate set is an additive group, the distance is the weight of the difference.
+In his thesis of 1949 Kraft derived the inequality on the lengths of the words of a finite binary code in which no word begins
+with a shorter one (pp. 20–22 and 26 of {cite}`Kraft1949`). McMillan extended it in 1956 to the uniquely decodable codes
+{cite:p}`McMillan1956`, as MacKay reports (Section 5.2, p. 95 of {cite}`MacKay2003`). The page on [prefix-free and uniquely decodable codes](#sec-prefix-free-codes) proves it for
+every prefix-free code, finite or infinite, and for every finite uniquely decodable code.
 
-No source for these statements was opened, so the pages do not attribute them. Kraft's inequality is stated for every prefix-free code, whether or not the code is finite. The same bound for a uniquely decodable code is stated only when the code is finite. A prefix-free code is proved uniquely decodable only when it does not contain the empty word. The Hamming distance is a metric on an arbitrary finite product of sets, and is not yet the distance on a linear code.
+Hamming defined in 1950 the distance of two binary sequences, as the number of the places in which they differ, in order
+to study codes that detect or correct errors (Section 5, p. 155 of {cite}`Hamming1950`). The page on the [Hamming distance](#sec-hamming-distance)
+defines it for a finite product of arbitrary sets, where it is a metric; when each of the sets is an additive group, the
+distance is the weight of a difference.
 
 % formalisation-note
 

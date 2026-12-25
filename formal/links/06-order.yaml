@@ -98,6 +98,13 @@ ex:moebius-inversion:
 
 # 10–12 Galois connections, closure operators, and fixed points
 
+def:monotone-map:
+  - decl: Monotone
+    match: definition
+    note: >-
+      The same condition, for maps between preorders. The page takes partial orders.
+    checked: 2026-12-25
+
 def:galois-connection:
   - decl: GaloisConnection
     match: definition
@@ -106,9 +113,18 @@ def:galois-connection:
       side is obtained by reversing an order: the lower adjoint is the left-hand map.
     checked: 2026-12-25
 
+ex:subset-galois-connection:
+  - decl: [gc_inf_himp, himp_eq]
+    match: general
+    note: >-
+      In a generalized Heyting algebra, the infimum with a fixed element a is the lower adjoint of
+      the map that sends x to a ⇨ x. In a Boolean algebra, a ⇨ x is the supremum of x and the
+      complement of a. The page states the case of the Boolean algebra of the subsets of a set.
+    checked: 2026-12-25
+
 prop:galois-connection-inequalities:
   - decl: [GaloisConnection.monotone_u, GaloisConnection.le_u_l]
-    match: same
+    match: general
     note: >-
       The orders are preorders in Lean and partial orders on the page. The declarations
       written in the source are monotone_u, monotonicity of the upper adjoint, and le_u_l,
@@ -144,6 +160,23 @@ def:galois-coinsertion:
       together with the unit, once the domain of the lower adjoint is a partial order.
     checked: 2026-12-25
 
+prop:galois-insertion-surjective:
+  - decl: [GaloisInsertion.l_surjective, GaloisInsertion.u_injective]
+    match: partial
+    note: >-
+      In a Galois insertion the lower adjoint is surjective and the upper adjoint is injective. The
+      domain of the lower adjoint is a preorder and its codomain is a partial order. The attribute
+      to_dual gives the corresponding statements for a Galois coinsertion.
+    checked: 2026-12-25
+  - decl: GaloisConnection.exists_eq_u
+    match: partial
+    note: >-
+      An element a is a value of the upper adjoint u if and only if a = u (l a), and the attribute
+      to_dual gives the same for the lower adjoint. So a Galois connection with a surjective upper
+      adjoint is a coinsertion, and one with a surjective lower adjoint is an insertion. The
+      converse implications of the page for injective maps are not stated.
+    checked: 2026-12-25
+
 prop:order-iso-galois:
   - decl: OrderIso.to_galoisConnection
     match: general
@@ -174,7 +207,7 @@ def:closed-elements:
 
 prop:closed-elements-range:
   - decl: ClosureOperator.setOfPred_isClosed_eq_range_closure
-    match: same
+    match: general
     note: >-
       On a preorder, the elements satisfying IsClosed are exactly the range. An override of
       IsClosed is allowed only when it remains equivalent to being a fixed point, so the set is
@@ -184,7 +217,7 @@ prop:closed-elements-range:
 
 thm:galois-connection-closure:
   - decl: GaloisConnection.closureOperator
-    match: same
+    match: general
     note: >-
       The upper adjoint after the lower adjoint is a closure operator. Lean asks for a partial
       order on the domain of the lower adjoint and only a preorder on the other side. The page
@@ -199,7 +232,7 @@ thm:lower-adjoint-closure:
       defines a lower adjoint as a map that forms a Galois connection between partial orders.
     checked: 2026-12-25
   - decl: LowerAdjoint.closureOperator
-    match: same
+    match: general
     note: >-
       The composite is a closure operator when the codomain of the upper adjoint is a partial
       order and the other side is a preorder. The page obtains the same composite by quoting the

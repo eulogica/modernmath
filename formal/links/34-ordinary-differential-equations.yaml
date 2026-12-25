@@ -20,24 +20,20 @@ thm:picard-lindelof:
   - decl: IsPicardLindelof.exists_eq_forall_mem_Icc_hasDerivWithinAt
     match: same
     note: >-
-      The space is a complete normed space over the reals. Every field of
-      IsPicardLindelof is a hypothesis: a Lipschitz condition in the state on
-      the closed ball, continuity in time, a bound on the norm, and the
-      inequality relating the length of the interval to the radii. The numbers
-      a, r, L, and K are nonnegative reals, and a − r is the truncated
-      subtraction, the maximum of the ordinary difference and zero. The page
-      uses ordinary subtraction. If r is larger than a and the product on the
-      left is zero, the inequality in Lean can hold and the written one
-      cannot. Whenever the written inequality holds, its right-hand side is
-      nonnegative, so the two subtractions agree. The curve is a function on
-      the whole line. The existence proof extends the fixed point by the
-      constant value at each endpoint outside the interval, and those values
-      do not enter a derivative within the interval. FunSpace consists of
-      Lipschitz curves. The written proof uses continuous curves with values
-      in the closed ball, and an iterate of the Picard operator. The argument
-      in Lean also uses an iterate, so the time interval is not shortened: the
-      Lipschitz constant of the field times the length of the interval need
-      not be smaller than one. The fixed point is a solution on the whole
+      The space is a complete normed space over the reals. The four conditions
+      of the page are the fields of IsPicardLindelof: a Lipschitz condition in
+      the state on the closed ball, continuity in time, a bound on the norm,
+      and the inequality that relates the length of the interval to the radii.
+      The numbers a, r, L, and K are nonnegative reals. The last inequality is
+      an inequality of real numbers with the ordinary subtraction, as on the
+      page, so it implies r ≤ a. The curve is a function on the whole line;
+      the existence proof extends the fixed point by the constant value at
+      each endpoint outside the interval, and those values do not enter a
+      derivative within the interval. In Mathlib the contraction argument is
+      on a space of Lipschitz curves; the page uses continuous curves with
+      values in the closed ball. Both use an iterate of the Picard operator,
+      so the Lipschitz constant of the field times the length of the interval
+      need not be smaller than one, and the solution is defined on the whole
       interval.
     checked: 2026-12-25
 
@@ -60,12 +56,12 @@ thm:picard-flow-lipschitz:
   - decl: IsPicardLindelof.exists_forall_mem_closedBall_eq_hasDerivWithinAt_lipschitzOnWith
     match: same
     note: >-
-      The hypotheses are those of the Picard–Lindelöf theorem, including the
-      truncated subtraction a − r. One nonnegative Lipschitz constant works at
-      every time. The map on initial values is defined on the whole space, and
-      the stated properties use only the closed ball. Each curve is a function
-      on the line, extended by constants outside the interval, and those
-      values do not enter a derivative within the interval.
+      The hypotheses are those of the Picard–Lindelöf theorem. One nonnegative
+      Lipschitz constant works at every time. The map on initial values is
+      defined on the whole space, and the stated properties use only the
+      closed ball. Each curve is a function on the line, extended by constants
+      outside the interval, and those values do not enter a derivative within
+      the interval.
     checked: 2026-12-25
 
 cor:picard-cont-diff:
@@ -80,15 +76,15 @@ cor:picard-cont-diff:
       s − ε to s + ε for every initial time s. It does not use completeness.
       It is not the stronger family
       exists_forall_mem_closedBall_exists_eq_forall_mem_Ioo_hasDerivAt, a
-      curve for every nearby initial value, which is not stated.
+      curve for every nearby initial value, which the page does not state.
     checked: 2026-12-25
   - decl: ContDiffAt.exists_forall_mem_closedBall_exists_eq_forall_mem_Ioo_hasDerivAt₀
     match: same
     note: >-
       One integral curve through the centre, on an open interval, with a
       two-sided derivative. The space is a complete normed space over the
-      reals. The stronger family of a curve for every nearby initial value is
-      not stated.
+      reals. The page does not state the stronger family of a curve for every
+      nearby initial value.
     checked: 2026-12-25
 
 def:gronwall-bound:

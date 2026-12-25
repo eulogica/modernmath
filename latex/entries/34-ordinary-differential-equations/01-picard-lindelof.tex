@@ -1,14 +1,16 @@
 \section{The Picard--Lindel\"of theorem}\label{sec:picard-lindelof}
 
-An integral curve of a time-dependent vector field is a curve whose velocity at each time is the value of the field. For the constant field with value $v$, the straight line $t\mapsto x+(t-t_0)v$ is an integral curve through $x$ at time $t_0$.
+An integral curve of a time-dependent vector field is a curve whose velocity at each time is the value of the field at that time and at that point of the curve. For the constant field with value $v$, the straight line $t\mapsto x+(t-t_0)v$ is an integral curve through $x$ at time $t_0$.
 
 The Picard--Lindel\"of theorem produces a local integral curve when the field is Lipschitz continuous in the state, continuous in time, and bounded, on a closed ball in a real Banach space (Theorem~\ref{thm:picard-lindelof}). Under a Lipschitz condition in the state alone, two integral curves with the same value at the left endpoint of a compact interval agree on that interval (Theorem~\ref{thm:ode-uniqueness}). The local solution depends in a Lipschitz way on its initial value (Theorem~\ref{thm:picard-flow-lipschitz}). A time-independent field that is continuously differentiable near a point satisfies the hypotheses, and therefore has a local integral curve on an open interval (Corollary~\ref{cor:picard-cont-diff}).
+
+The real exponential of this page is the exponential of Definition~\ref{def:banach-exponential} in the Banach algebra $\mathbb{R}$. Its addition formula and its derivative are cases of Theorem~\ref{thm:exponential-sum} and Theorem~\ref{thm:exponential-derivative}; they are proved here from the series, without Banach algebras.
 
 This page contains the following statements.
 \begin{itemize}
 \item Definition~\ref{def:integral-curve}: integral curves, globally, on a set, and at a time.
 \item Definition~\ref{def:real-exponential} and Proposition~\ref{prop:real-exponential}: the real exponential.
-\item Lemma~\ref{lem:right-derivative-sign}: a continuous function whose upper right derivative is nonpositive lies below its initial value.
+\item Lemma~\ref{lem:right-derivative-sign}: a continuous function whose upper right derivative is nonpositive does not exceed its initial value.
 \item Lemma~\ref{lem:continuous-curves}: the supremum metric on continuous curves, and their integrals.
 \item Theorem~\ref{thm:picard-lindelof}: the Picard--Lindel\"of theorem.
 \item Theorem~\ref{thm:ode-uniqueness}: uniqueness for a Lipschitz field.
@@ -24,7 +26,7 @@ Let $E$ be a normed space over $\mathbb{R}$, let $v\colon\mathbb{R}\times E\to E
 \[
 \lim_{h\to0,\,h\neq0}\frac{\gamma(t+h)-\gamma(t)}{h}=\gamma'(t).
 \]
-For $s\subseteq\mathbb{R}$ and $t\in s$, the curve has derivative $w\in E$ within $s$ at $t$ when the same limit, restricted to those $h\neq0$ for which $t+h\in s$, equals $w$. If $t$ is not a limit point of $s$, every $w\in E$ is a derivative of $\gamma$ within $s$ at $t$.
+For $s\subseteq\mathbb{R}$ and $t\in s$, the curve has derivative $w\in E$ within $s$ at $t$ when the same limit, restricted to those $h\neq0$ for which $t+h\in s$, equals $w$. If $t$ is not a limit point of $s$, every $w\in E$ is a derivative of $\gamma$ within $s$ at $t$. Only the values of $\gamma$ on $s$ enter, so the same definition applies to a map from $s$ to $E$.
 \item The curve $\gamma$ is an \emph{integral curve} of $v$ when, for every $t\in\mathbb{R}$, it is differentiable at $t$ and $\gamma'(t)=v(t,\gamma(t))$.
 \item The curve $\gamma$ is an integral curve of $v$ on $s$ when, for every $t\in s$, it has derivative $v(t,\gamma(t))$ within $s$ at $t$.
 \item The curve $\gamma$ is an integral curve of $v$ at $t_0$ when there is an open interval about $t_0$ on which $\gamma$ is an integral curve of $v$.
@@ -42,9 +44,9 @@ The series defining $\exp(x)$ converges for every $x\in\mathbb{R}$. For every re
 
 \begin{proof}
 \uses{def:real-exponential, def:cauchy-sequence, ex:complete-metric-spaces}
-The space $\mathbb{R}$, as $\mathbb{R}^1$, is complete (Example~\ref{ex:complete-metric-spaces}(1)). For every real $c$, the absolute value of the ratio of successive terms of $\sum c^n/n!$ is $|c|/(n+1)$, which is at most $1/2$ for all large $n$. From that index the remainder is dominated by a geometric series of ratio $1/2$, so the partial sums form a Cauchy sequence and the series converges absolutely. In particular $c^n/n!$ tends to $0$.
+The space $\mathbb{R}$, as $\mathbb{R}^1$, is complete (Example~\ref{ex:complete-metric-spaces}(1)). Let $c$ be a real number. If $c=0$, every term of $\sum c^n/n!$ after the first is $0$. If $c\neq0$, the absolute value of the ratio of successive terms is $|c|/(n+1)$, which is at most $1/2$ for all large $n$. From that index the remainder is dominated by a geometric series of ratio $1/2$, so the partial sums form a Cauchy sequence and the series converges absolutely. In particular $c^n/n!$ tends to $0$.
 
-The constant term is $1$. By induction on $n$, $(x+y)^n=\sum_{k=0}^n\frac{n!}{k!(n-k)!}x^ky^{n-k}$. The case $n=0$ is $1=1$. If the formula holds for $n$, multiply by $x+y$ and collect the coefficient of $x^ky^{n+1-k}$. It is the sum of the two contributions $\frac{n!}{(k-1)!(n+1-k)!}$ and $\frac{n!}{k!(n-k)!}$, a term with a negative lower index being zero, and
+The constant term is $1$. By induction on $n$, $(x+y)^n=\sum_{k=0}^n\frac{n!}{k!(n-k)!}x^ky^{n-k}$. The case $n=0$ is $1=1$. If the formula holds for $n$, multiply by $x+y$ and collect the coefficient of $x^ky^{n+1-k}$. It is the sum of the two contributions $\frac{n!}{(k-1)!(n+1-k)!}$ and $\frac{n!}{k!(n-k)!}$, a term that contains the factorial of a negative number being zero, and
 \[
 \frac{n!}{k!(n-k)!}+\frac{n!}{(k-1)!(n+1-k)!}=\frac{(n+1)!}{k!(n+1-k)!}.
 \]
@@ -79,30 +81,31 @@ Let $\eta>0$ and $\psi(t)=\varphi(t)-\varphi(a)-\eta(t-a)$. The upper right deri
 
 \begin{lemma}[Continuous curves and their integrals]\label{lem:continuous-curves}
 \uses{def:normed-space, def:cauchy-sequence, def:integral-curve}
-Let $E$ be a Banach space over $\mathbb{R}$, and let $I\subseteq\mathbb{R}$ be a compact interval.
+Let $E$ be a Banach space over $\mathbb{R}$, and let $I\subseteq\mathbb{R}$ be a nonempty compact interval, which may consist of one point.
 \begin{enumerate}
 \item The set $C(I,E)$ of continuous maps from $I$ to $E$, with the distance $d(\alpha,\beta)=\sup_{t\in I}\|\alpha(t)-\beta(t)\|$, is a complete metric space.
-\item Let $g\in C(I,E)$ and $p,q\in I$. There is a vector $\int_p^q g\in E$, linear in $g$, such that $\int_p^p g=0$, $\int_q^p g=-\int_p^q g$, and $\int_p^r g+\int_r^q g=\int_p^q g$ whenever $r\in I$. Moreover $\bigl\|\int_p^q g\bigr\|\le\sup_I\|g\|\,|q-p|$. If $p\le q$ and $\rho\colon I\to\mathbb{R}$ is continuous with $\|g(t)\|\le\rho(t)$ for every $t\in I$, then $\bigl\|\int_p^q g\bigr\|\le\int_p^q\rho$. If $t_0\in I$ and $F(t)=\int_{t_0}^t g$, then $F$ has derivative $g(t)$ within $I$ at every $t\in I$.
+\item Let $g\in C(I,E)$ and $p,q\in I$. There is a vector $\int_p^q g\in E$, linear in $g$, such that $\int_p^p g=0$, $\int_q^p g=-\int_p^q g$, and $\int_p^r g+\int_r^q g=\int_p^q g$ whenever $r\in I$. If $C\ge0$ and $\|g(t)\|\le C$ for every $t$ between $p$ and $q$, then $\bigl\|\int_p^q g\bigr\|\le C\,|q-p|$. If $p\le q$ and $\rho\colon I\to\mathbb{R}$ is continuous with $\|g(t)\|\le\rho(t)$ for every $t\in I$, then $\bigl\|\int_p^q g\bigr\|\le\int_p^q\rho$. If $t_0\in I$ and $F(t)=\int_{t_0}^t g$, then $F$ has derivative $g(t)$ within $I$ at every $t\in I$.
 \end{enumerate}
 \end{lemma}
 
 \begin{proof}
-\uses{def:normed-space, def:cauchy-sequence, prop:complete-subspaces, thm:heine-borel, thm:heine-cantor, prop:compact-sets, prop:bounded-sets, thm:extreme-values}
+\uses{def:normed-space, def:cauchy-sequence, ex:complete-metric-spaces, thm:heine-borel, thm:heine-cantor, prop:compact-sets, prop:bounded-sets, thm:extreme-values}
 (1) The interval $I$ is a closed bounded subset of $\mathbb{R}^1$, so it is compact (Theorem~\ref{thm:heine-borel}(3)) and nonempty. The distance is finite: $t\mapsto\|\alpha(t)-\beta(t)\|$ is continuous, and a continuous real function on a nonempty compact set attains its maximum (Theorem~\ref{thm:extreme-values}). It is a metric because the norm separates points and the triangle inequality holds for the supremum. Let $(\alpha_n)$ be a Cauchy sequence. For each $t$ the sequence $(\alpha_n(t))$ is Cauchy in the Banach space $E$, so it converges to a vector $\alpha(t)$. If $n$ and $m$ are large, then $\|\alpha_n(t)-\alpha_m(t)\|\le d(\alpha_n,\alpha_m)$ for every $t$. Letting $m$ tend to infinity shows that the convergence is uniform. The uniform limit is continuous: given $\varepsilon>0$, choose $n$ with $d(\alpha_n,\alpha)<\varepsilon/3$; then $\|\alpha(t)-\alpha(s)\|\le 2d(\alpha_n,\alpha)+\|\alpha_n(t)-\alpha_n(s)\|$, and the last term is small for $s$ close to $t$. Thus $\alpha\in C(I,E)$ and $\alpha_n\to\alpha$.
 
 (2) The interval $I$ is a closed bounded subset of $\mathbb{R}^1$, so it is compact (Theorem~\ref{thm:heine-borel}(3)). Thus $g$ is uniformly continuous (Theorem~\ref{thm:heine-cantor}(1)) and $g(I)$ is compact (Proposition~\ref{prop:compact-sets}(3)), hence bounded (Proposition~\ref{prop:bounded-sets}(4)). Let $\omega(\delta)$ be the supremum of $\|g(s)-g(s')\|$ over pairs in $I$ with $|s-s'|\le\delta$. Then $\omega(\delta)\to0$ as $\delta\to0$.
 
-Suppose $p\le q$. A tagged partition of $[p,q]$ of mesh less than $\delta$ is a division $p=s_0<\cdots<s_n=q$ with $s_j-s_{j-1}<\delta$ and a choice of tags $s_j^*\in[s_{j-1},s_j]$. Its Riemann sum is $\sum_j g(s_j^*)(s_j-s_{j-1})$. Any two such sums differ by at most $2(q-p)\omega(\delta)$: their difference is at most $(q-p)\omega(\delta)$ from the sum on a common refinement, because on each interval of the coarse partition the integrand varies by at most $\omega(\delta)$. A sequence of Riemann sums with mesh tending to $0$ is therefore a Cauchy sequence in $E$, and it converges. Every Riemann sum of sufficiently small mesh is close to this limit, so the limit does not depend on the sequence. Call it $\int_p^q g$. The bound by the supremum follows by passing to the limit in the same bound for Riemann sums, and linearity is inherited from the sums. If $\|g\|\le\rho$, the norm of a Riemann sum of $g$ is at most the corresponding Riemann sum of $\rho$, and the inequality passes to the limit; the integral of $\rho$ exists because $\mathbb{R}$ is a Banach space. For $q<p$ set $\int_p^q g=-\int_q^p g$. If $p\le r\le q$, a Riemann sum from $p$ to $q$ splits into a sum from $p$ to $r$ and a sum from $r$ to $q$, so $\int_p^r g+\int_r^q g=\int_p^q g$. The other orders of $p$, $r$, and $q$ follow from this identity and the sign convention, and $\int_p^p g=0$.
+Suppose $p\le q$. A tagged partition of $[p,q]$ of mesh less than $\delta$ is a division $p=s_0<\cdots<s_n=q$ with $s_j-s_{j-1}<\delta$ and a choice of tags $s_j^*\in[s_{j-1},s_j]$. Its Riemann sum is $\sum_j g(s_j^*)(s_j-s_{j-1})$. Any two such sums differ by at most $2(q-p)\omega(\delta)$. Indeed, take a common refinement of the two divisions, with any tags. Each interval of either division is a union of intervals of the refinement, and $g$ varies by at most $\omega(\delta)$ on it; so each of the two sums differs by at most $(q-p)\omega(\delta)$ from the sum on the refinement. A sequence of Riemann sums with mesh tending to $0$ is therefore a Cauchy sequence in $E$, and it converges. Every Riemann sum of sufficiently small mesh is close to this limit, so the limit does not depend on the sequence. Call it $\int_p^q g$. Linearity is inherited from the sums, and the integral of the constant function with value $w$ is $(q-p)w$, because every Riemann sum has this value. If $\|g(t)\|\le C$ for every $t\in[p,q]$, the norm of every Riemann sum is at most $C(q-p)$, and the bound passes to the limit. If $\|g\|\le\rho$, the norm of a Riemann sum of $g$ is at most the corresponding Riemann sum of $\rho$, and the inequality passes to the limit; the integral of $\rho$ exists because $\mathbb{R}$ is a Banach space. For $q<p$ set $\int_p^q g=-\int_q^p g$. If $p\le r\le q$, a Riemann sum from $p$ to $r$ and one from $r$ to $q$ add up to a Riemann sum from $p$ to $q$, one of whose division points is $r$; passing to the limit gives $\int_p^r g+\int_r^q g=\int_p^q g$. The other orders of $p$, $r$, and $q$ follow from this identity and the sign convention, and $\int_p^p g=0$.
 
-For the derivative, take $t\in I$ and $h\neq0$ with $t+h\in I$. Then $F(t+h)-F(t)=\int_t^{t+h} g$, so
+For the derivative, take $t\in I$ and $h\neq0$ with $t+h\in I$. Then $F(t+h)-F(t)=\int_t^{t+h} g$, and the integral of the constant $g(t)$ from $t$ to $t+h$ is $h\,g(t)$, so
 \[
 \frac{F(t+h)-F(t)}{h}-g(t)=\frac1h\int_t^{t+h}\bigl(g-g(t)\bigr),
 \]
-where $g(t)$ denotes the constant function. The norm of the right-hand side is at most $\omega(|h|)$, which tends to $0$.
+where $g(t)$ denotes the constant function. Since $\|g(\tau)-g(t)\|\le\omega(|h|)$ for every $\tau$ between $t$ and $t+h$, the norm of the right-hand side is at most $\omega(|h|)$, which tends to $0$ with $h$.
 \end{proof}
 
 \begin{theorem}[Picard--Lindel\"of theorem]\label{thm:picard-lindelof}
 \uses{def:integral-curve, def:normed-space, def:lipschitz-map}
+\origin{see also \cite[pp.~150--151]{Lipschitz1876}; see also \cite[Chapter~V, pp.~197--200]{Picard1890}; see also \cite[pp.~117--123]{Lindelof1894}}
 Let $E$ be a Banach space over $\mathbb{R}$. Let $t_{\min}\le t_{\max}$, let $t_0\in[t_{\min},t_{\max}]$, let $x_0\in E$, and let $a,r,L,K\ge0$. Let $f\colon\mathbb{R}\times E\to E$ satisfy the following four conditions.
 \begin{enumerate}
 \item For every $t\in[t_{\min},t_{\max}]$, the map $x\mapsto f(t,x)$ is $K$-Lipschitz on the closed ball of radius $a$ about $x_0$.
@@ -125,7 +128,7 @@ and the second term tends to $0$ as $t\to s$ by (2), while $\alpha$ is continuou
 \[
 (T\alpha)(t)=x+\int_{t_0}^t f\bigl(\tau,\alpha(\tau)\bigr)\,d\tau.
 \]
-By (3) and Lemma~\ref{lem:continuous-curves}(2), $\|(T\alpha)(t)-x\|\le L|t-t_0|\le LM\le a-r$, so $(T\alpha)(t)$ lies in $B$. Also $(T\alpha)(t_0)=x$. Thus $T$ maps $X$ into itself.
+By (3) and Lemma~\ref{lem:continuous-curves}(2), $\|(T\alpha)(t)-x\|\le L|t-t_0|\le LM\le a-r$, so $(T\alpha)(t)$ lies in $B$. In the same way $\|(T\alpha)(t)-(T\alpha)(s)\|\le L|t-s|$ for $s,t\in I$, so $T\alpha$ is continuous. Also $(T\alpha)(t_0)=x$. Thus $T$ maps $X$ into itself.
 
 Let $d(\alpha,\beta)$ be the supremum distance on $X$. For $\alpha,\beta\in X$, $n\in\mathbb{N}$, and $t\in I$,
 \begin{equation}\label{eq:picard-iterate}
@@ -178,11 +181,11 @@ Let $\varphi(t)=\exp(-K(t-a))\,u(t)$. For $h>0$,
 \frac{\varphi(t+h)-\varphi(t)}{h}&=\exp(-K(t-a))\Biggl(u(t)\,\frac{\exp(-Kh)-1}{h}\\
 &\qquad+\exp(-Kh)\,\frac{u(t+h)-u(t)}{h}\Biggr).
 \end{align*}
-The first quotient tends to $-K$. Indeed, the derivative of $\exp$ at $0$ is $1$, so $(\exp(u)-1)/u$ tends to $1$ as $u\to0$. If $K\neq0$,
+The first quotient tends to $-K$. Indeed, the derivative of $\exp$ at $0$ is $1$, so $(\exp(\theta)-1)/\theta$ tends to $1$ as $\theta\to0$. If $K\neq0$,
 \[
 \frac{\exp(-Kh)-1}{h}=-K\cdot\frac{\exp(-Kh)-1}{-Kh},
 \]
-which tends to $-K$; if $K=0$ the quotient is $0$. The second quotient is at most the norm of the difference quotient of $f-g$, and that norm tends to a limit at most $K\,u(t)$. Multiplication by $\exp(-Kh)$, which is positive and tends to $1$, therefore has upper limit at most $K\,u(t)$. The upper right derivative of $\varphi$ is therefore at most
+which tends to $-K$; if $K=0$ the quotient is $0$. The second quotient is at most the norm of the difference quotient of $f-g$, and that norm tends to a limit at most $K\,u(t)$. Its product with $\exp(-Kh)$, which is positive and tends to $1$, therefore has upper limit at most $K\,u(t)$. The upper right derivative of $\varphi$ is therefore at most
 \[
 \exp(-K(t-a))\bigl(-K\,u(t)+K\,u(t)\bigr)=0.
 \]
@@ -199,12 +202,12 @@ whenever $t\in[t_{\min},t_{\max}]$ and $x,y$ lie in that closed ball.
 \end{theorem}
 
 \begin{proof}
-\uses{lem:continuous-curves, def:contracting-map, thm:banach-fixed-point, cor:contracting-iterate, prop:complete-subspaces, prop:lipschitz-maps, prop:real-exponential}
+\uses{thm:picard-lindelof, lem:continuous-curves, def:contracting-map, thm:banach-fixed-point, cor:contracting-iterate, prop:complete-subspaces, prop:lipschitz-maps, prop:real-exponential}
 Keep the notation of the proof of Theorem~\ref{thm:picard-lindelof}, and let $Y$ be the set of curves in $C(I,E)$ with values in $B$ and with value at $t_0$ in the closed ball of radius $r$ about $x_0$. A uniform limit of such curves has the same properties, so $Y$ is closed in $C(I,E)$ and therefore complete, and it contains the constant curve at $x_0$. For each $x$ in the closed ball of radius $r$, the operator
 \[
 (T_x\beta)(t)=x+\int_{t_0}^t f\bigl(\tau,\beta(\tau)\bigr)\,d\tau
 \]
-maps $Y$ into itself: the estimate $\|(T_x\beta)(t)-x\|\le L|t-t_0|\le a-r$ of the previous proof places the values in $B$, and the value at $t_0$ is $x$. The computation leading to \eqref{eq:picard-iterate} uses only that the two curves take values in $B$, not their values at $t_0$, so it applies to every pair of curves in $Y$. It gives
+maps $Y$ into itself: the estimate $\|(T_x\beta)(t)-x\|\le L|t-t_0|\le a-r$ of the previous proof places the values in $B$, the curve $T_x\beta$ is continuous as before, and the value at $t_0$ is $x$. The computation leading to \eqref{eq:picard-iterate} uses only that the two curves take values in $B$, not their values at $t_0$, so it applies to every pair of curves in $Y$. It gives
 \[
 \bigl\|(T_x^n\beta)(t)-(T_x^n\gamma)(t)\bigr\|\le\frac{\bigl(K\,|t-t_0|\bigr)^n}{n!}\,d(\beta,\gamma),
 \]
@@ -226,10 +229,14 @@ The constant on the right is finite and independent of $x$, $y$, and $t$. The di
 \end{proof}
 
 \begin{corollary}[A continuously differentiable field]\label{cor:picard-cont-diff}
-\uses{def:normed-space, def:operator-norm, thm:picard-lindelof}
-Let $E$ be a Banach space over $\mathbb{R}$, let $x_0\in E$, and let $f\colon E\to E$. Suppose that there is an open neighbourhood of $x_0$ on which $f$ is differentiable, with derivative $Df(x)\in B(E,E)$ at each point $x$ of the neighbourhood, and that $x\mapsto Df(x)$ is continuous on that neighbourhood. Let $t_0\in\mathbb{R}$.
+\uses{def:normed-space, def:operator-norm, def:integral-curve, thm:picard-lindelof}
+Let $E$ be a Banach space over $\mathbb{R}$, let $x_0\in E$, and let $f\colon E\to E$. The map $f$ is \emph{differentiable} at $x\in E$, with derivative $Df(x)\in B(E,E)$, when
+\[
+\lim_{h\to0,\,h\neq0}\frac{\|f(x+h)-f(x)-Df(x)(h)\|}{\|h\|}=0.
+\]
+Suppose that $f$ is differentiable at every point of an open neighbourhood of $x_0$, and that $x\mapsto Df(x)$ is continuous on that neighbourhood. Let $t_0\in\mathbb{R}$.
 \begin{enumerate}
-\item There exist $\varepsilon>0$ and $a,r,L,K\ge0$ with $r>0$ such that, for every $s\in\mathbb{R}$, the time-independent field $(t,y)\mapsto f(y)$ satisfies the four hypotheses of Theorem~\ref{thm:picard-lindelof} on the interval $[s-\varepsilon,s+\varepsilon]$, with centre $x_0$ and with these constants $a$, $r$, $L$, and $K$.
+\item There exist $\varepsilon>0$ and $a,r,L,K\ge0$ with $r>0$ such that, for every $s\in\mathbb{R}$, the time-independent field $(t,y)\mapsto f(y)$ satisfies the four hypotheses of Theorem~\ref{thm:picard-lindelof} on the interval $[s-\varepsilon,s+\varepsilon]$, with initial time $s$, with centre $x_0$, and with these constants $a$, $r$, $L$, and $K$.
 \item There exist $\varepsilon>0$ and a map $\alpha\colon\mathbb{R}\to E$ with $\alpha(t_0)=x_0$ such that $\alpha$ is differentiable at every $t\in(t_0-\varepsilon,t_0+\varepsilon)$ and $\alpha'(t)=f(\alpha(t))$.
 \end{enumerate}
 \end{corollary}
@@ -249,8 +256,31 @@ Apply Theorem~\ref{thm:picard-lindelof} at time $t_0$ with initial value $x_0$. 
 
 \history
 
-The Picard--Lindel\"of theorem on this page gives a local integral curve on a closed ball in a real Banach space under a Lipschitz condition in the state, continuity in time, and a bound. The page also proves uniqueness from a right derivative, and Lipschitz dependence on the initial value. No source stating these hypotheses was opened, so the page does not attribute them.
+In 1868 Lipschitz proved the existence and the uniqueness of the solution of a system of ordinary differential equations with a given
+initial value, under the condition that now bears his name \cite{Lipschitz1868}. He used the polygons of Euler, as
+Moigno had done after Cauchy's lectures in a course of 1844, for a bounded and continuous derivative \cite[Section~5]{BufetovZavolokin2025}. In a second
+paper, of 1876, Lipschitz assumed that the right-hand sides are continuous and bounded, and that their differences at two states at the
+same time are at most sums of constant multiples of the differences of the coordinates, and obtained exactly one solution on an explicit interval
+\cite[pp.~150--151]{Lipschitz1876}.
+
+Picard gave another proof in 1890, by the successive approximations that he had developed for partial differential
+equations \cite[Chapter~V, pp.~197--200]{Picard1890}. For one equation, whose right-hand side is continuous on a rectangle
+and satisfies the condition of Lipschitz with the constant $k$, the approximations converge at a distance from the initial
+time that is less than $1/k$, and that is also bounded in terms of the rectangle and of the greatest value of the right-hand side.
+In 1894 Lindelöf removed the restriction by $1/k$: he compared the successive differences with the terms of an
+exponential series \cite[pp.~121--123]{Lindelof1894}. He treated systems, without derivatives of the right-hand sides, and
+gave a separate proof of uniqueness \cite[pp.~117--120]{Lindelof1894}. The proof of Theorem~\ref{thm:picard-lindelof}
+contains an estimate of this kind.
+
+Banach proved in the thesis of 1920, published in 1922, that a contraction of a complete normed space has a fixed point
+\cite[Chapter~II, \S2, Théorème~6, p.~160]{Banach1922}. Caccioppoli stated the theorem in 1930 for complete metric spaces of functions
+\cite{Caccioppoli1930}, and applied it to ordinary differential equations \cite[Section~5]{BufetovZavolokin2025}. The proof given here applies the theorem for metric spaces,
+in the form of Corollary~\ref{cor:contracting-iterate}, to a set of curves with values in a Banach space, and the iterates of the map
+on that set are the successive approximations.
+
+The hypotheses of Theorem~\ref{thm:picard-lindelof}, the uniqueness theorem for right derivatives, the Lipschitz
+dependence on the initial value, and Corollary~\ref{cor:picard-cont-diff} are stated as in Mathlib.
 
 % formalisation-note
 
-The formalisation note is written in a later pass.
+Integral curves and the theorems on them are formalised in Mathlib, in the folder \texttt{Analysis/ODE}: the definitions are in the file \texttt{Basic.lean}, by Winston Yin, the hypotheses of Theorem~\ref{thm:picard-lindelof} and the first part of Corollary~\ref{cor:picard-cont-diff} are in \texttt{PicardLindelof.lean}, by Yury Kudryashov and Winston Yin, and the theorems on existence, uniqueness, and dependence on the initial value are in \texttt{ExistUnique.lean}, by Winston Yin. Mathlib applies the contraction principle to a space of Lipschitz curves; the proof given here uses continuous curves. The real exponential and the integral of a continuous curve belong to other parts of Mathlib, where they are treated in greater generality, and Proposition~\ref{prop:real-exponential}, Lemma~\ref{lem:right-derivative-sign}, and Lemma~\ref{lem:continuous-curves} are not linked to them here.

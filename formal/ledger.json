@@ -37419,6 +37419,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "GaloisConnection.exists_eq_u",
+  "source": "mathlib",
+  "file": "Mathlib/Order/GaloisConnection/Defs.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "prop:galois-insertion-surjective"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "GaloisConnection.isLUB_l_image",
   "source": "mathlib",
   "file": "Mathlib/Order/GaloisConnection/Basic.lean",
@@ -37471,6 +37484,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "GaloisInsertion.l_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/Order/GaloisConnection/Defs.lean",
+  "kind": "theorem",
+  "line": 279,
+  "labels": [
+   "prop:galois-insertion-surjective"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "GaloisInsertion.l_u_eq",
   "source": "mathlib",
   "file": "Mathlib/Order/GaloisConnection/Defs.lean",
@@ -37478,6 +37504,19 @@
   "line": 265,
   "labels": [
    "def:galois-insertion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GaloisInsertion.u_injective",
+  "source": "mathlib",
+  "file": "Mathlib/Order/GaloisConnection/Defs.lean",
+  "kind": "theorem",
+  "line": 283,
+  "labels": [
+   "prop:galois-insertion-surjective"
   ],
   "sha256": null,
   "group": 2,
@@ -57824,6 +57863,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LinearRecurrence.solSpace_rank",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/LinearRecurrence.lean",
+  "kind": "theorem",
+  "line": 194,
+  "labels": [
+   "thm:linear-recurrence-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LinearRecurrence.toInit",
   "source": "mathlib",
   "file": "Mathlib/Algebra/LinearRecurrence.lean",
@@ -68321,6 +68373,19 @@
   "line": 565,
   "labels": [
    "prop:uniformities-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Monotone",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Monotone/Defs.lean",
+  "kind": "def",
+  "line": 62,
+  "labels": [
+   "def:monotone-map"
   ],
   "sha256": null,
   "group": 2,
@@ -122397,6 +122462,7 @@
   "kind": "theorem",
   "line": 348,
   "labels": [
+   "ex:subset-galois-connection",
    "prop:heyting-adjunction"
   ],
   "sha256": null,
@@ -123543,6 +123609,7 @@
   "kind": "theorem",
   "line": 431,
   "labels": [
+   "ex:subset-galois-connection",
    "prop:heyting-examples",
    "thm:boolean-heyting"
   ],

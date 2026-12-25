@@ -9915,3 +9915,4 @@ ZI0B def:hamming-distance
 ZI0C prop:hamming-metric
 ZI0D def:hamming-weight
 ZI0E prop:hamming-distance-weight
+A01S prop:galois-insertion-surjective

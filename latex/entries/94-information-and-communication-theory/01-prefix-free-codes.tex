@@ -2,7 +2,7 @@
 
 A prefix-free code is a set of finite words on a finite alphabet in which no word is a prefix of a different word. Such a code, when it does not contain the empty word, can be decoded in only one way, and the lengths of its words satisfy Kraft's inequality. The same bound on the lengths holds for every finite uniquely decodable code.
 
-For example, on the alphabet with the two letters $0$ and $1$, the code whose words are $0$, $10$ and $11$ is prefix-free. The code whose words are $0$, $01$ and $10$ is not: the sequences $(0,10)$ and $(01,0)$ are different, and both concatenate to the word $010$. The code whose only word is the empty word is prefix-free, but the sequence with that one term and the sequence with that term twice both concatenate to the empty word.
+For example, on the alphabet with the two letters $0$ and $1$, the code whose words are $0$, $10$, and $11$ is prefix-free. The code whose words are $0$, $01$, and $10$ is not, because $0$ is a prefix of $01$. It is not uniquely decodable either: the sequences $(0,10)$ and $(01,0)$ are different, and both concatenate to the word $010$. The code whose only word is the empty word is prefix-free, but the sequence with that one term and the sequence with that term twice both concatenate to the empty word.
 
 This page contains the following statements.
 \begin{itemize}
@@ -17,7 +17,8 @@ This page contains the following statements.
 \end{itemize}
 
 \begin{definition}[Words and codes]\label{def:words}
-Let $A$ be a finite set, called an \emph{alphabet}; its elements are \emph{letters}. A \emph{word} on $A$ is a finite sequence of letters. The \emph{length} $|w|$ of a word $w$ is the number of terms of that sequence. The \emph{empty word} $\varepsilon$ is the sequence with no terms, so $|\varepsilon|=0$. The \emph{concatenation} of words $u$ and $v$ is the word $uv$ obtained by writing the letters of $v$ after those of $u$. Concatenation is associative, and $u\varepsilon=\varepsilon u=u$, as one sees by comparing letters. The concatenation of a finite sequence $(u_1,\ldots,u_m)$ of words, where $m\geq 0$, is the word $u_1\cdots u_m$; when $m=0$, this concatenation is $\varepsilon$. A word $u$ is a \emph{prefix} of a word $v$ when $v=uz$ for some word $z$. In particular $u$ is a prefix of $u$, and $\varepsilon$ is a prefix of every word. If $u$ and $v$ are both prefixes of one word and $|u|\leq|v|$, then $u$ is a prefix of $v$, because the letters of $u$ are the first $|u|$ letters of that word, and hence the first $|u|$ letters of $v$. A \emph{code} on $A$ is a set of words on $A$. If $S$ is a finite set, $|S|$ denotes the number of its elements.
+\uses{def:formal-language}
+Let $A$ be a finite set, called an \emph{alphabet}; its elements are \emph{letters}. A \emph{word} on $A$ is a finite sequence of letters. The \emph{length} $|w|$ of a word $w$ is the number of terms of that sequence. The \emph{empty word} $\varepsilon$ is the sequence with no terms, so $|\varepsilon|=0$. The \emph{concatenation} of words $u$ and $v$ is the word $uv$ obtained by writing the letters of $v$ after those of $u$. Concatenation is associative, and $u\varepsilon=\varepsilon u=u$, as one sees by comparing letters. The concatenation of a finite sequence $(u_1,\ldots,u_m)$ of words, where $m\geq 0$, is the word $u_1\cdots u_m$; when $m=0$, this concatenation is $\varepsilon$. A word $u$ is a \emph{prefix} of a word $v$ when $v=uz$ for some word $z$. In particular $u$ is a prefix of $u$, and $\varepsilon$ is a prefix of every word. If $u$ and $v$ are both prefixes of one word and $|u|\leq|v|$, then $u$ is a prefix of $v$, because the letters of $u$ are the first $|u|$ letters of that word, and hence the first $|u|$ letters of $v$. A \emph{code} on $A$ is a set of words on $A$. These are the words of Definition~\ref{def:formal-language}, where the set $A$ need not be finite, and a code is a language in the sense of that definition. If $S$ is a finite set, $|S|$ denotes the number of its elements.
 \end{definition}
 
 \begin{definition}[Prefix-free code]\label{def:prefix-free}
@@ -72,6 +73,7 @@ If $|w|=\ell$ and $L\geq\ell$, the words of length $L$ that have $w$ as a prefix
 
 \begin{theorem}[Kraft's inequality]\label{thm:kraft}
 \uses{def:words, def:prefix-free}
+\origin{\cite[pp.~20--22 and~26]{Kraft1949}; \cite[Theorem~2.3.1, p.~22]{Gallager2006}}
 Let $A$ be an alphabet with $D$ elements, and assume $D\geq 1$. Let $C$ be a prefix-free code on $A$. Then
 \[
 \sum_{w\in C} D^{-|w|}\leq 1.
@@ -94,6 +96,7 @@ Now let $C$ be an arbitrary prefix-free code, and let $F$ be a finite subset of 
 
 \begin{theorem}[Kraft--McMillan inequality]\label{thm:kraft-mcmillan}
 \uses{def:words, def:uniquely-decodable}
+\origin{\cite[Section~5.2, pp.~94--95]{MacKay2003}}
 Let $A$ be an alphabet with $D$ elements, and assume $D\geq 1$. Let $C$ be a finite uniquely decodable code on $A$. Then
 \[
 \sum_{w\in C} D^{-|w|}\leq 1.
@@ -141,8 +144,20 @@ Choose an integer $r\geq 2$ large enough that $2/(\delta^2(r-1))<1/M$. Then $r\r
 
 \history
 
-Kraft's inequality is stated for every prefix-free code, whether or not the code is finite. The same bound for a uniquely decodable code is stated only when the code is finite. A prefix-free code is proved uniquely decodable only when it does not contain the empty word. No source for these statements was opened, so the page does not attribute them.
+Kraft derived the inequality in his thesis of 1949, for finite codes on the alphabet with two letters in which no word begins with a
+shorter one. He counted the sequences of a given length that begin with a word of the code, and he credited this analysis to
+Redheffer \cite[pp.~20--22 and~26]{Kraft1949}. The proof of Theorem~\ref{thm:kraft} uses the same count. McMillan proved
+in 1956 that the lengths of the words of every uniquely decodable code satisfy the inequality \cite{McMillan1956}, as MacKay reports; for
+this reason MacKay finds the name of Kraft and McMillan more accurate than that of Kraft alone \cite[Section~5.2, p.~95]{MacKay2003}.
+
+In the lecture notes of Gallager, Kraft's inequality is the theorem that a prefix-free code with given lengths of its words exists
+if and only if the lengths satisfy the inequality \cite[Theorem~2.3.1, p.~22]{Gallager2006}. Theorem~\ref{thm:kraft} is one
+half of this statement; the other half is not treated on this page. MacKay and Gallager state the inequality for finite codes on the alphabet with two letters. Here
+the alphabet has any finite number of letters, and Theorem~\ref{thm:kraft} includes infinite codes, as in Mathlib. The proof of
+Theorem~\ref{thm:kraft-mcmillan}, which compares a power of the sum with the number of the words of each length, is the
+one in MacKay's book \cite[Section~5.2, p.~95]{MacKay2003}. What is called a prefix-free code here and in Gallager's
+notes is called a prefix code by MacKay \cite[Section~5.1, p.~92]{MacKay2003}.
 
 % formalisation-note
 
-The formalisation note is written in a later pass.
+The statements are formalised in Mathlib, in the folder \texttt{InformationTheory/Coding}, by Elazar Gershuni, for words on an arbitrary type; the inequalities assume that the alphabet is finite and nonempty. Lemma~\ref{lem:words-of-given-length} is not linked to Mathlib here.

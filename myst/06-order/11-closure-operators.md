@@ -57,21 +57,25 @@ The map is the closure operator of {prf:ref}`thm-galois-connection-closure`.
 
 % history
 
-On a partially ordered set, Ore's closure operation $a\mapsto\bar{a}$ satisfies three conditions: the closure of a
-closure is the closure, $\bar{a}$ contains $a$ (Ore's symbol is $\supset$), and $a\supset b$ implies
-$\bar{a}\supset\bar{b}$ (Section 1, p. 494 of {cite}`Ore1944`). An element is closed if and only if it equals its closure.
-This is the origin of {prf:ref}`def-closure-operator` and of
-{prf:ref}`prop-closed-elements-range` (Section 1, pp. 494 and 496 of {cite}`Ore1944`). The page writes the order as
-$\leq$, so the second condition is $x\leq c(x)$ and the third is monotonicity. The three axioms are the same.
+Kuratowski gave axioms for the closure of a set of points in 1922 {cite:p}`Kuratowski1922Closure`. Ore treated closure
+operations on an arbitrary partially ordered set in 1944. His closure $\bar{a}$ of an element $a$ satisfies three
+conditions: it contains $a$, which he writes with the symbol $\supset$, the closure of a closure is the closure itself, and
+$a\supset b$ implies $\bar{a}\supset\bar{b}$ (Section 1, p. 494 of {cite}`Ore1944`). These are the conditions of
+{prf:ref}`def-closure-operator`, where the order is written $\leq$. An element is closed there, as in
+{prf:ref}`def-closed-elements`, if it equals its closure, and {prf:ref}`prop-closed-elements-range` is from
+the same place (Section 1, pp. 494 and 496 of {cite}`Ore1944`).
 
-Ore's Galois connexion is a pair of order-inverting maps $\varphi$ and $\psi$ with $p$ contained in $\psi(\varphi(p))$
-and $q$ contained in $\varphi(\psi(q))$ (Section 2, pp. 495–496 of {cite}`Ore1944`). The composite of the two maps is a
-closure operation with the three properties above, and Theorem 2 says that the closed elements are the image elements
-(p. 496 of {cite}`Ore1944`). {prf:ref}`thm-galois-connection-closure` proves that the composite of the two monotone
-adjoints is a closure operator. The page does not attribute that theorem, because those adjoints do not reverse the
-order, and it does not attribute {prf:ref}`thm-lower-adjoint-closure`. {prf:ref}`prop-closed-elements-range`
-is the identification of the closed elements with the range, for an arbitrary closure operator.
+In the same paper the composite of the two maps of a Galois connexion is a closure operation, and its closed elements are
+the values of the second map (Section 2, Theorem 2, p. 496 of {cite}`Ore1944`). Ore's maps invert the order, and those of
+{prf:ref}`def-galois-connection` are monotone; one form becomes the other when one of the two orders is reversed.
+{prf:ref}`thm-galois-connection-closure` is the monotone form of the first statement.
+
+For monotone maps, the theorem is in the book of Gierz, Hofmann, Keimel, Lawson, Mislove, and Scott,
+where closure operators are defined as here (Definition O-3.8, p. 26 of {cite}`GierzEtAl2003`) and where it is also proved
+that, conversely, every closure operator is obtained from a Galois connection
+(Proposition O-3.10, p. 27 of {cite}`GierzEtAl2003`). {prf:ref}`thm-lower-adjoint-closure` is the same statement for a map
+that has a lower adjoint.
 
 % formalisation-note
 
-The formalisation note is written in a later pass.
+The statements are formalised in Mathlib, in the file `Order/Closure.lean`, by Bhavik Mehta and Yaël Dillies. Closure operators and lower adjoints are defined there for orders that need not be antisymmetric.

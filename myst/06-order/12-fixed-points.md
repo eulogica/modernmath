@@ -11,14 +11,14 @@ This page contains the following statements.
 * {prf:ref}`thm-kleene-fixed-point`: Kleene's fixed point theorem.
 * {prf:ref}`cor-greatest-fixed-point-iterates`: the greatest fixed point by iteration.
 
-Complete lattices are those of {prf:ref}`def-lattice`, and monotone maps those of {prf:ref}`def-monotone-map`. In a complete lattice every subset, including the empty set, has a least upper bound and a greatest lower bound. Every element is an upper bound of the empty set, so $0=\bigvee\emptyset$ is the least element, and every element is a lower bound of the empty set, so $1=\bigwedge\emptyset$ is the greatest element. These are the elements $\bot$ and $\top$ of {prf:ref}`def-transfinite-iteration`. A *lower bound* of a subset $A$ is an element $v$ with $v\leq a$ for every $a\in A$, and a greatest lower bound is a lower bound which is greater than or equal to every lower bound. Compare {prf:ref}`thm-fixed-points-iteration`, which reaches a fixed point by transfinite iteration, with no hypothesis of continuity.
+Complete lattices are those of {prf:ref}`def-lattice`, and monotone maps those of {prf:ref}`def-monotone-map`. In a complete lattice every subset, including the empty set, has a least upper bound and a greatest lower bound. Every element is an upper bound of the empty set, so $0=\bigvee\emptyset$ is the least element, and every element is a lower bound of the empty set, so $1=\bigwedge\emptyset$ is the greatest element. These are the elements $\bot$ and $\top$ of {prf:ref}`def-transfinite-iteration`. A *lower bound* of a subset $A$ is an element $v$ with $v\leq a$ for every $a\in A$, and a greatest lower bound is a lower bound which is greater than or equal to every lower bound. {prf:ref}`thm-fixed-points-iteration` obtains the least and the greatest fixed point of a monotone self-map by transfinite iteration from $0$ and from $1$, with no hypothesis of continuity. The existence of a least fixed point is called the Knaster–Tarski theorem there; here the name stands for the stronger statement that the fixed points form a complete lattice.
 
 The *opposite* of a partially ordered set $P$ is the same set, ordered by declaring $x\leq^{\mathrm{op}}y$ if and only if $y\leq x$.
 
 :::{prf:definition} Least fixed point
 :label: def-least-fixed-point
 
-Let $L$ be a complete lattice and let $f\colon L\to L$ be monotone. An element $a\in L$ is a *pre-fixed point* of $f$ when $f(a)\leq a$, and a *post-fixed point* when $a\leq f(a)$. The *least fixed point* of $f$ is
+Let $L$ be a complete lattice and let $f\colon L\to L$ be monotone. A *fixed point* of $f$ is an element $a\in L$ with $f(a)=a$. An element $a\in L$ is a *pre-fixed point* of $f$ when $f(a)\leq a$, and a *post-fixed point* when $a\leq f(a)$. The *least fixed point* of $f$ is
 
 $$
 \operatorname{lfp}(f)=\bigwedge\{a\in L:f(a)\leq a\}.
@@ -112,27 +112,37 @@ $$
 \operatorname{lfp}_{M}(f)=\bigvee^{\mathrm{op}}_{n\geq 0}f^{n}(1)=\bigwedge_{n\geq 0}f^{n}(1),
 $$
 
-where the least upper bound on the left is computed in $M$. The same comparison of orders as in the proof of {prf:ref}`def-greatest-fixed-point` shows that the least fixed point of $f$ in $M$ is $\operatorname{gfp}(f)$.
+where $\bigvee^{\mathrm{op}}$ denotes the least upper bound in $M$. The same comparison of orders as in the proof of {prf:ref}`def-greatest-fixed-point` shows that the least fixed point of $f$ in $M$ is $\operatorname{gfp}(f)$.
 :::
 
 % history
 
-Let the lattice be complete and let $f$ be increasing. The set $P$ of fixed points is then nonempty, and $(P,\leq)$ is
-a complete lattice (Theorem 1, pp. 286–288 of {cite}`Tarski1955`). The join of $P$ equals the join of $\{x:f(x)\geq x\}$
-and lies in $P$. The meet of $P$ equals the meet of $\{x:f(x)\leq x\}$ and lies in $P$. This is the origin of
-{prf:ref}`def-least-fixed-point`, {prf:ref}`def-greatest-fixed-point`, and
-{prf:ref}`thm-knaster-tarski`. The least fixed point on the page is that meet, and the greatest fixed point is that
-join.
+In 1927 Knaster and Tarski proved that every map from the family of all subsets of a set to itself that is increasing
+for the inclusion has a fixed point (Footnote 2, p. 286 of {cite}`Tarski1955`); Knaster published the theorem in 1928
+{cite:p}`Knaster1928`. Tarski found the generalisation to complete lattices in 1939 and published it in 1955
+(Footnote 2, p. 286 of {cite}`Tarski1955`). An essential part of it had appeared before 1955 in the book of Birkhoff on
+lattices, as Tarski says in the same footnote.
 
-Footnote 2 on p. 286 records that in 1927 Knaster and Tarski proved that an increasing map from the family of all
-subsets of a set to itself has at least one fixed point, that Theorem 1 is a generalisation of that result, and that
-the theorem in its present form was found by Tarski in 1939 (Footnote 2, p. 286 of {cite}`Tarski1955`).
+Tarski's theorem says that the fixed points of an increasing self-map $f$ of a complete lattice form a nonempty complete
+lattice, that their join is the join of the elements $x$ with $f(x)\geq x$, and that their meet is the meet of the
+elements $x$ with $f(x)\leq x$ (Theorem 1, pp. 286–288 of {cite}`Tarski1955`). {prf:ref}`def-least-fixed-point`,
+{prf:ref}`def-greatest-fixed-point`, and {prf:ref}`thm-knaster-tarski` come from there. To find the least upper bound of a set
+$Y$ of fixed points, Tarski restricts $f$ to the elements above the join $a$ of $Y$; the proof given here applies the
+existence of a least fixed point to the map $x\mapsto a\vee f(x)$ on the whole lattice instead. The least and the
+greatest fixed points are obtained by transfinite iteration in {prf:ref}`thm-fixed-points-iteration`.
 
-On p. 305, in a countably complete lattice with $0$, a map distributive under countable joins has a fixed point
-$0\vee h(0)\vee h(h(0))\vee\cdots$ (p. 305 of {cite}`Tarski1955`). {prf:ref}`thm-kleene-fixed-point` is not that
-iteration. Its hypothesis is $\omega$-Scott continuity, not distributivity under countable joins, and the page does
-not attribute the theorem. It does not attribute {prf:ref}`cor-greatest-fixed-point-iterates`.
+The iteration of {prf:ref}`thm-kleene-fixed-point` comes from the theory of computable functions. In his book of
+1952, Kleene obtains the least solution of a recursive equation as the limit of the partial functions that arise from the
+completely undefined function by repeated application of a partial recursive functional; he calls this the first
+recursion theorem (Section 66, Theorem XXVI, pp. 348–349 of {cite}`Kleene1952`). Tarski remarks that, in a countably complete lattice with $0$, the
+element $0\vee h(0)\vee h(h(0))\vee\cdots$ is a fixed point of $h$ if $h$ is distributive under countable joins
+(p. 305 of {cite}`Tarski1955`). This is the same iteration under a stronger hypothesis: in
+{prf:ref}`thm-kleene-fixed-point` only the least upper bounds of monotone sequences have to be preserved. Gierz,
+Hofmann, Keimel, Lawson, Mislove, and Scott prove the theorem for Scott continuous self-maps of partially ordered sets
+that have a least element and in which every directed set has a least upper bound, and remark that monotone sequences suffice
+(Proposition II-2.4, pp. 160–161 of {cite}`GierzEtAl2003`).
+{prf:ref}`cor-greatest-fixed-point-iterates` is the same statement for the reverse order.
 
 % formalisation-note
 
-The formalisation note is written in a later pass.
+The statements are formalised in Mathlib, in the file `Order/FixedPoints.lean`, by Johannes Hölzl, Kenny Lau, and Yury Kudryashov. The $\omega$-Scott continuous maps are defined in the file `Order/OmegaCompletePartialOrder.lean`, by Simon Hudon and Ira Fesefeldt.

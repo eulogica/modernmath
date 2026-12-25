@@ -8,9 +8,11 @@ def:prefix-free:
     match: definition
     note: >-
       IsPrefixFree says that if a word of the set is a prefix of a word of the
-      set, then the two words are equal. It applies to lists on an arbitrary
-      type, and the page takes a finite alphabet. The declaration of the prefix
-      relation on lists is not in this checkout.
+      set, then the two words are equal. The prefix relation is List.IsPrefix,
+      of the core library of Lean: a list is a prefix of another if the second
+      is the first followed by some list, as on the page. The declaration
+      applies to lists on an arbitrary type, and the page takes a finite
+      alphabet.
     checked: 2026-12-25
 
 def:uniquely-decodable:
@@ -27,7 +29,7 @@ def:uniquely-decodable:
 
 lem:uniquely-decodable-no-empty:
   - decl: InformationTheory.IsUniquelyDecodable.epsilon_notMem
-    match: same
+    match: general
     note: >-
       A uniquely decodable set of lists on an arbitrary type does not contain
       the empty word. The page takes a finite alphabet. The argument compares
@@ -37,7 +39,7 @@ lem:uniquely-decodable-no-empty:
 
 thm:prefix-free-uniquely-decodable:
   - decl: InformationTheory.IsPrefixFree.isUniquelyDecodable
-    match: same
+    match: general
     note: >-
       A prefix-free set of lists that does not contain the empty word is
       uniquely decodable. Both predicates apply to an arbitrary type, and the
@@ -69,8 +71,8 @@ thm:kraft:
       nonnegative family is summable and the infinite sum is that least upper
       bound; the infinite sum of a family that is not summable is 0. The page
       does not state summability apart. The finite bound is deduced from the
-      inequality for a finite uniquely decodable code, after the set whose only
-      word is the empty word. The page counts extensions of one fixed length
+      inequality for a finite uniquely decodable code, once the code whose
+      only word is the empty word has been treated apart. The page counts extensions of one fixed length
       and does not use unique decodability. No converse, giving a code with
       prescribed lengths, is stated.
     checked: 2026-12-25
@@ -119,15 +121,14 @@ prop:hamming-metric:
       - hammingDist_eq_zero
     match: same
     note: >-
-      Nonnegativity is the order on the natural numbers, which is the codomain.
-      Symmetry is hammingDist_comm, and the triangle inequality is
+      Nonnegativity is the order on the natural numbers, which is the
+      codomain. Symmetry is hammingDist_comm, and the triangle inequality is
       hammingDist_triangle. The distance is zero if and only if the tuples
       agree: one direction is eq_of_hammingDist_eq_zero, the converse uses
-      hammingDist_self, and hammingDist_eq_zero is the equivalence. The index
-      set is an arbitrary finite product, and Lean assumes decidable equality
-      in each factor, which the page does not assume. Rearrangements of the
-      triangle inequality, and the bound by the number of indices, are not
-      stated on the page.
+      hammingDist_self, and hammingDist_eq_zero is the equivalence. The tuples
+      belong to the product of a family of types, possibly different, over a
+      finite index type, as on the page. Lean assumes decidable equality in
+      each factor, which the page does not assume.
     checked: 2026-12-25
 
 def:hamming-weight:
