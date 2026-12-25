@@ -839,12 +839,12 @@ lem:obtuse-vectors:
     checked: 2026-12-25
 
 thm:root-system-bases-exist:
-  - decl: [IsAddIndecomposable.baseOf, RootPairing.linearIndepOn_root_baseOf, RootPairing.eq_baseOf_iff, RootPairing.Base.mk', RootPairing.nonempty_base]
+  - decl: [RootPairing.linearIndepOn_root_baseOf, RootPairing.eq_baseOf_iff, RootPairing.Base.mk', RootPairing.nonempty_base]
     match: partial
     note: >-
-      baseOf is the set of the page, for an additive map f from M to ℚ. For reduced root systems
-      over a field of characteristic 0 a base exists. Part (2) is stated for the function f with
-      the value 1 on the base.
+      In these declarations baseOf is the set of the page, for an additive map f from M to ℚ. For
+      reduced root systems over a field of characteristic 0 a base exists. Part (2) is stated for
+      the function f with the value 1 on the base.
     checked: 2026-12-25
   - decl: RootPairing.exists_base_indivisible_forall_pos_iff
     source: tauceti

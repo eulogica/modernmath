@@ -11683,6 +11683,123 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CartanMatrix.A",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Cartan/Basic.lean",
+  "kind": "def",
+  "line": 128,
+  "labels": [
+   "ex:classical-cartan-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CartanMatrix.B",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Cartan/Basic.lean",
+  "kind": "def",
+  "line": 135,
+  "labels": [
+   "ex:classical-cartan-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CartanMatrix.B_transpose",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Cartan/Basic.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "ex:classical-cartan-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CartanMatrix.B_two",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Cartan/Basic.lean",
+  "kind": "theorem",
+  "line": 253,
+  "labels": [
+   "ex:classical-cartan-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CartanMatrix.C",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Cartan/Basic.lean",
+  "kind": "def",
+  "line": 144,
+  "labels": [
+   "ex:classical-cartan-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CartanMatrix.C_two",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Cartan/Basic.lean",
+  "kind": "theorem",
+  "line": 256,
+  "labels": [
+   "ex:classical-cartan-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CartanMatrix.D",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Cartan/Basic.lean",
+  "kind": "def",
+  "line": 157,
+  "labels": [
+   "ex:classical-cartan-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CartanMatrix.D_three'",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Cartan/Basic.lean",
+  "kind": "theorem",
+  "line": 263,
+  "labels": [
+   "ex:classical-cartan-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CartanMatrix.D_two",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Cartan/Basic.lean",
+  "kind": "theorem",
+  "line": 250,
+  "labels": [
+   "ex:classical-cartan-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.AB4",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Abelian/GrothendieckAxioms/Basic.lean",
@@ -27079,6 +27196,268 @@
   "line": 118,
   "labels": [
    "def:levi-civita-connection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CoxeterMatrix",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Coxeter/Matrix.lean",
+  "kind": "structure",
+  "line": 68,
+  "labels": [
+   "def:coxeter-bilinear-form",
+   "def:coxeter-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CoxeterMatrix.Group",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Coxeter/Basic.lean",
+  "kind": "abbrev",
+  "line": 108,
+  "labels": [
+   "def:coxeter-bilinear-form",
+   "def:coxeter-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CoxeterSystem",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Coxeter/Basic.lean",
+  "kind": "structure",
+  "line": 156,
+  "labels": [
+   "def:coxeter-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CoxeterSystem.IsLeftInversion",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Coxeter/Inversion.lean",
+  "kind": "def",
+  "line": 131,
+  "labels": [
+   "def:coxeter-reflections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CoxeterSystem.IsReduced.nodup_leftInvSeq",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Coxeter/Inversion.lean",
+  "kind": "theorem",
+  "line": 445,
+  "labels": [
+   "thm:strong-exchange"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CoxeterSystem.IsReflection",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Coxeter/Inversion.lean",
+  "kind": "def",
+  "line": 66,
+  "labels": [
+   "def:coxeter-reflections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CoxeterSystem.IsReflection.length_mul_right_ne",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Coxeter/Inversion.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "thm:strong-exchange"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CoxeterSystem.ext_simple",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Coxeter/Basic.lean",
+  "kind": "theorem",
+  "line": 297,
+  "labels": [
+   "prop:coxeter-sign"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CoxeterSystem.getD_leftInvSeq_mul_wordProd",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Coxeter/Inversion.lean",
+  "kind": "theorem",
+  "line": 360,
+  "labels": [
+   "thm:strong-exchange"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CoxeterSystem.getElem_leftInvSeq",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Coxeter/Inversion.lean",
+  "kind": "lemma",
+  "line": 292,
+  "labels": [
+   "def:coxeter-reflections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CoxeterSystem.isLeftInversion_of_mem_leftInvSeq",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Coxeter/Inversion.lean",
+  "kind": "theorem",
+  "line": 384,
+  "labels": [
+   "thm:strong-exchange"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CoxeterSystem.leftInvSeq",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Coxeter/Inversion.lean",
+  "kind": "def",
+  "line": 199,
+  "labels": [
+   "def:coxeter-reflections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CoxeterSystem.lengthParity",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Coxeter/Length.lean",
+  "kind": "def",
+  "line": 128,
+  "labels": [
+   "prop:coxeter-sign"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CoxeterSystem.lengthParity_eq_ofAdd_length",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Coxeter/Length.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "prop:coxeter-sign"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CoxeterSystem.lengthParity_simple",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Coxeter/Length.lean",
+  "kind": "theorem",
+  "line": 132,
+  "labels": [
+   "prop:coxeter-sign"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CoxeterSystem.length_mul_simple",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Coxeter/Length.lean",
+  "kind": "theorem",
+  "line": 178,
+  "labels": [
+   "prop:coxeter-sign"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CoxeterSystem.length_simple_mul",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Coxeter/Length.lean",
+  "kind": "theorem",
+  "line": 185,
+  "labels": [
+   "prop:coxeter-sign"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CoxeterSystem.lift",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Coxeter/Basic.lean",
+  "kind": "def",
+  "line": 326,
+  "labels": [
+   "prop:coxeter-sign"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CoxeterSystem.lift_apply_simple",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Coxeter/Basic.lean",
+  "kind": "theorem",
+  "line": 340,
+  "labels": [
+   "prop:coxeter-sign"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CoxeterSystem.simple",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Coxeter/Basic.lean",
+  "kind": "def",
+  "line": 189,
+  "labels": [
+   "def:coxeter-system"
   ],
   "sha256": null,
   "group": 2,
@@ -58182,6 +58561,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsCoxeterGroup",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Coxeter/Basic.lean",
+  "kind": "class",
+  "line": 161,
+  "labels": [
+   "def:coxeter-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsCyclic.card_orderOf_eq_totient",
   "source": "mathlib",
   "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic.lean",
@@ -70019,6 +70411,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LinearMap.BilinForm.linearIndependent_of_pairwise_le_zero",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/QuadraticForm/Dual.lean",
+  "kind": "lemma",
+  "line": 162,
+  "labels": [
+   "lem:obtuse-vectors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LinearMap.BilinForm.nondegenerate_iff_det_ne_zero",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Matrix/BilinearForm.lean",
@@ -70236,6 +70641,59 @@
   "line": 250,
   "labels": [
    "cor:spectral-invariants"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsReflective.coroot",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/OfBilinear.lean",
+  "kind": "def",
+  "line": 62,
+  "labels": [
+   "thm:euclidean-root-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsReflective.coroot_apply_self",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/OfBilinear.lean",
+  "kind": "lemma",
+  "line": 85,
+  "labels": [
+   "thm:euclidean-root-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsReflective.isOrthogonal_reflection",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/OfBilinear.lean",
+  "kind": "lemma",
+  "line": 88,
+  "labels": [
+   "prop:linear-reflections",
+   "thm:euclidean-root-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.IsReflective.reflective_reflection",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/OfBilinear.lean",
+  "kind": "lemma",
+  "line": 99,
+  "labels": [
+   "thm:euclidean-root-systems"
   ],
   "sha256": null,
   "group": 2,
@@ -74632,6 +75090,32 @@
   "line": 138,
   "labels": [
    "def:elliptic-parabolic-hyperbolic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsFiniteCartan.det_pos",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Cartan/Basic.lean",
+  "kind": "lemma",
+  "line": 700,
+  "labels": [
+   "prop:root-system-cartan-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.IsFiniteCartan.mul_lt_four",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Matrix/Cartan/Basic.lean",
+  "kind": "lemma",
+  "line": 747,
+  "labels": [
+   "prop:root-system-cartan-matrix"
   ],
   "sha256": null,
   "group": 2,
@@ -85367,6 +85851,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.Dual.eq_of_preReflection_mapsTo",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Reflection.lean",
+  "kind": "lemma",
+  "line": 339,
+  "labels": [
+   "lem:unique-reflection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Module.Dual.exists_continuous_extension_of_le_seminorm",
   "source": "mathlib",
   "file": "Mathlib/Analysis/LocallyConvex/HahnBanach.lean",
@@ -86117,6 +86614,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.involutive_reflection",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Reflection.lean",
+  "kind": "lemma",
+  "line": 108,
+  "labels": [
+   "prop:linear-reflections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Module.nonempty_linearEquiv_iff_rank_eq",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Dimension/Free.lean",
@@ -86124,6 +86634,19 @@
   "line": 240,
   "labels": [
    "thm:classification-by-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.preReflection",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Reflection.lean",
+  "kind": "def",
+  "line": 66,
+  "labels": [
+   "def:linear-reflection"
   ],
   "sha256": null,
   "group": 2,
@@ -86151,6 +86674,45 @@
   "labels": [
    "def:dimension",
    "def:field-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.reflection",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Reflection.lean",
+  "kind": "def",
+  "line": 96,
+  "labels": [
+   "def:linear-reflection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.reflection_apply",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Reflection.lean",
+  "kind": "lemma",
+  "line": 99,
+  "labels": [
+   "def:linear-reflection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.reflection_apply_self",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Reflection.lean",
+  "kind": "lemma",
+  "line": 104,
+  "labels": [
+   "prop:linear-reflections"
   ],
   "sha256": null,
   "group": 2,
@@ -110625,6 +111187,1232 @@
   "line": 320,
   "labels": [
    "prop:determinant-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootDatum",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Defs.lean",
+  "kind": "abbrev",
+  "line": 110,
+  "labels": [
+   "def:root-pairing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Defs.lean",
+  "kind": "structure",
+  "line": 80,
+  "labels": [
+   "def:root-pairing",
+   "def:root-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.Aut",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Hom.lean",
+  "kind": "abbrev",
+  "line": 566,
+  "labels": [
+   "def:root-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.Base",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Base.lean",
+  "kind": "structure",
+  "line": 68,
+  "labels": [
+   "def:root-system-base"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.Base.IsPos",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Base.lean",
+  "kind": "def",
+  "line": 619,
+  "labels": [
+   "def:root-system-base"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.Base.IsPos.exists_mem_support_pos_pairingIn",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Base.lean",
+  "kind": "lemma",
+  "line": 663,
+  "labels": [
+   "prop:simple-roots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.Base.IsPos.reflectionPerm",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Base.lean",
+  "kind": "lemma",
+  "line": 721,
+  "labels": [
+   "prop:simple-reflection-positive-roots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.Base.IsPos.sub",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Base.lean",
+  "kind": "lemma",
+  "line": 656,
+  "labels": [
+   "prop:simple-roots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.Base.cartanMatrix",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/CartanMatrix.lean",
+  "kind": "abbrev",
+  "line": 108,
+  "labels": [
+   "def:root-system-cartan-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.Base.cartanMatrixIn_def",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/CartanMatrix.lean",
+  "kind": "lemma",
+  "line": 57,
+  "labels": [
+   "def:root-system-cartan-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.Base.cartanMatrix_apply_eq_zero_iff_symm",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/CartanMatrix.lean",
+  "kind": "lemma",
+  "line": 125,
+  "labels": [
+   "prop:root-system-cartan-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.Base.cartanMatrix_apply_same",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/CartanMatrix.lean",
+  "kind": "lemma",
+  "line": 114,
+  "labels": [
+   "prop:root-system-cartan-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.Base.cartanMatrix_isFiniteCartan",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/CartanMatrix.lean",
+  "kind": "lemma",
+  "line": 417,
+  "labels": [
+   "prop:root-system-cartan-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.Base.cartanMatrix_isIndecomposable",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/CartanMatrix.lean",
+  "kind": "lemma",
+  "line": 400,
+  "labels": [
+   "prop:irreducible-root-system-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.Base.cartanMatrix_mem_of_ne",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/CartanMatrix.lean",
+  "kind": "lemma",
+  "line": 137,
+  "labels": [
+   "prop:root-system-cartan-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.Base.cartanMatrix_mul_diagonal_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/CartanMatrix.lean",
+  "kind": "lemma",
+  "line": 181,
+  "labels": [
+   "prop:root-system-cartan-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.Base.equivOfCartanMatrixEq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/CartanMatrix.lean",
+  "kind": "def",
+  "line": 364,
+  "labels": [
+   "thm:cartan-matrix-determines-root-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.Base.exists_cartanMatrix_mul_diagonal_posDef",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/CartanMatrix.lean",
+  "kind": "lemma",
+  "line": 192,
+  "labels": [
+   "prop:root-system-cartan-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.Base.exists_eq_sum_and_forall_sum_mem_of_isPos",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Base.lean",
+  "kind": "lemma",
+  "line": 752,
+  "labels": [
+   "prop:simple-roots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.Base.flip",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Base.lean",
+  "kind": "def",
+  "line": 173,
+  "labels": [
+   "prop:dual-base"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.Base.height",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Base.lean",
+  "kind": "def",
+  "line": 540,
+  "labels": [
+   "def:root-system-base"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.Base.map_equiv_cartanMatrix",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/CartanMatrix.lean",
+  "kind": "lemma",
+  "line": 386,
+  "labels": [
+   "prop:root-system-cartan-matrix",
+   "thm:cartan-matrix-determines-root-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.Base.mk'",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/BaseExists.lean",
+  "kind": "def",
+  "line": 311,
+  "labels": [
+   "prop:dual-base",
+   "thm:root-system-bases-exist"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.Base.pairingIn_le_zero_of_ne",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Base.lean",
+  "kind": "lemma",
+  "line": 416,
+  "labels": [
+   "prop:simple-roots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.Base.sub_notMem_range_root",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Base.lean",
+  "kind": "lemma",
+  "line": 394,
+  "labels": [
+   "prop:simple-roots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.Base.toWeightBasis",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Base.lean",
+  "kind": "def",
+  "line": 441,
+  "labels": [
+   "def:root-system-base"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.Equiv",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Hom.lean",
+  "kind": "structure",
+  "line": 272,
+  "labels": [
+   "def:root-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.Equiv.coroot'_weightEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Hom.lean",
+  "kind": "lemma",
+  "line": 527,
+  "labels": [
+   "prop:root-system-coroots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.Equiv.mk'",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Hom.lean",
+  "kind": "def",
+  "line": 499,
+  "labels": [
+   "prop:root-system-coroots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.Equiv.weightEquiv_symm_conj_reflection",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Hom.lean",
+  "kind": "lemma",
+  "line": 551,
+  "labels": [
+   "prop:root-system-coroots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.InvariantForm.apply_eq_or",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Finite/Lemmas.lean",
+  "kind": "lemma",
+  "line": 340,
+  "labels": [
+   "thm:root-lengths"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.InvariantForm.exists_apply_eq_or",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Finite/Lemmas.lean",
+  "kind": "lemma",
+  "line": 354,
+  "labels": [
+   "thm:root-lengths"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.InvariantForm.pairing_mul_eq_pairing_mul_swap",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/RootPositive.lean",
+  "kind": "lemma",
+  "line": 73,
+  "labels": [
+   "thm:two-roots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.InvariantForm.two_mul_apply_root_root",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/RootPositive.lean",
+  "kind": "lemma",
+  "line": 66,
+  "labels": [
+   "thm:euclidean-root-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.IsCrystallographic",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/IsValuedIn.lean",
+  "kind": "abbrev",
+  "line": 58,
+  "labels": [
+   "def:root-pairing",
+   "def:root-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.IsIrreducible",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Irreducible.lean",
+  "kind": "class",
+  "line": 151,
+  "labels": [
+   "def:irreducible-root-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.IsIrreducible.mk'",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Irreducible.lean",
+  "kind": "lemma",
+  "line": 222,
+  "labels": [
+   "prop:irreducible-root-system-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.IsReduced",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Reduced.lean",
+  "kind": "class",
+  "line": 49,
+  "labels": [
+   "def:root-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.IsRootSystem",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Defs.lean",
+  "kind": "class",
+  "line": 119,
+  "labels": [
+   "def:root-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.IsRootSystem.ext",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Basic.lean",
+  "kind": "lemma",
+  "line": 196,
+  "labels": [
+   "prop:root-pairings-root-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.RootForm",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Finite/CanonicalBilinear.lean",
+  "kind": "def",
+  "line": 87,
+  "labels": [
+   "thm:root-system-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.RootFormIn",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Finite/CanonicalBilinear.lean",
+  "kind": "def",
+  "line": 223,
+  "labels": [
+   "thm:root-system-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.algebraMap_rootFormIn",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Finite/CanonicalBilinear.lean",
+  "kind": "lemma",
+  "line": 233,
+  "labels": [
+   "thm:root-system-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.chainBotCoeff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Chain.lean",
+  "kind": "def",
+  "line": 120,
+  "labels": [
+   "prop:root-strings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.chainBotCoeff_add_chainTopCoeff_le_three",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Chain.lean",
+  "kind": "lemma",
+  "line": 475,
+  "labels": [
+   "prop:root-strings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.chainBotCoeff_sub_chainTopCoeff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Chain.lean",
+  "kind": "lemma",
+  "line": 405,
+  "labels": [
+   "prop:root-strings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.chainTopCoeff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Chain.lean",
+  "kind": "def",
+  "line": 110,
+  "labels": [
+   "prop:root-strings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.coreflection_apply_coroot",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Defs.lean",
+  "kind": "lemma",
+  "line": 320,
+  "labels": [
+   "prop:root-system-coroots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.coreflection_eq_flip_reflection",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Defs.lean",
+  "kind": "lemma",
+  "line": 352,
+  "labels": [
+   "prop:dual-root-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.coroot_eq_neg_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Defs.lean",
+  "kind": "lemma",
+  "line": 436,
+  "labels": [
+   "prop:root-system-coroots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.coroot_mem_or_neg_mem_closure_of_root",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/BaseExists.lean",
+  "kind": "lemma",
+  "line": 278,
+  "labels": [
+   "prop:dual-base"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.coroot_reflectionPerm",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Defs.lean",
+  "kind": "lemma",
+  "line": 307,
+  "labels": [
+   "prop:root-system-coroots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.coxeterWeightIn_mem_set_of_isCrystallographic",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Finite/Lemmas.lean",
+  "kind": "lemma",
+  "line": 74,
+  "labels": [
+   "thm:two-roots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.eq_baseOf_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/BaseExists.lean",
+  "kind": "lemma",
+  "line": 185,
+  "labels": [
+   "thm:root-system-bases-exist"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.eq_zero_iff_forall_coroot'_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Irreducible.lean",
+  "kind": "lemma",
+  "line": 70,
+  "labels": [
+   "thm:root-system-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.ext",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Basic.lean",
+  "kind": "lemma",
+  "line": 98,
+  "labels": [
+   "prop:root-pairings-root-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.finrank_rootSpanIn",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/IsValuedIn.lean",
+  "kind": "lemma",
+  "line": 347,
+  "labels": [
+   "thm:root-system-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.flip",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Defs.lean",
+  "kind": "def",
+  "line": 128,
+  "labels": [
+   "prop:dual-root-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.flip_flip",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Defs.lean",
+  "kind": "lemma",
+  "line": 138,
+  "labels": [
+   "prop:dual-root-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.instFlipIsReduced",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Reduced.lean",
+  "kind": "instance",
+  "line": 201,
+  "labels": [
+   "prop:dual-root-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.isIrreducible_iff_invtRootSubmodule",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Irreducible.lean",
+  "kind": "lemma",
+  "line": 236,
+  "labels": [
+   "prop:irreducible-root-system-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.isRootSystem_mk''",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Basic.lean",
+  "kind": "lemma",
+  "line": 272,
+  "labels": [
+   "prop:root-pairings-root-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.linearIndepOn_root_baseOf",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/BaseExists.lean",
+  "kind": "lemma",
+  "line": 117,
+  "labels": [
+   "thm:root-system-bases-exist"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.linearIndependent_iff_coxeterWeightIn_ne_four",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Reduced.lean",
+  "kind": "lemma",
+  "line": 271,
+  "labels": [
+   "thm:two-roots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.mk''",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Basic.lean",
+  "kind": "def",
+  "line": 263,
+  "labels": [
+   "prop:root-pairings-root-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.neg_root_mem",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Defs.lean",
+  "kind": "lemma",
+  "line": 453,
+  "labels": [
+   "prop:root-system-coroots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.nonempty_base",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/BaseExists.lean",
+  "kind": "lemma",
+  "line": 322,
+  "labels": [
+   "thm:root-system-bases-exist"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.ofBilinear",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/OfBilinear.lean",
+  "kind": "def",
+  "line": 122,
+  "labels": [
+   "thm:euclidean-root-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.pairingIn_eq_zero_of_add_notMem_of_sub_notMem",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Finite/Lemmas.lean",
+  "kind": "lemma",
+  "line": 231,
+  "labels": [
+   "cor:root-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.pairingIn_pairingIn_mem_set_of_isCrystallographic",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Finite/Lemmas.lean",
+  "kind": "lemma",
+  "line": 91,
+  "labels": [
+   "thm:two-roots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.pairing_eq_zero_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Defs.lean",
+  "kind": "lemma",
+  "line": 634,
+  "labels": [
+   "thm:two-roots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.posRootForm_rootFormIn_posDef",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Finite/Nondegenerate.lean",
+  "kind": "lemma",
+  "line": 209,
+  "labels": [
+   "thm:root-system-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.range_weylGroupToPerm",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/WeylGroup.lean",
+  "kind": "lemma",
+  "line": 131,
+  "labels": [
+   "prop:root-system-weyl-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.range_weylGroup_weightHom",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/WeylGroup.lean",
+  "kind": "lemma",
+  "line": 118,
+  "labels": [
+   "def:root-system-weyl-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.restrictScalars",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/BaseChange.lean",
+  "kind": "abbrev",
+  "line": 126,
+  "labels": [
+   "thm:euclidean-root-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.restrictScalars'",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/BaseChange.lean",
+  "kind": "def",
+  "line": 71,
+  "labels": [
+   "prop:root-pairings-root-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.restrictScalarsRat",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/BaseChange.lean",
+  "kind": "abbrev",
+  "line": 132,
+  "labels": [
+   "thm:root-system-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.rootForm_anisotropic",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Finite/Nondegenerate.lean",
+  "kind": "lemma",
+  "line": 437,
+  "labels": [
+   "thm:euclidean-root-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.rootForm_apply_apply",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Finite/CanonicalBilinear.lean",
+  "kind": "lemma",
+  "line": 94,
+  "labels": [
+   "thm:root-system-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.rootForm_nondegenerate",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Finite/Nondegenerate.lean",
+  "kind": "lemma",
+  "line": 262,
+  "labels": [
+   "thm:root-system-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.rootForm_reflection_reflection_apply",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Finite/CanonicalBilinear.lean",
+  "kind": "lemma",
+  "line": 143,
+  "labels": [
+   "thm:root-system-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.rootForm_self_smul_coroot",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Finite/CanonicalBilinear.lean",
+  "kind": "lemma",
+  "line": 294,
+  "labels": [
+   "thm:root-system-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.rootForm_symmetric",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Finite/CanonicalBilinear.lean",
+  "kind": "lemma",
+  "line": 138,
+  "labels": [
+   "thm:root-system-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.rootSpan_eq_top_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Finite/Nondegenerate.lean",
+  "kind": "lemma",
+  "line": 355,
+  "labels": [
+   "thm:root-system-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.root_add_root_mem_of_pairingIn_neg",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Finite/Lemmas.lean",
+  "kind": "lemma",
+  "line": 224,
+  "labels": [
+   "cor:root-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.root_add_zsmul_mem_range_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Chain.lean",
+  "kind": "lemma",
+  "line": 186,
+  "labels": [
+   "prop:root-strings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.root_eq_neg_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Defs.lean",
+  "kind": "lemma",
+  "line": 429,
+  "labels": [
+   "prop:root-system-coroots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.root_sub_root_mem_of_pairingIn_pos",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Finite/Lemmas.lean",
+  "kind": "lemma",
+  "line": 183,
+  "labels": [
+   "cor:root-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.smul_coroot_eq_of_root_eq_smul",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Defs.lean",
+  "kind": "lemma",
+  "line": 462,
+  "labels": [
+   "prop:root-system-coroots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.span_orbit_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Irreducible.lean",
+  "kind": "lemma",
+  "line": 261,
+  "labels": [
+   "thm:root-lengths"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.toLinearMap_apply_apply_Polarization",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Finite/CanonicalBilinear.lean",
+  "kind": "lemma",
+  "line": 102,
+  "labels": [
+   "thm:root-system-canonical-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.weylGroup",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/WeylGroup.lean",
+  "kind": "def",
+  "line": 58,
+  "labels": [
+   "def:root-system-weyl-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.weylGroupToPerm",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/WeylGroup.lean",
+  "kind": "abbrev",
+  "line": 129,
+  "labels": [
+   "prop:root-system-weyl-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RootPairing.zero_lt_pairingIn_iff'",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/RootSystem/Finite/CanonicalBilinear.lean",
+  "kind": "lemma",
+  "line": 393,
+  "labels": [
+   "thm:two-roots"
   ],
   "sha256": null,
   "group": 2,
@@ -164598,6 +166386,582 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "CoxeterMatrix.dihedralCoeff",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/Geometric/RankTwo.lean",
+  "kind": "def",
+  "line": 50,
+  "labels": [
+   "lem:coxeter-rank-two"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterMatrix.dihedralCoeff_eq_sin_div",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/Geometric/RankTwo.lean",
+  "kind": "theorem",
+  "line": 82,
+  "labels": [
+   "lem:coxeter-rank-two"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterMatrix.dihedralCoeff_nonneg",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/Geometric/RankTwo.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "lem:coxeter-rank-two"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterMatrix.dihedralCoeff_of_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/Geometric/RankTwo.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "lem:coxeter-rank-two"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterMatrix.geometricForm",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/Geometric/Basic.lean",
+  "kind": "def",
+  "line": 137,
+  "labels": [
+   "def:coxeter-bilinear-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterMatrix.geometricForm_single_single",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/Geometric/Basic.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "def:coxeter-bilinear-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterMatrix.geometricReflection",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/Geometric/Basic.lean",
+  "kind": "def",
+  "line": 189,
+  "labels": [
+   "def:coxeter-bilinear-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterMatrix.geometricReflection_apply",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/Geometric/Basic.lean",
+  "kind": "theorem",
+  "line": 196,
+  "labels": [
+   "def:coxeter-bilinear-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterSystem.BraidEquivalent",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/BraidEquivalence.lean",
+  "kind": "def",
+  "line": 63,
+  "labels": [
+   "def:exchange-condition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterSystem.IsBraidMove",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/BraidEquivalence.lean",
+  "kind": "inductive",
+  "line": 56,
+  "labels": [
+   "def:exchange-condition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterSystem.deletionCondition",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/StrongExchange.lean",
+  "kind": "theorem",
+  "line": 527,
+  "labels": [
+   "cor:coxeter-deletion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterSystem.exchangeCondition_right",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/StrongExchange.lean",
+  "kind": "theorem",
+  "line": 467,
+  "labels": [
+   "thm:exchange-characterisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterSystem.existsUnique_isMinimalCosetRep_mul",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/Parabolic/Basic.lean",
+  "kind": "theorem",
+  "line": 415,
+  "labels": [
+   "thm:parabolic-subgroups-coxeter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterSystem.exists_isReduced_sublist",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/StrongExchange.lean",
+  "kind": "theorem",
+  "line": 569,
+  "labels": [
+   "cor:coxeter-deletion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterSystem.exists_isReduced_wordProd_eq_of_mem_parabolic",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/Parabolic/Basic.lean",
+  "kind": "theorem",
+  "line": 214,
+  "labels": [
+   "thm:parabolic-subgroups-coxeter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterSystem.finite_iff_geometricForm_posDef",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/Geometric/Finite.lean",
+  "kind": "theorem",
+  "line": 340,
+  "labels": [
+   "thm:finite-coxeter-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterSystem.geometricForm_geometricRepresentation",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/Geometric/Basic.lean",
+  "kind": "theorem",
+  "line": 526,
+  "labels": [
+   "prop:coxeter-geometric-representation",
+   "thm:finite-coxeter-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterSystem.geometricForm_self_of_mem_geometricRoots",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/Geometric/Sign.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "prop:coxeter-roots-reflections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterSystem.geometricReflection_pos_of_mem_geometricRoots",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/Geometric/Sign.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "prop:coxeter-roots-reflections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterSystem.geometricRepresentation",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/Geometric/Basic.lean",
+  "kind": "def",
+  "line": 508,
+  "labels": [
+   "prop:coxeter-geometric-representation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterSystem.geometricRepresentation_alternatingWord",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/Geometric/RankTwo.lean",
+  "kind": "theorem",
+  "line": 118,
+  "labels": [
+   "lem:coxeter-rank-two"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterSystem.geometricRepresentation_injective",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/Geometric/Sign.lean",
+  "kind": "theorem",
+  "line": 117,
+  "labels": [
+   "cor:coxeter-faithful",
+   "thm:finite-coxeter-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterSystem.geometricRepresentation_simple",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/Geometric/Basic.lean",
+  "kind": "theorem",
+  "line": 514,
+  "labels": [
+   "prop:coxeter-geometric-representation",
+   "thm:finite-coxeter-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterSystem.geometricRepresentation_single_neg_iff",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/Geometric/Sign.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "thm:coxeter-root-signs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterSystem.geometricRepresentation_single_pos_iff",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/Geometric/Sign.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "thm:coxeter-root-signs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterSystem.geometricRoots",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/Geometric/Sign.lean",
+  "kind": "def",
+  "line": 129,
+  "labels": [
+   "prop:coxeter-roots-reflections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterSystem.isReduced_alternatingWord",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/Matsumoto.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "lem:dihedral-words"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterSystem.length_mul_of_isMinimalCosetRep",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/Parabolic/Basic.lean",
+  "kind": "theorem",
+  "line": 349,
+  "labels": [
+   "thm:parabolic-subgroups-coxeter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterSystem.length_ofExchange",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/ExchangeCondition.lean",
+  "kind": "theorem",
+  "line": 430,
+  "labels": [
+   "thm:exchange-characterisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterSystem.length_parabolicHom",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/Restriction.lean",
+  "kind": "theorem",
+  "line": 141,
+  "labels": [
+   "thm:parabolic-subgroups-coxeter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterSystem.mem_leftInvSeq_iff_isLeftInversion",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/StrongExchange.lean",
+  "kind": "theorem",
+  "line": 424,
+  "labels": [
+   "thm:strong-exchange"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterSystem.ofExchange",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/ExchangeCondition.lean",
+  "kind": "def",
+  "line": 395,
+  "labels": [
+   "thm:exchange-characterisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterSystem.orderOf_simple_mul_simple",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/Geometric/Basic.lean",
+  "kind": "theorem",
+  "line": 554,
+  "labels": [
+   "lem:coxeter-rank-two",
+   "prop:coxeter-geometric-representation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterSystem.parabolic",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/Parabolic/Basic.lean",
+  "kind": "def",
+  "line": 129,
+  "labels": [
+   "thm:parabolic-subgroups-coxeter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterSystem.parabolicHom_injective",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/Restriction.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "thm:parabolic-subgroups-coxeter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterSystem.parabolicProdComplMulEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/Product.lean",
+  "kind": "def",
+  "line": 157,
+  "labels": [
+   "thm:parabolic-subgroups-coxeter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterSystem.pos_or_neg_of_mem_geometricRoots",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/Geometric/Sign.lean",
+  "kind": "theorem",
+  "line": 173,
+  "labels": [
+   "prop:coxeter-roots-reflections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterSystem.range_parabolicHom",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/Restriction.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "thm:parabolic-subgroups-coxeter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterSystem.rankTwo_nonnegative",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/Geometric/RankTwo.lean",
+  "kind": "theorem",
+  "line": 144,
+  "labels": [
+   "lem:coxeter-rank-two"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterSystem.simple_injective",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/Geometric/Basic.lean",
+  "kind": "theorem",
+  "line": 560,
+  "labels": [
+   "prop:coxeter-geometric-representation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterSystem.simple_mem_parabolic_iff",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/Restriction.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "thm:parabolic-subgroups-coxeter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterSystem.simple_mem_parabolic_of_isReduced",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/Parabolic/Basic.lean",
+  "kind": "theorem",
+  "line": 243,
+  "labels": [
+   "thm:parabolic-subgroups-coxeter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterSystem.strongExchange",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/StrongExchange.lean",
+  "kind": "theorem",
+  "line": 433,
+  "labels": [
+   "thm:strong-exchange"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "CoxeterSystem.strongExchange_right",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/StrongExchange.lean",
+  "kind": "theorem",
+  "line": 442,
+  "labels": [
+   "thm:strong-exchange"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "DiffContOnCl.convexOn_log_iSup_norm_sphere",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/Annulus/ThreeCircles.lean",
@@ -166859,6 +169223,71 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Module.bilinForm_apply_reflection_right",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Reflection.lean",
+  "kind": "theorem",
+  "line": 335,
+  "labels": [
+   "prop:linear-reflections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.orderOf_reflection_mul_reflection_eq_four",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Reflection.lean",
+  "kind": "theorem",
+  "line": 269,
+  "labels": [
+   "thm:two-roots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.orderOf_reflection_mul_reflection_eq_six",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Reflection.lean",
+  "kind": "theorem",
+  "line": 283,
+  "labels": [
+   "thm:two-roots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.orderOf_reflection_mul_reflection_eq_three",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Reflection.lean",
+  "kind": "theorem",
+  "line": 257,
+  "labels": [
+   "thm:two-roots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.orderOf_reflection_mul_reflection_eq_two",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Reflection.lean",
+  "kind": "theorem",
+  "line": 246,
+  "labels": [
+   "thm:two-roots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MonoidAlgebra.isUnit_iff_exists_single",
   "source": "tauceti",
   "file": "TauCeti/Algebra/MonoidAlgebra/Units.lean",
@@ -167440,6 +169869,581 @@
   "line": 41,
   "labels": [
    "lem:reduction-modulo-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.Base.basedAut",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Weyl/BasedAut.lean",
+  "kind": "def",
+  "line": 101,
+  "labels": [
+   "thm:cartan-matrix-determines-root-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.Base.componentBase",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Component/Base.lean",
+  "kind": "def",
+  "line": 283,
+  "labels": [
+   "thm:root-system-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.Base.componentEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Component/Base.lean",
+  "kind": "def",
+  "line": 193,
+  "labels": [
+   "prop:irreducible-root-system-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.Base.diagramGraph_cartanMatrix_eq_comap",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Component/Base.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "prop:irreducible-root-system-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.Base.existsUnique_basedAut_of_cartanMatrix",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Weyl/BasedAut.lean",
+  "kind": "theorem",
+  "line": 233,
+  "labels": [
+   "thm:cartan-matrix-determines-root-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.Base.existsUnique_map_eq",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Weyl/Bases.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "cor:weyl-group-simply-transitive",
+   "prop:root-system-cartan-matrix",
+   "thm:weyl-group-simple-reflections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.Base.exists_mapsTo_posRoots",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Weyl/Bases.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "thm:weyl-group-simple-reflections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.Base.exists_weylGroupToPerm_eq_of_isSimplyLaced",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Weyl/Orbit/Basic.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "thm:root-lengths"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.Base.isComplement'_weylGroup_basedAut",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Weyl/BasedAut.lean",
+  "kind": "theorem",
+  "line": 213,
+  "labels": [
+   "thm:cartan-matrix-determines-root-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.Base.semidirectProductMulEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Weyl/BasedAut.lean",
+  "kind": "def",
+  "line": 251,
+  "labels": [
+   "thm:cartan-matrix-determines-root-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.Component",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Component/Basic.lean",
+  "kind": "abbrev",
+  "line": 97,
+  "labels": [
+   "thm:root-system-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.Equiv.indexHom_injective",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Weyl/Group.lean",
+  "kind": "theorem",
+  "line": 157,
+  "labels": [
+   "prop:root-system-weyl-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.InvariantForm.existsUnique_form_eq_smul",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/InvariantForm/UniqueScale.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "prop:invariant-forms-irreducible"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.RootPositiveForm.rootLength_weylGroupToPerm",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Weyl/Orbit/Basic.lean",
+  "kind": "theorem",
+  "line": 203,
+  "labels": [
+   "thm:root-lengths"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.baseChange",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/BaseChange/Basic.lean",
+  "kind": "def",
+  "line": 133,
+  "labels": [
+   "thm:euclidean-root-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.baseChange_pairing",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/BaseChange/Basic.lean",
+  "kind": "theorem",
+  "line": 185,
+  "labels": [
+   "thm:euclidean-root-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.coe_weylGroupFlipEquiv_apply",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Flip.lean",
+  "kind": "theorem",
+  "line": 370,
+  "labels": [
+   "prop:dual-root-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.componentPairing",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Component/Pairing.lean",
+  "kind": "def",
+  "line": 83,
+  "labels": [
+   "thm:root-system-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.componentSpace",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Component/Basic.lean",
+  "kind": "def",
+  "line": 107,
+  "labels": [
+   "thm:root-system-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.dominantChamber",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Chamber.lean",
+  "kind": "def",
+  "line": 173,
+  "labels": [
+   "thm:dominant-vectors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.exists_base_indivisible_forall_pos_iff",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Indivisible.lean",
+  "kind": "theorem",
+  "line": 365,
+  "labels": [
+   "thm:root-system-bases-exist"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.exists_isIndivisible_root_eq_or_eq_two_smul",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Indivisible.lean",
+  "kind": "theorem",
+  "line": 185,
+  "labels": [
+   "prop:root-system-coroots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.exists_wordProd_drop_apply_eq_and_wordProd_eraseIdx_eq_mul_ofIdx",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Inversions/StrongExchange.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "thm:weyl-group-length"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.finite_aut",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Weyl/Group.lean",
+  "kind": "theorem",
+  "line": 690,
+  "labels": [
+   "prop:root-system-weyl-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.finite_weylGroup",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Weyl/Group.lean",
+  "kind": "theorem",
+  "line": 747,
+  "labels": [
+   "prop:root-system-weyl-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.indivisible",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Indivisible.lean",
+  "kind": "def",
+  "line": 119,
+  "labels": [
+   "prop:indivisible-roots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.indivisible_coroot",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Indivisible.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "prop:indivisible-roots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.indivisible_root",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Indivisible.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "prop:indivisible-roots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.instIsReducedIndivisible",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Indivisible.lean",
+  "kind": "instance",
+  "line": 194,
+  "labels": [
+   "prop:indivisible-roots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.instIsRootSystemIndivisible",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Indivisible.lean",
+  "kind": "instance",
+  "line": 306,
+  "labels": [
+   "prop:indivisible-roots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.isInternal_componentSpace",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Component/Basic.lean",
+  "kind": "theorem",
+  "line": 207,
+  "labels": [
+   "thm:root-system-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.isIrreducible_componentPairing",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Component/Pairing.lean",
+  "kind": "instance",
+  "line": 158,
+  "labels": [
+   "thm:root-system-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.isIrreducible_iff_connected_nonorthogonalGraph",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Component/Basic.lean",
+  "kind": "theorem",
+  "line": 527,
+  "labels": [
+   "prop:irreducible-root-system-criteria",
+   "thm:root-system-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.isRootSystem_baseChange",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/BaseChange/Basic.lean",
+  "kind": "instance",
+  "line": 300,
+  "labels": [
+   "thm:euclidean-root-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.isRootSystem_componentPairing",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Component/Pairing.lean",
+  "kind": "instance",
+  "line": 147,
+  "labels": [
+   "thm:root-system-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.nonorthogonalGraph",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Component/Basic.lean",
+  "kind": "def",
+  "line": 79,
+  "labels": [
+   "thm:root-system-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.range_weylGroup_weightHom_indivisible",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Indivisible.lean",
+  "kind": "theorem",
+  "line": 260,
+  "labels": [
+   "prop:indivisible-roots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.reflection_eq_of_root_eq_smul",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/ProportionalRoot.lean",
+  "kind": "theorem",
+  "line": 32,
+  "labels": [
+   "prop:root-system-coroots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.rootForm_posDef",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/InvariantForm/UniqueScale.lean",
+  "kind": "lemma",
+  "line": 127,
+  "labels": [
+   "thm:euclidean-root-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.root_mem_or_neg_mem_closure_indivisible",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Indivisible.lean",
+  "kind": "theorem",
+  "line": 267,
+  "labels": [
+   "prop:indivisible-roots"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.weylGroupFlipEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Flip.lean",
+  "kind": "def",
+  "line": 358,
+  "labels": [
+   "prop:dual-root-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.weylGroupFlipEquiv_smul",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Flip.lean",
+  "kind": "theorem",
+  "line": 384,
+  "labels": [
+   "prop:dual-root-system"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.weylGroupToPerm_injective",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Weyl/Group.lean",
+  "kind": "theorem",
+  "line": 250,
+  "labels": [
+   "prop:root-system-weyl-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RootPairing.weylGroup_normal",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Weyl/Transport.lean",
+  "kind": "instance",
+  "line": 103,
+  "labels": [
+   "prop:root-system-weyl-group"
   ],
   "sha256": null,
   "group": 2,
@@ -170871,6 +173875,201 @@
   "line": 121,
   "labels": [
    "ex:integral-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.DynkinType.g2SimplyConnectedBase",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/G2/Basic.lean",
+  "kind": "def",
+  "line": 324,
+  "labels": [
+   "ex:rank-two-root-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.DynkinType.g2SimplyConnectedRootDatum",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/G2/Basic.lean",
+  "kind": "def",
+  "line": 204,
+  "labels": [
+   "ex:rank-two-root-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.DynkinType.hasCartanType_typeASimplyConnectedRootDatum",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/A/Basic.lean",
+  "kind": "theorem",
+  "line": 601,
+  "labels": [
+   "ex:classical-cartan-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.DynkinType.hasCartanType_typeBSimplyConnectedRootDatum",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/B/Datum.lean",
+  "kind": "theorem",
+  "line": 725,
+  "labels": [
+   "ex:classical-cartan-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.DynkinType.hasCartanType_typeCSimplyConnectedRootDatum",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/C/Datum.lean",
+  "kind": "theorem",
+  "line": 632,
+  "labels": [
+   "ex:classical-cartan-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.DynkinType.hasCartanType_typeDSimplyConnectedRootDatum",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/D/Basic.lean",
+  "kind": "theorem",
+  "line": 508,
+  "labels": [
+   "ex:classical-cartan-matrices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.DynkinType.typeASimplyConnectedBase",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/A/Basic.lean",
+  "kind": "def",
+  "line": 526,
+  "labels": [
+   "ex:classical-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.DynkinType.typeASimplyConnectedRootDatum",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/A/Basic.lean",
+  "kind": "def",
+  "line": 310,
+  "labels": [
+   "ex:classical-root-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.DynkinType.typeAWeylGroupEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Weyl/TypeA/Basic.lean",
+  "kind": "def",
+  "line": 112,
+  "labels": [
+   "ex:classical-root-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.DynkinType.typeBSimplyConnectedBase",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/B/Datum.lean",
+  "kind": "def",
+  "line": 690,
+  "labels": [
+   "ex:classical-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.DynkinType.typeBSimplyConnectedRootDatum",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/B/Datum.lean",
+  "kind": "def",
+  "line": 336,
+  "labels": [
+   "ex:classical-root-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.DynkinType.typeCSimplyConnectedBase",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/C/Datum.lean",
+  "kind": "def",
+  "line": 591,
+  "labels": [
+   "ex:classical-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.DynkinType.typeCSimplyConnectedRootDatum",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/C/Datum.lean",
+  "kind": "def",
+  "line": 341,
+  "labels": [
+   "ex:classical-root-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.DynkinType.typeDSimplyConnectedBase",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/D/Basic.lean",
+  "kind": "def",
+  "line": 397,
+  "labels": [
+   "ex:classical-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.DynkinType.typeDSimplyConnectedRootDatum",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/SimplyConnectedRootDatum/D/Basic.lean",
+  "kind": "def",
+  "line": 211,
+  "labels": [
+   "ex:classical-root-systems"
   ],
   "sha256": null,
   "group": 2,
@@ -184114,6 +187313,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.braidEquivalent_of_isReduced_wordProd_eq",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/Matsumoto.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "thm:coxeter-braid-moves"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.card_classes_alternatingGroupFourClassData",
   "source": "tauceti",
   "file": "TauCeti/RepresentationTheory/CharacterTable/Dixon/ClassData/Alternating/Four.lean",
@@ -184148,6 +187360,45 @@
   "line": 124,
   "labels": [
    "ex:frobenius-not-closed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.card_weylGroup_of_hasCartanType_A_two",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Weyl/Dihedral.lean",
+  "kind": "theorem",
+  "line": 141,
+  "labels": [
+   "ex:rank-two-root-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.card_weylGroup_of_hasCartanType_B_two",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Weyl/Dihedral.lean",
+  "kind": "theorem",
+  "line": 147,
+  "labels": [
+   "ex:rank-two-root-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.card_weylGroup_of_hasCartanType_G2",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Weyl/Dihedral.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "ex:rank-two-root-systems"
   ],
   "sha256": null,
   "group": 2,
@@ -184382,6 +187633,32 @@
   "line": 397,
   "labels": [
    "lem:karp"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.coxeterMatrixOfBase",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Coxeter/Matrix.lean",
+  "kind": "def",
+  "line": 324,
+  "labels": [
+   "thm:weyl-group-coxeter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.coxeterMatrixOfBase_apply",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Coxeter/Matrix.lean",
+  "kind": "lemma",
+  "line": 330,
+  "labels": [
+   "thm:weyl-group-coxeter"
   ],
   "sha256": null,
   "group": 2,
@@ -184755,6 +188032,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.eq_longestElement_iff_ncard_inversions",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/LongestElement.lean",
+  "kind": "theorem",
+  "line": 297,
+  "labels": [
+   "cor:weyl-group-simply-transitive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.eq_newtonianKernel_convolution_of_laplacian_eq_neg",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Potential.lean",
@@ -184762,6 +188052,19 @@
   "line": 507,
   "labels": [
    "prop:newtonian-potential-infinity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.eq_one_of_mapsTo_posRoots",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Inversions/StrongExchange.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "cor:weyl-group-simply-transitive"
   ],
   "sha256": null,
   "group": 2,
@@ -184880,6 +188183,19 @@
   "line": 383,
   "labels": [
    "lem:homology-compact-subset-manifold"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.existsUnique_mem_orbit_inter_dominantChamber",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/FundamentalDomain.lean",
+  "kind": "theorem",
+  "line": 241,
+  "labels": [
+   "thm:dominant-vectors"
   ],
   "sha256": null,
   "group": 2,
@@ -185361,6 +188677,19 @@
   "line": 684,
   "labels": [
    "ex:lebesgue-spine"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_mem_support_weylGroupToPerm_eq",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Weyl/Orbit/Basic.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "thm:weyl-group-simple-reflections"
   ],
   "sha256": null,
   "group": 2,
@@ -186241,6 +189570,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.hasCartanType_of_card_support_eq_two",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/RankTwo.lean",
+  "kind": "theorem",
+  "line": 353,
+  "labels": [
+   "ex:rank-two-root-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.hasDerivAt_single_of_differentiableAt",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Calculus/FDeriv/PartialDerivatives.lean",
@@ -186867,6 +190209,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.inversions",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Inversions/Basic.lean",
+  "kind": "def",
+  "line": 73,
+  "labels": [
+   "thm:weyl-group-length"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.inversions_longestElement",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/LongestElement.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "cor:weyl-group-simply-transitive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isAmenable_iff_forall_subsingleton_hochschildBimoduleCohomology_one",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Algebra/Amenable/Cohomology.lean",
@@ -187266,6 +190634,19 @@
   "line": 712,
   "labels": [
    "thm:hyperbolic-least-length"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isLeast_ncard_inversions",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Inversions/Length.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "thm:weyl-group-length"
   ],
   "sha256": null,
   "group": 2,
@@ -187808,6 +191189,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.length_weylCoxeterSystem_eq",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Coxeter/Presentation.lean",
+  "kind": "theorem",
+  "line": 196,
+  "labels": [
+   "thm:weyl-group-coxeter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.lie_mem_strictUpperTriangular",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Lie/GeneralLinear/Borel.lean",
@@ -187939,6 +191333,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.longestElement",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/LongestElement.lean",
+  "kind": "def",
+  "line": 199,
+  "labels": [
+   "cor:weyl-group-simply-transitive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.longestElement_sq",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/LongestElement.lean",
+  "kind": "theorem",
+  "line": 240,
+  "labels": [
+   "cor:weyl-group-simply-transitive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.lowerSemicontinuous_norm_rpow_comp_toWeakSpace_symm",
   "source": "tauceti",
   "file": "TauCeti/Analysis/LocallyConvex/WeakSpace/Norm.lean",
@@ -187946,6 +191366,19 @@
   "line": 93,
   "labels": [
    "cor:norm-weakly-lsc"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.matsumoto",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Coxeter/Matsumoto.lean",
+  "kind": "theorem",
+  "line": 136,
+  "labels": [
+   "thm:coxeter-braid-moves"
   ],
   "sha256": null,
   "group": 2,
@@ -188199,6 +191632,71 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.ncard_inversions_longestElement",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/LongestElement.lean",
+  "kind": "theorem",
+  "line": 276,
+  "labels": [
+   "cor:weyl-group-simply-transitive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ncard_inversions_mul_longestElement_add_ncard_inversions",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/LongestElement.lean",
+  "kind": "theorem",
+  "line": 354,
+  "labels": [
+   "cor:weyl-group-simply-transitive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ncard_inversions_mul_ofIdx_lt_iff",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Inversions/Length.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "thm:weyl-group-length"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ncard_inversions_mul_ofIdx_of_mem",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Inversions/Exchange.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "thm:weyl-group-length"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ncard_inversions_mul_ofIdx_of_notMem",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Inversions/Exchange.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "thm:weyl-group-length"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.newtonianKernel",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Basic.lean",
@@ -188232,6 +191730,19 @@
   "line": 407,
   "labels": [
    "thm:frobenius"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.nonempty_dihedralGroup_mulEquiv_weylGroup",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Weyl/Dihedral.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "ex:rank-two-root-systems"
   ],
   "sha256": null,
   "group": 2,
@@ -188700,6 +192211,48 @@
   "line": 202,
   "labels": [
    "thm:poincare-disc-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.permCoxeterSystem",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Perm/Coxeter.lean",
+  "kind": "def",
+  "line": 220,
+  "labels": [
+   "ex:classical-bases",
+   "ex:coxeter-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.permCoxeterSystem_length_eq_card_inversion",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Perm/Coxeter.lean",
+  "kind": "theorem",
+  "line": 318,
+  "labels": [
+   "ex:classical-bases",
+   "ex:coxeter-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.permCoxeterSystem_simple",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Perm/Coxeter.lean",
+  "kind": "theorem",
+  "line": 231,
+  "labels": [
+   "ex:classical-bases",
+   "ex:coxeter-groups"
   ],
   "sha256": null,
   "group": 2,
@@ -189555,6 +193108,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.stabilizer_eq_closure_wallReflections",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/FundamentalDomain.lean",
+  "kind": "theorem",
+  "line": 195,
+  "labels": [
+   "thm:dominant-vectors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.strictUpperTriangular",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Lie/GeneralLinear/Borel.lean",
@@ -189575,6 +193141,19 @@
   "line": 294,
   "labels": [
    "ex:linear-lie-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.sub_weylGroup_smul_mem_posRootCone_of_dominantIntegral",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Weyl/DominantIntegral.lean",
+  "kind": "theorem",
+  "line": 169,
+  "labels": [
+   "thm:dominant-vectors"
   ],
   "sha256": null,
   "group": 2,
@@ -190064,6 +193643,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.wallReflections",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/FundamentalDomain.lean",
+  "kind": "def",
+  "line": 87,
+  "labels": [
+   "thm:dominant-vectors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.wedderburn_data_unique",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/Semisimple/MatrixDivisionRing.lean",
@@ -190071,6 +193663,46 @@
   "line": 474,
   "labels": [
    "thm:simple-artinian"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.weylCoxeterSystem",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Coxeter/Presentation.lean",
+  "kind": "def",
+  "line": 172,
+  "labels": [
+   "ex:coxeter-groups",
+   "thm:weyl-group-coxeter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.weylCoxeterSystem_simple",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/Coxeter/Presentation.lean",
+  "kind": "theorem",
+  "line": 181,
+  "labels": [
+   "thm:weyl-group-coxeter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.weylGroup_eq_closure_simple",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/RootSystem/SimpleReflections.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "thm:weyl-group-simple-reflections"
   ],
   "sha256": null,
   "group": 2,
