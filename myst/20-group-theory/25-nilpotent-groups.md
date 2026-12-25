@@ -251,8 +251,8 @@ Let $G$ be a finite group.
 {prf:ref}`thm-frattini-nongenerators`(2) it follows that $N_G(P)=G$. So $P$ is normal in $G$, and hence in $\Phi(G)$. Now apply {prf:ref}`thm-finite-nilpotent`.
 
 (2) If $G$ is nilpotent, then so is $G/\Phi(G)$ by {prf:ref}`prop-nilpotent-permanence`(1). Conversely, let $G/\Phi(G)$ be nilpotent. If $M$ is a maximal
-subgroup of $G$, then $\Phi(G)\subseteq M$, and $M/\Phi(G)$ is a maximal subgroup of $G/\Phi(G)$. This follows from the bijection in the proof of
-{prf:ref}`thm-normaliser-condition`(3). By {prf:ref}`thm-finite-nilpotent` the subgroup $M/\Phi(G)$ is normal, so its inverse image $M$ is normal in $G$. Hence $G$
+subgroup of $G$, then $\Phi(G)\subseteq M$, and $M/\Phi(G)$ is a maximal subgroup of $G/\Phi(G)$. This follows from the bijection $W\mapsto W/N$ in the proof of
+{prf:ref}`prop-composition-series-existence`(1), which holds for every group and preserves inclusions. By {prf:ref}`thm-finite-nilpotent` the subgroup $M/\Phi(G)$ is normal, so its inverse image $M$ is normal in $G$. Hence $G$
 is nilpotent by the same theorem.
 
 (3) If $G$ is nilpotent and $M$ is a maximal subgroup, then $M$ is normal and $G/M$ has prime order by {prf:ref}`thm-normaliser-condition`(3). So $G/M$ is abelian,
@@ -279,7 +279,8 @@ contains $G'$, so it is normal, and $G$ is nilpotent by {prf:ref}`thm-finite-nil
 1. Let $p$ be a prime number. The direct sum of the groups $U_n(\mathbb F_p)$ with $n\ge2$ is an infinite $p$-group. It is not nilpotent, because it contains
    nilpotent groups of every class. There are also infinite $p$-groups with trivial centre. Let $K$ be an infinite $p$-group, for example a direct sum of infinitely
    many groups of order $p$. Let $B$ be the group of all functions $f\colon K\to\mathbb F_p$ with $f(x)\ne0$ for only finitely many $x$, and let $k\in K$ act on $B$ by
-   $(k\cdot f)(x)=f(k^{-1}x)$. The semidirect product $G=B\rtimes K$ is a $p$-group by {prf:ref}`prop-p-group-permanence`(3). Let $fk$ be an element of the centre of
+   $(k\cdot f)(x)=f(k^{-1}x)$. The semidirect product $G=B\rtimes K$, that is, the set $B\times K$ with the multiplication
+  $(f,k)(f',k')=(f+k\cdot f',kk')$, is a $p$-group by {prf:ref}`prop-p-group-permanence`(3). Let $fk$ be an element of the centre of
    $G$, with $f\in B$ and $k\in K$. It commutes with every element of $B$, so $k\cdot h=h$ for all $h\in B$. If $h$ is $1$ at one point and $0$ elsewhere, this shows that
    $k=1$. Since $f$ commutes with $K$, it is constant. Because $K$ is infinite, $f=0$. So $Z(G)=1$, and $G$ is not nilpotent.
 1. Let $p$ be a prime number and $n\ge1$. The cyclic group of order $p^n$ has only one maximal subgroup. So its Frattini subgroup has index $p$, and it consists of the

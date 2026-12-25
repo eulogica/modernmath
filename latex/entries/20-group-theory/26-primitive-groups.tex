@@ -109,7 +109,7 @@ point.
 
 \begin{theorem}[Iwasawa's criterion]\label{thm:iwasawa-criterion}
 \uses{def:primitive-action, def:composition-series, def:solvable-group}
-\origin{\cite[Theorem~3.1]{ChambertLoir2023}; \cite{Iwasawa1941}}
+\origin{\cite[Theorem~3.1]{ChambertLoir2023}}
 Let a group $G$ act primitively on a set $X$. For every $x\in X$ let an abelian subgroup $T(x)$ of $G$ be given, such that $T(g\cdot x)=gT(x)g^{-1}$ for all $g\in G$ and
 $x\in X$, and such that the subgroups $T(x)$ together generate $G$.
 \begin{enumerate}
@@ -150,7 +150,7 @@ transpositions are odd. Conjugate permutations have the same sign, so the sign o
 kernel of the sign. It is a normal subgroup of $S_n$, and for $n\ge2$ its index is $2$. The cycle $(a\,b\,c)=(a\,b)(b\,c)$ is even.
 
 \begin{proposition}[Symmetric and alternating groups]\label{prop:alternating-generators}
-\uses{def:alternating-group, def:primitive-action, def:solvable-group}
+\uses{def:alternating-group, def:primitive-action, def:solvable-group, def:conjugacy-class}
 \origin{\cite[3.2.2 and~7.1.4]{Robinson1996}; \cite[Proposition~2.2]{ChambertLoir2023}}
 Let $n\ge1$.
 \begin{enumerate}
@@ -330,8 +330,8 @@ simplicity of $A_5$ was known to Galois \cite[Section~3.2]{Robinson1996}. Chambe
 $5\cdot4\cdot3$, and did not say that this group is the alternating group $A_5$ \cite[Section~2]{ChambertLoir2023}.
 
 Iwasawa gave in 1941 a short proof that the projective special linear groups over a field are simple, except for two small cases. It uses the action on the points of the projective space, which is
-$2$-transitive, and an abelian normal subgroup of the stabiliser of a point \cite{Iwasawa1941}. The general criterion in Theorem~\ref{thm:iwasawa-criterion} is extracted from this
-proof. Chambert-Loir applied it to the symmetric and alternating groups when he formalised the simplicity of the alternating groups in the proof assistant Lean, and described this work in an article
+$2$-transitive, and an abelian normal subgroup of the stabiliser of a point \cite[pp.~58--59]{Iwasawa1941}. The general criterion in Theorem~\ref{thm:iwasawa-criterion} is extracted from this
+proof; the paper itself does not state it \cite[Sections~3 and~7.1]{ChambertLoir2023}. Chambert-Loir applied it to the symmetric and alternating groups in the formalisation of the simplicity of the alternating groups in the proof assistant Lean, and described this work in an article
 of 2023 \cite{ChambertLoir2023}. There the primitivity of the action on the subsets with $k$ elements is derived from Jordan's theorem. For $k=2$ the article also has a direct proof, which it
 credits to Chenevier, and it mentions a direct proof of Rouquier for $k=3$ and $n\ge7$ \cite[Sections~4.2, 5.1, and~5.2]{ChambertLoir2023}. The proof on this page extends the idea of the
 proof for $k=2$ to all $k$, with adjacent subsets in the place of pairs that have a common element. The other results on permutation groups follow the book of Robinson

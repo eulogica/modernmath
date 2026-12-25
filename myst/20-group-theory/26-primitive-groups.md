@@ -330,9 +330,10 @@ not say that this group is the alternating group $A_5$ (Section 2 of {cite}`Cham
 Iwasawa gave in 1941 a short proof that the projective special linear groups over a field are
 simple, except for two small cases. It uses the action on the points of the projective space,
 which is $2$-transitive, and an abelian normal subgroup of the stabiliser of a point
-{cite:p}`Iwasawa1941`. The general criterion in {prf:ref}`thm-iwasawa-criterion` is extracted from
-this proof. Chambert-Loir applied it to the symmetric and alternating groups when he formalised
-the simplicity of the alternating groups in the proof assistant Lean, and described this work in
+(pp. 58–59 of {cite}`Iwasawa1941`). The general criterion in {prf:ref}`thm-iwasawa-criterion` is
+extracted from this proof; the paper itself does not state it (Sections 3 and 7.1 of
+{cite}`ChambertLoir2023`). Chambert-Loir applied it to the symmetric and alternating groups in the
+formalisation of the simplicity of the alternating groups in the proof assistant Lean, and described this work in
 an article of 2023 {cite:p}`ChambertLoir2023`. There the primitivity of the action on the subsets
 with $k$ elements is derived from Jordan's theorem. For $k=2$ the article also has a direct proof,
 which it credits to Chenevier, and it mentions a direct proof of Rouquier for $k=3$ and $n\ge7$

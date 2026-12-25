@@ -377,8 +377,10 @@ prop:number-of-conjugates:
       Part (2), in full. The first declaration says that the number of conjugates of H is the index of the
       normaliser of H, and the second one that this number times the index of H in its normaliser is [G :
       H]. An infinite number and an infinite index are replaced by 0. If H has finite index, then the
-      product is not 0, so the number of conjugates is finite, and it divides [G : H]. Together with the
-      declarations of Mathlib this is the whole proposition.
+      product is not 0, so the number of conjugates is finite, and it divides [G : H]. For infinite
+      indices the equations of cardinal numbers follow from the bijection
+      MulAction.orbitEquivQuotientStabilizer of Mathlib, applied to the two actions by conjugation.
+      With it and with the other declarations of Mathlib this is the whole proposition.
     checked: 2026-12-25
 
 thm:class-equation:

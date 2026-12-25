@@ -41,7 +41,7 @@ The trivial group is a $p$-group for every prime number $p$. An infinite $p$-gro
 groups of order $p$.
 
 \begin{proposition}[Permanence properties of $p$-groups]\label{prop:p-group-permanence}
-\uses{def:p-group}
+\uses{def:p-group, def:conjugacy-class}
 \source{\cite[Section~1.6]{Robinson1996}}
 \begin{enumerate}
 \item A finite group is a $p$-group if and only if its order is a power of $p$.
@@ -53,7 +53,7 @@ groups of order $p$.
 \end{proposition}
 
 \begin{proof}
-\uses{thm:lagrange, thm:cauchy-prime-order, prop:subgroup-core, thm:isomorphism-theorems}
+\uses{thm:lagrange, thm:cauchy-prime-order, prop:subgroup-core}
 (1) If $|G|$ is a power of $p$, then by Theorem~\ref{thm:lagrange}(3) the order of every element is a power of $p$. If $|G|$ is not a power
 of $p$, then it is divisible by a prime number $q\ne p$. By Theorem~\ref{thm:cauchy-prime-order} the group $G$ has an element of order $q$,
 so it is not a $p$-group.
@@ -117,7 +117,7 @@ $p$-subgroup and $\alpha$ is an automorphism of $G$, then $\alpha(P)$ is a Sylow
 $p$-subgroups.
 
 \begin{theorem}[Existence of subgroups of prime power order]\label{thm:sylow-existence}
-\uses{def:sylow-subgroup}
+\uses{def:sylow-subgroup, def:conjugacy-class}
 \origin{\cite[Théorème~I]{Sylow1872}; \cite[1.6.16]{Robinson1996}; \cite[\S77, Theorem~I]{Burnside1897}}
 Let $G$ be a finite group of order $p^am$, where $p$ does not divide $m$.
 \begin{enumerate}
@@ -270,7 +270,7 @@ $G$. The following are equivalent.
 \end{theorem}
 
 \begin{proof}
-\uses{thm:sylow-existence, thm:lagrange}
+\uses{thm:sylow-existence, thm:lagrange, def:conjugacy-class}
 (1)$\Rightarrow$(2). Let $i\ne j$. By Theorem~\ref{thm:lagrange} we have $P_i\cap P_j=\{1\}$. If $x\in P_i$ and $y\in P_j$, then $xyx^{-1}y^{-1}$
 lies in $P_i\cap P_j$, because both subgroups are normal. So $x$ and $y$ commute. Hence the map in (2) is a homomorphism. Its image contains every
 $P_i$, so its order is divisible by every $|P_i|$, and hence by their product, which is $|G|$. So the map is surjective. Since both groups have
