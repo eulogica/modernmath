@@ -190,6 +190,8 @@ $$
 For $x\in\Omega$ the function $h_x$ in {prf:ref}`def-green-function` exists by {prf:ref}`thm-dirichlet-problem-barriers`. The function $u$ has the claimed properties by {prf:ref}`thm-dirichlet-problem-barriers` and {prf:ref}`thm-green-function-solution`(1). The uniqueness is {prf:ref}`cor-classical-comparison`.
 :::
 
+The Dirichlet problem for Poisson's equation can also be solved if $f$ is bounded and Hölder continuous on every compact subset of $\Omega$; see {prf:ref}`cor-poisson-dirichlet-holder`.
+
 :::{prf:proposition} Barriers are local
 :label: prop-barrier-local
 
