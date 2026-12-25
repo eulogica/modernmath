@@ -234,7 +234,7 @@ $$
 (3) By the chain rule $dh_{f(p)}(df_p(v))=d(h\circ f)_p(v)$.
 :::
 
-By this theorem tangent vectors may be regarded as derivations, and many books define them in this way. The vector $\frac\partial{\partial x_i}\big|_p$ is then the derivation that takes $f$ to the partial derivative $\partial_i(f\circ\varphi^{-1})(\varphi(p))$, which explains the notation.
+By this theorem tangent vectors may be regarded as derivations, and they are often defined in this way. The vector $\frac\partial{\partial x_i}\big|_p$ is then the derivation that takes $f$ to the partial derivative $\partial_i(f\circ\varphi^{-1})(\varphi(p))$, which explains the notation.
 
 (sec-inverse-function-manifolds)=
 ## The inverse function theorem
