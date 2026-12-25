@@ -16,14 +16,14 @@ Page~\ref{sec:partitions-of-unity}.
 
 \begin{definition}[Locally finite family]\label{def:locally-finite-family}
 \uses{def:topological-space, def:neighbourhood}
-\source{\cite[Chapter~I, \S1, no.~5, Definition~8]{Bourbaki1989}}
+\origin{\cite[Chapter~I, \S1, no.~5, Definition~8]{Bourbaki1989}}
 Let $X$ be a topological space. A family $(A_i)_{i\in I}$ of subsets of $X$ is \emph{locally finite} if every
 $x\in X$ has a neighbourhood $V$ such that $V\cap A_i\neq\emptyset$ for only finitely many $i\in I$.
 \end{definition}
 
 \begin{proposition}[Locally finite families]\label{prop:locally-finite-families}
 \uses{def:locally-finite-family, def:interior-closure, def:continuous-map, def:product-topology}
-\source{\cite[Theorem~1.1.13]{Engelking1989}; \cite[Theorem~1.1.11]{Engelking1989};
+\origin{\cite[Theorem~1.1.13]{Engelking1989}; \cite[Theorem~1.1.11]{Engelking1989};
   \cite[Chapter~I, \S1, no.~5, Proposition~4]{Bourbaki1989}}
 Let $X$ and $Y$ be topological spaces and $(A_i)_{i\in I}$ a locally finite family of subsets of $X$.
 \begin{enumerate}
@@ -59,7 +59,7 @@ inverse images of the $A_i$ under the projection of $X\times Y$ to $X$, which is
 
 \begin{proposition}[Pasting along locally finite closed covers]\label{prop:locally-finite-pasting}
 \uses{def:locally-finite-family, def:relative-continuity, def:continuous-map}
-\source{\cite[Chapter~I, \S3, no.~2, Proposition~4]{Bourbaki1989};
+\origin{\cite[Chapter~I, \S3, no.~2, Proposition~4]{Bourbaki1989};
   \cite[Proposition~2.1.13]{Engelking1989}}
 Let $X$ and $Y$ be topological spaces, $(A_i)_{i\in I}$ a locally finite family of closed subsets of $X$, and
 $f\colon X\to Y$ a map that is continuous on $A_i$ for every $i\in I$. Then $f$ is continuous on
@@ -77,7 +77,7 @@ $C=f^{-1}(F)\cap\bigcup_iA_i$, the map $f$ is continuous on $\bigcup_iA_i$
 
 \begin{proposition}[Locally finite families and compact sets]\label{prop:locally-finite-compact}
 \uses{def:locally-finite-family, def:compact-space, def:lindelof}
-\source{\cite[Lemma~5.1.24]{Engelking1989}}
+\origin{\cite[Lemma~5.1.24]{Engelking1989}}
 Let $X$ be a topological space and $(A_i)_{i\in I}$ a locally finite family of subsets of $X$.
 \begin{enumerate}
 \item If $K\subseteq X$ is compact, then $A_i\cap K\neq\emptyset$ for only finitely many $i\in I$. In particular, if
@@ -96,7 +96,7 @@ space by Proposition~\ref{prop:sigma-compact-sets}.
 
 \begin{definition}[Paracompact space]\label{def:paracompact-space}
 \uses{def:topological-space, def:locally-finite-family}
-\source{\cite[no.~1]{Dieudonne1944};
+\origin{\cite[no.~1]{Dieudonne1944};
   \cite[Chapter~I, \S9, no.~10, Definition~6]{Bourbaki1989}}
 A topological space $X$ is \emph{paracompact} if for every family $(U_i)_{i\in I}$ of open sets with
 $\bigcup_{i\in I}U_i=X$ there is a locally finite family $(V_j)_{j\in J}$ of open sets with
@@ -106,7 +106,7 @@ open refinement} of $(U_i)$.
 
 \begin{proposition}[Precise refinements]\label{prop:paracompact-refinements}
 \uses{def:paracompact-space, def:locally-finite-family}
-\source{\cite[Remark~5.1.7]{Engelking1989}}
+\origin{\cite[Remark~5.1.7]{Engelking1989}}
 Let $X$ be a paracompact space, $F\subseteq X$ a closed set, and $(U_i)_{i\in I}$ a family of open sets with
 $F\subseteq\bigcup_{i\in I}U_i$. Then there is a locally finite family $(V_i)_{i\in I}$ of open sets, with the same
 index set, such that $V_i\subseteq U_i$ for every $i\in I$ and $F\subseteq\bigcup_{i\in I}V_i$.
@@ -124,7 +124,7 @@ family $(V_i)_{i\in I}$ is locally finite.
 
 \begin{proposition}[Permanence of paracompactness]\label{prop:paracompact-permanence}
 \uses{def:paracompact-space, def:compact-space, def:open-closed-embedding, def:homeomorphism, def:product-topology, def:subspace}
-\source{\cite[no.~4]{Dieudonne1944}; \cite[Theorem~5.1.1]{Engelking1989};
+\origin{\cite[no.~4]{Dieudonne1944}; \cite[Theorem~5.1.1]{Engelking1989};
   \cite[Théorème~2]{Dieudonne1944};
   \cite[Chapter~I, \S9, no.~10, Proposition~16]{Bourbaki1989};
   \cite[Théorème~5]{Dieudonne1944};
@@ -163,7 +163,7 @@ sets is a locally finite open refinement of $\mathcal{U}$.
 
 \begin{theorem}[Paracompact Hausdorff spaces are normal]\label{thm:paracompact-normal}
 \uses{def:paracompact-space, def:hausdorff-space, def:normal-space}
-\source{\cite[Théorème~1]{Dieudonne1944}; \cite[Theorem~5.1.5]{Engelking1989}}
+\origin{\cite[Théorème~1]{Dieudonne1944}; \cite[Theorem~5.1.5]{Engelking1989}}
 Every paracompact Hausdorff space is normal, and
 therefore a $T_4$ space. More generally, every paracompact $R_1$ space is normal.
 \end{theorem}
@@ -192,7 +192,7 @@ so are $F$ and $G$. So $X$ is normal. A Hausdorff space is an $R_1$ space and a 
 
 \begin{theorem}[$\sigma$-compact locally compact spaces]\label{thm:locally-compact-paracompact}
 \uses{def:paracompact-space, def:locally-compact-space, def:sigma-compact, def:hausdorff-space, def:locally-finite-family, def:countability-axioms, def:neighbourhood}
-\source{\cite[Théorème~3]{Dieudonne1944}; \cite[Théorème~3, Corollaire]{Dieudonne1944}}
+\origin{\cite[Théorème~3]{Dieudonne1944}; \cite[Théorème~3, Corollaire]{Dieudonne1944}}
 Let $X$ be a weakly locally compact $\sigma$-compact Hausdorff space.
 \begin{enumerate}
 \item Let $F\subseteq X$ be a closed set, and for every $x\in F$ let $\mathcal{B}_x$ be a fundamental system of

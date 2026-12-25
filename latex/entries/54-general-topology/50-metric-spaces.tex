@@ -13,7 +13,7 @@ spaces, are not studied here.
 \subsection{Balls, convergence, and continuity}\label{sec:metric-balls}
 
 \begin{definition}[Pseudometric, metric]\label{def:metric-space}
-\source{\cite[Section~4.1, p.~248]{Engelking1989}; \cite[no.~49]{Frechet1906}}
+\origin{\cite[Section~4.1, p.~248]{Engelking1989}; \cite[no.~49]{Frechet1906}}
 Let $X$ be a set. A \emph{pseudometric} on $X$ is a map $d\colon X\times X\to[0,\infty)$ such that
 \[
 d(x,x)=0,\qquad d(x,y)=d(y,x),\qquad d(x,z)\le d(x,y)+d(y,z)
@@ -26,7 +26,7 @@ $d(x,y)>0$ for all $x\ne y$.
 
 \begin{definition}[Balls, topology of a pseudometric]\label{def:metric-topology}
 \uses{def:metric-space, def:topological-space}
-\source{\cite[Section~4.1, pp.~248--249]{Engelking1989}}
+\origin{\cite[Section~4.1, pp.~248--249]{Engelking1989}}
 Let $d$ be a pseudometric, or an extended pseudometric, on a set $X$. For $x\in X$ and $r\in\mathbb{R}$ the sets
 \[
 \begin{aligned}
@@ -41,7 +41,7 @@ $x\in U$ there is $r>0$ with $B(x,r)\subseteq U$. A pseudometric space carries t
 
 \begin{proposition}[Balls]\label{prop:metric-balls}
 \uses{def:metric-topology, def:neighbourhood, def:topological-basis, def:countability-axioms, def:interior-closure, def:uniform-structure}
-\source{\cite[Section~4.1, p.~249]{Engelking1989}}
+\origin{\cite[Section~4.1, p.~249]{Engelking1989}}
 Let $X$ be a pseudometric space, $x,y\in X$, and $r,s\in\mathbb{R}$.
 \begin{enumerate}
 \item If $d(x,y)+s\le r$, then $B(y,s)\subseteq B(x,r)$ and $B[y,s]\subseteq B[x,r]$. In particular, if $y\in B(x,r)$, then $B(y,r-d(x,y))\subseteq B(x,r)$. So open balls are open sets.
@@ -72,7 +72,7 @@ $V_\varepsilon(x)=B(x,\varepsilon)$ of $x$ as a fundamental system, and the clai
 
 \begin{proposition}[Convergence and continuity]\label{prop:metric-convergence}
 \uses{def:metric-topology, prop:metric-balls, def:filter-convergence, def:interior-closure, def:dense, def:continuous-map, def:uniform-structure}
-\source{\cite[Proposition~4.1.1]{Engelking1989}; \cite[Proposition~4.1.8]{Engelking1989};
+\origin{\cite[Proposition~4.1.1]{Engelking1989}; \cite[Proposition~4.1.8]{Engelking1989};
   \cite[Theorem~4.1.2]{Engelking1989}}
 Let $X$ and $Y$ be pseudometric spaces.
 \begin{enumerate}
@@ -101,7 +101,7 @@ $d(x,x_n)<\frac1{n+1}$ and $d(f(x),f(x_n))\ge\varepsilon$. Then $(x_n)$ converge
 
 \begin{proposition}[The distance as a function]\label{prop:distance-function}
 \uses{def:metric-topology, prop:metric-convergence, prop:metric-balls, def:continuous-map, def:product-topology, def:finer-topology}
-\source{\cite[Chapter~6, Theorem~11]{Kelley1975}; \cite[Remark~2.A.8(2)]{CornulierHarpe2016}}
+\origin{\cite[Chapter~6, Theorem~11]{Kelley1975}; \cite[Remark~2.A.8(2)]{CornulierHarpe2016}}
 Let $X$ be a pseudometric space.
 \begin{enumerate}
 \item For all $x,x',y,y'\in X$ we have $|d(x,y)-d(x',y)|\le d(x,x')$ and $|d(x,y)-d(x',y')|\le d(x,x')+d(y,y')$. For all $x_0,\dots,x_n\in X$ we have $d(x_0,x_n)\le\sum_{i=0}^{n-1}d(x_i,x_{i+1})$.
@@ -128,7 +128,7 @@ let $\mathcal{T}$ be a topology on $X$ for which all these functions are continu
 
 \begin{definition}[Distance to a set]\label{def:distance-to-set}
 \uses{def:metric-space}
-\source{\cite[Section~4.1, p.~253]{Engelking1989}}
+\origin{\cite[Section~4.1, p.~253]{Engelking1989}}
 Let $X$ be a pseudometric space, $x\in X$, and $A\subseteq X$ a nonempty set. The \emph{distance of $x$ to $A$} is
 \[
 d(x,A)=\inf\{d(x,a):a\in A\}.
@@ -137,7 +137,7 @@ d(x,A)=\inf\{d(x,a):a\in A\}.
 
 \begin{proposition}[Distance to a set]\label{prop:distance-to-set}
 \uses{def:distance-to-set, def:metric-topology, def:interior-closure, def:continuous-map}
-\source{\cite[Proposition~4.1.9 and Theorem~4.1.10]{Engelking1989};
+\origin{\cite[Proposition~4.1.9 and Theorem~4.1.10]{Engelking1989};
   \cite[Corollary~4.1.11]{Engelking1989}}
 Let $X$ be a pseudometric space, $A\subseteq X$ a nonempty set, and $x,y\in X$.
 \begin{enumerate}
@@ -160,7 +160,7 @@ $d(x,A)\le d(x,b)$ by (1). Hence $d(x,A)\le d(x,\overline{A})$.
 
 \begin{theorem}[Pseudometric spaces are perfectly normal]\label{thm:metric-perfectly-normal}
 \uses{def:metric-topology, def:perfectly-normal, def:t0-t1-spaces, def:hausdorff-space, def:specialisation, def:continuous-map}
-\source{\cite[Corollaries~4.1.12 and~4.1.13]{Engelking1989};
+\origin{\cite[Corollaries~4.1.12 and~4.1.13]{Engelking1989};
   \cite[Section~4.1, p.~249]{Engelking1989}}
 Let $X$ be a pseudometric space.
 \begin{enumerate}
@@ -185,7 +185,7 @@ are disjoint for $x\ne y$ (Proposition~\ref{prop:metric-balls}(4)). Hausdorff sp
 
 \begin{proposition}[Metric identification]\label{prop:metric-identification}
 \uses{def:metric-topology, def:separation-quotient}
-\source{\cite[Exercise~4.2.I]{Engelking1989}; \cite[Problem~2C]{Willard1970}}
+\origin{\cite[Exercise~4.2.I]{Engelking1989}; \cite[Problem~2C]{Willard1970}}
 Let $X$ be a pseudometric space and $\pi\colon X\to X_0$ its separation quotient. There is exactly one map $d_0\colon X_0\times X_0\to[0,\infty)$ with $d_0(\pi(x),\pi(y))=d(x,y)$ for all $x,y\in X$. It is a
 metric, and its topology is the topology of $X_0$.
 \end{proposition}
@@ -219,7 +219,7 @@ a fundamental system of neighbourhoods of $s$ for this pseudometric, and also fo
 
 \begin{proposition}[Finite products]\label{prop:finite-product-metric}
 \uses{def:metric-topology, def:product-topology}
-\source{\cite[Example~4.2.11]{Engelking1989}}
+\origin{\cite[Example~4.2.11]{Engelking1989}}
 Let $(X_i)_{i\in I}$ be a finite nonempty family of pseudometric spaces and $X=\prod_{i\in I}X_i$.
 \begin{enumerate}
 \item The map $d(x,y)=\max_{i\in I}d(x_i,y_i)$ is a pseudometric on $X$, and its topology is the product topology. It is a metric if every $X_i$ is a metric space. For $x\in X$ and $r\in\mathbb{R}$ we have
@@ -244,7 +244,7 @@ The inequalities between $d$ and $d_2$ are clear. So the same sequences converge
 
 \begin{proposition}[Extended pseudometrics]\label{prop:extended-pseudometrics}
 \uses{def:metric-topology, prop:metric-balls, def:sum-topology}
-\source{\cite[Theorem~4.1.3]{Engelking1989}; \cite[p.~285]{Hausdorff1914}}
+\origin{\cite[Theorem~4.1.3]{Engelking1989}; \cite[p.~285]{Hausdorff1914}}
 Let $d$ be an extended pseudometric on a set $X$.
 \begin{enumerate}
 \item The map $(x,y)\mapsto\min(1,d(x,y))$ is a pseudometric on $X$, and its topology is the topology of $d$. It is a metric if $d$ is an extended metric.
@@ -280,7 +280,7 @@ follows, because $f$ is injective, all subsets of $f(S)$ are closed in $X$ by th
 
 \begin{example}\label{ex:metric-spaces}
 \uses{def:metric-topology, prop:metric-balls, prop:finite-product-metric, prop:uniformly-discrete}
-\source{\cite[Examples~4.1.4]{Engelking1989}; \cite[Section~4.1, p.~249]{Engelking1989}}
+\origin{\cite[Examples~4.1.4]{Engelking1989}; \cite[Section~4.1, p.~249]{Engelking1989}}
 \begin{enumerate}
 \item The map $d(x,y)=|x-y|$ is a metric on $\mathbb{R}$, with $B(x,r)=(x-r,x+r)$ and $B[x,r]=[x-r,x+r]$ for $r>0$. Its topology is the usual topology of $\mathbb{R}$. By Proposition~\ref{prop:finite-product-metric} the
 Euclidean metric $d_2$ and the metric $\max_i|x_i-y_i|$ on $\mathbb{R}^n$ both define the product topology.
@@ -293,7 +293,7 @@ $\overline{B(x,1)}=\{x\}$ is different from $B[x,1]=X$.
 
 \begin{theorem}[Separable pseudometric spaces]\label{thm:separable-metric-spaces}
 \uses{def:metric-topology, def:separable, def:countability-axioms, def:lindelof, def:subspace}
-\source{\cite[Corollary~4.1.16]{Engelking1989}}
+\origin{\cite[Corollary~4.1.16]{Engelking1989}}
 For a pseudometric space $X$ the following are equivalent:
 \begin{enumerate}
 \item $X$ is second countable;
@@ -327,7 +327,7 @@ countable set $C\subseteq X$. The subspace $\overline{C}$ is separable, and so i
 
 \begin{theorem}[Stone's theorem]\label{thm:stone-paracompact}
 \uses{def:metric-topology, def:paracompact-space}
-\source{\cite[Theorem~4.4.1 and Remark~4.4.2]{Engelking1989}; \cite[Corollary~1 to Theorem~1]{StoneAH1948}; \cite[p.~603]{RudinME1969}}
+\origin{\cite[Theorem~4.4.1 and Remark~4.4.2]{Engelking1989}; \cite[Corollary~1 to Theorem~1]{StoneAH1948}; \cite[p.~603]{RudinME1969}}
 Every pseudometric space is paracompact.
 \end{theorem}
 

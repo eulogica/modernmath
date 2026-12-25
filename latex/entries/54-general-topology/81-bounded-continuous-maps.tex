@@ -17,7 +17,7 @@ whose topology is the compact-open topology. Topological spaces need not be Haus
 
 \begin{definition}[Space of bounded continuous maps]\label{def:bounded-continuous-maps}
 \uses{def:bounded-set, def:metric-space, def:continuous-map, def:topological-space}
-\source{\cite[Chapter~X, \S3, no.~1]{Bourbaki1989b}; \cite[Section~4.2, formula~(7)]{Engelking1989}}
+\origin{\cite[Chapter~X, \S3, no.~1]{Bourbaki1989b}; \cite[Section~4.2, formula~(7)]{Engelking1989}}
 Let $X$ be a topological space and $Y$ a pseudometric space. The set of the bounded continuous maps $X\to Y$ is denoted by
 $C_b(X,Y)$. For $f,g\in C_b(X,Y)$ let
 \[
@@ -30,7 +30,7 @@ pseudometric on $C_b(X,Y)$, and a metric if $Y$ is a metric space. The set $C_b(
 
 \begin{proposition}[Uniform distance]\label{prop:bounded-continuous-maps}
 \uses{def:bounded-continuous-maps, def:continuous-map, def:s-convergence, def:uniform-convergence, def:compact-open-topology, def:cauchy-filter, def:lipschitz-map, def:compact-space, def:finer-topology, def:product-topology, def:interior-closure}
-\source{\cite[Chapter~X, \S3, no.~1, Proposition~2 and its Corollary~2]{Bourbaki1989b};
+\origin{\cite[Chapter~X, \S3, no.~1, Proposition~2 and its Corollary~2]{Bourbaki1989b};
   \cite[Theorems~4.2.15, 4.2.17, and~4.3.13]{Engelking1989}}
 Let $X$ be a topological space and $Y$ a pseudometric space.
 \begin{enumerate}
@@ -74,7 +74,7 @@ is compact and not empty (Theorem~\ref{thm:extreme-values}).
 
 \begin{proposition}[Composition with a fixed map]\label{prop:bounded-continuous-composition}
 \uses{def:bounded-continuous-maps, def:lipschitz-map, def:isometric-map, def:dense, def:continuous-map}
-\source{\cite[Example~III.2.4]{Conway1985}}
+\origin{\cite[Example~III.2.4]{Conway1985}}
 Let $X$ and $X'$ be topological spaces, and let $Y$ and $Y'$ be pseudometric spaces.
 \begin{enumerate}
 \item If $\varphi\colon X'\to X$ is continuous, the map $C_b(X,Y)\to C_b(X',Y)$, $f\mapsto f\circ\varphi$, is
@@ -98,7 +98,7 @@ $h$ is isometric.
 
 \begin{proposition}[Bounded maps into normed spaces]\label{prop:bounded-continuous-normed}
 \uses{def:bounded-continuous-maps, def:normed-space, def:operator-norm, def:cstar-algebra}
-\source{\cite[Chapter~X, \S3, no.~2]{Bourbaki1989b}; \cite[Example~III.1.6]{Conway1985}; \cite[Theorem~75]{Stone1937}}
+\origin{\cite[Chapter~X, \S3, no.~2]{Bourbaki1989b}; \cite[Example~III.1.6]{Conway1985}; \cite[Theorem~75]{Stone1937}}
 Let $X$ be a topological space and $E$ a normed space.
 \begin{enumerate}
 \item With the pointwise operations $C_b(X,E)$ is a vector space, and $\|f\|_\infty=\sup_{x\in X}\|f(x)\|$ is a norm on it
@@ -132,7 +132,7 @@ compact-open topology (Proposition~\ref{prop:bounded-continuous-maps}(4)).
 
 \begin{theorem}[Normally convergent series]\label{thm:normal-convergence}
 \uses{def:bounded-continuous-maps, prop:bounded-continuous-normed, def:compact-open-topology, def:compactly-coherent-space, def:locally-compact-space, def:countability-axioms, def:uniform-convergence, def:compact-space}
-\source{\cite[Chapter~X, \S3, no.~2, Proposition~3]{Bourbaki1989b}; \cite[Theorem~7.10]{Rudin1976}}
+\origin{\cite[Chapter~X, \S3, no.~2, Proposition~3]{Bourbaki1989b}; \cite[Theorem~7.10]{Rudin1976}}
 Let $X$ be a topological space, $E$ a Banach space, and $(f_i)_{i\in I}$ a family in $C(X,E)$. For a finite set $J\subseteq I$
 let $s_J=\sum_{i\in J}f_i$.
 \begin{enumerate}
@@ -167,7 +167,7 @@ Theorem~\ref{thm:compactly-coherent-examples}.
 
 \begin{definition}[Maps vanishing at infinity]\label{def:vanishing-at-infinity}
 \uses{def:normed-space, def:compact-space, def:continuous-map, def:interior-closure}
-\source{\cite[Proposition~III.1.7]{Conway1985}; \cite[Chapter~X, \S4, no.~4, p.~316]{Bourbaki1989b}}
+\origin{\cite[Proposition~III.1.7]{Conway1985}; \cite[Chapter~X, \S4, no.~4, p.~316]{Bourbaki1989b}}
 Let $X$ be a topological space and $E$ a normed space.
 \begin{enumerate}
 \item A continuous map $f\colon X\to E$ \emph{vanishes at infinity} if for every $\varepsilon>0$ there is a compact set
@@ -183,7 +183,7 @@ the Banach spaces $C(X,\mathbb{F})$ and $C_0(X,\mathbb{F})$ are the ones of Exam
 
 \begin{proposition}[Space of maps vanishing at infinity]\label{prop:vanishing-at-infinity}
 \uses{def:vanishing-at-infinity, prop:bounded-continuous-normed, def:compact-space, def:proper-map, def:uniform-structure, def:dense, def:interior-closure}
-\source{\cite[Proposition~III.1.7]{Conway1985}}
+\origin{\cite[Proposition~III.1.7]{Conway1985}}
 Let $X$ be a topological space and $E$ a normed space.
 \begin{enumerate}
 \item The set $C_0(X,E)$ is a closed linear subspace of $C_b(X,E)$. If $E$ is a Banach space, so is $C_0(X,E)$ for the norm
@@ -233,7 +233,7 @@ compact (Proposition~\ref{prop:proper-map-compact}).
 
 \begin{proposition}[Maps on the one-point compactification]\label{prop:vanishing-one-point}
 \uses{def:vanishing-at-infinity, def:continuous-map, prop:vanishing-at-infinity, def:one-point-compactification, def:isometric-map, prop:bounded-continuous-normed}
-\source{\cite[Chapter~X, \S4, no.~4, proof of Corollary~2 to Proposition~7]{Bourbaki1989b}}
+\origin{\cite[Chapter~X, \S4, no.~4, proof of Corollary~2 to Proposition~7]{Bourbaki1989b}}
 Let $X$ be a topological space, $X^{+}$ its one-point compactification, and $E$ a normed space. For $f\in C(X,E)$ let
 $\tilde{f}\colon X^{+}\to E$ be the map with $\tilde{f}|_X=f$ and $\tilde{f}(\infty)=0$.
 \begin{enumerate}
@@ -265,7 +265,7 @@ unitisation of the C*-algebra $C_0(X,\mathbb{C})$ (Proposition~\ref{prop:unitisa
 
 \begin{example}\label{ex:bounded-continuous-maps}
 \uses{def:bounded-continuous-maps, def:vanishing-at-infinity, def:compact-open-topology, ex:sequence-spaces, def:one-point-compactification, prop:one-point-maps, def:finer-topology}
-\source{\cite[Section~III.1, p.~68]{Conway1985}}
+\origin{\cite[Section~III.1, p.~68]{Conway1985}}
 \begin{enumerate}
 \item Let $\Gamma$ be a set with the discrete topology. Then $C_b(\Gamma,\mathbb{F})=\ell^\infty(\Gamma)$ and
 $C_0(\Gamma,\mathbb{F})=c_0(\Gamma)$, because the compact subsets of $\Gamma$ are the finite ones, and

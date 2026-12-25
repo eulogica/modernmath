@@ -50,7 +50,7 @@ if $t=s^\frown u$ for some $u$. The empty sequence is written $\emptyset$. A
 countable set is finite or countably infinite.
 
 \begin{definition}[First difference, cylinder]\label{def:cylinder}
-\source{\cite[Section~2.B]{Kechris1995}}
+\origin{\cite[Section~2.B]{Kechris1995}}
 For distinct $x,y\in X$, the \emph{first difference} $\Delta(x,y)$ of $x$ and $y$ is
 the least $n$ with $x(n)\neq y(n)$; by convention $\Delta(x,x)=0$. For $x\in X$ and
 $n\in\mathbb{N}$, the \emph{cylinder} of length $n$ around $x$ is
@@ -61,7 +61,7 @@ N_n(x)=\{y\in X:y(i)=x(i)\text{ for all }i<n\}=\{y\in X:y|n=x|n\}.
 
 \begin{proposition}\label{prop:cylinders}
 \uses{def:cylinder}
-\source{\cite[Section~2.B]{Kechris1995}}
+\origin{\cite[Section~2.B]{Kechris1995}}
 Let $x,y,z\in X$ and $m,n\in\mathbb{N}$.
 \begin{enumerate}
 \item $N_0(x)=X$, and $N_n(x)\subseteq N_m(x)$ if $m\leq n$.
@@ -91,7 +91,7 @@ is contained in $U_i$.
 
 \begin{definition}[Metric of first differences]\label{def:first-difference-metric}
 \uses{def:cylinder, def:metric-space}
-\source{\cite[Section~2.B]{Kechris1995}}
+\origin{\cite[Section~2.B]{Kechris1995}}
 The \emph{metric of first differences} on $X$ is
 \[
 d(x,y)=2^{-\Delta(x,y)}\quad(x\neq y),\qquad d(x,x)=0.
@@ -102,7 +102,7 @@ it differs from $d$ by a factor $1/2$.
 
 \begin{proposition}\label{prop:first-difference-metric}
 \uses{def:first-difference-metric, prop:cylinders, def:ultrametric-space}
-\source{see also \cite[Section~2.B and Exercise~2.2]{Kechris1995}}
+\origin{see also \cite[Section~2.B and Exercise~2.2]{Kechris1995}}
 \begin{enumerate}
 \item The function $d$ is a metric on $X$ with values in $[0,1]$, and it is an
   ultrametric: $d(x,z)\leq\max(d(x,y),d(y,z))$ for all $x,y,z\in X$.
@@ -150,7 +150,7 @@ $n=\Delta(x,y)$: then $y\in N_n(x)$, so $\rho(f(x),f(y))\leq2^{-n}=d(x,y)$.
 
 \begin{theorem}\label{thm:retraction}
 \uses{prop:first-difference-metric}
-\source{\cite[Proposition~2.8]{Kechris1995}}
+\origin{\cite[Proposition~2.8]{Kechris1995}}
 Suppose that each $E_n$ is discrete, and let $F\subseteq X$ be a nonempty closed
 set. There is a map $r\colon X\to F$ with $r(x)=x$ for every $x\in F$ and
 $d(r(x),r(y))\leq d(x,y)$ for all $x,y\in X$; in particular $r$ is continuous, and
@@ -199,7 +199,7 @@ The series converges, as $\sum_{i\in I}2^{-e(i)}\leq\sum_n2^{-n}=2$.
 
 \begin{proposition}\label{prop:countable-product-metric}
 \uses{def:countable-product-metric}
-\source{see also \cite[Section~1.B]{Kechris1995}}
+\origin{see also \cite[Section~1.B]{Kechris1995}}
 With the notation of Definition~\ref{def:countable-product-metric}:
 \begin{enumerate}
 \item $d$ is a metric on $\prod_iY_i$, and
@@ -258,7 +258,7 @@ image.
 \end{proof}
 
 \begin{definition}[Tree]\label{def:tree}
-\source{\cite[Definition~2.1]{Kechris1995}}
+\origin{\cite[Definition~2.1]{Kechris1995}}
 Let $A$ be a set. A \emph{tree} on $A$ is a set $T\subseteq A^{<\mathbb{N}}$ closed
 under initial segments: if $t\in T$ and $s$ is an initial segment of $t$, then
 $s\in T$; equivalently, $s\in T$ whenever $s^\frown a\in T$ for some $a\in A$. The
@@ -270,7 +270,7 @@ $s\in T$ is a proper initial segment of some $t\in T$.
 
 \begin{proposition}\label{prop:tree-closed-sets}
 \uses{def:tree, prop:cylinders}
-\source{\cite[Proposition~2.4]{Kechris1995}}
+\origin{\cite[Proposition~2.4]{Kechris1995}}
 Let $A$ be a set with the discrete topology.
 \begin{enumerate}
 \item For every tree $T$ on $A$, the body $[T]$ is closed in $A^{\mathbb{N}}$.
@@ -301,7 +301,7 @@ maps are inverse to each other.
 
 \begin{definition}[Subtree at a node, grafting]\label{def:tree-operations}
 \uses{def:tree}
-\source{\cite[Section~2.B]{Kechris1995}}
+\origin{\cite[Section~2.B]{Kechris1995}}
 Let $T$ be a tree on a set $A$ and $s\in A^{<\mathbb{N}}$. The
 \emph{subtree of $T$ at $s$} is $T_s=\{t\in A^{<\mathbb{N}}:s^\frown t\in T\}$. The tree $T$ \emph{grafted at $s$}, written
 $s^\frown T$, is the set of $u\in A^{<\mathbb{N}}$ such that the initial segment of

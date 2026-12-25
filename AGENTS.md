@@ -485,10 +485,13 @@ reproduce the code of Mathlib, Tau Ceti or any other library: they link to it, a
 pinned commit, from the locations that `formal/tools/locate.py` reads from a checkout of
 the library; run it again after changing links. The repository keeps no copy of that code
 or of the libraries' files either: `formal/data/` holds only where the declarations are and
-what Lean says of them, and `formal/tools/check.py` fails if code comes back. Only
-ModernMath's own Lean code is shown on the pages. LEAN-PLAN.md plans the next step:
-Lean code for every definition, and Lean code and certificates for every result, in
-ModernMath's own Lean library. That code is released under the Apache License 2.0,
+what Lean says of them, and `formal/tools/check.py` fails if code comes back. When two
+branches have changed `formal/data/mathlib-lean.json` or `tauceti-lean.json`, do not join
+them by hand or leave it to git: run `python3 formal/tools/lean_data.py join mathlib HEAD
+MERGE_HEAD` (or `tauceti`) during the merge (formal/README.md, "What Lean says of the
+declarations"). Only ModernMath's own Lean code is shown on the pages. LEAN-PLAN.md plans
+the next step: Lean code for every definition, and Lean code and certificates for every
+result, in ModernMath's own Lean library. That code is released under the Apache License 2.0,
 Mathlib's licence (`formal/lean/LICENSE`), and is written to Mathlib's standards
 (its file header, naming conventions, style and documentation guidelines) so that
 it can be submitted to Mathlib. The workflow `certify.yml` enforces them, with Tau Ceti's

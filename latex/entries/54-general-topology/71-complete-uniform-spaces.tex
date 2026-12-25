@@ -14,7 +14,7 @@ Hausdorff spaces.
 
 \begin{definition}[Cauchy filter, complete set]\label{def:cauchy-filter}
 \uses{def:uniform-structure, def:ultrafilter, def:filter-convergence}
-\source{\cite[Chapter~II, \S3, no.~1, Definition~1]{Bourbaki1989};
+\origin{\cite[Chapter~II, \S3, no.~1, Definition~1]{Bourbaki1989};
   \cite[Chapter~II, \S3, no.~1, Definition~2]{Bourbaki1989};
   \cite[Chapter~II, \S3, no.~3, Definition~3]{Bourbaki1989}}
 Let $X$ be a uniform space.
@@ -32,7 +32,7 @@ $A$. The space $X$ is \emph{complete} if the set $X$ is complete, that is, if ev
 
 \begin{proposition}[Cauchy filters]\label{prop:cauchy-filters}
 \uses{def:cauchy-filter, def:cluster-point, def:entourage-base, def:initial-uniformity, def:uniform-embedding, def:filter-convergence, def:neighbourhood}
-\source{\cite[Chapter~II, \S3, no.~1, Proposition~2, and no.~2, Corollary~2 to Proposition~5]{Bourbaki1989};
+\origin{\cite[Chapter~II, \S3, no.~1, Proposition~2, and no.~2, Corollary~2 to Proposition~5]{Bourbaki1989};
   \cite[Chapter~6, Theorem~21]{Kelley1975}; \cite[Chapter~II, \S3, no.~1, Proposition~3]{Bourbaki1989};
   \cite[Chapter~II, \S3, no.~1, Proposition~4]{Bourbaki1989}}
 Let $X$ and $Y$ be uniform spaces and $\mathcal{F}$ a proper filter on $X$.
@@ -74,7 +74,7 @@ is $V$-small.
 
 \begin{theorem}[Criteria for completeness]\label{thm:complete-uniform-criteria}
 \uses{def:cauchy-filter, def:cluster-point, def:ultrafilter, def:initial-uniformity, def:topological-space}
-\source{\cite[Theorem~8.3.20]{Engelking1989}; \cite[Chapter~6, Theorem~23]{Kelley1975}}
+\origin{\cite[Theorem~8.3.20]{Engelking1989}; \cite[Chapter~6, Theorem~23]{Kelley1975}}
 Let $X$ be a uniform space and $A\subseteq X$. The following are equivalent:
 \begin{enumerate}
 \item[(a)] $A$ is complete;
@@ -126,7 +126,7 @@ $\bigcap_{M\in\mathcal{F}}\overline{M}$ is a cluster point of $\mathcal{F}$. So 
 
 \begin{proposition}[Subsets, images, and products]\label{prop:complete-uniform-permanence}
 \uses{def:cauchy-filter, def:initial-uniformity, def:uniform-embedding, def:hausdorff-space, def:compact-space, def:dense}
-\source{\cite[Chapter~II, \S3, no.~4, Proposition~8]{Bourbaki1989}; \cite[Theorem~8.3.6]{Engelking1989};
+\origin{\cite[Chapter~II, \S3, no.~4, Proposition~8]{Bourbaki1989}; \cite[Theorem~8.3.6]{Engelking1989};
   \cite[Chapter~6, Theorem~22]{Kelley1975}; \cite[Chapter~II, \S3, no.~4, Proposition~9]{Bourbaki1989};
   \cite[Chapter~II, \S3, no.~5, Proposition~10]{Bourbaki1989}; \cite[Theorem~8.3.9]{Engelking1989}}
 Let $X$ be a uniform space.
@@ -190,7 +190,7 @@ converges to $q_j$.
 
 \begin{theorem}[Completeness by sequences]\label{thm:sequential-completeness}
 \uses{def:cauchy-filter, def:entourage-base}
-\source{\cite[Chapter~6, Theorem~24]{Kelley1975}}
+\origin{\cite[Chapter~6, Theorem~24]{Kelley1975}}
 Let $X$ be a uniform space whose uniformity has a countable fundamental system of entourages. Then $X$ is complete if
 and only if every Cauchy sequence in $X$ converges. More precisely, let $(U_n)_{n\in\mathbb{N}}$ be a sequence of
 entourages, and let every sequence $(x_n)$ in $X$ converge for which $(x_m,x_k)\in U_n$ for all $n\in\mathbb{N}$ and
@@ -215,7 +215,7 @@ $y\in(V_n\circ V_n)(x)\subseteq V(x)$. So $V(x)$ meets $M$.
 
 \begin{definition}[Totally bounded set]\label{def:totally-bounded-uniform}
 \uses{def:uniform-structure, def:entourage-base}
-\source{\cite[Section~8.3, p.~445]{Engelking1989}; \cite[Chapter~6, p.~198]{Kelley1975}}
+\origin{\cite[Section~8.3, p.~445]{Engelking1989}; \cite[Chapter~6, p.~198]{Kelley1975}}
 A set $A$ in a uniform space $X$ is \emph{totally bounded}, or \emph{precompact}, if for every entourage $V$ of $X$
 there is a finite set $F\subseteq X$ with $A\subseteq V(F)$. The space $X$ is \emph{totally bounded} if the set $X$ is
 totally bounded.
@@ -226,7 +226,7 @@ Proposition~\ref{prop:uniform-completion-properties}).
 
 \begin{proposition}[Totally bounded sets]\label{prop:totally-bounded-uniform}
 \uses{def:totally-bounded-uniform, def:cauchy-filter, def:initial-uniformity, def:interior-closure, def:ultrafilter}
-\source{\cite[Chapter~II, \S4, no.~2, Proposition~1]{Bourbaki1989}; \cite[Theorem~8.3.2]{Engelking1989};
+\origin{\cite[Chapter~II, \S4, no.~2, Proposition~1]{Bourbaki1989}; \cite[Theorem~8.3.2]{Engelking1989};
   \cite[Chapter~II, \S4, no.~2, Proposition~2]{Bourbaki1989};
   \cite[Chapter~II, \S4, no.~2, Proposition~3]{Bourbaki1989}; \cite[Theorem~8.3.3]{Engelking1989};
   \cite[Chapter~II, \S4, no.~2, Example]{Bourbaki1989}}
@@ -283,7 +283,7 @@ the sets $\{x_n\}$ with $n<N$ are $V$-small.
 
 \begin{theorem}[Compactness in uniform spaces]\label{thm:compact-uniform}
 \uses{def:compact-space, def:cauchy-filter, def:totally-bounded-uniform}
-\source{\cite[Theorem~8.3.16]{Engelking1989}; \cite[Chapter~II, \S4, no.~2, Corollary to Theorem~3]{Bourbaki1989};
+\origin{\cite[Theorem~8.3.16]{Engelking1989}; \cite[Chapter~II, \S4, no.~2, Corollary to Theorem~3]{Bourbaki1989};
   \cite[Chapter~6, Theorem~32]{Kelley1975}}
 A subset of a uniform space is compact if and only if it is complete and totally bounded.
 \end{theorem}
@@ -300,7 +300,7 @@ complete (Theorem~\ref{thm:complete-uniform-criteria}).
 
 \begin{corollary}[Compact closures]\label{cor:compact-closure-uniform}
 \uses{def:cauchy-filter, def:totally-bounded-uniform, def:compact-space, def:interior-closure, def:entourage-base, def:hausdorff-space}
-\source{\cite[Chapter~II, \S4, no.~2, Definition~2 and Theorem~3]{Bourbaki1989}}
+\origin{\cite[Chapter~II, \S4, no.~2, Definition~2 and Theorem~3]{Bourbaki1989}}
 Let $X$ be a complete uniform space.
 \begin{enumerate}
 \item A set $A\subseteq X$ is totally bounded if and only if $\overline{A}$ is compact.
@@ -325,7 +325,7 @@ $K\subseteq V(\{x_0,\dots,x_{u(n)}\})$. So $K$ is totally bounded, and (1) appli
 
 \begin{example}\label{ex:complete-uniform-spaces}
 \uses{def:cauchy-filter, def:totally-bounded-uniform, ex:uniformities, thm:complete-criteria, lem:ultrafilter-lemma, thm:compact-uniform, def:cauchy-sequence, def:totally-bounded}
-\source{\cite[Chapter~II, \S3, no.~3, Example]{Bourbaki1989}}
+\origin{\cite[Chapter~II, \S3, no.~3, Example]{Bourbaki1989}}
 \begin{enumerate}
 \item A set with the discrete uniformity is complete: a Cauchy filter contains a set $\{x\}$, so it converges to $x$.
 It is totally bounded only if it is finite.

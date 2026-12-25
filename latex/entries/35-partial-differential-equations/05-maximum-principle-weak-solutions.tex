@@ -19,7 +19,7 @@ $c$ and constants $\lambda$, $\Lambda$, $\beta$, and $\gamma$ (Definition~\ref{d
 Lu=-\operatorname{div}(A\nabla u)+b\cdot\nabla u+cu,
 \]
 and $a_L$ is its bilinear form (Definition~\ref{def:elliptic-form}). We write $t^+=\max(t,0)$, $\{u>l\}=\{x\in\Omega:u(x)>l\}$, and $|E|$ for the measure of a set $E$. The essential supremum of $u$ is $\operatorname{ess\,sup}u$. Inequalities on $\partial\Omega$ are those of Definition~\ref{def:boundary-inequality} for $p=2$, and inequalities
-on $\Omega$ hold almost everywhere. The strong maximum principle for weak solutions is not treated.
+on $\Omega$ hold almost everywhere. The strong maximum principle for weak solutions is Theorem~\ref{thm:strong-maximum-principle-weak}.
 
 \subsection{Weak subsolutions}
 
@@ -220,7 +220,7 @@ There is a constant $C$ that depends only on $n$, $q$, and $\beta|\Omega|^{1/n}/
 \end{theorem}
 
 \begin{proof}
-\uses{prop:truncation-supremum-bound, prop:truncation-zero-boundary, thm:piecewise-chain-rule, prop:positive-part-gradient, cor:gradient-level-sets, thm:sobolev-finite-measure, prop:weak-subsolutions, prop:boundary-inequality}
+\uses{prop:truncation-supremum-bound, prop:truncation-zero-boundary, thm:piecewise-chain-rule, prop:positive-part-gradient, cor:gradient-level-sets, thm:sobolev-finite-measure, prop:weak-subsolutions, prop:boundary-inequality, thm:weak-maximum-principle-divergence}
 Let $\delta$ and $s$ be as in the proof of Proposition~\ref{prop:truncation-supremum-bound}.
 
 (1) Let $w=(u-k)^+\in H^1_0(\Omega)$. Let $v\in H^1_0(\Omega)$ satisfy $v\ge0$, and let $v=0$ almost everywhere on $\{w=0\}$. Then $\nabla v=0$ almost everywhere on this set (Corollary~\ref{cor:gradient-level-sets}), while $\nabla u=\nabla w$ and $cuv\ge0$ on $\{w>0\}=\{u>k\}$. So $Lu\le f+\operatorname{div}F$ gives
@@ -272,7 +272,7 @@ Hence $z\le C_1=\frac{C_0}2(5+B^2)$ almost everywhere. As $Z$ is increasing and 
 \end{proof}
 
 \begin{example}[The hypotheses on $c$ and $q$]\label{ex:weak-supremum-hypotheses}
-\uses{thm:weak-maximum-principle-divergence, thm:weak-supremum-bound, ex:log-log-sobolev, prop:sobolev-zero-boundary, prop:continuous-zero-boundary}
+\uses{thm:weak-maximum-principle-divergence, thm:weak-supremum-bound, ex:log-log-sobolev, prop:sobolev-zero-boundary, prop:continuous-zero-boundary, cor:weak-comparison}
 \begin{enumerate}
 \item The function $\sin x$ on $(0,\pi)$ belongs to $H^1_0(0,\pi)$ and satisfies $-u''-u=0$. So Theorem~\ref{thm:weak-maximum-principle-divergence} and the uniqueness in Corollary~\ref{cor:weak-comparison} fail for $c=-1$.
 \item Let $n\ge2$. In Theorem~\ref{thm:weak-supremum-bound} the condition $q>n$ cannot be replaced by $q=n$. By Example~\ref{ex:log-log-sobolev}(1) the function $u(x)=\log\log(4/|x|)$ on the unit ball $B$ belongs to $W^{1,n}(B)\subseteq H^1(B)$. It is a weak solution of $-\Delta u=\operatorname{div}F$ for $F=-\nabla u\in L^n(B;\mathbb{R}^n)$, because both sides

@@ -8,13 +8,13 @@ Most results are stated for pseudometrics, and those for metrics follow with the
 
 \begin{definition}[Metrizable space, pseudometrizable space]\label{def:metrizable-space}
 \uses{def:metric-topology, def:metric-space}
-\source{\cite[Chapter~4, p.~124]{Kelley1975}; \cite[Section~4.1, p.~249]{Engelking1989}}
+\origin{\cite[Chapter~4, p.~124]{Kelley1975}; \cite[Section~4.1, p.~249]{Engelking1989}}
 Let $X$ be a topological space. A pseudometric or metric on $X$ is \emph{compatible} with the topology of $X$ if its topology (Definition~\ref{def:metric-topology}) is the topology of $X$. The space $X$ is \emph{pseudometrizable} if there is a compatible pseudometric on $X$, and \emph{metrizable} if there is a compatible metric on $X$.
 \end{definition}
 
 \begin{proposition}[Properties of pseudometrizable spaces]\label{prop:metrizable-spaces}
 \uses{def:metrizable-space, def:t0-t1-spaces, def:hausdorff-space, def:separation-quotient, def:countability-axioms, def:regular-space, def:perfectly-normal, def:paracompact-space, def:compact-space, def:sequentially-compact}
-\source{\cite[Chapter~4, p.~124]{Kelley1975}}
+\origin{\cite[Chapter~4, p.~124]{Kelley1975}}
 Let $X$ be a topological space.
 \begin{enumerate}
 \item $X$ is metrizable if and only if it is a pseudometrizable $T_0$ space, and then every compatible pseudometric on $X$ is a metric. In particular metrizable spaces are Hausdorff spaces.
@@ -39,7 +39,7 @@ neighbourhoods (Proposition~\ref{prop:metric-balls}(2) and (3)).
 
 \begin{proposition}[Permanence of metrizability]\label{prop:metrizable-permanence}
 \uses{def:metrizable-space, def:embedding, def:product-topology, def:sum-topology, def:subspace}
-\source{\cite[Section~4.2, p.~258]{Engelking1989}; \cite[Chapter~4, Theorem~14]{Kelley1975};
+\origin{\cite[Section~4.2, p.~258]{Engelking1989}; \cite[Chapter~4, Theorem~14]{Kelley1975};
   \cite[Theorem~4.2.2]{Engelking1989}; \cite[Theorem~4.2.1]{Engelking1989}}
 Let $X$ be a topological space.
 \begin{enumerate}
@@ -64,7 +64,7 @@ $\min(1,d)$. If all the $d_i$ are metrics, $\min(1,d)$ is a metric.
 
 \begin{lemma}[Pseudometrics from chains]\label{lem:chain-pseudometric}
 \uses{def:metric-space}
-\source{\cite[Chapter~6, Lemma~12]{Kelley1975}; see also \cite[Section~2]{Frink1937}}
+\origin{\cite[Chapter~6, Lemma~12]{Kelley1975}; see also \cite[Section~2]{Frink1937}}
 Let $X$ be a set and $r\colon X\times X\to[0,\infty)$ a map with $r(x,x)=0$ and $r(x,y)=r(y,x)$ for all $x,y\in X$. For $x,y\in X$ let $d(x,y)$ be the infimum of the sums
 \[
 r(x_0,x_1)+r(x_1,x_2)+\dots+r(x_{n-1},x_n)
@@ -87,7 +87,7 @@ $r(x_m,x_{m+1})=a_m\le S$. The assumption gives $r(x_0,x_n)\le2S$.
 
 \begin{theorem}[Metrisation of uniformities]\label{thm:metrizable-uniformity}
 \uses{def:metrizable-space, def:uniform-structure, prop:metric-balls, def:t0-t1-spaces, def:metric-space}
-\source{\cite[Chapter~6, Theorem~13]{Kelley1975}; \cite[Theorem~8.1.21]{Engelking1989}}
+\origin{\cite[Chapter~6, Theorem~13]{Kelley1975}; \cite[Theorem~8.1.21]{Engelking1989}}
 Let $X$ be a set.
 \begin{enumerate}
 \item A uniformity on $X$ is the uniformity of a pseudometric (Proposition~\ref{prop:metric-balls}(5)) if and only if it has a countable fundamental system of entourages, that is, a sequence of entourages $V_1,V_2,\dots$ such that every entourage contains some $V_n$. If moreover the
@@ -119,7 +119,7 @@ topological groups (Theorem~\ref{thm:birkhoff-kakutani}).
 
 \begin{proposition}[Separable subsets of pseudometrizable spaces]\label{prop:separable-pseudometrizable}
 \uses{def:metrizable-space, def:separable, def:countability-axioms, def:lindelof, def:embedding, def:sigma-compact, def:subspace, def:dense, def:compact-space, def:continuous-map}
-\source{\cite[Corollary~4.1.16]{Engelking1989}}
+\origin{\cite[Corollary~4.1.16]{Engelking1989}}
 Let $X$ be a pseudometrizable space and $A\subseteq X$.
 \begin{enumerate}
 \item The following are equivalent: the set $A$ is separable; $A$ has a countable subset that is dense in $A$; the subspace $A$ is second countable; the subspace $A$ is a Lindelöf space. In particular $X$ is separable if and only if it is second countable, and if and only if it is a Lindelöf
@@ -145,7 +145,7 @@ The \emph{Hilbert cube} is the product $[0,1]^{\mathbb{N}}$. Let $\ell^\infty$ b
 
 \begin{theorem}[Urysohn's metrisation theorem]\label{thm:urysohn-metrization}
 \uses{def:metrizable-space, def:countability-axioms, def:regular-space, def:embedding, def:metric-space, def:product-topology}
-\source{\cite[Theorem~4.2.9]{Engelking1989}; \cite[Theorem~1.1]{Kechris1995};
+\origin{\cite[Theorem~4.2.9]{Engelking1989}; \cite[Theorem~1.1]{Kechris1995};
   \cite[p.~310]{Urysohn1925a}; \cite{Tychonoff1926}}
 Let $X$ be a second countable topological space.
 \begin{enumerate}
@@ -169,7 +169,7 @@ The spaces $[0,1]^{\mathbb{N}}$ and $\ell^\infty$ are metrizable, so $X$ is pseu
 
 \begin{theorem}[Compact metrizable spaces]\label{thm:compact-metrizable}
 \uses{def:metrizable-space, def:compact-space, def:hausdorff-space, def:countability-axioms, def:continuous-map, def:homeomorphism, def:subspace, def:product-topology}
-\source{\cite[p.~275]{Urysohn1924}; \cite[Theorem~4.2.8]{Engelking1989};
+\origin{\cite[p.~275]{Urysohn1924}; \cite[Theorem~4.2.8]{Engelking1989};
   \cite[Satz~VI, p.~562]{Alexandroff1927}}
 \begin{enumerate}
 \item For a compact Hausdorff space $X$ the following are equivalent:
@@ -197,7 +197,7 @@ The nonempty spaces in (2) are the continuous images of the Cantor space in Haus
 
 \begin{example}\label{ex:metrizable-spaces}
 \uses{def:metrizable-space, prop:metrizable-spaces, prop:separable-pseudometrizable}
-\source{\cite[Examples~1.2.2 and~1.3.9]{Engelking1989}}
+\origin{\cite[Examples~1.2.2 and~1.3.9]{Engelking1989}}
 \begin{enumerate}
 \item A discrete space is metrizable, with $d(x,y)=1$ for $x\ne y$. An indiscrete space is pseudometrizable, with $d=0$. It is metrizable only if it has at most one point.
 \item The spaces $[0,\infty]$ and $[-\infty,\infty]$ are metrizable, because they are homeomorphic to $[0,1]$.

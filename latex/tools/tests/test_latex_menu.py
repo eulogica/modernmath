@@ -81,6 +81,12 @@ class LatexMenuTest(unittest.TestCase):
             with self.subTest(e["file"]):
                 self.assertEqual(self.tree.entries[e["file"]]["title"], site_map.plain(title))
 
+    def test_the_letters_that_tex_writes_as_commands(self):
+        for tex, title in ((r"J\o rgensen's inequality", "Jørgensen’s inequality"),
+                           (r"J{\o}rgensen", "Jørgensen"), (r"\L o\'s and Erd\H{o}s", "Łoś and Erdős"),
+                           (r"Gau\ss{} sums", "Gauß sums"), (r"$\ell^1$ and $\omega$", "ℓ¹ and ω")):
+            self.assertEqual(site_map.plain(tex), title)
+
     def test_a_title_with_two_readings_keeps_that_of_the_page(self):
         for tex, title in {
                 r"\texorpdfstring{$\sigma$}{σ}-compact spaces": "σ-compact spaces",

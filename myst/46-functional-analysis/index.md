@@ -46,6 +46,7 @@ $\ell^p$](#sec-sequence-spaces-structure),
 [the sums of a family of normed spaces for an exponent $p$](#sec-sums-normed-spaces), with
 [the operators between them](#sec-operators-sums) and
 [the case of finitely many spaces](#sec-finite-products-lp-norms),
+[the projective norm on tensor products](#sec-projective-tensor-norm),
 and
 [Rosenthal's $\ell^1$ theorem, Tsirelson's space, and hereditarily indecomposable
 spaces](#sec-subspace-structure);
@@ -90,7 +91,8 @@ their [embeddings](#sec-sobolev-embeddings-higher-order), the
 [truncations](#sec-truncations-sobolev-functions), and the
 Sobolev spaces of fractional order, which are defined by
 [the differences of a function](#sec-fractional-sobolev-spaces) or by
-[its Fourier transform](#sec-bessel-potential-spaces). For functions with values in a Banach space it
+[its Fourier transform](#sec-bessel-potential-spaces). It also treats
+[Hölder spaces and Campanato's theorem](#sec-holder-spaces). For functions with values in a Banach space it
 treats [the Bochner integral](#sec-bochner-integral),
 [weak derivatives with respect to the time](#sec-weak-time-derivatives), and
 [the Aubin–Lions lemma](#sec-aubin-lions).
@@ -101,6 +103,9 @@ involving infinite-dimensional spaces)* treats
 [the derivatives of
 bi-Lipschitz maps and the complexity
 of the set of points at which the range of the derivative contains a given vector](#sec-bilipschitz-derivatives).
+It continues with [bounded multilinear maps](#sec-bounded-multilinear-maps),
+[their currying](#sec-multilinear-currying) and [derivatives](#sec-derivatives-multilinear-maps), and
+[bounded alternating maps](#sec-bounded-alternating-maps).
 *46Hxx Topological algebras, normed rings and algebras, Banach algebras* treats
 [Banach algebras and the spectrum](#sec-banach-algebras). It continues with
 [spectra in algebras over a field](#sec-spectra-in-algebras),
