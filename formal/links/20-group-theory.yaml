@@ -391,3 +391,41 @@ thm:homology-finite-groups:
       Parts (1) and (2), and part (3) for homology with the integers as the ring. The proofs use the
       transfer in homology and the corestriction in cohomology.
     checked: 2026-12-25
+
+# Bounded cohomology, ℓ¹-homology, and quasimorphisms.
+def:bounded-cohomology-group:
+  - decl: ContinuousLinearMap.hochschildBimoduleCohomology
+    source: tauceti
+    match: related
+    note: >-
+      The bounded Hochschild cohomology of a normed algebra with coefficients in a normed bimodule.
+      The definition of this page is the analogue for the functions on a group.
+    checked: 2026-12-25
+
+thm:bounded-cohomology-amenable:
+  - decl: [TauCeti.IsAmenable, TauCeti.isAmenable_iff_forall_subsingleton_hochschildBimoduleCohomology_one]
+    source: tauceti
+    match: related
+    note: >-
+      The analogue of the equivalence of (a) and (c) for normed algebras, where it is the definition
+      of amenability. The relation with the amenability of groups is not a part of the declarations.
+    checked: 2026-12-25
+
+prop:l1-chains-dual:
+  - decl: lp.bcfDualEquiv
+    source: tauceti
+    match: partial
+    note: >-
+      The case of real coefficients in one degree. The bounded functions on a discrete space are
+      isometrically isomorphic to the dual of its ℓ¹-space. The differentials are not considered.
+    checked: 2026-12-25
+
+ex:translation-number:
+  - decl: [CircleDeg1Lift, CircleDeg1Lift.translationNumber, CircleDeg1Lift.dist_map_map_zero_lt, CircleDeg1Lift.tendsto_translationNumber, CircleDeg1Lift.dist_map_zero_translationNumber_le, CircleDeg1Lift.translationNumber_translate, CircleDeg1Lift.translationNumber_of_eq_add_int]
+    match: partial
+    note: >-
+      Parts (1) and (2). The first declaration is the monoid of all monotone maps that commute with
+      the translation by one, and the group of the example consists of its invertible elements. The third
+      declaration is the estimate that makes the value at zero a quasimorphism. Part (3) is not
+      formalised.
+    checked: 2026-12-25
