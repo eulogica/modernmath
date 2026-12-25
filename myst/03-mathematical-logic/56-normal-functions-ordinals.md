@@ -44,6 +44,9 @@ closed class, unbounded class, and enumerating function are those of
 and {prf:ref}`def-supremum-ordinals`. For a function $F$ the $n$-th iterate is $F^n$, so that
 $F^0(\alpha)=\alpha$ and $F^{n+1}(\alpha)=F(F^n(\alpha))$.
 
+(sec-normal-function-fixed-points)=
+## Fixed points and derivatives
+
 :::{prf:theorem} Fixed points of normal functions
 :label: thm-normal-function-fixed-points
 
@@ -171,6 +174,9 @@ $\alpha^\omega\beta<\alpha^\omega\beta+\gamma\leq\alpha^\omega\beta+\alpha^\omeg
 $\delta\geq\beta+1$, and $\alpha^\omega(\beta+1)$ is the least such fixed point.
 The last statement is the case $\beta=0$, $\gamma=1$.
 :::
+
+(sec-principal-ordinals)=
+## Principal ordinals
 
 :::{prf:definition} Principal ordinal
 :label: def-principal-ordinal
@@ -398,6 +404,9 @@ $\xi\mapsto\omega^\xi$ is normal and $\omega<\delta$, so $\omega^\delta=\delta$ 
 shown above.
 :::
 
+(sec-cantor-normal-form)=
+## Cantor normal form
+
 :::{prf:theorem} Cantor normal form
 :label: thm-cantor-normal-form
 
@@ -498,6 +507,9 @@ $\omega^\alpha=\alpha$, then $\omega^\alpha$ is the normal form of $\alpha$ to t
 $\omega$. The least such ordinal is $\varepsilon_0$, see also
 {prf:ref}`prop-epsilon-numbers`.
 :::
+
+(sec-veblen-functions)=
+## Veblen functions
 
 :::{prf:definition} Veblen functions
 :label: def-veblen-functions
@@ -631,6 +643,9 @@ $\varphi_\xi$, and it is a value of $\varphi_\alpha$. If $\xi>\alpha$, then a va
 $\delta$ of $\varphi_\xi$ would satisfy $\varphi_\alpha(\delta)=\delta$, which is not the
 case.
 :::
+
+(sec-epsilon-numbers)=
+## Epsilon numbers and strongly critical ordinals
 
 :::{prf:definition} Epsilon numbers, strongly critical ordinals
 :label: def-epsilon-gamma-numbers
@@ -799,6 +814,9 @@ $\varphi^F_\eta(\gamma)=\varphi^F_\eta(\varphi^F_\beta(\gamma))=
 \varphi^F_\beta(\gamma)=\gamma$ for $\eta<\beta$ as well. For example, the functions that
 start with $\alpha\mapsto\varepsilon_\alpha$ are the functions $\varphi_{1+\alpha}$.
 :::
+
+(sec-ordinals-order-topology)=
+## The order topology and transfinite iteration
 
 :::{prf:definition} Order topology of an ordinal
 :label: def-order-topology-ordinals

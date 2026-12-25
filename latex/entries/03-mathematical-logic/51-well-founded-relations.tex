@@ -42,6 +42,8 @@ a step of a computation is written $\to$, and $x\to y$ is read ``$x$ reduces to
 $y$''. The supremum of a set of ordinals is as in
 Definition~\ref{def:supremum-ordinals}, and the supremum of the empty set is $0$.
 
+\subsection{Accessible points, induction, and recursion}\label{sec:well-founded-induction}
+
 \begin{definition}[Well-founded relation]\label{def:well-founded-relation}
 \source{\cite[p.~25]{Jech2003}}
 Let $R$ be a relation on a set $X$ and $S\subseteq X$. A point $m\in S$ is an
@@ -270,6 +272,8 @@ $g(a)=f(a)$. So $a<b$, and $g(a)<g(b)=f(a)$. Exchanging the roles of $f$ and $g$
 gets $f(a)<g(a)$, a contradiction.
 \end{proof}
 
+\subsection{The rank function}\label{sec:well-founded-rank}
+
 \begin{definition}[Rank]\label{def:rank-function-relation}
 \uses{def:well-founded-relation, thm:well-founded-induction, def:ordinal, def:supremum-ordinals}
 \source{\cite[Theorem~2.27]{Jech2003}}
@@ -367,6 +371,8 @@ $\sup\{\omega\cdot(m-1)+k+1:k\in\mathbb{N}\}=\omega\cdot m$; and $(0,0)$ has no
 predecessors. So points can have infinite rank, although every descending sequence is
 finite.
 \end{example}
+
+\subsection{Closures and confluence}\label{sec:closures-confluence}
 
 \begin{definition}[Closures of a relation]\label{def:relation-closures}
 Let $R$ be a relation on a set $X$. A \emph{chain} for $R$ of length $n\in\mathbb{N}$
@@ -596,6 +602,8 @@ Theorem~\ref{thm:church-rosser} fails for the points $b$, $c$, $a$ in the place 
 $b$, $c$: the only point to which $a$ reduces in any number of steps is $a$, and
 $c\to^{=}a$ does not hold.
 \end{example}
+
+\subsection{Multisets and termination}\label{sec:multisets-termination}
 
 \begin{definition}[Multisets and their reduction]\label{def:multiset-move}
 A \emph{finite multiset} on a set $X$ is a function $s\colon X\to\mathbb{N}$ with

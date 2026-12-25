@@ -26,6 +26,9 @@ description of their continuous linear functionals ({prf:ref}`lem-span-functiona
 ({prf:ref}`thm-tvs-banach-alaoglu`); and Mazur's theorem
 ({prf:ref}`thm-locally-convex-mazur` and {prf:ref}`cor-weak-convex-combinations`).
 
+(sec-locally-convex-hahn-banach)=
+## The Hahn–Banach theorems
+
 :::{prf:definition} Dual of a topological vector space
 :label: def-topological-dual
 
@@ -137,6 +140,9 @@ choose $c$ with $|c|=1$ and $cf(x)=|f(x)|$; then $cx\in B$, as $B$ is balanced, 
 $|f(x)|=\operatorname{Re}f(cx)<1$.
 :::
 
+(sec-pairings-weak-topologies)=
+## Pairings and weak topologies
+
 :::{prf:definition} Pairings and weak topologies
 :label: def-dual-pair
 
@@ -228,6 +234,9 @@ $y=y'$. For the last assertions, apply this to the pairing of $E$ and $E^*$, whi
 points of $E^*$, and to the pairing of $E^*$ and $E$, which separates the points of $E$ when
 $E^*$ does.
 :::
+
+(sec-polars)=
+## Polars, compactness, and convex sets
 
 :::{prf:definition} Polars
 :label: def-polar

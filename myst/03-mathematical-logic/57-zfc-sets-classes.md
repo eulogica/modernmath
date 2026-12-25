@@ -3,8 +3,8 @@
 
 The axiom of regularity says that membership is a well-founded relation. So sets can be
 studied by induction along $\in$, and every set is obtained from the empty set by iterating
-the power set operation transfinitely. The first part of the page develops this picture. It
-contains induction on sets ({prf:ref}`thm-membership-induction`), transitive sets
+the power set operation transfinitely. The first three sections develop this picture. They
+contain induction on sets ({prf:ref}`thm-membership-induction`), transitive sets
 ({prf:ref}`prop-transitive-sets`), the rank of a set, and the cumulative hierarchy of the
 sets $V_\alpha$ ({prf:ref}`def-von-neumann-hierarchy`, {prf:ref}`prop-rank-rules`,
 {prf:ref}`thm-von-neumann-hierarchy`, and {prf:ref}`prop-hierarchy-cardinality`), the
@@ -14,7 +14,7 @@ and {prf:ref}`prop-ordinals-order-types`), ordered pairs and functions
 ({prf:ref}`prop-kuratowski-pairs`), and hereditary properties
 ({prf:ref}`prop-hereditary-classes`).
 
-The second part constructs a model of set theory from well-founded trees. Let $\kappa$ be an
+The fourth section constructs a model of set theory from well-founded trees. Let $\kappa$ be an
 inaccessible cardinal. A pre-set is a family of pre-sets indexed by an ordinal less than
 $\kappa$ ({prf:ref}`def-pre-set`), and two pre-sets are equivalent if they have the same
 members up to equivalence ({prf:ref}`def-extensional-equivalence` and
@@ -35,6 +35,9 @@ parameters. The power set of $x$ is denoted by $\mathcal{P}(x)$, and $\bigcup x$
 the elements of $x$. Ordinals are denoted by $\alpha,\beta,\lambda$; as in
 {prf:ref}`def-ordinal`, an ordinal is a transitive set that is well-ordered by $\in$. The
 supremum of an empty set of ordinals is $0$.
+
+(sec-membership-induction)=
+## Induction on sets and transitive sets
 
 :::{prf:lemma}
 :label: lem-least-transitive-set
@@ -97,6 +100,9 @@ $u\in\mathcal{P}(x)$ and $v\in u$, then $v\in x$, hence $v\subseteq x$ and $v\in
 Finally let all elements of $x$ be transitive, and let $v\in u\in\bigcup x$. There is $y\in x$
 with $u\in y$, and $v\in y\subseteq\bigcup x$.
 :::
+
+(sec-cumulative-hierarchy)=
+## Rank and the cumulative hierarchy
 
 :::{prf:definition} Rank, cumulative hierarchy
 :label: def-von-neumann-hierarchy
@@ -353,6 +359,9 @@ $|\lambda|\leq\beth_\lambda$ by {prf:ref}`prop-beth-numbers`(2) and
 $|V_{\omega+\alpha}|=\beth_\alpha\leq\beth_\lambda$ for $\alpha<\lambda$.
 :::
 
+(sec-hereditary-properties)=
+## Pairs, functions, and hereditary properties
+
 :::{prf:definition} Ordered pair, product, function
 :label: def-kuratowski-pair
 
@@ -458,6 +467,9 @@ a set of ordinals less than $\kappa$ with $|X|\leq|x|<\kappa=\operatorname{cf}(\
 $\operatorname{rank}(x)=\sup\{\xi+1:\xi\in X\}<\kappa$ by
 {prf:ref}`prop-cofinality-ordinals`(2), and $x\in V_\kappa$.
 :::
+
+(sec-pre-set-model)=
+## A model of set theory from pre-sets
 
 :::{prf:definition} Pre-set
 :label: def-pre-set
@@ -783,6 +795,9 @@ $V_\kappa$ is a model of ZFC in which there is no inaccessible cardinal.
 
 :::
 
+(sec-proper-classes)=
+## Sets and proper classes
+
 :::{prf:definition} Class over $V_\kappa$
 :label: def-class-of-sets
 
@@ -844,6 +859,9 @@ By {prf:ref}`thm-classes-over-v-kappa`(1) and
 {prf:ref}`prop-inaccessible-hierarchy`(1), all proper classes over $V_\kappa$ have the
 same cardinality $\kappa$: a class over $V_\kappa$ is proper if and
 only if there is a bijection between it and the class $V_\kappa$ of all sets.
+
+(sec-hereditarily-finite-lists)=
+## Hereditarily finite lists
 
 :::{prf:definition} Hereditarily finite list
 :label: def-hereditarily-finite-list

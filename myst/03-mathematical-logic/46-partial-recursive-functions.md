@@ -47,6 +47,9 @@ function $g\colon\subseteq\mathbb{N}\to\mathbb{N}$, $\mu y\,(g(y)=0)$ is the lea
 such that $g(y)=0$ and $g(i)\downarrow$ for all $i<y$; it is undefined if there is no
 such $y$.
 
+(sec-partial-recursive-closure)=
+## Definition and closure properties
+
 :::{prf:definition} Partial recursive function
 :label: def-partial-recursive
 
@@ -198,6 +201,9 @@ then $S(k+1,m)\uparrow$ and $N(m)\uparrow$. If all $x_i$, $i\in\mathbb{N}$, are
 defined, then all $S(i,m)$ are odd and $N(m)\uparrow$. So $f^\infty$ is given by
 $m\mapsto\lfloor S(N(m),m)/2\rfloor$.
 :::
+
+(sec-recursive-indices)=
+## Indices
 
 :::{prf:definition} Index
 :label: def-recursive-index
@@ -358,6 +364,9 @@ $u(z)\simeq k(\langle z,0\rangle)$ is as required.
 By {prf:ref}`thm-index-existence` there are only countably many partial recursive
 functions, so there are uncountably many functions $\mathbb{N}\to\mathbb{N}$ that are
 not computable.
+
+(sec-kleene-normal-form)=
+## Stages, universal functions, and the normal form
 
 :::{prf:definition} Evaluation at a stage
 :label: def-stage-evaluation
@@ -637,6 +646,9 @@ is partial recursive.
 The point of {prf:ref}`prop-partial-recursive-cases` is that $f(x)$ may be
 defined although the function of the other case is undefined at $x$. Composition alone
 does not give this, as a composite is defined only where all its parts are.
+
+(sec-recursion-theorem)=
+## The $s$-$m$-$n$ theorem and the recursion theorem
 
 :::{prf:theorem} The $s$-$m$-$n$ theorem
 :label: thm-smn

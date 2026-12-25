@@ -46,6 +46,8 @@ function $g\colon\subseteq\mathbb{N}\to\mathbb{N}$, $\mu y\,(g(y)=0)$ is the lea
 such that $g(y)=0$ and $g(i)\downarrow$ for all $i<y$; it is undefined if there is no
 such $y$.
 
+\subsection{Definition and closure properties}\label{sec:partial-recursive-closure}
+
 \begin{definition}[Partial recursive function]\label{def:partial-recursive}
 \uses{def:primitive-recursive}
 \source{\cite[Definition~II.1.1]{Odifreddi1989}}
@@ -199,6 +201,8 @@ then $S(k+1,m)\uparrow$ and $N(m)\uparrow$. If all $x_i$, $i\in\mathbb{N}$, are
 defined, then all $S(i,m)$ are odd and $N(m)\uparrow$. So $f^\infty$ is given by
 $m\mapsto\lfloor S(N(m),m)/2\rfloor$.
 \end{proof}
+
+\subsection{Indices}\label{sec:recursive-indices}
 
 \begin{definition}[Index]\label{def:recursive-index}
 \uses{def:pairing-function, prop:pairing-function-basic}
@@ -363,6 +367,8 @@ $u(z)\simeq k(\langle z,0\rangle)$ is as required.
 By Theorem~\ref{thm:index-existence} there are only countably many partial recursive
 functions, so there are uncountably many functions $\mathbb{N}\to\mathbb{N}$ that are
 not computable.
+
+\subsection{Stages, universal functions, and the normal form}\label{sec:kleene-normal-form}
 
 \begin{definition}[Evaluation at a stage]\label{def:stage-evaluation}
 \uses{def:pairing-function, def:recursive-index}
@@ -652,6 +658,8 @@ is partial recursive.
 The point of Proposition~\ref{prop:partial-recursive-cases} is that $f(x)$ may be
 defined although the function of the other case is undefined at $x$. Composition alone
 does not give this, as a composite is defined only where all its parts are.
+
+\subsection{The \texorpdfstring{$s$-$m$-$n$}{s-m-n} theorem and the recursion theorem}\label{sec:recursion-theorem}
 
 \begin{theorem}[The $s$-$m$-$n$ theorem]\label{thm:smn}
 \uses{def:primitive-recursive, def:recursive-index}

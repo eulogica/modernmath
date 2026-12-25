@@ -39,6 +39,9 @@ need not be defined on the whole space. For vector spaces $X$ and $Y$, $X\times 
 is the vector space of pairs $(x,y)$ with $x\in X$ and $y\in Y$. For a subset $A$ of
 a normed space or of a product of normed spaces, $\overline{A}$ is its closure.
 
+(sec-operator-graphs)=
+## Partially defined operators and their graphs
+
 :::{prf:definition} Partially defined operator
 :label: def-partially-defined-operator
 
@@ -168,6 +171,9 @@ is injective and linear. Its graph is $G(T^{-1})=\{(y,x):(x,y)\in G(T)\}$, its
 range is $D(T)$, and it is injective.
 :::
 
+(sec-closed-operators)=
+## Closed operators and closures
+
 :::{prf:definition} Closed and closable operators, closure
 :label: def-closed-operator
 
@@ -289,6 +295,9 @@ $(0,x)\in G(\overline{T^{-1}})$, and $x=0$ by
 {prf:ref}`prop-partially-defined-graph`(1). So $\overline{T}$ is injective.
 :::
 
+(sec-unbounded-adjoint)=
+## The adjoint
+
 :::{prf:definition} Formal adjoint
 :label: def-formal-adjoint
 
@@ -401,6 +410,9 @@ $v\mapsto\langle v,w\rangle$, which are continuous by the Cauchy–Schwarz
 inequality. So $G(T^*)$ is closed for the norm of $K\oplus_2H$, that is, in the
 product topology, and $T^*$ is closed ({prf:ref}`def-closed-operator`).
 :::
+
+(sec-unbounded-self-adjoint)=
+## Symmetric and self-adjoint operators
 
 :::{prf:definition} Symmetric and self-adjoint operators
 :label: def-unbounded-self-adjoint

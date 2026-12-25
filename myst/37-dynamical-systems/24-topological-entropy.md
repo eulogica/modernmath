@@ -35,6 +35,9 @@ with $\min\emptyset=\infty$; logarithms are taken in $[-\infty,+\infty]$, with
 $\log 0=-\infty$ and $\log\infty=+\infty$, and $\frac1n(\pm\infty)=\pm\infty$ for
 $n\geq1$.
 
+(sec-dynamical-covers-nets)=
+## Dynamical entourages, covers, and nets
+
 :::{prf:definition} Dynamical entourage
 :label: def-dynamical-entourage
 
@@ -143,6 +146,9 @@ dynamical net has at most one element, and $\mathrm{net}_n(T,F,U)=1$.
 dynamical cover of $F\cup G$.
 :::
 
+(sec-entropy-definition)=
+## Definition by covers and by nets
+
 :::{prf:definition} Topological entropy
 :label: def-topological-entropy
 
@@ -228,6 +234,9 @@ for all $n$, so $h_{\mathrm{cov}}(T,F,U)\leq h_{\mathrm{net}}(T,F,V)$, which is 
 most the supremum on the right. The same argument with lower limits proves the
 second equality.
 :::
+
+(sec-entropy-invariant-compact)=
+## Invariant and compact sets
 
 :::{prf:lemma}
 :label: lem-cover-multiple
@@ -424,6 +433,9 @@ $h_{\mathrm{cov}}(T,\overline F,U)\leq h_{\mathrm{cov}}(T,F,V)\leq h(T,F)$; like
 $h^-_{\mathrm{cov}}(T,\overline F,U)\leq h^-(T,F)$. Taking the supremum over $U$
 completes the proof.
 :::
+
+(sec-entropy-semiconjugacy)=
+## Semiconjugacies and metric spaces
 
 :::{prf:theorem} Entropy and semiconjugacies
 :label: thm-entropy-semiconjugacy

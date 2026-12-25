@@ -40,6 +40,8 @@ increasing} if $x<y$ implies $f(x)<f(y)$; such a map is injective, and $f(x)<f(y
 implies $x<y$, since $y\le x$ would give $f(y)\le f(x)$. An \emph{isomorphism} of
 linearly ordered sets is a strictly increasing bijection.
 
+\subsection{Categorical theories and the Łoś--Vaught test}\label{sec:los-vaught-test}
+
 \begin{definition}[Categorical theory]\label{def:categorical-theory}
 \uses{def:first-order-theory, def:structure-homomorphism, def:cardinality}
 \source{\cite[Definition~2.2.3]{Marker2002}}
@@ -120,6 +122,8 @@ two elements. A second example is the theory of the Abelian groups in which $x+x
 for every element $x$: it is categorical in every infinite cardinal and not complete.
 \end{example}
 
+\subsection{Axioms for orders}\label{sec:order-axioms}
+
 \begin{definition}[Theories of orders]\label{def:order-language}
 \uses{def:first-order-language, def:first-order-structure,
 def:structure-homomorphism, def:first-order-theory}
@@ -178,6 +182,8 @@ $M\models\theta[f(\bar a)]$, and embeddings reflect quantifier-free formulas
 $\forall\bar x\,\theta(\bar x)$ holds in $N$. The inclusion of a substructure is an
 embedding.
 \end{proof}
+
+\subsection{Dense linear orders without endpoints}\label{sec:dense-linear-orders}
 
 \begin{definition}[Dense linear orders without endpoints]\label{def:dense-linear-order-theory}
 \uses{def:order-language}
@@ -306,6 +312,8 @@ the empty map, such that $f_{n+1}$ extends $f_n$. Their union is a map
 $f\colon P\to I\subseteq Q$. Any two elements of $P$ lie in the domain of some $f_n$,
 so $f$ is strictly increasing. It is an isomorphism from $P$ to its image.
 \end{proof}
+
+\subsection{Completeness and uncountable models}\label{sec:dense-linear-orders-completeness}
 
 \begin{theorem}[Completeness of $\mathrm{DLO}$]\label{thm:dlo-complete}
 \uses{def:dense-linear-order-theory, def:categorical-theory, def:complete-theory,

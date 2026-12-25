@@ -20,7 +20,7 @@ cardinal (Proposition~\ref{prop:strong-limit-small-subsets}); those for function
 the infinite pigeonhole principle (Theorem~\ref{thm:infinite-pigeonhole}), the theorem
 that monotone functions with few values are eventually constant
 (Proposition~\ref{prop:eventually-constant}), and a bound for iterated functions
-(Proposition~\ref{prop:iteration-below-cofinality}). The second part treats closed
+(Proposition~\ref{prop:iteration-below-cofinality}). The last two sections treat closed
 unbounded and stationary sets (Definition~\ref{def:club-stationary},
 Proposition~\ref{prop:club-basics}), the correspondence between closed unbounded sets
 and normal functions (Proposition~\ref{prop:club-enumeration}), the intersections of
@@ -39,6 +39,8 @@ $\kappa^{\lambda}$ are those of cardinals (Definition~\ref{def:cardinal-operatio
 except in Proposition~\ref{prop:cofinality-ordinals}(5). The rules for infinite cardinals
 of Theorem~\ref{thm:cardinal-absorption} are used throughout; in particular, if $\mu$ is
 infinite and $\kappa,\lambda<\mu$, then $\kappa\cdot\lambda<\mu$.
+
+\subsection{Cofinality of ordered sets and ordinals}\label{sec:cofinality-orders}
 
 \begin{definition}[Cofinal subset, cofinality]\label{def:cofinality}
 \uses{def:cardinality, def:ordinal}
@@ -200,6 +202,8 @@ $\xi\mapsto\alpha\cdot\xi$ is a normal function
 ordinal; and $\alpha\cdot0=0$.
 \end{proof}
 
+\subsection{Regular, singular, and inaccessible cardinals}\label{sec:regular-cardinals}
+
 \begin{definition}[Regular, singular, and inaccessible cardinals]\label{def:regular-cardinal}
 \uses{def:cofinality, def:strong-limit-cardinal}
 \source{\cite[p.~32]{Jech2003}; \cite[p.~58]{Jech2003}}
@@ -343,6 +347,8 @@ called weakly inaccessible. If ZFC is consistent, the existence of weakly inacce
 cardinals cannot be proved from its axioms, and so neither can the existence
 of inaccessible ones.
 \end{remark}
+
+\subsection{Consequences for powers and functions}\label{sec:cofinality-consequences}
 
 \begin{theorem}\label{thm:koenig-cofinality}
 \uses{def:cofinality, def:cardinal-operations}
@@ -498,6 +504,8 @@ $\max(|I|,\aleph_0)<\operatorname{cf}(\delta)$ of them by
 Theorem~\ref{thm:finite-sequences-cardinality}(1). So
 Proposition~\ref{prop:cofinality-ordinals}(2) applies.
 \end{proof}
+
+\subsection{Club sets}\label{sec:club-sets}
 
 \begin{definition}[Club sets, stationary sets]\label{def:club-stationary}
 \uses{def:cofinality, def:supremum-ordinals}
@@ -664,6 +672,8 @@ fixed point at least $\gamma$. Otherwise $\sigma=\sup_{n\in\mathbb{N}}\gamma_n$ 
 $\delta$, as $\operatorname{cf}(\delta)>\omega$, and
 $f(\sigma)=\sup_{n\in\mathbb{N}}f(\gamma_n)=\sup_{n\in\mathbb{N}}\gamma_{n+1}=\sigma$.
 \end{proof}
+
+\subsection{Stationary sets and Fodor's theorem}\label{sec:stationary-sets}
 
 \begin{proposition}\label{prop:stationary-basics}
 \uses{def:club-stationary}

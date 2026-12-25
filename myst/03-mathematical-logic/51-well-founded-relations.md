@@ -37,6 +37,9 @@ a step of a computation is written $\to$, and $x\to y$ is read “$x$ reduces to
 $y$”. The supremum of a set of ordinals is as in
 {prf:ref}`def-supremum-ordinals`, and the supremum of the empty set is $0$.
 
+(sec-well-founded-induction)=
+## Accessible points, induction, and recursion
+
 :::{prf:definition} Well-founded relation
 :label: def-well-founded-relation
 
@@ -266,6 +269,9 @@ $g(a)=f(a)$. So $a<b$, and $g(a)<g(b)=f(a)$. Exchanging the roles of $f$ and $g$
 gets $f(a)<g(a)$, a contradiction.
 :::
 
+(sec-well-founded-rank)=
+## The rank function
+
 :::{prf:definition} Rank
 :label: def-rank-function-relation
 
@@ -363,6 +369,9 @@ $\sup\{\omega\cdot(m-1)+k+1:k\in\mathbb{N}\}=\omega\cdot m$; and $(0,0)$ has no
 predecessors. So points can have infinite rank, although every descending sequence is
 finite.
 :::
+
+(sec-closures-confluence)=
+## Closures and confluence
 
 :::{prf:definition} Closures of a relation
 :label: def-relation-closures
@@ -592,6 +601,9 @@ termination cannot be omitted in {prf:ref}`lem-newman-diamond`. The hypothesis o
 $b$, $c$: the only point to which $a$ reduces in any number of steps is $a$, and
 $c\to^{=}a$ does not hold.
 :::
+
+(sec-multisets-termination)=
+## Multisets and termination
 
 :::{prf:definition} Multisets and their reduction
 :label: def-multiset-move

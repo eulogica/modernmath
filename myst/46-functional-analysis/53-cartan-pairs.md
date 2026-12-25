@@ -20,6 +20,9 @@ notions of étale, effective, and topologically principal groupoids are as in
 is an open set on which $r$ and $s$ are injective. A groupoid is
 *principal* if every isotropy group is trivial.
 
+(sec-weyl-groupoid)=
+## Cartan subalgebras and the Weyl groupoid
+
 :::{prf:definition} Conditional expectation
 :label: def-conditional-expectation
 
@@ -118,6 +121,9 @@ this property is a *C*-diagonal*. A Cartan
 subalgebra has the unique extension property if and only if its Weyl groupoid
 is principal.
 :::
+
+(sec-cartan-examples)=
+## Examples
 
 :::{prf:example} Matrices
 :label: ex-cartan-matrices

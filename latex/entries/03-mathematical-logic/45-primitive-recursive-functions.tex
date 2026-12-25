@@ -40,6 +40,8 @@ $s=(s(0),\dots,s(k-1))$ of elements of $X$; the \emph{length} of $s$ is $|s|=k\g
 the empty sequence is $()$, and $s^\frown t$ is $s$ followed by $t$. A set is
 \emph{countable} if it is finite or countably infinite.
 
+\subsection{Pairing, definition, and closure properties}\label{sec:primitive-recursive-closure}
+
 \begin{definition}[Pairing function]\label{def:pairing-function}
 The \emph{pairing function} is the function
 $\langle\cdot,\cdot\rangle\colon\mathbb{N}^2\to\mathbb{N}$ given by
@@ -371,6 +373,8 @@ functions are easiest to code by numbers: compare
 Definition~\ref{def:recursive-index}. There is a related description, with iteration in
 place of primitive recursion.
 
+\subsection{Encoded sets and standard codings}\label{sec:encoded-sets}
+
 \begin{proposition}[Encoded sets]\label{prop:primitive-recursive-encoded}
 \uses{def:primitive-recursive}
 Let $X,Y,Z$ be encoded sets.
@@ -679,6 +683,8 @@ $v(n+1,z)=v(n,z)^\frown(f(n,z))$, so
 Proposition~\ref{prop:primitive-recursive-encoded}(4) applies.
 \end{proof}
 
+\subsection{Forms of recursion}\label{sec:forms-of-recursion}
+
 \begin{proposition}[Course-of-values recursion]\label{prop:course-of-values-recursion}
 \uses{def:primitive-recursive, def:standard-codings}
 Let $X$ and $Y$ be encoded sets and let $h\colon X\times Y^{<\mathbb{N}}\to Y$ be
@@ -762,6 +768,8 @@ Proposition~\ref{prop:finite-sequences-primitive-recursive}(2).
 \end{proof}
 
 There is also a version with finite sets in place of sequences.
+
+\subsection{The Ackermann function}\label{sec:ackermann-function}
 
 \begin{definition}[Ackermann function]\label{def:ackermann-function}
 The \emph{Ackermann function} is the function $A\colon\mathbb{N}^2\to\mathbb{N}$ with
@@ -905,6 +913,8 @@ Proposition~\ref{prop:primitive-recursive-closure}(1).
 
 The Ackermann function is nevertheless computable: compare
 Proposition~\ref{prop:ackermann-computable}.
+
+\subsection{Gödel's function \texorpdfstring{$\beta$}{beta}}\label{sec:goedel-beta}
 
 \begin{definition}[Gödel's function $\beta$]\label{def:goedel-beta-function}
 \uses{def:pairing-function}
