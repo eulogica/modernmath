@@ -12195,6 +12195,14 @@
    "start": 144,
    "kind": "instance"
   },
+  "DirectSum.lieAlgebraOf": {
+   "file": "Mathlib/Algebra/Lie/DirectSum.lean",
+   "module": "Mathlib.Algebra.Lie.DirectSum",
+   "line": 154,
+   "end": 157,
+   "start": 152,
+   "kind": "def"
+  },
   "DirectSum.lieRing": {
    "file": "Mathlib/Algebra/Lie/DirectSum.lean",
    "module": "Mathlib.Algebra.Lie.DirectSum",
@@ -27064,6 +27072,14 @@
    "start": 323,
    "kind": "theorem"
   },
+  "IsCompactlyGenerated.BooleanGenerators.atomistic": {
+   "file": "Mathlib/Order/BooleanGenerators.lean",
+   "module": "Mathlib.Order.BooleanGenerators",
+   "line": 75,
+   "end": 102,
+   "start": 75,
+   "kind": "lemma"
+  },
   "IsCompl": {
    "file": "Mathlib/Order/Disjoint.lean",
    "module": "Mathlib.Order.Disjoint",
@@ -32344,12 +32360,12 @@
    "start": 94,
    "kind": "class"
   },
-  "LieAlgebra.IsSemisimple.finitelyAtomistic": {
+  "LieAlgebra.IsSemisimple.booleanGenerators": {
    "file": "Mathlib/Algebra/Lie/Semisimple/Basic.lean",
    "module": "Mathlib.Algebra.Lie.Semisimple.Basic",
-   "line": 215,
-   "end": 274,
-   "start": 215,
+   "line": 279,
+   "end": 281,
+   "start": 279,
    "kind": "lemma"
   },
   "LieAlgebra.IsSemisimple.instBooleanAlgebra": {
@@ -32495,6 +32511,14 @@
    "end": 311,
    "start": 308,
    "kind": "theorem"
+  },
+  "LieAlgebra.derivedAbelianOfIdeal": {
+   "file": "Mathlib/Algebra/Lie/Solvable.lean",
+   "module": "Mathlib.Algebra.Lie.Solvable",
+   "line": 432,
+   "end": 435,
+   "start": 428,
+   "kind": "def"
   },
   "LieAlgebra.derivedSeries": {
    "file": "Mathlib/Algebra/Lie/Solvable.lean",
@@ -32696,6 +32720,14 @@
    "start": 41,
    "kind": "structure"
   },
+  "LieDerivation.IsKilling.ad_apply_eq_zero_iff": {
+   "file": "Mathlib/Algebra/Lie/Derivation/Killing.lean",
+   "module": "Mathlib.Algebra.Lie.Derivation.Killing",
+   "line": 82,
+   "end": 84,
+   "start": 82,
+   "kind": "lemma"
+  },
   "LieDerivation.IsKilling.exists_eq_ad": {
    "file": "Mathlib/Algebra/Lie/Derivation/Killing.lean",
    "module": "Mathlib.Algebra.Lie.Derivation.Killing",
@@ -32728,21 +32760,21 @@
    "start": 80,
    "kind": "lemma"
   },
-  "LieDerivation.eqOn_lieSpan": {
+  "LieDerivation.apply_lie_eq_add": {
    "file": "Mathlib/Algebra/Lie/Derivation/Basic.lean",
    "module": "Mathlib.Algebra.Lie.Derivation.Basic",
-   "line": 110,
-   "end": 118,
-   "start": 109,
-   "kind": "theorem"
-  },
-  "LieDerivation.injective_ad_of_center_eq_bot": {
-   "file": "Mathlib/Algebra/Lie/AdjointAction/Derivation.lean",
-   "module": "Mathlib.Algebra.Lie.AdjointAction.Derivation",
-   "line": 71,
-   "end": 73,
-   "start": 70,
+   "line": 105,
+   "end": 107,
+   "start": 104,
    "kind": "lemma"
+  },
+  "LieDerivation.ext_of_lieSpan_eq_top": {
+   "file": "Mathlib/Algebra/Lie/Derivation/Basic.lean",
+   "module": "Mathlib.Algebra.Lie.Derivation.Basic",
+   "line": 122,
+   "end": 124,
+   "start": 120,
+   "kind": "theorem"
   },
   "LieDerivation.instLieAlgebra": {
    "file": "Mathlib/Algebra/Lie/Derivation/Basic.lean",
@@ -32824,6 +32856,22 @@
    "start": 42,
    "kind": "abbrev"
   },
+  "LieIdeal.coe_map_of_surjective": {
+   "file": "Mathlib/Algebra/Lie/Ideal.lean",
+   "module": "Mathlib.Algebra.Lie.Ideal",
+   "line": 431,
+   "end": 444,
+   "start": 431,
+   "kind": "theorem"
+  },
+  "LieIdeal.comap_map_eq": {
+   "file": "Mathlib/Algebra/Lie/Ideal.lean",
+   "module": "Mathlib.Algebra.Lie.Ideal",
+   "line": 501,
+   "end": 503,
+   "start": 500,
+   "kind": "theorem"
+  },
   "LieIdeal.isCompl_killingCompl": {
    "file": "Mathlib/Algebra/Lie/Killing.lean",
    "module": "Mathlib.Algebra.Lie.Killing",
@@ -32864,6 +32912,14 @@
    "start": 250,
    "kind": "theorem"
   },
+  "LieIdeal.map_comap_eq": {
+   "file": "Mathlib/Algebra/Lie/Ideal.lean",
+   "module": "Mathlib.Algebra.Lie.Ideal",
+   "line": 493,
+   "end": 498,
+   "start": 492,
+   "kind": "theorem"
+  },
   "LieIdeal.mkQ": {
    "file": "Mathlib/Algebra/Lie/Quotient.lean",
    "module": "Mathlib.Algebra.Lie.Quotient",
@@ -32878,6 +32934,14 @@
    "line": 233,
    "end": 233,
    "start": 232,
+   "kind": "theorem"
+  },
+  "LieIdeal.surjective_mkQ": {
+   "file": "Mathlib/Algebra/Lie/Quotient.lean",
+   "module": "Mathlib.Algebra.Lie.Quotient",
+   "line": 225,
+   "end": 225,
+   "start": 224,
    "kind": "theorem"
   },
   "LieModule": {
@@ -32958,6 +33022,14 @@
      "Lie's theorem"
     ]
    ]
+  },
+  "LieModule.isFaithful_iff'": {
+   "file": "Mathlib/Algebra/Lie/OfAssociative.lean",
+   "module": "Mathlib.Algebra.Lie.OfAssociative",
+   "line": 243,
+   "end": 249,
+   "start": 243,
+   "kind": "lemma"
   },
   "LieModule.isNilpotent_derivedSeries_of_traceForm_eq_zero": {
    "file": "Mathlib/Algebra/Lie/CartanCriterion.lean",
@@ -33079,6 +33151,14 @@
    "start": 105,
    "kind": "lemma"
   },
+  "LieModule.trace_toEnd_mul_eq_zero_of_traceForm_eq_zero": {
+   "file": "Mathlib/Algebra/Lie/TraceForm.lean",
+   "module": "Mathlib.Algebra.Lie.TraceForm",
+   "line": 119,
+   "end": 136,
+   "start": 119,
+   "kind": "lemma"
+  },
   "LieModule.weightSpaceOfIsLieTower": {
    "file": "Mathlib/Algebra/Lie/LieTheorem.lean",
    "module": "Mathlib.Algebra.Lie.LieTheorem",
@@ -33134,6 +33214,14 @@
    "end": 90,
    "start": 81,
    "kind": "class"
+  },
+  "LieRingModule.compLieHom": {
+   "file": "Mathlib/Algebra/Lie/Basic.lean",
+   "module": "Mathlib.Algebra.Lie.Basic",
+   "line": 475,
+   "end": 479,
+   "start": 471,
+   "kind": "def"
   },
   "LieSubalgebra": {
    "file": "Mathlib/Algebra/Lie/Subalgebra.lean",

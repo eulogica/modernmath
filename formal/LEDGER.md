@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 9959 | 654 | 0 | 10613 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 9970 | 742 | 0 | 10712 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -1626,6 +1626,7 @@ group.
 | `DirectSum.IsInternal.subordinateOrthonormalBasis` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 1093 | `prop:orthonormal-basis-direct-sum` | Mathlib |  |
 | `DirectSum.bracket_apply` | Mathlib | theorem | `Mathlib/Algebra/Lie/DirectSum.lean`, line 122 | `prop:lie-direct-sum` | Mathlib |  |
 | `DirectSum.lieAlgebra` | Mathlib | instance | `Mathlib/Algebra/Lie/DirectSum.lean`, line 144 | `prop:lie-direct-sum` | Mathlib |  |
+| `DirectSum.lieAlgebraOf` | Mathlib | def | `Mathlib/Algebra/Lie/DirectSum.lean`, line 154 | `prop:lie-direct-sum` | Mathlib |  |
 | `DirectSum.lieRing` | Mathlib | instance | `Mathlib/Algebra/Lie/DirectSum.lean`, line 104 | `prop:lie-direct-sum` | Mathlib |  |
 | `DirectSum.lie_of_of_ne` | Mathlib | theorem | `Mathlib/Algebra/Lie/DirectSum.lean`, line 129 | `prop:lie-direct-sum` | Mathlib |  |
 | `DirectedOn` | Mathlib | def | `Mathlib/Order/Directed.lean`, line 51 | `def:scott-topology` | Mathlib |  |
@@ -3463,6 +3464,7 @@ group.
 | `IsCompactOperator.hasEigenvalue_iff_mem_spectrum` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/Compact/FredholmAlternative.lean`, line 222 | `thm:compact-operator-spectrum` | Mathlib |  |
 | `IsCompactOperator.hasEigenvalue_or_mem_resolventSet` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/Compact/FredholmAlternative.lean`, line 165 | `thm:fredholm-alternative` | Mathlib |  |
 | `IsCompactOperator.restrict` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/Compact/Basic.lean`, line 331 | `prop:compact-restriction` | Mathlib |  |
+| `IsCompactlyGenerated.BooleanGenerators.atomistic` | Mathlib | lemma | `Mathlib/Order/BooleanGenerators.lean`, line 75 | `prop:semisimple-lie-ideals` | Mathlib |  |
 | `IsCompl` | Mathlib | structure | `Mathlib/Order/Disjoint.lean`, line 312 | `def:lattice` | Mathlib |  |
 | `IsComplete` | Mathlib | def | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 35 | `def:cauchy-filter`, `def:cauchy-sequence`, `def:quasi-complete` | Mathlib |  |
 | `IsComplete.isClosed` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/CompleteSeparated.lean`, line 29 | `prop:complete-subspaces`, `prop:complete-uniform-permanence` | Mathlib |  |
@@ -4106,17 +4108,17 @@ group.
 | `LieAlgebra.ExtendScalars.bracket_tmul` | Mathlib | theorem | `Mathlib/Algebra/Lie/BaseChange.lean`, line 61 | `prop:lie-base-change` | Mathlib |  |
 | `LieAlgebra.ExtendScalars.instLieAlgebra` | Mathlib | instance | `Mathlib/Algebra/Lie/BaseChange.lean`, line 108 | `prop:lie-base-change` | Mathlib |  |
 | `LieAlgebra.ExtendScalars.instLieModule` | Mathlib | instance | `Mathlib/Algebra/Lie/BaseChange.lean`, line 117 | `prop:lie-base-change` | Mathlib |  |
-| `LieAlgebra.HasTrivialRadical.instIsKilling` | Mathlib | instance | `Mathlib/Algebra/Lie/CartanCriterion.lean`, line 257 | `thm:derivations-inner` | Mathlib |  |
+| `LieAlgebra.HasTrivialRadical.instIsKilling` | Mathlib | instance | `Mathlib/Algebra/Lie/CartanCriterion.lean`, line 257 | `prop:irreducible-lie-criterion`, `thm:derivations-inner` | Mathlib |  |
 | `LieAlgebra.InvariantForm.isSemisimple_of_nondegenerate` | Mathlib | theorem | `Mathlib/Algebra/Lie/InvariantForm.lean`, line 194 | `thm:invariant-form-decomposition` | Mathlib |  |
 | `LieAlgebra.InvariantForm.orthogonal` | Mathlib | def | `Mathlib/Algebra/Lie/InvariantForm.lean`, line 73 | `def:killing-form`, `prop:trace-form` | Mathlib |  |
 | `LieAlgebra.InvariantForm.orthogonal_isCompl` | Mathlib | lemma | `Mathlib/Algebra/Lie/InvariantForm.lean`, line 138 | `thm:invariant-form-decomposition` | Mathlib |  |
 | `LieAlgebra.IsKilling` | Mathlib | class | `Mathlib/Algebra/Lie/Killing.lean`, line 49 | `cor:killing-nondegenerate` | Mathlib |  |
 | `LieAlgebra.IsKilling.ideal_eq_bot_of_isLieAbelian` | Mathlib | lemma | `Mathlib/Algebra/Lie/Killing.lean`, line 69 | `cor:killing-nondegenerate` | Mathlib |  |
-| `LieAlgebra.IsKilling.instSemisimple` | Mathlib | instance | `Mathlib/Algebra/Lie/Killing.lean`, line 75 | `cor:killing-nondegenerate`, `thm:cartan-semisimplicity` | Mathlib |  |
+| `LieAlgebra.IsKilling.instSemisimple` | Mathlib | instance | `Mathlib/Algebra/Lie/Killing.lean`, line 75 | `cor:killing-nondegenerate`, `prop:irreducible-lie-criterion`, `rem:lie-semisimple-terminology`, `thm:cartan-semisimplicity` | Mathlib |  |
 | `LieAlgebra.IsSemisimple` | Mathlib | class | `Mathlib/Algebra/Lie/Semisimple/Defs.lean`, line 105 | `def:semisimple-lie-algebra` | Mathlib |  |
-| `LieAlgebra.IsSemisimple.finitelyAtomistic` | Mathlib | lemma | `Mathlib/Algebra/Lie/Semisimple/Basic.lean`, line 215 | `prop:semisimple-lie-ideals` | Mathlib |  |
+| `LieAlgebra.IsSemisimple.booleanGenerators` | Mathlib | lemma | `Mathlib/Algebra/Lie/Semisimple/Basic.lean`, line 279 | `prop:semisimple-lie-ideals` | Mathlib |  |
 | `LieAlgebra.IsSemisimple.instBooleanAlgebra` | Mathlib | instance | `Mathlib/Algebra/Lie/Semisimple/Basic.lean`, line 287 | `prop:semisimple-lie-ideals` | Mathlib |  |
-| `LieAlgebra.IsSemisimple.instHasTrivialRadical` | Mathlib | instance | `Mathlib/Algebra/Lie/Semisimple/Basic.lean`, line 291 | `prop:semisimple-lie-ideals`, `thm:cartan-semisimplicity` | Mathlib |  |
+| `LieAlgebra.IsSemisimple.instHasTrivialRadical` | Mathlib | instance | `Mathlib/Algebra/Lie/Semisimple/Basic.lean`, line 291 | `prop:semisimple-lie-ideals`, `rem:lie-semisimple-terminology`, `thm:cartan-semisimplicity`, `thm:derivations-inner` | Mathlib |  |
 | `LieAlgebra.IsSemisimple.isSimple_of_isAtom` | Mathlib | lemma | `Mathlib/Algebra/Lie/Semisimple/Basic.lean`, line 136 | `prop:semisimple-lie-ideals` | Mathlib |  |
 | `LieAlgebra.IsSimple` | Mathlib | class | `Mathlib/Algebra/Lie/Semisimple/Defs.lean`, line 90 | `def:semisimple-lie-algebra` | Mathlib |  |
 | `LieAlgebra.IsSolvable` | Mathlib | class | `Mathlib/Algebra/Lie/Solvable.lean`, line 259 | `def:lie-derived-series` | Mathlib |  |
@@ -4132,7 +4134,8 @@ group.
 | `LieAlgebra.ad_mem_adjoin_of_isSemisimple` | Mathlib | theorem | `Mathlib/Algebra/Lie/AdjointAction/JordanChevalley.lean`, line 39 | `lem:cartan-trace` | Mathlib |  |
 | `LieAlgebra.ad_nilpotent_of_nilpotent` | Mathlib | theorem | `Mathlib/Algebra/Lie/AdjointAction/Basic.lean`, line 41 | `lem:ad-nilpotent` | Mathlib |  |
 | `LieAlgebra.center` | Mathlib | abbrev | `Mathlib/Algebra/Lie/Abelian.lean`, line 281 | `def:lie-center` | Mathlib |  |
-| `LieAlgebra.center_eq_bot` | Mathlib | theorem | `Mathlib/Algebra/Lie/Abelian.lean`, line 309 | `thm:derivations-inner` | Mathlib |  |
+| `LieAlgebra.center_eq_bot` | Mathlib | theorem | `Mathlib/Algebra/Lie/Abelian.lean`, line 309 | `prop:semisimple-lie-ideals` | Mathlib |  |
+| `LieAlgebra.derivedAbelianOfIdeal` | Mathlib | def | `Mathlib/Algebra/Lie/Solvable.lean`, line 432 | `prop:lie-solvable-permanence` | Mathlib |  |
 | `LieAlgebra.derivedSeries` | Mathlib | abbrev | `Mathlib/Algebra/Lie/Solvable.lean`, line 69 | `def:lie-derived-series` | Mathlib |  |
 | `LieAlgebra.derivedSeriesOfIdeal` | Mathlib | def | `Mathlib/Algebra/Lie/Solvable.lean`, line 55 | `def:lie-derived-series` | Mathlib |  |
 | `LieAlgebra.derivedSeries_lt_top_of_solvable` | Mathlib | theorem | `Mathlib/Algebra/Lie/Solvable.lean`, line 282 | `prop:lie-solvable-permanence` | Mathlib |  |
@@ -4158,12 +4161,13 @@ group.
 | `LieAlgebra.radicalIsSolvable` | Mathlib | instance | `Mathlib/Algebra/Lie/Solvable.lean`, line 367 | `prop:lie-radical` | Mathlib |  |
 | `LieAlgebra.self_module_ker_eq_center` | Mathlib | theorem | `Mathlib/Algebra/Lie/Abelian.lean`, line 294 | `prop:adjoint-representation` | Mathlib |  |
 | `LieDerivation` | Mathlib | structure | `Mathlib/Algebra/Lie/Derivation/Basic.lean`, line 43 | `def:lie-derivation` | Mathlib |  |
+| `LieDerivation.IsKilling.ad_apply_eq_zero_iff` | Mathlib | lemma | `Mathlib/Algebra/Lie/Derivation/Killing.lean`, line 82 | `thm:derivations-inner` | Mathlib |  |
 | `LieDerivation.IsKilling.exists_eq_ad` | Mathlib | lemma | `Mathlib/Algebra/Lie/Derivation/Killing.lean`, line 108 | `thm:derivations-inner` | Mathlib |  |
 | `LieDerivation.IsKilling.range_ad_eq_top` | Mathlib | lemma | `Mathlib/Algebra/Lie/Derivation/Killing.lean`, line 99 | `thm:derivations-inner` | Mathlib |  |
-| `LieDerivation.ad` | Mathlib | def | `Mathlib/Algebra/Lie/AdjointAction/Derivation.lean`, line 44 | `prop:lie-derivations` | Mathlib |  |
+| `LieDerivation.ad` | Mathlib | def | `Mathlib/Algebra/Lie/AdjointAction/Derivation.lean`, line 44 | `def:lie-derivation`, `prop:lie-derivations` | Mathlib |  |
 | `LieDerivation.ad_isIdealMorphism` | Mathlib | lemma | `Mathlib/Algebra/Lie/AdjointAction/Derivation.lean`, line 82 | `prop:lie-derivations` | Mathlib |  |
-| `LieDerivation.eqOn_lieSpan` | Mathlib | theorem | `Mathlib/Algebra/Lie/Derivation/Basic.lean`, line 110 | `prop:lie-derivations` | Mathlib |  |
-| `LieDerivation.injective_ad_of_center_eq_bot` | Mathlib | lemma | `Mathlib/Algebra/Lie/AdjointAction/Derivation.lean`, line 71 | `thm:derivations-inner` | Mathlib |  |
+| `LieDerivation.apply_lie_eq_add` | Mathlib | lemma | `Mathlib/Algebra/Lie/Derivation/Basic.lean`, line 105 | `def:lie-derivation` | Mathlib |  |
+| `LieDerivation.ext_of_lieSpan_eq_top` | Mathlib | theorem | `Mathlib/Algebra/Lie/Derivation/Basic.lean`, line 122 | `prop:lie-derivations` | Mathlib |  |
 | `LieDerivation.instLieAlgebra` | Mathlib | instance | `Mathlib/Algebra/Lie/Derivation/Basic.lean`, line 320 | `prop:lie-derivations` | Mathlib |  |
 | `LieDerivation.lie_der_ad_eq_ad_der` | Mathlib | lemma | `Mathlib/Algebra/Lie/AdjointAction/Derivation.lean`, line 76 | `prop:lie-derivations` | Mathlib |  |
 | `LieDerivation.toLinearMapLieHom` | Mathlib | def | `Mathlib/Algebra/Lie/Derivation/Basic.lean`, line 336 | `prop:lie-derivations` | Mathlib |  |
@@ -4174,13 +4178,17 @@ group.
 | `LieHom.quotKerEquivRange` | Mathlib | def | `Mathlib/Algebra/Lie/Quotient.lean`, line 246 | `prop:adjoint-representation`, `prop:lie-quotient` | Mathlib |  |
 | `LieHom.range` | Mathlib | def | `Mathlib/Algebra/Lie/Subalgebra.lean`, line 287 | `def:lie-homomorphism` | Mathlib |  |
 | `LieIdeal` | Mathlib | abbrev | `Mathlib/Algebra/Lie/Ideal.lean`, line 43 | `def:lie-homomorphism` | Mathlib |  |
+| `LieIdeal.coe_map_of_surjective` | Mathlib | theorem | `Mathlib/Algebra/Lie/Ideal.lean`, line 431 | `prop:lie-ideal-bracket` | Mathlib |  |
+| `LieIdeal.comap_map_eq` | Mathlib | theorem | `Mathlib/Algebra/Lie/Ideal.lean`, line 501 | `prop:lie-quotient` | Mathlib |  |
 | `LieIdeal.isCompl_killingCompl` | Mathlib | lemma | `Mathlib/Algebra/Lie/Killing.lean`, line 140 | `cor:killing-nondegenerate` | Mathlib |  |
 | `LieIdeal.isSolvable_of_killingForm_apply_lie_eq_zero` | Mathlib | theorem | `Mathlib/Algebra/Lie/CartanCriterion.lean`, line 206 | `thm:cartan-solvability` | Mathlib |  |
 | `LieIdeal.killingForm_eq` | Mathlib | lemma | `Mathlib/Algebra/Lie/TraceForm.lean`, line 416 | `prop:killing-form-ideal` | Mathlib |  |
 | `LieIdeal.le_killingCompl_top_of_isLieAbelian` | Mathlib | lemma | `Mathlib/Algebra/Lie/TraceForm.lean`, line 420 | `prop:killing-form-ideal` | Mathlib |  |
 | `LieIdeal.map_bracket_eq` | Mathlib | theorem | `Mathlib/Algebra/Lie/IdealOperations.lean`, line 250 | `prop:lie-ideal-bracket` | Mathlib |  |
+| `LieIdeal.map_comap_eq` | Mathlib | theorem | `Mathlib/Algebra/Lie/Ideal.lean`, line 493 | `prop:lie-quotient` | Mathlib |  |
 | `LieIdeal.mkQ` | Mathlib | def | `Mathlib/Algebra/Lie/Quotient.lean`, line 220 | `prop:lie-quotient` | Mathlib |  |
 | `LieIdeal.mkQ_ker` | Mathlib | theorem | `Mathlib/Algebra/Lie/Quotient.lean`, line 233 | `prop:lie-quotient` | Mathlib |  |
+| `LieIdeal.surjective_mkQ` | Mathlib | theorem | `Mathlib/Algebra/Lie/Quotient.lean`, line 225 | `prop:lie-quotient` | Mathlib |  |
 | `LieModule` | Mathlib | class | `Mathlib/Algebra/Lie/Basic.lean`, line 94 | `def:lie-module` | Mathlib |  |
 | `LieModule.IsFaithful` | Mathlib | class | `Mathlib/Algebra/Lie/OfAssociative.lean`, line 224 | `def:lie-module` | Mathlib |  |
 | `LieModule.IsIrreducible` | Mathlib | abbrev | `Mathlib/Algebra/Lie/Semisimple/Defs.lean`, line 33 | `def:lie-module` | Mathlib |  |
@@ -4190,6 +4198,7 @@ group.
 | `LieModule.derivedSeries_le_lowerCentralSeries` | Mathlib | theorem | `Mathlib/Algebra/Lie/Nilpotent.lean`, line 248 | `prop:lie-nilpotent` | Mathlib |  |
 | `LieModule.exists_forall_pow_toEnd_eq_zero` | Mathlib | theorem | `Mathlib/Algebra/Lie/Nilpotent.lean`, line 318 | `prop:lie-nilpotent` | Mathlib |  |
 | `LieModule.exists_nontrivial_weightSpace_of_isSolvable` | Mathlib | theorem | `Mathlib/Algebra/Lie/LieTheorem.lean`, line 241 | `thm:lie` | Mathlib |  |
+| `LieModule.isFaithful_iff'` | Mathlib | lemma | `Mathlib/Algebra/Lie/OfAssociative.lean`, line 243 | `prop:lie-representation` | Mathlib |  |
 | `LieModule.isNilpotent_derivedSeries_of_traceForm_eq_zero` | Mathlib | theorem | `Mathlib/Algebra/Lie/CartanCriterion.lean`, line 175 | `thm:cartan-solvability` | Mathlib |  |
 | `LieModule.isNilpotent_iff_forall` | Mathlib | theorem | `Mathlib/Algebra/Lie/Engel.lean`, line 262 | `thm:engel` | Mathlib |  |
 | `LieModule.isNilpotent_iff_forall'` | Mathlib | theorem | `Mathlib/Algebra/Lie/Engel.lean`, line 268 | `cor:engel-flag`, `thm:engel` | Mathlib |  |
@@ -4205,6 +4214,7 @@ group.
 | `LieModule.traceForm_baseChange` | Mathlib | lemma | `Mathlib/Algebra/Lie/TraceForm.lean`, line 113 | `prop:trace-form` | Mathlib |  |
 | `LieModule.traceForm_comm` | Mathlib | lemma | `Mathlib/Algebra/Lie/TraceForm.lean`, line 62 | `prop:trace-form` | Mathlib |  |
 | `LieModule.traceForm_eq_zero_of_isNilpotent` | Mathlib | lemma | `Mathlib/Algebra/Lie/TraceForm.lean`, line 105 | `prop:trace-form` | Mathlib |  |
+| `LieModule.trace_toEnd_mul_eq_zero_of_traceForm_eq_zero` | Mathlib | lemma | `Mathlib/Algebra/Lie/TraceForm.lean`, line 119 | `lem:cartan-trace` | Mathlib |  |
 | `LieModule.weightSpaceOfIsLieTower` | Mathlib | def | `Mathlib/Algebra/Lie/LieTheorem.lean`, line 155 | `lem:lie-weight-invariance` | Mathlib |  |
 | `LieModuleHom` | Mathlib | structure | `Mathlib/Algebra/Lie/Basic.lean`, line 677 | `def:lie-module` | Mathlib |  |
 | `LieRing` | Mathlib | class | `Mathlib/Algebra/Lie/Basic.lean`, line 62 | `def:lie-algebra` | Mathlib |  |
@@ -4212,6 +4222,7 @@ group.
 | `LieRing.instLieAlgebra` | Mathlib | instance | `Mathlib/Algebra/Lie/Basic.lean`, line 243 | `prop:lie-bracket-identities` | Mathlib |  |
 | `LieRing.ofAssociativeRing` | Mathlib | def | `Mathlib/Algebra/Lie/OfAssociative.lean`, line 47 | `prop:commutator-lie-algebra` | Mathlib |  |
 | `LieRingModule` | Mathlib | class | `Mathlib/Algebra/Lie/Basic.lean`, line 84 | `def:lie-module` | Mathlib |  |
+| `LieRingModule.compLieHom` | Mathlib | def | `Mathlib/Algebra/Lie/Basic.lean`, line 475 | `prop:lie-representation` | Mathlib |  |
 | `LieSubalgebra` | Mathlib | structure | `Mathlib/Algebra/Lie/Subalgebra.lean`, line 46 | `def:lie-homomorphism` | Mathlib |  |
 | `LieSubalgebra.lieSpan` | Mathlib | def | `Mathlib/Algebra/Lie/Subalgebra.lean`, line 620 | `def:lie-homomorphism` | Mathlib |  |
 | `LieSubmodule` | Mathlib | structure | `Mathlib/Algebra/Lie/Submodule.lean`, line 42 | `def:lie-module` | Mathlib |  |
@@ -10163,11 +10174,29 @@ group.
 | `IsLocalMinOn.hasFDerivWithinAt_apply_eq_zero_of_mem_direction` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/FirstVariation.lean`, line 54 | `thm:first-variation` | Tau Ceti |  |
 | `IsLocalMinOn.hasFDerivWithinAt_apply_sub_nonneg` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/FirstVariation.lean`, line 66 | `thm:first-variation` | Tau Ceti |  |
 | `IsLocalMinOn.nonneg_of_hasDerivWithinAt_add_smul_sub` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/FirstVariation.lean`, line 91 | `thm:first-variation` | Tau Ceti |  |
+| `LieAlgebra.IsSemisimple.isInternal_atoms` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Submodule/Decomposition.lean`, line 87 | `prop:semisimple-lie-ideals` | Tau Ceti |  |
+| `LieAlgebra.hasTrivialRadical_baseChange_iff` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/BaseChange/Radical.lean`, line 292 | `cor:semisimple-quotient` | Tau Ceti |  |
+| `LieAlgebra.hasTrivialRadical_quotient_radical` | Tau Ceti | instance | `TauCeti/Algebra/Lie/Solvable/Basic.lean`, line 315 | `cor:semisimple-quotient`, `prop:lie-radical` | Tau Ceti |  |
+| `LieAlgebra.radical_baseChange` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/BaseChange/Radical.lean`, line 309 | `cor:semisimple-quotient` | Tau Ceti |  |
+| `LieIdeal.envelopingIdeal` | Tau Ceti | def | `TauCeti/Algebra/Lie/UniversalEnveloping/LieIdeal.lean`, line 80 | `cor:enveloping-functor` | Tau Ceti |  |
+| `LieIdeal.eq_liftQ` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Quotient.lean`, line 165 | `prop:lie-quotient` | Tau Ceti |  |
+| `LieIdeal.isTwoSided_envelopingIdeal` | Tau Ceti | instance | `TauCeti/Algebra/Lie/UniversalEnveloping/LieIdeal.lean`, line 134 | `cor:enveloping-functor` | Tau Ceti |  |
+| `LieIdeal.liftQ` | Tau Ceti | def | `TauCeti/Algebra/Lie/Quotient.lean`, line 109 | `prop:lie-quotient` | Tau Ceti |  |
+| `LieIdeal.liftQ_mkQ` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Quotient.lean`, line 150 | `prop:lie-quotient` | Tau Ceti |  |
+| `LieIdeal.prodEquivOfIsCompl` | Tau Ceti | def | `TauCeti/Algebra/Lie/Prod.lean`, line 469 | `prop:lie-direct-sum` | Tau Ceti |  |
+| `LieIdeal.prodEquivOfIsCompl_apply` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Prod.lean`, line 482 | `prop:lie-direct-sum` | Tau Ceti |  |
+| `LieSubalgebra.relativePBWBasis` | Tau Ceti | def | `TauCeti/Algebra/Lie/UniversalEnveloping/PBW/Decomposition.lean`, line 104 | `cor:poincare-birkhoff-witt` | Tau Ceti |  |
+| `LieSubalgebra.relativePBWBasis_apply` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/UniversalEnveloping/PBW/Decomposition.lean`, line 109 | `cor:poincare-birkhoff-witt` | Tau Ceti |  |
+| `LinearMap.BilinForm.le_orthogonal_of_isAtom` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/InvariantForm/Basic.lean`, line 222 | `thm:invariant-form-decomposition` | Tau Ceti |  |
+| `LinearMap.BilinForm.le_orthogonal_of_isAtom_of_ne` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/InvariantForm/Basic.lean`, line 231 | `thm:invariant-form-decomposition` | Tau Ceti |  |
 | `LinearMap.HasFiniteRange.isCompactOperator` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Compact/Finite/Rank.lean`, line 52 | `prop:compact-operators` | Tau Ceti |  |
 | `LinearPMap.apply_integral` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Integral/Bochner/LinearPMap.lean`, line 104 | `thm:bochner-closed-operators` | Tau Ceti |  |
 | `LinearPMap.integral_mem_domain` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Integral/Bochner/LinearPMap.lean`, line 96 | `thm:bochner-closed-operators` | Tau Ceti |  |
 | `LinearPMap.integral_mem_graph` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Integral/Bochner/LinearPMap.lean`, line 79 | `thm:bochner-closed-operators` | Tau Ceti |  |
 | `LipschitzWith.isLipschitzDomainWith_normalEpigraph` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Epigraph.lean`, line 43 | `ex:lipschitz-domains` | Tau Ceti |  |
+| `Matrix.killingForm_apply` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/GeneralLinear/Killing.lean`, line 48 | `ex:lie-semisimple-characteristic-p`, `ex:special-linear-lie-algebra` | Tau Ceti |  |
+| `Matrix.lie_single_lie_single_of_ne` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Matrix/Single.lean`, line 81 | `ex:special-linear-lie-algebra` | Tau Ceti |  |
+| `Matrix.lie_single_single` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Matrix/Single.lean`, line 43 | `ex:linear-lie-algebras` | Tau Ceti |  |
 | `MeasurableSet.exists_nat_bool_injection_of_not_countable` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/Perfect.lean`, line 51 | `thm:perfect-set-borel` | Tau Ceti |  |
 | `MeasurableSet.mk_eq_continuum_of_not_countable` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/Perfect.lean`, line 63 | `thm:perfect-set-borel` | Tau Ceti |  |
 | `MeasurableSet.vaughtTransform` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/VaughtTransform.lean`, line 153 | `thm:vaught` | Tau Ceti |  |
@@ -10187,6 +10216,10 @@ group.
 | `MeasureTheory.MemLp.memLp_convolution` | Tau Ceti | theorem | `TauCeti/Analysis/Convolution/Young.lean`, line 436 | `prop:young-convolution` | Tau Ceti |  |
 | `MeasureTheory.analyticSet_setOf_orbitRel` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/Analytic.lean`, line 225 | `prop:orbit-er-analytic` | Tau Ceti |  |
 | `MeasureTheory.eLpNorm_convolution_le_of_inv_add_inv_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Convolution/Young.lean`, line 404 | `prop:young-convolution` | Tau Ceti |  |
+| `Module.Basis.pbwBasis` | Tau Ceti | def | `TauCeti/Algebra/Lie/UniversalEnveloping/PBW/Basis.lean`, line 96 | `thm:poincare-birkhoff-witt` | Tau Ceti |  |
+| `Module.Basis.pbwBasis_apply` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/UniversalEnveloping/PBW/Basis.lean`, line 104 | `thm:poincare-birkhoff-witt` | Tau Ceti |  |
+| `Module.Basis.pbwBasis_eq_prod_pow` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/UniversalEnveloping/PBW/Basis.lean`, line 175 | `thm:poincare-birkhoff-witt` | Tau Ceti |  |
+| `Module.Basis.span_image_pbwBasis_eq_pbwFiltration` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/UniversalEnveloping/PBW/Basis.lean`, line 131 | `thm:poincare-birkhoff-witt` | Tau Ceti |  |
 | `MontelSpace.of_isClosedEmbedding` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/Montel.lean`, line 42 | `prop:heine-borel-permanence` | Tau Ceti |  |
 | `MontelSpace.pi` | Tau Ceti | instance | `TauCeti/Analysis/LocallyConvex/Montel.lean`, line 50 | `prop:heine-borel-permanence` | Tau Ceti |  |
 | `Order.PFilter.isCentered` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 221 | `prop:filters-conditions`, `prop:linked-centred` | Tau Ceti |  |
@@ -10353,6 +10386,11 @@ group.
 | `TauCeti.IsDeltaSystem.insert` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 120 | `prop:delta-system-basic` | Tau Ceti |  |
 | `TauCeti.IsDeltaSystem.mono` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 99 | `prop:delta-system-basic` | Tau Ceti |  |
 | `TauCeti.IsDeltaSystem.subset` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 94 | `prop:delta-system-basic` | Tau Ceti |  |
+| `TauCeti.LieAlgebra.AffineLine` | Tau Ceti | def | `TauCeti/Algebra/Lie/AffineLine.lean`, line 58 | `ex:triangular-lie-algebras` | Tau Ceti |  |
+| `TauCeti.LieAlgebra.AffineLine.lie_dilation_translation` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/AffineLine.lean`, line 106 | `ex:triangular-lie-algebras` | Tau Ceti |  |
+| `TauCeti.LieAlgebra.AffineLine.not_isNilpotent_of_ne_bot` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/AffineLine.lean`, line 257 | `ex:triangular-lie-algebras` | Tau Ceti |  |
+| `TauCeti.LieModule.bijective_of_ne_zero` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Schur.lean`, line 96 | `cor:irreducible-lie-modules` | Tau Ceti |  |
+| `TauCeti.LieModule.finrank_lieModuleHom_self` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Schur.lean`, line 210 | `cor:irreducible-lie-modules` | Tau Ceti |  |
 | `TauCeti.MemBMO` | Tau Ceti | def | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation.lean`, line 217 | `def:bounded-mean-oscillation` | Tau Ceti |  |
 | `TauCeti.PDE.IsWeakSolutionDirichlet` | Tau Ceti | def | `TauCeti/Analysis/PDE/DirichletProblem.lean`, line 272 | `def:weak-solution-dirichlet` | Tau Ceti |  |
 | `TauCeti.PDE.UniformlyEllipticOn` | Tau Ceti | def | `TauCeti/Analysis/PDE/Ellipticity/Basic.lean`, line 97 | `def:uniformly-elliptic` | Tau Ceti |  |
@@ -10416,6 +10454,33 @@ group.
 | `TauCeti.RelationalConfiguration.not_analyticSet_wellOrderClass` | Tau Ceti | theorem | `TauCeti/ModelTheory/RelationalConfiguration/WellOrder.lean`, line 294 | `prop:lo-wo` | Tau Ceti |  |
 | `TauCeti.RelationalConfiguration.not_measurableSet_classIso_of_borelComplete` | Tau Ceti | theorem | `TauCeti/ModelTheory/RelationalConfiguration/NotBorel.lean`, line 101 | `thm:complete-analytic` | Tau Ceti |  |
 | `TauCeti.SeqLowerSemicontinuousOn` | Tau Ceti | def | `TauCeti/Topology/Semicontinuity/Sequences.lean`, line 70 | `def:weakly-lower-semicontinuous` | Tau Ceti |  |
+| `TauCeti.UniversalEnvelopingAlgebra.asLieModule` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/UniversalEnveloping/Module.lean`, line 221 | `prop:enveloping-modules` | Tau Ceti |  |
+| `TauCeti.UniversalEnvelopingAlgebra.asLieRingModule` | Tau Ceti | def | `TauCeti/Algebra/Lie/UniversalEnveloping/Module.lean`, line 208 | `prop:enveloping-modules` | Tau Ceti |  |
+| `TauCeti.UniversalEnvelopingAlgebra.asModule` | Tau Ceti | def | `TauCeti/Algebra/Lie/UniversalEnveloping/Module.lean`, line 136 | `prop:enveloping-modules` | Tau Ceti |  |
+| `TauCeti.UniversalEnvelopingAlgebra.asModule_ι_smul` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/UniversalEnveloping/Module.lean`, line 154 | `prop:enveloping-modules` | Tau Ceti |  |
+| `TauCeti.UniversalEnvelopingAlgebra.instNoZeroDivisors` | Tau Ceti | instance | `TauCeti/Algebra/Lie/UniversalEnveloping/PBW/Domain.lean`, line 85 | `cor:poincare-birkhoff-witt` | Tau Ceti |  |
+| `TauCeti.UniversalEnvelopingAlgebra.isScalarTower_asModule` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/UniversalEnveloping/Module.lean`, line 188 | `prop:enveloping-modules` | Tau Ceti |  |
+| `TauCeti.UniversalEnvelopingAlgebra.ker_map_of_surjective` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/UniversalEnveloping/Kernel.lean`, line 49 | `cor:enveloping-functor` | Tau Ceti |  |
+| `TauCeti.UniversalEnvelopingAlgebra.lieModuleHomEquiv` | Tau Ceti | def | `TauCeti/Algebra/Lie/UniversalEnveloping/Module.lean`, line 395 | `prop:enveloping-modules` | Tau Ceti |  |
+| `TauCeti.UniversalEnvelopingAlgebra.lieSubmoduleOrderIso` | Tau Ceti | def | `TauCeti/Algebra/Lie/UniversalEnveloping/Module.lean`, line 270 | `prop:enveloping-modules` | Tau Ceti |  |
+| `TauCeti.UniversalEnvelopingAlgebra.map` | Tau Ceti | def | `TauCeti/Algebra/Lie/UniversalEnveloping/Functoriality.lean`, line 69 | `cor:enveloping-functor` | Tau Ceti |  |
+| `TauCeti.UniversalEnvelopingAlgebra.map_comp` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/UniversalEnveloping/Functoriality.lean`, line 122 | `cor:enveloping-functor` | Tau Ceti |  |
+| `TauCeti.UniversalEnvelopingAlgebra.map_id` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/UniversalEnveloping/Functoriality.lean`, line 112 | `cor:enveloping-functor` | Tau Ceti |  |
+| `TauCeti.UniversalEnvelopingAlgebra.map_injective` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/UniversalEnveloping/PBW/Subalgebra.lean`, line 125 | `cor:poincare-birkhoff-witt` | Tau Ceti |  |
+| `TauCeti.UniversalEnvelopingAlgebra.map_surjective_of_surjective` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/UniversalEnveloping/Functoriality.lean`, line 176 | `cor:enveloping-functor` | Tau Ceti |  |
+| `TauCeti.UniversalEnvelopingAlgebra.map_unique` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/UniversalEnveloping/Functoriality.lean`, line 94 | `cor:enveloping-functor` | Tau Ceti |  |
+| `TauCeti.UniversalEnvelopingAlgebra.map_ι` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/UniversalEnveloping/Functoriality.lean`, line 78 | `cor:enveloping-functor` | Tau Ceti |  |
+| `TauCeti.UniversalEnvelopingAlgebra.mvPolynomialEquiv` | Tau Ceti | def | `TauCeti/Algebra/Lie/UniversalEnveloping/Abelian.lean`, line 295 | `ex:enveloping-abelian` | Tau Ceti |  |
+| `TauCeti.UniversalEnvelopingAlgebra.mvPolynomialEquiv_X` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/UniversalEnveloping/Abelian.lean`, line 308 | `ex:enveloping-abelian` | Tau Ceti |  |
+| `TauCeti.UniversalEnvelopingAlgebra.pbwFiltration` | Tau Ceti | def | `TauCeti/Algebra/Lie/UniversalEnveloping/PBW/Basic.lean`, line 75 | `def:enveloping-algebra-lie` | Tau Ceti |  |
+| `TauCeti.UniversalEnvelopingAlgebra.pbwFiltration_eq_pow` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/UniversalEnveloping/PBW/Basic.lean`, line 85 | `def:enveloping-algebra-lie` | Tau Ceti |  |
+| `TauCeti.UniversalEnvelopingAlgebra.prodEquivTensor` | Tau Ceti | def | `TauCeti/Algebra/Lie/UniversalEnveloping/Prod.lean`, line 164 | `cor:enveloping-functor` | Tau Ceti |  |
+| `TauCeti.UniversalEnvelopingAlgebra.prodEquivTensor_ι` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/UniversalEnveloping/Prod.lean`, line 170 | `cor:enveloping-functor` | Tau Ceti |  |
+| `TauCeti.UniversalEnvelopingAlgebra.representation_eq_centralCharacter_smul` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/UniversalEnveloping/CentralCharacter.lean`, line 200 | `cor:irreducible-lie-modules` | Tau Ceti |  |
+| `TauCeti.UniversalEnvelopingAlgebra.representation_surjective_of_endomorphisms_eq_smul` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/UniversalEnveloping/Density.lean`, line 39 | `cor:irreducible-lie-modules` | Tau Ceti |  |
+| `TauCeti.UniversalEnvelopingAlgebra.symmetricAlgebraEquiv` | Tau Ceti | def | `TauCeti/Algebra/Lie/UniversalEnveloping/Abelian.lean`, line 195 | `ex:enveloping-abelian` | Tau Ceti |  |
+| `TauCeti.UniversalEnvelopingAlgebra.symmetricAlgebraEquiv_ι` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/UniversalEnveloping/Abelian.lean`, line 201 | `ex:enveloping-abelian` | Tau Ceti |  |
+| `TauCeti.UniversalEnvelopingAlgebra.ι_injective` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/UniversalEnveloping/PBW/Embedding.lean`, line 53 | `cor:poincare-birkhoff-witt` | Tau Ceti |  |
 | `TauCeti.VariationalChecks.continuous_neg_norm` | Tau Ceti | theorem | `TauCeti/Examples/Analysis/Variational/WeakLowerSemicontinuity.lean`, line 122 | `ex:negative-norm` | Tau Ceti |  |
 | `TauCeti.VariationalChecks.not_hasBoundedSublevelsOn_sq_sub_pow_four` | Tau Ceti | theorem | `TauCeti/Examples/Analysis/Variational/WeakLowerSemicontinuity.lean`, line 59 | `ex:coercive` | Tau Ceti |  |
 | `TauCeti.VariationalChecks.not_seqLowerSemicontinuous_neg_norm_comp_toWeakSpace_symm` | Tau Ceti | theorem | `TauCeti/Examples/Analysis/Variational/WeakLowerSemicontinuity.lean`, line 127 | `ex:negative-norm` | Tau Ceti |  |
@@ -10605,6 +10670,7 @@ group.
 | `TauCeti.Wkp0.extendByZeroₗᵢ` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/Wkp/Extension.lean`, line 130 | `prop:sobolev-zero-higher-order` | Tau Ceti |  |
 | `TauCeti.Wkp0.iteratedGradient_extendByZeroₗᵢ` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/Extension.lean`, line 176 | `prop:sobolev-zero-higher-order` | Tau Ceti |  |
 | `TauCeti.Wkp0.value_extendByZeroₗᵢ` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/Extension.lean`, line 152 | `prop:sobolev-zero-higher-order` | Tau Ceti |  |
+| `TauCeti.ad_mem_derivationLieAlgebra` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Derivation/Basic.lean`, line 273 | `prop:commutator-lie-algebra` | Tau Ceti |  |
 | `TauCeti.ae_eq_of_separating_tests` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/StronglyMeasurable/AEScalarTests.lean`, line 68 | `prop:strongly-measurable-operations` | Tau Ceti |  |
 | `TauCeti.aefinStronglyMeasurable_iff_scalar_tests` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/StronglyMeasurable/AEScalarTests.lean`, line 226 | `thm:pettis-measurability` | Tau Ceti |  |
 | `TauCeti.aefinStronglyMeasurable_iff_separating_tests` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/StronglyMeasurable/AEScalarTests.lean`, line 167 | `thm:pettis-measurability` | Tau Ceti |  |
@@ -10622,8 +10688,15 @@ group.
 | `TauCeti.bmoSeminorm_eq_zero_iff` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation.lean`, line 268 | `prop:bmo-properties` | Tau Ceti |  |
 | `TauCeti.bmoSeminorm_le_two_mul_eLpNorm_top` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation.lean`, line 201 | `prop:bmo-properties` | Tau Ceti |  |
 | `TauCeti.bmoSeminorm_log_norm_le` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation/Log.lean`, line 261 | `ex:log-bmo` | Tau Ceti |  |
+| `TauCeti.coe_soThreeEquiv` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Orthogonal/CrossProduct.lean`, line 162 | `ex:cross-product` | Tau Ceti |  |
 | `TauCeti.coe_w1pVanishingOnSubmodule` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/BoundaryPart.lean`, line 133 | `def:sobolev-partial-boundary` | Tau Ceti |  |
 | `TauCeti.countable_infEquivAt_nat_iff_iso` | Tau Ceti | theorem | `TauCeti/ModelTheory/BackAndForth/Karp.lean`, line 397 | `lem:karp` | Tau Ceti |  |
+| `TauCeti.crossProductMatrix` | Tau Ceti | def | `TauCeti/LinearAlgebra/Matrix/CrossProduct.lean`, line 134 | `ex:cross-product` | Tau Ceti |  |
+| `TauCeti.crossProductMatrix_apply` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/CrossProduct.lean`, line 144 | `ex:cross-product` | Tau Ceti |  |
+| `TauCeti.crossProductMatrix_cross` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/CrossProduct.lean`, line 175 | `ex:cross-product` | Tau Ceti |  |
+| `TauCeti.crossProductMatrix_mem_so` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Orthogonal/CrossProduct.lean`, line 127 | `ex:cross-product` | Tau Ceti |  |
+| `TauCeti.derivedSeries_le_nilradical_of_isSolvable` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Solvable/Derived.lean`, line 118 | `cor:lie-derived-nilpotent` | Tau Ceti |  |
+| `TauCeti.derivedSeries_one_eq_top_of_isKilling` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Killing/Perfect.lean`, line 62 | `prop:semisimple-lie-ideals` | Tau Ceti |  |
 | `TauCeti.eLpNorm_normed_convolution_le` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean`, line 189 | `prop:bochner-mollification` | Tau Ceti |  |
 | `TauCeti.eZero` | Tau Ceti | def | `TauCeti/SetTheory/Descriptive/EZero.lean`, line 86 | `def:e0` | Tau Ceti |  |
 | `TauCeti.enorm_le_lintegral_enorm_fderiv_mul_enorm_sub_rpow` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Poincare/Potential.lean`, line 267 | `lem:potential-representation` | Tau Ceti |  |
@@ -10633,6 +10706,7 @@ group.
 | `TauCeti.exists_contDiffOn_ae_eq_of_forall_wkp` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/ContDiffRepresentative.lean`, line 184 | `prop:sobolev-interior-continuity` | Tau Ceti |  |
 | `TauCeti.exists_eLpNorm_le_mul_eLpNorm_rpow_mul_eLpNorm_rpow_of_hasWeakFDerivOn` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/GagliardoNirenberg/Holder.lean`, line 73 | `thm:gagliardo-nirenberg-interpolation` | Tau Ceti |  |
 | `TauCeti.exists_firstOrder_mem_w1p0Submodule_and_trace_iteratedGradient_ae_eq_of_hasC11GraphBoundary` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Regularity/Hessian/Dirichlet/Existence.lean`, line 429 | `cor:poisson-regularity` | Tau Ceti |  |
+| `TauCeti.exists_forall_apply_eq_smul` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Weights/Central.lean`, line 141 | `cor:irreducible-lie-modules` | Tau Ceti |  |
 | `TauCeti.exists_hasWeakLineDerivOn_and_norm_le_of_tendsto` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/WeakLimit.lean`, line 135 | `prop:sobolev-weak-limits` | Tau Ceti |  |
 | `TauCeti.exists_isChangeOfVariables_normalHalfSpace_of_contDiff` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Flattening.lean`, line 349 | `lem:smooth-boundary-flattening` | Tau Ceti |  |
 | `TauCeti.exists_isDeltaSystem` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 193 | `thm:delta-system-lemma` | Tau Ceti |  |
@@ -10658,6 +10732,7 @@ group.
 | `TauCeti.hasBoundedSublevelsOn_iff_tendsto` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/BoundedSublevels.lean`, line 60 | `prop:coercive-criteria` | Tau Ceti |  |
 | `TauCeti.hasBoundedSublevelsOn_norm_pow` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/BoundedSublevels.lean`, line 350 | `ex:coercive` | Tau Ceti |  |
 | `TauCeti.hasRNP_iff_forall_locallyLipschitz_ae_differentiableAt` | Tau Ceti | theorem | `TauCeti/MeasureTheory/VectorMeasure/RadonNikodymProperty/LipschitzCurve.lean`, line 202 | `ex:lipschitz-no-weak-derivative` | Tau Ceti |  |
+| `TauCeti.hasTrivialRadical_sl` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/GeneralLinear/Radical.lean`, line 346 | `ex:special-linear-lie-algebra` | Tau Ceti |  |
 | `TauCeti.hasWeakFDerivOn_logLogInterior` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Local/LogLogExample.lean`, line 317 | `ex:log-log-sobolev` | Tau Ceti |  |
 | `TauCeti.hasWeakFDerivOn_of_tendsto_lintegral_enorm_sub` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Limit.lean`, line 89 | `prop:weak-derivative-properties` | Tau Ceti |  |
 | `TauCeti.hasWeakIteratedLineDerivOn_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Iterated.lean`, line 138 | `def:weak-derivative-higher-order` | Tau Ceti |  |
@@ -10680,15 +10755,27 @@ group.
 | `TauCeti.isFredholm_iff_exists_isCompactOperator_comp_sub_one` | Tau Ceti | theorem | `TauCeti/Analysis/Fredholm/CompactPerturbation.lean`, line 268 | `thm:fredholm-characterisations` | Tau Ceti |  |
 | `TauCeti.isFredholm_iff_finite_ker_coker` | Tau Ceti | theorem | `TauCeti/Analysis/Fredholm/ClosedRange.lean`, line 134 | `def:fredholm-operator` | Tau Ceti |  |
 | `TauCeti.isFredholm_one_sub` | Tau Ceti | theorem | `TauCeti/Analysis/Fredholm/CompactPerturbation.lean`, line 111 | `prop:identity-minus-compact-index` | Tau Ceti |  |
+| `TauCeti.isKilling_baseChange_iff` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Killing/BaseChange.lean`, line 102 | `prop:trace-form` | Tau Ceti |  |
 | `TauCeti.isLipschitzDomainWith_normalHalfSpace` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Epigraph.lean`, line 71 | `ex:lipschitz-domains` | Tau Ceti |  |
 | `TauCeti.isLipschitzDomainWith_openUnitSquare` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/Planar.lean`, line 283 | `ex:lipschitz-domains` | Tau Ceti |  |
 | `TauCeti.isLipschitzDomainWith_unitDisc` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/Disc.lean`, line 80 | `ex:lipschitz-domains` | Tau Ceti |  |
 | `TauCeti.isLipschitzDomain_of_contDiffAt` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/ContDiff.lean`, line 85 | `ex:lipschitz-domains` | Tau Ceti |  |
+| `TauCeti.isNilpotent_derivedSeries_of_isSolvable` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Solvable/Derived.lean`, line 90 | `cor:lie-derived-nilpotent`, `cor:lie-flag`, `thm:cartan-solvability` | Tau Ceti |  |
+| `TauCeti.isNilpotent_strictUpperTriangular` | Tau Ceti | instance | `TauCeti/Algebra/Lie/GeneralLinear/Borel.lean`, line 500 | `ex:triangular-lie-algebras` | Tau Ceti |  |
+| `TauCeti.isSolvable_upperTriangular` | Tau Ceti | instance | `TauCeti/Algebra/Lie/GeneralLinear/Borel.lean`, line 557 | `ex:triangular-lie-algebras` | Tau Ceti |  |
+| `TauCeti.killingForm_slFinTwoBasis` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Sl2/Killing.lean`, line 61 | `ex:special-linear-lie-algebra` | Tau Ceti |  |
+| `TauCeti.killingForm_slFinTwo_apply` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Sl2/Killing.lean`, line 54 | `ex:special-linear-lie-algebra` | Tau Ceti |  |
+| `TauCeti.lie_mem_strictUpperTriangular` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/GeneralLinear/Borel.lean`, line 244 | `ex:linear-lie-algebras` | Tau Ceti |  |
+| `TauCeti.lie_slFinTwoBasis_two_one` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Sl2/Basic.lean`, line 332 | `ex:linear-lie-algebras` | Tau Ceti |  |
+| `TauCeti.lie_slFinTwoBasis_two_zero` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Sl2/Basic.lean`, line 326 | `ex:linear-lie-algebras` | Tau Ceti |  |
+| `TauCeti.lie_slFinTwoBasis_zero_one` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Sl2/Basic.lean`, line 320 | `ex:linear-lie-algebras` | Tau Ceti |  |
+| `TauCeti.lie_soThreeEquiv` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Orthogonal/CrossProduct.lean`, line 175 | `ex:cross-product` | Tau Ceti |  |
 | `TauCeti.lowerSemicontinuous_norm_rpow_comp_toWeakSpace_symm` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakSpace/Norm.lean`, line 93 | `cor:norm-weakly-lsc` | Tau Ceti |  |
 | `TauCeti.measurableSet_graph_iff_measurable` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/Graph.lean`, line 160 | `thm:borel-graph` | Tau Ceti |  |
 | `TauCeti.memBMO_log_norm` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation/Log.lean`, line 280 | `ex:log-bmo` | Tau Ceti |  |
 | `TauCeti.memLp_besselKernel` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Kernel.lean`, line 293 | `thm:bessel-kernel` | Tau Ceti |  |
 | `TauCeti.memLp_fderiv_logLogInterior` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Local/LogLogExample.lean`, line 237 | `ex:log-log-sobolev` | Tau Ceti |  |
+| `TauCeti.mem_derivationLieAlgebra` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Derivation/Basic.lean`, line 136 | `prop:commutator-lie-algebra` | Tau Ceti |  |
 | `TauCeti.mycielski` | Tau Ceti | theorem | `TauCeti/Topology/Baire/Mycielski.lean`, line 166 | `thm:mycielski` | Tau Ceti |  |
 | `TauCeti.norm_normedBumpLp_le_one` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean`, line 182 | `lem:mollification` | Tau Ceti |  |
 | `TauCeti.normedBumpLp` | Tau Ceti | def | `TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean`, line 139 | `lem:mollification` | Tau Ceti |  |
@@ -10711,12 +10798,24 @@ group.
 | `TauCeti.setLAverage_enorm_log_norm_sub_setAverage_ball_zero_eq` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation/Log.lean`, line 334 | `ex:log-bmo` | Tau Ceti |  |
 | `TauCeti.setLAverage_enorm_sub_setAverage_le` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Integral/Average/Oscillation.lean`, line 111 | `prop:bmo-properties` | Tau Ceti |  |
 | `TauCeti.setLIntegral_mul_enorm_sub_rpow_one_sub_finrank_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Morrey/Basic.lean`, line 104 | `lem:riesz-potential-bounds` | Tau Ceti |  |
+| `TauCeti.slFinTwoBasis` | Tau Ceti | def | `TauCeti/Algebra/Lie/Sl2/Basic.lean`, line 286 | `ex:linear-lie-algebras` | Tau Ceti |  |
+| `TauCeti.slFinTwoBasis_apply` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Sl2/Basic.lean`, line 294 | `ex:linear-lie-algebras` | Tau Ceti |  |
+| `TauCeti.slIdeal` | Tau Ceti | def | `TauCeti/Algebra/Lie/GeneralLinear/Basic.lean`, line 218 | `ex:linear-lie-algebras` | Tau Ceti |  |
+| `TauCeti.slIdeal_le_or_le_center` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/GeneralLinear/Radical.lean`, line 221 | `ex:lie-semisimple-characteristic-p` | Tau Ceti |  |
+| `TauCeti.slIdeal_toLieSubalgebra_eq_sl` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/GeneralLinear/Basic.lean`, line 230 | `ex:linear-lie-algebras` | Tau Ceti |  |
+| `TauCeti.slTwoOmega` | Tau Ceti | def | `TauCeti/Algebra/Lie/Sl2/Center.lean`, line 85 | `ex:enveloping-sl2` | Tau Ceti |  |
+| `TauCeti.slTwoOmega_def` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Sl2/Center.lean`, line 93 | `ex:enveloping-sl2` | Tau Ceti |  |
+| `TauCeti.slTwoOmega_mem_center` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Sl2/Center.lean`, line 120 | `ex:enveloping-sl2` | Tau Ceti |  |
 | `TauCeti.slobodeckijEnergy` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/Fractional/Basic.lean`, line 91 | `def:fractional-sobolev-space` | Tau Ceti |  |
 | `TauCeti.slobodeckijEnergy_eq_lintegral_eLpNorm_rpow` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Fractional/Basic.lean`, line 184 | `prop:fractional-sobolev-comparison` | Tau Ceti |  |
+| `TauCeti.soThreeEquiv` | Tau Ceti | def | `TauCeti/Algebra/Lie/Orthogonal/CrossProduct.lean`, line 140 | `ex:cross-product` | Tau Ceti |  |
+| `TauCeti.strictUpperTriangular` | Tau Ceti | def | `TauCeti/Algebra/Lie/GeneralLinear/Borel.lean`, line 199 | `ex:linear-lie-algebras` | Tau Ceti |  |
+| `TauCeti.strictUpperTriangularIdeal` | Tau Ceti | def | `TauCeti/Algebra/Lie/GeneralLinear/Borel.lean`, line 294 | `ex:linear-lie-algebras` | Tau Ceti |  |
 | `TauCeti.tendsto_eLpNorm_normed_convolution_sub` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean`, line 320 | `prop:bochner-mollification` | Tau Ceti |  |
 | `TauCeti.tendsto_logLogInterior` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Local/LogLogExample.lean`, line 136 | `ex:log-log-sobolev` | Tau Ceti |  |
 | `TauCeti.tendsto_normedBumpLp` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean`, line 212 | `lem:mollification` | Tau Ceti |  |
 | `TauCeti.tendsto_toWeakSpace_of_seqLowerSemicontinuousOn_of_unique_isMinOn` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/MinimizingSequence.lean`, line 226 | `thm:minimising-sequences` | Tau Ceti |  |
+| `TauCeti.upperTriangular` | Tau Ceti | def | `TauCeti/Algebra/Lie/GeneralLinear/Borel.lean`, line 152 | `ex:linear-lie-algebras` | Tau Ceti |  |
 | `TauCeti.vitaliRel` | Tau Ceti | def | `TauCeti/SetTheory/Descriptive/Vitali.lean`, line 76 | `def:e0` | Tau Ceti |  |
 | `TauCeti.w1p0Submodule` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/W1p/Zero.lean`, line 246 | `def:sobolev-zero-boundary` | Tau Ceti |  |
 | `TauCeti.w1p0Submodule_le_w1pVanishingOnSubmodule` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/BoundaryPart.lean`, line 294 | `prop:sobolev-partial-boundary` | Tau Ceti |  |

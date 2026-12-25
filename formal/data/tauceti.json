@@ -595,6 +595,126 @@
    "start": 88,
    "kind": "theorem"
   },
+  "LieAlgebra.IsSemisimple.isInternal_atoms": {
+   "file": "TauCeti/Algebra/Lie/Submodule/Decomposition.lean",
+   "module": "TauCeti.Algebra.Lie.Submodule.Decomposition",
+   "line": 87,
+   "end": 93,
+   "start": 85,
+   "kind": "theorem"
+  },
+  "LieAlgebra.hasTrivialRadical_baseChange_iff": {
+   "file": "TauCeti/Algebra/Lie/BaseChange/Radical.lean",
+   "module": "TauCeti.Algebra.Lie.BaseChange.Radical",
+   "line": 292,
+   "end": 297,
+   "start": 282,
+   "kind": "theorem"
+  },
+  "LieAlgebra.hasTrivialRadical_quotient_radical": {
+   "file": "TauCeti/Algebra/Lie/Solvable/Basic.lean",
+   "module": "TauCeti.Algebra.Lie.Solvable.Basic",
+   "line": 315,
+   "end": 320,
+   "start": 311,
+   "kind": "instance"
+  },
+  "LieAlgebra.radical_baseChange": {
+   "file": "TauCeti/Algebra/Lie/BaseChange/Radical.lean",
+   "module": "TauCeti.Algebra.Lie.BaseChange.Radical",
+   "line": 309,
+   "end": 321,
+   "start": 299,
+   "kind": "theorem"
+  },
+  "LieIdeal.envelopingIdeal": {
+   "file": "TauCeti/Algebra/Lie/UniversalEnveloping/LieIdeal.lean",
+   "module": "TauCeti.Algebra.Lie.UniversalEnveloping.LieIdeal",
+   "line": 80,
+   "end": 81,
+   "start": 77,
+   "kind": "def"
+  },
+  "LieIdeal.eq_liftQ": {
+   "file": "TauCeti/Algebra/Lie/Quotient.lean",
+   "module": "TauCeti.Algebra.Lie.Quotient",
+   "line": 165,
+   "end": 167,
+   "start": 163,
+   "kind": "theorem"
+  },
+  "LieIdeal.isTwoSided_envelopingIdeal": {
+   "file": "TauCeti/Algebra/Lie/UniversalEnveloping/LieIdeal.lean",
+   "module": "TauCeti.Algebra.Lie.UniversalEnveloping.LieIdeal",
+   "line": 134,
+   "end": 165,
+   "start": 132,
+   "kind": "instance"
+  },
+  "LieIdeal.liftQ": {
+   "file": "TauCeti/Algebra/Lie/Quotient.lean",
+   "module": "TauCeti.Algebra.Lie.Quotient",
+   "line": 109,
+   "end": 114,
+   "start": 107,
+   "kind": "def"
+  },
+  "LieIdeal.liftQ_mkQ": {
+   "file": "TauCeti/Algebra/Lie/Quotient.lean",
+   "module": "TauCeti.Algebra.Lie.Quotient",
+   "line": 150,
+   "end": 152,
+   "start": 147,
+   "kind": "theorem"
+  },
+  "LieIdeal.prodEquivOfIsCompl": {
+   "file": "TauCeti/Algebra/Lie/Prod.lean",
+   "module": "TauCeti.Algebra.Lie.Prod",
+   "line": 469,
+   "end": 478,
+   "start": 467,
+   "kind": "def"
+  },
+  "LieIdeal.prodEquivOfIsCompl_apply": {
+   "file": "TauCeti/Algebra/Lie/Prod.lean",
+   "module": "TauCeti.Algebra.Lie.Prod",
+   "line": 482,
+   "end": 483,
+   "start": 480,
+   "kind": "theorem"
+  },
+  "LieSubalgebra.relativePBWBasis": {
+   "file": "TauCeti/Algebra/Lie/UniversalEnveloping/PBW/Decomposition.lean",
+   "module": "TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Decomposition",
+   "line": 104,
+   "end": 106,
+   "start": 102,
+   "kind": "def"
+  },
+  "LieSubalgebra.relativePBWBasis_apply": {
+   "file": "TauCeti/Algebra/Lie/UniversalEnveloping/PBW/Decomposition.lean",
+   "module": "TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Decomposition",
+   "line": 109,
+   "end": 136,
+   "start": 108,
+   "kind": "theorem"
+  },
+  "LinearMap.BilinForm.le_orthogonal_of_isAtom": {
+   "file": "TauCeti/Algebra/Lie/InvariantForm/Basic.lean",
+   "module": "TauCeti.Algebra.Lie.InvariantForm.Basic",
+   "line": 222,
+   "end": 227,
+   "start": 219,
+   "kind": "theorem"
+  },
+  "LinearMap.BilinForm.le_orthogonal_of_isAtom_of_ne": {
+   "file": "TauCeti/Algebra/Lie/InvariantForm/Basic.lean",
+   "module": "TauCeti.Algebra.Lie.InvariantForm.Basic",
+   "line": 231,
+   "end": 235,
+   "start": 229,
+   "kind": "theorem"
+  },
   "LinearMap.HasFiniteRange.isCompactOperator": {
    "file": "TauCeti/Analysis/Normed/Operator/Compact/Finite/Rank.lean",
    "module": "TauCeti.Analysis.Normed.Operator.Compact.Finite.Rank",
@@ -633,6 +753,30 @@
    "line": 43,
    "end": 68,
    "start": 42,
+   "kind": "theorem"
+  },
+  "Matrix.killingForm_apply": {
+   "file": "TauCeti/Algebra/Lie/GeneralLinear/Killing.lean",
+   "module": "TauCeti.Algebra.Lie.GeneralLinear.Killing",
+   "line": 48,
+   "end": 54,
+   "start": 47,
+   "kind": "theorem"
+  },
+  "Matrix.lie_single_lie_single_of_ne": {
+   "file": "TauCeti/Algebra/Lie/Matrix/Single.lean",
+   "module": "TauCeti.Algebra.Lie.Matrix.Single",
+   "line": 81,
+   "end": 90,
+   "start": 80,
+   "kind": "theorem"
+  },
+  "Matrix.lie_single_single": {
+   "file": "TauCeti/Algebra/Lie/Matrix/Single.lean",
+   "module": "TauCeti.Algebra.Lie.Matrix.Single",
+   "line": 43,
+   "end": 61,
+   "start": 40,
    "kind": "theorem"
   },
   "MeasurableSet.exists_nat_bool_injection_of_not_countable": {
@@ -785,6 +929,38 @@
    "line": 404,
    "end": 423,
    "start": 400,
+   "kind": "theorem"
+  },
+  "Module.Basis.pbwBasis": {
+   "file": "TauCeti/Algebra/Lie/UniversalEnveloping/PBW/Basis.lean",
+   "module": "TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Basis",
+   "line": 96,
+   "end": 97,
+   "start": 94,
+   "kind": "def"
+  },
+  "Module.Basis.pbwBasis_apply": {
+   "file": "TauCeti/Algebra/Lie/UniversalEnveloping/PBW/Basis.lean",
+   "module": "TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Basis",
+   "line": 104,
+   "end": 106,
+   "start": 102,
+   "kind": "theorem"
+  },
+  "Module.Basis.pbwBasis_eq_prod_pow": {
+   "file": "TauCeti/Algebra/Lie/UniversalEnveloping/PBW/Basis.lean",
+   "module": "TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Basis",
+   "line": 175,
+   "end": 206,
+   "start": 173,
+   "kind": "theorem"
+  },
+  "Module.Basis.span_image_pbwBasis_eq_pbwFiltration": {
+   "file": "TauCeti/Algebra/Lie/UniversalEnveloping/PBW/Basis.lean",
+   "module": "TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Basis",
+   "line": 131,
+   "end": 134,
+   "start": 129,
    "kind": "theorem"
   },
   "MontelSpace.of_isClosedEmbedding": {
@@ -2115,6 +2291,46 @@
    "start": 93,
    "kind": "theorem"
   },
+  "TauCeti.LieAlgebra.AffineLine": {
+   "file": "TauCeti/Algebra/Lie/AffineLine.lean",
+   "module": "TauCeti.Algebra.Lie.AffineLine",
+   "line": 58,
+   "end": 58,
+   "start": 54,
+   "kind": "def"
+  },
+  "TauCeti.LieAlgebra.AffineLine.lie_dilation_translation": {
+   "file": "TauCeti/Algebra/Lie/AffineLine.lean",
+   "module": "TauCeti.Algebra.Lie.AffineLine",
+   "line": 106,
+   "end": 107,
+   "start": 105,
+   "kind": "theorem"
+  },
+  "TauCeti.LieAlgebra.AffineLine.not_isNilpotent_of_ne_bot": {
+   "file": "TauCeti/Algebra/Lie/AffineLine.lean",
+   "module": "TauCeti.Algebra.Lie.AffineLine",
+   "line": 257,
+   "end": 272,
+   "start": 256,
+   "kind": "theorem"
+  },
+  "TauCeti.LieModule.bijective_of_ne_zero": {
+   "file": "TauCeti/Algebra/Lie/Schur.lean",
+   "module": "TauCeti.Algebra.Lie.Schur",
+   "line": 96,
+   "end": 107,
+   "start": 93,
+   "kind": "theorem"
+  },
+  "TauCeti.LieModule.finrank_lieModuleHom_self": {
+   "file": "TauCeti/Algebra/Lie/Schur.lean",
+   "module": "TauCeti.Algebra.Lie.Schur",
+   "line": 210,
+   "end": 218,
+   "start": 207,
+   "kind": "theorem"
+  },
   "TauCeti.MemBMO": {
    "file": "TauCeti/MeasureTheory/Function/BoundedMeanOscillation.lean",
    "module": "TauCeti.MeasureTheory.Function.BoundedMeanOscillation",
@@ -2618,6 +2834,222 @@
    "end": 71,
    "start": 68,
    "kind": "def"
+  },
+  "TauCeti.UniversalEnvelopingAlgebra.asLieModule": {
+   "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Module.lean",
+   "module": "TauCeti.Algebra.Lie.UniversalEnveloping.Module",
+   "line": 221,
+   "end": 226,
+   "start": 219,
+   "kind": "theorem"
+  },
+  "TauCeti.UniversalEnvelopingAlgebra.asLieRingModule": {
+   "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Module.lean",
+   "module": "TauCeti.Algebra.Lie.UniversalEnveloping.Module",
+   "line": 208,
+   "end": 209,
+   "start": 203,
+   "kind": "def"
+  },
+  "TauCeti.UniversalEnvelopingAlgebra.asModule": {
+   "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Module.lean",
+   "module": "TauCeti.Algebra.Lie.UniversalEnveloping.Module",
+   "line": 136,
+   "end": 137,
+   "start": 128,
+   "kind": "def"
+  },
+  "TauCeti.UniversalEnvelopingAlgebra.asModule_ι_smul": {
+   "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Module.lean",
+   "module": "TauCeti.Algebra.Lie.UniversalEnveloping.Module",
+   "line": 154,
+   "end": 156,
+   "start": 152,
+   "kind": "theorem"
+  },
+  "TauCeti.UniversalEnvelopingAlgebra.instNoZeroDivisors": {
+   "file": "TauCeti/Algebra/Lie/UniversalEnveloping/PBW/Domain.lean",
+   "module": "TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Domain",
+   "line": 85,
+   "end": 86,
+   "start": 83,
+   "kind": "instance"
+  },
+  "TauCeti.UniversalEnvelopingAlgebra.isScalarTower_asModule": {
+   "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Module.lean",
+   "module": "TauCeti.Algebra.Lie.UniversalEnveloping.Module",
+   "line": 188,
+   "end": 191,
+   "start": 186,
+   "kind": "theorem"
+  },
+  "TauCeti.UniversalEnvelopingAlgebra.ker_map_of_surjective": {
+   "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Kernel.lean",
+   "module": "TauCeti.Algebra.Lie.UniversalEnveloping.Kernel",
+   "line": 49,
+   "end": 92,
+   "start": 47,
+   "kind": "theorem"
+  },
+  "TauCeti.UniversalEnvelopingAlgebra.lieModuleHomEquiv": {
+   "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Module.lean",
+   "module": "TauCeti.Algebra.Lie.UniversalEnveloping.Module",
+   "line": 395,
+   "end": 413,
+   "start": 391,
+   "kind": "def"
+  },
+  "TauCeti.UniversalEnvelopingAlgebra.lieSubmoduleOrderIso": {
+   "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Module.lean",
+   "module": "TauCeti.Algebra.Lie.UniversalEnveloping.Module",
+   "line": 270,
+   "end": 285,
+   "start": 263,
+   "kind": "def"
+  },
+  "TauCeti.UniversalEnvelopingAlgebra.map": {
+   "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Functoriality.lean",
+   "module": "TauCeti.Algebra.Lie.UniversalEnveloping.Functoriality",
+   "line": 69,
+   "end": 73,
+   "start": 63,
+   "kind": "def"
+  },
+  "TauCeti.UniversalEnvelopingAlgebra.map_comp": {
+   "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Functoriality.lean",
+   "module": "TauCeti.Algebra.Lie.UniversalEnveloping.Functoriality",
+   "line": 122,
+   "end": 127,
+   "start": 120,
+   "kind": "theorem"
+  },
+  "TauCeti.UniversalEnvelopingAlgebra.map_id": {
+   "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Functoriality.lean",
+   "module": "TauCeti.Algebra.Lie.UniversalEnveloping.Functoriality",
+   "line": 112,
+   "end": 118,
+   "start": 110,
+   "kind": "theorem"
+  },
+  "TauCeti.UniversalEnvelopingAlgebra.map_injective": {
+   "file": "TauCeti/Algebra/Lie/UniversalEnveloping/PBW/Subalgebra.lean",
+   "module": "TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Subalgebra",
+   "line": 125,
+   "end": 141,
+   "start": 124,
+   "kind": "theorem"
+  },
+  "TauCeti.UniversalEnvelopingAlgebra.map_surjective_of_surjective": {
+   "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Functoriality.lean",
+   "module": "TauCeti.Algebra.Lie.UniversalEnveloping.Functoriality",
+   "line": 176,
+   "end": 192,
+   "start": 174,
+   "kind": "theorem"
+  },
+  "TauCeti.UniversalEnvelopingAlgebra.map_unique": {
+   "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Functoriality.lean",
+   "module": "TauCeti.Algebra.Lie.UniversalEnveloping.Functoriality",
+   "line": 94,
+   "end": 108,
+   "start": 92,
+   "kind": "theorem"
+  },
+  "TauCeti.UniversalEnvelopingAlgebra.map_ι": {
+   "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Functoriality.lean",
+   "module": "TauCeti.Algebra.Lie.UniversalEnveloping.Functoriality",
+   "line": 78,
+   "end": 82,
+   "start": 75,
+   "kind": "theorem"
+  },
+  "TauCeti.UniversalEnvelopingAlgebra.mvPolynomialEquiv": {
+   "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Abelian.lean",
+   "module": "TauCeti.Algebra.Lie.UniversalEnveloping.Abelian",
+   "line": 295,
+   "end": 296,
+   "start": 293,
+   "kind": "def"
+  },
+  "TauCeti.UniversalEnvelopingAlgebra.mvPolynomialEquiv_X": {
+   "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Abelian.lean",
+   "module": "TauCeti.Algebra.Lie.UniversalEnveloping.Abelian",
+   "line": 308,
+   "end": 310,
+   "start": 305,
+   "kind": "theorem"
+  },
+  "TauCeti.UniversalEnvelopingAlgebra.pbwFiltration": {
+   "file": "TauCeti/Algebra/Lie/UniversalEnveloping/PBW/Basic.lean",
+   "module": "TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Basic",
+   "line": 75,
+   "end": 76,
+   "start": 70,
+   "kind": "def"
+  },
+  "TauCeti.UniversalEnvelopingAlgebra.pbwFiltration_eq_pow": {
+   "file": "TauCeti/Algebra/Lie/UniversalEnveloping/PBW/Basic.lean",
+   "module": "TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Basic",
+   "line": 85,
+   "end": 88,
+   "start": 84,
+   "kind": "theorem"
+  },
+  "TauCeti.UniversalEnvelopingAlgebra.prodEquivTensor": {
+   "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Prod.lean",
+   "module": "TauCeti.Algebra.Lie.UniversalEnveloping.Prod",
+   "line": 164,
+   "end": 166,
+   "start": 162,
+   "kind": "def"
+  },
+  "TauCeti.UniversalEnvelopingAlgebra.prodEquivTensor_ι": {
+   "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Prod.lean",
+   "module": "TauCeti.Algebra.Lie.UniversalEnveloping.Prod",
+   "line": 170,
+   "end": 174,
+   "start": 168,
+   "kind": "theorem"
+  },
+  "TauCeti.UniversalEnvelopingAlgebra.representation_eq_centralCharacter_smul": {
+   "file": "TauCeti/Algebra/Lie/UniversalEnveloping/CentralCharacter.lean",
+   "module": "TauCeti.Algebra.Lie.UniversalEnveloping.CentralCharacter",
+   "line": 200,
+   "end": 203,
+   "start": 198,
+   "kind": "theorem"
+  },
+  "TauCeti.UniversalEnvelopingAlgebra.representation_surjective_of_endomorphisms_eq_smul": {
+   "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Density.lean",
+   "module": "TauCeti.Algebra.Lie.UniversalEnveloping.Density",
+   "line": 39,
+   "end": 65,
+   "start": 37,
+   "kind": "theorem"
+  },
+  "TauCeti.UniversalEnvelopingAlgebra.symmetricAlgebraEquiv": {
+   "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Abelian.lean",
+   "module": "TauCeti.Algebra.Lie.UniversalEnveloping.Abelian",
+   "line": 195,
+   "end": 196,
+   "start": 193,
+   "kind": "def"
+  },
+  "TauCeti.UniversalEnvelopingAlgebra.symmetricAlgebraEquiv_ι": {
+   "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Abelian.lean",
+   "module": "TauCeti.Algebra.Lie.UniversalEnveloping.Abelian",
+   "line": 201,
+   "end": 204,
+   "start": 198,
+   "kind": "theorem"
+  },
+  "TauCeti.UniversalEnvelopingAlgebra.ι_injective": {
+   "file": "TauCeti/Algebra/Lie/UniversalEnveloping/PBW/Embedding.lean",
+   "module": "TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Embedding",
+   "line": 53,
+   "end": 59,
+   "start": 51,
+   "kind": "theorem"
   },
   "TauCeti.VariationalChecks.continuous_neg_norm": {
    "file": "TauCeti/Examples/Analysis/Variational/WeakLowerSemicontinuity.lean",
@@ -4131,6 +4563,14 @@
    "start": 150,
    "kind": "theorem"
   },
+  "TauCeti.ad_mem_derivationLieAlgebra": {
+   "file": "TauCeti/Algebra/Lie/Derivation/Basic.lean",
+   "module": "TauCeti.Algebra.Lie.Derivation.Basic",
+   "line": 273,
+   "end": 277,
+   "start": 271,
+   "kind": "theorem"
+  },
   "TauCeti.ae_eq_of_separating_tests": {
    "file": "TauCeti/MeasureTheory/Function/StronglyMeasurable/AEScalarTests.lean",
    "module": "TauCeti.MeasureTheory.Function.StronglyMeasurable.AEScalarTests",
@@ -4267,6 +4707,14 @@
    "start": 259,
    "kind": "theorem"
   },
+  "TauCeti.coe_soThreeEquiv": {
+   "file": "TauCeti/Algebra/Lie/Orthogonal/CrossProduct.lean",
+   "module": "TauCeti.Algebra.Lie.Orthogonal.CrossProduct",
+   "line": 162,
+   "end": 164,
+   "start": 161,
+   "kind": "theorem"
+  },
   "TauCeti.coe_w1pVanishingOnSubmodule": {
    "file": "TauCeti/Analysis/Sobolev/W1p/BoundaryPart.lean",
    "module": "TauCeti.Analysis.Sobolev.W1p.BoundaryPart",
@@ -4281,6 +4729,54 @@
    "line": 397,
    "end": 402,
    "start": 394,
+   "kind": "theorem"
+  },
+  "TauCeti.crossProductMatrix": {
+   "file": "TauCeti/LinearAlgebra/Matrix/CrossProduct.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.CrossProduct",
+   "line": 134,
+   "end": 135,
+   "start": 132,
+   "kind": "def"
+  },
+  "TauCeti.crossProductMatrix_apply": {
+   "file": "TauCeti/LinearAlgebra/Matrix/CrossProduct.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.CrossProduct",
+   "line": 144,
+   "end": 148,
+   "start": 143,
+   "kind": "theorem"
+  },
+  "TauCeti.crossProductMatrix_cross": {
+   "file": "TauCeti/LinearAlgebra/Matrix/CrossProduct.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.CrossProduct",
+   "line": 175,
+   "end": 180,
+   "start": 173,
+   "kind": "theorem"
+  },
+  "TauCeti.crossProductMatrix_mem_so": {
+   "file": "TauCeti/Algebra/Lie/Orthogonal/CrossProduct.lean",
+   "module": "TauCeti.Algebra.Lie.Orthogonal.CrossProduct",
+   "line": 127,
+   "end": 128,
+   "start": 126,
+   "kind": "theorem"
+  },
+  "TauCeti.derivedSeries_le_nilradical_of_isSolvable": {
+   "file": "TauCeti/Algebra/Lie/Solvable/Derived.lean",
+   "module": "TauCeti.Algebra.Lie.Solvable.Derived",
+   "line": 118,
+   "end": 122,
+   "start": 116,
+   "kind": "theorem"
+  },
+  "TauCeti.derivedSeries_one_eq_top_of_isKilling": {
+   "file": "TauCeti/Algebra/Lie/Killing/Perfect.lean",
+   "module": "TauCeti.Algebra.Lie.Killing.Perfect",
+   "line": 62,
+   "end": 91,
+   "start": 58,
    "kind": "theorem"
   },
   "TauCeti.eLpNorm_normed_convolution_le": {
@@ -4353,6 +4849,14 @@
    "line": 429,
    "end": 442,
    "start": 423,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_forall_apply_eq_smul": {
+   "file": "TauCeti/Algebra/Lie/Weights/Central.lean",
+   "module": "TauCeti.Algebra.Lie.Weights.Central",
+   "line": 141,
+   "end": 146,
+   "start": 138,
    "kind": "theorem"
   },
   "TauCeti.exists_hasWeakLineDerivOn_and_norm_le_of_tendsto": {
@@ -4555,6 +5059,14 @@
    "start": 199,
    "kind": "theorem"
   },
+  "TauCeti.hasTrivialRadical_sl": {
+   "file": "TauCeti/Algebra/Lie/GeneralLinear/Radical.lean",
+   "module": "TauCeti.Algebra.Lie.GeneralLinear.Radical",
+   "line": 346,
+   "end": 380,
+   "start": 342,
+   "kind": "theorem"
+  },
   "TauCeti.hasWeakFDerivOn_logLogInterior": {
    "file": "TauCeti/Analysis/Sobolev/Local/LogLogExample.lean",
    "module": "TauCeti.Analysis.Sobolev.Local.LogLogExample",
@@ -4731,6 +5243,14 @@
    "start": 110,
    "kind": "theorem"
   },
+  "TauCeti.isKilling_baseChange_iff": {
+   "file": "TauCeti/Algebra/Lie/Killing/BaseChange.lean",
+   "module": "TauCeti.Algebra.Lie.Killing.BaseChange",
+   "line": 102,
+   "end": 116,
+   "start": 98,
+   "kind": "theorem"
+  },
   "TauCeti.isLipschitzDomainWith_normalHalfSpace": {
    "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Epigraph.lean",
    "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Epigraph",
@@ -4761,6 +5281,86 @@
    "line": 85,
    "end": 96,
    "start": 81,
+   "kind": "theorem"
+  },
+  "TauCeti.isNilpotent_derivedSeries_of_isSolvable": {
+   "file": "TauCeti/Algebra/Lie/Solvable/Derived.lean",
+   "module": "TauCeti.Algebra.Lie.Solvable.Derived",
+   "line": 90,
+   "end": 114,
+   "start": 88,
+   "kind": "theorem"
+  },
+  "TauCeti.isNilpotent_strictUpperTriangular": {
+   "file": "TauCeti/Algebra/Lie/GeneralLinear/Borel.lean",
+   "module": "TauCeti.Algebra.Lie.GeneralLinear.Borel",
+   "line": 500,
+   "end": 553,
+   "start": 498,
+   "kind": "instance"
+  },
+  "TauCeti.isSolvable_upperTriangular": {
+   "file": "TauCeti/Algebra/Lie/GeneralLinear/Borel.lean",
+   "module": "TauCeti.Algebra.Lie.GeneralLinear.Borel",
+   "line": 557,
+   "end": 580,
+   "start": 555,
+   "kind": "instance"
+  },
+  "TauCeti.killingForm_slFinTwoBasis": {
+   "file": "TauCeti/Algebra/Lie/Sl2/Killing.lean",
+   "module": "TauCeti.Algebra.Lie.Sl2.Killing",
+   "line": 61,
+   "end": 66,
+   "start": 59,
+   "kind": "theorem"
+  },
+  "TauCeti.killingForm_slFinTwo_apply": {
+   "file": "TauCeti/Algebra/Lie/Sl2/Killing.lean",
+   "module": "TauCeti.Algebra.Lie.Sl2.Killing",
+   "line": 54,
+   "end": 57,
+   "start": 53,
+   "kind": "theorem"
+  },
+  "TauCeti.lie_mem_strictUpperTriangular": {
+   "file": "TauCeti/Algebra/Lie/GeneralLinear/Borel.lean",
+   "module": "TauCeti.Algebra.Lie.GeneralLinear.Borel",
+   "line": 244,
+   "end": 247,
+   "start": 241,
+   "kind": "theorem"
+  },
+  "TauCeti.lie_slFinTwoBasis_two_one": {
+   "file": "TauCeti/Algebra/Lie/Sl2/Basic.lean",
+   "module": "TauCeti.Algebra.Lie.Sl2.Basic",
+   "line": 332,
+   "end": 335,
+   "start": 331,
+   "kind": "theorem"
+  },
+  "TauCeti.lie_slFinTwoBasis_two_zero": {
+   "file": "TauCeti/Algebra/Lie/Sl2/Basic.lean",
+   "module": "TauCeti.Algebra.Lie.Sl2.Basic",
+   "line": 326,
+   "end": 329,
+   "start": 325,
+   "kind": "theorem"
+  },
+  "TauCeti.lie_slFinTwoBasis_zero_one": {
+   "file": "TauCeti/Algebra/Lie/Sl2/Basic.lean",
+   "module": "TauCeti.Algebra.Lie.Sl2.Basic",
+   "line": 320,
+   "end": 323,
+   "start": 318,
+   "kind": "theorem"
+  },
+  "TauCeti.lie_soThreeEquiv": {
+   "file": "TauCeti/Algebra/Lie/Orthogonal/CrossProduct.lean",
+   "module": "TauCeti.Algebra.Lie.Orthogonal.CrossProduct",
+   "line": 175,
+   "end": 177,
+   "start": 173,
    "kind": "theorem"
   },
   "TauCeti.lowerSemicontinuous_norm_rpow_comp_toWeakSpace_symm": {
@@ -4801,6 +5401,14 @@
    "line": 237,
    "end": 268,
    "start": 234,
+   "kind": "theorem"
+  },
+  "TauCeti.mem_derivationLieAlgebra": {
+   "file": "TauCeti/Algebra/Lie/Derivation/Basic.lean",
+   "module": "TauCeti.Algebra.Lie.Derivation.Basic",
+   "line": 136,
+   "end": 138,
+   "start": 135,
    "kind": "theorem"
   },
   "TauCeti.mycielski": {
@@ -4979,6 +5587,70 @@
    "start": 100,
    "kind": "theorem"
   },
+  "TauCeti.slFinTwoBasis": {
+   "file": "TauCeti/Algebra/Lie/Sl2/Basic.lean",
+   "module": "TauCeti.Algebra.Lie.Sl2.Basic",
+   "line": 286,
+   "end": 287,
+   "start": 284,
+   "kind": "def"
+  },
+  "TauCeti.slFinTwoBasis_apply": {
+   "file": "TauCeti/Algebra/Lie/Sl2/Basic.lean",
+   "module": "TauCeti.Algebra.Lie.Sl2.Basic",
+   "line": 294,
+   "end": 299,
+   "start": 289,
+   "kind": "theorem"
+  },
+  "TauCeti.slIdeal": {
+   "file": "TauCeti/Algebra/Lie/GeneralLinear/Basic.lean",
+   "module": "TauCeti.Algebra.Lie.GeneralLinear.Basic",
+   "line": 218,
+   "end": 223,
+   "start": 213,
+   "kind": "def"
+  },
+  "TauCeti.slIdeal_le_or_le_center": {
+   "file": "TauCeti/Algebra/Lie/GeneralLinear/Radical.lean",
+   "module": "TauCeti.Algebra.Lie.GeneralLinear.Radical",
+   "line": 221,
+   "end": 226,
+   "start": 220,
+   "kind": "theorem"
+  },
+  "TauCeti.slIdeal_toLieSubalgebra_eq_sl": {
+   "file": "TauCeti/Algebra/Lie/GeneralLinear/Basic.lean",
+   "module": "TauCeti.Algebra.Lie.GeneralLinear.Basic",
+   "line": 230,
+   "end": 233,
+   "start": 229,
+   "kind": "theorem"
+  },
+  "TauCeti.slTwoOmega": {
+   "file": "TauCeti/Algebra/Lie/Sl2/Center.lean",
+   "module": "TauCeti.Algebra.Lie.Sl2.Center",
+   "line": 85,
+   "end": 90,
+   "start": 81,
+   "kind": "def"
+  },
+  "TauCeti.slTwoOmega_def": {
+   "file": "TauCeti/Algebra/Lie/Sl2/Center.lean",
+   "module": "TauCeti.Algebra.Lie.Sl2.Center",
+   "line": 93,
+   "end": 99,
+   "start": 92,
+   "kind": "theorem"
+  },
+  "TauCeti.slTwoOmega_mem_center": {
+   "file": "TauCeti/Algebra/Lie/Sl2/Center.lean",
+   "module": "TauCeti.Algebra.Lie.Sl2.Center",
+   "line": 120,
+   "end": 123,
+   "start": 119,
+   "kind": "theorem"
+  },
   "TauCeti.slobodeckijEnergy": {
    "file": "TauCeti/Analysis/Sobolev/Fractional/Basic.lean",
    "module": "TauCeti.Analysis.Sobolev.Fractional.Basic",
@@ -4994,6 +5666,30 @@
    "end": 211,
    "start": 182,
    "kind": "theorem"
+  },
+  "TauCeti.soThreeEquiv": {
+   "file": "TauCeti/Algebra/Lie/Orthogonal/CrossProduct.lean",
+   "module": "TauCeti.Algebra.Lie.Orthogonal.CrossProduct",
+   "line": 140,
+   "end": 157,
+   "start": 136,
+   "kind": "def"
+  },
+  "TauCeti.strictUpperTriangular": {
+   "file": "TauCeti/Algebra/Lie/GeneralLinear/Borel.lean",
+   "module": "TauCeti.Algebra.Lie.GeneralLinear.Borel",
+   "line": 199,
+   "end": 208,
+   "start": 192,
+   "kind": "def"
+  },
+  "TauCeti.strictUpperTriangularIdeal": {
+   "file": "TauCeti/Algebra/Lie/GeneralLinear/Borel.lean",
+   "module": "TauCeti.Algebra.Lie.GeneralLinear.Borel",
+   "line": 294,
+   "end": 300,
+   "start": 292,
+   "kind": "def"
   },
   "TauCeti.tendsto_eLpNorm_normed_convolution_sub": {
    "file": "TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean",
@@ -5026,6 +5722,14 @@
    "end": 241,
    "start": 224,
    "kind": "theorem"
+  },
+  "TauCeti.upperTriangular": {
+   "file": "TauCeti/Algebra/Lie/GeneralLinear/Borel.lean",
+   "module": "TauCeti.Algebra.Lie.GeneralLinear.Borel",
+   "line": 152,
+   "end": 153,
+   "start": 146,
+   "kind": "def"
   },
   "TauCeti.vitaliRel": {
    "file": "TauCeti/SetTheory/Descriptive/Vitali.lean",

@@ -20993,6 +20993,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "DirectSum.lieAlgebraOf",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/DirectSum.lean",
+  "kind": "def",
+  "line": 154,
+  "labels": [
+   "prop:lie-direct-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "DirectSum.lieRing",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Lie/DirectSum.lean",
@@ -44967,6 +44980,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsCompactlyGenerated.BooleanGenerators.atomistic",
+  "source": "mathlib",
+  "file": "Mathlib/Order/BooleanGenerators.lean",
+  "kind": "lemma",
+  "line": 75,
+  "labels": [
+   "prop:semisimple-lie-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsCompl",
   "source": "mathlib",
   "file": "Mathlib/Order/Disjoint.lean",
@@ -53385,6 +53411,7 @@
   "kind": "instance",
   "line": 257,
   "labels": [
+   "prop:irreducible-lie-criterion",
    "thm:derivations-inner"
   ],
   "sha256": null,
@@ -53465,6 +53492,8 @@
   "line": 75,
   "labels": [
    "cor:killing-nondegenerate",
+   "prop:irreducible-lie-criterion",
+   "rem:lie-semisimple-terminology",
    "thm:cartan-semisimplicity"
   ],
   "sha256": null,
@@ -53485,11 +53514,11 @@
   "review": "Mathlib"
  },
  {
-  "decl": "LieAlgebra.IsSemisimple.finitelyAtomistic",
+  "decl": "LieAlgebra.IsSemisimple.booleanGenerators",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Lie/Semisimple/Basic.lean",
   "kind": "lemma",
-  "line": 215,
+  "line": 279,
   "labels": [
    "prop:semisimple-lie-ideals"
   ],
@@ -53518,7 +53547,9 @@
   "line": 291,
   "labels": [
    "prop:semisimple-lie-ideals",
-   "thm:cartan-semisimplicity"
+   "rem:lie-semisimple-terminology",
+   "thm:cartan-semisimplicity",
+   "thm:derivations-inner"
   ],
   "sha256": null,
   "group": 2,
@@ -53726,7 +53757,20 @@
   "kind": "theorem",
   "line": 309,
   "labels": [
-   "thm:derivations-inner"
+   "prop:semisimple-lie-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.derivedAbelianOfIdeal",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Solvable.lean",
+  "kind": "def",
+  "line": 432,
+  "labels": [
+   "prop:lie-solvable-permanence"
   ],
   "sha256": null,
   "group": 2,
@@ -54059,6 +54103,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LieDerivation.IsKilling.ad_apply_eq_zero_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Derivation/Killing.lean",
+  "kind": "lemma",
+  "line": 82,
+  "labels": [
+   "thm:derivations-inner"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LieDerivation.IsKilling.exists_eq_ad",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Lie/Derivation/Killing.lean",
@@ -54091,6 +54148,7 @@
   "kind": "def",
   "line": 44,
   "labels": [
+   "def:lie-derivation",
    "prop:lie-derivations"
   ],
   "sha256": null,
@@ -54111,26 +54169,26 @@
   "review": "Mathlib"
  },
  {
-  "decl": "LieDerivation.eqOn_lieSpan",
+  "decl": "LieDerivation.apply_lie_eq_add",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Lie/Derivation/Basic.lean",
-  "kind": "theorem",
-  "line": 110,
+  "kind": "lemma",
+  "line": 105,
   "labels": [
-   "prop:lie-derivations"
+   "def:lie-derivation"
   ],
   "sha256": null,
   "group": 2,
   "review": "Mathlib"
  },
  {
-  "decl": "LieDerivation.injective_ad_of_center_eq_bot",
+  "decl": "LieDerivation.ext_of_lieSpan_eq_top",
   "source": "mathlib",
-  "file": "Mathlib/Algebra/Lie/AdjointAction/Derivation.lean",
-  "kind": "lemma",
-  "line": 71,
+  "file": "Mathlib/Algebra/Lie/Derivation/Basic.lean",
+  "kind": "theorem",
+  "line": 122,
   "labels": [
-   "thm:derivations-inner"
+   "prop:lie-derivations"
   ],
   "sha256": null,
   "group": 2,
@@ -54268,6 +54326,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LieIdeal.coe_map_of_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Ideal.lean",
+  "kind": "theorem",
+  "line": 431,
+  "labels": [
+   "prop:lie-ideal-bracket"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieIdeal.comap_map_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Ideal.lean",
+  "kind": "theorem",
+  "line": 501,
+  "labels": [
+   "prop:lie-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LieIdeal.isCompl_killingCompl",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Lie/Killing.lean",
@@ -54333,6 +54417,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LieIdeal.map_comap_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Ideal.lean",
+  "kind": "theorem",
+  "line": 493,
+  "labels": [
+   "prop:lie-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LieIdeal.mkQ",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Lie/Quotient.lean",
@@ -54351,6 +54448,19 @@
   "file": "Mathlib/Algebra/Lie/Quotient.lean",
   "kind": "theorem",
   "line": 233,
+  "labels": [
+   "prop:lie-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieIdeal.surjective_mkQ",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Quotient.lean",
+  "kind": "theorem",
+  "line": 225,
   "labels": [
    "prop:lie-quotient"
   ],
@@ -54470,6 +54580,19 @@
   "line": 241,
   "labels": [
    "thm:lie"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieModule.isFaithful_iff'",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/OfAssociative.lean",
+  "kind": "lemma",
+  "line": 243,
+  "labels": [
+   "prop:lie-representation"
   ],
   "sha256": null,
   "group": 2,
@@ -54673,6 +54796,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LieModule.trace_toEnd_mul_eq_zero_of_traceForm_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/TraceForm.lean",
+  "kind": "lemma",
+  "line": 119,
+  "labels": [
+   "lem:cartan-trace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LieModule.weightSpaceOfIsLieTower",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Lie/LieTheorem.lean",
@@ -54758,6 +54894,19 @@
   "line": 84,
   "labels": [
    "def:lie-module"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieRingModule.compLieHom",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Basic.lean",
+  "kind": "def",
+  "line": 475,
+  "labels": [
+   "prop:lie-representation"
   ],
   "sha256": null,
   "group": 2,
@@ -132579,6 +132728,202 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "LieAlgebra.IsSemisimple.isInternal_atoms",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Submodule/Decomposition.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "prop:semisimple-lie-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LieAlgebra.hasTrivialRadical_baseChange_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/BaseChange/Radical.lean",
+  "kind": "theorem",
+  "line": 292,
+  "labels": [
+   "cor:semisimple-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LieAlgebra.hasTrivialRadical_quotient_radical",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Solvable/Basic.lean",
+  "kind": "instance",
+  "line": 315,
+  "labels": [
+   "cor:semisimple-quotient",
+   "prop:lie-radical"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LieAlgebra.radical_baseChange",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/BaseChange/Radical.lean",
+  "kind": "theorem",
+  "line": 309,
+  "labels": [
+   "cor:semisimple-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LieIdeal.envelopingIdeal",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/UniversalEnveloping/LieIdeal.lean",
+  "kind": "def",
+  "line": 80,
+  "labels": [
+   "cor:enveloping-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LieIdeal.eq_liftQ",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Quotient.lean",
+  "kind": "theorem",
+  "line": 165,
+  "labels": [
+   "prop:lie-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LieIdeal.isTwoSided_envelopingIdeal",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/UniversalEnveloping/LieIdeal.lean",
+  "kind": "instance",
+  "line": 134,
+  "labels": [
+   "cor:enveloping-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LieIdeal.liftQ",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Quotient.lean",
+  "kind": "def",
+  "line": 109,
+  "labels": [
+   "prop:lie-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LieIdeal.liftQ_mkQ",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Quotient.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "prop:lie-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LieIdeal.prodEquivOfIsCompl",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Prod.lean",
+  "kind": "def",
+  "line": 469,
+  "labels": [
+   "prop:lie-direct-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LieIdeal.prodEquivOfIsCompl_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Prod.lean",
+  "kind": "theorem",
+  "line": 482,
+  "labels": [
+   "prop:lie-direct-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LieSubalgebra.relativePBWBasis",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/UniversalEnveloping/PBW/Decomposition.lean",
+  "kind": "def",
+  "line": 104,
+  "labels": [
+   "cor:poincare-birkhoff-witt"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LieSubalgebra.relativePBWBasis_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/UniversalEnveloping/PBW/Decomposition.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "cor:poincare-birkhoff-witt"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.BilinForm.le_orthogonal_of_isAtom",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/InvariantForm/Basic.lean",
+  "kind": "theorem",
+  "line": 222,
+  "labels": [
+   "thm:invariant-form-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.BilinForm.le_orthogonal_of_isAtom_of_ne",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/InvariantForm/Basic.lean",
+  "kind": "theorem",
+  "line": 231,
+  "labels": [
+   "thm:invariant-form-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "LinearMap.HasFiniteRange.isCompactOperator",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Operator/Compact/Finite/Rank.lean",
@@ -132638,6 +132983,46 @@
   "line": 43,
   "labels": [
    "ex:lipschitz-domains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.killingForm_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/GeneralLinear/Killing.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "ex:lie-semisimple-characteristic-p",
+   "ex:special-linear-lie-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.lie_single_lie_single_of_ne",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Matrix/Single.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "ex:special-linear-lie-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.lie_single_single",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Matrix/Single.lean",
+  "kind": "theorem",
+  "line": 43,
+  "labels": [
+   "ex:linear-lie-algebras"
   ],
   "sha256": null,
   "group": 2,
@@ -132886,6 +133271,58 @@
   "line": 404,
   "labels": [
    "prop:young-convolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.Basis.pbwBasis",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/UniversalEnveloping/PBW/Basis.lean",
+  "kind": "def",
+  "line": 96,
+  "labels": [
+   "thm:poincare-birkhoff-witt"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.Basis.pbwBasis_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/UniversalEnveloping/PBW/Basis.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "thm:poincare-birkhoff-witt"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.Basis.pbwBasis_eq_prod_pow",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/UniversalEnveloping/PBW/Basis.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [
+   "thm:poincare-birkhoff-witt"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.Basis.span_image_pbwBasis_eq_pbwFiltration",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/UniversalEnveloping/PBW/Basis.lean",
+  "kind": "theorem",
+  "line": 131,
+  "labels": [
+   "thm:poincare-birkhoff-witt"
   ],
   "sha256": null,
   "group": 2,
@@ -135059,6 +135496,71 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.LieAlgebra.AffineLine",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/AffineLine.lean",
+  "kind": "def",
+  "line": 58,
+  "labels": [
+   "ex:triangular-lie-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.LieAlgebra.AffineLine.lie_dilation_translation",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/AffineLine.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "ex:triangular-lie-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.LieAlgebra.AffineLine.not_isNilpotent_of_ne_bot",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/AffineLine.lean",
+  "kind": "theorem",
+  "line": 257,
+  "labels": [
+   "ex:triangular-lie-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.LieModule.bijective_of_ne_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Schur.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "cor:irreducible-lie-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.LieModule.finrank_lieModuleHom_self",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Schur.lean",
+  "kind": "theorem",
+  "line": 210,
+  "labels": [
+   "cor:irreducible-lie-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.MemBMO",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Function/BoundedMeanOscillation.lean",
@@ -135875,6 +136377,357 @@
   "line": 70,
   "labels": [
    "def:weakly-lower-semicontinuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalEnvelopingAlgebra.asLieModule",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Module.lean",
+  "kind": "theorem",
+  "line": 221,
+  "labels": [
+   "prop:enveloping-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalEnvelopingAlgebra.asLieRingModule",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Module.lean",
+  "kind": "def",
+  "line": 208,
+  "labels": [
+   "prop:enveloping-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalEnvelopingAlgebra.asModule",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Module.lean",
+  "kind": "def",
+  "line": 136,
+  "labels": [
+   "prop:enveloping-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalEnvelopingAlgebra.asModule_ι_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Module.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "prop:enveloping-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalEnvelopingAlgebra.instNoZeroDivisors",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/UniversalEnveloping/PBW/Domain.lean",
+  "kind": "instance",
+  "line": 85,
+  "labels": [
+   "cor:poincare-birkhoff-witt"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalEnvelopingAlgebra.isScalarTower_asModule",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Module.lean",
+  "kind": "theorem",
+  "line": 188,
+  "labels": [
+   "prop:enveloping-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalEnvelopingAlgebra.ker_map_of_surjective",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Kernel.lean",
+  "kind": "theorem",
+  "line": 49,
+  "labels": [
+   "cor:enveloping-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalEnvelopingAlgebra.lieModuleHomEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Module.lean",
+  "kind": "def",
+  "line": 395,
+  "labels": [
+   "prop:enveloping-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalEnvelopingAlgebra.lieSubmoduleOrderIso",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Module.lean",
+  "kind": "def",
+  "line": 270,
+  "labels": [
+   "prop:enveloping-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalEnvelopingAlgebra.map",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Functoriality.lean",
+  "kind": "def",
+  "line": 69,
+  "labels": [
+   "cor:enveloping-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalEnvelopingAlgebra.map_comp",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Functoriality.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "cor:enveloping-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalEnvelopingAlgebra.map_id",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Functoriality.lean",
+  "kind": "theorem",
+  "line": 112,
+  "labels": [
+   "cor:enveloping-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalEnvelopingAlgebra.map_injective",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/UniversalEnveloping/PBW/Subalgebra.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "cor:poincare-birkhoff-witt"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalEnvelopingAlgebra.map_surjective_of_surjective",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Functoriality.lean",
+  "kind": "theorem",
+  "line": 176,
+  "labels": [
+   "cor:enveloping-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalEnvelopingAlgebra.map_unique",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Functoriality.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "cor:enveloping-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalEnvelopingAlgebra.map_ι",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Functoriality.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "cor:enveloping-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalEnvelopingAlgebra.mvPolynomialEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Abelian.lean",
+  "kind": "def",
+  "line": 295,
+  "labels": [
+   "ex:enveloping-abelian"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalEnvelopingAlgebra.mvPolynomialEquiv_X",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Abelian.lean",
+  "kind": "theorem",
+  "line": 308,
+  "labels": [
+   "ex:enveloping-abelian"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalEnvelopingAlgebra.pbwFiltration",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/UniversalEnveloping/PBW/Basic.lean",
+  "kind": "def",
+  "line": 75,
+  "labels": [
+   "def:enveloping-algebra-lie"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalEnvelopingAlgebra.pbwFiltration_eq_pow",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/UniversalEnveloping/PBW/Basic.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "def:enveloping-algebra-lie"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalEnvelopingAlgebra.prodEquivTensor",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Prod.lean",
+  "kind": "def",
+  "line": 164,
+  "labels": [
+   "cor:enveloping-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalEnvelopingAlgebra.prodEquivTensor_ι",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Prod.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "cor:enveloping-functor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalEnvelopingAlgebra.representation_eq_centralCharacter_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/UniversalEnveloping/CentralCharacter.lean",
+  "kind": "theorem",
+  "line": 200,
+  "labels": [
+   "cor:irreducible-lie-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalEnvelopingAlgebra.representation_surjective_of_endomorphisms_eq_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Density.lean",
+  "kind": "theorem",
+  "line": 39,
+  "labels": [
+   "cor:irreducible-lie-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalEnvelopingAlgebra.symmetricAlgebraEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Abelian.lean",
+  "kind": "def",
+  "line": 195,
+  "labels": [
+   "ex:enveloping-abelian"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalEnvelopingAlgebra.symmetricAlgebraEquiv_ι",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Abelian.lean",
+  "kind": "theorem",
+  "line": 201,
+  "labels": [
+   "ex:enveloping-abelian"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UniversalEnvelopingAlgebra.ι_injective",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/UniversalEnveloping/PBW/Embedding.lean",
+  "kind": "theorem",
+  "line": 53,
+  "labels": [
+   "cor:poincare-birkhoff-witt"
   ],
   "sha256": null,
   "group": 2,
@@ -138345,6 +139198,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.ad_mem_derivationLieAlgebra",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Derivation/Basic.lean",
+  "kind": "theorem",
+  "line": 273,
+  "labels": [
+   "prop:commutator-lie-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.ae_eq_of_separating_tests",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Function/StronglyMeasurable/AEScalarTests.lean",
@@ -138566,6 +139432,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.coe_soThreeEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Orthogonal/CrossProduct.lean",
+  "kind": "theorem",
+  "line": 162,
+  "labels": [
+   "ex:cross-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.coe_w1pVanishingOnSubmodule",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/W1p/BoundaryPart.lean",
@@ -138586,6 +139465,84 @@
   "line": 397,
   "labels": [
    "lem:karp"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.crossProductMatrix",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/CrossProduct.lean",
+  "kind": "def",
+  "line": 134,
+  "labels": [
+   "ex:cross-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.crossProductMatrix_apply",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/CrossProduct.lean",
+  "kind": "theorem",
+  "line": 144,
+  "labels": [
+   "ex:cross-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.crossProductMatrix_cross",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/CrossProduct.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [
+   "ex:cross-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.crossProductMatrix_mem_so",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Orthogonal/CrossProduct.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "ex:cross-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.derivedSeries_le_nilradical_of_isSolvable",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Solvable/Derived.lean",
+  "kind": "theorem",
+  "line": 118,
+  "labels": [
+   "cor:lie-derived-nilpotent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.derivedSeries_one_eq_top_of_isKilling",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Killing/Perfect.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "prop:semisimple-lie-ideals"
   ],
   "sha256": null,
   "group": 2,
@@ -138703,6 +139660,19 @@
   "line": 429,
   "labels": [
    "cor:poisson-regularity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_forall_apply_eq_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Weights/Central.lean",
+  "kind": "theorem",
+  "line": 141,
+  "labels": [
+   "cor:irreducible-lie-modules"
   ],
   "sha256": null,
   "group": 2,
@@ -139035,6 +140005,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.hasTrivialRadical_sl",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/GeneralLinear/Radical.lean",
+  "kind": "theorem",
+  "line": 346,
+  "labels": [
+   "ex:special-linear-lie-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.hasWeakFDerivOn_logLogInterior",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/Local/LogLogExample.lean",
@@ -139322,6 +140305,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.isKilling_baseChange_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Killing/BaseChange.lean",
+  "kind": "theorem",
+  "line": 102,
+  "labels": [
+   "prop:trace-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isLipschitzDomainWith_normalHalfSpace",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Epigraph.lean",
@@ -139368,6 +140364,138 @@
   "line": 85,
   "labels": [
    "ex:lipschitz-domains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isNilpotent_derivedSeries_of_isSolvable",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Solvable/Derived.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "cor:lie-derived-nilpotent",
+   "cor:lie-flag",
+   "thm:cartan-solvability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isNilpotent_strictUpperTriangular",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/GeneralLinear/Borel.lean",
+  "kind": "instance",
+  "line": 500,
+  "labels": [
+   "ex:triangular-lie-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isSolvable_upperTriangular",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/GeneralLinear/Borel.lean",
+  "kind": "instance",
+  "line": 557,
+  "labels": [
+   "ex:triangular-lie-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.killingForm_slFinTwoBasis",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Sl2/Killing.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "ex:special-linear-lie-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.killingForm_slFinTwo_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Sl2/Killing.lean",
+  "kind": "theorem",
+  "line": 54,
+  "labels": [
+   "ex:special-linear-lie-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.lie_mem_strictUpperTriangular",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/GeneralLinear/Borel.lean",
+  "kind": "theorem",
+  "line": 244,
+  "labels": [
+   "ex:linear-lie-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.lie_slFinTwoBasis_two_one",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Sl2/Basic.lean",
+  "kind": "theorem",
+  "line": 332,
+  "labels": [
+   "ex:linear-lie-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.lie_slFinTwoBasis_two_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Sl2/Basic.lean",
+  "kind": "theorem",
+  "line": 326,
+  "labels": [
+   "ex:linear-lie-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.lie_slFinTwoBasis_zero_one",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Sl2/Basic.lean",
+  "kind": "theorem",
+  "line": 320,
+  "labels": [
+   "ex:linear-lie-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.lie_soThreeEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Orthogonal/CrossProduct.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [
+   "ex:cross-product"
   ],
   "sha256": null,
   "group": 2,
@@ -139433,6 +140561,19 @@
   "line": 237,
   "labels": [
    "ex:log-log-sobolev"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.mem_derivationLieAlgebra",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Derivation/Basic.lean",
+  "kind": "theorem",
+  "line": 136,
+  "labels": [
+   "prop:commutator-lie-algebra"
   ],
   "sha256": null,
   "group": 2,
@@ -139725,6 +140866,110 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.slFinTwoBasis",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Sl2/Basic.lean",
+  "kind": "def",
+  "line": 286,
+  "labels": [
+   "ex:linear-lie-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.slFinTwoBasis_apply",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Sl2/Basic.lean",
+  "kind": "theorem",
+  "line": 294,
+  "labels": [
+   "ex:linear-lie-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.slIdeal",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/GeneralLinear/Basic.lean",
+  "kind": "def",
+  "line": 218,
+  "labels": [
+   "ex:linear-lie-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.slIdeal_le_or_le_center",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/GeneralLinear/Radical.lean",
+  "kind": "theorem",
+  "line": 221,
+  "labels": [
+   "ex:lie-semisimple-characteristic-p"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.slIdeal_toLieSubalgebra_eq_sl",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/GeneralLinear/Basic.lean",
+  "kind": "theorem",
+  "line": 230,
+  "labels": [
+   "ex:linear-lie-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.slTwoOmega",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Sl2/Center.lean",
+  "kind": "def",
+  "line": 85,
+  "labels": [
+   "ex:enveloping-sl2"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.slTwoOmega_def",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Sl2/Center.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "ex:enveloping-sl2"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.slTwoOmega_mem_center",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Sl2/Center.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "ex:enveloping-sl2"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.slobodeckijEnergy",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/Fractional/Basic.lean",
@@ -139745,6 +140990,45 @@
   "line": 184,
   "labels": [
    "prop:fractional-sobolev-comparison"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.soThreeEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/Orthogonal/CrossProduct.lean",
+  "kind": "def",
+  "line": 140,
+  "labels": [
+   "ex:cross-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.strictUpperTriangular",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/GeneralLinear/Borel.lean",
+  "kind": "def",
+  "line": 199,
+  "labels": [
+   "ex:linear-lie-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.strictUpperTriangularIdeal",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/GeneralLinear/Borel.lean",
+  "kind": "def",
+  "line": 294,
+  "labels": [
+   "ex:linear-lie-algebras"
   ],
   "sha256": null,
   "group": 2,
@@ -139797,6 +141081,19 @@
   "line": 226,
   "labels": [
    "thm:minimising-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.upperTriangular",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/GeneralLinear/Borel.lean",
+  "kind": "def",
+  "line": 152,
+  "labels": [
+   "ex:linear-lie-algebras"
   ],
   "sha256": null,
   "group": 2,
