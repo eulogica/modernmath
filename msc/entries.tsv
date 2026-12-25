@@ -288,6 +288,10 @@ stem	primary	secondary	note
 28-measure-and-integration/01-measures-and-extension	28A12	28A05	sigma-algebras and measurable sets (28A05)
 30-complex-variable/01-riemann-surfaces	30F20	03E15 32Q99	conformal equivalence under Borel reducibility, as Hjorth and Kechris
 30-complex-variable/02-schwarz-lemma	30C80	30F45	the Schwarz--Pick lemma and the pseudo-hyperbolic distance (30F45)
+30-complex-variable/03-fuchsian-cusps	30F35	20H10 51M10 11F06	cusps of Fuchsian groups, with congruence subgroups (11F06)
+30-complex-variable/04-jorgensen-inequality	30F35	20H10 51M10 30F40	Jørgensen's inequality and the thick part
+30-complex-variable/05-limit-sets-fuchsian	30F35	20H10 51M10 30F40	limit sets of Fuchsian groups
+30-complex-variable/06-fuchsian-riemann-surfaces	30F35	30F10 20H10 11F06	quotients by Fuchsian groups, signature, and genus
 30-complex-variable/07-holomorphic-functions	30A05	30B10 30C35	holomorphic functions, the Cauchy-Riemann equations, power series, the exponential function
 30-complex-variable/08-maximum-modulus-principle	30C80	30C15	identity theorem, maximum modulus principle, open mapping theorem, Borel-Caratheodory theorem
 30-complex-variable/09-phragmen-lindelof-principle	30C80	30D15	Phragmen-Lindelof principle for strips, sectors, and half-planes, three lines theorem

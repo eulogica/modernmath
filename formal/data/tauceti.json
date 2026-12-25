@@ -446,6 +446,14 @@
    "start": 57,
    "kind": "theorem"
   },
+  "CongruenceSubgroup.Gamma0_prime_index": {
+   "file": "TauCeti/NumberTheory/ModularForms/CongruenceSubgroups/Index.lean",
+   "module": "TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Index",
+   "line": 149,
+   "end": 151,
+   "start": 148,
+   "kind": "theorem"
+  },
   "ContDiffOn.exists_isOpen_contDiffOn_implicitFunction": {
    "file": "TauCeti/Analysis/Calculus/ImplicitFunction/Basic.lean",
    "module": "TauCeti.Analysis.Calculus.ImplicitFunction.Basic",
@@ -1926,6 +1934,14 @@
    "start": 343,
    "kind": "theorem"
   },
+  "Matrix.SpecialLinearGroup.abs_trace_commutatorElement_sub_two_le": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Displacement.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Displacement",
+   "line": 316,
+   "end": 326,
+   "start": 312,
+   "kind": "theorem"
+  },
   "Matrix.SpecialLinearGroup.cosh_dist_dilation_smul": {
    "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Displacement.lean",
    "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Displacement",
@@ -1956,6 +1972,14 @@
    "line": 79,
    "end": 88,
    "start": 77,
+   "kind": "theorem"
+  },
+  "Matrix.SpecialLinearGroup.trace_sq_sub_four_le": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Displacement.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Displacement",
+   "line": 302,
+   "end": 310,
+   "start": 299,
    "kind": "theorem"
   },
   "Matrix.diag_eq_zero_of_transpose_eq_neg": {
@@ -3190,6 +3214,182 @@
    "start": 122,
    "kind": "theorem"
   },
+  "Subgroup.CompactifiedQuotient": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Compactification/Basic.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Compactification.Basic",
+   "line": 76,
+   "end": 80,
+   "start": 74,
+   "kind": "inductive"
+  },
+  "Subgroup.CompactifiedQuotient.cuspChart": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Compactification/Cusp/Chart.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Compactification.Cusp.Chart",
+   "line": 234,
+   "end": 283,
+   "start": 230,
+   "kind": "def"
+  },
+  "Subgroup.CompactifiedQuotient.cuspChart_ofQuotient_mk": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Compactification/Cusp/Chart.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Compactification.Cusp.Chart",
+   "line": 301,
+   "end": 303,
+   "start": 299,
+   "kind": "theorem"
+  },
+  "Subgroup.CompactifiedQuotient.cuspChart_target": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Compactification/Cusp/Chart.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Compactification.Cusp.Chart",
+   "line": 289,
+   "end": 289,
+   "start": 288,
+   "kind": "theorem"
+  },
+  "Subgroup.CompactifiedQuotient.cuspNhd": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Compactification/Basic.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Compactification.Basic",
+   "line": 139,
+   "end": 140,
+   "start": 137,
+   "kind": "def"
+  },
+  "Subgroup.CompactifiedQuotient.dense_range_ofQuotient": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Compactification/Basic.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Compactification.Basic",
+   "line": 295,
+   "end": 302,
+   "start": 294,
+   "kind": "theorem"
+  },
+  "Subgroup.CompactifiedQuotient.instChartedSpace": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Compactification/Manifold.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Compactification.Manifold",
+   "line": 120,
+   "end": 131,
+   "start": 115,
+   "kind": "instance"
+  },
+  "Subgroup.CompactifiedQuotient.instConnectedSpace": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Compactification/Basic.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Compactification.Basic",
+   "line": 310,
+   "end": 311,
+   "start": 309,
+   "kind": "instance"
+  },
+  "Subgroup.CompactifiedQuotient.instIsManifold": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Compactification/Manifold.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Compactification.Manifold",
+   "line": 260,
+   "end": 263,
+   "start": 259,
+   "kind": "instance"
+  },
+  "Subgroup.CompactifiedQuotient.instSecondCountableTopology": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Compactification/Basic.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Compactification.Basic",
+   "line": 368,
+   "end": 394,
+   "start": 365,
+   "kind": "instance"
+  },
+  "Subgroup.CompactifiedQuotient.instT2Space": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Compactification/Basic.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Compactification.Basic",
+   "line": 329,
+   "end": 351,
+   "start": 328,
+   "kind": "instance"
+  },
+  "Subgroup.CompactifiedQuotient.isOpenEmbedding_ofQuotient": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Compactification/Basic.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Compactification.Basic",
+   "line": 241,
+   "end": 243,
+   "start": 240,
+   "kind": "theorem"
+  },
+  "Subgroup.CompactifiedQuotient.isOpen_iff": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Compactification/Basic.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Compactification.Basic",
+   "line": 226,
+   "end": 230,
+   "start": 226,
+   "kind": "theorem"
+  },
+  "Subgroup.CompactifiedQuotient.localMultiplicity_compactifiedQuotientMap_ofCusp_cuspOrbitMk": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Compactification/Cusp/LocalMultiplicity.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Compactification.Cusp.LocalMultiplicity",
+   "line": 82,
+   "end": 94,
+   "start": 79,
+   "kind": "theorem"
+  },
+  "Subgroup.CompactifiedQuotient.localMultiplicity_compactifiedQuotientMap_ofCusp_eq_widthIndex": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Compactification/Cusp/LocalMultiplicity.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Compactification.Cusp.LocalMultiplicity",
+   "line": 37,
+   "end": 77,
+   "start": 35,
+   "kind": "theorem"
+  },
+  "Subgroup.CompactifiedQuotient.localMultiplicity_compactifiedQuotientMap_ofQuotient_eq_ellipticRamificationIndex": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Compactification/Elliptic/LocalMultiplicity.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Compactification.Elliptic.LocalMultiplicity",
+   "line": 32,
+   "end": 82,
+   "start": 30,
+   "kind": "theorem"
+  },
+  "Subgroup.CompactifiedQuotient.mdifferentiable_compactifiedQuotientMap": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Compactification/Holomorphic.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Compactification.Holomorphic",
+   "line": 67,
+   "end": 119,
+   "start": 65,
+   "kind": "theorem"
+  },
+  "Subgroup.CuspDatum": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Cusp/Datum.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Cusp.Datum",
+   "line": 172,
+   "end": 183,
+   "start": 159,
+   "kind": "structure"
+  },
+  "Subgroup.CuspDatum.isParabolic_of_mem_stabilizer_of_ne_one": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Cusp/Datum.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Cusp.Datum",
+   "line": 247,
+   "end": 254,
+   "start": 246,
+   "kind": "theorem"
+  },
+  "Subgroup.CuspDatum.mem_stabilizer_iff_conj": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Cusp/Datum.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Cusp.Datum",
+   "line": 276,
+   "end": 283,
+   "start": 274,
+   "kind": "theorem"
+  },
+  "Subgroup.CuspDatum.orderOf_generator_eq_zero": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Cusp/Datum.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Cusp.Datum",
+   "line": 267,
+   "end": 272,
+   "start": 264,
+   "kind": "theorem"
+  },
+  "Subgroup.CuspOrbit": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Cusp/Basic.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Cusp.Basic",
+   "line": 137,
+   "end": 138,
+   "start": 136,
+   "kind": "abbrev"
+  },
   "Subgroup.IsCofinite": {
    "file": "TauCeti/Analysis/Complex/Fuchsian/Covolume.lean",
    "module": "TauCeti.Analysis.Complex.Fuchsian.Covolume",
@@ -3198,12 +3398,84 @@
    "start": 122,
    "kind": "structure"
   },
+  "Subgroup.IsCofinite.compactSpace_compactifiedQuotient": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/DirichletDomain/Cofinite.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.DirichletDomain.Cofinite",
+   "line": 163,
+   "end": 167,
+   "start": 157,
+   "kind": "theorem"
+  },
+  "Subgroup.IsCofinite.covolume_eq_pi_div_three_iff": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Compactification/Signature.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Compactification.Signature",
+   "line": 130,
+   "end": 155,
+   "start": 125,
+   "kind": "theorem"
+  },
+  "Subgroup.IsCofinite.covolume_eq_pi_div_twentyOne_iff": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/MinimalArea.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.MinimalArea",
+   "line": 142,
+   "end": 172,
+   "start": 138,
+   "kind": "theorem"
+  },
+  "Subgroup.IsCofinite.covolume_eq_two_pi_mul_signature": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Compactification/Signature.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Compactification.Signature",
+   "line": 96,
+   "end": 103,
+   "start": 94,
+   "kind": "theorem"
+  },
+  "Subgroup.IsCofinite.eulerChar_compactifiedQuotient_eq_two_sub_two_mul_genus": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Compactification/Signature.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Compactification.Signature",
+   "line": 78,
+   "end": 82,
+   "start": 77,
+   "kind": "theorem"
+  },
+  "Subgroup.IsCofinite.eulerChar_sub_finsum_mem_ellipticOrbits_sub_cusps_eq_index_mul": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Compactification/Signature.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Compactification.Signature",
+   "line": 159,
+   "end": 183,
+   "start": 157,
+   "kind": "theorem"
+  },
   "Subgroup.IsCofinite.exists_convexPolygon_carrier_eq_dirichletDomain": {
    "file": "TauCeti/Analysis/Complex/Fuchsian/DirichletDomain/Cofinite.lean",
    "module": "TauCeti.Analysis.Complex.Fuchsian.DirichletDomain.Cofinite",
    "line": 172,
    "end": 181,
    "start": 169,
+   "kind": "theorem"
+  },
+  "Subgroup.IsCofinite.exists_pos_exists_smul_eq_or_isParabolic_of_dist_smul_lt": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Systole.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Systole",
+   "line": 307,
+   "end": 328,
+   "start": 304,
+   "kind": "theorem"
+  },
+  "Subgroup.IsCofinite.exists_pos_le_dist_smul_of_smul_eq_self": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Elliptic/Cofinite.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Elliptic.Cofinite",
+   "line": 100,
+   "end": 132,
+   "start": 97,
+   "kind": "theorem"
+  },
+  "Subgroup.IsCofinite.exists_pos_le_dist_smul_of_two_lt_abs_trace": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Systole.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Systole",
+   "line": 270,
+   "end": 302,
+   "start": 266,
    "kind": "theorem"
   },
   "Subgroup.IsCofinite.exists_sidePairing_closure_range_map_eq": {
@@ -3230,6 +3502,46 @@
    "start": 220,
    "kind": "theorem"
   },
+  "Subgroup.IsCofinite.finite_cuspOrbit": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Cusp/Finite.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Cusp.Finite",
+   "line": 241,
+   "end": 245,
+   "start": 240,
+   "kind": "theorem"
+  },
+  "Subgroup.IsCofinite.finite_ellipticOrbits": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Elliptic/Cofinite.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Elliptic.Cofinite",
+   "line": 281,
+   "end": 325,
+   "start": 278,
+   "kind": "theorem"
+  },
+  "Subgroup.IsCofinite.isBounded_dirichletDomain_inter_thickPart": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/DirichletDomain/Thick.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.DirichletDomain.Thick",
+   "line": 54,
+   "end": 60,
+   "start": 51,
+   "kind": "theorem"
+  },
+  "Subgroup.IsCofinite.isCompact_image_thickPart": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/DirichletDomain/Thick.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.DirichletDomain.Thick",
+   "line": 65,
+   "end": 71,
+   "start": 62,
+   "kind": "theorem"
+  },
+  "Subgroup.IsCofinite.two_mul_genus_compactifiedQuotient_sub_two_add_pos": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Compactification/Signature.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Compactification.Signature",
+   "line": 116,
+   "end": 123,
+   "start": 115,
+   "kind": "theorem"
+  },
   "Subgroup.IsCompositionStep": {
    "file": "TauCeti/GroupTheory/CompositionSeries/Basic.lean",
    "module": "TauCeti.GroupTheory.CompositionSeries.Basic",
@@ -3238,12 +3550,68 @@
    "start": 38,
    "kind": "structure"
   },
+  "Subgroup.IsCuspPoint": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Cusp/Basic.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Cusp.Basic",
+   "line": 54,
+   "end": 55,
+   "start": 52,
+   "kind": "def"
+  },
+  "Subgroup.IsCuspPoint.exists_cuspDatum": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Cusp/Datum.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Cusp.Datum",
+   "line": 336,
+   "end": 351,
+   "start": 332,
+   "kind": "theorem"
+  },
+  "Subgroup.IsCuspPoint.mem_limitSet": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/LimitSet.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.LimitSet",
+   "line": 254,
+   "end": 257,
+   "start": 252,
+   "kind": "theorem"
+  },
+  "Subgroup.card_cuspOrbit_le_covolume": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Cusp/Finite.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Cusp.Finite",
+   "line": 225,
+   "end": 238,
+   "start": 222,
+   "kind": "theorem"
+  },
+  "Subgroup.coe_mem_limitSet_iff": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/LimitSet.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.LimitSet",
+   "line": 94,
+   "end": 96,
+   "start": 93,
+   "kind": "theorem"
+  },
+  "Subgroup.commute_of_smul_parabolicFixedPoint": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Cusp/Datum.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Cusp.Datum",
+   "line": 362,
+   "end": 372,
+   "start": 360,
+   "kind": "theorem"
+  },
   "Subgroup.compactSpace_quotient_iff_isCofinite_and_isEmpty_cuspOrbit": {
    "file": "TauCeti/Analysis/Complex/Fuchsian/Compactification/Cocompact.lean",
    "module": "TauCeti.Analysis.Complex.Fuchsian.Compactification.Cocompact",
    "line": 83,
    "end": 90,
    "start": 82,
+   "kind": "theorem"
+  },
+  "Subgroup.conj_eq_or_conj_eq_inv_of_dist_le": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Margulis.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Margulis",
+   "line": 94,
+   "end": 128,
+   "start": 91,
    "kind": "theorem"
   },
   "Subgroup.conjugatesOfSet_eq_univ_iff": {
@@ -3262,6 +3630,14 @@
    "start": 78,
    "kind": "theorem"
   },
+  "Subgroup.cuspPoints": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Cusp/Basic.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Cusp.Basic",
+   "line": 107,
+   "end": 109,
+   "start": 106,
+   "kind": "def"
+  },
   "Subgroup.derivedLength_le": {
    "file": "TauCeti/GroupTheory/Solvable/DerivedLength.lean",
    "module": "TauCeti.GroupTheory.Solvable.DerivedLength",
@@ -3278,12 +3654,36 @@
    "start": 204,
    "kind": "theorem"
   },
+  "Subgroup.ellipticOrbits": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Elliptic/Finite.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Elliptic.Finite",
+   "line": 75,
+   "end": 76,
+   "start": 74,
+   "kind": "def"
+  },
   "Subgroup.exists_isFundamentalDomain_dirichletDomain": {
    "file": "TauCeti/Analysis/Complex/Fuchsian/DirichletDomain/Basic.lean",
    "module": "TauCeti.Analysis.Complex.Fuchsian.DirichletDomain.Basic",
    "line": 71,
    "end": 74,
    "start": 69,
+   "kind": "theorem"
+  },
+  "Subgroup.exists_smul_eq_of_card_stabilizer_ne_one": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/LevelOne/Basic.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.LevelOne.Basic",
+   "line": 316,
+   "end": 331,
+   "start": 313,
+   "kind": "theorem"
+  },
+  "Subgroup.fiberMultiplicitySum_compactifiedQuotientMap": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Compactification/Degree.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Compactification.Degree",
+   "line": 116,
+   "end": 125,
+   "start": 113,
    "kind": "theorem"
   },
   "Subgroup.freeLocus_nonempty": {
@@ -3294,6 +3694,22 @@
    "start": 96,
    "kind": "theorem"
   },
+  "Subgroup.im_smul_mul_im_le_abs_mul_of_upperRightHom_mem": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Shimizu.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Shimizu",
+   "line": 262,
+   "end": 297,
+   "start": 254,
+   "kind": "theorem"
+  },
+  "Subgroup.im_smul_mul_im_le_sq_of_upperRightHom_mem": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Shimizu.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Shimizu",
+   "line": 303,
+   "end": 309,
+   "start": 299,
+   "kind": "theorem"
+  },
   "Subgroup.index_normalizer_eq_ncard_orbit": {
    "file": "TauCeti/Algebra/Group/Subgroup/Conjugates.lean",
    "module": "TauCeti.Algebra.Group.Subgroup.Conjugates",
@@ -3301,6 +3717,30 @@
    "end": 85,
    "start": 73,
    "kind": "theorem"
+  },
+  "Subgroup.infinite_limitSet_of_isParabolic": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/LimitSet.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.LimitSet",
+   "line": 276,
+   "end": 288,
+   "start": 272,
+   "kind": "theorem"
+  },
+  "Subgroup.infty_mem_limitSet_iff": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/LimitSet.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.LimitSet",
+   "line": 99,
+   "end": 102,
+   "start": 98,
+   "kind": "theorem"
+  },
+  "Subgroup.instChartedSpaceOrbitRelQuotient": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/CoarseQuotient.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.CoarseQuotient",
+   "line": 88,
+   "end": 99,
+   "start": 85,
+   "kind": "instance"
   },
   "Subgroup.instCountableOfDiscreteTopology": {
    "file": "TauCeti/Analysis/Complex/Fuchsian/Covolume.lean",
@@ -3317,6 +3757,30 @@
    "end": 47,
    "start": 43,
    "kind": "instance"
+  },
+  "Subgroup.instIsManifoldOrbitRelQuotient": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/CoarseQuotient.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.CoarseQuotient",
+   "line": 130,
+   "end": 136,
+   "start": 128,
+   "kind": "instance"
+  },
+  "Subgroup.inv_le_abs_apply_one_zero_of_upperRightHom_mem": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Shimizu.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Shimizu",
+   "line": 242,
+   "end": 252,
+   "start": 238,
+   "kind": "theorem"
+  },
+  "Subgroup.isClosed_limitSet": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/LimitSet.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.LimitSet",
+   "line": 105,
+   "end": 106,
+   "start": 104,
+   "kind": "theorem"
   },
   "Subgroup.isCofinite_iff_covolume_ne_top": {
    "file": "TauCeti/Analysis/Complex/Fuchsian/Covolume.lean",
@@ -3350,6 +3814,22 @@
    "start": 44,
    "kind": "theorem"
   },
+  "Subgroup.isCuspPoint_iff_of_isFiniteRelIndex": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Cusp/FiniteIndex.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Cusp.FiniteIndex",
+   "line": 53,
+   "end": 55,
+   "start": 52,
+   "kind": "theorem"
+  },
+  "Subgroup.isCuspPoint_map_sl2zToPSL2R_iff_rat": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Arithmetic/Basic.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Arithmetic.Basic",
+   "line": 73,
+   "end": 78,
+   "start": 71,
+   "kind": "theorem"
+  },
   "Subgroup.isFundamentalDomain_dirichletDomain": {
    "file": "TauCeti/Analysis/Complex/Fuchsian/DirichletDomain/Basic.lean",
    "module": "TauCeti.Analysis.Complex.Fuchsian.DirichletDomain.Basic",
@@ -3358,12 +3838,148 @@
    "start": 61,
    "kind": "theorem"
   },
+  "Subgroup.limitSet": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/LimitSet.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.LimitSet",
+   "line": 82,
+   "end": 83,
+   "start": 79,
+   "kind": "def"
+  },
+  "Subgroup.limitSet_conjAct_smul": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/LimitSet.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.LimitSet",
+   "line": 116,
+   "end": 119,
+   "start": 115,
+   "kind": "theorem"
+  },
+  "Subgroup.limitSet_eq_empty_of_finite": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/LimitSet.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.LimitSet",
+   "line": 137,
+   "end": 138,
+   "start": 136,
+   "kind": "theorem"
+  },
+  "Subgroup.limitSet_eq_idealBoundary_orbit": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/LimitSet.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.LimitSet",
+   "line": 86,
+   "end": 91,
+   "start": 85,
+   "kind": "theorem"
+  },
+  "Subgroup.limitSet_eq_univ_of_dense_setOf_isCuspPoint": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/LimitSet.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.LimitSet",
+   "line": 267,
+   "end": 269,
+   "start": 265,
+   "kind": "theorem"
+  },
+  "Subgroup.limitSet_map_sl2zToPSL2R": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Arithmetic/NielsenCore.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Arithmetic.NielsenCore",
+   "line": 47,
+   "end": 48,
+   "start": 45,
+   "kind": "theorem"
+  },
+  "Subgroup.limitSet_mono": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/LimitSet.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.LimitSet",
+   "line": 110,
+   "end": 113,
+   "start": 109,
+   "kind": "theorem"
+  },
+  "Subgroup.limitSet_zpowers_of_isParabolic": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/LimitSet.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.LimitSet",
+   "line": 243,
+   "end": 249,
+   "start": 241,
+   "kind": "theorem"
+  },
+  "Subgroup.limitSet_zpowers_of_two_lt_abs_trace": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/LimitSet.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.LimitSet",
+   "line": 219,
+   "end": 228,
+   "start": 216,
+   "kind": "theorem"
+  },
+  "Subgroup.localMultiplicity_quotientMk": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Ramification.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Ramification",
+   "line": 69,
+   "end": 107,
+   "start": 66,
+   "kind": "theorem"
+  },
+  "Subgroup.mdifferentiableAt_of_eventually_mdifferentiableAt_comp_quotientMk": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Descent.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Descent",
+   "line": 103,
+   "end": 136,
+   "start": 99,
+   "kind": "theorem"
+  },
+  "Subgroup.mdifferentiable_quotientMk": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/CoarseQuotient.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.CoarseQuotient",
+   "line": 142,
+   "end": 147,
+   "start": 140,
+   "kind": "theorem"
+  },
+  "Subgroup.mem_limitSet_of_smul_eq": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/LimitSet.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.LimitSet",
+   "line": 233,
+   "end": 238,
+   "start": 230,
+   "kind": "theorem"
+  },
   "Subgroup.ncard_orbit_mul_relIndex_normalizer": {
    "file": "TauCeti/Algebra/Group/Subgroup/Conjugates.lean",
    "module": "TauCeti.Algebra.Group.Subgroup.Conjugates",
    "line": 88,
    "end": 91,
    "start": 87,
+   "kind": "theorem"
+  },
+  "Subgroup.one_le_abs_trace_sq_sub_four_add_abs_trace_commutatorElement_sub_two": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Jorgensen.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Jorgensen",
+   "line": 501,
+   "end": 520,
+   "start": 498,
+   "kind": "theorem"
+  },
+  "Subgroup.one_le_four_sub_trace_sq_mul_cosh_sq_of_smul_eq_self": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Jorgensen.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Jorgensen",
+   "line": 401,
+   "end": 409,
+   "start": 397,
+   "kind": "theorem"
+  },
+  "Subgroup.pi_div_three_le_covolume": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/MinimalArea.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.MinimalArea",
+   "line": 126,
+   "end": 136,
+   "start": 123,
+   "kind": "theorem"
+  },
+  "Subgroup.pi_div_twentyOne_le_covolume": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/MinimalArea.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.MinimalArea",
+   "line": 112,
+   "end": 121,
+   "start": 110,
    "kind": "theorem"
   },
   "Subgroup.quotientEquivOfConjAct": {
@@ -3380,6 +3996,22 @@
    "line": 122,
    "end": 127,
    "start": 121,
+   "kind": "theorem"
+  },
+  "Subgroup.smul_limitSet": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/LimitSet.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.LimitSet",
+   "line": 123,
+   "end": 124,
+   "start": 121,
+   "kind": "theorem"
+  },
+  "Subgroup.sum_localMultiplicity_compactifiedQuotientMap_fiber_ofCusp": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Compactification/Degree.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Compactification.Degree",
+   "line": 104,
+   "end": 111,
+   "start": 101,
    "kind": "theorem"
   },
   "Submodule.IsSubtractive": {
@@ -4526,6 +5158,22 @@
    "start": 298,
    "kind": "def"
   },
+  "TauCeti.Fuchsian.two_mul_genus_compactifiedQuotient_sub_two_eq_index_mul_add_interior_add_cusps": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Compactification/Signature.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Compactification.Signature",
+   "line": 256,
+   "end": 274,
+   "start": 254,
+   "kind": "theorem"
+  },
+  "TauCeti.Fuchsian.two_mul_genus_compactifiedQuotient_sub_two_eq_index_mul_add_ramificationDegree": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Compactification/Signature.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Compactification.Signature",
+   "line": 238,
+   "end": 252,
+   "start": 236,
+   "kind": "theorem"
+  },
   "TauCeti.GroupCompositionSeries": {
    "file": "TauCeti/GroupTheory/CompositionSeries/Basic.lean",
    "module": "TauCeti.GroupTheory.CompositionSeries.Basic",
@@ -5462,12 +6110,52 @@
    "start": 118,
    "kind": "theorem"
   },
+  "TauCeti.ModularGroup.cuspDatumInfty_width": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/LevelOne/Cusp.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.LevelOne.Cusp",
+   "line": 87,
+   "end": 87,
+   "start": 86,
+   "kind": "theorem"
+  },
+  "TauCeti.ModularGroup.finsum_mem_ellipticOrbits_psl2zToPSL2RRange": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/LevelOne/Signature.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.LevelOne.Signature",
+   "line": 116,
+   "end": 123,
+   "start": 113,
+   "kind": "theorem"
+  },
+  "TauCeti.ModularGroup.genus_compactifiedQuotient": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/LevelOne/Signature.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.LevelOne.Signature",
+   "line": 88,
+   "end": 90,
+   "start": 85,
+   "kind": "theorem"
+  },
+  "TauCeti.ModularGroup.instUniqueCuspOrbit": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Compactification/LevelOne.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Compactification.LevelOne",
+   "line": 96,
+   "end": 101,
+   "start": 95,
+   "kind": "instance"
+  },
   "TauCeti.ModularGroup.isFundamentalDomain_fdo_psl2zToPSL2RRange": {
    "file": "TauCeti/Analysis/Complex/Fuchsian/LevelOne/Basic.lean",
    "module": "TauCeti.Analysis.Complex.Fuchsian.LevelOne.Basic",
    "line": 89,
    "end": 97,
    "start": 86,
+   "kind": "theorem"
+  },
+  "TauCeti.ModularGroup.limitSet_psl2zToPSL2RRange": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Arithmetic/NielsenCore.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Arithmetic.NielsenCore",
+   "line": 61,
+   "end": 63,
+   "start": 59,
    "kind": "theorem"
   },
   "TauCeti.ModularGroup.modularEquiv": {
@@ -7454,6 +8142,14 @@
    "start": 98,
    "kind": "theorem"
   },
+  "TauCeti.RiemannSurface.genus": {
+   "file": "TauCeti/AlgebraicTopology/Cellular/EulerCharacteristic/Genus.lean",
+   "module": "TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus",
+   "line": 105,
+   "end": 106,
+   "start": 100,
+   "kind": "def"
+  },
   "TauCeti.RiemannianIsometry": {
    "file": "TauCeti/Geometry/Manifold/Riemannian/Isometry/Basic.lean",
    "module": "TauCeti.Geometry.Manifold.Riemannian.Isometry.Basic",
@@ -7549,6 +8245,174 @@
    "end": 71,
    "start": 68,
    "kind": "def"
+  },
+  "TauCeti.Subgroup.CuspDatum.coordinate_pow_eq": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Cusp/WidthRatio.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Cusp.WidthRatio",
+   "line": 78,
+   "end": 87,
+   "start": 76,
+   "kind": "theorem"
+  },
+  "TauCeti.Subgroup.CuspDatum.disjoint_smul_horodisc_horodisc": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Cusp/Horodisc.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Cusp.Horodisc",
+   "line": 261,
+   "end": 271,
+   "start": 257,
+   "kind": "theorem"
+  },
+  "TauCeti.Subgroup.CuspDatum.hasDerivAt_coordinate": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Cusp/Coordinate.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Cusp.Coordinate",
+   "line": 272,
+   "end": 280,
+   "start": 270,
+   "kind": "theorem"
+  },
+  "TauCeti.Subgroup.CuspDatum.horodisc": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Cusp/Horodisc.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Cusp.Horodisc",
+   "line": 94,
+   "end": 94,
+   "start": 92,
+   "kind": "def"
+  },
+  "TauCeti.Subgroup.CuspDatum.iUnion_smul_horodiscStrip": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Cusp/Finite.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Cusp.Finite",
+   "line": 88,
+   "end": 105,
+   "start": 86,
+   "kind": "theorem"
+  },
+  "TauCeti.Subgroup.CuspDatum.im_scaling_smul_smul_mul_im_scaling_smul_le": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Cusp/Horodisc.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Cusp.Horodisc",
+   "line": 226,
+   "end": 255,
+   "start": 218,
+   "kind": "theorem"
+  },
+  "TauCeti.Subgroup.CuspDatum.isOpenQuotientMap_qCoordinate": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Cusp/Coordinate.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Cusp.Coordinate",
+   "line": 254,
+   "end": 261,
+   "start": 253,
+   "kind": "theorem"
+  },
+  "TauCeti.Subgroup.CuspDatum.mdifferentiable_qCoordinate": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Cusp/Coordinate.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Cusp.Coordinate",
+   "line": 264,
+   "end": 268,
+   "start": 263,
+   "kind": "theorem"
+  },
+  "TauCeti.Subgroup.CuspDatum.mem_horodisc_iff_exists_dist_smul_lt": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Cusp/Horodisc.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Cusp.Horodisc",
+   "line": 141,
+   "end": 163,
+   "start": 138,
+   "kind": "theorem"
+  },
+  "TauCeti.Subgroup.CuspDatum.mem_stabilizer_of_mem_horodisc_of_smul_mem_horodisc": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Cusp/Horodisc.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Cusp.Horodisc",
+   "line": 276,
+   "end": 284,
+   "start": 273,
+   "kind": "theorem"
+  },
+  "TauCeti.Subgroup.CuspDatum.norm_qCoordinate_lt_iff": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Cusp/Coordinate.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Cusp.Coordinate",
+   "line": 294,
+   "end": 298,
+   "start": 292,
+   "kind": "theorem"
+  },
+  "TauCeti.Subgroup.CuspDatum.orbitRel_iff_qCoordinate_eq": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Cusp/Coordinate.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Cusp.Coordinate",
+   "line": 173,
+   "end": 184,
+   "start": 172,
+   "kind": "theorem"
+  },
+  "TauCeti.Subgroup.CuspDatum.pairwise_disjoint_smul_horodiscStrip": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Cusp/Finite.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Cusp.Finite",
+   "line": 128,
+   "end": 152,
+   "start": 125,
+   "kind": "theorem"
+  },
+  "TauCeti.Subgroup.CuspDatum.qCoordinate": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Cusp/Coordinate.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Cusp.Coordinate",
+   "line": 150,
+   "end": 153,
+   "start": 149,
+   "kind": "def"
+  },
+  "TauCeti.Subgroup.CuspDatum.quotientMk_eq_iff_qCoordinate_eq": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Cusp/Quotient.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Cusp.Quotient",
+   "line": 59,
+   "end": 72,
+   "start": 56,
+   "kind": "theorem"
+  },
+  "TauCeti.Subgroup.CuspDatum.sinh_half_dist_generator_zpow_smul": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Cusp/Horodisc.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Cusp.Horodisc",
+   "line": 132,
+   "end": 136,
+   "start": 130,
+   "kind": "theorem"
+  },
+  "TauCeti.Subgroup.CuspDatum.smul_horodisc_of_mem_stabilizer": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Cusp/Horodisc.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Cusp.Horodisc",
+   "line": 124,
+   "end": 128,
+   "start": 122,
+   "kind": "theorem"
+  },
+  "TauCeti.Subgroup.CuspDatum.stabilizer_eq_bot_of_mem_horodisc": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Cusp/Horodisc.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Cusp.Horodisc",
+   "line": 303,
+   "end": 314,
+   "start": 300,
+   "kind": "theorem"
+  },
+  "TauCeti.Subgroup.CuspDatum.volume_horodiscStrip": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Cusp/Finite.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Cusp.Finite",
+   "line": 115,
+   "end": 118,
+   "start": 113,
+   "kind": "theorem"
+  },
+  "TauCeti.Subgroup.CuspDatum.widthIndex_eq_relIndex": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Cusp/Tower.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Cusp.Tower",
+   "line": 68,
+   "end": 94,
+   "start": 63,
+   "kind": "theorem"
+  },
+  "TauCeti.Subgroup.CuspDatum.width_eq_widthIndex_mul": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Cusp/Tower.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Cusp.Tower",
+   "line": 58,
+   "end": 61,
+   "start": 57,
+   "kind": "theorem"
   },
   "TauCeti.SubharmonicOn": {
    "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/Subharmonic.lean",
@@ -7950,6 +8814,14 @@
    "start": 110,
    "kind": "theorem"
   },
+  "TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.exists_vertex_eq_inr_smul_of_isCuspPoint": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Compactification/Polygon.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Compactification.Polygon",
+   "line": 174,
+   "end": 217,
+   "start": 170,
+   "kind": "theorem"
+  },
   "TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.exists_vertex_or_self_paired_side_of_stabilizer_ne_bot": {
    "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/SidePairing/Elliptic.lean",
    "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Elliptic",
@@ -7958,12 +8830,28 @@
    "start": 264,
    "kind": "theorem"
   },
+  "TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.idealVertexCycleEquiv": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Cusp/VertexCycle.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Cusp.VertexCycle",
+   "line": 92,
+   "end": 99,
+   "start": 88,
+   "kind": "def"
+  },
   "TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.isCofinite_of_isParabolic": {
    "file": "TauCeti/Analysis/Complex/Fuchsian/Polygon/Poincare.lean",
    "module": "TauCeti.Analysis.Complex.Fuchsian.Polygon.Poincare",
    "line": 88,
    "end": 95,
    "start": 84,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.isCuspPoint_of_vertex_eq_inr": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Compactification/Polygon.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Compactification.Polygon",
+   "line": 163,
+   "end": 168,
+   "start": 159,
    "kind": "theorem"
   },
   "TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.isFundamentalDomain_carrier_of_isParabolic": {
@@ -7988,6 +8876,14 @@
    "line": 274,
    "end": 285,
    "start": 270,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.natCard_cuspOrbit": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/Cusp/VertexCycle.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.Cusp.VertexCycle",
+   "line": 118,
+   "end": 123,
+   "start": 116,
    "kind": "theorem"
   },
   "TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.natCard_stabilizer_mul_cycleAngleSum": {
@@ -8142,6 +9038,14 @@
    "start": 307,
    "kind": "theorem"
   },
+  "TauCeti.UpperHalfPlane.ConvexPolygon.genus_compactifiedQuotient_triangleGroup": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/TriangleOrder/Genus.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.TriangleOrder.Genus",
+   "line": 119,
+   "end": 127,
+   "start": 117,
+   "kind": "theorem"
+  },
   "TauCeti.UpperHalfPlane.ConvexPolygon.geodesicSegment_subset_carrier": {
    "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex.lean",
    "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex",
@@ -8204,6 +9108,30 @@
    "line": 118,
    "end": 149,
    "start": 114,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.ConvexPolygon.natCard_cuspOrbit_triangleGroup": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/TriangleOrder/Group.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.TriangleOrder.Group",
+   "line": 474,
+   "end": 483,
+   "start": 472,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.ConvexPolygon.natCard_ellipticOrbits_triangleGroup": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/TriangleOrder/Group.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.TriangleOrder.Group",
+   "line": 459,
+   "end": 470,
+   "start": 457,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.ConvexPolygon.natCard_stabilizer_of_doubleTriangle_of_eq_elliptic": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/TriangleOrder/Signature.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.TriangleOrder.Signature",
+   "line": 262,
+   "end": 273,
+   "start": 259,
    "kind": "theorem"
   },
   "TauCeti.UpperHalfPlane.ConvexPolygon.nonempty_interior_carrier": {
@@ -11246,6 +12174,14 @@
    "start": 89,
    "kind": "theorem"
   },
+  "TauCeti.card_cuspOrbit_Gamma_two": {
+   "file": "TauCeti/NumberTheory/ModularForms/CongruenceSubgroups/Cusp/Gamma.lean",
+   "module": "TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Cusp.Gamma",
+   "line": 125,
+   "end": 129,
+   "start": 123,
+   "kind": "theorem"
+  },
   "TauCeti.card_frobeniusFixedSubfield": {
    "file": "TauCeti/FieldTheory/Finite/SepClosedSubfield.lean",
    "module": "TauCeti.FieldTheory.Finite.SepClosedSubfield",
@@ -11420,6 +12356,30 @@
    "line": 127,
    "end": 128,
    "start": 126,
+   "kind": "theorem"
+  },
+  "TauCeti.cuspDatumGamma0_width": {
+   "file": "TauCeti/NumberTheory/ModularForms/CongruenceSubgroups/Fuchsian.lean",
+   "module": "TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Fuchsian",
+   "line": 247,
+   "end": 248,
+   "start": 244,
+   "kind": "theorem"
+  },
+  "TauCeti.cuspDatumInftyGamma_width": {
+   "file": "TauCeti/NumberTheory/ModularForms/CongruenceSubgroups/Fuchsian.lean",
+   "module": "TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Fuchsian",
+   "line": 162,
+   "end": 162,
+   "start": 160,
+   "kind": "theorem"
+  },
+  "TauCeti.cuspWidthGamma0_def": {
+   "file": "TauCeti/NumberTheory/ModularForms/CongruenceSubgroups/Cusp/Width.lean",
+   "module": "TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Cusp.Width",
+   "line": 73,
+   "end": 74,
+   "start": 73,
    "kind": "theorem"
   },
   "TauCeti.degree_toHomologicalOrientation_zpow_circle": {
@@ -12902,6 +13862,14 @@
    "start": 95,
    "kind": "theorem"
   },
+  "TauCeti.isClosed_thickPart": {
+   "file": "TauCeti/Topology/MetricSpace/ThickPart.lean",
+   "module": "TauCeti.Topology.MetricSpace.ThickPart",
+   "line": 56,
+   "end": 60,
+   "start": 55,
+   "kind": "theorem"
+  },
   "TauCeti.isColimitCofanSingularHomology": {
    "file": "TauCeti/AlgebraicTopology/Singular/Additivity.lean",
    "module": "TauCeti.AlgebraicTopology.Singular.Additivity",
@@ -12932,6 +13900,22 @@
    "line": 212,
    "end": 235,
    "start": 210,
+   "kind": "theorem"
+  },
+  "TauCeti.isCuspPoint_Gamma0_iff_rat": {
+   "file": "TauCeti/NumberTheory/ModularForms/CongruenceSubgroups/Fuchsian.lean",
+   "module": "TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Fuchsian",
+   "line": 79,
+   "end": 82,
+   "start": 78,
+   "kind": "theorem"
+  },
+  "TauCeti.isCuspPoint_Gamma_iff_rat": {
+   "file": "TauCeti/NumberTheory/ModularForms/CongruenceSubgroups/Fuchsian.lean",
+   "module": "TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Fuchsian",
+   "line": 73,
+   "end": 76,
+   "start": 72,
    "kind": "theorem"
   },
   "TauCeti.isDeltaSystem_empty_iff": {
@@ -13012,6 +13996,22 @@
    "line": 102,
    "end": 116,
    "start": 98,
+   "kind": "theorem"
+  },
+  "TauCeti.isLeast_covolume": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/MinimalArea.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.MinimalArea",
+   "line": 181,
+   "end": 194,
+   "start": 178,
+   "kind": "theorem"
+  },
+  "TauCeti.isLeast_covolume_of_nonempty_cuspOrbit": {
+   "file": "TauCeti/Analysis/Complex/Fuchsian/MinimalArea.lean",
+   "module": "TauCeti.Analysis.Complex.Fuchsian.MinimalArea",
+   "line": 198,
+   "end": 203,
+   "start": 196,
    "kind": "theorem"
   },
   "TauCeti.isLeast_hyperbolicLength": {
@@ -13476,6 +14476,14 @@
    "line": 226,
    "end": 237,
    "start": 219,
+   "kind": "theorem"
+  },
+  "TauCeti.mul_card_cuspOrbit_Gamma": {
+   "file": "TauCeti/NumberTheory/ModularForms/CongruenceSubgroups/Cusp/Gamma.lean",
+   "module": "TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Cusp.Gamma",
+   "line": 97,
+   "end": 107,
+   "start": 95,
    "kind": "theorem"
   },
   "TauCeti.mul_setIntegral_ball_le_mul_integral_toSphere_of_laplacian_nonneg": {
@@ -14334,6 +15342,14 @@
    "start": 217,
    "kind": "theorem"
   },
+  "TauCeti.smul_mem_thickPart_iff": {
+   "file": "TauCeti/Topology/MetricSpace/ThickPart.lean",
+   "module": "TauCeti.Topology.MetricSpace.ThickPart",
+   "line": 65,
+   "end": 74,
+   "start": 64,
+   "kind": "theorem"
+  },
   "TauCeti.soThreeEquiv": {
    "file": "TauCeti/Algebra/Lie/Orthogonal/CrossProduct.lean",
    "module": "TauCeti.Algebra.Lie.Orthogonal.CrossProduct",
@@ -14477,6 +15493,14 @@
    "end": 241,
    "start": 224,
    "kind": "theorem"
+  },
+  "TauCeti.thickPart": {
+   "file": "TauCeti/Topology/MetricSpace/ThickPart.lean",
+   "module": "TauCeti.Topology.MetricSpace.ThickPart",
+   "line": 43,
+   "end": 44,
+   "start": 40,
+   "kind": "def"
   },
   "TauCeti.toModuleEnd_moduleEnd_bijective_of_isGenerator": {
    "file": "TauCeti/Algebra/Module/Generator.lean",

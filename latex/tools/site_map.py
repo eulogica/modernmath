@@ -142,6 +142,9 @@ SUP_FROM, SUP_TO = "0123456789+-=()ni*", "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁼�
 ACCENTS = {"'": "\u0301", "`": "\u0300", "^": "\u0302", '"': "\u0308", "~": "\u0303",
            "=": "\u0304", ".": "\u0307", "v": "\u030c", "u": "\u0306", "H": "\u030b",
            "c": "\u0327", "r": "\u030a"}
+# Letters that TeX writes as commands; TeX drops the spaces after such a command.
+LETTERS = {"o": "ø", "O": "Ø", "l": "ł", "L": "Ł", "ss": "ß", "ae": "æ", "AE": "Æ", "oe": "œ", "OE": "Œ",
+           "aa": "å", "AA": "Å"}
 
 
 def _subscript(t):
@@ -195,6 +198,7 @@ def plain(tex):
     s = re.sub(r"\\protect\b\s*", "", s)
     s = re.sub(r"\\([`'^\"~=.]|[vuHcr](?=[{\s]))\s*\{?([A-Za-z])\}?",
                lambda m: unicodedata.normalize("NFC", m.group(2) + ACCENTS[m.group(1)]), s)
+    s = re.sub(r"\\(%s)(?![A-Za-z])\s*" % "|".join(LETTERS), lambda m: LETTERS[m.group(1)], s)
     s = s.replace("---", "—").replace("--", "–").replace("~", " ")
     s = re.sub(r"\$([^$]*)\$|\\\((.*?)\\\)", lambda m: _math(m.group(1) or m.group(2) or ""), s)
     s = re.sub(r"\\(?:%s)\s*\{([^{}]*)\}" % WRAPPERS, r"\1", s)

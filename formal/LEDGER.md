@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 12222 | 1925 | 0 | 14147 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 12222 | 2053 | 0 | 14275 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -12407,6 +12407,7 @@ group.
 | `Complex.hasSum_iteratedDeriv_of_summable_norm` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/IteratedDeriv.lean`, line 236 | `cor:holomorphic-series` | Tau Ceti |  |
 | `Complex.not_differentiableAt_conj` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/RealDeriv.lean`, line 97 | `ex:conjugation-not-holomorphic` | Tau Ceti |  |
 | `Complex.tendsto_sum_range_taylorSeries_neg_log` | Tau Ceti | theorem | `TauCeti/Analysis/SpecialFunctions/Complex/Log/UnitCircle.lean`, line 61 | `ex:taylor` | Tau Ceti |  |
+| `CongruenceSubgroup.Gamma0_prime_index` | Tau Ceti | theorem | `TauCeti/NumberTheory/ModularForms/CongruenceSubgroups/Index.lean`, line 149 | `ex:congruence-subgroup-cusps`, `ex:signatures-modular-subgroups` | Tau Ceti |  |
 | `ContDiffOn.exists_isOpen_contDiffOn_implicitFunction` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/ImplicitFunction/Basic.lean`, line 132 | `thm:implicit-function` | Tau Ceti |  |
 | `ContDiffOn.hasWeakFDerivOn_fderiv` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Basic.lean`, line 990 | `prop:weak-derivative-properties` | Tau Ceti |  |
 | `ContDiffOn.hasWeakIteratedLineDerivOn_iteratedFDeriv` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Iterated.lean`, line 389 | `prop:higher-weak-derivative-properties` | Tau Ceti |  |
@@ -12592,10 +12593,12 @@ group.
 | `Matrix.IsSymm.exists_isUnit_transpose_mul_mul_eq_diagonal` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/BilinearForm/Diagonalization.lean`, line 360 | `thm:orthogonal-bases` | Tau Ceti |  |
 | `Matrix.ProjGenLinGroup.innerAut_bijective` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/InnerAut.lean`, line 305 | `thm:skolem-noether` | Tau Ceti |  |
 | `Matrix.SpecialLinearGroup.abs_le_dist_dilation_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Displacement.lean`, line 344 | `prop:hyperbolic-displacement` | Tau Ceti |  |
+| `Matrix.SpecialLinearGroup.abs_trace_commutatorElement_sub_two_le` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Displacement.lean`, line 316 | `lem:displacement-traces` | Tau Ceti |  |
 | `Matrix.SpecialLinearGroup.cosh_dist_dilation_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Displacement.lean`, line 331 | `prop:hyperbolic-displacement` | Tau Ceti |  |
 | `Matrix.SpecialLinearGroup.cosh_dist_smul_of_smul_eq_self` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Displacement.lean`, line 168 | `prop:hyperbolic-displacement` | Tau Ceti |  |
 | `Matrix.SpecialLinearGroup.dist_dilation_smul_I` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Displacement.lean`, line 352 | `prop:hyperbolic-displacement` | Tau Ceti |  |
 | `Matrix.SpecialLinearGroup.smul_I_eq_I_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Rotation.lean`, line 79 | `prop:half-plane-transitivity` | Tau Ceti |  |
+| `Matrix.SpecialLinearGroup.trace_sq_sub_four_le` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Displacement.lean`, line 302 | `lem:displacement-traces` | Tau Ceti |  |
 | `Matrix.diag_eq_zero_of_transpose_eq_neg` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Alternating/Basic.lean`, line 92 | `prop:gram-matrix` | Tau Ceti |  |
 | `Matrix.exists_mul_eq_mul_diagonal_of_isRoot_charpoly` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/Charpoly/Separable.lean`, line 60 | `thm:diagonalisable-endomorphisms` | Tau Ceti |  |
 | `Matrix.isAlt_toBilin'_iff` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/BilinearForm.lean`, line 275 | `prop:gram-matrix` | Tau Ceti |  |
@@ -12750,30 +12753,106 @@ group.
 | `StrongDual.bipolar_eq_closedAbsConvexHull` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/Bipolar.lean`, line 101 | `thm:bipolar` | Tau Ceti |  |
 | `Subalgebra.centralizer_centralizer_of_isSimpleRing` | Tau Ceti | theorem | `TauCeti/Algebra/CentralSimple/Centralizer/Simple.lean`, line 47 | `thm:double-centraliser` | Tau Ceti |  |
 | `Subalgebra.centralizer_eq_self_of_forall_finrank_le` | Tau Ceti | theorem | `TauCeti/Algebra/Algebra/Subalgebra/MaximalCommutative.lean`, line 131 | `thm:maximal-subfields` | Tau Ceti |  |
+| `Subgroup.CompactifiedQuotient` | Tau Ceti | inductive | `TauCeti/Analysis/Complex/Fuchsian/Compactification/Basic.lean`, line 76 | `def:compactified-quotient` | Tau Ceti |  |
+| `Subgroup.CompactifiedQuotient.cuspChart` | Tau Ceti | def | `TauCeti/Analysis/Complex/Fuchsian/Compactification/Cusp/Chart.lean`, line 234 | `thm:compactified-quotient-riemann-surface` | Tau Ceti |  |
+| `Subgroup.CompactifiedQuotient.cuspChart_ofQuotient_mk` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Compactification/Cusp/Chart.lean`, line 301 | `thm:compactified-quotient-riemann-surface` | Tau Ceti |  |
+| `Subgroup.CompactifiedQuotient.cuspChart_target` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Compactification/Cusp/Chart.lean`, line 289 | `thm:compactified-quotient-riemann-surface` | Tau Ceti |  |
+| `Subgroup.CompactifiedQuotient.cuspNhd` | Tau Ceti | def | `TauCeti/Analysis/Complex/Fuchsian/Compactification/Basic.lean`, line 139 | `def:compactified-quotient` | Tau Ceti |  |
+| `Subgroup.CompactifiedQuotient.dense_range_ofQuotient` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Compactification/Basic.lean`, line 295 | `thm:compactified-quotient-riemann-surface` | Tau Ceti |  |
+| `Subgroup.CompactifiedQuotient.instChartedSpace` | Tau Ceti | instance | `TauCeti/Analysis/Complex/Fuchsian/Compactification/Manifold.lean`, line 120 | `thm:compactified-quotient-riemann-surface` | Tau Ceti |  |
+| `Subgroup.CompactifiedQuotient.instConnectedSpace` | Tau Ceti | instance | `TauCeti/Analysis/Complex/Fuchsian/Compactification/Basic.lean`, line 310 | `thm:compactified-quotient-riemann-surface` | Tau Ceti |  |
+| `Subgroup.CompactifiedQuotient.instIsManifold` | Tau Ceti | instance | `TauCeti/Analysis/Complex/Fuchsian/Compactification/Manifold.lean`, line 260 | `thm:compactified-quotient-riemann-surface` | Tau Ceti |  |
+| `Subgroup.CompactifiedQuotient.instSecondCountableTopology` | Tau Ceti | instance | `TauCeti/Analysis/Complex/Fuchsian/Compactification/Basic.lean`, line 368 | `thm:compactified-quotient-riemann-surface` | Tau Ceti |  |
+| `Subgroup.CompactifiedQuotient.instT2Space` | Tau Ceti | instance | `TauCeti/Analysis/Complex/Fuchsian/Compactification/Basic.lean`, line 329 | `thm:compactified-quotient-riemann-surface` | Tau Ceti |  |
+| `Subgroup.CompactifiedQuotient.isOpenEmbedding_ofQuotient` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Compactification/Basic.lean`, line 241 | `thm:compactified-quotient-riemann-surface` | Tau Ceti |  |
+| `Subgroup.CompactifiedQuotient.isOpen_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Compactification/Basic.lean`, line 226 | `def:compactified-quotient` | Tau Ceti |  |
+| `Subgroup.CompactifiedQuotient.localMultiplicity_compactifiedQuotientMap_ofCusp_cuspOrbitMk` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Compactification/Cusp/LocalMultiplicity.lean`, line 82 | `thm:riemann-hurwitz-fuchsian` | Tau Ceti |  |
+| `Subgroup.CompactifiedQuotient.localMultiplicity_compactifiedQuotientMap_ofCusp_eq_widthIndex` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Compactification/Cusp/LocalMultiplicity.lean`, line 37 | `prop:cusps-finite-index` | Tau Ceti |  |
+| `Subgroup.CompactifiedQuotient.localMultiplicity_compactifiedQuotientMap_ofQuotient_eq_ellipticRamificationIndex` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Compactification/Elliptic/LocalMultiplicity.lean`, line 32 | `thm:riemann-hurwitz-fuchsian` | Tau Ceti |  |
+| `Subgroup.CompactifiedQuotient.mdifferentiable_compactifiedQuotientMap` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Compactification/Holomorphic.lean`, line 67 | `thm:riemann-hurwitz-fuchsian` | Tau Ceti |  |
+| `Subgroup.CuspDatum` | Tau Ceti | structure | `TauCeti/Analysis/Complex/Fuchsian/Cusp/Datum.lean`, line 172 | `def:cusp-width` | Tau Ceti |  |
+| `Subgroup.CuspDatum.isParabolic_of_mem_stabilizer_of_ne_one` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Cusp/Datum.lean`, line 247 | `thm:cusp-stabiliser` | Tau Ceti |  |
+| `Subgroup.CuspDatum.mem_stabilizer_iff_conj` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Cusp/Datum.lean`, line 276 | `thm:cusp-stabiliser` | Tau Ceti |  |
+| `Subgroup.CuspDatum.orderOf_generator_eq_zero` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Cusp/Datum.lean`, line 267 | `thm:cusp-stabiliser` | Tau Ceti |  |
+| `Subgroup.CuspOrbit` | Tau Ceti | abbrev | `TauCeti/Analysis/Complex/Fuchsian/Cusp/Basic.lean`, line 137 | `def:fuchsian-cusp`, `def:fuchsian-signature` | Tau Ceti |  |
 | `Subgroup.IsCofinite` | Tau Ceti | structure | `TauCeti/Analysis/Complex/Fuchsian/Covolume.lean`, line 124 | `def:fuchsian-group` | Tau Ceti |  |
+| `Subgroup.IsCofinite.compactSpace_compactifiedQuotient` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/DirichletDomain/Cofinite.lean`, line 163 | `thm:compactified-quotient-compact` | Tau Ceti |  |
+| `Subgroup.IsCofinite.covolume_eq_pi_div_three_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Compactification/Signature.lean`, line 130 | `thm:least-coarea` | Tau Ceti |  |
+| `Subgroup.IsCofinite.covolume_eq_pi_div_twentyOne_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/MinimalArea.lean`, line 142 | `thm:least-coarea` | Tau Ceti |  |
+| `Subgroup.IsCofinite.covolume_eq_two_pi_mul_signature` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Compactification/Signature.lean`, line 96 | `thm:fuchsian-signature-area` | Tau Ceti |  |
+| `Subgroup.IsCofinite.eulerChar_compactifiedQuotient_eq_two_sub_two_mul_genus` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Compactification/Signature.lean`, line 78 | `cor:genus-modular-subgroups` | Tau Ceti |  |
+| `Subgroup.IsCofinite.eulerChar_sub_finsum_mem_ellipticOrbits_sub_cusps_eq_index_mul` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Compactification/Signature.lean`, line 159 | `cor:genus-modular-subgroups` | Tau Ceti |  |
 | `Subgroup.IsCofinite.exists_convexPolygon_carrier_eq_dirichletDomain` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/DirichletDomain/Cofinite.lean`, line 172 | `thm:dirichlet-ideal-vertices` | Tau Ceti |  |
+| `Subgroup.IsCofinite.exists_pos_exists_smul_eq_or_isParabolic_of_dist_smul_lt` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Systole.lean`, line 307 | `thm:short-hyperbolic-elements` | Tau Ceti |  |
+| `Subgroup.IsCofinite.exists_pos_le_dist_smul_of_smul_eq_self` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Elliptic/Cofinite.lean`, line 100 | `thm:finitely-many-elliptic-orbits` | Tau Ceti |  |
+| `Subgroup.IsCofinite.exists_pos_le_dist_smul_of_two_lt_abs_trace` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Systole.lean`, line 270 | `thm:short-hyperbolic-elements` | Tau Ceti |  |
 | `Subgroup.IsCofinite.exists_sidePairing_closure_range_map_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/DirichletDomain/Cofinite.lean`, line 205 | `thm:dirichlet-generators`, `thm:dirichlet-side-pairing` | Tau Ceti |  |
 | `Subgroup.IsCofinite.exists_sidePairing_of_mem_freeLocus` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/DirichletDomain/Cofinite.lean`, line 188 | `thm:dirichlet-side-pairing` | Tau Ceti |  |
 | `Subgroup.IsCofinite.exists_sidePairing_relatorQuotientTo_bijective` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/DirichletDomain/Cofinite.lean`, line 225 | `thm:finite-coarea-presentation` | Tau Ceti |  |
+| `Subgroup.IsCofinite.finite_cuspOrbit` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Cusp/Finite.lean`, line 241 | `thm:number-of-cusps` | Tau Ceti |  |
+| `Subgroup.IsCofinite.finite_ellipticOrbits` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Elliptic/Cofinite.lean`, line 281 | `thm:finitely-many-elliptic-orbits` | Tau Ceti |  |
+| `Subgroup.IsCofinite.isBounded_dirichletDomain_inter_thickPart` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/DirichletDomain/Thick.lean`, line 54 | `thm:thick-part-compact` | Tau Ceti |  |
+| `Subgroup.IsCofinite.isCompact_image_thickPart` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/DirichletDomain/Thick.lean`, line 65 | `thm:thick-part-compact` | Tau Ceti |  |
+| `Subgroup.IsCofinite.two_mul_genus_compactifiedQuotient_sub_two_add_pos` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Compactification/Signature.lean`, line 116 | `thm:fuchsian-signature-area` | Tau Ceti |  |
 | `Subgroup.IsCompositionStep` | Tau Ceti | structure | `TauCeti/GroupTheory/CompositionSeries/Basic.lean`, line 39 | `def:composition-series` | Tau Ceti |  |
-| `Subgroup.compactSpace_quotient_iff_isCofinite_and_isEmpty_cuspOrbit` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Compactification/Cocompact.lean`, line 83 | `cor:cocompact-no-parabolic` | Tau Ceti |  |
+| `Subgroup.IsCuspPoint` | Tau Ceti | def | `TauCeti/Analysis/Complex/Fuchsian/Cusp/Basic.lean`, line 54 | `def:fuchsian-cusp` | Tau Ceti |  |
+| `Subgroup.IsCuspPoint.exists_cuspDatum` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Cusp/Datum.lean`, line 336 | `thm:cusp-stabiliser` | Tau Ceti |  |
+| `Subgroup.IsCuspPoint.mem_limitSet` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/LimitSet.lean`, line 254 | `prop:limit-set-fixed-points` | Tau Ceti |  |
+| `Subgroup.card_cuspOrbit_le_covolume` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Cusp/Finite.lean`, line 225 | `thm:number-of-cusps` | Tau Ceti |  |
+| `Subgroup.coe_mem_limitSet_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/LimitSet.lean`, line 94 | `def:limit-set-fuchsian` | Tau Ceti |  |
+| `Subgroup.commute_of_smul_parabolicFixedPoint` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Cusp/Datum.lean`, line 362 | `thm:cusp-stabiliser` | Tau Ceti |  |
+| `Subgroup.compactSpace_quotient_iff_isCofinite_and_isEmpty_cuspOrbit` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Compactification/Cocompact.lean`, line 83 | `cor:cocompact-no-parabolic`, `thm:compactified-quotient-compact` | Tau Ceti |  |
+| `Subgroup.conj_eq_or_conj_eq_inv_of_dist_le` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Margulis.lean`, line 94 | `thm:margulis-lemma-fuchsian` | Tau Ceti |  |
 | `Subgroup.conjugatesOfSet_eq_univ_iff` | Tau Ceti | theorem | `TauCeti/GroupTheory/Subgroup/ConjugatesOfSet.lean`, line 86 | `thm:orbit-counting` | Tau Ceti |  |
 | `Subgroup.countable_compl_freeLocus` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Covolume.lean`, line 80 | `prop:fuchsian-trivial-stabiliser` | Tau Ceti |  |
+| `Subgroup.cuspPoints` | Tau Ceti | def | `TauCeti/Analysis/Complex/Fuchsian/Cusp/Basic.lean`, line 107 | `def:fuchsian-cusp` | Tau Ceti |  |
 | `Subgroup.derivedLength_le` | Tau Ceti | theorem | `TauCeti/GroupTheory/Solvable/DerivedLength.lean`, line 200 | `thm:solvable-extensions` | Tau Ceti |  |
 | `Subgroup.derivedLength_quotient_le` | Tau Ceti | theorem | `TauCeti/GroupTheory/Solvable/DerivedLength.lean`, line 205 | `thm:solvable-extensions` | Tau Ceti |  |
+| `Subgroup.ellipticOrbits` | Tau Ceti | def | `TauCeti/Analysis/Complex/Fuchsian/Elliptic/Finite.lean`, line 75 | `def:fuchsian-signature` | Tau Ceti |  |
 | `Subgroup.exists_isFundamentalDomain_dirichletDomain` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/DirichletDomain/Basic.lean`, line 71 | `thm:dirichlet-fundamental-domain` | Tau Ceti |  |
+| `Subgroup.exists_smul_eq_of_card_stabilizer_ne_one` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/LevelOne/Basic.lean`, line 316 | `cor:genus-modular-subgroups` | Tau Ceti |  |
+| `Subgroup.fiberMultiplicitySum_compactifiedQuotientMap` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Compactification/Degree.lean`, line 116 | `thm:riemann-hurwitz-fuchsian` | Tau Ceti |  |
 | `Subgroup.freeLocus_nonempty` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Covolume.lean`, line 97 | `prop:fuchsian-trivial-stabiliser` | Tau Ceti |  |
+| `Subgroup.im_smul_mul_im_le_abs_mul_of_upperRightHom_mem` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Shimizu.lean`, line 262 | `thm:shimizu-lemma` | Tau Ceti |  |
+| `Subgroup.im_smul_mul_im_le_sq_of_upperRightHom_mem` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Shimizu.lean`, line 303 | `thm:shimizu-lemma` | Tau Ceti |  |
 | `Subgroup.index_normalizer_eq_ncard_orbit` | Tau Ceti | theorem | `TauCeti/Algebra/Group/Subgroup/Conjugates.lean`, line 74 | `prop:number-of-conjugates` | Tau Ceti |  |
+| `Subgroup.infinite_limitSet_of_isParabolic` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/LimitSet.lean`, line 276 | `prop:limit-set-fixed-points` | Tau Ceti |  |
+| `Subgroup.infty_mem_limitSet_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/LimitSet.lean`, line 99 | `def:limit-set-fuchsian` | Tau Ceti |  |
+| `Subgroup.instChartedSpaceOrbitRelQuotient` | Tau Ceti | instance | `TauCeti/Analysis/Complex/Fuchsian/CoarseQuotient.lean`, line 88 | `thm:fuchsian-quotient-riemann-surface` | Tau Ceti |  |
 | `Subgroup.instCountableOfDiscreteTopology` | Tau Ceti | instance | `TauCeti/Analysis/Complex/Fuchsian/Covolume.lean`, line 75 | `prop:fuchsian-trivial-stabiliser` | Tau Ceti |  |
 | `Subgroup.instIsCyclicStabilizer` | Tau Ceti | instance | `TauCeti/Analysis/Complex/Fuchsian/Stabilizer.lean`, line 45 | `prop:fuchsian-groups-action` | Tau Ceti |  |
+| `Subgroup.instIsManifoldOrbitRelQuotient` | Tau Ceti | instance | `TauCeti/Analysis/Complex/Fuchsian/CoarseQuotient.lean`, line 130 | `thm:fuchsian-quotient-riemann-surface` | Tau Ceti |  |
+| `Subgroup.inv_le_abs_apply_one_zero_of_upperRightHom_mem` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Shimizu.lean`, line 242 | `thm:shimizu-lemma` | Tau Ceti |  |
+| `Subgroup.isClosed_limitSet` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/LimitSet.lean`, line 105 | `prop:limit-set-properties` | Tau Ceti |  |
 | `Subgroup.isCofinite_iff_covolume_ne_top` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Covolume.lean`, line 132 | `prop:coarea` | Tau Ceti |  |
 | `Subgroup.isCofinite_iff_exists_convexPolygon_carrier_eq_dirichletDomain` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/DirichletDomain/Cofinite.lean`, line 240 | `thm:siegel-polygon` | Tau Ceti |  |
 | `Subgroup.isCofinite_iff_isCofinite_and_finiteIndex` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Covolume.lean`, line 192 | `prop:coarea` | Tau Ceti |  |
 | `Subgroup.isCompositionStep_iff_isCoatom` | Tau Ceti | theorem | `TauCeti/GroupTheory/CompositionSeries/Basic.lean`, line 46 | `prop:composition-series-existence` | Tau Ceti |  |
+| `Subgroup.isCuspPoint_iff_of_isFiniteRelIndex` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Cusp/FiniteIndex.lean`, line 53 | `prop:cusps-finite-index` | Tau Ceti |  |
+| `Subgroup.isCuspPoint_map_sl2zToPSL2R_iff_rat` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Arithmetic/Basic.lean`, line 73 | `ex:modular-group-cusps` | Tau Ceti |  |
 | `Subgroup.isFundamentalDomain_dirichletDomain` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/DirichletDomain/Basic.lean`, line 64 | `thm:dirichlet-fundamental-domain` | Tau Ceti |  |
+| `Subgroup.limitSet` | Tau Ceti | def | `TauCeti/Analysis/Complex/Fuchsian/LimitSet.lean`, line 82 | `def:limit-set-fuchsian` | Tau Ceti |  |
+| `Subgroup.limitSet_conjAct_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/LimitSet.lean`, line 116 | `prop:limit-set-properties` | Tau Ceti |  |
+| `Subgroup.limitSet_eq_empty_of_finite` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/LimitSet.lean`, line 137 | `prop:limit-set-properties` | Tau Ceti |  |
+| `Subgroup.limitSet_eq_idealBoundary_orbit` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/LimitSet.lean`, line 86 | `prop:limit-set-properties` | Tau Ceti |  |
+| `Subgroup.limitSet_eq_univ_of_dense_setOf_isCuspPoint` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/LimitSet.lean`, line 267 | `thm:finite-coarea-first-kind` | Tau Ceti |  |
+| `Subgroup.limitSet_map_sl2zToPSL2R` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Arithmetic/NielsenCore.lean`, line 47 | `ex:limit-set-modular-group` | Tau Ceti |  |
+| `Subgroup.limitSet_mono` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/LimitSet.lean`, line 110 | `prop:limit-set-properties` | Tau Ceti |  |
+| `Subgroup.limitSet_zpowers_of_isParabolic` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/LimitSet.lean`, line 243 | `prop:limit-set-fixed-points` | Tau Ceti |  |
+| `Subgroup.limitSet_zpowers_of_two_lt_abs_trace` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/LimitSet.lean`, line 219 | `prop:limit-set-fixed-points` | Tau Ceti |  |
+| `Subgroup.localMultiplicity_quotientMk` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Ramification.lean`, line 69 | `thm:fuchsian-quotient-riemann-surface` | Tau Ceti |  |
+| `Subgroup.mdifferentiableAt_of_eventually_mdifferentiableAt_comp_quotientMk` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Descent.lean`, line 103 | `thm:fuchsian-quotient-riemann-surface` | Tau Ceti |  |
+| `Subgroup.mdifferentiable_quotientMk` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/CoarseQuotient.lean`, line 142 | `thm:fuchsian-quotient-riemann-surface` | Tau Ceti |  |
+| `Subgroup.mem_limitSet_of_smul_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/LimitSet.lean`, line 233 | `prop:limit-set-fixed-points` | Tau Ceti |  |
 | `Subgroup.ncard_orbit_mul_relIndex_normalizer` | Tau Ceti | theorem | `TauCeti/Algebra/Group/Subgroup/Conjugates.lean`, line 88 | `prop:number-of-conjugates` | Tau Ceti |  |
+| `Subgroup.one_le_abs_trace_sq_sub_four_add_abs_trace_commutatorElement_sub_two` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Jorgensen.lean`, line 501 | `thm:jorgensen-inequality` | Tau Ceti |  |
+| `Subgroup.one_le_four_sub_trace_sq_mul_cosh_sq_of_smul_eq_self` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Jorgensen.lean`, line 401 | `prop:elliptic-point-distance` | Tau Ceti |  |
+| `Subgroup.pi_div_three_le_covolume` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/MinimalArea.lean`, line 126 | `thm:least-coarea` | Tau Ceti |  |
+| `Subgroup.pi_div_twentyOne_le_covolume` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/MinimalArea.lean`, line 112 | `thm:least-coarea` | Tau Ceti |  |
 | `Subgroup.quotientEquivOfConjAct` | Tau Ceti | def | `TauCeti/Algebra/GroupAction/CosetRepresentation.lean`, line 102 | `prop:transitive-actions-cosets` | Tau Ceti |  |
 | `Subgroup.quotientEquivOfConjAct_smul` | Tau Ceti | theorem | `TauCeti/Algebra/GroupAction/CosetRepresentation.lean`, line 122 | `prop:transitive-actions-cosets` | Tau Ceti |  |
+| `Subgroup.smul_limitSet` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/LimitSet.lean`, line 123 | `prop:limit-set-properties` | Tau Ceti |  |
+| `Subgroup.sum_localMultiplicity_compactifiedQuotientMap_fiber_ofCusp` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Compactification/Degree.lean`, line 104 | `prop:cusps-finite-index` | Tau Ceti |  |
 | `Submodule.IsSubtractive` | Tau Ceti | def | `TauCeti/Algebra/Module/Submodule/Subtractive.lean`, line 34 | `def:semiring-ideal` | Tau Ceti |  |
 | `Submodule.IsSubtractive.zeroIdeal_toRingCon` | Tau Ceti | theorem | `TauCeti/RingTheory/Congruence/Subtractive.lean`, line 76 | `prop:subtractive-kernels` | Tau Ceti |  |
 | `Submodule.isSubtractive_subtractiveClosure` | Tau Ceti | theorem | `TauCeti/Algebra/Module/Submodule/Subtractive.lean`, line 68 | `prop:subtractive-kernels` | Tau Ceti |  |
@@ -12917,6 +12996,8 @@ group.
 | `TauCeti.FractionalSobolev.mem_range_toLp_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Fractional/Basic.lean`, line 354 | `def:fractional-sobolev-space` | Tau Ceti |  |
 | `TauCeti.FractionalSobolev.norm_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Fractional/Basic.lean`, line 364 | `def:fractional-sobolev-space` | Tau Ceti |  |
 | `TauCeti.FractionalSobolev.toLp` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/Fractional/Basic.lean`, line 299 | `def:fractional-sobolev-space` | Tau Ceti |  |
+| `TauCeti.Fuchsian.two_mul_genus_compactifiedQuotient_sub_two_eq_index_mul_add_interior_add_cusps` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Compactification/Signature.lean`, line 256 | `thm:riemann-hurwitz-fuchsian` | Tau Ceti |  |
+| `TauCeti.Fuchsian.two_mul_genus_compactifiedQuotient_sub_two_eq_index_mul_add_ramificationDegree` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Compactification/Signature.lean`, line 238 | `thm:riemann-hurwitz-fuchsian` | Tau Ceti |  |
 | `TauCeti.GroupCompositionSeries` | Tau Ceti | structure | `TauCeti/GroupTheory/CompositionSeries/Basic.lean`, line 87 | `def:composition-series` | Tau Ceti |  |
 | `TauCeti.GroupCompositionSeries.isSimpleGroup_quotient` | Tau Ceti | theorem | `TauCeti/GroupTheory/CompositionSeries/Basic.lean`, line 204 | `thm:solvable-composition-factors` | Tau Ceti |  |
 | `TauCeti.GroupCompositionSeries.isSubnormal` | Tau Ceti | theorem | `TauCeti/GroupTheory/CompositionSeries/Basic.lean`, line 209 | `thm:solvable-composition-factors` | Tau Ceti |  |
@@ -13033,8 +13114,13 @@ group.
 | `TauCeti.MemBMO` | Tau Ceti | def | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation.lean`, line 217 | `def:bounded-mean-oscillation` | Tau Ceti |  |
 | `TauCeti.MetricSpace.ofRiemannianMetric` | Tau Ceti | def | `TauCeti/Geometry/Manifold/Riemannian/Distance.lean`, line 596 | `thm:riemannian-distance` | Tau Ceti |  |
 | `TauCeti.ModCat.isVonNeumannRegularCategory_iff_forall_flat` | Tau Ceti | theorem | `TauCeti/CategoryTheory/Preadditive/ModCat/VonNeumannRegular.lean`, line 126 | `thm:regular-characterisations` | Tau Ceti |  |
-| `TauCeti.ModularGroup.covolume_psl2zToPSL2RRange` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/LevelOne/Basic.lean`, line 120 | `ex:modular-group-domain` | Tau Ceti |  |
+| `TauCeti.ModularGroup.covolume_psl2zToPSL2RRange` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/LevelOne/Basic.lean`, line 120 | `ex:modular-group-domain`, `thm:least-coarea` | Tau Ceti |  |
+| `TauCeti.ModularGroup.cuspDatumInfty_width` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/LevelOne/Cusp.lean`, line 87 | `ex:modular-group-cusps` | Tau Ceti |  |
+| `TauCeti.ModularGroup.finsum_mem_ellipticOrbits_psl2zToPSL2RRange` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/LevelOne/Signature.lean`, line 116 | `cor:genus-modular-subgroups` | Tau Ceti |  |
+| `TauCeti.ModularGroup.genus_compactifiedQuotient` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/LevelOne/Signature.lean`, line 88 | `cor:genus-modular-subgroups` | Tau Ceti |  |
+| `TauCeti.ModularGroup.instUniqueCuspOrbit` | Tau Ceti | instance | `TauCeti/Analysis/Complex/Fuchsian/Compactification/LevelOne.lean`, line 96 | `cor:genus-modular-subgroups`, `ex:modular-group-cusps` | Tau Ceti |  |
 | `TauCeti.ModularGroup.isFundamentalDomain_fdo_psl2zToPSL2RRange` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/LevelOne/Basic.lean`, line 89 | `ex:modular-group-domain` | Tau Ceti |  |
+| `TauCeti.ModularGroup.limitSet_psl2zToPSL2RRange` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Arithmetic/NielsenCore.lean`, line 61 | `ex:limit-set-modular-group` | Tau Ceti |  |
 | `TauCeti.ModularGroup.modularEquiv` | Tau Ceti | def | `TauCeti/Analysis/Complex/Fuchsian/LevelOne/Triangle/Group.lean`, line 364 | `ex:modular-group-presentation` | Tau Ceti |  |
 | `TauCeti.ModularGroup.psl2zEquivCoprod` | Tau Ceti | def | `TauCeti/Analysis/Complex/Fuchsian/LevelOne/FreeProduct.lean`, line 69 | `ex:modular-group-presentation` | Tau Ceti |  |
 | `TauCeti.ModularGroup.triangleGroup_triangle` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/LevelOne/Triangle/Group.lean`, line 246 | `ex:modular-group-presentation` | Tau Ceti |  |
@@ -13283,6 +13369,7 @@ group.
 | `TauCeti.RelationalConfiguration.modelsOf` | Tau Ceti | def | `TauCeti/ModelTheory/RelationalConfiguration/ModelsOf.lean`, line 94 | `def:infinitary-logic` | Tau Ceti |  |
 | `TauCeti.RelationalConfiguration.not_analyticSet_wellOrderClass` | Tau Ceti | theorem | `TauCeti/ModelTheory/RelationalConfiguration/WellOrder.lean`, line 294 | `prop:lo-wo` | Tau Ceti |  |
 | `TauCeti.RelationalConfiguration.not_measurableSet_classIso_of_borelComplete` | Tau Ceti | theorem | `TauCeti/ModelTheory/RelationalConfiguration/NotBorel.lean`, line 101 | `thm:complete-analytic` | Tau Ceti |  |
+| `TauCeti.RiemannSurface.genus` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Cellular/EulerCharacteristic/Genus.lean`, line 105 | `def:fuchsian-signature` | Tau Ceti |  |
 | `TauCeti.RiemannianIsometry` | Tau Ceti | structure | `TauCeti/Geometry/Manifold/Riemannian/Isometry/Basic.lean`, line 48 | `def:riemannian-isometry` | Tau Ceti |  |
 | `TauCeti.RiemannianIsometry.measurePreserving_riemannianVolume` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/VolumeDensity/Isometry.lean`, line 331 | `prop:hyperbolic-volume`, `prop:riemannian-volume-invariance` | Tau Ceti |  |
 | `TauCeti.RiemannianIsometry.pathELength_comp` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Riemannian/Isometry/Basic.lean`, line 262 | `prop:riemannian-isometry-distance` | Tau Ceti |  |
@@ -13295,6 +13382,27 @@ group.
 | `TauCeti.Ring.mem_jacobson_mulOpposite_iff` | Tau Ceti | theorem | `TauCeti/RingTheory/Jacobson/MulOpposite.lean`, line 79 | `lem:nil-radical`, `thm:artinian-radical-nilpotent` | Tau Ceti |  |
 | `TauCeti.Ring.mem_jacobson_of_forall_isNilpotent_mul` | Tau Ceti | theorem | `TauCeti/RingTheory/Jacobson/Basic.lean`, line 120 | `lem:nil-radical`, `prop:algebraic-radical`, `thm:artinian-radical-nilpotent` | Tau Ceti |  |
 | `TauCeti.SeqLowerSemicontinuousOn` | Tau Ceti | def | `TauCeti/Topology/Semicontinuity/Sequences.lean`, line 70 | `def:weakly-lower-semicontinuous` | Tau Ceti |  |
+| `TauCeti.Subgroup.CuspDatum.coordinate_pow_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Cusp/WidthRatio.lean`, line 78 | `prop:cusp-coordinate` | Tau Ceti |  |
+| `TauCeti.Subgroup.CuspDatum.disjoint_smul_horodisc_horodisc` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Cusp/Horodisc.lean`, line 261 | `thm:cusp-horodiscs-disjoint` | Tau Ceti |  |
+| `TauCeti.Subgroup.CuspDatum.hasDerivAt_coordinate` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Cusp/Coordinate.lean`, line 272 | `prop:cusp-coordinate` | Tau Ceti |  |
+| `TauCeti.Subgroup.CuspDatum.horodisc` | Tau Ceti | def | `TauCeti/Analysis/Complex/Fuchsian/Cusp/Horodisc.lean`, line 94 | `def:cusp-width` | Tau Ceti |  |
+| `TauCeti.Subgroup.CuspDatum.iUnion_smul_horodiscStrip` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Cusp/Finite.lean`, line 88 | `prop:cusp-horodiscs` | Tau Ceti |  |
+| `TauCeti.Subgroup.CuspDatum.im_scaling_smul_smul_mul_im_scaling_smul_le` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Cusp/Horodisc.lean`, line 226 | `thm:cusp-horodiscs-disjoint` | Tau Ceti |  |
+| `TauCeti.Subgroup.CuspDatum.isOpenQuotientMap_qCoordinate` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Cusp/Coordinate.lean`, line 254 | `prop:cusp-coordinate` | Tau Ceti |  |
+| `TauCeti.Subgroup.CuspDatum.mdifferentiable_qCoordinate` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Cusp/Coordinate.lean`, line 264 | `prop:cusp-coordinate` | Tau Ceti |  |
+| `TauCeti.Subgroup.CuspDatum.mem_horodisc_iff_exists_dist_smul_lt` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Cusp/Horodisc.lean`, line 141 | `prop:cusp-horodiscs` | Tau Ceti |  |
+| `TauCeti.Subgroup.CuspDatum.mem_stabilizer_of_mem_horodisc_of_smul_mem_horodisc` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Cusp/Horodisc.lean`, line 276 | `thm:cusp-horodiscs-disjoint` | Tau Ceti |  |
+| `TauCeti.Subgroup.CuspDatum.norm_qCoordinate_lt_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Cusp/Coordinate.lean`, line 294 | `prop:cusp-coordinate` | Tau Ceti |  |
+| `TauCeti.Subgroup.CuspDatum.orbitRel_iff_qCoordinate_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Cusp/Coordinate.lean`, line 173 | `prop:cusp-coordinate` | Tau Ceti |  |
+| `TauCeti.Subgroup.CuspDatum.pairwise_disjoint_smul_horodiscStrip` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Cusp/Finite.lean`, line 128 | `thm:cusp-horodiscs-disjoint` | Tau Ceti |  |
+| `TauCeti.Subgroup.CuspDatum.qCoordinate` | Tau Ceti | def | `TauCeti/Analysis/Complex/Fuchsian/Cusp/Coordinate.lean`, line 150 | `prop:cusp-coordinate` | Tau Ceti |  |
+| `TauCeti.Subgroup.CuspDatum.quotientMk_eq_iff_qCoordinate_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Cusp/Quotient.lean`, line 59 | `prop:cusp-coordinate` | Tau Ceti |  |
+| `TauCeti.Subgroup.CuspDatum.sinh_half_dist_generator_zpow_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Cusp/Horodisc.lean`, line 132 | `prop:cusp-horodiscs` | Tau Ceti |  |
+| `TauCeti.Subgroup.CuspDatum.smul_horodisc_of_mem_stabilizer` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Cusp/Horodisc.lean`, line 124 | `prop:cusp-horodiscs` | Tau Ceti |  |
+| `TauCeti.Subgroup.CuspDatum.stabilizer_eq_bot_of_mem_horodisc` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Cusp/Horodisc.lean`, line 303 | `thm:cusp-horodiscs-disjoint` | Tau Ceti |  |
+| `TauCeti.Subgroup.CuspDatum.volume_horodiscStrip` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Cusp/Finite.lean`, line 115 | `prop:cusp-horodiscs` | Tau Ceti |  |
+| `TauCeti.Subgroup.CuspDatum.widthIndex_eq_relIndex` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Cusp/Tower.lean`, line 68 | `prop:cusps-finite-index` | Tau Ceti |  |
+| `TauCeti.Subgroup.CuspDatum.width_eq_widthIndex_mul` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Cusp/Tower.lean`, line 58 | `prop:cusps-finite-index` | Tau Ceti |  |
 | `TauCeti.SubharmonicOn` | Tau Ceti | structure | `TauCeti/Analysis/InnerProductSpace/Harmonic/Subharmonic.lean`, line 87 | `def:subharmonic-function` | Tau Ceti |  |
 | `TauCeti.SubharmonicOn.const_smul` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Harmonic/Subharmonic.lean`, line 197 | `prop:subharmonic-properties` | Tau Ceti |  |
 | `TauCeti.SubharmonicOn.le_of_forall_frontier_eventually_le` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Harmonic/Subharmonic.lean`, line 392 | `thm:subharmonic-maximum-principle` | Tau Ceti |  |
@@ -13345,11 +13453,15 @@ group.
 | `TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.disjoint_smul_interior_carrier_and_locallyFinite_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/SidePairing/HorodiscChart.lean`, line 312 | `thm:poincare-polygon` | Tau Ceti |  |
 | `TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.ellipticOrbitEquiv` | Tau Ceti | def | `TauCeti/Analysis/Complex/Fuchsian/Elliptic/Polygon.lean`, line 258 | `prop:fundamental-polygon-stabilisers` | Tau Ceti |  |
 | `TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.existsUnique_mem_side_map_smul_eq_self_of_pair_eq_self` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/SidePairing/Elliptic.lean`, line 112 | `prop:fundamental-polygon-stabilisers` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.exists_vertex_eq_inr_smul_of_isCuspPoint` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Compactification/Polygon.lean`, line 174 | `thm:cusps-ideal-vertices` | Tau Ceti |  |
 | `TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.exists_vertex_or_self_paired_side_of_stabilizer_ne_bot` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/SidePairing/Elliptic.lean`, line 268 | `prop:fundamental-polygon-stabilisers` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.idealVertexCycleEquiv` | Tau Ceti | def | `TauCeti/Analysis/Complex/Fuchsian/Cusp/VertexCycle.lean`, line 92 | `thm:cusps-ideal-vertices` | Tau Ceti |  |
 | `TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.isCofinite_of_isParabolic` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Polygon/Poincare.lean`, line 88 | `thm:poincare-polygon` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.isCuspPoint_of_vertex_eq_inr` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Compactification/Polygon.lean`, line 163 | `thm:cusps-ideal-vertices` | Tau Ceti |  |
 | `TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.isFundamentalDomain_carrier_of_isParabolic` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Polygon/Poincare.lean`, line 75 | `thm:poincare-polygon` | Tau Ceti |  |
 | `TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.isParabolic_cycleMap_of_locallyFinite` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/SidePairing/ParabolicCycle.lean`, line 175 | `prop:fundamental-polygon-cycles` | Tau Ceti |  |
 | `TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.map_stabilizer_eq_zpowers_cycleMap` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/SidePairing/Vertex/Stabilizer.lean`, line 274 | `prop:fundamental-polygon-cycles` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.natCard_cuspOrbit` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/Cusp/VertexCycle.lean`, line 118 | `thm:cusps-ideal-vertices` | Tau Ceti |  |
 | `TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.natCard_stabilizer_mul_cycleAngleSum` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/SidePairing/Vertex/Stabilizer.lean`, line 311 | `prop:dirichlet-angle-sums` | Tau Ceti |  |
 | `TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.next` | Tau Ceti | def | `TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/SidePairing/Basic.lean`, line 164 | `def:vertex-cycles` | Tau Ceti |  |
 | `TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.normalClosure_relatorsAt_cycleRepresentatives` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/SidePairing/Vertex/Presentation.lean`, line 193 | `thm:poincare-polygon` | Tau Ceti |  |
@@ -13369,6 +13481,7 @@ group.
 | `TauCeti.UpperHalfPlane.ConvexPolygon.exists_side_eq_dirichletFace` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/DirichletDomain/Polygon.lean`, line 130 | `prop:dirichlet-faces` | Tau Ceti |  |
 | `TauCeti.UpperHalfPlane.ConvexPolygon.exists_side_eq_dirichletFace_of_nontrivial` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/DirichletDomain/Polygon.lean`, line 113 | `prop:dirichlet-faces` | Tau Ceti |  |
 | `TauCeti.UpperHalfPlane.ConvexPolygon.frontier_carrier` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex/Sides.lean`, line 309 | `thm:convex-polygon-sides` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.ConvexPolygon.genus_compactifiedQuotient_triangleGroup` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/TriangleOrder/Genus.lean`, line 119 | `prop:triangle-group-signature` | Tau Ceti |  |
 | `TauCeti.UpperHalfPlane.ConvexPolygon.geodesicSegment_subset_carrier` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex.lean`, line 177 | `thm:convex-polygon-sides` | Tau Ceti |  |
 | `TauCeti.UpperHalfPlane.ConvexPolygon.interiorAngle` | Tau Ceti | def | `TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex.lean`, line 290 | `def:hyperbolic-convex-polygon` | Tau Ceti |  |
 | `TauCeti.UpperHalfPlane.ConvexPolygon.interiorAngle_eq_zero_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex.lean`, line 326 | `cor:ideal-polygons` | Tau Ceti |  |
@@ -13377,6 +13490,9 @@ group.
 | `TauCeti.UpperHalfPlane.ConvexPolygon.isCofinite_triangleGroup` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/TriangleOrder/Group.lean`, line 204 | `thm:triangle-groups` | Tau Ceti |  |
 | `TauCeti.UpperHalfPlane.ConvexPolygon.isCompact_carrier_diff_iUnion` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex/Truncation.lean`, line 199 | `prop:convex-polygon-truncation`, `thm:convex-polygon-sides`, `thm:half-plane-intersections` | Tau Ceti |  |
 | `TauCeti.UpperHalfPlane.ConvexPolygon.isParabolic_of_smul_eq_self_of_locallyFinite` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex/IdealVertex/Stabilizer.lean`, line 118 | `thm:dirichlet-ideal-vertices` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.ConvexPolygon.natCard_cuspOrbit_triangleGroup` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/TriangleOrder/Group.lean`, line 474 | `prop:triangle-group-signature` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.ConvexPolygon.natCard_ellipticOrbits_triangleGroup` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/TriangleOrder/Group.lean`, line 459 | `prop:triangle-group-signature` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.ConvexPolygon.natCard_stabilizer_of_doubleTriangle_of_eq_elliptic` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/TriangleOrder/Signature.lean`, line 262 | `prop:triangle-group-signature` | Tau Ceti |  |
 | `TauCeti.UpperHalfPlane.ConvexPolygon.nonempty_interior_carrier` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex/Sides.lean`, line 343 | `thm:convex-polygon-sides` | Tau Ceti |  |
 | `TauCeti.UpperHalfPlane.ConvexPolygon.side` | Tau Ceti | def | `TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex.lean`, line 242 | `def:hyperbolic-convex-polygon` | Tau Ceti |  |
 | `TauCeti.UpperHalfPlane.ConvexPolygon.sum_interiorAngle_lt` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex/GaussBonnet.lean`, line 243 | `cor:ideal-polygons`, `thm:gauss-bonnet-triangles` | Tau Ceti |  |
@@ -13757,6 +13873,7 @@ group.
 | `TauCeti.bmoSeminorm_le_two_mul_eLpNorm_top` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation.lean`, line 201 | `prop:bmo-properties` | Tau Ceti |  |
 | `TauCeti.bmoSeminorm_log_norm_le` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation/Log.lean`, line 261 | `ex:log-bmo` | Tau Ceti |  |
 | `TauCeti.card_classes_alternatingGroupFourClassData` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/CharacterTable/Dixon/ClassData/Alternating/Four.lean`, line 91 | `ex:alternating-group-four` | Tau Ceti |  |
+| `TauCeti.card_cuspOrbit_Gamma_two` | Tau Ceti | theorem | `TauCeti/NumberTheory/ModularForms/CongruenceSubgroups/Cusp/Gamma.lean`, line 125 | `ex:congruence-subgroup-cusps`, `ex:signatures-modular-subgroups` | Tau Ceti |  |
 | `TauCeti.card_frobeniusFixedSubfield` | Tau Ceti | theorem | `TauCeti/FieldTheory/Finite/SepClosedSubfield.lean`, line 124 | `ex:frobenius-not-closed` | Tau Ceti |  |
 | `TauCeti.centralizerAlgEquivEnd` | Tau Ceti | def | `TauCeti/Algebra/CentralSimple/Centralizer/Basic.lean`, line 250 | `thm:double-centraliser` | Tau Ceti |  |
 | `TauCeti.chartVolumeDensity` | Tau Ceti | def | `TauCeti/Geometry/Manifold/Riemannian/VolumeDensity/Basic.lean`, line 59 | `def:riemannian-volume` | Tau Ceti |  |
@@ -13779,6 +13896,9 @@ group.
 | `TauCeti.crossProductMatrix_apply` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/CrossProduct.lean`, line 144 | `ex:cross-product` | Tau Ceti |  |
 | `TauCeti.crossProductMatrix_cross` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/CrossProduct.lean`, line 175 | `ex:cross-product` | Tau Ceti |  |
 | `TauCeti.crossProductMatrix_mem_so` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Orthogonal/CrossProduct.lean`, line 127 | `ex:cross-product` | Tau Ceti |  |
+| `TauCeti.cuspDatumGamma0_width` | Tau Ceti | theorem | `TauCeti/NumberTheory/ModularForms/CongruenceSubgroups/Fuchsian.lean`, line 247 | `ex:congruence-subgroup-cusps` | Tau Ceti |  |
+| `TauCeti.cuspDatumInftyGamma_width` | Tau Ceti | theorem | `TauCeti/NumberTheory/ModularForms/CongruenceSubgroups/Fuchsian.lean`, line 162 | `ex:congruence-subgroup-cusps` | Tau Ceti |  |
+| `TauCeti.cuspWidthGamma0_def` | Tau Ceti | theorem | `TauCeti/NumberTheory/ModularForms/CongruenceSubgroups/Cusp/Width.lean`, line 73 | `ex:congruence-subgroup-cusps` | Tau Ceti |  |
 | `TauCeti.degree_toHomologicalOrientation_zpow_circle` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Cohomology/Shriek/Circle.lean`, line 68 | `ex:degree-spheres-tori` | Tau Ceti |  |
 | `TauCeti.deriv_deriv_nonneg_of_isLocalMin` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/DerivativeTest.lean`, line 116 | `thm:higher-derivative-test` | Tau Ceti |  |
 | `TauCeti.derivedLength` | Tau Ceti | def | `TauCeti/GroupTheory/Solvable/DerivedLength.lean`, line 62 | `def:solvable-group` | Tau Ceti |  |
@@ -13964,10 +14084,13 @@ group.
 | `TauCeti.isBarrier_norm_sub_rpow_mul_sub_exp` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Perron/ExteriorCone.lean`, line 228 | `thm:exterior-cone-barrier` | Tau Ceti |  |
 | `TauCeti.isBounded_roomsAndPassages` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/RoomsAndPassages.lean`, line 206 | `ex:rooms-and-passages` | Tau Ceti |  |
 | `TauCeti.isClosed_dirichletDomain` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/DirichletDomain/Basic.lean`, line 96 | `thm:dirichlet-domain-half-planes` | Tau Ceti |  |
+| `TauCeti.isClosed_thickPart` | Tau Ceti | theorem | `TauCeti/Topology/MetricSpace/ThickPart.lean`, line 56 | `thm:thick-part-compact` | Tau Ceti |  |
 | `TauCeti.isColimitCofanSingularHomology` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Singular/Additivity.lean`, line 206 | `prop:singular-homology-components` | Tau Ceti |  |
 | `TauCeti.isCompact_closure_of_comp_add_sub_of_unifTight` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/FrechetKolmogorov.lean`, line 350 | `thm:compactness-bochner-lp` | Tau Ceti |  |
 | `TauCeti.isCompact_toWeakSpace_minimizers_of_isBounded` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/DirectMethod.lean`, line 104 | `thm:direct-method` | Tau Ceti |  |
 | `TauCeti.isConnected_roomsAndPassages` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/RoomsAndPassages.lean`, line 212 | `ex:rooms-and-passages` | Tau Ceti |  |
+| `TauCeti.isCuspPoint_Gamma0_iff_rat` | Tau Ceti | theorem | `TauCeti/NumberTheory/ModularForms/CongruenceSubgroups/Fuchsian.lean`, line 79 | `ex:congruence-subgroup-cusps` | Tau Ceti |  |
+| `TauCeti.isCuspPoint_Gamma_iff_rat` | Tau Ceti | theorem | `TauCeti/NumberTheory/ModularForms/CongruenceSubgroups/Fuchsian.lean`, line 73 | `ex:congruence-subgroup-cusps` | Tau Ceti |  |
 | `TauCeti.isDeltaSystem_empty_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 114 | `prop:delta-system-basic` | Tau Ceti |  |
 | `TauCeti.isDeltaSystem_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 84 | `def:delta-system` | Tau Ceti |  |
 | `TauCeti.isEmpty_equiv_blockRepresentation` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/CharacterTable/BlockRepresentation.lean`, line 132 | `cor:group-algebra-closed` | Tau Ceti |  |
@@ -13978,6 +14101,8 @@ group.
 | `TauCeti.isIrreducible_blockRepresentation` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/CharacterTable/BlockRepresentation.lean`, line 115 | `cor:group-algebra-closed` | Tau Ceti |  |
 | `TauCeti.isIso_singularHomologyMap_compl_of_chart` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/Singular/LocalHomology/Basic.lean`, line 588 | `prop:local-homology-manifolds` | Tau Ceti |  |
 | `TauCeti.isKilling_baseChange_iff` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Killing/BaseChange.lean`, line 102 | `prop:trace-form` | Tau Ceti |  |
+| `TauCeti.isLeast_covolume` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/MinimalArea.lean`, line 181 | `thm:least-coarea` | Tau Ceti |  |
+| `TauCeti.isLeast_covolume_of_nonempty_cuspOrbit` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Fuchsian/MinimalArea.lean`, line 198 | `thm:least-coarea` | Tau Ceti |  |
 | `TauCeti.isLeast_hyperbolicLength` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/Hyperbolic/Length.lean`, line 712 | `thm:hyperbolic-least-length` | Tau Ceti |  |
 | `TauCeti.isLeftPerfectRing_tfae` | Tau Ceti | theorem | `TauCeti/CategoryTheory/Preadditive/ModCat/LeftPerfect/SingleObj.lean`, line 266 | `thm:semisimple-j-semisimple` | Tau Ceti |  |
 | `TauCeti.isLimitFanSingularCohomology` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Cohomology/Additivity/Basic.lean`, line 100 | `prop:singular-homology-components` | Tau Ceti |  |
@@ -14036,6 +14161,7 @@ group.
 | `TauCeti.mem_span_subgroupCharSum_one_iff` | Tau Ceti | theorem | `TauCeti/Algebra/MonoidAlgebra/SubgroupCharSum.lean`, line 161 | `lem:maschke-annihilator` | Tau Ceti |  |
 | `TauCeti.mem_unitDiscAut_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/UnitDisc/Automorphism/Group.lean`, line 134 | `thm:disc-automorphisms` | Tau Ceti |  |
 | `TauCeti.mem_unitDiscRotation_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/Conformal/UnitDisc/Automorphism/Group.lean`, line 226 | `thm:disc-automorphisms` | Tau Ceti |  |
+| `TauCeti.mul_card_cuspOrbit_Gamma` | Tau Ceti | theorem | `TauCeti/NumberTheory/ModularForms/CongruenceSubgroups/Cusp/Gamma.lean`, line 97 | `ex:congruence-subgroup-cusps` | Tau Ceti |  |
 | `TauCeti.mul_setIntegral_ball_le_mul_integral_toSphere_of_laplacian_nonneg` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Harmonic/MeanValue/Basic.lean`, line 547 | `thm:mean-value-property` | Tau Ceti |  |
 | `TauCeti.mycielski` | Tau Ceti | theorem | `TauCeti/Topology/Baire/Mycielski.lean`, line 166 | `thm:mycielski` | Tau Ceti |  |
 | `TauCeti.natCard_algEquiv_dvd_finrank` | Tau Ceti | theorem | `TauCeti/FieldTheory/Galois/FixedField.lean`, line 843 | `thm:galois-characterisations` | Tau Ceti |  |
@@ -14143,6 +14269,7 @@ group.
 | `TauCeti.smallSingularChainHomotopyEquiv` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Singular/Subdivision/Small/Equiv.lean`, line 91 | `thm:small-chains` | Tau Ceti |  |
 | `TauCeti.smallSingularHomologyIso` | Tau Ceti | def | `TauCeti/AlgebraicTopology/Singular/Subdivision/Small/Equiv.lean`, line 124 | `thm:small-chains` | Tau Ceti |  |
 | `TauCeti.smul_dirichletDomain` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Group/DirichletDomain/Basic.lean`, line 220 | `thm:dirichlet-domain-half-planes` | Tau Ceti |  |
+| `TauCeti.smul_mem_thickPart_iff` | Tau Ceti | theorem | `TauCeti/Topology/MetricSpace/ThickPart.lean`, line 65 | `def:thick-part` | Tau Ceti |  |
 | `TauCeti.soThreeEquiv` | Tau Ceti | def | `TauCeti/Algebra/Lie/Orthogonal/CrossProduct.lean`, line 140 | `ex:cross-product` | Tau Ceti |  |
 | `TauCeti.strictUpperTriangular` | Tau Ceti | def | `TauCeti/Algebra/Lie/GeneralLinear/Borel.lean`, line 199 | `ex:linear-lie-algebras` | Tau Ceti |  |
 | `TauCeti.strictUpperTriangularIdeal` | Tau Ceti | def | `TauCeti/Algebra/Lie/GeneralLinear/Borel.lean`, line 294 | `ex:linear-lie-algebras` | Tau Ceti |  |
@@ -14161,6 +14288,7 @@ group.
 | `TauCeti.tendsto_planarNewtonianKernel_convolution_sub_cocompact` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Planar/Potential.lean`, line 149 | `prop:newtonian-potential-infinity` | Tau Ceti |  |
 | `TauCeti.tendsto_powerMean_atTop_atBot` | Tau Ceti | theorem | `TauCeti/Analysis/MeanInequalities/PowerMean.lean`, line 555 | `thm:power-means` | Tau Ceti |  |
 | `TauCeti.tendsto_toWeakSpace_of_seqLowerSemicontinuousOn_of_unique_isMinOn` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/MinimizingSequence.lean`, line 226 | `thm:minimising-sequences` | Tau Ceti |  |
+| `TauCeti.thickPart` | Tau Ceti | def | `TauCeti/Topology/MetricSpace/ThickPart.lean`, line 43 | `def:thick-part` | Tau Ceti |  |
 | `TauCeti.toModuleEnd_moduleEnd_bijective_of_isGenerator` | Tau Ceti | theorem | `TauCeti/Algebra/Module/Generator.lean`, line 288 | `thm:rieffel` | Tau Ceti |  |
 | `TauCeti.traceBilinForm_isSymm` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/GeneralLinear/TraceForm.lean`, line 126 | `ex:bilinear-forms` | Tau Ceti |  |
 | `TauCeti.traceBilinForm_nondegenerate` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/GeneralLinear/TraceForm.lean`, line 131 | `ex:bilinear-forms` | Tau Ceti |  |
