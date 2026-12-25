@@ -486,7 +486,7 @@ thm:taylor-bound:
     match: partial
     note: >-
       A weaker form of item (1), with the constant C/n! in place of C/(n + 1)!, for x₀ < x and
-      functions of class C^{n+1} on the closed interval.
+      functions of class Cⁿ⁺¹ on the closed interval.
     checked: 2026-12-25
 
 thm:higher-derivative-test:

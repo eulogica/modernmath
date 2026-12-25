@@ -11,7 +11,7 @@ This page contains the following statements.
 * {prf:ref}`def-higher-derivatives` and {prf:ref}`def-taylor-polynomial`: higher derivatives and Taylor polynomials.
 * {prf:ref}`prop-taylor-polynomial-derivatives`: the derivatives of the Taylor polynomial, also with respect to the centre.
 * {prf:ref}`thm-taylor-peano`: the error is small of order $n$ if the function is $n$ times differentiable at the point.
-* {prf:ref}`thm-taylor-lagrange`: the remainder in the forms of Lagrange and of Cauchy, for real functions.
+* {prf:ref}`thm-taylor-lagrange`: Lagrange's form and Cauchy's form of the remainder, for real functions.
 * {prf:ref}`thm-taylor-bound`: a bound for the remainder, for functions with values in a normed space, and Taylor series.
 * {prf:ref}`thm-higher-derivative-test`: local extrema and higher derivatives.
 * {prf:ref}`ex-taylor`: the series of sine and logarithm, and a function that is not the sum of its Taylor series.
@@ -104,7 +104,7 @@ $m\le n$ and $d_m\ne0$, and $Q(t)/(t-x_0)^m$ tends to $d_m$ as $t\to x_0$. But $
 $Q(t)/(t-x_0)^m=(t-x_0)^{n-m}\,Q(t)/(t-x_0)^n$. This is a contradiction.
 :::
 
-:::{prf:theorem} Taylor's theorem with the remainders of Lagrange and Cauchy
+:::{prf:theorem} Taylor's theorem with Lagrange's remainder and Cauchy's remainder
 :label: thm-taylor-lagrange
 
 Let $n\ge0$, let $f\colon I\to\mathbb{R}$ be of class $C^n$, let $x_0\neq x$ be points of $I$, and let $f^{(n)}$ be differentiable at every

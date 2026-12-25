@@ -4,8 +4,8 @@
 A function on an interval is convex if its graph lies below each of its chords. This simple condition has strong consequences. A convex
 function is continuous in the interior of the interval, it has one-sided derivatives there, and it lies above its tangents. Convexity is
 also a source of inequalities: the value at a weighted mean is at most the weighted mean of the values. For example, the convexity
-of the exponential function shows that the geometric mean of positive numbers is at most their arithmetic mean, and this leads to the
-inequalities of Young, Hölder, and Minkowski.
+of the exponential function shows that the geometric mean of positive numbers is at most their arithmetic mean, and this leads to
+Young's inequality, Hölder's inequality, and Minkowski's inequality.
 
 This page contains the following statements.
 
@@ -16,8 +16,8 @@ This page contains the following statements.
 * {prf:ref}`prop-convex-elementary-functions`: the exponential function, the logarithm, and powers.
 * {prf:ref}`thm-jensen`: Jensen's inequality for finite weighted means.
 * {prf:ref}`thm-weighted-am-gm`: the inequality between the arithmetic and the geometric mean.
-* {prf:ref}`prop-young-inequality`, {prf:ref}`thm-hoelder-sums` and {prf:ref}`thm-minkowski-sums`: the inequalities of Young,
-  Hölder, and Minkowski for finite sums, with the cases of equality.
+* {prf:ref}`prop-young-inequality`, {prf:ref}`thm-hoelder-sums` and {prf:ref}`thm-minkowski-sums`: Young's inequality,
+  Hölder's inequality, and Minkowski's inequality for finite sums, with the cases of equality.
 * {prf:ref}`thm-power-means`: means with real exponents.
 * {prf:ref}`ex-convex-functions`: examples and counterexamples.
 
@@ -29,7 +29,7 @@ $$
 s_f(x,y)=\frac{f(y)-f(x)}{y-x}=s_f(y,x).
 $$
 
-The inequalities of Hölder and Minkowski for integrals are part of {prf:ref}`thm-lp-spaces`. For finite sums they are proved here, and the cases
+Hölder's inequality and Minkowski's inequality for integrals are part of {prf:ref}`thm-lp-spaces`. For finite sums they are proved here, and the cases
 of equality are determined.
 
 :::{prf:proposition} Slopes of convex functions

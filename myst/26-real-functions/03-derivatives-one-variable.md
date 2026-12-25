@@ -250,7 +250,7 @@ decreasing functions consider $-f$. A constant function is increasing and decrea
 :label: prop-exponential-logarithm-powers
 
 1. The function $\exp\colon\mathbb{R}\to\mathbb{R}$ is a strictly increasing bijection onto $(0,\infty)$, and $\exp'=\exp$.
-1. Its inverse function, the *logarithm* $\log\colon(0,\infty)\to\mathbb{R}$, is differentiable, with $\log'(y)=\frac1y$, and
+1. Its inverse function from $(0,\infty)$ to $\mathbb{R}$ is the *logarithm* $\log$. It is differentiable, with $\log'(y)=\frac1y$, and
    $\log(yz)=\log y+\log z$ for $y,z>0$.
 1. For $p\in\mathbb{R}$ and $y>0$ let $y^p=\exp(p\log y)$. For $p\in\mathbb{N}$ this is the product of $p$ factors $y$. We have
    $y^{p+q}=y^py^q$, $(y^p)^q=y^{pq}$, and $(yz)^p=y^pz^p$. The function $y\mapsto y^p$ on $(0,\infty)$ has the derivative $y\mapsto p\,y^{p-1}$. If $p>0$, then with $0^p=0$ it is
@@ -410,7 +410,7 @@ continuous derivative (Seventh lesson of {cite}`Cauchy1823`). In an addition at 
 for continuous derivatives, and applied it to quotients of the form $\frac00$ and to the remainder of Taylor's formula (Addition of {cite}`Cauchy1823`).
 
 Darboux proved in 1875, in a memoir on discontinuous functions, that a derivative takes every value between two of its values, although it need
-not be continuous. His proof considers the maximum of $f(x)-Mx$, as here (pp. 109–110 of {cite}`Darboux1875`).
+not be continuous. His proof, like the one here, considers an extreme value of $f(x)-Mx$ (pp. 109–110 of {cite}`Darboux1875`).
 
 The page follows the textbook of Rudin (Chapter 5 of {cite}`Rudin1976`), who treats functions on an interval $[a,b]$ and, in Theorem 5.19, functions with values in $\mathbb{R}^n$; the
 functions $\exp$, $\log$, $\sin$, and $\cos$ are treated in Chapter 8 of {cite}`Rudin1976`. The derivative of the inverse function is a theorem in the textbook of Beals
@@ -425,4 +425,4 @@ $f$ is differentiable with a given derivative. Derivatives relative to a subset,
 `derivWithin`. The theorems of this page are in the files
 `LocalExtr/Rolle.lean` by Yury Kudryashov and Anatole Dedecker, `MeanValue.lean` and `Deriv/MeanValue.lean` by Sébastien Gouëzel and Yury Kudryashov,
 `Darboux.lean` by Yury Kudryashov, `LHopital.lean` by Anatole Dedecker, and `FDeriv/Extend.lean` by Sébastien Gouëzel. There L'Hôpital's rule is proved for quotients of the form $\frac00$. The case (2) of
-{prf:ref}`thm-lhopital`, in which the denominator tends to $\pm\infty$, is not in Mathlib.
+{prf:ref}`thm-lhopital`, in which the denominator tends to $\pm\infty$, was not found in Mathlib.

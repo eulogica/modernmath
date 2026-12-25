@@ -100,10 +100,10 @@ $\|f(x+h)-f(x)-hv\|\le\varepsilon|h|$ means that the distance of the difference 
 (1) The left-hand sides of the inequalities in the definition are $0$.
 
 (2) The map $L(x,y)\colon(h,k)\mapsto b(h,y)+b(x,k)$ is linear with $\|L(x,y)\|\le2C\|(x,y)\|$, and it depends linearly on $(x,y)$. So $L$ is a bounded linear map from $X\times Y$ to
-$B(X\times Y,Z)$, and in particular it is continuous. For $(x',y')$ and $(x'',y'')$ in $X\times Y$ we have
+$B(X\times Y,Z)$, and in particular it is continuous. For $(x',y')$ and $(x'',y'')$ in $X\times Y$ let $h=x'-x''$ and $k=y'-y''$. Then
 
 $$
-b(x',y')-b(x'',y'')-L(x,y)(h,k)=b(h,y'-y)+b(x''-x,k)\qquad\text{with }h=x'-x''\text{ and }k=y'-y''.
+b(x',y')-b(x'',y'')-L(x,y)(h,k)=b(h,y'-y)+b(x''-x,k).
 $$
 
 If $(x',y')$ and $(x'',y'')$ have distance less than $\delta$ from $(x,y)$, the norm of this is at most $2C\delta\,\|(h,k)\|$. So $b$ is strictly differentiable at $(x,y)$
@@ -218,8 +218,8 @@ converse follows from (1).
 :::{prf:theorem} Partial derivatives
 :label: thm-partial-derivatives
 
-Let $X=X_1\times\dots\times X_n$ be a product of normed spaces and $f\colon W\to Y$ a map. For $z\in W$ the *partial derivative* $D_if(z)\in B(X_i,Y)$ is the derivative at $z_i$ of the map
-$t\mapsto f(z_1,\dots,z_{i-1},t,z_{i+1},\dots,z_n)$, if it exists. Let $x\in W$.
+Let $X=X_1\times\dots\times X_n$ be a product of normed spaces and $f\colon W\to Y$ a map. For $z\in W$ let $f_{z,i}$ be the map that takes $t\in X_i$ to the value of $f$ at the point $z$ with $z_i$ replaced by $t$, if this point belongs to $W$.
+The *partial derivative* $D_if(z)\in B(X_i,Y)$ is the derivative of $f_{z,i}$ at $z_i$, if it exists. Let $x\in W$.
 
 1. If $f$ is differentiable at $x$, then all partial derivatives $D_if(x)$ exist, and $Df(x)h=\sum_{i=1}^nD_if(x)h_i$ for $h=(h_1,\dots,h_n)\in X$.
 1. If $D_1f,\dots,D_nf$ exist at all points of a neighbourhood of $x$ and are continuous at $x$, then $f$ is strictly differentiable at $x$.
@@ -229,12 +229,12 @@ $t\mapsto f(z_1,\dots,z_{i-1},t,z_{i+1},\dots,z_n)$, if it exists. Let $x\in W$.
 :::{prf:proof}
 Let $\iota_i\colon X_i\to X$ be the inclusion of the $i$-th factor and $\pi_i\colon X\to X_i$ the projection.
 
-(1) The map in the definition of $D_if(x)$ is the composition of $f$ with $t\mapsto x+\iota_i(t-x_i)$, whose derivative is $\iota_i$. So $D_if(x)=Df(x)\circ\iota_i$ by {prf:ref}`thm-chain-rule-normed`. The
+(1) The map $f_{x,i}$ is the composition of $f$ with $t\mapsto x+\iota_i(t-x_i)$, whose derivative is $\iota_i$. So $D_if(x)=Df(x)\circ\iota_i$ by {prf:ref}`thm-chain-rule-normed`. The
 formula follows because $h=\sum_i\iota_i(h_i)$.
 
 (2) Let $\varepsilon>0$. There is $\delta>0$ such that the ball $B(x,\delta)$ is contained in $W$ and $D_if(z)$ exists with $\|D_if(z)-D_if(x)\|\le\varepsilon$ for all $i$ and $z\in B(x,\delta)$. Let $y,z\in B(x,\delta)$, and
 let $z^{(i)}=(y_1,\dots,y_i,z_{i+1},\dots,z_n)$ for $0\le i\le n$. These points belong to $B(x,\delta)$ because of the choice of the norm, and $z^{(i)}$ and $z^{(i-1)}$ differ only in the $i$-th coordinate. By
-{prf:ref}`thm-mean-value-inequality-normed`(3) for the function of the $i$-th coordinate alone,
+{prf:ref}`thm-mean-value-inequality-normed`(3) for the map $f_{w,i}$ with $w=z^{(i)}$,
 
 $$
 \|f(z^{(i)})-f(z^{(i-1)})-D_if(x)(y_i-z_i)\|\le\varepsilon\|y_i-z_i\|.
