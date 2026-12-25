@@ -283,24 +283,26 @@ $x\notin\mathfrak{p}^2$, because the polynomials in $(X^2,XZ,Z^2,XY-Z^2)$ have n
 
 The decomposition of ideals into primary ideals goes back to Lasker, who proved in 1905 that every
 ideal of forms with complex coefficients, a module in his terms, is the intersection of primary
-ideals and of an ideal whose forms have no common zero, and that the same holds for polynomials
-with integral coefficients (Satz VII and Satz XIII of {cite}`Lasker1905`). He used the theory of
-elimination, and his definition of a primary ideal contains a condition on the dimension of the
-set of its common zeros.
+ideals and of an ideal whose forms have no common zero, and that the same holds for forms with
+integral coefficients, where common zeros modulo a prime number are considered as well (Satz VII
+and Satz XIII of {cite}`Lasker1905`). He used the theory of elimination, and his definition of a
+primary ideal contains a condition on the dimension of the set of its common zeros.
 
 Noether showed in 1921 that the decomposition depends only on the condition that every ideal is
 finitely generated. In her paper the primary ideals are defined as in
 {prf:ref}`def-primary-ideal`, every ideal is an intersection of finitely many irreducible ideals,
 these are primary, and the prime ideals of the components and the isolated components are
 determined by the ideal (Sections 2, 4, 5, and 7 of {cite}`Noether1921`). The ideal $(X^2,XY)$ is
-an example in this paper. She names Lasker and Macaulay as her predecessors for polynomial rings
-(Introduction of {cite}`Noether1921`). In 1927 she gave a simpler proof that every ideal is an
-intersection of primary ideals (p. 27 and Section 6 of {cite}`Noether1927`).
+an example in this paper, which Noether owes to Hentzelt. She names Lasker and Macaulay as her
+predecessors for polynomial rings (Introduction of {cite}`Noether1921`). In 1927 she gave a
+simpler proof that every ideal is an intersection of primary ideals, which is due to Artin and
+also corrects an oversight in the first one (p. 27 and Section 6, pp. 45–48 of
+{cite}`Noether1927`).
 
-The text on this page follows the books of Jacobson (Section 7.13 of {cite}`Jacobson1989`),
-Matsumura (Section 6 of {cite}`Matsumura1986`), and Lang (Chapter X, Section 2 of
-{cite}`Lang2002`). Jacobson and Matsumura treat, more generally, submodules of a module in place
-of ideals.
+The text on this page follows the books of Atiyah and Macdonald (Chapter 4 of
+{cite}`AtiyahMacdonald1969`), Jacobson (Section 7.13 of {cite}`Jacobson1989`), Matsumura (Section
+6 of {cite}`Matsumura1986`), and Lang (Chapter X, Section 2 of {cite}`Lang2002`). Jacobson and
+Matsumura treat, more generally, submodules of a module in place of ideals.
 
 % formalisation-note
 

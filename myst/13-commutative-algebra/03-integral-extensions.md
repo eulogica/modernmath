@@ -16,7 +16,8 @@ This page contains integral elements and the integral closure of a ring in a lar
 ({prf:ref}`prop-integral-minimal-polynomial`); integral extensions of fields
 ({prf:ref}`lem-integral-extensions-of-fields`); the lying over and going up theorem and its consequence for chains of prime
 ideals ({prf:ref}`thm-lying-over` and {prf:ref}`cor-integral-chains`); the going down theorem
-({prf:ref}`thm-going-down`); and examples ({prf:ref}`ex-integral-extensions`).
+({prf:ref}`thm-going-down`) and an extension for which its conclusion fails ({prf:ref}`ex-going-down-fails`); and the integers of quadratic
+fields and a singular curve ({prf:ref}`ex-integral-extensions`).
 
 **Conventions.** On this page every ring is commutative with an identity element $1$, and a subring contains the identity
 element of the ring. The zero ring is allowed, and integral domains and fields are not zero. A polynomial is *monic* if its leading coefficient is $1$. For a
@@ -263,6 +264,22 @@ $T$. As $T$ contains $B\setminus\mathfrak{q}'$, we have $\mathfrak{q}\subseteq\m
 $\mathfrak{q}\cap A\subseteq\mathfrak{p}$, and the other inclusion holds because $\mathfrak{p}\subseteq\mathfrak{q}$.
 :::
 
+:::{prf:example} Failure of going down
+:label: ex-going-down-fails
+
+The hypothesis of {prf:ref}`thm-going-down` that $A$ is integrally closed cannot be omitted. Let $k$ be a field, let $P=k[X,Y,Z]$ and $B=P[U]/(U^2+ZU-XY)$, and let $x,y,z,u$ be the
+classes of the variables. Since the polynomial $U^2+ZU-XY$ in $U$ is monic, $B$ is a free $P$-module with the basis $1,u$, and we regard $P=k[x,y,z]$ as a subring of $B$. In particular $y$ is not a zero divisor in $B$, and $B$ is a subring of its
+ring of fractions with the powers of $y$ as denominators. There $x=(u^2+zu)/y$, so this ring is isomorphic to $k[Y,Y^{-1},Z,U]$, and $B$ is an integral domain.
+
+Let $A=k[x,y,z,xu]$. As $(xu)^2=x^2(xy-zu)=x^3y-xz\cdot xu$, the elements of $A$ are the $a+bxu$ with $a,b\in P$. The ring $B=A[u]$ is integral over $A$, by
+{prf:ref}`cor-integral-closure-is-a-ring`(1). The element $u=(xu)/x$ is in the field of fractions of $A$ and not in $A$, so $A$ is not integrally closed.
+
+The ideals $\mathfrak{q}=(y,u)$ and $\mathfrak{q}'=(x,y,z+u)$ of $B$ are prime, by {prf:ref}`prop-prime-ideal-quotients`(1), since $B/\mathfrak{q}\cong k[X,Z]$ and $B/\mathfrak{q}'\cong k[Z]$. An element $a+bxu$ of $A$ is in $\mathfrak{q}$ if and
+only if $a\in yP$, and it is in $\mathfrak{q}'$ if and only if $a\in xP+yP$. So $\mathfrak{q}$ and $\mathfrak{q}'$ lie over prime ideals $\mathfrak{p}\subseteq\mathfrak{p}'$ of $A$. Let $\mathfrak{r}$ be any prime ideal of $B$ that lies over
+$\mathfrak{p}$. It contains $y$ and $xu$ and does not contain $x$. So $u\in\mathfrak{r}$ and $\mathfrak{q}\subseteq\mathfrak{r}$, and {prf:ref}`thm-lying-over`(2) gives $\mathfrak{r}=\mathfrak{q}$. But $\mathfrak{q}$ is not contained in
+$\mathfrak{q}'$, because the class of $u$ in $B/\mathfrak{q}'$ corresponds to $-Z\neq0$. So no prime ideal of $B$ that is contained in $\mathfrak{q}'$ lies over $\mathfrak{p}$.
+:::
+
 :::{prf:example} Integers of quadratic fields and a singular curve
 :label: ex-integral-extensions
 
@@ -278,7 +295,8 @@ For instance $\mathbb{Z}[\sqrt{5}\,]$ is not integrally closed. In the ring $\ma
 distinct prime ideals that lie over $(5)$, since both have the quotient $\mathbb{Z}/5$; so the prime ideal in {prf:ref}`thm-lying-over`(3) need not be unique.
 
 Let $k$ be a field. The subring $A=k[T^2,T^3]$ of the polynomial ring $k[T]$ consists of the polynomials without a term of degree $1$. The element $T=T^3/T^2$ of its field of fractions is
-integral over $A$, being a root of $X^2-T^2$, and is not in $A$. So $A$ is not integrally closed. Its integral closure is $k[T]$, which is integral over $A$ and, as a unique factorisation domain, integrally closed.
+integral over $A$, being a root of $X^2-T^2$, and is not in $A$. So $A$ is not integrally closed. Its integral closure is $k[T]$: the ring $k[T]=A[T]$ is integral over $A$, by {prf:ref}`cor-integral-closure-is-a-ring`(1), and it is integrally closed, by
+{prf:ref}`prop-integrally-closed-domains`(1), since it is a unique factorisation domain.
 :::
 
 % history
@@ -288,22 +306,26 @@ finds algebraically independent forms, polynomials in the given ones, over which
 are integral (Section 1, p. 316 of {cite}`Hilbert1893Invariantensysteme`). Noether based her
 characterisation of the rings with unique factorisation of ideals, published in 1927, on a general
 theory of the elements of a ring that are integral over a subring, with finitely generated modules
-as the main tool (Section 1, pp. 29–30 of {cite}`Noether1927`).
+as the main tool (Section 1, pp. 29–34 of {cite}`Noether1927`).
 
 The relations between the prime ideals of an integral domain and those of an integral extension
 are due to Krull. In a paper of 1937 he proves the statements (2), (3), and (4) of
 {prf:ref}`thm-lying-over` for arbitrary integral domains (Section 1, Satz 1–Satz 3, p. 749 of
-{cite}`Krull1937`), and {prf:ref}`thm-going-down` for an integrally closed domain $A$, with the
-help of Galois theory (Section 2, Satz 6, pp. 753–754 of {cite}`Krull1937`). He adds that this
-last theorem fails in general when $A$ is not integrally closed, and that he had stated all four
-theorems before, for integrally closed domains, in his report on ideal theory (p. 748 of
-{cite}`Krull1937`). The proof of {prf:ref}`thm-going-down` given here, with minimal polynomials,
-is close to that in the book of Jacobson (Theorem 7.6 of {cite}`Jacobson1989`).
+{cite}`Krull1937`) and deduces (1) (p. 750 of {cite}`Krull1937`). He proves
+{prf:ref}`thm-going-down` with the help of Galois theory (Section 2, Satz 6, pp. 753–754 of
+{cite}`Krull1937`), after {prf:ref}`ex-going-down-fails`, which shows that its conclusion fails in
+general when $A$ is not integrally closed (Section 1, Satz 4, p. 751 of {cite}`Krull1937`). He
+adds that he had stated (2), (3), (4), and the going down theorem before, for integrally closed
+domains, in his report on ideal theory (p. 748 of {cite}`Krull1937`). The proof of
+{prf:ref}`thm-going-down` given here, with minimal polynomials, is close to that in the book of
+Jacobson (Theorem 7.6 of {cite}`Jacobson1989`).
 
 The text on this page follows this book (Sections 7.6 and 7.7 of {cite}`Jacobson1989`) and those
 of Matsumura (Section 9 of {cite}`Matsumura1986`) and Lang (Chapter VII, Section 1 of
-{cite}`Lang2002`). The integers of quadratic fields are treated in the book of Neukirch (Chapter
-I, Section 2 of {cite}`Neukirch1999`).
+{cite}`Lang2002`). Part (3) of {prf:ref}`prop-integrally-closed-domains` is in the book of Atiyah
+and Macdonald (Proposition 5.13, p. 63 of {cite}`AtiyahMacdonald1969`), and the result on the
+integers of quadratic fields is an exercise in that of Matsumura (Exercise 9.7, p. 69 of
+{cite}`Matsumura1986`).
 
 % formalisation-note
 

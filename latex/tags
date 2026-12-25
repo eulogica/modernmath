@@ -9549,3 +9549,4 @@ N025 cor:nullstellensatz-correspondence
 N026 def:jacobson-ring
 N027 thm:nullstellensatz-jacobson-rings
 N028 ex:nullstellensatz
+N029 ex:going-down-fails
