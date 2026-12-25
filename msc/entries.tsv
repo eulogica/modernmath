@@ -201,6 +201,9 @@ stem	primary	secondary	note
 17-nonassociative-rings/02-solvable-and-nilpotent-lie-algebras	17B30	17B05 17B10	theorems of Engel and Lie
 17-nonassociative-rings/03-killing-form-and-semisimple-lie-algebras	17B20	17B05 17B40 17B50	Cartan's criteria; derivations (17B40); characteristic p (17B50)
 17-nonassociative-rings/04-universal-enveloping-algebras	17B35	16S30 17B10	Poincaré-Birkhoff-Witt theorem
+17-nonassociative-rings/05-root-systems	17B22	20F55 15A63	coroots, Weyl groups (20F55), the invariant bilinear form (15A63), root pairings
+17-nonassociative-rings/06-bases-of-root-systems	17B22	20F55	simple and positive roots, the length on the Weyl group, dominant vectors
+17-nonassociative-rings/07-cartan-matrices	17B22	20F55	isomorphism, decomposition into irreducible root systems, lengths of roots
 18-category-theory/01-categories	18A05	18A20	
 18-category-theory/02-functors	18A22	18A05	
 18-category-theory/03-natural-transformations	18A23	18A25	
@@ -248,6 +251,8 @@ stem	primary	secondary	note
 20-group-theory/24-solvable-groups	20F16	20D10 20E15 20F14	derived series, composition series, the Jordan-Hölder theorem
 20-group-theory/25-nilpotent-groups	20F18	20D15 20D25 20F14	central series, finite nilpotent groups, the Frattini subgroup
 20-group-theory/26-primitive-groups	20B15	20B35 20D06 20B20 20E32	blocks, Iwasawa's criterion, simplicity of the alternating groups
+20-group-theory/27-coxeter-groups	20F55	20F05 20F10	length, exchange property, braid moves, the word problem (20F10), parabolic subgroups
+20-group-theory/28-geometric-representation-of-coxeter-groups	20F55	51F15 20C15	the canonical bilinear form, roots, finite Coxeter groups, reflection groups (51F15)
 22-topological-groups/01-topological-groups	22A05	54H11	
 22-topological-groups/02-subgroups-quotients-products	22A05	54H11	
 22-topological-groups/03-separation	22A05	54H11 54D10	

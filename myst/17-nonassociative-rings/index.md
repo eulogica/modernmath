@@ -1,12 +1,12 @@
 ---
-description: "Lie algebras: ideals, modules, and derivations, solvable and nilpotent Lie algebras, the Killing form and semisimple Lie algebras, and enveloping algebras."
+description: "Lie algebras: ideals and modules, solvable and semisimple Lie algebras, the Killing form, and enveloping algebras; root systems, Weyl groups, and Cartan matrices."
 ---
 
 (sec-about-nonassociative-rings)=
 # Nonassociative rings and algebras
 
 This area of [ModernMath](#sec-modernmath) is the area 17-XX of MSC2020, the Mathematics
-Subject Classification. Its pages treat Lie algebras over fields and over commutative rings. Permanent
+Subject Classification. Its pages treat Lie algebras over fields and over commutative rings, and root systems with their Weyl groups. Permanent
 tags assigned in this area begin with Q.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on the
@@ -15,8 +15,10 @@ Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes;
 subjects. *17Bxx Lie algebras and Lie superalgebras* treats [Lie algebras with their ideals,
 modules, and derivations](#sec-lie-algebras), [solvable and nilpotent Lie algebras with
 Engel's theorem and Lie's theorem](#sec-solvable-lie-algebras), [the Killing form, Cartan's criteria,
-and semisimple Lie algebras](#sec-semisimple-lie-algebras), and [universal enveloping algebras
-with the Poincaré–Birkhoff–Witt theorem](#sec-enveloping-algebras-lie).
+and semisimple Lie algebras](#sec-semisimple-lie-algebras), [universal enveloping algebras
+with the Poincaré–Birkhoff–Witt theorem](#sec-enveloping-algebras-lie), and then [root systems and their Weyl
+groups](#sec-root-systems-weyl-groups), [bases and positive roots](#sec-bases-of-root-systems), and [Cartan matrices and irreducible
+root systems](#sec-cartan-matrices-root-systems).
 
 A module over a Lie algebra is a module over its universal enveloping algebra, which is an associative
 algebra. So the pages use the area [Associative rings and algebras](#sec-about-associative-rings), above all [simple modules](#sec-semisimple-modules)
@@ -25,13 +27,18 @@ its solvable ideals, plays the part of [the Jacobson radical](#sec-jacobson-radi
 In finite dimension over a field it is the largest solvable ideal
 ({prf:ref}`prop-lie-radical`).
 
+The pages on root systems use only linear algebra and do not depend on the pages on Lie algebras. The Weyl group of a root system is a Coxeter group. So these pages
+belong together with the pages on [Coxeter groups](#sec-coxeter-groups) and on [their geometric representation](#sec-geometric-representation-coxeter-groups)
+in the area [Group theory and generalizations](#sec-about-group-theory).
+
 **Conventions.** $R$ is a commutative ring with $1$, and $K$ is a field. Associative algebras have
 an identity element, and homomorphisms of associative algebras preserve it. Lie algebras are defined over $R$, and they may
 have infinite dimension; every result states what it assumes of the dimension and of the
 characteristic of $K$, and whether $K$ is algebraically closed. A simple Lie algebra is not abelian. A Lie algebra is semisimple if it
 is the direct sum of ideals that are simple Lie algebras; in particular, the zero Lie algebra is semisimple. In finite dimension over a
 field of characteristic $0$, a Lie algebra is semisimple if and only if its radical is zero, and
-{prf:ref}`rem-lie-semisimple-terminology` compares the two conditions in general.
+{prf:ref}`rem-lie-semisimple-terminology` compares the two conditions in general. Root systems are finite subsets of a vector space over a field of characteristic $0$.
+They satisfy the integrality condition, but they need not be reduced.
 
 ```{toctree}
 :maxdepth: 1
@@ -48,7 +55,8 @@ great majority of the classical results on the structure of Lie algebras remain 
 Chapters I to III, part IV). Kaplansky points out that the structure theory of Lie
 algebras preceded the analogous theory of associative algebras {cite:p}`Kaplansky1963Lie` (pp. 121–122). The histories of the pages give the details.
 
-The pages follow the books of Bourbaki {cite:p}`BourbakiLie1` and Serre {cite:p}`Serre1987Lie`.
+The pages on Lie algebras follow the books of Bourbaki {cite:p}`BourbakiLie1` and Serre {cite:p}`Serre1987Lie`. The pages on root systems follow the later chapters of Bourbaki
+{cite:p}`BourbakiLie2002` and the books of Serre {cite:p}`Serre1987Lie` and Humphreys {cite:p}`Humphreys1990`.
 
 % formalisation-note
 

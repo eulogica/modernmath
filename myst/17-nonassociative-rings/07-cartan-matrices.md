@@ -32,7 +32,7 @@ Let $\Delta$ be a base of a root system $\Phi$. The *Cartan matrix* of $\Phi$ wi
 respect to $\Delta$ has the elements of $\Delta$ as its vertices. Two different vertices $\alpha$ and $\beta$ are joined by $\langle\alpha,\beta^\vee\rangle\langle\beta,\alpha^\vee\rangle$ edges. If this number is greater than $1$, then an arrow on the edges points to $\beta$ in the case $\langle\beta,\alpha^\vee\rangle=-1$, that is, to the shorter of the two roots.
 :::
 
-The arrow is well defined, because by {prf:ref}`thm-two-roots` the product of the two integers is $0$, $1$, $2$, or $3$, and because $B_\Phi(\beta,\beta)/B_\Phi(\alpha,\alpha)=\langle\beta,\alpha^\vee\rangle/\langle\alpha,\beta^\vee\rangle$. So the Dynkin diagram and the Cartan matrix determine each other. The transposed matrix is also called the Cartan matrix in the literature.
+The arrow is well defined, because by {prf:ref}`thm-two-roots` the product of the two integers is $0$, $1$, $2$, or $3$, and because $B_\Phi(\beta,\beta)/B_\Phi(\alpha,\alpha)=\langle\beta,\alpha^\vee\rangle/\langle\alpha,\beta^\vee\rangle$. So the Dynkin diagram and the Cartan matrix determine each other. With the other usual convention the Cartan matrix is the transpose of this one.
 
 :::{prf:proposition} Properties of the Cartan matrix
 :label: prop-root-system-cartan-matrix
