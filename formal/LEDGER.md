@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 10175 | 844 | 0 | 11019 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 10198 | 844 | 0 | 11042 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -1122,6 +1122,7 @@ group.
 | `ConnectedComponents.totallyDisconnectedSpace` | Mathlib | instance | `Mathlib/Topology/Connected/TotallyDisconnected.lean`, line 288 | `thm:space-of-components` | Mathlib |  |
 | `ConnectedSpace` | Mathlib | class | `Mathlib/Topology/Connected/Basic.lean`, line 702 | `def:connected-space` | Mathlib |  |
 | `ConnectedSpace.neBot_nhdsWithin_compl_of_nontrivial_of_t1space` | Mathlib | instance | `Mathlib/Topology/Separation/Connected.lean`, line 48 | `prop:connected-t1` | Mathlib |  |
+| `ContDiffAt.exists_forall_mem_closedBall_exists_eq_forall_mem_Ioo_hasDerivAt₀` | Mathlib | theorem | `Mathlib/Analysis/ODE/ExistUnique.lean`, line 157 | `cor:picard-cont-diff` | Mathlib |  |
 | `ContextFreeGrammar` | Mathlib | structure | `Mathlib/Computability/ContextFreeGrammar.lean`, line 57 | `def:context-free-grammar` | Mathlib |  |
 | `ContextFreeGrammar.Derives` | Mathlib | abbrev | `Mathlib/Computability/ContextFreeGrammar.lean`, line 140 | `def:context-free-grammar` | Mathlib |  |
 | `ContextFreeGrammar.Derives.append_left` | Mathlib | lemma | `Mathlib/Computability/ContextFreeGrammar.lean`, line 215 | `prop:context-free-derivations` | Mathlib |  |
@@ -3675,6 +3676,9 @@ group.
 | `IsIdempotentElem.finite_spectrum` | Mathlib | lemma | `Mathlib/FieldTheory/IsAlgClosed/Spectrum.lean`, line 170 | `cor:algebraic-spectrum` | Mathlib |  |
 | `IsIdempotentElem.quasispectrum_subset` | Mathlib | theorem | `Mathlib/FieldTheory/IsAlgClosed/Spectrum.lean`, line 176 | `prop:quasi-spectrum-rules` | Mathlib |  |
 | `IsIdempotentElem.spectrum_subset` | Mathlib | theorem | `Mathlib/FieldTheory/IsAlgClosed/Spectrum.lean`, line 163 | `cor:algebraic-spectrum` | Mathlib |  |
+| `IsIntegralCurve` | Mathlib | def | `Mathlib/Analysis/ODE/Basic.lean`, line 54 | `def:integral-curve` | Mathlib |  |
+| `IsIntegralCurveAt` | Mathlib | def | `Mathlib/Analysis/ODE/Basic.lean`, line 49 | `def:integral-curve` | Mathlib |  |
+| `IsIntegralCurveOn` | Mathlib | def | `Mathlib/Analysis/ODE/Basic.lean`, line 44 | `def:integral-curve` | Mathlib |  |
 | `IsIrreducible` | Mathlib | def | `Mathlib/Topology/Irreducible.lean`, line 48 | `def:irreducible-space` | Mathlib |  |
 | `IsIrreducible.image` | Mathlib | theorem | `Mathlib/Topology/Irreducible.lean`, line 223 | `prop:irreducible-images` | Mathlib |  |
 | `IsIrreducible.isConnected` | Mathlib | theorem | `Mathlib/Topology/Connected/Basic.lean`, line 67 | `prop:irreducible-criteria` | Mathlib |  |
@@ -3877,6 +3881,9 @@ group.
 | `IsPathConnected.subset_pathComponent` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 499 | `prop:path-components` | Mathlib |  |
 | `IsPathConnected.union` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 523 | `prop:path-connected-spaces` | Mathlib |  |
 | `IsPiSystem` | Mathlib | def | `Mathlib/MeasureTheory/PiSystem.lean`, line 73 | `def:pi-lambda-systems` | Mathlib |  |
+| `IsPicardLindelof.exists_eq_forall_mem_Icc_hasDerivWithinAt` | Mathlib | theorem | `Mathlib/Analysis/ODE/ExistUnique.lean`, line 57 | `thm:picard-lindelof` | Mathlib |  |
+| `IsPicardLindelof.exists_forall_mem_closedBall_eq_hasDerivWithinAt_lipschitzOnWith` | Mathlib | theorem | `Mathlib/Analysis/ODE/ExistUnique.lean`, line 79 | `thm:picard-flow-lipschitz` | Mathlib |  |
+| `IsPicardLindelof.of_contDiffAt_one` | Mathlib | lemma | `Mathlib/Analysis/ODE/PicardLindelof.lean`, line 676 | `cor:picard-cont-diff` | Mathlib |  |
 | `IsPoly` | Mathlib | inductive | `Mathlib/NumberTheory/Dioph.lean`, line 80 | `def:diophantine-set` | Mathlib |  |
 | `IsPreconnected` | Mathlib | def | `Mathlib/Topology/Connected/Basic.lean`, line 50 | `def:connected-space` | Mathlib |  |
 | `IsPreconnected.closure` | Mathlib | theorem | `Mathlib/Topology/Connected/Basic.lean`, line 282 | `prop:connected-closure` | Mathlib |  |
@@ -4399,6 +4406,16 @@ group.
 | `LinearPMap.sup` | Mathlib | def | `Mathlib/LinearAlgebra/LinearPMap.lean`, line 343 | `prop:extension-order` | Mathlib |  |
 | `LinearPMap.sup_apply` | Mathlib | theorem | `Mathlib/LinearAlgebra/LinearPMap.lean`, line 353 | `prop:extension-order` | Mathlib |  |
 | `LinearPMap.sup_le` | Mathlib | theorem | `Mathlib/LinearAlgebra/LinearPMap.lean`, line 372 | `prop:extension-order` | Mathlib |  |
+| `LinearRecurrence` | Mathlib | structure | `Mathlib/Algebra/LinearRecurrence.lean`, line 51 | `def:linear-recurrence` | Mathlib |  |
+| `LinearRecurrence.IsSolution` | Mathlib | def | `Mathlib/Algebra/LinearRecurrence.lean`, line 68 | `def:linear-recurrence-solution` | Mathlib |  |
+| `LinearRecurrence.charPoly` | Mathlib | def | `Mathlib/Algebra/LinearRecurrence.lean`, line 205 | `def:characteristic-polynomial` | Mathlib |  |
+| `LinearRecurrence.eq_mk_of_is_sol_of_eq_init'` | Mathlib | theorem | `Mathlib/Algebra/LinearRecurrence.lean`, line 110 | `thm:linear-recurrence-unique` | Mathlib |  |
+| `LinearRecurrence.geom_sol_iff_root_charPoly` | Mathlib | theorem | `Mathlib/Algebra/LinearRecurrence.lean`, line 225 | `thm:geometric-solution-root` | Mathlib |  |
+| `LinearRecurrence.is_sol_mkSol` | Mathlib | theorem | `Mathlib/Algebra/LinearRecurrence.lean`, line 82 | `thm:linear-recurrence-unique` | Mathlib |  |
+| `LinearRecurrence.mkSol` | Mathlib | def | `Mathlib/Algebra/LinearRecurrence.lean`, line 73 | `thm:linear-recurrence-unique` | Mathlib |  |
+| `LinearRecurrence.mkSol_eq_init` | Mathlib | theorem | `Mathlib/Algebra/LinearRecurrence.lean`, line 88 | `thm:linear-recurrence-unique` | Mathlib |  |
+| `LinearRecurrence.solSpace` | Mathlib | def | `Mathlib/Algebra/LinearRecurrence.lean`, line 115 | `thm:linear-recurrence-dimension` | Mathlib |  |
+| `LinearRecurrence.toInit` | Mathlib | def | `Mathlib/Algebra/LinearRecurrence.lean`, line 128 | `thm:linear-recurrence-dimension` | Mathlib |  |
 | `LipschitzOnWith` | Mathlib | def | `Mathlib/Topology/EMetricSpace/Lipschitz.lean`, line 63 | `def:lipschitz-map` | Mathlib |  |
 | `LipschitzOnWith.closure` | Mathlib | lemma | `Mathlib/Topology/Instances/ENNReal/Lemmas.lean`, line 678 | `prop:extended-distance`, `prop:lipschitz-maps` | Mathlib |  |
 | `LipschitzOnWith.coordinate` | Mathlib | theorem | `Mathlib/Analysis/Normed/Lp/lpSpace.lean`, line 1398 | `prop:lipschitz-into-sums` | Mathlib |  |
@@ -5457,6 +5474,7 @@ group.
 | `Numbering.card_prefixed` | Mathlib | lemma | `Mathlib/Combinatorics/KatonaCircle.lean`, line 111 | `prop:numbering-prefixes` | Mathlib |  |
 | `Numbering.dens_prefixed` | Mathlib | lemma | `Mathlib/Combinatorics/KatonaCircle.lean`, line 115 | `prop:numbering-prefixes` | Mathlib |  |
 | `Numbering.disjoint_prefixed_prefixed` | Mathlib | lemma | `Mathlib/Combinatorics/KatonaCircle.lean`, line 119 | `prop:numbering-prefixes` | Mathlib |  |
+| `ODE_solution_unique` | Mathlib | theorem | `Mathlib/Analysis/ODE/ExistUnique.lean`, line 327 | `thm:ode-uniqueness` | Mathlib |  |
 | `ONote` | Mathlib | inductive | `Mathlib/SetTheory/Ordinal/Notation.lean`, line 41 | `def:ordinal-notation` | Mathlib |  |
 | `ONote.FundamentalSequenceProp` | Mathlib | def | `Mathlib/SetTheory/Ordinal/Notation.lean`, line 967 | `thm:fundamental-sequence-cantor` | Mathlib |  |
 | `ONote.NF` | Mathlib | class | `Mathlib/SetTheory/Ordinal/Notation.lean`, line 193 | `def:ordinal-notation` | Mathlib |  |
@@ -9314,6 +9332,9 @@ group.
 | `genericPoints.component_surjective` | Mathlib | lemma | `Mathlib/Topology/Sober.lean`, line 322 | `prop:generic-points-components` | Mathlib |  |
 | `genericPoints.equiv` | Mathlib | def | `Mathlib/Topology/Sober.lean`, line 331 | `prop:generic-points-components` | Mathlib |  |
 | `geom_series_eq_inverse` | Mathlib | theorem | `Mathlib/Analysis/SpecificLimits/Normed.lean`, line 478 | `prop:neumann-series` | Mathlib |  |
+| `gronwallBound` | Mathlib | def | `Mathlib/Analysis/ODE/Gronwall.lean`, line 43 | `def:gronwall-bound` | Mathlib |  |
+| `gronwallBound_x0` | Mathlib | theorem | `Mathlib/Analysis/ODE/Gronwall.lean`, line 72 | `def:gronwall-bound` | Mathlib |  |
+| `gronwallBound_ε0` | Mathlib | theorem | `Mathlib/Analysis/ODE/Gronwall.lean`, line 78 | `def:gronwall-bound` | Mathlib |  |
 | `groupCohomology` | Mathlib | def | `Mathlib/RepresentationTheory/Homological/GroupCohomology/Basic.lean`, line 181 | `def:group-homology` | Mathlib |  |
 | `groupCohomology.H0Iso` | Mathlib | def | `Mathlib/RepresentationTheory/Homological/GroupCohomology/LowDegree.lean`, line 911 | `prop:group-homology-degree-zero` | Mathlib |  |
 | `groupCohomology.H1Iso` | Mathlib | def | `Mathlib/RepresentationTheory/Homological/GroupCohomology/LowDegree.lean`, line 963 | `thm:group-homology-degree-one` | Mathlib |  |
@@ -9701,6 +9722,7 @@ group.
 | `le_algebraMap_iff_spectrum_le` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean`, line 1059 | `cor:spectral-bounds` | Mathlib |  |
 | `le_compl_compl` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 666 | `prop:pseudocomplement-rules` | Mathlib |  |
 | `le_compl_iff_disjoint_right` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 572 | `prop:heyting-adjunction` | Mathlib |  |
+| `le_gronwallBound_of_liminf_deriv_right_le` | Mathlib | theorem | `Mathlib/Analysis/ODE/Gronwall.lean`, line 112 | `lem:gronwall-scalar` | Mathlib |  |
 | `le_himp` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 206 | `prop:implication-rules` | Mathlib |  |
 | `le_himp_iff` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 193 | `def:heyting-algebra`, `prop:heyting-adjunction` | Mathlib |  |
 | `le_iff_nhds` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 672 | `prop:finer-topology` | Mathlib |  |
@@ -9899,6 +9921,7 @@ group.
 | `norm_eq_iInf_iff_real_inner_le_zero` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/Minimal.lean`, line 145 | `thm:closed-convex-projection` | Mathlib |  |
 | `norm_inner_eq_norm_tfae` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Basic.lean`, line 729 | `prop:cauchy-schwarz` | Mathlib |  |
 | `norm_inner_le_norm` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Basic.lean`, line 454 | `prop:cauchy-schwarz` | Mathlib |  |
+| `norm_le_gronwallBound_of_norm_deriv_right_le` | Mathlib | theorem | `Mathlib/Analysis/ODE/Gronwall.lean`, line 134 | `thm:gronwall` | Mathlib |  |
 | `norm_pow_le_mul_pow_of_gelfandRadius_lt` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean`, line 131 | `thm:gelfand-radius-limit` | Mathlib |  |
 | `norm_sub_sq` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Basic.lean`, line 429 | `prop:polarization` | Mathlib |  |
 | `norm_withSeminorms` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/WithSeminorms.lean`, line 586 | `ex:locally-convex-spaces`, `prop:seminorm-topology` | Mathlib |  |

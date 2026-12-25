@@ -14406,6 +14406,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContDiffAt.exists_forall_mem_closedBall_exists_eq_forall_mem_Ioo_hasDerivAt₀",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/ODE/ExistUnique.lean",
+  "kind": "theorem",
+  "line": 157,
+  "labels": [
+   "cor:picard-cont-diff"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContextFreeGrammar",
   "source": "mathlib",
   "file": "Mathlib/Computability/ContextFreeGrammar.lean",
@@ -47734,6 +47747,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsIntegralCurve",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/ODE/Basic.lean",
+  "kind": "def",
+  "line": 54,
+  "labels": [
+   "def:integral-curve"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsIntegralCurveAt",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/ODE/Basic.lean",
+  "kind": "def",
+  "line": 49,
+  "labels": [
+   "def:integral-curve"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsIntegralCurveOn",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/ODE/Basic.lean",
+  "kind": "def",
+  "line": 44,
+  "labels": [
+   "def:integral-curve"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsIrreducible",
   "source": "mathlib",
   "file": "Mathlib/Topology/Irreducible.lean",
@@ -50363,6 +50415,45 @@
   "line": 73,
   "labels": [
    "def:pi-lambda-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPicardLindelof.exists_eq_forall_mem_Icc_hasDerivWithinAt",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/ODE/ExistUnique.lean",
+  "kind": "theorem",
+  "line": 57,
+  "labels": [
+   "thm:picard-lindelof"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPicardLindelof.exists_forall_mem_closedBall_eq_hasDerivWithinAt_lipschitzOnWith",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/ODE/ExistUnique.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "thm:picard-flow-lipschitz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPicardLindelof.of_contDiffAt_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/ODE/PicardLindelof.lean",
+  "kind": "lemma",
+  "line": 676,
+  "labels": [
+   "cor:picard-cont-diff"
   ],
   "sha256": null,
   "group": 2,
@@ -57207,6 +57298,136 @@
   "line": 372,
   "labels": [
    "prop:extension-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearRecurrence",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/LinearRecurrence.lean",
+  "kind": "structure",
+  "line": 51,
+  "labels": [
+   "def:linear-recurrence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearRecurrence.IsSolution",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/LinearRecurrence.lean",
+  "kind": "def",
+  "line": 68,
+  "labels": [
+   "def:linear-recurrence-solution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearRecurrence.charPoly",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/LinearRecurrence.lean",
+  "kind": "def",
+  "line": 205,
+  "labels": [
+   "def:characteristic-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearRecurrence.eq_mk_of_is_sol_of_eq_init'",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/LinearRecurrence.lean",
+  "kind": "theorem",
+  "line": 110,
+  "labels": [
+   "thm:linear-recurrence-unique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearRecurrence.geom_sol_iff_root_charPoly",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/LinearRecurrence.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "thm:geometric-solution-root"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearRecurrence.is_sol_mkSol",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/LinearRecurrence.lean",
+  "kind": "theorem",
+  "line": 82,
+  "labels": [
+   "thm:linear-recurrence-unique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearRecurrence.mkSol",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/LinearRecurrence.lean",
+  "kind": "def",
+  "line": 73,
+  "labels": [
+   "thm:linear-recurrence-unique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearRecurrence.mkSol_eq_init",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/LinearRecurrence.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "thm:linear-recurrence-unique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearRecurrence.solSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/LinearRecurrence.lean",
+  "kind": "def",
+  "line": 115,
+  "labels": [
+   "thm:linear-recurrence-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearRecurrence.toInit",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/LinearRecurrence.lean",
+  "kind": "def",
+  "line": 128,
+  "labels": [
+   "thm:linear-recurrence-dimension"
   ],
   "sha256": null,
   "group": 2,
@@ -71023,6 +71244,19 @@
   "line": 119,
   "labels": [
    "prop:numbering-prefixes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ODE_solution_unique",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/ODE/ExistUnique.lean",
+  "kind": "theorem",
+  "line": 327,
+  "labels": [
+   "thm:ode-uniqueness"
   ],
   "sha256": null,
   "group": 2,
@@ -121479,6 +121713,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "gronwallBound",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/ODE/Gronwall.lean",
+  "kind": "def",
+  "line": 43,
+  "labels": [
+   "def:gronwall-bound"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "gronwallBound_x0",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/ODE/Gronwall.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "def:gronwall-bound"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "gronwallBound_ε0",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/ODE/Gronwall.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "def:gronwall-bound"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "groupCohomology",
   "source": "mathlib",
   "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/Basic.lean",
@@ -126540,6 +126813,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "le_gronwallBound_of_liminf_deriv_right_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/ODE/Gronwall.lean",
+  "kind": "theorem",
+  "line": 112,
+  "labels": [
+   "lem:gronwall-scalar"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "le_himp",
   "source": "mathlib",
   "file": "Mathlib/Order/Heyting/Basic.lean",
@@ -129132,6 +129418,19 @@
   "line": 454,
   "labels": [
    "prop:cauchy-schwarz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "norm_le_gronwallBound_of_norm_deriv_right_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/ODE/Gronwall.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "thm:gronwall"
   ],
   "sha256": null,
   "group": 2,

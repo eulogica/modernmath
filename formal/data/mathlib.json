@@ -8112,6 +8112,14 @@
    "start": 47,
    "kind": "instance"
   },
+  "ContDiffAt.exists_forall_mem_closedBall_exists_eq_forall_mem_Ioo_hasDerivAt₀": {
+   "file": "Mathlib/Analysis/ODE/ExistUnique.lean",
+   "module": "Mathlib.Analysis.ODE.ExistUnique",
+   "line": 157,
+   "end": 163,
+   "start": 155,
+   "kind": "theorem"
+  },
   "ContextFreeGrammar": {
    "file": "Mathlib/Computability/ContextFreeGrammar.lean",
    "module": "Mathlib.Computability.ContextFreeGrammar",
@@ -28788,6 +28796,30 @@
    "start": 163,
    "kind": "theorem"
   },
+  "IsIntegralCurve": {
+   "file": "Mathlib/Analysis/ODE/Basic.lean",
+   "module": "Mathlib.Analysis.ODE.Basic",
+   "line": 54,
+   "end": 55,
+   "start": 52,
+   "kind": "def"
+  },
+  "IsIntegralCurveAt": {
+   "file": "Mathlib/Analysis/ODE/Basic.lean",
+   "module": "Mathlib.Analysis.ODE.Basic",
+   "line": 49,
+   "end": 50,
+   "start": 47,
+   "kind": "def"
+  },
+  "IsIntegralCurveOn": {
+   "file": "Mathlib/Analysis/ODE/Basic.lean",
+   "module": "Mathlib.Analysis.ODE.Basic",
+   "line": 44,
+   "end": 45,
+   "start": 43,
+   "kind": "def"
+  },
   "IsIrreducible": {
    "file": "Mathlib/Topology/Irreducible.lean",
    "module": "Mathlib.Topology.Irreducible",
@@ -30430,6 +30462,37 @@
    "end": 74,
    "start": 70,
    "kind": "def"
+  },
+  "IsPicardLindelof.exists_eq_forall_mem_Icc_hasDerivWithinAt": {
+   "file": "Mathlib/Analysis/ODE/ExistUnique.lean",
+   "module": "Mathlib.Analysis.ODE.ExistUnique",
+   "line": 57,
+   "end": 68,
+   "start": 54,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q530152",
+     "Picard–Lindelöf theorem"
+    ]
+   ]
+  },
+  "IsPicardLindelof.exists_forall_mem_closedBall_eq_hasDerivWithinAt_lipschitzOnWith": {
+   "file": "Mathlib/Analysis/ODE/ExistUnique.lean",
+   "module": "Mathlib.Analysis.ODE.ExistUnique",
+   "line": 79,
+   "end": 110,
+   "start": 77,
+   "kind": "theorem"
+  },
+  "IsPicardLindelof.of_contDiffAt_one": {
+   "file": "Mathlib/Analysis/ODE/PicardLindelof.lean",
+   "module": "Mathlib.Analysis.ODE.PicardLindelof",
+   "line": 676,
+   "end": 709,
+   "start": 674,
+   "kind": "lemma"
   },
   "IsPoly": {
    "file": "Mathlib/NumberTheory/Dioph.lean",
@@ -34669,6 +34732,89 @@
    "end": 377,
    "start": 372,
    "kind": "theorem"
+  },
+  "LinearRecurrence": {
+   "file": "Mathlib/Algebra/LinearRecurrence.lean",
+   "module": "Mathlib.Algebra.LinearRecurrence",
+   "line": 51,
+   "end": 55,
+   "start": 48,
+   "kind": "structure",
+   "wikidata": [
+    "Q364089"
+   ]
+  },
+  "LinearRecurrence.IsSolution": {
+   "file": "Mathlib/Algebra/LinearRecurrence.lean",
+   "module": "Mathlib.Algebra.LinearRecurrence",
+   "line": 68,
+   "end": 69,
+   "start": 66,
+   "kind": "def"
+  },
+  "LinearRecurrence.charPoly": {
+   "file": "Mathlib/Algebra/LinearRecurrence.lean",
+   "module": "Mathlib.Algebra.LinearRecurrence",
+   "line": 205,
+   "end": 206,
+   "start": 203,
+   "kind": "def"
+  },
+  "LinearRecurrence.eq_mk_of_is_sol_of_eq_init'": {
+   "file": "Mathlib/Algebra/LinearRecurrence.lean",
+   "module": "Mathlib.Algebra.LinearRecurrence",
+   "line": 110,
+   "end": 112,
+   "start": 107,
+   "kind": "theorem"
+  },
+  "LinearRecurrence.geom_sol_iff_root_charPoly": {
+   "file": "Mathlib/Algebra/LinearRecurrence.lean",
+   "module": "Mathlib.Algebra.LinearRecurrence",
+   "line": 225,
+   "end": 235,
+   "start": 223,
+   "kind": "theorem"
+  },
+  "LinearRecurrence.is_sol_mkSol": {
+   "file": "Mathlib/Algebra/LinearRecurrence.lean",
+   "module": "Mathlib.Algebra.LinearRecurrence",
+   "line": 82,
+   "end": 85,
+   "start": 81,
+   "kind": "theorem"
+  },
+  "LinearRecurrence.mkSol": {
+   "file": "Mathlib/Algebra/LinearRecurrence.lean",
+   "module": "Mathlib.Algebra.LinearRecurrence",
+   "line": 73,
+   "end": 79,
+   "start": 71,
+   "kind": "def"
+  },
+  "LinearRecurrence.mkSol_eq_init": {
+   "file": "Mathlib/Algebra/LinearRecurrence.lean",
+   "module": "Mathlib.Algebra.LinearRecurrence",
+   "line": 88,
+   "end": 91,
+   "start": 87,
+   "kind": "theorem"
+  },
+  "LinearRecurrence.solSpace": {
+   "file": "Mathlib/Algebra/LinearRecurrence.lean",
+   "module": "Mathlib.Algebra.LinearRecurrence",
+   "line": 115,
+   "end": 119,
+   "start": 114,
+   "kind": "def"
+  },
+  "LinearRecurrence.toInit": {
+   "file": "Mathlib/Algebra/LinearRecurrence.lean",
+   "module": "Mathlib.Algebra.LinearRecurrence",
+   "line": 128,
+   "end": 138,
+   "start": 126,
+   "kind": "def"
   },
   "LipschitzOnWith": {
    "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
@@ -43280,6 +43426,14 @@
    "end": 125,
    "start": 118,
    "kind": "lemma"
+  },
+  "ODE_solution_unique": {
+   "file": "Mathlib/Analysis/ODE/ExistUnique.lean",
+   "module": "Mathlib.Analysis.ODE.ExistUnique",
+   "line": 327,
+   "end": 337,
+   "start": 325,
+   "kind": "theorem"
   },
   "ONote": {
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
@@ -74403,6 +74557,30 @@
    "start": 478,
    "kind": "theorem"
   },
+  "gronwallBound": {
+   "file": "Mathlib/Analysis/ODE/Gronwall.lean",
+   "module": "Mathlib.Analysis.ODE.Gronwall",
+   "line": 43,
+   "end": 44,
+   "start": 42,
+   "kind": "def"
+  },
+  "gronwallBound_x0": {
+   "file": "Mathlib/Analysis/ODE/Gronwall.lean",
+   "module": "Mathlib.Analysis.ODE.Gronwall",
+   "line": 72,
+   "end": 76,
+   "start": 72,
+   "kind": "theorem"
+  },
+  "gronwallBound_ε0": {
+   "file": "Mathlib/Analysis/ODE/Gronwall.lean",
+   "module": "Mathlib.Analysis.ODE.Gronwall",
+   "line": 78,
+   "end": 81,
+   "start": 78,
+   "kind": "theorem"
+  },
   "groupCohomology": {
    "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/Basic.lean",
    "module": "Mathlib.RepresentationTheory.Homological.GroupCohomology.Basic",
@@ -77555,6 +77733,14 @@
    "start": 571,
    "kind": "theorem"
   },
+  "le_gronwallBound_of_liminf_deriv_right_le": {
+   "file": "Mathlib/Analysis/ODE/Gronwall.lean",
+   "module": "Mathlib.Analysis.ODE.Gronwall",
+   "line": 112,
+   "end": 128,
+   "start": 105,
+   "kind": "theorem"
+  },
   "le_himp": {
    "file": "Mathlib/Order/Heyting/Basic.lean",
    "module": "Mathlib.Order.Heyting.Basic",
@@ -79162,6 +79348,14 @@
      "The Cauchy-Schwarz Inequality"
     ]
    ]
+  },
+  "norm_le_gronwallBound_of_norm_deriv_right_le": {
+   "file": "Mathlib/Analysis/ODE/Gronwall.lean",
+   "module": "Mathlib.Analysis.ODE.Gronwall",
+   "line": 134,
+   "end": 139,
+   "start": 130,
+   "kind": "theorem"
   },
   "norm_pow_le_mul_pow_of_gelfandRadius_lt": {
    "file": "Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean",
