@@ -1,19 +1,29 @@
 ---
-description: "Information and communication theory, circuits, the area 94-XX of MSC2020 in ModernMath: its sub-areas and subjects, and the folders and files of Mathlib on them."
+description: "Information and communication theory: codes on a finite alphabet, prefix-free and uniquely decodable codes, Kraft's inequality, and the Hamming distance."
 ---
 
 (sec-about-information-and-communication-theory)=
 # Information and communication theory, circuits
 
 This area of [ModernMath](#sec-modernmath) is the area 94-XX of MSC2020, the
-Mathematics Subject Classification. Permanent tags assigned in this area begin
-with ZI.
+Mathematics Subject Classification. Its pages treat codes, which are sets of finite
+words on a finite alphabet, and the Hamming distance on a finite product of sets.
+Permanent tags assigned in this area begin with ZI.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/94-XX/) shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed at the foot of the page.
+with its sub-areas and subjects. *94Axx Communication, information* treats
+[prefix-free codes, unique decodability, and the inequalities of Kraft and of Kraft
+and McMillan](#sec-prefix-free-codes). *94Bxx Theory of
+error-correcting codes and error-detecting codes* treats [the Hamming distance and
+the Hamming weight on a finite product of sets](#sec-hamming-distance).
+
+**Conventions.** An alphabet is a finite set. A word is a finite sequence of
+elements of an alphabet, the empty word is allowed, and a code is a set of words.
+The Hamming distance is defined for an arbitrary finite product of sets: the index
+set is finite, and the value at each index lies in a set of its own. When the
+distance is compared with a weight, each of those sets is an additive group.
 
 ```{toctree}
 :maxdepth: 1
@@ -21,6 +31,10 @@ subjects are listed at the foot of the page.
 
 [0-9]*
 ```
+
+% history
+
+The pages give Kraft's inequality for every prefix-free code, finite or not, and the same bound for every finite uniquely decodable code. A prefix-free code that does not contain the empty word is uniquely decodable. The Hamming distance is the number of places at which two tuples on a finite index set differ, and it is a metric; when each coordinate set is an additive group, the distance is the weight of the difference.
 
 % formalisation-note
 
