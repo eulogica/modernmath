@@ -2202,6 +2202,22 @@
    "start": 90,
    "kind": "class"
   },
+  "BooleanAlgebra.eq_iff_atom_le_iff": {
+   "file": "Mathlib/Order/Atoms.lean",
+   "module": "Mathlib.Order.Atoms",
+   "line": 422,
+   "end": 426,
+   "start": 422,
+   "kind": "theorem"
+  },
+  "BooleanAlgebra.le_iff_atom_le_imp": {
+   "file": "Mathlib/Order/Atoms.lean",
+   "module": "Mathlib.Order.Atoms",
+   "line": 411,
+   "end": 420,
+   "start": 411,
+   "kind": "theorem"
+  },
   "BooleanAlgebra.ofRegular": {
    "file": "Mathlib/Order/Heyting/Regular.lean",
    "module": "Mathlib.Order.Heyting.Regular",
@@ -33438,6 +33454,46 @@
    "end": 286,
    "start": 272,
    "kind": "theorem"
+  },
+  "IsAtom": {
+   "file": "Mathlib/Order/Atoms.lean",
+   "module": "Mathlib.Order.Atoms",
+   "line": 74,
+   "end": 75,
+   "start": 69,
+   "kind": "def"
+  },
+  "IsAtom.disjoint_of_ne": {
+   "file": "Mathlib/Order/Atoms.lean",
+   "module": "Mathlib.Order.Atoms",
+   "line": 244,
+   "end": 245,
+   "start": 243,
+   "kind": "lemma"
+  },
+  "IsAtom.inf_eq_bot_of_ne": {
+   "file": "Mathlib/Order/Atoms.lean",
+   "module": "Mathlib.Order.Atoms",
+   "line": 248,
+   "end": 249,
+   "start": 247,
+   "kind": "theorem"
+  },
+  "IsAtom.not_le_iff_disjoint": {
+   "file": "Mathlib/Order/Atoms.lean",
+   "module": "Mathlib.Order.Atoms",
+   "line": 240,
+   "end": 241,
+   "start": 239,
+   "kind": "lemma"
+  },
+  "IsAtomic": {
+   "file": "Mathlib/Order/Atoms.lean",
+   "module": "Mathlib.Order.Atoms",
+   "line": 261,
+   "end": 263,
+   "start": 259,
+   "kind": "class"
   },
   "IsBoundedBilinearMap.contDiff": {
    "file": "Mathlib/Analysis/Calculus/ContDiff/Basic.lean",

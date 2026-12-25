@@ -29,7 +29,8 @@ works out the open sets of $\mathbb{R}$ above. After the homomorphisms of Heytin
 ({prf:ref}`def-heyting-homomorphism`), the page shows that the regular elements, those with
 $\neg\neg a=a$ ({prf:ref}`def-regular-element`), form a Boolean algebra, onto which
 $a\mapsto\neg\neg a$ is a homomorphism ({prf:ref}`thm-regular-boolean`); for the open sets of a
-space they are the regular open sets ({prf:ref}`cor-regular-open-sets`). Finally it proves, with
+space they are the regular open sets ({prf:ref}`cor-regular-open-sets`). For a frame this Boolean
+algebra is complete ({prf:ref}`thm-regular-elements-frame`). Finally it proves, with
 prime filters ({prf:ref}`def-lattice-filter` and {prf:ref}`lem-prime-filter`), that every
 Heyting algebra is isomorphic to a subalgebra of the algebra of open sets of a topological space
 ({prf:ref}`thm-heyting-representation`). {prf:ref}`rem-heyting-logic` describes the connection
@@ -490,6 +491,49 @@ $\neg\neg(U\cup V)=\operatorname{int}(\overline{U\cup V})$ and the complement
 $\neg U=X\setminus\overline{U}$.
 :::
 
+:::{prf:theorem} Regular elements of a frame
+:label: thm-regular-elements-frame
+
+Let $L$ be a frame, and let $(a_i)_{i\in I}$ be a family in $L$.
+
+1. If every $a_i$ is regular, then $\bigwedge_{i\in I}a_i$ is regular.
+1. The Boolean algebra $\mathrm{Reg}(L)$ is complete. If every $a_i$ is regular, then the infimum of
+   the family in $\mathrm{Reg}(L)$ is its infimum $\bigwedge_{i\in I}a_i$ in $L$, and its supremum in
+   $\mathrm{Reg}(L)$ is $\neg\neg\bigvee_{i\in I}a_i$.
+1. The map $r\colon L\to\mathrm{Reg}(L)$, $r(a)=\neg\neg a$, preserves suprema:
+   $r(\bigvee_{i\in I}a_i)$ is the supremum of the family $(r(a_i))_{i\in I}$ in $\mathrm{Reg}(L)$.
+   Moreover, $r(a)=0$ if and only if $a=0$.
+1. The regular open sets of a topological space $X$ form a complete Boolean algebra. The infimum of a
+   family $(U_i)_{i\in I}$ of regular open sets is $\operatorname{int}(\bigcap_{i\in I}U_i)$, which is
+   $X$ for $I=\emptyset$, and its supremum is $\operatorname{int}(\overline{\bigcup_{i\in I}U_i})$.
+:::
+
+:::{prf:proof}
+A frame is a Heyting algebra by {prf:ref}`thm-frame-heyting`, so $\neg$ and $\mathrm{Reg}(L)$ are
+defined.
+
+(1) Let $a=\bigwedge_{i\in I}a_i$. For every $i\in I$, $\neg\neg a\leq\neg\neg a_i=a_i$, because
+$\neg\neg$ preserves the order. So $\neg\neg a\leq a$, and $a\leq\neg\neg a$ by
+{prf:ref}`prop-pseudocomplement-rules`(2).
+
+(2) By (1), $\bigwedge_{i\in I}a_i$ belongs to $\mathrm{Reg}(L)$, so it is the infimum of the family
+there. The element $\neg\neg\bigvee_{i\in I}a_i$ is regular and lies above every $a_i$. A regular
+element $c$ that lies above every $a_i$ lies above $\bigvee_{i\in I}a_i$, and hence above
+$\neg\neg\bigvee_{i\in I}a_i$ by {prf:ref}`thm-regular-boolean`(2). By
+{prf:ref}`thm-regular-boolean`(3), $\mathrm{Reg}(L)$ is a Boolean algebra.
+
+(3) By (2), the supremum of the family $(\neg\neg a_i)_{i\in I}$ in $\mathrm{Reg}(L)$ is
+$s=\neg\neg\bigvee_{i\in I}\neg\neg a_i$. As $a_i\leq\neg\neg a_i$ for every $i$,
+$\neg\neg\bigvee_{i\in I}a_i\leq s$. Conversely, $\neg\neg\bigvee_{i\in I}a_i$ is a regular element
+that lies above every $\neg\neg a_i$, so it lies above $s$. If $\neg\neg a=0$, then
+$a\leq\neg\neg a=0$, and $\neg\neg0=0$ by {prf:ref}`thm-regular-boolean`(1).
+
+(4) By {prf:ref}`cor-regular-open-sets`, the regular open sets are the regular elements of the frame
+$\mathcal{O}(X)$, and $\neg\neg U=\operatorname{int}(\overline{U})$. In $\mathcal{O}(X)$ the
+supremum of a family is its union, and the infimum is the interior of its intersection
+({prf:ref}`thm-open-sets-heyting`). So the assertion follows from (2).
+:::
+
 (sec-heyting-representation)=
 ## Prime filters and representation
 
@@ -604,6 +648,12 @@ relatively pseudo-complemented lattices to Rasiowa and Sikorski (pp. 57 and 65 o
 {cite}`Rasiowa1974`). For Glivenko's theorem Rasiowa names Glivenko and Tarski (Exercise XI.5,
 pp. 274–275, and p. 315 of {cite}`Rasiowa1974`).
 
+Erdős and Tarski mention in 1943 as well known that the regular open sets of a topological space
+form a complete Boolean algebra ({prf:ref}`thm-regular-elements-frame`(4)), and say that Tarski
+first stated this in 1929, in a paper on the foundations of the geometry of solids (p. 325 of
+{cite}`ErdosTarski1943`). Givant and Halmos credit the theorem to MacNeille and to Tarski (p. 66 of
+{cite}`GivantHalmos2009`).
+
 Complete Heyting algebras returned in the late 1950s as a form of topology without points. The
 word frame comes from the seminar of Ehresmann (p. xvi of {cite}`PicadoPultr2012`), where
 Bénabou spoke on local lattices {cite:p}`Benabou1959`. Dowker and Papert studied quotients of
@@ -624,7 +674,7 @@ algebraic characterisation of intuitionistic logic is the subject of Chapter X o
 
 % formalisation-note
 
-The statements on this page are formalised in Mathlib: in the files `Basic`,
+Most statements on this page are formalised in Mathlib: in the files `Basic`,
 `Regular`, and `Hom` of the directory `Mathlib/Order/Heyting` (by Yaël
 Dillies); `Defs` and `Basic` of `Mathlib/Order/BooleanAlgebra` (by
 Johannes Hölzl and Bryan Gin-ge Chen); `CompleteBooleanAlgebra` (by Johannes Hölzl
@@ -640,4 +690,6 @@ condition that the pseudocomplement of $a$ is $a\Rightarrow\bot$, and its frames
 complete lattices with the structure of a Heyting algebra. Mathlib also treats co-Heyting
 and bi-Heyting algebras, and Heyting algebras without a least element, which this page
 does not. The representation theorem ({prf:ref}`thm-heyting-representation`) and the
-regular open sets ({prf:ref}`cor-regular-open-sets`) are not in Mathlib.
+regular open sets ({prf:ref}`cor-regular-open-sets`) are not in Mathlib. The first three
+parts of {prf:ref}`thm-regular-elements-frame` are formalised in Tau Ceti by the Tau Ceti
+contributors, in the file `TauCeti/Order/Heyting/Regular.lean`.

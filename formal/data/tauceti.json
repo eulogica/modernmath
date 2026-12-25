@@ -1046,6 +1046,94 @@
    "start": 112,
    "kind": "theorem"
   },
+  "Heyting.Regular.coe_iInf": {
+   "file": "TauCeti/Order/Heyting/Regular.lean",
+   "module": "TauCeti.Order.Heyting.Regular",
+   "line": 139,
+   "end": 140,
+   "start": 137,
+   "kind": "theorem"
+  },
+  "Heyting.Regular.coe_iSup": {
+   "file": "TauCeti/Order/Heyting/Regular.lean",
+   "module": "TauCeti.Order.Heyting.Regular",
+   "line": 145,
+   "end": 146,
+   "start": 142,
+   "kind": "theorem"
+  },
+  "Heyting.Regular.coe_sInf": {
+   "file": "TauCeti/Order/Heyting/Regular.lean",
+   "module": "TauCeti.Order.Heyting.Regular",
+   "line": 128,
+   "end": 129,
+   "start": 126,
+   "kind": "theorem"
+  },
+  "Heyting.Regular.coe_sSup": {
+   "file": "TauCeti/Order/Heyting/Regular.lean",
+   "module": "TauCeti.Order.Heyting.Regular",
+   "line": 134,
+   "end": 135,
+   "start": 131,
+   "kind": "theorem"
+  },
+  "Heyting.Regular.instCompleteBooleanAlgebra": {
+   "file": "TauCeti/Order/Heyting/Regular.lean",
+   "module": "TauCeti.Order.Heyting.Regular",
+   "line": 118,
+   "end": 119,
+   "start": 114,
+   "kind": "instance"
+  },
+  "Heyting.Regular.toRegular_eq_bot_iff": {
+   "file": "TauCeti/Order/Heyting/Regular.lean",
+   "module": "TauCeti.Order.Heyting.Regular",
+   "line": 91,
+   "end": 93,
+   "start": 89,
+   "kind": "theorem"
+  },
+  "Heyting.Regular.toRegular_iSup": {
+   "file": "TauCeti/Order/Heyting/Regular.lean",
+   "module": "TauCeti.Order.Heyting.Regular",
+   "line": 154,
+   "end": 155,
+   "start": 152,
+   "kind": "theorem"
+  },
+  "Heyting.Regular.toRegular_le_iff": {
+   "file": "TauCeti/Order/Heyting/Regular.lean",
+   "module": "TauCeti.Order.Heyting.Regular",
+   "line": 62,
+   "end": 63,
+   "start": 61,
+   "kind": "theorem"
+  },
+  "Heyting.Regular.toRegular_sSup": {
+   "file": "TauCeti/Order/Heyting/Regular.lean",
+   "module": "TauCeti.Order.Heyting.Regular",
+   "line": 149,
+   "end": 150,
+   "start": 148,
+   "kind": "theorem"
+  },
+  "Heyting.isRegular_iInf": {
+   "file": "TauCeti/Order/Heyting/Regular.lean",
+   "module": "TauCeti.Order.Heyting.Regular",
+   "line": 109,
+   "end": 110,
+   "start": 108,
+   "kind": "theorem"
+  },
+  "Heyting.isRegular_sInf": {
+   "file": "TauCeti/Order/Heyting/Regular.lean",
+   "module": "TauCeti.Order.Heyting.Regular",
+   "line": 104,
+   "end": 106,
+   "start": 103,
+   "kind": "theorem"
+  },
   "HolderOnWith.clm_inverse_of_norm_le": {
    "file": "TauCeti/Analysis/Holder/Inverse.lean",
    "module": "TauCeti.Analysis.Holder.Inverse",
@@ -1950,6 +2038,30 @@
    "start": 42,
    "kind": "theorem"
   },
+  "LowerSet.isRegular_iff": {
+   "file": "TauCeti/Order/UpperLower.lean",
+   "module": "TauCeti.Order.UpperLower",
+   "line": 132,
+   "end": 135,
+   "start": 130,
+   "kind": "theorem"
+  },
+  "LowerSet.mem_compl_compl_iff_forall_le_exists_le_mem": {
+   "file": "TauCeti/Order/UpperLower.lean",
+   "module": "TauCeti.Order.UpperLower",
+   "line": 127,
+   "end": 128,
+   "start": 125,
+   "kind": "theorem"
+  },
+  "LowerSet.mem_compl_iff_forall_le_notMem": {
+   "file": "TauCeti/Order/UpperLower.lean",
+   "module": "TauCeti.Order.UpperLower",
+   "line": 120,
+   "end": 123,
+   "start": 118,
+   "kind": "theorem"
+  },
   "Matrix.IsSymm.exists_isUnit_transpose_mul_mul_eq_diagonal": {
    "file": "TauCeti/LinearAlgebra/BilinearForm/Diagonalization.lean",
    "module": "TauCeti.LinearAlgebra.BilinearForm.Diagonalization",
@@ -2452,6 +2564,14 @@
    "line": 31,
    "end": 33,
    "start": 29,
+   "kind": "theorem"
+  },
+  "OrderIso.forcingEquivalent": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Equivalence",
+   "line": 301,
+   "end": 302,
+   "start": 300,
    "kind": "theorem"
   },
   "Path.index_eq": {
@@ -5158,6 +5278,678 @@
    "start": 97,
    "kind": "theorem"
   },
+  "TauCeti.Forcing.CompletionMap": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion",
+   "line": 206,
+   "end": 212,
+   "start": 201,
+   "kind": "structure"
+  },
+  "TauCeti.Forcing.CompletionMap.apply_le_apply_himp_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion",
+   "line": 328,
+   "end": 333,
+   "start": 326,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.apply_le_apply_iff_of_separative": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion",
+   "line": 302,
+   "end": 304,
+   "start": 300,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.apply_le_himp_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion",
+   "line": 318,
+   "end": 324,
+   "start": 316,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.apply_le_iSup_apply_inf_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion",
+   "line": 370,
+   "end": 382,
+   "start": 368,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.apply_le_iSup_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion",
+   "line": 402,
+   "end": 413,
+   "start": 400,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.apply_mem_generatedFilter": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Filter",
+   "line": 111,
+   "end": 112,
+   "start": 111,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.apply_mem_generatedFilter_iff_of_forall_exists": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Filter",
+   "line": 170,
+   "end": 176,
+   "start": 165,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.apply_mem_generatedFilter_iff_of_separative": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Filter",
+   "line": 140,
+   "end": 145,
+   "start": 138,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.bot_notMem_generatedFilter": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Filter",
+   "line": 125,
+   "end": 127,
+   "start": 124,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.coe_comp": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Equivalence",
+   "line": 103,
+   "end": 106,
+   "start": 102,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.coe_generatedFilter": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Filter",
+   "line": 107,
+   "end": 109,
+   "start": 106,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.coe_subtypeNeBot": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Equivalence",
+   "line": 145,
+   "end": 146,
+   "start": 144,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.coe_trans": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Equivalence",
+   "line": 129,
+   "end": 130,
+   "start": 128,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.comp": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Equivalence",
+   "line": 91,
+   "end": 100,
+   "start": 89,
+   "kind": "def"
+  },
+  "TauCeti.Forcing.CompletionMap.eq_orderIsoOfOrderIso": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Equivalence",
+   "line": 216,
+   "end": 223,
+   "start": 214,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.eq_regularCompletionOrderIso": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion",
+   "line": 468,
+   "end": 472,
+   "start": 466,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.exists_apply_eq_of_isAtom": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Atoms.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Atoms",
+   "line": 66,
+   "end": 67,
+   "start": 65,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.exists_apply_mem_generatedFilter_le": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Filter",
+   "line": 131,
+   "end": 134,
+   "start": 129,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.exists_generatedFilter_eq_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Filter",
+   "line": 272,
+   "end": 283,
+   "start": 269,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.exists_isAntichain_iSup₂_eq": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Antichain.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Antichain",
+   "line": 167,
+   "end": 182,
+   "start": 164,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.exists_isAntichain_lift_mk_eq": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Antichain.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Antichain",
+   "line": 118,
+   "end": 128,
+   "start": 116,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.exists_le_apply_le_of_inf_ne_bot": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion",
+   "line": 307,
+   "end": 310,
+   "start": 306,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.exists_mem_generatedFilter_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Filter",
+   "line": 226,
+   "end": 230,
+   "start": 224,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.forall_isAntichain_countable_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Antichain.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Antichain",
+   "line": 145,
+   "end": 149,
+   "start": 143,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.forall_isAntichain_lift_mk_lt_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Antichain.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Antichain",
+   "line": 133,
+   "end": 140,
+   "start": 131,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.forall_not_isAtom_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Atoms.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Atoms",
+   "line": 80,
+   "end": 86,
+   "start": 78,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.forcingEquivalent": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Equivalence",
+   "line": 342,
+   "end": 344,
+   "start": 340,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.forcingEquivalent_subtypeNeBot": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Equivalence",
+   "line": 335,
+   "end": 338,
+   "start": 332,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.generatedFilter": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Filter",
+   "line": 93,
+   "end": 100,
+   "start": 91,
+   "kind": "def"
+  },
+  "TauCeti.Forcing.CompletionMap.generatedFilter_injective": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Filter",
+   "line": 254,
+   "end": 256,
+   "start": 253,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.generatedFilter_le_generatedFilter_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Filter",
+   "line": 248,
+   "end": 251,
+   "start": 247,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.generatedFilter_le_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Filter",
+   "line": 116,
+   "end": 119,
+   "start": 114,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.generatedFilter_mono": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Filter",
+   "line": 121,
+   "end": 122,
+   "start": 121,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.iSup₂_eq_top_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Antichain.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Antichain",
+   "line": 159,
+   "end": 162,
+   "start": 157,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.iSup₂_regularLowerSet": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion",
+   "line": 363,
+   "end": 366,
+   "start": 362,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.inf_ne_bot_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion",
+   "line": 264,
+   "end": 265,
+   "start": 263,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.injOn_of_isAntichain": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Antichain.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Antichain",
+   "line": 87,
+   "end": 91,
+   "start": 86,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.isAtom_apply_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Atoms.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Atoms",
+   "line": 55,
+   "end": 63,
+   "start": 53,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.isAtomic_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Atoms.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Atoms",
+   "line": 91,
+   "end": 100,
+   "start": 89,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.isCCC_subtypeNeBot_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Invariance.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Invariance",
+   "line": 68,
+   "end": 70,
+   "start": 66,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.isCoinitial_preimage_lowerClosure": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Filter",
+   "line": 234,
+   "end": 238,
+   "start": 232,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.isCoinitial_setOf_exists_le_or_disjoint": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Filter",
+   "line": 295,
+   "end": 304,
+   "start": 291,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.isCoinitial_setOf_le_or_le_compl": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Filter",
+   "line": 181,
+   "end": 186,
+   "start": 180,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.isKnaster_subtypeNeBot_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Invariance.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Invariance",
+   "line": 74,
+   "end": 77,
+   "start": 72,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.isLowerSet_setOf_le_or_le_compl": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Filter",
+   "line": 207,
+   "end": 208,
+   "start": 206,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.isLtDistributiveLaw": {
+   "file": "TauCeti/SetTheory/Forcing/Distributive.lean",
+   "module": "TauCeti.SetTheory.Forcing.Distributive",
+   "line": 414,
+   "end": 438,
+   "start": 411,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.isLtDistributiveLaw_iff_isLtDistributive": {
+   "file": "TauCeti/SetTheory/Forcing/Distributive.lean",
+   "module": "TauCeti.SetTheory.Forcing.Distributive",
+   "line": 469,
+   "end": 472,
+   "start": 466,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.isLtDistributive_of_isLtDistributiveLaw": {
+   "file": "TauCeti/SetTheory/Forcing/Distributive.lean",
+   "module": "TauCeti.SetTheory.Forcing.Distributive",
+   "line": 443,
+   "end": 464,
+   "start": 440,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.isPFilter_preimage": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Filter",
+   "line": 260,
+   "end": 267,
+   "start": 258,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.isPrime_generatedFilter_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Filter",
+   "line": 217,
+   "end": 220,
+   "start": 215,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.isSigmaCentered_subtypeNeBot_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Invariance.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Invariance",
+   "line": 88,
+   "end": 91,
+   "start": 86,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.isSigmaLinked_subtypeNeBot_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Invariance.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Invariance",
+   "line": 81,
+   "end": 84,
+   "start": 79,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.le_iSup₂_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion",
+   "line": 418,
+   "end": 423,
+   "start": 415,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.le_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion",
+   "line": 295,
+   "end": 298,
+   "start": 293,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.le_of_forall_le_exists_le": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion",
+   "line": 286,
+   "end": 291,
+   "start": 284,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.le_of_forall_le_imp_le": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion",
+   "line": 279,
+   "end": 282,
+   "start": 277,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.lift_mk_image_of_isAntichain": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Antichain.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Antichain",
+   "line": 111,
+   "end": 113,
+   "start": 110,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.mem_generatedFilter": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Filter",
+   "line": 103,
+   "end": 104,
+   "start": 102,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.mem_generatedFilter_iff_exists_mem": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Filter",
+   "line": 153,
+   "end": 163,
+   "start": 147,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.mem_or_compl_mem_generatedFilter_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Filter",
+   "line": 211,
+   "end": 213,
+   "start": 210,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.mem_regularLowerSet": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion",
+   "line": 342,
+   "end": 343,
+   "start": 341,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.orderIsoOfOrderIso": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Equivalence",
+   "line": 203,
+   "end": 204,
+   "start": 197,
+   "kind": "def"
+  },
+  "TauCeti.Forcing.CompletionMap.orderIsoOfOrderIso_apply": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Equivalence",
+   "line": 208,
+   "end": 212,
+   "start": 206,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.orderIsoOfOrderIso_refl": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Equivalence",
+   "line": 226,
+   "end": 228,
+   "start": 225,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.orderIsoOfOrderIso_symm": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Equivalence",
+   "line": 231,
+   "end": 234,
+   "start": 230,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.orderIsoOfOrderIso_trans": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Equivalence",
+   "line": 237,
+   "end": 243,
+   "start": 236,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.pairwiseDisjoint_iff_isAntichain": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Antichain.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Antichain",
+   "line": 81,
+   "end": 84,
+   "start": 79,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.regularCompletionOrderIso": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion",
+   "line": 440,
+   "end": 448,
+   "start": 436,
+   "kind": "def"
+  },
+  "TauCeti.Forcing.CompletionMap.regularCompletionOrderIso_apply": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion",
+   "line": 450,
+   "end": 452,
+   "start": 450,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.regularCompletionOrderIso_regularCondition": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion",
+   "line": 461,
+   "end": 464,
+   "start": 459,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.regularCompletionOrderIso_symm_apply": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion",
+   "line": 455,
+   "end": 457,
+   "start": 454,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.CompletionMap.subtypeNeBot": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Equivalence",
+   "line": 137,
+   "end": 142,
+   "start": 133,
+   "kind": "def"
+  },
+  "TauCeti.Forcing.CompletionMap.trans": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Equivalence",
+   "line": 118,
+   "end": 126,
+   "start": 117,
+   "kind": "def"
+  },
+  "TauCeti.Forcing.ForcingEquivalent": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Equivalence",
+   "line": 264,
+   "end": 265,
+   "start": 262,
+   "kind": "def"
+  },
+  "TauCeti.Forcing.ForcingEquivalent.isCCC_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Invariance.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Invariance",
+   "line": 115,
+   "end": 117,
+   "start": 114,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.ForcingEquivalent.isKnaster_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Invariance.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Invariance",
+   "line": 120,
+   "end": 122,
+   "start": 119,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.ForcingEquivalent.isLtDistributive": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Invariance.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Invariance",
+   "line": 140,
+   "end": 145,
+   "start": 137,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.ForcingEquivalent.isLtDistributive_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Invariance.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Invariance",
+   "line": 148,
+   "end": 152,
+   "start": 147,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.ForcingEquivalent.isSigmaCentered_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Invariance.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Invariance",
+   "line": 131,
+   "end": 135,
+   "start": 130,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.ForcingEquivalent.isSigmaLinked_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Invariance.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Invariance",
+   "line": 125,
+   "end": 128,
+   "start": 124,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.ForcingEquivalent.refl": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Equivalence",
+   "line": 276,
+   "end": 277,
+   "start": 275,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.ForcingEquivalent.symm": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Equivalence",
+   "line": 280,
+   "end": 281,
+   "start": 279,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.ForcingEquivalent.trans": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Equivalence",
+   "line": 284,
+   "end": 286,
+   "start": 283,
+   "kind": "theorem"
+  },
   "TauCeti.Forcing.IsCCC": {
    "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
    "module": "TauCeti.SetTheory.Forcing.ChainCondition",
@@ -5310,6 +6102,30 @@
    "start": 269,
    "kind": "theorem"
   },
+  "TauCeti.Forcing.IsLtDistributiveLaw": {
+   "file": "TauCeti/SetTheory/Forcing/Distributive.lean",
+   "module": "TauCeti.SetTheory.Forcing.Distributive",
+   "line": 357,
+   "end": 358,
+   "start": 354,
+   "kind": "def"
+  },
+  "TauCeti.Forcing.IsLtDistributiveLaw.iInf_iSup_eq": {
+   "file": "TauCeti/SetTheory/Forcing/Distributive.lean",
+   "module": "TauCeti.SetTheory.Forcing.Distributive",
+   "line": 381,
+   "end": 391,
+   "start": 377,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.IsLtDistributiveLaw.mono": {
+   "file": "TauCeti/SetTheory/Forcing/Distributive.lean",
+   "module": "TauCeti.SetTheory.Forcing.Distributive",
+   "line": 394,
+   "end": 396,
+   "start": 393,
+   "kind": "theorem"
+  },
   "TauCeti.Forcing.IsSigmaCentered": {
    "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
    "module": "TauCeti.SetTheory.Forcing.ChainCondition",
@@ -5366,6 +6182,94 @@
    "start": 459,
    "kind": "theorem"
   },
+  "TauCeti.Forcing.RegularCompletion": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion",
+   "line": 76,
+   "end": 77,
+   "start": 73,
+   "kind": "abbrev"
+  },
+  "TauCeti.Forcing.RegularCompletion.mem_iff_forall_le_exists_le_mem": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion",
+   "line": 176,
+   "end": 178,
+   "start": 174,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.coe_regularCompletionMap": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion",
+   "line": 487,
+   "end": 489,
+   "start": 486,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.forcingEquivalent_antisymmetrization": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Equivalence",
+   "line": 305,
+   "end": 315,
+   "start": 304,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.forcingEquivalent_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Equivalence",
+   "line": 269,
+   "end": 271,
+   "start": 269,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.forcingEquivalent_iff_nonempty_completionMap": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Equivalence",
+   "line": 353,
+   "end": 355,
+   "start": 352,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.forcingEquivalent_of_dense": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Equivalence",
+   "line": 295,
+   "end": 298,
+   "start": 293,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.forcingEquivalent_orderDual_nat_punit": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Invariance.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Invariance",
+   "line": 161,
+   "end": 163,
+   "start": 156,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.forcingEquivalent_punit_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Equivalence",
+   "line": 377,
+   "end": 382,
+   "start": 375,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.forcingEquivalent_withTop_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Equivalence",
+   "line": 319,
+   "end": 330,
+   "start": 317,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.iSup₂_regularCondition": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion",
+   "line": 150,
+   "end": 155,
+   "start": 149,
+   "kind": "theorem"
+  },
   "TauCeti.Forcing.isCCC_iff_of_isCoinitial_range": {
    "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
    "module": "TauCeti.SetTheory.Forcing.ChainCondition",
@@ -5396,6 +6300,22 @@
    "line": 206,
    "end": 218,
    "start": 204,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.isLtDistributiveLaw_iff": {
+   "file": "TauCeti/SetTheory/Forcing/Distributive.lean",
+   "module": "TauCeti.SetTheory.Forcing.Distributive",
+   "line": 366,
+   "end": 368,
+   "start": 364,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.isLtDistributiveLaw_of_completelyDistribLattice": {
+   "file": "TauCeti/SetTheory/Forcing/Distributive.lean",
+   "module": "TauCeti.SetTheory.Forcing.Distributive",
+   "line": 399,
+   "end": 403,
+   "start": 398,
    "kind": "theorem"
   },
   "TauCeti.Forcing.isLtDistributive_aleph_one_iff": {
@@ -5454,12 +6374,108 @@
    "start": 513,
    "kind": "theorem"
   },
+  "TauCeti.Forcing.mem_regularCondition_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion",
+   "line": 99,
+   "end": 102,
+   "start": 97,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.nonempty_completionMap_prop_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Equivalence",
+   "line": 359,
+   "end": 366,
+   "start": 357,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.nonempty_regularCompletion_orderIso_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Equivalence",
+   "line": 348,
+   "end": 350,
+   "start": 346,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.nonempty_regularCompletion_orderIso_prop_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion.Equivalence",
+   "line": 371,
+   "end": 373,
+   "start": 368,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.nontrivial_regularCompletion_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion",
+   "line": 159,
+   "end": 162,
+   "start": 157,
+   "kind": "theorem"
+  },
   "TauCeti.Forcing.not_isCountablyDistributive_orderDual_nat": {
    "file": "TauCeti/SetTheory/Forcing/Distributive.lean",
    "module": "TauCeti.SetTheory.Forcing.Distributive",
    "line": 245,
    "end": 251,
    "start": 242,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.regularCompletionMap": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion",
+   "line": 479,
+   "end": 484,
+   "start": 478,
+   "kind": "def"
+  },
+  "TauCeti.Forcing.regularCondition": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion",
+   "line": 85,
+   "end": 86,
+   "start": 83,
+   "kind": "def"
+  },
+  "TauCeti.Forcing.regularConditionEmbedding": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion",
+   "line": 188,
+   "end": 191,
+   "start": 186,
+   "kind": "def"
+  },
+  "TauCeti.Forcing.regularCondition_def": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion",
+   "line": 88,
+   "end": 90,
+   "start": 88,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.regularCondition_inf_regularCondition_ne_bot_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion",
+   "line": 139,
+   "end": 147,
+   "start": 138,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.regularCondition_le_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion",
+   "line": 113,
+   "end": 114,
+   "start": 112,
+   "kind": "theorem"
+  },
+  "TauCeti.Forcing.regularCondition_le_regularCondition_iff": {
+   "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+   "module": "TauCeti.SetTheory.Forcing.RegularCompletion",
+   "line": 128,
+   "end": 130,
+   "start": 126,
    "kind": "theorem"
   },
   "TauCeti.FractionalSobolev": {
