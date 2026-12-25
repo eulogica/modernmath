@@ -412,7 +412,7 @@ cor:real-polynomial-factors:
       splits off one factor of degree 1 or 2 from a monic real polynomial that is not constant.
     checked: 2026-12-25
 
-thm:removable-singularity:
+thm:removable-singularity-holomorphic:
   - decl: [Complex.differentiableOn_compl_singleton_and_continuousAt_iff, Complex.differentiableOn_update_limUnder_of_isLittleO, Complex.differentiableOn_update_limUnder_of_bddAbove]
     match: same
     note: >-

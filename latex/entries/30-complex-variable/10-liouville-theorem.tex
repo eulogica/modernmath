@@ -6,7 +6,7 @@ This page contains:
 \begin{itemize}
 \item Cauchy's estimates (Theorem~\ref{thm:cauchy-estimates}), Liouville's theorem (Theorem~\ref{thm:liouville}), and its versions for functions with a limit at infinity (Corollary~\ref{cor:entire-limit-infinity}) and for functions of polynomial growth (Theorem~\ref{thm:entire-polynomial-growth});
 \item the fundamental theorem of algebra (Theorem~\ref{thm:fundamental-theorem-algebra}) and the factorisation of real polynomials (Corollary~\ref{cor:real-polynomial-factors});
-\item the theorem on removable singularities (Theorem~\ref{thm:removable-singularity}) and the difference quotients of a holomorphic function (Corollary~\ref{cor:difference-quotient-holomorphic});
+\item the theorem on removable singularities (Theorem~\ref{thm:removable-singularity-holomorphic}) and the difference quotients of a holomorphic function (Corollary~\ref{cor:difference-quotient-holomorphic});
 \item limits (Theorem~\ref{thm:weierstrass-convergence}) and series (Corollary~\ref{cor:holomorphic-series}) of holomorphic functions, with the zeta function as an example (Example~\ref{ex:zeta-half-plane}).
 \end{itemize}
 
@@ -98,7 +98,7 @@ Let $P\in\mathbb{R}[x]$ be irreducible. It has a zero $z\in\mathbb{C}$ by Theore
 
 \subsection{Removable singularities}
 
-\begin{theorem}[Riemann's theorem on removable singularities]\label{thm:removable-singularity}
+\begin{theorem}[Riemann's theorem on removable singularities]\label{thm:removable-singularity-holomorphic}
 \uses{def:holomorphic-function}
 \origin{\cite[Article~12]{Riemann1851} (that (d) implies (a), for complex-valued functions); \cite[Theorem~5.2.2]{Lebl2026} (that (c) implies (a), for complex-valued functions)}
 Let $c\in U$, and let $f\colon U\setminus\{c\}\to E$ be holomorphic. The following are equivalent:
@@ -130,8 +130,8 @@ is holomorphic on $U$.
 \end{corollary}
 
 \begin{proof}
-\uses{thm:removable-singularity, prop:holomorphic-rules}
-The function $g$ is holomorphic on $U\setminus\{c\}$ by Proposition~\ref{prop:holomorphic-rules}, and it is continuous at $c$ by the definition of $f'(c)$. So the claim follows from Theorem~\ref{thm:removable-singularity}.
+\uses{thm:removable-singularity-holomorphic, prop:holomorphic-rules}
+The function $g$ is holomorphic on $U\setminus\{c\}$ by Proposition~\ref{prop:holomorphic-rules}, and it is continuous at $c$ by the definition of $f'(c)$. So the claim follows from Theorem~\ref{thm:removable-singularity-holomorphic}.
 \end{proof}
 
 \subsection{Limits and series of holomorphic functions}
@@ -188,11 +188,11 @@ Rudin states Liouville's theorem for functions with values in a topological vect
 
 In 1799 Gauss published a proof that every polynomial in one variable with real coefficients is a product of real factors of degree $1$ and $2$ \cite[Articles~2 and~4]{Gauss1799}. He also discusses there the earlier proofs, beginning with that of d'Alembert of 1746 \cite[Articles~5 and~7, pp.~7 and~11]{Gauss1799}. According to Basu and Velleman, the proof of Gauss contained a gap, which they fill in an elementary way \cite{BasuVelleman2017}.
 
-In his dissertation of 1851 Riemann proves that a function $w$ of a complex variable $z$ is finite and continuous, together with all its derivatives, if it is not discontinuous along a line and if $(z-z')w$ becomes infinitely small near every point $z'$. Discontinuities that can be removed by changing a single value are excluded there from the beginning \cite[Article~12]{Riemann1851}. The assumption on $(z-z')w$ is condition (d) of Theorem~\ref{thm:removable-singularity}.
+In his dissertation of 1851 Riemann proves that a function $w$ of a complex variable $z$ is finite and continuous, together with all its derivatives, if it is not discontinuous along a line and if $(z-z')w$ becomes infinitely small near every point $z'$. Discontinuities that can be removed by changing a single value are excluded there from the beginning \cite[Article~12]{Riemann1851}. The assumption on $(z-z')w$ is condition (d) of Theorem~\ref{thm:removable-singularity-holomorphic}.
 
 According to Bottazzini, Weierstrass proved in 1841 the Laurent expansion of a function in an annulus, without knowledge of the related results of Cauchy. In a later paper he proved estimates for the coefficients of a Laurent series and the theorem on double series that is named after him, and he obtained from it the theorem on the differentiation of uniformly convergent series. These papers remained in manuscript at the time \cite[Section~1, pp.~925--926]{Bottazzini2002}.
 
-The proofs of Theorem~\ref{thm:fundamental-theorem-algebra} by Liouville's theorem and of Theorem~\ref{thm:removable-singularity} by the function $(z-c)^2f(z)$ are those of the textbook of Lebl \cite[Sections~3.3 and~5.2]{Lebl2026}. Whittaker and Watson prove Theorem~\ref{thm:weierstrass-convergence} for uniformly convergent series of analytic functions \cite[Section~5.3]{WhittakerWatson1920}. They derive Corollary~\ref{cor:entire-limit-infinity} from Liouville's theorem for complex-valued functions that are analytic everywhere, including infinity \cite[Section~5.64, p.~106]{WhittakerWatson1920}.
+The proofs of Theorem~\ref{thm:fundamental-theorem-algebra} by Liouville's theorem and of Theorem~\ref{thm:removable-singularity-holomorphic} by the function $(z-c)^2f(z)$ are those of the textbook of Lebl \cite[Sections~3.3 and~5.2]{Lebl2026}. Whittaker and Watson prove Theorem~\ref{thm:weierstrass-convergence} for uniformly convergent series of analytic functions \cite[Section~5.3]{WhittakerWatson1920}. They derive Corollary~\ref{cor:entire-limit-infinity} from Liouville's theorem for complex-valued functions that are analytic everywhere, including infinity \cite[Section~5.64, p.~106]{WhittakerWatson1920}.
 
 % formalisation-note
 

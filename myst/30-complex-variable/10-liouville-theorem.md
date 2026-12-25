@@ -7,7 +7,7 @@ This page contains:
 
 * Cauchy's estimates ({prf:ref}`thm-cauchy-estimates`), Liouville's theorem ({prf:ref}`thm-liouville`), and its versions for functions with a limit at infinity ({prf:ref}`cor-entire-limit-infinity`) and for functions of polynomial growth ({prf:ref}`thm-entire-polynomial-growth`);
 * the fundamental theorem of algebra ({prf:ref}`thm-fundamental-theorem-algebra`) and the factorisation of real polynomials ({prf:ref}`cor-real-polynomial-factors`);
-* the theorem on removable singularities ({prf:ref}`thm-removable-singularity`) and the difference quotients of a holomorphic function ({prf:ref}`cor-difference-quotient-holomorphic`);
+* the theorem on removable singularities ({prf:ref}`thm-removable-singularity-holomorphic`) and the difference quotients of a holomorphic function ({prf:ref}`cor-difference-quotient-holomorphic`);
 * limits ({prf:ref}`thm-weierstrass-convergence`) and series ({prf:ref}`cor-holomorphic-series`) of holomorphic functions, with the zeta function as an example ({prf:ref}`ex-zeta-half-plane`).
 
 **Conventions.** The conventions of [](#sec-holomorphic-functions) are in force: $U$ is an open subset of $\mathbb{C}$, $E$ is a complex Banach space, of which $E=\mathbb{C}$ is the main case, and $B(c,R)$ and $\overline B(c,R)$ are the open and the closed disc. Locally uniform convergence is defined in {prf:ref}`def-uniform-convergence`(4). For functions on $U$ it means that every point of $U$ is the centre of a disc in $U$ on which the functions converge uniformly, and it is the same as uniform convergence on every compact subset of $U$ ({prf:ref}`prop-locally-uniform-convergence`(4)). A holomorphic function has derivatives of all orders ({prf:ref}`thm-holomorphic-analytic`), and we use this without further mention.
@@ -94,7 +94,7 @@ Let $P\in\mathbb{R}[x]$ be irreducible. It has a zero $z\in\mathbb{C}$ by {prf:r
 ## Removable singularities
 
 :::{prf:theorem} Riemann's theorem on removable singularities
-:label: thm-removable-singularity
+:label: thm-removable-singularity-holomorphic
 
 Let $c\in U$, and let $f\colon U\setminus\{c\}\to E$ be holomorphic. The following are equivalent:
 
@@ -125,7 +125,7 @@ is holomorphic on $U$.
 :::
 
 :::{prf:proof}
-The function $g$ is holomorphic on $U\setminus\{c\}$ by {prf:ref}`prop-holomorphic-rules`, and it is continuous at $c$ by the definition of $f'(c)$. So the claim follows from {prf:ref}`thm-removable-singularity`.
+The function $g$ is holomorphic on $U\setminus\{c\}$ by {prf:ref}`prop-holomorphic-rules`, and it is continuous at $c$ by the definition of $f'(c)$. So the claim follows from {prf:ref}`thm-removable-singularity-holomorphic`.
 :::
 
 ## Limits and series of holomorphic functions
@@ -196,7 +196,7 @@ In his dissertation of 1851 Riemann proves that a function $w$ of a complex vari
 and continuous, together with all its derivatives, if it is not discontinuous along a line and if
 $(z-z')w$ becomes infinitely small near every point $z'$. Discontinuities that can be removed by
 changing a single value are excluded there from the beginning (Article 12 of {cite}`Riemann1851`).
-The assumption on $(z-z')w$ is condition (d) of {prf:ref}`thm-removable-singularity`.
+The assumption on $(z-z')w$ is condition (d) of {prf:ref}`thm-removable-singularity-holomorphic`.
 
 According to Bottazzini, Weierstrass proved in 1841 the Laurent expansion of a function in an
 annulus, without knowledge of the related results of Cauchy. In a later paper he proved estimates
@@ -205,7 +205,7 @@ and he obtained from it the theorem on the differentiation of uniformly converge
 papers remained in manuscript at the time (Section 1, pp. 925–926 of {cite}`Bottazzini2002`).
 
 The proofs of {prf:ref}`thm-fundamental-theorem-algebra` by Liouville's theorem and of
-{prf:ref}`thm-removable-singularity` by the function $(z-c)^2f(z)$ are those of the textbook of
+{prf:ref}`thm-removable-singularity-holomorphic` by the function $(z-c)^2f(z)$ are those of the textbook of
 Lebl (Sections 3.3 and 5.2 of {cite}`Lebl2026`). Whittaker and Watson prove
 {prf:ref}`thm-weierstrass-convergence` for uniformly convergent series of analytic functions
 (Section 5.3 of {cite}`WhittakerWatson1920`). They derive {prf:ref}`cor-entire-limit-infinity`
