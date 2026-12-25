@@ -237,5 +237,5 @@ also in {prf:ref}`thm-pell-solutions`, where they serve for the construction of 
 % formalisation-note
 
 The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib the units of rings of integers are in `Mathlib/NumberTheory/NumberField/Units/Basic.lean`, the unit theorem is in `Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean`, and the regulator is in
-`Mathlib/NumberTheory/NumberField/Units/Regulator.lean` (all by Xavier Roblot). There the logarithmic embedding leaves out the coordinate of one infinite place. Pell's equation is in `Mathlib/NumberTheory/Pell.lean` (by Michael Geißer and Michael Stoll). Results on the units of quadratic fields and some of the units in
+`Mathlib/NumberTheory/NumberField/Units/Regulator.lean` (all by Xavier Roblot). There the logarithmic embedding leaves out the coordinate of one infinite place. Pell's equation is in `Mathlib/NumberTheory/Pell.lean` (by Michael Geißer and Michael Stoll). The rank of the units of $\mathbb{Q}$ and of quadratic fields, the roots of unity in these fields, and some of the units in
 {prf:ref}`ex-fundamental-units` are in Tau Ceti (by the Tau Ceti contributors), in the folder `TauCeti/NumberTheory/NumberField`.

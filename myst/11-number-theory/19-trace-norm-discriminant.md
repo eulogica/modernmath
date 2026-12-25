@@ -32,7 +32,7 @@ of $K$.
 :::{prf:proposition} Rules for the trace and the norm
 :label: prop-trace-norm-rules
 
-1. The map $\operatorname{Tr}_{L/K}\colon L\to K$ is $K$-linear. For all $x,y\in L$ we have $\operatorname{N}_{L/K}(xy)=\operatorname{N}_{L/K}(x)\operatorname{N}_{L/K}(y)$.
+1. The trace is a $K$-linear map from $L$ to $K$, and $\operatorname{N}_{L/K}(xy)=\operatorname{N}_{L/K}(x)\operatorname{N}_{L/K}(y)$ for all $x,y\in L$.
 1. For $a\in K$ and $x\in L$ we have $\operatorname{Tr}_{L/K}(a)=na$, $\operatorname{N}_{L/K}(a)=a^n$, and $\operatorname{N}_{L/K}(ax)=a^n\operatorname{N}_{L/K}(x)$.
 1. We have $\operatorname{N}_{L/K}(x)=0$ if and only if $x=0$. So $\operatorname{N}_{L/K}$ gives a homomorphism of groups $L^\times\to K^\times$.
 1. If $\varphi\colon L\to L'$ is a $K$-isomorphism of extensions of $K$, then $\operatorname{Tr}_{L'/K}(\varphi(x))=\operatorname{Tr}_{L/K}(x)$ and $\operatorname{N}_{L'/K}(\varphi(x))=\operatorname{N}_{L/K}(x)$ for all $x\in L$.
