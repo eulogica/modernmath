@@ -177,13 +177,15 @@ Hence for $0<r\le s_0$ the set $E_r(x)$ contains a congruent copy of $\{v:|v|<r,
 :label: lem-campanato-means
 
 Let $\alpha>0$, $\kappa>0$, $M\ge0$, and $R>0$, where $\alpha>1$ is allowed. Let $E\subseteq\mathbb{R}^n$ be measurable, let $u$ be integrable on every bounded subset of $E$, and let $x\in\mathbb{R}^n$ be a point with
+
 $$
-|E_r(x)|\ge\kappa\,r^n\quad\text{and}\quad\int_{E_r(x)}|u-u_{x,r}|\,dy\le M\,r^{n+\alpha}\qquad\text{for }0<r\le R.\tag{1}
-$$
+|E_r(x)|\ge\kappa\,r^n\quad\text{and}\quad\int_{E_r(x)}|u-u_{x,r}|\,dy\le M\,r^{n+\alpha}\qquad\text{for }0<r\le R.
+$$ (eq-campanato-condition-centre)
+
 There is a constant $C$ that depends only on $n$ and $\alpha$ such that the following hold.
 
 1. The limit $\bar u(x)=\lim_{r\to0}u_{x,r}$ exists, and $|\bar u(x)-u_{x,r}|\le\frac{CM}\kappa\,r^\alpha$ for $0<r\le R$.
-1. If (1) also holds for a point $y$ in place of $x$, and if $2|x-y|\le R$, then $|\bar u(x)-\bar u(y)|\le\frac{CM}\kappa\,|x-y|^\alpha$.
+1. If {eq}`eq-campanato-condition-centre` also holds for a point $y$ in place of $x$, and if $2|x-y|\le R$, then $|\bar u(x)-\bar u(y)|\le\frac{CM}\kappa\,|x-y|^\alpha$.
 
 :::
 
