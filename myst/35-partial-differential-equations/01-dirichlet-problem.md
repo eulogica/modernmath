@@ -13,7 +13,7 @@ This page contains:
 * Hadamard's example of continuous boundary values for which no continuously differentiable function has a finite Dirichlet integral ({prf:ref}`ex-hadamard`).
 
 **Conventions.** The conventions of [](#sec-sobolev-spaces) are in force: the set $\Omega\subseteq\mathbb{R}^n$ is open and not empty, functions are real-valued, and integrals refer to Lebesgue measure. We say that $\Omega$ *has width at most* $d>0$ if it lies between two parallel hyperplanes at distance $d$. A bounded set has
-width at most its diameter. The norm of $H^1(\Omega)$ is $\|u\|_{1,2}=(\|u\|_2^2+\|\nabla u\|_2^2)^{1/2}$. The coefficients of the operators are measurable functions, and conditions on them are required almost everywhere. Existence without smallness conditions on the terms of first order, and the regularity of weak solutions, are not treated.
+width at most its diameter. The norm of $H^1(\Omega)$ is $\|u\|_{1,2}=(\|u\|_2^2+\|\nabla u\|_2^2)^{1/2}$. The coefficients of the operators are measurable functions, and conditions on them are required almost everywhere. Existence without smallness conditions on the terms of first order is not treated. The regularity of weak solutions is the subject of [](#sec-interior-regularity) and [](#sec-boundary-regularity).
 
 ## Elliptic operators and their bilinear forms
 
