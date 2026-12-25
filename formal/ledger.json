@@ -11595,7 +11595,8 @@
   "kind": "lemma",
   "line": 215,
   "labels": [
-   "def:exact-functor-abelian"
+   "def:exact-functor-abelian",
+   "def:exact-functors"
   ],
   "sha256": null,
   "group": 2,
@@ -11673,7 +11674,8 @@
   "kind": "lemma",
   "line": 172,
   "labels": [
-   "def:exact-functor-abelian"
+   "def:exact-functor-abelian",
+   "def:exact-functors"
   ],
   "sha256": null,
   "group": 2,
@@ -11686,7 +11688,8 @@
   "kind": "lemma",
   "line": 113,
   "labels": [
-   "def:exact-functor-abelian"
+   "def:exact-functor-abelian",
+   "def:exact-functors"
   ],
   "sha256": null,
   "group": 2,
@@ -12659,12 +12662,26 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.Limits.PreservesFiniteColimits",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Preserves/Finite.lean",
+  "kind": "class",
+  "line": 57,
+  "labels": [
+   "def:exact-functors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.Limits.PreservesFiniteLimits",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Limits/Preserves/Finite.lean",
   "kind": "class",
   "line": 47,
   "labels": [
+   "def:exact-functors",
    "def:preserve-reflect-create"
   ],
   "sha256": null,
@@ -138473,6 +138490,32 @@
   "line": 305,
   "labels": [
    "def:exact-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ExactStructure.IsExtensionClosed",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Exact/ExtensionClosed.lean",
+  "kind": "structure",
+  "line": 92,
+  "labels": [
+   "def:thick-subcategory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ExactStructure.IsExtensionClosed.isClosedUnderIsomorphisms",
+  "source": "tauceti",
+  "file": "TauCeti/CategoryTheory/Exact/ExtensionClosed.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "def:thick-subcategory"
   ],
   "sha256": null,
   "group": 2,

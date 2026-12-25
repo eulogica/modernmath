@@ -1931,6 +1931,22 @@
    "start": 304,
    "kind": "abbrev"
   },
+  "TauCeti.ExactStructure.IsExtensionClosed": {
+   "file": "TauCeti/CategoryTheory/Exact/ExtensionClosed.lean",
+   "module": "TauCeti.CategoryTheory.Exact.ExtensionClosed",
+   "line": 92,
+   "end": 94,
+   "start": 86,
+   "kind": "structure"
+  },
+  "TauCeti.ExactStructure.IsExtensionClosed.isClosedUnderIsomorphisms": {
+   "file": "TauCeti/CategoryTheory/Exact/ExtensionClosed.lean",
+   "module": "TauCeti.CategoryTheory.Exact.ExtensionClosed",
+   "line": 114,
+   "end": 120,
+   "start": 112,
+   "kind": "theorem"
+  },
   "TauCeti.ExactStructure.IsInflation": {
    "file": "TauCeti/CategoryTheory/Exact/ExactStructure.lean",
    "module": "TauCeti.CategoryTheory.Exact.ExactStructure",

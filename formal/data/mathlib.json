@@ -7034,6 +7034,14 @@
    "start": 65,
    "kind": "abbrev"
   },
+  "CategoryTheory.Limits.PreservesFiniteColimits": {
+   "file": "Mathlib/CategoryTheory/Limits/Preserves/Finite.lean",
+   "module": "Mathlib.CategoryTheory.Limits.Preserves.Finite",
+   "line": 57,
+   "end": 60,
+   "start": 53,
+   "kind": "class"
+  },
   "CategoryTheory.Limits.PreservesFiniteLimits": {
    "file": "Mathlib/CategoryTheory/Limits/Preserves/Finite.lean",
    "module": "Mathlib.CategoryTheory.Limits.Preserves.Finite",

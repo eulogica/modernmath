@@ -757,6 +757,33 @@ def:strict-morphism:
       morphism is monic and epic in a quasi-abelian category.
     checked: 2026-12-25
 
+def:exact-functors:
+  - decl: [CategoryTheory.Limits.PreservesFiniteLimits, CategoryTheory.Limits.PreservesFiniteColimits, CategoryTheory.Functor.preservesFiniteLimits_tfae, CategoryTheory.Functor.preservesFiniteColimits_tfae, CategoryTheory.Functor.exact_tfae]
+    match: partial
+    note: >-
+      The first two are the finitely continuous and the finitely cocontinuous
+      functors. The other three are the last claim: for an additive functor
+      between abelian categories, left exactness, right exactness, and
+      exactness in the sense of this page are equivalent to the preservation of
+      finite limits, of finite colimits, and of both. These notions for
+      functors between quasi-abelian categories, and the statement on finitely
+      continuous exact functors, are not among these declarations.
+    checked: 2026-12-25
+
+def:thick-subcategory:
+  - decl: [TauCeti.ExactStructure.IsExtensionClosed, TauCeti.ExactStructure.IsExtensionClosed.isClosedUnderIsomorphisms]
+    source: tauceti
+    match: partial
+    note: >-
+      Closure under extensions of a full subcategory, given by a predicate on
+      objects, relative to an exact structure
+      (Definition~\ref{def:exact-structure}), here the one of all short exact
+      sequences; if the subcategory contains a zero object, it is then strictly
+      full. That the short exact sequences of a quasi-abelian category form an
+      exact structure is not among these declarations, and there are no
+      quasi-abelian subcategories.
+    checked: 2026-12-25
+
 def:projective-injective:
   - decl: [TauCeti.ExactStructure.isProjective, TauCeti.ExactStructure.isInjective, TauCeti.ExactStructure.EnoughProjectives, TauCeti.ExactStructure.EnoughInjectives]
     source: tauceti
