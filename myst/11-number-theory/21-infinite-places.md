@@ -70,6 +70,8 @@ An *infinite place* of $K$ is a function $v\colon K\to\mathbb{R}$ of the form $v
 $\sigma$ is real, and *complex* otherwise. We put $K_v=\mathbb{R}$ and $n_v=1$ if $v$ is real, and $K_v=\mathbb{C}$ and $n_v=2$ if $v$ is complex. For every infinite place $v$ we choose an embedding $\sigma_v$ with $|x|_v=|\sigma_v(x)|$. So $K$ has $r_1$ real and $r_2$ complex places, and $\sum_vn_v=r_1+2r_2=n$.
 :::
 
+The field $\mathbb{Q}$ has only one infinite place, the usual absolute value. By Ostrowski's theorem ({prf:ref}`thm-ostrowski-rational-numbers`) every absolute value on $\mathbb{Q}$ that is not trivial is a power of it or a power of a $p$-adic absolute value for a prime number $p$. The non-Archimedean absolute values are treated on [](#sec-non-archimedean-absolute-values).
+
 :::{prf:proposition} Trace and norm by infinite places
 :label: prop-infinite-places-norm
 

@@ -86,7 +86,7 @@ positive and does not depend on $n$. Then $|n|=n^s$ for all $n\geq1$, and $|x|=|
 For a prime number $p$ we have $|p|_p<1$, whereas $|p|_\infty>1$ and $|p|_q=1$ for all prime numbers $q\neq p$. So the last statement follows from {prf:ref}`prop-absolute-value-basics`(2).
 :::
 
-That every Archimedean absolute value on $\mathbb{Q}$ defines the usual topology is also a part of {prf:ref}`thm-archimedean-complete-fields`, which describes the complete fields with an Archimedean absolute value.
+That every Archimedean absolute value on $\mathbb{Q}$ defines the usual topology is also a part of {prf:ref}`thm-archimedean-complete-fields`, which describes the complete fields with an Archimedean absolute value. The Archimedean absolute values that a number field gets from its embeddings into $\mathbb{C}$ are its infinite places ({prf:ref}`def-infinite-places`).
 
 :::{prf:theorem} Absolute values of $k(X)$
 :label: thm-absolute-values-rational-functions
