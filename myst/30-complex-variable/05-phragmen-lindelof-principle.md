@@ -167,14 +167,18 @@ theorem of the theory of functions.
 
 According to Cartwright, Hadamard stated the three circles theorem in a note on entire functions
 of 1896, and he does not seem to have thought a proof necessary until others had given theirs (p.
-733 of {cite}`Cartwright1965`). The theorem and its form as a statement on convexity are in the
-textbook of Titchmarsh (Sections 5.3 and 5.32 of {cite}`Titchmarsh1939`). Tao calls the theorem
-for a strip Lindelöf's theorem, and he proves it under a condition on the growth like the one of
-{prf:ref}`thm-phragmen-lindelof-strip` (Section 1.11 of {cite}`Tao2010`). Cwikel names Hadamard
-for the three circles theorem and Doetsch for its variant for three lines (p. 11 of
-{cite}`Cwikel2014`). In these lecture notes, which are on arXiv and have not been refereed, he
-proves the three lines theorem with the auxiliary function $e^{\varepsilon z^2}$, for functions
-with at most linear growth, and he uses it for the complex interpolation spaces of Calderón.
+733 of {cite}`Cartwright1965`). Landau reports in 1916 that Blumenthal and Faber found it again
+independently, and that Hadamard published his proof later, in a text of 1912 (pp. 14 and 105 of
+{cite}`Landau1916`). Landau states the inequality for three circles and remarks that it says that
+$\log M(\varrho)$ is a convex function of $\log\varrho$. He proves it by the maximum modulus
+principle for the functions $z^\alpha f(z)$ with a real number $\alpha$ (§21, pp. 76–77 of
+{cite}`Landau1916`). Tao calls the theorem for a strip Lindelöf's theorem, and he proves it
+under a condition on the growth like the one of {prf:ref}`thm-phragmen-lindelof-strip` (Section
+1.11 of {cite}`Tao2010`). Cwikel names Hadamard for the three circles theorem and Doetsch for its
+variant for three lines (p. 11 of {cite}`Cwikel2014`). In these lecture notes, which are on arXiv
+and have not been refereed, he proves the three lines theorem with the auxiliary function
+$e^{\varepsilon z^2}$, for functions with at most linear growth, and he uses it for the complex
+interpolation spaces of Calderón.
 
 % formalisation-note
 

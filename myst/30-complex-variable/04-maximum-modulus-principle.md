@@ -214,10 +214,15 @@ principle whose role in analysis is known (p. 381 of {cite}`PhragmenLindelof1908
 
 In a paper of 1897 on the zeros of entire functions, Borel bounds the coefficients of an entire
 function by the largest value of its real part on a circle, and he deduces a bound for the
-function on smaller circles (pp. 365–366 of {cite}`Borel1897`). Titchmarsh gives the inequality of
-{prf:ref}`thm-borel-caratheodory` the names of Borel and Carathéodory, refers to this paper and to
-a book of Landau, and proves it by the Schwarz lemma for the function $\frac f{2M-f}$ (Section 5.5
-of {cite}`Titchmarsh1939`). The proof given here is the same, and it is also the one of Mathlib.
+function on smaller circles (pp. 365–366 of {cite}`Borel1897`). In his handbook of 1909 Landau
+proves an inequality almost like the one of {prf:ref}`thm-borel-caratheodory` (§73, pp. 299–301 of
+{cite}`Landau1909`). He attributes it to Carathéodory, who had communicated it to him in a letter,
+and he says that Hadamard had worked with a less sharp estimate (p. 894 of {cite}`Landau1909`). In
+his book of 1916 he gives a weaker form, also as a lemma of Carathéodory, and refers to a letter
+of 1905 (p. 89 of {cite}`Landau1916`). If $f(0)=0$, his proof uses the function $h=\frac f{f-2M}$
+with $|h|\le1$, and the bound $\frac1R$ for $\frac{|h(z)|}{|z|}$ passes from the circle $|z|=R$ to
+the smaller circles (pp. 300–301 of {cite}`Landau1909`). The proof given here uses the function
+$-h$ and the Schwarz lemma, as in Mathlib.
 
 The proofs of the identity theorem and of the maximum modulus principle follow the textbook of
 Lebl {cite:p}`Lebl2026`, who treats complex-valued functions. He proves the open mapping theorem

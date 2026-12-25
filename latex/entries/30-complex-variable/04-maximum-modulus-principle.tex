@@ -66,7 +66,7 @@ The accumulation point has to belong to $U$: the function $\sin\frac1z$ is holom
 
 \begin{corollary}[Order of a product]\label{cor:order-of-product}
 \uses{def:order-of-zero, def:connected-space}
-\origin{\cite[Exercise~2.4.13(a)]{Lebl2026} and \cite[Section~2.61, Example~(iii)]{Titchmarsh1939} (item (2), for complex-valued functions)}
+\origin{\cite[Exercise~2.4.13(a)]{Lebl2026} (item (2), for complex-valued functions)}
 Let $\varphi\colon U\to\mathbb{C}$ and $f\colon U\to E$ be holomorphic.
 \begin{enumerate}
 \item We have $\operatorname{ord}_c(\varphi f)=\operatorname{ord}_c(\varphi)+\operatorname{ord}_c(f)$ for all $c\in U$.
@@ -136,7 +136,7 @@ For unbounded sets this is false: the function $e^z$ on the half-plane $\{z:\ope
 
 \begin{corollary}[Minimum modulus principle]\label{cor:minimum-modulus}
 \uses{def:holomorphic-function}
-\origin{\cite[Exercise~3.3.18(a)]{Lebl2026} (on a connected open set); \cite[Section~5.13]{Titchmarsh1939}}
+\origin{\cite[Exercise~3.3.18(a)]{Lebl2026} (on a connected open set)}
 Let $f\colon U\to\mathbb{C}$ be holomorphic and $c\in U$, and let $|f(z)|\ge|f(c)|$ for all $z$ in a neighbourhood of $c$. Then $f(c)=0$, or $f$ is constant near $c$.
 \end{corollary}
 
@@ -175,7 +175,7 @@ The theorem has no analogue for differentiable functions of a real variable: the
 
 \begin{corollary}[Functions with constant real part]\label{cor:constant-real-part}
 \uses{def:holomorphic-function, def:connected-space}
-\origin{\cite[Section~3.51]{Titchmarsh1939}}
+\origin{\cite[Exercise~2.1.5 and Theorem~3.3.6]{Lebl2026} (if the values of $f$ are real, and if $|f|$ has a local maximum)}
 Let $U$ be connected, and let $f\colon U\to\mathbb{C}$ be holomorphic. If one of the functions $\operatorname{Re}f$, $\operatorname{Im}f$, and $|f|$ is constant, then $f$ is constant.
 \end{corollary}
 
@@ -190,7 +190,7 @@ The next theorem bounds a holomorphic function by an upper bound of its real par
 
 \begin{theorem}[Borel--Carath\'eodory theorem]\label{thm:borel-caratheodory}
 \uses{def:holomorphic-function}
-\origin{\cite[Section~5.5, pp.~174--175]{Titchmarsh1939} (with the maximum of the real part on the circle $|z|=R$ in place of $M$)}
+\origin{\cite[\S73, pp.~299--301]{Landau1909} (for functions that are holomorphic on the closed disc, with the maximum of $\operatorname{Re}f$ on the circle $|z|=R$ in place of $M$, and in (2) with $|\operatorname{Im}f(0)|+\frac{R+|z|}{R-|z|}|\operatorname{Re}f(0)|$ in place of the last term)}
 Let $f\colon B(0,R)\to\mathbb{C}$ be holomorphic, and let $M>0$ with $\operatorname{Re}f(z)\le M$ for all $z\in B(0,R)$.
 \begin{enumerate}
 \item If $f(0)=0$, then $|f(z)|\le\dfrac{2M|z|}{R-|z|}$ for all $z\in B(0,R)$.
@@ -215,7 +215,7 @@ Let $f\colon B(0,R)\to\mathbb{C}$ be holomorphic, and let $M>0$ with $\operatorn
 
 The dissertation of Riemann of 1851 contains early forms of the theorems of this page. He proves that a function of a complex variable that is constant along a line is constant everywhere, and he describes the values of a nonconstant function as a surface that is spread over the plane without folds \cite[Article~15]{Riemann1851}. For the real part $u$ of such a function, which satisfies the equation $\partial_x^2u+\partial_y^2u=0$, he shows that $u$ has neither a maximum nor a minimum at an interior point if it is not constant \cite[Article~11]{Riemann1851}. In 1908 Phragm\'en and Lindel\"of recall the maximum modulus principle for a connected region as a principle whose role in analysis is known \cite[p.~381]{PhragmenLindelof1908}.
 
-In a paper of 1897 on the zeros of entire functions, Borel bounds the coefficients of an entire function by the largest value of its real part on a circle, and he deduces a bound for the function on smaller circles \cite[pp.~365--366]{Borel1897}. Titchmarsh gives the inequality of Theorem~\ref{thm:borel-caratheodory} the names of Borel and Carath\'eodory, refers to this paper and to a book of Landau, and proves it by the Schwarz lemma for the function $\frac f{2M-f}$ \cite[Section~5.5]{Titchmarsh1939}. The proof given here is the same, and it is also the one of Mathlib.
+In a paper of 1897 on the zeros of entire functions, Borel bounds the coefficients of an entire function by the largest value of its real part on a circle, and he deduces a bound for the function on smaller circles \cite[pp.~365--366]{Borel1897}. In his handbook of 1909 Landau proves an inequality almost like the one of Theorem~\ref{thm:borel-caratheodory} \cite[\S73, pp.~299--301]{Landau1909}. He attributes it to Carath\'eodory, who had communicated it to him in a letter, and he says that Hadamard had worked with a less sharp estimate \cite[p.~894]{Landau1909}. In his book of 1916 he gives a weaker form, also as a lemma of Carath\'eodory, and refers to a letter of 1905 \cite[p.~89]{Landau1916}. If $f(0)=0$, his proof uses the function $h=\frac f{f-2M}$ with $|h|\le1$, and the bound $\frac1R$ for $\frac{|h(z)|}{|z|}$ passes from the circle $|z|=R$ to the smaller circles \cite[pp.~300--301]{Landau1909}. The proof given here uses the function $-h$ and the Schwarz lemma, as in Mathlib.
 
 The proofs of the identity theorem and of the maximum modulus principle follow the textbook of Lebl \cite{Lebl2026}, who treats complex-valued functions. He proves the open mapping theorem by Rouch\'e's theorem \cite[Theorems~5.4.2 and~5.5.1]{Lebl2026}. Here it follows from the maximum modulus principle, as in Mathlib.
 

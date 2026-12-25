@@ -185,10 +185,10 @@ Taylor used it in 1938 to prove that the spectrum of every bounded operator on a
 space is not empty (Appendix B, p. 401 of {cite}`Rudin1991`).
 
 In 1799 Gauss published a proof that every polynomial in one variable with real coefficients is a
-product of real factors of degree $1$ and $2$ {cite:p}`Gauss1799`. According to Basu and Velleman,
-his proof contained a gap, which they fill in an elementary way. They quote Stillwell, who writes
-that the attempts to prove the fundamental theorem are often said to begin with d'Alembert in 1746
-{cite:p}`BasuVelleman2017`.
+product of real factors of degree $1$ and $2$ (Articles 2 and 4 of {cite}`Gauss1799`). According
+to Basu and Velleman, his proof contained a gap, which they fill in an elementary way. They quote
+Stillwell, who writes that the attempts to prove the fundamental theorem are often said to begin
+with d'Alembert in 1746 {cite:p}`BasuVelleman2017`.
 
 In his dissertation of 1851 Riemann proves that a function $w$ of a complex variable $z$ is finite
 and continuous, together with all its derivatives, if it is not discontinuous along a line and if
@@ -207,8 +207,9 @@ The proof of the fundamental theorem of algebra by Liouville's theorem and the p
 {prf:ref}`thm-removable-singularity` by the function $(z-c)^2f(z)$ are those of the textbook of
 Lebl (Sections 3.3 and 5.2 of {cite}`Lebl2026`). Whittaker and Watson prove the theorem on limits
 for uniformly convergent series of analytic functions (Section 5.3 of
-{cite}`WhittakerWatson1920`). Titchmarsh states {prf:ref}`cor-entire-limit-infinity` for functions
-that are analytic everywhere, including infinity (Section 2.73, p. 94 of {cite}`Titchmarsh1939`).
+{cite}`WhittakerWatson1920`). They derive {prf:ref}`cor-entire-limit-infinity` from Liouville's
+theorem for complex-valued functions that are analytic everywhere, including infinity (Section
+5.64, p. 106 of {cite}`WhittakerWatson1920`).
 
 % formalisation-note
 
