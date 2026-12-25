@@ -224,16 +224,17 @@ published proof for the prime numbers is due to Euler (Chapter VI, pp. 227–231
 {cite}`Dickson1920`). Gauss derived the theorem and the uniqueness from the theory of quadratic
 forms (Art. 182 of {cite}`Gauss1801`). The proof of {prf:ref}`prop-primitive-two-squares` extends
 the proof with Thue's lemma that Shoup gives for prime numbers (Theorem 2.34 of
-{cite}`Shoup2008`).
+{cite}`Shoup2008`). The book of Stein uses continued fractions in the place of Thue's lemma
+(Section 5.7 of {cite}`Stein2017`).
 
 Lagrange says that Bachet verified the theorem on four squares for the numbers up to $325$ and had
 no proof of it. According to him, Euler showed that a product of sums of four squares is a sum of
 four squares, so that it suffices to consider prime numbers, and that every prime number divides a
-sum of two or three squares, but did not succeed in completing the proof. The memoir of Lagrange
-contains the first published proof (pp. 189–201 of {cite}`Lagrange1772Quatre`; Preface of
-{cite}`Dickson1920`). A simpler proof was found by Euler (Chapter VIII, p. 281 of
-{cite}`Dickson1920`). Girard remarked that some numbers, such as $7$, $15$, $23$, and $28$, are
-not sums of three squares (Chapter VIII, p. 276 of {cite}`Dickson1920`).
+sum of two or three squares that are not divisible by it, but did not succeed in completing the
+proof. The memoir of Lagrange contains the first published proof (pp. 189–201 of
+{cite}`Lagrange1772Quatre`; Preface of {cite}`Dickson1920`). A simpler proof was found by Euler
+(Chapter VIII, p. 281 of {cite}`Dickson1920`). Girard remarked that some numbers, such as $7$,
+$15$, $23$, and $28$, are not sums of three squares (Chapter VIII, p. 276 of {cite}`Dickson1920`).
 
 % formalisation-note
 

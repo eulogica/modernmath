@@ -301,7 +301,10 @@ that $\varphi(d)$ classes belong to the exponent $d$ (Chapter VII, pp. 181–182
 solutions of a congruence of degree $m$ he refers to Lagrange (Art. 43 of {cite}`Gauss1801`). He
 also determined which moduli have primitive roots, and he used the powers of $5$ for the moduli
 $2^k$ (Arts. 82–92 of {cite}`Gauss1801`; Chapter VII, p. 183 of {cite}`Dickson1919`). The proof of
-{prf:ref}`lem-orders-prime-powers` follows Shoup (Section 7.5 of {cite}`Shoup2008`).
+{prf:ref}`lem-orders-prime-powers` follows Shoup (Section 7.5 of {cite}`Shoup2008`). The book of
+Stein uses {prf:ref}`prop-order-properties`(3) for another proof of the existence of primitive
+roots modulo a prime number, as products of integers whose orders are prime powers (Theorem 2.5.8
+of {cite}`Stein2017`).
 
 % formalisation-note
 

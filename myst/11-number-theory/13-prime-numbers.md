@@ -158,8 +158,9 @@ Let $m$ and $n$ be positive integers.
 1. We have $v_p(mn)=v_p(m)+v_p(n)$ for all prime numbers $p$.
 1. We have $m\mid n$ if and only if $v_p(m)\leq v_p(n)$ for all prime numbers $p$. In particular, $p^k\mid n$ if and only if
    $k\leq v_p(n)$.
-1. We have $v_p(\gcd(m,n))=\min(v_p(m),v_p(n))$ and $v_p(\operatorname{lcm}(m,n))=\max(v_p(m),v_p(n))$ for all prime numbers $p$. So
-   $\gcd(m,n)\operatorname{lcm}(m,n)=mn$, and $m$ and $n$ are coprime if and only if no prime number divides both of them.
+1. For all prime numbers $p$ the valuation $v_p(\gcd(m,n))$ is the minimum of $v_p(m)$ and $v_p(n)$, and $v_p(\operatorname{lcm}(m,n))$
+   is their maximum. So $\gcd(m,n)\operatorname{lcm}(m,n)=mn$, and $m$ and $n$ are coprime if and only if no prime number divides both of
+   them.
 1. The integer $n$ is the square of an integer if and only if $v_p(n)$ is even for all prime numbers $p$.
 :::
 
