@@ -174,6 +174,11 @@ stem	primary	secondary	note
 15-linear-algebra/04-diagonalisation	15A20	15A18 15A27	generalised eigenspaces (15A18); commuting families (15A27)
 15-linear-algebra/05-bilinear-forms	15A63	11E39 15A21	normal forms of alternating forms (15A21)
 15-linear-algebra/06-quadratic-forms	15A63	11E04 11E10	forms over ordered fields (11E10)
+15-linear-algebra/07-tensor-products-of-modules	15A69	13C05 16D10	modules over commutative rings (13C05); direct sums and bases (16D10)
+15-linear-algebra/08-tensor-products-of-algebras	15A69	16S10 13B02	algebras given by universal properties (16S10); extension of scalars (13B02)
+15-linear-algebra/09-tensor-and-symmetric-algebras	15A78	15A69 16S10	tensor powers (15A69); free algebras (16S10)
+15-linear-algebra/10-exterior-algebra	15A75	15A15 15A69	determinants and minors (15A15); alternating maps (15A69)
+15-linear-algebra/11-clifford-algebras	15A66	11E88 15A63	algebras of quadratic forms (11E88); quadratic forms (15A63)
 16-associative-rings/01-semisimple-modules	16D60		
 16-associative-rings/02-wedderburn-artin	16D60	16P20 16S50	semisimple Artinian rings sit in 16D60 and 16P20
 16-associative-rings/03-density-theorem	16D60	16N60	MSC puts primitive rings in 16D60

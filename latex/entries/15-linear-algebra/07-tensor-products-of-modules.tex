@@ -94,14 +94,14 @@ Abelian groups are modules over $R=\mathbb{Z}$.
 
 \begin{proof}
 \uses{thm:tensor-product-universal-property}
-(1) The map $(a+m\mathbb{Z},b+n\mathbb{Z})\mapsto ab+d\mathbb{Z}$ is well defined, since $d$ divides $m$ and $n$, and it is bilinear. Let $h$ be the
-linear map that it gives by Theorem~\ref{thm:tensor-product-universal-property}(2), and let $u=(1+m\mathbb{Z})\otimes(1+n\mathbb{Z})$. The element
-$u$ generates $\mathbb{Z}/m\otimes\mathbb{Z}/n$ by part (1) of the theorem. We have $mu=0$ and $nu=0$, hence $du=0$, since $d$ is an integral linear combination
-of $m$ and $n$. As $h(u)=1+d\mathbb{Z}$ has order $d$, the order of $u$ is $d$. So $h$ maps a cyclic group of order $d$ onto a group of order $d$,
-and it is an isomorphism.
+(1) The map $(a+m\mathbb{Z},b+n\mathbb{Z})\mapsto ab+d\mathbb{Z}$ is well defined, since $d$ divides $m$ and $n$, and it is bilinear. Let
+$h$ be the linear map that it gives by Theorem~\ref{thm:tensor-product-universal-property}(2), and let
+$u=(1+m\mathbb{Z})\otimes(1+n\mathbb{Z})$. The element $u$ generates $\mathbb{Z}/m\otimes\mathbb{Z}/n$ by part (1) of the theorem. We have
+$mu=0$ and $nu=0$, hence $du=0$, since $d$ is an integral linear combination of $m$ and $n$. As $h(u)=1+d\mathbb{Z}$ has order $d$, the
+order of $u$ is $d$. So $h$ maps a cyclic group of order $d$ onto a group of order $d$, and it is an isomorphism.
 
-(2) Let $x\in E$ and $t\in T$, and let $n\geq1$ with $nt=0$. There is $x'\in E$ with $nx'=x$, and $x\otimes t=(nx')\otimes t=x'\otimes nt=0$. The pure tensors
-generate $E\otimes T$.
+(2) Let $x\in E$ and $t\in T$, and let $n\geq1$ with $nt=0$. There is $x'\in E$ with $nx'=x$, and
+$x\otimes t=(nx')\otimes t=x'\otimes nt=0$. The pure tensors generate $E\otimes T$.
 
 (3) In $\mathbb{Z}\otimes\mathbb{Z}/2$ we have $2\otimes\bar1=1\otimes2\bar1=0$. The map $2\mathbb{Z}\times\mathbb{Z}/2\to\mathbb{Z}/2$,
 $(2k,y)\mapsto ky$, is bilinear, and it takes $(2,\bar1)$ to $\bar1\neq0$. So $2\otimes\bar1\neq0$ in $2\mathbb{Z}\otimes\mathbb{Z}/2$ by
@@ -115,8 +115,8 @@ Theorem~\ref{thm:tensor-product-universal-property}(2).
 \origin{\cite[Chapter~XVI, Section~1, pp.~605--606]{Lang2002}; \cite[Chapter~2, p.~27]{AtiyahMacdonald1969}}
 Let $f\colon M\to M'$ and $g\colon N\to N'$ be linear maps.
 \begin{enumerate}
-\item There is exactly one linear map $f\otimes g\colon M\otimes N\to M'\otimes N'$ with $(f\otimes g)(x\otimes y)=f(x)\otimes g(y)$ for all $x\in M$ and
-  $y\in N$. It is linear in $f$ and linear in $g$.
+\item There is exactly one linear map $f\otimes g\colon M\otimes N\to M'\otimes N'$ with $(f\otimes g)(x\otimes y)=f(x)\otimes g(y)$ for all
+  $x\in M$ and $y\in N$. It is linear in $f$ and linear in $g$.
 \item We have $\mathrm{id}_M\otimes\mathrm{id}_N=\mathrm{id}_{M\otimes N}$, and $(f'f)\otimes(g'g)=(f'\otimes g')(f\otimes g)$ for linear maps
   $f'\colon M'\to M''$ and $g'\colon N'\to N''$.
 \item If $f$ and $g$ are surjective, then so is $f\otimes g$. If $f$ and $g$ have linear left inverses, then so has $f\otimes g$. If $f$ and $g$ are
@@ -127,8 +127,8 @@ Let $f\colon M\to M'$ and $g\colon N\to N'$ be linear maps.
 \begin{proof}
 \uses{thm:tensor-product-universal-property}
 (1) The map $(x,y)\mapsto f(x)\otimes g(y)$ is bilinear, so Theorem~\ref{thm:tensor-product-universal-property}(2) applies. The maps
-$(f_1+f_2)\otimes g$ and $f_1\otimes g+f_2\otimes g$ agree on the pure tensors, and so do $(af)\otimes g$ and $a(f\otimes g)$ for $a\in R$. Since the pure tensors
-generate $M\otimes N$, these maps are equal. The same holds in the second variable.
+$(f_1+f_2)\otimes g$ and $f_1\otimes g+f_2\otimes g$ agree on the pure tensors, and so do $(af)\otimes g$ and $a(f\otimes g)$ for $a\in R$.
+Since the pure tensors generate $M\otimes N$, these maps are equal. The same holds in the second variable.
 
 (2) Both sides agree on the pure tensors.
 
@@ -152,9 +152,9 @@ Let $M$, $N$, $P$ be modules.
   and each of them is the only linear map with these values. They are natural: they commute with the maps $f\otimes g$ of
   Proposition~\ref{prop:tensor-product-of-maps}.
 \item Let $n\geq1$, let $M_1,\dots,M_n$ be modules, and let $M_1\otimes\dots\otimes M_n=(M_1\otimes\dots\otimes M_{n-1})\otimes M_n$, with
-  $x_1\otimes\dots\otimes x_n=(x_1\otimes\dots\otimes x_{n-1})\otimes x_n$. The map $(x_1,\dots,x_n)\mapsto x_1\otimes\dots\otimes x_n$ is multilinear, that
-  is, linear in each variable. For every module $P$ and every multilinear map $\mu\colon M_1\times\dots\times M_n\to P$ there is exactly one linear map
-  $f\colon M_1\otimes\dots\otimes M_n\to P$ with $f(x_1\otimes\dots\otimes x_n)=\mu(x_1,\dots,x_n)$.
+  $x_1\otimes\dots\otimes x_n=(x_1\otimes\dots\otimes x_{n-1})\otimes x_n$. The map $(x_1,\dots,x_n)\mapsto x_1\otimes\dots\otimes x_n$ is
+  multilinear, that is, linear in each variable. For every module $P$ and every multilinear map $\mu\colon M_1\times\dots\times M_n\to P$
+  there is exactly one linear map $f\colon M_1\otimes\dots\otimes M_n\to P$ with $f(x_1\otimes\dots\otimes x_n)=\mu(x_1,\dots,x_n)$.
 \end{enumerate}
 \end{proposition}
 
@@ -164,21 +164,22 @@ Let $M$, $N$, $P$ be modules.
 $(x\otimes y)\otimes z$, which generate this module by Theorem~\ref{thm:tensor-product-universal-property}(1). This gives the uniqueness, and also the
 naturality, since the two maps that have to be compared agree on these elements.
 
-The bilinear map $(a,x)\mapsto ax$ gives a linear map $R\otimes M\to M$. The linear map $x\mapsto1\otimes x$ is its inverse, since $a\otimes x=1\otimes ax$. The
-bilinear map $(x,y)\mapsto y\otimes x$ gives a linear map $M\otimes N\to N\otimes M$, and the map obtained in the same way with $M$ and $N$
-exchanged is its inverse.
+The bilinear map $(a,x)\mapsto ax$ gives a linear map $R\otimes M\to M$. The linear map $x\mapsto1\otimes x$ is its inverse, since
+$a\otimes x=1\otimes ax$. The bilinear map $(x,y)\mapsto y\otimes x$ gives a linear map $M\otimes N\to N\otimes M$, and the map obtained in
+the same way with $M$ and $N$ exchanged is its inverse.
 
-For fixed $z\in P$ the bilinear map $(x,y)\mapsto x\otimes(y\otimes z)$ gives a linear map $h_z\colon M\otimes N\to M\otimes(N\otimes P)$. For fixed
-$t\in M\otimes N$ the map $z\mapsto h_z(t)$ is linear: this is clear if $t$ is a pure tensor, and it follows for sums of pure tensors. So $(t,z)\mapsto h_z(t)$ is bilinear and gives
-the linear map $h\colon(M\otimes N)\otimes P\to M\otimes(N\otimes P)$ with $(x\otimes y)\otimes z\mapsto x\otimes(y\otimes z)$. In the same way there is a linear
-map in the other direction with $x\otimes(y\otimes z)\mapsto(x\otimes y)\otimes z$. The two compositions fix the generators, so they are identities.
+For fixed $z\in P$ the bilinear map $(x,y)\mapsto x\otimes(y\otimes z)$ gives a linear map $h_z\colon M\otimes N\to M\otimes(N\otimes P)$.
+For fixed $t\in M\otimes N$ the map $z\mapsto h_z(t)$ is linear: this is clear if $t$ is a pure tensor, and it follows for sums of pure
+tensors. So $(t,z)\mapsto h_z(t)$ is bilinear and gives the linear map $h\colon(M\otimes N)\otimes P\to M\otimes(N\otimes P)$ with
+$(x\otimes y)\otimes z\mapsto x\otimes(y\otimes z)$. In the same way there is a linear map in the other direction with
+$x\otimes(y\otimes z)\mapsto(x\otimes y)\otimes z$. The two compositions fix the generators, so they are identities.
 
 (2) For $n=1$ take $f=\mu$. Let $n\geq2$, and let the statement hold for $n-1$. Write $T=M_1\otimes\dots\otimes M_{n-1}$. The map
-$(x_1,\dots,x_n)\mapsto(x_1\otimes\dots\otimes x_{n-1})\otimes x_n$ is linear in each variable. By induction the elements $x_1\otimes\dots\otimes x_{n-1}$ generate $T$,
-so the elements $x_1\otimes\dots\otimes x_n$ generate $T\otimes M_n$, and $f$ is unique. For $x_n\in M_n$ let $f_{x_n}\colon T\to P$ be the linear map that belongs to
-the multilinear map $\mu(\cdot,\dots,\cdot,x_n)$. For fixed $t\in T$ the map $x_n\mapsto f_{x_n}(t)$ is linear, since this holds for the generators
-$t=x_1\otimes\dots\otimes x_{n-1}$ of $T$. So $(t,x_n)\mapsto f_{x_n}(t)$ is bilinear, and the linear map $f$ on $T\otimes M_n$ that belongs to it has the
-values in the statement.
+$(x_1,\dots,x_n)\mapsto(x_1\otimes\dots\otimes x_{n-1})\otimes x_n$ is linear in each variable. By induction the elements
+$x_1\otimes\dots\otimes x_{n-1}$ generate $T$, so the elements $x_1\otimes\dots\otimes x_n$ generate $T\otimes M_n$, and $f$ is unique. For
+$x_n\in M_n$ let $f_{x_n}\colon T\to P$ be the linear map that belongs to the multilinear map $\mu(\cdot,\dots,\cdot,x_n)$. For fixed
+$t\in T$ the map $x_n\mapsto f_{x_n}(t)$ is linear, since this holds for the generators $t=x_1\otimes\dots\otimes x_{n-1}$ of $T$. So
+$(t,x_n)\mapsto f_{x_n}(t)$ is bilinear, and the linear map $f$ on $T\otimes M_n$ that belongs to it has the values in the statement.
 \end{proof}
 
 By (1), parentheses in tensor products of several modules can be omitted.
@@ -198,9 +199,9 @@ $N\otimes\bigoplus_{i\in I}M_i\cong\bigoplus_{i\in I}(N\otimes M_i)$.
 \uses{thm:tensor-product-universal-property, prop:tensor-product-of-maps, prop:tensor-product-isomorphisms}
 The map $((x_i)_i,y)\mapsto(x_i\otimes y)_i$ is bilinear, so it gives a unique linear map $h$. Let $\iota_j$ be the inclusion of $M_j$ in
 $\bigoplus_iM_i$. The maps $\iota_j\otimes\mathrm{id}_N$ of Proposition~\ref{prop:tensor-product-of-maps} give a linear map $k$ from
-$\bigoplus_i(M_i\otimes N)$ to $(\bigoplus_iM_i)\otimes N$. Then $kh$ takes $(x_i)_i\otimes y$ to $\sum_i\iota_i(x_i)\otimes y=(x_i)_i\otimes y$, and $hk$
-fixes $x\otimes y\in M_j\otimes N$ for every $j$. So $hk$ and $kh$ are identities. The last statement follows by the symmetry of the tensor product
-(Proposition~\ref{prop:tensor-product-isomorphisms}(1)).
+$\bigoplus_i(M_i\otimes N)$ to $(\bigoplus_iM_i)\otimes N$. Then $kh$ takes $(x_i)_i\otimes y$ to
+$\sum_i\iota_i(x_i)\otimes y=(x_i)_i\otimes y$, and $hk$ fixes $x\otimes y\in M_j\otimes N$ for every $j$. So $hk$ and $kh$ are identities.
+The last statement follows by the symmetry of the tensor product (Proposition~\ref{prop:tensor-product-isomorphisms}(1)).
 \end{proof}
 
 \subsection{Bases}\label{sec:tensor-products-bases}
@@ -210,8 +211,8 @@ fixes $x\otimes y\in M_j\otimes N$ for every $j$. So $hk$ and $kh$ are identitie
 \origin{\cite[Chapter~XVI, Proposition~2.3 and Corollary~2.4]{Lang2002}}
 Let $M$ be a module with a basis $(e_i)_{i\in I}$, and let $N$ be a module.
 \begin{enumerate}
-\item Every element of $M\otimes N$ can be written in exactly one way as $\sum_{i\in I}e_i\otimes y_i$ with $y_i\in N$ and $y_i=0$ for all but finitely many
-  $i$.
+\item Every element of $M\otimes N$ can be written in exactly one way as $\sum_{i\in I}e_i\otimes y_i$ with $y_i\in N$ and $y_i=0$ for all
+  but finitely many $i$.
 \item If $N$ has a basis $(f_j)_{j\in J}$, then $(e_i\otimes f_j)_{(i,j)\in I\times J}$ is a basis of $M\otimes N$.
 \end{enumerate}
 \end{theorem}
@@ -236,9 +237,10 @@ $\sum_ie_i\otimes y_i=\sum_{i,j}b_{ij}\,e_i\otimes f_j$.
 Let $V$ and $W$ be vector spaces over a field.
 \begin{enumerate}
 \item We have $\dim(V\otimes W)=\dim V\cdot\dim W$, a product of cardinals.
-\item Let $w_1,\dots,w_n\in W$ be linearly independent and distinct, and let $v_1,\dots,v_n\in V$ with $\sum_{k=1}^nv_k\otimes w_k=0$. Then $v_k=0$ for all $k$.
-  In particular $v\otimes w\neq0$ if $v\neq0$ and $w\neq0$.
-\item If $V'$ is a subspace of $V$ and $W'$ a subspace of $W$, then the linear map $V'\otimes W'\to V\otimes W$ with $v\otimes w\mapsto v\otimes w$ is injective.
+\item Let $w_1,\dots,w_n$ be linearly independent and distinct elements of $W$, and let $v_1,\dots,v_n\in V$. If
+  $\sum_{k=1}^nv_k\otimes w_k=0$, then $v_k=0$ for all $k$. In particular $v\otimes w\neq0$ if $v\neq0$ and $w\neq0$.
+\item If $V'$ is a subspace of $V$ and $W'$ a subspace of $W$, then the linear map $V'\otimes W'\to V\otimes W$ with
+$v\otimes w\mapsto v\otimes w$ is injective.
 \end{enumerate}
 \end{corollary}
 
@@ -248,7 +250,8 @@ Let $V$ and $W$ be vector spaces over a field.
 Theorem~\ref{thm:tensor-product-free-modules}(2).
 
 (2) There is a basis of $W$ that contains $w_1,\dots,w_n$. By Theorem~\ref{thm:tensor-product-free-modules}(1), with the factors exchanged
-(Proposition~\ref{prop:tensor-product-isomorphisms}(1)), the coefficients $v_k$ of the element $0$ are $0$. If $w\neq0$, apply this to $n=1$ and $w_1=w$.
+(Proposition~\ref{prop:tensor-product-isomorphisms}(1)), the coefficients $v_k$ of the element $0$ are $0$. If $w\neq0$, apply this to $n=1$
+and $w_1=w$.
 
 (3) The inclusions have linear left inverses by Corollary~\ref{cor:linear-complements}(2), so Proposition~\ref{prop:tensor-product-of-maps}(3) applies.
 \end{proof}
@@ -258,21 +261,22 @@ Theorem~\ref{thm:tensor-product-free-modules}(2).
 \begin{proposition}[Tensor products and modules of linear maps]\label{prop:hom-tensor-adjunction}
 \uses{def:tensor-product-of-modules, def:adjunction}
 \origin{\cite[Chapter~XVI, Section~2, p.~607]{Lang2002}; \cite[Chapter~2, p.~28]{AtiyahMacdonald1969}}
-Let $M$, $N$, $P$ be modules, and let $\operatorname{Bil}_R(M,N;P)$ be the module of the bilinear maps $M\times N\to P$. There are isomorphisms of modules
+Let $M$, $N$, $P$ be modules, and let $\operatorname{Bil}_R(M,N;P)$ be the module of the bilinear maps $M\times N\to P$. There are
+isomorphisms of modules
 \[
 \operatorname{Hom}_R(M\otimes N,P)\to\operatorname{Bil}_R(M,N;P)\to\operatorname{Hom}_R(M,\operatorname{Hom}_R(N,P)).
 \]
-The first takes $f$ to $(x,y)\mapsto f(x\otimes y)$, and the second takes $\beta$ to $x\mapsto\beta(x,\cdot)$. They are natural in $M$ and in $P$, so the
-functor $M\mapsto M\otimes N$ is left adjoint to the functor $P\mapsto\operatorname{Hom}_R(N,P)$.
+The first takes $f$ to $(x,y)\mapsto f(x\otimes y)$, and the second takes $\beta$ to $x\mapsto\beta(x,\cdot)$. They are natural in $M$ and
+in $P$, so the functor $M\mapsto M\otimes N$ is left adjoint to the functor $P\mapsto\operatorname{Hom}_R(N,P)$.
 \end{proposition}
 
 \begin{proof}
 \uses{thm:tensor-product-universal-property, def:adjunction}
-Both maps are linear. The first is bijective by Theorem~\ref{thm:tensor-product-universal-property}(2). A map $\beta\colon M\times N\to P$ is
-bilinear if and only if each $\beta(x,\cdot)$ is linear and $x\mapsto\beta(x,\cdot)$ is linear. This gives the inverse
+Both maps are linear. The first is bijective by Theorem~\ref{thm:tensor-product-universal-property}(2). A map $\beta\colon M\times N\to P$
+is bilinear if and only if each $\beta(x,\cdot)$ is linear and $x\mapsto\beta(x,\cdot)$ is linear. This gives the inverse
 $\varphi\mapsto((x,y)\mapsto\varphi(x)(y))$ of the second map. If $h\colon M'\to M$ and $k\colon P\to P'$ are linear, then
-$k\circ f\circ(h\otimes\mathrm{id}_N)$ corresponds to $x'\mapsto k\circ\varphi(h(x'))$ when $f$ corresponds to $\varphi$. This is the naturality, and with it
-Definition~\ref{def:adjunction} is satisfied.
+$k\circ f\circ(h\otimes\mathrm{id}_N)$ corresponds to $x'\mapsto k\circ\varphi(h(x'))$ when $f$ corresponds to $\varphi$. This is the
+naturality, and with it Definition~\ref{def:adjunction} is satisfied.
 \end{proof}
 
 \begin{theorem}[Right exactness]\label{thm:tensor-product-right-exact}
@@ -284,26 +288,27 @@ Definition~\ref{def:adjunction} is satisfied.
   M'\otimes N\xrightarrow{f\otimes\mathrm{id}}M\otimes N\xrightarrow{g\otimes\mathrm{id}}M''\otimes N\to0
   \]
   is exact, and so is the sequence $N\otimes M'\to N\otimes M\to N\otimes M''\to0$.
-\item Let $g\colon M\to M''$ and $h\colon N\to N''$ be surjective linear maps. The kernel of $g\otimes h$ is the submodule of $M\otimes N$ generated by the
-  elements $x\otimes y$ with $g(x)=0$ or $h(y)=0$.
+\item Let $g\colon M\to M''$ and $h\colon N\to N''$ be surjective linear maps. The kernel of $g\otimes h$ is the submodule of $M\otimes N$
+  generated by the elements $x\otimes y$ with $g(x)=0$ or $h(y)=0$.
 \end{enumerate}
 \end{theorem}
 
 \begin{proof}
 \uses{thm:tensor-product-universal-property, prop:tensor-product-of-maps, prop:tensor-product-isomorphisms}
-(1) The map $g\otimes\mathrm{id}$ is surjective by Proposition~\ref{prop:tensor-product-of-maps}(3). Let $E$ be the image of $f\otimes\mathrm{id}$. Since $gf=0$,
-the map $g\otimes\mathrm{id}$ is zero on $E$ and induces a linear map $\bar g\colon(M\otimes N)/E\to M''\otimes N$. We have to show that $\bar g$ is injective.
-Let $x''\in M''$ and $y\in N$, and let $x_1,x_2\in M$ with $g(x_1)=g(x_2)=x''$. Then $x_1-x_2=f(x')$ for some $x'\in M'$, so
-$x_1\otimes y-x_2\otimes y=f(x')\otimes y\in E$. Hence the class of $x\otimes y$ modulo $E$ is the same for all $x\in M$ with $g(x)=x''$. This defines a map
-$M''\times N\to(M\otimes N)/E$. It is bilinear, so it gives a linear map $k\colon M''\otimes N\to(M\otimes N)/E$ with $k(g(x)\otimes y)=x\otimes y+E$.
-Then $k\bar g$ is the identity, and $\bar g$ is injective. The second sequence is exact by the symmetry of the tensor product
+(1) The map $g\otimes\mathrm{id}$ is surjective by Proposition~\ref{prop:tensor-product-of-maps}(3). Let $E$ be the image of
+$f\otimes\mathrm{id}$. Since $gf=0$, the map $g\otimes\mathrm{id}$ is zero on $E$ and induces a linear map
+$\bar g\colon(M\otimes N)/E\to M''\otimes N$. We have to show that $\bar g$ is injective. Let $x''\in M''$ and $y\in N$, and let
+$x_1,x_2\in M$ with $g(x_1)=g(x_2)=x''$. Then $x_1-x_2=f(x')$ for some $x'\in M'$, so $x_1\otimes y-x_2\otimes y=f(x')\otimes y\in E$. Hence
+the class of $x\otimes y$ modulo $E$ is the same for all $x\in M$ with $g(x)=x''$. This defines a map $M''\times N\to(M\otimes N)/E$. It is
+bilinear, so it gives a linear map $k\colon M''\otimes N\to(M\otimes N)/E$ with $k(g(x)\otimes y)=x\otimes y+E$. Then $k\bar g$ is the
+identity, and $\bar g$ is injective. The second sequence is exact by the symmetry of the tensor product
 (Proposition~\ref{prop:tensor-product-isomorphisms}(1)).
 
 (2) Let $D$ be the submodule in the statement. It is contained in the kernel. Let $t$ be in the kernel. We have
-$g\otimes h=(\mathrm{id}\otimes h)(g\otimes\mathrm{id})$, so $(g\otimes\mathrm{id})(t)$ is in the kernel of $\mathrm{id}\otimes h$ on $M''\otimes N$. By (1), applied to
-$\ker h\to N\to N''\to0$, it is a sum of elements $x''\otimes y$ with $h(y)=0$. As $g$ is surjective, there is $t'\in D$ with
-$(g\otimes\mathrm{id})(t')=(g\otimes\mathrm{id})(t)$. By (1), applied to $\ker g\to M\to M''\to0$, the difference $t-t'$ is a sum of elements $x\otimes y$ with
-$g(x)=0$. So $t\in D$.
+$g\otimes h=(\mathrm{id}\otimes h)(g\otimes\mathrm{id})$, so $(g\otimes\mathrm{id})(t)$ is in the kernel of $\mathrm{id}\otimes h$ on
+$M''\otimes N$. By (1), applied to $\ker h\to N\to N''\to0$, it is a sum of elements $x''\otimes y$ with $h(y)=0$. As $g$ is surjective,
+there is $t'\in D$ with $(g\otimes\mathrm{id})(t')=(g\otimes\mathrm{id})(t)$. By (1), applied to $\ker g\to M\to M''\to0$, the difference
+$t-t'$ is a sum of elements $x\otimes y$ with $g(x)=0$. So $t\in D$.
 \end{proof}
 
 \begin{proposition}[Tensor products with a quotient ring]\label{prop:tensor-product-with-quotient-ring}
@@ -316,14 +321,15 @@ isomorphism $(R/I)\otimes M\to M/IM$ with $(a+I)\otimes x\mapsto ax+IM$. In part
 \begin{proof}
 \uses{thm:tensor-product-right-exact, prop:tensor-product-isomorphisms}
 The sequence $I\to R\to R/I\to0$ is exact, so $(R/I)\otimes M$ is the quotient of $R\otimes M$ by the image of $I\otimes M$
-(Theorem~\ref{thm:tensor-product-right-exact}(1)). The isomorphism $R\otimes M\cong M$ of Proposition~\ref{prop:tensor-product-isomorphisms}(1) takes this image
-to $IM$. For $M=R/J$ we have $IM=(I+J)/J$, and $M/IM\cong R/(I+J)$.
+(Theorem~\ref{thm:tensor-product-right-exact}(1)). The isomorphism $R\otimes M\cong M$ of
+Proposition~\ref{prop:tensor-product-isomorphisms}(1) takes this image to $IM$. For $M=R/J$ we have $IM=(I+J)/J$, and $M/IM\cong R/(I+J)$.
 \end{proof}
 
 \begin{definition}[Flat modules]\label{def:flat-module}
 \uses{prop:tensor-product-of-maps}
 \origin{\cite[Chapter~XVI, Section~3, pp.~612--613]{Lang2002}; \cite[Proposition~2.19]{AtiyahMacdonald1969}}
-A module $N$ is \emph{flat} if for every injective linear map $f\colon M'\to M$ the map $f\otimes\mathrm{id}_N\colon M'\otimes N\to M\otimes N$ is injective.
+A module $N$ is \emph{flat} if for every injective linear map $f\colon M'\to M$ the map
+$f\otimes\mathrm{id}_N\colon M'\otimes N\to M\otimes N$ is injective.
 \end{definition}
 
 \begin{proposition}[Properties of flat modules]\label{prop:flat-modules}
@@ -341,16 +347,17 @@ A module $N$ is \emph{flat} if for every injective linear map $f\colon M'\to M$ 
 
 \begin{proof}
 \uses{thm:tensor-product-right-exact, prop:tensor-product-direct-sums, prop:tensor-product-isomorphisms, thm:existence-of-bases}
-(1) Let $N$ be flat, let $M'\to M\xrightarrow{g}M''$ be exact, and let $L$ be the image of $g$. By Theorem~\ref{thm:tensor-product-right-exact}(1) the sequence
-$M'\otimes N\to M\otimes N\to L\otimes N$ is exact, and $L\otimes N\to M''\otimes N$ is injective, since $N$ is flat. So the kernel of
-$M\otimes N\to M''\otimes N$ is the image of $M'\otimes N$. Conversely, a linear map $f\colon M'\to M$ is injective if and only if $0\to M'\to M$ is exact, and
-$0\otimes N=0$.
+(1) Let $N$ be flat, let $M'\to M\xrightarrow{g}M''$ be exact, and let $L$ be the image of $g$. By
+Theorem~\ref{thm:tensor-product-right-exact}(1) the sequence $M'\otimes N\to M\otimes N\to L\otimes N$ is exact, and
+$L\otimes N\to M''\otimes N$ is injective, since $N$ is flat. So the kernel of $M\otimes N\to M''\otimes N$ is the image of $M'\otimes N$.
+Conversely, a linear map $f\colon M'\to M$ is injective if and only if $0\to M'\to M$ is exact, and $0\otimes N=0$.
 
-(2) By Proposition~\ref{prop:tensor-product-direct-sums} the map $f\otimes\mathrm{id}$ on $M'\otimes\bigoplus_iN_i$ corresponds to the direct sum of the maps
-$f\otimes\mathrm{id}_{N_i}$. This sum is injective if and only if every summand is.
+(2) By Proposition~\ref{prop:tensor-product-direct-sums} the map $f\otimes\mathrm{id}$ on $M'\otimes\bigoplus_iN_i$ corresponds to the
+direct sum of the maps $f\otimes\mathrm{id}_{N_i}$. This sum is injective if and only if every summand is.
 
-(3) The module $R$ is flat, since $f\otimes\mathrm{id}_R$ corresponds to $f$ under the natural isomorphisms $M\otimes R\cong M$. So free modules, which are
-isomorphic to direct sums of copies of $R$, and their direct summands are flat by (2). Vector spaces have bases by Theorem~\ref{thm:existence-of-bases}.
+(3) The module $R$ is flat, since $f\otimes\mathrm{id}_R$ corresponds to $f$ under the natural isomorphisms $M\otimes R\cong M$. So free
+modules, which are isomorphic to direct sums of copies of $R$, and their direct summands are flat by (2). Vector spaces have bases by
+Theorem~\ref{thm:existence-of-bases}.
 
 (4) Under the associativity of the tensor product (Proposition~\ref{prop:tensor-product-isomorphisms}(1)) the map $f\otimes\mathrm{id}_{N\otimes N'}$
 corresponds to $(f\otimes\mathrm{id}_N)\otimes\mathrm{id}_{N'}$, which is injective if $f$ is.
@@ -364,8 +371,8 @@ $N\to N$, $y\mapsto ay$.
 \origin{\cite[Proposition~3.5 and Corollary~3.6]{AtiyahMacdonald1969}; \cite[Chapter~XVI, Proposition~3.2]{Lang2002}}
 Let $S$ be a multiplicative set in $R$, let $S^{-1}R$ be the ring of fractions, and let $M$ be a module.
 \begin{enumerate}
-\item Every element of $S^{-1}R\otimes M$ has the form $\frac1s\otimes x$ with $s\in S$ and $x\in M$. We have $\frac1s\otimes x=0$ if and only if $tx=0$ for some
-  $t\in S$.
+\item Every element of $S^{-1}R\otimes M$ has the form $\frac1s\otimes x$ with $s\in S$ and $x\in M$. We have $\frac1s\otimes x=0$ if and
+  only if $tx=0$ for some $t\in S$.
 \item The module $S^{-1}R$ is flat.
 \end{enumerate}
 \end{proposition}
@@ -376,10 +383,11 @@ Let $S$ be a multiplicative set in $R$, let $S^{-1}R$ be the ring of fractions, 
 $\sum_i\frac{a_i}{s_i}\otimes x_i=\sum_i\frac{a_ir_i}s\otimes x_i=\frac1s\otimes\sum_ia_ir_ix_i$. If $tx=0$ with $t\in S$, then
 $\frac1s\otimes x=\frac t{ts}\otimes x=\frac1{ts}\otimes tx=0$.
 
-For the converse, let $(x,s)\sim(x',s')$ for $x,x'\in M$ and $s,s'\in S$ if there is $t\in S$ with $t(s'x-sx')=0$. As for the ring of fractions, this is an
-equivalence relation, and the set $S^{-1}M$ of the classes $x/s$ is a module with $x/s+x'/s'=(s'x+sx')/(ss')$ and $a(x/s)=(ax)/s$. The map
-$S^{-1}R\times M\to S^{-1}M$, $(\frac as,x)\mapsto(ax)/s$, is well defined: if $u(as'-a's)=0$ with $u\in S$, then $u(s'ax-sa'x)=0$. It is bilinear, so it gives
-a linear map $S^{-1}R\otimes M\to S^{-1}M$. If $\frac1s\otimes x=0$, then $x/s=0/1$, so there is $t\in S$ with $tx=0$.
+For the converse, let $(x,s)\sim(x',s')$ for $x,x'\in M$ and $s,s'\in S$ if there is $t\in S$ with $t(s'x-sx')=0$. As for the ring of
+fractions, this is an equivalence relation, and the set $S^{-1}M$ of the classes $x/s$ is a module with $x/s+x'/s'=(s'x+sx')/(ss')$ and
+$a(x/s)=(ax)/s$. The map $S^{-1}R\times M\to S^{-1}M$, $(\frac as,x)\mapsto(ax)/s$, is well defined: if $u(as'-a's)=0$ with $u\in S$, then
+$u(s'ax-sa'x)=0$. It is bilinear, so it gives a linear map $S^{-1}R\otimes M\to S^{-1}M$. If $\frac1s\otimes x=0$, then $x/s=0/1$, so there
+is $t\in S$ with $tx=0$.
 
 (2) Let $f\colon M'\to M$ be linear and injective. By (1) an element of the kernel of $\mathrm{id}\otimes f$ has the form $\frac1s\otimes x$ with
 $\frac1s\otimes f(x)=0$, and there is $t\in S$ with $tf(x)=0$. Then $f(tx)=0$, so $tx=0$ and $\frac1s\otimes x=0$. By the symmetry of the tensor product
@@ -399,29 +407,31 @@ Let $R=\mathbb{Z}$.
 
 \begin{proof}
 \uses{prop:flat-modules, prop:localisation-flat, prop:tensor-product-isomorphisms}
-(1) The first statement is Proposition~\ref{prop:flat-modules}(5). The map $x\mapsto nx$ on $\mathbb{Z}$ gives the map $x\otimes y\mapsto nx\otimes y=x\otimes ny=0$.
+(1) The first statement is Proposition~\ref{prop:flat-modules}(5). The map $x\mapsto nx$ on $\mathbb{Z}$ gives the map
+$x\otimes y\mapsto nx\otimes y=x\otimes ny=0$.
 
-(2) The group $\mathbb{Q}$ is $S^{-1}\mathbb{Z}$ for the set $S$ of the nonzero integers, so it is flat by Proposition~\ref{prop:localisation-flat}(2). Two rational numbers
-$p/q$ and $p'/q'$ satisfy $(p'q)(p/q)-(pq')(p'/q')=0$, so a basis could not have two elements. A basis with one element $r$ is impossible too, since $r/2$
-is not an integral multiple of $r\neq0$, and $\mathbb{Q}\neq0$.
+(2) The group $\mathbb{Q}$ is $S^{-1}\mathbb{Z}$ for the set $S$ of the nonzero integers, so it is flat by
+Proposition~\ref{prop:localisation-flat}(2). Two rational numbers $p/q$ and $p'/q'$ satisfy $(p'q)(p/q)-(pq')(p'/q')=0$, so a basis could
+not have two elements. A basis with one element $r$ is impossible too, since $r/2$ is not an integral multiple of $r\neq0$, and
+$\mathbb{Q}\neq0$.
 \end{proof}
 
 \subsection{Free modules of finite rank}\label{sec:tensor-products-finite-rank}
 
 If $M$ has a finite basis $(e_1,\dots,e_n)$, then the \emph{dual basis} $(e_1^*,\dots,e_n^*)$ of $M^*$ consists of the linear forms with
-$e_i^*\bigl(\sum_ja_je_j\bigr)=a_i$. For $\varphi\in M^*$ we have $\varphi=\sum_i\varphi(e_i)e_i^*$. The trace $\operatorname{tr}f$ of an endomorphism $f$ of
-$M$ is the trace of its matrix with respect to a basis (Definition~\ref{def:matrix-trace}). It does not depend on the basis by
-Proposition~\ref{prop:trace-of-a-product}.
+$e_i^*\bigl(\sum_ja_je_j\bigr)=a_i$. For $\varphi\in M^*$ we have $\varphi=\sum_i\varphi(e_i)e_i^*$. The trace $\operatorname{tr}f$ of an
+endomorphism $f$ of $M$ is the trace of its matrix with respect to a basis (Definition~\ref{def:matrix-trace}). It does not depend on the
+basis by Proposition~\ref{prop:trace-of-a-product}.
 
 \begin{proposition}[Linear maps as tensors]\label{prop:linear-maps-as-tensors}
 \uses{def:tensor-product-of-modules, def:matrix-trace, prop:trace-of-a-product}
 \origin{\cite[Chapter~XVI, Corollary~5.5 and Proposition~5.7]{Lang2002}}
-Let $M$ and $N$ be modules, and let $\theta\colon M^*\otimes N\to\operatorname{Hom}_R(M,N)$ be the linear map with $\theta(\varphi\otimes y)(x)=\varphi(x)y$. Let
-$M$ have a finite basis $(e_1,\dots,e_n)$.
+Let $M$ and $N$ be modules, and let $\theta\colon M^*\otimes N\to\operatorname{Hom}_R(M,N)$ be the linear map with
+$\theta(\varphi\otimes y)(x)=\varphi(x)y$. Let $M$ have a finite basis $(e_1,\dots,e_n)$.
 \begin{enumerate}
 \item The map $\theta$ is an isomorphism, and its inverse takes $f\colon M\to N$ to $\sum_{i=1}^ne_i^*\otimes f(e_i)$.
-\item For $N=M$ let $c\colon M^*\otimes M\to R$ be the \emph{contraction}, the linear map with $c(\varphi\otimes x)=\varphi(x)$. Then $c(\theta^{-1}(f))=\operatorname{tr}f$ for
-  every endomorphism $f$ of $M$.
+\item For $N=M$ let $c\colon M^*\otimes M\to R$ be the \emph{contraction}, the linear map with $c(\varphi\otimes x)=\varphi(x)$. Then
+  $c(\theta^{-1}(f))=\operatorname{tr}f$ for every endomorphism $f$ of $M$.
 \end{enumerate}
 \end{proposition}
 
@@ -430,8 +440,8 @@ $M$ have a finite basis $(e_1,\dots,e_n)$.
 The map $(\varphi,y)\mapsto(x\mapsto\varphi(x)y)$ is bilinear, so $\theta$ exists, and $c$ exists for the same reason.
 
 (1) Let $\kappa(f)=\sum_ie_i^*\otimes f(e_i)$. Then $\theta(\kappa(f))(x)=\sum_ie_i^*(x)f(e_i)=f(x)$, and
-$\kappa(\theta(\varphi\otimes y))=\sum_ie_i^*\otimes\varphi(e_i)y=\bigl(\sum_i\varphi(e_i)e_i^*\bigr)\otimes y=\varphi\otimes y$. So $\theta$ and $\kappa$ are inverse to
-each other.
+$\kappa(\theta(\varphi\otimes y))=\sum_ie_i^*\otimes\varphi(e_i)y=\bigl(\sum_i\varphi(e_i)e_i^*\bigr)\otimes y=\varphi\otimes y$. So
+$\theta$ and $\kappa$ are inverse to each other.
 
 (2) By (1), $c(\theta^{-1}(f))=\sum_ie_i^*(f(e_i))$. The summand $e_i^*(f(e_i))$ is the entry in place $(i,i)$ of the matrix of $f$.
 \end{proof}
@@ -446,18 +456,20 @@ $(e_i^*\otimes f_j^*)$ to the dual basis of $(e_i\otimes f_j)$.
 
 \begin{proof}
 \uses{thm:tensor-product-universal-property, thm:tensor-product-free-modules}
-For $\varphi\in M^*$ and $\psi\in N^*$ the map $(x,y)\mapsto\varphi(x)\psi(y)$ is bilinear, so it gives a linear form $\varphi\cdot\psi$ on $M\otimes N$. The map
-$(\varphi,\psi)\mapsto\varphi\cdot\psi$ is bilinear, so it gives a linear map $M^*\otimes N^*\to(M\otimes N)^*$. The elements $e_i^*\otimes f_j^*$ form a basis of
-$M^*\otimes N^*$ and the elements $e_k\otimes f_l$ a basis of $M\otimes N$ by Theorem~\ref{thm:tensor-product-free-modules}(2). The form $e_i^*\cdot f_j^*$ is $1$ at
-$e_i\otimes f_j$ and $0$ at the other elements $e_k\otimes f_l$. So a basis is mapped to a basis.
+For $\varphi\in M^*$ and $\psi\in N^*$ the map $(x,y)\mapsto\varphi(x)\psi(y)$ is bilinear, so it gives a linear form $\varphi\cdot\psi$ on
+$M\otimes N$. The map $(\varphi,\psi)\mapsto\varphi\cdot\psi$ is bilinear, so it gives a linear map $M^*\otimes N^*\to(M\otimes N)^*$. The
+elements $e_i^*\otimes f_j^*$ form a basis of $M^*\otimes N^*$ and the elements $e_k\otimes f_l$ a basis of $M\otimes N$ by
+Theorem~\ref{thm:tensor-product-free-modules}(2). The form $e_i^*\cdot f_j^*$ is $1$ at $e_i\otimes f_j$ and $0$ at the other elements
+$e_k\otimes f_l$. So a basis is mapped to a basis.
 \end{proof}
 
 \begin{proposition}[Kronecker products]\label{prop:kronecker-product}
 \uses{prop:tensor-product-of-maps, def:matrix-trace}
 \origin{\cite[Exercise~2.27, p.~94]{Rotman2009}; \cite[Chapter~XVIII, Exercises, p.~725]{Lang2002}}
-Let $M$ and $N$ be modules with finite bases $(e_1,\dots,e_m)$ and $(f_1,\dots,f_n)$, let $f$ be an endomorphism of $M$ with the matrix $A=(a_{ij})$, and let $g$ be an
-endomorphism of $N$ with the matrix $B=(b_{kl})$. With respect to the basis $(e_i\otimes f_k)$ the entry of the matrix of $f\otimes g$ in the row $(i,k)$ and the column
-$(j,l)$ is $a_{ij}b_{kl}$. In the lexicographic order of the pairs this matrix is the \emph{Kronecker product}
+Let $M$ and $N$ be modules with finite bases $(e_1,\dots,e_m)$ and $(f_1,\dots,f_n)$, let $f$ be an endomorphism of $M$ with the matrix
+$A=(a_{ij})$, and let $g$ be an endomorphism of $N$ with the matrix $B=(b_{kl})$. With respect to the basis $(e_i\otimes f_k)$ the entry of
+the matrix of $f\otimes g$ in the row $(i,k)$ and the column $(j,l)$ is $a_{ij}b_{kl}$. In the lexicographic order of the pairs this matrix
+is the \emph{Kronecker product}
 \[
 A\otimes B=\begin{pmatrix}a_{11}B&\cdots&a_{1m}B\\\vdots&&\vdots\\a_{m1}B&\cdots&a_{mm}B\end{pmatrix}.
 \]
@@ -486,3 +498,23 @@ maps is described in Appendix~A of the book of Matsumura \cite{Matsumura1986}. T
 Kronecker product, are in Chapter~2 of the book of Rotman \cite{Rotman2009}. Lang, who takes the word \emph{flat} from Serre, and Atiyah and
 Macdonald define flat modules by the exactness of the tensor product, and they state the equivalence with
 Definition~\ref{def:flat-module}, which is Proposition~\ref{prop:flat-modules}(1).
+
+% formalisation-note
+
+The formalisation links to Mathlib on this page point to the directories \nolinkurl{Mathlib/LinearAlgebra} and
+\nolinkurl{Mathlib/RingTheory/Flat}. The tensor product, its universal property, and the tensor product of linear maps are in the files
+\texttt{Defs}, \texttt{Basic}, \texttt{Map}, and \texttt{Associator} of the folder \texttt{TensorProduct} (by Kenny Lau and Mario Carneiro),
+for modules over commutative semirings. The same folder contains the right exactness (\texttt{RightExactness}, by Antoine Chambert-Loir), the
+bases (\texttt{Basis}, by Jakob von Raumer), and the tensor products with quotient modules (\texttt{Quotient}, by Antoine Chambert-Loir and
+Jujian Zhang). Direct sums are in \nolinkurl{DirectSum/TensorProduct} (by Kenny Lau, Mario Carneiro, and Eric Wieser), the tensor
+product of a family of modules in \nolinkurl{PiTensorProduct/Basic} (by Fr\'ed\'eric Dupuis and Eric Wieser), and linear maps, duals, and the
+contraction in \texttt{Contraction} (by Oliver Nash and Antoine Labelle). Flat modules are in \texttt{Basic} (by Johan Commelin, Jujian
+Zhang, and Yongle Hu), \texttt{TorsionFree} (by Matthew Jasper and Kevin Buzzard), and \texttt{Localization} (by Junyan Xu) of the second
+directory.
+
+That the universal property determines the tensor product was not found in Mathlib, and neither were the statements on the dual basis in
+Proposition~\ref{prop:dual-of-tensor-product} and on the group $\mathbb{Q}$, which is not free, in Example~\ref{ex:non-flat-modules}. The
+isomorphism $(R/I)\otimes(R/J)\cong R/(I+J)$, which contains the first part of Example~\ref{ex:tensor-products-of-cyclic-groups}, was not
+found in Mathlib in this form, but it is in Tau Ceti (by the Tau Ceti contributors), in the file
+\nolinkurl{TauCeti/LinearAlgebra/TensorProduct/Quotient.lean}. The file \nolinkurl{TauCeti/Algebra/Module/ZMod/TensorProduct.lean} shows when
+the tensor product of a finite cyclic group with an abelian group is zero.
