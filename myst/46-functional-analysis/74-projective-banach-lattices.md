@@ -818,7 +818,7 @@ Corollaries 10.4 and 10.7, Theorem 11.1 of {cite}`DePagterWickstead2015`) and pa
 {prf:ref}`thm-ell-one-sums` (Theorem 11.11 and Example 11.12 of {cite}`DePagterWickstead2015`),
 and showed that $K$ is an absolute neighbourhood retract if $C(K)$ is $1^+$-projective
 (Proposition 11.7 of {cite}`DePagterWickstead2015`). Absolute neighbourhood retracts had been
-defined by Borsuk for compact metric spaces in 1932 {cite:p}`Borsuk1932`. Avilés,
+defined by Borsuk for compact metric spaces in 1932 ({cite}`Borsuk1932`; p. 241 of {cite}`Mardesic1999`). Avilés,
 Martínez-Cervantes, and Rodríguez Abellán proved the converse in 2020 (Theorem 1.4 of
 {cite}`AvilesMartinezCervantesRodriguezAbellan2020`); the constant $\lambda$ in the definition
 is also from their paper (Definition 1.1 of

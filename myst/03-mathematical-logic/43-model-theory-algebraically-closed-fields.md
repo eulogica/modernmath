@@ -560,7 +560,7 @@ of the completeness without elimination of quantifiers (Theorem 5.8.1, p. 59 of
 fields of characteristic $0$ is true in those of characteristic $p$ for all large $p$
 {cite:p}`RobinsonA1951`. The proof from categoricity in {prf:ref}`thm-acf-complete` became
 possible with the test of Łoś and Vaught of 1954 ({cite}`Los1954Categoricity`;
-{cite}`Vaught1954`). It is the proof given by Marker, who also explains how decidability follows
+{cite}`Vaught1954`; p. 319 of {cite}`Hodges1993`). It is the proof given by Marker, who also explains how decidability follows
 from completeness (Section 2.2 of {cite}`Marker2002`). Tent and Ziegler mention this proof (p.
 25 of {cite}`TentZiegler2012`) and also obtain the completeness from the elimination of
 quantifiers (Corollary 3.3.13 of {cite}`TentZiegler2012`).

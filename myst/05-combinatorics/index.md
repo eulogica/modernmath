@@ -118,7 +118,7 @@ maps, to lines of descent, and to games such as chess {cite:p}`Koenig1927`. Its 
 Hall's marriage theorem was found by Philip Hall in 1935 for finitely many sets (Theorem 1 of
 {cite}`Hall1935`). In 1927 van der Waerden proved his theorem on arithmetic progressions
 {cite:p}`VanDerWaerden1927`, which Hales and Jewett derived in 1963 from a theorem on words
-{cite:p}`HalesJewett1963`. Hindman's theorem on finite sums is from 1974 {cite:p}`Hindman1974`.
+(Section 2 of {cite}`HalesJewett1963`). Hindman's theorem on finite sums is from 1974 {cite:p}`Hindman1974`.
 The histories of these theorems are told on the pages about
 [Hall's marriage theorem](#sec-hall-marriage-theorem),
 [the Hales–Jewett theorem](#sec-hales-jewett-theorem), and

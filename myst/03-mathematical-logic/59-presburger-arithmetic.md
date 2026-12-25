@@ -612,9 +612,9 @@ structure $(\mathbb{N},+,\cdot)$, whose theory is not decidable, has more defina
 
 Presburger, a student of Tarski, presented at the congress of the mathematicians of the Slavic
 countries in 1929 a proof that the theory of the integers with addition is complete, and that
-finitely many steps decide whether a sentence is a theorem of it {cite:p}`Presburger1930`. The
-proof reduces sentences to a normal form by the elimination of quantifiers, a method that Skolem
-and Langford had used before. Presburger states that the result remains true when the order is
+finitely many steps decide whether a sentence is a theorem of it ({cite}`Presburger1930`;
+pp. 67–68 of {cite}`Haase2018`). The proof reduces sentences to a normal form by the elimination of quantifiers, a method that Skolem
+and Langford had used before (p. 50, note 11 of {cite}`Tarski1951Decision`). Presburger states that the result remains true when the order is
 added. Haase's survey {cite:p}`Haase2018` describes the origin of the work and later decision
 procedures.
 
