@@ -233,7 +233,7 @@ $\Gamma=\mathbb{Z}\gamma$, because $\delta-n\gamma\in\Gamma$ is in the interval 
 ({prf:ref}`prop-complete-subspaces`). So $\mathcal{O}$ is compact by {prf:ref}`thm-compact-metric-spaces`. The sets $x+\pi^n\mathcal{O}$ are then compact, and they form a basis of neighbourhoods of $x$. So $K$ is locally compact.
 :::
 
-By {prf:ref}`thm-compact-valuation-ring` the field $k((X))$ is locally compact if and only if $k$ is finite. The fields $\mathbb{Q}_p$ of $p$-adic numbers, which are treated on the next pages of this area, are locally compact.
+By {prf:ref}`thm-compact-valuation-ring` the field $k((X))$ is locally compact if and only if $k$ is finite. The fields $\mathbb{Q}_p$ of $p$-adic numbers, which are the topic of [](#sec-p-adic-numbers), are locally compact.
 
 % history
 
