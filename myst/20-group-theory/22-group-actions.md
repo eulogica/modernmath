@@ -321,3 +321,9 @@ Lagrange, and the statement that every group is isomorphic to a group of permuta
 Most statements of this page are in Mathlib. The class equation is due to Johan Commelin and Eric Rodriguez, and the bijections between orbits and
 cosets are due to Chris Hughes and Thomas Browning. The formulas in Mathlib measure the size of a set by a natural number that is $0$ for infinite
 sets. So the formulas with orders and indices have to be read with care when a group or an index is infinite.
+
+Four results of this page were not found in Mathlib, but they are in Tau Ceti, by the Tau Ceti contributors. {prf:ref}`prop-transitive-actions-cosets`(3) is in
+the file `CosetRepresentation.lean` of the folder `TauCeti/Algebra/GroupAction`. The file
+`ConjugatesOfSet.lean` of the folder `TauCeti/GroupTheory/Subgroup` contains {prf:ref}`thm-orbit-counting`(3) for subgroups of finite index, and the file
+`Conjugates.lean` of the folder `TauCeti/Algebra/Group/Subgroup` contains {prf:ref}`prop-number-of-conjugates`(2). The class equation of $A_4$ is in
+the file `Dixon/ClassData/Alternating/Four.lean` of the folder `TauCeti/RepresentationTheory/CharacterTable`.

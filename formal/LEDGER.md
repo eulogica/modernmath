@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 9999 | 654 | 0 | 10653 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 10000 | 687 | 0 | 10687 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -4109,6 +4109,7 @@ group.
 | `JoinedIn.refl` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 225 | `prop:paths` | Mathlib |  |
 | `JoinedIn.symm` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 229 | `prop:paths` | Mathlib |  |
 | `JoinedIn.trans` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 237 | `prop:paths` | Mathlib |  |
+| `JordanHolderLattice.Iso.linearEquiv` | Mathlib | def | `Mathlib/RingTheory/SimpleModule/Basic.lean`, line 550 | `thm:jordan-holder-groups` | Mathlib |  |
 | `KuratowskiEmbedding.embeddingOfSubset` | Mathlib | def | `Mathlib/Topology/MetricSpace/Kuratowski.lean`, line 39 | `thm:kuratowski-embedding` | Mathlib |  |
 | `KuratowskiEmbedding.embeddingOfSubset_isometry` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Kuratowski.lean`, line 59 | `thm:kuratowski-embedding` | Mathlib |  |
 | `KuratowskiEmbedding.exists_isometric_embedding` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Kuratowski.lean`, line 84 | `thm:kuratowski-embedding` | Mathlib |  |
@@ -10188,6 +10189,8 @@ group.
 | `ContinuousOn.index_eq_of_isPreconnected` | Tau Ceti | theorem | `TauCeti/Analysis/Fredholm/ContinuousFamily.lean`, line 76 | `cor:index-homotopy` | Tau Ceti |  |
 | `ConvexOn.isMinOn_iff_forall_apply_sub_nonneg` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/FirstVariation.lean`, line 82 | `prop:convex-variational-inequality` | Tau Ceti |  |
 | `ConvexOn.isMinOn_of_hasFDerivWithinAt_of_forall_apply_sub_nonneg` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/FirstVariation.lean`, line 74 | `prop:convex-variational-inequality` | Tau Ceti |  |
+| `Equiv.Perm.center_eq_bot` | Tau Ceti | theorem | `TauCeti/GroupTheory/Perm/Centralizer/Basic.lean`, line 114 | `ex:nilpotent-groups` | Tau Ceti |  |
+| `Equiv.exists_conj_permutationRepresentation_quotient_iff` | Tau Ceti | theorem | `TauCeti/Algebra/GroupAction/CosetRepresentation.lean`, line 373 | `prop:transitive-actions-cosets` | Tau Ceti |  |
 | `FirstOrder.Language.BoundedFormulaInf` | Tau Ceti | inductive | `TauCeti/ModelTheory/Infinitary/Syntax.lean`, line 75 | `def:infinitary-logic` | Tau Ceti |  |
 | `FirstOrder.Language.BoundedFormulaω` | Tau Ceti | abbrev | `TauCeti/ModelTheory/Infinitary/Syntax.lean`, line 94 | `def:infinitary-logic` | Tau Ceti |  |
 | `IsCompactOperator.exists_eLpNorm_le_mul_eLpNorm_add_mul_eLpNorm` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Compact/Ehrling.lean`, line 146 | `lem:compact-inclusion-inequality` | Tau Ceti |  |
@@ -10236,8 +10239,10 @@ group.
 | `QuasiconvexOn.le_liminf_of_tendsto_weak` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakSpace/Liminf.lean`, line 84 | `thm:convex-weakly-lsc` | Tau Ceti |  |
 | `QuasiconvexOn.lowerSemicontinuousOn_comp_toWeakSpace_symm` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakSpace/Basic.lean`, line 66 | `thm:convex-weakly-lsc` | Tau Ceti |  |
 | `QuasiconvexOn.lowerSemicontinuous_comp_toWeakSpace_symm` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakSpace/Basic.lean`, line 86 | `thm:convex-weakly-lsc` | Tau Ceti |  |
+| `RelSeries.exists_relSeries_isCompositionStep_refinement` | Tau Ceti | theorem | `TauCeti/GroupTheory/CompositionSeries/Refinement.lean`, line 37 | `prop:composition-series-existence`, `thm:jordan-holder-groups` | Tau Ceti |  |
 | `SchwartzMap.denseRange_toBesselPotentialSpaceCLM` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Schwartz.lean`, line 221 | `prop:bessel-potential-structure`, `thm:bessel-potential-duality` | Tau Ceti |  |
 | `SchwartzMap.exists_norm_toBesselPotentialSpaceCLM_le_of_lt` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/SobolevEmbedding.lean`, line 260 | `thm:bessel-potential-embedding` | Tau Ceti |  |
+| `SemidirectProduct.isSolvable` | Tau Ceti | instance | `TauCeti/GroupTheory/SemidirectProduct.lean`, line 371 | `ex:solvable-groups` | Tau Ceti |  |
 | `SeminormFamily.frechetSeminorm` | Tau Ceti | def | `TauCeti/Analysis/LocallyConvex/SeminormMetric.lean`, line 62 | `thm:locally-convex-metrizable` | Tau Ceti |  |
 | `Set.Countable.exists_polishSpace_forall_isClopen` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/BooleanSubalgebra.lean`, line 60 | `thm:change-of-topology` | Tau Ceti |  |
 | `Set.HasC1GraphBoundary` | Tau Ceti | def | `TauCeti/Analysis/InnerProductSpace/Graph/Patch.lean`, line 398 | `def:boundary-class-ck` | Tau Ceti |  |
@@ -10297,6 +10302,17 @@ group.
 | `Setoid.silver_dichotomy` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/Silver.lean`, line 134 | `thm:silver` | Tau Ceti |  |
 | `Setoid.silver_dichotomy_standardBorel` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/Silver.lean`, line 146 | `thm:silver` | Tau Ceti |  |
 | `StrongDual.bipolar_eq_closedAbsConvexHull` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/Bipolar.lean`, line 101 | `thm:bipolar` | Tau Ceti |  |
+| `Subgroup.IsCompositionStep` | Tau Ceti | structure | `TauCeti/GroupTheory/CompositionSeries/Basic.lean`, line 39 | `def:composition-series` | Tau Ceti |  |
+| `Subgroup.conjugatesOfSet_eq_univ_iff` | Tau Ceti | theorem | `TauCeti/GroupTheory/Subgroup/ConjugatesOfSet.lean`, line 86 | `thm:orbit-counting` | Tau Ceti |  |
+| `Subgroup.derivedLength_le` | Tau Ceti | theorem | `TauCeti/GroupTheory/Solvable/DerivedLength.lean`, line 200 | `thm:solvable-extensions` | Tau Ceti |  |
+| `Subgroup.derivedLength_quotient_le` | Tau Ceti | theorem | `TauCeti/GroupTheory/Solvable/DerivedLength.lean`, line 205 | `thm:solvable-extensions` | Tau Ceti |  |
+| `Subgroup.index_normalizer_eq_ncard_orbit` | Tau Ceti | theorem | `TauCeti/Algebra/Group/Subgroup/Conjugates.lean`, line 74 | `prop:number-of-conjugates` | Tau Ceti |  |
+| `Subgroup.isCompositionStep_iff_isCoatom` | Tau Ceti | theorem | `TauCeti/GroupTheory/CompositionSeries/Basic.lean`, line 46 | `prop:composition-series-existence` | Tau Ceti |  |
+| `Subgroup.ncard_orbit_mul_relIndex_normalizer` | Tau Ceti | theorem | `TauCeti/Algebra/Group/Subgroup/Conjugates.lean`, line 88 | `prop:number-of-conjugates` | Tau Ceti |  |
+| `Subgroup.quotientEquivOfConjAct` | Tau Ceti | def | `TauCeti/Algebra/GroupAction/CosetRepresentation.lean`, line 102 | `prop:transitive-actions-cosets` | Tau Ceti |  |
+| `Subgroup.quotientEquivOfConjAct_smul` | Tau Ceti | theorem | `TauCeti/Algebra/GroupAction/CosetRepresentation.lean`, line 122 | `prop:transitive-actions-cosets` | Tau Ceti |  |
+| `TauCeti.AffineGroup` | Tau Ceti | abbrev | `TauCeti/GroupTheory/SpecificGroups/Affine/Basic.lean`, line 77 | `ex:solvable-groups` | Tau Ceti |  |
+| `TauCeti.AffineGroup.smul_def` | Tau Ceti | theorem | `TauCeti/GroupTheory/SpecificGroups/Affine/Basic.lean`, line 85 | `ex:solvable-groups` | Tau Ceti |  |
 | `TauCeti.CalkinAlgebra.isUnit_mk_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Fredholm/Calkin.lean`, line 52 | `thm:fredholm-characterisations` | Tau Ceti |  |
 | `TauCeti.EvolutionSpace` | Tau Ceti | abbrev | `TauCeti/Analysis/Sobolev/EvolutionSpace/Basic.lean`, line 74 | `def:energy-space` | Tau Ceti |  |
 | `TauCeti.EvolutionSpace.forall_exists_continuousOn_ae_eq_iff` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Parabolic/InitialValue.lean`, line 97 | `thm:energy-space` | Tau Ceti |  |
@@ -10351,6 +10367,11 @@ group.
 | `TauCeti.FractionalSobolev.mem_range_toLp_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Fractional/Basic.lean`, line 354 | `def:fractional-sobolev-space` | Tau Ceti |  |
 | `TauCeti.FractionalSobolev.norm_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Fractional/Basic.lean`, line 364 | `def:fractional-sobolev-space` | Tau Ceti |  |
 | `TauCeti.FractionalSobolev.toLp` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/Fractional/Basic.lean`, line 299 | `def:fractional-sobolev-space` | Tau Ceti |  |
+| `TauCeti.GroupCompositionSeries` | Tau Ceti | structure | `TauCeti/GroupTheory/CompositionSeries/Basic.lean`, line 87 | `def:composition-series` | Tau Ceti |  |
+| `TauCeti.GroupCompositionSeries.isSimpleGroup_quotient` | Tau Ceti | theorem | `TauCeti/GroupTheory/CompositionSeries/Basic.lean`, line 204 | `thm:solvable-composition-factors` | Tau Ceti |  |
+| `TauCeti.GroupCompositionSeries.isSubnormal` | Tau Ceti | theorem | `TauCeti/GroupTheory/CompositionSeries/Basic.lean`, line 209 | `thm:solvable-composition-factors` | Tau Ceti |  |
+| `TauCeti.GroupCompositionSeries.jordan_holder` | Tau Ceti | theorem | `TauCeti/GroupTheory/CompositionSeries/JordanHolder.lean`, line 126 | `thm:jordan-holder-groups` | Tau Ceti |  |
+| `TauCeti.GroupCompositionSeries.length_eq` | Tau Ceti | theorem | `TauCeti/GroupTheory/CompositionSeries/JordanHolder.lean`, line 142 | `thm:jordan-holder-groups` | Tau Ceti |  |
 | `TauCeti.HasBoundedSublevelsOn` | Tau Ceti | def | `TauCeti/Analysis/Variational/BoundedSublevels.lean`, line 34 | `def:coercive-functional` | Tau Ceti |  |
 | `TauCeti.HasBoundedSublevelsOn.add_right_of_bddBelow` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/BoundedSublevels.lean`, line 89 | `prop:coercive-permanence` | Tau Ceti |  |
 | `TauCeti.HasBoundedSublevelsOn.const_mul` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/BoundedSublevels.lean`, line 98 | `prop:coercive-permanence` | Tau Ceti |  |
@@ -10359,6 +10380,8 @@ group.
 | `TauCeti.HasBoundedSublevelsOn.mono` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/BoundedSublevels.lean`, line 79 | `prop:coercive-permanence` | Tau Ceti |  |
 | `TauCeti.HasBoundedSublevelsOn.of_le` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/BoundedSublevels.lean`, line 84 | `prop:coercive-permanence` | Tau Ceti |  |
 | `TauCeti.HasRNP.exists_hasWeakLineDerivOn_of_frequently_eLpNorm_inv_smul_sub_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Translation/RadonNikodym.lean`, line 194 | `thm:difference-quotient-criterion` | Tau Ceti |  |
+| `TauCeti.HasSubnormalSection.isMulCommutative_of_isSolvable` | Tau Ceti | theorem | `TauCeti/GroupTheory/Subgroup/IsSubnormal.lean`, line 168 | `thm:solvable-composition-factors` | Tau Ceti |  |
+| `TauCeti.HasSubnormalSection.mk_quotient` | Tau Ceti | theorem | `TauCeti/GroupTheory/Subgroup/IsSubnormal.lean`, line 134 | `thm:solvable-composition-factors` | Tau Ceti |  |
 | `TauCeti.HasWeakFDerivOn` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/WeakDeriv/Basic.lean`, line 319 | `def:weak-derivative` | Tau Ceti |  |
 | `TauCeti.HasWeakFDerivOn.add` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Basic.lean`, line 660 | `prop:weak-derivative-properties` | Tau Ceti |  |
 | `TauCeti.HasWeakFDerivOn.ae_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Basic.lean`, line 1111 | `prop:weak-derivative-properties` | Tau Ceti |  |
@@ -10456,6 +10479,11 @@ group.
 | `TauCeti.RelationalConfiguration.not_analyticSet_wellOrderClass` | Tau Ceti | theorem | `TauCeti/ModelTheory/RelationalConfiguration/WellOrder.lean`, line 294 | `prop:lo-wo` | Tau Ceti |  |
 | `TauCeti.RelationalConfiguration.not_measurableSet_classIso_of_borelComplete` | Tau Ceti | theorem | `TauCeti/ModelTheory/RelationalConfiguration/NotBorel.lean`, line 101 | `thm:complete-analytic` | Tau Ceti |  |
 | `TauCeti.SeqLowerSemicontinuousOn` | Tau Ceti | def | `TauCeti/Topology/Semicontinuity/Sequences.lean`, line 70 | `def:weakly-lower-semicontinuous` | Tau Ceti |  |
+| `TauCeti.UpperUnitriangularGroup.commutator_superdiagonalSubgroup_le` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/UpperUnitriangular/Nilpotent.lean`, line 227 | `ex:nilpotent-groups` | Tau Ceti |  |
+| `TauCeti.UpperUnitriangularGroup.instIsNilpotent` | Tau Ceti | instance | `TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/UpperUnitriangular/Nilpotent.lean`, line 312 | `ex:nilpotent-groups` | Tau Ceti |  |
+| `TauCeti.UpperUnitriangularGroup.lowerCentralSeries_eq_superdiagonalSubgroup` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/UpperUnitriangular/Commutator.lean`, line 218 | `ex:nilpotent-groups` | Tau Ceti |  |
+| `TauCeti.UpperUnitriangularGroup.nilpotencyClass_eq` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/UpperUnitriangular/Commutator.lean`, line 262 | `ex:nilpotent-groups` | Tau Ceti |  |
+| `TauCeti.UpperUnitriangularGroup.superdiagonalSubgroup` | Tau Ceti | def | `TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/UpperUnitriangular/Nilpotent.lean`, line 144 | `ex:nilpotent-groups` | Tau Ceti |  |
 | `TauCeti.VariationalChecks.continuous_neg_norm` | Tau Ceti | theorem | `TauCeti/Examples/Analysis/Variational/WeakLowerSemicontinuity.lean`, line 122 | `ex:negative-norm` | Tau Ceti |  |
 | `TauCeti.VariationalChecks.not_hasBoundedSublevelsOn_sq_sub_pow_four` | Tau Ceti | theorem | `TauCeti/Examples/Analysis/Variational/WeakLowerSemicontinuity.lean`, line 59 | `ex:coercive` | Tau Ceti |  |
 | `TauCeti.VariationalChecks.not_seqLowerSemicontinuous_neg_norm_comp_toWeakSpace_symm` | Tau Ceti | theorem | `TauCeti/Examples/Analysis/Variational/WeakLowerSemicontinuity.lean`, line 127 | `ex:negative-norm` | Tau Ceti |  |
@@ -10662,8 +10690,11 @@ group.
 | `TauCeti.bmoSeminorm_eq_zero_iff` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation.lean`, line 268 | `prop:bmo-properties` | Tau Ceti |  |
 | `TauCeti.bmoSeminorm_le_two_mul_eLpNorm_top` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation.lean`, line 201 | `prop:bmo-properties` | Tau Ceti |  |
 | `TauCeti.bmoSeminorm_log_norm_le` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation/Log.lean`, line 261 | `ex:log-bmo` | Tau Ceti |  |
+| `TauCeti.card_classes_alternatingGroupFourClassData` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/CharacterTable/Dixon/ClassData/Alternating/Four.lean`, line 91 | `ex:alternating-group-four` | Tau Ceti |  |
 | `TauCeti.coe_w1pVanishingOnSubmodule` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/BoundaryPart.lean`, line 133 | `def:sobolev-partial-boundary` | Tau Ceti |  |
+| `TauCeti.commutator_perm_fin_three_eq_alternatingGroup` | Tau Ceti | theorem | `TauCeti/GroupTheory/Perm/FinThree/Basic.lean`, line 312 | `prop:alternating-generators` | Tau Ceti |  |
 | `TauCeti.countable_infEquivAt_nat_iff_iso` | Tau Ceti | theorem | `TauCeti/ModelTheory/BackAndForth/Karp.lean`, line 397 | `lem:karp` | Tau Ceti |  |
+| `TauCeti.derivedLength` | Tau Ceti | def | `TauCeti/GroupTheory/Solvable/DerivedLength.lean`, line 62 | `def:solvable-group` | Tau Ceti |  |
 | `TauCeti.eLpNorm_normed_convolution_le` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean`, line 189 | `prop:bochner-mollification` | Tau Ceti |  |
 | `TauCeti.eZero` | Tau Ceti | def | `TauCeti/SetTheory/Descriptive/EZero.lean`, line 86 | `def:e0` | Tau Ceti |  |
 | `TauCeti.enorm_le_lintegral_enorm_fderiv_mul_enorm_sub_rpow` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Poincare/Potential.lean`, line 267 | `lem:potential-representation` | Tau Ceti |  |
@@ -10729,7 +10760,9 @@ group.
 | `TauCeti.memBMO_log_norm` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation/Log.lean`, line 280 | `ex:log-bmo` | Tau Ceti |  |
 | `TauCeti.memLp_besselKernel` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Kernel.lean`, line 293 | `thm:bessel-kernel` | Tau Ceti |  |
 | `TauCeti.memLp_fderiv_logLogInterior` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Local/LogLogExample.lean`, line 237 | `ex:log-log-sobolev` | Tau Ceti |  |
+| `TauCeti.mem_affineTranslationSubgroup_iff` | Tau Ceti | theorem | `TauCeti/GroupTheory/SpecificGroups/Affine/Basic.lean`, line 210 | `ex:solvable-groups` | Tau Ceti |  |
 | `TauCeti.mycielski` | Tau Ceti | theorem | `TauCeti/Topology/Baire/Mycielski.lean`, line 166 | `thm:mycielski` | Tau Ceti |  |
+| `TauCeti.nonempty_groupCompositionSeries` | Tau Ceti | theorem | `TauCeti/GroupTheory/CompositionSeries/Basic.lean`, line 153 | `prop:composition-series-existence` | Tau Ceti |  |
 | `TauCeti.norm_normedBumpLp_le_one` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean`, line 182 | `lem:mollification` | Tau Ceti |  |
 | `TauCeti.normedBumpLp` | Tau Ceti | def | `TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean`, line 139 | `lem:mollification` | Tau Ceti |  |
 | `TauCeti.normedBumpLp_ae_eq_convolution` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean`, line 166 | `lem:mollification` | Tau Ceti |  |
@@ -10744,6 +10777,7 @@ group.
 | `TauCeti.not_isLipschitzDomain_sqrtAbsCusp` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/Planar.lean`, line 609 | `ex:not-lipschitz-domains` | Tau Ceti |  |
 | `TauCeti.not_isSmooth_eZero` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/EZero.lean`, line 207 | `prop:e0-not-smooth` | Tau Ceti |  |
 | `TauCeti.not_memLp_top_log_norm` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation/Log.lean`, line 149 | `ex:log-bmo` | Tau Ceti |  |
+| `TauCeti.numClasses_alternatingGroupFourClassData` | Tau Ceti | theorem | `TauCeti/RepresentationTheory/CharacterTable/Dixon/ClassData/Alternating/Four.lean`, line 78 | `ex:alternating-group-four` | Tau Ceti |  |
 | `TauCeti.ofReal_le_setLAverage_enorm_log_norm_sub_setAverage_ball_zero` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation/Log.lean`, line 318 | `ex:log-bmo` | Tau Ceti |  |
 | `TauCeti.realize_scottSentence_iff` | Tau Ceti | theorem | `TauCeti/ModelTheory/Scott/Isomorphism.lean`, line 79 | `thm:scott` | Tau Ceti |  |
 | `TauCeti.roomsAndPassages` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/RoomsAndPassages.lean`, line 111 | `ex:rooms-and-passages` | Tau Ceti |  |

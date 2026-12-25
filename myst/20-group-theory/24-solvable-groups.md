@@ -308,6 +308,11 @@ series and of solvable groups are also taken from that book (Section 5.1 of {cit
 
 % formalisation-note
 
-The derived series and solvable groups were formalised in Mathlib by Jordan Brown, Thomas Browning, and Patrick Lutz. Chris Hughes formalised a theorem of Jordan and
-Hölder in the more general setting of lattices with a notion of isomorphic intervals. It applies to the submodules of a module and to the subgroups of a commutative group, but
-Mathlib does not yet connect it with the composition series of arbitrary groups.
+The derived series and solvable groups were formalised in Mathlib by Jordan Brown, Thomas Browning, and Patrick Lutz. Chris Hughes formalised there the theorem of
+Jordan and Hölder in the more general setting of lattices with a notion of isomorphic intervals. It applies to the submodules of a module and to the subgroups of a
+commutative group.
+
+For the composition series of an arbitrary group the theorem was not found in Mathlib, but it is in Tau Ceti, in the file `JordanHolder.lean` of the folder
+`TauCeti/GroupTheory/CompositionSeries`. It is derived there from the theorem on lattices. The files `Basic.lean` and `Refinement.lean` of the same
+folder contain the existence of composition series and of refinements for finite groups. The derived length was not found in Mathlib either, but it is in Tau Ceti, in the
+file `DerivedLength.lean` of the folder `TauCeti/GroupTheory/Solvable`. These files are by the Tau Ceti contributors.

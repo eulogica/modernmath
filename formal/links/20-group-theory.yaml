@@ -277,7 +277,22 @@ prop:transitive-actions-cosets:
     match: partial
     note: >-
       Part (2), in full. The bijection is between G/Gₓ and the orbit of x, which is X if the action is
-      transitive. The last declaration says that it is a G-map. Part (3) was not found in Mathlib.
+      transitive. The last declaration says that it is a G-map. Part (3) was not found in Mathlib, but it
+      is in Tau Ceti.
+    checked: 2026-12-25
+  - decl:
+      - Subgroup.quotientEquivOfConjAct
+      - Subgroup.quotientEquivOfConjAct_smul
+      - Equiv.exists_conj_permutationRepresentation_quotient_iff
+    source: tauceti
+    match: partial
+    note: >-
+      Part (3), in full. For gHg⁻¹ = K the first two declarations give the bijective G-map from G/H to G/K
+      that sends xH to xg⁻¹K. The third one is the equivalence, for the actions of G on G/H and on G/K
+      carried over to a set β by bijections from G/H and G/K to β: some permutation of β carries one
+      action to the other if and only if H and K are conjugate. Let β be G/K, and take a bijective G-map
+      from G/H to G/K and the identity of G/K as the bijections. Then the two actions on β are equal, so H
+      and K are conjugate. Together with the declarations of Mathlib this is the whole proposition.
     checked: 2026-12-25
 
 prop:subgroup-core:
@@ -311,7 +326,18 @@ thm:orbit-counting:
     match: partial
     note: >-
       Part (1). Mathlib assumes that the sets of fixed points and the set of orbits are finite. For g = 1
-      this means that X is finite. Parts (2) and (3) were not found in Mathlib.
+      this means that X is finite. Parts (2) and (3) were not found in Mathlib, but part (3) is in Tau
+      Ceti.
+    checked: 2026-12-25
+  - decl: Subgroup.conjugatesOfSet_eq_univ_iff
+    source: tauceti
+    match: partial
+    note: >-
+      Part (3), for every subgroup of finite index in a group that may be infinite: its conjugates cover
+      the group if and only if it is the whole group. For part (2) one step is left, and a declaration for
+      it was not found. The stabilisers of the points of a transitive action are the conjugates of one of
+      them, which is not the whole group if X has at least two elements. An element outside all of them
+      has no fixed point.
     checked: 2026-12-25
 
 def:conjugacy-class:
@@ -341,7 +367,18 @@ prop:number-of-conjugates:
     match: partial
     note: >-
       Part (3). The homomorphism from the normaliser of H to the group of automorphisms of H, and its
-      kernel. Part (2) was found in Mathlib only for Sylow subgroups.
+      kernel. Part (2) was found in Mathlib only for Sylow subgroups, but it is in Tau Ceti for all
+      subgroups.
+    checked: 2026-12-25
+  - decl: [Subgroup.index_normalizer_eq_ncard_orbit, Subgroup.ncard_orbit_mul_relIndex_normalizer]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (2), in full. The first declaration says that the number of conjugates of H is the index of the
+      normaliser of H, and the second one that this number times the index of H in its normaliser is [G :
+      H]. An infinite number and an infinite index are replaced by 0. If H has finite index, then the
+      product is not 0, so the number of conjugates is finite, and it divides [G : H]. Together with the
+      declarations of Mathlib this is the whole proposition.
     checked: 2026-12-25
 
 thm:class-equation:
@@ -378,8 +415,20 @@ ex:alternating-group-four:
     match: partial
     note: >-
       The order 12 of the group, and from part (2) the normal subgroup V of order 4 with its elements. The
-      class equation, the statement that there are no other normal subgroups, and part (3) were not found
-      in Mathlib.
+      class equation was not found in Mathlib, but it is in Tau Ceti. The statement that there are no
+      other normal subgroups and part (3) were not found in Mathlib.
+    checked: 2026-12-25
+  - decl:
+      - TauCeti.numClasses_alternatingGroupFourClassData
+      - TauCeti.card_classes_alternatingGroupFourClassData
+    source: tauceti
+    match: partial
+    note: >-
+      The class equation in part (1): the alternating group of degree 4 has four conjugacy classes, with
+      1, 3, 4, and 4 elements. The first one is the class of the identity, the second one is that of (0
+      1)(2 3), and the last two are those of the cycle (0 1 2) and of its inverse. The centraliser of a
+      cycle in the symmetric group, the probability that two elements commute, the list of the normal
+      subgroups, and part (3) are not covered.
     checked: 2026-12-25
 
 def:p-group:
@@ -550,7 +599,14 @@ def:solvable-group:
   - decl: [Subgroup.derivedSeries, Group.IsSolvable, Group.IsPerfect]
     match: definition
     note: >-
-      A name for the derived length of a group was not found in Mathlib.
+      The derived length of a group was not found in Mathlib, but it is in Tau Ceti.
+    checked: 2026-12-25
+  - decl: TauCeti.derivedLength
+    source: tauceti
+    match: definition
+    note: >-
+      The derived length: the least n for which the n-th term of the derived series is trivial. For a
+      group that is not solvable its value is 0.
     checked: 2026-12-25
 
 prop:derived-series:
@@ -579,14 +635,22 @@ thm:solvable-extensions:
     match: partial
     note: >-
       Parts (1) and (2), for a normal subgroup and without the bounds for the derived lengths. That every
-      subgroup of a solvable group is solvable is an instance in the same file. Part (3) was not found in
-      Mathlib.
+      subgroup of a solvable group is solvable is an instance in the same file. The bounds in part (1)
+      were not found in Mathlib, but they are in Tau Ceti. Part (3) was not found in Mathlib.
     checked: 2026-12-25
   - decl: Group.isSolvable_iff_commutator_lt
     match: partial
     note: >-
       Part (4), in full, and for all groups in which every descending sequence of subgroups is eventually
       constant.
+    checked: 2026-12-25
+  - decl: [Subgroup.derivedLength_le, Subgroup.derivedLength_quotient_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The bounds in part (1): the derived lengths of a subgroup and of a quotient of a solvable group G
+      are at most that of G. Together with the declarations of Mathlib this is part (1), in full. The
+      bound d + e in part (2) and part (3) are not covered.
     checked: 2026-12-25
 
 def:composition-series:
@@ -602,23 +666,64 @@ def:composition-series:
       composition series is a chain in a lattice in which all steps are maximal in a given sense. This
       applies to every modular lattice, for example to the submodules of a module and to the subgroups of
       a commutative group. For the subgroups of an arbitrary group, where a step is a maximal normal
-      subgroup, the file Order/JordanHolder.lean names the instance as still to be done.
+      subgroup, composition series were not found in Mathlib, but they are in Tau Ceti.
+    checked: 2026-12-25
+  - decl: [Subgroup.IsCompositionStep, TauCeti.GroupCompositionSeries]
+    source: tauceti
+    match: partial
+    note: >-
+      The composition series of an arbitrary group G: a chain of subgroups from 1 to G in which every term
+      is a proper normal subgroup of the next one and the quotient is simple. Definitions of subnormal
+      series, of refinements, and of isomorphic series were not found in Tau Ceti. Its theorem on
+      refinements describes subnormal series as chains in which every term is a normal subgroup of the
+      next one.
     checked: 2026-12-25
 
 prop:composition-series-existence:
   - decl: Group.is_simple_iff_prime_card
     match: partial
     note: >-
-      The first sentence of part (3).
+      The first sentence of part (3). Part (2) was not found in Mathlib, but it is in Tau Ceti.
+    checked: 2026-12-25
+  - decl:
+      - RelSeries.exists_relSeries_isCompositionStep_refinement
+      - TauCeti.nonempty_groupCompositionSeries
+      - Subgroup.isCompositionStep_iff_isCoatom
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are part (2), for every group whose subgroups satisfy both chain
+      conditions, in particular for every finite group. A chain of subgroups in which every term is a
+      normal subgroup of the next one is contained in a chain with the same first and last term whose
+      factors are simple. The third declaration is the step behind part (1): for a normal subgroup H of K,
+      the quotient K/H is simple if and only if H is maximal among the normal subgroups of K different
+      from K. Part (1) itself, and the statement in part (3) that an abelian group with a composition
+      series is finite, are not covered.
     checked: 2026-12-25
 
 thm:jordan-holder-groups:
-  - decl: CompositionSeries.jordan_holder
+  - decl: [CompositionSeries.jordan_holder, JordanHolderLattice.Iso.linearEquiv]
     match: related
     note: >-
-      The theorem of Jordan and Hölder for a lattice with a notion of isomorphic intervals. In Mathlib it
-      applies to the submodules of a module and to the subgroups of a commutative group. For the subgroups
-      of an arbitrary group the file Order/JordanHolder.lean names the instance as still to be done.
+      The theorem of Jordan and Hölder for a lattice with a notion of isomorphic intervals. For groups it
+      gives part (1) if the group is commutative and is regarded as a module over the integers: by the
+      second declaration corresponding factors are isomorphic modules. For an arbitrary group part (1) was
+      not found in Mathlib, but it is in Tau Ceti, where it is derived from this theorem for the lattice
+      of subgroups.
+    checked: 2026-12-25
+  - decl:
+      - TauCeti.GroupCompositionSeries.jordan_holder
+      - TauCeti.GroupCompositionSeries.length_eq
+      - RelSeries.exists_relSeries_isCompositionStep_refinement
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are part (1), for an arbitrary group: two composition series have the
+      same number of factors, and there is a bijection between the factors under which corresponding
+      factors are isomorphic. The last declaration is part (2) for the groups whose subgroups satisfy both
+      chain conditions, in particular for all finite groups. For the other groups with a composition
+      series part (2) is not covered. Names for the composition factors and for the composition length
+      were found in Tau Ceti only for finite groups.
     checked: 2026-12-25
 
 thm:solvable-composition-factors:
@@ -632,7 +737,23 @@ thm:solvable-composition-factors:
     match: partial
     note: >-
       Part (3), without composition series: finite p-groups are solvable, and a finite p-group is simple
-      if and only if its order is p. Part (2) was not found in Mathlib.
+      if and only if its order is p. Part (2) was not found in Mathlib, but one implication is in Tau
+      Ceti.
+    checked: 2026-12-25
+  - decl:
+      - TauCeti.HasSubnormalSection.isMulCommutative_of_isSolvable
+      - TauCeti.HasSubnormalSection.mk_quotient
+      - TauCeti.GroupCompositionSeries.isSubnormal
+      - TauCeti.GroupCompositionSeries.isSimpleGroup_quotient
+    source: tauceti
+    match: partial
+    note: >-
+      One implication of part (2): in a solvable group every factor of a composition series is
+      commutative. A section of G is here a quotient H/K, where H is a subnormal subgroup of G and K is a
+      normal subgroup of H. The first declaration says that every simple section of a solvable group is
+      commutative, and by the other ones the factors of a composition series are simple sections. A
+      commutative simple group has prime order by the declarations of Mathlib in part (1). The converse,
+      and the statement that G is then finite, are not covered.
     checked: 2026-12-25
 
 ex:solvable-groups:
@@ -641,7 +762,23 @@ ex:solvable-groups:
     note: >-
       From part (1): the symmetric group of degree 4 is solvable, and V is the commutator subgroup of the
       alternating group of degree 4. From part (2): the product of two groups of order 2 is not cyclic.
-      The composition series, the derived lengths, and part (4) were not found in Mathlib.
+      The composition series, the derived lengths, and part (4) were not found in Mathlib, but the group
+      in part (4) is in Tau Ceti.
+    checked: 2026-12-25
+  - decl:
+      - TauCeti.AffineGroup
+      - TauCeti.AffineGroup.smul_def
+      - TauCeti.mem_affineTranslationSubgroup_iff
+      - SemidirectProduct.isSolvable
+    source: tauceti
+    match: partial
+    note: >-
+      From part (4), that the group is solvable. The first declaration, for the field K, is the group of
+      the page as the semidirect product of the additive group and the multiplicative group of K, and the
+      second one says that its element (b, a) acts on K as the map x ↦ ax + b. Different elements give
+      different maps, by an instance without a name in the same file. The translations are the elements
+      with a = 1. The last declaration says that a semidirect product of two solvable groups is solvable.
+      That the derived length is 2 is not covered.
     checked: 2026-12-25
 
 def:nilpotent-group:
@@ -790,6 +927,25 @@ thm:frattini-subgroup-nilpotent:
       Part (1), in full. Parts (2) and (3) were not found in Mathlib.
     checked: 2026-12-25
 
+ex:nilpotent-groups:
+  - decl:
+      - TauCeti.UpperUnitriangularGroup.instIsNilpotent
+      - TauCeti.UpperUnitriangularGroup.nilpotencyClass_eq
+      - TauCeti.UpperUnitriangularGroup.superdiagonalSubgroup
+      - TauCeti.UpperUnitriangularGroup.commutator_superdiagonalSubgroup_le
+      - TauCeti.UpperUnitriangularGroup.lowerCentralSeries_eq_superdiagonalSubgroup
+      - Equiv.Perm.center_eq_bot
+    source: tauceti
+    match: partial
+    note: >-
+      All declarations but the last are part (2), in full, for every ring R ≠ 0 with identity, commutative
+      or not: the group of the upper triangular n × n matrices with diagonal entries 1 is nilpotent of
+      class n − 1. The third declaration is the subgroup Vₖ of the page, the inclusion [Vₖ, V₁] ⊆ Vₖ₊₁ is
+      a case of the fourth one, and by the fifth one the subgroups Vₖ are the terms of the lower central
+      series. The last declaration belongs to part (1): the centre of the symmetric group of a set with at
+      least three elements is trivial. Parts (3) and (4) are not covered.
+    checked: 2026-12-25
+
 def:primitive-action:
   - decl:
       - MulAction.IsBlock
@@ -884,8 +1040,8 @@ prop:alternating-generators:
   - decl: [alternatingGroup.commutator_perm_eq, alternatingGroup.commutator_perm_le]
     match: partial
     note: >-
-      Part (3) for n ≥ 5. For smaller n Mathlib has only the inclusion of the commutator subgroup in the
-      alternating group.
+      Part (3) for n ≥ 5. For smaller n only the inclusion of the commutator subgroup in the alternating
+      group was found in Mathlib, but the case n = 3 is in Tau Ceti.
     checked: 2026-12-25
   - decl:
       - alternatingGroup.isThreeCycle_isConj
@@ -894,6 +1050,14 @@ prop:alternating-generators:
     match: partial
     note: >-
       Part (4), in full.
+    checked: 2026-12-25
+  - decl: TauCeti.commutator_perm_fin_three_eq_alternatingGroup
+    source: tauceti
+    match: partial
+    note: >-
+      Part (3) for n = 3: the commutator subgroup of the symmetric group of degree 3 is the alternating
+      group. For n = 1 and n = 2 both groups are trivial. So with the declaration of Mathlib for n ≥ 5
+      only the case n = 4 is not covered.
     checked: 2026-12-25
 
 thm:primitivity-subsets:

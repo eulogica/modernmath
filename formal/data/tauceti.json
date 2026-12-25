@@ -475,6 +475,22 @@
    "start": 71,
    "kind": "theorem"
   },
+  "Equiv.Perm.center_eq_bot": {
+   "file": "TauCeti/GroupTheory/Perm/Centralizer/Basic.lean",
+   "module": "TauCeti.GroupTheory.Perm.Centralizer.Basic",
+   "line": 114,
+   "end": 122,
+   "start": 112,
+   "kind": "theorem"
+  },
+  "Equiv.exists_conj_permutationRepresentation_quotient_iff": {
+   "file": "TauCeti/Algebra/GroupAction/CosetRepresentation.lean",
+   "module": "TauCeti.Algebra.GroupAction.CosetRepresentation",
+   "line": 373,
+   "end": 401,
+   "start": 370,
+   "kind": "theorem"
+  },
   "FirstOrder.Language.BoundedFormulaInf": {
    "file": "TauCeti/ModelTheory/Infinitary/Syntax.lean",
    "module": "TauCeti.ModelTheory.Infinitary.Syntax",
@@ -859,6 +875,14 @@
    "start": 84,
    "kind": "theorem"
   },
+  "RelSeries.exists_relSeries_isCompositionStep_refinement": {
+   "file": "TauCeti/GroupTheory/CompositionSeries/Refinement.lean",
+   "module": "TauCeti.GroupTheory.CompositionSeries.Refinement",
+   "line": 37,
+   "end": 68,
+   "start": 34,
+   "kind": "theorem"
+  },
   "SchwartzMap.denseRange_toBesselPotentialSpaceCLM": {
    "file": "TauCeti/Analysis/Sobolev/BesselPotential/Schwartz.lean",
    "module": "TauCeti.Analysis.Sobolev.BesselPotential.Schwartz",
@@ -874,6 +898,14 @@
    "end": 286,
    "start": 255,
    "kind": "theorem"
+  },
+  "SemidirectProduct.isSolvable": {
+   "file": "TauCeti/GroupTheory/SemidirectProduct.lean",
+   "module": "TauCeti.GroupTheory.SemidirectProduct",
+   "line": 371,
+   "end": 373,
+   "start": 369,
+   "kind": "instance"
   },
   "SeminormFamily.frechetSeminorm": {
    "file": "TauCeti/Analysis/LocallyConvex/SeminormMetric.lean",
@@ -1347,6 +1379,94 @@
    "start": 99,
    "kind": "theorem"
   },
+  "Subgroup.IsCompositionStep": {
+   "file": "TauCeti/GroupTheory/CompositionSeries/Basic.lean",
+   "module": "TauCeti.GroupTheory.CompositionSeries.Basic",
+   "line": 39,
+   "end": 42,
+   "start": 38,
+   "kind": "structure"
+  },
+  "Subgroup.conjugatesOfSet_eq_univ_iff": {
+   "file": "TauCeti/GroupTheory/Subgroup/ConjugatesOfSet.lean",
+   "module": "TauCeti.GroupTheory.Subgroup.ConjugatesOfSet",
+   "line": 86,
+   "end": 97,
+   "start": 82,
+   "kind": "theorem"
+  },
+  "Subgroup.derivedLength_le": {
+   "file": "TauCeti/GroupTheory/Solvable/DerivedLength.lean",
+   "module": "TauCeti.GroupTheory.Solvable.DerivedLength",
+   "line": 200,
+   "end": 202,
+   "start": 199,
+   "kind": "theorem"
+  },
+  "Subgroup.derivedLength_quotient_le": {
+   "file": "TauCeti/GroupTheory/Solvable/DerivedLength.lean",
+   "module": "TauCeti.GroupTheory.Solvable.DerivedLength",
+   "line": 205,
+   "end": 207,
+   "start": 204,
+   "kind": "theorem"
+  },
+  "Subgroup.index_normalizer_eq_ncard_orbit": {
+   "file": "TauCeti/Algebra/Group/Subgroup/Conjugates.lean",
+   "module": "TauCeti.Algebra.Group.Subgroup.Conjugates",
+   "line": 74,
+   "end": 85,
+   "start": 73,
+   "kind": "theorem"
+  },
+  "Subgroup.isCompositionStep_iff_isCoatom": {
+   "file": "TauCeti/GroupTheory/CompositionSeries/Basic.lean",
+   "module": "TauCeti.GroupTheory.CompositionSeries.Basic",
+   "line": 46,
+   "end": 55,
+   "start": 44,
+   "kind": "theorem"
+  },
+  "Subgroup.ncard_orbit_mul_relIndex_normalizer": {
+   "file": "TauCeti/Algebra/Group/Subgroup/Conjugates.lean",
+   "module": "TauCeti.Algebra.Group.Subgroup.Conjugates",
+   "line": 88,
+   "end": 91,
+   "start": 87,
+   "kind": "theorem"
+  },
+  "Subgroup.quotientEquivOfConjAct": {
+   "file": "TauCeti/Algebra/GroupAction/CosetRepresentation.lean",
+   "module": "TauCeti.Algebra.GroupAction.CosetRepresentation",
+   "line": 102,
+   "end": 107,
+   "start": 99,
+   "kind": "def"
+  },
+  "Subgroup.quotientEquivOfConjAct_smul": {
+   "file": "TauCeti/Algebra/GroupAction/CosetRepresentation.lean",
+   "module": "TauCeti.Algebra.GroupAction.CosetRepresentation",
+   "line": 122,
+   "end": 127,
+   "start": 121,
+   "kind": "theorem"
+  },
+  "TauCeti.AffineGroup": {
+   "file": "TauCeti/GroupTheory/SpecificGroups/Affine/Basic.lean",
+   "module": "TauCeti.GroupTheory.SpecificGroups.Affine.Basic",
+   "line": 77,
+   "end": 78,
+   "start": 75,
+   "kind": "abbrev"
+  },
+  "TauCeti.AffineGroup.smul_def": {
+   "file": "TauCeti/GroupTheory/SpecificGroups/Affine/Basic.lean",
+   "module": "TauCeti.GroupTheory.SpecificGroups.Affine.Basic",
+   "line": 85,
+   "end": 87,
+   "start": 84,
+   "kind": "theorem"
+  },
   "TauCeti.CalkinAlgebra.isUnit_mk_iff": {
    "file": "TauCeti/Analysis/Fredholm/Calkin.lean",
    "module": "TauCeti.Analysis.Fredholm.Calkin",
@@ -1779,6 +1899,46 @@
    "start": 298,
    "kind": "def"
   },
+  "TauCeti.GroupCompositionSeries": {
+   "file": "TauCeti/GroupTheory/CompositionSeries/Basic.lean",
+   "module": "TauCeti.GroupTheory.CompositionSeries.Basic",
+   "line": 87,
+   "end": 90,
+   "start": 86,
+   "kind": "structure"
+  },
+  "TauCeti.GroupCompositionSeries.isSimpleGroup_quotient": {
+   "file": "TauCeti/GroupTheory/CompositionSeries/Basic.lean",
+   "module": "TauCeti.GroupTheory.CompositionSeries.Basic",
+   "line": 204,
+   "end": 206,
+   "start": 203,
+   "kind": "theorem"
+  },
+  "TauCeti.GroupCompositionSeries.isSubnormal": {
+   "file": "TauCeti/GroupTheory/CompositionSeries/Basic.lean",
+   "module": "TauCeti.GroupTheory.CompositionSeries.Basic",
+   "line": 209,
+   "end": 215,
+   "start": 208,
+   "kind": "theorem"
+  },
+  "TauCeti.GroupCompositionSeries.jordan_holder": {
+   "file": "TauCeti/GroupTheory/CompositionSeries/JordanHolder.lean",
+   "module": "TauCeti.GroupTheory.CompositionSeries.JordanHolder",
+   "line": 126,
+   "end": 139,
+   "start": 123,
+   "kind": "theorem"
+  },
+  "TauCeti.GroupCompositionSeries.length_eq": {
+   "file": "TauCeti/GroupTheory/CompositionSeries/JordanHolder.lean",
+   "module": "TauCeti.GroupTheory.CompositionSeries.JordanHolder",
+   "line": 142,
+   "end": 144,
+   "start": 141,
+   "kind": "theorem"
+  },
   "TauCeti.HasBoundedSublevelsOn": {
    "file": "TauCeti/Analysis/Variational/BoundedSublevels.lean",
    "module": "TauCeti.Analysis.Variational.BoundedSublevels",
@@ -1841,6 +2001,22 @@
    "line": 194,
    "end": 240,
    "start": 184,
+   "kind": "theorem"
+  },
+  "TauCeti.HasSubnormalSection.isMulCommutative_of_isSolvable": {
+   "file": "TauCeti/GroupTheory/Subgroup/IsSubnormal.lean",
+   "module": "TauCeti.GroupTheory.Subgroup.IsSubnormal",
+   "line": 168,
+   "end": 172,
+   "start": 167,
+   "kind": "theorem"
+  },
+  "TauCeti.HasSubnormalSection.mk_quotient": {
+   "file": "TauCeti/GroupTheory/Subgroup/IsSubnormal.lean",
+   "module": "TauCeti.GroupTheory.Subgroup.IsSubnormal",
+   "line": 134,
+   "end": 136,
+   "start": 132,
    "kind": "theorem"
   },
   "TauCeti.HasWeakFDerivOn": {
@@ -2617,6 +2793,46 @@
    "line": 70,
    "end": 71,
    "start": 68,
+   "kind": "def"
+  },
+  "TauCeti.UpperUnitriangularGroup.commutator_superdiagonalSubgroup_le": {
+   "file": "TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/UpperUnitriangular/Nilpotent.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Nilpotent",
+   "line": 227,
+   "end": 276,
+   "start": 226,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperUnitriangularGroup.instIsNilpotent": {
+   "file": "TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/UpperUnitriangular/Nilpotent.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Nilpotent",
+   "line": 312,
+   "end": 317,
+   "start": 310,
+   "kind": "instance"
+  },
+  "TauCeti.UpperUnitriangularGroup.lowerCentralSeries_eq_superdiagonalSubgroup": {
+   "file": "TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/UpperUnitriangular/Commutator.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Commutator",
+   "line": 218,
+   "end": 225,
+   "start": 216,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperUnitriangularGroup.nilpotencyClass_eq": {
+   "file": "TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/UpperUnitriangular/Commutator.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Commutator",
+   "line": 262,
+   "end": 267,
+   "start": 260,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperUnitriangularGroup.superdiagonalSubgroup": {
+   "file": "TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/UpperUnitriangular/Nilpotent.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Nilpotent",
+   "line": 144,
+   "end": 183,
+   "start": 142,
    "kind": "def"
   },
   "TauCeti.VariationalChecks.continuous_neg_norm": {
@@ -4267,12 +4483,28 @@
    "start": 259,
    "kind": "theorem"
   },
+  "TauCeti.card_classes_alternatingGroupFourClassData": {
+   "file": "TauCeti/RepresentationTheory/CharacterTable/Dixon/ClassData/Alternating/Four.lean",
+   "module": "TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Alternating.Four",
+   "line": 91,
+   "end": 94,
+   "start": 89,
+   "kind": "theorem"
+  },
   "TauCeti.coe_w1pVanishingOnSubmodule": {
    "file": "TauCeti/Analysis/Sobolev/W1p/BoundaryPart.lean",
    "module": "TauCeti.Analysis.Sobolev.W1p.BoundaryPart",
    "line": 133,
    "end": 155,
    "start": 131,
+   "kind": "theorem"
+  },
+  "TauCeti.commutator_perm_fin_three_eq_alternatingGroup": {
+   "file": "TauCeti/GroupTheory/Perm/FinThree/Basic.lean",
+   "module": "TauCeti.GroupTheory.Perm.FinThree.Basic",
+   "line": 312,
+   "end": 325,
+   "start": 308,
    "kind": "theorem"
   },
   "TauCeti.countable_infEquivAt_nat_iff_iso": {
@@ -4282,6 +4514,14 @@
    "end": 402,
    "start": 394,
    "kind": "theorem"
+  },
+  "TauCeti.derivedLength": {
+   "file": "TauCeti/GroupTheory/Solvable/DerivedLength.lean",
+   "module": "TauCeti.GroupTheory.Solvable.DerivedLength",
+   "line": 62,
+   "end": 63,
+   "start": 60,
+   "kind": "def"
   },
   "TauCeti.eLpNorm_normed_convolution_le": {
    "file": "TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean",
@@ -4803,12 +5043,28 @@
    "start": 234,
    "kind": "theorem"
   },
+  "TauCeti.mem_affineTranslationSubgroup_iff": {
+   "file": "TauCeti/GroupTheory/SpecificGroups/Affine/Basic.lean",
+   "module": "TauCeti.GroupTheory.SpecificGroups.Affine.Basic",
+   "line": 210,
+   "end": 214,
+   "start": 208,
+   "kind": "theorem"
+  },
   "TauCeti.mycielski": {
    "file": "TauCeti/Topology/Baire/Mycielski.lean",
    "module": "TauCeti.Topology.Baire.Mycielski",
    "line": 166,
    "end": 203,
    "start": 162,
+   "kind": "theorem"
+  },
+  "TauCeti.nonempty_groupCompositionSeries": {
+   "file": "TauCeti/GroupTheory/CompositionSeries/Basic.lean",
+   "module": "TauCeti.GroupTheory.CompositionSeries.Basic",
+   "line": 153,
+   "end": 159,
+   "start": 151,
    "kind": "theorem"
   },
   "TauCeti.norm_normedBumpLp_le_one": {
@@ -4921,6 +5177,14 @@
    "line": 149,
    "end": 151,
    "start": 146,
+   "kind": "theorem"
+  },
+  "TauCeti.numClasses_alternatingGroupFourClassData": {
+   "file": "TauCeti/RepresentationTheory/CharacterTable/Dixon/ClassData/Alternating/Four.lean",
+   "module": "TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Alternating.Four",
+   "line": 78,
+   "end": 80,
+   "start": 76,
    "kind": "theorem"
   },
   "TauCeti.ofReal_le_setLAverage_enorm_log_norm_sub_setAverage_ball_zero": {

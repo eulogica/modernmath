@@ -32313,6 +32313,14 @@
    "start": 237,
    "kind": "theorem"
   },
+  "JordanHolderLattice.Iso.linearEquiv": {
+   "file": "Mathlib/RingTheory/SimpleModule/Basic.lean",
+   "module": "Mathlib.RingTheory.SimpleModule.Basic",
+   "line": 550,
+   "end": 555,
+   "start": 549,
+   "kind": "def"
+  },
   "KuratowskiEmbedding.embeddingOfSubset": {
    "file": "Mathlib/Topology/MetricSpace/Kuratowski.lean",
    "module": "Mathlib.Topology.MetricSpace.Kuratowski",

@@ -313,3 +313,7 @@ statements on infinite groups are from the same book (Sections 1.6, 5.1, and 5.2
 Nilpotent groups were formalised in Mathlib by Kevin Buzzard, Ines Wright, and Joachim Breitner. There the lower central series begins with the index $0$, so the term
 $\gamma_{i+1}(G)$ of this page is the term with index $i$ there. The Frattini subgroup was formalised by Colva Roney-Dougal, Inna Capdeboscq, Susanna Fishel, and
 Kim Morrison.
+
+{prf:ref}`ex-nilpotent-groups`(2) was not found in Mathlib, but it is in Tau Ceti, for rings that need not be commutative, by the Tau Ceti contributors. It is in the
+folder `TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup`, in the files `Nilpotent.lean` and `Commutator.lean` of its folder
+`UpperUnitriangular`.

@@ -53425,6 +53425,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "JordanHolderLattice.Iso.linearEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/SimpleModule/Basic.lean",
+  "kind": "def",
+  "line": 550,
+  "labels": [
+   "thm:jordan-holder-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "KuratowskiEmbedding.embeddingOfSubset",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Kuratowski.lean",
@@ -132913,6 +132926,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Equiv.Perm.center_eq_bot",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Perm/Centralizer/Basic.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "ex:nilpotent-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Equiv.exists_conj_permutationRepresentation_quotient_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/GroupAction/CosetRepresentation.lean",
+  "kind": "theorem",
+  "line": 373,
+  "labels": [
+   "prop:transitive-actions-cosets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "FirstOrder.Language.BoundedFormulaInf",
   "source": "tauceti",
   "file": "TauCeti/ModelTheory/Infinitary/Syntax.lean",
@@ -133540,6 +133579,20 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "RelSeries.exists_relSeries_isCompositionStep_refinement",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/CompositionSeries/Refinement.lean",
+  "kind": "theorem",
+  "line": 37,
+  "labels": [
+   "prop:composition-series-existence",
+   "thm:jordan-holder-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "SchwartzMap.denseRange_toBesselPotentialSpaceCLM",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/BesselPotential/Schwartz.lean",
@@ -133561,6 +133614,19 @@
   "line": 260,
   "labels": [
    "thm:bessel-potential-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SemidirectProduct.isSolvable",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/SemidirectProduct.lean",
+  "kind": "instance",
+  "line": 371,
+  "labels": [
+   "ex:solvable-groups"
   ],
   "sha256": null,
   "group": 2,
@@ -134337,6 +134403,149 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Subgroup.IsCompositionStep",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/CompositionSeries/Basic.lean",
+  "kind": "structure",
+  "line": 39,
+  "labels": [
+   "def:composition-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Subgroup.conjugatesOfSet_eq_univ_iff",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Subgroup/ConjugatesOfSet.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "thm:orbit-counting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Subgroup.derivedLength_le",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Solvable/DerivedLength.lean",
+  "kind": "theorem",
+  "line": 200,
+  "labels": [
+   "thm:solvable-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Subgroup.derivedLength_quotient_le",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Solvable/DerivedLength.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "thm:solvable-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Subgroup.index_normalizer_eq_ncard_orbit",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Group/Subgroup/Conjugates.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "prop:number-of-conjugates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Subgroup.isCompositionStep_iff_isCoatom",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/CompositionSeries/Basic.lean",
+  "kind": "theorem",
+  "line": 46,
+  "labels": [
+   "prop:composition-series-existence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Subgroup.ncard_orbit_mul_relIndex_normalizer",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Group/Subgroup/Conjugates.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "prop:number-of-conjugates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Subgroup.quotientEquivOfConjAct",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/GroupAction/CosetRepresentation.lean",
+  "kind": "def",
+  "line": 102,
+  "labels": [
+   "prop:transitive-actions-cosets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Subgroup.quotientEquivOfConjAct_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/GroupAction/CosetRepresentation.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "prop:transitive-actions-cosets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.AffineGroup",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/SpecificGroups/Affine/Basic.lean",
+  "kind": "abbrev",
+  "line": 77,
+  "labels": [
+   "ex:solvable-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.AffineGroup.smul_def",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/SpecificGroups/Affine/Basic.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "ex:solvable-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.CalkinAlgebra.isUnit_mk_iff",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Fredholm/Calkin.lean",
@@ -135039,6 +135248,71 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.GroupCompositionSeries",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/CompositionSeries/Basic.lean",
+  "kind": "structure",
+  "line": 87,
+  "labels": [
+   "def:composition-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.GroupCompositionSeries.isSimpleGroup_quotient",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/CompositionSeries/Basic.lean",
+  "kind": "theorem",
+  "line": 204,
+  "labels": [
+   "thm:solvable-composition-factors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.GroupCompositionSeries.isSubnormal",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/CompositionSeries/Basic.lean",
+  "kind": "theorem",
+  "line": 209,
+  "labels": [
+   "thm:solvable-composition-factors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.GroupCompositionSeries.jordan_holder",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/CompositionSeries/JordanHolder.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "thm:jordan-holder-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.GroupCompositionSeries.length_eq",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/CompositionSeries/JordanHolder.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "thm:jordan-holder-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.HasBoundedSublevelsOn",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Variational/BoundedSublevels.lean",
@@ -135138,6 +135412,32 @@
   "line": 194,
   "labels": [
    "thm:difference-quotient-criterion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HasSubnormalSection.isMulCommutative_of_isSolvable",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Subgroup/IsSubnormal.lean",
+  "kind": "theorem",
+  "line": 168,
+  "labels": [
+   "thm:solvable-composition-factors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.HasSubnormalSection.mk_quotient",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Subgroup/IsSubnormal.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "thm:solvable-composition-factors"
   ],
   "sha256": null,
   "group": 2,
@@ -136405,6 +136705,71 @@
   "line": 70,
   "labels": [
    "def:weakly-lower-semicontinuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperUnitriangularGroup.commutator_superdiagonalSubgroup_le",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/UpperUnitriangular/Nilpotent.lean",
+  "kind": "theorem",
+  "line": 227,
+  "labels": [
+   "ex:nilpotent-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperUnitriangularGroup.instIsNilpotent",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/UpperUnitriangular/Nilpotent.lean",
+  "kind": "instance",
+  "line": 312,
+  "labels": [
+   "ex:nilpotent-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperUnitriangularGroup.lowerCentralSeries_eq_superdiagonalSubgroup",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/UpperUnitriangular/Commutator.lean",
+  "kind": "theorem",
+  "line": 218,
+  "labels": [
+   "ex:nilpotent-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperUnitriangularGroup.nilpotencyClass_eq",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/UpperUnitriangular/Commutator.lean",
+  "kind": "theorem",
+  "line": 262,
+  "labels": [
+   "ex:nilpotent-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperUnitriangularGroup.superdiagonalSubgroup",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/UpperUnitriangular/Nilpotent.lean",
+  "kind": "def",
+  "line": 144,
+  "labels": [
+   "ex:nilpotent-groups"
   ],
   "sha256": null,
   "group": 2,
@@ -139096,6 +139461,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.card_classes_alternatingGroupFourClassData",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/CharacterTable/Dixon/ClassData/Alternating/Four.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "ex:alternating-group-four"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.coe_w1pVanishingOnSubmodule",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/W1p/BoundaryPart.lean",
@@ -139109,6 +139487,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.commutator_perm_fin_three_eq_alternatingGroup",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Perm/FinThree/Basic.lean",
+  "kind": "theorem",
+  "line": 312,
+  "labels": [
+   "prop:alternating-generators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.countable_infEquivAt_nat_iff_iso",
   "source": "tauceti",
   "file": "TauCeti/ModelTheory/BackAndForth/Karp.lean",
@@ -139116,6 +139507,19 @@
   "line": 397,
   "labels": [
    "lem:karp"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.derivedLength",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/Solvable/DerivedLength.lean",
+  "kind": "def",
+  "line": 62,
+  "labels": [
+   "def:solvable-group"
   ],
   "sha256": null,
   "group": 2,
@@ -139969,6 +140373,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.mem_affineTranslationSubgroup_iff",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/SpecificGroups/Affine/Basic.lean",
+  "kind": "theorem",
+  "line": 210,
+  "labels": [
+   "ex:solvable-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.mycielski",
   "source": "tauceti",
   "file": "TauCeti/Topology/Baire/Mycielski.lean",
@@ -139976,6 +140393,19 @@
   "line": 166,
   "labels": [
    "thm:mycielski"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.nonempty_groupCompositionSeries",
+  "source": "tauceti",
+  "file": "TauCeti/GroupTheory/CompositionSeries/Basic.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "prop:composition-series-existence"
   ],
   "sha256": null,
   "group": 2,
@@ -140158,6 +140588,19 @@
   "line": 149,
   "labels": [
    "ex:log-bmo"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.numClasses_alternatingGroupFourClassData",
+  "source": "tauceti",
+  "file": "TauCeti/RepresentationTheory/CharacterTable/Dixon/ClassData/Alternating/Four.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "ex:alternating-group-four"
   ],
   "sha256": null,
   "group": 2,
