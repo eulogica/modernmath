@@ -830,7 +830,7 @@ prop:related-vector-fields:
       question and related near them. The derivative of f need not be invertible.
     checked: 2026-12-25
 
-def:integral-curve:
+def:integral-curve-manifold:
   - decl: [IsMIntegralCurveOn, IsMIntegralCurve]
     match: definition
     note: >-

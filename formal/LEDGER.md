@@ -4762,8 +4762,8 @@ group.
 | `IsLocallyInjective_iff_isOpenEmbedding` | Mathlib | theorem | `Mathlib/Topology/SeparatedMap.lean`, line 148 | `thm:locally-injective-criteria` | Mathlib |  |
 | `IsLowerSet.card_inter_le_finset` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/HarrisKleitman.lean`, line 108 | `thm:kleitman-correlation` | Mathlib |  |
 | `IsLowerSet.le_card_inter_finset` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/HarrisKleitman.lean`, line 93 | `thm:kleitman-correlation` | Mathlib |  |
-| `IsMIntegralCurve` | Mathlib | def | `Mathlib/Geometry/Manifold/IntegralCurve/Basic.lean`, line 76 | `def:integral-curve` | Mathlib |  |
-| `IsMIntegralCurveOn` | Mathlib | def | `Mathlib/Geometry/Manifold/IntegralCurve/Basic.lean`, line 65 | `def:integral-curve` | Mathlib |  |
+| `IsMIntegralCurve` | Mathlib | def | `Mathlib/Geometry/Manifold/IntegralCurve/Basic.lean`, line 76 | `def:integral-curve-manifold` | Mathlib |  |
+| `IsMIntegralCurveOn` | Mathlib | def | `Mathlib/Geometry/Manifold/IntegralCurve/Basic.lean`, line 65 | `def:integral-curve-manifold` | Mathlib |  |
 | `IsMIntegralCurveOn.comp_add` | Mathlib | lemma | `Mathlib/Geometry/Manifold/IntegralCurve/Transform.lean`, line 41 | `thm:maximal-integral-curves` | Mathlib |  |
 | `IsMIntegralCurveOn.comp_mul` | Mathlib | lemma | `Mathlib/Geometry/Manifold/IntegralCurve/Transform.lean`, line 105 | `prop:integral-curves-related` | Mathlib |  |
 | `IsManifold` | Mathlib | class | `Mathlib/Geometry/Manifold/IsManifold/Basic.lean`, line 777 | `def:smooth-atlas`, `def:smooth-manifold` | Mathlib |  |
@@ -13473,7 +13473,7 @@ group.
 | `TauCeti.IsAmenable` | Tau Ceti | def | `TauCeti/Analysis/Normed/Algebra/Amenable/Basic.lean`, line 71 | `thm:bounded-cohomology-amenable` | Tau Ceti |  |
 | `TauCeti.IsBarrier` | Tau Ceti | structure | `TauCeti/Analysis/PDE/Perron/Barrier.lean`, line 82 | `def:barrier` | Tau Ceti |  |
 | `TauCeti.IsBarrier.exists_isBarrier_of_inter` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Perron/Regular.lean`, line 146 | `prop:barrier-local` | Tau Ceti |  |
-| `TauCeti.IsCompleteVectorField` | Tau Ceti | def | `TauCeti/Geometry/Manifold/Flow/Complete.lean`, line 77 | `def:integral-curve` | Tau Ceti |  |
+| `TauCeti.IsCompleteVectorField` | Tau Ceti | def | `TauCeti/Geometry/Manifold/Flow/Complete.lean`, line 77 | `def:integral-curve-manifold` | Tau Ceti |  |
 | `TauCeti.IsDeltaSystem` | Tau Ceti | def | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 78 | `def:delta-system` | Tau Ceti |  |
 | `TauCeti.IsDeltaSystem.apply_eq_apply_of_mem_inter` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 125 | `prop:delta-system-basic`, `thm:delta-system-agreement` | Tau Ceti |  |
 | `TauCeti.IsDeltaSystem.insert` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 120 | `prop:delta-system-basic` | Tau Ceti |  |
@@ -13501,7 +13501,7 @@ group.
 | `TauCeti.Manifold.christoffelSecondKind` | Tau Ceti | def | `TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita/Christoffel/Basic.lean`, line 193 | `thm:levi-civita-connection` | Tau Ceti |  |
 | `TauCeti.Manifold.conformalConnectionTensor_exp_two_mul_apply` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita/Conformal.lean`, line 158 | `prop:conformal-levi-civita-connection` | Tau Ceti |  |
 | `TauCeti.Manifold.contMDiffAt_tangentBundle_opens_iff` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/VectorBundle/Tangent/Restriction.lean`, line 90 | `thm:tangent-bundle-manifold` | Tau Ceti |  |
-| `TauCeti.Manifold.contMDiffOn_succ_of_isMIntegralCurveOn` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/IntegralCurve/Regularity.lean`, line 54 | `def:integral-curve` | Tau Ceti |  |
+| `TauCeti.Manifold.contMDiffOn_succ_of_isMIntegralCurveOn` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/IntegralCurve/Regularity.lean`, line 54 | `def:integral-curve-manifold` | Tau Ceti |  |
 | `TauCeti.Manifold.covariantDerivative_eq_add_christoffelForm` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/LocalFrame.lean`, line 409 | `prop:hyperbolic-levi-civita-connection` | Tau Ceti |  |
 | `TauCeti.Manifold.curvatureTensor_leviCivitaConnection_model_space` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Curvature/VectorSpace.lean`, line 50 | `prop:euclidean-metric` | Tau Ceti |  |
 | `TauCeti.Manifold.curveVelocity` | Tau Ceti | def | `TauCeti/Geometry/Manifold/MFDeriv/Curve.lean`, line 212 | `prop:velocity-curves` | Tau Ceti |  |
@@ -14590,7 +14590,7 @@ group.
 | `TauCeti.isCompatible_doubleGlueData` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Gluing/Double.lean`, line 74 | `ex:smooth-manifolds` | Tau Ceti |  |
 | `TauCeti.isCompleteVectorField_const` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Flow/NormedSpace.lean`, line 50 | `ex:vector-fields` | Tau Ceti |  |
 | `TauCeti.isCompleteVectorField_generator` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/Generator/GlobalFlow.lean`, line 33 | `prop:smooth-global-flows` | Tau Ceti |  |
-| `TauCeti.isCompleteVectorField_iff_exists_isMIntegralCurve` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Flow/Complete.lean`, line 135 | `def:integral-curve` | Tau Ceti |  |
+| `TauCeti.isCompleteVectorField_iff_exists_isMIntegralCurve` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Flow/Complete.lean`, line 135 | `def:integral-curve-manifold` | Tau Ceti |  |
 | `TauCeti.isCompleteVectorField_of_compactSpace` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Flow/Complete.lean`, line 197 | `cor:complete-vector-fields` | Tau Ceti |  |
 | `TauCeti.isCompleteVectorField_of_exists_isMIntegralCurveOn` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Flow/Complete.lean`, line 146 | `cor:complete-vector-fields` | Tau Ceti |  |
 | `TauCeti.isCompleteVectorField_of_isCompact_of_eq_zero_off` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Flow/Complete.lean`, line 186 | `cor:complete-vector-fields` | Tau Ceti |  |
@@ -14943,8 +14943,8 @@ group.
 | `isMIntegralCurveOn_maximalIntegralCurve` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/IntegralCurve/Maximal.lean`, line 392 | `lem:local-integral-curves`, `thm:maximal-integral-curves` | Tau Ceti |  |
 | `isOpen_maximalIntegralCurveInterval` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/IntegralCurve/Maximal.lean`, line 163 | `thm:maximal-integral-curves` | Tau Ceti |  |
 | `lp.bcfDualEquiv` | Tau Ceti | def | `TauCeti/Analysis/Normed/Lp/BoundedContinuous.lean`, line 311 | `prop:l1-chains-dual` | Tau Ceti |  |
-| `maximalIntegralCurve` | Tau Ceti | def | `TauCeti/Geometry/Manifold/IntegralCurve/Maximal.lean`, line 271 | `def:integral-curve` | Tau Ceti |  |
-| `maximalIntegralCurveInterval` | Tau Ceti | def | `TauCeti/Geometry/Manifold/IntegralCurve/Maximal.lean`, line 125 | `def:integral-curve` | Tau Ceti |  |
+| `maximalIntegralCurve` | Tau Ceti | def | `TauCeti/Geometry/Manifold/IntegralCurve/Maximal.lean`, line 271 | `def:integral-curve-manifold` | Tau Ceti |  |
+| `maximalIntegralCurveInterval` | Tau Ceti | def | `TauCeti/Geometry/Manifold/IntegralCurve/Maximal.lean`, line 125 | `def:integral-curve-manifold` | Tau Ceti |  |
 | `maximalIntegralCurve_zero` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/IntegralCurve/Maximal.lean`, line 301 | `lem:local-integral-curves` | Tau Ceti |  |
 | `mvfderiv_mlieBracket` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/VectorField/LieBracket.lean`, line 182 | `prop:lie-bracket-vector-fields` | Tau Ceti |  |
 | `ordConnected_maximalIntegralCurveInterval` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/IntegralCurve/Maximal.lean`, line 171 | `thm:maximal-integral-curves` | Tau Ceti |  |

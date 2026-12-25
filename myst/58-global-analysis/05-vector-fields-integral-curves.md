@@ -13,7 +13,7 @@ This page contains the following statements.
 * {prf:ref}`prop-lie-bracket-vector-fields`: the Lie bracket in coordinates, and the Lie algebra of vector fields.
 * {prf:ref}`def-related-vector-fields`: vector fields that are related by a smooth map.
 * {prf:ref}`prop-related-vector-fields`: related vector fields, their brackets, and diffeomorphisms.
-* {prf:ref}`def-integral-curve`: integral curves and complete vector fields.
+* {prf:ref}`def-integral-curve-manifold`: integral curves and complete vector fields.
 * {prf:ref}`lem-local-integral-curves`: local existence and local uniqueness.
 * {prf:ref}`thm-maximal-integral-curves`: maximal integral curves.
 * {prf:ref}`cor-complete-vector-fields`: vector fields with compact support are complete.
@@ -180,7 +180,7 @@ Let $f\colon M\to N$ be a smooth map between smooth manifolds.
 ## Integral curves
 
 :::{prf:definition} Integral curve, complete vector field
-:label: def-integral-curve
+:label: def-integral-curve-manifold
 
 Let $X$ be a vector field on a smooth manifold $M$. An *integral curve* of $X$ is a smooth map $c\colon J\to M$ on a nonempty open interval $J\subseteq\mathbb{R}$ with $c'(t)=X_{c(t)}$ for all $t\in J$. It *starts* at $p\in M$ if $0\in J$ and $c(0)=p$. It is *maximal* if it is not the restriction of an integral curve on a larger open interval. The vector field $X$ is
 *complete* if for every $p\in M$ there is an integral curve $\mathbb{R}\to M$ of $X$ that starts at $p$.

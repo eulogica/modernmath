@@ -10998,7 +10998,7 @@ ZC1Y prop:lie-bracket-vector-fields
 ZC1Z def:related-vector-fields
 ZC20 prop:related-vector-fields
 ZC21 sec:integral-curves
-ZC22 def:integral-curve
+ZC22 def:integral-curve-manifold
 ZC23 lem:local-integral-curves
 ZC24 thm:maximal-integral-curves
 ZC25 cor:complete-vector-fields

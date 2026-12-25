@@ -12,7 +12,7 @@ This page contains the following statements.
 \item Proposition~\ref{prop:lie-bracket-vector-fields}: the Lie bracket in coordinates, and the Lie algebra of vector fields.
 \item Definition~\ref{def:related-vector-fields}: vector fields that are related by a smooth map.
 \item Proposition~\ref{prop:related-vector-fields}: related vector fields, their brackets, and diffeomorphisms.
-\item Definition~\ref{def:integral-curve}: integral curves and complete vector fields.
+\item Definition~\ref{def:integral-curve-manifold}: integral curves and complete vector fields.
 \item Lemma~\ref{lem:local-integral-curves}: local existence and local uniqueness.
 \item Theorem~\ref{thm:maximal-integral-curves}: maximal integral curves.
 \item Corollary~\ref{cor:complete-vector-fields}: vector fields with compact support are complete.
@@ -171,7 +171,7 @@ Let $f\colon M\to N$ be a smooth map between smooth manifolds.
 
 \subsection{Integral curves}\label{sec:integral-curves}
 
-\begin{definition}[Integral curve, complete vector field]\label{def:integral-curve}
+\begin{definition}[Integral curve, complete vector field]\label{def:integral-curve-manifold}
 \uses{def:vector-field-manifold, prop:velocity-curves}
 \origin{\cite[pp.~206, 212, and~215]{Lee2013}}
 Let $X$ be a vector field on a smooth manifold $M$. An \emph{integral curve} of $X$ is a smooth map $c\colon J\to M$ on a nonempty open interval $J\subseteq\mathbb{R}$ with $c'(t)=X_{c(t)}$ for all $t\in J$. It \emph{starts} at $p\in M$ if $0\in J$ and $c(0)=p$. It is \emph{maximal} if it is not the restriction of an integral curve on a larger open interval. The vector field $X$ is
@@ -181,7 +181,7 @@ Let $X$ be a vector field on a smooth manifold $M$. An \emph{integral curve} of 
 If $c\colon J\to M$ is an integral curve of $X$ and $s\in\mathbb{R}$, then $t\mapsto c(s+t)$ is an integral curve of $X$ on the interval $J-s=\{t:s+t\in J\}$, because its velocity at $t$ is $c'(s+t)$.
 
 \begin{lemma}[Local existence and uniqueness of integral curves]\label{lem:local-integral-curves}
-\uses{def:integral-curve, def:neighbourhood}
+\uses{def:integral-curve-manifold, def:neighbourhood}
 \origin{\cite[Proposition~9.2, Theorems~D.3 and~D.4]{Lee2013}; \cite[Chapter~IV, Proposition~1.1]{Lang1999}}
 Let $X$ be a vector field on a smooth manifold $M$ and $p\in M$.
 \begin{enumerate}
@@ -213,7 +213,7 @@ $t_0$ to $t$. So $m\le\delta Lm\le\frac12m$, and $m=0$.
 \end{proof}
 
 \begin{theorem}[Maximal integral curves]\label{thm:maximal-integral-curves}
-\uses{def:integral-curve, def:compact-space}
+\uses{def:integral-curve-manifold, def:compact-space}
 \origin{\cite[Theorem~9.12 and its proof, Lemma~9.19]{Lee2013}; \cite[Chapter~IV, Theorems~2.1, 2.2, and~2.3]{Lang1999}}
 Let $X$ be a vector field on a smooth manifold $M$.
 \begin{enumerate}
@@ -237,7 +237,7 @@ integral curve, and it has the claimed properties.
 \end{proof}
 
 \begin{corollary}[Complete vector fields]\label{cor:complete-vector-fields}
-\uses{def:integral-curve, def:compact-space}
+\uses{def:integral-curve-manifold, def:compact-space}
 \origin{\cite[Lemma~9.15, Theorem~9.16, and Corollary~9.17]{Lee2013}; see also \cite[Chapter~IV, Corollary~2.4]{Lang1999}}
 Let $X$ be a vector field on a smooth manifold $M$.
 \begin{enumerate}
@@ -254,7 +254,7 @@ Let $X$ be a vector field on a smooth manifold $M$.
 \end{proof}
 
 \begin{proposition}[Integral curves of related and of rescaled vector fields]\label{prop:integral-curves-related}
-\uses{def:integral-curve, def:related-vector-fields, prop:related-vector-fields}
+\uses{def:integral-curve-manifold, def:related-vector-fields, prop:related-vector-fields}
 \origin{\cite[Lemma~9.3 and Proposition~9.6]{Lee2013}}
 Let $f\colon M\to N$ be a smooth map between smooth manifolds, $X\in\mathfrak{X}(M)$, and $Y\in\mathfrak{X}(N)$.
 \begin{enumerate}
@@ -274,7 +274,7 @@ Let $f\colon M\to N$ be a smooth map between smooth manifolds, $X\in\mathfrak{X}
 \end{proof}
 
 \begin{proposition}[Smooth actions of the real line]\label{prop:smooth-global-flows}
-\uses{def:integral-curve, def:smooth-map-manifolds, prop:smooth-manifold-constructions}
+\uses{def:integral-curve-manifold, def:smooth-map-manifolds, prop:smooth-manifold-constructions}
 \origin{\cite[Proposition~9.7]{Lee2013}}
 Let $M$ be a smooth manifold and $\theta\colon\mathbb{R}\times M\to M$ a smooth map with $\theta(0,p)=p$ and $\theta(s,\theta(t,p))=\theta(s+t,p)$ for all $s,t\in\mathbb{R}$ and $p\in M$. For $p\in M$ let $X_p$ be the velocity of the curve $t\mapsto\theta(t,p)$ at $0$. Then $X$ is a complete vector field on $M$, and $t\mapsto\theta(t,p)$ is its maximal integral curve that starts at $p$.
 \end{proposition}
@@ -301,7 +301,7 @@ function. So $Xf$ is smooth, and $X$ is a vector field by Proposition~\ref{prop:
 \end{example}
 
 \begin{example}[Integral curves on the line with two origins]\label{ex:integral-curves-line-two-origins}
-\uses{ex:smooth-manifolds, thm:maximal-integral-curves, def:tangent-space-manifold, def:vector-field-manifold, def:integral-curve}
+\uses{ex:smooth-manifolds, thm:maximal-integral-curves, def:tangent-space-manifold, def:vector-field-manifold, def:integral-curve-manifold}
 Let $M=(\mathbb{R}\setminus\{0\})\cup\{o_1,o_2\}$ be the line with two origins and $\varphi_i\colon U_i\to\mathbb{R}$, for $i=1,2$, its two charts (Example~\ref{ex:smooth-manifolds}(3)). The transition maps between them are identities. So in both charts the constant component $1$ defines the same vector field on $M$, in the sense in which tangent vectors are defined for a space with a smooth atlas. The
 maps $c_i=\varphi_i^{-1}\colon\mathbb{R}\to M$ are integral curves of it. We have $c_1(t)=t=c_2(t)$ for $t\ne0$, but $c_1(0)=o_1\ne o_2=c_2(0)$. So Theorem~\ref{thm:maximal-integral-curves}(1) does not hold without the assumption that the space is a Hausdorff space.
 \end{example}

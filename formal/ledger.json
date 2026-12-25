@@ -61956,7 +61956,7 @@
   "kind": "def",
   "line": 76,
   "labels": [
-   "def:integral-curve"
+   "def:integral-curve-manifold"
   ],
   "sha256": null,
   "group": 2,
@@ -61969,7 +61969,7 @@
   "kind": "def",
   "line": 65,
   "labels": [
-   "def:integral-curve"
+   "def:integral-curve-manifold"
   ],
   "sha256": null,
   "group": 2,
@@ -175866,7 +175866,7 @@
   "kind": "def",
   "line": 77,
   "labels": [
-   "def:integral-curve"
+   "def:integral-curve-manifold"
   ],
   "sha256": null,
   "group": 2,
@@ -176231,7 +176231,7 @@
   "kind": "theorem",
   "line": 54,
   "labels": [
-   "def:integral-curve"
+   "def:integral-curve-manifold"
   ],
   "sha256": null,
   "group": 2,
@@ -190448,7 +190448,7 @@
   "kind": "theorem",
   "line": 135,
   "labels": [
-   "def:integral-curve"
+   "def:integral-curve-manifold"
   ],
   "sha256": null,
   "group": 2,
@@ -195050,7 +195050,7 @@
   "kind": "def",
   "line": 271,
   "labels": [
-   "def:integral-curve"
+   "def:integral-curve-manifold"
   ],
   "sha256": null,
   "group": 2,
@@ -195063,7 +195063,7 @@
   "kind": "def",
   "line": 125,
   "labels": [
-   "def:integral-curve"
+   "def:integral-curve-manifold"
   ],
   "sha256": null,
   "group": 2,
