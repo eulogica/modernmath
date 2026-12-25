@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 10262 | 991 | 0 | 11253 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 10281 | 991 | 0 | 11272 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -3301,6 +3301,15 @@ group.
 | `IndiscreteTopology.toAlexandrovDiscrete` | Mathlib | instance | `Mathlib/Topology/AlexandrovDiscrete.lean`, line 51 | `prop:alexandrov-constructions` | Mathlib |  |
 | `Infinite.natEmbedding` | Mathlib | def | `Mathlib/Data/Fintype/EquivFin.lean`, line 547 | `prop:finite-cardinals` | Mathlib |  |
 | `Infinite.of_injective` | Mathlib | theorem | `Mathlib/Data/Fintype/EquivFin.lean`, line 460 | `prop:finite-cardinals` | Mathlib |  |
+| `InformationTheory.IsPrefixFree` | Mathlib | def | `Mathlib/InformationTheory/Coding/PrefixFree.lean`, line 39 | `def:prefix-free` | Mathlib |  |
+| `InformationTheory.IsPrefixFree.finsetSum_one_div_card_pow_length_le_one` | Mathlib | theorem | `Mathlib/InformationTheory/Coding/Kraft.lean`, line 43 | `thm:kraft` | Mathlib |  |
+| `InformationTheory.IsPrefixFree.isUniquelyDecodable` | Mathlib | theorem | `Mathlib/InformationTheory/Coding/PrefixFree.lean`, line 53 | `thm:prefix-free-uniquely-decodable` | Mathlib |  |
+| `InformationTheory.IsPrefixFree.isUniquelyDecodable_of_nontrivial` | Mathlib | theorem | `Mathlib/InformationTheory/Coding/PrefixFree.lean`, line 83 | `thm:prefix-free-uniquely-decodable` | Mathlib |  |
+| `InformationTheory.IsPrefixFree.summable_one_div_card_pow_length` | Mathlib | theorem | `Mathlib/InformationTheory/Coding/Kraft.lean`, line 64 | `thm:kraft` | Mathlib |  |
+| `InformationTheory.IsPrefixFree.tsum_one_div_card_pow_length_le_one` | Mathlib | theorem | `Mathlib/InformationTheory/Coding/Kraft.lean`, line 71 | `thm:kraft` | Mathlib |  |
+| `InformationTheory.IsUniquelyDecodable` | Mathlib | def | `Mathlib/InformationTheory/Coding/UniquelyDecodable.lean`, line 39 | `def:uniquely-decodable` | Mathlib |  |
+| `InformationTheory.IsUniquelyDecodable.epsilon_notMem` | Mathlib | lemma | `Mathlib/InformationTheory/Coding/UniquelyDecodable.lean`, line 52 | `lem:uniquely-decodable-no-empty` | Mathlib |  |
+| `InformationTheory.IsUniquelyDecodable.finsetSum_one_div_card_pow_length_le_one` | Mathlib | theorem | `Mathlib/InformationTheory/Coding/KraftMcMillan.lean`, line 146 | `thm:kraft-mcmillan` | Mathlib |  |
 | `InitialSeg` | Mathlib | structure | `Mathlib/Order/InitialSeg.lean`, line 56 | `def:well-order` | Mathlib |  |
 | `InitialSeg.eq` | Mathlib | theorem | `Mathlib/Order/InitialSeg.lean`, line 167 | `cor:embedded-well-orders`, `prop:well-order-rigidity`, `thm:comparison-well-orders`, `thm:order-type` | Mathlib |  |
 | `InitialSeg.eq_or_principal` | Mathlib | theorem | `Mathlib/Order/InitialSeg.lean`, line 191 | `prop:well-order-rigidity` | Mathlib |  |
@@ -9258,6 +9267,7 @@ group.
 | `eq_empty_or_univ_of_smul_invariant_closed` | Mathlib | theorem | `Mathlib/Dynamics/Minimal.lean`, line 94 | `prop:minimal-action` | Mathlib |  |
 | `eq_finite_iUnion_of_isTopologicalBasis_of_isCompact_open` | Mathlib | lemma | `Mathlib/Topology/Compactness/Bases.lean`, line 25 | `prop:compact-bases` | Mathlib |  |
 | `eq_if_stoneCechUnit_eq` | Mathlib | lemma | `Mathlib/Topology/Compactification/StoneCech.lean`, line 388 | `thm:stone-cech-universal` | Mathlib |  |
+| `eq_of_hammingDist_eq_zero` | Mathlib | theorem | `Mathlib/InformationTheory/Hamming.lean`, line 86 | `prop:hamming-metric` | Mathlib |  |
 | `eq_of_tendsto_nhds` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 725 | `prop:t1-spaces` | Mathlib |  |
 | `eq_open_union_countable` | Mathlib | lemma | `Mathlib/Topology/Compactness/Lindelof.lean`, line 741 | `prop:hereditarily-lindelof` | Mathlib |  |
 | `eq_zero_or_locallyCompactSpace_of_support_subset_isCompact_of_group` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Pointwise.lean`, line 493 | `prop:one-compact-neighbourhood` | Mathlib |  |
@@ -9442,6 +9452,15 @@ group.
 | `group_inseparable_iff` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Pointwise.lean`, line 417 | `prop:closures-in-groups` | Mathlib |  |
 | `hahnEmbedding_isOrderedAddMonoid` | Mathlib | theorem | `Mathlib/RingTheory/HahnSeries/HahnEmbedding.lean`, line 58 | `thm:hahn` | Mathlib |  |
 | `hallMatchingsOn` | Mathlib | def | `Mathlib/Combinatorics/Hall/Basic.lean`, line 59 | `def:distinct-representatives` | Mathlib |  |
+| `hammingDist` | Mathlib | def | `Mathlib/InformationTheory/Hamming.lean`, line 42 | `def:hamming-distance` | Mathlib |  |
+| `hammingDist_comm` | Mathlib | theorem | `Mathlib/InformationTheory/Hamming.lean`, line 56 | `prop:hamming-metric` | Mathlib |  |
+| `hammingDist_eq_hammingNorm` | Mathlib | theorem | `Mathlib/InformationTheory/Hamming.lean`, line 201 | `prop:hamming-distance-weight` | Mathlib |  |
+| `hammingDist_eq_zero` | Mathlib | theorem | `Mathlib/InformationTheory/Hamming.lean`, line 92 | `prop:hamming-metric` | Mathlib |  |
+| `hammingDist_nonneg` | Mathlib | theorem | `Mathlib/InformationTheory/Hamming.lean`, line 52 | `prop:hamming-metric` | Mathlib |  |
+| `hammingDist_self` | Mathlib | theorem | `Mathlib/InformationTheory/Hamming.lean`, line 46 | `prop:hamming-metric` | Mathlib |  |
+| `hammingDist_triangle` | Mathlib | theorem | `Mathlib/InformationTheory/Hamming.lean`, line 60 | `prop:hamming-metric` | Mathlib |  |
+| `hammingDist_zero_right` | Mathlib | theorem | `Mathlib/InformationTheory/Hamming.lean`, line 143 | `def:hamming-weight` | Mathlib |  |
+| `hammingNorm` | Mathlib | def | `Mathlib/InformationTheory/Hamming.lean`, line 139 | `def:hamming-weight` | Mathlib |  |
 | `hasBasis_nhds_closure` | Mathlib | theorem | `Mathlib/Topology/Separation/Regular.lean`, line 186 | `thm:regular-criteria` | Mathlib |  |
 | `hasCardinalLT_iUnion` | Mathlib | lemma | `Mathlib/SetTheory/Cardinal/HasCardinalLT.lean`, line 176 | `prop:regular-singular-cardinals` | Mathlib |  |
 | `hasDerivAt_exp_smul_const` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Exponential.lean`, line 382 | `thm:exponential-derivative` | Mathlib |  |

@@ -1,0 +1,159 @@
+# Formalisations of statements of the area Information and communication theory (94-XX)
+# (see formal/README.md).
+
+# 01-prefix-free-codes
+
+def:prefix-free:
+  - decl: InformationTheory.IsPrefixFree
+    match: definition
+    note: >-
+      IsPrefixFree says that if a word of the set is a prefix of a word of the
+      set, then the two words are equal. It applies to lists on an arbitrary
+      type, and the page takes a finite alphabet. The declaration of the prefix
+      relation on lists is not in this checkout.
+    checked: 2026-12-25
+
+def:uniquely-decodable:
+  - decl: InformationTheory.IsUniquelyDecodable
+    match: definition
+    note: >-
+      IsUniquelyDecodable says that two lists of words from the set, including
+      the empty list of words, are equal whenever their concatenations are
+      equal. It applies to an arbitrary type, and the page takes a finite
+      alphabet. The same fact on the subtype of such lists is
+      IsUniquelyDecodable.flatten_injective, which the page does not state
+      separately.
+    checked: 2026-12-25
+
+lem:uniquely-decodable-no-empty:
+  - decl: InformationTheory.IsUniquelyDecodable.epsilon_notMem
+    match: same
+    note: >-
+      A uniquely decodable set of lists on an arbitrary type does not contain
+      the empty word. The page takes a finite alphabet. The argument compares
+      the one-term sequence whose only term is the empty word with the two-term
+      sequence of empty words, as the page does.
+    checked: 2026-12-25
+
+thm:prefix-free-uniquely-decodable:
+  - decl: InformationTheory.IsPrefixFree.isUniquelyDecodable
+    match: same
+    note: >-
+      A prefix-free set of lists that does not contain the empty word is
+      uniquely decodable. Both predicates apply to an arbitrary type, and the
+      page takes a finite alphabet. The page's proof that a prefix-free code is
+      uniquely decodable assumes the empty word is absent, and this declaration
+      assumes it as well.
+    checked: 2026-12-25
+  - decl: InformationTheory.IsPrefixFree.isUniquelyDecodable_of_nontrivial
+    match: related
+    note: >-
+      This form assumes a prefix-free set with two distinct words, rather than
+      the absence of the empty word. The page does not state it: a prefix-free
+      code that omits the empty word need not contain two words.
+    checked: 2026-12-25
+
+thm:kraft:
+  - decl:
+      - InformationTheory.IsPrefixFree.finsetSum_one_div_card_pow_length_le_one
+      - InformationTheory.IsPrefixFree.tsum_one_div_card_pow_length_le_one
+    match: same
+    note: >-
+      The first declaration is the finite form: for a finite set of lists on a
+      finite nonempty alphabet, the sum of the reciprocal of the number of
+      letters, raised to the length of the word, is at most 1. The second is
+      the same bound for the infinite sum over an arbitrary prefix-free set of
+      lists, under the same hypotheses on the alphabet. The page's sum, when
+      the code need not be finite, is the least upper bound of the sums of the
+      finite subfamilies. Every such finite subsum is at most 1, so the
+      nonnegative family is summable and the infinite sum is that least upper
+      bound; the infinite sum of a family that is not summable is 0. The page
+      does not state summability apart. The finite bound is deduced from the
+      inequality for a finite uniquely decodable code, after the set whose only
+      word is the empty word. The page counts extensions of one fixed length
+      and does not use unique decodability. No converse, giving a code with
+      prescribed lengths, is stated.
+    checked: 2026-12-25
+  - decl: InformationTheory.IsPrefixFree.summable_one_div_card_pow_length
+    match: related
+    note: >-
+      Summability of the same nonnegative family. The page does not state it
+      separately, because its sum is the least upper bound of the finite
+      subsums.
+    checked: 2026-12-25
+
+thm:kraft-mcmillan:
+  - decl: InformationTheory.IsUniquelyDecodable.finsetSum_one_div_card_pow_length_le_one
+    match: same
+    note: >-
+      Finite only. For a finite set of lists on a finite nonempty alphabet, if
+      the set is uniquely decodable, then the sum of the reciprocal of the
+      number of letters, raised to the length of the word, is at most 1. No
+      infinite-sum form for uniquely decodable codes is stated, and the page
+      states none. The argument bounds a power of the sum by a constant
+      multiple of the exponent and passes to a limit; the page uses an
+      elementary bound in place of that limit.
+    checked: 2026-12-25
+
+# 02-hamming-distance
+
+def:hamming-distance:
+  - decl: hammingDist
+    match: definition
+    note: >-
+      hammingDist counts the indices at which two tuples differ. The tuples
+      belong to an arbitrary product indexed by a finite set. Lean assumes
+      decidable equality in each factor, which the page does not assume. The
+      type synonym Hamming, the identity casts toHamming and ofHamming, and the
+      metric-space and normed-group instances on that synonym are not
+      statements of the page.
+    checked: 2026-12-25
+
+prop:hamming-metric:
+  - decl:
+      - hammingDist_nonneg
+      - hammingDist_comm
+      - hammingDist_triangle
+      - eq_of_hammingDist_eq_zero
+      - hammingDist_self
+      - hammingDist_eq_zero
+    match: same
+    note: >-
+      Nonnegativity is the order on the natural numbers, which is the codomain.
+      Symmetry is hammingDist_comm, and the triangle inequality is
+      hammingDist_triangle. The distance is zero if and only if the tuples
+      agree: one direction is eq_of_hammingDist_eq_zero, the converse uses
+      hammingDist_self, and hammingDist_eq_zero is the equivalence. The index
+      set is an arbitrary finite product, and Lean assumes decidable equality
+      in each factor, which the page does not assume. Rearrangements of the
+      triangle inequality, and the bound by the number of indices, are not
+      stated on the page.
+    checked: 2026-12-25
+
+def:hamming-weight:
+  - decl: hammingNorm
+    match: definition
+    note: >-
+      hammingNorm counts the indices at which a tuple differs from zero. It
+      needs a zero in each factor, a finite index set, and decidable equality
+      in each factor. The page takes a chosen zero in each factor and does not
+      assume decidable equality.
+    checked: 2026-12-25
+  - decl: hammingDist_zero_right
+    match: related
+    note: >-
+      The distance from a tuple to zero equals its weight. This needs a zero
+      in each factor, not a group, and the page does not state it.
+    checked: 2026-12-25
+
+prop:hamming-distance-weight:
+  - decl: hammingDist_eq_hammingNorm
+    match: same
+    note: >-
+      The distance from x to y equals the weight of −x + y, for the addition
+      and negation of the product. Each factor carries an additive group, not
+      a commutative group: commutativity of addition is not assumed. The page
+      writes the group laws out because it cites no definition of a group. The
+      index set is finite, and Lean assumes decidable equality in each factor,
+      which the page does not assume.
+    checked: 2026-12-25
