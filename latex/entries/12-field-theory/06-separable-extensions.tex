@@ -1,11 +1,11 @@
 \section{Separable and purely inseparable extensions}\label{sec:separable-extensions}
 
-An algebraic extension is separable if the minimal polynomials of its elements have no multiple roots. Every algebraic extension of a field of
-characteristic $0$ is separable. In characteristic $p$ an algebraic extension consists of a separable extension, followed by one in which every
-element has a power with an exponent $p^n$ in the smaller field.
+An algebraic extension is separable if the minimal polynomials of its elements have no multiple roots. In characteristic zero all algebraic
+extensions are separable. In general an algebraic extension consists of a separable extension, followed by a purely inseparable one.
 
 For example, let $K=\mathbb{F}_p(t)$ be the field of rational functions over $\mathbb{F}_p=\mathbb{Z}/p\mathbb{Z}$, and let $a$ be a root of $X^p-t$ in an extension of $K$. Then $X^p-t=(X-a)^p$. This
 polynomial is irreducible in $K[X]$, and it has only one root. So $K(a)/K$ is an extension of degree $p$ that is not separable.
+It is purely inseparable: the $p$th power of every element of $K(a)$ belongs to $K$.
 
 This page contains the following statements.
 \begin{itemize}
@@ -29,7 +29,7 @@ is an injective homomorphism $K\to K$. In particular every element of $K$ has at
 
 \begin{definition}[Separable polynomials]\label{def:separable-polynomial}
 \uses{def:splitting-field}
-\source{\cite[Tag~09H0]{StacksProject} for irreducible polynomials; \cite[Chapter~V, Section~4, p.~241]{Lang2002}}
+\source{\cite[Chapter~V, Section~4, p.~240]{Lang2002}; \cite[Tag~09H1]{StacksProject} for irreducible polynomials}
 Let $K$ be a field. A nonzero polynomial $f\in K[X]$ is \emph{separable} if it has no multiple root in any extension of $K$, that is, if there are no extension $L/K$ and no $a\in L$ such that $(X-a)^2$
 divides $f$ in $L[X]$.
 \end{definition}
@@ -40,7 +40,7 @@ the sense of this definition.
 \begin{proposition}[Properties of separable polynomials]\label{prop:separable-polynomials}
 \uses{def:separable-polynomial}
 \origin{\cite[\S~11 and \S~13]{Steinitz1910}}
-\source{\cite[Chapter~V, Proposition~6.1]{Lang2002}; \cite[Tags~09H1 and~09H2]{StacksProject}}
+\source{\cite[Chapter~V, Proposition~6.1]{Lang2002}; \cite[Tag~09H0]{StacksProject}}
 Let $K$ be a field, and let $f\in K[X]$ be a nonzero polynomial.
 \begin{enumerate}
 \item The following are equivalent.
@@ -83,7 +83,7 @@ Since $f$ splits over $L$, the elements $a_i$ belong to $L$. This proves the cla
 \begin{definition}[Separable extensions and perfect fields]\label{def:separable-extension}
 \uses{def:separable-polynomial, def:minimal-polynomial}
 \origin{\cite[\S~11 and \S~13]{Steinitz1910}}
-\source{\cite[Chapter~V, Sections~4 and~6]{Lang2002}; \cite[Tag~09H0]{StacksProject}}
+\source{\cite[Chapter~V, Sections~4 and~6]{Lang2002}; \cite[Tag~09H1]{StacksProject}}
 \begin{enumerate}
 \item Let $L/K$ be an extension. An element $a\in L$ is \emph{separable} over $K$ if it is algebraic over $K$, and its minimal polynomial over $K$ is separable. The extension $L/K$ is \emph{separable} if every element of $L$ is
   separable over $K$.
@@ -139,7 +139,7 @@ $\varphi\mapsto\theta\varphi$ is a bijection between the two sets of homomorphis
 
 \begin{definition}[Separable degree]\label{def:separable-degree}
 \uses{lem:homomorphism-count}
-\source{\cite[Chapter~V, Section~4, p.~239]{Lang2002}; \cite[Tag~030K]{StacksProject}}
+\source{\cite[Chapter~V, Section~4, p.~239]{Lang2002}}
 Let $L/K$ be an algebraic extension. The \emph{separable degree} $[L:K]_s$ is the number of $K$-homomorphisms from $L$ into an algebraically closed extension of $K$. By Lemma~\ref{lem:homomorphism-count} it is a well-defined cardinal
 number.
 \end{definition}
@@ -239,13 +239,13 @@ $[K(e):K]\geq[K(e):K]_s\geq n$ by Theorem~\ref{thm:separable-degree}, and $K(e)=
 \begin{definition}[Purely inseparable extensions]\label{def:purely-inseparable}
 \uses{def:separable-extension}
 \origin{\cite[\S~14]{Steinitz1910}}
-\source{\cite[Section~8.7]{Jacobson1989}; \cite[Tag~09HE]{StacksProject}}
+\source{\cite[Section~8.7]{Jacobson1989}; \cite[Tag~09HE]{StacksProject} for an equivalent condition}
 An algebraic extension $L/K$ is \emph{purely inseparable} if every element of $L$ that is separable over $K$ belongs to $K$.
 \end{definition}
 
 \begin{theorem}[Characterisations of purely inseparable extensions]\label{thm:purely-inseparable}
 \uses{def:purely-inseparable, def:separable-degree}
-\source{\cite[Chapter~V, Section~6, pp.~249--250]{Lang2002}; \cite[Section~8.7, Propositions~8.12 and~8.13]{Jacobson1989}; \cite[Tag~09HH]{StacksProject}}
+\source{\cite[Chapter~V, Section~6, pp.~249--250]{Lang2002}; \cite[Section~8.7, Propositions~8.12 and~8.13]{Jacobson1989}}
 Let $L/K$ be an algebraic extension. If $K$ has characteristic $0$, then $L/K$ is purely inseparable if and only if $L=K$. If $K$ has characteristic $p$, then the following are equivalent.
 \begin{enumerate}
 \item $L/K$ is purely inseparable.

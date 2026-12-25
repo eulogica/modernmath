@@ -1,12 +1,12 @@
 (sec-separable-extensions)=
 # Separable and purely inseparable extensions
 
-An algebraic extension is separable if the minimal polynomials of its elements have no multiple roots. Every algebraic extension of a field of
-characteristic $0$ is separable. In characteristic $p$ an algebraic extension consists of a separable extension, followed by one in which every
-element has a power with an exponent $p^n$ in the smaller field.
+An algebraic extension is separable if the minimal polynomials of its elements have no multiple roots. In characteristic zero all algebraic
+extensions are separable. In general an algebraic extension consists of a separable extension, followed by a purely inseparable one.
 
 For example, let $K=\mathbb{F}_p(t)$ be the field of rational functions over $\mathbb{F}_p=\mathbb{Z}/p\mathbb{Z}$, and let $a$ be a root of $X^p-t$ in an extension of $K$. Then $X^p-t=(X-a)^p$. This
 polynomial is irreducible in $K[X]$, and it has only one root. So $K(a)/K$ is an extension of degree $p$ that is not separable.
+It is purely inseparable: the $p$th power of every element of $K(a)$ belongs to $K$.
 
 This page contains the following statements.
 
