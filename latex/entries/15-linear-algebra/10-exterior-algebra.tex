@@ -150,7 +150,7 @@ Every set has a total order by the axiom of choice. A different order changes on
 
 \begin{theorem}[Determinants and the highest exterior power]\label{thm:determinant-top-exterior-power}
 \uses{thm:exterior-algebra-universal-property, def:determinant-endomorphism, def:determinant}
-\origin{\cite[Chapter~XIX, Section~1, pp.~731--735]{Lang2002}; \cite[pp.~566--570]{Rotman2015}}
+\origin{\cite[Chapter~XIX, Section~1, pp.~731--735]{Lang2002}; \cite[pp.~576--578]{Rotman2015}}
 Let $n\geq1$, and let $M$ be a module with a basis $(e_1,\dots,e_n)$. Then $\Lambda^n(M)$ is free with the basis element $e_1\wedge\dots\wedge e_n$.
 \begin{enumerate}
 \item If $x_j=\sum_{i=1}^na_{ij}e_i$ for $j=1,\dots,n$ and $A=(a_{ij})$, then $x_1\wedge\dots\wedge x_n=\det(A)\,e_1\wedge\dots\wedge e_n$. The elements $x_1,\dots,x_n$ form a basis of $M$ if and only if
@@ -325,3 +325,19 @@ So Theorem~\ref{thm:exterior-algebra-universal-property}(1), over the ring $R'$,
 $\Lambda(R'\otimes_RM)$ for $x\in M$, so there is a homomorphism of $R$-algebras from $\Lambda(M)$ to $\Lambda(R'\otimes_RM)$, and by Proposition~\ref{prop:tensor-product-of-algebras-isomorphisms}(2) a homomorphism of $R'$-algebras from
 $R'\otimes_R\Lambda(M)$. The two homomorphisms are inverse to each other on the elements $1\otimes x$, which generate both $R'$-algebras, and they respect the degrees.
 \end{proof}
+
+\history
+
+Grassmann introduced a product of this kind in 1844. In his \emph{outer multiplication} of line segments two factors can be interchanged only with a change of the sign, and a product is zero if its factors are
+dependent \cite[\S\S~32 to~37]{Grassmann1844}. In the second version of the theory, of 1862, he gives the rule for linear expressions: the product of $n$ linear combinations of $n$ quantities is the determinant of the
+coefficients times the product of the quantities \cite[No.~63]{Grassmann1862}. He proves that a product is zero if and only if its factors are linearly dependent and that two nonzero products are proportional if and only if
+they belong to the same subspace \cite[Nos.~61, 66, and~70]{Grassmann1862}. This is Theorem~\ref{thm:exterior-product-linear-independence}. He calls a product of $m$ vectors a \emph{simple} quantity of the $m$th
+order, and the sum in Example~\ref{ex:decomposable-vectors}(1) is his example of one that is not simple \cite[No.~77]{Grassmann1862}. According to Dorier, Grassmann's work was a source for the exterior algebra of Cartan
+\cite[pp.~242--245]{Dorier1995}. Theorems on the product of two determinants, of which
+the Cauchy--Binet formula is one, are older: Binet and Cauchy found them in 1812, independently of each other \cite[pp.~80--131]{Muir1906}.
+
+The definition as a quotient of the tensor algebra and the universal property for algebras follow Section~3.9 of the book of Jacobson \cite{Jacobson1989}. The universal property for alternating maps, the determinant, and the
+duality are treated as in Section~1 of Chapter~XIX of the book of Lang \cite{Lang2002}, and the statements on linear independence, injective maps, and determinants as in the sections on exterior algebra in Chapter~B-5 of the book of
+Rotman \cite{Rotman2015}. Minors, direct sums, and extension of scalars are in Section~A2.3 of the book of Eisenbud \cite{Eisenbud1995}, and an exercise in the book of Rowen \cite{Rowen1991} treats free modules of any
+rank. Lombardi and Quitt\'e \cite{LombardiQuitte2015} derive the Cauchy--Binet formula from exterior powers. The contraction with a linear form is the differential of the Koszul complex in Section~(19.1) of the book of G\"ortz and
+Wedhorn \cite{GortzWedhorn2023}. It is used here to prove that the elements $e_H$ of Theorem~\ref{thm:exterior-power-basis} are linearly independent; Lang uses determinants for this.
