@@ -885,8 +885,10 @@ considered here. Hilbert treated first-order logic as a system of its own in lec
 The idea that a set of sentences singles out a class of structures comes from the foundations of
 geometry at the end of the nineteenth century, as in Hilbert's book of 1899
 {cite:p}`Hilbert1899`. How the truth of a sentence is defined was made explicit by Tarski in a
-long paper on the concept of truth, written in 1930 and 1931 {cite:p}`Tarski1935`. There the
-satisfaction of a formula by an assignment is defined by recursion on the formula, as in
+long paper on the concept of truth. Its results date for the most part from 1929, and it was
+presented to the Warsaw Society of Sciences in 1931 (footnote 2, p. 267 of {cite}`Tarski1935`).
+There the satisfaction of a formula by an assignment is defined by recursion on the formula
+(Definition 22, p. 311 of {cite}`Tarski1935`), as in
 {prf:ref}`def-satisfaction`, but not yet for arbitrary structures of a given language. The
 definition for structures was in use for some years before Tarski and Vaught printed it in full
 in 1957 (Definitions 1.1 and 1.3 of {cite}`TarskiVaught1957`); see p. 82 of {cite}`Hodges1993`.

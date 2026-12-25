@@ -357,7 +357,7 @@ numbers $x\geq r$ instead of $k$, with $\binom{x}{r}=x(x-1)\cdots(x-r+1)/r!$, wh
 
 % history
 
-The theorem was proved by Kruskal in 1963 {cite:p}`Kruskal1963` and by Katona in 1968 {cite:p}`Katona1968`. In the language of simplicial
+The theorem was proved by Kruskal in 1963 ({cite}`Kruskal1963`; Chapter 24, p. 1296 of {cite}`HandbookCombinatorics1995`) and by Katona in 1968 (Theorem 1, p. 189 of {cite}`Katona1968`). In the language of simplicial
 complexes it describes the possible numbers of faces of each dimension, as is explained in the *Handbook of combinatorics*
 (Chapter 18, Theorem 6.1 of {cite}`HandbookCombinatorics1995`). Frankl and Tokushige present it with a proof of Frankl by shifts, and give
 the exact number of sets in the shadow of the first $m$ sets (Chapter 6 of {cite}`FranklTokushige2018`). Shifts go back to Erdős, Ko, and Rado

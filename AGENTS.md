@@ -171,8 +171,11 @@ note stays at the old place (see "MyST version" below). Do not copy a proof by h
    in Zotero no file, or only a DjVu file, a PDF that Zotero has not indexed, or an
    incomplete scan) goes in `ledger/modernmath.bib`, the single ledger of
    missing sources (biblatex, with its status in `keywords` and the Zotero
-   records in `annotation`; see the header of the file). Nothing cites its
-   keys. Remove an entry as soon as its full text is readable.
+   records in `annotation`; see the header of the file). A History may cite a work
+   in the ledger only if a work that was read reports the claim, and is cited beside
+   it with the exact place; the work then has the same key in `references/` and in
+   the ledger. Nothing else cites the keys of the ledger. Remove an entry as soon as
+   its full text is readable.
 3. **Keep the two versions in sync** while both exist: the same page, the same
    statements, the same wording.
 4. Language: British English ("neighbourhood", "colouring", "encyclopaedia"), with the
