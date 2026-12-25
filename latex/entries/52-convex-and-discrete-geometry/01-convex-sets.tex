@@ -58,7 +58,7 @@ Let $K$ be an ordered field, let $E$ be a vector space over $K$, and let $s$ be 
 \uses{def:convex-set, def:convex-hull, def:convex-combination, def:ordered-field}
 Write $C$ for the set of all such convex combinations of points of $s$. If $x\in s$, then $x=1\cdot x$, so $s\subseteq C$.
 
-Let $F$ be a convex set containing $s$, and let $x=\sum_{i\in t}w_i\cdot z_i$ be a convex combination of points of $s$. Dropping the indices with weight zero does not change the sum, so one may assume that every weight is positive. Proceed by induction on the number $m$ of indices. The sum of the weights is $1$, so $m\geq 1$. If $m=1$, then $x$ equals the corresponding point of $s$, hence lies in $F$. If $m\geq 2$, choose $i_0$ with $0<w_{i_0}<1$, and set $\sigma=1-w_{i_0}>0$ and
+Let $F$ be a convex set containing $s$, and let $x=\sum_{i\in t}w_i\cdot z_i$ be a convex combination of points of $s$. Dropping the indices with weight zero does not change the sum, so one may assume that every weight is positive. Proceed by induction on the number $m$ of indices. The sum of the weights is $1$, so $m\geq 1$. If $m=1$, then $x$ equals the corresponding point of $s$, hence lies in $F$. If $m\geq 2$, every weight is strictly less than $1$, because the other weights are positive and the weights sum to $1$. Choose $i_0$, and set $\sigma=1-w_{i_0}>0$ and
 \[
 y=\sum_{i\neq i_0}(w_i/\sigma)\cdot z_i.
 \]
