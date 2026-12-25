@@ -243,6 +243,38 @@
    "start": 63,
    "kind": "theorem"
   },
+  "AddChar": {
+   "file": "Mathlib/Algebra/Group/AddChar.lean",
+   "module": "Mathlib.Algebra.Group.AddChar",
+   "line": 72,
+   "end": 85,
+   "start": 66,
+   "kind": "structure"
+  },
+  "AddChar.card_eq": {
+   "file": "Mathlib/Analysis/Fourier/FiniteAbelian/PontryaginDuality.lean",
+   "module": "Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality",
+   "line": 105,
+   "end": 113,
+   "start": 105,
+   "kind": "lemma"
+  },
+  "AddChar.sum_apply_eq_ite": {
+   "file": "Mathlib/Analysis/Fourier/FiniteAbelian/PontryaginDuality.lean",
+   "module": "Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality",
+   "line": 192,
+   "end": 194,
+   "start": 192,
+   "kind": "lemma"
+  },
+  "AddChar.sum_eq_ite": {
+   "file": "Mathlib/Algebra/Group/AddChar.lean",
+   "module": "Mathlib.Algebra.Group.AddChar",
+   "line": 354,
+   "end": 361,
+   "start": 354,
+   "kind": "lemma"
+  },
   "AddCircle": {
    "file": "Mathlib/Topology/Instances/AddCircle/Defs.lean",
    "module": "Mathlib.Topology.Instances.AddCircle.Defs",
@@ -2012,6 +2044,38 @@
    "start": 149,
    "kind": "theorem"
   },
+  "ArithmeticFunction.LSeriesSummable_moebius_iff": {
+   "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Dirichlet",
+   "line": 69,
+   "end": 74,
+   "start": 68,
+   "kind": "lemma"
+  },
+  "ArithmeticFunction.LSeriesSummable_vonMangoldt": {
+   "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Dirichlet",
+   "line": 384,
+   "end": 392,
+   "start": 383,
+   "kind": "lemma"
+  },
+  "ArithmeticFunction.LSeries_vonMangoldt_eq_deriv_riemannZeta_div": {
+   "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Dirichlet",
+   "line": 439,
+   "end": 445,
+   "start": 437,
+   "kind": "lemma"
+  },
+  "ArithmeticFunction.LSeries_zeta_mul_Lseries_moebius": {
+   "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Dirichlet",
+   "line": 296,
+   "end": 299,
+   "start": 295,
+   "kind": "lemma"
+  },
   "ArithmeticFunction.carmichael_two_pow_of_ne_two": {
    "file": "Mathlib/NumberTheory/ArithmeticFunction/Carmichael.lean",
    "module": "Mathlib.NumberTheory.ArithmeticFunction.Carmichael",
@@ -2155,6 +2219,62 @@
    "end": 66,
    "start": 55,
    "kind": "def"
+  },
+  "ArithmeticFunction.vonMangoldt.LFunctionResidueClassAux": {
+   "file": "Mathlib/NumberTheory/LSeries/PrimesInAP.lean",
+   "module": "Mathlib.NumberTheory.LSeries.PrimesInAP",
+   "line": 260,
+   "end": 262,
+   "start": 260,
+   "kind": "abbrev"
+  },
+  "ArithmeticFunction.vonMangoldt.LSeries_residueClass_eq": {
+   "file": "Mathlib/NumberTheory/LSeries/PrimesInAP.lean",
+   "module": "Mathlib.NumberTheory.LSeries.PrimesInAP",
+   "line": 238,
+   "end": 249,
+   "start": 235,
+   "kind": "lemma"
+  },
+  "ArithmeticFunction.vonMangoldt.LSeries_residueClass_lower_bound": {
+   "file": "Mathlib/NumberTheory/LSeries/PrimesInAP.lean",
+   "module": "Mathlib.NumberTheory.LSeries.PrimesInAP",
+   "line": 348,
+   "end": 374,
+   "start": 346,
+   "kind": "lemma"
+  },
+  "ArithmeticFunction.vonMangoldt.continuousOn_LFunctionResidueClassAux": {
+   "file": "Mathlib/NumberTheory/LSeries/PrimesInAP.lean",
+   "module": "Mathlib.NumberTheory.LSeries.PrimesInAP",
+   "line": 289,
+   "end": 295,
+   "start": 285,
+   "kind": "lemma"
+  },
+  "ArithmeticFunction.vonMangoldt.eqOn_LFunctionResidueClassAux": {
+   "file": "Mathlib/NumberTheory/LSeries/PrimesInAP.lean",
+   "module": "Mathlib.NumberTheory.LSeries.PrimesInAP",
+   "line": 304,
+   "end": 325,
+   "start": 301,
+   "kind": "lemma"
+  },
+  "ArithmeticFunction.vonMangoldt.not_summable_residueClass_prime_div": {
+   "file": "Mathlib/NumberTheory/LSeries/PrimesInAP.lean",
+   "module": "Mathlib.NumberTheory.LSeries.PrimesInAP",
+   "line": 379,
+   "end": 410,
+   "start": 377,
+   "kind": "lemma"
+  },
+  "ArithmeticFunction.vonMangoldt.residueClass": {
+   "file": "Mathlib/NumberTheory/LSeries/PrimesInAP.lean",
+   "module": "Mathlib.NumberTheory.LSeries.PrimesInAP",
+   "line": 88,
+   "end": 89,
+   "start": 87,
+   "kind": "abbrev"
   },
   "ArithmeticFunction.vonMangoldt_sum": {
    "file": "Mathlib/NumberTheory/ArithmeticFunction/VonMangoldt.lean",
@@ -10167,6 +10287,46 @@
     ]
    ]
   },
+  "CommGroup.apply_monoidHomMonoidHomEquiv": {
+   "file": "Mathlib/GroupTheory/FiniteAbelian/Duality.lean",
+   "module": "Mathlib.GroupTheory.FiniteAbelian.Duality",
+   "line": 164,
+   "end": 167,
+   "start": 163,
+   "kind": "theorem"
+  },
+  "CommGroup.card_domRestrictHom_ker": {
+   "file": "Mathlib/GroupTheory/FiniteAbelian/Duality.lean",
+   "module": "Mathlib.GroupTheory.FiniteAbelian.Duality",
+   "line": 133,
+   "end": 138,
+   "start": 133,
+   "kind": "theorem"
+  },
+  "CommGroup.card_monoidHom_of_hasEnoughRootsOfUnity": {
+   "file": "Mathlib/GroupTheory/FiniteAbelian/Duality.lean",
+   "module": "Mathlib.GroupTheory.FiniteAbelian.Duality",
+   "line": 95,
+   "end": 97,
+   "start": 95,
+   "kind": "theorem"
+  },
+  "CommGroup.exists_apply_ne_one_of_hasEnoughRootsOfUnity": {
+   "file": "Mathlib/GroupTheory/FiniteAbelian/Duality.lean",
+   "module": "Mathlib.GroupTheory.FiniteAbelian.Duality",
+   "line": 63,
+   "end": 68,
+   "start": 60,
+   "kind": "theorem"
+  },
+  "CommGroup.monoidHomMonoidHomEquiv": {
+   "file": "Mathlib/GroupTheory/FiniteAbelian/Duality.lean",
+   "module": "Mathlib.GroupTheory.FiniteAbelian.Duality",
+   "line": 151,
+   "end": 161,
+   "start": 143,
+   "kind": "def"
+  },
   "Commute.cfc": {
    "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Commute.lean",
    "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Commute",
@@ -17580,6 +17740,425 @@
    "start": 49,
    "kind": "def"
   },
+  "DirichletCharacter": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Basic",
+   "line": 39,
+   "end": 39,
+   "start": 37,
+   "kind": "abbrev",
+   "wikidata": [
+    "Q1063579"
+   ]
+  },
+  "DirichletCharacter.Even": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Basic",
+   "line": 540,
+   "end": 540,
+   "start": 539,
+   "kind": "def"
+  },
+  "DirichletCharacter.FactorsThrough": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Basic",
+   "line": 114,
+   "end": 115,
+   "start": 112,
+   "kind": "def"
+  },
+  "DirichletCharacter.FactorsThrough.existsUnique": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Basic",
+   "line": 136,
+   "end": 139,
+   "start": 135,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.IsPrimitive": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Basic",
+   "line": 291,
+   "end": 291,
+   "start": 290,
+   "kind": "def"
+  },
+  "DirichletCharacter.IsPrimitive.completedLFunction_one_sub": {
+   "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+   "module": "Mathlib.NumberTheory.LSeries.DirichletContinuation",
+   "line": 291,
+   "end": 320,
+   "start": 290,
+   "kind": "theorem"
+  },
+  "DirichletCharacter.IsPrimitive.inv": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Basic",
+   "line": 413,
+   "end": 414,
+   "start": 412,
+   "kind": "theorem"
+  },
+  "DirichletCharacter.LFunction": {
+   "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+   "module": "Mathlib.NumberTheory.LSeries.DirichletContinuation",
+   "line": 60,
+   "end": 60,
+   "start": 52,
+   "kind": "def"
+  },
+  "DirichletCharacter.LFunctionTrivChar_eq_mul_riemannZeta": {
+   "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+   "module": "Mathlib.NumberTheory.LSeries.DirichletContinuation",
+   "line": 173,
+   "end": 177,
+   "start": 171,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.LFunctionTrivChar_residue_one": {
+   "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+   "module": "Mathlib.NumberTheory.LSeries.DirichletContinuation",
+   "line": 181,
+   "end": 194,
+   "start": 179,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.LFunction_apply_one_ne_zero": {
+   "file": "Mathlib/NumberTheory/LSeries/Nonvanishing.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Nonvanishing",
+   "line": 412,
+   "end": 413,
+   "start": 411,
+   "kind": "theorem"
+  },
+  "DirichletCharacter.LFunction_changeLevel": {
+   "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+   "module": "Mathlib.NumberTheory.LSeries.DirichletContinuation",
+   "line": 149,
+   "end": 161,
+   "start": 145,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.LFunction_eq_LSeries": {
+   "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+   "module": "Mathlib.NumberTheory.LSeries.DirichletContinuation",
+   "line": 74,
+   "end": 76,
+   "start": 70,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.LFunction_eq_completed_div_gammaFactor": {
+   "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+   "module": "Mathlib.NumberTheory.LSeries.DirichletContinuation",
+   "line": 266,
+   "end": 271,
+   "start": 262,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.LFunction_eq_zero_iff_of_re_nonpos": {
+   "file": "Mathlib/NumberTheory/LSeries/Nonvanishing.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Nonvanishing",
+   "line": 468,
+   "end": 480,
+   "start": 465,
+   "kind": "theorem"
+  },
+  "DirichletCharacter.LFunction_modOne_eq": {
+   "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+   "module": "Mathlib.NumberTheory.LSeries.DirichletContinuation",
+   "line": 66,
+   "end": 68,
+   "start": 62,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.LFunction_ne_zero_of_one_le_re": {
+   "file": "Mathlib/NumberTheory/LSeries/Nonvanishing.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Nonvanishing",
+   "line": 404,
+   "end": 407,
+   "start": 402,
+   "kind": "theorem"
+  },
+  "DirichletCharacter.LSeries.mul_mu_eq_one": {
+   "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Dirichlet",
+   "line": 221,
+   "end": 225,
+   "start": 219,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.LSeriesSummable_iff": {
+   "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Dirichlet",
+   "line": 195,
+   "end": 199,
+   "start": 193,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.LSeries_changeLevel": {
+   "file": "Mathlib/NumberTheory/EulerProduct/DirichletLSeries.lean",
+   "module": "Mathlib.NumberTheory.EulerProduct.DirichletLSeries",
+   "line": 169,
+   "end": 205,
+   "start": 166,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.LSeries_eulerProduct_hasProd": {
+   "file": "Mathlib/NumberTheory/EulerProduct/DirichletLSeries.lean",
+   "module": "Mathlib.NumberTheory.EulerProduct.DirichletLSeries",
+   "line": 110,
+   "end": 114,
+   "start": 108,
+   "kind": "theorem"
+  },
+  "DirichletCharacter.LSeries_ne_zero_of_one_lt_re": {
+   "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Dirichlet",
+   "line": 233,
+   "end": 235,
+   "start": 232,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.LSeries_twist_vonMangoldt_eq": {
+   "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Dirichlet",
+   "line": 412,
+   "end": 423,
+   "start": 410,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.Odd": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Basic",
+   "line": 537,
+   "end": 537,
+   "start": 536,
+   "kind": "def"
+  },
+  "DirichletCharacter.abscissaOfAbsConv_eq_one": {
+   "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Dirichlet",
+   "line": 203,
+   "end": 206,
+   "start": 201,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.card_eq_totient_of_hasEnoughRootsOfUnity": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Orthogonality.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Orthogonality",
+   "line": 42,
+   "end": 45,
+   "start": 40,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.changeLevel": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Basic",
+   "line": 65,
+   "end": 69,
+   "start": 63,
+   "kind": "def"
+  },
+  "DirichletCharacter.changeLevel_eq_cast_of_dvd'": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Basic",
+   "line": 107,
+   "end": 110,
+   "start": 107,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.changeLevel_primitiveCharacter": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Basic",
+   "line": 309,
+   "end": 311,
+   "start": 309,
+   "kind": "theorem"
+  },
+  "DirichletCharacter.completedLFunction": {
+   "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+   "module": "Mathlib.NumberTheory.LSeries.DirichletContinuation",
+   "line": 231,
+   "end": 232,
+   "start": 227,
+   "kind": "def"
+  },
+  "DirichletCharacter.conductor": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Basic",
+   "line": 245,
+   "end": 245,
+   "start": 244,
+   "kind": "def"
+  },
+  "DirichletCharacter.conductor_changeLevel": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Basic",
+   "line": 363,
+   "end": 373,
+   "start": 361,
+   "kind": "theorem"
+  },
+  "DirichletCharacter.conductor_inv": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Basic",
+   "line": 404,
+   "end": 409,
+   "start": 403,
+   "kind": "theorem"
+  },
+  "DirichletCharacter.differentiable_LFunction": {
+   "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+   "module": "Mathlib.NumberTheory.LSeries.DirichletContinuation",
+   "line": 97,
+   "end": 99,
+   "start": 95,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.differentiable_completedLFunction": {
+   "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+   "module": "Mathlib.NumberTheory.LSeries.DirichletContinuation",
+   "line": 257,
+   "end": 260,
+   "start": 256,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.eq_one_iff_conductor_eq_one": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Basic",
+   "line": 267,
+   "end": 270,
+   "start": 267,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.factorsThrough_iff_ker_unitsMap": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Basic",
+   "line": 149,
+   "end": 157,
+   "start": 147,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.gammaFactor_eq_zero_iff_of_even": {
+   "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+   "module": "Mathlib.NumberTheory.LSeries.DirichletContinuation",
+   "line": 217,
+   "end": 219,
+   "start": 217,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.gammaFactor_eq_zero_iff_of_odd": {
+   "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+   "module": "Mathlib.NumberTheory.LSeries.DirichletContinuation",
+   "line": 221,
+   "end": 223,
+   "start": 221,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.isMultiplicative_zetaMul": {
+   "file": "Mathlib/NumberTheory/LSeries/Nonvanishing.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Nonvanishing",
+   "line": 85,
+   "end": 86,
+   "start": 84,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.mem_conductorSet_iff_conductor_dvd": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Basic",
+   "line": 357,
+   "end": 359,
+   "start": 355,
+   "kind": "theorem"
+  },
+  "DirichletCharacter.norm_LSeries_product_ge_one": {
+   "file": "Mathlib/NumberTheory/LSeries/Nonvanishing.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Nonvanishing",
+   "line": 291,
+   "end": 309,
+   "start": 289,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.norm_gaussSum_stdAddChar": {
+   "file": "Mathlib/NumberTheory/LSeries/Nonvanishing.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Nonvanishing",
+   "line": 460,
+   "end": 463,
+   "start": 459,
+   "kind": "theorem"
+  },
+  "DirichletCharacter.norm_rootNumber": {
+   "file": "Mathlib/NumberTheory/LSeries/Nonvanishing.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Nonvanishing",
+   "line": 453,
+   "end": 457,
+   "start": 452,
+   "kind": "theorem"
+  },
+  "DirichletCharacter.primitiveCharacter": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Basic",
+   "line": 306,
+   "end": 307,
+   "start": 305,
+   "kind": "def"
+  },
+  "DirichletCharacter.primitiveCharacter_isPrimitive": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Basic",
+   "line": 313,
+   "end": 318,
+   "start": 313,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.rootNumber": {
+   "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+   "module": "Mathlib.NumberTheory.LSeries.DirichletContinuation",
+   "line": 279,
+   "end": 280,
+   "start": 274,
+   "kind": "def"
+  },
+  "DirichletCharacter.rootNumber_mul_rootNumber_inv": {
+   "file": "Mathlib/NumberTheory/LSeries/Nonvanishing.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Nonvanishing",
+   "line": 434,
+   "end": 444,
+   "start": 432,
+   "kind": "theorem"
+  },
+  "DirichletCharacter.sum_char_inv_mul_char_eq": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Orthogonality.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Orthogonality",
+   "line": 82,
+   "end": 84,
+   "start": 79,
+   "kind": "theorem"
+  },
+  "DirichletCharacter.unit_norm_eq_one": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/Bounds.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.Bounds",
+   "line": 35,
+   "end": 38,
+   "start": 34,
+   "kind": "lemma"
+  },
+  "DirichletCharacter.zetaMul": {
+   "file": "Mathlib/NumberTheory/LSeries/Nonvanishing.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Nonvanishing",
+   "line": 81,
+   "end": 82,
+   "start": 79,
+   "kind": "def"
+  },
+  "DirichletCharacter.zetaMul_nonneg": {
+   "file": "Mathlib/NumberTheory/LSeries/Nonvanishing.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Nonvanishing",
+   "line": 112,
+   "end": 118,
+   "start": 111,
+   "kind": "lemma"
+  },
   "DiscreteQuotient": {
    "file": "Mathlib/Topology/DiscreteQuotient.lean",
    "module": "Mathlib.Topology.DiscreteQuotient",
@@ -19396,6 +19975,30 @@
    "line": 332,
    "end": 337,
    "start": 331,
+   "kind": "theorem"
+  },
+  "EulerProduct.eulerProduct": {
+   "file": "Mathlib/NumberTheory/EulerProduct/Basic.lean",
+   "module": "Mathlib.NumberTheory.EulerProduct.Basic",
+   "line": 210,
+   "end": 217,
+   "start": 204,
+   "kind": "theorem"
+  },
+  "EulerProduct.eulerProduct_completely_multiplicative_hasProd": {
+   "file": "Mathlib/NumberTheory/EulerProduct/Basic.lean",
+   "module": "Mathlib.NumberTheory.EulerProduct.Basic",
+   "line": 346,
+   "end": 351,
+   "start": 341,
+   "kind": "theorem"
+  },
+  "EulerProduct.eulerProduct_hasProd": {
+   "file": "Mathlib/NumberTheory/EulerProduct/Basic.lean",
+   "module": "Mathlib.NumberTheory.EulerProduct.Basic",
+   "line": 175,
+   "end": 188,
+   "start": 170,
    "kind": "theorem"
   },
   "Even.strictConvexOn_pow": {
@@ -31139,6 +31742,54 @@
    "start": 573,
    "kind": "theorem"
   },
+  "HurwitzZeta.evenKernel_functional_equation": {
+   "file": "Mathlib/NumberTheory/LSeries/HurwitzZetaEven.lean",
+   "module": "Mathlib.NumberTheory.LSeries.HurwitzZetaEven",
+   "line": 135,
+   "end": 156,
+   "start": 135,
+   "kind": "lemma"
+  },
+  "HurwitzZeta.hasSum_int_cosKernel": {
+   "file": "Mathlib/NumberTheory/LSeries/HurwitzZetaEven.lean",
+   "module": "Mathlib.NumberTheory.LSeries.HurwitzZetaEven",
+   "line": 175,
+   "end": 183,
+   "start": 175,
+   "kind": "lemma"
+  },
+  "HurwitzZeta.hasSum_int_evenKernel": {
+   "file": "Mathlib/NumberTheory/LSeries/HurwitzZetaEven.lean",
+   "module": "Mathlib.NumberTheory.LSeries.HurwitzZetaEven",
+   "line": 166,
+   "end": 173,
+   "start": 166,
+   "kind": "lemma"
+  },
+  "HurwitzZeta.hasSum_int_oddKernel": {
+   "file": "Mathlib/NumberTheory/LSeries/HurwitzZetaOdd.lean",
+   "module": "Mathlib.NumberTheory.LSeries.HurwitzZetaOdd",
+   "line": 211,
+   "end": 224,
+   "start": 211,
+   "kind": "lemma"
+  },
+  "HurwitzZeta.hasSum_int_sinKernel": {
+   "file": "Mathlib/NumberTheory/LSeries/HurwitzZetaOdd.lean",
+   "module": "Mathlib.NumberTheory.LSeries.HurwitzZetaOdd",
+   "line": 226,
+   "end": 240,
+   "start": 226,
+   "kind": "lemma"
+  },
+  "HurwitzZeta.oddKernel_functional_equation": {
+   "file": "Mathlib/NumberTheory/LSeries/HurwitzZetaOdd.lean",
+   "module": "Mathlib.NumberTheory.LSeries.HurwitzZetaOdd",
+   "line": 182,
+   "end": 201,
+   "start": 182,
+   "kind": "lemma"
+  },
   "Hypergraph": {
    "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
    "module": "Mathlib.Combinatorics.Hypergraph.Basic",
@@ -41363,12 +42014,52 @@
    "start": 83,
    "kind": "theorem"
   },
+  "LSeries": {
+   "file": "Mathlib/NumberTheory/LSeries/Basic.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Basic",
+   "line": 164,
+   "end": 165,
+   "start": 164,
+   "kind": "def"
+  },
+  "LSeries.abscissaOfAbsConv": {
+   "file": "Mathlib/NumberTheory/LSeries/Convergence.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Convergence",
+   "line": 32,
+   "end": 33,
+   "start": 29,
+   "kind": "def"
+  },
+  "LSeries.abscissaOfAbsConv_le_of_le_const_mul_rpow": {
+   "file": "Mathlib/NumberTheory/LSeries/Convergence.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Convergence",
+   "line": 89,
+   "end": 95,
+   "start": 87,
+   "kind": "lemma"
+  },
+  "LSeries.abscissaOfAbsConv_logPowMul": {
+   "file": "Mathlib/NumberTheory/LSeries/Deriv.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Deriv",
+   "line": 125,
+   "end": 130,
+   "start": 122,
+   "kind": "lemma"
+  },
   "LSeries.abscissaOfAbsConv_one": {
    "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
    "module": "Mathlib.NumberTheory.LSeries.Dirichlet",
    "line": 253,
    "end": 254,
    "start": 252,
+   "kind": "lemma"
+  },
+  "LSeries.eq_of_LSeries_eventually_eq": {
+   "file": "Mathlib/NumberTheory/LSeries/Injectivity.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Injectivity",
+   "line": 221,
+   "end": 230,
+   "start": 219,
    "kind": "lemma"
   },
   "LSeries.hasDerivAt_term": {
@@ -41379,6 +42070,86 @@
    "start": 45,
    "kind": "lemma"
   },
+  "LSeriesSummable": {
+   "file": "Mathlib/NumberTheory/LSeries/Basic.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Basic",
+   "line": 178,
+   "end": 179,
+   "start": 177,
+   "kind": "def"
+  },
+  "LSeriesSummable.abscissaOfAbsConv_le": {
+   "file": "Mathlib/NumberTheory/LSeries/Convergence.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Convergence",
+   "line": 60,
+   "end": 62,
+   "start": 60,
+   "kind": "lemma"
+  },
+  "LSeriesSummable.add": {
+   "file": "Mathlib/NumberTheory/LSeries/Linearity.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Linearity",
+   "line": 40,
+   "end": 43,
+   "start": 40,
+   "kind": "lemma"
+  },
+  "LSeriesSummable.convolution": {
+   "file": "Mathlib/NumberTheory/LSeries/Convolution.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Convolution",
+   "line": 164,
+   "end": 167,
+   "start": 162,
+   "kind": "lemma"
+  },
+  "LSeriesSummable.smul": {
+   "file": "Mathlib/NumberTheory/LSeries/Linearity.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Linearity",
+   "line": 120,
+   "end": 122,
+   "start": 120,
+   "kind": "lemma"
+  },
+  "LSeriesSummable_of_abscissaOfAbsConv_lt_re": {
+   "file": "Mathlib/NumberTheory/LSeries/Convergence.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Convergence",
+   "line": 48,
+   "end": 52,
+   "start": 48,
+   "kind": "lemma"
+  },
+  "LSeries_add": {
+   "file": "Mathlib/NumberTheory/LSeries/Linearity.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Linearity",
+   "line": 46,
+   "end": 48,
+   "start": 45,
+   "kind": "lemma"
+  },
+  "LSeries_analyticOnNhd": {
+   "file": "Mathlib/NumberTheory/LSeries/Deriv.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Deriv",
+   "line": 161,
+   "end": 163,
+   "start": 160,
+   "kind": "lemma"
+  },
+  "LSeries_convolution'": {
+   "file": "Mathlib/NumberTheory/LSeries/Convolution.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Convolution",
+   "line": 149,
+   "end": 152,
+   "start": 147,
+   "kind": "lemma"
+  },
+  "LSeries_delta": {
+   "file": "Mathlib/NumberTheory/LSeries/Basic.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Basic",
+   "line": 310,
+   "end": 312,
+   "start": 309,
+   "kind": "lemma"
+  },
   "LSeries_deriv": {
    "file": "Mathlib/NumberTheory/LSeries/Deriv.lean",
    "module": "Mathlib.NumberTheory.LSeries.Deriv",
@@ -41387,12 +42158,36 @@
    "start": 85,
    "kind": "lemma"
   },
+  "LSeries_eq_mul_integral": {
+   "file": "Mathlib/NumberTheory/LSeries/SumCoeff.lean",
+   "module": "Mathlib.NumberTheory.LSeries.SumCoeff",
+   "line": 150,
+   "end": 161,
+   "start": 147,
+   "kind": "theorem"
+  },
+  "LSeries_iteratedDeriv": {
+   "file": "Mathlib/NumberTheory/LSeries/Deriv.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Deriv",
+   "line": 137,
+   "end": 148,
+   "start": 135,
+   "kind": "lemma"
+  },
   "LSeries_one_eq_riemannZeta": {
    "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
    "module": "Mathlib.NumberTheory.LSeries.Dirichlet",
    "line": 312,
    "end": 313,
    "start": 310,
+   "kind": "lemma"
+  },
+  "LSeries_smul": {
+   "file": "Mathlib/NumberTheory/LSeries/Linearity.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Linearity",
+   "line": 133,
+   "end": 134,
+   "start": 132,
    "kind": "lemma"
   },
   "Language": {
@@ -53388,6 +54183,14 @@
    "start": 544,
    "kind": "lemma"
   },
+  "MonoidHom.domRestrict_surjective": {
+   "file": "Mathlib/GroupTheory/FiniteAbelian/Duality.lean",
+   "module": "Mathlib.GroupTheory.FiniteAbelian.Duality",
+   "line": 107,
+   "end": 119,
+   "start": 101,
+   "kind": "theorem"
+  },
   "MonoidHom.isOpenMap_of_sigmaCompact": {
    "file": "Mathlib/Topology/Algebra/Group/OpenMapping.lean",
    "module": "Mathlib.Topology.Algebra.Group.OpenMapping",
@@ -53475,6 +54278,14 @@
    "end": 567,
    "start": 564,
    "kind": "theorem"
+  },
+  "MonoidWithZeroHom": {
+   "file": "Mathlib/Algebra/GroupWithZero/Hom.lean",
+   "module": "Mathlib.Algebra.GroupWithZero.Hom",
+   "line": 73,
+   "end": 82,
+   "start": 64,
+   "kind": "structure"
   },
   "Monotone.continuousAt_iff_leftLim_eq_rightLim": {
    "file": "Mathlib/Topology/Order/LeftRightLim.lean",
@@ -54011,6 +54822,78 @@
    "line": 505,
    "end": 514,
    "start": 504,
+   "kind": "theorem"
+  },
+  "MulChar.apply_mem_rootsOfUnity": {
+   "file": "Mathlib/NumberTheory/MulChar/Lemmas.lean",
+   "module": "Mathlib.NumberTheory.MulChar.Lemmas",
+   "line": 65,
+   "end": 67,
+   "start": 64,
+   "kind": "lemma"
+  },
+  "MulChar.exists_mulChar_orderOf": {
+   "file": "Mathlib/NumberTheory/MulChar/Lemmas.lean",
+   "module": "Mathlib.NumberTheory.MulChar.Lemmas",
+   "line": 143,
+   "end": 163,
+   "start": 141,
+   "kind": "lemma"
+  },
+  "MulChar.isQuadratic_iff_sq_eq_one": {
+   "file": "Mathlib/NumberTheory/MulChar/Basic.lean",
+   "module": "Mathlib.NumberTheory.MulChar.Basic",
+   "line": 572,
+   "end": 584,
+   "start": 570,
+   "kind": "lemma"
+  },
+  "MulChar.map_nonunit": {
+   "file": "Mathlib/NumberTheory/MulChar/Basic.lean",
+   "module": "Mathlib.NumberTheory.MulChar.Basic",
+   "line": 130,
+   "end": 131,
+   "start": 130,
+   "kind": "theorem"
+  },
+  "MulChar.mulEquivToUnitHom": {
+   "file": "Mathlib/NumberTheory/MulChar/Basic.lean",
+   "module": "Mathlib.NumberTheory.MulChar.Basic",
+   "line": 382,
+   "end": 389,
+   "start": 379,
+   "kind": "def"
+  },
+  "MulChar.one_apply": {
+   "file": "Mathlib/NumberTheory/MulChar/Basic.lean",
+   "module": "Mathlib.NumberTheory.MulChar.Basic",
+   "line": 274,
+   "end": 274,
+   "start": 273,
+   "kind": "lemma"
+  },
+  "MulChar.star_eq_inv": {
+   "file": "Mathlib/NumberTheory/MulChar/Lemmas.lean",
+   "module": "Mathlib.NumberTheory.MulChar.Lemmas",
+   "line": 73,
+   "end": 77,
+   "start": 72,
+   "kind": "lemma"
+  },
+  "MulChar.sum_eq_zero_of_ne_one": {
+   "file": "Mathlib/NumberTheory/MulChar/Basic.lean",
+   "module": "Mathlib.NumberTheory.MulChar.Basic",
+   "line": 621,
+   "end": 624,
+   "start": 619,
+   "kind": "theorem"
+  },
+  "MulChar.sum_one_eq_card_units": {
+   "file": "Mathlib/NumberTheory/MulChar/Basic.lean",
+   "module": "Mathlib.NumberTheory.MulChar.Basic",
+   "line": 628,
+   "end": 641,
+   "start": 626,
    "kind": "theorem"
   },
   "MulDissociated": {
@@ -55348,6 +56231,14 @@
    "start": 153,
    "kind": "theorem"
   },
+  "Nat.forall_exists_prime_gt_and_zmodEq": {
+   "file": "Mathlib/NumberTheory/LSeries/PrimesInAP.lean",
+   "module": "Mathlib.NumberTheory.LSeries.PrimesInAP",
+   "line": 451,
+   "end": 458,
+   "start": 448,
+   "kind": "theorem"
+  },
   "Nat.hyperfilter_le_atTop": {
    "file": "Mathlib/Order/Filter/Ultrafilter/Basic.lean",
    "module": "Mathlib.Order.Filter.Ultrafilter.Basic",
@@ -55363,6 +56254,26 @@
    "end": 31,
    "start": 29,
    "kind": "theorem"
+  },
+  "Nat.infinite_setOfPred_prime_and_eq_mod": {
+   "file": "Mathlib/NumberTheory/LSeries/PrimesInAP.lean",
+   "module": "Mathlib.NumberTheory.LSeries.PrimesInAP",
+   "line": 431,
+   "end": 435,
+   "start": 428,
+   "kind": "theorem",
+   "lists": [
+    [
+     "100",
+     "48",
+     "Dirichlet’s Theorem"
+    ],
+    [
+     "1000",
+     "Q550402",
+     "Dirichlet's theorem on arithmetic progressions"
+    ]
+   ]
   },
   "Nat.isClosedEmbedding_coe_rat": {
    "file": "Mathlib/Topology/Instances/Rat.lean",
@@ -56707,6 +57618,14 @@
    "end": 444,
    "start": 443,
    "kind": "theorem"
+  },
+  "NumberField.Set.HasDirichletDensity": {
+   "file": "Mathlib/NumberTheory/NumberField/DirichletDensity.lean",
+   "module": "Mathlib.NumberTheory.NumberField.DirichletDensity",
+   "line": 81,
+   "end": 83,
+   "start": 74,
+   "kind": "def"
   },
   "NumberField.Units.abs_det_eq_abs_det": {
    "file": "Mathlib/NumberTheory/NumberField/Units/Regulator.lean",
@@ -76522,6 +77441,14 @@
    "start": 275,
    "kind": "instance"
   },
+  "Summable.norm_lt_one": {
+   "file": "Mathlib/NumberTheory/EulerProduct/Basic.lean",
+   "module": "Mathlib.NumberTheory.EulerProduct.Basic",
+   "line": 52,
+   "end": 57,
+   "start": 50,
+   "kind": "lemma"
+  },
   "Summable.of_norm": {
    "file": "Mathlib/Analysis/Normed/Group/InfiniteSum.lean",
    "module": "Mathlib.Analysis.Normed.Group.InfiniteSum",
@@ -87281,6 +88208,22 @@
    "start": 88,
    "kind": "theorem"
   },
+  "ZMod.stdAddChar": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Complex/CircleAddChar.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar",
+   "line": 83,
+   "end": 83,
+   "start": 82,
+   "kind": "def"
+  },
+  "ZMod.stdAddChar_coe": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Complex/CircleAddChar.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar",
+   "line": 86,
+   "end": 87,
+   "start": 86,
+   "kind": "lemma"
+  },
   "ZMod.toAddCircle": {
    "file": "Mathlib/Topology/Instances/AddCircle/Real.lean",
    "module": "Mathlib.Topology.Instances.AddCircle.Real",
@@ -87296,6 +88239,14 @@
    "end": 90,
    "start": 85,
    "kind": "lemma"
+  },
+  "ZMod.unitsMap_surjective": {
+   "file": "Mathlib/Data/ZMod/Units.lean",
+   "module": "Mathlib.Data.ZMod.Units",
+   "line": 50,
+   "end": 75,
+   "start": 50,
+   "kind": "theorem"
   },
   "ZMod.wilsons_lemma": {
    "file": "Mathlib/NumberTheory/Wilson.lean",
@@ -87317,12 +88268,68 @@
     ]
    ]
   },
+  "ZMod.χ₄": {
+   "file": "Mathlib/NumberTheory/LegendreSymbol/ZModChar.lean",
+   "module": "Mathlib.NumberTheory.LegendreSymbol.ZModChar",
+   "line": 43,
+   "end": 51,
+   "start": 40,
+   "kind": "def"
+  },
   "ZMod.χ₄_eq_neg_one_pow": {
    "file": "Mathlib/NumberTheory/LegendreSymbol/ZModChar.lean",
    "module": "Mathlib.NumberTheory.LegendreSymbol.ZModChar",
    "line": 78,
    "end": 86,
    "start": 77,
+   "kind": "theorem"
+  },
+  "ZMod.χ₄_int_eq_if_mod_four": {
+   "file": "Mathlib/NumberTheory/LegendreSymbol/ZModChar.lean",
+   "module": "Mathlib.NumberTheory.LegendreSymbol.ZModChar",
+   "line": 66,
+   "end": 71,
+   "start": 65,
+   "kind": "theorem"
+  },
+  "ZMod.χ₈": {
+   "file": "Mathlib/NumberTheory/LegendreSymbol/ZModChar.lean",
+   "module": "Mathlib.NumberTheory.LegendreSymbol.ZModChar",
+   "line": 119,
+   "end": 127,
+   "start": 116,
+   "kind": "def"
+  },
+  "ZMod.χ₈'": {
+   "file": "Mathlib/NumberTheory/LegendreSymbol/ZModChar.lean",
+   "module": "Mathlib.NumberTheory.LegendreSymbol.ZModChar",
+   "line": 158,
+   "end": 166,
+   "start": 155,
+   "kind": "def"
+  },
+  "ZMod.χ₈'_eq_χ₄_mul_χ₈": {
+   "file": "Mathlib/NumberTheory/LegendreSymbol/ZModChar.lean",
+   "module": "Mathlib.NumberTheory.LegendreSymbol.ZModChar",
+   "line": 187,
+   "end": 188,
+   "start": 186,
+   "kind": "theorem"
+  },
+  "ZMod.χ₈'_int_eq_if_mod_eight": {
+   "file": "Mathlib/NumberTheory/LegendreSymbol/ZModChar.lean",
+   "module": "Mathlib.NumberTheory.LegendreSymbol.ZModChar",
+   "line": 174,
+   "end": 180,
+   "start": 173,
+   "kind": "theorem"
+  },
+  "ZMod.χ₈_int_eq_if_mod_eight": {
+   "file": "Mathlib/NumberTheory/LegendreSymbol/ZModChar.lean",
+   "module": "Mathlib.NumberTheory.LegendreSymbol.ZModChar",
+   "line": 143,
+   "end": 149,
+   "start": 142,
    "kind": "theorem"
   },
   "ZMod.χ₈_nat_eq_if_mod_eight": {
@@ -89468,6 +90475,22 @@
    "start": 103,
    "kind": "instance"
   },
+  "completedRiemannZeta_eq": {
+   "file": "Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
+   "module": "Mathlib.NumberTheory.LSeries.RiemannZeta",
+   "line": 85,
+   "end": 87,
+   "start": 85,
+   "kind": "lemma"
+  },
+  "completedRiemannZeta_one_sub": {
+   "file": "Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
+   "module": "Mathlib.NumberTheory.LSeries.RiemannZeta",
+   "line": 106,
+   "end": 108,
+   "start": 104,
+   "kind": "theorem"
+  },
   "completelyNormalSpace_iff_forall_isOpen_normalSpace": {
    "file": "Mathlib/Topology/Separation/Regular.lean",
    "module": "Mathlib.Topology.Separation.Regular",
@@ -90851,6 +91874,14 @@
    "start": 138,
    "kind": "theorem"
   },
+  "differentiable_completedZeta₀": {
+   "file": "Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
+   "module": "Mathlib.NumberTheory.LSeries.RiemannZeta",
+   "line": 90,
+   "end": 91,
+   "start": 89,
+   "kind": "theorem"
+  },
   "discreteTopology_bot": {
    "file": "Mathlib/Topology/Order.lean",
    "module": "Mathlib.Topology.Order",
@@ -92218,6 +93249,46 @@
    "start": 265,
    "kind": "theorem"
   },
+  "gaussSum": {
+   "file": "Mathlib/NumberTheory/GaussSum.lean",
+   "module": "Mathlib.NumberTheory.GaussSum",
+   "line": 72,
+   "end": 73,
+   "start": 71,
+   "kind": "def"
+  },
+  "gaussSum_inv_eq_conj": {
+   "file": "Mathlib/NumberTheory/GaussSum.lean",
+   "module": "Mathlib.NumberTheory.GaussSum",
+   "line": 103,
+   "end": 106,
+   "start": 102,
+   "kind": "lemma"
+  },
+  "gaussSum_mulShift_eq": {
+   "file": "Mathlib/NumberTheory/GaussSum.lean",
+   "module": "Mathlib.NumberTheory.GaussSum",
+   "line": 83,
+   "end": 86,
+   "start": 82,
+   "kind": "theorem"
+  },
+  "gaussSum_mulShift_of_isPrimitive": {
+   "file": "Mathlib/NumberTheory/DirichletCharacter/GaussSum.lean",
+   "module": "Mathlib.NumberTheory.DirichletCharacter.GaussSum",
+   "line": 59,
+   "end": 65,
+   "start": 57,
+   "kind": "lemma"
+  },
+  "gaussSum_sq": {
+   "file": "Mathlib/NumberTheory/GaussSum.lean",
+   "module": "Mathlib.NumberTheory.GaussSum",
+   "line": 234,
+   "end": 240,
+   "start": 232,
+   "kind": "theorem"
+  },
   "gc_inf_himp": {
    "file": "Mathlib/Order/Heyting/Basic.lean",
    "module": "Mathlib.Order.Heyting.Basic",
@@ -93015,6 +94086,26 @@
    "end": 117,
    "start": 114,
    "kind": "theorem"
+  },
+  "hasSum_zeta_two": {
+   "file": "Mathlib/NumberTheory/ZetaValues.lean",
+   "module": "Mathlib.NumberTheory.ZetaValues",
+   "line": 453,
+   "end": 456,
+   "start": 453,
+   "kind": "theorem",
+   "lists": [
+    [
+     "100",
+     "14",
+     "Euler’s Summation of 1 + (1/2)^2 + (1/3)^2 + …."
+    ],
+    [
+     "1000",
+     "Q810431",
+     "Basel problem"
+    ]
+   ]
   },
   "himp_bot": {
    "file": "Mathlib/Order/Heyting/Basic.lean",
@@ -96070,6 +97161,38 @@
    "start": 804,
    "kind": "def"
   },
+  "jacobiSum": {
+   "file": "Mathlib/NumberTheory/JacobiSum/Basic.lean",
+   "module": "Mathlib.NumberTheory.JacobiSum.Basic",
+   "line": 48,
+   "end": 49,
+   "start": 47,
+   "kind": "def"
+  },
+  "jacobiSum_mem_algebraAdjoin_of_pow_eq_one": {
+   "file": "Mathlib/NumberTheory/JacobiSum/Basic.lean",
+   "module": "Mathlib.NumberTheory.JacobiSum.Basic",
+   "line": 279,
+   "end": 284,
+   "start": 276,
+   "kind": "lemma"
+  },
+  "jacobiSum_mul_nontrivial": {
+   "file": "Mathlib/NumberTheory/JacobiSum/Basic.lean",
+   "module": "Mathlib.NumberTheory.JacobiSum.Basic",
+   "line": 166,
+   "end": 184,
+   "start": 164,
+   "kind": "theorem"
+  },
+  "jacobiSum_nontrivial_inv": {
+   "file": "Mathlib/NumberTheory/JacobiSum/Basic.lean",
+   "module": "Mathlib.NumberTheory.JacobiSum.Basic",
+   "line": 140,
+   "end": 162,
+   "start": 138,
+   "kind": "theorem"
+  },
   "jacobiSym": {
    "file": "Mathlib/NumberTheory/LegendreSymbol/JacobiSymbol.lean",
    "module": "Mathlib.NumberTheory.LegendreSymbol.JacobiSymbol",
@@ -96116,6 +97239,14 @@
    "line": 116,
    "end": 119,
    "start": 114,
+   "kind": "theorem"
+  },
+  "jacobiSym.mod_left": {
+   "file": "Mathlib/NumberTheory/LegendreSymbol/JacobiSymbol.lean",
+   "module": "Mathlib.NumberTheory.LegendreSymbol.JacobiSymbol",
+   "line": 216,
+   "end": 221,
+   "start": 215,
    "kind": "theorem"
   },
   "jacobiSym.mod_left'": {
@@ -99066,6 +100197,22 @@
    "start": 118,
    "kind": "def"
   },
+  "quadraticChar_isQuadratic": {
+   "file": "Mathlib/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean",
+   "module": "Mathlib.NumberTheory.LegendreSymbol.QuadraticChar.Basic",
+   "line": 199,
+   "end": 203,
+   "start": 198,
+   "kind": "theorem"
+  },
+  "quadraticChar_ne_one": {
+   "file": "Mathlib/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean",
+   "module": "Mathlib.NumberTheory.LegendreSymbol.QuadraticChar.Basic",
+   "line": 207,
+   "end": 210,
+   "start": 205,
+   "kind": "theorem"
+  },
   "quadraticChar_sum_zero": {
    "file": "Mathlib/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean",
    "module": "Mathlib.NumberTheory.LegendreSymbol.QuadraticChar.Basic",
@@ -99331,6 +100478,89 @@
    "line": 506,
    "end": 507,
    "start": 506,
+   "kind": "theorem"
+  },
+  "riemannZeta": {
+   "file": "Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
+   "module": "Mathlib.NumberTheory.LSeries.RiemannZeta",
+   "line": 121,
+   "end": 121,
+   "start": 119,
+   "kind": "def",
+   "wikidata": [
+    "Q187235"
+   ]
+  },
+  "riemannZeta_def_of_ne_zero": {
+   "file": "Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
+   "module": "Mathlib.NumberTheory.LSeries.RiemannZeta",
+   "line": 154,
+   "end": 156,
+   "start": 154,
+   "kind": "lemma"
+  },
+  "riemannZeta_eq_zero_iff_of_re_nonpos": {
+   "file": "Mathlib/NumberTheory/LSeries/Nonvanishing.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Nonvanishing",
+   "line": 483,
+   "end": 489,
+   "start": 482,
+   "kind": "theorem"
+  },
+  "riemannZeta_eulerProduct_hasProd": {
+   "file": "Mathlib/NumberTheory/EulerProduct/DirichletLSeries.lean",
+   "module": "Mathlib.NumberTheory.EulerProduct.DirichletLSeries",
+   "line": 87,
+   "end": 90,
+   "start": 85,
+   "kind": "theorem"
+  },
+  "riemannZeta_ne_zero_of_one_le_re": {
+   "file": "Mathlib/NumberTheory/LSeries/Nonvanishing.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Nonvanishing",
+   "line": 417,
+   "end": 421,
+   "start": 415,
+   "kind": "lemma"
+  },
+  "riemannZeta_ne_zero_of_one_lt_re": {
+   "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Dirichlet",
+   "line": 331,
+   "end": 332,
+   "start": 330,
+   "kind": "lemma"
+  },
+  "riemannZeta_one_sub": {
+   "file": "Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
+   "module": "Mathlib.NumberTheory.LSeries.RiemannZeta",
+   "line": 178,
+   "end": 180,
+   "start": 176,
+   "kind": "theorem"
+  },
+  "riemannZeta_residue_one": {
+   "file": "Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
+   "module": "Mathlib.NumberTheory.LSeries.RiemannZeta",
+   "line": 243,
+   "end": 244,
+   "start": 242,
+   "kind": "lemma"
+  },
+  "riemannZeta_two": {
+   "file": "Mathlib/NumberTheory/LSeries/HurwitzZetaValues.lean",
+   "module": "Mathlib.NumberTheory.LSeries.HurwitzZetaValues",
+   "line": 224,
+   "end": 228,
+   "start": 224,
+   "kind": "theorem"
+  },
+  "riemannZeta_zero": {
+   "file": "Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
+   "module": "Mathlib.NumberTheory.LSeries.RiemannZeta",
+   "line": 151,
+   "end": 152,
+   "start": 150,
    "kind": "theorem"
   },
   "riesz_lemma": {
@@ -100490,6 +101720,14 @@
    "line": 126,
    "end": 127,
    "start": 126,
+   "kind": "theorem"
+  },
+  "sum_hom_units": {
+   "file": "Mathlib/RingTheory/IntegralDomain.lean",
+   "module": "Mathlib.RingTheory.IntegralDomain",
+   "line": 226,
+   "end": 231,
+   "start": 223,
    "kind": "theorem"
   },
   "summable_iff_vanishing_norm": {
@@ -101842,6 +103080,14 @@
    "line": 215,
    "end": 220,
    "start": 213,
+   "kind": "theorem"
+  },
+  "zeta_eq_tsum_one_div_nat_cpow": {
+   "file": "Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
+   "module": "Mathlib.NumberTheory.LSeries.RiemannZeta",
+   "line": 208,
+   "end": 211,
+   "start": 205,
    "kind": "theorem"
   },
   "zorn_le_nonempty": {

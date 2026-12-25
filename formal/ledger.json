@@ -1852,6 +1852,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AddChar",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Group/AddChar.lean",
+  "kind": "structure",
+  "line": 72,
+  "labels": [
+   "def:finite-abelian-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AddChar.card_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Fourier/FiniteAbelian/PontryaginDuality.lean",
+  "kind": "lemma",
+  "line": 105,
+  "labels": [
+   "def:finite-abelian-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AddChar.sum_apply_eq_ite",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Fourier/FiniteAbelian/PontryaginDuality.lean",
+  "kind": "lemma",
+  "line": 192,
+  "labels": [
+   "thm:character-orthogonality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AddChar.sum_eq_ite",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Group/AddChar.lean",
+  "kind": "lemma",
+  "line": 354,
+  "labels": [
+   "thm:character-orthogonality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AddCircle",
   "source": "mathlib",
   "file": "Mathlib/Topology/Instances/AddCircle/Defs.lean",
@@ -4667,6 +4719,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ArithmeticFunction.LSeriesSummable_moebius_iff",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
+  "kind": "lemma",
+  "line": 69,
+  "labels": [
+   "prop:dirichlet-series-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArithmeticFunction.LSeriesSummable_vonMangoldt",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
+  "kind": "lemma",
+  "line": 384,
+  "labels": [
+   "prop:dirichlet-series-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArithmeticFunction.LSeries_vonMangoldt_eq_deriv_riemannZeta_div",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
+  "kind": "lemma",
+  "line": 439,
+  "labels": [
+   "prop:dirichlet-series-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArithmeticFunction.LSeries_zeta_mul_Lseries_moebius",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
+  "kind": "lemma",
+  "line": 296,
+  "labels": [
+   "prop:dirichlet-series-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ArithmeticFunction.carmichael_two_pow_of_ne_two",
   "source": "mathlib",
   "file": "Mathlib/NumberTheory/ArithmeticFunction/Carmichael.lean",
@@ -4896,6 +5000,97 @@
   "line": 65,
   "labels": [
    "def:von-mangoldt-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArithmeticFunction.vonMangoldt.LFunctionResidueClassAux",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/PrimesInAP.lean",
+  "kind": "abbrev",
+  "line": 260,
+  "labels": [
+   "prop:von-mangoldt-progression"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArithmeticFunction.vonMangoldt.LSeries_residueClass_eq",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/PrimesInAP.lean",
+  "kind": "lemma",
+  "line": 238,
+  "labels": [
+   "prop:von-mangoldt-progression"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArithmeticFunction.vonMangoldt.LSeries_residueClass_lower_bound",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/PrimesInAP.lean",
+  "kind": "lemma",
+  "line": 348,
+  "labels": [
+   "thm:dirichlet-primes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArithmeticFunction.vonMangoldt.continuousOn_LFunctionResidueClassAux",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/PrimesInAP.lean",
+  "kind": "lemma",
+  "line": 289,
+  "labels": [
+   "prop:von-mangoldt-progression"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArithmeticFunction.vonMangoldt.eqOn_LFunctionResidueClassAux",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/PrimesInAP.lean",
+  "kind": "lemma",
+  "line": 304,
+  "labels": [
+   "prop:von-mangoldt-progression"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArithmeticFunction.vonMangoldt.not_summable_residueClass_prime_div",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/PrimesInAP.lean",
+  "kind": "lemma",
+  "line": 379,
+  "labels": [
+   "thm:dirichlet-primes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArithmeticFunction.vonMangoldt.residueClass",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/PrimesInAP.lean",
+  "kind": "abbrev",
+  "line": 88,
+  "labels": [
+   "prop:von-mangoldt-progression"
   ],
   "sha256": null,
   "group": 2,
@@ -17603,6 +17798,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CommGroup.apply_monoidHomMonoidHomEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/FiniteAbelian/Duality.lean",
+  "kind": "theorem",
+  "line": 164,
+  "labels": [
+   "prop:finite-abelian-characters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CommGroup.card_domRestrictHom_ker",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/FiniteAbelian/Duality.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "prop:finite-abelian-characters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CommGroup.card_monoidHom_of_hasEnoughRootsOfUnity",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/FiniteAbelian/Duality.lean",
+  "kind": "theorem",
+  "line": 95,
+  "labels": [
+   "prop:finite-abelian-characters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CommGroup.exists_apply_ne_one_of_hasEnoughRootsOfUnity",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/FiniteAbelian/Duality.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "prop:finite-abelian-characters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CommGroup.monoidHomMonoidHomEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/FiniteAbelian/Duality.lean",
+  "kind": "def",
+  "line": 151,
+  "labels": [
+   "prop:finite-abelian-characters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Commute.cfc",
   "source": "mathlib",
   "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Commute.lean",
@@ -29512,6 +29772,691 @@
   "review": "Mathlib"
  },
  {
+  "decl": "DirichletCharacter",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+  "kind": "abbrev",
+  "line": 39,
+  "labels": [
+   "def:dirichlet-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.Even",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+  "kind": "def",
+  "line": 540,
+  "labels": [
+   "def:dirichlet-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.FactorsThrough",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+  "kind": "def",
+  "line": 114,
+  "labels": [
+   "def:dirichlet-conductor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.FactorsThrough.existsUnique",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+  "kind": "lemma",
+  "line": 136,
+  "labels": [
+   "prop:induced-modulus",
+   "thm:primitive-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.IsPrimitive",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+  "kind": "def",
+  "line": 291,
+  "labels": [
+   "def:dirichlet-conductor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.IsPrimitive.completedLFunction_one_sub",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+  "kind": "theorem",
+  "line": 291,
+  "labels": [
+   "thm:l-function-functional-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.IsPrimitive.inv",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+  "kind": "theorem",
+  "line": 413,
+  "labels": [
+   "thm:gauss-sum-primitive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.LFunction",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+  "kind": "def",
+  "line": 60,
+  "labels": [
+   "def:dirichlet-l-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.LFunctionTrivChar_eq_mul_riemannZeta",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+  "kind": "lemma",
+  "line": 173,
+  "labels": [
+   "prop:dirichlet-l-function-half-plane",
+   "thm:dirichlet-l-function-continuation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.LFunctionTrivChar_residue_one",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+  "kind": "lemma",
+  "line": 181,
+  "labels": [
+   "thm:dirichlet-l-function-continuation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.LFunction_apply_one_ne_zero",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Nonvanishing.lean",
+  "kind": "theorem",
+  "line": 412,
+  "labels": [
+   "thm:l-function-at-one"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.LFunction_changeLevel",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+  "kind": "lemma",
+  "line": 149,
+  "labels": [
+   "thm:dirichlet-l-function-continuation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.LFunction_eq_LSeries",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+  "kind": "lemma",
+  "line": 74,
+  "labels": [
+   "def:dirichlet-l-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.LFunction_eq_completed_div_gammaFactor",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+  "kind": "lemma",
+  "line": 266,
+  "labels": [
+   "thm:l-function-functional-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.LFunction_eq_zero_iff_of_re_nonpos",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Nonvanishing.lean",
+  "kind": "theorem",
+  "line": 468,
+  "labels": [
+   "cor:critical-strip",
+   "cor:trivial-zeros"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.LFunction_modOne_eq",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+  "kind": "lemma",
+  "line": 66,
+  "labels": [
+   "def:dirichlet-l-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.LFunction_ne_zero_of_one_le_re",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Nonvanishing.lean",
+  "kind": "theorem",
+  "line": 404,
+  "labels": [
+   "cor:critical-strip",
+   "cor:trivial-zeros",
+   "thm:l-function-line-one"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.LSeries.mul_mu_eq_one",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
+  "kind": "lemma",
+  "line": 221,
+  "labels": [
+   "prop:dirichlet-l-function-half-plane"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.LSeriesSummable_iff",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
+  "kind": "lemma",
+  "line": 195,
+  "labels": [
+   "prop:dirichlet-l-function-half-plane"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.LSeries_changeLevel",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/EulerProduct/DirichletLSeries.lean",
+  "kind": "lemma",
+  "line": 169,
+  "labels": [
+   "prop:dirichlet-l-function-half-plane"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.LSeries_eulerProduct_hasProd",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/EulerProduct/DirichletLSeries.lean",
+  "kind": "theorem",
+  "line": 110,
+  "labels": [
+   "prop:dirichlet-l-function-half-plane"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.LSeries_ne_zero_of_one_lt_re",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
+  "kind": "lemma",
+  "line": 233,
+  "labels": [
+   "prop:dirichlet-l-function-half-plane"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.LSeries_twist_vonMangoldt_eq",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
+  "kind": "lemma",
+  "line": 412,
+  "labels": [
+   "prop:dirichlet-l-function-half-plane"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.Odd",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+  "kind": "def",
+  "line": 537,
+  "labels": [
+   "def:dirichlet-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.abscissaOfAbsConv_eq_one",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
+  "kind": "lemma",
+  "line": 203,
+  "labels": [
+   "prop:dirichlet-l-function-half-plane"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.card_eq_totient_of_hasEnoughRootsOfUnity",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/DirichletCharacter/Orthogonality.lean",
+  "kind": "lemma",
+  "line": 42,
+  "labels": [
+   "prop:dirichlet-characters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.changeLevel",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+  "kind": "def",
+  "line": 65,
+  "labels": [
+   "def:dirichlet-conductor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.changeLevel_eq_cast_of_dvd'",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+  "kind": "lemma",
+  "line": 107,
+  "labels": [
+   "def:dirichlet-conductor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.changeLevel_primitiveCharacter",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+  "kind": "theorem",
+  "line": 309,
+  "labels": [
+   "thm:primitive-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.completedLFunction",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+  "kind": "def",
+  "line": 231,
+  "labels": [
+   "thm:l-function-functional-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.conductor",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+  "kind": "def",
+  "line": 245,
+  "labels": [
+   "def:dirichlet-conductor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.conductor_changeLevel",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+  "kind": "theorem",
+  "line": 363,
+  "labels": [
+   "thm:primitive-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.conductor_inv",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+  "kind": "theorem",
+  "line": 404,
+  "labels": [
+   "thm:primitive-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.differentiable_LFunction",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+  "kind": "lemma",
+  "line": 97,
+  "labels": [
+   "thm:dirichlet-l-function-continuation",
+   "thm:l-function-functional-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.differentiable_completedLFunction",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+  "kind": "lemma",
+  "line": 257,
+  "labels": [
+   "thm:l-function-functional-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.eq_one_iff_conductor_eq_one",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+  "kind": "lemma",
+  "line": 267,
+  "labels": [
+   "thm:primitive-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.factorsThrough_iff_ker_unitsMap",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+  "kind": "lemma",
+  "line": 149,
+  "labels": [
+   "prop:induced-modulus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.gammaFactor_eq_zero_iff_of_even",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+  "kind": "lemma",
+  "line": 217,
+  "labels": [
+   "cor:critical-strip",
+   "cor:trivial-zeros"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.gammaFactor_eq_zero_iff_of_odd",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+  "kind": "lemma",
+  "line": 221,
+  "labels": [
+   "cor:critical-strip",
+   "cor:trivial-zeros"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.isMultiplicative_zetaMul",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Nonvanishing.lean",
+  "kind": "lemma",
+  "line": 85,
+  "labels": [
+   "lem:real-character-divisor-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.mem_conductorSet_iff_conductor_dvd",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+  "kind": "theorem",
+  "line": 357,
+  "labels": [
+   "prop:induced-modulus",
+   "thm:primitive-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.norm_LSeries_product_ge_one",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Nonvanishing.lean",
+  "kind": "lemma",
+  "line": 291,
+  "labels": [
+   "lem:three-four-one"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.norm_gaussSum_stdAddChar",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Nonvanishing.lean",
+  "kind": "theorem",
+  "line": 460,
+  "labels": [
+   "thm:gauss-sum-primitive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.norm_rootNumber",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Nonvanishing.lean",
+  "kind": "theorem",
+  "line": 453,
+  "labels": [
+   "lem:theta-dirichlet-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.primitiveCharacter",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+  "kind": "def",
+  "line": 306,
+  "labels": [
+   "thm:primitive-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.primitiveCharacter_isPrimitive",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/DirichletCharacter/Basic.lean",
+  "kind": "lemma",
+  "line": 313,
+  "labels": [
+   "thm:primitive-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.rootNumber",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/DirichletContinuation.lean",
+  "kind": "def",
+  "line": 279,
+  "labels": [
+   "lem:theta-dirichlet-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.rootNumber_mul_rootNumber_inv",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Nonvanishing.lean",
+  "kind": "theorem",
+  "line": 434,
+  "labels": [
+   "lem:theta-dirichlet-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.sum_char_inv_mul_char_eq",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/DirichletCharacter/Orthogonality.lean",
+  "kind": "theorem",
+  "line": 82,
+  "labels": [
+   "thm:dirichlet-character-orthogonality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.unit_norm_eq_one",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/DirichletCharacter/Bounds.lean",
+  "kind": "lemma",
+  "line": 35,
+  "labels": [
+   "prop:dirichlet-characters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.zetaMul",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Nonvanishing.lean",
+  "kind": "def",
+  "line": 81,
+  "labels": [
+   "lem:real-character-divisor-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirichletCharacter.zetaMul_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Nonvanishing.lean",
+  "kind": "lemma",
+  "line": 112,
+  "labels": [
+   "lem:real-character-divisor-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "DiscreteQuotient",
   "source": "mathlib",
   "file": "Mathlib/Topology/DiscreteQuotient.lean",
@@ -32420,6 +33365,45 @@
   "line": 332,
   "labels": [
    "ex:finite-orthonormal-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EulerProduct.eulerProduct",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/EulerProduct/Basic.lean",
+  "kind": "theorem",
+  "line": 210,
+  "labels": [
+   "thm:euler-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EulerProduct.eulerProduct_completely_multiplicative_hasProd",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/EulerProduct/Basic.lean",
+  "kind": "theorem",
+  "line": 346,
+  "labels": [
+   "thm:euler-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EulerProduct.eulerProduct_hasProd",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/EulerProduct/Basic.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [
+   "thm:euler-product"
   ],
   "sha256": null,
   "group": 2,
@@ -51323,6 +52307,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "HurwitzZeta.evenKernel_functional_equation",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/HurwitzZetaEven.lean",
+  "kind": "lemma",
+  "line": 135,
+  "labels": [
+   "lem:theta-poisson"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HurwitzZeta.hasSum_int_cosKernel",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/HurwitzZetaEven.lean",
+  "kind": "lemma",
+  "line": 175,
+  "labels": [
+   "lem:theta-poisson"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HurwitzZeta.hasSum_int_evenKernel",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/HurwitzZetaEven.lean",
+  "kind": "lemma",
+  "line": 166,
+  "labels": [
+   "lem:theta-poisson"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HurwitzZeta.hasSum_int_oddKernel",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/HurwitzZetaOdd.lean",
+  "kind": "lemma",
+  "line": 211,
+  "labels": [
+   "lem:theta-poisson"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HurwitzZeta.hasSum_int_sinKernel",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/HurwitzZetaOdd.lean",
+  "kind": "lemma",
+  "line": 226,
+  "labels": [
+   "lem:theta-poisson"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HurwitzZeta.oddKernel_functional_equation",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/HurwitzZetaOdd.lean",
+  "kind": "lemma",
+  "line": 182,
+  "labels": [
+   "lem:theta-poisson"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Hypergraph",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/Hypergraph/Basic.lean",
@@ -67665,6 +68727,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LSeries",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Basic.lean",
+  "kind": "def",
+  "line": 164,
+  "labels": [
+   "def:dirichlet-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LSeries.abscissaOfAbsConv",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Convergence.lean",
+  "kind": "def",
+  "line": 32,
+  "labels": [
+   "def:dirichlet-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LSeries.abscissaOfAbsConv_le_of_le_const_mul_rpow",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Convergence.lean",
+  "kind": "lemma",
+  "line": 89,
+  "labels": [
+   "prop:dirichlet-series-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LSeries.abscissaOfAbsConv_logPowMul",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Deriv.lean",
+  "kind": "lemma",
+  "line": 125,
+  "labels": [
+   "thm:dirichlet-series-holomorphic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LSeries.abscissaOfAbsConv_one",
   "source": "mathlib",
   "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
@@ -67672,6 +68786,19 @@
   "line": 253,
   "labels": [
    "ex:zeta-half-plane"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LSeries.eq_of_LSeries_eventually_eq",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Injectivity.lean",
+  "kind": "lemma",
+  "line": 221,
+  "labels": [
+   "thm:dirichlet-series-uniqueness"
   ],
   "sha256": null,
   "group": 2,
@@ -67691,6 +68818,137 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LSeriesSummable",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Basic.lean",
+  "kind": "def",
+  "line": 178,
+  "labels": [
+   "def:dirichlet-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LSeriesSummable.abscissaOfAbsConv_le",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Convergence.lean",
+  "kind": "lemma",
+  "line": 60,
+  "labels": [
+   "prop:dirichlet-series-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LSeriesSummable.add",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Linearity.lean",
+  "kind": "lemma",
+  "line": 40,
+  "labels": [
+   "thm:dirichlet-series-convolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LSeriesSummable.convolution",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Convolution.lean",
+  "kind": "lemma",
+  "line": 164,
+  "labels": [
+   "thm:dirichlet-series-convolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LSeriesSummable.smul",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Linearity.lean",
+  "kind": "lemma",
+  "line": 120,
+  "labels": [
+   "thm:dirichlet-series-convolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LSeriesSummable_of_abscissaOfAbsConv_lt_re",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Convergence.lean",
+  "kind": "lemma",
+  "line": 48,
+  "labels": [
+   "prop:dirichlet-series-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LSeries_add",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Linearity.lean",
+  "kind": "lemma",
+  "line": 46,
+  "labels": [
+   "thm:dirichlet-series-convolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LSeries_analyticOnNhd",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Deriv.lean",
+  "kind": "lemma",
+  "line": 161,
+  "labels": [
+   "prop:dirichlet-l-function-half-plane",
+   "thm:dirichlet-series-holomorphic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LSeries_convolution'",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Convolution.lean",
+  "kind": "lemma",
+  "line": 149,
+  "labels": [
+   "thm:dirichlet-series-convolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LSeries_delta",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Basic.lean",
+  "kind": "lemma",
+  "line": 310,
+  "labels": [
+   "thm:dirichlet-series-convolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LSeries_deriv",
   "source": "mathlib",
   "file": "Mathlib/NumberTheory/LSeries/Deriv.lean",
@@ -67704,6 +68962,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LSeries_eq_mul_integral",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/SumCoeff.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "thm:dirichlet-series-partial-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LSeries_iteratedDeriv",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Deriv.lean",
+  "kind": "lemma",
+  "line": 137,
+  "labels": [
+   "thm:dirichlet-series-holomorphic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LSeries_one_eq_riemannZeta",
   "source": "mathlib",
   "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
@@ -67711,6 +68995,19 @@
   "line": 312,
   "labels": [
    "ex:zeta-half-plane"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LSeries_smul",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Linearity.lean",
+  "kind": "lemma",
+  "line": 133,
+  "labels": [
+   "thm:dirichlet-series-convolution"
   ],
   "sha256": null,
   "group": 2,
@@ -87034,6 +88331,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MonoidHom.domRestrict_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/FiniteAbelian/Duality.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "prop:finite-abelian-characters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MonoidHom.isOpenMap_of_sigmaCompact",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/OpenMapping.lean",
@@ -87171,6 +88481,19 @@
   "line": 565,
   "labels": [
    "prop:uniformities-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MonoidWithZeroHom",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/GroupWithZero/Hom.lean",
+  "kind": "structure",
+  "line": 73,
+  "labels": [
+   "def:completely-multiplicative-function"
   ],
   "sha256": null,
   "group": 2,
@@ -88020,6 +89343,124 @@
   "line": 505,
   "labels": [
    "prop:archimedean-infinitesimals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulChar.apply_mem_rootsOfUnity",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/MulChar/Lemmas.lean",
+  "kind": "lemma",
+  "line": 65,
+  "labels": [
+   "prop:dirichlet-characters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulChar.exists_mulChar_orderOf",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/MulChar/Lemmas.lean",
+  "kind": "lemma",
+  "line": 143,
+  "labels": [
+   "prop:jacobi-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulChar.isQuadratic_iff_sq_eq_one",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/MulChar/Basic.lean",
+  "kind": "lemma",
+  "line": 572,
+  "labels": [
+   "prop:dirichlet-characters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulChar.map_nonunit",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/MulChar/Basic.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "def:dirichlet-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulChar.mulEquivToUnitHom",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/MulChar/Basic.lean",
+  "kind": "def",
+  "line": 382,
+  "labels": [
+   "prop:dirichlet-characters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulChar.one_apply",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/MulChar/Basic.lean",
+  "kind": "lemma",
+  "line": 274,
+  "labels": [
+   "def:dirichlet-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulChar.star_eq_inv",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/MulChar/Lemmas.lean",
+  "kind": "lemma",
+  "line": 73,
+  "labels": [
+   "prop:dirichlet-characters",
+   "prop:gauss-sum-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulChar.sum_eq_zero_of_ne_one",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/MulChar/Basic.lean",
+  "kind": "theorem",
+  "line": 621,
+  "labels": [
+   "thm:dirichlet-character-orthogonality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulChar.sum_one_eq_card_units",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/MulChar/Basic.lean",
+  "kind": "theorem",
+  "line": 628,
+  "labels": [
+   "thm:dirichlet-character-orthogonality"
   ],
   "sha256": null,
   "group": 2,
@@ -90082,6 +91523,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Nat.forall_exists_prime_gt_and_zmodEq",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/PrimesInAP.lean",
+  "kind": "theorem",
+  "line": 451,
+  "labels": [
+   "thm:dirichlet-primes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Nat.hyperfilter_le_atTop",
   "source": "mathlib",
   "file": "Mathlib/Order/Filter/Ultrafilter/Basic.lean",
@@ -90102,6 +91556,19 @@
   "line": 30,
   "labels": [
    "thm:infinitely-many-primes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.infinite_setOfPred_prime_and_eq_mod",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/PrimesInAP.lean",
+  "kind": "theorem",
+  "line": 431,
+  "labels": [
+   "thm:dirichlet-primes"
   ],
   "sha256": null,
   "group": 2,
@@ -92208,6 +93675,19 @@
   "line": 443,
   "labels": [
    "thm:integral-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NumberField.Set.HasDirichletDensity",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/NumberField/DirichletDensity.lean",
+  "kind": "def",
+  "line": 81,
+  "labels": [
+   "def:dirichlet-density"
   ],
   "sha256": null,
   "group": 2,
@@ -124260,6 +125740,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Summable.norm_lt_one",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/EulerProduct/Basic.lean",
+  "kind": "lemma",
+  "line": 52,
+  "labels": [
+   "thm:euler-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Summable.of_norm",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Group/InfiniteSum.lean",
@@ -141703,6 +143196,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ZMod.stdAddChar",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Complex/CircleAddChar.lean",
+  "kind": "def",
+  "line": 83,
+  "labels": [
+   "def:gauss-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZMod.stdAddChar_coe",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Complex/CircleAddChar.lean",
+  "kind": "lemma",
+  "line": 86,
+  "labels": [
+   "def:gauss-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ZMod.toAddCircle",
   "source": "mathlib",
   "file": "Mathlib/Topology/Instances/AddCircle/Real.lean",
@@ -141729,6 +143248,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ZMod.unitsMap_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/Data/ZMod/Units.lean",
+  "kind": "theorem",
+  "line": 50,
+  "labels": [
+   "prop:induced-modulus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ZMod.wilsons_lemma",
   "source": "mathlib",
   "file": "Mathlib/NumberTheory/Wilson.lean",
@@ -141736,6 +143268,19 @@
   "line": 65,
   "labels": [
    "thm:wilson"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZMod.χ₄",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/ZModChar.lean",
+  "kind": "def",
+  "line": 43,
+  "labels": [
+   "ex:dirichlet-characters-small"
   ],
   "sha256": null,
   "group": 2,
@@ -141750,6 +143295,84 @@
   "labels": [
    "prop:legendre-symbol-properties",
    "thm:jacobi-symbol"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZMod.χ₄_int_eq_if_mod_four",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/ZModChar.lean",
+  "kind": "theorem",
+  "line": 66,
+  "labels": [
+   "ex:dirichlet-characters-small"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZMod.χ₈",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/ZModChar.lean",
+  "kind": "def",
+  "line": 119,
+  "labels": [
+   "ex:dirichlet-characters-small"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZMod.χ₈'",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/ZModChar.lean",
+  "kind": "def",
+  "line": 158,
+  "labels": [
+   "ex:dirichlet-characters-small"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZMod.χ₈'_eq_χ₄_mul_χ₈",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/ZModChar.lean",
+  "kind": "theorem",
+  "line": 187,
+  "labels": [
+   "ex:dirichlet-characters-small"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZMod.χ₈'_int_eq_if_mod_eight",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/ZModChar.lean",
+  "kind": "theorem",
+  "line": 174,
+  "labels": [
+   "ex:dirichlet-characters-small"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZMod.χ₈_int_eq_if_mod_eight",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/ZModChar.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "ex:dirichlet-characters-small"
   ],
   "sha256": null,
   "group": 2,
@@ -145141,6 +146764,33 @@
   "review": "Mathlib"
  },
  {
+  "decl": "completedRiemannZeta_eq",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
+  "kind": "lemma",
+  "line": 85,
+  "labels": [
+   "thm:l-function-functional-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "completedRiemannZeta_one_sub",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "cor:zeta-functional-equation",
+   "thm:l-function-functional-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "completelyNormalSpace_iff_forall_isOpen_normalSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/Regular.lean",
@@ -147376,7 +149026,22 @@
   "kind": "theorem",
   "line": 139,
   "labels": [
-   "ex:zeta-half-plane"
+   "ex:zeta-half-plane",
+   "thm:dirichlet-l-function-continuation",
+   "thm:l-function-functional-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "differentiable_completedZeta₀",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "thm:l-function-functional-equation"
   ],
   "sha256": null,
   "group": 2,
@@ -149506,6 +151171,72 @@
   "review": "Mathlib"
  },
  {
+  "decl": "gaussSum",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/GaussSum.lean",
+  "kind": "def",
+  "line": 72,
+  "labels": [
+   "def:gauss-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "gaussSum_inv_eq_conj",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/GaussSum.lean",
+  "kind": "lemma",
+  "line": 103,
+  "labels": [
+   "prop:gauss-sum-rules",
+   "thm:gauss-sum-primitive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "gaussSum_mulShift_eq",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/GaussSum.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "prop:gauss-sum-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "gaussSum_mulShift_of_isPrimitive",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/DirichletCharacter/GaussSum.lean",
+  "kind": "lemma",
+  "line": 59,
+  "labels": [
+   "thm:gauss-sum-primitive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "gaussSum_sq",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/GaussSum.lean",
+  "kind": "theorem",
+  "line": 234,
+  "labels": [
+   "thm:quadratic-gauss-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "gc_inf_himp",
   "source": "mathlib",
   "file": "Mathlib/Order/Heyting/Basic.lean",
@@ -150778,6 +152509,19 @@
   "line": 114,
   "labels": [
    "thm:pentagonal-number-theorem-analytic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "hasSum_zeta_two",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/ZetaValues.lean",
+  "kind": "theorem",
+  "line": 453,
+  "labels": [
+   "ex:zeta-at-two"
   ],
   "sha256": null,
   "group": 2,
@@ -155721,6 +157465,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "jacobiSum",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/JacobiSum/Basic.lean",
+  "kind": "def",
+  "line": 48,
+  "labels": [
+   "def:jacobi-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "jacobiSum_mem_algebraAdjoin_of_pow_eq_one",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/JacobiSum/Basic.lean",
+  "kind": "lemma",
+  "line": 279,
+  "labels": [
+   "prop:jacobi-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "jacobiSum_mul_nontrivial",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/JacobiSum/Basic.lean",
+  "kind": "theorem",
+  "line": 166,
+  "labels": [
+   "prop:jacobi-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "jacobiSum_nontrivial_inv",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/JacobiSum/Basic.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "prop:jacobi-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "jacobiSym",
   "source": "mathlib",
   "file": "Mathlib/NumberTheory/LegendreSymbol/JacobiSymbol.lean",
@@ -155779,6 +157575,7 @@
   "kind": "theorem",
   "line": 162,
   "labels": [
+   "prop:jacobi-dirichlet-character",
    "thm:jacobi-symbol"
   ],
   "sha256": null,
@@ -155793,6 +157590,19 @@
   "line": 116,
   "labels": [
    "def:jacobi-symbol"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "jacobiSym.mod_left",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/JacobiSymbol.lean",
+  "kind": "theorem",
+  "line": 216,
+  "labels": [
+   "prop:jacobi-dirichlet-character"
   ],
   "sha256": null,
   "group": 2,
@@ -155818,6 +157628,7 @@
   "kind": "theorem",
   "line": 155,
   "labels": [
+   "prop:jacobi-dirichlet-character",
    "thm:jacobi-symbol"
   ],
   "sha256": null,
@@ -160506,7 +162317,35 @@
   "kind": "def",
   "line": 120,
   "labels": [
-   "def:legendre-symbol"
+   "def:legendre-symbol",
+   "ex:dirichlet-characters-small",
+   "prop:jacobi-dirichlet-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "quadraticChar_isQuadratic",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean",
+  "kind": "theorem",
+  "line": 199,
+  "labels": [
+   "prop:jacobi-dirichlet-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "quadraticChar_ne_one",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean",
+  "kind": "theorem",
+  "line": 207,
+  "labels": [
+   "prop:jacobi-dirichlet-character"
   ],
   "sha256": null,
   "group": 2,
@@ -160940,6 +162779,139 @@
   "line": 506,
   "labels": [
    "prop:resolvent-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "riemannZeta",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
+  "kind": "def",
+  "line": 121,
+  "labels": [
+   "def:dirichlet-l-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "riemannZeta_def_of_ne_zero",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
+  "kind": "lemma",
+  "line": 154,
+  "labels": [
+   "cor:zeta-functional-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "riemannZeta_eq_zero_iff_of_re_nonpos",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Nonvanishing.lean",
+  "kind": "theorem",
+  "line": 483,
+  "labels": [
+   "cor:critical-strip",
+   "cor:trivial-zeros"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "riemannZeta_eulerProduct_hasProd",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/EulerProduct/DirichletLSeries.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "prop:dirichlet-series-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "riemannZeta_ne_zero_of_one_le_re",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Nonvanishing.lean",
+  "kind": "lemma",
+  "line": 417,
+  "labels": [
+   "cor:critical-strip",
+   "thm:l-function-line-one"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "riemannZeta_ne_zero_of_one_lt_re",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
+  "kind": "lemma",
+  "line": 331,
+  "labels": [
+   "cor:trivial-zeros",
+   "prop:dirichlet-series-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "riemannZeta_one_sub",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
+  "kind": "theorem",
+  "line": 178,
+  "labels": [
+   "cor:zeta-functional-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "riemannZeta_residue_one",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
+  "kind": "lemma",
+  "line": 243,
+  "labels": [
+   "thm:dirichlet-l-function-continuation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "riemannZeta_two",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/HurwitzZetaValues.lean",
+  "kind": "theorem",
+  "line": 224,
+  "labels": [
+   "ex:zeta-at-two"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "riemannZeta_zero",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
+  "kind": "theorem",
+  "line": 151,
+  "labels": [
+   "cor:zeta-functional-equation"
   ],
   "sha256": null,
   "group": 2,
@@ -162811,6 +164783,19 @@
   "line": 126,
   "labels": [
    "thm:catalan-binomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "sum_hom_units",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/IntegralDomain.lean",
+  "kind": "theorem",
+  "line": 226,
+  "labels": [
+   "thm:character-orthogonality"
   ],
   "sha256": null,
   "group": 2,
@@ -164946,6 +166931,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "zeta_eq_tsum_one_div_nat_cpow",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
+  "kind": "theorem",
+  "line": 208,
+  "labels": [
+   "def:dirichlet-l-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "zorn_le_nonempty",
   "source": "mathlib",
   "file": "Mathlib/Order/Zorn.lean",
@@ -165362,6 +167360,58 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "ArithmeticFunction.IsCompletelyMultiplicative",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/ArithmeticFunction/CompletelyMultiplicative.lean",
+  "kind": "def",
+  "line": 64,
+  "labels": [
+   "def:completely-multiplicative-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ArithmeticFunction.IsCompletelyMultiplicative.LSeries_mul_vonMangoldt_eq",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/LSeries/CompletelyMultiplicative.lean",
+  "kind": "theorem",
+  "line": 191,
+  "labels": [
+   "prop:dirichlet-series-completely-multiplicative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ArithmeticFunction.IsCompletelyMultiplicative.LSeries_ne_zero",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/LSeries/CompletelyMultiplicative.lean",
+  "kind": "theorem",
+  "line": 118,
+  "labels": [
+   "prop:dirichlet-series-completely-multiplicative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ArithmeticFunction.IsCompletelyMultiplicative.mul_moebius_pmul",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/ArithmeticFunction/CompletelyMultiplicative.lean",
+  "kind": "theorem",
+  "line": 252,
+  "labels": [
+   "prop:dirichlet-series-completely-multiplicative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "ArithmeticFunction.IsMultiplicative.of_mul_eq_one",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/ArithmeticFunction/Inverse.lean",
@@ -165369,6 +167419,32 @@
   "line": 31,
   "labels": [
    "prop:multiplicative-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ArithmeticFunction.LSeriesSummable_mul_vonMangoldt",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/LSeries/CompletelyMultiplicative.lean",
+  "kind": "theorem",
+  "line": 66,
+  "labels": [
+   "prop:dirichlet-series-completely-multiplicative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ArithmeticFunction.isCompletelyMultiplicative_iff",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/ArithmeticFunction/CompletelyMultiplicative.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "def:completely-multiplicative-function"
   ],
   "sha256": null,
   "group": 2,
@@ -165408,6 +167484,32 @@
   "line": 138,
   "labels": [
    "prop:divisor-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ArithmeticFunction.vonMangoldt.analyticAt_LFunctionResidueClassAux",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/LSeries/ResidueClassTail.lean",
+  "kind": "theorem",
+  "line": 35,
+  "labels": [
+   "prop:von-mangoldt-progression"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ArithmeticFunction.vonMangoldt.analyticAt_LFunctionResidueClassAux_one",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DirichletCharacter/LFunction/LogDeriv/ResidueClass.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "prop:von-mangoldt-progression"
   ],
   "sha256": null,
   "group": 2,
@@ -166787,6 +168889,292 @@
   "line": 321,
   "labels": [
    "prop:inversion-differentiable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "DirichletCharacter.IsPrimitive.gaussianThetaSeries_one_div",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/LSeries/ThetaInversion.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "lem:theta-dirichlet-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "DirichletCharacter.LFunction_eq_mul_integral",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DirichletCharacter/LFunction/Bounds.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "thm:dirichlet-l-function-continuation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "DirichletCharacter.conductor_eq_eight_of_apply_one_ne_apply_five",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DirichletCharacter/Basic.lean",
+  "kind": "theorem",
+  "line": 207,
+  "labels": [
+   "ex:dirichlet-characters-small"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "DirichletCharacter.conductor_eq_four_of_apply_one_ne_apply_three",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DirichletCharacter/Basic.lean",
+  "kind": "theorem",
+  "line": 200,
+  "labels": [
+   "ex:dirichlet-characters-small"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "DirichletCharacter.coprimeLevelEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DirichletCharacter/CoprimeLevel.lean",
+  "kind": "def",
+  "line": 36,
+  "labels": [
+   "prop:dirichlet-characters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "DirichletCharacter.coprimeLevelEquiv_apply",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DirichletCharacter/CoprimeLevel.lean",
+  "kind": "theorem",
+  "line": 44,
+  "labels": [
+   "prop:dirichlet-characters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "DirichletCharacter.ext_of_level_eight",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DirichletCharacter/Basic.lean",
+  "kind": "theorem",
+  "line": 223,
+  "labels": [
+   "ex:dirichlet-characters-small"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "DirichletCharacter.ext_of_level_four",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DirichletCharacter/Basic.lean",
+  "kind": "theorem",
+  "line": 214,
+  "labels": [
+   "ex:dirichlet-characters-small"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "DirichletCharacter.gaussSum_eq_moebius_mul",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DirichletCharacter/GaussSum/Imprimitive.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "prop:gauss-sum-imprimitive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "DirichletCharacter.gaussSum_mul_of_coprime",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DirichletCharacter/GaussSum/Coprime.lean",
+  "kind": "theorem",
+  "line": 32,
+  "labels": [
+   "prop:gauss-sum-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "DirichletCharacter.gaussSum_one",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DirichletCharacter/GaussSum/Imprimitive.lean",
+  "kind": "theorem",
+  "line": 151,
+  "labels": [
+   "prop:gauss-sum-imprimitive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "DirichletCharacter.intervalSum",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DirichletCharacter/IntervalSum.lean",
+  "kind": "def",
+  "line": 79,
+  "labels": [
+   "thm:dirichlet-character-orthogonality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "DirichletCharacter.isPrimitive_quadraticChar",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DirichletCharacter/Quadratic.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "prop:jacobi-dirichlet-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "DirichletCharacter.isQuadratic_iff_eq_one_or_eq_quadraticChar",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DirichletCharacter/Quadratic.lean",
+  "kind": "theorem",
+  "line": 165,
+  "labels": [
+   "prop:jacobi-dirichlet-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "DirichletCharacter.isQuadratic_of_forall_im_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DirichletCharacter/Quadratic.lean",
+  "kind": "theorem",
+  "line": 217,
+  "labels": [
+   "prop:dirichlet-characters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "DirichletCharacter.meromorphicOrderAt_LFunction_of_re_neg",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DirichletCharacter/LFunction/TrivialZeros/Order.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "cor:trivial-zeros"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "DirichletCharacter.norm_LFunction_le_level_mul_norm_div_re",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DirichletCharacter/LFunction/Bounds.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "thm:dirichlet-l-function-continuation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "DirichletCharacter.norm_intervalSum_le_level",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DirichletCharacter/IntervalSum.lean",
+  "kind": "theorem",
+  "line": 252,
+  "labels": [
+   "thm:dirichlet-character-orthogonality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "DirichletCharacter.norm_sum_Icc_le_of_ne_one",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DirichletCharacter/PolyaVinogradov.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "thm:polya-vinogradov"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "DirichletCharacter.norm_sum_Ico_le",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DirichletCharacter/PolyaVinogradov.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "thm:polya-vinogradov"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "DirichletCharacter.sq_eq_one_of_level_eight",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DirichletCharacter/Basic.lean",
+  "kind": "theorem",
+  "line": 237,
+  "labels": [
+   "ex:dirichlet-characters-small"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "DirichletCharacter.subsingleton_of_le_two",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DirichletCharacter/Basic.lean",
+  "kind": "theorem",
+  "line": 258,
+  "labels": [
+   "ex:dirichlet-characters-small"
   ],
   "sha256": null,
   "group": 2,
@@ -169132,6 +171520,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MulChar.gauss_zmod",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/GaussSum/Canonical.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "thm:quadratic-gauss-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MvPolynomial.ker_eval",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/MvPolynomial/Ideal.lean",
@@ -169178,6 +171579,32 @@
   "line": 49,
   "labels": [
    "cor:maximal-ideals-polynomial-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "NumberField.Chebotarev.hasDirichletDensity_primesCongruent",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Chebotarev/Density/PrimesCongruent.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "thm:density-primes-progression"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "NumberField.Set.hasDirichletDensity_iff_tendsto_div_log_one_div_sub_one",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/ArithmeticDirichletSeries/Prime/IdealZetaSum.lean",
+  "kind": "theorem",
+  "line": 195,
+  "labels": [
+   "def:dirichlet-density"
   ],
   "sha256": null,
   "group": 2,
@@ -169609,6 +172036,71 @@
   "line": 86,
   "labels": [
    "thm:convex-weakly-lsc"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Rat.isQuadratic_squareClassCharacter",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DirichletCharacter/Quadratic/SquareClass.lean",
+  "kind": "theorem",
+  "line": 312,
+  "labels": [
+   "prop:jacobi-dirichlet-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Rat.squareClassCharacter",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DirichletCharacter/Quadratic/SquareClass.lean",
+  "kind": "def",
+  "line": 270,
+  "labels": [
+   "prop:jacobi-dirichlet-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Rat.squareClassCharacter_eq_one_iff",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DirichletCharacter/Quadratic/SquareClass.lean",
+  "kind": "theorem",
+  "line": 320,
+  "labels": [
+   "prop:jacobi-dirichlet-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Rat.squareClassCharacter_intCast_eq_kroneckerSym_num_mul_den",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DirichletCharacter/Quadratic/SquareClass.lean",
+  "kind": "theorem",
+  "line": 361,
+  "labels": [
+   "prop:jacobi-dirichlet-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Rat.squareClassCharacter_natCast_eq_legendreSym_num_mul_den",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DirichletCharacter/Quadratic/SquareClass.lean",
+  "kind": "theorem",
+  "line": 375,
+  "labels": [
+   "prop:jacobi-dirichlet-character"
   ],
   "sha256": null,
   "group": 2,
@@ -172630,6 +175122,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.ArithmeticFunction.sigmaC_natCast",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/ArithmeticFunction/Sigma/Complex.lean",
+  "kind": "theorem",
+  "line": 158,
+  "labels": [
+   "prop:dirichlet-series-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.AugmentationIdeal.singleSub",
   "source": "tauceti",
   "file": "TauCeti/RepresentationTheory/Homological/Augmentation/Basic.lean",
@@ -175589,6 +178094,150 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.LSeries.LSeriesSummable_sigmaC_iff",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/LSeries/Divisor/PowerSum.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "prop:dirichlet-series-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.LSeries.LSeries_sigmaC",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/LSeries/Divisor/PowerSum.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "prop:dirichlet-series-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.LSeries.abscissaOfAbsConv_le_abscissaOfConv_add_one",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/LSeries/Convergence.lean",
+  "kind": "theorem",
+  "line": 266,
+  "labels": [
+   "prop:dirichlet-series-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.LSeries.abscissaOfAbsConv_le_of_differentiableOn",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/LSeries/Landau/Basic.lean",
+  "kind": "theorem",
+  "line": 374,
+  "labels": [
+   "thm:landau-dirichlet-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.LSeries.differentiableOn_mul_integral_of_isBigO",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/LSeries/SumCoeff.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "thm:dirichlet-series-partial-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.LSeries.landau",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/LSeries/Landau/Basic.lean",
+  "kind": "theorem",
+  "line": 280,
+  "labels": [
+   "thm:landau-dirichlet-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.LSeries.norm_mul_integral_le_of_bound",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/LSeries/SumCoeff.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "thm:dirichlet-series-partial-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.LSeriesConverges",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/LSeries/Convergence.lean",
+  "kind": "def",
+  "line": 106,
+  "labels": [
+   "prop:dirichlet-series-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.LSeriesConverges.abscissaOfConv_le",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/LSeries/Convergence.lean",
+  "kind": "theorem",
+  "line": 257,
+  "labels": [
+   "prop:dirichlet-series-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.LSeriesConverges_of_sum_isBigO",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/LSeries/Convergence.lean",
+  "kind": "theorem",
+  "line": 177,
+  "labels": [
+   "thm:dirichlet-l-function-continuation",
+   "thm:dirichlet-series-partial-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.LSeriesHasSum_totient",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/LSeries/Totient.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "prop:dirichlet-series-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.LieAlgebra.AffineLine",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Lie/AffineLine.lean",
@@ -176197,6 +178846,32 @@
   "line": 43,
   "labels": [
    "ex:galois-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Multiquadratic.hasDirichletDensity_setOf_jacobiSym_eq",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Multiquadratic/Legendre/Density.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "cor:density-quadratic-residue"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Multiquadratic.infinite_setOf_jacobiSym_eq",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Multiquadratic/Legendre/Density.lean",
+  "kind": "theorem",
+  "line": 132,
+  "labels": [
+   "cor:density-quadratic-residue"
   ],
   "sha256": null,
   "group": 2,
@@ -188425,6 +191100,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.gauss_quadraticChar_zmod",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/LegendreSymbol/QuadraticChar/GaussSum.lean",
+  "kind": "theorem",
+  "line": 156,
+  "labels": [
+   "thm:quadratic-gauss-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.groupCohomology.map_eq_id_of_inner",
   "source": "tauceti",
   "file": "TauCeti/RepresentationTheory/Homological/GroupCohomology/InnerConjugation.lean",
@@ -190317,6 +193005,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.jacobiChar",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/LegendreSymbol/JacobiSymbol/Char.lean",
+  "kind": "def",
+  "line": 50,
+  "labels": [
+   "prop:jacobi-dirichlet-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.jacobiChar_intCast",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/LegendreSymbol/JacobiSymbol/Char.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "prop:jacobi-dirichlet-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.jacobiChar_isQuadratic",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/LegendreSymbol/JacobiSymbol/Char.lean",
+  "kind": "theorem",
+  "line": 117,
+  "labels": [
+   "prop:jacobi-dirichlet-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.ker_bianchiMap",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/Bianchi/Basic.lean",
@@ -190975,6 +193702,19 @@
   "line": 52,
   "labels": [
    "cor:schwarz-lemma-not-injective"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.norm_jacobiSum_of_mul_ne_one",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/JacobiSum/Norm.lean",
+  "kind": "theorem",
+  "line": 42,
+  "labels": [
+   "prop:jacobi-sums"
   ],
   "sha256": null,
   "group": 2,
@@ -191736,6 +194476,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.quadraticExpSum_one_eq_gaussSum",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/LegendreSymbol/QuadraticChar/GaussSum.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "thm:quadratic-gauss-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.realize_scottSentence_iff",
   "source": "tauceti",
   "file": "TauCeti/ModelTheory/Scott/Isomorphism.lean",
@@ -191756,6 +194509,19 @@
   "line": 503,
   "labels": [
    "prop:homology-spheres"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.riemannZeta_eq_one_add_inv_sub_integral_fract",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/LSeries/RiemannZeta/EulerMaclaurin.lean",
+  "kind": "theorem",
+  "line": 273,
+  "labels": [
+   "thm:dirichlet-l-function-continuation"
   ],
   "sha256": null,
   "group": 2,
@@ -193868,6 +196634,19 @@
   "line": 39,
   "labels": [
    "lem:thue"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "ZMod.sum_norm_sq_dft",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fourier/ZMod.lean",
+  "kind": "theorem",
+  "line": 290,
+  "labels": [
+   "prop:gauss-sum-rules"
   ],
   "sha256": null,
   "group": 2,
