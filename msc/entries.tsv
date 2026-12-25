@@ -67,6 +67,9 @@ stem	primary	secondary	note
 03-mathematical-logic/64-delta-system-lemma	03E05	05D05	families of finite sets; 05D05 for sunflowers
 03-mathematical-logic/65-chain-conditions-forcing	03E40	03E05 06E10	countable chain condition, Knaster property, σ-linked and σ-centred forcing notions
 03-mathematical-logic/66-closed-distributive-forcing	03E40	06A06	closed and distributive forcing notions
+03-mathematical-logic/68-boolean-completions	03E40	06E10 03G05	regular cuts and Boolean completions of forcing notions; 06E10 for complete Boolean algebras
+03-mathematical-logic/69-forcing-equivalence	03E40	06E10	forcing equivalence, chain conditions and distributive laws in the completion
+03-mathematical-logic/70-generic-filters-boolean-completions	03E40	06E10	filters on a forcing notion and on its Boolean completion
 03-mathematical-logic/58-ordinal-notations	03F15	03D20 03E10	
 03-mathematical-logic/59-presburger-arithmetic	03F30	03C10 20M14	
 03-mathematical-logic/61-heyting-algebras	03G25	06D20 06D22	
