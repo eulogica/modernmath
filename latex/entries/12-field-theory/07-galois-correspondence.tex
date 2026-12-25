@@ -55,7 +55,7 @@ So these numbers are equal, and $G=\operatorname{Aut}_K(L)$.
 
 \begin{theorem}[Characterisations of Galois extensions]\label{thm:galois-characterisations}
 \uses{def:galois-extension, def:separable-polynomial, def:splitting-field}
-\source{\cite[Chapter~VI, Theorem~1.2]{Lang2002}; \cite[Tag~09I1]{StacksProject}}
+\source{\cite[Chapter~VI, Theorems~1.2 and~1.8]{Lang2002}}
 \begin{enumerate}
 \item Let $L/K$ be an algebraic extension, and let $G=\operatorname{Aut}_K(L)$. Then $L/K$ is Galois if and only if $L^G=K$.
 \item Let $L/K$ be a finite extension. Then $|\operatorname{Aut}_K(L)|$ divides $[L:K]$, and the following are equivalent.
@@ -69,6 +69,7 @@ So these numbers are equal, and $G=\operatorname{Aut}_K(L)$.
 
 \begin{proof}
 \uses{cor:conjugate-elements, prop:minimal-polynomial, prop:separable-polynomials, thm:artin-fixed-field, thm:tower-law, thm:primitive-element, thm:normal-extensions, thm:separable-generation, thm:separable-degree, thm:algebraic-closure-existence}
+\source{see also \cite[Tag~09I1]{StacksProject}}
 Let $G=\operatorname{Aut}_K(L)$.
 
 (1) Let $L/K$ be Galois, and let $a\in L$ with $a\notin K$. The minimal polynomial of $a$ over $K$ has degree at least $2$, it splits over $L$, and it has no multiple roots. So it has a root $b\neq a$ in $L$. By Corollary~\ref{cor:conjugate-elements} $\sigma(a)=b$ for some $\sigma\in G$. Hence

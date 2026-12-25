@@ -82,7 +82,7 @@ neighbourhoods of $x$ and $y$, in one order or the other.
 
 \begin{theorem}[Compactness of the constructible topology]\label{thm:spectral-criterion}
 \uses{def:constructible-topology, def:spectral-space, def:prespectral-space, def:sober-space, def:t0-t1-spaces, def:zero-dimensional-space}
-\origin{\cite[Theorem~1, Proposition~4, and the corollary to Proposition~7]{Hochster1969}; \cite[Tag~0901]{StacksProject}}
+\origin{\cite[Theorem~1, Proposition~4, and the corollary to Proposition~7]{Hochster1969}}
 Let $X$ be a topological space.
 \begin{enumerate}
 \item If $X$ is compact, quasi-sober, quasi-separated, and prespectral, then $X_{\mathrm{c}}$ is compact.
@@ -97,6 +97,7 @@ Let $X$ be a topological space.
 
 \begin{proof}
 \uses{thm:compact-criteria, prop:generated-topology, prop:generic-points, prop:irreducible-criteria, prop:constructible-topology, prop:compact-sets, prop:specialisation-criteria, prop:sober-criteria, def:irreducible-space, def:generic-point}
+\source{see also \cite[Tag~0901]{StacksProject}}
 (1) By Theorem~\ref{thm:compact-criteria} it suffices to show that every ultrafilter $\mathcal{U}$ on $X$ converges in $X_{\mathrm{c}}$. Let $Z$ be the intersection of all closed subsets of $X$ that belong to $\mathcal{U}$. We claim that a compact open set $U\subseteq X$ belongs to $\mathcal{U}$ if and only if it meets $Z$. If $U\notin\mathcal{U}$, then $X\setminus U$ is a closed set
 in $\mathcal{U}$, and so $Z\cap U=\emptyset$. Let $U\in\mathcal{U}$. The intersections of $U$ with finitely many closed sets in $\mathcal{U}$ belong to $\mathcal{U}$, so they are not empty. As $U$ is compact, the intersection $U\cap Z$ of all these sets is not empty.
 
@@ -136,7 +137,7 @@ the union of finitely many constructible sets. This proves (1).
 
 \begin{theorem}[Closure and specialisation]\label{thm:spectral-closure}
 \uses{def:spectral-space, def:constructible-topology, def:specialisation}
-\origin{\cite[Section~2, corollaries to Theorem~1]{Hochster1969}; \cite[Theorem~1.5.4]{DickmannSchwartzTressl2019}; \cite[Tags~0903 and~0904]{StacksProject}}
+\origin{\cite[Section~2, corollaries to Theorem~1]{Hochster1969}; \cite[Theorem~1.5.4]{DickmannSchwartzTressl2019}}
 Let $X$ be a spectral space.
 \begin{enumerate}
 \item If $A\subseteq X$ is closed in $X_{\mathrm{c}}$, then the closure of $A$ in $X$ is the set of all $y\in X$ for which there is $x\in A$ with $x\rightsquigarrow y$.
@@ -148,6 +149,7 @@ In particular (1) holds for every constructible set $A\subseteq X$. A constructi
 
 \begin{proof}
 \uses{thm:spectral-criterion, prop:constructible-topology, prop:spectral-constructible-sets, thm:compact-criteria, prop:specialisation-criteria, prop:stable-under-specialisation, prop:topological-basis}
+\source{see also \cite[Tags~0903 and~0904]{StacksProject}}
 For $x\in X$ let $\mathcal{B}_x$ be the set of all compact open sets that contain $x$. It is a fundamental system of neighbourhoods of $x$. It is closed under finite intersections, because $X$ is quasi-separated. The sets of $\mathcal{B}_x$ are closed in $X_{\mathrm{c}}$. By Proposition~\ref{prop:specialisation-criteria}(2) a point $z$ belongs to all of them if and only if $z\rightsquigarrow x$.
 
 (1) If $x\in A$ and $x\rightsquigarrow y$, then $y\in\overline{\{x\}}\subseteq\overline{A}$. Now let $y\in\overline{A}$. The sets $A\cap U$ with $U\in\mathcal{B}_y$ are not empty and closed in $X_{\mathrm{c}}$, and the intersection of finitely many of them is such a set again. Since $X_{\mathrm{c}}$ is compact, there is a point $x$ that belongs to all of them. Then $x\in A$ and $x\rightsquigarrow y$.
@@ -161,7 +163,7 @@ For $x\in X$ let $\mathcal{B}_x$ be the set of all compact open sets that contai
 
 \begin{theorem}[Criteria for spectral maps]\label{thm:spectral-map-criteria}
 \uses{def:spectral-space, def:spectral-map, def:constructible-topology, def:constructible-set, def:specialisation}
-\origin{\cite[Section~2]{Hochster1969}; \cite[Theorems~1.3.21 and~1.5.13]{DickmannSchwartzTressl2019}; \cite[Tags~0A2S and~0G1J]{StacksProject}}
+\origin{\cite[Section~2]{Hochster1969}; \cite[Theorem~1.3.21, Corollary~1.3.23, and Theorem~1.5.13]{DickmannSchwartzTressl2019}}
 Let $X$ and $Y$ be spectral spaces and $f\colon X\to Y$ a map. The following are equivalent:
 \begin{enumerate}
 \item[(a)] $f$ is spectral;
@@ -173,6 +175,7 @@ If they hold, then $f^{-1}(B)$ is constructible for every constructible set $B\s
 
 \begin{proof}
 \uses{prop:generated-topology, prop:specialisation-maps, prop:spectral-constructible-sets, thm:spectral-closure, prop:topological-basis, prop:stable-under-specialisation, thm:spectral-criterion, thm:compact-to-hausdorff, thm:continuity-criteria}
+\source{see also \cite[Tags~0A2S and~0G1J]{StacksProject}}
 (a) implies (b). If $V\subseteq Y$ is compact and open, then $f^{-1}(V)$ is compact and open. So the inverse images of $V$ and $Y\setminus V$ are open in $X_{\mathrm{c}}$. By Proposition~\ref{prop:generated-topology}(2) the inverse image of every open subset of $Y_{\mathrm{c}}$ is open in $X_{\mathrm{c}}$.
 
 (b) implies (c) by Proposition~\ref{prop:specialisation-maps}(1).
@@ -184,7 +187,7 @@ The claim on constructible sets follows from (b) and Proposition~\ref{prop:spect
 
 \begin{corollary}[Spectral Hausdorff spaces]\label{cor:spectral-hausdorff}
 \uses{def:spectral-space, def:constructible-topology, def:hausdorff-space, def:t0-t1-spaces, def:totally-disconnected}
-\origin{\cite[Tag~0905]{StacksProject}; \cite[Proposition~1.3.20]{DickmannSchwartzTressl2019}}
+\origin{\cite[Theorem~1.3.4, Example~1.3.12, Theorem~1.3.14, and Proposition~1.3.20]{DickmannSchwartzTressl2019}}
 For a topological space $X$ the following are equivalent:
 \begin{enumerate}
 \item[(a)] $X$ is spectral and a $T_1$ space;
@@ -196,6 +199,7 @@ For a topological space $X$ the following are equivalent:
 
 \begin{proof}
 \uses{thm:spectral-closure, prop:constructible-topology, thm:spectral-criterion, prop:prespectral-spaces, thm:locally-compact-totally-disconnected, prop:locally-compact-r1, prop:sober-separation, prop:quasi-separated-spaces, prop:hausdorff-hierarchy, prop:specialisation-criteria}
+\source{see also \cite[Tag~0905]{StacksProject}}
 (a) implies (b). In a $T_1$ space $x\rightsquigarrow y$ implies $x=y$. So all subsets of $X$ are stable under generalisation, and every set that is open in $X_{\mathrm{c}}$ is open in $X$ by Theorem~\ref{thm:spectral-closure}(2). The converse is Proposition~\ref{prop:constructible-topology}(2).
 
 (b) implies (c) by Theorem~\ref{thm:spectral-criterion}.
@@ -208,7 +212,7 @@ For a topological space $X$ the following are equivalent:
 
 \begin{theorem}[Subspaces of spectral spaces]\label{thm:spectral-subspaces}
 \uses{def:spectral-space, def:spectral-map, def:constructible-topology, def:subspace}
-\origin{\cite[Section~2]{Hochster1969}; \cite[Tag~0902]{StacksProject}; \cite[Proposition~9.5.29]{GoubaultLarrecq2013}}
+\origin{\cite[Section~2]{Hochster1969}; \cite[Proposition~9.5.29]{GoubaultLarrecq2013}}
 Let $X$ be a spectral space and $A\subseteq X$ a subspace. The following are equivalent:
 \begin{enumerate}
 \item[(a)] $A$ is closed in $X_{\mathrm{c}}$;
@@ -219,6 +223,7 @@ If they hold, the constructible topology of $A$ is induced by the constructible 
 
 \begin{proof}
 \uses{prop:spectral-constructible-sets, prop:spectral-maps, prop:prespectral-spaces, prop:generated-topology, prop:basis-constructions, thm:spectral-criterion, prop:compact-sets, prop:t0-t1-permanence, thm:spectral-map-criteria, prop:constructible-topology}
+\source{see also \cite[Tag~0902]{StacksProject}}
 (a) implies (b). By Proposition~\ref{prop:spectral-constructible-sets}(2) the set $A$ is retrocompact in $X$. So the inclusion map is spectral (Proposition~\ref{prop:spectral-maps}(2)), $A$ is prespectral, and the compact open subsets of $A$ are the sets $A\cap U$ with $U\subseteq X$ compact and open (Proposition~\ref{prop:prespectral-spaces}(5)). The finite intersections of compact open
 subsets of $X$ and their complements form a base of $X_{\mathrm{c}}$, and the intersections of these sets with $A$ are the corresponding sets for the space $A$. Hence the constructible topology of $A$ is induced by the constructible topology of $X$ (Proposition~\ref{prop:basis-constructions}(1)). So $A_{\mathrm{c}}$ is a closed subspace of the compact space $X_{\mathrm{c}}$, and it is compact. As a
 subspace of a $T_0$ space $A$ is a $T_0$ space. By Theorem~\ref{thm:spectral-criterion} it is spectral.
