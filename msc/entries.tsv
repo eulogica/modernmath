@@ -193,6 +193,7 @@ stem	primary	secondary	note
 18-category-theory/18-sheafification	18F20	54B40 18A40	
 18-category-theory/19-sites	18F10	18F20	
 18-category-theory/20-grothendieck-toposes	18F10	18B25	
+18-category-theory/21-chain-complexes	18G35	18G10 18G15 55U15	resolutions, Tor and Ext (18G10, 18G15); chain complexes in algebraic topology (55U15)
 20-group-theory/01-automorphism-groups	20B27	03C15 22F50	
 20-group-theory/02-groups-acting-on-trees	20E08	20E05 20E06	amalgams, HNN extensions, graphs of groups and their Bass-Serre trees
 20-group-theory/03-profinite-groups	20E18	22C05 12F10	
@@ -210,6 +211,7 @@ stem	primary	secondary	note
 20-group-theory/15-generators-and-relations	20F05	20E07 20F24	Schreier's lemma, finite presentability, groups with finitely many commutators
 20-group-theory/16-cayley-graphs	20F65	05C25 20F05	word length and word metrics, Cayley graphs, the Gromov product
 20-group-theory/17-growth-of-groups	20F69	20F65 20F05	growth functions, Fekete's lemma, exponential and polynomial growth
+20-group-theory/18-homology-of-groups	20J06	20J05 18G15	bar resolution, low degrees, induced modules, finite groups
 22-topological-groups/01-topological-groups	22A05	54H11	
 22-topological-groups/02-subgroups-quotients-products	22A05	54H11	
 22-topological-groups/03-separation	22A05	54H11 54D10	
@@ -278,6 +280,7 @@ stem	primary	secondary	note
 37-dynamical-systems/35-meagre-orbits	37B05	22A05 54H11 54E52	minimal flows with meagre orbits (54E52)
 37-dynamical-systems/36-bohr-recurrence	37B20	11B05 05C15 22A05	difference sets of syndetic sets (11B05); chromatic numbers of Cayley graphs of the integers (05C15); monothetic groups (22A05)
 37-dynamical-systems/30-periodic-points	37C25	37B02	
+43-abstract-harmonic-analysis/01-amenable-groups	43A07	20F65 20F69	means, Følner and Reiter conditions, permanence, subexponential growth (20F69)
 46-functional-analysis/01-hahn-banach	46A22	46B10 46A20	
 46-functional-analysis/02-baire-principles	46A30	46A08	uniform boundedness under barrelled spaces
 46-functional-analysis/79-locally-convex-spaces	46A03	46A04	
@@ -521,6 +524,7 @@ stem	primary	secondary	note
 55-algebraic-topology/12-constructions-of-fibre-bundles	55R10	55R05 55R15	fibre spaces (55R05); classification of fibre bundles (55R15)
 55-algebraic-topology/13-vector-bundles	55R25	46M20 57R22	methods of algebraic topology in functional analysis (46M20); topology of vector bundles (57R22)
 55-algebraic-topology/14-constructions-of-vector-bundles	55R25	46M20 57R22	methods of algebraic topology in functional analysis (46M20); topology of vector bundles (57R22)
+55-algebraic-topology/15-singular-homology	55N10	55U15 55P20 20J06	Hurewicz theorem in degree one; aspherical spaces (55P20) and the homology of groups (20J06)
 57-manifolds-and-cell-complexes/01-covering-maps	57M10	54C10	local homeomorphisms and proper maps (54C10)
 57-manifolds-and-cell-complexes/02-covering-lifts	57M10	55Q05 55R05	homotopy groups (55Q05); lifting of homotopies in fibre spaces (55R05)
 57-manifolds-and-cell-complexes/03-deck-transformations	57M10	55Q52 57S30	fundamental groups of projective spaces (55Q52); discontinuous groups of transformations (57S30)

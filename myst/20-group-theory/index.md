@@ -9,7 +9,7 @@ This area of [ModernMath](#sec-modernmath) is the area 20-XX of MSC2020, the
 Mathematics Subject Classification. Its pages treat automorphism groups of
 countable structures, profinite groups, groups acting on trees, and one-sided orders on
 groups, generators and relations, the geometric group theory of small cancellation, quasi-isometries,
-hyperbolic groups, word metrics, and growth, and the classification of finitely generated groups and of
+hyperbolic groups, word metrics, and growth, the homology and cohomology of groups, and the classification of finitely generated groups and of
 countable abelian groups, measured by Borel reducibility.
 Permanent tags assigned in this area begin with E; items that already had a
 tag keep it.
@@ -32,7 +32,8 @@ of infinite or finite groups* turns to [left-orderable groups](#sec-left-orderab
 [acylindrically hyperbolic groups](#sec-acylindrically-hyperbolic),
 [Cayley graphs and word metrics](#sec-cayley-graphs), and the [growth of groups](#sec-growth-of-groups), and ends with the
 [classification of finitely generated groups](#sec-fg-groups-classification) up to isomorphism,
-commensurability, virtual isomorphism, and quasi-isometry. *20Kxx Abelian groups* treats the
+commensurability, virtual isomorphism, and quasi-isometry. *20Jxx Connections of group theory with homological algebra and category theory* treats the
+[homology and cohomology of groups](#sec-homology-of-groups). *20Kxx Abelian groups* treats the
 [classification of countable abelian groups](#sec-abelian-classification), from the Ulm
 invariants and the types of the groups of rank one to the torsion-free groups of finite rank and
 the Borel completeness of torsion-free abelian groups.
@@ -72,6 +73,7 @@ graphs are those of {prf:ref}`def-serre-graph`, with an
 inverse for every edge; metric graphs, such as Cayley graphs, have edges of length one;
 and actions of groups on metric spaces are by isometries. In [](#sec-cayley-graphs)
 graphs are those of {prf:ref}`def-graph`, without loops and multiple edges.
+In [](#sec-homology-of-groups) modules over a group are left modules.
 
 ```{toctree}
 :maxdepth: 1
@@ -108,6 +110,9 @@ of its own with Gromov, who made quasi-isometry the basic relation between finit
 groups {cite:p}`Gromov1984` and introduced hyperbolic groups {cite:p}`Gromov1987`.
 Acylindrically hyperbolic groups, defined by Osin in 2016 {cite:p}`Osin2016`, extend many of the
 methods to a much larger class.
+
+The homology and cohomology groups of a group were defined between 1943 and 1945, by Eilenberg and Mac Lane
+{cite:p}`EilenbergMacLane1945` and independently by Freudenthal, Hopf, and Eckmann (Section 2.2 of {cite}`Weibel1999`).
 
 Ulm classified the countable torsion abelian groups in 1933 {cite:p}`Ulm1933`, and Baer the
 torsion-free groups of rank one in 1937 {cite:p}`Baer1937`. The theory of Borel reducibility
