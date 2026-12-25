@@ -138,6 +138,7 @@ principal character modulo $N$ is a Dirichlet character by Proposition~\ref{prop
 \begin{proposition}[Dirichlet characters and residue classes]\label{prop:dirichlet-characters}
 \uses{def:dirichlet-character, def:finite-abelian-character, def:integers-modulo-n, def:euler-totient}
 \origin{\cite[Section~3.2]{IwaniecKowalski2004} for (1); \cite[Chapter~4]{Davenport1980} for (2)}
+The Dirichlet characters have the following properties.
 \begin{enumerate}
 \item For every character $\psi$ of the group $(\mathbb{Z}/N\mathbb{Z})^\times$ there is a Dirichlet character $\chi$ modulo $N$ such that
   $\chi(a)$ is the value of $\psi$ at the class of $a$ for all integers $a$ that are coprime to $N$. This gives a bijection from the
@@ -177,6 +178,7 @@ $MN$ by Proposition~\ref{prop:totient-values}(2).
 \uses{def:dirichlet-character, def:euler-totient}
 \origin{\cite[Section~3.2]{IwaniecKowalski2004} for (1) and (2); \cite[Chapter~VI, Section~3.3]{Serre1973} for (3) with the bound
 $\varphi(N)$}
+The Dirichlet characters modulo $N$ satisfy the following relations.
 \begin{enumerate}
 \item Let $\chi$ be a Dirichlet character modulo $N$, and let $a_1,\dots,a_N$ represent all residue classes modulo $N$. The sum
   $\chi(a_1)+\dots+\chi(a_N)$ is $\varphi(N)$ if $\chi$ is the principal character, and it is $0$ otherwise.
@@ -318,6 +320,7 @@ This gives the product. It is $0$ if and only if $2\mid N$ and $4\nmid N$.
 \begin{example}[Dirichlet characters modulo small numbers]\label{ex:dirichlet-characters-small}
 \uses{def:dirichlet-character, def:dirichlet-conductor}
 \origin{\cite[Chapter~VI, Section~1.3]{Serre1973} for $N=4$ and $N=8$}
+For small $N$ the Dirichlet characters modulo $N$ are as follows.
 \begin{enumerate}
 \item For $N=1$ and $N=2$ there is only the principal character. The principal character modulo $2$ is $0$ at the even numbers and $1$ at the
   odd numbers. Its conductor is $1$.
@@ -349,6 +352,7 @@ not a conductor, because there is no primitive character modulo $2$.
 \begin{proposition}[Legendre and Jacobi symbols as characters]\label{prop:jacobi-dirichlet-character}
 \uses{def:dirichlet-conductor, def:jacobi-symbol, def:legendre-symbol}
 \origin{\cite[Chapter~VI, Section~1.3, Proposition~5]{Serre1973} for (3) with squarefree $D$}
+The symbols of Legendre and Jacobi give the following Dirichlet characters.
 \begin{enumerate}
 \item Let $n$ be an odd positive integer. The function $a\mapsto\bigl(\frac an\bigr)$ is a real Dirichlet character modulo $n$.
 \item Let $p$ be an odd prime number. The Legendre symbol $a\mapsto\bigl(\frac ap\bigr)$ is the only real Dirichlet character modulo $p$ that

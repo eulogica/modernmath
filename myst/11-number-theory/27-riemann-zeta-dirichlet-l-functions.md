@@ -315,6 +315,8 @@ we have $s\,\Gamma(\frac s2)=2\Gamma(\frac s2+1)\to2\Gamma(1)=2$. So $\zeta(0)=\
 :::{prf:corollary} Trivial zeros
 :label: cor-trivial-zeros
 
+The zeros outside the strip $0\leq\operatorname{Re}s\leq1$ are as follows.
+
 1. The zeros of $\zeta$ in the half-plane $\operatorname{Re}s<0$ are the points $-2,-4,-6,\dots$, and they are simple. All other zeros $s$
    satisfy $0\leq\operatorname{Re}s\leq1$.
 1. Let $\chi$ be primitive with $N\geq2$. If $\chi$ is even, then the zeros of $L(s,\chi)$ in the half-plane $\operatorname{Re}s<0$ are the points

@@ -110,6 +110,8 @@ $|L(\sigma,\chi_0)^3L(\sigma+it,\chi)^4L(\sigma+2it,\chi^2)|$ tends to $0$. This
 :::{prf:corollary} The critical strip
 :label: cor-critical-strip
 
+The *critical strip* is the set of all $s\in\mathbb{C}$ with $0<\operatorname{Re}s<1$.
+
 1. All zeros $s$ of $\zeta$ that are different from $-2,-4,-6,\dots$ satisfy $0<\operatorname{Re}s<1$.
 1. Let $\chi$ be primitive with $N\geq2$. All zeros $s$ of $L(s,\chi)$ with $s\notin\{0,-1,-2,\dots\}$ satisfy
    $0<\operatorname{Re}s<1$.

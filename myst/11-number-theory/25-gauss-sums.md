@@ -47,6 +47,8 @@ For $N=1$ we have $\tau(\chi,n)=1$ for all $n$.
 :::{prf:proposition} Rules for Gauss sums
 :label: prop-gauss-sum-rules
 
+Let $\chi$ be a Dirichlet character modulo $N$.
+
 1. Let $m$ and $n$ be integers, and let $m$ be coprime to $N$. Then $\tau(\chi,mn)=\overline{\chi(m)}\,\tau(\chi,n)$. In particular
    $\tau(\chi,m)=\overline{\chi(m)}\,\tau(\chi)$.
 1. We have $\overline{\tau(\chi)}=\chi(-1)\,\tau(\overline\chi)$.

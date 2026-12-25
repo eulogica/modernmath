@@ -138,6 +138,8 @@ principal character modulo $N$ is a Dirichlet character by {prf:ref}`prop-coprim
 :::{prf:proposition} Dirichlet characters and residue classes
 :label: prop-dirichlet-characters
 
+The Dirichlet characters have the following properties.
+
 1. For every character $\psi$ of the group $(\mathbb{Z}/N\mathbb{Z})^\times$ there is a Dirichlet character $\chi$ modulo $N$ such that
    $\chi(a)$ is the value of $\psi$ at the class of $a$ for all integers $a$ that are coprime to $N$. This gives a bijection from the
    characters of $(\mathbb{Z}/N\mathbb{Z})^\times$ to the Dirichlet characters modulo $N$. So there are exactly $\varphi(N)$ Dirichlet
@@ -173,6 +175,8 @@ $MN$ by {prf:ref}`prop-totient-values`(2).
 
 :::{prf:theorem} Orthogonality of Dirichlet characters
 :label: thm-dirichlet-character-orthogonality
+
+The Dirichlet characters modulo $N$ satisfy the following relations.
 
 1. Let $\chi$ be a Dirichlet character modulo $N$, and let $a_1,\dots,a_N$ represent all residue classes modulo $N$. The sum
    $\chi(a_1)+\dots+\chi(a_N)$ is $\varphi(N)$ if $\chi$ is the principal character, and it is $0$ otherwise.
@@ -311,6 +315,8 @@ This gives the product. It is $0$ if and only if $2\mid N$ and $4\nmid N$.
 :::{prf:example} Dirichlet characters modulo small numbers
 :label: ex-dirichlet-characters-small
 
+For small $N$ the Dirichlet characters modulo $N$ are as follows.
+
 1. For $N=1$ and $N=2$ there is only the principal character. The principal character modulo $2$ is $0$ at the even numbers and $1$ at the
    odd numbers. Its conductor is $1$.
 1. For $N=3$, $N=4$, and $N=6$ there is exactly one character that is not principal, and it is odd, with $\chi(-1)=-1$. The characters
@@ -339,6 +345,8 @@ not a conductor, because there is no primitive character modulo $2$.
 
 :::{prf:proposition} Legendre and Jacobi symbols as characters
 :label: prop-jacobi-dirichlet-character
+
+The symbols of Legendre and Jacobi give the following Dirichlet characters.
 
 1. Let $n$ be an odd positive integer. The function $a\mapsto\bigl(\frac an\bigr)$ is a real Dirichlet character modulo $n$.
 1. Let $p$ be an odd prime number. The Legendre symbol $a\mapsto\bigl(\frac ap\bigr)$ is the only real Dirichlet character modulo $p$ that
