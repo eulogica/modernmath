@@ -5,14 +5,14 @@ order of the group, and that any two such subgroups are conjugate. These subgrou
 group of order $15$ has a subgroup of order $3$ and a subgroup of order $5$. The theorem on the number of Sylow subgroups shows that both are
 normal, so every group of order $15$ is cyclic.
 
-A finite group whose order is a power of $p$ is called a finite $p$-group. Most proofs of the page use one observation on these groups. If a finite
-$p$-group acts on a finite set $X$, then the number of fixed points is congruent to $|X|$ modulo $p$, because every other orbit has a number of
-elements that is divisible by $p$.
+A finite group whose order is a power of $p$ is called a finite $p$-group. The proofs of Sylow's theorems on this page use one observation about
+these groups: if a finite $p$-group acts on a finite set $X$, then the number of fixed points is congruent to $|X|$ modulo $p$, because every orbit
+with more than one element has a number of elements that is divisible by $p$.
 
 This page contains the following statements.
 \begin{itemize}
 \item Definition~\ref{def:p-group}: $p$-groups.
-\item Proposition~\ref{prop:p-group-permanence}: subgroups, quotients, extensions, and the order of finite $p$-groups.
+\item Proposition~\ref{prop:p-group-permanence}: subgroups, quotients, and extensions of $p$-groups, and the order of a finite $p$-group.
 \item Lemma~\ref{lem:p-group-fixed-points}: the number of fixed points of a $p$-group.
 \item Theorem~\ref{thm:p-group-centre}: the centre of a finite $p$-group.
 \item Definition~\ref{def:sylow-subgroup}: Sylow $p$-subgroups.
@@ -37,8 +37,7 @@ A group $G$ is a \emph{$p$-group} if the order of every element of $G$ is a powe
 $k\ge0$ with $g^{p^k}=1$. A \emph{$p$-subgroup} of a group is a subgroup that is a $p$-group.
 \end{definition}
 
-The trivial group is a $p$-group for every prime number $p$. An infinite $p$-group is, for example, the direct sum of infinitely many cyclic
-groups of order $p$.
+The trivial group is a $p$-group for every prime number $p$. The direct sum of infinitely many cyclic groups of order $p$ is an infinite $p$-group.
 
 \begin{proposition}[Permanence properties of $p$-groups]\label{prop:p-group-permanence}
 \uses{def:p-group, def:conjugacy-class}
@@ -176,8 +175,8 @@ $p$-subgroups.
 (3) By (1) the Sylow $p$-subgroups are the conjugates of any one of them. A subgroup is normal if and only if it is its only conjugate.
 \end{proof}
 
-If a Sylow $p$-subgroup $P$ of such a group $G$ is normal, then by (2) it contains all $p$-subgroups of $G$. So $P$ consists of all elements of $G$ whose
-order is a power of $p$.
+If a Sylow $p$-subgroup $P$ of such a group $G$ is normal, then by Theorem~\ref{thm:sylow-conjugacy}(2) it contains all $p$-subgroups of $G$. So $P$
+consists of all elements of $G$ whose order is a power of $p$.
 
 \begin{theorem}[The number of Sylow subgroups]\label{thm:sylow-number}
 \uses{def:sylow-subgroup, def:conjugacy-class}
@@ -308,15 +307,18 @@ Sylow published the theorems in 1872, in a paper on groups of substitutions \cit
 divisible by a prime number $n$ contains an element of order $n$, and says that it is contained in a more general theorem. This theorem says that
 the group contains a subgroup whose order is the highest power of $n$ that divides the order of the group. The first two theorems of the paper also
 contain the conjugacy of these subgroups and the formula for their number \cite[pp.~584--588]{Sylow1872}. The proofs use rational functions of the
-letters that are permuted, and the values that such a function takes. Sylow then shows that a group of prime power order has an element of order $n$ in the centre, and he
+letters that are permuted, and the values that such a function takes. Sylow then shows that a group whose order is
+a power of $n$ has an element of order $n$ in the centre, and he
 concludes that equations whose groups have prime power order are solvable by radicals \cite[pp.~588--589]{Sylow1872}.
 
-Burnside's book of 1897 devotes a chapter to the proof of Sylow's theorem and to its consequences. The proof of the existence of the subgroups
-starts from the class equation \cite[\S\S76--78]{Burnside1897}. The book also shows that two elements of the centre of a Sylow subgroup
-that are conjugate in the group are conjugate in the normaliser of the Sylow subgroup \cite[\S81]{Burnside1897}. The same proof works for the
-elements of the centraliser. The Frattini argument is named after a paper of 1885, where Frattini studies the elements of a finite
-group that are superfluous in every system of generators. He uses the argument to show that these elements form a group in which
-all Sylow subgroups are normal, and he says that the theorem behind it is essentially due to Capelli \cite[Proposition~5]{Frattini1885}.
+The Frattini argument (Theorem~\ref{thm:frattini-argument}) has its name from a paper of 1885, in which Frattini studies the elements of a
+finite group that are superfluous in every system of generators. He uses the argument to show that these elements form a group in which all
+Sylow subgroups are normal, and he says that the theorem behind it is essentially due to Capelli \cite[Proposition~5]{Frattini1885}.
+
+Burnside's book of 1897 devotes a chapter to the proof and the consequences of Sylow's theorem. Its proof of the existence of the subgroups
+starts from the class equation \cite[\S\S76--78]{Burnside1897}. The book also shows that two elements of the centre of a Sylow subgroup that
+are conjugate in the group are conjugate in the normaliser of the Sylow subgroup \cite[\S81]{Burnside1897}. The same proof works for the
+elements of the centraliser, and gives Proposition~\ref{prop:sylow-fusion}.
 
 The proofs on this page follow the book of Robinson, with counting arguments for actions of $p$-groups \cite[Sections~1.6 and~5.2]{Robinson1996}. In
 Section~1.6 of that book a $p$-group is a finite group whose order is a power of $p$, while Definition~\ref{def:p-group} includes infinite groups.

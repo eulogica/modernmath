@@ -307,8 +307,9 @@ $\Delta$ is a block with at least three elements, and $\Delta=X$. Therefore $\op
 $\operatorname{Sym}(X)$, {prf:ref}`thm-lagrange`(2) gives the result.
 :::
 
-By {prf:ref}`prop-blocks-subgroups`(3) a transitive group of permutations of a set with a prime number of elements is primitive. So, if $p$ is a prime number, a transitive subgroup of
-$S_p$ that contains a transposition is equal to $S_p$. This is used to construct polynomials whose Galois group is a symmetric group.
+By {prf:ref}`prop-blocks-subgroups`(3) a transitive group of permutations of a set with a prime number of elements is primitive. So, if $p$ is a prime
+number, then a transitive subgroup of $S_p$ that contains a transposition is equal to $S_p$ by {prf:ref}`thm-jordan-primitive-cycle`(1). This is used
+to construct polynomials whose Galois group is a symmetric group.
 
 % history
 
@@ -319,6 +320,7 @@ least two elements (Definition 3.2 of {cite}`ChambertLoir2023`). On this page th
 one-point set is primitive as well. According to the same article,
 {prf:ref}`thm-jordan-primitive-cycle` follows from a theorem in Jordan's treatise of 1870 on
 primitive groups that contain a cycle of prime length (Section 5.2 of {cite}`ChambertLoir2023`).
+
 Burnside's book of 1897 contains a criterion for a set to be a block, the theorem that normal
 subgroups of primitive groups are transitive, and the simplicity of the alternating groups of
 degree different from $4$ (§§111, 128, and 130 of {cite}`Burnside1897`). Robinson attributes the
@@ -327,20 +329,18 @@ Galois (Section 3.2 of {cite}`Robinson1996`). Chambert-Loir points out that Galo
 that the smallest order of a simple group that is not of prime order is $5\cdot4\cdot3$, and did
 not say that this group is the alternating group $A_5$ (Section 2 of {cite}`ChambertLoir2023`).
 
-Iwasawa gave in 1941 a short proof that the projective special linear groups over a field are
-simple, except for two small cases. It uses the action on the points of the projective space,
-which is $2$-transitive, and an abelian normal subgroup of the stabiliser of a point
-(pp. 58–59 of {cite}`Iwasawa1941`). The general criterion in {prf:ref}`thm-iwasawa-criterion` is
-extracted from this proof; the paper itself does not state it (Sections 3 and 7.1 of
-{cite}`ChambertLoir2023`). Chambert-Loir applied it to the symmetric and alternating groups in the
+In 1941 Iwasawa gave a short proof that the projective special linear groups over a field are simple, except for
+two small cases. It uses the action on the points of the projective space, which is $2$-transitive, and an
+abelian normal subgroup of the stabiliser of a point (pp. 58–59 of {cite}`Iwasawa1941`). The general criterion in
+{prf:ref}`thm-iwasawa-criterion` is extracted from this proof; the paper itself does not state it (Sections 3 and
+7.1 of {cite}`ChambertLoir2023`). Chambert-Loir applied it to the symmetric and alternating groups in the
 formalisation of the simplicity of the alternating groups in the proof assistant Lean, and described this work in
-an article of 2023 {cite:p}`ChambertLoir2023`. There the primitivity of the action on the subsets
-with $k$ elements is derived from Jordan's theorem. For $k=2$ the article also has a direct proof,
-which it credits to Chenevier, and it mentions a direct proof of Rouquier for $k=3$ and $n\ge7$
-(Sections 4.2, 5.1, and 5.2 of {cite}`ChambertLoir2023`). The proof on this page extends the idea
-of the proof for $k=2$ to all $k$, with adjacent subsets in the place of pairs that have a common
-element. The other results on permutation groups follow the book of Robinson (Sections 3.2, 7.1,
-and 7.2 of {cite}`Robinson1996`).
+an article of 2023 {cite:p}`ChambertLoir2023`. There the primitivity of the action on the subsets with $k$
+elements is derived from Jordan's theorem. For $k=2$ the article also has a direct proof, which it credits to
+Chenevier, and it mentions a direct proof of Rouquier for $k=3$ and $n\ge7$ (Sections 4.2, 5.1, and 5.2 of
+{cite}`ChambertLoir2023`). The proof on this page extends the idea of the proof for $k=2$ to all $k$, with
+adjacent subsets in place of pairs that have a common element. The other results on permutation groups follow the
+book of Robinson (Sections 3.2, 7.1, and 7.2 of {cite}`Robinson1996`).
 
 % formalisation-note
 

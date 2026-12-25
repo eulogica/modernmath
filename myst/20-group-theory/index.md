@@ -6,8 +6,8 @@ description: "Group theory and geometric group theory, including profinite and h
 # Group theory and generalizations
 
 This area of [ModernMath](#sec-modernmath) is the area 20-XX of MSC2020, the
-Mathematics Subject Classification. Its pages treat group actions, finite groups with
-Sylow's theorems, solvable and nilpotent groups, simple alternating groups, automorphism groups of
+Mathematics Subject Classification. Its pages treat group actions, Sylow's theorems on
+finite groups, solvable and nilpotent groups, the simplicity of the alternating groups, automorphism groups of
 countable structures, profinite groups, groups acting on trees, and one-sided orders on
 groups, generators and relations, the geometric group theory of small cancellation, quasi-isometries,
 hyperbolic groups, word metrics, and growth, and the classification of finitely generated groups and of
@@ -42,7 +42,7 @@ commensurability, virtual isomorphism, and quasi-isometry. *20Kxx Abelian groups
 invariants and the types of the groups of rank one to the torsion-free groups of finite rank and
 the Borel completeness of torsion-free abelian groups.
 
-[](#sec-sylow-theorems) treats the finite case of Sylow's theorems for [profinite groups](#sec-profinite), and
+[](#sec-sylow-theorems) treats the finite case of Sylow's theorems for [profinite groups](#sec-profinite).
 [](#sec-automorphism-groups) continues the
 [non-Archimedean groups](#sec-non-archimedean) of the area
 [Topological groups, Lie groups](#sec-about-topological-groups), and
@@ -60,8 +60,8 @@ pages on classification rest on the
 [Mathematical logic and foundations](#sec-about-mathematical-logic).
 
 **Conventions.** In [](#sec-group-actions), [](#sec-sylow-theorems), [](#sec-solvable-groups), [](#sec-nilpotent-groups),
-and [](#sec-primitive-groups), groups are written multiplicatively, with identity $1$, they may be infinite unless a statement
-says that they are finite, they act from the left, and permutations are composed from right to left. Commutators are
+and [](#sec-primitive-groups), groups are written multiplicatively, with identity $1$, and they may be infinite unless a statement
+says that they are finite. They act from the left, and permutations are composed from right to left. Commutators are
 $[g,h]=ghg^{-1}h^{-1}$. On the pages about orders, groups are written
 multiplicatively, with identity $1$, except that abelian groups may be written
 additively. An order on a group $G$ is a strict total order $<$ of its
@@ -91,9 +91,9 @@ graphs are those of {prf:ref}`def-graph`, without loops and multiple edges.
 
 % history
 
-Burnside's book of 1897 is an early account of the theory of finite groups. It says that this theory may be said to date from the time of Cauchy,
-and that Galois introduced normal subgroups and the division of groups into simple and composite ones (Preface of {cite}`Burnside1897`). Sylow
-published his theorems on the subgroups of prime power order in 1872 {cite:p}`Sylow1872`, and Frattini introduced the subgroup that has his name in 1885 {cite:p}`Frattini1885`.
+Burnside's book of 1897 is an early account of the theory of finite groups. According to its preface, this theory may be said to date from the time of Cauchy,
+and Galois introduced normal subgroups and the division of groups into simple and composite ones (Preface of {cite}`Burnside1897`). Sylow
+published his theorems on the subgroups of prime power order in 1872 {cite:p}`Sylow1872`, and in 1885 Frattini introduced the subgroup that bears his name {cite:p}`Frattini1885`.
 The pages on these subjects follow the book of Robinson {cite:p}`Robinson1996`.
 
 Schreier and Ulam determined the normal subgroups of the group of all permutations of

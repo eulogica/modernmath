@@ -11,7 +11,7 @@ $$
 
 with integers $a$, $b$, and $c$. The matrices with $a=b=0$ form its centre, and the quotient by the centre is abelian.
 
-The page treats the two canonical central series of a group, the lower and the upper one. Then it shows that every proper subgroup of a nilpotent group is
+The page treats the two canonical central series of a group, the lower and the upper one. It then shows that every proper subgroup of a nilpotent group is
 smaller than its normaliser, and that this property characterises the nilpotent groups among the finite groups. The last part is about the Frattini
 subgroup, the intersection of all maximal subgroups. It consists of the elements that are superfluous in every generating set, and in a finite group it is
 nilpotent.
@@ -291,21 +291,22 @@ contains $G'$, so it is normal, and $G$ is nilpotent by {prf:ref}`thm-finite-nil
 
 % history
 
-The first theorems on this page were proved for groups of prime power order. Sylow showed in 1872
+By 1897 several results of this page were known for groups of prime power order. Sylow showed in 1872
 that such a group has a central element of prime order (p. 588 of {cite}`Sylow1872`). Burnside's
 book of 1897 applies this to the quotient by the centre and repeats it. In this way it constructs
 the upper central series of a group of prime power order (§53 of {cite}`Burnside1897`). It also
-shows that such a group has a series of normal subgroups that contains every possible order, and
-that every proper subgroup is smaller than its normaliser (§§54 and 55 of {cite}`Burnside1897`).
+shows that such a group has a series of normal subgroups in which every possible order occurs,
+and that every proper subgroup is smaller than its normaliser (§§54 and 55 of
+{cite}`Burnside1897`).
 
-Frattini introduced the subgroup that has his name in 1885. He considers the elements of a finite
-group that do not belong to any independent system of generators. He shows that they form a normal
-subgroup, that this subgroup is the intersection of the maximal subgroups, and that it has only
-one subgroup of order $p^a$ for the highest power $p^a$ of every prime number that divides its
-order {cite:p}`Frattini1885`. By {prf:ref}`thm-finite-nilpotent` the last property says that it is
-nilpotent. He calls the groups with this property after Capelli.
+In 1885 Frattini introduced the subgroup that bears his name. He considers the elements of a
+finite group that do not belong to any independent system of generators. He shows that they form a
+normal subgroup, that this subgroup is the intersection of the maximal subgroups, and that it has
+only one subgroup of order $p^a$ for the highest power $p^a$ of every prime number $p$ that
+divides its order {cite:p}`Frattini1885`. By {prf:ref}`thm-finite-nilpotent` the last property
+says that it is nilpotent. He names the groups with this property after Capelli.
 
-The page follows the book of Robinson. This book credits to Gaschütz a theorem that contains
+The page follows the book of Robinson, which credits to Gaschütz a theorem that contains
 {prf:ref}`thm-frattini-subgroup-nilpotent`(1) and (2), and to Wielandt the criterion in
 {prf:ref}`thm-frattini-subgroup-nilpotent`(3) (5.2.15 and 5.2.16 of {cite}`Robinson1996`). The
 statements on infinite groups are from the same book (Sections 1.6, 5.1, and 5.2 of
@@ -313,9 +314,9 @@ statements on infinite groups are from the same book (Sections 1.6, 5.1, and 5.2
 
 % formalisation-note
 
-Nilpotent groups were formalised in Mathlib by Kevin Buzzard, Ines Wright, and Joachim Breitner. There the lower central series begins with the index $0$, so the term
-$\gamma_{i+1}(G)$ of this page is the term with index $i$ there. The Frattini subgroup was formalised by Colva Roney-Dougal, Inna Capdeboscq, Susanna Fishel, and
-Kim Morrison.
+Nilpotent groups were formalised in Mathlib by Kevin Buzzard, Ines Wright, and Joachim Breitner. In Mathlib the lower central series begins with the index $0$, so the
+term $\gamma_{i+1}(G)$ of this page has the index $i$ there. The Frattini subgroup was formalised by Colva Roney-Dougal, Inna Capdeboscq, Susanna Fishel, and Kim
+Morrison.
 
 {prf:ref}`ex-nilpotent-groups`(2) was not found in Mathlib, but it is in Tau Ceti, for rings that need not be commutative, by the Tau Ceti contributors. It is in the
 folder `TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup`, in the files `Nilpotent.lean` and `Commutator.lean` of its folder

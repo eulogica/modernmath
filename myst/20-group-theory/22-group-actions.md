@@ -3,9 +3,9 @@
 
 A group acts on a set when each of its elements permutes the points of the set, and products in the group correspond to compositions of
 permutations. Such an action divides the set into orbits. The size of an orbit is the index of a subgroup, the stabiliser of a point of the
-orbit. For finite groups this fact makes it possible to prove theorems by counting. For example, the group of rotations of a cube moves
-every vertex to every other vertex, and the stabiliser of a vertex consists of the three rotations about a diagonal. So the group has
-$8\cdot3=24$ elements.
+orbit. For finite groups this fact makes it possible to prove theorems by counting. For example, the rotations of a cube can move any
+vertex to any other, and the stabiliser of a vertex consists of the three rotations about the diagonal through this vertex. So the group of
+rotations has $8\cdot3=24$ elements.
 
 Every group acts on itself by conjugation, and then the orbits are the conjugacy classes. Counting the elements of a finite group class by
 class gives the class equation, and counting pairs of commuting elements gives the number of classes. The last theorem of the page is
@@ -184,8 +184,8 @@ $1$. So the right-hand side is $|G|$ times the number of orbits.
 of $H$. The set $G/H$ has at least two elements. So by (2) some element of $G$ lies in no conjugate of $H$.
 :::
 
-Part (1) is often called *Burnside's lemma*, or the *Cauchy–Frobenius lemma*. It gives, for example, the number of colourings of
-the faces of a cube, if two colourings that differ by a rotation are not distinguished.
+Part (1) is often called *Burnside's lemma*, or the *Cauchy–Frobenius lemma*. It gives, for example, the number of colourings of the faces of a cube
+with a given number of colours, where two colourings that differ by a rotation are counted as one.
 
 :::{prf:definition} Conjugacy classes, centralisers, and normalisers
 :label: def-conjugacy-class
@@ -297,19 +297,20 @@ $(1\,3)(2\,4)$, and $(1\,4)(2\,3)$. These are the even permutations of $\{1,2,3,
 
 In the preface of his book of 1897 Burnside wrote that the theory of finite groups may be said to
 date from the time of Cauchy. He credited to Cauchy the theorem on elements of prime order, with a
-reference to a memoir of 1844 (Preface and §76 of {cite}`Burnside1897`). Sylow quoted this theorem
-as known at the beginning of his paper of 1872 (p. 584 of {cite}`Sylow1872`). Burnside derived it
-from the class equation together with the theorem of Sylow (§77 of {cite}`Burnside1897`). The
+reference to a memoir of 1844 (Preface and §76 of {cite}`Burnside1897`). At the beginning of his
+paper of 1872 Sylow quoted this theorem as known (p. 584 of {cite}`Sylow1872`). Burnside derived
+it from the class equation together with the theorem of Sylow (§77 of {cite}`Burnside1897`). The
 proof on this page, by cyclic permutations of a sequence, is the one in the book of Hungerford,
-which credits it to J. H. McKay. It shows more than the existence, namely that the number of
-solutions of $g^p=1$ is a multiple of $p$ (Chapter II, Theorem 5.2 of {cite}`Hungerford1980`).
+which credits it to J. H. McKay. It shows more than existence, namely that the number of solutions
+of $g^p=1$ is a multiple of $p$ (Chapter II, Theorem 5.2 of {cite}`Hungerford1980`).
 
-The formula for the number of orbits is in the first edition of Burnside's book, first for
-transitive groups and then in general (§118 of {cite}`Burnside1897`). Burnside says there that it
-is the first of a series of similar formulae that are due to Frobenius, and refers to a paper of
-Frobenius of 1887 (§119 of {cite}`Burnside1897`). So the usual name *Burnside's lemma* does not
-describe its origin. Erdős and Turán counted the commuting pairs in 1968, in a series of papers on
-the statistics of the symmetric groups (Theorem IV of {cite}`ErdosTuran1968`).
+The formula for the number of orbits ({prf:ref}`thm-orbit-counting`(1)) is in the first edition of
+Burnside's book, first for transitive groups and then in general (§118 of {cite}`Burnside1897`).
+Burnside says there that it is the first of a series of similar formulas that are due to
+Frobenius, and refers to a paper of Frobenius of 1887 (§119 of {cite}`Burnside1897`). So the usual
+name *Burnside's lemma* does not describe its origin. Erdős and Turán counted the commuting pairs
+({prf:ref}`thm-commuting-pairs`) in 1968, in a series of papers on the statistics of the symmetric
+groups (Theorem IV of {cite}`ErdosTuran1968`).
 
 The page follows the book of Robinson, where groups act from the right and cosets are right cosets
 (Sections 1.3 and 1.6 of {cite}`Robinson1996`). The book names {prf:ref}`thm-lagrange`(1) after
@@ -318,9 +319,9 @@ Lagrange, and the statement that every group is isomorphic to a group of permuta
 
 % formalisation-note
 
-Most statements of this page are in Mathlib. The class equation is due to Johan Commelin and Eric Rodriguez, and the bijections between orbits and
-cosets are due to Chris Hughes and Thomas Browning. The formulas in Mathlib measure the size of a set by a natural number that is $0$ for infinite
-sets. So the formulas with orders and indices have to be read with care when a group or an index is infinite.
+Most statements of this page are in Mathlib. The class equation was formalised by Johan Commelin and Eric Rodriguez, and the bijections between
+orbits and cosets by Chris Hughes and Thomas Browning. The formulas in Mathlib measure the size of a set by a natural number that is $0$ for
+infinite sets. So the formulas with orders and indices have to be read with care when a group or an index is infinite.
 
 Four results of this page were not found in Mathlib, but they are in Tau Ceti, by the Tau Ceti contributors. {prf:ref}`prop-transitive-actions-cosets`(3) is in
 the file `CosetRepresentation.lean` of the folder `TauCeti/Algebra/GroupAction`. The file

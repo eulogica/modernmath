@@ -1,14 +1,14 @@
 (sec-solvable-groups)=
 # Solvable groups and composition series
 
-A solvable group is a group that can be built from abelian groups by finitely many extensions. This means that the group has a finite chain of
-subgroups, each normal in the next one, such that all the quotients of consecutive terms are abelian. The name comes from the theory of equations: a
-polynomial equation over a field of characteristic $0$ is solvable by radicals if and only if its Galois group is a solvable group. The symmetric
-group $S_4$ is solvable, and $S_5$ is not ({prf:ref}`cor-symmetric-group-solvable`).
+A solvable group is a group that can be built from abelian groups by finitely many extensions. This means that there is a finite chain of subgroups
+from the trivial subgroup to the whole group in which every term is normal in the next one and all quotients of consecutive terms are abelian. The
+name comes from the theory of equations: a polynomial equation over a field of characteristic $0$ is solvable by radicals if and only if its Galois
+group is a solvable group. The symmetric group $S_4$ is solvable, and $S_5$ is not ({prf:ref}`cor-symmetric-group-solvable`).
 
-Every finite group has a chain of subgroups of the same kind whose quotients are simple groups. It is called a composition series. The
-Jordan–Hölder theorem says that two composition series of a group have the same quotients, up to isomorphism and order. So the simple groups that
-occur are invariants of the group. A finite group is solvable if and only if all of them are cyclic of prime order.
+A chain of the same form with simple groups as quotients is called a composition series, and every finite group has one. The Jordan–Hölder
+theorem says that any two composition series of a group have the same quotients, up to isomorphism and order. So the simple groups that occur
+are invariants of the group. A finite group is solvable if and only if all of them are cyclic of prime order.
 
 This page contains the following statements.
 
@@ -22,7 +22,7 @@ This page contains the following statements.
 * {prf:ref}`thm-schreier-refinement`: Schreier's refinement theorem.
 * {prf:ref}`thm-jordan-holder-groups`: the Jordan–Hölder theorem for groups.
 * {prf:ref}`thm-solvable-composition-factors`: the composition factors of a solvable group.
-* {prf:ref}`ex-solvable-groups`: series of $S_4$, of groups of order $4$, and of infinite solvable groups.
+* {prf:ref}`ex-solvable-groups`: the series of $S_4$, the groups of order $4$, the group $\mathbb Z$, and the group of the maps $x\mapsto ax+b$ of a field.
 
 Groups are written multiplicatively with identity $1$, and the trivial subgroup is also denoted by $1$. Groups may be infinite, unless a statement
 says that they are finite. For elements $g$ and $h$ of a group let $[g,h]=ghg^{-1}h^{-1}$. For subgroups $H$ and $K$ let $[H,K]$ be the subgroup that
@@ -118,7 +118,7 @@ $M$ the group $MN$ is solvable and normal, so $MN=N$ and $M\subseteq N$.
 every subgroup $H\ne1$. Since $G$ is finite, there is $n$ with $G^{(n+1)}=G^{(n)}$. The subgroup $H=G^{(n)}$ satisfies $H'=H$, so $H=1$.
 :::
 
-The proof of (4) uses only that every descending sequence of subgroups of $G$ is eventually constant.
+The proof of {prf:ref}`thm-solvable-extensions`(4) uses only that every descending sequence of subgroups of $G$ is eventually constant.
 
 :::{prf:definition} Subnormal series and composition series
 :label: def-composition-series
@@ -290,27 +290,28 @@ which must be $p$. Now apply (2).
 
 % history
 
-Galois introduced normal subgroups and the division of groups into simple and composite ones, and
-showed that to every polynomial equation there corresponds a finite group on which the properties
-of the equation depend. This is how Burnside described the origin of the theory in 1897 (Preface
-of {cite}`Burnside1897`). Sylow showed in 1872 that an equation is solvable by radicals if the
-order of its group is a power of a prime number (p. 589 of {cite}`Sylow1872`).
+In 1897 Burnside described the origin of the theory as follows: Galois introduced normal
+subgroups and the division of groups into simple and composite ones, and showed that to every
+polynomial equation there corresponds a finite group on which the properties of the equation
+depend (Preface of {cite}`Burnside1897`). Sylow showed in 1872 that an equation is solvable by
+radicals if the order of its group is a power of a prime number (p. 589 of {cite}`Sylow1872`).
 
 Burnside's book defines the composition series of a finite group, and calls a group soluble if the
 orders of its composition factors are prime numbers (§§89 and 99 of {cite}`Burnside1897`).
-According to it, Jordan proved in 1870 that the orders of the composition factors do not depend on
-the series, and Hölder proved some years later, in 1889, that the factors themselves do not depend
-on it (§§89 and 90 of {cite}`Burnside1897`). The proof in that book goes by induction on the
-order. The proof on this page is the later one, by refinements of two arbitrary series. It is
-taken from the book of Robinson, where the refinement theorem has the name of Schreier and the
-lemma that of Zassenhaus (Section 3.1 of {cite}`Robinson1996`). The properties of the derived
-series and of solvable groups are also taken from that book (Section 5.1 of {cite}`Robinson1996`).
+According to this book, Jordan proved in 1870 that the orders of the composition factors do not
+depend on the series, and Hölder proved in 1889 that the factors themselves do not depend on it
+(§§89 and 90 of {cite}`Burnside1897`). Burnside's proof goes by induction on the order of the
+group. The proof on this page is the later one, by refinements of two arbitrary series. It is
+taken from the book of Robinson, where {prf:ref}`thm-schreier-refinement` is named after Schreier
+and {prf:ref}`lem-zassenhaus` after Zassenhaus (Section 3.1 of {cite}`Robinson1996`). The
+properties of the derived series and of solvable groups are also taken from that book (Section 5.1
+of {cite}`Robinson1996`).
 
 % formalisation-note
 
-The derived series and solvable groups were formalised in Mathlib by Jordan Brown, Thomas Browning, and Patrick Lutz. Chris Hughes formalised there the theorem of
-Jordan and Hölder in the more general setting of lattices with a notion of isomorphic intervals. It applies to the submodules of a module and to the subgroups of a
-commutative group.
+The derived series and solvable groups were formalised in Mathlib by Jordan Brown, Thomas Browning, and Patrick Lutz. Chris Hughes formalised the Jordan–Hölder
+theorem there in the more general setting of lattices with a notion of isomorphic intervals. This version applies to the submodules of a module and to the
+subgroups of a commutative group.
 
 For the composition series of an arbitrary group the theorem was not found in Mathlib, but it is in Tau Ceti, in the file `JordanHolder.lean` of the folder
 `TauCeti/GroupTheory/CompositionSeries`. It is derived there from the theorem on lattices. The files `Basic.lean` and `Refinement.lean` of the same
