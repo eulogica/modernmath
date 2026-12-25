@@ -48237,10 +48237,16 @@
     "Matrix.SpecialLinearGroup.smul_I_eq_I_iff",
     "TauCeti.UpperHalfPlane.eq_geodesicBetween_of_geodesicLine_eq",
     "UpperHalfPlane.discCoordinate",
+    "TauCeti.UpperHalfPlane.ConvexPolygon",
+    "TauCeti.UpperHalfPlane.ConvexPolygon.interiorAngle",
     "TauCeti.UpperHalfPlane.rightHalfPlane",
     "TauCeti.UpperHalfPlane.ConvexPolygon.sum_interiorAngle_lt",
+    "TauCeti.UpperHalfPlane.ConvexPolygon.volume_carrier",
+    "TauCeti.UpperHalfPlane.ConvexPolygon.vertex_injective",
     "TauCeti.UpperHalfPlane.volume_idealRegionAbove",
     "TauCeti.UpperHalfPlane.volume_idealRegion",
+    "TauCeti.UpperHalfPlane.ConvexPolygon.carrier",
+    "TauCeti.UpperHalfPlane.ConvexPolygon.isClosed_carrier",
     "TauCeti.UpperHalfPlane.disjoint_rightHalfPlane_leftHalfPlane",
     "UpperHalfPlane.triangle_def",
     "UpperHalfPlane.triangle",
@@ -48256,6 +48262,11 @@
     "TauCeti.UpperHalfPlane.volume_triangle",
     "TauCeti.UpperHalfPlane.interiorAngle_smul",
     "TauCeti.UpperHalfPlane.mem_range_geodesicLine_geodesicBetween_iff_of_re_ne",
+    "TauCeti.UpperHalfPlane.ConvexPolygon.exists_eq_toConvexPolygon",
+    "TauCeti.UpperHalfPlane.ConvexPolygon.nonempty_interior_carrier",
+    "TauCeti.UpperHalfPlane.ConvexPolygon.interior_carrier",
+    "TauCeti.UpperHalfPlane.extGeodesicSegment",
+    "TauCeti.UpperHalfPlane.ConvexPolygon.side",
     "TauCeti.UpperHalfPlane.range_geodesicLine_eq_of_mem"
    ]
   },
@@ -49421,6 +49432,7 @@
     "HAdd.hAdd"
    ],
    "uses_linked": [
+    "TauCeti.UpperHalfPlane.ConvexPolygon.volume_carrier",
     "TauCeti.UpperHalfPlane.geodesicLine",
     "TauCeti.UpperHalfPlane.exists_geodesicLine_zero_eq_and_dist_eq",
     "TauCeti.UpperHalfPlane.isometry_geodesicLine",
@@ -49431,8 +49443,13 @@
     "Matrix.SpecialLinearGroup.smul_I_eq_I_iff",
     "TauCeti.UpperHalfPlane.mem_range_geodesicLine_iff",
     "TauCeti.UpperHalfPlane.range_geodesicLine",
+    "TauCeti.UpperHalfPlane.ConvexPolygon.interiorAngle",
+    "TauCeti.UpperHalfPlane.ConvexPolygon",
+    "TauCeti.UpperHalfPlane.ConvexPolygon.vertex_injective",
     "TauCeti.UpperHalfPlane.volume_idealRegionAbove",
     "TauCeti.UpperHalfPlane.volume_idealRegion",
+    "TauCeti.UpperHalfPlane.ConvexPolygon.carrier",
+    "TauCeti.UpperHalfPlane.ConvexPolygon.isClosed_carrier",
     "TauCeti.UpperHalfPlane.disjoint_rightHalfPlane_leftHalfPlane",
     "TauCeti.UpperHalfPlane.rightHalfPlane",
     "UpperHalfPlane.triangle_def",
@@ -49449,6 +49466,11 @@
     "TauCeti.UpperHalfPlane.volume_triangle",
     "TauCeti.UpperHalfPlane.interiorAngle_smul",
     "TauCeti.UpperHalfPlane.mem_range_geodesicLine_geodesicBetween_iff_of_re_ne",
+    "TauCeti.UpperHalfPlane.ConvexPolygon.exists_eq_toConvexPolygon",
+    "TauCeti.UpperHalfPlane.ConvexPolygon.nonempty_interior_carrier",
+    "TauCeti.UpperHalfPlane.ConvexPolygon.interior_carrier",
+    "TauCeti.UpperHalfPlane.extGeodesicSegment",
+    "TauCeti.UpperHalfPlane.ConvexPolygon.side",
     "TauCeti.UpperHalfPlane.range_geodesicLine_eq_of_mem"
    ]
   },
@@ -53359,7 +53381,14 @@
     "TauCeti.UpperHalfPlane.norm_curveVelocity_geodesicLine"
    ],
    "uses_linked": [
-    "TauCeti.UpperHalfPlane.geodesicLine"
+    "TauCeti.UpperHalfPlane.geodesicLine",
+    "UpperHalfPlane.poincareRiemannianMetric_inner",
+    "Bundle.ContMDiffRiemannianMetric.rescale_inner",
+    "Bundle.ContMDiffRiemannianMetric.rescale",
+    "TauCeti.UpperHalfPlane.poincareRiemannianMetric",
+    "TauCeti.RiemannianIsometry",
+    "TauCeti.RiemannianIsometry.trans",
+    "TauCeti.RiemannianIsometry.symm"
    ]
   },
   "TauCeti.UpperHalfPlane.pglEquivIsometryEquiv": {
@@ -104756,6 +104785,14 @@
    "uses_linked": [
     "TauCeti.UpperHalfPlane.pathELength_geodesicLine",
     "TauCeti.UpperHalfPlane.geodesicLine",
+    "UpperHalfPlane.poincareRiemannianMetric_inner",
+    "Bundle.ContMDiffRiemannianMetric.rescale_inner",
+    "Bundle.ContMDiffRiemannianMetric.rescale",
+    "TauCeti.UpperHalfPlane.poincareRiemannianMetric",
+    "TauCeti.RiemannianIsometry",
+    "TauCeti.RiemannianIsometry.trans",
+    "TauCeti.RiemannianIsometry.symm",
+    "TauCeti.RiemannianIsometry.riemannianEDist_eq",
     "TauCeti.UpperHalfPlane.exists_geodesicLine_zero_eq_and_dist_eq",
     "TauCeti.UpperHalfPlane.isometry_geodesicLine"
    ]
