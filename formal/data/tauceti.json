@@ -1259,6 +1259,14 @@
    "start": 284,
    "kind": "theorem"
   },
+  "TauCeti.HasWeakFDerivOn.differenceQuotient": {
+   "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Translation/Basic.lean",
+   "module": "TauCeti.Analysis.Sobolev.WeakDeriv.Translation.Basic",
+   "line": 115,
+   "end": 120,
+   "start": 112,
+   "kind": "theorem"
+  },
   "TauCeti.HasWeakFDerivOn.fderiv_convolution_right": {
    "file": "TauCeti/Analysis/Sobolev/Mollification/Basic.lean",
    "module": "TauCeti.Analysis.Sobolev.Mollification.Basic",
@@ -1481,6 +1489,14 @@
    "line": 479,
    "end": 495,
    "start": 471,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.UniformlyEllipticOn.exists_value_eq_value_restrictL_of_wkp_top": {
+   "file": "TauCeti/Analysis/PDE/Regularity/Interior/SobolevCoefficients.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.Interior.SobolevCoefficients",
+   "line": 677,
+   "end": 702,
+   "start": 663,
    "kind": "theorem"
   },
   "TauCeti.PDE.UniformlyEllipticOn.garding_energyFormH1_self_of_mass_lower_bound": {
@@ -2339,14 +2355,6 @@
    "start": 272,
    "kind": "theorem"
   },
-  "TauCeti.W1p.gradient_differenceQuotient_ae": {
-   "file": "TauCeti/Analysis/Sobolev/W1p/DifferenceQuotient.lean",
-   "module": "TauCeti.Analysis.Sobolev.W1p.DifferenceQuotient",
-   "line": 116,
-   "end": 129,
-   "start": 114,
-   "kind": "theorem"
-  },
   "TauCeti.W1p.gradient_extendByReflectionL_ae": {
    "file": "TauCeti/Analysis/Sobolev/Trace/Extension.lean",
    "module": "TauCeti.Analysis.Sobolev.Trace.Extension",
@@ -2915,6 +2923,14 @@
    "start": 299,
    "kind": "theorem"
   },
+  "TauCeti.Wkp.exists_contDiffOn_closure_ae_eq_of_forall_wkp_of_contDiff_graph": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/SmoothClosure.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.SmoothClosure",
+   "line": 34,
+   "end": 91,
+   "start": 32,
+   "kind": "theorem"
+  },
   "TauCeti.Wkp.exists_contDiffOn_holderOnWith_iteratedFDeriv_of_isLipschitzDomainWith_image": {
    "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Wkp/ContDiff.lean",
    "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Wkp.ContDiff",
@@ -3057,6 +3073,14 @@
    "line": 145,
    "end": 161,
    "start": 140,
+   "kind": "theorem"
+  },
+  "TauCeti.Wkp.hasWeakLineDerivOn_value_mul_top": {
+   "file": "TauCeti/Analysis/Sobolev/Wkp/InfinityMultiplication.lean",
+   "module": "TauCeti.Analysis.Sobolev.Wkp.InfinityMultiplication",
+   "line": 102,
+   "end": 121,
+   "start": 100,
    "kind": "theorem"
   },
   "TauCeti.Wkp.instCompleteSpace": {
@@ -3218,6 +3242,14 @@
    "end": 104,
    "start": 96,
    "kind": "def"
+  },
+  "TauCeti.Wkp.seminorm_le_pow_mul_sum_choose_mul_of_value_ae_eq_mul": {
+   "file": "TauCeti/Analysis/Sobolev/Wkp/InfinityMultiplication.lean",
+   "module": "TauCeti.Analysis.Sobolev.Wkp.InfinityMultiplication",
+   "line": 251,
+   "end": 265,
+   "start": 238,
+   "kind": "theorem"
   },
   "TauCeti.Wkp.seminorm_top_eq_zero_iff": {
    "file": "TauCeti/Analysis/Sobolev/Wkp/Polynomial.lean",
@@ -3483,6 +3515,14 @@
    "start": 223,
    "kind": "theorem"
   },
+  "TauCeti.eq_zero_of_trace_iteratedGradient_eq_zero_of_hasC11GraphBoundary": {
+   "file": "TauCeti/Analysis/PDE/Regularity/Hessian/Dirichlet/Existence.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.Hessian.Dirichlet.Existence",
+   "line": 450,
+   "end": 475,
+   "start": 444,
+   "kind": "theorem"
+  },
   "TauCeti.exists_contDiffOn_ae_eq_of_forall_wkp": {
    "file": "TauCeti/Analysis/Sobolev/Wkp/ContDiffRepresentative.lean",
    "module": "TauCeti.Analysis.Sobolev.Wkp.ContDiffRepresentative",
@@ -3499,12 +3539,28 @@
    "start": 59,
    "kind": "theorem"
   },
+  "TauCeti.exists_firstOrder_mem_w1p0Submodule_and_trace_iteratedGradient_ae_eq_of_hasC11GraphBoundary": {
+   "file": "TauCeti/Analysis/PDE/Regularity/Hessian/Dirichlet/Existence.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.Hessian.Dirichlet.Existence",
+   "line": 429,
+   "end": 442,
+   "start": 423,
+   "kind": "theorem"
+  },
   "TauCeti.exists_hasWeakLineDerivOn_and_norm_le_of_tendsto": {
    "file": "TauCeti/Analysis/Sobolev/WeakDeriv/WeakLimit.lean",
    "module": "TauCeti.Analysis.Sobolev.WeakDeriv.WeakLimit",
    "line": 135,
    "end": 162,
    "start": 130,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_isChangeOfVariables_normalHalfSpace_of_contDiff": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Flattening.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Flattening",
+   "line": 349,
+   "end": 362,
+   "start": 340,
    "kind": "theorem"
   },
   "TauCeti.exists_isMinOn_of_isSeqClosed_of_isBounded_sublevel": {

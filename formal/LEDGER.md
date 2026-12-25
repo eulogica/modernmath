@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 9589 | 532 | 0 | 10121 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 9589 | 539 | 0 | 10128 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -9876,6 +9876,7 @@ group.
 | `TauCeti.HasWeakFDerivOn.const_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Basic.lean`, line 453 | `prop:weak-derivative-properties` | Tau Ceti |  |
 | `TauCeti.HasWeakFDerivOn.contDiffOn_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Leibniz.lean`, line 193 | `prop:weak-derivative-properties` | Tau Ceti |  |
 | `TauCeti.HasWeakFDerivOn.contDiff_comp_of_lipschitzWith` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/ChainRule.lean`, line 288 | `lem:weak-chain-rule` | Tau Ceti |  |
+| `TauCeti.HasWeakFDerivOn.differenceQuotient` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Translation/Basic.lean`, line 115 | `prop:difference-quotient-rules` | Tau Ceti |  |
 | `TauCeti.HasWeakFDerivOn.fderiv_convolution_right` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Mollification/Basic.lean`, line 156 | `prop:weak-derivative-properties` | Tau Ceti |  |
 | `TauCeti.HasWeakFDerivOn.mono` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Basic.lean`, line 360 | `prop:weak-derivative-properties` | Tau Ceti |  |
 | `TauCeti.HasWeakIteratedLineDerivOn` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/WeakDeriv/Iterated.lean`, line 100 | `def:weak-derivative-higher-order` | Tau Ceti |  |
@@ -9904,6 +9905,7 @@ group.
 | `TauCeti.PDE.UniformlyEllipticOn.exists_value_eq_value_of_contDiff_graph` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Regularity/CurvedBoundary.lean`, line 781 | `thm:global-regularity` | Tau Ceti |  |
 | `TauCeti.PDE.UniformlyEllipticOn.exists_value_eq_value_restrictL_and_seminorm_le_of_thickening` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Regularity/Interior/HigherOrderEstimate.lean`, line 703 | `thm:interior-higher-regularity` | Tau Ceti |  |
 | `TauCeti.PDE.UniformlyEllipticOn.exists_value_eq_value_restrictL_of_halfSpace` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Regularity/FlatBoundary.lean`, line 479 | `thm:flat-boundary-regularity` | Tau Ceti |  |
+| `TauCeti.PDE.UniformlyEllipticOn.exists_value_eq_value_restrictL_of_wkp_top` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Regularity/Interior/SobolevCoefficients.lean`, line 677 | `thm:interior-higher-regularity` | Tau Ceti |  |
 | `TauCeti.PDE.UniformlyEllipticOn.garding_energyFormH1_self_of_mass_lower_bound` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/EnergyForm/Garding.lean`, line 195 | `prop:elliptic-form-estimates` | Tau Ceti |  |
 | `TauCeti.PDE.UniformlyEllipticOn.isCoercive_energyFormH1L0_of_mass_lower_bound` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/DirichletProblem.lean`, line 875 | `prop:elliptic-form-estimates` | Tau Ceti |  |
 | `TauCeti.PDE.UniformlyEllipticOn.mul_norm_sq_le_energyFormH1_self_of_subset_slab` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/EnergyForm/Poincare.lean`, line 73 | `prop:elliptic-form-estimates` | Tau Ceti |  |
@@ -10011,7 +10013,6 @@ group.
 | `TauCeti.W1p.frontierTraceOfIsLipschitzDomain_ae_eq_zero_of_mem_w1pVanishingOnSubmodule` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/BoundaryPart.lean`, line 475 | `prop:sobolev-partial-boundary` | Tau Ceti |  |
 | `TauCeti.W1p.frontierTraceOfIsLipschitzDomain_contDiffSMul_ae` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Trace/Intrinsic.lean`, line 327 | `prop:trace-properties` | Tau Ceti |  |
 | `TauCeti.W1p.gradient_compGraphFlatteningEquivL_ae` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/Shear.lean`, line 275 | `lem:graph-flattening` | Tau Ceti |  |
-| `TauCeti.W1p.gradient_differenceQuotient_ae` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/DifferenceQuotient.lean`, line 116 | `prop:difference-quotient-rules` | Tau Ceti |  |
 | `TauCeti.W1p.gradient_extendByReflectionL_ae` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Trace/Extension.lean`, line 259 | `lem:reflection-extension` | Tau Ceti |  |
 | `TauCeti.W1p.gradient_localizeL_ae` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/W1p/Localization.lean`, line 127 | `lem:local-extension-by-zero` | Tau Ceti |  |
 | `TauCeti.W1p.halfSpaceTrace` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/Trace/Extension.lean`, line 330 | `thm:half-space-trace` | Tau Ceti |  |
@@ -10083,6 +10084,7 @@ group.
 | `TauCeti.Wkp.exists_contDiffOn_ae_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/ContDiffRepresentative.lean`, line 155 | `prop:sobolev-interior-continuity` | Tau Ceti |  |
 | `TauCeti.Wkp.exists_contDiffOn_ae_eq_of_finrank_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/ContDiffRepresentative.lean`, line 172 | `prop:sobolev-interior-continuity` | Tau Ceti |  |
 | `TauCeti.Wkp.exists_contDiffOn_approximation` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/MeyersSerrin.lean`, line 303 | `thm:meyers-serrin` | Tau Ceti |  |
+| `TauCeti.Wkp.exists_contDiffOn_closure_ae_eq_of_forall_wkp_of_contDiff_graph` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/SmoothClosure.lean`, line 34 | `cor:smooth-up-to-boundary` | Tau Ceti |  |
 | `TauCeti.Wkp.exists_contDiffOn_holderOnWith_iteratedFDeriv_of_isLipschitzDomainWith_image` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Wkp/ContDiff.lean`, line 67 | `thm:sobolev-embeddings-higher-order` | Tau Ceti |  |
 | `TauCeti.Wkp.exists_eLpNorm_value_le_mul_enorm_iteratedGradient_of_mem_wkp0Submodule` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/SobolevEmbedding.lean`, line 172 | `thm:sobolev-inequality-higher-order` | Tau Ceti |  |
 | `TauCeti.Wkp.exists_eLpNorm_value_le_mul_enorm_iteratedGradient_top` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/SobolevEmbedding.lean`, line 222 | `thm:sobolev-inequality-higher-order` | Tau Ceti |  |
@@ -10101,6 +10103,7 @@ group.
 | `TauCeti.Wkp.exists_value_ae_eq_mul_top` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/InfinityMultiplication.lean`, line 147 | `prop:bounded-derivative-multiplication` | Tau Ceti |  |
 | `TauCeti.Wkp.exists_value_eq_iff_forall_exists_hasWeakLineDerivOn` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/LineDeriv/Basic.lean`, line 577 | `prop:sobolev-higher-order-recursion` | Tau Ceti |  |
 | `TauCeti.Wkp.exists_w1pEmbeddingL_of_isLipschitzDomainWith` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Wkp/Embedding.lean`, line 145 | `thm:sobolev-embeddings-higher-order` | Tau Ceti |  |
+| `TauCeti.Wkp.hasWeakLineDerivOn_value_mul_top` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/InfinityMultiplication.lean`, line 102 | `prop:bounded-derivative-multiplication` | Tau Ceti |  |
 | `TauCeti.Wkp.instCompleteSpace` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/Basic.lean`, line 191 | `thm:sobolev-higher-order-banach` | Tau Ceti |  |
 | `TauCeti.Wkp.instSecondCountableTopology` | Tau Ceti | instance | `TauCeti/Analysis/Sobolev/Wkp/Basic.lean`, line 199 | `thm:sobolev-higher-order-banach` | Tau Ceti |  |
 | `TauCeti.Wkp.isCompactOperator_lowerOrderL_of_isLipschitzDomainWith` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Wkp/RellichKondrachov.lean`, line 64 | `thm:compact-embeddings-higher-order` | Tau Ceti |  |
@@ -10121,6 +10124,7 @@ group.
 | `TauCeti.Wkp.not_dense_contDiffOn_representatives_top` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/Nonseparable.lean`, line 383 | `prop:sobolev-infinity-not-separable` | Tau Ceti |  |
 | `TauCeti.Wkp.not_separableSpace_top` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/Nonseparable.lean`, line 344 | `prop:sobolev-infinity-not-separable` | Tau Ceti |  |
 | `TauCeti.Wkp.seminorm` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/Wkp/Seminorm.lean`, line 99 | `def:sobolev-space-higher-order` | Tau Ceti |  |
+| `TauCeti.Wkp.seminorm_le_pow_mul_sum_choose_mul_of_value_ae_eq_mul` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/InfinityMultiplication.lean`, line 251 | `prop:bounded-derivative-multiplication` | Tau Ceti |  |
 | `TauCeti.Wkp.seminorm_top_eq_zero_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/Polynomial.lean`, line 181 | `prop:vanishing-higher-derivatives` | Tau Ceti |  |
 | `TauCeti.Wkp.tendsto_iteratedFDeriv_toZeroAtInftyOne` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/CriticalEmbedding.lean`, line 331 | `thm:critical-embedding-order-n` | Tau Ceti |  |
 | `TauCeti.Wkp.toBesselPotentialSpace` | Tau Ceti | def | `TauCeti/Analysis/Sobolev/BesselPotential/NormEquivalence/Basic.lean`, line 157 | `thm:bessel-potential-integer-order` | Tau Ceti |  |
@@ -10154,9 +10158,12 @@ group.
 | `TauCeti.enorm_le_lintegral_enorm_fderiv_mul_enorm_sub_rpow` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Poincare/Potential.lean`, line 267 | `lem:potential-representation` | Tau Ceti |  |
 | `TauCeti.enorm_sub_setAverage_le_of_convex` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Poincare/Potential.lean`, line 252 | `lem:potential-mean-value` | Tau Ceti |  |
 | `TauCeti.enorm_sub_setAverage_le_of_starConvex` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Poincare/Potential.lean`, line 228 | `lem:potential-mean-value` | Tau Ceti |  |
+| `TauCeti.eq_zero_of_trace_iteratedGradient_eq_zero_of_hasC11GraphBoundary` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Regularity/Hessian/Dirichlet/Existence.lean`, line 450 | `cor:poisson-regularity` | Tau Ceti |  |
 | `TauCeti.exists_contDiffOn_ae_eq_of_forall_wkp` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/ContDiffRepresentative.lean`, line 184 | `prop:sobolev-interior-continuity` | Tau Ceti |  |
 | `TauCeti.exists_eLpNorm_le_mul_eLpNorm_rpow_mul_eLpNorm_rpow_of_hasWeakFDerivOn` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/GagliardoNirenberg/Holder.lean`, line 73 | `thm:gagliardo-nirenberg-interpolation` | Tau Ceti |  |
+| `TauCeti.exists_firstOrder_mem_w1p0Submodule_and_trace_iteratedGradient_ae_eq_of_hasC11GraphBoundary` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Regularity/Hessian/Dirichlet/Existence.lean`, line 429 | `cor:poisson-regularity` | Tau Ceti |  |
 | `TauCeti.exists_hasWeakLineDerivOn_and_norm_le_of_tendsto` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/WeakLimit.lean`, line 135 | `prop:sobolev-weak-limits` | Tau Ceti |  |
+| `TauCeti.exists_isChangeOfVariables_normalHalfSpace_of_contDiff` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Flattening.lean`, line 349 | `lem:smooth-boundary-flattening` | Tau Ceti |  |
 | `TauCeti.exists_isMinOn_of_isSeqClosed_of_isBounded_sublevel` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/MinimizingSequence.lean`, line 282 | `thm:minimising-sequences` | Tau Ceti |  |
 | `TauCeti.exists_isMinOn_of_weak_closed` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/DirectMethod.lean`, line 92 | `thm:direct-method` | Tau Ceti |  |
 | `TauCeti.exists_isMinOn_of_weak_closed_of_isBounded_sublevel` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/DirectMethod.lean`, line 73 | `thm:direct-method` | Tau Ceti |  |

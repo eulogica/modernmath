@@ -197,7 +197,7 @@ Let $\omega\Subset\Omega$ be a non-empty open set, and let $\omega'\Subset\Omega
 
 For a classical solution finitely many derivatives of the data are enough. If $a_{ij}\in W^{k+1,\infty}(\Omega)$, $b_i,c\in W^{k,\infty}(\Omega)$, and $f\in H^k(\Omega)$ for an integer $k>n/2$, then $u\in H^{k+2}(\omega)$ for all open sets $\omega\Subset\Omega$, and $u$ is equal almost everywhere to a twice continuously differentiable function on $\Omega$ ({prf:ref}`prop-sobolev-interior-continuity`).
 
-By {prf:ref}`thm-interior-h2-regularity` the function in {prf:ref}`cor-smooth-weak-solutions` satisfies the equation at every point of $\Omega$. In particular, if $u\in H^1(\Omega)$ satisfies $\int_\Omega\nabla u\cdot\nabla\varphi\,dx=0$ for all test functions $\varphi$ on $\Omega$, then $u$ is equal almost everywhere to an infinitely differentiable function with $\Delta u=0$ on $\Omega$. So the weak solutions of the Laplace equation that Dirichlet's principle
+The function in {prf:ref}`cor-smooth-weak-solutions` satisfies the equation at every point of $\Omega$ ({prf:ref}`prop-weak-classical-solutions`(2)). In particular, if $u\in H^1(\Omega)$ satisfies $\int_\Omega\nabla u\cdot\nabla\varphi\,dx=0$ for all test functions $\varphi$ on $\Omega$, then $u$ is equal almost everywhere to an infinitely differentiable function with $\Delta u=0$ on $\Omega$. So the weak solutions of the Laplace equation that Dirichlet's principle
 gives ({prf:ref}`thm-dirichlet-principle`) are harmonic functions in the classical sense.
 
 :::{prf:example} A coefficient with a jump
@@ -211,10 +211,11 @@ Otherwise $u'$ would have a weak derivative on $\omega$. This would vanish almos
 
 Gilbarg and Trudinger name Friedrichs, Browder, Lax, and Nirenberg among the authors who proved
 the differentiability of higher order for weak solutions {cite:p}`GilbargTrudinger2001`. In
-lectures of 1959 Nirenberg gave a self-contained proof of a result that he calls well known: the
-weak solutions of elliptic equations of any order with infinitely differentiable coefficients and
-right-hand side are infinitely differentiable. His proof uses difference quotients of periodic
-functions, and he says that it is based essentially on a proof of Lax {cite:p}`Nirenberg1959`.
+lectures given in 1958 and published in 1959 Nirenberg gave a self-contained proof of a result
+that he calls well known: the weak solutions of elliptic equations of any order with infinitely
+differentiable coefficients and right-hand side are infinitely differentiable. His proof uses
+difference quotients of periodic functions, and he says that it is based essentially on a proof of
+Lax {cite:p}`Nirenberg1959`.
 
 The theorems on this page and the order of the proof are those of the book of Gilbarg and
 Trudinger. They treat operators with a further term $\operatorname{div}(bu)$, they state the

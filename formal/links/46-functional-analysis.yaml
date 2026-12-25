@@ -4395,19 +4395,20 @@ def:difference-quotient:
     source: tauceti
     match: definition
     note: >-
-      For functions in W¹ᵖ(Ω), any direction, and a step for which the
-      translation maps Ω into itself, as an element of W¹ᵖ(Ω). The theorems on
-      other sets write the quotient out.
+      For functions in W¹ᵖ(Ω), any direction w, and an open set V such that V
+      and V + tw are contained in Ω, as an element of W¹ᵖ(V). The theorems on
+      functions without weak derivatives write the quotient out.
     checked: 2026-12-25
 
 prop:difference-quotient-rules:
-  - decl: [TauCeti.integral_smul_inv_smul_sub_eq, TauCeti.W1p.gradient_differenceQuotient_ae]
+  - decl: [TauCeti.integral_smul_inv_smul_sub_eq, TauCeti.HasWeakFDerivOn.differenceQuotient]
     source: tauceti
     match: partial
     note: >-
       The first one is item (2) on the whole space, for a locally integrable
       function and a continuous function φ with compact support. The second
-      one is item (3) for the weak gradient.
+      one is item (3), for functions that have all weak derivatives of first
+      order.
     checked: 2026-12-25
 
 lem:weak-derivative-increments:
@@ -4465,11 +4466,13 @@ ex:difference-quotients-l1:
     checked: 2026-12-25
 
 prop:bounded-derivative-multiplication:
-  - decl: [TauCeti.HasWeakLineDerivOn.exists_norm_le_lipschitzOnWith_smul, TauCeti.Wkp.exists_value_ae_eq_mul_top]
+  - decl: [TauCeti.HasWeakLineDerivOn.exists_norm_le_lipschitzOnWith_smul, TauCeti.Wkp.hasWeakLineDerivOn_value_mul_top, TauCeti.Wkp.exists_value_ae_eq_mul_top, TauCeti.Wkp.seminorm_le_pow_mul_sum_choose_mul_of_value_ae_eq_mul]
     source: tauceti
     match: partial
     note: >-
       The first one is item (1) for a bounded Lipschitz function a, with an
-      estimate. The second one is item (2) without the estimate. Item (3) is
-      not stated there.
+      estimate, and the second one is the formula of item (1) for functions a
+      and u with weak derivatives in the Lebesgue spaces with exponents ∞ and
+      p. The last two are item (2), first the product and then the estimate.
+      Item (3) is not stated there.
     checked: 2026-12-25

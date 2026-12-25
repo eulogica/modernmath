@@ -21,7 +21,7 @@ $\zeta=\varrho_{s/4}*1_E$ for $E=\{x:\operatorname{dist}(x,\omega)\le s/2\}$ (Le
 
 \begin{definition}[Weak solution of an elliptic equation]\label{def:weak-solution-equation}
 \uses{def:elliptic-form, def:sobolev-zero-boundary}
-\origin{\cite[Chapter~8, p.~177]{GilbargTrudinger2001}}
+\origin{\cite[equation~(8.4), pp.~177--178]{GilbargTrudinger2001}}
 Let $f\in L^2(\Omega)$. A function $u\in H^1(\Omega)$ is a \emph{weak solution} of the equation $Lu=f$ in $\Omega$ if
 \[
 a_L(u,v)=\int_\Omega fv\,dx\qquad\text{for all }v\in H^1_0(\Omega).
@@ -203,7 +203,7 @@ Let $\omega\Subset\Omega$ be a non-empty open set, and let $\omega'\Subset\Omega
 
 For a classical solution finitely many derivatives of the data are enough. If $a_{ij}\in W^{k+1,\infty}(\Omega)$, $b_i,c\in W^{k,\infty}(\Omega)$, and $f\in H^k(\Omega)$ for an integer $k>n/2$, then $u\in H^{k+2}(\omega)$ for all open sets $\omega\Subset\Omega$, and $u$ is equal almost everywhere to a twice continuously differentiable function on $\Omega$ (Proposition~\ref{prop:sobolev-interior-continuity}).
 
-By Theorem~\ref{thm:interior-h2-regularity} the function in Corollary~\ref{cor:smooth-weak-solutions} satisfies the equation at every point of $\Omega$. In particular, if $u\in H^1(\Omega)$ satisfies $\int_\Omega\nabla u\cdot\nabla\varphi\,dx=0$ for all test functions $\varphi$ on $\Omega$, then $u$ is equal almost everywhere to an infinitely differentiable function with $\Delta u=0$ on $\Omega$. So the weak solutions of the Laplace equation that Dirichlet's principle
+The function in Corollary~\ref{cor:smooth-weak-solutions} satisfies the equation at every point of $\Omega$ (Proposition~\ref{prop:weak-classical-solutions}(2)). In particular, if $u\in H^1(\Omega)$ satisfies $\int_\Omega\nabla u\cdot\nabla\varphi\,dx=0$ for all test functions $\varphi$ on $\Omega$, then $u$ is equal almost everywhere to an infinitely differentiable function with $\Delta u=0$ on $\Omega$. So the weak solutions of the Laplace equation that Dirichlet's principle
 gives (Theorem~\ref{thm:dirichlet-principle}) are harmonic functions in the classical sense.
 
 \begin{example}[A coefficient with a jump]\label{ex:transmission-no-second-derivatives}
@@ -214,7 +214,7 @@ Otherwise $u'$ would have a weak derivative on $\omega$. This would vanish almos
 
 \history
 
-Gilbarg and Trudinger name Friedrichs, Browder, Lax, and Nirenberg among the authors who proved the differentiability of higher order for weak solutions \cite{GilbargTrudinger2001}. In lectures of 1959 Nirenberg gave a self-contained proof of a result that he calls well known: the weak solutions of elliptic equations of any order with infinitely differentiable coefficients and right-hand side are infinitely differentiable. His proof uses difference quotients of periodic functions, and he says that it is
+Gilbarg and Trudinger name Friedrichs, Browder, Lax, and Nirenberg among the authors who proved the differentiability of higher order for weak solutions \cite{GilbargTrudinger2001}. In lectures given in 1958 and published in 1959 Nirenberg gave a self-contained proof of a result that he calls well known: the weak solutions of elliptic equations of any order with infinitely differentiable coefficients and right-hand side are infinitely differentiable. His proof uses difference quotients of periodic functions, and he says that it is
 based essentially on a proof of Lax \cite{Nirenberg1959}.
 
 The theorems on this page and the order of the proof are those of the book of Gilbarg and Trudinger. They treat operators with a further term $\operatorname{div}(bu)$, they state the estimates with the norm of $u$ in $W^{1,2}$, and they leave it as an exercise to replace this norm by that of $L^2$ \cite{GilbargTrudinger2001}. Brezis proves the regularity for the equation $-\Delta u+u=f$ with the same method and remarks that it holds for

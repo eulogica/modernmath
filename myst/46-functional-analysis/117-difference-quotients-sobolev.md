@@ -15,7 +15,7 @@ This page contains:
 $$
 \Omega^h=\{x\in\Omega:x+th\in\Omega\text{ for all }t\in[0,1]\}.
 $$
-This set is open, because the segments from $x$ to $x+h$ are compact, and it contains all points of $\Omega$ whose distance to $\mathbb{R}^n\setminus\Omega$ is greater than $|h|$. A set $\omega$ is *compactly contained* in $\Omega$, written $\omega\Subset\Omega$, if its closure in $\mathbb{R}^n$ is a compact subset of $\Omega$. So for $\omega\Subset\Omega$ we have
+This set is open, because the segments from $x$ to $x+h$ are compact, and it contains all points of $\Omega$ whose distance to $\mathbb{R}^n\setminus\Omega$ is greater than $|h|$. Here the distance to the empty set is $\infty$. A set $\omega$ is *compactly contained* in $\Omega$, written $\omega\Subset\Omega$, if its closure in $\mathbb{R}^n$ is a compact subset of $\Omega$. So for $\omega\Subset\Omega$ we have
 $\omega\subseteq\Omega^h$ if $|h|$ is small enough. For $\Omega=\mathbb{R}^n$ we have $\Omega^h=\mathbb{R}^n$ for all $h$.
 
 ## Rules for difference quotients
@@ -209,11 +209,12 @@ A bounded Lipschitz function on $\Omega$ belongs to $W^{1,\infty}(\Omega)$ ({prf
 
 % history
 
-Nirenberg used difference quotients in his lectures of 1959 on elliptic equations. For periodic
-functions he shows by Fourier series that a bound for the difference quotients in a Sobolev space,
-for all steps, gives one more derivative in $L^2$, and he derives from this the differentiability
-of weak solutions {cite:p}`Nirenberg1959`. Brezis attributes this method, which he calls the
-method of translations, to Nirenberg {cite:p}`Brezis2011`.
+Nirenberg used difference quotients in his lectures on elliptic equations, given in 1958 and
+published in 1959. For periodic functions he shows by Fourier series that a bound for the
+difference quotients in a Sobolev space, for all steps, gives one more derivative in $L^2$, and he
+derives from this the differentiability of weak solutions {cite:p}`Nirenberg1959`. Brezis
+attributes this method, which he calls the method of translations, to Nirenberg
+{cite:p}`Brezis2011`.
 
 In the book of Gilbarg and Trudinger the estimate of the difference quotients and the criterion
 for $1<p<\infty$ are two lemmas, and the criterion is proved by weak compactness
@@ -223,5 +224,5 @@ condition describes the functions of bounded variation {cite:p}`Brezis2011`.
 
 % formalisation-note
 
-The results of this page are formalised in Tau Ceti by the Tau Ceti contributors, in the folder `TauCeti/Analysis/Sobolev`: {prf:ref}`lem-weak-derivative-increments` and the estimate of {prf:ref}`thm-difference-quotient-bound` in `WeakDeriv/Translation/DifferenceQuotient.lean` and `W1p/DifferenceQuotient.lean`, and
-{prf:ref}`thm-difference-quotient-criterion` for $p=2$ in `DifferenceQuotient.lean`.
+Several results of this page are formalised in Tau Ceti by the Tau Ceti contributors, in the folder `TauCeti/Analysis/Sobolev`: {prf:ref}`lem-weak-derivative-increments` and the estimate of {prf:ref}`thm-difference-quotient-bound` in `WeakDeriv/Translation/DifferenceQuotient.lean` and `W1p/DifferenceQuotient.lean`,
+{prf:ref}`thm-difference-quotient-criterion` for $p=2$ in `DifferenceQuotient.lean`, and the products with functions whose weak derivatives are bounded in `Wkp/InfinityMultiplication.lean`.

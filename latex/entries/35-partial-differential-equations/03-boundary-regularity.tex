@@ -45,7 +45,7 @@ only if $x_n+\gamma(x')>\gamma(x')$, that is, $x\in B_R^+$. The derivatives are 
 
 \begin{lemma}[Elliptic equations in new coordinates]\label{lem:elliptic-change-of-variables}
 \uses{def:weak-solution-equation}
-\source{\cite[proof of Theorem~8.12, p.~187]{GilbargTrudinger2001} (without the formulas)}
+\source{\cite[proof of Theorem~8.12, p.~187]{GilbargTrudinger2001} (without the formulas); \cite[Lemma~9.8, pp.~304--305]{Brezis2011} (for $-\Delta$)}
 Let $V$ and $W$ be non-empty open subsets of $\mathbb{R}^n$, and let $\Phi\colon V\to W$ be a diffeomorphism of class $C^1$ such that the partial derivatives of $\Phi$ and $\Phi^{-1}$ are bounded by a number $M_0$. Let $L$ be a uniformly elliptic operator in divergence form on $W$ with coefficients $A$, $b$, and $c$, let $f\in L^2(W)$, and let $u\in H^1(W)$ be a weak solution of $Lu=f$ in $W$. Let $J=|\det D\Phi|$. Then
 $\tilde u=u\circ\Phi\in H^1(V)$ is a weak solution of
 \[
@@ -184,7 +184,7 @@ the sets $\Omega\cap N_j$ with $0\le j\le m$, which cover $\Omega$. By uniquenes
 $\varphi$ as in Lemma~\ref{lem:smooth-partition-of-unity}.
 \end{proof}
 
-If the bilinear form of $L$ is coercive on $H^1_0(\Omega)$, the term $\|u\|_2$ in the estimate can be omitted, because Theorem~\ref{thm:dirichlet-problem} bounds it by the other two terms.
+If the bilinear form of $L$ is coercive on $H^1_0(\Omega)$, the term $\|u\|_2$ in the estimate can be omitted, because Theorem~\ref{thm:dirichlet-problem} bounds it by a multiple of the other two terms. Then $C$ depends also on the constant of coercivity.
 
 \begin{corollary}[Regularity for the Poisson equation]\label{cor:poisson-regularity}
 \uses{def:boundary-class-ck, def:sobolev-space-higher-order, def:weak-solution-dirichlet}
@@ -211,7 +211,7 @@ On the bounded set $\Omega$ the functions $f$ and $g$ belong to $H^k(\Omega)$ fo
 
 \begin{example}[A sector with a reentrant corner]\label{ex:reentrant-corner}
 \uses{thm:global-regularity, prop:classical-solutions-zero, ex:lipschitz-domains}
-Let $\pi<\omega<2\pi$, and let $\Omega$ be the plane sector of the points $re^{i\theta}$ with $0<r<1$ and $0<\theta<\omega$, where $\mathbb{R}^2=\mathbb{C}$. This is a bounded Lipschitz domain; near the corner $0$ it is the region above the graph of $t\mapsto-\kappa|t|$ in suitable coordinates, with $\kappa=\cot(\pi-\omega/2)$. Let $\alpha=\pi/\omega$, so that $\frac12<\alpha<1$, and let $s(re^{i\theta})=r^\alpha\sin(\alpha\theta)$. This is the imaginary part of the holomorphic function $z^\alpha$ on $\Omega$, so $\Delta s=0$. Let $\eta$ be an infinitely differentiable function on $\mathbb{R}^2$ that depends only on $r$, with $\eta=1$ for $r\le\frac13$ and $\eta=0$ for $r\ge\frac23$,
+Let $\pi<\omega<2\pi$, and let $\Omega$ be the plane sector of the points $re^{i\theta}$ with $0<r<1$ and $0<\theta<\omega$, where $\mathbb{R}^2=\mathbb{C}$. This is a bounded Lipschitz domain; near the corner $0$ it is the region above the graph of $t\mapsto-\kappa|t|$ in suitable coordinates, with $\kappa=\cot(\pi-\omega/2)$, near the other two corners it agrees with a bounded convex open set, and near all other points the boundary is smooth (Example~\ref{ex:lipschitz-domains}). Let $\alpha=\pi/\omega$, so that $\frac12<\alpha<1$, and let $s(re^{i\theta})=r^\alpha\sin(\alpha\theta)$. This is the imaginary part of the holomorphic function $z^\alpha$ on $\Omega$, so $\Delta s=0$. Let $\eta$ be an infinitely differentiable function on $\mathbb{R}^2$ that depends only on $r$, with $\eta=1$ for $r\le\frac13$ and $\eta=0$ for $r\ge\frac23$,
 and let $u=\eta s$. Then $u$ is continuous on $\overline\Omega$ and equal to $0$ on $\partial\Omega$, and the function
 \[
 f=-\Delta u=-2\,\nabla\eta\cdot\nabla s-s\,\Delta\eta
@@ -225,11 +225,11 @@ because $2\alpha-3<-1$. So Theorem~\ref{thm:global-regularity} does not hold for
 
 \history
 
-In lectures of 1959 Nirenberg indicates how to prove the differentiability near the boundary of the solutions of the Dirichlet problem for strongly elliptic equations of order $2m$. He assumes that the boundary is flat and carries out only the first step, the derivatives of order $m+1$. With difference quotients in the directions parallel to the boundary he shows that the derivatives of order $m$ have tangential derivatives in $L^2$, and he says that this is enough by a lemma of an earlier lecture \cite{Nirenberg1959}.
+In lectures given in 1958 and published in 1959 Nirenberg indicates how to prove the differentiability near the boundary of the solutions of the Dirichlet problem for strongly elliptic equations of order $2m$. He assumes that the boundary is flat and carries out only the first step, the derivatives of order $m+1$. With difference quotients in the directions parallel to the boundary he shows that the derivatives of order $m$ have tangential derivatives in $L^2$, and he says that this is enough by a lemma of an earlier lecture \cite{Nirenberg1959}.
 
 The theorems on bounded sets are stated in this form, with boundary values in $W^{k+2,2}$, by Gilbarg and Trudinger, and the proof on this page has the structure of theirs \cite{GilbargTrudinger2001}. Brezis proves them for the equation $-\Delta u+u=f$ with boundary values zero, first on the whole space, then on a half-space, and then on open sets with a regular boundary. He states the analogous theorem for the Neumann problem and remarks that the proof is the same \cite{Brezis2011}.
 
 % formalisation-note
 
-The main results of this page are formalised in Tau Ceti by the Tau Ceti contributors, in the folder \texttt{TauCeti/Analysis/PDE}: the transformation of the equation in \texttt{EnergyForm/ChangeOfVariables.lean}, the regularity near a flat piece of the boundary in \texttt{Regularity/FlatBoundary.lean} and \texttt{Regularity/FlatBoundary/Estimate.lean}, and the regularity on bounded sets, with boundary values zero and
-coefficients that are differentiable in the classical sense, in \texttt{Regularity/CurvedBoundary.lean}. The file \texttt{Regularity/SlitDisc.lean} treats the solution of Example~\ref{ex:reentrant-corner} for the angle $2\pi$, on the disc without a radius.
+The main results of this page are formalised in Tau Ceti by the Tau Ceti contributors, in the folder \texttt{TauCeti/Analysis/PDE}: the transformation of the equation in \texttt{EnergyForm/ChangeOfVariables.lean}, the regularity near a flat piece of the boundary in \texttt{Regularity/FlatBoundary.lean} and \texttt{Regularity/FlatBoundary/Estimate.lean}, and the regularity on bounded sets, with boundary values zero and, for the derivatives of higher order,
+with coefficients that are differentiable in the classical sense, in \texttt{Regularity/CurvedBoundary.lean}. The folder \texttt{Regularity/Hessian/Dirichlet} has the Dirichlet problem in $W^{2,p}(\Omega)$ for $1<p<\infty$. The file \texttt{Regularity/SlitDisc.lean} treats the function $s$ of Example~\ref{ex:reentrant-corner} for the angle $2\pi$, on the disc without a radius, and determines the exponents $p$ for which it belongs to $W^{1,p}$.

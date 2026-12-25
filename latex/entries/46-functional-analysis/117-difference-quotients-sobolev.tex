@@ -15,7 +15,7 @@ This page contains:
 \[
 \Omega^h=\{x\in\Omega:x+th\in\Omega\text{ for all }t\in[0,1]\}.
 \]
-This set is open, because the segments from $x$ to $x+h$ are compact, and it contains all points of $\Omega$ whose distance to $\mathbb{R}^n\setminus\Omega$ is greater than $|h|$. A set $\omega$ is \emph{compactly contained} in $\Omega$, written $\omega\Subset\Omega$, if its closure in $\mathbb{R}^n$ is a compact subset of $\Omega$. So for $\omega\Subset\Omega$ we have
+This set is open, because the segments from $x$ to $x+h$ are compact, and it contains all points of $\Omega$ whose distance to $\mathbb{R}^n\setminus\Omega$ is greater than $|h|$. Here the distance to the empty set is $\infty$. A set $\omega$ is \emph{compactly contained} in $\Omega$, written $\omega\Subset\Omega$, if its closure in $\mathbb{R}^n$ is a compact subset of $\Omega$. So for $\omega\Subset\Omega$ we have
 $\omega\subseteq\Omega^h$ if $|h|$ is small enough. For $\Omega=\mathbb{R}^n$ we have $\Omega^h=\mathbb{R}^n$ for all $h$.
 
 \subsection{Rules for difference quotients}
@@ -58,7 +58,7 @@ Let $1\le i\le n$ and let $h\ne0$ be a real number.
 
 \begin{lemma}[Increments as integrals]\label{lem:weak-derivative-increments}
 \uses{def:weak-derivative}
-\source{\cite[proof of Lemma~7.23, pp.~168--169]{GilbargTrudinger2001}; \cite[proof of Proposition~9.3, p.~268]{Brezis2011} (for smooth functions)}
+\source{\cite[proof of Lemma~7.23, pp.~168--169]{GilbargTrudinger2001}; \cite[proof of Proposition~9.3, p.~268]{Brezis2011} (both for smooth functions)}
 Let $h\in\mathbb{R}^n$, and let $u$ and $g$ be locally integrable functions on $\Omega$ with
 \[
 \int_\Omega u\,(h\cdot\nabla\varphi)\,dx=-\int_\Omega g\,\varphi\,dx\qquad\text{for all }\varphi\in C_c^\infty(\Omega).
@@ -142,7 +142,7 @@ For Theorem~\ref{thm:difference-quotient-criterion} applies with every number $M
 
 \begin{corollary}[Translations]\label{cor:sobolev-translation-criterion}
 \uses{def:sobolev-space}
-\origin{\cite[Proposition~9.3]{Brezis2011}}
+\origin{\cite[Proposition~9.3 and Remark~6, pp.~267--269]{Brezis2011} (on compactly contained subsets)}
 Let $1\le p\le\infty$ and $u\in L^p(\Omega)$.
 \begin{enumerate}
 \item If $u\in W^{1,p}(\Omega)$, then $\|u(\cdot+h)-u\|_{L^p(\Omega^h)}\le|h|\,\|\nabla u\|_p$ for all $h\in\mathbb{R}^n$.
@@ -215,7 +215,7 @@ A bounded Lipschitz function on $\Omega$ belongs to $W^{1,\infty}(\Omega)$ (Theo
 
 \history
 
-Nirenberg used difference quotients in his lectures of 1959 on elliptic equations. For periodic functions he shows by Fourier series that a bound for the difference quotients in a Sobolev space, for all steps, gives one more derivative in $L^2$, and he derives from this the differentiability of weak solutions \cite{Nirenberg1959}. Brezis attributes this method, which he calls the method of
+Nirenberg used difference quotients in his lectures on elliptic equations, given in 1958 and published in 1959. For periodic functions he shows by Fourier series that a bound for the difference quotients in a Sobolev space, for all steps, gives one more derivative in $L^2$, and he derives from this the differentiability of weak solutions \cite{Nirenberg1959}. Brezis attributes this method, which he calls the method of
 translations, to Nirenberg \cite{Brezis2011}.
 
 In the book of Gilbarg and Trudinger the estimate of the difference quotients and the criterion for $1<p<\infty$ are two lemmas, and the criterion is proved by weak compactness \cite{GilbargTrudinger2001}. Brezis states the criterion for translations and for $1<p\le\infty$, with the proof by duality that is given here. He remarks that for $p=1$ the condition describes the functions of bounded
@@ -223,5 +223,5 @@ variation \cite{Brezis2011}.
 
 % formalisation-note
 
-The results of this page are formalised in Tau Ceti by the Tau Ceti contributors, in the folder \texttt{TauCeti/Analysis/Sobolev}: Lemma~\ref{lem:weak-derivative-increments} and the estimate of Theorem~\ref{thm:difference-quotient-bound} in \texttt{WeakDeriv/Translation/DifferenceQuotient.lean} and \texttt{W1p/DifferenceQuotient.lean}, and
-Theorem~\ref{thm:difference-quotient-criterion} for $p=2$ in \texttt{DifferenceQuotient.lean}.
+Several results of this page are formalised in Tau Ceti by the Tau Ceti contributors, in the folder \texttt{TauCeti/Analysis/Sobolev}: Lemma~\ref{lem:weak-derivative-increments} and the estimate of Theorem~\ref{thm:difference-quotient-bound} in \texttt{WeakDeriv/Translation/DifferenceQuotient.lean} and \texttt{W1p/DifferenceQuotient.lean},
+Theorem~\ref{thm:difference-quotient-criterion} for $p=2$ in \texttt{DifferenceQuotient.lean}, and the products with functions whose weak derivatives are bounded in \texttt{Wkp/InfinityMultiplication.lean}.
