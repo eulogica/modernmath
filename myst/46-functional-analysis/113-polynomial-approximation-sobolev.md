@@ -2,7 +2,7 @@
 # Approximation by polynomials in Sobolev spaces
 
 A function on a connected open set whose derivatives of order $k$ vanish is a polynomial of degree less than $k$. If the derivatives of order $k$ are small in $L^p$, the function is close to such a polynomial, in the norm of $W^{k,p}(\Omega)$, provided that $\Omega$ is bounded, connected, and regular enough. For $k=1$ this is the Poincaré–Wirtinger inequality, in which the
-polynomial is a mean value. For a ball or a cube of diameter $d$ the error in $L^p$ is at most a constant times $d^k$. This is the reason why functions with many derivatives can be approximated well by piecewise polynomial functions on fine subdivisions, and estimates of this kind are used for this purpose in numerical analysis.
+polynomial is a mean value. For a ball or a cube of diameter $d$ the error in $L^p$ is at most a constant times $d^k$ times the norm of the derivatives of order $k$. This is the reason why functions with many derivatives can be approximated well by piecewise polynomial functions on fine subdivisions, and estimates of this kind are used for this purpose in numerical analysis.
 
 This page contains:
 
@@ -98,10 +98,11 @@ and they proved that the quotient of the space by these polynomials is complete
 
 The polynomial of {prf:ref}`lem-polynomial-prescribed-means` and the proof of
 {prf:ref}`thm-polynomial-approximation-sobolev`(1) by repeated use of an inequality for functions
-with mean value zero are due to Verfürth. He constructed the polynomial by a recursion that begins
-with the terms of highest degree. His aim was to obtain explicit constants that do not depend on
-the shape of a convex set, for use in error estimates for the finite element method, and he
-treated also sets that are star-shaped with respect to a point {cite:p}`Verfurth1999`.
+with mean value zero are taken from a note of Verfürth. He constructed the polynomial by a
+recursion that begins with the terms of highest degree. His aim was to obtain explicit constants
+that do not depend on the shape of a convex set, for use in error estimates for the finite element
+method, and he treated also sets that are star-shaped with respect to a point
+{cite:p}`Verfurth1999`.
 
 % formalisation-note
 

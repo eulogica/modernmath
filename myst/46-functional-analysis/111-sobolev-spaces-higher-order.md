@@ -90,9 +90,10 @@ $\varrho_\varepsilon*u$ converge to $g_0$ uniformly on $B$, and by (6) their der
 :::{prf:example} A mixed derivative without first derivatives
 :label: ex-mixed-weak-derivative
 
-Let $n=2$, and let $u(x)=1$ for $x_1>0$ and $u(x)=0$ for $x_1\le0$. For every test function $\varphi$ on $\mathbb{R}^2$ we have $\int u\,\partial_1\partial_2\varphi\,dx=0$, as one sees by integrating first over $x_2$. So $\partial^{(1,1)}u=0$. But $u$ is not weakly differentiable. If $g$ were its first weak partial derivative, then
+Let $n=2$, let $h(t)=1$ for $t>0$ and $h(t)=0$ for $t\le0$, and let $u(x)=h(x_1)+h(x_2)$. For every test function $\varphi$ on $\mathbb{R}^2$ we have $\int h(x_1)\,\partial_1\partial_2\varphi\,dx=0$, as one sees by integrating first over $x_2$, and $\int h(x_2)\,\partial_1\partial_2\varphi\,dx=0$ by integrating first over $x_1$. So
+$\partial^{(1,1)}u=0$. But neither $\partial_1u$ nor $\partial_2u$ exists. By symmetry it is enough to consider $\partial_1u$. If $g$ were this derivative, then
 $$
-\int_{\mathbb{R}^2}g\varphi\,dx=-\int_{\mathbb{R}}\int_0^\infty\partial_1\varphi\,dx_1\,dx_2=\int_{\mathbb{R}}\varphi(0,x_2)\,dx_2
+\int_{\mathbb{R}^2}g\varphi\,dx=-\int_{\mathbb{R}}\int_0^\infty\partial_1\varphi\,dx_1\,dx_2-\int_0^\infty\int_{\mathbb{R}}\partial_1\varphi\,dx_1\,dx_2=\int_{\mathbb{R}}\varphi(0,x_2)\,dx_2
 $$
 for all test functions $\varphi$. So $g=0$ almost everywhere outside the line $x_1=0$ by {prf:ref}`lem-fundamental-lemma-calculus-variations`, and the integral on the right is $0$ for all $\varphi$, which is false. A weak derivative of order $2$ can therefore exist when those of order $1$ do not, and for this reason {prf:ref}`def-weak-derivative-higher-order`
 does not define the derivatives of higher order by iteration.
@@ -180,7 +181,7 @@ $$
 $$
 where the functions $P_{\alpha,\beta}$ are polynomials in the partial derivatives of orders $1,\dots,k$ of the components of $\Phi$. So they are bounded and continuous, and they do not depend on $u$. We show that the formula holds for $u\in W^{k,p}(V)$ with weak derivatives. Let $K\subseteq U$ be compact. Then $\Phi(K)$ is compact, and
 for small $\varepsilon$ the smooth functions $u_\varepsilon=\varrho_\varepsilon*u$ are defined on a neighbourhood of $\Phi(K)$. For $\varepsilon\to0$ we have $\partial^\beta u_\varepsilon=\varrho_\varepsilon*\partial^\beta u\to\partial^\beta u$ in $L^1(\Phi(K))$ for $|\beta|\le k$, by
-{prf:ref}`prop-higher-weak-derivative-properties`(6) and because the mollifications of an integrable function converge to it in $L^1$. So $(\partial^\beta u_\varepsilon)\circ\Phi\to(\partial^\beta u)\circ\Phi$ in $L^1(K)$, and the formula for $u$ follows from
+{prf:ref}`prop-higher-weak-derivative-properties`(6) and by {prf:ref}`lem-mollification`(3), applied to the functions $\partial^\beta u$ on a compact neighbourhood of $\Phi(K)$ in $V$, extended by zero. So $(\partial^\beta u_\varepsilon)\circ\Phi\to(\partial^\beta u)\circ\Phi$ in $L^1(K)$, and the formula for $u$ follows from
 {prf:ref}`prop-higher-weak-derivative-properties`(5), applied to the interior of $K$ for a sequence of such sets $K$ whose interiors exhaust $U$.
 
 Hence $u\circ\Phi\in W^{k,p}(U)$, and $\|u\circ\Phi\|_{k,p}\le C\,\|u\|_{k,p}$ with a constant $C$ that does not depend on $u$. The same holds for $\Phi^{-1}$, so the map has a bounded inverse.
@@ -281,12 +282,12 @@ Let $\Omega$ be a bounded Lipschitz domain and $1\le p<\infty$. The restrictions
 :::
 
 :::{prf:proof}
-The cylinders $C_1,\dots,C_m$ of finitely many Lipschitz charts of $\Omega$ cover $\partial\Omega$ ({prf:ref}`prop-lipschitz-domain-properties`(4)). Let $C_0=\Omega$. By {prf:ref}`lem-smooth-partition-of-unity` there are test functions $\zeta_i$ on $C_i$ for $0\le i\le m$ with $\sum_i\zeta_i=1$ on $\overline\Omega$. Let $u\in W^{k,p}(\Omega)$. Then
+For $k=0$ this is {prf:ref}`lem-mollification`(4). Let $k\ge1$. The cylinders $C_1,\dots,C_m$ of finitely many Lipschitz charts of $\Omega$ cover $\partial\Omega$ ({prf:ref}`prop-lipschitz-domain-properties`(4)). Let $C_0=\Omega$. By {prf:ref}`lem-smooth-partition-of-unity` there are test functions $\zeta_i$ on $C_i$ for $0\le i\le m$ with $\sum_i\zeta_i=1$ on $\overline\Omega$. Let $u\in W^{k,p}(\Omega)$. Then
 $\zeta_0u\in W^{k,p}_0(\Omega)$ by {prf:ref}`prop-sobolev-zero-higher-order`(3), so this function is a limit of test functions on $\Omega$. It remains to approximate $\zeta_iu$ for $1\le i\le m$. A composition with a rigid motion maps test functions to test functions, and it is an isomorphism between Sobolev spaces by
 {prf:ref}`prop-sobolev-change-of-variables`. So we can assume that the rigid motion of the chart is the identity. This means that $\Omega\cap Z=\{x\in Z:x_n>\gamma(x')\}$, where $Z$ is the cylinder of the chart, $\gamma\colon\mathbb{R}^{n-1}\to\mathbb{R}$ is $K$-Lipschitz, and $x=(x',x_n)$. The function $\zeta_i$ vanishes outside a compact set $L\subseteq Z$.
 
 Let $G=\{x\in\mathbb{R}^n:x_n>\gamma(x')\}$. Then $G\cap Z=\Omega\cap Z$. Let $w$ be the function on $G$ that is equal to $\zeta_iu$ on $G\cap Z$ and to $0$ elsewhere. As in the proof of {prf:ref}`prop-sobolev-zero-higher-order`(3), a test function on $Z$ that is equal to $1$ on a neighbourhood of $L$ shows that $w\in W^{k,p}(G)$. For $\delta>0$ let
-$w_\delta(x)=w(x+\delta e_n)$. This function belongs to $W^{k,p}(G_\delta)$ for $G_\delta=\{x:x_n>\gamma(x')-\delta\}$. We have $\partial^\alpha w_\delta\to\partial^\alpha w$ in $L^p(G)$ for $\delta\to0$ and $|\alpha|\le k$, because translations are continuous in $L^p(\mathbb{R}^n)$.
+$w_\delta(x)=w(x+\delta e_n)$. This function belongs to $W^{k,p}(G_\delta)$ for $G_\delta=\{x:x_n>\gamma(x')-\delta\}$. We have $\partial^\alpha w_\delta\to\partial^\alpha w$ in $L^p(G)$ for $\delta\to0$ and $|\alpha|\le k$, because $f(\cdot+\delta e_n)\to f$ in $L^p(\mathbb{R}^n)$ for every $f\in L^p(\mathbb{R}^n)$. This is clear for test functions, and these are dense by {prf:ref}`lem-mollification`(4).
 
 Now fix $\delta$, and let $c=\delta/(1+K)$. If $x\in\overline G$ and $|z|<c$, then
 $$
@@ -298,7 +299,7 @@ $\psi=\theta\cdot(\varrho_\varepsilon*w_\delta)$ is a test function on $\mathbb{
 at most the norm of $\psi-w$ in $W^{k,p}(G)$.
 :::
 
-For $p=\infty$ there is no approximation by smooth functions.
+For $p=\infty$ smooth functions are not dense.
 
 :::{prf:proposition} The case $p=\infty$
 :label: prop-sobolev-infinity-not-separable
@@ -308,7 +309,7 @@ The Banach space $W^{k,\infty}(\Omega)$ is not separable, and the functions in $
 
 :::{prf:proof}
 After a translation we can assume that $\Omega$ contains the cube $Q=[-r,r]^n$ for some $r>0$. Let $\zeta$ be a test function on $\Omega$ that is equal to $1$ on $Q$ ({prf:ref}`lem-smooth-partition-of-unity`). For $|t|<r$ let $f_t(x)=(x_1-t)^k/k!$ if $x_1>t$, and $f_t(x)=0$ if $x_1\le t$. This function is $k-1$ times continuously differentiable if $k\ge1$, and its derivatives of orders less than $k$
-are $\partial_1^jf_t(x)=(x_1-t)^{k-j}/(k-j)!$ for $x_1>t$ and $0$ otherwise. By integrating by parts in $x_1$ on the half-line $x_1>t$ we see that $\partial_1^{k-1}f_t$ is weakly differentiable, that $\partial_1^kf_t$ is the function $\chi_t$ with the value $1$ for $x_1>t$ and $0$ for $x_1\le t$, and that the other weak derivatives of order $k$ vanish. On a bounded neighbourhood
+are $\partial_1^jf_t(x)=(x_1-t)^{k-j}/(k-j)!$ for $x_1>t$ and $0$ otherwise. Let $\chi_t(x)=1$ for $x_1>t$ and $\chi_t(x)=0$ for $x_1\le t$. For $k=0$ we have $f_t=\chi_t$. For $k\ge1$ we integrate by parts in $x_1$ on the half-line $x_1>t$ and see that $\partial_1^{k-1}f_t$ is weakly differentiable, that $\partial_1^kf_t=\chi_t$, and that the other weak derivatives of order $k$ vanish. On a bounded neighbourhood
 of the support of $\zeta$ all these functions are bounded. So $u_t=\zeta f_t$ belongs to $W^{k,\infty}(\Omega)$, and $\partial_1^ku_t=\chi_t$ on the interior of $Q$.
 
 If $s<t$, then $\partial_1^k(u_s-u_t)=1$ on the set of the points $x$ in the interior of $Q$ with $s<x_1<t$, which has positive measure. Hence $\|u_s-u_t\|_{k,\infty}\ge1$. The open balls of radius $\frac12$ with the centres $u_t$ are pairwise disjoint. There are uncountably many of them, so $W^{k,\infty}(\Omega)$ is not separable.
@@ -328,12 +329,12 @@ points out the difference between $W^{m,p}_0(\Omega)$ and $W^{m,p}(\Omega)\cap W
 $W^{k,p}(\mathbb{R}^n)$ with mollifiers and cut-off functions, as is done here
 {cite:p}`Hunter2014`.
 
-Deny and Lions proved in 1954 that, among the distributions on an open set whose first derivatives
-belong to $L^p$, the infinitely differentiable functions are dense for the seminorm given by the
-first derivatives. No regularity of the open set is assumed, and their proof uses a partition of
-unity in which each function meets only its two neighbours and a regularisation of each piece
-{cite:p}`DenyLions1954`. The density of the smooth functions in $W^{k,p}(\Omega)$ is attributed to
-Meyers and Serrin by Gilbarg and Trudinger, whose proof is of the same kind
+Deny and Lions proved in 1954 that, among the distributions on a connected open set whose first
+derivatives belong to $L^p$, the infinitely differentiable functions are dense for the seminorm
+given by the first derivatives. No regularity of the open set is assumed, and their proof uses a
+partition of unity in which each function meets only its two neighbours and a regularisation of
+each piece {cite:p}`DenyLions1954`. The density of the smooth functions in $W^{k,p}(\Omega)$ is
+attributed to Meyers and Serrin by Gilbarg and Trudinger, whose proof is of the same kind
 {cite:p}`GilbargTrudinger2001`. Behzadan and Holst collected the properties of $W^{k,p}(\Omega)$
 on arbitrary open sets, among them extension by zero, products with smooth functions, and changes
 of variables, in a study of Sobolev spaces on compact manifolds {cite:p}`BehzadanHolst2022`.

@@ -39,7 +39,7 @@ is defined on the open set $\Omega_\varepsilon=\{x\in\Omega:\operatorname{dist}(
 
 \begin{proposition}[Properties of weak derivatives of higher order]\label{prop:higher-weak-derivative-properties}
 \uses{def:weak-derivative-higher-order}
-\origin{\cite[Section~7.3, pp.~149--150, and Problem~7.3]{GilbargTrudinger2001} (without items (4) and (7), and with a sequence of smooth functions in (5))}
+\origin{\cite[Section~7.3, pp.~149--150, and Problem~7.3]{GilbargTrudinger2001} (without items (4) and (7), item (2) as an exercise with other hypotheses, and with a sequence of smooth functions in (5))}
 Let $u$ be a locally integrable function on $\Omega$.
 \begin{enumerate}
 \item The function $u$ has at most one $\alpha$-th weak derivative, up to equality almost everywhere. If $u$ and $v$ have $\alpha$-th weak derivatives and $a,b\in\mathbb{R}$, then $\partial^\alpha(au+bv)=a\,\partial^\alpha u+b\,\partial^\alpha v$. The restriction of $\partial^\alpha u$ to an open subset $\Omega'$ of $\Omega$ is
@@ -57,7 +57,7 @@ the $\alpha$-th weak derivative of the restriction of $u$.
 \end{proposition}
 
 \begin{proof}
-\uses{prop:weak-derivative-properties, lem:fundamental-lemma-calculus-variations, lem:mollification}
+\uses{prop:weak-derivative-properties, lem:fundamental-lemma-calculus-variations}
 (1) If $g$ and $h$ are $\alpha$-th weak derivatives of $u$, then $\int_\Omega(g-h)\varphi\,dx=0$ for all test functions $\varphi$, so $g=h$ almost everywhere by Lemma~\ref{lem:fundamental-lemma-calculus-variations}. The other claims are clear from the definition, because test functions on $\Omega'$ are test functions on
 $\Omega$.
 
@@ -90,9 +90,10 @@ $\varrho_\varepsilon*u$ converge to $g_0$ uniformly on $B$, and by (6) their der
 
 \begin{example}[A mixed derivative without first derivatives]\label{ex:mixed-weak-derivative}
 \uses{def:weak-derivative-higher-order, lem:fundamental-lemma-calculus-variations}
-Let $n=2$, and let $u(x)=1$ for $x_1>0$ and $u(x)=0$ for $x_1\le0$. For every test function $\varphi$ on $\mathbb{R}^2$ we have $\int u\,\partial_1\partial_2\varphi\,dx=0$, as one sees by integrating first over $x_2$. So $\partial^{(1,1)}u=0$. But $u$ is not weakly differentiable. If $g$ were its first weak partial derivative, then
+Let $n=2$, let $h(t)=1$ for $t>0$ and $h(t)=0$ for $t\le0$, and let $u(x)=h(x_1)+h(x_2)$. For every test function $\varphi$ on $\mathbb{R}^2$ we have $\int h(x_1)\,\partial_1\partial_2\varphi\,dx=0$, as one sees by integrating first over $x_2$, and $\int h(x_2)\,\partial_1\partial_2\varphi\,dx=0$ by integrating first over $x_1$. So
+$\partial^{(1,1)}u=0$. But neither $\partial_1u$ nor $\partial_2u$ exists. By symmetry it is enough to consider $\partial_1u$. If $g$ were this derivative, then
 \[
-\int_{\mathbb{R}^2}g\varphi\,dx=-\int_{\mathbb{R}}\int_0^\infty\partial_1\varphi\,dx_1\,dx_2=\int_{\mathbb{R}}\varphi(0,x_2)\,dx_2
+\int_{\mathbb{R}^2}g\varphi\,dx=-\int_{\mathbb{R}}\int_0^\infty\partial_1\varphi\,dx_1\,dx_2-\int_0^\infty\int_{\mathbb{R}}\partial_1\varphi\,dx_1\,dx_2=\int_{\mathbb{R}}\varphi(0,x_2)\,dx_2
 \]
 for all test functions $\varphi$. So $g=0$ almost everywhere outside the line $x_1=0$ by Lemma~\ref{lem:fundamental-lemma-calculus-variations}, and the integral on the right is $0$ for all $\varphi$, which is false. A weak derivative of order $2$ can therefore exist when those of order $1$ do not, and for this reason Definition~\ref{def:weak-derivative-higher-order}
 does not define the derivatives of higher order by iteration.
@@ -101,8 +102,8 @@ does not define the derivatives of higher order by iteration.
 \subsection{The spaces \texorpdfstring{$W^{k,p}(\Omega)$}{W(k,p)}}
 
 \begin{definition}[Sobolev space of higher order]\label{def:sobolev-space-higher-order}
-\uses{def:weak-derivative-higher-order, thm:lp-spaces, def:hilbert-space, def:sobolev-space}
-\origin{\cite[Section~7.5, pp.~153--154]{GilbargTrudinger2001}; \cite[Section~9.1, pp.~271--272]{Brezis2011}; \cite[Definition~3.23]{Hunter2014}}
+\uses{def:weak-derivative-higher-order, thm:lp-spaces, def:hilbert-space}
+\origin{\cite[Section~7.5, pp.~153--154]{GilbargTrudinger2001}; \cite[Section~9.1, p.~271]{Brezis2011}; \cite[Definition~3.23]{Hunter2014} (in all three with equivalent norms)}
 Let $k\ge0$ and $1\le p\le\infty$. The \emph{Sobolev space} $W^{k,p}(\Omega)$ is the vector space of all $u\in L^p(\Omega)$ that are $k$ times weakly differentiable on $\Omega$ with $\partial^\alpha u\in L^p(\Omega)$ for all $|\alpha|\le k$, with the norm
 \[
 \|u\|_{k,p}=\Bigl\|\Bigl(\sum_{|\alpha|\le k}|\partial^\alpha u|^2\Bigr)^{1/2}\Bigr\|_p.
@@ -122,7 +123,7 @@ Hence the norm is equivalent to $\sum_{|\alpha|\le k}\|\partial^\alpha u\|_p$. I
 
 \begin{proposition}[Reduction to lower order]\label{prop:sobolev-higher-order-recursion}
 \uses{def:sobolev-space-higher-order}
-\origin{\cite[Section~9.1, p.~271]{Brezis2011}}
+\origin{\cite[Section~9.1, p.~271]{Brezis2011} (without proof and without the inequalities)}
 Let $k\ge0$ and $1\le p\le\infty$. A function $u$ on $\Omega$ belongs to $W^{k+1,p}(\Omega)$ if and only if it belongs to $W^{1,p}(\Omega)$ and $\partial_iu\in W^{k,p}(\Omega)$ for $i=1,\dots,n$. In this case $\partial^\alpha(\partial_iu)=\partial^{\alpha+e_i}u$ for $|\alpha|\le k$, and
 \[
 \|\partial_iu\|_{k,p}\le\|u\|_{k+1,p}\le\|u\|_p+\sum_{i=1}^n\|\partial_iu\|_{k,p}.
@@ -154,7 +155,7 @@ reflexive (Proposition~\ref{prop:reflexive-permanence}).
 
 \begin{proposition}[Products with smooth functions]\label{prop:sobolev-smooth-multiplication}
 \uses{def:sobolev-space-higher-order}
-\origin{\cite[Theorem~7.42(2)]{BehzadanHolst2022} (for $1<p<\infty$)}
+\origin{\cite[Theorem~7.42(2)]{BehzadanHolst2022} (for $1<p<\infty$, without the form of the constant)}
 Let $1\le p\le\infty$, and let $\zeta\colon\Omega\to\mathbb{R}$ be an infinitely differentiable function such that $M=\max_{|\beta|\le k}\sup_\Omega|\partial^\beta\zeta|$ is finite. If $u\in W^{k,p}(\Omega)$, then $\zeta u\in W^{k,p}(\Omega)$ and
 \[
 \|\zeta u\|_{k,p}\le C\,M\,\|u\|_{k,p}
@@ -169,13 +170,13 @@ By the Leibniz rule (Proposition~\ref{prop:higher-weak-derivative-properties}(4)
 
 \begin{proposition}[Change of variables]\label{prop:sobolev-change-of-variables}
 \uses{def:sobolev-space-higher-order, def:equivalent-norms}
-\origin{\cite[Theorem~7.55(2)]{BehzadanHolst2022} (for $1<p<\infty$)}
+\origin{\cite[Theorem~7.55(2)]{BehzadanHolst2022} (for $1<p<\infty$ and bounded $U$ and $V$, without the chain rule)}
 Let $k\ge1$ and $1\le p\le\infty$. Let $U$ and $V$ be non-empty open subsets of $\mathbb{R}^n$, and let $\Phi\colon U\to V$ be a bijection such that $\Phi$ and $\Phi^{-1}$ are $k$ times continuously differentiable and the partial derivatives of orders $1,\dots,k$ of their components are bounded. Then $u\mapsto u\circ\Phi$ is an
 isomorphism of the Banach space $W^{k,p}(V)$ onto $W^{k,p}(U)$, and the derivatives of $u\circ\Phi$ of orders at most $k$ are given by the chain rule, with weak derivatives of $u$.
 \end{proposition}
 
 \begin{proof}
-\uses{prop:higher-weak-derivative-properties}
+\uses{prop:higher-weak-derivative-properties, lem:mollification}
 By the change of variables formula for integrals $\int_{\Phi^{-1}(A)}|f\circ\Phi|\,dx=\int_A|f|\,|\det D\Phi^{-1}|\,dy$ for every measurable set $A\subseteq V$ and every measurable function $f$ on $V$. The determinant is bounded, so there is a constant $c$ with $\|f\circ\Phi\|_{L^p(\Phi^{-1}(A))}\le c\,\|f\|_{L^p(A)}$ for all $f$ and $A$ and
 $1\le p\le\infty$; for $p=\infty$ this holds because $\Phi^{-1}$ maps null sets to null sets.
 
@@ -185,7 +186,7 @@ For a $k$ times continuously differentiable function $u$ on $V$ and $|\alpha|\le
 \]
 where the functions $P_{\alpha,\beta}$ are polynomials in the partial derivatives of orders $1,\dots,k$ of the components of $\Phi$. So they are bounded and continuous, and they do not depend on $u$. We show that the formula holds for $u\in W^{k,p}(V)$ with weak derivatives. Let $K\subseteq U$ be compact. Then $\Phi(K)$ is compact, and
 for small $\varepsilon$ the smooth functions $u_\varepsilon=\varrho_\varepsilon*u$ are defined on a neighbourhood of $\Phi(K)$. For $\varepsilon\to0$ we have $\partial^\beta u_\varepsilon=\varrho_\varepsilon*\partial^\beta u\to\partial^\beta u$ in $L^1(\Phi(K))$ for $|\beta|\le k$, by
-Proposition~\ref{prop:higher-weak-derivative-properties}(6) and because the mollifications of an integrable function converge to it in $L^1$. So $(\partial^\beta u_\varepsilon)\circ\Phi\to(\partial^\beta u)\circ\Phi$ in $L^1(K)$, and the formula for $u$ follows from
+Proposition~\ref{prop:higher-weak-derivative-properties}(6) and by Lemma~\ref{lem:mollification}(3), applied to the functions $\partial^\beta u$ on a compact neighbourhood of $\Phi(K)$ in $V$, extended by zero. So $(\partial^\beta u_\varepsilon)\circ\Phi\to(\partial^\beta u)\circ\Phi$ in $L^1(K)$, and the formula for $u$ follows from
 Proposition~\ref{prop:higher-weak-derivative-properties}(5), applied to the interior of $K$ for a sequence of such sets $K$ whose interiors exhaust $U$.
 
 Hence $u\circ\Phi\in W^{k,p}(U)$, and $\|u\circ\Phi\|_{k,p}\le C\,\|u\|_{k,p}$ with a constant $C$ that does not depend on $u$. The same holds for $\Phi^{-1}$, so the map has a bounded inverse.
@@ -204,7 +205,7 @@ orders less than $k$, by (2) in the following proposition.
 
 \begin{proposition}[Properties of $W^{k,p}_0(\Omega)$]\label{prop:sobolev-zero-higher-order}
 \uses{def:sobolev-zero-higher-order}
-\origin{\cite[Lemma~7.36 and Theorem~7.4]{BehzadanHolst2022} (items (1) and (4), for $1<p<\infty$); \cite[Section~7.5, p.~154]{GilbargTrudinger2001} (item (3))}
+\origin{\cite[Lemma~7.36 and Theorem~7.4]{BehzadanHolst2022} (items (1) and (4), for $1<p<\infty$); \cite[Section~7.5, p.~154]{GilbargTrudinger2001} (item (3), for bounded connected $\Omega$)}
 Let $1\le p<\infty$.
 \begin{enumerate}
 \item Let $u\in W^{k,p}_0(\Omega)$, and let $\overline v$ denote the extension of a function $v$ on $\Omega$ by zero to $\mathbb{R}^n$. Then $\overline u\in W^{k,p}(\mathbb{R}^n)$, and $\partial^\alpha\overline u=\overline{\partial^\alpha u}$ for $|\alpha|\le k$. In particular $\|\overline u\|_{k,p}=\|u\|_{k,p}$.
@@ -239,7 +240,7 @@ and $|\partial^\beta\zeta_j|\le j^{-|\beta|}\sup|\partial^\beta\zeta|$. So the r
 
 \begin{corollary}[Poincaré inequality of higher order]\label{cor:poincare-higher-order}
 \uses{def:sobolev-zero-higher-order, def:equivalent-norms}
-\origin{\cite[(7.29), p.~158]{GilbargTrudinger2001} (for bounded $\Omega$, without the dependence of the constant on $d$)}
+\origin{\cite[(7.29), p.~158]{GilbargTrudinger2001} (the equivalence of the norms, for bounded connected $\Omega$)}
 Let $1\le p<\infty$, and let $\Omega$ lie between two parallel hyperplanes at distance $d>0$. There is a constant $C$ that depends only on $n$ and $k$ such that
 \[
 |u|_{j,p}\le C\,d^{k-j}\,|u|_{k,p}\qquad\text{for all }u\in W^{k,p}_0(\Omega)\text{ and }0\le j\le k.
@@ -266,12 +267,12 @@ But $u\notin W^{2,p}_0(0,1)$. Otherwise the extension of $u'$ by zero to $\mathb
 
 \begin{theorem}[Meyers--Serrin theorem]\label{thm:meyers-serrin}
 \uses{def:sobolev-zero-higher-order}
-\origin{\cite[Theorem~7.9]{GilbargTrudinger2001} (without the statement on $u-v$); \cite[Theorem~2.3]{DenyLions1954} (for the first derivatives only)}
+\origin{\cite[Theorem~7.9]{GilbargTrudinger2001} (for bounded connected $\Omega$, without the statement on $u-v$); \cite[Theorem~2.3]{DenyLions1954} (for connected $\Omega$ and $k=1$, in the seminorm $|\cdot|_{1,p}$ only)}
 Let $1\le p<\infty$ and $u\in W^{k,p}(\Omega)$. For every $\varepsilon>0$ there is an infinitely differentiable function $v$ on $\Omega$ with $v\in W^{k,p}(\Omega)$, $\|u-v\|_{k,p}\le\varepsilon$, and $u-v\in W^{k,p}_0(\Omega)$. In particular $C^\infty(\Omega)\cap W^{k,p}(\Omega)$ is dense in $W^{k,p}(\Omega)$.
 \end{theorem}
 
 \begin{proof}
-\uses{prop:sobolev-zero-higher-order, prop:higher-weak-derivative-properties, lem:smooth-partition-of-unity, lem:mollification, thm:sobolev-higher-order-banach}
+\uses{prop:sobolev-zero-higher-order, prop:higher-weak-derivative-properties, lem:smooth-partition-of-unity, thm:sobolev-higher-order-banach}
 For $j\ge1$ let $\Omega_j$ be the set of the points $x\in\Omega$ with $|x|<j$ and $\operatorname{dist}(x,\mathbb{R}^n\setminus\Omega)>1/j$, and let $\Omega_0=\Omega_{-1}=\emptyset$. These sets are open, their closures are compact, $\overline{\Omega_j}\subseteq\Omega_{j+1}$, and their union is $\Omega$. Hence the compact sets $K_j=\overline{\Omega_j}\setminus\Omega_{j-1}$
 with $j\ge1$ cover $\Omega$, and $K_j$ is contained in the open set $N_j=\Omega_{j+1}\setminus\overline{\Omega_{j-2}}$. By Lemma~\ref{lem:smooth-partition-of-unity} there is a test function $\eta_j$ on $N_j$ with values in $[0,1]$ that is equal to $1$ on $K_j$. As $N_j\cap\Omega_i=\emptyset$ for $j\ge i+2$, only finitely many of the functions $\eta_j$ are not
 identically zero on $\Omega_i$. So $\eta=\sum_j\eta_j$ is an infinitely differentiable function on $\Omega$ with $\eta\ge1$. The functions $\zeta_j=\eta_j/\eta$ are test functions on $N_j$ with $\sum_j\zeta_j=1$ on $\Omega$.
@@ -284,18 +285,18 @@ The function $v$ need not be bounded on $\Omega$ or extend continuously to the b
 
 \begin{theorem}[Density of functions smooth up to the boundary, higher order]\label{thm:density-smooth-lipschitz-higher-order}
 \uses{def:sobolev-space-higher-order, def:lipschitz-domain}
-\origin{\cite[Problem~7.11]{GilbargTrudinger2001} (as an exercise)}
+\origin{\cite[Problem~7.11]{GilbargTrudinger2001} (for connected $\Omega$, as an exercise)}
 Let $\Omega$ be a bounded Lipschitz domain and $1\le p<\infty$. The restrictions to $\Omega$ of the test functions on $\mathbb{R}^n$ are dense in $W^{k,p}(\Omega)$.
 \end{theorem}
 
 \begin{proof}
 \uses{prop:lipschitz-domain-properties, lem:smooth-partition-of-unity, prop:sobolev-zero-higher-order, prop:sobolev-smooth-multiplication, prop:sobolev-change-of-variables, prop:higher-weak-derivative-properties, lem:mollification}
-The cylinders $C_1,\dots,C_m$ of finitely many Lipschitz charts of $\Omega$ cover $\partial\Omega$ (Proposition~\ref{prop:lipschitz-domain-properties}(4)). Let $C_0=\Omega$. By Lemma~\ref{lem:smooth-partition-of-unity} there are test functions $\zeta_i$ on $C_i$ for $0\le i\le m$ with $\sum_i\zeta_i=1$ on $\overline\Omega$. Let $u\in W^{k,p}(\Omega)$. Then
+For $k=0$ this is Lemma~\ref{lem:mollification}(4). Let $k\ge1$. The cylinders $C_1,\dots,C_m$ of finitely many Lipschitz charts of $\Omega$ cover $\partial\Omega$ (Proposition~\ref{prop:lipschitz-domain-properties}(4)). Let $C_0=\Omega$. By Lemma~\ref{lem:smooth-partition-of-unity} there are test functions $\zeta_i$ on $C_i$ for $0\le i\le m$ with $\sum_i\zeta_i=1$ on $\overline\Omega$. Let $u\in W^{k,p}(\Omega)$. Then
 $\zeta_0u\in W^{k,p}_0(\Omega)$ by Proposition~\ref{prop:sobolev-zero-higher-order}(3), so this function is a limit of test functions on $\Omega$. It remains to approximate $\zeta_iu$ for $1\le i\le m$. A composition with a rigid motion maps test functions to test functions, and it is an isomorphism between Sobolev spaces by
 Proposition~\ref{prop:sobolev-change-of-variables}. So we can assume that the rigid motion of the chart is the identity. This means that $\Omega\cap Z=\{x\in Z:x_n>\gamma(x')\}$, where $Z$ is the cylinder of the chart, $\gamma\colon\mathbb{R}^{n-1}\to\mathbb{R}$ is $K$-Lipschitz, and $x=(x',x_n)$. The function $\zeta_i$ vanishes outside a compact set $L\subseteq Z$.
 
 Let $G=\{x\in\mathbb{R}^n:x_n>\gamma(x')\}$. Then $G\cap Z=\Omega\cap Z$. Let $w$ be the function on $G$ that is equal to $\zeta_iu$ on $G\cap Z$ and to $0$ elsewhere. As in the proof of Proposition~\ref{prop:sobolev-zero-higher-order}(3), a test function on $Z$ that is equal to $1$ on a neighbourhood of $L$ shows that $w\in W^{k,p}(G)$. For $\delta>0$ let
-$w_\delta(x)=w(x+\delta e_n)$. This function belongs to $W^{k,p}(G_\delta)$ for $G_\delta=\{x:x_n>\gamma(x')-\delta\}$. We have $\partial^\alpha w_\delta\to\partial^\alpha w$ in $L^p(G)$ for $\delta\to0$ and $|\alpha|\le k$, because translations are continuous in $L^p(\mathbb{R}^n)$.
+$w_\delta(x)=w(x+\delta e_n)$. This function belongs to $W^{k,p}(G_\delta)$ for $G_\delta=\{x:x_n>\gamma(x')-\delta\}$. We have $\partial^\alpha w_\delta\to\partial^\alpha w$ in $L^p(G)$ for $\delta\to0$ and $|\alpha|\le k$, because $f(\cdot+\delta e_n)\to f$ in $L^p(\mathbb{R}^n)$ for every $f\in L^p(\mathbb{R}^n)$. This is clear for test functions, and these are dense by Lemma~\ref{lem:mollification}(4).
 
 Now fix $\delta$, and let $c=\delta/(1+K)$. If $x\in\overline G$ and $|z|<c$, then
 \[
@@ -307,7 +308,7 @@ $\psi=\theta\cdot(\varrho_\varepsilon*w_\delta)$ is a test function on $\mathbb{
 at most the norm of $\psi-w$ in $W^{k,p}(G)$.
 \end{proof}
 
-For $p=\infty$ there is no approximation by smooth functions.
+For $p=\infty$ smooth functions are not dense.
 
 \begin{proposition}[The case $p=\infty$]\label{prop:sobolev-infinity-not-separable}
 \uses{def:sobolev-space-higher-order, def:separable}
@@ -317,7 +318,7 @@ The Banach space $W^{k,\infty}(\Omega)$ is not separable, and the functions in $
 \begin{proof}
 \uses{prop:higher-weak-derivative-properties, prop:sobolev-smooth-multiplication, lem:smooth-partition-of-unity}
 After a translation we can assume that $\Omega$ contains the cube $Q=[-r,r]^n$ for some $r>0$. Let $\zeta$ be a test function on $\Omega$ that is equal to $1$ on $Q$ (Lemma~\ref{lem:smooth-partition-of-unity}). For $|t|<r$ let $f_t(x)=(x_1-t)^k/k!$ if $x_1>t$, and $f_t(x)=0$ if $x_1\le t$. This function is $k-1$ times continuously differentiable if $k\ge1$, and its derivatives of orders less than $k$
-are $\partial_1^jf_t(x)=(x_1-t)^{k-j}/(k-j)!$ for $x_1>t$ and $0$ otherwise. By integrating by parts in $x_1$ on the half-line $x_1>t$ we see that $\partial_1^{k-1}f_t$ is weakly differentiable, that $\partial_1^kf_t$ is the function $\chi_t$ with the value $1$ for $x_1>t$ and $0$ for $x_1\le t$, and that the other weak derivatives of order $k$ vanish. On a bounded neighbourhood
+are $\partial_1^jf_t(x)=(x_1-t)^{k-j}/(k-j)!$ for $x_1>t$ and $0$ otherwise. Let $\chi_t(x)=1$ for $x_1>t$ and $\chi_t(x)=0$ for $x_1\le t$. For $k=0$ we have $f_t=\chi_t$. For $k\ge1$ we integrate by parts in $x_1$ on the half-line $x_1>t$ and see that $\partial_1^{k-1}f_t$ is weakly differentiable, that $\partial_1^kf_t=\chi_t$, and that the other weak derivatives of order $k$ vanish. On a bounded neighbourhood
 of the support of $\zeta$ all these functions are bounded. So $u_t=\zeta f_t$ belongs to $W^{k,\infty}(\Omega)$, and $\partial_1^ku_t=\chi_t$ on the interior of $Q$.
 
 If $s<t$, then $\partial_1^k(u_s-u_t)=1$ on the set of the points $x$ in the interior of $Q$ with $s<x_1<t$, which has positive measure. Hence $\|u_s-u_t\|_{k,\infty}\ge1$. The open balls of radius $\frac12$ with the centres $u_t$ are pairwise disjoint. There are uncountably many of them, so $W^{k,\infty}(\Omega)$ is not separable.
@@ -331,7 +332,7 @@ Weak derivatives of higher order and the spaces $W^{k,p}(\Omega)$ are treated he
 induction on the order, through the first derivatives, and remarks that the definition with multi-indices is equivalent; he also points out the difference between $W^{m,p}_0(\Omega)$ and $W^{m,p}(\Omega)\cap W^{1,p}_0(\Omega)$ \cite{Brezis2011}. The lecture notes of Hunter prove the density of the test functions in
 $W^{k,p}(\mathbb{R}^n)$ with mollifiers and cut-off functions, as is done here \cite{Hunter2014}.
 
-Deny and Lions proved in 1954 that, among the distributions on an open set whose first derivatives belong to $L^p$, the infinitely differentiable functions are dense for the seminorm given by the first derivatives. No regularity of the open set is assumed, and their proof uses a partition of unity in which each function meets only its two neighbours and a
+Deny and Lions proved in 1954 that, among the distributions on a connected open set whose first derivatives belong to $L^p$, the infinitely differentiable functions are dense for the seminorm given by the first derivatives. No regularity of the open set is assumed, and their proof uses a partition of unity in which each function meets only its two neighbours and a
 regularisation of each piece \cite{DenyLions1954}. The density of the smooth functions in $W^{k,p}(\Omega)$ is attributed to Meyers and Serrin by Gilbarg and Trudinger, whose proof is of the same kind \cite{GilbargTrudinger2001}. Behzadan and Holst collected the properties of $W^{k,p}(\Omega)$ on arbitrary open sets, among them extension by zero, products
 with smooth functions, and changes of variables, in a study of Sobolev spaces on compact manifolds \cite{BehzadanHolst2022}.
 

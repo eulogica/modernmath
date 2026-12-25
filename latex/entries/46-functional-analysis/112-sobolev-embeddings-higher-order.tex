@@ -1,6 +1,6 @@
 \section{Embeddings of Sobolev spaces of higher order}\label{sec:sobolev-embeddings-higher-order}
 
-Derivatives in $L^p$ can be exchanged for a larger exponent. A function on $\mathbb{R}^n$ with $m$ derivatives in $L^p$ belongs to $L^q$ with $\frac1q=\frac1p-\frac mn$ if the right-hand side is positive, and it is continuous if the right-hand side is negative. For $m=1$ these are the inequalities of Pages~\ref{sec:sobolev-inequalities} and~\ref{sec:morrey-inequality}, and the
+Derivatives in $L^p$ can be exchanged for a larger exponent. A function in $W^{m,p}(\mathbb{R}^n)$ belongs to $L^q(\mathbb{R}^n)$ with $\frac1q=\frac1p-\frac mn$ if the right-hand side is positive, and it is continuous if the right-hand side is negative. For $m=1$ these are the inequalities of Pages~\ref{sec:sobolev-inequalities} and~\ref{sec:morrey-inequality}, and the
 general case follows by applying them repeatedly to the derivatives. In the limiting case $mp=n$ the function belongs to $L^q$ for all finite $q\ge p$. It is continuous for $p=1$, but it can be unbounded for $p>1$.
 
 This page contains:
@@ -18,7 +18,7 @@ This page contains:
 
 \begin{theorem}[Sobolev inequality of higher order]\label{thm:sobolev-inequality-higher-order}
 \uses{def:sobolev-zero-higher-order}
-\origin{\cite[Corollary~7.11]{GilbargTrudinger2001}; \cite[(2.2) and Comment~2, p.~125]{Nirenberg1959}; \cite[Corollary~9.13]{Brezis2011} (for $\Omega=\mathbb{R}^n$, with the full norm on the right-hand side)}
+\origin{\cite[Corollary~7.11]{GilbargTrudinger2001} (for bounded connected $\Omega$, as a continuous embedding); \cite[(2.2) and Comment~2, p.~125]{Nirenberg1959} (for $\Omega=\mathbb{R}^n$, with a sketch of the proof); \cite[Corollary~9.13]{Brezis2011} (for $\Omega=\mathbb{R}^n$, with the full norm on the right-hand side)}
 Let $m\ge1$ and $1\le p<\infty$ with $mp<n$, and let $q=\frac{np}{n-mp}$, so that $\frac1q=\frac1p-\frac mn$. There is a constant $C$ that depends only on $n$, $m$, and $p$ such that
 \[
 \|u\|_q\le C\,|u|_{m,p}\qquad\text{for all }u\in W^{m,p}_0(\Omega).
@@ -38,7 +38,7 @@ $W^{m,p}_0(\mathbb{R}^n)=W^{m,p}(\mathbb{R}^n)$ (Proposition~\ref{prop:sobolev-z
 
 \begin{theorem}[Embeddings of higher order]\label{thm:sobolev-embeddings-higher-order}
 \uses{def:sobolev-space-higher-order, def:lipschitz-domain, def:holder-map}
-\origin{\cite[Corollary~9.13]{Brezis2011} (for $\Omega=\mathbb{R}^n$, $p<\infty$, and $m-n/p$ not an integer in (3)); \cite[Theorem~7.26]{GilbargTrudinger2001} (for connected Lipschitz domains, without the case (2) and with the same restrictions in (3))}
+\origin{\cite[Corollary~9.13]{Brezis2011} (for $\Omega=\mathbb{R}^n$ and $p<\infty$, with $j=0$ and the largest $q$ in (1), $j=0$ in (2), and $n/p$ not an integer in (3)); \cite[Theorem~7.26]{GilbargTrudinger2001} (for connected Lipschitz domains and $p<\infty$, with $j=0$ and the largest $q$ in (1), $n/p$ not an integer in (3), and without (2))}
 Let $\Omega$ be $\mathbb{R}^n$ or a bounded Lipschitz domain, let $0\le j<k$ and $m=k-j$, and let $1\le p\le\infty$.
 \begin{enumerate}
 \item If $mp<n$ and $p\le q\le\frac{np}{n-mp}$, then $W^{k,p}(\Omega)\subseteq W^{j,q}(\Omega)$, and there is a constant $C$ with $\|u\|_{j,q}\le C\,\|u\|_{k,p}$ for all $u\in W^{k,p}(\Omega)$.
@@ -53,7 +53,7 @@ The constants depend only on $\Omega$, $j$, $k$, $p$, and on $q$ or $\alpha$.
 \end{theorem}
 
 \begin{proof}
-\uses{cor:sobolev-embeddings, thm:sobolev-embeddings-lipschitz, thm:morrey-inequality, prop:sobolev-higher-order-recursion, prop:higher-weak-derivative-properties, thm:lp-spaces, def:sobolev-conjugate-exponent}
+\uses{cor:sobolev-embeddings, thm:sobolev-embeddings-lipschitz, thm:morrey-inequality, thm:sobolev-one-variable, prop:sobolev-higher-order-recursion, prop:higher-weak-derivative-properties, thm:lp-spaces, def:sobolev-conjugate-exponent}
 For $|\beta|\le j$ and $u\in W^{k,p}(\Omega)$ we have $\partial^\beta u\in W^{m,p}(\Omega)$ with norm at most $\|u\|_{k,p}$ (Proposition~\ref{prop:sobolev-higher-order-recursion}). So in (1) and (2) we can assume that $j=0$. Let $v\in W^{m,p}(\Omega)$. All constants $C$ in this proof are independent of $v$. If $l\ge1$ and $1\le r<n$, then
 \[
 \|w\|_{l-1,r^*}\le C\,\|w\|_{l,r}\qquad\text{for all }w\in W^{l,r}(\Omega),\text{ where }\tfrac1{r^*}=\tfrac1r-\tfrac1n,
@@ -62,7 +62,7 @@ as we see from the embedding of $W^{1,r}(\Omega)$ in $L^{r^*}(\Omega)$ for the d
 
 (1) For $i<m$ we have $\frac1{p_i}\ge\frac1p-\frac{m-1}n>\frac1n$, so $p_i<n$ and $p_{i+1}=p_i^*$. We apply the inequality $m$ times and get $\|v\|_{p_m}\le C\,\|v\|_{m,p}$, where $p_m=\frac{np}{n-mp}$. For $p\le q\le p_m$ Hölder's inequality gives $\|v\|_q\le\max(\|v\|_p,\|v\|_{p_m})$.
 
-(2) Now $p_{m-1}=n$, and $p_i<n$ for $i<m-1$. We apply the inequality $m-1$ times and get $\|v\|_{1,n}\le C\,\|v\|_{m,p}$. So $\|v\|_q\le C\,\|v\|_{m,p}$ for $n\le q<\infty$ by the embeddings of $W^{1,n}(\Omega)$ in Corollary~\ref{cor:sobolev-embeddings}(1) and Theorem~\ref{thm:sobolev-embeddings-lipschitz}(1). As $v\in L^p(\Omega)$ and $p\le n$,
+(2) If $n=1$ and $\Omega=\mathbb{R}$, then $m=p=1$, and $|v(x)|\le2\,\|v\|_{1,1}$ for almost all $x$ by Theorem~\ref{thm:sobolev-one-variable}(3) with $\ell=1$. As $v\in L^1(\mathbb{R})$, this proves the claim. In the other cases $p_{m-1}=n$, and $p_i<n$ for $i<m-1$. We apply the inequality $m-1$ times and get $\|v\|_{1,n}\le C\,\|v\|_{m,p}$. So $\|v\|_q\le C\,\|v\|_{m,p}$ for $n\le q<\infty$ by the embeddings of $W^{1,n}(\Omega)$ in Corollary~\ref{cor:sobolev-embeddings}(1) and Theorem~\ref{thm:sobolev-embeddings-lipschitz}(1). As $v\in L^p(\Omega)$ and $p\le n$,
 this holds for $p\le q\le n$ too, by Hölder's inequality.
 
 (3) We first show, by induction on $m$, that $v$ is equal almost everywhere to a continuous function for which the two inequalities hold with $\beta=0$. Let $r=\frac n{1-\alpha}$, and $r=\infty$ for $\alpha=1$. Then $n<r\le\infty$ and $\alpha=1-n/r$.
@@ -110,13 +110,13 @@ Let $u\in W^{k,1}(\mathbb{R}^n)$ with $k\ge n$. For $|\beta|\le k-n$ we have $\p
 \end{proof}
 
 \begin{example}[Unbounded functions in the limiting case]\label{ex:critical-embedding-fails}
-\uses{thm:sobolev-embeddings-higher-order, prop:higher-weak-derivative-properties}
+\uses{thm:sobolev-embeddings-higher-order, thm:critical-embedding-order-n, prop:higher-weak-derivative-properties}
 \source{\cite[Section~9.3, Remark~13]{Brezis2011} (that boundedness fails in general)}
 Let $m\ge1$ and $1<p<\infty$ with $mp=n$. Then $m<n$, so $n\ge2$. Let $f(x)=\log(1/|x|)$ for $0<|x|<1/e$, let $\zeta$ be a test function on the ball $|x|<1/e$ that is equal to $1$ near $0$, and let $u=\zeta\log f$, with the value $0$ for $|x|\ge1/e$. This function is unbounded near $0$, and we show that it belongs to $W^{m,p}(\mathbb{R}^n)$.
 
 For $|\alpha|\ge1$ the derivative $\partial^\alpha f$ is homogeneous of degree $-|\alpha|$, so $|\partial^\alpha f|\le C\,|x|^{-|\alpha|}$. By the chain rule $\partial^\alpha(\log f)$ is a linear combination of products $f^{-i}\,\partial^{\alpha^1}f\cdots\partial^{\alpha^i}f$ with $i\ge1$ and $\alpha^1+\dots+\alpha^i=\alpha$, where all $|\alpha^l|\ge1$. As $f>1$, this gives
 \[
-|\partial^\alpha(\log f)(x)|\le\frac{C}{|x|^{|\alpha|}\log(1/|x|)}\qquad\text{for all }|\alpha|\ge1,
+|\partial^\alpha(\log f)(x)|\le\frac{C}{|x|^{|\alpha|}\log(1/|x|)}\qquad\text{for all }|\alpha|\ge1.
 \]
 For $|\alpha|\le m$ the $p$-th power of the right-hand side is integrable near $0$, because $|\alpha|p\le mp=n$ and
 \[
@@ -125,15 +125,15 @@ For $|\alpha|\le m$ the $p$-th power of the right-hand side is integrable near $
 So $u$ and its classical derivatives of orders at most $m$ on $\mathbb{R}^n\setminus\{0\}$ belong to $L^p$. They are the weak derivatives of $u$ on $\mathbb{R}^n$: if we integrate $\partial^\alpha u\,\partial_i\varphi$ with $|\alpha|\le m-1$ and a test function $\varphi$ by parts on the set $|x|>\delta$, the boundary terms are at most a constant times
 $\delta^{n-1}(\delta^{-(m-1)}+\log\log(1/\delta))$, and this tends to $0$ for $\delta\to0$, because $m\le n-1$. The claim follows by Proposition~\ref{prop:higher-weak-derivative-properties}(2).
 
-Hence the case $q=\infty$ is excluded in Theorem~\ref{thm:sobolev-embeddings-higher-order}(2) for good reason. The exception for $\alpha=1$ in (3) is needed as well. The function $v(x)=x_1u(x)$ belongs to $W^{m+1,p}(\mathbb{R}^n)$, by the same estimates, but $\partial_1v=u+x_1\,\partial_1u$ is unbounded near $0$, because $|x_1\,\partial_1u|$ is bounded there. So $v$ is
-not equal almost everywhere to a Lipschitz function.
+Hence for $p>1$ the case $q=\infty$ is excluded in Theorem~\ref{thm:sobolev-embeddings-higher-order}(2) for good reason. The exception for $\alpha=1$ in (3) is needed for $p>1$ as well. The function $v(x)=x_1u(x)$ belongs to $W^{m+1,p}(\mathbb{R}^n)$, by the same estimates, but $\partial_1v=u+x_1\,\partial_1u$ is unbounded near $0$, because $|x_1\,\partial_1u|$ is bounded there. So $v$ is
+not equal almost everywhere to a Lipschitz function. For $p=1$ and $\Omega=\mathbb{R}^n$ neither restriction is needed, by Theorem~\ref{thm:critical-embedding-order-n}.
 \end{example}
 
-On an arbitrary open set, functions in $W^{k,p}(\Omega)$ need not be bounded, but they are continuous in the interior.
+For $kp>n$ the functions in $W^{k,p}(\Omega)$ need not be bounded if $\Omega$ is an arbitrary open set, but they are continuous on $\Omega$.
 
 \begin{proposition}[Classical derivatives in the interior]\label{prop:sobolev-interior-continuity}
 \uses{def:sobolev-space-higher-order}
-\source{\cite[Corollary~7.11]{GilbargTrudinger2001} (the case of $W^{k,p}_0(\Omega)$)}
+\origin{\cite[Corollary~7.11]{GilbargTrudinger2001} (for $W^{k,p}_0(\Omega)$, bounded connected $\Omega$, and $k-j>n/p$)}
 Let $1\le p\le\infty$, $u\in W^{k,p}(\Omega)$, and $j\ge0$. If $k-j>n/p$, or if $p=1$ and $k-j\ge n$, then $u$ is equal almost everywhere to a $j$ times continuously differentiable function on $\Omega$. If $u\in W^{k,p}(\Omega)$ for all $k\ge0$, then $u$ is equal almost everywhere to an infinitely differentiable function on $\Omega$.
 \end{proposition}
 
@@ -149,7 +149,7 @@ $j$, because $u$ has at most one continuous representative. This proves the last
 
 \begin{theorem}[Compact embeddings of higher order]\label{thm:compact-embeddings-higher-order}
 \uses{def:sobolev-space-higher-order, def:sobolev-zero-higher-order, def:lipschitz-domain, def:compact-operator}
-\origin{\cite[Theorem~7.26]{GilbargTrudinger2001} (for connected $\Omega$ and $j=0$ in (1), and if $n/p$ is not an integer in (2))}
+\origin{\cite[Theorem~7.26]{GilbargTrudinger2001} (for connected $\Omega$, with $j=0$ and $mp<n$ in (1) and $n/p$ not an integer in (2), without the last claim)}
 Let $\Omega$ be a bounded Lipschitz domain, let $0\le j<k$ and $m=k-j$, and let $1\le p\le\infty$.
 \begin{enumerate}
 \item If $mp<n$ and $1\le q<\frac{np}{n-mp}$, or if $mp\ge n$ and $1\le q<\infty$, the inclusion of $W^{k,p}(\Omega)$ in $W^{j,q}(\Omega)$ is a compact operator.
@@ -194,7 +194,7 @@ $Sy=\lim STx_i=0$, so $y=0$ because $S$ is injective, a contradiction.
 
 \begin{theorem}[Intermediate derivatives of functions with boundary values zero]\label{thm:interpolation-zero-boundary-higher-order}
 \uses{def:sobolev-zero-higher-order}
-\origin{\cite[Theorem~7.27]{GilbargTrudinger2001} (the second inequality, with the full norm on the right-hand side); \cite[(2.2), p.~125]{Nirenberg1959} (the first inequality, for $\Omega=\mathbb{R}^n$, as a special case)}
+\origin{\cite[Theorem~7.27]{GilbargTrudinger2001} (the second inequality, for bounded connected $\Omega$, with the full norm on the right-hand side); \cite[(2.2), p.~125]{Nirenberg1959} (the first inequality, for $\Omega=\mathbb{R}^n$, as a special case)}
 Let $1\le p<\infty$ and $0<j<k$. There is a constant $C$ that depends only on $n$ and $k$ such that for all $u\in W^{k,p}_0(\Omega)$ and all $\varepsilon>0$
 \[
 |u|_{j,p}\le C\,|u|_{k,p}^{j/k}\,\|u\|_p^{1-j/k}\qquad\text{and}\qquad|u|_{j,p}\le\varepsilon\,|u|_{k,p}+C\,\varepsilon^{-j/(k-j)}\,\|u\|_p.
@@ -228,12 +228,12 @@ Let $\theta=j/k$, and let $C$ be the constant of the first inequality. By the in
 \[
 C\,a_k^\theta\,a_0^{1-\theta}=(\varepsilon a_k)^\theta\,\bigl(C^{1/(1-\theta)}\,\varepsilon^{-\theta/(1-\theta)}\,a_0\bigr)^{1-\theta}\le\varepsilon\,a_k+C^{1/(1-\theta)}\,\varepsilon^{-\theta/(1-\theta)}\,a_0,
 \]
-and $\theta/(1-\theta)=j/(k-j)$. For $\Omega=\mathbb{R}^n$ we use Proposition~\ref{prop:sobolev-zero-higher-order}(4).
+and $\theta/(1-\theta)=j/(k-j)$. As $C=c^{jk-j^2}\ge1$, the constant $C^{1/(1-\theta)}$ serves for both inequalities. For $\Omega=\mathbb{R}^n$ we use Proposition~\ref{prop:sobolev-zero-higher-order}(4).
 \end{proof}
 
 \begin{theorem}[Intermediate derivatives on Lipschitz domains]\label{thm:interpolation-lipschitz-domains}
 \uses{def:sobolev-space-higher-order, def:lipschitz-domain, def:equivalent-norms}
-\origin{\cite[Theorem~7.28]{GilbargTrudinger2001} (for boundaries of class $C^{1,1}$, with an explicit dependence on $\varepsilon$); \cite[Section~9.1, Remark~8]{Brezis2011} (for smooth boundaries, without proof); \cite[(5), p.~271]{Ehrling1954} (for $p=2$ and functions that are smooth up to the boundary, on domains with other conditions)}
+\origin{\cite[Problem~7.19]{GilbargTrudinger2001} (for connected $\Omega$, with the full norm on the right-hand side, as an exercise); \cite[Theorem~7.28]{GilbargTrudinger2001} (for connected $\Omega$ with a boundary of class $C^{1,1}$, with the full norm on the right-hand side and an explicit dependence on $\varepsilon$); \cite[Section~9.1, Remark~8]{Brezis2011} (for smooth boundaries, without proof); \cite[(3), p.~270]{Ehrling1954} (for $p=2$ and functions that are smooth up to the boundary, on domains with other conditions)}
 Let $\Omega$ be a bounded Lipschitz domain, let $1\le p\le\infty$, and let $k\ge1$. For every $\varepsilon>0$ there is a constant $C$ such that
 \[
 \|u\|_{k-1,p}\le\varepsilon\,|u|_{k,p}+C\,\|u\|_p\qquad\text{for all }u\in W^{k,p}(\Omega).
@@ -254,7 +254,7 @@ We subtract $\frac12\|u\|_{k-1,p}$ and multiply by $2$. The last claim follows f
 
 \begin{theorem}[Products of Sobolev functions]\label{thm:sobolev-algebra}
 \uses{def:sobolev-space-higher-order, def:lipschitz-domain}
-\origin{\cite[Theorem~6.1 and Corollary~6.3]{BehzadanHolst2021} (with $s_1=s_2=s=k$ and $p_1=p_2=p$)}
+\origin{\cite[Theorem~6.1 and Corollary~6.3]{BehzadanHolst2021} (with $s_1=s_2=s=k$ and $p_1=p_2=p$, without the formula for the derivatives)}
 Let $\Omega$ be $\mathbb{R}^n$ or a bounded Lipschitz domain, and let $1\le p<\infty$ and $kp>n$. There is a constant $C$ such that for all $u,v\in W^{k,p}(\Omega)$ the product $uv$ belongs to $W^{k,p}(\Omega)$, with
 \[
 \|uv\|_{k,p}\le C\,\|u\|_{k,p}\,\|v\|_{k,p}\quad\text{and}\quad\partial^\alpha(uv)=\sum_{\beta\le\alpha}\binom\alpha\beta\,\partial^\beta u\;\partial^{\alpha-\beta}v\quad(|\alpha|\le k).
@@ -284,13 +284,13 @@ So $W^{k,p}(\Omega)$ is a commutative algebra for $kp>n$, and $C\,\|\cdot\|_{k,p
 \history
 
 Sobolev's paper of 1938 treats derivatives of any order $l$ from the start: functions on $\mathbb{R}^n$ whose derivatives up to the order $l$ are integrable to a power $p>1$ on bounded regions, with $lp<n$, are integrable there to the power $q$ with $1/q=1/p-l/n$ \cite{Sobolev1938}. The derivation by repeated application of the inequalities of first order is that of the books of Gilbarg and Trudinger \cite{GilbargTrudinger2001} and
-of Brezis \cite{Brezis2011}. Nirenberg stated in his lectures, published in 1959, inequalities between the norms of the derivatives of order $j$, those of order $m$, and the function itself, for all exponents for which they are possible on $\mathbb{R}^n$ up to two exceptional cases \cite{Nirenberg1959}. The first inequality of
+of Brezis \cite{Brezis2011}. Nirenberg stated in his lectures, published in 1959, inequalities between the norms of the derivatives of order $j$, those of order $m$, and the function itself, for all exponents for which they are possible on $\mathbb{R}^n$ up to two exceptional cases, and he reported that Gagliardo had proved almost equivalent results \cite{Nirenberg1959}. The first inequality of
 Theorem~\ref{thm:interpolation-zero-boundary-higher-order} is the case of equal exponents.
 
 Ehrling proved in 1954 inequalities between integrals of squares of the derivatives of functions that are smooth up to the boundary of a domain, among them one like that of Theorem~\ref{thm:interpolation-lipschitz-domains}, and he used them in the study of eigenvalue problems for elliptic operators of higher order \cite{Ehrling1954}. Brezis gives Lemma~\ref{lem:compact-operator-interpolation} as an exercise, with the title \emph{A lemma of J.-L. Lions}
 \cite{Brezis2011}.
 
-Behzadan and Holst examined in 2021 under which conditions the product of two functions in Sobolev spaces belongs to a third one, for derivatives of integer and of fractional order. They pointed out that a theorem of Zolesio of 1977 had been cited in greater generality than it was proved, and they gave a counterexample \cite{BehzadanHolst2021}.
+Behzadan and Holst examined in 2021 under which conditions the product of two functions in Sobolev spaces belongs to a third one, for derivatives of integer and of fractional order. They pointed out that multiplication theorems of Zolesio of 1977 had been cited in slightly greater generality than they were proved, and they gave a counterexample for derivatives of fractional order \cite{BehzadanHolst2021}.
 
 % formalisation-note
 

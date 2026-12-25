@@ -1,7 +1,7 @@
 (sec-sobolev-embeddings-higher-order)=
 # Embeddings of Sobolev spaces of higher order
 
-Derivatives in $L^p$ can be exchanged for a larger exponent. A function on $\mathbb{R}^n$ with $m$ derivatives in $L^p$ belongs to $L^q$ with $\frac1q=\frac1p-\frac mn$ if the right-hand side is positive, and it is continuous if the right-hand side is negative. For $m=1$ these are the inequalities of [](#sec-sobolev-inequalities) and [](#sec-morrey-inequality), and the
+Derivatives in $L^p$ can be exchanged for a larger exponent. A function in $W^{m,p}(\mathbb{R}^n)$ belongs to $L^q(\mathbb{R}^n)$ with $\frac1q=\frac1p-\frac mn$ if the right-hand side is positive, and it is continuous if the right-hand side is negative. For $m=1$ these are the inequalities of [](#sec-sobolev-inequalities) and [](#sec-morrey-inequality), and the
 general case follows by applying them repeatedly to the derivatives. In the limiting case $mp=n$ the function belongs to $L^q$ for all finite $q\ge p$. It is continuous for $p=1$, but it can be unbounded for $p>1$.
 
 This page contains:
@@ -60,7 +60,7 @@ as we see from the embedding of $W^{1,r}(\Omega)$ in $L^{r^*}(\Omega)$ for the d
 
 (1) For $i<m$ we have $\frac1{p_i}\ge\frac1p-\frac{m-1}n>\frac1n$, so $p_i<n$ and $p_{i+1}=p_i^*$. We apply the inequality $m$ times and get $\|v\|_{p_m}\le C\,\|v\|_{m,p}$, where $p_m=\frac{np}{n-mp}$. For $p\le q\le p_m$ Hölder's inequality gives $\|v\|_q\le\max(\|v\|_p,\|v\|_{p_m})$.
 
-(2) Now $p_{m-1}=n$, and $p_i<n$ for $i<m-1$. We apply the inequality $m-1$ times and get $\|v\|_{1,n}\le C\,\|v\|_{m,p}$. So $\|v\|_q\le C\,\|v\|_{m,p}$ for $n\le q<\infty$ by the embeddings of $W^{1,n}(\Omega)$ in {prf:ref}`cor-sobolev-embeddings`(1) and {prf:ref}`thm-sobolev-embeddings-lipschitz`(1). As $v\in L^p(\Omega)$ and $p\le n$,
+(2) If $n=1$ and $\Omega=\mathbb{R}$, then $m=p=1$, and $|v(x)|\le2\,\|v\|_{1,1}$ for almost all $x$ by {prf:ref}`thm-sobolev-one-variable`(3) with $\ell=1$. As $v\in L^1(\mathbb{R})$, this proves the claim. In the other cases $p_{m-1}=n$, and $p_i<n$ for $i<m-1$. We apply the inequality $m-1$ times and get $\|v\|_{1,n}\le C\,\|v\|_{m,p}$. So $\|v\|_q\le C\,\|v\|_{m,p}$ for $n\le q<\infty$ by the embeddings of $W^{1,n}(\Omega)$ in {prf:ref}`cor-sobolev-embeddings`(1) and {prf:ref}`thm-sobolev-embeddings-lipschitz`(1). As $v\in L^p(\Omega)$ and $p\le n$,
 this holds for $p\le q\le n$ too, by Hölder's inequality.
 
 (3) We first show, by induction on $m$, that $v$ is equal almost everywhere to a continuous function for which the two inequalities hold with $\beta=0$. Let $r=\frac n{1-\alpha}$, and $r=\infty$ for $\alpha=1$. Then $n<r\le\infty$ and $\alpha=1-n/r$.
@@ -113,7 +113,7 @@ Let $m\ge1$ and $1<p<\infty$ with $mp=n$. Then $m<n$, so $n\ge2$. Let $f(x)=\log
 
 For $|\alpha|\ge1$ the derivative $\partial^\alpha f$ is homogeneous of degree $-|\alpha|$, so $|\partial^\alpha f|\le C\,|x|^{-|\alpha|}$. By the chain rule $\partial^\alpha(\log f)$ is a linear combination of products $f^{-i}\,\partial^{\alpha^1}f\cdots\partial^{\alpha^i}f$ with $i\ge1$ and $\alpha^1+\dots+\alpha^i=\alpha$, where all $|\alpha^l|\ge1$. As $f>1$, this gives
 $$
-|\partial^\alpha(\log f)(x)|\le\frac{C}{|x|^{|\alpha|}\log(1/|x|)}\qquad\text{for all }|\alpha|\ge1,
+|\partial^\alpha(\log f)(x)|\le\frac{C}{|x|^{|\alpha|}\log(1/|x|)}\qquad\text{for all }|\alpha|\ge1.
 $$
 For $|\alpha|\le m$ the $p$-th power of the right-hand side is integrable near $0$, because $|\alpha|p\le mp=n$ and
 $$
@@ -122,11 +122,11 @@ $$
 So $u$ and its classical derivatives of orders at most $m$ on $\mathbb{R}^n\setminus\{0\}$ belong to $L^p$. They are the weak derivatives of $u$ on $\mathbb{R}^n$: if we integrate $\partial^\alpha u\,\partial_i\varphi$ with $|\alpha|\le m-1$ and a test function $\varphi$ by parts on the set $|x|>\delta$, the boundary terms are at most a constant times
 $\delta^{n-1}(\delta^{-(m-1)}+\log\log(1/\delta))$, and this tends to $0$ for $\delta\to0$, because $m\le n-1$. The claim follows by {prf:ref}`prop-higher-weak-derivative-properties`(2).
 
-Hence the case $q=\infty$ is excluded in {prf:ref}`thm-sobolev-embeddings-higher-order`(2) for good reason. The exception for $\alpha=1$ in (3) is needed as well. The function $v(x)=x_1u(x)$ belongs to $W^{m+1,p}(\mathbb{R}^n)$, by the same estimates, but $\partial_1v=u+x_1\,\partial_1u$ is unbounded near $0$, because $|x_1\,\partial_1u|$ is bounded there. So $v$ is
-not equal almost everywhere to a Lipschitz function.
+Hence for $p>1$ the case $q=\infty$ is excluded in {prf:ref}`thm-sobolev-embeddings-higher-order`(2) for good reason. The exception for $\alpha=1$ in (3) is needed for $p>1$ as well. The function $v(x)=x_1u(x)$ belongs to $W^{m+1,p}(\mathbb{R}^n)$, by the same estimates, but $\partial_1v=u+x_1\,\partial_1u$ is unbounded near $0$, because $|x_1\,\partial_1u|$ is bounded there. So $v$ is
+not equal almost everywhere to a Lipschitz function. For $p=1$ and $\Omega=\mathbb{R}^n$ neither restriction is needed, by {prf:ref}`thm-critical-embedding-order-n`.
 :::
 
-On an arbitrary open set, functions in $W^{k,p}(\Omega)$ need not be bounded, but they are continuous in the interior.
+For $kp>n$ the functions in $W^{k,p}(\Omega)$ need not be bounded if $\Omega$ is an arbitrary open set, but they are continuous on $\Omega$.
 
 :::{prf:proposition} Classical derivatives in the interior
 :label: prop-sobolev-interior-continuity
@@ -222,7 +222,7 @@ Let $\theta=j/k$, and let $C$ be the constant of the first inequality. By the in
 $$
 C\,a_k^\theta\,a_0^{1-\theta}=(\varepsilon a_k)^\theta\,\bigl(C^{1/(1-\theta)}\,\varepsilon^{-\theta/(1-\theta)}\,a_0\bigr)^{1-\theta}\le\varepsilon\,a_k+C^{1/(1-\theta)}\,\varepsilon^{-\theta/(1-\theta)}\,a_0,
 $$
-and $\theta/(1-\theta)=j/(k-j)$. For $\Omega=\mathbb{R}^n$ we use {prf:ref}`prop-sobolev-zero-higher-order`(4).
+and $\theta/(1-\theta)=j/(k-j)$. As $C=c^{jk-j^2}\ge1$, the constant $C^{1/(1-\theta)}$ serves for both inequalities. For $\Omega=\mathbb{R}^n$ we use {prf:ref}`prop-sobolev-zero-higher-order`(4).
 :::
 
 :::{prf:theorem} Intermediate derivatives on Lipschitz domains
@@ -282,9 +282,10 @@ regions, with $lp<n$, are integrable there to the power $q$ with $1/q=1/p-l/n$
 is that of the books of Gilbarg and Trudinger {cite:p}`GilbargTrudinger2001` and of Brezis
 {cite:p}`Brezis2011`. Nirenberg stated in his lectures, published in 1959, inequalities between
 the norms of the derivatives of order $j$, those of order $m$, and the function itself, for all
-exponents for which they are possible on $\mathbb{R}^n$ up to two exceptional cases
-{cite:p}`Nirenberg1959`. The first inequality of
-{prf:ref}`thm-interpolation-zero-boundary-higher-order` is the case of equal exponents.
+exponents for which they are possible on $\mathbb{R}^n$ up to two exceptional cases, and he
+reported that Gagliardo had proved almost equivalent results {cite:p}`Nirenberg1959`. The first
+inequality of {prf:ref}`thm-interpolation-zero-boundary-higher-order` is the case of equal
+exponents.
 
 Ehrling proved in 1954 inequalities between integrals of squares of the derivatives of functions
 that are smooth up to the boundary of a domain, among them one like that of
@@ -295,8 +296,9 @@ Lions* {cite:p}`Brezis2011`.
 
 Behzadan and Holst examined in 2021 under which conditions the product of two functions in Sobolev
 spaces belongs to a third one, for derivatives of integer and of fractional order. They pointed
-out that a theorem of Zolesio of 1977 had been cited in greater generality than it was proved, and
-they gave a counterexample {cite:p}`BehzadanHolst2021`.
+out that multiplication theorems of Zolesio of 1977 had been cited in slightly greater generality
+than they were proved, and they gave a counterexample for derivatives of fractional order
+{cite:p}`BehzadanHolst2021`.
 
 % formalisation-note
 
