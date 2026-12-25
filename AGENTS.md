@@ -114,8 +114,13 @@ and formats, and stay.
 which is the label of its `\section` without `sec:`, as in `05C35+triangle-removal-lemma` for
 `sec:triangle-removal-lemma`. The introduction of an area has the class of the area, as in
 `05-XX+about-combinatorics`; the front matter has no such tag. The keyword names the page: it
-is unique in ModernMath and never changes, so choose the label of a new page with care (a few
-small-letter words with hyphens, the subject and not the MSC2020 code) and never rename it. The
+is unique in ModernMath and never changes, so choose the label of a new page with care and never
+rename it. It is a few small-letter words with hyphens that say what the page is about to a
+reader who sees only them: no abbreviation (`sec:universal-minimal-flow`, not `sec:umf`), and no
+word that other pages could claim as well (`sec:limits-colimits`, not `sec:limits`); write
+`cstar` for C*. Some older pages have labels that are not like this; `latex/page-keywords.tsv`
+gives them another keyword (the label, a tab, the keyword), and their labels stay. Never change
+or drop a line of it that is in `main`. The
 code only says what the page is about. The tags are computed (`latex/tools/page_tags.py`), so
 never write one in the sources, and a new page needs nothing more than its label and its line in
 `msc/entries.tsv`. A tag that a page once had goes on naming it: when the primary code of a

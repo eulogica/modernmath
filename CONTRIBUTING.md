@@ -132,7 +132,8 @@ Then open a pull request on GitHub. The requirements for the builds are in the
 [README](README.md). New statements get permanent tags when `latex/build.sh`
 runs. Commit the updated `latex/tags` file with your change, and never edit or
 delete its existing lines. The tag of a page, such as `05C35+triangle-removal-lemma`, is
-made from its primary MSC2020 code and its label, so never rename the label of a page. If
+made from its primary MSC2020 code and its label (or the keyword that
+`latex/page-keywords.tsv` gives to the label), so never rename the label of a page. If
 you change its primary code, or merge it into another page, record the tag it had in
 `legacy/page-tags.tsv` (`python3 latex/tools/tags.py check --base origin/main` says how).
 

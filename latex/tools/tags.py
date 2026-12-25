@@ -34,7 +34,9 @@ Usage:
                                     # if a tag is malformed or lies in a block
                                     # that no part owns, or if the tag blocks or
                                     # the registration of the parts are wrong, or
-                                    # if the label of a page gives it no tag or
+                                    # if the label of a page gives it no tag, two
+                                    # pages have the same keyword, or
+                                    # latex/page-keywords.tsv or
                                     # legacy/page-tags.tsv is wrong
     python3 tools/tags.py check --base REV
                                     # also fail unless latex/tags begins with
@@ -329,7 +331,8 @@ def main():
                   "latex/tools/layout.py (PARTS) owns: give it back to the part of those tags "
                   "(a block is never given to another part)")
         now, former = page_tags.current(), page_tags.read_former()
-        wrong = block_errors() + layout.registration_errors() + page_tags.errors(now, former)
+        wrong = (block_errors() + layout.registration_errors() + page_tags.errors(now, former)
+                 + page_tags.keyword_errors(now))
         for line in wrong:
             print(line)
         grown = fresh = lost = []
