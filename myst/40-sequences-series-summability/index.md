@@ -1,5 +1,5 @@
 ---
-description: "Sequences, series, and summability, the area 40-XX of MSC2020: sums of families, geometric series, reciprocal powers, and the Mathlib files on these subjects."
+description: "Sequences, series, and summability, the area 40-XX of MSC2020: sums of families, geometric series, reciprocal powers."
 ---
 
 (sec-about-sequences-series-summability)=
@@ -28,9 +28,6 @@ unconditional convergence of a series in a Banach space
 ({prf:ref}`def-unconditional-convergence`). A sum is named only when the
 family is summable and the codomain is a Hausdorff space. In a $p$-series the
 sum starts at the positive integers: the power $0^p$ is left undefined.
-
-The folders and files of Mathlib on these
-subjects are listed at the foot of the page.
 
 ```{toctree}
 :maxdepth: 1
