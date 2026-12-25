@@ -300,9 +300,9 @@ date from the time of Cauchy. He credited to Cauchy the theorem on elements of p
 reference to a memoir of 1844 (Preface and §76 of {cite}`Burnside1897`). Sylow quoted this theorem
 as known at the beginning of his paper of 1872 (p. 584 of {cite}`Sylow1872`). Burnside derived it
 from the class equation together with the theorem of Sylow (§77 of {cite}`Burnside1897`). The
-proof on this page, by cyclic permutations of a sequence, is the one that McKay gave in a note of
-1959. His theorem also contains the statement that the number of solutions of $g^p=1$ is a
-multiple of $p$ (p. 119 of {cite}`McKay1959`).
+proof on this page, by cyclic permutations of a sequence, is the one in the book of Hungerford,
+which credits it to J. H. McKay. It shows more than the existence, namely that the number of
+solutions of $g^p=1$ is a multiple of $p$ (Chapter II, Theorem 5.2 of {cite}`Hungerford1980`).
 
 The formula for the number of orbits is in the first edition of Burnside's book, first for
 transitive groups and then in general (§118 of {cite}`Burnside1897`). Burnside says there that it

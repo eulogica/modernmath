@@ -251,14 +251,14 @@ $g$ fixes are the elements $h$ with $gh=hg$. So $k\cdot|G|$ is the number of pai
 \end{proof}
 
 \begin{theorem}[Cauchy's theorem on elements of prime order]\label{thm:cauchy-prime-order}
-\origin{\cite[\S\S76 and~77]{Burnside1897}; \cite[1.6.17]{Robinson1996}; \cite[p.~119]{McKay1959}}
+\origin{\cite[\S\S76 and~77]{Burnside1897}; \cite[1.6.17]{Robinson1996}; \cite[Chapter~II, Theorem~5.2]{Hungerford1980}}
 Let $G$ be a finite group, and let $p$ be a prime number that divides $|G|$. Then the number of elements $g$ of $G$ with $g^p=1$ is divisible
 by $p$. In particular $G$ has an element of order $p$.
 \end{theorem}
 
 \begin{proof}
 \uses{def:transitive-faithful, thm:orbit-stabiliser}
-\source{\cite[p.~119]{McKay1959}}
+\source{\cite[Chapter~II, Theorem~5.2]{Hungerford1980}}
 Let $X$ be the set of all $(g_1,\dots,g_p)\in G^p$ with $g_1g_2\cdots g_p=1$. The elements $g_1,\dots,g_{p-1}$ can be chosen arbitrarily, and
 they determine $g_p$. So $|X|=|G|^{p-1}$, and this number is divisible by $p$ because $p-1\ge1$. If $(g_1,\dots,g_p)\in X$, then
 \[
@@ -299,8 +299,9 @@ $(1\,3)(2\,4)$, and $(1\,4)(2\,3)$. These are the even permutations of $\{1,2,3,
 In the preface of his book of 1897 Burnside wrote that the theory of finite groups may be said to date from the time of Cauchy. He credited
 to Cauchy the theorem on elements of prime order, with a reference to a memoir of 1844 \cite[Preface and \S76]{Burnside1897}. Sylow quoted
 this theorem as known at the beginning of his paper of 1872 \cite[p.~584]{Sylow1872}. Burnside derived it from the class equation together with
-the theorem of Sylow \cite[\S77]{Burnside1897}. The proof on this page, by cyclic permutations of a sequence, is the one that McKay gave in a
-note of 1959. His theorem also contains the statement that the number of solutions of $g^p=1$ is a multiple of $p$ \cite[p.~119]{McKay1959}.
+the theorem of Sylow \cite[\S77]{Burnside1897}. The proof on this page, by cyclic permutations of a sequence, is the one in the book of
+Hungerford, which credits it to J. H. McKay. It shows more than the existence, namely that the number of solutions of $g^p=1$ is a multiple of $p$
+\cite[Chapter~II, Theorem~5.2]{Hungerford1980}.
 
 The formula for the number of orbits is in the first edition of Burnside's book, first for transitive groups and then in general
 \cite[\S118]{Burnside1897}. Burnside says there that it is the first of a series of similar formulae that are due to Frobenius, and refers to a
