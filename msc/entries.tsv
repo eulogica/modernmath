@@ -249,6 +249,9 @@ stem	primary	secondary	note
 26-real-functions/02-extended-real-numbers	26A03	40A05 54F05 54E35	limits superior of sequences (40A05); order topologies (54F05); extended pseudometrics (54E35)
 28-measure-and-integration/01-measures-and-extension	28A12	28A05	sigma-algebras and measurable sets (28A05)
 30-complex-variable/01-riemann-surfaces	30F20	03E15 32Q99	conformal equivalence under Borel reducibility, as Hjorth and Kechris
+35-partial-differential-equations/04-classical-maximum-principles	35B50	35J15 35B51 35B45	maximum principles for elliptic equations of second order (35J15); comparison principles (35B51); bounds for solutions (35B45)
+35-partial-differential-equations/05-maximum-principle-weak-solutions	35B50	35J25 35D30 35B45 35B51	the maximum principle for weak solutions (35D30); the Dirichlet problem (35J25); bounds for solutions (35B45); comparison principles (35B51)
+35-partial-differential-equations/06-aleksandrov-bakelman-pucci	35B50	35J15 35B45 28A75	the maximum principle for strong solutions of elliptic equations in non-divergence form (35J15), with estimates (35B45); the measure of the image of a contact set (28A75)
 35-partial-differential-equations/01-dirichlet-problem	35J25	35J20 35D30 35A15	Dirichlet's principle (35J20, 35A15); weak solutions (35D30)
 35-partial-differential-equations/02-interior-regularity	35J15	35B65 35B45 35D30	interior regularity of weak solutions (35B65, 35D30); estimates of the derivatives (35B45)
 35-partial-differential-equations/03-boundary-regularity	35J25	35B65 35B45	regularity up to the boundary for the Dirichlet problem (35B65), with estimates (35B45)
@@ -333,6 +336,7 @@ stem	primary	secondary	note
 46-functional-analysis/112-sobolev-embeddings-higher-order	46E35	46B50 26D10 46J10	embeddings of Sobolev spaces of higher order; compact embeddings (46B50); inequalities between derivatives (26D10); algebras of Sobolev functions (46J10)
 46-functional-analysis/113-polynomial-approximation-sobolev	46E35	41A10 65D05	approximation of Sobolev functions by polynomials (41A10); the error of linear interpolation (65D05)
 46-functional-analysis/117-difference-quotients-sobolev	46E35	35B65	difference quotients of Sobolev functions, a tool for the regularity of weak solutions (35B65)
+46-functional-analysis/126-truncations-sobolev-functions	46E35	35B50	positive parts and truncations of Sobolev functions, and inequalities on the boundary, for maximum principles (35B50)
 46-functional-analysis/114-fractional-sobolev-spaces	46E35	46B50	fractional Sobolev spaces; compact embeddings (46B50)
 46-functional-analysis/116-bessel-potential-spaces	46E35	42B35 46F12	Bessel potential spaces; function spaces defined by the Fourier transform (42B35), Fourier multipliers on tempered distributions (46F12)
 46-functional-analysis/118-bochner-integral	46E40	46G10 28B05	Lebesgue spaces of functions with values in a Banach space; the Bochner integral (46G10, 28B05)
