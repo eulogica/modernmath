@@ -122,6 +122,10 @@ projections and positive elements](#sec-hereditary-subalgebras). Four pages trea
 continues with [the spectral theorem and the Borel functional
 calculus](#sec-spectral-theorem),
 [normal elements of C\*-algebras and commutation](#sec-normal-elements),
+the continuous functional calculus in more detail, with [its rules](#sec-rules-functional-calculus),
+[its continuity](#sec-continuity-functional-calculus),
+[powers and logarithms](#sec-powers-logarithms-cstar), and
+[the relation between order and norm](#sec-order-norm-cstar),
 [normal functionals and the
 predual
 ([](#sec-normal-functionals)), the characterisation of

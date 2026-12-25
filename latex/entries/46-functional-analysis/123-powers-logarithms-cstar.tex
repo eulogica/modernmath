@@ -1,0 +1,257 @@
+\section{Absolute values, powers, and logarithms in C*-algebras}\label{sec:powers-logarithms-cstar}
+
+Several functions of elements of a C*-algebra are used so often that they have their own names. Every element $x$ has an absolute value
+$|x|$, every self-adjoint element has a positive and a negative part, a positive element $a$ has powers $a^t$ with real exponents, and a
+positive invertible element has a logarithm. All of them are defined by the continuous functional calculus, and they satisfy the usual
+rules as long as the elements commute.
+
+This page contains the following statements.
+\begin{itemize}
+\item Definition~\ref{def:absolute-value-cstar}: the absolute value.
+\item Proposition~\ref{prop:absolute-value-cstar-rules}: its rules.
+\item Proposition~\ref{prop:absolute-value-normal}: absolute values of normal elements.
+\item Theorem~\ref{thm:positive-negative-parts}: the positive and the negative part.
+\item Definition~\ref{def:powers-positive}: powers with real exponents.
+\item Theorem~\ref{thm:powers-rules}: their rules.
+\item Proposition~\ref{prop:powers-commuting}: products of commuting elements.
+\item Definition~\ref{def:logarithm-positive}: the logarithm.
+\item Theorem~\ref{thm:logarithm-exponential}: the logarithm and the exponential are inverse to each other.
+\item Proposition~\ref{prop:logarithm-rules}: the rules of the logarithm.
+\item Proposition~\ref{prop:logarithm-limit}: the logarithm as a limit of powers.
+\end{itemize}
+
+Throughout, $A$ is a C*-algebra (Definition~\ref{def:cstar-algebra}). It has a unit where this is said. If $a\in A$ is positive and $f$ is
+a continuous function on $[0,\infty)$ with $f(0)=0$, then $f(a)\in A$ is defined by Theorem~\ref{thm:functional-calculus-without-unit}. If
+$A$ has a unit, the condition $f(0)=0$ is not needed (Corollary~\ref{cor:functional-calculus}).
+
+\begin{definition}[Absolute value]\label{def:absolute-value-cstar}
+\uses{thm:astar-a-positive, cor:square-root}
+\source{\cite[II.3.1.7]{Blackadar2006}}
+The \emph{absolute value} of an element $x$ of $A$ is the positive element $|x|=(x^*x)^{1/2}$ of $A$.
+\end{definition}
+
+For operators on a Hilbert space this is the absolute value of Definition~\ref{def:operator-absolute-value}.
+
+\begin{proposition}[Rules for the absolute value]\label{prop:absolute-value-cstar-rules}
+\uses{def:absolute-value-cstar}
+Let $x\in A$.
+\begin{enumerate}
+\item $|x|$ is the only positive element $b\in A$ with $b^2=x^*x$. If $x$ is positive, then $|x|=x$.
+\item $\|\,|x|\,\|=\|x\|$ and $|\lambda x|=|\lambda|\,|x|$ for $\lambda\in\mathbb{C}$.
+\item If $\pi$ is a $*$-homomorphism of $A$ into a C*-algebra, then $\pi(|x|)=|\pi(x)|$.
+\item If $A$ has a unit and $x$ is invertible, then $|x|$ is invertible, and $x|x|^{-1}$ is unitary.
+\item The map $x\mapsto|x|$ is continuous.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{thm:astar-a-positive, cor:square-root, prop:functional-calculus-homomorphisms, cor:functional-calculus-continuous-sets, prop:unitisation}
+(1) This is Corollary~\ref{cor:square-root} for $x^*x$. (2) We have $\|\,|x|\,\|^2=\|\,|x|^2\|=\|x^*x\|=\|x\|^2$. The element
+$|\lambda|\,|x|$ is positive, and its square is $(\lambda x)^*(\lambda x)$. So the second claim follows from (1). (3) The element
+$\pi(|x|)$ is positive by Proposition~\ref{prop:functional-calculus-homomorphisms}, since it is the square of $\pi(|x|^{1/2})$ and this
+element is self-adjoint. Its square is $\pi(x)^*\pi(x)$. (4) If $x$ is invertible, then so are $x^*x=|x|^2$ and $|x|$. The element
+$u=x|x|^{-1}$ is invertible, and $u^*u=|x|^{-1}x^*x|x|^{-1}=1$, so $u$ is unitary. (5) The map $x\mapsto x^*x$ is continuous, and the
+square root is continuous on the positive elements by Corollary~\ref{cor:functional-calculus-continuous-sets}, applied in $\widetilde{A}$
+(Proposition~\ref{prop:unitisation}) if $A$ has no unit.
+\end{proof}
+
+\begin{proposition}[Normal elements]\label{prop:absolute-value-normal}
+\uses{def:absolute-value-cstar, thm:functional-calculus-without-unit}
+\begin{enumerate}
+\item Let $x\in A$ be normal. Then $|x|=f(x)$ for the function $f(\lambda)=|\lambda|$, and
+  $\sigma'(|x|)=\{|\lambda|:\lambda\in\sigma'(x)\}$. The elements $x$ and $|x|$ commute.
+\item An element $x\in A$ is normal if and only if $|x|=|x^*|$.
+\item Let $x,y\in A$ with $xy=yx$ and $xy^*=y^*x$. Then $|x|$ and $|y|$ commute, and $|xy|=|x|\,|y|$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:absolute-value-cstar-rules, thm:functional-calculus-without-unit, prop:functional-calculus-commutation, cor:order-conjugation}
+(1) Let $h=f^{1/2}$. Then $f(x)=h(x)^*h(x)$ is positive, and its square is $x^*x$, because $f(\lambda)^2=\bar\lambda\lambda$. So
+$f(x)=|x|$ by Proposition~\ref{prop:absolute-value-cstar-rules}. The other claims follow from
+Theorem~\ref{thm:functional-calculus-without-unit}. (2) The equation $|x|=|x^*|$ holds if and only if the squares $x^*x$ and $xx^*$ of
+these elements are equal, again by Proposition~\ref{prop:absolute-value-cstar-rules}.
+
+(3) By taking adjoints we get $x^*y^*=y^*x^*$ and $yx^*=x^*y$. So $x$ and $x^*$ commute with $y$ and $y^*$, and $x^*x$ commutes with
+$y^*y$. By Proposition~\ref{prop:functional-calculus-commutation}, $|x|$, $|x|^{1/2}$, and $|y|$ commute with each other. So
+$|x|\,|y|=|x|^{1/2}|y|\,|x|^{1/2}$ is positive by Corollary~\ref{cor:order-conjugation}. The square of this element is
+$x^*x\,y^*y=y^*x^*xy=(xy)^*(xy)$. Hence it is $|xy|$ by Proposition~\ref{prop:absolute-value-cstar-rules}.
+\end{proof}
+
+\begin{theorem}[Positive and negative part]\label{thm:positive-negative-parts}
+\uses{def:absolute-value-cstar, cor:positive-decomposition}
+\source{\cite[II.3.1.2(vi) and~II.3.1.7]{Blackadar2006}}
+Let $a\in A$ be self-adjoint, and let $a_+=f(a)$ and $a_-=g(a)$ for $f(t)=\max\{t,0\}$ and $g(t)=\max\{-t,0\}$.
+\begin{enumerate}
+\item $a_+$ and $a_-$ are positive, $a=a_+-a_-$, $a_+a_-=0$, and $|a|=a_++a_-$.
+\item If $b,c\in A$ are positive with $a=b-c$ and $bc=0$, then $b=a_+$ and $c=a_-$.
+\item $\|a\|=\max\{\|a_+\|,\|a_-\|\}$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{thm:functional-calculus-without-unit, prop:absolute-value-normal, prop:absolute-value-cstar-rules, cor:positive-cone}
+We have $f\geq0$, $g\geq0$, $f(t)-g(t)=t$, $f(t)g(t)=0$, and $f(t)+g(t)=|t|$. So (1) follows from
+Theorem~\ref{thm:functional-calculus-without-unit} and Proposition~\ref{prop:absolute-value-normal}. The norms of $a$, $a_+$, and $a_-$
+are the maxima of $|t|$, $f(t)$, and $g(t)$ on $\sigma'(a)$. This proves (3).
+
+(2) By taking adjoints we get $cb=0$. So $(b+c)^2=b^2+c^2=(b-c)^2=a^2$. The element $b+c$ is positive (Corollary~\ref{cor:positive-cone}),
+and $a^2=a^*a$. By Proposition~\ref{prop:absolute-value-cstar-rules}, $b+c=|a|=a_++a_-$. Together with $b-c=a=a_+-a_-$ this gives $b=a_+$
+and $c=a_-$.
+\end{proof}
+
+\begin{definition}[Powers of positive elements]\label{def:powers-positive}
+\uses{thm:functional-calculus-without-unit, cor:functional-calculus, cor:square-root}
+\source{\cite[II.3.1.2(vii)]{Blackadar2006}}
+Let $a\in A$ be positive and $t>0$. The \emph{power} $a^t$ is the element $f(a)$ for the function $f(\lambda)=\lambda^t$ on $[0,\infty)$.
+If $A$ has a unit, we set $a^0=1$. If $A$ has a unit and $a$ is positive and invertible, then $a^t$ is defined for all $t\in\mathbb{R}$ as
+the element $f(a)$ for the function $f(\lambda)=\lambda^t$ on $\sigma(a)\subseteq(0,\infty)$.
+\end{definition}
+
+If $a$ is positive and invertible and $t>0$, both definitions give the same element, since the two functions agree on $\sigma(a)$. For
+natural numbers $t$ the element $a^t$ is the usual power, and for $t=\frac12$ it is the square root of Corollary~\ref{cor:square-root}.
+
+\begin{theorem}[Rules for powers]\label{thm:powers-rules}
+\uses{def:powers-positive}
+\source{\cite[II.3.1.2(vii)]{Blackadar2006}}
+Let $a\in A$ be positive and let $s,t>0$.
+\begin{enumerate}
+\item $a^t$ is positive, $\sigma'(a^t)=\{\lambda^t:\lambda\in\sigma'(a)\}$, and $\|a^t\|=\|a\|^t$.
+\item $a^sa^t=a^{s+t}$ and $(a^s)^t=a^{st}$.
+\item $a^{1/t}$ is the only positive element $b\in A$ with $b^t=a$.
+\item The map $(t,a)\mapsto a^t$ is continuous on $(0,\infty)\times A_+$.
+\item Let $A$ have a unit and let $a$ be invertible. Then (2) holds for all $s,t\in\mathbb{R}$. For all $t\in\mathbb{R}$ the element $a^t$
+  is positive and invertible, $\sigma(a^t)=\{\lambda^t:\lambda\in\sigma(a)\}$, and $(a^t)^{-1}=a^{-t}=(a^{-1})^t$. The map
+  $(t,a)\mapsto a^t$ is continuous on the product of $\mathbb{R}$ and the set of the positive invertible elements.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{thm:functional-calculus-without-unit, prop:functional-calculus-rules, cor:functional-calculus, thm:special-spectrum,
+cor:functional-calculus-parameters, cor:functional-calculus-continuous-sets, prop:unitisation} For positive numbers $\lambda$ the rules
+$\lambda^s\lambda^t=\lambda^{s+t}$ and $(\lambda^s)^t=\lambda^{st}$ hold. So (1) and (2) follow from
+Theorem~\ref{thm:functional-calculus-without-unit}, where the norm is the maximum of $\lambda^t$ on $\sigma'(a)$. By (2), $(a^{1/t})^t=a$.
+If $b$ is positive and $b^t=a$, then $b=(b^t)^{1/t}=a^{1/t}$. This proves (3).
+
+(4) If $A$ has no unit, we replace it by $\widetilde{A}$ (Proposition~\ref{prop:unitisation}). Let $r>0$, let $K=[0,r]$, and let $X$ be
+the set of the pairs $(t,a)$ with $t>0$, $a\in A_+$, and $\|a\|<r$. The function $F((t,a),\lambda)=\lambda^t$ is continuous on
+$X\times K$. By Corollary~\ref{cor:functional-calculus-parameters} the map $(t,a)\mapsto a^t$ is continuous on $X$. The sets $X$ are open
+in $(0,\infty)\times A_+$ and cover it.
+
+(5) The algebraic claims follow in the same way from Proposition~\ref{prop:functional-calculus-rules},
+Corollary~\ref{cor:functional-calculus}, and Theorem~\ref{thm:special-spectrum}. For $r>1$ let $P_r$ be the set of the positive elements
+$a$ with $\sigma(a)\subseteq(1/r,r)$. By Corollary~\ref{cor:functional-calculus-continuous-sets}, applied to the open set
+$\{\lambda\in\mathbb{C}:1/r<|\lambda|<r\}$, $P_r$ is open in $A_+$. Every positive invertible element belongs to $P_r$ for some $r$. The
+function $\lambda^t$ is continuous on $\mathbb{R}\times[1/r,r]$, and Corollary~\ref{cor:functional-calculus-parameters} shows that
+$(t,a)\mapsto a^t$ is continuous on $\mathbb{R}\times P_r$.
+\end{proof}
+
+\begin{proposition}[Powers of commuting elements]\label{prop:powers-commuting}
+\uses{def:powers-positive}
+Let $a,b\in A$ be positive with $ab=ba$. Then $ab$ is positive, and $(ab)^t=a^tb^t$ for all $t>0$. If $A$ has a unit and $a$ and $b$ are
+invertible, this holds for all $t\in\mathbb{R}$.
+\end{proposition}
+
+\begin{proof}
+\uses{thm:commutative-gelfand-naimark, prop:functional-calculus-homomorphisms, cor:spectral-permanence, prop:unitisation}
+If $A$ has no unit, we replace it by $\widetilde{A}$ (Proposition~\ref{prop:unitisation}). Let $B$ be the C*-subalgebra generated by $1$,
+$a$, and $b$. It is commutative, and the spectra of its elements in $A$ and in $B$ are the same (Corollary~\ref{cor:spectral-permanence}).
+By Theorem~\ref{thm:commutative-gelfand-naimark} we may assume that $B=C(X)$ for a compact Hausdorff space $X$. Then $a$ and $b$ are
+functions with values in $[0,\infty)$, and so is $ab$. So $ab$ is positive. For $x\in X$ the map $h\mapsto h(x)$ is a $*$-homomorphism
+$B\to\mathbb{C}$. By Proposition~\ref{prop:functional-calculus-homomorphisms}, $h^t(x)=h(x)^t$ for every positive $h\in B$, and for all
+$t\in\mathbb{R}$ if $h$ is invertible. So the claim follows from the rule $(\lambda\mu)^t=\lambda^t\mu^t$ for numbers.
+\end{proof}
+
+\begin{definition}[Logarithm of a positive invertible element]\label{def:logarithm-positive}
+\uses{cor:functional-calculus}
+Let $A$ have a unit, and let $a\in A$ be positive and invertible. The \emph{logarithm} $\log(a)$ is the element $f(a)$ for the natural
+logarithm $f(\lambda)=\log\lambda$ on $\sigma(a)\subseteq(0,\infty)$.
+\end{definition}
+
+\begin{theorem}[Logarithm and exponential]\label{thm:logarithm-exponential}
+\uses{def:logarithm-positive, def:banach-exponential}
+Let $A$ have a unit. Then $h\mapsto\exp(h)$ is a homeomorphism of $A_{\mathrm{sa}}$ onto the set of the positive invertible elements of
+$A$, and the inverse map is $a\mapsto\log(a)$.
+\end{theorem}
+
+\begin{proof}
+\uses{prop:functional-calculus-power-series, cor:functional-calculus, thm:special-spectrum, cor:functional-calculus-continuous-sets}
+Let $h\in A$ be self-adjoint. By Proposition~\ref{prop:functional-calculus-power-series}, $\exp(h)=f(h)$ for $f(\lambda)=e^\lambda$, and
+this element is positive and invertible. Since $\log e^\lambda=\lambda$, Corollary~\ref{cor:functional-calculus} gives $\log(\exp(h))=h$.
+If $a$ is positive and invertible, then $\log(a)$ is self-adjoint (Theorem~\ref{thm:special-spectrum}), and $\exp(\log(a))=a$ because
+$e^{\log\lambda}=\lambda$. The exponential is continuous on $A_{\mathrm{sa}}$ by Corollary~\ref{cor:functional-calculus-continuous-sets}.
+The same corollary for the function $\lambda\mapsto\log|\lambda|$ on the open set $\mathbb{C}\setminus\{0\}$ shows that the logarithm is
+continuous.
+\end{proof}
+
+\begin{proposition}[Rules for the logarithm]\label{prop:logarithm-rules}
+\uses{def:logarithm-positive, def:powers-positive, thm:banach-logarithm}
+Let $A\neq0$ have a unit, and let $a\in A$ be positive and invertible.
+\begin{enumerate}
+\item $\log(a)$ is self-adjoint, $\sigma(\log(a))=\{\log\lambda:\lambda\in\sigma(a)\}$, and
+  $\|\log(a)\|=\max\{\log\|a\|,\log\|a^{-1}\|\}$.
+\item $\log(a^t)=t\log(a)$ and $a^t=\exp(t\log(a))$ for all $t\in\mathbb{R}$. In particular $\log(a^{-1})=-\log(a)$.
+\item If $b\in A$ is positive and invertible and $ab=ba$, then $\log(ab)=\log(a)+\log(b)$. In particular $\log(ra)=(\log r)1+\log(a)$ for
+  every real number $r>0$.
+\item If $\|a-1\|<1$, then $\log(a)$ is the sum of the series of Theorem~\ref{thm:banach-logarithm}.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{cor:functional-calculus, prop:functional-calculus-rules, thm:special-spectrum, prop:functional-calculus-power-series,
+thm:logarithm-exponential, prop:functional-calculus-commutation, prop:powers-commuting, prop:normal-norm, thm:exponential-sum} (1) The
+first two claims follow from Corollary~\ref{cor:functional-calculus} and Theorem~\ref{thm:special-spectrum}. Let $m$ and $M$ be the
+smallest and the largest element of $\sigma(a)$. Then $\|a\|=M$ and $\|a^{-1}\|=1/m$ (Proposition~\ref{prop:normal-norm}), and
+$\|\log(a)\|$ is the maximum of $|\log\lambda|=\max\{\log\lambda,-\log\lambda\}$ on $\sigma(a)$, that is, $\max\{\log M,-\log m\}$.
+
+(2) This follows from the rules $\log\lambda^t=t\log\lambda$ and $\lambda^t=e^{t\log\lambda}$ for numbers, with
+Corollary~\ref{cor:functional-calculus} and Proposition~\ref{prop:functional-calculus-power-series}.
+
+(3) The elements $h=\log(a)$ and $k=\log(b)$ commute by Proposition~\ref{prop:functional-calculus-commutation}. So
+$\exp(h+k)=\exp(h)\exp(k)=ab$ by Theorems~\ref{thm:exponential-sum} and~\ref{thm:logarithm-exponential}. The element $ab$ is positive
+(Proposition~\ref{prop:powers-commuting}) and invertible, and Theorem~\ref{thm:logarithm-exponential} gives $\log(ab)=h+k$. The last claim
+is the case $b=r1$.
+
+(4) Let $q=\|a-1\|<1$. Then $|\lambda-1|\leq q$ for all $\lambda\in\sigma(a)$. On this set the series of $\log\lambda$ in powers of
+$\lambda-1$ converges uniformly. Its partial sums are polynomials, and Proposition~\ref{prop:functional-calculus-rules} shows that the
+corresponding polynomials in $a$ converge to $\log(a)$.
+\end{proof}
+
+If $a$ and $b$ do not commute, then $ab$ is in general not positive, and $\exp(\log(a)+\log(b))$ is in general different from $ab$.
+
+\begin{proposition}[The logarithm as a limit of powers]\label{prop:logarithm-limit}
+\uses{def:logarithm-positive, def:powers-positive}
+\source{\cite[Section~2.1, equation~(2.8)]{Carlen2010}}
+Let $A$ have a unit, and let $a\in A$ be positive and invertible. Then
+\[
+\log(a)=\lim_{t\to0}\frac{a^t-1}{t}
+\]
+in the norm of $A$, where $t$ runs through the real numbers different from $0$.
+\end{proposition}
+
+\begin{proof}
+\uses{prop:functional-calculus-rules}
+By the exponential series, $|e^x-1-x|\leq\frac12x^2e^{|x|}$ for real $x$. For $\lambda\in\sigma(a)$ let $u=\log\lambda$. With $x=tu$ we
+get
+\[
+\Bigl|\frac{\lambda^t-1}{t}-\log\lambda\Bigr|\leq\tfrac12|t|\,u^2e^{|t|\,|u|}.
+\]
+Since $u$ is bounded on $\sigma(a)$, the functions $(\lambda^t-1)/t$ converge to $\log\lambda$ uniformly on $\sigma(a)$. The claim follows
+from Proposition~\ref{prop:functional-calculus-rules}.
+\end{proof}
+
+\history
+
+The absolute value, the decomposition of a self-adjoint element, and the powers of a positive element are standard notions, and they are
+introduced in this way in the book of Blackadar \cite[II.3.1.2 and~II.3.1.7]{Blackadar2006}. The square root, on which the absolute value
+rests, is treated on Page~\ref{sec:positivity}. The limit in Proposition~\ref{prop:logarithm-limit} is used in the course of Carlen on
+trace inequalities to deduce properties of the logarithm from those of the powers \cite[Section~2.1]{Carlen2010}. The powers and the
+logarithm as functions of operators, and their relation with the order, are the subject of Page~\ref{sec:operator-monotone-functions}.
+
+% formalisation-note
+
+In Mathlib, the absolute value is in \texttt{Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean} by Jon Bannon and
+Jireh Loreaux, the positive and the negative part are in the folder \texttt{PosPart} next to this file, by Jireh Loreaux, and the powers
+and the logarithm are in the folder \texttt{Rpow} and the file \texttt{ExpLog/Basic.lean}, by Frédéric Dupuis. The functions are defined
+there for all elements, with the value $0$ where the functional calculus does not apply. So some rules need the assumption that the
+elements are positive or invertible.
