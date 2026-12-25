@@ -12804,6 +12804,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CompositionSeries",
+  "source": "mathlib",
+  "file": "Mathlib/Order/JordanHolder.lean",
+  "kind": "abbrev",
+  "line": 155,
+  "labels": [
+   "def:composition-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CompositionSeries.jordan_holder",
+  "source": "mathlib",
+  "file": "Mathlib/Order/JordanHolder.lean",
+  "kind": "theorem",
+  "line": 456,
+  "labels": [
+   "thm:jordan-holder-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Computability.Encoding",
   "source": "mathlib",
   "file": "Mathlib/Computability/Encoding.lean",
@@ -13893,6 +13919,58 @@
   "line": 86,
   "labels": [
    "prop:congruent-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConjAct.fixedPoints_eq_center",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/ConjAct.lean",
+  "kind": "theorem",
+  "line": 201,
+  "labels": [
+   "def:conjugacy-class"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConjAct.orbit_eq_carrier_conjClasses",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/ConjAct.lean",
+  "kind": "theorem",
+  "line": 212,
+  "labels": [
+   "def:conjugacy-class"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConjAct.stabilizer_eq_centralizer",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/ConjAct.lean",
+  "kind": "theorem",
+  "line": 217,
+  "labels": [
+   "def:conjugacy-class"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConjClasses",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Group/Conj.lean",
+  "kind": "def",
+  "line": 133,
+  "labels": [
+   "def:conjugacy-class"
   ],
   "sha256": null,
   "group": 2,
@@ -23541,6 +23619,149 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Equiv.Perm.alternatingGroup_le_of_isPreprimitive_of_isThreeCycle_mem",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/Jordan.lean",
+  "kind": "theorem",
+  "line": 407,
+  "labels": [
+   "thm:jordan-primitive-cycle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Equiv.Perm.alternatingGroup_le_of_normal",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/SpecificGroups/Alternating/Simple.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "thm:alternating-group-simple"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Equiv.Perm.closure_cycleType_eq_two_two_eq_alternatingGroup",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/SpecificGroups/Alternating.lean",
+  "kind": "theorem",
+  "line": 239,
+  "labels": [
+   "prop:alternating-generators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Equiv.Perm.closure_isSwap",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Perm/Sign.lean",
+  "kind": "theorem",
+  "line": 121,
+  "labels": [
+   "prop:alternating-generators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Equiv.Perm.closure_three_cycles_eq_alternating",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/SpecificGroups/Alternating.lean",
+  "kind": "theorem",
+  "line": 206,
+  "labels": [
+   "prop:alternating-generators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Equiv.Perm.isMultiplyPretransitive",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/MultipleTransitivity.lean",
+  "kind": "theorem",
+  "line": 520,
+  "labels": [
+   "prop:alternating-generators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Equiv.Perm.isSolvable",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/SpecificGroups/Alternating/Simple.lean",
+  "kind": "theorem",
+  "line": 220,
+  "labels": [
+   "cor:symmetric-group-solvable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Equiv.Perm.not_isSolvable",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Solvable.lean",
+  "kind": "theorem",
+  "line": 360,
+  "labels": [
+   "cor:symmetric-group-solvable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Equiv.Perm.sign",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Perm/Sign.lean",
+  "kind": "def",
+  "line": 358,
+  "labels": [
+   "def:alternating-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Equiv.Perm.subgroupOfMulAction",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Perm/Subgroup.lean",
+  "kind": "def",
+  "line": 72,
+  "labels": [
+   "cor:cayley-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Equiv.Perm.subgroup_eq_top_of_isPreprimitive_of_isSwap_mem",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/Jordan.lean",
+  "kind": "theorem",
+  "line": 369,
+  "labels": [
+   "thm:jordan-primitive-cycle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Equiv.derangementsCongr",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/Derangements/Basic.lean",
@@ -23718,6 +23939,19 @@
   "line": 248,
   "labels": [
    "lem:irreducible-homeomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FaithfulSMul",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Group/Action/Faithful.lean",
+  "kind": "class",
+  "line": 47,
+  "labels": [
+   "def:transitive-faithful"
   ],
   "sha256": null,
   "group": 2,
@@ -38331,6 +38565,139 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Group.IsNilpotent",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Nilpotent.lean",
+  "kind": "class",
+  "line": 231,
+  "labels": [
+   "def:nilpotent-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.IsNilpotent.center_ne_bot",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Nilpotent.lean",
+  "kind": "theorem",
+  "line": 889,
+  "labels": [
+   "thm:nilpotent-normal-centre"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.IsNilpotent.commute_of_orderOf_coprime",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Nilpotent.lean",
+  "kind": "theorem",
+  "line": 1015,
+  "labels": [
+   "thm:finite-nilpotent",
+   "thm:normal-sylow-subgroups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.IsNilpotent.exists_normal_card_eq_of_dvd_card",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Nilpotent.lean",
+  "kind": "theorem",
+  "line": 1158,
+  "labels": [
+   "cor:nilpotent-subgroup-orders"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.IsNilpotent.inf_center_ne_bot_of_normal",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Nilpotent.lean",
+  "kind": "theorem",
+  "line": 875,
+  "labels": [
+   "thm:nilpotent-normal-centre",
+   "thm:p-group-centre"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.IsNilpotent.to_isSolvable",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Nilpotent.lean",
+  "kind": "instance",
+  "line": 964,
+  "labels": [
+   "prop:nilpotent-permanence",
+   "thm:solvable-composition-factors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.IsPerfect",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/IsPerfect.lean",
+  "kind": "class",
+  "line": 49,
+  "labels": [
+   "def:solvable-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.IsPerfect.not_isSolvable",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/IsPerfect.lean",
+  "kind": "lemma",
+  "line": 95,
+  "labels": [
+   "prop:derived-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.IsSolvable",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Solvable.lean",
+  "kind": "class",
+  "line": 145,
+  "labels": [
+   "def:solvable-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.IsSolvable.commutator_lt_top_of_nontrivial",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Solvable.lean",
+  "kind": "theorem",
+  "line": 242,
+  "labels": [
+   "prop:derived-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Group.Presentation",
   "source": "mathlib",
   "file": "Mathlib/GroupTheory/Presentation.lean",
@@ -38377,6 +38744,164 @@
   "line": 783,
   "labels": [
    "prop:finitely-generated-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.isNilpotent_of_finite_tfae",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Nilpotent.lean",
+  "kind": "theorem",
+  "line": 1106,
+  "labels": [
+   "thm:finite-nilpotent",
+   "thm:normal-sylow-subgroups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.isNilpotent_pi",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Nilpotent.lean",
+  "kind": "instance",
+  "line": 941,
+  "labels": [
+   "prop:nilpotent-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.isNilpotent_pi_of_bounded_class",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Nilpotent.lean",
+  "kind": "theorem",
+  "line": 925,
+  "labels": [
+   "prop:nilpotent-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.isSolvable_iff_commutator_lt",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Solvable.lean",
+  "kind": "theorem",
+  "line": 267,
+  "labels": [
+   "thm:solvable-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.isSolvable_iff_subgroup_quotient",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Solvable.lean",
+  "kind": "theorem",
+  "line": 224,
+  "labels": [
+   "thm:solvable-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.is_simple_iff_prime_card",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic.lean",
+  "kind": "theorem",
+  "line": 268,
+  "labels": [
+   "prop:composition-series-existence",
+   "thm:solvable-composition-factors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.nat_card_center_add_sum_card_noncenter_eq_card",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/ClassEquation.lean",
+  "kind": "theorem",
+  "line": 50,
+  "labels": [
+   "thm:class-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.nilpotencyClass",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Nilpotent.lean",
+  "kind": "def",
+  "line": 408,
+  "labels": [
+   "def:nilpotent-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.nilpotencyClass_le_of_ker_le_center",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Nilpotent.lean",
+  "kind": "theorem",
+  "line": 597,
+  "labels": [
+   "prop:nilpotent-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.nilpotencyClass_quotient_le",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Nilpotent.lean",
+  "kind": "theorem",
+  "line": 656,
+  "labels": [
+   "prop:nilpotent-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.nilpotent_quotient_of_nilpotent",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Nilpotent.lean",
+  "kind": "instance",
+  "line": 649,
+  "labels": [
+   "prop:nilpotent-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Group.normalizerCondition_of_isNilpotent",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Nilpotent.lean",
+  "kind": "theorem",
+  "line": 994,
+  "labels": [
+   "thm:normaliser-condition"
   ],
   "sha256": null,
   "group": 2,
@@ -44893,6 +45418,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsConj",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Group/Conj.lean",
+  "kind": "def",
+  "line": 32,
+  "labels": [
+   "def:conjugacy-class"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsConnected",
   "source": "mathlib",
   "file": "Mathlib/Topology/Connected/Basic.lean",
@@ -48977,6 +49515,230 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsPGroup",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/PGroup.lean",
+  "kind": "def",
+  "line": 48,
+  "labels": [
+   "def:p-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPGroup.card_modEq_card_fixedPoints",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/PGroup.lean",
+  "kind": "theorem",
+  "line": 317,
+  "labels": [
+   "lem:p-group-fixed-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPGroup.center_nontrivial",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/PGroup.lean",
+  "kind": "theorem",
+  "line": 381,
+  "labels": [
+   "thm:p-group-centre"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPGroup.comap_of_ker_isPGroup",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/PGroup.lean",
+  "kind": "theorem",
+  "line": 428,
+  "labels": [
+   "prop:p-group-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPGroup.exists_fixed_point_of_prime_dvd_card_of_fixed_point",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/PGroup.lean",
+  "kind": "theorem",
+  "line": 370,
+  "labels": [
+   "lem:p-group-fixed-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPGroup.exists_le_sylow",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Sylow.lean",
+  "kind": "theorem",
+  "line": 200,
+  "labels": [
+   "def:sylow-subgroup",
+   "thm:sylow-conjugacy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPGroup.iff_card",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/PGroup.lean",
+  "kind": "theorem",
+  "line": 179,
+  "labels": [
+   "prop:p-group-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPGroup.iff_orderOf",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/PGroup.lean",
+  "kind": "theorem",
+  "line": 70,
+  "labels": [
+   "def:p-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPGroup.index",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/PGroup.lean",
+  "kind": "theorem",
+  "line": 269,
+  "labels": [
+   "prop:p-group-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPGroup.isMulCommutative_of_card_eq_prime_sq",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/PGroup.lean",
+  "kind": "theorem",
+  "line": 559,
+  "labels": [
+   "thm:p-group-centre"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPGroup.isNilpotent",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Nilpotent.lean",
+  "kind": "theorem",
+  "line": 1078,
+  "labels": [
+   "prop:nilpotent-permanence",
+   "thm:p-group-centre",
+   "thm:solvable-composition-factors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPGroup.isSimpleGroup_iff_card_eq",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/PGroup.lean",
+  "kind": "theorem",
+  "line": 396,
+  "labels": [
+   "thm:solvable-composition-factors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPGroup.nonempty_fixed_point_of_prime_not_dvd_card",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/PGroup.lean",
+  "kind": "theorem",
+  "line": 355,
+  "labels": [
+   "lem:p-group-fixed-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPGroup.toSylow",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Sylow.lean",
+  "kind": "def",
+  "line": 92,
+  "labels": [
+   "thm:sylow-existence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPGroup.to_quotient",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/PGroup.lean",
+  "kind": "theorem",
+  "line": 223,
+  "labels": [
+   "prop:p-group-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPGroup.to_subgroup",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/PGroup.lean",
+  "kind": "theorem",
+  "line": 213,
+  "labels": [
+   "prop:p-group-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPGroup.to_sup_of_normal_right'",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/PGroup.lean",
+  "kind": "theorem",
+  "line": 464,
+  "labels": [
+   "prop:p-group-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsPathConnected",
   "source": "mathlib",
   "file": "Mathlib/Topology/Connected/PathConnected.lean",
@@ -50834,6 +51596,32 @@
   "line": 89,
   "labels": [
    "prop:sigma-compact-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsSimpleGroup",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Subgroup/Simple.lean",
+  "kind": "class",
+  "line": 38,
+  "labels": [
+   "def:composition-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsSimpleGroup.comm_iff_isSolvable",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Solvable.lean",
+  "kind": "theorem",
+  "line": 315,
+  "labels": [
+   "thm:solvable-composition-factors"
   ],
   "sha256": null,
   "group": 2,
@@ -65295,6 +66083,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MulAction.IsBlock",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/Blocks.lean",
+  "kind": "def",
+  "line": 171,
+  "labels": [
+   "def:primitive-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.IsBlock.ncard_block_mul_ncard_orbit_eq",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/Blocks.lean",
+  "kind": "theorem",
+  "line": 665,
+  "labels": [
+   "prop:blocks-subgroups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.IsBlock.ncard_dvd_card",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/Blocks.lean",
+  "kind": "theorem",
+  "line": 673,
+  "labels": [
+   "prop:blocks-subgroups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.IsBlock.orbit_of_normal",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/Blocks.lean",
+  "kind": "theorem",
+  "line": 453,
+  "labels": [
+   "prop:normal-subgroups-primitive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MulAction.IsMinimal",
   "source": "mathlib",
   "file": "Mathlib/Dynamics/Minimal.lean",
@@ -65309,6 +66149,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MulAction.IsMultiplyPretransitive",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/MultipleTransitivity.lean",
+  "kind": "abbrev",
+  "line": 119,
+  "labels": [
+   "def:primitive-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.IsPreprimitive",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/Primitive.lean",
+  "kind": "class",
+  "line": 91,
+  "labels": [
+   "def:primitive-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.IsPreprimitive.isQuasiPreprimitive",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/Primitive.lean",
+  "kind": "instance",
+  "line": 287,
+  "labels": [
+   "prop:normal-subgroups-primitive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.IsPreprimitive.of_prime_card",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/Primitive.lean",
+  "kind": "theorem",
+  "line": 313,
+  "labels": [
+   "prop:blocks-subgroups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.IsPretransitive",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Group/Action/Pretransitive.lean",
+  "kind": "class",
+  "line": 60,
+  "labels": [
+   "def:transitive-faithful"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.IsQuasiPreprimitive",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/Primitive.lean",
+  "kind": "class",
+  "line": 109,
+  "labels": [
+   "prop:normal-subgroups-primitive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MulAction.IsTopologicallyTransitive",
   "source": "mathlib",
   "file": "Mathlib/Dynamics/Transitive.lean",
@@ -65316,6 +66234,150 @@
   "line": 40,
   "labels": [
    "def:minimal-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.IsTrivialBlock",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/Blocks.lean",
+  "kind": "def",
+  "line": 116,
+  "labels": [
+   "def:primitive-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.IwasawaStructure",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/Iwasawa.lean",
+  "kind": "structure",
+  "line": 46,
+  "labels": [
+   "thm:iwasawa-criterion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.IwasawaStructure.commutator_le",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/Iwasawa.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "thm:iwasawa-criterion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.IwasawaStructure.isSimpleGroup",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/Iwasawa.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "thm:iwasawa-criterion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.block_stabilizerOrderIso",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/Blocks.lean",
+  "kind": "def",
+  "line": 578,
+  "labels": [
+   "prop:blocks-subgroups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.card_eq_sum_card_group_div_card_stabilizer'",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/CardCommute.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "thm:orbit-stabiliser"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.card_orbit_mul_card_stabilizer_eq_card_group",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/Quotient.lean",
+  "kind": "theorem",
+  "line": 184,
+  "labels": [
+   "thm:orbit-stabiliser"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.fixedBy",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/Defs.lean",
+  "kind": "def",
+  "line": 121,
+  "labels": [
+   "def:transitive-faithful"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.fixedPoints",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/Defs.lean",
+  "kind": "def",
+  "line": 115,
+  "labels": [
+   "def:transitive-faithful"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.index_stabilizer",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Index.lean",
+  "kind": "theorem",
+  "line": 950,
+  "labels": [
+   "prop:blocks-subgroups",
+   "thm:orbit-stabiliser"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.isCoatom_stabilizer_iff_preprimitive",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/Primitive.lean",
+  "kind": "theorem",
+  "line": 263,
+  "labels": [
+   "thm:primitive-maximal-stabiliser"
   ],
   "sha256": null,
   "group": 2,
@@ -65342,6 +66404,32 @@
   "line": 615,
   "labels": [
    "prop:properly-discontinuous-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.isPreprimitive_of_is_two_pretransitive",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/MultipleTransitivity.lean",
+  "kind": "theorem",
+  "line": 240,
+  "labels": [
+   "thm:primitive-maximal-stabiliser"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.isPretransitive_quotient",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/Quotient.lean",
+  "kind": "instance",
+  "line": 273,
+  "labels": [
+   "prop:transitive-actions-cosets"
   ],
   "sha256": null,
   "group": 2,
@@ -65400,6 +66488,33 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MulAction.orbitEquivQuotientStabilizer",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/Quotient.lean",
+  "kind": "def",
+  "line": 169,
+  "labels": [
+   "prop:transitive-actions-cosets",
+   "thm:orbit-stabiliser"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.orbitEquivQuotientStabilizer_symm_apply",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/Quotient.lean",
+  "kind": "theorem",
+  "line": 190,
+  "labels": [
+   "prop:transitive-actions-cosets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MulAction.period",
   "source": "mathlib",
   "file": "Mathlib/Dynamics/PeriodicPts/Defs.lean",
@@ -65433,6 +66548,71 @@
   "line": 584,
   "labels": [
    "prop:action-period"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.selfEquivSigmaOrbitsQuotientStabilizer'",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/Quotient.lean",
+  "kind": "def",
+  "line": 217,
+  "labels": [
+   "thm:orbit-stabiliser"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.stabilizer_quotient",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/Quotient.lean",
+  "kind": "theorem",
+  "line": 195,
+  "labels": [
+   "prop:transitive-actions-cosets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.stabilizer_smul_eq_stabilizer_map_conj",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/Basic.lean",
+  "kind": "theorem",
+  "line": 264,
+  "labels": [
+   "prop:transitive-actions-cosets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.sum_card_fixedBy_eq_card_orbits_mul_card_group",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/Quotient.lean",
+  "kind": "theorem",
+  "line": 267,
+  "labels": [
+   "thm:orbit-counting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulAction.toPermHom",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Group/Action/End.lean",
+  "kind": "def",
+  "line": 184,
+  "labels": [
+   "def:transitive-faithful"
   ],
   "sha256": null,
   "group": 2,
@@ -82772,6 +83952,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "QuotientGroup.kerLift_injective",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/QuotientGroup/Basic.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "prop:subgroup-core"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "QuotientGroup.nhds_eq",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Quotient.lean",
@@ -87677,6 +88870,32 @@
   "line": 304,
   "labels": [
    "def:sumset"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.powersetCard.isPreprimitive_alternatingGroup",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/SubMulAction/Combination.lean",
+  "kind": "theorem",
+  "line": 277,
+  "labels": [
+   "thm:primitivity-subsets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.powersetCard.isPreprimitive_perm",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/SubMulAction/Combination.lean",
+  "kind": "theorem",
+  "line": 220,
+  "labels": [
+   "thm:primitivity-subsets"
   ],
   "sha256": null,
   "group": 2,
@@ -93528,6 +94747,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Subgroup.IsSubnormal",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/IsSubnormal.lean",
+  "kind": "inductive",
+  "line": 64,
+  "labels": [
+   "def:composition-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.IsSubnormal.isSubnormal_iff",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/IsSubnormal.lean",
+  "kind": "lemma",
+  "line": 177,
+  "labels": [
+   "def:composition-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.Normal.quotient_commutative_iff_commutator_le",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Commutator/Basic.lean",
+  "kind": "theorem",
+  "line": 563,
+  "labels": [
+   "prop:derived-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.NormalizerCondition.normal_of_coatom",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Group/Subgroup/Order.lean",
+  "kind": "theorem",
+  "line": 52,
+  "labels": [
+   "thm:normaliser-condition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.ascending_central_series_le_upper",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Nilpotent.lean",
+  "kind": "theorem",
+  "line": 283,
+  "labels": [
+   "thm:central-series-comparison"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Subgroup.cardCommutatorBound",
   "source": "mathlib",
   "file": "Mathlib/GroupTheory/Schreier.lean",
@@ -93561,6 +94845,58 @@
   "line": 222,
   "labels": [
    "thm:finitely-many-commutators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.card_mul_index",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Index.lean",
+  "kind": "theorem",
+  "line": 294,
+  "labels": [
+   "thm:lagrange"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.card_subgroup_dvd_card",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Coset/Card.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "thm:lagrange"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.center",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Subgroup/Center.lean",
+  "kind": "def",
+  "line": 32,
+  "labels": [
+   "def:conjugacy-class"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.centralizer",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Subgroup/Centralizer.lean",
+  "kind": "def",
+  "line": 34,
+  "labels": [
+   "def:conjugacy-class"
   ],
   "sha256": null,
   "group": 2,
@@ -93658,6 +94994,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Subgroup.derivedSeries",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Solvable.lean",
+  "kind": "def",
+  "line": 52,
+  "labels": [
+   "def:solvable-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.derivedSeries_characteristic",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Solvable.lean",
+  "kind": "instance",
+  "line": 80,
+  "labels": [
+   "prop:derived-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.derivedSeries_le_lowerCentralSeries_top",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Nilpotent/LowerCentralSeries.lean",
+  "kind": "theorem",
+  "line": 188,
+  "labels": [
+   "prop:nilpotent-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.descending_central_series_ge_lower",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Nilpotent/LowerCentralSeries.lean",
+  "kind": "theorem",
+  "line": 131,
+  "labels": [
+   "thm:central-series-comparison"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Subgroup.discreteTopology_iff_of_finiteIndex",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/IsUniformGroup/DiscreteSubgroup.lean",
@@ -93710,6 +95098,46 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Subgroup.groupEquivQuotientProdSubgroup",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Coset/Basic.lean",
+  "kind": "def",
+  "line": 336,
+  "labels": [
+   "thm:lagrange"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.index_centralizer_eq_ncard",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Index.lean",
+  "kind": "theorem",
+  "line": 963,
+  "labels": [
+   "prop:number-of-conjugates",
+   "thm:class-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.index_normalCore_dvd_factorial_index",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/IndexNormal.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "prop:subgroup-core"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Subgroup.isClosed_of_discreteTopology",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
@@ -93749,6 +95177,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Subgroup.isCoatom_iff_index_prime",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Nilpotent.lean",
+  "kind": "theorem",
+  "line": 1035,
+  "labels": [
+   "thm:normaliser-condition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Subgroup.isCyclic_iff_discreteTopology",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Order/ArchimedeanDiscrete.lean",
@@ -93782,6 +95223,32 @@
   "line": 310,
   "labels": [
    "prop:extension-of-identities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.isNilpotent",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Nilpotent.lean",
+  "kind": "instance",
+  "line": 534,
+  "labels": [
+   "prop:nilpotent-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.isNilpotent_of_ker_le_center",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Nilpotent.lean",
+  "kind": "theorem",
+  "line": 583,
+  "labels": [
+   "prop:nilpotent-permanence"
   ],
   "sha256": null,
   "group": 2,
@@ -93854,6 +95321,162 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Subgroup.least_ascending_central_series_length_eq_nilpotencyClass",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Nilpotent.lean",
+  "kind": "theorem",
+  "line": 449,
+  "labels": [
+   "thm:central-series-comparison"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.lowerCentralSeries",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Nilpotent/LowerCentralSeries.lean",
+  "kind": "def",
+  "line": 61,
+  "labels": [
+   "def:nilpotent-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.lowerCentralSeries_antitone",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Nilpotent/LowerCentralSeries.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "thm:central-series-comparison"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.lowerCentralSeries_characteristic",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Nilpotent/LowerCentralSeries.lean",
+  "kind": "instance",
+  "line": 99,
+  "labels": [
+   "thm:central-series-comparison"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.lowerCentralSeries_eq_bot_iff_nilpotencyClass_le",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Nilpotent.lean",
+  "kind": "theorem",
+  "line": 503,
+  "labels": [
+   "thm:central-series-comparison"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.map_derivedSeries_eq",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Solvable.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "prop:derived-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.map_derivedSeries_le_derivedSeries",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Solvable.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "prop:derived-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.nilpotencyClass_le",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Nilpotent.lean",
+  "kind": "theorem",
+  "line": 544,
+  "labels": [
+   "prop:nilpotent-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.nilpotent_iff_finite_ascending_central_series",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Nilpotent.lean",
+  "kind": "theorem",
+  "line": 310,
+  "labels": [
+   "thm:central-series-comparison"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.nilpotent_iff_lowerCentralSeries",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Nilpotent.lean",
+  "kind": "theorem",
+  "line": 392,
+  "labels": [
+   "thm:central-series-comparison"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.normalCore",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Group/Subgroup/Basic.lean",
+  "kind": "def",
+  "line": 733,
+  "labels": [
+   "prop:subgroup-core"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.normalCore_eq_ker",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/Quotient.lean",
+  "kind": "theorem",
+  "line": 428,
+  "labels": [
+   "prop:subgroup-core"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Subgroup.normalCore_isClosed",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/ClosedSubgroup.lean",
@@ -93886,7 +95509,74 @@
   "kind": "theorem",
   "line": 750,
   "labels": [
-   "prop:normal-core-closed"
+   "prop:normal-core-closed",
+   "prop:subgroup-core"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.normal_of_index_eq_minFac_card",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/IndexNormal.lean",
+  "kind": "theorem",
+  "line": 59,
+  "labels": [
+   "cor:smallest-prime-index",
+   "thm:sylow-existence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.normal_of_index_eq_two",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/IndexNormal.lean",
+  "kind": "theorem",
+  "line": 53,
+  "labels": [
+   "cor:smallest-prime-index"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.normalizer",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Group/Subgroup/Defs.lean",
+  "kind": "def",
+  "line": 661,
+  "labels": [
+   "def:conjugacy-class"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.normalizerMonoidHom",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Subgroup/Centralizer.lean",
+  "kind": "def",
+  "line": 195,
+  "labels": [
+   "prop:number-of-conjugates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.normalizerMonoidHom_ker",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Subgroup/Centralizer.lean",
+  "kind": "theorem",
+  "line": 198,
+  "labels": [
+   "prop:number-of-conjugates"
   ],
   "sha256": null,
   "group": 2,
@@ -93945,6 +95635,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Subgroup.quotientEquivProdOfLE",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Coset/Basic.lean",
+  "kind": "def",
+  "line": 388,
+  "labels": [
+   "thm:lagrange"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Subgroup.quotient_finite_of_isOpen",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
@@ -93984,6 +95687,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Subgroup.relIndex_mul_index",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Index.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "thm:lagrange"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Subgroup.tendsto_coe_cofinite_of_isDiscrete",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
@@ -93997,6 +95713,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Subgroup.top_lowerCentralSeries_pi_le",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Nilpotent/LowerCentralSeries.lean",
+  "kind": "theorem",
+  "line": 233,
+  "labels": [
+   "prop:nilpotent-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Subgroup.topologicalClosure",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Subgroup.lean",
@@ -94004,6 +95733,45 @@
   "line": 40,
   "labels": [
    "prop:closures-in-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.upperCentralSeries",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Nilpotent.lean",
+  "kind": "def",
+  "line": 177,
+  "labels": [
+   "def:nilpotent-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.upperCentralSeries_eq_top_iff_nilpotencyClass_le",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Nilpotent.lean",
+  "kind": "theorem",
+  "line": 433,
+  "labels": [
+   "thm:central-series-comparison"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subgroup.upperCentralSeries_mono",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Nilpotent.lean",
+  "kind": "theorem",
+  "line": 300,
+  "labels": [
+   "thm:central-series-comparison"
   ],
   "sha256": null,
   "group": 2,
@@ -95306,6 +97074,253 @@
   "line": 215,
   "labels": [
    "lem:unconditional-cauchy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Sylow",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Sylow.lean",
+  "kind": "structure",
+  "line": 54,
+  "labels": [
+   "def:sylow-subgroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Sylow.card_dvd_index",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Sylow.lean",
+  "kind": "theorem",
+  "line": 461,
+  "labels": [
+   "thm:sylow-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Sylow.card_eq_index_normalizer",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Sylow.lean",
+  "kind": "theorem",
+  "line": 457,
+  "labels": [
+   "thm:sylow-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Sylow.card_eq_multiplicity",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Sylow.lean",
+  "kind": "theorem",
+  "line": 844,
+  "labels": [
+   "thm:sylow-existence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Sylow.card_quotient_normalizer_modEq_card_quotient",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Sylow.lean",
+  "kind": "theorem",
+  "line": 609,
+  "labels": [
+   "thm:sylow-existence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Sylow.conj_eq_normalizer_conj_of_mem",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Sylow.lean",
+  "kind": "theorem",
+  "line": 434,
+  "labels": [
+   "prop:sylow-fusion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Sylow.conj_eq_normalizer_conj_of_mem_centralizer",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Sylow.lean",
+  "kind": "theorem",
+  "line": 417,
+  "labels": [
+   "prop:sylow-fusion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Sylow.directProductOfNormal",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Sylow.lean",
+  "kind": "def",
+  "line": 922,
+  "labels": [
+   "thm:normal-sylow-subgroups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Sylow.exists_subgroup_card_pow_prime",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Sylow.lean",
+  "kind": "theorem",
+  "line": 725,
+  "labels": [
+   "thm:sylow-existence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Sylow.exists_subgroup_card_pow_succ",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Sylow.lean",
+  "kind": "theorem",
+  "line": 653,
+  "labels": [
+   "thm:sylow-existence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Sylow.isPretransitive_of_finite",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Sylow.lean",
+  "kind": "instance",
+  "line": 349,
+  "labels": [
+   "thm:sylow-conjugacy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Sylow.mapSurjective",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Sylow.lean",
+  "kind": "def",
+  "line": 505,
+  "labels": [
+   "prop:sylow-normal-subgroups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Sylow.normal_of_subsingleton",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Sylow.lean",
+  "kind": "theorem",
+  "line": 880,
+  "labels": [
+   "thm:sylow-conjugacy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Sylow.normalizer_normalizer",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Sylow.lean",
+  "kind": "theorem",
+  "line": 894,
+  "labels": [
+   "thm:frattini-argument"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Sylow.normalizer_sup_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Sylow.lean",
+  "kind": "theorem",
+  "line": 536,
+  "labels": [
+   "thm:frattini-argument"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Sylow.normalizer_sup_eq_top'",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Sylow.lean",
+  "kind": "theorem",
+  "line": 552,
+  "labels": [
+   "thm:frattini-argument"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Sylow.not_dvd_index",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Sylow.lean",
+  "kind": "theorem",
+  "line": 495,
+  "labels": [
+   "thm:sylow-existence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Sylow.ofCard",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Sylow.lean",
+  "kind": "def",
+  "line": 118,
+  "labels": [
+   "thm:sylow-existence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Sylow.unique_of_normal",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Sylow.lean",
+  "kind": "def",
+  "line": 866,
+  "labels": [
+   "thm:sylow-conjugacy"
   ],
   "sha256": null,
   "group": 2,
@@ -111634,6 +113649,110 @@
   "review": "Mathlib"
  },
  {
+  "decl": "alternatingGroup",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/SpecificGroups/Alternating.lean",
+  "kind": "def",
+  "line": 75,
+  "labels": [
+   "def:alternating-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "alternatingGroup.commutator_perm_eq",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/SpecificGroups/Alternating/Centralizer.lean",
+  "kind": "theorem",
+  "line": 295,
+  "labels": [
+   "prop:alternating-generators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "alternatingGroup.commutator_perm_le",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/SpecificGroups/Alternating/Centralizer.lean",
+  "kind": "theorem",
+  "line": 271,
+  "labels": [
+   "prop:alternating-generators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "alternatingGroup.index_eq_two",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/SpecificGroups/Alternating.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "thm:alternating-group-simple"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "alternatingGroup.isMultiplyPretransitive",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/MultipleTransitivity.lean",
+  "kind": "theorem",
+  "line": 576,
+  "labels": [
+   "prop:alternating-generators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "alternatingGroup.isSimpleGroup",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/SpecificGroups/Alternating/Simple.lean",
+  "kind": "theorem",
+  "line": 200,
+  "labels": [
+   "thm:alternating-group-simple"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "alternatingGroup.isSolvable",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/SpecificGroups/Alternating/Simple.lean",
+  "kind": "theorem",
+  "line": 208,
+  "labels": [
+   "cor:symmetric-group-solvable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "alternatingGroup.isThreeCycle_isConj",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/SpecificGroups/Alternating.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "prop:alternating-generators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "antilipschitzWith_iff_le_mul_dist",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
@@ -112180,6 +114299,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "card_comm_eq_card_conjClasses_mul_card",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/GroupAction/CardCommute.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "thm:commuting-pairs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "card_derangements_eq_numDerangements",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/Derangements/Finite.lean",
@@ -112213,6 +114345,19 @@
   "line": 42,
   "labels": [
    "prop:derangements-fixed-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "card_sylow_modEq_one",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Sylow.lean",
+  "kind": "theorem",
+  "line": 377,
+  "labels": [
+   "thm:sylow-number"
   ],
   "sha256": null,
   "group": 2,
@@ -113387,6 +115532,33 @@
   "line": 441,
   "labels": [
    "prop:final-topologies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "commProb_def'",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/CommutingProbability.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "thm:commuting-pairs"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "commutator_alternatingGroup_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/SpecificGroups/Alternating/Centralizer.lean",
+  "kind": "theorem",
+  "line": 279,
+  "labels": [
+   "cor:symmetric-group-solvable",
+   "prop:alternating-generators"
   ],
   "sha256": null,
   "group": 2,
@@ -117098,6 +119270,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "exists_prime_orderOf_dvd_card'",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Perm/Cycle/Type.lean",
+  "kind": "theorem",
+  "line": 540,
+  "labels": [
+   "thm:cauchy-prime-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "exists_retractionCantorSet",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/HausdorffAlexandroff.lean",
@@ -117365,6 +119550,58 @@
   "line": 352,
   "labels": [
    "lem:fourier-gaussian"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "frattini",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Frattini.lean",
+  "kind": "def",
+  "line": 24,
+  "labels": [
+   "def:frattini-subgroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "frattini_characteristic",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Frattini.lean",
+  "kind": "instance",
+  "line": 42,
+  "labels": [
+   "def:frattini-subgroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "frattini_nilpotent",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Frattini.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "thm:frattini-subgroup-nilpotent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "frattini_nongenerating",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/Frattini.lean",
+  "kind": "theorem",
+  "line": 53,
+  "labels": [
+   "thm:frattini-nongenerators"
   ],
   "sha256": null,
   "group": 2,
@@ -124785,6 +127022,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "orderOf_dvd_natCard",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/OrderOfElement.lean",
+  "kind": "theorem",
+  "line": 1190,
+  "labels": [
+   "thm:lagrange"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "orderTopology_of_ordConnected",
   "source": "mathlib",
   "file": "Mathlib/Topology/Order/Basic.lean",
@@ -125143,6 +127393,19 @@
   "line": 55,
   "labels": [
    "thm:weierstrass-approximation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "pow_card_eq_one'",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/OrderOfElement.lean",
+  "kind": "theorem",
+  "line": 1212,
+  "labels": [
+   "thm:lagrange"
   ],
   "sha256": null,
   "group": 2,

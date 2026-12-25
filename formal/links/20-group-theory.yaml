@@ -653,8 +653,8 @@ prop:nilpotent-permanence:
   - decl:
       - Subgroup.isNilpotent
       - Subgroup.nilpotencyClass_le
-      - nilpotent_quotient_of_nilpotent
-      - nilpotencyClass_quotient_le
+      - Group.nilpotent_quotient_of_nilpotent
+      - Group.nilpotencyClass_quotient_le
     match: same
     note: >-
       Part (1).
@@ -664,7 +664,7 @@ prop:nilpotent-permanence:
     note: >-
       Part (2). The third declaration gives the bound for the class of the product.
     checked: 2026-12-25
-  - decl: [isNilpotent_of_ker_le_center, nilpotencyClass_le_of_ker_le_center]
+  - decl: [Subgroup.isNilpotent_of_ker_le_center, Group.nilpotencyClass_le_of_ker_le_center]
     match: same
     note: >-
       Part (3), for a surjective homomorphism, or any other homomorphism, whose kernel is contained in the
@@ -694,7 +694,7 @@ thm:normaliser-condition:
     note: >-
       Part (1), in full.
     checked: 2026-12-25
-  - decl: [Subgroup.isCoatom_iff_index_prime, NormalizerCondition.normal_of_coatom]
+  - decl: [Subgroup.isCoatom_iff_index_prime, Subgroup.NormalizerCondition.normal_of_coatom]
     match: partial
     note: >-
       Part (3), in full. A coatom of the lattice of subgroups is a maximal subgroup. Part (2) was not
@@ -724,7 +724,7 @@ cor:nilpotent-subgroup-orders:
     checked: 2026-12-25
 
 def:frattini-subgroup:
-  - decl: [frattini, IsCoatom, frattini_characteristic]
+  - decl: [frattini, frattini_characteristic]
     match: definition
     note: >-
       In Mathlib the Frattini subgroup is the radical of the lattice of subgroups, that is, the infimum of

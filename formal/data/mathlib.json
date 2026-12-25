@@ -23287,6 +23287,30 @@
    "start": 402,
    "kind": "def"
   },
+  "Group.nilpotencyClass_le_of_ker_le_center": {
+   "file": "Mathlib/GroupTheory/Nilpotent.lean",
+   "module": "Mathlib.GroupTheory.Nilpotent",
+   "line": 597,
+   "end": 607,
+   "start": 596,
+   "kind": "theorem"
+  },
+  "Group.nilpotencyClass_quotient_le": {
+   "file": "Mathlib/GroupTheory/Nilpotent.lean",
+   "module": "Mathlib.GroupTheory.Nilpotent",
+   "line": 656,
+   "end": 658,
+   "start": 653,
+   "kind": "theorem"
+  },
+  "Group.nilpotent_quotient_of_nilpotent": {
+   "file": "Mathlib/GroupTheory/Nilpotent.lean",
+   "module": "Mathlib.GroupTheory.Nilpotent",
+   "line": 649,
+   "end": 651,
+   "start": 647,
+   "kind": "instance"
+  },
   "Group.normalizerCondition_of_isNilpotent": {
    "file": "Mathlib/GroupTheory/Nilpotent.lean",
    "module": "Mathlib.GroupTheory.Nilpotent",
@@ -57852,6 +57876,14 @@
    "start": 562,
    "kind": "theorem"
   },
+  "Subgroup.NormalizerCondition.normal_of_coatom": {
+   "file": "Mathlib/Algebra/Group/Subgroup/Order.lean",
+   "module": "Mathlib.Algebra.Group.Subgroup.Order",
+   "line": 52,
+   "end": 54,
+   "start": 49,
+   "kind": "theorem"
+  },
   "Subgroup.ascending_central_series_le_upper": {
    "file": "Mathlib/GroupTheory/Nilpotent.lean",
    "module": "Mathlib.GroupTheory.Nilpotent",
@@ -58148,6 +58180,14 @@
    "end": 539,
    "start": 532,
    "kind": "instance"
+  },
+  "Subgroup.isNilpotent_of_ker_le_center": {
+   "file": "Mathlib/GroupTheory/Nilpotent.lean",
+   "module": "Mathlib.GroupTheory.Nilpotent",
+   "line": 583,
+   "end": 590,
+   "start": 579,
+   "kind": "theorem"
   },
   "Subgroup.isOpen_mono": {
    "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
