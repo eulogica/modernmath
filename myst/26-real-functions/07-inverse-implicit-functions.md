@@ -1,10 +1,10 @@
 (sec-inverse-implicit-functions)=
 # The inverse and implicit function theorems
 
-If the derivative of a continuously differentiable map at a point is invertible, then the map itself is invertible near this point. This is the inverse function
-theorem. The implicit function theorem says that an equation $f(x,y)=c$ can be solved for $y$ near a solution if the derivative of $f$ with respect to $y$ is
-invertible there. For example, near a point $(a,b)$ of the unit circle with $b\ne0$ the equation $x^2+y^2=1$ determines $y$ as a function of $x$, and its derivative at $a$ is
-$-\frac ab$. The proofs use the contraction principle, and they are valid for maps between Banach spaces.
+The inverse function theorem says that a continuously differentiable map is invertible near every point at which its derivative is invertible. The implicit function
+theorem says that, for a continuously differentiable map $f$, the equation $f(x,y)=c$ can be solved for $y$ near a solution if the derivative of $f$ with respect to $y$ is
+invertible there. For example, near a point $(a,b)$ of the unit circle with $b\ne0$ the equation $x^2+y^2=1$ determines $y$ as a function of $x$, and the derivative of this
+function at $a$ is $-\frac ab$. The proofs use the contraction principle and are valid for maps between Banach spaces.
 
 This page contains the following statements.
 
@@ -18,8 +18,8 @@ This page contains the following statements.
 * {prf:ref}`ex-inverse-implicit-functions`: examples and counterexamples.
 
 Throughout, $X$, $Y$, and $Z$ are real Banach spaces ({prf:ref}`def-normed-space`). Derivatives, strict differentiability, and the classes $C^k$ are those of
-[](#sec-frechet-derivative), and a product of two of these spaces has the maximum of the norms as its norm; it is a Banach space ({prf:ref}`prop-direct-sums-banach`). An operator $T\in B(X,Y)$ is invertible if it is bijective, and then $T^{-1}$ is bounded ({prf:ref}`cor-inverse-mapping`). For
-$a\in X$ and $r>0$ let $B[a,r]=\{x\in X:\|x-a\|\le r\}$.
+[](#sec-frechet-derivative). A product of two of these spaces has the maximum of the two norms as its norm, and it is a Banach space ({prf:ref}`prop-direct-sums-banach`). An operator
+$T\in B(X,Y)$ is invertible if it is bijective, and then $T^{-1}$ is bounded ({prf:ref}`cor-inverse-mapping`). For $a\in X$ and $r>0$ let $B[a,r]=\{x\in X:\|x-a\|\le r\}$.
 
 :::{prf:proposition} Inversion of operators
 :label: prop-inversion-differentiable
@@ -229,11 +229,12 @@ independent, then $\lambda_0\ne0$, and one can solve for $D\varphi(a)$.
 In 1903 Goursat gave a proof by successive approximations of the known theorem on the existence of implicit functions. He refers to the method that Picard had used for differential equations, and he assumes that the functions and their partial derivatives with respect to the unknowns are continuous
 and that the functional determinant is not zero (pp. 184–192 of {cite}`Goursat1903`). The contraction principle is an abstract form of this method.
 
-The history of {prf:ref}`thm-surjective-derivative` is reported here according to Dontchev. Lyusternik considered in 1934 a map between Banach spaces that is differentiable near a zero, with a derivative that is continuous and surjective at this point. He determined the
-tangent manifold of the set of zeros there, and he obtained from this an abstract form of the rule of Lagrange multipliers (p. 45 of {cite}`Dontchev1996`). Graves proved in 1950 a theorem that contains {prf:ref}`thm-surjective-derivative`, by an iteration like the one on this page, for a continuous map whose increments differ little from those of a surjective operator.
-Strict derivatives were formally introduced by Leach in 1961 (pp. 46–47 of {cite}`Dontchev1996`).
+The history of {prf:ref}`thm-surjective-derivative` is reported here according to Dontchev. Lyusternik considered in 1934 a map between Banach spaces that is differentiable near one of its zeros,
+with a derivative that is continuous and surjective at this point. He determined the tangent manifold of the set of zeros there, and he obtained from this an abstract form of the rule of
+Lagrange multipliers (p. 45 of {cite}`Dontchev1996`). Graves proved in 1950, by an iteration like the one on this page, a theorem on continuous maps whose increments differ little from those of a
+surjective operator; it contains {prf:ref}`thm-surjective-derivative`. Strict derivatives were formally introduced by Leach in 1961 (pp. 46–47 of {cite}`Dontchev1996`).
 
-The page follows the lecture notes of Freed, where the inverse function theorem and the implicit function theorem are proved for maps of class $C^1$ and $C^k$ between Banach spaces (Theorems 11.22 and 13.20, Corollary 11.35 of {cite}`Freed2019`). The same theorems are in the book of
+The page follows the lecture notes of Freed, where the inverse function theorem and the implicit function theorem are proved for maps of the classes $C^1$ and $C^k$ between Banach spaces (Theorems 11.22 and 13.20, Corollary 11.35 of {cite}`Freed2019`). The same theorems are in the book of
 Benyamini and Lindenstrauss (Theorems 4.4 and 4.5 of {cite}`BenyaminiLindenstrauss2000`), and for maps between the spaces $\mathbb{R}^n$ in the textbook of Rudin (Theorems 9.24, 9.25, and 9.28 of {cite}`Rudin1976`). On Lagrange multipliers Freed proves the part that concerns linear maps:
 if $Df(a)$ is surjective, as his proof supposes, then $D\varphi(a)$ vanishes on the kernel of $Df(a)$ if and only if it factors through $Df(a)$ (Theorem 8.21 of {cite}`Freed2019`). The versions in which the map is only strictly
 differentiable at the given point are those of Mathlib.
@@ -245,4 +246,4 @@ file `Implicit.lean` by Yury Kudryashov, for surjective derivatives with a compl
 `LagrangeMultipliers.lean` by Yury Kudryashov. Except for the versions for the classes $C^k$, these theorems are proved for maps that are strictly differentiable at one point.
 
 Two parts of this page were not found in Mathlib, but they are in Tau Ceti, in the folder `TauCeti/Analysis/Calculus`, by the Tau Ceti contributors. The formula for the derivative of the inversion on $B(X,Y)$ ({prf:ref}`prop-inversion-differentiable`) is in
-`ContinuousLinearMapInverse.lean`, and that for a map of class $C^\infty$ the implicit function is of class $C^\infty$ on a neighbourhood of the point ({prf:ref}`thm-implicit-function`(2)) is in `ImplicitFunction/Basic.lean`.
+`ContinuousLinearMapInverse.lean`. The statement that the implicit function of a map of class $C^\infty$ is of class $C^\infty$ on a neighbourhood of the point ({prf:ref}`thm-implicit-function`(2)) is in `ImplicitFunction/Basic.lean`.

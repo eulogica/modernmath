@@ -1,8 +1,8 @@
 \section{The derivative of maps between normed spaces}\label{sec:frechet-derivative}
 
-The derivative of a map between normed spaces at a point is the bounded linear map that approximates the increments of the map best near
-the point. For maps from $\mathbb{R}^n$ to $\mathbb{R}^m$ it is given by the matrix of the partial derivatives. For example, the
-derivative of $f(x)=\|x\|^2$ on a real inner product space at $x$ is the linear functional $h\mapsto2\langle x,h\rangle$. The rules for functions of one
+The derivative of a map between normed spaces at a point is the bounded linear map that best approximates the increments of the map near
+the point. For maps from $\mathbb{R}^n$ to $\mathbb{R}^m$ it is given by the matrix of the partial derivatives. For example, on a real
+inner product space the derivative of $f(x)=\|x\|^2$ at $x$ is the linear functional $h\mapsto2\langle x,h\rangle$. The rules for functions of one
 variable extend to this setting, and the mean value theorem becomes an inequality.
 
 This page contains the following statements.
@@ -13,7 +13,8 @@ This page contains the following statements.
 \item Theorem~\ref{thm:chain-rule-normed} and Corollary~\ref{cor:product-rule}: the chain rule and the product rule.
 \item Theorem~\ref{thm:mean-value-inequality-normed} and Corollary~\ref{cor:zero-derivative}: the mean value inequality, Lipschitz maps, and maps
   with derivative zero.
-\item Theorem~\ref{thm:continuous-derivatives}: continuous directional derivatives imply differentiability.
+\item Theorem~\ref{thm:continuous-derivatives}: strict differentiability of maps whose directional derivatives are given by bounded
+  operators that depend continuously on the point.
 \item Theorem~\ref{thm:partial-derivatives}: partial derivatives.
 \item Definition~\ref{def:higher-frechet-derivatives} and Proposition~\ref{prop:ck-maps}: higher derivatives and maps of class $C^k$.
 \item Theorem~\ref{thm:symmetric-second-derivative}: the second derivative is symmetric.
@@ -345,26 +346,29 @@ $\partial_1\partial_2F(0)=(D(Df)(x)h)k=D^2f(x)(h,k)$ and $\partial_2\partial_1F(
 
 \history
 
-W. H. Young gave the definition of the differential of a function of several variables, as a linear function that approximates the increment up to a small multiple of the distance, a central place in
-his tract of 1910 on the differential calculus \cite[Article~17]{Young1910}. He proved there that the mixed second derivatives are equal at a point if both first partial derivatives have a differential at that
-point \cite[Article~19]{Young1910}.
+In his tract of 1910 on the differential calculus W. H. Young gave a central place to the definition of the differential of a function of several variables, as a linear function
+that approximates the increment up to a small multiple of the distance \cite[Article~17]{Young1910}. He proved there that the mixed second derivatives are equal at a point if both first
+partial derivatives have a differential at that point \cite[Article~19]{Young1910}.
 
 Fréchet extended the notion to maps between spaces of functions and other general spaces. In a memoir of 1925 he defined the differential for maps between normed
-spaces, and proved that it is unique, that a differentiable map is continuous, and that compositions have the expected differential \cite[pp.~308--311]{Frechet1925}. He mentions there that he had used such a
-differential for functionals already in 1911 \cite[p.~296]{Frechet1925}.
+spaces, and proved that it is unique, that a differentiable map is continuous, and that compositions have the expected differential \cite[pp.~308--311]{Frechet1925}. He mentions there that he had already used such a
+differential for functionals in 1911 \cite[p.~296]{Frechet1925}.
 
 The page follows the lecture notes of Freed \cite[Lectures~5--8, 11, and~13]{Freed2019} and the book of Benyamini and Lindenstrauss \cite[Section~4.1]{BenyaminiLindenstrauss2000}, where the relation between the derivatives of
-Gâteaux and Fréchet is discussed. That a Gâteaux derivative that is continuous at a point is a derivative there is also proved in the book of Andrews and Hopper \cite[Proposition~A.3]{AndrewsHopper2011}. Arora, Browne, and Daners show that the
+Gâteaux and Fréchet is discussed. Freed proves the symmetry of the second derivative directly for normed spaces; here it is reduced to Young's theorem.
+Rudin treats the case of maps between the spaces $\mathbb{R}^n$ \cite[Chapter~9]{Rudin1976}.
+
+The book of Andrews and Hopper also contains a proof that a Gâteaux derivative that is continuous at a point is a derivative there \cite[Proposition~A.3]{AndrewsHopper2011}. Arora, Browne, and Daners show that the
 derivative of a differentiable map between Banach spaces is continuous at a point $x$ if and only if the increments can be written as $f(z)-f(y)=\Phi(y,z)(z-y)$ with operators $\Phi(y,z)$ that tend to $\Phi(y,y)$ as $z$ tends to $y$, for every $y$, and that depend continuously on $(y,z)$ at $(x,x)$
-\cite[Theorem~4.1]{AroraBrowneDaners2021}. For Banach spaces this contains one direction of Theorem~\ref{thm:continuous-derivatives}(2): a map whose derivative is continuous at $x$ is strictly differentiable at $x$. The case of maps between the spaces $\mathbb{R}^n$ is in \cite[Chapter~9]{Rudin1976}. Freed proves the symmetry of the second derivative directly for normed spaces; here it is reduced to Young's theorem.
+\cite[Theorem~4.1]{AroraBrowneDaners2021}. For Banach spaces this contains one direction of Theorem~\ref{thm:continuous-derivatives}(2): a map whose derivative is continuous at $x$ is strictly differentiable at $x$.
 
 % formalisation-note
 
 In Mathlib the derivative is defined in the folder \nolinkurl{Mathlib/Analysis/Calculus/FDeriv}, for maps between topological vector spaces over a nontrivially normed field, by Jeremy Avigad, Sébastien Gouëzel, and Yury Kudryashov. The
 function \texttt{fderiv} has the value $0$ at points at which the map is not differentiable. The predicate \texttt{HasStrictFDerivAt} is the strict differentiability of this page. The mean value inequality is in the
 file \texttt{MeanValue.lean} by Sébastien Gouëzel and Yury Kudryashov, the symmetry of the second derivative in \nolinkurl{FDeriv/Symmetric.lean} by Sébastien Gouëzel, and the theorem on partial derivatives, for products of two spaces, in
-\nolinkurl{FDeriv/Partial.lean} by A. Tucker. The classes $C^k$ are defined there by Taylor series, in the folder \texttt{ContDiff}, and \texttt{ContDiff} is shown to be equivalent to the inductive condition of
+\nolinkurl{FDeriv/Partial.lean} by A. Tucker. The classes $C^k$ are defined there by Taylor series, in the folder \texttt{ContDiff}, and the predicate \texttt{ContDiff} is shown to be equivalent to the inductive condition of
 Definition~\ref{def:higher-frechet-derivatives}.
 
-Two parts of this page were not found in Mathlib, but they are in Tau Ceti, in the folder \nolinkurl{TauCeti/Analysis/Calculus}, by the Tau Ceti contributors. That a strict derivative is continuous at its point (Theorem~\ref{thm:continuous-derivatives}(2)) is in
+Two parts of this page were not found in Mathlib, but they are in Tau Ceti, in the folder \nolinkurl{TauCeti/Analysis/Calculus}, by the Tau Ceti contributors. That the derivative of a differentiable map is continuous at every point at which the map is strictly differentiable (Theorem~\ref{thm:continuous-derivatives}(2)) is in
 \nolinkurl{ContDiff/Differentiable.lean}, and Theorem~\ref{thm:partial-derivatives}(3) for maps on $\mathbb{R}^n$ is in \nolinkurl{FDeriv/PartialDerivatives.lean}.

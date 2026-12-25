@@ -2,15 +2,15 @@
 # Derivatives of functions of one real variable
 
 The derivative of a function of a real variable at a point is the limit of its difference quotients there. It is the slope of the line that
-approximates the graph best near the point, and the velocity when the variable is time. The mean value theorem goes from the derivative back
-to the function: it expresses the increment of the function over an interval by the derivative at an intermediate point. For example, a
-function whose derivative is positive is strictly increasing, and a function whose derivative is zero is constant.
+best approximates the graph near the point, and the velocity when the variable is time. The mean value theorem leads from the derivative back
+to the function: it expresses the increment of the function over an interval in terms of the derivative at an intermediate point. For example,
+a function on an interval is strictly increasing if its derivative is positive everywhere, and constant if its derivative is zero everywhere.
 
 This page contains the following statements.
 
 * {prf:ref}`def-derivative`: derivatives and one-sided derivatives.
-* {prf:ref}`prop-differentiable-continuous` and {prf:ref}`prop-derivative-rules`, and {prf:ref}`thm-chain-rule-one-variable`:
-  differentiable functions are continuous, and the rules for sums, products, quotients, and compositions.
+* {prf:ref}`prop-differentiable-continuous`, {prf:ref}`prop-derivative-rules`, and {prf:ref}`thm-chain-rule-one-variable`:
+  the continuity of differentiable functions, and the rules for sums, products, quotients, and compositions.
 * {prf:ref}`thm-derivative-inverse-function`: the derivative of the inverse function.
 * {prf:ref}`def-local-extremum` and {prf:ref}`prop-derivative-local-extremum`: local maxima and minima.
 * {prf:ref}`thm-rolle` and {prf:ref}`thm-mean-value`: Rolle's theorem and the mean value theorem for one and for two functions.
@@ -25,8 +25,8 @@ This page contains the following statements.
 Throughout, $I$ is an interval of $\mathbb{R}$ with more than one point, which may be open, closed, half-open, or unbounded, and $Y$ is a
 real normed space ({prf:ref}`def-normed-space`); a complex normed space is also a real one. The case $Y=\mathbb{R}$ is the
 classical one, and $Y=\mathbb{R}^n$ is the case of curves. A function $f\colon I\to\mathbb{R}$ is *increasing* if $f(s)\le f(t)$ for
-$s<t$, *strictly increasing* if $f(s)<f(t)$ for $s<t$, and similarly for *decreasing* functions. Derivatives of maps that are
-defined on open sets of normed spaces are treated on [](#sec-frechet-derivative).
+$s<t$, and *strictly increasing* if $f(s)<f(t)$ for $s<t$; *decreasing* and *strictly decreasing* functions are defined
+similarly. Derivatives of maps that are defined on open sets of normed spaces are treated on [](#sec-frechet-derivative).
 
 :::{prf:definition} Derivative
 :label: def-derivative
@@ -430,27 +430,27 @@ edition appeared in 1813, that a function with positive derivative is increasing
 (Part I, nos. 38–40 of {cite}`Lagrange1813`). Cauchy defined the derivative in his lectures of 1823 as the limit of the difference quotient (Third lesson of {cite}`Cauchy1823`). He
 showed there that the difference quotient of $f$ over an interval lies between the least and the greatest value of $f'$, and he deduced the mean value theorem for functions with
 continuous derivative (Seventh lesson of {cite}`Cauchy1823`). In an addition at the end of the book he proved the theorem for two functions, also
-for continuous derivatives, and applied it to quotients of the form $\frac00$ and to the remainder of Taylor's formula (Addition of {cite}`Cauchy1823`). In Young's tract of 1910 the mean
-value theorem is proved for functions that are differentiable inside the interval and continuous at its end points. Young begins with the case $f(a)=f(b)=0$, which he calls Rolle's theorem, and reduces the general case to it
-(Article 15 of {cite}`Young1910`).
+for continuous derivatives, and applied it to quotients of the form $\frac00$ and to the remainder of Taylor's formula (Addition of {cite}`Cauchy1823`). In his tract of 1910
+Young proves the mean value theorem for functions that are differentiable inside the interval and continuous at its end points. He begins with the case $f(a)=f(b)=0$,
+which he calls Rolle's theorem, and reduces the general case to it (Article 15 of {cite}`Young1910`).
 
 Darboux proved in 1875, in a memoir on discontinuous functions, that a derivative takes every value between two of its values, although it need
 not be continuous. His proof, like the one here, considers an extreme value of $f(x)-Mx$ (pp. 109–110 of {cite}`Darboux1875`).
 
-The page follows the textbook of Rudin (Chapter 5 of {cite}`Rudin1976`), who treats functions on an interval $[a,b]$ and, in Theorem 5.19, functions with values in $\mathbb{R}^n$; the
-functions $\exp$, $\log$, $\sin$, and $\cos$ are treated in Chapter 8 of {cite}`Rudin1976`, where $\pi$ is defined as twice the least positive zero of $\cos$. Rolle's theorem in the form given here and the derivative of
-the inverse function are theorems in the textbook of Beals (Theorems 8.3 and 8.11 of {cite}`Beals2004`). The mean value inequality for functions with values in a normed space is Theorem 7.22 of {cite}`Freed2019`, where it
-is proved without linear functionals.
+The page follows the textbook of Rudin (Chapter 5 of {cite}`Rudin1976`), who treats functions on an interval $[a,b]$ and, in Theorem 5.19, functions with values in $\mathbb{R}^n$.
+He treats the functions $\exp$, $\log$, $\sin$, and $\cos$ in a later chapter, where $\pi$ is defined as twice the least positive zero of $\cos$ (Chapter 8 of {cite}`Rudin1976`).
+Rolle's theorem in the form given here and the derivative of the inverse function are theorems in the textbook of Beals (Theorems 8.3 and 8.11 of {cite}`Beals2004`). Freed proves the
+mean value inequality for functions with values in a normed space, without the use of linear functionals (Theorem 7.22 of {cite}`Freed2019`).
 
 % formalisation-note
 
 The files of Mathlib that are named here are in the folder `Mathlib/Analysis/Calculus`. The derivative is defined in `Deriv/Basic.lean`
 for functions on a nontrivially normed field with values in a topological vector space over it. The function `deriv f` has the value $0$ at the points at which $f$ is not differentiable, and the predicate `HasDerivAt` says that
-$f$ is differentiable with a given derivative. Derivatives relative to a subset, such as the interval $I$, are `HasDerivWithinAt` and
-`derivWithin`. Most theorems of this page are in the files
+$f$ is differentiable with a given derivative. Derivatives relative to a subset, such as the interval $I$, are expressed by `HasDerivWithinAt` and
+`derivWithin`. Most of the theorems of this page are in the files
 `LocalExtr/Rolle.lean` by Yury Kudryashov and Anatole Dedecker, `MeanValue.lean` and `Deriv/MeanValue.lean` by Sébastien Gouëzel and Yury Kudryashov,
 `Darboux.lean` by Yury Kudryashov, `LHopital.lean` by Anatole Dedecker, and `FDeriv/Extend.lean` by Sébastien Gouëzel. The chain rule, the derivative of the inverse function, and local extrema are in `Deriv/Comp.lean`, `Deriv/Inverse.lean`, and
 `LocalExtr/Basic.lean`. The functions in {prf:ref}`prop-exponential-logarithm-powers` are treated in the folder `Mathlib/Analysis/SpecialFunctions`.
 
-L'Hôpital's rule is proved in Mathlib for quotients of the form $\frac00$. The case (2) of
+L'Hôpital's rule is proved in Mathlib for quotients of the form $\frac00$. Case (2) of
 {prf:ref}`thm-lhopital`, in which the denominator tends to $\pm\infty$, was not found in Mathlib. For the limit $0$ it is in Tau Ceti, in the file `TauCeti/Analysis/Calculus/Deriv/Growth.lean` by the Tau Ceti contributors.

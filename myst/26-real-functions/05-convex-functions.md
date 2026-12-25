@@ -1,9 +1,9 @@
 (sec-convex-functions-line)=
 # Convex functions of a real variable
 
-A function on an interval is convex if its graph lies below each of its chords. This simple condition has strong consequences. A convex
-function is continuous in the interior of the interval, it has one-sided derivatives there, and it lies above its tangents. Convexity is
-also a source of inequalities: the value at a weighted mean is at most the weighted mean of the values. For example, the convexity
+A function on an interval is convex if each chord of its graph lies on or above the graph. A convex function is continuous in the interior
+of the interval and has one-sided derivatives there, and its graph lies on or above its tangents. Convexity is also a source of
+inequalities: the value of a convex function at a weighted mean is at most the weighted mean of its values. For example, the convexity
 of the exponential function shows that the geometric mean of positive numbers is at most their arithmetic mean, and this leads to
 Young's inequality, Hölder's inequality, and Minkowski's inequality.
 
@@ -16,13 +16,13 @@ This page contains the following statements.
 * {prf:ref}`prop-convex-elementary-functions`: the exponential function, the logarithm, and powers.
 * {prf:ref}`thm-jensen`: Jensen's inequality for finite weighted means.
 * {prf:ref}`thm-weighted-am-gm`: the inequality between the arithmetic and the geometric mean.
-* {prf:ref}`prop-young-inequality`, {prf:ref}`thm-hoelder-sums` and {prf:ref}`thm-minkowski-sums`: Young's inequality,
+* {prf:ref}`prop-young-inequality`, {prf:ref}`thm-hoelder-sums`, and {prf:ref}`thm-minkowski-sums`: Young's inequality,
   Hölder's inequality, and Minkowski's inequality for finite sums, with the cases of equality.
 * {prf:ref}`thm-power-means`: means with real exponents.
 * {prf:ref}`ex-convex-functions`: examples and counterexamples.
 
-Throughout, $I$ is an interval of $\mathbb{R}$ with more than one point, and $J$ is its interior. The functions on this page have finite real values, and convex and
-strictly convex functions are those of {prf:ref}`def-convex-functional`. A function $f$ is *concave*, or *strictly concave*, if $-f$ is convex, or strictly convex. For a
+Throughout, $I$ is an interval of $\mathbb{R}$ with more than one point, and $J$ is its interior. The functions on this page have finite real values. Convex and
+strictly convex functions are those of {prf:ref}`def-convex-functional`. A function $f$ is *concave* if $-f$ is convex, and *strictly concave* if $-f$ is strictly convex. For a
 function $f\colon I\to\mathbb{R}$ and points $x\ne y$ of $I$, the *slope* of the chord between $x$ and $y$ is
 
 $$
@@ -329,11 +329,11 @@ claim follows. The third one follows from it by $M_r=1/N_{-r}$.
 % history
 
 Cauchy proved the inequality of the arithmetic and the geometric mean of $n$ numbers with equal weights in his textbook of 1821
-(p. 70 of {cite}`Maligranda1998`). Hölder proved in 1889 that a function $\varphi$ with increasing derivative satisfies the inequality that is now
-named after Jensen (Sections 1 and 2 of {cite}`Hoelder1889Mittelwerthssatz`). From the function $x^m$ he deduced a weighted inequality for sums, and he
-remarked that Rogers had found it before (Section 7 of {cite}`Hoelder1889Mittelwerthssatz`). The paper of Rogers appeared in 1888 and contains the inequality of the arithmetic and the geometric mean with weights (p. 70 of {cite}`Maligranda1998`). According to
-Maligranda, who compares the two papers, the form of the inequality with two conjugate exponents was first used by F. Riesz in 1910. Maligranda also attributes the usual proof of Minkowski's inequality, which is given
-here, to Riesz, and the inequality itself to Minkowski's book of 1896 on the geometry of numbers (Remark 4 of {cite}`Maligranda1998`).
+(p. 70 of {cite}`Maligranda1998`). The inequality with weights is contained in a paper of Rogers that appeared in 1888 (p. 70 of {cite}`Maligranda1998`). Hölder proved in 1889 that a
+function $\varphi$ with increasing derivative satisfies the inequality that is now named after Jensen (Sections 1 and 2 of {cite}`Hoelder1889Mittelwerthssatz`). From the function $x^m$
+he deduced a weighted inequality for sums, and he remarked that Rogers had found it before (Section 7 of {cite}`Hoelder1889Mittelwerthssatz`). According to
+Maligranda, who compares the two papers, the form of this inequality with two conjugate exponents was first used by F. Riesz in 1910 (p. 73 of {cite}`Maligranda1998`). Maligranda also attributes to Riesz the usual proof
+of Minkowski's inequality, which is given here, and the inequality itself to Minkowski's book of 1896 on the geometry of numbers (Remark 4 of {cite}`Maligranda1998`).
 
 Jensen introduced convex functions as a class of their own in 1906. He defined them by the inequality for the midpoint of two points, and proved the inequality for weighted means for
 continuous convex functions (Sections 1 and 2 of {cite}`Jensen1906`). He deduced the inequality of Hölder for several factors, and he proved that the power means increase with the exponent and determined their limits at $0$ and at $\infty$ (Section 3 of {cite}`Jensen1906`). Bienaymé had
@@ -343,7 +343,7 @@ above on an interval is continuous and has one-sided derivatives (Section 5 of {
 points without a derivative (Section 7 of {cite}`Jensen1906`). In an addition to the paper he acknowledged the priority of Hölder
 for functions with a second derivative (Addition, p. 192 of {cite}`Jensen1906`). On this page convexity is defined by all points of a chord, so no continuity has to be assumed.
 
-The description of convex functions by slopes and by derivatives is a sequence of exercises in the textbook of Rudin (Chapter 4, Exercise 23; Chapter 5, Exercise 14; Chapter 6, Exercise 10 of {cite}`Rudin1976`). Benyamini and Lindenstrauss also discuss the one-sided
+The description of convex functions by slopes and by derivatives is the subject of exercises in the textbook of Rudin (Chapter 4, Exercise 23; Chapter 5, Exercise 14 of {cite}`Rudin1976`), and so is Young's inequality (Chapter 6, Exercise 10 of {cite}`Rudin1976`). Benyamini and Lindenstrauss also discuss the one-sided
 derivatives of convex functions (Section 4.1, p. 85 of {cite}`BenyaminiLindenstrauss2000`).
 
 % formalisation-note
@@ -353,5 +353,5 @@ In Mathlib, convex functions are defined on convex subsets of modules over an or
 in the same folder. The inequalities for sums are in the files `MeanInequalities.lean` and `MeanInequalitiesPow.lean` by Yury Kudryashov, Sébastien Gouëzel, Rémy Degenne, and, for the first file, Jireh Loreaux. The full
 comparison of power means was not found in Mathlib, but it is in Tau Ceti, in the file `TauCeti/Analysis/MeanInequalities/PowerMean.lean` by the Tau Ceti contributors. That a convex function on an interval is differentiable outside a countable set was found in neither library in this form. But it follows from
 theorems of Tau Ceti on convex functions on finite-dimensional spaces, in the files `SingularSet/CMinusC.lean` and `Subgradient/Image.lean` of the folder `TauCeti/Analysis/Convex`, by the Tau Ceti contributors,
-if the function is given the value $\infty$ outside the interval. By them, the points in the interior of the interval at which it is not differentiable are covered by
+if the function is given the value $\infty$ outside the interval. By these theorems, the points in the interior of the interval at which it is not differentiable are covered by
 countably many graphs over hyperplanes, and in $\mathbb{R}$ such a graph is a single point. The cases of equality in the inequalities of Hölder and Minkowski for finite sums were found in neither library.

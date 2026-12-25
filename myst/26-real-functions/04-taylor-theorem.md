@@ -1,18 +1,20 @@
 (sec-taylor-theorem)=
 # Taylor's theorem
 
-Taylor's theorem approximates a function that has $n$ derivatives near a point by a polynomial of degree at most $n$, and it describes the
+Taylor's theorem approximates a function that has $n$ derivatives near a point by a polynomial of degree at most $n$ and describes the
 error. The coefficients of the polynomial are given by the derivatives of the function at the point. For example, near $0$ the function
-$\sin t$ is approximated by $t-\frac{t^3}6$, and the error is at most $\frac{|t|^5}{120}$. The theorem yields the usual test for maxima and
-minima with the second derivative, and it shows for many functions that they are the sums of their Taylor series.
+$\sin t$ is approximated by $t-\frac{t^3}6$, with an error of at most $\frac{|t|^5}{120}$. The theorem yields the usual test for maxima and
+minima by means of the second derivative, and it shows that many functions are the sums of their Taylor series.
 
 This page contains the following statements.
 
 * {prf:ref}`def-higher-derivatives` and {prf:ref}`def-taylor-polynomial`: higher derivatives and Taylor polynomials.
 * {prf:ref}`prop-taylor-polynomial-derivatives`: the derivatives of the Taylor polynomial, also with respect to the centre.
-* {prf:ref}`thm-taylor-peano`: the error is small of order $n$ if the function is $n$ times differentiable at the point.
+* {prf:ref}`thm-taylor-peano`: the error is of smaller order than the $n$-th power of the distance from the point, if the
+  function is $n$ times differentiable there.
 * {prf:ref}`thm-taylor-lagrange`: Lagrange's form and Cauchy's form of the remainder, for real functions.
-* {prf:ref}`thm-taylor-bound`: a bound for the remainder, for functions with values in a normed space, and Taylor series.
+* {prf:ref}`thm-taylor-bound`: a bound for the remainder, for functions with values in a normed space, and a condition under
+  which the Taylor series converges to the function.
 * {prf:ref}`thm-higher-derivative-test`: local extrema and higher derivatives.
 * {prf:ref}`ex-taylor`: the series of sine and logarithm, and a function that is not the sum of its Taylor series.
 
@@ -225,18 +227,18 @@ not have a local minimum there.
 % history
 
 Lagrange made the expansion of a function in a power series the foundation of the differential calculus. In the second edition of his theory of analytic functions
-he derived formulas for the error when the series is stopped, in which the derivative of the next order is taken at an unknown intermediate
+he derived formulas for the error that is made when the series is stopped; they contain the derivative of the next order at an unknown intermediate
 point (Part I, no. 40 of {cite}`Lagrange1813`). Cauchy, who defined derivatives by limits, proved such formulas in an addition to
 his lectures of 1823. He obtained them from the mean value theorem for two functions (Addition of {cite}`Cauchy1823`).
 
-Young's tract of 1910 contains the approximation in {prf:ref}`thm-taylor-peano` for real functions, with the same hypothesis that the $n$-th derivative exists at the point (Article 13 of {cite}`Young1910`). He deduces from it the test for maxima
-and minima with the first derivative that is not zero (Article 14 of {cite}`Young1910`). He also proves a form of the remainder with a parameter, which he names after Schlömilch and Roche, and obtains from it the form due to Cauchy and the one due to Lagrange
-(Article 28 of {cite}`Young1910`).
+The form of the remainder in {prf:ref}`thm-taylor-peano` is commonly named after Peano. In his tract of 1910 Young gives this approximation for real functions, with the same
+hypothesis that the $n$-th derivative exists at the point (Article 13 of {cite}`Young1910`). He deduces from it the test for maxima and minima that uses the derivative of lowest order that is
+not zero (Article 14 of {cite}`Young1910`). He also proves a form of the remainder with a parameter, which he names after Schlömilch and Roche, and obtains from it the forms due to Cauchy and to
+Lagrange (Article 28 of {cite}`Young1910`).
 
 In the textbook of Rudin the theorem with Lagrange's remainder has the hypotheses of this page (Theorem 5.15 of {cite}`Rudin1976`). Beals states it for complex-valued functions with continuous
-derivatives, and remarks that the continuity of the last one is not needed; his proof is valid for real functions (Theorem 8.23 and the Remark after it of {cite}`Beals2004`). He also shows that the Taylor polynomial is
-determined by its derivatives at the point (Proposition 8.22 of {cite}`Beals2004`). The name of Peano for the first form of the remainder is
-the one in common use.
+derivatives and remarks that the continuity of the last derivative is not needed; his proof is valid for real functions (Theorem 8.23 and the Remark after it of {cite}`Beals2004`). He also shows
+that the Taylor polynomial is determined by its derivatives at the point (Proposition 8.22 of {cite}`Beals2004`).
 
 % formalisation-note
 
