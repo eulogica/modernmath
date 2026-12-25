@@ -494,6 +494,9 @@ stem	primary	secondary	note
 51-geometry/07-hyperbolic-space	51M10	51M09	the half-space and ball models in any dimension; lines and isometries (51M09)
 51-geometry/08-hyperbolic-space-riemannian	51M10	53B20 53A35	the Riemannian metric and its curvature (53B20); non-Euclidean differential geometry (53A35)
 51-geometry/09-hyperbolic-three-space	51M10	20H10 30F40	the action of SL(2,C) and its discrete subgroups (20H10); Kleinian groups (30F40)
+51-geometry/10-hyperbolic-polygons	51M10	52A55 51M25	convexity in hyperbolic geometry (52A55); area of polygons (51M25)
+51-geometry/11-dirichlet-domains	51M10	20H10 30F35	Fuchsian groups (20H10, 30F35)
+51-geometry/12-side-pairings	51M10	20H10 52C20 30F35	presentations of Fuchsian groups and triangle groups (20H10, 30F35); tilings of the hyperbolic plane (52C20)
 53-differential-geometry/01-riemannian-metrics	53B20	53B05	Riemannian metrics and curvature on open sets of Euclidean space (53B20); the Levi-Civita connection (53B05)
 54-general-topology/08-topological-spaces	54A05		open and closed sets, neighbourhoods, interior, closure, frontier and dense sets
 54-general-topology/09-filter-convergence	54A20		limits and cluster points of filters, maps, sequences and nets

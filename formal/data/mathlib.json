@@ -48349,6 +48349,22 @@
    "start": 36,
    "kind": "class"
   },
+  "MeasureTheory.IsFundamentalDomain": {
+   "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
+   "module": "Mathlib.MeasureTheory.Group.FundamentalDomain",
+   "line": 69,
+   "end": 73,
+   "start": 65,
+   "kind": "structure"
+  },
+  "MeasureTheory.IsFundamentalDomain.measure_eq": {
+   "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
+   "module": "Mathlib.MeasureTheory.Group.FundamentalDomain",
+   "line": 317,
+   "end": 319,
+   "start": 314,
+   "kind": "theorem"
+  },
   "MeasureTheory.IsProbabilityMeasure": {
    "file": "Mathlib/MeasureTheory/Measure/Typeclasses/Probability.lean",
    "module": "Mathlib.MeasureTheory.Measure.Typeclasses.Probability",
@@ -48896,6 +48912,14 @@
    "end": 900,
    "start": 890,
    "kind": "theorem"
+  },
+  "MeasureTheory.covolume": {
+   "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
+   "module": "Mathlib.MeasureTheory.Group.FundamentalDomain",
+   "line": 678,
+   "end": 680,
+   "start": 674,
+   "kind": "def"
   },
   "MeasureTheory.eLpNorm": {
    "file": "Mathlib/MeasureTheory/Function/LpSeminorm/Defs.lean",
@@ -51222,6 +51246,30 @@
    "line": 240,
    "end": 240,
    "start": 238,
+   "kind": "def"
+  },
+  "ModularGroup.eq_smul_self_of_mem_fdo_mem_fdo": {
+   "file": "Mathlib/NumberTheory/Modular.lean",
+   "module": "Mathlib.NumberTheory.Modular",
+   "line": 776,
+   "end": 777,
+   "start": 774,
+   "kind": "theorem"
+  },
+  "ModularGroup.exists_smul_mem_fd": {
+   "file": "Mathlib/NumberTheory/Modular.lean",
+   "module": "Mathlib.NumberTheory.Modular",
+   "line": 408,
+   "end": 437,
+   "start": 406,
+   "kind": "theorem"
+  },
+  "ModularGroup.fd": {
+   "file": "Mathlib/NumberTheory/Modular.lean",
+   "module": "Mathlib.NumberTheory.Modular",
+   "line": 349,
+   "end": 350,
+   "start": 348,
    "kind": "def"
   },
   "Module": {

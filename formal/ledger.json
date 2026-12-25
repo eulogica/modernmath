@@ -78921,6 +78921,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.IsFundamentalDomain",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
+  "kind": "structure",
+  "line": 69,
+  "labels": [
+   "def:hyperbolic-fundamental-domain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.IsFundamentalDomain.measure_eq",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
+  "kind": "theorem",
+  "line": 317,
+  "labels": [
+   "prop:coarea"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.IsProbabilityMeasure",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Typeclasses/Probability.lean",
@@ -79778,6 +79804,19 @@
   "labels": [
    "thm:borel-continuous",
    "thm:clopen-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.covolume",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Group/FundamentalDomain.lean",
+  "kind": "def",
+  "line": 678,
+  "labels": [
+   "prop:coarea"
   ],
   "sha256": null,
   "group": 2,
@@ -83531,6 +83570,45 @@
   "line": 240,
   "labels": [
    "def:chain-partial-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ModularGroup.eq_smul_self_of_mem_fdo_mem_fdo",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Modular.lean",
+  "kind": "theorem",
+  "line": 776,
+  "labels": [
+   "ex:modular-group-domain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ModularGroup.exists_smul_mem_fd",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Modular.lean",
+  "kind": "theorem",
+  "line": 408,
+  "labels": [
+   "ex:modular-group-domain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ModularGroup.fd",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Modular.lean",
+  "kind": "def",
+  "line": 349,
+  "labels": [
+   "ex:modular-group-domain"
   ],
   "sha256": null,
   "group": 2,
@@ -166333,6 +166411,72 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Subgroup.IsCofinite",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Fuchsian/Covolume.lean",
+  "kind": "structure",
+  "line": 124,
+  "labels": [
+   "def:fuchsian-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Subgroup.IsCofinite.exists_convexPolygon_carrier_eq_dirichletDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Fuchsian/DirichletDomain/Cofinite.lean",
+  "kind": "theorem",
+  "line": 172,
+  "labels": [
+   "thm:dirichlet-ideal-vertices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Subgroup.IsCofinite.exists_sidePairing_closure_range_map_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Fuchsian/DirichletDomain/Cofinite.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "thm:dirichlet-generators",
+   "thm:dirichlet-side-pairing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Subgroup.IsCofinite.exists_sidePairing_of_mem_freeLocus",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Fuchsian/DirichletDomain/Cofinite.lean",
+  "kind": "theorem",
+  "line": 188,
+  "labels": [
+   "thm:dirichlet-side-pairing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Subgroup.IsCofinite.exists_sidePairing_relatorQuotientTo_bijective",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Fuchsian/DirichletDomain/Cofinite.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "thm:finite-coarea-presentation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Subgroup.IsCompositionStep",
   "source": "tauceti",
   "file": "TauCeti/GroupTheory/CompositionSeries/Basic.lean",
@@ -166346,6 +166490,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Subgroup.compactSpace_quotient_iff_isCofinite_and_isEmpty_cuspOrbit",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Fuchsian/Compactification/Cocompact.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "cor:cocompact-no-parabolic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Subgroup.conjugatesOfSet_eq_univ_iff",
   "source": "tauceti",
   "file": "TauCeti/GroupTheory/Subgroup/ConjugatesOfSet.lean",
@@ -166353,6 +166510,19 @@
   "line": 86,
   "labels": [
    "thm:orbit-counting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Subgroup.countable_compl_freeLocus",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Fuchsian/Covolume.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "prop:fuchsian-trivial-stabiliser"
   ],
   "sha256": null,
   "group": 2,
@@ -166385,6 +166555,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Subgroup.exists_isFundamentalDomain_dirichletDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Fuchsian/DirichletDomain/Basic.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "thm:dirichlet-fundamental-domain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Subgroup.freeLocus_nonempty",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Fuchsian/Covolume.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "prop:fuchsian-trivial-stabiliser"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Subgroup.index_normalizer_eq_ncard_orbit",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Group/Subgroup/Conjugates.lean",
@@ -166398,6 +166594,71 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Subgroup.instCountableOfDiscreteTopology",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Fuchsian/Covolume.lean",
+  "kind": "instance",
+  "line": 75,
+  "labels": [
+   "prop:fuchsian-trivial-stabiliser"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Subgroup.instIsCyclicStabilizer",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Fuchsian/Stabilizer.lean",
+  "kind": "instance",
+  "line": 45,
+  "labels": [
+   "prop:fuchsian-groups-action"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Subgroup.isCofinite_iff_covolume_ne_top",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Fuchsian/Covolume.lean",
+  "kind": "theorem",
+  "line": 132,
+  "labels": [
+   "prop:coarea"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Subgroup.isCofinite_iff_exists_convexPolygon_carrier_eq_dirichletDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Fuchsian/DirichletDomain/Cofinite.lean",
+  "kind": "theorem",
+  "line": 240,
+  "labels": [
+   "thm:siegel-polygon"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Subgroup.isCofinite_iff_isCofinite_and_finiteIndex",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Fuchsian/Covolume.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "prop:coarea"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Subgroup.isCompositionStep_iff_isCoatom",
   "source": "tauceti",
   "file": "TauCeti/GroupTheory/CompositionSeries/Basic.lean",
@@ -166405,6 +166666,19 @@
   "line": 46,
   "labels": [
    "prop:composition-series-existence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Subgroup.isFundamentalDomain_dirichletDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Fuchsian/DirichletDomain/Basic.lean",
+  "kind": "theorem",
+  "line": 64,
+  "labels": [
+   "thm:dirichlet-fundamental-domain"
   ],
   "sha256": null,
   "group": 2,
@@ -169822,6 +170096,71 @@
   "line": 126,
   "labels": [
    "thm:regular-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ModularGroup.covolume_psl2zToPSL2RRange",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Fuchsian/LevelOne/Basic.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "ex:modular-group-domain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ModularGroup.isFundamentalDomain_fdo_psl2zToPSL2RRange",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Fuchsian/LevelOne/Basic.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "ex:modular-group-domain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ModularGroup.modularEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Fuchsian/LevelOne/Triangle/Group.lean",
+  "kind": "def",
+  "line": 364,
+  "labels": [
+   "ex:modular-group-presentation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ModularGroup.psl2zEquivCoprod",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Fuchsian/LevelOne/FreeProduct.lean",
+  "kind": "def",
+  "line": 69,
+  "labels": [
+   "ex:modular-group-presentation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.ModularGroup.triangleGroup_triangle",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Fuchsian/LevelOne/Triangle/Group.lean",
+  "kind": "theorem",
+  "line": 246,
+  "labels": [
+   "ex:modular-group-presentation"
   ],
   "sha256": null,
   "group": 2,
@@ -173261,6 +173600,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.TriangleOrder.IsHyperbolic",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Fuchsian/TriangleOrder/Basic.lean",
+  "kind": "def",
+  "line": 246,
+  "labels": [
+   "thm:triangle-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.TriangleOrder.isHyperbolic_iff_exists_interiorAngle_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Fuchsian/TriangleOrder/Polygon.lean",
+  "kind": "theorem",
+  "line": 38,
+  "labels": [
+   "thm:triangle-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.UniversalEnvelopingAlgebra.asLieModule",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Lie/UniversalEnveloping/Module.lean",
@@ -173612,13 +173977,640 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.UpperHalfPlane.CompactConvexPolygon.exists_homeomorph_closedBall",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex/Disk.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "thm:convex-polygon-disc"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.CompactConvexPolygon.isCompact_carrier",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/GaussBonnet.lean",
+  "kind": "theorem",
+  "line": 481,
+  "labels": [
+   "prop:convex-polygon-truncation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex.lean",
+  "kind": "structure",
+  "line": 87,
+  "labels": [
+   "def:hyperbolic-convex-polygon"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/SidePairing/Basic.lean",
+  "kind": "structure",
+  "line": 100,
+  "labels": [
+   "def:side-pairing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.covolume_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Fuchsian/FundamentalPolygon.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "prop:coarea-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.covolume_eq_two_pi_mul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Fuchsian/Polygon/Area.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "prop:coarea-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.cycleAngleSum",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/SidePairing/Basic.lean",
+  "kind": "def",
+  "line": 544,
+  "labels": [
+   "def:vertex-cycles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.cycleAngleSum_eq_two_pi_div",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/SidePairing/Vertex/Stabilizer.lean",
+  "kind": "theorem",
+  "line": 195,
+  "labels": [
+   "prop:fundamental-polygon-cycles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.cycleLength",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/SidePairing/Basic.lean",
+  "kind": "def",
+  "line": 253,
+  "labels": [
+   "def:vertex-cycles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.cycleMap",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/SidePairing/Basic.lean",
+  "kind": "def",
+  "line": 290,
+  "labels": [
+   "def:vertex-cycles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.cycleMap_ne_one_of_vertex_eq_inr",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/SidePairing/ParabolicCycle.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "prop:cycle-transformations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.cycleMap_smul_vertex",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/SidePairing/Basic.lean",
+  "kind": "theorem",
+  "line": 348,
+  "labels": [
+   "prop:cycle-transformations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.disjoint_smul_interior_carrier_and_locallyFinite_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/SidePairing/HorodiscChart.lean",
+  "kind": "theorem",
+  "line": 312,
+  "labels": [
+   "thm:poincare-polygon"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.ellipticOrbitEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Fuchsian/Elliptic/Polygon.lean",
+  "kind": "def",
+  "line": 258,
+  "labels": [
+   "prop:fundamental-polygon-stabilisers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.existsUnique_mem_side_map_smul_eq_self_of_pair_eq_self",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/SidePairing/Elliptic.lean",
+  "kind": "theorem",
+  "line": 112,
+  "labels": [
+   "prop:fundamental-polygon-stabilisers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.exists_vertex_or_self_paired_side_of_stabilizer_ne_bot",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/SidePairing/Elliptic.lean",
+  "kind": "theorem",
+  "line": 268,
+  "labels": [
+   "prop:fundamental-polygon-stabilisers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.isCofinite_of_isParabolic",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Fuchsian/Polygon/Poincare.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "thm:poincare-polygon"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.isFundamentalDomain_carrier_of_isParabolic",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Fuchsian/Polygon/Poincare.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "thm:poincare-polygon"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.isParabolic_cycleMap_of_locallyFinite",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/SidePairing/ParabolicCycle.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [
+   "prop:fundamental-polygon-cycles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.map_stabilizer_eq_zpowers_cycleMap",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/SidePairing/Vertex/Stabilizer.lean",
+  "kind": "theorem",
+  "line": 274,
+  "labels": [
+   "prop:fundamental-polygon-cycles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.natCard_stabilizer_mul_cycleAngleSum",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/SidePairing/Vertex/Stabilizer.lean",
+  "kind": "theorem",
+  "line": 311,
+  "labels": [
+   "prop:dirichlet-angle-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.next",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/SidePairing/Basic.lean",
+  "kind": "def",
+  "line": 164,
+  "labels": [
+   "def:vertex-cycles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.normalClosure_relatorsAt_cycleRepresentatives",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/SidePairing/Vertex/Presentation.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "thm:poincare-polygon"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.orderOf_cycleMap_mul_cycleAngleSum",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/SidePairing/Vertex/Stabilizer.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "prop:fundamental-polygon-cycles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.SidePairing.relatorQuotientTo_bijective_of_isParabolic",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Fuchsian/Polygon/Poincare.lean",
+  "kind": "theorem",
+  "line": 102,
+  "labels": [
+   "thm:poincare-polygon"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.carrier",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex.lean",
+  "kind": "def",
+  "line": 157,
+  "labels": [
+   "def:hyperbolic-convex-polygon"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.carrier_inter_range_sideGeodesic",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex/Sides.lean",
+  "kind": "theorem",
+  "line": 172,
+  "labels": [
+   "thm:convex-polygon-sides"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.carrier_subset_closure_leftHalfPlane_of_forall",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex/GaussBonnet.lean",
+  "kind": "theorem",
+  "line": 285,
+  "labels": [
+   "thm:convex-polygon-sides"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.closure_interior_carrier",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex/Sides.lean",
+  "kind": "theorem",
+  "line": 359,
+  "labels": [
+   "thm:convex-polygon-sides"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.covolume_triangleGroup",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Fuchsian/TriangleOrder/Group.lean",
+  "kind": "theorem",
+  "line": 216,
+  "labels": [
+   "thm:triangle-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.eq_of_mem_side_of_mem_side",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex/Sides.lean",
+  "kind": "theorem",
+  "line": 229,
+  "labels": [
+   "thm:convex-polygon-sides"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.eq_or_eq_add_one_of_vertex_eq_inl_of_mem_side",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex/Sides.lean",
+  "kind": "theorem",
+  "line": 238,
+  "labels": [
+   "thm:convex-polygon-sides"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.existsUnique_sidePairing_of_carrier_eq_dirichletDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Fuchsian/DirichletDomain/SidePairing.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "thm:dirichlet-side-pairing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.exists_eq_toConvexPolygon",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex.lean",
+  "kind": "theorem",
+  "line": 517,
+  "labels": [
+   "prop:convex-polygon-truncation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.exists_equiv_closedBall",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex/ParabolicClosure.lean",
+  "kind": "theorem",
+  "line": 351,
+  "labels": [
+   "thm:convex-polygon-disc"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.exists_interiorAngle_eq_iff",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex/Triangle/Basic.lean",
   "kind": "theorem",
   "line": 273,
   "labels": [
-   "thm:triangle-with-given-angles"
+   "thm:triangle-with-given-angles",
+   "thm:triangles-ideal-vertices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.exists_side_eq_dirichletFace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/DirichletDomain/Polygon.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "prop:dirichlet-faces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.exists_side_eq_dirichletFace_of_nontrivial",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/DirichletDomain/Polygon.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "prop:dirichlet-faces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.frontier_carrier",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex/Sides.lean",
+  "kind": "theorem",
+  "line": 309,
+  "labels": [
+   "thm:convex-polygon-sides"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.geodesicSegment_subset_carrier",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex.lean",
+  "kind": "theorem",
+  "line": 177,
+  "labels": [
+   "thm:convex-polygon-sides"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.interiorAngle",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex.lean",
+  "kind": "def",
+  "line": 290,
+  "labels": [
+   "def:hyperbolic-convex-polygon"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.interiorAngle_eq_zero_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex.lean",
+  "kind": "theorem",
+  "line": 326,
+  "labels": [
+   "cor:ideal-polygons"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.interior_carrier",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex.lean",
+  "kind": "theorem",
+  "line": 199,
+  "labels": [
+   "thm:convex-polygon-sides"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.isClosed_carrier",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex.lean",
+  "kind": "theorem",
+  "line": 191,
+  "labels": [
+   "thm:convex-polygon-sides"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.isCofinite_triangleGroup",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Fuchsian/TriangleOrder/Group.lean",
+  "kind": "theorem",
+  "line": 204,
+  "labels": [
+   "thm:triangle-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.isCompact_carrier_diff_iUnion",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex/Truncation.lean",
+  "kind": "theorem",
+  "line": 199,
+  "labels": [
+   "prop:convex-polygon-truncation",
+   "thm:convex-polygon-sides",
+   "thm:half-plane-intersections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.isParabolic_of_smul_eq_self_of_locallyFinite",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex/IdealVertex/Stabilizer.lean",
+  "kind": "theorem",
+  "line": 118,
+  "labels": [
+   "thm:dirichlet-ideal-vertices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.nonempty_interior_carrier",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex/Sides.lean",
+  "kind": "theorem",
+  "line": 343,
+  "labels": [
+   "thm:convex-polygon-sides"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.side",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex.lean",
+  "kind": "def",
+  "line": 242,
+  "labels": [
+   "def:hyperbolic-convex-polygon"
   ],
   "sha256": null,
   "group": 2,
@@ -173631,7 +174623,87 @@
   "kind": "theorem",
   "line": 243,
   "labels": [
+   "cor:ideal-polygons",
    "thm:gauss-bonnet-triangles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.toReal_volume_carrier",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex/GaussBonnet.lean",
+  "kind": "theorem",
+  "line": 277,
+  "labels": [
+   "thm:gauss-bonnet-polygons"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.triangleGroup",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex/Triangle/Group.lean",
+  "kind": "def",
+  "line": 108,
+  "labels": [
+   "thm:triangle-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.triangleGroupEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/Fuchsian/TriangleOrder/Group.lean",
+  "kind": "def",
+  "line": 393,
+  "labels": [
+   "thm:triangle-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.vertex_injective",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "thm:convex-polygon-sides"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.volume_carrier",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex/GaussBonnet.lean",
+  "kind": "theorem",
+  "line": 230,
+  "labels": [
+   "cor:ideal-polygons",
+   "thm:gauss-bonnet-polygons"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.ConvexPolygon.volume_carrier_of_forall_eq_inr",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex/GaussBonnet.lean",
+  "kind": "theorem",
+  "line": 318,
+  "labels": [
+   "cor:ideal-polygons"
   ],
   "sha256": null,
   "group": 2,
@@ -173651,6 +174723,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.UpperHalfPlane.dirichletDomain_eq_iInter_closure_leftHalfPlane",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/DirichletDomain/Basic.lean",
+  "kind": "theorem",
+  "line": 50,
+  "labels": [
+   "thm:dirichlet-domain-half-planes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.dirichletFace_eq_inter_range_geodesicLine",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/DirichletDomain/Faces.lean",
+  "kind": "theorem",
+  "line": 50,
+  "labels": [
+   "prop:dirichlet-faces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.UpperHalfPlane.disjoint_rightHalfPlane_leftHalfPlane",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/HalfPlane.lean",
@@ -173658,6 +174756,19 @@
   "line": 169,
   "labels": [
    "thm:hyperbolic-half-planes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.disjoint_smul_interior_dirichletDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/DirichletDomain/Faces.lean",
+  "kind": "theorem",
+  "line": 185,
+  "labels": [
+   "thm:dirichlet-fundamental-domain"
   ],
   "sha256": null,
   "group": 2,
@@ -173672,6 +174783,45 @@
   "labels": [
    "prop:half-plane-transitivity",
    "thm:hyperbolic-geodesic-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.exists_compactConvexPolygon_carrier_eq_dirichletDomain_of_compactSpace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/DirichletDomain/Polygon.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "thm:dirichlet-compact"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.exists_compactConvexPolygon_carrier_eq_iInter_closure_leftHalfPlane",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/HalfPlaneIntersection.lean",
+  "kind": "theorem",
+  "line": 989,
+  "labels": [
+   "thm:half-plane-intersections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.exists_convexPolygon_carrier_eq_iInter_closure_leftHalfPlane",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/HalfPlaneIntersection.lean",
+  "kind": "theorem",
+  "line": 946,
+  "labels": [
+   "thm:half-plane-intersections"
   ],
   "sha256": null,
   "group": 2,
@@ -173700,6 +174850,33 @@
    "prop:half-plane-transitivity",
    "thm:hyperbolic-geodesic-lines",
    "thm:line-through-two-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.extGeodesicSegment",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/ExtSegment.lean",
+  "kind": "def",
+  "line": 73,
+  "labels": [
+   "def:hyperbolic-ideal-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.frontier_dirichletDomain_eq_iUnion_dirichletFace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/DirichletDomain/Faces.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "prop:dirichlet-faces",
+   "thm:dirichlet-fundamental-domain"
   ],
   "sha256": null,
   "group": 2,
@@ -173784,6 +174961,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.UpperHalfPlane.geodesicSegment_subset_dirichletDomain",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/DirichletDomain/Basic.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "thm:dirichlet-domain-half-planes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.UpperHalfPlane.geodesicSegment_subset_rightHalfPlane",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Segment.lean",
@@ -173817,6 +175007,45 @@
   "line": 208,
   "labels": [
    "thm:hyperbolic-space-curvature"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.idealBoundary",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/IdealBoundary.lean",
+  "kind": "def",
+  "line": 81,
+  "labels": [
+   "def:hyperbolic-ideal-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.idealBoundary_range_geodesicLine",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/IdealBoundary.lean",
+  "kind": "theorem",
+  "line": 40,
+  "labels": [
+   "prop:hyperbolic-ideal-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.idealBoundary_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/IdealBoundary.lean",
+  "kind": "theorem",
+  "line": 214,
+  "labels": [
+   "prop:hyperbolic-ideal-points"
   ],
   "sha256": null,
   "group": 2,
@@ -173933,6 +175162,7 @@
   "kind": "def",
   "line": 93,
   "labels": [
+   "def:hyperbolic-ideal-points",
    "thm:hyperbolic-half-planes"
   ],
   "sha256": null,
@@ -173947,6 +175177,19 @@
   "line": 127,
   "labels": [
    "thm:isometry-group-hyperbolic-plane"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.mem_interior_dirichletDomain_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/DirichletDomain/Faces.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "thm:dirichlet-fundamental-domain"
   ],
   "sha256": null,
   "group": 2,
@@ -174086,6 +175329,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.UpperHalfPlane.range_geodesicLine_eq_extGeodesicSegment",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/ExtSegment.lean",
+  "kind": "theorem",
+  "line": 198,
+  "labels": [
+   "prop:hyperbolic-ideal-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.UpperHalfPlane.range_geodesicLine_eq_of_mem",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Between.lean",
@@ -174119,6 +175375,19 @@
   "line": 198,
   "labels": [
    "thm:hyperbolic-half-planes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.UpperHalfPlane.smul_eq_of_nontrivial_dirichletFace_inter",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/DirichletDomain/Faces.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "prop:dirichlet-faces"
   ],
   "sha256": null,
   "group": 2,
@@ -178650,6 +179919,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.dirichletDomain",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/DirichletDomain/Basic.lean",
+  "kind": "def",
+  "line": 79,
+  "labels": [
+   "def:dirichlet-domain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.dirichletFace",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/DirichletDomain/Faces.lean",
+  "kind": "def",
+  "line": 49,
+  "labels": [
+   "def:dirichlet-faces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.dirichletFace_eq_inter_smul",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/DirichletDomain/Faces.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "prop:dirichlet-faces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.eLpNorm_normed_convolution_le",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean",
@@ -178972,6 +180280,19 @@
   "line": 73,
   "labels": [
    "thm:gagliardo-nirenberg-interpolation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_finset_dirichletDomain_inter_eq",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/DirichletDomain/Basic.lean",
+  "kind": "theorem",
+  "line": 141,
+  "labels": [
+   "thm:dirichlet-domain-half-planes"
   ],
   "sha256": null,
   "group": 2,
@@ -179586,6 +180907,32 @@
   "line": 205,
   "labels": [
    "lem:newtonian-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.finite_dirichletCompetitors",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/DirichletDomain/Basic.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "thm:dirichlet-domain-half-planes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.finite_setOf_dirichletFace_inter_nonempty",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/DirichletDomain/Faces.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "prop:dirichlet-faces"
   ],
   "sha256": null,
   "group": 2,
@@ -180555,6 +181902,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.iUnion_smul_dirichletDomain",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/DirichletDomain/Basic.lean",
+  "kind": "theorem",
+  "line": 287,
+  "labels": [
+   "thm:dirichlet-fundamental-domain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.instContractibleSpaceUniversalGSpace",
   "source": "tauceti",
   "file": "TauCeti/AlgebraicTopology/ClassifyingSpace/Contractible.lean",
@@ -180789,6 +182149,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.inv_smul_dirichletFace",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/DirichletDomain/Faces.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "prop:dirichlet-faces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.isAmenable_iff_forall_subsingleton_hochschildBimoduleCohomology_one",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Algebra/Amenable/Cohomology.lean",
@@ -180861,6 +182234,19 @@
   "line": 206,
   "labels": [
    "ex:rooms-and-passages"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isClosed_dirichletDomain",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/DirichletDomain/Basic.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "thm:dirichlet-domain-half-planes"
   ],
   "sha256": null,
   "group": 2,
@@ -181592,6 +182978,19 @@
   "line": 175,
   "labels": [
    "ex:cross-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.locallyFinite_smul_dirichletDomain",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/DirichletDomain/Basic.lean",
+  "kind": "theorem",
+  "line": 275,
+  "labels": [
+   "thm:dirichlet-fundamental-domain"
   ],
   "sha256": null,
   "group": 2,
@@ -182821,6 +184220,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.self_mem_dirichletDomain",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/DirichletDomain/Basic.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "thm:dirichlet-domain-half-planes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.sep_ball_hyperbolicDist_eq_eq_sphere",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/Conformal/Poincare/Ball.lean",
@@ -183153,6 +184565,19 @@
   "line": 124,
   "labels": [
    "thm:small-chains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.smul_dirichletDomain",
+  "source": "tauceti",
+  "file": "TauCeti/MeasureTheory/Group/DirichletDomain/Basic.lean",
+  "kind": "theorem",
+  "line": 220,
+  "labels": [
+   "thm:dirichlet-domain-half-planes"
   ],
   "sha256": null,
   "group": 2,
@@ -184512,6 +185937,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "UpperHalfPlane.convex_parabolaMap_image_iInter_closure_leftHalfPlane",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Parabola.lean",
+  "kind": "theorem",
+  "line": 123,
+  "labels": [
+   "thm:klein-model"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "UpperHalfPlane.curvatureTensor_eq",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Riemannian/HalfSpace.lean",
@@ -184616,6 +186054,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "UpperHalfPlane.parabolaHomeomorph",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Parabola.lean",
+  "kind": "def",
+  "line": 48,
+  "labels": [
+   "thm:klein-model"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "UpperHalfPlane.parabolaMap",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Parabola.lean",
+  "kind": "def",
+  "line": 35,
+  "labels": [
+   "thm:klein-model"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "UpperHalfPlane.poincareRiemannianMetric_inner",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Riemannian/Basic.lean",
@@ -184623,6 +186087,19 @@
   "line": 136,
   "labels": [
    "def:hyperbolic-metric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "UpperHalfPlane.range_parabolaMap",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Parabola.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "thm:klein-model"
   ],
   "sha256": null,
   "group": 2,
