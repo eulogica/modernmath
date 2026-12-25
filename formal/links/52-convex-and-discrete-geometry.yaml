@@ -1,0 +1,216 @@
+# Formalisations of statements of the area Convex and discrete geometry (52-XX)
+# (see formal/README.md).
+
+# 01-convex-sets
+
+def:convex-set:
+  - decl: [Convex, convex_iff_add_mem]
+    match: definition
+    note: >-
+      Convex says that the set is star-convex at each of its points.
+      convex_iff_add_mem is the combination condition of the page: if x and y
+      lie in the set and a, b ≥ 0 satisfy a + b = 1, then a • x + b • y lies
+      in the set. The scalar type is a semiring with a partial order, not
+      assumed compatible with addition or multiplication, and the ambient
+      additive commutative monoid needs only a scalar action, not the module
+      axioms. Convex and ConvexOn allow this partially ordered semiring. The
+      combination and Jensen statements use an ordered field.
+    checked: 2026-12-25
+
+prop:intersection-convex:
+  - decl: [convex_sInter, convex_iInter, convex_univ]
+    match: general
+    note: >-
+      An arbitrary intersection of convex sets is convex, whether the family
+      is a set of sets or is indexed. convex_univ is the whole module, which
+      the page obtains as the empty intersection. The hypotheses are those of
+      Convex, so a scalar action of a partially ordered semiring is enough,
+      and the order need not be compatible with the semiring operations.
+    checked: 2026-12-25
+
+prop:sum-convex:
+  - decl: Convex.add
+    match: same
+    note: >-
+      The pointwise sum of two convex sets is convex. The scalars are a
+      partially ordered semiring, not assumed compatible with the operations,
+      and the ambient object is a module over that semiring on an additive
+      commutative monoid.
+    checked: 2026-12-25
+
+def:convex-hull:
+  - decl: [convexHull, subset_convexHull, convex_convexHull, convexHull_min]
+    match: definition
+    note: >-
+      convexHull is the closure operator which sends a set to the intersection
+      of the convex sets containing it. The set is contained in its hull, the
+      hull is convex, and the hull is contained in every convex set that
+      contains the set. The scalars are a partially ordered semiring and the
+      ambient object is a module on an additive commutative monoid.
+    checked: 2026-12-25
+
+def:convex-combination:
+  - decl: [Finset.centerMass, Finset.centerMass_eq_of_sum_1]
+    match: definition
+    note: >-
+      Finset.centerMass is the inverse of the sum of the weights, applied to
+      the weighted sum of the points. Nonnegative weights and sum 1 are not
+      required. The scalars are a field and the points lie in an additive
+      commutative group with a module structure; there is no order. In a
+      division ring the inverse of 0 is 0, and in a module multiplication by
+      the scalar 0 is 0, so centerMass is 0 when the weights sum to 0. The
+      page leaves that case undefined. When the weights sum to 1,
+      Finset.centerMass_eq_of_sum_1 says that the centre of mass equals the
+      weighted sum.
+    checked: 2026-12-25
+
+thm:convex-hull-combinations:
+  - decl: mem_convexHull_iff_exists_fintype
+    match: same
+    note: >-
+      A point lies in the convex hull if and only if it is a finite convex
+      combination of points of the set: the weights are nonnegative, zeros and
+      repeated points allowed, and they sum to 1. The scalars are an ordered
+      field, a field with a linear order satisfying IsStrictOrderedRing, and
+      the space is a vector space over it. The combination and Jensen
+      statements use this ordered field, while Convex and ConvexOn allow a
+      partially ordered semiring.
+    checked: 2026-12-25
+
+# 02-caratheodory-radon-helly
+
+thm:caratheodory:
+  - decl: [convexHull_eq_union, eq_pos_convex_span_of_mem_convexHull]
+    match: partial
+    note: >-
+      convexHull_eq_union has no finite-dimension hypothesis. It equates the
+      convex hull with the union of the convex hulls of its affinely
+      independent finite subsets. The d + 1 bound is only the
+      finite-dimensional sentence of the page; this declaration does not
+      state it. eq_pos_convex_span_of_mem_convexHull is the same membership,
+      with strictly positive weights on an affinely independent family. The
+      scalars are an ordered field and the space is a vector space over it.
+    checked: 2026-12-25
+
+thm:radon:
+  - decl: Convex.radon_partition
+    match: partial
+    note: >-
+      An affinely dependent family admits a subset whose convex hull meets the
+      convex hull of the complement. There is no finite-dimension hypothesis.
+      The sentence for d + 2 points in finite dimension d is the second
+      sentence of the page and is not this declaration. The scalars are an
+      ordered field and the space is a vector space over it.
+    checked: 2026-12-25
+
+thm:helly-finite:
+  - decl: Convex.helly_theorem
+    match: same
+    note: >-
+      In a finite-dimensional vector space over an ordered field, a finite
+      indexed family of at least finrank + 1 convex sets has nonempty
+      intersection when every subfamily of size exactly finrank + 1 does.
+      helly_theorem' keeps convexity and finite dimension but assumes every
+      subfamily of size at most finrank + 1 meets, with no lower bound on the
+      family. helly_theorem_set and helly_theorem_set' are those two
+      statements for a finite set of sets rather than an indexed family.
+    checked: 2026-12-25
+
+thm:helly-compact:
+  - decl: Convex.helly_theorem_compact
+    match: same
+    note: >-
+      A family of compact convex sets, of cardinality at least finrank + 1,
+      in a finite-dimensional vector space over an ordered field has nonempty
+      intersection when every subfamily of size exactly finrank + 1 does. The
+      underlying set carries a topology and is a T2 space, that is a Hausdorff
+      space: distinct points have disjoint open neighbourhoods. Compactness
+      of a set is IsCompact, the cluster-point formulation. helly_theorem_compact
+      does not assume the vector operations are continuous.
+      helly_theorem_compact' uses subfamilies of size at most finrank + 1.
+      helly_theorem_set_compact and helly_theorem_set_compact' are the two
+      forms for a set of sets; the classical set form bounds the encard of
+      that set.
+    checked: 2026-12-25
+
+# 03-convex-functions
+
+def:convex-function:
+  - decl: [ConvexOn, ConcaveOn]
+    match: definition
+    note: >-
+      ConvexOn requires the domain to be convex and the value on a • x + b • y,
+      for a, b ≥ 0 with a + b = 1, to lie below the same combination of the
+      values. ConcaveOn is the opposite inequality. Convex and ConvexOn allow
+      a partially ordered semiring. The domain and the codomain are additive
+      commutative monoids with a scalar action and, for the codomain, a
+      partial order; addition on the codomain is not required to be monotone.
+      The page states the ordered-field and ordered-group setting used by the
+      combination and Jensen statements.
+    checked: 2026-12-25
+
+def:strictly-convex-function:
+  - decl: [StrictConvexOn, StrictConcaveOn]
+    match: definition
+    note: >-
+      The same generality as ConvexOn. The inequality is strict, the two
+      points are distinct, and the two weights are strictly positive and sum
+      to 1. StrictConcaveOn is the opposite strict inequality.
+    checked: 2026-12-25
+
+thm:jensen:
+  - decl: [ConvexOn.map_sum_le, ConvexOn.map_centerMass_le,
+      ConcaveOn.le_map_sum, ConcaveOn.le_map_centerMass]
+    match: same
+    note: >-
+      Nonnegative weights summing to 1 give the weighted-sum inequality, and
+      a positive total weight gives the centre-of-mass inequality. The two
+      concave declarations are the reversed inequalities. The scalars are an
+      ordered field. The codomain is an additive commutative group with a
+      partial order, not necessarily total, whose addition is monotone, and
+      the scalar action is strictly monotone for a positive scalar and for a
+      positive vector. The combination and Jensen statements use this ordered
+      field, while Convex and ConvexOn allow a partially ordered semiring.
+      The centre-of-mass form assumes a positive total weight, so it does not
+      use the case in which the weights sum to 0, where centerMass is 0 and
+      the page leaves the centre of mass undefined.
+    checked: 2026-12-25
+
+thm:jensen-equality:
+  - decl: [StrictConvexOn.map_sum_eq_iff, StrictConcaveOn.map_sum_eq_iff]
+    match: same
+    note: >-
+      For strictly positive weights summing to 1, equality holds if and only
+      if every point of the family equals the convex combination. The concave
+      declaration is the same equivalence. The setting is that of Jensen's
+      inequality, so the order on the codomain need not be total.
+    checked: 2026-12-25
+  - decl: [StrictConvexOn.map_sum_eq_iff', StrictConcaveOn.map_sum_eq_iff']
+    match: general
+    note: >-
+      The weights are only assumed nonnegative. Equality holds if and only if
+      every point of nonzero weight equals the combination, which gives the
+      strictly positive case of the page.
+    checked: 2026-12-25
+
+thm:convex-maximum-principle:
+  - decl: [ConvexOn.exists_ge_of_mem_convexHull,
+      ConcaveOn.exists_le_of_mem_convexHull]
+    match: same
+    note: >-
+      If x lies in the convex hull of a subset t of the domain, some point of
+      t has value at least f at x. The concave declaration gives a point of t
+      whose value is at most f at x. The codomain order is total. The other
+      hypotheses are those of Jensen's inequality.
+    checked: 2026-12-25
+
+prop:convex-on-interval:
+  - decl: [ConvexOn.le_max_of_mem_Icc, ConcaveOn.min_le_of_mem_Icc]
+    match: partial
+    note: >-
+      The domain is the scalar field. For z between x and y in the order, so
+      x ≤ y, the value f z is at most the maximum of the endpoint values. The
+      concave declaration is the minimum bound. Neither statement includes
+      that z lies in the domain. The codomain order is total, as in the
+      maximum principle.
+    checked: 2026-12-25
