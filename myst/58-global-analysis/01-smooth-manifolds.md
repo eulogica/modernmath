@@ -269,7 +269,7 @@ For $E=\mathbb{R}^{n+1}$ and $\lambda(x)=x_i$ the map $\kappa_\lambda$ takes the
 :::{prf:example} Examples and counterexamples
 :label: ex-smooth-manifolds
 
-1. The smooth manifolds of dimension $0$ are the countable discrete spaces. Indeed the domain of a nonempty $0$-dimensional chart is an open set with one point. Conversely, on a discrete space the maps $\{p\}\to\mathbb{R}^0$ form a smooth atlas, and it is maximal, except that the empty chart has to be added. So every countable discrete space has exactly one smooth
+1. The smooth manifolds of dimension $0$ are the countable discrete spaces. Indeed the domain of a nonempty $0$-dimensional chart is an open set with one point. Conversely, on a discrete space the maps $\{p\}\to\mathbb{R}^0$ form a smooth atlas, and together with the empty chart they are all $0$-dimensional charts. So every countable discrete space has exactly one smooth
    structure of dimension $0$.
 1. Let $D$ be an uncountable discrete space and $n\ge0$. The space $D\times\mathbb{R}^n$ is a Hausdorff space, and the maps $\{d\}\times\mathbb{R}^n\to\mathbb{R}^n$, $(d,x)\mapsto x$, form a smooth atlas. It has uncountably many components $\{d\}\times\mathbb{R}^n$, so it has no countable base ({prf:ref}`prop-smooth-manifold-topology`(2)), and it is not a smooth
    manifold.
