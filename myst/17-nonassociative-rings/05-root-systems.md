@@ -1,15 +1,21 @@
 (sec-root-systems-weyl-groups)=
 # Root systems and Weyl groups
 
-A root system is a finite set of non-zero vectors that spans a vector space and has a strong symmetry: for each vector $\alpha$ of the set there is a
-reflection that takes $\alpha$ to $-\alpha$, maps the set to itself, and changes every vector of the set by an integral multiple of $\alpha$.
-For example, let $\Phi$ consist of the six vertices of a regular hexagon with its centre at the origin of the plane. The reflection in the line
-perpendicular to a vertex $\alpha$ permutes the vertices, and it adds $\pm\alpha$ or $\pm2\alpha$ to each of them.
+A root system is a finite set of non-zero vectors that spans a vector space and has a strong
+symmetry: for each vector $\alpha$ of the set there is a reflection that takes $\alpha$ to
+$-\alpha$, maps the set to itself, and changes every vector of the set by an integral multiple of
+$\alpha$. The roots of a finite-dimensional complex semisimple Lie algebra form such a set, and
+the classification of these algebras reduces to that of root systems. For example, let $\Phi$
+consist of the six vertices of a regular hexagon with its centre at the origin of the plane. The
+reflection in the line perpendicular to a vertex $\alpha$ permutes the vertices, and it adds
+$\pm\alpha$ or $\pm2\alpha$ to each of them.
 
-The reflections of a root system generate a finite group, its Weyl group. In the example this group has six elements, although the hexagon has twelve
-symmetries. The definition uses neither lengths nor angles. A reflection is described by a vector and a linear form, so that root systems make sense
-over every field of characteristic $0$. A scalar product for which the Weyl group consists of orthogonal maps can be constructed afterwards. With its help
-one sees that two roots can form only a few angles.
+The reflections of a root system generate a finite group, its Weyl group. In the example this
+group has six elements, although the hexagon has twelve symmetries. The definition of a root
+system uses neither lengths nor angles: a reflection is described by a vector and a linear form,
+so that root systems make sense over every field of characteristic $0$. On a real vector space one
+can then construct a scalar product for which the Weyl group consists of orthogonal maps, and with
+its help one sees that two roots can form only a few angles.
 
 This page contains the following statements.
 
@@ -442,16 +448,17 @@ semisimple Lie algebras. In this work they are linear forms on a Cartan subalgeb
 comes from the fact that their values are the roots of a characteristic equation. In the
 introduction to the first part of his memoir Killing considers this equation for an arbitrary
 element $X$ of a Lie algebra. If the roots $\omega_i$ different from $0$ are distinct, he chooses
-elements $X_i$ with $[X,X_i]=\omega_iX_i$ (pp. 254–255 of {cite}`Killing1888`). In the introduction to the second part he calls the equation characteristic, and by its
-coefficients he defines a number $l$, the rank of the Lie algebra. He supposes that no element
-except $0$ commutes with all others and that the roots of a general element that are different from
-$0$ are distinct. He states that then all roots are linear combinations with rational coefficients
-of $l$ of them. To any two of these $l$ roots, $\omega_\iota$ and $\omega_\kappa$, he assigns an
-integer $a_{\iota\kappa}$ such that $\omega_\iota+a\omega_\kappa$ is a root for every integer $a$
-between $0$ and $a_{\iota\kappa}$ (pp. 2–3 of {cite}`Killing1888b`). For a semisimple Lie algebra
-this is the integer $-\langle\omega_\iota,\omega_\kappa^\vee\rangle$ in the notation of this page.
-The theorem in the text has the further hypothesis that the brackets span the Lie algebra (§ 12,
-pp. 13–17 of {cite}`Killing1888b`).
+elements $X_i$ with $[X,X_i]=\omega_iX_i$ (pp. 254–255 of {cite}`Killing1888`). In the
+introduction to the second part he calls the equation characteristic, and by its coefficients he
+defines a number $l$, the rank of the Lie algebra. He supposes that no element except $0$ commutes
+with all others and that the roots of a general element that are different from $0$ are distinct.
+He states that all roots are then linear combinations with rational coefficients of $l$ of them.
+To any two of these $l$ roots, $\omega_\iota$ and $\omega_\kappa$, he assigns an integer
+$a_{\iota\kappa}$ such that $\omega_\iota+a\omega_\kappa$ is a root for every integer $a$ between
+$0$ and $a_{\iota\kappa}$ (pp. 2–3 of {cite}`Killing1888b`). For a semisimple Lie algebra this is
+the integer $-\langle\omega_\iota,\omega_\kappa^\vee\rangle$ in the notation of this page. The
+theorem in the text has the further hypothesis that the brackets span the Lie algebra (§ 12, pp.
+13–17 of {cite}`Killing1888b`).
 
 In modern terms, the properties that Killing and Cartan established say that the roots form a
 reduced root system. They also attached to each root an involutive permutation of the roots, but
@@ -467,11 +474,12 @@ note, root systems that are not reduced appeared first in Cartan's work on symme
 The definition with a vector and a linear form, in which the vector space and its dual play
 separate roles, is that of Bourbaki (Chapter VI, § 1, no. 1 of {cite}`BourbakiLie2002`). Serre
 compares it with the older definition by a scalar product (Chapter V, Section 5 of
-{cite}`Serre1987Lie`). Humphreys also calls root systems those finite sets of non-zero vectors in
-a Euclidean space that satisfy the conditions of a reduced root system except integrality and the
-condition that they span the space. He calls them crystallographic if they satisfy integrality
-(Sections 1.2 and 2.9 of {cite}`Humphreys1990`). In the seminar SGA 3 Demazure defines root data
-over $\mathbb{Z}$ by conditions in which roots and coroots have equal parts (Definition 1.1.1 of
+{cite}`Serre1987Lie`). Humphreys uses the name in a different sense: his root systems are the
+finite sets of non-zero vectors in a Euclidean space that satisfy the conditions of a reduced root
+system, except that integrality and the condition that they span the space are not required. He
+calls them crystallographic if they satisfy integrality (Sections 1.2 and 2.9 of
+{cite}`Humphreys1990`). In the seminar SGA 3, Demazure defines root data over $\mathbb{Z}$ by
+conditions in which roots and coroots play the same part (Definition 1.1.1 of
 {cite}`Demazure1970Root`). Milne defines them by the roots and compares the two definitions
 (Definitions C.28 and C.37 of {cite}`Milne2017`). The books treat reflections of vector spaces and
 of free modules over $\mathbb{Z}$. The root pairings of {prf:ref}`def-root-pairing` over any

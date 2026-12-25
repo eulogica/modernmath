@@ -27,9 +27,12 @@ its solvable ideals, plays the part of [the Jacobson radical](#sec-jacobson-radi
 In finite dimension over a field it is the largest solvable ideal
 ({prf:ref}`prop-lie-radical`).
 
-The pages on root systems use only linear algebra and do not depend on the pages on Lie algebras. The Weyl group of a root system is a Coxeter group. So these pages
-belong together with the pages on [Coxeter groups](#sec-coxeter-groups) and on [their geometric representation](#sec-geometric-representation-coxeter-groups)
-in the area [Group theory and generalizations](#sec-about-group-theory).
+The pages on root systems do not depend on the pages on Lie algebras. They use linear algebra and,
+for the Weyl group, word lengths and presentations of groups. The Weyl group of a root system is a
+Coxeter group, so these pages belong together with the pages on [Coxeter
+groups](#sec-coxeter-groups) and on [their geometric
+representation](#sec-geometric-representation-coxeter-groups) in the area [Group theory and
+generalizations](#sec-about-group-theory).
 
 **Conventions.** $R$ is a commutative ring with $1$, and $K$ is a field. Associative algebras have
 an identity element, and homomorphisms of associative algebras preserve it. Lie algebras are defined over $R$, and they may

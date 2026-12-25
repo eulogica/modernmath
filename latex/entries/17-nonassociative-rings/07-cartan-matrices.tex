@@ -1,13 +1,22 @@
 \section{Cartan matrices and irreducible root systems}\label{sec:cartan-matrices-root-systems}
 
-The Cartan matrix of a root system is the matrix of the integers that describe how the reflections of the simple roots act on the simple roots. If $\alpha_1,\dots,\alpha_n$ are the simple roots, then its entries are the numbers $\langle\alpha_i,\alpha_j^\vee\rangle$.
-For example, the vertices of a regular hexagon form a root system with two simple roots at the angle $\frac{2\pi}{3}$, and the Cartan matrix is
+The Cartan matrix of a root system is the matrix of the integers that describe how the reflections
+of the simple roots act on the simple roots. Although it is a small amount of data, it determines a
+reduced root system up to isomorphism, so that questions on reduced root systems become questions on
+matrices. If $\alpha_1,\dots,\alpha_n$ are the simple roots, then the entries of the Cartan matrix
+are the numbers $\langle\alpha_i,\alpha_j^\vee\rangle$. For example, the vertices of a regular
+hexagon form a root system with two simple roots at the angle $\frac{2\pi}{3}$, and the Cartan
+matrix is
 \[
 A=\begin{pmatrix}2&-1\\-1&2\end{pmatrix}.
 \]
 
-Although it is a small amount of data, the Cartan matrix determines a reduced root system up to isomorphism. So questions on root systems become questions on matrices. The Cartan matrix also shows how a root system decomposes. Every root system is, in exactly one way, a union of mutually orthogonal irreducible root systems, and it is irreducible if and only if
-the graph that joins two simple roots with a non-zero Cartan integer is connected. In an irreducible root system the invariant bilinear form is unique up to a factor, and a reduced one contains roots of at most two lengths.
+The Cartan matrix also shows how a root system decomposes. Every root system is, in exactly one way,
+a union of mutually orthogonal irreducible root systems. A non-empty root system is irreducible if
+and only if the graph whose edges join the pairs of simple roots with a non-zero Cartan integer is
+connected. For an irreducible root system the symmetric bilinear form that is invariant under the
+Weyl group is unique up to a factor, and a reduced irreducible root system contains roots of at most
+two lengths.
 
 This page contains the following statements.
 \begin{itemize}
