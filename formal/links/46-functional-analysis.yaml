@@ -5243,7 +5243,7 @@ thm:lp-sum-dual:
       the second one says that its norm is at most 1. That Φ is isometric and surjective is not stated.
     checked: 2026-12-25
 
-# 126 Operators on sums of normed spaces
+# 128 Operators on sums of normed spaces
 
 thm:lp-sum-holder:
   - decl: [Memℓp.holder, lp.holder, lp.holderₗ, lp.holderL, lp.norm_holderL_le]
@@ -5286,7 +5286,7 @@ prop:lipschitz-into-sums:
       The declarations are for real functions, that is, for the space ℓ^∞(I) with real scalars.
     checked: 2026-12-25
 
-# 127 Finite products with the ℓ^p-norms
+# 129 Finite products with the ℓ^p-norms
 
 prop:finite-lp-comparison:
   - decl: [PiLp.lipschitzWith_ofLp, PiLp.antilipschitzWith_ofLp, PiLp.norm_single, PiLp.norm_toLp_const', PiLp.completeSpace]
@@ -5346,7 +5346,7 @@ thm:matrix-column-row-norms:
       other formulas are not stated.
     checked: 2026-12-25
 
-# 128 Products and direct sums of C*-algebras
+# 130 Products and direct sums of C*-algebras
 
 def:product-normed-algebras:
   - decl: [lp, lp.infty_coeFn_mul, lp.star_apply]
