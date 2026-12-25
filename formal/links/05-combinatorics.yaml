@@ -1661,6 +1661,14 @@ thm:inclusion-exclusion-integral:
       measure as a real number.
     checked: 2026-12-23
 
+ex:coprime-integers:
+  - decl: Nat.totient_eq_mul_prod_factors
+    match: same
+    note: >-
+      The number is Nat.totient n, which counts the integers x with 0 ≤ x < n. The equation is an
+      equation of rational numbers, and it also holds for n = 0.
+    checked: 2026-12-25
+
 # 27 Derangements
 
 def:derangement:

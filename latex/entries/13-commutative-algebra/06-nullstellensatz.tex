@@ -1,0 +1,218 @@
+\section{Hilbert's Nullstellensatz}\label{sec:nullstellensatz}
+
+Hilbert's Nullstellensatz describes the polynomials that vanish at all common zeros of given polynomials: over an algebraically closed
+field, some power of such a polynomial is a combination of the given ones with polynomial coefficients. It gives a correspondence between ideals
+of a polynomial ring and sets of zeros. For example, a system $f_1=\dots=f_r=0$ of polynomial equations with complex coefficients
+has no solution in complex numbers if and only if there are polynomials $g_i$ with $g_1f_1+\cdots+g_rf_r=1$.
+
+This page contains Noether's normalisation theorem (Theorem~\ref{thm:noether-normalisation}) and its consequence that a field that is finitely
+generated as an algebra over a field $k$ is a finite extension of $k$ (Corollary~\ref{cor:zariski-lemma}); the maximal ideals of finitely generated algebras
+(Corollary~\ref{cor:maximal-ideals-polynomial-rings}); algebraic sets and their ideals (Definition~\ref{def:algebraic-set}); the
+Nullstellensatz (Theorem~\ref{thm:nullstellensatz}) and the correspondence between radical ideals and algebraic sets
+(Corollary~\ref{cor:nullstellensatz-correspondence}); Jacobson rings (Definition~\ref{def:jacobson-ring}) and the general form of
+the Nullstellensatz for finitely generated algebras over them (Theorem~\ref{thm:nullstellensatz-jacobson-rings}); and examples
+(Example~\ref{ex:nullstellensatz}).
+
+\paragraph{Conventions.} On this page every ring is commutative with an identity element $1$. An \emph{algebra} over a ring $R$ is a
+ring $A$ with a homomorphism $R\to A$, and it is \emph{finitely generated} if it is generated as a ring by the image of $R$ and finitely many
+elements. A field $k$ is regarded as a subring of every $k$-algebra that is not zero. Elements $y_1,\dots,y_n$ of a $k$-algebra $A$ are
+\emph{algebraically independent} over $k$ if $f(y_1,\dots,y_n)\neq0$ for every nonzero polynomial $f\in k[X_1,\dots,X_n]$; then $k[y_1,\dots,y_n]$ is isomorphic to the
+polynomial ring in $n$ variables. For $n=0$ the polynomial ring in $n$ variables is $k$. Integral elements are those of Definition~\ref{def:integral-element}.
+
+\begin{theorem}[Noether's normalisation theorem]\label{thm:noether-normalisation}
+\uses{def:integral-element}
+\origin{\cite[Section~1, p.~316]{Hilbert1893Invariantensysteme}; \cite[pp.~31--32]{Noether1926}}
+\source{\cite[Tag~00OY]{StacksProject}; \cite[Chapter~VIII, Theorem~2.1, pp.~357--358]{Lang2002}}
+Let $k$ be a field and let $A$ be a finitely generated $k$-algebra that is not zero. There are $n\geq0$ and algebraically independent elements
+$y_1,\dots,y_n$ of $A$ such that $A$ is a finitely generated module over $k[y_1,\dots,y_n]$.
+\end{theorem}
+
+\begin{proof}
+\uses{cor:integral-closure-is-a-ring}
+We use induction on the number $m$ of elements $x_1,\dots,x_m$ that generate $A$ as a $k$-algebra. If they are algebraically independent, in particular
+if $m=0$, there is nothing to prove. Otherwise there is a nonzero polynomial $f\in k[X_1,\dots,X_m]$ with $f(x_1,\dots,x_m)=0$. Let $N$ be an integer that is larger than all exponents of
+the variables in $f$. Put $z_i=x_i-x_1^{N^{i-1}}$ for $i=2,\dots,m$, and
+\[
+g(X_1,Z_2,\dots,Z_m)=f\bigl(X_1,\,Z_2+X_1^{N},\,\dots,\,Z_m+X_1^{N^{m-1}}\bigr).
+\]
+Then $g(x_1,z_2,\dots,z_m)=0$. A monomial $X_1^{e_1}\cdots X_m^{e_m}$ of $f$ becomes a polynomial in which the highest power of $X_1$ is the one with the exponent
+$e_1+e_2N+\cdots+e_mN^{m-1}$, and this power has the coefficient $1$. As $0\leq e_i<N$, these exponents are different for different monomials. So
+$g=cX_1^d+g_1X_1^{d-1}+\cdots+g_d$ with a nonzero $c\in k$, the largest exponent $d$, and $g_j\in k[Z_2,\dots,Z_m]$. If $d=0$, then $f$ is the constant $c$, and
+$c=0$ in $A$, which is excluded because $A\neq0$. So $d\geq1$, and $c^{-1}g(x_1,z_2,\dots,z_m)=0$ shows that $x_1$ is integral over the subring $A'=k[z_2,\dots,z_m]$. As
+$A=A'[x_1]$, the ring $A$ is a finitely generated $A'$-module, by Corollary~\ref{cor:integral-closure-is-a-ring}(1). By the induction hypothesis $A'$ is a finitely generated module over a ring
+$k[y_1,\dots,y_n]$ with algebraically independent $y_i$, and therefore so is $A$.
+\end{proof}
+
+\begin{corollary}[Zariski's lemma]\label{cor:zariski-lemma}
+\source{\cite[Chapter~IX, Corollary~1.2, p.~379]{Lang2002}; \cite[Theorem~5.2, p.~32]{Matsumura1986}}
+Let $k$ be a field. If a finitely generated $k$-algebra $L$ is a field, then it is an extension of $k$ of finite degree.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:noether-normalisation, cor:integral-closure-is-a-ring, lem:integral-extensions-of-fields}
+Let $y_1,\dots,y_n$ be as in Theorem~\ref{thm:noether-normalisation} for $A=L$. By Corollary~\ref{cor:integral-closure-is-a-ring}(1), $L$ is integral over $k[y_1,\dots,y_n]$, so this ring
+is a field, by Lemma~\ref{lem:integral-extensions-of-fields}. A polynomial ring in $n\geq1$ variables is not a field, since the variables are not invertible. So $n=0$, and $L$ is a
+finitely generated $k$-module.
+\end{proof}
+
+\begin{corollary}[Maximal ideals of finitely generated algebras]\label{cor:maximal-ideals-polynomial-rings}
+\uses{def:prime-ideal}
+\source{\cite[Theorem~5.3, p.~33]{Matsumura1986}; \cite[Corollary, p.~430]{Jacobson1989}; \cite[Tag~00GB]{StacksProject}}
+Let $k$ be a field.
+\begin{enumerate}
+\item If $A\to B$ is a homomorphism of $k$-algebras and $B$ is finitely generated, then the preimage in $A$ of every maximal ideal of $B$ is maximal.
+\item If $k$ is algebraically closed, then the maximal ideals of $k[X_1,\dots,X_n]$ are the ideals
+  $\mathfrak{m}_a=(X_1-a_1,\dots,X_n-a_n)$ with $a=(a_1,\dots,a_n)\in k^n$, and $a$ is determined by $\mathfrak{m}_a$. The ideal $\mathfrak{m}_a$ consists of the polynomials $f$ with $f(a)=0$.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+\uses{cor:zariski-lemma, cor:integral-closure-is-a-ring, lem:integral-extensions-of-fields, prop:prime-ideal-quotients}
+(1) Let $\mathfrak{n}$ be a maximal ideal of $B$ and $\mathfrak{m}$ its preimage. By Corollary~\ref{cor:zariski-lemma} the field $B/\mathfrak{n}$ has finite degree over $k$, so it is
+integral over $k$ and over its subring $A/\mathfrak{m}$. By Lemma~\ref{lem:integral-extensions-of-fields}, $A/\mathfrak{m}$ is a field.
+
+(2) Every polynomial $f$ can be written as a polynomial in $X_1-a_1,\dots,X_n-a_n$, with the constant term $f(a)$. So $\mathfrak{m}_a$ is the kernel of the surjective homomorphism
+$k[X_1,\dots,X_n]\to k$ with $f\mapsto f(a)$, and it is maximal. If $\mathfrak{m}_a=\mathfrak{m}_b$, then $X_i-a_i$ vanishes at $b$, so $a=b$. Let $\mathfrak{m}$ be any maximal ideal. By Corollary~\ref{cor:zariski-lemma} the
+field $k[X_1,\dots,X_n]/\mathfrak{m}$ has finite degree over $k$, so it is $k$. So for every $i$ there is $a_i\in k$ with $X_i-a_i\in\mathfrak{m}$. Then
+$\mathfrak{m}_a\subseteq\mathfrak{m}$, and the two ideals are equal, since $\mathfrak{m}_a$ is maximal.
+\end{proof}
+
+\begin{definition}[Algebraic sets]\label{def:algebraic-set}
+\source{\cite[Chapter~IX, Sections~1 and~2, pp.~379--381]{Lang2002}}
+Let $k$ be a subfield of an algebraically closed field $K$, and let $n\geq0$. For a set $F\subseteq k[X_1,\dots,X_n]$ and a set $V\subseteq K^n$ let
+\[
+\begin{aligned}
+\mathcal{V}(F)&=\{a\in K^n:f(a)=0\text{ for all }f\in F\},\\
+\mathcal{I}(V)&=\{f\in k[X_1,\dots,X_n]:f(a)=0\text{ for all }a\in V\}.
+\end{aligned}
+\]
+The sets $\mathcal{V}(F)$ are the \emph{algebraic sets} in $K^n$ that are defined over $k$, and $\mathcal{I}(V)$ is the \emph{ideal} of $V$. Here $\mathcal{V}(F)=\mathcal{V}(I)$ for the ideal $I$ generated
+by $F$. An algebraic set defined over $k$ is \emph{irreducible} over $k$ if it is not empty and is not the union of two algebraic sets defined over $k$ that are different from it.
+\end{definition}
+
+\begin{theorem}[Hilbert's Nullstellensatz]\label{thm:nullstellensatz}
+\uses{def:algebraic-set, def:radical-of-an-ideal}
+\origin{\cite[Section~3, pp.~320--321]{Hilbert1893Invariantensysteme}}
+\source{\cite[Chapter~IX, Theorems~1.4 and~1.5, pp.~379--380]{Lang2002}; \cite[Theorem~5.4, pp.~33--34]{Matsumura1986}}
+Let $k$ be a subfield of an algebraically closed field $K$, and let $I$ be an ideal of $k[X_1,\dots,X_n]$.
+\begin{enumerate}
+\item If $I$ does not contain $1$, then there is $a\in K^n$ with $f(a)=0$ for all $f\in I$, that is, $\mathcal{V}(I)\neq\varnothing$.
+\item If $f\in k[X_1,\dots,X_n]$ vanishes at every point of $\mathcal{V}(I)$, then $f^m\in I$ for some $m\geq1$. So $\mathcal{I}(\mathcal{V}(I))=\sqrt{I}$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{cor:zariski-lemma, cor:maximal-ideals-exist, def:radical-of-an-ideal}
+\source{\cite[Chapter~IX, Theorems~1.4 and~1.5, pp.~379--380]{Lang2002}; \cite[Chapter~V, Theorem~2.8, p.~233]{Lang2002}}
+(1) By Corollary~\ref{cor:maximal-ideals-exist} there is a maximal ideal $\mathfrak{m}\supseteq I$. By Corollary~\ref{cor:zariski-lemma} the field $L=k[X_1,\dots,X_n]/\mathfrak{m}$ has finite degree over $k$. An
+algebraic extension of $k$ has a homomorphism over $k$ into the algebraically closed field $K$. Let $a_i\in K$ be the image of the class of $X_i$ under such a homomorphism $L\to K$. For
+$f\in\mathfrak{m}$ the element $f(a_1,\dots,a_n)$ is the image of the class of $f$, which is zero.
+
+(2) We may assume that $f\neq0$. In the polynomial ring $k[X_1,\dots,X_n,Y]$ in $n+1$ variables let $J$ be the ideal generated by $I$ and $1-Yf$. If $(a,b)\in K^n\times K$ were a common zero of $J$, then
+$a\in\mathcal{V}(I)$, so $f(a)=0$, and $1-bf(a)=1$ would not be zero. So $J$ has no zeros, and $1\in J$ by (1). Hence
+\[
+1=\sum_ig_i(X_1,\dots,X_n,Y)\,f_i+h(X_1,\dots,X_n,Y)\,(1-Yf)
+\]
+with finitely many $f_i\in I$ and polynomials $g_i,h$. We substitute $1/f$ for $Y$, in the field of rational functions $k(X_1,\dots,X_n)$, and multiply by a power $f^m$ with $m\geq1$ that is at least the degree of every $g_i$ in $Y$. This gives
+$f^m=\sum_i\bigl(f^mg_i(X_1,\dots,X_n,1/f)\bigr)f_i$, where the coefficients are polynomials. So $f^m\in I$.
+
+This shows that $\mathcal{I}(\mathcal{V}(I))\subseteq\sqrt{I}$. If $f^m\in I$, then $f(a)^m=0$ for $a\in\mathcal{V}(I)$, and hence $f(a)=0$. So the other inclusion holds too.
+\end{proof}
+
+\begin{corollary}[Ideals and algebraic sets]\label{cor:nullstellensatz-correspondence}
+\uses{def:algebraic-set, def:radical-of-an-ideal, def:prime-ideal}
+\source{\cite[Chapter~IX, Theorem~2.3, p.~382]{Lang2002}; \cite[Section~7.12, pp.~429--430]{Jacobson1989}}
+Let $k$ be a subfield of an algebraically closed field $K$. The maps $I\mapsto\mathcal{V}(I)$ and $V\mapsto\mathcal{I}(V)$ are mutually inverse bijections, which reverse inclusions, between the ideals $I$ of
+$k[X_1,\dots,X_n]$ with $\sqrt{I}=I$ and the algebraic sets in $K^n$ that are defined over $k$. Under these bijections the prime ideals correspond to the sets that are irreducible over $k$. If $k=K$, then the maximal ideals correspond
+to the sets with one point.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:nullstellensatz, def:algebraic-set, prop:prime-ideal-quotients, cor:maximal-ideals-polynomial-rings}
+Both maps reverse inclusions. If $V=\mathcal{V}(F)$, then $F\subseteq\mathcal{I}(V)$, and so $V\subseteq\mathcal{V}(\mathcal{I}(V))\subseteq\mathcal{V}(F)=V$. The ideal $\mathcal{I}(V)$ is equal to its radical, since $f(a)^m=0$ implies
+$f(a)=0$. If $\sqrt{I}=I$, then $\mathcal{I}(\mathcal{V}(I))=I$ by Theorem~\ref{thm:nullstellensatz}(2). This proves the first statement; prime ideals are equal to their radicals.
+
+Let $V$ be an algebraic set defined over $k$. It is empty if and only if $\mathcal{I}(V)$ contains $1$. Let $V$ be irreducible and let $f_1f_2\in\mathcal{I}(V)$. Then $V$ is the union of the algebraic sets $V_i=\mathcal{V}(\mathcal{I}(V)\cup\{f_i\})$ for $i=1,2$. So
+$V_i=V$ for some $i$, and $f_i\in\mathcal{I}(V)$. Hence $\mathcal{I}(V)$ is a prime ideal. If $V\neq\varnothing$ is not irreducible, then $V=V_1\cup V_2$ with smaller algebraic sets $V_1,V_2$ defined over $k$. By the first statement there are
+$f_i\in\mathcal{I}(V_i)\setminus\mathcal{I}(V)$, and $f_1f_2\in\mathcal{I}(V)$. So $\mathcal{I}(V)$ is not prime.
+
+If $k=K$, then the maximal ideals are the ideals $\mathfrak{m}_a=\mathcal{I}(\{a\})$, by Corollary~\ref{cor:maximal-ideals-polynomial-rings}(2), and $\mathcal{V}(\mathfrak{m}_a)=\{a\}$.
+\end{proof}
+
+\begin{definition}[Jacobson rings]\label{def:jacobson-ring}
+\uses{def:prime-ideal}
+\source{\cite[Section~5, p.~34]{Matsumura1986}; \cite[Tags~00G0 and~00G2]{StacksProject}}
+A commutative ring $R$ is a \emph{Jacobson ring}, or a \emph{Hilbert ring}, if every prime ideal of $R$ is an intersection of maximal ideals of $R$.
+\end{definition}
+
+\begin{theorem}[The Nullstellensatz over Jacobson rings]\label{thm:nullstellensatz-jacobson-rings}
+\uses{def:jacobson-ring}
+\source{\cite[Tags~00G4, 0CY7, 00GB, and~00GC]{StacksProject}; \cite[Theorem~5.5, p.~34]{Matsumura1986}}
+Let $R$ be a Jacobson ring and let $A$ be a finitely generated $R$-algebra.
+\begin{enumerate}
+\item If $\mathfrak{n}$ is a maximal ideal of $A$, then its preimage $\mathfrak{m}$ in $R$ is a maximal ideal, and $A/\mathfrak{n}$ is an extension of
+  $R/\mathfrak{m}$ of finite degree.
+\item $A$ is a Jacobson ring.
+\end{enumerate}
+Fields and the ring $\mathbb{Z}$ are Jacobson rings. So every finitely generated algebra over a field and every ring $A$ that is generated by finitely many elements are Jacobson rings, and in the latter case
+$A/\mathfrak{n}$ is a finite field for every maximal ideal $\mathfrak{n}$ of $A$.
+\end{theorem}
+
+\begin{proof}
+\uses{def:jacobson-ring, cor:zariski-lemma, lem:integral-extensions-of-fields, cor:integral-closure-is-a-ring, prop:prime-ideal-quotients, thm:primes-of-a-localisation, cor:maximal-ideals-exist, def:localisation}
+If $J$ is an ideal of a Jacobson ring $R$, then $R/J$ is a Jacobson ring, by the correspondence of Proposition~\ref{prop:prime-ideal-quotients}(4).
+
+(1) Let $L=A/\mathfrak{n}$. The integral domain $\overline{R}=R/\mathfrak{m}$ is a subring of the field $L$, it is a Jacobson ring, and $L$ is generated by $\overline{R}$ and finitely many elements $x_1,\dots,x_r$. Let $F\subseteq L$ be the field of fractions of
+$\overline{R}$. By Corollary~\ref{cor:zariski-lemma}, $L$ has finite degree over $F$. So every $x_i$ is a root of a polynomial over $F$ with leading coefficient $1$. Let $d\in\overline{R}$ be a nonzero common denominator of the coefficients
+of these $r$ polynomials. Then the $x_i$ are integral over the subring $\overline{R}[1/d]$ of $F$, and so is $L$, by Corollary~\ref{cor:integral-closure-is-a-ring}. By Lemma~\ref{lem:integral-extensions-of-fields} the ring $\overline{R}[1/d]$ is a field.
+As $(0)$ is a prime ideal of $\overline{R}$ and an intersection of maximal ideals, there is a maximal ideal $\mathfrak{m}'$ of $\overline{R}$ with $d\notin\mathfrak{m}'$. It contains no power of $d$. The ring
+$\overline{R}[1/d]$ is the localisation of $\overline{R}$ at the powers of $d$. By Theorem~\ref{thm:primes-of-a-localisation} the ideal $\mathfrak{m}'$ is the intersection of $\overline{R}$ with a prime ideal of this field, that is, with $(0)$. So $\mathfrak{m}'=(0)$, and
+$\overline{R}$ is a field. Hence $\mathfrak{m}$ is maximal, and $F=\overline{R}$.
+
+(2) Let $\mathfrak{q}$ be a prime ideal of $A$ and let $b\in A\setminus\mathfrak{q}$. We have to find a maximal ideal of $A$ that contains $\mathfrak{q}$ but not $b$. The ring $\overline{A}=A/\mathfrak{q}$ is an integral domain; let $\overline{b}\neq0$ be the class of $b$. The ring
+$C=\overline{A}[1/\overline{b}]$ is a finitely generated $R$-algebra and not zero. Let $\mathfrak{n}'$ be a maximal ideal of $C$, let $\mathfrak{n}$ be its preimage in $A$, and let $\mathfrak{m}$ be its preimage in $R$. Then $\mathfrak{q}\subseteq\mathfrak{n}$, and $b\notin\mathfrak{n}$, because
+$\overline{b}$ is invertible in $C$. By (1), $R/\mathfrak{m}$ is a field over which $C/\mathfrak{n}'$ has finite degree. The integral domain $A/\mathfrak{n}$ lies between these two fields. So it is integral over $R/\mathfrak{m}$, and it is a field by
+Lemma~\ref{lem:integral-extensions-of-fields}. So $\mathfrak{n}$ is maximal.
+
+The only prime ideal of a field is $(0)$, and it is maximal. The nonzero prime ideals of $\mathbb{Z}$ are maximal, and $(0)$ is the intersection of the ideals $(p)$ for all prime numbers $p$, since a nonzero integer has only finitely many prime divisors.
+So fields and $\mathbb{Z}$ are Jacobson rings. Let $A$ be generated by finitely many elements. It is a finitely generated $\mathbb{Z}$-algebra, and for a maximal ideal $\mathfrak{n}$ of $A$ the field $A/\mathfrak{n}$ has finite degree over a field
+$\mathbb{Z}/(p)$, by (1). So it is finite.
+\end{proof}
+
+\begin{example}[Zeros, normalisation, and a discrete valuation ring]\label{ex:nullstellensatz}
+\uses{thm:noether-normalisation, thm:nullstellensatz, def:algebraic-set, cor:nullstellensatz-correspondence, prop:integrally-closed-domains, def:jacobson-ring, thm:nullstellensatz-jacobson-rings, def:discrete-valuation-ring, thm:discrete-valuation-rings}
+\source{\cite[Tags~00G5 and~00G7]{StacksProject}; \cite[Chapter~IX, Section~2, p.~382]{Lang2002}}
+The polynomial $X^2+1$ has no zeros in $\mathbb{R}$, although it generates a proper ideal $I$ of $\mathbb{R}[X]$. So the zeros in Theorem~\ref{thm:nullstellensatz} must be taken in an algebraically closed field. For $k=\mathbb{R}$ and $K=\mathbb{C}$ we have
+$\mathcal{V}(I)=\{i,-i\}$. This set is irreducible over $\mathbb{R}$, because $I$ is a prime ideal (Corollary~\ref{cor:nullstellensatz-correspondence}), but over $\mathbb{C}$ it is the union of two sets with one point.
+
+Let $k$ be a field and $A=k[X,Y]/(XY-1)$, and let $x$ and $y$ be the classes of $X$ and $Y$. The element $y=x^{-1}$ is not integral over $k[x]$, because $k[x]$ is a unique factorisation domain and hence integrally closed (Proposition~\ref{prop:integrally-closed-domains}(1)). The proof of
+Theorem~\ref{thm:noether-normalisation} replaces $y$ by $z=y-x^2$, where $N=2$. Then $x^3+zx-1=0$, so $x$ is integral over $k[z]$, and $A=k[z][x]$ is a finitely generated module over $k[z]$.
+
+If finitely many polynomials in $\mathbb{Z}[X_1,\dots,X_n]$ generate an ideal $I$ that does not contain $1$, then they have a common zero in a finite field: the field $\mathbb{Z}[X_1,\dots,X_n]/\mathfrak{n}$, for a maximal ideal $\mathfrak{n}\supseteq I$, is finite by
+Theorem~\ref{thm:nullstellensatz-jacobson-rings}, and the classes of the variables are the coordinates of a common zero.
+
+A discrete valuation ring $R$ is not a Jacobson ring, since its prime ideal $(0)$ is not an intersection of maximal ideals: there is only one maximal ideal $\mathfrak{m}$, and $\mathfrak{m}\neq(0)$. For such a ring Theorem~\ref{thm:nullstellensatz-jacobson-rings}(1) fails. If $\mathfrak{m}=(t)$, then
+the finitely generated $R$-algebra $R[1/t]$ is the field of fractions of $R$, by Theorem~\ref{thm:discrete-valuation-rings}(3), and the preimage in $R$ of its maximal ideal $(0)$ is $(0)$, which is not maximal.
+\end{example}
+
+\history
+
+Hilbert proved the Nullstellensatz for homogeneous polynomials in 1893, in his second long paper on invariants: if the forms $F,F',F'',\dots$ of a finite or infinite system vanish at all common zeros of the forms $f_1,\dots,f_m$, then there is a number $r$ such that every product of $r$ forms of the system is
+a combination of $f_1,\dots,f_m$ with forms as coefficients \cite[Section~3, pp.~320--321]{Hilbert1893Invariantensysteme}. The same paper begins with a lemma: given finitely many forms, there are algebraically independent forms that are polynomials in them and over which they are integral
+\cite[Section~1, p.~316]{Hilbert1893Invariantensysteme}.
+
+In her proof of 1926 that the invariants of a finite linear group over a field of characteristic $p$ are finitely generated, Noether used this lemma, with a reference to Hilbert, for integral domains that are finitely generated over a field. For infinite coefficient fields she takes linear combinations of the generators
+\cite[pp.~31--32]{Noether1926}. The substitution with powers of one variable in the proof of Theorem~\ref{thm:noether-normalisation}, which works over every field, is that of the book of Lang \cite[Chapter~VIII, Theorem~2.1]{Lang2002} and of the Stacks Project \cite[Tag~00OW]{StacksProject}.
+
+The deduction of part~(2) of Theorem~\ref{thm:nullstellensatz} from part~(1) by means of an additional variable is the content of a one-page paper that Rabinowitsch published in 1930 \cite{Rabinowitsch1930}. Jacobson rings were studied by Goldman and by Krull, according to the book of Matsumura
+\cite[p.~34]{Matsumura1986}.
+
+The text on this page follows the books of Matsumura \cite[Section~5]{Matsumura1986}, Lang \cite[Chapter~IX, Sections~1 and~2]{Lang2002}, and Jacobson \cite[Section~7.12]{Jacobson1989} and, for Jacobson rings, the Stacks Project \cite[Tag~00FZ]{StacksProject}.
+
+% formalisation-note
+
+The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib Noether's normalisation theorem is in \nolinkurl{Mathlib/RingTheory/NoetherNormalization.lean} (by Riccardo Brasca, Sihan Su, Wan Lin, and Xiaoyang Su). The Nullstellensatz is in
+\nolinkurl{Mathlib/RingTheory/Nullstellensatz.lean}, and Jacobson rings are in \nolinkurl{Mathlib/RingTheory/Jacobson/Ring.lean} (both by Devon Tuma).
+
+Corollary~\ref{cor:maximal-ideals-polynomial-rings}(1), the generators of the ideals $\mathfrak{m}_a$, and the statement that $a$ is determined by $\mathfrak{m}_a$ were not found in Mathlib, but they are in Tau Ceti, in the files
+\nolinkurl{Jacobson/FiniteType.lean}, \nolinkurl{MvPolynomial/Ideal.lean}, \nolinkurl{MvPolynomial/Ideal/Point.lean}, and \nolinkurl{Nullstellensatz.lean} of the directory \nolinkurl{TauCeti/RingTheory}. These files are by the Tau Ceti contributors.

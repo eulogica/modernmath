@@ -41,6 +41,9 @@ members with different indices have empty intersection; the members may be empty
 of families of elements of $[0,\infty]$ are the suprema of their finite partial sums, so
 that they do not depend on an order and can be computed in blocks, and $0\cdot\infty=0$.
 
+(sec-sigma-algebras-measurable-maps)=
+## Sigma-algebras and measurable maps
+
 :::{prf:definition} Sigma-algebras and measurable spaces
 :label: def-sigma-algebra
 
@@ -127,6 +130,9 @@ $C\in\mathcal{C}$. Then $\mathcal{W}'\subseteq\mathcal{W}$, and $f$ is measurabl
 $(W,\mathcal{W}')$ to $(Y,\mathcal{B})$ by (2), so $\mathcal{W}\subseteq\mathcal{W}'$.
 :::
 
+(sec-pi-systems-dynkin-systems)=
+## Pi-systems and Dynkin systems
+
 :::{prf:definition} Pi-systems and Dynkin systems
 :label: def-pi-lambda-systems
 
@@ -202,6 +208,9 @@ contains $\mathcal{C}$, so it contains $\sigma(\mathcal{C})$ by
 {prf:ref}`prop-generated-sigma-algebra`(1).
 :::
 
+(sec-measures-first-properties)=
+## Measures
+
 :::{prf:definition} Measures
 :label: def-measure
 
@@ -267,6 +276,9 @@ $\mu(A_1)-\mu(\bigcap_nA_n)=\lim_n(\mu(A_1)-\mu(A_n))$, and all these numbers ar
 In (5) the hypothesis that some $\mu(A_k)$ is finite is needed: for counting measure on
 $\{1,2,\dots\}$ the sets $A_n=\{n,n+1,\dots\}$ all have measure $\infty$, and their
 intersection is empty.
+
+(sec-outer-measures)=
+## Outer measures
 
 :::{prf:definition} Outer measures
 :label: def-outer-measure
@@ -355,6 +367,9 @@ $\mu^*(B)=\sum_k\mu^*(A_k)$. Thus $\mathcal{M}(\mu^*)$ is a Dynkin system and a
 $\pi$-system, so it is a $\sigma$-algebra by {prf:ref}`lem-dynkin-systems`(2), and
 $\mu^*$ is countably additive on it.
 :::
+
+(sec-extension-from-a-semiring)=
+## Extension from a semiring and uniqueness
 
 :::{prf:definition} Semirings of sets
 :label: def-semiring-of-sets
@@ -507,6 +522,9 @@ of members of $\mathcal{S}$ of finite measure, as {prf:ref}`thm-uniqueness-of-me
 require.
 :::
 
+(sec-complete-measures)=
+## Complete measures
+
 :::{prf:definition} Complete measures
 :label: def-complete-measure
 
@@ -584,6 +602,9 @@ $F'\in\mathcal{A}$ be such a set for $X\setminus A$. Then $E=X\setminus F'$ is i
 $\mathcal{A}$, it is contained in $A$, and $A\setminus E=F'\setminus(X\setminus A)$. So
 $F\setminus E=(F\setminus A)\cup(A\setminus E)$ has measure zero, and $A\in\mathcal{A}_\mu$.
 :::
+
+(sec-measures-on-the-line)=
+## Measures on the real line
 
 :::{prf:theorem} Measures on the real line and nondecreasing functions
 :label: thm-lebesgue-stieltjes

@@ -30,6 +30,9 @@ multiples. The cardinality $|X|$ of a set $X$ is that of {prf:ref}`def-cardinali
 cardinals are those of {prf:ref}`def-cardinal-operations`. For finite sets they are the number of
 elements and the usual sum.
 
+(sec-linear-independence-bases)=
+## Linear independence and bases
+
 :::{prf:definition} Linear independence, spanning sets, and bases
 :label: def-vector-space-basis
 
@@ -98,6 +101,9 @@ $\operatorname{span}(B)$, since otherwise $B\cup\{e\}$ would be in $\mathcal{F}$
 basis. The other statements are the cases $L=\varnothing$ and $E=V$.
 :::
 
+(sec-linear-maps-complements)=
+## Linear maps and complements
+
 :::{prf:proposition} Linear maps and bases
 :label: prop-linear-maps-on-a-basis
 
@@ -135,6 +141,9 @@ $B\setminus A$, so it is $0$ by the uniqueness in {prf:ref}`prop-basis-character
 $b\in B$ and $S(c)=0$ for $c\in C\setminus T(B)$. If $T$ is surjective, let $C$ be a basis of $W$ and let $S$ be the linear map that
 takes each $c\in C$ to a chosen $v\in V$ with $T(v)=c$. In both cases the composition is the identity on a basis.
 :::
+
+(sec-dimension-of-a-vector-space)=
+## The dimension of a vector space
 
 :::{prf:lemma} Exchange lemma
 :label: lem-steinitz-exchange
@@ -199,6 +208,9 @@ An isomorphism takes a basis to a basis by {prf:ref}`prop-linear-maps-on-a-basis
 $W$ with $|B|=|C|$, and let $f\colon B\to C$ be a bijection. By the same proposition $f$ extends to an isomorphism from $V$ to $W$. The
 last statement follows from {prf:ref}`ex-vector-space-examples`.
 :::
+
+(sec-subspaces-rank-nullity)=
+## Subspaces and the rank–nullity theorem
 
 :::{prf:proposition} Dimension and subspaces
 :label: prop-dimension-of-subspaces
