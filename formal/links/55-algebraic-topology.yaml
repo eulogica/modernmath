@@ -871,3 +871,139 @@ prop:riemannian-metric-comparison:
     note: >-
       Part (2), with two constants.
     checked: 2026-12-24
+
+# Background for the import of l1-homology and bounded cohomology.
+
+def:singular-homology:
+  - decl: [AlgebraicTopology.singularChainComplexFunctor, AlgebraicTopology.singularHomologyFunctor]
+    match: partial
+    note: >-
+      Homology only, with coefficients in an object of a category with coproducts. The complex is
+      defined through the singular simplicial set of the space.
+    checked: 2026-12-25
+  - decl: [TopCat.singularCochainComplex, TopCat.singularCohomology, TopCat.singularCohomologyMap]
+    source: tauceti
+    match: general
+    note: >-
+      Cohomology, as the cohomology of the morphisms from the singular chains to a coefficient
+      object.
+    checked: 2026-12-25
+
+prop:singular-homology-components:
+  - decl: [TopCat.singularHomology₀Iso, AlgebraicTopology.singularChainComplexFunctorIsoOfTotallyDisconnectedSpace]
+    match: partial
+    note: >-
+      The first declaration is part (2) for homology. The second one computes the complex of a
+      totally disconnected space, such as a point.
+    checked: 2026-12-25
+  - decl: [TauCeti.isColimitCofanSingularHomology, TauCeti.isLimitFanSingularCohomology, TauCeti.singularCohomologyPointZeroIso]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are the analogues of part (1) for a disjoint union of spaces, which
+      is the space itself only if its path components are open. The third one is part of (3), for
+      cohomology in degree zero.
+    checked: 2026-12-25
+
+thm:homology-homotopy-invariance:
+  - decl: TopCat.Homotopy.congr_homologyMap_singularChainComplexFunctor
+    match: partial
+    note: >-
+      Part (2) for homology.
+    checked: 2026-12-25
+  - decl: [ContinuousMap.Homotopic.homologyMap_eq, ContinuousMap.HomotopyEquiv.singularHomologyIso, TauCeti.isZero_singularHomologyFunctor_of_contractibleSpace, TopCat.Homotopy.congr_singularCohomologyMap, ContinuousMap.HomotopyEquiv.singularCohomologyIso, TauCeti.isZero_singularCohomology_of_contractibleSpace]
+    source: tauceti
+    match: partial
+    note: >-
+      Parts (2) and (3), and the vanishing in positive degrees in part (4), for homology and for
+      cohomology.
+    checked: 2026-12-25
+
+def:relative-homology:
+  - decl: [TopPair.singularChainComplex, TopPair.singularCohomology]
+    source: tauceti
+    match: same
+    note: >-
+      A pair is an embedding of spaces. The relative cochains are the morphisms from the relative
+      chains to the coefficient object, which are the cochains that vanish on the subspace.
+    checked: 2026-12-25
+
+prop:relative-homology:
+  - decl: [TopPair.singularHomologyδ, TopPair.singularHomology_exact_subspace, TopPair.singularHomology_exact_space, TopPair.singularHomology_exact_relative, TopPair.singularHomologyδ_naturality, TopPair.singularCohomology_exact_relative, TopPair.singularCohomology_exact_space, TopPair.singularCohomology_exact_subspace, TopPair.singularCohomologyδ_naturality, TopPair.Homotopy.congr_singularHomologyMap, TopPair.Homotopy.congr_singularCohomologyMap]
+    source: tauceti
+    match: same
+    note: >-
+      Exactness is stated at the three kinds of terms separately, for homology and for cohomology.
+      The last two declarations are part (2).
+    checked: 2026-12-25
+
+thm:small-chains:
+  - decl: [TauCeti.smallSingularChainHomotopyEquiv, TauCeti.smallSingularHomologyIso]
+    source: tauceti
+    match: partial
+    note: >-
+      For an open cover. Here it is enough that the interiors of the sets cover the space.
+    checked: 2026-12-25
+
+thm:excision:
+  - decl: [TopPair.isIso_singularHomologyMap_excisionMap, TopPair.isIso_singularHomologyMap_excisionMap_compl, TopPair.isIso_singularCohomologyMap_excisionMap, TopPair.isIso_singularCohomologyMap_excisionMap_compl]
+    source: tauceti
+    match: same
+    note: >-
+      The two forms of excision, for homology and for cohomology.
+    checked: 2026-12-25
+
+thm:mayer-vietoris:
+  - decl: [TopCat.mayerVietorisδ, TopCat.mayerVietoris_exact₁, TopCat.mayerVietoris_exact₂, TopCat.mayerVietoris_exact₃, TopCat.mayerVietorisδ_naturality, TopCat.singularCohomologyMayerVietorisδ, TopCat.singularCohomologyMayerVietoris_exact₁, TopCat.singularCohomologyMayerVietoris_exact₂, TopCat.singularCohomologyMayerVietoris_exact₃]
+    source: tauceti
+    match: partial
+    note: >-
+      For two open sets that cover the space. Here it is enough that their interiors cover it.
+    checked: 2026-12-25
+
+prop:homology-spheres:
+  - decl: [TauCeti.reducedSingularHomologySphereIso, TauCeti.isZero_reducedSingularHomologyFunctor_sphere_of_ne, TauCeti.isEmpty_homotopyEquiv_sphere_of_contractibleSpace]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1) in terms of reduced homology, which differs from homology in degree zero only, for
+      the unit sphere of a real inner product space of finite dimension. The third declaration is
+      the first statement of part (2).
+    checked: 2026-12-25
+
+thm:first-homology-fundamental-group:
+  - decl: [TauCeti.HurewiczOne.hurewiczHomologyAddEquiv, TauCeti.HurewiczOne.hurewiczHomologyAddEquiv_ofMul_of_mk]
+    source: tauceti
+    match: same
+    note: >-
+      The isomorphism from the abelianisation of the fundamental group, for a path-connected space,
+      and its value on the class of a loop.
+    checked: 2026-12-25
+
+prop:singular-universal-coefficients:
+  - decl: [TopCat.singularKronecker, TopCat.singularKronecker_naturality, TopCat.singularKronecker_surjective, TopCat.exact_singularExtToCohomology_singularKronecker, TopCat.singularUniversalCoefficientEquiv, TopCat.singularKroneckerEquivOne]
+    source: tauceti
+    match: partial
+    note: >-
+      For spaces without a subspace. The exact sequence holds over hereditary commutative rings, and
+      the last declaration is the isomorphism in degree one with the homomorphisms on the first
+      homology.
+    checked: 2026-12-25
+
+prop:singular-chains-covering:
+  - decl: [IsQuotientCoveringMap.singularChainsRepCoinvariantsTensorIso, IsQuotientCoveringMap.singularCochainComplexIsoLinearYonedaObj]
+    source: tauceti
+    match: partial
+    note: >-
+      The two isomorphisms of complexes. In the first one the coefficients are the ring, and in the
+      second one an arbitrary module.
+    checked: 2026-12-25
+
+thm:homology-aspherical-spaces:
+  - decl: [IsQuotientCoveringMap.singularHomologyIsoGroupHomology, IsQuotientCoveringMap.singularCohomologyIsoGroupCohomology, TauCeti.isQuotientCoveringMap_classifyingSpaceProj, TauCeti.instContractibleSpaceUniversalGSpace, TauCeti.classifyingSpaceFundamentalGroupMulEquiv]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are part (1), where the coefficients in homology are the ring. The
+      others are part (2), with the space constructed by Milnor, and its fundamental group.
+    checked: 2026-12-25
