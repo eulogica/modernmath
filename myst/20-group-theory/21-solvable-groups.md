@@ -16,7 +16,6 @@ This page contains the following statements.
 * {prf:ref}`prop-derived-series`: the derived series, homomorphisms, and abelian quotients.
 * {prf:ref}`thm-solvable-series`: solvable groups and series with abelian factors.
 * {prf:ref}`thm-solvable-extensions`: subgroups, quotients, and extensions of solvable groups.
-* {prf:ref}`prop-solvable-criterion`: a criterion by commutator subgroups of subgroups.
 * {prf:ref}`def-composition-series`: subnormal series, refinements, and composition series.
 * {prf:ref}`prop-composition-series-existence`: the existence of composition series.
 * {prf:ref}`lem-zassenhaus`: Zassenhaus's lemma.
@@ -101,6 +100,7 @@ Let $G$ be a group.
    its derived length is at most $d+e$.
 1. If $M$ and $N$ are solvable normal subgroups of $G$, then $MN$ is a solvable normal subgroup of $G$. If $G$ is finite, then $G$ has a largest
    solvable normal subgroup.
+1. If $G$ is finite, then $G$ is solvable if and only if $H'\ne H$ for every subgroup $H\ne1$ of $G$.
 
 :::
 
@@ -113,20 +113,12 @@ $G/N$.
 (3) The subgroup $MN$ is normal. By {prf:ref}`thm-isomorphism-theorems` the group $MN/N$ is isomorphic to $M/(M\cap N)$, and this is solvable by (1).
 So $MN$ is solvable by (2). If $G$ is finite, let $N$ be a solvable normal subgroup of the largest possible order. For every solvable normal subgroup
 $M$ the group $MN$ is solvable and normal, so $MN=N$ and $M\subseteq N$.
+
+(4) If $G$ is solvable, then every subgroup $H$ is solvable by (1), and {prf:ref}`prop-derived-series`(3) applies to $H$. Conversely, let $H'\ne H$ for
+every subgroup $H\ne1$. Since $G$ is finite, there is $n$ with $G^{(n+1)}=G^{(n)}$. The subgroup $H=G^{(n)}$ satisfies $H'=H$, so $H=1$.
 :::
 
-:::{prf:proposition} Commutator criterion for solvability
-:label: prop-solvable-criterion
-
-Let $G$ be a group in which every descending sequence $H_0\supseteq H_1\supseteq\cdots$ of subgroups is eventually constant, for example a finite group.
-Then $G$ is solvable if and only if $H'\ne H$ for every subgroup $H\ne1$ of $G$.
-:::
-
-:::{prf:proof}
-If $G$ is solvable, then every subgroup $H$ is solvable by {prf:ref}`thm-solvable-extensions`(1), and {prf:ref}`prop-derived-series`(3) applies
-to $H$. Conversely, let $H'\ne H$ for every subgroup $H\ne1$. The derived series is eventually constant, so there is $n$ with $G^{(n+1)}=G^{(n)}$. The
-subgroup $H=G^{(n)}$ satisfies $H'=H$, so $H=1$.
-:::
+The proof of (4) uses only that every descending sequence of subgroups of $G$ is eventually constant.
 
 :::{prf:definition} Subnormal series and composition series
 :label: def-composition-series
