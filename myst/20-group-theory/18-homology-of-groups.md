@@ -422,7 +422,7 @@ The groups in low degrees were studied long before the general definition. Cross
 
 The homology and cohomology groups in all degrees were defined independently by several authors between 1943 and 1945. Eilenberg and Mac Lane announced their definition in 1943, and the full paper appeared in 1945 {cite:p}`EilenbergMacLane1945Relations`. It contains the standard complex. Freudenthal and Hopf used free resolutions, and Eckmann defined the cohomology ring (Section 2.2 of {cite}`Weibel1999`). The interpretation as $\mathrm{Tor}$ and $\mathrm{Ext}$ over the group ring is from the book of Cartan and Eilenberg of 1956 (Section 3.3 of {cite}`Weibel1999`). The theorem on the homology of induced modules is known as Shapiro's lemma. It is due to Arnold Shapiro and first appeared in print in 1952 (Section 2.2 of {cite}`Weibel1999`).
 
-The page follows the books of Brown {cite:p}`Brown1982` and Weibel {cite:p}`Weibel1994`. Brown treats the homology of groups together with its topological interpretation. The proof given here that the augmentation ideal of a free group is free uses crossed homomorphisms, while Weibel gives a basis directly (Proposition 6.2.6 of {cite}`Weibel1994`).
+The page follows the books of Brown {cite:p}`Brown1982` and Weibel {cite:p}`Weibel1994`. Brown treats the homology of groups together with its topological interpretation. The proof given here that the augmentation ideal of a free group is free uses crossed homomorphisms, as in two exercises of Brown (Section IV.2, Exercises 2 and 3 of {cite}`Brown1982`), while Weibel gives a basis directly (Proposition 6.2.6 of {cite}`Weibel1994`).
 
 % formalisation-note
 

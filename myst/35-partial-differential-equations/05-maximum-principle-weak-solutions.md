@@ -289,7 +289,7 @@ so the function $u=r^s\cos\theta=|x|^{s-1}x_1$ satisfies $\operatorname{div}(A\n
 $$
 \lim_{t\downarrow0}\frac{u(t,0)-u(0,0)}t=\lim_{t\downarrow0}t^{s-1}=0,
 $$
-although $\Omega$ satisfies the interior ball condition at $0$. So Hopf's lemma ({prf:ref}`thm-hopf-lemma`) does not hold for $-u$. Here $A$ has no limit at $0$. Continuity of $A$ up to the boundary would not suffice for Hopf's lemma either, but Hölder continuity does; these two facts are given here without proof. If the equation is written in non-divergence form, the coefficients of the terms of first order are derivatives of $A$, which are not bounded near $0$.
+although $\Omega$ satisfies the interior ball condition at $0$. So Hopf's lemma ({prf:ref}`thm-hopf-lemma`) does not hold for $-u$. Here $A$ has no limit at $0$. Continuity of $A$ up to the boundary would not suffice for Hopf's lemma either, but Hölder continuity of $A$ up to the boundary near the point does; these two facts are given here without proof. If the equation is written in non-divergence form, the coefficients of the terms of first order are derivatives of $A$, which are not bounded near $0$.
 :::
 
 % history
@@ -306,7 +306,7 @@ The answer is positive. According to Trudinger {cite:p}`Trudinger1973`, the prin
 follows from an inequality of Harnack type that he had proved before. In 1967 Chicco compared
 subsolutions with solutions on small balls, where the bilinear form is coercive. He obtained a
 strong maximum principle for subsolutions with a positive supremum, and so he removed the
-additional hypotheses of Stampacchia {cite:p}`Chicco1967`. Rose-Marie and Michel Hervé gave a proof with methods of potential theory under the additional hypothesis $c-\operatorname{div}b\ge0$, and they deduced the existence and uniqueness of the solutions of the Dirichlet problem
+additional hypotheses of Stampacchia {cite:p}`Chicco1967`. Rose-Marie and Michel Hervé gave a proof with methods of potential theory under the additional hypothesis $c-\operatorname{div}b\ge0$ in the sense of distributions, and they deduced the existence and uniqueness of the solutions of the Dirichlet problem
 {cite:p}`HerveHerve1969`. In 1973 Trudinger gave a proof with
 truncations, for coefficients that may be unbounded, and he proved the existence theorem and the
 bound for the supremum without conditions of smallness or coercivity {cite:p}`Trudinger1973`. The
@@ -318,8 +318,8 @@ norms, whereas here the bound follows from Stampacchia's lemma.
 The matrices and the solutions of {prf:ref}`ex-hopf-lemma-divergence-form` are due to Meyers, who
 took $s<1$. In this way he showed in 1963 that the gradients of weak solutions need not be
 integrable to high powers {cite:p}`Meyers1963`. Gilbarg and Trudinger mention that Hopf's lemma
-can fail in divergence form even for coefficients that are continuous up to the boundary
-{cite:p}`GilbargTrudinger2001`.
+can fail in divergence form even for coefficients that are continuous
+up to the boundary, and that it holds if they are Hölder continuous near the boundary point, for which they refer to Finn and Gilbarg (p. 46 of {cite}`GilbargTrudinger2001`).
 
 % formalisation-note
 

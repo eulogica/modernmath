@@ -57,7 +57,7 @@ is $u\in\mathbb{C}$ with $|u|=1$ and $f(z)=uz$ for all $z\in\mathbb{D}$.
 \end{theorem}
 
 \begin{proof}
-\source{\cite[Lemma~2.1.1, proof]{Krantz2006}}
+\source{\cite[Theorem~8.2.4 and Proposition~9.1.6(a)]{BeckMarchesiPixtonSabalka2025}; \cite[Lemma~2.1.1, proof]{Krantz2006}}
 Let $g(z)=f(z)/z$ for $z\in\mathbb{D}$ with $z\ne0$, and $g(0)=f'(0)$. Since $f(0)=0$, the
 function $g$ is holomorphic on $\mathbb{D}$. Let $0<r<1$. By the maximum principle, the
 maximum of $|g|$ on the closed disc of radius $r$ is attained on its boundary, where
@@ -269,7 +269,7 @@ Since $|g'(0)|\le1$, the inequality in (2) holds at the point $w$.
 
 \begin{theorem}[Equality in the Schwarz--Pick lemma]\label{thm:schwarz-pick-equality}
 \uses{def:pseudo-hyperbolic-distance, def:disc-automorphism, thm:schwarz-pick}
-\origin{\cite[no.~6, pp.~11--12]{Lindeloef1909} (equality for the derivative); \cite[p.~2]{Pick1915}}
+\origin{\cite[no.~5, p.~10, and no.~6, pp.~11--12]{Lindeloef1909} (equality for the derivative); \cite[p.~2]{Pick1915}}
 \source{\cite[Proposition~2.1.2]{Krantz2006}; \cite[Theorem~3.2]{BeardonMinda2007}}
 For a holomorphic map $f\colon\mathbb{D}\to\mathbb{D}$ the following are equivalent.
 \begin{enumerate}
@@ -313,7 +313,7 @@ $\varphi_z(w)\ne0$, so $u=1$, and $f$ is the identity map.
 \begin{corollary}[Growth of bounded holomorphic functions]\label{cor:bounded-function-growth}
 \uses{thm:schwarz-pick}
 \origin{\cite[no.~6, (1) and~(4), pp.~11--12]{Lindeloef1909}; \cite[Section~6, pp.~111--112]{Caratheodory1912} (the upper bound)}
-\source{\cite[Proposition~2.2.2]{Krantz2006}}
+\source{\cite[Proposition~2.2.2]{Krantz2006} (the upper bound)}
 Let $f\colon\mathbb{D}\to\mathbb{D}$ be holomorphic. Then for all $z\in\mathbb{D}$
 \[
 \frac{|f(0)|-|z|}{1-|f(0)|\,|z|}\le|f(z)|\le\frac{|f(0)|+|z|}{1+|f(0)|\,|z|}.
@@ -366,10 +366,11 @@ Theorem~\ref{thm:disc-automorphisms}(2). Carath\'eodory used the maximum princip
 Picard and Landau, in 1905 \cite[p.~1214]{Caratheodory1905} and in 1907. In the second note he called the inequality a known theorem of
 Schwarz, and wrote that he owed the proof to an oral communication of E.~Schmidt \cite[p.~1205]{Caratheodory1907}.
 
-Lindel\"of proved more in a memoir that appeared in 1909. He compared the Green functions of two regions, and obtained, for holomorphic
-functions on a disc whose absolute value is at most a constant, both inequalities of Corollary~\ref{cor:bounded-function-growth} and the inequality for the
-derivative in Theorem~\ref{thm:schwarz-pick}(2). He noted that these bounds are attained only by the conformal maps onto the disc given by the bound
-\cite[pp.~11--12]{Lindeloef1909}.
+Lindel\"of proved more in a memoir that he presented in 1908 and that appeared in 1909. He compared the Green functions of two regions,
+and obtained, for holomorphic functions on a disc whose absolute value is less than a constant, both inequalities of
+Corollary~\ref{cor:bounded-function-growth} and the inequality for the derivative in Theorem~\ref{thm:schwarz-pick}(2). He noted that these bounds
+cannot be improved, and that only the conformal maps onto the disc given by the bound attain them; for the bounds on $|f(z)|$ this holds at the
+points $z\ne0$ \cite[pp.~11--12]{Lindeloef1909}.
 
 In 1912 Carath\'eodory stated the result for all bounded holomorphic functions, together with the case of equality. A chapter of
 his paper has the title ``Das Schwarzsche Lemma'', and he credits the theorem to Schwarz \cite[Satz~I, p.~110]{Caratheodory1912}. The
@@ -385,7 +386,9 @@ preserved; then all are, and the map is linear fractional \cite[pp.~1--2]{Pick19
 
 The page follows the survey of Beardon and Minda \cite{BeardonMinda2007} and Krantz's book \cite[Section~2.1]{Krantz2006}. The
 inequality for the pseudo-hyperbolic distance in Proposition~\ref{prop:pseudo-hyperbolic-distance}(3) is part of the proof of
-Theorem~2.4 of the survey, where it is derived from the hyperbolic distance.
+Theorem~2.4 of the survey, where it is derived from the hyperbolic distance. The two facts on holomorphic functions that are used here
+without proof, the maximum principle and the theorem on removable singularities, are proved in the textbook of Beck, Marchesi, Pixton, and Sabalka
+\cite[Theorem~8.2.4 and Proposition~9.1.6(a)]{BeckMarchesiPixtonSabalka2025}.
 
 % formalisation-note
 

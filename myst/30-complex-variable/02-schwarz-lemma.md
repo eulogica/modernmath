@@ -353,10 +353,11 @@ is a constant multiple of $z$ (pp. 231–232 of {cite}`Poincare1884`). This is t
 Picard and Landau, in 1905 (p. 1214 of {cite}`Caratheodory1905`) and in 1907. In the second note he called the inequality a known theorem of
 Schwarz, and wrote that he owed the proof to an oral communication of E. Schmidt (p. 1205 of {cite}`Caratheodory1907`).
 
-Lindelöf proved more in a memoir that appeared in 1909. He compared the Green functions of two regions, and obtained, for holomorphic
-functions on a disc whose absolute value is at most a constant, both inequalities of {prf:ref}`cor-bounded-function-growth` and the inequality for the
-derivative in {prf:ref}`thm-schwarz-pick`(2). He noted that these bounds are attained only by the conformal maps onto the disc given by the bound
-(pp. 11–12 of {cite}`Lindeloef1909`).
+Lindelöf proved more in a memoir that he presented in 1908 and that appeared in 1909. He compared the Green functions of two regions,
+and obtained, for holomorphic functions on a disc whose absolute value is less than a constant, both inequalities of
+{prf:ref}`cor-bounded-function-growth` and the inequality for the derivative in {prf:ref}`thm-schwarz-pick`(2). He noted that these bounds
+cannot be improved, and that only the conformal maps onto the disc given by the bound attain them; for the bounds on $|f(z)|$ this holds at the
+points $z\ne0$ (pp. 11–12 of {cite}`Lindeloef1909`).
 
 In 1912 Carathéodory stated the result for all bounded holomorphic functions, together with the case of equality. A chapter of
 his paper has the title “Das Schwarzsche Lemma”, and he credits the theorem to Schwarz (Satz I, p. 110 of {cite}`Caratheodory1912`). The
@@ -372,7 +373,9 @@ preserved; then all are, and the map is linear fractional (pp. 1–2 of {cite}`P
 
 The page follows the survey of Beardon and Minda {cite:p}`BeardonMinda2007` and Krantz's book (Section 2.1 of {cite}`Krantz2006`). The
 inequality for the pseudo-hyperbolic distance in {prf:ref}`prop-pseudo-hyperbolic-distance`(3) is part of the proof of
-Theorem 2.4 of the survey, where it is derived from the hyperbolic distance.
+Theorem 2.4 of the survey, where it is derived from the hyperbolic distance. The two facts on holomorphic functions that are used here
+without proof, the maximum principle and the theorem on removable singularities, are proved in the textbook of Beck, Marchesi, Pixton, and Sabalka
+(Theorem 8.2.4 and Proposition 9.1.6(a) of {cite}`BeckMarchesiPixtonSabalka2025`).
 
 % formalisation-note
 

@@ -420,7 +420,7 @@ postulate. Wallis had based a proof of the postulate on the assumption that ever
 Saccheri and Lambert drew consequences from its denial in the eighteenth century
 (Section 2 of {cite}`CannonFloydKenyonParry1997`). In a text that appeared in 1786, after his death, Lambert found that under this denial the
 difference between $\pi$ and the sum of the angles of a triangle is proportional to the area of the triangle. He compared this with the
-triangles on a sphere, and was almost led to the conclusion that his hypothesis holds on an imaginary sphere
+triangles on a sphere, and was almost led to the conclusion that this denial holds on an imaginary sphere
 (Sections 81 and 82, pp. 201–203 of {cite}`Lambert1786`). The geometry was worked out by Gauss, János Bolyai, and Lobachevsky, and,
 outside the profession, by Schweikart and Taurinus (Section 2 of {cite}`CannonFloydKenyonParry1997`).
 
