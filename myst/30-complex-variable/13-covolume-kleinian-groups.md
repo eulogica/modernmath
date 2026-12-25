@@ -295,5 +295,5 @@ By a theorem of J\o rgensen and Thurston, there are only finitely many groups of
 
 % formalisation-note
 
-The covolume of Kleinian groups is formalised in Tau Ceti (the Tau Ceti contributors), in the file `TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Kleinian/Covolume.lean`. The fundamental domains are those of Mathlib, which are defined for a countable group that acts on a space with a measure. The covolume of a group without a
+The covolume of Kleinian groups is formalised in Tau Ceti (the Tau Ceti contributors), in the file `Covolume.lean` of the folder `TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Kleinian`. The fundamental domains are those of Mathlib, which are defined for a countable group that acts on a space with a measure. The covolume of a group without a
 fundamental domain is $0$ by convention, and the file proves that every discrete group has one. The Dirichlet domains and the thick part are defined for every group of isometries of a metric space, in the folder `TauCeti/MeasureTheory/Group/DirichletDomain`.
