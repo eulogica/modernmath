@@ -196,9 +196,9 @@ Let $R$ be a commutative ring.
 1. $R$ is Artinian if and only if $R$ is Noetherian and every prime ideal of $R$ is maximal.
 1. Let $R$ be Artinian. Then $R$ has only finitely many maximal ideals $\mathfrak{m}_1,\dots,\mathfrak{m}_n$, and for some
    $k\geq1$ the canonical homomorphism
-$$
-  R\to R/\mathfrak{m}_1^k\times\cdots\times R/\mathfrak{m}_n^k
-$$
+   $$
+   R\to R/\mathfrak{m}_1^k\times\cdots\times R/\mathfrak{m}_n^k
+   $$
    is an isomorphism. The factors are Artinian local rings. If moreover $R$ is reduced, then one can take $k=1$, and $R$ is
    isomorphic to a finite product of fields.
 
@@ -325,7 +325,8 @@ finiteness, and proved the first part of {prf:ref}`prop-minimal-primes`(2) (Satz
 
 The theorem that an Artinian ring is Noetherian was proved for commutative rings by Akizuki in
 1935 and, for noncommutative rings, by Hopkins four years later, according to the book of
-Matsumura (Theorem 3.2 and Remark, p. 16 of {cite}`Matsumura1986`). The same book attributes
+Matsumura (Theorem 3.2 and Remark, p. 16 of {cite}`Matsumura1986`). For noncommutative rings it is
+a part of {prf:ref}`thm-hopkins-levitzki`. The same book attributes
 {prf:ref}`thm-cohen-noetherian` to I. S. Cohen and {prf:ref}`thm-krull-intersection`(1) to Krull
 (Theorems 3.4 and 8.9 of {cite}`Matsumura1986`). The text on this page follows this book and that
 of Jacobson (Sections 7.10, 7.11, 7.13, and 7.14 of {cite}`Jacobson1989`).
