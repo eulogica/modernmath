@@ -439,7 +439,10 @@ $\langle\beta+r\alpha,\alpha^\vee\rangle\geq0$ and $\langle\beta+t\alpha,\alpha^
 This account follows Bourbaki's historical note (Historical Note to Chapters IV to VI, pp. 249–254
 of {cite}`BourbakiLie2002`). The roots appeared in the work of Killing and Cartan on complex
 semisimple Lie algebras. In this work they are linear forms on a Cartan subalgebra, and the name
-comes from the fact that their values are the roots of a characteristic equation. In modern terms,
+comes from the fact that their values are the roots of a characteristic equation. In the
+introduction to the first part of his memoir Killing considers this equation for an arbitrary
+element $X$ of a Lie algebra. If the roots $\omega_i$ different from $0$ are distinct, he chooses
+elements $X_i$ with $[X,X_i]=\omega_iX_i$ (pp. 254–255 of {cite}`Killing1888`). In modern terms,
 the properties that Killing and Cartan established say that the roots form a reduced root system.
 They also attached to each root an involutive permutation of the roots, but at first they did not
 consider the group that these permutations generate. Weyl had the idea of regarding the
@@ -452,11 +455,12 @@ compares it with the older definition by a scalar product (Chapter V, Section 5 
 {cite}`Serre1987Lie`). Humphreys also calls root systems those finite sets of vectors in a
 Euclidean space that satisfy the conditions of a reduced root system except integrality, and he
 calls the root systems of this page crystallographic (Sections 1.2 and 2.9 of
-{cite}`Humphreys1990`). Milne defines root data by the roots and reproduces the symmetric
-definition of the seminar SGA 3, which gives roots and coroots equal parts (Definitions C.28 and
-C.37 of {cite}`Milne2017`). The books treat reflections of vector spaces and of free modules over
-$\mathbb{Z}$. The root pairings of {prf:ref}`def-root-pairing` over any commutative ring are those
-of Mathlib.
+{cite}`Humphreys1990`). In the seminar SGA 3 Demazure defines root data over $\mathbb{Z}$ by
+conditions in which roots and coroots have equal parts (Definition 1.1.1 of
+{cite}`Demazure1970Root`). Milne defines them by the roots and compares the two definitions
+(Definitions C.28 and C.37 of {cite}`Milne2017`). The books treat reflections of vector spaces and
+of free modules over $\mathbb{Z}$. The root pairings of {prf:ref}`def-root-pairing` over any
+commutative ring are those of Mathlib.
 
 % formalisation-note
 

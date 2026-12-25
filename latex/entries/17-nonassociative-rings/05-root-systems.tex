@@ -319,7 +319,7 @@ In the definition of a root system the coroots are determined by the roots. If t
 
 \begin{definition}[Root pairings and root data]\label{def:root-pairing}
 \uses{def:linear-reflection}
-\source{\cite[Definitions~C.28 and~C.37]{Milne2017}}
+\source{\cite[Definition~1.1.1]{Demazure1970Root}; \cite[Definitions~C.28 and~C.37]{Milne2017}}
 Let $R$ be a commutative ring, and let $I$ be a set. A \emph{root pairing} over $R$ with the index set $I$ consists of $R$-modules $M$ and $N$, a bilinear map
 $\langle\ ,\,\rangle\colon M\times N\to R$, and injective maps $i\mapsto\alpha_i$ from $I$ to $M$ and $i\mapsto\alpha_i^\vee$ from $I$ to $N$, such that the following holds.
 \begin{enumerate}
@@ -447,13 +447,14 @@ $\langle\beta+r\alpha,\alpha^\vee\rangle\geq0$ and $\langle\beta+t\alpha,\alpha^
 \history
 
 This account follows Bourbaki's historical note \cite[Historical Note to Chapters~IV to~VI, pp.~249--254]{BourbakiLie2002}. The roots appeared in the work of Killing and Cartan on complex semisimple Lie algebras. In this work they are linear forms on a
-Cartan subalgebra, and the name comes from the fact that their values are the roots of a characteristic equation. In modern terms, the properties that Killing and Cartan established
+Cartan subalgebra, and the name comes from the fact that their values are the roots of a characteristic equation. In the introduction to the first part of his memoir Killing considers this equation for
+an arbitrary element $X$ of a Lie algebra. If the roots $\omega_i$ different from $0$ are distinct, he chooses elements $X_i$ with $[X,X_i]=\omega_iX_i$ \cite[pp.~254--255]{Killing1888}. In modern terms, the properties that Killing and Cartan established
 say that the roots form a reduced root system. They also attached to each root an involutive permutation of the roots, but at first they did not consider the group that these permutations generate. Weyl had the idea of regarding the permutations as
 reflections, and the group is named after him. Root systems that are not reduced appeared first in Cartan's work on symmetric spaces.
 
 The definition with a vector and a linear form, in which the vector space and its dual play separate roles, is that of Bourbaki \cite[Chapter~VI, \S~1, no.~1]{BourbakiLie2002}. Serre compares it with the older definition by a scalar
 product \cite[Chapter~V, Section~5]{Serre1987Lie}. Humphreys also calls root systems those finite sets of vectors in a Euclidean space that satisfy the conditions of a reduced root system except integrality, and he calls the root systems of this
-page crystallographic \cite[Sections~1.2 and~2.9]{Humphreys1990}. Milne defines root data by the roots and reproduces the symmetric definition of the seminar SGA~3, which gives roots and coroots equal parts \cite[Definitions~C.28 and~C.37]{Milne2017}. The books treat reflections of vector spaces
+page crystallographic \cite[Sections~1.2 and~2.9]{Humphreys1990}. In the seminar SGA~3 Demazure defines root data over $\mathbb{Z}$ by conditions in which roots and coroots have equal parts \cite[Definition~1.1.1]{Demazure1970Root}. Milne defines them by the roots and compares the two definitions \cite[Definitions~C.28 and~C.37]{Milne2017}. The books treat reflections of vector spaces
 and of free modules over $\mathbb{Z}$. The root pairings of Definition~\ref{def:root-pairing} over any commutative ring are those of Mathlib.
 
 % formalisation-note
