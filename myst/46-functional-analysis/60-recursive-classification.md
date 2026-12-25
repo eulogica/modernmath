@@ -4311,7 +4311,7 @@ on prime ideals (Corollary 1.10 of {cite}`Hofmann1980`); the theorem behind
 {prf:ref}`prop-rcl-canonical-filtration` is attributed there to Isbell (Theorem F (Isbell), p.
 267 of {cite}`Hofmann1980`). For the other facts on spectra, multipliers, and hereditary
 subalgebras see Proposition II.6.5.6 and Corollary II.6.5.7 of {cite}`Blackadar2006`, Theorem
-II.7.3.9 of {cite}`Blackadar2006`, and Section II.7.6, especially II.7.6.14 of
+II.7.3.9 of {cite}`Blackadar2006`, and Section II.7.6, especially II.7.6.13 of
 {cite}`Blackadar2006`. The formalism of ideals and subquotients is that of Meyer and Nest for
 algebras over a topological space (Lemma 2.15 of {cite}`MeyerNest2009`).
 

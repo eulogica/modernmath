@@ -19,7 +19,7 @@ spaces.
 
 \begin{definition}[Separating points]\label{def:separating-functions}
 \uses{def:continuous-map, def:topological-space}
-\source{\cite[Chapter~X, \S4, no.~1, Definition~1]{Bourbaki1989b}; \cite[Definitions~7.28 and~7.30]{Rudin1976}}
+\origin{\cite[Chapter~X, \S4, no.~1, Definition~1]{Bourbaki1989b}; \cite[Definitions~7.28 and~7.30]{Rudin1976}}
 \begin{enumerate}
 \item Let $X$ and $Y$ be sets. A set $H$ of maps $X\to Y$ \emph{separates the points of $X$} if for any two distinct points
 $x,y\in X$ there is $f\in H$ with $f(x)\neq f(y)$. For $Y=\mathbb{F}$, the set $H$ \emph{vanishes nowhere} if for every
@@ -33,7 +33,7 @@ $\overline{f}\in A$ for all $f\in A$.
 A subalgebra that contains the constant function $1$ vanishes nowhere.
 
 \begin{lemma}[Polynomials that approximate the absolute value]\label{lem:square-root-polynomials}
-\source{\cite[Chapter~X, \S4, no.~2, Lemmas~1 and~2]{Bourbaki1989b}; \cite[Lemma~3.2.19]{Engelking1989};
+\origin{\cite[Chapter~X, \S4, no.~2, Lemmas~1 and~2]{Bourbaki1989b}; \cite[Lemma~3.2.19]{Engelking1989};
   \cite[Corollary~7.27]{Rudin1976}}
 Let $p_0=0$ and $p_{n+1}(t)=p_n(t)+\tfrac12\bigl(t-p_n(t)^2\bigr)$ for $n\ge0$. The $p_n$ are polynomials with real
 coefficients and $p_n(0)=0$. For $n\ge1$ and $t\in[0,1]$ we have
@@ -62,7 +62,7 @@ the first estimate follows. For $t\in[-c,c]$ we have $|t|=c\sqrt{t^2/c^2}$, and 
 
 \begin{proposition}[Lattice operations in closed algebras of functions]\label{prop:closed-subalgebra-lattice}
 \uses{def:bounded-continuous-maps, prop:bounded-continuous-normed, def:separating-functions, def:interior-closure}
-\source{\cite[Lemma~3.2.20]{Engelking1989}; \cite[Lemma~44.3]{Willard1970}; \cite[Theorem~75]{Stone1937}}
+\origin{\cite[Lemma~3.2.20]{Engelking1989}; \cite[Lemma~44.3]{Willard1970}; \cite[Theorem~75]{Stone1937}}
 Let $X$ be a topological space and $A$ a closed subset of $C_b(X,\mathbb{R})$ that is a subalgebra of $C(X,\mathbb{R})$. If
 $f,g\in A$, then the functions $|f|$, $\max(f,g)$, and $\min(f,g)$ belong to $A$.
 \end{proposition}
@@ -77,7 +77,7 @@ other claims follow from $\max(f,g)=\tfrac12(f+g+|f-g|)$ and $\min(f,g)=\tfrac12
 
 \begin{theorem}[Approximation by lattices of functions]\label{thm:lattice-approximation}
 \uses{def:compact-space, prop:bounded-continuous-normed, def:continuous-map, def:interior-closure, def:dense}
-\source{\cite[Chapter~X, \S4, no.~1, Proposition~2 and its Corollary]{Bourbaki1989b}}
+\origin{\cite[Chapter~X, \S4, no.~1, Proposition~2 and its Corollary]{Bourbaki1989b}}
 Let $X$ be a compact space and $L\subseteq C(X,\mathbb{R})$ a nonempty set with $\max(f,g)\in L$ and $\min(f,g)\in L$ for all
 $f,g\in L$.
 \begin{enumerate}
@@ -103,7 +103,7 @@ $\|f-h\|_\infty\le\varepsilon$.
 
 \begin{theorem}[Stone--Weierstrass theorem, real case]\label{thm:stone-weierstrass}
 \uses{def:separating-functions, prop:bounded-continuous-normed, def:compact-space, def:dense, def:interior-closure}
-\source{\cite[Theorems~82 and~84]{Stone1937}; \cite[Theorems~7.31 and~7.32]{Rudin1976};
+\origin{\cite[Theorems~82 and~84]{Stone1937}; \cite[Theorems~7.31 and~7.32]{Rudin1976};
   \cite[Chapter~X, \S4, no.~2, Theorem~3]{Bourbaki1989b}; \cite[Theorem~3.2.21]{Engelking1989};
   \cite[Theorems~44.5 and~44.7]{Willard1970}; \cite[Chapter~7, Problem~R(a)]{Kelley1975}}
 Let $X$ be a compact space and $A$ a subalgebra of $C(X,\mathbb{R})$.
@@ -140,7 +140,7 @@ if $g(x)=g(y)$ for all $g\in A$.
 
 \begin{theorem}[Stone--Weierstrass theorem, complex case]\label{thm:stone-weierstrass-complex}
 \uses{def:separating-functions, prop:bounded-continuous-normed, def:compact-space, def:dense}
-\source{\cite[Theorem~7.33]{Rudin1976}; \cite[Theorem~V.8.1 and Corollary~V.8.2]{Conway1985};
+\origin{\cite[Theorem~7.33]{Rudin1976}; \cite[Theorem~V.8.1 and Corollary~V.8.2]{Conway1985};
   see also \cite[p.~823]{deBranges1959}}
 Let $X$ be a compact space and $A$ a self-adjoint subalgebra of $C(X,\mathbb{C})$ that separates the points of $X$ and vanishes
 nowhere. Then $A$ is dense in $C(X,\mathbb{C})$.
@@ -156,7 +156,7 @@ which contains $B+iB$, is dense in $C(X,\mathbb{C})$.
 
 \begin{corollary}[Approximation on compact subsets]\label{cor:stone-weierstrass-compact-open}
 \uses{def:separating-functions, def:compact-open-topology, def:compact-space, def:dense}
-\source{\cite[Chapter~7, Problem~R(b)]{Kelley1975}; \cite[Problem~44B]{Willard1970};
+\origin{\cite[Chapter~7, Problem~R(b)]{Kelley1975}; \cite[Problem~44B]{Willard1970};
   \cite[Exercise~V.8.5]{Conway1985}}
 Let $X$ be a topological space and $A$ a subalgebra of $C(X,\mathbb{F})$ that separates the points of $X$ and vanishes nowhere. For
 $\mathbb{F}=\mathbb{C}$ let $A$ also be self-adjoint. Then $A$ is dense in $C(X,\mathbb{F})$ for the compact-open topology. In other
@@ -176,7 +176,7 @@ fundamental system of neighbourhoods of $f$ (Proposition~\ref{prop:s-convergence
 
 \begin{corollary}[Approximation of functions vanishing at infinity]\label{cor:stone-weierstrass-vanishing}
 \uses{def:separating-functions, def:vanishing-at-infinity, prop:vanishing-at-infinity, def:dense}
-\source{\cite[Chapter~X, \S4, no.~4, Corollary~2 to Proposition~7]{Bourbaki1989b}; \cite[Corollary~V.8.3]{Conway1985};
+\origin{\cite[Chapter~X, \S4, no.~4, Corollary~2 to Proposition~7]{Bourbaki1989b}; \cite[Corollary~V.8.3]{Conway1985};
   see also \cite[p.~823]{deBranges1959}}
 Let $X$ be a topological space and $A\subseteq C_0(X,\mathbb{F})$ a subalgebra of $C(X,\mathbb{F})$ that separates the points of $X$ and
 vanishes nowhere. For $\mathbb{F}=\mathbb{C}$ let $A$ also be self-adjoint. Then $A$ is dense in $C_0(X,\mathbb{F})$ for the norm
@@ -197,7 +197,7 @@ $\|f-g\|_\infty\le2\varepsilon$.
 
 \begin{theorem}[Approximation by polynomials]\label{thm:weierstrass-approximation}
 \uses{def:compact-space, def:continuous-map, prop:bounded-continuous-normed}
-\source{\cite[Theorem~(B), p.~109]{Weierstrass1886}; \cite{Bernstein1912}; \cite[Theorem~7.26]{Rudin1976};
+\origin{\cite[Theorem~(B), p.~109]{Weierstrass1886}; \cite{Bernstein1912}; \cite[Theorem~7.26]{Rudin1976};
   \cite[Theorem~44.6]{Willard1970};
   \cite[Chapter~X, \S4, no.~2, Proposition~3]{Bourbaki1989b};
   \cite[Chapter~X, \S4, no.~4, Corollary~1 to Proposition~7]{Bourbaki1989b}}
@@ -223,7 +223,7 @@ Theorems~\ref{thm:stone-weierstrass} and~\ref{thm:stone-weierstrass-complex} giv
 
 \begin{corollary}[Approximation on products]\label{cor:approximation-products}
 \uses{def:compact-space, def:product-topology, prop:bounded-continuous-normed, def:dense}
-\source{\cite[Chapter~X, \S4, no.~3, Theorem~4]{Bourbaki1989b}; \cite[Exercise~V.8.6]{Conway1985}}
+\origin{\cite[Chapter~X, \S4, no.~3, Theorem~4]{Bourbaki1989b}; \cite[Exercise~V.8.6]{Conway1985}}
 Let $(X_i)_{i\in I}$ be a family of compact spaces and $X=\prod_{i\in I}X_i$. The finite sums of functions of the form
 \[
 x\mapsto\prod_{i\in J}u_i(x_i),
@@ -250,7 +250,7 @@ contains $z^J$. So $f(y)=f(x)$, because $f$ is continuous.
 
 \begin{example}\label{ex:stone-weierstrass}
 \uses{def:separating-functions, thm:stone-weierstrass, thm:stone-weierstrass-complex, prop:bounded-continuous-normed}
-\source{\cite[Chapter~X, \S4, no.~2]{Bourbaki1989b}; \cite[Example~3.2.22]{Engelking1989};
+\origin{\cite[Chapter~X, \S4, no.~2]{Bourbaki1989b}; \cite[Example~3.2.22]{Engelking1989};
   \cite[Definition~7.30]{Rudin1976}; \cite[Section~V.8, p.~150]{Conway1985}}
 \begin{enumerate}
 \item Let $\mathbb{T}=\{z\in\mathbb{C}:|z|=1\}$. The polynomials in $z$ form a subalgebra of $C(\mathbb{T},\mathbb{C})$ that separates the

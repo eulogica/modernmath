@@ -288,8 +288,9 @@ Larsen, and Laustsen on K-theory {cite:p}`RordamLarsenLaustsen2000`. There the g
 groups of the algebras $M_n(\widetilde{A})$, for all $n$, where $\widetilde{A}$ is the algebra with a unit adjoined
 (Definition 8.1.3 of {cite}`RordamLarsenLaustsen2000`). If $A$ has a unit, the unitary groups of the algebras $M_n(A)$ give the same group
 (Proposition 8.1.6 of {cite}`RordamLarsenLaustsen2000`). {prf:ref}`cor-four-unitaries` is in the books of Sakai
-(Proposition 1.4.5 of {cite}`Sakai1971`) and Takesaki (Proposition I.4.9 of {cite}`Takesaki1979`). Blackadar notes that the two unitary elements of
-{prf:ref}`prop-self-adjoint-contraction-unitary` are exponentials (II.3.2.23 of {cite}`Blackadar2006`). The history of the convex
+(Proposition 1.4.5 of {cite}`Sakai1971`), Takesaki (Proposition I.4.9 of {cite}`Takesaki1979`), and Blackadar (II.3.2.12 of {cite}`Blackadar2006`). In the
+revised version of his book, a manuscript of 2017, Blackadar notes that the two unitary elements of
+{prf:ref}`prop-self-adjoint-contraction-unitary` are exponentials (II.3.2.23 of {cite}`Blackadar2017`). The history of the convex
 combinations of unitary elements is told on [](#sec-von-neumann), which contains the theorem of Russo and Dye.
 
 % formalisation-note

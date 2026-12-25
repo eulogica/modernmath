@@ -8,7 +8,7 @@ No separation axiom is assumed unless it is stated. Accumulation points, preperf
 
 \begin{definition}[Cantor--Bendixson derivatives]\label{def:cantor-bendixson-derivative}
 \uses{def:derived-set, def:ordinal, def:subspace}
-\source{\cite[Definition~6.10]{Kechris1995}}
+\origin{\cite[Definition~6.10]{Kechris1995}}
 Let $X$ be a topological space and $A\subseteq X$. The \emph{Cantor--Bendixson derivatives} $A^{(\alpha)}$ of $A$, for ordinals $\alpha$, are defined by transfinite recursion:
 \[
 A^{(0)}=A,\qquad A^{(\alpha+1)}=A^{(\alpha)}\cap\bigl(A^{(\alpha)}\bigr)',\qquad A^{(\lambda)}=\bigcap_{\alpha<\lambda}A^{(\alpha)},
@@ -43,14 +43,14 @@ is an open neighbourhood $U$ of $x$ with $U\cap C=\{x\}$. Then $U\cap C'\subsete
 
 \begin{definition}[Perfect kernel, Cantor--Bendixson rank]\label{def:perfect-kernel}
 \uses{def:cantor-bendixson-derivative, prop:cantor-bendixson-derivatives}
-\source{\cite[Definitions~6.7 and~6.12]{Kechris1995}}
+\origin{\cite[Definitions~6.7 and~6.12]{Kechris1995}}
 Let $X$ be a topological space and $A\subseteq X$. The \emph{perfect kernel} $\mathrm{K}(A)$ of $A$ is the intersection of all derivatives $A^{(\alpha)}$. By Proposition~\ref{prop:cantor-bendixson-derivatives}(4) there is an ordinal $\alpha$ with $A^{(\alpha)}=A^{(\alpha+1)}$, and then $\mathrm{K}(A)=A^{(\alpha)}$. The least ordinal $\alpha$ with
 this property is the \emph{Cantor--Bendixson rank} of $A$.
 \end{definition}
 
 \begin{theorem}[The perfect kernel]\label{thm:perfect-kernel}
 \uses{def:perfect-kernel, def:preperfect, def:perfect-set}
-\source{\cite[Problem~1.7.10]{Engelking1989}}
+\origin{\cite[Problem~1.7.10]{Engelking1989}}
 Let $X$ be a topological space and $A,B\subseteq X$.
 \begin{enumerate}
 \item The perfect kernel $\mathrm{K}(A)$ is the largest preperfect subset of $A$: it is preperfect, and every preperfect subset of $A$ is contained in $\mathrm{K}(A)$.
@@ -71,7 +71,7 @@ $P\subseteq\mathrm{K}(A)$.
 
 \begin{theorem}[Cantor--Bendixson rank in second countable spaces]\label{thm:cantor-bendixson-rank}
 \uses{def:perfect-kernel, def:countability-axioms, def:polish-space, thm:cantor-bendixson}
-\source{\cite[Theorem~6.11]{Kechris1995}}
+\origin{\cite[Theorem~6.11]{Kechris1995}}
 Let $X$ be a second countable space and $A\subseteq X$.
 \begin{enumerate}
 \item The Cantor--Bendixson rank of $A$ is a countable ordinal, and $A\setminus\mathrm{K}(A)$ is countable.
@@ -95,13 +95,13 @@ countable by (1).
 
 \begin{definition}[Scattered set, scattered space]\label{def:scattered-space}
 \uses{def:preperfect, def:subspace}
-\source{\cite[Problem~1.7.10]{Engelking1989}}
+\origin{\cite[Problem~1.7.10]{Engelking1989}}
 A subset $A$ of a topological space $X$ is \emph{scattered} if $\emptyset$ is the only preperfect subset of $A$, that is, if every nonempty set $B\subseteq A$ has a point that is isolated in the subspace $B$. The space $X$ is \emph{scattered} if the set $X$ is.
 \end{definition}
 
 \begin{proposition}[Scattered sets]\label{prop:scattered-sets}
 \uses{def:scattered-space, def:perfect-kernel, def:discrete-subset, def:perfect-set, def:countability-axioms, def:polish-space}
-\source{\cite[Problem~1.7.10]{Engelking1989}}
+\origin{\cite[Problem~1.7.10]{Engelking1989}}
 Let $X$ be a topological space and $A\subseteq X$.
 \begin{enumerate}
 \item $A$ is scattered if and only if $\mathrm{K}(A)=\emptyset$, and if and only if $A^{(\alpha)}=\emptyset$ for some ordinal $\alpha$.

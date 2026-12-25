@@ -9,7 +9,7 @@ treated on the page about them (Definition~\ref{def:cauchy-nets}).
 
 \begin{theorem}[Extension of uniformly continuous maps]\label{thm:uniform-extension}
 \uses{def:metric-topology, prop:metric-convergence, def:cauchy-sequence, def:dense, def:isometric-map}
-\source{\cite[Theorem~4.3.17]{Engelking1989}}
+\origin{\cite[Theorem~4.3.17]{Engelking1989}}
 Let $X$ and $Z$ be pseudometric spaces, $\iota\colon X\to Z$ an isometric map with dense image, $Y$ a complete metric space, and $f\colon X\to Y$ a uniformly continuous map.
 \begin{enumerate}
 \item There is exactly one continuous map $g\colon Z\to Y$ with $g(\iota(x))=f(x)$ for all $x\in X$, and it is uniformly continuous.
@@ -33,7 +33,7 @@ that $g$ is uniformly continuous.
 
 \begin{definition}[Completion]\label{def:metric-completion}
 \uses{def:cauchy-sequence, def:isometric-map, def:dense}
-\source{\cite[Section~4.3, p.~273]{Engelking1989}}
+\origin{\cite[Section~4.3, p.~273]{Engelking1989}}
 Let $X$ be a pseudometric space. A \emph{completion} of $X$ is a complete metric space $\widehat{X}$ with an isometric map $\iota\colon X\to\widehat{X}$ whose image is dense in $\widehat{X}$.
 \end{definition}
 
@@ -54,7 +54,7 @@ are preserved.
 
 \begin{theorem}[Existence and uniqueness of the completion]\label{thm:metric-completion}
 \uses{def:metric-completion, def:isometric-map}
-\source{\cite[Theorem~4.3.19]{Engelking1989}; \cite[pp.~315--316]{Hausdorff1914}}
+\origin{\cite[Theorem~4.3.19]{Engelking1989}; \cite[pp.~315--316]{Hausdorff1914}}
 Every pseudometric space $X$ has a completion. If $\iota\colon X\to\widehat{X}$ and $\kappa\colon X\to\widetilde{X}$ are completions of $X$, there is exactly one continuous map $\varphi\colon\widehat{X}\to\widetilde{X}$ with
 $\varphi\circ\iota=\kappa$, and $\varphi$ is an isometry.
 \end{theorem}
@@ -74,7 +74,7 @@ $\psi\circ\varphi=\mathrm{id}$ and $\varphi\circ\psi=\mathrm{id}$. So $\varphi$ 
 
 \begin{proposition}[Completion of maps]\label{prop:completion-maps}
 \uses{def:metric-completion, def:lipschitz-map, def:isometric-map, prop:metric-convergence}
-\source{\cite[Corollary~4.3.18]{Engelking1989}}
+\origin{\cite[Corollary~4.3.18]{Engelking1989}}
 Let $\iota_X\colon X\to\widehat{X}$, $\iota_Y\colon Y\to\widehat{Y}$, and $\iota_Z\colon Z\to\widehat{Z}$ be completions of pseudometric spaces, and let $f\colon X\to Y$ and $g\colon Y\to Z$ be uniformly continuous maps.
 \begin{enumerate}
 \item There is exactly one continuous map $\widehat{f}\colon\widehat{X}\to\widehat{Y}$ with $\widehat{f}\circ\iota_X=\iota_Y\circ f$, and it is uniformly continuous.
@@ -113,7 +113,7 @@ $\iota(X)$.
 
 \begin{proposition}[Properties of the completion]\label{prop:completion-properties}
 \uses{def:metric-completion, def:separable, def:totally-bounded, def:compact-space, def:connected-space, def:bounded-set}
-\source{\cite[Theorem~4.3.19]{Engelking1989}; \cite[Corollary~4.3.30]{Engelking1989}}
+\origin{\cite[Theorem~4.3.19]{Engelking1989}; \cite[Corollary~4.3.30]{Engelking1989}}
 Let $\iota\colon X\to\widehat{X}$ be a completion of a pseudometric space $X$.
 \begin{enumerate}
 \item If $Z$ is a complete metric space and $A\subseteq Z$, the closure $\overline{A}$ with the inclusion $A\to\overline{A}$ is a completion of $A$.
@@ -138,7 +138,7 @@ $\widehat{X}$ (Proposition~\ref{prop:totally-bounded-sets}). As $\widehat{X}$ is
 
 \begin{example}\label{ex:metric-completions}
 \uses{def:metric-completion, prop:completion-properties, def:homeomorphism}
-\source{\cite[p.~315]{Hausdorff1914}}
+\origin{\cite[p.~315]{Hausdorff1914}}
 \begin{enumerate}
 \item The set $\mathbb{Q}$ is dense in the complete metric space $\mathbb{R}$. So $\mathbb{R}$ is a completion of $\mathbb{Q}$ with the metric $|x-y|$. For the same reason $[0,1]$ is a completion of $(0,1)$.
 \item The spaces $(0,1)$ and $\mathbb{R}$ are homeomorphic, but their completions $[0,1]$ and $\mathbb{R}$ are not. So the topology of the completion depends on the metric.

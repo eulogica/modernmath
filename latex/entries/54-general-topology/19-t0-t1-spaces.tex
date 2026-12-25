@@ -20,7 +20,7 @@ a point is \emph{isolated} if $\{x\}$ is open.
 
 \begin{definition}[Specialisation, inseparable points]\label{def:specialisation}
 \uses{def:neighbourhood, prop:neighbourhood-axioms}
-\source{\cite[Tag~0061]{StacksProject}}
+\origin{\cite[Tag~0061]{StacksProject}}
 Let $X$ be a topological space and $x,y\in X$. The point $x$ \emph{specialises to} $y$,
 written $x\rightsquigarrow y$, if $\mathcal{N}(y)\subseteq\mathcal{N}(x)$, that is, if
 every neighbourhood of $y$ is a neighbourhood of $x$. Then $y$ is a
@@ -35,7 +35,7 @@ and $x\rightsquigarrow y$ imply $x\in A$.
 
 \begin{proposition}[Specialisation]\label{prop:specialisation-criteria}
 \uses{def:specialisation, def:interior-closure, def:filter-convergence, def:ultrafilter}
-\source{\cite[Theorem~2.1(c)]{AullThron1962}}
+\origin{\cite[Theorem~2.1(c)]{AullThron1962}}
 Let $X$ be a topological space and $x,y\in X$.
 \begin{enumerate}
 \item The following are equivalent:
@@ -74,7 +74,7 @@ $\mathcal{B}$.
 
 \begin{proposition}[Sets stable under specialisation]\label{prop:stable-under-specialisation}
 \uses{def:specialisation, def:continuous-map, def:interior-closure}
-\source{\cite[Tag~0062]{StacksProject}; \cite[Tag~0EES]{StacksProject}}
+\origin{\cite[Tag~0062]{StacksProject}; \cite[Tag~0EES]{StacksProject}}
 Let $X$ be a topological space and $A\subseteq X$.
 \begin{enumerate}
 \item If $A$ is closed, it is stable under specialisation, and if $A$ is open, it is
@@ -118,7 +118,7 @@ assertion follows.
 
 \begin{definition}[Neighbourhood kernel]\label{def:neighbourhood-kernel}
 \uses{def:neighbourhood}
-\source{\cite[Definition~2.1 and~(2.2)]{AullThron1962}}
+\origin{\cite[Definition~2.1 and~(2.2)]{AullThron1962}}
 Let $X$ be a topological space and $A\subseteq X$. The \emph{neighbourhood kernel}
 $\ker(A)$ of $A$ is the intersection of all neighbourhoods of $A$.
 \end{definition}
@@ -254,7 +254,7 @@ $x_i\rightsquigarrow y_i$ for every $i$.
 
 \begin{definition}[$T_0$, $R_0$, and $T_1$ spaces]\label{def:t0-t1-spaces}
 \uses{def:topological-space, def:specialisation}
-\source{\cite[Definition~13.1]{Willard1970};
+\origin{\cite[Definition~13.1]{Willard1970};
   \cite[Chapter~I, \S1, Exercise~2(b)]{Bourbaki1989}; \cite[Tag~004X]{StacksProject};
   \cite[Theorem~2, p.~888]{Davis1961}; \cite[Chapter~1, Problem~D]{Kelley1975};
   \cite[Definition~13.3]{Willard1970}; \cite[Chapter~I, \S8, Exercise~1]{Bourbaki1989}}
@@ -272,7 +272,7 @@ Let $X$ be a topological space.
 
 \begin{proposition}[Characterisations of $T_0$ spaces]\label{prop:t0-criteria}
 \uses{def:t0-t1-spaces, def:specialisation, def:interior-closure, def:chain-partial-order}
-\source{\cite[13.2(c)]{Willard1970}; \cite[Exercise~1.5.A]{Engelking1989};
+\origin{\cite[13.2(c)]{Willard1970}; \cite[Exercise~1.5.A]{Engelking1989};
   \cite[Theorem~2.3]{AullThron1962}}
 Let $X$ be a topological space. The following are equivalent:
 \begin{enumerate}
@@ -299,7 +299,7 @@ and only if $x\rightsquigarrow y$ and $y\rightsquigarrow x$ imply $x=y$, which i
 
 \begin{proposition}[Properties of $T_0$ spaces]\label{prop:t0-spaces}
 \uses{def:t0-t1-spaces, def:embedding, def:cardinality}
-\source{\cite[Chapter~I, \S1, Exercise~2(d)]{Bourbaki1989}}
+\origin{\cite[Chapter~I, \S1, Exercise~2(d)]{Bourbaki1989}}
 Let $X$ be a $T_0$ space.
 \begin{enumerate}
 \item Every inducing map from $X$ to a topological space is injective, so it is an
@@ -331,7 +331,7 @@ one point, and this point is isolated.
 
 \begin{theorem}[Characterisations of $T_1$ spaces]\label{thm:t1-criteria}
 \uses{def:t0-t1-spaces, def:specialisation, def:finer-topology, def:neighbourhood-kernel}
-\source{\cite[Theorem~13.4]{Willard1970}}
+\origin{\cite[Theorem~13.4]{Willard1970}}
 Let $X$ be a topological space. The following are equivalent:
 \begin{enumerate}
 \item[(a)] $X$ is a $T_1$ space;
@@ -371,7 +371,7 @@ $y\in A$ (Proposition~\ref{prop:neighbourhood-kernel}), which is $A$ by (d).
 
 \begin{proposition}[Properties of $T_1$ spaces]\label{prop:t1-spaces}
 \uses{def:t0-t1-spaces, def:finer-topology, def:dense, def:filter-convergence, def:continuous-map}
-\source{\cite[Exercise~1.5.B]{Engelking1989}}
+\origin{\cite[Exercise~1.5.B]{Engelking1989}}
 Let $X$ be a $T_1$ space.
 \begin{enumerate}
 \item Every finite subset of $X$ is closed. If a point $x\in X$ has a finite
@@ -406,7 +406,7 @@ is continuous at $y$.
 
 \begin{proposition}[Permanence of $T_0$, $R_0$, and $T_1$]\label{prop:t0-t1-permanence}
 \uses{def:t0-t1-spaces, def:continuous-map, def:embedding, def:subspace, def:product-topology, def:finer-topology}
-\source{\cite[Chapter~I, \S8, Exercise~4]{Bourbaki1989}; \cite[Problem~13B.1]{Willard1970};
+\origin{\cite[Chapter~I, \S8, Exercise~4]{Bourbaki1989}; \cite[Problem~13B.1]{Willard1970};
   \cite[Problem~13B.2]{Willard1970}}
 Let $X$ and $Y$ be topological spaces.
 \begin{enumerate}
@@ -451,7 +451,7 @@ Proposition~\ref{prop:specialisation-maps}, so $x=y$.
 
 \begin{definition}[Separation quotient]\label{def:separation-quotient}
 \uses{def:specialisation, prop:inseparable-points, def:quotient-space}
-\source{\cite[13.2(c)]{Willard1970}; \cite[Exercise~2.4.A]{Engelking1989}}
+\origin{\cite[13.2(c)]{Willard1970}; \cite[Exercise~2.4.A]{Engelking1989}}
 Let $X$ be a topological space. The \emph{separation quotient} of $X$, or its
 \emph{Kolmogorov quotient}, is the quotient space $X_0=X/{\sim}$ of $X$ by the relation
 ``$x$ and $y$ are inseparable'', which is an equivalence relation by
@@ -462,7 +462,7 @@ $\overline{\{x\}}=\overline{\{y\}}$, it is also called the
 
 \begin{theorem}[The separation quotient]\label{thm:separation-quotient}
 \uses{def:separation-quotient, def:t0-t1-spaces, def:embedding, def:open-closed-map, def:open-quotient-map, def:specialisation, def:continuous-map, def:interior-closure, def:filter-convergence}
-\source{\cite[Theorem~2.2]{AullThron1962}; \cite[Problem~13C]{Willard1970};
+\origin{\cite[Theorem~2.2]{AullThron1962}; \cite[Problem~13C]{Willard1970};
   \cite[Exercise~2.4.A]{Engelking1989}; \cite[Chapter~I, \S8, Exercise~27(a)]{Bourbaki1989}}
 Let $X$ be a topological space, $X_0$ its separation quotient, and $\pi\colon X\to X_0$ the
 canonical map.
