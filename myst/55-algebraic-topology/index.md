@@ -1,5 +1,5 @@
 ---
-description: "Algebraic topology, the area 55-XX of MSC2020 in ModernMath, with the Borsuk–Ulam theorem, singular homology, equivariant CW complexes, infinite loop spaces, homotopy equivalences, homotopy groups, CW complexes, the fundamental groupoid, loop spaces, H-spaces, the fundamental group of the circle, fibre bundles, and vector bundles."
+description: "Algebraic topology, the area 55-XX of MSC2020 in ModernMath, with the Borsuk–Ulam theorem, singular homology, bounded cohomology of spaces, equivariant CW complexes, infinite loop spaces, homotopy equivalences, homotopy groups, CW complexes, the fundamental groupoid, loop spaces, H-spaces, the fundamental group of the circle, fibre bundles, and vector bundles."
 ---
 
 (sec-about-algebraic-topology)=
@@ -8,7 +8,8 @@ description: "Algebraic topology, the area 55-XX of MSC2020 in ModernMath, with 
 This area of [ModernMath](#sec-modernmath) is the area 55-XX of MSC2020, the
 Mathematics Subject Classification. Its pages treat, in the sub-area 55Mxx Classical topics in algebraic
 topology, [the Borsuk–Ulam theorem](#sec-borsuk-ulam) and its version for free actions of finite groups;
-in the sub-area 55Nxx Homology and cohomology theories in algebraic topology, [singular homology and cohomology](#sec-singular-homology);
+in the sub-area 55Nxx Homology and cohomology theories in algebraic topology, [singular homology and cohomology](#sec-singular-homology), and
+[bounded cohomology and $\ell^1$-homology of spaces](#sec-bounded-cohomology-of-spaces);
 in the sub-area 55Pxx Homotopy theory, [equivariant CW complexes](#sec-equivariant-cw-complexes),
 [infinite loop spaces](#sec-infinite-loop-spaces) with their maps to finite complexes,
 [homotopy equivalences](#sec-homotopy-equivalences) with contractible and locally contractible spaces, and
@@ -46,7 +47,8 @@ The fundamental group was introduced by Poincaré in 1895 {cite:p}`Poincare1895`
 Dold gave a short proof of a version for all finite groups in 1983 {cite:p}`Dold1983`.
 
 Singular homology in its present form was defined by Eilenberg in 1944 (Section 1.4 of {cite}`Weibel1999`), and Eilenberg and Steenrod
-based homology theory on axioms in their book of 1952 {cite:p}`EilenbergSteenrod1952`.
+based homology theory on axioms in their book of 1952 {cite:p}`EilenbergSteenrod1952`. Gromov introduced the bounded cohomology of spaces in 1982
+{cite:p}`Gromov1982`.
 
 Bott proved in 1959 that the homotopy groups of the infinite classical groups are periodic {cite:p}`Bott1959`. Miller proved in
 1984 that maps from the classifying space of a finite group to a finite complex are trivial up to homotopy {cite:p}`Miller1984`, and

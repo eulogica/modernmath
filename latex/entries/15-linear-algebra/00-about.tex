@@ -1,14 +1,19 @@
 \section{About this area}\label{sec:about-linear-algebra}
 
 This area of ModernMath (Page~\ref{sec:modernmath}) is the area 15-XX of MSC2020, the Mathematics
-Subject Classification. Its pages treat vector spaces over a field and the linear maps between
-them. Permanent tags assigned in this area begin with P.
+Subject Classification. Its pages treat vector spaces over a field, the linear maps between them,
+matrices, and bilinear and quadratic forms. Permanent tags assigned in this area begin with P.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on the
 front page (Page~\ref{sec:modernmath}) shows these groups, and the
 \href{https://modernmath.com/msc/15-XX/}{tree of ModernMath} shows the area with its sub-areas and
 subjects. \emph{15Axx Basic linear algebra} treats linear independence, bases, the dimension of a
-vector space, and the rank--nullity theorem (Page~\ref{sec:bases-and-dimension}).
+vector space, and the rank--nullity theorem (Page~\ref{sec:bases-and-dimension}); determinants over
+commutative rings (Page~\ref{sec:determinants}); eigenvalues, the characteristic polynomial, and the
+minimal polynomial (Page~\ref{sec:eigenvalues}); diagonalisable and semisimple endomorphisms and the
+Jordan--Chevalley decomposition (Page~\ref{sec:diagonalisation}); bilinear forms
+(Page~\ref{sec:bilinear-forms}); and quadratic forms, with Sylvester's law of inertia
+(Page~\ref{sec:quadratic-forms}).
 
 Vector spaces may have infinite dimension, and the area uses Zorn's lemma, on the page on ordinals
 (Page~\ref{sec:ordinals}), and the arithmetic of infinite cardinals
@@ -16,11 +21,16 @@ Vector spaces may have infinite dimension, and the area uses Zorn's lemma, on th
 independent sets of a matroid (Page~\ref{sec:matroids}). Vector spaces with a norm, and bases with
 infinite sums, are in the area Functional analysis (Page~\ref{sec:about-functional-analysis}),
 with normed spaces (Page~\ref{sec:normed-spaces}) and Schauder bases
-(Page~\ref{sec:schauder-bases}).
+(Page~\ref{sec:schauder-bases}). The spectral theorem for symmetric operators on a finite-dimensional
+inner product space is in the area Operator theory (Page~\ref{sec:hilbert-space-operators}).
 
 \paragraph{Conventions.} Vector spaces are over an arbitrary field, usually written $K$, which is
 commutative. A basis is a set of vectors, not a sequence, and the dimension of a vector space is a
-cardinal.
+cardinal. On the pages that use matrices, a finite basis is a sequence $b_1,\dots,b_n$. Determinants,
+characteristic polynomials, and bilinear and quadratic forms are defined over a commutative ring $R$
+with unit element; the pages say where a field is needed. An endomorphism is a linear map from a space
+or a module to itself, and the columns of the matrix of a linear map consist of the coordinates of the
+images of the basis elements.
 
 \history
 
@@ -29,9 +39,19 @@ and dimension in Grassmann's \emph{Ausdehnungslehre} of 1844 and 1862, and the f
 definition of a vector space in Peano's book of 1888 \cite[pp.~244--248]{Dorier1995}. Hamel used
 in 1905 a basis of the real numbers over the rational numbers \cite{Hamel1905}, and Löwig proved
 in 1934 that all bases of a vector space have the same cardinality when they are infinite
-\cite{Loewig1934Dimension}. The histories of the pages give the details.
+\cite{Loewig1934Dimension}.
 
-The pages follow the books of Lang \cite{Lang2002} and Axler \cite{Axler2015}.
+Determinants are older than matrices. Leibniz, Cramer, Vandermonde, and Laplace used them for systems
+of linear equations \cite[pp.~6--33]{Muir1906}. The theorem on products was found by Binet and by
+Cauchy in 1812, and Cauchy, in Muir's judgement, gave a satisfactory proof \cite[p.~109]{Muir1906}. The word \emph{matrix}
+was introduced into this theory by Sylvester in 1850 \cite[pp.~51--52]{Muir1911}, and Cayley gave a
+theory of matrices in 1858 \cite{Cayley1858}. The law of inertia for quadratic forms was published by
+Sylvester in 1852 and 1853 \cite[Section~1.2]{GhysRanicki2016}. The histories of the pages give the
+details.
+
+The pages follow the books of Lang \cite{Lang2002} and Axler \cite{Axler2015,Axler2024}, and for
+bilinear and quadratic forms the book of Elman, Karpenko, and Merkurjev
+\cite{ElmanKarpenkoMerkurjev2008}.
 
 % formalisation-note
 
