@@ -121,11 +121,9 @@ Let $r=\frac Nf$. By Theorem~\ref{thm:moebius-convolution}(1) the sum $\sum_{d\m
 $0$ otherwise. So
 \[
 \tau(\chi)=\sum_{a=1}^N\chi^*(a)\,e^{2\pi ia/N}\sum_{d\mid\gcd(a,N)}\mu(d)
-=\sum_{d\mid N}\mu(d)\,\chi^*(d)\,S_d
-\quad\text{with}\quad
-S_d=\sum_{b=1}^{N/d}\chi^*(b)\,e^{2\pi ibd/N},
+=\sum_{d\mid N}\mu(d)\,\chi^*(d)\,S_d,
 \]
-where $a=bd$. Only the divisors $d$ of $N=fr$ that are coprime to $f$ contribute, and they divide $r$. For such a $d$ we write $b=c+fk$ with
+where $S_d$ is the sum of $\chi^*(b)\,e^{2\pi ibd/N}$ over $b=1,\dots,\frac Nd$ and $a=bd$. Only the divisors $d$ of $N=fr$ that are coprime to $f$ contribute, and they divide $r$. For such a $d$ we write $b=c+fk$ with
 $1\leq c\leq f$ and $0\leq k<\frac rd$ and get
 \[
 S_d=\sum_{c=1}^f\chi^*(c)\,e^{2\pi icd/N}\sum_{k=0}^{r/d-1}e^{2\pi ikd/r}.
@@ -166,10 +164,10 @@ We show first that $P^2=(-1)^mp$, then that $P$ has the value claimed for $\tau(
 From $1+X+\dots+X^{p-1}=\prod_{j=1}^{p-1}(X-\zeta^j)$ we get $p=\prod_{j=1}^{p-1}(1-\zeta^j)$. The $p-1$ integers $\pm(2k-1)$ with
 $1\leq k\leq m$ are pairwise incongruent modulo $p$, since the numbers $2k-1$ are the odd ones among $1,\dots,p-1$ and the numbers $p-(2k-1)$
 are the even ones. So the integers $\pm2(2k-1)$ represent all nonzero residue classes modulo $p$, and
-\[
-p=\prod_{k=1}^m\bigl(1-\zeta^{2(2k-1)}\bigr)\bigl(1-\zeta^{-2(2k-1)}\bigr)
-=\prod_{k=1}^m\bigl(\zeta^{-(2k-1)}-\zeta^{2k-1}\bigr)\bigl(\zeta^{2k-1}-\zeta^{-(2k-1)}\bigr)=(-1)^mP^2.
-\]
+\begin{align*}
+p&=\prod_{k=1}^m\bigl(1-\zeta^{2(2k-1)}\bigr)\bigl(1-\zeta^{-2(2k-1)}\bigr)\\
+&=\prod_{k=1}^m\bigl(\zeta^{-(2k-1)}-\zeta^{2k-1}\bigr)\bigl(\zeta^{2k-1}-\zeta^{-(2k-1)}\bigr)=(-1)^mP^2.
+\end{align*}
 
 The number $\sin\frac{2\pi(2k-1)}p$ with $1\leq k\leq m$ is negative if $2(2k-1)>p$, that is, if $k>\frac{p+2}4$, and it is positive
 otherwise. If $p=4l+1$, then $m=2l$, and the negative factors are those with $l+1\leq k\leq 2l$. Their number is $l$, so
@@ -289,10 +287,10 @@ Since $|\tau(\overline\chi)|=\sqrt N$, the absolute value of the sum in question
 $\frac1{\sqrt N}\sum_{a=1}^{N-1}\frac1{\sin(\pi a/N)}$. The function $h(x)=\frac1{\sin(\pi x)}$ is convex on the interval $(0,1)$, so its
 value at the midpoint of an interval is at most its mean value over the interval. We apply this to the intervals
 $\bigl[\frac{2a-1}{2N},\frac{2a+1}{2N}\bigr]$ and use $h(1-x)=h(x)$, and then $\sin(\pi x)>2x$ for $0<x<\frac12$. This gives
-\[
-\sum_{a=1}^{N-1}h\Bigl(\frac aN\Bigr)\leq N\int_{1/(2N)}^{1-1/(2N)}h(x)\,dx=2N\int_{1/(2N)}^{1/2}h(x)\,dx
-<2N\int_{1/(2N)}^{1/2}\frac{dx}{2x}=N\log N.
-\]
+\begin{align*}
+\sum_{a=1}^{N-1}h\Bigl(\frac aN\Bigr)&\leq N\int_{1/(2N)}^{1-1/(2N)}h(x)\,dx=2N\int_{1/(2N)}^{1/2}h(x)\,dx\\
+&<2N\int_{1/(2N)}^{1/2}\frac{dx}{2x}=N\log N.
+\end{align*}
 
 (2) Let $f$ be the conductor of $\chi$, let $\chi^*$ be the primitive character modulo $f$ that induces $\chi$, and let $r=\frac Nf$. We have
 $f\geq2$ by Theorem~\ref{thm:primitive-character}(4). If $n$ is coprime to $f$, then $n$ is coprime to $N$ if and only if it is coprime

@@ -100,8 +100,8 @@ Let $s$ be a complex number for which $L(f,s)$ and $L(g,s)$ converge absolutely.
 (1) This is clear.
 
 (2) The double series $\sum_{a,b\geq1}f(a)a^{-s}g(b)b^{-s}$ converges absolutely, and its sum is $L(f,s)L(g,s)$. We collect the terms with
-$ab=n$. Since $a^{-s}b^{-s}=n^{-s}$ for them, their sum is $(f*g)(n)n^{-s}$, and
-$\sum_n|(f*g)(n)n^{-s}|\leq\sum_{a,b}|f(a)a^{-s}|\,|g(b)b^{-s}|<\infty$.
+$ab=n$. Since $a^{-s}b^{-s}=n^{-s}$ for them, their sum is $(f*g)(n)n^{-s}$. The
+sum of the numbers $|(f*g)(n)n^{-s}|$ is at most $\sum_{a,b}|f(a)a^{-s}|\,|g(b)b^{-s}|$, which is finite.
 
 (3) This follows from (2), because $L(\varepsilon,s)=1$.
 \end{proof}
@@ -258,7 +258,10 @@ Let $f$ be completely multiplicative.
 \begin{proof}
 \uses{thm:dirichlet-series-convolution, thm:dirichlet-series-holomorphic, thm:moebius-convolution, prop:von-mangoldt-sum}
 (1) By Theorem~\ref{thm:moebius-convolution}(1),
-$(\mu f*f)(n)=\sum_{d\mid n}\mu(d)f(d)f\bigl(\frac nd\bigr)=f(n)\sum_{d\mid n}\mu(d)=\varepsilon(n)$. Since $|\mu f|\leq|f|$, the claim
+\[
+(\mu f*f)(n)=\sum_{d\mid n}\mu(d)\,f(d)\,f\Bigl(\frac nd\Bigr)=f(n)\sum_{d\mid n}\mu(d)=\varepsilon(n).
+\]
+Since $|\mu f|\leq|f|$, the claim
 follows from Theorem~\ref{thm:dirichlet-series-convolution}(3).
 
 (2) By Proposition~\ref{prop:von-mangoldt-sum},
