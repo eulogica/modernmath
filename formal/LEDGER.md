@@ -10508,7 +10508,7 @@ group.
 | `OrderIso.forcingEquivalent` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean`, line 301 | `prop:forcing-equivalence-examples` | Tau Ceti |  |
 | `PSet.toBName` | Tau Ceti | def | `TauCeti/SetTheory/Forcing/BName/Check.lean`, line 84 | `def:canonical-name` | Tau Ceti |  |
 | `PSet.toBName_def` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/BName/Check.lean`, line 94 | `def:canonical-name` | Tau Ceti |  |
-| `PSet.toBName_val_equiv` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/BName/Check.lean`, line 284 | `prop:valuation-rules` | Tau Ceti |  |
+| `PSet.toBName_val_equiv` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/BName/Check.lean`, line 284 | `prop:name-valuation-rules` | Tau Ceti |  |
 | `Path.index_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Fredholm/ContinuousFamily.lean`, line 93 | `cor:index-homotopy` | Tau Ceti |  |
 | `QuasiconvexOn.exists_isMinOn_of_isClosed` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/DirectMethod.lean`, line 138 | `cor:convex-minimum` | Tau Ceti |  |
 | `QuasiconvexOn.le_liminf_of_tendsto_weak` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakSpace/Liminf.lean`, line 84 | `thm:convex-weakly-lsc` | Tau Ceti |  |
@@ -10721,8 +10721,8 @@ group.
 | `TauCeti.Forcing.BName.truth_top` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/BName/Truth.lean`, line 150 | `prop:boolean-value-connectives` | Tau Ceti |  |
 | `TauCeti.Forcing.BName.val` | Tau Ceti | def | `TauCeti/SetTheory/Forcing/BName/Check.lean`, line 243 | `def:name-valuation` | Tau Ceti |  |
 | `TauCeti.Forcing.BName.val_def` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/BName/Check.lean`, line 253 | `def:name-valuation` | Tau Ceti |  |
-| `TauCeti.Forcing.BName.val_map` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/BName/Map.lean`, line 88 | `prop:valuation-rules` | Tau Ceti |  |
-| `TauCeti.Forcing.BName.val_map_image` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/BName/Map.lean`, line 101 | `prop:valuation-rules` | Tau Ceti |  |
+| `TauCeti.Forcing.BName.val_map` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/BName/Map.lean`, line 88 | `prop:name-valuation-rules` | Tau Ceti |  |
+| `TauCeti.Forcing.BName.val_map_image` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/BName/Map.lean`, line 101 | `prop:name-valuation-rules` | Tau Ceti |  |
 | `TauCeti.Forcing.BName.weight` | Tau Ceti | def | `TauCeti/SetTheory/Forcing/BName.lean`, line 100 | `def:boolean-valued-name` | Tau Ceti |  |
 | `TauCeti.Forcing.BName.weight_le_memVal_child` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/BName.lean`, line 235 | `prop:boolean-values-rules` | Tau Ceti |  |
 | `TauCeti.Forcing.CompletionMap` | Tau Ceti | structure | `TauCeti/SetTheory/Forcing/RegularCompletion.lean`, line 206 | `def:boolean-completion-map` | Tau Ceti |  |

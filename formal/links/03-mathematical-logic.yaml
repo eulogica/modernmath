@@ -6266,7 +6266,7 @@ def:name-valuation:
       The valuation of a name is a pre-set. Defined for an arbitrary type of weights.
     checked: 2026-12-25
 
-prop:valuation-rules:
+prop:name-valuation-rules:
   - decl: [PSet.toBName_val_equiv, TauCeti.Forcing.BName.val_map, TauCeti.Forcing.BName.val_map_image]
     source: tauceti
     match: same

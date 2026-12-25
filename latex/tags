@@ -9997,7 +9997,7 @@ Y00L sec:tail-events-zero-one-laws
 93VB ex:fullness-needed
 93VC sec:two-valued-names
 93VD def:name-valuation
-93VE prop:valuation-rules
+93VE prop:name-valuation-rules
 93VF thm:two-valued-names
 93VG sec:names-ground-sets
 93VH sec:possible-values

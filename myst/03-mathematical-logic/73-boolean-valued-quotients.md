@@ -214,7 +214,7 @@ $$
 :::
 
 :::{prf:proposition} Rules for valuations
-:label: prop-valuation-rules
+:label: prop-name-valuation-rules
 
 1. If $U\subseteq B$ and $1\in U$, then $\check{x}^U=x$ for every set $x$.
 1. Let $f\colon B\to C$ be an injective complete homomorphism of complete Boolean algebras, and let
@@ -265,7 +265,7 @@ follows by {prf:ref}`prop-boolean-values-rules`(1). Finally, $\lVert x\in y\rVer
 there is $t\in\operatorname{dom}(y)$ with $y(t)=1$ and $\lVert x=t\rVert=1$, that is, $v(x)=v(t)$,
 and this means that $v(x)\in v(y)$.
 
-(2) By {prf:ref}`prop-valuation-rules`(1), $v(\check{s})=s=v(x)$. So the statement follows from (1).
+(2) By {prf:ref}`prop-name-valuation-rules`(1), $v(\check{s})=s=v(x)$. So the statement follows from (1).
 
 (3) follows from (1).
 

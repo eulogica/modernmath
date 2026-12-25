@@ -183,7 +183,7 @@ x^U=\{t^U:t\in\operatorname{dom}(x),\ x(t)\in U\}.
 \]
 \end{definition}
 
-\begin{proposition}[Rules for valuations]\label{prop:valuation-rules}
+\begin{proposition}[Rules for valuations]\label{prop:name-valuation-rules}
 \uses{def:name-valuation, def:canonical-name, def:image-name}
 \source{see also \cite[Section~9, Lemma~2, p.~168]{Vopenka1967}}
 \begin{enumerate}
@@ -223,14 +223,14 @@ Let $B=\{0,1\}$ with $0\neq1$, and write $v(x)=x^{\{1\}}$ for the valuation of a
 \end{theorem}
 
 \begin{proof}
-\uses{def:boolean-value-atomic, prop:names-induction, prop:boolean-values-rules, prop:valuation-rules, def:boolean-value-formula, def:satisfaction, def:structure-homomorphism}
+\uses{def:boolean-value-atomic, prop:names-induction, prop:boolean-values-rules, prop:name-valuation-rules, def:boolean-value-formula, def:satisfaction, def:structure-homomorphism}
 (1) The statement about equality is proved by induction on the larger of the ranks of $x$ and $y$. By definition, $\lVert x\subseteq y\rVert=1$ if and only if
 for every $s\in\operatorname{dom}(x)$ with $x(s)=1$ there is $t\in\operatorname{dom}(y)$ with $y(t)=1$ and $\lVert s=t\rVert=1$. By the inductive assumption the last condition is
 $v(s)=v(t)$. So $\lVert x\subseteq y\rVert=1$ if and only if $v(x)\subseteq v(y)$. The same holds with $x$ and $y$ exchanged, and the statement about equality follows by
 Proposition~\ref{prop:boolean-values-rules}(1). Finally, $\lVert x\in y\rVert=1$ if and only if there is $t\in\operatorname{dom}(y)$ with $y(t)=1$ and
 $\lVert x=t\rVert=1$, that is, $v(x)=v(t)$, and this means that $v(x)\in v(y)$.
 
-(2) By Proposition~\ref{prop:valuation-rules}(1), $v(\check{s})=s=v(x)$. So the statement follows from (1).
+(2) By Proposition~\ref{prop:name-valuation-rules}(1), $v(\check{s})=s=v(x)$. So the statement follows from (1).
 
 (3) follows from (1).
 

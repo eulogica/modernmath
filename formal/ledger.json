@@ -137095,7 +137095,7 @@
   "kind": "theorem",
   "line": 284,
   "labels": [
-   "prop:valuation-rules"
+   "prop:name-valuation-rules"
   ],
   "sha256": null,
   "group": 2,
@@ -139879,7 +139879,7 @@
   "kind": "theorem",
   "line": 88,
   "labels": [
-   "prop:valuation-rules"
+   "prop:name-valuation-rules"
   ],
   "sha256": null,
   "group": 2,
@@ -139892,7 +139892,7 @@
   "kind": "theorem",
   "line": 101,
   "labels": [
-   "prop:valuation-rules"
+   "prop:name-valuation-rules"
   ],
   "sha256": null,
   "group": 2,
