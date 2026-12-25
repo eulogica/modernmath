@@ -1,4 +1,4 @@
-\section{The inverse and the implicit function theorem}\label{sec:inverse-implicit-functions}
+\section{The inverse and implicit function theorems}\label{sec:inverse-implicit-functions}
 
 If the derivative of a continuously differentiable map at a point is invertible, then the map itself is invertible near this point. This is the inverse function
 theorem. The implicit function theorem says that an equation $f(x,y)=c$ can be solved for $y$ near a solution if the derivative of $f$ with respect to $y$ is
@@ -18,7 +18,7 @@ This page contains the following statements.
 \end{itemize}
 
 Throughout, $X$, $Y$, and $Z$ are real Banach spaces (Definition~\ref{def:normed-space}). Derivatives, strict differentiability, and the classes $C^k$ are those of
-Page~\ref{sec:frechet-derivative}, and products have the maximum of the norms as their norm. An operator $T\in B(X,Y)$ is invertible if it is bijective, and then $T^{-1}$ is bounded (Corollary~\ref{cor:inverse-mapping}). For
+Page~\ref{sec:frechet-derivative}, and a product of two of these spaces has the maximum of the norms as its norm; it is a Banach space (Proposition~\ref{prop:direct-sums-banach}). An operator $T\in B(X,Y)$ is invertible if it is bijective, and then $T^{-1}$ is bounded (Corollary~\ref{cor:inverse-mapping}). For
 $a\in X$ and $r>0$ let $B[a,r]=\{x\in X:\|x-a\|\le r\}$.
 
 \begin{proposition}[Inversion of operators]\label{prop:inversion-differentiable}
@@ -229,5 +229,5 @@ differentiable at the given point are those of Mathlib.
 % formalisation-note
 
 In Mathlib the inverse function theorem is in the folder \texttt{Mathlib/Analysis/Calculus/InverseFunctionTheorem}, by Yury Kudryashov and Sébastien Gouëzel. The maps in Lemma~\ref{lem:perturbed-isomorphism} are called \texttt{ApproximatesLinearOn} there. The implicit function theorem is in the
-file \texttt{Implicit.lean} by Yury Kudryashov, for surjective derivatives with a complemented kernel, and in the folder \texttt{ImplicitFunction}, where the case of a map on a product is deduced. The theorem on Lagrange multipliers is in
+file \texttt{Implicit.lean} by Yury Kudryashov, for surjective derivatives with a complemented kernel, and in the folder \texttt{ImplicitFunction} by A. Tucker, where the case of a map on a product is deduced. The theorem on Lagrange multipliers is in
 \texttt{LagrangeMultipliers.lean} by Yury Kudryashov. All these results are proved for maps that are strictly differentiable at one point.
