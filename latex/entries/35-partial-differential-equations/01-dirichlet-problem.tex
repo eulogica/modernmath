@@ -13,7 +13,7 @@ This page contains:
 \end{itemize}
 
 \paragraph{Conventions.} The conventions of Page~\ref{sec:sobolev-spaces} are in force: the set $\Omega\subseteq\mathbb{R}^n$ is open and not empty, functions are real-valued, and integrals refer to Lebesgue measure. We say that $\Omega$ \emph{has width at most} $d>0$ if it lies between two parallel hyperplanes at distance $d$. A bounded set has
-width at most its diameter. The norm of $H^1(\Omega)$ is $\|u\|_{1,2}=(\|u\|_2^2+\|\nabla u\|_2^2)^{1/2}$. The coefficients of the operators are measurable functions, and conditions on them are required almost everywhere. Existence without smallness conditions on the terms of first order is not treated. The regularity of weak solutions is the subject of Pages~\ref{sec:interior-regularity} and~\ref{sec:boundary-regularity}.
+width at most its diameter. The norm of $H^1(\Omega)$ is $\|u\|_{1,2}=(\|u\|_2^2+\|\nabla u\|_2^2)^{1/2}$. The coefficients of the operators are measurable functions, and conditions on them are required almost everywhere. Existence for $c\ge0$ without smallness conditions on the terms of first order is Theorem~\ref{thm:dirichlet-problem-nonnegative}. The regularity of weak solutions is the subject of Pages~\ref{sec:interior-regularity} and~\ref{sec:boundary-regularity}.
 
 \subsection{Elliptic operators and their bilinear forms}
 
@@ -204,7 +204,7 @@ turned the principle into a rigorous proof of the existence of potential functio
 with the given boundary values and a finite Dirichlet integral, and he showed for the disc that such a function need not exist if the boundary values are only continuous \cite{Hadamard1906}. His example is the one on this page.
 
 In the weak form of the problem the boundary values are given by a function in $H^1(\Omega)$. Stampacchia treated in this way elliptic equations with discontinuous coefficients in 1965 \cite{Stampacchia1965}. Gilbarg and Trudinger prove that the Dirichlet problem for a uniformly elliptic operator with bounded coefficients on a bounded open set
-has a unique weak solution under a condition on the signs of the coefficients, which for the operators of this page is $c\ge0$, without the smallness condition of Theorem~\ref{thm:dirichlet-problem} on $b$ \cite{GilbargTrudinger2001}. Showalter adds a multiple of the identity to an elliptic form to make it coercive, by an estimate like the inequality of G\r{a}rding here \cite{Showalter1994}. The estimates for the bilinear forms and the existence theorem on this page follow the lecture notes of Hunter
+has a unique weak solution under a condition on the signs of the coefficients, which for the operators of this page is $c\ge0$, without the smallness condition of Theorem~\ref{thm:dirichlet-problem} on $b$ \cite{GilbargTrudinger2001}. This is Theorem~\ref{thm:dirichlet-problem-nonnegative}. Showalter adds a multiple of the identity to an elliptic form to make it coercive, by an estimate like the inequality of G\r{a}rding here \cite{Showalter1994}. The estimates for the bilinear forms and the existence theorem on this page follow the lecture notes of Hunter
 \cite{Hunter2014}, and Dirichlet's principle is stated as in the book of Brezis \cite{Brezis2011} and in the lecture notes of Cristoferi and Sonner \cite{CristoferiSonner2023}.
 
 % formalisation-note
