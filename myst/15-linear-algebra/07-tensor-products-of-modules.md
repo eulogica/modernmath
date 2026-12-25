@@ -283,6 +283,8 @@ $k\circ f\circ(h\otimes\mathrm{id}_N)$ corresponds to $x'\mapsto k\circ\varphi(h
 naturality, and with it {prf:ref}`def-adjunction` is satisfied.
 :::
 
+The same adjunction for bimodules over rings that need not be commutative is in {prf:ref}`ex-adjunctions`(3).
+
 :::{prf:theorem} Right exactness
 :label: thm-tensor-product-right-exact
 
@@ -482,13 +484,13 @@ $\sum_{i,k}a_{ii}b_{kk}=\bigl(\sum_ia_{ii}\bigr)\bigl(\sum_kb_{kk}\bigr)$.
 % history
 
 Tensor products of vector spaces were first defined with bases (Section 3.7, p. 125 of
-{cite}`Jacobson1989`). The tensor product of two abelian groups, and of two modules, without a
-choice of generators, was found by Whitney in 1938. He took the name from the tensors of
-differential geometry. The definition for modules over any ring appeared in Bourbaki's treatise in
-1942, and in the book of Artin, Nesbitt, and Thrall in 1944. This is the account of Weibel (p. 803
-of {cite}`Weibel1999`). The tensor product of abelian groups with its adjoint, the functor
-$\operatorname{Hom}$, is the example with which Kan begins the paper that introduced adjoint
-functors (§1, p. 294 of {cite}`Kan1958`).
+{cite}`Jacobson1989`). The tensor product of two abelian groups, and of two modules, was found by
+Whitney in 1938. Before that it was known only in special cases, for instance for vector spaces.
+He took the name from the tensors of differential geometry. The definition for modules over any
+ring appeared in Bourbaki's treatise in 1942, and in the book of Artin, Nesbitt, and Thrall in
+1944. This is the account of Weibel (p. 803 of {cite}`Weibel1999`). The tensor product of abelian
+groups with its adjoint, the functor $\operatorname{Hom}$, is the example with which Kan begins
+the paper that introduced adjoint functors (§1, p. 294 of {cite}`Kan1958`).
 
 The construction as a quotient of a free module and the results on direct sums, bases, right
 exactness, flat modules, linear maps, and duals follow Sections 1 to 3 and 5 of Chapter XVI of the
