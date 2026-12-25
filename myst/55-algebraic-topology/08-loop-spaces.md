@@ -156,7 +156,7 @@ Let $X$, $Y$, and $Z$ be topological spaces, $x\in X$, and $n\ge1$.
 % history
 
 The higher homotopy groups were defined twice. In a note for the International Congress of
-Mathematicians in Zürich in 1932, \v{C}ech considers a point $a$ of a topological space $R$ and,
+Mathematicians in Zürich in 1932, Čech considers a point $a$ of a topological space $R$ and,
 for a natural number $p$, the $p$-dimensional singular spheres in $R$ that contain $a$, that is,
 the continuous images of an ordinary $p$-dimensional sphere. Two of them are considered as equal
 if they can be deformed into each other in $R$ by a homotopy that keeps $a$ fixed. He states that
@@ -170,8 +170,8 @@ point, and defines the $n$-th homotopy group of $Y$ as the fundamental group of 
 states that it does not depend on the choices, that the first homotopy group is the fundamental
 group of $Y$, and that the $n$-th homotopy group is abelian for $n\ge2$ (Section 2 of
 {cite}`Hurewicz1935`). This is the point of view of {prf:ref}`thm-homotopy-group-structure`(4). In
-his second note he remarks that an equivalent definition had been given by \v{C}ech in 1932, and
-that he learned from \v{C}ech that Dehn had known the homotopy groups even earlier but had not
+his second note he remarks that an equivalent definition had been given by Čech in 1932, and
+that he learned from Čech that Dehn had known the homotopy groups even earlier but had not
 mentioned them in print (p. 521 of {cite}`Hurewicz1935b`).
 
 In the book of Hu, from 1959, the homotopy groups are defined with maps of cubes, and the $n$-th
