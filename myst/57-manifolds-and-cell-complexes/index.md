@@ -1,5 +1,5 @@
 ---
-description: "Manifolds and cell complexes, the area 57-XX of MSC2020 in ModernMath, with covering maps, the lifting of paths, homotopies, and maps, deck transformations, and relative CW complexes."
+description: "Manifolds and cell complexes, the area 57-XX of MSC2020 in ModernMath, with covering maps, the lifting of paths, homotopies, and maps, deck transformations, orientations and fundamental classes, simplicial volume, and relative CW complexes."
 ---
 
 (sec-about-manifolds-and-cell-complexes)=
@@ -10,7 +10,9 @@ Mathematics Subject Classification. Its pages treat, in the sub-area 57Mxx Gener
 topology, [covering maps](#sec-covering-maps), [the lifting of paths, homotopies, and maps](#sec-covering-lifts) through
 covering maps, with the action of the fundamental group on the fibres, and the
 [covering maps that come from group actions](#sec-deck-transformations), with deck transformations and the fundamental
-groups of orbit spaces. In the sub-area 57Qxx PL-topology they treat [relative CW complexes](#sec-relative-cw-complexes), with their
+groups of orbit spaces. In the sub-area 57Nxx Topological manifolds they treat [orientations, fundamental classes, degrees of maps, and
+connected sums](#sec-orientations-and-fundamental-classes), and the [simplicial volume](#sec-simplicial-volume) of closed manifolds.
+In the sub-area 57Qxx PL-topology they treat [relative CW complexes](#sec-relative-cw-complexes), with their
 cells, subcomplexes, and skeletons, and the attaching of cells.
 Permanent tags assigned in this area begin with ZB.
 
@@ -35,7 +37,8 @@ Homotopies of maps on CW complexes are treated [in the same area](#sec-homotopy-
 
 Poincaré constructed a simply connected covering surface with infinitely many sheets in 1883 {cite:p}`Poincare1883`. Weyl gave general
 definitions of covering surfaces in his book of 1913 on Riemann surfaces {cite:p}`Weyl1913`. CW complexes were introduced by
-J. H. C. Whitehead in 1949 {cite:p}`Whitehead1949`. Each page gives its own history.
+J. H. C. Whitehead in 1949 {cite:p}`Whitehead1949`. Brouwer defined the degree of a map between manifolds in 1911 {cite:p}`Brouwer1911`, and
+Gromov developed the theory of the simplicial volume in 1982 {cite:p}`Gromov1982`. Each page gives its own history.
 
 % formalisation-note
 
