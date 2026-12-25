@@ -89,9 +89,11 @@ $S=\sinh r$. By Theorem~\ref{thm:hyperbolic-discs} the disc is the Euclidean dis
 $S$. Its horizontal section at the height $y=C+S\sin\theta$, where $-\pi/2<\theta<\pi/2$, has the length
 $2S\cos\theta$. So the area is
 \[
+\begin{aligned}
 \int_{-\pi/2}^{\pi/2}\frac{2S^2\cos^2\theta}{(C+S\sin\theta)^2}\,d\theta
-=-2\int_{-\pi/2}^{\pi/2}\frac{S\sin\theta}{C+S\sin\theta}\,d\theta
-=-2\pi+2C\int_{-\pi/2}^{\pi/2}\frac{d\theta}{C+S\sin\theta},
+&=-2\int_{-\pi/2}^{\pi/2}\frac{S\sin\theta}{C+S\sin\theta}\,d\theta\\
+&=-2\pi+2C\int_{-\pi/2}^{\pi/2}\frac{d\theta}{C+S\sin\theta},
+\end{aligned}
 \]
 where the first equation is integration by parts. The last integral is half the integral over a full period,
 which is $2\pi/\sqrt{C^2-S^2}=2\pi$. So the area is $2\pi C-2\pi$.
@@ -183,8 +185,10 @@ we have
 \]
 and therefore
 \[
-\frac{|w|^2+1}{2\operatorname{Im}w}=\frac{p^2+1}{2p}=\cosh a,\qquad
-\frac{|w|^2-1}{2\operatorname{Im}w}=\frac{(p^2-1)(\cos^2\varphi-\sin^2\varphi)}{2p}=\sinh a\cos\gamma.
+\begin{aligned}
+\frac{|w|^2+1}{2\operatorname{Im}w}&=\frac{p^2+1}{2p}=\cosh a,\\
+\frac{|w|^2-1}{2\operatorname{Im}w}&=\frac{(p^2-1)(\cos^2\varphi-\sin^2\varphi)}{2p}=\sinh a\cos\gamma.
+\end{aligned}
 \]
 By Proposition~\ref{prop:hyperbolic-distance-formulas}(2),
 \[
@@ -236,7 +240,10 @@ By Theorem~\ref{thm:hyperbolic-law-of-cosines},
 \sinh^2a\sinh^2b\sin^2\gamma=(x^2-1)(y^2-1)-(xy-z)^2=\Delta.
 \]
 So $\Delta>0$ and $\sin\gamma=\sqrt\Delta/(\sinh a\sinh b)$. Hence
-$\sinh c/\sin\gamma=\sinh a\sinh b\sinh c/\sqrt\Delta$. This does not change when the sides are permuted, and
+\[
+\frac{\sinh c}{\sin\gamma}=\frac{\sinh a\sinh b\sinh c}{\sqrt\Delta}.
+\]
+This does not change when the sides are permuted, and
 the law of sines follows. For the second formula, Theorem~\ref{thm:hyperbolic-law-of-cosines} gives
 \[
 \cos\alpha\cos\beta+\cos\gamma=\frac{(yz-x)(xz-y)+(xy-z)(z^2-1)}{\sinh a\sinh b\sinh^2c}
@@ -356,12 +363,12 @@ smaller one of them. Hence the triangle is a closed and bounded subset of $\math
 (Proposition~\ref{prop:hyperbolic-topology}(1)).
 \end{proof}
 
-\begin{theorem}[Triangles with given sides and with given angles]\label{thm:triangle-with-given-angles}
+\begin{theorem}[Triangles with given angles]\label{thm:triangle-with-given-angles}
 \uses{def:hyperbolic-triangle, def:isometric-map}
 \source{\cite[Theorem~5.5]{Katok2010}; \cite[Section~13, Fact~3]{CannonFloydKenyonParry1997}}
 \begin{enumerate}
-\item Let $ABC$ and $A'B'C'$ be two hyperbolic triangles with $d(A,B)=d(A',B')$, $d(B,C)=d(B',C')$, and
-$d(C,A)=d(C',A')$. Then there is an isometry of the hyperbolic plane that takes $A$ to $A'$, $B$ to $B'$, and $C$ to $C'$.
+\item Let $ABC$ and $A'B'C'$ be two hyperbolic triangles whose corresponding sides have the same length:
+$d(A,B)=d(A',B')$, $d(B,C)=d(B',C')$, and $d(C,A)=d(C',A')$. Then there is an isometry of the hyperbolic plane that takes $A$ to $A'$, $B$ to $B'$, and $C$ to $C'$.
 \item Two hyperbolic triangles $ABC$ and $A'B'C'$ with the same angles at $A$ and $A'$, at $B$ and $B'$, and at $C$ and $C'$
 satisfy the conditions of (1).
 \item Let $\alpha$, $\beta$, and $\gamma$ be positive real numbers. There is a hyperbolic triangle with these angles if and only if
@@ -439,7 +446,7 @@ Cannon, Floyd, Kenyon, and Parry, together with the fact that for any three posi
 % formalisation-note
 
 The hyperbolic area is formalised in Mathlib, in the file
-\texttt{Mathlib/Analysis/Complex/UpperHalfPlane/Measure.lean} (David Loeffler), where its invariance under
+\texttt{Measure.lean} (David Loeffler) of the folder \texttt{Mathlib/Analysis/Complex/UpperHalfPlane}, where its invariance under
 $\operatorname{SL}_2(\mathbb{R})$ is an unnamed instance. Angles, triangles, and the formula for the area of a triangle are formalised in Tau Ceti,
 in the folder \texttt{TauCeti/Analysis/Complex/UpperHalfPlane} (the Tau Ceti contributors), which also treats triangles with ideal vertices
 and polygons. The laws of cosines and sines have no formalisation that ModernMath links to.

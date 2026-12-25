@@ -9,8 +9,8 @@ $2\times2$ matrices up to scalar factors.
 
 For example, the translation $z\mapsto z+1$, the dilation $z\mapsto2z$, and the
 inversion $z\mapsto-1/z$ preserve the hyperbolic distance, although the last two
-do not preserve the Euclidean one. They are the three types of isometries that
-preserve the orientation: the first has no fixed point but moves points at a large
+do not preserve the Euclidean one. They are examples of the three types of
+isometries that preserve the orientation: the first has no fixed point but moves points at a large
 height by an arbitrarily small distance, the second moves every point by at least
 $\log2$, and the third has the fixed point $i$.
 
@@ -165,6 +165,7 @@ imaginary half-line.
 \begin{proposition}[Transitivity on pairs of points]\label{prop:half-plane-transitivity}
 \uses{def:moebius-half-plane, def:hyperbolic-plane, prop:moebius-action}
 \source{\cite[Sections~2 and~3]{Katok2010}; \cite[Section~33.3]{Voight2021}}
+Let $\operatorname{SL}_2(\mathbb{R})$ act on $\mathbb{H}$ by M\"obius transformations.
 \begin{enumerate}
 \item For all $z,w\in\mathbb{H}$ there is $g\in\operatorname{SL}_2(\mathbb{R})$ with
 $gz=w$. The matrices $g\in\operatorname{SL}_2(\mathbb{R})$ with $gi=i$ are those of
@@ -198,7 +199,7 @@ Theorem~\ref{thm:moebius-isometries} we have $k_\varphi w=ie^t$ or
 $k_\varphi w=ie^{-t}$. In the second case $k_{\varphi+\pi/2}w=-1/(ie^{-t})=ie^t$.
 
 For the uniqueness it is enough, by what has been shown, to consider
-$h\in\operatorname{SL}_2(\mathbb{R})$ with $hi=i$ and $hie^t=ie^t$, where $t>0$. By (1) it has
+$h\in\operatorname{SL}_2(\mathbb{R})$ with $hi=i$ and $h(ie^t)=ie^t$, where $t>0$. By (1) it has
 the form $h=\begin{pmatrix}a&b\\-b&a\end{pmatrix}$, and with $r=e^t$ the second equation
 says that $air+b=ir(a-bir)=air+br^2$. Since $r\ne1$, it follows that $b=0$, and
 $h=1$ or $h=-1$.
@@ -219,7 +220,7 @@ form a subgroup of index two, and it is $\operatorname{PSL}_2(\mathbb{R})$.
 \end{theorem}
 
 \begin{proof}
-\uses{prop:half-plane-transitivity, prop:hyperbolic-distance-formulas, prop:moebius-action, thm:moebius-isometries}
+\uses{prop:half-plane-transitivity, prop:hyperbolic-distance-formulas, prop:moebius-action, thm:moebius-isometries, ex:moebius-half-plane}
 (1) By Proposition~\ref{prop:half-plane-transitivity}(2) there is
 $h\in\operatorname{SL}_2(\mathbb{R})$ with $hf(i)=i$ and $hf(2i)=2i$. The map
 $f_1(z)=hf(z)$ preserves distances and fixes $i$ and $2i$. Let $z=x+iy\in\mathbb{H}$
@@ -409,13 +410,12 @@ book on quaternion algebras \cite[Theorem~33.5.5]{Voight2021}.
 
 % formalisation-note
 
-The action of $\operatorname{GL}_2(\mathbb{R})$ is formalised in Mathlib, in the file
-\texttt{Mathlib/Analysis/Complex/UpperHalfPlane/MoebiusAction.lean} (Alex Kontorovich,
-Heather Macbeth, Marc Masdeu); that it preserves the distance is an unnamed instance
-in \texttt{Metric.lean} (Yury Kudryashov) in the same folder. The three types
-of matrices are in
-\texttt{Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/FinTwo.lean} (David Loeffler),
-and their fixed points in the half-plane in \texttt{FixedPoints.lean} (Yury Kudryashov). The
-group of isometries, the normal form of hyperbolic matrices, and the formulas for the
-displacement are formalised in Tau Ceti, in the folder
-\texttt{TauCeti/Analysis/Complex/UpperHalfPlane} (the Tau Ceti contributors).
+The action of $\operatorname{GL}_2(\mathbb{R})$ is formalised in Mathlib, in the files on the upper
+half-plane in the folder \texttt{Mathlib/Analysis/Complex}: the action itself in
+\texttt{MoebiusAction.lean} (Alex Kontorovich, Heather Macbeth, Marc Masdeu), and, as an unnamed
+instance, that it preserves the distance in \texttt{Metric.lean} (Yury Kudryashov). The fixed points in
+the half-plane are in \texttt{FixedPoints.lean} (Yury Kudryashov), beside the action. The three types of
+matrices are in Mathlib's linear algebra, in the file \texttt{FinTwo.lean} (David Loeffler) on
+the general linear group of $2\times2$ matrices. The group of isometries, the normal form
+of hyperbolic matrices, and the formulas for the displacement are formalised in Tau Ceti (the Tau Ceti
+contributors), in its files on the upper half-plane in the folder \texttt{TauCeti/Analysis/Complex}.

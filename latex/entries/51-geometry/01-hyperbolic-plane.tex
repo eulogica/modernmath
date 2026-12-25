@@ -64,7 +64,10 @@ Let $z,w\in\mathbb{H}$, and let $d(z,w)$ be the hyperbolic distance.
 \item We have
 \[
 \sinh\frac{d(z,w)}2=\frac{|z-w|}{2\sqrt{\operatorname{Im}z\,\operatorname{Im}w}},\qquad
-\cosh\frac{d(z,w)}2=\frac{|z-\bar w|}{2\sqrt{\operatorname{Im}z\,\operatorname{Im}w}},\qquad
+\cosh\frac{d(z,w)}2=\frac{|z-\bar w|}{2\sqrt{\operatorname{Im}z\,\operatorname{Im}w}},
+\]
+and
+\[
 \tanh\frac{d(z,w)}2=\frac{|z-w|}{|z-\bar w|}.
 \]
 \item We have
@@ -199,13 +202,13 @@ $i/2$ and $2i$, at distance $\log2$ from $i$
 (Proposition~\ref{prop:hyperbolic-vertical-distance}(1)). The hyperbolic centre
 lies below the Euclidean one.
 \item Let $a$ and $y$ be real numbers with $y>0$. Then
-$d(yi,a+yi)=2\operatorname{arsinh}(|a|/2y)$. This tends to $0$ as $y\to\infty$ and
+$d(yi,a+yi)=2\operatorname{arsinh}(|a|/(2y))$. This tends to $0$ as $y\to\infty$ and
 to infinity as $y\to0$, if $a\ne0$. For $y=1$ and $a=n\in\{1,2,\dots\}$ it is
 $2\operatorname{arsinh}(n/2)$, which differs from $2\log n$ by a bounded amount.
 \end{enumerate}
 \end{example}
 
-\begin{proposition}[Topology and completeness of the hyperbolic plane]\label{prop:hyperbolic-topology}
+\begin{proposition}[Topology and completeness]\label{prop:hyperbolic-topology}
 \uses{def:hyperbolic-plane, thm:hyperbolic-distance, def:metric-topology, def:proper-metric-space, def:cauchy-sequence}
 \source{\cite[Section~33.3 and Exercise~33.1]{Voight2021}}
 \begin{enumerate}
@@ -264,8 +267,8 @@ of the half-plane give the same topology is an exercise in Voight's book \cite[E
 % formalisation-note
 
 The statements on this page are formalised in Mathlib, in the file
-\texttt{Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean} (Yury Kudryashov),
-where the distance is defined by the formula of
+\texttt{Metric.lean} (Yury Kudryashov) of the folder
+\texttt{Mathlib/Analysis/Complex/UpperHalfPlane}, where the distance is defined by the formula of
 Definition~\ref{def:hyperbolic-plane}. That the distance induces the usual topology
 and that the hyperbolic plane is a proper metric space
 (Proposition~\ref{prop:hyperbolic-topology}) are unnamed instances in this file.

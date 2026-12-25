@@ -55,8 +55,8 @@ $$
 :::{prf:theorem} Geodesic lines
 :label: thm-hyperbolic-geodesic-lines
 
-1. For $g\in\operatorname{SL}_2(\mathbb{R})$ the map
-   $\gamma_g\colon\mathbb{R}\to\mathbb{H}$, $t\mapsto g(ie^t)$, preserves distances. Every map
+1. For $g\in\operatorname{SL}_2(\mathbb{R})$ let $\gamma_g(t)=g(ie^t)$ for
+   $t\in\mathbb{R}$. The map $\gamma_g\colon\mathbb{R}\to\mathbb{H}$ preserves distances. Every map
    $\gamma\colon\mathbb{R}\to\mathbb{H}$ that preserves distances is $\gamma_g$ for some
    $g\in\operatorname{SL}_2(\mathbb{R})$, and $g$ is unique up to its sign.
 1. Let $z,w\in\mathbb{H}$ with $z\ne w$, and let $l=d(z,w)$. There is exactly one map
@@ -227,7 +227,7 @@ the points of $[z,w]$ lie between $\operatorname{Re}z$ and $\operatorname{Re}w$,
 half-plane.
 :::
 
-:::{prf:theorem} Reflections and perpendicular bisectors
+:::{prf:theorem} Reflections and bisectors
 :label: thm-hyperbolic-reflections
 
 1. For every line $L$ of the hyperbolic plane there is exactly one isometry $\rho_L$ of $\mathbb{H}$ other than the

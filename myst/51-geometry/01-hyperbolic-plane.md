@@ -68,7 +68,10 @@ Let $z,w\in\mathbb{H}$, and let $d(z,w)$ be the hyperbolic distance.
 1. We have
    $$
    \sinh\frac{d(z,w)}2=\frac{|z-w|}{2\sqrt{\operatorname{Im}z\,\operatorname{Im}w}},\qquad
-   \cosh\frac{d(z,w)}2=\frac{|z-\bar w|}{2\sqrt{\operatorname{Im}z\,\operatorname{Im}w}},\qquad
+   \cosh\frac{d(z,w)}2=\frac{|z-\bar w|}{2\sqrt{\operatorname{Im}z\,\operatorname{Im}w}},
+   $$
+   and
+   $$
    \tanh\frac{d(z,w)}2=\frac{|z-w|}{|z-\bar w|}.
    $$
 1. We have
@@ -199,12 +202,12 @@ $\operatorname{Im}w\ge y\cosh r-y\sinh r=ye^{-r}>0$.
    ({prf:ref}`prop-hyperbolic-vertical-distance`(1)). The hyperbolic centre
    lies below the Euclidean one.
 1. Let $a$ and $y$ be real numbers with $y>0$. Then
-   $d(yi,a+yi)=2\operatorname{arsinh}(|a|/2y)$. This tends to $0$ as $y\to\infty$ and
+   $d(yi,a+yi)=2\operatorname{arsinh}(|a|/(2y))$. This tends to $0$ as $y\to\infty$ and
    to infinity as $y\to0$, if $a\ne0$. For $y=1$ and $a=n\in\{1,2,\dots\}$ it is
    $2\operatorname{arsinh}(n/2)$, which differs from $2\log n$ by a bounded amount.
 :::
 
-:::{prf:proposition} Topology and completeness of the hyperbolic plane
+:::{prf:proposition} Topology and completeness
 :label: prop-hyperbolic-topology
 
 1. The topology of the hyperbolic distance is the topology of $\mathbb{H}$ as a
@@ -260,8 +263,8 @@ of the half-plane give the same topology is an exercise in Voight's book (Exerci
 % formalisation-note
 
 The statements on this page are formalised in Mathlib, in the file
-`Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean` (Yury Kudryashov),
-where the distance is defined by the formula of
+`Metric.lean` (Yury Kudryashov) of the folder
+`Mathlib/Analysis/Complex/UpperHalfPlane`, where the distance is defined by the formula of
 {prf:ref}`def-hyperbolic-plane`. That the distance induces the usual topology
 and that the hyperbolic plane is a proper metric space
 ({prf:ref}`prop-hyperbolic-topology`) are unnamed instances in this file.

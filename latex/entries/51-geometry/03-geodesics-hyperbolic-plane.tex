@@ -53,8 +53,8 @@ $s,t\in\mathbb{R}$. For $z,w\in\mathbb{H}$ the \emph{segment} from $z$ to $w$ is
 \uses{def:hyperbolic-line, def:moebius-half-plane}
 \source{\cite[Theorem~3.1 and Corollary~3.2]{Katok2010}; \cite[Theorem~33.5.1]{Voight2021}}
 \begin{enumerate}
-\item For $g\in\operatorname{SL}_2(\mathbb{R})$ the map
-$\gamma_g\colon\mathbb{R}\to\mathbb{H}$, $t\mapsto g(ie^t)$, preserves distances. Every map
+\item For $g\in\operatorname{SL}_2(\mathbb{R})$ let $\gamma_g(t)=g(ie^t)$ for
+$t\in\mathbb{R}$. The map $\gamma_g\colon\mathbb{R}\to\mathbb{H}$ preserves distances. Every map
 $\gamma\colon\mathbb{R}\to\mathbb{H}$ that preserves distances is $\gamma_g$ for some
 $g\in\operatorname{SL}_2(\mathbb{R})$, and $g$ is unique up to its sign.
 \item Let $z,w\in\mathbb{H}$ with $z\ne w$, and let $l=d(z,w)$. There is exactly one map
@@ -201,7 +201,6 @@ lines.
 
 \begin{theorem}[Half-planes]\label{thm:hyperbolic-half-planes}
 \uses{def:hyperbolic-line, prop:hyperbolic-topology}
-\source{\cite[Section~33.5]{Voight2021}}
 Let $L$ be a line of the hyperbolic plane.
 \begin{enumerate}
 \item The complement $\mathbb{H}\setminus L$ is the union of two disjoint nonempty connected open sets $U$ and
@@ -234,7 +233,7 @@ the points of $[z,w]$ lie between $\operatorname{Re}z$ and $\operatorname{Re}w$,
 half-plane.
 \end{proof}
 
-\begin{theorem}[Reflections and perpendicular bisectors]\label{thm:hyperbolic-reflections}
+\begin{theorem}[Reflections and bisectors]\label{thm:hyperbolic-reflections}
 \uses{def:hyperbolic-line, thm:hyperbolic-half-planes, def:isometric-map}
 \source{\cite[Section~4, p.~257]{Katok2010}}
 \begin{enumerate}
