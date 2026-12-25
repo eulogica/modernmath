@@ -6315,6 +6315,30 @@
    "start": 145,
    "kind": "lemma"
   },
+  "ClosureOperator": {
+   "file": "Mathlib/Order/Closure.lean",
+   "module": "Mathlib.Order.Closure",
+   "line": 59,
+   "end": 69,
+   "start": 57,
+   "kind": "structure"
+  },
+  "ClosureOperator.Closeds": {
+   "file": "Mathlib/Order/Closure.lean",
+   "module": "Mathlib.Order.Closure",
+   "line": 142,
+   "end": 142,
+   "start": 141,
+   "kind": "abbrev"
+  },
+  "ClosureOperator.setOfPred_isClosed_eq_range_closure": {
+   "file": "Mathlib/Order/Closure.lean",
+   "module": "Mathlib.Order.Closure",
+   "line": 152,
+   "end": 153,
+   "start": 151,
+   "kind": "theorem"
+  },
   "ClusterPt": {
    "file": "Mathlib/Topology/Defs/Filter.lean",
    "module": "Mathlib.Topology.Defs.Filter",
@@ -22224,6 +22248,30 @@
    "start": 172,
    "kind": "def"
   },
+  "GaloisCoinsertion": {
+   "file": "Mathlib/Order/GaloisConnection/Defs.lean",
+   "module": "Mathlib.Order.GaloisConnection.Defs",
+   "line": 221,
+   "end": 229,
+   "start": 217,
+   "kind": "structure"
+  },
+  "GaloisConnection": {
+   "file": "Mathlib/Order/GaloisConnection/Defs.lean",
+   "module": "Mathlib.Order.GaloisConnection.Defs",
+   "line": 43,
+   "end": 44,
+   "start": 39,
+   "kind": "def"
+  },
+  "GaloisConnection.closureOperator": {
+   "file": "Mathlib/Order/Closure.lean",
+   "module": "Mathlib.Order.Closure",
+   "line": 545,
+   "end": 547,
+   "start": 542,
+   "kind": "def"
+  },
   "GaloisConnection.cof_le": {
    "file": "Mathlib/SetTheory/Cardinal/Cofinality/Basic.lean",
    "module": "Mathlib.SetTheory.Cardinal.Cofinality.Basic",
@@ -22238,6 +22286,38 @@
    "line": 73,
    "end": 75,
    "start": 72,
+   "kind": "theorem"
+  },
+  "GaloisConnection.le_u_l": {
+   "file": "Mathlib/Order/GaloisConnection/Defs.lean",
+   "module": "Mathlib.Order.GaloisConnection.Defs",
+   "line": 80,
+   "end": 81,
+   "start": 79,
+   "kind": "theorem"
+  },
+  "GaloisConnection.monotone_u": {
+   "file": "Mathlib/Order/GaloisConnection/Defs.lean",
+   "module": "Mathlib.Order.GaloisConnection.Defs",
+   "line": 84,
+   "end": 84,
+   "start": 83,
+   "kind": "theorem"
+  },
+  "GaloisInsertion": {
+   "file": "Mathlib/Order/GaloisConnection/Defs.lean",
+   "module": "Mathlib.Order.GaloisConnection.Defs",
+   "line": 207,
+   "end": 215,
+   "start": 204,
+   "kind": "structure"
+  },
+  "GaloisInsertion.l_u_eq": {
+   "file": "Mathlib/Order/GaloisConnection/Defs.lean",
+   "module": "Mathlib.Order.GaloisConnection.Defs",
+   "line": 265,
+   "end": 266,
+   "start": 264,
    "kind": "theorem"
   },
   "GenLoop": {
@@ -35449,6 +35529,22 @@
    "start": 84,
    "kind": "abbrev"
   },
+  "LowerAdjoint": {
+   "file": "Mathlib/Order/Closure.lean",
+   "module": "Mathlib.Order.Closure",
+   "line": 328,
+   "end": 332,
+   "start": 325,
+   "kind": "structure"
+  },
+  "LowerAdjoint.closureOperator": {
+   "file": "Mathlib/Order/Closure.lean",
+   "module": "Mathlib.Order.Closure",
+   "line": 381,
+   "end": 385,
+   "start": 378,
+   "kind": "def"
+  },
   "LowerHemicontinuous": {
    "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
    "module": "Mathlib.Topology.Semicontinuity.Defs",
@@ -44907,6 +45003,30 @@
    "start": 62,
    "kind": "instance"
   },
+  "OrderHom.gfp": {
+   "file": "Mathlib/Order/FixedPoints.lean",
+   "module": "Mathlib.Order.FixedPoints",
+   "line": 57,
+   "end": 59,
+   "start": 56,
+   "kind": "def"
+  },
+  "OrderHom.isFixedPt_gfp": {
+   "file": "Mathlib/Order/FixedPoints.lean",
+   "module": "Mathlib.Order.FixedPoints",
+   "line": 107,
+   "end": 108,
+   "start": 107,
+   "kind": "theorem"
+  },
+  "OrderHom.isFixedPt_lfp": {
+   "file": "Mathlib/Order/FixedPoints.lean",
+   "module": "Mathlib.Order.FixedPoints",
+   "line": 78,
+   "end": 79,
+   "start": 78,
+   "kind": "theorem"
+  },
   "OrderHom.isGreatest_gfp": {
    "file": "Mathlib/Order/FixedPoints.lean",
    "module": "Mathlib.Order.FixedPoints",
@@ -44954,6 +45074,14 @@
    "end": 295,
    "start": 293,
    "kind": "abbrev"
+  },
+  "OrderIso.to_galoisConnection": {
+   "file": "Mathlib/Order/GaloisConnection/Basic.lean",
+   "module": "Mathlib.Order.GaloisConnection.Basic",
+   "line": 219,
+   "end": 220,
+   "start": 217,
+   "kind": "lemma"
   },
   "OrderTopology": {
    "file": "Mathlib/Topology/Order/Basic.lean",
@@ -74072,6 +74200,44 @@
    "end": 229,
    "start": 228,
    "kind": "theorem"
+  },
+  "fixedPoints.completeLattice": {
+   "file": "Mathlib/Order/FixedPoints.lean",
+   "module": "Mathlib.Order.FixedPoints",
+   "line": 256,
+   "end": 269,
+   "start": 255,
+   "kind": "instance",
+   "lists": [
+    [
+     "1000",
+     "Q609612",
+     "Knaster–Tarski theorem"
+    ]
+   ]
+  },
+  "fixedPoints.gfp_eq_sInf_iterate": {
+   "file": "Mathlib/Order/FixedPoints.lean",
+   "module": "Mathlib.Order.FixedPoints",
+   "line": 285,
+   "end": 287,
+   "start": 285,
+   "kind": "theorem"
+  },
+  "fixedPoints.lfp_eq_sSup_iterate": {
+   "file": "Mathlib/Order/FixedPoints.lean",
+   "module": "Mathlib.Order.FixedPoints",
+   "line": 275,
+   "end": 283,
+   "start": 273,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q3527263",
+     "Kleene fixed-point theorem"
+    ]
+   ]
   },
   "fkg": {
    "file": "Mathlib/Combinatorics/SetFamily/FourFunctions.lean",

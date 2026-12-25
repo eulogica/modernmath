@@ -127,6 +127,9 @@ stem	primary	secondary	note
 05-combinatorics/48-edge-cuts-and-bonds	05C40	05B35	the cocircuits of the cycle matroid (05B35)
 05-combinatorics/49-hypergraphs	05C65		
 06-order/08-incidence-algebras	06A07	06A11 05A19 11A25	an algebra of functions on a partially ordered set (06A11); the principle of inclusion and exclusion (05A19); Möbius inversion for the divisors of an integer (11A25)
+06-order/10-galois-connections	06A15		Galois connections between partial orders
+06-order/11-closure-operators	06A15		closure operators on a partial order
+06-order/12-fixed-points	06B23	06A15	fixed points of a monotone map on a complete lattice
 06-order/01-partially-ordered-groups	06F15	20F60	
 06-order/02-bi-orderable-groups	06F15	20F60	
 06-order/09-chehata-group	06F15	20F60 20E32	

@@ -11559,6 +11559,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ClosureOperator",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Closure.lean",
+  "kind": "structure",
+  "line": 59,
+  "labels": [
+   "def:closure-operator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ClosureOperator.Closeds",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Closure.lean",
+  "kind": "abbrev",
+  "line": 142,
+  "labels": [
+   "def:closed-elements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ClosureOperator.setOfPred_isClosed_eq_range_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Closure.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "prop:closed-elements-range"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ClusterPt",
   "source": "mathlib",
   "file": "Mathlib/Topology/Defs/Filter.lean",
@@ -37159,6 +37198,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "GaloisCoinsertion",
+  "source": "mathlib",
+  "file": "Mathlib/Order/GaloisConnection/Defs.lean",
+  "kind": "structure",
+  "line": 221,
+  "labels": [
+   "def:galois-coinsertion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GaloisConnection",
+  "source": "mathlib",
+  "file": "Mathlib/Order/GaloisConnection/Defs.lean",
+  "kind": "def",
+  "line": 43,
+  "labels": [
+   "def:galois-connection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GaloisConnection.closureOperator",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Closure.lean",
+  "kind": "def",
+  "line": 545,
+  "labels": [
+   "thm:galois-connection-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "GaloisConnection.cof_le",
   "source": "mathlib",
   "file": "Mathlib/SetTheory/Cardinal/Cofinality/Basic.lean",
@@ -37179,6 +37257,58 @@
   "line": 73,
   "labels": [
    "prop:heyting-adjunction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GaloisConnection.le_u_l",
+  "source": "mathlib",
+  "file": "Mathlib/Order/GaloisConnection/Defs.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "prop:galois-connection-inequalities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GaloisConnection.monotone_u",
+  "source": "mathlib",
+  "file": "Mathlib/Order/GaloisConnection/Defs.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "prop:galois-connection-inequalities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GaloisInsertion",
+  "source": "mathlib",
+  "file": "Mathlib/Order/GaloisConnection/Defs.lean",
+  "kind": "structure",
+  "line": 207,
+  "labels": [
+   "def:galois-insertion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GaloisInsertion.l_u_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Order/GaloisConnection/Defs.lean",
+  "kind": "theorem",
+  "line": 265,
+  "labels": [
+   "def:galois-insertion"
   ],
   "sha256": null,
   "group": 2,
@@ -58477,6 +58607,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LowerAdjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Closure.lean",
+  "kind": "structure",
+  "line": 328,
+  "labels": [
+   "thm:lower-adjoint-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LowerAdjoint.closureOperator",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Closure.lean",
+  "kind": "def",
+  "line": 381,
+  "labels": [
+   "thm:lower-adjoint-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LowerHemicontinuous",
   "source": "mathlib",
   "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
@@ -73669,12 +73825,52 @@
   "review": "Mathlib"
  },
  {
+  "decl": "OrderHom.gfp",
+  "source": "mathlib",
+  "file": "Mathlib/Order/FixedPoints.lean",
+  "kind": "def",
+  "line": 57,
+  "labels": [
+   "def:greatest-fixed-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrderHom.isFixedPt_gfp",
+  "source": "mathlib",
+  "file": "Mathlib/Order/FixedPoints.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "def:greatest-fixed-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrderHom.isFixedPt_lfp",
+  "source": "mathlib",
+  "file": "Mathlib/Order/FixedPoints.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "def:least-fixed-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "OrderHom.isGreatest_gfp",
   "source": "mathlib",
   "file": "Mathlib/Order/FixedPoints.lean",
   "kind": "theorem",
   "line": 123,
   "labels": [
+   "def:greatest-fixed-point",
    "thm:fixed-points-iteration"
   ],
   "sha256": null,
@@ -73688,6 +73884,7 @@
   "kind": "theorem",
   "line": 89,
   "labels": [
+   "def:least-fixed-point",
    "thm:fixed-points-iteration"
   ],
   "sha256": null,
@@ -73701,6 +73898,7 @@
   "kind": "def",
   "line": 52,
   "labels": [
+   "def:least-fixed-point",
    "thm:fixed-points-iteration"
   ],
   "sha256": null,
@@ -73741,6 +73939,19 @@
   "line": 294,
   "labels": [
    "prop:monotone-dense-image"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrderIso.to_galoisConnection",
+  "source": "mathlib",
+  "file": "Mathlib/Order/GaloisConnection/Basic.lean",
+  "kind": "lemma",
+  "line": 219,
+  "labels": [
+   "prop:order-iso-galois"
   ],
   "sha256": null,
   "group": 2,
@@ -120951,6 +121162,45 @@
   "line": 228,
   "labels": [
    "ex:finite-orthonormal-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "fixedPoints.completeLattice",
+  "source": "mathlib",
+  "file": "Mathlib/Order/FixedPoints.lean",
+  "kind": "instance",
+  "line": 256,
+  "labels": [
+   "thm:knaster-tarski"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "fixedPoints.gfp_eq_sInf_iterate",
+  "source": "mathlib",
+  "file": "Mathlib/Order/FixedPoints.lean",
+  "kind": "theorem",
+  "line": 285,
+  "labels": [
+   "cor:greatest-fixed-point-iterates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "fixedPoints.lfp_eq_sSup_iterate",
+  "source": "mathlib",
+  "file": "Mathlib/Order/FixedPoints.lean",
+  "kind": "theorem",
+  "line": 275,
+  "labels": [
+   "thm:kleene-fixed-point"
   ],
   "sha256": null,
   "group": 2,

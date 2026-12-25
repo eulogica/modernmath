@@ -107,12 +107,14 @@ def:galois-connection:
     checked: 2026-12-25
 
 prop:galois-connection-inequalities:
-  - decl: [GaloisConnection.monotone_l, GaloisConnection.monotone_u, GaloisConnection.le_u_l, GaloisConnection.l_u_le]
+  - decl: [GaloisConnection.monotone_u, GaloisConnection.le_u_l]
     match: same
     note: >-
-      The orders are preorders in Lean and partial orders on the page. The first two declarations
-      are monotonicity of the two maps; monotone_l is the dual of the written monotone_u. The unit
-      is le_u_l, and the counit is l_u_le, the dual of le_u_l.
+      The orders are preorders in Lean and partial orders on the page. The declarations
+      written in the source are monotone_u, monotonicity of the upper adjoint, and le_u_l,
+      the unit. The attribute to_dual on monotone_u generates monotone_l, monotonicity of
+      the lower adjoint, and the attribute to_dual l_u_le on le_u_l generates the counit
+      l_u_le. Those generated names are not separate source declarations.
     checked: 2026-12-25
 
 def:galois-insertion:
