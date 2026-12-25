@@ -3617,6 +3617,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "BesselPotentialSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/FunctionalSpaces/BesselPotentialSpace.lean",
+  "kind": "structure",
+  "line": 47,
+  "labels": [
+   "def:bessel-potential-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BesselPotentialSpace.norm_fourier_toLp_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/FunctionalSpaces/BesselPotentialSpace.lean",
+  "kind": "theorem",
+  "line": 276,
+  "labels": [
+   "thm:bessel-potential-fourier"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BesselPotentialSpace.toLpₗᵢ",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/FunctionalSpaces/BesselPotentialSpace.lean",
+  "kind": "def",
+  "line": 250,
+  "labels": [
+   "prop:bessel-potential-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "BinaryTree",
   "source": "mathlib",
   "file": "Mathlib/Data/Tree/Basic.lean",
@@ -13342,6 +13381,19 @@
   "line": 517,
   "labels": [
    "prop:coincidence-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Continuous.fourierInv_fourier_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Fourier/Inversion.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [
+   "thm:fourier-inversion"
   ],
   "sha256": null,
   "group": 2,
@@ -33757,6 +33809,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "FourierTransform.fourierCLE",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Fourier/Notation.lean",
+  "kind": "def",
+  "line": 257,
+  "labels": [
+   "thm:fourier-inversion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "FrechetUrysohnSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/Defs/Sequences.lean",
@@ -33933,6 +33998,32 @@
   "line": 41,
   "labels": [
    "prop:fixed-support"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.HasTemperateGrowth",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/TemperateGrowth.lean",
+  "kind": "def",
+  "line": 38,
+  "labels": [
+   "def:schwartz-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.HasTemperateGrowth.toTemperedDistribution",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+  "kind": "def",
+  "line": 99,
+  "labels": [
+   "prop:functions-tempered-distributions"
   ],
   "sha256": null,
   "group": 2,
@@ -59119,6 +59210,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Integrable.fourierInv_fourier_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Fourier/Inversion.lean",
+  "kind": "theorem",
+  "line": 166,
+  "labels": [
+   "thm:fourier-inversion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.IsZeroOneMeasure",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Measure/Typeclasses/ZeroOne.lean",
@@ -59171,6 +59275,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.Lp.fourierTransformₗᵢ",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Fourier/LpSpace.lean",
+  "kind": "def",
+  "line": 49,
+  "labels": [
+   "thm:fourier-plancherel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Lp.fourier_toTemperedDistribution_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Fourier/LpSpace.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "thm:fourier-tempered"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Lp.inner_fourier_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Fourier/LpSpace.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "thm:fourier-plancherel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.Lp.instCompleteSpace",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Function/LpSpace/Complete.lean",
@@ -59178,6 +59321,71 @@
   "line": 387,
   "labels": [
    "ex:hilbert-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Lp.ker_toTemperedDistributionCLM_eq_bot",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+  "kind": "theorem",
+  "line": 216,
+  "labels": [
+   "prop:functions-tempered-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Lp.norm_fourier_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Fourier/LpSpace.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "thm:fourier-plancherel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Lp.toTemperedDistribution",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+  "kind": "def",
+  "line": 161,
+  "labels": [
+   "prop:functions-tempered-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Lp.toTemperedDistributionCLM",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+  "kind": "def",
+  "line": 196,
+  "labels": [
+   "prop:functions-tempered-distributions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.Lp.toTemperedDistribution_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "prop:functions-tempered-distributions"
   ],
   "sha256": null,
   "group": 2,
@@ -81715,6 +81923,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.Lp.fourierTransformCLM",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Fourier/FourierTransform.lean",
+  "kind": "def",
+  "line": 536,
+  "labels": [
+   "def:fourier-transform"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.ball_eq_Ioo",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
@@ -81858,6 +82079,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.fourier_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Fourier/FourierTransform.lean",
+  "kind": "lemma",
+  "line": 434,
+  "labels": [
+   "def:fourier-transform"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.fourier_mul_convolution_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Fourier/Convolution.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "prop:fourier-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.fromBinary",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/HausdorffAlexandroff.lean",
@@ -81910,6 +82157,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.instFourierTransform",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Fourier/FourierTransform.lean",
+  "kind": "instance",
+  "line": 428,
+  "labels": [
+   "def:fourier-transform"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.instIsOrderBornology",
   "source": "mathlib",
   "file": "Mathlib/Topology/Bornology/Real.lean",
@@ -81956,6 +82216,19 @@
   "line": 34,
   "labels": [
    "prop:rationals-irrationals-dense"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.norm_fourier_le_integral_norm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Fourier/FourierTransform.lean",
+  "kind": "theorem",
+  "line": 441,
+  "labels": [
+   "prop:fourier-rules"
   ],
   "sha256": null,
   "group": 2,
@@ -82698,6 +82971,175 @@
   "line": 717,
   "labels": [
    "prop:relation-closures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SchwartzMap",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean",
+  "kind": "structure",
+  "line": 75,
+  "labels": [
+   "def:schwartz-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SchwartzMap.denseRange_toLpCLM",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 1405,
+  "labels": [
+   "prop:schwartz-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SchwartzMap.dense_hasCompactSupport",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/SchwartzSpace/CompactSupport.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "prop:schwartz-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SchwartzMap.fderivCLM",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/SchwartzSpace/Deriv.lean",
+  "kind": "def",
+  "line": 88,
+  "labels": [
+   "prop:schwartz-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SchwartzMap.fourierTransformCLM",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/SchwartzSpace/Fourier.lean",
+  "kind": "def",
+  "line": 53,
+  "labels": [
+   "prop:fourier-schwartz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SchwartzMap.fourier_lineDerivOp_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/SchwartzSpace/Fourier.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "prop:fourier-schwartz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SchwartzMap.instFourierInvPair",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/SchwartzSpace/Fourier.lean",
+  "kind": "instance",
+  "line": 139,
+  "labels": [
+   "thm:fourier-inversion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SchwartzMap.instFourierPair",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/SchwartzSpace/Fourier.lean",
+  "kind": "instance",
+  "line": 132,
+  "labels": [
+   "thm:fourier-inversion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SchwartzMap.lineDerivOp_fourier_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/SchwartzSpace/Fourier.lean",
+  "kind": "theorem",
+  "line": 186,
+  "labels": [
+   "prop:fourier-schwartz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SchwartzMap.memSobolev",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/Sobolev.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "prop:bessel-potential-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SchwartzMap.smulLeftCLM",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean",
+  "kind": "def",
+  "line": 738,
+  "labels": [
+   "prop:schwartz-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SchwartzMap.smulLeftCLM_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 743,
+  "labels": [
+   "prop:schwartz-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SchwartzMap.toLpCLM",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean",
+  "kind": "def",
+  "line": 1388,
+  "labels": [
+   "prop:schwartz-space"
   ],
   "sha256": null,
   "group": 2,
@@ -93249,6 +93691,383 @@
   "line": 134,
   "labels": [
    "prop:perfectly-normal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TemperedDistribution",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+  "kind": "abbrev",
+  "line": 54,
+  "labels": [
+   "def:tempered-distribution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TemperedDistribution.MemSobolev",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/Sobolev.lean",
+  "kind": "def",
+  "line": 153,
+  "labels": [
+   "def:bessel-potential-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TemperedDistribution.MemSobolev.lineDerivOp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/Sobolev.lean",
+  "kind": "theorem",
+  "line": 320,
+  "labels": [
+   "prop:bessel-potential-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TemperedDistribution.besselPotential",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/Sobolev.lean",
+  "kind": "def",
+  "line": 73,
+  "labels": [
+   "def:bessel-potential-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TemperedDistribution.besselPotential_besselPotential_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/Sobolev.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "prop:bessel-potential-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TemperedDistribution.delta",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+  "kind": "def",
+  "line": 578,
+  "labels": [
+   "ex:fourier-delta"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TemperedDistribution.delta_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+  "kind": "theorem",
+  "line": 583,
+  "labels": [
+   "ex:fourier-delta"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TemperedDistribution.fourierInv_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+  "kind": "theorem",
+  "line": 498,
+  "labels": [
+   "def:tempered-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TemperedDistribution.fourierMultiplierCLM",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/FourierMultiplier.lean",
+  "kind": "def",
+  "line": 144,
+  "labels": [
+   "def:fourier-multiplier"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TemperedDistribution.fourierMultiplierCLM_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/FourierMultiplier.lean",
+  "kind": "theorem",
+  "line": 147,
+  "labels": [
+   "def:fourier-multiplier"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TemperedDistribution.fourierMultiplierCLM_apply_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/FourierMultiplier.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "prop:fourier-multipliers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TemperedDistribution.fourierMultiplierCLM_const",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/FourierMultiplier.lean",
+  "kind": "theorem",
+  "line": 157,
+  "labels": [
+   "prop:fourier-multipliers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TemperedDistribution.fourierMultiplierCLM_fourierMultiplierCLM_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/FourierMultiplier.lean",
+  "kind": "theorem",
+  "line": 162,
+  "labels": [
+   "prop:fourier-multipliers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TemperedDistribution.fourierMultiplierCLM_toTemperedDistributionCLM_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/FourierMultiplier.lean",
+  "kind": "theorem",
+  "line": 191,
+  "labels": [
+   "prop:fourier-multipliers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TemperedDistribution.fourier_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+  "kind": "theorem",
+  "line": 483,
+  "labels": [
+   "def:tempered-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TemperedDistribution.fourier_delta_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+  "kind": "theorem",
+  "line": 604,
+  "labels": [
+   "ex:fourier-delta"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TemperedDistribution.fourier_lineDerivOp_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+  "kind": "theorem",
+  "line": 545,
+  "labels": [
+   "thm:fourier-tempered"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TemperedDistribution.instContinuousFourier",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+  "kind": "instance",
+  "line": 479,
+  "labels": [
+   "thm:fourier-tempered"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TemperedDistribution.instContinuousFourierInv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+  "kind": "instance",
+  "line": 494,
+  "labels": [
+   "thm:fourier-tempered"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TemperedDistribution.instFourierPair",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+  "kind": "instance",
+  "line": 500,
+  "labels": [
+   "thm:fourier-tempered"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TemperedDistribution.instFourierPairInv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+  "kind": "instance",
+  "line": 503,
+  "labels": [
+   "thm:fourier-tempered"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TemperedDistribution.lineDerivOp_apply_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+  "kind": "theorem",
+  "line": 368,
+  "labels": [
+   "def:tempered-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TemperedDistribution.lineDerivOp_fourier_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+  "kind": "theorem",
+  "line": 537,
+  "labels": [
+   "thm:fourier-tempered"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TemperedDistribution.lineDeriv_eq_fourierMultiplierCLM",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/FourierMultiplier.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "prop:fourier-multipliers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TemperedDistribution.memSobolev_besselPotential_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/Sobolev.lean",
+  "kind": "theorem",
+  "line": 200,
+  "labels": [
+   "prop:bessel-potential-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TemperedDistribution.memSobolev_iff_exists_smulLeftCLM_fourier",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/Sobolev.lean",
+  "kind": "theorem",
+  "line": 222,
+  "labels": [
+   "thm:bessel-potential-fourier"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TemperedDistribution.memSobolev_zero_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/Sobolev.lean",
+  "kind": "theorem",
+  "line": 157,
+  "labels": [
+   "prop:bessel-potential-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TemperedDistribution.smulLeftCLM",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+  "kind": "def",
+  "line": 249,
+  "labels": [
+   "def:tempered-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TemperedDistribution.smulLeftCLM_apply_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/TemperedDistribution.lean",
+  "kind": "theorem",
+  "line": 253,
+  "labels": [
+   "def:tempered-operations"
   ],
   "sha256": null,
   "group": 2,
@@ -105097,6 +105916,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "VectorFourier.fourierIntegral_comp_add_right",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Fourier/FourierTransform.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "prop:fourier-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "VectorFourier.fourierIntegral_continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Fourier/FourierTransform.lean",
+  "kind": "theorem",
+  "line": 162,
+  "labels": [
+   "prop:fourier-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "VectorFourier.integral_fourierIntegral_smul_eq_flip",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Fourier/FourierTransform.lean",
+  "kind": "theorem",
+  "line": 241,
+  "labels": [
+   "prop:fourier-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "VectorPrebundle",
   "source": "mathlib",
   "file": "Mathlib/Topology/VectorBundle/Basic.lean",
@@ -113865,6 +114723,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "fourier_gaussian_innerProductSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gaussian/FourierTransform.lean",
+  "kind": "theorem",
+  "line": 352,
+  "labels": [
+   "lem:fourier-gaussian"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "frontier",
   "source": "mathlib",
   "file": "Mathlib/Topology/Defs/Basic.lean",
@@ -122492,6 +123363,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "schwartzSeminormFamily",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean",
+  "kind": "def",
+  "line": 455,
+  "labels": [
+   "def:schwartz-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "schwartz_withSeminorms",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 507,
+  "labels": [
+   "def:schwartz-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "secondCountable_of_proper",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/ProperSpace.lean",
@@ -124186,6 +125083,19 @@
   "line": 1249,
   "labels": [
    "prop:metric-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "tendsto_integral_exp_inner_smul_cocompact",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Fourier/RiemannLebesgueLemma.lean",
+  "kind": "theorem",
+  "line": 179,
+  "labels": [
+   "prop:fourier-rules"
   ],
   "sha256": null,
   "group": 2,
@@ -125891,6 +126801,240 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "BesselPotentialSpace.coeFn_toLp_inclusion_ae_eq_convolution",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Inclusion.lean",
+  "kind": "theorem",
+  "line": 490,
+  "labels": [
+   "cor:bessel-potential-inclusions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "BesselPotentialSpace.continuous_toDistr",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Inclusion.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "prop:bessel-potential-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "BesselPotentialSpace.dualEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Duality.lean",
+  "kind": "def",
+  "line": 298,
+  "labels": [
+   "thm:bessel-potential-duality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "BesselPotentialSpace.dualEquiv_apply_eq_integral",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Duality.lean",
+  "kind": "theorem",
+  "line": 312,
+  "labels": [
+   "thm:bessel-potential-duality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "BesselPotentialSpace.inclusion",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Inclusion.lean",
+  "kind": "def",
+  "line": 201,
+  "labels": [
+   "cor:bessel-potential-inclusions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "BesselPotentialSpace.inclusionLp",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Inclusion.lean",
+  "kind": "def",
+  "line": 235,
+  "labels": [
+   "cor:bessel-potential-inclusions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "BesselPotentialSpace.isCompactOperator_inclusion_comp_smulLeftCLM",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Rellich/Basic.lean",
+  "kind": "theorem",
+  "line": 341,
+  "labels": [
+   "thm:bessel-potential-rellich"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "BesselPotentialSpace.isCompact_closure_image_inclusion_of_smulLeftCLM_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Rellich/Basic.lean",
+  "kind": "theorem",
+  "line": 361,
+  "labels": [
+   "thm:bessel-potential-rellich"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "BesselPotentialSpace.norm_inclusionLp_apply_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Inclusion.lean",
+  "kind": "theorem",
+  "line": 514,
+  "labels": [
+   "cor:bessel-potential-inclusions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "BesselPotentialSpace.norm_inclusion_apply_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Inclusion.lean",
+  "kind": "theorem",
+  "line": 500,
+  "labels": [
+   "cor:bessel-potential-inclusions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "BesselPotentialSpace.norm_lineDerivCLM_apply_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/LineDeriv.lean",
+  "kind": "theorem",
+  "line": 184,
+  "labels": [
+   "prop:bessel-potential-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "BesselPotentialSpace.norm_smulLeftCLM_apply_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Multiplication.lean",
+  "kind": "theorem",
+  "line": 399,
+  "labels": [
+   "prop:bessel-potential-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "BesselPotentialSpace.norm_toDistr_apply_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Duality.lean",
+  "kind": "theorem",
+  "line": 227,
+  "labels": [
+   "thm:bessel-potential-duality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "BesselPotentialSpace.not_isCompactOperator_inclusion",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Rellich/Basic.lean",
+  "kind": "theorem",
+  "line": 506,
+  "labels": [
+   "thm:bessel-potential-rellich"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "BesselPotentialSpace.smulLeftCLM",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Multiplication.lean",
+  "kind": "def",
+  "line": 369,
+  "labels": [
+   "prop:bessel-potential-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "BesselPotentialSpace.sobolevEmbedding",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/SobolevEmbedding.lean",
+  "kind": "def",
+  "line": 204,
+  "labels": [
+   "thm:bessel-potential-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "BesselPotentialSpace.toDistr_apply_eq_besselPotentialPairing_left",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Duality.lean",
+  "kind": "theorem",
+  "line": 216,
+  "labels": [
+   "thm:bessel-potential-duality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "BesselPotentialSpace.toDistr_smulLeftCLM",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Multiplication.lean",
+  "kind": "theorem",
+  "line": 386,
+  "labels": [
+   "prop:bessel-potential-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Bornology.IsBounded.hasBoundedSublevelsOn",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Variational/BoundedSublevels.lean",
@@ -126541,6 +127685,72 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "MeasureTheory.Integrable.coeFn_fourier_toLp",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fourier/LpSpace.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "thm:fourier-plancherel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Lp.memSobolev_natCast_iff_exists_wkp_value_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Basic.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "thm:bessel-potential-fourier",
+   "thm:bessel-potential-integer-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.Lp.norm_fourierMultiplierCLM_toLp_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Fourier/L2Multiplier/Basic.lean",
+  "kind": "theorem",
+  "line": 194,
+  "labels": [
+   "prop:fourier-multipliers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.MemLp.ae_convolutionExistsAt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convolution/Young.lean",
+  "kind": "theorem",
+  "line": 444,
+  "labels": [
+   "prop:young-convolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.MemLp.memLp_convolution",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convolution/Young.lean",
+  "kind": "theorem",
+  "line": 436,
+  "labels": [
+   "prop:young-convolution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MeasureTheory.analyticSet_setOf_orbitRel",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Constructions/Polish/Analytic.lean",
@@ -126548,6 +127758,19 @@
   "line": 225,
   "labels": [
    "prop:orbit-er-analytic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "MeasureTheory.eLpNorm_convolution_le_of_inv_add_inv_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Convolution/Young.lean",
+  "kind": "theorem",
+  "line": 404,
+  "labels": [
+   "prop:young-convolution"
   ],
   "sha256": null,
   "group": 2,
@@ -126639,6 +127862,32 @@
   "line": 86,
   "labels": [
    "thm:convex-weakly-lsc"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SchwartzMap.denseRange_toBesselPotentialSpaceCLM",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Schwartz.lean",
+  "kind": "theorem",
+  "line": 221,
+  "labels": [
+   "prop:bessel-potential-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "SchwartzMap.exists_norm_toBesselPotentialSpaceCLM_le_of_lt",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/SobolevEmbedding.lean",
+  "kind": "theorem",
+  "line": 260,
+  "labels": [
+   "thm:bessel-potential-embedding"
   ],
   "sha256": null,
   "group": 2,
@@ -127213,6 +128462,58 @@
   "line": 52,
   "labels": [
    "thm:fredholm-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FractionalSobolev",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/Fractional/Basic.lean",
+  "kind": "abbrev",
+  "line": 287,
+  "labels": [
+   "def:fractional-sobolev-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FractionalSobolev.mem_range_toLp_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/Fractional/Basic.lean",
+  "kind": "theorem",
+  "line": 354,
+  "labels": [
+   "def:fractional-sobolev-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FractionalSobolev.norm_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/Fractional/Basic.lean",
+  "kind": "theorem",
+  "line": 364,
+  "labels": [
+   "def:fractional-sobolev-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FractionalSobolev.toLp",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/Fractional/Basic.lean",
+  "kind": "def",
+  "line": 299,
+  "labels": [
+   "def:fractional-sobolev-space"
   ],
   "sha256": null,
   "group": 2,
@@ -129738,6 +131039,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Wkp.exists_norm_le_mul_norm_toBesselPotentialSpace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/NormEquivalence/Basic.lean",
+  "kind": "theorem",
+  "line": 320,
+  "labels": [
+   "thm:bessel-potential-integer-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Wkp.exists_norm_lowerOrder_le_of_isLipschitzDomainWith_image",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Wkp/Ehrling.lean",
@@ -129985,6 +131299,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Wkp.norm_le_two_mul_pi_pow_mul_norm_toBesselPotentialSpace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Plancherel.lean",
+  "kind": "theorem",
+  "line": 211,
+  "labels": [
+   "thm:bessel-potential-fourier"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Wkp.norm_lineDerivL_le",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/Wkp/LineDeriv/Basic.lean",
@@ -129992,6 +131319,19 @@
   "line": 1055,
   "labels": [
    "prop:sobolev-higher-order-recursion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Wkp.norm_toBesselPotentialSpace_le_sqrt_pow_mul_norm",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Plancherel.lean",
+  "kind": "theorem",
+  "line": 200,
+  "labels": [
+   "thm:bessel-potential-fourier"
   ],
   "sha256": null,
   "group": 2,
@@ -130070,6 +131410,19 @@
   "line": 331,
   "labels": [
    "thm:critical-embedding-order-n"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Wkp.toBesselPotentialSpace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/NormEquivalence/Basic.lean",
+  "kind": "def",
+  "line": 157,
+  "labels": [
+   "thm:bessel-potential-integer-order"
   ],
   "sha256": null,
   "group": 2,
@@ -130239,6 +131592,45 @@
   "line": 189,
   "labels": [
    "thm:borel-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.besselKernel",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Kernel.lean",
+  "kind": "def",
+  "line": 79,
+  "labels": [
+   "thm:bessel-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.besselKernel_le_mul_norm_rpow",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Kernel.lean",
+  "kind": "theorem",
+  "line": 252,
+  "labels": [
+   "thm:bessel-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.besselKernel_nonneg",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Kernel.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "thm:bessel-kernel"
   ],
   "sha256": null,
   "group": 2,
@@ -130505,6 +131897,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_memSobolev_one_one_and_not_exists_wkp_value_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/NormEquivalence/ExponentOne.lean",
+  "kind": "theorem",
+  "line": 190,
+  "labels": [
+   "rem:bessel-potential-exponents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_memSobolev_one_top_and_not_exists_wkp_value_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/NormEquivalence/Infinity.lean",
+  "kind": "theorem",
+  "line": 253,
+  "labels": [
+   "rem:bessel-potential-exponents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_subseq_tendsto_toWeakSpace_isMinOn_of_seqLowerSemicontinuousOn",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Variational/MinimizingSequence.lean",
@@ -130539,6 +131957,19 @@
   "line": 348,
   "labels": [
    "ex:log-log-sobolev"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.fourier_besselKernel",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Kernel.lean",
+  "kind": "theorem",
+  "line": 159,
+  "labels": [
+   "thm:bessel-kernel"
   ],
   "sha256": null,
   "group": 2,
@@ -130669,6 +132100,32 @@
   "line": 63,
   "labels": [
    "cor:separating-dual"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.integrable_besselKernel",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Kernel.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "thm:bessel-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.integral_besselKernel",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Kernel.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "thm:bessel-kernel"
   ],
   "sha256": null,
   "group": 2,
@@ -130851,6 +132308,19 @@
   "line": 280,
   "labels": [
    "ex:log-bmo"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.memLp_besselKernel",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Kernel.lean",
+  "kind": "theorem",
+  "line": 293,
+  "labels": [
+   "thm:bessel-kernel"
   ],
   "sha256": null,
   "group": 2,
@@ -131143,6 +132613,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.slobodeckijEnergy",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/Fractional/Basic.lean",
+  "kind": "def",
+  "line": 91,
+  "labels": [
+   "def:fractional-sobolev-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.slobodeckijEnergy_eq_lintegral_eLpNorm_rpow",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/Fractional/Basic.lean",
+  "kind": "theorem",
+  "line": 184,
+  "labels": [
+   "prop:fractional-sobolev-comparison"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.tendsto_logLogInterior",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/Local/LogLogExample.lean",
@@ -131319,6 +132815,136 @@
   "line": 139,
   "labels": [
    "prop:sobolev-zero-higher-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TemperedDistribution.MemSobolev.exists_contDiff_ae_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Embedding.lean",
+  "kind": "theorem",
+  "line": 468,
+  "labels": [
+   "thm:bessel-potential-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TemperedDistribution.MemSobolev.exists_zeroAtInftyContinuousMap_ae_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Embedding.lean",
+  "kind": "theorem",
+  "line": 156,
+  "labels": [
+   "thm:bessel-potential-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TemperedDistribution.MemSobolev.mul",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Algebra.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "thm:bessel-potential-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TemperedDistribution.MemSobolev.of_add_of_inv_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/SobolevEmbedding.lean",
+  "kind": "theorem",
+  "line": 181,
+  "labels": [
+   "thm:bessel-potential-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TemperedDistribution.MemSobolev.tendsto_iteratedFDeriv_cocompact_of_ae_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Embedding.lean",
+  "kind": "theorem",
+  "line": 515,
+  "labels": [
+   "thm:bessel-potential-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TemperedDistribution.exists_besselPotential_neg_eq_and_norm_le_norm",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Inclusion.lean",
+  "kind": "theorem",
+  "line": 436,
+  "labels": [
+   "thm:bessel-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TemperedDistribution.exists_fourierMultiplierCLM_toTemperedDistribution_eq_of_eLpNorm_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Distribution/TemperedDistribution/Convolution.lean",
+  "kind": "theorem",
+  "line": 188,
+  "labels": [
+   "prop:fourier-multipliers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TemperedDistribution.exists_norm_iteratedFDeriv_le_mul_norm_toBesselPotentialSpace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Embedding.lean",
+  "kind": "theorem",
+  "line": 527,
+  "labels": [
+   "thm:bessel-potential-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TemperedDistribution.exists_norm_toBesselPotentialSpace_mul_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Algebra.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [
+   "thm:bessel-potential-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TemperedDistribution.memSobolev_neg_of_norm_le",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Sobolev/BesselPotential/Duality.lean",
+  "kind": "theorem",
+  "line": 335,
+  "labels": [
+   "thm:bessel-potential-duality"
   ],
   "sha256": null,
   "group": 2,

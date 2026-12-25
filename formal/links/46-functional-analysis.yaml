@@ -4046,3 +4046,304 @@ thm:polynomial-approximation-sobolev:
       ratio of the diameter to the radius of the ball, and with averaged
       Taylor polynomials: an inequality like that of item (1), and item (3).
     checked: 2026-12-25
+
+def:fractional-sobolev-space:
+  - decl: [TauCeti.slobodeckijEnergy, TauCeti.FractionalSobolev, TauCeti.FractionalSobolev.toLp, TauCeti.FractionalSobolev.mem_range_toLp_iff, TauCeti.FractionalSobolev.norm_eq]
+    source: tauceti
+    match: definition
+    note: >-
+      For functions with values in a normed space and any measure on a real
+      normed space, such as Lebesgue measure on Ω. The space is the set of the
+      pairs of a function u in Lᵖ and its difference field u(x) − u(y), and
+      the next declarations identify it with the functions of finite energy.
+      The norm is ‖u‖ₚ + [u]ₛ,ₚ, which is equivalent to that of the page.
+    checked: 2026-12-25
+
+prop:fractional-sobolev-comparison:
+  - decl: [TauCeti.slobodeckijEnergy_eq_lintegral_eLpNorm_rpow]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1), for a measure that is invariant under translations.
+    checked: 2026-12-25
+
+def:fourier-transform:
+  - decl: [Real.instFourierTransform, Real.fourier_eq, Real.Lp.fourierTransformCLM]
+    match: definition
+    note: >-
+      The Fourier transform of f is ∫ exp(−2πi⟨v, w⟩) f(v) dv there, without a
+      factor before the integral. So its value at w is (2π)ⁿᐟ² times the value
+      of the Fourier transform of the page at 2πw.
+    checked: 2026-12-25
+
+prop:young-convolution:
+  - decl: [MeasureTheory.eLpNorm_convolution_le_of_inv_add_inv_eq, MeasureTheory.MemLp.memLp_convolution, MeasureTheory.MemLp.ae_convolutionExistsAt]
+    source: tauceti
+    match: general
+    note: >-
+      For vector-valued functions on a commutative group with an invariant
+      measure and for any continuous bilinear map in the place of the product.
+      The exponents p and r are exchanged there.
+    checked: 2026-12-25
+
+prop:fourier-rules:
+  - decl: [VectorFourier.fourierIntegral_continuous, Real.norm_fourier_le_integral_norm, tendsto_integral_exp_inner_smul_cocompact, VectorFourier.fourierIntegral_comp_add_right, Real.fourier_mul_convolution_eq, VectorFourier.integral_fourierIntegral_smul_eq_flip]
+    match: partial
+    note: >-
+      The first three are item (1), the next one is the first rule of item
+      (2), and the last two are items (3) and (4). With the kernel of Mathlib
+      no powers of 2π occur in them. The other two rules of item (2) are not
+      among these statements.
+    checked: 2026-12-25
+
+def:schwartz-space:
+  - decl: [SchwartzMap, schwartzSeminormFamily, schwartz_withSeminorms, Function.HasTemperateGrowth]
+    match: definition
+    note: >-
+      For functions between normed spaces. The seminorms are the suprema of
+      ‖x‖ᵏ ‖Dⁿf(x)‖ for all k and n, which define the same topology as those
+      of the page. The last declaration is the notion of temperate growth,
+      with a bound C(1 + ‖x‖)ᵏ.
+    checked: 2026-12-25
+
+prop:schwartz-space:
+  - decl: [SchwartzMap.dense_hasCompactSupport, SchwartzMap.smulLeftCLM, SchwartzMap.smulLeftCLM_apply, SchwartzMap.fderivCLM, SchwartzMap.toLpCLM, SchwartzMap.denseRange_toLpCLM]
+    match: partial
+    note: >-
+      The first one is the density in item (1), the next three are item (2)
+      for derivatives of first order, and the last two are item (3). The
+      completeness is not stated there.
+    checked: 2026-12-25
+
+prop:fourier-schwartz:
+  - decl: [SchwartzMap.fourierTransformCLM, SchwartzMap.fourier_lineDerivOp_eq, SchwartzMap.lineDerivOp_fourier_eq]
+    match: same
+    note: >-
+      The formulas are for one derivative in any direction, and those for
+      multi-indices follow by induction. The factor is 2πi in the place of i,
+      because of the other kernel.
+    checked: 2026-12-25
+
+lem:fourier-gaussian:
+  - decl: [fourier_gaussian_innerProductSpace]
+    match: general
+    note: >-
+      For the function exp(−b‖v‖²) with a complex number b of positive real
+      part. The other kernel gives the factor (π/b)ⁿᐟ² and the exponent
+      −π²‖w‖²/b.
+    checked: 2026-12-25
+
+thm:fourier-inversion:
+  - decl: [SchwartzMap.instFourierPair, SchwartzMap.instFourierInvPair, FourierTransform.fourierCLE, MeasureTheory.Integrable.fourierInv_fourier_eq, Continuous.fourierInv_fourier_eq]
+    match: partial
+    note: >-
+      The first three are item (1): the two transforms are inverse to each
+      other, and they form a continuous linear equivalence. The next one is
+      the formula of item (2) at the points where f is continuous.
+    checked: 2026-12-25
+
+thm:fourier-plancherel:
+  - decl: [MeasureTheory.Lp.fourierTransformₗᵢ, MeasureTheory.Lp.norm_fourier_eq, MeasureTheory.Lp.inner_fourier_eq]
+    match: partial
+    note: >-
+      The surjective isometry and the formula for the inner products. The
+      operator is defined there as the extension from the Schwartz space.
+    checked: 2026-12-25
+  - decl: [MeasureTheory.Integrable.coeFn_fourier_toLp]
+    source: tauceti
+    match: partial
+    note: >-
+      The operator agrees with the integral formula on the functions that are
+      both integrable and square integrable.
+    checked: 2026-12-25
+
+def:tempered-distribution:
+  - decl: [TemperedDistribution]
+    match: definition
+    note: >-
+      The continuous linear maps from the Schwartz space to a complex normed
+      space, with the topology of pointwise convergence.
+    checked: 2026-12-25
+
+prop:functions-tempered-distributions:
+  - decl: [MeasureTheory.Lp.toTemperedDistribution, MeasureTheory.Lp.toTemperedDistribution_apply, MeasureTheory.Lp.toTemperedDistributionCLM, MeasureTheory.Lp.ker_toTemperedDistributionCLM_eq_bot, Function.HasTemperateGrowth.toTemperedDistribution]
+    match: partial
+    note: >-
+      The functions in Lᵖ with 1 ≤ p ≤ ∞, the injectivity, and the continuity.
+      The last one is for functions of temperate growth, which are infinitely
+      differentiable.
+    checked: 2026-12-25
+
+def:tempered-operations:
+  - decl: [TemperedDistribution.lineDerivOp_apply_apply, TemperedDistribution.smulLeftCLM, TemperedDistribution.smulLeftCLM_apply_apply, TemperedDistribution.fourier_apply, TemperedDistribution.fourierInv_apply]
+    match: definition
+    note: >-
+      The derivative is taken in one direction, and the derivatives of higher
+      order are iterated. The product with a function that does not have
+      temperate growth is 0 there.
+    checked: 2026-12-25
+
+thm:fourier-tempered:
+  - decl: [TemperedDistribution.instFourierPair, TemperedDistribution.instFourierPairInv, TemperedDistribution.instContinuousFourier, TemperedDistribution.instContinuousFourierInv, MeasureTheory.Lp.fourier_toTemperedDistribution_eq, TemperedDistribution.fourier_lineDerivOp_eq, TemperedDistribution.lineDerivOp_fourier_eq]
+    match: partial
+    note: >-
+      The first five are item (1), without the claim for integrable functions,
+      and the last two are item (2) for one derivative in any direction, with
+      the factor 2πi in the place of i. Item (3) is not stated there.
+    checked: 2026-12-25
+
+ex:fourier-delta:
+  - decl: [TemperedDistribution.delta, TemperedDistribution.delta_apply, TemperedDistribution.fourier_delta_zero]
+    match: partial
+    note: >-
+      The Fourier transform of the Dirac distribution is the constant function
+      1, because of the other kernel. The other claims are not stated there.
+    checked: 2026-12-25
+
+def:fourier-multiplier:
+  - decl: [TemperedDistribution.fourierMultiplierCLM, TemperedDistribution.fourierMultiplierCLM_apply]
+    match: definition
+    note: >-
+      The symbol m of Mathlib corresponds to the symbol ξ ↦ m(ξ/2π) of the
+      page, because of the other kernel of the Fourier transform.
+    checked: 2026-12-25
+
+prop:fourier-multipliers:
+  - decl: [TemperedDistribution.fourierMultiplierCLM_apply_apply, TemperedDistribution.fourierMultiplierCLM_toTemperedDistributionCLM_eq, TemperedDistribution.fourierMultiplierCLM_fourierMultiplierCLM_apply, TemperedDistribution.fourierMultiplierCLM_const, TemperedDistribution.lineDeriv_eq_fourierMultiplierCLM]
+    match: partial
+    note: >-
+      The first two are item (1), and the last three are item (2) for a
+      derivative of first order.
+    checked: 2026-12-25
+  - decl: [MeasureTheory.Lp.norm_fourierMultiplierCLM_toLp_le, TemperedDistribution.exists_fourierMultiplierCLM_toTemperedDistribution_eq_of_eLpNorm_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is item (3), also for bounded measurable symbols. The
+      second one gives item (4), with the convolution inequality for the bound
+      that it assumes.
+    checked: 2026-12-25
+
+def:bessel-potential-space:
+  - decl: [TemperedDistribution.besselPotential, TemperedDistribution.MemSobolev, BesselPotentialSpace]
+    match: definition
+    note: >-
+      The symbol is (1 + ‖ξ‖²)ˢᐟ² too, but for the Fourier transform with the
+      kernel exp(−2πi⟨v, w⟩). So the operator is (1 − (2π)⁻²Δ)ˢᐟ², and the
+      spaces are the same with equivalent norms. The norm is that of the
+      function in Lᵖ, as on the page.
+    checked: 2026-12-25
+
+prop:bessel-potential-structure:
+  - decl: [TemperedDistribution.besselPotential_besselPotential_apply, TemperedDistribution.memSobolev_zero_iff, TemperedDistribution.memSobolev_besselPotential_iff, BesselPotentialSpace.toLpₗᵢ, SchwartzMap.memSobolev]
+    match: partial
+    note: >-
+      The first four are item (1), and the last one is the first claim of item
+      (3).
+    checked: 2026-12-25
+  - decl: [SchwartzMap.denseRange_toBesselPotentialSpaceCLM, BesselPotentialSpace.continuous_toDistr]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is the density of the Schwartz space for p < ∞, and the
+      second one is the last claim of item (2).
+    checked: 2026-12-25
+
+thm:bessel-kernel:
+  - decl: [TauCeti.besselKernel, TauCeti.besselKernel_nonneg, TauCeti.integrable_besselKernel, TauCeti.integral_besselKernel, TauCeti.fourier_besselKernel, TemperedDistribution.exists_besselPotential_neg_eq_and_norm_le_norm, TauCeti.besselKernel_le_mul_norm_rpow, TauCeti.memLp_besselKernel]
+    source: tauceti
+    match: partial
+    note: >-
+      The first five are the definition and item (1), the next one is item
+      (2), and the last two are item (4) for a < n and finite q, with the
+      bound that is used in the proof. The kernel is that of the page after a
+      dilation, because of the other kernel of the Fourier transform. Items
+      (3) and (5) are not stated there.
+    checked: 2026-12-25
+
+cor:bessel-potential-inclusions:
+  - decl: [BesselPotentialSpace.inclusion, BesselPotentialSpace.norm_inclusion_apply_le, BesselPotentialSpace.coeFn_toLp_inclusion_ae_eq_convolution, BesselPotentialSpace.inclusionLp, BesselPotentialSpace.norm_inclusionLp_apply_le]
+    source: tauceti
+    match: same
+    note: >-
+      The third one is the formula with the kernel, and the last two are the
+      special case r = 0.
+    checked: 2026-12-25
+
+thm:bessel-potential-embedding:
+  - decl: [TemperedDistribution.MemSobolev.of_add_of_inv_eq, BesselPotentialSpace.sobolevEmbedding, SchwartzMap.exists_norm_toBesselPotentialSpaceCLM_le_of_lt, TemperedDistribution.MemSobolev.exists_zeroAtInftyContinuousMap_ae_eq, TemperedDistribution.MemSobolev.exists_contDiff_ae_eq, TemperedDistribution.exists_norm_iteratedFDeriv_le_mul_norm_toBesselPotentialSpace, TemperedDistribution.MemSobolev.tendsto_iteratedFDeriv_cocompact_of_ae_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are item (2), also with an order of differentiability left
+      over. The third one is item (1) for 1 < p < q < ∞, as an inequality for
+      rapidly decreasing functions. The last four are item (3) for p = 2.
+    checked: 2026-12-25
+
+thm:bessel-potential-fourier:
+  - decl: [TemperedDistribution.memSobolev_iff_exists_smulLeftCLM_fourier, BesselPotentialSpace.norm_fourier_toLp_eq]
+    match: partial
+    note: >-
+      Item (1), without the completeness.
+    checked: 2026-12-25
+  - decl: [MeasureTheory.Lp.memSobolev_natCast_iff_exists_wkp_value_eq, TauCeti.Wkp.norm_toBesselPotentialSpace_le_sqrt_pow_mul_norm, TauCeti.Wkp.norm_le_two_mul_pi_pow_mul_norm_toBesselPotentialSpace]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2) for real-valued functions, with explicit constants for the
+      equivalence of the norms. Item (3) is not stated there.
+    checked: 2026-12-25
+
+thm:bessel-potential-integer-order:
+  - decl: [MeasureTheory.Lp.memSobolev_natCast_iff_exists_wkp_value_eq, TauCeti.Wkp.toBesselPotentialSpace, TauCeti.Wkp.exists_norm_le_mul_norm_toBesselPotentialSpace]
+    source: tauceti
+    match: same
+    note: >-
+      For real-valued functions. The statement for complex-valued functions
+      follows by consideration of the real and imaginary parts. The second one
+      is the continuous inclusion, and the third one is the bound for its
+      inverse.
+    checked: 2026-12-25
+
+rem:bessel-potential-exponents:
+  - decl: [TauCeti.exists_memSobolev_one_one_and_not_exists_wkp_value_eq, TauCeti.exists_memSobolev_one_top_and_not_exists_wkp_value_eq]
+    source: tauceti
+    match: same
+    checked: 2026-12-25
+
+prop:bessel-potential-operations:
+  - decl: [TemperedDistribution.MemSobolev.lineDerivOp]
+    match: partial
+    note: >-
+      The first claim of item (1) for a derivative of first order.
+    checked: 2026-12-25
+  - decl: [BesselPotentialSpace.norm_lineDerivCLM_apply_le, BesselPotentialSpace.smulLeftCLM, BesselPotentialSpace.toDistr_smulLeftCLM, BesselPotentialSpace.norm_smulLeftCLM_apply_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is the bound in item (1) for a derivative of first order,
+      with the factor 2π. The last three are item (2).
+    checked: 2026-12-25
+
+thm:bessel-potential-algebra:
+  - decl: [TemperedDistribution.MemSobolev.mul, TemperedDistribution.exists_norm_toBesselPotentialSpace_mul_le]
+    source: tauceti
+    match: same
+    checked: 2026-12-25
+
+thm:bessel-potential-rellich:
+  - decl: [BesselPotentialSpace.isCompactOperator_inclusion_comp_smulLeftCLM, BesselPotentialSpace.isCompact_closure_image_inclusion_of_smulLeftCLM_eq, BesselPotentialSpace.not_isCompactOperator_inclusion]
+    source: tauceti
+    match: general
+    note: >-
+      For functions with values in a complex inner product space of finite
+      dimension. The other two declarations are the remarks after the theorem.
+    checked: 2026-12-25
+
+thm:bessel-potential-duality:
+  - decl: [BesselPotentialSpace.dualEquiv, BesselPotentialSpace.dualEquiv_apply_eq_integral, BesselPotentialSpace.toDistr_apply_eq_besselPotentialPairing_left, BesselPotentialSpace.norm_toDistr_apply_le, TemperedDistribution.memSobolev_neg_of_norm_le]
+    source: tauceti
+    match: general
+    note: >-
+      For functions with values in a complex Hilbert space.
+    checked: 2026-12-25
