@@ -374,12 +374,16 @@ common forcing notion into both (Lemma IV.4.26 of {cite}`Kunen2011`). Under the 
 the converse of the last implication fails for two dense subsets of a Suslin tree (Exercise IV.4.27
 of {cite}`Kunen2011`). There are also weaker notions of equivalence, which compare only the generic
 extensions (p. 279 of {cite}`Kunen2011`). That a forcing notion and its Boolean completion produce
-the same generic extensions is shown in Jech's book (p. 206 of {cite}`Jech2003`).
+the same generic extensions is shown in Jech's book (p. 206 of {cite}`Jech2003`). Jech also extends
+the automorphisms of a separative forcing notion to its Boolean completion (p. 221 of
+{cite}`Jech2003`).
 
 Erdős and Tarski defined in 1943 the Boolean algebras that satisfy the distributive law for fewer
 than $\kappa$ factors, in a problem about the representation of Boolean algebras by fields of sets
 (Problem 1, pp. 326–327 of {cite}`ErdosTarski1943`), and Pierce credits the notion to them (footnote
-1 of {cite}`Pierce1957`). Pierce characterised the law by common refinements of coverings of the
+1 of {cite}`Pierce1957`). The law for any number of factors is called complete distributivity in the
+book of Givant and Halmos, where the algebra of all subsets of a set is an example (p. 49 and p. 122
+of {cite}`GivantHalmos2009`). Pierce characterised the law by common refinements of coverings of the
 unit element (Proposition 3.2 of {cite}`Pierce1957`). Jech proves that a complete Boolean algebra
 satisfies the law for $\kappa$ factors if and only if the intersection of any $\kappa$ open dense
 subsets is open and dense (Lemma 7.16 of {cite}`Jech2003`). This is

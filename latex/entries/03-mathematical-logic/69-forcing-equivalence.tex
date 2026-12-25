@@ -127,6 +127,7 @@ stronger than $1$, $P$ is dense in $P\cup\{1\}$, and (1) applies.
 
 \begin{corollary}[Complete Boolean algebras as forcing notions]\label{cor:forcing-equivalence-boolean-algebras}
 \uses{def:forcing-equivalent, def:lattice, ex:forcing-notions}
+\source{see also \cite[Lemma~IV.4.26]{Kunen2011}}
 Let $B$ and $C$ be complete Boolean algebras in which $0\neq1$. The forcing notions $B\setminus\{0\}$ and
 $C\setminus\{0\}$ are forcing equivalent if and only if $B$ and $C$ are isomorphic. So every forcing notion is
 forcing equivalent to $B\setminus\{0\}$ for a complete Boolean algebra $B$, which is unique up to isomorphism.
@@ -157,6 +158,7 @@ regular open subsets of $J^I$ as a Boolean completion, by Example~\ref{ex:regula
 
 \begin{theorem}[Induced isomorphisms]\label{thm:induced-completion-isomorphism}
 \uses{def:boolean-completion-map, def:forcing-dense-embedding, def:separative-forcing}
+\source{see also \cite[p.~221]{Jech2003}}
 Let $f\colon P\to Q$ be a dense embedding of forcing notions, and let $B$ with the map $e$ be a Boolean completion of
 $P$ and $C$ with the map $e'$ a Boolean completion of $Q$.
 \begin{enumerate}
@@ -255,6 +257,7 @@ set $I$ with $|I|<\kappa$ and every family $(S_i)_{i\in I}$ of subsets of $B$
 
 \begin{proposition}[Basic facts on distributive laws]\label{prop:distributive-law-basic}
 \uses{def:distributive-law}
+\source{see also \cite[p.~49 and p.~122]{GivantHalmos2009}}
 Let $B$ be a complete lattice and $\kappa$ a cardinal.
 \begin{enumerate}
 \item For every family $(S_i)_{i\in I}$ of subsets of $B$, the right-hand side of the equation in
@@ -364,11 +367,14 @@ it follows from the existence of dense embeddings of a common forcing notion int
 subsets of a Suslin tree \cite[Exercise~IV.4.27]{Kunen2011}. There are also weaker notions of equivalence, which compare
 only the generic extensions \cite[p.~279]{Kunen2011}. That a forcing notion and its
 Boolean completion produce the same generic extensions is shown in Jech's book \cite[p.~206]{Jech2003}.
+Jech also extends the automorphisms of a separative forcing notion to its Boolean completion \cite[p.~221]{Jech2003}.
 
 Erd\H{o}s and Tarski defined in 1943 the Boolean algebras that satisfy the distributive law for fewer than $\kappa$
 factors, in a problem about the representation of Boolean algebras by fields of sets
 \cite[Problem~1, pp.~326--327]{ErdosTarski1943}, and Pierce credits the notion to them
-\cite[footnote~1]{Pierce1957}. Pierce characterised the law by common refinements of coverings of the unit element
+\cite[footnote~1]{Pierce1957}. The law for any number of factors is called complete distributivity in the book of
+Givant and Halmos, where the algebra of all subsets of a set is an example \cite[p.~49 and p.~122]{GivantHalmos2009}.
+Pierce characterised the law by common refinements of coverings of the unit element
 \cite[Proposition~3.2]{Pierce1957}. Jech proves that a complete Boolean algebra satisfies the law for $\kappa$ factors if
 and only if the intersection of any $\kappa$ open dense subsets is open and dense \cite[Lemma~7.16]{Jech2003}. This is
 Theorem~\ref{thm:distributive-law-completion}(3), up to the bound for the number of factors.

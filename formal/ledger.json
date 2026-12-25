@@ -3800,6 +3800,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "BooleanAlgebra.eq_iff_atom_le_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Atoms.lean",
+  "kind": "theorem",
+  "line": 422,
+  "labels": [
+   "prop:boolean-atoms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BooleanAlgebra.le_iff_atom_le_imp",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Atoms.lean",
+  "kind": "theorem",
+  "line": 411,
+  "labels": [
+   "prop:boolean-atoms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "BooleanAlgebra.ofRegular",
   "source": "mathlib",
   "file": "Mathlib/Order/Heyting/Regular.lean",
@@ -43779,6 +43805,71 @@
   "line": 120,
   "labels": [
    "prop:approximate-subgroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsAtom",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Atoms.lean",
+  "kind": "def",
+  "line": 74,
+  "labels": [
+   "def:boolean-atom"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsAtom.disjoint_of_ne",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Atoms.lean",
+  "kind": "lemma",
+  "line": 244,
+  "labels": [
+   "prop:boolean-atoms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsAtom.inf_eq_bot_of_ne",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Atoms.lean",
+  "kind": "theorem",
+  "line": 248,
+  "labels": [
+   "prop:boolean-atoms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsAtom.not_le_iff_disjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Atoms.lean",
+  "kind": "lemma",
+  "line": 240,
+  "labels": [
+   "prop:boolean-atoms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsAtomic",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Atoms.lean",
+  "kind": "class",
+  "line": 261,
+  "labels": [
+   "def:boolean-atom"
   ],
   "sha256": null,
   "group": 2,
@@ -135900,6 +135991,152 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Heyting.Regular.coe_iInf",
+  "source": "tauceti",
+  "file": "TauCeti/Order/Heyting/Regular.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "thm:regular-elements-frame"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Heyting.Regular.coe_iSup",
+  "source": "tauceti",
+  "file": "TauCeti/Order/Heyting/Regular.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "thm:regular-elements-frame"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Heyting.Regular.coe_sInf",
+  "source": "tauceti",
+  "file": "TauCeti/Order/Heyting/Regular.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "thm:regular-cuts-boolean",
+   "thm:regular-elements-frame"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Heyting.Regular.coe_sSup",
+  "source": "tauceti",
+  "file": "TauCeti/Order/Heyting/Regular.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "thm:regular-cuts-boolean",
+   "thm:regular-elements-frame"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Heyting.Regular.instCompleteBooleanAlgebra",
+  "source": "tauceti",
+  "file": "TauCeti/Order/Heyting/Regular.lean",
+  "kind": "instance",
+  "line": 118,
+  "labels": [
+   "thm:regular-cuts-boolean",
+   "thm:regular-elements-frame"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Heyting.Regular.toRegular_eq_bot_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Order/Heyting/Regular.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "thm:regular-elements-frame"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Heyting.Regular.toRegular_iSup",
+  "source": "tauceti",
+  "file": "TauCeti/Order/Heyting/Regular.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "thm:regular-elements-frame"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Heyting.Regular.toRegular_le_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Order/Heyting/Regular.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "thm:regular-cuts-boolean"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Heyting.Regular.toRegular_sSup",
+  "source": "tauceti",
+  "file": "TauCeti/Order/Heyting/Regular.lean",
+  "kind": "theorem",
+  "line": 149,
+  "labels": [
+   "thm:regular-elements-frame"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Heyting.isRegular_iInf",
+  "source": "tauceti",
+  "file": "TauCeti/Order/Heyting/Regular.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "thm:regular-elements-frame"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Heyting.isRegular_sInf",
+  "source": "tauceti",
+  "file": "TauCeti/Order/Heyting/Regular.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "thm:regular-elements-frame"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "HomologicalComplex.Acyclic.nonempty_homotopy_id_zero_of_projective_cycles",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Homology/Split.lean",
@@ -136246,6 +136483,45 @@
   "line": 43,
   "labels": [
    "ex:lipschitz-domains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LowerSet.isRegular_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Order/UpperLower.lean",
+  "kind": "theorem",
+  "line": 132,
+  "labels": [
+   "prop:pseudocomplement-lower-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LowerSet.mem_compl_compl_iff_forall_le_exists_le_mem",
+  "source": "tauceti",
+  "file": "TauCeti/Order/UpperLower.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "prop:pseudocomplement-lower-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LowerSet.mem_compl_iff_forall_le_notMem",
+  "source": "tauceti",
+  "file": "TauCeti/Order/UpperLower.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "prop:pseudocomplement-lower-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -136612,6 +136888,19 @@
   "line": 31,
   "labels": [
    "def:generic-filter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "OrderIso.forcingEquivalent",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+  "kind": "theorem",
+  "line": 301,
+  "labels": [
+   "prop:forcing-equivalence-examples"
   ],
   "sha256": null,
   "group": 2,
@@ -138039,6 +138328,1106 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Forcing.CompletionMap",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+  "kind": "structure",
+  "line": 206,
+  "labels": [
+   "def:boolean-completion-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.apply_le_apply_himp_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+  "kind": "theorem",
+  "line": 328,
+  "labels": [
+   "thm:boolean-completion-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.apply_le_apply_iff_of_separative",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+  "kind": "theorem",
+  "line": 302,
+  "labels": [
+   "prop:boolean-completion-map-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.apply_le_himp_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+  "kind": "theorem",
+  "line": 318,
+  "labels": [
+   "thm:boolean-completion-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.apply_le_iSup_apply_inf_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+  "kind": "theorem",
+  "line": 370,
+  "labels": [
+   "thm:boolean-completion-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.apply_le_iSup_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+  "kind": "theorem",
+  "line": 402,
+  "labels": [
+   "thm:boolean-completion-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.apply_mem_generatedFilter",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "prop:generated-completion-filter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.apply_mem_generatedFilter_iff_of_forall_exists",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "prop:recovering-generic-filter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.apply_mem_generatedFilter_iff_of_separative",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "prop:recovering-generic-filter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.bot_notMem_generatedFilter",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "prop:generated-completion-filter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.coe_comp",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "lem:completion-map-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.coe_generatedFilter",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "def:generated-completion-filter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.coe_subtypeNeBot",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "cor:completion-nonzero-elements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.coe_trans",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "lem:completion-map-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.comp",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+  "kind": "def",
+  "line": 91,
+  "labels": [
+   "lem:completion-map-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.eq_orderIsoOfOrderIso",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+  "kind": "theorem",
+  "line": 216,
+  "labels": [
+   "thm:boolean-completion-unique",
+   "thm:induced-completion-isomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.eq_regularCompletionOrderIso",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+  "kind": "theorem",
+  "line": 468,
+  "labels": [
+   "thm:boolean-completion-unique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.exists_apply_eq_of_isAtom",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Atoms.lean",
+  "kind": "theorem",
+  "line": 66,
+  "labels": [
+   "thm:boolean-completion-atoms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.exists_apply_mem_generatedFilter_le",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+  "kind": "theorem",
+  "line": 131,
+  "labels": [
+   "prop:generated-completion-filter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.exists_generatedFilter_eq_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+  "kind": "theorem",
+  "line": 272,
+  "labels": [
+   "thm:filters-separative-forcing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.exists_isAntichain_iSup₂_eq",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Antichain.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "prop:boolean-completion-refining"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.exists_isAntichain_lift_mk_eq",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Antichain.lean",
+  "kind": "theorem",
+  "line": 118,
+  "labels": [
+   "prop:boolean-completion-refining"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.exists_le_apply_le_of_inf_ne_bot",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+  "kind": "theorem",
+  "line": 307,
+  "labels": [
+   "prop:boolean-completion-map-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.exists_mem_generatedFilter_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+  "kind": "theorem",
+  "line": 226,
+  "labels": [
+   "thm:genericity-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.forall_isAntichain_countable_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Antichain.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "thm:boolean-completion-antichain-size"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.forall_isAntichain_lift_mk_lt_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Antichain.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "thm:boolean-completion-antichain-size"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.forall_not_isAtom_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Atoms.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "thm:boolean-completion-atoms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.forcingEquivalent",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+  "kind": "theorem",
+  "line": 342,
+  "labels": [
+   "thm:forcing-equivalence-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.forcingEquivalent_subtypeNeBot",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+  "kind": "theorem",
+  "line": 335,
+  "labels": [
+   "cor:forcing-equivalence-boolean-algebras",
+   "prop:forcing-equivalence-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.generatedFilter",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+  "kind": "def",
+  "line": 93,
+  "labels": [
+   "def:generated-completion-filter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.generatedFilter_injective",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+  "kind": "theorem",
+  "line": 254,
+  "labels": [
+   "thm:filters-separative-forcing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.generatedFilter_le_generatedFilter_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+  "kind": "theorem",
+  "line": 248,
+  "labels": [
+   "thm:filters-separative-forcing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.generatedFilter_le_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+  "kind": "theorem",
+  "line": 116,
+  "labels": [
+   "prop:generated-completion-filter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.generatedFilter_mono",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+  "kind": "theorem",
+  "line": 121,
+  "labels": [
+   "prop:generated-completion-filter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.iSup₂_eq_top_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Antichain.lean",
+  "kind": "theorem",
+  "line": 159,
+  "labels": [
+   "def:predense-set",
+   "prop:boolean-completion-antichains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.iSup₂_regularLowerSet",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+  "kind": "theorem",
+  "line": 363,
+  "labels": [
+   "prop:boolean-completion-map-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.inf_ne_bot_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+  "kind": "theorem",
+  "line": 264,
+  "labels": [
+   "prop:boolean-completion-map-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.injOn_of_isAntichain",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Antichain.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "prop:boolean-completion-antichains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.isAtom_apply_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Atoms.lean",
+  "kind": "theorem",
+  "line": 55,
+  "labels": [
+   "thm:boolean-completion-atoms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.isAtomic_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Atoms.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "thm:boolean-completion-atoms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.isCCC_subtypeNeBot_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Invariance.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "thm:chain-conditions-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.isCoinitial_preimage_lowerClosure",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+  "kind": "theorem",
+  "line": 234,
+  "labels": [
+   "thm:genericity-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.isCoinitial_setOf_exists_le_or_disjoint",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+  "kind": "theorem",
+  "line": 295,
+  "labels": [
+   "thm:reading-along-conditions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.isCoinitial_setOf_le_or_le_compl",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+  "kind": "theorem",
+  "line": 181,
+  "labels": [
+   "def:deciding-boolean-element",
+   "thm:generated-ultrafilter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.isKnaster_subtypeNeBot_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Invariance.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "thm:chain-conditions-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.isLowerSet_setOf_le_or_le_compl",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+  "kind": "theorem",
+  "line": 207,
+  "labels": [
+   "thm:generated-ultrafilter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.isLtDistributiveLaw",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/Distributive.lean",
+  "kind": "theorem",
+  "line": 414,
+  "labels": [
+   "thm:distributive-law-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.isLtDistributiveLaw_iff_isLtDistributive",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/Distributive.lean",
+  "kind": "theorem",
+  "line": 469,
+  "labels": [
+   "thm:distributive-law-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.isLtDistributive_of_isLtDistributiveLaw",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/Distributive.lean",
+  "kind": "theorem",
+  "line": 443,
+  "labels": [
+   "thm:distributive-law-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.isPFilter_preimage",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+  "kind": "theorem",
+  "line": 260,
+  "labels": [
+   "thm:filters-separative-forcing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.isPrime_generatedFilter_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+  "kind": "theorem",
+  "line": 217,
+  "labels": [
+   "thm:generated-ultrafilter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.isSigmaCentered_subtypeNeBot_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Invariance.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "thm:chain-conditions-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.isSigmaLinked_subtypeNeBot_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Invariance.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "thm:chain-conditions-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.le_iSup₂_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+  "kind": "theorem",
+  "line": 418,
+  "labels": [
+   "prop:boolean-completion-antichains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.le_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+  "kind": "theorem",
+  "line": 295,
+  "labels": [
+   "prop:boolean-completion-map-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.le_of_forall_le_exists_le",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+  "kind": "theorem",
+  "line": 286,
+  "labels": [
+   "prop:boolean-completion-map-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.le_of_forall_le_imp_le",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+  "kind": "theorem",
+  "line": 279,
+  "labels": [
+   "prop:boolean-completion-map-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.lift_mk_image_of_isAntichain",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Antichain.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "thm:boolean-completion-antichain-size"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.mem_generatedFilter",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "def:generated-completion-filter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.mem_generatedFilter_iff_exists_mem",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "thm:reading-along-conditions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.mem_or_compl_mem_generatedFilter_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean",
+  "kind": "theorem",
+  "line": 211,
+  "labels": [
+   "thm:generated-ultrafilter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.mem_regularLowerSet",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+  "kind": "theorem",
+  "line": 342,
+  "labels": [
+   "thm:boolean-completion-unique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.orderIsoOfOrderIso",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+  "kind": "def",
+  "line": 203,
+  "labels": [
+   "thm:boolean-completion-unique",
+   "thm:induced-completion-isomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.orderIsoOfOrderIso_apply",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+  "kind": "theorem",
+  "line": 208,
+  "labels": [
+   "thm:induced-completion-isomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.orderIsoOfOrderIso_refl",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+  "kind": "theorem",
+  "line": 226,
+  "labels": [
+   "thm:induced-completion-isomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.orderIsoOfOrderIso_symm",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+  "kind": "theorem",
+  "line": 231,
+  "labels": [
+   "thm:induced-completion-isomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.orderIsoOfOrderIso_trans",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+  "kind": "theorem",
+  "line": 237,
+  "labels": [
+   "thm:induced-completion-isomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.pairwiseDisjoint_iff_isAntichain",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Antichain.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "prop:boolean-completion-antichains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.regularCompletionOrderIso",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+  "kind": "def",
+  "line": 440,
+  "labels": [
+   "cor:completion-nonzero-elements",
+   "thm:boolean-completion-unique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.regularCompletionOrderIso_apply",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+  "kind": "theorem",
+  "line": 450,
+  "labels": [
+   "thm:boolean-completion-unique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.regularCompletionOrderIso_regularCondition",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+  "kind": "theorem",
+  "line": 461,
+  "labels": [
+   "thm:boolean-completion-unique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.regularCompletionOrderIso_symm_apply",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+  "kind": "theorem",
+  "line": 455,
+  "labels": [
+   "thm:boolean-completion-unique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.subtypeNeBot",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+  "kind": "def",
+  "line": 137,
+  "labels": [
+   "cor:completion-nonzero-elements",
+   "cor:forcing-equivalence-boolean-algebras",
+   "thm:distributive-law-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.CompletionMap.trans",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+  "kind": "def",
+  "line": 118,
+  "labels": [
+   "lem:completion-map-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.ForcingEquivalent",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+  "kind": "def",
+  "line": 264,
+  "labels": [
+   "def:forcing-equivalent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.ForcingEquivalent.isCCC_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Invariance.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "thm:chain-conditions-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.ForcingEquivalent.isKnaster_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Invariance.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "thm:chain-conditions-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.ForcingEquivalent.isLtDistributive",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Invariance.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "cor:distributive-forcing-equivalence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.ForcingEquivalent.isLtDistributive_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Invariance.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "cor:distributive-forcing-equivalence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.ForcingEquivalent.isSigmaCentered_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Invariance.lean",
+  "kind": "theorem",
+  "line": 131,
+  "labels": [
+   "thm:chain-conditions-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.ForcingEquivalent.isSigmaLinked_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Invariance.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "thm:chain-conditions-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.ForcingEquivalent.refl",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+  "kind": "theorem",
+  "line": 276,
+  "labels": [
+   "def:forcing-equivalent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.ForcingEquivalent.symm",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+  "kind": "theorem",
+  "line": 280,
+  "labels": [
+   "def:forcing-equivalent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.ForcingEquivalent.trans",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+  "kind": "theorem",
+  "line": 284,
+  "labels": [
+   "def:forcing-equivalent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Forcing.IsCCC",
   "source": "tauceti",
   "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
@@ -138286,6 +139675,45 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Forcing.IsLtDistributiveLaw",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/Distributive.lean",
+  "kind": "def",
+  "line": 357,
+  "labels": [
+   "def:distributive-law"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.IsLtDistributiveLaw.iInf_iSup_eq",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/Distributive.lean",
+  "kind": "theorem",
+  "line": 381,
+  "labels": [
+   "prop:distributive-law-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.IsLtDistributiveLaw.mono",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/Distributive.lean",
+  "kind": "theorem",
+  "line": 394,
+  "labels": [
+   "prop:distributive-law-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Forcing.IsSigmaCentered",
   "source": "tauceti",
   "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
@@ -138377,6 +139805,150 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Forcing.RegularCompletion",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+  "kind": "abbrev",
+  "line": 76,
+  "labels": [
+   "def:regular-cut"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.RegularCompletion.mem_iff_forall_le_exists_le_mem",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+  "kind": "theorem",
+  "line": 176,
+  "labels": [
+   "def:regular-cut"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.coe_regularCompletionMap",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+  "kind": "theorem",
+  "line": 487,
+  "labels": [
+   "thm:boolean-completion-unique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.forcingEquivalent_antisymmetrization",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+  "kind": "theorem",
+  "line": 305,
+  "labels": [
+   "prop:forcing-equivalence-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.forcingEquivalent_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+  "kind": "theorem",
+  "line": 269,
+  "labels": [
+   "def:forcing-equivalent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.forcingEquivalent_iff_nonempty_completionMap",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+  "kind": "theorem",
+  "line": 353,
+  "labels": [
+   "thm:forcing-equivalence-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.forcingEquivalent_of_dense",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+  "kind": "theorem",
+  "line": 295,
+  "labels": [
+   "prop:forcing-equivalence-examples",
+   "thm:forcing-equivalence-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.forcingEquivalent_orderDual_nat_punit",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Invariance.lean",
+  "kind": "theorem",
+  "line": 161,
+  "labels": [
+   "ex:distributivity-not-separative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.forcingEquivalent_punit_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+  "kind": "theorem",
+  "line": 377,
+  "labels": [
+   "prop:trivial-forcing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.forcingEquivalent_withTop_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+  "kind": "theorem",
+  "line": 319,
+  "labels": [
+   "prop:forcing-equivalence-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.iSup₂_regularCondition",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "prop:canonical-map-regular-cuts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Forcing.isCCC_iff_of_isCoinitial_range",
   "source": "tauceti",
   "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
@@ -138423,6 +139995,32 @@
   "line": 206,
   "labels": [
    "prop:closed-distributive-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.isLtDistributiveLaw_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/Distributive.lean",
+  "kind": "theorem",
+  "line": 366,
+  "labels": [
+   "def:distributive-law"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.isLtDistributiveLaw_of_completelyDistribLattice",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/Distributive.lean",
+  "kind": "theorem",
+  "line": 399,
+  "labels": [
+   "prop:distributive-law-basic"
   ],
   "sha256": null,
   "group": 2,
@@ -138520,13 +140118,173 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.Forcing.mem_regularCondition_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "def:regular-cut",
+   "prop:separative-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.nonempty_completionMap_prop_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+  "kind": "theorem",
+  "line": 359,
+  "labels": [
+   "prop:trivial-forcing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.nonempty_regularCompletion_orderIso_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+  "kind": "theorem",
+  "line": 348,
+  "labels": [
+   "cor:forcing-equivalence-boolean-algebras",
+   "thm:forcing-equivalence-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.nonempty_regularCompletion_orderIso_prop_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean",
+  "kind": "theorem",
+  "line": 371,
+  "labels": [
+   "prop:trivial-forcing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.nontrivial_regularCompletion_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+  "kind": "theorem",
+  "line": 159,
+  "labels": [
+   "thm:regular-cuts-boolean"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Forcing.not_isCountablyDistributive_orderDual_nat",
   "source": "tauceti",
   "file": "TauCeti/SetTheory/Forcing/Distributive.lean",
   "kind": "theorem",
   "line": 245,
   "labels": [
+   "ex:distributivity-not-separative",
    "ex:not-distributive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.regularCompletionMap",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+  "kind": "def",
+  "line": 479,
+  "labels": [
+   "thm:boolean-completion-unique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.regularCondition",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+  "kind": "def",
+  "line": 85,
+  "labels": [
+   "def:regular-cut"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.regularConditionEmbedding",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+  "kind": "def",
+  "line": 188,
+  "labels": [
+   "def:separative-forcing",
+   "prop:canonical-map-regular-cuts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.regularCondition_def",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "def:regular-cut"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.regularCondition_inf_regularCondition_ne_bot_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "prop:canonical-map-regular-cuts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.regularCondition_le_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "prop:canonical-map-regular-cuts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Forcing.regularCondition_le_regularCondition_iff",
+  "source": "tauceti",
+  "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "prop:canonical-map-regular-cuts"
   ],
   "sha256": null,
   "group": 2,

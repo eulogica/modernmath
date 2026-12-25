@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 10220 | 991 | 0 | 11211 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 10227 | 1118 | 0 | 11345 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -309,6 +309,8 @@ group.
 | `BinaryTree.treesOfNumNodesEq` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Catalan/Tree.lean`, line 34 | `thm:catalan-binary-trees` | Mathlib |  |
 | `BinaryTree.treesOfNumNodesEq_card_eq_catalan` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Catalan/Tree.lean`, line 74 | `thm:catalan-binary-trees` | Mathlib |  |
 | `BooleanAlgebra` | Mathlib | class | `Mathlib/Order/BooleanAlgebra/Defs.lean`, line 101 | `def:lattice` | Mathlib |  |
+| `BooleanAlgebra.eq_iff_atom_le_iff` | Mathlib | theorem | `Mathlib/Order/Atoms.lean`, line 422 | `prop:boolean-atoms` | Mathlib |  |
+| `BooleanAlgebra.le_iff_atom_le_imp` | Mathlib | theorem | `Mathlib/Order/Atoms.lean`, line 411 | `prop:boolean-atoms` | Mathlib |  |
 | `BooleanAlgebra.ofRegular` | Mathlib | abbrev | `Mathlib/Order/Heyting/Regular.lean`, line 82 | `thm:boolean-heyting` | Mathlib |  |
 | `BooleanAlgebra.toBiheytingAlgebra` | Mathlib | instance | `Mathlib/Order/BooleanAlgebra/Basic.lean`, line 446 | `prop:heyting-examples` | Mathlib |  |
 | `BorelSpace` | Mathlib | class | `Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.lean`, line 114 | `def:borel-sets` | Mathlib |  |
@@ -3373,6 +3375,11 @@ group.
 | `IsApproximateSubgroup.pow_inter_pow` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/ApproximateSubgroup.lean`, line 170 | `thm:approximate-subgroup-intersection` | Mathlib |  |
 | `IsApproximateSubgroup.pow_inter_pow_covBySMul_sq_inter_sq` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/ApproximateSubgroup.lean`, line 142 | `thm:approximate-subgroup-intersection` | Mathlib |  |
 | `IsApproximateSubgroup.subgroup` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/ApproximateSubgroup.lean`, line 120 | `prop:approximate-subgroup` | Mathlib |  |
+| `IsAtom` | Mathlib | def | `Mathlib/Order/Atoms.lean`, line 74 | `def:boolean-atom` | Mathlib |  |
+| `IsAtom.disjoint_of_ne` | Mathlib | lemma | `Mathlib/Order/Atoms.lean`, line 244 | `prop:boolean-atoms` | Mathlib |  |
+| `IsAtom.inf_eq_bot_of_ne` | Mathlib | theorem | `Mathlib/Order/Atoms.lean`, line 248 | `prop:boolean-atoms` | Mathlib |  |
+| `IsAtom.not_le_iff_disjoint` | Mathlib | lemma | `Mathlib/Order/Atoms.lean`, line 240 | `prop:boolean-atoms` | Mathlib |  |
+| `IsAtomic` | Mathlib | class | `Mathlib/Order/Atoms.lean`, line 261 | `def:boolean-atom` | Mathlib |  |
 | `IsBoundedLinearMap.isLinearMap_and_continuous_iff_isBoundedLinearMap` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/BoundedLinearMaps.lean`, line 317 | `prop:bounded-operators` | Mathlib |  |
 | `IsCadlag` | Mathlib | structure | `Mathlib/Topology/Order/Cadlag.lean`, line 234 | `def:cadlag` | Mathlib |  |
 | `IsCadlag.continuous_comp₂` | Mathlib | lemma | `Mathlib/Topology/Order/Cadlag.lean`, line 258 | `prop:cadlag` | Mathlib |  |
@@ -10417,6 +10424,17 @@ group.
 | `ConvexOn.isMinOn_of_hasFDerivWithinAt_of_forall_apply_sub_nonneg` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/FirstVariation.lean`, line 74 | `prop:convex-variational-inequality` | Tau Ceti |  |
 | `FirstOrder.Language.BoundedFormulaInf` | Tau Ceti | inductive | `TauCeti/ModelTheory/Infinitary/Syntax.lean`, line 75 | `def:infinitary-logic` | Tau Ceti |  |
 | `FirstOrder.Language.BoundedFormulaω` | Tau Ceti | abbrev | `TauCeti/ModelTheory/Infinitary/Syntax.lean`, line 94 | `def:infinitary-logic` | Tau Ceti |  |
+| `Heyting.Regular.coe_iInf` | Tau Ceti | theorem | `TauCeti/Order/Heyting/Regular.lean`, line 139 | `thm:regular-elements-frame` | Tau Ceti |  |
+| `Heyting.Regular.coe_iSup` | Tau Ceti | theorem | `TauCeti/Order/Heyting/Regular.lean`, line 145 | `thm:regular-elements-frame` | Tau Ceti |  |
+| `Heyting.Regular.coe_sInf` | Tau Ceti | theorem | `TauCeti/Order/Heyting/Regular.lean`, line 128 | `thm:regular-cuts-boolean`, `thm:regular-elements-frame` | Tau Ceti |  |
+| `Heyting.Regular.coe_sSup` | Tau Ceti | theorem | `TauCeti/Order/Heyting/Regular.lean`, line 134 | `thm:regular-cuts-boolean`, `thm:regular-elements-frame` | Tau Ceti |  |
+| `Heyting.Regular.instCompleteBooleanAlgebra` | Tau Ceti | instance | `TauCeti/Order/Heyting/Regular.lean`, line 118 | `thm:regular-cuts-boolean`, `thm:regular-elements-frame` | Tau Ceti |  |
+| `Heyting.Regular.toRegular_eq_bot_iff` | Tau Ceti | theorem | `TauCeti/Order/Heyting/Regular.lean`, line 91 | `thm:regular-elements-frame` | Tau Ceti |  |
+| `Heyting.Regular.toRegular_iSup` | Tau Ceti | theorem | `TauCeti/Order/Heyting/Regular.lean`, line 154 | `thm:regular-elements-frame` | Tau Ceti |  |
+| `Heyting.Regular.toRegular_le_iff` | Tau Ceti | theorem | `TauCeti/Order/Heyting/Regular.lean`, line 62 | `thm:regular-cuts-boolean` | Tau Ceti |  |
+| `Heyting.Regular.toRegular_sSup` | Tau Ceti | theorem | `TauCeti/Order/Heyting/Regular.lean`, line 149 | `thm:regular-elements-frame` | Tau Ceti |  |
+| `Heyting.isRegular_iInf` | Tau Ceti | theorem | `TauCeti/Order/Heyting/Regular.lean`, line 109 | `thm:regular-elements-frame` | Tau Ceti |  |
+| `Heyting.isRegular_sInf` | Tau Ceti | theorem | `TauCeti/Order/Heyting/Regular.lean`, line 104 | `thm:regular-elements-frame` | Tau Ceti |  |
 | `HomologicalComplex.Acyclic.nonempty_homotopy_id_zero_of_projective_cycles` | Tau Ceti | theorem | `TauCeti/Algebra/Homology/Split.lean`, line 395 | `cor:acyclic-projective-contractible` | Tau Ceti |  |
 | `HomologicalComplex.free_cycles_of_isPrincipalIdealRing` | Tau Ceti | instance | `TauCeti/Algebra/Homology/PrincipalIdealRing.lean`, line 64 | `thm:universal-coefficients` | Tau Ceti |  |
 | `HomologicalComplex.isSplitMono_iCycles_of_isPrincipalIdealRing` | Tau Ceti | instance | `TauCeti/Algebra/Homology/PrincipalIdealRing.lean`, line 72 | `thm:universal-coefficients` | Tau Ceti |  |
@@ -10444,6 +10462,9 @@ group.
 | `LinearPMap.integral_mem_domain` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Integral/Bochner/LinearPMap.lean`, line 96 | `thm:bochner-closed-operators` | Tau Ceti |  |
 | `LinearPMap.integral_mem_graph` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Integral/Bochner/LinearPMap.lean`, line 79 | `thm:bochner-closed-operators` | Tau Ceti |  |
 | `LipschitzWith.isLipschitzDomainWith_normalEpigraph` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Epigraph.lean`, line 43 | `ex:lipschitz-domains` | Tau Ceti |  |
+| `LowerSet.isRegular_iff` | Tau Ceti | theorem | `TauCeti/Order/UpperLower.lean`, line 132 | `prop:pseudocomplement-lower-sets` | Tau Ceti |  |
+| `LowerSet.mem_compl_compl_iff_forall_le_exists_le_mem` | Tau Ceti | theorem | `TauCeti/Order/UpperLower.lean`, line 127 | `prop:pseudocomplement-lower-sets` | Tau Ceti |  |
+| `LowerSet.mem_compl_iff_forall_le_notMem` | Tau Ceti | theorem | `TauCeti/Order/UpperLower.lean`, line 120 | `prop:pseudocomplement-lower-sets` | Tau Ceti |  |
 | `Matrix.SpecialLinearGroup.abs_le_dist_dilation_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Displacement.lean`, line 344 | `prop:hyperbolic-displacement` | Tau Ceti |  |
 | `Matrix.SpecialLinearGroup.cosh_dist_dilation_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Displacement.lean`, line 331 | `prop:hyperbolic-displacement` | Tau Ceti |  |
 | `Matrix.SpecialLinearGroup.cosh_dist_smul_of_smul_eq_self` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Displacement.lean`, line 168 | `prop:hyperbolic-displacement` | Tau Ceti |  |
@@ -10472,6 +10493,7 @@ group.
 | `MontelSpace.pi` | Tau Ceti | instance | `TauCeti/Analysis/LocallyConvex/Montel.lean`, line 50 | `prop:heine-borel-permanence` | Tau Ceti |  |
 | `Order.PFilter.isCentered` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 221 | `prop:filters-conditions`, `prop:linked-centred` | Tau Ceti |  |
 | `Order.isPFilter_iff` | Tau Ceti | theorem | `TauCeti/Order/PFilter.lean`, line 31 | `def:generic-filter` | Tau Ceti |  |
+| `OrderIso.forcingEquivalent` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean`, line 301 | `prop:forcing-equivalence-examples` | Tau Ceti |  |
 | `Path.index_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Fredholm/ContinuousFamily.lean`, line 93 | `cor:index-homotopy` | Tau Ceti |  |
 | `QuasiconvexOn.exists_isMinOn_of_isClosed` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/DirectMethod.lean`, line 138 | `cor:convex-minimum` | Tau Ceti |  |
 | `QuasiconvexOn.le_liminf_of_tendsto_weak` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakSpace/Liminf.lean`, line 84 | `thm:convex-weakly-lsc` | Tau Ceti |  |
@@ -10581,6 +10603,90 @@ group.
 | `TauCeti.EvolutionSpace.value_ae_eq_toContinuousMap` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/EvolutionSpace/Basic.lean`, line 338 | `thm:energy-space` | Tau Ceti |  |
 | `TauCeti.Examples.AubinLions.not_exists_tendsto_eLpNorm_sin_mul_smul_sub` | Tau Ceti | theorem | `TauCeti/Examples/Analysis/Sobolev/AubinLions.lean`, line 194 | `ex:aubin-lions-hypotheses` | Tau Ceti |  |
 | `TauCeti.Examples.AubinLions.not_exists_tendsto_eLpNorm_value_translate_sub` | Tau Ceti | theorem | `TauCeti/Examples/Analysis/Sobolev/AubinLions.lean`, line 247 | `ex:aubin-lions-hypotheses` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap` | Tau Ceti | structure | `TauCeti/SetTheory/Forcing/RegularCompletion.lean`, line 206 | `def:boolean-completion-map` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.apply_le_apply_himp_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion.lean`, line 328 | `thm:boolean-completion-operations` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.apply_le_apply_iff_of_separative` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion.lean`, line 302 | `prop:boolean-completion-map-order` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.apply_le_himp_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion.lean`, line 318 | `thm:boolean-completion-operations` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.apply_le_iSup_apply_inf_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion.lean`, line 370 | `thm:boolean-completion-operations` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.apply_le_iSup_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion.lean`, line 402 | `thm:boolean-completion-operations` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.apply_mem_generatedFilter` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean`, line 111 | `prop:generated-completion-filter` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.apply_mem_generatedFilter_iff_of_forall_exists` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean`, line 170 | `prop:recovering-generic-filter` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.apply_mem_generatedFilter_iff_of_separative` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean`, line 140 | `prop:recovering-generic-filter` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.bot_notMem_generatedFilter` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean`, line 125 | `prop:generated-completion-filter` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.coe_comp` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean`, line 103 | `lem:completion-map-composition` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.coe_generatedFilter` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean`, line 107 | `def:generated-completion-filter` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.coe_subtypeNeBot` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean`, line 145 | `cor:completion-nonzero-elements` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.coe_trans` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean`, line 129 | `lem:completion-map-composition` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.comp` | Tau Ceti | def | `TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean`, line 91 | `lem:completion-map-composition` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.eq_orderIsoOfOrderIso` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean`, line 216 | `thm:boolean-completion-unique`, `thm:induced-completion-isomorphism` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.eq_regularCompletionOrderIso` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion.lean`, line 468 | `thm:boolean-completion-unique` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.exists_apply_eq_of_isAtom` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Atoms.lean`, line 66 | `thm:boolean-completion-atoms` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.exists_apply_mem_generatedFilter_le` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean`, line 131 | `prop:generated-completion-filter` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.exists_generatedFilter_eq_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean`, line 272 | `thm:filters-separative-forcing` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.exists_isAntichain_iSup₂_eq` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Antichain.lean`, line 167 | `prop:boolean-completion-refining` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.exists_isAntichain_lift_mk_eq` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Antichain.lean`, line 118 | `prop:boolean-completion-refining` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.exists_le_apply_le_of_inf_ne_bot` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion.lean`, line 307 | `prop:boolean-completion-map-order` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.exists_mem_generatedFilter_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean`, line 226 | `thm:genericity-completion` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.forall_isAntichain_countable_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Antichain.lean`, line 145 | `thm:boolean-completion-antichain-size` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.forall_isAntichain_lift_mk_lt_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Antichain.lean`, line 133 | `thm:boolean-completion-antichain-size` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.forall_not_isAtom_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Atoms.lean`, line 80 | `thm:boolean-completion-atoms` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.forcingEquivalent` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean`, line 342 | `thm:forcing-equivalence-characterisations` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.forcingEquivalent_subtypeNeBot` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean`, line 335 | `cor:forcing-equivalence-boolean-algebras`, `prop:forcing-equivalence-examples` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.generatedFilter` | Tau Ceti | def | `TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean`, line 93 | `def:generated-completion-filter` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.generatedFilter_injective` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean`, line 254 | `thm:filters-separative-forcing` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.generatedFilter_le_generatedFilter_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean`, line 248 | `thm:filters-separative-forcing` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.generatedFilter_le_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean`, line 116 | `prop:generated-completion-filter` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.generatedFilter_mono` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean`, line 121 | `prop:generated-completion-filter` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.iSup₂_eq_top_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Antichain.lean`, line 159 | `def:predense-set`, `prop:boolean-completion-antichains` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.iSup₂_regularLowerSet` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion.lean`, line 363 | `prop:boolean-completion-map-order` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.inf_ne_bot_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion.lean`, line 264 | `prop:boolean-completion-map-order` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.injOn_of_isAntichain` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Antichain.lean`, line 87 | `prop:boolean-completion-antichains` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.isAtom_apply_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Atoms.lean`, line 55 | `thm:boolean-completion-atoms` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.isAtomic_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Atoms.lean`, line 91 | `thm:boolean-completion-atoms` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.isCCC_subtypeNeBot_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Invariance.lean`, line 68 | `thm:chain-conditions-completion` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.isCoinitial_preimage_lowerClosure` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean`, line 234 | `thm:genericity-completion` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.isCoinitial_setOf_exists_le_or_disjoint` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean`, line 295 | `thm:reading-along-conditions` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.isCoinitial_setOf_le_or_le_compl` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean`, line 181 | `def:deciding-boolean-element`, `thm:generated-ultrafilter` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.isKnaster_subtypeNeBot_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Invariance.lean`, line 74 | `thm:chain-conditions-completion` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.isLowerSet_setOf_le_or_le_compl` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean`, line 207 | `thm:generated-ultrafilter` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.isLtDistributiveLaw` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/Distributive.lean`, line 414 | `thm:distributive-law-completion` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.isLtDistributiveLaw_iff_isLtDistributive` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/Distributive.lean`, line 469 | `thm:distributive-law-completion` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.isLtDistributive_of_isLtDistributiveLaw` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/Distributive.lean`, line 443 | `thm:distributive-law-completion` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.isPFilter_preimage` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean`, line 260 | `thm:filters-separative-forcing` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.isPrime_generatedFilter_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean`, line 217 | `thm:generated-ultrafilter` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.isSigmaCentered_subtypeNeBot_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Invariance.lean`, line 88 | `thm:chain-conditions-completion` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.isSigmaLinked_subtypeNeBot_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Invariance.lean`, line 81 | `thm:chain-conditions-completion` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.le_iSup₂_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion.lean`, line 418 | `prop:boolean-completion-antichains` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.le_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion.lean`, line 295 | `prop:boolean-completion-map-order` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.le_of_forall_le_exists_le` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion.lean`, line 286 | `prop:boolean-completion-map-order` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.le_of_forall_le_imp_le` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion.lean`, line 279 | `prop:boolean-completion-map-order` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.lift_mk_image_of_isAntichain` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Antichain.lean`, line 111 | `thm:boolean-completion-antichain-size` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.mem_generatedFilter` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean`, line 103 | `def:generated-completion-filter` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.mem_generatedFilter_iff_exists_mem` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean`, line 153 | `thm:reading-along-conditions` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.mem_or_compl_mem_generatedFilter_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Filter.lean`, line 211 | `thm:generated-ultrafilter` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.mem_regularLowerSet` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion.lean`, line 342 | `thm:boolean-completion-unique` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.orderIsoOfOrderIso` | Tau Ceti | def | `TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean`, line 203 | `thm:boolean-completion-unique`, `thm:induced-completion-isomorphism` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.orderIsoOfOrderIso_apply` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean`, line 208 | `thm:induced-completion-isomorphism` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.orderIsoOfOrderIso_refl` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean`, line 226 | `thm:induced-completion-isomorphism` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.orderIsoOfOrderIso_symm` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean`, line 231 | `thm:induced-completion-isomorphism` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.orderIsoOfOrderIso_trans` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean`, line 237 | `thm:induced-completion-isomorphism` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.pairwiseDisjoint_iff_isAntichain` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Antichain.lean`, line 81 | `prop:boolean-completion-antichains` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.regularCompletionOrderIso` | Tau Ceti | def | `TauCeti/SetTheory/Forcing/RegularCompletion.lean`, line 440 | `cor:completion-nonzero-elements`, `thm:boolean-completion-unique` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.regularCompletionOrderIso_apply` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion.lean`, line 450 | `thm:boolean-completion-unique` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.regularCompletionOrderIso_regularCondition` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion.lean`, line 461 | `thm:boolean-completion-unique` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.regularCompletionOrderIso_symm_apply` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion.lean`, line 455 | `thm:boolean-completion-unique` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.subtypeNeBot` | Tau Ceti | def | `TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean`, line 137 | `cor:completion-nonzero-elements`, `cor:forcing-equivalence-boolean-algebras`, `thm:distributive-law-completion` | Tau Ceti |  |
+| `TauCeti.Forcing.CompletionMap.trans` | Tau Ceti | def | `TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean`, line 118 | `lem:completion-map-composition` | Tau Ceti |  |
+| `TauCeti.Forcing.ForcingEquivalent` | Tau Ceti | def | `TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean`, line 264 | `def:forcing-equivalent` | Tau Ceti |  |
+| `TauCeti.Forcing.ForcingEquivalent.isCCC_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Invariance.lean`, line 115 | `thm:chain-conditions-completion` | Tau Ceti |  |
+| `TauCeti.Forcing.ForcingEquivalent.isKnaster_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Invariance.lean`, line 120 | `thm:chain-conditions-completion` | Tau Ceti |  |
+| `TauCeti.Forcing.ForcingEquivalent.isLtDistributive` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Invariance.lean`, line 140 | `cor:distributive-forcing-equivalence` | Tau Ceti |  |
+| `TauCeti.Forcing.ForcingEquivalent.isLtDistributive_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Invariance.lean`, line 148 | `cor:distributive-forcing-equivalence` | Tau Ceti |  |
+| `TauCeti.Forcing.ForcingEquivalent.isSigmaCentered_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Invariance.lean`, line 131 | `thm:chain-conditions-completion` | Tau Ceti |  |
+| `TauCeti.Forcing.ForcingEquivalent.isSigmaLinked_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Invariance.lean`, line 125 | `thm:chain-conditions-completion` | Tau Ceti |  |
+| `TauCeti.Forcing.ForcingEquivalent.refl` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean`, line 276 | `def:forcing-equivalent` | Tau Ceti |  |
+| `TauCeti.Forcing.ForcingEquivalent.symm` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean`, line 280 | `def:forcing-equivalent` | Tau Ceti |  |
+| `TauCeti.Forcing.ForcingEquivalent.trans` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean`, line 284 | `def:forcing-equivalent` | Tau Ceti |  |
 | `TauCeti.Forcing.IsCCC` | Tau Ceti | def | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 252 | `def:forcing-chain-conditions` | Tau Ceti |  |
 | `TauCeti.Forcing.IsCCC.countable_of_pairwise` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 378 | `prop:chain-condition-families` | Tau Ceti |  |
 | `TauCeti.Forcing.IsCCC.of_isCoinitial_range` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 419 | `thm:chain-conditions-dense-embeddings` | Tau Ceti |  |
@@ -10600,6 +10706,9 @@ group.
 | `TauCeti.Forcing.IsLtDistributive` | Tau Ceti | def | `TauCeti/SetTheory/Forcing/Distributive.lean`, line 92 | `def:closed-distributive-forcing` | Tau Ceti |  |
 | `TauCeti.Forcing.IsLtDistributive.mono` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/Distributive.lean`, line 152 | `prop:closed-distributive-basic` | Tau Ceti |  |
 | `TauCeti.Forcing.IsLtDistributive.of_isCoinitial_range` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/Distributive.lean`, line 271 | `thm:distributive-dense-embeddings` | Tau Ceti |  |
+| `TauCeti.Forcing.IsLtDistributiveLaw` | Tau Ceti | def | `TauCeti/SetTheory/Forcing/Distributive.lean`, line 357 | `def:distributive-law` | Tau Ceti |  |
+| `TauCeti.Forcing.IsLtDistributiveLaw.iInf_iSup_eq` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/Distributive.lean`, line 381 | `prop:distributive-law-basic` | Tau Ceti |  |
+| `TauCeti.Forcing.IsLtDistributiveLaw.mono` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/Distributive.lean`, line 394 | `prop:distributive-law-basic` | Tau Ceti |  |
 | `TauCeti.Forcing.IsSigmaCentered` | Tau Ceti | def | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 235 | `def:forcing-chain-conditions` | Tau Ceti |  |
 | `TauCeti.Forcing.IsSigmaCentered.isSigmaLinked` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 283 | `thm:chain-condition-hierarchy` | Tau Ceti |  |
 | `TauCeti.Forcing.IsSigmaCentered.of_isCoinitial_range` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 468 | `thm:chain-conditions-dense-embeddings` | Tau Ceti |  |
@@ -10607,10 +10716,23 @@ group.
 | `TauCeti.Forcing.IsSigmaLinked.isKnaster` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 289 | `thm:chain-condition-hierarchy` | Tau Ceti |  |
 | `TauCeti.Forcing.IsSigmaLinked.of_isCoinitial_range` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 450 | `thm:chain-conditions-dense-embeddings` | Tau Ceti |  |
 | `TauCeti.Forcing.IsSigmaLinked.of_reflect_compatible` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 461 | `thm:chain-conditions-dense-embeddings` | Tau Ceti |  |
+| `TauCeti.Forcing.RegularCompletion` | Tau Ceti | abbrev | `TauCeti/SetTheory/Forcing/RegularCompletion.lean`, line 76 | `def:regular-cut` | Tau Ceti |  |
+| `TauCeti.Forcing.RegularCompletion.mem_iff_forall_le_exists_le_mem` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion.lean`, line 176 | `def:regular-cut` | Tau Ceti |  |
+| `TauCeti.Forcing.coe_regularCompletionMap` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion.lean`, line 487 | `thm:boolean-completion-unique` | Tau Ceti |  |
+| `TauCeti.Forcing.forcingEquivalent_antisymmetrization` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean`, line 305 | `prop:forcing-equivalence-examples` | Tau Ceti |  |
+| `TauCeti.Forcing.forcingEquivalent_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean`, line 269 | `def:forcing-equivalent` | Tau Ceti |  |
+| `TauCeti.Forcing.forcingEquivalent_iff_nonempty_completionMap` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean`, line 353 | `thm:forcing-equivalence-characterisations` | Tau Ceti |  |
+| `TauCeti.Forcing.forcingEquivalent_of_dense` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean`, line 295 | `prop:forcing-equivalence-examples`, `thm:forcing-equivalence-characterisations` | Tau Ceti |  |
+| `TauCeti.Forcing.forcingEquivalent_orderDual_nat_punit` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Invariance.lean`, line 161 | `ex:distributivity-not-separative` | Tau Ceti |  |
+| `TauCeti.Forcing.forcingEquivalent_punit_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean`, line 377 | `prop:trivial-forcing` | Tau Ceti |  |
+| `TauCeti.Forcing.forcingEquivalent_withTop_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean`, line 319 | `prop:forcing-equivalence-examples` | Tau Ceti |  |
+| `TauCeti.Forcing.iSup₂_regularCondition` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion.lean`, line 150 | `prop:canonical-map-regular-cuts` | Tau Ceti |  |
 | `TauCeti.Forcing.isCCC_iff_of_isCoinitial_range` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 501 | `thm:chain-conditions-dense-embeddings` | Tau Ceti |  |
 | `TauCeti.Forcing.isCountablyDistributive_iff_of_isCoinitial_range` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/Distributive.lean`, line 331 | `thm:distributive-dense-embeddings` | Tau Ceti |  |
 | `TauCeti.Forcing.isKnaster_iff_of_isCoinitial_range` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 508 | `thm:chain-conditions-dense-embeddings` | Tau Ceti |  |
 | `TauCeti.Forcing.isLtClosed_aleph_one_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/Distributive.lean`, line 206 | `prop:closed-distributive-basic` | Tau Ceti |  |
+| `TauCeti.Forcing.isLtDistributiveLaw_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/Distributive.lean`, line 366 | `def:distributive-law` | Tau Ceti |  |
+| `TauCeti.Forcing.isLtDistributiveLaw_of_completelyDistribLattice` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/Distributive.lean`, line 399 | `prop:distributive-law-basic` | Tau Ceti |  |
 | `TauCeti.Forcing.isLtDistributive_aleph_one_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/Distributive.lean`, line 221 | `prop:closed-distributive-basic` | Tau Ceti |  |
 | `TauCeti.Forcing.isLtDistributive_iff_of_isCoinitial_range` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/Distributive.lean`, line 303 | `thm:distributive-dense-embeddings` | Tau Ceti |  |
 | `TauCeti.Forcing.isLtDistributive_of_isCoinitial_of_isLtClosed` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/Distributive.lean`, line 346 | `cor:closed-dense-subset` | Tau Ceti |  |
@@ -10618,7 +10740,19 @@ group.
 | `TauCeti.Forcing.isSigmaCentered_iff_of_isCoinitial_range` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 522 | `thm:chain-conditions-dense-embeddings` | Tau Ceti |  |
 | `TauCeti.Forcing.isSigmaCentered_of_countable` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 349 | `thm:chain-condition-hierarchy` | Tau Ceti |  |
 | `TauCeti.Forcing.isSigmaLinked_iff_of_isCoinitial_range` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 515 | `thm:chain-conditions-dense-embeddings` | Tau Ceti |  |
-| `TauCeti.Forcing.not_isCountablyDistributive_orderDual_nat` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/Distributive.lean`, line 245 | `ex:not-distributive` | Tau Ceti |  |
+| `TauCeti.Forcing.mem_regularCondition_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion.lean`, line 99 | `def:regular-cut`, `prop:separative-order` | Tau Ceti |  |
+| `TauCeti.Forcing.nonempty_completionMap_prop_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean`, line 359 | `prop:trivial-forcing` | Tau Ceti |  |
+| `TauCeti.Forcing.nonempty_regularCompletion_orderIso_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean`, line 348 | `cor:forcing-equivalence-boolean-algebras`, `thm:forcing-equivalence-characterisations` | Tau Ceti |  |
+| `TauCeti.Forcing.nonempty_regularCompletion_orderIso_prop_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion/Equivalence.lean`, line 371 | `prop:trivial-forcing` | Tau Ceti |  |
+| `TauCeti.Forcing.nontrivial_regularCompletion_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion.lean`, line 159 | `thm:regular-cuts-boolean` | Tau Ceti |  |
+| `TauCeti.Forcing.not_isCountablyDistributive_orderDual_nat` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/Distributive.lean`, line 245 | `ex:distributivity-not-separative`, `ex:not-distributive` | Tau Ceti |  |
+| `TauCeti.Forcing.regularCompletionMap` | Tau Ceti | def | `TauCeti/SetTheory/Forcing/RegularCompletion.lean`, line 479 | `thm:boolean-completion-unique` | Tau Ceti |  |
+| `TauCeti.Forcing.regularCondition` | Tau Ceti | def | `TauCeti/SetTheory/Forcing/RegularCompletion.lean`, line 85 | `def:regular-cut` | Tau Ceti |  |
+| `TauCeti.Forcing.regularConditionEmbedding` | Tau Ceti | def | `TauCeti/SetTheory/Forcing/RegularCompletion.lean`, line 188 | `def:separative-forcing`, `prop:canonical-map-regular-cuts` | Tau Ceti |  |
+| `TauCeti.Forcing.regularCondition_def` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion.lean`, line 88 | `def:regular-cut` | Tau Ceti |  |
+| `TauCeti.Forcing.regularCondition_inf_regularCondition_ne_bot_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion.lean`, line 139 | `prop:canonical-map-regular-cuts` | Tau Ceti |  |
+| `TauCeti.Forcing.regularCondition_le_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion.lean`, line 113 | `prop:canonical-map-regular-cuts` | Tau Ceti |  |
+| `TauCeti.Forcing.regularCondition_le_regularCondition_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/RegularCompletion.lean`, line 128 | `prop:canonical-map-regular-cuts` | Tau Ceti |  |
 | `TauCeti.FractionalSobolev` | Tau Ceti | abbrev | `TauCeti/Analysis/Sobolev/Fractional/Basic.lean`, line 287 | `def:fractional-sobolev-space` | Tau Ceti |  |
 | `TauCeti.FractionalSobolev.mem_range_toLp_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Fractional/Basic.lean`, line 354 | `def:fractional-sobolev-space` | Tau Ceti |  |
 | `TauCeti.FractionalSobolev.norm_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Fractional/Basic.lean`, line 364 | `def:fractional-sobolev-space` | Tau Ceti |  |
