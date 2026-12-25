@@ -35,6 +35,7 @@ linear spaces and Banach spaces; Banach lattices* introduces
 [the duals of the classical spaces and adjoint operators](#sec-duality),
 [the weak and weak\* topologies, with the Banach–Alaoglu theorem, Goldstine's theorem,
 and the Krein–Šmulian theorem](#sec-weak-topologies),
+[the weak-star derived sets of subspaces and convex sets](#sec-weak-star-derived-sets),
 [reflexivity, with the Eberlein–Šmulian theorem and James's theorem](#sec-reflexivity), and
 [separable spaces and universal spaces](#sec-separability); then
 [Schauder bases and basic sequences and a separable space without a
@@ -132,7 +133,8 @@ ideals of the corona and multiplier algebras of simple AF algebras are studied w
 ([](#sec-corona-ideals)). Two further pages treat the derivation length and automorphism
 length of separable unital C*-algebras ([](#sec-derivation-automorphism-length)) and their
 dependence on the primitive ideal space ([](#sec-lengths-primitive-ideal-space)). Cartan pairs
-and their model by twisted groupoids ([](#sec-cartan-pairs)) lead to the relative lengths of a
+and their model by twisted groupoids ([](#sec-cartan-pairs)), with normaliser correction for
+them ([](#sec-normaliser-correction-cartan-pairs)), lead to the relative lengths of a
 Cartan pair, which grade its derivations and automorphisms that preserve the diagonal
 ([](#sec-relative-lengths-cartan-pairs)), and to its dynamical length, which compares the
 cohomological lengths of its Weyl groupoid with these lengths

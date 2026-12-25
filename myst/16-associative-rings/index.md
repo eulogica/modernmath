@@ -25,7 +25,8 @@ treats
 [the lattice of principal right ideals, von Neumann's coordinatisation theorem,
 and rank functions](#sec-principal-right-ideals),
 and treats [unit-regular rings, cancellation, and the separativity
-problem](#sec-unit-regular).
+problem](#sec-unit-regular), and
+[separative exchange rings, with the Extension Theorem](#sec-separative-exchange-rings).
 *16Kxx Division rings and semisimple Artin rings* proves that finite
 [division rings are commutative and determines the
 division algebras over the real numbers](#sec-division-rings),

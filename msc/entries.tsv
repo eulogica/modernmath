@@ -125,6 +125,7 @@ stem	primary	secondary	note
 06-order/08-incidence-algebras	06A07	06A11 05A19 11A25	an algebra of functions on a partially ordered set (06A11); the principle of inclusion and exclusion (05A19); Möbius inversion for the divisors of an integer (11A25)
 06-order/01-partially-ordered-groups	06F15	20F60	
 06-order/02-bi-orderable-groups	06F15	20F60	
+06-order/09-chehata-group	06F15	20F60 20E32	
 06-order/03-archimedean-groups	06F15	06F20	Hölder: Archimedean groups are abelian
 06-order/04-convex-subgroups	06F15	06F20 20F60	Hahn's embedding theorem is for ordered abelian groups
 06-order/05-lattice-ordered-groups	06F15	06F20	
@@ -151,6 +152,7 @@ stem	primary	secondary	note
 16-associative-rings/04-regular-rings	16E50		
 16-associative-rings/05-principal-right-ideals	16E50	06C20	coordinatisation of continuous geometries
 16-associative-rings/06-unit-regular	16E50	16U60 16D70	
+16-associative-rings/23-separative-exchange-rings	16E50	16D70 16U60	
 16-associative-rings/07-division-rings	16K40	16K20 12E15	
 16-associative-rings/08-maximal-subfields	16K20	16K50	
 16-associative-rings/09-central-simple-algebras	16K50	16K20	
@@ -287,6 +289,7 @@ stem	primary	secondary	note
 46-functional-analysis/06-finite-dimension	46B20		
 46-functional-analysis/07-duality	46B10	47A05 46E30	
 46-functional-analysis/08-weak-topologies	46B10	46A20 46B50	
+46-functional-analysis/109-weak-star-derived-sets	46B10	46B20	
 46-functional-analysis/09-reflexivity	46B10	46B50	
 46-functional-analysis/10-separability	46B20	46B04	universal separable spaces (isometric)
 46-functional-analysis/11-schauder-bases	46B15	46B28	
@@ -353,6 +356,7 @@ stem	primary	secondary	note
 46-functional-analysis/51-derivation-automorphism-length	46L57	46L40 03E15 22A05	
 46-functional-analysis/52-lengths-primitive-ideal-space	46L40	46L57 03E15 54H05	
 46-functional-analysis/53-cartan-pairs	46L05	22A22 46L55	
+46-functional-analysis/110-normaliser-correction-cartan-pairs	46L05	46L40 46L57 22A22	
 46-functional-analysis/73-relative-lengths-cartan-pairs	46L40	46L57 22A22 03E15	
 46-functional-analysis/54-dynamical-length-cartan-pairs	46L40	46L57 22A22 03E15 54H05	
 46-functional-analysis/55-fell-algebras	46L05	46L35 46L45	
