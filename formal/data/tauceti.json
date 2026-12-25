@@ -595,6 +595,22 @@
    "start": 88,
    "kind": "theorem"
   },
+  "Isometry.existsUnique_pgl_smul_eq": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Isometry.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Isometry",
+   "line": 146,
+   "end": 149,
+   "start": 144,
+   "kind": "theorem"
+  },
+  "Isometry.exists_psl_smul_eq_iff_mdifferentiable": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Isometry/Orientation.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Isometry.Orientation",
+   "line": 160,
+   "end": 164,
+   "start": 158,
+   "kind": "theorem"
+  },
   "LinearMap.HasFiniteRange.isCompactOperator": {
    "file": "TauCeti/Analysis/Normed/Operator/Compact/Finite/Rank.lean",
    "module": "TauCeti.Analysis.Normed.Operator.Compact.Finite.Rank",
@@ -633,6 +649,46 @@
    "line": 43,
    "end": 68,
    "start": 42,
+   "kind": "theorem"
+  },
+  "Matrix.SpecialLinearGroup.abs_le_dist_dilation_smul": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Displacement.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Displacement",
+   "line": 344,
+   "end": 348,
+   "start": 343,
+   "kind": "theorem"
+  },
+  "Matrix.SpecialLinearGroup.cosh_dist_dilation_smul": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Displacement.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Displacement",
+   "line": 331,
+   "end": 341,
+   "start": 328,
+   "kind": "theorem"
+  },
+  "Matrix.SpecialLinearGroup.cosh_dist_smul_of_smul_eq_self": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Displacement.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Displacement",
+   "line": 168,
+   "end": 194,
+   "start": 164,
+   "kind": "theorem"
+  },
+  "Matrix.SpecialLinearGroup.dist_dilation_smul_I": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Displacement.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Displacement",
+   "line": 352,
+   "end": 354,
+   "start": 350,
+   "kind": "theorem"
+  },
+  "Matrix.SpecialLinearGroup.smul_I_eq_I_iff": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Rotation.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Rotation",
+   "line": 79,
+   "end": 88,
+   "start": 77,
    "kind": "theorem"
   },
   "MeasurableSet.exists_nat_bool_injection_of_not_countable": {
@@ -2618,6 +2674,334 @@
    "end": 71,
    "start": 68,
    "kind": "def"
+  },
+  "TauCeti.UpperHalfPlane.ConvexPolygon.exists_interiorAngle_eq_iff": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex/Triangle/Basic.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.Triangle.Basic",
+   "line": 273,
+   "end": 304,
+   "start": 269,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.ConvexPolygon.sum_interiorAngle_lt": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex/GaussBonnet.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.GaussBonnet",
+   "line": 243,
+   "end": 247,
+   "start": 241,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.closure_rightHalfPlane": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/HalfPlane.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.HalfPlane",
+   "line": 225,
+   "end": 231,
+   "start": 223,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.disjoint_rightHalfPlane_leftHalfPlane": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/HalfPlane.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.HalfPlane",
+   "line": 169,
+   "end": 175,
+   "start": 168,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.eq_geodesicBetween_of_geodesicLine_eq": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Between.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Between",
+   "line": 72,
+   "end": 86,
+   "start": 69,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.exists_eq_conj_dilation_of_two_lt_abs_trace": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Endpoint.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Endpoint",
+   "line": 508,
+   "end": 520,
+   "start": 505,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.exists_geodesicLine_zero_eq_and_dist_eq": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic",
+   "line": 262,
+   "end": 266,
+   "start": 260,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.geodesicLine": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic",
+   "line": 89,
+   "end": 90,
+   "start": 88,
+   "kind": "def"
+  },
+  "TauCeti.UpperHalfPlane.geodesicReflection": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Reflection.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Reflection",
+   "line": 158,
+   "end": 160,
+   "start": 156,
+   "kind": "def"
+  },
+  "TauCeti.UpperHalfPlane.geodesicReflection_apply_eq_self_iff": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Reflection.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Reflection",
+   "line": 224,
+   "end": 235,
+   "start": 222,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.geodesicReflection_geodesicReflection": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Reflection.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Reflection",
+   "line": 192,
+   "end": 195,
+   "start": 190,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.geodesicReflection_mem_leftHalfPlane_iff": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Reflection.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Reflection",
+   "line": 254,
+   "end": 258,
+   "start": 252,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.geodesicSegment_subset_closure_rightHalfPlane": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Segment.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Segment",
+   "line": 404,
+   "end": 408,
+   "start": 403,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.geodesicSegment_subset_rightHalfPlane": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Segment.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Segment",
+   "line": 397,
+   "end": 401,
+   "start": 395,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.geodesicSegment_subset_triangle": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Triangle/Convex.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Triangle.Convex",
+   "line": 100,
+   "end": 105,
+   "start": 99,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.interiorAngle_lt_pi": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Orientation.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Orientation",
+   "line": 284,
+   "end": 288,
+   "start": 283,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.interiorAngle_pos": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Orientation.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Orientation",
+   "line": 278,
+   "end": 281,
+   "start": 277,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.interiorAngle_smul": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/InteriorAngle.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.InteriorAngle",
+   "line": 60,
+   "end": 64,
+   "start": 59,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.isCompact_triangle": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Triangle/Convex.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Triangle.Convex",
+   "line": 208,
+   "end": 219,
+   "start": 207,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.isOpen_rightHalfPlane": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/HalfPlane.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.HalfPlane",
+   "line": 148,
+   "end": 149,
+   "start": 147,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.isPreconnected_rightHalfPlane": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/HalfPlane.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.HalfPlane",
+   "line": 156,
+   "end": 166,
+   "start": 155,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.isometry_J_smul": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/ProperAction.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction",
+   "line": 70,
+   "end": 73,
+   "start": 68,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.isometry_geodesicLine": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic",
+   "line": 112,
+   "end": 113,
+   "start": 112,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.leftHalfPlane": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/HalfPlane.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.HalfPlane",
+   "line": 93,
+   "end": 93,
+   "start": 91,
+   "kind": "def"
+  },
+  "TauCeti.UpperHalfPlane.mdifferentiable_pgl_smul_iff": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Isometry/Orientation.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Isometry.Orientation",
+   "line": 127,
+   "end": 131,
+   "start": 125,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.mem_leftHalfPlane_perpBisector_iff": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Bisector/Geometry.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Bisector.Geometry",
+   "line": 142,
+   "end": 147,
+   "start": 140,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.mem_range_geodesicLine_geodesicBetween_iff_of_re_ne": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Semicircle.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Semicircle",
+   "line": 347,
+   "end": 354,
+   "start": 345,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.mem_range_geodesicLine_iff": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic",
+   "line": 176,
+   "end": 178,
+   "start": 175,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.mem_range_geodesicLine_iff_normSq_eq": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Endpoint.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Endpoint",
+   "line": 385,
+   "end": 396,
+   "start": 382,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.mem_range_geodesicLine_perpBisector_iff": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Bisector/Geometry.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Bisector.Geometry",
+   "line": 158,
+   "end": 162,
+   "start": 157,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.mem_rightHalfPlane_perpBisector_iff": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Bisector/Geometry.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Bisector.Geometry",
+   "line": 151,
+   "end": 155,
+   "start": 149,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.pglEquivIsometryEquiv": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Isometry.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Isometry",
+   "line": 154,
+   "end": 160,
+   "start": 151,
+   "kind": "def"
+  },
+  "TauCeti.UpperHalfPlane.range_geodesicLine": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic",
+   "line": 167,
+   "end": 169,
+   "start": 166,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.range_geodesicLine_eq_of_mem": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Between.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Between",
+   "line": 139,
+   "end": 144,
+   "start": 138,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.rightHalfPlane": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/HalfPlane.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.HalfPlane",
+   "line": 89,
+   "end": 89,
+   "start": 87,
+   "kind": "def"
+  },
+  "TauCeti.UpperHalfPlane.rightHalfPlane_union_range_geodesicLine_union_leftHalfPlane": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/HalfPlane.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.HalfPlane",
+   "line": 198,
+   "end": 208,
+   "start": 195,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.smul_triangle": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Triangle.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Triangle",
+   "line": 279,
+   "end": 282,
+   "start": 278,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.volume_idealRegion": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/IdealRegion.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.IdealRegion",
+   "line": 158,
+   "end": 210,
+   "start": 154,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.volume_idealRegionAbove": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/IdealRegion.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.IdealRegion",
+   "line": 263,
+   "end": 279,
+   "start": 261,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.volume_idealRegion_neg_one_one": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/IdealRegion.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.IdealRegion",
+   "line": 213,
+   "end": 215,
+   "start": 212,
+   "kind": "theorem"
+  },
+  "TauCeti.UpperHalfPlane.volume_triangle": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Triangle.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Triangle",
+   "line": 712,
+   "end": 731,
+   "start": 710,
+   "kind": "theorem"
   },
   "TauCeti.VariationalChecks.continuous_neg_norm": {
    "file": "TauCeti/Examples/Analysis/Variational/WeakLowerSemicontinuity.lean",
@@ -5201,6 +5585,46 @@
    "line": 335,
    "end": 358,
    "start": 331,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.geodesicSegment": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Segment.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Segment",
+   "line": 59,
+   "end": 60,
+   "start": 58,
+   "kind": "def"
+  },
+  "UpperHalfPlane.geodesicSegment_subset_range_geodesicLine": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Segment.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Segment",
+   "line": 90,
+   "end": 92,
+   "start": 89,
+   "kind": "theorem"
+  },
+  "UpperHalfPlane.interiorAngle": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/InteriorAngle.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.InteriorAngle",
+   "line": 35,
+   "end": 36,
+   "start": 33,
+   "kind": "def"
+  },
+  "UpperHalfPlane.triangle": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Triangle.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Triangle",
+   "line": 146,
+   "end": 147,
+   "start": 144,
+   "kind": "def"
+  },
+  "UpperHalfPlane.triangle_def": {
+   "file": "TauCeti/Analysis/Complex/UpperHalfPlane/Triangle.lean",
+   "module": "TauCeti.Analysis.Complex.UpperHalfPlane.Triangle",
+   "line": 150,
+   "end": 152,
+   "start": 149,
    "kind": "theorem"
   },
   "WeakDual.isCompact_polar_of_mem_nhds": {

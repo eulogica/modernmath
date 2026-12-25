@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 9644 | 654 | 0 | 10298 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 9677 | 707 | 0 | 10384 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -4319,10 +4319,13 @@ group.
 | `MapClusterPt.tendsto_subseq` | Mathlib | theorem | `Mathlib/Topology/Bases.lean`, line 765 | `thm:cluster-point-subsequence` | Mathlib |  |
 | `Matrix.GeneralLinearGroup` | Mathlib | abbrev | `Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Defs.lean`, line 43 | `def:matrix-groups` | Mathlib |  |
 | `Matrix.GeneralLinearGroup.continuous_det` | Mathlib | lemma | `Mathlib/Topology/Algebra/Group/Matrix.lean`, line 61 | `prop:general-linear-groups` | Mathlib |  |
+| `Matrix.IsElliptic` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/FinTwo.lean`, line 138 | `def:elliptic-parabolic-hyperbolic` | Mathlib |  |
 | `Matrix.IsHermitian` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/Hermitian.lean`, line 44 | `def:positive-semidefinite-kernel` | Mathlib |  |
+| `Matrix.IsHyperbolic` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/FinTwo.lean`, line 135 | `def:elliptic-parabolic-hyperbolic` | Mathlib |  |
 | `Matrix.IsIrreducible` | Mathlib | structure | `Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean`, line 83 | `def:irreducible-matrix` | Mathlib |  |
 | `Matrix.IsIrreducible.exists_pos` | Mathlib | lemma | `Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean`, line 96 | `prop:irreducible-matrix-transpose` | Mathlib |  |
 | `Matrix.IsIrreducible.transpose` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean`, line 207 | `prop:irreducible-matrix-transpose` | Mathlib |  |
+| `Matrix.IsParabolic` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/FinTwo.lean`, line 38 | `def:elliptic-parabolic-hyperbolic` | Mathlib |  |
 | `Matrix.IsPrimitive` | Mathlib | structure | `Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean`, line 89 | `def:primitive-matrix` | Mathlib |  |
 | `Matrix.IsPrimitive.isIrreducible` | Mathlib | theorem | `Mathlib/LinearAlgebra/Matrix/Irreducible/Defs.lean`, line 183 | `prop:primitive-irreducible` | Mathlib |  |
 | `Matrix.PosSemidef` | Mathlib | def | `Mathlib/LinearAlgebra/Matrix/PosDef.lean`, line 63 | `def:positive-semidefinite-kernel`, `prop:positive-semidefinite-kernel-forms` | Mathlib |  |
@@ -8150,8 +8153,38 @@ group.
 | `Units.oneSub` | Mathlib | def | `Mathlib/Analysis/SpecificLimits/Normed.lean`, line 472 | `prop:neumann-series`, `thm:spectrum-compact` | Mathlib |  |
 | `Units.range_embedProduct` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Units.lean`, line 104 | `prop:units-closed-embedding` | Mathlib |  |
 | `Units.topology_eq_inf` | Mathlib | lemma | `Mathlib/Topology/Algebra/Constructions.lean`, line 121 | `prop:unit-topology-maps` | Mathlib |  |
+| `UpperHalfPlane` | Mathlib | structure | `Mathlib/Analysis/Complex/UpperHalfPlane/Basic.lean`, line 28 | `def:hyperbolic-plane` | Mathlib |  |
+| `UpperHalfPlane.coe_smul` | Mathlib | lemma | `Mathlib/Analysis/Complex/UpperHalfPlane/MoebiusAction.lean`, line 189 | `def:moebius-half-plane` | Mathlib |  |
+| `UpperHalfPlane.cosh_dist` | Mathlib | theorem | `Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean`, line 70 | `prop:hyperbolic-distance-formulas` | Mathlib |  |
+| `UpperHalfPlane.cosh_dist'` | Mathlib | theorem | `Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean`, line 126 | `prop:hyperbolic-distance-formulas` | Mathlib |  |
+| `UpperHalfPlane.cosh_half_dist` | Mathlib | theorem | `Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean`, line 52 | `prop:hyperbolic-distance-formulas` | Mathlib |  |
+| `UpperHalfPlane.dist_comm` | Mathlib | theorem | `Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean`, line 84 | `thm:hyperbolic-distance` | Mathlib |  |
+| `UpperHalfPlane.dist_eq` | Mathlib | theorem | `Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean`, line 45 | `def:hyperbolic-plane` | Mathlib |  |
+| `UpperHalfPlane.dist_log_im_le` | Mathlib | theorem | `Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean`, line 218 | `prop:hyperbolic-vertical-distance` | Mathlib |  |
+| `UpperHalfPlane.dist_of_re_eq` | Mathlib | theorem | `Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean`, line 206 | `prop:hyperbolic-vertical-distance` | Mathlib |  |
+| `UpperHalfPlane.dist_triangle` | Mathlib | theorem | `Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean`, line 101 | `thm:hyperbolic-distance` | Mathlib |  |
+| `UpperHalfPlane.exp_half_dist` | Mathlib | theorem | `Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean`, line 66 | `prop:hyperbolic-distance-formulas` | Mathlib |  |
+| `UpperHalfPlane.forall_smul_eq_self_iff_mem_center` | Mathlib | theorem | `Mathlib/Analysis/Complex/UpperHalfPlane/FixedPoints.lean`, line 183 | `prop:moebius-action` | Mathlib |  |
+| `UpperHalfPlane.glAction` | Mathlib | instance | `Mathlib/Analysis/Complex/UpperHalfPlane/MoebiusAction.lean`, line 182 | `def:moebius-half-plane`, `prop:moebius-action` | Mathlib |  |
+| `UpperHalfPlane.gl_smul_eq_self_iff_eq_fixedPt` | Mathlib | theorem | `Mathlib/Analysis/Complex/UpperHalfPlane/FixedPoints.lean`, line 152 | `thm:classification-half-plane-isometries` | Mathlib |  |
+| `UpperHalfPlane.im_div_exp_dist_le` | Mathlib | theorem | `Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean`, line 232 | `prop:hyperbolic-vertical-distance` | Mathlib |  |
+| `UpperHalfPlane.im_le_im_mul_exp_dist` | Mathlib | theorem | `Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean`, line 228 | `prop:hyperbolic-vertical-distance` | Mathlib |  |
+| `UpperHalfPlane.im_smul_eq_div_normSq` | Mathlib | lemma | `Mathlib/Analysis/Complex/UpperHalfPlane/MoebiusAction.lean`, line 220 | `prop:moebius-action` | Mathlib |  |
+| `UpperHalfPlane.image_coe_ball` | Mathlib | theorem | `Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean`, line 292 | `thm:hyperbolic-discs` | Mathlib |  |
+| `UpperHalfPlane.image_coe_closedBall` | Mathlib | theorem | `Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean`, line 283 | `thm:hyperbolic-discs` | Mathlib |  |
+| `UpperHalfPlane.image_coe_sphere` | Mathlib | theorem | `Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean`, line 301 | `thm:hyperbolic-discs` | Mathlib |  |
 | `UpperHalfPlane.instContinuousSMulSL2R` | Mathlib | instance | `Mathlib/Analysis/Complex/UpperHalfPlane/ProperAction.lean`, line 45 | `prop:discrete-subgroups-half-plane` | Mathlib |  |
 | `UpperHalfPlane.instProperlyDiscontinuousSL2RSubgroup` | Mathlib | instance | `Mathlib/Analysis/Complex/UpperHalfPlane/ProperAction.lean`, line 128 | `prop:discrete-subgroups-half-plane` | Mathlib |  |
+| `UpperHalfPlane.isElliptic_of_exists_smul_eq_self` | Mathlib | theorem | `Mathlib/Analysis/Complex/UpperHalfPlane/FixedPoints.lean`, line 120 | `thm:classification-half-plane-isometries` | Mathlib |  |
+| `UpperHalfPlane.isPretransitiveSL2R` | Mathlib | instance | `Mathlib/Analysis/Complex/UpperHalfPlane/MoebiusAction.lean`, line 362 | `prop:half-plane-transitivity` | Mathlib |  |
+| `UpperHalfPlane.isometry_vertical_line` | Mathlib | theorem | `Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean`, line 315 | `prop:hyperbolic-vertical-distance` | Mathlib |  |
+| `UpperHalfPlane.metricSpaceAux` | Mathlib | def | `Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean`, line 116 | `thm:hyperbolic-distance` | Mathlib |  |
+| `UpperHalfPlane.mul_smul'` | Mathlib | theorem | `Mathlib/Analysis/Complex/UpperHalfPlane/MoebiusAction.lean`, line 161 | `prop:moebius-action` | Mathlib |  |
+| `UpperHalfPlane.sinh_half_dist` | Mathlib | theorem | `Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean`, line 48 | `prop:hyperbolic-distance-formulas` | Mathlib |  |
+| `UpperHalfPlane.sinh_half_dist_add_dist` | Mathlib | theorem | `Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean`, line 74 | `thm:hyperbolic-distance` | Mathlib |  |
+| `UpperHalfPlane.tanh_half_dist` | Mathlib | theorem | `Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean`, line 61 | `prop:hyperbolic-distance-formulas` | Mathlib |  |
+| `UpperHalfPlane.volume_def` | Mathlib | theorem | `Mathlib/Analysis/Complex/UpperHalfPlane/Measure.lean`, line 48 | `def:hyperbolic-area` | Mathlib |  |
+| `UpperHalfPlane.volume_eq_lintegral` | Mathlib | lemma | `Mathlib/Analysis/Complex/UpperHalfPlane/Measure.lean`, line 76 | `def:hyperbolic-area` | Mathlib |  |
 | `UpperHemicontinuous` | Mathlib | abbrev | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 658 | `def:hemicontinuous` | Mathlib |  |
 | `UpperHemicontinuous.isClosed_domain` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 348 | `prop:hemicontinuous-operations` | Mathlib |  |
 | `UpperHemicontinuousAt` | Mathlib | abbrev | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 652 | `def:hemicontinuous` | Mathlib |  |
@@ -9848,11 +9881,18 @@ group.
 | `IsLocalMinOn.hasFDerivWithinAt_apply_eq_zero_of_mem_direction` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/FirstVariation.lean`, line 54 | `thm:first-variation` | Tau Ceti |  |
 | `IsLocalMinOn.hasFDerivWithinAt_apply_sub_nonneg` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/FirstVariation.lean`, line 66 | `thm:first-variation` | Tau Ceti |  |
 | `IsLocalMinOn.nonneg_of_hasDerivWithinAt_add_smul_sub` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/FirstVariation.lean`, line 91 | `thm:first-variation` | Tau Ceti |  |
+| `Isometry.existsUnique_pgl_smul_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Isometry.lean`, line 146 | `thm:isometry-group-hyperbolic-plane` | Tau Ceti |  |
+| `Isometry.exists_psl_smul_eq_iff_mdifferentiable` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Isometry/Orientation.lean`, line 160 | `thm:isometry-group-hyperbolic-plane` | Tau Ceti |  |
 | `LinearMap.HasFiniteRange.isCompactOperator` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Compact/Finite/Rank.lean`, line 52 | `prop:compact-operators` | Tau Ceti |  |
 | `LinearPMap.apply_integral` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Integral/Bochner/LinearPMap.lean`, line 104 | `thm:bochner-closed-operators` | Tau Ceti |  |
 | `LinearPMap.integral_mem_domain` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Integral/Bochner/LinearPMap.lean`, line 96 | `thm:bochner-closed-operators` | Tau Ceti |  |
 | `LinearPMap.integral_mem_graph` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Integral/Bochner/LinearPMap.lean`, line 79 | `thm:bochner-closed-operators` | Tau Ceti |  |
 | `LipschitzWith.isLipschitzDomainWith_normalEpigraph` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Epigraph.lean`, line 43 | `ex:lipschitz-domains` | Tau Ceti |  |
+| `Matrix.SpecialLinearGroup.abs_le_dist_dilation_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Displacement.lean`, line 344 | `prop:hyperbolic-displacement` | Tau Ceti |  |
+| `Matrix.SpecialLinearGroup.cosh_dist_dilation_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Displacement.lean`, line 331 | `prop:hyperbolic-displacement` | Tau Ceti |  |
+| `Matrix.SpecialLinearGroup.cosh_dist_smul_of_smul_eq_self` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Displacement.lean`, line 168 | `prop:hyperbolic-displacement` | Tau Ceti |  |
+| `Matrix.SpecialLinearGroup.dist_dilation_smul_I` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Displacement.lean`, line 352 | `prop:hyperbolic-displacement` | Tau Ceti |  |
+| `Matrix.SpecialLinearGroup.smul_I_eq_I_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Rotation.lean`, line 79 | `prop:half-plane-transitivity` | Tau Ceti |  |
 | `MeasurableSet.exists_nat_bool_injection_of_not_countable` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/Perfect.lean`, line 51 | `thm:perfect-set-borel` | Tau Ceti |  |
 | `MeasurableSet.mk_eq_continuum_of_not_countable` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/Perfect.lean`, line 63 | `thm:perfect-set-borel` | Tau Ceti |  |
 | `MeasurableSet.vaughtTransform` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/VaughtTransform.lean`, line 153 | `thm:vaught` | Tau Ceti |  |
@@ -10101,6 +10141,47 @@ group.
 | `TauCeti.RelationalConfiguration.not_analyticSet_wellOrderClass` | Tau Ceti | theorem | `TauCeti/ModelTheory/RelationalConfiguration/WellOrder.lean`, line 294 | `prop:lo-wo` | Tau Ceti |  |
 | `TauCeti.RelationalConfiguration.not_measurableSet_classIso_of_borelComplete` | Tau Ceti | theorem | `TauCeti/ModelTheory/RelationalConfiguration/NotBorel.lean`, line 101 | `thm:complete-analytic` | Tau Ceti |  |
 | `TauCeti.SeqLowerSemicontinuousOn` | Tau Ceti | def | `TauCeti/Topology/Semicontinuity/Sequences.lean`, line 70 | `def:weakly-lower-semicontinuous` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.ConvexPolygon.exists_interiorAngle_eq_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex/Triangle/Basic.lean`, line 273 | `thm:triangle-with-given-angles` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.ConvexPolygon.sum_interiorAngle_lt` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Polygon/Convex/GaussBonnet.lean`, line 243 | `thm:gauss-bonnet-triangles` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.closure_rightHalfPlane` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/HalfPlane.lean`, line 225 | `thm:hyperbolic-half-planes` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.disjoint_rightHalfPlane_leftHalfPlane` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/HalfPlane.lean`, line 169 | `thm:hyperbolic-half-planes` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.eq_geodesicBetween_of_geodesicLine_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Between.lean`, line 72 | `prop:half-plane-transitivity`, `thm:hyperbolic-geodesic-lines` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.exists_eq_conj_dilation_of_two_lt_abs_trace` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Endpoint.lean`, line 508 | `thm:classification-half-plane-isometries` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.exists_geodesicLine_zero_eq_and_dist_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic.lean`, line 262 | `prop:half-plane-transitivity`, `thm:hyperbolic-geodesic-lines`, `thm:line-through-two-points` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.geodesicLine` | Tau Ceti | def | `TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic.lean`, line 89 | `def:hyperbolic-line` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.geodesicReflection` | Tau Ceti | def | `TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Reflection.lean`, line 158 | `thm:hyperbolic-reflections` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.geodesicReflection_apply_eq_self_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Reflection.lean`, line 224 | `thm:hyperbolic-reflections` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.geodesicReflection_geodesicReflection` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Reflection.lean`, line 192 | `thm:hyperbolic-reflections` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.geodesicReflection_mem_leftHalfPlane_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Reflection.lean`, line 254 | `thm:hyperbolic-reflections` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.geodesicSegment_subset_closure_rightHalfPlane` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Segment.lean`, line 404 | `thm:hyperbolic-half-planes` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.geodesicSegment_subset_rightHalfPlane` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Segment.lean`, line 397 | `thm:hyperbolic-half-planes` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.geodesicSegment_subset_triangle` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Triangle/Convex.lean`, line 100 | `prop:triangles-compact-convex` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.interiorAngle_lt_pi` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Orientation.lean`, line 284 | `prop:hyperbolic-angles` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.interiorAngle_pos` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Orientation.lean`, line 278 | `prop:hyperbolic-angles` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.interiorAngle_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/InteriorAngle.lean`, line 60 | `prop:hyperbolic-angles` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.isCompact_triangle` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Triangle/Convex.lean`, line 208 | `prop:triangles-compact-convex` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.isOpen_rightHalfPlane` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/HalfPlane.lean`, line 148 | `thm:hyperbolic-half-planes` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.isPreconnected_rightHalfPlane` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/HalfPlane.lean`, line 156 | `thm:hyperbolic-half-planes` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.isometry_J_smul` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/ProperAction.lean`, line 70 | `thm:moebius-isometries` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.isometry_geodesicLine` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic.lean`, line 112 | `thm:hyperbolic-geodesic-lines` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.leftHalfPlane` | Tau Ceti | def | `TauCeti/Analysis/Complex/UpperHalfPlane/HalfPlane.lean`, line 93 | `thm:hyperbolic-half-planes` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.mdifferentiable_pgl_smul_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Isometry/Orientation.lean`, line 127 | `thm:isometry-group-hyperbolic-plane` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.mem_leftHalfPlane_perpBisector_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Bisector/Geometry.lean`, line 142 | `thm:hyperbolic-reflections` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.mem_range_geodesicLine_geodesicBetween_iff_of_re_ne` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Semicircle.lean`, line 347 | `thm:line-through-two-points`, `thm:shape-hyperbolic-lines` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.mem_range_geodesicLine_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic.lean`, line 176 | `thm:shape-hyperbolic-lines` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.mem_range_geodesicLine_iff_normSq_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Endpoint.lean`, line 385 | `thm:shape-hyperbolic-lines` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.mem_range_geodesicLine_perpBisector_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Bisector/Geometry.lean`, line 158 | `thm:hyperbolic-reflections` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.mem_rightHalfPlane_perpBisector_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Bisector/Geometry.lean`, line 151 | `thm:hyperbolic-reflections` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.pglEquivIsometryEquiv` | Tau Ceti | def | `TauCeti/Analysis/Complex/UpperHalfPlane/Isometry.lean`, line 154 | `thm:isometry-group-hyperbolic-plane`, `thm:moebius-isometries` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.range_geodesicLine` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic.lean`, line 167 | `thm:shape-hyperbolic-lines` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.range_geodesicLine_eq_of_mem` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Between.lean`, line 139 | `thm:line-through-two-points` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.rightHalfPlane` | Tau Ceti | def | `TauCeti/Analysis/Complex/UpperHalfPlane/HalfPlane.lean`, line 89 | `thm:hyperbolic-half-planes` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.rightHalfPlane_union_range_geodesicLine_union_leftHalfPlane` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/HalfPlane.lean`, line 198 | `thm:hyperbolic-half-planes` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.smul_triangle` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Triangle.lean`, line 279 | `prop:hyperbolic-angles` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.volume_idealRegion` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/IdealRegion.lean`, line 158 | `lem:area-above-arc` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.volume_idealRegionAbove` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/IdealRegion.lean`, line 263 | `lem:area-above-arc` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.volume_idealRegion_neg_one_one` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/IdealRegion.lean`, line 213 | `lem:area-above-arc` | Tau Ceti |  |
+| `TauCeti.UpperHalfPlane.volume_triangle` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Triangle.lean`, line 712 | `thm:gauss-bonnet-triangles` | Tau Ceti |  |
 | `TauCeti.VariationalChecks.continuous_neg_norm` | Tau Ceti | theorem | `TauCeti/Examples/Analysis/Variational/WeakLowerSemicontinuity.lean`, line 122 | `ex:negative-norm` | Tau Ceti |  |
 | `TauCeti.VariationalChecks.not_hasBoundedSublevelsOn_sq_sub_pow_four` | Tau Ceti | theorem | `TauCeti/Examples/Analysis/Variational/WeakLowerSemicontinuity.lean`, line 59 | `ex:coercive` | Tau Ceti |  |
 | `TauCeti.VariationalChecks.not_seqLowerSemicontinuous_neg_norm_comp_toWeakSpace_symm` | Tau Ceti | theorem | `TauCeti/Examples/Analysis/Variational/WeakLowerSemicontinuity.lean`, line 127 | `ex:negative-norm` | Tau Ceti |  |
@@ -10424,6 +10505,11 @@ group.
 | `TemperedDistribution.exists_norm_iteratedFDeriv_le_mul_norm_toBesselPotentialSpace` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Embedding.lean`, line 527 | `thm:bessel-potential-embedding` | Tau Ceti |  |
 | `TemperedDistribution.exists_norm_toBesselPotentialSpace_mul_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Algebra.lean`, line 175 | `thm:bessel-potential-algebra` | Tau Ceti |  |
 | `TemperedDistribution.memSobolev_neg_of_norm_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/Duality.lean`, line 335 | `thm:bessel-potential-duality` | Tau Ceti |  |
+| `UpperHalfPlane.geodesicSegment` | Tau Ceti | def | `TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Segment.lean`, line 59 | `def:hyperbolic-line` | Tau Ceti |  |
+| `UpperHalfPlane.geodesicSegment_subset_range_geodesicLine` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/Segment.lean`, line 90 | `thm:line-through-two-points` | Tau Ceti |  |
+| `UpperHalfPlane.interiorAngle` | Tau Ceti | def | `TauCeti/Analysis/Complex/UpperHalfPlane/Geodesic/InteriorAngle.lean`, line 35 | `def:hyperbolic-triangle` | Tau Ceti |  |
+| `UpperHalfPlane.triangle` | Tau Ceti | def | `TauCeti/Analysis/Complex/UpperHalfPlane/Triangle.lean`, line 146 | `def:hyperbolic-triangle` | Tau Ceti |  |
+| `UpperHalfPlane.triangle_def` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/UpperHalfPlane/Triangle.lean`, line 150 | `def:hyperbolic-triangle` | Tau Ceti |  |
 | `WeakDual.isCompact_polar_of_mem_nhds` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakDual/BanachAlaoglu.lean`, line 73 | `thm:tvs-banach-alaoglu` | Tau Ceti |  |
 | `WithSeminorms.hasBasis_frechetSeminorm_lt` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/SeminormMetric.lean`, line 146 | `thm:locally-convex-metrizable` | Tau Ceti |  |
 | `WithSeminorms.toNormedAddCommGroup` | Tau Ceti | abbrev | `TauCeti/Analysis/LocallyConvex/SeminormMetric.lean`, line 220 | `thm:locally-convex-metrizable` | Tau Ceti |  |
