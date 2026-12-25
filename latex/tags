@@ -9999,7 +9999,7 @@ Y00L sec:tail-events-zero-one-laws
 93VD def:name-valuation
 93VE prop:name-valuation-rules
 93VF thm:two-valued-names
-93VG sec:names-ground-sets
+93VG sec:boolean-valued-names-for-subsets
 93VH sec:possible-values
 93VI def:possible-value
 93VJ prop:possible-values

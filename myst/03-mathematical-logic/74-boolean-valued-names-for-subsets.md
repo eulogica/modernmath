@@ -1,4 +1,4 @@
-(sec-names-ground-sets)=
+(sec-boolean-valued-names-for-subsets)=
 # Names for elements and subsets of a set
 
 Let $B$ be a complete Boolean algebra and $x$ a set, and let $\tau$ be a $B$-name for an element of

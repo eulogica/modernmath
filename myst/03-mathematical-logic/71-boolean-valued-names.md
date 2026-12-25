@@ -14,7 +14,7 @@ these obey the laws of equality and the axiom of extensionality. This page treat
 values, two ways to construct names, the mixing lemma and the maximum principle, and the names of
 the sets themselves. Page {prf:ref}`sec-boolean-values-formulas` extends the values to all the
 formulas of set theory, Page {prf:ref}`sec-boolean-valued-quotients` forms two-valued structures
-from names, and Page {prf:ref}`sec-names-ground-sets` relates the names for elements of a given set
+from names, and Page {prf:ref}`sec-boolean-valued-names-for-subsets` relates the names for elements of a given set
 to chain conditions and distributive laws.
 
 This page contains:
