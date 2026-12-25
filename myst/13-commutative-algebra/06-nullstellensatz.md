@@ -2,12 +2,12 @@
 # Hilbert's Nullstellensatz
 
 Hilbert's Nullstellensatz describes the polynomials that vanish at all common zeros of given polynomials: over an algebraically closed
-field, a power of such a polynomial is a combination of the given ones with polynomial coefficients. It gives a correspondence between ideals
+field, some power of such a polynomial is a combination of the given ones with polynomial coefficients. It gives a correspondence between ideals
 of a polynomial ring and sets of zeros. For example, a system $f_1=\dots=f_r=0$ of polynomial equations with complex coefficients
 has no solution in complex numbers if and only if there are polynomials $g_i$ with $g_1f_1+\cdots+g_rf_r=1$.
 
-This page contains Noether's normalisation theorem ({prf:ref}`thm-noether-normalisation`) and its consequence that a finitely generated
-algebra over a field $k$ that is itself a field is a finite extension of $k$ ({prf:ref}`cor-zariski-lemma`); the maximal ideals of finitely generated algebras
+This page contains Noether's normalisation theorem ({prf:ref}`thm-noether-normalisation`) and its consequence that a field that is finitely
+generated as an algebra over a field $k$ is a finite extension of $k$ ({prf:ref}`cor-zariski-lemma`); the maximal ideals of finitely generated algebras
 ({prf:ref}`cor-maximal-ideals-polynomial-rings`); algebraic sets and their ideals ({prf:ref}`def-algebraic-set`); the
 Nullstellensatz ({prf:ref}`thm-nullstellensatz`) and the correspondence between radical ideals and algebraic sets
 ({prf:ref}`cor-nullstellensatz-correspondence`); Jacobson rings ({prf:ref}`def-jacobson-ring`) and the general form of
@@ -191,30 +191,30 @@ the finitely generated $R$-algebra $R[1/t]$ is the field of fractions of $R$, by
 
 % history
 
-Hilbert proved the theorem in 1893, in his second long paper on invariants, for homogeneous
-polynomials. If the forms $F,F',F'',\dots$ in a finite or infinite system vanish at all common
+Hilbert proved the Nullstellensatz for homogeneous polynomials in 1893, in his second long paper
+on invariants: if the forms $F,F',F'',\dots$ of a finite or infinite system vanish at all common
 zeros of the forms $f_1,\dots,f_m$, then there is a number $r$ such that every product of $r$
 forms of the system is a combination of $f_1,\dots,f_m$ with forms as coefficients (Section 3, pp.
-320–321 of {cite}`Hilbert1893Invariantensysteme`). The same paper begins with a lemma on finitely
-many forms: they are integral over algebraically independent forms that are polynomials in them
-(Section 1, p. 316 of {cite}`Hilbert1893Invariantensysteme`).
+320–321 of {cite}`Hilbert1893Invariantensysteme`). The same paper begins with a lemma: given
+finitely many forms, there are algebraically independent forms that are polynomials in them and
+over which they are integral (Section 1, p. 316 of {cite}`Hilbert1893Invariantensysteme`).
 
-Noether used this statement in 1926, with a reference to Hilbert, for integral domains that are
-finitely generated over a field, in her proof that the invariants of a finite linear group over a
-field of characteristic $p$ are finitely generated. For infinite coefficient fields she takes
-linear combinations of the generators (pp. 31–32 of {cite}`Noether1926`). The substitution with
-powers of one variable in the proof of {prf:ref}`thm-noether-normalisation`, which works over
-every field, is that of the book of Lang (Chapter VIII, Theorem 2.1 of {cite}`Lang2002`) and of
-the Stacks Project (Tag 00OW of {cite}`StacksProject`).
+In her proof of 1926 that the invariants of a finite linear group over a field of characteristic
+$p$ are finitely generated, Noether used this lemma, with a reference to Hilbert, for integral
+domains that are finitely generated over a field. For infinite coefficient fields she takes linear
+combinations of the generators (pp. 31–32 of {cite}`Noether1926`). The substitution with powers of
+one variable in the proof of {prf:ref}`thm-noether-normalisation`, which works over every field,
+is that of the book of Lang (Chapter VIII, Theorem 2.1 of {cite}`Lang2002`) and of the Stacks
+Project (Tag 00OW of {cite}`StacksProject`).
 
 The deduction of part (2) of {prf:ref}`thm-nullstellensatz` from part (1) by means of an
-additional variable is the content of a paper of one page that Rabinowitsch published in 1930
+additional variable is the content of a one-page paper that Rabinowitsch published in 1930
 {cite:p}`Rabinowitsch1930`. Jacobson rings were studied by Goldman and by Krull, according to the
 book of Matsumura (p. 34 of {cite}`Matsumura1986`).
 
-The text on this page follows this book (Section 5 of {cite}`Matsumura1986`), those of Lang
-(Chapter IX, Sections 1 and 2 of {cite}`Lang2002`) and Jacobson (Section 7.12 of
-{cite}`Jacobson1989`), and, for Jacobson rings, the Stacks Project (Tag 00FZ of
+The text on this page follows the books of Matsumura (Section 5 of {cite}`Matsumura1986`), Lang
+(Chapter IX, Sections 1 and 2 of {cite}`Lang2002`), and Jacobson (Section 7.12 of
+{cite}`Jacobson1989`) and, for Jacobson rings, the Stacks Project (Tag 00FZ of
 {cite}`StacksProject`).
 
 % formalisation-note

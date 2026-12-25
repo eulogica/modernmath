@@ -1,15 +1,15 @@
 \section{Integral extensions of rings}\label{sec:integral-extensions}
 
-An element of a commutative ring is integral over a subring if it is a root of a polynomial with leading coefficient $1$
-and all coefficients in the subring. Integral extensions of rings correspond to algebraic extensions of fields, and
-their prime ideals are closely related to those of the smaller ring: every prime ideal of the subring is the
-restriction of a prime ideal of the extension. For example, the complex number $i$ is integral over $\mathbb{Z}$, since $i^2+1=0$, and
-$\tfrac12$ is not.
+An element of a commutative ring is integral over a subring if it is a root of a polynomial with coefficients in the
+subring and leading coefficient $1$. For example, the complex number $i$ is integral over $\mathbb{Z}$, since
+$i^2+1=0$, but $\tfrac12$ is not. Integral extensions of rings correspond to algebraic extensions of fields, and their
+prime ideals are closely related to those of the smaller ring: every prime ideal of the subring is the intersection of
+the subring with a prime ideal of the extension.
 
 This page contains integral elements and the integral closure of a ring in a larger one
 (Definition~\ref{def:integral-element}); the characterisation of integral elements by finitely generated modules
 (Theorem~\ref{thm:integral-finite-criterion}), which implies that they form a subring
-(Corollary~\ref{cor:integral-closure-is-a-ring}); the behaviour under quotients and rings of fractions
+(Corollary~\ref{cor:integral-closure-is-a-ring}); their behaviour under quotients and rings of fractions
 (Proposition~\ref{prop:integral-quotients-fractions}); integrally closed domains
 (Proposition~\ref{prop:integrally-closed-domains}) and minimal polynomials of integral elements
 (Proposition~\ref{prop:integral-minimal-polynomial}); integral extensions of fields
@@ -313,22 +313,24 @@ Proposition~\ref{prop:integrally-closed-domains}(1), since it is a unique factor
 
 \history
 
-Hilbert used integral dependence in 1893 in his work on invariants: for finitely many forms he finds algebraically independent forms, polynomials in the given ones, over which the given
+Hilbert used integral dependence in 1893 in his work on invariants: given finitely many forms, he finds algebraically independent forms that are polynomials in the given ones and over which the given
 ones are integral \cite[Section~1, p.~316]{Hilbert1893Invariantensysteme}. Noether based her characterisation of the rings with unique factorisation of ideals, published in 1927, on a general
 theory of the elements of a ring that are integral over a subring, with finitely generated modules as the main tool \cite[Section~1, pp.~29--34]{Noether1927}.
 
-The relations between the prime ideals of an integral domain and those of an integral extension are due to Krull. In a paper of 1937 he proves the statements (2), (3), and (4) of
-Theorem~\ref{thm:lying-over} for arbitrary integral domains \cite[Section~1, Satz~1--Satz~3, p.~749]{Krull1937} and deduces (1) \cite[p.~750]{Krull1937}. He proves Theorem~\ref{thm:going-down} with the help of Galois
-theory \cite[Section~2, Satz~6, pp.~753--754]{Krull1937}, after Example~\ref{ex:going-down-fails}, which shows that its conclusion fails in general when $A$ is not integrally closed \cite[Section~1, Satz~4, p.~751]{Krull1937}. He adds that he had stated (2), (3), (4), and the going down theorem
-before, for integrally closed domains, in his report on ideal theory \cite[p.~748]{Krull1937}. The proof of Theorem~\ref{thm:going-down} given here, with minimal polynomials, is close to that in the book of Jacobson \cite[Theorem~7.6]{Jacobson1989}.
+The relations between the prime ideals of an integral domain and those of an integral extension are due to Krull. In a paper of 1937 he proves statements (2), (3), and (4) of
+Theorem~\ref{thm:lying-over} for arbitrary integral domains \cite[Section~1, Satz~1--Satz~3, p.~749]{Krull1937} and deduces (1) \cite[p.~750]{Krull1937}. He then shows by
+Example~\ref{ex:going-down-fails} that going down fails in general when $A$ is not integrally closed \cite[Section~1, Satz~4, p.~751]{Krull1937}, and proves
+Theorem~\ref{thm:going-down} with the help of Galois theory \cite[Section~2, Satz~6, pp.~753--754]{Krull1937}. He writes that he had stated (2), (3), (4), and the going down theorem
+before, for integrally closed domains, in his report on ideal theory \cite[p.~748]{Krull1937}.
 
-The text on this page follows this book \cite[Sections~7.6 and~7.7]{Jacobson1989} and those of Matsumura \cite[Section~9]{Matsumura1986} and Lang \cite[Chapter~VII, Section~1]{Lang2002}. Part~(3) of
+The text on this page follows the books of Jacobson \cite[Sections~7.6 and~7.7]{Jacobson1989}, Matsumura \cite[Section~9]{Matsumura1986}, and Lang \cite[Chapter~VII, Section~1]{Lang2002}.
+The proof of Theorem~\ref{thm:going-down} given here, with minimal polynomials, is close to that in the book of Jacobson \cite[Theorem~7.6]{Jacobson1989}. Part~(3) of
 Proposition~\ref{prop:integrally-closed-domains} is in the book of Atiyah and Macdonald \cite[Proposition~5.13, p.~63]{AtiyahMacdonald1969}, and the result on the integers of quadratic fields is an exercise in that of Matsumura \cite[Exercise~9.7, p.~69]{Matsumura1986}.
 
 % formalisation-note
 
 The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathlib integral elements and integral closures are in the directory \nolinkurl{Mathlib/RingTheory/IntegralClosure} (by Kenny Lau, Anne Baanen, and
-others), their localisation is in \nolinkurl{Mathlib/RingTheory/Localization/Integral.lean} (by Kenny Lau, Mario Carneiro, Johan Commelin, Amelia Livingston, and Anne Baanen), the lying over and going up theorems
+others), and their localisation is in \nolinkurl{Mathlib/RingTheory/Localization/Integral.lean} (by Kenny Lau, Mario Carneiro, Johan Commelin, Amelia Livingston, and Anne Baanen). The lying over and going up theorems
 are in \nolinkurl{Mathlib/RingTheory/Ideal/GoingUp.lean} (by Anne Baanen and Yongle Hu) and \nolinkurl{Mathlib/RingTheory/Ideal/HasGoingUp.lean} (by Robert Shlyakhtenko), and the going down theorem is in \nolinkurl{Mathlib/RingTheory/IntegralClosure/GoingDown.lean} (by Andrew Yang).
 Minimal polynomials over integrally closed domains are in \nolinkurl{Mathlib/FieldTheory/Minpoly/IsIntegrallyClosed.lean} (by Riccardo Brasca, Paul Lezeau, and Junyan Xu),
 and the integers of quadratic fields in \nolinkurl{Mathlib/Algebra/QuadraticAlgebra/Int.lean} (by Xavier Roblot). Mathlib states the results for algebras over a ring rather than for subrings.

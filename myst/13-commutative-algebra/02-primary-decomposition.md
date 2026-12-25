@@ -1,17 +1,17 @@
 (sec-primary-decomposition)=
 # Primary decomposition
 
-A primary decomposition of an ideal represents the ideal as an intersection of finitely many primary ideals, in the
-way in which a positive integer is a product of powers of prime numbers. In a commutative Noetherian ring every ideal
-has such a decomposition. The prime ideals that belong to its components are determined by the ideal, while the
-components themselves need not be. For example, in the ring $\mathbb{Z}$ the decomposition of the ideal $(12)$ is
-$(4)\cap(3)$, and in the polynomial ring $k[X,Y]$ over a field $k$ the ideal $(X^2,XY)$ is
-$(X)\cap(X^2,Y)$ and also $(X)\cap(X^2,XY,Y^2)$ ({prf:ref}`ex-primary-decomposition`).
+A primary decomposition represents an ideal of a commutative ring as an intersection of finitely many primary ideals,
+much as a positive integer is a product of powers of prime numbers. In a commutative Noetherian ring every ideal has
+such a decomposition. The ideal determines the prime ideals that belong to the components of a minimal decomposition,
+but it need not determine the components themselves. For example, in the ring $\mathbb{Z}$ the decomposition of the ideal $(12)$ is
+$(4)\cap(3)$, and in the polynomial ring $k[X,Y]$ over a field $k$ the ideal $(X^2,XY)$ is equal both to
+$(X)\cap(X^2,Y)$ and to $(X)\cap(X^2,XY,Y^2)$ ({prf:ref}`ex-primary-decomposition`).
 
 This page contains primary ideals ({prf:ref}`def-primary-ideal` and {prf:ref}`prop-primary-ideals`);
 the prime ideals associated to a module ({prf:ref}`def-associated-prime-ideal` and
 {prf:ref}`prop-associated-primes`), of which a finitely generated module over a Noetherian ring has only
-finitely many ({prf:ref}`thm-prime-filtration`), and which include the minimal prime ideals over the
+finitely many ({prf:ref}`thm-prime-filtration`), and which include the minimal prime ideals over its
 annihilator ({prf:ref}`prop-minimal-primes-are-associated`); primary decompositions
 ({prf:ref}`def-primary-decomposition`); their existence in Noetherian rings, the Lasker–Noether theorem
 ({prf:ref}`lem-irreducible-ideals-are-primary` and {prf:ref}`thm-lasker-noether`); the two uniqueness
@@ -23,7 +23,7 @@ and {prf:ref}`thm-primary-decomposition-second-uniqueness`); and examples
 allowed. Noetherian rings are those of {prf:ref}`def-chain-conditions`. The radical of an ideal $I$ is written
 $\sqrt{I}$ ({prf:ref}`def-radical-of-an-ideal`). For ideals $I_1,\dots,I_n$ we have
 $\sqrt{I_1\cap\dots\cap I_n}=\sqrt{I_1}\cap\dots\cap\sqrt{I_n}$, since $a^{m_i}\in I_i$ for all $i$ implies
-$a^m\in I_1\cap\dots\cap I_n$ for the largest $m$ of the $m_i$. For an ideal $I$ and an element $a$ of $R$ the ideal
+$a^m\in I_1\cap\dots\cap I_n$, where $m$ is the largest of the $m_i$. For an ideal $I$ and an element $a$ of a ring $R$ the ideal
 $\{r\in R:ra\in I\}$ is written $(I:a)$, and for an element $x$ of an $R$-module the ideal $\{r\in R:rx=0\}$, its
 annihilator, is written $\mathrm{ann}(x)$. So $(I:a)$ is the annihilator of the element $a+I$ of $R/I$. The annihilator
 $\mathrm{ann}(M)$ of a module $M$ is the intersection of the ideals $\mathrm{ann}(x)$ with $x\in M$. The intersection of an
@@ -281,23 +281,23 @@ $x\notin\mathfrak{p}^2$, because the polynomials in $(X^2,XZ,Z^2,XY-Z^2)$ have n
 
 % history
 
-The decomposition of ideals into primary ideals goes back to Lasker, who proved in 1905 that every
+The decomposition of ideals into primary ideals goes back to Lasker. He proved in 1905 that every
 ideal of forms with complex coefficients, a module in his terms, is the intersection of primary
 ideals and of an ideal whose forms have no common zero, and that the same holds for forms with
 integral coefficients, where common zeros modulo a prime number are considered as well (Satz VII
-and Satz XIII of {cite}`Lasker1905`). He used the theory of elimination, and his definition of a
-primary ideal contains a condition on the dimension of the set of its common zeros.
+and Satz XIII of {cite}`Lasker1905`). He used elimination theory, and his definition of a primary
+ideal contains a condition on the dimension of the set of its common zeros.
 
-Noether showed in 1921 that the decomposition depends only on the condition that every ideal is
-finitely generated. In her paper the primary ideals are defined as in
-{prf:ref}`def-primary-ideal`, every ideal is an intersection of finitely many irreducible ideals,
-these are primary, and the prime ideals of the components and the isolated components are
-determined by the ideal (Sections 2, 4, 5, and 7 of {cite}`Noether1921`). The ideal $(X^2,XY)$ is
-an example in this paper, and Noether writes that she owes it to Hentzelt. She names Lasker and
-Macaulay as her predecessors for polynomial rings (Introduction of {cite}`Noether1921`). In 1927
-she gave a simpler proof that every ideal is an intersection of primary ideals, which is due to
-Artin and also corrects an oversight in the first one (p. 27 and Section 6, pp. 45–48 of
-{cite}`Noether1927`).
+Noether showed in 1921 that the decomposition requires only the condition that every ideal is
+finitely generated. Her paper defines primary ideals as in {prf:ref}`def-primary-ideal`, and it
+shows that every ideal is an intersection of finitely many irreducible ideals, that these are
+primary, and that the ideal determines the prime ideals of the components and the isolated
+components (Sections 2, 4, 5, and 7 of {cite}`Noether1921`). The ideal $(X^2,XY)$ is one of its
+examples, and Noether writes that she owes it to Hentzelt (footnotes 10 and 17 of
+{cite}`Noether1921`). She names Lasker and Macaulay as her
+predecessors for polynomial rings (Introduction of {cite}`Noether1921`). In 1927 she gave a
+simpler proof, due to Artin, that every ideal is an intersection of primary ideals; it also
+corrects an oversight in the first proof (p. 27 and Section 6, pp. 45–48 of {cite}`Noether1927`).
 
 The text on this page follows the books of Atiyah and Macdonald (Chapter 4 of
 {cite}`AtiyahMacdonald1969`), Jacobson (Section 7.13 of {cite}`Jacobson1989`), Matsumura (Section
@@ -306,10 +306,10 @@ Matsumura treat, more generally, submodules of a module in place of ideals.
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib, and one of them points to Tau Ceti. In Mathlib primary submodules are in
+The formalisation links on this page point to Mathlib, except for one, which points to Tau Ceti. In Mathlib primary submodules are in
 `Mathlib/RingTheory/IsPrimary.lean` and primary ideals in `Mathlib/RingTheory/Ideal/IsPrimary.lean` (by Kenny Lau and Yakov Pechersky), associated prime ideals are in
 the directory `Mathlib/RingTheory/Ideal/AssociatedPrime` (by Andrew Yang, Jinzhao Pan, and Nailin Guan), and primary decompositions are in
 `Mathlib/RingTheory/Lasker.lean` (by Thomas Browning and Yakov Pechersky). Mathlib treats submodules of a module, and it calls a prime ideal associated
-if it is the radical of an annihilator $\mathrm{ann}(x)$. For Noetherian rings this is the same as {prf:ref}`def-associated-prime-ideal`, and with it
-the first uniqueness theorem holds in every commutative ring. For finitely generated prime ideals of other commutative rings the agreement of the two notions was not found in Mathlib,
+if it is the radical of an annihilator $\mathrm{ann}(x)$. For Noetherian rings this is the same as {prf:ref}`def-associated-prime-ideal`. With the definition of Mathlib
+the first uniqueness theorem holds in every commutative ring. That the two notions agree for finitely generated prime ideals of other commutative rings was not found in Mathlib,
 but it is in Tau Ceti, in the file `TauCeti/RingTheory/Ideal/AssociatedPrime/Basic.lean` (by the Tau Ceti contributors).

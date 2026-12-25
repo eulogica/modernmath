@@ -8,12 +8,12 @@ factorisations $6=2\cdot3=(1+\sqrt{-5})(1-\sqrt{-5})$ come from one factorisatio
 
 This page contains discrete valuation rings, which are the local Dedekind domains that are not fields, and their characterisations
 ({prf:ref}`def-discrete-valuation-ring` and {prf:ref}`thm-discrete-valuation-rings`); the definition of a Dedekind
-domain by conditions on its ideals and its field of fractions ({prf:ref}`def-dedekind-domain`) and the characterisation by localisations
+domain by conditions on its ideals and its field of fractions ({prf:ref}`def-dedekind-domain`) and the characterisation of Dedekind domains by their localisations
 ({prf:ref}`thm-dedekind-localisation`); fractional and invertible ideals ({prf:ref}`def-fractional-ideal` and
 {prf:ref}`prop-invertible-ideals`); the theorem that Dedekind domains are the integral domains in which every nonzero ideal is a product of prime
-ideals ({prf:ref}`thm-dedekind-ideals`); the group of the fractional ideals and the ideal class group
-({prf:ref}`cor-dedekind-fractional-ideals` and {prf:ref}`def-ideal-class-group`); ideals with one and with two generators
-({prf:ref}`prop-dedekind-two-generators` and {prf:ref}`prop-dedekind-principal`); the integral closure of a Dedekind domain in an extension field
+ideals ({prf:ref}`thm-dedekind-ideals`); the group of fractional ideals and the ideal class group
+({prf:ref}`cor-dedekind-fractional-ideals` and {prf:ref}`def-ideal-class-group`); the generation of ideals by two elements
+({prf:ref}`prop-dedekind-two-generators`) and principal ideal domains ({prf:ref}`prop-dedekind-principal`); the integral closure of a Dedekind domain in an extension field
 ({prf:ref}`thm-dedekind-integral-closure`); and examples ({prf:ref}`ex-dedekind-domains`).
 
 **Conventions.** On this page every ring is commutative with an identity element $1$. An integral domain is not the zero ring, and its
@@ -332,39 +332,42 @@ closed, so it is not a Dedekind domain either.
 
 % history
 
-Kummer introduced ideal numbers in order to restore unique factorisation, and Dedekind replaced
-them by the ideals of the ring of integers, according to the book of Neukirch (Chapter I, Section
-3, pp. 16–17 of {cite}`Neukirch1999`). Noether writes that Dedekind had already drawn from
-integral closedness, for number fields, the conclusion on which the last step of her proof rests,
-namely that every element of the field that is not in the ring is a quotient whose denominator
-does not divide the square of the numerator, and that he knew that integral closedness follows
-from the factorisation of ideals into powers of prime ideals (p. 28 of {cite}`Noether1927`).
+According to the book of Neukirch, Kummer introduced ideal numbers in order to restore unique
+factorisation, and Dedekind replaced them by the ideals of the ring of integers (Chapter I,
+Section 3, pp. 16–17 of {cite}`Neukirch1999`). Noether published the axiomatic theory in 1927. She
+considers commutative rings with five conditions: the ascending chain condition for ideals, the
+descending chain condition modulo every nonzero ideal, the existence of an identity element, the
+absence of zero divisors, and integral closedness (pp. 26–27 of {cite}`Noether1927`). She proves
+that in such a ring every ideal other than the zero ideal and the ring itself is, in a unique way,
+a product of powers of finitely many prime ideals (Satz VI, p. 53 of {cite}`Noether1927`).
+Conversely, she derives the five conditions from the assumption that such factorisations exist,
+that they are unique, and that the prime ideals that occur are exactly the maximal ideals (Section
+9, pp. 53–57 of {cite}`Noether1927`). She also shows that the five conditions pass from a ring to
+its integral closure in a finite separable extension of its field of fractions (p. 29 and Section
+3 of {cite}`Noether1927`).
 
-Noether published the axiomatic theory in 1927. She considers commutative rings with five
-conditions: the ascending chain condition for ideals, the descending chain condition modulo every
-nonzero ideal, the existence of an identity element, the absence of zero divisors, and that the
-ring is integrally closed (pp. 26–27 of {cite}`Noether1927`). She proves that every ideal other
-than the zero ideal and the ring is then a product of powers of finitely many prime ideals in a
-unique way (Satz VI, p. 53 of {cite}`Noether1927`). Conversely she derives the five conditions
-from the assumption that such factorisations exist, that they are unique, and that the prime
-ideals that occur are exactly the maximal ideals (Section 9, pp. 53–57 of {cite}`Noether1927`).
-She also shows that the five conditions pass from a ring to its integral closure in a finite
-separable extension of its field of fractions (p. 29 and Section 3 of {cite}`Noether1927`).
+Noether writes that Dedekind had already drawn from integral closedness, for number fields, the
+conclusion on which the last step of her proof rests: every element of the field that is not in
+the ring is a quotient whose denominator does not divide the square of the numerator (p. 28 of
+{cite}`Noether1927`). She also writes that he knew that integral closedness follows from the
+factorisation of ideals into powers of prime ideals (p. 28 of {cite}`Noether1927`).
 
-In {prf:ref}`thm-dedekind-ideals` neither uniqueness nor the maximality of the prime ideals is
-assumed in (3). The proof of this part follows the books of Matsumura (Theorem 11.6 of
-{cite}`Matsumura1986`) and Jacobson (Theorem 10.5 of {cite}`Jacobson1989`); Jacobson takes it from
-the book of Zariski and Samuel. The first statement of {prf:ref}`thm-dedekind-integral-closure`,
-that $B$ is a Dedekind domain with field of fractions $L$, holds for every finite extension of
-$K$, separable or not (Theorem 10.7, p. 633 of {cite}`Jacobson1989`). But $B$ need not be a
-finitely generated $A$-module if $L$ is not separable over $K$, even if $A$ is a discrete
-valuation ring (Tags 00PB and 09E1 of {cite}`StacksProject`). Matsumura and Jacobson define
-Dedekind domains by the condition (2) of {prf:ref}`thm-dedekind-ideals`, Matsumura for ideals of
-$A$ only, while the definition on this page is that of Neukirch (Chapter I, Definition 3.2 of
-{cite}`Neukirch1999`). The two factorisations of $6$ in $\mathbb{Z}[\sqrt{-5}\,]$ are in the book
-of Atiyah and Macdonald (Chapter 4, p. 50 of {cite}`AtiyahMacdonald1969`). Gauss's lemma and the
-trace form are treated in the book of Lang (Chapter IV, Section 2, and Chapter VI, Section 5 of
-{cite}`Lang2002`).
+The definition of a Dedekind domain on this page is that of Neukirch (Chapter I, Definition 3.2 of
+{cite}`Neukirch1999`). Matsumura and Jacobson define Dedekind domains by condition (2) of
+{prf:ref}`thm-dedekind-ideals`, Matsumura for ideals of $A$ only. Condition (3) of this theorem
+assumes neither the uniqueness of the factorisation nor the maximality of the prime ideals. The
+proof that it implies (2) follows the books of Matsumura (Theorem 11.6 of {cite}`Matsumura1986`)
+and Jacobson (Theorem 10.5 of {cite}`Jacobson1989`); Jacobson takes it from the book of Zariski
+and Samuel.
+
+The first statement of {prf:ref}`thm-dedekind-integral-closure`, that $B$ is a Dedekind domain
+with field of fractions $L$, holds for every finite extension $L$ of $K$, separable or not
+(Theorem 10.7, p. 633 of {cite}`Jacobson1989`). But if $L$ is not separable over $K$, then $B$
+need not be a finitely generated $A$-module, even if $A$ is a discrete valuation ring (Tags 00PB
+and 09E1 of {cite}`StacksProject`). The two factorisations of $6$ in $\mathbb{Z}[\sqrt{-5}\,]$ are
+in the book of Atiyah and Macdonald (Chapter 4, p. 50 of {cite}`AtiyahMacdonald1969`). Gauss's
+lemma and the trace form are treated in the book of Lang (Chapter IV, Section 2, and Chapter VI,
+Section 5 of {cite}`Lang2002`).
 
 % formalisation-note
 
@@ -373,6 +376,6 @@ The formalisation links on this page point to Mathlib and to Tau Ceti. In Mathli
 `Mathlib/RingTheory/ClassGroup/Basic.lean` (by Anne Baanen). In Mathlib, as on this page, every field is a
 Dedekind domain.
 
-Some statements of this page were not found in Mathlib, but they are in Tau Ceti: the first statement of {prf:ref}`cor-dedekind-fractional-ideals`(2) for $J=A$, from which the general case follows, in the directory
-`TauCeti/AlgebraicGeometry/WeilDivisor/FractionalIdealDivisor`, a special case of {prf:ref}`prop-invertible-ideals`(4) and a form of {prf:ref}`prop-dedekind-two-generators`(1), in the files `Divisibility.lean` and
-`CoprimeRepresentative.lean` of the directory `TauCeti/RingTheory/FractionalIdeal`, and the class group of $\mathbb{Z}[\sqrt{-5}\,]$, in `TauCeti/NumberTheory/NumberField/WorkedExamples/SqrtNegFive/ClassNumber.lean`. These files are by the Tau Ceti contributors.
+Some statements of this page were not found in Mathlib, but they are in Tau Ceti. The first statement of {prf:ref}`cor-dedekind-fractional-ideals`(2) for $J=A$, from which the general case follows, is in the directory
+`TauCeti/AlgebraicGeometry/WeilDivisor/FractionalIdealDivisor`. A special case of {prf:ref}`prop-invertible-ideals`(4) and a form of {prf:ref}`prop-dedekind-two-generators`(1) are in the files `Divisibility.lean` and
+`CoprimeRepresentative.lean` of the directory `TauCeti/RingTheory/FractionalIdeal`. The class group of $\mathbb{Z}[\sqrt{-5}\,]$ is in `TauCeti/NumberTheory/NumberField/WorkedExamples/SqrtNegFive/ClassNumber.lean`. These files are by the Tau Ceti contributors.
