@@ -113,7 +113,7 @@ Attribution 4.0 International licence, [CC BY 4.0](LICENSE): the pages in `latex
 `myst/`, the figures in `figures/`, the [PDF](https://modernmath.com/latex/modernmath.pdf),
 the Markdown copies, and the [data of the statements](https://modernmath.com/data/statements.json).
 Anyone may copy, share, and adapt them, for any purpose, with credit: name ModernMath and its
-editor, LogicArtificialis, link to the page (or to the tag of the statement) and to the
+editor, LogicArtificialis, link to the page (or to its tag or that of the statement) and to the
 licence, and say whether you changed anything. For example:
 
 > "Dual spaces and adjoint operators", ModernMath, edited by LogicArtificialis,
