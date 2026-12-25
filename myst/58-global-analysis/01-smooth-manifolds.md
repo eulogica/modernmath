@@ -290,11 +290,14 @@ in 1868: the position of a point in such a manifold is determined by $n$ quantit
 {cite}`Riemann1868`). Weyl defined two-dimensional manifolds in his book of 1913 on Riemann
 surfaces, by neighbourhoods that are mapped one-to-one onto the interior of a disc (§4 of
 {cite}`Weyl1913`). In the same book he introduced Riemann surfaces as surfaces on which it is
-given which functions are regular at a point (§7 of {cite}`Weyl1913`). The definition of the
-smooth structure as a maximal atlas on a Hausdorff space with a countable base is taken here from
-the textbook of Lee, and so are most statements of this page (Chapter 1 of {cite}`Lee2013`). Lang
-defines manifolds of class $C^p$ modelled on Banach spaces, in the first place as sets with charts
-and without a separation axiom (Chapter II, §1 of {cite}`Lang1999`).
+given which functions are regular at a point (§7 of {cite}`Weyl1913`). In an address of 1937
+Whitney describes a differentiable manifold of any dimension as a space covered by regions with
+coordinate systems that are related by differentiable transformations with nonvanishing Jacobian
+(§1, pp. 785–786 of {cite}`Whitney1937`). The definition of the smooth structure as a maximal
+atlas on a Hausdorff space with a countable base is taken here from the textbook of Lee, and so
+are most statements of this page (Chapter 1 of {cite}`Lee2013`). Lang defines manifolds of class
+$C^p$ modelled on Banach spaces, in the first place as sets with charts and without a separation
+axiom (Chapter II, §1 of {cite}`Lang1999`).
 
 % formalisation-note
 

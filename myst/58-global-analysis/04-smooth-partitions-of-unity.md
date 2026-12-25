@@ -262,10 +262,12 @@ extension, approximation, and exhaustion are proved as in the textbook of Lee (C
 {cite}`Lee2013`). According to Lee, Whitney proved in 1936 that every manifold of dimension $n$
 has a smooth embedding in $\mathbb{R}^{2n+1}$, and this answered the question whether abstract
 manifolds are more general than submanifolds of Euclidean spaces; eight years later Whitney showed
-that $\mathbb{R}^{2n}$ is sufficient for $n>0$ (pp. 134–135 of {cite}`Lee2013`).
-{prf:ref}`thm-compact-manifold-embedding` is a weaker statement, for compact manifolds and without
-a bound for the dimension $N$. Its proof is the first step of the proof that Lee gives for the
-embedding in $\mathbb{R}^{2n+1}$.
+that $\mathbb{R}^{2n}$ is sufficient for $n>0$ (pp. 134–135 of {cite}`Lee2013`). In an address of
+1937 Whitney states that every differentiable manifold can be embedded in a Euclidean space and
+that every manifold of dimension $n$ has an immersion in $\mathbb{R}^{2n}$ (§1, p. 786, and §10,
+p. 801 of {cite}`Whitney1937`). {prf:ref}`thm-compact-manifold-embedding` is a weaker statement,
+for compact manifolds and without a bound for the dimension $N$. Its proof is the first step of
+the proof that Lee gives for the embedding in $\mathbb{R}^{2n+1}$.
 
 % formalisation-note
 
