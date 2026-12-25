@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 10220 | 991 | 0 | 11211 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 10321 | 991 | 0 | 11312 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -220,6 +220,11 @@ group.
 | `AlgebraicTopology.singularChainComplexFunctor` | Mathlib | def | `Mathlib/AlgebraicTopology/SingularHomology/Basic.lean`, line 39 | `def:singular-homology` | Mathlib |  |
 | `AlgebraicTopology.singularChainComplexFunctorIsoOfTotallyDisconnectedSpace` | Mathlib | def | `Mathlib/AlgebraicTopology/SingularHomology/Basic.lean`, line 107 | `prop:singular-homology-components` | Mathlib |  |
 | `AlgebraicTopology.singularHomologyFunctor` | Mathlib | def | `Mathlib/AlgebraicTopology/SingularHomology/Basic.lean`, line 54 | `def:singular-homology` | Mathlib |  |
+| `AlternatingMap` | Mathlib | structure | `Mathlib/LinearAlgebra/Alternating/Basic.lean`, line 71 | `def:alternating-map` | Mathlib |  |
+| `AlternatingMap.map_eq_zero_of_eq` | Mathlib | theorem | `Mathlib/LinearAlgebra/Alternating/Basic.lean`, line 178 | `prop:alternating-characterisations` | Mathlib |  |
+| `AlternatingMap.map_linearDependent` | Mathlib | theorem | `Mathlib/LinearAlgebra/Alternating/Basic.lean`, line 786 | `prop:alternating-characterisations` | Mathlib |  |
+| `AlternatingMap.map_perm` | Mathlib | theorem | `Mathlib/LinearAlgebra/Alternating/Basic.lean`, line 675 | `prop:alternating-characterisations` | Mathlib |  |
+| `AlternatingMap.map_swap` | Mathlib | theorem | `Mathlib/LinearAlgebra/Alternating/Basic.lean`, line 672 | `prop:alternating-characterisations` | Mathlib |  |
 | `AntilipschitzWith` | Mathlib | def | `Mathlib/Topology/MetricSpace/Antilipschitz.lean`, line 39 | `def:invertible-operator`, `def:lipschitz-map` | Mathlib |  |
 | `AntilipschitzWith.comp` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Antilipschitz.lean`, line 126 | `prop:antilipschitz-maps` | Mathlib |  |
 | `AntilipschitzWith.ediam_preimage_le` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Antilipschitz.lean`, line 115 | `prop:antilipschitz-maps` | Mathlib |  |
@@ -322,6 +327,8 @@ group.
 | `Bornology.IsVonNBounded.add` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Bounded.lean`, line 123 | `prop:tvs-bounded-sets` | Mathlib |  |
 | `Bornology.IsVonNBounded.closure` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Bounded.lean`, line 267 | `prop:bounded-closure` | Mathlib |  |
 | `Bornology.IsVonNBounded.image` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Bounded.lean`, line 194 | `prop:bornologous-maps`, `prop:bounded-continuity`, `prop:tvs-bounded-sets` | Mathlib |  |
+| `Bornology.IsVonNBounded.image_multilinear` | Mathlib | theorem | `Mathlib/Topology/Algebra/Module/Multilinear/Bounded.lean`, line 97 | `prop:multilinear-bounded-sets` | Mathlib |  |
+| `Bornology.IsVonNBounded.image_multilinear'` | Mathlib | theorem | `Mathlib/Topology/Algebra/Module/Multilinear/Bounded.lean`, line 51 | `prop:multilinear-bounded-sets` | Mathlib |  |
 | `Bornology.IsVonNBounded.neg` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Bounded.lean`, line 135 | `prop:tvs-bounded-sets` | Mathlib |  |
 | `Bornology.IsVonNBounded.smul_tendsto_zero` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Bounded.lean`, line 206 | `prop:tvs-bounded-sequences` | Mathlib |  |
 | `Bornology.IsVonNBounded.subset` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Bounded.lean`, line 80 | `prop:tvs-bounded-sets` | Mathlib |  |
@@ -1204,6 +1211,22 @@ group.
 | `Continuous.strictMono_of_inj` | Mathlib | theorem | `Mathlib/Topology/Order/IntermediateValue.lean`, line 868 | `thm:injective-continuous-order` | Mathlib |  |
 | `Continuous.subtype_mk` | Mathlib | theorem | `Mathlib/Topology/Constructions.lean`, line 431 | `prop:subspace-maps` | Mathlib |  |
 | `Continuous.uniformContinuous_of_tendsto_cocompact` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/HeineCantor.lean`, line 76 | `prop:uniform-continuity-compact` | Mathlib |  |
+| `ContinuousAlternatingMap` | Mathlib | structure | `Mathlib/Topology/Algebra/Module/Alternating/Basic.lean`, line 40 | `def:alternating-map` | Mathlib |  |
+| `ContinuousAlternatingMap.alternatization_toContinuousMultilinearMap` | Mathlib | theorem | `Mathlib/Topology/Algebra/Module/Alternating/Basic.lean`, line 668 | `thm:alternatization` | Mathlib |  |
+| `ContinuousAlternatingMap.alternatizeUncurryFin` | Mathlib | def | `Mathlib/Analysis/Normed/Module/Alternating/Uncurry/Fin.lean`, line 124 | `prop:alternating-uncurrying` | Mathlib |  |
+| `ContinuousAlternatingMap.alternatizeUncurryFinCLM` | Mathlib | def | `Mathlib/Analysis/Normed/Module/Alternating/Uncurry/Fin.lean`, line 97 | `prop:alternating-uncurrying` | Mathlib |  |
+| `ContinuousAlternatingMap.alternatizeUncurryFin_alternatizeUncurryFinCLM_comp_of_symmetric` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/Alternating/Uncurry/Fin.lean`, line 207 | `thm:alternating-uncurrying-twice` | Mathlib |  |
+| `ContinuousAlternatingMap.alternatizeUncurryFin_apply` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/Alternating/Uncurry/Fin.lean`, line 137 | `prop:alternating-uncurrying` | Mathlib |  |
+| `ContinuousAlternatingMap.alternatizeUncurryFin_curryLeft` | Mathlib | lemma | `Mathlib/Analysis/Normed/Module/Alternating/Uncurry/Fin.lean`, line 154 | `prop:alternating-uncurrying` | Mathlib |  |
+| `ContinuousAlternatingMap.curryLeft` | Mathlib | def | `Mathlib/Analysis/Normed/Module/Alternating/Curry.lean`, line 38 | `prop:alternating-currying` | Mathlib |  |
+| `ContinuousAlternatingMap.curryLeftLI` | Mathlib | def | `Mathlib/Analysis/Normed/Module/Alternating/Curry.lean`, line 77 | `prop:alternating-currying` | Mathlib |  |
+| `ContinuousAlternatingMap.curryLeft_same` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/Alternating/Curry.lean`, line 86 | `prop:alternating-currying` | Mathlib |  |
+| `ContinuousAlternatingMap.instCompleteSpace` | Mathlib | instance | `Mathlib/Topology/Algebra/Module/Alternating/Topology.lean`, line 108 | `prop:alternating-map-space` | Mathlib |  |
+| `ContinuousAlternatingMap.isClosed_range_toContinuousMultilinearMap` | Mathlib | lemma | `Mathlib/Topology/Algebra/Module/Alternating/Topology.lean`, line 38 | `prop:alternating-map-space` | Mathlib |  |
+| `ContinuousAlternatingMap.norm_alternatizeUncurryFin_le` | Mathlib | lemma | `Mathlib/Analysis/Normed/Module/Alternating/Uncurry/Fin.lean`, line 133 | `prop:alternating-uncurrying` | Mathlib |  |
+| `ContinuousAlternatingMap.norm_compContinuousLinearMap_le` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/Alternating/Basic.lean`, line 450 | `prop:alternating-map-space` | Mathlib |  |
+| `ContinuousAlternatingMap.norm_curryLeft` | Mathlib | lemma | `Mathlib/Analysis/Normed/Module/Alternating/Curry.lean`, line 53 | `prop:alternating-currying` | Mathlib |  |
+| `ContinuousAlternatingMap.toContinuousMultilinearMapLI` | Mathlib | def | `Mathlib/Analysis/Normed/Module/Alternating/Basic.lean`, line 198 | `prop:alternating-map-space` | Mathlib |  |
 | `ContinuousAt` | Mathlib | def | `Mathlib/Topology/Defs/Filter.lean`, line 182 | `def:continuous-map` | Mathlib |  |
 | `ContinuousAt.comp` | Mathlib | theorem | `Mathlib/Topology/Continuous.lean`, line 128 | `prop:continuous-composition` | Mathlib |  |
 | `ContinuousAt.comp_lowerSemicontinuousAt` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 382 | `prop:semicontinuous-composition` | Mathlib |  |
@@ -1275,10 +1298,16 @@ group.
 | `ContinuousLinearMap.adjoint_inner_right` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 124 | `lem:hilbert-adjoint-existence`, `prop:adjoint-wot-continuous` | Mathlib |  |
 | `ContinuousLinearMap.antilipschitz_of_forall_le_inner_map` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/Positive.lean`, line 435 | `lem:coercive-invertible` | Mathlib |  |
 | `ContinuousLinearMap.closedComplemented_ker_of_rightInverse` | Mathlib | theorem | `Mathlib/Topology/Algebra/Module/Complement.lean`, line 385 | `thm:right-inverse-complemented-kernel` | Mathlib |  |
+| `ContinuousLinearMap.compL` | Mathlib | def | `Mathlib/Analysis/Normed/Operator/Bilinear.lean`, line 356 | `prop:composition-bilinear` | Mathlib |  |
 | `ContinuousLinearMap.compLeftContinuousBounded` | Mathlib | def | `Mathlib/Topology/ContinuousMap/Bounded/Normed.lean`, line 290 | `prop:bounded-continuous-normed` | Mathlib |  |
+| `ContinuousLinearMap.contDiff` | Mathlib | theorem | `Mathlib/Analysis/Calculus/ContDiff/Basic.lean`, line 156 | `prop:frechet-derivative-rules` | Mathlib |  |
 | `ContinuousLinearMap.eq_adjoint_iff` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 160 | `lem:hilbert-adjoint-existence` | Mathlib |  |
 | `ContinuousLinearMap.exists_preimage_norm_le` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/Banach.lean`, line 165 | `thm:open-mapping` | Mathlib |  |
+| `ContinuousLinearMap.flipMultilinearEquiv` | Mathlib | def | `Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean`, line 1002 | `cor:multilinear-currying-variable` | Mathlib |  |
+| `ContinuousLinearMap.flip_flip` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/Bilinear.lean`, line 200 | `prop:bilinear-maps-operators` | Mathlib |  |
+| `ContinuousLinearMap.flipₗᵢ` | Mathlib | def | `Mathlib/Analysis/Normed/Operator/Bilinear.lean`, line 256 | `cor:bilinear-forms-duals`, `prop:bilinear-maps-operators` | Mathlib |  |
 | `ContinuousLinearMap.forall_norm_sub_apply_le_iff_adjoint_apply_sub_eq_zero` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 212 | `prop:least-squares` | Mathlib |  |
+| `ContinuousLinearMap.hasFDerivAt` | Mathlib | theorem | `Mathlib/Analysis/Calculus/FDeriv/Linear.lean`, line 61 | `prop:frechet-derivative-rules` | Mathlib |  |
 | `ContinuousLinearMap.index_continuousOn_isFredholm` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/Fredholm/Open.lean`, line 104 | `cor:index-homotopy` | Mathlib |  |
 | `ContinuousLinearMap.innerSL_apply_comp` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 322 | `prop:banach-hilbert-adjoint` | Mathlib |  |
 | `ContinuousLinearMap.inner_map_map_iff_adjoint_comp_self` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 846 | `prop:isometries-unitaries` | Mathlib |  |
@@ -1303,6 +1332,7 @@ group.
 | `ContinuousLinearMap.isSelfAdjoint_iff_isSymmetric` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 384 | `prop:self-adjoint-symmetric`, `prop:unbounded-adjoint-bounded` | Mathlib |  |
 | `ContinuousLinearMap.isStarNormal_iff_norm_eq_adjoint` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 413 | `prop:normal-operators` | Mathlib |  |
 | `ContinuousLinearMap.isUnit_of_forall_le_norm_inner_map` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/Positive.lean`, line 446 | `lem:coercive-invertible` | Mathlib |  |
+| `ContinuousLinearMap.iteratedFDeriv_comp_right` | Mathlib | theorem | `Mathlib/Analysis/Calculus/ContDiff/Basic.lean`, line 455 | `prop:frechet-derivative-rules` | Mathlib |  |
 | `ContinuousLinearMap.ker_abs` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Abs.lean`, line 104 | `prop:operator-absolute-value` | Mathlib |  |
 | `ContinuousLinearMap.ker_adjoint_comp_self` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 229 | `prop:hilbert-adjoint` | Mathlib |  |
 | `ContinuousLinearMap.lTensor` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 559 | `thm:tensor-product-operators` | Mathlib |  |
@@ -1317,18 +1347,24 @@ group.
 | `ContinuousLinearMap.norm_abs` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Abs.lean`, line 108 | `prop:operator-absolute-value` | Mathlib |  |
 | `ContinuousLinearMap.norm_abs_apply` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Abs.lean`, line 99 | `prop:operator-absolute-value` | Mathlib |  |
 | `ContinuousLinearMap.norm_adjoint_comp_self` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 281 | `prop:bh-cstar-algebra`, `prop:hilbert-adjoint` | Mathlib |  |
+| `ContinuousLinearMap.norm_compContinuousAlternatingMap_le` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/Alternating/Basic.lean`, line 427 | `prop:alternating-map-space` | Mathlib |  |
+| `ContinuousLinearMap.norm_compContinuousMultilinearMap_le` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean`, line 930 | `prop:multilinear-composition` | Mathlib |  |
+| `ContinuousLinearMap.norm_compL_le` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/Bilinear.lean`, line 359 | `prop:composition-bilinear` | Mathlib |  |
 | `ContinuousLinearMap.norm_eq_iInf_range_iff_adjoint_apply_eq_zero` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 205 | `prop:least-squares` | Mathlib |  |
 | `ContinuousLinearMap.norm_eq_iSup_rayleighQuotient` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Rayleigh.lean`, line 120 | `prop:rayleigh-norm` | Mathlib |  |
 | `ContinuousLinearMap.norm_lTensor_le` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 591 | `thm:tensor-product-operators` | Mathlib |  |
 | `ContinuousLinearMap.norm_map_iff_adjoint_comp_self` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 853 | `prop:isometries-unitaries` | Mathlib |  |
 | `ContinuousLinearMap.norm_map_le_norm_iff_le` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Positive.lean`, line 516 | `prop:hilbert-positive-operators` | Mathlib |  |
 | `ContinuousLinearMap.norm_map_le_norm_map_iff_le` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Positive.lean`, line 508 | `prop:hilbert-positive-operators` | Mathlib |  |
+| `ContinuousLinearMap.norm_precompL_le` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/Bilinear.lean`, line 389 | `prop:composition-bilinear` | Mathlib |  |
 | `ContinuousLinearMap.norm_rTensor_le` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 531 | `thm:tensor-product-operators` | Mathlib |  |
 | `ContinuousLinearMap.opNorm` | Mathlib | def | `Mathlib/Analysis/Normed/Operator/Basic.lean`, line 170 | `def:operator-norm` | Mathlib |  |
+| `ContinuousLinearMap.opNorm_flip` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/Bilinear.lean`, line 205 | `prop:bilinear-maps-operators` | Mathlib |  |
 | `ContinuousLinearMap.opNorm_le_of_re_inner_le` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/LinearMap.lean`, line 412 | `lem:operator-norm-inner` | Mathlib |  |
 | `ContinuousLinearMap.orthogonal_ker` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 189 | `prop:hilbert-adjoint` | Mathlib |  |
 | `ContinuousLinearMap.orthogonal_mem_invtSubmodule` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 489 | `prop:invariant-subspaces` | Mathlib |  |
 | `ContinuousLinearMap.orthogonal_range` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 199 | `prop:hilbert-adjoint` | Mathlib |  |
+| `ContinuousLinearMap.precompL` | Mathlib | def | `Mathlib/Analysis/Normed/Operator/Bilinear.lean`, line 376 | `prop:composition-bilinear` | Mathlib |  |
 | `ContinuousLinearMap.rTensor` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 493 | `thm:tensor-product-operators` | Mathlib |  |
 | `ContinuousLinearMap.rTensor_comp_lTensor` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 705 | `prop:tensor-operator-rules` | Mathlib |  |
 | `ContinuousLinearMap.rayleighQuotient` | Mathlib | abbrev | `Mathlib/Analysis/InnerProductSpace/Rayleigh.lean`, line 56 | `prop:rayleigh-norm` | Mathlib |  |
@@ -1485,6 +1521,42 @@ group.
 | `ContinuousMulEquiv` | Mathlib | structure | `Mathlib/Topology/Algebra/ContinuousMonoidHom.lean`, line 306 | `def:topological-group` | Mathlib |  |
 | `ContinuousMulEquiv.piUnits` | Mathlib | def | `Mathlib/Topology/Algebra/Group/Units.lean`, line 41 | `prop:units-products` | Mathlib |  |
 | `ContinuousMulEquiv.quotientKerEquivRange` | Mathlib | def | `Mathlib/Topology/Maps/Strict/Group.lean`, line 66 | `prop:strict-morphisms` | Mathlib |  |
+| `ContinuousMultilinearMap` | Mathlib | structure | `Mathlib/Topology/Algebra/Module/Multilinear/Basic.lean`, line 52 | `def:bounded-multilinear-map` | Mathlib |  |
+| `ContinuousMultilinearMap.alternatization` | Mathlib | def | `Mathlib/Topology/Algebra/Module/Alternating/Basic.lean`, line 649 | `thm:alternatization` | Mathlib |  |
+| `ContinuousMultilinearMap.alternatizationL` | Mathlib | def | `Mathlib/Topology/Algebra/Module/Alternating/Topology.lean`, line 249 | `thm:alternatization` | Mathlib |  |
+| `ContinuousMultilinearMap.alternatization_apply_apply` | Mathlib | theorem | `Mathlib/Topology/Algebra/Module/Alternating/Basic.lean`, line 658 | `thm:alternatization` | Mathlib |  |
+| `ContinuousMultilinearMap.apply` | Mathlib | def | `Mathlib/Topology/Algebra/Module/Multilinear/Topology.lean`, line 322 | `prop:multilinear-composition` | Mathlib |  |
+| `ContinuousMultilinearMap.compContinuousLinearMapContinuousMultilinear` | Mathlib | def | `Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean`, line 1132 | `prop:multilinear-composition` | Mathlib |  |
+| `ContinuousMultilinearMap.curryFinFinset` | Mathlib | def | `Mathlib/Analysis/Normed/Module/Multilinear/Curry.lean`, line 584 | `thm:multilinear-currying` | Mathlib |  |
+| `ContinuousMultilinearMap.curryMidEquiv` | Mathlib | def | `Mathlib/Analysis/Normed/Module/Multilinear/Curry.lean`, line 371 | `cor:multilinear-currying-variable` | Mathlib |  |
+| `ContinuousMultilinearMap.currySumEquiv` | Mathlib | def | `Mathlib/Analysis/Normed/Module/Multilinear/Curry.lean`, line 556 | `thm:multilinear-currying` | Mathlib |  |
+| `ContinuousMultilinearMap.domDomCongrₗᵢ` | Mathlib | def | `Mathlib/Analysis/Normed/Module/Multilinear/Curry.lean`, line 505 | `prop:multilinear-permutation` | Mathlib |  |
+| `ContinuousMultilinearMap.hasFDerivAt` | Mathlib | theorem | `Mathlib/Analysis/Calculus/FDeriv/Analytic.lean`, line 642 | `thm:derivative-multilinear-map` | Mathlib |  |
+| `ContinuousMultilinearMap.hasOpNorm` | Mathlib | instance | `Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean`, line 346 | `def:bounded-multilinear-map` | Mathlib |  |
+| `ContinuousMultilinearMap.instCompleteSpace` | Mathlib | instance | `Mathlib/Topology/Algebra/Module/Multilinear/Topology.lean`, line 150 | `prop:multilinear-map-space` | Mathlib |  |
+| `ContinuousMultilinearMap.isLeast_opNorm` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean`, line 369 | `def:bounded-multilinear-map`, `prop:bounded-multilinear-maps` | Mathlib |  |
+| `ContinuousMultilinearMap.iteratedFDeriv` | Mathlib | def | `Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean`, line 1219 | `thm:higher-derivatives-multilinear` | Mathlib |  |
+| `ContinuousMultilinearMap.iteratedFDeriv_comp_diagonal` | Mathlib | lemma | `Mathlib/Analysis/Analytic/IteratedFDeriv.lean`, line 118 | `cor:derivatives-homogeneous-polynomial` | Mathlib |  |
+| `ContinuousMultilinearMap.iteratedFDeriv_eq` | Mathlib | theorem | `Mathlib/Analysis/Calculus/FDeriv/Analytic.lean`, line 798 | `thm:higher-derivatives-multilinear` | Mathlib |  |
+| `ContinuousMultilinearMap.le_opNorm` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean`, line 380 | `prop:bounded-multilinear-maps` | Mathlib |  |
+| `ContinuousMultilinearMap.linearDeriv_apply` | Mathlib | lemma | `Mathlib/Topology/Algebra/Module/Multilinear/Basic.lean`, line 422 | `thm:derivative-multilinear-map` | Mathlib |  |
+| `ContinuousMultilinearMap.norm_compContinuousLinearMap_le` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean`, line 1033 | `prop:multilinear-composition` | Mathlib |  |
+| `ContinuousMultilinearMap.norm_compContinuous_linearIsometryEquiv` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean`, line 1049 | `prop:multilinear-composition` | Mathlib |  |
+| `ContinuousMultilinearMap.norm_def` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean`, line 354 | `def:bounded-multilinear-map` | Mathlib |  |
+| `ContinuousMultilinearMap.norm_domDomCongr` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/Multilinear/Curry.lean`, line 497 | `prop:multilinear-permutation` | Mathlib |  |
+| `ContinuousMultilinearMap.norm_image_sub_le` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean`, line 675 | `prop:bounded-multilinear-maps` | Mathlib |  |
+| `ContinuousMultilinearMap.norm_iteratedFDeriv_le` | Mathlib | theorem | `Mathlib/Analysis/Calculus/FDeriv/Analytic.lean`, line 802 | `thm:higher-derivatives-multilinear` | Mathlib |  |
+| `ContinuousMultilinearMap.norm_mkPiAlgebra` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean`, line 733 | `prop:multilinear-examples` | Mathlib |  |
+| `ContinuousMultilinearMap.norm_mkPiAlgebraFin` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean`, line 774 | `prop:multilinear-examples` | Mathlib |  |
+| `ContinuousMultilinearMap.norm_mkPiRing` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean`, line 810 | `prop:multilinear-examples` | Mathlib |  |
+| `ContinuousMultilinearMap.norm_smulRight` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean`, line 805 | `prop:multilinear-examples` | Mathlib |  |
+| `ContinuousMultilinearMap.normedAddCommGroup` | Mathlib | instance | `Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean`, line 1259 | `prop:multilinear-map-space` | Mathlib |  |
+| `ContinuousMultilinearMap.normedSpace` | Mathlib | instance | `Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean`, line 508 | `prop:multilinear-map-space` | Mathlib |  |
+| `ContinuousMultilinearMap.opNorm_pi` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean`, line 552 | `prop:multilinear-maps-into-products` | Mathlib |  |
+| `ContinuousMultilinearMap.opNorm_prod` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean`, line 543 | `prop:multilinear-maps-into-products` | Mathlib |  |
+| `ContinuousMultilinearMap.piFieldEquiv` | Mathlib | def | `Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean`, line 837 | `prop:multilinear-examples` | Mathlib |  |
+| `ContinuousMultilinearMap.piₗᵢ` | Mathlib | def | `Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean`, line 630 | `prop:multilinear-maps-into-products` | Mathlib |  |
+| `ContinuousMultilinearMap.prodL` | Mathlib | def | `Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean`, line 620 | `prop:multilinear-maps-into-products` | Mathlib |  |
 | `ContinuousOn` | Mathlib | def | `Mathlib/Topology/Defs/Filter.lean`, line 194 | `def:relative-continuity` | Mathlib |  |
 | `ContinuousOn.cfc` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Continuity.lean`, line 314 | `cor:functional-calculus-continuous-sets` | Mathlib |  |
 | `ContinuousOn.cfc'` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Continuity.lean`, line 327 | `cor:functional-calculus-continuous-sets` | Mathlib |  |
@@ -1592,6 +1664,7 @@ group.
 | `Descriptive.Tree.take` | Mathlib | def | `Mathlib/SetTheory/Descriptive/Tree.lean`, line 66 | `def:tree-operations` | Mathlib |  |
 | `Descriptive.Tree.tree_eq_bot` | Mathlib | lemma | `Mathlib/SetTheory/Descriptive/Tree.lean`, line 58 | `prop:tree-operations` | Mathlib |  |
 | `Descriptive.tree` | Mathlib | def | `Mathlib/SetTheory/Descriptive/Tree.lean`, line 32 | `def:tree`, `prop:tree-operations` | Mathlib |  |
+| `DifferentiableAt` | Mathlib | def | `Mathlib/Analysis/Calculus/FDeriv/Defs.lean`, line 144 | `def:frechet-derivative` | Mathlib |  |
 | `Digraph` | Mathlib | structure | `Mathlib/Combinatorics/Digraph/Basic.lean`, line 48 | `def:digraph` | Mathlib |  |
 | `Digraph.IsSubgraph` | Mathlib | def | `Mathlib/Combinatorics/Digraph/Basic.lean`, line 115 | `def:digraph` | Mathlib |  |
 | `Digraph.compl_adj` | Mathlib | theorem | `Mathlib/Combinatorics/Digraph/Basic.lean`, line 143 | `prop:digraph-boolean-algebra` | Mathlib |  |
@@ -3024,6 +3097,12 @@ group.
 | `HasCompactSupport.eq_zero_or_locallyCompactSpace_of_group` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Pointwise.lean`, line 510 | `prop:one-compact-neighbourhood` | Mathlib |  |
 | `HasCompactSupport.hasFDerivAt_convolution_left` | Mathlib | theorem | `Mathlib/Analysis/Calculus/ContDiff/Convolution.lean`, line 94 | `lem:mollification`, `prop:bochner-mollification` | Mathlib |  |
 | `HasCountableSeparatingOn` | Mathlib | class | `Mathlib/Order/Filter/CountableSeparatingOn.lean`, line 87 | `def:countably-generated` | Mathlib |  |
+| `HasFDerivAt` | Mathlib | def | `Mathlib/Analysis/Calculus/FDeriv/Defs.lean`, line 122 | `def:frechet-derivative` | Mathlib |  |
+| `HasFDerivAt.add` | Mathlib | theorem | `Mathlib/Analysis/Calculus/FDeriv/Add.lean`, line 201 | `prop:frechet-derivative-rules` | Mathlib |  |
+| `HasFDerivAt.comp` | Mathlib | theorem | `Mathlib/Analysis/Calculus/FDeriv/Comp.lean`, line 103 | `prop:frechet-derivative-rules` | Mathlib |  |
+| `HasFDerivAt.continuousAt` | Mathlib | theorem | `Mathlib/Analysis/Calculus/FDeriv/Basic.lean`, line 650 | `prop:frechet-derivative-rules` | Mathlib |  |
+| `HasFDerivAt.hasLineDerivAt` | Mathlib | lemma | `Mathlib/Analysis/Calculus/LineDeriv/Basic.lean`, line 275 | `prop:frechet-derivative-rules` | Mathlib |  |
+| `HasFDerivAt.unique` | Mathlib | theorem | `Mathlib/Analysis/Calculus/FDeriv/Basic.lean`, line 172 | `prop:frechet-derivative-rules` | Mathlib |  |
 | `HasOpenCGraph` | Mathlib | abbrev | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 1053 | `def:set-valued-map` | Mathlib |  |
 | `HasOpenCGraph.hasOpenLowerSections` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 1086 | `prop:open-lower-sections` | Mathlib |  |
 | `HasOpenLowerSections` | Mathlib | abbrev | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 974 | `def:set-valued-map` | Mathlib |  |
@@ -4217,6 +4296,7 @@ group.
 | `LinearIsometry.extend_apply` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 1209 | `prop:extension-of-isometries` | Mathlib |  |
 | `LinearIsometry.inner_map_map` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/LinearMap.lean`, line 111 | `prop:orthogonal-family`, `prop:polarization` | Mathlib |  |
 | `LinearIsometry.lTensor` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 248 | `prop:tensor-operator-classes` | Mathlib |  |
+| `LinearIsometry.norm_compContinuousMultilinearMap` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean`, line 1024 | `prop:multilinear-composition` | Mathlib |  |
 | `LinearIsometry.piLpExtendByZero` | Mathlib | def | `Mathlib/Analysis/Normed/Lp/PiLp.lean`, line 985 | `prop:lp-sum-rearrangement` | Mathlib |  |
 | `LinearIsometry.rTensor` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 253 | `prop:tensor-operator-classes` | Mathlib |  |
 | `LinearIsometryEquiv` | Mathlib | structure | `Mathlib/Analysis/Normed/Operator/LinearIsometry.lean`, line 438 | `def:self-adjoint-operator` | Mathlib |  |
@@ -5248,6 +5328,10 @@ group.
 | `MulEquiv.mulDissociated_preimage` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Dissociation.lean`, line 83 | `prop:dissociated-set` | Mathlib |  |
 | `MulEquivClass.isMulFreimanIso` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/FreimanHom.lean`, line 315 | `prop:freiman-homomorphism` | Mathlib |  |
 | `MulHomClass.isMulFreimanHom` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/FreimanHom.lean`, line 307 | `prop:freiman-homomorphism` | Mathlib |  |
+| `MultilinearMap.continuous_of_bound` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean`, line 280 | `prop:bounded-multilinear-maps` | Mathlib |  |
+| `MultilinearMap.exists_bound_of_continuous` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean`, line 182 | `prop:bounded-multilinear-maps` | Mathlib |  |
+| `MultilinearMap.norm_image_sub_le_of_bound` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean`, line 250 | `lem:multilinear-differences` | Mathlib |  |
+| `MultilinearMap.norm_image_sub_le_of_bound'` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/Multilinear/Basic.lean`, line 208 | `lem:multilinear-differences` | Mathlib |  |
 | `Multiset.IsDershowitzMannaLT` | Mathlib | def | `Mathlib/Data/Multiset/DershowitzManna.lean`, line 46 | `cor:multiset-ordering` | Mathlib |  |
 | `Multiset.IsDershowitzMannaLT.trans` | Mathlib | lemma | `Mathlib/Data/Multiset/DershowitzManna.lean`, line 54 | `cor:multiset-ordering` | Mathlib |  |
 | `Multiset.bell` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Bell.lean`, line 53 | `def:partition-type-number` | Mathlib |  |
@@ -6262,6 +6346,20 @@ group.
 | `PiNat.res` | Mathlib | def | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 198 | `def:cylinder` | Mathlib |  |
 | `PiNat.res_eq_res` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 214 | `def:cylinder` | Mathlib |  |
 | `PiNat.shortestPrefixDiff` | Mathlib | def | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 496 | `thm:retraction` | Mathlib |  |
+| `PiTensorProduct.liftEquiv` | Mathlib | def | `Mathlib/Analysis/Normed/Module/PiTensorProduct/ProjectiveSeminorm.lean`, line 170 | `thm:projective-universal-property` | Mathlib |  |
+| `PiTensorProduct.liftIsometry` | Mathlib | def | `Mathlib/Analysis/Normed/Module/PiTensorProduct/ProjectiveSeminorm.lean`, line 186 | `cor:projective-tensor-dual`, `thm:projective-universal-property` | Mathlib |  |
+| `PiTensorProduct.mapL` | Mathlib | def | `Mathlib/Analysis/Normed/Module/PiTensorProduct/ProjectiveSeminorm.lean`, line 231 | `prop:projective-tensor-operators` | Mathlib |  |
+| `PiTensorProduct.mapLMultilinear` | Mathlib | def | `Mathlib/Analysis/Normed/Module/PiTensorProduct/ProjectiveSeminorm.lean`, line 318 | `prop:projective-tensor-operators` | Mathlib |  |
+| `PiTensorProduct.mapL_comp` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/PiTensorProduct/ProjectiveSeminorm.lean`, line 248 | `prop:projective-tensor-operators` | Mathlib |  |
+| `PiTensorProduct.mapL_id` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/PiTensorProduct/ProjectiveSeminorm.lean`, line 258 | `prop:projective-tensor-operators` | Mathlib |  |
+| `PiTensorProduct.norm_def` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/PiTensorProduct/ProjectiveSeminorm.lean`, line 103 | `def:projective-tensor-norm` | Mathlib |  |
+| `PiTensorProduct.norm_eval_le_projectiveSeminorm` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/PiTensorProduct/ProjectiveSeminorm.lean`, line 150 | `thm:projective-norm` | Mathlib |  |
+| `PiTensorProduct.opNorm_mapL` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/PiTensorProduct/ProjectiveSeminorm.lean`, line 304 | `prop:projective-tensor-operators` | Mathlib |  |
+| `PiTensorProduct.opNorm_mapLMultilinear_le` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/PiTensorProduct/ProjectiveSeminorm.lean`, line 328 | `prop:projective-tensor-operators` | Mathlib |  |
+| `PiTensorProduct.projectiveSeminorm` | Mathlib | def | `Mathlib/Analysis/Normed/Module/PiTensorProduct/ProjectiveSeminorm.lean`, line 125 | `def:projective-tensor-norm` | Mathlib |  |
+| `PiTensorProduct.projectiveSeminorm_tprod_le` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/PiTensorProduct/ProjectiveSeminorm.lean`, line 137 | `thm:projective-norm` | Mathlib |  |
+| `PiTensorProduct.toDualContinuousMultilinearMap_le_projectiveSeminorm` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/PiTensorProduct/InjectiveSeminorm.lean`, line 68 | `thm:projective-norm` | Mathlib |  |
+| `PiTensorProduct.tprodL` | Mathlib | def | `Mathlib/Analysis/Normed/Module/PiTensorProduct/ProjectiveSeminorm.lean`, line 203 | `thm:projective-universal-property` | Mathlib |  |
 | `PointwiseConvergenceCLM` | Mathlib | abbrev | `Mathlib/Topology/Algebra/Module/Spaces/PointwiseConvergenceCLM.lean`, line 59 | `def:operator-topologies`, `def:s-topology`, `def:weak-operator-topology` | Mathlib |  |
 | `PointwiseConvergenceCLM.equivWeakDual` | Mathlib | def | `Mathlib/Topology/Algebra/Module/Spaces/PointwiseConvergenceCLM.lean`, line 163 | `prop:s-topology` | Mathlib |  |
 | `PointwiseConvergenceCLM.withSeminorms` | Mathlib | lemma | `Mathlib/Analysis/LocallyConvex/PointwiseConvergence.lean`, line 65 | `prop:s-topology` | Mathlib |  |
@@ -9089,6 +9187,8 @@ group.
 | `continuousFunctionalCalculus` | Mathlib | def | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Basic.lean`, line 115 | `cor:normal-element` | Mathlib |  |
 | `continuousFunctionalCalculus_map_id` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Basic.lean`, line 120 | `cor:normal-element` | Mathlib |  |
 | `continuousLinearMapOfTendsto` | Mathlib | def | `Mathlib/Analysis/LocallyConvex/Barrelled.lean`, line 208 | `cor:barrelled-pointwise-limit` | Mathlib |  |
+| `continuousMultilinearCurryLeftEquiv` | Mathlib | def | `Mathlib/Analysis/Normed/Module/Multilinear/Curry.lean`, line 149 | `cor:multilinear-currying-variable` | Mathlib |  |
+| `continuousMultilinearCurryRightEquiv` | Mathlib | def | `Mathlib/Analysis/Normed/Module/Multilinear/Curry.lean`, line 260 | `cor:multilinear-currying-variable` | Mathlib |  |
 | `continuousOn_cfc` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Continuity.lean`, line 233 | `thm:functional-calculus-jointly-continuous` | Mathlib |  |
 | `continuousOn_cfc_setProd` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Continuity.lean`, line 253 | `cor:functional-calculus-parameters`, `thm:functional-calculus-jointly-continuous` | Mathlib |  |
 | `continuousOn_closure_inter_setOf` | Mathlib | lemma | `Mathlib/Topology/Separation/Regular.lean`, line 301 | `prop:regular-continuity` | Mathlib |  |
@@ -9739,6 +9839,7 @@ group.
 | `isometry_cfcHom` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Isometric.lean`, line 45 | `cor:functional-calculus`, `cor:normal-element` | Mathlib |  |
 | `isometry_cfcₙHom` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Isometric.lean`, line 264 | `thm:functional-calculus-without-unit` | Mathlib |  |
 | `isometry_iff_dist_eq` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Isometry.lean`, line 51 | `def:isometric-map` | Mathlib |  |
+| `iteratedFDeriv` | Mathlib | def | `Mathlib/Analysis/Calculus/ContDiff/FTaylorSeries.lean`, line 805 | `def:frechet-derivative` | Mathlib |  |
 | `jacobsonSpace_iff_locallyClosed` | Mathlib | lemma | `Mathlib/Topology/JacobsonSpace.lean`, line 80 | `prop:jacobson-criteria` | Mathlib |  |
 | `jacobson_density` | Mathlib | theorem | `Mathlib/RingTheory/SimpleModule/Basic.lean`, line 567 | `thm:jacobson-density` | Mathlib |  |
 | `kstar_mul_le_self` | Mathlib | theorem | `Mathlib/Algebra/Order/Kleene.lean`, line 184 | `prop:language-operations` | Mathlib |  |

@@ -318,6 +318,7 @@ stem	primary	secondary	note
 46-functional-analysis/125-sums-normed-spaces	46B45	46B10 46E40	
 46-functional-analysis/128-operators-sums	46B45	47B37 46B28	
 46-functional-analysis/129-finite-products-lp-norms	46B45	54E35 15A60	
+46-functional-analysis/135-projective-tensor-norm	46B28	46M05 15A69	
 46-functional-analysis/14-subspace-structure	46B03	46B20 46B15	
 46-functional-analysis/15-uniform-convexity	46B20	46B10	
 46-functional-analysis/16-superreflexivity	46B07	46B10 46B20	finite representability is local theory
@@ -352,6 +353,10 @@ stem	primary	secondary	note
 46-functional-analysis/120-aubin-lions-lemma	46E40	46B50 46E35 35K90	compact sets of functions with values in a Banach space (46B50); sequences of Sobolev functions that depend on the time (46E35, 35K90)
 46-functional-analysis/115-fourier-tempered-distributions	46F12	42B10 46F05	the Fourier transform of tempered distributions; the Fourier transform of integrable and of square integrable functions (42B10); the Schwartz space and its dual (46F05)
 46-functional-analysis/64-bilipschitz-derivatives	46G05	03E15 46T20	
+46-functional-analysis/131-bounded-multilinear-maps	46G25	46B28 47H60	
+46-functional-analysis/132-multilinear-currying	46G25	46B28	
+46-functional-analysis/133-derivatives-multilinear-maps	46G05	46G25 58C20	
+46-functional-analysis/134-bounded-alternating-maps	46G25	15A75 58A10	
 46-functional-analysis/21-banach-algebras	46H05	46J05 47A10	
 46-functional-analysis/90-spectra-in-algebras	46H05	16U60 15A18	
 46-functional-analysis/91-unitisation-quasi-spectrum	46H05	16U60	
