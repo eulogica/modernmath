@@ -26,7 +26,7 @@ This page contains the following statements.
 
 **Conventions.** As on [](#sec-lie-algebras), $R$ is a commutative ring with $1$, and $K$ is a field. The hypotheses on the characteristic of $K$ are
 stated in each result. We write $\operatorname{tr}$ for the trace of an endomorphism of a free module of finite rank, which is the trace of its matrix in
-any basis ({prf:ref}`def-characteristic-polynomial`).
+any basis ({prf:ref}`def-characteristic-polynomial-endomorphism`).
 
 :::{prf:definition} Invariant forms, trace forms, and the Killing form
 :label: def-killing-form

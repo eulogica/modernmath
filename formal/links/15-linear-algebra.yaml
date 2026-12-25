@@ -344,7 +344,7 @@ prop:trace-of-a-product:
       entries. The second one is the statement on P⁻¹AP.
     checked: 2026-12-25
 
-def:characteristic-polynomial:
+def:characteristic-polynomial-endomorphism:
   - decl: [Matrix.charpoly, LinearMap.charpoly, LinearMap.charpoly_toMatrix,
       LinearMap.trace, LinearMap.trace_eq_matrix_trace]
     match: definition

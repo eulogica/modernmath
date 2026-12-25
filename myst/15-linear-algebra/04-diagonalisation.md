@@ -18,7 +18,7 @@ Jordan–Chevalley decomposition over a perfect field ({prf:ref}`thm-jordan-chev
 
 **Conventions.** On this page $K$ is a field, $V$ is a vector space over $K$, and $f$ is an endomorphism of $V$. For a polynomial
 $p\in K[t]$ the endomorphism $p(f)$, the characteristic polynomial $\chi_f$, the minimal polynomial $\mu_f$, and the eigenspaces
-$E_\lambda(f)$ are as in {prf:ref}`def-characteristic-polynomial`, {prf:ref}`def-eigenvalue`,
+$E_\lambda(f)$ are as in {prf:ref}`def-characteristic-polynomial-endomorphism`, {prf:ref}`def-eigenvalue`,
 and {prf:ref}`def-minimal-polynomial-endomorphism`. A subspace $U\subseteq V$ is *stable* under $f$ if $f(U)\subseteq U$; then $f|_U$ is an
 endomorphism of $U$, and $f$ gives an endomorphism of $V/U$. If $p(f)=0$, then $p$ is also zero at these two endomorphisms. So their minimal
 polynomials divide $\mu_f$ if $V$ has finite dimension ({prf:ref}`prop-minimal-polynomial-endomorphism`).

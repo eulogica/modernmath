@@ -6,7 +6,7 @@ polynomial, which is computed as a determinant. For example, the matrix with row
 $(t-2)^2-1=(t-1)(t-3)$ and the eigenvectors $(1,-1)$ and $(1,1)$, for the eigenvalues $1$ and $3$.
 
 This page contains the trace (Definition~\ref{def:matrix-trace} and Proposition~\ref{prop:trace-of-a-product}); the characteristic polynomial of
-a matrix over a commutative ring and of an endomorphism (Definition~\ref{def:characteristic-polynomial}), with its coefficients and rules
+a matrix over a commutative ring and of an endomorphism (Definition~\ref{def:characteristic-polynomial-endomorphism}), with its coefficients and rules
 for its computation (Proposition~\ref{prop:characteristic-polynomial}); the Cayley--Hamilton theorem (Theorem~\ref{thm:cayley-hamilton});
 the characteristic polynomials of $AB$ and $BA$ (Proposition~\ref{prop:characteristic-polynomials-of-products}); eigenvalues, eigenvectors,
 and eigenspaces (Definition~\ref{def:eigenvalue}), with the independence of eigenvectors (Theorem~\ref{thm:independence-of-eigenvectors});
@@ -40,7 +40,7 @@ $\operatorname{tr}(P^{-1}AP)=\operatorname{tr}A$ for $A\in M_n(R)$ and every inv
 Both traces are equal to $\sum_{i=1}^m\sum_{j=1}^na_{ij}b_{ji}$. For the second statement apply this to $P^{-1}A$ and $P$.
 \end{proof}
 
-\begin{definition}[Characteristic polynomial]\label{def:characteristic-polynomial}
+\begin{definition}[Characteristic polynomial]\label{def:characteristic-polynomial-endomorphism}
 \uses{def:determinant, def:determinant-endomorphism, def:matrix-trace, prop:trace-of-a-product, thm:determinant-product, prop:bases-of-free-modules}
 \source{\cite[Chapter~XIV, Section~3, p.~561, and Chapter~XIII, Section~4, p.~511]{Lang2002}}
 The \emph{characteristic polynomial} of a matrix $A\in M_n(R)$ is the determinant
@@ -56,7 +56,7 @@ characteristic polynomials and all traces are equal.
 \end{definition}
 
 \begin{proposition}[Coefficients and computation of the characteristic polynomial]\label{prop:characteristic-polynomial}
-\uses{def:characteristic-polynomial, def:adjugate, def:matrix-trace}
+\uses{def:characteristic-polynomial-endomorphism, def:adjugate, def:matrix-trace}
 \source{\cite[Chapter~XIV, Section~3, pp.~561--563, and Theorems~3.7 and~3.8]{Lang2002}}
 Let $A\in M_n(R)$.
 \begin{enumerate}
@@ -73,7 +73,7 @@ Let $A\in M_n(R)$.
 \end{proposition}
 
 \begin{proof}
-\uses{def:characteristic-polynomial, thm:determinant-alternating-form, prop:determinant-rules, prop:determinant-transpose, prop:determinant-endomorphism, thm:existence-of-bases}
+\uses{def:characteristic-polynomial-endomorphism, thm:determinant-alternating-form, prop:determinant-rules, prop:determinant-transpose, prop:determinant-endomorphism, thm:existence-of-bases}
 (1) Let $v_1,\dots,v_n$ be the columns of $A$. The $j$-th column of $t\,1_n-A$ is $te_j-v_j$. As the determinant is linear in each column,
 \[
 \chi_A=\sum_{J\subseteq\{1,\dots,n\}}t^{n-|J|}(-1)^{|J|}\det A^{(J)},
@@ -92,14 +92,14 @@ in (3), where $B$ is the matrix of $f|_U$ and $D$ is the matrix of $\bar f$.
 \end{proof}
 
 \begin{theorem}[Cayley--Hamilton theorem]\label{thm:cayley-hamilton}
-\uses{def:characteristic-polynomial}
+\uses{def:characteristic-polynomial-endomorphism}
 \origin{\cite[Articles~21--23]{Cayley1858}}
 \source{\cite[Chapter~XIV, Theorem~3.1]{Lang2002}}
 For every matrix $A\in M_n(R)$ we have $\chi_A(A)=0$. For every endomorphism $f$ of a module over $R$ with a finite basis we have $\chi_f(f)=0$.
 \end{theorem}
 
 \begin{proof}
-\uses{def:characteristic-polynomial, thm:adjugate-inverse}
+\uses{def:characteristic-polynomial-endomorphism, thm:adjugate-inverse}
 The second statement follows from the first, since the matrix of $p(f)$ is $p(A)$ if $A$ is the matrix of $f$. Let
 $B=\operatorname{adj}(t\,1_n-A)$. We sort its entries by the powers of $t$ and write $B=\sum_{k=0}^dt^kB_k$ with $B_k\in M_n(R)$, and
 $\chi_A=\sum_{k=0}^{d+1}c_kt^k$, where $d$ is large enough. By Theorem~\ref{thm:adjugate-inverse} over the ring $R[t]$ we have
@@ -114,7 +114,7 @@ where $B_{-1}=B_{d+1}=0$. We multiply this equation by $A^k$ from the left and a
 \end{proof}
 
 \begin{proposition}[Characteristic polynomials of $AB$ and $BA$]\label{prop:characteristic-polynomials-of-products}
-\uses{def:characteristic-polynomial}
+\uses{def:characteristic-polynomial-endomorphism}
 \source{\cite[Chapter~XIV, Exercise~3]{Lang2002}}
 Let $A\in M_{m,n}(R)$ and $B\in M_{n,m}(R)$. Then
 \[
@@ -124,7 +124,7 @@ In particular $\chi_{AB}=\chi_{BA}$ if $m=n$.
 \end{proposition}
 
 \begin{proof}
-\uses{def:characteristic-polynomial, thm:determinant-product, prop:determinant-rules}
+\uses{def:characteristic-polynomial-endomorphism, thm:determinant-product, prop:determinant-rules}
 Over $R[t]$ we have
 \[
 \begin{aligned}
@@ -181,7 +181,7 @@ Let $L$ be an extension of $K$, and let $a\in L$ be algebraic over $K$. The mini
 because $p(f)$ is the map $x\mapsto p(a)x$ for every $p\in K[t]$.
 
 \begin{proposition}[Properties of the minimal polynomial of an endomorphism]\label{prop:minimal-polynomial-endomorphism}
-\uses{def:minimal-polynomial-endomorphism, def:characteristic-polynomial}
+\uses{def:minimal-polynomial-endomorphism, def:characteristic-polynomial-endomorphism}
 \source{\cite[Chapter~XIV, Corollary~3.6]{Lang2002}; \cite[Result~5.29]{Axler2024}}
 Let $f$ be an endomorphism of a vector space $V$ over $K$ that has a minimal polynomial, and let $p\in K[t]$.
 \begin{enumerate}
@@ -192,7 +192,7 @@ Let $f$ be an endomorphism of a vector space $V$ over $K$ that has a minimal pol
 \end{proposition}
 
 \begin{proof}
-\uses{def:minimal-polynomial-endomorphism, def:characteristic-polynomial, thm:cayley-hamilton, thm:determinant-product, prop:characteristic-polynomial}
+\uses{def:minimal-polynomial-endomorphism, def:characteristic-polynomial-endomorphism, thm:cayley-hamilton, thm:determinant-product, prop:characteristic-polynomial}
 (1) Division with remainder gives $p=q\mu_f+r$, where $r=0$ or $r$ has a smaller degree than $\mu_f$. Then $p(f)=r(f)$. If this is $0$, then
 $r=0$, since otherwise a multiple of $r$ would be a monic polynomial of smaller degree that is zero at $f$.
 
@@ -206,7 +206,7 @@ degree of $\chi_f$ is $n$.
 \end{proof}
 
 \begin{theorem}[Eigenvalues as zeros of the characteristic and of the minimal polynomial]\label{thm:eigenvalues-as-zeros}
-\uses{def:eigenvalue, def:characteristic-polynomial, def:minimal-polynomial-endomorphism, def:algebraically-closed}
+\uses{def:eigenvalue, def:characteristic-polynomial-endomorphism, def:minimal-polynomial-endomorphism, def:algebraically-closed}
 \source{\cite[Chapter~XIV, Theorem~3.2]{Lang2002}; \cite[Results~5.7, 5.19, and~5.27]{Axler2024}}
 Let $f$ be an endomorphism of a finite-dimensional vector space $V$ over $K$.
 \begin{enumerate}
@@ -228,7 +228,7 @@ Proposition~\ref{prop:minimal-polynomial-endomorphism}(2).
 \end{proof}
 
 \begin{corollary}[Trace, determinant, and eigenvalues]\label{cor:trace-determinant-eigenvalues}
-\uses{def:characteristic-polynomial, def:determinant-endomorphism, def:algebraically-closed, def:eigenvalue}
+\uses{def:characteristic-polynomial-endomorphism, def:determinant-endomorphism, def:algebraically-closed, def:eigenvalue}
 \source{\cite[Chapter~XIV, Theorem~3.10]{Lang2002}}
 Let $M$ be a module over $R$ with a finite basis, let $f$ be an endomorphism of $M$, and suppose that $\chi_f=(t-\lambda_1)\cdots(t-\lambda_n)$ with
 $\lambda_1,\dots,\lambda_n\in R$. Then
@@ -246,7 +246,7 @@ The last statement is Theorem~\ref{thm:eigenvalues-as-zeros}(1).
 \end{proof}
 
 \begin{proposition}[Nilpotent endomorphisms]\label{prop:nilpotent-endomorphisms}
-\uses{def:characteristic-polynomial}
+\uses{def:characteristic-polynomial-endomorphism}
 \source{\cite[Results~8.16--8.18]{Axler2024}}
 Let $f$ be an endomorphism of a vector space $V$ over $K$ of finite dimension $n$. The following are equivalent:
 \begin{enumerate}
@@ -259,7 +259,7 @@ In this case $\operatorname{tr}f=0$, and $0$ is the only eigenvalue of $f$ if $n
 \end{proposition}
 
 \begin{proof}
-\uses{def:characteristic-polynomial, prop:minimal-polynomial-endomorphism, thm:cayley-hamilton, prop:characteristic-polynomial, thm:eigenvalues-as-zeros}
+\uses{def:characteristic-polynomial-endomorphism, prop:minimal-polynomial-endomorphism, thm:cayley-hamilton, prop:characteristic-polynomial, thm:eigenvalues-as-zeros}
 If $f^k=0$, then $\mu_f$ divides $t^k$, so $t$ is the only irreducible factor that $\mu_f$ and $\chi_f$ can have
 (Proposition~\ref{prop:minimal-polynomial-endomorphism}), and $\chi_f$ is monic of degree $n$; hence (1) implies (3). By the
 Cayley--Hamilton theorem (3) implies (2). If $f^n=0$, then $f^{n+1}=0$; so (2) implies (1), also for $n=0$. Clearly (1) implies (4). If (4)

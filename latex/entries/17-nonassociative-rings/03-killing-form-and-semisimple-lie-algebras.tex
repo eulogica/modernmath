@@ -26,10 +26,10 @@ Example~\ref{ex:lie-semisimple-characteristic-2}: matrices of trace $0$, and two
 
 \paragraph{Conventions.} As on Page~\ref{sec:lie-algebras}, $R$ is a commutative ring with $1$, and $K$ is a field. The hypotheses on the characteristic of $K$ are
 stated in each result. We write $\operatorname{tr}$ for the trace of an endomorphism of a free module of finite rank, which is the trace of its matrix in
-any basis (Definition~\ref{def:characteristic-polynomial}).
+any basis (Definition~\ref{def:characteristic-polynomial-endomorphism}).
 
 \begin{definition}[Invariant forms, trace forms, and the Killing form]\label{def:killing-form}
-\uses{def:lie-module, prop:lie-representation, prop:adjoint-representation, def:bilinear-form, def:characteristic-polynomial}
+\uses{def:lie-module, prop:lie-representation, prop:adjoint-representation, def:bilinear-form, def:characteristic-polynomial-endomorphism}
 \source{\cite[Chapter~I, \S~3, no.~6, formula~(13) and Definition~4]{BourbakiLie1}; \cite[Chapter~II, Section~2]{Serre1987Lie};
 \cite[p.~123]{Kaplansky1963Lie}}
 Let $L$ be a Lie algebra over $R$. A symmetric bilinear form $B\colon L\times L\to R$ is \emph{invariant} if $B([x,y],z)=B(x,[y,z])$ for all $x,y,z\in L$. For a
@@ -63,7 +63,7 @@ non-degenerate.
 \end{proposition}
 
 \begin{proof}
-\uses{prop:lie-nilpotent, prop:lie-bracket-identities, def:characteristic-polynomial, prop:trace-of-a-product, prop:gram-matrix, thm:nondegenerate-bilinear-forms, prop:nilpotent-endomorphisms}
+\uses{prop:lie-nilpotent, prop:lie-bracket-identities, def:characteristic-polynomial-endomorphism, prop:trace-of-a-product, prop:gram-matrix, thm:nondegenerate-bilinear-forms, prop:nilpotent-endomorphisms}
 Let $a,b,c\in\operatorname{End}_R(M)$. Then $\operatorname{tr}(ab)=\operatorname{tr}(ba)$ by Proposition~\ref{prop:trace-of-a-product}, so
 $\operatorname{tr}(bac)=\operatorname{tr}(acb)$, and
 \[
@@ -87,7 +87,7 @@ Let $L$ be a Lie algebra of finite dimension over $K$, and let $I$ be an ideal o
 \end{proposition}
 
 \begin{proof}
-\uses{def:killing-form, def:lie-lower-central-series, prop:lie-ideal-bracket, def:characteristic-polynomial, prop:characteristic-polynomial, prop:nilpotent-endomorphisms}
+\uses{def:killing-form, def:lie-lower-central-series, prop:lie-ideal-bracket, def:characteristic-polynomial-endomorphism, prop:characteristic-polynomial, prop:nilpotent-endomorphisms}
 If an endomorphism $a$ of $L$ maps a subspace $U$ into itself, then $\operatorname{tr}a$ is the sum of the traces of the endomorphisms of $U$ and $L/U$ induced by $a$,
 by Proposition~\ref{prop:characteristic-polynomial}(4) and~(1). In (1) the endomorphism $a=\operatorname{ad}x\operatorname{ad}y$ maps $L$ into $I$. So it induces $0$ on
 $L/I$, and its trace is that of its restriction to $I$, which is $\kappa_I(x,y)$. In (2) the
@@ -100,7 +100,7 @@ So $a$ is nilpotent, and $\operatorname{tr}a=0$ by Proposition~\ref{prop:nilpote
 \end{proof}
 
 \begin{lemma}[Nilpotence by traces]\label{lem:cartan-trace}
-\uses{ex:linear-lie-algebras, def:algebraically-closed, def:dimension, def:characteristic-polynomial, prop:nilpotent-endomorphisms}
+\uses{ex:linear-lie-algebras, def:algebraically-closed, def:dimension, def:characteristic-polynomial-endomorphism, prop:nilpotent-endomorphisms}
 \source{\cite[Chapter~I, \S~5, no.~4, Lemma~3]{BourbakiLie1}}
 Let $K$ be an algebraically closed field of characteristic $0$, let $V$ be a vector space of finite dimension over $K$, let $A\subseteq B$ be subspaces of $\mathfrak{gl}(V)$, and let
 \[
@@ -150,7 +150,7 @@ this case every element of $[L,L]$ acts nilpotently on $V$.
 \end{theorem}
 
 \begin{proof}
-\uses{lem:cartan-trace, prop:trace-form, prop:lie-solvable-permanence, prop:lie-base-change, cor:engel-ad, cor:lie-flag, prop:lie-nilpotent, prop:adjoint-representation, ex:triangular-lie-algebras, prop:lie-quotient, def:characteristic-polynomial, thm:algebraic-closure-existence}
+\uses{lem:cartan-trace, prop:trace-form, prop:lie-solvable-permanence, prop:lie-base-change, cor:engel-ad, cor:lie-flag, prop:lie-nilpotent, prop:adjoint-representation, ex:triangular-lie-algebras, prop:lie-quotient, def:characteristic-polynomial-endomorphism, thm:algebraic-closure-existence}
 In (1) we may replace $L$ by its image, so let $L\subseteq\mathfrak{gl}(V)$. Let $F$ be an algebraic closure of $K$ (Theorem~\ref{thm:algebraic-closure-existence}). The
 Lie algebra $L_F=F\otimes_KL$ is a subalgebra of $\mathfrak{gl}(F\otimes_KV)$, its derived ideal is $F\otimes_K[L,L]$ by Proposition~\ref{prop:lie-base-change}(3), and
 it is solvable if and only if $L$ is solvable by Proposition~\ref{prop:lie-solvable-permanence}(5). By Proposition~\ref{prop:trace-form}(3) the condition on the trace
@@ -306,7 +306,7 @@ semisimple Lie algebras $L$ of finite dimension over $K$.
 \end{theorem}
 
 \begin{proof}
-\uses{cor:killing-nondegenerate, prop:adjoint-representation, prop:trace-form, thm:cartan-semisimplicity, def:characteristic-polynomial, thm:nondegenerate-bilinear-forms}
+\uses{cor:killing-nondegenerate, prop:adjoint-representation, prop:trace-form, thm:cartan-semisimplicity, def:characteristic-polynomial-endomorphism, thm:nondegenerate-bilinear-forms}
 The kernel of $\operatorname{ad}$ is the abelian ideal $Z(L)$, which is $0$ by Corollary~\ref{cor:killing-nondegenerate}. Let $D$ be a derivation of $L$. The map
 $y\mapsto\operatorname{tr}(D\operatorname{ad}y)$ is a linear form on $L$. Since $\kappa$ is non-degenerate, by Theorem~\ref{thm:nondegenerate-bilinear-forms}(5) there is
 $x\in L$ with $\operatorname{tr}(D\operatorname{ad}y)=\kappa(x,y)$ for all $y\in L$. Let $E=D-\operatorname{ad}x$. This is a derivation, and
@@ -319,7 +319,7 @@ Hence $Ey=0$ for all $y$, and $D=\operatorname{ad}x$. The last claim follows fro
 \end{proof}
 
 \begin{proposition}[Faithful irreducible modules]\label{prop:irreducible-lie-criterion}
-\uses{def:lie-module, def:lie-radical, def:lie-center, def:semisimple-lie-algebra, def:dimension, def:algebraically-closed, def:characteristic-polynomial}
+\uses{def:lie-module, def:lie-radical, def:lie-center, def:semisimple-lie-algebra, def:dimension, def:algebraically-closed, def:characteristic-polynomial-endomorphism}
 \source{\cite[Chapter~I, \S~6, no.~4, Proposition~5]{BourbakiLie1}}
 Let $K$ be an algebraically closed field of characteristic $0$, and let $L$ be a Lie algebra over $K$ that has a faithful irreducible module $V$ of finite dimension over $K$.
 \begin{enumerate}
@@ -338,7 +338,7 @@ $\lambda$. Then $0=\dim(V)\lambda$, so $\lambda=0$, and $x=0$. By Theorem~\ref{t
 \end{proof}
 
 \begin{example}[Matrices of trace zero]\label{ex:special-linear-lie-algebra}
-\uses{ex:linear-lie-algebras, def:killing-form, prop:killing-form-ideal, def:semisimple-lie-algebra, def:matrix-trace, prop:trace-of-a-product, def:characteristic-polynomial, def:bilinear-form, def:determinant}
+\uses{ex:linear-lie-algebras, def:killing-form, prop:killing-form-ideal, def:semisimple-lie-algebra, def:matrix-trace, prop:trace-of-a-product, def:characteristic-polynomial-endomorphism, def:bilinear-form, def:determinant}
 \source{\cite[Chapter~I, \S~6, no.~7]{BourbakiLie1}; \cite[Chapter~I, \S~6, Exercise~24]{BourbakiLie1}; \cite[Chapter~II, Section~3]{Serre1987Lie}}
 Let $K$ be a field of any characteristic, and let $n\geq1$.
 \begin{enumerate}
@@ -365,7 +365,7 @@ all $E_{kk}-E_{ll}=[E_{kl},E_{lk}]$, and $J=\mathfrak{sl}_n(K)$. This algebra is
 \end{example}
 
 \begin{example}[Matrices modulo scalar matrices in characteristic $p$]\label{ex:lie-semisimple-characteristic-p}
-\uses{ex:linear-lie-algebras, ex:special-linear-lie-algebra, prop:lie-quotient, def:killing-form, prop:trivial-radical, prop:semisimple-lie-ideals, cor:killing-nondegenerate, def:matrix-trace, def:characteristic-polynomial, prop:characteristic-polynomial}
+\uses{ex:linear-lie-algebras, ex:special-linear-lie-algebra, prop:lie-quotient, def:killing-form, prop:trivial-radical, prop:semisimple-lie-ideals, cor:killing-nondegenerate, def:matrix-trace, def:characteristic-polynomial-endomorphism, prop:characteristic-polynomial}
 \source{\cite[pp.~129--130]{Kaplansky1963Lie}; \cite[Chapter~I, \S~6, Exercise~24]{BourbakiLie1}}
 Let $K$ be a field of characteristic $p\geq3$. The scalar matrices $K1$ form an ideal of $\mathfrak{gl}_p(K)$, and they are contained in $\mathfrak{sl}_p(K)$, because $\operatorname{tr}(1)=p=0$. Let
 $G=\mathfrak{gl}_p(K)/K1$ and $S=\mathfrak{sl}_p(K)/K1$.
@@ -385,7 +385,7 @@ $\mathfrak{sl}_2(K)/K1$ is abelian, and $\mathfrak{gl}_2(K)/K1$ is solvable.
 \end{example}
 
 \begin{example}[The vector product in characteristic $2$]\label{ex:lie-semisimple-characteristic-2}
-\uses{ex:cross-product, def:killing-form, def:semisimple-lie-algebra, prop:adjoint-representation, prop:lie-derivations, prop:trivial-radical, prop:semisimple-lie-ideals, def:characteristic-polynomial}
+\uses{ex:cross-product, def:killing-form, def:semisimple-lie-algebra, prop:adjoint-representation, prop:lie-derivations, prop:trivial-radical, prop:semisimple-lie-ideals, def:characteristic-polynomial-endomorphism}
 \source{\cite[Chapter~I, \S~6, Exercise~23]{BourbakiLie1} (for (1) to (3))}
 Let $K$ be a field, let $S=K^3$ with the bracket $[x,y]=x\times y$ of Example~\ref{ex:cross-product}, and let $e_1,e_2,e_3$ be the standard basis of $K^3$. Then
 $e_1\times e_2=e_3$, $e_2\times e_3=e_1$, and $e_3\times e_1=e_2$.

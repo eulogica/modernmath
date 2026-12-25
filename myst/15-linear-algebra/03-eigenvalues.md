@@ -7,7 +7,7 @@ polynomial, which is computed as a determinant. For example, the matrix with row
 $(t-2)^2-1=(t-1)(t-3)$ and the eigenvectors $(1,-1)$ and $(1,1)$, for the eigenvalues $1$ and $3$.
 
 This page contains the trace ({prf:ref}`def-matrix-trace` and {prf:ref}`prop-trace-of-a-product`); the characteristic polynomial of
-a matrix over a commutative ring and of an endomorphism ({prf:ref}`def-characteristic-polynomial`), with its coefficients and rules for its
+a matrix over a commutative ring and of an endomorphism ({prf:ref}`def-characteristic-polynomial-endomorphism`), with its coefficients and rules for its
 computation ({prf:ref}`prop-characteristic-polynomial`); the Cayley–Hamilton theorem ({prf:ref}`thm-cayley-hamilton`); the characteristic
 polynomials of $AB$ and $BA$ ({prf:ref}`prop-characteristic-polynomials-of-products`); eigenvalues, eigenvectors, and eigenspaces
 ({prf:ref}`def-eigenvalue`), with the independence of eigenvectors ({prf:ref}`thm-independence-of-eigenvectors`); the minimal polynomial of
@@ -42,7 +42,7 @@ Both traces are equal to $\sum_{i=1}^m\sum_{j=1}^na_{ij}b_{ji}$. For the second 
 :::
 
 :::{prf:definition} Characteristic polynomial
-:label: def-characteristic-polynomial
+:label: def-characteristic-polynomial-endomorphism
 
 The *characteristic polynomial* of a matrix $A\in M_n(R)$ is the determinant
 $$

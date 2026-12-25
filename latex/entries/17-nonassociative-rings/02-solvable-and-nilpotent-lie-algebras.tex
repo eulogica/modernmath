@@ -257,7 +257,7 @@ is not $0$. Then $\lambda([x,y])=0$ for all $x\in L$ and $y\in I$, and $W$ is an
 \end{lemma}
 
 \begin{proof}
-\uses{def:lie-module, def:lie-homomorphism, def:vector-space-basis, def:characteristic-polynomial, prop:trace-of-a-product, prop:dimension-of-subspaces}
+\uses{def:lie-module, def:lie-homomorphism, def:vector-space-basis, def:characteristic-polynomial-endomorphism, prop:trace-of-a-product, prop:dimension-of-subspaces}
 Let $x\in L$, and let $w\in W$ with $w\neq0$. Let $n\geq1$ be the largest number such that $w,xw,\dots,x^{n-1}w$ are linearly independent, and let $U$ be the
 span of these vectors. Then $xU\subseteq U$. Let $U_i$ be the span of $w,xw,\dots,x^{i-1}w$ for $0\leq i\leq n$. We claim that
 \[
@@ -278,7 +278,7 @@ that is, $xw\in W$.
 \end{proof}
 
 \begin{theorem}[Lie's theorem]\label{thm:lie}
-\uses{def:lie-derived-series, def:lie-module, def:characteristic-polynomial, def:dimension, def:algebraically-closed, prop:algebraically-closed}
+\uses{def:lie-derived-series, def:lie-module, def:characteristic-polynomial-endomorphism, def:dimension, def:algebraically-closed, prop:algebraically-closed}
 \source{\cite[Chapter~I, Section~7, Theorem~3$''$]{Serre1987Lie}; \cite[Chapter~I, \S~5, no.~3, Corollary~2]{BourbakiLie1}}
 Let $K$ be a field of characteristic $0$, let $L$ be a solvable Lie algebra over $K$, and let $V\neq0$ be an $L$-module of finite dimension over $K$. Suppose that for
 every $x\in L$ the characteristic polynomial of $x$ on $V$ is a product of linear factors over $K$. This holds if $K$ is algebraically closed. Then there are a vector

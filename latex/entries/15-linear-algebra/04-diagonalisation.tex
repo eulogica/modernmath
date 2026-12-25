@@ -17,7 +17,7 @@ Jordan--Chevalley decomposition over a perfect field (Theorem~\ref{thm:jordan-ch
 
 \paragraph{Conventions.} On this page $K$ is a field, $V$ is a vector space over $K$, and $f$ is an endomorphism of $V$. For a polynomial
 $p\in K[t]$ the endomorphism $p(f)$, the characteristic polynomial $\chi_f$, the minimal polynomial $\mu_f$, and the eigenspaces
-$E_\lambda(f)$ are as in Definitions~\ref{def:characteristic-polynomial}, \ref{def:eigenvalue},
+$E_\lambda(f)$ are as in Definitions~\ref{def:characteristic-polynomial-endomorphism}, \ref{def:eigenvalue},
 and~\ref{def:minimal-polynomial-endomorphism}. A subspace $U\subseteq V$ is \emph{stable} under $f$ if $f(U)\subseteq U$; then $f|_U$ is an
 endomorphism of $U$, and $f$ gives an endomorphism of $V/U$. If $p(f)=0$, then $p$ is also zero at these two endomorphisms. So their minimal
 polynomials divide $\mu_f$ if $V$ has finite dimension (Proposition~\ref{prop:minimal-polynomial-endomorphism}).
@@ -59,7 +59,7 @@ G_\lambda(f)=\{v\in V:(f-\lambda)^k(v)=0\text{ for some }k\geq1\}=\bigcup_{k\geq
 \end{definition}
 
 \begin{proposition}[Properties of generalised eigenspaces]\label{prop:generalised-eigenspaces}
-\uses{def:generalised-eigenspace, def:characteristic-polynomial, def:eigenvalue, def:dimension}
+\uses{def:generalised-eigenspace, def:characteristic-polynomial-endomorphism, def:eigenvalue, def:dimension}
 \source{\cite[Results~8.12, 8.20, and~8.31]{Axler2024}}
 Let $\lambda\in K$.
 \begin{enumerate}
@@ -100,7 +100,7 @@ upper triangular matrix.
 \end{definition}
 
 \begin{theorem}[Characterisation of triangularisable endomorphisms]\label{thm:triangularisable-endomorphisms}
-\uses{def:diagonalisable-endomorphism, def:characteristic-polynomial, def:minimal-polynomial-endomorphism, def:generalised-eigenspace, def:algebraically-closed}
+\uses{def:diagonalisable-endomorphism, def:characteristic-polynomial-endomorphism, def:minimal-polynomial-endomorphism, def:generalised-eigenspace, def:algebraically-closed}
 \source{\cite[Results~5.44, 5.47, 8.22, and~8.37]{Axler2024}; \cite[Chapter~XIV, Corollary~2.5]{Lang2002}}
 Let $V$ have finite dimension. The following are equivalent:
 \begin{enumerate}
@@ -137,7 +137,7 @@ The minimal polynomials of $f|_U$ and of the endomorphism of $V/U$ divide $\mu_f
 \end{proof}
 
 \begin{theorem}[Characterisation of diagonalisable endomorphisms]\label{thm:diagonalisable-endomorphisms}
-\uses{def:diagonalisable-endomorphism, def:characteristic-polynomial, def:minimal-polynomial-endomorphism}
+\uses{def:diagonalisable-endomorphism, def:characteristic-polynomial-endomorphism, def:minimal-polynomial-endomorphism}
 \source{\cite[Results~5.55, 5.58, 5.62, and~5.65]{Axler2024}; \cite[Chapter~XIV, Exercise~13]{Lang2002}}
 Let $V$ have finite dimension. The following are equivalent:
 \begin{enumerate}
