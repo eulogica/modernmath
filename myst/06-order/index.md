@@ -1,13 +1,15 @@
 ---
-description: "Order, lattices, and ordered algebraic structures, including the Möbius function of a partially ordered set, partially ordered and lattice-ordered groups, ordered rings, and lattice-ordered rings."
+description: "Order, lattices, and ordered algebraic structures, including the Möbius function of a partially ordered set, Galois connections, closure operators, fixed points of monotone maps on complete lattices, partially ordered and lattice-ordered groups, ordered rings, and lattice-ordered rings."
 ---
 
 (sec-about-order)=
 # Order, lattices, ordered algebraic structures
 
 This area of [ModernMath](#sec-modernmath) is the area 06-XX of MSC2020, the
-Mathematics Subject Classification. Its pages treat, in the sub-area 06Axx Ordered
-sets, the Möbius function of a partially ordered set and, in the sub-area 06Fxx Ordered structures,
+Mathematics Subject Classification. Its pages treat ordered sets, lattices, and ordered algebraic structures.
+In the sub-area 06Axx Ordered sets they treat the Möbius function of a partially ordered set, Galois connections, and closure operators.
+In the sub-area 06Bxx Lattices they treat the fixed points of monotone self-maps of complete lattices.
+In the sub-area 06Fxx Ordered structures they treat
 partially ordered, bi-ordered, and lattice-ordered groups, ordered rings, and lattice-ordered rings.
 Permanent tags assigned in this area begin with A; items that already had a
 tag keep it.
@@ -16,7 +18,11 @@ Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/06-XX/) shows the area
 with its sub-areas and subjects. *06Axx Ordered sets* contains
-[incidence algebras and Möbius inversion](#sec-incidence-algebras).
+[incidence algebras and Möbius inversion](#sec-incidence-algebras),
+[Galois connections](#sec-galois-connections), and
+[closure operators](#sec-closure-operators).
+*06Bxx Lattices* contains the fixed points of a monotone self-map of a complete lattice, including the Knaster–Tarski theorem and Kleene's fixed point theorem
+([fixed points on complete lattices](#sec-fixed-points)).
 *06Fxx Ordered structures* runs from
 [partially ordered groups](#sec-po-groups) through
 [bi-orderable groups](#sec-bi-orderable), among them
@@ -48,6 +54,9 @@ commutative or to have an identity; in [](#sec-ordered-rings) and [](#sec-l-ring
 they are not assumed to be
 associative either, unless a statement says so. Fields are commutative;
 elsewhere *field* is also used for what is called a division ring here.
+On the pages on [Galois connections](#sec-galois-connections), [closure operators](#sec-closure-operators), and [fixed points on complete lattices](#sec-fixed-points),
+a map between partially ordered sets is monotone in the sense of
+{prf:ref}`def-monotone-map`, and the least and greatest elements of a complete lattice are written $0$ and $1$.
 
 ```{toctree}
 :maxdepth: 1

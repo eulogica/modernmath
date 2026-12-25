@@ -1,0 +1,113 @@
+\section{Fixed points on complete lattices}\label{sec:fixed-points}
+
+The least fixed point of a monotone self-map of a complete lattice is the infimum of the elements that the map sends downwards, and the greatest fixed point is the supremum of the elements that it sends upwards. The set of all fixed points is itself a complete lattice. When the map preserves suprema of monotone sequences, the least fixed point is the supremum of the iterates that start at the least element.
+
+This page contains the following statements.
+\begin{itemize}
+\item Definition~\ref{def:least-fixed-point}: the least fixed point.
+\item Definition~\ref{def:greatest-fixed-point}: the greatest fixed point.
+\item Theorem~\ref{thm:knaster-tarski}: the Knaster--Tarski theorem.
+\item Theorem~\ref{thm:kleene-fixed-point}: Kleene's fixed point theorem.
+\item Corollary~\ref{cor:greatest-fixed-point-iterates}: the greatest fixed point by iteration.
+\end{itemize}
+
+Complete lattices are those of Definition~\ref{def:lattice}, and monotone maps those of Definition~\ref{def:monotone-map}. In a complete lattice every subset, including the empty set, has a least upper bound and a greatest lower bound. Every element is an upper bound of the empty set, so $0=\bigvee\emptyset$ is the least element, and every element is a lower bound of the empty set, so $1=\bigwedge\emptyset$ is the greatest element. These are the elements $\bot$ and $\top$ of Definition~\ref{def:transfinite-iteration}. A \emph{lower bound} of a subset $A$ is an element $v$ with $v\leq a$ for every $a\in A$, and a greatest lower bound is a lower bound which is greater than or equal to every lower bound. Compare Theorem~\ref{thm:fixed-points-iteration}, which reaches a fixed point by transfinite iteration, with no hypothesis of continuity.
+
+The \emph{opposite} of a partially ordered set $P$ is the same set, ordered by declaring $x\leq^{\mathrm{op}}y$ if and only if $y\leq x$.
+
+\begin{definition}[Least fixed point]\label{def:least-fixed-point}
+\uses{def:lattice, def:monotone-map, def:chain-partial-order}
+\origin{\cite[Theorem~1]{Tarski1955}}
+Let $L$ be a complete lattice and let $f\colon L\to L$ be monotone. An element $a\in L$ is a \emph{pre-fixed point} of $f$ when $f(a)\leq a$, and a \emph{post-fixed point} when $a\leq f(a)$. The \emph{least fixed point} of $f$ is
+\[
+\operatorname{lfp}(f)=\bigwedge\{a\in L:f(a)\leq a\}.
+\]
+This element is a fixed point of $f$, and it is the least one. The two names are also used with the inequalities reversed; the meaning here is the one just given.
+\end{definition}
+
+\begin{proof}
+\uses{def:lattice, def:monotone-map, def:chain-partial-order}
+Let $S=\{a\in L:f(a)\leq a\}$ and $\ell=\bigwedge S$. If $a\in S$, then $\ell\leq a$, so $f(\ell)\leq f(a)\leq a$. Thus $f(\ell)$ is a lower bound of $S$, and $f(\ell)\leq\ell$. In particular $\ell\in S$. Monotonicity then gives $f(f(\ell))\leq f(\ell)$, so $f(\ell)\in S$ and therefore $\ell\leq f(\ell)$. Hence $f(\ell)=\ell$. Every fixed point lies in $S$, so $\ell$ is less than or equal to every fixed point.
+\end{proof}
+
+\begin{definition}[Greatest fixed point]\label{def:greatest-fixed-point}
+\uses{def:least-fixed-point, def:lattice, def:monotone-map}
+\origin{\cite[Theorem~1]{Tarski1955}}
+Let $L$ be a complete lattice and let $f\colon L\to L$ be monotone. The \emph{greatest fixed point} of $f$ is
+\[
+\operatorname{gfp}(f)=\bigvee\{a\in L:a\leq f(a)\}.
+\]
+This element is a fixed point of $f$, and it is the greatest one.
+\end{definition}
+
+\begin{proof}
+\uses{def:least-fixed-point, def:lattice, def:monotone-map, def:chain-partial-order}
+Let $M$ be the opposite of $L$. A greatest lower bound in $L$ of a subset is a least upper bound of that subset in $M$. Every subset of $L$ has a greatest lower bound, by Definition~\ref{def:lattice}, so every subset of $M$ has a least upper bound. Thus $M$ is a complete lattice. If $x\leq^{\mathrm{op}}y$, then $y\leq x$, so $f(y)\leq f(x)$, that is $f(x)\leq^{\mathrm{op}}f(y)$: the map $f$ is monotone on $M$. One has $f(a)\leq^{\mathrm{op}}a$ if and only if $a\leq f(a)$, so the greatest lower bound in $M$ of $\{a:f(a)\leq^{\mathrm{op}}a\}$ is the least upper bound in $L$ of $\{a:a\leq f(a)\}$, namely $\operatorname{gfp}(f)$. By Definition~\ref{def:least-fixed-point}, applied in $M$, this element is a fixed point of $f$, and it is the least fixed point of $f$ in $M$. The order of $M$ reverses that of $L$, so it is the greatest fixed point of $f$ in $L$.
+\end{proof}
+
+\begin{theorem}[Knaster--Tarski theorem]\label{thm:knaster-tarski}
+\uses{def:least-fixed-point, def:greatest-fixed-point, def:lattice, def:monotone-map}
+\origin{\cite[Theorem~1]{Tarski1955}}
+Let $L$ be a complete lattice and let $f\colon L\to L$ be monotone. Let $\operatorname{Fix}(f)=\{x\in L:f(x)=x\}$, ordered by the order of $L$. Then $\operatorname{Fix}(f)$ is a complete lattice. Its least element is $\operatorname{lfp}(f)$ and its greatest element is $\operatorname{gfp}(f)$.
+\end{theorem}
+
+\begin{proof}
+\uses{def:least-fixed-point, def:greatest-fixed-point, def:lattice, def:monotone-map, def:chain-partial-order}
+The relation induced on $\operatorname{Fix}(f)$ is a partial order. By Definitions~\ref{def:least-fixed-point} and~\ref{def:greatest-fixed-point}, $\operatorname{lfp}(f)$ and $\operatorname{gfp}(f)$ lie in $\operatorname{Fix}(f)$ and are its least and greatest elements.
+
+Let $Y\subseteq\operatorname{Fix}(f)$ and let $a=\bigvee Y$, the least upper bound in $L$. Define $g\colon L\to L$ by $g(x)=a\vee f(x)$. If $x\leq y$, then $f(x)\leq f(y)$, so $g(x)\leq g(y)$: the map $g$ is monotone. Let $b=\operatorname{lfp}(g)$. Then $b=a\vee f(b)$, so $a\leq b$ and $f(b)\leq b$. Every $y\in Y$ satisfies $y=f(y)\leq f(a)$, because $y\leq a$. Hence $a\leq f(a)$. Since $a\leq b$, one has $f(a)\leq f(b)$, and therefore $a\leq f(b)$. Combined with $f(b)\leq b$ this gives $b=a\vee f(b)=f(b)$. So $b\in\operatorname{Fix}(f)$, and $b$ is an upper bound of $Y$. If $c\in\operatorname{Fix}(f)$ is another upper bound of $Y$, then $a\leq c$, and $g(c)=a\vee f(c)=a\vee c=c$. Thus $c$ is a pre-fixed point of $g$, and $b=\operatorname{lfp}(g)\leq c$. Therefore $b$ is the least upper bound of $Y$ in $\operatorname{Fix}(f)$.
+
+It remains to produce greatest lower bounds. Let $M$ be the opposite of $L$, as in the proof of Definition~\ref{def:greatest-fixed-point}: it is a complete lattice, and $f$ is monotone on $M$. The fixed points are the same set. Applying the preceding paragraph in $M$ produces the least upper bound of $Y$ among the fixed points for the order of $M$, and that element is a greatest lower bound of $Y$ in $\operatorname{Fix}(f)$. Any two elements of $\operatorname{Fix}(f)$ therefore have a join and a meet, and every subset has a least upper bound, so $\operatorname{Fix}(f)$ is a complete lattice.
+\end{proof}
+
+\begin{theorem}[Kleene's fixed point theorem]\label{thm:kleene-fixed-point}
+\uses{def:least-fixed-point, def:lattice, def:monotone-map}
+Let $L$ be a complete lattice and let $f\colon L\to L$ be monotone. Suppose that $f$ preserves the least upper bounds of monotone sequences: whenever $(x_n)_{n\geq 0}$ is a sequence in $L$ with $x_n\leq x_{n+1}$ for every integer $n\geq 0$,
+\[
+f\Bigl(\bigvee_{n\geq 0}x_n\Bigr)=\bigvee_{n\geq 0}f(x_n).
+\]
+A monotone self-map with this property is called \emph{$\omega$-Scott continuous}. Write $f^{0}(x)=x$ and $f^{n+1}(x)=f(f^{n}(x))$ for $n\geq 0$. Then
+\[
+\operatorname{lfp}(f)=\bigvee_{n\geq 0}f^{n}(0).
+\]
+\end{theorem}
+
+\begin{proof}
+\uses{def:least-fixed-point, def:lattice, def:monotone-map, def:chain-partial-order}
+The element $0=\bigvee\emptyset$ is the least element of $L$, because every element of $L$ is an upper bound of the empty set. Let $x_n=f^{n}(0)$. Then $x_0=0\leq f(0)=x_1$. If $x_n\leq x_{n+1}$, monotonicity gives $x_{n+1}=f(x_n)\leq f(x_{n+1})=x_{n+2}$. By induction, $x_n\leq x_{n+1}$ for every $n\geq 0$. Let $s=\bigvee_{n\geq 0}x_n$. The hypothesis yields
+\[
+f(s)=\bigvee_{n\geq 0}f(x_n)=\bigvee_{n\geq 0}x_{n+1}.
+\]
+The elements $x_{n+1}$ are $x_1,x_2,\dots$. Since $x_0=0\leq x_1$, an element is an upper bound of $\{x_n:n\geq 0\}$ if and only if it is an upper bound of $\{x_n:n\geq 1\}$. Thus $\bigvee_{n\geq 0}x_{n+1}=s$, and $f(s)=s$.
+
+By Definition~\ref{def:least-fixed-point}, $\operatorname{lfp}(f)\leq s$, because $s$ is a fixed point. In the other direction, $x_0=0\leq\operatorname{lfp}(f)$. If $x_n\leq\operatorname{lfp}(f)$, then $x_{n+1}=f(x_n)\leq f(\operatorname{lfp}(f))=\operatorname{lfp}(f)$. By induction every $x_n$ is at most $\operatorname{lfp}(f)$, so $s\leq\operatorname{lfp}(f)$. Therefore $s=\operatorname{lfp}(f)$.
+\end{proof}
+
+\begin{corollary}[Greatest fixed point by iteration]\label{cor:greatest-fixed-point-iterates}
+\uses{thm:kleene-fixed-point, def:greatest-fixed-point, def:lattice, def:monotone-map}
+Let $L$ be a complete lattice and let $f\colon L\to L$ be monotone. Suppose that $f$ preserves the greatest lower bounds of antitone sequences: whenever $(x_n)_{n\geq 0}$ is a sequence in $L$ with $x_{n+1}\leq x_n$ for every integer $n\geq 0$,
+\[
+f\Bigl(\bigwedge_{n\geq 0}x_n\Bigr)=\bigwedge_{n\geq 0}f(x_n).
+\]
+The iterates $f^{n}$ are those of Theorem~\ref{thm:kleene-fixed-point}. Then
+\[
+\operatorname{gfp}(f)=\bigwedge_{n\geq 0}f^{n}(1).
+\]
+\end{corollary}
+
+\begin{proof}
+\uses{thm:kleene-fixed-point, def:greatest-fixed-point, def:least-fixed-point, def:lattice, def:monotone-map}
+Let $M$ be the opposite of $L$. As in the proof of Definition~\ref{def:greatest-fixed-point}, $M$ is a complete lattice and $f$ is monotone on $M$. The least element of $M$ is $1$, and the least upper bound in $M$ of a subset is its greatest lower bound in $L$. A sequence which is monotone in $M$ is antitone in $L$, and the hypothesis says that $f$ preserves its least upper bound in $M$. Thus $f$ is $\omega$-Scott continuous as a self-map of $M$. Theorem~\ref{thm:kleene-fixed-point}, applied in $M$, gives
+\[
+\operatorname{lfp}_{M}(f)=\bigvee^{\mathrm{op}}_{n\geq 0}f^{n}(1)=\bigwedge_{n\geq 0}f^{n}(1),
+\]
+where the least upper bound on the left is computed in $M$. The same comparison of orders as in the proof of Definition~\ref{def:greatest-fixed-point} shows that the least fixed point of $f$ in $M$ is $\operatorname{gfp}(f)$.
+\end{proof}
+
+\history
+
+% The History is written in a later pass, from history-facts.md.
+
+% formalisation-note
+
+The formalisation note is written in a later pass.
