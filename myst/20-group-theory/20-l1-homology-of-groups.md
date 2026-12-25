@@ -116,7 +116,10 @@ $$
 By {prf:ref}`prop-group-homology-functoriality`(1) the formula defines a chain map $C(G;V)\to C(H;W)$. Its norm in every degree is at most $\|f\|$, so it extends to the completions. The estimate for the seminorms is {prf:ref}`prop-homology-seminorm`(3). For $\varphi\in W^*$, $g\in G$, and $v\in V$ we have $f^*(\alpha(g)\varphi)(v)=\varphi(\alpha(g)^{-1}f(v))=\varphi(f(g^{-1}v))=(gf^*(\varphi))(v)$. So $(\alpha,f^*)^*$ is defined by {prf:ref}`prop-bounded-cohomology-functoriality`. Let $u\in C_b^n(H;W^*)$ and $u'=f^*\circ u\circ(\alpha\times\cdots\times\alpha)$. With the notation of {prf:ref}`prop-l1-chains-dual` we have
 
 $$
-\hat u'(v[g_1|\cdots|g_n])=u(\alpha(g_1),\dots,\alpha(g_n))(f(v))=\hat u\bigl(f(v)[\alpha(g_1)|\cdots|\alpha(g_n)]\bigr).
+\begin{aligned}
+\hat u'(v[g_1|\cdots|g_n])&=u(\alpha(g_1),\dots,\alpha(g_n))(f(v))\\
+&=\hat u\bigl(f(v)[\alpha(g_1)|\cdots|\alpha(g_n)]\bigr).
+\end{aligned}
 $$
 
 This proves the last formula.
