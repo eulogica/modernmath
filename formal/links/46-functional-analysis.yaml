@@ -3821,3 +3821,228 @@ thm:poincare-friedrichs-inequality:
       set that meets the boundary in a set of positive surface measure, and it
       need not be measurable.
     checked: 2026-12-24
+
+def:weak-derivative-higher-order:
+  - decl: [TauCeti.HasWeakIteratedLineDerivOn, TauCeti.hasWeakIteratedLineDerivOn_iff]
+    source: tauceti
+    match: definition
+    note: >-
+      The derivatives are taken along a finite list of directions, for
+      functions with values in a Banach space. For a list of coordinate
+      vectors this is the α-th weak derivative, where α counts how often each
+      of them occurs.
+    checked: 2026-12-25
+
+prop:higher-weak-derivative-properties:
+  - decl: [TauCeti.HasWeakIteratedLineDerivOn.ae_eq, TauCeti.HasWeakIteratedLineDerivOn.add, TauCeti.HasWeakIteratedLineDerivOn.const_smul, TauCeti.HasWeakIteratedLineDerivOn.mono, TauCeti.HasWeakIteratedLineDerivOn.snoc, TauCeti.HasWeakIteratedLineDerivOn.hasWeakLineDerivOn_of_snoc, ContDiffOn.hasWeakIteratedLineDerivOn_iteratedFDeriv, TauCeti.hasWeakLineDerivOn_of_tendsto_lintegral_enorm_sub]
+    source: tauceti
+    match: partial
+    note: >-
+      The first four are item (1), the next two are item (2) for β of order 1,
+      the next one is item (3), and the last one is item (5) for derivatives
+      of first order and convergence in L¹(Ω). Items (4), (6), and (7) are not
+      stated there for a single locally integrable function.
+    checked: 2026-12-25
+
+def:sobolev-space-higher-order:
+  - decl: [TauCeti.Wkp, TauCeti.Wkp.seminorm]
+    source: tauceti
+    match: definition
+    note: >-
+      The space is built one order at a time: an element of order k + 1 is an
+      element of order k with an Lᵖ weak derivative of its highest derivative.
+      The derivatives of order j form one function whose values are j-linear
+      forms with the operator norm, so the norm and the seminorms are
+      equivalent to those of the page, but they are not equal to them in
+      general.
+    checked: 2026-12-25
+
+prop:sobolev-higher-order-recursion:
+  - decl: [TauCeti.Wkp.exists_value_eq_iff_forall_exists_hasWeakLineDerivOn, TauCeti.Wkp.lineDerivL, TauCeti.Wkp.norm_lineDerivL_le, TauCeti.Wkp.norm_le_norm_value_add_sum_norm_lineDerivL]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is the characterisation by the first derivatives, with
+      derivatives in all directions. The others are the two inequalities, for
+      an equivalent norm and with other constants.
+    checked: 2026-12-25
+
+thm:sobolev-higher-order-banach:
+  - decl: [TauCeti.Wkp.instCompleteSpace, TauCeti.Wkp.instSecondCountableTopology]
+    source: tauceti
+    match: partial
+    note: >-
+      Completeness for 1 ≤ p ≤ ∞ and separability for p < ∞. Reflexivity and
+      the inner product for p = 2 are not stated there.
+    checked: 2026-12-25
+
+prop:sobolev-smooth-multiplication:
+  - decl: [TauCeti.Wkp.exists_value_ae_eq_mul_of_bddDerivOn]
+    source: tauceti
+    match: partial
+    note: >-
+      The product belongs to the space, for a function ζ that is k times
+      continuously differentiable with bounded derivatives. The bound for the
+      norm is not stated there.
+    checked: 2026-12-25
+
+prop:sobolev-change-of-variables:
+  - decl: [TauCeti.Wkp.IsChangeOfVariables, TauCeti.Wkp.compLEquiv, TauCeti.Wkp.compLEquiv_apply, TauCeti.Wkp.value_compL_ae]
+    source: tauceti
+    match: partial
+    note: >-
+      The isomorphism, for 1 ≤ p ≤ ∞. The lower bound for the Jacobian
+      determinant that is assumed there follows from the bound for the
+      derivatives of the inverse map. The chain rule for the weak derivatives
+      is not part of these statements.
+    checked: 2026-12-25
+
+def:sobolev-zero-higher-order:
+  - decl: [TauCeti.wkp0Submodule, TauCeti.Wkp0]
+    source: tauceti
+    match: definition
+    note: >-
+      Also for p = ∞.
+    checked: 2026-12-25
+
+prop:sobolev-zero-higher-order:
+  - decl: [TauCeti.Wkp0.extendByZeroₗᵢ, TauCeti.Wkp0.value_extendByZeroₗᵢ, TauCeti.Wkp0.iteratedGradient_extendByZeroₗᵢ, TauCeti.Wkp.exists_mem_wkp0Submodule_value_ae_eq_mul, TauCeti.wkp0Submodule_top_eq_top]
+    source: tauceti
+    match: partial
+    note: >-
+      The first three are item (1), for the extension to any larger open set,
+      the next one is the second claim of item (3), and the last one is item
+      (4). Item (2) is not stated there.
+    checked: 2026-12-25
+
+thm:meyers-serrin:
+  - decl: [TauCeti.Wkp.exists_contDiffOn_approximation, TauCeti.Wkp.dense_contDiffOn_representatives]
+    source: tauceti
+    match: partial
+    note: >-
+      The density. That the difference belongs to the space with boundary
+      values zero is not stated there.
+    checked: 2026-12-25
+
+thm:density-smooth-lipschitz-higher-order:
+  - decl: [TauCeti.Wkp.denseRange_restrictL_ofTestFunctionₗ_top_of_isLipschitzDomainWith]
+    source: tauceti
+    match: same
+    note: >-
+      For a bounded Lipschitz domain in the coordinates ℝ × E.
+    checked: 2026-12-25
+
+prop:sobolev-infinity-not-separable:
+  - decl: [TauCeti.Wkp.not_separableSpace_top, TauCeti.Wkp.not_dense_contDiffOn_representatives_top]
+    source: tauceti
+    match: same
+    note: >-
+      For the norm described at the definition of the space, which is
+      equivalent to that of the page.
+    checked: 2026-12-25
+
+thm:sobolev-inequality-higher-order:
+  - decl: [TauCeti.Wkp.exists_eLpNorm_value_le_mul_enorm_iteratedGradient_of_mem_wkp0Submodule, TauCeti.Wkp.exists_eLpNorm_value_le_mul_enorm_iteratedGradient_top]
+    source: tauceti
+    match: same
+    note: >-
+      The order m is written m + 1 there. The constant does not depend on Ω.
+    checked: 2026-12-25
+
+thm:sobolev-embeddings-higher-order:
+  - decl: [TauCeti.Wkp.exists_sobolevEmbeddingL_top, TauCeti.Wkp.exists_sobolevEmbeddingL_of_isLipschitzDomainWith, TauCeti.Wkp.exists_w1pEmbeddingL_of_isLipschitzDomainWith, TauCeti.Wkp.exists_lpEmbeddingL_of_isLipschitzDomainWith, TauCeti.Wkp.toCkHolderSpace, TauCeti.Wkp.value_ae_eq_toCkHolderSpace, TauCeti.Wkp.toCkHolderSpaceOne, TauCeti.Wkp.value_ae_eq_toCkHolderSpaceOne, TauCeti.Wkp.exists_contDiffOn_holderOnWith_iteratedFDeriv_of_isLipschitzDomainWith_image]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are item (1) for m = 1 and the largest exponent, on the
+      whole space and on bounded Lipschitz domains. The next two are items (1)
+      and (2) on bounded Lipschitz domains for j = 1 and all q ≥ p, and for j
+      = 0 and the largest exponent. The next four are item (3) on the whole
+      space, for 1 < p < ∞ and α < 1, and for p = ∞, m = 1, and α = 1. The
+      last one is item (3) on bounded Lipschitz domains for m = 1.
+    checked: 2026-12-25
+
+thm:critical-embedding-order-n:
+  - decl: [TauCeti.Wkp.toZeroAtInftyOne, TauCeti.Wkp.value_ae_eq_toZeroAtInftyOne, TauCeti.Wkp.norm_toZeroAtInftyOne_le, TauCeti.Wkp.contDiff_toZeroAtInftyOne, TauCeti.Wkp.exists_norm_iteratedFDeriv_toZeroAtInftyOne_le, TauCeti.Wkp.tendsto_iteratedFDeriv_toZeroAtInftyOne]
+    source: tauceti
+    match: partial
+    note: >-
+      The functions are bounded there by their norm in the Sobolev space. The
+      bound by the integral of the mixed derivative of order n is not stated.
+    checked: 2026-12-25
+
+prop:sobolev-interior-continuity:
+  - decl: [TauCeti.Wkp.exists_contDiffOn_ae_eq, TauCeti.Wkp.exists_contDiffOn_ae_eq_of_finrank_le, TauCeti.exists_contDiffOn_ae_eq_of_forall_wkp]
+    source: tauceti
+    match: partial
+    note: >-
+      The first and the last one are for p = 2, and the second one is for p =
+      1.
+    checked: 2026-12-25
+
+thm:compact-embeddings-higher-order:
+  - decl: [TauCeti.Wkp.isCompactOperator_lowerOrderL_of_isLipschitzDomainWith, TauCeti.Wkp.isCompactOperator_toOrderL_of_isLipschitzDomainWith_image, TauCeti.Wkp.exists_isCompactOperator_morrey_of_isLipschitzDomainWith]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are the compactness of the inclusion into the space of
+      lower order with the same exponent p. The last one is item (2) for j =
+      0, with convergence in a Hölder norm. Item (1) for other exponents and
+      the statement for boundary values zero are not stated there.
+    checked: 2026-12-25
+
+lem:compact-operator-interpolation:
+  - decl: [IsCompactOperator.exists_norm_le_mul_norm_add_mul_norm]
+    source: tauceti
+    match: general
+    note: >-
+      For seminormed spaces over any nontrivially normed field, without
+      completeness.
+    checked: 2026-12-25
+
+thm:interpolation-zero-boundary-higher-order:
+  - decl: [TauCeti.Wkp.norm_iteratedGradient_lowerOrder_le_of_mem_wkp0Submodule, TauCeti.Wkp.norm_iteratedGradient_lowerOrder_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The second inequality for j = 1 and k = 2, with the constant n².
+    checked: 2026-12-25
+
+thm:interpolation-lipschitz-domains:
+  - decl: [TauCeti.Wkp.exists_norm_lowerOrder_le_of_isLipschitzDomainWith_image]
+    source: tauceti
+    match: same
+    note: >-
+      For a bounded open set that a linear isometry maps to a Lipschitz domain
+      in the coordinates ℝ × E. The order k is written k + 1 there.
+    checked: 2026-12-25
+
+thm:sobolev-algebra:
+  - decl: [TauCeti.Wkp.exists_norm_mul_le, TauCeti.Wkp.mulOfFinrankLtL, TauCeti.Wkp.value_mulOfFinrankLtL_ae]
+    source: tauceti
+    match: partial
+    note: >-
+      For the whole space. The formula for the derivatives is not part of
+      these statements.
+    checked: 2026-12-25
+
+prop:vanishing-higher-derivatives:
+  - decl: [TauCeti.Wkp.iteratedGradient_eq_zero_iff, TauCeti.Wkp.seminorm_top_eq_zero_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      For functions in the Sobolev space of order k and exponent p on Ω, with
+      1 ≤ p ≤ ∞, and with the converse.
+    checked: 2026-12-25
+
+thm:polynomial-approximation-sobolev:
+  - decl: [TauCeti.Wkp.exists_polynomialProjection_norm_sub_le_of_isLipschitzDomainWith_image, TauCeti.Wkp.exists_bramble_hilbert, TauCeti.Wkp.le_opNorm_mul_seminorm]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is item (2) with another projection onto the polynomials.
+      The other two are for bounded open sets that are star-shaped with
+      respect to all points of a ball, with a constant that depends on the
+      ratio of the diameter to the radius of the ball, and with averaged
+      Taylor polynomials: an inequality like that of item (1), and item (3).
+    checked: 2026-12-25

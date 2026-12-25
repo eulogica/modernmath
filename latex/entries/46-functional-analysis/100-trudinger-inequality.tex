@@ -70,7 +70,7 @@ The Sobolev inequality of Theorem~\ref{thm:gagliardo-nirenberg-sobolev} was prov
 
 \begin{lemma}[Bound by the potential of the gradient]\label{lem:potential-representation}
 \uses{def:sobolev-zero-boundary}
-\origin{\cite[Lemma~7.14 and (7.37)]{GilbargTrudinger2001}}
+\origin{\cite[Lemma~7.14 and (7.37)]{GilbargTrudinger2001} (for bounded connected $\Omega$)}
 Let $\Omega$ have finite measure, and let $u\in W^{1,1}_0(\Omega)$. For almost all $x\in\Omega$ we have
 \[
 |u(x)|\le\frac1{n\omega_n}\int_\Omega|x-y|^{1-n}\,|\nabla u(y)|\,dy.
@@ -85,7 +85,7 @@ sequence of test functions that converges to $u$ in $W^{1,1}(\Omega)$. By Lemma~
 
 \begin{theorem}[Sobolev inequality on sets of finite measure]\label{thm:sobolev-finite-measure}
 \uses{def:sobolev-zero-boundary}
-\origin{\cite[Lemma~7.12, (7.37), and (7.44)]{GilbargTrudinger2001}}
+\origin{\cite[Lemma~7.12, (7.37), and (7.44)]{GilbargTrudinger2001} (for bounded connected $\Omega$)}
 Let $\Omega$ have finite measure, and let $1\le p<\infty$ and $p\le q\le\infty$ be such that $\delta=\frac1p-\frac1q$ satisfies $\delta<\frac1n$. For all $u\in W^{1,p}_0(\Omega)$ we have
 \[
 \|u\|_q\le\frac1{n\,\omega_n^{1/n}}\Bigl(\frac{1-\delta}{\frac1n-\delta}\Bigr)^{1-\delta}|\Omega|^{1/n-\delta}\,\|\nabla u\|_p.
@@ -106,7 +106,7 @@ The first inequality includes the boundedness of $u$ for $p>n$, with $q=\infty$.
 
 \begin{theorem}[Trudinger's inequality]\label{thm:trudinger-inequality}
 \uses{def:sobolev-zero-boundary}
-\origin{\cite[Theorem~7.15]{GilbargTrudinger2001}}
+\origin{\cite[Theorem~7.15]{GilbargTrudinger2001} (for bounded connected $\Omega$)}
 Let $n\ge2$. There are constants $c_1,c_2>0$ that depend only on $n$ such that for every open set $\Omega$ of finite measure and every $u\in W^{1,n}_0(\Omega)$ with $\|\nabla u\|_n\le1$
 \[
 \int_\Omega\exp\Bigl(\Bigl(\frac{|u|}{c_1}\Bigr)^{n/(n-1)}\Bigr)\,dx\le c_2\,|\Omega|.
