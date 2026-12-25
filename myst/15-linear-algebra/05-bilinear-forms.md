@@ -1,22 +1,23 @@
 (sec-bilinear-forms)=
 # Bilinear forms
 
-A bilinear form on a vector space is a function of two vectors that is linear in each of them. In a basis it is given by a square matrix.
-The dot product $x_1y_1+x_2y_2$ on $\mathbb{R}^2$ is symmetric and belongs to the unit matrix; the determinant $x_1y_2-x_2y_1$ of two
-vectors is alternating and belongs to the matrix with rows $(0,1)$ and $(-1,0)$.
+A bilinear form on a vector space is a scalar-valued function of two vectors that is linear in each of them. With respect to a basis of a
+finite-dimensional space it is given by a square matrix. The dot product $x_1y_1+x_2y_2$ on $\mathbb{R}^2$ is symmetric, and its matrix with
+respect to the standard basis is the unit matrix; the determinant $x_1y_2-x_2y_1$ of two vectors is alternating, and its matrix has the rows
+$(0,1)$ and $(-1,0)$.
 
 This page contains bilinear forms and their matrices ({prf:ref}`def-bilinear-form` and {prf:ref}`prop-gram-matrix`); nondegenerate forms
-({prf:ref}`def-nondegenerate-bilinear-form`), with the criteria in finite dimension and the dual basis
+({prf:ref}`def-nondegenerate-bilinear-form`), with criteria for nondegeneracy in finite dimension and the dual basis
 ({prf:ref}`thm-nondegenerate-bilinear-forms`); orthogonal complements ({prf:ref}`def-bilinear-orthogonal-complement` and
-{prf:ref}`thm-bilinear-orthogonal-complement`); the existence of orthogonal bases for symmetric forms if the characteristic is not $2$
+{prf:ref}`thm-bilinear-orthogonal-complement`); the existence of orthogonal bases for symmetric forms in characteristic different from $2$
 ({prf:ref}`thm-orthogonal-bases`); the classification of alternating forms ({prf:ref}`thm-alternating-bilinear-forms`); and examples
 ({prf:ref}`ex-bilinear-forms`).
 
 **Conventions.** On this page $R$ is a commutative ring with unit element and $K$ is a field. Bases of modules, coordinates, and
-matrices are as on the page Determinants ([](#sec-determinants)). The transpose of a matrix $A$ is $A^{\mathsf T}$, and an element
-of $R^n$ is a column, so that $x^{\mathsf T}y=x_1y_1+\dots+x_ny_n$ for $x,y\in R^n$. The dual space of a vector space $V$ over $K$ is
-the space $V^*$ of the linear maps $V\to K$. If $b_1,\dots,b_n$ is a basis of $V$, then the coordinate functions form a basis of $V^*$, so
-$\dim V^*=\dim V$ if $V$ has finite dimension.
+matrices are as on the page [Determinants](#sec-determinants). The transpose of a matrix $A$ is $A^{\mathsf T}$, and an element of $R^n$ is
+a column, so that $x^{\mathsf T}y=x_1y_1+\dots+x_ny_n$ for $x,y\in R^n$. The dual space of a vector space $V$ over $K$ is the space $V^*$ of
+the linear maps $V\to K$. If $b_1,\dots,b_n$ is a basis of $V$, then the coordinate functions form a basis of $V^*$, so $\dim V^*=\dim V$ if
+$V$ has finite dimension.
 
 :::{prf:definition} Bilinear forms
 :label: def-bilinear-form
@@ -218,14 +219,14 @@ finite-dimensional space with an inner product there is even an orthonormal basi
 
 % history
 
-That a quadratic form with real coefficients can be written as a sum of multiples of squares of
-linear forms, which is the statement on orthogonal bases for the real numbers, is usually
-attributed to Lagrange, who proved it in 1759; a proof by completing squares is in Section 1.2,
-pp. 7–8 of {cite}`GhysRanicki2016`. Bilinear forms and their matrices were studied by Frobenius in
-his paper of 1878 on linear substitutions and bilinear forms {cite:p}`Frobenius1878`. In the paper
-that he published in 1879 on total differential equations he called $m$ the rank of a determinant
-if all its subdeterminants of degree $m+1$ are zero and not all those of degree $m$ (p. 1 of
-{cite}`Frobenius1879`).
+The theorem that a quadratic form with real coefficients can be written as a sum of multiples of
+squares of linear forms, which is the statement of {prf:ref}`thm-orthogonal-bases` for the real
+numbers, is usually attributed to Lagrange, who proved it in 1759; a proof by completing squares is
+given by Ghys and Ranicki (Section 1.2, pp. 7–8 of {cite}`GhysRanicki2016`). Bilinear forms and
+their matrices were studied by Frobenius in his paper of 1878 on linear substitutions and bilinear
+forms {cite:p}`Frobenius1878`. In the paper that he published in 1879 on total differential
+equations he called $m$ the rank of a determinant if all its subdeterminants of degree $m+1$ are
+zero but not all those of degree $m$ are (p. 1 of {cite}`Frobenius1879`).
 
 The page follows Section 1 of the book of Elman, Karpenko, and Merkurjev
 {cite:p}`ElmanKarpenkoMerkurjev2008` and Sections 1, 3, and 8 of Chapter XV of the book of Lang

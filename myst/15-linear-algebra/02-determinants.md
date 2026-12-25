@@ -1,39 +1,37 @@
 (sec-determinants)=
 # Determinants
 
-The determinant is a polynomial in the entries of a square matrix which decides whether the matrix is invertible. As a function of the
-columns it is linear in each of them, vanishes when two of them are equal, and has the value $1$ at the unit matrix, and these properties
-determine it. For a matrix with two rows and two columns it is $a_{11}a_{22}-a_{12}a_{21}$. The matrix with rows $(1,2)$ and $(3,4)$ has
-determinant $-2$; so it is invertible over the rational numbers, where $-2$ has an inverse, and not over the integers.
+The determinant of a square matrix is a polynomial in its entries that decides whether the matrix is invertible. As a function of the
+columns it is linear in each of them, vanishes when two of them are equal, and has the value $1$ at the unit matrix; these properties
+determine it. For a matrix with two rows and two columns it is $a_{11}a_{22}-a_{12}a_{21}$. For example, the matrix with rows $(1,2)$ and
+$(3,4)$ has determinant $-2$; it is invertible over the rational numbers, where $-2$ has an inverse, but not over the integers.
 
 This page contains the definition of multilinear and alternating maps ({prf:ref}`def-alternating-map`), with the effect of
 operations on their arguments ({prf:ref}`prop-alternating-maps`); the definition of the determinant by the Leibniz formula
 ({prf:ref}`def-determinant`) and the determinant of the transpose ({prf:ref}`prop-determinant-transpose`); the description of
 all alternating maps in $n$ variables on a module with a basis of $n$ elements ({prf:ref}`thm-determinant-alternating-form`); the
-multiplicativity ({prf:ref}`thm-determinant-product`) and the rules of computation ({prf:ref}`prop-determinant-rules`); minors,
-cofactors, and the adjugate ({prf:ref}`def-adjugate`), with the Laplace expansion ({prf:ref}`thm-laplace-expansion`) and the
-inverse of a matrix ({prf:ref}`thm-adjugate-inverse` and {prf:ref}`cor-invertible-matrices`); Cramer's rule
-({prf:ref}`thm-cramers-rule`); the determinant of a Vandermonde matrix ({prf:ref}`prop-vandermonde-determinant`); the
+determinant of a product ({prf:ref}`thm-determinant-product`) and rules for the computation of determinants
+({prf:ref}`prop-determinant-rules`); minors, cofactors, and the adjugate ({prf:ref}`def-adjugate`), with the Laplace expansion
+({prf:ref}`thm-laplace-expansion`) and the inverse of a matrix ({prf:ref}`thm-adjugate-inverse` and {prf:ref}`cor-invertible-matrices`);
+Cramer's rule ({prf:ref}`thm-cramers-rule`); the determinant of a Vandermonde matrix ({prf:ref}`prop-vandermonde-determinant`); the
 characterisation of the bases of a free module ({prf:ref}`prop-bases-of-free-modules`); and the determinant of an endomorphism
 ({prf:ref}`def-determinant-endomorphism` and {prf:ref}`prop-determinant-endomorphism`).
 
 **Conventions.** On this page $R$ is a commutative ring with unit element $1$, possibly the zero ring, and modules are modules over
-$R$. The letters $m$ and $n$ stand for integers $\geq0$. The set of the matrices with $m$ rows and $n$ columns and entries in $R$ is
-$M_{m,n}(R)$, and $M_n(R)=M_{n,n}(R)$, with the unit matrix $1_n$. A matrix $A\in M_n(R)$ is *invertible* if there is a matrix
-$B\in M_n(R)$ with $AB=BA=1_n$. An element of $R^n$ that stands on the right of a matrix is a column, and $e_1,\dots,e_n$ are the columns of
-$1_n$.
+$R$. The letters $m$ and $n$ stand for integers $\geq0$. The set of matrices with $m$ rows, $n$ columns, and entries in $R$ is $M_{m,n}(R)$,
+and $M_n(R)=M_{n,n}(R)$, with the unit matrix $1_n$. A matrix $A\in M_n(R)$ is *invertible* if there is a matrix $B\in M_n(R)$ with
+$AB=BA=1_n$. An element of $R^n$ that stands on the right of a matrix is a column, and $e_1,\dots,e_n$ are the columns of $1_n$.
 
-Elements $v_1,\dots,v_n$ of a module are *linearly independent* if $c_1v_1+\dots+c_nv_n=0$ with $c_i\in R$ implies
-$c_1=\dots=c_n=0$, and otherwise linearly dependent. They form a *basis* of the module $M$ if every element of $M$ is a linear
-combination of them with uniquely determined coefficients, its *coordinates*. In the same way a family $(c_i)_{i\in I}$ with any set $I$ of
-indices is a basis of $M$ if every element of $M$ is in exactly one way a sum $\sum_{i\in I}r_ic_i$ with $r_i\in R$ and $r_i=0$ for all but
-finitely many $i$. For vectors in a vector space this means that they are distinct and that the set of them is a basis in the sense of
-{prf:ref}`def-vector-space-basis`.
+Elements $v_1,\dots,v_n$ of a module are *linearly independent* if $c_1v_1+\dots+c_nv_n=0$ with $c_i\in R$ implies $c_1=\dots=c_n=0$, and
+linearly dependent otherwise. They form a *basis* of the module $M$ if every element of $M$ is a linear combination of them with uniquely
+determined coefficients, its *coordinates*. More generally, a family $(c_i)_{i\in I}$ with any index set $I$ is a basis of $M$ if every
+element of $M$ is in exactly one way a sum $\sum_{i\in I}r_ic_i$ with $r_i\in R$ and $r_i=0$ for all but finitely many $i$. For vectors in a
+vector space this means that they are distinct and that their set is a basis in the sense of {prf:ref}`def-vector-space-basis`.
 
-The set of the permutations of $\{1,\dots,n\}$ is $S_n$, and $\operatorname{sgn}(\sigma)=(-1)^k$, where $k$ is the number of pairs $i<j$ with
-$\sigma(i)>\sigma(j)$, is the *sign* of $\sigma\in S_n$. We use that
-$\operatorname{sgn}(\sigma\tau)=\operatorname{sgn}(\sigma)\operatorname{sgn}(\tau)$, that a transposition, which interchanges two elements and
-fixes the others, has sign $-1$, and that every permutation is a product of transpositions.
+The set of permutations of $\{1,\dots,n\}$ is $S_n$. The *sign* of $\sigma\in S_n$ is $\operatorname{sgn}(\sigma)=(-1)^k$, where $k$ is the
+number of pairs $i<j$ with $\sigma(i)>\sigma(j)$. We use that
+$\operatorname{sgn}(\sigma\tau)=\operatorname{sgn}(\sigma)\operatorname{sgn}(\tau)$, that a transposition, which interchanges two elements
+and fixes the others, has sign $-1$, and that every permutation is a product of transpositions.
 
 :::{prf:definition} Multilinear and alternating maps
 :label: def-alternating-map
@@ -215,9 +213,11 @@ By transposition ({prf:ref}`prop-determinant-transpose`) it suffices to consider
 $\det A=\sum_ka_{kj}\det A^{(k)}$, where $A^{(k)}$ is the matrix $A$ with $e_k$ as the $j$-th column. We interchange the row $k$ of $A^{(k)}$ with the
 rows above it, one after the other, and then the column $j$ with the columns on its left. After these $(k-1)+(j-1)$ interchanges the matrix has the
 form
+
 $$
 \begin{pmatrix}1&*\\0&A_{kj}\end{pmatrix},
 $$
+
 whose determinant is $\det A_{kj}$. By {prf:ref}`prop-determinant-rules` $\det A^{(k)}=(-1)^{k+j}\det A_{kj}$.
 :::
 
@@ -363,30 +363,30 @@ $$
 where $B$ is the matrix of $f|_U$ and $D$ that of $\bar f$. The formula is {prf:ref}`prop-determinant-rules`(3).
 :::
 
-By (1) and (3) the determinant is a homomorphism from the group of the automorphisms of $M$ to the group of the units of $R$. For $M=R^n$
-these groups and the kernel of the homomorphism are the general and the special linear groups; compare {prf:ref}`def-matrix-groups`,
-where $R$ is a topological ring.
+By {prf:ref}`prop-determinant-endomorphism`(1) and (3) the determinant is a homomorphism from the group of automorphisms of $M$ to the group
+of units of $R$. For $M=R^n$ the group of automorphisms is the general linear group, and the kernel of the homomorphism is the special
+linear group; compare {prf:ref}`def-matrix-groups`, where $R$ is a topological ring.
 
 % history
 
 Leibniz described, in a letter to de l'Hospital of 1693, how to eliminate the unknowns from a
 system of linear equations, with a rule for the signs of the products. The letter was not printed
 until 1850 and had no influence (pp. 6–10 of {cite}`Muir1906`). The rule that bears the name of
-Cramer is in an appendix of his book of 1750 on algebraic curves, where he takes it from the
+Cramer is in an appendix to his book of 1750 on algebraic curves, where he takes it from the
 formulas for one, two, and three unknowns (pp. 11–14 of {cite}`Muir1906`). Vandermonde, in a paper
-of 1771, defined the expressions by a recurrence, stated that they change their sign when two
-indices are interchanged, and deduced that they vanish when two are equal; Muir sees in him the
-founder of the theory (pp. 17–24 of {cite}`Muir1906`). Laplace gave in 1772 the expansion as a sum
-of products of expressions of smaller order (pp. 24–33 of {cite}`Muir1906`).
+of 1771, defined the expressions by a recurrence, stated that they change sign when two indices are
+interchanged, and deduced that they vanish when two are equal; Muir sees in him the founder of the
+theory (pp. 17–24 of {cite}`Muir1906`). In 1772 Laplace gave the expansion as a sum of products of
+expressions of smaller order (pp. 24–33 of {cite}`Muir1906`).
 
-The word *determinant* is in Gauss's *Disquisitiones arithmeticae* of 1801, for an invariant of
-quadratic forms (pp. 63–64 of {cite}`Muir1906`). Cauchy took it over in his memoir of 1812 and
-gave it its present meaning (pp. 98–99 of {cite}`Muir1906`). The theorem on the determinant of a
-product was found by Binet and by Cauchy independently and at about the same time, in 1812.
-Binet's version is the more general one; Cauchy's proof is, in Muir's judgement, the satisfactory
-one (pp. 80–131 of {cite}`Muir1906`). Weierstrass defined the determinant by its properties as a
-function of the rows, in his lectures of the winter of 1886 to 1887 and already before in his
-seminar. This was published in 1903, after his death (pp. 271–287 of {cite}`Weierstrass1903`).
+The word *determinant* occurs in Gauss's *Disquisitiones arithmeticae* of 1801, for an invariant of
+quadratic forms (pp. 63–64 of {cite}`Muir1906`). Cauchy took it over in his memoir of 1812 and gave
+it its present meaning (pp. 98–99 of {cite}`Muir1906`). The theorem on the determinant of a product
+was found by Binet and by Cauchy independently and at about the same time, in 1812. Binet's version
+is the more general one; Cauchy's proof is, in Muir's judgement, the satisfactory one (pp. 80–131 of
+{cite}`Muir1906`). Weierstrass defined the determinant by its properties as a function of the rows,
+in his lectures of the winter of 1886 to 1887 and already earlier in his seminar. This was published
+in 1903, after his death (pp. 271–287 of {cite}`Weierstrass1903`).
 
 The text follows Section 4 of Chapter XIII of the book of Lang {cite:p}`Lang2002`. There the
 determinant is defined as an alternating form of the columns with value $1$ at the unit matrix,

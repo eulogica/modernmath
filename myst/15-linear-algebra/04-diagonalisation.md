@@ -2,9 +2,10 @@
 # Diagonalisation and the Jordan–Chevalley decomposition
 
 A linear map from a finite-dimensional vector space to itself is diagonalisable if the space has a basis of eigenvectors. Not every map has
-such a basis, but over the complex numbers, and over every perfect field, each map is in exactly one way the sum of a semisimple and a
-nilpotent map that commute with each other. Over the complex numbers semisimple means diagonalisable. For the matrix with rows $(3,1)$ and
-$(0,3)$, which is not diagonalisable, the two parts are three times the unit matrix and the matrix with rows $(0,1)$ and $(0,0)$.
+such a basis, but over every perfect field, and in particular over the complex numbers, each map is in exactly one way the sum of a
+semisimple and a nilpotent map that commute with each other. Over the complex numbers semisimple means diagonalisable. For the matrix with
+rows $(3,1)$ and $(0,3)$, which is not diagonalisable, the two parts are three times the unit matrix and the matrix with rows $(0,1)$ and
+$(0,0)$.
 
 This page contains the decomposition of a space into kernels of coprime polynomials ({prf:ref}`prop-kernels-of-coprime-polynomials`);
 generalised eigenspaces ({prf:ref}`def-generalised-eigenspace` and {prf:ref}`prop-generalised-eigenspaces`); diagonalisable and
@@ -336,33 +337,33 @@ $d^p=(f-n)^p=f^p-n^p=f^p$. So $q(d)=d^p-s=q(f)$, which is not zero, and $q(d)^2=
 This contradicts {prf:ref}`thm-semisimple-endomorphisms`(1).
 :::
 
-For self-adjoint operators on a finite-dimensional inner product space there is an orthonormal basis of eigenvectors
-({prf:ref}`thm-finite-dimensional-spectral-theorem`), and commuting families of such operators have a common one
+For a self-adjoint operator on a finite-dimensional inner product space there is an orthonormal basis of eigenvectors
+({prf:ref}`thm-finite-dimensional-spectral-theorem`), and for a commuting family of such operators there is a common one
 ({prf:ref}`thm-simultaneous-diagonalisation`).
 
 % history
 
 The normal form that bears the name of Jordan is in his treatise of 1870 on substitutions and
-algebraic equations, for linear substitutions over the field with a prime number of elements (nos.
-147–157, pp. 114–126 of {cite}`Jordan1870`). The decomposition of an endomorphism into a
-semisimple and a nilpotent part is a later and different statement, which refers neither to a
-basis nor to the eigenvalues. It is Theorem 7 in the second volume of Chevalley's book on Lie
-groups, which appeared in 1951, with the uniqueness and with the two parts as polynomials in the
-given endomorphism, over a perfect field. Chevalley needed it for algebraic groups of matrices,
-and Borel used the version for products in his paper of 1956 on such groups. This history is
-described by Couty, Esterle, and Zarouf (Section 5 of {cite}`CoutyEsterleZarouf2011`), who also
-give the reasons for the name of the decomposition.
+algebraic equations, for linear substitutions over a field with a prime number of elements (nos.
+147–157, pp. 114–126 of {cite}`Jordan1870`). The decomposition of an endomorphism into a semisimple
+and a nilpotent part ({prf:ref}`thm-jordan-chevalley-decomposition`) is a later and different
+statement, which refers neither to a basis nor to the eigenvalues. It is Theorem 7 in the second
+volume of Chevalley's book on Lie groups, which appeared in 1951; there it is stated over a perfect
+field, with the uniqueness and with the two parts as polynomials in the given endomorphism.
+Chevalley needed it for algebraic groups of matrices, and Borel used the multiplicative version in
+his paper of 1956 on such groups. This history is described by Couty, Esterle, and Zarouf (Section 5
+of {cite}`CoutyEsterleZarouf2011`), who also give the reasons for the name of the decomposition.
 
 The proof of existence by an iteration as in Newton's method goes back to Chevalley as well
-(Section 2, p. 7 of {cite}`CoutyEsterleZarouf2011`). The page follows
-{cite:p}`CoutyEsterleZarouf2011` in this proof; the statement there is for elements of an
-arbitrary algebra which are zeros of a polynomial with separable irreducible factors. The
-uniqueness is proved there from the fact that two commuting elements that are zeros of separable
-polynomials generate an algebra in which only $0$ is nilpotent, and this is also the way taken
-here. The characterisations of diagonalisable and triangularisable endomorphisms are in the
-exercises of Chapter XIV of the book of Lang {cite:p}`Lang2002`, together with the decomposition
-over algebraically closed fields, and in Chapters 5 and 8 of the book of Axler
-{cite:p}`Axler2024`, over the real and the complex numbers.
+(Section 2, p. 7 of {cite}`CoutyEsterleZarouf2011`). In this proof the page follows the paper of
+Couty, Esterle, and Zarouf {cite:p}`CoutyEsterleZarouf2011`, where the statement is for elements of
+an arbitrary algebra that are zeros of a polynomial with separable irreducible factors. The
+uniqueness is deduced there from the fact that two commuting elements that are zeros of separable
+polynomials generate an algebra in which only $0$ is nilpotent, and this is also the way taken here.
+The exercises of Chapter XIV of the book of Lang {cite:p}`Lang2002` contain the characterisations of
+diagonalisable and triangularisable endomorphisms and the decomposition over algebraically closed
+fields. The characterisations are also in Chapters 5 and 8 of the book of Axler {cite:p}`Axler2024`,
+over the real and the complex numbers.
 
 % formalisation-note
 

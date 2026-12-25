@@ -1,21 +1,22 @@
 (sec-quadratic-forms)=
 # Quadratic forms and Sylvester's law of inertia
 
-A quadratic form is a function on a vector space that is given in coordinates by a homogeneous polynomial of degree $2$, such as
-$x^2+3xy-y^2$. Over a field of characteristic different from $2$ a change of coordinates brings it to the form $a_1x_1^2+\dots+a_nx_n^2$.
-Over the real numbers every such coordinate system gives the same number of positive and the same number of negative coefficients, by
-Sylvester's law of inertia. For example $xy=\frac14(x+y)^2-\frac14(x-y)^2$ has one positive and one negative coefficient.
+A quadratic form on a finite-dimensional vector space is a function that is given in coordinates by a homogeneous polynomial of degree $2$,
+such as $x^2+3xy-y^2$. Over a field of characteristic different from $2$ a change of coordinates brings it to the form
+$a_1x_1^2+\dots+a_nx_n^2$. Over the real numbers every such coordinate system gives the same number of positive and the same number of
+negative coefficients, by Sylvester's law of inertia. For example, $xy=\frac14(x+y)^2-\frac14(x-y)^2$ has one positive and one negative
+coefficient.
 
 This page contains quadratic forms and isometries ({prf:ref}`def-quadratic-form`), with their relation to bilinear forms
 ({prf:ref}`prop-quadratic-and-bilinear-forms`); the radical and the rank ({prf:ref}`def-quadratic-radical`); the
 diagonalisation of quadratic forms ({prf:ref}`thm-diagonalisation-of-quadratic-forms`); the signature over an ordered field
-({prf:ref}`def-quadratic-signature`) and Sylvester's law of inertia ({prf:ref}`thm-sylvester-law-of-inertia`); the classification
-of the quadratic forms over the complex and over the real numbers ({prf:ref}`thm-classification-of-quadratic-forms`); and examples
+({prf:ref}`def-quadratic-signature`) and Sylvester's law of inertia ({prf:ref}`thm-sylvester-law-of-inertia`); the classification of
+quadratic forms over the complex and over the real numbers ({prf:ref}`thm-classification-of-quadratic-forms`); and examples
 ({prf:ref}`ex-quadratic-forms`).
 
 **Conventions.** On this page $R$ is a commutative ring with unit element and $K$ is a field. Bilinear forms, their matrices, and
-orthogonal bases are as on the page Bilinear forms ([](#sec-bilinear-forms)). The characteristic of $K$ is different from $2$ if
-and only if $2$ is invertible in $K$.
+orthogonal bases are as on the page [Bilinear forms](#sec-bilinear-forms). The characteristic of $K$ is different from $2$ if and only if
+$2$ is invertible in $K$.
 
 :::{prf:definition} Quadratic forms and isometries
 :label: def-quadratic-form
@@ -73,8 +74,8 @@ $\dim V-\dim\operatorname{rad}Q$ is the *rank* of $Q$. A basis of $V$ is *orthog
 :::
 
 The two descriptions of the radical agree. If $B(v,w)=0$ for all $w$, then $Q(v)=B(v,v)=0$ and $Q(v+w)=Q(v)+Q(w)+2B(v,w)=Q(w)$. If
-$Q(v+w)=Q(w)$ for all $w$, then $Q(v)=0$, by $w=0$, and so $2B(v,w)=0$. An isometry maps the radical onto the radical, so isometric forms
-have the same rank.
+$Q(v+w)=Q(w)$ for all $w$, then the case $w=0$ gives $Q(v)=0$, and so $2B(v,w)=0$ for all $w$. An isometry maps the radical onto the
+radical, so isometric forms have the same rank.
 
 :::{prf:theorem} Diagonalisation of quadratic forms
 :label: thm-diagonalisation-of-quadratic-forms
@@ -182,14 +183,14 @@ this basis is orthogonal for the form, with the values $\lambda_i$. Now apply {p
 
 The law of inertia is named after Sylvester, who gave it in 1852 as a remark that is easily
 proved. In his memoir of 1853 he calls it the law of inertia for quadratic forms and proves it
-(Section IV, pp. 480–481 of {cite}`Sylvester1853`). Jacobi had found a proof before, which was
-printed in 1857, after his death, together with a letter of Hermite and a comment of Borchardt;
-and Gauss treated the law in his lectures of 1846, according to his student Riemann. The word
-signature was introduced by Frobenius. This history is told by Ghys and Ranicki (Sections 1.2 and
+(Section IV, pp. 480–481 of {cite}`Sylvester1853`). Jacobi had found a proof earlier, which was
+printed in 1857, after his death, together with a letter of Hermite and a comment of Borchardt; and
+Gauss treated the law in his lectures of 1846, according to his student Riemann. The word
+*signature* was introduced by Frobenius. This history is told by Ghys and Ranicki (Sections 1.2 and
 1.3 of {cite}`GhysRanicki2016`), who describe many uses of the signature in topology and dynamics.
 
 The proof on this page, with a subspace on which the form is positive definite and one on which it
-is not positive, is the one in Theorem 1.3 of {cite}`GhysRanicki2016`; it is close to the proof in
+has no positive value, is the one in Theorem 1.3 of {cite}`GhysRanicki2016`; it is close to the proof in
 Section 4 of Chapter XV of the book of Lang {cite:p}`Lang2002`, which is for nondegenerate forms
 over an ordered field. The definition of a quadratic form and the relation to bilinear forms
 follow Section 7 of the book of Elman, Karpenko, and Merkurjev

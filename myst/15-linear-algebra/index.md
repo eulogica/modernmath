@@ -30,10 +30,10 @@ symmetric operators on a finite-dimensional inner product space is in the area O
 **Conventions.** Vector spaces are over an arbitrary field, usually written $K$, which is
 commutative. A basis is a set of vectors, not a sequence, and the dimension of a vector space is a
 cardinal. On the pages that use matrices, a finite basis is a sequence $b_1,\dots,b_n$.
-Determinants, characteristic polynomials, and bilinear and quadratic forms are defined for modules
-over a commutative ring $R$ with unit element. A page says where a field is needed. An endomorphism
-is a linear map from a space or a module to itself, and the matrix of a linear map has the
-coordinates of the images of the basis elements as its columns.
+Determinants, characteristic polynomials, and bilinear and quadratic forms are defined over a
+commutative ring $R$ with unit element; the pages say where a field is needed. An endomorphism is a
+linear map from a space or a module to itself, and the columns of the matrix of a linear map consist
+of the coordinates of the images of the basis elements.
 
 ```{toctree}
 :maxdepth: 1
@@ -53,8 +53,8 @@ proved in 1934 that all bases of a vector space have the same cardinality when t
 
 Determinants are older than matrices. Leibniz, Cramer, Vandermonde, and Laplace used them for
 systems of linear equations (pp. 6–33 of {cite}`Muir1906`). The theorem on products was found by
-Binet and by Cauchy in 1812, and Cauchy gave a satisfactory proof (p. 109 of {cite}`Muir1906`). The
-word matrix was introduced into this theory by Sylvester in 1850 (pp. 51–52 of {cite}`Muir1911`),
+Binet and by Cauchy in 1812, and Cauchy, in Muir's judgement, gave a satisfactory proof (p. 109 of {cite}`Muir1906`). The
+word *matrix* was introduced into this theory by Sylvester in 1850 (pp. 51–52 of {cite}`Muir1911`),
 and Cayley gave a theory of matrices in 1858 {cite:p}`Cayley1858`. The law of inertia for quadratic
 forms was published by Sylvester in 1852 and 1853 (Section 1.2 of {cite}`GhysRanicki2016`). The
 histories of the pages give the details.

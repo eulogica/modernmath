@@ -1,26 +1,26 @@
 \section{Eigenvalues and the characteristic polynomial}\label{sec:eigenvalues}
 
-An eigenvector of a linear map from a vector space to itself is a nonzero vector that the map multiplies by a scalar, and the scalar is the
-eigenvalue. For a space of finite dimension the eigenvalues are the zeros of the characteristic polynomial, which is computed as a
-determinant. For example, the matrix with rows $(2,1)$ and $(1,2)$ has the characteristic polynomial $(t-2)^2-1=(t-1)(t-3)$, and the
-eigenvectors $(1,-1)$ and $(1,1)$ for the eigenvalues $1$ and $3$.
+An eigenvector of a linear map from a vector space to itself is a nonzero vector that the map multiplies by a scalar; this scalar is the
+corresponding eigenvalue. On a finite-dimensional space the eigenvalues are the zeros, in the field of scalars, of the characteristic
+polynomial, which is computed as a determinant. For example, the matrix with rows $(2,1)$ and $(1,2)$ has the characteristic polynomial
+$(t-2)^2-1=(t-1)(t-3)$ and the eigenvectors $(1,-1)$ and $(1,1)$, for the eigenvalues $1$ and $3$.
 
 This page contains the trace (Definition~\ref{def:matrix-trace} and Proposition~\ref{prop:trace-of-a-product}); the characteristic polynomial of
-a matrix over a commutative ring and of an endomorphism (Definition~\ref{def:characteristic-polynomial}), with its coefficients and the rules for
-its computation (Proposition~\ref{prop:characteristic-polynomial}); the Cayley--Hamilton theorem (Theorem~\ref{thm:cayley-hamilton}); the
-comparison of $AB$ and $BA$ (Proposition~\ref{prop:characteristic-polynomials-of-products}); eigenvalues, eigenvectors, and eigenspaces
-(Definition~\ref{def:eigenvalue}), with the independence of eigenvectors (Theorem~\ref{thm:independence-of-eigenvectors}); the minimal polynomial
-of an endomorphism (Definition~\ref{def:minimal-polynomial-endomorphism} and Proposition~\ref{prop:minimal-polynomial-endomorphism}); the
-description of the eigenvalues as the zeros of both polynomials, and their existence over algebraically closed fields
-(Theorem~\ref{thm:eigenvalues-as-zeros}); the trace and the determinant in terms of the eigenvalues
-(Corollary~\ref{cor:trace-determinant-eigenvalues}); nilpotent endomorphisms (Proposition~\ref{prop:nilpotent-endomorphisms}); and examples
-(Example~\ref{ex:eigenvalue-examples}).
+a matrix over a commutative ring and of an endomorphism (Definition~\ref{def:characteristic-polynomial}), with its coefficients and rules
+for its computation (Proposition~\ref{prop:characteristic-polynomial}); the Cayley--Hamilton theorem (Theorem~\ref{thm:cayley-hamilton});
+the characteristic polynomials of $AB$ and $BA$ (Proposition~\ref{prop:characteristic-polynomials-of-products}); eigenvalues, eigenvectors,
+and eigenspaces (Definition~\ref{def:eigenvalue}), with the independence of eigenvectors (Theorem~\ref{thm:independence-of-eigenvectors});
+the minimal polynomial of an endomorphism (Definition~\ref{def:minimal-polynomial-endomorphism} and
+Proposition~\ref{prop:minimal-polynomial-endomorphism}); the description of the eigenvalues as the zeros of the characteristic and of the
+minimal polynomial, and their existence over algebraically closed fields (Theorem~\ref{thm:eigenvalues-as-zeros}); the trace and the
+determinant in terms of the eigenvalues (Corollary~\ref{cor:trace-determinant-eigenvalues}); nilpotent endomorphisms
+(Proposition~\ref{prop:nilpotent-endomorphisms}); and examples (Example~\ref{ex:eigenvalue-examples}).
 
 \paragraph{Conventions.} On this page $R$ is a commutative ring with unit element, $K$ is a field, and $m,n\geq0$ are integers. Matrices, their
 determinants, bases of modules, and the matrix of an endomorphism are as on the page Determinants (Definitions~\ref{def:determinant}
 and~\ref{def:determinant-endomorphism}). If $p=\sum_kc_kt^k$ is a polynomial with coefficients in $R$ and $f$ is an endomorphism of a module, then
 $p(f)=\sum_kc_kf^k$, where $f^0$ is the identity, and $p(A)$ is defined in the same way for a square matrix $A$. For fixed $f$ the map
-$p\mapsto p(f)$ respects sums and products, and all $p(f)$ commute with each other. The scalar $\lambda$ also denotes the
+$p\mapsto p(f)$ respects sums and products, and the endomorphisms $p(f)$ commute with each other. The scalar $\lambda$ also denotes the
 endomorphism $v\mapsto\lambda v$. A polynomial is \emph{monic} if its leading coefficient is $1$.
 
 \begin{definition}[Trace of a matrix]\label{def:matrix-trace}
@@ -290,8 +290,9 @@ a formal proof in the general case \cite[Articles~21--23]{Cayley1858}. A special
 Cayley, who had published it without a general proof \cite[p.~605]{Frobenius1896Matrizen}.
 
 The page follows Section~3 of Chapter~XIV of the book of Lang \cite{Lang2002}, where the Cayley--Hamilton theorem is proved over commutative
-rings with the adjugate and the comparison of $AB$ and $BA$ is Exercise~3. Axler \cite{Axler2024} proves the existence of eigenvalues
-without determinants, which come only in his last chapter; his results are for vector spaces over the real and the complex numbers.
+rings by means of the adjugate; the comparison of $AB$ and $BA$ is Exercise~3 of the same chapter. Axler \cite{Axler2024} proves the
+existence of eigenvalues without determinants, which come only in his last chapter; his results are for vector spaces over the real and the
+complex numbers.
 
 % formalisation-note
 
@@ -306,7 +307,7 @@ others), and two statements on dimensions in \nolinkurl{Dimension/Finite} (by Ma
 Morrison) and \nolinkurl{FiniteDimensional/Lemmas} (by Chris Hughes). In Mathlib the eigenspaces are defined for endomorphisms of modules
 over a commutative ring, as a case of the generalised eigenspaces. Some statements were not found in Mathlib, but they are in Tau Ceti, in
 the directory \nolinkurl{TauCeti/LinearAlgebra} (by the Tau Ceti contributors): the characteristic polynomial on a stable subspace and on
-its quotient in \nolinkurl{Charpoly/Quotient.lean}, that the characteristic and the minimal polynomial have the same zeros in
-\nolinkurl{Charpoly/CoprimeFactor.lean}, and the trace and the determinant for a factorisation over any commutative ring in
+the quotient by it, in \nolinkurl{Charpoly/Quotient.lean}; the statement that the characteristic and the minimal polynomial have the same
+zeros, in \nolinkurl{Charpoly/CoprimeFactor.lean}; and the trace and the determinant for a factorisation over any commutative ring, in
 \nolinkurl{Charpoly/Trace.lean} and \nolinkurl{Eigenspace/DiagonalBasis.lean}. The rotation by a right angle is an example there, in the
 folder \nolinkurl{TauCeti/Examples/Algebra/AlgebraicGroup/Solvable} (by the same authors).
