@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 10841 | 1217 | 0 | 12058 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 10841 | 1279 | 0 | 12120 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -11070,15 +11070,20 @@ group.
 | `IntermediateField.isGalois_fixedField_of_isAlgebraic` | Tau Ceti | instance | `TauCeti/FieldTheory/Galois/FiniteIndex.lean`, line 221 | `thm:galois-characterisations` | Tau Ceti |  |
 | `IntermediateField.mem_range_restrictNormalHomSupProd_iff` | Tau Ceti | theorem | `TauCeti/FieldTheory/Galois/FiberProduct.lean`, line 201 | `thm:galois-translation` | Tau Ceti |  |
 | `IntermediateField.restrictNormalHomSupProd_bijective_of_inf_eq_bot` | Tau Ceti | theorem | `TauCeti/FieldTheory/Galois/FiberProduct.lean`, line 235 | `thm:galois-translation` | Tau Ceti |  |
+| `IsCoercive.fredholmAlternative_formPerturbation` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Variational/Fredholm.lean`, line 128 | `thm:form-fredholm-alternative` | Tau Ceti |  |
 | `IsCompact.harnack_inequality` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Harnack/Basic.lean`, line 110 | `thm:harnack-inequality` | Tau Ceti |  |
+| `IsCompactOperator.existsUnique_forall_apply_eq_of_garding` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Variational/Compatibility.lean`, line 176 | `thm:form-fredholm-alternative` | Tau Ceti |  |
 | `IsCompactOperator.exists_eLpNorm_le_mul_eLpNorm_add_mul_eLpNorm` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Compact/Ehrling.lean`, line 146 | `lem:compact-inclusion-inequality` | Tau Ceti |  |
+| `IsCompactOperator.exists_forall_apply_eq_iff_of_garding` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Variational/Compatibility.lean`, line 128 | `thm:form-fredholm-alternative` | Tau Ceti |  |
 | `IsCompactOperator.exists_norm_le_mul_norm_add_mul_norm` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Compact/Ehrling.lean`, line 87 | `lem:compact-inclusion-inequality`, `lem:compact-operator-interpolation` | Tau Ceti |  |
 | `IsCompactOperator.exists_subseq_tendsto_eLpNorm_of_hasWeakLineDerivOn` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/AubinLions/Basic.lean`, line 226 | `thm:aubin-lions` | Tau Ceti |  |
 | `IsCompactOperator.exists_subseq_tendsto_eLpNorm_of_hasWeakLineDerivOn_gelfandDual` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/AubinLions/Basic.lean`, line 302 | `cor:aubin-lions-gelfand` | Tau Ceti |  |
 | `IsCompactOperator.exists_succ_eq_of_ascending_chain` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Compact/RieszTheory.lean`, line 159 | `lem:key-lemma` | Tau Ceti |  |
+| `IsCompactOperator.finiteDimensional_ker_of_garding` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Variational/Compatibility.lean`, line 149 | `thm:form-fredholm-alternative` | Tau Ceti |  |
 | `IsCompactOperator.finiteDimensional_ker_one_sub` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Compact/RieszTheory.lean`, line 105 | `thm:riesz-compact` | Tau Ceti |  |
 | `IsCompactOperator.finiteDimensional_quotient_range_one_sub` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Compact/RieszTheory.lean`, line 278 | `thm:riesz-compact` | Tau Ceti |  |
 | `IsCompactOperator.finite_spectrum_norm_ge` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Compact/Spectrum.lean`, line 108 | `thm:compact-operator-spectrum` | Tau Ceti |  |
+| `IsCompactOperator.finrank_ker_flip_eq_finrank_ker_of_garding` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Variational/Compatibility.lean`, line 159 | `thm:form-fredholm-alternative` | Tau Ceti |  |
 | `IsCompactOperator.isClosed_range_one_sub` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Compact/RieszTheory.lean`, line 243 | `thm:riesz-compact` | Tau Ceti |  |
 | `IsCompactOperator.zero_mem_spectrum` | Tau Ceti | theorem | `TauCeti/Analysis/Normed/Operator/Compact/Spectrum.lean`, line 95 | `thm:compact-operator-spectrum` | Tau Ceti |  |
 | `IsLocalMinOn.hasFDerivWithinAt_apply_eq_zero_of_mem_direction` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/FirstVariation.lean`, line 54 | `thm:first-variation` | Tau Ceti |  |
@@ -11365,6 +11370,15 @@ group.
 | `TauCeti.NumberField.SqrtNegFive.not_isPrincipal_span_two_omega_sub_one` | Tau Ceti | theorem | `TauCeti/NumberTheory/NumberField/WorkedExamples/SqrtNegFive/ClassNumber.lean`, line 107 | `ex:dedekind-domains` | Tau Ceti |  |
 | `TauCeti.NumberField.SqrtNegFive.not_uniqueFactorizationMonoid` | Tau Ceti | theorem | `TauCeti/NumberTheory/NumberField/WorkedExamples/SqrtNegFive/ClassNumber.lean`, line 235 | `ex:dedekind-domains` | Tau Ceti |  |
 | `TauCeti.NumberField.SqrtNegFive.two_mul_three_eq` | Tau Ceti | theorem | `TauCeti/NumberTheory/NumberField/WorkedExamples/SqrtNegFive/ClassNumber.lean`, line 197 | `ex:dedekind-domains` | Tau Ceti |  |
+| `TauCeti.PDE.IsUniformlyEllipticAE.existsUnique_frontierTraceOfIsLipschitzDomain_ae_eq_forall_energyFormH1_eq` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MixedProblem.lean`, line 893 | `thm:mixed-problem` | Tau Ceti |  |
+| `TauCeti.PDE.IsUniformlyEllipticAE.existsUnique_sub_mem_w1p0Submodule_forall_energyFormH1_eq` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FredholmAlternative.lean`, line 510 | `cor:dirichlet-fredholm-alternative` | Tau Ceti |  |
+| `TauCeti.PDE.IsUniformlyEllipticAE.existsUnique_sub_mem_w1pVanishingOnSubmodule_forall_energyFormH1_eq` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FredholmAlternative/Mixed.lean`, line 345 | `thm:elliptic-fredholm-alternative` | Tau Ceti |  |
+| `TauCeti.PDE.IsUniformlyEllipticAE.exists_sub_mem_w1p0Submodule_forall_energyFormH1_eq_iff` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FredholmAlternative.lean`, line 486 | `cor:dirichlet-fredholm-alternative` | Tau Ceti |  |
+| `TauCeti.PDE.IsUniformlyEllipticAE.exists_sub_mem_w1pVanishingOnSubmodule_forall_energyFormH1_eq_iff` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FredholmAlternative/Mixed.lean`, line 302 | `thm:elliptic-fredholm-alternative` | Tau Ceti |  |
+| `TauCeti.PDE.IsUniformlyEllipticAE.exists_sub_mem_w1pVanishingOnSubmodule_forall_energyFormH1_eq_iff_of_isLipschitzDomainWith` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FredholmAlternative/Mixed.lean`, line 471 | `cor:neumann-fredholm-alternative` | Tau Ceti |  |
+| `TauCeti.PDE.IsUniformlyEllipticAE.finiteDimensional_ker_energyFormH1LVanishingOn` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FredholmAlternative/Mixed.lean`, line 325 | `thm:elliptic-fredholm-alternative` | Tau Ceti |  |
+| `TauCeti.PDE.IsUniformlyEllipticAE.isCoercive_energyFormH1LVanishingOn_of_isLipschitzDomain` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MixedProblem.lean`, line 659 | `thm:mixed-problem` | Tau Ceti |  |
+| `TauCeti.PDE.IsUniformlyEllipticAE.isCoercive_energyFormH1LVanishingOn_of_mass_lower_bound` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MixedProblem.lean`, line 460 | `prop:neumann-problem-positive` | Tau Ceti |  |
 | `TauCeti.PDE.IsWeakSolutionDirichlet` | Tau Ceti | def | `TauCeti/Analysis/PDE/DirichletProblem.lean`, line 272 | `def:weak-solution-dirichlet` | Tau Ceti |  |
 | `TauCeti.PDE.IsWeakSolutionDirichlet.exists_harmonicOnNhd_value_ae_eq_of_memLp` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/WeakSolution.lean`, line 161 | `thm:poisson-weak-solutions` | Tau Ceti |  |
 | `TauCeti.PDE.IsWeakSolutionDirichlet.value_ae_eq_setIntegral_ballGreenKernel_mul` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/GreenFunction/Representation/Ball.lean`, line 298 | `thm:green-function-solution` | Tau Ceti |  |
@@ -11373,6 +11387,7 @@ group.
 | `TauCeti.PDE.UniformlyEllipticOn.eq_of_isWeakSolutionDirichlet_of_mass_nonneg_of_measure_ne_top` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MaximumPrinciple/Drift.lean`, line 501 | `cor:weak-comparison` | Tau Ceti |  |
 | `TauCeti.PDE.UniformlyEllipticOn.existsUnique_isWeakSolutionDirichlet_of_mass_nonneg` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MaximumPrinciple/Drift.lean`, line 524 | `thm:dirichlet-problem-nonnegative` | Tau Ceti |  |
 | `TauCeti.PDE.UniformlyEllipticOn.existsUnique_isWeakSolutionDirichlet_of_subset_slab` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/DirichletProblem/Poincare.lean`, line 86 | `thm:dirichlet-problem` | Tau Ceti |  |
+| `TauCeti.PDE.UniformlyEllipticOn.existsUnique_sub_mem_w1pVanishingOnSubmodule_forall_energyFormH1_eq_of_isLipschitzDomainWith` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FredholmAlternative/Mixed.lean`, line 534 | `cor:neumann-fredholm-alternative` | Tau Ceti |  |
 | `TauCeti.PDE.UniformlyEllipticOn.exists_contDiffOn_ae_eq_of_contDiffOn` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Regularity/Smooth.lean`, line 85 | `cor:smooth-weak-solutions` | Tau Ceti |  |
 | `TauCeti.PDE.UniformlyEllipticOn.exists_lowerOrder_eq_and_norm_le_of_locallyLipschitz_fderiv_graph` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Regularity/CurvedBoundary.lean`, line 498 | `thm:global-regularity` | Tau Ceti |  |
 | `TauCeti.PDE.UniformlyEllipticOn.exists_lowerOrder_eq_restrictL_and_norm_le_of_thickening` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Regularity/Interior/Estimate.lean`, line 629 | `thm:interior-h2-regularity` | Tau Ceti |  |
@@ -11412,31 +11427,69 @@ group.
 | `TauCeti.PDE.energyFormH1_compL_eq_setIntegral` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/EnergyForm/ChangeOfVariables.lean`, line 710 | `lem:elliptic-change-of-variables` | Tau Ceti |  |
 | `TauCeti.PDE.energyFormH1_jumpCoefficient_eq_zero` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Regularity/JumpCoefficient.lean`, line 294 | `ex:transmission-no-second-derivatives` | Tau Ceti |  |
 | `TauCeti.PDE.energyFormH1_self_div_two_le_of_forall_energyFormH1_eq` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/DirichletProblem.lean`, line 850 | `thm:dirichlet-principle` | Tau Ceti |  |
+| `TauCeti.PDE.energyFormH1_toEuclideanLin_add_transpose_eq_of_ae_eq_exp_inner` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FredholmAlternative/ConstantDrift.lean`, line 263 | `prop:constant-drift` | Tau Ceti |  |
 | `TauCeti.PDE.eqOn_const_of_mul_le_sum_mul_fderiv_fderiv_add_fderiv_of_isMaxOn` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MaximumPrinciple/HopfLemma.lean`, line 601 | `thm:strong-maximum-principle` | Tau Ceti |  |
 | `TauCeti.PDE.eqOn_const_of_sum_mul_fderiv_fderiv_add_fderiv_nonneg_of_isMaxOn` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MaximumPrinciple/HopfLemma.lean`, line 681 | `thm:strong-maximum-principle` | Tau Ceti |  |
 | `TauCeti.PDE.eqOn_of_sum_mul_fderiv_fderiv_add_fderiv_sub_mul_eq_of_eqOn_frontier_of_norm_le_mul` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MaximumPrinciple/NonDivergence/VariableEllipticity.lean`, line 185 | `cor:classical-comparison` | Tau Ceti |  |
 | `TauCeti.PDE.eqOn_of_sum_mul_fderiv_fderiv_add_fderiv_sub_mul_le_of_le_of_eq` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MaximumPrinciple/HopfLemma.lean`, line 637 | `cor:strong-comparison`, `thm:strong-maximum-principle` | Tau Ceti |  |
+| `TauCeti.PDE.eq_zero_of_forall_energyFormH1_one_zero_zero_eq_zero` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FredholmAlternative/WholeSpace.lean`, line 227 | `thm:poisson-whole-space-solvability` | Tau Ceti |  |
 | `TauCeti.PDE.existsUnique_isWeakSolutionDirichlet_laplacian_of_subset_ball` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/DirichletProblem/Poincare.lean`, line 246 | `cor:poisson-equation` | Tau Ceti |  |
+| `TauCeti.PDE.existsUnique_mem_w1pVanishingOnSubmodule_and_forall_setIntegral_eq_Ioo` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MixedProblem/Interval.lean`, line 130 | `ex:mixed-interval` | Tau Ceti |  |
+| `TauCeti.PDE.existsUnique_setIntegral_eq_zero_forall_energyFormH1_eq` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Neumann/Solvability.lean`, line 194 | `thm:neumann-problem` | Tau Ceti |  |
 | `TauCeti.PDE.existsUnique_sub_mem_w1p0Submodule_forall_energyFormH1_eq` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/DirichletProblem.lean`, line 738 | `thm:dirichlet-problem` | Tau Ceti |  |
+| `TauCeti.PDE.existsUnique_sub_mem_w1pVanishingOnSubmodule_forall_energyFormH1_eq` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MixedProblem.lean`, line 343 | `prop:neumann-problem-positive`, `thm:mixed-problem` | Tau Ceti |  |
+| `TauCeti.PDE.existsUnique_w1pVanishingOn_isMinOn_energyFormH1` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MixedProblem.lean`, line 405 | `thm:mixed-dirichlet-principle` | Tau Ceti |  |
 | `TauCeti.PDE.exists_ae_abs_value_le_add_of_sub_mem_w1p0Submodule` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MaximumPrinciple/GlobalBoundedness/LowerOrder.lean`, line 1230 | `thm:weak-supremum-bound` | Tau Ceti |  |
 | `TauCeti.PDE.exists_ae_value_le_add_of_drift` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MaximumPrinciple/GlobalBoundedness/LowerOrder.lean`, line 1149 | `thm:weak-supremum-bound` | Tau Ceti |  |
 | `TauCeti.PDE.exists_ae_value_le_add_of_forall_mul_norm_gradient_posPartAbove_sq_le` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MaximumPrinciple/GlobalBoundedness/Basic.lean`, line 706 | `prop:truncation-supremum-bound` | Tau Ceti |  |
 | `TauCeti.PDE.exists_ae_value_le_add_of_memLp_drift` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MaximumPrinciple/GlobalBoundedness/LowerOrder.lean`, line 1033 | `thm:weak-supremum-bound` | Tau Ceti |  |
 | `TauCeti.PDE.exists_contDiffOn_laplacian_eq_continuousOn_closure_eqOn_frontier` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Perron/Poisson.lean`, line 139 | `cor:poisson-dirichlet-problem` | Tau Ceti |  |
 | `TauCeti.PDE.exists_energyFormH1_jumpCoefficient_eq_zero_not_exists_wkp_two` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Regularity/JumpCoefficient.lean`, line 507 | `ex:transmission-no-second-derivatives` | Tau Ceti |  |
+| `TauCeti.PDE.exists_eq_add_const_of_forall_energyFormH1_eq` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Neumann/Solvability.lean`, line 167 | `thm:neumann-problem` | Tau Ceti |  |
+| `TauCeti.PDE.exists_forall_energyFormH1_eq_iff` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Neumann/Solvability.lean`, line 232 | `thm:neumann-problem` | Tau Ceti |  |
+| `TauCeti.PDE.exists_forall_energyFormH1_eq_setIntegral_add_frontierTrace_iff` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Neumann/Solvability.lean`, line 320 | `thm:neumann-problem` | Tau Ceti |  |
+| `TauCeti.PDE.exists_forall_inner_eq_zero_and_not_exists_isWeakSolutionDirichlet_intervalDomain_zero_pi` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FredholmAlternative/ConstantDrift.lean`, line 550 | `ex:adjoint-kernel-interval` | Tau Ceti |  |
+| `TauCeti.PDE.exists_forall_setIntegral_gradient_mul_gradient_eq_iff_Ioo` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Neumann/Interval.lean`, line 84 | `ex:neumann-interval` | Tau Ceti |  |
+| `TauCeti.PDE.exists_isLeast_neumannEigenvalue_pos_rayleigh_meanZero_of_isLipschitzDomain` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Neumann/SecondEigenvalue.lean`, line 270 | `thm:neumann-second-eigenvalue` | Tau Ceti |  |
+| `TauCeti.PDE.exists_isWeakSolutionDirichlet_and_exists_inner_ne_zero_intervalDomain_zero_pi` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FredholmAlternative/ConstantDrift.lean`, line 591 | `ex:adjoint-kernel-interval` | Tau Ceti |  |
+| `TauCeti.PDE.exists_isWeakSolutionDirichlet_drift_iff_setIntegral_eq_zero_intervalDomain` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FredholmAlternative/ConstantDrift.lean`, line 433 | `ex:adjoint-kernel-interval` | Tau Ceti |  |
+| `TauCeti.PDE.exists_isWeakSolutionDirichlet_iff_of_garding` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FredholmAlternative.lean`, line 335 | `cor:dirichlet-fredholm-alternative` | Tau Ceti |  |
+| `TauCeti.PDE.exists_isWeakSolutionDirichlet_iff_setIntegral_mul_sin_eq_zero_intervalDomain` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FredholmAlternative/Interval.lean`, line 273 | `ex:resonance-interval` | Tau Ceti |  |
 | `TauCeti.PDE.exists_isWeakSolutionDirichlet_laplacian_of_contDiffOn` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/ClassicalSolution.lean`, line 248 | `prop:classical-solutions-zero` | Tau Ceti |  |
+| `TauCeti.PDE.exists_isWeakSolutionDirichlet_toEuclideanLin_add_transpose_iff` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FredholmAlternative/ConstantDrift.lean`, line 324 | `prop:constant-drift` | Tau Ceti |  |
 | `TauCeti.PDE.exists_lowerOrder_eq_restrictL_and_norm_le_of_halfSpace` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Regularity/FlatBoundary/Estimate.lean`, line 211 | `thm:flat-boundary-regularity` | Tau Ceti |  |
+| `TauCeti.PDE.exists_ne_zero_forall_energyFormH1_eq_iff_intervalDomain` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Spectrum/Interval/Basic.lean`, line 1080 | `ex:neumann-eigenvalues-interval` | Tau Ceti |  |
 | `TauCeti.PDE.exists_pos_forall_mul_sub_mul_le_sub_of_mul_le_sum_mul_fderiv_fderiv_add_fderiv` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MaximumPrinciple/HopfLemma.lean`, line 355 | `thm:hopf-lemma` | Tau Ceti |  |
 | `TauCeti.PDE.exists_pos_mul_le_sub_of_mul_le_sum_mul_fderiv_fderiv_add_fderiv` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MaximumPrinciple/HopfLemma.lean`, line 442 | `thm:hopf-lemma` | Tau Ceti |  |
 | `TauCeti.PDE.exists_toReal_eLpNorm_gradient_le_of_thickening` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Regularity/Interior/Estimate.lean`, line 298 | `cor:interior-gradient-estimate` | Tau Ceti |  |
 | `TauCeti.PDE.exists_uniformlyEllipticOn_energyFormH1_eq_zero_tendsto_div` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MaximumPrinciple/HalfDisk.lean`, line 99 | `ex:hopf-lemma-divergence-form` | Tau Ceti |  |
+| `TauCeti.PDE.exists_value_ae_eq_cos_and_energyFormH1_eq` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Spectrum/Interval/Basic.lean`, line 1032 | `ex:neumann-eigenvalues-interval` | Tau Ceti |  |
 | `TauCeti.PDE.exists_w1p_value_ae_eq_slitSolution_iff` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Regularity/SlitDisc.lean`, line 376 | `ex:reentrant-corner` | Tau Ceti |  |
 | `TauCeti.PDE.fderiv_fderiv_self_nonpos_of_mem_upperContactSet` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MaximumPrinciple/ContactSet.lean`, line 239 | `prop:upper-contact-set` | Tau Ceti |  |
 | `TauCeti.PDE.fderiv_pos_of_mul_le_sum_mul_fderiv_fderiv_add_fderiv` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MaximumPrinciple/HopfLemma.lean`, line 526 | `thm:hopf-lemma` | Tau Ceti |  |
+| `TauCeti.PDE.finiteDimensional_ker_energyFormH1L0_of_garding` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FredholmAlternative.lean`, line 347 | `cor:dirichlet-fredholm-alternative` | Tau Ceti |  |
+| `TauCeti.PDE.finrank_ker_flip_energyFormH1L0_eq_of_garding` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FredholmAlternative.lean`, line 357 | `cor:dirichlet-fredholm-alternative` | Tau Ceti |  |
+| `TauCeti.PDE.finrank_ker_flip_energyFormH1LVanishingOn_eq_of_garding` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FredholmAlternative/Mixed.lean`, line 209 | `thm:elliptic-fredholm-alternative` | Tau Ceti |  |
+| `TauCeti.PDE.finrank_ker_mixedOperator_laplacian_empty` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Neumann/Multiplicity.lean`, line 96 | `prop:neumann-kernel` | Tau Ceti |  |
+| `TauCeti.PDE.forall_energyFormH1_drift_eq_zero_iff_exists_value_ae_eq_intervalDomain` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FredholmAlternative/ConstantDrift.lean`, line 395 | `ex:adjoint-kernel-interval` | Tau Ceti |  |
+| `TauCeti.PDE.forall_energyFormH1_drift_flip_eq_zero_iff_exists_value_ae_eq_intervalDomain` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FredholmAlternative/ConstantDrift.lean`, line 413 | `ex:adjoint-kernel-interval` | Tau Ceti |  |
+| `TauCeti.PDE.forall_energyFormH1_eq_zero_iff_exists_value_ae_eq_intervalDomain` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FredholmAlternative/Interval.lean`, line 193 | `ex:resonance-interval` | Tau Ceti |  |
+| `TauCeti.PDE.forall_energyFormH1_one_zero_zero_eq_zero_iff_exists_isLocallyConstant` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Neumann/Kernel.lean`, line 63 | `prop:neumann-kernel` | Tau Ceti |  |
+| `TauCeti.PDE.forall_energyFormH1_toEuclideanLin_add_transpose_eq_zero_iff` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FredholmAlternative/ConstantDrift.lean`, line 282 | `prop:constant-drift` | Tau Ceti |  |
+| `TauCeti.PDE.forall_energyFormH1_toEuclideanLin_add_transpose_flip_eq_zero_iff` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FredholmAlternative/ConstantDrift.lean`, line 301 | `prop:constant-drift` | Tau Ceti |  |
+| `TauCeti.PDE.forall_existsUnique_forall_energyFormH1_eq_iff_intervalDomain` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FredholmAlternative/Interval.lean`, line 350 | `ex:resonance-interval` | Tau Ceti |  |
+| `TauCeti.PDE.forall_inner_gradient_eq_iff_of_isLeast_neumannEigenvalue_pos` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Neumann/SecondEigenvalue.lean`, line 206 | `thm:neumann-second-eigenvalue` | Tau Ceti |  |
+| `TauCeti.PDE.forall_setIntegral_gradient_mul_gradient_eq_iff_Ioo` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Neumann/Interval.lean`, line 124 | `ex:neumann-interval` | Tau Ceti |  |
+| `TauCeti.PDE.forall_setIntegral_gradient_mul_gradient_eq_sub_iff_Ioo_zero_one` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Neumann/Interval.lean`, line 184 | `ex:neumann-interval` | Tau Ceti |  |
 | `TauCeti.PDE.harmonicOnNhd_slitSolution_slitUnitDisc` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Regularity/SlitDisc.lean`, line 183 | `ex:reentrant-corner` | Tau Ceti |  |
 | `TauCeti.PDE.image_gradient_ballTorsionFunction_ball` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MaximumPrinciple/AleksandrovBakelmanPucci/Ball.lean`, line 93 | `ex:abp-ball` | Tau Ceti |  |
 | `TauCeti.PDE.isCompactOperator_dirichletSolutionOperator` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Spectrum/Basic.lean`, line 185 | `cor:poisson-equation` | Tau Ceti |  |
+| `TauCeti.PDE.isLeast_neumannEigenvalue_pos_intervalDomain` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Spectrum/Interval/Basic.lean`, line 915 | `ex:neumann-eigenvalues-interval` | Tau Ceti |  |
+| `TauCeti.PDE.isLeast_rayleigh_meanZero_intervalDomain` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Spectrum/Interval/Basic.lean`, line 937 | `ex:neumann-eigenvalues-interval` | Tau Ceti |  |
+| `TauCeti.PDE.isMinOn_iff_mixedSolutionL_eq` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MixedProblem.lean`, line 386 | `thm:mixed-dirichlet-principle` | Tau Ceti |  |
+| `TauCeti.PDE.isWeakSolutionDirichlet_iff_exists_value_ae_eq_intervalDomain_of_ae_eq_sin` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FredholmAlternative/Interval.lean`, line 469 | `ex:resonance-interval` | Tau Ceti |  |
 | `TauCeti.PDE.isWeakSolutionDirichlet_iff_forall_testFunction` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/DirichletProblem.lean`, line 410 | `prop:weak-classical-solutions` | Tau Ceti |  |
+| `TauCeti.PDE.isWeakSolutionDirichlet_neg_one_iff_intervalDomain_zero_pi_of_ae_eq_sin_two_mul` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FredholmAlternative/Interval.lean`, line 565 | `ex:resonance-interval` | Tau Ceti |  |
 | `TauCeti.PDE.isWeakSolutionDirichlet_one_zero_zero_iff_forall_neg_setIntegral_laplacian_mul_eq` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/WeakLaplacian.lean`, line 118 | `prop:weak-classical-solutions` | Tau Ceti |  |
 | `TauCeti.PDE.laplacian_ballTorsionFunction` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/TorsionFunction/Ball.lean`, line 136 | `ex:torsion-function-ball` | Tau Ceti |  |
 | `TauCeti.PDE.le_add_mul_eLpNorm_negPart_div_det_rpow` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MaximumPrinciple/AleksandrovBakelmanPucci/Basic.lean`, line 304 | `thm:abp-estimate` | Tau Ceti |  |
@@ -11451,16 +11504,25 @@ group.
 | `TauCeti.PDE.le_of_traceCLM_comp_iteratedGradient_add_mul_nonneg_le_frontier_of_wkpLoc` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MaximumPrinciple/AleksandrovBakelmanPucci/Trace.lean`, line 299 | `cor:strong-solutions-comparison` | Tau Ceti |  |
 | `TauCeti.PDE.measurableSet_upperContactSet` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MaximumPrinciple/ContactSet.lean`, line 264 | `prop:upper-contact-set` | Tau Ceti |  |
 | `TauCeti.PDE.mem_upperContactSet_iff_gradient` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MaximumPrinciple/ContactSet.lean`, line 257 | `prop:upper-contact-set` | Tau Ceti |  |
+| `TauCeti.PDE.mem_w1pVanishingOnSubmodule_and_forall_setIntegral_eq_iff_Ioo_zero_one` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MixedProblem/Interval.lean`, line 152 | `ex:mixed-interval` | Tau Ceti |  |
+| `TauCeti.PDE.mem_w1pVanishingOnSubmodule_and_forall_setIntegral_gradient_mul_gradient_eq_iff_Ioo` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MixedProblem/Interval.lean`, line 81 | `ex:mixed-interval` | Tau Ceti |  |
 | `TauCeti.PDE.meyersCoefficient` | Tau Ceti | def | `TauCeti/Analysis/PDE/Regularity/Meyers/Example.lean`, line 157 | `ex:hopf-lemma-divergence-form` | Tau Ceti |  |
 | `TauCeti.PDE.meyersSolution` | Tau Ceti | def | `TauCeti/Analysis/PDE/Regularity/Meyers/Example.lean`, line 376 | `ex:hopf-lemma-divergence-form` | Tau Ceti |  |
+| `TauCeti.PDE.mixedForcingL` | Tau Ceti | def | `TauCeti/Analysis/PDE/MixedProblem.lean`, line 729 | `def:mixed-problem` | Tau Ceti |  |
 | `TauCeti.PDE.mul_exp_le_sum_mul_fderiv_fderiv_add_fderiv_exp_inner` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MaximumPrinciple/NonDivergence/Basic.lean`, line 237 | `lem:exponential-barrier` | Tau Ceti |  |
+| `TauCeti.PDE.norm_mixedSolutionL_sub_le` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MixedProblem.lean`, line 424 | `thm:mixed-problem` | Tau Ceti |  |
 | `TauCeti.PDE.norm_sub_le_of_sub_mem_w1p0Submodule_of_forall_energyFormH1_eq` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/DirichletProblem.lean`, line 817 | `thm:dirichlet-problem` | Tau Ceti |  |
+| `TauCeti.PDE.not_exists_forall_setIntegral_gradient_mul_gradient_eq_Ioo_zero_one` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Neumann/Interval.lean`, line 170 | `ex:neumann-interval` | Tau Ceti |  |
+| `TauCeti.PDE.not_exists_isWeakSolutionDirichlet_neg_one_intervalDomain_zero_pi_of_ae_eq_one` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FredholmAlternative/Interval.lean`, line 530 | `ex:resonance-interval` | Tau Ceti |  |
 | `TauCeti.PDE.not_exists_wkp_two_value_ae_eq_jumpSolution` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Regularity/JumpCoefficient.lean`, line 459 | `ex:transmission-no-second-derivatives` | Tau Ceti |  |
+| `TauCeti.PDE.not_isCoercive_energyFormH1L0_intervalDomain_of_le` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FredholmAlternative/Interval.lean`, line 370 | `ex:resonance-interval` | Tau Ceti |  |
 | `TauCeti.PDE.not_isCoercive_energyFormH1L0_top` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/EnergyForm/Poincare.lean`, line 134 | `ex:dirichlet-form-whole-space` | Tau Ceti |  |
+| `TauCeti.PDE.not_isWeakSolutionDirichlet_one_zero_zero_of_integral_ne_zero` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FredholmAlternative/WholeSpace.lean`, line 166 | `thm:poisson-whole-space-solvability` | Tau Ceti |  |
 | `TauCeti.PDE.pos_of_hasDerivWithinAt_of_mul_le_sum_mul_fderiv_fderiv_add_fderiv` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MaximumPrinciple/HopfLemma.lean`, line 503 | `thm:hopf-lemma` | Tau Ceti |  |
 | `TauCeti.PDE.pullbackDensity` | Tau Ceti | def | `TauCeti/Analysis/PDE/EnergyForm/ChangeOfVariables.lean`, line 191 | `lem:elliptic-change-of-variables` | Tau Ceti |  |
 | `TauCeti.PDE.pullbackDrift` | Tau Ceti | def | `TauCeti/Analysis/PDE/EnergyForm/ChangeOfVariables.lean`, line 182 | `lem:elliptic-change-of-variables` | Tau Ceti |  |
 | `TauCeti.PDE.pullbackPrincipal` | Tau Ceti | def | `TauCeti/Analysis/PDE/EnergyForm/ChangeOfVariables.lean`, line 173 | `lem:elliptic-change-of-variables` | Tau Ceti |  |
+| `TauCeti.PDE.setOf_sub_mem_w1pVanishingOnSubmodule_forall_energyFormH1_eq_eq_vadd` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FredholmAlternative/Mixed.lean`, line 125 | `thm:elliptic-fredholm-alternative` | Tau Ceti |  |
 | `TauCeti.PDE.slitSolution` | Tau Ceti | def | `TauCeti/Analysis/PDE/Regularity/SlitDisc.lean`, line 84 | `ex:reentrant-corner` | Tau Ceti |  |
 | `TauCeti.PDE.sum_mul_fderiv_fderiv_nonpos_of_isLocalMax` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MaximumPrinciple/NonDivergence/Basic.lean`, line 213 | `lem:second-derivatives-maximum` | Tau Ceti |  |
 | `TauCeti.PDE.tendsto_meyersSolution_smul_single_zero_div` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/MaximumPrinciple/HalfDisk.lean`, line 78 | `ex:hopf-lemma-divergence-form` | Tau Ceti |  |
