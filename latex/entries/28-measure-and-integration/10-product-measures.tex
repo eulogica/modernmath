@@ -53,7 +53,7 @@ contains all measurable functions.
 \end{proof}
 
 \begin{definition}[Product of two measures]\label{def:product-measure}
-\uses{lem:measures-of-sections, def:measure}
+\uses{lem:measures-of-sections, def:measure, def:s-finite-measure}
 \source{\cite[Theorem~5.1.4]{Cohn2013}; \cite[Theorem~1.29]{Kallenberg2021}}
 Let $\mu$ be a measure on $X$, and let $\nu$ be an s-finite measure on $Y$. The \emph{product measure} $\mu\otimes\nu$ is the measure on
 $X\times Y$ with
@@ -326,7 +326,7 @@ $\int_0^tps^{p-1}\,ds=t^p$.
 \subsection{Continuous functions and counterexamples}\label{sec:pm-continuous-functions}
 
 \begin{theorem}[Fubini's theorem for continuous functions with compact support]\label{thm:fubini-compact-support}
-\uses{def:integrable-function, def:borel-sets, def:compact-space, def:hausdorff-space}
+\uses{def:integrable-function, def:borel-sets, def:compact-space, def:hausdorff-space, def:product-topology}
 \source{\cite[Proposition~7.6.4]{Cohn2013}}
 Let $X$ and $Y$ be Hausdorff spaces, let $\mu$ and $\nu$ be measures on their Borel sets that are finite on compact sets, and let
 $f\colon X\times Y\to\mathbb{K}$ be a continuous function that vanishes outside a compact set. Then
@@ -337,7 +337,8 @@ The measures $\mu$ and $\nu$ are not assumed to be s-finite, and $f$ is not assu
 \end{theorem}
 
 \begin{proof}
-\uses{thm:fubini, prop:rules-for-integrable-functions, prop:operations-on-measurable-functions}
+\uses{thm:fubini, prop:rules-for-integrable-functions, prop:operations-on-measurable-functions, prop:compact-sets, prop:compact-sets-r1,
+  thm:tychonoff}
 The projections of the compact set are compact sets $K\subseteq X$ and $L\subseteq Y$, and $f$ vanishes outside $K\times L$. These sets
 are closed, and hence Borel sets. Let $\varepsilon>0$. Every point of $K\times L$ has a neighbourhood $U\times V$ with open sets $U$ and
 $V$ on which any two values of $f$ differ by less than $\varepsilon$. Finitely many of these sets, $U_1\times V_1,\dots,U_n\times V_n$,

@@ -165,7 +165,7 @@ $\int F_k\,d\mu=\int f_k\,d(\mu\otimes\nu)\to\int f\,d(\mu\otimes\nu)$.
 \end{proof}
 
 \begin{proposition}[Means over small sets]\label{prop:means-over-small-sets}
-\uses{def:bochner-integral}
+\uses{def:bochner-integral, def:neighbourhood, def:continuous-map}
 Let $S$ be a topological space whose open sets are in $\mathcal{S}$, and let $s_0\in S$ be a point that has a neighbourhood of finite
 measure. Let $f\colon S\to X$ be strongly measurable and continuous at $s_0$. For every $\varepsilon>0$ there is a neighbourhood $U$ of
 $s_0$ such that $f$ is Bochner integrable on every measurable set $A\subseteq U$, and
@@ -184,7 +184,7 @@ $\int_A(f-f(s_0))\,d\mu$ is at most $\varepsilon\mu(A)$. The second claim follow
 \end{proof}
 
 \begin{proposition}[Integrals of functions with values in a space of continuous functions]\label{prop:integrals-in-spaces-of-continuous-functions}
-\uses{def:bochner-integral, def:compact-space}
+\uses{def:bochner-integral, def:compact-space, def:countability-axioms, def:product-topology}
 Let $K$ be a compact space, let $C(K;X)$ be the Banach space of the continuous functions $K\to X$ with the norm
 $\|u\|=\sup_{y\in K}\|u(y)\|$, and let $f\colon S\times K\to X$ be a function such that $F(s)=f(s,\cdot)$ is in $C(K;X)$ for every
 $s\in S$.

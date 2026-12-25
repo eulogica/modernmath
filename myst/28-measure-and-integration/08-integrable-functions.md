@@ -224,9 +224,10 @@ $x\mapsto F(x,t)$ is measurable for every $t\in T$. Let $g\colon X\to[0,\infty)$
 $F(\cdot,t_n)$ are dominated by $g$, and they converge to $F(\cdot,t_0)$ almost everywhere, so that the dominated convergence theorem
 applies.
 
-(2) Let $N$ be a null set such that the hypothesis on $F(x,\cdot)$ holds for every $x\in X\setminus N$. For these $x$ the mean value
-inequality on the convex set $T$ gives $|F(x,t)-F(x,s)|\leq|t-s|g(x)$ for all $s,t\in T$. With $s=t_0$ we see that $F(\cdot,t)$ is
-integrable for every $t\in T$. Now let $t\in T$, and let $t_n\to t$ be a sequence in $T\setminus\{t\}$. The functions
+(2) Let $N$ be a null set such that the hypothesis on $F(x,\cdot)$ holds for every $x\in X\setminus N$. Let $x\in X\setminus N$ and
+$s,t\in T$. By the mean value inequality ({prf:ref}`thm-mean-value-inequality`(2)) for the function $r\mapsto F(x,s+r(t-s))$ on $[0,1]$
+we have $|F(x,t)-F(x,s)|\leq|t-s|g(x)$. With $s=t_0$ we see that $F(\cdot,t)$ is integrable for every $t\in T$. Now let $t\in T$, and let
+$t_n\to t$ be a sequence in $T\setminus\{t\}$. The functions
 
 $$
 D_n(x)=\frac{F(x,t_n)-F(x,t)}{t_n-t}

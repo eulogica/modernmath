@@ -205,7 +205,7 @@ Theorem~\ref{thm:fatou} for the functions $f_n=1_{A_n}$, with $g=1_B$ for a set 
 \subsection{Integrals that depend on a parameter}\label{sec:if-parameters}
 
 \begin{theorem}[Continuity and differentiation under the integral sign]\label{thm:integrals-with-parameter}
-\uses{def:integrable-function}
+\uses{def:integrable-function, def:continuous-map, def:derivative, def:holomorphic-function}
 \source{\cite[Example~2.4.6]{Cohn2013}; \cite[Theorem~16.8]{Billingsley1995}}
 Let $(X,\mathcal{A},\mu)$ be a measure space, let $T$ be a metric space, and let $F\colon X\times T\to\mathbb{K}$ be a function such that
 $x\mapsto F(x,t)$ is measurable for every $t\in T$. Let $g\colon X\to[0,\infty)$ be integrable, and let $t_0\in T$.
@@ -224,14 +224,15 @@ $x\mapsto F(x,t)$ is measurable for every $t\in T$. Let $g\colon X\to[0,\infty)$
 \end{theorem}
 
 \begin{proof}
-\uses{thm:dominated-convergence, prop:rules-for-integrable-functions}
+\uses{thm:dominated-convergence, prop:rules-for-integrable-functions, thm:mean-value-inequality}
 (1) It is enough to show that $\int F(x,t_n)\,d\mu(x)\to\int F(x,t_0)\,d\mu(x)$ for every sequence $t_n\to t_0$ in $T$. The functions
 $F(\cdot,t_n)$ are dominated by $g$, and they converge to $F(\cdot,t_0)$ almost everywhere, so that the dominated convergence theorem
 applies.
 
-(2) Let $N$ be a null set such that the hypothesis on $F(x,\cdot)$ holds for every $x\in X\setminus N$. For these $x$ the mean value
-inequality on the convex set $T$ gives $|F(x,t)-F(x,s)|\leq|t-s|g(x)$ for all $s,t\in T$. With $s=t_0$ we see that $F(\cdot,t)$ is
-integrable for every $t\in T$. Now let $t\in T$, and let $t_n\to t$ be a sequence in $T\setminus\{t\}$. The functions
+(2) Let $N$ be a null set such that the hypothesis on $F(x,\cdot)$ holds for every $x\in X\setminus N$. Let $x\in X\setminus N$ and
+$s,t\in T$. By the mean value inequality (Theorem~\ref{thm:mean-value-inequality}(2)) for the function $r\mapsto F(x,s+r(t-s))$ on $[0,1]$
+we have $|F(x,t)-F(x,s)|\leq|t-s|g(x)$. With $s=t_0$ we see that $F(\cdot,t)$ is integrable for every $t\in T$. Now let $t\in T$, and let
+$t_n\to t$ be a sequence in $T\setminus\{t\}$. The functions
 \[
 D_n(x)=\frac{F(x,t_n)-F(x,t)}{t_n-t}
 \]
@@ -249,7 +250,7 @@ $f\colon X\to\mathbb{K}$ be integrable on $A$. The \emph{mean value} of $f$ on $
 \end{definition}
 
 \begin{proposition}[Properties of mean values]\label{prop:mean-values}
-\uses{def:mean-value}
+\uses{def:mean-value, def:connected-space, def:relative-continuity}
 Let $A$ be a measurable set with $0<\mu(A)<\infty$ in a measure space $(X,\mathcal{A},\mu)$, let $f\colon X\to\mathbb{K}$ be integrable on
 $A$, and let $m$ be the mean value of $f$ on $A$.
 \begin{enumerate}
@@ -264,7 +265,7 @@ $A$, and let $m$ be the mean value of $f$ on $A$.
 \end{proposition}
 
 \begin{proof}
-\uses{prop:rules-for-integrable-functions, cor:integration-of-series, def:connected-space}
+\uses{prop:rules-for-integrable-functions, cor:integration-of-series}
 (1) By linearity $\int_A(f-c)\,d\mu=\mu(A)(m-c)$. The second claim is $\int_Af\,d\mu=\int_{A_1}f\,d\mu+\int_{A_2}f\,d\mu$, divided by
 $\mu(A)$.
 
