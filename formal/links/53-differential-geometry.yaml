@@ -434,7 +434,8 @@ prop:laplace-beltrami-properties:
       The first theorem is the formula for the divergence in item (1), multiplied by
       √G. The formula for Δf is the case X = ∇f. The second theorem expresses Δf by
       the Hessian of f in a chart. The third is item (2), the fourth is item (3),
-      and the last is the inequality in item (4).
+      and the last is the inequality in item (4). That ∇f(p) = 0 at a local maximum
+      is not among these declarations.
     checked: 2026-12-25
 
 prop:green-formula-manifold:
@@ -452,7 +453,8 @@ ex:laplacian-hyperbolic-space:
     match: partial
     note: >-
       The equation for Δ(tᵝ). The half-space is E × (0, ∞) for a real inner product
-      space E, so the dimension of E is n − 1.
+      space E, so the dimension of E is n − 1. The general formula for Δf and the
+      value of Δ(log t) are not among these declarations.
     checked: 2026-12-25
 
 prop:conformal-change-surface:
@@ -473,7 +475,9 @@ lem:poisson-equation-manifold:
     match: partial
     note: >-
       The existence of the solutions in item (1) and in item (2). The second theorem
-      gives a solution with the integral zero.
+      gives a solution with the integral zero. The uniqueness in item (1), that the
+      integral of f is zero if there is a solution, and the form of all solutions in
+      item (2) are not among these declarations.
     checked: 2026-12-25
 
 lem:semilinear-comparison:
