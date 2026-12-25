@@ -15,7 +15,7 @@ This page contains:
 \subsection{Strongly measurable functions}
 
 \begin{definition}[Strongly and weakly measurable functions]\label{def:strongly-measurable}
-\origin{\cite[Definition~II.1.1, p.~41]{DiestelUhl1977} (for finite measures); \cite[Section~2]{HancheOlsenHolden2024}}
+\origin{\cite[Section~2, I, p.~263]{Bochner1933} (strong measurability, for Lebesgue measure); \cite[Definition~II.1.1, p.~41]{DiestelUhl1977} (for finite measures); \cite[Section~2]{HancheOlsenHolden2024}}
 A function $g\colon S\to X$ is \emph{simple} if there are $x_1,\dots,x_m\in X$ and sets $A_1,\dots,A_m\in\mathcal{S}$ of finite measure with $g=\sum_{i=1}^m1_{A_i}x_i$. Let $f\colon S\to X$ be a function.
 \begin{enumerate}
 \item $f$ is \emph{strongly measurable} if there is a sequence $(g_k)$ of simple functions such that $g_k(s)\to f(s)$ for almost every $s\in S$.
@@ -55,7 +55,7 @@ If $X$ is separable, the strongly measurable functions are therefore the same as
 
 \begin{proposition}[Operations with strongly measurable functions]\label{prop:strongly-measurable-operations}
 \uses{def:strongly-measurable}
-\source{\cite[p.~41, and Corollary~II.2.7, p.~48]{DiestelUhl1977} (items (1) and (4) for finite measures and $D=X^*$)}
+\source{\cite[Section~2, V, p.~264]{Bochner1933} (item (1) for Lebesgue measure); \cite[p.~41, and Corollary~II.2.7, p.~48]{DiestelUhl1977} (items (1) and (4) for finite measures and $D=X^*$)}
 \begin{enumerate}
 \item If $f_1,f_2,\dots$ are strongly measurable functions $S\to X$ and $f_k(s)\to f(s)$ for almost every $s\in S$, then $f$ is strongly measurable.
 \item Let $f\colon S\to X$ and $g\colon S\to Y$ be strongly measurable, and let $\Phi\colon X\times Y\to Z$ be continuous. Then $s\mapsto\Phi(f(s),g(s))$ is strongly measurable.
@@ -95,7 +95,7 @@ So the function $\langle x^*,f\rangle$ has bounded variation, and it is measurab
 
 \begin{definition}[Bochner integral]\label{def:bochner-integral}
 \uses{def:strongly-measurable}
-\origin{\cite[Definition~II.2.1, pp.~44--45]{DiestelUhl1977} (for finite measures)}
+\origin{\cite[Section~3, pp.~265--267]{Bochner1933} (for Lebesgue measure, with an equivalent definition); \cite[Definition~II.2.1, pp.~44--45]{DiestelUhl1977} (for finite measures)}
 The integral of a simple function $g=\sum_{i=1}^m1_{A_i}x_i$ is $\int_Sg\,d\mu=\sum_{i=1}^m\mu(A_i)\,x_i\in X$. A strongly measurable function $f\colon S\to X$ is \emph{Bochner integrable} if there is a sequence $(g_k)$ of simple functions with
 \[
 \int_S\|f-g_k\|\,d\mu\to0,\qquad\text{and then}\qquad\int_Sf\,d\mu=\lim_{k\to\infty}\int_Sg_k\,d\mu
@@ -107,7 +107,7 @@ The next theorem shows that the integral of a simple function does not depend on
 
 \begin{theorem}[Bochner integrable functions]\label{thm:bochner-integrability}
 \uses{def:bochner-integral}
-\origin{\cite[Theorem~II.2.2, p.~45, and Theorem~II.2.4(ii), p.~46]{DiestelUhl1977} (for finite measures)}
+\origin{\cite[Section~3, I, p.~265]{Bochner1933} (for Lebesgue measure; there the condition in item (2) is the definition of an integrable function); \cite[Theorem~II.2.2, p.~45, and Theorem~II.2.4(ii), p.~46]{DiestelUhl1977} (for finite measures)}
 \begin{enumerate}
 \item The Bochner integral is well defined. The Bochner integrable functions $S\to X$ form a vector space, and the integral is linear on it.
 \item A strongly measurable function $f\colon S\to X$ is Bochner integrable if and only if $\int_S\|f\|\,d\mu<\infty$. In this case
@@ -136,7 +136,7 @@ Conversely let $f$ be strongly measurable with $\int_S\|f\|\,d\mu<\infty$. By Th
 
 \begin{proposition}[Properties of the Bochner integral]\label{prop:bochner-integral-properties}
 \uses{def:bochner-integral}
-\origin{\cite[Theorems~II.2.3 and~II.2.4, Corollaries~II.2.5 and~II.2.8, pp.~45--49]{DiestelUhl1977} (items (2) to (5), for finite measures)}
+\origin{\cite[Section~3, I, p.~265, and Section~5, II, p.~270]{Bochner1933} (the convergence of the integrals in item (2), and items (4) and (5), for Lebesgue measure); \cite[Theorems~II.2.3 and~II.2.4, Corollaries~II.2.5 and~II.2.8, pp.~45--49]{DiestelUhl1977} (items (2) to (5), for finite measures)}
 Let $f\colon S\to X$ be Bochner integrable.
 \begin{enumerate}
 \item If $T\colon X\to Y$ is a bounded operator, then $Tf$ is Bochner integrable, and $\int_STf\,d\mu=T\int_Sf\,d\mu$. In particular $\langle x^*,\int_Sf\,d\mu\rangle=\int_S\langle x^*,f\rangle\,d\mu$ for all $x^*\in X^*$, and $\int_Sf\,d\mu$ is the only element of $X$ with this property.
@@ -180,7 +180,7 @@ If it does not, then by Theorem~\ref{thm:separation}(2) there are a functional $
 
 \begin{definition}[Lebesgue spaces of functions with values in a Banach space]\label{def:bochner-lp}
 \uses{def:strongly-measurable, thm:lp-spaces}
-\origin{\cite[pp.~49--50]{DiestelUhl1977} (for finite measures); \cite[Section~2]{HancheOlsenHolden2024} (for $p<\infty$)}
+\origin{\cite[Section~6, V, p.~273]{Bochner1933} (for functions on $\mathbb{R}^n$ and $p<\infty$); \cite[pp.~49--50]{DiestelUhl1977} (for finite measures); \cite[Section~2]{HancheOlsenHolden2024} (for $p<\infty$)}
 Let $1\le p\le\infty$. The space $L^p(\mu;X)$ consists of the strongly measurable functions $f\colon S\to X$ for which $s\mapsto\|f(s)\|$ belongs to $L^p(\mu)$, with the norm $\|f\|_p=\bigl\|\,\|f(\cdot)\|\,\bigr\|_{L^p(\mu)}$. For an open set $\Omega\subseteq\mathbb{R}^n$ with Lebesgue measure we write $L^p(\Omega;X)$, and $L^p(a,b;X)$ for $\Omega=(a,b)$. A strongly measurable function $f\colon\Omega\to X$ is \emph{locally integrable} if $1_Kf\in L^1(\Omega;X)$ for every compact set $K\subseteq\Omega$.
 \end{definition}
 
@@ -188,7 +188,7 @@ By Theorem~\ref{thm:bochner-integrability} the elements of $L^1(\mu;X)$ are the 
 
 \begin{theorem}[Properties of the spaces $L^p(\mu;X)$]\label{thm:bochner-lp}
 \uses{def:bochner-lp, def:bochner-integral}
-\origin{\cite[pp.~49--50]{DiestelUhl1977} (item (1), for finite measures); \cite[Section~2]{HancheOlsenHolden2024} (item (1) for $p<\infty$, and the density of the simple functions for $p=1$)}
+\origin{\cite[Section~6, I, IV, and V, pp.~272--273]{Bochner1933} (for functions on $\mathbb{R}^n$: the completeness for $p<\infty$, and the density of the simple functions for $p=1$); \cite[pp.~49--50]{DiestelUhl1977} (item (1), for finite measures); \cite[Section~2]{HancheOlsenHolden2024} (item (1) for $p<\infty$, and the density of the simple functions for $p=1$)}
 Let $1\le p\le\infty$.
 \begin{enumerate}
 \item $L^p(\mu;X)$ is a Banach space. Every convergent sequence in it has a subsequence that converges almost everywhere to the same limit.
@@ -227,7 +227,7 @@ For a locally integrable function $f\colon\mathbb{R}^n\to X$ and $\varepsilon>0$
 
 \begin{proposition}[Translations and mollification]\label{prop:bochner-mollification}
 \uses{def:bochner-lp, def:bochner-integral}
-\source{\cite[Section~2]{HancheOlsenHolden2024} (the continuity of translations, without proof); \cite[Section~2]{ArendtKreuter2018} (the uniqueness of weak derivatives, which rests on item (3), without proof)}
+\source{\cite[Section~6, III, p.~272]{Bochner1933} (the continuity of translations for $p=1$); \cite[Section~2]{HancheOlsenHolden2024} (the continuity of translations, without proof); \cite[Section~2]{ArendtKreuter2018} (the uniqueness of weak derivatives, which rests on item (3), without proof)}
 Let $1\le p\le\infty$ and $f\in L^p(\mathbb{R}^n;X)$.
 \begin{enumerate}
 \item The function $\varrho_\varepsilon*f\colon\mathbb{R}^n\to X$ is infinitely differentiable, $\partial_i(\varrho_\varepsilon*f)=(\partial_i\varrho_\varepsilon)*f$ for all $i$, and $\|\varrho_\varepsilon*f\|_p\le\|f\|_p$.
@@ -255,7 +255,7 @@ So $\partial_i(\psi*f)=(\partial_i\psi)*f$. Since $\partial_i\psi$ is a test fun
 
 \begin{theorem}[Lebesgue differentiation theorem]\label{thm:bochner-lebesgue-points}
 \uses{def:bochner-lp}
-\origin{\cite[Theorem~II.2.9, p.~49]{DiestelUhl1977} (for functions on $[0,1]$ and one-sided intervals)}
+\origin{\cite[Section~5, I and V, pp.~269--272]{Bochner1933} (the convergence of the means over cubes, and the theorem for functions on an interval); \cite[Theorem~II.2.9, p.~49]{DiestelUhl1977} (for functions on $[0,1]$ and one-sided intervals)}
 Let $\Omega\subseteq\mathbb{R}^n$ be open, and let $f\colon\Omega\to X$ be locally integrable. For almost every $x\in\Omega$ we have
 \[
 \lim_{r\to0}\frac1{|B_r(x)|}\int_{B_r(x)}\|f(y)-f(x)\|\,dy=0,
@@ -274,7 +274,9 @@ Let $x\in\Omega$ belong neither to $N$ nor to any $N_j$. As $\|f(y)-f(x)\|\le\|f
 
 \history
 
-Diestel and Uhl trace the integral back to two origins, a paper of Bochner and a later one of Dunford, which appeared in 1935 \cite{DiestelUhl1977}. They find the measurability theorem in a paper of Pettis of 1938 and regard it as the most basic theorem on the integral, because most of the other properties follow from those of the Lebesgue integral and from the definition of measurability. For the theorem on closed operators, which they name after Hille, they refer to the book of Hille and Phillips of 1957.
+Bochner introduced the integral in 1933, for functions on subsets of $\mathbb{R}^k$ with values in a complete normed space over the complex numbers \cite{Bochner1933}. He calls a function integrable if it is measurable in the sense of Definition~\ref{def:strongly-measurable} and its norm is integrable, and proves the theorems of dominated convergence, of Fubini, and on the differentiation of the integral. He also defines the classes $L^p$ and shows that they do not have all properties of the classes of real-valued functions: there is a function in $L^2$ with values in $\ell^1$ for which the squares of the norms of the Fourier coefficients have an infinite sum.
+
+Diestel and Uhl name a paper of Dunford of 1935 as a second origin of the integral \cite{DiestelUhl1977}. They find the measurability theorem in a paper of Pettis of 1938 and regard it as the most basic theorem on the integral, because most of the other properties follow from those of the Lebesgue integral and from the definition of measurability. For the theorem on closed operators, which they name after Hille, they refer to the book of Hille and Phillips of 1957.
 
 Diestel and Uhl treat finite measures only \cite{DiestelUhl1977}. Hanche-Olsen and Holden state the measurability theorem for $\sigma$-finite measures and remark that this case follows easily from that of finite measures, which Pettis considered \cite{HancheOlsenHolden2024}. Arendt and Kreuter use the spaces of Bochner integrable functions to define Sobolev spaces of functions with values in a Banach space \cite{ArendtKreuter2018}.
 

@@ -265,12 +265,20 @@ Let $x\in\Omega$ belong neither to $N$ nor to any $N_j$. As $\|f(y)-f(x)\|\le\|f
 
 % history
 
-Diestel and Uhl trace the integral back to two origins, a paper of Bochner and a later one of
-Dunford, which appeared in 1935 {cite:p}`DiestelUhl1977`. They find the measurability theorem in a
-paper of Pettis of 1938 and regard it as the most basic theorem on the integral, because most of
-the other properties follow from those of the Lebesgue integral and from the definition of
-measurability. For the theorem on closed operators, which they name after Hille, they refer to the
-book of Hille and Phillips of 1957.
+Bochner introduced the integral in 1933, for functions on subsets of $\mathbb{R}^k$ with values in
+a complete normed space over the complex numbers {cite:p}`Bochner1933`. He calls a function
+integrable if it is measurable in the sense of {prf:ref}`def-strongly-measurable` and its norm is
+integrable, and proves the theorems of dominated convergence, of Fubini, and on the
+differentiation of the integral. He also defines the classes $L^p$ and shows that they do not have
+all properties of the classes of real-valued functions: there is a function in $L^2$ with values
+in $\ell^1$ for which the squares of the norms of the Fourier coefficients have an infinite sum.
+
+Diestel and Uhl name a paper of Dunford of 1935 as a second origin of the integral
+{cite:p}`DiestelUhl1977`. They find the measurability theorem in a paper of Pettis of 1938 and
+regard it as the most basic theorem on the integral, because most of the other properties follow
+from those of the Lebesgue integral and from the definition of measurability. For the theorem on
+closed operators, which they name after Hille, they refer to the book of Hille and Phillips of
+1957.
 
 Diestel and Uhl treat finite measures only {cite:p}`DiestelUhl1977`. Hanche-Olsen and Holden state
 the measurability theorem for $\sigma$-finite measures and remark that this case follows easily
