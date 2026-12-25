@@ -24,7 +24,7 @@ coinduced topology of a single map (Definition~\ref{def:induced-coinduced}).
 
 \begin{definition}[Continuity at a point, continuous map]\label{def:continuous-map}
 \uses{def:neighbourhood, def:filter-convergence}
-\source{\cite[Chapter~I, \S2, no.~1, Definition~1]{Bourbaki1989};
+\origin{\cite[Chapter~I, \S2, no.~1, Definition~1]{Bourbaki1989};
   \cite[Chapter~I, \S7, no.~4, Proposition~9]{Bourbaki1989};
   \cite[Chapter~I, \S2, no.~1, Definition~2]{Bourbaki1989}}
 Let $X$ and $Y$ be topological spaces, $f\colon X\to Y$ a map, and $x\in X$. The map $f$
@@ -37,7 +37,7 @@ tends to $f(x)$ as $x'$ tends along $\mathcal{N}(x)$. The map $f$ is
 
 \begin{proposition}[Continuity at a point]\label{prop:continuity-at-point}
 \uses{def:continuous-map, prop:closure, prop:filter-convergence, prop:map-limits, lem:ultrafilter-lemma}
-\source{\cite[Chapter~I, \S2, no.~1]{Bourbaki1989};
+\origin{\cite[Chapter~I, \S2, no.~1]{Bourbaki1989};
   \cite[Chapter~I, \S2, no.~1, Proposition~1]{Bourbaki1989};
   \cite[Chapter~I, \S7, no.~4, Corollary~1 to Proposition~9]{Bourbaki1989};
   \cite[Chapter~I, \S7, no.~4, Corollary~2 to Proposition~9]{Bourbaki1989}}
@@ -79,7 +79,7 @@ $(f\circ g)^{-1}(W)=g^{-1}(f^{-1}(W))\in\mathcal{F}$.
 
 \begin{theorem}[Criteria for continuity]\label{thm:continuity-criteria}
 \uses{def:continuous-map, prop:continuity-at-point, prop:closure}
-\source{\cite[Chapter~I, \S2, no.~1, Theorem~1]{Bourbaki1989};
+\origin{\cite[Chapter~I, \S2, no.~1, Theorem~1]{Bourbaki1989};
   \cite[Chapter~I, \S7, no.~4, Corollary~1 to Proposition~9]{Bourbaki1989}}
 Let $X$ and $Y$ be topological spaces and $f\colon X\to Y$ a map. The following are
 equivalent:
@@ -110,7 +110,7 @@ Proposition~\ref{prop:continuity-at-point}.
 
 \begin{proposition}[Composition and examples]\label{prop:continuous-composition}
 \uses{def:continuous-map, thm:continuity-criteria, def:dense}
-\source{\cite[Chapter~I, \S2, no.~1, Proposition~2]{Bourbaki1989};
+\origin{\cite[Chapter~I, \S2, no.~1, Proposition~2]{Bourbaki1989};
   \cite[Chapter~I, \S2, no.~1, Theorem~2]{Bourbaki1989};
   \cite[Chapter~I, \S2, no.~1, Examples]{Bourbaki1989}}
 Let $X$, $Y$, and $Z$ be topological spaces.
@@ -139,7 +139,7 @@ $Y=\overline{f(X)}\subseteq\overline{f(D)}$.
 
 \begin{proposition}[Continuity and the comparison of topologies]\label{prop:continuity-comparison}
 \uses{def:finer-topology, def:continuous-map, thm:continuity-criteria}
-\source{\cite[Chapter~I, \S2, no.~2, Definition~3 and Proposition~3]{Bourbaki1989};
+\origin{\cite[Chapter~I, \S2, no.~2, Definition~3 and Proposition~3]{Bourbaki1989};
   \cite[Chapter~I, \S2, no.~2, Remark~3]{Bourbaki1989};
   \cite[Chapter~I, \S2, no.~1, Examples]{Bourbaki1989}}
 Let $X$ and $Y$ be sets.
@@ -172,7 +172,7 @@ singletons decide continuity.
 
 \begin{definition}[Continuity relative to a set]\label{def:relative-continuity}
 \uses{def:neighbourhood, def:continuous-map}
-\source{\cite[Chapter~I, \S3, no.~1--2]{Bourbaki1989};
+\origin{\cite[Chapter~I, \S3, no.~1--2]{Bourbaki1989};
   \cite[Chapter~I, \S7, no.~5]{Bourbaki1989}}
 Let $X$ and $Y$ be topological spaces, $f\colon X\to Y$ a map, $A\subseteq X$, and
 $x\in X$. The map $f$ is \emph{continuous at $x$ relative to} $A$ if $f$ has limit
@@ -187,7 +187,7 @@ $f$ at $x$ relative to $A$.
 
 \begin{proposition}[Continuity relative to a set]\label{prop:relative-continuity}
 \uses{def:relative-continuity, prop:neighbourhood-axioms, thm:continuity-criteria}
-\source{\cite[Chapter~I, \S3, no.~2]{Bourbaki1989}}
+\origin{\cite[Chapter~I, \S3, no.~2]{Bourbaki1989}}
 Let $X$, $Y$, and $Z$ be topological spaces, $f\colon X\to Y$ a map, $A\subseteq X$, and
 $x\in X$.
 \begin{enumerate}
@@ -233,7 +233,7 @@ B$, $g(f(V\cap A))\subseteq W$.
 
 \begin{proposition}[Pasting continuous maps]\label{prop:pasting}
 \uses{prop:relative-continuity, prop:interior, prop:frontier}
-\source{\cite[Chapter~I, \S3, no.~2, Proposition~4]{Bourbaki1989}}
+\origin{\cite[Chapter~I, \S3, no.~2, Proposition~4]{Bourbaki1989}}
 Let $X$ and $Y$ be topological spaces and $f\colon X\to Y$ a map.
 \begin{enumerate}
 \item Let $(A_i)_{i\in I}$ be a family of subsets of $X$ whose interiors cover $X$. If
@@ -268,7 +268,7 @@ that set, so $k$ is continuous on $\overline{A}$ and $\overline{X\setminus A}$
 
 \begin{definition}[Induced and coinduced topologies, initial and final topologies]\label{def:induced-coinduced}
 \uses{def:topological-space, def:finer-topology, prop:lattice-of-topologies}
-\source{\cite[Chapter~I, \S2, no.~3, Example~1]{Bourbaki1989};
+\origin{\cite[Chapter~I, \S2, no.~3, Example~1]{Bourbaki1989};
   \cite[Chapter~I, \S2, no.~4, Proposition~6]{Bourbaki1989}}
 Let $f\colon X\to Y$ be a map of sets.
 \begin{enumerate}
@@ -291,7 +291,7 @@ Proposition~\ref{prop:lattice-of-topologies}.
 
 \begin{proposition}[Initial topologies]\label{prop:initial-topologies}
 \uses{def:induced-coinduced, thm:continuity-criteria, prop:continuous-composition, prop:lattice-of-topologies, prop:generated-topology}
-\source{\cite[Chapter~I, \S2, no.~3, Example~1]{Bourbaki1989};
+\origin{\cite[Chapter~I, \S2, no.~3, Example~1]{Bourbaki1989};
   \cite[Chapter~I, \S2, no.~3, Proposition~4]{Bourbaki1989}}
 Let $X$ be a set, $(f_i\colon X\to Y_i)_{i\in I}$ a family of maps into topological
 spaces $(Y_i,\mathcal{S}_i)$, and $\mathcal{T}$ the initial topology on $X$.
@@ -335,7 +335,7 @@ $(g\circ f)^{-1}(U)=f^{-1}(g^{-1}(U))$ for every $U\subseteq Z$.
 
 \begin{proposition}[Final topologies]\label{prop:final-topologies}
 \uses{def:induced-coinduced, thm:continuity-criteria, prop:continuous-composition, prop:lattice-of-topologies, prop:initial-topologies}
-\source{\cite[Chapter~I, \S2, no.~4, Proposition~6 and its Corollary]{Bourbaki1989};
+\origin{\cite[Chapter~I, \S2, no.~4, Proposition~6 and its Corollary]{Bourbaki1989};
   \cite[Chapter~I, \S2, no.~4, Proposition~6]{Bourbaki1989}}
 Let $X$ be a set, $(f_i\colon Y_i\to X)_{i\in I}$ a family of maps from topological
 spaces $(Y_i,\mathcal{T}_i)$, and $\mathcal{T}$ the final topology on $X$.

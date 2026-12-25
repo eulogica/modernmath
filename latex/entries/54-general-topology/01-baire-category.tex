@@ -34,7 +34,7 @@ homeomorphism onto an open subspace of $Y$.
 \subsection{\texorpdfstring{$G_\delta$}{G-delta} sets}\label{sec:gdelta-sets}
 
 \begin{definition}[$G_\delta$ set]\label{def:gdelta}
-\source{\cite[Section~1.A]{Kechris1995}}
+\origin{\cite[Section~1.A]{Kechris1995}}
 A subset of a topological space $X$ is a \emph{$G_\delta$ set} if it is the
 intersection of a sequence $(U_n)_{n\in\mathbb{N}}$ of open subsets of $X$. Equivalently, it is the intersection of a
 countable family of open subsets of $X$, where the intersection of the empty
@@ -92,7 +92,7 @@ set, and so is every finite set, by Proposition~\ref{prop:gdelta-operations}~(3)
 
 \begin{proposition}\label{prop:closed-gdelta}
 \uses{def:gdelta}
-\source{\cite[Proposition~3.7]{Kechris1995}}
+\origin{\cite[Proposition~3.7]{Kechris1995}}
 In a metrizable space every closed set is a $G_\delta$ set.
 \end{proposition}
 
@@ -108,7 +108,7 @@ $x\in F$, so $F=\bigcap_nB_n$.
 
 \begin{proposition}\label{prop:continuity-gdelta}
 \uses{def:gdelta}
-\source{\cite[Proposition~3.6]{Kechris1995}}
+\origin{\cite[Proposition~3.6]{Kechris1995}}
 Let $X$ be a topological space, $Y$ a metrizable space, and $f\colon X\to Y$ a map.
 The set of points of $X$ at which $f$ is continuous is a $G_\delta$ set.
 \end{proposition}
@@ -133,7 +133,7 @@ points of continuity is $\bigcap_nA_{1/(n+1)}$.
 \subsection{Nowhere dense, meagre, and comeagre sets}\label{sec:meagre-sets}
 
 \begin{definition}[Nowhere dense set]\label{def:nowhere-dense}
-\source{\cite[Section~8.A]{Kechris1995}}
+\origin{\cite[Section~8.A]{Kechris1995}}
 A subset $A$ of a topological space $X$ is \emph{nowhere dense} if its closure has
 empty interior, $\operatorname{int}(\overline{A})=\emptyset$; equivalently,
 $X\setminus\overline{A}$ is dense.
@@ -141,7 +141,7 @@ $X\setminus\overline{A}$ is dense.
 
 \begin{proposition}\label{prop:nowhere-dense}
 \uses{def:nowhere-dense}
-\source{\cite[Section~8.A]{Kechris1995}}
+\origin{\cite[Section~8.A]{Kechris1995}}
 Let $X$ and $Y$ be topological spaces and $A,B\subseteq X$.
 \begin{enumerate}
 \item The empty set is nowhere dense, a subset of a nowhere dense set is nowhere
@@ -186,7 +186,7 @@ $a\in W\cap A$. Hence $x\in A\cap\operatorname{int}(\overline{A})$, contradictin
 
 \begin{proposition}\label{prop:meagre}
 \uses{def:baire-property, prop:nowhere-dense}
-\source{\cite[Section~8.A]{Kechris1995}}
+\origin{\cite[Section~8.A]{Kechris1995}}
 Let $X$ and $Y$ be topological spaces, with meagre and comeagre sets as in
 Definition~\ref{def:baire-property}.
 \begin{enumerate}
@@ -225,7 +225,7 @@ $N_n$. So $f^{-1}(N_n)$ is nowhere dense by Proposition~\ref{prop:nowhere-dense}
 
 \begin{proposition}\label{prop:comeagre}
 \uses{def:baire-property, def:gdelta, prop:nowhere-dense, prop:meagre}
-\source{\cite[Section~8.A]{Kechris1995}}
+\origin{\cite[Section~8.A]{Kechris1995}}
 Let $X$ be a topological space and $A\subseteq X$.
 \begin{enumerate}
 \item $A$ is comeagre if and only if it contains the intersection of a sequence of
@@ -255,7 +255,7 @@ Proposition~\ref{prop:meagre}~(1) for the complements.
 
 \begin{lemma}\label{lem:locally-closed-boundary}
 \uses{def:locally-closed, prop:nowhere-dense, prop:meagre}
-\source{\cite[proof of Proposition~8.22]{Kechris1995}}
+\origin{\cite[proof of Proposition~8.22]{Kechris1995}}
 Let $X$ be a topological space and $A\subseteq X$ a locally closed set
 (Definition~\ref{def:locally-closed}), the intersection of an open set and a closed set. Then $\overline{A}\setminus A$ is
 closed and nowhere dense; in particular it is meagre, so the symmetric difference
@@ -277,7 +277,7 @@ Proposition~\ref{prop:meagre}~(2).
 \subsection{Baire spaces}\label{sec:baire-spaces}
 
 \begin{definition}[Baire space]\label{def:baire-space}
-\source{\cite[Proposition~8.1 and Definition~8.2]{Kechris1995}}
+\origin{\cite[Proposition~8.1 and Definition~8.2]{Kechris1995}}
 A topological space $X$ is a \emph{Baire space} if the intersection of every
 sequence of dense open subsets of $X$ is dense in $X$.
 \end{definition}
@@ -303,7 +303,7 @@ finitely many of them, which is dense by (1).
 
 \begin{proposition}\label{prop:baire-space-equivalences}
 \uses{def:baire-space, prop:nowhere-dense, prop:meagre, prop:comeagre}
-\source{\cite[Proposition~8.1]{Kechris1995}}
+\origin{\cite[Proposition~8.1]{Kechris1995}}
 For a topological space $X$ the following are equivalent:
 \begin{enumerate}
 \item $X$ is a Baire space;
@@ -359,7 +359,7 @@ Proposition~\ref{prop:gdelta-operations}~(2).
 
 \begin{proposition}\label{prop:baire-comeagre}
 \uses{def:baire-space, prop:comeagre, prop:baire-space-equivalences, def:gdelta}
-\source{\cite[Section~8.B, after Definition~8.5]{Kechris1995}}
+\origin{\cite[Section~8.B, after Definition~8.5]{Kechris1995}}
 Let $X$ be a Baire space.
 \begin{enumerate}
 \item A subset of $X$ is comeagre if and only if it contains a dense $G_\delta$ set.
@@ -406,7 +406,7 @@ nonempty space is nonempty.
 
 \begin{proposition}\label{prop:baire-subspaces}
 \uses{def:baire-space, def:gdelta, lem:finite-dense-open}
-\source{\cite[Proposition~8.3]{Kechris1995}}
+\origin{\cite[Proposition~8.3]{Kechris1995}}
 Let $X$ be a Baire space.
 \begin{enumerate}
 \item If $p\colon Y\to X$ is an open embedding, then $Y$ is a Baire space. In
@@ -448,7 +448,7 @@ $\bigcap_nV_n$.
 
 \begin{theorem}[Second Baire theorem]\label{thm:baire-locally-compact}
 \uses{def:baire-space, def:gdelta, prop:baire-subspaces, def:locally-compact-space}
-\source{\cite[Theorem~8.4]{Kechris1995}}
+\origin{\cite[Theorem~8.4]{Kechris1995}}
 Let $X$ be a Hausdorff space in which every point has a compact neighbourhood (a
 locally compact Hausdorff space, see Definition~\ref{def:locally-compact-space}). Then
 $X$ is a Baire space, and so is every $G_\delta$ subset of $X$.

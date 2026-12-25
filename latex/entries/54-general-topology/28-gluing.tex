@@ -13,7 +13,7 @@ An open cover of a space $X$ is a family of open subsets of $X$ whose union is $
 
 \begin{definition}[Coherent topology]\label{def:coherent-topology}
 \uses{def:topological-space, def:subspace}
-\source{\cite[Problem~9M]{Willard1970}}
+\origin{\cite[Problem~9M]{Willard1970}}
 Let $X$ be a topological space and $\mathcal{S}$ a set of subsets of $X$. The topology of $X$ is
 \emph{coherent with} $\mathcal{S}$ if every set $U\subseteq X$ such that $U\cap S$ is open in the
 subspace $S$ for every $S\in\mathcal{S}$ is open in $X$. Since $U\cap S$ is open in $S$ for every
@@ -23,7 +23,7 @@ $S\in\mathcal{S}$.
 
 \begin{proposition}[Characterisations of coherent topologies]\label{prop:coherent-criteria}
 \uses{def:coherent-topology, def:relative-continuity, def:continuous-map}
-\source{\cite[Problem~9M]{Willard1970}}
+\origin{\cite[Problem~9M]{Willard1970}}
 Let $X$ be a topological space and $\mathcal{S}$ a set of subsets of $X$. The following are
 equivalent:
 \begin{enumerate}
@@ -56,7 +56,7 @@ $S$, so $f$ is continuous on $S$. By (c), $f$ is continuous, and $U=f^{-1}(\{1\}
 
 \begin{proposition}[Sufficient conditions for coherence]\label{prop:coherent-examples}
 \uses{def:coherent-topology, def:neighbourhood, def:sequential-space, def:filter-convergence}
-\source{\cite[Chapter~I, \S3, no.~1, Proposition~3]{Bourbaki1989};
+\origin{\cite[Chapter~I, \S3, no.~1, Proposition~3]{Bourbaki1989};
   \cite[Problem~9M]{Willard1970}}
 Let $X$ be a topological space and $\mathcal{S}$ and $\mathcal{T}$ sets of subsets of $X$.
 \begin{enumerate}
@@ -93,7 +93,7 @@ $x\in F$. Thus $F$ is sequentially closed, and it is closed because $X$ is a seq
 
 \begin{proposition}[Properties local on the target]\label{prop:local-on-the-target}
 \uses{def:subspace, def:locally-closed, def:open-closed-map, def:dense, def:embedding, def:open-closed-embedding, def:homeomorphism, def:continuous-map}
-\source{see also \cite[Chapter~I, \S3, no.~1, Proposition~3]{Bourbaki1989};
+\origin{see also \cite[Chapter~I, \S3, no.~1, Proposition~3]{Bourbaki1989};
   \cite[Chapter~I, \S5, no.~1, Proposition~2]{Bourbaki1989};
   \cite[Chapter~I, \S5, no.~1, Corollary of Proposition~2]{Bourbaki1989}}
 Let $X$ and $Y$ be topological spaces, $f\colon X\to Y$ a map, and $(V_i)_{i\in I}$ a family of open
@@ -143,7 +143,7 @@ embeddings (Proposition~\ref{prop:homeomorphism-criteria}).
 
 \begin{proposition}[Open covers of the source]\label{prop:local-on-the-source}
 \uses{def:subspace, def:open-closed-map, def:topological-basis}
-\source{\cite[Chapter~I, \S3, no.~1, Remark]{Bourbaki1989}}
+\origin{\cite[Chapter~I, \S3, no.~1, Remark]{Bourbaki1989}}
 Let $X$ and $Y$ be topological spaces and $(U_i)_{i\in I}$ a family of open subsets of $X$ whose union
 is $X$.
 \begin{enumerate}
@@ -166,7 +166,7 @@ Proposition~\ref{prop:topological-basis} applies.
 
 \begin{definition}[Gluing data]\label{def:gluing-data}
 \uses{def:topological-space, def:subspace, def:continuous-map}
-\source{\cite[Chapter~I, \S2, no.~5]{Bourbaki1989}}
+\origin{\cite[Chapter~I, \S2, no.~5]{Bourbaki1989}}
 \emph{Gluing data} consist of a family $(X_i)_{i\in I}$ of topological spaces and, for all $i,j\in I$,
 of an open subset $X_{ij}$ of $X_i$ and a continuous map $h_{ij}\colon X_{ij}\to X_{ji}$ of subspaces
 such that
@@ -181,7 +181,7 @@ condition}.
 
 \begin{lemma}[The gluing relation]\label{lem:gluing-relation}
 \uses{def:gluing-data, def:homeomorphism}
-\source{\cite[Chapter~I, \S2, no.~5]{Bourbaki1989}}
+\origin{\cite[Chapter~I, \S2, no.~5]{Bourbaki1989}}
 Let $(X_i)$, $(X_{ij})$, $(h_{ij})$ be gluing data with index set $I$.
 \begin{enumerate}
 \item For all $i,j\in I$, $h_{ij}$ is a homeomorphism of $X_{ij}$ onto $X_{ji}$ with inverse $h_{ji}$.
@@ -203,7 +203,7 @@ indices $j,i,k$, $x\in X_{ik}$ and $h_{ik}(x)=h_{jk}(y)=z$. So $x\sim z$.
 
 \begin{definition}[Glued space]\label{def:glued-space}
 \uses{def:gluing-data, lem:gluing-relation, def:sum-topology, def:quotient-space}
-\source{\cite[Chapter~I, \S2, no.~5]{Bourbaki1989}}
+\origin{\cite[Chapter~I, \S2, no.~5]{Bourbaki1989}}
 Let $(X_i)$, $(X_{ij})$, $(h_{ij})$ be gluing data with index set $I$. The space \emph{obtained by
 gluing} the spaces $X_i$ along the $X_{ij}$ by means of the $h_{ij}$ is the quotient space $X$ of the
 sum $\bigsqcup_{i\in I}X_i$ by the equivalence relation $\sim$ of Lemma~\ref{lem:gluing-relation}. The
@@ -213,7 +213,7 @@ $\varphi_i\colon X_i\to X$.
 
 \begin{theorem}[Gluing along open sets]\label{thm:gluing}
 \uses{def:glued-space, def:gluing-data, def:open-closed-embedding}
-\source{\cite[Chapter~I, \S2, no.~5, Proposition~9]{Bourbaki1989}}
+\origin{\cite[Chapter~I, \S2, no.~5, Proposition~9]{Bourbaki1989}}
 Let $(X_i)$, $(X_{ij})$, $(h_{ij})$ be gluing data with index set $I$, and let $X$ be the space
 obtained by gluing, with the maps $\varphi_i\colon X_i\to X$.
 \begin{enumerate}
