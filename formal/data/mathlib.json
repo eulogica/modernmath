@@ -7078,6 +7078,22 @@
    "start": 210,
    "kind": "theorem"
   },
+  "Complex.affine_of_mapsTo_ball_of_exists_norm_dslope_eq_div'": {
+   "file": "Mathlib/Analysis/Complex/Schwarz.lean",
+   "module": "Mathlib.Analysis.Complex.Schwarz",
+   "line": 334,
+   "end": 340,
+   "start": 325,
+   "kind": "theorem"
+  },
+  "Complex.dist_le_div_mul_dist_of_mapsTo_ball": {
+   "file": "Mathlib/Analysis/Complex/Schwarz.lean",
+   "module": "Mathlib.Analysis.Complex.Schwarz",
+   "line": 189,
+   "end": 195,
+   "start": 184,
+   "kind": "theorem"
+  },
   "Complex.isAddQuotientCoveringMap_exp": {
    "file": "Mathlib/Analysis/Complex/CoveringMap.lean",
    "module": "Mathlib.Analysis.Complex.CoveringMap",
@@ -7142,6 +7158,30 @@
    "line": 903,
    "end": 905,
    "start": 903,
+   "kind": "theorem"
+  },
+  "Complex.norm_deriv_le_div_of_mapsTo_ball": {
+   "file": "Mathlib/Analysis/Complex/Schwarz.lean",
+   "module": "Mathlib.Analysis.Complex.Schwarz",
+   "line": 250,
+   "end": 254,
+   "start": 246,
+   "kind": "theorem"
+  },
+  "Complex.norm_deriv_le_one_of_mapsTo_ball": {
+   "file": "Mathlib/Analysis/Complex/Schwarz.lean",
+   "module": "Mathlib.Analysis.Complex.Schwarz",
+   "line": 261,
+   "end": 263,
+   "start": 256,
+   "kind": "theorem"
+  },
+  "Complex.norm_le_norm_of_mapsTo_ball": {
+   "file": "Mathlib/Analysis/Complex/Schwarz.lean",
+   "module": "Mathlib.Analysis.Complex.Schwarz",
+   "line": 234,
+   "end": 237,
+   "start": 230,
    "kind": "theorem"
   },
   "Complex.orthonormalBasisOneI": {

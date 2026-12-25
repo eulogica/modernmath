@@ -35,7 +35,8 @@ The distance is defined here by a formula, so that nothing but elementary
 algebra is needed. It is also the distance of the Riemannian metric
 $(dx^2+dy^2)/y^2$ on the half-plane: the length of a curve $x(t)+iy(t)$ is
 $\int\sqrt{x'(t)^2+y'(t)^2}\,/\,y(t)\,dt$, and the distance of two points is the
-least length of a curve that joins them. The isometries are determined on
+least length of a curve that joins them ({prf:ref}`thm-hyperbolic-least-length`). The
+disc model is treated on [](#sec-poincare-disc). The isometries are determined on
 [](#sec-isometries-hyperbolic-plane), the lines on
 [](#sec-geodesics-hyperbolic-plane), and triangles and areas are treated on
 [](#sec-hyperbolic-triangles).

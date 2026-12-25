@@ -1,5 +1,5 @@
 ---
-description: "Geometry, the area 51-XX of MSC2020 in ModernMath: the hyperbolic plane, its distance, isometries, lines, and triangles, with a formula for the area of a triangle."
+description: "Geometry, the area 51-XX of MSC2020 in ModernMath: the hyperbolic plane in the half-plane and disc models, its distance, isometries, lines, and triangles, and the area of a triangle."
 ---
 
 (sec-about-geometry)=
@@ -7,7 +7,7 @@ description: "Geometry, the area 51-XX of MSC2020 in ModernMath: the hyperbolic 
 
 This area of [ModernMath](#sec-modernmath) is the area 51-XX of MSC2020, the
 Mathematics Subject Classification. Its pages treat the hyperbolic plane: its distance,
-its isometries, its lines, and its triangles. Permanent tags assigned in this area begin
+its isometries, its lines, and its triangles, in the models of the upper half-plane and of the disc. Permanent tags assigned in this area begin
 with V.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
@@ -23,6 +23,11 @@ semicircles, and through a point outside a line there are infinitely many lines 
 not meet it. The area of a [triangle](#sec-hyperbolic-triangles) is the difference
 between two right angles and the sum of its angles, and the angles determine the triangle
 up to an isometry.
+The [Poincaré disc](#sec-poincare-disc) is a second model, in which one point is the centre.
+Holomorphic maps between the disc and the half-plane do not increase
+the hyperbolic distance, by the [Schwarz–Pick lemma](#sec-schwarz-lemma) in the area
+Functions of a complex variable. The [lines of the disc](#sec-lines-poincare-disc) are its diameters and arcs of circles orthogonal
+to its boundary.
 
 These pages rest on the theory of [metric spaces](#sec-metric-spaces) and their
 [isometries](#sec-isometries) in the area General topology. Discrete groups of isometries of
@@ -33,7 +38,8 @@ whose large-scale geometry resembles that of the hyperbolic plane.
 
 **Conventions.** The hyperbolic plane is the upper half-plane
 $\mathbb{H}=\{z\in\mathbb{C}:\operatorname{Im}z>0\}$ with the hyperbolic distance, for which the
-curvature is $-1$. A map between metric spaces is isometric if it preserves the distances, and an isometry
+curvature is $-1$. The Poincaré disc $\mathbb{D}=\{z\in\mathbb{C}:|z|<1\}$ has the distance for which it is isometric
+to the half-plane. A map between metric spaces is isometric if it preserves the distances, and an isometry
 if it is also bijective. A line is the image of an isometric map $\mathbb{R}\to\mathbb{H}$.
 
 ```{toctree}
@@ -51,7 +57,8 @@ which it fails. Bolyai had the foundations by 1823, and Lobachevsky was the firs
 (Section 2 of {cite}`CannonFloydKenyonParry1997`).
 
 In 1868 Beltrami showed that this geometry is the one of the surfaces and spaces of constant negative curvature, and gave
-analytic models of it {cite:p}`Beltrami1869`. Poincaré used the upper half-plane in his theory of Fuchsian groups, and noted
+analytic models of it {cite:p}`Beltrami1869`. The line element of the disc is a special case of a formula in Riemann's
+lecture of 1854 {cite:p}`Riemann1868`. Poincaré used the upper half-plane in his theory of Fuchsian groups, and noted
 that Lobachevsky's theorems hold in it (Section II of {cite}`Poincare1882`). The pages of this area follow the lecture notes of Katok
 {cite:p}`Katok2010` and the survey of Cannon, Floyd, Kenyon, and Parry {cite:p}`CannonFloydKenyonParry1997`. The History of each page gives the
 details.

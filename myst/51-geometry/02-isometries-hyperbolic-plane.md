@@ -248,9 +248,9 @@ index two. Every such matrix is $\sqrt{\det g}$ times a matrix of determinant $1
 unique up to its sign.
 :::
 
-The holomorphic isometries are those that preserve the orientation of the plane. By a
-theorem of complex analysis they are also all the holomorphic bijections of
-$\mathbb{H}$ onto itself.
+The holomorphic isometries are those that preserve the orientation of the plane. They
+are also all the holomorphic bijections of $\mathbb{H}$ onto itself whose inverse is
+holomorphic ({prf:ref}`cor-half-plane-automorphisms`).
 
 :::{prf:definition} Elliptic, parabolic, and hyperbolic matrices
 :label: def-elliptic-parabolic-hyperbolic
