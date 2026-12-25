@@ -196,6 +196,10 @@ stem	primary	secondary	note
 16-associative-rings/20-dg-near-rings	16Y30		
 16-associative-rings/21-semirings	16Y60		
 16-associative-rings/22-semiring-ideals	16Y60		
+17-nonassociative-rings/01-lie-algebras	17B05	17B10 17B40 17B60	commutators in associative algebras (17B60)
+17-nonassociative-rings/02-solvable-and-nilpotent-lie-algebras	17B30	17B05 17B10	theorems of Engel and Lie
+17-nonassociative-rings/03-killing-form-and-semisimple-lie-algebras	17B20	17B05 17B40 17B50	Cartan's criteria; derivations (17B40); characteristic p (17B50)
+17-nonassociative-rings/04-universal-enveloping-algebras	17B35	16S30 17B10	Poincaré-Birkhoff-Witt theorem
 18-category-theory/01-categories	18A05	18A20	
 18-category-theory/02-functors	18A22	18A05	
 18-category-theory/03-natural-transformations	18A23	18A25	
