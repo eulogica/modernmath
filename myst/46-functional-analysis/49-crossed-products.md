@@ -130,9 +130,9 @@ Crossed products of C*-algebras by discrete groups were introduced by Turumaru i
 Doplicher, Kastler, and Robinson, whose motives came from quantum field theory and statistical
 mechanics; the correspondence of {prf:ref}`thm-covariant-representations` is in the same article
 {cite:p}`DoplicherKastlerRobinson1966`. Zeller-Meier defined the reduced crossed product for
-discrete groups in the thesis, and proved there that it is the full one when the group is
-amenable {cite:p}`ZellerMeier1968`. Takai extended both to locally compact groups in 1975
-{cite:p}`Takai1975`.
+discrete groups in 1968, and proved that it is the full one when the group is amenable
+({cite}`ZellerMeier1968`; p. 225 of {cite}`Williams2007`). Takai extended both to locally compact
+groups in 1975 (p. 26 and Proposition 2.2 of {cite}`Takai1975`).
 
 The duality theorem comes from the theory of von Neumann algebras. Takesaki proved such a
 theorem there in 1973, as a means to the structure of the factors of type III
