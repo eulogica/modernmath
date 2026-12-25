@@ -174,7 +174,7 @@ Murasaki, who lived around the year 1000 (Chapter 1, notes of {cite}`Stanley2012
 was given by Peirce in 1880, with the values up to $B(6)=203$ and without a proof. It counts the possible forms of the individuals in a
 relation with several places, which differ in the places that have the same entry, and so correspond to the partitions of the set of the
 places (p. 48 of {cite}`Peirce1880`; Chapter 1, Exercise 154 of {cite}`Stanley2012`). The numbers bear the name of Eric Temple Bell. In 1934 he studied the numbers $a_n$ in the expansions $e^{f(x)-f(0)}=\sum_na_nx^n/n!$ for arbitrary power series $f$ and called
-them exponential numbers {cite:p}`Bell1934`. The Bell numbers are the case $f(x)=e^x$. We know this paper only from its review in zbMATH. In
+them exponential numbers (p. 411 of {cite}`Bell1934`). The Bell numbers are the case $f(x)=e^x$. In
 Stanley's book the Bell numbers are defined as numbers of partitions (Section 1.9 of {cite}`Stanley2012`), and in the Handbook of Combinatorics
 by the generating function $e^{e^x-1}$ (Chapter 21, Section 9 of {cite}`HandbookCombinatorics1995`). The definition by the recurrence is that
 of Mathlib.

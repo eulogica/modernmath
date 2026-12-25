@@ -186,8 +186,10 @@ note stays at the old place (see "MyST version" below). Do not copy a proof by h
    ledger of missing sources (biblatex, with its status in `keywords` and the Zotero
    records in `annotation`; see the header of the file). If one of the three places
    could not be tried, for instance because nobody was there to sign in, the
-   `annotation` says which. Nothing cites its keys. Remove an entry as soon as its full
-   text is readable.
+   `annotation` says which. A History may cite a work in the ledger only if a work that
+   was read reports the claim, and is cited beside it with the exact place; the work then
+   has the same key in `references/` and in the ledger. Nothing else cites the keys of the
+   ledger. Remove an entry as soon as its full text is readable.
 3. **Keep the two versions in sync** while both exist: the same page, the same
    statements, the same wording.
 4. Language: British English ("neighbourhood", "colouring", "encyclopaedia"), with the
