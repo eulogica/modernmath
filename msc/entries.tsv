@@ -340,6 +340,10 @@ stem	primary	secondary	note
 46-functional-analysis/29-states	46L30	46L05	
 46-functional-analysis/30-spectral-theorem	46L10	47B15 47A60	
 46-functional-analysis/104-normal-elements	46L05	47B15 47A62	
+46-functional-analysis/121-rules-functional-calculus	46L05	47A60	
+46-functional-analysis/122-continuity-functional-calculus	46L05	47A60	
+46-functional-analysis/123-powers-logarithms-cstar	46L05	47A60	
+46-functional-analysis/124-order-norm-cstar	46L05	47A60	
 46-functional-analysis/31-normal-functionals	46L10	46L30	
 46-functional-analysis/32-w-star-algebras	46L10	46L05	Sakai's characterisation, the enveloping von Neumann algebra
 46-functional-analysis/33-abelian-von-neumann	46L10		
@@ -384,6 +388,7 @@ stem	primary	secondary	note
 47-operator-theory/01-invertible-operators	47A05	47A10	invertible operators, one-sided inverses and the spectrum of an operator (47A10)
 47-operator-theory/02-fredholm-operators	47A53	47B07	
 47-operator-theory/06-tensor-products-operators	47A80	46M05 46C05	
+47-operator-theory/07-operator-monotone-functions	47A63	47A60 46L05	operator monotone and operator convex functions; it uses the C*-algebras of area 46
 47-operator-theory/03-compact-operators	47B07	47A10 47A53	the Riesz theory of compact operators and the Fredholm alternative; their spectrum (47A10)
 47-operator-theory/04-hilbert-space-operators	47B02	47A05 47B15 47B65 47A35 46C05	
 47-operator-theory/05-unbounded-operators	47B25	47A05 46C05	partially defined operators; after the bounded ones, which it uses
