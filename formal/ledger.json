@@ -16988,6 +16988,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ClosureOperator",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Closure.lean",
+  "kind": "structure",
+  "line": 59,
+  "labels": [
+   "def:closure-operator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ClosureOperator.Closeds",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Closure.lean",
+  "kind": "abbrev",
+  "line": 142,
+  "labels": [
+   "def:closed-elements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ClosureOperator.setOfPred_isClosed_eq_range_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Closure.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "prop:closed-elements-range"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ClusterPt",
   "source": "mathlib",
   "file": "Mathlib/Topology/Defs/Filter.lean",
@@ -20654,6 +20693,19 @@
   "line": 91,
   "labels": [
    "thm:implicit-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContDiffAt.exists_forall_mem_closedBall_exists_eq_forall_mem_Ioo_hasDerivAt₀",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/ODE/ExistUnique.lean",
+  "kind": "theorem",
+  "line": 157,
+  "labels": [
+   "cor:picard-cont-diff"
   ],
   "sha256": null,
   "group": 2,
@@ -45980,6 +46032,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "GaloisCoinsertion",
+  "source": "mathlib",
+  "file": "Mathlib/Order/GaloisConnection/Defs.lean",
+  "kind": "structure",
+  "line": 221,
+  "labels": [
+   "def:galois-coinsertion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GaloisConnection",
+  "source": "mathlib",
+  "file": "Mathlib/Order/GaloisConnection/Defs.lean",
+  "kind": "def",
+  "line": 43,
+  "labels": [
+   "def:galois-connection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GaloisConnection.closureOperator",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Closure.lean",
+  "kind": "def",
+  "line": 545,
+  "labels": [
+   "thm:galois-connection-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "GaloisConnection.cof_le",
   "source": "mathlib",
   "file": "Mathlib/SetTheory/Cardinal/Cofinality/Basic.lean",
@@ -45993,6 +46084,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "GaloisConnection.exists_eq_u",
+  "source": "mathlib",
+  "file": "Mathlib/Order/GaloisConnection/Defs.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "prop:galois-insertion-surjective"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "GaloisConnection.isLUB_l_image",
   "source": "mathlib",
   "file": "Mathlib/Order/GaloisConnection/Basic.lean",
@@ -46000,6 +46104,32 @@
   "line": 73,
   "labels": [
    "prop:heyting-adjunction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GaloisConnection.le_u_l",
+  "source": "mathlib",
+  "file": "Mathlib/Order/GaloisConnection/Defs.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "prop:galois-connection-inequalities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GaloisConnection.monotone_u",
+  "source": "mathlib",
+  "file": "Mathlib/Order/GaloisConnection/Defs.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "prop:galois-connection-inequalities"
   ],
   "sha256": null,
   "group": 2,
@@ -46026,6 +46156,58 @@
   "line": 116,
   "labels": [
    "thm:finite-field-existence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GaloisInsertion",
+  "source": "mathlib",
+  "file": "Mathlib/Order/GaloisConnection/Defs.lean",
+  "kind": "structure",
+  "line": 207,
+  "labels": [
+   "def:galois-insertion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GaloisInsertion.l_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/Order/GaloisConnection/Defs.lean",
+  "kind": "theorem",
+  "line": 279,
+  "labels": [
+   "prop:galois-insertion-surjective"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GaloisInsertion.l_u_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Order/GaloisConnection/Defs.lean",
+  "kind": "theorem",
+  "line": 265,
+  "labels": [
+   "def:galois-insertion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GaloisInsertion.u_injective",
+  "source": "mathlib",
+  "file": "Mathlib/Order/GaloisConnection/Defs.lean",
+  "kind": "theorem",
+  "line": 283,
+  "labels": [
+   "prop:galois-insertion-surjective"
   ],
   "sha256": null,
   "group": 2,
@@ -53056,6 +53238,123 @@
   "review": "Mathlib"
  },
  {
+  "decl": "InformationTheory.IsPrefixFree",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/Coding/PrefixFree.lean",
+  "kind": "def",
+  "line": 39,
+  "labels": [
+   "def:prefix-free"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InformationTheory.IsPrefixFree.finsetSum_one_div_card_pow_length_le_one",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/Coding/Kraft.lean",
+  "kind": "theorem",
+  "line": 43,
+  "labels": [
+   "thm:kraft"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InformationTheory.IsPrefixFree.isUniquelyDecodable",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/Coding/PrefixFree.lean",
+  "kind": "theorem",
+  "line": 53,
+  "labels": [
+   "thm:prefix-free-uniquely-decodable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InformationTheory.IsPrefixFree.isUniquelyDecodable_of_nontrivial",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/Coding/PrefixFree.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "thm:prefix-free-uniquely-decodable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InformationTheory.IsPrefixFree.summable_one_div_card_pow_length",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/Coding/Kraft.lean",
+  "kind": "theorem",
+  "line": 64,
+  "labels": [
+   "thm:kraft"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InformationTheory.IsPrefixFree.tsum_one_div_card_pow_length_le_one",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/Coding/Kraft.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "thm:kraft"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InformationTheory.IsUniquelyDecodable",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/Coding/UniquelyDecodable.lean",
+  "kind": "def",
+  "line": 39,
+  "labels": [
+   "def:uniquely-decodable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InformationTheory.IsUniquelyDecodable.epsilon_notMem",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/Coding/UniquelyDecodable.lean",
+  "kind": "lemma",
+  "line": 52,
+  "labels": [
+   "lem:uniquely-decodable-no-empty"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InformationTheory.IsUniquelyDecodable.finsetSum_one_div_card_pow_length_le_one",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/Coding/KraftMcMillan.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "thm:kraft-mcmillan"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "InitialSeg",
   "source": "mathlib",
   "file": "Mathlib/Order/InitialSeg.lean",
@@ -59904,6 +60203,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsIntegralCurve",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/ODE/Basic.lean",
+  "kind": "def",
+  "line": 54,
+  "labels": [
+   "def:integral-curve"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsIntegralCurveAt",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/ODE/Basic.lean",
+  "kind": "def",
+  "line": 49,
+  "labels": [
+   "def:integral-curve"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsIntegralCurveOn",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/ODE/Basic.lean",
+  "kind": "def",
+  "line": 44,
+  "labels": [
+   "def:integral-curve"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsIntegrallyClosed",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/IntegralClosure/IntegrallyClosed.lean",
@@ -63148,6 +63486,45 @@
   "line": 73,
   "labels": [
    "def:pi-lambda-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPicardLindelof.exists_eq_forall_mem_Icc_hasDerivWithinAt",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/ODE/ExistUnique.lean",
+  "kind": "theorem",
+  "line": 57,
+  "labels": [
+   "thm:picard-lindelof"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPicardLindelof.exists_forall_mem_closedBall_eq_hasDerivWithinAt_lipschitzOnWith",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/ODE/ExistUnique.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "thm:picard-flow-lipschitz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPicardLindelof.of_contDiffAt_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/ODE/PicardLindelof.lean",
+  "kind": "lemma",
+  "line": 676,
+  "labels": [
+   "cor:picard-cont-diff"
   ],
   "sha256": null,
   "group": 2,
@@ -72986,6 +73363,149 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LinearRecurrence",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/LinearRecurrence.lean",
+  "kind": "structure",
+  "line": 51,
+  "labels": [
+   "def:linear-recurrence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearRecurrence.IsSolution",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/LinearRecurrence.lean",
+  "kind": "def",
+  "line": 68,
+  "labels": [
+   "def:linear-recurrence-solution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearRecurrence.charPoly",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/LinearRecurrence.lean",
+  "kind": "def",
+  "line": 205,
+  "labels": [
+   "def:characteristic-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearRecurrence.eq_mk_of_is_sol_of_eq_init'",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/LinearRecurrence.lean",
+  "kind": "theorem",
+  "line": 110,
+  "labels": [
+   "thm:linear-recurrence-unique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearRecurrence.geom_sol_iff_root_charPoly",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/LinearRecurrence.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "thm:geometric-solution-root"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearRecurrence.is_sol_mkSol",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/LinearRecurrence.lean",
+  "kind": "theorem",
+  "line": 82,
+  "labels": [
+   "thm:linear-recurrence-unique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearRecurrence.mkSol",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/LinearRecurrence.lean",
+  "kind": "def",
+  "line": 73,
+  "labels": [
+   "thm:linear-recurrence-unique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearRecurrence.mkSol_eq_init",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/LinearRecurrence.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "thm:linear-recurrence-unique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearRecurrence.solSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/LinearRecurrence.lean",
+  "kind": "def",
+  "line": 115,
+  "labels": [
+   "thm:linear-recurrence-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearRecurrence.solSpace_rank",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/LinearRecurrence.lean",
+  "kind": "theorem",
+  "line": 194,
+  "labels": [
+   "thm:linear-recurrence-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearRecurrence.toInit",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/LinearRecurrence.lean",
+  "kind": "def",
+  "line": 128,
+  "labels": [
+   "thm:linear-recurrence-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LipschitzOnWith",
   "source": "mathlib",
   "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
@@ -74244,6 +74764,32 @@
   "line": 86,
   "labels": [
    "def:loop-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LowerAdjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Closure.lean",
+  "kind": "structure",
+  "line": 328,
+  "labels": [
+   "thm:lower-adjoint-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LowerAdjoint.closureOperator",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Closure.lean",
+  "kind": "def",
+  "line": 381,
+  "labels": [
+   "thm:lower-adjoint-closure"
   ],
   "sha256": null,
   "group": 2,
@@ -86747,6 +87293,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Monotone",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Monotone/Defs.lean",
+  "kind": "def",
+  "line": 62,
+  "labels": [
+   "def:monotone-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Monotone.continuousAt_iff_leftLim_eq_rightLim",
   "source": "mathlib",
   "file": "Mathlib/Topology/Order/LeftRightLim.lean",
@@ -91484,6 +92043,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ODE_solution_unique",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/ODE/ExistUnique.lean",
+  "kind": "theorem",
+  "line": 327,
+  "labels": [
+   "thm:ode-uniqueness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ONote",
   "source": "mathlib",
   "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
@@ -94163,12 +94735,52 @@
   "review": "Mathlib"
  },
  {
+  "decl": "OrderHom.gfp",
+  "source": "mathlib",
+  "file": "Mathlib/Order/FixedPoints.lean",
+  "kind": "def",
+  "line": 57,
+  "labels": [
+   "def:greatest-fixed-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrderHom.isFixedPt_gfp",
+  "source": "mathlib",
+  "file": "Mathlib/Order/FixedPoints.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "def:greatest-fixed-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrderHom.isFixedPt_lfp",
+  "source": "mathlib",
+  "file": "Mathlib/Order/FixedPoints.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "def:least-fixed-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "OrderHom.isGreatest_gfp",
   "source": "mathlib",
   "file": "Mathlib/Order/FixedPoints.lean",
   "kind": "theorem",
   "line": 123,
   "labels": [
+   "def:greatest-fixed-point",
    "thm:fixed-points-iteration"
   ],
   "sha256": null,
@@ -94182,6 +94794,7 @@
   "kind": "theorem",
   "line": 89,
   "labels": [
+   "def:least-fixed-point",
    "thm:fixed-points-iteration"
   ],
   "sha256": null,
@@ -94195,6 +94808,7 @@
   "kind": "def",
   "line": 52,
   "labels": [
+   "def:least-fixed-point",
    "thm:fixed-points-iteration"
   ],
   "sha256": null,
@@ -94235,6 +94849,19 @@
   "line": 294,
   "labels": [
    "prop:monotone-dense-image"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrderIso.to_galoisConnection",
+  "source": "mathlib",
+  "file": "Mathlib/Order/GaloisConnection/Basic.lean",
+  "kind": "lemma",
+  "line": 219,
+  "labels": [
+   "prop:order-iso-galois"
   ],
   "sha256": null,
   "group": 2,
@@ -146680,6 +147307,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "eq_of_hammingDist_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/Hamming.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "prop:hamming-metric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "eq_of_tendsto_nhds",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/Basic.lean",
@@ -148179,6 +148819,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "fixedPoints.completeLattice",
+  "source": "mathlib",
+  "file": "Mathlib/Order/FixedPoints.lean",
+  "kind": "instance",
+  "line": 256,
+  "labels": [
+   "thm:knaster-tarski"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "fixedPoints.gfp_eq_sInf_iterate",
+  "source": "mathlib",
+  "file": "Mathlib/Order/FixedPoints.lean",
+  "kind": "theorem",
+  "line": 285,
+  "labels": [
+   "cor:greatest-fixed-point-iterates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "fixedPoints.lfp_eq_sSup_iterate",
+  "source": "mathlib",
+  "file": "Mathlib/Order/FixedPoints.lean",
+  "kind": "theorem",
+  "line": 275,
+  "labels": [
+   "thm:kleene-fixed-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "fkg",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SetFamily/FourFunctions.lean",
@@ -148471,6 +149150,7 @@
   "kind": "theorem",
   "line": 348,
   "labels": [
+   "ex:subset-galois-connection",
    "prop:heyting-adjunction"
   ],
   "sha256": null,
@@ -148812,6 +149492,45 @@
   "line": 478,
   "labels": [
    "prop:neumann-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "gronwallBound",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/ODE/Gronwall.lean",
+  "kind": "def",
+  "line": 43,
+  "labels": [
+   "def:gronwall-bound"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "gronwallBound_x0",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/ODE/Gronwall.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "def:gronwall-bound"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "gronwallBound_ε0",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/ODE/Gronwall.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "def:gronwall-bound"
   ],
   "sha256": null,
   "group": 2,
@@ -149377,6 +150096,123 @@
   "review": "Mathlib"
  },
  {
+  "decl": "hammingDist",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/Hamming.lean",
+  "kind": "def",
+  "line": 42,
+  "labels": [
+   "def:hamming-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "hammingDist_comm",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/Hamming.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "prop:hamming-metric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "hammingDist_eq_hammingNorm",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/Hamming.lean",
+  "kind": "theorem",
+  "line": 201,
+  "labels": [
+   "prop:hamming-distance-weight"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "hammingDist_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/Hamming.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "prop:hamming-metric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "hammingDist_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/Hamming.lean",
+  "kind": "theorem",
+  "line": 52,
+  "labels": [
+   "prop:hamming-metric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "hammingDist_self",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/Hamming.lean",
+  "kind": "theorem",
+  "line": 46,
+  "labels": [
+   "prop:hamming-metric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "hammingDist_triangle",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/Hamming.lean",
+  "kind": "theorem",
+  "line": 60,
+  "labels": [
+   "prop:hamming-metric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "hammingDist_zero_right",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/Hamming.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "def:hamming-weight"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "hammingNorm",
+  "source": "mathlib",
+  "file": "Mathlib/InformationTheory/Hamming.lean",
+  "kind": "def",
+  "line": 139,
+  "labels": [
+   "def:hamming-weight"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "hasBasis_nhds_closure",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/Regular.lean",
@@ -149762,6 +150598,7 @@
   "kind": "theorem",
   "line": 431,
   "labels": [
+   "ex:subset-galois-connection",
    "prop:heyting-examples",
    "thm:boolean-heyting"
   ],
@@ -154968,6 +155805,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "le_gronwallBound_of_liminf_deriv_right_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/ODE/Gronwall.lean",
+  "kind": "theorem",
+  "line": 112,
+  "labels": [
+   "lem:gronwall-scalar"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "le_himp",
   "source": "mathlib",
   "file": "Mathlib/Order/Heyting/Basic.lean",
@@ -158161,6 +159011,19 @@
   "line": 454,
   "labels": [
    "prop:cauchy-schwarz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "norm_le_gronwallBound_of_norm_deriv_right_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/ODE/Gronwall.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "thm:gronwall"
   ],
   "sha256": null,
   "group": 2,

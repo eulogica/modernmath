@@ -99,6 +99,7 @@ TOPIC = {
     "05Axx": "math.CO", "05Bxx": "math.CO", "05Cxx": "math.CO", "05Dxx": "math.CO",
     "05Exx": "math.CO",
     "06Axx": "math.CO", "06Fxx": "math.RA",
+    "06Bxx": "math.RA",
     "08Bxx": "math.RA",
     "11Axx": "math.NT", "11Bxx": "math.NT", "11Exx": "math.NT", "11Fxx": "math.NT",
     "12Dxx": "math.AC", "12Exx": "math.AC", "12Fxx": "math.AC", "12Jxx": "math.AC",
@@ -120,8 +121,10 @@ TOPIC = {
     "30Axx": "math.CV", "30Cxx": "math.CV", "30Dxx": "math.CV", "30Exx": "math.CV",
     "30Fxx": "math.CV",
     "31Bxx": "math.AP",
+    "34Axx": "math.CA",
     "35Bxx": "math.AP", "35Jxx": "math.AP",
     "37Axx": "math.DS", "37Bxx": "math.DS", "37Cxx": "math.DS",
+    "39Axx": "math.CA",
     "42Axx": "math.CA",
     "43Axx": "math.FA",
     "46Axx": "math.FA", "46Bxx": "math.FA", "46Cxx": "math.FA", "46Exx": "math.FA",
@@ -136,6 +139,8 @@ TOPIC = {
     "55Mxx": "math.AT", "55Nxx": "math.AT", "55Pxx": "math.AT", "55Qxx": "math.AT", "55Rxx": "math.AT",
     "57Mxx": "math.GT", "57Nxx": "math.GT", "57Qxx": "math.GT",
     "60Axx": "math.PR",
+    "94Axx": "math.IT",
+    "94Bxx": "math.IT",
 }
 # Every area of ModernMath is a core area of Tau Ceti (algebra, analysis, topology, logic,
 # ...), so every roadmap says core = true.
