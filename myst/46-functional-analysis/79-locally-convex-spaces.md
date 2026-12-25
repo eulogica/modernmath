@@ -510,12 +510,12 @@ compatible with translations and with positive multiples, among them those that 
 triangle inequality, together with the surface of the points at distance $1$ from the origin
 {cite:p}`Minkowski1896`.
 
-Mazur and Orlicz gave in 1948 a systematic account of the complete metrizable spaces whose
-topology is defined by an increasing sequence of seminorms, as spaces of type $(B_0)$
-{cite:p}`MazurOrlicz1948`. Dieudonné and Schwartz studied them at about the same time as spaces
-$(\mathcal{F})$ {cite:p}`DieudonneSchwartz1949`. They are the spaces of
-{prf:ref}`def-frechet-space`. The metric of Mazur and Orlicz is $\sum_n2^{-n}p_n/(1+p_n)$, which
-is also that of Osborne (p. 77 of {cite}`Osborne2014`); Rudin uses $\max_nc_np_n/(1+p_n)$
+Dieudonné and Schwartz studied the complete metrizable spaces whose topology is defined by an
+increasing sequence of seminorms in 1949, as spaces $(\mathcal{F})$
+{cite:p}`DieudonneSchwartz1949`. They are the spaces of {prf:ref}`def-frechet-space`. In a note
+added in proof the authors report that Mazur and Orlicz had already obtained three of their
+results for these spaces (p. 101 of {cite}`DieudonneSchwartz1949`). Osborne uses the metric
+$\sum_n2^{-n}p_n/(1+p_n)$ (p. 77 of {cite}`Osborne2014`); Rudin uses $\max_nc_np_n/(1+p_n)$
 for a sequence $c_n\to0$ of positive numbers (Remark 1.38(c) of {cite}`Rudin1991`).
 
 The text follows the books of Osborne {cite:p}`Osborne2014` and Rudin {cite:p}`Rudin1991`, and
