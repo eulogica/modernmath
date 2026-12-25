@@ -86,8 +86,6 @@ Let $A$ be a local ring with maximal ideal $M$.
 :::
 
 :::{prf:proof}
-See also Tag 04GG of {cite}`StacksProject` for (1).
-
 (1) If $f(b)=f(b+h)=0$ with $b\equiv a$ modulo $M$ and $h\in M$, then $0=h(f'(b)+ht)$ for some $t\in A$. The second factor is not in $M$, so it is invertible, and $h=0$.
 
 Let $A$ be Henselian. We write $f(a+Z)=\sum_{i=0}^nc_iZ^i$ with $n\geq1$, $c_0=f(a)\in M$, and $c_1=f'(a)\notin M$. Let
