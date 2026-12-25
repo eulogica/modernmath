@@ -212,10 +212,10 @@ $|x-x_p|_p=p^j|a-P^jx_p|_p\leq p^{-n}<\varepsilon$. If $q\notin S$, then $|P|_q=
 % history
 
 Neukirch and Roquette ascribe the $p$-adic numbers to Hensel (Chapter II, Section 1, p. 99 of
-{cite}`Neukirch1999`; Introduction of {cite}`Roquette2002`). In a paper of 1899 Hensel carries the
-expansions of algebraic functions in power series over to algebraic numbers {cite:p}`Hensel1899`.
-Roquette writes that the main motive of Kürschák's axioms for absolute values was to provide a
-solid foundation for the $p$-adic fields of Hensel (abstract of {cite}`Roquette2002`).
+{cite}`Neukirch1999`; Introduction of {cite}`Roquette2002`). The history of
+[](#sec-topological-fields) says more on his work. Roquette writes that the main motive of
+Kürschák's axioms for absolute values was to provide a solid foundation for the $p$-adic fields of
+Hensel (abstract of {cite}`Roquette2002`).
 
 The books cited here introduce the $p$-adic numbers in different ways. Engler and Prestel define
 $\mathbb{Q}_p$ as the completion of $\mathbb{Q}$ (Section 1.3 of {cite}`EnglerPrestel2005`), as
@@ -229,4 +229,19 @@ the multiplication by the denominator. It is suggested by an exercise in the boo
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib.
+In Mathlib the $p$-adic numbers are defined by Cauchy sequences of rational numbers in
+`Mathlib/NumberTheory/Padics/PadicNumbers.lean` by Robert Y. Lewis, and
+`Mathlib/NumberTheory/Padics/WithVal.lean` by Yakov Pechersky compares them with the completion for the
+valuation. The $p$-adic integers are treated in `Mathlib/NumberTheory/Padics/PadicIntegers.lean` by Robert
+Y. Lewis, Mario Carneiro, and Johan Commelin, the homomorphisms to $\mathbb{Z}/p^n$ and the universal property in
+`Mathlib/NumberTheory/Padics/RingHoms.lean` by Johan Commelin and Robert Y. Lewis, and the compactness in
+`Mathlib/NumberTheory/Padics/ProperSpace.lean` by Jou Glasheen and Kevin Buzzard. The approximation theorem
+is in `Mathlib/Analysis/AbsoluteValue/Equivalence.lean` by Michael Stoll.
+
+The isomorphism with the inverse limit is in Tau Ceti, in `TauCeti/NumberTheory/Padics/InverseLimit.lean` by
+the Tau Ceti contributors, who also treat the groups $U_n$, in
+`TauCeti/NumberTheory/Padics/PrincipalUnits.lean` and
+`TauCeti/NumberTheory/Padics/CongruenceQuotients.lean`, and the cardinality of $\mathbb{Q}_p$, in
+`TauCeti/NumberTheory/Padics/Cardinality.lean`. The expansions as series of digits, the characterisation of
+the rational numbers among them, the description of $\mathbb{Z}_p$ as a quotient of $\mathbb{Z}[[X]]$, and
+{prf:ref}`prop-solutions-modulo-powers` were not found in Mathlib or Tau Ceti.

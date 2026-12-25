@@ -321,4 +321,20 @@ Krasner's lemma is already in a paper of Ostrowski of 1917, according to Roquett
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib.
+Hensel's lemma for the $p$-adic integers is in Mathlib in \nolinkurl{Mathlib/NumberTheory/Padics/Hensel.lean} by
+Robert Y. Lewis. Henselian local rings, and rings that are Henselian at an ideal, are in
+\nolinkurl{Mathlib/RingTheory/Henselian.lean} by Johan Commelin. The extension of a complete absolute value to
+algebraic extensions is constructed by means of the spectral norm in
+\nolinkurl{Mathlib/Analysis/Normed/Unbundled/SpectralNorm.lean} by Mar\'ia In\'es de Frutos-Fern\'andez, and Krasner's
+lemma for complete fields is in \nolinkurl{Mathlib/Analysis/Normed/Field/Krasner.lean} by Jiedong Jiang.
+
+More is in Tau Ceti, in files by the Tau Ceti contributors: the form of the lemma with $|f(a)|<|f'(a)|^2$ for
+Henselian discrete valuation rings in \nolinkurl{TauCeti/RingTheory/DiscreteValuationRing/Hensel.lean}, the lifting of
+factorisations in \nolinkurl{TauCeti/RingTheory/Henselian/Factorization.lean}, the uniqueness of the extension of a
+Henselian valuation in \nolinkurl{TauCeti/RingTheory/Valuation/Henselian.lean}, the roots of unity in
+\nolinkurl{TauCeti/RingTheory/Henselian/Teichmuller/Basic.lean} and
+\nolinkurl{TauCeti/NumberTheory/Padics/UnitsDecomposition/Basic.lean}, and the classes modulo squares in
+\nolinkurl{TauCeti/NumberTheory/LocalField/PowerSubgroup/Basic.lean} and
+\nolinkurl{TauCeti/NumberTheory/LocalField/QuadraticForm/PadicTwo.lean}. That a valuation with only one extension to
+every algebraic extension is Henselian, the general case of Krasner's lemma, and
+Theorem~\ref{thm:automorphisms-of-p-adic-numbers} were not found in Mathlib or Tau Ceti.

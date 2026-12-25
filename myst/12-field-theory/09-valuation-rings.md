@@ -390,16 +390,35 @@ absolute values of {prf:ref}`def-absolute-value`.
 The text follows the books of Engler and Prestel (Chapter 2 of {cite}`EnglerPrestel2005`) and
 Matsumura (Sections 10 and 11 of {cite}`Matsumura1986`). Engler and Prestel require that a
 valuation maps the field onto the ordered group and $\infty$, so that the group is the value
-group. Matsumura calls a valuation discrete valuation ring what is here the ring of a discrete
-valuation, and {prf:ref}`thm-noetherian-valuation-rings` shows that it is the same as a discrete
-valuation ring in the sense of {prf:ref}`def-discrete-valuation-ring`. The exercises of Atiyah and
-Macdonald contain the relation between valuations, valuation rings, and convex subgroups, which
-they call isolated subgroups, and the construction of a valuation with a given value group
-(Exercises 5.27–5.33, pp. 71–73 of {cite}`AtiyahMacdonald1969`). Neukirch treats valuations with
-values in $\mathbb{R}$ (Chapter II, Section 3 of {cite}`Neukirch1999`). That a local integral
-domain in which every finitely generated ideal is principal is a valuation ring is in the Stacks
-Project (Tag 090Q of {cite}`StacksProject`).
+group. Matsumura defines a discrete valuation ring as a valuation ring whose value group is
+isomorphic to $\mathbb{Z}$, and {prf:ref}`thm-noetherian-valuation-rings` shows that it is the
+same as a discrete valuation ring in the sense of {prf:ref}`def-discrete-valuation-ring`. The
+exercises of Atiyah and Macdonald contain the relation between valuations, valuation rings, and
+convex subgroups, which they call isolated subgroups, and the construction of a valuation with a
+given value group (Exercises 5.27–5.33, pp. 71–73 of {cite}`AtiyahMacdonald1969`). Neukirch treats
+valuations with values in $\mathbb{R}$ (Chapter II, Section 3 of {cite}`Neukirch1999`). That a
+local integral domain in which every finitely generated ideal is principal is a valuation ring is
+in the Stacks Project (Tag 090Q of {cite}`StacksProject`).
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib.
+Mathlib writes valuations multiplicatively: they are maps to a linearly ordered commutative monoid with zero, the
+order is reversed, and $0$ takes the place of $\infty$. They are defined in
+`Mathlib/RingTheory/Valuation/Basic.lean` by Kevin Buzzard, Johan Commelin, Patrick Massot, and Filippo A.
+E. Nuccio, which also has the additive form. The valuation rings are treated as a class of integral domains in
+`Mathlib/RingTheory/Valuation/ValuationRing.lean` by Adam Topaz, and as subrings of a field in
+`Mathlib/RingTheory/Valuation/ValuationSubring.lean` by Adam Topaz, Junyan Xu, and Jack McKoen, where the
+rings between a valuation ring and its field of fractions are described by the prime ideals. The discrete valuations
+are in `Mathlib/RingTheory/Valuation/Discrete/Basic.lean` by María Inés de Frutos-Fernández and
+Filippo A. E. Nuccio, the discrete valuation rings in `Mathlib/RingTheory/DiscreteValuationRing/Basic.lean`
+by Kevin Buzzard, and the valuations of the field of rational functions in
+`Mathlib/NumberTheory/RatFunc/Ostrowski.lean` by María Inés de Frutos-Fernández and Xavier
+Généreux.
+
+Convex subgroups of the value group and the composition of valuations were not found in Mathlib, but they are in Tau
+Ceti, in files by the Tau Ceti contributors: `TauCeti/Algebra/Order/Group/ConvexSubgroup.lean`,
+`TauCeti/RingTheory/Valuation/Coarsen.lean`, and
+`TauCeti/RingTheory/Valuation/Composite/Basic.lean`. The classification of the valuation rings that contain
+a Dedekind domain follows from `TauCeti/RingTheory/Valuation/LocalizationAtCenter.lean`. The bijection
+between the convex subgroups and the prime ideals in {prf:ref}`thm-convex-subgroups-and-prime-ideals`(1) was found
+in neither library.

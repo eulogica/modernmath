@@ -324,4 +324,20 @@ $e(w_i/v)f(w_i/v)$ (Section 3.3, pp. 71–72 of {cite}`EnglerPrestel2005`); it i
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib.
+Domination is the order of the local subrings of a ring in Mathlib, in
+`Mathlib/RingTheory/LocalRing/LocalSubring.lean` by Andrew Yang, Yaël Dillies, and Javier
+López-Contreras. The maximal local subrings and the integral closure are treated in
+`Mathlib/RingTheory/Valuation/LocalSubring.lean` by the same authors with Daniel Funck and Junyan Xu, and
+the extensions of a valuation in `Mathlib/RingTheory/Valuation/Extension.lean` by Jiedong Jiang, Bichang
+Lei, María Inés de Frutos-Fernández, and Filippo A. E. Nuccio, where the value group of the smaller field is
+embedded in the other one and need not be a subgroup of it. The Gauss norm of polynomials, for absolute values, is in
+`Mathlib/RingTheory/Polynomial/GaussNorm.lean` by Fabrizio Barroero.
+
+Many of the other results were not found in Mathlib, but they are in Tau Ceti, at least in part, in files by the Tau
+Ceti contributors. The existence of extensions is in `TauCeti/RingTheory/Valuation/ValuationSubring.lean`,
+the ramification index in `TauCeti/RingTheory/Valuation/Ramification/Idx.lean`, the valuation rings in
+algebraic extensions in `TauCeti/RingTheory/Valuation/Integral/Prufer.lean` and
+`TauCeti/RingTheory/Valuation/AlgebraicExtension.lean`, and the conjugate extensions in
+`TauCeti/RingTheory/Valuation/Galois.lean` and `TauCeti/RingTheory/Valuation/InfiniteGalois.lean`.
+The inequality $ef\leq n$ for valuations of any rank, the residue field in {prf:ref}`thm-gauss-extension`(2), and
+the bijection in {prf:ref}`thm-algebraic-extensions-of-valuations`(3) were found in neither library.

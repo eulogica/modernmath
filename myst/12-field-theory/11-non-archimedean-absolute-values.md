@@ -257,4 +257,20 @@ of {cite}`Serre1979`), who assumes that the absolute value is discrete.
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib.
+The passage between non-Archimedean absolute values and valuations is in Mathlib in
+`Mathlib/Topology/Algebra/Valued/NormedValued.lean` by María Inés de Frutos-Fernández and Filippo A.
+E. Nuccio. The theorem of Ostrowski is in `Mathlib/NumberTheory/Ostrowski.lean` by David Kurniadi Angdinata,
+Fabrizio Barroero, Laura Capuano, Nirvana Coppola, María Inés de Frutos-Fernández, Sam van Gool, Silvain
+Rideau-Kikuchi, Amos Turchet, and Francesco Veneziano, and the corresponding theorem for rational functions in
+`Mathlib/NumberTheory/RatFunc/Ostrowski.lean` by María Inés de Frutos-Fernández and Xavier
+Généreux. The product formula is proved for number fields in
+`Mathlib/NumberTheory/NumberField/ProductFormula.lean` by Fabrizio Barroero. The completion of a field with
+a valuation is treated in `Mathlib/Topology/Algebra/Valued/ValuedField.lean` by Patrick Massot, the compact
+valuation rings in `Mathlib/Topology/Algebra/Valued/LocallyCompact.lean` by Yakov Pechersky, and the Laurent
+series in `Mathlib/RingTheory/LaurentSeries.lean` by Aaron Anderson, María Inés de Frutos-Fernández,
+and Filippo A. E. Nuccio.
+
+The additive valuation of an absolute value is in Tau Ceti, in
+`TauCeti/RingTheory/Valuation/NormNormalization.lean` by the Tau Ceti contributors. The expansions in
+{prf:ref}`thm-uniformiser-expansions`, the product formula for rational functions, and the characterisation of the
+fields with only trivial valuations were not found in Mathlib or Tau Ceti.
