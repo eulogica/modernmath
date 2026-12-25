@@ -399,7 +399,7 @@ thm:poincare-disc-geodesics:
     source: tauceti
     match: same
     note: >-
-      geodesicLine a u t is the point γ_{a,u}(2t) of the page, since the distance in Lean
+      geodesicLine a u t is the point γ(2t) of the page for a and u, since the distance in Lean
       is half of that of the page. The last theorem is the converse, with a = γ 0.
     checked: 2026-12-25
 

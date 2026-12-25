@@ -188,7 +188,7 @@ $$
 Indeed, the left-hand side is $D|z|^2-2(1-t^2)\operatorname{Re}(\bar az)+|a|^2-t^2$. On the right-hand side the terms with $z$ are the same, since
 $Dc=(1-t^2)a$, and the constant term is
 $$
-D(|c|^2-\rho^2)=\frac{(1-t^2)^2|a|^2-t^2(1-|a|^2)^2}{D}=\frac{(|a|^2-t^2)(1-t^2|a|^2)}{D}=|a|^2-t^2.
+D(|c|^2-\rho^2)=\frac{(1-t^2)^2|a|^2-t^2(1-|a|^2)^2}{D}=\frac{(|a|^2-t^2)D}{D}=|a|^2-t^2.
 $$
 Let $z\in\mathbb{D}$. Then $d(a,z)<r$ if and only if $|z-a|<t|1-\bar az|$, by
 {prf:ref}`prop-poincare-disc-formulas`(1), and by the identity this holds if and only if $|z-c|<\rho$. The same holds with $\le$ and with $=$.

@@ -101,7 +101,8 @@ the theory for the actions of Polish groups, and that of Hjorth the theory of tu
 
 In proof theory, Gentzen proved the consistency of arithmetic in 1936 by an induction up to the
 ordinal $\varepsilon_0$ {cite:p}`Gentzen1936`. Presburger had shown a few years before that the
-arithmetic of addition alone is complete and decidable {cite:p}`Presburger1930`. The algebras of
+arithmetic of addition alone is complete and decidable ({cite}`Presburger1930`;
+pp. 67–68 of {cite}`Haase2018`). The algebras of
 intuitionistic logic are named after Heyting, whose formal system dates from 1930
 {cite:p}`Heyting1930`, and the hyperreal numbers became the basis of nonstandard analysis in the
 work of Robinson from 1961 {cite:p}`Robinson1961`.

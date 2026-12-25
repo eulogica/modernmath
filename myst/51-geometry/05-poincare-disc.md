@@ -291,7 +291,7 @@ isometry by {prf:ref}`thm-poincare-disc-isometries`.
 
 1. Let $x_n=1-2^{-n}$ for $n=0,1,2,\dots$. By {prf:ref}`prop-poincare-disc-formulas`(3),
    $$
-   d(0,x_n)=\log\frac{2-2^{-n}}{2^{-n}}=\log(2^{n+1}-1),\qquad
+   d(0,x_n)=\log\frac{2-2^{-n}}{2^{-n}}=\log(2^{n+1}-1),\quad
    d(x_n,x_{n+1})=\log\frac{2^{n+2}-1}{2^{n+1}-1},
    $$
    and the last number tends to $\log2$. For the second formula, the curve $\gamma(t)=t$ has length $d(0,x)$ on $[0,x]$ for

@@ -482,8 +482,8 @@ others.
 The construction of {prf:ref}`def-hyperreals` arose outside logic. Hewitt studied the residue
 fields of rings of real-valued continuous functions in 1948 {cite:p}`Hewitt1948`. Both the word
 hyper-real and the first ultrapower that gives such a field are due to that paper
-{cite:p}`KatzLeichtnam2013`. Łoś proved in 1955 the theorem on ultraproducts {cite:p}`Los1955`
-from which the transfer principle follows. In the same year Erdős, Gillman, and Henriksen showed
+{cite:p}`KatzLeichtnam2013`. Łoś proved in 1955 the theorem on ultraproducts ({cite}`Los1955`;
+p. 475 of {cite}`Hodges1993`) from which the transfer principle follows. In the same year Erdős, Gillman, and Henriksen showed
 that, under the continuum hypothesis, the fields $\mathbb{R}^{\mathbb{N}}/\mathcal{U}$ are
 isomorphic for all nonprincipal ultrafilters $\mathcal{U}$ {cite:p}`ErdosGillmanHenriksen1955`,
 as stated in {prf:ref}`rem-hyperreals-history`. Schmieden and Laugwitz founded a calculus with

@@ -967,7 +967,7 @@ membership relation on a transitive set.
 Zermelo gave the first system of axioms in 1908: extensionality, the existence of the empty set,
 of singletons, and of pairs, separation, power set, union, choice, and infinity
 {cite:p}`Zermelo1908`. In 1922 Fraenkel {cite:p}`Fraenkel1922` and Skolem, in a lecture at
-Helsinki {cite:p}`Skolem1923`, pointed out that these axioms do not yield certain large sets.
+Helsinki ({cite}`Skolem1923`; p. 61 of {cite}`Kanamori2012`), pointed out that these axioms do not yield certain large sets.
 The axiom of replacement fills the gap; its history is told by Kanamori {cite:p}`Kanamori2012`.
 The ordered pair of {prf:ref}`def-kuratowski-pair` was defined by Kuratowski in 1921 (p. 171 of
 {cite}`Kuratowski1921`).
@@ -1004,7 +1004,8 @@ Williams proved in 1969, in Gödel's set theory with the axiom of foundation, th
 sets $V_\kappa$ with $\kappa$ inaccessible {cite:p}`Williams1969`.
 
 The model of sets as trees of types comes from Aczel, who used it in 1978 to interpret a
-constructive set theory in Martin-Löf's type theory {cite:p}`Aczel1978`. Werner adapted the
+constructive set theory in Martin-Löf's type theory ({cite}`Aczel1978`; pp. 17 and 23 of
+{cite}`Aczel1986`). Werner adapted the
 construction in 1997 to the calculus of inductive constructions, on which Coq is based, and
 interpreted ZFC in it with the help of an axiom of choice for types. With the converse
 interpretation this compares universes of types with inaccessible cardinals

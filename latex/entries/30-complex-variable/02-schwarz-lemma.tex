@@ -19,6 +19,7 @@ This page contains:
 \begin{itemize}
 \item Theorem~\ref{thm:schwarz-lemma}: the Schwarz lemma, with the case of equality;
 \item Corollary~\ref{cor:schwarz-lemma-discs}: the same for discs of any centre and radius;
+\item Corollary~\ref{cor:schwarz-lemma-not-injective}: a strict inequality for maps that are not injective;
 \item Definition~\ref{def:disc-automorphism} and Proposition~\ref{prop:disc-moebius}: the
   automorphisms $\varphi_a(z)=(z-a)/(1-\bar az)$ of the disc;
 \item Theorem~\ref{thm:disc-automorphisms}: the group of all automorphisms of the disc;
@@ -74,15 +75,25 @@ all $z\in B$. Then
 |f(z)-f(c)|\le\frac{R_2}{R_1}|z-c|\quad\text{for all }z\in B,\qquad
 |f'(c)|\le\frac{R_2}{R_1}.
 \]
-If $f$ is not injective, then $|f'(c)|<R_2/R_1$.
 \end{corollary}
 
 \begin{proof}
 \uses{thm:schwarz-lemma}
 Theorem~\ref{thm:schwarz-lemma} applies to $g(\zeta)=(f(c+R_1\zeta)-f(c))/R_2$ for
-$\zeta\in\mathbb{D}$. Its first part gives the two inequalities, since $g'(0)=R_1f'(c)/R_2$. If
-$|f'(c)|=R_2/R_1$, then $|g'(0)|=1$, so $g(\zeta)=u\zeta$ with $|u|=1$ by the second part, and
-$f$ is injective.
+$\zeta\in\mathbb{D}$. Its first part gives the two inequalities, since $g'(0)=R_1f'(c)/R_2$.
+\end{proof}
+
+\begin{corollary}[Derivative of a map that is not injective]\label{cor:schwarz-lemma-not-injective}
+\uses{cor:schwarz-lemma-discs}
+Let $c$, $R_1$, $R_2$, $B$, and $f$ be as in Corollary~\ref{cor:schwarz-lemma-discs}. If $f$ is not
+injective on $B$, then $|f'(c)|<R_2/R_1$.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:schwarz-lemma, cor:schwarz-lemma-discs}
+By Corollary~\ref{cor:schwarz-lemma-discs}, $|f'(c)|\le R_2/R_1$. Suppose that $|f'(c)|=R_2/R_1$. Then the
+function $g(\zeta)=(f(c+R_1\zeta)-f(c))/R_2$ on $\mathbb{D}$ has $|g'(0)|=1$. So $g(\zeta)=u\zeta$ with $|u|=1$ by
+Theorem~\ref{thm:schwarz-lemma}(2), and $f$ is injective.
 \end{proof}
 
 \begin{definition}[Automorphisms of the disc]\label{def:disc-automorphism}

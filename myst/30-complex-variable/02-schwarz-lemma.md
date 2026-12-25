@@ -24,6 +24,7 @@ This page contains:
 
 - {prf:ref}`thm-schwarz-lemma`: the Schwarz lemma, with the case of equality;
 - {prf:ref}`cor-schwarz-lemma-discs`: the same for discs of any centre and radius;
+- {prf:ref}`cor-schwarz-lemma-not-injective`: a strict inequality for maps that are not injective;
 - {prf:ref}`def-disc-automorphism` and {prf:ref}`prop-disc-moebius`: the
   automorphisms $\varphi_a(z)=(z-a)/(1-\bar az)$ of the disc;
 - {prf:ref}`thm-disc-automorphisms`: the group of all automorphisms of the disc;
@@ -78,14 +79,24 @@ $$
 |f(z)-f(c)|\le\frac{R_2}{R_1}|z-c|\quad\text{for all }z\in B,\qquad
 |f'(c)|\le\frac{R_2}{R_1}.
 $$
-If $f$ is not injective, then $|f'(c)|<R_2/R_1$.
 :::
 
 :::{prf:proof}
 {prf:ref}`thm-schwarz-lemma` applies to $g(\zeta)=(f(c+R_1\zeta)-f(c))/R_2$ for
-$\zeta\in\mathbb{D}$. Its first part gives the two inequalities, since $g'(0)=R_1f'(c)/R_2$. If
-$|f'(c)|=R_2/R_1$, then $|g'(0)|=1$, so $g(\zeta)=u\zeta$ with $|u|=1$ by the second part, and
-$f$ is injective.
+$\zeta\in\mathbb{D}$. Its first part gives the two inequalities, since $g'(0)=R_1f'(c)/R_2$.
+:::
+
+:::{prf:corollary} Derivative of a map that is not injective
+:label: cor-schwarz-lemma-not-injective
+
+Let $c$, $R_1$, $R_2$, $B$, and $f$ be as in {prf:ref}`cor-schwarz-lemma-discs`. If $f$ is not
+injective on $B$, then $|f'(c)|<R_2/R_1$.
+:::
+
+:::{prf:proof}
+By {prf:ref}`cor-schwarz-lemma-discs`, $|f'(c)|\le R_2/R_1$. Suppose that $|f'(c)|=R_2/R_1$. Then the
+function $g(\zeta)=(f(c+R_1\zeta)-f(c))/R_2$ on $\mathbb{D}$ has $|g'(0)|=1$. So $g(\zeta)=u\zeta$ with $|u|=1$ by
+{prf:ref}`thm-schwarz-lemma`(2), and $f$ is injective.
 :::
 
 :::{prf:definition} Automorphisms of the disc

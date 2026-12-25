@@ -2576,6 +2576,7 @@
   "kind": "theorem",
   "line": 416,
   "labels": [
+   "prop:functional-calculus-homomorphisms",
    "prop:spectrum-homomorphisms"
   ],
   "sha256": null,
@@ -5186,6 +5187,750 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CFC.abs",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean",
+  "kind": "def",
+  "line": 45,
+  "labels": [
+   "def:absolute-value-cstar"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.abs_eq_cfcₙ_coe_norm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean",
+  "kind": "lemma",
+  "line": 191,
+  "labels": [
+   "prop:absolute-value-normal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.abs_mul_abs",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean",
+  "kind": "lemma",
+  "line": 63,
+  "labels": [
+   "prop:absolute-value-cstar-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.abs_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean",
+  "kind": "lemma",
+  "line": 52,
+  "labels": [
+   "prop:absolute-value-cstar-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.abs_of_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean",
+  "kind": "lemma",
+  "line": 119,
+  "labels": [
+   "prop:absolute-value-cstar-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.abs_smul",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean",
+  "kind": "lemma",
+  "line": 182,
+  "labels": [
+   "prop:absolute-value-cstar-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.abs_star",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean",
+  "kind": "lemma",
+  "line": 54,
+  "labels": [
+   "prop:absolute-value-normal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.commute_abs_self",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean",
+  "kind": "lemma",
+  "line": 91,
+  "labels": [
+   "prop:absolute-value-normal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.concaveOn_cfcₙ_rpowIntegrand₀₁",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/IntegralRepresentation.lean",
+  "kind": "lemma",
+  "line": 718,
+  "labels": [
+   "cor:resolvent-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.concaveOn_log",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Order.lean",
+  "kind": "lemma",
+  "line": 106,
+  "labels": [
+   "thm:logarithm-operator-monotone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.concaveOn_nnrpow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Order.lean",
+  "kind": "lemma",
+  "line": 106,
+  "labels": [
+   "thm:powers-operator-convex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.concaveOn_rpow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Order.lean",
+  "kind": "lemma",
+  "line": 151,
+  "labels": [
+   "thm:powers-operator-convex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.continuousOn_log",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean",
+  "kind": "lemma",
+  "line": 178,
+  "labels": [
+   "thm:logarithm-exponential"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.continuousOn_nnrpow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Isometric.lean",
+  "kind": "lemma",
+  "line": 63,
+  "labels": [
+   "thm:powers-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.continuousOn_rpow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Isometric.lean",
+  "kind": "lemma",
+  "line": 88,
+  "labels": [
+   "thm:powers-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.continuous_abs",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean",
+  "kind": "lemma",
+  "line": 293,
+  "labels": [
+   "prop:absolute-value-cstar-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.exists_measure_nnrpow_eq_integral_cfcₙ_rpowIntegrand₀₁",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/IntegralRepresentation.lean",
+  "kind": "lemma",
+  "line": 545,
+  "labels": [
+   "prop:power-integrals-elements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.exists_measure_nnrpow_eq_integral_cfcₙ_rpowIntegrand₁₂",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/IntegralRepresentation.lean",
+  "kind": "lemma",
+  "line": 589,
+  "labels": [
+   "prop:power-integrals-elements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.exists_measure_rpow_eq_integral_cfc_rpowIntegrand₁₀",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/IntegralRepresentation.lean",
+  "kind": "lemma",
+  "line": 644,
+  "labels": [
+   "prop:power-integrals-elements"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.exists_pos_algebraMap_le_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+  "kind": "lemma",
+  "line": 133,
+  "labels": [
+   "thm:positive-invertible"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.exp_eq_normedSpace_exp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean",
+  "kind": "lemma",
+  "line": 68,
+  "labels": [
+   "prop:functional-calculus-power-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.exp_log",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean",
+  "kind": "lemma",
+  "line": 170,
+  "labels": [
+   "thm:logarithm-exponential"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.isUnit_rpow_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+  "kind": "lemma",
+  "line": 544,
+  "labels": [
+   "thm:powers-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.log",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean",
+  "kind": "def",
+  "line": 120,
+  "labels": [
+   "def:logarithm-positive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.log_algebraMap",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean",
+  "kind": "lemma",
+  "line": 130,
+  "labels": [
+   "prop:logarithm-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.log_exp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean",
+  "kind": "lemma",
+  "line": 163,
+  "labels": [
+   "thm:logarithm-exponential"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.log_monotoneOn",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Order.lean",
+  "kind": "lemma",
+  "line": 80,
+  "labels": [
+   "thm:logarithm-operator-monotone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.log_pow'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean",
+  "kind": "lemma",
+  "line": 156,
+  "labels": [
+   "prop:logarithm-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.log_smul'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean",
+  "kind": "lemma",
+  "line": 143,
+  "labels": [
+   "prop:logarithm-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.monotoneOn_cfcₙ_rpowIntegrand₀₁",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/IntegralRepresentation.lean",
+  "kind": "lemma",
+  "line": 700,
+  "labels": [
+   "cor:resolvent-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.monotone_nnrpow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Order.lean",
+  "kind": "lemma",
+  "line": 64,
+  "labels": [
+   "thm:loewner-heinz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.monotone_rpow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Order.lean",
+  "kind": "lemma",
+  "line": 132,
+  "labels": [
+   "thm:loewner-heinz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.monotone_sqrt",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Order.lean",
+  "kind": "lemma",
+  "line": 79,
+  "labels": [
+   "thm:loewner-heinz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.negPart_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/PosPart/Basic.lean",
+  "kind": "lemma",
+  "line": 143,
+  "labels": [
+   "cor:positive-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.nnrpow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+  "kind": "def",
+  "line": 86,
+  "labels": [
+   "def:powers-positive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.nnrpow_add",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+  "kind": "lemma",
+  "line": 110,
+  "labels": [
+   "thm:powers-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.nnrpow_inv_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+  "kind": "lemma",
+  "line": 168,
+  "labels": [
+   "thm:powers-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.nnrpow_nnrpow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+  "kind": "lemma",
+  "line": 147,
+  "labels": [
+   "thm:powers-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.norm_abs",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean",
+  "kind": "lemma",
+  "line": 314,
+  "labels": [
+   "prop:absolute-value-cstar-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.norm_nnrpow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Isometric.lean",
+  "kind": "lemma",
+  "line": 45,
+  "labels": [
+   "thm:powers-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.posPart_add_negPart",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean",
+  "kind": "lemma",
+  "line": 131,
+  "labels": [
+   "thm:positive-negative-parts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.posPart_mul_negPart",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/PosPart/Basic.lean",
+  "kind": "lemma",
+  "line": 57,
+  "labels": [
+   "cor:positive-decomposition",
+   "thm:positive-negative-parts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.posPart_negPart_unique",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/PosPart/Basic.lean",
+  "kind": "lemma",
+  "line": 231,
+  "labels": [
+   "thm:positive-negative-parts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.posPart_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/PosPart/Basic.lean",
+  "kind": "lemma",
+  "line": 138,
+  "labels": [
+   "cor:positive-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.posPart_sub_negPart",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/PosPart/Basic.lean",
+  "kind": "lemma",
+  "line": 76,
+  "labels": [
+   "cor:positive-decomposition",
+   "thm:positive-negative-parts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.quasispectrum_abs",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean",
+  "kind": "lemma",
+  "line": 204,
+  "labels": [
+   "prop:absolute-value-normal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.rpow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+  "kind": "def",
+  "line": 394,
+  "labels": [
+   "def:powers-positive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.rpow_add",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+  "kind": "lemma",
+  "line": 451,
+  "labels": [
+   "thm:powers-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.rpow_neg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+  "kind": "lemma",
+  "line": 510,
+  "labels": [
+   "thm:powers-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.rpow_rpow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+  "kind": "lemma",
+  "line": 460,
+  "labels": [
+   "thm:powers-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.spectrum_rpow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+  "kind": "lemma",
+  "line": 537,
+  "labels": [
+   "thm:powers-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.sqrt",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+  "kind": "def",
+  "line": 229,
+  "labels": [
+   "cor:square-root"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.sqrt_le_sqrt",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Order.lean",
+  "kind": "lemma",
+  "line": 90,
+  "labels": [
+   "rem:squares-not-monotone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.sqrt_mul_sqrt_self",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+  "kind": "lemma",
+  "line": 258,
+  "labels": [
+   "cor:square-root"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.sqrt_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+  "kind": "lemma",
+  "line": 232,
+  "labels": [
+   "cor:square-root"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.sqrt_unique",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+  "kind": "lemma",
+  "line": 276,
+  "labels": [
+   "cor:square-root",
+   "prop:absolute-value-cstar-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CFC.tendsto_cfc_rpow_sub_one_log",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Order.lean",
+  "kind": "lemma",
+  "line": 44,
+  "labels": [
+   "prop:logarithm-limit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CStarAlgebra",
   "source": "mathlib",
   "file": "Mathlib/Analysis/CStarAlgebra/Classes.lean",
@@ -5199,6 +5944,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CStarAlgebra.antitoneOn_ringInverse",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+  "kind": "lemma",
+  "line": 411,
+  "labels": [
+   "prop:inverse-operator-convex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CStarAlgebra.approximateUnit",
   "source": "mathlib",
   "file": "Mathlib/Analysis/CStarAlgebra/ApproximateUnit.lean",
@@ -5206,6 +5964,33 @@
   "line": 217,
   "labels": [
    "thm:approximate-unit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CStarAlgebra.convexOn_ringInverse",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/RingInverseOrder.lean",
+  "kind": "lemma",
+  "line": 39,
+  "labels": [
+   "prop:inverse-operator-convex",
+   "thm:powers-operator-convex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CStarAlgebra.convexOn_ringInverse_algebraMap_add",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/RingInverseOrder.lean",
+  "kind": "lemma",
+  "line": 94,
+  "labels": [
+   "cor:resolvent-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -5277,6 +6062,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CStarAlgebra.inv_le_inv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+  "kind": "lemma",
+  "line": 339,
+  "labels": [
+   "lem:inverse-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CStarAlgebra.inv_le_inv_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+  "kind": "lemma",
+  "line": 354,
+  "labels": [
+   "lem:inverse-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CStarAlgebra.isBounded_of_bddAbove_of_bddBelow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+  "kind": "lemma",
+  "line": 514,
+  "labels": [
+   "prop:positive-cone-closed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CStarAlgebra.isClosed_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+  "kind": "lemma",
+  "line": 522,
+  "labels": [
+   "prop:positive-cone-closed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CStarAlgebra.isMulCommutative_nonUnital_adjoin",
   "source": "mathlib",
   "file": "Mathlib/Analysis/CStarAlgebra/Fuglede.lean",
@@ -5303,6 +6140,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CStarAlgebra.isStrictlyPositive_tfae",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+  "kind": "theorem",
+  "line": 804,
+  "labels": [
+   "thm:positive-invertible"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CStarAlgebra.mul_self_le_of_nonneg_of_norm_le_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+  "kind": "lemma",
+  "line": 613,
+  "labels": [
+   "prop:powers-contraction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CStarAlgebra.nnrpow_le_nnrpow_of_nonneg_of_norm_le_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+  "kind": "lemma",
+  "line": 596,
+  "labels": [
+   "prop:powers-contraction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CStarAlgebra.nonneg_iff_eq_star_mul_self",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
@@ -5316,6 +6192,123 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CStarAlgebra.nonneg_iff_exists_isSelfAdjoint_and_eq_mul_self",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean",
+  "kind": "theorem",
+  "line": 373,
+  "labels": [
+   "lem:positivity-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CStarAlgebra.norm_le_iff_le_algebraMap",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+  "kind": "lemma",
+  "line": 208,
+  "labels": [
+   "cor:spectral-bounds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CStarAlgebra.norm_le_norm_of_le_of_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+  "kind": "lemma",
+  "line": 440,
+  "labels": [
+   "prop:order-norm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CStarAlgebra.norm_mem_spectrum_of_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+  "kind": "lemma",
+  "line": 204,
+  "labels": [
+   "cor:spectral-bounds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CStarAlgebra.norm_or_neg_norm_mem_spectrum",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+  "kind": "lemma",
+  "line": 186,
+  "labels": [
+   "cor:spectral-bounds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CStarAlgebra.norm_posPart_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+  "kind": "theorem",
+  "line": 478,
+  "labels": [
+   "prop:order-norm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CStarAlgebra.norm_sub_le_max_of_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+  "kind": "lemma",
+  "line": 507,
+  "labels": [
+   "prop:order-norm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CStarAlgebra.pow_monotone",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+  "kind": "lemma",
+  "line": 639,
+  "labels": [
+   "prop:powers-contraction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CStarAlgebra.rpow_neg_one_le_rpow_neg_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+  "kind": "lemma",
+  "line": 380,
+  "labels": [
+   "thm:loewner-heinz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CStarAlgebra.span_unitary",
   "source": "mathlib",
   "file": "Mathlib/Analysis/CStarAlgebra/Unitary/Span.lean",
@@ -5323,6 +6316,45 @@
   "line": 108,
   "labels": [
    "cor:four-unitaries"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CStarAlgebra.spectralOrder",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Basic.lean",
+  "kind": "def",
+  "line": 358,
+  "labels": [
+   "prop:positive-cone-closed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CStarAlgebra.spectralOrderedRing",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Basic.lean",
+  "kind": "lemma",
+  "line": 379,
+  "labels": [
+   "thm:astar-a-positive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CStarAlgebra.star_left_conjugate_le_norm_smul",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+  "kind": "lemma",
+  "line": 463,
+  "labels": [
+   "prop:order-norm"
   ],
   "sha256": null,
   "group": 2,
@@ -10424,6 +11456,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Commute.cfc",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Commute.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "prop:functional-calculus-commutation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Commute.cfcAbs_cfcAbs",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean",
+  "kind": "lemma",
+  "line": 86,
+  "labels": [
+   "prop:absolute-value-normal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Commute.cfcAbs_mul_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Abs.lean",
+  "kind": "lemma",
+  "line": 95,
+  "labels": [
+   "prop:absolute-value-normal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Commute.cfcₙ",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Commute.lean",
+  "kind": "theorem",
+  "line": 161,
+  "labels": [
+   "prop:functional-calculus-commutation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Commute.expUnitary",
   "source": "mathlib",
   "file": "Mathlib/Analysis/CStarAlgebra/Exponential.lean",
@@ -10483,6 +11567,19 @@
   "line": 197,
   "labels": [
    "prop:gelfand-radius-commuting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Commute.mul_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Instances.lean",
+  "kind": "lemma",
+  "line": 432,
+  "labels": [
+   "prop:powers-commuting"
   ],
   "sha256": null,
   "group": 2,
@@ -13199,6 +14296,19 @@
   "line": 241,
   "labels": [
    "prop:strongly-measurable-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Continuous.cfc_fun",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Continuity.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "cor:functional-calculus-parameters"
   ],
   "sha256": null,
   "group": 2,
@@ -17594,6 +18704,45 @@
   "line": 194,
   "labels": [
    "def:relative-continuity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousOn.cfc",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Continuity.lean",
+  "kind": "theorem",
+  "line": 314,
+  "labels": [
+   "cor:functional-calculus-continuous-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousOn.cfc'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Continuity.lean",
+  "kind": "theorem",
+  "line": 327,
+  "labels": [
+   "cor:functional-calculus-continuous-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousOn.cfc_of_mem_nhdsSet",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Continuity.lean",
+  "kind": "theorem",
+  "line": 344,
+  "labels": [
+   "cor:functional-calculus-continuous-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -45245,6 +46394,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsGreatest.norm_cfc",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Isometric.lean",
+  "kind": "lemma",
+  "line": 72,
+  "labels": [
+   "prop:functional-calculus-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsGδ",
   "source": "mathlib",
   "file": "Mathlib/Topology/GDelta/Basic.lean",
@@ -48919,6 +50081,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsSelfAdjoint.commute_cfc",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Commute.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "prop:functional-calculus-commutation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsSelfAdjoint.commute_cfcₙ",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Commute.lean",
+  "kind": "theorem",
+  "line": 171,
+  "labels": [
+   "prop:functional-calculus-commutation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsSelfAdjoint.conj_adjoint",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
@@ -48953,6 +50141,20 @@
   "line": 225,
   "labels": [
    "prop:exponential-involution"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsSelfAdjoint.exp_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean",
+  "kind": "lemma",
+  "line": 91,
+  "labels": [
+   "prop:functional-calculus-power-series",
+   "thm:logarithm-exponential"
   ],
   "sha256": null,
   "group": 2,
@@ -48998,6 +50200,33 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsSelfAdjoint.le_algebraMap_norm_self",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+  "kind": "lemma",
+  "line": 155,
+  "labels": [
+   "cor:spectral-bounds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsSelfAdjoint.log",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic.lean",
+  "kind": "lemma",
+  "line": 123,
+  "labels": [
+   "prop:logarithm-rules",
+   "thm:logarithm-exponential"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsSelfAdjoint.map'",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Order/Star/Basic.lean",
@@ -49019,6 +50248,45 @@
   "labels": [
    "cor:spectrum-special",
    "prop:positive-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsSelfAdjoint.neg_algebraMap_norm_le_self",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+  "kind": "lemma",
+  "line": 163,
+  "labels": [
+   "cor:spectral-bounds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsSelfAdjoint.norm_eq_max_norm_posPart_negPart",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/PosPart/Isometric.lean",
+  "kind": "lemma",
+  "line": 44,
+  "labels": [
+   "thm:positive-negative-parts"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsSelfAdjoint.norm_le_max_of_le_of_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+  "kind": "theorem",
+  "line": 500,
+  "labels": [
+   "prop:order-norm"
   ],
   "sha256": null,
   "group": 2,
@@ -49696,7 +50964,8 @@
   "kind": "lemma",
   "line": 183,
   "labels": [
-   "cor:fuglede-putnam-cstar"
+   "cor:fuglede-putnam-cstar",
+   "prop:functional-calculus-commutation"
   ],
   "sha256": null,
   "group": 2,
@@ -49868,6 +51137,19 @@
   "line": 324,
   "labels": [
    "prop:stationary-basics"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsStrictlyPositive.of_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+  "kind": "lemma",
+  "line": 393,
+  "labels": [
+   "thm:positive-invertible"
   ],
   "sha256": null,
   "group": 2,
@@ -60195,6 +61477,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.integral_monotoneOn_of_integrand_ae",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/Bochner/Basic.lean",
+  "kind": "lemma",
+  "line": 691,
+  "labels": [
+   "prop:integrals-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.integral_smul",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Integral/Bochner/Basic.lean",
@@ -66590,6 +67885,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "NonUnitalStarAlgHom.map_cfcₙ",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unique.lean",
+  "kind": "lemma",
+  "line": 443,
+  "labels": [
+   "prop:functional-calculus-homomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "NonUnitalStarAlgHom.map_le_map_iff",
   "source": "mathlib",
   "file": "Mathlib/Analysis/CStarAlgebra/Hom.lean",
@@ -66914,7 +68222,8 @@
   "kind": "theorem",
   "line": 507,
   "labels": [
-   "prop:exponential-continuous"
+   "prop:exponential-continuous",
+   "thm:logarithm-exponential"
   ],
   "sha256": null,
   "group": 2,
@@ -67057,7 +68366,8 @@
   "kind": "theorem",
   "line": 529,
   "labels": [
-   "thm:exponential-sum"
+   "thm:exponential-sum",
+   "thm:logarithm-exponential"
   ],
   "sha256": null,
   "group": 2,
@@ -76792,6 +78102,7 @@
   "kind": "lemma",
   "line": 86,
   "labels": [
+   "cor:functional-calculus-products",
    "prop:quasi-spectrum-rules"
   ],
   "sha256": null,
@@ -76805,6 +78116,7 @@
   "kind": "lemma",
   "line": 74,
   "labels": [
+   "cor:functional-calculus-products",
    "prop:spectrum-products"
   ],
   "sha256": null,
@@ -82971,6 +84283,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.integral_rpowIntegrand₀₁_one_pos",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/IntegralRepresentation.lean",
+  "kind": "lemma",
+  "line": 331,
+  "labels": [
+   "lem:power-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.isScalarTower",
   "source": "mathlib",
   "file": "Mathlib/Topology/Instances/RealVectorSpace.lean",
@@ -83017,6 +84342,45 @@
   "line": 441,
   "labels": [
    "prop:fourier-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.rpow_eq_const_mul_integral",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/IntegralRepresentation.lean",
+  "kind": "lemma",
+  "line": 340,
+  "labels": [
+   "lem:power-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.rpow_eq_const_mul_integral_rpowIntegrandNeg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/IntegralRepresentation.lean",
+  "kind": "lemma",
+  "line": 484,
+  "labels": [
+   "lem:power-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.rpow_eq_const_mul_integral_rpowIntegrand₁₂",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/IntegralRepresentation.lean",
+  "kind": "lemma",
+  "line": 412,
+  "labels": [
+   "lem:power-integrals"
   ],
   "sha256": null,
   "group": 2,
@@ -91338,6 +92702,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SpectrumRestricts.nnReal_iff_nnNorm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Basic.lean",
+  "kind": "lemma",
+  "line": 227,
+  "labels": [
+   "lem:positivity-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SpectrumRestricts.nnreal_add",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Basic.lean",
+  "kind": "lemma",
+  "line": 240,
+  "labels": [
+   "cor:positive-cone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SpectrumRestricts.smul_of_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Basic.lean",
+  "kind": "lemma",
+  "line": 269,
+  "labels": [
+   "cor:positive-cone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "StableUnderGeneralization",
   "source": "mathlib",
   "file": "Mathlib/Topology/Inseparable.lean",
@@ -91501,6 +92904,19 @@
   "line": 315,
   "labels": [
    "cor:unique-norm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StarAlgHom.map_cfc",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unique.lean",
+  "kind": "lemma",
+  "line": 492,
+  "labels": [
+   "prop:functional-calculus-homomorphisms"
   ],
   "sha256": null,
   "group": 2,
@@ -105882,6 +107298,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Unitization.cfcₙ_eq_cfc_inr",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Basic.lean",
+  "kind": "lemma",
+  "line": 425,
+  "labels": [
+   "thm:functional-calculus-without-unit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Unitization.fstHom",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Algebra/Unitization.lean",
@@ -110687,6 +112116,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "algebraMap_le_iff_le_spectrum",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+  "kind": "lemma",
+  "line": 1064,
+  "labels": [
+   "cor:spectral-bounds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "antilipschitzWith_iff_le_mul_dist",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
@@ -111483,6 +112925,410 @@
   "review": "Mathlib"
  },
  {
+  "decl": "cfcHom",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+  "kind": "def",
+  "line": 237,
+  "labels": [
+   "cor:functional-calculus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cfcHom_eq_of_continuous_of_map_id",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+  "kind": "lemma",
+  "line": 262,
+  "labels": [
+   "prop:functional-calculus-uniqueness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cfcHom_id",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+  "kind": "lemma",
+  "line": 248,
+  "labels": [
+   "cor:functional-calculus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cfc_add",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+  "kind": "lemma",
+  "line": 483,
+  "labels": [
+   "prop:functional-calculus-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cfc_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+  "kind": "lemma",
+  "line": 605,
+  "labels": [
+   "cor:functional-calculus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cfc_const",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+  "kind": "lemma",
+  "line": 397,
+  "labels": [
+   "prop:functional-calculus-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cfc_const_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+  "kind": "lemma",
+  "line": 537,
+  "labels": [
+   "prop:functional-calculus-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cfc_eq_cfc_iff_eqOn",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+  "kind": "lemma",
+  "line": 444,
+  "labels": [
+   "prop:functional-calculus-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cfc_imaginaryPart",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/RealImaginaryPart.lean",
+  "kind": "lemma",
+  "line": 148,
+  "labels": [
+   "prop:functional-calculus-real-part"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cfc_integral",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Integral.lean",
+  "kind": "lemma",
+  "line": 170,
+  "labels": [
+   "prop:functional-calculus-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cfc_integral'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Integral.lean",
+  "kind": "lemma",
+  "line": 131,
+  "labels": [
+   "prop:functional-calculus-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cfc_inv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+  "kind": "lemma",
+  "line": 783,
+  "labels": [
+   "prop:functional-calculus-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cfc_le_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+  "kind": "lemma",
+  "line": 1038,
+  "labels": [
+   "prop:functional-calculus-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cfc_map_pi",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Pi.lean",
+  "kind": "lemma",
+  "line": 99,
+  "labels": [
+   "cor:functional-calculus-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cfc_map_prod",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Pi.lean",
+  "kind": "lemma",
+  "line": 122,
+  "labels": [
+   "cor:functional-calculus-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cfc_map_spectrum",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+  "kind": "lemma",
+  "line": 392,
+  "labels": [
+   "cor:functional-calculus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cfc_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+  "kind": "lemma",
+  "line": 469,
+  "labels": [
+   "prop:functional-calculus-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cfc_nonneg_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+  "kind": "lemma",
+  "line": 936,
+  "labels": [
+   "thm:special-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cfc_polynomial",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+  "kind": "lemma",
+  "line": 595,
+  "labels": [
+   "prop:functional-calculus-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cfc_realPart",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/RealImaginaryPart.lean",
+  "kind": "lemma",
+  "line": 142,
+  "labels": [
+   "prop:functional-calculus-real-part"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cfc_star",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+  "kind": "lemma",
+  "line": 542,
+  "labels": [
+   "prop:functional-calculus-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cfc_unitary_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unitary.lean",
+  "kind": "lemma",
+  "line": 27,
+  "labels": [
+   "thm:special-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cfc_zpow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+  "kind": "lemma",
+  "line": 840,
+  "labels": [
+   "prop:functional-calculus-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cfcₙHom",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/NonUnital.lean",
+  "kind": "def",
+  "line": 134,
+  "labels": [
+   "thm:functional-calculus-without-unit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cfcₙHom_eq_of_continuous_of_map_id",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/NonUnital.lean",
+  "kind": "lemma",
+  "line": 158,
+  "labels": [
+   "thm:functional-calculus-without-unit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cfcₙ_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/NonUnital.lean",
+  "kind": "lemma",
+  "line": 479,
+  "labels": [
+   "thm:functional-calculus-without-unit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cfcₙ_eq_cfc",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/NonUnital.lean",
+  "kind": "lemma",
+  "line": 889,
+  "labels": [
+   "cor:functional-calculus",
+   "thm:functional-calculus-without-unit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cfcₙ_map_pi",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Pi.lean",
+  "kind": "lemma",
+  "line": 41,
+  "labels": [
+   "cor:functional-calculus-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cfcₙ_map_prod",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Pi.lean",
+  "kind": "lemma",
+  "line": 69,
+  "labels": [
+   "cor:functional-calculus-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cfcₙ_map_quasispectrum",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/NonUnital.lean",
+  "kind": "lemma",
+  "line": 333,
+  "labels": [
+   "thm:functional-calculus-without-unit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cfcₙ_mem_elemental",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Range.lean",
+  "kind": "theorem",
+  "line": 204,
+  "labels": [
+   "cor:functional-calculus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "closedAbsConvexHull",
   "source": "mathlib",
   "file": "Mathlib/Analysis/LocallyConvex/AbsConvex.lean",
@@ -112036,6 +113882,19 @@
   "line": 441,
   "labels": [
    "prop:final-topologies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "commute_iff_mul_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Instances.lean",
+  "kind": "lemma",
+  "line": 443,
+  "labels": [
+   "prop:product-positive"
   ],
   "sha256": null,
   "group": 2,
@@ -112957,6 +114816,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "continuousFunctionalCalculus",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Basic.lean",
+  "kind": "def",
+  "line": 115,
+  "labels": [
+   "cor:normal-element"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "continuousFunctionalCalculus_map_id",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Basic.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "cor:normal-element"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "continuousLinearMapOfTendsto",
   "source": "mathlib",
   "file": "Mathlib/Analysis/LocallyConvex/Barrelled.lean",
@@ -112964,6 +114849,33 @@
   "line": 208,
   "labels": [
    "cor:barrelled-pointwise-limit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "continuousOn_cfc",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Continuity.lean",
+  "kind": "theorem",
+  "line": 233,
+  "labels": [
+   "thm:functional-calculus-jointly-continuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "continuousOn_cfc_setProd",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Continuity.lean",
+  "kind": "theorem",
+  "line": 253,
+  "labels": [
+   "cor:functional-calculus-parameters",
+   "thm:functional-calculus-jointly-continuous"
   ],
   "sha256": null,
   "group": 2,
@@ -117365,6 +119277,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "integrable_cfc",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Integral.lean",
+  "kind": "lemma",
+  "line": 98,
+  "labels": [
+   "prop:functional-calculus-integrals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "interior",
   "source": "mathlib",
   "file": "Mathlib/Topology/Defs/Basic.lean",
@@ -120378,6 +122303,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isSelfAdjoint_iff_isStarNormal_and_quasispectrumRestricts",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Instances.lean",
+  "kind": "lemma",
+  "line": 341,
+  "labels": [
+   "thm:special-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isSemilinearSet_iff",
   "source": "mathlib",
   "file": "Mathlib/ModelTheory/Arithmetic/Presburger/Semilinear/Defs.lean",
@@ -120795,6 +122733,46 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isUnit_cfc_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+  "kind": "lemma",
+  "line": 743,
+  "labels": [
+   "prop:functional-calculus-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isometry_cfcHom",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Isometric.lean",
+  "kind": "lemma",
+  "line": 45,
+  "labels": [
+   "cor:functional-calculus",
+   "cor:normal-element"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isometry_cfcₙHom",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Isometric.lean",
+  "kind": "lemma",
+  "line": 264,
+  "labels": [
+   "thm:functional-calculus-without-unit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isometry_iff_dist_eq",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
@@ -120854,6 +122832,19 @@
   "line": 106,
   "labels": [
    "prop:constructible-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "le_algebraMap_iff_spectrum_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
+  "kind": "lemma",
+  "line": 1059,
+  "labels": [
+   "cor:spectral-bounds"
   ],
   "sha256": null,
   "group": 2,
@@ -120920,6 +122911,19 @@
   "line": 672,
   "labels": [
    "prop:finer-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "le_iff_norm_sqrt_mul_rpow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.lean",
+  "kind": "lemma",
+  "line": 302,
+  "labels": [
+   "lem:conjugation-square-root"
   ],
   "sha256": null,
   "group": 2,
@@ -121076,6 +123080,19 @@
   "line": 351,
   "labels": [
    "prop:orthogonality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "lipschitzOnWith_cfc_fun",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Continuity.lean",
+  "kind": "lemma",
+  "line": 161,
+  "labels": [
+   "thm:functional-calculus-jointly-continuous"
   ],
   "sha256": null,
   "group": 2,
@@ -122741,6 +124758,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "nonneg_iff_isSelfAdjoint_and_quasispectrumRestricts",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Instances.lean",
+  "kind": "lemma",
+  "line": 417,
+  "labels": [
+   "thm:special-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "norm_add_sq",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/Basic.lean",
@@ -124012,6 +126042,33 @@
   "line": 969,
   "labels": [
    "def:hausdorff-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "range_cfcHom",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Range.lean",
+  "kind": "theorem",
+  "line": 54,
+  "labels": [
+   "cor:functional-calculus"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "range_cfcₙHom",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Range.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "cor:normal-element",
+   "thm:functional-calculus-without-unit"
   ],
   "sha256": null,
   "group": 2,
@@ -125526,6 +127583,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "spectrum_imaginaryPart",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/RealImaginaryPart.lean",
+  "kind": "lemma",
+  "line": 132,
+  "labels": [
+   "prop:functional-calculus-real-part"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "spectrum_realPart",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/RealImaginaryPart.lean",
+  "kind": "lemma",
+  "line": 124,
+  "labels": [
+   "prop:functional-calculus-real-part"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "spectrum_star_mul_self_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Basic.lean",
+  "kind": "lemma",
+  "line": 284,
+  "labels": [
+   "thm:astar-a-positive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "stableUnderGeneralization_iff_exists_sInter_eq",
   "source": "mathlib",
   "file": "Mathlib/Topology/Inseparable.lean",
@@ -125624,6 +127720,19 @@
   "line": 290,
   "labels": [
    "prop:stable-under-specialisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "star_left_conjugate_le_conjugate",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Order/Star/Basic.lean",
+  "kind": "theorem",
+  "line": 264,
+  "labels": [
+   "cor:order-conjugation"
   ],
   "sha256": null,
   "group": 2,
@@ -127505,6 +129614,19 @@
    "def:cstar-algebra",
    "def:self-adjoint-operator",
    "def:unitary-group-cstar"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "unitary_iff_isStarNormal_and_spectrum_subset_unitary",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unitary.lean",
+  "kind": "lemma",
+  "line": 42,
+  "labels": [
+   "thm:special-spectrum"
   ],
   "sha256": null,
   "group": 2,
@@ -137089,7 +139211,7 @@
   "kind": "theorem",
   "line": 52,
   "labels": [
-   "cor:schwarz-lemma-discs"
+   "cor:schwarz-lemma-not-injective"
   ],
   "sha256": null,
   "group": 2,

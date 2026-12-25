@@ -15,17 +15,19 @@ thm:schwarz-lemma:
 
 cor:schwarz-lemma-discs:
   - decl: [Complex.dist_le_div_mul_dist_of_mapsTo_ball, Complex.norm_deriv_le_div_of_mapsTo_ball]
-    match: partial
+    match: general
     note: >-
       The two inequalities, for maps to a normed space over ℂ. The bound for f z also
       holds in Lean for maps between two normed spaces.
     checked: 2026-12-25
+
+cor:schwarz-lemma-not-injective:
   - decl: [TauCeti.norm_deriv_lt_div_of_not_injOn]
     source: tauceti
-    match: partial
+    match: general
     note: >-
-      The strict inequality for a map that is not injective, with values in a strictly
-      convex normed space over ℂ.
+      For maps to a strictly convex normed space over ℂ. The values are assumed to lie in
+      the closed ball with centre g c and radius R₂, as on the page.
     checked: 2026-12-25
 
 def:disc-automorphism:
