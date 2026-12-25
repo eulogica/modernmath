@@ -425,6 +425,9 @@ stem	primary	secondary	note
 47-operator-theory/05-unbounded-operators	47B25	47A05 46C05	partially defined operators; after the bounded ones, which it uses
 49-calculus-of-variations/01-direct-method	49J45	49J27 49J10 46B10	minima of functionals on reflexive Banach spaces (49J27, 46B10); integral functionals (49J10)
 49-calculus-of-variations/02-variational-inequalities	49J40	49K27 46C05	the first variation at a minimum on a convex set (49K27); projections in Hilbert spaces (46C05)
+52-convex-and-discrete-geometry/01-convex-sets	52A05		convex sets and convex hulls
+52-convex-and-discrete-geometry/02-caratheodory-radon-helly	52A35		the Carathéodory theorem, the Radon theorem, and the Helly theorem
+52-convex-and-discrete-geometry/03-convex-functions	52A41	26A51	convex functions; convexity of a real function of one variable (26A51)
 54-general-topology/08-topological-spaces	54A05		open and closed sets, neighbourhoods, interior, closure, frontier and dense sets
 54-general-topology/09-filter-convergence	54A20		limits and cluster points of filters, maps, sequences and nets
 54-general-topology/10-comparison-of-topologies	54A10		finer and coarser topologies, generated topologies, the lattice of topologies, discrete and indiscrete spaces

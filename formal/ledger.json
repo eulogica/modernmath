@@ -13662,6 +13662,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ConcaveOn",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Function.lean",
+  "kind": "def",
+  "line": 62,
+  "labels": [
+   "def:convex-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConcaveOn.exists_le_of_mem_convexHull",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Jensen.lean",
+  "kind": "lemma",
+  "line": 386,
+  "labels": [
+   "thm:convex-maximum-principle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConcaveOn.le_map_centerMass",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Jensen.lean",
+  "kind": "theorem",
+  "line": 60,
+  "labels": [
+   "thm:jensen"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConcaveOn.le_map_sum",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Jensen.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "thm:jensen"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConcaveOn.min_le_of_mem_Icc",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Jensen.lean",
+  "kind": "lemma",
+  "line": 408,
+  "labels": [
+   "prop:convex-on-interval"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ConditionallyCompleteLinearOrder",
   "source": "mathlib",
   "file": "Mathlib/Order/ConditionallyCompleteLattice/Defs.lean",
@@ -19439,6 +19504,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Convex",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Basic.lean",
+  "kind": "def",
+  "line": 53,
+  "labels": [
+   "def:convex-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convex.add",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Basic.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "prop:sum-convex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Convex.contractibleSpace",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Contractible.lean",
@@ -19452,6 +19543,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Convex.helly_theorem",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Radon.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "thm:helly-finite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convex.helly_theorem_compact",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Radon.lean",
+  "kind": "theorem",
+  "line": 220,
+  "labels": [
+   "thm:helly-compact"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Convex.lipschitzOnWith_of_nnNorm_deriv_le",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Calculus/MeanValue.lean",
@@ -19459,6 +19576,19 @@
   "line": 759,
   "labels": [
    "ex:lipschitz-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convex.radon_partition",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Radon.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "thm:radon"
   ],
   "sha256": null,
   "group": 2,
@@ -19498,7 +19628,60 @@
   "kind": "def",
   "line": 57,
   "labels": [
+   "def:convex-function",
    "def:convex-functional"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexOn.exists_ge_of_mem_convexHull",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Jensen.lean",
+  "kind": "lemma",
+  "line": 376,
+  "labels": [
+   "thm:convex-maximum-principle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexOn.le_max_of_mem_Icc",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Jensen.lean",
+  "kind": "lemma",
+  "line": 402,
+  "labels": [
+   "prop:convex-on-interval"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexOn.map_centerMass_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Jensen.lean",
+  "kind": "theorem",
+  "line": 51,
+  "labels": [
+   "thm:jensen"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConvexOn.map_sum_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Jensen.lean",
+  "kind": "theorem",
+  "line": 66,
+  "labels": [
+   "thm:jensen"
   ],
   "sha256": null,
   "group": 2,
@@ -26379,6 +26562,32 @@
   "line": 310,
   "labels": [
    "prop:truncated-infimum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.centerMass",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Combination.lean",
+  "kind": "def",
+  "line": 47,
+  "labels": [
+   "def:convex-combination"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.centerMass_eq_of_sum_1",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Combination.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "def:convex-combination"
   ],
   "sha256": null,
   "group": 2,
@@ -96563,13 +96772,53 @@
   "review": "Mathlib"
  },
  {
+  "decl": "StrictConcaveOn",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Function.lean",
+  "kind": "def",
+  "line": 72,
+  "labels": [
+   "def:strictly-convex-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConcaveOn.map_sum_eq_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Jensen.lean",
+  "kind": "lemma",
+  "line": 264,
+  "labels": [
+   "thm:jensen-equality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConcaveOn.map_sum_eq_iff'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Jensen.lean",
+  "kind": "lemma",
+  "line": 291,
+  "labels": [
+   "thm:jensen-equality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "StrictConvexOn",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Function.lean",
   "kind": "def",
   "line": 67,
   "labels": [
-   "def:convex-functional"
+   "def:convex-functional",
+   "def:strictly-convex-function"
   ],
   "sha256": null,
   "group": 2,
@@ -96583,6 +96832,32 @@
   "line": 1105,
   "labels": [
    "cor:convex-minimum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConvexOn.map_sum_eq_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Jensen.lean",
+  "kind": "lemma",
+  "line": 244,
+  "labels": [
+   "thm:jensen-equality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictConvexOn.map_sum_eq_iff'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Jensen.lean",
+  "kind": "lemma",
+  "line": 274,
+  "labels": [
+   "thm:jensen-equality"
   ],
   "sha256": null,
   "group": 2,
@@ -118780,6 +119055,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "convexHull",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Hull.lean",
+  "kind": "def",
+  "line": 48,
+  "labels": [
+   "def:convex-hull"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "convexHull_eq_union",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Caratheodory.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "thm:caratheodory"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "convexHull_min",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Hull.lean",
+  "kind": "theorem",
+  "line": 66,
+  "labels": [
+   "def:convex-hull"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "convexHull_union_neg_eq_absConvexHull",
   "source": "mathlib",
   "file": "Mathlib/Analysis/LocallyConvex/AbsConvex.lean",
@@ -118793,6 +119107,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "convex_convexHull",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Hull.lean",
+  "kind": "theorem",
+  "line": 55,
+  "labels": [
+   "def:convex-hull"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "convex_iInter",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Basic.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "prop:intersection-convex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "convex_iff_add_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Basic.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "def:convex-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "convex_sInter",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Basic.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "prop:intersection-convex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "convex_setOfPred_holderWith",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Holder.lean",
@@ -118800,6 +119166,19 @@
   "line": 322,
   "labels": [
    "prop:holder-exponents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "convex_univ",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Basic.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "prop:intersection-convex"
   ],
   "sha256": null,
   "group": 2,
@@ -119739,6 +120118,19 @@
   "line": 741,
   "labels": [
    "prop:hereditarily-lindelof"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "eq_pos_convex_span_of_mem_convexHull",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Caratheodory.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "thm:caratheodory"
   ],
   "sha256": null,
   "group": 2,
@@ -128070,6 +128462,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "mem_convexHull_iff_exists_fintype",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Combination.lean",
+  "kind": "lemma",
+  "line": 381,
+  "labels": [
+   "thm:convex-hull-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "mem_derivedSet",
   "source": "mathlib",
   "file": "Mathlib/Topology/DerivedSet.lean",
@@ -132165,6 +132570,19 @@
   "line": 196,
   "labels": [
    "prop:closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "subset_convexHull",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Hull.lean",
+  "kind": "theorem",
+  "line": 52,
+  "labels": [
+   "def:convex-hull"
   ],
   "sha256": null,
   "group": 2,
