@@ -318,10 +318,20 @@ hemicontinuous ({prf:ref}`prop-hemicontinuous-inverse`), and so is $F$ ({prf:ref
 
 The page follows Chapter 17 of the book of Aliprantis and Border {cite:p}`AliprantisBorder2006`,
 who call set-valued maps correspondences and say that their theory was first codified by Berge (p.
-556 of {cite}`AliprantisBorder2006`). Michael calls them carriers and speaks of lower
-semicontinuous carriers (p. 362 of {cite}`Michael1956`). For maps whose values are closed sets,
-Engelking refers for the two notions of semicontinuity to works of Kuratowski of 1932 and 1963
-(Problem 1.7.17 of {cite}`Engelking1989`).
+556 of {cite}`AliprantisBorder2006`). Berge's book of 1959 defines the two notions of
+semicontinuity at a point as in {prf:ref}`def-hemicontinuous`, and requires of an upper
+semicontinuous map also that its values are compact (Chapter VI, §1, pp. 114–115 of
+{cite}`Berge1959`). Michael calls set-valued maps carriers and speaks of lower semicontinuous
+carriers (p. 362 of {cite}`Michael1956`). For maps whose values are closed sets, Engelking refers
+for the two notions of semicontinuity to works of Kuratowski of 1932 and 1963 (Problem 1.7.17 of
+{cite}`Engelking1989`).
+
+According to Berge, Kuratowski and Bouligand introduced the two notions independently in 1932 (p.
+114, note 1 of {cite}`Berge1959`). The paper of Kuratowski is about maps whose values are nonempty
+closed subsets of a compact metric space. It defines the two notions by limits of sequences of
+sets, remarks that a map with both properties is continuous for the Hausdorff distance, and shows
+that a map is upper semicontinuous if and only if its graph is closed (pp. 148–149 and 151 of
+{cite}`Kuratowski1932`).
 
 Michael published {prf:ref}`thm-michael-selection` in 1956. He stated it for Banach spaces, with
 the remark that the proof gives it for Fréchet spaces too, and proved that it characterises

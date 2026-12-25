@@ -288,7 +288,10 @@ We apply {prf:ref}`thm-order-moebius-inversion` (1) to the sets of {prf:ref}`pro
 
 % history
 
-Möbius found the inversion formula for the positive integers with divisibility in 1832 (Section 3, Example 1 of {cite}`Rota1964`). The idea of
+The inversion formula for the positive integers with divisibility goes back to a paper of Möbius of 1832 (Section 3, Example 1 of {cite}`Rota1964`). The paper is about
+series: if $f(x)=a_1F(x)+a_2F(x^2)+a_3F(x^3)+\cdots$, then $F(x)=b_1f(x)+b_2f(x^2)+b_3f(x^3)+\cdots$, where $a_1b_1=1$ and, for every
+$m>1$, the sum of the products $a_db_{m/d}$ over the divisors $d$ of $m$ is zero. If all $a_m$ are equal to $1$, then $b_m$ is the value
+$\mu(m)$ of the Möbius function (pp. 105–111 of {cite}`Moebius1832`). The idea of
 the incidence algebra can be traced back to Dedekind and E. T. Bell (Notes to Chapter 3 of {cite}`Stanley2012`).
 
 The inversion formula for partially ordered sets is essentially due to Weisner (Notes to Chapter 3 of {cite}`Stanley2012`). A paper of 1935
