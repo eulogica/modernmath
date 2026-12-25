@@ -248,7 +248,7 @@ first proved by Hopf {cite:p}`GilbargTrudinger2001`.
 The lemma on the normal derivative has a longer history, also told in the survey
 {cite:p}`ApushkinskayaNazarov2022`. Zaremba proved it in 1910 for harmonic functions in a domain
 of three-dimensional space that satisfies the interior ball condition, in order to show the
-uniqueness of the solution of a mixed boundary value problem. Giraud proved it in 1932 for
+uniqueness of the solution of a mixed boundary value problem {cite:p}`Zaremba1910`. Giraud proved it in 1932 for
 uniformly elliptic operators with Hölder continuous coefficients. Hopf and Oleinik proved it
 independently in 1952 for operators with continuous coefficients under the interior ball
 condition, with different comparison functions. In the paper of Oleinik the strong maximum

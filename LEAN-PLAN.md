@@ -622,7 +622,9 @@ the build of the site (`build.yml`) downloads the newest set issued for the Lean
 files it builds, checking the hash of the files; certificates for files that have
 since changed are shown as `stale`. The data that today is committed by hand
 (`formal/data/mathlib-lean.json`) moves to the same place, so that nobody needs to
-download an artifact and commit it.
+download an artifact and commit it. Its size no longer asks for the move: since it keeps
+only the last steps of the dependencies (formal/README.md, "What Lean says of the
+declarations"), it grows with the number of linked declarations and not with its square.
 
 Run time: with Mathlib's cache, a build of a few hundred Lean files takes minutes;
 The comparison and the extra checkers add time in proportion to the proofs checked, which is why

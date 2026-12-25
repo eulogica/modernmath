@@ -32,7 +32,7 @@ $\operatorname{Gr}(F)$ is open, or closed, in $X\times Y$.
 
 \begin{definition}[Upper and lower hemicontinuity]\label{def:hemicontinuous}
 \uses{def:set-valued-map, def:neighbourhood}
-\origin{\cite[Definition~17.2]{AliprantisBorder2006}; \cite[p.~362, footnote~2, and p.~365]{Michael1956}; \cite[Problem~1.7.17]{Engelking1989}}
+\origin{\cite[Definition~17.2]{AliprantisBorder2006}; \cite[Chapter~VI, \S1, p.~114]{Berge1959}; \cite[p.~362, footnote~2, and p.~365]{Michael1956}; \cite[Problem~1.7.17]{Engelking1989}; see also \cite[p.~148]{Kuratowski1932}}
 Let $X$ and $Y$ be topological spaces, $F$ a set-valued map from $X$ to $Y$, and $x\in X$. The map $F$ is \emph{upper hemicontinuous at} $x$ if $F^{\mathrm{u}}(U)$ is a neighbourhood of $x$
 for every open set $U\subseteq Y$ with $F(x)\subseteq U$, and \emph{lower hemicontinuous at} $x$ if $F^{\ell}(U)$ is a neighbourhood of $x$ for every open set $U\subseteq Y$ with
 $F(x)\cap U\neq\emptyset$. It is \emph{upper hemicontinuous}, or \emph{lower hemicontinuous}, if it is so at every point of $X$. These maps are also called upper and lower
@@ -83,7 +83,7 @@ closed for every closed set $A$, and lower hemicontinuous if and only if $f(A)$ 
 
 \begin{proposition}[Operations on set-valued maps]\label{prop:hemicontinuous-operations}
 \uses{def:hemicontinuous, def:continuous-map, def:subspace}
-\origin{\cite[Theorems~17.23 and~17.27]{AliprantisBorder2006}; \cite[Problem~1.7.17(b)]{Engelking1989}}
+\origin{\cite[Theorems~17.23 and~17.27]{AliprantisBorder2006}; \cite[Problem~1.7.17(b)]{Engelking1989}; \cite[Chapter~VI, \S1, Theorem~7, and \S2, Theorems~1, 1', 2, and~3', pp.~117--120]{Berge1959} (for upper hemicontinuous maps with compact values)}
 Let $X$, $Y$, and $Z$ be topological spaces and $x\in X$.
 \begin{enumerate}
 \item Let $F$ be a set-valued map from $X$ to $Y$ and $g\colon Z\to X$ a map that is continuous at a point $z$ with $g(z)=x$. If $F$ is upper, or lower, hemicontinuous at $x$, then
@@ -151,7 +151,7 @@ $n<n_0$. The sequence $(y_n)$ converges to $y$.
 
 \begin{theorem}[Set-valued maps with closed graph]\label{thm:set-valued-closed-graph}
 \uses{def:set-valued-map, def:hemicontinuous, def:compact-space, def:hausdorff-space}
-\origin{\cite[Theorem~17.11]{AliprantisBorder2006}; see also \cite[Lemma, p.~285]{Browder1968}}
+\origin{\cite[Theorem~17.11]{AliprantisBorder2006}; \cite[Chapter~VI, \S1, Corollary of Theorem~7, p.~118]{Berge1959} (for compact Hausdorff spaces $Y$); see also \cite[\S2, p.~151]{Kuratowski1932} and \cite[Lemma, p.~285]{Browder1968}}
 Let $X$ be a topological space, $Y$ a compact space, and $F$ a set-valued map from $X$ to $Y$.
 \begin{enumerate}
 \item If $F$ has a closed graph, then $F$ is upper hemicontinuous and all its values are closed.
@@ -323,8 +323,12 @@ that the values are convex.
 
 \history
 
-The page follows Chapter~17 of the book of Aliprantis and Border \cite{AliprantisBorder2006}, who call set-valued maps correspondences and say that their theory was first codified by Berge \cite[p.~556]{AliprantisBorder2006}. Michael calls them carriers and speaks of lower semicontinuous
+The page follows Chapter~17 of the book of Aliprantis and Border \cite{AliprantisBorder2006}, who call set-valued maps correspondences and say that their theory was first codified by Berge \cite[p.~556]{AliprantisBorder2006}. Berge's book of 1959 defines the two notions of semicontinuity
+at a point as in Definition~\ref{def:hemicontinuous}, and requires of an upper semicontinuous map also that its values are compact \cite[Chapter~VI, \S1, pp.~114--115]{Berge1959}. Michael calls set-valued maps carriers and speaks of lower semicontinuous
 carriers \cite[p.~362]{Michael1956}. For maps whose values are closed sets, Engelking refers for the two notions of semicontinuity to works of Kuratowski of 1932 and 1963 \cite[Problem~1.7.17]{Engelking1989}.
+
+According to Berge, Kuratowski and Bouligand introduced the two notions independently in 1932 \cite[p.~114, note~1]{Berge1959}. The paper of Kuratowski is about maps whose values are nonempty closed subsets of a compact metric space. It defines the two notions by limits of
+sequences of sets, remarks that a map with both properties is continuous for the Hausdorff distance, and shows that a map is upper semicontinuous if and only if its graph is closed \cite[pp.~148--149 and~151]{Kuratowski1932}.
 
 Michael published Theorem~\ref{thm:michael-selection} in 1956. He stated it for Banach spaces, with the remark that the proof gives it for Fréchet spaces too, and proved that it characterises paracompact spaces: if a $T_1$ space $X$ has the property that every lower hemicontinuous map from $X$ to a Banach
 space whose values are nonempty closed convex sets has a continuous selection, then $X$ is paracompact \cite[Theorem~3.2'' and p.~364]{Michael1956}. Aliprantis and Border credit Theorem~\ref{thm:selection-open-lower-sections} to Browder \cite[p.~587]{AliprantisBorder2006}. He proved it in 1968 for compact convex sets $X$, as a step in the proof of a fixed point theorem \cite[proof of Theorem~1, pp.~285--286]{Browder1968}; his paper also has Theorem~\ref{thm:set-valued-closed-graph}(2) for compact spaces $X$ \cite[Lemma, p.~285]{Browder1968}. The last part of

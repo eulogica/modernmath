@@ -207,11 +207,12 @@ right-hand side of the equation.
 % history
 
 Carpenter, Defant, and Kravitz call the bound of {prf:ref}`thm-subset-sums-positive` a classical fact and refer to a paper of
-Nathanson from 1995, where it is
-Theorem 3. For at least four positive real numbers equality holds only for the sets $\{a,2a,\dots,na\}$ with $a>0$, which is
-Theorem 5 of the same paper
-(Section 1.1 of {cite}`CarpenterDefantKravitz2026`). We have not seen the paper of Nathanson. The authors of Mathlib write that their
-proof follows it.
+Nathanson from 1995 (Section 1.1 of {cite}`CarpenterDefantKravitz2026`). Nathanson proves the bound for integers and counts the sums over
+nonempty subsets, so that the bound for positive integers is smaller by one there (Theorem 3, p. 1413 of {cite}`Nathanson1995`). For at least
+four positive real numbers equality holds only for the sets $\{a,2a,\dots,na\}$ with $a>0$ (Section 1.1 of {cite}`CarpenterDefantKravitz2026`).
+Nathanson states this for at least three positive integers (Theorem 5, p. 1416 of {cite}`Nathanson1995`), but the set $\{1,3,4\}$ also has only
+seven subset sums, the smallest number possible for three positive integers. The authors of Mathlib write that their proof of the bound
+follows the paper of Nathanson.
 
 Lev and Yuster mention a conjecture of Erdős on dissociated sets of integers. It says that a dissociated set of integers between $1$
 and $n$ has at most

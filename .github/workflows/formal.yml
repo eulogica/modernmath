@@ -5,6 +5,7 @@
 # shows it on the tag pages and on the formalisation page.
 # A second job does the same for the linked Tau Ceti declarations, in
 # formal/data/tauceti-lean.json (artifact tauceti-lean).
+# Of the dependencies the files keep the last steps only (formal/tools/lean_data.py).
 name: Read Mathlib with Lean
 
 on:

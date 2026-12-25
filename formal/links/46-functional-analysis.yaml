@@ -5458,3 +5458,373 @@ prop:homology-seminorm:
       For the chain complex of a simplicial set with the ℓ¹-norm. The first three declarations are
       a part of (1), with multiples by integers in place of real numbers. The last declaration is (3).
     checked: 2026-12-25
+
+# 131 Bounded multilinear maps
+
+def:bounded-multilinear-map:
+  - decl: [ContinuousMultilinearMap, ContinuousMultilinearMap.hasOpNorm, ContinuousMultilinearMap.norm_def, ContinuousMultilinearMap.isLeast_opNorm]
+    match: definition
+    note: >-
+      Mathlib defines continuous multilinear maps, for a finite family of variables. Their norm is defined as
+      the infimum of the constants C with ‖f(x)‖ ≤ C ∏ ‖x_i‖, over every nontrivially normed field. For real
+      and complex spaces this is the supremum over the unit balls.
+    checked: 2026-12-25
+
+lem:multilinear-differences:
+  - decl: [MultilinearMap.norm_image_sub_le_of_bound', MultilinearMap.norm_image_sub_le_of_bound]
+    match: partial
+    note: >-
+      In the first inequality Mathlib has max(‖x_j‖, ‖y_j‖) in place of ‖x_j‖ or ‖y_j‖, so its bound is
+      larger. The second inequality is the same.
+    checked: 2026-12-25
+
+prop:bounded-multilinear-maps:
+  - decl: [MultilinearMap.exists_bound_of_continuous, MultilinearMap.continuous_of_bound, ContinuousMultilinearMap.isLeast_opNorm, ContinuousMultilinearMap.le_opNorm, ContinuousMultilinearMap.norm_image_sub_le]
+    match: same
+    note: >-
+      The first two declarations are the equivalence of (2) and (3). The next two say that the norm is the
+      least constant. The last one gives the Lipschitz condition on bounded sets. Mathlib does not state (4)
+      separately.
+    checked: 2026-12-25
+
+prop:multilinear-map-space:
+  - decl: [ContinuousMultilinearMap.normedAddCommGroup, ContinuousMultilinearMap.normedSpace, ContinuousMultilinearMap.instCompleteSpace]
+    match: partial
+    note: >-
+      The declarations are (1) and the first claim in (3). The limit in (2) and the converse in (3) are not
+      stated in this form.
+    checked: 2026-12-25
+
+prop:multilinear-composition:
+  - decl: [ContinuousLinearMap.norm_compContinuousMultilinearMap_le, LinearIsometry.norm_compContinuousMultilinearMap, ContinuousMultilinearMap.norm_compContinuousLinearMap_le, ContinuousMultilinearMap.norm_compContinuous_linearIsometryEquiv, ContinuousMultilinearMap.compContinuousLinearMapContinuousMultilinear, ContinuousMultilinearMap.apply]
+    match: partial
+    note: >-
+      The first two declarations are (1). The next two are (2), where the last claim is stated for isometric
+      isomorphisms u_i. The fifth one is the map Φ in (3). The last one is the evaluation at a fixed point x,
+      as an operator on the space of multilinear maps.
+    checked: 2026-12-25
+
+prop:multilinear-maps-into-products:
+  - decl: [ContinuousMultilinearMap.opNorm_prod, ContinuousMultilinearMap.opNorm_pi, ContinuousMultilinearMap.prodL, ContinuousMultilinearMap.piₗᵢ]
+    match: same
+    note: >-
+      The first and the third declaration are for two factors, and the others are for a finite family.
+    checked: 2026-12-25
+
+prop:multilinear-examples:
+  - decl: [ContinuousMultilinearMap.norm_mkPiRing, ContinuousMultilinearMap.piFieldEquiv, ContinuousMultilinearMap.norm_smulRight, ContinuousMultilinearMap.norm_mkPiAlgebra, ContinuousMultilinearMap.norm_mkPiAlgebraFin]
+    match: partial
+    note: >-
+      The first two declarations are (1). The third one is the first claim in (2). The last two are (3) for
+      algebras with a unit of norm 1. The products of functionals and spaces of finite dimension are not
+      treated there.
+    checked: 2026-12-25
+
+prop:multilinear-bounded-sets:
+  - decl: [Bornology.IsVonNBounded.image_multilinear', Bornology.IsVonNBounded.image_multilinear]
+    match: same
+    note: >-
+      The second declaration is for a finite set of variables and any scalars of a normed field.
+    checked: 2026-12-25
+
+# 132 Currying of multilinear maps
+
+thm:multilinear-currying:
+  - decl: [ContinuousMultilinearMap.currySumEquiv, ContinuousMultilinearMap.curryFinFinset]
+    match: partial
+    note: >-
+      The declarations are for multilinear maps of several copies of one space. The first one is for a
+      disjoint union of two sets of variables, and the second one is for a subset of {1,…,n} and its
+      complement.
+    checked: 2026-12-25
+
+cor:multilinear-currying-variable:
+  - decl: [continuousMultilinearCurryLeftEquiv, continuousMultilinearCurryRightEquiv, ContinuousMultilinearMap.curryMidEquiv, ContinuousLinearMap.flipMultilinearEquiv]
+    match: partial
+    note: >-
+      The first and the third declaration are the first isomorphism in (1), for the first variable and for any
+      variable. The second one is the second isomorphism in (1) for the last variable. The last declaration is
+      (2). It is stated as a linear homeomorphism, and its proof shows that the norms are equal.
+    checked: 2026-12-25
+
+prop:multilinear-permutation:
+  - decl: [ContinuousMultilinearMap.domDomCongrₗᵢ, ContinuousMultilinearMap.norm_domDomCongr]
+    match: partial
+    note: >-
+      The declarations are the isometric isomorphism for a bijection of the index sets, for copies of one
+      space. Symmetric maps are not treated in these files.
+    checked: 2026-12-25
+
+prop:bilinear-maps-operators:
+  - decl: [ContinuousLinearMap.flipₗᵢ, ContinuousLinearMap.opNorm_flip, ContinuousLinearMap.flip_flip]
+    match: partial
+    note: >-
+      Bounded bilinear maps are given in Mathlib as operators with values in operators. The declarations are
+      (2).
+    checked: 2026-12-25
+
+cor:bilinear-forms-duals:
+  - decl: ContinuousLinearMap.flipₗᵢ
+    match: partial
+    note: >-
+      For the scalars as the space of values the declaration is the isomorphism of B(E, G*) and B(G, E*).
+    checked: 2026-12-25
+
+prop:composition-bilinear:
+  - decl: [ContinuousLinearMap.compL, ContinuousLinearMap.norm_compL_le, ContinuousLinearMap.precompL, ContinuousLinearMap.norm_precompL_le]
+    match: partial
+    note: >-
+      The first two declarations are (1) without the equality of the norm and 1. The last two are (2).
+    checked: 2026-12-25
+
+# 133 Derivatives of multilinear maps
+
+def:frechet-derivative:
+  - decl: [HasFDerivAt, DifferentiableAt, iteratedFDeriv]
+    match: definition
+    note: >-
+      HasFDerivAt f f' x says that the operator f' is the derivative of f at x. The last declaration is the
+      derivative of order n. It is defined for all functions, with the value 0 for a derivative that does not
+      exist.
+    checked: 2026-12-25
+
+prop:frechet-derivative-rules:
+  - decl: [HasFDerivAt.unique, HasFDerivAt.hasLineDerivAt, HasFDerivAt.continuousAt, ContinuousLinearMap.hasFDerivAt, ContinuousLinearMap.contDiff, HasFDerivAt.add, HasFDerivAt.comp, ContinuousLinearMap.iteratedFDeriv_comp_right]
+    match: same
+    note: >-
+      The first two declarations are (1), the third one is (2), the next three are (3), and the last two are
+      (4) and (5).
+    checked: 2026-12-25
+
+thm:derivative-multilinear-map:
+  - decl: [ContinuousMultilinearMap.hasFDerivAt, ContinuousMultilinearMap.linearDeriv_apply]
+    match: partial
+    note: >-
+      The declarations are the formula for the derivative. The bound for the norm and the inequality for the
+      remainder are not stated.
+    checked: 2026-12-25
+
+thm:higher-derivatives-multilinear:
+  - decl: [ContinuousMultilinearMap.iteratedFDeriv, ContinuousMultilinearMap.iteratedFDeriv_eq, ContinuousMultilinearMap.norm_iteratedFDeriv_le]
+    match: same
+    note: >-
+      The first declaration is the sum over the injective maps τ, as a multilinear map. The descending
+      factorial in the last one is n!/(n-k)!, and it is 0 for k > n.
+    checked: 2026-12-25
+
+cor:derivatives-homogeneous-polynomial:
+  - decl: ContinuousMultilinearMap.iteratedFDeriv_comp_diagonal
+    match: partial
+    note: >-
+      The declaration is the formula for the derivative of order n.
+    checked: 2026-12-25
+
+# 134 Bounded alternating maps
+
+def:alternating-map:
+  - decl: [AlternatingMap, ContinuousAlternatingMap]
+    match: definition
+    note: >-
+      The second declaration is the type of continuous alternating maps, with variables indexed by any set.
+    checked: 2026-12-25
+
+prop:alternating-characterisations:
+  - decl: [AlternatingMap.map_eq_zero_of_eq, AlternatingMap.map_swap, AlternatingMap.map_perm, AlternatingMap.map_linearDependent]
+    match: partial
+    note: >-
+      The declarations say that alternating maps satisfy (3) and (4). The converse implications are not stated
+      in this form.
+    checked: 2026-12-25
+
+prop:alternating-map-space:
+  - decl: [ContinuousAlternatingMap.isClosed_range_toContinuousMultilinearMap, ContinuousAlternatingMap.toContinuousMultilinearMapLI, ContinuousAlternatingMap.instCompleteSpace, ContinuousAlternatingMap.norm_compContinuousLinearMap_le, ContinuousLinearMap.norm_compContinuousAlternatingMap_le]
+    match: partial
+    note: >-
+      The first three declarations are (1), and the last two are (2). Items (3) and (4) are not treated in
+      these files.
+    checked: 2026-12-25
+
+thm:alternatization:
+  - decl: [ContinuousMultilinearMap.alternatization, ContinuousMultilinearMap.alternatization_apply_apply, ContinuousMultilinearMap.alternatizationL, ContinuousAlternatingMap.alternatization_toContinuousMultilinearMap]
+    match: partial
+    note: >-
+      The first three declarations define the alternatization as an operator, and the last one is (2). The
+      norm is not computed.
+    checked: 2026-12-25
+
+prop:alternating-currying:
+  - decl: [ContinuousAlternatingMap.curryLeft, ContinuousAlternatingMap.norm_curryLeft, ContinuousAlternatingMap.curryLeftLI, ContinuousAlternatingMap.curryLeft_same]
+    match: partial
+    note: >-
+      The first three declarations are (1), and the last one is the first claim of (3), also for n = 1. The
+      description of the range in (2) is not stated.
+    checked: 2026-12-25
+
+prop:alternating-uncurrying:
+  - decl: [ContinuousAlternatingMap.alternatizeUncurryFin, ContinuousAlternatingMap.alternatizeUncurryFin_apply, ContinuousAlternatingMap.alternatizeUncurryFinCLM, ContinuousAlternatingMap.norm_alternatizeUncurryFin_le, ContinuousAlternatingMap.alternatizeUncurryFin_curryLeft]
+    match: same
+    note: >-
+      The first four declarations are (1), and the last one is (2).
+    checked: 2026-12-25
+
+thm:alternating-uncurrying-twice:
+  - decl: ContinuousAlternatingMap.alternatizeUncurryFin_alternatizeUncurryFinCLM_comp_of_symmetric
+    match: same
+    checked: 2026-12-25
+
+# 135 The projective tensor norm
+
+def:projective-tensor-norm:
+  - decl: [PiTensorProduct.projectiveSeminorm, PiTensorProduct.norm_def]
+    match: definition
+    note: >-
+      The declarations are for a finite family of spaces over a nontrivially normed field.
+    checked: 2026-12-25
+
+thm:projective-norm:
+  - decl: [PiTensorProduct.projectiveSeminorm_tprod_le, PiTensorProduct.norm_eval_le_projectiveSeminorm, PiTensorProduct.toDualContinuousMultilinearMap_le_projectiveSeminorm]
+    match: partial
+    note: >-
+      The first declaration is one inequality in (2). The other two are the inequality of |f(u)| and ‖f‖ π(u)
+      in (3) and in the proof. That π is a norm, the equalities in (2) and (3), and (4) are not stated.
+    checked: 2026-12-25
+
+thm:projective-universal-property:
+  - decl: [PiTensorProduct.liftEquiv, PiTensorProduct.liftIsometry, PiTensorProduct.tprodL]
+    match: partial
+    note: >-
+      The declarations are the isometric isomorphism and the canonical multilinear map. The norm of the
+      canonical map is not computed.
+    checked: 2026-12-25
+
+cor:projective-tensor-dual:
+  - decl: PiTensorProduct.liftIsometry
+    match: partial
+    note: >-
+      The first claim is the case in which the space of values is the field of scalars. The isomorphisms with
+      spaces of operators are not stated for the tensor product.
+    checked: 2026-12-25
+
+prop:projective-tensor-operators:
+  - decl: [PiTensorProduct.mapL, PiTensorProduct.opNorm_mapL, PiTensorProduct.mapL_comp, PiTensorProduct.mapL_id, PiTensorProduct.mapLMultilinear, PiTensorProduct.opNorm_mapLMultilinear_le]
+    match: partial
+    note: >-
+      The first two declarations are (1) with an inequality for the norm. The next two are (2), and the last
+      two are (3). Item (4) is not stated.
+    checked: 2026-12-25
+
+def:holder-space:
+  - decl: [TauCeti.CkHolderSpaceOn, TauCeti.CkHolderSpaceOn.norm_eq]
+    source: tauceti
+    match: definition
+    note: >-
+      The space of functions on Ω that are bounded with their derivatives up
+      to order k and whose derivative of order k is Hölder, with values in any
+      normed space. The derivatives are multilinear maps and not partial
+      derivatives, so the norm is equivalent to the one of the page. The space
+      of functions with a Hölder derivative on every compact subset has no
+      name there.
+    checked: 2026-12-25
+
+prop:holder-space-basic:
+  - decl: [TauCeti.CkHolderSpaceOn.instCompleteSpace, TauCeti.CkHolderSpaceOn.norm_inclusionL_le_three, TauCeti.HolderSpace.nnHolderNorm_le_interpolate, HolderOnWith.clm_inverse_of_norm_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is item (1). The second one is the last inequality of item
+      (2), with the same factor 3, and the third one is the first inequality
+      of item (2). The last one is the claim on 1/u for families of invertible
+      operators. The product of two Hölder functions is an instance there and
+      not a theorem.
+    checked: 2026-12-25
+  - decl: [HolderOnWith.interpolate]
+    match: related
+    note: >-
+      Functions with two Hölder conditions, on a set of any metric space.
+    checked: 2026-12-25
+
+prop:holder-space-lipschitz:
+  - decl: [Set.IsLipschitzDomain.exists_holderOnWith_of_norm_fderiv_le, TauCeti.CkHolderSpaceOn.exists_lipschitzOnWith_of_isLipschitzDomain, TauCeti.CkHolderSpaceOn.inclusionSuccLOfIsLipschitzDomain, ContinuousLinearMap.exists_norm_compCkHolderOn₂OfIsLipschitzDomain_apply_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are item (1), the third one is the case j = k − 1 of item
+      (2) with α′ = α, and the last one is item (3), for any bounded bilinear
+      map in the place of the product. Item (4) is not there in this form.
+    checked: 2026-12-25
+
+thm:holder-compact-inclusion:
+  - decl: [TauCeti.CkHolderSpaceOn.isCompactOperator_inclusionL, TauCeti.CkHolderSpaceOn.isCompactOperator_inclusionL_of_convex, TauCeti.CkHolderSpaceOn.isCompactOperator_inclusionSuccL]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is the case j = k = 0, on totally bounded sets. The other
+      two are on bounded convex sets: the second one is the case j = k, and
+      the third one is the case k = 1 and j = 0 with α′ = α < 1.
+    checked: 2026-12-25
+
+cor:holder-interpolation:
+  - decl: [Set.IsLipschitzDomain.exists_norm_iteratedFDeriv_two_le, Set.IsLipschitzDomain.exists_norm_fderiv_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The case k = 2 for the suprema of the first and of the second
+      derivative, with explicit powers of ε in the constants.
+    checked: 2026-12-25
+
+ex:holder-cusp:
+  - decl: [TauCeti.HolderSpace.one_le_norm_truncatedCusp_sub_of_differentiableAt]
+    source: tauceti
+    match: partial
+    note: >-
+      The claim that a function that is differentiable at the point t has
+      distance at least 1 from |x − t|ᵅ, for a truncated function on a normed
+      space.
+    checked: 2026-12-25
+
+def:campanato-space:
+  - decl: [TauCeti.MeasureTheory.campanatoSeminormPow]
+    source: tauceti
+    match: definition
+    note: >-
+      The number [u]ᵖ, with the supremum over all radii r > 0 and over closed
+      balls. The interior density condition is a hypothesis of the theorems
+      there.
+    checked: 2026-12-25
+
+lem:interior-density:
+  - decl: [Set.IsLipschitzDomain.exists_pos_mul_measure_closedBall_le_measure_closedBall_inter]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2), for all radii up to a given number.
+    checked: 2026-12-25
+
+lem:campanato-means:
+  - decl: [TauCeti.MeasureTheory.tendsto_setAverage_closedBall_restrict_preciseRepresentative_of_setAverage_norm_sub_le, TauCeti.MeasureTheory.norm_setAverage_closedBall_restrict_sub_preciseRepresentative_le, TauCeti.MeasureTheory.dist_preciseRepresentative_restrict_le_of_setAverage_norm_sub_le]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are item (1), and the third one is item (2). The
+      hypothesis is on the mean value of the function |u − m| there, where m
+      is the mean value of u, over closed balls, and the constants are
+      explicit.
+    checked: 2026-12-25
+
+thm:campanato:
+  - decl: [TauCeti.MeasureTheory.campanatoSeminormPow_le_of_holderOnWith, TauCeti.MeasureTheory.exists_holderOnWith_ae_eq_iff_campanatoSeminormPow_ne_top, TauCeti.MeasureTheory.exists_holderSpace_ae_eq_and_enorm_le_mul_eLpNorm_add_campanatoSeminormPow_rpow, TauCeti.MeasureTheory.exists_ae_eq_const_iff_campanatoSeminormPow_ne_top]
+    source: tauceti
+    match: same
+    note: >-
+      The first one is item (1), the next two are item (2), and the last one
+      is item (3).
+    checked: 2026-12-25
+
+lem:decay-iteration:
+  - decl: [TauCeti.exists_le_mul_div_rpow_mul_add_mul_rpow_of_le_mul_add]
+    source: tauceti
+    match: general
+    note: >-
+      The first term of the conclusion has any exponent γ < a there. The lemma
+      of the page is the case γ = b.
+    checked: 2026-12-25

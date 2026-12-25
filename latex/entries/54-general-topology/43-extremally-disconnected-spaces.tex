@@ -12,13 +12,13 @@ extremally disconnected space is moreover a Hausdorff space.
 
 \begin{definition}[Extremally disconnected space]\label{def:extremally-disconnected}
 \uses{def:topological-space, def:interior-closure}
-\source{\cite[Definition~1.1]{Gleason1958}; \cite[Problem~15G]{Willard1970}}
+\origin{\cite[Definition~1.1]{Gleason1958}; \cite[Problem~15G]{Willard1970}}
 A topological space $X$ is \emph{extremally disconnected} if the closure of every open subset of $X$ is open.
 \end{definition}
 
 \begin{proposition}[Disjoint open sets]\label{prop:extremally-disconnected-criteria}
 \uses{def:extremally-disconnected, def:interior-closure}
-\source{\cite[Problem~15G.1]{Willard1970}; for Hausdorff spaces \cite[Theorem~6.2.26]{Engelking1989};
+\origin{\cite[Problem~15G.1]{Willard1970}; for Hausdorff spaces \cite[Theorem~6.2.26]{Engelking1989};
   \cite[Lemma~2.2]{Gleason1958}}
 Let $X$ be a topological space. The following are equivalent:
 \begin{enumerate}
@@ -40,7 +40,7 @@ $X\setminus U$ (Proposition~\ref{prop:closure}).
 
 \begin{proposition}[Properties of extremally disconnected spaces]\label{prop:extremally-disconnected-spaces}
 \uses{def:extremally-disconnected, def:homeomorphism, def:subspace, def:dense, def:sum-topology, def:finer-topology, def:hausdorff-space, def:regular-space, def:zero-dimensional-space, def:filter-convergence, def:compact-space}
-\source{\cite[Problem~15G.2]{Willard1970}; \cite[Theorem~6.2.30]{Engelking1989};
+\origin{\cite[Problem~15G.2]{Willard1970}; \cite[Theorem~6.2.30]{Engelking1989};
   \cite[Theorem~1.3]{Gleason1958}; \cite[Theorem~6.2.25]{Engelking1989}}
 \begin{enumerate}
 \item Discrete spaces are extremally disconnected, and a space that is homeomorphic to an extremally disconnected space is
@@ -98,14 +98,14 @@ extremally disconnected (Proposition~\ref{prop:extremally-disconnected-spaces}).
 
 \begin{definition}[Irreducible surjection]\label{def:irreducible-surjection}
 \uses{def:continuous-map, def:topological-space}
-\source{\cite[Exercise~3.1.C]{Engelking1989}}
+\origin{\cite[Exercise~3.1.C]{Engelking1989}}
 Let $E$ and $A$ be topological spaces. A continuous surjective map $f\colon E\to A$ is \emph{irreducible} if $f(E_0)\neq A$ for
 every closed subset $E_0\neq E$ of $E$.
 \end{definition}
 
 \begin{lemma}[Restriction to an irreducible surjection]\label{lem:irreducible-restriction}
 \uses{def:irreducible-surjection, def:compact-space, def:t0-t1-spaces, def:subspace, def:continuous-map}
-\source{for compact Hausdorff spaces \cite[Lemma~2.4]{Gleason1958}; \cite[Problem~17P.1]{Willard1970}}
+\origin{for compact Hausdorff spaces \cite[Lemma~2.4]{Gleason1958}; \cite[Problem~17P.1]{Willard1970}}
 Let $D$ be a compact space, $A$ a $T_1$ space, and $f\colon D\to A$ a continuous surjective map. There is a compact set
 $E\subseteq D$ such that the restriction $f|_E\colon E\to A$ is an irreducible surjection.
 \end{lemma}
@@ -122,7 +122,7 @@ closed subset of the subspace $E$, it is closed in $D$, and $f(E_0)\neq A$, beca
 
 \begin{lemma}[Images of open sets under irreducible surjections]\label{lem:irreducible-open-image}
 \uses{def:irreducible-surjection, def:interior-closure}
-\source{for Hausdorff spaces \cite[Lemma~2.1]{Gleason1958}}
+\origin{for Hausdorff spaces \cite[Lemma~2.1]{Gleason1958}}
 Let $E$ and $A$ be topological spaces, $f\colon E\to A$ an irreducible surjection, and $G\subseteq E$ an open set. Then
 $f(G)\subseteq\overline{A\setminus f(E\setminus G)}$.
 \end{lemma}
@@ -138,7 +138,7 @@ $E\setminus G\subseteq E\setminus G'$. So $N$ meets $A\setminus f(E\setminus G)$
 
 \begin{lemma}[Irreducible surjections onto extremally disconnected spaces]\label{lem:irreducible-homeomorphism}
 \uses{def:irreducible-surjection, def:extremally-disconnected, def:compact-space, def:hausdorff-space, def:homeomorphism}
-\source{\cite[Lemma~2.3]{Gleason1958}; \cite[Problem~17P.2]{Willard1970}}
+\origin{\cite[Lemma~2.3]{Gleason1958}; \cite[Problem~17P.2]{Willard1970}}
 Let $E$ be a compact Hausdorff space, $A$ an extremally disconnected Hausdorff space, and $f\colon E\to A$ an irreducible surjection.
 Then $f$ is a homeomorphism.
 \end{lemma}
@@ -155,14 +155,14 @@ homeomorphism (Theorem~\ref{thm:compact-to-hausdorff}).
 
 \begin{definition}[Projective compact Hausdorff space]\label{def:projective-compact-space}
 \uses{def:compact-space, def:hausdorff-space, def:continuous-map}
-\source{\cite[Problem~17Q]{Willard1970}; \cite[p.~482]{Gleason1958}}
+\origin{\cite[Problem~17Q]{Willard1970}; \cite[p.~482]{Gleason1958}}
 A compact Hausdorff space $P$ is \emph{projective} if for all compact Hausdorff spaces $Y$ and $Z$, every continuous map
 $f\colon P\to Z$, and every continuous surjective map $g\colon Y\to Z$ there is a continuous map $h\colon P\to Y$ with $g\circ h=f$.
 \end{definition}
 
 \begin{proposition}[Examples of projective compact Hausdorff spaces]\label{prop:projective-compact-spaces}
 \uses{def:projective-compact-space, def:stone-cech-compactification, def:ultrafilter-space, def:compact-space, def:hausdorff-space, def:finer-topology, def:continuous-map, def:homeomorphism}
-\source{\cite[Corollary~3.3]{Gleason1958}}
+\origin{\cite[Corollary~3.3]{Gleason1958}}
 \begin{enumerate}
 \item For every discrete space $X$ the space $\beta X$, which is homeomorphic to the ultrafilter space $\operatorname{Ult}(X)$, is
   projective.
@@ -184,7 +184,7 @@ extends to a continuous map $\beta X\to Y$, which is surjective, and $\beta X$ i
 
 \begin{theorem}[Projective and extremally disconnected compact spaces]\label{thm:gleason-projective}
 \uses{def:projective-compact-space, def:extremally-disconnected, def:compact-space, def:hausdorff-space}
-\source{\cite[Theorem~2.5]{Gleason1958}}
+\origin{\cite[Theorem~2.5]{Gleason1958}}
 A compact Hausdorff space is projective if and only if it is extremally disconnected.
 \end{theorem}
 
@@ -209,7 +209,7 @@ $(a,h(a))\in D$.
 
 \begin{corollary}[Stone--Čech compactifications of discrete spaces]\label{cor:stone-cech-extremally-disconnected}
 \uses{def:stone-cech-compactification, def:ultrafilter-space, def:extremally-disconnected, def:compact-space, def:hausdorff-space, def:continuous-map, def:homeomorphism}
-\source{\cite[Corollary~6.2.28]{Engelking1989}; \cite[Theorem~3.2]{Gleason1958}}
+\origin{\cite[Corollary~6.2.28]{Engelking1989}; \cite[Theorem~3.2]{Gleason1958}}
 For every discrete space $X$ the space $\beta X$, which is homeomorphic to the ultrafilter space $\operatorname{Ult}(X)$, is
 extremally disconnected. Every compact Hausdorff space is the image of an extremally disconnected
 compact Hausdorff space under a continuous map.
