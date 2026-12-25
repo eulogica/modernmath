@@ -5278,6 +5278,46 @@
    "start": 97,
    "kind": "theorem"
   },
+  "TauCeti.FiniteProjectiveModules.exists_of_sub_nsmul_of_finiteProjectiveModulesRegular_eq": {
+   "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Rank.lean",
+   "module": "TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Rank",
+   "line": 211,
+   "end": 222,
+   "start": 208,
+   "kind": "theorem"
+  },
+  "TauCeti.FiniteProjectiveModules.rankEquiv": {
+   "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Rank.lean",
+   "module": "TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Rank",
+   "line": 230,
+   "end": 233,
+   "start": 227,
+   "kind": "def"
+  },
+  "TauCeti.FiniteProjectiveModules.rankEquivIntOfIsPrincipalIdealRing": {
+   "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Ring.lean",
+   "module": "TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Ring",
+   "line": 117,
+   "end": 119,
+   "start": 115,
+   "kind": "def"
+  },
+  "TauCeti.FiniteProjectiveModules.zsmul_of_finiteProjectiveModulesRegular_injective_iff": {
+   "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Rank.lean",
+   "module": "TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Rank",
+   "line": 160,
+   "end": 169,
+   "start": 157,
+   "kind": "theorem"
+  },
+  "TauCeti.FiniteProjectiveModules.zsmul_of_finiteProjectiveModulesRegular_surjective_iff": {
+   "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Rank.lean",
+   "module": "TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Rank",
+   "line": 192,
+   "end": 196,
+   "start": 189,
+   "kind": "theorem"
+  },
   "TauCeti.Forcing.CompletionMap": {
    "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
    "module": "TauCeti.SetTheory.Forcing.RegularCompletion",
@@ -7086,6 +7126,14 @@
    "start": 807,
    "kind": "lemma"
   },
+  "TauCeti.IdempotentMonoid.kZeroEquiv": {
+   "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Idempotent.lean",
+   "module": "TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Idempotent",
+   "line": 191,
+   "end": 193,
+   "start": 189,
+   "kind": "def"
+  },
   "TauCeti.IsAmenable": {
    "file": "TauCeti/Analysis/Normed/Algebra/Amenable/Basic.lean",
    "module": "TauCeti.Analysis.Normed.Algebra.Amenable.Basic",
@@ -7261,6 +7309,110 @@
    "end": 80,
    "start": 73,
    "kind": "structure"
+  },
+  "TauCeti.KZero": {
+   "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Defs.lean",
+   "module": "TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Defs",
+   "line": 38,
+   "end": 39,
+   "start": 35,
+   "kind": "abbrev"
+  },
+  "TauCeti.KZero.map": {
+   "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Map.lean",
+   "module": "TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Map",
+   "line": 72,
+   "end": 73,
+   "start": 68,
+   "kind": "def"
+  },
+  "TauCeti.KZero.map_comp": {
+   "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Map.lean",
+   "module": "TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Map",
+   "line": 99,
+   "end": 107,
+   "start": 97,
+   "kind": "theorem"
+  },
+  "TauCeti.KZero.map_id": {
+   "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Map.lean",
+   "module": "TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Map",
+   "line": 92,
+   "end": 95,
+   "start": 90,
+   "kind": "theorem"
+  },
+  "TauCeti.KZero.map_of": {
+   "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Map.lean",
+   "module": "TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Map",
+   "line": 77,
+   "end": 80,
+   "start": 75,
+   "kind": "theorem"
+  },
+  "TauCeti.KZero.matrixEquiv": {
+   "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Matrix.lean",
+   "module": "TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Matrix",
+   "line": 381,
+   "end": 384,
+   "start": 375,
+   "kind": "def"
+  },
+  "TauCeti.KZero.matrixEquiv_of": {
+   "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Matrix.lean",
+   "module": "TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Matrix",
+   "line": 389,
+   "end": 397,
+   "start": 386,
+   "kind": "theorem"
+  },
+  "TauCeti.KZero.piMatrixRankEquiv": {
+   "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Semisimple.lean",
+   "module": "TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Semisimple",
+   "line": 81,
+   "end": 84,
+   "start": 76,
+   "kind": "def"
+  },
+  "TauCeti.KZero.piMatrixRankEquiv_of_finiteProjectiveModulesRegular": {
+   "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Semisimple.lean",
+   "module": "TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Semisimple",
+   "line": 127,
+   "end": 134,
+   "start": 125,
+   "kind": "theorem"
+  },
+  "TauCeti.KZero.piMatrixRankEquiv_of_principalRightIdeal": {
+   "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Semisimple.lean",
+   "module": "TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Semisimple",
+   "line": 98,
+   "end": 123,
+   "start": 95,
+   "kind": "theorem"
+  },
+  "TauCeti.KZero.prodEquiv": {
+   "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Prod.lean",
+   "module": "TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Prod",
+   "line": 82,
+   "end": 86,
+   "start": 78,
+   "kind": "def"
+  },
+  "TauCeti.KZero.prodEquiv_symm_of_ofIdempotent_of_ofIdempotent": {
+   "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Prod.lean",
+   "module": "TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Prod",
+   "line": 135,
+   "end": 143,
+   "start": 129,
+   "kind": "theorem"
+  },
+  "TauCeti.KZero.toAddMonoidHom_prodEquiv": {
+   "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Prod.lean",
+   "module": "TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Prod",
+   "line": 164,
+   "end": 175,
+   "start": 162,
+   "kind": "theorem"
   },
   "TauCeti.LieAlgebra.AffineLine": {
    "file": "TauCeti/Algebra/Lie/AffineLine.lean",
@@ -9901,6 +10053,14 @@
    "end": 71,
    "start": 68,
    "kind": "def"
+  },
+  "TauCeti.SplitK0.of_eq_of_iff_stableEquivalent": {
+   "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/StableEquivalent.lean",
+   "module": "TauCeti.Algebra.Category.ModuleCat.FiniteProjective.StableEquivalent",
+   "line": 214,
+   "end": 227,
+   "start": 212,
+   "kind": "theorem"
   },
   "TauCeti.Subgroup.CuspDatum.coordinate_pow_eq": {
    "file": "TauCeti/Analysis/Complex/Fuchsian/Cusp/WidthRatio.lean",
@@ -16100,6 +16260,14 @@
    "line": 114,
    "end": 128,
    "start": 112,
+   "kind": "theorem"
+  },
+  "TauCeti.kZero_of_isLocalRing": {
+   "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Rank.lean",
+   "module": "TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Rank",
+   "line": 298,
+   "end": 303,
+   "start": 295,
    "kind": "theorem"
   },
   "TauCeti.ker_bianchiMap": {

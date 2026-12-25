@@ -139,6 +139,7 @@ stem	primary	secondary	note
 06-order/05-lattice-ordered-groups	06F15	06F20	
 06-order/06-ordered-rings	06F25	13J25	
 06-order/07-lattice-ordered-rings	06F25	16W80	
+08-general-algebraic-systems/01-varieties-of-algebras	08B05	08A30 08B20 08B26	congruences and subalgebras (08A30); free algebras (08B20); subdirect products (08B26)
 11-number-theory/01-cauchy-davenport-theorem	11B13	11P70 20D60	sums of sets modulo a prime number (11P70) and products of sets in finite groups (20D60)
 11-number-theory/02-erdos-ginzburg-ziv-theorem	11B50	11B13	it is proved with the theorem on sumsets (11B13)
 11-number-theory/03-schnirelmann-density	11B05	11B13	additive bases (11B13)
@@ -171,6 +172,7 @@ stem	primary	secondary	note
 13-commutative-algebra/04-noetherian-rings	13E05	13E10	Artinian rings (13E10)
 13-commutative-algebra/05-dedekind-domains	13F05	13C20 13F30	ideal class group (13C20), discrete valuation rings (13F30)
 13-commutative-algebra/06-nullstellensatz	13F20	14A05	the Nullstellensatz as commutative algebra of algebraic geometry (14A05)
+14-algebraic-geometry/01-prime-spectrum	14A05	13A15 14A15	prime and radical ideals (13A15); structure sheaf (14A15)
 15-linear-algebra/01-bases-and-dimension	15A03	15A04	linear maps, rank and nullity (15A04)
 15-linear-algebra/02-determinants	15A15	15A09 15A06 15A69	inverse matrices (15A09); Cramer's rule (15A06); alternating maps (15A69)
 15-linear-algebra/03-eigenvalues	15A18	15A15 15A24	traces (15A15); the Cayley–Hamilton theorem (15A24)
@@ -225,6 +227,7 @@ stem	primary	secondary	note
 18-category-theory/19-sites	18F10	18F20	
 18-category-theory/20-grothendieck-toposes	18F10	18B25	
 18-category-theory/21-chain-complexes	18G35	18G10 18G15 55U15	resolutions, Tor and Ext (18G10, 18G15); chain complexes in algebraic topology (55U15)
+19-k-theory/01-grothendieck-group-of-a-ring	19A49	16D40 19A13	projective modules (16D40); stability for projective modules (19A13)
 20-group-theory/01-automorphism-groups	20B27	03C15 22F50	
 20-group-theory/02-groups-acting-on-trees	20E08	20E05 20E06	amalgams, HNN extensions, graphs of groups and their Bass-Serre trees
 20-group-theory/03-profinite-groups	20E18	22C05 12F10	

@@ -2701,6 +2701,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Algebra.GrothendieckGroup",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/MonoidLocalization/GrothendieckGroup.lean",
+  "kind": "abbrev",
+  "line": 36,
+  "labels": [
+   "def:group-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.GrothendieckGroup.lift",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/MonoidLocalization/GrothendieckGroup.lean",
+  "kind": "def",
+  "line": 81,
+  "labels": [
+   "thm:universal-property-of-the-group-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.GrothendieckGroup.lift_apply",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/MonoidLocalization/GrothendieckGroup.lean",
+  "kind": "lemma",
+  "line": 88,
+  "labels": [
+   "thm:universal-property-of-the-group-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.GrothendieckGroup.of",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/MonoidLocalization/GrothendieckGroup.lean",
+  "kind": "abbrev",
+  "line": 47,
+  "labels": [
+   "def:group-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.GrothendieckGroup.of_injective",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/MonoidLocalization/GrothendieckGroup.lean",
+  "kind": "lemma",
+  "line": 50,
+  "labels": [
+   "cor:embedding-of-a-cancellative-monoid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Algebra.HasGoingDown",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Ideal/GoingDown.lean",
@@ -2996,6 +3061,58 @@
   "line": 179,
   "labels": [
    "thm:algebraic-closure-existence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AlgebraicGeometry.Spec.structureSheaf",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/StructureSheaf.lean",
+  "kind": "def",
+  "line": 884,
+  "labels": [
+   "def:structure-sheaf"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AlgebraicGeometry.StructureSheaf.IsLocalization.to_basicOpen",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/StructureSheaf.lean",
+  "kind": "instance",
+  "line": 914,
+  "labels": [
+   "thm:sections-of-the-structure-sheaf"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AlgebraicGeometry.StructureSheaf.IsLocalization.to_stalk",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/StructureSheaf.lean",
+  "kind": "instance",
+  "line": 906,
+  "labels": [
+   "thm:sections-of-the-structure-sheaf"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AlgebraicGeometry.StructureSheaf.globalSectionsIso",
+  "source": "mathlib",
+  "file": "Mathlib/AlgebraicGeometry/StructureSheaf.lean",
+  "kind": "def",
+  "line": 926,
+  "labels": [
+   "thm:sections-of-the-structure-sheaf"
   ],
   "sha256": null,
   "group": 2,
@@ -38963,6 +39080,7 @@
   "kind": "structure",
   "line": 178,
   "labels": [
+   "def:algebra",
    "def:structure-homomorphism"
   ],
   "sha256": null,
@@ -39811,6 +39929,7 @@
   "kind": "class",
   "line": 39,
   "labels": [
+   "def:algebra",
    "def:structure-congruence"
   ],
   "sha256": null,
@@ -40149,6 +40268,7 @@
   "kind": "class",
   "line": 155,
   "labels": [
+   "def:algebra",
    "def:first-order-structure"
   ],
   "sha256": null,
@@ -40227,6 +40347,7 @@
   "kind": "structure",
   "line": 97,
   "labels": [
+   "def:algebra",
    "def:substructure"
   ],
   "sha256": null,
@@ -40892,7 +41013,8 @@
   "kind": "inductive",
   "line": 79,
   "labels": [
-   "def:first-order-term"
+   "def:first-order-term",
+   "def:term-algebra"
   ],
   "sha256": null,
   "group": 2,
@@ -86076,6 +86198,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.Finite.exists_comp_eq_id_of_projective",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Finiteness/Projective.lean",
+  "kind": "theorem",
+  "line": 30,
+  "labels": [
+   "prop:projective-modules-are-direct-summands"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Module.Finite.left",
   "source": "mathlib",
   "file": "Mathlib/FieldTheory/Tower.lean",
@@ -86123,6 +86258,58 @@
   "line": 365,
   "labels": [
    "thm:tower-law"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.Projective",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/Projective.lean",
+  "kind": "class",
+  "line": 66,
+  "labels": [
+   "def:projective-module"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.Projective.directSum_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/Projective.lean",
+  "kind": "theorem",
+  "line": 279,
+  "labels": [
+   "prop:projective-modules-are-direct-summands"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.Projective.iff_split",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/Projective.lean",
+  "kind": "theorem",
+  "line": 234,
+  "labels": [
+   "prop:projective-modules-are-direct-summands"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.Projective.of_lifting_property",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/Projective.lean",
+  "kind": "theorem",
+  "line": 259,
+  "labels": [
+   "def:projective-module"
   ],
   "sha256": null,
   "group": 2,
@@ -86195,6 +86382,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.free_of_finite_type_torsion_free'",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/FreeModule/PID.lean",
+  "kind": "instance",
+  "line": 360,
+  "labels": [
+   "thm:projective-modules-over-principal-ideal-domains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.free_of_flat_of_isLocalRing",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/LocalRing/Module.lean",
+  "kind": "theorem",
+  "line": 300,
+  "labels": [
+   "thm:projective-modules-over-local-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Module.injective_of_isSemisimpleRing",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/SimpleModule/InjectiveProjective.lean",
@@ -86215,6 +86428,19 @@
   "line": 240,
   "labels": [
    "thm:classification-by-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.projective_lifting_property",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Module/Projective.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "def:projective-module"
   ],
   "sha256": null,
   "group": 2,
@@ -103893,6 +104119,253 @@
   "review": "Mathlib"
  },
  {
+  "decl": "PrimeSpectrum",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Defs.lean",
+  "kind": "structure",
+  "line": 34,
+  "labels": [
+   "def:prime-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.basicOpen",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+  "kind": "def",
+  "line": 504,
+  "labels": [
+   "def:prime-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.basicOpen_eq_bot_iff",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+  "kind": "theorem",
+  "line": 581,
+  "labels": [
+   "prop:principal-open-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.basicOpen_le_basicOpen_iff",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+  "kind": "theorem",
+  "line": 529,
+  "labels": [
+   "prop:principal-open-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.basicOpen_le_basicOpen_iff_algebraMap_isUnit",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+  "kind": "theorem",
+  "line": 534,
+  "labels": [
+   "prop:principal-open-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.basicOpen_mul",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+  "kind": "theorem",
+  "line": 539,
+  "labels": [
+   "prop:principal-open-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.basicOpen_one",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+  "kind": "theorem",
+  "line": 522,
+  "labels": [
+   "prop:principal-open-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.basicOpen_pow",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+  "kind": "theorem",
+  "line": 551,
+  "labels": [
+   "prop:principal-open-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.closedsEmbedding",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+  "kind": "def",
+  "line": 205,
+  "labels": [
+   "prop:spectrum-of-a-noetherian-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.closure_image_comap_zeroLocus",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+  "kind": "lemma",
+  "line": 1167,
+  "labels": [
+   "prop:maps-of-spectra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.closure_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "prop:closure-of-a-point-of-the-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.comap",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/RingHom.lean",
+  "kind": "def",
+  "line": 35,
+  "labels": [
+   "prop:maps-of-spectra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.comap_basicOpen",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+  "kind": "lemma",
+  "line": 610,
+  "labels": [
+   "prop:maps-of-spectra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.comap_comp",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/RingHom.lean",
+  "kind": "theorem",
+  "line": 57,
+  "labels": [
+   "prop:maps-of-spectra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.comap_id",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/RingHom.lean",
+  "kind": "theorem",
+  "line": 53,
+  "labels": [
+   "prop:maps-of-spectra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.compactSpace",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+  "kind": "instance",
+  "line": 289,
+  "labels": [
+   "thm:compactness-of-principal-open-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.continuous_comap",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+  "kind": "lemma",
+  "line": 329,
+  "labels": [
+   "prop:maps-of-spectra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.denseRange_comap_iff_ker_le_nilRadical",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+  "kind": "lemma",
+  "line": 937,
+  "labels": [
+   "cor:dense-image-of-spectra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.existsUnique_idempotent_basicOpen_eq_of_isClopen",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+  "kind": "lemma",
+  "line": 1079,
+  "labels": [
+   "thm:clopen-sets-and-idempotents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "PrimeSpectrum.exists_primeSpectrum_prod_le",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
@@ -103900,6 +104373,463 @@
   "line": 438,
   "labels": [
    "thm:finitely-many-minimal-primes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.irreducibleSpace_iff_isPrime_nilradical",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+  "kind": "lemma",
+  "line": 273,
+  "labels": [
+   "thm:irreducible-closed-sets-of-the-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.isClopen_iff",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+  "kind": "lemma",
+  "line": 1387,
+  "labels": [
+   "thm:clopen-sets-and-idempotents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.isClosedEmbedding_comap_of_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+  "kind": "lemma",
+  "line": 435,
+  "labels": [
+   "thm:spectra-of-quotients-and-rings-of-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.isClosed_iff_zeroLocus",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "prop:zariski-closed-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.isClosed_iff_zeroLocus_radical_ideal",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+  "kind": "theorem",
+  "line": 147,
+  "labels": [
+   "thm:closed-sets-radical-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.isClosed_singleton_iff_isMaximal",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+  "kind": "theorem",
+  "line": 173,
+  "labels": [
+   "prop:closure-of-a-point-of-the-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.isCompact_basicOpen",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+  "kind": "theorem",
+  "line": 606,
+  "labels": [
+   "cor:spectrum-is-spectral",
+   "thm:compactness-of-principal-open-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.isCompact_isOpen_iff",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+  "kind": "lemma",
+  "line": 994,
+  "labels": [
+   "thm:compactness-of-principal-open-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.isEmpty_iff_subsingleton",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+  "kind": "lemma",
+  "line": 72,
+  "labels": [
+   "prop:zariski-closed-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.isIdempotentElemEquivClopens",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+  "kind": "def",
+  "line": 1406,
+  "labels": [
+   "thm:clopen-sets-and-idempotents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.isIrreducible_iff_vanishingIdeal_isPrime",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+  "kind": "theorem",
+  "line": 255,
+  "labels": [
+   "thm:irreducible-closed-sets-of-the-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.isTopologicalBasis_basic_opens",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+  "kind": "theorem",
+  "line": 557,
+  "labels": [
+   "cor:spectrum-is-spectral",
+   "thm:compactness-of-principal-open-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.le_iff_specializes",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+  "kind": "theorem",
+  "line": 825,
+  "labels": [
+   "prop:closure-of-a-point-of-the-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.localization_away_comap_range",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+  "kind": "theorem",
+  "line": 587,
+  "labels": [
+   "thm:spectra-of-quotients-and-rings-of-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.localization_away_isOpenEmbedding",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+  "kind": "theorem",
+  "line": 599,
+  "labels": [
+   "thm:spectra-of-quotients-and-rings-of-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.localization_comap_isEmbedding",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+  "kind": "theorem",
+  "line": 369,
+  "labels": [
+   "thm:spectra-of-quotients-and-rings-of-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.localization_comap_range",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+  "kind": "theorem",
+  "line": 347,
+  "labels": [
+   "thm:spectra-of-quotients-and-rings-of-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.pointsEquivIrreducibleCloseds",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+  "kind": "def",
+  "line": 966,
+  "labels": [
+   "thm:irreducible-closed-sets-of-the-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.preimage_comap_zeroLocus",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/RingHom.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "prop:maps-of-spectra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.primeSpectrumProdHomeo",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+  "kind": "def",
+  "line": 483,
+  "labels": [
+   "cor:spectrum-of-a-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.vanishingIdeal",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+  "kind": "def",
+  "line": 158,
+  "labels": [
+   "def:prime-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.vanishingIdeal_zeroLocus_eq_radical",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+  "kind": "theorem",
+  "line": 212,
+  "labels": [
+   "thm:closed-sets-radical-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.zariskiTopology",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+  "kind": "instance",
+  "line": 124,
+  "labels": [
+   "def:prime-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.zeroLocus",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+  "kind": "def",
+  "line": 138,
+  "labels": [
+   "def:prime-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.zeroLocus_anti_mono",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+  "kind": "theorem",
+  "line": 232,
+  "labels": [
+   "prop:zariski-closed-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.zeroLocus_bot",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+  "kind": "theorem",
+  "line": 252,
+  "labels": [
+   "prop:zariski-closed-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.zeroLocus_empty_iff_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+  "kind": "theorem",
+  "line": 285,
+  "labels": [
+   "prop:zariski-closed-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.zeroLocus_iSup",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+  "kind": "theorem",
+  "line": 318,
+  "labels": [
+   "prop:zariski-closed-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.zeroLocus_inf",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+  "kind": "theorem",
+  "line": 337,
+  "labels": [
+   "prop:zariski-closed-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.zeroLocus_minimalPrimes",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+  "kind": "lemma",
+  "line": 1268,
+  "labels": [
+   "thm:irreducible-closed-sets-of-the-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.zeroLocus_mul",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+  "kind": "theorem",
+  "line": 346,
+  "labels": [
+   "prop:zariski-closed-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.zeroLocus_radical",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "prop:zariski-closed-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.zeroLocus_span",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "prop:zariski-closed-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.zeroLocus_subset_zeroLocus_iff",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+  "kind": "theorem",
+  "line": 243,
+  "labels": [
+   "thm:closed-sets-radical-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimeSpectrum.zeroLocus_vanishingIdeal_eq_closure",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+  "kind": "theorem",
+  "line": 158,
+  "labels": [
+   "thm:closed-sets-radical-ideals"
   ],
   "sha256": null,
   "group": 2,
@@ -118496,6 +119426,7 @@
   "kind": "class",
   "line": 38,
   "labels": [
+   "cor:spectrum-is-spectral",
    "def:spectral-space"
   ],
   "sha256": null,
@@ -121321,6 +122252,19 @@
   "line": 271,
   "labels": [
    "thm:unbounded-adjoint-closed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.nonempty_basis_of_pid",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/FreeModule/PID.lean",
+  "kind": "theorem",
+  "line": 277,
+  "labels": [
+   "thm:projective-modules-over-principal-ideal-domains"
   ],
   "sha256": null,
   "group": 2,
@@ -125946,7 +126890,8 @@
   "kind": "abbrev",
   "line": 51,
   "labels": [
-   "def:noetherian-space"
+   "def:noetherian-space",
+   "prop:spectrum-of-a-noetherian-ring"
   ],
   "sha256": null,
   "group": 2,
@@ -146517,6 +147462,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "exists_isIdempotentElem_eq_of_ker_isNilpotent",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Idempotents.lean",
+  "kind": "theorem",
+  "line": 249,
+  "labels": [
+   "lem:lifting-of-idempotents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "exists_isOpen_singleton_of_isOpen_finite",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/Basic.lean",
@@ -158690,6 +159648,19 @@
   "labels": [
    "cor:normal-element",
    "thm:functional-calculus-without-unit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "range_comap_of_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/RingHom.lean",
+  "kind": "theorem",
+  "line": 235,
+  "labels": [
+   "thm:spectra-of-quotients-and-rings-of-fractions"
   ],
   "sha256": null,
   "group": 2,
@@ -171727,6 +172698,71 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.FiniteProjectiveModules.exists_of_sub_nsmul_of_finiteProjectiveModulesRegular_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Rank.lean",
+  "kind": "theorem",
+  "line": 211,
+  "labels": [
+   "thm:stable-isomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FiniteProjectiveModules.rankEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Rank.lean",
+  "kind": "def",
+  "line": 230,
+  "labels": [
+   "prop:classes-of-free-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FiniteProjectiveModules.rankEquivIntOfIsPrincipalIdealRing",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Ring.lean",
+  "kind": "def",
+  "line": 117,
+  "labels": [
+   "thm:projective-modules-over-principal-ideal-domains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FiniteProjectiveModules.zsmul_of_finiteProjectiveModulesRegular_injective_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Rank.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "prop:classes-of-free-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.FiniteProjectiveModules.zsmul_of_finiteProjectiveModulesRegular_surjective_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Rank.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "prop:classes-of-free-modules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.Forcing.CompletionMap",
   "source": "tauceti",
   "file": "TauCeti/SetTheory/Forcing/RegularCompletion.lean",
@@ -174682,6 +175718,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IdempotentMonoid.kZeroEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Idempotent.lean",
+  "kind": "def",
+  "line": 191,
+  "labels": [
+   "def:k0-of-a-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsAmenable",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Algebra/Amenable/Basic.lean",
@@ -174963,6 +176012,175 @@
   "line": 76,
   "labels": [
    "def:barrier"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.KZero",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Defs.lean",
+  "kind": "abbrev",
+  "line": 38,
+  "labels": [
+   "def:k0-of-a-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.KZero.map",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Map.lean",
+  "kind": "def",
+  "line": 72,
+  "labels": [
+   "prop:functoriality-of-k0"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.KZero.map_comp",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Map.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "prop:functoriality-of-k0"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.KZero.map_id",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Map.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "prop:functoriality-of-k0"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.KZero.map_of",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Map.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "prop:functoriality-of-k0"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.KZero.matrixEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Matrix.lean",
+  "kind": "def",
+  "line": 381,
+  "labels": [
+   "thm:morita-invariance-of-k0"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.KZero.matrixEquiv_of",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Matrix.lean",
+  "kind": "theorem",
+  "line": 389,
+  "labels": [
+   "thm:morita-invariance-of-k0"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.KZero.piMatrixRankEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Semisimple.lean",
+  "kind": "def",
+  "line": 81,
+  "labels": [
+   "cor:k0-of-a-semisimple-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.KZero.piMatrixRankEquiv_of_finiteProjectiveModulesRegular",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Semisimple.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "cor:k0-of-a-semisimple-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.KZero.piMatrixRankEquiv_of_principalRightIdeal",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Semisimple.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "cor:k0-of-a-semisimple-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.KZero.prodEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Prod.lean",
+  "kind": "def",
+  "line": 82,
+  "labels": [
+   "prop:k0-of-a-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.KZero.prodEquiv_symm_of_ofIdempotent_of_ofIdempotent",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Prod.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "prop:k0-of-a-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.KZero.toAddMonoidHom_prodEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Prod.lean",
+  "kind": "theorem",
+  "line": 164,
+  "labels": [
+   "prop:k0-of-a-product"
   ],
   "sha256": null,
   "group": 2,
@@ -179272,6 +180490,19 @@
   "line": 70,
   "labels": [
    "def:weakly-lower-semicontinuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.SplitK0.of_eq_of_iff_stableEquivalent",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/StableEquivalent.lean",
+  "kind": "theorem",
+  "line": 214,
+  "labels": [
+   "thm:stable-isomorphism"
   ],
   "sha256": null,
   "group": 2,
@@ -189391,6 +190622,19 @@
   "line": 114,
   "labels": [
    "prop:zero-factorisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.kZero_of_isLocalRing",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Rank.lean",
+  "kind": "theorem",
+  "line": 298,
+  "labels": [
+   "thm:projective-modules-over-local-rings"
   ],
   "sha256": null,
   "group": 2,

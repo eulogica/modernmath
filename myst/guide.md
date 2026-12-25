@@ -166,6 +166,11 @@ ordered, bi-ordered, and lattice-ordered groups, with Hölder's theorem on
 Archimedean groups and Hahn's embedding theorem, and ordered and
 lattice-ordered rings.
 
+[General algebraic systems](#sec-about-general-algebraic-systems) treats algebras with
+arbitrary operations: congruences and the isomorphism theorems, subdirect products and
+subdirectly irreducible algebras, free algebras, varieties, with Birkhoff's theorem that
+they are the classes defined by identities, and the completeness of equational logic.
+
 [Number theory](#sec-about-number-theory) treats prime numbers and the factorisation of
 integers, congruences and primitive roots, quadratic reciprocity, arithmetic functions, and sums of
 squares. Further pages treat sums of sets of numbers, with the
@@ -183,6 +188,10 @@ and topological fields, with absolute values and their completions.
 [Commutative algebra](#sec-about-commutative-algebra) treats the prime ideals of
 commutative rings, with local rings and rings of fractions; primary decomposition; integral
 extensions; Noetherian rings; Dedekind domains; and Hilbert's Nullstellensatz.
+
+[Algebraic geometry](#sec-about-algebraic-geometry) treats the prime spectrum of a
+commutative ring: the Zariski topology and its irreducible closed sets, the maps between
+spectra, the clopen sets and the idempotents of the ring, and the structure sheaf.
 
 [Linear and multilinear algebra; matrix theory](#sec-about-linear-algebra) treats
 vector spaces over a field: linear independence, bases, the dimension, and the
@@ -216,6 +225,12 @@ groups with a Polish cover and Borel-definable homomorphisms, and the exact
 completion of the category of all Polish groups has the same description; and
 sheaves on a space and on a site, Grothendieck toposes, and Giraud's theorem.
 It also treats chain complexes and their homology, with projective resolutions.
+
+[$K$-theory](#sec-about-k-theory) treats the Grothendieck group $K_0$ of a ring, which
+classifies the finitely generated projective modules up to stable isomorphism, with its
+behaviour under homomorphisms, products, and direct limits, its values for local rings,
+principal ideal domains, and semisimple rings, and its invariance under equivalences of
+module categories.
 
 [Group theory and generalizations](#sec-about-group-theory) treats
 automorphism groups of countable structures, profinite groups, and one-sided
@@ -381,7 +396,7 @@ actions under Borel reducibility.
 
 The other areas that have an introduction hold few pages or none so far. Their
 introductions list the folders and files of Mathlib on their subjects, by sub-area and
-subject: [Algebraic geometry](#sec-about-algebraic-geometry), [Nonassociative rings and
+subject: [Nonassociative rings and
 algebras](#sec-about-nonassociative-rings), [Several complex variables and analytic
 spaces](#sec-about-several-complex-variables), [Special
 functions](#sec-about-special-functions), [Ordinary differential

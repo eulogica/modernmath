@@ -769,6 +769,46 @@
    "start": 182,
    "kind": "theorem"
   },
+  "Algebra.GrothendieckGroup": {
+   "file": "Mathlib/GroupTheory/MonoidLocalization/GrothendieckGroup.lean",
+   "module": "Mathlib.GroupTheory.MonoidLocalization.GrothendieckGroup",
+   "line": 36,
+   "end": 36,
+   "start": 33,
+   "kind": "abbrev"
+  },
+  "Algebra.GrothendieckGroup.lift": {
+   "file": "Mathlib/GroupTheory/MonoidLocalization/GrothendieckGroup.lean",
+   "module": "Mathlib.GroupTheory.MonoidLocalization.GrothendieckGroup",
+   "line": 81,
+   "end": 85,
+   "start": 76,
+   "kind": "def"
+  },
+  "Algebra.GrothendieckGroup.lift_apply": {
+   "file": "Mathlib/GroupTheory/MonoidLocalization/GrothendieckGroup.lean",
+   "module": "Mathlib.GroupTheory.MonoidLocalization.GrothendieckGroup",
+   "line": 88,
+   "end": 90,
+   "start": 87,
+   "kind": "lemma"
+  },
+  "Algebra.GrothendieckGroup.of": {
+   "file": "Mathlib/GroupTheory/MonoidLocalization/GrothendieckGroup.lean",
+   "module": "Mathlib.GroupTheory.MonoidLocalization.GrothendieckGroup",
+   "line": 47,
+   "end": 47,
+   "start": 40,
+   "kind": "abbrev"
+  },
+  "Algebra.GrothendieckGroup.of_injective": {
+   "file": "Mathlib/GroupTheory/MonoidLocalization/GrothendieckGroup.lean",
+   "module": "Mathlib.GroupTheory.MonoidLocalization.GrothendieckGroup",
+   "line": 50,
+   "end": 51,
+   "start": 49,
+   "kind": "lemma"
+  },
   "Algebra.HasGoingDown": {
    "file": "Mathlib/RingTheory/Ideal/GoingDown.lean",
    "module": "Mathlib.RingTheory.Ideal.GoingDown",
@@ -979,6 +1019,38 @@
    "end": 196,
    "start": 179,
    "kind": "instance"
+  },
+  "AlgebraicGeometry.Spec.structureSheaf": {
+   "file": "Mathlib/AlgebraicGeometry/StructureSheaf.lean",
+   "module": "Mathlib.AlgebraicGeometry.StructureSheaf",
+   "line": 884,
+   "end": 887,
+   "start": 881,
+   "kind": "def"
+  },
+  "AlgebraicGeometry.StructureSheaf.IsLocalization.to_basicOpen": {
+   "file": "Mathlib/AlgebraicGeometry/StructureSheaf.lean",
+   "module": "Mathlib.AlgebraicGeometry.StructureSheaf",
+   "line": 914,
+   "end": 916,
+   "start": 913,
+   "kind": "instance"
+  },
+  "AlgebraicGeometry.StructureSheaf.IsLocalization.to_stalk": {
+   "file": "Mathlib/AlgebraicGeometry/StructureSheaf.lean",
+   "module": "Mathlib.AlgebraicGeometry.StructureSheaf",
+   "line": 906,
+   "end": 908,
+   "start": 905,
+   "kind": "instance"
+  },
+  "AlgebraicGeometry.StructureSheaf.globalSectionsIso": {
+   "file": "Mathlib/AlgebraicGeometry/StructureSheaf.lean",
+   "module": "Mathlib.AlgebraicGeometry.StructureSheaf",
+   "line": 926,
+   "end": 927,
+   "start": 924,
+   "kind": "def"
   },
   "AlgebraicTopology.singularChainComplexFunctor": {
    "file": "Mathlib/AlgebraicTopology/SingularHomology/Basic.lean",
@@ -52782,6 +52854,14 @@
    "start": 58,
    "kind": "lemma"
   },
+  "Module.Finite.exists_comp_eq_id_of_projective": {
+   "file": "Mathlib/RingTheory/Finiteness/Projective.lean",
+   "module": "Mathlib.RingTheory.Finiteness.Projective",
+   "line": 30,
+   "end": 35,
+   "start": 30,
+   "kind": "theorem"
+  },
   "Module.Finite.left": {
    "file": "Mathlib/FieldTheory/Tower.lean",
    "module": "Mathlib.FieldTheory.Tower",
@@ -52815,6 +52895,41 @@
    "line": 365,
    "end": 372,
    "start": 365,
+   "kind": "theorem"
+  },
+  "Module.Projective": {
+   "file": "Mathlib/Algebra/Module/Projective.lean",
+   "module": "Mathlib.Algebra.Module.Projective",
+   "line": 66,
+   "end": 68,
+   "start": 62,
+   "kind": "class",
+   "wikidata": [
+    "Q942423"
+   ]
+  },
+  "Module.Projective.directSum_iff": {
+   "file": "Mathlib/Algebra/Module/Projective.lean",
+   "module": "Mathlib.Algebra.Module.Projective",
+   "line": 279,
+   "end": 284,
+   "start": 279,
+   "kind": "theorem"
+  },
+  "Module.Projective.iff_split": {
+   "file": "Mathlib/Algebra/Module/Projective.lean",
+   "module": "Mathlib.Algebra.Module.Projective",
+   "line": 234,
+   "end": 237,
+   "start": 233,
+   "kind": "theorem"
+  },
+  "Module.Projective.of_lifting_property": {
+   "file": "Mathlib/Algebra/Module/Projective.lean",
+   "module": "Mathlib.Algebra.Module.Projective",
+   "line": 259,
+   "end": 270,
+   "start": 257,
    "kind": "theorem"
   },
   "Module.annihilator": {
@@ -52857,6 +52972,25 @@
    "start": 70,
    "kind": "theorem"
   },
+  "Module.free_of_finite_type_torsion_free'": {
+   "file": "Mathlib/LinearAlgebra/FreeModule/PID.lean",
+   "module": "Mathlib.LinearAlgebra.FreeModule.PID",
+   "line": 360,
+   "end": 363,
+   "start": 360,
+   "kind": "instance"
+  },
+  "Module.free_of_flat_of_isLocalRing": {
+   "file": "Mathlib/RingTheory/LocalRing/Module.lean",
+   "module": "Mathlib.RingTheory.LocalRing.Module",
+   "line": 300,
+   "end": 304,
+   "start": 299,
+   "kind": "theorem",
+   "stacks": [
+    "00NZ"
+   ]
+  },
   "Module.injective_of_isSemisimpleRing": {
    "file": "Mathlib/RingTheory/SimpleModule/InjectiveProjective.lean",
    "module": "Mathlib.RingTheory.SimpleModule.InjectiveProjective",
@@ -52871,6 +53005,14 @@
    "line": 240,
    "end": 242,
    "start": 239,
+   "kind": "theorem"
+  },
+  "Module.projective_lifting_property": {
+   "file": "Mathlib/Algebra/Module/Projective.lean",
+   "module": "Mathlib.Algebra.Module.Projective",
+   "line": 86,
+   "end": 104,
+   "start": 85,
    "kind": "theorem"
   },
   "Module.projective_of_isSemisimpleRing": {
@@ -63900,12 +64042,450 @@
    "start": 29,
    "kind": "theorem"
   },
+  "PrimeSpectrum": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Defs.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Defs",
+   "line": 34,
+   "end": 36,
+   "start": 28,
+   "kind": "structure"
+  },
+  "PrimeSpectrum.basicOpen": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 504,
+   "end": 506,
+   "start": 503,
+   "kind": "def"
+  },
+  "PrimeSpectrum.basicOpen_eq_bot_iff": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 581,
+   "end": 585,
+   "start": 580,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.basicOpen_le_basicOpen_iff": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 529,
+   "end": 532,
+   "start": 529,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.basicOpen_le_basicOpen_iff_algebraMap_isUnit": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 534,
+   "end": 537,
+   "start": 534,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.basicOpen_mul": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 539,
+   "end": 540,
+   "start": 539,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.basicOpen_one": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 522,
+   "end": 523,
+   "start": 521,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.basicOpen_pow": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 551,
+   "end": 552,
+   "start": 550,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.closedsEmbedding": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 205,
+   "end": 208,
+   "start": 204,
+   "kind": "def"
+  },
+  "PrimeSpectrum.closure_image_comap_zeroLocus": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 1167,
+   "end": 1177,
+   "start": 1167,
+   "kind": "lemma"
+  },
+  "PrimeSpectrum.closure_singleton": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 170,
+   "end": 171,
+   "start": 170,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.comap": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/RingHom.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.RingHom",
+   "line": 35,
+   "end": 37,
+   "start": 33,
+   "kind": "def"
+  },
+  "PrimeSpectrum.comap_basicOpen": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 610,
+   "end": 612,
+   "start": 610,
+   "kind": "lemma"
+  },
+  "PrimeSpectrum.comap_comp": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/RingHom.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.RingHom",
+   "line": 57,
+   "end": 59,
+   "start": 56,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.comap_id": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/RingHom.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.RingHom",
+   "line": 53,
+   "end": 54,
+   "start": 52,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.compactSpace": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 289,
+   "end": 293,
+   "start": 288,
+   "kind": "instance"
+  },
+  "PrimeSpectrum.continuous_comap": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 329,
+   "end": 332,
+   "start": 328,
+   "kind": "lemma"
+  },
+  "PrimeSpectrum.denseRange_comap_iff_ker_le_nilRadical": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 937,
+   "end": 940,
+   "start": 937,
+   "kind": "lemma"
+  },
+  "PrimeSpectrum.existsUnique_idempotent_basicOpen_eq_of_isClopen": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 1079,
+   "end": 1083,
+   "start": 1078,
+   "kind": "lemma",
+   "stacks": [
+    "00EE"
+   ]
+  },
   "PrimeSpectrum.exists_primeSpectrum_prod_le": {
    "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
    "module": "Mathlib.RingTheory.Spectrum.Prime.Basic",
    "line": 438,
    "end": 463,
    "start": 436,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.irreducibleSpace_iff_isPrime_nilradical": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 273,
+   "end": 275,
+   "start": 273,
+   "kind": "lemma"
+  },
+  "PrimeSpectrum.isClopen_iff": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 1387,
+   "end": 1393,
+   "start": 1387,
+   "kind": "lemma"
+  },
+  "PrimeSpectrum.isClosedEmbedding_comap_of_surjective": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 435,
+   "end": 438,
+   "start": 435,
+   "kind": "lemma"
+  },
+  "PrimeSpectrum.isClosed_iff_zeroLocus": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 139,
+   "end": 140,
+   "start": 139,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.isClosed_iff_zeroLocus_radical_ideal": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 147,
+   "end": 151,
+   "start": 147,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.isClosed_singleton_iff_isMaximal": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 173,
+   "end": 180,
+   "start": 173,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.isCompact_basicOpen": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 606,
+   "end": 608,
+   "start": 606,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.isCompact_isOpen_iff": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 994,
+   "end": 1001,
+   "start": 994,
+   "kind": "lemma"
+  },
+  "PrimeSpectrum.isEmpty_iff_subsingleton": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Basic",
+   "line": 72,
+   "end": 73,
+   "start": 72,
+   "kind": "lemma"
+  },
+  "PrimeSpectrum.isIdempotentElemEquivClopens": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 1406,
+   "end": 1408,
+   "start": 1403,
+   "kind": "def",
+   "stacks": [
+    "00EE"
+   ]
+  },
+  "PrimeSpectrum.isIrreducible_iff_vanishingIdeal_isPrime": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 255,
+   "end": 258,
+   "start": 255,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.isTopologicalBasis_basic_opens": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 557,
+   "end": 568,
+   "start": 557,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.le_iff_specializes": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 825,
+   "end": 826,
+   "start": 825,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.localization_away_comap_range": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 587,
+   "end": 597,
+   "start": 587,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.localization_away_isOpenEmbedding": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 599,
+   "end": 604,
+   "start": 599,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.localization_comap_isEmbedding": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 369,
+   "end": 371,
+   "start": 369,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.localization_comap_range": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 347,
+   "end": 355,
+   "start": 347,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.pointsEquivIrreducibleCloseds": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 966,
+   "end": 970,
+   "start": 962,
+   "kind": "def"
+  },
+  "PrimeSpectrum.preimage_comap_zeroLocus": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/RingHom.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.RingHom",
+   "line": 71,
+   "end": 73,
+   "start": 70,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.primeSpectrumProdHomeo": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 483,
+   "end": 492,
+   "start": 483,
+   "kind": "def"
+  },
+  "PrimeSpectrum.vanishingIdeal": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Basic",
+   "line": 158,
+   "end": 159,
+   "start": 150,
+   "kind": "def"
+  },
+  "PrimeSpectrum.vanishingIdeal_zeroLocus_eq_radical": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Basic",
+   "line": 212,
+   "end": 216,
+   "start": 211,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.zariskiTopology": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 124,
+   "end": 134,
+   "start": 121,
+   "kind": "instance"
+  },
+  "PrimeSpectrum.zeroLocus": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Basic",
+   "line": 138,
+   "end": 139,
+   "start": 130,
+   "kind": "def"
+  },
+  "PrimeSpectrum.zeroLocus_anti_mono": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Basic",
+   "line": 232,
+   "end": 233,
+   "start": 232,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.zeroLocus_bot": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Basic",
+   "line": 252,
+   "end": 253,
+   "start": 252,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.zeroLocus_empty_iff_eq_top": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Basic",
+   "line": 285,
+   "end": 293,
+   "start": 285,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.zeroLocus_iSup": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Basic",
+   "line": 318,
+   "end": 320,
+   "start": 318,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.zeroLocus_inf": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Basic",
+   "line": 337,
+   "end": 339,
+   "start": 337,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.zeroLocus_minimalPrimes": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 1268,
+   "end": 1273,
+   "start": 1268,
+   "kind": "lemma"
+  },
+  "PrimeSpectrum.zeroLocus_mul": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Basic",
+   "line": 346,
+   "end": 348,
+   "start": 346,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.zeroLocus_radical": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Basic",
+   "line": 225,
+   "end": 226,
+   "start": 224,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.zeroLocus_span": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Basic",
+   "line": 146,
+   "end": 148,
+   "start": 145,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.zeroLocus_subset_zeroLocus_iff": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Basic",
+   "line": 243,
+   "end": 245,
+   "start": 243,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.zeroLocus_vanishingIdeal_eq_closure": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 158,
+   "end": 164,
+   "start": 158,
    "kind": "theorem"
   },
   "PrimitiveSpectrum.OrderGenerates": {
@@ -74688,6 +75268,14 @@
    "line": 271,
    "end": 287,
    "start": 270,
+   "kind": "theorem"
+  },
+  "Submodule.nonempty_basis_of_pid": {
+   "file": "Mathlib/LinearAlgebra/FreeModule/PID.lean",
+   "module": "Mathlib.LinearAlgebra.FreeModule.PID",
+   "line": 277,
+   "end": 290,
+   "start": 269,
    "kind": "theorem"
   },
   "Submodule.norm_eq_iInf_iff_inner_eq_zero": {
@@ -90313,6 +90901,14 @@
    "start": 1044,
    "kind": "theorem"
   },
+  "exists_isIdempotentElem_eq_of_ker_isNilpotent": {
+   "file": "Mathlib/RingTheory/Idempotents.lean",
+   "module": "Mathlib.RingTheory.Idempotents",
+   "line": 249,
+   "end": 252,
+   "start": 248,
+   "kind": "theorem"
+  },
   "exists_isOpen_singleton_of_isOpen_finite": {
    "file": "Mathlib/Topology/Separation/Basic.lean",
    "module": "Mathlib.Topology.Separation.Basic",
@@ -97915,6 +98511,14 @@
    "line": 167,
    "end": 174,
    "start": 167,
+   "kind": "theorem"
+  },
+  "range_comap_of_surjective": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/RingHom.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.RingHom",
+   "line": 235,
+   "end": 239,
+   "start": 235,
    "kind": "theorem"
   },
   "range_stereographic_symm": {
