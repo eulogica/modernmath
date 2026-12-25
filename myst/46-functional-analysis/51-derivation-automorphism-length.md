@@ -2143,10 +2143,10 @@ $$
 is closed in the product of $\mathrm{Ph}^{1}\mathrm{aut}\left( A\right)$
 endowed with $\tau$ and the same group endowed with $\tau _{0}$. Thus $\Gamma$ is a Polish group, and its two coordinate projections are
 continuous bijective homomorphisms onto the two Polish groups. By the
-Lusin–Souslin theorem, the
+Lusin–Souslin theorem ({prf:ref}`thm-lusin-souslin`), the
 inverses of these projections are Borel. Therefore the identity map between
-the two topologies is Borel in both directions. A Borel—hence Baire measurable—group
-homomorphism between Polish groups is continuous, so $\tau =\tau _{0}$.
+the two topologies is Borel in both directions. A Borel homomorphism between Polish
+groups is continuous ({prf:ref}`thm-automatic-continuity`), so $\tau =\tau _{0}$.
 :::
 
 The first phantom subgroup $\mathrm{Ph}^1\mathrm{aut}(A)$ is a separable Banach space and

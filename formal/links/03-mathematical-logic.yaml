@@ -290,8 +290,8 @@ def:baire-property:
       definition here. BaireMeasurableSet s says that s agrees with a Borel set
       up to a meagre set, which is equivalent to the definition here by
       BaireMeasurableSet.iff_residualEq_isOpen. Mathlib's notations ∀ᵇ and ∃ᵇ
-      are ∀* and ∃*. The sentence on analytic and coanalytic sets is not
-      covered.
+      are ∀* and ∃*. The sentence on analytic and coanalytic sets and the
+      definition of Baire measurable maps are not covered.
     checked: 2026-12-10
 
 prop:baire-property:
