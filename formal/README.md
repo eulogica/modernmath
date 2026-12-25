@@ -107,8 +107,8 @@ named declarations that it refers to directly. `tools/lean_data.py` writes them,
 `uses_linked` keeps only the last steps: if *a* depends on *b* and *b* on *c*, the record of
 *a* names *b* and not *c*. The whole list of *a* is what is reached by following the steps
 (`reached` in `tools/formal.py`), and the sites show the whole lists. Until December 2026 the
-file had the whole lists themselves, which grow with the square of the number of links: 142
-names for a declaration on average, where the last steps are 5.
+file had the whole lists themselves, which grow with the square of the number of links: for
+12,223 declarations, 155 names in a list on average, where the last steps are about 5.
 
 **Joining and cutting.** Do not edit these files by hand, and do not trust git to join them
 line by line: when each side has links that the other has not, the declarations of one side
