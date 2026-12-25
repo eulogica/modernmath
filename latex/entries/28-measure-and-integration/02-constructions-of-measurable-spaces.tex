@@ -201,7 +201,7 @@ contains $\mathcal{C}_0$ and hence $S$.
 \end{proof}
 
 \begin{theorem}[Generation in countable ordinal steps]\label{thm:generation-in-countable-steps}
-\uses{def:sigma-algebra}
+\uses{def:sigma-algebra, def:aleph-numbers}
 \source{\cite[Problem~2.22]{Billingsley1995}}
 Let $\mathcal{C}$ be a set of subsets of a set $X$. Define sets $\mathcal{C}_\alpha$ of subsets of $X$ for the ordinals $\alpha$ by
 recursion: $\mathcal{C}_\alpha$ consists of $\varnothing$, the members of $\mathcal{C}$, the complements of the members of
@@ -213,7 +213,7 @@ $\mathcal{C}_\beta\subseteq\mathcal{C}_\alpha$ for $\beta<\alpha$, and
 \end{theorem}
 
 \begin{proof}
-\uses{def:sigma-algebra}
+\uses{def:sigma-algebra, def:supremum-ordinals, prop:cardinality-set-operations, thm:infinite-cardinal-square}
 If $\beta<\alpha$ and $S\in\mathcal{C}_\beta$, then $S$ is the union of the constant sequence $S,S,\dots$, so $S\in\mathcal{C}_\alpha$. By
 induction on $\alpha$ every $\mathcal{C}_\alpha$ is contained in $\sigma(\mathcal{C})$. It remains to see that
 $\mathcal{E}=\bigcup_{\alpha<\omega_1}\mathcal{C}_\alpha$, which contains $\mathcal{C}$, is a $\sigma$-algebra. If $S\in\mathcal{C}_\beta$
@@ -223,7 +223,7 @@ because a countable union of countable sets is countable, and $\bigcup_nS_n\in\m
 \end{proof}
 
 \begin{corollary}[Number of sets in a generated sigma-algebra]\label{cor:cardinality-of-generated}
-\uses{def:sigma-algebra}
+\uses{def:sigma-algebra, def:cardinal-operations}
 \source{\cite[Problem~2.22]{Billingsley1995}}
 Let $\mathcal{C}$ be a set of subsets of a set $X$, and let $\kappa=\max(|\mathcal{C}|,2)$. Then
 \[
@@ -234,7 +234,8 @@ countably generated $\sigma$-algebra.
 \end{corollary}
 
 \begin{proof}
-\uses{thm:generation-in-countable-steps}
+\uses{thm:generation-in-countable-steps, prop:cardinality-set-operations, prop:cardinal-operations-laws, thm:infinite-cardinal-square,
+  thm:continuum-cardinality}
 Let $\lambda=\kappa^{\aleph_0}$. Then $\lambda\geq2^{\aleph_0}\geq\aleph_1$, $\lambda\geq|\mathcal{C}|$, and $\lambda^{\aleph_0}=\lambda$.
 In the notation of Theorem~\ref{thm:generation-in-countable-steps} we show $|\mathcal{C}_\alpha|\leq\lambda$ by induction on
 $\alpha<\omega_1$. If it holds for all $\beta<\alpha$, the union $\mathcal{T}$ of the sets $\mathcal{C}_\beta$ with $\beta<\alpha$ has at
