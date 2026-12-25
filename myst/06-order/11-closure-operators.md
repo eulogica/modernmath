@@ -59,17 +59,18 @@ The map is the closure operator of {prf:ref}`thm-galois-connection-closure`.
 
 On a partially ordered set, Ore's closure operation $a\mapsto\bar{a}$ satisfies three conditions: the closure of a
 closure is the closure, $\bar{a}$ contains $a$ (Ore's symbol is $\supset$), and $a\supset b$ implies
-$\bar{a}\supset\bar{b}$ (Section 1, p. 494 of {cite}`Ore1944`). An image element is called closed, and an element is closed
-if and only if it equals its closure. This is the origin of {prf:ref}`def-closure-operator` and of
+$\bar{a}\supset\bar{b}$ (Section 1, p. 494 of {cite}`Ore1944`). An element is closed if and only if it equals its closure.
+This is the origin of {prf:ref}`def-closure-operator` and of
 {prf:ref}`prop-closed-elements-range` (Section 1, pp. 494 and 496 of {cite}`Ore1944`). The page writes the order as
 $\leq$, so the second condition is $x\leq c(x)$ and the third is monotonicity. The three axioms are the same.
 
 Ore's Galois connexion is a pair of order-inverting maps $\varphi$ and $\psi$ with $p$ contained in $\psi(\varphi(p))$
 and $q$ contained in $\varphi(\psi(q))$ (Section 2, pp. 495–496 of {cite}`Ore1944`). The composite of the two maps is a
 closure operation with the three properties above, and Theorem 2 says that the closed elements are the image elements
-(p. 496 of {cite}`Ore1944`). The page proves the same conclusion for the composite of the two monotone adjoints, in
-{prf:ref}`thm-galois-connection-closure`. The two formulations differ by which order the maps reverse. The page
-does not attribute {prf:ref}`thm-lower-adjoint-closure`.
+(p. 496 of {cite}`Ore1944`). {prf:ref}`thm-galois-connection-closure` proves that the composite of the two monotone
+adjoints is a closure operator. The page does not attribute that theorem, because those adjoints do not reverse the
+order, and it does not attribute {prf:ref}`thm-lower-adjoint-closure`. {prf:ref}`prop-closed-elements-range`
+is the identification of the closed elements with the range, for an arbitrary closure operator.
 
 % formalisation-note
 
