@@ -2584,6 +2584,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AlgHom.toLieHom",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/OfAssociative.lean",
+  "kind": "def",
+  "line": 143,
+  "labels": [
+   "prop:commutator-lie-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AntilipschitzWith",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
@@ -19246,6 +19259,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Cross.lieRing",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/CrossProduct.lean",
+  "kind": "def",
+  "line": 128,
+  "labels": [
+   "ex:cross-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Cube.boundary",
   "source": "mathlib",
   "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
@@ -20935,6 +20961,58 @@
   "line": 1093,
   "labels": [
    "prop:orthonormal-basis-direct-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirectSum.bracket_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/DirectSum.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "prop:lie-direct-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirectSum.lieAlgebra",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/DirectSum.lean",
+  "kind": "instance",
+  "line": 144,
+  "labels": [
+   "prop:lie-direct-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirectSum.lieRing",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/DirectSum.lean",
+  "kind": "instance",
+  "line": 104,
+  "labels": [
+   "prop:lie-direct-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirectSum.lie_of_of_ne",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/DirectSum.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "prop:lie-direct-sum"
   ],
   "sha256": null,
   "group": 2,
@@ -35296,6 +35374,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Function.Injective.lieAlgebra_isNilpotent",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Nilpotent.lean",
+  "kind": "theorem",
+  "line": 830,
+  "labels": [
+   "prop:lie-nilpotent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.Injective.lieAlgebra_isSolvable",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Solvable.lean",
+  "kind": "theorem",
+  "line": 319,
+  "labels": [
+   "prop:lie-solvable-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Function.Injective.wellFounded_map_iff",
   "source": "mathlib",
   "file": "Mathlib/Order/WellFounded.lean",
@@ -35615,6 +35719,45 @@
   "line": 727,
   "labels": [
    "thm:connected-image"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.Surjective.lieAlgebra_isNilpotent",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Nilpotent.lean",
+  "kind": "theorem",
+  "line": 837,
+  "labels": [
+   "prop:lie-nilpotent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.Surjective.lieAlgebra_isSolvable",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Solvable.lean",
+  "kind": "theorem",
+  "line": 330,
+  "labels": [
+   "prop:lie-solvable-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.Surjective.lieModuleIsNilpotent",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Nilpotent.lean",
+  "kind": "theorem",
+  "line": 670,
+  "labels": [
+   "prop:lie-nilpotent"
   ],
   "sha256": null,
   "group": 2,
@@ -46888,6 +47031,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsLieAbelian",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Abelian.lean",
+  "kind": "abbrev",
+  "line": 56,
+  "labels": [
+   "def:lie-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsLindelof",
   "source": "mathlib",
   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
@@ -53165,6 +53321,1637 @@
   "line": 790,
   "labels": [
    "prop:monotone-maps-suprema"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Basic.lean",
+  "kind": "class",
+  "line": 74,
+  "labels": [
+   "def:lie-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.ExtendScalars.bracket_tmul",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/BaseChange.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "prop:lie-base-change"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.ExtendScalars.instLieAlgebra",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/BaseChange.lean",
+  "kind": "instance",
+  "line": 108,
+  "labels": [
+   "prop:lie-base-change"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.ExtendScalars.instLieModule",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/BaseChange.lean",
+  "kind": "instance",
+  "line": 117,
+  "labels": [
+   "prop:lie-base-change"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.HasTrivialRadical.instIsKilling",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/CartanCriterion.lean",
+  "kind": "instance",
+  "line": 257,
+  "labels": [
+   "thm:derivations-inner"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.InvariantForm.isSemisimple_of_nondegenerate",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/InvariantForm.lean",
+  "kind": "theorem",
+  "line": 194,
+  "labels": [
+   "thm:invariant-form-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.InvariantForm.orthogonal",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/InvariantForm.lean",
+  "kind": "def",
+  "line": 73,
+  "labels": [
+   "prop:trace-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.InvariantForm.orthogonal_isCompl",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/InvariantForm.lean",
+  "kind": "lemma",
+  "line": 138,
+  "labels": [
+   "thm:invariant-form-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.IsKilling",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Killing.lean",
+  "kind": "class",
+  "line": 49,
+  "labels": [
+   "cor:killing-nondegenerate"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.IsKilling.ideal_eq_bot_of_isLieAbelian",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Killing.lean",
+  "kind": "lemma",
+  "line": 69,
+  "labels": [
+   "cor:killing-nondegenerate"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.IsKilling.instSemisimple",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Killing.lean",
+  "kind": "instance",
+  "line": 75,
+  "labels": [
+   "cor:killing-nondegenerate",
+   "thm:cartan-semisimplicity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.IsSemisimple",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Semisimple/Defs.lean",
+  "kind": "class",
+  "line": 105,
+  "labels": [
+   "def:semisimple-lie-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.IsSemisimple.finitelyAtomistic",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Semisimple/Basic.lean",
+  "kind": "lemma",
+  "line": 215,
+  "labels": [
+   "prop:semisimple-lie-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.IsSemisimple.instBooleanAlgebra",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Semisimple/Basic.lean",
+  "kind": "instance",
+  "line": 287,
+  "labels": [
+   "prop:semisimple-lie-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.IsSemisimple.instHasTrivialRadical",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Semisimple/Basic.lean",
+  "kind": "instance",
+  "line": 291,
+  "labels": [
+   "prop:semisimple-lie-ideals",
+   "thm:cartan-semisimplicity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.IsSemisimple.isSimple_of_isAtom",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Semisimple/Basic.lean",
+  "kind": "lemma",
+  "line": 136,
+  "labels": [
+   "prop:semisimple-lie-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.IsSimple",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Semisimple/Defs.lean",
+  "kind": "class",
+  "line": 90,
+  "labels": [
+   "def:semisimple-lie-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.IsSolvable",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Solvable.lean",
+  "kind": "class",
+  "line": 259,
+  "labels": [
+   "def:lie-derived-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.LieIdeal.solvable_iff_le_radical",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Solvable.lean",
+  "kind": "theorem",
+  "line": 376,
+  "labels": [
+   "prop:lie-radical"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.Orthogonal.mem_so",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Classical.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "ex:linear-lie-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.Orthogonal.so",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Classical.lean",
+  "kind": "def",
+  "line": 166,
+  "labels": [
+   "ex:linear-lie-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.SpecialLinear.sl",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Classical.lean",
+  "kind": "def",
+  "line": 92,
+  "labels": [
+   "ex:linear-lie-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.SpecialLinear.sl_non_abelian",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Classical.lean",
+  "kind": "theorem",
+  "line": 141,
+  "labels": [
+   "ex:linear-lie-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.abelian_derivedAbelianOfIdeal",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Solvable.lean",
+  "kind": "theorem",
+  "line": 440,
+  "labels": [
+   "prop:lie-solvable-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.abelian_of_solvable_ideal_eq_bot_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Solvable.lean",
+  "kind": "theorem",
+  "line": 456,
+  "labels": [
+   "prop:lie-solvable-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.ad",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/OfAssociative.lean",
+  "kind": "def",
+  "line": 196,
+  "labels": [
+   "prop:adjoint-representation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.ad_ker_eq_self_module_ker",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Abelian.lean",
+  "kind": "theorem",
+  "line": 290,
+  "labels": [
+   "prop:adjoint-representation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.ad_mem_adjoin_of_isSemisimple",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/AdjointAction/JordanChevalley.lean",
+  "kind": "theorem",
+  "line": 39,
+  "labels": [
+   "lem:cartan-trace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.ad_nilpotent_of_nilpotent",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/AdjointAction/Basic.lean",
+  "kind": "theorem",
+  "line": 41,
+  "labels": [
+   "lem:ad-nilpotent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.center",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Abelian.lean",
+  "kind": "abbrev",
+  "line": 281,
+  "labels": [
+   "def:lie-center"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.center_eq_bot",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Abelian.lean",
+  "kind": "theorem",
+  "line": 309,
+  "labels": [
+   "thm:derivations-inner"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.derivedSeries",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Solvable.lean",
+  "kind": "abbrev",
+  "line": 69,
+  "labels": [
+   "def:lie-derived-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.derivedSeriesOfIdeal",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Solvable.lean",
+  "kind": "def",
+  "line": 55,
+  "labels": [
+   "def:lie-derived-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.derivedSeries_lt_top_of_solvable",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Solvable.lean",
+  "kind": "theorem",
+  "line": 282,
+  "labels": [
+   "prop:lie-solvable-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.hasCentralRadical_and_of_isIrreducible_of_isFaithful",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Semisimple/Lemmas.lean",
+  "kind": "lemma",
+  "line": 45,
+  "labels": [
+   "prop:irreducible-lie-criterion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.hasTrivialRadical_iff_isKilling",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/CartanCriterion.lean",
+  "kind": "lemma",
+  "line": 260,
+  "labels": [
+   "thm:cartan-semisimplicity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.hasTrivialRadical_iff_no_abelian_ideals",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Semisimple/Basic.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "prop:trivial-radical",
+   "thm:cartan-semisimplicity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.hasTrivialRadical_iff_no_solvable_ideals",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Semisimple/Basic.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "prop:trivial-radical"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.hasTrivialRadical_of_isIrreducible_of_isFaithful",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Semisimple/Lemmas.lean",
+  "kind": "theorem",
+  "line": 70,
+  "labels": [
+   "prop:irreducible-lie-criterion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.isLieAbelian_iff_center_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Abelian.lean",
+  "kind": "theorem",
+  "line": 302,
+  "labels": [
+   "def:lie-center"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.isNilpotent_ad_of_isNilpotent",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/AdjointAction/Basic.lean",
+  "kind": "theorem",
+  "line": 55,
+  "labels": [
+   "lem:ad-nilpotent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.isNilpotent_iff_forall",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Engel.lean",
+  "kind": "theorem",
+  "line": 273,
+  "labels": [
+   "cor:engel-ad"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.isSolvableAdd",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Solvable.lean",
+  "kind": "instance",
+  "line": 276,
+  "labels": [
+   "prop:lie-solvable-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.isSolvable_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Solvable.lean",
+  "kind": "lemma",
+  "line": 266,
+  "labels": [
+   "def:lie-derived-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.isSolvable_of_isNilpotent",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Nilpotent.lean",
+  "kind": "instance",
+  "line": 734,
+  "labels": [
+   "prop:lie-nilpotent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.isSolvable_of_isSolvable_ideal_quotient",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Solvable.lean",
+  "kind": "theorem",
+  "line": 466,
+  "labels": [
+   "prop:lie-solvable-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.isSolvable_of_killingForm_apply_lie_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/CartanCriterion.lean",
+  "kind": "lemma",
+  "line": 234,
+  "labels": [
+   "thm:cartan-solvability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.isSolvable_tensorProduct_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Solvable.lean",
+  "kind": "theorem",
+  "line": 299,
+  "labels": [
+   "prop:lie-solvable-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.matrix_trace_commutator_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Classical.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "ex:linear-lie-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.nilpotent_of_nilpotent_quotient",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Nilpotent.lean",
+  "kind": "theorem",
+  "line": 801,
+  "labels": [
+   "prop:lie-nilpotent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.non_trivial_center_of_isNilpotent",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Nilpotent.lean",
+  "kind": "theorem",
+  "line": 809,
+  "labels": [
+   "prop:lie-nilpotent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.ofAssociativeAlgebra",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/OfAssociative.lean",
+  "kind": "instance",
+  "line": 98,
+  "labels": [
+   "prop:commutator-lie-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.radical",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Solvable.lean",
+  "kind": "def",
+  "line": 363,
+  "labels": [
+   "def:lie-radical"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.radicalIsSolvable",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Solvable.lean",
+  "kind": "instance",
+  "line": 367,
+  "labels": [
+   "prop:lie-radical"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieAlgebra.self_module_ker_eq_center",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Abelian.lean",
+  "kind": "theorem",
+  "line": 294,
+  "labels": [
+   "prop:adjoint-representation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieDerivation",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Derivation/Basic.lean",
+  "kind": "structure",
+  "line": 43,
+  "labels": [
+   "def:lie-derivation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieDerivation.IsKilling.exists_eq_ad",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Derivation/Killing.lean",
+  "kind": "lemma",
+  "line": 108,
+  "labels": [
+   "thm:derivations-inner"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieDerivation.IsKilling.range_ad_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Derivation/Killing.lean",
+  "kind": "lemma",
+  "line": 99,
+  "labels": [
+   "thm:derivations-inner"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieDerivation.ad",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/AdjointAction/Derivation.lean",
+  "kind": "def",
+  "line": 44,
+  "labels": [
+   "prop:lie-derivations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieDerivation.ad_isIdealMorphism",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/AdjointAction/Derivation.lean",
+  "kind": "lemma",
+  "line": 82,
+  "labels": [
+   "prop:lie-derivations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieDerivation.eqOn_lieSpan",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Derivation/Basic.lean",
+  "kind": "theorem",
+  "line": 110,
+  "labels": [
+   "prop:lie-derivations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieDerivation.injective_ad_of_center_eq_bot",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/AdjointAction/Derivation.lean",
+  "kind": "lemma",
+  "line": 71,
+  "labels": [
+   "thm:derivations-inner"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieDerivation.instLieAlgebra",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Derivation/Basic.lean",
+  "kind": "instance",
+  "line": 320,
+  "labels": [
+   "prop:lie-derivations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieDerivation.lie_der_ad_eq_ad_der",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/AdjointAction/Derivation.lean",
+  "kind": "lemma",
+  "line": 76,
+  "labels": [
+   "prop:lie-derivations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieDerivation.toLinearMapLieHom",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Derivation/Basic.lean",
+  "kind": "def",
+  "line": 336,
+  "labels": [
+   "prop:lie-derivations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieDerivation.toLinearMapLieHom_injective",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Derivation/Basic.lean",
+  "kind": "lemma",
+  "line": 343,
+  "labels": [
+   "prop:lie-derivations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Basic.lean",
+  "kind": "structure",
+  "line": 501,
+  "labels": [
+   "def:lie-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieHom",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Basic.lean",
+  "kind": "structure",
+  "line": 326,
+  "labels": [
+   "def:lie-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieHom.ker",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Ideal.lean",
+  "kind": "def",
+  "line": 289,
+  "labels": [
+   "def:lie-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieHom.quotKerEquivRange",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Quotient.lean",
+  "kind": "def",
+  "line": 246,
+  "labels": [
+   "prop:adjoint-representation",
+   "prop:lie-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieHom.range",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Subalgebra.lean",
+  "kind": "def",
+  "line": 287,
+  "labels": [
+   "def:lie-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieIdeal",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Ideal.lean",
+  "kind": "abbrev",
+  "line": 43,
+  "labels": [
+   "def:lie-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieIdeal.isCompl_killingCompl",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Killing.lean",
+  "kind": "lemma",
+  "line": 140,
+  "labels": [
+   "cor:killing-nondegenerate"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieIdeal.isSolvable_of_killingForm_apply_lie_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/CartanCriterion.lean",
+  "kind": "theorem",
+  "line": 206,
+  "labels": [
+   "thm:cartan-solvability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieIdeal.killingForm_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/TraceForm.lean",
+  "kind": "lemma",
+  "line": 416,
+  "labels": [
+   "prop:killing-form-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieIdeal.le_killingCompl_top_of_isLieAbelian",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/TraceForm.lean",
+  "kind": "lemma",
+  "line": 420,
+  "labels": [
+   "prop:killing-form-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieIdeal.map_bracket_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/IdealOperations.lean",
+  "kind": "theorem",
+  "line": 250,
+  "labels": [
+   "prop:lie-ideal-bracket"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieIdeal.mkQ",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Quotient.lean",
+  "kind": "def",
+  "line": 220,
+  "labels": [
+   "prop:lie-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieIdeal.mkQ_ker",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Quotient.lean",
+  "kind": "theorem",
+  "line": 233,
+  "labels": [
+   "prop:lie-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieModule",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Basic.lean",
+  "kind": "class",
+  "line": 94,
+  "labels": [
+   "def:lie-module"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieModule.IsFaithful",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/OfAssociative.lean",
+  "kind": "class",
+  "line": 224,
+  "labels": [
+   "def:lie-module"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieModule.IsIrreducible",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Semisimple/Defs.lean",
+  "kind": "abbrev",
+  "line": 33,
+  "labels": [
+   "def:lie-module"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieModule.IsNilpotent",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Nilpotent.lean",
+  "kind": "class",
+  "line": 260,
+  "labels": [
+   "def:lie-lower-central-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieModule.IsTrivial",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Abelian.lean",
+  "kind": "class",
+  "line": 40,
+  "labels": [
+   "def:lie-module"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieModule.compLieHom",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Basic.lean",
+  "kind": "theorem",
+  "line": 487,
+  "labels": [
+   "prop:lie-representation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieModule.derivedSeries_le_lowerCentralSeries",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Nilpotent.lean",
+  "kind": "theorem",
+  "line": 248,
+  "labels": [
+   "prop:lie-nilpotent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieModule.exists_forall_pow_toEnd_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Nilpotent.lean",
+  "kind": "theorem",
+  "line": 318,
+  "labels": [
+   "prop:lie-nilpotent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieModule.exists_nontrivial_weightSpace_of_isSolvable",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/LieTheorem.lean",
+  "kind": "theorem",
+  "line": 241,
+  "labels": [
+   "thm:lie"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieModule.isNilpotent_derivedSeries_of_traceForm_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/CartanCriterion.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [
+   "thm:cartan-solvability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieModule.isNilpotent_iff_forall",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Engel.lean",
+  "kind": "theorem",
+  "line": 262,
+  "labels": [
+   "thm:engel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieModule.isNilpotent_iff_forall'",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Engel.lean",
+  "kind": "theorem",
+  "line": 268,
+  "labels": [
+   "cor:engel-flag",
+   "thm:engel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieModule.isNilpotent_of_le",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Nilpotent.lean",
+  "kind": "theorem",
+  "line": 703,
+  "labels": [
+   "prop:lie-nilpotent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieModule.lowerCentralSeries",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Nilpotent.lean",
+  "kind": "def",
+  "line": 80,
+  "labels": [
+   "def:lie-lower-central-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieModule.maxTrivSubmodule",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Abelian.lean",
+  "kind": "def",
+  "line": 162,
+  "labels": [
+   "def:lie-module"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieModule.nilpotentOfNilpotentQuotient",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Nilpotent.lean",
+  "kind": "theorem",
+  "line": 356,
+  "labels": [
+   "prop:lie-nilpotent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieModule.nontrivial_max_triv_of_isNilpotent",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Nilpotent.lean",
+  "kind": "theorem",
+  "line": 495,
+  "labels": [
+   "cor:engel-flag",
+   "prop:lie-nilpotent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieModule.toEnd",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/OfAssociative.lean",
+  "kind": "def",
+  "line": 186,
+  "labels": [
+   "prop:lie-representation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieModule.toEnd_module_end",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/OfAssociative.lean",
+  "kind": "theorem",
+  "line": 204,
+  "labels": [
+   "prop:lie-representation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieModule.traceForm",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/TraceForm.lean",
+  "kind": "def",
+  "line": 55,
+  "labels": [
+   "def:killing-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieModule.traceForm_apply_lie_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/TraceForm.lean",
+  "kind": "lemma",
+  "line": 73,
+  "labels": [
+   "prop:trace-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieModule.traceForm_baseChange",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/TraceForm.lean",
+  "kind": "lemma",
+  "line": 113,
+  "labels": [
+   "prop:trace-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieModule.traceForm_comm",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/TraceForm.lean",
+  "kind": "lemma",
+  "line": 62,
+  "labels": [
+   "prop:trace-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieModule.traceForm_eq_zero_of_isNilpotent",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/TraceForm.lean",
+  "kind": "lemma",
+  "line": 105,
+  "labels": [
+   "prop:trace-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieModule.weightSpaceOfIsLieTower",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/LieTheorem.lean",
+  "kind": "def",
+  "line": 155,
+  "labels": [
+   "lem:lie-weight-invariance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieModuleHom",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Basic.lean",
+  "kind": "structure",
+  "line": 677,
+  "labels": [
+   "def:lie-module"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieRing",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Basic.lean",
+  "kind": "class",
+  "line": 62,
+  "labels": [
+   "def:lie-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieRing.IsNilpotent",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Nilpotent.lean",
+  "kind": "abbrev",
+  "line": 748,
+  "labels": [
+   "def:lie-lower-central-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieRing.instLieAlgebra",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Basic.lean",
+  "kind": "instance",
+  "line": 243,
+  "labels": [
+   "prop:lie-bracket-identities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieRing.ofAssociativeRing",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/OfAssociative.lean",
+  "kind": "def",
+  "line": 47,
+  "labels": [
+   "prop:commutator-lie-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieRingModule",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Basic.lean",
+  "kind": "class",
+  "line": 84,
+  "labels": [
+   "def:lie-module"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieSubalgebra",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Subalgebra.lean",
+  "kind": "structure",
+  "line": 46,
+  "labels": [
+   "def:lie-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieSubalgebra.lieSpan",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Subalgebra.lean",
+  "kind": "def",
+  "line": 620,
+  "labels": [
+   "def:lie-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieSubmodule",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Submodule.lean",
+  "kind": "structure",
+  "line": 42,
+  "labels": [
+   "def:lie-module"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieSubmodule.Quotient.lieQuotientLieAlgebra",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Quotient.lean",
+  "kind": "instance",
+  "line": 161,
+  "labels": [
+   "prop:lie-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieSubmodule.Quotient.mk_bracket",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Quotient.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "prop:lie-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieSubmodule.baseChange",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/BaseChange.lean",
+  "kind": "def",
+  "line": 185,
+  "labels": [
+   "prop:lie-base-change"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieSubmodule.hasBracket",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/IdealOperations.lean",
+  "kind": "instance",
+  "line": 75,
+  "labels": [
+   "prop:lie-ideal-bracket"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieSubmodule.isNilpotentOfIsNilpotentSpanSupEqTop",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Engel.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "lem:engel-step"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieSubmodule.lieIdeal_oper_eq_linear_span'",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/IdealOperations.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "prop:lie-ideal-bracket"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieSubmodule.lie_baseChange",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/BaseChange.lean",
+  "kind": "lemma",
+  "line": 228,
+  "labels": [
+   "prop:lie-base-change"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieSubmodule.lie_comm",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/IdealOperations.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "prop:lie-ideal-bracket"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieSubmodule.lie_le_inf",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/IdealOperations.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "prop:lie-ideal-bracket"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieSubmodule.lie_le_right",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/IdealOperations.lean",
+  "kind": "theorem",
+  "line": 136,
+  "labels": [
+   "prop:lie-ideal-bracket"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieSubmodule.lie_sup",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/IdealOperations.lean",
+  "kind": "theorem",
+  "line": 176,
+  "labels": [
+   "prop:lie-ideal-bracket"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LieSubmodule.sup_lie",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/IdealOperations.lean",
+  "kind": "theorem",
+  "line": 191,
+  "labels": [
+   "prop:lie-ideal-bracket"
   ],
   "sha256": null,
   "group": 2,
@@ -64821,6 +66608,19 @@
   "line": 443,
   "labels": [
    "def:operator-spectrum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.End.instLieModule",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/OfAssociative.lean",
+  "kind": "instance",
+  "line": 121,
+  "labels": [
+   "prop:lie-representation"
   ],
   "sha256": null,
   "group": 2,
@@ -107690,6 +109490,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "UniversalEnvelopingAlgebra",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/UniversalEnveloping.lean",
+  "kind": "def",
+  "line": 65,
+  "labels": [
+   "def:enveloping-algebra-lie"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniversalEnvelopingAlgebra.lift",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/UniversalEnveloping.lean",
+  "kind": "def",
+  "line": 92,
+  "labels": [
+   "thm:enveloping-universal-property"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniversalEnvelopingAlgebra.lift_unique",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/UniversalEnveloping.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "thm:enveloping-universal-property"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniversalEnvelopingAlgebra.ι",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/UniversalEnveloping.lean",
+  "kind": "def",
+  "line": 80,
+  "labels": [
+   "def:enveloping-algebra-lie"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniversalEnvelopingAlgebra.ι_comp_lift",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/UniversalEnveloping.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "thm:enveloping-universal-property"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "UpperHalfPlane.instContinuousSMulSL2R",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Complex/UpperHalfPlane/ProperAction.lean",
@@ -115337,6 +117202,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "cross_cross_eq_smul_sub_smul'",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/CrossProduct.lean",
+  "kind": "theorem",
+  "line": 184,
+  "labels": [
+   "ex:cross-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "deck",
   "source": "mathlib",
   "file": "Mathlib/Topology/Covering/Deck.lean",
@@ -120838,6 +122716,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isMulCommutative_iff_isLieAbelian",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Abelian.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "prop:commutator-lie-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isMulFreimanHom_const",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/Additive/FreimanHom.lean",
@@ -122291,6 +124182,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "jacobi_cross",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/CrossProduct.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "ex:cross-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "jacobsonSpace_iff_locallyClosed",
   "source": "mathlib",
   "file": "Mathlib/Topology/JacobsonSpace.lean",
@@ -122311,6 +124215,19 @@
   "line": 567,
   "labels": [
    "thm:jacobson-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "killingForm",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/TraceForm.lean",
+  "kind": "abbrev",
+  "line": 374,
+  "labels": [
+   "def:killing-form"
   ],
   "sha256": null,
   "group": 2,
@@ -122559,6 +124476,71 @@
   "line": 164,
   "labels": [
    "prop:compact-thickenings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "leibniz_cross",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/CrossProduct.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "ex:cross-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "leibniz_lie",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Basic.lean",
+  "kind": "lemma",
+  "line": 118,
+  "labels": [
+   "prop:lie-bracket-identities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "lieEquivMatrix'",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Matrix.lean",
+  "kind": "def",
+  "line": 45,
+  "labels": [
+   "ex:linear-lie-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "lie_jacobi",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Basic.lean",
+  "kind": "theorem",
+  "line": 230,
+  "labels": [
+   "prop:lie-bracket-identities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "lie_skew",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Lie/Basic.lean",
+  "kind": "theorem",
+  "line": 180,
+  "labels": [
+   "prop:lie-bracket-identities"
   ],
   "sha256": null,
   "group": 2,

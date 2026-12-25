@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 9806 | 654 | 0 | 10460 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 9958 | 654 | 0 | 10612 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -216,6 +216,7 @@ group.
 | `AlgHom.apply_mem_spectrum` | Mathlib | theorem | `Mathlib/Algebra/Algebra/Spectrum/Basic.lean`, line 430 | `prop:spectrum-homomorphisms` | Mathlib |  |
 | `AlgHom.norm_toStrongDual_toNonUnitalAlgHom` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/Spectrum.lean`, line 831 | `prop:characters-contractive`, `thm:characters` | Mathlib |  |
 | `AlgHom.spectrum_apply_subset` | Mathlib | theorem | `Mathlib/Algebra/Algebra/Spectrum/Basic.lean`, line 416 | `prop:functional-calculus-homomorphisms`, `prop:spectrum-homomorphisms` | Mathlib |  |
+| `AlgHom.toLieHom` | Mathlib | def | `Mathlib/Algebra/Lie/OfAssociative.lean`, line 143 | `prop:commutator-lie-algebra` | Mathlib |  |
 | `AntilipschitzWith` | Mathlib | def | `Mathlib/Topology/MetricSpace/Antilipschitz.lean`, line 39 | `def:invertible-operator`, `def:lipschitz-map` | Mathlib |  |
 | `AntilipschitzWith.comp` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Antilipschitz.lean`, line 126 | `prop:antilipschitz-maps` | Mathlib |  |
 | `AntilipschitzWith.ediam_preimage_le` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Antilipschitz.lean`, line 115 | `prop:antilipschitz-maps` | Mathlib |  |
@@ -1492,6 +1493,7 @@ group.
 | `CovBySMul.of_subset` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/CovBySMul.lean`, line 44 | `prop:covered-by-translates` | Mathlib |  |
 | `CovBySMul.subset` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/CovBySMul.lean`, line 80 | `prop:covered-by-translates` | Mathlib |  |
 | `CovBySMul.trans` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/CovBySMul.lean`, line 56 | `prop:covered-by-translates` | Mathlib |  |
+| `Cross.lieRing` | Mathlib | def | `Mathlib/LinearAlgebra/CrossProduct.lean`, line 128 | `ex:cross-product` | Mathlib |  |
 | `Cube.boundary` | Mathlib | def | `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, line 59 | `def:homotopy-groups` | Mathlib |  |
 | `DFA` | Mathlib | structure | `Mathlib/Computability/DFA.lean`, line 59 | `def:finite-automaton` | Mathlib |  |
 | `DFA.accepts` | Mathlib | def | `Mathlib/Computability/DFA.lean`, line 124 | `def:finite-automaton` | Mathlib |  |
@@ -1622,6 +1624,10 @@ group.
 | `DirectSum.IsInternal.collectedOrthonormalBasis` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 999 | `prop:orthonormal-basis-direct-sum` | Mathlib |  |
 | `DirectSum.IsInternal.isometryL2OfOrthogonalFamily` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 264 | `prop:orthonormal-basis-direct-sum` | Mathlib |  |
 | `DirectSum.IsInternal.subordinateOrthonormalBasis` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 1093 | `prop:orthonormal-basis-direct-sum` | Mathlib |  |
+| `DirectSum.bracket_apply` | Mathlib | theorem | `Mathlib/Algebra/Lie/DirectSum.lean`, line 122 | `prop:lie-direct-sum` | Mathlib |  |
+| `DirectSum.lieAlgebra` | Mathlib | instance | `Mathlib/Algebra/Lie/DirectSum.lean`, line 144 | `prop:lie-direct-sum` | Mathlib |  |
+| `DirectSum.lieRing` | Mathlib | instance | `Mathlib/Algebra/Lie/DirectSum.lean`, line 104 | `prop:lie-direct-sum` | Mathlib |  |
+| `DirectSum.lie_of_of_ne` | Mathlib | theorem | `Mathlib/Algebra/Lie/DirectSum.lean`, line 129 | `prop:lie-direct-sum` | Mathlib |  |
 | `DirectedOn` | Mathlib | def | `Mathlib/Order/Directed.lean`, line 51 | `def:scott-topology` | Mathlib |  |
 | `DiscreteQuotient` | Mathlib | structure | `Mathlib/Topology/DiscreteQuotient.lean`, line 77 | `def:discrete-quotient` | Mathlib |  |
 | `DiscreteQuotient.comap` | Mathlib | def | `Mathlib/Topology/DiscreteQuotient.lean`, line 178 | `prop:discrete-quotients` | Mathlib |  |
@@ -2722,6 +2728,8 @@ group.
 | `Function.HasTemperateGrowth.toTemperedDistribution` | Mathlib | def | `Mathlib/Analysis/Distribution/TemperedDistribution.lean`, line 99 | `prop:functions-tempered-distributions` | Mathlib |  |
 | `Function.Injective.IsLocallyInjective` | Mathlib | lemma | `Mathlib/Topology/SeparatedMap.lean`, line 125 | `prop:locally-injective-maps` | Mathlib |  |
 | `Function.Injective.isSeparatedMap` | Mathlib | lemma | `Mathlib/Topology/SeparatedMap.lean`, line 70 | `prop:separated-maps` | Mathlib |  |
+| `Function.Injective.lieAlgebra_isNilpotent` | Mathlib | theorem | `Mathlib/Algebra/Lie/Nilpotent.lean`, line 830 | `prop:lie-nilpotent` | Mathlib |  |
+| `Function.Injective.lieAlgebra_isSolvable` | Mathlib | theorem | `Mathlib/Algebra/Lie/Solvable.lean`, line 319 | `prop:lie-solvable-permanence` | Mathlib |  |
 | `Function.Injective.wellFounded_map_iff` | Mathlib | theorem | `Mathlib/Order/WellFounded.lean`, line 87 | `prop:well-founded-constructions` | Mathlib |  |
 | `Function.IsFixedPt` | Mathlib | def | `Mathlib/Logic/Function/Defs.lean`, line 217 | `def:periodic-point` | Mathlib |  |
 | `Function.IsFixedPt.iterate` | Mathlib | theorem | `Mathlib/Dynamics/FixedPoints/Basic.lean`, line 47 | `prop:fixed-points` | Mathlib |  |
@@ -2747,6 +2755,9 @@ group.
 | `Function.Semiconj.preimage_dynEntourage` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/DynamicalEntourage.lean`, line 141 | `prop:dynamical-entourage` | Mathlib |  |
 | `Function.Surjective.compactSpace` | Mathlib | lemma | `Mathlib/Topology/Compactness/Compact.lean`, line 973 | `prop:compact-sets` | Mathlib |  |
 | `Function.Surjective.connectedSpace` | Mathlib | theorem | `Mathlib/Topology/Connected/Basic.lean`, line 727 | `thm:connected-image` | Mathlib |  |
+| `Function.Surjective.lieAlgebra_isNilpotent` | Mathlib | theorem | `Mathlib/Algebra/Lie/Nilpotent.lean`, line 837 | `prop:lie-nilpotent` | Mathlib |  |
+| `Function.Surjective.lieAlgebra_isSolvable` | Mathlib | theorem | `Mathlib/Algebra/Lie/Solvable.lean`, line 330 | `prop:lie-solvable-permanence` | Mathlib |  |
+| `Function.Surjective.lieModuleIsNilpotent` | Mathlib | theorem | `Mathlib/Algebra/Lie/Nilpotent.lean`, line 670 | `prop:lie-nilpotent` | Mathlib |  |
 | `Function.bijOn_fixedPoints_comp` | Mathlib | theorem | `Mathlib/Dynamics/FixedPoints/Basic.lean`, line 126 | `prop:fixed-points` | Mathlib |  |
 | `Function.bijOn_periodicPts` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Lemmas.lean`, line 35 | `prop:periodic-points` | Mathlib |  |
 | `Function.bijOn_ptsOfPeriod` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 191 | `prop:periodic-points` | Mathlib |  |
@@ -3610,6 +3621,7 @@ group.
 | `IsLUB.mem_of_isClosed` | Mathlib | theorem | `Mathlib/Topology/Order/IsLUB.lean`, line 106 | `prop:suprema-closure` | Mathlib |  |
 | `IsLeftUniformGroup` | Mathlib | class | `Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean`, line 104 | `def:group-uniformities` | Mathlib |  |
 | `IsLeftUniformGroup.completeSpace_of_weaklyLocallyCompactSpace` | Mathlib | theorem | `Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean`, line 91 | `prop:locally-compact-complete` | Mathlib |  |
+| `IsLieAbelian` | Mathlib | abbrev | `Mathlib/Algebra/Lie/Abelian.lean`, line 56 | `def:lie-algebra` | Mathlib |  |
 | `IsLindelof` | Mathlib | def | `Mathlib/Topology/Compactness/Lindelof.lean`, line 53 | `def:lindelof`, `thm:lindelof-criteria` | Mathlib |  |
 | `IsLindelof.elim_countable_subcover` | Mathlib | theorem | `Mathlib/Topology/Compactness/Lindelof.lean`, line 135 | `thm:lindelof-criteria` | Mathlib |  |
 | `IsLindelof.image` | Mathlib | theorem | `Mathlib/Topology/Compactness/Lindelof.lean`, line 119 | `prop:lindelof-sets` | Mathlib |  |
@@ -4090,6 +4102,131 @@ group.
 | `Lattice` | Mathlib | class | `Mathlib/Order/Defs/Lattice.lean`, line 225 | `def:lattice` | Mathlib |  |
 | `LatticeHom` | Mathlib | structure | `Mathlib/Order/Hom/Lattice.lean`, line 65 | `def:lattice` | Mathlib |  |
 | `LeftOrdContinuous.continuousWithinAt_Iic` | Mathlib | lemma | `Mathlib/Topology/Order/Basic.lean`, line 790 | `prop:monotone-maps-suprema` | Mathlib |  |
+| `LieAlgebra` | Mathlib | class | `Mathlib/Algebra/Lie/Basic.lean`, line 74 | `def:lie-algebra` | Mathlib |  |
+| `LieAlgebra.ExtendScalars.bracket_tmul` | Mathlib | theorem | `Mathlib/Algebra/Lie/BaseChange.lean`, line 61 | `prop:lie-base-change` | Mathlib |  |
+| `LieAlgebra.ExtendScalars.instLieAlgebra` | Mathlib | instance | `Mathlib/Algebra/Lie/BaseChange.lean`, line 108 | `prop:lie-base-change` | Mathlib |  |
+| `LieAlgebra.ExtendScalars.instLieModule` | Mathlib | instance | `Mathlib/Algebra/Lie/BaseChange.lean`, line 117 | `prop:lie-base-change` | Mathlib |  |
+| `LieAlgebra.HasTrivialRadical.instIsKilling` | Mathlib | instance | `Mathlib/Algebra/Lie/CartanCriterion.lean`, line 257 | `thm:derivations-inner` | Mathlib |  |
+| `LieAlgebra.InvariantForm.isSemisimple_of_nondegenerate` | Mathlib | theorem | `Mathlib/Algebra/Lie/InvariantForm.lean`, line 194 | `thm:invariant-form-decomposition` | Mathlib |  |
+| `LieAlgebra.InvariantForm.orthogonal` | Mathlib | def | `Mathlib/Algebra/Lie/InvariantForm.lean`, line 73 | `prop:trace-form` | Mathlib |  |
+| `LieAlgebra.InvariantForm.orthogonal_isCompl` | Mathlib | lemma | `Mathlib/Algebra/Lie/InvariantForm.lean`, line 138 | `thm:invariant-form-decomposition` | Mathlib |  |
+| `LieAlgebra.IsKilling` | Mathlib | class | `Mathlib/Algebra/Lie/Killing.lean`, line 49 | `cor:killing-nondegenerate` | Mathlib |  |
+| `LieAlgebra.IsKilling.ideal_eq_bot_of_isLieAbelian` | Mathlib | lemma | `Mathlib/Algebra/Lie/Killing.lean`, line 69 | `cor:killing-nondegenerate` | Mathlib |  |
+| `LieAlgebra.IsKilling.instSemisimple` | Mathlib | instance | `Mathlib/Algebra/Lie/Killing.lean`, line 75 | `cor:killing-nondegenerate`, `thm:cartan-semisimplicity` | Mathlib |  |
+| `LieAlgebra.IsSemisimple` | Mathlib | class | `Mathlib/Algebra/Lie/Semisimple/Defs.lean`, line 105 | `def:semisimple-lie-algebra` | Mathlib |  |
+| `LieAlgebra.IsSemisimple.finitelyAtomistic` | Mathlib | lemma | `Mathlib/Algebra/Lie/Semisimple/Basic.lean`, line 215 | `prop:semisimple-lie-ideals` | Mathlib |  |
+| `LieAlgebra.IsSemisimple.instBooleanAlgebra` | Mathlib | instance | `Mathlib/Algebra/Lie/Semisimple/Basic.lean`, line 287 | `prop:semisimple-lie-ideals` | Mathlib |  |
+| `LieAlgebra.IsSemisimple.instHasTrivialRadical` | Mathlib | instance | `Mathlib/Algebra/Lie/Semisimple/Basic.lean`, line 291 | `prop:semisimple-lie-ideals`, `thm:cartan-semisimplicity` | Mathlib |  |
+| `LieAlgebra.IsSemisimple.isSimple_of_isAtom` | Mathlib | lemma | `Mathlib/Algebra/Lie/Semisimple/Basic.lean`, line 136 | `prop:semisimple-lie-ideals` | Mathlib |  |
+| `LieAlgebra.IsSimple` | Mathlib | class | `Mathlib/Algebra/Lie/Semisimple/Defs.lean`, line 90 | `def:semisimple-lie-algebra` | Mathlib |  |
+| `LieAlgebra.IsSolvable` | Mathlib | class | `Mathlib/Algebra/Lie/Solvable.lean`, line 259 | `def:lie-derived-series` | Mathlib |  |
+| `LieAlgebra.LieIdeal.solvable_iff_le_radical` | Mathlib | theorem | `Mathlib/Algebra/Lie/Solvable.lean`, line 376 | `prop:lie-radical` | Mathlib |  |
+| `LieAlgebra.Orthogonal.mem_so` | Mathlib | theorem | `Mathlib/Algebra/Lie/Classical.lean`, line 170 | `ex:linear-lie-algebras` | Mathlib |  |
+| `LieAlgebra.Orthogonal.so` | Mathlib | def | `Mathlib/Algebra/Lie/Classical.lean`, line 166 | `ex:linear-lie-algebras` | Mathlib |  |
+| `LieAlgebra.SpecialLinear.sl` | Mathlib | def | `Mathlib/Algebra/Lie/Classical.lean`, line 92 | `ex:linear-lie-algebras` | Mathlib |  |
+| `LieAlgebra.SpecialLinear.sl_non_abelian` | Mathlib | theorem | `Mathlib/Algebra/Lie/Classical.lean`, line 141 | `ex:linear-lie-algebras` | Mathlib |  |
+| `LieAlgebra.abelian_derivedAbelianOfIdeal` | Mathlib | theorem | `Mathlib/Algebra/Lie/Solvable.lean`, line 440 | `prop:lie-solvable-permanence` | Mathlib |  |
+| `LieAlgebra.abelian_of_solvable_ideal_eq_bot_iff` | Mathlib | theorem | `Mathlib/Algebra/Lie/Solvable.lean`, line 456 | `prop:lie-solvable-permanence` | Mathlib |  |
+| `LieAlgebra.ad` | Mathlib | def | `Mathlib/Algebra/Lie/OfAssociative.lean`, line 196 | `prop:adjoint-representation` | Mathlib |  |
+| `LieAlgebra.ad_ker_eq_self_module_ker` | Mathlib | theorem | `Mathlib/Algebra/Lie/Abelian.lean`, line 290 | `prop:adjoint-representation` | Mathlib |  |
+| `LieAlgebra.ad_mem_adjoin_of_isSemisimple` | Mathlib | theorem | `Mathlib/Algebra/Lie/AdjointAction/JordanChevalley.lean`, line 39 | `lem:cartan-trace` | Mathlib |  |
+| `LieAlgebra.ad_nilpotent_of_nilpotent` | Mathlib | theorem | `Mathlib/Algebra/Lie/AdjointAction/Basic.lean`, line 41 | `lem:ad-nilpotent` | Mathlib |  |
+| `LieAlgebra.center` | Mathlib | abbrev | `Mathlib/Algebra/Lie/Abelian.lean`, line 281 | `def:lie-center` | Mathlib |  |
+| `LieAlgebra.center_eq_bot` | Mathlib | theorem | `Mathlib/Algebra/Lie/Abelian.lean`, line 309 | `thm:derivations-inner` | Mathlib |  |
+| `LieAlgebra.derivedSeries` | Mathlib | abbrev | `Mathlib/Algebra/Lie/Solvable.lean`, line 69 | `def:lie-derived-series` | Mathlib |  |
+| `LieAlgebra.derivedSeriesOfIdeal` | Mathlib | def | `Mathlib/Algebra/Lie/Solvable.lean`, line 55 | `def:lie-derived-series` | Mathlib |  |
+| `LieAlgebra.derivedSeries_lt_top_of_solvable` | Mathlib | theorem | `Mathlib/Algebra/Lie/Solvable.lean`, line 282 | `prop:lie-solvable-permanence` | Mathlib |  |
+| `LieAlgebra.hasCentralRadical_and_of_isIrreducible_of_isFaithful` | Mathlib | lemma | `Mathlib/Algebra/Lie/Semisimple/Lemmas.lean`, line 45 | `prop:irreducible-lie-criterion` | Mathlib |  |
+| `LieAlgebra.hasTrivialRadical_iff_isKilling` | Mathlib | lemma | `Mathlib/Algebra/Lie/CartanCriterion.lean`, line 260 | `thm:cartan-semisimplicity` | Mathlib |  |
+| `LieAlgebra.hasTrivialRadical_iff_no_abelian_ideals` | Mathlib | theorem | `Mathlib/Algebra/Lie/Semisimple/Basic.lean`, line 76 | `prop:trivial-radical`, `thm:cartan-semisimplicity` | Mathlib |  |
+| `LieAlgebra.hasTrivialRadical_iff_no_solvable_ideals` | Mathlib | theorem | `Mathlib/Algebra/Lie/Semisimple/Basic.lean`, line 72 | `prop:trivial-radical` | Mathlib |  |
+| `LieAlgebra.hasTrivialRadical_of_isIrreducible_of_isFaithful` | Mathlib | theorem | `Mathlib/Algebra/Lie/Semisimple/Lemmas.lean`, line 70 | `prop:irreducible-lie-criterion` | Mathlib |  |
+| `LieAlgebra.isLieAbelian_iff_center_eq_top` | Mathlib | theorem | `Mathlib/Algebra/Lie/Abelian.lean`, line 302 | `def:lie-center` | Mathlib |  |
+| `LieAlgebra.isNilpotent_ad_of_isNilpotent` | Mathlib | theorem | `Mathlib/Algebra/Lie/AdjointAction/Basic.lean`, line 55 | `lem:ad-nilpotent` | Mathlib |  |
+| `LieAlgebra.isNilpotent_iff_forall` | Mathlib | theorem | `Mathlib/Algebra/Lie/Engel.lean`, line 273 | `cor:engel-ad` | Mathlib |  |
+| `LieAlgebra.isSolvableAdd` | Mathlib | instance | `Mathlib/Algebra/Lie/Solvable.lean`, line 276 | `prop:lie-solvable-permanence` | Mathlib |  |
+| `LieAlgebra.isSolvable_iff` | Mathlib | lemma | `Mathlib/Algebra/Lie/Solvable.lean`, line 266 | `def:lie-derived-series` | Mathlib |  |
+| `LieAlgebra.isSolvable_of_isNilpotent` | Mathlib | instance | `Mathlib/Algebra/Lie/Nilpotent.lean`, line 734 | `prop:lie-nilpotent` | Mathlib |  |
+| `LieAlgebra.isSolvable_of_isSolvable_ideal_quotient` | Mathlib | theorem | `Mathlib/Algebra/Lie/Solvable.lean`, line 466 | `prop:lie-solvable-permanence` | Mathlib |  |
+| `LieAlgebra.isSolvable_of_killingForm_apply_lie_eq_zero` | Mathlib | lemma | `Mathlib/Algebra/Lie/CartanCriterion.lean`, line 234 | `thm:cartan-solvability` | Mathlib |  |
+| `LieAlgebra.isSolvable_tensorProduct_iff` | Mathlib | theorem | `Mathlib/Algebra/Lie/Solvable.lean`, line 299 | `prop:lie-solvable-permanence` | Mathlib |  |
+| `LieAlgebra.matrix_trace_commutator_zero` | Mathlib | theorem | `Mathlib/Algebra/Lie/Classical.lean`, line 79 | `ex:linear-lie-algebras` | Mathlib |  |
+| `LieAlgebra.nilpotent_of_nilpotent_quotient` | Mathlib | theorem | `Mathlib/Algebra/Lie/Nilpotent.lean`, line 801 | `prop:lie-nilpotent` | Mathlib |  |
+| `LieAlgebra.non_trivial_center_of_isNilpotent` | Mathlib | theorem | `Mathlib/Algebra/Lie/Nilpotent.lean`, line 809 | `prop:lie-nilpotent` | Mathlib |  |
+| `LieAlgebra.ofAssociativeAlgebra` | Mathlib | instance | `Mathlib/Algebra/Lie/OfAssociative.lean`, line 98 | `prop:commutator-lie-algebra` | Mathlib |  |
+| `LieAlgebra.radical` | Mathlib | def | `Mathlib/Algebra/Lie/Solvable.lean`, line 363 | `def:lie-radical` | Mathlib |  |
+| `LieAlgebra.radicalIsSolvable` | Mathlib | instance | `Mathlib/Algebra/Lie/Solvable.lean`, line 367 | `prop:lie-radical` | Mathlib |  |
+| `LieAlgebra.self_module_ker_eq_center` | Mathlib | theorem | `Mathlib/Algebra/Lie/Abelian.lean`, line 294 | `prop:adjoint-representation` | Mathlib |  |
+| `LieDerivation` | Mathlib | structure | `Mathlib/Algebra/Lie/Derivation/Basic.lean`, line 43 | `def:lie-derivation` | Mathlib |  |
+| `LieDerivation.IsKilling.exists_eq_ad` | Mathlib | lemma | `Mathlib/Algebra/Lie/Derivation/Killing.lean`, line 108 | `thm:derivations-inner` | Mathlib |  |
+| `LieDerivation.IsKilling.range_ad_eq_top` | Mathlib | lemma | `Mathlib/Algebra/Lie/Derivation/Killing.lean`, line 99 | `thm:derivations-inner` | Mathlib |  |
+| `LieDerivation.ad` | Mathlib | def | `Mathlib/Algebra/Lie/AdjointAction/Derivation.lean`, line 44 | `prop:lie-derivations` | Mathlib |  |
+| `LieDerivation.ad_isIdealMorphism` | Mathlib | lemma | `Mathlib/Algebra/Lie/AdjointAction/Derivation.lean`, line 82 | `prop:lie-derivations` | Mathlib |  |
+| `LieDerivation.eqOn_lieSpan` | Mathlib | theorem | `Mathlib/Algebra/Lie/Derivation/Basic.lean`, line 110 | `prop:lie-derivations` | Mathlib |  |
+| `LieDerivation.injective_ad_of_center_eq_bot` | Mathlib | lemma | `Mathlib/Algebra/Lie/AdjointAction/Derivation.lean`, line 71 | `thm:derivations-inner` | Mathlib |  |
+| `LieDerivation.instLieAlgebra` | Mathlib | instance | `Mathlib/Algebra/Lie/Derivation/Basic.lean`, line 320 | `prop:lie-derivations` | Mathlib |  |
+| `LieDerivation.lie_der_ad_eq_ad_der` | Mathlib | lemma | `Mathlib/Algebra/Lie/AdjointAction/Derivation.lean`, line 76 | `prop:lie-derivations` | Mathlib |  |
+| `LieDerivation.toLinearMapLieHom` | Mathlib | def | `Mathlib/Algebra/Lie/Derivation/Basic.lean`, line 336 | `prop:lie-derivations` | Mathlib |  |
+| `LieDerivation.toLinearMapLieHom_injective` | Mathlib | lemma | `Mathlib/Algebra/Lie/Derivation/Basic.lean`, line 343 | `prop:lie-derivations` | Mathlib |  |
+| `LieEquiv` | Mathlib | structure | `Mathlib/Algebra/Lie/Basic.lean`, line 501 | `def:lie-homomorphism` | Mathlib |  |
+| `LieHom` | Mathlib | structure | `Mathlib/Algebra/Lie/Basic.lean`, line 326 | `def:lie-homomorphism` | Mathlib |  |
+| `LieHom.ker` | Mathlib | def | `Mathlib/Algebra/Lie/Ideal.lean`, line 289 | `def:lie-homomorphism` | Mathlib |  |
+| `LieHom.quotKerEquivRange` | Mathlib | def | `Mathlib/Algebra/Lie/Quotient.lean`, line 246 | `prop:adjoint-representation`, `prop:lie-quotient` | Mathlib |  |
+| `LieHom.range` | Mathlib | def | `Mathlib/Algebra/Lie/Subalgebra.lean`, line 287 | `def:lie-homomorphism` | Mathlib |  |
+| `LieIdeal` | Mathlib | abbrev | `Mathlib/Algebra/Lie/Ideal.lean`, line 43 | `def:lie-homomorphism` | Mathlib |  |
+| `LieIdeal.isCompl_killingCompl` | Mathlib | lemma | `Mathlib/Algebra/Lie/Killing.lean`, line 140 | `cor:killing-nondegenerate` | Mathlib |  |
+| `LieIdeal.isSolvable_of_killingForm_apply_lie_eq_zero` | Mathlib | theorem | `Mathlib/Algebra/Lie/CartanCriterion.lean`, line 206 | `thm:cartan-solvability` | Mathlib |  |
+| `LieIdeal.killingForm_eq` | Mathlib | lemma | `Mathlib/Algebra/Lie/TraceForm.lean`, line 416 | `prop:killing-form-ideal` | Mathlib |  |
+| `LieIdeal.le_killingCompl_top_of_isLieAbelian` | Mathlib | lemma | `Mathlib/Algebra/Lie/TraceForm.lean`, line 420 | `prop:killing-form-ideal` | Mathlib |  |
+| `LieIdeal.map_bracket_eq` | Mathlib | theorem | `Mathlib/Algebra/Lie/IdealOperations.lean`, line 250 | `prop:lie-ideal-bracket` | Mathlib |  |
+| `LieIdeal.mkQ` | Mathlib | def | `Mathlib/Algebra/Lie/Quotient.lean`, line 220 | `prop:lie-quotient` | Mathlib |  |
+| `LieIdeal.mkQ_ker` | Mathlib | theorem | `Mathlib/Algebra/Lie/Quotient.lean`, line 233 | `prop:lie-quotient` | Mathlib |  |
+| `LieModule` | Mathlib | class | `Mathlib/Algebra/Lie/Basic.lean`, line 94 | `def:lie-module` | Mathlib |  |
+| `LieModule.IsFaithful` | Mathlib | class | `Mathlib/Algebra/Lie/OfAssociative.lean`, line 224 | `def:lie-module` | Mathlib |  |
+| `LieModule.IsIrreducible` | Mathlib | abbrev | `Mathlib/Algebra/Lie/Semisimple/Defs.lean`, line 33 | `def:lie-module` | Mathlib |  |
+| `LieModule.IsNilpotent` | Mathlib | class | `Mathlib/Algebra/Lie/Nilpotent.lean`, line 260 | `def:lie-lower-central-series` | Mathlib |  |
+| `LieModule.IsTrivial` | Mathlib | class | `Mathlib/Algebra/Lie/Abelian.lean`, line 40 | `def:lie-module` | Mathlib |  |
+| `LieModule.compLieHom` | Mathlib | theorem | `Mathlib/Algebra/Lie/Basic.lean`, line 487 | `prop:lie-representation` | Mathlib |  |
+| `LieModule.derivedSeries_le_lowerCentralSeries` | Mathlib | theorem | `Mathlib/Algebra/Lie/Nilpotent.lean`, line 248 | `prop:lie-nilpotent` | Mathlib |  |
+| `LieModule.exists_forall_pow_toEnd_eq_zero` | Mathlib | theorem | `Mathlib/Algebra/Lie/Nilpotent.lean`, line 318 | `prop:lie-nilpotent` | Mathlib |  |
+| `LieModule.exists_nontrivial_weightSpace_of_isSolvable` | Mathlib | theorem | `Mathlib/Algebra/Lie/LieTheorem.lean`, line 241 | `thm:lie` | Mathlib |  |
+| `LieModule.isNilpotent_derivedSeries_of_traceForm_eq_zero` | Mathlib | theorem | `Mathlib/Algebra/Lie/CartanCriterion.lean`, line 175 | `thm:cartan-solvability` | Mathlib |  |
+| `LieModule.isNilpotent_iff_forall` | Mathlib | theorem | `Mathlib/Algebra/Lie/Engel.lean`, line 262 | `thm:engel` | Mathlib |  |
+| `LieModule.isNilpotent_iff_forall'` | Mathlib | theorem | `Mathlib/Algebra/Lie/Engel.lean`, line 268 | `cor:engel-flag`, `thm:engel` | Mathlib |  |
+| `LieModule.isNilpotent_of_le` | Mathlib | theorem | `Mathlib/Algebra/Lie/Nilpotent.lean`, line 703 | `prop:lie-nilpotent` | Mathlib |  |
+| `LieModule.lowerCentralSeries` | Mathlib | def | `Mathlib/Algebra/Lie/Nilpotent.lean`, line 80 | `def:lie-lower-central-series` | Mathlib |  |
+| `LieModule.maxTrivSubmodule` | Mathlib | def | `Mathlib/Algebra/Lie/Abelian.lean`, line 162 | `def:lie-module` | Mathlib |  |
+| `LieModule.nilpotentOfNilpotentQuotient` | Mathlib | theorem | `Mathlib/Algebra/Lie/Nilpotent.lean`, line 356 | `prop:lie-nilpotent` | Mathlib |  |
+| `LieModule.nontrivial_max_triv_of_isNilpotent` | Mathlib | theorem | `Mathlib/Algebra/Lie/Nilpotent.lean`, line 495 | `cor:engel-flag`, `prop:lie-nilpotent` | Mathlib |  |
+| `LieModule.toEnd` | Mathlib | def | `Mathlib/Algebra/Lie/OfAssociative.lean`, line 186 | `prop:lie-representation` | Mathlib |  |
+| `LieModule.toEnd_module_end` | Mathlib | theorem | `Mathlib/Algebra/Lie/OfAssociative.lean`, line 204 | `prop:lie-representation` | Mathlib |  |
+| `LieModule.traceForm` | Mathlib | def | `Mathlib/Algebra/Lie/TraceForm.lean`, line 55 | `def:killing-form` | Mathlib |  |
+| `LieModule.traceForm_apply_lie_apply` | Mathlib | lemma | `Mathlib/Algebra/Lie/TraceForm.lean`, line 73 | `prop:trace-form` | Mathlib |  |
+| `LieModule.traceForm_baseChange` | Mathlib | lemma | `Mathlib/Algebra/Lie/TraceForm.lean`, line 113 | `prop:trace-form` | Mathlib |  |
+| `LieModule.traceForm_comm` | Mathlib | lemma | `Mathlib/Algebra/Lie/TraceForm.lean`, line 62 | `prop:trace-form` | Mathlib |  |
+| `LieModule.traceForm_eq_zero_of_isNilpotent` | Mathlib | lemma | `Mathlib/Algebra/Lie/TraceForm.lean`, line 105 | `prop:trace-form` | Mathlib |  |
+| `LieModule.weightSpaceOfIsLieTower` | Mathlib | def | `Mathlib/Algebra/Lie/LieTheorem.lean`, line 155 | `lem:lie-weight-invariance` | Mathlib |  |
+| `LieModuleHom` | Mathlib | structure | `Mathlib/Algebra/Lie/Basic.lean`, line 677 | `def:lie-module` | Mathlib |  |
+| `LieRing` | Mathlib | class | `Mathlib/Algebra/Lie/Basic.lean`, line 62 | `def:lie-algebra` | Mathlib |  |
+| `LieRing.IsNilpotent` | Mathlib | abbrev | `Mathlib/Algebra/Lie/Nilpotent.lean`, line 748 | `def:lie-lower-central-series` | Mathlib |  |
+| `LieRing.instLieAlgebra` | Mathlib | instance | `Mathlib/Algebra/Lie/Basic.lean`, line 243 | `prop:lie-bracket-identities` | Mathlib |  |
+| `LieRing.ofAssociativeRing` | Mathlib | def | `Mathlib/Algebra/Lie/OfAssociative.lean`, line 47 | `prop:commutator-lie-algebra` | Mathlib |  |
+| `LieRingModule` | Mathlib | class | `Mathlib/Algebra/Lie/Basic.lean`, line 84 | `def:lie-module` | Mathlib |  |
+| `LieSubalgebra` | Mathlib | structure | `Mathlib/Algebra/Lie/Subalgebra.lean`, line 46 | `def:lie-homomorphism` | Mathlib |  |
+| `LieSubalgebra.lieSpan` | Mathlib | def | `Mathlib/Algebra/Lie/Subalgebra.lean`, line 620 | `def:lie-homomorphism` | Mathlib |  |
+| `LieSubmodule` | Mathlib | structure | `Mathlib/Algebra/Lie/Submodule.lean`, line 42 | `def:lie-module` | Mathlib |  |
+| `LieSubmodule.Quotient.lieQuotientLieAlgebra` | Mathlib | instance | `Mathlib/Algebra/Lie/Quotient.lean`, line 161 | `prop:lie-quotient` | Mathlib |  |
+| `LieSubmodule.Quotient.mk_bracket` | Mathlib | theorem | `Mathlib/Algebra/Lie/Quotient.lean`, line 128 | `prop:lie-quotient` | Mathlib |  |
+| `LieSubmodule.baseChange` | Mathlib | def | `Mathlib/Algebra/Lie/BaseChange.lean`, line 185 | `prop:lie-base-change` | Mathlib |  |
+| `LieSubmodule.hasBracket` | Mathlib | instance | `Mathlib/Algebra/Lie/IdealOperations.lean`, line 75 | `prop:lie-ideal-bracket` | Mathlib |  |
+| `LieSubmodule.isNilpotentOfIsNilpotentSpanSupEqTop` | Mathlib | theorem | `Mathlib/Algebra/Lie/Engel.lean`, line 130 | `lem:engel-step` | Mathlib |  |
+| `LieSubmodule.lieIdeal_oper_eq_linear_span'` | Mathlib | theorem | `Mathlib/Algebra/Lie/IdealOperations.lean`, line 104 | `prop:lie-ideal-bracket` | Mathlib |  |
+| `LieSubmodule.lie_baseChange` | Mathlib | lemma | `Mathlib/Algebra/Lie/BaseChange.lean`, line 228 | `prop:lie-base-change` | Mathlib |  |
+| `LieSubmodule.lie_comm` | Mathlib | theorem | `Mathlib/Algebra/Lie/IdealOperations.lean`, line 129 | `prop:lie-ideal-bracket` | Mathlib |  |
+| `LieSubmodule.lie_le_inf` | Mathlib | theorem | `Mathlib/Algebra/Lie/IdealOperations.lean`, line 142 | `prop:lie-ideal-bracket` | Mathlib |  |
+| `LieSubmodule.lie_le_right` | Mathlib | theorem | `Mathlib/Algebra/Lie/IdealOperations.lean`, line 136 | `prop:lie-ideal-bracket` | Mathlib |  |
+| `LieSubmodule.lie_sup` | Mathlib | theorem | `Mathlib/Algebra/Lie/IdealOperations.lean`, line 176 | `prop:lie-ideal-bracket` | Mathlib |  |
+| `LieSubmodule.sup_lie` | Mathlib | theorem | `Mathlib/Algebra/Lie/IdealOperations.lean`, line 191 | `prop:lie-ideal-bracket` | Mathlib |  |
 | `LindelofSpace` | Mathlib | class | `Mathlib/Topology/Compactness/Lindelof.lean`, line 487 | `def:lindelof` | Mathlib |  |
 | `LindelofSpace.compactSpace` | Mathlib | theorem | `Mathlib/Topology/Compactness/CountablyCompact.lean`, line 356 | `thm:compact-countably-compact` | Mathlib |  |
 | `LindelofSpace.elim_nhds_subcover` | Mathlib | theorem | `Mathlib/Topology/Compactness/Lindelof.lean`, line 504 | `prop:lindelof-spaces`, `prop:locally-compact-lindelof` | Mathlib |  |
@@ -4982,6 +5119,7 @@ group.
 | `Module.Dual.exists_continuous_extension_of_le_seminorm` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/HahnBanach.lean`, line 82 | `thm:locally-convex-hahn-banach` | Mathlib |  |
 | `Module.Dual.exists_extension_of_le_seminorm` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/HahnBanach.lean`, line 50 | `thm:locally-convex-hahn-banach` | Mathlib |  |
 | `Module.End.HasEigenvalue` | Mathlib | abbrev | `Mathlib/LinearAlgebra/Eigenspace/Basic.lean`, line 443 | `def:operator-spectrum` | Mathlib |  |
+| `Module.End.instLieModule` | Mathlib | instance | `Mathlib/Algebra/Lie/OfAssociative.lean`, line 121 | `prop:lie-representation` | Mathlib |  |
 | `Module.End.invtSubmodule.inf_mem` | Mathlib | lemma | `Mathlib/Algebra/Module/Submodule/Invariant.lean`, line 96 | `prop:invariant-subspaces` | Mathlib |  |
 | `Module.End.isFinitelySemisimple_iff` | Mathlib | lemma | `Mathlib/LinearAlgebra/Semisimple.lean`, line 101 | `prop:invariant-subspaces` | Mathlib |  |
 | `Monoid.le_minOrder_iff_forall_subgroup` | Mathlib | lemma | `Mathlib/GroupTheory/Order/Min.lean`, line 56 | `prop:minimal-order` | Mathlib |  |
@@ -8259,6 +8397,11 @@ group.
 | `Units.oneSub` | Mathlib | def | `Mathlib/Analysis/SpecificLimits/Normed.lean`, line 472 | `prop:neumann-series`, `thm:spectrum-compact` | Mathlib |  |
 | `Units.range_embedProduct` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Units.lean`, line 104 | `prop:units-closed-embedding` | Mathlib |  |
 | `Units.topology_eq_inf` | Mathlib | lemma | `Mathlib/Topology/Algebra/Constructions.lean`, line 121 | `prop:unit-topology-maps` | Mathlib |  |
+| `UniversalEnvelopingAlgebra` | Mathlib | def | `Mathlib/Algebra/Lie/UniversalEnveloping.lean`, line 65 | `def:enveloping-algebra-lie` | Mathlib |  |
+| `UniversalEnvelopingAlgebra.lift` | Mathlib | def | `Mathlib/Algebra/Lie/UniversalEnveloping.lean`, line 92 | `thm:enveloping-universal-property` | Mathlib |  |
+| `UniversalEnvelopingAlgebra.lift_unique` | Mathlib | theorem | `Mathlib/Algebra/Lie/UniversalEnveloping.lean`, line 139 | `thm:enveloping-universal-property` | Mathlib |  |
+| `UniversalEnvelopingAlgebra.ι` | Mathlib | def | `Mathlib/Algebra/Lie/UniversalEnveloping.lean`, line 80 | `def:enveloping-algebra-lie` | Mathlib |  |
+| `UniversalEnvelopingAlgebra.ι_comp_lift` | Mathlib | theorem | `Mathlib/Algebra/Lie/UniversalEnveloping.lean`, line 127 | `thm:enveloping-universal-property` | Mathlib |  |
 | `UpperHalfPlane.instContinuousSMulSL2R` | Mathlib | instance | `Mathlib/Analysis/Complex/UpperHalfPlane/ProperAction.lean`, line 45 | `prop:discrete-subgroups-half-plane` | Mathlib |  |
 | `UpperHalfPlane.instProperlyDiscontinuousSL2RSubgroup` | Mathlib | instance | `Mathlib/Analysis/Complex/UpperHalfPlane/ProperAction.lean`, line 128 | `prop:discrete-subgroups-half-plane` | Mathlib |  |
 | `UpperHemicontinuous` | Mathlib | abbrev | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 658 | `def:hemicontinuous` | Mathlib |  |
@@ -8843,6 +8986,7 @@ group.
 | `countable_setOfPred_covBy_right` | Mathlib | theorem | `Mathlib/Topology/Order/Basic.lean`, line 565 | `thm:order-topology-countability` | Mathlib |  |
 | `countablyGenerated_of_standardBorel` | Mathlib | instance | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 131 | `prop:countably-generated` | Mathlib |  |
 | `covBySMul_zero` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/CovBySMul.lean`, line 50 | `prop:covered-by-translates` | Mathlib |  |
+| `cross_cross_eq_smul_sub_smul'` | Mathlib | theorem | `Mathlib/LinearAlgebra/CrossProduct.lean`, line 184 | `ex:cross-product` | Mathlib |  |
 | `deck` | Mathlib | def | `Mathlib/Topology/Covering/Deck.lean`, line 41 | `def:deck-transformation` | Mathlib |  |
 | `denseRange_pure` | Mathlib | theorem | `Mathlib/Topology/Compactification/StoneCech.lean`, line 137 | `prop:ultrafilter-space` | Mathlib |  |
 | `denseRange_stoneCechUnit` | Mathlib | theorem | `Mathlib/Topology/Compactification/StoneCech.lean`, line 349 | `prop:connected-compactifications`, `thm:stone-cech-universal` | Mathlib |  |
@@ -9264,6 +9408,7 @@ group.
 | `isMeagre_iff_countable_union_isNowhereDense` | Mathlib | lemma | `Mathlib/Topology/GDelta/Basic.lean`, line 329 | `def:baire-property`, `prop:comeagre` | Mathlib |  |
 | `isMeagre_iff_eq_countable_union_isNowhereDense` | Mathlib | theorem | `Mathlib/Topology/GDelta/Basic.lean`, line 343 | `prop:meagre` | Mathlib |  |
 | `isMinimal_iff_isClosed_smul_invariant` | Mathlib | theorem | `Mathlib/Dynamics/Minimal.lean`, line 100 | `prop:minimal-action` | Mathlib |  |
+| `isMulCommutative_iff_isLieAbelian` | Mathlib | theorem | `Mathlib/Algebra/Lie/Abelian.lean`, line 85 | `prop:commutator-lie-algebra` | Mathlib |  |
 | `isMulFreimanHom_const` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/FreimanHom.lean`, line 269 | `prop:freiman-homomorphism` | Mathlib |  |
 | `isNowhereDense_empty` | Mathlib | lemma | `Mathlib/Topology/GDelta/Basic.lean`, line 208 | `prop:nowhere-dense` | Mathlib |  |
 | `isNowhereDense_iff_disjoint` | Mathlib | lemma | `Mathlib/Topology/GDelta/Basic.lean`, line 267 | `prop:nowhere-dense` | Mathlib |  |
@@ -9375,8 +9520,10 @@ group.
 | `isometry_cfcHom` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Isometric.lean`, line 45 | `cor:functional-calculus`, `cor:normal-element` | Mathlib |  |
 | `isometry_cfcₙHom` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Isometric.lean`, line 264 | `thm:functional-calculus-without-unit` | Mathlib |  |
 | `isometry_iff_dist_eq` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Isometry.lean`, line 51 | `def:isometric-map` | Mathlib |  |
+| `jacobi_cross` | Mathlib | theorem | `Mathlib/LinearAlgebra/CrossProduct.lean`, line 143 | `ex:cross-product` | Mathlib |  |
 | `jacobsonSpace_iff_locallyClosed` | Mathlib | lemma | `Mathlib/Topology/JacobsonSpace.lean`, line 80 | `prop:jacobson-criteria` | Mathlib |  |
 | `jacobson_density` | Mathlib | theorem | `Mathlib/RingTheory/SimpleModule/Basic.lean`, line 567 | `thm:jacobson-density` | Mathlib |  |
+| `killingForm` | Mathlib | abbrev | `Mathlib/Algebra/Lie/TraceForm.lean`, line 374 | `def:killing-form` | Mathlib |  |
 | `kstar_mul_le_self` | Mathlib | theorem | `Mathlib/Algebra/Order/Kleene.lean`, line 184 | `prop:language-operations` | Mathlib |  |
 | `latticeClosure_constructibleTopologySubbasis` | Mathlib | lemma | `Mathlib/Topology/Spectral/ConstructibleTopology.lean`, line 106 | `prop:constructible-topology` | Mathlib |  |
 | `le_algebraMap_iff_spectrum_le` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean`, line 1059 | `cor:spectral-bounds` | Mathlib |  |
@@ -9396,6 +9543,11 @@ group.
 | `lebesgue_number_lemma_of_metric` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Pseudo/Lemmas.lean`, line 123 | `thm:lebesgue-number` | Mathlib |  |
 | `lebesgue_number_lemma_sUnion` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Compact.lean`, line 115 | `thm:lebesgue-uniform` | Mathlib |  |
 | `lebesgue_number_of_compact_open` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Compact.lean`, line 164 | `prop:compact-thickenings` | Mathlib |  |
+| `leibniz_cross` | Mathlib | theorem | `Mathlib/LinearAlgebra/CrossProduct.lean`, line 120 | `ex:cross-product` | Mathlib |  |
+| `leibniz_lie` | Mathlib | lemma | `Mathlib/Algebra/Lie/Basic.lean`, line 118 | `prop:lie-bracket-identities` | Mathlib |  |
+| `lieEquivMatrix'` | Mathlib | def | `Mathlib/Algebra/Lie/Matrix.lean`, line 45 | `ex:linear-lie-algebras` | Mathlib |  |
+| `lie_jacobi` | Mathlib | theorem | `Mathlib/Algebra/Lie/Basic.lean`, line 230 | `prop:lie-bracket-identities` | Mathlib |  |
+| `lie_skew` | Mathlib | theorem | `Mathlib/Algebra/Lie/Basic.lean`, line 180 | `prop:lie-bracket-identities` | Mathlib |  |
 | `lindelofSpace_of_countable_subfamily_closed` | Mathlib | theorem | `Mathlib/Topology/Compactness/Lindelof.lean`, line 510 | `thm:lindelof-criteria` | Mathlib |  |
 | `linearIndependent_of_ne_zero_of_inner_eq_zero` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Basic.lean`, line 351 | `prop:orthogonality` | Mathlib |  |
 | `lipschitzOnWith_cfc_fun` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Continuity.lean`, line 161 | `thm:functional-calculus-jointly-continuous` | Mathlib |  |

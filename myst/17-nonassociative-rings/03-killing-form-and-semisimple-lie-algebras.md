@@ -375,9 +375,11 @@ simple Lie algebras, and there are simple Lie algebras whose Killing form is zer
 
 % formalisation-note
 
-Mathlib distinguishes three properties of a Lie algebra, which are the three terms of the chain of implications in {prf:ref}`rem-lie-semisimple-terminology`: `LieAlgebra.IsKilling`,
-`LieAlgebra.IsSemisimple`, and `LieAlgebra.HasTrivialRadical`. They are defined over every commutative ring, in the folder `Mathlib/Algebra/Lie/Semisimple` by Oliver Nash
-and Johan Commelin, and in `Mathlib/Algebra/Lie/Killing.lean` by Oliver Nash. The decomposition by an invariant form is in
-`Mathlib/Algebra/Lie/InvariantForm.lean` by Johan Commelin, Cartan's criteria are in `Mathlib/Algebra/Lie/CartanCriterion.lean` by Janos Wolosz, and the theorem on
-derivations is in `Mathlib/Algebra/Lie/Derivation/Killing.lean` by Frédéric Marbach. The converse in {prf:ref}`thm-cartan-solvability`(1), the simplicity of
-$\mathfrak{sl}_n(K)$, and the examples in characteristic $p$ are not stated there.
+Mathlib has separate names for the three properties in the chain of implications of {prf:ref}`rem-lie-semisimple-terminology`, all
+over commutative rings. A non-degenerate Killing form is called
+`LieAlgebra.IsKilling`, a direct sum of simple ideals `LieAlgebra.IsSemisimple`, and radical zero
+`LieAlgebra.HasTrivialRadical`. They are treated in the folder `Mathlib/Algebra/Lie/Semisimple` by Oliver Nash and Johan
+Commelin, and in the file `Killing.lean` of `Mathlib/Algebra/Lie` by Oliver Nash. In the same folder the decomposition by an
+invariant form is by Johan Commelin, Cartan's criteria are by Janos Wolosz, and the theorem on derivations is by Frédéric Marbach. Of
+{prf:ref}`thm-cartan-solvability` only the direction from the Killing form to solvability is stated there. The simplicity of
+$\mathfrak{sl}_n(K)$ and the examples in characteristic $p$ are not stated.

@@ -691,6 +691,14 @@
    "start": 416,
    "kind": "theorem"
   },
+  "AlgHom.toLieHom": {
+   "file": "Mathlib/Algebra/Lie/OfAssociative.lean",
+   "module": "Mathlib.Algebra.Lie.OfAssociative",
+   "line": 143,
+   "end": 145,
+   "start": 141,
+   "kind": "def"
+  },
   "AntilipschitzWith": {
    "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
    "module": "Mathlib.Topology.MetricSpace.Antilipschitz",
@@ -11120,6 +11128,14 @@
    "start": 56,
    "kind": "lemma"
   },
+  "Cross.lieRing": {
+   "file": "Mathlib/LinearAlgebra/CrossProduct.lean",
+   "module": "Mathlib.LinearAlgebra.CrossProduct",
+   "line": 128,
+   "end": 134,
+   "start": 124,
+   "kind": "def"
+  },
   "Cube.boundary": {
    "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
    "module": "Mathlib.Topology.Homotopy.HomotopyGroup",
@@ -12162,6 +12178,38 @@
    "end": 1097,
    "start": 1091,
    "kind": "def"
+  },
+  "DirectSum.bracket_apply": {
+   "file": "Mathlib/Algebra/Lie/DirectSum.lean",
+   "module": "Mathlib.Algebra.Lie.DirectSum",
+   "line": 122,
+   "end": 123,
+   "start": 121,
+   "kind": "theorem"
+  },
+  "DirectSum.lieAlgebra": {
+   "file": "Mathlib/Algebra/Lie/DirectSum.lean",
+   "module": "Mathlib.Algebra.Lie.DirectSum",
+   "line": 144,
+   "end": 148,
+   "start": 144,
+   "kind": "instance"
+  },
+  "DirectSum.lieRing": {
+   "file": "Mathlib/Algebra/Lie/DirectSum.lean",
+   "module": "Mathlib.Algebra.Lie.DirectSum",
+   "line": 104,
+   "end": 119,
+   "start": 104,
+   "kind": "instance"
+  },
+  "DirectSum.lie_of_of_ne": {
+   "file": "Mathlib/Algebra/Lie/DirectSum.lean",
+   "module": "Mathlib.Algebra.Lie.DirectSum",
+   "line": 129,
+   "end": 135,
+   "start": 129,
+   "kind": "theorem"
   },
   "DirectedOn": {
    "file": "Mathlib/Order/Directed.lean",
@@ -21068,6 +21116,22 @@
    "start": 70,
    "kind": "lemma"
   },
+  "Function.Injective.lieAlgebra_isNilpotent": {
+   "file": "Mathlib/Algebra/Lie/Nilpotent.lean",
+   "module": "Mathlib.Algebra.Lie.Nilpotent",
+   "line": 830,
+   "end": 835,
+   "start": 830,
+   "kind": "theorem"
+  },
+  "Function.Injective.lieAlgebra_isSolvable": {
+   "file": "Mathlib/Algebra/Lie/Solvable.lean",
+   "module": "Mathlib.Algebra.Lie.Solvable",
+   "line": 319,
+   "end": 325,
+   "start": 319,
+   "kind": "theorem"
+  },
   "Function.Injective.wellFounded_map_iff": {
    "file": "Mathlib/Order/WellFounded.lean",
    "module": "Mathlib.Order.WellFounded",
@@ -21266,6 +21330,30 @@
    "line": 727,
    "end": 730,
    "start": 727,
+   "kind": "theorem"
+  },
+  "Function.Surjective.lieAlgebra_isNilpotent": {
+   "file": "Mathlib/Algebra/Lie/Nilpotent.lean",
+   "module": "Mathlib.Algebra.Lie.Nilpotent",
+   "line": 837,
+   "end": 842,
+   "start": 837,
+   "kind": "theorem"
+  },
+  "Function.Surjective.lieAlgebra_isSolvable": {
+   "file": "Mathlib/Algebra/Lie/Solvable.lean",
+   "module": "Mathlib.Algebra.Lie.Solvable",
+   "line": 330,
+   "end": 336,
+   "start": 330,
+   "kind": "theorem"
+  },
+  "Function.Surjective.lieModuleIsNilpotent": {
+   "file": "Mathlib/Algebra/Lie/Nilpotent.lean",
+   "module": "Mathlib.Algebra.Lie.Nilpotent",
+   "line": 670,
+   "end": 675,
+   "start": 670,
    "kind": "theorem"
   },
   "Function.bijOn_fixedPoints_comp": {
@@ -28255,6 +28343,14 @@
    "start": 88,
    "kind": "theorem"
   },
+  "IsLieAbelian": {
+   "file": "Mathlib/Algebra/Lie/Abelian.lean",
+   "module": "Mathlib.Algebra.Lie.Abelian",
+   "line": 56,
+   "end": 57,
+   "start": 55,
+   "kind": "abbrev"
+  },
   "IsLindelof": {
    "file": "Mathlib/Topology/Compactness/Lindelof.lean",
    "module": "Mathlib.Topology.Compactness.Lindelof",
@@ -32151,6 +32247,1013 @@
    "end": 808,
    "start": 785,
    "kind": "lemma"
+  },
+  "LieAlgebra": {
+   "file": "Mathlib/Algebra/Lie/Basic.lean",
+   "module": "Mathlib.Algebra.Lie.Basic",
+   "line": 74,
+   "end": 79,
+   "start": 72,
+   "kind": "class"
+  },
+  "LieAlgebra.ExtendScalars.bracket_tmul": {
+   "file": "Mathlib/Algebra/Lie/BaseChange.lean",
+   "module": "Mathlib.Algebra.Lie.BaseChange",
+   "line": 61,
+   "end": 61,
+   "start": 60,
+   "kind": "theorem"
+  },
+  "LieAlgebra.ExtendScalars.instLieAlgebra": {
+   "file": "Mathlib/Algebra/Lie/BaseChange.lean",
+   "module": "Mathlib.Algebra.Lie.BaseChange",
+   "line": 108,
+   "end": 108,
+   "start": 108,
+   "kind": "instance"
+  },
+  "LieAlgebra.ExtendScalars.instLieModule": {
+   "file": "Mathlib/Algebra/Lie/BaseChange.lean",
+   "module": "Mathlib.Algebra.Lie.BaseChange",
+   "line": 117,
+   "end": 119,
+   "start": 117,
+   "kind": "instance"
+  },
+  "LieAlgebra.HasTrivialRadical.instIsKilling": {
+   "file": "Mathlib/Algebra/Lie/CartanCriterion.lean",
+   "module": "Mathlib.Algebra.Lie.CartanCriterion",
+   "line": 257,
+   "end": 258,
+   "start": 253,
+   "kind": "instance"
+  },
+  "LieAlgebra.InvariantForm.isSemisimple_of_nondegenerate": {
+   "file": "Mathlib/Algebra/Lie/InvariantForm.lean",
+   "module": "Mathlib.Algebra.Lie.InvariantForm",
+   "line": 194,
+   "end": 210,
+   "start": 188,
+   "kind": "theorem"
+  },
+  "LieAlgebra.InvariantForm.orthogonal": {
+   "file": "Mathlib/Algebra/Lie/InvariantForm.lean",
+   "module": "Mathlib.Algebra.Lie.InvariantForm",
+   "line": 73,
+   "end": 82,
+   "start": 68,
+   "kind": "def"
+  },
+  "LieAlgebra.InvariantForm.orthogonal_isCompl": {
+   "file": "Mathlib/Algebra/Lie/InvariantForm.lean",
+   "module": "Mathlib.Algebra.Lie.InvariantForm",
+   "line": 138,
+   "end": 141,
+   "start": 138,
+   "kind": "lemma"
+  },
+  "LieAlgebra.IsKilling": {
+   "file": "Mathlib/Algebra/Lie/Killing.lean",
+   "module": "Mathlib.Algebra.Lie.Killing",
+   "line": 49,
+   "end": 51,
+   "start": 45,
+   "kind": "class"
+  },
+  "LieAlgebra.IsKilling.ideal_eq_bot_of_isLieAbelian": {
+   "file": "Mathlib/Algebra/Lie/Killing.lean",
+   "module": "Mathlib.Algebra.Lie.Killing",
+   "line": 69,
+   "end": 73,
+   "start": 69,
+   "kind": "lemma"
+  },
+  "LieAlgebra.IsKilling.instSemisimple": {
+   "file": "Mathlib/Algebra/Lie/Killing.lean",
+   "module": "Mathlib.Algebra.Lie.Killing",
+   "line": 75,
+   "end": 81,
+   "start": 75,
+   "kind": "instance"
+  },
+  "LieAlgebra.IsSemisimple": {
+   "file": "Mathlib/Algebra/Lie/Semisimple/Defs.lean",
+   "module": "Mathlib.Algebra.Lie.Semisimple.Defs",
+   "line": 105,
+   "end": 111,
+   "start": 94,
+   "kind": "class"
+  },
+  "LieAlgebra.IsSemisimple.finitelyAtomistic": {
+   "file": "Mathlib/Algebra/Lie/Semisimple/Basic.lean",
+   "module": "Mathlib.Algebra.Lie.Semisimple.Basic",
+   "line": 215,
+   "end": 274,
+   "start": 215,
+   "kind": "lemma"
+  },
+  "LieAlgebra.IsSemisimple.instBooleanAlgebra": {
+   "file": "Mathlib/Algebra/Lie/Semisimple/Basic.lean",
+   "module": "Mathlib.Algebra.Lie.Semisimple.Basic",
+   "line": 287,
+   "end": 288,
+   "start": 287,
+   "kind": "instance"
+  },
+  "LieAlgebra.IsSemisimple.instHasTrivialRadical": {
+   "file": "Mathlib/Algebra/Lie/Semisimple/Basic.lean",
+   "module": "Mathlib.Algebra.Lie.Semisimple.Basic",
+   "line": 291,
+   "end": 303,
+   "start": 290,
+   "kind": "instance"
+  },
+  "LieAlgebra.IsSemisimple.isSimple_of_isAtom": {
+   "file": "Mathlib/Algebra/Lie/Semisimple/Basic.lean",
+   "module": "Mathlib.Algebra.Lie.Semisimple.Basic",
+   "line": 136,
+   "end": 202,
+   "start": 136,
+   "kind": "lemma"
+  },
+  "LieAlgebra.IsSimple": {
+   "file": "Mathlib/Algebra/Lie/Semisimple/Defs.lean",
+   "module": "Mathlib.Algebra.Lie.Semisimple.Defs",
+   "line": 90,
+   "end": 92,
+   "start": 88,
+   "kind": "class"
+  },
+  "LieAlgebra.IsSolvable": {
+   "file": "Mathlib/Algebra/Lie/Solvable.lean",
+   "module": "Mathlib.Algebra.Lie.Solvable",
+   "line": 259,
+   "end": 261,
+   "start": 257,
+   "kind": "class"
+  },
+  "LieAlgebra.LieIdeal.solvable_iff_le_radical": {
+   "file": "Mathlib/Algebra/Lie/Solvable.lean",
+   "module": "Mathlib.Algebra.Lie.Solvable",
+   "line": 376,
+   "end": 378,
+   "start": 375,
+   "kind": "theorem"
+  },
+  "LieAlgebra.Orthogonal.mem_so": {
+   "file": "Mathlib/Algebra/Lie/Classical.lean",
+   "module": "Mathlib.Algebra.Lie.Classical",
+   "line": 170,
+   "end": 172,
+   "start": 169,
+   "kind": "theorem"
+  },
+  "LieAlgebra.Orthogonal.so": {
+   "file": "Mathlib/Algebra/Lie/Classical.lean",
+   "module": "Mathlib.Algebra.Lie.Classical",
+   "line": 166,
+   "end": 167,
+   "start": 164,
+   "kind": "def"
+  },
+  "LieAlgebra.SpecialLinear.sl": {
+   "file": "Mathlib/Algebra/Lie/Classical.lean",
+   "module": "Mathlib.Algebra.Lie.Classical",
+   "line": 92,
+   "end": 94,
+   "start": 91,
+   "kind": "def"
+  },
+  "LieAlgebra.SpecialLinear.sl_non_abelian": {
+   "file": "Mathlib/Algebra/Lie/Classical.lean",
+   "module": "Mathlib.Algebra.Lie.Classical",
+   "line": 141,
+   "end": 149,
+   "start": 141,
+   "kind": "theorem"
+  },
+  "LieAlgebra.abelian_derivedAbelianOfIdeal": {
+   "file": "Mathlib/Algebra/Lie/Solvable.lean",
+   "module": "Mathlib.Algebra.Lie.Solvable",
+   "line": 440,
+   "end": 445,
+   "start": 440,
+   "kind": "theorem"
+  },
+  "LieAlgebra.abelian_of_solvable_ideal_eq_bot_iff": {
+   "file": "Mathlib/Algebra/Lie/Solvable.lean",
+   "module": "Mathlib.Algebra.Lie.Solvable",
+   "line": 456,
+   "end": 464,
+   "start": 456,
+   "kind": "theorem"
+  },
+  "LieAlgebra.ad": {
+   "file": "Mathlib/Algebra/Lie/OfAssociative.lean",
+   "module": "Mathlib.Algebra.Lie.OfAssociative",
+   "line": 196,
+   "end": 197,
+   "start": 195,
+   "kind": "def"
+  },
+  "LieAlgebra.ad_ker_eq_self_module_ker": {
+   "file": "Mathlib/Algebra/Lie/Abelian.lean",
+   "module": "Mathlib.Algebra.Lie.Abelian",
+   "line": 290,
+   "end": 291,
+   "start": 289,
+   "kind": "theorem"
+  },
+  "LieAlgebra.ad_mem_adjoin_of_isSemisimple": {
+   "file": "Mathlib/Algebra/Lie/AdjointAction/JordanChevalley.lean",
+   "module": "Mathlib.Algebra.Lie.AdjointAction.JordanChevalley",
+   "line": 39,
+   "end": 51,
+   "start": 37,
+   "kind": "theorem"
+  },
+  "LieAlgebra.ad_nilpotent_of_nilpotent": {
+   "file": "Mathlib/Algebra/Lie/AdjointAction/Basic.lean",
+   "module": "Mathlib.Algebra.Lie.AdjointAction.Basic",
+   "line": 41,
+   "end": 46,
+   "start": 40,
+   "kind": "theorem"
+  },
+  "LieAlgebra.center": {
+   "file": "Mathlib/Algebra/Lie/Abelian.lean",
+   "module": "Mathlib.Algebra.Lie.Abelian",
+   "line": 281,
+   "end": 282,
+   "start": 278,
+   "kind": "abbrev"
+  },
+  "LieAlgebra.center_eq_bot": {
+   "file": "Mathlib/Algebra/Lie/Abelian.lean",
+   "module": "Mathlib.Algebra.Lie.Abelian",
+   "line": 309,
+   "end": 311,
+   "start": 308,
+   "kind": "theorem"
+  },
+  "LieAlgebra.derivedSeries": {
+   "file": "Mathlib/Algebra/Lie/Solvable.lean",
+   "module": "Mathlib.Algebra.Lie.Solvable",
+   "line": 69,
+   "end": 70,
+   "start": 68,
+   "kind": "abbrev"
+  },
+  "LieAlgebra.derivedSeriesOfIdeal": {
+   "file": "Mathlib/Algebra/Lie/Solvable.lean",
+   "module": "Mathlib.Algebra.Lie.Solvable",
+   "line": 55,
+   "end": 56,
+   "start": 47,
+   "kind": "def"
+  },
+  "LieAlgebra.derivedSeries_lt_top_of_solvable": {
+   "file": "Mathlib/Algebra/Lie/Solvable.lean",
+   "module": "Mathlib.Algebra.Lie.Solvable",
+   "line": 282,
+   "end": 288,
+   "start": 282,
+   "kind": "theorem"
+  },
+  "LieAlgebra.hasCentralRadical_and_of_isIrreducible_of_isFaithful": {
+   "file": "Mathlib/Algebra/Lie/Semisimple/Lemmas.lean",
+   "module": "Mathlib.Algebra.Lie.Semisimple.Lemmas",
+   "line": 45,
+   "end": 68,
+   "start": 45,
+   "kind": "lemma"
+  },
+  "LieAlgebra.hasTrivialRadical_iff_isKilling": {
+   "file": "Mathlib/Algebra/Lie/CartanCriterion.lean",
+   "module": "Mathlib.Algebra.Lie.CartanCriterion",
+   "line": 260,
+   "end": 262,
+   "start": 260,
+   "kind": "lemma"
+  },
+  "LieAlgebra.hasTrivialRadical_iff_no_abelian_ideals": {
+   "file": "Mathlib/Algebra/Lie/Semisimple/Basic.lean",
+   "module": "Mathlib.Algebra.Lie.Semisimple.Basic",
+   "line": 76,
+   "end": 82,
+   "start": 76,
+   "kind": "theorem"
+  },
+  "LieAlgebra.hasTrivialRadical_iff_no_solvable_ideals": {
+   "file": "Mathlib/Algebra/Lie/Semisimple/Basic.lean",
+   "module": "Mathlib.Algebra.Lie.Semisimple.Basic",
+   "line": 72,
+   "end": 74,
+   "start": 72,
+   "kind": "theorem"
+  },
+  "LieAlgebra.hasTrivialRadical_of_isIrreducible_of_isFaithful": {
+   "file": "Mathlib/Algebra/Lie/Semisimple/Lemmas.lean",
+   "module": "Mathlib.Algebra.Lie.Semisimple.Lemmas",
+   "line": 70,
+   "end": 80,
+   "start": 70,
+   "kind": "theorem"
+  },
+  "LieAlgebra.isLieAbelian_iff_center_eq_top": {
+   "file": "Mathlib/Algebra/Lie/Abelian.lean",
+   "module": "Mathlib.Algebra.Lie.Abelian",
+   "line": 302,
+   "end": 303,
+   "start": 302,
+   "kind": "theorem"
+  },
+  "LieAlgebra.isNilpotent_ad_of_isNilpotent": {
+   "file": "Mathlib/Algebra/Lie/AdjointAction/Basic.lean",
+   "module": "Mathlib.Algebra.Lie.AdjointAction.Basic",
+   "line": 55,
+   "end": 58,
+   "start": 55,
+   "kind": "theorem"
+  },
+  "LieAlgebra.isNilpotent_iff_forall": {
+   "file": "Mathlib/Algebra/Lie/Engel.lean",
+   "module": "Mathlib.Algebra.Lie.Engel",
+   "line": 273,
+   "end": 275,
+   "start": 272,
+   "kind": "theorem"
+  },
+  "LieAlgebra.isSolvableAdd": {
+   "file": "Mathlib/Algebra/Lie/Solvable.lean",
+   "module": "Mathlib.Algebra.Lie.Solvable",
+   "line": 276,
+   "end": 280,
+   "start": 276,
+   "kind": "instance"
+  },
+  "LieAlgebra.isSolvable_iff": {
+   "file": "Mathlib/Algebra/Lie/Solvable.lean",
+   "module": "Mathlib.Algebra.Lie.Solvable",
+   "line": 266,
+   "end": 267,
+   "start": 266,
+   "kind": "lemma"
+  },
+  "LieAlgebra.isSolvable_of_isNilpotent": {
+   "file": "Mathlib/Algebra/Lie/Nilpotent.lean",
+   "module": "Mathlib.Algebra.Lie.Nilpotent",
+   "line": 734,
+   "end": 739,
+   "start": 734,
+   "kind": "instance"
+  },
+  "LieAlgebra.isSolvable_of_isSolvable_ideal_quotient": {
+   "file": "Mathlib/Algebra/Lie/Solvable.lean",
+   "module": "Mathlib.Algebra.Lie.Solvable",
+   "line": 466,
+   "end": 475,
+   "start": 466,
+   "kind": "theorem"
+  },
+  "LieAlgebra.isSolvable_of_killingForm_apply_lie_eq_zero": {
+   "file": "Mathlib/Algebra/Lie/CartanCriterion.lean",
+   "module": "Mathlib.Algebra.Lie.CartanCriterion",
+   "line": 234,
+   "end": 240,
+   "start": 232,
+   "kind": "lemma"
+  },
+  "LieAlgebra.isSolvable_tensorProduct_iff": {
+   "file": "Mathlib/Algebra/Lie/Solvable.lean",
+   "module": "Mathlib.Algebra.Lie.Solvable",
+   "line": 299,
+   "end": 309,
+   "start": 299,
+   "kind": "theorem"
+  },
+  "LieAlgebra.matrix_trace_commutator_zero": {
+   "file": "Mathlib/Algebra/Lie/Classical.lean",
+   "module": "Mathlib.Algebra.Lie.Classical",
+   "line": 79,
+   "end": 84,
+   "start": 78,
+   "kind": "theorem"
+  },
+  "LieAlgebra.nilpotent_of_nilpotent_quotient": {
+   "file": "Mathlib/Algebra/Lie/Nilpotent.lean",
+   "module": "Mathlib.Algebra.Lie.Nilpotent",
+   "line": 801,
+   "end": 807,
+   "start": 800,
+   "kind": "theorem"
+  },
+  "LieAlgebra.non_trivial_center_of_isNilpotent": {
+   "file": "Mathlib/Algebra/Lie/Nilpotent.lean",
+   "module": "Mathlib.Algebra.Lie.Nilpotent",
+   "line": 809,
+   "end": 811,
+   "start": 809,
+   "kind": "theorem"
+  },
+  "LieAlgebra.ofAssociativeAlgebra": {
+   "file": "Mathlib/Algebra/Lie/OfAssociative.lean",
+   "module": "Mathlib.Algebra.Lie.OfAssociative",
+   "line": 98,
+   "end": 101,
+   "start": 96,
+   "kind": "instance"
+  },
+  "LieAlgebra.radical": {
+   "file": "Mathlib/Algebra/Lie/Solvable.lean",
+   "module": "Mathlib.Algebra.Lie.Solvable",
+   "line": 363,
+   "end": 364,
+   "start": 362,
+   "kind": "def"
+  },
+  "LieAlgebra.radicalIsSolvable": {
+   "file": "Mathlib/Algebra/Lie/Solvable.lean",
+   "module": "Mathlib.Algebra.Lie.Solvable",
+   "line": 367,
+   "end": 373,
+   "start": 366,
+   "kind": "instance"
+  },
+  "LieAlgebra.self_module_ker_eq_center": {
+   "file": "Mathlib/Algebra/Lie/Abelian.lean",
+   "module": "Mathlib.Algebra.Lie.Abelian",
+   "line": 294,
+   "end": 296,
+   "start": 293,
+   "kind": "theorem"
+  },
+  "LieDerivation": {
+   "file": "Mathlib/Algebra/Lie/Derivation/Basic.lean",
+   "module": "Mathlib.Algebra.Lie.Derivation.Basic",
+   "line": 43,
+   "end": 46,
+   "start": 41,
+   "kind": "structure"
+  },
+  "LieDerivation.IsKilling.exists_eq_ad": {
+   "file": "Mathlib/Algebra/Lie/Derivation/Killing.lean",
+   "module": "Mathlib.Algebra.Lie.Derivation.Killing",
+   "line": 108,
+   "end": 111,
+   "start": 107,
+   "kind": "lemma"
+  },
+  "LieDerivation.IsKilling.range_ad_eq_top": {
+   "file": "Mathlib/Algebra/Lie/Derivation/Killing.lean",
+   "module": "Mathlib.Algebra.Lie.Derivation.Killing",
+   "line": 99,
+   "end": 104,
+   "start": 97,
+   "kind": "lemma"
+  },
+  "LieDerivation.ad": {
+   "file": "Mathlib/Algebra/Lie/AdjointAction/Derivation.lean",
+   "module": "Mathlib.Algebra.Lie.AdjointAction.Derivation",
+   "line": 44,
+   "end": 52,
+   "start": 40,
+   "kind": "def"
+  },
+  "LieDerivation.ad_isIdealMorphism": {
+   "file": "Mathlib/Algebra/Lie/AdjointAction/Derivation.lean",
+   "module": "Mathlib.Algebra.Lie.AdjointAction.Derivation",
+   "line": 82,
+   "end": 84,
+   "start": 80,
+   "kind": "lemma"
+  },
+  "LieDerivation.eqOn_lieSpan": {
+   "file": "Mathlib/Algebra/Lie/Derivation/Basic.lean",
+   "module": "Mathlib.Algebra.Lie.Derivation.Basic",
+   "line": 110,
+   "end": 118,
+   "start": 109,
+   "kind": "theorem"
+  },
+  "LieDerivation.injective_ad_of_center_eq_bot": {
+   "file": "Mathlib/Algebra/Lie/AdjointAction/Derivation.lean",
+   "module": "Mathlib.Algebra.Lie.AdjointAction.Derivation",
+   "line": 71,
+   "end": 73,
+   "start": 70,
+   "kind": "lemma"
+  },
+  "LieDerivation.instLieAlgebra": {
+   "file": "Mathlib/Algebra/Lie/Derivation/Basic.lean",
+   "module": "Mathlib.Algebra.Lie.Derivation.Basic",
+   "line": 320,
+   "end": 321,
+   "start": 319,
+   "kind": "instance"
+  },
+  "LieDerivation.lie_der_ad_eq_ad_der": {
+   "file": "Mathlib/Algebra/Lie/AdjointAction/Derivation.lean",
+   "module": "Mathlib.Algebra.Lie.AdjointAction.Derivation",
+   "line": 76,
+   "end": 77,
+   "start": 75,
+   "kind": "lemma"
+  },
+  "LieDerivation.toLinearMapLieHom": {
+   "file": "Mathlib/Algebra/Lie/Derivation/Basic.lean",
+   "module": "Mathlib.Algebra.Lie.Derivation.Basic",
+   "line": 336,
+   "end": 340,
+   "start": 335,
+   "kind": "def"
+  },
+  "LieDerivation.toLinearMapLieHom_injective": {
+   "file": "Mathlib/Algebra/Lie/Derivation/Basic.lean",
+   "module": "Mathlib.Algebra.Lie.Derivation.Basic",
+   "line": 343,
+   "end": 344,
+   "start": 342,
+   "kind": "lemma"
+  },
+  "LieEquiv": {
+   "file": "Mathlib/Algebra/Lie/Basic.lean",
+   "module": "Mathlib.Algebra.Lie.Basic",
+   "line": 501,
+   "end": 510,
+   "start": 497,
+   "kind": "structure"
+  },
+  "LieHom": {
+   "file": "Mathlib/Algebra/Lie/Basic.lean",
+   "module": "Mathlib.Algebra.Lie.Basic",
+   "line": 326,
+   "end": 329,
+   "start": 324,
+   "kind": "structure"
+  },
+  "LieHom.ker": {
+   "file": "Mathlib/Algebra/Lie/Ideal.lean",
+   "module": "Mathlib.Algebra.Lie.Ideal",
+   "line": 289,
+   "end": 290,
+   "start": 288,
+   "kind": "def"
+  },
+  "LieHom.quotKerEquivRange": {
+   "file": "Mathlib/Algebra/Lie/Quotient.lean",
+   "module": "Mathlib.Algebra.Lie.Quotient",
+   "line": 246,
+   "end": 255,
+   "start": 244,
+   "kind": "def"
+  },
+  "LieHom.range": {
+   "file": "Mathlib/Algebra/Lie/Subalgebra.lean",
+   "module": "Mathlib.Algebra.Lie.Subalgebra",
+   "line": 287,
+   "end": 291,
+   "start": 286,
+   "kind": "def"
+  },
+  "LieIdeal": {
+   "file": "Mathlib/Algebra/Lie/Ideal.lean",
+   "module": "Mathlib.Algebra.Lie.Ideal",
+   "line": 43,
+   "end": 44,
+   "start": 42,
+   "kind": "abbrev"
+  },
+  "LieIdeal.isCompl_killingCompl": {
+   "file": "Mathlib/Algebra/Lie/Killing.lean",
+   "module": "Mathlib.Algebra.Lie.Killing",
+   "line": 140,
+   "end": 156,
+   "start": 140,
+   "kind": "lemma"
+  },
+  "LieIdeal.isSolvable_of_killingForm_apply_lie_eq_zero": {
+   "file": "Mathlib/Algebra/Lie/CartanCriterion.lean",
+   "module": "Mathlib.Algebra.Lie.CartanCriterion",
+   "line": 206,
+   "end": 228,
+   "start": 200,
+   "kind": "theorem"
+  },
+  "LieIdeal.killingForm_eq": {
+   "file": "Mathlib/Algebra/Lie/TraceForm.lean",
+   "module": "Mathlib.Algebra.Lie.TraceForm",
+   "line": 416,
+   "end": 418,
+   "start": 416,
+   "kind": "lemma"
+  },
+  "LieIdeal.le_killingCompl_top_of_isLieAbelian": {
+   "file": "Mathlib/Algebra/Lie/TraceForm.lean",
+   "module": "Mathlib.Algebra.Lie.TraceForm",
+   "line": 420,
+   "end": 426,
+   "start": 420,
+   "kind": "lemma"
+  },
+  "LieIdeal.map_bracket_eq": {
+   "file": "Mathlib/Algebra/Lie/IdealOperations.lean",
+   "module": "Mathlib.Algebra.Lie.IdealOperations",
+   "line": 250,
+   "end": 260,
+   "start": 250,
+   "kind": "theorem"
+  },
+  "LieIdeal.mkQ": {
+   "file": "Mathlib/Algebra/Lie/Quotient.lean",
+   "module": "Mathlib.Algebra.Lie.Quotient",
+   "line": 220,
+   "end": 222,
+   "start": 218,
+   "kind": "def"
+  },
+  "LieIdeal.mkQ_ker": {
+   "file": "Mathlib/Algebra/Lie/Quotient.lean",
+   "module": "Mathlib.Algebra.Lie.Quotient",
+   "line": 233,
+   "end": 233,
+   "start": 232,
+   "kind": "theorem"
+  },
+  "LieModule": {
+   "file": "Mathlib/Algebra/Lie/Basic.lean",
+   "module": "Mathlib.Algebra.Lie.Basic",
+   "line": 94,
+   "end": 99,
+   "start": 92,
+   "kind": "class"
+  },
+  "LieModule.IsFaithful": {
+   "file": "Mathlib/Algebra/Lie/OfAssociative.lean",
+   "module": "Mathlib.Algebra.Lie.OfAssociative",
+   "line": 224,
+   "end": 225,
+   "start": 222,
+   "kind": "class"
+  },
+  "LieModule.IsIrreducible": {
+   "file": "Mathlib/Algebra/Lie/Semisimple/Defs.lean",
+   "module": "Mathlib.Algebra.Lie.Semisimple.Defs",
+   "line": 33,
+   "end": 34,
+   "start": 32,
+   "kind": "abbrev"
+  },
+  "LieModule.IsNilpotent": {
+   "file": "Mathlib/Algebra/Lie/Nilpotent.lean",
+   "module": "Mathlib.Algebra.Lie.Nilpotent",
+   "line": 260,
+   "end": 262,
+   "start": 257,
+   "kind": "class"
+  },
+  "LieModule.IsTrivial": {
+   "file": "Mathlib/Algebra/Lie/Abelian.lean",
+   "module": "Mathlib.Algebra.Lie.Abelian",
+   "line": 40,
+   "end": 41,
+   "start": 39,
+   "kind": "class"
+  },
+  "LieModule.compLieHom": {
+   "file": "Mathlib/Algebra/Lie/Basic.lean",
+   "module": "Mathlib.Algebra.Lie.Basic",
+   "line": 487,
+   "end": 493,
+   "start": 486,
+   "kind": "theorem"
+  },
+  "LieModule.derivedSeries_le_lowerCentralSeries": {
+   "file": "Mathlib/Algebra/Lie/Nilpotent.lean",
+   "module": "Mathlib.Algebra.Lie.Nilpotent",
+   "line": 248,
+   "end": 255,
+   "start": 248,
+   "kind": "theorem"
+  },
+  "LieModule.exists_forall_pow_toEnd_eq_zero": {
+   "file": "Mathlib/Algebra/Lie/Nilpotent.lean",
+   "module": "Mathlib.Algebra.Lie.Nilpotent",
+   "line": 318,
+   "end": 324,
+   "start": 318,
+   "kind": "theorem"
+  },
+  "LieModule.exists_nontrivial_weightSpace_of_isSolvable": {
+   "file": "Mathlib/Algebra/Lie/LieTheorem.lean",
+   "module": "Mathlib.Algebra.Lie.LieTheorem",
+   "line": 241,
+   "end": 254,
+   "start": 236,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q20971632",
+     "Lie's theorem"
+    ]
+   ]
+  },
+  "LieModule.isNilpotent_derivedSeries_of_traceForm_eq_zero": {
+   "file": "Mathlib/Algebra/Lie/CartanCriterion.lean",
+   "module": "Mathlib.Algebra.Lie.CartanCriterion",
+   "line": 175,
+   "end": 193,
+   "start": 174,
+   "kind": "theorem"
+  },
+  "LieModule.isNilpotent_iff_forall": {
+   "file": "Mathlib/Algebra/Lie/Engel.lean",
+   "module": "Mathlib.Algebra.Lie.Engel",
+   "line": 262,
+   "end": 265,
+   "start": 259,
+   "kind": "theorem"
+  },
+  "LieModule.isNilpotent_iff_forall'": {
+   "file": "Mathlib/Algebra/Lie/Engel.lean",
+   "module": "Mathlib.Algebra.Lie.Engel",
+   "line": 268,
+   "end": 270,
+   "start": 267,
+   "kind": "theorem"
+  },
+  "LieModule.isNilpotent_of_le": {
+   "file": "Mathlib/Algebra/Lie/Nilpotent.lean",
+   "module": "Mathlib.Algebra.Lie.Nilpotent",
+   "line": 703,
+   "end": 708,
+   "start": 703,
+   "kind": "theorem"
+  },
+  "LieModule.lowerCentralSeries": {
+   "file": "Mathlib/Algebra/Lie/Nilpotent.lean",
+   "module": "Mathlib.Algebra.Lie.Nilpotent",
+   "line": 80,
+   "end": 81,
+   "start": 79,
+   "kind": "def"
+  },
+  "LieModule.maxTrivSubmodule": {
+   "file": "Mathlib/Algebra/Lie/Abelian.lean",
+   "module": "Mathlib.Algebra.Lie.Abelian",
+   "line": 162,
+   "end": 167,
+   "start": 161,
+   "kind": "def"
+  },
+  "LieModule.nilpotentOfNilpotentQuotient": {
+   "file": "Mathlib/Algebra/Lie/Nilpotent.lean",
+   "module": "Mathlib.Algebra.Lie.Nilpotent",
+   "line": 356,
+   "end": 366,
+   "start": 350,
+   "kind": "theorem"
+  },
+  "LieModule.nontrivial_max_triv_of_isNilpotent": {
+   "file": "Mathlib/Algebra/Lie/Nilpotent.lean",
+   "module": "Mathlib.Algebra.Lie.Nilpotent",
+   "line": 495,
+   "end": 498,
+   "start": 495,
+   "kind": "theorem"
+  },
+  "LieModule.toEnd": {
+   "file": "Mathlib/Algebra/Lie/OfAssociative.lean",
+   "module": "Mathlib.Algebra.Lie.OfAssociative",
+   "line": 186,
+   "end": 193,
+   "start": 182,
+   "kind": "def"
+  },
+  "LieModule.toEnd_module_end": {
+   "file": "Mathlib/Algebra/Lie/OfAssociative.lean",
+   "module": "Mathlib.Algebra.Lie.OfAssociative",
+   "line": 204,
+   "end": 205,
+   "start": 203,
+   "kind": "theorem"
+  },
+  "LieModule.traceForm": {
+   "file": "Mathlib/Algebra/Lie/TraceForm.lean",
+   "module": "Mathlib.Algebra.Lie.TraceForm",
+   "line": 55,
+   "end": 56,
+   "start": 53,
+   "kind": "def"
+  },
+  "LieModule.traceForm_apply_lie_apply": {
+   "file": "Mathlib/Algebra/Lie/TraceForm.lean",
+   "module": "Mathlib.Algebra.Lie.TraceForm",
+   "line": 73,
+   "end": 85,
+   "start": 70,
+   "kind": "lemma"
+  },
+  "LieModule.traceForm_baseChange": {
+   "file": "Mathlib/Algebra/Lie/TraceForm.lean",
+   "module": "Mathlib.Algebra.Lie.TraceForm",
+   "line": 113,
+   "end": 116,
+   "start": 113,
+   "kind": "lemma"
+  },
+  "LieModule.traceForm_comm": {
+   "file": "Mathlib/Algebra/Lie/TraceForm.lean",
+   "module": "Mathlib.Algebra.Lie.TraceForm",
+   "line": 62,
+   "end": 63,
+   "start": 62,
+   "kind": "lemma"
+  },
+  "LieModule.traceForm_eq_zero_of_isNilpotent": {
+   "file": "Mathlib/Algebra/Lie/TraceForm.lean",
+   "module": "Mathlib.Algebra.Lie.TraceForm",
+   "line": 105,
+   "end": 110,
+   "start": 105,
+   "kind": "lemma"
+  },
+  "LieModule.weightSpaceOfIsLieTower": {
+   "file": "Mathlib/Algebra/Lie/LieTheorem.lean",
+   "module": "Mathlib.Algebra.Lie.LieTheorem",
+   "line": 155,
+   "end": 157,
+   "start": 153,
+   "kind": "def"
+  },
+  "LieModuleHom": {
+   "file": "Mathlib/Algebra/Lie/Basic.lean",
+   "module": "Mathlib.Algebra.Lie.Basic",
+   "line": 677,
+   "end": 680,
+   "start": 675,
+   "kind": "structure"
+  },
+  "LieRing": {
+   "file": "Mathlib/Algebra/Lie/Basic.lean",
+   "module": "Mathlib.Algebra.Lie.Basic",
+   "line": 62,
+   "end": 70,
+   "start": 60,
+   "kind": "class"
+  },
+  "LieRing.IsNilpotent": {
+   "file": "Mathlib/Algebra/Lie/Nilpotent.lean",
+   "module": "Mathlib.Algebra.Lie.Nilpotent",
+   "line": 748,
+   "end": 749,
+   "start": 746,
+   "kind": "abbrev"
+  },
+  "LieRing.instLieAlgebra": {
+   "file": "Mathlib/Algebra/Lie/Basic.lean",
+   "module": "Mathlib.Algebra.Lie.Basic",
+   "line": 243,
+   "end": 243,
+   "start": 243,
+   "kind": "instance"
+  },
+  "LieRing.ofAssociativeRing": {
+   "file": "Mathlib/Algebra/Lie/OfAssociative.lean",
+   "module": "Mathlib.Algebra.Lie.OfAssociative",
+   "line": 47,
+   "end": 52,
+   "start": 45,
+   "kind": "def"
+  },
+  "LieRingModule": {
+   "file": "Mathlib/Algebra/Lie/Basic.lean",
+   "module": "Mathlib.Algebra.Lie.Basic",
+   "line": 84,
+   "end": 90,
+   "start": 81,
+   "kind": "class"
+  },
+  "LieSubalgebra": {
+   "file": "Mathlib/Algebra/Lie/Subalgebra.lean",
+   "module": "Mathlib.Algebra.Lie.Subalgebra",
+   "line": 46,
+   "end": 48,
+   "start": 44,
+   "kind": "structure"
+  },
+  "LieSubalgebra.lieSpan": {
+   "file": "Mathlib/Algebra/Lie/Subalgebra.lean",
+   "module": "Mathlib.Algebra.Lie.Subalgebra",
+   "line": 620,
+   "end": 621,
+   "start": 619,
+   "kind": "def"
+  },
+  "LieSubmodule": {
+   "file": "Mathlib/Algebra/Lie/Submodule.lean",
+   "module": "Mathlib.Algebra.Lie.Submodule",
+   "line": 42,
+   "end": 43,
+   "start": 40,
+   "kind": "structure"
+  },
+  "LieSubmodule.Quotient.lieQuotientLieAlgebra": {
+   "file": "Mathlib/Algebra/Lie/Quotient.lean",
+   "module": "Mathlib.Algebra.Lie.Quotient",
+   "line": 161,
+   "end": 169,
+   "start": 161,
+   "kind": "instance"
+  },
+  "LieSubmodule.Quotient.mk_bracket": {
+   "file": "Mathlib/Algebra/Lie/Quotient.lean",
+   "module": "Mathlib.Algebra.Lie.Quotient",
+   "line": 128,
+   "end": 129,
+   "start": 127,
+   "kind": "theorem"
+  },
+  "LieSubmodule.baseChange": {
+   "file": "Mathlib/Algebra/Lie/BaseChange.lean",
+   "module": "Mathlib.Algebra.Lie.BaseChange",
+   "line": 185,
+   "end": 199,
+   "start": 181,
+   "kind": "def"
+  },
+  "LieSubmodule.hasBracket": {
+   "file": "Mathlib/Algebra/Lie/IdealOperations.lean",
+   "module": "Mathlib.Algebra.Lie.IdealOperations",
+   "line": 75,
+   "end": 76,
+   "start": 73,
+   "kind": "instance"
+  },
+  "LieSubmodule.isNilpotentOfIsNilpotentSpanSupEqTop": {
+   "file": "Mathlib/Algebra/Lie/Engel.lean",
+   "module": "Mathlib.Algebra.Lie.Engel",
+   "line": 130,
+   "end": 143,
+   "start": 130,
+   "kind": "theorem"
+  },
+  "LieSubmodule.lieIdeal_oper_eq_linear_span'": {
+   "file": "Mathlib/Algebra/Lie/IdealOperations.lean",
+   "module": "Mathlib.Algebra.Lie.IdealOperations",
+   "line": 104,
+   "end": 113,
+   "start": 104,
+   "kind": "theorem"
+  },
+  "LieSubmodule.lie_baseChange": {
+   "file": "Mathlib/Algebra/Lie/BaseChange.lean",
+   "module": "Mathlib.Algebra.Lie.BaseChange",
+   "line": 228,
+   "end": 243,
+   "start": 228,
+   "kind": "lemma"
+  },
+  "LieSubmodule.lie_comm": {
+   "file": "Mathlib/Algebra/Lie/IdealOperations.lean",
+   "module": "Mathlib.Algebra.Lie.IdealOperations",
+   "line": 129,
+   "end": 134,
+   "start": 129,
+   "kind": "theorem"
+  },
+  "LieSubmodule.lie_le_inf": {
+   "file": "Mathlib/Algebra/Lie/IdealOperations.lean",
+   "module": "Mathlib.Algebra.Lie.IdealOperations",
+   "line": 142,
+   "end": 142,
+   "start": 142,
+   "kind": "theorem"
+  },
+  "LieSubmodule.lie_le_right": {
+   "file": "Mathlib/Algebra/Lie/IdealOperations.lean",
+   "module": "Mathlib.Algebra.Lie.IdealOperations",
+   "line": 136,
+   "end": 138,
+   "start": 136,
+   "kind": "theorem"
+  },
+  "LieSubmodule.lie_sup": {
+   "file": "Mathlib/Algebra/Lie/IdealOperations.lean",
+   "module": "Mathlib.Algebra.Lie.IdealOperations",
+   "line": 176,
+   "end": 188,
+   "start": 175,
+   "kind": "theorem"
+  },
+  "LieSubmodule.sup_lie": {
+   "file": "Mathlib/Algebra/Lie/IdealOperations.lean",
+   "module": "Mathlib.Algebra.Lie.IdealOperations",
+   "line": 191,
+   "end": 203,
+   "start": 190,
+   "kind": "theorem"
   },
   "LindelofSpace": {
    "file": "Mathlib/Topology/Compactness/Lindelof.lean",
@@ -39357,6 +40460,14 @@
    "end": 444,
    "start": 441,
    "kind": "abbrev"
+  },
+  "Module.End.instLieModule": {
+   "file": "Mathlib/Algebra/Lie/OfAssociative.lean",
+   "module": "Mathlib.Algebra.Lie.OfAssociative",
+   "line": 121,
+   "end": 122,
+   "start": 121,
+   "kind": "instance"
   },
   "Module.End.invtSubmodule.inf_mem": {
    "file": "Mathlib/Algebra/Module/Submodule/Invariant.lean",
@@ -65790,6 +66901,46 @@
    "start": 121,
    "kind": "lemma"
   },
+  "UniversalEnvelopingAlgebra": {
+   "file": "Mathlib/Algebra/Lie/UniversalEnveloping.lean",
+   "module": "Mathlib.Algebra.Lie.UniversalEnveloping",
+   "line": 65,
+   "end": 65,
+   "start": 64,
+   "kind": "def"
+  },
+  "UniversalEnvelopingAlgebra.lift": {
+   "file": "Mathlib/Algebra/Lie/UniversalEnveloping.lean",
+   "module": "Mathlib.Algebra.Lie.UniversalEnveloping",
+   "line": 92,
+   "end": 119,
+   "start": 90,
+   "kind": "def"
+  },
+  "UniversalEnvelopingAlgebra.lift_unique": {
+   "file": "Mathlib/Algebra/Lie/UniversalEnveloping.lean",
+   "module": "Mathlib.Algebra.Lie.UniversalEnveloping",
+   "line": 139,
+   "end": 141,
+   "start": 139,
+   "kind": "theorem"
+  },
+  "UniversalEnvelopingAlgebra.ι": {
+   "file": "Mathlib/Algebra/Lie/UniversalEnveloping.lean",
+   "module": "Mathlib.Algebra.Lie.UniversalEnveloping",
+   "line": 80,
+   "end": 85,
+   "start": 78,
+   "kind": "def"
+  },
+  "UniversalEnvelopingAlgebra.ι_comp_lift": {
+   "file": "Mathlib/Algebra/Lie/UniversalEnveloping.lean",
+   "module": "Mathlib.Algebra.Lie.UniversalEnveloping",
+   "line": 127,
+   "end": 128,
+   "start": 126,
+   "kind": "theorem"
+  },
   "UpperHalfPlane.instContinuousSMulSL2R": {
    "file": "Mathlib/Analysis/Complex/UpperHalfPlane/ProperAction.lean",
    "module": "Mathlib.Analysis.Complex.UpperHalfPlane.ProperAction",
@@ -70520,6 +71671,14 @@
    "start": 49,
    "kind": "lemma"
   },
+  "cross_cross_eq_smul_sub_smul'": {
+   "file": "Mathlib/LinearAlgebra/CrossProduct.lean",
+   "module": "Mathlib.LinearAlgebra.CrossProduct",
+   "line": 184,
+   "end": 192,
+   "start": 183,
+   "kind": "theorem"
+  },
   "deck": {
    "file": "Mathlib/Topology/Covering/Deck.lean",
    "module": "Mathlib.Topology.Covering.Deck",
@@ -73980,6 +75139,14 @@
    "start": 99,
    "kind": "theorem"
   },
+  "isMulCommutative_iff_isLieAbelian": {
+   "file": "Mathlib/Algebra/Lie/Abelian.lean",
+   "module": "Mathlib.Algebra.Lie.Abelian",
+   "line": 85,
+   "end": 88,
+   "start": 85,
+   "kind": "theorem"
+  },
   "isMulFreimanHom_const": {
    "file": "Mathlib/Combinatorics/Additive/FreimanHom.lean",
    "module": "Mathlib.Combinatorics.Additive.FreimanHom",
@@ -74868,6 +76035,14 @@
    "start": 50,
    "kind": "theorem"
   },
+  "jacobi_cross": {
+   "file": "Mathlib/LinearAlgebra/CrossProduct.lean",
+   "module": "Mathlib.LinearAlgebra.CrossProduct",
+   "line": 143,
+   "end": 144,
+   "start": 141,
+   "kind": "theorem"
+  },
   "jacobsonSpace_iff_locallyClosed": {
    "file": "Mathlib/Topology/JacobsonSpace.lean",
    "module": "Mathlib.Topology.JacobsonSpace",
@@ -74890,6 +76065,14 @@
      "Jacobson density theorem"
     ]
    ]
+  },
+  "killingForm": {
+   "file": "Mathlib/Algebra/Lie/TraceForm.lean",
+   "module": "Mathlib.Algebra.Lie.TraceForm",
+   "line": 374,
+   "end": 374,
+   "start": 371,
+   "kind": "abbrev"
   },
   "kstar_mul_le_self": {
    "file": "Mathlib/Algebra/Order/Kleene.lean",
@@ -75041,6 +76224,46 @@
    "line": 164,
    "end": 168,
    "start": 161,
+   "kind": "theorem"
+  },
+  "leibniz_cross": {
+   "file": "Mathlib/LinearAlgebra/CrossProduct.lean",
+   "module": "Mathlib.LinearAlgebra.CrossProduct",
+   "line": 120,
+   "end": 122,
+   "start": 119,
+   "kind": "theorem"
+  },
+  "leibniz_lie": {
+   "file": "Mathlib/Algebra/Lie/Basic.lean",
+   "module": "Mathlib.Algebra.Lie.Basic",
+   "line": 118,
+   "end": 119,
+   "start": 118,
+   "kind": "lemma"
+  },
+  "lieEquivMatrix'": {
+   "file": "Mathlib/Algebra/Lie/Matrix.lean",
+   "module": "Mathlib.Algebra.Lie.Matrix",
+   "line": 45,
+   "end": 51,
+   "start": 43,
+   "kind": "def"
+  },
+  "lie_jacobi": {
+   "file": "Mathlib/Algebra/Lie/Basic.lean",
+   "module": "Mathlib.Algebra.Lie.Basic",
+   "line": 230,
+   "end": 232,
+   "start": 230,
+   "kind": "theorem"
+  },
+  "lie_skew": {
+   "file": "Mathlib/Algebra/Lie/Basic.lean",
+   "module": "Mathlib.Algebra.Lie.Basic",
+   "line": 180,
+   "end": 182,
+   "start": 179,
    "kind": "theorem"
   },
   "lindelofSpace_of_countable_subfamily_closed": {
