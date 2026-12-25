@@ -45001,7 +45001,14 @@
     "TauCeti.UpperHalfPlane.norm_curveVelocity_geodesicLine"
    ],
    "uses_linked": [
-    "TauCeti.UpperHalfPlane.geodesicLine"
+    "TauCeti.UpperHalfPlane.geodesicLine",
+    "UpperHalfPlane.poincareRiemannianMetric_inner",
+    "Bundle.ContMDiffRiemannianMetric.rescale_inner",
+    "Bundle.ContMDiffRiemannianMetric.rescale",
+    "TauCeti.UpperHalfPlane.poincareRiemannianMetric",
+    "TauCeti.RiemannianIsometry",
+    "TauCeti.RiemannianIsometry.trans",
+    "TauCeti.RiemannianIsometry.symm"
    ]
   },
   "TauCeti.UpperHalfPlane.pglEquivIsometryEquiv": {
@@ -95404,6 +95411,14 @@
    "uses_linked": [
     "TauCeti.UpperHalfPlane.pathELength_geodesicLine",
     "TauCeti.UpperHalfPlane.geodesicLine",
+    "UpperHalfPlane.poincareRiemannianMetric_inner",
+    "Bundle.ContMDiffRiemannianMetric.rescale_inner",
+    "Bundle.ContMDiffRiemannianMetric.rescale",
+    "TauCeti.UpperHalfPlane.poincareRiemannianMetric",
+    "TauCeti.RiemannianIsometry",
+    "TauCeti.RiemannianIsometry.trans",
+    "TauCeti.RiemannianIsometry.symm",
+    "TauCeti.RiemannianIsometry.riemannianEDist_eq",
     "TauCeti.UpperHalfPlane.exists_geodesicLine_zero_eq_and_dist_eq",
     "TauCeti.UpperHalfPlane.isometry_geodesicLine"
    ]
