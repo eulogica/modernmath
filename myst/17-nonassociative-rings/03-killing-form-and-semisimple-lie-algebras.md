@@ -431,7 +431,7 @@ invariant form, in `InvariantForm.lean`, is by Johan Commelin. The documentation
 {prf:ref}`thm-cartan-solvability` only the direction from the Killing form to solvability is stated there.
 
 Some results that are not in Mathlib are formalised in Tau Ceti, in the folder `TauCeti/Algebra/Lie`, by the Tau Ceti contributors:
-{prf:ref}`cor-semisimple-quotient`, with radical zero in place of semisimple, in `Solvable/Basic.lean` and `BaseChange/Radical.lean`, the
+{prf:ref}`cor-semisimple-quotient` in `Solvable/Basic.lean` and `BaseChange/Radical.lean`, with radical zero in place of semisimple, the
 last claim of {prf:ref}`prop-trace-form`(3) in `Killing/BaseChange.lean`, the orthogonality in {prf:ref}`thm-invariant-form-decomposition` in
 `InvariantForm/Basic.lean`, and the Killing forms of $\mathfrak{gl}_n(K)$ and $\mathfrak{sl}_2(K)$ in `GeneralLinear/Killing.lean` and
 `Sl2/Killing.lean`. The converse of Cartan's criterion, the simplicity of $\mathfrak{sl}_n(K)$, and the counterexamples in characteristic $p$ were found in
