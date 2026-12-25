@@ -166,7 +166,9 @@ theorem and Behrend's construction. It also treats sets with few sums or product
 inequality, approximate groups, the additive energy, and sets of very small doubling. Its introduction also lists the
 folders and files of Mathlib on the subjects of the area.
 
-[Field theory and polynomials](#sec-about-field-theory) treats fields with an
+[Field theory and polynomials](#sec-about-field-theory) treats the extensions
+of a field: algebraic extensions, splitting fields, the algebraic closure, separable extensions, and the
+Galois correspondence. It also treats finite fields, and fields with an
 order or a topology: ordered fields, real closed fields, and topological
 fields, with absolute values and their completions.
 

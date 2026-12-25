@@ -312,12 +312,12 @@ are defined in the same section, and the splitting fields are the examples from 
 (p. 207 of {cite}`Steinitz1910`).
 
 Kronecker had constructed, for one polynomial at a time, a domain in which it is a product of
-linear factors, and he called this the fundamental theorem of general arithmetic. Steinitz
-remarked that the fundamental theorem of algebra corresponds to something stronger, namely an
-extension in which every polynomial splits (pp. 169–170 of {cite}`Steinitz1910`). He proved that
-every field has an algebraic extension which is algebraically closed, and that this extension is
-essentially unique (§ 21, Theorem 9 of {cite}`Steinitz1910`). He used the well-ordering theorem of
-Zermelo, and he wrote that many mathematicians still rejected the principle of choice but that the
+linear factors, and he called this a fundamental theorem of general arithmetic. Steinitz remarked
+that the fundamental theorem of algebra corresponds to something stronger, namely an extension in
+which every polynomial splits (pp. 169–170 of {cite}`Steinitz1910`). He proved that every field
+has an algebraic extension which is algebraically closed, and that this extension is essentially
+unique (§ 21, Theorem 9 of {cite}`Steinitz1910`). He used the well-ordering theorem of Zermelo,
+and he wrote that many mathematicians still rejected the principle of choice but that the
 resistance would disappear when it was understood that some questions cannot be decided without it
 (p. 170 of {cite}`Steinitz1910`). The proof that Lang gives, and that he credits to Artin, uses a
 maximal ideal in a ring of polynomials with infinitely many indeterminates (Chapter V, Theorem 2.5

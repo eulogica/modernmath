@@ -150,6 +150,11 @@ stem	primary	secondary	note
 12-field-theory/01-real-closed-fields	12D15	12J15 03C10	Tarski–Seidenberg under quantifier elimination
 12-field-theory/02-ordered-fields	12J15	12D15	
 12-field-theory/03-topological-fields	12J10	12J05 12J20	
+12-field-theory/04-algebraic-extensions	12F05	12E05	
+12-field-theory/05-splitting-fields-normal-extensions	12F05	12E05	
+12-field-theory/06-separable-extensions	12F10	12F15	
+12-field-theory/07-galois-correspondence	12F10		
+12-field-theory/08-finite-fields	12E20	11T06	
 16-associative-rings/01-semisimple-modules	16D60		
 16-associative-rings/02-wedderburn-artin	16D60	16P20 16S50	semisimple Artinian rings sit in 16D60 and 16P20
 16-associative-rings/03-density-theorem	16D60	16N60	MSC puts primitive rings in 16D60

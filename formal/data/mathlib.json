@@ -579,6 +579,33 @@
    "start": 70,
    "kind": "theorem"
   },
+  "AdjoinRoot.instField": {
+   "file": "Mathlib/RingTheory/AdjoinRoot.lean",
+   "module": "Mathlib.RingTheory.AdjoinRoot",
+   "line": 620,
+   "end": 635,
+   "start": 618,
+   "kind": "instance",
+   "stacks": [
+    "09FX"
+   ]
+  },
+  "AdjoinRoot.isRoot_root": {
+   "file": "Mathlib/RingTheory/AdjoinRoot.lean",
+   "module": "Mathlib.RingTheory.AdjoinRoot",
+   "line": 257,
+   "end": 258,
+   "start": 257,
+   "kind": "theorem"
+  },
+  "AdjoinRoot.powerBasis": {
+   "file": "Mathlib/RingTheory/AdjoinRoot.lean",
+   "module": "Mathlib.RingTheory.AdjoinRoot",
+   "line": 819,
+   "end": 823,
+   "start": 816,
+   "kind": "def"
+  },
   "AhlswedeZhang.IsAntichain.le_infSum": {
    "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
    "module": "Mathlib.Combinatorics.SetFamily.AhlswedeZhang",
@@ -659,6 +686,14 @@
    "start": 355,
    "kind": "lemma"
   },
+  "AlgEquiv.restrictNormalHom_surjective": {
+   "file": "Mathlib/FieldTheory/Normal/Basic.lean",
+   "module": "Mathlib.FieldTheory.Normal.Basic",
+   "line": 235,
+   "end": 237,
+   "start": 233,
+   "kind": "theorem"
+  },
   "AlgEquiv.spectrum_eq": {
    "file": "Mathlib/Algebra/Algebra/Spectrum/Basic.lean",
    "module": "Mathlib.Algebra.Algebra.Spectrum.Basic",
@@ -675,6 +710,17 @@
    "start": 430,
    "kind": "theorem"
   },
+  "AlgHom.liftNormal": {
+   "file": "Mathlib/FieldTheory/Normal/Basic.lean",
+   "module": "Mathlib.FieldTheory.Normal.Basic",
+   "line": 192,
+   "end": 201,
+   "start": 189,
+   "kind": "def",
+   "stacks": [
+    "0BME"
+   ]
+  },
   "AlgHom.norm_toStrongDual_toNonUnitalAlgHom": {
    "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
    "module": "Mathlib.Analysis.Normed.Algebra.Spectrum",
@@ -690,6 +736,147 @@
    "end": 417,
    "start": 416,
    "kind": "theorem"
+  },
+  "Algebra.IsAlgebraic": {
+   "file": "Mathlib/RingTheory/Algebraic/Defs.lean",
+   "module": "Mathlib.RingTheory.Algebraic.Defs",
+   "line": 71,
+   "end": 72,
+   "start": 69,
+   "kind": "class",
+   "stacks": [
+    "09GC"
+   ]
+  },
+  "Algebra.IsAlgebraic.algHom_bijective": {
+   "file": "Mathlib/RingTheory/Algebraic/Basic.lean",
+   "module": "Mathlib.RingTheory.Algebraic.Basic",
+   "line": 499,
+   "end": 507,
+   "start": 499,
+   "kind": "theorem"
+  },
+  "Algebra.IsAlgebraic.isNormalClosure_normalClosure": {
+   "file": "Mathlib/FieldTheory/Normal/Closure.lean",
+   "module": "Mathlib.FieldTheory.Normal.Closure",
+   "line": 104,
+   "end": 115,
+   "start": 102,
+   "kind": "lemma"
+  },
+  "Algebra.IsAlgebraic.isSeparable_of_perfectField": {
+   "file": "Mathlib/FieldTheory/Perfect.lean",
+   "module": "Mathlib.FieldTheory.Perfect",
+   "line": 337,
+   "end": 340,
+   "start": 336,
+   "kind": "instance"
+  },
+  "Algebra.IsAlgebraic.of_finite": {
+   "file": "Mathlib/RingTheory/Algebraic/Integral.lean",
+   "module": "Mathlib.RingTheory.Algebraic.Integral",
+   "line": 111,
+   "end": 112,
+   "start": 109,
+   "kind": "instance",
+   "stacks": [
+    "09GG"
+   ]
+  },
+  "Algebra.IsAlgebraic.perfectField": {
+   "file": "Mathlib/FieldTheory/Perfect.lean",
+   "module": "Mathlib.FieldTheory.Perfect",
+   "line": 343,
+   "end": 346,
+   "start": 342,
+   "kind": "theorem"
+  },
+  "Algebra.IsAlgebraic.tower_bot": {
+   "file": "Mathlib/RingTheory/Algebraic/Basic.lean",
+   "module": "Mathlib.RingTheory.Algebraic.Basic",
+   "line": 483,
+   "end": 487,
+   "start": 483,
+   "kind": "theorem"
+  },
+  "Algebra.IsAlgebraic.tower_top": {
+   "file": "Mathlib/RingTheory/Algebraic/Basic.lean",
+   "module": "Mathlib.RingTheory.Algebraic.Basic",
+   "line": 478,
+   "end": 479,
+   "start": 476,
+   "kind": "theorem",
+   "stacks": [
+    "09GF"
+   ]
+  },
+  "Algebra.IsAlgebraic.trans": {
+   "file": "Mathlib/RingTheory/Algebraic/Integral.lean",
+   "module": "Mathlib.RingTheory.Algebraic.Integral",
+   "line": 363,
+   "end": 365,
+   "start": 362,
+   "kind": "theorem"
+  },
+  "Algebra.IsSeparable": {
+   "file": "Mathlib/FieldTheory/Separable.lean",
+   "module": "Mathlib.FieldTheory.Separable",
+   "line": 558,
+   "end": 559,
+   "start": 550,
+   "kind": "class",
+   "stacks": [
+    "09H1"
+   ]
+  },
+  "Algebra.IsSeparable.trans": {
+   "file": "Mathlib/FieldTheory/SeparableDegree.lean",
+   "module": "Mathlib.FieldTheory.SeparableDegree",
+   "line": 840,
+   "end": 843,
+   "start": 838,
+   "kind": "theorem",
+   "stacks": [
+    "09HB"
+   ]
+  },
+  "Algebra.isSeparable_tower_bot_of_isSeparable": {
+   "file": "Mathlib/FieldTheory/Separable.lean",
+   "module": "Mathlib.FieldTheory.Separable",
+   "line": 740,
+   "end": 742,
+   "start": 740,
+   "kind": "theorem"
+  },
+  "Algebra.isSeparable_tower_top_of_isSeparable": {
+   "file": "Mathlib/FieldTheory/Separable.lean",
+   "module": "Mathlib.FieldTheory.Separable",
+   "line": 641,
+   "end": 643,
+   "start": 638,
+   "kind": "theorem",
+   "stacks": [
+    "09H2"
+   ]
+  },
+  "AlgebraicClosure": {
+   "file": "Mathlib/FieldTheory/IsAlgClosed/AlgebraicClosure.lean",
+   "module": "Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure",
+   "line": 127,
+   "end": 128,
+   "start": 124,
+   "kind": "def",
+   "stacks": [
+    "09GT"
+   ]
+  },
+  "AlgebraicClosure.isAlgClosed": {
+   "file": "Mathlib/FieldTheory/IsAlgClosed/AlgebraicClosure.lean",
+   "module": "Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure",
+   "line": 203,
+   "end": 203,
+   "start": 203,
+   "kind": "instance"
   },
   "AntilipschitzWith": {
    "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
@@ -14131,6 +14318,119 @@
    "start": 794,
    "kind": "def"
   },
+  "Field.embEquivOfIsAlgClosed": {
+   "file": "Mathlib/FieldTheory/SeparableDegree.lean",
+   "module": "Mathlib.FieldTheory.SeparableDegree",
+   "line": 228,
+   "end": 231,
+   "start": 226,
+   "kind": "def"
+  },
+  "Field.embProdEmbOfIsAlgebraic": {
+   "file": "Mathlib/FieldTheory/SeparableDegree.lean",
+   "module": "Mathlib.FieldTheory.SeparableDegree",
+   "line": 242,
+   "end": 251,
+   "start": 239,
+   "kind": "def"
+  },
+  "Field.exists_primitive_element": {
+   "file": "Mathlib/FieldTheory/PrimitiveElement.lean",
+   "module": "Mathlib.FieldTheory.PrimitiveElement",
+   "line": 208,
+   "end": 218,
+   "start": 205,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q2093886",
+     "Primitive element theorem"
+    ]
+   ],
+   "stacks": [
+    "030N"
+   ]
+  },
+  "Field.exists_primitive_element_iff_finite_intermediateField": {
+   "file": "Mathlib/FieldTheory/PrimitiveElement.lean",
+   "module": "Mathlib.FieldTheory.PrimitiveElement",
+   "line": 332,
+   "end": 336,
+   "start": 328,
+   "kind": "theorem",
+   "stacks": [
+    "030N"
+   ]
+  },
+  "Field.finSepDegree": {
+   "file": "Mathlib/FieldTheory/SeparableDegree.lean",
+   "module": "Mathlib.FieldTheory.SeparableDegree",
+   "line": 140,
+   "end": 140,
+   "start": 136,
+   "kind": "def"
+  },
+  "Field.finSepDegree_dvd_finrank": {
+   "file": "Mathlib/FieldTheory/SeparableDegree.lean",
+   "module": "Mathlib.FieldTheory.SeparableDegree",
+   "line": 732,
+   "end": 743,
+   "start": 731,
+   "kind": "theorem"
+  },
+  "Field.finSepDegree_eq": {
+   "file": "Mathlib/FieldTheory/PurelyInseparable/Basic.lean",
+   "module": "Mathlib.FieldTheory.PurelyInseparable.Basic",
+   "line": 578,
+   "end": 582,
+   "start": 573,
+   "kind": "theorem",
+   "stacks": [
+    "09HJ"
+   ]
+  },
+  "Field.finSepDegree_eq_finrank_iff": {
+   "file": "Mathlib/FieldTheory/SeparableDegree.lean",
+   "module": "Mathlib.FieldTheory.SeparableDegree",
+   "line": 779,
+   "end": 788,
+   "start": 776,
+   "kind": "theorem",
+   "stacks": [
+    "09HA"
+   ]
+  },
+  "Field.finSepDegree_eq_of_isAlgClosed": {
+   "file": "Mathlib/FieldTheory/SeparableDegree.lean",
+   "module": "Mathlib.FieldTheory.SeparableDegree",
+   "line": 236,
+   "end": 237,
+   "start": 233,
+   "kind": "theorem",
+   "stacks": [
+    "09HJ"
+   ]
+  },
+  "Field.finSepDegree_mul_finSepDegree_of_isAlgebraic": {
+   "file": "Mathlib/FieldTheory/SeparableDegree.lean",
+   "module": "Mathlib.FieldTheory.SeparableDegree",
+   "line": 286,
+   "end": 289,
+   "start": 282,
+   "kind": "theorem",
+   "stacks": [
+    "09HK"
+   ]
+  },
+  "Field.finite_intermediateField_of_exists_primitive_element": {
+   "file": "Mathlib/FieldTheory/PrimitiveElement.lean",
+   "module": "Mathlib.FieldTheory.PrimitiveElement",
+   "line": 304,
+   "end": 326,
+   "start": 303,
+   "kind": "theorem"
+  },
   "Filter": {
    "file": "Mathlib/Order/Filter/Defs.lean",
    "module": "Mathlib.Order.Filter.Defs",
@@ -14744,6 +15044,105 @@
    "line": 72,
    "end": 76,
    "start": 68,
+   "kind": "theorem"
+  },
+  "FiniteField.bijective_frobeniusAlgEquivOfAlgebraic_pow": {
+   "file": "Mathlib/FieldTheory/Finite/Basic.lean",
+   "module": "Mathlib.FieldTheory.Finite.Basic",
+   "line": 403,
+   "end": 407,
+   "start": 403,
+   "kind": "theorem"
+  },
+  "FiniteField.card": {
+   "file": "Mathlib/FieldTheory/Finite/Basic.lean",
+   "module": "Mathlib.FieldTheory.Finite.Basic",
+   "line": 253,
+   "end": 263,
+   "start": 251,
+   "kind": "theorem",
+   "stacks": [
+    "09HY"
+   ]
+  },
+  "FiniteField.card_algHom_of_finrank_dvd": {
+   "file": "Mathlib/FieldTheory/Finite/GaloisField.lean",
+   "module": "Mathlib.FieldTheory.Finite.GaloisField",
+   "line": 305,
+   "end": 308,
+   "start": 305,
+   "kind": "theorem"
+  },
+  "FiniteField.frobeniusAlgEquivOfAlgebraic": {
+   "file": "Mathlib/FieldTheory/Finite/Basic.lean",
+   "module": "Mathlib.FieldTheory.Finite.Basic",
+   "line": 363,
+   "end": 364,
+   "start": 361,
+   "kind": "def"
+  },
+  "FiniteField.frobeniusAlgHom": {
+   "file": "Mathlib/FieldTheory/Finite/Basic.lean",
+   "module": "Mathlib.FieldTheory.Finite.Basic",
+   "line": 333,
+   "end": 343,
+   "start": 331,
+   "kind": "def"
+  },
+  "FiniteField.isSplittingField_of_card_eq": {
+   "file": "Mathlib/FieldTheory/Finite/GaloisField.lean",
+   "module": "Mathlib.FieldTheory.Finite.GaloisField",
+   "line": 140,
+   "end": 142,
+   "start": 140,
+   "kind": "theorem"
+  },
+  "FiniteField.nonempty_algHom_iff_finrank_dvd": {
+   "file": "Mathlib/FieldTheory/Finite/GaloisField.lean",
+   "module": "Mathlib.FieldTheory.Finite.GaloisField",
+   "line": 310,
+   "end": 315,
+   "start": 310,
+   "kind": "theorem"
+  },
+  "FiniteField.pow_card": {
+   "file": "Mathlib/FieldTheory/Finite/Basic.lean",
+   "module": "Mathlib.FieldTheory.Finite.Basic",
+   "line": 227,
+   "end": 230,
+   "start": 227,
+   "kind": "theorem"
+  },
+  "FiniteField.ringEquivOfCardEq": {
+   "file": "Mathlib/FieldTheory/Finite/GaloisField.lean",
+   "module": "Mathlib.FieldTheory.Finite.GaloisField",
+   "line": 257,
+   "end": 269,
+   "start": 255,
+   "kind": "def"
+  },
+  "FiniteField.roots_X_pow_card_sub_X": {
+   "file": "Mathlib/FieldTheory/Finite/Basic.lean",
+   "module": "Mathlib.FieldTheory.Finite.Basic",
+   "line": 431,
+   "end": 444,
+   "start": 431,
+   "kind": "theorem"
+  },
+  "FiniteField.sum_pow_lt_card_sub_one": {
+   "file": "Mathlib/FieldTheory/Finite/Basic.lean",
+   "module": "Mathlib.FieldTheory.Finite.Basic",
+   "line": 311,
+   "end": 325,
+   "start": 309,
+   "kind": "theorem"
+  },
+  "FiniteField.sum_pow_units": {
+   "file": "Mathlib/FieldTheory/Finite/Basic.lean",
+   "module": "Mathlib.FieldTheory.Finite.Basic",
+   "line": 290,
+   "end": 307,
+   "start": 288,
    "kind": "theorem"
   },
   "Finpartition": {
@@ -20904,6 +21303,25 @@
    "start": 48,
    "kind": "inductive"
   },
+  "FixedPoints.finrank_eq_card": {
+   "file": "Mathlib/FieldTheory/Fixed.lean",
+   "module": "Mathlib.FieldTheory.Fixed",
+   "line": 342,
+   "end": 349,
+   "start": 339,
+   "kind": "theorem",
+   "stacks": [
+    "09I3"
+   ]
+  },
+  "FixedPoints.toAlgAut_bijective": {
+   "file": "Mathlib/FieldTheory/Fixed.lean",
+   "module": "Mathlib.FieldTheory.Fixed",
+   "line": 368,
+   "end": 372,
+   "start": 367,
+   "kind": "theorem"
+  },
   "FourierTransform.fourierCLE": {
    "file": "Mathlib/Analysis/Fourier/Notation.lean",
    "module": "Mathlib.Analysis.Fourier.Notation",
@@ -21998,6 +22416,22 @@
    "line": 73,
    "end": 75,
    "start": 72,
+   "kind": "theorem"
+  },
+  "GaloisField": {
+   "file": "Mathlib/FieldTheory/Finite/GaloisField.lean",
+   "module": "Mathlib.FieldTheory.Finite.GaloisField",
+   "line": 67,
+   "end": 67,
+   "start": 64,
+   "kind": "def"
+  },
+  "GaloisField.card": {
+   "file": "Mathlib/FieldTheory/Finite/GaloisField.lean",
+   "module": "Mathlib.FieldTheory.Finite.GaloisField",
+   "line": 116,
+   "end": 120,
+   "start": 116,
    "kind": "theorem"
   },
   "GenLoop": {
@@ -25420,6 +25854,237 @@
    "start": 58,
    "kind": "theorem"
   },
+  "IntermediateField": {
+   "file": "Mathlib/FieldTheory/IntermediateField/Basic.lean",
+   "module": "Mathlib.FieldTheory.IntermediateField.Basic",
+   "line": 54,
+   "end": 55,
+   "start": 52,
+   "kind": "structure"
+  },
+  "IntermediateField.adjoin": {
+   "file": "Mathlib/FieldTheory/IntermediateField/Adjoin/Defs.lean",
+   "module": "Mathlib.FieldTheory.IntermediateField.Adjoin.Defs",
+   "line": 34,
+   "end": 36,
+   "start": 32,
+   "kind": "def",
+   "stacks": [
+    "09FZ"
+   ]
+  },
+  "IntermediateField.adjoin.finrank": {
+   "file": "Mathlib/FieldTheory/IntermediateField/Adjoin/Basic.lean",
+   "module": "Mathlib.FieldTheory.IntermediateField.Adjoin.Basic",
+   "line": 499,
+   "end": 502,
+   "start": 496,
+   "kind": "theorem",
+   "stacks": [
+    "09GN"
+   ]
+  },
+  "IntermediateField.adjoin.powerBasis": {
+   "file": "Mathlib/FieldTheory/IntermediateField/Adjoin/Basic.lean",
+   "module": "Mathlib.FieldTheory.IntermediateField.Adjoin.Basic",
+   "line": 481,
+   "end": 488,
+   "start": 478,
+   "kind": "def"
+  },
+  "IntermediateField.adjoinRootEquivAdjoin": {
+   "file": "Mathlib/FieldTheory/IntermediateField/Adjoin/Basic.lean",
+   "module": "Mathlib.FieldTheory.IntermediateField.Adjoin.Basic",
+   "line": 427,
+   "end": 451,
+   "start": 425,
+   "kind": "def",
+   "stacks": [
+    "09G1"
+   ]
+  },
+  "IntermediateField.adjoin_simple_toSubalgebra_of_isAlgebraic": {
+   "file": "Mathlib/FieldTheory/IntermediateField/Adjoin/Algebra.lean",
+   "module": "Mathlib.FieldTheory.IntermediateField.Adjoin.Algebra",
+   "line": 159,
+   "end": 161,
+   "start": 159,
+   "kind": "theorem"
+  },
+  "IntermediateField.adjoin_toSubalgebra_of_isAlgebraic": {
+   "file": "Mathlib/FieldTheory/IntermediateField/Adjoin/Algebra.lean",
+   "module": "Mathlib.FieldTheory.IntermediateField.Adjoin.Algebra",
+   "line": 154,
+   "end": 157,
+   "start": 154,
+   "kind": "theorem"
+  },
+  "IntermediateField.algHomAdjoinIntegralEquiv": {
+   "file": "Mathlib/FieldTheory/IntermediateField/Adjoin/Basic.lean",
+   "module": "Mathlib.FieldTheory.IntermediateField.Adjoin.Basic",
+   "line": 653,
+   "end": 657,
+   "start": 651,
+   "kind": "def"
+  },
+  "IntermediateField.exists_algHom_of_splits": {
+   "file": "Mathlib/FieldTheory/Extension.lean",
+   "module": "Mathlib.FieldTheory.Extension",
+   "line": 346,
+   "end": 347,
+   "start": 346,
+   "kind": "theorem"
+  },
+  "IntermediateField.finSepDegree_adjoin_simple_eq_finrank_iff": {
+   "file": "Mathlib/FieldTheory/SeparableDegree.lean",
+   "module": "Mathlib.FieldTheory.SeparableDegree",
+   "line": 722,
+   "end": 725,
+   "start": 720,
+   "kind": "theorem"
+  },
+  "IntermediateField.finSepDegree_adjoin_simple_eq_natSepDegree": {
+   "file": "Mathlib/FieldTheory/SeparableDegree.lean",
+   "module": "Mathlib.FieldTheory.SeparableDegree",
+   "line": 692,
+   "end": 699,
+   "start": 690,
+   "kind": "theorem"
+  },
+  "IntermediateField.finiteDimensional_adjoin": {
+   "file": "Mathlib/FieldTheory/IntermediateField/Adjoin/Basic.lean",
+   "module": "Mathlib.FieldTheory.IntermediateField.Adjoin.Basic",
+   "line": 621,
+   "end": 625,
+   "start": 618,
+   "kind": "theorem"
+  },
+  "IntermediateField.finrank_eq_fixingSubgroup_index": {
+   "file": "Mathlib/FieldTheory/Galois/Basic.lean",
+   "module": "Mathlib.FieldTheory.Galois.Basic",
+   "line": 713,
+   "end": 735,
+   "start": 711,
+   "kind": "theorem"
+  },
+  "IntermediateField.fixedField": {
+   "file": "Mathlib/FieldTheory/Galois/Basic.lean",
+   "module": "Mathlib.FieldTheory.Galois.Basic",
+   "line": 207,
+   "end": 208,
+   "start": 206,
+   "kind": "def"
+  },
+  "IntermediateField.fixingSubgroup_sup": {
+   "file": "Mathlib/FieldTheory/Galois/Basic.lean",
+   "module": "Mathlib.FieldTheory.Galois.Basic",
+   "line": 260,
+   "end": 264,
+   "start": 260,
+   "kind": "theorem"
+  },
+  "IntermediateField.isAlgebraic_adjoin_iff_isAlgebraic": {
+   "file": "Mathlib/FieldTheory/AlgebraicClosure.lean",
+   "module": "Mathlib.FieldTheory.AlgebraicClosure",
+   "line": 173,
+   "end": 176,
+   "start": 171,
+   "kind": "theorem"
+  },
+  "IntermediateField.isSeparable_adjoin_iff_isSeparable": {
+   "file": "Mathlib/FieldTheory/SeparableClosure.lean",
+   "module": "Mathlib.FieldTheory.SeparableClosure",
+   "line": 191,
+   "end": 193,
+   "start": 189,
+   "kind": "theorem"
+  },
+  "IntermediateField.normalClosure_le_iff_of_normal": {
+   "file": "Mathlib/FieldTheory/Normal/Closure.lean",
+   "module": "Mathlib.FieldTheory.Normal.Closure",
+   "line": 306,
+   "end": 312,
+   "start": 305,
+   "kind": "theorem"
+  },
+  "IntermediateField.normal_iInf": {
+   "file": "Mathlib/FieldTheory/Normal/Basic.lean",
+   "module": "Mathlib.FieldTheory.Normal.Basic",
+   "line": 143,
+   "end": 155,
+   "start": 141,
+   "kind": "instance",
+   "stacks": [
+    "09HP"
+   ]
+  },
+  "IntermediateField.normal_iSup": {
+   "file": "Mathlib/FieldTheory/Normal/Basic.lean",
+   "module": "Mathlib.FieldTheory.Normal.Basic",
+   "line": 99,
+   "end": 117,
+   "start": 98,
+   "kind": "instance"
+  },
+  "IntermediateField.normal_iff_forall_fieldRange_eq": {
+   "file": "Mathlib/FieldTheory/Normal/Closure.lean",
+   "module": "Mathlib.FieldTheory.Normal.Closure",
+   "line": 287,
+   "end": 287,
+   "start": 284,
+   "kind": "lemma",
+   "stacks": [
+    "09HQ"
+   ]
+  },
+  "IntermediateField.normal_iff_forall_fieldRange_le": {
+   "file": "Mathlib/FieldTheory/Normal/Closure.lean",
+   "module": "Mathlib.FieldTheory.Normal.Closure",
+   "line": 275,
+   "end": 276,
+   "start": 275,
+   "kind": "lemma"
+  },
+  "IntermediateField.normal_iff_forall_map_eq": {
+   "file": "Mathlib/FieldTheory/Normal/Closure.lean",
+   "module": "Mathlib.FieldTheory.Normal.Closure",
+   "line": 290,
+   "end": 290,
+   "start": 290,
+   "kind": "lemma"
+  },
+  "IntermediateField.restrictNormalHomSupProd_injective": {
+   "file": "Mathlib/FieldTheory/Galois/Basic.lean",
+   "module": "Mathlib.FieldTheory.Galois.Basic",
+   "line": 777,
+   "end": 788,
+   "start": 775,
+   "kind": "theorem"
+  },
+  "IntermediateField.restrictNormalHom_ker": {
+   "file": "Mathlib/FieldTheory/Galois/Basic.lean",
+   "module": "Mathlib.FieldTheory.Galois.Basic",
+   "line": 437,
+   "end": 440,
+   "start": 436,
+   "kind": "lemma"
+  },
+  "IntermediateField.restrictRestrictAlgEquivMapHom_injective": {
+   "file": "Mathlib/FieldTheory/Galois/Basic.lean",
+   "module": "Mathlib.FieldTheory.Galois.Basic",
+   "line": 656,
+   "end": 663,
+   "start": 656,
+   "kind": "theorem"
+  },
+  "IntermediateField.restrictRestrictAlgEquivMapHom_surjective": {
+   "file": "Mathlib/FieldTheory/Galois/Basic.lean",
+   "module": "Mathlib.FieldTheory.Galois.Basic",
+   "line": 665,
+   "end": 679,
+   "start": 665,
+   "kind": "theorem"
+  },
   "Irrational.eventually_forall_le_dist_cast_div": {
    "file": "Mathlib/Topology/Instances/Irrational.lean",
    "module": "Mathlib.Topology.Instances.Irrational",
@@ -25442,6 +26107,22 @@
    "line": 95,
    "end": 98,
    "start": 95,
+   "kind": "theorem"
+  },
+  "Irreducible.natDegree_dvd_iff_dvd_X_pow_card_pow_sub_X": {
+   "file": "Mathlib/FieldTheory/Finite/Extension.lean",
+   "module": "Mathlib.FieldTheory.Finite.Extension",
+   "line": 178,
+   "end": 195,
+   "start": 178,
+   "kind": "theorem"
+  },
+  "Irreducible.separable": {
+   "file": "Mathlib/FieldTheory/Separable.lean",
+   "module": "Mathlib.FieldTheory.Separable",
+   "line": 521,
+   "end": 523,
+   "start": 521,
    "kind": "theorem"
   },
   "IrreducibleSpace": {
@@ -25470,6 +26151,25 @@
    "end": 107,
    "start": 99,
    "kind": "structure"
+  },
+  "IsAlgClosed": {
+   "file": "Mathlib/FieldTheory/IsAlgClosed/Basic.lean",
+   "module": "Mathlib.FieldTheory.IsAlgClosed.Basic",
+   "line": 62,
+   "end": 63,
+   "start": 58,
+   "kind": "class",
+   "stacks": [
+    "09GR"
+   ]
+  },
+  "IsAlgClosed.algebraMap_bijective_of_isIntegral": {
+   "file": "Mathlib/FieldTheory/IsAlgClosed/Basic.lean",
+   "module": "Mathlib.FieldTheory.IsAlgClosed.Basic",
+   "line": 235,
+   "end": 245,
+   "start": 235,
+   "kind": "theorem"
   },
   "IsAlgClosed.cardinal_eq_cardinal_transcendence_basis_of_aleph0_lt": {
    "file": "Mathlib/FieldTheory/IsAlgClosed/Classification.lean",
@@ -25503,6 +26203,17 @@
    "start": 108,
    "kind": "theorem"
   },
+  "IsAlgClosed.degree_eq_one_of_irreducible": {
+   "file": "Mathlib/FieldTheory/IsAlgClosed/Basic.lean",
+   "module": "Mathlib.FieldTheory.IsAlgClosed.Basic",
+   "line": 231,
+   "end": 233,
+   "start": 227,
+   "kind": "theorem",
+   "stacks": [
+    "09GR"
+   ]
+  },
   "IsAlgClosed.equivOfTranscendenceBasis": {
    "file": "Mathlib/FieldTheory/IsAlgClosed/Classification.lean",
    "module": "Mathlib.FieldTheory.IsAlgClosed.Classification",
@@ -25511,6 +26222,17 @@
    "start": 59,
    "kind": "def"
   },
+  "IsAlgClosed.exists_root": {
+   "file": "Mathlib/FieldTheory/IsAlgClosed/Basic.lean",
+   "module": "Mathlib.FieldTheory.IsAlgClosed.Basic",
+   "line": 78,
+   "end": 79,
+   "start": 74,
+   "kind": "theorem",
+   "stacks": [
+    "09GR"
+   ]
+  },
   "IsAlgClosed.isAlgClosure_of_transcendence_basis": {
    "file": "Mathlib/FieldTheory/IsAlgClosed/Classification.lean",
    "module": "Mathlib.FieldTheory.IsAlgClosed.Classification",
@@ -25518,6 +26240,36 @@
    "end": 55,
    "start": 51,
    "kind": "theorem"
+  },
+  "IsAlgClosed.lift": {
+   "file": "Mathlib/FieldTheory/IsAlgClosed/Basic.lean",
+   "module": "Mathlib.FieldTheory.IsAlgClosed.Basic",
+   "line": 365,
+   "end": 372,
+   "start": 362,
+   "kind": "def",
+   "stacks": [
+    "09GU"
+   ]
+  },
+  "IsAlgClosed.of_exists_root": {
+   "file": "Mathlib/FieldTheory/IsAlgClosed/Basic.lean",
+   "module": "Mathlib.FieldTheory.IsAlgClosed.Basic",
+   "line": 181,
+   "end": 195,
+   "start": 177,
+   "kind": "theorem",
+   "stacks": [
+    "09GR"
+   ]
+  },
+  "IsAlgClosed.perfectField": {
+   "file": "Mathlib/FieldTheory/IsAlgClosed/Basic.lean",
+   "module": "Mathlib.FieldTheory.IsAlgClosed.Basic",
+   "line": 388,
+   "end": 390,
+   "start": 388,
+   "kind": "instance"
   },
   "IsAlgClosed.ringEquiv_of_equiv_of_charZero": {
    "file": "Mathlib/FieldTheory/IsAlgClosed/Classification.lean",
@@ -25534,6 +26286,55 @@
    "end": 202,
    "start": 192,
    "kind": "theorem"
+  },
+  "IsAlgClosure": {
+   "file": "Mathlib/FieldTheory/IsAlgClosed/Basic.lean",
+   "module": "Mathlib.FieldTheory.IsAlgClosed.Basic",
+   "line": 279,
+   "end": 282,
+   "start": 277,
+   "kind": "class",
+   "stacks": [
+    "09GS"
+   ]
+  },
+  "IsAlgClosure.equiv": {
+   "file": "Mathlib/FieldTheory/IsAlgClosed/Basic.lean",
+   "module": "Mathlib.FieldTheory.IsAlgClosed.Basic",
+   "line": 420,
+   "end": 423,
+   "start": 418,
+   "kind": "def",
+   "stacks": [
+    "09GV"
+   ]
+  },
+  "IsAlgClosure.equivOfEquiv": {
+   "file": "Mathlib/FieldTheory/IsAlgClosed/Basic.lean",
+   "module": "Mathlib.FieldTheory.IsAlgClosed.Basic",
+   "line": 484,
+   "end": 485,
+   "start": 483,
+   "kind": "def"
+  },
+  "IsAlgClosure.of_splits": {
+   "file": "Mathlib/FieldTheory/IsAlgClosed/Basic.lean",
+   "module": "Mathlib.FieldTheory.IsAlgClosed.Basic",
+   "line": 303,
+   "end": 311,
+   "start": 303,
+   "kind": "theorem"
+  },
+  "IsAlgebraic": {
+   "file": "Mathlib/RingTheory/Algebraic/Defs.lean",
+   "module": "Mathlib.RingTheory.Algebraic.Defs",
+   "line": 48,
+   "end": 49,
+   "start": 45,
+   "kind": "def",
+   "stacks": [
+    "09GC"
+   ]
   },
   "IsAntichain": {
    "file": "Mathlib/Order/Antichain.lean",
@@ -27816,6 +28617,103 @@
    "start": 421,
    "kind": "theorem"
   },
+  "IsGalois": {
+   "file": "Mathlib/FieldTheory/Galois/Basic.lean",
+   "module": "Mathlib.FieldTheory.Galois.Basic",
+   "line": 54,
+   "end": 56,
+   "start": 51,
+   "kind": "class",
+   "stacks": [
+    "09I0"
+   ]
+  },
+  "IsGalois.card_fixingSubgroup_eq_finrank": {
+   "file": "Mathlib/FieldTheory/Galois/Basic.lean",
+   "module": "Mathlib.FieldTheory.Galois.Basic",
+   "line": 365,
+   "end": 367,
+   "start": 365,
+   "kind": "theorem"
+  },
+  "IsGalois.fixingSubgroup_normal_of_isGalois": {
+   "file": "Mathlib/FieldTheory/Galois/Basic.lean",
+   "module": "Mathlib.FieldTheory.Galois.Basic",
+   "line": 481,
+   "end": 484,
+   "start": 479,
+   "kind": "instance"
+  },
+  "IsGalois.intermediateFieldEquivSubgroup": {
+   "file": "Mathlib/FieldTheory/Galois/Basic.lean",
+   "module": "Mathlib.FieldTheory.Galois.Basic",
+   "line": 371,
+   "end": 380,
+   "start": 369,
+   "kind": "def",
+   "stacks": [
+    "09DW"
+   ]
+  },
+  "IsGalois.map_fixingSubgroup": {
+   "file": "Mathlib/FieldTheory/Galois/Basic.lean",
+   "module": "Mathlib.FieldTheory.Galois.Basic",
+   "line": 470,
+   "end": 477,
+   "start": 469,
+   "kind": "theorem"
+  },
+  "IsGalois.normalAutEquivQuotient": {
+   "file": "Mathlib/FieldTheory/Galois/Basic.lean",
+   "module": "Mathlib.FieldTheory.Galois.Basic",
+   "line": 457,
+   "end": 461,
+   "start": 455,
+   "kind": "def"
+  },
+  "IsGalois.of_fixedField_normal_subgroup": {
+   "file": "Mathlib/FieldTheory/Galois/Basic.lean",
+   "module": "Mathlib.FieldTheory.Galois.Basic",
+   "line": 447,
+   "end": 453,
+   "start": 446,
+   "kind": "instance"
+  },
+  "IsGalois.of_fixed_field": {
+   "file": "Mathlib/FieldTheory/Galois/Basic.lean",
+   "module": "Mathlib.FieldTheory.Galois.Basic",
+   "line": 91,
+   "end": 93,
+   "start": 88,
+   "kind": "instance",
+   "stacks": [
+    "09I3"
+   ]
+  },
+  "IsGalois.sup_right": {
+   "file": "Mathlib/FieldTheory/Galois/Basic.lean",
+   "module": "Mathlib.FieldTheory.Galois.Basic",
+   "line": 583,
+   "end": 595,
+   "start": 579,
+   "kind": "theorem"
+  },
+  "IsGalois.tfae": {
+   "file": "Mathlib/FieldTheory/Galois/Basic.lean",
+   "module": "Mathlib.FieldTheory.Galois.Basic",
+   "line": 566,
+   "end": 577,
+   "start": 565,
+   "kind": "theorem"
+  },
+  "IsGalois.tower_top_intermediateField": {
+   "file": "Mathlib/FieldTheory/Galois/Basic.lean",
+   "module": "Mathlib.FieldTheory.Galois.Basic",
+   "line": 156,
+   "end": 158,
+   "start": 155,
+   "kind": "instance"
+  },
   "IsGenericPoint": {
    "file": "Mathlib/Topology/Sober.lean",
    "module": "Mathlib.Topology.Sober",
@@ -28978,6 +29876,33 @@
    "start": 292,
    "kind": "class"
   },
+  "IsNormalClosure": {
+   "file": "Mathlib/FieldTheory/Normal/Closure.lean",
+   "module": "Mathlib.FieldTheory.Normal.Closure",
+   "line": 43,
+   "end": 45,
+   "start": 37,
+   "kind": "class",
+   "stacks": [
+    "0BMF"
+   ]
+  },
+  "IsNormalClosure.equiv": {
+   "file": "Mathlib/FieldTheory/Normal/Closure.lean",
+   "module": "Mathlib.FieldTheory.Normal.Closure",
+   "line": 133,
+   "end": 139,
+   "start": 132,
+   "kind": "def"
+  },
+  "IsNormalClosure.normal": {
+   "file": "Mathlib/FieldTheory/Normal/Closure.lean",
+   "module": "Mathlib.FieldTheory.Normal.Closure",
+   "line": 60,
+   "end": 62,
+   "start": 59,
+   "kind": "lemma"
+  },
   "IsNowhereDense": {
    "file": "Mathlib/Topology/GDelta/Basic.lean",
    "module": "Mathlib.Topology.GDelta.Basic",
@@ -29913,6 +30838,22 @@
    "start": 295,
    "kind": "theorem"
   },
+  "IsPurelyInseparable": {
+   "file": "Mathlib/FieldTheory/PurelyInseparable/Basic.lean",
+   "module": "Mathlib.FieldTheory.PurelyInseparable.Basic",
+   "line": 105,
+   "end": 107,
+   "start": 100,
+   "kind": "class"
+  },
+  "IsPurelyInseparable.finrank_eq_pow": {
+   "file": "Mathlib/FieldTheory/PurelyInseparable/Basic.lean",
+   "module": "Mathlib.FieldTheory.PurelyInseparable.Basic",
+   "line": 320,
+   "end": 342,
+   "start": 320,
+   "kind": "lemma"
+  },
   "IsQuasiSeparated": {
    "file": "Mathlib/Topology/QuasiSeparated.lean",
    "module": "Mathlib.Topology.QuasiSeparated",
@@ -30547,6 +31488,17 @@
    "end": 233,
    "start": 227,
    "kind": "theorem"
+  },
+  "IsSeparable": {
+   "file": "Mathlib/FieldTheory/Separable.lean",
+   "module": "Mathlib.FieldTheory.Separable",
+   "line": 548,
+   "end": 548,
+   "start": 542,
+   "kind": "def",
+   "stacks": [
+    "09H1"
+   ]
   },
   "IsSeparatedMap": {
    "file": "Mathlib/Topology/SeparatedMap.lean",
@@ -39326,6 +40278,14 @@
    "start": 238,
    "kind": "def"
   },
+  "Module.Basis.smulTower": {
+   "file": "Mathlib/RingTheory/AlgebraTower.lean",
+   "module": "Mathlib.RingTheory.AlgebraTower",
+   "line": 125,
+   "end": 131,
+   "start": 125,
+   "kind": "def"
+  },
   "Module.Basis.toOrthonormalBasis": {
    "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
@@ -39373,6 +40333,52 @@
    "end": 104,
    "start": 99,
    "kind": "lemma"
+  },
+  "Module.Finite.left": {
+   "file": "Mathlib/FieldTheory/Tower.lean",
+   "module": "Mathlib.FieldTheory.Tower",
+   "line": 46,
+   "end": 49,
+   "start": 40,
+   "kind": "theorem"
+  },
+  "Module.Finite.right": {
+   "file": "Mathlib/FieldTheory/Tower.lean",
+   "module": "Mathlib.FieldTheory.Tower",
+   "line": 54,
+   "end": 58,
+   "start": 53,
+   "kind": "theorem",
+   "stacks": [
+    "09G5"
+   ]
+  },
+  "Module.finrank": {
+   "file": "Mathlib/LinearAlgebra/Dimension/Finrank.lean",
+   "module": "Mathlib.LinearAlgebra.Dimension.Finrank",
+   "line": 61,
+   "end": 62,
+   "start": 48,
+   "kind": "def"
+  },
+  "Module.finrank_mul_finrank": {
+   "file": "Mathlib/LinearAlgebra/Dimension/Free.lean",
+   "module": "Mathlib.LinearAlgebra.Dimension.Free",
+   "line": 77,
+   "end": 80,
+   "start": 70,
+   "kind": "theorem"
+  },
+  "Module.rank": {
+   "file": "Mathlib/LinearAlgebra/Dimension/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.Dimension.Basic",
+   "line": 68,
+   "end": 69,
+   "start": 53,
+   "kind": "def",
+   "stacks": [
+    "09G3"
+   ]
   },
   "Monoid.le_minOrder_iff_forall_subgroup": {
    "file": "Mathlib/GroupTheory/Order/Min.lean",
@@ -41276,6 +42282,47 @@
    "end": 309,
    "start": 306,
    "kind": "class"
+  },
+  "Normal": {
+   "file": "Mathlib/FieldTheory/Normal/Defs.lean",
+   "module": "Mathlib.FieldTheory.Normal.Defs",
+   "line": 34,
+   "end": 35,
+   "start": 30,
+   "kind": "class",
+   "stacks": [
+    "09HM"
+   ]
+  },
+  "Normal.exists_isSplittingField": {
+   "file": "Mathlib/FieldTheory/Normal/Basic.lean",
+   "module": "Mathlib.FieldTheory.Normal.Basic",
+   "line": 38,
+   "end": 54,
+   "start": 38,
+   "kind": "theorem"
+  },
+  "Normal.of_isSplittingField": {
+   "file": "Mathlib/FieldTheory/Normal/Basic.lean",
+   "module": "Mathlib.FieldTheory.Normal.Basic",
+   "line": 65,
+   "end": 89,
+   "start": 64,
+   "kind": "theorem",
+   "stacks": [
+    "09HU"
+   ]
+  },
+  "Normal.tower_top_of_normal": {
+   "file": "Mathlib/FieldTheory/Normal/Defs.lean",
+   "module": "Mathlib.FieldTheory.Normal.Defs",
+   "line": 66,
+   "end": 71,
+   "start": 65,
+   "kind": "theorem",
+   "stacks": [
+    "09HN"
+   ]
   },
   "NormalSpace": {
    "file": "Mathlib/Topology/Separation/Regular.lean",
@@ -47302,6 +48349,46 @@
    "start": 217,
    "kind": "theorem"
   },
+  "PerfectField": {
+   "file": "Mathlib/FieldTheory/Perfect.lean",
+   "module": "Mathlib.FieldTheory.Perfect",
+   "line": 288,
+   "end": 290,
+   "start": 285,
+   "kind": "class"
+  },
+  "PerfectField.ofCharZero": {
+   "file": "Mathlib/FieldTheory/Perfect.lean",
+   "module": "Mathlib.FieldTheory.Perfect",
+   "line": 305,
+   "end": 305,
+   "start": 305,
+   "kind": "instance"
+  },
+  "PerfectField.toPerfectRing": {
+   "file": "Mathlib/FieldTheory/Perfect.lean",
+   "module": "Mathlib.FieldTheory.Perfect",
+   "line": 316,
+   "end": 324,
+   "start": 315,
+   "kind": "instance"
+  },
+  "PerfectRing.ofFiniteOfIsReduced": {
+   "file": "Mathlib/FieldTheory/Perfect.lean",
+   "module": "Mathlib.FieldTheory.Perfect",
+   "line": 100,
+   "end": 102,
+   "start": 100,
+   "kind": "instance"
+  },
+  "PerfectRing.toPerfectField": {
+   "file": "Mathlib/FieldTheory/Perfect.lean",
+   "module": "Mathlib.FieldTheory.Perfect",
+   "line": 292,
+   "end": 299,
+   "start": 292,
+   "kind": "lemma"
+  },
   "PerfectSpace": {
    "file": "Mathlib/Topology/Perfect.lean",
    "module": "Mathlib.Topology.Perfect",
@@ -48046,12 +49133,128 @@
    "start": 92,
    "kind": "def"
   },
+  "Polynomial.Gal": {
+   "file": "Mathlib/FieldTheory/PolynomialGaloisGroup.lean",
+   "module": "Mathlib.FieldTheory.PolynomialGaloisGroup",
+   "line": 54,
+   "end": 55,
+   "start": 53,
+   "kind": "def"
+  },
+  "Polynomial.Gal.card_of_separable": {
+   "file": "Mathlib/FieldTheory/PolynomialGaloisGroup.lean",
+   "module": "Mathlib.FieldTheory.PolynomialGaloisGroup",
+   "line": 363,
+   "end": 365,
+   "start": 361,
+   "kind": "theorem"
+  },
+  "Polynomial.Gal.galActionHom_injective": {
+   "file": "Mathlib/FieldTheory/PolynomialGaloisGroup.lean",
+   "module": "Mathlib.FieldTheory.PolynomialGaloisGroup",
+   "line": 212,
+   "end": 223,
+   "start": 211,
+   "kind": "theorem"
+  },
+  "Polynomial.Gal.galAction_isPretransitive": {
+   "file": "Mathlib/FieldTheory/PolynomialGaloisGroup.lean",
+   "module": "Mathlib.FieldTheory.PolynomialGaloisGroup",
+   "line": 179,
+   "end": 187,
+   "start": 179,
+   "kind": "lemma"
+  },
+  "Polynomial.IsSplittingField": {
+   "file": "Mathlib/FieldTheory/SplittingField/IsSplittingField.lean",
+   "module": "Mathlib.FieldTheory.SplittingField.IsSplittingField",
+   "line": 50,
+   "end": 52,
+   "start": 48,
+   "kind": "class",
+   "stacks": [
+    "09HV"
+   ]
+  },
+  "Polynomial.IsSplittingField.algEquiv": {
+   "file": "Mathlib/FieldTheory/SplittingField/Construction.lean",
+   "module": "Mathlib.FieldTheory.SplittingField.Construction",
+   "line": 305,
+   "end": 308,
+   "start": 304,
+   "kind": "def"
+  },
+  "Polynomial.Separable": {
+   "file": "Mathlib/FieldTheory/Separable.lean",
+   "module": "Mathlib.FieldTheory.Separable",
+   "line": 44,
+   "end": 45,
+   "start": 42,
+   "kind": "def",
+   "stacks": [
+    "09H1"
+   ]
+  },
+  "Polynomial.SplittingField": {
+   "file": "Mathlib/FieldTheory/SplittingField/Construction.lean",
+   "module": "Mathlib.FieldTheory.SplittingField.Construction",
+   "line": 213,
+   "end": 215,
+   "start": 211,
+   "kind": "def",
+   "stacks": [
+    "09HV"
+   ]
+  },
+  "Polynomial.exists_separable_of_irreducible": {
+   "file": "Mathlib/FieldTheory/Separable.lean",
+   "module": "Mathlib.FieldTheory.Separable",
+   "line": 354,
+   "end": 377,
+   "start": 354,
+   "kind": "theorem"
+  },
+  "Polynomial.irreducible_iff_dvd_X_pow_card_pow_sub_X_and_isCoprime'": {
+   "file": "Mathlib/FieldTheory/Finite/Extension.lean",
+   "module": "Mathlib.FieldTheory.Finite.Extension",
+   "line": 221,
+   "end": 232,
+   "start": 218,
+   "kind": "theorem"
+  },
   "Polynomial.isCoveringMapOn_eval": {
    "file": "Mathlib/Analysis/Complex/CoveringMap.lean",
    "module": "Mathlib.Analysis.Complex.CoveringMap",
    "line": 61,
    "end": 68,
    "start": 61,
+   "kind": "theorem"
+  },
+  "Polynomial.nodup_aroots_iff_of_splits": {
+   "file": "Mathlib/FieldTheory/Separable.lean",
+   "module": "Mathlib.FieldTheory.Separable",
+   "line": 463,
+   "end": 465,
+   "start": 460,
+   "kind": "theorem",
+   "stacks": [
+    "09H3"
+   ]
+  },
+  "Polynomial.separable_iff_derivative_ne_zero": {
+   "file": "Mathlib/FieldTheory/Separable.lean",
+   "module": "Mathlib.FieldTheory.Separable",
+   "line": 299,
+   "end": 308,
+   "start": 299,
+   "kind": "theorem"
+  },
+  "Polynomial.unique_separable_of_irreducible": {
+   "file": "Mathlib/FieldTheory/Separable.lean",
+   "module": "Mathlib.FieldTheory.Separable",
+   "line": 390,
+   "end": 409,
+   "start": 390,
    "kind": "theorem"
   },
   "PolynormableSpace": {
@@ -57000,6 +58203,17 @@
    "start": 663,
    "kind": "lemma"
   },
+  "Subalgebra.isField_of_algebraic": {
+   "file": "Mathlib/RingTheory/Algebraic/Basic.lean",
+   "module": "Mathlib.RingTheory.Algebraic.Basic",
+   "line": 677,
+   "end": 681,
+   "start": 675,
+   "kind": "theorem",
+   "stacks": [
+    "0BID"
+   ]
+  },
   "Subalgebra.isUnit_of_isUnit_val_of_eventually": {
    "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
    "module": "Mathlib.Analysis.Normed.Algebra.Spectrum",
@@ -63419,6 +64633,14 @@
    "start": 30,
    "kind": "instance"
   },
+  "Transcendental": {
+   "file": "Mathlib/RingTheory/Algebraic/Defs.lean",
+   "module": "Mathlib.RingTheory.Algebraic.Defs",
+   "line": 52,
+   "end": 53,
+   "start": 51,
+   "kind": "def"
+  },
   "Turing.FinTM2": {
    "file": "Mathlib/Computability/TuringMachine/Computable.lean",
    "module": "Mathlib.Computability.TuringMachine.Computable",
@@ -68204,6 +69426,41 @@
    "start": 1064,
    "kind": "lemma"
   },
+  "algebraicClosure": {
+   "file": "Mathlib/FieldTheory/AlgebraicClosure.lean",
+   "module": "Mathlib.FieldTheory.AlgebraicClosure",
+   "line": 38,
+   "end": 39,
+   "start": 30,
+   "kind": "def",
+   "stacks": [
+    "09GI"
+   ]
+  },
+  "algebraicClosure.algebraicClosure_eq_bot": {
+   "file": "Mathlib/FieldTheory/AlgebraicClosure.lean",
+   "module": "Mathlib.FieldTheory.AlgebraicClosure",
+   "line": 146,
+   "end": 149,
+   "start": 145,
+   "kind": "theorem"
+  },
+  "algebraicClosure.isAlgClosure": {
+   "file": "Mathlib/FieldTheory/AlgebraicClosure.lean",
+   "module": "Mathlib.FieldTheory.AlgebraicClosure",
+   "line": 182,
+   "end": 184,
+   "start": 180,
+   "kind": "instance"
+  },
+  "algebraicClosure.isAlgebraic": {
+   "file": "Mathlib/FieldTheory/AlgebraicClosure.lean",
+   "module": "Mathlib.FieldTheory.AlgebraicClosure",
+   "line": 107,
+   "end": 108,
+   "start": 106,
+   "kind": "instance"
+  },
   "antilipschitzWith_iff_le_mul_dist": {
    "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
    "module": "Mathlib.Topology.MetricSpace.Antilipschitz",
@@ -68963,6 +70220,21 @@
    "end": 207,
    "start": 203,
    "kind": "theorem"
+  },
+  "char_dvd_card_solutions_of_sum_lt": {
+   "file": "Mathlib/FieldTheory/ChevalleyWarning.lean",
+   "module": "Mathlib.FieldTheory.ChevalleyWarning",
+   "line": 109,
+   "end": 160,
+   "start": 104,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q720469",
+     "Chevalley–Warning theorem"
+    ]
+   ]
   },
   "closedAbsConvexHull": {
    "file": "Mathlib/Analysis/LocallyConvex/AbsConvex.lean",
@@ -71015,6 +72287,14 @@
    "end": 746,
    "start": 741,
    "kind": "lemma"
+  },
+  "eq_separableClosure": {
+   "file": "Mathlib/FieldTheory/PurelyInseparable/Basic.lean",
+   "module": "Mathlib.FieldTheory.PurelyInseparable.Basic",
+   "line": 519,
+   "end": 521,
+   "start": 517,
+   "kind": "theorem"
   },
   "eq_zero_or_locallyCompactSpace_of_support_subset_isCompact_of_group": {
    "file": "Mathlib/Topology/Algebra/Group/Pointwise.lean",
@@ -73465,6 +74745,14 @@
    "start": 335,
    "kind": "theorem"
   },
+  "isConjRoot_iff_exists_algEquiv": {
+   "file": "Mathlib/FieldTheory/Minpoly/IsConjRoot.lean",
+   "module": "Mathlib.FieldTheory.Minpoly.IsConjRoot",
+   "line": 197,
+   "end": 199,
+   "start": 192,
+   "kind": "theorem"
+  },
   "isConnected_connectedComponent": {
    "file": "Mathlib/Topology/Connected/Basic.lean",
    "module": "Mathlib.Topology.Connected.Basic",
@@ -73568,6 +74856,22 @@
    "end": 94,
    "start": 86,
    "kind": "theorem"
+  },
+  "isCyclic_of_injective_ringHom": {
+   "file": "Mathlib/RingTheory/IntegralDomain.lean",
+   "module": "Mathlib.RingTheory.IntegralDomain",
+   "line": 131,
+   "end": 136,
+   "start": 130,
+   "kind": "theorem"
+  },
+  "isCyclic_subgroup_units": {
+   "file": "Mathlib/RingTheory/IntegralDomain.lean",
+   "module": "Mathlib.RingTheory.IntegralDomain",
+   "line": 150,
+   "end": 152,
+   "start": 149,
+   "kind": "instance"
   },
   "isDenseEmbedding_pure": {
    "file": "Mathlib/Topology/Compactification/StoneCech.lean",
@@ -73987,6 +75291,14 @@
    "end": 271,
    "start": 268,
    "kind": "lemma"
+  },
+  "isNormalClosure_normalClosure": {
+   "file": "Mathlib/FieldTheory/Normal/Closure.lean",
+   "module": "Mathlib.FieldTheory.Normal.Closure",
+   "line": 143,
+   "end": 148,
+   "start": 143,
+   "kind": "instance"
   },
   "isNowhereDense_empty": {
    "file": "Mathlib/Topology/GDelta/Basic.lean",
@@ -74500,6 +75812,33 @@
    "start": 326,
    "kind": "theorem"
   },
+  "isPurelyInseparable_iff_finSepDegree_eq_one": {
+   "file": "Mathlib/FieldTheory/PurelyInseparable/Basic.lean",
+   "module": "Mathlib.FieldTheory.PurelyInseparable.Basic",
+   "line": 437,
+   "end": 440,
+   "start": 436,
+   "kind": "theorem"
+  },
+  "isPurelyInseparable_iff_minpoly_eq_X_pow_sub_C": {
+   "file": "Mathlib/FieldTheory/PurelyInseparable/Basic.lean",
+   "module": "Mathlib.FieldTheory.PurelyInseparable.Basic",
+   "line": 297,
+   "end": 300,
+   "start": 294,
+   "kind": "theorem"
+  },
+  "isPurelyInseparable_iff_pow_mem": {
+   "file": "Mathlib/FieldTheory/PurelyInseparable/Basic.lean",
+   "module": "Mathlib.FieldTheory.PurelyInseparable.Basic",
+   "line": 209,
+   "end": 220,
+   "start": 205,
+   "kind": "theorem",
+   "stacks": [
+    "09HE"
+   ]
+  },
   "isQuasiSeparated_iff_quasiSeparatedSpace": {
    "file": "Mathlib/Topology/QuasiSeparated.lean",
    "module": "Mathlib.Topology.QuasiSeparated",
@@ -74914,6 +76253,14 @@
    "end": 1062,
    "start": 1059,
    "kind": "lemma"
+  },
+  "le_algebraicClosure_iff": {
+   "file": "Mathlib/FieldTheory/AlgebraicClosure.lean",
+   "module": "Mathlib.FieldTheory.AlgebraicClosure",
+   "line": 136,
+   "end": 141,
+   "start": 134,
+   "kind": "theorem"
   },
   "le_compl_compl": {
    "file": "Mathlib/Order/Heyting/Basic.lean",
@@ -75434,6 +76781,14 @@
    "start": 129,
    "kind": "lemma"
   },
+  "mem_algebraicClosure_iff": {
+   "file": "Mathlib/FieldTheory/AlgebraicClosure.lean",
+   "module": "Mathlib.FieldTheory.AlgebraicClosure",
+   "line": 53,
+   "end": 54,
+   "start": 51,
+   "kind": "theorem"
+  },
   "mem_closure_iff": {
    "file": "Mathlib/Topology/Closure.lean",
    "module": "Mathlib.Topology.Closure",
@@ -75688,6 +77043,73 @@
    "line": 186,
    "end": 188,
    "start": 186,
+   "kind": "theorem"
+  },
+  "minpoly": {
+   "file": "Mathlib/FieldTheory/Minpoly/Basic.lean",
+   "module": "Mathlib.FieldTheory.Minpoly.Basic",
+   "line": 40,
+   "end": 43,
+   "start": 30,
+   "kind": "def",
+   "stacks": [
+    "09GM"
+   ]
+  },
+  "minpoly.algHom_eq": {
+   "file": "Mathlib/FieldTheory/Minpoly/Basic.lean",
+   "module": "Mathlib.FieldTheory.Minpoly.Basic",
+   "line": 70,
+   "end": 74,
+   "start": 70,
+   "kind": "theorem"
+  },
+  "minpoly.degree_dvd": {
+   "file": "Mathlib/FieldTheory/IntermediateField/Adjoin/Basic.lean",
+   "module": "Mathlib.FieldTheory.IntermediateField.Adjoin.Basic",
+   "line": 568,
+   "end": 572,
+   "start": 566,
+   "kind": "theorem"
+  },
+  "minpoly.dvd_iff": {
+   "file": "Mathlib/FieldTheory/Minpoly/Field.lean",
+   "module": "Mathlib.FieldTheory.Minpoly.Field",
+   "line": 82,
+   "end": 83,
+   "start": 82,
+   "kind": "lemma"
+  },
+  "minpoly.dvd_map_of_isScalarTower": {
+   "file": "Mathlib/FieldTheory/Minpoly/Field.lean",
+   "module": "Mathlib.FieldTheory.Minpoly.Field",
+   "line": 88,
+   "end": 92,
+   "start": 88,
+   "kind": "theorem"
+  },
+  "minpoly.eq_of_irreducible_of_monic": {
+   "file": "Mathlib/FieldTheory/Minpoly/Field.lean",
+   "module": "Mathlib.FieldTheory.Minpoly.Field",
+   "line": 138,
+   "end": 143,
+   "start": 138,
+   "kind": "theorem"
+  },
+  "minpoly.irreducible": {
+   "file": "Mathlib/FieldTheory/Minpoly/Basic.lean",
+   "module": "Mathlib.FieldTheory.Minpoly.Basic",
+   "line": 271,
+   "end": 280,
+   "start": 270,
+   "kind": "theorem"
+  },
+  "minpoly.natDegree_eq_one_iff": {
+   "file": "Mathlib/FieldTheory/Minpoly/Basic.lean",
+   "module": "Mathlib.FieldTheory.Minpoly.Basic",
+   "line": 222,
+   "end": 225,
+   "start": 222,
    "kind": "theorem"
   },
   "mulDissociated_empty": {
@@ -76171,6 +77593,17 @@
    "end": 589,
    "start": 585,
    "kind": "theorem"
+  },
+  "normalClosure.is_finiteDimensional": {
+   "file": "Mathlib/FieldTheory/Normal/Closure.lean",
+   "module": "Mathlib.FieldTheory.Normal.Closure",
+   "line": 176,
+   "end": 180,
+   "start": 175,
+   "kind": "instance",
+   "stacks": [
+    "0BMG"
+   ]
   },
   "normalSpace_iff_forall_isClosed_nhdsSet_inter_eq": {
    "file": "Mathlib/Topology/Separation/Regular.lean",
@@ -76923,6 +78356,17 @@
    "start": 298,
    "kind": "theorem"
   },
+  "rank_mul_rank": {
+   "file": "Mathlib/LinearAlgebra/Dimension/Free.lean",
+   "module": "Mathlib.LinearAlgebra.Dimension.Free",
+   "line": 65,
+   "end": 68,
+   "start": 57,
+   "kind": "theorem",
+   "stacks": [
+    "09G9"
+   ]
+  },
   "rationalCauSeqPkg": {
    "file": "Mathlib/Topology/UniformSpace/CompareReals.lean",
    "module": "Mathlib.Topology.UniformSpace.CompareReals",
@@ -77341,6 +78785,50 @@
    "end": 150,
    "start": 149,
    "kind": "theorem"
+  },
+  "separableClosure": {
+   "file": "Mathlib/FieldTheory/SeparableClosure.lean",
+   "module": "Mathlib.FieldTheory.SeparableClosure",
+   "line": 81,
+   "end": 86,
+   "start": 77,
+   "kind": "def",
+   "stacks": [
+    "09HC"
+   ]
+  },
+  "separableClosure.isGalois": {
+   "file": "Mathlib/FieldTheory/IsSepClosed.lean",
+   "module": "Mathlib.FieldTheory.IsSepClosed",
+   "line": 321,
+   "end": 325,
+   "start": 318,
+   "kind": "instance",
+   "stacks": [
+    "0EXK"
+   ]
+  },
+  "separableClosure.isPurelyInseparable": {
+   "file": "Mathlib/FieldTheory/PurelyInseparable/Basic.lean",
+   "module": "Mathlib.FieldTheory.PurelyInseparable.Basic",
+   "line": 479,
+   "end": 487,
+   "start": 476,
+   "kind": "instance",
+   "stacks": [
+    "030K"
+   ]
+  },
+  "separableClosure.isSeparable": {
+   "file": "Mathlib/FieldTheory/SeparableClosure.lean",
+   "module": "Mathlib.FieldTheory.SeparableClosure",
+   "line": 149,
+   "end": 150,
+   "start": 147,
+   "kind": "instance",
+   "stacks": [
+    "030K"
+   ]
   },
   "separatedNhds_iff_disjoint": {
    "file": "Mathlib/Topology/Separation/SeparatedNhds.lean",
