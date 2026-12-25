@@ -73,8 +73,8 @@ $\mathcal{F}f=\hat f$ for every $f\in L^1(\mathbb{R}^n)\cap L^2(\mathbb{R}^n)$. 
 $\langle\mathcal{F}f,\mathcal{F}g\rangle=\langle f,g\rangle$ for all
 $f,g\in L^2(\mathbb{R}^n)$. For $f\in L^2(\mathbb{R}^n)$ one also writes $\hat f$ for
 $\mathcal{F}f$. The inverse is given by $(\mathcal{F}^{-1}f)(x)=(\mathcal{F}f)(-x)$. The operator
-$\mathcal{F}$ maps the space $\mathcal{S}(\mathbb{R}^n)$ of rapidly decreasing smooth functions
-onto itself, and for $\theta\in\mathcal{S}(\mathbb{R}^n)$ and every $x\in\mathbb{R}^n$,
+$\mathcal{F}$ maps the space $\mathcal{S}(\mathbb{R}^n)$ of rapidly decreasing functions, the smooth functions
+all of whose partial derivatives remain bounded after multiplication by any polynomial, onto itself, and for $\theta\in\mathcal{S}(\mathbb{R}^n)$ and every $x\in\mathbb{R}^n$,
 $\theta(x)=(2\pi)^{-n/2}\int_{\mathbb{R}^n}e^{ix\cdot\eta}\hat\theta(\eta)\,d\eta$.
 :::
 
@@ -144,7 +144,9 @@ $$
 $$
 Hence $\int(H-u)\theta\,d\eta=0$ for every $\theta\in\mathcal{S}(\mathbb{R}^n)$, in particular for
 every smooth function $\theta$ with compact support. As $H-u$ is integrable on bounded sets,
-$H=u$ almost everywhere, and $H\in L^2(\mathbb{R}^n)$.
+the fundamental lemma of the calculus of variations
+({prf:ref}`lem-fundamental-lemma-calculus-variations`), applied to its real and imaginary parts,
+gives $H=u$ almost everywhere, and $H\in L^2(\mathbb{R}^n)$.
 :::
 
 (sec-stockwell-definition)=
@@ -221,8 +223,8 @@ with compact support, the functions $\theta_{b_k,\xi_k}$ vanish outside a common
 the $\xi_k$ are bounded away from $0$ and the $b_k$ are bounded, and they converge to
 $\theta_{b,\xi}$ uniformly, since $\theta$ is uniformly continuous; so they converge in
 $L^2(\mathbb{R})$. In general let $\varepsilon>0$, and choose a continuous $\theta$ with compact
-support and $\|\varphi-\theta\|\leq\varepsilon$, which exists because these functions are dense in
-$L^2(\mathbb{R})$. By {prf:ref}`def-stockwell-transform`, applied to the window
+support and $\|\varphi-\theta\|\leq\varepsilon$, which exists by
+{prf:ref}`lem-mollification`(4), applied to the real and imaginary parts of $\varphi$. By {prf:ref}`def-stockwell-transform`, applied to the window
 $\varphi-\theta$, $\|\varphi_{c,\zeta}-\theta_{c,\zeta}\|\leq(|\zeta|/2\pi)^{1/2}\varepsilon$ for all
 $(c,\zeta)$, so
 $$
@@ -550,12 +552,12 @@ $A_\xi=\operatorname{diag}(\xi_1,\ldots,\xi_n)$ it is the *non-isotropic* Stockw
 :label: thm-stockwell-multidimensional
 
 Let $\Omega$, $A$, and $\varphi$ be as in {prf:ref}`def-stockwell-multidimensional`, let
-$w\colon\Omega\to(0,\infty)$ be measurable, and for $\eta\in\mathbb{R}^n$ put
+$w\colon\Omega\to(0,\infty)$ be measurable, fix a Borel representative of $\hat\varphi$, and for $\eta\in\mathbb{R}^n$ put
 $$
 m(\eta)=\int_\Omega\bigl|\hat\varphi\bigl((A_\xi^{-1})^{\mathsf{T}}(\eta-\xi)\bigr)\bigr|^2
 w(\xi)\,d\xi\in[0,\infty].
 $$
-Then, for every $f\in L^2(\mathbb{R}^n)$, in $[0,\infty]$,
+Another representative of $\hat\varphi$ changes $m$ only on a null set. Then, for every $f\in L^2(\mathbb{R}^n)$, in $[0,\infty]$,
 $$
 \int_\Omega\int_{\mathbb{R}^n}|(S^A_\varphi f)(b,\xi)|^2\,db\,w(\xi)\,d\xi
 =\int_{\mathbb{R}^n}|\hat f(\eta)|^2\,m(\eta)\,d\eta .
@@ -653,5 +655,4 @@ makes it converge absolutely. In several variables that paper gives conditions o
 under which the inversion formula holds (Theorem 2.3 of {cite}`RibaWong2013`);
 {prf:ref}`thm-stockwell-multidimensional` states instead the condition on the function $m$, which is
 necessary and sufficient. The facts on the Fourier transform are in the book of Rudin
-(Chapter 7 of {cite}`Rudin1991`), and the density of the continuous functions with compact support is in that
-of Brezis (Theorem 4.12 of {cite}`Brezis2011`).
+(Chapter 7 of {cite}`Rudin1991`).
