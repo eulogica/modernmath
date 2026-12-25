@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 9630 | 586 | 0 | 10216 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 9644 | 654 | 0 | 10298 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -3282,7 +3282,10 @@ group.
 | `IsCoercive.continuousLinearEquivOfBilin` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/LaxMilgram.lean`, line 105 | `thm:lax-milgram` | Mathlib |  |
 | `IsCoercive.continuousLinearEquivOfBilin_apply` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/LaxMilgram.lean`, line 109 | `thm:lax-milgram` | Mathlib |  |
 | `IsCoercive.unique_continuousLinearEquivOfBilin` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/LaxMilgram.lean`, line 113 | `thm:lax-milgram` | Mathlib |  |
-| `IsCofinal` | Mathlib | def | `Mathlib/Order/Bounds/Defs.lean`, line 65 | `def:cofinality` | Mathlib |  |
+| `IsCofinal` | Mathlib | def | `Mathlib/Order/Bounds/Defs.lean`, line 65 | `def:cofinality`, `def:dense-set-conditions` | Mathlib |  |
+| `IsCofinal.mono` | Mathlib | theorem | `Mathlib/Order/Cofinal.lean`, line 57 | `prop:dense-sets-conditions` | Mathlib |  |
+| `IsCofinal.trans` | Mathlib | theorem | `Mathlib/Order/Cofinal.lean`, line 82 | `prop:dense-sets-conditions` | Mathlib |  |
+| `IsCofinal.univ` | Mathlib | theorem | `Mathlib/Order/Cofinal.lean`, line 68 | `prop:dense-sets-conditions` | Mathlib |  |
 | `IsCompact` | Mathlib | def | `Mathlib/Topology/Defs/Filter.lean`, line 294 | `def:compact-space` | Mathlib |  |
 | `IsCompact.binary_compact_cover` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 1059 | `prop:compact-decomposition` | Mathlib |  |
 | `IsCompact.closure` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 1035 | `prop:compact-sets-r1` | Mathlib |  |
@@ -3900,7 +3903,7 @@ group.
 | `IsUniformInducing.uniformContinuous` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 84 | `prop:uniform-embeddings` | Mathlib |  |
 | `IsUniformInducing.uniformContinuous_iff` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 87 | `prop:uniform-embeddings` | Mathlib |  |
 | `IsUniformInducing.uniformEquicontinuous_iff` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Equicontinuity.lean`, line 749 | `prop:equicontinuity` | Mathlib |  |
-| `IsUpperSet` | Mathlib | def | `Mathlib/Order/Defs/Unbundled.lean`, line 274 | `def:closed-order`, `def:set-family` | Mathlib |  |
+| `IsUpperSet` | Mathlib | def | `Mathlib/Order/Defs/Unbundled.lean`, line 274 | `def:closed-order`, `def:dense-set-conditions`, `def:set-family` | Mathlib |  |
 | `IsUpperSet.card_inter_le_finset` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/HarrisKleitman.lean`, line 98 | `thm:kleitman-correlation` | Mathlib |  |
 | `IsUpperSet.le_card_inter_finset` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/HarrisKleitman.lean`, line 115 | `thm:kleitman-correlation` | Mathlib |  |
 | `IsWellOrder` | Mathlib | class | `Mathlib/Order/RelClasses.lean`, line 272 | `def:well-order` | Mathlib |  |
@@ -5314,10 +5317,15 @@ group.
 | `Order.IsNormal.map_isSuccLimit` | Mathlib | theorem | `Mathlib/Order/IsNormal.lean`, line 74 | `prop:normal-function-basic` | Mathlib |  |
 | `Order.IsNormal.map_sSup` | Mathlib | theorem | `Mathlib/Order/IsNormal.lean`, line 147 | `prop:normal-function-basic` | Mathlib |  |
 | `Order.IsNormal.of_succ_lt` | Mathlib | theorem | `Mathlib/Order/IsNormal.lean`, line 210 | `prop:normal-function-basic` | Mathlib |  |
+| `Order.IsPFilter` | Mathlib | def | `Mathlib/Order/PFilter.lean`, line 50 | `def:generic-filter` | Mathlib |  |
+| `Order.IsPFilter.of_def` | Mathlib | theorem | `Mathlib/Order/PFilter.lean`, line 53 | `def:generic-filter` | Mathlib |  |
 | `Order.IsSuccLimit` | Mathlib | structure | `Mathlib/Order/SuccPred/Limit.lean`, line 80 | `def:ordinal`, `def:successor-cardinal` | Mathlib |  |
 | `Order.IsSuccPrelimit.sSup_Iio` | Mathlib | theorem | `Mathlib/Order/SuccPred/CompleteLinearOrder.lean`, line 81 | `prop:supremum-ordinals` | Mathlib |  |
-| `Order.PFilter` | Mathlib | structure | `Mathlib/Order/PFilter.lean`, line 44 | `def:lattice-filter` | Mathlib |  |
+| `Order.PFilter` | Mathlib | structure | `Mathlib/Order/PFilter.lean`, line 44 | `def:generic-filter`, `def:lattice-filter` | Mathlib |  |
 | `Order.PFilter.IsPrime` | Mathlib | class | `Mathlib/Order/PrimeIdeal.lean`, line 192 | `def:lattice-filter` | Mathlib |  |
+| `Order.PFilter.mem_principal` | Mathlib | theorem | `Mathlib/Order/PFilter.lean`, line 106 | `prop:filters-conditions` | Mathlib |  |
+| `Order.PFilter.principal` | Mathlib | def | `Mathlib/Order/PFilter.lean`, line 95 | `prop:filters-conditions` | Mathlib |  |
+| `Order.PFilter.principal_le_iff` | Mathlib | theorem | `Mathlib/Order/PFilter.lean`, line 103 | `prop:filters-conditions` | Mathlib |  |
 | `Order.PartialIso.exists_across` | Mathlib | theorem | `Mathlib/Order/CountableDenseLinearOrder.lean`, line 125 | `lem:one-point-extension-orders` | Mathlib |  |
 | `Order.aleph0_le_cof` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Cofinality/Basic.lean`, line 154 | `prop:cofinality-orders` | Mathlib |  |
 | `Order.cof` | Mathlib | def | `Mathlib/SetTheory/Cardinal/Cofinality/Basic.lean`, line 35 | `def:cofinality` | Mathlib |  |
@@ -5329,6 +5337,7 @@ group.
 | `Order.cof_le_cardinalMk` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Cofinality/Basic.lean`, line 58 | `prop:cofinality-orders` | Mathlib |  |
 | `Order.cof_lt_aleph0_iff` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Cofinality/Basic.lean`, line 140 | `prop:cofinality-orders` | Mathlib |  |
 | `Order.cof_ord_cof` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Cofinality/Ordinal.lean`, line 165 | `prop:cofinality-orders` | Mathlib |  |
+| `Order.cofinal_meets_idealOfCofinals` | Mathlib | theorem | `Mathlib/Order/Ideal.lean`, line 600 | `thm:rasiowa-sikorski` | Mathlib |  |
 | `Order.embedding_from_countable_to_dense` | Mathlib | theorem | `Mathlib/Order/CountableDenseLinearOrder.lean`, line 227 | `thm:countable-orders-embed-dense` | Mathlib |  |
 | `Order.enum` | Mathlib | def | `Mathlib/SetTheory/Cardinal/Cofinality/Enum.lean`, line 98 | `prop:club-enumeration` | Mathlib |  |
 | `Order.enum_anti` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Cofinality/Enum.lean`, line 119 | `prop:club-enumeration` | Mathlib |  |
@@ -5336,6 +5345,7 @@ group.
 | `Order.exists_between_finsets` | Mathlib | theorem | `Mathlib/Order/CountableDenseLinearOrder.lean`, line 45 | `lem:point-between-finite-sets` | Mathlib |  |
 | `Order.exists_dense_continuous_completion` | Mathlib | theorem | `Mathlib/Topology/Order/Completion.lean`, line 125 | `thm:order-completion` | Mathlib |  |
 | `Order.exists_orderEmbedding_insert` | Mathlib | lemma | `Mathlib/Order/CountableDenseLinearOrder.lean`, line 70 | `lem:one-point-extension-orders` | Mathlib |  |
+| `Order.idealOfCofinals` | Mathlib | def | `Mathlib/Order/Ideal.lean`, line 588 | `thm:rasiowa-sikorski` | Mathlib |  |
 | `Order.isNormal_enum_iff_dirSupClosed` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Cofinality/Enum.lean`, line 155 | `prop:club-enumeration` | Mathlib |  |
 | `Order.isNormal_enum_iff_isClub` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Cofinality/Club.lean`, line 256 | `prop:club-enumeration` | Mathlib |  |
 | `Order.isNormal_iff_dirSupClosed_range` | Mathlib | theorem | `Mathlib/Order/IsNormal.lean`, line 293 | `prop:enumerating-function`, `thm:normal-function-fixed-points` | Mathlib |  |
@@ -5344,6 +5354,7 @@ group.
 | `Order.isSuccPrelimit_iff_succ_lt` | Mathlib | theorem | `Mathlib/Order/SuccPred/Limit.lean`, line 405 | `prop:successor-ordinals` | Mathlib |  |
 | `Order.iso_of_countable_dense` | Mathlib | theorem | `Mathlib/Order/CountableDenseLinearOrder.lean`, line 246 | `thm:cantor-dense-orders` | Mathlib |  |
 | `Order.lt_succ_iff` | Mathlib | theorem | `Mathlib/Order/SuccPred/Basic.lean`, line 516 | `prop:successor-ordinals` | Mathlib |  |
+| `Order.mem_idealOfCofinals` | Mathlib | theorem | `Mathlib/Order/Ideal.lean`, line 596 | `thm:rasiowa-sikorski` | Mathlib |  |
 | `Order.succ` | Mathlib | def | `Mathlib/Order/SuccPred/Basic.lean`, line 138 | `def:successor-cardinal` | Mathlib |  |
 | `Order.succ_injective` | Mathlib | theorem | `Mathlib/Order/SuccPred/Basic.lean`, line 544 | `prop:successor-ordinals` | Mathlib |  |
 | `Order.succ_le_iff` | Mathlib | theorem | `Mathlib/Order/SuccPred/Basic.lean`, line 281 | `prop:successor-ordinals` | Mathlib |  |
@@ -6004,6 +6015,7 @@ group.
 | `Prefunctor.star` | Mathlib | def | `Mathlib/Combinatorics/Quiver/Covering.lean`, line 80 | `def:quiver-covering` | Mathlib |  |
 | `Prefunctor.symmetrify` | Mathlib | def | `Mathlib/Combinatorics/Quiver/Symmetric.lean`, line 205 | `prop:symmetrification` | Mathlib |  |
 | `PreirreducibleSpace` | Mathlib | class | `Mathlib/Topology/Irreducible.lean`, line 163 | `def:irreducible-space` | Mathlib |  |
+| `Preorder` | Mathlib | class | `Mathlib/Order/Defs/PartialOrder.lean`, line 43 | `def:forcing-notion` | Mathlib |  |
 | `Preorder.topology` | Mathlib | def | `Mathlib/Topology/Order/Basic.lean`, line 67 | `def:order-topology`, `def:order-topology-ordinals` | Mathlib |  |
 | `Preperfect` | Mathlib | def | `Mathlib/Topology/Perfect.lean`, line 77 | `def:preperfect` | Mathlib |  |
 | `Preperfect.open_inter` | Mathlib | theorem | `Mathlib/Topology/Perfect.lean`, line 114 | `prop:preperfect-basic` | Mathlib |  |
@@ -9592,6 +9604,7 @@ group.
 | `subset_interior_iff_mem_nhdsSet` | Mathlib | theorem | `Mathlib/Topology/NhdsSet.lean`, line 54 | `prop:interior` | Mathlib |  |
 | `subset_nhdsKer` | Mathlib | lemma | `Mathlib/Topology/NhdsKer.lean`, line 44 | `prop:neighbourhood-kernel` | Mathlib |  |
 | `subset_seqClosure` | Mathlib | theorem | `Mathlib/Topology/Sequences.lean`, line 79 | `prop:sequential-closure` | Mathlib |  |
+| `subset_upperClosure` | Mathlib | theorem | `Mathlib/Order/UpperLower/Closure.lean`, line 55 | `prop:dense-sets-conditions` | Mathlib |  |
 | `subtype_inseparable_iff` | Mathlib | theorem | `Mathlib/Topology/Inseparable.lean`, line 496 | `prop:specialisation-maps` | Mathlib |  |
 | `subtype_specializes_iff` | Mathlib | theorem | `Mathlib/Topology/Inseparable.lean`, line 182 | `prop:specialisation-maps` | Mathlib |  |
 | `succ_mul_catalan_eq_centralBinom` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Catalan/Basic.lean`, line 126 | `thm:catalan-binomial` | Mathlib |  |
@@ -9726,6 +9739,7 @@ group.
 | `unitary` | Mathlib | def | `Mathlib/Algebra/Star/Unitary.lean`, line 38 | `def:cstar-algebra`, `def:self-adjoint-operator`, `def:unitary-group-cstar` | Mathlib |  |
 | `upgradeStandardBorel` | Mathlib | def | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 101 | `def:standard-borel` | Mathlib |  |
 | `upperBounds_closure` | Mathlib | lemma | `Mathlib/Topology/Order/OrderClosed.lean`, line 143 | `prop:suprema-closure` | Mathlib |  |
+| `upperClosure` | Mathlib | def | `Mathlib/Order/UpperLower/Closure.lean`, line 37 | `def:dense-set-conditions` | Mathlib |  |
 | `upperHemicontinuousAt_iff_forall_isOpen` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 53 | `def:hemicontinuous` | Mathlib |  |
 | `upperHemicontinuousAt_singleton_iff` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 182 | `prop:hemicontinuity-criteria` | Mathlib |  |
 | `upperHemicontinuous_iff_isClosed_compl_preimage_Iic_compl` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 110 | `prop:hemicontinuity-criteria` | Mathlib |  |
@@ -9860,6 +9874,8 @@ group.
 | `MeasureTheory.eLpNorm_convolution_le_of_inv_add_inv_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Convolution/Young.lean`, line 404 | `prop:young-convolution` | Tau Ceti |  |
 | `MontelSpace.of_isClosedEmbedding` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/Montel.lean`, line 42 | `prop:heine-borel-permanence` | Tau Ceti |  |
 | `MontelSpace.pi` | Tau Ceti | instance | `TauCeti/Analysis/LocallyConvex/Montel.lean`, line 50 | `prop:heine-borel-permanence` | Tau Ceti |  |
+| `Order.PFilter.isCentered` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 221 | `prop:filters-conditions`, `prop:linked-centred` | Tau Ceti |  |
+| `Order.isPFilter_iff` | Tau Ceti | theorem | `TauCeti/Order/PFilter.lean`, line 31 | `def:generic-filter` | Tau Ceti |  |
 | `Path.index_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Fredholm/ContinuousFamily.lean`, line 93 | `cor:index-homotopy` | Tau Ceti |  |
 | `QuasiconvexOn.exists_isMinOn_of_isClosed` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/DirectMethod.lean`, line 138 | `cor:convex-minimum` | Tau Ceti |  |
 | `QuasiconvexOn.le_liminf_of_tendsto_weak` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakSpace/Liminf.lean`, line 84 | `thm:convex-weakly-lsc` | Tau Ceti |  |
@@ -9870,6 +9886,15 @@ group.
 | `SeminormFamily.frechetSeminorm` | Tau Ceti | def | `TauCeti/Analysis/LocallyConvex/SeminormMetric.lean`, line 62 | `thm:locally-convex-metrizable` | Tau Ceti |  |
 | `Set.Countable.exists_polishSpace_forall_isClopen` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/BooleanSubalgebra.lean`, line 60 | `thm:change-of-topology` | Tau Ceti |  |
 | `Set.HasC1GraphBoundary` | Tau Ceti | def | `TauCeti/Analysis/InnerProductSpace/Graph/Patch.lean`, line 398 | `def:boundary-class-ck` | Tau Ceti |  |
+| `Set.IsCentered` | Tau Ceti | def | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 96 | `def:linked-centred` | Tau Ceti |  |
+| `Set.IsCentered.image` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 166 | `prop:linked-centred` | Tau Ceti |  |
+| `Set.IsCentered.isLinked` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 119 | `prop:linked-centred` | Tau Ceti |  |
+| `Set.IsCentered.mono` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 115 | `prop:linked-centred` | Tau Ceti |  |
+| `Set.IsCentered.preimage` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 537 | `prop:forcing-dense-embeddings`, `prop:linked-centred` | Tau Ceti |  |
+| `Set.IsLinked` | Tau Ceti | def | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 91 | `def:linked-centred` | Tau Ceti |  |
+| `Set.IsLinked.image` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 160 | `prop:linked-centred` | Tau Ceti |  |
+| `Set.IsLinked.mono` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 111 | `prop:linked-centred` | Tau Ceti |  |
+| `Set.IsLinked.preimage` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 202 | `prop:linked-centred` | Tau Ceti |  |
 | `Set.IsLipschitzChart` | Tau Ceti | structure | `TauCeti/Analysis/Sobolev/LipschitzDomain/Basic.lean`, line 204 | `def:lipschitz-domain` | Tau Ceti |  |
 | `Set.IsLipschitzChart.exists_ball_subset_inter_ball` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/MeasureDensity.lean`, line 115 | `prop:lipschitz-domain-properties` | Tau Ceti |  |
 | `Set.IsLipschitzChart.image_frontier_inter_normalCylinder` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Basic.lean`, line 239 | `prop:lipschitz-domain-properties` | Tau Ceti |  |
@@ -9886,6 +9911,12 @@ group.
 | `Set.IsLipschitzDomain.finite_connectedComponents_of_isBounded` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/ConnectedComponents.lean`, line 146 | `prop:lipschitz-domain-properties` | Tau Ceti |  |
 | `Set.IsLipschitzDomain.frontier_closure` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Basic.lean`, line 515 | `prop:lipschitz-domain-properties` | Tau Ceti |  |
 | `Set.IsLipschitzDomain.interior_closure` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Basic.lean`, line 497 | `prop:lipschitz-domain-properties` | Tau Ceti |  |
+| `Set.Subsingleton.isDeltaSystem` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 108 | `prop:delta-system-basic` | Tau Ceti |  |
+| `Set.isCentered_empty` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 127 | `prop:linked-centred` | Tau Ceti |  |
+| `Set.isCentered_of_forall_le` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 148 | `prop:linked-centred` | Tau Ceti |  |
+| `Set.isCentered_singleton` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 152 | `prop:linked-centred` | Tau Ceti |  |
+| `Set.isCentered_upperClosure` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 198 | `prop:linked-centred` | Tau Ceti |  |
+| `Set.isLinked_upperClosure` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 194 | `prop:linked-centred` | Tau Ceti |  |
 | `Set.smul_vaughtTransform` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/VaughtTransform.lean`, line 232 | `prop:vaught-algebra` | Tau Ceti |  |
 | `Set.smul_vaughtTransform_univ` | Tau Ceti | theorem | `TauCeti/SetTheory/Descriptive/VaughtTransform.lean`, line 238 | `prop:vaught-invariant` | Tau Ceti |  |
 | `Set.vaughtTransform` | Tau Ceti | def | `TauCeti/SetTheory/Descriptive/VaughtTransform.lean`, line 103 | `def:vaught-transform` | Tau Ceti |  |
@@ -9923,6 +9954,44 @@ group.
 | `TauCeti.EvolutionSpace.value_ae_eq_toContinuousMap` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/EvolutionSpace/Basic.lean`, line 338 | `thm:energy-space` | Tau Ceti |  |
 | `TauCeti.Examples.AubinLions.not_exists_tendsto_eLpNorm_sin_mul_smul_sub` | Tau Ceti | theorem | `TauCeti/Examples/Analysis/Sobolev/AubinLions.lean`, line 194 | `ex:aubin-lions-hypotheses` | Tau Ceti |  |
 | `TauCeti.Examples.AubinLions.not_exists_tendsto_eLpNorm_value_translate_sub` | Tau Ceti | theorem | `TauCeti/Examples/Analysis/Sobolev/AubinLions.lean`, line 247 | `ex:aubin-lions-hypotheses` | Tau Ceti |  |
+| `TauCeti.Forcing.IsCCC` | Tau Ceti | def | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 252 | `def:forcing-chain-conditions` | Tau Ceti |  |
+| `TauCeti.Forcing.IsCCC.countable_of_pairwise` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 378 | `prop:chain-condition-families` | Tau Ceti |  |
+| `TauCeti.Forcing.IsCCC.of_isCoinitial_range` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 419 | `thm:chain-conditions-dense-embeddings` | Tau Ceti |  |
+| `TauCeti.Forcing.IsCCC.of_reflect_compatible` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 427 | `thm:chain-conditions-dense-embeddings` | Tau Ceti |  |
+| `TauCeti.Forcing.IsCountablyClosed` | Tau Ceti | def | `TauCeti/SetTheory/Forcing/Distributive.lean`, line 98 | `def:closed-distributive-forcing` | Tau Ceti |  |
+| `TauCeti.Forcing.IsCountablyClosed.isCountablyDistributive` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/Distributive.lean`, line 237 | `thm:closed-distributive` | Tau Ceti |  |
+| `TauCeti.Forcing.IsCountablyDistributive` | Tau Ceti | def | `TauCeti/SetTheory/Forcing/Distributive.lean`, line 103 | `def:closed-distributive-forcing` | Tau Ceti |  |
+| `TauCeti.Forcing.IsCountablyDistributive.of_isCoinitial_range` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/Distributive.lean`, line 313 | `thm:distributive-dense-embeddings` | Tau Ceti |  |
+| `TauCeti.Forcing.IsKnaster` | Tau Ceti | def | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 246 | `def:forcing-chain-conditions` | Tau Ceti |  |
+| `TauCeti.Forcing.IsKnaster.exists_not_countable_subset` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 359 | `prop:chain-condition-families` | Tau Ceti |  |
+| `TauCeti.Forcing.IsKnaster.isCCC` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 299 | `thm:chain-condition-hierarchy` | Tau Ceti |  |
+| `TauCeti.Forcing.IsKnaster.of_isCoinitial_range` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 432 | `thm:chain-conditions-dense-embeddings` | Tau Ceti |  |
+| `TauCeti.Forcing.IsKnaster.of_reflect_compatible` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 442 | `thm:chain-conditions-dense-embeddings` | Tau Ceti |  |
+| `TauCeti.Forcing.IsLtClosed` | Tau Ceti | def | `TauCeti/SetTheory/Forcing/Distributive.lean`, line 86 | `def:closed-distributive-forcing` | Tau Ceti |  |
+| `TauCeti.Forcing.IsLtClosed.isLtDistributive` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/Distributive.lean`, line 194 | `thm:closed-distributive` | Tau Ceti |  |
+| `TauCeti.Forcing.IsLtClosed.mono` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/Distributive.lean`, line 148 | `prop:closed-distributive-basic` | Tau Ceti |  |
+| `TauCeti.Forcing.IsLtDistributive` | Tau Ceti | def | `TauCeti/SetTheory/Forcing/Distributive.lean`, line 92 | `def:closed-distributive-forcing` | Tau Ceti |  |
+| `TauCeti.Forcing.IsLtDistributive.mono` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/Distributive.lean`, line 152 | `prop:closed-distributive-basic` | Tau Ceti |  |
+| `TauCeti.Forcing.IsLtDistributive.of_isCoinitial_range` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/Distributive.lean`, line 271 | `thm:distributive-dense-embeddings` | Tau Ceti |  |
+| `TauCeti.Forcing.IsSigmaCentered` | Tau Ceti | def | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 235 | `def:forcing-chain-conditions` | Tau Ceti |  |
+| `TauCeti.Forcing.IsSigmaCentered.isSigmaLinked` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 283 | `thm:chain-condition-hierarchy` | Tau Ceti |  |
+| `TauCeti.Forcing.IsSigmaCentered.of_isCoinitial_range` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 468 | `thm:chain-conditions-dense-embeddings` | Tau Ceti |  |
+| `TauCeti.Forcing.IsSigmaLinked` | Tau Ceti | def | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 240 | `def:forcing-chain-conditions` | Tau Ceti |  |
+| `TauCeti.Forcing.IsSigmaLinked.isKnaster` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 289 | `thm:chain-condition-hierarchy` | Tau Ceti |  |
+| `TauCeti.Forcing.IsSigmaLinked.of_isCoinitial_range` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 450 | `thm:chain-conditions-dense-embeddings` | Tau Ceti |  |
+| `TauCeti.Forcing.IsSigmaLinked.of_reflect_compatible` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 461 | `thm:chain-conditions-dense-embeddings` | Tau Ceti |  |
+| `TauCeti.Forcing.isCCC_iff_of_isCoinitial_range` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 501 | `thm:chain-conditions-dense-embeddings` | Tau Ceti |  |
+| `TauCeti.Forcing.isCountablyDistributive_iff_of_isCoinitial_range` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/Distributive.lean`, line 331 | `thm:distributive-dense-embeddings` | Tau Ceti |  |
+| `TauCeti.Forcing.isKnaster_iff_of_isCoinitial_range` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 508 | `thm:chain-conditions-dense-embeddings` | Tau Ceti |  |
+| `TauCeti.Forcing.isLtClosed_aleph_one_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/Distributive.lean`, line 206 | `prop:closed-distributive-basic` | Tau Ceti |  |
+| `TauCeti.Forcing.isLtDistributive_aleph_one_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/Distributive.lean`, line 221 | `prop:closed-distributive-basic` | Tau Ceti |  |
+| `TauCeti.Forcing.isLtDistributive_iff_of_isCoinitial_range` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/Distributive.lean`, line 303 | `thm:distributive-dense-embeddings` | Tau Ceti |  |
+| `TauCeti.Forcing.isLtDistributive_of_isCoinitial_of_isLtClosed` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/Distributive.lean`, line 346 | `cor:closed-dense-subset` | Tau Ceti |  |
+| `TauCeti.Forcing.isLtDistributive_subtype_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/Distributive.lean`, line 339 | `thm:distributive-dense-embeddings` | Tau Ceti |  |
+| `TauCeti.Forcing.isSigmaCentered_iff_of_isCoinitial_range` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 522 | `thm:chain-conditions-dense-embeddings` | Tau Ceti |  |
+| `TauCeti.Forcing.isSigmaCentered_of_countable` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 349 | `thm:chain-condition-hierarchy` | Tau Ceti |  |
+| `TauCeti.Forcing.isSigmaLinked_iff_of_isCoinitial_range` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/ChainCondition.lean`, line 515 | `thm:chain-conditions-dense-embeddings` | Tau Ceti |  |
+| `TauCeti.Forcing.not_isCountablyDistributive_orderDual_nat` | Tau Ceti | theorem | `TauCeti/SetTheory/Forcing/Distributive.lean`, line 245 | `ex:not-distributive` | Tau Ceti |  |
 | `TauCeti.FractionalSobolev` | Tau Ceti | abbrev | `TauCeti/Analysis/Sobolev/Fractional/Basic.lean`, line 287 | `def:fractional-sobolev-space` | Tau Ceti |  |
 | `TauCeti.FractionalSobolev.mem_range_toLp_iff` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Fractional/Basic.lean`, line 354 | `def:fractional-sobolev-space` | Tau Ceti |  |
 | `TauCeti.FractionalSobolev.norm_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Fractional/Basic.lean`, line 364 | `def:fractional-sobolev-space` | Tau Ceti |  |
@@ -9964,6 +10033,11 @@ group.
 | `TauCeti.HasWeakLineDerivOn.norm_le_setAverage_add_integral` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Interval.lean`, line 617 | `prop:vector-sobolev-interval` | Tau Ceti |  |
 | `TauCeti.HasWeakLineDerivOn.norm_sq_le_of_gelfandDual` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/GelfandTriple.lean`, line 411 | `thm:energy-space` | Tau Ceti |  |
 | `TauCeti.HasWeakLineDerivOn.norm_sub_le_rpow_mul_eLpNorm` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/Interval.lean`, line 592 | `prop:vector-sobolev-interval` | Tau Ceti |  |
+| `TauCeti.IsDeltaSystem` | Tau Ceti | def | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 78 | `def:delta-system` | Tau Ceti |  |
+| `TauCeti.IsDeltaSystem.apply_eq_apply_of_mem_inter` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 125 | `prop:delta-system-basic`, `thm:delta-system-agreement` | Tau Ceti |  |
+| `TauCeti.IsDeltaSystem.insert` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 120 | `prop:delta-system-basic` | Tau Ceti |  |
+| `TauCeti.IsDeltaSystem.mono` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 99 | `prop:delta-system-basic` | Tau Ceti |  |
+| `TauCeti.IsDeltaSystem.subset` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 94 | `prop:delta-system-basic` | Tau Ceti |  |
 | `TauCeti.MemBMO` | Tau Ceti | def | `TauCeti/MeasureTheory/Function/BoundedMeanOscillation.lean`, line 217 | `def:bounded-mean-oscillation` | Tau Ceti |  |
 | `TauCeti.PDE.IsWeakSolutionDirichlet` | Tau Ceti | def | `TauCeti/Analysis/PDE/DirichletProblem.lean`, line 272 | `def:weak-solution-dirichlet` | Tau Ceti |  |
 | `TauCeti.PDE.UniformlyEllipticOn` | Tau Ceti | def | `TauCeti/Analysis/PDE/Ellipticity/Basic.lean`, line 97 | `def:uniformly-elliptic` | Tau Ceti |  |
@@ -10246,6 +10320,11 @@ group.
 | `TauCeti.exists_firstOrder_mem_w1p0Submodule_and_trace_iteratedGradient_ae_eq_of_hasC11GraphBoundary` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/Regularity/Hessian/Dirichlet/Existence.lean`, line 429 | `cor:poisson-regularity` | Tau Ceti |  |
 | `TauCeti.exists_hasWeakLineDerivOn_and_norm_le_of_tendsto` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/WeakDeriv/WeakLimit.lean`, line 135 | `prop:sobolev-weak-limits` | Tau Ceti |  |
 | `TauCeti.exists_isChangeOfVariables_normalHalfSpace_of_contDiff` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Flattening.lean`, line 349 | `lem:smooth-boundary-flattening` | Tau Ceti |  |
+| `TauCeti.exists_isDeltaSystem` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 193 | `thm:delta-system-lemma` | Tau Ceti |  |
+| `TauCeti.exists_isDeltaSystem_forall_apply_eq` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 215 | `thm:delta-system-agreement` | Tau Ceti |  |
+| `TauCeti.exists_isDeltaSystem_forall_apply_eq_of_not_countable` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 234 | `thm:partial-functions-knaster` | Tau Ceti |  |
+| `TauCeti.exists_isDeltaSystem_of_encard_eq` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 166 | `thm:delta-system-fixed-size` | Tau Ceti |  |
+| `TauCeti.exists_isDeltaSystem_of_not_countable` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 204 | `lem:delta-system` | Tau Ceti |  |
 | `TauCeti.exists_isMinOn_of_isSeqClosed_of_isBounded_sublevel` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/MinimizingSequence.lean`, line 282 | `thm:minimising-sequences` | Tau Ceti |  |
 | `TauCeti.exists_isMinOn_of_weak_closed` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/DirectMethod.lean`, line 92 | `thm:direct-method` | Tau Ceti |  |
 | `TauCeti.exists_isMinOn_of_weak_closed_of_isBounded_sublevel` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/DirectMethod.lean`, line 73 | `thm:direct-method` | Tau Ceti |  |
@@ -10253,6 +10332,7 @@ group.
 | `TauCeti.exists_memSobolev_one_one_and_not_exists_wkp_value_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/NormEquivalence/ExponentOne.lean`, line 190 | `rem:bessel-potential-exponents` | Tau Ceti |  |
 | `TauCeti.exists_memSobolev_one_top_and_not_exists_wkp_value_eq` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/BesselPotential/NormEquivalence/Infinity.lean`, line 253 | `rem:bessel-potential-exponents` | Tau Ceti |  |
 | `TauCeti.exists_norm_le_hasWeakLineDerivOn_of_frequently_eLpNorm_inv_mul_sub_le` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/DifferenceQuotient.lean`, line 120 | `thm:difference-quotient-criterion` | Tau Ceti |  |
+| `TauCeti.exists_pairwiseDisjoint_of_forall_mk_lt` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 139 | `lem:disjoint-subfamily` | Tau Ceti |  |
 | `TauCeti.exists_subseq_forall_isBounded_tendsto_eLpNorm_restrictOfSubsetL_of_hasWeakLineDerivOn` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/AubinLions/WholeSpace.lean`, line 193 | `thm:aubin-lions-whole-space` | Tau Ceti |  |
 | `TauCeti.exists_subseq_tendsto_toWeakSpace_isMinOn_of_seqLowerSemicontinuousOn` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/MinimizingSequence.lean`, line 136 | `thm:minimising-sequences` | Tau Ceti |  |
 | `TauCeti.exists_tendsto_sum_smul_of_tendsto_weak` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/Mazur.lean`, line 97 | `cor:weak-convex-combinations`, `thm:mazur` | Tau Ceti |  |
@@ -10280,6 +10360,8 @@ group.
 | `TauCeti.isCompact_closure_of_comp_add_sub_of_unifTight` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Function/Lp/FrechetKolmogorov.lean`, line 350 | `thm:compactness-bochner-lp` | Tau Ceti |  |
 | `TauCeti.isCompact_toWeakSpace_minimizers_of_isBounded` | Tau Ceti | theorem | `TauCeti/Analysis/Variational/DirectMethod.lean`, line 104 | `thm:direct-method` | Tau Ceti |  |
 | `TauCeti.isConnected_roomsAndPassages` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/RoomsAndPassages.lean`, line 212 | `ex:rooms-and-passages` | Tau Ceti |  |
+| `TauCeti.isDeltaSystem_empty_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 114 | `prop:delta-system-basic` | Tau Ceti |  |
+| `TauCeti.isDeltaSystem_iff` | Tau Ceti | theorem | `TauCeti/SetTheory/Cardinal/DeltaSystem.lean`, line 84 | `def:delta-system` | Tau Ceti |  |
 | `TauCeti.isFredholm_iff_exists_isCompactOperator_comp_sub_one` | Tau Ceti | theorem | `TauCeti/Analysis/Fredholm/CompactPerturbation.lean`, line 268 | `thm:fredholm-characterisations` | Tau Ceti |  |
 | `TauCeti.isFredholm_iff_finite_ker_coker` | Tau Ceti | theorem | `TauCeti/Analysis/Fredholm/ClosedRange.lean`, line 134 | `def:fredholm-operator` | Tau Ceti |  |
 | `TauCeti.isFredholm_one_sub` | Tau Ceti | theorem | `TauCeti/Analysis/Fredholm/CompactPerturbation.lean`, line 111 | `prop:identity-minus-compact-index` | Tau Ceti |  |
