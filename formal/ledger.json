@@ -140321,6 +140321,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.normal_normalClosure_of_isAlgClosed",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/Normal/Closure.lean",
+  "kind": "instance",
+  "line": 145,
+  "labels": [
+   "thm:normal-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.normedBumpLp",
   "source": "tauceti",
   "file": "TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean",

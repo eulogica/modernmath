@@ -54,7 +54,7 @@ So these numbers are equal, and $G=\operatorname{Aut}_K(L)$.
 \end{proof}
 
 \begin{theorem}[Characterisations of Galois extensions]\label{thm:galois-characterisations}
-\uses{def:galois-extension, def:separable-polynomial}
+\uses{def:galois-extension, def:separable-polynomial, def:splitting-field}
 \source{\cite[Chapter~VI, Theorem~1.2]{Lang2002}; \cite[Tag~09I1]{StacksProject}}
 \begin{enumerate}
 \item Let $L/K$ be an algebraic extension, and let $G=\operatorname{Aut}_K(L)$. Then $L/K$ is Galois if and only if $L^G=K$.
@@ -156,7 +156,7 @@ where the second equation is (1) with $L$ and $F$ exchanged. Hence the map is su
 \end{proof}
 
 \begin{definition}[Galois group of a polynomial]\label{def:galois-group-polynomial}
-\uses{def:galois-extension, def:separable-polynomial, thm:galois-characterisations, thm:splitting-field}
+\uses{def:galois-extension, def:separable-polynomial, thm:galois-characterisations, thm:splitting-field, def:splitting-field}
 \origin{\cite[pp.~38--40, Proposition~I]{Galois1897}}
 \source{\cite[Chapter~VI, Section~2]{Lang2002}}
 Let $K$ be a field, let $f\in K[X]$ be a separable polynomial, and let $L$ be a splitting field of $f$ over $K$. The group $\operatorname{Gal}(L/K)$ is called the \emph{Galois group} of $f$ over $K$. By Theorem~\ref{thm:galois-characterisations}(2) $L/K$ is Galois, and by
@@ -164,7 +164,7 @@ Theorem~\ref{thm:splitting-field}(2) the group does not depend on the choice of 
 \end{definition}
 
 \begin{proposition}[Permutations of the roots]\label{prop:galois-group-roots}
-\uses{def:galois-group-polynomial}
+\uses{def:galois-group-polynomial, def:splitting-field, def:galois-extension}
 \source{\cite[Chapter~VI, Section~2]{Lang2002}}
 Let $K$ be a field, let $f\in K[X]$ be a separable polynomial of degree $n\geq1$, let $L$ be a splitting field of $f$ over $K$, and let $R$ be the set of the $n$ roots of $f$ in $L$.
 \begin{enumerate}

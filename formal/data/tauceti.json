@@ -5067,6 +5067,14 @@
    "start": 75,
    "kind": "theorem"
   },
+  "TauCeti.normal_normalClosure_of_isAlgClosed": {
+   "file": "TauCeti/FieldTheory/Normal/Closure.lean",
+   "module": "TauCeti.FieldTheory.Normal.Closure",
+   "line": 145,
+   "end": 148,
+   "start": 143,
+   "kind": "instance"
+  },
   "TauCeti.normedBumpLp": {
    "file": "TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean",
    "module": "TauCeti.MeasureTheory.Function.Lp.ApproximateIdentity.Basic",

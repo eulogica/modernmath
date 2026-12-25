@@ -38,7 +38,7 @@ A nonzero constant polynomial is separable, and every divisor of a separable pol
 the sense of this definition.
 
 \begin{proposition}[Properties of separable polynomials]\label{prop:separable-polynomials}
-\uses{def:separable-polynomial}
+\uses{def:separable-polynomial, def:splitting-field}
 \origin{\cite[\S~10, Theorems~3, 4, and~4a, pp.~214--215, and \S~13, pp.~231--232]{Steinitz1910}}
 \source{\cite[Chapter~V, Proposition~6.1]{Lang2002}; \cite[Tag~09H0]{StacksProject}}
 Let $K$ be a field, and let $f\in K[X]$ be a nonzero polynomial.
@@ -99,7 +99,7 @@ So a separable extension is algebraic. Let $E$ be an intermediate field of $L/K$
 Proposition~\ref{prop:minimal-polynomial}(4).
 
 \begin{theorem}[Perfect fields]\label{thm:perfect-fields}
-\uses{def:separable-extension}
+\uses{def:separable-extension, def:algebraically-closed}
 \origin{\cite[\S~11, Theorems~1 and~2, \S~12, Theorem~2, and \S~13, Theorem~4]{Steinitz1910}}
 \source{\cite[Chapter~V, Corollary~6.12]{Lang2002}}
 \begin{enumerate}
@@ -149,7 +149,7 @@ Theorem~\ref{thm:algebraic-closure-existence}. By Lemma~\ref{lem:homomorphism-co
 \end{definition}
 
 \begin{theorem}[Properties of the separable degree]\label{thm:separable-degree}
-\uses{def:separable-degree, def:separable-extension}
+\uses{def:separable-degree, def:separable-extension, def:splitting-field, def:minimal-polynomial}
 \source{\cite[Chapter~V, Theorems~4.1 and~4.3, and Corollary~6.2]{Lang2002}}
 Let $L/K$ be an algebraic extension.
 \begin{enumerate}
@@ -249,7 +249,7 @@ An algebraic extension $L/K$ is \emph{purely inseparable} if every element of $L
 \end{definition}
 
 \begin{theorem}[Characterisations of purely inseparable extensions]\label{thm:purely-inseparable}
-\uses{def:purely-inseparable, def:separable-degree}
+\uses{def:purely-inseparable, def:separable-degree, def:minimal-polynomial}
 \origin{\cite[\S~12, p.~229]{Steinitz1910} for (2) and (3)}
 \source{\cite[Chapter~V, Section~6, pp.~249--250]{Lang2002}; \cite[Tag~030K]{StacksProject} for (1) and (2); \cite[Tag~09HI]{StacksProject} for the degree}
 Let $L/K$ be an algebraic extension. If $K$ has characteristic $0$, then $L/K$ is purely inseparable if and only if $L=K$. If $K$ has characteristic $p$, then the following are equivalent.
@@ -279,7 +279,7 @@ Theorem~\ref{thm:separable-degree}(3).
 \begin{theorem}[Separable closure in an extension]\label{thm:separable-closure}
 \uses{def:purely-inseparable, def:separable-extension, def:separable-degree, def:normal-extension}
 \origin{\cite[\S~14, Theorem~1, p.~238]{Steinitz1910} for (1) and (2)}
-\source{\cite[Chapter~V, Proposition~6.6 and Corollary~6.8]{Lang2002}; \cite[Tag~030K]{StacksProject}}
+\source{\cite[Chapter~V, Proposition~6.6 and Corollary~6.8]{Lang2002}; \cite[Tag~030K]{StacksProject} for (1) and (2); \cite[Tag~09HJ]{StacksProject} for finite extensions in (3)}
 Let $L/K$ be an algebraic extension, and let $L_s$ be the set of all elements of $L$ that are separable over $K$.
 \begin{enumerate}
 \item The set $L_s$ is an intermediate field of $L/K$. The extension $L_s/K$ is separable, and $L/L_s$ is purely inseparable.
@@ -302,7 +302,7 @@ Theorem~\ref{thm:separable-generation} $L_s(a)/K$ is separable. So $a\in L_s$.
 \end{proof}
 
 \begin{example}[An extension without a primitive element]\label{ex:no-primitive-element}
-\uses{thm:intermediate-fields, thm:purely-inseparable, thm:tower-law, thm:simple-algebraic-extension, prop:minimal-polynomial}
+\uses{thm:intermediate-fields, thm:purely-inseparable, thm:tower-law, thm:simple-algebraic-extension, prop:minimal-polynomial, def:purely-inseparable}
 \origin{\cite[\S~11, Theorem~6, pp.~223--224]{Steinitz1910} for rational functions over any field of characteristic $p$}
 \source{\cite[Chapter~V, Exercise~24]{Lang2002}}
 Let $L=\mathbb{F}_p(s,t)$ be the field of rational functions in two indeterminates, and let $K=\mathbb{F}_p(s^p,t^p)$. For $x\in L$ we have $x^p\in K$, because $c^p=c$ for $c\in\mathbb{F}_p$. So $L/K$ is purely inseparable, and every element of $L$ has degree
