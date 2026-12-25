@@ -112,9 +112,9 @@ $S_n$, so does $\tau$, and the Leibniz formula for $A$ becomes the one for $A^{\
 1. The determinant is an alternating form of the $n$ columns of a matrix in $M_n(R)$, and also of its $n$ rows, and $\det 1_n=1$.
 1. Let $f\colon M^n\to N$ be an alternating map, let $u_1,\dots,u_n\in M$, let $A=(a_{ij})\in M_n(R)$, and let
    $v_j=\sum_{i=1}^na_{ij}u_i$ for $j=1,\dots,n$. Then
-$$
-  f(v_1,\dots,v_n)=\det(A)\,f(u_1,\dots,u_n).
-$$
+   $$
+   f(v_1,\dots,v_n)=\det(A)\,f(u_1,\dots,u_n).
+   $$
 1. Let $M$ be a module with a basis $b=(b_1,\dots,b_n)$. For $v_1,\dots,v_n\in M$ let $\det_b(v_1,\dots,v_n)$ be the determinant of the
    matrix whose $j$-th column consists of the coordinates of $v_j$ with respect to $b$. Then for every $y\in N$ there is exactly one
    alternating map $f\colon M^n\to N$ with $f(b_1,\dots,b_n)=y$, and $f(v_1,\dots,v_n)=\det_b(v_1,\dots,v_n)\,y$. In particular $\det$ is the only
@@ -164,9 +164,9 @@ Let $A\in M_n(R)$.
 1. If $\varphi\colon R\to S$ is a homomorphism of commutative rings and $\varphi(A)$ is the matrix with entries $\varphi(a_{ij})$, then
    $\det\varphi(A)=\varphi(\det A)$.
 1. If $B\in M_m(R)$, $C\in M_{m,n}(R)$, and $D\in M_{n,m}(R)$, then
-$$
-  \det\begin{pmatrix}B&C\\0&A\end{pmatrix}=\det(B)\det(A)=\det\begin{pmatrix}B&0\\D&A\end{pmatrix}.
-$$
+   $$
+   \det\begin{pmatrix}B&C\\0&A\end{pmatrix}=\det(B)\det(A)=\det\begin{pmatrix}B&0\\D&A\end{pmatrix}.
+   $$
 1. If $a_{ij}=0$ for all $i>j$, or if $a_{ij}=0$ for all $i<j$, then $\det A=a_{11}a_{22}\cdots a_{nn}$.
 :::
 

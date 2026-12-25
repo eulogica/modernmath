@@ -36,9 +36,9 @@ Let $M$ be a module over $R$. For a bilinear form $B$ on $M$ let $Q_B(x)=B(x,x)$
 
 1. The map $Q_B$ is a quadratic form with the polar form $(x,y)\mapsto B(x,y)+B(y,x)$.
 1. If $M$ has a basis $b_1,\dots,b_n$, then the quadratic forms on $M$ are the maps
-$$
-  Q(x_1b_1+\dots+x_nb_n)=\sum_{1\leq i\leq j\leq n}a_{ij}x_ix_j
-$$
+   $$
+   Q(x_1b_1+\dots+x_nb_n)=\sum_{1\leq i\leq j\leq n}a_{ij}x_ix_j
+   $$
    with $a_{ij}\in R$. The coefficients are determined by $Q$: $a_{ii}=Q(b_i)$, and $a_{ij}=P_Q(b_i,b_j)$ for $i<j$. Every quadratic form on
    $M$ is of the form $Q_B$ for some bilinear form $B$.
 1. If $2$ is invertible in $R$, then $B\mapsto Q_B$ is a bijection between the symmetric bilinear forms and the quadratic forms on $M$.
@@ -135,9 +135,9 @@ Let $Q$ be a quadratic form on a vector space $V$ over $K$ of finite dimension $
    the form $x_1^2+\dots+x_r^2$ on $K^n$, where $r$ is the rank of $Q$. Two quadratic forms on finite-dimensional vector spaces over $K$ are
    isometric if and only if the spaces have the same dimension and the forms have the same rank.
 1. Let $K$ be an ordered field in which every positive element is a square, for example $K=\mathbb{R}$. Then $Q$ is isometric to the form
-$$
-  x_1^2+\dots+x_p^2-x_{p+1}^2-\dots-x_{p+q}^2
-$$
+   $$
+   x_1^2+\dots+x_p^2-x_{p+1}^2-\dots-x_{p+q}^2
+   $$
    on $K^n$, where $p=p(Q)$ and $q=q(Q)$. Two quadratic forms on finite-dimensional vector spaces over $K$ are isometric if and only if the
    spaces have the same dimension and the forms have the same signature.
 1. Let $K=\mathbb{R}$, and let $G$ be the matrix of the bilinear form $\frac12P_Q$ with respect to a basis of $V$. Then $p(Q)$ is the
