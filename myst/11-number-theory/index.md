@@ -23,7 +23,15 @@ the [additive energy](#sec-additive-energy), [subset sums and dissociated sets](
 [sets of very small doubling](#sec-very-small-doubling). In the sub-area 11Exx Forms and linear algebraic groups they treat
 [sums of two and four squares](#sec-sums-of-squares). In the sub-area 11Fxx Discontinuous groups and automorphic forms they
 treat the [Bianchi groups](#sec-bianchi-groups), whose elements are given by matrices over the ring of integers of an imaginary
-quadratic field. Permanent tags assigned in this area begin with M.
+quadratic field.
+
+In the sub-area 11Rxx Algebraic number theory: global fields the pages treat number fields, that is, the finite extensions of the
+field of rational numbers. They begin with the
+[trace, the norm, and the discriminant](#sec-trace-norm-discriminant-field-extension) of a finite extension of fields. Then they treat the
+[ring of integers](#sec-ring-of-integers-number-field) of a number field with its integral bases, the
+[infinite places](#sec-infinite-places-number-field), the norm of an ideal and the finiteness of the
+[class number](#sec-class-number-number-field), and [Dirichlet's unit theorem](#sec-dirichlet-unit-theorem). Quadratic fields are the
+main examples. Permanent tags assigned in this area begin with M.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
@@ -31,7 +39,8 @@ the [tree of ModernMath](https://modernmath.com/msc/11-XX/) shows the area
 with its sub-areas and subjects. Two theorems on sums and progressions in the colour classes of the natural
 numbers, [Hindman's theorem](#sec-hindman-theorem) and [van der Waerden's theorem](#sec-hales-jewett-theorem), are treated in the
 area of combinatorics, and so is the [triangle removal lemma](#sec-triangle-removal-lemma), which is used for Roth's theorem. The Möbius inversion formula is a case
-of the inversion formula for [partially ordered sets](#sec-incidence-algebras). Pell equations are treated with the
+of the inversion formula for [partially ordered sets](#sec-incidence-algebras). Pell equations are treated with the units of
+[quadratic fields](#sec-dirichlet-unit-theorem), and a special case of them with the
 [Diophantine sets](#sec-diophantine-sets) in the area of mathematical logic.
 
 ```{toctree}
@@ -70,6 +79,10 @@ a short proof in 2012 (Remark 7.3.2 of {cite}`Zhao2023`). Tao carried many of th
 groups in 2008 {cite:p}`Tao2008`.
 
 Picard studied the group of the matrices of determinant one over the Gaussian integers in 1884 {cite:p}`Picard1884`. Bianchi determined a fundamental domain of it in 1891 {cite:p}`Bianchi1891`, and treated all imaginary quadratic fields in 1892 {cite:p}`Bianchi1892`.
+
+Dirichlet stated his theorem on units in 1846 (pp. 642–643 of the reprint of {cite}`Dirichlet1846`). In his *Geometrie der Zahlen* of
+1896 Minkowski used his theorem on convex bodies to prove that the discriminant of a number field of degree at least $2$ is never $1$ or $-1$,
+and he gave a new proof of the unit theorem (Sections 41 and 44, pp. 130 and 137–147 of {cite}`Minkowski1896`).
 
 % formalisation-note
 
