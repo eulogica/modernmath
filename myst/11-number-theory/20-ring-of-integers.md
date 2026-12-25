@@ -147,7 +147,7 @@ square $(P+N)^2$ modulo $4$, and the square of an integer is congruent to $0$ or
 :::{prf:theorem} Quadratic fields and their discriminants
 :label: thm-quadratic-fields
 
-1. The field $\mathbb{Q}(\sqrt m)$ is quadratic for every squarefree integer $m\neq1$. Every quadratic field is isomorphic to $\mathbb{Q}(\sqrt m)$ for exactly one such $m$. It is real if $m>0$ and imaginary if $m<0$.
+1. If $m\neq1$ is a squarefree integer, then $\mathbb{Q}(\sqrt m)$ is a quadratic field. Every quadratic field is isomorphic to $\mathbb{Q}(\sqrt m)$ for exactly one such $m$. It is real if $m>0$ and imaginary if $m<0$.
 1. Let $K=\mathbb{Q}(\sqrt m)$ with a squarefree integer $m\neq1$. If $m\equiv1$ modulo $4$, then $1,\tfrac12(1+\sqrt m)$ is an integral basis and $d_K=m$. If $m\equiv2$ or $m\equiv3$ modulo $4$, then $1,\sqrt m$ is an integral basis and $d_K=4m$.
 1. Let $K$ be a quadratic field with the discriminant $d$. Then $K=\mathbb{Q}(\sqrt d)$, and $1,\tfrac12(d+\sqrt d)$ is an integral basis. So two quadratic fields are isomorphic if and only if they have the same discriminant.
 1. An integer $d$ is the discriminant of a quadratic field if and only if $d\neq1$ and either $d$ is squarefree and $d\equiv1$ modulo $4$, or $d=4m$ with a squarefree integer $m$ such that $m\equiv2$ or $m\equiv3$ modulo $4$.
