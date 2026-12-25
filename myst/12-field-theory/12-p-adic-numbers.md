@@ -248,6 +248,11 @@ The isomorphism with the inverse limit is in Tau Ceti, in `TauCeti/NumberTheory/
 the Tau Ceti contributors, who also treat the groups $U_n$, in
 `TauCeti/NumberTheory/Padics/PrincipalUnits.lean` and
 `TauCeti/NumberTheory/Padics/CongruenceQuotients.lean`, and the cardinality of $\mathbb{Q}_p$, in
-`TauCeti/NumberTheory/Padics/Cardinality.lean`. The expansions as series of digits, the characterisation of
-the rational numbers among them, the description of $\mathbb{Z}_p$ as a quotient of $\mathbb{Z}[[X]]$, and
-{prf:ref}`prop-solutions-modulo-powers` were not found in Mathlib or Tau Ceti.
+`TauCeti/NumberTheory/Padics/Cardinality.lean`. The homomorphism in
+{prf:ref}`prop-p-adic-integers-power-series` is a case of the evaluation of power series in
+`TauCeti/RingTheory/PowerSeries/Evaluation.lean`, and
+{prf:ref}`prop-simultaneous-approximation-rational-numbers`(1) is a case of the strong approximation theorem
+for number fields in `TauCeti/NumberTheory/NumberField/Global/Approximation/Strong.lean`. The expansions as
+series of digits, the characterisation of the rational numbers among them, the kernel in
+{prf:ref}`prop-p-adic-integers-power-series`, and {prf:ref}`prop-solutions-modulo-powers` were not found
+in Mathlib or Tau Ceti.

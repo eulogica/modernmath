@@ -345,5 +345,8 @@ the ramification index in `TauCeti/RingTheory/Valuation/Ramification/Idx.lean`, 
 algebraic extensions in `TauCeti/RingTheory/Valuation/Integral/Prufer.lean` and
 `TauCeti/RingTheory/Valuation/AlgebraicExtension.lean`, and the conjugate extensions in
 `TauCeti/RingTheory/Valuation/Galois.lean` and `TauCeti/RingTheory/Valuation/InfiniteGalois.lean`.
-The inequality $ef\leq n$ for valuations of any rank, the residue field in {prf:ref}`thm-gauss-extension`(2), and
-the bijection in {prf:ref}`thm-algebraic-extensions-of-valuations`(3) were found in neither library.
+The valuation in {prf:ref}`thm-gauss-extension` is defined on the polynomials, for valuations of any rank, in
+`TauCeti/RingTheory/Polynomial/Gauss/Valuation/Basic.lean` and
+`TauCeti/RingTheory/Polynomial/Gauss/Valuation/Additive.lean`. The inequality $ef\leq n$ for valuations of
+any rank, the residue field in {prf:ref}`thm-gauss-extension`(2), and the bijection in
+{prf:ref}`thm-algebraic-extensions-of-valuations`(3) were found in neither library.

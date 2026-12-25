@@ -277,6 +277,14 @@ series in `Mathlib/RingTheory/LaurentSeries.lean` by Aaron Anderson, María Iné
 and Filippo A. E. Nuccio.
 
 The additive valuation of an absolute value is in Tau Ceti, in
-`TauCeti/RingTheory/Valuation/NormNormalization.lean` by the Tau Ceti contributors. The expansions in
-{prf:ref}`thm-uniformiser-expansions`, the product formula for rational functions, and the characterisation of the
-fields with only trivial valuations were not found in Mathlib or Tau Ceti.
+`TauCeti/RingTheory/Valuation/NormNormalization.lean` by the Tau Ceti contributors. The following files are
+by the same contributors. The product formula for function fields in one variable is in
+`TauCeti/FieldTheory/FunctionField/Divisor/ProductFormula.lean`, and the formula for rational functions is a
+case of it. The isomorphism of the residue fields of a field and its completion is in
+`TauCeti/Topology/Algebra/ValuativeRel/Completion.lean`, and the completeness of the valuation ring for the
+powers of a uniformiser is in `TauCeti/Topology/Algebra/Valued/NormedValued.lean`. That a field with only
+trivial valuations is an algebraic extension of a finite field follows from
+`TauCeti/RingTheory/Valuation/ZariskiRiemann.lean` and
+`TauCeti/RingTheory/Valuation/ValuationSubring.lean`. The expansions in
+{prf:ref}`thm-uniformiser-expansions`(1), and the statements on absolute values in
+{prf:ref}`prop-fields-with-only-trivial-valuations`, were not found in Mathlib or Tau Ceti.

@@ -432,9 +432,12 @@ by Kevin Buzzard, and the valuations of the field of rational functions in
 Généreux.
 
 Convex subgroups of the value group and the composition of valuations were not found in Mathlib, but they are in Tau
-Ceti, in files by the Tau Ceti contributors: `TauCeti/Algebra/Order/Group/ConvexSubgroup.lean`,
-`TauCeti/RingTheory/Valuation/Coarsen.lean`, and
-`TauCeti/RingTheory/Valuation/Composite/Basic.lean`. The classification of the valuation rings that contain
-a Dedekind domain follows from `TauCeti/RingTheory/Valuation/LocalizationAtCenter.lean`. The bijection
-between the convex subgroups and the prime ideals in {prf:ref}`thm-convex-subgroups-and-prime-ideals`(1) was found
-in neither library.
+Ceti, in `TauCeti/Algebra/Order/Group/ConvexSubgroup.lean` and
+`TauCeti/RingTheory/Valuation/Coarsen.lean` by Chris Birkbeck, and in
+`TauCeti/RingTheory/Valuation/Composite/Basic.lean` by the Tau Ceti contributors. The classification of the
+valuation rings that contain a Dedekind domain follows from
+`TauCeti/RingTheory/Valuation/LocalizationAtCenter.lean`, and the valuations of $k(X)$ that are trivial on
+$k$ are classified, with their residue fields, in
+`TauCeti/FieldTheory/FunctionField/Place/RatFunc/Basic.lean`. Both files are also by the Tau Ceti
+contributors. The bijection between the convex subgroups and the prime ideals in
+{prf:ref}`thm-convex-subgroups-and-prime-ideals`(1) was found in neither library.

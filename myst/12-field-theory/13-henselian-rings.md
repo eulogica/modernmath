@@ -368,15 +368,20 @@ Robert Y. Lewis. Henselian local rings, and rings that are Henselian at an ideal
 `Mathlib/RingTheory/Henselian.lean` by Johan Commelin. The extension of a complete absolute value to
 algebraic extensions is constructed by means of the spectral norm in
 `Mathlib/Analysis/Normed/Unbundled/SpectralNorm.lean` by María Inés de Frutos-Fernández, and Krasner's
-lemma for complete fields is in `Mathlib/Analysis/Normed/Field/Krasner.lean` by Jiedong Jiang.
+lemma for complete fields is in `Mathlib/Analysis/Normed/Field/Krasner.lean` by Jiedong Jiang. The limits in
+{prf:ref}`thm-roots-of-unity-p-adic`(3) are cases of the representatives of Teichmüller in
+`Mathlib/RingTheory/Teichmuller.lean` by Kenny Lau.
 
 More is in Tau Ceti, in files by the Tau Ceti contributors: the form of the lemma with $|f(a)|<|f'(a)|^2$ for
-Henselian discrete valuation rings in `TauCeti/RingTheory/DiscreteValuationRing/Hensel.lean`, the lifting of
+Henselian discrete valuation rings in `TauCeti/RingTheory/DiscreteValuationRing/Hensel.lean`, a similar form
+for adically complete rings in `TauCeti/RingTheory/AdicCompletion/Newton.lean`, the lifting of
 factorisations in `TauCeti/RingTheory/Henselian/Factorization.lean`, the uniqueness of the extension of a
 Henselian valuation in `TauCeti/RingTheory/Valuation/Henselian.lean`, the roots of unity in
 `TauCeti/RingTheory/Henselian/Teichmuller/Basic.lean` and
-`TauCeti/NumberTheory/Padics/UnitsDecomposition/Basic.lean`, and the classes modulo squares in
+`TauCeti/NumberTheory/Padics/UnitsDecomposition/Quotient.lean`, and the classes modulo squares in
 `TauCeti/NumberTheory/LocalField/PowerSubgroup/Basic.lean` and
-`TauCeti/NumberTheory/LocalField/QuadraticForm/PadicTwo.lean`. That a valuation with only one extension to
-every algebraic extension is Henselian, the general case of Krasner's lemma, and
-{prf:ref}`thm-automorphisms-of-p-adic-numbers` were not found in Mathlib or Tau Ceti.
+`TauCeti/NumberTheory/LocalField/QuadraticForm/PadicTwo.lean`. The first two parts of
+{prf:ref}`thm-automorphisms-of-p-adic-numbers` follow from `TauCeti/NumberTheory/Padics/RingHoms.lean`
+and `TauCeti/RingTheory/Valuation/ValuativeRel/Henselian.lean`. That a valuation with only one extension to
+every algebraic extension is Henselian, the general case of Krasner's lemma, and the third part of that theorem were
+not found in Mathlib or Tau Ceti.

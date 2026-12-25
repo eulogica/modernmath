@@ -1512,6 +1512,20 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AbsoluteValue.isEquiv_iff_isHomeomorph",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/AbsoluteValue/Equivalence.lean",
+  "kind": "theorem",
+  "line": 383,
+  "labels": [
+   "prop:absolute-values-and-valuations",
+   "thm:ostrowski-rational-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AbsoluteValue.uniformSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/UniformSpace/AbsoluteValue.lean",
@@ -58875,6 +58889,20 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsDiscreteValuationRing.idealOrderIsoENat",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/DiscreteValuationRing/Basic.lean",
+  "kind": "def",
+  "line": 510,
+  "labels": [
+   "thm:noetherian-valuation-rings",
+   "thm:structure-p-adic-integers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsDiscreteValuationRing.ideal_eq_span_pow_irreducible",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/DiscreteValuationRing/Basic.lean",
@@ -58920,7 +58948,8 @@
   "kind": "theorem",
   "line": 372,
   "labels": [
-   "thm:discrete-valuation-rings"
+   "thm:discrete-valuation-rings",
+   "thm:noetherian-valuation-rings"
   ],
   "sha256": null,
   "group": 2,
@@ -58933,7 +58962,8 @@
   "kind": "theorem",
   "line": 387,
   "labels": [
-   "thm:discrete-valuation-rings"
+   "thm:discrete-valuation-rings",
+   "thm:noetherian-valuation-rings"
   ],
   "sha256": null,
   "group": 2,
@@ -66168,6 +66198,19 @@
   "line": 173,
   "labels": [
    "prop:ultrametric-balls"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUltrametricDist.norm_tprod_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Group/Ultra.lean",
+  "kind": "lemma",
+  "line": 344,
+  "labels": [
+   "prop:non-archimedean-convergence"
   ],
   "sha256": null,
   "group": 2,
@@ -84736,7 +84779,8 @@
   "kind": "theorem",
   "line": 340,
   "labels": [
-   "thm:heine-borel"
+   "thm:heine-borel",
+   "thm:topology-of-p-adic-numbers"
   ],
   "sha256": null,
   "group": 2,
@@ -85559,6 +85603,19 @@
   "line": 611,
   "labels": [
    "thm:determinant-alternating-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.Basis.equivFunL",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Module/FiniteDimension.lean",
+  "kind": "def",
+  "line": 450,
+  "labels": [
+   "thm:extension-of-complete-absolute-values"
   ],
   "sha256": null,
   "group": 2,
@@ -99629,6 +99686,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Padic.norm_rat_le_one",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Padics/PadicNumbers.lean",
+  "kind": "theorem",
+  "line": 913,
+  "labels": [
+   "thm:structure-p-adic-integers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Padic.valuation",
   "source": "mathlib",
   "file": "Mathlib/NumberTheory/Padics/PadicNumbers.lean",
@@ -101448,6 +101518,32 @@
   "line": 106,
   "labels": [
    "def:perfect-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Perfection.mk_teichmuller",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Teichmuller.lean",
+  "kind": "theorem",
+  "line": 164,
+  "labels": [
+   "thm:roots-of-unity-p-adic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Perfection.teichmuller_sModEq",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Teichmuller.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "thm:roots-of-unity-p-adic"
   ],
   "sha256": null,
   "group": 2,
@@ -103768,6 +103864,19 @@
   "line": 81,
   "labels": [
    "thm:pentagonal-number-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PowerSeries.residueFieldOfPowerSeries",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/PowerSeries/Inverse.lean",
+  "kind": "def",
+  "line": 335,
+  "labels": [
+   "ex:laurent-series-fields"
   ],
   "sha256": null,
   "group": 2,
@@ -109300,6 +109409,32 @@
   "file": "Mathlib/NumberTheory/Padics/PadicNumbers.lean",
   "kind": "def",
   "line": 70,
+  "labels": [
+   "cor:valuations-of-rational-numbers-and-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Rat.padicValuation_le_one_iff",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Padics/PadicNumbers.lean",
+  "kind": "lemma",
+  "line": 136,
+  "labels": [
+   "cor:valuations-of-rational-numbers-and-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Rat.surjective_padicValuation",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/Padics/PadicNumbers.lean",
+  "kind": "theorem",
+  "line": 152,
   "labels": [
    "cor:valuations-of-rational-numbers-and-functions"
   ],
@@ -136991,11 +137126,37 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Valuation.HasExtension.algebraMap_residue_eq_residue_algebraMap",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Valuation/Extension.lean",
+  "kind": "lemma",
+  "line": 223,
+  "labels": [
+   "prop:extensions-and-domination"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Valuation.HasExtension.mapValueGroup₀",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Valuation/Extension.lean",
   "kind": "def",
   "line": 243,
+  "labels": [
+   "prop:extensions-and-domination"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Valuation.HasExtension.mapValueGroup₀_apply_restrict",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Valuation/Extension.lean",
+  "kind": "theorem",
+  "line": 283,
   "labels": [
    "prop:extensions-and-domination"
   ],
@@ -137043,13 +137204,13 @@
   "review": "Mathlib"
  },
  {
-  "decl": "Valuation.Integers.dvd_iff_le",
+  "decl": "Valuation.HasExtension.val_map_le_one_iff",
   "source": "mathlib",
-  "file": "Mathlib/RingTheory/Valuation/Integers.lean",
+  "file": "Mathlib/RingTheory/Valuation/Extension.lean",
   "kind": "theorem",
-  "line": 144,
+  "line": 88,
   "labels": [
-   "prop:ring-of-a-valuation"
+   "prop:extensions-and-domination"
   ],
   "sha256": null,
   "group": 2,
@@ -137102,6 +137263,32 @@
   "line": 842,
   "labels": [
    "thm:equivalent-valuations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Valuation.IsEquiv.orderMonoidIso_spec",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Valuation/Basic.lean",
+  "kind": "theorem",
+  "line": 866,
+  "labels": [
+   "thm:equivalent-valuations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Valuation.IsNontrivial",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Valuation/Basic.lean",
+  "kind": "class",
+  "line": 609,
+  "labels": [
+   "def:valuation"
   ],
   "sha256": null,
   "group": 2,
@@ -137260,20 +137447,8 @@
   "kind": "theorem",
   "line": 453,
   "labels": [
+   "prop:ring-of-a-valuation",
    "thm:equivalent-valuations"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
-  "decl": "Valuation.isNontrivial_iff_not_a_field",
-  "source": "mathlib",
-  "file": "Mathlib/Topology/Algebra/Valued/LocallyCompact.lean",
-  "kind": "theorem",
-  "line": 298,
-  "labels": [
-   "prop:ring-of-a-valuation"
   ],
   "sha256": null,
   "group": 2,
@@ -137372,6 +137547,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Valuation.valuationSubring_eq_top_iff",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Valuation/ValuationSubring.lean",
+  "kind": "theorem",
+  "line": 467,
+  "labels": [
+   "prop:ring-of-a-valuation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Valuation.valuationSubring_isDiscreteValuationRing",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Valuation/Discrete/Basic.lean",
@@ -137405,6 +137593,19 @@
   "line": 76,
   "labels": [
    "thm:valuation-of-a-valuation-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ValuationRing.iff_isInteger_or_isInteger",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Valuation/ValuationRing.lean",
+  "kind": "theorem",
+  "line": 347,
+  "labels": [
+   "def:valuation-ring"
   ],
   "sha256": null,
   "group": 2,
@@ -137528,6 +137729,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ValuationSubring.isMax_toLocalSubring",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Valuation/LocalSubring.lean",
+  "kind": "lemma",
+  "line": 78,
+  "labels": [
+   "prop:extensions-and-domination"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ValuationSubring.isRankOneDiscrete_valuation",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Valuation/Discrete/IsDiscreteValuationRing.lean",
@@ -137625,6 +137839,20 @@
   "kind": "def",
   "line": 380,
   "labels": [
+   "prop:rank-one-valuations",
+   "thm:overrings-of-a-valuation-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ValuationSubring.prime_idealOfLE",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Valuation/ValuationSubring.lean",
+  "kind": "instance",
+  "line": 292,
+  "labels": [
    "thm:overrings-of-a-valuation-ring"
   ],
   "sha256": null,
@@ -137639,6 +137867,20 @@
   "line": 478,
   "labels": [
    "thm:equivalent-valuations",
+   "thm:valuation-of-a-valuation-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ValuationSubring.valuation_le_iff",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Valuation/ValuationSubring.lean",
+  "kind": "theorem",
+  "line": 183,
+  "labels": [
+   "prop:ring-of-a-valuation",
    "thm:valuation-of-a-valuation-ring"
   ],
   "sha256": null,
@@ -137705,6 +137947,19 @@
   "line": 339,
   "labels": [
    "thm:compact-valuation-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Valued.locally_const",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Valued/ValuationTopology.lean",
+  "kind": "theorem",
+  "line": 181,
+  "labels": [
+   "prop:non-archimedean-convergence"
   ],
   "sha256": null,
   "group": 2,
@@ -150365,6 +150620,19 @@
   "line": 114,
   "labels": [
    "thm:pentagonal-number-theorem-analytic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "hasSum_geometric_of_norm_lt_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+  "kind": "theorem",
+  "line": 498,
+  "labels": [
+   "ex:p-adic-series"
   ],
   "sha256": null,
   "group": 2,
@@ -163836,6 +164104,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "tsum_geometric_of_norm_lt_one",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+  "kind": "theorem",
+  "line": 511,
+  "labels": [
+   "ex:p-adic-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "two_mul_natCast_pentagonal",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/Enumerative/Pentagonal/Basic.lean",
@@ -164831,6 +165112,72 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "AbsoluteValue.isNonarchimedean_iff_bddAbove_range_natCast",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/AbsoluteValue/Nonarchimedean.lean",
+  "kind": "theorem",
+  "line": 159,
+  "labels": [
+   "thm:absolute-values-rational-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AbsoluteValue.mem_toValuation_integer_iff",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Valuation/AbsoluteValue.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "prop:absolute-values-and-valuations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AbsoluteValue.nonarchRpow",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/AbsoluteValue/Nonarchimedean.lean",
+  "kind": "def",
+  "line": 243,
+  "labels": [
+   "thm:ostrowski-rational-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AbsoluteValue.rpow_add_le_of_le_one",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/AbsoluteValue/Rpow.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "thm:ostrowski-rational-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AbsoluteValue.toValuation",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Valuation/AbsoluteValue.lean",
+  "kind": "def",
+  "line": 90,
+  "labels": [
+   "prop:absolute-values-and-valuations",
+   "thm:absolute-values-rational-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "AbsolutelyContinuousOnInterval.tendsto_intervalIntegral_deriv_smul_of_tendstoUniformlyOn",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Contour/Curve/UniformApproximation.lean",
@@ -164968,6 +165315,19 @@
   "line": 49,
   "labels": [
    "thm:going-down"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Algebra.IsIntegral.of_forall_valuationSubring_eq_top",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Valuation/ZariskiRiemann.lean",
+  "kind": "theorem",
+  "line": 117,
+  "labels": [
+   "prop:fields-with-only-trivial-valuations"
   ],
   "sha256": null,
   "group": 2,
@@ -166752,6 +167112,19 @@
   "line": 102,
   "labels": [
    "prop:henselian-local-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Ideal.henselianRing_radical_iff",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Henselian/Ideal.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "thm:extension-of-complete-absolute-values"
   ],
   "sha256": null,
   "group": 2,
@@ -168835,6 +169208,20 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "NormedAlgebra.norm_pow_natDegree_minpoly_eq_norm_coeff_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Unbundled/SpectralNorm/Basic.lean",
+  "kind": "theorem",
+  "line": 471,
+  "labels": [
+   "prop:extensions-of-henselian-fields",
+   "thm:extension-of-complete-absolute-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Order.PFilter.isCentered",
   "source": "tauceti",
   "file": "TauCeti/SetTheory/Forcing/ChainCondition.lean",
@@ -168856,6 +169243,19 @@
   "line": 31,
   "labels": [
    "def:generic-filter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "PadicInt.appr_eq_iff_norm_sub_le",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Padics/RingHoms.lean",
+  "kind": "theorem",
+  "line": 499,
+  "labels": [
+   "thm:p-adic-expansions"
   ],
   "sha256": null,
   "group": 2,
@@ -168940,6 +169340,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "PadicInt.tendsto_appr",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Padics/RingHoms.lean",
+  "kind": "theorem",
+  "line": 518,
+  "labels": [
+   "thm:p-adic-expansions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "PadicInt.toInverseLimit_apply",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/Padics/InverseLimit.lean",
@@ -168960,6 +169373,19 @@
   "line": 93,
   "labels": [
    "cor:index-homotopy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Polynomial.addGaussValuation",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Polynomial/Gauss/Valuation/Additive.lean",
+  "kind": "def",
+  "line": 54,
+  "labels": [
+   "thm:gauss-extension"
   ],
   "sha256": null,
   "group": 2,
@@ -169021,6 +169447,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Polynomial.le_addGaussValuation_iff",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Polynomial/Gauss/Valuation/Additive.lean",
+  "kind": "theorem",
+  "line": 73,
+  "labels": [
+   "thm:gauss-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Polynomial.mem_normalizedFactors_X_pow_card_pow_sub_X_iff",
   "source": "tauceti",
   "file": "TauCeti/FieldTheory/Finite/Irreducible.lean",
@@ -169060,6 +169499,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Polynomial.norm_coeff_mul_pow_le_norm_coeff_zero_of_irreducible",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Normed/Unbundled/SpectralNorm/Irreducible.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "prop:extensions-of-henselian-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Polynomial.separable_X_pow_card_pow_sub_X",
   "source": "tauceti",
   "file": "TauCeti/FieldTheory/Finite/Polynomial.lean",
@@ -169080,6 +169532,32 @@
   "line": 71,
   "labels": [
    "thm:irreducible-polynomials-finite-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "PowerSeries.adicEval₂Hom",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/PowerSeries/Evaluation.lean",
+  "kind": "def",
+  "line": 355,
+  "labels": [
+   "prop:p-adic-integers-power-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "PowerSeries.adicEval₂Hom_X",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/PowerSeries/Evaluation.lean",
+  "kind": "theorem",
+  "line": 382,
+  "labels": [
+   "prop:p-adic-integers-power-series"
   ],
   "sha256": null,
   "group": 2,
@@ -169223,6 +169701,19 @@
   "line": 86,
   "labels": [
    "thm:convex-weakly-lsc"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Rat.AbsoluteValue.IsStandard.eq_of_isEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/AbsoluteValue/Equivalence.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "thm:ostrowski-rational-numbers"
   ],
   "sha256": null,
   "group": 2,
@@ -169412,6 +169903,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "RingHom.isEquiv_comap_valuation_iff_isNontrivial",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Valuation/ValuativeRel/Henselian.lean",
+  "kind": "theorem",
+  "line": 159,
+  "labels": [
+   "thm:automorphisms-of-p-adic-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "RingHom.isSubtractive_ker",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/Congruence/Subtractive.lean",
@@ -169432,6 +169936,19 @@
   "line": 41,
   "labels": [
    "lem:reduction-modulo-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "RingHom.valuation_map_le_one_of_valuation_le_one",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Valuation/ValuativeRel/Henselian.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "thm:automorphisms-of-p-adic-numbers"
   ],
   "sha256": null,
   "group": 2,
@@ -172021,6 +172538,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Subring.exists_le_valuationSubring_notMem_valuation_lt_one",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Valuation/LocalSubring.lean",
+  "kind": "theorem",
+  "line": 131,
+  "labels": [
+   "thm:integral-closure-valuation-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.AffineGroup",
   "source": "tauceti",
   "file": "TauCeti/GroupTheory/SpecificGroups/Affine/Basic.lean",
@@ -172889,6 +173419,19 @@
   "line": 121,
   "labels": [
    "ex:integral-extensions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Divisor.degree_principal",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/FunctionField/Divisor/ProductFormula.lean",
+  "kind": "theorem",
+  "line": 251,
+  "labels": [
+   "prop:product-formula"
   ],
   "sha256": null,
   "group": 2,
@@ -174028,6 +174571,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.GlobalNumberFields.exists_forall_algebraMap_mem_and_forall_norm_le_one",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/NumberField/Global/Approximation/Strong.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "prop:simultaneous-approximation-rational-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.GroupCompositionSeries",
   "source": "tauceti",
   "file": "TauCeti/GroupTheory/CompositionSeries/Basic.lean",
@@ -174942,6 +175498,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsAdicComplete.existsUnique_eval_eq_zero_of_dvd_pow",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/AdicCompletion/Newton.lean",
+  "kind": "theorem",
+  "line": 356,
+  "labels": [
+   "thm:hensel-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsAdicComplete.henselianLocalRing",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/Henselian/Basic.lean",
@@ -175073,6 +175642,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.IsFunctionField.ratFunc",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/FunctionField/Basic.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "prop:product-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.IsHolomorphicUnitDiscPerm",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Complex/Conformal/UnitDisc/Automorphism/Group.lean",
@@ -175171,6 +175753,32 @@
   "line": 190,
   "labels": [
    "thm:riemannian-isometry-curvature"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsLocalRing.unitFiltrationGradedSuccEquivMaximalIdealGraded",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/LocalRing/UnitFiltration.lean",
+  "kind": "def",
+  "line": 162,
+  "labels": [
+   "prop:p-adic-unit-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.IsLocalRing.unitFiltrationGradedSuccEquivMaximalIdealGraded_mk",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/LocalRing/UnitFiltration.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [
+   "prop:p-adic-unit-groups"
   ],
   "sha256": null,
   "group": 2,
@@ -178874,6 +179482,113 @@
   "line": 179,
   "labels": [
    "thm:squares-p-adic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Place.adicOfIrreducibleResidueFieldEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/FunctionField/Place/RatFunc/Basic.lean",
+  "kind": "def",
+  "line": 311,
+  "labels": [
+   "cor:valuations-of-rational-numbers-and-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Place.degree_adicOfIrreducible",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/FunctionField/Place/RatFunc/Basic.lean",
+  "kind": "theorem",
+  "line": 295,
+  "labels": [
+   "prop:product-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Place.degree_infty",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/FunctionField/Place/RatFunc/Basic.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "prop:product-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Place.finite_setOf_ord_adicOfIrreducible_ne_zero",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/FunctionField/Place/RatFunc/Support.lean",
+  "kind": "theorem",
+  "line": 44,
+  "labels": [
+   "prop:product-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Place.inftyResidueFieldEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/FunctionField/Place/RatFunc/Basic.lean",
+  "kind": "def",
+  "line": 230,
+  "labels": [
+   "cor:valuations-of-rational-numbers-and-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Place.ord_infty",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/FunctionField/Place/RatFunc/Basic.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "cor:valuations-of-rational-numbers-and-functions",
+   "prop:product-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Place.ratFuncEquivMonicIrreducible",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/FunctionField/Place/RatFunc/Basic.lean",
+  "kind": "def",
+  "line": 453,
+  "labels": [
+   "cor:valuations-of-rational-numbers-and-functions",
+   "prop:product-formula",
+   "thm:absolute-values-rational-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Place.valuation_adicOfIrreducible",
+  "source": "tauceti",
+  "file": "TauCeti/FieldTheory/FunctionField/Place/RatFunc/Basic.lean",
+  "kind": "theorem",
+  "line": 282,
+  "labels": [
+   "cor:valuations-of-rational-numbers-and-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -186302,11 +187017,37 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.closedAddSubgroupPadicIntSubmoduleOrderIso",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Padics/Module.lean",
+  "kind": "def",
+  "line": 155,
+  "labels": [
+   "thm:topology-of-p-adic-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.coarsenMapOfValueGroup",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/Valuation/Coarsen.lean",
   "kind": "def",
   "line": 71,
+  "labels": [
+   "thm:convex-subgroups-and-prime-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.coarsenMapOfValueGroup_le_iff",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Valuation/Coarsen.lean",
+  "kind": "theorem",
+  "line": 95,
   "labels": [
    "thm:convex-subgroups-and-prime-ideals"
   ],
@@ -187379,6 +188120,19 @@
   "line": 73,
   "labels": [
    "thm:direct-method"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_isSquare_mul_of_integerUnit_residue_not_isSquare",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/LocalField/SquareClass.lean",
+  "kind": "theorem",
+  "line": 238,
+  "labels": [
+   "thm:squares-p-adic"
   ],
   "sha256": null,
   "group": 2,
@@ -189199,19 +189953,6 @@
   "review": "Tau Ceti"
  },
  {
-  "decl": "TauCeti.isComplement'_rootsOfUnity_unitsPrincipal_one",
-  "source": "tauceti",
-  "file": "TauCeti/NumberTheory/Padics/UnitsDecomposition/Basic.lean",
-  "kind": "theorem",
-  "line": 60,
-  "labels": [
-   "thm:roots-of-unity-p-adic"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
   "decl": "TauCeti.isConnected_roomsAndPassages",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Examples/RoomsAndPassages.lean",
@@ -189677,6 +190418,32 @@
   "line": 557,
   "labels": [
    "ex:triangular-lie-algebras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isSquare_unitsMap_subtype_iff",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/LocalField/PowerSubgroup/Basic.lean",
+  "kind": "theorem",
+  "line": 198,
+  "labels": [
+   "thm:squares-p-adic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isSquare_zpow_mul_iff",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/LocalField/Squares.lean",
+  "kind": "theorem",
+  "line": 365,
+  "labels": [
+   "thm:squares-p-adic"
   ],
   "sha256": null,
   "group": 2,
@@ -190256,6 +191023,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.mem_range_powerSeries_of_dvd_sub",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/PowerSeries/Adic/Surjective.lean",
+  "kind": "theorem",
+  "line": 45,
+  "labels": [
+   "prop:p-adic-integers-power-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.mem_span_subgroupCharSum_one_iff",
   "source": "tauceti",
   "file": "TauCeti/Algebra/MonoidAlgebra/SubgroupCharSum.lean",
@@ -190783,19 +191563,6 @@
   "line": 609,
   "labels": [
    "ex:not-lipschitz-domains"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
-  "decl": "TauCeti.not_isOfFinOrder_of_mem_unitsPrincipal",
-  "source": "tauceti",
-  "file": "TauCeti/NumberTheory/Padics/PrincipalUnits.lean",
-  "kind": "theorem",
-  "line": 504,
-  "labels": [
-   "thm:roots-of-unity-p-adic"
   ],
   "sha256": null,
   "group": 2,
@@ -191963,6 +192730,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.tendsto_padic_natCast_factorial",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Padics/Factorial.lean",
+  "kind": "theorem",
+  "line": 73,
+  "labels": [
+   "ex:p-adic-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.tendsto_perronSolution_of_isBarrier",
   "source": "tauceti",
   "file": "TauCeti/Analysis/PDE/Perron/Barrier.lean",
@@ -192036,6 +192816,32 @@
   "line": 288,
   "labels": [
    "thm:rieffel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.torsion_padicIntUnits_of_ne_two",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Padics/UnitsDecomposition/Quotient.lean",
+  "kind": "theorem",
+  "line": 112,
+  "labels": [
+   "thm:roots-of-unity-p-adic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.torsion_padicIntUnits_two",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/Padics/UnitsDecomposition/Quotient.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "thm:roots-of-unity-p-adic"
   ],
   "sha256": null,
   "group": 2,
@@ -192179,7 +192985,8 @@
   "kind": "def",
   "line": 150,
   "labels": [
-   "prop:p-adic-unit-groups"
+   "prop:p-adic-unit-groups",
+   "thm:structure-p-adic-integers"
   ],
   "sha256": null,
   "group": 2,
@@ -192192,7 +192999,8 @@
   "kind": "theorem",
   "line": 187,
   "labels": [
-   "prop:p-adic-unit-groups"
+   "prop:p-adic-unit-groups",
+   "thm:structure-p-adic-integers"
   ],
   "sha256": null,
   "group": 2,
@@ -193174,6 +193982,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "UniformSpace.Completion.algebraMap_residueField_bijective",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Algebra/ValuativeRel/Completion.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "prop:completion-value-group-residue-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "UniformSpace.Completion.continuousSMul",
   "source": "tauceti",
   "file": "TauCeti/Topology/Algebra/UniformMulAction.lean",
@@ -193181,6 +194002,32 @@
   "line": 91,
   "labels": [
    "prop:module-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "UniformSpace.Completion.denseRange_algebraMap_integer",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Algebra/ValuativeRel/Completion.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "prop:completion-value-group-residue-field"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "UniformSpace.Completion.residueFieldRingEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Algebra/ValuativeRel/Completion.lean",
+  "kind": "def",
+  "line": 165,
+  "labels": [
+   "prop:completion-value-group-residue-field"
   ],
   "sha256": null,
   "group": 2,
@@ -193448,6 +194295,47 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Valuation.HasExtension.lift_rank_add_lift_trdeg_le",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Valuation/Abhyankar.lean",
+  "kind": "theorem",
+  "line": 266,
+  "labels": [
+   "thm:algebraic-extensions-of-valuations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Valuation.Integers.isAdicComplete_span_singleton",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Algebra/Valued/NormedValued.lean",
+  "kind": "theorem",
+  "line": 151,
+  "labels": [
+   "thm:extension-of-complete-absolute-values",
+   "thm:hensel-lemma",
+   "thm:uniformiser-expansions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Valuation.Integers.mem_radical_span_singleton_of_norm_lt_one",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Algebra/Valued/NormedValued.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "thm:extension-of-complete-absolute-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Valuation.coarsenByUnits",
   "source": "tauceti",
   "file": "TauCeti/RingTheory/Valuation/Coarsen.lean",
@@ -193468,6 +194356,32 @@
   "line": 125,
   "labels": [
    "thm:convex-subgroups-and-prime-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Valuation.gauss",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Polynomial/Gauss/Valuation/Basic.lean",
+  "kind": "def",
+  "line": 262,
+  "labels": [
+   "thm:gauss-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Valuation.gauss_comap_C",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Polynomial/Gauss/Valuation/Basic.lean",
+  "kind": "theorem",
+  "line": 277,
+  "labels": [
+   "thm:gauss-extension"
   ],
   "sha256": null,
   "group": 2,
@@ -193507,6 +194421,19 @@
   "line": 133,
   "labels": [
    "thm:ramification-residue-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Valuation.map_eq_one_of_pow_eq_one",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Valuation/Basic.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "prop:elementary-valuation-rules"
   ],
   "sha256": null,
   "group": 2,
@@ -193559,6 +194486,19 @@
   "line": 151,
   "labels": [
    "thm:ramification-residue-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Valuation.supp_gauss",
+  "source": "tauceti",
+  "file": "TauCeti/RingTheory/Polynomial/Gauss/Valuation/Basic.lean",
+  "kind": "theorem",
+  "line": 309,
+  "labels": [
+   "thm:gauss-extension"
   ],
   "sha256": null,
   "group": 2,
@@ -193677,6 +194617,7 @@
   "kind": "def",
   "line": 273,
   "labels": [
+   "cor:valuations-of-rational-numbers-and-functions",
    "prop:valuation-rings-over-dedekind-domain"
   ],
   "sha256": null,
@@ -193729,6 +194670,7 @@
   "kind": "theorem",
   "line": 349,
   "labels": [
+   "prop:fields-with-only-trivial-valuations",
    "thm:conjugate-extensions",
    "thm:extension-of-valuations"
   ],
@@ -193888,6 +194830,19 @@
   "line": 41,
   "labels": [
    "thm:algebraic-extensions-of-valuations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Valued.integer.isAdicComplete_maximalIdeal",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Algebra/Valued/NormedValued.lean",
+  "kind": "instance",
+  "line": 206,
+  "labels": [
+   "thm:uniformiser-expansions"
   ],
   "sha256": null,
   "group": 2,
