@@ -43,6 +43,9 @@ basis](#sec-schauder-bases),
 [unconditional bases and the James space](#sec-unconditional-bases),
 [the subspaces and complemented subspaces of $c_0$ and
 $\ell^p$](#sec-sequence-spaces-structure),
+[the sums of a family of normed spaces for an exponent $p$](#sec-sums-normed-spaces), with
+[the operators between them](#sec-operators-sums) and
+[the case of finitely many spaces](#sec-finite-products-lp-norms),
 and
 [Rosenthal's $\ell^1$ theorem, Tsirelson's space, and hereditarily indecomposable
 spaces](#sec-subspace-structure);
@@ -83,7 +86,8 @@ embeddings into [Lebesgue spaces](#sec-sobolev-inequalities) and into
 [spaces of functions with weak derivatives of higher order](#sec-sobolev-spaces-higher-order) with
 their [embeddings](#sec-sobolev-embeddings-higher-order), the
 [approximation of their elements by polynomials](#sec-polynomial-approximation-sobolev), their
-[difference quotients](#sec-difference-quotients), and the
+[difference quotients](#sec-difference-quotients), their
+[truncations](#sec-truncations-sobolev-functions), and the
 Sobolev spaces of fractional order, which are defined by
 [the differences of a function](#sec-fractional-sobolev-spaces) or by
 [its Fourier transform](#sec-bessel-potential-spaces). For functions with values in a Banach space it
@@ -112,11 +116,12 @@ of the set of points at which the range of the derivative contains a given vecto
 [commutative C\*-algebras and the functional calculus](#sec-commutative) and
 [positivity](#sec-positivity) to [ideals and quotients](#sec-ideals) and to
 [hereditary subalgebras, $\sigma$-unital algebras, and the comparison of
-projections and positive elements](#sec-hereditary-subalgebras). Four pages treat
+projections and positive elements](#sec-hereditary-subalgebras). Five pages treat
 [the unitary group](#sec-unitary-group-cstar),
 [projections and the extreme points of the unit ball](#sec-projections-extreme-points),
-[Hilbert C\*-modules](#sec-hilbert-cstar-modules), and
-[matrices over a C\*-algebra](#sec-matrices-over-cstar-algebras). The sub-area then treats [von Neumann algebras and the density theorems](#sec-von-neumann),
+[Hilbert C\*-modules](#sec-hilbert-cstar-modules),
+[matrices over a C\*-algebra](#sec-matrices-over-cstar-algebras), and
+[the products and direct sums of families of C\*-algebras](#sec-products-cstar-algebras). The sub-area then treats [von Neumann algebras and the density theorems](#sec-von-neumann),
 [irreducible representations](#sec-representations), and
 [states and the Gelfand–Naimark theorem](#sec-states). The theory of von Neumann algebras
 continues with [the spectral theorem and the Borel functional
