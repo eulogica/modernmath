@@ -277,7 +277,8 @@ def placement(layout, classes, primary):
     problems = []
     for folder, title, _ in layout.PARTS:
         area = f"{folder[:2]}-XX"
-        if area not in classes or classes[area]["text"] != title:
+        # The title in the list of the areas is plain text: K-theory for \(K\)-theory.
+        if area not in classes or MATHS.sub(lambda m: m.group(1)[2:-2], classes[area]["text"]) != title:
             problems.append(f"latex/tools/layout.py: {folder} should be named after an area of "
                             f"MSC2020, as {area} {classes.get(area, {}).get('text', '?')!r}")
     starts = dict(layout.strands())

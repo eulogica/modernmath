@@ -769,6 +769,46 @@
    "start": 182,
    "kind": "theorem"
   },
+  "Algebra.GrothendieckGroup": {
+   "file": "Mathlib/GroupTheory/MonoidLocalization/GrothendieckGroup.lean",
+   "module": "Mathlib.GroupTheory.MonoidLocalization.GrothendieckGroup",
+   "line": 36,
+   "end": 36,
+   "start": 33,
+   "kind": "abbrev"
+  },
+  "Algebra.GrothendieckGroup.lift": {
+   "file": "Mathlib/GroupTheory/MonoidLocalization/GrothendieckGroup.lean",
+   "module": "Mathlib.GroupTheory.MonoidLocalization.GrothendieckGroup",
+   "line": 81,
+   "end": 85,
+   "start": 76,
+   "kind": "def"
+  },
+  "Algebra.GrothendieckGroup.lift_apply": {
+   "file": "Mathlib/GroupTheory/MonoidLocalization/GrothendieckGroup.lean",
+   "module": "Mathlib.GroupTheory.MonoidLocalization.GrothendieckGroup",
+   "line": 88,
+   "end": 90,
+   "start": 87,
+   "kind": "lemma"
+  },
+  "Algebra.GrothendieckGroup.of": {
+   "file": "Mathlib/GroupTheory/MonoidLocalization/GrothendieckGroup.lean",
+   "module": "Mathlib.GroupTheory.MonoidLocalization.GrothendieckGroup",
+   "line": 47,
+   "end": 47,
+   "start": 40,
+   "kind": "abbrev"
+  },
+  "Algebra.GrothendieckGroup.of_injective": {
+   "file": "Mathlib/GroupTheory/MonoidLocalization/GrothendieckGroup.lean",
+   "module": "Mathlib.GroupTheory.MonoidLocalization.GrothendieckGroup",
+   "line": 50,
+   "end": 51,
+   "start": 49,
+   "kind": "lemma"
+  },
   "Algebra.HasGoingDown": {
    "file": "Mathlib/RingTheory/Ideal/GoingDown.lean",
    "module": "Mathlib.RingTheory.Ideal.GoingDown",
@@ -979,6 +1019,38 @@
    "end": 196,
    "start": 179,
    "kind": "instance"
+  },
+  "AlgebraicGeometry.Spec.structureSheaf": {
+   "file": "Mathlib/AlgebraicGeometry/StructureSheaf.lean",
+   "module": "Mathlib.AlgebraicGeometry.StructureSheaf",
+   "line": 884,
+   "end": 887,
+   "start": 881,
+   "kind": "def"
+  },
+  "AlgebraicGeometry.StructureSheaf.IsLocalization.to_basicOpen": {
+   "file": "Mathlib/AlgebraicGeometry/StructureSheaf.lean",
+   "module": "Mathlib.AlgebraicGeometry.StructureSheaf",
+   "line": 914,
+   "end": 916,
+   "start": 913,
+   "kind": "instance"
+  },
+  "AlgebraicGeometry.StructureSheaf.IsLocalization.to_stalk": {
+   "file": "Mathlib/AlgebraicGeometry/StructureSheaf.lean",
+   "module": "Mathlib.AlgebraicGeometry.StructureSheaf",
+   "line": 906,
+   "end": 908,
+   "start": 905,
+   "kind": "instance"
+  },
+  "AlgebraicGeometry.StructureSheaf.globalSectionsIso": {
+   "file": "Mathlib/AlgebraicGeometry/StructureSheaf.lean",
+   "module": "Mathlib.AlgebraicGeometry.StructureSheaf",
+   "line": 926,
+   "end": 927,
+   "start": 924,
+   "kind": "def"
   },
   "AlgebraicTopology.singularChainComplexFunctor": {
    "file": "Mathlib/AlgebraicTopology/SingularHomology/Basic.lean",
@@ -2201,6 +2273,22 @@
    "end": 118,
    "start": 90,
    "kind": "class"
+  },
+  "BooleanAlgebra.eq_iff_atom_le_iff": {
+   "file": "Mathlib/Order/Atoms.lean",
+   "module": "Mathlib.Order.Atoms",
+   "line": 422,
+   "end": 426,
+   "start": 422,
+   "kind": "theorem"
+  },
+  "BooleanAlgebra.le_iff_atom_le_imp": {
+   "file": "Mathlib/Order/Atoms.lean",
+   "module": "Mathlib.Order.Atoms",
+   "line": 411,
+   "end": 420,
+   "start": 411,
+   "kind": "theorem"
   },
   "BooleanAlgebra.ofRegular": {
    "file": "Mathlib/Order/Heyting/Regular.lean",
@@ -9680,6 +9768,30 @@
    "start": 145,
    "kind": "lemma"
   },
+  "ClosureOperator": {
+   "file": "Mathlib/Order/Closure.lean",
+   "module": "Mathlib.Order.Closure",
+   "line": 59,
+   "end": 69,
+   "start": 57,
+   "kind": "structure"
+  },
+  "ClosureOperator.Closeds": {
+   "file": "Mathlib/Order/Closure.lean",
+   "module": "Mathlib.Order.Closure",
+   "line": 142,
+   "end": 142,
+   "start": 141,
+   "kind": "abbrev"
+  },
+  "ClosureOperator.setOfPred_isClosed_eq_range_closure": {
+   "file": "Mathlib/Order/Closure.lean",
+   "module": "Mathlib.Order.Closure",
+   "line": 152,
+   "end": 153,
+   "start": 151,
+   "kind": "theorem"
+  },
   "ClusterPt": {
    "file": "Mathlib/Topology/Defs/Filter.lean",
    "module": "Mathlib.Topology.Defs.Filter",
@@ -12014,6 +12126,14 @@
    "line": 91,
    "end": 99,
    "start": 89,
+   "kind": "theorem"
+  },
+  "ContDiffAt.exists_forall_mem_closedBall_exists_eq_forall_mem_Ioo_hasDerivAt₀": {
+   "file": "Mathlib/Analysis/ODE/ExistUnique.lean",
+   "module": "Mathlib.Analysis.ODE.ExistUnique",
+   "line": 157,
+   "end": 163,
+   "start": 155,
    "kind": "theorem"
   },
   "ContDiffAt.implicitFunction": {
@@ -27747,6 +27867,30 @@
    "start": 172,
    "kind": "def"
   },
+  "GaloisCoinsertion": {
+   "file": "Mathlib/Order/GaloisConnection/Defs.lean",
+   "module": "Mathlib.Order.GaloisConnection.Defs",
+   "line": 221,
+   "end": 229,
+   "start": 217,
+   "kind": "structure"
+  },
+  "GaloisConnection": {
+   "file": "Mathlib/Order/GaloisConnection/Defs.lean",
+   "module": "Mathlib.Order.GaloisConnection.Defs",
+   "line": 43,
+   "end": 44,
+   "start": 39,
+   "kind": "def"
+  },
+  "GaloisConnection.closureOperator": {
+   "file": "Mathlib/Order/Closure.lean",
+   "module": "Mathlib.Order.Closure",
+   "line": 545,
+   "end": 547,
+   "start": 542,
+   "kind": "def"
+  },
   "GaloisConnection.cof_le": {
    "file": "Mathlib/SetTheory/Cardinal/Cofinality/Basic.lean",
    "module": "Mathlib.SetTheory.Cardinal.Cofinality.Basic",
@@ -27755,12 +27899,36 @@
    "start": 174,
    "kind": "theorem"
   },
+  "GaloisConnection.exists_eq_u": {
+   "file": "Mathlib/Order/GaloisConnection/Defs.lean",
+   "module": "Mathlib.Order.GaloisConnection.Defs",
+   "line": 119,
+   "end": 120,
+   "start": 117,
+   "kind": "theorem"
+  },
   "GaloisConnection.isLUB_l_image": {
    "file": "Mathlib/Order/GaloisConnection/Basic.lean",
    "module": "Mathlib.Order.GaloisConnection.Basic",
    "line": 73,
    "end": 75,
    "start": 72,
+   "kind": "theorem"
+  },
+  "GaloisConnection.le_u_l": {
+   "file": "Mathlib/Order/GaloisConnection/Defs.lean",
+   "module": "Mathlib.Order.GaloisConnection.Defs",
+   "line": 80,
+   "end": 81,
+   "start": 79,
+   "kind": "theorem"
+  },
+  "GaloisConnection.monotone_u": {
+   "file": "Mathlib/Order/GaloisConnection/Defs.lean",
+   "module": "Mathlib.Order.GaloisConnection.Defs",
+   "line": 84,
+   "end": 84,
+   "start": 83,
    "kind": "theorem"
   },
   "GaloisField": {
@@ -27777,6 +27945,38 @@
    "line": 116,
    "end": 120,
    "start": 116,
+   "kind": "theorem"
+  },
+  "GaloisInsertion": {
+   "file": "Mathlib/Order/GaloisConnection/Defs.lean",
+   "module": "Mathlib.Order.GaloisConnection.Defs",
+   "line": 207,
+   "end": 215,
+   "start": 204,
+   "kind": "structure"
+  },
+  "GaloisInsertion.l_surjective": {
+   "file": "Mathlib/Order/GaloisConnection/Defs.lean",
+   "module": "Mathlib.Order.GaloisConnection.Defs",
+   "line": 279,
+   "end": 280,
+   "start": 278,
+   "kind": "theorem"
+  },
+  "GaloisInsertion.l_u_eq": {
+   "file": "Mathlib/Order/GaloisConnection/Defs.lean",
+   "module": "Mathlib.Order.GaloisConnection.Defs",
+   "line": 265,
+   "end": 266,
+   "start": 264,
+   "kind": "theorem"
+  },
+  "GaloisInsertion.u_injective": {
+   "file": "Mathlib/Order/GaloisConnection/Defs.lean",
+   "module": "Mathlib.Order.GaloisConnection.Defs",
+   "line": 283,
+   "end": 284,
+   "start": 282,
    "kind": "theorem"
   },
   "GenLoop": {
@@ -32125,6 +32325,78 @@
    "start": 339,
    "kind": "def"
   },
+  "InformationTheory.IsPrefixFree": {
+   "file": "Mathlib/InformationTheory/Coding/PrefixFree.lean",
+   "module": "Mathlib.InformationTheory.Coding.PrefixFree",
+   "line": 39,
+   "end": 40,
+   "start": 37,
+   "kind": "def"
+  },
+  "InformationTheory.IsPrefixFree.finsetSum_one_div_card_pow_length_le_one": {
+   "file": "Mathlib/InformationTheory/Coding/Kraft.lean",
+   "module": "Mathlib.InformationTheory.Coding.Kraft",
+   "line": 43,
+   "end": 50,
+   "start": 42,
+   "kind": "theorem"
+  },
+  "InformationTheory.IsPrefixFree.isUniquelyDecodable": {
+   "file": "Mathlib/InformationTheory/Coding/PrefixFree.lean",
+   "module": "Mathlib.InformationTheory.Coding.PrefixFree",
+   "line": 53,
+   "end": 80,
+   "start": 52,
+   "kind": "theorem"
+  },
+  "InformationTheory.IsPrefixFree.isUniquelyDecodable_of_nontrivial": {
+   "file": "Mathlib/InformationTheory/Coding/PrefixFree.lean",
+   "module": "Mathlib.InformationTheory.Coding.PrefixFree",
+   "line": 83,
+   "end": 86,
+   "start": 82,
+   "kind": "theorem"
+  },
+  "InformationTheory.IsPrefixFree.summable_one_div_card_pow_length": {
+   "file": "Mathlib/InformationTheory/Coding/Kraft.lean",
+   "module": "Mathlib.InformationTheory.Coding.Kraft",
+   "line": 64,
+   "end": 67,
+   "start": 63,
+   "kind": "theorem"
+  },
+  "InformationTheory.IsPrefixFree.tsum_one_div_card_pow_length_le_one": {
+   "file": "Mathlib/InformationTheory/Coding/Kraft.lean",
+   "module": "Mathlib.InformationTheory.Coding.Kraft",
+   "line": 71,
+   "end": 75,
+   "start": 69,
+   "kind": "theorem"
+  },
+  "InformationTheory.IsUniquelyDecodable": {
+   "file": "Mathlib/InformationTheory/Coding/UniquelyDecodable.lean",
+   "module": "Mathlib.InformationTheory.Coding.UniquelyDecodable",
+   "line": 39,
+   "end": 42,
+   "start": 38,
+   "kind": "def"
+  },
+  "InformationTheory.IsUniquelyDecodable.epsilon_notMem": {
+   "file": "Mathlib/InformationTheory/Coding/UniquelyDecodable.lean",
+   "module": "Mathlib.InformationTheory.Coding.UniquelyDecodable",
+   "line": 52,
+   "end": 55,
+   "start": 48,
+   "kind": "lemma"
+  },
+  "InformationTheory.IsUniquelyDecodable.finsetSum_one_div_card_pow_length_le_one": {
+   "file": "Mathlib/InformationTheory/Coding/KraftMcMillan.lean",
+   "module": "Mathlib.InformationTheory.Coding.KraftMcMillan",
+   "line": 146,
+   "end": 163,
+   "start": 144,
+   "kind": "theorem"
+  },
   "InitialSeg": {
    "file": "Mathlib/Order/InitialSeg.lean",
    "module": "Mathlib.Order.InitialSeg",
@@ -33438,6 +33710,46 @@
    "end": 286,
    "start": 272,
    "kind": "theorem"
+  },
+  "IsAtom": {
+   "file": "Mathlib/Order/Atoms.lean",
+   "module": "Mathlib.Order.Atoms",
+   "line": 74,
+   "end": 75,
+   "start": 69,
+   "kind": "def"
+  },
+  "IsAtom.disjoint_of_ne": {
+   "file": "Mathlib/Order/Atoms.lean",
+   "module": "Mathlib.Order.Atoms",
+   "line": 244,
+   "end": 245,
+   "start": 243,
+   "kind": "lemma"
+  },
+  "IsAtom.inf_eq_bot_of_ne": {
+   "file": "Mathlib/Order/Atoms.lean",
+   "module": "Mathlib.Order.Atoms",
+   "line": 248,
+   "end": 249,
+   "start": 247,
+   "kind": "theorem"
+  },
+  "IsAtom.not_le_iff_disjoint": {
+   "file": "Mathlib/Order/Atoms.lean",
+   "module": "Mathlib.Order.Atoms",
+   "line": 240,
+   "end": 241,
+   "start": 239,
+   "kind": "lemma"
+  },
+  "IsAtomic": {
+   "file": "Mathlib/Order/Atoms.lean",
+   "module": "Mathlib.Order.Atoms",
+   "line": 261,
+   "end": 263,
+   "start": 259,
+   "kind": "class"
   },
   "IsBoundedBilinearMap.contDiff": {
    "file": "Mathlib/Analysis/Calculus/ContDiff/Basic.lean",
@@ -36398,6 +36710,30 @@
    "start": 414,
    "kind": "theorem"
   },
+  "IsIntegralCurve": {
+   "file": "Mathlib/Analysis/ODE/Basic.lean",
+   "module": "Mathlib.Analysis.ODE.Basic",
+   "line": 54,
+   "end": 55,
+   "start": 52,
+   "kind": "def"
+  },
+  "IsIntegralCurveAt": {
+   "file": "Mathlib/Analysis/ODE/Basic.lean",
+   "module": "Mathlib.Analysis.ODE.Basic",
+   "line": 49,
+   "end": 50,
+   "start": 47,
+   "kind": "def"
+  },
+  "IsIntegralCurveOn": {
+   "file": "Mathlib/Analysis/ODE/Basic.lean",
+   "module": "Mathlib.Analysis.ODE.Basic",
+   "line": 44,
+   "end": 45,
+   "start": 43,
+   "kind": "def"
+  },
   "IsIntegrallyClosed": {
    "file": "Mathlib/RingTheory/IntegralClosure/IntegrallyClosed.lean",
    "module": "Mathlib.RingTheory.IntegralClosure.IntegrallyClosed",
@@ -38432,6 +38768,37 @@
    "end": 74,
    "start": 70,
    "kind": "def"
+  },
+  "IsPicardLindelof.exists_eq_forall_mem_Icc_hasDerivWithinAt": {
+   "file": "Mathlib/Analysis/ODE/ExistUnique.lean",
+   "module": "Mathlib.Analysis.ODE.ExistUnique",
+   "line": 57,
+   "end": 68,
+   "start": 54,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q530152",
+     "Picard–Lindelöf theorem"
+    ]
+   ]
+  },
+  "IsPicardLindelof.exists_forall_mem_closedBall_eq_hasDerivWithinAt_lipschitzOnWith": {
+   "file": "Mathlib/Analysis/ODE/ExistUnique.lean",
+   "module": "Mathlib.Analysis.ODE.ExistUnique",
+   "line": 79,
+   "end": 110,
+   "start": 77,
+   "kind": "theorem"
+  },
+  "IsPicardLindelof.of_contDiffAt_one": {
+   "file": "Mathlib/Analysis/ODE/PicardLindelof.lean",
+   "module": "Mathlib.Analysis.ODE.PicardLindelof",
+   "line": 676,
+   "end": 709,
+   "start": 674,
+   "kind": "lemma"
   },
   "IsPoly": {
    "file": "Mathlib/NumberTheory/Dioph.lean",
@@ -44512,6 +44879,97 @@
    "start": 372,
    "kind": "theorem"
   },
+  "LinearRecurrence": {
+   "file": "Mathlib/Algebra/LinearRecurrence.lean",
+   "module": "Mathlib.Algebra.LinearRecurrence",
+   "line": 51,
+   "end": 55,
+   "start": 48,
+   "kind": "structure",
+   "wikidata": [
+    "Q364089"
+   ]
+  },
+  "LinearRecurrence.IsSolution": {
+   "file": "Mathlib/Algebra/LinearRecurrence.lean",
+   "module": "Mathlib.Algebra.LinearRecurrence",
+   "line": 68,
+   "end": 69,
+   "start": 66,
+   "kind": "def"
+  },
+  "LinearRecurrence.charPoly": {
+   "file": "Mathlib/Algebra/LinearRecurrence.lean",
+   "module": "Mathlib.Algebra.LinearRecurrence",
+   "line": 205,
+   "end": 206,
+   "start": 203,
+   "kind": "def"
+  },
+  "LinearRecurrence.eq_mk_of_is_sol_of_eq_init'": {
+   "file": "Mathlib/Algebra/LinearRecurrence.lean",
+   "module": "Mathlib.Algebra.LinearRecurrence",
+   "line": 110,
+   "end": 112,
+   "start": 107,
+   "kind": "theorem"
+  },
+  "LinearRecurrence.geom_sol_iff_root_charPoly": {
+   "file": "Mathlib/Algebra/LinearRecurrence.lean",
+   "module": "Mathlib.Algebra.LinearRecurrence",
+   "line": 225,
+   "end": 235,
+   "start": 223,
+   "kind": "theorem"
+  },
+  "LinearRecurrence.is_sol_mkSol": {
+   "file": "Mathlib/Algebra/LinearRecurrence.lean",
+   "module": "Mathlib.Algebra.LinearRecurrence",
+   "line": 82,
+   "end": 85,
+   "start": 81,
+   "kind": "theorem"
+  },
+  "LinearRecurrence.mkSol": {
+   "file": "Mathlib/Algebra/LinearRecurrence.lean",
+   "module": "Mathlib.Algebra.LinearRecurrence",
+   "line": 73,
+   "end": 79,
+   "start": 71,
+   "kind": "def"
+  },
+  "LinearRecurrence.mkSol_eq_init": {
+   "file": "Mathlib/Algebra/LinearRecurrence.lean",
+   "module": "Mathlib.Algebra.LinearRecurrence",
+   "line": 88,
+   "end": 91,
+   "start": 87,
+   "kind": "theorem"
+  },
+  "LinearRecurrence.solSpace": {
+   "file": "Mathlib/Algebra/LinearRecurrence.lean",
+   "module": "Mathlib.Algebra.LinearRecurrence",
+   "line": 115,
+   "end": 119,
+   "start": 114,
+   "kind": "def"
+  },
+  "LinearRecurrence.solSpace_rank": {
+   "file": "Mathlib/Algebra/LinearRecurrence.lean",
+   "module": "Mathlib.Algebra.LinearRecurrence",
+   "line": 194,
+   "end": 195,
+   "start": 193,
+   "kind": "theorem"
+  },
+  "LinearRecurrence.toInit": {
+   "file": "Mathlib/Algebra/LinearRecurrence.lean",
+   "module": "Mathlib.Algebra.LinearRecurrence",
+   "line": 128,
+   "end": 138,
+   "start": 126,
+   "kind": "def"
+  },
   "LipschitzOnWith": {
    "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
    "module": "Mathlib.Topology.EMetricSpace.Lipschitz",
@@ -45290,6 +45748,22 @@
    "end": 87,
    "start": 84,
    "kind": "abbrev"
+  },
+  "LowerAdjoint": {
+   "file": "Mathlib/Order/Closure.lean",
+   "module": "Mathlib.Order.Closure",
+   "line": 328,
+   "end": 332,
+   "start": 325,
+   "kind": "structure"
+  },
+  "LowerAdjoint.closureOperator": {
+   "file": "Mathlib/Order/Closure.lean",
+   "module": "Mathlib.Order.Closure",
+   "line": 381,
+   "end": 385,
+   "start": 378,
+   "kind": "def"
   },
   "LowerHemicontinuous": {
    "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
@@ -52726,6 +53200,14 @@
    "start": 58,
    "kind": "lemma"
   },
+  "Module.Finite.exists_comp_eq_id_of_projective": {
+   "file": "Mathlib/RingTheory/Finiteness/Projective.lean",
+   "module": "Mathlib.RingTheory.Finiteness.Projective",
+   "line": 30,
+   "end": 35,
+   "start": 30,
+   "kind": "theorem"
+  },
   "Module.Finite.left": {
    "file": "Mathlib/FieldTheory/Tower.lean",
    "module": "Mathlib.FieldTheory.Tower",
@@ -52759,6 +53241,41 @@
    "line": 365,
    "end": 372,
    "start": 365,
+   "kind": "theorem"
+  },
+  "Module.Projective": {
+   "file": "Mathlib/Algebra/Module/Projective.lean",
+   "module": "Mathlib.Algebra.Module.Projective",
+   "line": 66,
+   "end": 68,
+   "start": 62,
+   "kind": "class",
+   "wikidata": [
+    "Q942423"
+   ]
+  },
+  "Module.Projective.directSum_iff": {
+   "file": "Mathlib/Algebra/Module/Projective.lean",
+   "module": "Mathlib.Algebra.Module.Projective",
+   "line": 279,
+   "end": 284,
+   "start": 279,
+   "kind": "theorem"
+  },
+  "Module.Projective.iff_split": {
+   "file": "Mathlib/Algebra/Module/Projective.lean",
+   "module": "Mathlib.Algebra.Module.Projective",
+   "line": 234,
+   "end": 237,
+   "start": 233,
+   "kind": "theorem"
+  },
+  "Module.Projective.of_lifting_property": {
+   "file": "Mathlib/Algebra/Module/Projective.lean",
+   "module": "Mathlib.Algebra.Module.Projective",
+   "line": 259,
+   "end": 270,
+   "start": 257,
    "kind": "theorem"
   },
   "Module.annihilator": {
@@ -52801,6 +53318,25 @@
    "start": 70,
    "kind": "theorem"
   },
+  "Module.free_of_finite_type_torsion_free'": {
+   "file": "Mathlib/LinearAlgebra/FreeModule/PID.lean",
+   "module": "Mathlib.LinearAlgebra.FreeModule.PID",
+   "line": 360,
+   "end": 363,
+   "start": 360,
+   "kind": "instance"
+  },
+  "Module.free_of_flat_of_isLocalRing": {
+   "file": "Mathlib/RingTheory/LocalRing/Module.lean",
+   "module": "Mathlib.RingTheory.LocalRing.Module",
+   "line": 300,
+   "end": 304,
+   "start": 299,
+   "kind": "theorem",
+   "stacks": [
+    "00NZ"
+   ]
+  },
   "Module.injective_of_isSemisimpleRing": {
    "file": "Mathlib/RingTheory/SimpleModule/InjectiveProjective.lean",
    "module": "Mathlib.RingTheory.SimpleModule.InjectiveProjective",
@@ -52815,6 +53351,14 @@
    "line": 240,
    "end": 242,
    "start": 239,
+   "kind": "theorem"
+  },
+  "Module.projective_lifting_property": {
+   "file": "Mathlib/Algebra/Module/Projective.lean",
+   "module": "Mathlib.Algebra.Module.Projective",
+   "line": 86,
+   "end": 104,
+   "start": 85,
    "kind": "theorem"
   },
   "Module.projective_of_isSemisimpleRing": {
@@ -53010,6 +53554,14 @@
    "end": 567,
    "start": 564,
    "kind": "theorem"
+  },
+  "Monotone": {
+   "file": "Mathlib/Order/Monotone/Defs.lean",
+   "module": "Mathlib.Order.Monotone.Defs",
+   "line": 62,
+   "end": 63,
+   "start": 61,
+   "kind": "def"
   },
   "Monotone.continuousAt_iff_leftLim_eq_rightLim": {
    "file": "Mathlib/Topology/Order/LeftRightLim.lean",
@@ -56050,6 +56602,14 @@
    "start": 118,
    "kind": "lemma"
   },
+  "ODE_solution_unique": {
+   "file": "Mathlib/Analysis/ODE/ExistUnique.lean",
+   "module": "Mathlib.Analysis.ODE.ExistUnique",
+   "line": 327,
+   "end": 337,
+   "start": 325,
+   "kind": "theorem"
+  },
   "ONote": {
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
    "module": "Mathlib.SetTheory.Ordinal.Notation",
@@ -57700,6 +58260,30 @@
    "start": 62,
    "kind": "instance"
   },
+  "OrderHom.gfp": {
+   "file": "Mathlib/Order/FixedPoints.lean",
+   "module": "Mathlib.Order.FixedPoints",
+   "line": 57,
+   "end": 59,
+   "start": 56,
+   "kind": "def"
+  },
+  "OrderHom.isFixedPt_gfp": {
+   "file": "Mathlib/Order/FixedPoints.lean",
+   "module": "Mathlib.Order.FixedPoints",
+   "line": 107,
+   "end": 108,
+   "start": 107,
+   "kind": "theorem"
+  },
+  "OrderHom.isFixedPt_lfp": {
+   "file": "Mathlib/Order/FixedPoints.lean",
+   "module": "Mathlib.Order.FixedPoints",
+   "line": 78,
+   "end": 79,
+   "start": 78,
+   "kind": "theorem"
+  },
   "OrderHom.isGreatest_gfp": {
    "file": "Mathlib/Order/FixedPoints.lean",
    "module": "Mathlib.Order.FixedPoints",
@@ -57747,6 +58331,14 @@
    "end": 295,
    "start": 293,
    "kind": "abbrev"
+  },
+  "OrderIso.to_galoisConnection": {
+   "file": "Mathlib/Order/GaloisConnection/Basic.lean",
+   "module": "Mathlib.Order.GaloisConnection.Basic",
+   "line": 219,
+   "end": 220,
+   "start": 217,
+   "kind": "lemma"
   },
   "OrderTopology": {
    "file": "Mathlib/Topology/Order/Basic.lean",
@@ -63844,12 +64436,450 @@
    "start": 29,
    "kind": "theorem"
   },
+  "PrimeSpectrum": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Defs.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Defs",
+   "line": 34,
+   "end": 36,
+   "start": 28,
+   "kind": "structure"
+  },
+  "PrimeSpectrum.basicOpen": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 504,
+   "end": 506,
+   "start": 503,
+   "kind": "def"
+  },
+  "PrimeSpectrum.basicOpen_eq_bot_iff": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 581,
+   "end": 585,
+   "start": 580,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.basicOpen_le_basicOpen_iff": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 529,
+   "end": 532,
+   "start": 529,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.basicOpen_le_basicOpen_iff_algebraMap_isUnit": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 534,
+   "end": 537,
+   "start": 534,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.basicOpen_mul": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 539,
+   "end": 540,
+   "start": 539,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.basicOpen_one": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 522,
+   "end": 523,
+   "start": 521,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.basicOpen_pow": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 551,
+   "end": 552,
+   "start": 550,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.closedsEmbedding": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 205,
+   "end": 208,
+   "start": 204,
+   "kind": "def"
+  },
+  "PrimeSpectrum.closure_image_comap_zeroLocus": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 1167,
+   "end": 1177,
+   "start": 1167,
+   "kind": "lemma"
+  },
+  "PrimeSpectrum.closure_singleton": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 170,
+   "end": 171,
+   "start": 170,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.comap": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/RingHom.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.RingHom",
+   "line": 35,
+   "end": 37,
+   "start": 33,
+   "kind": "def"
+  },
+  "PrimeSpectrum.comap_basicOpen": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 610,
+   "end": 612,
+   "start": 610,
+   "kind": "lemma"
+  },
+  "PrimeSpectrum.comap_comp": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/RingHom.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.RingHom",
+   "line": 57,
+   "end": 59,
+   "start": 56,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.comap_id": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/RingHom.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.RingHom",
+   "line": 53,
+   "end": 54,
+   "start": 52,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.compactSpace": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 289,
+   "end": 293,
+   "start": 288,
+   "kind": "instance"
+  },
+  "PrimeSpectrum.continuous_comap": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 329,
+   "end": 332,
+   "start": 328,
+   "kind": "lemma"
+  },
+  "PrimeSpectrum.denseRange_comap_iff_ker_le_nilRadical": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 937,
+   "end": 940,
+   "start": 937,
+   "kind": "lemma"
+  },
+  "PrimeSpectrum.existsUnique_idempotent_basicOpen_eq_of_isClopen": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 1079,
+   "end": 1083,
+   "start": 1078,
+   "kind": "lemma",
+   "stacks": [
+    "00EE"
+   ]
+  },
   "PrimeSpectrum.exists_primeSpectrum_prod_le": {
    "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
    "module": "Mathlib.RingTheory.Spectrum.Prime.Basic",
    "line": 438,
    "end": 463,
    "start": 436,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.irreducibleSpace_iff_isPrime_nilradical": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 273,
+   "end": 275,
+   "start": 273,
+   "kind": "lemma"
+  },
+  "PrimeSpectrum.isClopen_iff": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 1387,
+   "end": 1393,
+   "start": 1387,
+   "kind": "lemma"
+  },
+  "PrimeSpectrum.isClosedEmbedding_comap_of_surjective": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 435,
+   "end": 438,
+   "start": 435,
+   "kind": "lemma"
+  },
+  "PrimeSpectrum.isClosed_iff_zeroLocus": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 139,
+   "end": 140,
+   "start": 139,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.isClosed_iff_zeroLocus_radical_ideal": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 147,
+   "end": 151,
+   "start": 147,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.isClosed_singleton_iff_isMaximal": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 173,
+   "end": 180,
+   "start": 173,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.isCompact_basicOpen": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 606,
+   "end": 608,
+   "start": 606,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.isCompact_isOpen_iff": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 994,
+   "end": 1001,
+   "start": 994,
+   "kind": "lemma"
+  },
+  "PrimeSpectrum.isEmpty_iff_subsingleton": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Basic",
+   "line": 72,
+   "end": 73,
+   "start": 72,
+   "kind": "lemma"
+  },
+  "PrimeSpectrum.isIdempotentElemEquivClopens": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 1406,
+   "end": 1408,
+   "start": 1403,
+   "kind": "def",
+   "stacks": [
+    "00EE"
+   ]
+  },
+  "PrimeSpectrum.isIrreducible_iff_vanishingIdeal_isPrime": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 255,
+   "end": 258,
+   "start": 255,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.isTopologicalBasis_basic_opens": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 557,
+   "end": 568,
+   "start": 557,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.le_iff_specializes": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 825,
+   "end": 826,
+   "start": 825,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.localization_away_comap_range": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 587,
+   "end": 597,
+   "start": 587,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.localization_away_isOpenEmbedding": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 599,
+   "end": 604,
+   "start": 599,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.localization_comap_isEmbedding": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 369,
+   "end": 371,
+   "start": 369,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.localization_comap_range": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 347,
+   "end": 355,
+   "start": 347,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.pointsEquivIrreducibleCloseds": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 966,
+   "end": 970,
+   "start": 962,
+   "kind": "def"
+  },
+  "PrimeSpectrum.preimage_comap_zeroLocus": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/RingHom.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.RingHom",
+   "line": 71,
+   "end": 73,
+   "start": 70,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.primeSpectrumProdHomeo": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 483,
+   "end": 492,
+   "start": 483,
+   "kind": "def"
+  },
+  "PrimeSpectrum.vanishingIdeal": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Basic",
+   "line": 158,
+   "end": 159,
+   "start": 150,
+   "kind": "def"
+  },
+  "PrimeSpectrum.vanishingIdeal_zeroLocus_eq_radical": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Basic",
+   "line": 212,
+   "end": 216,
+   "start": 211,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.zariskiTopology": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 124,
+   "end": 134,
+   "start": 121,
+   "kind": "instance"
+  },
+  "PrimeSpectrum.zeroLocus": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Basic",
+   "line": 138,
+   "end": 139,
+   "start": 130,
+   "kind": "def"
+  },
+  "PrimeSpectrum.zeroLocus_anti_mono": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Basic",
+   "line": 232,
+   "end": 233,
+   "start": 232,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.zeroLocus_bot": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Basic",
+   "line": 252,
+   "end": 253,
+   "start": 252,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.zeroLocus_empty_iff_eq_top": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Basic",
+   "line": 285,
+   "end": 293,
+   "start": 285,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.zeroLocus_iSup": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Basic",
+   "line": 318,
+   "end": 320,
+   "start": 318,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.zeroLocus_inf": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Basic",
+   "line": 337,
+   "end": 339,
+   "start": 337,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.zeroLocus_minimalPrimes": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 1268,
+   "end": 1273,
+   "start": 1268,
+   "kind": "lemma"
+  },
+  "PrimeSpectrum.zeroLocus_mul": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Basic",
+   "line": 346,
+   "end": 348,
+   "start": 346,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.zeroLocus_radical": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Basic",
+   "line": 225,
+   "end": 226,
+   "start": 224,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.zeroLocus_span": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Basic",
+   "line": 146,
+   "end": 148,
+   "start": 145,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.zeroLocus_subset_zeroLocus_iff": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Basic",
+   "line": 243,
+   "end": 245,
+   "start": 243,
+   "kind": "theorem"
+  },
+  "PrimeSpectrum.zeroLocus_vanishingIdeal_eq_closure": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/Topology.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.Topology",
+   "line": 158,
+   "end": 164,
+   "start": 158,
    "kind": "theorem"
   },
   "PrimitiveSpectrum.OrderGenerates": {
@@ -74632,6 +75662,14 @@
    "line": 271,
    "end": 287,
    "start": 270,
+   "kind": "theorem"
+  },
+  "Submodule.nonempty_basis_of_pid": {
+   "file": "Mathlib/LinearAlgebra/FreeModule/PID.lean",
+   "module": "Mathlib.LinearAlgebra.FreeModule.PID",
+   "line": 277,
+   "end": 290,
+   "start": 269,
    "kind": "theorem"
   },
   "Submodule.norm_eq_iInf_iff_inner_eq_zero": {
@@ -89750,6 +90788,14 @@
    "start": 388,
    "kind": "lemma"
   },
+  "eq_of_hammingDist_eq_zero": {
+   "file": "Mathlib/InformationTheory/Hamming.lean",
+   "module": "Mathlib.InformationTheory.Hamming",
+   "line": 86,
+   "end": 88,
+   "start": 85,
+   "kind": "theorem"
+  },
   "eq_of_tendsto_nhds": {
    "file": "Mathlib/Topology/Separation/Basic.lean",
    "module": "Mathlib.Topology.Separation.Basic",
@@ -90257,6 +91303,14 @@
    "start": 1044,
    "kind": "theorem"
   },
+  "exists_isIdempotentElem_eq_of_ker_isNilpotent": {
+   "file": "Mathlib/RingTheory/Idempotents.lean",
+   "module": "Mathlib.RingTheory.Idempotents",
+   "line": 249,
+   "end": 252,
+   "start": 248,
+   "kind": "theorem"
+  },
   "exists_isOpen_singleton_of_isOpen_finite": {
    "file": "Mathlib/Topology/Separation/Basic.lean",
    "module": "Mathlib.Topology.Separation.Basic",
@@ -90715,6 +91769,44 @@
    "start": 228,
    "kind": "theorem"
   },
+  "fixedPoints.completeLattice": {
+   "file": "Mathlib/Order/FixedPoints.lean",
+   "module": "Mathlib.Order.FixedPoints",
+   "line": 256,
+   "end": 269,
+   "start": 255,
+   "kind": "instance",
+   "lists": [
+    [
+     "1000",
+     "Q609612",
+     "Knaster–Tarski theorem"
+    ]
+   ]
+  },
+  "fixedPoints.gfp_eq_sInf_iterate": {
+   "file": "Mathlib/Order/FixedPoints.lean",
+   "module": "Mathlib.Order.FixedPoints",
+   "line": 285,
+   "end": 287,
+   "start": 285,
+   "kind": "theorem"
+  },
+  "fixedPoints.lfp_eq_sSup_iterate": {
+   "file": "Mathlib/Order/FixedPoints.lean",
+   "module": "Mathlib.Order.FixedPoints",
+   "line": 275,
+   "end": 283,
+   "start": 273,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q3527263",
+     "Kleene fixed-point theorem"
+    ]
+   ]
+  },
   "fkg": {
    "file": "Mathlib/Combinatorics/SetFamily/FourFunctions.lean",
    "module": "Mathlib.Combinatorics.SetFamily.FourFunctions",
@@ -91117,6 +92209,30 @@
    "start": 478,
    "kind": "theorem"
   },
+  "gronwallBound": {
+   "file": "Mathlib/Analysis/ODE/Gronwall.lean",
+   "module": "Mathlib.Analysis.ODE.Gronwall",
+   "line": 43,
+   "end": 44,
+   "start": 42,
+   "kind": "def"
+  },
+  "gronwallBound_x0": {
+   "file": "Mathlib/Analysis/ODE/Gronwall.lean",
+   "module": "Mathlib.Analysis.ODE.Gronwall",
+   "line": 72,
+   "end": 76,
+   "start": 72,
+   "kind": "theorem"
+  },
+  "gronwallBound_ε0": {
+   "file": "Mathlib/Analysis/ODE/Gronwall.lean",
+   "module": "Mathlib.Analysis.ODE.Gronwall",
+   "line": 78,
+   "end": 81,
+   "start": 78,
+   "kind": "theorem"
+  },
   "groupCohomology": {
    "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/Basic.lean",
    "module": "Mathlib.RepresentationTheory.Homological.GroupCohomology.Basic",
@@ -91466,6 +92582,78 @@
    "line": 59,
    "end": 60,
    "start": 58,
+   "kind": "def"
+  },
+  "hammingDist": {
+   "file": "Mathlib/InformationTheory/Hamming.lean",
+   "module": "Mathlib.InformationTheory.Hamming",
+   "line": 42,
+   "end": 42,
+   "start": 41,
+   "kind": "def"
+  },
+  "hammingDist_comm": {
+   "file": "Mathlib/InformationTheory/Hamming.lean",
+   "module": "Mathlib.InformationTheory.Hamming",
+   "line": 56,
+   "end": 57,
+   "start": 55,
+   "kind": "theorem"
+  },
+  "hammingDist_eq_hammingNorm": {
+   "file": "Mathlib/InformationTheory/Hamming.lean",
+   "module": "Mathlib.InformationTheory.Hamming",
+   "line": 201,
+   "end": 203,
+   "start": 200,
+   "kind": "theorem"
+  },
+  "hammingDist_eq_zero": {
+   "file": "Mathlib/InformationTheory/Hamming.lean",
+   "module": "Mathlib.InformationTheory.Hamming",
+   "line": 92,
+   "end": 95,
+   "start": 90,
+   "kind": "theorem"
+  },
+  "hammingDist_nonneg": {
+   "file": "Mathlib/InformationTheory/Hamming.lean",
+   "module": "Mathlib.InformationTheory.Hamming",
+   "line": 52,
+   "end": 53,
+   "start": 51,
+   "kind": "theorem"
+  },
+  "hammingDist_self": {
+   "file": "Mathlib/InformationTheory/Hamming.lean",
+   "module": "Mathlib.InformationTheory.Hamming",
+   "line": 46,
+   "end": 48,
+   "start": 44,
+   "kind": "theorem"
+  },
+  "hammingDist_triangle": {
+   "file": "Mathlib/InformationTheory/Hamming.lean",
+   "module": "Mathlib.InformationTheory.Hamming",
+   "line": 60,
+   "end": 66,
+   "start": 59,
+   "kind": "theorem"
+  },
+  "hammingDist_zero_right": {
+   "file": "Mathlib/InformationTheory/Hamming.lean",
+   "module": "Mathlib.InformationTheory.Hamming",
+   "line": 143,
+   "end": 144,
+   "start": 141,
+   "kind": "theorem"
+  },
+  "hammingNorm": {
+   "file": "Mathlib/InformationTheory/Hamming.lean",
+   "module": "Mathlib.InformationTheory.Hamming",
+   "line": 139,
+   "end": 139,
+   "start": 138,
    "kind": "def"
   },
   "hasBasis_nhds_closure": {
@@ -94948,6 +96136,14 @@
    "start": 571,
    "kind": "theorem"
   },
+  "le_gronwallBound_of_liminf_deriv_right_le": {
+   "file": "Mathlib/Analysis/ODE/Gronwall.lean",
+   "module": "Mathlib.Analysis.ODE.Gronwall",
+   "line": 112,
+   "end": 128,
+   "start": 105,
+   "kind": "theorem"
+  },
   "le_himp": {
    "file": "Mathlib/Order/Heyting/Basic.lean",
    "module": "Mathlib.Order.Heyting.Basic",
@@ -96939,6 +98135,14 @@
     ]
    ]
   },
+  "norm_le_gronwallBound_of_norm_deriv_right_le": {
+   "file": "Mathlib/Analysis/ODE/Gronwall.lean",
+   "module": "Mathlib.Analysis.ODE.Gronwall",
+   "line": 134,
+   "end": 139,
+   "start": 130,
+   "kind": "theorem"
+  },
   "norm_pow_le_mul_pow_of_gelfandRadius_lt": {
    "file": "Mathlib/Analysis/Normed/Algebra/GelfandRadius.lean",
    "module": "Mathlib.Analysis.Normed.Algebra.GelfandRadius",
@@ -97859,6 +99063,14 @@
    "line": 167,
    "end": 174,
    "start": 167,
+   "kind": "theorem"
+  },
+  "range_comap_of_surjective": {
+   "file": "Mathlib/RingTheory/Spectrum/Prime/RingHom.lean",
+   "module": "Mathlib.RingTheory.Spectrum.Prime.RingHom",
+   "line": 235,
+   "end": 239,
+   "start": 235,
    "kind": "theorem"
   },
   "range_stereographic_symm": {

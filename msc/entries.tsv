@@ -67,6 +67,9 @@ stem	primary	secondary	note
 03-mathematical-logic/64-delta-system-lemma	03E05	05D05	families of finite sets; 05D05 for sunflowers
 03-mathematical-logic/65-chain-conditions-forcing	03E40	03E05 06E10	countable chain condition, Knaster property, σ-linked and σ-centred forcing notions
 03-mathematical-logic/66-closed-distributive-forcing	03E40	06A06	closed and distributive forcing notions
+03-mathematical-logic/68-boolean-completions	03E40	06E10 03G05	regular cuts and Boolean completions of forcing notions; 06E10 for complete Boolean algebras
+03-mathematical-logic/69-forcing-equivalence	03E40	06E10	forcing equivalence, chain conditions and distributive laws in the completion
+03-mathematical-logic/70-generic-filters-boolean-completions	03E40	06E10	filters on a forcing notion and on its Boolean completion
 03-mathematical-logic/58-ordinal-notations	03F15	03D20 03E10	
 03-mathematical-logic/59-presburger-arithmetic	03F30	03C10 20M14	
 03-mathematical-logic/61-heyting-algebras	03G25	06D20 06D22	
@@ -136,6 +139,10 @@ stem	primary	secondary	note
 06-order/05-lattice-ordered-groups	06F15	06F20	
 06-order/06-ordered-rings	06F25	13J25	
 06-order/07-lattice-ordered-rings	06F25	16W80	
+06-order/10-galois-connections	06A15		Galois connections between partial orders
+06-order/11-closure-operators	06A15		closure operators on a partial order
+06-order/12-fixed-points	06B23	06A15	fixed points of a monotone map on a complete lattice
+08-general-algebraic-systems/01-varieties-of-algebras	08B05	08A30 08B20 08B26	congruences and subalgebras (08A30); free algebras (08B20); subdirect products (08B26)
 11-number-theory/01-cauchy-davenport-theorem	11B13	11P70 20D60	sums of sets modulo a prime number (11P70) and products of sets in finite groups (20D60)
 11-number-theory/02-erdos-ginzburg-ziv-theorem	11B50	11B13	it is proved with the theorem on sumsets (11B13)
 11-number-theory/03-schnirelmann-density	11B05	11B13	additive bases (11B13)
@@ -168,6 +175,7 @@ stem	primary	secondary	note
 13-commutative-algebra/04-noetherian-rings	13E05	13E10	Artinian rings (13E10)
 13-commutative-algebra/05-dedekind-domains	13F05	13C20 13F30	ideal class group (13C20), discrete valuation rings (13F30)
 13-commutative-algebra/06-nullstellensatz	13F20	14A05	the Nullstellensatz as commutative algebra of algebraic geometry (14A05)
+14-algebraic-geometry/01-prime-spectrum	14A05	13A15 14A15	prime and radical ideals (13A15); structure sheaf (14A15)
 15-linear-algebra/01-bases-and-dimension	15A03	15A04	linear maps, rank and nullity (15A04)
 15-linear-algebra/02-determinants	15A15	15A09 15A06 15A69	inverse matrices (15A09); Cramer's rule (15A06); alternating maps (15A69)
 15-linear-algebra/03-eigenvalues	15A18	15A15 15A24	traces (15A15); the Cayley–Hamilton theorem (15A24)
@@ -222,6 +230,7 @@ stem	primary	secondary	note
 18-category-theory/19-sites	18F10	18F20	
 18-category-theory/20-grothendieck-toposes	18F10	18B25	
 18-category-theory/21-chain-complexes	18G35	18G10 18G15 55U15	resolutions, Tor and Ext (18G10, 18G15); chain complexes in algebraic topology (55U15)
+19-k-theory/01-grothendieck-group-of-a-ring	19A49	16D40 19A13	projective modules (16D40); stability for projective modules (19A13)
 20-group-theory/01-automorphism-groups	20B27	03C15 22F50	
 20-group-theory/02-groups-acting-on-trees	20E08	20E05 20E06	amalgams, HNN extensions, graphs of groups and their Bass-Serre trees
 20-group-theory/03-profinite-groups	20E18	22C05 12F10	
@@ -309,6 +318,8 @@ stem	primary	secondary	note
 31-potential-theory/02-poisson-integral	31B10	31B05 31A10 35J05	the Dirichlet problem for the Laplace equation (35J05) on balls and half-spaces; Harnack's inequality and removable singularities (31B05); the formula for a disc (31A10)
 31-potential-theory/03-newtonian-potentials	31B10	35A08 35J08 35J05 31B15	fundamental solutions (35A08); Green functions (35J08); Poisson's equation (35J05); potentials (31B15)
 31-potential-theory/04-perron-method	31B20	31B05 31B25 35J25	the Dirichlet problem for the Laplace equation (35J25); subharmonic functions (31B05); regular boundary points (31B25)
+34-ordinary-differential-equations/01-picard-lindelof	34A12		the Picard--Lindelöf theorem
+34-ordinary-differential-equations/02-gronwall	34A40		Grönwall's inequality
 35-partial-differential-equations/04-classical-maximum-principles	35B50	35J15 35B51 35B45	maximum principles for elliptic equations of second order (35J15); comparison principles (35B51); bounds for solutions (35B45)
 35-partial-differential-equations/05-maximum-principle-weak-solutions	35B50	35J25 35D30 35B45 35B51	the maximum principle for weak solutions (35D30); the Dirichlet problem (35J25); bounds for solutions (35B45); comparison principles (35B51)
 35-partial-differential-equations/06-aleksandrov-bakelman-pucci	35B50	35J15 35B45 28A75	the maximum principle for strong solutions of elliptic equations in non-divergence form (35J15), with estimates (35B45); the measure of the image of a contact set (28A75)
@@ -354,6 +365,7 @@ stem	primary	secondary	note
 37-dynamical-systems/35-meagre-orbits	37B05	22A05 54H11 54E52	minimal flows with meagre orbits (54E52)
 37-dynamical-systems/36-bohr-recurrence	37B20	11B05 05C15 22A05	difference sets of syndetic sets (11B05); chromatic numbers of Cayley graphs of the integers (05C15); monothetic groups (22A05)
 37-dynamical-systems/30-periodic-points	37C25	37B02	
+39-difference-and-functional-equations/01-linear-recurrences	39A06		linear recurrence sequences
 42-harmonic-analysis/01-stockwell-transform	42A38	42C40 94A12	a transform of Fourier type in one variable; its relation with wavelets (42C40); signal theory (94A12)
 43-abstract-harmonic-analysis/01-amenable-groups	43A07	20F65 20F69	means, Følner and Reiter conditions, permanence, subexponential growth (20F69)
 46-functional-analysis/01-hahn-banach	46A22	46B10 46A20	
@@ -642,3 +654,5 @@ stem	primary	secondary	note
 57-manifolds-and-cell-complexes/05-orientations-and-fundamental-classes	57N65	55M25 55N10	degree of maps (55M25); local singular homology (55N10)
 57-manifolds-and-cell-complexes/06-simplicial-volume	57N65	53C23 55N35 57K20 57K32	volume and straight simplices (53C23); bounded cohomology (55N35); surfaces (57K20) and hyperbolic manifolds (57K32)
 60-probability/01-probability-spaces-and-independence	60A10	60A05 60F20	axioms and conditional probability (60A05); zero-one laws (60F20)
+94-information-and-communication-theory/01-prefix-free-codes	94A45		prefix-free codes and uniquely decodable codes
+94-information-and-communication-theory/02-hamming-distance	94B99		Hamming distance
