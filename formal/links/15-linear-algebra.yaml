@@ -139,3 +139,904 @@ ex:reals-over-the-rationals:
       The dimension of ℝ over ℚ is the cardinality of the continuum. The discontinuous
       additive functions are not covered.
     checked: 2026-12-24
+
+# 02-determinants
+
+def:alternating-map:
+  - decl: [MultilinearMap, AlternatingMap]
+    match: definition
+    note: >-
+      The arguments are families with an arbitrary index set, and the maps are
+      defined for modules over a semiring; a multilinear map may also be
+      semilinear and have a different module for each argument.
+    checked: 2026-12-25
+
+prop:alternating-maps:
+  - decl: [AlternatingMap.map_update_add, AlternatingMap.map_update_smul,
+      AlternatingMap.map_update_self, AlternatingMap.map_perm,
+      AlternatingMap.map_swap, AlternatingMap.map_update_sum,
+      AlternatingMap.map_linearDependent]
+    match: same
+    note: >-
+      The first two declarations are the linearity in the i-th argument, and the
+      third one says that f is 0 if the i-th argument is replaced by the j-th.
+      So f(…, vᵢ + cvⱼ, …) = f(v) + c · 0, which is (1). The next two
+      declarations are (2). For (3), if vᵢ is the sum of the cⱼvⱼ with j ≠ i,
+      then by AlternatingMap.map_update_sum f(v) is the sum of the cⱼf(…, vⱼ, …)
+      = cⱼ · 0. The last declaration is the statement on dependent families,
+      over a domain, if the module of the values is torsion-free.
+    checked: 2026-12-25
+
+def:determinant:
+  - decl: [Matrix.det, Matrix.det_apply]
+    match: definition
+    note: >-
+      For matrices whose rows and columns are indexed by a finite type.
+      Matrix.det_apply is the Leibniz formula, with the same choice of rows and
+      columns as on the page.
+    checked: 2026-12-25
+
+prop:determinant-transpose:
+  - decl: Matrix.det_transpose
+    match: same
+    note: >-
+      For matrices indexed by a finite type.
+    checked: 2026-12-25
+
+thm:determinant-alternating-form:
+  - decl: [Matrix.detRowAlternating, Matrix.det_one, Module.Basis.det,
+      Module.Basis.det_self, AlternatingMap.eq_smul_basis_det,
+      Module.Basis.ext_alternating, AlternatingMap.smulRight]
+    match: partial
+    note: >-
+      Matrix.detRowAlternating is the determinant as an alternating form of the
+      rows. Module.Basis.det is the form det_b, and the next two declarations
+      are (3) for forms with values in R. The last two are the uniqueness for
+      maps with values in any module and, applied to det_b and y, the map v ↦
+      det_b(v)y. Part (2) is not among these declarations.
+    checked: 2026-12-25
+  - decl: AlternatingMap.map_sum_smul
+    source: tauceti
+    match: partial
+    note: >-
+      This is part (2), for modules over a commutative ring and any finite index
+      set. The declaration takes the coefficients of the new arguments from the
+      rows of the matrix, and the page takes them from the columns; the two
+      forms are equivalent because a matrix and its transpose have the same
+      determinant. Together with the declarations of Mathlib this is the whole
+      theorem.
+    checked: 2026-12-25
+
+thm:determinant-product:
+  - decl: [Matrix.det_mul, Matrix.det_mul_comm, Matrix.det_conj]
+    match: same
+    note: >-
+      The three parts of the theorem, in this order.
+    checked: 2026-12-25
+
+prop:determinant-rules:
+  - decl: [Matrix.det_updateCol_add_smul_self, Matrix.det_updateRow_add_smul_self,
+      Matrix.det_updateCol_smul, Matrix.det_updateRow_smul, Matrix.det_permute,
+      Matrix.det_permute', Matrix.det_smul, RingHom.map_det,
+      Matrix.det_fromBlocks_zero₂₁, Matrix.det_fromBlocks_zero₁₂,
+      Matrix.det_of_isUpperTriangular, Matrix.det_of_isLowerTriangular]
+    match: same
+    note: >-
+      The first seven declarations are (1), the next one is (2), and the last
+      four are (3) and (4).
+    checked: 2026-12-25
+
+def:adjugate:
+  - decl: [Matrix.adjugate, Matrix.adjugate_fin_succ_eq_det_submatrix]
+    match: definition
+    note: >-
+      The adjugate is defined by the determinants that occur in Cramer's rule.
+      The second declaration is the formula with cofactors that defines it on
+      the page. The linked declarations write minors as determinants of
+      submatrices and give them no name.
+    checked: 2026-12-25
+
+thm:laplace-expansion:
+  - decl: [Matrix.det_succ_row, Matrix.det_succ_column]
+    match: same
+    note: >-
+      The expansions along a row and along a column, with indices that start at
+      0.
+    checked: 2026-12-25
+
+thm:adjugate-inverse:
+  - decl: [Matrix.mul_adjugate, Matrix.adjugate_mul]
+    match: same
+    note: >-
+      For matrices indexed by a finite type.
+    checked: 2026-12-25
+
+cor:invertible-matrices:
+  - decl: [Matrix.isUnit_iff_isUnit_det, Matrix.isUnit_det_of_left_inverse,
+      Matrix.isUnit_det_of_right_inverse, Matrix.mulVec_surjective_iff_isUnit,
+      Matrix.inv_def, Matrix.exists_mulVec_eq_zero_iff]
+    match: same
+    note: >-
+      The first five declarations are (1). The inverse in Mathlib is defined for
+      all square matrices, by the formula in the corollary, with the value 0 if
+      the determinant is not a unit. The last declaration is (2), for a domain.
+    checked: 2026-12-25
+
+thm:cramers-rule:
+  - decl: [Matrix.cramer, Matrix.cramer_apply, Matrix.cramer_eq_adjugate_mulVec,
+      Matrix.mulVec_cramer, Matrix.adjugate_mul,
+      Matrix.det_smul_inv_mulVec_eq_cramer]
+    match: same
+    note: >-
+      Matrix.cramer is the vector of the determinants det A_i(b). The third and
+      fourth declarations are (2). The fifth one, adj(A)A = det(A)1, applied to
+      Ax = b, gives det(A)x = adj(A)b, which is (1) and the uniqueness in (3).
+      The last one is the formula in (3), with the solution written as A⁻¹b and
+      the determinant on the other side.
+    checked: 2026-12-25
+
+prop:vandermonde-determinant:
+  - decl: [Matrix.vandermonde, Matrix.det_vandermonde,
+      Matrix.det_vandermonde_ne_zero_iff]
+    match: same
+    note: >-
+      The indices start at 0, so the entries are v i ^ j.
+    checked: 2026-12-25
+
+prop:bases-of-free-modules:
+  - decl: [mk_eq_mk_of_basis, Module.Basis.is_basis_iff_det,
+      basisOfTopLeSpanOfCardEqFinrank]
+    match: same
+    note: >-
+      The first declaration is (1), for rings with the invariant basis number
+      property, which every commutative ring that is not zero has. The second
+      one is the criterion with the determinant. The last one says that n
+      generators of a module with a basis of n elements form a basis, for rings
+      with the Orzech property, which every commutative ring has.
+    checked: 2026-12-25
+
+def:determinant-endomorphism:
+  - decl: [LinearMap.det, LinearMap.det_toMatrix]
+    match: definition
+    note: >-
+      LinearMap.det is defined for every module, with the value 1 if there is no
+      finite basis. The second declaration says that it is the determinant of
+      the matrix with respect to any finite basis.
+    checked: 2026-12-25
+
+prop:determinant-endomorphism:
+  - decl: [LinearMap.det_id, LinearMap.det_comp, LinearMap.det_smul,
+      LinearMap.det_conj, Module.Basis.det_comp, LinearMap.isUnit_iff_isUnit_det,
+      Module.End.isUnit_iff, OrzechProperty.bijective_of_surjective_endomorphism,
+      LinearMap.det_eq_zero_iff_ker_ne_bot, LinearMap.det_eq_det_mul_det]
+    match: partial
+    note: >-
+      The first four declarations are (1). Module.Basis.det_comp is (2) for the
+      alternating form det_b, not for all alternating maps. The next four are
+      (3); every commutative ring has the Orzech property. The last one is (4),
+      for a stable submodule and its quotient that are free, or for any stable
+      subspace over a field.
+    checked: 2026-12-25
+  - decl: AlternatingMap.compLinearMap_eq_det_smul
+    source: tauceti
+    match: partial
+    note: >-
+      This is part (2) for every alternating map, with values in any module:
+      α(f(v₁), …, f(vₙ)) = det(f) α(v₁, …, vₙ). Together with the declarations
+      of Mathlib this is the whole proposition.
+    checked: 2026-12-25
+
+# 03-eigenvalues
+
+def:matrix-trace:
+  - decl: Matrix.trace
+    match: definition
+    note: >-
+      For matrices indexed by a finite type, with entries in any additive
+      commutative monoid.
+    checked: 2026-12-25
+
+prop:trace-of-a-product:
+  - decl: [Matrix.trace_mul_comm, Matrix.trace_units_conj']
+    match: same
+    note: >-
+      The first declaration needs only a commutative multiplication on the
+      entries. The second one is the statement on P⁻¹AP.
+    checked: 2026-12-25
+
+def:characteristic-polynomial:
+  - decl: [Matrix.charpoly, LinearMap.charpoly, LinearMap.charpoly_toMatrix,
+      LinearMap.trace, LinearMap.trace_eq_matrix_trace]
+    match: definition
+    note: >-
+      LinearMap.charpoly is defined for finitely generated free modules.
+      LinearMap.trace is defined for every module, with the value 0 if there is
+      no finite basis. The other two declarations say that both are given by the
+      matrix with respect to any basis.
+    checked: 2026-12-25
+
+prop:characteristic-polynomial:
+  - decl: [Matrix.charpoly_coeff_eq_sum_minors, Matrix.charpoly_monic,
+      Matrix.charpoly_natDegree_eq_dim, Matrix.det_eq_sign_charpoly_coeff,
+      Matrix.trace_eq_neg_charpoly_coeff, Matrix.charpoly_transpose,
+      Matrix.charpoly_map, Matrix.charpoly_fromBlocks_zero₂₁,
+      Matrix.charpoly_fromBlocks_zero₁₂, Matrix.charpoly_of_isUpperTriangular]
+    match: partial
+    note: >-
+      The first five declarations are (1), the next two are (2), and the last
+      three are (3). Part (4), on a stable subspace, is not among these
+      declarations.
+    checked: 2026-12-25
+  - decl: LinearMap.charpoly_eq_charpoly_restrict_mul_charpoly_mapQ
+    source: tauceti
+    match: partial
+    note: >-
+      This is part (4), over any commutative ring: V is free of finite rank, and
+      so are the stable submodule W and the quotient V/W. Over a field these
+      conditions hold for every stable subspace of a finite-dimensional space.
+      Together with the declarations of Mathlib this is the whole proposition.
+    checked: 2026-12-25
+
+thm:cayley-hamilton:
+  - decl: [Matrix.aeval_self_charpoly, LinearMap.aeval_self_charpoly]
+    match: same
+    note: >-
+      The two statements, for matrices and for endomorphisms of finitely
+      generated free modules.
+    checked: 2026-12-25
+
+prop:characteristic-polynomials-of-products:
+  - decl: [Matrix.charpoly_mul_comm', Matrix.det_one_add_mul_comm,
+      Matrix.charpoly_mul_comm]
+    match: same
+    note: >-
+      The two identities and the case of square matrices, in this order.
+    checked: 2026-12-25
+
+def:eigenvalue:
+  - decl: [Module.End.eigenspace, Module.End.HasEigenvalue,
+      Module.End.HasEigenvector]
+    match: definition
+    note: >-
+      For modules over a commutative ring, where an eigenvalue is again a scalar
+      whose eigenspace is not zero.
+    checked: 2026-12-25
+
+thm:independence-of-eigenvectors:
+  - decl: [Module.End.eigenspaces_iSupIndep,
+      Module.End.eigenvectors_linearIndependent',
+      LinearIndependent.fintype_card_le_finrank]
+    match: general
+    note: >-
+      The first two declarations hold for torsion-free modules over a domain.
+      The first one is the independence of the eigenspaces, the second one the
+      linear independence of eigenvectors for distinct eigenvalues, and the last
+      one then gives the bound for the number of the eigenvalues.
+    checked: 2026-12-25
+
+def:minimal-polynomial-endomorphism:
+  - decl: [minpoly, minpoly.min, minpoly.unique, Module.End.isIntegral]
+    match: definition
+    note: >-
+      The minimal polynomial is defined for elements of any algebra, with the
+      value 0 if the element is not a zero of a monic polynomial. The next two
+      declarations say that it has the smallest degree and, over a field, that
+      it is unique. The last one gives its existence for endomorphisms of
+      finitely generated modules over a commutative ring.
+    checked: 2026-12-25
+
+prop:minimal-polynomial-endomorphism:
+  - decl: [minpoly.dvd_iff, LinearMap.minpoly_dvd_charpoly]
+    match: partial
+    note: >-
+      The first declaration is (1), for elements of any algebra over a field,
+      and the second one is the first statement of (2). That the characteristic
+      polynomial divides a power of the minimal polynomial is not among these
+      declarations.
+    checked: 2026-12-25
+  - decl: LinearMap.aeval_minpoly_eq_zero_of_aeval_charpoly_eq_zero
+    source: tauceti
+    match: partial
+    note: >-
+      Every zero of the characteristic polynomial, in any extension field of K,
+      is a zero of the minimal polynomial. So the two polynomials have the same
+      irreducible factors, as stated in part (2). That the characteristic
+      polynomial divides the n-th power of the minimal polynomial was not found
+      in the two libraries. It follows, because the multiplicity of an
+      irreducible factor in the characteristic polynomial is at most n.
+    checked: 2026-12-25
+
+thm:eigenvalues-as-zeros:
+  - decl: [Module.End.hasEigenvalue_iff_mem_spectrum,
+      Module.End.hasEigenvalue_iff_isRoot_charpoly,
+      Module.End.hasEigenvalue_iff_isRoot, Module.End.exists_eigenvalue]
+    match: same
+    note: >-
+      The first three declarations are the equivalences in (1); a scalar is in
+      the spectrum if f − λ is not invertible. The second and the third also
+      hold for modules over a domain, free or torsion-free. The last one is (2).
+    checked: 2026-12-25
+
+cor:trace-determinant-eigenvalues:
+  - decl: [Matrix.trace_eq_sum_roots_charpoly_of_splits,
+      Matrix.det_eq_prod_roots_charpoly_of_splits,
+      Module.End.trace_eq_sum_roots_charpoly_of_splits,
+      Module.End.det_eq_prod_roots_charpoly_of_splits,
+      Matrix.trace_eq_sum_roots_charpoly, Matrix.det_eq_prod_roots_charpoly,
+      Module.End.hasEigenvalue_iff_isRoot_charpoly]
+    match: partial
+    note: >-
+      The first two declarations are for matrices over a domain whose
+      characteristic polynomial splits, the next two for endomorphisms of
+      finite-dimensional vector spaces, and the next two for matrices over an
+      algebraically closed field. The last one says that the zeros of the
+      characteristic polynomial are the eigenvalues. The page allows any
+      commutative ring if a factorisation of the characteristic polynomial is
+      given.
+    checked: 2026-12-25
+  - decl: [LinearMap.trace_eq_of_charpoly_eq, LinearMap.det_eq_of_charpoly_eq,
+      LinearMap.charpoly_eq_prod_of_apply_eq_smul]
+    source: tauceti
+    match: partial
+    note: >-
+      Over any commutative ring, two endomorphisms of free modules of finite
+      rank with the same characteristic polynomial have the same trace and the
+      same determinant; the two modules may be different. By the last
+      declaration, the endomorphism of Rⁿ given by the diagonal matrix with the
+      entries λ₁, …, λₙ has the characteristic polynomial (t − λ₁)⋯(t − λₙ). Its
+      trace is the sum of the λᵢ and its determinant is their product, so this
+      gives the corollary over any commutative ring. The case of an
+      algebraically closed field is in the declarations of Mathlib, so the two
+      libraries together give the whole corollary.
+    checked: 2026-12-25
+
+prop:nilpotent-endomorphisms:
+  - decl: [LinearMap.charpoly_nilpotent_tfae, Module.End.ker_pow_le_ker_pow_finrank,
+      LinearMap.isNilpotent_trace_of_isNilpotent,
+      Module.End.HasEigenvalue.isNilpotent_of_isNilpotent,
+      LinearMap.hasEigenvalue_zero_tfae]
+    match: same
+    note: >-
+      The first declaration is the equivalence of (1), (3), and (4), also for
+      Noetherian free modules of finite rank over a domain. The second one gives
+      (2): the kernel of every power of f is in the kernel of fⁿ. The trace and
+      the eigenvalues of a nilpotent endomorphism are nilpotent, so they are 0
+      over a field. By the last declaration, 0 is an eigenvalue if the constant
+      coefficient of the characteristic polynomial is 0, as for tⁿ with n ≥ 1.
+    checked: 2026-12-25
+
+ex:eigenvalue-examples:
+  - decl: TauCeti.Examples.LieKolchinSpecialOrthogonalTwo.eq_zero_of_coordinateRotation_mulVec_eq_smul
+    source: tauceti
+    match: partial
+    note: >-
+      The matrix with the rows (0, −1) and (1, 0) has no eigenvector in ℝ²,
+      which is one claim of the first paragraph. Its complex eigenvalues and the
+      examples in infinite dimension are not covered.
+    checked: 2026-12-25
+
+# 04-diagonalisation
+
+prop:kernels-of-coprime-polynomials:
+  - decl: [Polynomial.disjoint_ker_aeval_of_isCoprime,
+      Polynomial.sup_ker_aeval_eq_ker_aeval_mul_of_coprime,
+      Submodule.iSup_torsionBy_eq_torsionBy_prod, Submodule.supIndep_torsionBy]
+    match: partial
+    note: >-
+      The first two declarations are the case of two coprime polynomials over a
+      commutative ring: the kernels are disjoint, and their sum is the kernel of
+      the product. The last two are the case of any finite number of factors,
+      for the elements of a module that are killed by an element of the ring;
+      here the ring is K[t], and t acts on V as f. The stability under commuting
+      endomorphisms and the polynomials that give the projections are not among
+      these declarations.
+    checked: 2026-12-25
+  - decl: [Module.End.isCompl_ker_aeval_of_isCoprime,
+      Module.End.range_aeval_mul_eq_ker_aeval]
+    source: tauceti
+    match: partial
+    note: >-
+      Two coprime polynomials A and B with (AB)(f) = 0, over a commutative ring:
+      the kernels of A(f) and B(f) are complements of each other, and if uA + vB
+      = 1, then the image of (vB)(f) is the kernel of A(f). So (vB)(f) is the
+      projection onto the kernel of A(f), and vB is the polynomial e₁ of the
+      page for k = 2. The projections for more factors, and the stability of the
+      kernels under every endomorphism that commutes with f, are not among these
+      declarations.
+    checked: 2026-12-25
+
+def:generalised-eigenspace:
+  - decl: [Module.End.maxGenEigenspace, Module.End.mem_maxGenEigenspace]
+    match: definition
+    note: >-
+      Module.End.genEigenspace is the kernel of (f − λ)ᵏ for a natural number k,
+      and the union of these kernels for k = ∞, which is
+      Module.End.maxGenEigenspace.
+    checked: 2026-12-25
+
+prop:generalised-eigenspaces:
+  - decl: [Module.End.eigenspace_le_maxGenEigenspace,
+      Module.End.HasUnifEigenvalue.lt, Module.End.mapsTo_genEigenspace_of_comm,
+      Module.End.independent_maxGenEigenspace,
+      Module.End.maxGenEigenspace_eq_genEigenspace_finrank,
+      LinearMap.finrank_maxGenEigenspace_eq]
+    match: same
+    note: >-
+      The first three declarations are (1); the second and the third are for
+      Module.End.genEigenspace, whose cases k = 1 and k = ∞ are the eigenspace
+      and the generalised eigenspace. The fourth one is (2), for torsion-free
+      modules over a domain, and the last two are (3).
+    checked: 2026-12-25
+
+thm:triangularisable-endomorphisms:
+  - decl: [Module.End.iSup_maxGenEigenspace_eq_top,
+      Module.End.independent_maxGenEigenspace,
+      Module.End.genEigenspace_restrict_eq_top]
+    match: partial
+    note: >-
+      Mathlib expresses the notion by condition (4). A definition for a single
+      endomorphism was not found in Mathlib; the class
+      LieModule.IsTriangularizable is condition (4) for every element of a Lie
+      algebra that acts on the space. The declarations say that (4) holds over
+      an algebraically closed field, that the sum is direct, and that (4) passes
+      to stable subspaces. The equivalences and the statement on V/U are not
+      among them.
+    checked: 2026-12-25
+  - decl: [LinearMap.exists_basis_toMatrix_isUpperTriangular,
+      Module.Basis.linearMap_charpoly_eq_prod_of_sub_smul_mem_flag,
+      LinearMap.aeval_minpoly_eq_zero_of_aeval_charpoly_eq_zero,
+      Module.End.minpoly_dvd_prod_X_sub_C_pow_of_iSup_maxGenEigenspace_eq_top]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are the equivalence of (1) and (2): if the
+      characteristic polynomial splits, then there is a basis with an upper
+      triangular matrix, and conversely an upper triangular matrix gives the
+      factorisation, over any commutative ring. By the third one, every zero of
+      the characteristic polynomial is a zero of the minimal polynomial, so (3)
+      implies (2). The last one says that under (4) the minimal polynomial
+      divides a power of the product of the t − μ for the eigenvalues μ, which
+      gives (3). That (2) or (3) implies (4), and that V/U inherits the
+      property, are not among these declarations. The second fact follows from
+      (2) and the product formula
+      LinearMap.charpoly_eq_charpoly_restrict_mul_charpoly_mapQ.
+    checked: 2026-12-25
+
+thm:diagonalisable-endomorphisms:
+  - decl: [Matrix.iSup_eigenspace_toLin_diagonal_eq_top,
+      Module.End.eigenspaces_iSupIndep, Module.End.genEigenspace_restrict_eq_top]
+    match: partial
+    note: >-
+      The first declaration says that the eigenspaces of an endomorphism with a
+      diagonal matrix span the module, which is the step from (1) to (2). The
+      second one says that the sum of the eigenspaces is direct. The third one,
+      for k = 1, says that condition (2) passes to the restriction to a stable
+      subspace. The basis in (1), the conditions (3) and (4), and the statement
+      on n distinct eigenvalues are not among these declarations. A definition
+      of a diagonalisable endomorphism was not found in Mathlib.
+    checked: 2026-12-25
+  - decl: [Module.End.exists_basis_apply_eq_smul,
+      Module.End.iSup_eigenspace_eq_top_of_aeval_eq_zero,
+      TauCeti.isSemisimple_of_iSup_eigenspace_eq_top,
+      LinearMap.charpoly_eq_prod_of_apply_eq_smul,
+      Module.Basis.finrank_eigenspace_eq_card,
+      Matrix.exists_mul_eq_mul_diagonal_of_isRoot_charpoly]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration gives a basis of eigenvectors if the eigenspaces
+      span the space, so (2) implies (1). By the second one, the eigenspaces
+      span the space if p(f) = 0 for a separable polynomial p that splits, so
+      (3) implies (2). By the third one, f is semisimple if the eigenspaces span
+      the space; then its minimal polynomial is squarefree by Mathlib's
+      Module.End.IsSemisimple.minpoly_squarefree, which is a part of (3). For a
+      basis of eigenvectors the next two declarations give the characteristic
+      polynomial and the dimensions of the eigenspaces, so (1) implies (4). The
+      last one is the statement on n distinct eigenvalues, for matrices: M is
+      similar to a diagonal matrix. That (4) implies (2) is not among these
+      declarations.
+    checked: 2026-12-25
+
+thm:commuting-endomorphisms:
+  - decl:
+      [Module.End.iSup_iInf_maxGenEigenspace_eq_top_of_iSup_maxGenEigenspace_eq_top_of_commute,
+      Matrix.maxGenEigenspace_toLin_diagonal_eq_eigenspace,
+      LieModule.exists_nontrivial_weightSpace_of_isNilpotent]
+    match: partial
+    note: >-
+      If the space is the sum of the generalised eigenspaces of each member of a
+      commuting family, then it is the sum of the common generalised eigenspaces
+      of the family. By the second declaration, the generalised eigenspaces of
+      an endomorphism with a diagonal matrix are its eigenspaces. The last one
+      gives a common eigenvector for a nilpotent Lie algebra with linear weights
+      whose elements all act triangularisably. The linear span of a commuting
+      family over an algebraically closed field is such a Lie algebra, since
+      abelian Lie algebras have linear weights. The bases in (1) and (2) are not
+      among these declarations.
+    checked: 2026-12-25
+  - decl: [TauCeti.iSup_iInf_eigenspace_eq_top_of_iSup_eigenspace_eq_top,
+      TauCeti.iSupIndep_iInf_eigenspace,
+      TauCeti.exists_jointEigenvector_of_pairwise_commute]
+    source: tauceti
+    match: partial
+    note: >-
+      Let the members of a family commute with each other. If the eigenspaces of
+      each member span the space, then the common eigenspaces of the family span
+      it, and by the second declaration they are independent. This is part (1),
+      since bases of the common eigenspaces form a basis of the space. The last
+      declaration is the common eigenvector in part (2), for a nonzero space
+      that is the sum of the generalised eigenspaces of each member. The basis
+      in part (2), with upper triangular matrices for the whole family, is not
+      among these declarations.
+    checked: 2026-12-25
+
+def:semisimple-endomorphism:
+  - decl: [Module.End.IsSemisimple, Module.End.isSemisimple_iff]
+    match: definition
+    note: >-
+      The definition is by the semisimple module over the polynomial ring, and
+      the second declaration is the condition with stable complements, for
+      modules over a commutative ring.
+    checked: 2026-12-25
+
+thm:semisimple-endomorphisms:
+  - decl: [Module.End.IsSemisimple.minpoly_squarefree,
+      Module.End.isSemisimple_of_squarefree_aeval_eq_zero,
+      Module.End.IsSemisimple.restrict,
+      Module.End.IsSemisimple.iSup_maxGenEigenspace_eq_top_iff,
+      Module.End.IsSemisimple.iSup_eigenspace_eq_top,
+      Module.End.eq_zero_of_isNilpotent_isSemisimple]
+    match: partial
+    note: >-
+      The first two declarations are (1), and the third one is (2) for a stable
+      subspace. The next two are the direction from semisimple to diagonalisable
+      in (3), in terms of eigenspaces, and the last one is (4). The quotient in
+      (2) and the other direction of (3) are not among these declarations.
+    checked: 2026-12-25
+  - decl: TauCeti.isSemisimple_of_iSup_eigenspace_eq_top
+    source: tauceti
+    match: partial
+    note: >-
+      This is the other direction of the first statement of part (3): an
+      endomorphism whose eigenspaces span the module is semisimple, for a
+      semisimple module over a commutative ring, for example any vector space.
+      The declarations of the two libraries together give the theorem except for
+      the statement on V/U in part (2).
+    checked: 2026-12-25
+
+prop:commuting-semisimple-endomorphisms:
+  - decl: [Module.End.IsSemisimple.add_of_commute,
+      Module.End.IsSemisimple.sub_of_commute,
+      Module.End.IsSemisimple.mul_of_commute,
+      Module.End.IsSemisimple.of_mem_adjoin_pair]
+    match: same
+    note: >-
+      The last declaration is the statement on all polynomials in f and g.
+    checked: 2026-12-25
+
+thm:jordan-chevalley-decomposition:
+  - decl: [Module.End.exists_isNilpotent_isSemisimple,
+      Module.End.isNilpotent_isSemisimple_unique]
+    match: same
+    note: >-
+      The first declaration gives the two endomorphisms in the subalgebra
+      generated by f, that is, as polynomials in f; so they commute with each
+      other and with every endomorphism that commutes with f. The second one is
+      the uniqueness.
+    checked: 2026-12-25
+
+prop:decomposition-triangularisable:
+  - decl: [Module.End.exists_isNilpotent_isSemisimple_of_separable_of_dvd_pow,
+      Module.End.apply_eq_of_mem_of_comm_of_isFinitelySemisimple_of_isNil]
+    match: partial
+    note: >-
+      Over any field, if the minimal polynomial divides a power of a separable
+      polynomial, here of the product of the t − λ for the eigenvalues λ, then f
+      is the sum of a semisimple and a nilpotent polynomial in f. By the second
+      declaration, a semisimple g that commutes with f and for which f − g is
+      nilpotent is the multiplication by λ on the generalised eigenspace for λ;
+      so g = d. That a diagonalisable endomorphism is semisimple, and that the
+      characteristic polynomials of f and d are equal, is not among these
+      declarations.
+    checked: 2026-12-25
+
+# 05-bilinear-forms
+
+def:bilinear-form:
+  - decl: [LinearMap.BilinForm, LinearMap.BilinForm.IsSymm,
+      LinearMap.BilinForm.IsAlt, LinearMap.BilinForm.toMatrix]
+    match: definition
+    note: >-
+      For modules over a commutative semiring. The last declaration is the
+      matrix with respect to a basis. A name for skew-symmetric forms was not
+      found in Mathlib, but it is in Tau Ceti.
+    checked: 2026-12-25
+  - decl: LinearMap.BilinForm.skewSubmodule
+    source: tauceti
+    match: partial
+    note: >-
+      This is the name for skew-symmetric forms: the submodule of the bilinear
+      forms B with B(y, x) = −B(x, y) for all x and y, over a commutative ring.
+      Together with the declarations of Mathlib this gives all notions of the
+      definition.
+    checked: 2026-12-25
+
+prop:gram-matrix:
+  - decl: [LinearMap.BilinForm.toMatrix,
+      LinearMap.BilinForm.apply_eq_dotProduct_toMatrix_mulVec,
+      LinearMap.BilinForm.toMatrix_mul_basis_toMatrix,
+      LinearMap.BilinForm.isSymm_toMatrix_iff_isSymm,
+      LinearMap.BilinForm.IsAlt.neg_eq, LinearMap.isAlt_iff_eq_neg_flip]
+    match: partial
+    note: >-
+      The first two declarations are (1), the third one is (2), the fourth one
+      is the first statement of (3), the fifth one is the first statement of
+      (4), and the last one is the second statement of (4) for rings of
+      characteristic 0 without zero divisors. The matrices of skew-symmetric and
+      alternating forms are not among these declarations.
+    checked: 2026-12-25
+  - decl: [Matrix.isAlt_toBilin'_iff, Matrix.diag_eq_zero_of_transpose_eq_neg]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the criterion for alternating forms in part (3),
+      over any commutative ring, for the form on Rⁿ with the given matrix. By
+      the second one, a matrix with Gᵀ = −G has zeros on the diagonal if x + x =
+      0 implies x = 0 in R. With the first declaration this gives the second
+      statement of part (4) in the generality of the page. The criterion for
+      skew-symmetric forms in part (3) is not among these declarations.
+    checked: 2026-12-25
+
+def:nondegenerate-bilinear-form:
+  - decl: LinearMap.BilinForm.Nondegenerate
+    match: definition
+    note: >-
+      The definition has the same two conditions, for modules over a commutative
+      semiring. The radical is the kernel of the map from the module to its
+      dual.
+    checked: 2026-12-25
+
+thm:nondegenerate-bilinear-forms:
+  - decl: [LinearMap.BilinForm.Nondegenerate.ofSeparatingLeft,
+      LinearMap.BilinForm.Nondegenerate.ofSeparatingRight,
+      LinearMap.BilinForm.nondegenerate_iff_det_ne_zero, LinearMap.BilinForm.toDual,
+      LinearMap.BilinForm.dualBasis, LinearMap.BilinForm.dualBasis_eq_iff,
+      LinearMap.BilinForm.dualBasis_repr_apply]
+    match: same
+    note: >-
+      The first four declarations are the equivalences; that (5) implies (2) is
+      immediate. The last three are the dual basis, its uniqueness, and the
+      coordinates with respect to it.
+    checked: 2026-12-25
+
+def:bilinear-orthogonal-complement:
+  - decl: [LinearMap.BilinForm.orthogonal, LinearMap.BilinForm.iIsOrtho]
+    match: definition
+    note: >-
+      For every bilinear form on a module, with the same order of the arguments.
+      The second declaration is the orthogonality of a family of vectors, here
+      of a basis.
+    checked: 2026-12-25
+
+thm:bilinear-orthogonal-complement:
+  - decl: [LinearMap.BilinForm.finrank_add_finrank_orthogonal,
+      LinearMap.BilinForm.restrict_nondegenerate_iff_isCompl_orthogonal,
+      LinearMap.BilinForm.isCompl_orthogonal_iff_disjoint,
+      LinearMap.BilinForm.finrank_orthogonal,
+      LinearMap.BilinForm.orthogonal_orthogonal]
+    match: same
+    note: >-
+      For reflexive forms, which are the forms for which B(x, y) = 0 implies
+      B(y, x) = 0; over a field these are the symmetric and the alternating
+      forms. The first declaration is (1), the next two are (2), and the last
+      two are the formulas in (3); the formula for the dimension holds for every
+      nondegenerate form. The last statement of (3) is (2) for W and for its
+      complement.
+    checked: 2026-12-25
+
+thm:orthogonal-bases:
+  - decl: [LinearMap.BilinForm.exists_orthogonal_basis,
+      Matrix.isSymm_toBilin'_iff_isSymm,
+      LinearMap.BilinForm.toMatrix_mul_basis_toMatrix,
+      LinearMap.BilinForm.iIsOrtho.nondegenerate_iff_not_isOrtho_basis_self]
+    match: partial
+    note: >-
+      The first declaration is the existence of the basis, over a field in which
+      2 is invertible. The next two give the statement on matrices: the form
+      with the symmetric matrix G is symmetric, and its matrix with respect to
+      an orthogonal basis is PᵀGP, where the columns of P are the vectors of
+      that basis. The last one is the criterion for nondegenerate forms, for
+      modules over a domain. The basis of the radical is not among these
+      declarations.
+    checked: 2026-12-25
+  - decl: [LinearMap.BilinForm.iIsOrtho.apply_basis_left,
+      Matrix.IsSymm.exists_isUnit_transpose_mul_mul_eq_diagonal]
+    source: tauceti
+    match: partial
+    note: >-
+      For an orthogonal basis b, over any commutative semiring, B(bᵢ, x) is the
+      i-th coordinate of x multiplied by B(bᵢ, bᵢ). So over a field x is in the
+      radical if and only if its i-th coordinate is 0 for all i with B(bᵢ, bᵢ) ≠
+      0, which gives the statement on the basis of the radical, in any
+      characteristic. The second declaration is the statement on symmetric
+      matrices, if 2 is invertible. Together with the declarations of Mathlib
+      this is the whole theorem.
+    checked: 2026-12-25
+
+thm:alternating-bilinear-forms:
+  - decl: [LinearMap.BilinForm.IsAlt.exists_basis_toMatrix_eq_fromBlocks,
+      LinearMap.BilinForm.IsAlt.finrank_ker_mod_two,
+      LinearMap.BilinForm.IsAlt.even_finrank,
+      Matrix.isSquare_det_of_transpose_eq_neg_of_diag_eq_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration gives a basis e₁, …, e_g, f₁, …, f_g, g₁, …, g_r of
+      a free module of finite rank over a principal ideal domain, for every
+      alternating form B, with B(eᵢ, fᵢ) = dᵢ = −B(fᵢ, eᵢ), dᵢ ≠ 0, and the
+      value 0 at all other pairs. Over a field the vectors dᵢ⁻¹eᵢ instead of the
+      eᵢ give the basis of the page, and one reads off that the last r vectors
+      form a basis of the radical; this last fact is not a statement of its own
+      there. The next two declarations are the statements on dimensions: the
+      dimensions of the radical and of the space have the same parity, and the
+      dimension is even if the form is nondegenerate. The last one says that a
+      skew-symmetric matrix over a field with zeros on the diagonal has a
+      determinant that is a square.
+    checked: 2026-12-25
+
+ex:bilinear-forms:
+  - decl: [TauCeti.traceBilinForm_isSymm, TauCeti.traceBilinForm_nondegenerate,
+      TauCeti.traceBilinForm_single_single,
+      LinearMap.BilinForm.isUnit_two_of_iIsOrtho_toBilin'_hyperbolic]
+    source: tauceti
+    match: partial
+    note: >-
+      The first three declarations are part (1), over any commutative semiring:
+      the form tr(XY) on the square matrices is symmetric and nondegenerate, and
+      its values at the matrices with one entry show that the matrices E_ji are
+      the dual basis of the E_ij. The last one belongs to part (2): if the form
+      with the rows (0, 1) and (1, 0) has an orthogonal basis, then 2 is
+      invertible, so there is no such basis in characteristic 2. The rest of
+      part (2) and part (3), on infinite dimension, are not among these
+      declarations.
+    checked: 2026-12-25
+
+# 06-quadratic-forms
+
+def:quadratic-form:
+  - decl: [QuadraticMap, QuadraticForm, QuadraticMap.polar,
+      QuadraticMap.IsometryEquiv, QuadraticMap.Equivalent]
+    match: definition
+    note: >-
+      A quadratic form is a quadratic map with values in the ring; quadratic
+      maps may have values in any module. The definition asks for some bilinear
+      map B with Q(x + y) = Q(x) + Q(y) + B(x, y), which is then the polar form.
+    checked: 2026-12-25
+
+prop:quadratic-and-bilinear-forms:
+  - decl: [LinearMap.BilinMap.toQuadraticMap,
+      LinearMap.BilinMap.polar_toQuadraticMap,
+      QuadraticMap.sum_repr_sq_add_sum_repr_mul_polar,
+      LinearMap.BilinMap.toQuadraticMap_surjective,
+      QuadraticMap.associated_left_inverse, QuadraticMap.associated_rightInverse]
+    match: general
+    note: >-
+      For quadratic maps with values in a module. The first two declarations are
+      (1), the next two are (2), for modules with any basis, and the last two
+      are (3), where the associated bilinear map is one half of the polar form.
+    checked: 2026-12-25
+
+def:quadratic-radical:
+  - decl: [QuadraticMap.radical, QuadraticMap.mem_radical_iff',
+      QuadraticMap.radical_eq_ker_associated, QuadraticMap.Nondegenerate,
+      QuadraticMap.nondegenerate_iff_radical_eq_bot]
+    match: definition
+    note: >-
+      The radical is defined over any commutative ring by the conditions that
+      Q(v) = 0 and that v is in the kernel of the polar form. A nondegenerate
+      form is allowed a kernel of the polar form of rank 1, which plays a role
+      only if 2 is not invertible. The other declarations give the descriptions
+      on the page if 2 is invertible. A name for the rank was not found in
+      Mathlib.
+    checked: 2026-12-25
+
+thm:diagonalisation-of-quadratic-forms:
+  - decl: [LinearMap.BilinForm.exists_orthogonal_basis,
+      QuadraticForm.isometryEquivWeightedSumSquares,
+      QuadraticForm.finrank_radical_of_equiv_weightedSumSquares,
+      QuadraticForm.isometryEquivWeightedSumSquaresWeightedSumSquares]
+    match: same
+    note: >-
+      The first declaration is the existence of an orthogonal basis. The second
+      one is the isometry that such a basis b gives, with the weighted sum of
+      squares whose weights are the Q(bᵢ). The third one says that the dimension
+      of the radical is the number of the weights that are 0, and the last one
+      is the multiplication of the weights by squares.
+    checked: 2026-12-25
+
+def:quadratic-signature:
+  - decl: [QuadraticMap.PosDef, sigPos, sigNeg, sigPos_isGreatest,
+      sigNeg_isGreatest]
+    match: definition
+    note: >-
+      A form is negative definite if −Q is positive definite. sigPos and sigNeg
+      are the numbers p(Q) and q(Q), and the last two declarations say that the
+      largest dimensions are attained in finite dimension. If the dimension is
+      infinite, both numbers are 0 in Mathlib; the page does not define them.
+    checked: 2026-12-25
+
+thm:sylvester-law-of-inertia:
+  - decl: [QuadraticForm.isometryEquivWeightedSumSquares,
+      QuadraticForm.sigPos_of_equiv_weightedSumSquares,
+      QuadraticForm.sigNeg_of_equiv_weightedSumSquares,
+      QuadraticForm.sigPos_add_sigNeg_add_radical]
+    match: same
+    note: >-
+      By the first declaration an orthogonal basis b for Q gives an isometry of
+      Q with the weighted sum of squares whose weights are the Q(bᵢ). The next
+      two say that the numbers of the positive and of the negative weights are
+      sigPos Q and sigNeg Q, for every linearly ordered field. The last one is
+      the formula for the dimension.
+    checked: 2026-12-25
+
+thm:classification-of-quadratic-forms:
+  - decl: [QuadraticForm.isometryEquivSumSquares,
+      QuadraticForm.equivalent_weightedSumSquares_of_isAlgClosed,
+      QuadraticForm.equivalent_of_isAlgClosed,
+      QuadraticForm.equivalent_one_zero_neg_one_weighted_sum_squared,
+      QuadraticMap.Equivalent.sigPos_eq, QuadraticMap.Equivalent.sigNeg_eq]
+    match: partial
+    note: >-
+      Over an algebraically closed field a weighted sum of squares is isometric
+      to one with weights 0 and 1. If the characteristic is not 2, a
+      nondegenerate form is isometric to the sum of n squares, and two
+      nondegenerate forms on the same space are isometric. Over ℝ every form is
+      isometric to a weighted sum of squares with weights 1, 0, and −1. The
+      signature is the same for isometric forms over an ordered field. The
+      normal form over other ordered fields, the classification of all forms by
+      these numbers, and (3) are not among these declarations.
+    checked: 2026-12-25
+  - decl: [QuadraticForm.equivalent_iff_finrank_eq_and_sigPos_eq_and_sigNeg_eq,
+      QuadraticMap.IsometryEquiv.prodRadicalLift,
+      QuadraticMap.nondegenerate_lift_radical,
+      QuadraticForm.equivalent_iff_finrank_eq_of_isSepClosed,
+      LinearMap.IsSymmetric.sigPos_eq_finrank_pointSpectralSubspace,
+      LinearMap.IsSymmetric.sigNeg_eq_finrank_pointSpectralSubspace]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the second statement of part (2) for K = ℝ: two
+      real forms, degenerate or not, are isometric if and only if the spaces
+      have the same dimension and the forms have the same signature. The next
+      two give part (1): every form over a field is the orthogonal sum of the
+      zero form on its radical and the form on the quotient by the radical,
+      which is nondegenerate if the characteristic is not 2. The fourth one says
+      that two nondegenerate forms over a separably closed field of
+      characteristic different from 2 are isometric if and only if the
+      dimensions are equal. The last two are part (3) for a symmetric
+      endomorphism T of a Euclidean space: the positive index of the form ⟨Tx,
+      x⟩ is the dimension of the sum of the eigenspaces for the positive
+      eigenvalues, and in the same way for the negative ones. The page is the
+      case of ℝⁿ and T = G. Other ordered fields in part (2) are not covered.
+    checked: 2026-12-25
+
+ex:quadratic-forms:
+  - decl: [QuadraticForm.sigNeg_eq_one_of_discrim_pos,
+      QuadraticForm.sigNeg_eq_zero_of_discrim_nonpos,
+      QuadraticForm.sigNeg_eq_two_of_discrim_neg, TauCeti.equivalent_binary_iff,
+      TauCeti.polar_binaryQuadraticForm_of_charTwo,
+      TauCeti.QuadraticForm.polarBilin_weightedSumSquares]
+    source: tauceti
+    match: partial
+    note: >-
+      The first three declarations belong to part (1), over any ordered field,
+      with the discriminant b² − 4ac: the number q of the signature (p, q) is 1
+      if the discriminant is positive, it is 0 if a > 0 and the discriminant is
+      not positive, and it is 2 if a < 0 and the discriminant is negative. The
+      number p is not in them. By the fourth declaration two isometric forms ax²
+      + by² and cx² + dy² with units as coefficients satisfy that abcd is a
+      square, so x² + y² and x² + 2y² are not isometric over ℚ, as in part (2).
+      The last two belong to part (3): in characteristic 2 the polar form of xy
+      is xy′ + x′y, and the polar form of a sum ∑ aᵢxᵢ² is twice a bilinear
+      form, so it is 0.
+    checked: 2026-12-25

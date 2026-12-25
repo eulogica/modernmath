@@ -1,0 +1,255 @@
+\section{Bilinear forms}\label{sec:bilinear-forms}
+
+A bilinear form on a vector space is a scalar-valued function of two vectors that is linear in each of them. With respect to a basis of a
+finite-dimensional space it is given by a square matrix. The dot product $x_1y_1+x_2y_2$ on $\mathbb{R}^2$ is symmetric, and its matrix with
+respect to the standard basis is the unit matrix; the determinant $x_1y_2-x_2y_1$ of two vectors is alternating, and its matrix has the rows
+$(0,1)$ and $(-1,0)$.
+
+This page contains bilinear forms and their matrices (Definition~\ref{def:bilinear-form} and Proposition~\ref{prop:gram-matrix}); nondegenerate forms
+(Definition~\ref{def:nondegenerate-bilinear-form}), with criteria for nondegeneracy in finite dimension and the dual basis
+(Theorem~\ref{thm:nondegenerate-bilinear-forms}); orthogonal complements (Definition~\ref{def:bilinear-orthogonal-complement} and
+Theorem~\ref{thm:bilinear-orthogonal-complement}); the existence of orthogonal bases for symmetric forms in characteristic different from
+$2$ (Theorem~\ref{thm:orthogonal-bases}); the classification of alternating forms (Theorem~\ref{thm:alternating-bilinear-forms}); and
+examples (Example~\ref{ex:bilinear-forms}).
+
+\paragraph{Conventions.} On this page $R$ is a commutative ring with unit element and $K$ is a field. Bases of modules, coordinates, and
+matrices are as on the page Determinants (Page~\ref{sec:determinants}). The transpose of a matrix $A$ is $A^{\mathsf T}$, and an element of
+$R^n$ is a column, so that $x^{\mathsf T}y=x_1y_1+\dots+x_ny_n$ for $x,y\in R^n$. The dual space of a vector space $V$ over $K$ is the space
+$V^*$ of the linear maps $V\to K$. If $b_1,\dots,b_n$ is a basis of $V$, then the coordinate functions form a basis of $V^*$, so
+$\dim V^*=\dim V$ if $V$ has finite dimension.
+
+\begin{definition}[Bilinear forms]\label{def:bilinear-form}
+\uses{def:alternating-map}
+\source{\cite[Chapter~XV, Section~1, p.~571]{Lang2002}; \cite[Definition~1.1]{ElmanKarpenkoMerkurjev2008}}
+Let $M$ be a module over $R$. A \emph{bilinear form} on $M$ is a multilinear form $B\colon M\times M\to R$ in two variables: the maps
+$x\mapsto B(x,y)$ and $y\mapsto B(x,y)$ are linear. It is
+\begin{enumerate}
+\item \emph{symmetric} if $B(x,y)=B(y,x)$ for all $x,y\in M$;
+\item \emph{alternating} if $B(x,x)=0$ for all $x\in M$;
+\item \emph{skew-symmetric} if $B(x,y)=-B(y,x)$ for all $x,y\in M$.
+\end{enumerate}
+If $b_1,\dots,b_n$ is a basis of $M$, then the matrix $G=(B(b_i,b_j))\in M_n(R)$ is the \emph{matrix} of $B$, or its Gram matrix, with
+respect to this basis.
+\end{definition}
+
+\begin{proposition}[Matrices of bilinear forms]\label{prop:gram-matrix}
+\uses{def:bilinear-form}
+\source{\cite[Section~1, pp.~11--12]{ElmanKarpenkoMerkurjev2008}; \cite[Results~9.5, 9.7, 9.16, and~9.17]{Axler2024}}
+Let $M$ be a module over $R$ with a basis $b_1,\dots,b_n$.
+\begin{enumerate}
+\item Let $x,y\in M$ have the coordinate columns $\xi,\eta\in R^n$. If $B$ is a bilinear form with the matrix $G$, then
+  $B(x,y)=\xi^{\mathsf T}G\eta$. This gives a bijection between the bilinear forms on $M$ and the matrices in $M_n(R)$.
+\item Let $c_1,\dots,c_m$ be another basis of $M$, and let $P$ be the matrix whose $j$-th column consists of the coordinates of $c_j$ with
+  respect to $b_1,\dots,b_n$. Then the matrix of $B$ with respect to $c_1,\dots,c_m$ is $P^{\mathsf T}GP$.
+\item The form $B$ is symmetric if and only if $G^{\mathsf T}=G$. It is skew-symmetric if and only if $G^{\mathsf T}=-G$, and alternating if
+  and only if moreover all diagonal entries of $G$ are zero.
+\item Every alternating form is skew-symmetric. If $2r=0$ implies $r=0$ for $r\in R$, then every skew-symmetric form is alternating.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{def:bilinear-form}
+(1) If $x=\sum_i\xi_ib_i$ and $y=\sum_j\eta_jb_j$, then $B(x,y)=\sum_{i,j}\xi_i\eta_jB(b_i,b_j)=\xi^{\mathsf T}G\eta$. For every
+$G\in M_n(R)$ this formula defines a bilinear form with the matrix $G$.
+
+(2) If $x=\sum_j\xi'_jc_j$, then the coordinate column of $x$ with respect to $b_1,\dots,b_n$ is $P\xi'$. So
+$B(x,y)=(P\xi')^{\mathsf T}G(P\eta')=\xi'^{\mathsf T}(P^{\mathsf T}GP)\eta'$, and the values at the $c_i$ and $c_j$ are the entries of
+$P^{\mathsf T}GP$.
+
+(4) If $B$ is alternating, then $0=B(x+y,x+y)=B(x,x)+B(x,y)+B(y,x)+B(y,y)=B(x,y)+B(y,x)$. If $B$ is skew-symmetric, then $2B(x,x)=0$.
+
+(3) As $B(y,x)=\eta^{\mathsf T}G\xi=\xi^{\mathsf T}G^{\mathsf T}\eta$, the matrix of the form $(x,y)\mapsto B(y,x)$ is $G^{\mathsf T}$. This
+gives the first two statements by (1). If $B$ is alternating, then $G^{\mathsf T}=-G$ by (4), and the entries $B(b_i,b_i)$ are $0$. If $G$
+has these properties, then $B(x,x)=\sum_i\xi_i^2B(b_i,b_i)+\sum_{i<j}\xi_i\xi_j\bigl(B(b_i,b_j)+B(b_j,b_i)\bigr)=0$.
+\end{proof}
+
+\begin{definition}[Nondegenerate bilinear forms]\label{def:nondegenerate-bilinear-form}
+\uses{def:bilinear-form, prop:alternating-maps}
+\source{\cite[Chapter~XV, Section~1, p.~572]{Lang2002}}
+A bilinear form $B$ on a vector space $V$ over $K$ is \emph{nondegenerate} if for every $v\in V$ with $v\neq0$ there are $w,w'\in V$ with
+$B(v,w)\neq0$ and $B(w',v)\neq0$. If $B$ is symmetric or alternating, then $B(w,v)=\pm B(v,w)$ for all $v,w\in V$, by
+Proposition~\ref{prop:alternating-maps}(2) in the second case. So
+\[
+\begin{aligned}
+\operatorname{rad}B&=\{v\in V:B(v,w)=0\text{ for all }w\in V\}\\
+&=\{v\in V:B(w,v)=0\text{ for all }w\in V\}
+\end{aligned}
+\]
+is the \emph{radical} of $B$, and $B$ is nondegenerate if and only if $\operatorname{rad}B=\{0\}$.
+\end{definition}
+
+\begin{theorem}[Nondegenerate forms in finite dimension]\label{thm:nondegenerate-bilinear-forms}
+\uses{def:nondegenerate-bilinear-form, def:determinant, def:dimension}
+\source{\cite[Section~1, p.~11]{ElmanKarpenkoMerkurjev2008}; \cite[Chapter~XV, Section~1, p.~572]{Lang2002}}
+Let $B$ be a bilinear form on a finite-dimensional vector space $V$ over $K$, and let $G$ be its matrix with respect to a basis of $V$. The
+following are equivalent:
+\begin{enumerate}
+\item $B$ is nondegenerate;
+\item if $v\in V$ and $B(v,w)=0$ for all $w\in V$, then $v=0$;
+\item if $v\in V$ and $B(w,v)=0$ for all $w\in V$, then $v=0$;
+\item $\det G\neq0$;
+\item the map $V\to V^*$ that sends $v$ to the linear map $w\mapsto B(v,w)$ is bijective.
+\end{enumerate}
+In this case there is for every basis $b_1,\dots,b_n$ of $V$ exactly one family $c_1,\dots,c_n$ in $V$ with $B(c_i,b_i)=1$ and
+$B(c_i,b_j)=0$ for $i\neq j$. It is a basis of $V$, the \emph{dual basis} for $B$, and $\sum_iB(v,b_i)c_i=v$ for all $v\in V$.
+\end{theorem}
+
+\begin{proof}
+\uses{def:nondegenerate-bilinear-form, prop:gram-matrix, cor:invertible-matrices, prop:determinant-transpose, cor:injective-surjective, prop:dimension-of-subspaces}
+Let $\xi$ be the coordinate column of $v$. We have $B(v,w)=0$ for all $w$ if and only if $\xi^{\mathsf T}G=0$, that is,
+$G^{\mathsf T}\xi=0$. By Corollary~\ref{cor:invertible-matrices}(2) this has only the solution $\xi=0$ if and only if
+$\det G^{\mathsf T}=\det G$ is not zero. So (2) and (4) are equivalent. In the same way (3) says that $G\xi=0$ implies $\xi=0$, and is
+equivalent to (4). Hence (1), which is the conjunction of (2) and (3), is equivalent to each of them. The map in (5) is linear, and (2) says
+that it is injective. As $\dim V^*=\dim V$, this means that it is bijective (Corollary~\ref{cor:injective-surjective}).
+
+Let $B$ be nondegenerate. By (5) there is exactly one $c_i\in V$ such that $w\mapsto B(c_i,w)$ is the $i$-th coordinate function of the
+basis $b_1,\dots,b_n$; these are the conditions in the statement. If $v\in V$, then $v-\sum_iB(v,b_i)c_i$ is mapped to $0$ in (5), since its
+value at each $b_j$ is $0$. So it is $0$. Hence $c_1,\dots,c_n$ span $V$, and they form a basis by Proposition~\ref{prop:dimension-of-subspaces}(2).
+\end{proof}
+
+\begin{definition}[Orthogonal complement]\label{def:bilinear-orthogonal-complement}
+\uses{def:bilinear-form, prop:alternating-maps}
+\source{\cite[Section~1.A, p.~13]{ElmanKarpenkoMerkurjev2008}}
+Let $B$ be a symmetric or alternating bilinear form on a vector space $V$. Vectors $v,w\in V$ are \emph{orthogonal} for $B$ if $B(v,w)=0$;
+this is the same as $B(w,v)=0$, for alternating forms by Proposition~\ref{prop:alternating-maps}(2). The \emph{orthogonal complement} of a
+subspace $W$ of $V$ is the subspace
+\[
+W^\perp=\{v\in V:B(w,v)=0\text{ for all }w\in W\}.
+\]
+A basis $b_1,\dots,b_n$ of $V$ is \emph{orthogonal} for $B$ if $B(b_i,b_j)=0$ for $i\neq j$, that is, if the matrix of $B$ is a diagonal matrix.
+\end{definition}
+
+\begin{theorem}[Orthogonal complements]\label{thm:bilinear-orthogonal-complement}
+\uses{def:bilinear-orthogonal-complement, def:nondegenerate-bilinear-form, def:dimension}
+\source{\cite[Propositions~1.5 and~1.6]{ElmanKarpenkoMerkurjev2008}; \cite[Chapter~XV, Proposition~1.2]{Lang2002}}
+Let $B$ be a symmetric or alternating bilinear form on a finite-dimensional vector space $V$ over $K$, and let $W$ be a subspace of $V$.
+\begin{enumerate}
+\item We have $\dim W+\dim W^\perp=\dim V+\dim(W\cap\operatorname{rad}B)$.
+\item The restriction of $B$ to $W$ is nondegenerate if and only if $W\cap W^\perp=\{0\}$, and if and only if every element of $V$ is in
+  exactly one way the sum of an element of $W$ and an element of $W^\perp$.
+\item If $B$ is nondegenerate, then $\dim W^\perp=\dim V-\dim W$ and $(W^\perp)^\perp=W$, and the restriction of $B$ to $W$ is nondegenerate
+  if and only if its restriction to $W^\perp$ is.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{def:bilinear-orthogonal-complement, def:nondegenerate-bilinear-form, thm:rank-nullity, cor:dimension-formulas, prop:dimension-of-subspaces, prop:linear-maps-on-a-basis}
+(1) The linear map $W\to V^*$ that sends $w$ to $v\mapsto B(w,v)$ has the kernel $W\cap\operatorname{rad}B$. Let $\varphi_1,\dots,\varphi_d$
+be a basis of its image, so $d=\dim W-\dim(W\cap\operatorname{rad}B)$ by Theorem~\ref{thm:rank-nullity}. Then $W^\perp$ is the kernel of the
+linear map $\varphi\colon V\to K^d$, $v\mapsto(\varphi_1(v),\dots,\varphi_d(v))$. This map is surjective: otherwise there is a linear map
+$K^d\to K$ that is not zero, and is zero on $\varphi(V)$; it has the form $x\mapsto\sum_ia_ix_i$, so $\sum_ia_i\varphi_i=0$ with
+coefficients that are not all zero, and $\varphi_1,\dots,\varphi_d$ are not linearly independent. Hence $\dim W^\perp=\dim V-d$ by
+Theorem~\ref{thm:rank-nullity}.
+
+(2) The radical of the restriction is $W\cap W^\perp$. This gives the first equivalence. If every element of $V$ is in exactly one way a sum
+$w+w'$ with $w\in W$ and $w'\in W^\perp$, then $W\cap W^\perp=\{0\}$. Conversely let $W\cap W^\perp=\{0\}$. The sums $w+w'$ are then
+uniquely determined by $w$ and $w'$, and they form a subspace of dimension $\dim W+\dim W^\perp\geq\dim V$ by
+Corollary~\ref{cor:dimension-formulas} and (1), so this subspace is $V$.
+
+(3) If $\operatorname{rad}B=\{0\}$, then (1) gives the first equation, and for $W^\perp$ in the place of $W$ it gives
+$\dim(W^\perp)^\perp=\dim W$. Clearly $W\subseteq(W^\perp)^\perp$, so the two are equal. The last statement follows from (2), since
+$W^\perp\cap(W^\perp)^\perp=W^\perp\cap W$.
+\end{proof}
+
+\begin{theorem}[Orthogonal bases for symmetric forms]\label{thm:orthogonal-bases}
+\uses{def:bilinear-orthogonal-complement, def:nondegenerate-bilinear-form}
+\source{\cite[Chapter~XV, Theorem~3.1]{Lang2002}; \cite[Corollary~1.9 and p.~14]{ElmanKarpenkoMerkurjev2008}; \cite[Result~9.12]{Axler2024}}
+Let $K$ be a field of characteristic different from $2$, and let $B$ be a symmetric bilinear form on a finite-dimensional vector space $V$
+over $K$. Then $V$ has a basis that is orthogonal for $B$. In other words, for every symmetric matrix $G\in M_n(K)$ there is an
+invertible matrix $P\in M_n(K)$ such that $P^{\mathsf T}GP$ is a diagonal matrix.
+
+If $b_1,\dots,b_n$ is an orthogonal basis for $B$, over a field of any characteristic, then the $b_i$ with $B(b_i,b_i)=0$ form a basis of
+$\operatorname{rad}B$. In particular $B$ is nondegenerate if and only if $B(b_i,b_i)\neq0$ for all $i$.
+\end{theorem}
+
+\begin{proof}
+\uses{def:bilinear-orthogonal-complement, def:nondegenerate-bilinear-form, thm:bilinear-orthogonal-complement, prop:gram-matrix, cor:invertible-matrices}
+The first statement is proved by induction on $\dim V$. If $B=0$, every basis is orthogonal. Otherwise let $B(x,y)\neq0$. Since
+\[
+2B(x,y)=B(x+y,x+y)-B(x,x)-B(y,y)
+\]
+and $2\neq0$ in $K$, there is $b\in V$ with $B(b,b)\neq0$. The restriction of $B$ to $W=Kb$ is nondegenerate, so $V$ is the direct sum of
+$W$ and $W^\perp$ by Theorem~\ref{thm:bilinear-orthogonal-complement}(2). By the induction hypothesis $W^\perp$ has an orthogonal basis, and
+together with $b$ it is an orthogonal basis of $V$. For the statement on matrices take the form on $K^n$ with the matrix $G$ and use
+Proposition~\ref{prop:gram-matrix}(2); the matrix $P$ is invertible, because its columns form a basis of $K^n$
+(Corollary~\ref{cor:invertible-matrices}).
+
+For the last statement let $v=\sum_ix_ib_i$. Then $B(v,b_j)=x_jB(b_j,b_j)$. So $v\in\operatorname{rad}B$ if and only if $x_j=0$ for all $j$
+with $B(b_j,b_j)\neq0$.
+\end{proof}
+
+\begin{theorem}[Classification of alternating forms]\label{thm:alternating-bilinear-forms}
+\uses{def:bilinear-form, def:nondegenerate-bilinear-form, def:determinant}
+\source{\cite[Chapter~XV, Theorem~8.1 and Corollary~8.2]{Lang2002}; \cite[Proposition~1.8]{ElmanKarpenkoMerkurjev2008}}
+Let $B$ be an alternating bilinear form on a finite-dimensional vector space $V$ over a field $K$ of any characteristic. Then there is a basis
+\[
+e_1,f_1,\dots,e_m,f_m,g_1,\dots,g_r
+\]
+of $V$ with $B(e_i,f_i)=1=-B(f_i,e_i)$ for $i=1,\dots,m$, such that $B$ is zero at all other pairs of elements of the basis. The elements
+$g_1,\dots,g_r$ form a basis of $\operatorname{rad}B$. In particular $\dim V-\dim\operatorname{rad}B$ is even, and the dimension of a space
+with a nondegenerate alternating form is even. The determinant of the matrix of $B$ with respect to any basis of $V$ is a square in $K$.
+\end{theorem}
+
+\begin{proof}
+\uses{def:bilinear-form, def:nondegenerate-bilinear-form, prop:gram-matrix, thm:bilinear-orthogonal-complement, thm:determinant-product, prop:determinant-transpose, prop:determinant-rules, thm:nondegenerate-bilinear-forms}
+The first statement is proved by induction on $\dim V$. If $B=0$, take $m=0$ and any basis. Otherwise there are $e,f\in V$ with
+$B(e,f)\neq0$, and if we multiply $f$ by a scalar, we get $B(e,f)=1$. These elements are linearly independent: from $xe+yf=0$ we get
+$0=B(e,xe+yf)=y$ and $0=B(xe+yf,f)=x$. The matrix of the restriction of $B$ to the subspace $W$ spanned by $e$ and $f$ has the rows $(0,1)$
+and $(-1,0)$ and the determinant $1$. So $V$ is the direct sum of $W$ and $W^\perp$ by Theorems~\ref{thm:nondegenerate-bilinear-forms}
+and~\ref{thm:bilinear-orthogonal-complement}(2). Now apply the induction hypothesis to $W^\perp$.
+
+Let $v=\sum_i(x_ie_i+y_if_i)+\sum_kz_kg_k$. Then $B(v,f_i)=x_i$ and $B(e_i,v)=y_i$. So $v\in\operatorname{rad}B$ if and only if all $x_i$
+and $y_i$ are $0$. The determinant of the matrix of $B$ with respect to the basis in the statement is $1$ if $r=0$, and $0$ if $r>0$, since
+then the matrix has a column of zeros. For another basis it is multiplied by $\det(P)^2$, by Proposition~\ref{prop:gram-matrix}(2).
+\end{proof}
+
+\begin{example}[Bilinear forms with special properties]\label{ex:bilinear-forms}
+\uses{def:nondegenerate-bilinear-form, def:bilinear-orthogonal-complement, thm:orthogonal-bases, thm:nondegenerate-bilinear-forms, thm:bilinear-orthogonal-complement, def:matrix-trace, prop:trace-of-a-product}
+\begin{enumerate}
+\item On $M_n(K)$ the form $B(X,Y)=\operatorname{tr}(XY)$ is symmetric by Proposition~\ref{prop:trace-of-a-product}. It is nondegenerate: if
+  $E_{ij}$ is the matrix with the entry $1$ in row $i$ and column $j$ and $0$ elsewhere, then $\operatorname{tr}(XE_{ji})$ is the entry of
+  $X$ in row $i$ and column $j$. The dual basis of the $E_{ij}$ consists of the matrices $E_{ji}$.
+\item Let $B$ be the form on $K^2$ whose matrix has the rows $(0,1)$ and $(1,0)$. It is symmetric and nondegenerate, and its restriction to
+  the subspace $W$ spanned by $e_1$ is zero, so $W^\perp=W$. If the characteristic of $K$ is not $2$, then $e_1+e_2$ and $e_1-e_2$ form an
+  orthogonal basis. If it is $2$, then $B$ is alternating, and there is no orthogonal basis: the matrix of $B$ would be a diagonal matrix
+  with zeros on the diagonal, but $B\neq0$.
+\item In infinite dimension a nondegenerate form need not give a bijection of $V$ and $V^*$. On the space $V=K[t]$ let
+  $B(\sum_ia_it^i,\sum_ib_it^i)=\sum_ia_ib_i$. This form is symmetric and nondegenerate, and the linear map $V\to K$, $p\mapsto p(1)$, is
+  not of the form $q\mapsto B(p,q)$, since $B(p,t^i)=0$ if $i$ is larger than the degree of $p$. For the subspace $W$ of the polynomials $p$
+  with $p(1)=0$ we have $W^\perp=\{0\}$ and $(W^\perp)^\perp\neq W$.
+\end{enumerate}
+\end{example}
+
+A symmetric bilinear form over the real numbers with $B(v,v)>0$ for all $v\neq0$ is an inner product. For a symmetric operator on a
+finite-dimensional space with an inner product there is even an orthonormal basis of eigenvectors
+(Theorem~\ref{thm:finite-dimensional-spectral-theorem}).
+
+\history
+
+The theorem that a quadratic form with real coefficients can be written as a sum of multiples of squares of linear forms, which is the
+statement of Theorem~\ref{thm:orthogonal-bases} for the real numbers, is usually attributed to Lagrange, who proved it in 1759; a proof by
+completing squares is given by Ghys and Ranicki \cite[Section~1.2, pp.~7--8]{GhysRanicki2016}. Bilinear forms and their matrices were
+studied by Frobenius in his paper of 1878 on linear substitutions and bilinear forms \cite{Frobenius1878}. In the paper that he published in
+1879 on total differential equations he called $m$ the rank of a determinant if all its subdeterminants of degree $m+1$ are zero but not all
+those of degree $m$ are \cite[p.~1]{Frobenius1879}.
+
+The page follows Section~1 of the book of Elman, Karpenko, and Merkurjev \cite{ElmanKarpenkoMerkurjev2008} and Sections~1, 3, and~8 of
+Chapter~XV of the book of Lang \cite{Lang2002}. Both treat symmetric and alternating forms together, the former over fields of any
+characteristic. The matrices of bilinear forms are treated in Section~9A of the book of Axler \cite{Axler2024}, over the real and the complex numbers.
+
+% formalisation-note
+
+The formalisation links to Mathlib on this page point to the directory \nolinkurl{Mathlib/LinearAlgebra}. Bilinear forms are defined in
+\texttt{BilinearMap} (by Kenny Lau and Mario Carneiro). Their properties, orthogonal complements, and the dual basis are in
+\texttt{BilinearForm} (by Andreas Swerdlow and Kexing Ying), the comparison of alternating and skew-symmetric forms in
+\nolinkurl{SesquilinearForm/Basic} (by Andreas Swerdlow), the matrices in \nolinkurl{Matrix/BilinearForm} (by Anne Baanen and Kexing Ying),
+and orthogonal bases in \nolinkurl{QuadraticForm/Basic} (by Anne Baanen, Kexing Ying, and Eric Wieser). Mathlib states the results on
+orthogonal complements for reflexive forms, that is, forms for which $B(x,y)=0$ implies $B(y,x)=0$. A classification of alternating forms
+and a name for skew-symmetric forms were not found in Mathlib, but they are in Tau Ceti, in the directory \nolinkurl{TauCeti/LinearAlgebra}
+(by the Tau Ceti contributors). The classification, for free modules over principal ideal domains, is in
+\nolinkurl{BilinearForm/ElementaryDivisors.lean}, with the dimensions in \nolinkurl{BilinearForm/SymplecticBasis.lean} and the determinant
+in \nolinkurl{Matrix/Determinant/Skew.lean}; the skew-symmetric forms are in \nolinkurl{BilinearForm/Symmetric.lean}. Other files there
+contain the criterion for the matrix of an alternating form (\nolinkurl{Matrix/BilinearForm.lean} and
+\nolinkurl{Matrix/Alternating/Basic.lean}) and the coordinates with respect to an orthogonal basis, which give the radical
+(\nolinkurl{BilinearForm/Diagonalization.lean}). The form $\operatorname{tr}(XY)$ on matrices is in
+\nolinkurl{TauCeti/Algebra/Lie/GeneralLinear/TraceForm.lean}.
