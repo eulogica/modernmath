@@ -7086,6 +7086,142 @@
    "start": 210,
    "kind": "theorem"
   },
+  "Complex.Gamma": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+   "line": 287,
+   "end": 288,
+   "start": 286,
+   "kind": "def"
+  },
+  "Complex.GammaIntegral": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+   "line": 110,
+   "end": 111,
+   "start": 105,
+   "kind": "def"
+  },
+  "Complex.GammaIntegral_convergent": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+   "line": 87,
+   "end": 103,
+   "start": 84,
+   "kind": "theorem"
+  },
+  "Complex.GammaSeq": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Beta",
+   "line": 230,
+   "end": 231,
+   "start": 228,
+   "kind": "def"
+  },
+  "Complex.GammaSeq_tendsto_Gamma": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Beta",
+   "line": 332,
+   "end": 358,
+   "start": 331,
+   "kind": "theorem"
+  },
+  "Complex.Gamma_add_one": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+   "line": 312,
+   "end": 317,
+   "start": 310,
+   "kind": "theorem"
+  },
+  "Complex.Gamma_eq_integral": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+   "line": 319,
+   "end": 320,
+   "start": 319,
+   "kind": "theorem"
+  },
+  "Complex.Gamma_mul_Gamma_eq_betaIntegral": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Beta",
+   "line": 124,
+   "end": 139,
+   "start": 123,
+   "kind": "theorem"
+  },
+  "Complex.Gamma_mul_Gamma_one_sub": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Beta",
+   "line": 395,
+   "end": 420,
+   "start": 394,
+   "kind": "theorem"
+  },
+  "Complex.Gamma_nat_eq_factorial": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+   "line": 325,
+   "end": 331,
+   "start": 325,
+   "kind": "theorem"
+  },
+  "Complex.Gamma_neg_nat_eq_zero": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+   "line": 344,
+   "end": 354,
+   "start": 343,
+   "kind": "theorem"
+  },
+  "Complex.Gamma_ofReal": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+   "line": 419,
+   "end": 420,
+   "start": 419,
+   "kind": "theorem"
+  },
+  "Complex.Gamma_one": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+   "line": 323,
+   "end": 323,
+   "start": 322,
+   "kind": "theorem"
+  },
+  "Complex.Gamma_zero": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+   "line": 340,
+   "end": 341,
+   "start": 338,
+   "kind": "theorem"
+  },
+  "Complex.betaIntegral": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Beta",
+   "line": 60,
+   "end": 61,
+   "start": 59,
+   "kind": "def"
+  },
+  "Complex.betaIntegral_convergent": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Beta",
+   "line": 78,
+   "end": 88,
+   "start": 77,
+   "kind": "theorem"
+  },
+  "Complex.betaIntegral_eval_nat_add_one_right": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Beta",
+   "line": 199,
+   "end": 215,
+   "start": 198,
+   "kind": "theorem"
+  },
   "Complex.isAddQuotientCoveringMap_exp": {
    "file": "Mathlib/Analysis/Complex/CoveringMap.lean",
    "module": "Mathlib.Analysis.Complex.CoveringMap",
@@ -7152,6 +7288,14 @@
    "start": 903,
    "kind": "theorem"
   },
+  "Complex.not_continuousAt_Gamma_neg_nat": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Deriv.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Deriv",
+   "line": 115,
+   "end": 129,
+   "start": 115,
+   "kind": "theorem"
+  },
   "Complex.orthonormalBasisOneI": {
    "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
@@ -7166,6 +7310,14 @@
    "line": 32,
    "end": 51,
    "start": 31,
+   "kind": "theorem"
+  },
+  "Complex.tendsto_self_mul_Gamma_nhds_zero": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Deriv.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Deriv",
+   "line": 103,
+   "end": 106,
+   "start": 102,
    "kind": "theorem"
   },
   "Complex.uniformContinuous_ringHom_eq_id_or_conj": {
@@ -53246,6 +53398,110 @@
    "start": 59,
    "kind": "theorem"
   },
+  "Real.Gamma": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+   "line": 402,
+   "end": 403,
+   "start": 401,
+   "kind": "def"
+  },
+  "Real.GammaIntegral_convergent": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+   "line": 66,
+   "end": 75,
+   "start": 65,
+   "kind": "theorem"
+  },
+  "Real.GammaSeq": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Beta",
+   "line": 495,
+   "end": 496,
+   "start": 493,
+   "kind": "def"
+  },
+  "Real.GammaSeq_tendsto_Gamma": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Beta",
+   "line": 499,
+   "end": 506,
+   "start": 498,
+   "kind": "theorem"
+  },
+  "Real.Gamma_add_one": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+   "line": 410,
+   "end": 413,
+   "start": 410,
+   "kind": "theorem"
+  },
+  "Real.Gamma_eq_integral": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+   "line": 405,
+   "end": 408,
+   "start": 405,
+   "kind": "theorem"
+  },
+  "Real.Gamma_mul_Gamma_add_half_of_pos": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/BohrMollerup.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.BohrMollerup",
+   "line": 447,
+   "end": 452,
+   "start": 444,
+   "kind": "theorem"
+  },
+  "Real.Gamma_mul_Gamma_one_sub": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Beta",
+   "line": 509,
+   "end": 512,
+   "start": 508,
+   "kind": "theorem"
+  },
+  "Real.Gamma_nat_eq_factorial": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+   "line": 422,
+   "end": 424,
+   "start": 422,
+   "kind": "theorem"
+  },
+  "Real.Gamma_neg_nat_eq_zero": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+   "line": 439,
+   "end": 441,
+   "start": 437,
+   "kind": "theorem"
+  },
+  "Real.Gamma_one": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+   "line": 416,
+   "end": 417,
+   "start": 415,
+   "kind": "theorem"
+  },
+  "Real.Gamma_pos_of_pos": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+   "line": 443,
+   "end": 455,
+   "start": 443,
+   "kind": "theorem"
+  },
+  "Real.Gamma_zero": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+   "line": 433,
+   "end": 435,
+   "start": 431,
+   "kind": "theorem"
+  },
   "Real.Lp.fourierTransformCLM": {
    "file": "Mathlib/Analysis/Fourier/FourierTransform.lean",
    "module": "Mathlib.Analysis.Fourier.FourierTransform",
@@ -53268,6 +53524,14 @@
    "line": 1189,
    "end": 1192,
    "start": 1189,
+   "kind": "theorem"
+  },
+  "Real.convexOn_log_Gamma": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/BohrMollerup.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.BohrMollerup",
+   "line": 111,
+   "end": 120,
+   "start": 111,
    "kind": "theorem"
   },
   "Real.diam_Icc": {
@@ -53324,6 +53588,14 @@
    "line": 694,
    "end": 704,
    "start": 692,
+   "kind": "theorem"
+  },
+  "Real.eq_Gamma_of_log_convex": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gamma/BohrMollerup.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gamma.BohrMollerup",
+   "line": 307,
+   "end": 318,
+   "start": 305,
    "kind": "theorem"
   },
   "Real.exists_seq_rat_strictAnti_tendsto": {

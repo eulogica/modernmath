@@ -1,5 +1,5 @@
 ---
-description: "Special functions, the area 33-XX of MSC2020 in ModernMath: its sub-areas and subjects, and the folders and files of Mathlib on them."
+description: "The gamma function and the beta integral, in the area 33-XX of MSC2020 in ModernMath."
 ---
 
 (sec-about-special-functions)=
@@ -7,13 +7,29 @@ description: "Special functions, the area 33-XX of MSC2020 in ModernMath: its su
 
 This area of [ModernMath](#sec-modernmath) is the area 33-XX of MSC2020, the
 Mathematics Subject Classification. Permanent tags assigned in this area begin
-with T.
+with T. Its pages treat the gamma function and the beta integral.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/33-XX/) shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed at the foot of the page.
+with its sub-areas and subjects. The folders and files of the formal library on these
+subjects are listed at the foot of the page. *33Bxx Elementary classical functions*
+treats the gamma function, its functional equation, its poles, Euler's limit formula,
+the reflection formula, the Bohr–Mollerup theorem, and the Legendre duplication formula
+([the gamma function](#sec-gamma-function)), and the beta integral, its convergence, its expression
+by values of the gamma function, and its values when one argument is a positive integer
+([the beta function](#sec-beta-function)).
+
+**Conventions.**
+The exponential is the series $\exp z=\sum_{n=0}^{\infty}z^n/n!$. On the real line it is a
+bijection from $\mathbb{R}$ onto $(0,\infty)$, and $\ln$ is its inverse. For $x>0$ and
+$s\in\mathbb{C}$, the power $x^s$ means $\exp(s\ln x)$. The sine and the cosine are
+$\sin z=(\exp(iz)-\exp(-iz))/(2i)$ and $\cos z=(\exp(iz)+\exp(-iz))/2$, and $\pi$ is the
+least positive real number such that $\sin\pi=0$. The natural numbers begin at zero, and
+$0!=1$. An integral of a continuous function of one real variable is a Riemann integral, improper
+at an endpoint that is open or infinite. A complex-valued integrand is integrated by separating
+the real and imaginary parts. The gamma function is undefined at the non-positive integers,
+where it has simple poles, and it is not given a value at those points.
 
 ```{toctree}
 :maxdepth: 1
@@ -21,6 +37,14 @@ subjects are listed at the foot of the page.
 
 [0-9]*
 ```
+
+% history
+
+The gamma function is introduced by the integral for positive real part and extended by dividing by
+the rising product ([the gamma function](#sec-gamma-function)). The non-positive integers are poles,
+described by the limit $(s+n)\Gamma(s)\to(-1)^n/n!$, rather than by assigning a value there. The beta
+integral is stated only for positive real parts ([the beta function](#sec-beta-function)). No source
+for these statements was opened for these pages, so the pages do not attribute them.
 
 % formalisation-note
 
