@@ -1,5 +1,5 @@
 ---
-description: "Sequences, series, summability, the area 40-XX of MSC2020 in ModernMath: its sub-areas and subjects, and the folders and files of Mathlib on them."
+description: "Sequences, series, and summability, the area 40-XX of MSC2020: sums of families, geometric series, reciprocal powers, and the Mathlib files on these subjects."
 ---
 
 (sec-about-sequences-series-summability)=
@@ -12,7 +12,24 @@ with U.
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/40-XX/) shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
+with its sub-areas and subjects. The pages treat the sum of a family, geometric
+series, and the series of reciprocal powers. *40Axx Convergence and
+divergence of infinite limiting processes* treats [sums of families in a
+commutative monoid](#sec-summable-families), [geometric series, comparison,
+alternating series, and Dirichlet's test](#sec-geometric-series), and [the
+$p$-series, the harmonic series, and Cauchy's condensation
+test](#sec-p-series).
+
+**Conventions.** The set $\mathbb{N}$ of natural numbers contains $0$.
+The sum of a family is the limit of its finite sums, indexed by all finite sets
+of indices and ordered by inclusion. Convergence of the ordered partial sums of
+a series indexed by $\mathbb{N}$ is a different condition, and it is not the
+unconditional convergence of a series in a Banach space
+({prf:ref}`def-unconditional-convergence`). A sum is named only when the
+family is summable and the codomain is a Hausdorff space. In a $p$-series the
+sum starts at the positive integers: the power $0^p$ is left undefined.
+
+The folders and files of Mathlib on these
 subjects are listed at the foot of the page.
 
 ```{toctree}
