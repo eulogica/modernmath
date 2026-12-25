@@ -17,10 +17,13 @@ relation.
 
 All spaces on this page are nonempty. Every compact metrizable space is homeomorphic
 to a compact subset of the Hilbert cube $Q=[0,1]^{\mathbb{N}}$
-({prf:ref}`thm-hilbert-cube`), and the space $K(Q)$ of nonempty compact subsets of
-$Q$, with the Vietoris topology ({prf:ref}`prop-homeomorphism-compact`), is compact
-metrizable; so homeomorphism of compact metrizable
-spaces is an equivalence relation on $K(Q)$. For a countable relational language
+({prf:ref}`thm-compact-metrizable`). The cube is metrizable by
+{prf:ref}`thm-hilbert-cube` and compact by {prf:ref}`thm-tychonoff`. Hence the space
+$K(Q)$ of nonempty compact subsets of $Q$, with the Vietoris topology
+({prf:ref}`def-vietoris-topology`), is compact by {prf:ref}`thm-vietoris-compact`
+and metrizable by {prf:ref}`cor-hausdorff-vietoris`, and homeomorphism of compact
+metrizable spaces is an equivalence relation on $K(Q)$
+({prf:ref}`prop-homeomorphism-compact`). For a countable relational language
 $L$, a *compact metrizable $L$-structure* is a compact metrizable space $M$
 with a closed relation $R^M\subseteq M^n$ for each $n$-ary symbol $R$ of $L$; it is a
 *compact metric structure* if a compatible metric is fixed. Two such

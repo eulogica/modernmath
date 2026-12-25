@@ -208,7 +208,8 @@ wrote that the problem had been proposed to him by Naudé, who had asked in how 
 first with different parts and then without this condition (Section 1 of {cite}`Euler1753Partitione`). The generating function of
 {prf:ref}`cor-partition-generating-function` is in a paper that Euler presented to the Academy of St. Petersburg on 6 April 1741 and
 in a letter to Nicolaus Bernoulli of 1 September 1742 (Section 2 of {cite}`Bell2005`). The sixteenth chapter of Euler's book of 1748 on the
-analysis of the infinite is about partitions as well (Section 1 of {cite}`Pak2006`).
+analysis of the infinite is about partitions as well (Section 1 of {cite}`Pak2006`). It has the generating function and
+{prf:ref}`cor-euler-odd-distinct`, which Euler proves there with infinite products (§§324–326, pp. 270–272 of {cite}`Euler1748`).
 
 Euler's paper on the partition of numbers was presented in 1750 and printed in 1753 (Section 5 of {cite}`Bell2005`). It contains
 {prf:ref}`cor-euler-odd-distinct` with a proof by infinite products, and Euler listed the ten partitions of $10$ of each kind

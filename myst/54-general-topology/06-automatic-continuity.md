@@ -60,6 +60,22 @@ sets $\varphi^{-1}(h_nV)$ cover $G$, so one of them, $A$, is non-meagre, and $A$
 has the Baire property. By {prf:ref}`thm-pettis`, $A^{-1}A$ contains an open
 neighbourhood of $1_G$, and
 $A^{-1}A\subseteq\varphi^{-1}(V^{-1}V)\subseteq\varphi^{-1}(U)$.
+
+Now let $\varphi(G)$ be non-meagre in $H$. We show first that $\varphi(U)$ is a
+neighbourhood of $1_H$ for every open neighbourhood $U$ of $1_G$. Let $V$ be an open
+neighbourhood of $1_G$ with $V^{-1}V\subseteq U$. If $\{g_n\}$ is dense in $G$, the sets
+$g_nV$ cover $G$, so the sets $\varphi(g_n)\varphi(V)$ cover $\varphi(G)$, and one of them
+is non-meagre. Translations of $H$ are homeomorphisms, so $\varphi(V)$ is non-meagre
+({prf:ref}`prop-meagre`). The open subset $V$ of the Polish space $G$ is a Polish space
+({prf:ref}`thm-gdelta-polish`), and $\varphi$ is continuous by the first part, so
+$\varphi(V)$ is analytic ({prf:ref}`def-analytic`) and has the Baire property
+({prf:ref}`def-baire-property`). By {prf:ref}`thm-pettis`, the set
+$\varphi(V)^{-1}\varphi(V)=\varphi(V^{-1}V)$, which is contained in $\varphi(U)$, contains
+an open neighbourhood of $1_H$.
+
+Finally, let $W\subseteq G$ be open and $g\in W$. Then $g^{-1}W$ is an open neighbourhood
+of $1_G$, so $\varphi(W)=\varphi(g)\varphi(g^{-1}W)$ is a neighbourhood of $\varphi(g)$.
+Hence $\varphi(W)$ is open.
 :::
 
 :::{prf:corollary}

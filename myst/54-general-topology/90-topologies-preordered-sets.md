@@ -222,7 +222,8 @@ Bourbaki's book calls the upper set topology of an ordered set the right topolog
 there states that the closure of $\{x\}$ is $(\leftarrow,x]$ in it, and that the topologies
 obtained in this way are those of the $T_0$ spaces in which every intersection of open sets is
 open (Chapter I, §1, Exercise 2 of {cite}`Bourbaki1989`). Alexandroff studied these spaces in 1937
-under the name of discrete spaces {cite:p}`Alexandroff1937`. The names Alexandroff topology and
+under the name of discrete spaces, and showed that they correspond to the partially ordered sets in
+this way (§1, no. 2, Theorem I, pp. 503–504 of {cite}`Alexandroff1937`). The names Alexandroff topology and
 upper topology are used in Goubault-Larrecq's book, which describes these topologies as the finest
 and the coarsest one with a given specialisation preorder (Propositions 4.2.11 and 4.2.12 of
 {cite}`GoubaultLarrecq2013`).

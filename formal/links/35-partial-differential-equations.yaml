@@ -1012,3 +1012,229 @@ ex:sector-exponent:
       harmonic, belongs to H¹, and is Hölder continuous with the exponent 1/2
       and with no larger exponent near the origin.
     checked: 2026-12-25
+
+lem:constant-coefficient-decay:
+  - decl: [TauCeti.PDE.setIntegral_ball_norm_gradient_sq_le_of_forall_energyFormH1_eq_zero, TauCeti.PDE.setIntegral_ball_norm_gradient_sub_setAverage_sq_le_of_forall_energyFormH1_eq_zero, TauCeti.PDE.exists_setIntegral_ball_inter_norm_gradient_sq_le, TauCeti.PDE.exists_setIntegral_ball_inter_norm_gradient_sub_inner_setAverage_div_smul_sq_le]
+    source: tauceti
+    match: same
+    note: >-
+      The first two are the inequalities in a ball, with explicit constants,
+      and the last two are those in a half-ball. The minimum over ξ is written
+      with the mean value of the gradient, or of its normal component, for
+      which it is attained.
+    checked: 2026-12-25
+
+lem:frozen-coefficients:
+  - decl: [TauCeti.PDE.setIntegral_ball_norm_gradient_sub_setAverage_sq_le_add_of_forall_energyFormH1_eq, TauCeti.PDE.setIntegral_norm_gradient_sq_le_add_of_frozen, TauCeti.PDE.setIntegral_norm_gradient_sub_setAverage_sq_le_add_of_frozen]
+    source: tauceti
+    match: partial
+    note: >-
+      In a ball and for b = 0 and c = 0, with the oscillation of the
+      coefficients in the place of rᵅ.
+    checked: 2026-12-25
+
+prop:gradient-decay:
+  - decl: [TauCeti.PDE.exists_setIntegral_norm_gradient_sub_setAverage_sq_le_of_holderOnWith]
+    source: tauceti
+    match: partial
+    note: >-
+      The inequality for ψ, in a ball and for b = 0 and c = 0.
+    checked: 2026-12-25
+
+thm:interior-gradient-holder:
+  - decl: [TauCeti.PDE.exists_holderOnWith_preciseRepresentative_gradient_ball_and_mul_norm_le, TauCeti.PDE.exists_holderOnWith_preciseRepresentative_gradient_of_holderOnWith_matrixBilinearForm_of_memLp]
+    source: tauceti
+    match: partial
+    note: >-
+      The estimate for b = 0 and c = 0. The first one is for balls with the
+      radii r and 2r, and the second one is for a set whose points have
+      distance at least R from the complement of Ω. Both have any exponent β ≤
+      α with β ≤ 1 − n/q, and the constants depend on the radius by explicit
+      powers.
+    checked: 2026-12-25
+
+thm:flat-boundary-gradient-holder:
+  - decl: [TauCeti.PDE.exists_holderOnWith_preciseRepresentative_restrict_gradient_of_holderOnWith_of_memLp]
+    source: tauceti
+    match: partial
+    note: >-
+      The estimate for b = 0 and c = 0, for any half-space, with the norm of
+      the gradient in L² in the place of the supremum of |u|. The function
+      vanishes on the flat boundary in the sense that it is defined on both
+      sides and is 0 on one of them.
+    checked: 2026-12-25
+
+def:boundary-class-ck-alpha:
+  - decl: [Set.HasC2HolderBoundary, Set.hasC2HolderBoundary_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The case k = 2. For k = 1 the graphs are written out in the hypotheses
+      of the theorems.
+    checked: 2026-12-25
+
+lem:holder-boundary-flattening:
+  - decl: [Set.HasC2HolderBoundary.exists_isChangeOfVariables_halfSpace]
+    source: tauceti
+    match: partial
+    note: >-
+      The case k = 2.
+    checked: 2026-12-25
+
+thm:global-gradient-holder:
+  - decl: [TauCeti.PDE.exists_holderOnWith_gradient_closure_of_sub_mem_w1p0Submodule_of_mass, TauCeti.PDE.existsUnique_sub_mem_w1p0Submodule_forall_energyFormH1_eq_and_holderOnWith_gradient_closure]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is item (1) for b = 0, and the second one is item (2) for
+      b = 0 and c = 0, with the norm of u − g in H¹(Ω) in the inequality.
+    checked: 2026-12-25
+
+ex:gradient-exponent:
+  - decl: [TauCeti.PDE.cuspCoefficient, TauCeti.PDE.exists_energyFormH1_cuspCoefficient_eq_zero_and_holderWith_and_not_holderOnWith_gradient]
+    source: tauceti
+    match: general
+    note: >-
+      The first one is the matrix, for any coordinate in the place of the
+      first one. The second one is the claim, for every bounded open set Ω
+      that contains 0, and also for α = 1.
+    checked: 2026-12-25
+
+prop:second-derivative-holder:
+  - decl: [TauCeti.PDE.exists_mem_nhds_holderOnWith_iteratedFDeriv_two_of_sum_smul_fderiv_fderiv, TauCeti.PDE.exists_holderOnWith_iteratedFDeriv_two_closedBall_of_sum_smul_fderiv_fderiv]
+    source: tauceti
+    match: partial
+    note: >-
+      In the interior. The first one is that the second derivatives are Hölder
+      near every point, and the second one is the estimate on small balls. The
+      operator is written with the sign + there.
+    checked: 2026-12-25
+
+cor:laplacian-hessian-holder:
+  - decl: [TauCeti.PDE.exists_holderWith_iteratedFDeriv_two_of_holderWith_laplacian]
+    source: tauceti
+    match: partial
+    note: >-
+      For bounded functions u whose second derivatives are Hölder with some
+      constant.
+    checked: 2026-12-25
+
+thm:interior-schauder:
+  - decl: [TauCeti.PDE.exists_mem_nhds_holderOnWith_iteratedFDeriv_two_of_sum_smul_fderiv_fderiv_add_fderiv_add_mul, TauCeti.PDE.exists_holderOnWith_iteratedFDeriv_two_closedBall_of_sum_smul_fderiv_fderiv_add_fderiv_add_mul]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is that the second derivatives are Hölder near every
+      point. The second one is the estimate for the second derivatives on
+      concentric balls with the radii r and 2r, with explicit powers of r. The
+      operator is written with the sign + of the terms of second order and of
+      c.
+    checked: 2026-12-25
+
+thm:flat-boundary-schauder:
+  - decl: [TauCeti.PDE.exists_mem_nhds_holderOnWith_iteratedFDeriv_two_inter_of_laplacian_of_continuousOn, TauCeti.PDE.exists_holderOnWith_iteratedFDeriv_two_closedBall_inter_of_sum_smul_fderiv_fderiv_of_graph]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is the regularity for the Laplace operator at a flat
+      boundary. The second one is the estimate for operators without terms of
+      lower order, for the part of a small ball above a graph and for
+      functions whose second derivatives are Hölder with some constant.
+    checked: 2026-12-25
+
+thm:global-schauder:
+  - decl: [TauCeti.PDE.exists_holderOnWith_iteratedFDeriv_two_closure_and_norm_le_of_eqOn_frontier, TauCeti.PDE.exists_abs_le_and_holderOnWith_iteratedFDeriv_two_closure_of_eqOn_frontier_of_nonpos]
+    source: tauceti
+    match: partial
+    note: >-
+      The estimate, and the one without the supremum of |u|, for functions u
+      and g of class C² on a neighbourhood of the closure of Ω whose second
+      derivatives are Hölder on Ω with some constant. The operator is written
+      with the sign + of the terms of second order and of c, so the condition
+      on c is c ≤ 0.
+    checked: 2026-12-25
+
+thm:schauder-higher-regularity:
+  - decl: [TauCeti.PDE.exists_mem_nhds_holderOnWith_iteratedFDeriv_two_of_sum_smul_fderiv_fderiv_add_fderiv_add_mul]
+    source: tauceti
+    match: partial
+    note: >-
+      The case k = 0.
+    checked: 2026-12-25
+
+ex:schauder-exponents:
+  - decl: [TauCeti.PDE.exists_contDiff_neg_laplacian_eq_and_holderWith_and_not_holderOnWith, TauCeti.PDE.not_exists_contDiffOn_laplacian_eq_laplacianQuadraticSqrtNegLog]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is item (1), also for α = 1. The second one is the claim
+      of item (2) that Δv = f has no solution of class C² near 0.
+    checked: 2026-12-25
+
+prop:weak-solution-c2-alpha:
+  - decl: [TauCeti.PDE.exists_sub_mem_vanishingOnFrontierSubmodule_value_ae_eq_extend_of_contDiffOn]
+    source: tauceti
+    match: partial
+    note: >-
+      For b = 0 and c = 0, without the hypothesis that u is bounded, and with
+      a right-hand side f − div G, where div G is a Hölder function.
+    checked: 2026-12-25
+
+thm:kellogg:
+  - decl: [TauCeti.CkHolderSpaceOn.surjective_laplacianL_comp_subtypeL, TauCeti.PDE.exists_contDiffOn_laplacian_eq_and_holderOnWith_iteratedFDeriv_two]
+    source: tauceti
+    match: partial
+    note: >-
+      Existence for g = 0, for the equation Δu = f. The first one is for the
+      space C²ᵅ(Ω), and the second one is for functions.
+    checked: 2026-12-25
+
+thm:method-of-continuity:
+  - decl: [IsPreconnected.surjective_iff_of_forall_norm_le, IsPreconnected.isInvertible_of_forall_norm_le, ContinuousLinearMap.surjective_iff_of_forall_norm_le_lineMap]
+    source: tauceti
+    match: general
+    note: >-
+      The parameter t runs through a preconnected set of any topological space
+      in the first two. The third one is the case of the segment between two
+      operators.
+    checked: 2026-12-25
+
+thm:dirichlet-problem-holder:
+  - decl: [TauCeti.CkHolderSpaceOn.existsUnique_sub_mem_vanishingOnFrontierSubmodule_and_nonDivergenceOperatorL_eq, TauCeti.CkHolderSpaceOn.exists_norm_le_mul_norm_nonDivergenceOperatorL_add_norm]
+    source: tauceti
+    match: same
+    note: >-
+      Existence with uniqueness, and the estimate. The operator is written
+      with the sign + of the terms of second order and of c, so the condition
+      on c is c ≤ 0.
+    checked: 2026-12-25
+
+cor:classical-solution-boundary-regularity:
+  - decl: [TauCeti.CkHolderSpaceOn.exists_apply_eq_of_sum_mul_fderiv_fderiv_add_sum_mul_fderiv_add_mul_eq]
+    source: tauceti
+    match: same
+    note: >-
+      The boundary values are taken in the sense that u − g tends to 0 at
+      every point of the boundary. The signs are those of the link at
+      Theorem~\ref{thm:dirichlet-problem-holder}.
+    checked: 2026-12-25
+
+prop:newtonian-potential-holder:
+  - decl: [TauCeti.contDiff_newtonianKernel_convolution_of_holderWith, TauCeti.laplacian_newtonianKernel_convolution_of_holderWith, TauCeti.exists_holderWith_iteratedFDeriv_two_newtonianKernel_convolution]
+    source: tauceti
+    match: partial
+    note: >-
+      For n ≥ 3 and Hölder functions f on ℝⁿ with compact support, with an
+      estimate for the second derivatives on the whole space. For bounded sets
+      Ω and all n ≥ 1 there is a solution of the equation, but it is not the
+      Newtonian potential.
+    checked: 2026-12-25
+
+cor:poisson-dirichlet-holder:
+  - decl: [TauCeti.PDE.exists_contDiffOn_laplacian_eq_continuousOn_closure_eqOn_frontier, TauCeti.eqOn_closure_of_laplacian_eq_of_eqOn_frontier]
+    source: tauceti
+    match: same
+    note: >-
+      The first one is existence with the regularity, for the equation Δu = f,
+      and the second one is uniqueness.
+    checked: 2026-12-25

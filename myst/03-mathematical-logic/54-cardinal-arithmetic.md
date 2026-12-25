@@ -751,8 +751,10 @@ introduced in the first of two articles of 1895 and 1897, which present the arit
 cardinals and of the ordinals ({cite}`Cantor1895`; {cite}`Cantor1897`). That
 $\kappa\cdot\kappa=\kappa$ holds for the cardinality of the real numbers is contained in
 Cantor's result of 1878 on the points of the line and of the plane {cite:p}`Cantor1878`. The
-first proof of {prf:ref}`thm-infinite-cardinal-square` for all alephs is in Hessenberg's book of
-1906 {cite:p}`Hessenberg1906`; see p. 35 of {cite}`Jech2003`. Tarski proved in 1924 that the
+first published proof of {prf:ref}`thm-infinite-cardinal-square` for all alephs is in Hessenberg's
+book of 1906 (§77, Theorem LXVII, p. 108 of {cite}`Hessenberg1906`); see p. 35 of {cite}`Jech2003`.
+Hessenberg adds that, as Bernstein had told him, Cantor was the first to prove the theorem but had
+not published his proof (p. 109 of {cite}`Hessenberg1906`). Tarski proved in 1924 that the
 statement for all infinite cardinals is equivalent to the axiom of choice, if a cardinal is not
 supposed to be the cardinality of a well-ordered set, and that the same is true of the rule
 $\kappa\cdot\lambda=\kappa+\lambda$ and of some of the rules of cancellation

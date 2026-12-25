@@ -176,5 +176,5 @@ Takesaki (Lemmas IV.3.1 and IV.3.2 of {cite}`Takesaki1979`). Lance remarks that 
 % formalisation-note
 
 In Mathlib the C*-algebra of the matrices over a C*-algebra is constructed in `Mathlib/Analysis/CStarAlgebra/CStarMatrix.lean` by
-Fr\'ed\'eric Dupuis, also by the action on a Hilbert module. This file contains the first inequality of
+Frédéric Dupuis, also by the action on a Hilbert module. This file contains the first inequality of
 {prf:ref}`thm-matrices-cstar-algebra`(3). The results on positive matrices are not in Mathlib.

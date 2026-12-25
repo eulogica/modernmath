@@ -232,7 +232,8 @@ $$
 Euler found the expansion by multiplying out many factors, and then he had no proof for almost ten years. It is first mentioned in a
 letter that Daniel Bernoulli wrote to him on 28 January 1741. Euler stated it without proof in a paper that he presented on 6 April 1741,
 and again in letters to Nicolaus Bernoulli, Goldbach, and d'Alembert and in his book of 1748 on the analysis of the infinite
-(Section 2 of {cite}`Bell2005`). In the paper on the partition of numbers he used it for the recurrence of
+(Section 2 of {cite}`Bell2005`). The book also gives the coefficients of the recurrence of {prf:ref}`cor-partition-recurrence`
+(§§323–324, pp. 269–270 of {cite}`Euler1748`). In the paper on the partition of numbers he used it for the recurrence of
 {prf:ref}`cor-partition-recurrence` and tested it for $p(30)=5604$ (Section 41 of {cite}`Euler1753Partitione`). The same paper contains
 {prf:ref}`cor-pentagonal-distinct-parts` as a remark (Section 46 of {cite}`Euler1753Partitione`).
 

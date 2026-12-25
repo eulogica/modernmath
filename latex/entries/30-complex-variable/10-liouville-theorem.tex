@@ -1,0 +1,199 @@
+\section{Liouville's theorem and removable singularities}\label{sec:liouville-theorem}
+
+Liouville's theorem says that a bounded function that is holomorphic on the whole complex plane is constant. For instance, the function $\sin z$ is bounded on the real line and is not constant, so it cannot be bounded on the plane. The theorem follows from Cauchy's estimates, which bound the derivatives of a holomorphic function at the centre of a disc by the values of the function on the boundary circle. Its best-known consequence is the fundamental theorem of algebra: a nonconstant polynomial $P$ without zeros would give the bounded entire function $1/P$.
+
+This page contains:
+\begin{itemize}
+\item Cauchy's estimates (Theorem~\ref{thm:cauchy-estimates}), Liouville's theorem (Theorem~\ref{thm:liouville}), and its versions for functions with a limit at infinity (Corollary~\ref{cor:entire-limit-infinity}) and for functions of polynomial growth (Theorem~\ref{thm:entire-polynomial-growth});
+\item the fundamental theorem of algebra (Theorem~\ref{thm:fundamental-theorem-algebra}) and the factorisation of real polynomials (Corollary~\ref{cor:real-polynomial-factors});
+\item the theorem on removable singularities (Theorem~\ref{thm:removable-singularity-holomorphic}) and the difference quotients of a holomorphic function (Corollary~\ref{cor:difference-quotient-holomorphic});
+\item limits (Theorem~\ref{thm:weierstrass-convergence}) and series (Corollary~\ref{cor:holomorphic-series}) of holomorphic functions, with the zeta function as an example (Example~\ref{ex:zeta-half-plane}).
+\end{itemize}
+
+\paragraph{Conventions.} The conventions of Page~\ref{sec:holomorphic-functions} are in force: $U$ is an open subset of $\mathbb{C}$, $E$ is a complex Banach space, of which $E=\mathbb{C}$ is the main case, and $B(c,R)$ and $\overline B(c,R)$ are the open and the closed disc. Locally uniform convergence is defined in Definition~\ref{def:uniform-convergence}(4). For functions on $U$ it means that every point of $U$ is the centre of a disc in $U$ on which the functions converge uniformly, and it is the same as uniform convergence on every compact subset of $U$ (Proposition~\ref{prop:locally-uniform-convergence}(4)). A holomorphic function has derivatives of all orders (Theorem~\ref{thm:holomorphic-analytic}), and we use this without further mention.
+
+\subsection{Cauchy's estimates and Liouville's theorem}
+
+\begin{theorem}[Cauchy's estimates]\label{thm:cauchy-estimates}
+\uses{def:holomorphic-function, thm:holomorphic-analytic}
+\origin{\cite[Section~5.23, p.~91]{WhittakerWatson1920} and \cite[Theorem~3.3.8]{Lebl2026} (complex-valued functions)}
+Let $f\colon\overline B(c,R)\to E$ be a continuous function that is holomorphic on $B(c,R)$, and let $\|f(z)\|\le M$ for $|z-c|=R$. Then for all $n\ge0$
+\[
+\|f^{(n)}(c)\|\le\frac{n!\,M}{R^n}.
+\]
+\end{theorem}
+
+\begin{proof}
+\uses{thm:cauchy-formula-derivatives, prop:path-integral-properties}
+By Theorem~\ref{thm:cauchy-formula-derivatives} the derivative is $\frac{n!}{2\pi i}$ times the integral of $f(w)/(w-c)^{n+1}$ over the circle $|w-c|=R$. The integrand has norm at most $M/R^{n+1}$, and the circle has length $2\pi R$. So the claim follows from Proposition~\ref{prop:path-integral-properties}(1).
+\end{proof}
+
+\begin{theorem}[Liouville's theorem]\label{thm:liouville}
+\uses{def:holomorphic-function}
+\origin{\cite[Section~5.63, p.~105]{WhittakerWatson1920} and \cite[Theorem~3.3.10]{Lebl2026} (complex-valued functions); \cite[Theorem~3.32]{Rudin1991} (functions with values in a topological vector space)}
+Every bounded entire function $f\colon\mathbb{C}\to E$ is constant.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:cauchy-estimates, prop:zero-derivative-constant}
+Let $\|f\|\le M$. For $c\in\mathbb{C}$ and every $R>0$ we have $\|f'(c)\|\le M/R$ by Theorem~\ref{thm:cauchy-estimates}, so $f'(c)=0$. By Proposition~\ref{prop:zero-derivative-constant} $f$ is constant.
+\end{proof}
+
+For functions with values in the Banach algebra of bounded operators, this theorem gives a point in the spectrum of an operator (Theorem~\ref{thm:spectrum-compact}).
+
+\begin{corollary}[Entire functions with a limit at infinity]\label{cor:entire-limit-infinity}
+\uses{def:holomorphic-function}
+\origin{\cite[Section~5.64, p.~106]{WhittakerWatson1920} (for complex-valued functions that are analytic everywhere, including infinity)}
+Let $f\colon\mathbb{C}\to E$ be an entire function, and let $a\in E$ with $f(z)\to a$ as $|z|\to\infty$. Then $f(z)=a$ for all $z\in\mathbb{C}$.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:liouville, thm:heine-borel, thm:extreme-values}
+There is $R>0$ with $\|f(z)\|\le\|a\|+1$ for $|z|>R$, and the continuous function $\|f\|$ is bounded on the compact disc $\overline B(0,R)$ (Theorems~\ref{thm:heine-borel}(3) and~\ref{thm:extreme-values}). So $f$ is bounded, and it is constant by Theorem~\ref{thm:liouville}. The constant is the limit $a$.
+\end{proof}
+
+\begin{theorem}[Entire functions of polynomial growth]\label{thm:entire-polynomial-growth}
+\uses{def:holomorphic-function}
+\origin{\cite[Exercise~3.3.29]{Lebl2026} (that the growth condition is sufficient)}
+Let $f\colon\mathbb{C}\to\mathbb{C}$ be an entire function, and let $n\ge0$. Then $f$ is a polynomial of degree at most $n$ if and only if there are constants $M$ and $r>0$ with $|f(z)|\le M|z|^n$ for all $z$ with $|z|\ge r$.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:cauchy-estimates, thm:holomorphic-analytic}
+If $f(z)=\sum_{k=0}^na_kz^k$, then $|f(z)|\le\sum_{k=0}^n|a_k|\cdot|z|^n$ for $|z|\ge1$. Conversely let $|f(z)|\le M|z|^n$ for $|z|\ge r$. For $k>n$ and $R\ge r$, Theorem~\ref{thm:cauchy-estimates} gives $|f^{(k)}(0)|\le k!\,MR^{n-k}$. The right-hand side tends to $0$ as $R\to\infty$, so $f^{(k)}(0)=0$. By Theorem~\ref{thm:holomorphic-analytic}(2) the function $f$ is the sum of its Taylor series at $0$, which is a polynomial of degree at most $n$.
+\end{proof}
+
+The same proof applies to functions with values in $E$, and it gives a polynomial with coefficients in $E$.
+
+\subsection{The fundamental theorem of algebra}
+
+\begin{theorem}[Fundamental theorem of algebra]\label{thm:fundamental-theorem-algebra}
+\uses{def:algebraically-closed}
+\origin{\cite[Theorem~3.3.11]{Lebl2026}}
+Every nonconstant polynomial $P$ with complex coefficients has a zero in $\mathbb{C}$. In other words, the field $\mathbb{C}$ is algebraically closed (Definition~\ref{def:algebraically-closed}). So if $P$ has degree $n\ge1$ and leading coefficient $a$, then there are $z_1,\dots,z_n\in\mathbb{C}$ with $P(z)=a(z-z_1)\cdots(z-z_n)$.
+\end{theorem}
+
+\begin{proof}
+\uses{cor:entire-limit-infinity, prop:holomorphic-rules}
+Let $P(z)=\sum_{k=0}^na_kz^k$ with $n\ge1$ and $a_n\ne0$. For $z\ne0$ we have
+\[
+|P(z)|\ge|z|^n\Bigl(|a_n|-\sum_{k=0}^{n-1}\frac{|a_k|}{|z|^{n-k}}\Bigr),
+\]
+so $|P(z)|\to\infty$ as $|z|\to\infty$. If $P$ had no zero, then $1/P$ would be an entire function (Proposition~\ref{prop:holomorphic-rules}(2) and~(5)) with $1/P(z)\to0$ as $|z|\to\infty$. By Corollary~\ref{cor:entire-limit-infinity} it would be $0$ everywhere, which is impossible.
+
+So $P$ has a zero $z_1$. Division by $z-z_1$ with remainder gives $P(z)=(z-z_1)P_1(z)$ with a polynomial $P_1$ of degree $n-1$ and leading coefficient $a_n$, and the factorisation follows by induction on $n$.
+\end{proof}
+
+Since $\mathbb{C}$ is the field $\mathbb{R}[X]/(X^2+1)$, it follows that $\mathbb{R}$ is a real closed field (Theorem~\ref{thm:real-closed-characterisations}; see also Example~\ref{ex:real-closed-fields}).
+
+\begin{corollary}[Factorisation of real polynomials]\label{cor:real-polynomial-factors}
+\origin{\cite[Articles~2 and~4, pp.~4 and~6--7]{Gauss1799} (the second claim)}
+Every irreducible polynomial in $\mathbb{R}[x]$ has degree $1$ or $2$. So every nonconstant polynomial with real coefficients is a product of polynomials of degree $1$ and $2$ with real coefficients.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:fundamental-theorem-algebra}
+Let $P\in\mathbb{R}[x]$ be irreducible. It has a zero $z\in\mathbb{C}$ by Theorem~\ref{thm:fundamental-theorem-algebra}. If $z$ is real, then $x-z$ divides $P$, and $P$ has degree $1$. Otherwise let $q=(x-z)(x-\overline z)=x^2-2\operatorname{Re}(z)\,x+|z|^2\in\mathbb{R}[x]$. We divide with remainder: $P=hq+s$ with $h,s\in\mathbb{R}[x]$, where $s$ has degree at most $1$. Then $s(z)=0$. A real polynomial $\alpha x+\beta$ with a zero that is not real is $0$, so $s=0$, and $q$ divides $P$. Therefore $P$ has degree $2$. The last claim follows because every nonconstant polynomial in $\mathbb{R}[x]$ is a product of irreducible ones.
+\end{proof}
+
+\subsection{Removable singularities}
+
+\begin{theorem}[Riemann's theorem on removable singularities]\label{thm:removable-singularity-holomorphic}
+\uses{def:holomorphic-function}
+\origin{\cite[Article~12]{Riemann1851} (that (d) implies (a), for complex-valued functions); \cite[Theorem~5.2.2]{Lebl2026} (that (c) implies (a), for complex-valued functions)}
+Let $c\in U$, and let $f\colon U\setminus\{c\}\to E$ be holomorphic. The following are equivalent:
+\begin{enumerate}
+\item[(a)] there is a holomorphic function on $U$ that agrees with $f$ on $U\setminus\{c\}$;
+\item[(b)] $f$ has a limit in $E$ at the point $c$;
+\item[(c)] $f$ is bounded on $B(c,r)\setminus\{c\}$ for some $r>0$;
+\item[(d)] $(z-c)f(z)\to0$ as $z\to c$.
+\end{enumerate}
+In this case the function in (a) is unique, and its value at $c$ is the limit in (b). In particular a continuous function on $U$ that is holomorphic on $U\setminus\{c\}$ is holomorphic on $U$.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:holomorphic-analytic, thm:cauchy-hadamard, thm:power-series-derivative, prop:holomorphic-rules}
+Holomorphic functions are continuous, so (a) implies (b), and the value at $c$ of the function in (a) is the limit. Clearly (b) implies (c), and (c) implies (d).
+
+Assume (d). Let $g(z)=(z-c)^2f(z)$ for $z\in U\setminus\{c\}$ and $g(c)=0$. Then $\frac{g(z)-g(c)}{z-c}=(z-c)f(z)\to0$ as $z\to c$. So $g$ is holomorphic on $U$ with $g(c)=0$ and $g'(c)=0$. Let $B(c,R)\subseteq U$. By Theorem~\ref{thm:holomorphic-analytic}(2) we have $g(z)=\sum_{n\ge2}(z-c)^na_n$ on $B(c,R)$. The power series $\sum_{n\ge2}(z-c)^{n-2}a_n$ converges on $B(c,R)$ too, and its sum is holomorphic there (Theorem~\ref{thm:power-series-derivative}). It agrees with $f$ on $B(c,R)\setminus\{c\}$. So with the value $a_2$ at $c$ the function $f$ is holomorphic on $U$. This proves (a). If $f$ is already defined and continuous at $c$, then this value is $f(c)$.
+\end{proof}
+
+The function $\frac1z$ on $\mathbb{C}\setminus\{0\}$ shows that in (d) the factor $z-c$ cannot be replaced by $(z-c)^2$.
+
+\begin{corollary}[Difference quotients of holomorphic functions]\label{cor:difference-quotient-holomorphic}
+\uses{def:holomorphic-function}
+Let $f\colon U\to E$ be holomorphic and $c\in U$. Then the function
+\[
+g(z)=\begin{cases}\dfrac{f(z)-f(c)}{z-c}&\text{if }z\ne c,\\[1.5ex]f'(c)&\text{if }z=c\end{cases}
+\]
+is holomorphic on $U$.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:removable-singularity-holomorphic, prop:holomorphic-rules}
+The function $g$ is holomorphic on $U\setminus\{c\}$ by Proposition~\ref{prop:holomorphic-rules}, and it is continuous at $c$ by the definition of $f'(c)$. So the claim follows from Theorem~\ref{thm:removable-singularity-holomorphic}.
+\end{proof}
+
+\subsection{Limits and series of holomorphic functions}
+
+\begin{theorem}[Weierstrass convergence theorem]\label{thm:weierstrass-convergence}
+\uses{def:holomorphic-function, def:uniform-convergence, thm:holomorphic-analytic}
+\origin{\cite[Theorem~3.4.5]{Lebl2026} (complex-valued functions); \cite[Section~5.3, pp.~91--92]{WhittakerWatson1920} (for series)}
+Let $f_1,f_2,\ldots\colon U\to E$ be holomorphic functions that converge locally uniformly to a function $f\colon U\to E$. Then $f$ is holomorphic, and for every $k\ge0$ the derivatives $f_n^{(k)}$ converge locally uniformly to $f^{(k)}$.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:cauchy-integral-formula, prop:path-integral-properties, prop:cauchy-type-integral, thm:cauchy-estimates, prop:holomorphic-rules, prop:locally-uniform-convergence, thm:uniform-limits}
+Let $c\in U$, and let $r>0$ be so small that $\overline B(c,2r)\subseteq U$ and the functions $f_n$ converge uniformly on $\overline B(c,2r)$. Then $f$ is continuous on this disc (Theorem~\ref{thm:uniform-limits}(1)). By Theorem~\ref{thm:cauchy-integral-formula} we have for $|z-c|<2r$
+\[
+f_n(z)=\frac1{2\pi i}\oint_{|w-c|=2r}\frac{f_n(w)}{w-z}\,dw.
+\]
+For fixed $z$ the integrands converge uniformly on the circle as $n\to\infty$. So the formula holds for $f$ as well (Proposition~\ref{prop:path-integral-properties}(2)), and $f$ is holomorphic on $B(c,2r)$ by Proposition~\ref{prop:cauchy-type-integral}.
+
+Let $|z-c|\le r$. Then $\overline B(z,r)\subseteq\overline B(c,2r)$, and Theorem~\ref{thm:cauchy-estimates} for the function $f_n-f$ and the disc with centre $z$ and radius $r$ gives
+\[
+\bigl\|f_n^{(k)}(z)-f^{(k)}(z)\bigr\|\le\frac{k!}{r^k}\sup_{w\in\overline B(c,2r)}\|f_n(w)-f(w)\|.
+\]
+The right-hand side does not depend on $z$, and it tends to $0$ as $n\to\infty$. So $f_n^{(k)}\to f^{(k)}$ uniformly on $\overline B(c,r)$.
+\end{proof}
+
+The analogue for differentiable functions of a real variable is false: the functions $\frac1n\sin(n^2x)$ converge uniformly to $0$, but their derivatives $n\cos(n^2x)$ do not converge.
+
+\begin{corollary}[Series of holomorphic functions]\label{cor:holomorphic-series}
+\uses{def:holomorphic-function, thm:holomorphic-analytic}
+\origin{\cite[Section~5.3, pp.~91--92]{WhittakerWatson1920} (for uniformly convergent series of complex-valued functions)}
+Let $f_1,f_2,\ldots\colon U\to E$ be holomorphic functions, and let $u_1,u_2,\ldots$ be real numbers with $\sum_nu_n<\infty$ and $\|f_n(z)\|\le u_n$ for all $z\in U$ and all $n$. Then $f(z)=\sum_nf_n(z)$ is a holomorphic function on $U$, and $f^{(k)}(z)=\sum_nf_n^{(k)}(z)$ for all $k\ge0$ and $z\in U$.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:weierstrass-convergence, prop:holomorphic-rules}
+For $m<m'$ and $z\in U$ we have $\bigl\|\sum_{n=m+1}^{m'}f_n(z)\bigr\|\le\sum_{n>m}u_n$. So the partial sums converge uniformly on $U$. We apply Theorem~\ref{thm:weierstrass-convergence} to them.
+\end{proof}
+
+\begin{example}[The zeta function on a half-plane]\label{ex:zeta-half-plane}
+\uses{def:holomorphic-function, cor:holomorphic-series, prop:complex-exponential, prop:holomorphic-rules, prop:exponential-logarithm-powers}
+\source{\cite[Section~5.3, pp.~91--92]{WhittakerWatson1920} (the theorem on series that is used here)}
+Let $U=\{s\in\mathbb{C}:\operatorname{Re}s>1\}$, and let $n^{-s}=e^{-s\log n}$ for $n\ge1$. These functions are entire, with derivative $-(\log n)\,n^{-s}$ and $|n^{-s}|=n^{-\operatorname{Re}s}$. For every $\sigma>1$ Corollary~\ref{cor:holomorphic-series} applies on the half-plane $\{s:\operatorname{Re}s>\sigma\}$ with $u_n=n^{-\sigma}$. So
+\[
+\zeta(s)=\sum_{n=1}^\infty\frac1{n^s}
+\]
+is a holomorphic function on $U$, the Riemann zeta function on this half-plane, and $\zeta'(s)=-\sum_{n\ge1}(\log n)\,n^{-s}$.
+\end{example}
+
+\history
+
+Whittaker and Watson call the bound of Theorem~\ref{thm:cauchy-estimates} Cauchy's inequality \cite[Section~5.23, p.~91]{WhittakerWatson1920}. They remark that Theorem~\ref{thm:liouville} is really due to Cauchy, who published it in 1844, and that the name was given by Borchardt, who had heard the theorem in the lectures of Liouville in 1847 \cite[Section~5.63]{WhittakerWatson1920}. Lebl also says that Cauchy proved this theorem, and that Liouville proved a different but similar one \cite[Section~3.3]{Lebl2026}.
+
+Rudin states Liouville's theorem for functions with values in a topological vector space whose continuous linear functionals separate the points \cite[Theorem~3.32]{Rudin1991}. He reports that A.~E. Taylor used it in 1938 to prove that the spectrum of every bounded operator on a complex Banach space is not empty \cite[Appendix~B, p.~401]{Rudin1991}.
+
+In 1799 Gauss published a proof that every polynomial in one variable with real coefficients is a product of real factors of degree $1$ and $2$ \cite[Articles~2 and~4]{Gauss1799}. He also discusses there the earlier proofs, beginning with that of d'Alembert of 1746 \cite[Articles~5 and~7, pp.~7 and~11]{Gauss1799}. According to Basu and Velleman, the proof of Gauss contained a gap, which they fill in an elementary way \cite{BasuVelleman2017}.
+
+In his dissertation of 1851 Riemann proves that a function $w$ of a complex variable $z$ is finite and continuous, together with all its derivatives, if it is not discontinuous along a line and if $(z-z')w$ becomes infinitely small near every point $z'$. Discontinuities that can be removed by changing a single value are excluded there from the beginning \cite[Article~12]{Riemann1851}. The assumption on $(z-z')w$ is condition (d) of Theorem~\ref{thm:removable-singularity-holomorphic}.
+
+According to Bottazzini, Weierstrass proved in 1841 the Laurent expansion of a function in an annulus, without knowledge of the related results of Cauchy. In a later paper he proved estimates for the coefficients of a Laurent series and the theorem on double series that is named after him, and he obtained from it the theorem on the differentiation of uniformly convergent series. These papers remained in manuscript at the time \cite[Section~1, pp.~925--926]{Bottazzini2002}.
+
+The proofs of Theorem~\ref{thm:fundamental-theorem-algebra} by Liouville's theorem and of Theorem~\ref{thm:removable-singularity-holomorphic} by the function $(z-c)^2f(z)$ are those of the textbook of Lebl \cite[Sections~3.3 and~5.2]{Lebl2026}. Whittaker and Watson prove Theorem~\ref{thm:weierstrass-convergence} for uniformly convergent series of analytic functions \cite[Section~5.3]{WhittakerWatson1920}. They derive Corollary~\ref{cor:entire-limit-infinity} from Liouville's theorem for complex-valued functions that are analytic everywhere, including infinity \cite[Section~5.64, p.~106]{WhittakerWatson1920}.
+
+% formalisation-note
+
+These results are formalised in Mathlib. Cauchy's estimates and Liouville's theorem are in the file \nolinkurl{Mathlib/Analysis/Complex/Liouville.lean}, and removable singularities are in \nolinkurl{Mathlib/Analysis/Complex/RemovableSingularity.lean}, both by Yury Kudryashov. The fundamental theorem of algebra is in \nolinkurl{Mathlib/Analysis/Complex/Polynomial/Basic.lean} by Chris Hughes, Junyan Xu, and Yury Kudryashov, and locally uniform limits are in \nolinkurl{Mathlib/Analysis/Complex/LocallyUniformLimit.lean} by Vincent Beffara. Mathlib states Liouville's theorem for functions on an arbitrary complex normed space, and neither the theorem nor the estimate of the first derivative needs the completeness of $E$. For a series of holomorphic functions as in Corollary~\ref{cor:holomorphic-series}, Mathlib states the formula for the first derivative, and Tau Ceti states it for all derivatives, in \nolinkurl{TauCeti/Analysis/Complex/IteratedDeriv.lean} by the Tau Ceti contributors.

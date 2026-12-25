@@ -1152,8 +1152,8 @@ survey by Leon, Björck, and Gander {cite:p}`LeonBjorckGander2013`. For $L^2$, R
 1907 that every square summable sequence is the sequence of coefficients of a function with
 respect to a given orthonormal system {cite:p}`Riesz1907Orthogonal`, and Fischer, independently
 and at about the same time, that $L^2$ is complete {cite:p}`Fischer1907`. The representation of
-continuous linear functionals on $L^2$ by functions in $L^2$ was stated by Riesz
-{cite:p}`Riesz1907Geometry` and by Fréchet {cite:p}`Frechet1907` in two notes that appeared on
+continuous linear functionals on $L^2$ by functions in $L^2$ was stated by Riesz (p. 1410 of
+{cite}`Riesz1907Geometry`) and by Fréchet (p. 1415 of {cite}`Frechet1907`) in two notes that appeared on
 the same day of that year.
 
 The abstract definition is due to von Neumann, who introduced it in work on the foundations of

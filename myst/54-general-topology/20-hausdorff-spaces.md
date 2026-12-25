@@ -71,6 +71,16 @@ Let $X$ be a topological space.
    two distinct points of $X$ have neighbourhoods $U$ and $V$ with
    $\overline{U}\cap\overline{V}=\emptyset$.
 
+The two conditions in (2) are equivalent; the second one concerns the points whose
+closures are different. Two points are inseparable if and only if their closures coincide
+({prf:ref}`prop-inseparable-points`), and disjoint
+neighbourhoods of the closures are disjoint neighbourhoods of the points. Conversely, let
+$X$ be an $R_1$ space, and let $U$ be an open set that contains a point $x$. If
+$z\in\overline{\{x\}}$, then every neighbourhood of $z$ contains $x$
+({prf:ref}`prop-specialisation-criteria`), so $x$ and $z$ have no disjoint
+neighbourhoods; hence they are inseparable, and $z\in U$. So
+$\overline{\{x\}}\subseteq U$. Two points with different closures are not inseparable, so
+they have disjoint open neighbourhoods, and these are neighbourhoods of the closures.
 :::
 
 :::{prf:theorem} Characterisations of Hausdorff spaces

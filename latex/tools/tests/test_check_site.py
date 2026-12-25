@@ -34,6 +34,19 @@ class CheckSite(unittest.TestCase):
     def test_raw_tex(self):
         self.assertEqual(len(self.problems("<p>a stray \\label{sec:a}</p>")), 1)
 
+    def test_accents_and_letters_written_as_commands(self):
+        for word in (r"Fr\'ed\'eric", r"G\"odel", r"\v{C}ech", r"Dubinski\u{\i}", r"Dubinski\u\i", r"gar\c{c}on",
+                     r"Erd\H{o}s", r"S\o rensen", r"S{\o}rensen", r"Pawe\l", r"\~n", r"\'{e}", r"\'\i"):
+            with self.subTest(word=word):
+                self.assertEqual(len(self.problems(f"<p>a space of {word}</p>")), 1)
+                label = word.replace('"', "&quot;")
+                self.assertEqual(len(self.problems(f'<p><a aria-label="{label}">a</a></p>')), 1)
+
+    def test_a_backslash_that_is_no_command(self):
+        for text in ("closure s \\ s", "A \\ {0}", "X\\Y", "Čech and Frédéric", "it's a \"loop\"", "x^2 and x_0"):
+            with self.subTest(text=text):
+                self.assertEqual(self.problems(f"<p>{text}</p>"), [])
+
 
 class Formulas(unittest.TestCase):
     """The formulas of the pages that MathJax typesets in the browser."""
