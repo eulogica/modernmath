@@ -219,12 +219,12 @@ $F=X$ is a locally finite open refinement of $(U_i)$. The last assertion follows
 Dieudonné introduced paracompact spaces in 1944, as a generalisation of compact spaces that
 contains most spaces in use {cite:p}`Dieudonne1944`. A paracompact space was there a Hausdorff
 space in which every open cover has a locally finite open refinement. Locally finite covers had
-been used by Weil in 1937, for locally compact spaces and with a more restrictive definition (p.
-34 of {cite}`Weil1937`; no. 1 of {cite}`Dieudonne1944`). The paper contains the main results of
-this page: paracompact spaces are normal, closed subspaces of paracompact spaces are
-paracompact, and so are products of a compact and a paracompact space and locally compact spaces
-that are countable unions of compact sets. It also shows that metrisable spaces with a countable
-base are paracompact, and it ends with a list of questions.
+been used by Weil in 1937, for locally compact spaces and with a more restrictive definition
+(no. 1 of {cite}`Dieudonne1944`). The paper contains the main results of this page: paracompact
+spaces are normal, closed subspaces of paracompact spaces are paracompact, and so are products
+of a compact and a paracompact space and locally compact spaces that are countable unions of
+compact sets. It also shows that metrisable spaces with a countable base are paracompact, and it
+ends with a list of questions.
 
 Two of these questions were answered soon. Sorgenfrey showed in 1947 that the product of two
 paracompact spaces need not be paracompact {cite:p}`Sorgenfrey1947`. A. H. Stone proved in 1948

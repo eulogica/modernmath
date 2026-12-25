@@ -333,15 +333,15 @@ sequences and Cauchy filters are named after it (Historical Note to Chapter II, 
 [](#sec-complete-metric-spaces) and [](#sec-compact-metric-spaces).
 
 Weil introduced complete and totally bounded uniform spaces in a note of 1936, which also
-announced that a Hausdorff uniform space is compact if and only if it has both properties, a case
-of {prf:ref}`thm-compact-uniform` {cite:p}`Weil1936`. The proof is in the memoir of 1937, together
-with the theorem on closed subspaces of complete spaces ({cite}`Weil1937`; notes to Section 8.3 of
-{cite}`Engelking1989`). The theorems on products of complete spaces and of totally bounded spaces
-were proved by Bourbaki in 1940 ({cite}`Bourbaki1940`; notes to Section 8.3 of
-{cite}`Engelking1989`). In a book of the same year Tukey stated both for Hausdorff uniform spaces,
-and left the proofs to the reader (Chapter VII, 3.3 and 3.4, pp. 73–74 of {cite}`Tukey1940`).
-Cauchy filters use the filters that Cartan had introduced in 1937
-{cite:p}`Cartan1937`.
+announced that the completion of a Hausdorff uniform space is compact if and only if the space is
+totally bounded (p. 1004 of {cite}`Weil1936`). For complete spaces this is a case of
+{prf:ref}`thm-compact-uniform`. The proof is in the memoir of 1937, together with the theorem on
+closed subspaces of complete spaces (notes to Section 8.3 of {cite}`Engelking1989`). The theorems
+on products of complete spaces and of totally bounded spaces were proved by Bourbaki in 1940
+({cite}`Bourbaki1940`; notes to Section 8.3 of {cite}`Engelking1989`). In a book of the same year
+Tukey stated both for Hausdorff uniform spaces, and left the proofs to the reader (Chapter VII,
+3.3 and 3.4, pp. 73–74 of {cite}`Tukey1940`). Cauchy filters use the filters that Cartan had
+introduced in 1937 {cite:p}`Cartan1937`.
 
 The text follows Bourbaki (Chapter II, §§3–4 of {cite}`Bourbaki1989`), with Kelley (Chapter 6 of
 {cite}`Kelley1975`) for the criteria by closed sets and by sequences, and Engelking (Section 8.3

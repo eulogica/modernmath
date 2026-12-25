@@ -312,10 +312,12 @@ Van Dantzig developed a theory of completion for topological groups with a count
 That memoir finds the condition under which a group can be completed: if $x_i\to1$ and $(y_i)$
 is fundamental, then $y_ix_iy_i^{-1}\to1$. It also shows that locally compact groups are
 complete, and that a complete group is closed in every larger group. Weil introduced uniform
-spaces and their completions in 1937, and took up there the problem of completing a topological
-group {cite:p}`Weil1937`. Dieudonné observed in 1944 that the group of homeomorphisms of $[0,1]$
-is not isomorphic to a subgroup of a group that is complete for a one-sided uniformity
-({cite}`Dieudonne1944Completion`; Section 2 of {cite}`Klee1952`).
+spaces in a memoir of 1937 (notes to Section 35, p. 316 of {cite}`Willard1970`), and proved
+there that they have completions (notes to Section 8.3 of {cite}`Engelking1989`). According to
+its review in the *Jahrbuch über die Fortschritte der Mathematik*, the memoir also takes up the
+problem of completing a topological group. Dieudonné observed in 1944 that the group of
+homeomorphisms of $[0,1]$ is not isomorphic to a subgroup of a group that is complete for a
+one-sided uniformity ({cite}`Dieudonne1944Completion`; Section 2 of {cite}`Klee1952`).
 
 That every Hausdorff group has a completion for the two-sided uniformity was proved by Raikov in
 1946 {cite:p}`Raikov1946`. Raikov also showed that the groups complete in this sense are those
