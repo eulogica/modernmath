@@ -672,7 +672,7 @@ def main():
         if any("mm-area-banner" in line for line in lines):
             continue
         title = next(i for i, line in enumerate(lines) if line.startswith("# "))
-        name = lines[title][2:].strip()
+        name = site_map.plain(lines[title][2:].strip())   # an alt text shows no formulas
         block = []
         for suffix, theme in (("", "light"), ("-dark", "dark")):
             block += ["", f"```{{image}} ../../images/modernmath/art/areas/{slug}-banner{suffix}.svg",
