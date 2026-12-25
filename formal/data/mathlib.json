@@ -579,6 +579,22 @@
    "start": 37,
    "kind": "def"
   },
+  "AddSubgroup.index_eq_natAbs_det": {
+   "file": "Mathlib/LinearAlgebra/FreeModule/Finite/CardQuotient.lean",
+   "module": "Mathlib.LinearAlgebra.FreeModule.Finite.CardQuotient",
+   "line": 98,
+   "end": 103,
+   "start": 98,
+   "kind": "theorem"
+  },
+  "AddSubgroup.relIndex_eq_abs_det": {
+   "file": "Mathlib/LinearAlgebra/FreeModule/Finite/CardQuotient.lean",
+   "module": "Mathlib.LinearAlgebra.FreeModule.Finite.CardQuotient",
+   "line": 114,
+   "end": 123,
+   "start": 114,
+   "kind": "theorem"
+  },
   "AddSubgroup.tendsto_zmultiples_subtype_cofinite": {
    "file": "Mathlib/Topology/Instances/ZMultiples.lean",
    "module": "Mathlib.Topology.Instances.ZMultiples",
@@ -726,6 +742,14 @@
    "start": 430,
    "kind": "theorem"
   },
+  "AlgHom.card": {
+   "file": "Mathlib/FieldTheory/PrimitiveElement.lean",
+   "module": "Mathlib.FieldTheory.PrimitiveElement",
+   "line": 359,
+   "end": 361,
+   "start": 358,
+   "kind": "theorem"
+  },
   "AlgHom.liftNormal": {
    "file": "Mathlib/FieldTheory/Normal/Basic.lean",
    "module": "Mathlib.FieldTheory.Normal.Basic",
@@ -808,6 +832,14 @@
    "line": 499,
    "end": 507,
    "start": 499,
+   "kind": "theorem"
+  },
+  "Algebra.IsAlgebraic.exists_integral_multiples": {
+   "file": "Mathlib/RingTheory/Algebraic/Integral.lean",
+   "module": "Mathlib.RingTheory.Algebraic.Integral",
+   "line": 176,
+   "end": 183,
+   "start": 176,
    "kind": "theorem"
   },
   "Algebra.IsAlgebraic.isNormalClosure_normalClosure": {
@@ -926,12 +958,164 @@
     "09HB"
    ]
   },
+  "Algebra.PowerBasis.norm_gen_eq_coeff_zero_minpoly": {
+   "file": "Mathlib/RingTheory/Norm/Basic.lean",
+   "module": "Mathlib.RingTheory.Norm.Basic",
+   "line": 63,
+   "end": 66,
+   "start": 61,
+   "kind": "theorem"
+  },
+  "Algebra.algebraMap_intNorm": {
+   "file": "Mathlib/RingTheory/IntegralClosure/IntegralRestrict.lean",
+   "module": "Mathlib.RingTheory.IntegralClosure.IntegralRestrict",
+   "line": 378,
+   "end": 387,
+   "start": 378,
+   "kind": "lemma"
+  },
+  "Algebra.coe_norm_int": {
+   "file": "Mathlib/NumberTheory/NumberField/Norm.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Norm",
+   "line": 42,
+   "end": 43,
+   "start": 42,
+   "kind": "theorem"
+  },
+  "Algebra.discr": {
+   "file": "Mathlib/RingTheory/Discriminant.lean",
+   "module": "Mathlib.RingTheory.Discriminant",
+   "line": 68,
+   "end": 69,
+   "start": 66,
+   "kind": "def"
+  },
+  "Algebra.discr_eq_det_embeddingsMatrixReindex_pow_two": {
+   "file": "Mathlib/RingTheory/Discriminant.lean",
+   "module": "Mathlib.RingTheory.Discriminant",
+   "line": 144,
+   "end": 148,
+   "start": 140,
+   "kind": "theorem"
+  },
+  "Algebra.discr_eq_discr_of_algEquiv": {
+   "file": "Mathlib/RingTheory/Discriminant.lean",
+   "module": "Mathlib.RingTheory.Discriminant",
+   "line": 75,
+   "end": 78,
+   "start": 74,
+   "kind": "theorem"
+  },
+  "Algebra.discr_isIntegral": {
+   "file": "Mathlib/RingTheory/Discriminant.lean",
+   "module": "Mathlib.RingTheory.Discriminant",
+   "line": 243,
+   "end": 245,
+   "start": 241,
+   "kind": "theorem"
+  },
+  "Algebra.discr_mul_isIntegral_mem_adjoin": {
+   "file": "Mathlib/RingTheory/Discriminant.lean",
+   "module": "Mathlib.RingTheory.Discriminant",
+   "line": 251,
+   "end": 285,
+   "start": 247,
+   "kind": "theorem"
+  },
+  "Algebra.discr_not_zero_of_basis": {
+   "file": "Mathlib/RingTheory/Discriminant.lean",
+   "module": "Mathlib.RingTheory.Discriminant",
+   "line": 128,
+   "end": 131,
+   "start": 127,
+   "kind": "theorem"
+  },
+  "Algebra.discr_of_matrix_vecMul": {
+   "file": "Mathlib/RingTheory/Discriminant.lean",
+   "module": "Mathlib.RingTheory.Discriminant",
+   "line": 107,
+   "end": 110,
+   "start": 105,
+   "kind": "theorem"
+  },
+  "Algebra.discr_powerBasis_eq_norm": {
+   "file": "Mathlib/RingTheory/Discriminant.lean",
+   "module": "Mathlib.RingTheory.Discriminant",
+   "line": 198,
+   "end": 235,
+   "start": 197,
+   "kind": "theorem"
+  },
+  "Algebra.discr_powerBasis_eq_prod": {
+   "file": "Mathlib/RingTheory/Discriminant.lean",
+   "module": "Mathlib.RingTheory.Discriminant",
+   "line": 151,
+   "end": 157,
+   "start": 150,
+   "kind": "theorem"
+  },
+  "Algebra.discr_quadraticAlgebra": {
+   "file": "Mathlib/RingTheory/QuadraticAlgebra.lean",
+   "module": "Mathlib.RingTheory.QuadraticAlgebra",
+   "line": 73,
+   "end": 79,
+   "start": 71,
+   "kind": "theorem"
+  },
+  "Algebra.discr_reindex": {
+   "file": "Mathlib/RingTheory/Discriminant.lean",
+   "module": "Mathlib.RingTheory.Discriminant",
+   "line": 85,
+   "end": 86,
+   "start": 84,
+   "kind": "theorem"
+  },
+  "Algebra.discr_zero_of_not_linearIndependent": {
+   "file": "Mathlib/RingTheory/Discriminant.lean",
+   "module": "Mathlib.RingTheory.Discriminant",
+   "line": 89,
+   "end": 101,
+   "start": 88,
+   "kind": "theorem"
+  },
+  "Algebra.dvd_algebraMap_intNorm_self": {
+   "file": "Mathlib/RingTheory/IntegralClosure/IntegralRestrict.lean",
+   "module": "Mathlib.RingTheory.IntegralClosure.IntegralRestrict",
+   "line": 502,
+   "end": 537,
+   "start": 502,
+   "kind": "theorem"
+  },
   "Algebra.finite_iff_isIntegral_and_finiteType": {
    "file": "Mathlib/RingTheory/IntegralClosure/IsIntegralClosure/Basic.lean",
    "module": "Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Basic",
    "line": 108,
    "end": 110,
    "start": 107,
+   "kind": "theorem"
+  },
+  "Algebra.intNorm": {
+   "file": "Mathlib/RingTheory/IntegralClosure/IntegralRestrict.lean",
+   "module": "Mathlib.RingTheory.IntegralClosure.IntegralRestrict",
+   "line": 374,
+   "end": 374,
+   "start": 374,
+   "kind": "def"
+  },
+  "Algebra.isIntegral_norm": {
+   "file": "Mathlib/RingTheory/Norm/Transitivity.lean",
+   "module": "Mathlib.RingTheory.Norm.Transitivity",
+   "line": 208,
+   "end": 222,
+   "start": 208,
+   "kind": "theorem"
+  },
+  "Algebra.isIntegral_trace": {
+   "file": "Mathlib/RingTheory/Trace/Basic.lean",
+   "module": "Mathlib.RingTheory.Trace.Basic",
+   "line": 159,
+   "end": 169,
+   "start": 159,
    "kind": "theorem"
   },
   "Algebra.isSeparable_tower_bot_of_isSeparable": {
@@ -952,6 +1136,199 @@
    "stacks": [
     "09H2"
    ]
+  },
+  "Algebra.norm": {
+   "file": "Mathlib/RingTheory/Norm/Defs.lean",
+   "module": "Mathlib.RingTheory.Norm.Defs",
+   "line": 60,
+   "end": 61,
+   "start": 58,
+   "kind": "def",
+   "stacks": [
+    "0BIF"
+   ]
+  },
+  "Algebra.norm_algebraMap": {
+   "file": "Mathlib/RingTheory/Norm/Defs.lean",
+   "module": "Mathlib.RingTheory.Norm.Defs",
+   "line": 99,
+   "end": 100,
+   "start": 94,
+   "kind": "theorem"
+  },
+  "Algebra.norm_apply": {
+   "file": "Mathlib/RingTheory/Norm/Defs.lean",
+   "module": "Mathlib.RingTheory.Norm.Defs",
+   "line": 63,
+   "end": 63,
+   "start": 63,
+   "kind": "theorem"
+  },
+  "Algebra.norm_eq_norm_adjoin": {
+   "file": "Mathlib/RingTheory/Norm/Transitivity.lean",
+   "module": "Mathlib.RingTheory.Norm.Transitivity",
+   "line": 224,
+   "end": 243,
+   "start": 224,
+   "kind": "theorem"
+  },
+  "Algebra.norm_eq_of_algEquiv": {
+   "file": "Mathlib/RingTheory/Norm/Basic.lean",
+   "module": "Mathlib.RingTheory.Norm.Basic",
+   "line": 209,
+   "end": 211,
+   "start": 209,
+   "kind": "lemma"
+  },
+  "Algebra.norm_eq_prod_automorphisms": {
+   "file": "Mathlib/RingTheory/Norm/Transitivity.lean",
+   "module": "Mathlib.RingTheory.Norm.Transitivity",
+   "line": 267,
+   "end": 275,
+   "start": 267,
+   "kind": "theorem"
+  },
+  "Algebra.norm_eq_prod_embeddings": {
+   "file": "Mathlib/RingTheory/Norm/Transitivity.lean",
+   "module": "Mathlib.RingTheory.Norm.Transitivity",
+   "line": 258,
+   "end": 265,
+   "start": 255,
+   "kind": "theorem"
+  },
+  "Algebra.norm_eq_prod_roots": {
+   "file": "Mathlib/RingTheory/Norm/Transitivity.lean",
+   "module": "Mathlib.RingTheory.Norm.Transitivity",
+   "line": 248,
+   "end": 251,
+   "start": 248,
+   "kind": "theorem"
+  },
+  "Algebra.norm_eq_zero_iff": {
+   "file": "Mathlib/RingTheory/Norm/Basic.lean",
+   "module": "Mathlib.RingTheory.Norm.Basic",
+   "line": 93,
+   "end": 108,
+   "start": 92,
+   "kind": "theorem"
+  },
+  "Algebra.norm_ne_zero_iff": {
+   "file": "Mathlib/RingTheory/Norm/Basic.lean",
+   "module": "Mathlib.RingTheory.Norm.Basic",
+   "line": 110,
+   "end": 111,
+   "start": 110,
+   "kind": "theorem"
+  },
+  "Algebra.norm_norm": {
+   "file": "Mathlib/RingTheory/Norm/Transitivity.lean",
+   "module": "Mathlib.RingTheory.Norm.Transitivity",
+   "line": 197,
+   "end": 200,
+   "start": 195,
+   "kind": "theorem"
+  },
+  "Algebra.norm_quadraticAlgebra_apply": {
+   "file": "Mathlib/RingTheory/QuadraticAlgebra.lean",
+   "module": "Mathlib.RingTheory.QuadraticAlgebra",
+   "line": 67,
+   "end": 69,
+   "start": 65,
+   "kind": "theorem"
+  },
+  "Algebra.trace": {
+   "file": "Mathlib/RingTheory/Trace/Defs.lean",
+   "module": "Mathlib.RingTheory.Trace.Defs",
+   "line": 69,
+   "end": 70,
+   "start": 66,
+   "kind": "def",
+   "stacks": [
+    "0BIF"
+   ]
+  },
+  "Algebra.traceForm": {
+   "file": "Mathlib/RingTheory/Trace/Defs.lean",
+   "module": "Mathlib.RingTheory.Trace.Defs",
+   "line": 169,
+   "end": 170,
+   "start": 166,
+   "kind": "def",
+   "stacks": [
+    "0BIK"
+   ]
+  },
+  "Algebra.traceMatrix": {
+   "file": "Mathlib/RingTheory/Trace/Basic.lean",
+   "module": "Mathlib.RingTheory.Trace.Basic",
+   "line": 338,
+   "end": 339,
+   "start": 336,
+   "kind": "def"
+  },
+  "Algebra.traceMatrix_of_basis": {
+   "file": "Mathlib/RingTheory/Trace/Basic.lean",
+   "module": "Mathlib.RingTheory.Trace.Basic",
+   "line": 377,
+   "end": 380,
+   "start": 377,
+   "kind": "theorem"
+  },
+  "Algebra.trace_algebraMap": {
+   "file": "Mathlib/RingTheory/Trace/Defs.lean",
+   "module": "Mathlib.RingTheory.Trace.Defs",
+   "line": 109,
+   "end": 113,
+   "start": 104,
+   "kind": "theorem"
+  },
+  "Algebra.trace_apply": {
+   "file": "Mathlib/RingTheory/Trace/Defs.lean",
+   "module": "Mathlib.RingTheory.Trace.Defs",
+   "line": 76,
+   "end": 77,
+   "start": 74,
+   "kind": "theorem"
+  },
+  "Algebra.trace_eq_of_algEquiv": {
+   "file": "Mathlib/RingTheory/Trace/Basic.lean",
+   "module": "Mathlib.RingTheory.Trace.Basic",
+   "line": 171,
+   "end": 175,
+   "start": 171,
+   "kind": "lemma"
+  },
+  "Algebra.trace_eq_zero_of_not_isSeparable": {
+   "file": "Mathlib/RingTheory/Trace/Basic.lean",
+   "module": "Mathlib.RingTheory.Trace.Basic",
+   "line": 275,
+   "end": 323,
+   "start": 275,
+   "kind": "lemma"
+  },
+  "Algebra.trace_quadraticAlgebra_apply": {
+   "file": "Mathlib/RingTheory/QuadraticAlgebra.lean",
+   "module": "Mathlib.RingTheory.QuadraticAlgebra",
+   "line": 59,
+   "end": 63,
+   "start": 57,
+   "kind": "theorem"
+  },
+  "Algebra.trace_surjective": {
+   "file": "Mathlib/RingTheory/Trace/Basic.lean",
+   "module": "Mathlib.RingTheory.Trace.Basic",
+   "line": 514,
+   "end": 519,
+   "start": 514,
+   "kind": "theorem"
+  },
+  "Algebra.trace_trace": {
+   "file": "Mathlib/RingTheory/Trace/Defs.lean",
+   "module": "Mathlib.RingTheory.Trace.Defs",
+   "line": 136,
+   "end": 139,
+   "start": 135,
+   "kind": "theorem"
   },
   "AlgebraicClosure": {
    "file": "Mathlib/FieldTheory/IsAlgClosed/AlgebraicClosure.lean",
@@ -20094,6 +20471,14 @@
    "start": 542,
    "kind": "theorem"
   },
+  "FiniteDimensional.exists_is_basis_integral": {
+   "file": "Mathlib/RingTheory/DedekindDomain/IntegralClosure.lean",
+   "module": "Mathlib.RingTheory.DedekindDomain.IntegralClosure",
+   "line": 125,
+   "end": 145,
+   "start": 123,
+   "kind": "theorem"
+  },
   "FiniteDimensional.of_isCompact_closedBall₀": {
    "file": "Mathlib/Analysis/Normed/Module/FiniteDimension.lean",
    "module": "Mathlib.Analysis.Normed.Module.FiniteDimension",
@@ -26531,6 +26916,38 @@
     "Q1497184"
    ]
   },
+  "FractionalIdeal.absNorm": {
+   "file": "Mathlib/RingTheory/FractionalIdeal/Norm.lean",
+   "module": "Mathlib.RingTheory.FractionalIdeal.Norm",
+   "line": 62,
+   "end": 79,
+   "start": 60,
+   "kind": "def"
+  },
+  "FractionalIdeal.absNorm_span_singleton": {
+   "file": "Mathlib/RingTheory/FractionalIdeal/Norm.lean",
+   "module": "Mathlib.RingTheory.FractionalIdeal.Norm",
+   "line": 140,
+   "end": 154,
+   "start": 139,
+   "kind": "theorem"
+  },
+  "FractionalIdeal.abs_det_basis_change": {
+   "file": "Mathlib/RingTheory/FractionalIdeal/Norm.lean",
+   "module": "Mathlib.RingTheory.FractionalIdeal.Norm",
+   "line": 113,
+   "end": 135,
+   "start": 113,
+   "kind": "theorem"
+  },
+  "FractionalIdeal.coeIdeal_absNorm": {
+   "file": "Mathlib/RingTheory/FractionalIdeal/Norm.lean",
+   "module": "Mathlib.RingTheory.FractionalIdeal.Norm",
+   "line": 104,
+   "end": 107,
+   "start": 104,
+   "kind": "theorem"
+  },
   "FractionalIdeal.count_finsuppProd": {
    "file": "Mathlib/RingTheory/DedekindDomain/Factorization.lean",
    "module": "Mathlib.RingTheory.DedekindDomain.Factorization",
@@ -31280,6 +31697,38 @@
    "start": 31,
    "kind": "abbrev"
   },
+  "Ideal.absNorm": {
+   "file": "Mathlib/RingTheory/Ideal/Norm/AbsNorm.lean",
+   "module": "Mathlib.RingTheory.Ideal.Norm.AbsNorm",
+   "line": 261,
+   "end": 272,
+   "start": 259,
+   "kind": "def"
+  },
+  "Ideal.absNorm_eq_natCard": {
+   "file": "Mathlib/RingTheory/Ideal/Norm/AbsNorm.lean",
+   "module": "Mathlib.RingTheory.Ideal.Norm.AbsNorm",
+   "line": 295,
+   "end": 297,
+   "start": 294,
+   "kind": "theorem"
+  },
+  "Ideal.absNorm_eq_one_iff": {
+   "file": "Mathlib/RingTheory/Ideal/Norm/AbsNorm.lean",
+   "module": "Mathlib.RingTheory.Ideal.Norm.AbsNorm",
+   "line": 332,
+   "end": 335,
+   "start": 331,
+   "kind": "theorem"
+  },
+  "Ideal.absNorm_mem": {
+   "file": "Mathlib/RingTheory/Ideal/Norm/AbsNorm.lean",
+   "module": "Mathlib.RingTheory.Ideal.Norm.AbsNorm",
+   "line": 361,
+   "end": 365,
+   "start": 361,
+   "kind": "theorem"
+  },
   "Ideal.closure": {
    "file": "Mathlib/Topology/Algebra/Ring/Ideal.lean",
    "module": "Mathlib.Topology.Algebra.Ring.Ideal",
@@ -31384,12 +31833,28 @@
    "start": 386,
    "kind": "theorem"
   },
+  "Ideal.exists_prime_and_absNorm_eq_pow": {
+   "file": "Mathlib/RingTheory/Ideal/Norm/AbsNorm.lean",
+   "module": "Mathlib.RingTheory.Ideal.Norm.AbsNorm",
+   "line": 536,
+   "end": 552,
+   "start": 533,
+   "kind": "lemma"
+  },
   "Ideal.exists_radical_pow_le_of_fg": {
    "file": "Mathlib/RingTheory/Finiteness/Ideal.lean",
    "module": "Mathlib.RingTheory.Finiteness.Ideal",
    "line": 58,
    "end": 75,
    "start": 58,
+   "kind": "theorem"
+  },
+  "Ideal.finiteQuotientOfFreeOfNeBot": {
+   "file": "Mathlib/LinearAlgebra/FreeModule/IdealQuotient.lean",
+   "module": "Mathlib.LinearAlgebra.FreeModule.IdealQuotient",
+   "line": 45,
+   "end": 48,
+   "start": 41,
    "kind": "theorem"
   },
   "Ideal.finite_minimalPrimes_of_isNoetherianRing": {
@@ -31472,6 +31937,14 @@
    "start": 48,
    "kind": "theorem"
   },
+  "Ideal.isPrime_of_irreducible_absNorm": {
+   "file": "Mathlib/RingTheory/Ideal/Norm/AbsNorm.lean",
+   "module": "Mathlib.RingTheory.Ideal.Norm.AbsNorm",
+   "line": 350,
+   "end": 353,
+   "start": 350,
+   "kind": "theorem"
+  },
   "Ideal.isPrime_of_maximally_disjoint": {
    "file": "Mathlib/RingTheory/Ideal/Maximal.lean",
    "module": "Mathlib.RingTheory.Ideal.Maximal",
@@ -31494,6 +31967,14 @@
    "line": 78,
    "end": 79,
    "start": 77,
+   "kind": "theorem"
+  },
+  "Ideal.map_algebraMap_eq_finsetProd_pow": {
+   "file": "Mathlib/RingTheory/DedekindDomain/Factorization.lean",
+   "module": "Mathlib.RingTheory.DedekindDomain.Factorization",
+   "line": 945,
+   "end": 960,
+   "start": 941,
    "kind": "theorem"
   },
   "Ideal.mem_iInf_smul_pow_eq_bot_iff": {
@@ -31542,6 +32023,14 @@
    "line": 132,
    "end": 139,
    "start": 132,
+   "kind": "theorem"
+  },
+  "Ideal.pow_inertiaDeg": {
+   "file": "Mathlib/RingTheory/RamificationInertia/Inertia.lean",
+   "module": "Mathlib.RingTheory.RamificationInertia.Inertia",
+   "line": 215,
+   "end": 218,
+   "start": 215,
    "kind": "theorem"
   },
   "Ideal.prod_eq_iInf_of_pairwise_isCoprime": {
@@ -31628,6 +32117,14 @@
    "stacks": [
     "00DS"
    ]
+  },
+  "Ideal.sum_ramification_inertia_eq_finrank": {
+   "file": "Mathlib/RingTheory/RamificationInertia/Basic.lean",
+   "module": "Mathlib.RingTheory.RamificationInertia.Basic",
+   "line": 76,
+   "end": 79,
+   "start": 73,
+   "kind": "theorem"
   },
   "Ideal.toCharacterSpace": {
    "file": "Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean",
@@ -32574,6 +33071,14 @@
    "end": 552,
    "start": 551,
    "kind": "theorem"
+  },
+  "Int.IsFundamentalDiscr": {
+   "file": "Mathlib/NumberTheory/FundamentalDiscriminant.lean",
+   "module": "Mathlib.NumberTheory.FundamentalDiscriminant",
+   "line": 44,
+   "end": 46,
+   "start": 42,
+   "kind": "def"
   },
   "Int.ModEq": {
    "file": "Mathlib/Data/Int/ModEq.lean",
@@ -36405,6 +36910,14 @@
    "end": 74,
    "start": 69,
    "kind": "abbrev"
+  },
+  "IsIntegrallyClosed.isIntegral_iff": {
+   "file": "Mathlib/RingTheory/IntegralClosure/IntegrallyClosed.lean",
+   "module": "Mathlib.RingTheory.IntegralClosure.IntegrallyClosed",
+   "line": 248,
+   "end": 250,
+   "start": 248,
+   "kind": "theorem"
   },
   "IsIntegrallyClosed.of_localization_maximal": {
    "file": "Mathlib/RingTheory/LocalProperties/IntegrallyClosed.lean",
@@ -40574,6 +41087,14 @@
    "wikidata": [
     "Q659746"
    ]
+  },
+  "IsZLattice": {
+   "file": "Mathlib/Algebra/Module/ZLattice/Basic.lean",
+   "module": "Mathlib.Algebra.Module.ZLattice.Basic",
+   "line": 434,
+   "end": 437,
+   "start": 432,
+   "kind": "class"
   },
   "Isometry": {
    "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
@@ -46267,6 +46788,14 @@
    "end": 197,
    "start": 196,
    "kind": "lemma"
+  },
+  "Matrix.linearIndependent_cols_of_det_ne_zero": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+   "line": 520,
+   "end": 522,
+   "start": 520,
+   "kind": "theorem"
   },
   "Matrix.linfty_opNorm_def": {
    "file": "Mathlib/Analysis/Matrix/Normed.lean",
@@ -52302,6 +52831,14 @@
    "start": 118,
    "kind": "theorem"
   },
+  "Module.Basis.extendOfIsFullLattice": {
+   "file": "Mathlib/Algebra/Module/Lattice/Full.lean",
+   "module": "Mathlib.Algebra.Module.Lattice.Full",
+   "line": 51,
+   "end": 56,
+   "start": 50,
+   "kind": "def"
+  },
   "Module.Basis.is_basis_iff_det": {
    "file": "Mathlib/LinearAlgebra/Determinant.lean",
    "module": "Mathlib.LinearAlgebra.Determinant",
@@ -52349,6 +52886,30 @@
    "end": 599,
    "start": 586,
    "kind": "def"
+  },
+  "Module.Basis.traceDual": {
+   "file": "Mathlib/RingTheory/Trace/Basic.lean",
+   "module": "Mathlib.RingTheory.Trace.Basic",
+   "line": 546,
+   "end": 548,
+   "start": 543,
+   "kind": "def"
+  },
+  "Module.Basis.traceDual_powerBasis_eq": {
+   "file": "Mathlib/RingTheory/Trace/Basic.lean",
+   "module": "Mathlib.RingTheory.Trace.Basic",
+   "line": 603,
+   "end": 621,
+   "start": 599,
+   "kind": "lemma"
+  },
+  "Module.Basis.trace_traceDual_mul": {
+   "file": "Mathlib/RingTheory/Trace/Basic.lean",
+   "module": "Mathlib.RingTheory.Trace.Basic",
+   "line": 559,
+   "end": 561,
+   "start": 558,
+   "kind": "theorem"
   },
   "Module.Dual.exists_continuous_extension_of_le_seminorm": {
    "file": "Mathlib/Analysis/LocallyConvex/HahnBanach.lean",
@@ -56000,6 +56561,726 @@
    "line": 535,
    "end": 539,
    "start": 533,
+   "kind": "theorem"
+  },
+  "NumberField": {
+   "file": "Mathlib/NumberTheory/NumberField/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Basic",
+   "line": 47,
+   "end": 49,
+   "start": 44,
+   "kind": "class",
+   "wikidata": [
+    "Q616608"
+   ],
+   "stacks": [
+    "09GA"
+   ]
+  },
+  "NumberField.ComplexEmbedding.IsReal": {
+   "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Embeddings.lean",
+   "module": "Mathlib.NumberTheory.NumberField.InfinitePlace.Embeddings",
+   "line": 211,
+   "end": 211,
+   "start": 210,
+   "kind": "abbrev"
+  },
+  "NumberField.ComplexEmbedding.conjugate": {
+   "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Embeddings.lean",
+   "module": "Mathlib.NumberTheory.NumberField.InfinitePlace.Embeddings",
+   "line": 192,
+   "end": 192,
+   "start": 191,
+   "kind": "abbrev"
+  },
+  "NumberField.ComplexEmbedding.isReal_iff": {
+   "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Embeddings.lean",
+   "module": "Mathlib.NumberTheory.NumberField.InfinitePlace.Embeddings",
+   "line": 213,
+   "end": 213,
+   "start": 213,
+   "kind": "theorem"
+  },
+  "NumberField.Embeddings.card": {
+   "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Embeddings.lean",
+   "module": "Mathlib.NumberTheory.NumberField.InfinitePlace.Embeddings",
+   "line": 61,
+   "end": 62,
+   "start": 60,
+   "kind": "theorem"
+  },
+  "NumberField.Embeddings.finite_of_norm_le": {
+   "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Embeddings.lean",
+   "module": "Mathlib.NumberTheory.NumberField.InfinitePlace.Embeddings",
+   "line": 109,
+   "end": 120,
+   "start": 107,
+   "kind": "theorem"
+  },
+  "NumberField.Embeddings.pow_eq_one_of_norm_le_one": {
+   "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Embeddings.lean",
+   "module": "Mathlib.NumberTheory.NumberField.InfinitePlace.Embeddings",
+   "line": 124,
+   "end": 135,
+   "start": 122,
+   "kind": "theorem"
+  },
+  "NumberField.Embeddings.range_eval_eq_rootSet_minpoly": {
+   "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Embeddings.lean",
+   "module": "Mathlib.NumberTheory.NumberField.InfinitePlace.Embeddings",
+   "line": 79,
+   "end": 83,
+   "start": 76,
+   "kind": "theorem"
+  },
+  "NumberField.InfiniteAdeleRing.denseRange_algebraMap": {
+   "file": "Mathlib/NumberTheory/NumberField/InfiniteAdeleRing.lean",
+   "module": "Mathlib.NumberTheory.NumberField.InfiniteAdeleRing",
+   "line": 113,
+   "end": 119,
+   "start": 108,
+   "kind": "theorem"
+  },
+  "NumberField.InfiniteAdeleRing.mixedEmbedding_eq_algebraMap_comp": {
+   "file": "Mathlib/NumberTheory/NumberField/InfiniteAdeleRing.lean",
+   "module": "Mathlib.NumberTheory.NumberField.InfiniteAdeleRing",
+   "line": 104,
+   "end": 106,
+   "start": 101,
+   "kind": "theorem"
+  },
+  "NumberField.InfinitePlace": {
+   "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.InfinitePlace.Basic",
+   "line": 56,
+   "end": 56,
+   "start": 55,
+   "kind": "def"
+  },
+  "NumberField.InfinitePlace.IsComplex": {
+   "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.InfinitePlace.Basic",
+   "line": 189,
+   "end": 189,
+   "start": 188,
+   "kind": "def"
+  },
+  "NumberField.InfinitePlace.IsReal": {
+   "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.InfinitePlace.Basic",
+   "line": 186,
+   "end": 186,
+   "start": 185,
+   "kind": "def"
+  },
+  "NumberField.InfinitePlace.card_add_two_mul_card_eq_rank": {
+   "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.InfinitePlace.Basic",
+   "line": 476,
+   "end": 481,
+   "start": 476,
+   "kind": "theorem"
+  },
+  "NumberField.InfinitePlace.card_complex_embeddings": {
+   "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.InfinitePlace.Basic",
+   "line": 459,
+   "end": 474,
+   "start": 459,
+   "kind": "theorem"
+  },
+  "NumberField.InfinitePlace.card_eq_nrRealPlaces_add_nrComplexPlaces": {
+   "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.InfinitePlace.Basic",
+   "line": 448,
+   "end": 455,
+   "start": 448,
+   "kind": "theorem"
+  },
+  "NumberField.InfinitePlace.card_real_embeddings": {
+   "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.InfinitePlace.Basic",
+   "line": 445,
+   "end": 446,
+   "start": 445,
+   "kind": "theorem"
+  },
+  "NumberField.InfinitePlace.denseRange_algebraMap_pi": {
+   "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.InfinitePlace.Basic",
+   "line": 622,
+   "end": 625,
+   "start": 616,
+   "kind": "theorem"
+  },
+  "NumberField.InfinitePlace.eq_one_of_rpow_eq": {
+   "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.InfinitePlace.Basic",
+   "line": 595,
+   "end": 598,
+   "start": 594,
+   "kind": "theorem"
+  },
+  "NumberField.InfinitePlace.mk_eq_iff": {
+   "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.InfinitePlace.Basic",
+   "line": 145,
+   "end": 177,
+   "start": 144,
+   "kind": "theorem"
+  },
+  "NumberField.InfinitePlace.mult": {
+   "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.InfinitePlace.Basic",
+   "line": 275,
+   "end": 275,
+   "start": 273,
+   "kind": "def"
+  },
+  "NumberField.InfinitePlace.nrRealPlaces_pos_of_odd_finrank": {
+   "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.InfinitePlace.Basic",
+   "line": 506,
+   "end": 512,
+   "start": 506,
+   "kind": "theorem"
+  },
+  "NumberField.InfinitePlace.prod_eq_abs_norm": {
+   "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.InfinitePlace.Basic",
+   "line": 371,
+   "end": 381,
+   "start": 369,
+   "kind": "theorem"
+  },
+  "NumberField.InfinitePlace.sum_mult_eq": {
+   "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.InfinitePlace.Basic",
+   "line": 336,
+   "end": 342,
+   "start": 336,
+   "kind": "theorem"
+  },
+  "NumberField.IsTotallyComplex": {
+   "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/TotallyRealComplex.lean",
+   "module": "Mathlib.NumberTheory.NumberField.InfinitePlace.TotallyRealComplex",
+   "line": 219,
+   "end": 220,
+   "start": 216,
+   "kind": "class"
+  },
+  "NumberField.IsTotallyReal": {
+   "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/TotallyRealComplex.lean",
+   "module": "Mathlib.NumberTheory.NumberField.InfinitePlace.TotallyRealComplex",
+   "line": 49,
+   "end": 50,
+   "start": 47,
+   "kind": "class"
+  },
+  "NumberField.RingOfIntegers": {
+   "file": "Mathlib/NumberTheory/NumberField/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Basic",
+   "line": 106,
+   "end": 107,
+   "start": 96,
+   "kind": "def",
+   "wikidata": [
+    "Q1358313"
+   ]
+  },
+  "NumberField.RingOfIntegers.basis": {
+   "file": "Mathlib/NumberTheory/NumberField/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Basic",
+   "line": 338,
+   "end": 339,
+   "start": 337,
+   "kind": "def"
+  },
+  "NumberField.RingOfIntegers.instFintypeClassGroup": {
+   "file": "Mathlib/NumberTheory/NumberField/ClassNumber.lean",
+   "module": "Mathlib.NumberTheory.NumberField.ClassNumber",
+   "line": 73,
+   "end": 74,
+   "start": 73,
+   "kind": "instance"
+  },
+  "NumberField.RingOfIntegers.isPrincipalIdealRing_of_isPrincipal_of_norm_le_of_isPrime": {
+   "file": "Mathlib/NumberTheory/NumberField/ClassNumber.lean",
+   "module": "Mathlib.NumberTheory.NumberField.ClassNumber",
+   "line": 125,
+   "end": 139,
+   "start": 125,
+   "kind": "theorem"
+  },
+  "NumberField.RingOfIntegers.rank": {
+   "file": "Mathlib/NumberTheory/NumberField/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Basic",
+   "line": 443,
+   "end": 444,
+   "start": 443,
+   "kind": "theorem"
+  },
+  "NumberField.Units.abs_det_eq_abs_det": {
+   "file": "Mathlib/NumberTheory/NumberField/Units/Regulator.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Units.Regulator",
+   "line": 189,
+   "end": 219,
+   "start": 184,
+   "kind": "theorem"
+  },
+  "NumberField.Units.basisUnitLattice": {
+   "file": "Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Units.DirichletTheorem",
+   "line": 472,
+   "end": 473,
+   "start": 471,
+   "kind": "def"
+  },
+  "NumberField.Units.dirichletUnitTheorem.exists_unit": {
+   "file": "Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Units.DirichletTheorem",
+   "line": 294,
+   "end": 316,
+   "start": 291,
+   "kind": "theorem"
+  },
+  "NumberField.Units.dirichletUnitTheorem.logEmbedding_eq_zero_iff": {
+   "file": "Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Units.DirichletTheorem",
+   "line": 114,
+   "end": 126,
+   "start": 114,
+   "kind": "theorem"
+  },
+  "NumberField.Units.dirichletUnitTheorem.unitLattice_inter_ball_finite": {
+   "file": "Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Units.DirichletTheorem",
+   "line": 180,
+   "end": 198,
+   "start": 180,
+   "kind": "theorem"
+  },
+  "NumberField.Units.dirichletUnitTheorem.unitLattice_span_eq_top": {
+   "file": "Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Units.DirichletTheorem",
+   "line": 319,
+   "end": 347,
+   "start": 319,
+   "kind": "theorem"
+  },
+  "NumberField.Units.exist_unique_eq_mul_prod": {
+   "file": "Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Units.DirichletTheorem",
+   "line": 507,
+   "end": 521,
+   "start": 505,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q1227702",
+     "Dirichlet's unit theorem"
+    ]
+   ]
+  },
+  "NumberField.Units.finiteIndex_iff_sup_torsion_finiteIndex": {
+   "file": "Mathlib/NumberTheory/NumberField/Units/Regulator.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Units.Regulator",
+   "line": 97,
+   "end": 103,
+   "start": 97,
+   "kind": "theorem"
+  },
+  "NumberField.Units.fundSystem": {
+   "file": "Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Units.DirichletTheorem",
+   "line": 477,
+   "end": 479,
+   "start": 475,
+   "kind": "def"
+  },
+  "NumberField.Units.isMaxRank_iff_closure_finiteIndex": {
+   "file": "Mathlib/NumberTheory/NumberField/Units/Regulator.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Units.Regulator",
+   "line": 110,
+   "end": 138,
+   "start": 107,
+   "kind": "theorem"
+  },
+  "NumberField.Units.logEmbedding": {
+   "file": "Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Units.DirichletTheorem",
+   "line": 85,
+   "end": 86,
+   "start": 84,
+   "kind": "def"
+  },
+  "NumberField.Units.mem_torsion": {
+   "file": "Mathlib/NumberTheory/NumberField/Units/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Units.Basic",
+   "line": 153,
+   "end": 160,
+   "start": 153,
+   "kind": "theorem"
+  },
+  "NumberField.Units.rank": {
+   "file": "Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Units.DirichletTheorem",
+   "line": 360,
+   "end": 360,
+   "start": 359,
+   "kind": "def"
+  },
+  "NumberField.Units.regOfFamily": {
+   "file": "Mathlib/NumberTheory/NumberField/Units/Regulator.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Units.Regulator",
+   "line": 144,
+   "end": 147,
+   "start": 141,
+   "kind": "def"
+  },
+  "NumberField.Units.regOfFamily_div_regulator": {
+   "file": "Mathlib/NumberTheory/NumberField/Units/Regulator.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Units.Regulator",
+   "line": 363,
+   "end": 367,
+   "start": 359,
+   "kind": "theorem"
+  },
+  "NumberField.Units.regOfFamily_eq_det": {
+   "file": "Mathlib/NumberTheory/NumberField/Units/Regulator.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Units.Regulator",
+   "line": 226,
+   "end": 230,
+   "start": 222,
+   "kind": "theorem"
+  },
+  "NumberField.Units.regOfFamily_ne_zero_iff": {
+   "file": "Mathlib/NumberTheory/NumberField/Units/Regulator.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Units.Regulator",
+   "line": 167,
+   "end": 169,
+   "start": 167,
+   "kind": "theorem"
+  },
+  "NumberField.Units.regulator": {
+   "file": "Mathlib/NumberTheory/NumberField/Units/Regulator.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Units.Regulator",
+   "line": 268,
+   "end": 268,
+   "start": 267,
+   "kind": "def"
+  },
+  "NumberField.Units.regulator_eq_det": {
+   "file": "Mathlib/NumberTheory/NumberField/Units/Regulator.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Units.Regulator",
+   "line": 305,
+   "end": 309,
+   "start": 301,
+   "kind": "theorem"
+  },
+  "NumberField.Units.regulator_eq_regOfFamily_fundSystem": {
+   "file": "Mathlib/NumberTheory/NumberField/Units/Regulator.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Units.Regulator",
+   "line": 282,
+   "end": 286,
+   "start": 282,
+   "kind": "theorem"
+  },
+  "NumberField.Units.regulator_pos": {
+   "file": "Mathlib/NumberTheory/NumberField/Units/Regulator.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Units.Regulator",
+   "line": 288,
+   "end": 289,
+   "start": 288,
+   "kind": "theorem"
+  },
+  "NumberField.Units.sum_mult_mul_log": {
+   "file": "Mathlib/NumberTheory/NumberField/Units/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Units.Basic",
+   "line": 139,
+   "end": 142,
+   "start": 139,
+   "kind": "theorem"
+  },
+  "NumberField.Units.torsion": {
+   "file": "Mathlib/NumberTheory/NumberField/Units/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Units.Basic",
+   "line": 147,
+   "end": 147,
+   "start": 146,
+   "kind": "def"
+  },
+  "NumberField.Units.torsionOrder_eq_two_of_odd_finrank": {
+   "file": "Mathlib/NumberTheory/NumberField/Units/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Units.Basic",
+   "line": 255,
+   "end": 263,
+   "start": 255,
+   "kind": "theorem"
+  },
+  "NumberField.Units.unitLattice": {
+   "file": "Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Units.DirichletTheorem",
+   "line": 175,
+   "end": 177,
+   "start": 174,
+   "kind": "def"
+  },
+  "NumberField.Units.unitLattice_rank": {
+   "file": "Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Units.DirichletTheorem",
+   "line": 386,
+   "end": 389,
+   "start": 385,
+   "kind": "theorem"
+  },
+  "NumberField.abs_discr_ge": {
+   "file": "Mathlib/NumberTheory/NumberField/Discriminant/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Discriminant.Basic",
+   "line": 245,
+   "end": 273,
+   "start": 245,
+   "kind": "theorem"
+  },
+  "NumberField.abs_discr_ge'": {
+   "file": "Mathlib/NumberTheory/NumberField/Discriminant/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Discriminant.Basic",
+   "line": 211,
+   "end": 224,
+   "start": 207,
+   "kind": "theorem"
+  },
+  "NumberField.abs_discr_gt_two": {
+   "file": "Mathlib/NumberTheory/NumberField/Discriminant/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Discriminant.Basic",
+   "line": 276,
+   "end": 285,
+   "start": 275,
+   "kind": "theorem"
+  },
+  "NumberField.basisOfFractionalIdeal": {
+   "file": "Mathlib/NumberTheory/NumberField/FractionalIdeal.lean",
+   "module": "Mathlib.NumberTheory.NumberField.FractionalIdeal",
+   "line": 80,
+   "end": 83,
+   "start": 79,
+   "kind": "def"
+  },
+  "NumberField.classNumber": {
+   "file": "Mathlib/NumberTheory/NumberField/ClassNumber.lean",
+   "module": "Mathlib.NumberTheory.NumberField.ClassNumber",
+   "line": 79,
+   "end": 80,
+   "start": 78,
+   "kind": "def"
+  },
+  "NumberField.classNumber_eq_one_iff": {
+   "file": "Mathlib/NumberTheory/NumberField/ClassNumber.lean",
+   "module": "Mathlib.NumberTheory.NumberField.ClassNumber",
+   "line": 89,
+   "end": 90,
+   "start": 88,
+   "kind": "theorem"
+  },
+  "NumberField.discr": {
+   "file": "Mathlib/NumberTheory/NumberField/Discriminant/Defs.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Discriminant.Defs",
+   "line": 40,
+   "end": 40,
+   "start": 39,
+   "kind": "abbrev"
+  },
+  "NumberField.discr_eq_discr": {
+   "file": "Mathlib/NumberTheory/NumberField/Discriminant/Defs.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Discriminant.Defs",
+   "line": 49,
+   "end": 52,
+   "start": 49,
+   "kind": "theorem"
+  },
+  "NumberField.discr_eq_discr_of_ringEquiv": {
+   "file": "Mathlib/NumberTheory/NumberField/Discriminant/Defs.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Discriminant.Defs",
+   "line": 67,
+   "end": 69,
+   "start": 67,
+   "kind": "theorem"
+  },
+  "NumberField.discr_ne_zero": {
+   "file": "Mathlib/NumberTheory/NumberField/Discriminant/Defs.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Discriminant.Defs",
+   "line": 45,
+   "end": 47,
+   "start": 45,
+   "kind": "theorem"
+  },
+  "NumberField.exists_ideal_in_class_of_norm_le": {
+   "file": "Mathlib/NumberTheory/NumberField/ClassNumber.lean",
+   "module": "Mathlib.NumberTheory.NumberField.ClassNumber",
+   "line": 92,
+   "end": 113,
+   "start": 92,
+   "kind": "theorem"
+  },
+  "NumberField.exists_ne_zero_mem_ideal_of_norm_le_mul_sqrt_discr": {
+   "file": "Mathlib/NumberTheory/NumberField/Discriminant/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Discriminant.Basic",
+   "line": 148,
+   "end": 195,
+   "start": 148,
+   "kind": "theorem"
+  },
+  "NumberField.finite_of_discr_bdd": {
+   "file": "Mathlib/NumberTheory/NumberField/Discriminant/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Discriminant.Basic",
+   "line": 497,
+   "end": 512,
+   "start": 495,
+   "kind": "theorem"
+  },
+  "NumberField.fractionalIdeal_rank": {
+   "file": "Mathlib/NumberTheory/NumberField/FractionalIdeal.lean",
+   "module": "Mathlib.NumberTheory.NumberField.FractionalIdeal",
+   "line": 96,
+   "end": 99,
+   "start": 96,
+   "kind": "theorem"
+  },
+  "NumberField.integralBasis": {
+   "file": "Mathlib/NumberTheory/NumberField/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Basic",
+   "line": 425,
+   "end": 426,
+   "start": 424,
+   "kind": "def"
+  },
+  "NumberField.isUnit_iff_norm": {
+   "file": "Mathlib/NumberTheory/NumberField/Units/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Units.Basic",
+   "line": 60,
+   "end": 63,
+   "start": 60,
+   "kind": "theorem"
+  },
+  "NumberField.is_primitive_element_of_infinitePlace_lt": {
+   "file": "Mathlib/NumberTheory/NumberField/InfinitePlace/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.InfinitePlace.Basic",
+   "line": 398,
+   "end": 425,
+   "start": 398,
+   "kind": "theorem"
+  },
+  "NumberField.mem_span_basisOfFractionalIdeal": {
+   "file": "Mathlib/NumberTheory/NumberField/FractionalIdeal.lean",
+   "module": "Mathlib.NumberTheory.NumberField.FractionalIdeal",
+   "line": 90,
+   "end": 93,
+   "start": 90,
+   "kind": "theorem"
+  },
+  "NumberField.minkowskiNormBound": {
+   "file": "Mathlib/NumberTheory/NumberField/ClassNumber.lean",
+   "module": "Mathlib.NumberTheory.NumberField.ClassNumber",
+   "line": 64,
+   "end": 67,
+   "start": 57,
+   "kind": "def"
+  },
+  "NumberField.mixedEmbedding": {
+   "file": "Mathlib/NumberTheory/NumberField/CanonicalEmbedding/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.CanonicalEmbedding.Basic",
+   "line": 194,
+   "end": 196,
+   "start": 193,
+   "kind": "def"
+  },
+  "NumberField.mixedEmbedding.convexBodySum": {
+   "file": "Mathlib/NumberTheory/NumberField/CanonicalEmbedding/ConvexBody.lean",
+   "module": "Mathlib.NumberTheory.NumberField.CanonicalEmbedding.ConvexBody",
+   "line": 318,
+   "end": 318,
+   "start": 316,
+   "kind": "abbrev"
+  },
+  "NumberField.mixedEmbedding.convexBodySumFactor": {
+   "file": "Mathlib/NumberTheory/NumberField/CanonicalEmbedding/ConvexBody.lean",
+   "module": "Mathlib.NumberTheory.NumberField.CanonicalEmbedding.ConvexBody",
+   "line": 367,
+   "end": 368,
+   "start": 366,
+   "kind": "abbrev"
+  },
+  "NumberField.mixedEmbedding.convexBodySum_compact": {
+   "file": "Mathlib/NumberTheory/NumberField/CanonicalEmbedding/ConvexBody.lean",
+   "module": "Mathlib.NumberTheory.NumberField.CanonicalEmbedding.ConvexBody",
+   "line": 358,
+   "end": 364,
+   "start": 358,
+   "kind": "theorem"
+  },
+  "NumberField.mixedEmbedding.convexBodySum_convex": {
+   "file": "Mathlib/NumberTheory/NumberField/CanonicalEmbedding/ConvexBody.lean",
+   "module": "Mathlib.NumberTheory.NumberField.CanonicalEmbedding.ConvexBody",
+   "line": 345,
+   "end": 348,
+   "start": 345,
+   "kind": "theorem"
+  },
+  "NumberField.mixedEmbedding.convexBodySum_neg_mem": {
+   "file": "Mathlib/NumberTheory/NumberField/CanonicalEmbedding/ConvexBody.lean",
+   "module": "Mathlib.NumberTheory.NumberField.CanonicalEmbedding.ConvexBody",
+   "line": 340,
+   "end": 343,
+   "start": 340,
+   "kind": "theorem"
+  },
+  "NumberField.mixedEmbedding.convexBodySum_volume": {
+   "file": "Mathlib/NumberTheory/NumberField/CanonicalEmbedding/ConvexBody.lean",
+   "module": "Mathlib.NumberTheory.NumberField.CanonicalEmbedding.ConvexBody",
+   "line": 377,
+   "end": 426,
+   "start": 377,
+   "kind": "theorem"
+  },
+  "NumberField.mixedEmbedding.covolume_idealLattice": {
+   "file": "Mathlib/NumberTheory/NumberField/Discriminant/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Discriminant.Basic",
+   "line": 137,
+   "end": 146,
+   "start": 137,
+   "kind": "theorem"
+  },
+  "NumberField.mixedEmbedding.covolume_integerLattice": {
+   "file": "Mathlib/NumberTheory/NumberField/Discriminant/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Discriminant.Basic",
+   "line": 127,
+   "end": 134,
+   "start": 127,
+   "kind": "theorem"
+  },
+  "NumberField.mixedEmbedding.mixedSpace": {
+   "file": "Mathlib/NumberTheory/NumberField/CanonicalEmbedding/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.CanonicalEmbedding.Basic",
+   "line": 190,
+   "end": 191,
+   "start": 189,
+   "kind": "abbrev"
+  },
+  "NumberField.mixedEmbedding_injective": {
+   "file": "Mathlib/NumberTheory/NumberField/CanonicalEmbedding/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.CanonicalEmbedding.Basic",
+   "line": 223,
+   "end": 225,
+   "start": 223,
+   "kind": "theorem"
+  },
+  "NumberField.sign_discr": {
+   "file": "Mathlib/NumberTheory/NumberField/Discriminant/Basic.lean",
+   "module": "Mathlib.NumberTheory.NumberField.Discriminant.Basic",
+   "line": 59,
+   "end": 75,
+   "start": 59,
    "kind": "theorem"
   },
   "Numbering": {
@@ -61498,6 +62779,46 @@
    "start": 575,
    "kind": "class"
   },
+  "Pell.IsFundamental": {
+   "file": "Mathlib/NumberTheory/Pell.lean",
+   "module": "Mathlib.NumberTheory.Pell",
+   "line": 431,
+   "end": 432,
+   "start": 429,
+   "kind": "def"
+  },
+  "Pell.IsFundamental.eq_zpow_or_neg_zpow": {
+   "file": "Mathlib/NumberTheory/Pell.lean",
+   "module": "Mathlib.NumberTheory.Pell",
+   "line": 611,
+   "end": 621,
+   "start": 610,
+   "kind": "theorem"
+  },
+  "Pell.IsFundamental.exists_of_not_isSquare": {
+   "file": "Mathlib/NumberTheory/Pell.lean",
+   "module": "Mathlib.NumberTheory.Pell",
+   "line": 458,
+   "end": 479,
+   "start": 457,
+   "kind": "theorem"
+  },
+  "Pell.IsFundamental.y_le_y": {
+   "file": "Mathlib/NumberTheory/Pell.lean",
+   "module": "Mathlib.NumberTheory.Pell",
+   "line": 532,
+   "end": 538,
+   "start": 530,
+   "kind": "theorem"
+  },
+  "Pell.IsFundamental.zpow_eq_one_iff": {
+   "file": "Mathlib/NumberTheory/Pell.lean",
+   "module": "Mathlib.NumberTheory.Pell",
+   "line": 511,
+   "end": 513,
+   "start": 510,
+   "kind": "theorem"
+  },
   "Pell.dvd_of_ysq_dvd": {
    "file": "Mathlib/NumberTheory/PellMatiyasevic.lean",
    "module": "Mathlib.NumberTheory.PellMatiyasevic",
@@ -61541,6 +62862,26 @@
    "end": 822,
    "start": 813,
    "kind": "theorem"
+  },
+  "Pell.exists_of_not_isSquare": {
+   "file": "Mathlib/NumberTheory/Pell.lean",
+   "module": "Mathlib.NumberTheory.Pell",
+   "line": 324,
+   "end": 385,
+   "start": 322,
+   "kind": "theorem",
+   "lists": [
+    [
+     "100",
+     "39",
+     "Solutions to Pell’s Equation"
+    ],
+    [
+     "1000",
+     "Q853067",
+     "Solutions to Pell's equation"
+    ]
+   ]
   },
   "Pell.matiyasevic": {
    "file": "Mathlib/NumberTheory/PellMatiyasevic.lean",
@@ -63257,6 +64598,14 @@
    "end": 121,
    "start": 119,
    "kind": "lemma"
+  },
+  "PowerBasis.liftEquiv'": {
+   "file": "Mathlib/RingTheory/PowerBasis.lean",
+   "module": "Mathlib.RingTheory.PowerBasis",
+   "line": 327,
+   "end": 332,
+   "start": 324,
+   "kind": "def"
   },
   "PowerSeries.WithPiTopology.hasProd_one_sub_X_pow": {
    "file": "Mathlib/Combinatorics/Enumerative/Pentagonal/PowerSeries.lean",
@@ -65007,6 +66356,22 @@
    "line": 269,
    "end": 273,
    "start": 267,
+   "kind": "theorem"
+  },
+  "QuadraticAlgebra.Rat.exists_squarefree_algEquiv": {
+   "file": "Mathlib/Algebra/QuadraticAlgebra/Rat.lean",
+   "module": "Mathlib.Algebra.QuadraticAlgebra.Rat",
+   "line": 38,
+   "end": 47,
+   "start": 36,
+   "kind": "theorem"
+  },
+  "QuadraticAlgebra.Rat.nonempty_algEquiv_iff": {
+   "file": "Mathlib/Algebra/QuadraticAlgebra/Rat.lean",
+   "module": "Mathlib.Algebra.QuadraticAlgebra.Rat",
+   "line": 51,
+   "end": 56,
+   "start": 49,
    "kind": "theorem"
   },
   "QuadraticForm": {
@@ -67955,6 +69320,14 @@
    "line": 78,
    "end": 83,
    "start": 78,
+   "kind": "theorem"
+  },
+  "Ring.HasFiniteQuotients.finite_absNorm_le": {
+   "file": "Mathlib/RingTheory/Ideal/Norm/AbsNorm.lean",
+   "module": "Mathlib.RingTheory.Ideal.Norm.AbsNorm",
+   "line": 304,
+   "end": 308,
+   "start": 303,
    "kind": "theorem"
   },
   "Ring.jacobson": {
@@ -74295,6 +75668,22 @@
    "start": 55,
    "kind": "instance"
   },
+  "Submodule.IsFullLattice": {
+   "file": "Mathlib/Algebra/Module/Lattice/Full.lean",
+   "module": "Mathlib.Algebra.Module.Lattice.Full",
+   "line": 39,
+   "end": 41,
+   "start": 36,
+   "kind": "class"
+  },
+  "Submodule.IsFullLattice.span_range_basis": {
+   "file": "Mathlib/Algebra/Module/Lattice/Full.lean",
+   "module": "Mathlib.Algebra.Module.Lattice.Full",
+   "line": 91,
+   "end": 94,
+   "start": 90,
+   "kind": "instance"
+  },
   "Submodule.IsLasker.exists_isMinimalPrimaryDecomposition": {
    "file": "Mathlib/RingTheory/Lasker.lean",
    "module": "Mathlib.RingTheory.Lasker",
@@ -74474,6 +75863,22 @@
    "start": 232,
    "kind": "theorem"
   },
+  "Submodule.finiteQuotientOfFreeOfRankEq": {
+   "file": "Mathlib/LinearAlgebra/FreeModule/Finite/Quotient.lean",
+   "module": "Mathlib.LinearAlgebra.FreeModule.Finite.Quotient",
+   "line": 95,
+   "end": 102,
+   "start": 91,
+   "kind": "theorem"
+  },
+  "Submodule.finiteQuotient_iff": {
+   "file": "Mathlib/LinearAlgebra/FreeModule/Finite/Quotient.lean",
+   "module": "Mathlib.LinearAlgebra.FreeModule.Finite.Quotient",
+   "line": 104,
+   "end": 112,
+   "start": 104,
+   "kind": "theorem"
+  },
   "Submodule.finrank_add_finrank_orthogonal": {
    "file": "Mathlib/Analysis/InnerProductSpace/Projection/FiniteDimensional.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional",
@@ -74632,6 +76037,22 @@
    "line": 271,
    "end": 287,
    "start": 270,
+   "kind": "theorem"
+  },
+  "Submodule.natAbs_det_basis_change": {
+   "file": "Mathlib/LinearAlgebra/FreeModule/Finite/CardQuotient.lean",
+   "module": "Mathlib.LinearAlgebra.FreeModule.Finite.CardQuotient",
+   "line": 85,
+   "end": 92,
+   "start": 82,
+   "kind": "theorem"
+  },
+  "Submodule.nonempty_basis_of_pid": {
+   "file": "Mathlib/LinearAlgebra/FreeModule/PID.lean",
+   "module": "Mathlib.LinearAlgebra.FreeModule.PID",
+   "line": 277,
+   "end": 290,
+   "start": 269,
    "kind": "theorem"
   },
   "Submodule.norm_eq_iInf_iff_inner_eq_zero": {
@@ -74841,6 +76262,14 @@
    "end": 170,
    "start": 157,
    "kind": "theorem"
+  },
+  "Submodule.smithNormalForm": {
+   "file": "Mathlib/LinearAlgebra/FreeModule/PID.lean",
+   "module": "Mathlib.LinearAlgebra.FreeModule.PID",
+   "line": 507,
+   "end": 515,
+   "start": 498,
+   "kind": "def"
   },
   "Submodule.span": {
    "file": "Mathlib/LinearAlgebra/Span/Defs.lean",
@@ -85710,6 +87139,14 @@
    "start": 115,
    "kind": "theorem"
   },
+  "ZLattice.covolume": {
+   "file": "Mathlib/Algebra/Module/ZLattice/Covolume.lean",
+   "module": "Mathlib.Algebra.Module.ZLattice.Covolume",
+   "line": 72,
+   "end": 72,
+   "start": 69,
+   "kind": "def"
+  },
   "ZMod": {
    "file": "Mathlib/Data/ZMod/Defs.lean",
    "module": "Mathlib.Data.ZMod.Defs",
@@ -87008,6 +88445,14 @@
    "start": 252,
    "kind": "theorem"
   },
+  "cardQuot_mul": {
+   "file": "Mathlib/RingTheory/Ideal/Norm/AbsNorm.lean",
+   "module": "Mathlib.RingTheory.Ideal.Norm.AbsNorm",
+   "line": 194,
+   "end": 203,
+   "start": 193,
+   "kind": "theorem"
+  },
   "card_classGroup_eq_one_iff": {
    "file": "Mathlib/RingTheory/ClassGroup/Basic.lean",
    "module": "Mathlib.RingTheory.ClassGroup.Basic",
@@ -87465,6 +88910,14 @@
      "Chevalley–Warning theorem"
     ]
    ]
+  },
+  "charpoly_leftMulMatrix": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Charpoly/Minpoly.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Charpoly.Minpoly",
+   "line": 75,
+   "end": 82,
+   "start": 69,
+   "kind": "theorem"
   },
   "circleAverage_of_differentiable_on_off_countable": {
    "file": "Mathlib/Analysis/Complex/MeanValue.lean",
@@ -100034,6 +101487,57 @@
    "line": 389,
    "end": 393,
    "start": 387,
+   "kind": "theorem"
+  },
+  "traceForm_dualSubmodule_adjoin": {
+   "file": "Mathlib/RingTheory/DedekindDomain/Different.lean",
+   "module": "Mathlib.RingTheory.DedekindDomain.Different",
+   "line": 602,
+   "end": 640,
+   "start": 602,
+   "kind": "lemma"
+  },
+  "traceForm_nondegenerate_tfae": {
+   "file": "Mathlib/RingTheory/Trace/Basic.lean",
+   "module": "Mathlib.RingTheory.Trace.Basic",
+   "line": 503,
+   "end": 508,
+   "start": 502,
+   "kind": "theorem",
+   "stacks": [
+    "0BIL"
+   ]
+  },
+  "trace_eq_finrank_mul_minpoly_nextCoeff": {
+   "file": "Mathlib/RingTheory/Trace/Basic.lean",
+   "module": "Mathlib.RingTheory.Trace.Basic",
+   "line": 137,
+   "end": 139,
+   "start": 137,
+   "kind": "theorem"
+  },
+  "trace_eq_sum_automorphisms": {
+   "file": "Mathlib/RingTheory/Trace/Basic.lean",
+   "module": "Mathlib.RingTheory.Trace.Basic",
+   "line": 260,
+   "end": 269,
+   "start": 260,
+   "kind": "theorem"
+  },
+  "trace_eq_sum_embeddings": {
+   "file": "Mathlib/RingTheory/Trace/Basic.lean",
+   "module": "Mathlib.RingTheory.Trace.Basic",
+   "line": 249,
+   "end": 258,
+   "start": 249,
+   "kind": "theorem"
+  },
+  "trace_eq_sum_roots": {
+   "file": "Mathlib/RingTheory/Trace/Basic.lean",
+   "module": "Mathlib.RingTheory.Trace.Basic",
+   "line": 143,
+   "end": 148,
+   "start": 143,
    "kind": "theorem"
   },
   "tsum_geometric_le_of_norm_lt_one": {
