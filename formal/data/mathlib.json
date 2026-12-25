@@ -2068,6 +2068,14 @@
    "start": 437,
    "kind": "lemma"
   },
+  "ArithmeticFunction.LSeries_zeta_eq_riemannZeta": {
+   "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
+   "module": "Mathlib.NumberTheory.LSeries.Dirichlet",
+   "line": 283,
+   "end": 288,
+   "start": 281,
+   "kind": "lemma"
+  },
   "ArithmeticFunction.LSeries_zeta_mul_Lseries_moebius": {
    "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
    "module": "Mathlib.NumberTheory.LSeries.Dirichlet",
@@ -2236,14 +2244,6 @@
    "start": 235,
    "kind": "lemma"
   },
-  "ArithmeticFunction.vonMangoldt.LSeries_residueClass_lower_bound": {
-   "file": "Mathlib/NumberTheory/LSeries/PrimesInAP.lean",
-   "module": "Mathlib.NumberTheory.LSeries.PrimesInAP",
-   "line": 348,
-   "end": 374,
-   "start": 346,
-   "kind": "lemma"
-  },
   "ArithmeticFunction.vonMangoldt.continuousOn_LFunctionResidueClassAux": {
    "file": "Mathlib/NumberTheory/LSeries/PrimesInAP.lean",
    "module": "Mathlib.NumberTheory.LSeries.PrimesInAP",
@@ -2275,6 +2275,14 @@
    "end": 89,
    "start": 87,
    "kind": "abbrev"
+  },
+  "ArithmeticFunction.vonMangoldt.summable_residueClass_non_primes_div": {
+   "file": "Mathlib/NumberTheory/LSeries/PrimesInAP.lean",
+   "module": "Mathlib.NumberTheory.LSeries.PrimesInAP",
+   "line": 181,
+   "end": 212,
+   "start": 178,
+   "kind": "lemma"
   },
   "ArithmeticFunction.vonMangoldt_sum": {
    "file": "Mathlib/NumberTheory/ArithmeticFunction/VonMangoldt.lean",
@@ -54824,6 +54832,14 @@
    "start": 504,
    "kind": "theorem"
   },
+  "MulChar.IsQuadratic": {
+   "file": "Mathlib/NumberTheory/MulChar/Basic.lean",
+   "module": "Mathlib.NumberTheory.MulChar.Basic",
+   "line": 455,
+   "end": 456,
+   "start": 454,
+   "kind": "def"
+  },
   "MulChar.apply_mem_rootsOfUnity": {
    "file": "Mathlib/NumberTheory/MulChar/Lemmas.lean",
    "module": "Mathlib.NumberTheory.MulChar.Lemmas",
@@ -69431,6 +69447,14 @@
    "line": 260,
    "end": 277,
    "start": 259,
+   "kind": "theorem"
+  },
+  "Real.tsum_exp_neg_mul_int_sq": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Gaussian/PoissonSummation.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Gaussian.PoissonSummation",
+   "line": 123,
+   "end": 128,
+   "start": 123,
    "kind": "theorem"
   },
   "Real.volume_Icc": {
@@ -98881,6 +98905,22 @@
     ]
    ]
   },
+  "monoidHomOfForallMemZpowers": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.Cyclic",
+   "line": 793,
+   "end": 802,
+   "start": 793,
+   "kind": "def"
+  },
+  "monoidHomOfForallMemZpowers_apply_gen": {
+   "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic.lean",
+   "module": "Mathlib.GroupTheory.SpecificGroups.Cyclic",
+   "line": 805,
+   "end": 812,
+   "start": 804,
+   "kind": "lemma"
+  },
   "monotoneOn_of_deriv_nonneg": {
    "file": "Mathlib/Analysis/Calculus/Deriv/MeanValue.lean",
    "module": "Mathlib.Analysis.Calculus.Deriv.MeanValue",
@@ -102270,6 +102310,14 @@
      "Bolzano–Weierstrass theorem"
     ]
    ]
+  },
+  "tendsto_sum_mul_atTop_nhds_one_sub_integral₀": {
+   "file": "Mathlib/NumberTheory/AbelSummation.lean",
+   "module": "Mathlib.NumberTheory.AbelSummation",
+   "line": 300,
+   "end": 320,
+   "start": 300,
+   "kind": "theorem"
   },
   "thickenedIndicator": {
    "file": "Mathlib/Topology/MetricSpace/ThickenedIndicator.lean",

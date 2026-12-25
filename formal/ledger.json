@@ -4758,6 +4758,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ArithmeticFunction.LSeries_zeta_eq_riemannZeta",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
+  "kind": "lemma",
+  "line": 283,
+  "labels": [
+   "prop:dirichlet-series-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ArithmeticFunction.LSeries_zeta_mul_Lseries_moebius",
   "source": "mathlib",
   "file": "Mathlib/NumberTheory/LSeries/Dirichlet.lean",
@@ -5032,26 +5045,14 @@
   "review": "Mathlib"
  },
  {
-  "decl": "ArithmeticFunction.vonMangoldt.LSeries_residueClass_lower_bound",
-  "source": "mathlib",
-  "file": "Mathlib/NumberTheory/LSeries/PrimesInAP.lean",
-  "kind": "lemma",
-  "line": 348,
-  "labels": [
-   "thm:dirichlet-primes"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
   "decl": "ArithmeticFunction.vonMangoldt.continuousOn_LFunctionResidueClassAux",
   "source": "mathlib",
   "file": "Mathlib/NumberTheory/LSeries/PrimesInAP.lean",
   "kind": "lemma",
   "line": 289,
   "labels": [
-   "prop:von-mangoldt-progression"
+   "prop:von-mangoldt-progression",
+   "thm:dirichlet-primes"
   ],
   "sha256": null,
   "group": 2,
@@ -5064,7 +5065,8 @@
   "kind": "lemma",
   "line": 304,
   "labels": [
-   "prop:von-mangoldt-progression"
+   "prop:von-mangoldt-progression",
+   "thm:dirichlet-primes"
   ],
   "sha256": null,
   "group": 2,
@@ -5091,6 +5093,19 @@
   "line": 88,
   "labels": [
    "prop:von-mangoldt-progression"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ArithmeticFunction.vonMangoldt.summable_residueClass_non_primes_div",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/LSeries/PrimesInAP.lean",
+  "kind": "lemma",
+  "line": 181,
+  "labels": [
+   "thm:dirichlet-primes"
   ],
   "sha256": null,
   "group": 2,
@@ -89349,6 +89364,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MulChar.IsQuadratic",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/MulChar/Basic.lean",
+  "kind": "def",
+  "line": 455,
+  "labels": [
+   "def:dirichlet-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MulChar.apply_mem_rootsOfUnity",
   "source": "mathlib",
   "file": "Mathlib/NumberTheory/MulChar/Lemmas.lean",
@@ -92271,7 +92299,8 @@
   "kind": "theorem",
   "line": 313,
   "labels": [
-   "ex:coprime-integers"
+   "ex:coprime-integers",
+   "thm:dirichlet-l-function-continuation"
   ],
   "sha256": null,
   "group": 2,
@@ -112803,6 +112832,19 @@
   "line": 260,
   "labels": [
    "ex:derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.tsum_exp_neg_mul_int_sq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Gaussian/PoissonSummation.lean",
+  "kind": "theorem",
+  "line": 123,
+  "labels": [
+   "lem:theta-dirichlet-character"
   ],
   "sha256": null,
   "group": 2,
@@ -160212,6 +160254,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "monoidHomOfForallMemZpowers",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic.lean",
+  "kind": "def",
+  "line": 793,
+  "labels": [
+   "prop:finite-abelian-characters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "monoidHomOfForallMemZpowers_apply_gen",
+  "source": "mathlib",
+  "file": "Mathlib/GroupTheory/SpecificGroups/Cyclic.lean",
+  "kind": "lemma",
+  "line": 805,
+  "labels": [
+   "prop:finite-abelian-characters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "monotoneOn_of_deriv_nonneg",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Calculus/Deriv/MeanValue.lean",
@@ -165610,6 +165678,20 @@
   "review": "Mathlib"
  },
  {
+  "decl": "tendsto_sum_mul_atTop_nhds_one_sub_integral₀",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/AbelSummation.lean",
+  "kind": "theorem",
+  "line": 300,
+  "labels": [
+   "thm:dirichlet-l-function-continuation",
+   "thm:dirichlet-series-partial-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "thickenedIndicator",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/ThickenedIndicator.lean",
@@ -168973,6 +169055,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "DirichletCharacter.eq_iff_eventually_apply_prime_eq",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DirichletCharacter/PrimeValues.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "prop:jacobi-dirichlet-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "DirichletCharacter.even_quadraticChar_iff",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DirichletCharacter/Quadratic.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "ex:dirichlet-characters-small"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "DirichletCharacter.ext_of_level_eight",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/DirichletCharacter/Basic.lean",
@@ -169051,6 +169159,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "DirichletCharacter.isPrimitive_of_ne_one_of_prime",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DirichletCharacter/Conductor.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "ex:dirichlet-characters-small"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "DirichletCharacter.isPrimitive_quadraticChar",
   "source": "tauceti",
   "file": "TauCeti/NumberTheory/DirichletCharacter/Quadratic.lean",
@@ -169083,7 +169204,21 @@
   "kind": "theorem",
   "line": 217,
   "labels": [
-   "prop:dirichlet-characters"
+   "prop:dirichlet-characters",
+   "prop:jacobi-dirichlet-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "DirichletCharacter.maxIntervalSum_le_pow_mul_maxIntervalSum_primitiveCharacter",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DirichletCharacter/InducedSum.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "thm:polya-vinogradov"
   ],
   "sha256": null,
   "group": 2,
@@ -169123,6 +169258,19 @@
   "line": 252,
   "labels": [
    "thm:dirichlet-character-orthogonality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "DirichletCharacter.norm_intervalSum_le_maxIntervalSum",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/DirichletCharacter/IntervalSum.lean",
+  "kind": "theorem",
+  "line": 258,
+  "labels": [
+   "thm:polya-vinogradov"
   ],
   "sha256": null,
   "group": 2,
@@ -169175,6 +169323,19 @@
   "line": 258,
   "labels": [
    "ex:dirichlet-characters-small"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "DirichletCharacter.tendsto_sum_Icc_div_LFunction_one",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/LSeries/BoundaryConvergence/DirichletEulerProduct.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "thm:dirichlet-l-function-continuation"
   ],
   "sha256": null,
   "group": 2,
@@ -171591,7 +171752,21 @@
   "kind": "theorem",
   "line": 119,
   "labels": [
-   "thm:density-primes-progression"
+   "thm:density-primes-progression",
+   "thm:dirichlet-primes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "NumberField.Set.HasDirichletDensity.unique",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/ArithmeticDirichletSeries/DirichletDensity/Basic.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "thm:dirichlet-primes"
   ],
   "sha256": null,
   "group": 2,
@@ -171605,6 +171780,19 @@
   "line": 195,
   "labels": [
    "def:dirichlet-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "NumberField.Set.hasDirichletDensity_zero_of_summable",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/ArithmeticDirichletSeries/DirichletDensity/Negligible.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "thm:dirichlet-primes"
   ],
   "sha256": null,
   "group": 2,
@@ -172036,71 +172224,6 @@
   "line": 86,
   "labels": [
    "thm:convex-weakly-lsc"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
-  "decl": "Rat.isQuadratic_squareClassCharacter",
-  "source": "tauceti",
-  "file": "TauCeti/NumberTheory/DirichletCharacter/Quadratic/SquareClass.lean",
-  "kind": "theorem",
-  "line": 312,
-  "labels": [
-   "prop:jacobi-dirichlet-character"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
-  "decl": "Rat.squareClassCharacter",
-  "source": "tauceti",
-  "file": "TauCeti/NumberTheory/DirichletCharacter/Quadratic/SquareClass.lean",
-  "kind": "def",
-  "line": 270,
-  "labels": [
-   "prop:jacobi-dirichlet-character"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
-  "decl": "Rat.squareClassCharacter_eq_one_iff",
-  "source": "tauceti",
-  "file": "TauCeti/NumberTheory/DirichletCharacter/Quadratic/SquareClass.lean",
-  "kind": "theorem",
-  "line": 320,
-  "labels": [
-   "prop:jacobi-dirichlet-character"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
-  "decl": "Rat.squareClassCharacter_intCast_eq_kroneckerSym_num_mul_den",
-  "source": "tauceti",
-  "file": "TauCeti/NumberTheory/DirichletCharacter/Quadratic/SquareClass.lean",
-  "kind": "theorem",
-  "line": 361,
-  "labels": [
-   "prop:jacobi-dirichlet-character"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Tau Ceti"
- },
- {
-  "decl": "Rat.squareClassCharacter_natCast_eq_legendreSym_num_mul_den",
-  "source": "tauceti",
-  "file": "TauCeti/NumberTheory/DirichletCharacter/Quadratic/SquareClass.lean",
-  "kind": "theorem",
-  "line": 375,
-  "labels": [
-   "prop:jacobi-dirichlet-character"
   ],
   "sha256": null,
   "group": 2,
@@ -193077,6 +193200,84 @@
   "line": 54,
   "labels": [
    "ex:special-linear-lie-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.kroneckerChar",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/LegendreSymbol/KroneckerSymbol.lean",
+  "kind": "def",
+  "line": 544,
+  "labels": [
+   "prop:jacobi-dirichlet-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.kroneckerChar_eq_one_iff_isSquare",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/LegendreSymbol/KroneckerSymbol.lean",
+  "kind": "theorem",
+  "line": 680,
+  "labels": [
+   "prop:jacobi-dirichlet-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.kroneckerChar_isQuadratic",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/LegendreSymbol/KroneckerSymbol.lean",
+  "kind": "theorem",
+  "line": 583,
+  "labels": [
+   "prop:jacobi-dirichlet-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.kroneckerChar_natCast",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/LegendreSymbol/KroneckerSymbol.lean",
+  "kind": "theorem",
+  "line": 579,
+  "labels": [
+   "prop:jacobi-dirichlet-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.kroneckerSym_eq_jacobiSym",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/LegendreSymbol/KroneckerSymbol.lean",
+  "kind": "theorem",
+  "line": 132,
+  "labels": [
+   "prop:jacobi-dirichlet-character"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.kroneckerSym_mul_sq",
+  "source": "tauceti",
+  "file": "TauCeti/NumberTheory/LegendreSymbol/KroneckerSymbol.lean",
+  "kind": "theorem",
+  "line": 331,
+  "labels": [
+   "prop:jacobi-dirichlet-character"
   ],
   "sha256": null,
   "group": 2,

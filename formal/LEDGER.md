@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 12679 | 2265 | 0 | 14944 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 12685 | 2274 | 0 | 14959 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -382,6 +382,7 @@ group.
 | `ArithmeticFunction.LSeriesSummable_moebius_iff` | Mathlib | lemma | `Mathlib/NumberTheory/LSeries/Dirichlet.lean`, line 69 | `prop:dirichlet-series-examples` | Mathlib |  |
 | `ArithmeticFunction.LSeriesSummable_vonMangoldt` | Mathlib | lemma | `Mathlib/NumberTheory/LSeries/Dirichlet.lean`, line 384 | `prop:dirichlet-series-examples` | Mathlib |  |
 | `ArithmeticFunction.LSeries_vonMangoldt_eq_deriv_riemannZeta_div` | Mathlib | lemma | `Mathlib/NumberTheory/LSeries/Dirichlet.lean`, line 439 | `prop:dirichlet-series-examples` | Mathlib |  |
+| `ArithmeticFunction.LSeries_zeta_eq_riemannZeta` | Mathlib | lemma | `Mathlib/NumberTheory/LSeries/Dirichlet.lean`, line 283 | `prop:dirichlet-series-examples` | Mathlib |  |
 | `ArithmeticFunction.LSeries_zeta_mul_Lseries_moebius` | Mathlib | lemma | `Mathlib/NumberTheory/LSeries/Dirichlet.lean`, line 296 | `prop:dirichlet-series-examples` | Mathlib |  |
 | `ArithmeticFunction.carmichael_two_pow_of_ne_two` | Mathlib | theorem | `Mathlib/NumberTheory/ArithmeticFunction/Carmichael.lean`, line 140 | `thm:units-power-of-two` | Mathlib |  |
 | `ArithmeticFunction.coe_moebius_mul_coe_zeta` | Mathlib | theorem | `Mathlib/NumberTheory/ArithmeticFunction/Moebius.lean`, line 197 | `thm:moebius-convolution` | Mathlib |  |
@@ -403,11 +404,11 @@ group.
 | `ArithmeticFunction.vonMangoldt` | Mathlib | def | `Mathlib/NumberTheory/ArithmeticFunction/VonMangoldt.lean`, line 65 | `def:von-mangoldt-function` | Mathlib |  |
 | `ArithmeticFunction.vonMangoldt.LFunctionResidueClassAux` | Mathlib | abbrev | `Mathlib/NumberTheory/LSeries/PrimesInAP.lean`, line 260 | `prop:von-mangoldt-progression` | Mathlib |  |
 | `ArithmeticFunction.vonMangoldt.LSeries_residueClass_eq` | Mathlib | lemma | `Mathlib/NumberTheory/LSeries/PrimesInAP.lean`, line 238 | `prop:von-mangoldt-progression` | Mathlib |  |
-| `ArithmeticFunction.vonMangoldt.LSeries_residueClass_lower_bound` | Mathlib | lemma | `Mathlib/NumberTheory/LSeries/PrimesInAP.lean`, line 348 | `thm:dirichlet-primes` | Mathlib |  |
-| `ArithmeticFunction.vonMangoldt.continuousOn_LFunctionResidueClassAux` | Mathlib | lemma | `Mathlib/NumberTheory/LSeries/PrimesInAP.lean`, line 289 | `prop:von-mangoldt-progression` | Mathlib |  |
-| `ArithmeticFunction.vonMangoldt.eqOn_LFunctionResidueClassAux` | Mathlib | lemma | `Mathlib/NumberTheory/LSeries/PrimesInAP.lean`, line 304 | `prop:von-mangoldt-progression` | Mathlib |  |
+| `ArithmeticFunction.vonMangoldt.continuousOn_LFunctionResidueClassAux` | Mathlib | lemma | `Mathlib/NumberTheory/LSeries/PrimesInAP.lean`, line 289 | `prop:von-mangoldt-progression`, `thm:dirichlet-primes` | Mathlib |  |
+| `ArithmeticFunction.vonMangoldt.eqOn_LFunctionResidueClassAux` | Mathlib | lemma | `Mathlib/NumberTheory/LSeries/PrimesInAP.lean`, line 304 | `prop:von-mangoldt-progression`, `thm:dirichlet-primes` | Mathlib |  |
 | `ArithmeticFunction.vonMangoldt.not_summable_residueClass_prime_div` | Mathlib | lemma | `Mathlib/NumberTheory/LSeries/PrimesInAP.lean`, line 379 | `thm:dirichlet-primes` | Mathlib |  |
 | `ArithmeticFunction.vonMangoldt.residueClass` | Mathlib | abbrev | `Mathlib/NumberTheory/LSeries/PrimesInAP.lean`, line 88 | `prop:von-mangoldt-progression` | Mathlib |  |
+| `ArithmeticFunction.vonMangoldt.summable_residueClass_non_primes_div` | Mathlib | lemma | `Mathlib/NumberTheory/LSeries/PrimesInAP.lean`, line 181 | `thm:dirichlet-primes` | Mathlib |  |
 | `ArithmeticFunction.vonMangoldt_sum` | Mathlib | theorem | `Mathlib/NumberTheory/ArithmeticFunction/VonMangoldt.lean`, line 102 | `prop:von-mangoldt-sum` | Mathlib |  |
 | `ArithmeticFunction.zeta` | Mathlib | def | `Mathlib/NumberTheory/ArithmeticFunction/Zeta.lean`, line 42 | `def:arithmetic-function` | Mathlib |  |
 | `ArithmeticFunction.zeta_mul_pow_eq_sigma` | Mathlib | theorem | `Mathlib/NumberTheory/ArithmeticFunction/Misc.lean`, line 197 | `prop:divisor-functions` | Mathlib |  |
@@ -6857,6 +6858,7 @@ group.
 | `MulAction.zpow_smul_eq_iff_period_dvd` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 589 | `prop:action-period` | Mathlib |  |
 | `MulActionHom.End.mulOppositeEquiv` | Mathlib | def | `Mathlib/GroupTheory/GroupAction/Hom.lean`, line 568 | `cor:cayley` | Mathlib |  |
 | `MulArchimedeanClass.mulArchimedean_of_mk_eq_mk` | Mathlib | theorem | `Mathlib/Algebra/Order/Archimedean/Class.lean`, line 505 | `prop:archimedean-infinitesimals` | Mathlib |  |
+| `MulChar.IsQuadratic` | Mathlib | def | `Mathlib/NumberTheory/MulChar/Basic.lean`, line 455 | `def:dirichlet-character` | Mathlib |  |
 | `MulChar.apply_mem_rootsOfUnity` | Mathlib | lemma | `Mathlib/NumberTheory/MulChar/Lemmas.lean`, line 65 | `prop:dirichlet-characters` | Mathlib |  |
 | `MulChar.exists_mulChar_orderOf` | Mathlib | lemma | `Mathlib/NumberTheory/MulChar/Lemmas.lean`, line 143 | `prop:jacobi-sums` | Mathlib |  |
 | `MulChar.isQuadratic_iff_sq_eq_one` | Mathlib | lemma | `Mathlib/NumberTheory/MulChar/Basic.lean`, line 572 | `prop:dirichlet-characters` | Mathlib |  |
@@ -7080,7 +7082,7 @@ group.
 | `Nat.sum_four_squares` | Mathlib | theorem | `Mathlib/NumberTheory/SumFourSquares.lean`, line 202 | `thm:lagrange-four-squares` | Mathlib |  |
 | `Nat.sum_totient` | Mathlib | theorem | `Mathlib/Data/Nat/Totient.lean`, line 164 | `prop:divisor-functions`, `prop:totient-values` | Mathlib |  |
 | `Nat.totient` | Mathlib | def | `Mathlib/Data/Nat/Totient.lean`, line 39 | `def:euler-totient` | Mathlib |  |
-| `Nat.totient_eq_mul_prod_factors` | Mathlib | theorem | `Mathlib/Data/Nat/Totient.lean`, line 313 | `ex:coprime-integers` | Mathlib |  |
+| `Nat.totient_eq_mul_prod_factors` | Mathlib | theorem | `Mathlib/Data/Nat/Totient.lean`, line 313 | `ex:coprime-integers`, `thm:dirichlet-l-function-continuation` | Mathlib |  |
 | `Nat.totient_mul` | Mathlib | theorem | `Mathlib/Data/Nat/Totient.lean`, line 132 | `prop:totient-values` | Mathlib |  |
 | `Nat.totient_prime_pow` | Mathlib | theorem | `Mathlib/Data/Nat/Totient.lean`, line 209 | `prop:totient-values` | Mathlib |  |
 | `Nat.two_mul_smallSchroder_succ` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/Schroder.lean`, line 90 | `def:small-schroeder-number` | Mathlib |  |
@@ -8649,6 +8651,7 @@ group.
 | `Real.strictMonoOn_rpow_Ici_of_exponent_pos` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Pow/Real.lean`, line 545 | `prop:exponential-logarithm-powers` | Mathlib |  |
 | `Real.subfield_eq_of_closed` | Mathlib | theorem | `Mathlib/Topology/Instances/Real/Lemmas.lean`, line 81 | `thm:closed-subfields-complex` | Mathlib |  |
 | `Real.tendsto_exp_div_pow_atTop` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Exp.lean`, line 260 | `ex:derivatives` | Mathlib |  |
+| `Real.tsum_exp_neg_mul_int_sq` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/Gaussian/PoissonSummation.lean`, line 123 | `lem:theta-dirichlet-character` | Mathlib |  |
 | `Real.volume_Icc` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Lebesgue/Basic.lean`, line 87 | `thm:lebesgue-measure` | Mathlib |  |
 | `Real.volume_Ico` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Lebesgue/Basic.lean`, line 77 | `thm:lebesgue-measure` | Mathlib |  |
 | `Real.volume_Ioc` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Lebesgue/Basic.lean`, line 111 | `thm:lebesgue-measure` | Mathlib |  |
@@ -12274,6 +12277,8 @@ group.
 | `minpoly.natDegree_eq_one_iff` | Mathlib | theorem | `Mathlib/FieldTheory/Minpoly/Basic.lean`, line 222 | `prop:minimal-polynomial` | Mathlib |  |
 | `minpoly.unique` | Mathlib | theorem | `Mathlib/FieldTheory/Minpoly/Field.lean`, line 53 | `def:minimal-polynomial-endomorphism` | Mathlib |  |
 | `mk_eq_mk_of_basis` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dimension/StrongRankCondition.lean`, line 64 | `prop:bases-of-free-modules`, `thm:invariance-of-dimension` | Mathlib |  |
+| `monoidHomOfForallMemZpowers` | Mathlib | def | `Mathlib/GroupTheory/SpecificGroups/Cyclic.lean`, line 793 | `prop:finite-abelian-characters` | Mathlib |  |
+| `monoidHomOfForallMemZpowers_apply_gen` | Mathlib | lemma | `Mathlib/GroupTheory/SpecificGroups/Cyclic.lean`, line 805 | `prop:finite-abelian-characters` | Mathlib |  |
 | `monotoneOn_of_deriv_nonneg` | Mathlib | theorem | `Mathlib/Analysis/Calculus/Deriv/MeanValue.lean`, line 412 | `thm:derivative-monotone` | Mathlib |  |
 | `monotone_stabilizes_iff_noetherian` | Mathlib | theorem | `Mathlib/RingTheory/Noetherian/Defs.lean`, line 155 | `prop:chain-conditions` | Mathlib |  |
 | `mulDissociated_empty` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Dissociation.lean`, line 58 | `prop:dissociated-set` | Mathlib |  |
@@ -12687,6 +12692,7 @@ group.
 | `tendsto_sub_const_cobounded` | Mathlib | theorem | `Mathlib/Topology/Bornology/BoundedOperation.lean`, line 193 | `prop:bornological-groups` | Mathlib |  |
 | `tendsto_subseq_of_bounded` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Sequences.lean`, line 39 | `prop:bounded-sequences` | Mathlib |  |
 | `tendsto_subseq_of_frequently_bounded` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Sequences.lean`, line 30 | `prop:bounded-sequences` | Mathlib |  |
+| `tendsto_sum_mul_atTop_nhds_one_sub_integral₀` | Mathlib | theorem | `Mathlib/NumberTheory/AbelSummation.lean`, line 300 | `thm:dirichlet-l-function-continuation`, `thm:dirichlet-series-partial-sums` | Mathlib |  |
 | `thickenedIndicator` | Mathlib | def | `Mathlib/Topology/MetricSpace/ThickenedIndicator.lean`, line 160 | `prop:thickened-indicator` | Mathlib |  |
 | `thickenedIndicator_le_one` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/ThickenedIndicator.lean`, line 183 | `prop:thickened-indicator` | Mathlib |  |
 | `thickenedIndicator_mono` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/ThickenedIndicator.lean`, line 218 | `prop:thickened-indicator` | Mathlib |  |
@@ -12945,22 +12951,28 @@ group.
 | `DirichletCharacter.conductor_eq_four_of_apply_one_ne_apply_three` | Tau Ceti | theorem | `TauCeti/NumberTheory/DirichletCharacter/Basic.lean`, line 200 | `ex:dirichlet-characters-small` | Tau Ceti |  |
 | `DirichletCharacter.coprimeLevelEquiv` | Tau Ceti | def | `TauCeti/NumberTheory/DirichletCharacter/CoprimeLevel.lean`, line 36 | `prop:dirichlet-characters` | Tau Ceti |  |
 | `DirichletCharacter.coprimeLevelEquiv_apply` | Tau Ceti | theorem | `TauCeti/NumberTheory/DirichletCharacter/CoprimeLevel.lean`, line 44 | `prop:dirichlet-characters` | Tau Ceti |  |
+| `DirichletCharacter.eq_iff_eventually_apply_prime_eq` | Tau Ceti | theorem | `TauCeti/NumberTheory/DirichletCharacter/PrimeValues.lean`, line 58 | `prop:jacobi-dirichlet-character` | Tau Ceti |  |
+| `DirichletCharacter.even_quadraticChar_iff` | Tau Ceti | theorem | `TauCeti/NumberTheory/DirichletCharacter/Quadratic.lean`, line 152 | `ex:dirichlet-characters-small` | Tau Ceti |  |
 | `DirichletCharacter.ext_of_level_eight` | Tau Ceti | theorem | `TauCeti/NumberTheory/DirichletCharacter/Basic.lean`, line 223 | `ex:dirichlet-characters-small` | Tau Ceti |  |
 | `DirichletCharacter.ext_of_level_four` | Tau Ceti | theorem | `TauCeti/NumberTheory/DirichletCharacter/Basic.lean`, line 214 | `ex:dirichlet-characters-small` | Tau Ceti |  |
 | `DirichletCharacter.gaussSum_eq_moebius_mul` | Tau Ceti | theorem | `TauCeti/NumberTheory/DirichletCharacter/GaussSum/Imprimitive.lean`, line 115 | `prop:gauss-sum-imprimitive` | Tau Ceti |  |
 | `DirichletCharacter.gaussSum_mul_of_coprime` | Tau Ceti | theorem | `TauCeti/NumberTheory/DirichletCharacter/GaussSum/Coprime.lean`, line 32 | `prop:gauss-sum-rules` | Tau Ceti |  |
 | `DirichletCharacter.gaussSum_one` | Tau Ceti | theorem | `TauCeti/NumberTheory/DirichletCharacter/GaussSum/Imprimitive.lean`, line 151 | `prop:gauss-sum-imprimitive` | Tau Ceti |  |
 | `DirichletCharacter.intervalSum` | Tau Ceti | def | `TauCeti/NumberTheory/DirichletCharacter/IntervalSum.lean`, line 79 | `thm:dirichlet-character-orthogonality` | Tau Ceti |  |
+| `DirichletCharacter.isPrimitive_of_ne_one_of_prime` | Tau Ceti | theorem | `TauCeti/NumberTheory/DirichletCharacter/Conductor.lean`, line 146 | `ex:dirichlet-characters-small` | Tau Ceti |  |
 | `DirichletCharacter.isPrimitive_quadraticChar` | Tau Ceti | theorem | `TauCeti/NumberTheory/DirichletCharacter/Quadratic.lean`, line 145 | `prop:jacobi-dirichlet-character` | Tau Ceti |  |
 | `DirichletCharacter.isQuadratic_iff_eq_one_or_eq_quadraticChar` | Tau Ceti | theorem | `TauCeti/NumberTheory/DirichletCharacter/Quadratic.lean`, line 165 | `prop:jacobi-dirichlet-character` | Tau Ceti |  |
-| `DirichletCharacter.isQuadratic_of_forall_im_eq_zero` | Tau Ceti | theorem | `TauCeti/NumberTheory/DirichletCharacter/Quadratic.lean`, line 217 | `prop:dirichlet-characters` | Tau Ceti |  |
+| `DirichletCharacter.isQuadratic_of_forall_im_eq_zero` | Tau Ceti | theorem | `TauCeti/NumberTheory/DirichletCharacter/Quadratic.lean`, line 217 | `prop:dirichlet-characters`, `prop:jacobi-dirichlet-character` | Tau Ceti |  |
+| `DirichletCharacter.maxIntervalSum_le_pow_mul_maxIntervalSum_primitiveCharacter` | Tau Ceti | theorem | `TauCeti/NumberTheory/DirichletCharacter/InducedSum.lean`, line 122 | `thm:polya-vinogradov` | Tau Ceti |  |
 | `DirichletCharacter.meromorphicOrderAt_LFunction_of_re_neg` | Tau Ceti | theorem | `TauCeti/NumberTheory/DirichletCharacter/LFunction/TrivialZeros/Order.lean`, line 48 | `cor:trivial-zeros` | Tau Ceti |  |
 | `DirichletCharacter.norm_LFunction_le_level_mul_norm_div_re` | Tau Ceti | theorem | `TauCeti/NumberTheory/DirichletCharacter/LFunction/Bounds.lean`, line 93 | `thm:dirichlet-l-function-continuation` | Tau Ceti |  |
 | `DirichletCharacter.norm_intervalSum_le_level` | Tau Ceti | theorem | `TauCeti/NumberTheory/DirichletCharacter/IntervalSum.lean`, line 252 | `thm:dirichlet-character-orthogonality` | Tau Ceti |  |
+| `DirichletCharacter.norm_intervalSum_le_maxIntervalSum` | Tau Ceti | theorem | `TauCeti/NumberTheory/DirichletCharacter/IntervalSum.lean`, line 258 | `thm:polya-vinogradov` | Tau Ceti |  |
 | `DirichletCharacter.norm_sum_Icc_le_of_ne_one` | Tau Ceti | theorem | `TauCeti/NumberTheory/DirichletCharacter/PolyaVinogradov.lean`, line 154 | `thm:polya-vinogradov` | Tau Ceti |  |
 | `DirichletCharacter.norm_sum_Ico_le` | Tau Ceti | theorem | `TauCeti/NumberTheory/DirichletCharacter/PolyaVinogradov.lean`, line 115 | `thm:polya-vinogradov` | Tau Ceti |  |
 | `DirichletCharacter.sq_eq_one_of_level_eight` | Tau Ceti | theorem | `TauCeti/NumberTheory/DirichletCharacter/Basic.lean`, line 237 | `ex:dirichlet-characters-small` | Tau Ceti |  |
 | `DirichletCharacter.subsingleton_of_le_two` | Tau Ceti | theorem | `TauCeti/NumberTheory/DirichletCharacter/Basic.lean`, line 258 | `ex:dirichlet-characters-small` | Tau Ceti |  |
+| `DirichletCharacter.tendsto_sum_Icc_div_LFunction_one` | Tau Ceti | theorem | `TauCeti/NumberTheory/LSeries/BoundaryConvergence/DirichletEulerProduct.lean`, line 94 | `thm:dirichlet-l-function-continuation` | Tau Ceti |  |
 | `Equiv.Perm.center_eq_bot` | Tau Ceti | theorem | `TauCeti/GroupTheory/Perm/Centralizer/Basic.lean`, line 114 | `ex:nilpotent-groups` | Tau Ceti |  |
 | `Equiv.exists_conj_permutationRepresentation_quotient_iff` | Tau Ceti | theorem | `TauCeti/Algebra/GroupAction/CosetRepresentation.lean`, line 373 | `prop:transitive-actions-cosets` | Tau Ceti |  |
 | `FirstOrder.Language.BoundedFormulaInf` | Tau Ceti | inductive | `TauCeti/ModelTheory/Infinitary/Syntax.lean`, line 75 | `def:infinitary-logic` | Tau Ceti |  |
@@ -13145,8 +13157,10 @@ group.
 | `MvPolynomial.not_isNoetherianRing` | Tau Ceti | theorem | `TauCeti/RingTheory/MvPolynomial/Ideal.lean`, line 240 | `ex:noetherian-rings` | Tau Ceti |  |
 | `MvPolynomial.vanishingIdeal_singleton_eq_ker_eval` | Tau Ceti | theorem | `TauCeti/RingTheory/MvPolynomial/Ideal/Point.lean`, line 35 | `cor:maximal-ideals-polynomial-rings` | Tau Ceti |  |
 | `MvPolynomial.vanishingIdeal_singleton_injective` | Tau Ceti | theorem | `TauCeti/RingTheory/Nullstellensatz.lean`, line 49 | `cor:maximal-ideals-polynomial-rings` | Tau Ceti |  |
-| `NumberField.Chebotarev.hasDirichletDensity_primesCongruent` | Tau Ceti | theorem | `TauCeti/NumberTheory/Chebotarev/Density/PrimesCongruent.lean`, line 119 | `thm:density-primes-progression` | Tau Ceti |  |
+| `NumberField.Chebotarev.hasDirichletDensity_primesCongruent` | Tau Ceti | theorem | `TauCeti/NumberTheory/Chebotarev/Density/PrimesCongruent.lean`, line 119 | `thm:density-primes-progression`, `thm:dirichlet-primes` | Tau Ceti |  |
+| `NumberField.Set.HasDirichletDensity.unique` | Tau Ceti | theorem | `TauCeti/NumberTheory/ArithmeticDirichletSeries/DirichletDensity/Basic.lean`, line 84 | `thm:dirichlet-primes` | Tau Ceti |  |
 | `NumberField.Set.hasDirichletDensity_iff_tendsto_div_log_one_div_sub_one` | Tau Ceti | theorem | `TauCeti/NumberTheory/ArithmeticDirichletSeries/Prime/IdealZetaSum.lean`, line 195 | `def:dirichlet-density` | Tau Ceti |  |
+| `NumberField.Set.hasDirichletDensity_zero_of_summable` | Tau Ceti | theorem | `TauCeti/NumberTheory/ArithmeticDirichletSeries/DirichletDensity/Negligible.lean`, line 85 | `thm:dirichlet-primes` | Tau Ceti |  |
 | `NumberField.Units.exists_closure_sup_torsion_eq_top_of_rank_eq_one` | Tau Ceti | theorem | `TauCeti/NumberTheory/NumberField/Units/Dirichlet.lean`, line 252 | `thm:units-quadratic-fields` | Tau Ceti |  |
 | `NumberField.Units.rank_eq_one_of_finrank_eq_two_of_isReal` | Tau Ceti | theorem | `TauCeti/NumberTheory/NumberField/Units/Dirichlet.lean`, line 192 | `cor:unit-rank`, `thm:units-quadratic-fields` | Tau Ceti |  |
 | `NumberField.Units.rank_eq_zero_iff_card_infinitePlace_eq_one` | Tau Ceti | theorem | `TauCeti/NumberTheory/NumberField/Units/Dirichlet.lean`, line 166 | `cor:unit-rank` | Tau Ceti |  |
@@ -13180,11 +13194,6 @@ group.
 | `QuasiconvexOn.le_liminf_of_tendsto_weak` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakSpace/Liminf.lean`, line 84 | `thm:convex-weakly-lsc` | Tau Ceti |  |
 | `QuasiconvexOn.lowerSemicontinuousOn_comp_toWeakSpace_symm` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakSpace/Basic.lean`, line 66 | `thm:convex-weakly-lsc` | Tau Ceti |  |
 | `QuasiconvexOn.lowerSemicontinuous_comp_toWeakSpace_symm` | Tau Ceti | theorem | `TauCeti/Analysis/LocallyConvex/WeakSpace/Basic.lean`, line 86 | `thm:convex-weakly-lsc` | Tau Ceti |  |
-| `Rat.isQuadratic_squareClassCharacter` | Tau Ceti | theorem | `TauCeti/NumberTheory/DirichletCharacter/Quadratic/SquareClass.lean`, line 312 | `prop:jacobi-dirichlet-character` | Tau Ceti |  |
-| `Rat.squareClassCharacter` | Tau Ceti | def | `TauCeti/NumberTheory/DirichletCharacter/Quadratic/SquareClass.lean`, line 270 | `prop:jacobi-dirichlet-character` | Tau Ceti |  |
-| `Rat.squareClassCharacter_eq_one_iff` | Tau Ceti | theorem | `TauCeti/NumberTheory/DirichletCharacter/Quadratic/SquareClass.lean`, line 320 | `prop:jacobi-dirichlet-character` | Tau Ceti |  |
-| `Rat.squareClassCharacter_intCast_eq_kroneckerSym_num_mul_den` | Tau Ceti | theorem | `TauCeti/NumberTheory/DirichletCharacter/Quadratic/SquareClass.lean`, line 361 | `prop:jacobi-dirichlet-character` | Tau Ceti |  |
-| `Rat.squareClassCharacter_natCast_eq_legendreSym_num_mul_den` | Tau Ceti | theorem | `TauCeti/NumberTheory/DirichletCharacter/Quadratic/SquareClass.lean`, line 375 | `prop:jacobi-dirichlet-character` | Tau Ceti |  |
 | `RelSeries.exists_relSeries_isCompositionStep_refinement` | Tau Ceti | theorem | `TauCeti/GroupTheory/CompositionSeries/Refinement.lean`, line 37 | `prop:composition-series-existence`, `thm:jordan-holder-groups` | Tau Ceti |  |
 | `Rep.InfiniteCyclicGroup.groupCohomologyIso₁` | Tau Ceti | def | `TauCeti/RepresentationTheory/Homological/GroupCohomology/InfiniteCyclic.lean`, line 92 | `ex:homology-cyclic-groups` | Tau Ceti |  |
 | `Rep.InfiniteCyclicGroup.groupHomologyIso₁` | Tau Ceti | def | `TauCeti/RepresentationTheory/Homological/GroupHomology/InfiniteCyclic.lean`, line 193 | `ex:homology-cyclic-groups` | Tau Ceti |  |
@@ -14792,6 +14801,12 @@ group.
 | `TauCeti.ker_bianchiMap` | Tau Ceti | theorem | `TauCeti/NumberTheory/Bianchi/Basic.lean`, line 67 | `def:bianchi-group` | Tau Ceti |  |
 | `TauCeti.killingForm_slFinTwoBasis` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Sl2/Killing.lean`, line 61 | `ex:special-linear-lie-algebra` | Tau Ceti |  |
 | `TauCeti.killingForm_slFinTwo_apply` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Sl2/Killing.lean`, line 54 | `ex:special-linear-lie-algebra` | Tau Ceti |  |
+| `TauCeti.kroneckerChar` | Tau Ceti | def | `TauCeti/NumberTheory/LegendreSymbol/KroneckerSymbol.lean`, line 544 | `prop:jacobi-dirichlet-character` | Tau Ceti |  |
+| `TauCeti.kroneckerChar_eq_one_iff_isSquare` | Tau Ceti | theorem | `TauCeti/NumberTheory/LegendreSymbol/KroneckerSymbol.lean`, line 680 | `prop:jacobi-dirichlet-character` | Tau Ceti |  |
+| `TauCeti.kroneckerChar_isQuadratic` | Tau Ceti | theorem | `TauCeti/NumberTheory/LegendreSymbol/KroneckerSymbol.lean`, line 583 | `prop:jacobi-dirichlet-character` | Tau Ceti |  |
+| `TauCeti.kroneckerChar_natCast` | Tau Ceti | theorem | `TauCeti/NumberTheory/LegendreSymbol/KroneckerSymbol.lean`, line 579 | `prop:jacobi-dirichlet-character` | Tau Ceti |  |
+| `TauCeti.kroneckerSym_eq_jacobiSym` | Tau Ceti | theorem | `TauCeti/NumberTheory/LegendreSymbol/KroneckerSymbol.lean`, line 132 | `prop:jacobi-dirichlet-character` | Tau Ceti |  |
+| `TauCeti.kroneckerSym_mul_sq` | Tau Ceti | theorem | `TauCeti/NumberTheory/LegendreSymbol/KroneckerSymbol.lean`, line 331 | `prop:jacobi-dirichlet-character` | Tau Ceti |  |
 | `TauCeti.laplacian_integral_ballGreenKernel_mul` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/GreenFunction/Representation/Ball.lean`, line 243 | `cor:green-representation-ball` | Tau Ceti |  |
 | `TauCeti.laplacian_kelvinTransform` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Harmonic/Kelvin.lean`, line 152 | `prop:kelvin-transform` | Tau Ceti |  |
 | `TauCeti.laplacian_newtonianKernel_convolution` | Tau Ceti | theorem | `TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Potential.lean`, line 100 | `thm:newtonian-potential` | Tau Ceti |  |

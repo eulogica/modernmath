@@ -331,9 +331,9 @@ the derivatives, the convolution, and the uniqueness of the coefficients are in 
 `Deriv.lean`, `Convolution.lean`, and `Injectivity.lean` of the folder
 `Mathlib/NumberTheory/LSeries` (all by Michael Stoll). The integral over the partial sums of the coefficients is in
 `Mathlib/NumberTheory/LSeries/SumCoeff.lean` (by Xavier Roblot). Euler products are in
-`Mathlib/NumberTheory/EulerProduct/Basic.lean` (by Michael Stoll), for functions with values in a complete normed ring. Tau Ceti
-(by the Tau Ceti contributors) has the series that do not converge absolutely, in `TauCeti/NumberTheory/LSeries/Convergence.lean`,
-Landau's theorem, in `TauCeti/NumberTheory/LSeries/Landau/Basic.lean`, and the Dirichlet series of the divisor functions and of
-Euler's function, in the same folder. The file `CompletelyMultiplicative.lean` of the folder
-`TauCeti/NumberTheory/ArithmeticFunction` (by Arend Mellendijk and the Tau Ceti contributors) treats the completely multiplicative
-arithmetic functions.
+`Mathlib/NumberTheory/EulerProduct/Basic.lean` (by Michael Stoll), for functions with values in a complete normed commutative
+ring. Tau Ceti (by the Tau Ceti contributors) has the series that do not converge absolutely, in
+`TauCeti/NumberTheory/LSeries/Convergence.lean`, Landau's theorem, in `TauCeti/NumberTheory/LSeries/Landau/Basic.lean`,
+and the Dirichlet series of the divisor functions and of Euler's function, in the folder `TauCeti/NumberTheory/LSeries`. The file
+`CompletelyMultiplicative.lean` of the folder `TauCeti/NumberTheory/ArithmeticFunction` (by Arend Mellendijk and the Tau
+Ceti contributors) treats the completely multiplicative arithmetic functions.
