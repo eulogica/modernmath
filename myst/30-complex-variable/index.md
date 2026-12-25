@@ -1,24 +1,31 @@
 ---
-description: "Complex analysis and Riemann surfaces, including conformal equivalence and the classification of Riemann surfaces by Borel reducibility."
+description: "Complex analysis and Riemann surfaces, including the Schwarz lemma, conformal equivalence, and the classification of Riemann surfaces by Borel reducibility."
 ---
 
 (sec-about-complex-variable)=
 # Functions of a complex variable
 
 This area of [ModernMath](#sec-modernmath) is the area 30-XX of MSC2020, the
-Mathematics Subject Classification. Its page treats the classification of
-Riemann surfaces up to conformal equivalence, measured by Borel reducibility.
+Mathematics Subject Classification. Its pages treat the holomorphic maps of the unit
+disc into itself, and the classification of Riemann surfaces up to conformal
+equivalence, measured by Borel reducibility.
 Permanent tags assigned in this area begin with I; items that already had a tag
 keep it.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/30-XX/) shows the area
-with its sub-areas and subjects. *30Fxx Riemann surfaces* treats the
+with its sub-areas and subjects. *30Cxx Geometric function theory* treats the
+[Schwarz lemma](#sec-schwarz-lemma) and its invariant form, the Schwarz–Pick lemma, together with the
+automorphisms of the disc. *30Fxx Riemann surfaces* treats the
 [classification of Riemann surfaces](#sec-riemann-surfaces-classification),
 whose main result is that conformal equivalence of Riemann
 surfaces is Borel bireducible with the universal countable Borel equivalence
 relation.
+
+The Schwarz–Pick lemma says that holomorphic maps do not increase the hyperbolic distance
+of the disc. This distance is treated in the area Geometry, on the page on the
+[Poincaré disc](#sec-poincare-disc).
 
 [](#sec-riemann-surfaces-classification) rests on the
 [countable Borel equivalence relations](#sec-countable-borel) and the
@@ -59,3 +66,6 @@ Henson, and Rubel considered it for plane domains in 1980 {cite:p}`BeckerHensonR
 Hjorth and Kechris answered it for all Riemann surfaces in 2000 within the theory of Borel
 reducibility {cite:p}`HjorthKechris2000`. Their proof starts from the uniformisation theorem.
 [](#sec-riemann-surfaces-classification) follows their paper.
+
+The Schwarz lemma goes back to a paper of Schwarz of 1869–70 on conformal maps, and Carathéodory stated it for
+all bounded holomorphic functions in 1912 {cite:p}`Caratheodory1912`. Pick found the invariant form in 1915 {cite:p}`Pick1915`.

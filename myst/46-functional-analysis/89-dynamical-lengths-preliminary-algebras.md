@@ -2560,7 +2560,7 @@ $$ (eq-spr-part8-eq-16)
 
 Each summand belongs to $J_j\subseteq A$. The series converges
 strictly to a selfadjoint multiplier of norm at most $M$.
-Here is the tail estimate: row/column Cauchy–Schwarz gives, for
+Here is the tail estimate: the row/column Cauchy–Schwarz inequality gives, for
 $b\in A$ and a finite tail $T$,
 
 $$

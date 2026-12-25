@@ -116,7 +116,7 @@ $$
 :::
 
 :::{prf:proof}
-If $\chi(d)=0$, Cauchy–Schwarz gives
+If $\chi(d)=0$, the Cauchy–Schwarz inequality gives
 
 $$
 |\omega(da)|^2\leq\omega(dd^{\ast})\omega(a^{\ast}a)

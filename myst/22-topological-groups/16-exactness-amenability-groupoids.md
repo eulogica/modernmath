@@ -2152,7 +2152,7 @@ Thus $f(w)\leq\|\mathsf K(e,w)\|_{\mathrm{HS}}$,
 also at $e$, and $f$ is square summable.
 Take $\mathsf K=\mathsf K(e,e)$; the product estimate follows from
 the operator norm and the estimate for $B$ from
-Cauchy–Schwarz.
+the Cauchy–Schwarz inequality.
 :::
 
 :::{prf:lemma} Removing conjugating stems
