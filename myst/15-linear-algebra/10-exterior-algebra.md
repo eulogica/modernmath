@@ -430,8 +430,8 @@ and Sophie Morel) of the folder `ExteriorPower`, the contraction in `CliffordAlg
 graded tensor product in `TensorProduct/Graded/Internal` (by Eric Wieser).
 
 The formula for the contraction of a product, the rule $a\wedge b=(-1)^{pq}\,b\wedge a$ for all elements of degrees $p$ and $q$,
-{prf:ref}`thm-determinant-top-exterior-power`, {prf:ref}`prop-minors-exterior-power`, and the converse in
-{prf:ref}`thm-exterior-product-linear-independence`(1) were not found in Mathlib, but they are in Tau Ceti, in the directory
+{prf:ref}`thm-determinant-top-exterior-power`, {prf:ref}`prop-minors-exterior-power`, and
+{prf:ref}`thm-exterior-product-linear-independence`(2) were not found in Mathlib, but they are in Tau Ceti, in the directory
 `TauCeti/LinearAlgebra` (by the Tau Ceti contributors). They are in the files `Basic`, `Basis`, and `Plucker`
 of the folder `ExteriorPower`, in `ExteriorAlgebra/Contraction.lean`, and in `Matrix/Compound.lean`, which
 contains the Cauchy–Binet formula. The rule $a\wedge a=0$ for elements of odd degree,
