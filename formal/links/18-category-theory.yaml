@@ -282,9 +282,10 @@ thm:limits-products-equalisers:
     note: >-
       limitConeOfEqualizerAndProduct is the construction of a limit as the
       equaliser of the two maps between products. The second product is indexed
-      by the morphisms of the diagram with their source and target, as here.
-      The other declarations are the consequences on completeness and on finite
-      limits.
+      by the morphisms of the diagram with their source and target, as here. It
+      is stated in a category with all equalisers, where the statement needs
+      only the one it takes. The other declarations are the consequences on
+      completeness and on finite limits.
     checked: 2026-12-25
 
 def:preserve-reflect-create:
@@ -506,11 +507,20 @@ prop:comparison-functor:
   - decl: [CategoryTheory.Monad.comparison, CategoryTheory.Monad.comparisonForget, CategoryTheory.Monad.left_comparison]
     match: partial
     note: >-
-      Only the comparison with the Eilenberg-Moore category: the functor K with
+      Only the comparison with the Eilenberg–Moore category: the functor K with
       the formula given here, an isomorphism of its composite with the
       forgetful functor with U, and the equality of its composite with the left
-      adjoint with the free algebra functor. Missing are the functor from the
-      Kleisli category and the uniqueness of both.
+      adjoint with the free algebra functor. The functor from the Kleisli
+      category and the uniqueness of both functors are not in Mathlib.
+    checked: 2026-12-25
+  - decl: [CategoryTheory.Adjunction.kleisliComparison, CategoryTheory.Adjunction.toKleisli_comp_kleisliComparison, CategoryTheory.Adjunction.kleisliComparison_comp_right, CategoryTheory.Adjunction.fullyFaithfulKleisliComparison]
+    source: tauceti
+    match: partial
+    note: >-
+      The functor from the Kleisli category of the induced monad to D, with the
+      two equations that say that it commutes with the left adjoints and with
+      the right adjoints; it is moreover fully faithful. The uniqueness of the
+      two functors is not stated.
     checked: 2026-12-25
 
 def:monadic:
@@ -597,6 +607,15 @@ thm:abelian-properties:
       first half of (5). That the pushout square of a monomorphism is also a
       pullback is missing.
     checked: 2026-12-25
+  - decl: [TauCeti.ExactStructure.isPullback_of_isPushout_of_isInflation, TauCeti.ExactStructure.abelian, TauCeti.ExactStructure.abelian_isInflation_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The second half of (5), proved for the pushouts of admissible monics in
+      every Quillen exact category (Definition~\ref{def:exact-structure}). An
+      abelian category with all its short exact sequences is one, and its
+      admissible monics are the monomorphisms.
+    checked: 2026-12-25
 
 def:exact-sequence:
   - decl: [CategoryTheory.ShortComplex.Exact, CategoryTheory.ShortComplex.exact_iff_isIso_imageToKernel, CategoryTheory.ComposableArrows.Exact, CategoryTheory.ShortComplex.ShortExact, CategoryTheory.ShortComplex.Splitting]
@@ -648,6 +667,14 @@ cor:adjoints-abelian:
       that preserves binary products and zero morphisms, as a right adjoint
       does, and then from the second, that the left adjoint of an additive
       functor is additive.
+    checked: 2026-12-25
+  - decl: CategoryTheory.Functor.additive_of_isRightAdjoint
+    source: tauceti
+    match: partial
+    note: >-
+      The additivity of a right adjoint between preadditive categories whose
+      source has binary products; that of the left adjoint then follows from
+      Mathlib's CategoryTheory.Adjunction.left_adjoint_additive.
     checked: 2026-12-25
 
 thm:freyd-mitchell:
@@ -754,15 +781,26 @@ def:regular-category:
     checked: 2026-12-25
 
 def:barr-exact-category:
-  - decl: [CategoryTheory.JointlyMono₂, CategoryTheory.EquivalenceRelation, CategoryTheory.IsEquivalenceRelation, CategoryTheory.IsKernelPair.equivalenceRelation, CategoryTheory.EffectiveEquivalenceRelation, CategoryTheory.IsEffectiveEquivalenceRelation, CategoryTheory.EffectiveEquivalenceRelation.isCoequalizer]
+  - decl: [CategoryTheory.JointlyMono₂, CategoryTheory.EquivalenceRelation, CategoryTheory.IsEquivalenceRelation, CategoryTheory.IsKernelPair.equivalenceRelation, CategoryTheory.EffectiveEquivalenceRelation, CategoryTheory.IsEffectiveEquivalenceRelation, CategoryTheory.EffectiveEquivalenceRelation.isCoequalizer, CategoryTheory.IsUniversallyEffectiveEquivalenceRelationCategory]
     match: partial
     note: >-
       Relations on an object and equivalence relations, given by reflexivity,
       symmetry, and transitivity morphisms instead of by the relations on the
       sets of morphisms. An effective equivalence relation is the kernel pair
       of a morphism that is also its coequaliser, which in a regular category
-      is the notion here. Relations between two objects and Barr-exact
-      categories are not defined in Mathlib.
+      is the notion here. The last declaration is the class of the categories,
+      regular or not, in which every equivalence relation is effective and
+      stays so after every pullback. Relations between two objects and
+      Barr-exact categories are not defined in Mathlib.
+    checked: 2026-12-25
+  - decl: TauCeti.CategoryTheory.isEquivalenceRelation_iff
+    source: tauceti
+    match: partial
+    note: >-
+      The definition of equivalence relations used here: if the pullback of p₂
+      and p₁ exists, Mathlib's notion holds if and only if the pair is jointly
+      monic and induces an equivalence relation on the morphisms from every
+      object T to X.
     checked: 2026-12-25
 
 def:presheaf:
@@ -834,7 +872,8 @@ thm:sheaves-abelian:
       limits as in presheaves and of colimits by sheafification, of which
       kernels and cokernels are the cases used here. The fourth is the
       exactness criterion on stalks, and the last the left exactness of
-      sections over an open set.
+      sections over an open set; that these are in general not right exact is
+      not stated.
     checked: 2026-12-25
 
 def:direct-inverse-image:
@@ -852,9 +891,19 @@ prop:direct-inverse-image:
     match: partial
     note: >-
       The adjunction for sheaves, and the isomorphism of stalks for the inverse
-      image of a presheaf, before sheafification. The exactness of the inverse
-      image and the description of the two functors for the map to a point are
-      not stated.
+      image of a presheaf, before sheafification. As a left adjoint the inverse
+      image is right exact. Its left exactness has no declaration of its own;
+      it is a case of an instance without a name for sites, in the file
+      Mathlib/CategoryTheory/Sites/Pullback.lean. The description of the two
+      functors for the map to a point is not stated.
+    checked: 2026-12-25
+  - decl: TopCat.Hom.preservesFiniteLimits_sheafPullback
+    source: tauceti
+    match: partial
+    note: >-
+      The left exactness of the inverse image along a continuous map, as the
+      preservation of finite limits, for values in a category under conditions
+      that hold for abelian groups.
     checked: 2026-12-25
 
 thm:sheaves-injectives:
@@ -923,16 +972,30 @@ thm:associated-sheaf:
     checked: 2026-12-25
 
 prop:topos-properties:
-  - decl: [CategoryTheory.Sheaf.createsLimits, CategoryTheory.Sheaf.isColimitSheafifyCocone, CategoryTheory.SheafOfTypes.finitary_extensive, CategoryTheory.SheafOfTypes.balanced, CategoryTheory.Sheaf.classifier]
+  - decl: [CategoryTheory.Sheaf.createsLimits, CategoryTheory.Sheaf.isColimitSheafifyCocone, CategoryTheory.SheafOfTypes.finitary_extensive, CategoryTheory.SheafOfTypes.balanced, CategoryTheory.Sheaf.classifier, CategoryTheory.isRegularEpiCategory_sheaf, CategoryTheory.Sheaf.hasExactColimitsOfShape]
     match: partial
     note: >-
       For the category of sheaves of sets on a site: limits are computed as in
       presheaves and colimits by sheafification, finite coproducts are disjoint
       and universal, a morphism that is monic and epic is an isomorphism, and
       there is a subobject classifier, which makes every monomorphism regular.
-      Not found in Mathlib are the universality of all colimits, the regularity
-      of epimorphisms, the effectiveness of equivalence relations, and local
-      presentability.
+      The last two are the regularity of epimorphisms and the exactness of
+      filtered colimits, for sheaves with values in a category under conditions
+      that sets satisfy, by instances without a name in
+      Mathlib/CategoryTheory/Sites/RegularEpi.lean and
+      Mathlib/CategoryTheory/Abelian/GrothendieckAxioms/Types.lean. The
+      universality of all colimits, the effectiveness of equivalence relations,
+      and local presentability are not in Mathlib.
+    checked: 2026-12-25
+  - decl: [CategoryTheory.Sheaf.isStableUnderBaseChange_epimorphisms_types, TauCeti.CategoryTheory.quotientSheaf.kernelPair]
+    source: tauceti
+    match: partial
+    note: >-
+      Epimorphisms of sheaves of sets are stable under pullback. The second
+      declaration is the effectiveness of an equivalence relation on an object
+      of the site, for a subcanonical topology: its representable sheaves are
+      the kernel pair of the projection to the quotient sheaf. Equivalence
+      relations on an arbitrary sheaf are not covered.
     checked: 2026-12-25
 
 thm:abelian-sheaves-site:

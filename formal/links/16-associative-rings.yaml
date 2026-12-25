@@ -414,16 +414,18 @@ cor:centrally-finite-tensor:
     checked: 2026-12-25
 
 thm:maximal-subfields:
-  - decl: [TauCeti.Algebra.exists_subalgebra_isField_isSeparable_finrank_eq_deg, TauCeti.Algebra.deg_sq, TauCeti.Algebra.finrank_le_deg]
+  - decl: [TauCeti.Algebra.exists_subalgebra_isField_isSeparable_finrank_eq_deg, TauCeti.Algebra.deg_sq, TauCeti.Algebra.finrank_le_deg, Subalgebra.centralizer_eq_self_of_forall_finrank_le]
     source: tauceti
     match: partial
     note: >-
       For a division algebra D of finite dimension over its centre F: its
       dimension is the square of its degree, no subfield has dimension larger
       than the degree, and there is a subfield, separable over F, whose
-      dimension is the degree, which is therefore maximal. The equivalences,
-      and the statement that every maximal subfield has this dimension, are not
-      there.
+      dimension is the degree, which is therefore maximal. The last declaration
+      says that a commutative subalgebra of largest dimension is its own
+      centraliser; the statement here is for subfields maximal for inclusion,
+      in any division ring. The equivalences, and that every maximal subfield
+      has dimension equal to the degree, are not among these declarations.
     checked: 2026-12-25
 
 def:central-simple:
@@ -439,15 +441,16 @@ def:central-simple:
     checked: 2026-12-25
 
 thm:skolem-noether:
-  - decl: [TauCeti.exists_unit_conj_of_algEquiv, TauCeti.skolemNoether]
+  - decl: [TauCeti.exists_unit_conj_of_algEquiv, TauCeti.skolemNoether, Matrix.ProjGenLinGroup.innerAut_bijective]
     source: tauceti
     match: partial
     note: >-
       The first is the statement on automorphisms. The second is the one on two
       homomorphisms f, g of B into A under other hypotheses: B is central
       simple and A is simple of finite dimension, whereas on the page A is
-      central and B only simple. The description of Aut(Mₙ(k)) and the
-      counterexamples are not there.
+      central and B only simple. The last declaration is the isomorphism of
+      PGLₙ(k) with Aut(Mₙ(k)), over any commutative local ring. The
+      counterexamples are not among these declarations.
     checked: 2026-12-25
 
 def:brauer-group:
@@ -562,12 +565,28 @@ thm:semisimple-j-semisimple:
     checked: 2026-12-25
 
 prop:regular-j-semisimple:
-  - decl: TauCeti.IsVonNeumannRegularRing.jacobson_eq_bot
+  - decl: [TauCeti.IsVonNeumannRegularRing.jacobson_eq_bot, IsArtinianRing.isSemisimpleRing_iff_forall_exists_mul_mul_eq_self]
     source: tauceti
     match: partial
     note: >-
-      The first statement. That a left noetherian von Neumann regular ring is
-      semisimple, and the statement on endomorphism rings, are not there.
+      The first statement, and the second one for left artinian rings: such a
+      ring is semisimple if and only if it is von Neumann regular. That left
+      noetherian is enough, and the statements on endomorphism rings, are
+      missing.
+    checked: 2026-12-25
+
+prop:algebraic-radical:
+  - decl: [IsAlgebraic.exists_isIdempotentElem_aeval_mul_ne_zero, Submodule.le_jacobson_iff_forall_isIdempotentElem_eq_zero_of_isAlgebraic, TauCeti.Ring.mem_jacobson_of_forall_isNilpotent_mul]
+    source: tauceti
+    match: partial
+    note: >-
+      Steps towards the first two statements. An algebraic element x that is
+      not nilpotent has a multiple p(x)x that is a non-zero idempotent; a left
+      ideal of algebraic elements is contained in the radical if and only if
+      its only idempotent is 0; and nil left ideals are contained in the
+      radical. So the radical of an algebraic algebra is its largest nil ideal,
+      which is not stated. The case of an algebra of small dimension is
+      missing.
     checked: 2026-12-25
 
 prop:primitive-ideals:
@@ -734,7 +753,8 @@ def:group-ring:
     note: >-
       Defined for every semiring R and every type G with a multiplication; an
       element is a finitely supported function on G, and rg is written
-      MonoidAlgebra.single g r. Trivial units have no name.
+      MonoidAlgebra.single g r. Trivial units have no name in Mathlib; in Tau
+      Ceti they are the values of MonoidAlgebra.unitsSingle.
     checked: 2026-12-25
 
 thm:left-orderable-group-rings:
@@ -747,7 +767,16 @@ thm:left-orderable-group-rings:
       the other two, RG has no zero divisors if R has none, which is an
       instance without a name in
       Mathlib/Algebra/MonoidAlgebra/NoZeroDivisors.lean. The statement on units
-      is not there.
+      is not in Mathlib.
+    checked: 2026-12-25
+  - decl: MonoidAlgebra.isUnit_iff_exists_single
+    source: tauceti
+    match: partial
+    note: >-
+      The statement on units: over a non-zero ring without zero divisors, every
+      unit of the monoid algebra is a trivial one if the monoid has the
+      property TwoUniqueProds, which a left-orderable group has by Mathlib's
+      TwoUniqueProds.of_covariant_right.
     checked: 2026-12-25
 
 thm:malcev-neumann:
@@ -866,8 +895,21 @@ prop:ring-ideals:
       In order: closures of left ideals and of subrings; quotients, for
       commutative rings only; the associated Hausdorff ring; products; and the
       connected component of 0, as a left ideal. Closures of ideals of a dense
-      subring, quotients by two-sided ideals, and the statement on division
-      rings are not there.
+      subring, quotients of non-commutative rings by two-sided ideals, and the
+      statement on division rings are not among these declarations.
+    checked: 2026-12-25
+  - decl: [Ideal.isTwoSided_closure, TwoSidedIdeal.topologicalClosure, TwoSidedIdeal.coe_map_subset_closure_image]
+    source: tauceti
+    match: partial
+    note: >-
+      Closures of two-sided ideals, for rings with an identity and in general.
+      The last declaration says, for a homomorphism with dense image, that the
+      ideal generated by the image of a two-sided ideal I is contained in the
+      closure of this image, which is therefore an ideal; the inclusion of a
+      dense subring is the case on the page. That the quotient of a
+      non-commutative topological ring by a two-sided ideal is a topological
+      ring is an instance without a name in the same file,
+      TauCeti/Topology/Algebra/Ring/TwoSidedIdeal/Basic.lean.
     checked: 2026-12-25
 
 thm:ring-completion:
@@ -916,7 +958,8 @@ def:semiring-types:
       Additively idempotent and cancellative semirings. IdemSemiring also
       contains the order in which a + b is the supremum of a and b;
       IdemSemiring.ofSemiring constructs it from a + a = a. Zerosumfree and
-      simple semirings have no name.
+      simple semirings have no name; the first condition is written
+      Subsingleton (AddUnits R).
     checked: 2026-12-25
 
 prop:semiring-types:
@@ -961,19 +1004,29 @@ def:semiring-congruence:
     match: partial
     note: >-
       Congruences and factor semirings; the congruence that identifies all
-      elements is allowed. The Bourne relation of an ideal is not there.
+      elements is allowed. The Bourne relation of an ideal is not in Mathlib.
+    checked: 2026-12-25
+  - decl: [Ideal.bourneRingCon, Ideal.bourneRingCon_rel_iff]
+    source: tauceti
+    match: definition
+    note: >-
+      The Bourne relation of a two-sided ideal, as a congruence in Mathlib's
+      sense, and its description by elements. The factor semiring is the
+      quotient by it, RingCon.Quotient; it may be zero.
     checked: 2026-12-25
 
 prop:subtractive-kernels:
-  - decl: [Submodule.subtractiveClosure, Submodule.isSubtractive_subtractiveClosure, Submodule.subtractiveClosure_le_iff, Submodule.subtractiveClosure_eq_self_iff]
+  - decl: [Ideal.zeroIdeal_toRingCon, Submodule.isSubtractive_subtractiveClosure, Submodule.subtractiveClosure_le_iff, Submodule.subtractiveClosure_eq_self_iff, Ideal.bourneRingCon_eq_toRingCon, Ideal.toRingCon_subtractiveClosure, RingHom.isSubtractive_ker, Submodule.IsSubtractive.zeroIdeal_toRingCon]
     source: tauceti
-    match: partial
+    match: same
     note: >-
-      Part of (1), for subsemimodules: the elements a with a + b in I for some
-      b in I, which form the class of 0 under the Bourne relation, are the
-      smallest subtractive subsemimodule containing I, equal to I if and only
-      if I is subtractive. The Bourne relations and the statement on kernels
-      are not there.
+      I.toRingCon is the congruence generated by I, which for a two-sided ideal
+      is the Bourne relation (bourneRingCon_eq_toRingCon), and zeroIdeal is the
+      class of 0, the kernel of the morphism to the factor semiring. The first
+      five declarations give (1): this class is the subtractive closure of I,
+      the smallest subtractive ideal containing I, equal to I if and only if I
+      is subtractive; the sixth is the equality of the two Bourne relations.
+      The last two are the two directions of (2). Ideals may be all of R there.
     checked: 2026-12-25
 
 def:semimodule:
@@ -985,14 +1038,15 @@ def:semimodule:
     checked: 2026-12-25
 
 lem:reduction-modulo-ideal:
-  - decl: [Ideal.endMapQ, Ideal.endMapQ_surjective]
+  - decl: [Ideal.endMapQ, Ideal.endMapQ_surjective, RingHom.projective_quotient_smul_top]
     source: tauceti
     match: partial
     note: >-
       For one left module P over any ring: the reduction of endomorphisms
       modulo I is a ring homomorphism, onto if P is projective, which is (1)
-      and (2) for P = Q. The case of two modules, the statements on direct sums
-      and on finitely generated projective modules, and (3) are not there.
+      and (2) for P = Q; and P/IP is a projective module over R/I if P is
+      projective over R. The case of two modules, the statements on direct sums
+      and on the modules with P = IP, and (3) are not among these declarations.
     checked: 2026-12-25
 
 def:shear:
