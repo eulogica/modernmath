@@ -280,9 +280,19 @@ stem	primary	secondary	note
 22-topological-groups/27-ultrafilter-semigroups	22A15	54D80 05D10	idempotents in compact right topological semigroups; the ultrafilters on a semigroup (54D80), used for Hindman's theorem (05D10)
 26-real-functions/01-topology-of-the-line	26A03	54F65 54D35 12J99 22B05	subspaces of the line (54F65); the one-point compactification of the rational numbers (54D35); closed subfields of the complex numbers (12J99); subgroups of the line (22B05)
 26-real-functions/02-extended-real-numbers	26A03	40A05 54F05 54E35	limits superior of sequences (40A05); order topologies (54F05); extended pseudometrics (54E35)
+26-real-functions/03-derivatives-one-variable	26A24	26A06 26A48 26A09	one-variable calculus (26A06); monotone functions (26A48); the exponential function, the logarithm, and powers (26A09)
+26-real-functions/04-taylor-theorem	26A24	41A58 26A06	Taylor polynomials and series expansions (41A58); one-variable calculus (26A06)
+26-real-functions/05-convex-functions	26A51	26D15 26E60	inequalities for sums (26D15); means (26E60)
+26-real-functions/06-frechet-derivative	26B05	46G05 58C20	derivatives of maps between normed spaces (46G05, 58C20)
+26-real-functions/07-inverse-implicit-functions	26B10	58C15 47J07 46G05	implicit function theorems in Banach spaces (58C15, 47J07); derivatives of maps between Banach spaces (46G05)
 28-measure-and-integration/01-measures-and-extension	28A12	28A05	sigma-algebras and measurable sets (28A05)
 30-complex-variable/01-riemann-surfaces	30F20	03E15 32Q99	conformal equivalence under Borel reducibility, as Hjorth and Kechris
 30-complex-variable/02-schwarz-lemma	30C80	30F45	the Schwarz--Pick lemma and the pseudo-hyperbolic distance (30F45)
+30-complex-variable/07-holomorphic-functions	30A05	30B10 30C35	holomorphic functions, the Cauchy-Riemann equations, power series, the exponential function
+30-complex-variable/08-maximum-modulus-principle	30C80	30C15	identity theorem, maximum modulus principle, open mapping theorem, Borel-Caratheodory theorem
+30-complex-variable/09-phragmen-lindelof-principle	30C80	30D15	Phragmen-Lindelof principle for strips, sectors, and half-planes, three lines theorem
+30-complex-variable/10-liouville-theorem	30D20	30C10 12D05	Liouville's theorem, fundamental theorem of algebra, removable singularities, limits
+30-complex-variable/11-cauchy-integral-formula	30E20	30B10	Cauchy's integral theorem and formula, Taylor series, Morera's theorem
 31-potential-theory/01-harmonic-functions	31B05	35J05 35B65 31A05	the Laplace equation (35J05), with the regularity of its weak solutions (35B65); harmonic functions of two variables (31A05)
 31-potential-theory/02-poisson-integral	31B10	31B05 31A10 35J05	the Dirichlet problem for the Laplace equation (35J05) on balls and half-spaces; Harnack's inequality and removable singularities (31B05); the formula for a disc (31A10)
 31-potential-theory/03-newtonian-potentials	31B10	35A08 35J08 35J05 31B15	fundamental solutions (35A08); Green functions (35J08); Poisson's equation (35J05); potentials (31B15)
