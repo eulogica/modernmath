@@ -232,6 +232,21 @@ def data():
     return out
 
 
+def reached(steps, start):
+    """Every name that start reaches through steps (name -> names), itself left out. The data
+    of Lean keep in uses_linked only the last steps of a dependency (lean_data.py), and this
+    gives back the whole list; from the lists of the older data, which were whole, it gives
+    the same names."""
+    seen, stack = {start}, [start]
+    while stack:
+        for name in steps.get(stack.pop(), ()):
+            if name not in seen:
+                seen.add(name)
+                stack.append(name)
+    seen.discard(start)
+    return seen
+
+
 def status(label_links):
     """The strongest match among a statement's links to Mathlib and Tau Ceti, or None."""
     order = ["same", "general", "definition", "partial", "statement", "related"]
@@ -325,6 +340,7 @@ class Formal:
         self.links = links()
         self.data = data()
         self.thousand = thousand_plus()
+        self._steps = {}
 
     def labels_of(self, source, decl):
         """The statements that a declaration is linked to."""
@@ -338,12 +354,20 @@ class Formal:
 
     def lean_uses(self, link):
         """The statements whose formalisations the declarations of a link depend on in
-        Lean (from the Lean extraction; empty before it has run)."""
-        out = []
-        for d in link["decls"]:
-            for u in self.info(link["source"], d).get("uses_linked", []):
-                out += [x for x in self.labels_of(link["source"], u) if x not in out]
-        return out
+        Lean, directly or not (from the Lean extraction; empty before it has run)."""
+        source = link["source"]
+        steps = self.steps(source)
+        used = {u for d in link["decls"] for u in reached(steps, d)}
+        return list(dict.fromkeys(x for u in sorted(used) for x in self.labels_of(source, u)))
+
+    def steps(self, source):
+        """Declaration -> the linked declarations that its record names in uses_linked, for
+        a library read with Lean (none for ModernMath's own code)."""
+        if source not in self._steps:
+            self._steps[source] = {
+                name: info["uses_linked"] for name, info
+                in self.data.get(source, {}).get("declarations", {}).items() if info.get("uses_linked")}
+        return self._steps[source]
 
     def info(self, source, decl):
         if source == "modernmath":
