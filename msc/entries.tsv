@@ -322,6 +322,9 @@ stem	primary	secondary	note
 46-functional-analysis/117-difference-quotients-sobolev	46E35	35B65	difference quotients of Sobolev functions, a tool for the regularity of weak solutions (35B65)
 46-functional-analysis/114-fractional-sobolev-spaces	46E35	46B50	fractional Sobolev spaces; compact embeddings (46B50)
 46-functional-analysis/116-bessel-potential-spaces	46E35	42B35 46F12	Bessel potential spaces; function spaces defined by the Fourier transform (42B35), Fourier multipliers on tempered distributions (46F12)
+46-functional-analysis/118-bochner-integral	46E40	46G10 28B05	Lebesgue spaces of functions with values in a Banach space; the Bochner integral (46G10, 28B05)
+46-functional-analysis/119-weak-time-derivatives	46E40	46E35 35K90	Sobolev spaces of functions on an interval with values in a Banach space (46E35); Gelfand triples, for abstract parabolic equations (35K90)
+46-functional-analysis/120-aubin-lions-lemma	46E40	46B50 46E35 35K90	compact sets of functions with values in a Banach space (46B50); sequences of Sobolev functions that depend on the time (46E35, 35K90)
 46-functional-analysis/115-fourier-tempered-distributions	46F12	42B10 46F05	the Fourier transform of tempered distributions; the Fourier transform of integrable and of square integrable functions (42B10); the Schwartz space and its dual (46F05)
 46-functional-analysis/64-bilipschitz-derivatives	46G05	03E15 46T20	
 46-functional-analysis/21-banach-algebras	46H05	46J05 47A10	

@@ -69,7 +69,7 @@ spaces, then $E$ is an Asplund space.
 A Banach space $X$ has the *Radon–Nikodým property* (RNP) if for every
 finite measure space $(S,\Sigma,\mu)$, every $X$-valued measure on $\Sigma$ of
 finite total variation that is absolutely continuous with respect to $\mu$ is the
-indefinite integral of a Bochner integrable function. A Banach space has the RNP if and only if every
+indefinite integral of a Bochner integrable function ({prf:ref}`def-bochner-integral`). A Banach space has the RNP if and only if every
 bounded subset is dentable, that is, has
 slices of arbitrarily small diameter. This equivalence is given
 here without proof.

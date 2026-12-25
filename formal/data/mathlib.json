@@ -1346,6 +1346,14 @@
    "start": 110,
    "kind": "def"
   },
+  "Besicovitch.vitaliFamily": {
+   "file": "Mathlib/MeasureTheory/Covering/Besicovitch.lean",
+   "module": "Mathlib.MeasureTheory.Covering.Besicovitch",
+   "line": 1021,
+   "end": 1054,
+   "start": 1019,
+   "kind": "def"
+  },
   "BesselPotentialSpace": {
    "file": "Mathlib/Analysis/FunctionalSpaces/BesselPotentialSpace.lean",
    "module": "Mathlib.Analysis.FunctionalSpaces.BesselPotentialSpace",
@@ -7323,6 +7331,14 @@
     "Q170058"
    ]
   },
+  "Continuous.aestronglyMeasurable": {
+   "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/AEStronglyMeasurable.lean",
+   "module": "Mathlib.MeasureTheory.Function.StronglyMeasurable.AEStronglyMeasurable",
+   "line": 241,
+   "end": 244,
+   "start": 238,
+   "kind": "theorem"
+  },
   "Continuous.clm_apply": {
    "file": "Mathlib/Analysis/Normed/Operator/BoundedLinearMaps.lean",
    "module": "Mathlib.Analysis.Normed.Operator.BoundedLinearMaps",
@@ -7361,6 +7377,14 @@
    "line": 115,
    "end": 117,
    "start": 115,
+   "kind": "theorem"
+  },
+  "Continuous.comp_aestronglyMeasurable₂": {
+   "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/AEStronglyMeasurable.lean",
+   "module": "Mathlib.MeasureTheory.Function.StronglyMeasurable.AEStronglyMeasurable",
+   "line": 269,
+   "end": 274,
+   "start": 267,
    "kind": "theorem"
   },
   "Continuous.connectedComponentsLift": {
@@ -8410,6 +8434,22 @@
    "start": 81,
    "kind": "instance"
   },
+  "ContinuousLinearMap.integrable_comp": {
+   "file": "Mathlib/MeasureTheory/Function/L1Space/Integrable.lean",
+   "module": "Mathlib.MeasureTheory.Function.L1Space.Integrable",
+   "line": 1222,
+   "end": 1226,
+   "start": 1221,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.integral_comp_comm": {
+   "file": "Mathlib/MeasureTheory/Integral/Bochner/ContinuousLinearMap.lean",
+   "module": "Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap",
+   "line": 74,
+   "end": 75,
+   "start": 74,
+   "kind": "theorem"
+  },
   "ContinuousLinearMap.isClosed_range_iff_antilipschitz_of_injective": {
    "file": "Mathlib/Analysis/Normed/Operator/Banach.lean",
    "module": "Mathlib.Analysis.Normed.Operator.Banach",
@@ -8592,6 +8632,14 @@
    "end": 140,
    "start": 139,
    "kind": "alias"
+  },
+  "ContinuousLinearMap.memLp_of_bilin": {
+   "file": "Mathlib/MeasureTheory/Function/Holder.lean",
+   "module": "Mathlib.MeasureTheory.Function.Holder",
+   "line": 57,
+   "end": 60,
+   "start": 57,
+   "kind": "theorem"
   },
   "ContinuousLinearMap.mem_invtSubmodule_adjoint_iff": {
    "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
@@ -10278,6 +10326,14 @@
    "line": 759,
    "end": 762,
    "start": 756,
+   "kind": "theorem"
+  },
+  "Convex.set_average_mem": {
+   "file": "Mathlib/Analysis/Convex/Integral.lean",
+   "module": "Mathlib.Analysis.Convex.Integral",
+   "line": 94,
+   "end": 98,
+   "start": 91,
    "kind": "theorem"
   },
   "Convex.toWeakSpace_closure": {
@@ -30339,6 +30395,22 @@
    "start": 74,
    "kind": "instance"
   },
+  "IsUnifLocDoublingMeasure.ae_tendsto_average": {
+   "file": "Mathlib/MeasureTheory/Covering/DensityTheorem.lean",
+   "module": "Mathlib.MeasureTheory.Covering.DensityTheorem",
+   "line": 159,
+   "end": 165,
+   "start": 157,
+   "kind": "theorem"
+  },
+  "IsUnifLocDoublingMeasure.ae_tendsto_average_norm_sub": {
+   "file": "Mathlib/MeasureTheory/Covering/DensityTheorem.lean",
+   "module": "Mathlib.MeasureTheory.Covering.DensityTheorem",
+   "line": 150,
+   "end": 155,
+   "start": 148,
+   "kind": "theorem"
+  },
   "IsUniformAddGroup": {
    "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
    "module": "Mathlib.Topology.Algebra.IsUniformGroup.Defs",
@@ -35811,6 +35883,22 @@
    "start": 290,
    "kind": "theorem"
   },
+  "MeasureTheory.AEFinStronglyMeasurable": {
+   "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/AEStronglyMeasurable.lean",
+   "module": "Mathlib.MeasureTheory.Function.StronglyMeasurable.AEStronglyMeasurable",
+   "line": 83,
+   "end": 85,
+   "start": 81,
+   "kind": "def"
+  },
+  "MeasureTheory.AEStronglyMeasurable": {
+   "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/AEStronglyMeasurable.lean",
+   "module": "Mathlib.MeasureTheory.Function.StronglyMeasurable.AEStronglyMeasurable",
+   "line": 68,
+   "end": 70,
+   "start": 62,
+   "kind": "def"
+  },
   "MeasureTheory.AnalyticSet": {
    "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
    "module": "Mathlib.MeasureTheory.Constructions.Polish.Basic",
@@ -35875,6 +35963,17 @@
    "start": 366,
    "kind": "lemma"
   },
+  "MeasureTheory.Integrable": {
+   "file": "Mathlib/MeasureTheory/Function/L1Space/Integrable.lean",
+   "module": "Mathlib.MeasureTheory.Function.L1Space.Integrable",
+   "line": 57,
+   "end": 59,
+   "start": 54,
+   "kind": "def",
+   "wikidata": [
+    "Q3153745"
+   ]
+  },
   "MeasureTheory.Integrable.fourierInv_fourier_eq": {
    "file": "Mathlib/Analysis/Fourier/Inversion.lean",
    "module": "Mathlib.Analysis.Fourier.Inversion",
@@ -35920,6 +36019,38 @@
    "line": 136,
    "end": 137,
    "start": 136,
+   "kind": "theorem"
+  },
+  "MeasureTheory.LocallyIntegrableOn": {
+   "file": "Mathlib/MeasureTheory/Function/LocallyIntegrable.lean",
+   "module": "Mathlib.MeasureTheory.Function.LocallyIntegrable",
+   "line": 50,
+   "end": 51,
+   "start": 43,
+   "kind": "def"
+  },
+  "MeasureTheory.Lp": {
+   "file": "Mathlib/MeasureTheory/Function/LpSpace/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Function.LpSpace.Basic",
+   "line": 89,
+   "end": 99,
+   "start": 88,
+   "kind": "def"
+  },
+  "MeasureTheory.Lp.compMeasurePreserving_continuous": {
+   "file": "Mathlib/MeasureTheory/Function/LpSpace/ContinuousCompMeasurePreserving.lean",
+   "module": "Mathlib.MeasureTheory.Function.LpSpace.ContinuousCompMeasurePreserving",
+   "line": 54,
+   "end": 70,
+   "start": 46,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Lp.dense_hasCompactSupport_contDiff": {
+   "file": "Mathlib/Analysis/Normed/Lp/SmoothApprox.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.SmoothApprox",
+   "line": 104,
+   "end": 118,
+   "start": 104,
    "kind": "theorem"
   },
   "MeasureTheory.Lp.fourierTransformₗᵢ": {
@@ -35971,6 +36102,14 @@
    "line": 88,
    "end": 89,
    "start": 86,
+   "kind": "theorem"
+  },
+  "MeasureTheory.Lp.simpleFunc.denseRange": {
+   "file": "Mathlib/MeasureTheory/Function/SimpleFuncDenseLp.lean",
+   "module": "Mathlib.MeasureTheory.Function.SimpleFuncDenseLp",
+   "line": 700,
+   "end": 702,
+   "start": 700,
    "kind": "theorem"
   },
   "MeasureTheory.Lp.toTemperedDistribution": {
@@ -36076,6 +36215,78 @@
    "start": 563,
    "kind": "instance"
   },
+  "MeasureTheory.MemLp": {
+   "file": "Mathlib/MeasureTheory/Function/LpSeminorm/Defs.lean",
+   "module": "Mathlib.MeasureTheory.Function.LpSeminorm.Defs",
+   "line": 168,
+   "end": 169,
+   "start": 166,
+   "kind": "def"
+  },
+  "MeasureTheory.SimpleFunc": {
+   "file": "Mathlib/MeasureTheory/Function/SimpleFunc.lean",
+   "module": "Mathlib.MeasureTheory.Function.SimpleFunc",
+   "line": 47,
+   "end": 51,
+   "start": 44,
+   "kind": "structure"
+  },
+  "MeasureTheory.SimpleFunc.edist_approxOn_le": {
+   "file": "Mathlib/MeasureTheory/Function/SimpleFuncDense.lean",
+   "module": "Mathlib.MeasureTheory.Function.SimpleFuncDense",
+   "line": 172,
+   "end": 174,
+   "start": 172,
+   "kind": "theorem"
+  },
+  "MeasureTheory.SimpleFunc.integral": {
+   "file": "Mathlib/MeasureTheory/Integral/Bochner/L1.lean",
+   "module": "Mathlib.MeasureTheory.Integral.Bochner.L1",
+   "line": 193,
+   "end": 194,
+   "start": 191,
+   "kind": "def"
+  },
+  "MeasureTheory.SimpleFunc.norm_approxOn_zero_le": {
+   "file": "Mathlib/MeasureTheory/Function/SimpleFuncDenseLp.lean",
+   "module": "Mathlib.MeasureTheory.Function.SimpleFuncDenseLp",
+   "line": 86,
+   "end": 90,
+   "start": 86,
+   "kind": "theorem"
+  },
+  "MeasureTheory.SimpleFunc.tendsto_approxOn": {
+   "file": "Mathlib/MeasureTheory/Function/SimpleFuncDense.lean",
+   "module": "Mathlib.MeasureTheory.Function.SimpleFuncDense",
+   "line": 154,
+   "end": 164,
+   "start": 154,
+   "kind": "theorem"
+  },
+  "MeasureTheory.StronglyMeasurable": {
+   "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Function.StronglyMeasurable.Basic",
+   "line": 65,
+   "end": 66,
+   "start": 63,
+   "kind": "def"
+  },
+  "MeasureTheory.TendstoInMeasure.exists_seq_tendsto_ae": {
+   "file": "Mathlib/MeasureTheory/Function/ConvergenceInMeasure.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConvergenceInMeasure",
+   "line": 270,
+   "end": 315,
+   "start": 268,
+   "kind": "theorem"
+  },
+  "MeasureTheory.ae_eq_zero_of_forall_setIntegral_eq_of_sigmaFinite": {
+   "file": "Mathlib/MeasureTheory/Function/AEEqOfIntegral.lean",
+   "module": "Mathlib.MeasureTheory.Function.AEEqOfIntegral",
+   "line": 257,
+   "end": 268,
+   "start": 257,
+   "kind": "theorem"
+  },
   "MeasureTheory.analyticSet_iff_exists_polishSpace_range": {
    "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
    "module": "Mathlib.MeasureTheory.Constructions.Polish.Basic",
@@ -36092,6 +36303,14 @@
    "start": 890,
    "kind": "theorem"
   },
+  "MeasureTheory.eLpNorm": {
+   "file": "Mathlib/MeasureTheory/Function/LpSeminorm/Defs.lean",
+   "module": "Mathlib.MeasureTheory.Function.LpSeminorm.Defs",
+   "line": 97,
+   "end": 102,
+   "start": 93,
+   "kind": "def"
+  },
   "MeasureTheory.eLpNorm_le_eLpNorm_fderiv_of_eq": {
    "file": "Mathlib/Analysis/FunctionalSpaces/SobolevInequality.lean",
    "module": "Mathlib.Analysis.FunctionalSpaces.SobolevInequality",
@@ -36106,6 +36325,14 @@
    "line": 440,
    "end": 449,
    "start": 436,
+   "kind": "theorem"
+  },
+  "MeasureTheory.eLpNorm_le_eNorm_mul_eLpNorm_mul_eLpNorm": {
+   "file": "Mathlib/MeasureTheory/Function/Holder.lean",
+   "module": "Mathlib.MeasureTheory.Function.Holder",
+   "line": 44,
+   "end": 48,
+   "start": 44,
    "kind": "theorem"
   },
   "MeasureTheory.embeddingReal": {
@@ -36132,12 +36359,60 @@
    "start": 45,
    "kind": "theorem"
   },
+  "MeasureTheory.hasFiniteIntegral_of_dominated_convergence": {
+   "file": "Mathlib/MeasureTheory/Function/L1Space/HasFiniteIntegral.lean",
+   "module": "Mathlib.MeasureTheory.Function.L1Space.HasFiniteIntegral",
+   "line": 413,
+   "end": 426,
+   "start": 413,
+   "kind": "theorem"
+  },
+  "MeasureTheory.hasSum_integral_iUnion": {
+   "file": "Mathlib/MeasureTheory/Integral/Bochner/Set.lean",
+   "module": "Mathlib.MeasureTheory.Integral.Bochner.Set",
+   "line": 321,
+   "end": 326,
+   "start": 321,
+   "kind": "theorem"
+  },
+  "MeasureTheory.integrable_norm_iff": {
+   "file": "Mathlib/MeasureTheory/Function/L1Space/Integrable.lean",
+   "module": "Mathlib.MeasureTheory.Function.L1Space.Integrable",
+   "line": 638,
+   "end": 640,
+   "start": 638,
+   "kind": "theorem"
+  },
+  "MeasureTheory.integral": {
+   "file": "Mathlib/MeasureTheory/Integral/Bochner/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+   "line": 157,
+   "end": 160,
+   "start": 156,
+   "kind": "def"
+  },
+  "MeasureTheory.integral_add": {
+   "file": "Mathlib/MeasureTheory/Integral/Bochner/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+   "line": 238,
+   "end": 241,
+   "start": 238,
+   "kind": "theorem"
+  },
   "MeasureTheory.integral_biUnion_eq_sum_powerset": {
    "file": "Mathlib/MeasureTheory/Integral/Bochner/Set.lean",
    "module": "Mathlib.MeasureTheory.Integral.Bochner.Set",
    "line": 199,
    "end": 222,
    "start": 195,
+   "kind": "theorem"
+  },
+  "MeasureTheory.integral_smul": {
+   "file": "Mathlib/MeasureTheory/Integral/Bochner/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+   "line": 274,
+   "end": 277,
+   "start": 269,
    "kind": "theorem"
   },
   "MeasureTheory.isClopenable_iff_measurableSet": {
@@ -36218,6 +36493,45 @@
    "line": 674,
    "end": 715,
    "start": 669,
+   "kind": "theorem"
+  },
+  "MeasureTheory.norm_integral_le_integral_norm": {
+   "file": "Mathlib/MeasureTheory/Integral/Bochner/Basic.lean",
+   "module": "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+   "line": 981,
+   "end": 989,
+   "start": 981,
+   "kind": "theorem"
+  },
+  "MeasureTheory.tendstoInMeasure_of_tendsto_Lp": {
+   "file": "Mathlib/MeasureTheory/Function/ConvergenceInMeasure.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConvergenceInMeasure",
+   "line": 458,
+   "end": 462,
+   "start": 457,
+   "kind": "theorem"
+  },
+  "MeasureTheory.tendsto_integral_of_dominated_convergence": {
+   "file": "Mathlib/MeasureTheory/Integral/DominatedConvergence.lean",
+   "module": "Mathlib.MeasureTheory.Integral.DominatedConvergence",
+   "line": 58,
+   "end": 65,
+   "start": 53,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q1067156",
+     "Dominated convergence theorem"
+    ]
+   ]
+  },
+  "MeasureTheory.tendsto_lintegral_norm_of_dominated_convergence": {
+   "file": "Mathlib/MeasureTheory/Function/L1Space/HasFiniteIntegral.lean",
+   "module": "Mathlib.MeasureTheory.Function.L1Space.HasFiniteIntegral",
+   "line": 429,
+   "end": 476,
+   "start": 428,
    "kind": "theorem"
   },
   "MemHolder": {
@@ -64772,6 +65086,22 @@
    "start": 884,
    "kind": "def"
   },
+  "VitaliFamily.ae_tendsto_average": {
+   "file": "Mathlib/MeasureTheory/Covering/Differentiation.lean",
+   "module": "Mathlib.MeasureTheory.Covering.Differentiation",
+   "line": 867,
+   "end": 880,
+   "start": 865,
+   "kind": "theorem"
+  },
+  "VitaliFamily.ae_tendsto_average_norm_sub": {
+   "file": "Mathlib/MeasureTheory/Covering/Differentiation.lean",
+   "module": "Mathlib.MeasureTheory.Covering.Differentiation",
+   "line": 849,
+   "end": 863,
+   "start": 847,
+   "kind": "theorem"
+  },
   "VonNeumannAlgebra": {
    "file": "Mathlib/Analysis/VonNeumannAlgebra/Basic.lean",
    "module": "Mathlib.Analysis.VonNeumannAlgebra.Basic",
@@ -66848,6 +67178,14 @@
    "line": 156,
    "end": 166,
    "start": 156,
+   "kind": "theorem"
+  },
+  "aestronglyMeasurable_of_tendsto_ae": {
+   "file": "Mathlib/MeasureTheory/Function/StronglyMeasurable/AEStronglyMeasurable.lean",
+   "module": "Mathlib.MeasureTheory.Function.StronglyMeasurable.AEStronglyMeasurable",
+   "line": 706,
+   "end": 720,
+   "start": 704,
    "kind": "theorem"
   },
   "alexDiscEquivPreord": {
