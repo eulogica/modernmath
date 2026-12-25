@@ -1,12 +1,19 @@
 \section{Primes in arithmetic progressions}\label{sec:primes-arithmetic-progressions}
 
-Dirichlet's theorem says that every arithmetic progression $a,a+N,a+2N,\dots$ with coprime positive integers $a$ and $N$ contains infinitely
-many prime numbers. Its proof uses the Dirichlet characters modulo $N$ to single out the progression, and the main step is that the
-$L$-function of a character that is not principal is not $0$ at the point $1$. The proof also shows that the prime numbers are equally
-distributed among the residue classes that are coprime to $N$, in the sense of the Dirichlet density.
+Dirichlet's theorem says that an arithmetic progression $a,a+N,a+2N,\dots$ contains infinitely
+many prime numbers if its first term $a$ and its difference $N$ are coprime positive integers,
+that is, if they have no common divisor greater than $1$. For example, infinitely many prime
+numbers have the last decimal digit $7$, because these are the prime numbers in the progression
+$7,17,27,37,\dots$, whose first term $7$ and difference $10$ are coprime. If $a$ and $N$ have a
+common divisor greater than $1$, then at most one prime number is in the progression, as in
+$5,15,25,35,\dots$, where $5$ is the only one.
 
-For example, there are infinitely many prime numbers whose last decimal digit is $7$, and they have the density $\frac14$ in the set of all
-prime numbers.
+The proof uses the Dirichlet characters modulo $N$ to single out the progression, and its main
+step is that the $L$-function of a character that is not principal is not $0$ at the point $1$.
+The proof also shows that the prime numbers are equally distributed among the residue classes that
+are coprime to $N$, in the sense of the Dirichlet density. For $N=10$ there are four such classes,
+so the prime numbers with the last digit $7$ have the density $\frac14$ in the set of all prime
+numbers.
 
 This page contains the following statements.
 \begin{itemize}
@@ -234,8 +241,9 @@ $\frac1{\varphi(N)}$.
 This follows from the second estimate in Theorem~\ref{thm:dirichlet-primes}(3), because $\log\frac1{s-1}$ tends to $\infty$ if $s>1$ tends to $1$.
 \end{proof}
 
-So all $\varphi(N)$ residue classes that are coprime to $N$ have the same density. For $N=10$ these are the classes of $1$, $3$, $7$, and $9$. Each of
-these last digits occurs for the density $\frac14$ of all prime numbers.
+So all $\varphi(N)$ residue classes that are coprime to $N$ have the same density. For $N=10$
+these are the classes of $1$, $3$, $7$, and $9$. For each of these last digits, the prime numbers
+that end with it have the density $\frac14$.
 
 \begin{corollary}[Primes for which an integer is a quadratic residue]\label{cor:density-quadratic-residue}
 \uses{def:dirichlet-density, def:legendre-symbol}

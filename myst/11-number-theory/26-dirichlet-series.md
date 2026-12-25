@@ -5,10 +5,12 @@ description: "Dirichlet series and their abscissa of absolute convergence, produ
 (sec-dirichlet-series)=
 # Dirichlet series
 
-A Dirichlet series is a series $\sum_{n=1}^\infty f(n)n^{-s}$ in a complex variable $s$, whose coefficients $f(n)$ form an arithmetic
-function. If it converges absolutely at some point, then it does so on a half-plane, where it represents a holomorphic function. The product
-of two Dirichlet series corresponds to the Dirichlet convolution of their coefficients. If the coefficients are multiplicative, then the series is a product over
-the prime numbers, its Euler product.
+A Dirichlet series is a series $\sum_{n=1}^\infty f(n)n^{-s}$ in a complex variable $s$, whose
+coefficients are the values of an arithmetic function $f$. If it converges absolutely at some
+point, then it does so on a half-plane, where it represents a holomorphic function. The product of
+two Dirichlet series corresponds to the Dirichlet convolution of their coefficients. If $f$ is
+multiplicative, then the series is equal to a product over the prime numbers, its Euler product,
+wherever it converges absolutely.
 
 The simplest example is the series $\zeta(s)=\sum_{n=1}^\infty n^{-s}$ of the Riemann zeta function, whose coefficients are all $1$. It
 converges absolutely for $\operatorname{Re}s>1$ ({prf:ref}`ex-zeta-half-plane`).
@@ -292,7 +294,7 @@ $f=\iota_0$.
 $\sigma_k=\iota_k*\iota_0$ and $\varphi=\mu*\iota_1$. So the claims follow from {prf:ref}`thm-dirichlet-series-convolution`(2) and (1).
 :::
 
-The Euler product contains the fact that there are infinitely many prime numbers. For real numbers $s>1$ that tend to $1$, the sum $\zeta(s)$ tends to
+The Euler product implies that there are infinitely many prime numbers. For real numbers $s>1$ that tend to $1$, the sum $\zeta(s)$ tends to
 $\infty$, because $\sum_n\frac1n=\infty$. If there were only finitely many prime numbers, then $\prod_p(1-p^{-s})^{-1}$ would have the
 finite limit $\prod_p(1-p^{-1})^{-1}$.
 
@@ -315,7 +317,7 @@ uniform convergence in angular regions to Cahen (Chapter II, pp. 3–4 of {cite}
 {prf:ref}`thm-landau-dirichlet-series` was proved for Dirichlet series by Landau, in a paper of
 1905 on a theorem of Chebyshev. He writes that Vivanti stated the corresponding theorem on power
 series in 1893, and that Pringsheim published a proof at about the same time (pp. 534 and 536 of
-{cite}`Landau1905`). The proof given here is the one of the tract of Hardy and Riesz (Chapter II,
+{cite}`Landau1905`). The proof given here is the one in the tract of Hardy and Riesz (Chapter II,
 Theorem 10 of {cite}`HardyRiesz1915`).
 
 The book of Serre develops the part of the theory of Dirichlet series and Euler products that the

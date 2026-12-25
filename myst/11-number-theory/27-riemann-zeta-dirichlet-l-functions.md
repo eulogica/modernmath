@@ -5,11 +5,16 @@ description: "The Riemann zeta function and the Dirichlet L-functions, with Eule
 (sec-riemann-zeta-dirichlet-l-functions)=
 # The Riemann zeta function and Dirichlet $L$-functions
 
-The Dirichlet $L$-function of a Dirichlet character $\chi$ is the sum of the series $\sum_{n=1}^\infty\chi(n)n^{-s}$, and the Riemann zeta
-function is the case of the constant character $1$. These functions extend to the whole complex plane, and only the $L$-functions of principal
-characters have a pole, at the point $1$. For a primitive character a functional equation relates the values at $s$ and $1-s$.
+The Riemann zeta function is the sum of the series $\zeta(s)=\sum_{n=1}^\infty n^{-s}$, and the
+Dirichlet $L$-function of a Dirichlet character $\chi$ is the sum of the series
+$L(s,\chi)=\sum_{n=1}^\infty\chi(n)n^{-s}$, for complex numbers $s$ with a real part greater than
+$1$. The zeta function is the case of the constant character $1$. These functions extend to the
+whole complex plane, and only the $L$-functions of principal characters, among them the zeta
+function, have a pole, at the point $1$. A functional equation relates the values $\zeta(s)$ and
+$\zeta(1-s)$, and for a primitive character $\chi$ the values $L(s,\chi)$ and
+$L(1-s,\overline\chi)$.
 
-For example, for the character modulo $4$ that is not principal, $L(1,\chi)=1-\frac13+\frac15-\frac17+\cdots=\frac\pi4$.
+For example, for the character $\chi$ modulo $4$ that is not principal, $L(1,\chi)=1-\frac13+\frac15-\frac17+\cdots=\frac\pi4$.
 
 This page contains the following statements.
 
@@ -380,14 +385,15 @@ Dirichlet studied the series $L(s,\chi)$ in 1837 for real $s>1$ and their limits
 he used them for his theorem on prime numbers in arithmetic progressions {cite:p}`Dirichlet1837`.
 Their functional equation was given by Hurwitz in 1882, for real characters. The proof with theta
 functions, which extends Riemann's second proof, is due to de la Vallée Poussin, in 1896 (Chapter
-9, p. 65 of {cite}`Davenport1980`). The presentation here follows Davenport's and Neukirch's
-books. The continuation to the half-plane $\operatorname{Re}s>0$ by partial summation is the one
-in Davenport's book (Chapter 4, pp. 32–33 of {cite}`Davenport1980`), and Serre's book also treats
-it as a step in the proof of Dirichlet's theorem (Chapter VI, Sections 3.2 and 3.3 of
-{cite}`Serre1973`). The formulas of {prf:ref}`prop-dirichlet-l-function-half-plane`(2) are in the
-book of Iwaniec and Kowalski (Section 3.2 of {cite}`IwaniecKowalski2004`). The book of Neukirch
-writes both functional equations as cases of one theorem on Mellin transforms (Chapter VII,
-Sections 1 and 2 of {cite}`Neukirch1999`).
+9, p. 65 of {cite}`Davenport1980`).
+
+The presentation here follows Davenport's and Neukirch's books. The continuation to the half-plane
+$\operatorname{Re}s>0$ by partial summation is the one in Davenport's book (Chapter 4, pp. 32–33
+of {cite}`Davenport1980`), and Serre's book also treats it as a step in the proof of Dirichlet's
+theorem (Chapter VI, Sections 3.2 and 3.3 of {cite}`Serre1973`). The formulas of
+{prf:ref}`prop-dirichlet-l-function-half-plane`(2) are in the book of Iwaniec and Kowalski
+(Section 3.2 of {cite}`IwaniecKowalski2004`). Neukirch's book treats both functional equations as
+cases of one theorem on Mellin transforms (Chapter VII, Sections 1 and 2 of {cite}`Neukirch1999`).
 
 % formalisation-note
 
@@ -401,5 +407,5 @@ the one on this page. The zeros with $\operatorname{Re}s\leq0$ are in `Mathlib/N
 Stoll, David Loeffler, and Terence Tao). Tau Ceti (by the Tau Ceti contributors) has the integral formulas and bounds in the half-plane
 $\operatorname{Re}s>0$, in `TauCeti/NumberTheory/LSeries/RiemannZeta/EulerMaclaurin.lean` and
 `TauCeti/NumberTheory/DirichletCharacter/LFunction/Bounds.lean`, the theta functions of primitive characters, in
-`TauCeti/NumberTheory/LSeries/ThetaInversion.lean`, and that the trivial zeros are simple, in
+`TauCeti/NumberTheory/LSeries/ThetaInversion.lean`, and the theorem that the trivial zeros are simple, in
 `TauCeti/NumberTheory/DirichletCharacter/LFunction/TrivialZeros/Order.lean`.

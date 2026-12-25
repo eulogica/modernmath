@@ -1,9 +1,12 @@
 (sec-gauss-sums)=
 # Gauss sums
 
-A Gauss sum is a sum of products of the values of a Dirichlet character and of an additive character modulo the same number. Gauss sums are
-the coefficients in the expansion of a Dirichlet character into exponential functions. The Gauss sum of a primitive character modulo $N$ has
-the absolute value $\sqrt N$. This fact gives bounds for sums of the values of a character over intervals.
+A Gauss sum is a finite sum of roots of unity, each multiplied by a value of a Dirichlet
+character. For a Dirichlet character $\chi$ modulo $N$ it is the sum of the products
+$\chi(a)\,e^{2\pi ia/N}$ over the integers $a$ from $1$ to $N$. Gauss sums are used to expand a
+primitive character into exponential functions, and the Gauss sum of a primitive character modulo
+$N$ has the absolute value $\sqrt N$. These two facts give bounds for sums of the values of a
+character over intervals.
 
 For example, the Gauss sum of the Legendre symbol modulo $5$ is
 $e^{2\pi i/5}-e^{4\pi i/5}-e^{6\pi i/5}+e^{8\pi i/5}=2\cos\frac{2\pi}5-2\cos\frac{4\pi}5=\sqrt5$.
@@ -207,7 +210,7 @@ $\frac1p\in\mathbb{Z}[\zeta]$. But the elements of $\mathbb{Z}[\zeta]$ are integ
 {prf:ref}`prop-integrally-closed-domains`(1). This is a contradiction. So $\tau(\chi)=P$.
 :::
 
-By {prf:ref}`thm-gauss-sum-primitive`(1) the sum $\tau(\chi,n)$ for the Legendre symbol $\chi$ has the opposite sign if $n$ is a
+By {prf:ref}`thm-gauss-sum-primitive`(1) the sum $\tau(\chi,n)$ for the Legendre symbol $\chi$ is $-\tau(\chi)$ if $n$ is a
 quadratic nonresidue modulo $p$. So the sign of $\tau(\chi)$ depends on the choice of the root of unity $e^{2\pi i/p}$, and it cannot be
 found by algebraic manipulations that hold for all primitive $p$-th roots of unity.
 
@@ -255,7 +258,7 @@ character $\chi$ with $\chi(g^k)=i^k$ for all $k\geq0$. Its square has the value
 $\mathbb{Z}[i]=\{x+iy:x,y\in\mathbb{Z}\}$, so $J(\chi,\chi)=x+iy$ with integers $x$ and $y$. By (1), $x^2+y^2=|J(\chi,\chi)|^2=p$.
 :::
 
-The last part gives another proof that every prime number $p\equiv1\pmod4$ is a sum of two squares; see [](#sec-sums-of-squares).
+Part (3) gives another proof that every prime number $p\equiv1\pmod4$ is a sum of two squares; see [](#sec-sums-of-squares).
 
 :::{prf:theorem} Pólya–Vinogradov inequality
 :label: thm-polya-vinogradov
@@ -302,8 +305,8 @@ $\frac rd$ is at most $\sqrt r$, so $r$ has at most $2\sqrt r$ positive divisors
 $2\sqrt r\sqrt f\log f\leq2\sqrt N\log N$.
 :::
 
-For large $N$ this is much smaller than the bound $\frac{\varphi(N)}2$ of {prf:ref}`thm-dirichlet-character-orthogonality`(3). For the Legendre
-symbol modulo $p$ it says that an interval with $K$ integers contains $\frac K2$ quadratic residues modulo $p$ up to an error of at most
+For large $N$ these bounds are much smaller than the bound $\frac{\varphi(N)}2$ of {prf:ref}`thm-dirichlet-character-orthogonality`(3). For the Legendre
+symbol modulo $p$, part (1) says that an interval with $K$ integers contains $\frac K2$ quadratic residues modulo $p$ up to an error of at most
 $\sqrt p\log p$ plus the number of multiples of $p$ in the interval.
 
 % history

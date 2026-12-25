@@ -1,9 +1,13 @@
 \section{Dirichlet characters}\label{sec:dirichlet-characters}
 
-A Dirichlet character is a complex-valued periodic function on the integers that is multiplicative and vanishes exactly at the integers
-that are not coprime to its modulus. The Dirichlet characters modulo $N$ correspond to the characters of the finite abelian group
-$(\mathbb{Z}/N\mathbb{Z})^\times$. Their orthogonality relations single out one residue class modulo $N$ among all others. Every Dirichlet
-character comes from a unique primitive one, whose modulus is called the conductor.
+A Dirichlet character is a periodic function on the integers, with complex values, that takes
+products to products and is zero exactly at the integers that are not coprime to its modulus. The
+Dirichlet characters modulo $N$ have the period $N$, and they correspond to the characters of the
+finite abelian group $(\mathbb{Z}/N\mathbb{Z})^\times$, that is, to its homomorphisms to the group
+of the nonzero complex numbers. Their orthogonality relations single out one residue class modulo
+$N$ among all others, if its elements are coprime to $N$. Every Dirichlet character comes from
+exactly one primitive character, that is, from one that does not itself come from a smaller
+modulus. The modulus of this primitive character is called the conductor.
 
 For example, the function $\chi$ with $\chi(n)=0$ for even $n$, $\chi(n)=1$ for $n\equiv1\pmod4$, and $\chi(n)=-1$ for $n\equiv3\pmod4$ is a
 Dirichlet character modulo $4$.
