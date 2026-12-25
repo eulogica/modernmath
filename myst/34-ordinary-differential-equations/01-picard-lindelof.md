@@ -5,7 +5,7 @@ An integral curve of a time-dependent vector field is a curve whose velocity at 
 
 The Picard–Lindelöf theorem produces a local integral curve when the field is Lipschitz continuous in the state, continuous in time, and bounded, on a closed ball in a real Banach space ({prf:ref}`thm-picard-lindelof`). Under a Lipschitz condition in the state alone, two integral curves with the same value at the left endpoint of a compact interval agree on that interval ({prf:ref}`thm-ode-uniqueness`). The local solution depends in a Lipschitz way on its initial value ({prf:ref}`thm-picard-flow-lipschitz`). A time-independent field that is continuously differentiable near a point satisfies the hypotheses, and therefore has a local integral curve on an open interval ({prf:ref}`cor-picard-cont-diff`).
 
-The real exponential of this page is the exponential of {prf:ref}`def-banach-exponential` in the Banach algebra $\mathbb{R}$. Its addition formula and its derivative are cases of {prf:ref}`thm-exponential-sum` and {prf:ref}`thm-exponential-derivative`; they are proved here from the series, without Banach algebras.
+The real exponential of this page is the exponential of {prf:ref}`def-banach-exponential` in the Banach algebra $\mathbb{R}$. Its addition formula and its derivative are cases of {prf:ref}`thm-exponential-sum` and {prf:ref}`thm-exponential-derivative`; they are proved here from the series, without Banach algebras. Further properties are in {prf:ref}`prop-exponential-logarithm-powers`.
 
 This page contains the following statements.
 
@@ -236,24 +236,14 @@ The constant on the right is finite and independent of $x$, $y$, and $t$. The di
 :::{prf:corollary} A continuously differentiable field
 :label: cor-picard-cont-diff
 
-Let $E$ be a Banach space over $\mathbb{R}$, let $x_0\in E$, and let $f\colon E\to E$. The map $f$ is *differentiable* at $x\in E$, with derivative $Df(x)\in B(E,E)$, when
-
-$$
-\lim_{h\to0,\,h\neq0}\frac{\|f(x+h)-f(x)-Df(x)(h)\|}{\|h\|}=0.
-$$
-
-Suppose that $f$ is differentiable at every point of an open neighbourhood of $x_0$, and that $x\mapsto Df(x)$ is continuous on that neighbourhood. Let $t_0\in\mathbb{R}$.
+Let $E$ be a Banach space over $\mathbb{R}$, let $x_0\in E$, and let $f\colon E\to E$ be a map whose restriction to an open neighbourhood $W$ of $x_0$ is continuously differentiable ({prf:ref}`def-differentiability-normed-spaces`). Let $t_0\in\mathbb{R}$.
 
 1. There exist $\varepsilon>0$ and $a,r,L,K\ge0$ with $r>0$ such that, for every $s\in\mathbb{R}$, the time-independent field $(t,y)\mapsto f(y)$ satisfies the four hypotheses of {prf:ref}`thm-picard-lindelof` on the interval $[s-\varepsilon,s+\varepsilon]$, with initial time $s$, with centre $x_0$, and with these constants $a$, $r$, $L$, and $K$.
 1. There exist $\varepsilon>0$ and a map $\alpha\colon\mathbb{R}\to E$ with $\alpha(t_0)=x_0$ such that $\alpha$ is differentiable at every $t\in(t_0-\varepsilon,t_0+\varepsilon)$ and $\alpha'(t)=f(\alpha(t))$.
 :::
 
 :::{prf:proof}
-Continuity of $Df$ at $x_0$ gives $\rho>0$ and $K=\|Df(x_0)\|+1$ such that the open ball of radius $\rho$ about $x_0$ lies in the neighbourhood and $\|Df\|\le K$ throughout that ball. Let $a=\rho/2$. If $y$ and $z$ lie in the closed ball of radius $a$, the segment between them lies in the open ball of radius $\rho$. Set $g(\theta)=f(y+\theta(z-y))$ for $\theta\in[0,1]$, and write $p_\theta=y+\theta(z-y)$. Then
-$$
-\frac{g(\theta+h)-g(\theta)}{h}=\frac{f(p_\theta+h(z-y))-f(p_\theta)-Df(p_\theta)\bigl(h(z-y)\bigr)}{h}+Df(p_\theta)(z-y).
-$$
-The norm of the first term on the right is $\|z-y\|$ times a quantity that tends to $0$ with $h$, by differentiability at $p_\theta$. So $g$ is differentiable and $g'(\theta)=Df(p_\theta)(z-y)$. If $v\neq0$, then $\|Df(p_\theta)(v)\|=\|v\|\,\bigl\|Df(p_\theta)(v/\|v\|)\bigr\|\le\|Df(p_\theta)\|\,\|v\|$, and the same bound holds for $v=0$. Thus $\|g'(\theta)\|\le K\|z-y\|$. The function $\varphi(\theta)=\|g(\theta)-g(0)\|-K\|z-y\|\,\theta$ has upper right derivative at most $0$: a difference quotient of the norm is at most the norm of the difference quotient of $g$, so its upper limit is at most $\|g'(\theta)\|\le K\|z-y\|$. {prf:ref}`lem-right-derivative-sign` gives $\|f(z)-f(y)\|\le K\|z-y\|$.
+Let $Df\colon W\to B(E,E)$ be the derivative of the restriction, and let $K=\|Df(x_0)\|+1$. Since $Df$ is continuous at $x_0$, there is $\rho>0$ such that the open ball of radius $\rho$ about $x_0$ lies in $W$ and $\|Df\|\le K$ throughout that ball. Let $a=\rho/2$. If $y$ and $z$ lie in the closed ball of radius $a$ about $x_0$, then the segment between them lies in the open ball of radius $\rho$, and {prf:ref}`thm-mean-value-inequality-normed`(3) gives $\|f(z)-f(y)\|\le K\|z-y\|$.
 
 On the same closed ball, $\|f(y)\|\le K\|y-x_0\|+\|f(x_0)\|\le Ka+\|f(x_0)\|$. Let $L=Ka+\|f(x_0)\|+1$ and $r=a/2$, so $r>0$ and $a-r=a/2$. Let $\varepsilon=a/(2L)$. Then $L\varepsilon=a-r$. For every $s\in\mathbb{R}$ the field $(t,y)\mapsto f(y)$ is independent of $t$, hence continuous in $t$, it is $K$-Lipschitz and bounded by $L$ on the closed ball of radius $a$, and $L\cdot\max(\varepsilon,\varepsilon)=a-r$. This is (1).
 

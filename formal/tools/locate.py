@@ -34,6 +34,10 @@ KEYWORDS = ("theorem", "lemma", "def", "abbrev", "instance", "structure", "class
 DECL = re.compile(
     r"^(?:@\[.*?\]\s*)*(?P<mods>(?:(?:private|public|protected|noncomputable|partial|unsafe|nonrec|scoped)\s+)*)"
     r"(?P<kw>" + "|".join(KEYWORDS) + r")\s+(?:\(priority\s*:=\s*[^)]*\)\s+)?(?P<name>[^\s:({\[⦃]+?)(?=\.\{|[\s:({\[⦃]|$)")
+# A line that ends after the keyword: in Mathlib's style a name that does not fit on the
+# same line stands on the next one.
+NAMELESS = re.compile(r"^(?:@\[.*?\]\s*)*(?:(?:private|public|protected|noncomputable|partial|unsafe|nonrec|scoped)\s+)*"
+                      r"(?:" + "|".join(KEYWORDS) + r")$")
 # A command that opens or closes a scope: `namespace N`, `section [N]` (possibly
 # `@[expose] public noncomputable meta section`), `end [N]`, or `mutual`, whose block
 # ends with a bare `end`. The name, if any, stops before a `--` comment.
@@ -71,6 +75,8 @@ def declarations(path):
             else:
                 stack += [("pub" if "public" in what else "sec", p) for p in parts]
             continue
+        if NAMELESS.match(s) and i + 1 < len(lines):
+            s += " " + lines[i + 1].strip()
         m = DECL.match(s)
         if not m or line[:1].isspace():
             continue

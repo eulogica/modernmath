@@ -14,7 +14,7 @@ Page~\ref{sec:gluing}, and proper maps on Page~\ref{sec:proper-maps}.
 
 \begin{definition}[Compactly coherent space]\label{def:compactly-coherent-space}
 \uses{def:topological-space, def:compact-space, def:coherent-topology, def:subspace}
-\source{\cite[Definition~43.8]{Willard1970}; \cite[p.~303]{Gale1950}}
+\origin{\cite[Definition~43.8]{Willard1970}; \cite[p.~303]{Gale1950}}
 A topological space $X$ is \emph{compactly coherent}, or a \emph{$k$-space}, if its topology is coherent with the set of the compact
 subsets of $X$, that is, if a set $U\subseteq X$ is open whenever $U\cap K$ is open in the subspace $K$ for every compact set
 $K\subseteq X$.
@@ -22,7 +22,7 @@ $K\subseteq X$.
 
 \begin{proposition}[Characterisations of compactly coherent spaces]\label{prop:compactly-coherent-criteria}
 \uses{def:compactly-coherent-space, def:compact-space, def:continuous-map, def:relative-continuity, def:subspace}
-\source{\cite[Lemma~43.10]{Willard1970};
+\origin{\cite[Lemma~43.10]{Willard1970};
   \cite[Theorem~3.3.18 and Corollary~3.3.19]{Engelking1989}}
 Let $X$ be a topological space. The following are equivalent:
 \begin{enumerate}
@@ -48,7 +48,7 @@ compact (Proposition~\ref{prop:compact-sets}), and $g$ is continuous as a map fr
 
 \begin{theorem}[Examples of compactly coherent spaces]\label{thm:compactly-coherent-examples}
 \uses{def:compactly-coherent-space, def:locally-compact-space, def:sequential-space, def:countability-axioms}
-\source{\cite[Theorem~43.9]{Willard1970}; \cite[pp.~303--304]{Gale1950};
+\origin{\cite[Theorem~43.9]{Willard1970}; \cite[pp.~303--304]{Gale1950};
   see also \cite[Theorem~3.3.20]{Engelking1989}}
 \begin{enumerate}
 \item Every weakly locally compact space is compactly coherent. In particular every compact space and every locally compact space is
@@ -67,14 +67,14 @@ has a neighbourhood in this set; compact spaces and locally compact spaces are w
 
 \begin{definition}[Compactly generated space]\label{def:compactly-generated-space}
 \uses{def:topological-space, def:compact-space, def:hausdorff-space, def:continuous-map}
-\source{\cite[Definitions~3.1 and~3.3]{EscardoLawsonSimpson2004}}
+\origin{\cite[Definitions~3.1 and~3.3]{EscardoLawsonSimpson2004}}
 A topological space $X$ is \emph{compactly generated} if a set $U\subseteq X$ is open whenever $g^{-1}(U)$ is open in $C$ for every compact
 Hausdorff space $C$ and every continuous map $g\colon C\to X$.
 \end{definition}
 
 \begin{proposition}[Compactly generated spaces]\label{prop:compactly-generated-criteria}
 \uses{def:compactly-generated-space, def:compactly-coherent-space, def:hausdorff-space, def:locally-compact-space, def:sequential-space, def:continuous-map}
-\source{see also \cite[Remark~4.4]{EscardoLawsonSimpson2004};
+\origin{see also \cite[Remark~4.4]{EscardoLawsonSimpson2004};
   \cite[Corollary~3.4]{EscardoLawsonSimpson2004}; \cite[p.~106]{EscardoLawsonSimpson2004}}
 Let $X$ be a topological space.
 \begin{enumerate}
@@ -109,7 +109,7 @@ sequential. By (1) the space $X$ is compactly generated.
 
 \begin{proposition}[Quotients and sums of compactly generated spaces]\label{prop:compactly-generated-quotients}
 \uses{def:compactly-generated-space, def:induced-coinduced, def:quotient-map, def:sum-topology}
-\source{\cite[Lemma~3.2]{EscardoLawsonSimpson2004}}
+\origin{\cite[Lemma~3.2]{EscardoLawsonSimpson2004}}
 \begin{enumerate}
 \item Let $X$ be a compactly generated space, $Y$ a topological space, and $f\colon X\to Y$ a map such that the topology of $Y$ is coinduced by $f$.
   Then $Y$ is compactly generated. In particular, if there is a quotient map $X\to Y$, then $Y$ is compactly generated.
@@ -130,7 +130,7 @@ $\mathrm{in}_i^{-1}(U)$ is open in $X_i$ for every $i$. So $U$ is open (Proposit
 
 \begin{theorem}[Proper maps and inverse images of compact sets]\label{thm:proper-maps-compact-sets}
 \uses{def:proper-map, def:compactly-coherent-space, def:hausdorff-space, def:compact-space, def:continuous-map, def:locally-compact-space, def:sequential-space}
-\source{\cite[Theorem~3.7.18]{Engelking1989};
+\origin{\cite[Theorem~3.7.18]{Engelking1989};
   \cite[Chapter~I, \S10, no.~3, Proposition~7]{Bourbaki1989}}
 Let $X$ be a topological space, $Y$ a compactly coherent Hausdorff space, for example a Hausdorff space that is locally compact or sequential, and
 $f\colon X\to Y$ a map. Then $f$ is proper if and only if it is continuous and $f^{-1}(K)$ is compact for every compact set $K\subseteq Y$.
@@ -148,14 +148,14 @@ examples are compactly coherent by Theorem~\ref{thm:compactly-coherent-examples}
 
 \begin{definition}[Compact coherentification]\label{def:compact-coherentification}
 \uses{def:topological-space, def:compact-space, def:subspace}
-\source{\cite[Section~3.3, pp.~154--155]{Engelking1989}}
+\origin{\cite[Section~3.3, pp.~154--155]{Engelking1989}}
 Let $X$ be a topological space. The sets $U\subseteq X$ such that $U\cap K$ is open in the subspace $K$ for every compact set $K\subseteq X$ are the open sets
 of a topology on the set $X$. The set $X$ with this topology is the \emph{compact coherentification}, or \emph{$k$-ification}, of $X$. We denote it by $kX$.
 \end{definition}
 
 \begin{proposition}[Properties of the compact coherentification]\label{prop:compact-coherentification}
 \uses{def:compact-coherentification, def:compactly-coherent-space, def:compact-space, def:finer-topology, def:hausdorff-space, def:continuous-map, def:relative-continuity, def:subspace}
-\source{\cite[Section~3.3, pp.~154--155]{Engelking1989}}
+\origin{\cite[Section~3.3, pp.~154--155]{Engelking1989}}
 Let $X$ and $Y$ be topological spaces.
 \begin{enumerate}
 \item The topology of $kX$ is finer than that of $X$. The spaces $X$ and $kX$ have the same compact subsets, and every compact set carries the same

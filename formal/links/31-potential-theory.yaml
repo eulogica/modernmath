@@ -1,0 +1,620 @@
+# Formalisations of statements of the area Potential theory (31-XX)
+# (see formal/README.md).
+
+def:harmonic-function:
+  - decl: [InnerProductSpace.instLaplacian, InnerProductSpace.HarmonicOnNhd]
+    match: definition
+    note: >-
+      For functions between real inner product spaces of finite dimension and
+      normed spaces. A function is harmonic at a point there if it is of class
+      C² at the point and its Laplacian is zero near the point, so on an open
+      set this is the definition of the page.
+    checked: 2026-12-25
+
+lem:laplacian-radial:
+  - decl: [TauCeti.harmonicOnNhd_comp_const_add_smul_iff, TauCeti.harmonicOnNhd_comp_linearIsometryEquiv_right_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The last claim of item (1), for the maps x + cy with c ≠ 0 and for
+      linear isometries. Items (2) and (3) are not there.
+    checked: 2026-12-25
+
+prop:harmonic-real-part:
+  - decl: [AnalyticAt.harmonicAt_re, AnalyticAt.harmonicAt_im, AnalyticAt.harmonicAt_log_norm]
+    match: same
+    note: >-
+      Item (1), at one point.
+    checked: 2026-12-25
+  - decl: [InnerProductSpace.HarmonicOnNhd.exists_analyticOnNhd_ball_re_eq, InnerProductSpace.HarmonicOnNhd.exists_analyticOnNhd_univ_re_eq]
+    match: partial
+    note: >-
+      Item (2) for discs and for the whole plane, without the uniqueness.
+    checked: 2026-12-25
+
+thm:mean-value-property:
+  - decl: [HarmonicContOnCl.circleAverage_eq]
+    match: partial
+    note: >-
+      Item (2) for circles in the plane, for functions with values in a Banach
+      space.
+    checked: 2026-12-25
+  - decl: [InnerProductSpace.HarmonicOnNhd.integral_toSphere_eq_of_continuousOn, InnerProductSpace.HarmonicOnNhd.setAverage_ball_eq, TauCeti.le_average_toSphere_of_laplacian_nonneg, TauCeti.le_setAverage_ball_of_laplacian_nonneg, TauCeti.integral_toSphere_le_integral_toSphere_of_laplacian_nonneg, TauCeti.mul_setIntegral_ball_le_mul_integral_toSphere_of_laplacian_nonneg]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are item (2), for spheres and for balls, the second one
+      for functions that are harmonic near the closed ball. The others are the
+      inequalities of item (3). The formula for the derivative in item (1) is
+      not there.
+    checked: 2026-12-25
+
+thm:mean-value-converse:
+  - decl: [TauCeti.harmonicOnNhd_iff_continuousOn_setAverage_ball_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The equivalence of (1) and (3). It is enough there that at each point
+      the equality holds for arbitrarily small radii. The condition with
+      spheres is not mentioned.
+    checked: 2026-12-25
+
+cor:harmonic-smooth:
+  - decl: [InnerProductSpace.HarmonicOnNhd.fderiv_apply, InnerProductSpace.HarmonicOnNhd.analyticOnNhd]
+    source: tauceti
+    match: same
+    note: >-
+      The first one says that the derivative in a given direction is harmonic,
+      and one repeats it for the derivatives of higher order. The second one
+      says that the function is real analytic, so it is infinitely
+      differentiable.
+    checked: 2026-12-25
+
+thm:harmonic-derivative-bounds:
+  - decl: [InnerProductSpace.HarmonicOnNhd.norm_iteratedFDeriv_le_of_norm_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The estimate with the greater constant 2^(n+1)nk/R in the place of nk/R,
+      for functions with values in a normed space of finite dimension.
+    checked: 2026-12-25
+
+thm:harmonic-analytic:
+  - decl: [HarmonicAt.analyticAt]
+    match: partial
+    note: >-
+      The first claim for functions on the plane.
+    checked: 2026-12-25
+  - decl: [InnerProductSpace.HarmonicOnNhd.analyticOnNhd]
+    source: tauceti
+    match: partial
+    note: >-
+      The first claim in all dimensions.
+    checked: 2026-12-25
+  - decl: [AnalyticOnNhd.eqOn_of_preconnected_of_eventuallyEq]
+    match: related
+    note: >-
+      The identity theorem for analytic functions, from which the second claim
+      follows.
+    checked: 2026-12-25
+
+thm:liouville-harmonic:
+  - decl: [InnerProductSpace.bounded_harmonic_on_complex_plane_is_constant]
+    match: partial
+    note: >-
+      For bounded functions on the plane.
+    checked: 2026-12-25
+  - decl: [InnerProductSpace.HarmonicOnNhd.exists_const_forall_eq_of_bounded]
+    source: tauceti
+    match: partial
+    note: >-
+      For functions that are bounded from above and from below, in all
+      dimensions.
+    checked: 2026-12-25
+
+thm:harnack-inequality:
+  - decl: [InnerProductSpace.HarmonicOnNhd.le_div_pow_mul_of_nonneg, InnerProductSpace.HarmonicOnNhd.le_three_pow_mul_of_nonneg, IsCompact.harnack_inequality]
+    source: tauceti
+    match: same
+    note: >-
+      Items (1), (2), and (3). In the first one the function is harmonic near
+      the closed ball, and the general case follows by taking smaller values
+      of r.
+    checked: 2026-12-25
+
+thm:harmonic-limits:
+  - decl: [TauCeti.harmonicOnNhd_of_tendstoLocallyUniformlyOn, TendstoLocallyUniformlyOn.iteratedFDeriv_of_harmonicOnNhd]
+    source: tauceti
+    match: general
+    note: >-
+      The two claims, for limits along filters and for functions with values
+      in a normed space of finite dimension.
+    checked: 2026-12-25
+
+thm:harnack-monotone:
+  - decl: [TauCeti.tendstoLocallyUniformlyOn_iSup_of_monotone, TauCeti.harmonicOnNhd_iSup_of_monotone, TauCeti.tendsto_atTop_of_monotone_of_not_bddAbove]
+    source: tauceti
+    match: general
+    note: >-
+      The convergence to a finite limit, the claim that the limit is harmonic,
+      and the convergence to infinity. The functions there may be indexed by
+      other ordered sets than the natural numbers.
+    checked: 2026-12-25
+
+thm:weyl-lemma:
+  - decl: [InnerProductSpace.HarmonicOnNhd.weaklyHarmonicOn, TauCeti.WeaklyHarmonicOn.exists_harmonicOnNhd_ae_eq, TauCeti.harmonicOnNhd_iff_weaklyHarmonicOn]
+    source: tauceti
+    match: general
+    note: >-
+      The two implications and the claim for continuous functions, for
+      functions with values in a normed space of finite dimension.
+    checked: 2026-12-25
+
+prop:kelvin-transform:
+  - decl: [TauCeti.laplacian_kelvinTransform, TauCeti.harmonicAt_kelvinTransform_iff]
+    source: tauceti
+    match: same
+    note: >-
+      The formula and the equivalence, at one point x ≠ 0.
+    checked: 2026-12-25
+
+def:poisson-kernel:
+  - decl: [TauCeti.ballPoissonKernel, TauCeti.ballPoissonIntegral]
+    source: tauceti
+    match: definition
+    note: >-
+      For the unit ball with centre 0, that is, z = 0 and R = 1.
+    checked: 2026-12-25
+  - decl: [poissonKernel]
+    match: related
+    note: >-
+      For discs in the plane. The kernel is 2πR times the one of the page,
+      because it is used with means over circles.
+    checked: 2026-12-25
+
+lem:poisson-kernel:
+  - decl: [TauCeti.ballPoissonKernel_pos_on_sphere, TauCeti.harmonicOnNhd_ballPoissonKernel_left, TauCeti.integral_ballPoissonKernel, TauCeti.ballPoissonKernel_le_of_dist_le_half_of_le_dist]
+    source: tauceti
+    match: partial
+    note: >-
+      For the unit ball: the two claims of item (1), item (2), and a bound for
+      the kernel from which item (3) follows.
+    checked: 2026-12-25
+
+thm:poisson-integral:
+  - decl: [TauCeti.harmonicOnNhd_ballPoissonIntegral, TauCeti.tendsto_ballPoissonIntegral, TauCeti.exists_harmonicOnNhd_ball_continuousOn_closedBall_eqOn_sphere]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is that the Poisson integral is harmonic in the unit ball.
+      The second one is item (2) for functions that are continuous on the
+      whole unit sphere. The third one is the existence of the solution on
+      every ball. Its uniqueness is not part of it.
+    checked: 2026-12-25
+
+cor:poisson-representation:
+  - decl: [InnerProductSpace.HarmonicContOnCl.circleAverage_poissonKernel_smul]
+    match: partial
+    note: >-
+      For discs in the plane.
+    checked: 2026-12-25
+  - decl: [TauCeti.eqOn_ballPoissonIntegral_of_harmonicOnNhd]
+    source: tauceti
+    match: partial
+    note: >-
+      For the unit ball, in all dimensions n ≥ 1.
+    checked: 2026-12-25
+
+thm:mean-value-small-radii:
+  - decl: [TauCeti.harmonicOnNhd_of_setAverage_ball_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      For means over balls. The case of spheres is not there.
+    checked: 2026-12-25
+
+prop:schwarz-reflection:
+  - decl: [TauCeti.harmonicOnNhd_ite_neg_comp_hyperplaneReflection]
+    source: tauceti
+    match: general
+    note: >-
+      For the reflection in any affine hyperplane.
+    checked: 2026-12-25
+
+thm:harnack-sharp:
+  - decl: [InnerProductSpace.HarmonicOnNhd.le_add_div_mul_div_sub_pow_mul_of_nonneg, InnerProductSpace.HarmonicOnNhd.sub_div_mul_div_add_pow_mul_le_of_nonneg, TauCeti.exists_harmonicOnNhd_ball_eq_add_div_sub_pow_mul]
+    source: tauceti
+    match: same
+    note: >-
+      The two inequalities, and a positive harmonic function whose values at
+      two points at distance at most r from the centre have the quotient ((R +
+      r)/(R − r))ⁿ. This number is the quotient of the two constants, so
+      neither of them can be improved.
+    checked: 2026-12-25
+
+thm:removable-singularity:
+  - decl: [TauCeti.harmonicOnNhd_update_limUnder_of_isBoundedUnder]
+    source: tauceti
+    match: partial
+    note: >-
+      For functions that are bounded near the point.
+    checked: 2026-12-25
+
+def:poisson-kernel-half-space:
+  - decl: [TauCeti.halfSpacePoissonKernel, TauCeti.halfSpacePoissonIntegral]
+    source: tauceti
+    match: definition
+    note: >-
+      For the half-space of the points x with ⟨v, x⟩ > 0, where v is a unit
+      vector.
+    checked: 2026-12-25
+
+lem:poisson-kernel-half-space:
+  - decl: [TauCeti.halfSpacePoissonKernel_pos, TauCeti.harmonicOnNhd_halfSpacePoissonKernel_left, TauCeti.integral_halfSpacePoissonKernel]
+    source: tauceti
+    match: partial
+    note: >-
+      Items (1) and (2).
+    checked: 2026-12-25
+
+thm:poisson-half-space:
+  - decl: [TauCeti.harmonicOnNhd_halfSpacePoissonIntegral, TauCeti.halfSpacePoissonIntegral_mono, TauCeti.halfSpacePoissonIntegral_const, TauCeti.tendsto_halfSpacePoissonIntegral, TauCeti.exists_harmonicOnNhd_continuousOn_halfSpace_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is that u is harmonic, and the next two give the bounds
+      for u. The fourth one is item (2), and the last one is the existence in
+      item (3). The uniqueness is not part of it.
+    checked: 2026-12-25
+
+def:newtonian-kernel:
+  - decl: [TauCeti.newtonianKernel, TauCeti.planarNewtonianKernel]
+    source: tauceti
+    match: definition
+    note: >-
+      The first one is the kernel for n ≠ 2, and the second one is the kernel
+      of the plane, as a function on ℂ.
+    checked: 2026-12-25
+
+lem:newtonian-kernel:
+  - decl: [TauCeti.harmonicOnNhd_newtonianKernel, TauCeti.fderiv_newtonianKernel, TauCeti.integral_fderiv_newtonianKernel_sub_sphere_normal, TauCeti.locallyIntegrable_newtonianKernel, TauCeti.locallyIntegrable_fderiv_newtonianKernel, TauCeti.hasWeakFDerivOn_newtonianKernel]
+    source: tauceti
+    match: partial
+    note: >-
+      For n ≠ 2: the two claims of item (1), item (2), and the three claims of
+      item (3).
+    checked: 2026-12-25
+  - decl: [TauCeti.harmonicOnNhd_planarNewtonianKernel, TauCeti.fderiv_planarNewtonianKernel, TauCeti.integral_fderiv_planarNewtonianKernel_sub_circle_normal, TauCeti.locallyIntegrable_planarNewtonianKernel, TauCeti.locallyIntegrable_fderiv_planarNewtonianKernel, TauCeti.hasWeakFDerivOn_planarNewtonianKernel]
+    source: tauceti
+    match: partial
+    note: >-
+      The same claims for n = 2.
+    checked: 2026-12-25
+
+thm:fundamental-solution:
+  - decl: [TauCeti.integral_laplacian_mul_newtonianKernel_sub, TauCeti.integral_laplacian_mul_planarNewtonianKernel_sub]
+    source: tauceti
+    match: same
+    note: >-
+      The first one is the claim for n ≠ 2, and the second one is the claim
+      for n = 2.
+    checked: 2026-12-25
+
+thm:newtonian-potential:
+  - decl: [TauCeti.integral_laplacian_mul_newtonianKernel_convolution, TauCeti.hasWeakFDerivOn_newtonianKernel_convolution, TauCeti.contDiff_newtonianKernel_convolution, TauCeti.laplacian_newtonianKernel_convolution, TauCeti.harmonicOnNhd_newtonianKernel_convolution]
+    source: tauceti
+    match: partial
+    note: >-
+      For n ≠ 2. The first two are item (1). The next two are item (3) for
+      functions f of class C², where the potential is only said to have as
+      many derivatives as f. The last one is item (4) for f of class C² and
+      the complement of its support. Item (2) is not there.
+    checked: 2026-12-25
+  - decl: [TauCeti.contDiff_planarNewtonianKernel_convolution, TauCeti.laplacian_planarNewtonianKernel_convolution, TauCeti.harmonicOnNhd_planarNewtonianKernel_convolution]
+    source: tauceti
+    match: partial
+    note: >-
+      Items (3) and (4) for n = 2, in the same form.
+    checked: 2026-12-25
+
+prop:newtonian-potential-infinity:
+  - decl: [TauCeti.norm_newtonianKernel_convolution_le, TauCeti.tendsto_newtonianKernel_convolution_cocompact, TauCeti.eq_newtonianKernel_convolution_of_laplacian_eq_neg]
+    source: tauceti
+    match: partial
+    note: >-
+      The estimate and the limit in item (1), and item (3) for n ≥ 3 and
+      functions f of class C².
+    checked: 2026-12-25
+  - decl: [TauCeti.tendsto_planarNewtonianKernel_convolution_sub_cocompact, TauCeti.eq_planarNewtonianKernel_convolution_of_laplacian_eq_neg]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2), and item (3) for n = 2 and functions f of class C².
+    checked: 2026-12-25
+
+prop:potential-sphere-ball:
+  - decl: [TauCeti.integral_toSphere_newtonianKernel_sub_smul_of_lt_norm, TauCeti.integral_toSphere_newtonianKernel_sub_smul_of_norm_lt, TauCeti.setIntegral_ball_newtonianKernel_sub_of_le_norm_sub, TauCeti.setIntegral_ball_newtonianKernel_sub_of_norm_sub_le]
+    source: tauceti
+    match: partial
+    note: >-
+      For n ≠ 2. The first two are item (1) for points outside and inside the
+      sphere, with centre 0, and the points on the sphere are left out. The
+      others are item (2).
+    checked: 2026-12-25
+  - decl: [TauCeti.circleAverage_planarNewtonianKernel_sub_of_abs_le_norm_sub, TauCeti.circleAverage_planarNewtonianKernel_sub_of_norm_sub_le_abs, TauCeti.setIntegral_ball_planarNewtonianKernel_sub_of_le_norm_sub, TauCeti.setIntegral_ball_planarNewtonianKernel_sub_of_norm_sub_le]
+    source: tauceti
+    match: partial
+    note: >-
+      Items (1) and (2) for n = 2.
+    checked: 2026-12-25
+
+thm:poisson-weak-solutions:
+  - decl: [TauCeti.PDE.IsWeakSolutionDirichlet.exists_harmonicOnNhd_value_ae_eq_of_memLp]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) for n ≠ 2, for the weak solution of the Dirichlet problem in
+      H¹₀(Ω) with f in L².
+    checked: 2026-12-25
+
+prop:green-function-properties:
+  - decl: [TauCeti.ballGreenKernel_pos, TauCeti.ballGreenKernel_le_newtonianKernel_sub, TauCeti.ballGreenKernel_comm, TauCeti.integral_laplacian_mul_ballGreenKernel]
+    source: tauceti
+    match: partial
+    note: >-
+      For the unit ball: item (2) for n ≠ 2, the last claim of item (3), item
+      (4), and item (5) for n ≠ 2. Green functions of other open sets than
+      balls and half-spaces are not treated there.
+    checked: 2026-12-25
+  - decl: [TauCeti.planarGreenKernel_pos, TauCeti.planarGreenKernel_comm]
+    source: tauceti
+    match: partial
+    note: >-
+      Items (2) and (4) for the unit disc.
+    checked: 2026-12-25
+
+thm:green-function-solution:
+  - decl: [TauCeti.PDE.IsWeakSolutionDirichlet.value_ae_eq_setIntegral_ballGreenKernel_mul, TauCeti.PDE.IsWeakSolutionDirichlet.value_ae_eq_setIntegral_planarGreenKernel_mul]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2) for the unit ball, for n ≠ 2 and for n = 2.
+    checked: 2026-12-25
+
+thm:green-function-ball:
+  - decl: [TauCeti.ballGreenKernel, TauCeti.harmonicOnNhd_ballGreenKernel, TauCeti.ballGreenKernel_eq_zero_of_norm_eq_one_right, TauCeti.fderiv_ballGreenKernel_normal]
+    source: tauceti
+    match: partial
+    note: >-
+      For the unit ball and n ≠ 2: the formula, as a definition, two
+      properties that characterise the Green function, and the derivative in
+      the direction of the normal.
+    checked: 2026-12-25
+  - decl: [TauCeti.planarGreenKernelDisk, TauCeti.harmonicAt_planarGreenKernelDisk, TauCeti.planarGreenKernelDisk_eq_zero_of_norm_sub_eq, TauCeti.fderiv_planarGreenKernelDisk_normal]
+    source: tauceti
+    match: partial
+    note: >-
+      The same for all discs in the plane.
+    checked: 2026-12-25
+
+cor:green-representation-ball:
+  - decl: [TauCeti.laplacian_integral_ballGreenKernel_mul, TauCeti.continuousOn_integral_ballGreenKernel_mul, TauCeti.integral_ballGreenKernel_mul_eq_zero_of_norm_eq_one]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) for the unit ball with n ≠ 2, for g = 0 and functions f of
+      class C² whose support is a compact subset of the ball: the equation,
+      the continuity, and the boundary values. The uniqueness is not part of
+      it.
+    checked: 2026-12-25
+
+ex:torsion-function-ball:
+  - decl: [TauCeti.PDE.laplacian_ballTorsionFunction, TauCeti.PDE.ballTorsionFunction_eq_zero_of_mem_sphere, TauCeti.ae_setIntegral_ballGreenKernel_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      For the unit ball: the equation, the boundary values, and for n ≠ 2 the
+      integral of the Green function, for almost all x.
+    checked: 2026-12-25
+
+thm:green-function-half-space:
+  - decl: [TauCeti.halfSpaceGreenKernel, TauCeti.harmonicOnNhd_halfSpaceGreenKernel, TauCeti.halfSpaceGreenKernel_pos, TauCeti.halfSpaceGreenKernel_eq_zero_of_inner_eq_zero_right, TauCeti.halfSpaceGreenKernel_comm, TauCeti.fderiv_halfSpaceGreenKernel_normal]
+    source: tauceti
+    match: partial
+    note: >-
+      The function and the claims of item (1) for n ≠ 2. Item (2) is not
+      there.
+    checked: 2026-12-25
+  - decl: [TauCeti.planarGreenKernelHalfPlane, TauCeti.harmonicOnNhd_planarGreenKernelHalfPlane, TauCeti.planarGreenKernelHalfPlane_pos, TauCeti.planarGreenKernelHalfPlane_comm, TauCeti.fderiv_planarGreenKernelHalfPlane_normal]
+    source: tauceti
+    match: partial
+    note: >-
+      The same for n = 2, without the claim that the function is 0 on the
+      boundary.
+    checked: 2026-12-25
+
+def:subharmonic-function:
+  - decl: [TauCeti.SubharmonicOn]
+    source: tauceti
+    match: definition
+    note: >-
+      For functions on an inner product space of finite dimension.
+    checked: 2026-12-25
+
+prop:subharmonic-characterisations:
+  - decl: [TauCeti.SubharmonicOn.le_of_le_frontier]
+    source: tauceti
+    match: partial
+    note: >-
+      The implication from (1) to (3). Means over spheres are not mentioned.
+    checked: 2026-12-25
+
+prop:subharmonic-properties:
+  - decl: [TauCeti.SubharmonicOn.sup, TauCeti.SubharmonicOn.const_smul, ContDiffOn.subharmonicOn_of_laplacian_nonneg, InnerProductSpace.HarmonicOnNhd.subharmonicOn, ConvexOn.subharmonicOn]
+    source: tauceti
+    match: partial
+    note: >-
+      The claims of item (1) on the maximum and on multiples, one implication
+      of item (2), one implication of item (3), and item (5). The harmonic
+      lifting of item (4) appears only in the proof that the Perron solution
+      is harmonic.
+    checked: 2026-12-25
+
+thm:subharmonic-maximum-principle:
+  - decl: [TauCeti.SubharmonicOn.le_of_forall_frontier_eventually_le, TauCeti.SubharmonicOn.le_of_le_frontier_of_isBoundedUnder]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is item (1), for the difference of a subharmonic and a
+      superharmonic function. The second one is item (2), for functions that
+      are continuous up to the boundary outside the exceptional point. Item
+      (3) is not there.
+    checked: 2026-12-25
+
+def:perron-solution:
+  - decl: [TauCeti.perronFamily, TauCeti.perronSolution]
+    source: tauceti
+    match: definition
+    note: >-
+      The same definitions, for all functions g.
+    checked: 2026-12-25
+
+thm:perron-solution-harmonic:
+  - decl: [TauCeti.harmonicOnNhd_perronSolution]
+    source: tauceti
+    match: general
+    note: >-
+      It is enough there that g is bounded from above and that the Perron
+      family is not empty.
+    checked: 2026-12-25
+
+prop:perron-solution-properties:
+  - decl: [TauCeti.eqOn_closure_perronSolution_of_continuousOn, TauCeti.perronSolution_mono, TauCeti.abs_perronSolution_sub_perronSolution_le]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1), and the first and the last claim of item (2).
+    checked: 2026-12-25
+
+def:barrier:
+  - decl: [TauCeti.IsBarrier, TauCeti.IsWeakBarrier]
+    source: tauceti
+    match: definition
+    note: >-
+      The same definitions.
+    checked: 2026-12-25
+
+thm:perron-boundary-values:
+  - decl: [TauCeti.tendsto_perronSolution_of_isBarrier]
+    source: tauceti
+    match: same
+    note: >-
+      The limit there is taken in the closure of Ω.
+    checked: 2026-12-25
+
+thm:dirichlet-problem-barriers:
+  - decl: [TauCeti.forall_mem_frontier_exists_isBarrier_iff, TauCeti.eqOn_closure_perronSolution_of_continuousOn]
+    source: tauceti
+    match: same
+    note: >-
+      The equivalence, and the last claim.
+    checked: 2026-12-25
+
+cor:poisson-dirichlet-problem:
+  - decl: [TauCeti.PDE.exists_contDiffOn_laplacian_eq_continuousOn_closure_eqOn_frontier]
+    source: tauceti
+    match: partial
+    note: >-
+      The existence of a solution, for bounded functions f that are Hölder
+      continuous near every point, which includes the functions of class C¹.
+      The Green function is not mentioned.
+    checked: 2026-12-25
+
+prop:barrier-local:
+  - decl: [TauCeti.exists_isBarrier_iff_of_inter_eq, TauCeti.IsBarrier.exists_isBarrier_of_inter]
+    source: tauceti
+    match: general
+    note: >-
+      The first one compares any two open sets that are equal near the point.
+    checked: 2026-12-25
+
+thm:weak-barriers:
+  - decl: [TauCeti.exists_isBarrier_of_forall_isWeakBarrier, TauCeti.exists_harmonicOnNhd_continuousOn_closure_eqOn_frontier_of_isWeakBarrier]
+    source: tauceti
+    match: same
+    note: >-
+      The two claims.
+    checked: 2026-12-25
+
+prop:exterior-ball-barrier:
+  - decl: [TauCeti.isBarrier_newtonianKernel_sub, TauCeti.isBarrier_log_norm_sub, TauCeti.isBarrier_norm_sub_of_finrank_eq_one]
+    source: tauceti
+    match: partial
+    note: >-
+      The barrier for a ball with n ≠ 2 and with n = 2, and the case n = 1.
+      Convex sets are not mentioned.
+    checked: 2026-12-25
+
+thm:exterior-cone-barrier:
+  - decl: [TauCeti.exists_isBarrier_of_exterior_cone]
+    source: tauceti
+    match: same
+    note: >-
+      The number c stands for cos α.
+    checked: 2026-12-25
+  - decl: [TauCeti.isBarrier_norm_sub_rpow_mul_sub_exp]
+    source: tauceti
+    match: related
+    note: >-
+      An explicit barrier for an exterior cone.
+    checked: 2026-12-25
+
+cor:lipschitz-dirichlet-problem:
+  - decl: [Set.IsLipschitzDomain.exists_isBarrier, Set.IsLipschitzDomain.exists_harmonicOnNhd_continuousOn_closure_eqOn_frontier]
+    source: tauceti
+    match: same
+    note: >-
+      The barriers, and the existence of the solution. The uniqueness is part
+      of the theorem on barriers.
+    checked: 2026-12-25
+
+thm:plane-dirichlet-problem:
+  - decl: [TauCeti.exists_harmonicOnNhd_continuousOn_closure_eqOn_frontier_of_isPreconnected]
+    source: tauceti
+    match: partial
+    note: >-
+      The hypothesis there is that every boundary point lies in a bounded
+      connected set with at least two points outside Ω. For the unbounded
+      component of the complement one needs in addition that it contains such
+      a set.
+    checked: 2026-12-25
+  - decl: [TauCeti.exists_isBarrier_of_isPreconnected]
+    source: tauceti
+    match: related
+    note: >-
+      A barrier at one boundary point with this property.
+    checked: 2026-12-25
+
+prop:isolated-boundary-point:
+  - decl: [TauCeti.not_isBarrier_of_mem_nhdsNE, TauCeti.exists_continuousOn_frontier_not_exists_harmonicOnNhd_eqOn_frontier]
+    source: tauceti
+    match: same
+    note: >-
+      The two claims. The second one gives a function g without naming it.
+    checked: 2026-12-25
+
+ex:lebesgue-spine:
+  - decl: [TauCeti.lebesgueSpinePotential, TauCeti.lebesgueSpineDomain, TauCeti.zero_mem_frontier_lebesgueSpineDomain, TauCeti.not_isBarrier_lebesgueSpineDomain, TauCeti.not_exists_harmonicOnNhd_lebesgueSpineDomain_eq_norm]
+    source: tauceti
+    match: partial
+    note: >-
+      The function V, the set Ω, and the claims that 0 is a boundary point and
+      that there is no barrier at 0. The boundary values without a solution
+      there are |x|.
+    checked: 2026-12-25
+  - decl: [TauCeti.exists_mem_lebesgueSpineDomain_mul_norm_le_inner]
+    source: tauceti
+    match: related
+    note: >-
+      The set Ω contains points of every cone with vertex 0 near 0.
+    checked: 2026-12-25

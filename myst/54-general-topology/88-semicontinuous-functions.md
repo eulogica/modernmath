@@ -229,13 +229,19 @@ stated that a sum of upper semicontinuous functions is upper semicontinuous, tha
 attains its greatest value on a domain, and that the sets on which it is at least a given number
 are closed (§8, p. 8 of {cite}`Baire1899`). The historical note of Bourbaki's book says that he
 was the first to study these functions (Historical Note to Chapter IV, p. 416 of
-{cite}`Bourbaki1989`). Fort proved in 1955 that a semicontinuous real-valued function on a
-topological space is continuous at all points of the intersection of some sequence of dense open
-sets. Baire had proved this for functions on the real line (Problem 1.7.14(b) of
-{cite}`Engelking1989`).
+{cite}`Bourbaki1989`). Engelking credits Fort, in a paper of 1955, with the theorem that a
+semicontinuous real-valued function on a topological space is continuous at all points of the
+intersection of some sequence of dense open sets. Baire had proved this for functions on the real
+line (Problem 1.7.14(b) of {cite}`Engelking1989`). Fort calls the theorem well known and derives it
+from a more general one. The paper deduces from it that the pointwise limit of a sequence of
+continuous maps from a topological space to a metric space is also continuous at all points of such
+an intersection (§3, Theorems 1 and 2, p. 278 of {cite}`Fort1955`).
 
 The page follows Bourbaki (Chapter IV, §6 of {cite}`Bourbaki1989`), who considers functions with
 values in $[-\infty,\infty]$ and extends the results to linearly ordered sets in an exercise.
+For such functions {prf:ref}`thm-semicontinuous-countable-subfamily` is in an appendix of the
+French edition, which also shows that its conclusion holds only for hereditarily Lindelöf spaces
+(Chapter IX, Appendix 1, Proposition 3, pp. TG IX.76–77 of {cite}`Bourbaki1974`).
 Engelking attributes {prf:ref}`thm-semicontinuous-continuous-suprema`(1) to Bourbaki. For
 metrizable spaces $X$ part (2) is a proposition of Bourbaki (Chapter IX, §2, no. 7, Proposition 11
 of {cite}`Bourbaki1989b`). A related theorem of Tong and Katětov characterises the normal spaces

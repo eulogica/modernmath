@@ -9,7 +9,7 @@ Topological spaces that have a complete metric are studied on the page about Pol
 
 \begin{definition}[Cauchy sequence, complete space]\label{def:cauchy-sequence}
 \uses{def:metric-topology, def:filter-convergence, def:subspace, prop:induced-pseudometric}
-\source{\cite[Section~4.3]{Engelking1989}; \cite[no.~37]{Frechet1906};
+\origin{\cite[Section~4.3]{Engelking1989}; \cite[no.~37]{Frechet1906};
   \cite[p.~315]{Hausdorff1914}}
 Let $X$ be a pseudometric space. A sequence $(x_n)$ in $X$ is a \emph{Cauchy sequence} if for every $\varepsilon>0$ there is $N\in\mathbb{N}$ with $d(x_m,x_n)<\varepsilon$ for all $m,n\ge N$. The space $X$ is \emph{complete} if every Cauchy
 sequence in $X$ converges. A set $A\subseteq X$ is \emph{complete} if the subspace $A$ is complete.
@@ -51,7 +51,7 @@ $d(f(x_m),f(x_n))<\varepsilon$ for all $m,n\ge N$.
 
 \begin{theorem}[Criteria for completeness]\label{thm:complete-criteria}
 \uses{def:cauchy-sequence, def:bounded-set, def:filter-convergence}
-\source{\cite[Chapter~6, Theorem~24, with the footnote to Theorem~23]{Kelley1975}}
+\origin{\cite[Chapter~6, Theorem~24, with the footnote to Theorem~23]{Kelley1975}}
 For a pseudometric space $X$ the following are equivalent:
 \begin{enumerate}
 \item[(a)] $X$ is complete;
@@ -75,7 +75,7 @@ $(x_n)$ converges to $x$.
 
 \begin{theorem}[Cantor's intersection theorem]\label{thm:cantor-intersection}
 \uses{def:cauchy-sequence, def:bounded-set}
-\source{\cite[Theorem~4.3.9]{Engelking1989}; \cite[Theorem~4.3.10]{Engelking1989};
+\origin{\cite[Theorem~4.3.9]{Engelking1989}; \cite[Theorem~4.3.10]{Engelking1989};
   \cite[Chapter~6, Theorems~23 and~24]{Kelley1975}; \cite[Theorem~I, p.~318]{Hausdorff1914}}
 For a pseudometric space $X$ the following are equivalent:
 \begin{enumerate}
@@ -101,7 +101,7 @@ If $x$ and $y$ lie in such an intersection, then $d(x,y)<\varepsilon$ for every 
 
 \begin{proposition}[Complete subspaces and products]\label{prop:complete-subspaces}
 \uses{def:cauchy-sequence, prop:finite-product-metric}
-\source{\cite[Theorem~4.3.11]{Engelking1989}}
+\origin{\cite[Theorem~4.3.11]{Engelking1989}}
 Let $X$ be a pseudometric space.
 \begin{enumerate}
 \item If $X$ is complete, every closed subset of $X$ is complete.
@@ -127,7 +127,7 @@ sequence in the product. It converges, and so does $(y_n)$.
 
 \begin{proposition}[Spaces with compact balls are complete]\label{prop:compact-balls-complete}
 \uses{def:cauchy-sequence, def:metric-topology, def:compact-space, def:proper-metric-space}
-\source{\cite[Theorem~4.3.28]{Engelking1989}}
+\origin{\cite[Theorem~4.3.28]{Engelking1989}}
 Let $X$ be a pseudometric space. If there is $r>0$ such that the closed ball $B[x,r]$ is compact for every $x\in X$, then $X$ is complete. In particular proper spaces and compact pseudometric spaces are complete.
 \end{proposition}
 
@@ -139,7 +139,7 @@ converges by Proposition~\ref{prop:cauchy-sequences}(2). Compact pseudometric sp
 
 \begin{example}\label{ex:complete-metric-spaces}
 \uses{def:cauchy-sequence, prop:complete-subspaces, prop:compact-balls-complete, thm:heine-borel, ex:metric-spaces}
-\source{\cite[Examples~4.3.7]{Engelking1989}}
+\origin{\cite[Examples~4.3.7]{Engelking1989}}
 \begin{enumerate}
 \item The spaces $\mathbb{R}^n$ with the Euclidean metric are proper (Theorem~\ref{thm:heine-borel}), so they are complete.
 \item The subspaces $\mathbb{Q}$ and $(0,1)$ of $\mathbb{R}$ are not closed, so they are not complete. As $(0,1)$ is homeomorphic to $\mathbb{R}$, completeness is not a property of the topology.

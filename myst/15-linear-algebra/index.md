@@ -1,30 +1,39 @@
 ---
-description: "Linear algebra: linear independence, bases, and the dimension of vector spaces, finite or infinite, with the rank–nullity theorem."
+description: "Linear algebra: bases and dimension, determinants, eigenvalues, the Jordan–Chevalley decomposition, bilinear forms, and quadratic forms with Sylvester's law of inertia."
 ---
 
 (sec-about-linear-algebra)=
 # Linear and multilinear algebra; matrix theory
 
 This area of [ModernMath](#sec-modernmath) is the area 15-XX of MSC2020, the Mathematics Subject
-Classification. Its pages treat vector spaces over a field and the linear maps between them.
-Permanent tags assigned in this area begin with P.
+Classification. Its pages treat vector spaces over a field, the linear maps between them,
+matrices, and bilinear and quadratic forms. Permanent tags assigned in this area begin with P.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on the
 [front page](#sec-modernmath) shows these groups, and the [tree of
 ModernMath](https://modernmath.com/msc/15-XX/) shows the area with its sub-areas and subjects.
 *15Axx Basic linear algebra* treats [linear independence, bases, the dimension of a vector space,
-and the rank–nullity theorem](#sec-bases-and-dimension).
+and the rank–nullity theorem](#sec-bases-and-dimension); [determinants over commutative
+rings](#sec-determinants); [eigenvalues, the characteristic polynomial, and the minimal
+polynomial](#sec-eigenvalues); [diagonalisable and semisimple endomorphisms and the
+Jordan–Chevalley decomposition](#sec-diagonalisation); [bilinear forms](#sec-bilinear-forms); and
+[quadratic forms, with Sylvester's law of inertia](#sec-quadratic-forms).
 
 Vector spaces may have infinite dimension, and the area uses Zorn's lemma, on the page on
 [ordinals](#sec-ordinals), and the arithmetic of [infinite cardinals](#sec-cardinal-arithmetic).
 The linearly independent subsets of a set of vectors are the independent sets of a
 [matroid](#sec-matroids). Vector spaces with a norm, and bases with infinite sums, are in the area
 [Functional analysis](#sec-about-functional-analysis), with [normed spaces](#sec-normed-spaces)
-and [Schauder bases](#sec-schauder-bases).
+and [Schauder bases](#sec-schauder-bases). The [spectral theorem](#sec-hilbert-space-operators) for
+symmetric operators on a finite-dimensional inner product space is in the area Operator theory.
 
 **Conventions.** Vector spaces are over an arbitrary field, usually written $K$, which is
 commutative. A basis is a set of vectors, not a sequence, and the dimension of a vector space is a
-cardinal.
+cardinal. On the pages that use matrices, a finite basis is a sequence $b_1,\dots,b_n$.
+Determinants, characteristic polynomials, and bilinear and quadratic forms are defined over a
+commutative ring $R$ with unit element; the pages say where a field is needed. An endomorphism is a
+linear map from a space or a module to itself, and the columns of the matrix of a linear map consist
+of the coordinates of the images of the basis elements.
 
 ```{toctree}
 :maxdepth: 1
@@ -40,9 +49,19 @@ and dimension in Grassmann's *Ausdehnungslehre* of 1844 and 1862, and the first 
 definition of a vector space in Peano's book of 1888 (pp. 244–248 of {cite}`Dorier1995`). Hamel
 used in 1905 a basis of the real numbers over the rational numbers {cite:p}`Hamel1905`, and Löwig
 proved in 1934 that all bases of a vector space have the same cardinality when they are infinite
-{cite:p}`Loewig1934Dimension`. The histories of the pages give the details.
+{cite:p}`Loewig1934Dimension`.
 
-The pages follow the books of Lang {cite:p}`Lang2002` and Axler {cite:p}`Axler2015`.
+Determinants are older than matrices. Leibniz, Cramer, Vandermonde, and Laplace used them for
+systems of linear equations (pp. 6–33 of {cite}`Muir1906`). The theorem on products was found by
+Binet and by Cauchy in 1812, and Cauchy, in Muir's judgement, gave a satisfactory proof (p. 109 of {cite}`Muir1906`). The
+word *matrix* was introduced into this theory by Sylvester in 1850 (pp. 51–52 of {cite}`Muir1911`),
+and Cayley gave a theory of matrices in 1858 {cite:p}`Cayley1858`. The law of inertia for quadratic
+forms was published by Sylvester in 1852 and 1853 (Section 1.2 of {cite}`GhysRanicki2016`). The
+histories of the pages give the details.
+
+The pages follow the books of Lang {cite:p}`Lang2002` and Axler {cite:p}`Axler2015, Axler2024`, and
+for bilinear and quadratic forms the book of Elman, Karpenko, and Merkurjev
+{cite:p}`ElmanKarpenkoMerkurjev2008`.
 
 % formalisation-note
 

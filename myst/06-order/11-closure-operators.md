@@ -3,7 +3,7 @@
 
 A closure operator on a partially ordered set is a monotone map that sends every element upwards and does not move an element it has already produced. The elements left fixed are exactly the values of the operator. Every Galois connection determines such an operator by composing the upper adjoint after the lower adjoint.
 
-For example, let $B$ be a subset of a set $X$. On the set of the subsets of $X$, ordered by inclusion, the map $A\mapsto A\cup B$ is a closure operator. The elements that it leaves fixed are the subsets of $X$ that contain $B$.
+For example, let $B$ be a subset of a set $X$. On the set of the subsets of $X$, ordered by inclusion, the map $A\mapsto A\cup B$ is a closure operator. The elements that it leaves fixed are the subsets of $X$ that contain $B$. Another example comes from an algebra $A$ ({prf:ref}`def-algebra`): the map that sends a subset $E$ of $A\times A$ to the least congruence of $A$ that contains $E$ ({prf:ref}`prop-congruence-lattice`(1)) is a closure operator, and the elements that it leaves fixed are the congruences of $A$.
 
 This page contains the following statements.
 

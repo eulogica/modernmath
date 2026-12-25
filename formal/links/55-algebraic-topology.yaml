@@ -1007,3 +1007,58 @@ thm:homology-aspherical-spaces:
       The first two declarations are part (1), where the coefficients in homology are the ring. The
       others are part (2), with the space constructed by Milnor, and its fundamental group.
     checked: 2026-12-25
+
+thm:hurewicz:
+  - decl: [HomotopyGroup.hurewiczAddEquiv, HomotopyGroup.bijective_hurewicz, HomotopyGroup.bijective_hurewiczIntHom_of_simplyConnectedSpace]
+    source: tauceti
+    match: partial
+    note: >-
+      The isomorphism of the n-th homotopy group with the n-th homology group for n at least two, for
+      a space whose homotopy groups in smaller degrees are trivial at the base point. The homotopy
+      group is defined with maps of cubes. The criterion for the extension of a map of a sphere to a
+      ball is not stated.
+    checked: 2026-12-25
+
+def:bounded-cohomology-space:
+  - decl: [SSet.chainL1Norm, SSet.homologyL1Seminorm]
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1) for a space without a subspace. The norm and the seminorm are defined for the chains of
+      a simplicial set with coefficients in a normed group, and they are applied to the singular
+      simplicial set of the space.
+    checked: 2026-12-25
+
+prop:bounded-cohomology-spaces-functoriality:
+  - decl: SSet.homologyL1Seminorm_homologyMap_le
+    source: tauceti
+    match: partial
+    note: >-
+      The assertion of part (1) that the map induced in homology does not increase the seminorm, for
+      maps of simplicial sets.
+    checked: 2026-12-25
+
+def:simplicial-set:
+  - decl: [SSet, SSet.stdSimplex, SSet.boundary, SSet.horn, SSet.KanComplex, SSet.KanComplex.hornFilling, SSet.Homotopy, TopCat.toSSet, SSet.toTop]
+    match: definition
+    note: >-
+      Simplicial sets are functors on the opposite of the category of finite ordinals and monotone maps.
+      A Kan complex is defined as a fibrant object, where the fibrations are given by the lifting
+      property for the inclusions of horns, and the sixth declaration is the extension of a map
+      from a horn. The realisation is defined as a left Kan extension of the functor of the
+      topological simplices.
+    checked: 2026-12-25
+
+prop:singular-simplicial-set:
+  - decl: sSetTopAdj
+    match: partial
+    note: >-
+      The bijection of part (2), as an adjunction of the realisation and the singular simplicial set.
+    checked: 2026-12-25
+  - decl: [TopCat.kanComplex_toSSet_obj, SSet.toTopCWComplex]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is part (1), and the second one is the structure of a CW complex on the
+      realisation in part (2).
+    checked: 2026-12-25
