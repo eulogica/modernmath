@@ -18,7 +18,7 @@ $I\neq C(X,\mathbb{F})$, that is, if $1\notin I$.
 
 \begin{definition}[Functions that vanish on a set, common zeros]\label{def:zero-set-ideal}
 \uses{def:continuous-map, def:topological-space}
-\source{\cite[Chapter~7, Problem~S(g)]{Kelley1975}; \cite[Theorem~85]{Stone1937}}
+\origin{\cite[Chapter~7, Problem~S(g)]{Kelley1975}; \cite[Theorem~85]{Stone1937}}
 Let $X$ be a topological space. For $E\subseteq X$ let
 \[
 I(E)=\{f\in C(X,\mathbb{F}):f(x)=0\text{ for all }x\in E\},
@@ -32,7 +32,7 @@ For $x\in X$ let $M_x=I(\{x\})=\{f\in C(X,\mathbb{F}):f(x)=0\}$.
 
 \begin{proposition}[Ideals and zero sets]\label{prop:zero-set-ideal}
 \uses{def:zero-set-ideal, def:compact-open-topology, def:completely-regular, def:interior-closure}
-\source{\cite[Theorem~85]{Stone1937}}
+\origin{\cite[Theorem~85]{Stone1937}}
 Let $X$ be a topological space, $E\subseteq X$, and $S\subseteq C(X,\mathbb{F})$.
 \begin{enumerate}
 \item The set $I(E)$ is a closed ideal of $C(X,\mathbb{F})$, and $I(\overline{E})=I(E)$. It is proper if and only if $E$ is not empty.
@@ -64,7 +64,7 @@ is a continuous function $f\colon X\to[0,1]$ with $f(x)=1$ that is $0$ on $\over
 
 \begin{theorem}[Closed ideals]\label{thm:closed-ideals}
 \uses{def:zero-set-ideal, prop:zero-set-ideal, def:compact-open-topology, def:compact-space, def:completely-regular, def:hausdorff-space, def:interior-closure}
-\source{\cite[Theorem~85]{Stone1937}; \cite[Chapter~7, Problem~S(g)]{Kelley1975}}
+\origin{\cite[Theorem~85]{Stone1937}; \cite[Chapter~7, Problem~S(g)]{Kelley1975}}
 Let $X$ be a topological space.
 \begin{enumerate}
 \item For every ideal $I$ of $C(X,\mathbb{F})$ the closure of $I$ is $I(Z(I))$. So $I$ is closed if and only if $I=I(Z(I))$.
@@ -105,7 +105,7 @@ isometrically isomorphic to $C(E,\mathbb{F})$ (Example~\ref{ex:quotient-continuo
 
 \begin{theorem}[Maximal ideals]\label{thm:maximal-ideals-continuous}
 \uses{def:zero-set-ideal, thm:closed-ideals, def:compact-space, def:hausdorff-space, def:compact-open-topology}
-\source{\cite[Theorems~80 and~85]{Stone1937}; \cite[Problem~3.12.22(b)]{Engelking1989}}
+\origin{\cite[Theorems~80 and~85]{Stone1937}; \cite[Problem~3.12.22(b)]{Engelking1989}}
 Let $X$ be a topological space.
 \begin{enumerate}
 \item For every $x\in X$ the set $M_x$ is a closed maximal ideal of $C(X,\mathbb{F})$.
@@ -134,7 +134,7 @@ maximal, $I=M_x$.
 
 \begin{proposition}[Invertible functions and spectra]\label{prop:spectrum-continuous}
 \uses{prop:bounded-continuous-normed, def:compact-space, def:spectrum, def:interior-closure}
-\source{\cite[Example~VII.3.2]{Conway1985}}
+\origin{\cite[Example~VII.3.2]{Conway1985}}
 Let $X$ be a topological space.
 \begin{enumerate}
 \item A function $f\in C(X,\mathbb{F})$ is invertible in $C(X,\mathbb{F})$ if and only if $f(x)\neq0$ for all $x\in X$. For every
@@ -159,7 +159,7 @@ For a compact space $X$ the last claim follows from (1).
 
 \begin{theorem}[Homomorphisms to the scalar field]\label{thm:characters-continuous}
 \uses{prop:bounded-continuous-normed, def:compact-space, def:hausdorff-space, def:homeomorphism, def:product-topology, def:subspace, def:gelfand-transform}
-\source{\cite[Theorem~VII.8.7]{Conway1985}; \cite[Chapter~7, Problem~S(c)]{Kelley1975}}
+\origin{\cite[Theorem~VII.8.7]{Conway1985}; \cite[Chapter~7, Problem~S(c)]{Kelley1975}}
 Let $X$ be a compact space.
 \begin{enumerate}
 \item For every nonzero homomorphism of algebras $\chi\colon C(X,\mathbb{F})\to\mathbb{F}$ there is a point $x\in X$ with
@@ -186,7 +186,7 @@ homeomorphism (Theorem~\ref{thm:compact-to-hausdorff}).
 
 \begin{theorem}[Homomorphisms between algebras of continuous functions]\label{thm:homomorphisms-continuous}
 \uses{def:continuous-map, def:compact-space, def:hausdorff-space, def:dense, def:homeomorphism, prop:bounded-continuous-normed}
-\source{\cite[Chapter~7, Problem~S(a) and~(e)]{Kelley1975}; \cite[Theorem~86]{Stone1937};
+\origin{\cite[Chapter~7, Problem~S(a) and~(e)]{Kelley1975}; \cite[Theorem~86]{Stone1937};
   \cite[Problem~3.12.22(c)]{Engelking1989}; \cite[Exercise~IX.7.9]{Conway1985}}
 Let $X$ be a topological space and $Y$ a compact Hausdorff space. For a continuous map $\varphi\colon X\to Y$ let
 $\varphi^{*}\colon C(Y,\mathbb{F})\to C(X,\mathbb{F})$ be the map with $\varphi^{*}(g)=g\circ\varphi$.
@@ -244,7 +244,7 @@ to isomorphism, the commutative C*-algebras with a unit (Theorem~\ref{thm:commut
 
 \begin{corollary}[Bounded functions and the Stone--Čech compactification]\label{cor:bounded-functions-stone-cech}
 \uses{def:stone-cech-compactification, def:bounded-continuous-maps, prop:bounded-continuous-normed, def:isometric-map}
-\source{\cite[Theorem~79]{Stone1937}; \cite[Theorem~V.6.2 and proof of Corollary~V.6.4]{Conway1985};
+\origin{\cite[Theorem~79]{Stone1937}; \cite[Theorem~V.6.2 and proof of Corollary~V.6.4]{Conway1985};
   \cite[Problem~3.12.22(c)]{Engelking1989}}
 Let $X$ be a topological space and $i_X\colon X\to\beta X$ the canonical map to its Stone--Čech compactification.
 \begin{enumerate}
