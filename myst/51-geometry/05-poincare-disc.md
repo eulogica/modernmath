@@ -309,8 +309,10 @@ In his lecture of 1854 on the foundations of geometry, published in 1868, Rieman
 spaces of constant curvature $\alpha$ (Part II, Section 4 of {cite}`Riemann1868`). It is $\sqrt{\sum dx^2}$ divided by
 $1+\frac\alpha4\sum x^2$. For $\alpha=-1$ and two variables $x=2\xi$ and
 $y=2\eta$ this is $2\sqrt{d\xi^2+d\eta^2}/(1-\xi^2-\eta^2)$, the integrand of {prf:ref}`def-hyperbolic-length` on the disc.
+Riemann gave this form without proof. Beltrami derived it in 1868 for negative curvature and any number of variables, from a form with polar coordinates
+(pp. 359–360, equation (19) of {cite}`Beltrami1869`).
 
-Poincaré came to the models that bear his name in his work on Fuchsian functions (Section 3 of {cite}`CannonFloydKenyonParry1997`).
+Poincaré came to the models that bear his name in his work on Fuchsian functions (Section 2, p. 63 of {cite}`CannonFloydKenyonParry1997`).
 In his paper of 1882 on Fuchsian groups he works in the upper half-plane, with the integral of {prf:ref}`def-hyperbolic-length`
 (Section II of {cite}`Poincare1882`). Pick refers to
 the first pages of this paper as probably the first use of such a metric in the theory of functions (p. 1 of {cite}`Pick1915`).

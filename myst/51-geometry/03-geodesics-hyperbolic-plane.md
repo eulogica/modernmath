@@ -32,9 +32,10 @@ This page contains:
 - {prf:ref}`cor-three-reflections`: every isometry is a product of at most three
   reflections.
 
-So the hyperbolic plane shares with the Euclidean plane the properties of lines that do not
-involve parallels, and {prf:ref}`thm-hyperbolic-parallels` shows that Euclid's parallel
-postulate does not follow from them.
+So several properties of the lines of the Euclidean plane hold in the hyperbolic plane as well:
+through two distinct points there is exactly one line, a line divides the plane into two convex
+half-planes, and there is a reflection in every line. {prf:ref}`thm-hyperbolic-parallels`
+shows that Euclid's parallel postulate does not follow from these properties.
 
 Throughout, $\mathbb{H}$ is the upper half-plane with the hyperbolic distance $d$
 ({prf:ref}`def-hyperbolic-plane`), and $gz$ is the image of $z\in\mathbb{H}$ under the
@@ -288,7 +289,7 @@ That more than one line through a point may fail to meet a given line is the sta
 János Bolyai, and Lobachevsky developed in the first third of the nineteenth century; Lobachevsky was the first to
 publish it, in 1829 (Section 2 of {cite}`CannonFloydKenyonParry1997`). In 1868 Beltrami found this geometry on the surfaces, and in the
 spaces, of constant negative curvature. He proved that two points determine a geodesic, and that through a point outside a
-geodesic there are two distinct geodesics parallel to it, which separate those that meet it from those that do not
+geodesic there are two distinct geodesics parallel to it, which make equal angles with the perpendicular from the point to the geodesic
 (pp. 365–369 of {cite}`Beltrami1869`).
 
 In the half-plane the lines are circles with centre on the real axis. Poincaré used them in his memoir of 1882 on Fuchsian groups, where he

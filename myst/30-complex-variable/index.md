@@ -67,5 +67,6 @@ Hjorth and Kechris answered it for all Riemann surfaces in 2000 within the theor
 reducibility {cite:p}`HjorthKechris2000`. Their proof starts from the uniformisation theorem.
 [](#sec-riemann-surfaces-classification) follows their paper.
 
-The Schwarz lemma goes back to a paper of Schwarz of 1869–70 on conformal maps, and Carathéodory stated it for
-all bounded holomorphic functions in 1912 {cite:p}`Caratheodory1912`. Pick found the invariant form in 1915 {cite:p}`Pick1915`.
+The Schwarz lemma goes back to a paper of Schwarz of 1869–70 on conformal maps, and Carathéodory stated it
+for all bounded holomorphic functions, under its present name, in 1912 {cite:p}`Caratheodory1912`. Lindelöf found the inequality for the derivative at an
+arbitrary point in 1909 {cite:p}`Lindeloef1909`, and Pick the invariant form for distances in 1915 {cite:p}`Pick1915`.

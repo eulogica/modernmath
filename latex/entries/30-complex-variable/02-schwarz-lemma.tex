@@ -45,7 +45,7 @@ a maximum, the function is constant (the maximum principle), and a function that
 holomorphic outside a point and bounded near it extends holomorphically to that point.
 
 \begin{theorem}[Schwarz lemma]\label{thm:schwarz-lemma}
-\origin{\cite[Satz~I, p.~110]{Caratheodory1912}}
+\origin{\cite[Satz~I, p.~110]{Caratheodory1912} (without the statements on $f'(0)$)}
 \source{\cite[Lemma~2.1.1]{Krantz2006}; \cite[Theorem~3.1]{BeardonMinda2007}}
 Let $f\colon\mathbb{D}\to\mathbb{C}$ be holomorphic with $f(0)=0$ and $|f(z)|\le1$ for all
 $z\in\mathbb{D}$.
@@ -57,6 +57,7 @@ is $u\in\mathbb{C}$ with $|u|=1$ and $f(z)=uz$ for all $z\in\mathbb{D}$.
 \end{theorem}
 
 \begin{proof}
+\source{\cite[Theorem~8.2.4 and Proposition~9.1.6(a)]{BeckMarchesiPixtonSabalka2025}; \cite[Lemma~2.1.1, proof]{Krantz2006}}
 Let $g(z)=f(z)/z$ for $z\in\mathbb{D}$ with $z\ne0$, and $g(0)=f'(0)$. Since $f(0)=0$, the
 function $g$ is holomorphic on $\mathbb{D}$. Let $0<r<1$. By the maximum principle, the
 maximum of $|g|$ on the closed disc of radius $r$ is attained on its boundary, where
@@ -236,7 +237,7 @@ and the claim follows.
 
 \begin{theorem}[Schwarz--Pick lemma]\label{thm:schwarz-pick}
 \uses{def:pseudo-hyperbolic-distance}
-\origin{\cite[pp.~1--2]{Pick1915}}
+\origin{\cite[no.~6, (2), p.~11]{Lindeloef1909} (the inequality for the derivative); \cite[pp.~1--2]{Pick1915}}
 \source{\cite[Proposition~2.1.2]{Krantz2006}; \cite[Theorem~3.2]{BeardonMinda2007}}
 Let $f\colon\mathbb{D}\to\mathbb{D}$ be holomorphic.
 \begin{enumerate}
@@ -268,7 +269,7 @@ Since $|g'(0)|\le1$, the inequality in (2) holds at the point $w$.
 
 \begin{theorem}[Equality in the Schwarz--Pick lemma]\label{thm:schwarz-pick-equality}
 \uses{def:pseudo-hyperbolic-distance, def:disc-automorphism, thm:schwarz-pick}
-\origin{\cite[p.~2]{Pick1915}}
+\origin{\cite[no.~5, p.~10, and no.~6, pp.~11--12]{Lindeloef1909} (equality for the derivative); \cite[p.~2]{Pick1915}}
 \source{\cite[Proposition~2.1.2]{Krantz2006}; \cite[Theorem~3.2]{BeardonMinda2007}}
 For a holomorphic map $f\colon\mathbb{D}\to\mathbb{D}$ the following are equivalent.
 \begin{enumerate}
@@ -311,7 +312,8 @@ $\varphi_z(w)\ne0$, so $u=1$, and $f$ is the identity map.
 
 \begin{corollary}[Growth of bounded holomorphic functions]\label{cor:bounded-function-growth}
 \uses{thm:schwarz-pick}
-\origin{\cite[Section~6, pp.~111--112]{Caratheodory1912}}
+\origin{\cite[no.~6, (1) and~(4), pp.~11--12]{Lindeloef1909}; \cite[Section~6, pp.~111--112]{Caratheodory1912} (the upper bound)}
+\source{\cite[Proposition~2.2.2]{Krantz2006} (the upper bound)}
 Let $f\colon\mathbb{D}\to\mathbb{D}$ be holomorphic. Then for all $z\in\mathbb{D}$
 \[
 \frac{|f(0)|-|z|}{1-|f(0)|\,|z|}\le|f(z)|\le\frac{|f(0)|+|z|}{1+|f(0)|\,|z|}.
@@ -357,21 +359,36 @@ concluded that $|f(s)/s|$ always lies between the least and the greatest distanc
 \cite[pp.~109--111]{Schwarz1890}. The paper appeared in the programme of the polytechnic school in Zurich, and his collected
 papers contain a partly revised version.
 
-Carath\'eodory stated the result for all bounded holomorphic functions, together with the case of equality, in 1912. A chapter of
+In 1884 Poincar\'e compared two variables $z$ and $t$ in the unit disc that are holomorphic functions of each other and
+vanish together. From the maximum principle for the harmonic function $\log|t/z|$ he concluded that $|t|\le|z|$, by symmetry that $|z|\le|t|$, and so that $t$
+is a constant multiple of $z$ \cite[pp.~231--232]{Poincare1884}. This is the argument of
+Theorem~\ref{thm:disc-automorphisms}(2). Carath\'eodory used the maximum principle for the quotient $f(z)/z$ in two notes on theorems of
+Picard and Landau, in 1905 \cite[p.~1214]{Caratheodory1905} and in 1907. In the second note he called the inequality a known theorem of
+Schwarz, and wrote that he owed the proof to an oral communication of E.~Schmidt \cite[p.~1205]{Caratheodory1907}.
+
+Lindel\"of proved more in a memoir that he presented in 1908 and that appeared in 1909. He compared the Green functions of two regions,
+and obtained, for holomorphic functions on a disc whose absolute value is less than a constant, both inequalities of
+Corollary~\ref{cor:bounded-function-growth} and the inequality for the derivative in Theorem~\ref{thm:schwarz-pick}(2). He noted that these bounds
+cannot be improved, and that only the conformal maps onto the disc given by the bound attain them; for the bounds on $|f(z)|$ this holds at the
+points $z\ne0$ \cite[pp.~11--12]{Lindeloef1909}.
+
+In 1912 Carath\'eodory stated the result for all bounded holomorphic functions, together with the case of equality. A chapter of
 his paper has the title ``Das Schwarzsche Lemma'', and he credits the theorem to Schwarz \cite[Satz~I, p.~110]{Caratheodory1912}. The
 proof of Theorem~\ref{thm:schwarz-lemma} is the one he gives there, as the simplest known to him. He used the lemma to prove a theorem of Poincar\'e on the uniqueness of conformal maps
 \cite[Section~5, p.~111]{Caratheodory1912}, by the argument with a map and its inverse that is used in
 Theorem~\ref{thm:disc-automorphisms}(2), and he removed the hypothesis $f(0)=0$ by means of a
 linear fractional map, which gives the upper bound of Corollary~\ref{cor:bounded-function-growth} \cite[Section~6, pp.~111--112]{Caratheodory1912}.
 
-The invariant form is due to Pick, in a paper dated February 1915. He observed that the lemma compares non-Euclidean distances from the
+The interpretation by non-Euclidean distances is due to Pick, in a paper dated February 1915. He observed that the lemma compares non-Euclidean distances from the
 centre of the disc, and that these distances are invariant under linear fractional maps. So for a holomorphic map of a disc or half-plane into another
 all non-Euclidean distances, line elements, and lengths of curves are shortened, unless one of them is
 preserved; then all are, and the map is linear fractional \cite[pp.~1--2]{Pick1915}.
 
 The page follows the survey of Beardon and Minda \cite{BeardonMinda2007} and Krantz's book \cite[Section~2.1]{Krantz2006}. The
 inequality for the pseudo-hyperbolic distance in Proposition~\ref{prop:pseudo-hyperbolic-distance}(3) is part of the proof of
-Theorem~2.4 of the survey, where it is derived from the hyperbolic distance.
+Theorem~2.4 of the survey, where it is derived from the hyperbolic distance. The two facts on holomorphic functions that are stated at the
+beginning of the page without proof, the maximum principle and the theorem on removable singularities, are proved in the textbook of Beck, Marchesi, Pixton, and Sabalka
+\cite[Theorem~8.2.4 and Proposition~9.1.6(a)]{BeckMarchesiPixtonSabalka2025}.
 
 % formalisation-note
 

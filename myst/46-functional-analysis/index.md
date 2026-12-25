@@ -46,6 +46,7 @@ $\ell^p$](#sec-sequence-spaces-structure),
 [the sums of a family of normed spaces for an exponent $p$](#sec-sums-normed-spaces), with
 [the operators between them](#sec-operators-sums) and
 [the case of finitely many spaces](#sec-finite-products-lp-norms),
+[the projective norm on tensor products](#sec-projective-tensor-norm),
 and
 [Rosenthal's $\ell^1$ theorem, Tsirelson's space, and hereditarily indecomposable
 spaces](#sec-subspace-structure);
@@ -101,6 +102,9 @@ involving infinite-dimensional spaces)* treats
 [the derivatives of
 bi-Lipschitz maps and the complexity
 of the set of points at which the range of the derivative contains a given vector](#sec-bilipschitz-derivatives).
+It continues with [bounded multilinear maps](#sec-bounded-multilinear-maps),
+[their currying](#sec-multilinear-currying) and [derivatives](#sec-derivatives-multilinear-maps), and
+[bounded alternating maps](#sec-bounded-alternating-maps).
 *46Hxx Topological algebras, normed rings and algebras, Banach algebras* treats
 [Banach algebras and the spectrum](#sec-banach-algebras). It continues with
 [spectra in algebras over a field](#sec-spectra-in-algebras),
