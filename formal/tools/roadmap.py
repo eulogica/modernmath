@@ -99,23 +99,27 @@ TOPIC = {
     "05Axx": "math.CO", "05Bxx": "math.CO", "05Cxx": "math.CO", "05Dxx": "math.CO",
     "05Exx": "math.CO",
     "06Axx": "math.CO", "06Fxx": "math.RA",
-    "11Bxx": "math.NT",
-    "12Dxx": "math.AC", "12Jxx": "math.AC",
-    "13Axx": "math.AC",
+    "11Axx": "math.NT", "11Bxx": "math.NT", "11Exx": "math.NT", "11Fxx": "math.NT",
+    "12Dxx": "math.AC", "12Exx": "math.AC", "12Fxx": "math.AC", "12Jxx": "math.AC",
+    "13Axx": "math.AC", "13Bxx": "math.AC", "13Exx": "math.AC", "13Fxx": "math.AC",
     "15Axx": "math.RA",
     "16Dxx": "math.RA", "16Exx": "math.RA", "16Kxx": "math.RA", "16Nxx": "math.RA",
     "16Pxx": "math.RA", "16Sxx": "math.RA", "16Uxx": "math.RA", "16Wxx": "math.RA",
     "16Yxx": "math.RA",
+    "17Bxx": "math.RA",
     "18Axx": "math.CT", "18Cxx": "math.CT", "18Exx": "math.CT", "18Fxx": "math.CT",
     "18Gxx": "math.CT",
-    "20Bxx": "math.GR", "20Exx": "math.GR", "20Fxx": "math.GR", "20Jxx": "math.GR",
-    "20Kxx": "math.GR",
+    "20Bxx": "math.GR", "20Dxx": "math.GR", "20Exx": "math.GR", "20Fxx": "math.GR",
+    "20Jxx": "math.GR", "20Kxx": "math.GR",
     "22Axx": "math.GR", "22Bxx": "math.GR", "22Dxx": "math.GR", "22Fxx": "math.GR",
-    "26Axx": "math.CA",
+    "26Axx": "math.CA", "26Bxx": "math.CA",
     "28Axx": "math.FA",
-    "30Cxx": "math.CV", "30Fxx": "math.CV",
+    "30Axx": "math.CV", "30Cxx": "math.CV", "30Dxx": "math.CV", "30Exx": "math.CV",
+    "30Fxx": "math.CV",
+    "31Bxx": "math.AP",
     "35Bxx": "math.AP", "35Jxx": "math.AP",
     "37Axx": "math.DS", "37Bxx": "math.DS", "37Cxx": "math.DS",
+    "42Axx": "math.CA",
     "43Axx": "math.FA",
     "46Axx": "math.FA", "46Bxx": "math.FA", "46Cxx": "math.FA", "46Exx": "math.FA",
     "46Fxx": "math.FA", "46Gxx": "math.FA",
@@ -123,10 +127,11 @@ TOPIC = {
     "47Axx": "math.FA", "47Bxx": "math.FA",
     "49Jxx": "math.OC",
     "51Mxx": "math.MG",
+    "53Bxx": "math.DG",
     "54Axx": "math.GN", "54Bxx": "math.GN", "54Cxx": "math.GN", "54Dxx": "math.GN",
     "54Exx": "math.GN", "54Fxx": "math.GN", "54Gxx": "math.GN", "54Hxx": "math.GN",
     "55Mxx": "math.AT", "55Nxx": "math.AT", "55Pxx": "math.AT", "55Qxx": "math.AT", "55Rxx": "math.AT",
-    "57Mxx": "math.GT", "57Qxx": "math.GT",
+    "57Mxx": "math.GT", "57Nxx": "math.GT", "57Qxx": "math.GT",
     "60Axx": "math.PR",
 }
 # Every area of ModernMath is a core area of Tau Ceti (algebra, analysis, topology, logic,
@@ -137,7 +142,8 @@ TOPIC = {
 # the entry keeps its name, and the sub-area takes one that says what MSC2020 puts under
 # it and that TauCetiRoadmap does not use. TopologicalFieldTheory would read as a
 # topological quantum field theory.
-NAME = {"12Jxx": "TopologicalFieldsAndValuations", "30Fxx": "RiemannSurfaceTheory"}
+NAME = {"12Jxx": "TopologicalFieldsAndValuations", "13Exx": "ChainConditionsInCommutativeRings",
+        "30Fxx": "RiemannSurfaceTheory"}
 
 SUPPLIERS = {"mathlib": "Mathlib", "tauceti": "Tau Ceti"}
 SUPPLIED = ("same", "general", "definition")

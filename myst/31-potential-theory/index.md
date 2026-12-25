@@ -1,19 +1,24 @@
 ---
-description: "Potential theory, the area 31-XX of MSC2020 in ModernMath: its sub-areas and subjects, and the folders and files of Mathlib on them."
+description: "Potential theory, the area 31-XX of MSC2020 in ModernMath: harmonic functions, the Poisson integral, Newtonian potentials, Green functions, and the Dirichlet problem."
 ---
 
 (sec-about-potential-theory)=
 # Potential theory
 
 This area of [ModernMath](#sec-modernmath) is the area 31-XX of MSC2020, the
-Mathematics Subject Classification. Permanent tags assigned in this area begin
+Mathematics Subject Classification. Its pages treat, in the
+sub-area 31Bxx Higher-dimensional potential theory, [harmonic functions](#sec-harmonic-functions) and their mean value property,
+the [Poisson integral](#sec-poisson-integral) on balls and half-spaces, [Newtonian potentials and Green functions](#sec-newtonian-potentials),
+and [Perron’s method](#sec-perron-method) for the Dirichlet problem. Permanent tags assigned in this area begin
 with Z0.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/31-XX/) shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed at the foot of the page.
+with its sub-areas and subjects. The results are used for elliptic equations with variable coefficients, in the area of partial differential equations,
+for example for [the Dirichlet problem](#sec-dirichlet-problem) and for [maximum principles](#sec-classical-maximum-principles).
+
+**Conventions.** The pages treat the Laplace operator on open subsets of $\mathbb{R}^n$ with $n\ge1$, and functions are real-valued. The Newtonian kernel has the sign for which it is positive for $n\ge3$, so potentials solve the equation $-\Delta u=f$.
 
 ```{toctree}
 :maxdepth: 1
@@ -21,6 +26,11 @@ subjects are listed at the foot of the page.
 
 [0-9]*
 ```
+
+% history
+
+Green introduced the function that carries his name in 1828 {cite:p}`Green1828`. Gauss derived the mean value property for the potentials of masses in his memoir of 1840 {cite:p}`Gauss1840`. In 1870 Schwarz stated that the formula of Poisson solves the Dirichlet problem on a disc {cite:p}`Schwarz1870`. Perron’s method, which treats all bounded regions, dates from
+1923 {cite:p}`Perron1923`. The book of Kellogg from 1929 is an account of the subject in three dimensions {cite:p}`Kellogg1929`. Each page gives its own history.
 
 % formalisation-note
 

@@ -11,7 +11,7 @@ Path-connected spaces are not empty, like connected spaces (Definition~\ref{def:
 
 \begin{definition}[Path]\label{def:path}
 \uses{def:topological-space, def:continuous-map}
-\source{\cite[Definition~27.1]{Willard1970}}
+\origin{\cite[Definition~27.1]{Willard1970}}
 Let $X$ be a topological space and $x,y\in X$. A \emph{path from $x$ to $y$} is a continuous map $\gamma\colon[0,1]\to X$ with $\gamma(0)=x$ and $\gamma(1)=y$. If
 there is such a path, $x$ is \emph{joined} to $y$. If moreover $\gamma([0,1])\subseteq S$ for a set $S\subseteq X$, then $x$ is joined to $y$ \emph{in $S$}. The \emph{reverse} of a path $\gamma$ from $x$ to $y$ is the map $t\mapsto\gamma(1-t)$. The \emph{concatenation} of $\gamma$ with a
 path $\delta$ from $y$ to $z$ is the map $\gamma\cdot\delta$ with $(\gamma\cdot\delta)(t)=\gamma(2t)$ for $0\le t\le\frac12$ and
@@ -41,7 +41,7 @@ $[0,1]$, and $\gamma$ is continuous.
 
 \begin{definition}[Path-connected space, path component]\label{def:path-connected-space}
 \uses{def:path, prop:paths, def:topological-space, def:subspace}
-\source{\cite[Definition~27.1 and Problem~27D]{Willard1970}}
+\origin{\cite[Definition~27.1 and Problem~27D]{Willard1970}}
 A topological space is \emph{path-connected} if it is not empty and any two of its points are joined by a path. A subset $S$ of a topological space $X$ is
 \emph{path-connected} if it is so as a subspace, that is, if $S$ is not empty and any two points of $S$ are joined in $S$. The \emph{path component} $P(x)$ of a point $x\in X$ is the
 set of the points of $X$ to which $x$ is joined. The path components of a subset of $X$ are those of the subspace.
@@ -49,7 +49,7 @@ set of the points of $X$ to which $x$ is joined. The path components of a subset
 
 \begin{proposition}[Path components]\label{prop:path-components}
 \uses{def:path-connected-space, def:connected-component, def:continuous-map, def:product-topology}
-\source{\cite[Problem~27D.1]{Willard1970}}
+\origin{\cite[Problem~27D.1]{Willard1970}}
 Let $X$ be a topological space.
 \begin{enumerate}
 \item For $x\in X$ the set $P(x)$ is path-connected and contains every path-connected set that contains $x$. The path components of $X$ form a partition of $X$.
@@ -74,7 +74,7 @@ $t\mapsto\gamma(s-st)$. So $\gamma$ is a path in $P(x)$, and any two points of $
 
 \begin{proposition}[Path-connected spaces]\label{prop:path-connected-spaces}
 \uses{def:path-connected-space, def:connected-space, def:continuous-map, def:product-topology, def:quotient-space}
-\source{\cite[Theorem~27.2]{Willard1970}; \cite[Problem~6.3.9]{Engelking1989}}
+\origin{\cite[Theorem~27.2]{Willard1970}; \cite[Problem~6.3.9]{Engelking1989}}
 Let $X$ and $Y$ be topological spaces and $S\subseteq X$.
 \begin{enumerate}
 \item If $S$ is path-connected, $S$ is connected.
@@ -103,7 +103,7 @@ product is not empty, surjective.
 
 \begin{example}[The topologist's sine curve]\label{ex:sine-curve}
 \uses{def:path-connected-space, def:connected-space, prop:connected-closure, prop:path-connected-spaces, def:product-topology}
-\source{\cite[Problem~27A]{Willard1970}}
+\origin{\cite[Problem~27A]{Willard1970}}
 Let $T=\{(t,\sin(1/t)):0<t\le1\}\subseteq\mathbb{R}^2$ and $X=\overline{T}=T\cup(\{0\}\times[-1,1])$. The set $T$ is the image of $(0,1]$ under a continuous map, so it is path-connected, and its closure $X$ is a connected compact
 space (Proposition~\ref{prop:connected-closure}). It is not path-connected: suppose that $\gamma=(\gamma_1,\gamma_2)$ is a path in $X$ from $(0,0)$ to $(1,\sin1)$, and let $s$ be the
 greatest number in $[0,1]$ with $\gamma_1(s)=0$. For every $r\in(s,1]$ the set $\gamma_1([s,r])$ is an interval that contains $0$ and a positive number, so it contains numbers $t>0$ with $\sin(1/t)=1$ and with
@@ -112,13 +112,13 @@ $\sin(1/t)=-1$. So $\gamma_2$ takes the values $1$ and $-1$ on $[s,r]$ for every
 
 \begin{definition}[Locally path-connected space]\label{def:locally-path-connected-space}
 \uses{def:path-connected-space, def:neighbourhood}
-\source{\cite[Definition~27.4]{Willard1970}}
+\origin{\cite[Definition~27.4]{Willard1970}}
 A topological space $X$ is \emph{locally path-connected} if for every $x\in X$ every neighbourhood of $x$ contains a path-connected neighbourhood of $x$.
 \end{definition}
 
 \begin{proposition}[Criteria for local path-connectedness]\label{prop:locally-path-connected-criteria}
 \uses{def:locally-path-connected-space, def:path-connected-space, def:topological-basis}
-\source{\cite[Problem~27D.2]{Willard1970}}
+\origin{\cite[Problem~27D.2]{Willard1970}}
 For a topological space $X$ the following conditions are equivalent.
 \begin{enumerate}
 \item[(a)] $X$ is locally path-connected.
@@ -137,7 +137,7 @@ neighbourhood of each of its points, and it is open (Proposition~\ref{prop:neigh
 
 \begin{theorem}[Components of locally path-connected spaces]\label{thm:locally-path-connected-components}
 \uses{def:locally-path-connected-space, def:locally-connected-space, def:connected-component, def:connected-space, def:path-connected-space, def:compact-space}
-\source{\cite[Problem~6.3.10]{Engelking1989}; \cite[Problem~27D.3]{Willard1970};
+\origin{\cite[Problem~6.3.10]{Engelking1989}; \cite[Problem~27D.3]{Willard1970};
   \cite[Theorem~27.5]{Willard1970}}
 Let $X$ be a locally path-connected space.
 \begin{enumerate}
@@ -159,7 +159,7 @@ $C(x)\subseteq P(x)$ (Proposition~\ref{prop:connected-subsets}(3)), and the othe
 
 \begin{proposition}[Permanence of local path-connectedness]\label{prop:locally-path-connected-permanence}
 \uses{def:locally-path-connected-space, def:path-connected-space, def:open-closed-embedding, def:quotient-map, def:quotient-space, def:sum-topology, def:product-topology, def:subspace}
-\source{\cite[Problem~6.3.10]{Engelking1989}}
+\origin{\cite[Problem~6.3.10]{Engelking1989}}
 \begin{enumerate}
 \item If there is an open embedding of $X$ into a locally path-connected space, $X$ is locally path-connected. In particular open subspaces of locally path-connected spaces are locally path-connected.
 \item If $f\colon X\to Y$ is a quotient map, or only a coinducing map, and $X$ is locally path-connected, then $Y$ is locally path-connected.
@@ -196,7 +196,7 @@ A topological space $X$ is \emph{delta-generated} if a set $U\subseteq X$ is ope
 
 \begin{theorem}[Delta-generated spaces]\label{thm:delta-generated-spaces}
 \uses{def:delta-generated-space, def:path, def:locally-path-connected-space, def:sequential-space, def:countability-axioms, def:continuous-map}
-\source{\cite[Section~3.2]{ChristensenSinnamonWu2014};
+\origin{\cite[Section~3.2]{ChristensenSinnamonWu2014};
   \cite[Definition~3.9]{ChristensenSinnamonWu2014};
   \cite[Propositions~3.4 and~3.10]{ChristensenSinnamonWu2014};
   \cite[Proposition~3.11]{ChristensenSinnamonWu2014}}

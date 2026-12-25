@@ -236,6 +236,29 @@ def next.{u, v} : ℕ := 0
 """)
         self.assertEqual(sorted(found), ["BinTree", "BinTree.eq_self", "next"])
 
+    def test_names_on_the_next_line(self):
+        found = excerpts("""\
+/-- A theorem with a long name. -/
+theorem
+    a_name_that_does_not_fit_on_the_line_of_the_keyword
+    (n : ℕ) : n = n := rfl
+
+@[simp] private theorem
+    another_name (n : ℕ) : n = n := rfl
+
+instance
+    (priority := low) : Inhabited ℕ := ⟨0⟩
+
+instance
+    : Inhabited ℕ := ⟨0⟩
+""")
+        self.assertEqual(sorted(found), ["a_name_that_does_not_fit_on_the_line_of_the_keyword",
+                                         "another_name"])
+        self.assertEqual(found["a_name_that_does_not_fit_on_the_line_of_the_keyword"][0], """\
+theorem
+    a_name_that_does_not_fit_on_the_line_of_the_keyword
+    (n : ℕ) : n = n""")
+
 
 if __name__ == "__main__":
     unittest.main()

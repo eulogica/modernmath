@@ -10,7 +10,7 @@ subsets and finite products carry the pseudometrics of Propositions~\ref{prop:in
 
 \begin{definition}[Bounded set, diameter]\label{def:bounded-set}
 \uses{def:metric-space}
-\source{\cite[Section~4.1, p.~250]{Engelking1989}}
+\origin{\cite[Section~4.1, p.~250]{Engelking1989}}
 Let $X$ be a pseudometric space. The \emph{diameter} of a nonempty set $A\subseteq X$ is
 \[
 \operatorname{diam}(A)=\sup\{d(x,y):x,y\in A\}\in[0,\infty],
@@ -20,7 +20,7 @@ and $\operatorname{diam}(\emptyset)=0$. The set $A$ is \emph{bounded} if $\opera
 
 \begin{proposition}[Bounded sets]\label{prop:bounded-sets}
 \uses{def:bounded-set, def:metric-topology, def:interior-closure, def:compact-space, prop:finite-product-metric, prop:metric-convergence}
-\source{\cite[Section~4.1, p.~250]{Engelking1989}; \cite[no.~35]{Frechet1906}}
+\origin{\cite[Section~4.1, p.~250]{Engelking1989}; \cite[no.~35]{Frechet1906}}
 Let $X$ be a pseudometric space, $A,B\subseteq X$, and $x\in X$.
 \begin{enumerate}
 \item If $A\subseteq B$, then $\operatorname{diam}(A)\le\operatorname{diam}(B)$. Moreover $\operatorname{diam}(\overline{A})=\operatorname{diam}(A)$, and
@@ -51,7 +51,7 @@ limit form a compact set (Proposition~\ref{prop:compact-sets}(7)).
 
 \begin{theorem}[Extreme values]\label{thm:extreme-values}
 \uses{def:compact-space, def:relative-continuity}
-\source{\cite[Corollary~3.2.9]{Engelking1989}}
+\origin{\cite[Corollary~3.2.9]{Engelking1989}}
 Let $X$ be a topological space, $K\subseteq X$ a nonempty compact set, and $f\colon X\to\mathbb{R}$ a function that is continuous on $K$. Then there are $x,y\in K$ with $f(x)\le f(z)\le f(y)$ for all $z\in K$.
 \end{theorem}
 
@@ -63,7 +63,7 @@ many numbers $t$ lies in $f(K)$ and in none of the sets, a contradiction. So the
 
 \begin{proposition}[Distance to a compact set]\label{prop:distance-to-compact}
 \uses{def:distance-to-set, def:compact-space, def:metric-topology}
-\source{\cite[Corollary~4.1.14]{Engelking1989}}
+\origin{\cite[Corollary~4.1.14]{Engelking1989}}
 Let $X$ be a pseudometric space and $K\subseteq X$ a compact set.
 \begin{enumerate}
 \item If $K$ is not empty, then for every $x\in X$ there is $a\in K$ with $d(x,a)=d(x,K)$.
@@ -84,13 +84,13 @@ Theorem~\ref{thm:extreme-values} it has a least value $r>0$ on $K$, and $B(a,r)\
 
 \begin{definition}[Proper pseudometric space]\label{def:proper-metric-space}
 \uses{def:metric-topology, def:compact-space}
-\source{\cite[Chapter~I.1, Definitions~1.1]{BridsonHaefliger1999}}
+\origin{\cite[Chapter~I.1, Definitions~1.1]{BridsonHaefliger1999}}
 A pseudometric space $X$ is \emph{proper} if the closed ball $B[x,r]$ is compact for every $x\in X$ and every $r\in\mathbb{R}$.
 \end{definition}
 
 \begin{theorem}[Closed bounded sets in proper spaces]\label{thm:heine-borel}
 \uses{def:proper-metric-space, def:bounded-set, def:interior-closure, def:compact-space}
-\source{\cite[Theorem~3.2.8]{Engelking1989}}
+\origin{\cite[Theorem~3.2.8]{Engelking1989}}
 \begin{enumerate}
 \item A pseudometric space $X$ is proper if and only if every closed bounded subset of $X$ is compact, and if and only if every bounded subset of $X$ has compact closure.
 \item A subset of a proper metric space is compact if and only if it is closed and bounded.
@@ -118,7 +118,7 @@ is bounded for the other, and the last claim is (2).
 
 \begin{proposition}[Proper spaces]\label{prop:proper-metric-spaces}
 \uses{def:proper-metric-space, def:proper-map, def:locally-compact-space, def:sigma-compact, def:countability-axioms, prop:finite-product-metric, prop:induced-pseudometric, def:compact-space, def:subspace}
-\source{\cite[Chapter~I.3, Remark~3.9]{BridsonHaefliger1999};
+\origin{\cite[Chapter~I.3, Remark~3.9]{BridsonHaefliger1999};
   \cite[Remark~2.A.8(6)]{CornulierHarpe2016}}
 Let $X$ be a pseudometric space.
 \begin{enumerate}
