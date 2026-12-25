@@ -310,6 +310,14 @@
    "start": 386,
    "kind": "theorem"
   },
+  "ContDiffOn.subharmonicOn_of_laplacian_nonneg": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/Subharmonic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.Subharmonic",
+   "line": 153,
+   "end": 167,
+   "start": 151,
+   "kind": "theorem"
+  },
   "ContinuousLinearMap.IsFredholm.add_of_isCompactOperator": {
    "file": "TauCeti/Analysis/Fredholm/CompactPerturbation.lean",
    "module": "TauCeti.Analysis.Fredholm.CompactPerturbation",
@@ -598,6 +606,14 @@
    "start": 71,
    "kind": "theorem"
   },
+  "ConvexOn.subharmonicOn": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/Subharmonic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.Subharmonic",
+   "line": 131,
+   "end": 148,
+   "start": 129,
+   "kind": "theorem"
+  },
   "CovariantDerivative.HasConstantSectionalCurvature": {
    "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/Curvature/Sectional/Basic.lean",
    "module": "TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Sectional.Basic",
@@ -846,6 +862,102 @@
    "start": 29,
    "kind": "theorem"
   },
+  "InnerProductSpace.HarmonicOnNhd.analyticOnNhd": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/Analytic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.Analytic",
+   "line": 110,
+   "end": 112,
+   "start": 108,
+   "kind": "theorem"
+  },
+  "InnerProductSpace.HarmonicOnNhd.exists_const_forall_eq_of_bounded": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/Decay.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.Decay",
+   "line": 439,
+   "end": 441,
+   "start": 437,
+   "kind": "theorem"
+  },
+  "InnerProductSpace.HarmonicOnNhd.fderiv_apply": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/Deriv.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.Deriv",
+   "line": 87,
+   "end": 89,
+   "start": 85,
+   "kind": "theorem"
+  },
+  "InnerProductSpace.HarmonicOnNhd.integral_toSphere_eq_of_continuousOn": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/MeanValue/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.MeanValue.Basic",
+   "line": 242,
+   "end": 269,
+   "start": 238,
+   "kind": "theorem"
+  },
+  "InnerProductSpace.HarmonicOnNhd.le_add_div_mul_div_sub_pow_mul_of_nonneg": {
+   "file": "TauCeti/Analysis/PDE/Harnack/PoissonKernel.lean",
+   "module": "TauCeti.Analysis.PDE.Harnack.PoissonKernel",
+   "line": 204,
+   "end": 215,
+   "start": 197,
+   "kind": "theorem"
+  },
+  "InnerProductSpace.HarmonicOnNhd.le_div_pow_mul_of_nonneg": {
+   "file": "TauCeti/Analysis/PDE/Harnack/Basic.lean",
+   "module": "TauCeti.Analysis.PDE.Harnack.Basic",
+   "line": 67,
+   "end": 88,
+   "start": 63,
+   "kind": "theorem"
+  },
+  "InnerProductSpace.HarmonicOnNhd.le_three_pow_mul_of_nonneg": {
+   "file": "TauCeti/Analysis/PDE/Harnack/Basic.lean",
+   "module": "TauCeti.Analysis.PDE.Harnack.Basic",
+   "line": 93,
+   "end": 104,
+   "start": 90,
+   "kind": "theorem"
+  },
+  "InnerProductSpace.HarmonicOnNhd.norm_iteratedFDeriv_le_of_norm_le": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/IteratedFDeriv.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.IteratedFDeriv",
+   "line": 133,
+   "end": 150,
+   "start": 129,
+   "kind": "theorem"
+  },
+  "InnerProductSpace.HarmonicOnNhd.setAverage_ball_eq": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/MeanValue/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.MeanValue.Basic",
+   "line": 309,
+   "end": 316,
+   "start": 306,
+   "kind": "theorem"
+  },
+  "InnerProductSpace.HarmonicOnNhd.sub_div_mul_div_add_pow_mul_le_of_nonneg": {
+   "file": "TauCeti/Analysis/PDE/Harnack/PoissonKernel.lean",
+   "module": "TauCeti.Analysis.PDE.Harnack.PoissonKernel",
+   "line": 224,
+   "end": 235,
+   "start": 217,
+   "kind": "theorem"
+  },
+  "InnerProductSpace.HarmonicOnNhd.subharmonicOn": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/Subharmonic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.Subharmonic",
+   "line": 102,
+   "end": 107,
+   "start": 101,
+   "kind": "theorem"
+  },
+  "InnerProductSpace.HarmonicOnNhd.weaklyHarmonicOn": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/Weyl.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.Weyl",
+   "line": 238,
+   "end": 241,
+   "start": 237,
+   "kind": "theorem"
+  },
   "IntermediateField.eq_iff_finrank_eq_of_isCyclic": {
    "file": "TauCeti/FieldTheory/Galois/Cyclic.lean",
    "module": "TauCeti.FieldTheory.Galois.Cyclic",
@@ -886,12 +998,44 @@
    "start": 233,
    "kind": "theorem"
   },
+  "IsCoercive.fredholmAlternative_formPerturbation": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Variational/Fredholm.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Variational.Fredholm",
+   "line": 128,
+   "end": 158,
+   "start": 125,
+   "kind": "theorem"
+  },
+  "IsCompact.harnack_inequality": {
+   "file": "TauCeti/Analysis/PDE/Harnack/Basic.lean",
+   "module": "TauCeti.Analysis.PDE.Harnack.Basic",
+   "line": 110,
+   "end": 136,
+   "start": 106,
+   "kind": "theorem"
+  },
+  "IsCompactOperator.existsUnique_forall_apply_eq_of_garding": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Variational/Compatibility.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Variational.Compatibility",
+   "line": 176,
+   "end": 191,
+   "start": 173,
+   "kind": "theorem"
+  },
   "IsCompactOperator.exists_eLpNorm_le_mul_eLpNorm_add_mul_eLpNorm": {
    "file": "TauCeti/Analysis/Normed/Operator/Compact/Ehrling.lean",
    "module": "TauCeti.Analysis.Normed.Operator.Compact.Ehrling",
    "line": 146,
    "end": 158,
    "start": 143,
+   "kind": "theorem"
+  },
+  "IsCompactOperator.exists_forall_apply_eq_iff_of_garding": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Variational/Compatibility.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Variational.Compatibility",
+   "line": 128,
+   "end": 146,
+   "start": 124,
    "kind": "theorem"
   },
   "IsCompactOperator.exists_norm_le_mul_norm_add_mul_norm": {
@@ -926,6 +1070,14 @@
    "start": 153,
    "kind": "theorem"
   },
+  "IsCompactOperator.finiteDimensional_ker_of_garding": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Variational/Compatibility.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Variational.Compatibility",
+   "line": 149,
+   "end": 153,
+   "start": 148,
+   "kind": "theorem"
+  },
   "IsCompactOperator.finiteDimensional_ker_one_sub": {
    "file": "TauCeti/Analysis/Normed/Operator/Compact/RieszTheory.lean",
    "module": "TauCeti.Analysis.Normed.Operator.Compact.RieszTheory",
@@ -948,6 +1100,14 @@
    "line": 108,
    "end": 112,
    "start": 106,
+   "kind": "theorem"
+  },
+  "IsCompactOperator.finrank_ker_flip_eq_finrank_ker_of_garding": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Variational/Compatibility.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Variational.Compatibility",
+   "line": 159,
+   "end": 171,
+   "start": 155,
    "kind": "theorem"
   },
   "IsCompactOperator.isClosed_range_one_sub": {
@@ -1798,12 +1958,44 @@
    "start": 288,
    "kind": "theorem"
   },
+  "Set.IsLipschitzDomain.exists_ae_eq_and_holderOnWith_closure_and_eqOn_frontier_add_divergence": {
+   "file": "TauCeti/Analysis/PDE/Regularity/Boundary/GeneralData.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.Boundary.GeneralData",
+   "line": 221,
+   "end": 264,
+   "start": 206,
+   "kind": "theorem"
+  },
   "Set.IsLipschitzDomain.exists_finite_cover": {
    "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/Basic.lean",
    "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.Basic",
    "line": 520,
    "end": 536,
    "start": 518,
+   "kind": "theorem"
+  },
+  "Set.IsLipschitzDomain.exists_harmonicOnNhd_continuousOn_closure_eqOn_frontier": {
+   "file": "TauCeti/Analysis/PDE/Perron/ExteriorCone.lean",
+   "module": "TauCeti.Analysis.PDE.Perron.ExteriorCone",
+   "line": 307,
+   "end": 312,
+   "start": 304,
+   "kind": "theorem"
+  },
+  "Set.IsLipschitzDomain.exists_isBarrier": {
+   "file": "TauCeti/Analysis/PDE/Perron/ExteriorCone.lean",
+   "module": "TauCeti.Analysis.PDE.Perron.ExteriorCone",
+   "line": 297,
+   "end": 302,
+   "start": 294,
+   "kind": "theorem"
+  },
+  "Set.IsLipschitzDomain.exists_pos_mul_measureReal_ball_le_measureReal_ball_diff": {
+   "file": "TauCeti/Analysis/Sobolev/LipschitzDomain/MeasureDensity.lean",
+   "module": "TauCeti.Analysis.Sobolev.LipschitzDomain.MeasureDensity",
+   "line": 288,
+   "end": 298,
+   "start": 284,
    "kind": "theorem"
   },
   "Set.IsLipschitzDomain.exists_pos_mul_measure_ball_le_measure_ball_inter": {
@@ -3902,6 +4094,22 @@
    "start": 63,
    "kind": "def"
   },
+  "TauCeti.IsBarrier": {
+   "file": "TauCeti/Analysis/PDE/Perron/Barrier.lean",
+   "module": "TauCeti.Analysis.PDE.Perron.Barrier",
+   "line": 82,
+   "end": 90,
+   "start": 79,
+   "kind": "structure"
+  },
+  "TauCeti.IsBarrier.exists_isBarrier_of_inter": {
+   "file": "TauCeti/Analysis/PDE/Perron/Regular.lean",
+   "module": "TauCeti.Analysis.PDE.Perron.Regular",
+   "line": 146,
+   "end": 158,
+   "start": 144,
+   "kind": "theorem"
+  },
   "TauCeti.IsDeltaSystem": {
    "file": "TauCeti/SetTheory/Cardinal/DeltaSystem.lean",
    "module": "TauCeti.SetTheory.Cardinal.DeltaSystem",
@@ -3989,6 +4197,14 @@
    "end": 198,
    "start": 188,
    "kind": "theorem"
+  },
+  "TauCeti.IsWeakBarrier": {
+   "file": "TauCeti/Analysis/PDE/Perron/WeakBarrier.lean",
+   "module": "TauCeti.Analysis.PDE.Perron.WeakBarrier",
+   "line": 76,
+   "end": 80,
+   "start": 73,
+   "kind": "structure"
   },
   "TauCeti.Manifold.christoffelSecondKind": {
    "file": "TauCeti/Geometry/Manifold/VectorBundle/CovariantDerivative/LeviCivita/Christoffel/Basic.lean",
@@ -4270,6 +4486,86 @@
    "start": 196,
    "kind": "theorem"
   },
+  "TauCeti.PDE.CaccioppoliAbove": {
+   "file": "TauCeti/Analysis/PDE/Regularity/LocalBoundedness/DeGiorgiClass.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.LocalBoundedness.DeGiorgiClass",
+   "line": 71,
+   "end": 80,
+   "start": 63,
+   "kind": "def"
+  },
+  "TauCeti.PDE.IsUniformlyEllipticAE.existsUnique_frontierTraceOfIsLipschitzDomain_ae_eq_forall_energyFormH1_eq": {
+   "file": "TauCeti/Analysis/PDE/MixedProblem.lean",
+   "module": "TauCeti.Analysis.PDE.MixedProblem",
+   "line": 893,
+   "end": 923,
+   "start": 880,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.IsUniformlyEllipticAE.existsUnique_sub_mem_w1p0Submodule_forall_energyFormH1_eq": {
+   "file": "TauCeti/Analysis/PDE/FredholmAlternative.lean",
+   "module": "TauCeti.Analysis.PDE.FredholmAlternative",
+   "line": 510,
+   "end": 527,
+   "start": 505,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.IsUniformlyEllipticAE.existsUnique_sub_mem_w1pVanishingOnSubmodule_forall_energyFormH1_eq": {
+   "file": "TauCeti/Analysis/PDE/FredholmAlternative/Mixed.lean",
+   "module": "TauCeti.Analysis.PDE.FredholmAlternative.Mixed",
+   "line": 345,
+   "end": 362,
+   "start": 339,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.IsUniformlyEllipticAE.exists_sub_mem_w1p0Submodule_forall_energyFormH1_eq_iff": {
+   "file": "TauCeti/Analysis/PDE/FredholmAlternative.lean",
+   "module": "TauCeti.Analysis.PDE.FredholmAlternative",
+   "line": 486,
+   "end": 503,
+   "start": 480,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.IsUniformlyEllipticAE.exists_sub_mem_w1pVanishingOnSubmodule_forall_energyFormH1_eq_iff": {
+   "file": "TauCeti/Analysis/PDE/FredholmAlternative/Mixed.lean",
+   "module": "TauCeti.Analysis.PDE.FredholmAlternative.Mixed",
+   "line": 302,
+   "end": 320,
+   "start": 294,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.IsUniformlyEllipticAE.exists_sub_mem_w1pVanishingOnSubmodule_forall_energyFormH1_eq_iff_of_isLipschitzDomainWith": {
+   "file": "TauCeti/Analysis/PDE/FredholmAlternative/Mixed.lean",
+   "module": "TauCeti.Analysis.PDE.FredholmAlternative.Mixed",
+   "line": 471,
+   "end": 491,
+   "start": 464,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.IsUniformlyEllipticAE.finiteDimensional_ker_energyFormH1LVanishingOn": {
+   "file": "TauCeti/Analysis/PDE/FredholmAlternative/Mixed.lean",
+   "module": "TauCeti.Analysis.PDE.FredholmAlternative.Mixed",
+   "line": 325,
+   "end": 337,
+   "start": 322,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.IsUniformlyEllipticAE.isCoercive_energyFormH1LVanishingOn_of_isLipschitzDomain": {
+   "file": "TauCeti/Analysis/PDE/MixedProblem.lean",
+   "module": "TauCeti.Analysis.PDE.MixedProblem",
+   "line": 659,
+   "end": 674,
+   "start": 653,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.IsUniformlyEllipticAE.isCoercive_energyFormH1LVanishingOn_of_mass_lower_bound": {
+   "file": "TauCeti/Analysis/PDE/MixedProblem.lean",
+   "module": "TauCeti.Analysis.PDE.MixedProblem",
+   "line": 460,
+   "end": 469,
+   "start": 455,
+   "kind": "theorem"
+  },
   "TauCeti.PDE.IsWeakSolutionDirichlet": {
    "file": "TauCeti/Analysis/PDE/DirichletProblem.lean",
    "module": "TauCeti.Analysis.PDE.DirichletProblem",
@@ -4278,6 +4574,30 @@
    "start": 263,
    "kind": "def"
   },
+  "TauCeti.PDE.IsWeakSolutionDirichlet.exists_harmonicOnNhd_value_ae_eq_of_memLp": {
+   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/WeakSolution.lean",
+   "module": "TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.WeakSolution",
+   "line": 161,
+   "end": 192,
+   "start": 154,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.IsWeakSolutionDirichlet.value_ae_eq_setIntegral_ballGreenKernel_mul": {
+   "file": "TauCeti/Analysis/PDE/GreenFunction/Representation/Ball.lean",
+   "module": "TauCeti.Analysis.PDE.GreenFunction.Representation.Ball",
+   "line": 298,
+   "end": 314,
+   "start": 293,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.IsWeakSolutionDirichlet.value_ae_eq_setIntegral_planarGreenKernel_mul": {
+   "file": "TauCeti/Analysis/PDE/GreenFunction/Representation/Disk.lean",
+   "module": "TauCeti.Analysis.PDE.GreenFunction.Representation.Disk",
+   "line": 272,
+   "end": 289,
+   "start": 267,
+   "kind": "theorem"
+  },
   "TauCeti.PDE.UniformlyEllipticOn": {
    "file": "TauCeti/Analysis/PDE/Ellipticity/Basic.lean",
    "module": "TauCeti.Analysis.PDE.Ellipticity.Basic",
@@ -4285,6 +4605,46 @@
    "end": 102,
    "start": 91,
    "kind": "def"
+  },
+  "TauCeti.PDE.UniformlyEllipticOn.ae_value_eq_of_frequently_sub_lt_lowerOrder": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/Strong.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.Strong",
+   "line": 194,
+   "end": 255,
+   "start": 186,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.UniformlyEllipticOn.ae_value_eq_of_frequently_sub_lt_of_isCompact_lowerOrder": {
+   "file": "TauCeti/Analysis/PDE/MaximumPrinciple/Strong.lean",
+   "module": "TauCeti.Analysis.PDE.MaximumPrinciple.Strong",
+   "line": 263,
+   "end": 299,
+   "start": 257,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.UniformlyEllipticOn.caccioppoliAbove": {
+   "file": "TauCeti/Analysis/PDE/Regularity/LocalBoundedness/Basic.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.LocalBoundedness.Basic",
+   "line": 141,
+   "end": 150,
+   "start": 139,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.UniformlyEllipticOn.caccioppoliAbove_lowerOrder": {
+   "file": "TauCeti/Analysis/PDE/Regularity/LocalBoundedness/LowerOrder.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.LocalBoundedness.LowerOrder",
+   "line": 105,
+   "end": 123,
+   "start": 103,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.UniformlyEllipticOn.energyFormH1_contDiffComp_nonpos": {
+   "file": "TauCeti/Analysis/PDE/Regularity/Supersolution/Basic.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.Supersolution.Basic",
+   "line": 215,
+   "end": 243,
+   "start": 204,
+   "kind": "theorem"
   },
   "TauCeti.PDE.UniformlyEllipticOn.eq_of_isWeakSolutionDirichlet_of_mass_nonneg_of_measure_ne_top": {
    "file": "TauCeti/Analysis/PDE/MaximumPrinciple/Drift.lean",
@@ -4308,6 +4668,14 @@
    "line": 86,
    "end": 112,
    "start": 79,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.UniformlyEllipticOn.existsUnique_sub_mem_w1pVanishingOnSubmodule_forall_energyFormH1_eq_of_isLipschitzDomainWith": {
+   "file": "TauCeti/Analysis/PDE/FredholmAlternative/Mixed.lean",
+   "module": "TauCeti.Analysis.PDE.FredholmAlternative.Mixed",
+   "line": 534,
+   "end": 553,
+   "start": 528,
    "kind": "theorem"
   },
   "TauCeti.PDE.UniformlyEllipticOn.exists_contDiffOn_ae_eq_of_contDiffOn": {
@@ -4446,6 +4814,14 @@
    "start": 449,
    "kind": "theorem"
   },
+  "TauCeti.PDE.UniformlyEllipticOn.setIntegral_sq_mul_norm_gradient_div_value_sq_le_lowerOrder": {
+   "file": "TauCeti/Analysis/PDE/Regularity/Logarithm.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.Logarithm",
+   "line": 143,
+   "end": 169,
+   "start": 134,
+   "kind": "theorem"
+  },
   "TauCeti.PDE.UniformlyEllipticOn.setIntegral_sq_mul_norm_gradient_sq_le_lowerOrder": {
    "file": "TauCeti/Analysis/PDE/Caccioppoli/LowerOrder.lean",
    "module": "TauCeti.Analysis.PDE.Caccioppoli.LowerOrder",
@@ -4550,6 +4926,14 @@
    "start": 126,
    "kind": "theorem"
   },
+  "TauCeti.PDE.ae_abs_gradient_le_of_forall_integral_eq": {
+   "file": "TauCeti/Analysis/PDE/Regularity/Interval.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.Interval",
+   "line": 318,
+   "end": 357,
+   "start": 309,
+   "kind": "theorem"
+  },
   "TauCeti.PDE.ae_value_le_add_of_toReal_eLpNorm_posPartAbove_le": {
    "file": "TauCeti/Analysis/PDE/MaximumPrinciple/GlobalBoundedness/Basic.lean",
    "module": "TauCeti.Analysis.PDE.MaximumPrinciple.GlobalBoundedness.Basic",
@@ -4566,6 +4950,14 @@
    "start": 52,
    "kind": "def"
   },
+  "TauCeti.PDE.ballTorsionFunction_eq_zero_of_mem_sphere": {
+   "file": "TauCeti/Analysis/PDE/TorsionFunction/Ball.lean",
+   "module": "TauCeti.Analysis.PDE.TorsionFunction.Ball",
+   "line": 79,
+   "end": 82,
+   "start": 78,
+   "kind": "theorem"
+  },
   "TauCeti.PDE.ballTorsionFunction_le_two_div_card": {
    "file": "TauCeti/Analysis/PDE/MaximumPrinciple/AleksandrovBakelmanPucci/Ball.lean",
    "module": "TauCeti.Analysis.PDE.MaximumPrinciple.AleksandrovBakelmanPucci.Ball",
@@ -4580,6 +4972,14 @@
    "line": 301,
    "end": 323,
    "start": 297,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.continuousOn_preciseRepresentative_drift": {
+   "file": "TauCeti/Analysis/PDE/Regularity/HolderContinuity.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.HolderContinuity",
+   "line": 252,
+   "end": 267,
+   "start": 248,
    "kind": "theorem"
   },
   "TauCeti.PDE.energyFormH1": {
@@ -4614,6 +5014,14 @@
    "start": 839,
    "kind": "theorem"
   },
+  "TauCeti.PDE.energyFormH1_toEuclideanLin_add_transpose_eq_of_ae_eq_exp_inner": {
+   "file": "TauCeti/Analysis/PDE/FredholmAlternative/ConstantDrift.lean",
+   "module": "TauCeti.Analysis.PDE.FredholmAlternative.ConstantDrift",
+   "line": 263,
+   "end": 277,
+   "start": 258,
+   "kind": "theorem"
+  },
   "TauCeti.PDE.eqOn_const_of_mul_le_sum_mul_fderiv_fderiv_add_fderiv_of_isMaxOn": {
    "file": "TauCeti/Analysis/PDE/MaximumPrinciple/HopfLemma.lean",
    "module": "TauCeti.Analysis.PDE.MaximumPrinciple.HopfLemma",
@@ -4646,12 +5054,36 @@
    "start": 631,
    "kind": "theorem"
   },
+  "TauCeti.PDE.eq_zero_of_forall_energyFormH1_one_zero_zero_eq_zero": {
+   "file": "TauCeti/Analysis/PDE/FredholmAlternative/WholeSpace.lean",
+   "module": "TauCeti.Analysis.PDE.FredholmAlternative.WholeSpace",
+   "line": 227,
+   "end": 235,
+   "start": 224,
+   "kind": "theorem"
+  },
   "TauCeti.PDE.existsUnique_isWeakSolutionDirichlet_laplacian_of_subset_ball": {
    "file": "TauCeti/Analysis/PDE/DirichletProblem/Poincare.lean",
    "module": "TauCeti.Analysis.PDE.DirichletProblem.Poincare",
    "line": 246,
    "end": 254,
    "start": 239,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.existsUnique_mem_w1pVanishingOnSubmodule_and_forall_setIntegral_eq_Ioo": {
+   "file": "TauCeti/Analysis/PDE/MixedProblem/Interval.lean",
+   "module": "TauCeti.Analysis.PDE.MixedProblem.Interval",
+   "line": 130,
+   "end": 145,
+   "start": 127,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.existsUnique_setIntegral_eq_zero_forall_energyFormH1_eq": {
+   "file": "TauCeti/Analysis/PDE/Neumann/Solvability.lean",
+   "module": "TauCeti.Analysis.PDE.Neumann.Solvability",
+   "line": 194,
+   "end": 226,
+   "start": 184,
    "kind": "theorem"
   },
   "TauCeti.PDE.existsUnique_sub_mem_w1p0Submodule_forall_energyFormH1_eq": {
@@ -4662,12 +5094,100 @@
    "start": 727,
    "kind": "theorem"
   },
+  "TauCeti.PDE.existsUnique_sub_mem_w1pVanishingOnSubmodule_forall_energyFormH1_eq": {
+   "file": "TauCeti/Analysis/PDE/MixedProblem.lean",
+   "module": "TauCeti.Analysis.PDE.MixedProblem",
+   "line": 343,
+   "end": 348,
+   "start": 335,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.existsUnique_w1pVanishingOn_isMinOn_energyFormH1": {
+   "file": "TauCeti/Analysis/PDE/MixedProblem.lean",
+   "module": "TauCeti.Analysis.PDE.MixedProblem",
+   "line": 405,
+   "end": 413,
+   "start": 400,
+   "kind": "theorem"
+  },
   "TauCeti.PDE.exists_ae_abs_value_le_add_of_sub_mem_w1p0Submodule": {
    "file": "TauCeti/Analysis/PDE/MaximumPrinciple/GlobalBoundedness/LowerOrder.lean",
    "module": "TauCeti.Analysis.PDE.MaximumPrinciple.GlobalBoundedness.LowerOrder",
    "line": 1230,
    "end": 1280,
    "start": 1211,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_ae_abs_value_le_mul_add_lowerOrder_of_memLp_add_divergence": {
+   "file": "TauCeti/Analysis/PDE/Regularity/LowerOrder.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.LowerOrder",
+   "line": 796,
+   "end": 847,
+   "start": 778,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_ae_abs_value_le_mul_rpow_mul_add_of_mul_measureReal_le_measureReal_ball_diff": {
+   "file": "TauCeti/Analysis/PDE/Regularity/Boundary/Oscillation.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.Boundary.Oscillation",
+   "line": 1101,
+   "end": 1148,
+   "start": 1085,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_ae_ae_value_le_mul_value_add_lowerOrder_of_memLp_add_divergence": {
+   "file": "TauCeti/Analysis/PDE/Regularity/Harnack/Inhomogeneous.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.Harnack.Inhomogeneous",
+   "line": 580,
+   "end": 652,
+   "start": 565,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_ae_ae_value_le_mul_value_lowerOrder": {
+   "file": "TauCeti/Analysis/PDE/Regularity/Harnack.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.Harnack",
+   "line": 515,
+   "end": 573,
+   "start": 503,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_ae_eq_and_holderOnWith_of_measureReal_ball_diff_add_divergence": {
+   "file": "TauCeti/Analysis/PDE/Regularity/Boundary/ScalarDivergence.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.Boundary.ScalarDivergence",
+   "line": 276,
+   "end": 333,
+   "start": 256,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_ae_inv_value_le_mul_rpow_mul_setIntegral_rpow_lowerOrder": {
+   "file": "TauCeti/Analysis/PDE/Regularity/Supersolution/LowerOrder.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.Supersolution.LowerOrder",
+   "line": 490,
+   "end": 551,
+   "start": 477,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_ae_setAverage_rpow_rpow_inv_le_mul_value_add_lowerOrder_of_memLp_add_divergence": {
+   "file": "TauCeti/Analysis/PDE/Regularity/Harnack/Inhomogeneous.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.Harnack.Inhomogeneous",
+   "line": 439,
+   "end": 515,
+   "start": 425,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_ae_setAverage_rpow_rpow_inv_le_mul_value_lowerOrder": {
+   "file": "TauCeti/Analysis/PDE/Regularity/Harnack.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.Harnack",
+   "line": 400,
+   "end": 467,
+   "start": 387,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_ae_value_le_add_mul_pow_mul_rpow_mul_sqrt_setIntegral_of_caccioppoli": {
+   "file": "TauCeti/Analysis/PDE/Regularity/LocalBoundedness/Iteration.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.LocalBoundedness.Iteration",
+   "line": 847,
+   "end": 864,
+   "start": 827,
    "kind": "theorem"
   },
   "TauCeti.PDE.exists_ae_value_le_add_of_drift": {
@@ -4694,12 +5214,172 @@
    "start": 1009,
    "kind": "theorem"
   },
+  "TauCeti.PDE.exists_ae_value_le_mul_add_of_mul_measureReal_le_measureReal_ball_diff": {
+   "file": "TauCeti/Analysis/PDE/Regularity/Boundary/Oscillation.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.Boundary.Oscillation",
+   "line": 713,
+   "end": 783,
+   "start": 698,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_ae_value_le_mul_add_of_mul_measureReal_le_measureReal_ball_diff_divergence": {
+   "file": "TauCeti/Analysis/PDE/Regularity/Boundary/Divergence.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.Boundary.Divergence",
+   "line": 453,
+   "end": 525,
+   "start": 439,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_ae_value_le_mul_rpow_mul_setIntegral_rpow_lowerOrder": {
+   "file": "TauCeti/Analysis/PDE/Regularity/LocalBoundedness/LowerOrder.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.LocalBoundedness.LowerOrder",
+   "line": 464,
+   "end": 525,
+   "start": 451,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_ae_value_le_sub_mul_sub_lowerOrder": {
+   "file": "TauCeti/Analysis/PDE/Regularity/Oscillation.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.Oscillation",
+   "line": 125,
+   "end": 237,
+   "start": 109,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_ae_value_mem_Icc_add_mul_rpow_mul_rpow_mul_sqrt_setIntegral_drift": {
+   "file": "TauCeti/Analysis/PDE/Regularity/Oscillation.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.Oscillation",
+   "line": 651,
+   "end": 699,
+   "start": 636,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_ae_value_mem_Icc_add_mul_rpow_mul_sub_drift": {
+   "file": "TauCeti/Analysis/PDE/Regularity/Oscillation.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.Oscillation",
+   "line": 549,
+   "end": 609,
+   "start": 537,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_contDiffOn_laplacian_eq_continuousOn_closure_eqOn_frontier": {
+   "file": "TauCeti/Analysis/PDE/Perron/Poisson.lean",
+   "module": "TauCeti.Analysis.PDE.Perron.Poisson",
+   "line": 139,
+   "end": 163,
+   "start": 130,
+   "kind": "theorem"
+  },
   "TauCeti.PDE.exists_energyFormH1_jumpCoefficient_eq_zero_not_exists_wkp_two": {
    "file": "TauCeti/Analysis/PDE/Regularity/JumpCoefficient.lean",
    "module": "TauCeti.Analysis.PDE.Regularity.JumpCoefficient",
    "line": 507,
    "end": 523,
    "start": 496,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_eq_add_const_of_forall_energyFormH1_eq": {
+   "file": "TauCeti/Analysis/PDE/Neumann/Solvability.lean",
+   "module": "TauCeti.Analysis.PDE.Neumann.Solvability",
+   "line": 167,
+   "end": 182,
+   "start": 163,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_forall_energyFormH1_eq_iff": {
+   "file": "TauCeti/Analysis/PDE/Neumann/Solvability.lean",
+   "module": "TauCeti.Analysis.PDE.Neumann.Solvability",
+   "line": 232,
+   "end": 242,
+   "start": 228,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_forall_energyFormH1_eq_setIntegral_add_frontierTrace_iff": {
+   "file": "TauCeti/Analysis/PDE/Neumann/Solvability.lean",
+   "module": "TauCeti.Analysis.PDE.Neumann.Solvability",
+   "line": 320,
+   "end": 369,
+   "start": 310,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_forall_inner_eq_zero_and_not_exists_isWeakSolutionDirichlet_intervalDomain_zero_pi": {
+   "file": "TauCeti/Analysis/PDE/FredholmAlternative/ConstantDrift.lean",
+   "module": "TauCeti.Analysis.PDE.FredholmAlternative.ConstantDrift",
+   "line": 550,
+   "end": 585,
+   "start": 546,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_forall_setIntegral_gradient_mul_gradient_eq_iff_Ioo": {
+   "file": "TauCeti/Analysis/PDE/Neumann/Interval.lean",
+   "module": "TauCeti.Analysis.PDE.Neumann.Interval",
+   "line": 84,
+   "end": 117,
+   "start": 80,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_holderOnWith_preciseRepresentative_drift": {
+   "file": "TauCeti/Analysis/PDE/Regularity/HolderContinuity.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.HolderContinuity",
+   "line": 89,
+   "end": 157,
+   "start": 76,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_holderOnWith_preciseRepresentative_lowerOrder_of_memLp_add_divergence": {
+   "file": "TauCeti/Analysis/PDE/Regularity/LowerOrder.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.LowerOrder",
+   "line": 873,
+   "end": 929,
+   "start": 849,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_holderOnWith_preciseRepresentative_of_isCompact_drift": {
+   "file": "TauCeti/Analysis/PDE/Regularity/HolderContinuity.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.HolderContinuity",
+   "line": 197,
+   "end": 223,
+   "start": 187,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_isLeast_neumannEigenvalue_pos_rayleigh_meanZero_of_isLipschitzDomain": {
+   "file": "TauCeti/Analysis/PDE/Neumann/SecondEigenvalue.lean",
+   "module": "TauCeti.Analysis.PDE.Neumann.SecondEigenvalue",
+   "line": 270,
+   "end": 283,
+   "start": 266,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_isWeakSolutionDirichlet_and_exists_inner_ne_zero_intervalDomain_zero_pi": {
+   "file": "TauCeti/Analysis/PDE/FredholmAlternative/ConstantDrift.lean",
+   "module": "TauCeti.Analysis.PDE.FredholmAlternative.ConstantDrift",
+   "line": 591,
+   "end": 618,
+   "start": 587,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_isWeakSolutionDirichlet_drift_iff_setIntegral_eq_zero_intervalDomain": {
+   "file": "TauCeti/Analysis/PDE/FredholmAlternative/ConstantDrift.lean",
+   "module": "TauCeti.Analysis.PDE.FredholmAlternative.ConstantDrift",
+   "line": 433,
+   "end": 464,
+   "start": 429,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_isWeakSolutionDirichlet_iff_of_garding": {
+   "file": "TauCeti/Analysis/PDE/FredholmAlternative.lean",
+   "module": "TauCeti.Analysis.PDE.FredholmAlternative",
+   "line": 335,
+   "end": 343,
+   "start": 332,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_isWeakSolutionDirichlet_iff_setIntegral_mul_sin_eq_zero_intervalDomain": {
+   "file": "TauCeti/Analysis/PDE/FredholmAlternative/Interval.lean",
+   "module": "TauCeti.Analysis.PDE.FredholmAlternative.Interval",
+   "line": 273,
+   "end": 292,
+   "start": 269,
    "kind": "theorem"
   },
   "TauCeti.PDE.exists_isWeakSolutionDirichlet_laplacian_of_contDiffOn": {
@@ -4710,12 +5390,36 @@
    "start": 243,
    "kind": "theorem"
   },
+  "TauCeti.PDE.exists_isWeakSolutionDirichlet_toEuclideanLin_add_transpose_iff": {
+   "file": "TauCeti/Analysis/PDE/FredholmAlternative/ConstantDrift.lean",
+   "module": "TauCeti.Analysis.PDE.FredholmAlternative.ConstantDrift",
+   "line": 324,
+   "end": 353,
+   "start": 319,
+   "kind": "theorem"
+  },
   "TauCeti.PDE.exists_lowerOrder_eq_restrictL_and_norm_le_of_halfSpace": {
    "file": "TauCeti/Analysis/PDE/Regularity/FlatBoundary/Estimate.lean",
    "module": "TauCeti.Analysis.PDE.Regularity.FlatBoundary.Estimate",
    "line": 211,
    "end": 231,
    "start": 208,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_ne_zero_forall_energyFormH1_eq_iff_intervalDomain": {
+   "file": "TauCeti/Analysis/PDE/Spectrum/Interval/Basic.lean",
+   "module": "TauCeti.Analysis.PDE.Spectrum.Interval.Basic",
+   "line": 1080,
+   "end": 1101,
+   "start": 1067,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_norm_intervalRepresentativeL_le_and_holderWith": {
+   "file": "TauCeti/Analysis/PDE/Regularity/Interval.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.Interval",
+   "line": 613,
+   "end": 669,
+   "start": 603,
    "kind": "theorem"
   },
   "TauCeti.PDE.exists_pos_forall_mul_sub_mul_le_sub_of_mul_le_sum_mul_fderiv_fderiv_add_fderiv": {
@@ -4734,6 +5438,22 @@
    "start": 428,
    "kind": "theorem"
   },
+  "TauCeti.PDE.exists_setAverage_rpow_mul_setAverage_rpow_neg_le_lowerOrder": {
+   "file": "TauCeti/Analysis/PDE/Regularity/Crossover.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.Crossover",
+   "line": 106,
+   "end": 202,
+   "start": 94,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_setAverage_rpow_rpow_inv_le_mul_setAverage_rpow_rpow_inv_lowerOrder": {
+   "file": "TauCeti/Analysis/PDE/Regularity/ReverseHolder.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.ReverseHolder",
+   "line": 827,
+   "end": 890,
+   "start": 814,
+   "kind": "theorem"
+  },
   "TauCeti.PDE.exists_toReal_eLpNorm_gradient_le_of_thickening": {
    "file": "TauCeti/Analysis/PDE/Regularity/Interior/Estimate.lean",
    "module": "TauCeti.Analysis.PDE.Regularity.Interior.Estimate",
@@ -4748,6 +5468,22 @@
    "line": 99,
    "end": 119,
    "start": 89,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_value_ae_eq_cos_and_energyFormH1_eq": {
+   "file": "TauCeti/Analysis/PDE/Spectrum/Interval/Basic.lean",
+   "module": "TauCeti.Analysis.PDE.Spectrum.Interval.Basic",
+   "line": 1032,
+   "end": 1065,
+   "start": 1023,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.exists_w1p_value_ae_eq_slitSolution": {
+   "file": "TauCeti/Analysis/PDE/Regularity/SlitDisc.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.SlitDisc",
+   "line": 354,
+   "end": 370,
+   "start": 351,
    "kind": "theorem"
   },
   "TauCeti.PDE.exists_w1p_value_ae_eq_slitSolution_iff": {
@@ -4774,12 +5510,132 @@
    "start": 523,
    "kind": "theorem"
   },
+  "TauCeti.PDE.finiteDimensional_ker_energyFormH1L0_of_garding": {
+   "file": "TauCeti/Analysis/PDE/FredholmAlternative.lean",
+   "module": "TauCeti.Analysis.PDE.FredholmAlternative",
+   "line": 347,
+   "end": 351,
+   "start": 345,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.finrank_ker_flip_energyFormH1L0_eq_of_garding": {
+   "file": "TauCeti/Analysis/PDE/FredholmAlternative.lean",
+   "module": "TauCeti.Analysis.PDE.FredholmAlternative",
+   "line": 357,
+   "end": 361,
+   "start": 353,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.finrank_ker_flip_energyFormH1LVanishingOn_eq_of_garding": {
+   "file": "TauCeti/Analysis/PDE/FredholmAlternative/Mixed.lean",
+   "module": "TauCeti.Analysis.PDE.FredholmAlternative.Mixed",
+   "line": 209,
+   "end": 214,
+   "start": 204,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.finrank_ker_mixedOperator_laplacian_empty": {
+   "file": "TauCeti/Analysis/PDE/Neumann/Multiplicity.lean",
+   "module": "TauCeti.Analysis.PDE.Neumann.Multiplicity",
+   "line": 96,
+   "end": 103,
+   "start": 91,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.forall_energyFormH1_drift_eq_zero_iff_exists_value_ae_eq_intervalDomain": {
+   "file": "TauCeti/Analysis/PDE/FredholmAlternative/ConstantDrift.lean",
+   "module": "TauCeti.Analysis.PDE.FredholmAlternative.ConstantDrift",
+   "line": 395,
+   "end": 408,
+   "start": 392,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.forall_energyFormH1_drift_flip_eq_zero_iff_exists_value_ae_eq_intervalDomain": {
+   "file": "TauCeti/Analysis/PDE/FredholmAlternative/ConstantDrift.lean",
+   "module": "TauCeti.Analysis.PDE.FredholmAlternative.ConstantDrift",
+   "line": 413,
+   "end": 427,
+   "start": 410,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.forall_energyFormH1_eq_zero_iff_exists_value_ae_eq_intervalDomain": {
+   "file": "TauCeti/Analysis/PDE/FredholmAlternative/Interval.lean",
+   "module": "TauCeti.Analysis.PDE.FredholmAlternative.Interval",
+   "line": 193,
+   "end": 211,
+   "start": 189,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.forall_energyFormH1_one_zero_zero_eq_zero_iff_exists_isLocallyConstant": {
+   "file": "TauCeti/Analysis/PDE/Neumann/Kernel.lean",
+   "module": "TauCeti.Analysis.PDE.Neumann.Kernel",
+   "line": 63,
+   "end": 70,
+   "start": 60,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.forall_energyFormH1_toEuclideanLin_add_transpose_eq_zero_iff": {
+   "file": "TauCeti/Analysis/PDE/FredholmAlternative/ConstantDrift.lean",
+   "module": "TauCeti.Analysis.PDE.FredholmAlternative.ConstantDrift",
+   "line": 282,
+   "end": 293,
+   "start": 279,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.forall_energyFormH1_toEuclideanLin_add_transpose_flip_eq_zero_iff": {
+   "file": "TauCeti/Analysis/PDE/FredholmAlternative/ConstantDrift.lean",
+   "module": "TauCeti.Analysis.PDE.FredholmAlternative.ConstantDrift",
+   "line": 301,
+   "end": 317,
+   "start": 295,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.forall_existsUnique_forall_energyFormH1_eq_iff_intervalDomain": {
+   "file": "TauCeti/Analysis/PDE/FredholmAlternative/Interval.lean",
+   "module": "TauCeti.Analysis.PDE.FredholmAlternative.Interval",
+   "line": 350,
+   "end": 362,
+   "start": 346,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.forall_inner_gradient_eq_iff_of_isLeast_neumannEigenvalue_pos": {
+   "file": "TauCeti/Analysis/PDE/Neumann/SecondEigenvalue.lean",
+   "module": "TauCeti.Analysis.PDE.Neumann.SecondEigenvalue",
+   "line": 206,
+   "end": 219,
+   "start": 199,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.forall_setIntegral_gradient_mul_gradient_eq_iff_Ioo": {
+   "file": "TauCeti/Analysis/PDE/Neumann/Interval.lean",
+   "module": "TauCeti.Analysis.PDE.Neumann.Interval",
+   "line": 124,
+   "end": 164,
+   "start": 119,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.forall_setIntegral_gradient_mul_gradient_eq_sub_iff_Ioo_zero_one": {
+   "file": "TauCeti/Analysis/PDE/Neumann/Interval.lean",
+   "module": "TauCeti.Analysis.PDE.Neumann.Interval",
+   "line": 184,
+   "end": 197,
+   "start": 180,
+   "kind": "theorem"
+  },
   "TauCeti.PDE.harmonicOnNhd_slitSolution_slitUnitDisc": {
    "file": "TauCeti/Analysis/PDE/Regularity/SlitDisc.lean",
    "module": "TauCeti.Analysis.PDE.Regularity.SlitDisc",
    "line": 183,
    "end": 185,
    "start": 182,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.holderWith_slitSolution": {
+   "file": "TauCeti/Analysis/PDE/Regularity/SlitDisc.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.SlitDisc",
+   "line": 226,
+   "end": 238,
+   "start": 224,
    "kind": "theorem"
   },
   "TauCeti.PDE.image_gradient_ballTorsionFunction_ball": {
@@ -4798,6 +5654,38 @@
    "start": 184,
    "kind": "theorem"
   },
+  "TauCeti.PDE.isLeast_neumannEigenvalue_pos_intervalDomain": {
+   "file": "TauCeti/Analysis/PDE/Spectrum/Interval/Basic.lean",
+   "module": "TauCeti.Analysis.PDE.Spectrum.Interval.Basic",
+   "line": 915,
+   "end": 928,
+   "start": 912,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.isLeast_rayleigh_meanZero_intervalDomain": {
+   "file": "TauCeti/Analysis/PDE/Spectrum/Interval/Basic.lean",
+   "module": "TauCeti.Analysis.PDE.Spectrum.Interval.Basic",
+   "line": 937,
+   "end": 945,
+   "start": 930,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.isMinOn_iff_mixedSolutionL_eq": {
+   "file": "TauCeti/Analysis/PDE/MixedProblem.lean",
+   "module": "TauCeti.Analysis.PDE.MixedProblem",
+   "line": 386,
+   "end": 397,
+   "start": 382,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.isWeakSolutionDirichlet_iff_exists_value_ae_eq_intervalDomain_of_ae_eq_sin": {
+   "file": "TauCeti/Analysis/PDE/FredholmAlternative/Interval.lean",
+   "module": "TauCeti.Analysis.PDE.FredholmAlternative.Interval",
+   "line": 469,
+   "end": 493,
+   "start": 463,
+   "kind": "theorem"
+  },
   "TauCeti.PDE.isWeakSolutionDirichlet_iff_forall_testFunction": {
    "file": "TauCeti/Analysis/PDE/DirichletProblem.lean",
    "module": "TauCeti.Analysis.PDE.DirichletProblem",
@@ -4806,12 +5694,28 @@
    "start": 406,
    "kind": "theorem"
   },
+  "TauCeti.PDE.isWeakSolutionDirichlet_neg_one_iff_intervalDomain_zero_pi_of_ae_eq_sin_two_mul": {
+   "file": "TauCeti/Analysis/PDE/FredholmAlternative/Interval.lean",
+   "module": "TauCeti.Analysis.PDE.FredholmAlternative.Interval",
+   "line": 565,
+   "end": 577,
+   "start": 560,
+   "kind": "theorem"
+  },
   "TauCeti.PDE.isWeakSolutionDirichlet_one_zero_zero_iff_forall_neg_setIntegral_laplacian_mul_eq": {
    "file": "TauCeti/Analysis/PDE/WeakLaplacian.lean",
    "module": "TauCeti.Analysis.PDE.WeakLaplacian",
    "line": 118,
    "end": 125,
    "start": 114,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.laplacian_ballTorsionFunction": {
+   "file": "TauCeti/Analysis/PDE/TorsionFunction/Ball.lean",
+   "module": "TauCeti.Analysis.PDE.TorsionFunction.Ball",
+   "line": 136,
+   "end": 142,
+   "start": 134,
    "kind": "theorem"
   },
   "TauCeti.PDE.le_add_mul_eLpNorm_negPart_div_det_rpow": {
@@ -4910,6 +5814,22 @@
    "start": 255,
    "kind": "theorem"
   },
+  "TauCeti.PDE.mem_w1pVanishingOnSubmodule_and_forall_setIntegral_eq_iff_Ioo_zero_one": {
+   "file": "TauCeti/Analysis/PDE/MixedProblem/Interval.lean",
+   "module": "TauCeti.Analysis.PDE.MixedProblem.Interval",
+   "line": 152,
+   "end": 165,
+   "start": 149,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.mem_w1pVanishingOnSubmodule_and_forall_setIntegral_gradient_mul_gradient_eq_iff_Ioo": {
+   "file": "TauCeti/Analysis/PDE/MixedProblem/Interval.lean",
+   "module": "TauCeti.Analysis.PDE.MixedProblem.Interval",
+   "line": 81,
+   "end": 125,
+   "start": 77,
+   "kind": "theorem"
+  },
   "TauCeti.PDE.meyersCoefficient": {
    "file": "TauCeti/Analysis/PDE/Regularity/Meyers/Example.lean",
    "module": "TauCeti.Analysis.PDE.Regularity.Meyers.Example",
@@ -4926,12 +5846,36 @@
    "start": 374,
    "kind": "def"
   },
+  "TauCeti.PDE.mixedForcingL": {
+   "file": "TauCeti/Analysis/PDE/MixedProblem.lean",
+   "module": "TauCeti.Analysis.PDE.MixedProblem",
+   "line": 729,
+   "end": 737,
+   "start": 719,
+   "kind": "def"
+  },
+  "TauCeti.PDE.mul_add_le_mul_div_of_forall_exists_holderOnWith": {
+   "file": "TauCeti/Analysis/PDE/Regularity/DeGiorgiExponent.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.DeGiorgiExponent",
+   "line": 75,
+   "end": 109,
+   "start": 65,
+   "kind": "theorem"
+  },
   "TauCeti.PDE.mul_exp_le_sum_mul_fderiv_fderiv_add_fderiv_exp_inner": {
    "file": "TauCeti/Analysis/PDE/MaximumPrinciple/NonDivergence/Basic.lean",
    "module": "TauCeti.Analysis.PDE.MaximumPrinciple.NonDivergence.Basic",
    "line": 237,
    "end": 267,
    "start": 234,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.norm_mixedSolutionL_sub_le": {
+   "file": "TauCeti/Analysis/PDE/MixedProblem.lean",
+   "module": "TauCeti.Analysis.PDE.MixedProblem",
+   "line": 424,
+   "end": 436,
+   "start": 421,
    "kind": "theorem"
   },
   "TauCeti.PDE.norm_sub_le_of_sub_mem_w1p0Submodule_of_forall_energyFormH1_eq": {
@@ -4942,6 +5886,38 @@
    "start": 807,
    "kind": "theorem"
   },
+  "TauCeti.PDE.not_exists_forall_holderOnWith_preciseRepresentative_closedBall": {
+   "file": "TauCeti/Analysis/PDE/Regularity/HolderContinuity/Scaling.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.HolderContinuity.Scaling",
+   "line": 138,
+   "end": 195,
+   "start": 128,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.not_exists_forall_holderOnWith_preciseRepresentative_of_isCompact": {
+   "file": "TauCeti/Analysis/PDE/Regularity/HolderContinuity/Scaling.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.HolderContinuity.Scaling",
+   "line": 208,
+   "end": 224,
+   "start": 197,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.not_exists_forall_setIntegral_gradient_mul_gradient_eq_Ioo_zero_one": {
+   "file": "TauCeti/Analysis/PDE/Neumann/Interval.lean",
+   "module": "TauCeti.Analysis.PDE.Neumann.Interval",
+   "line": 170,
+   "end": 178,
+   "start": 168,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.not_exists_isWeakSolutionDirichlet_neg_one_intervalDomain_zero_pi_of_ae_eq_one": {
+   "file": "TauCeti/Analysis/PDE/FredholmAlternative/Interval.lean",
+   "module": "TauCeti.Analysis.PDE.FredholmAlternative.Interval",
+   "line": 530,
+   "end": 544,
+   "start": 528,
+   "kind": "theorem"
+  },
   "TauCeti.PDE.not_exists_wkp_two_value_ae_eq_jumpSolution": {
    "file": "TauCeti/Analysis/PDE/Regularity/JumpCoefficient.lean",
    "module": "TauCeti.Analysis.PDE.Regularity.JumpCoefficient",
@@ -4950,12 +5926,36 @@
    "start": 456,
    "kind": "theorem"
   },
+  "TauCeti.PDE.not_holderOnWith_slitSolution": {
+   "file": "TauCeti/Analysis/PDE/Regularity/SlitDisc.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.SlitDisc",
+   "line": 263,
+   "end": 292,
+   "start": 260,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.not_isCoercive_energyFormH1L0_intervalDomain_of_le": {
+   "file": "TauCeti/Analysis/PDE/FredholmAlternative/Interval.lean",
+   "module": "TauCeti.Analysis.PDE.FredholmAlternative.Interval",
+   "line": 370,
+   "end": 385,
+   "start": 364,
+   "kind": "theorem"
+  },
   "TauCeti.PDE.not_isCoercive_energyFormH1L0_top": {
    "file": "TauCeti/Analysis/PDE/EnergyForm/Poincare.lean",
    "module": "TauCeti.Analysis.PDE.EnergyForm.Poincare",
    "line": 134,
    "end": 177,
    "start": 126,
+   "kind": "theorem"
+  },
+  "TauCeti.PDE.not_isWeakSolutionDirichlet_one_zero_zero_of_integral_ne_zero": {
+   "file": "TauCeti/Analysis/PDE/FredholmAlternative/WholeSpace.lean",
+   "module": "TauCeti.Analysis.PDE.FredholmAlternative.WholeSpace",
+   "line": 166,
+   "end": 222,
+   "start": 157,
    "kind": "theorem"
   },
   "TauCeti.PDE.pos_of_hasDerivWithinAt_of_mul_le_sum_mul_fderiv_fderiv_add_fderiv": {
@@ -4990,6 +5990,14 @@
    "start": 170,
    "kind": "def"
   },
+  "TauCeti.PDE.setOf_sub_mem_w1pVanishingOnSubmodule_forall_energyFormH1_eq_eq_vadd": {
+   "file": "TauCeti/Analysis/PDE/FredholmAlternative/Mixed.lean",
+   "module": "TauCeti.Analysis.PDE.FredholmAlternative.Mixed",
+   "line": 125,
+   "end": 154,
+   "start": 118,
+   "kind": "theorem"
+  },
   "TauCeti.PDE.slitSolution": {
    "file": "TauCeti/Analysis/PDE/Regularity/SlitDisc.lean",
    "module": "TauCeti.Analysis.PDE.Regularity.SlitDisc",
@@ -4997,6 +6005,14 @@
    "end": 85,
    "start": 82,
    "kind": "def"
+  },
+  "TauCeti.PDE.slitSolution_polar": {
+   "file": "TauCeti/Analysis/PDE/Regularity/SlitDisc.lean",
+   "module": "TauCeti.Analysis.PDE.Regularity.SlitDisc",
+   "line": 121,
+   "end": 137,
+   "start": 119,
+   "kind": "theorem"
   },
   "TauCeti.PDE.sum_mul_fderiv_fderiv_nonpos_of_isLocalMax": {
    "file": "TauCeti/Analysis/PDE/MaximumPrinciple/NonDivergence/Basic.lean",
@@ -5580,6 +6596,54 @@
    "line": 58,
    "end": 61,
    "start": 57,
+   "kind": "theorem"
+  },
+  "TauCeti.SubharmonicOn": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/Subharmonic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.Subharmonic",
+   "line": 87,
+   "end": 91,
+   "start": 84,
+   "kind": "structure"
+  },
+  "TauCeti.SubharmonicOn.const_smul": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/Subharmonic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.Subharmonic",
+   "line": 197,
+   "end": 202,
+   "start": 196,
+   "kind": "theorem"
+  },
+  "TauCeti.SubharmonicOn.le_of_forall_frontier_eventually_le": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/Subharmonic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.Subharmonic",
+   "line": 392,
+   "end": 432,
+   "start": 388,
+   "kind": "theorem"
+  },
+  "TauCeti.SubharmonicOn.le_of_le_frontier": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/Subharmonic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.Subharmonic",
+   "line": 224,
+   "end": 261,
+   "start": 221,
+   "kind": "theorem"
+  },
+  "TauCeti.SubharmonicOn.le_of_le_frontier_of_isBoundedUnder": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/RemovableSingularity.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.RemovableSingularity",
+   "line": 159,
+   "end": 176,
+   "start": 153,
+   "kind": "theorem"
+  },
+  "TauCeti.SubharmonicOn.sup": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/Subharmonic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.Subharmonic",
+   "line": 187,
+   "end": 194,
+   "start": 186,
    "kind": "theorem"
   },
   "TauCeti.TriangleOrder.IsHyperbolic": {
@@ -7486,6 +8550,14 @@
    "start": 86,
    "kind": "theorem"
   },
+  "TauCeti.W1p.exists_setLIntegral_exp_mul_abs_value_sub_setAverage_ball_le": {
+   "file": "TauCeti/Analysis/Sobolev/W1p/BoundedMeanOscillation.lean",
+   "module": "TauCeti.Analysis.Sobolev.W1p.BoundedMeanOscillation",
+   "line": 274,
+   "end": 323,
+   "start": 266,
+   "kind": "theorem"
+  },
   "TauCeti.W1p.exists_sobolevEmbeddingL_of_inv_sub_inv_le": {
    "file": "TauCeti/Analysis/Sobolev/W1p/SobolevEmbedding.lean",
    "module": "TauCeti.Analysis.Sobolev.W1p.SobolevEmbedding",
@@ -8030,6 +9102,14 @@
    "start": 372,
    "kind": "theorem"
   },
+  "TauCeti.W1p.sub_mul_measureReal_mul_measureReal_le_of_eq_ball": {
+   "file": "TauCeti/Analysis/Sobolev/Poincare/Wirtinger/DeGiorgi.lean",
+   "module": "TauCeti.Analysis.Sobolev.Poincare.Wirtinger.DeGiorgi",
+   "line": 221,
+   "end": 234,
+   "start": 215,
+   "kind": "theorem"
+  },
   "TauCeti.W1p.tendsto_eLpNorm_inv_mul_value_comp_add_smul_sub_sub_inner_gradient": {
    "file": "TauCeti/Analysis/Sobolev/W1p/TangentialDerivative.lean",
    "module": "TauCeti.Analysis.Sobolev.W1p.TangentialDerivative",
@@ -8220,6 +9300,14 @@
    "line": 299,
    "end": 331,
    "start": 294,
+   "kind": "theorem"
+  },
+  "TauCeti.WeaklyHarmonicOn.exists_harmonicOnNhd_ae_eq": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/Weyl.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.Weyl",
+   "line": 416,
+   "end": 430,
+   "start": 413,
    "kind": "theorem"
   },
   "TauCeti.Wkp": {
@@ -8758,6 +9846,14 @@
    "start": 150,
    "kind": "theorem"
   },
+  "TauCeti.abs_perronSolution_sub_perronSolution_le": {
+   "file": "TauCeti/Analysis/PDE/Perron/Basic.lean",
+   "module": "TauCeti.Analysis.PDE.Perron.Basic",
+   "line": 253,
+   "end": 266,
+   "start": 250,
+   "kind": "theorem"
+  },
   "TauCeti.abs_sub_div_one_sub_mul_le_pseudoHyperbolicExpr": {
    "file": "TauCeti/Analysis/Complex/Conformal/Hyperbolic/Triangle.lean",
    "module": "TauCeti.Analysis.Complex.Conformal.Hyperbolic.Triangle",
@@ -8772,6 +9868,14 @@
    "line": 68,
    "end": 79,
    "start": 65,
+   "kind": "theorem"
+  },
+  "TauCeti.ae_setIntegral_ballGreenKernel_eq": {
+   "file": "TauCeti/Analysis/PDE/GreenFunction/Representation/Ball.lean",
+   "module": "TauCeti.Analysis.PDE.GreenFunction.Representation.Ball",
+   "line": 325,
+   "end": 343,
+   "start": 320,
    "kind": "theorem"
   },
   "TauCeti.aefinStronglyMeasurable_iff_scalar_tests": {
@@ -8860,6 +9964,78 @@
    "line": 99,
    "end": 146,
    "start": 93,
+   "kind": "theorem"
+  },
+  "TauCeti.ballGreenKernel": {
+   "file": "TauCeti/Analysis/PDE/GreenFunction/Ball.lean",
+   "module": "TauCeti.Analysis.PDE.GreenFunction.Ball",
+   "line": 310,
+   "end": 311,
+   "start": 307,
+   "kind": "def"
+  },
+  "TauCeti.ballGreenKernel_comm": {
+   "file": "TauCeti/Analysis/PDE/GreenFunction/Ball.lean",
+   "module": "TauCeti.Analysis.PDE.GreenFunction.Ball",
+   "line": 325,
+   "end": 328,
+   "start": 324,
+   "kind": "theorem"
+  },
+  "TauCeti.ballGreenKernel_eq_zero_of_norm_eq_one_right": {
+   "file": "TauCeti/Analysis/PDE/GreenFunction/Ball.lean",
+   "module": "TauCeti.Analysis.PDE.GreenFunction.Ball",
+   "line": 332,
+   "end": 336,
+   "start": 330,
+   "kind": "theorem"
+  },
+  "TauCeti.ballGreenKernel_le_newtonianKernel_sub": {
+   "file": "TauCeti/Analysis/PDE/GreenFunction/Ball.lean",
+   "module": "TauCeti.Analysis.PDE.GreenFunction.Ball",
+   "line": 410,
+   "end": 413,
+   "start": 408,
+   "kind": "theorem"
+  },
+  "TauCeti.ballGreenKernel_pos": {
+   "file": "TauCeti/Analysis/PDE/GreenFunction/Ball.lean",
+   "module": "TauCeti.Analysis.PDE.GreenFunction.Ball",
+   "line": 365,
+   "end": 380,
+   "start": 363,
+   "kind": "theorem"
+  },
+  "TauCeti.ballPoissonIntegral": {
+   "file": "TauCeti/Analysis/PDE/PoissonIntegral/Ball.lean",
+   "module": "TauCeti.Analysis.PDE.PoissonIntegral.Ball",
+   "line": 141,
+   "end": 143,
+   "start": 134,
+   "kind": "def"
+  },
+  "TauCeti.ballPoissonKernel": {
+   "file": "TauCeti/Analysis/PDE/GreenFunction/Ball.lean",
+   "module": "TauCeti.Analysis.PDE.GreenFunction.Ball",
+   "line": 477,
+   "end": 479,
+   "start": 470,
+   "kind": "def"
+  },
+  "TauCeti.ballPoissonKernel_le_of_dist_le_half_of_le_dist": {
+   "file": "TauCeti/Analysis/PDE/GreenFunction/BoundaryConcentration.lean",
+   "module": "TauCeti.Analysis.PDE.GreenFunction.BoundaryConcentration",
+   "line": 34,
+   "end": 57,
+   "start": 32,
+   "kind": "theorem"
+  },
+  "TauCeti.ballPoissonKernel_pos_on_sphere": {
+   "file": "TauCeti/Analysis/PDE/GreenFunction/Ball.lean",
+   "module": "TauCeti.Analysis.PDE.GreenFunction.Ball",
+   "line": 507,
+   "end": 514,
+   "start": 506,
    "kind": "theorem"
   },
   "TauCeti.besselKernel": {
@@ -9054,6 +10230,22 @@
    "start": 57,
    "kind": "def"
   },
+  "TauCeti.circleAverage_planarNewtonianKernel_sub_of_abs_le_norm_sub": {
+   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Planar/BallPotential.lean",
+   "module": "TauCeti.Analysis.PDE.FundamentalSolution.Planar.BallPotential",
+   "line": 113,
+   "end": 117,
+   "start": 110,
+   "kind": "theorem"
+  },
+  "TauCeti.circleAverage_planarNewtonianKernel_sub_of_norm_sub_le_abs": {
+   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Planar/BallPotential.lean",
+   "module": "TauCeti.Analysis.PDE.FundamentalSolution.Planar.BallPotential",
+   "line": 122,
+   "end": 126,
+   "start": 119,
+   "kind": "theorem"
+  },
   "TauCeti.classifyingSpaceFundamentalGroupMulEquiv": {
    "file": "TauCeti/AlgebraicTopology/ClassifyingSpace/EilenbergMacLane.lean",
    "module": "TauCeti.AlgebraicTopology.ClassifyingSpace.EilenbergMacLane",
@@ -9068,6 +10260,30 @@
    "line": 133,
    "end": 155,
    "start": 131,
+   "kind": "theorem"
+  },
+  "TauCeti.contDiff_newtonianKernel_convolution": {
+   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Potential.lean",
+   "module": "TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Potential",
+   "line": 94,
+   "end": 96,
+   "start": 93,
+   "kind": "theorem"
+  },
+  "TauCeti.contDiff_planarNewtonianKernel_convolution": {
+   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Planar/Potential.lean",
+   "module": "TauCeti.Analysis.PDE.FundamentalSolution.Planar.Potential",
+   "line": 91,
+   "end": 93,
+   "start": 89,
+   "kind": "theorem"
+  },
+  "TauCeti.continuousOn_integral_ballGreenKernel_mul": {
+   "file": "TauCeti/Analysis/PDE/GreenFunction/Representation/Ball.lean",
+   "module": "TauCeti.Analysis.PDE.GreenFunction.Representation.Ball",
+   "line": 222,
+   "end": 228,
+   "start": 219,
    "kind": "theorem"
   },
   "TauCeti.cosh_hyperbolicDist": {
@@ -9198,6 +10414,22 @@
    "start": 223,
    "kind": "theorem"
   },
+  "TauCeti.eqOn_ballPoissonIntegral_of_harmonicOnNhd": {
+   "file": "TauCeti/Analysis/PDE/PoissonIntegral/Ball.lean",
+   "module": "TauCeti.Analysis.PDE.PoissonIntegral.Ball",
+   "line": 417,
+   "end": 431,
+   "start": 414,
+   "kind": "theorem"
+  },
+  "TauCeti.eqOn_closure_perronSolution_of_continuousOn": {
+   "file": "TauCeti/Analysis/PDE/Perron/Basic.lean",
+   "module": "TauCeti.Analysis.PDE.Perron.Basic",
+   "line": 272,
+   "end": 284,
+   "start": 268,
+   "kind": "theorem"
+  },
   "TauCeti.eqOn_id_of_isFixedPt_of_isFixedPt": {
    "file": "TauCeti/Analysis/Complex/Conformal/SchwarzPick/FixedPoint.lean",
    "module": "TauCeti.Analysis.Complex.Conformal.SchwarzPick.FixedPoint",
@@ -9212,6 +10444,22 @@
    "line": 100,
    "end": 111,
    "start": 94,
+   "kind": "theorem"
+  },
+  "TauCeti.eq_newtonianKernel_convolution_of_laplacian_eq_neg": {
+   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Potential.lean",
+   "module": "TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Potential",
+   "line": 507,
+   "end": 522,
+   "start": 504,
+   "kind": "theorem"
+  },
+  "TauCeti.eq_planarNewtonianKernel_convolution_of_laplacian_eq_neg": {
+   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Planar/Potential.lean",
+   "module": "TauCeti.Analysis.PDE.FundamentalSolution.Planar.Potential",
+   "line": 214,
+   "end": 228,
+   "start": 211,
    "kind": "theorem"
   },
   "TauCeti.eq_zero_of_trace_iteratedGradient_eq_zero_of_hasC11GraphBoundary": {
@@ -9236,6 +10484,14 @@
    "line": 184,
    "end": 196,
    "start": 181,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_continuousOn_frontier_not_exists_harmonicOnNhd_eqOn_frontier": {
+   "file": "TauCeti/Analysis/PDE/Perron/Regular.lean",
+   "module": "TauCeti.Analysis.PDE.Perron.Regular",
+   "line": 250,
+   "end": 259,
+   "start": 246,
    "kind": "theorem"
   },
   "TauCeti.exists_eLpNorm_le_mul_eLpNorm_rpow_mul_eLpNorm_rpow_of_hasWeakFDerivOn": {
@@ -9270,12 +10526,84 @@
    "start": 244,
    "kind": "theorem"
   },
+  "TauCeti.exists_harmonicOnNhd_ball_continuousOn_closedBall_eqOn_sphere": {
+   "file": "TauCeti/Analysis/PDE/PoissonIntegral/Ball.lean",
+   "module": "TauCeti.Analysis.PDE.PoissonIntegral.Ball",
+   "line": 443,
+   "end": 476,
+   "start": 437,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_harmonicOnNhd_ball_eq_add_div_sub_pow_mul": {
+   "file": "TauCeti/Analysis/PDE/Harnack/PoissonKernel.lean",
+   "module": "TauCeti.Analysis.PDE.Harnack.PoissonKernel",
+   "line": 286,
+   "end": 321,
+   "start": 279,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_harmonicOnNhd_continuousOn_closure_eqOn_frontier_of_isPreconnected": {
+   "file": "TauCeti/Analysis/PDE/Perron/Continuum.lean",
+   "module": "TauCeti.Analysis.PDE.Perron.Continuum",
+   "line": 315,
+   "end": 323,
+   "start": 310,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_harmonicOnNhd_continuousOn_closure_eqOn_frontier_of_isWeakBarrier": {
+   "file": "TauCeti/Analysis/PDE/Perron/WeakBarrier.lean",
+   "module": "TauCeti.Analysis.PDE.Perron.WeakBarrier",
+   "line": 434,
+   "end": 439,
+   "start": 430,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_harmonicOnNhd_continuousOn_halfSpace_eq": {
+   "file": "TauCeti/Analysis/PDE/PoissonIntegral/HalfSpace.lean",
+   "module": "TauCeti.Analysis.PDE.PoissonIntegral.HalfSpace",
+   "line": 479,
+   "end": 510,
+   "start": 475,
+   "kind": "theorem"
+  },
   "TauCeti.exists_hasWeakLineDerivOn_and_norm_le_of_tendsto": {
    "file": "TauCeti/Analysis/Sobolev/WeakDeriv/WeakLimit.lean",
    "module": "TauCeti.Analysis.Sobolev.WeakDeriv.WeakLimit",
    "line": 135,
    "end": 162,
    "start": 130,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_isBarrier_iff_of_inter_eq": {
+   "file": "TauCeti/Analysis/PDE/Perron/Regular.lean",
+   "module": "TauCeti.Analysis.PDE.Perron.Regular",
+   "line": 163,
+   "end": 166,
+   "start": 160,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_isBarrier_of_exterior_cone": {
+   "file": "TauCeti/Analysis/PDE/Perron/ExteriorCone.lean",
+   "module": "TauCeti.Analysis.PDE.Perron.ExteriorCone",
+   "line": 250,
+   "end": 271,
+   "start": 246,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_isBarrier_of_forall_isWeakBarrier": {
+   "file": "TauCeti/Analysis/PDE/Perron/WeakBarrier.lean",
+   "module": "TauCeti.Analysis.PDE.Perron.WeakBarrier",
+   "line": 400,
+   "end": 428,
+   "start": 397,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_isBarrier_of_isPreconnected": {
+   "file": "TauCeti/Analysis/PDE/Perron/Continuum.lean",
+   "module": "TauCeti.Analysis.PDE.Perron.Continuum",
+   "line": 271,
+   "end": 308,
+   "start": 267,
    "kind": "theorem"
   },
   "TauCeti.exists_isChangeOfVariables_normalHalfSpace_of_contDiff": {
@@ -9382,6 +10710,14 @@
    "start": 222,
    "kind": "theorem"
   },
+  "TauCeti.exists_mem_lebesgueSpineDomain_mul_norm_le_inner": {
+   "file": "TauCeti/Analysis/PDE/Perron/LebesgueSpine.lean",
+   "module": "TauCeti.Analysis.PDE.Perron.LebesgueSpine",
+   "line": 684,
+   "end": 692,
+   "start": 679,
+   "kind": "theorem"
+  },
   "TauCeti.exists_mem_unitDiscAut_apply_eq": {
    "file": "TauCeti/Analysis/Complex/Conformal/UnitDisc/Automorphism/Group.lean",
    "module": "TauCeti.Analysis.Complex.Conformal.UnitDisc.Automorphism.Group",
@@ -9412,6 +10748,14 @@
    "line": 139,
    "end": 161,
    "start": 136,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_setLIntegral_exp_mul_norm_sub_setAverage_ball_le": {
+   "file": "TauCeti/MeasureTheory/Integral/JohnNirenberg.lean",
+   "module": "TauCeti.MeasureTheory.Integral.JohnNirenberg",
+   "line": 1034,
+   "end": 1085,
+   "start": 1027,
    "kind": "theorem"
   },
   "TauCeti.exists_subseq_forall_isBounded_tendsto_eLpNorm_restrictOfSubsetL_of_hasWeakLineDerivOn": {
@@ -9446,6 +10790,54 @@
    "start": 343,
    "kind": "theorem"
   },
+  "TauCeti.fderiv_ballGreenKernel_normal": {
+   "file": "TauCeti/Analysis/PDE/GreenFunction/Ball.lean",
+   "module": "TauCeti.Analysis.PDE.GreenFunction.Ball",
+   "line": 658,
+   "end": 679,
+   "start": 654,
+   "kind": "theorem"
+  },
+  "TauCeti.fderiv_halfSpaceGreenKernel_normal": {
+   "file": "TauCeti/Analysis/PDE/GreenFunction/HalfSpace.lean",
+   "module": "TauCeti.Analysis.PDE.GreenFunction.HalfSpace",
+   "line": 279,
+   "end": 304,
+   "start": 277,
+   "kind": "theorem"
+  },
+  "TauCeti.fderiv_newtonianKernel": {
+   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Basic.lean",
+   "module": "TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Basic",
+   "line": 265,
+   "end": 276,
+   "start": 263,
+   "kind": "theorem"
+  },
+  "TauCeti.fderiv_planarGreenKernelDisk_normal": {
+   "file": "TauCeti/Analysis/PDE/GreenFunction/Poisson.lean",
+   "module": "TauCeti.Analysis.PDE.GreenFunction.Poisson",
+   "line": 142,
+   "end": 165,
+   "start": 140,
+   "kind": "theorem"
+  },
+  "TauCeti.fderiv_planarGreenKernelHalfPlane_normal": {
+   "file": "TauCeti/Analysis/PDE/GreenFunction/HalfPlane.lean",
+   "module": "TauCeti.Analysis.PDE.GreenFunction.HalfPlane",
+   "line": 268,
+   "end": 275,
+   "start": 264,
+   "kind": "theorem"
+  },
+  "TauCeti.fderiv_planarNewtonianKernel": {
+   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Planar/Basic.lean",
+   "module": "TauCeti.Analysis.PDE.FundamentalSolution.Planar.Basic",
+   "line": 205,
+   "end": 211,
+   "start": 203,
+   "kind": "theorem"
+  },
   "TauCeti.finite_dirichletCompetitors": {
    "file": "TauCeti/MeasureTheory/Group/DirichletDomain/Basic.lean",
    "module": "TauCeti.MeasureTheory.Group.DirichletDomain.Basic",
@@ -9468,6 +10860,14 @@
    "line": 157,
    "end": 163,
    "start": 156,
+   "kind": "theorem"
+  },
+  "TauCeti.forall_mem_frontier_exists_isBarrier_iff": {
+   "file": "TauCeti/Analysis/PDE/Perron/Regular.lean",
+   "module": "TauCeti.Analysis.PDE.Perron.Regular",
+   "line": 188,
+   "end": 195,
+   "start": 184,
    "kind": "theorem"
   },
   "TauCeti.forall_pseudoHyperbolicExpr_map_eq_of_pseudoHyperbolicExpr_map_eq": {
@@ -9516,6 +10916,262 @@
    "line": 103,
    "end": 107,
    "start": 98,
+   "kind": "theorem"
+  },
+  "TauCeti.halfSpaceGreenKernel": {
+   "file": "TauCeti/Analysis/PDE/GreenFunction/HalfSpace.lean",
+   "module": "TauCeti.Analysis.PDE.GreenFunction.HalfSpace",
+   "line": 46,
+   "end": 49,
+   "start": 43,
+   "kind": "def"
+  },
+  "TauCeti.halfSpaceGreenKernel_comm": {
+   "file": "TauCeti/Analysis/PDE/GreenFunction/HalfSpace.lean",
+   "module": "TauCeti.Analysis.PDE.GreenFunction.HalfSpace",
+   "line": 58,
+   "end": 64,
+   "start": 57,
+   "kind": "theorem"
+  },
+  "TauCeti.halfSpaceGreenKernel_eq_zero_of_inner_eq_zero_right": {
+   "file": "TauCeti/Analysis/PDE/GreenFunction/HalfSpace.lean",
+   "module": "TauCeti.Analysis.PDE.GreenFunction.HalfSpace",
+   "line": 67,
+   "end": 72,
+   "start": 66,
+   "kind": "theorem"
+  },
+  "TauCeti.halfSpaceGreenKernel_pos": {
+   "file": "TauCeti/Analysis/PDE/GreenFunction/HalfSpace.lean",
+   "module": "TauCeti.Analysis.PDE.GreenFunction.HalfSpace",
+   "line": 83,
+   "end": 89,
+   "start": 81,
+   "kind": "theorem"
+  },
+  "TauCeti.halfSpacePoissonIntegral": {
+   "file": "TauCeti/Analysis/PDE/PoissonIntegral/HalfSpace.lean",
+   "module": "TauCeti.Analysis.PDE.PoissonIntegral.HalfSpace",
+   "line": 204,
+   "end": 205,
+   "start": 201,
+   "kind": "def"
+  },
+  "TauCeti.halfSpacePoissonIntegral_const": {
+   "file": "TauCeti/Analysis/PDE/PoissonIntegral/HalfSpace.lean",
+   "module": "TauCeti.Analysis.PDE.PoissonIntegral.HalfSpace",
+   "line": 242,
+   "end": 245,
+   "start": 241,
+   "kind": "theorem"
+  },
+  "TauCeti.halfSpacePoissonIntegral_mono": {
+   "file": "TauCeti/Analysis/PDE/PoissonIntegral/HalfSpace.lean",
+   "module": "TauCeti.Analysis.PDE.PoissonIntegral.HalfSpace",
+   "line": 249,
+   "end": 255,
+   "start": 247,
+   "kind": "theorem"
+  },
+  "TauCeti.halfSpacePoissonKernel": {
+   "file": "TauCeti/Analysis/PDE/GreenFunction/HalfSpace.lean",
+   "module": "TauCeti.Analysis.PDE.GreenFunction.HalfSpace",
+   "line": 122,
+   "end": 127,
+   "start": 120,
+   "kind": "def"
+  },
+  "TauCeti.halfSpacePoissonKernel_pos": {
+   "file": "TauCeti/Analysis/PDE/GreenFunction/HalfSpace.lean",
+   "module": "TauCeti.Analysis.PDE.GreenFunction.HalfSpace",
+   "line": 162,
+   "end": 170,
+   "start": 161,
+   "kind": "theorem"
+  },
+  "TauCeti.harmonicAt_kelvinTransform_iff": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/Kelvin.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.Kelvin",
+   "line": 200,
+   "end": 206,
+   "start": 198,
+   "kind": "theorem"
+  },
+  "TauCeti.harmonicAt_planarGreenKernelDisk": {
+   "file": "TauCeti/Analysis/PDE/GreenFunction/Disk.lean",
+   "module": "TauCeti.Analysis.PDE.GreenFunction.Disk",
+   "line": 50,
+   "end": 66,
+   "start": 49,
+   "kind": "theorem"
+  },
+  "TauCeti.harmonicOnNhd_ballGreenKernel": {
+   "file": "TauCeti/Analysis/PDE/GreenFunction/Ball.lean",
+   "module": "TauCeti.Analysis.PDE.GreenFunction.Ball",
+   "line": 354,
+   "end": 361,
+   "start": 353,
+   "kind": "theorem"
+  },
+  "TauCeti.harmonicOnNhd_ballPoissonIntegral": {
+   "file": "TauCeti/Analysis/PDE/PoissonIntegral/Ball.lean",
+   "module": "TauCeti.Analysis.PDE.PoissonIntegral.Ball",
+   "line": 182,
+   "end": 206,
+   "start": 179,
+   "kind": "theorem"
+  },
+  "TauCeti.harmonicOnNhd_ballPoissonKernel_left": {
+   "file": "TauCeti/Analysis/PDE/GreenFunction/Ball.lean",
+   "module": "TauCeti.Analysis.PDE.GreenFunction.Ball",
+   "line": 650,
+   "end": 652,
+   "start": 648,
+   "kind": "theorem"
+  },
+  "TauCeti.harmonicOnNhd_comp_const_add_smul_iff": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/Dilation.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.Dilation",
+   "line": 90,
+   "end": 95,
+   "start": 85,
+   "kind": "theorem"
+  },
+  "TauCeti.harmonicOnNhd_comp_linearIsometryEquiv_right_iff": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/Isometry.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.Isometry",
+   "line": 135,
+   "end": 138,
+   "start": 133,
+   "kind": "theorem"
+  },
+  "TauCeti.harmonicOnNhd_halfSpaceGreenKernel": {
+   "file": "TauCeti/Analysis/PDE/GreenFunction/HalfSpace.lean",
+   "module": "TauCeti.Analysis.PDE.GreenFunction.HalfSpace",
+   "line": 99,
+   "end": 108,
+   "start": 98,
+   "kind": "theorem"
+  },
+  "TauCeti.harmonicOnNhd_halfSpacePoissonIntegral": {
+   "file": "TauCeti/Analysis/PDE/PoissonIntegral/HalfSpace.lean",
+   "module": "TauCeti.Analysis.PDE.PoissonIntegral.HalfSpace",
+   "line": 466,
+   "end": 473,
+   "start": 464,
+   "kind": "theorem"
+  },
+  "TauCeti.harmonicOnNhd_halfSpacePoissonKernel_left": {
+   "file": "TauCeti/Analysis/PDE/GreenFunction/HalfSpace.lean",
+   "module": "TauCeti.Analysis.PDE.GreenFunction.HalfSpace",
+   "line": 192,
+   "end": 196,
+   "start": 190,
+   "kind": "theorem"
+  },
+  "TauCeti.harmonicOnNhd_iSup_of_monotone": {
+   "file": "TauCeti/Analysis/PDE/Harnack/Convergence.lean",
+   "module": "TauCeti.Analysis.PDE.Harnack.Convergence",
+   "line": 101,
+   "end": 107,
+   "start": 98,
+   "kind": "theorem"
+  },
+  "TauCeti.harmonicOnNhd_iff_continuousOn_setAverage_ball_eq": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/MeanValue/Converse.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.MeanValue.Converse",
+   "line": 117,
+   "end": 124,
+   "start": 112,
+   "kind": "theorem"
+  },
+  "TauCeti.harmonicOnNhd_iff_weaklyHarmonicOn": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/Weyl.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.Weyl",
+   "line": 435,
+   "end": 442,
+   "start": 432,
+   "kind": "theorem"
+  },
+  "TauCeti.harmonicOnNhd_ite_neg_comp_hyperplaneReflection": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/Reflection.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.Reflection",
+   "line": 394,
+   "end": 421,
+   "start": 387,
+   "kind": "theorem"
+  },
+  "TauCeti.harmonicOnNhd_newtonianKernel": {
+   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Basic.lean",
+   "module": "TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Basic",
+   "line": 378,
+   "end": 381,
+   "start": 377,
+   "kind": "theorem"
+  },
+  "TauCeti.harmonicOnNhd_newtonianKernel_convolution": {
+   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Potential.lean",
+   "module": "TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Potential",
+   "line": 110,
+   "end": 129,
+   "start": 107,
+   "kind": "theorem"
+  },
+  "TauCeti.harmonicOnNhd_of_setAverage_ball_eq": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/MeanValue/Converse.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.MeanValue.Converse",
+   "line": 69,
+   "end": 110,
+   "start": 66,
+   "kind": "theorem"
+  },
+  "TauCeti.harmonicOnNhd_of_tendstoLocallyUniformlyOn": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/Convergence.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.Convergence",
+   "line": 91,
+   "end": 105,
+   "start": 87,
+   "kind": "theorem"
+  },
+  "TauCeti.harmonicOnNhd_perronSolution": {
+   "file": "TauCeti/Analysis/PDE/Perron/Basic.lean",
+   "module": "TauCeti.Analysis.PDE.Perron.Basic",
+   "line": 477,
+   "end": 490,
+   "start": 471,
+   "kind": "theorem"
+  },
+  "TauCeti.harmonicOnNhd_planarGreenKernelHalfPlane": {
+   "file": "TauCeti/Analysis/PDE/GreenFunction/HalfPlane.lean",
+   "module": "TauCeti.Analysis.PDE.GreenFunction.HalfPlane",
+   "line": 160,
+   "end": 163,
+   "start": 158,
+   "kind": "theorem"
+  },
+  "TauCeti.harmonicOnNhd_planarNewtonianKernel": {
+   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Planar/Basic.lean",
+   "module": "TauCeti.Analysis.PDE.FundamentalSolution.Planar.Basic",
+   "line": 137,
+   "end": 139,
+   "start": 136,
+   "kind": "theorem"
+  },
+  "TauCeti.harmonicOnNhd_planarNewtonianKernel_convolution": {
+   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Planar/Potential.lean",
+   "module": "TauCeti.Analysis.PDE.FundamentalSolution.Planar.Potential",
+   "line": 106,
+   "end": 119,
+   "start": 104,
+   "kind": "theorem"
+  },
+  "TauCeti.harmonicOnNhd_update_limUnder_of_isBoundedUnder": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/RemovableSingularity.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.RemovableSingularity",
+   "line": 228,
+   "end": 249,
+   "start": 225,
    "kind": "theorem"
   },
   "TauCeti.hasBoundedSublevelsOn_iff_forall_exists_le_of_le_norm": {
@@ -9574,12 +11230,36 @@
    "start": 314,
    "kind": "theorem"
   },
+  "TauCeti.hasWeakFDerivOn_newtonianKernel": {
+   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/DistributionalLaplacian.lean",
+   "module": "TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.DistributionalLaplacian",
+   "line": 163,
+   "end": 168,
+   "start": 161,
+   "kind": "theorem"
+  },
+  "TauCeti.hasWeakFDerivOn_newtonianKernel_convolution": {
+   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/WeakSolution.lean",
+   "module": "TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.WeakSolution",
+   "line": 105,
+   "end": 112,
+   "start": 101,
+   "kind": "theorem"
+  },
   "TauCeti.hasWeakFDerivOn_of_tendsto_lintegral_enorm_sub": {
    "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Limit.lean",
    "module": "TauCeti.Analysis.Sobolev.WeakDeriv.Limit",
    "line": 89,
    "end": 114,
    "start": 86,
+   "kind": "theorem"
+  },
+  "TauCeti.hasWeakFDerivOn_planarNewtonianKernel": {
+   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Planar/DistributionalLaplacian.lean",
+   "module": "TauCeti.Analysis.PDE.FundamentalSolution.Planar.DistributionalLaplacian",
+   "line": 267,
+   "end": 272,
+   "start": 265,
    "kind": "theorem"
   },
   "TauCeti.hasWeakIteratedLineDerivOn_iff": {
@@ -9726,12 +11406,52 @@
    "start": 137,
    "kind": "theorem"
   },
+  "TauCeti.integral_ballGreenKernel_mul_eq_zero_of_norm_eq_one": {
+   "file": "TauCeti/Analysis/PDE/GreenFunction/Representation/Ball.lean",
+   "module": "TauCeti.Analysis.PDE.GreenFunction.Representation.Ball",
+   "line": 232,
+   "end": 234,
+   "start": 230,
+   "kind": "theorem"
+  },
+  "TauCeti.integral_ballPoissonKernel": {
+   "file": "TauCeti/Analysis/PDE/PoissonIntegral/Ball.lean",
+   "module": "TauCeti.Analysis.PDE.PoissonIntegral.Ball",
+   "line": 90,
+   "end": 122,
+   "start": 86,
+   "kind": "theorem"
+  },
   "TauCeti.integral_besselKernel": {
    "file": "TauCeti/Analysis/Sobolev/BesselPotential/Kernel.lean",
    "module": "TauCeti.Analysis.Sobolev.BesselPotential.Kernel",
    "line": 145,
    "end": 154,
    "start": 143,
+   "kind": "theorem"
+  },
+  "TauCeti.integral_fderiv_newtonianKernel_sub_sphere_normal": {
+   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Flux.lean",
+   "module": "TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Flux",
+   "line": 66,
+   "end": 86,
+   "start": 63,
+   "kind": "theorem"
+  },
+  "TauCeti.integral_fderiv_planarNewtonianKernel_sub_circle_normal": {
+   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Planar/Flux.lean",
+   "module": "TauCeti.Analysis.PDE.FundamentalSolution.Planar.Flux",
+   "line": 94,
+   "end": 101,
+   "start": 92,
+   "kind": "theorem"
+  },
+  "TauCeti.integral_halfSpacePoissonKernel": {
+   "file": "TauCeti/Analysis/PDE/PoissonIntegral/HalfSpace.lean",
+   "module": "TauCeti.Analysis.PDE.PoissonIntegral.HalfSpace",
+   "line": 169,
+   "end": 199,
+   "start": 167,
    "kind": "theorem"
   },
   "TauCeti.integral_hyperplane_norm_rpow_le_integral_halfSpace": {
@@ -9742,12 +11462,68 @@
    "start": 120,
    "kind": "theorem"
   },
+  "TauCeti.integral_laplacian_mul_ballGreenKernel": {
+   "file": "TauCeti/Analysis/PDE/GreenFunction/DistributionalLaplacian.lean",
+   "module": "TauCeti.Analysis.PDE.GreenFunction.DistributionalLaplacian",
+   "line": 42,
+   "end": 85,
+   "start": 38,
+   "kind": "theorem"
+  },
+  "TauCeti.integral_laplacian_mul_newtonianKernel_convolution": {
+   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/WeakSolution.lean",
+   "module": "TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.WeakSolution",
+   "line": 117,
+   "end": 123,
+   "start": 114,
+   "kind": "theorem"
+  },
+  "TauCeti.integral_laplacian_mul_newtonianKernel_sub": {
+   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/DistributionalLaplacian.lean",
+   "module": "TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.DistributionalLaplacian",
+   "line": 209,
+   "end": 217,
+   "start": 207,
+   "kind": "theorem"
+  },
+  "TauCeti.integral_laplacian_mul_planarNewtonianKernel_sub": {
+   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Planar/DistributionalLaplacian.lean",
+   "module": "TauCeti.Analysis.PDE.FundamentalSolution.Planar.DistributionalLaplacian",
+   "line": 312,
+   "end": 319,
+   "start": 310,
+   "kind": "theorem"
+  },
   "TauCeti.integral_smul_inv_smul_sub_eq": {
    "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Translation/DifferenceQuotient.lean",
    "module": "TauCeti.Analysis.Sobolev.WeakDeriv.Translation.DifferenceQuotient",
    "line": 263,
    "end": 284,
    "start": 261,
+   "kind": "theorem"
+  },
+  "TauCeti.integral_toSphere_le_integral_toSphere_of_laplacian_nonneg": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/MeanValue/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.MeanValue.Basic",
+   "line": 498,
+   "end": 507,
+   "start": 494,
+   "kind": "theorem"
+  },
+  "TauCeti.integral_toSphere_newtonianKernel_sub_smul_of_lt_norm": {
+   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/BallPotential.lean",
+   "module": "TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.BallPotential",
+   "line": 126,
+   "end": 135,
+   "start": 122,
+   "kind": "theorem"
+  },
+  "TauCeti.integral_toSphere_newtonianKernel_sub_smul_of_norm_lt": {
+   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/BallPotential.lean",
+   "module": "TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.BallPotential",
+   "line": 141,
+   "end": 178,
+   "start": 137,
    "kind": "theorem"
   },
   "TauCeti.inv_smul_dirichletFace": {
@@ -9764,6 +11540,38 @@
    "line": 45,
    "end": 59,
    "start": 43,
+   "kind": "theorem"
+  },
+  "TauCeti.isBarrier_log_norm_sub": {
+   "file": "TauCeti/Analysis/PDE/Perron/Barrier.lean",
+   "module": "TauCeti.Analysis.PDE.Perron.Barrier",
+   "line": 294,
+   "end": 309,
+   "start": 290,
+   "kind": "theorem"
+  },
+  "TauCeti.isBarrier_newtonianKernel_sub": {
+   "file": "TauCeti/Analysis/PDE/Perron/Barrier.lean",
+   "module": "TauCeti.Analysis.PDE.Perron.Barrier",
+   "line": 272,
+   "end": 288,
+   "start": 268,
+   "kind": "theorem"
+  },
+  "TauCeti.isBarrier_norm_sub_of_finrank_eq_one": {
+   "file": "TauCeti/Analysis/PDE/Perron/Regular.lean",
+   "module": "TauCeti.Analysis.PDE.Perron.Regular",
+   "line": 264,
+   "end": 272,
+   "start": 261,
+   "kind": "theorem"
+  },
+  "TauCeti.isBarrier_norm_sub_rpow_mul_sub_exp": {
+   "file": "TauCeti/Analysis/PDE/Perron/ExteriorCone.lean",
+   "module": "TauCeti.Analysis.PDE.Perron.ExteriorCone",
+   "line": 228,
+   "end": 244,
+   "start": 223,
    "kind": "theorem"
   },
   "TauCeti.isBounded_dirichletDomain_inter_thickPart": {
@@ -10062,6 +11870,70 @@
    "start": 66,
    "kind": "theorem"
   },
+  "TauCeti.laplacian_integral_ballGreenKernel_mul": {
+   "file": "TauCeti/Analysis/PDE/GreenFunction/Representation/Ball.lean",
+   "module": "TauCeti.Analysis.PDE.GreenFunction.Representation.Ball",
+   "line": 243,
+   "end": 255,
+   "start": 236,
+   "kind": "theorem"
+  },
+  "TauCeti.laplacian_kelvinTransform": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/Kelvin.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.Kelvin",
+   "line": 152,
+   "end": 185,
+   "start": 150,
+   "kind": "theorem"
+  },
+  "TauCeti.laplacian_newtonianKernel_convolution": {
+   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Potential.lean",
+   "module": "TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Potential",
+   "line": 100,
+   "end": 105,
+   "start": 98,
+   "kind": "theorem"
+  },
+  "TauCeti.laplacian_planarNewtonianKernel_convolution": {
+   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Planar/Potential.lean",
+   "module": "TauCeti.Analysis.PDE.FundamentalSolution.Planar.Potential",
+   "line": 97,
+   "end": 102,
+   "start": 95,
+   "kind": "theorem"
+  },
+  "TauCeti.le_average_toSphere_of_laplacian_nonneg": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/MeanValue/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.MeanValue.Basic",
+   "line": 434,
+   "end": 439,
+   "start": 431,
+   "kind": "theorem"
+  },
+  "TauCeti.le_setAverage_ball_of_laplacian_nonneg": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/MeanValue/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.MeanValue.Basic",
+   "line": 482,
+   "end": 490,
+   "start": 479,
+   "kind": "theorem"
+  },
+  "TauCeti.lebesgueSpineDomain": {
+   "file": "TauCeti/Analysis/PDE/Perron/LebesgueSpine.lean",
+   "module": "TauCeti.Analysis.PDE.Perron.LebesgueSpine",
+   "line": 129,
+   "end": 130,
+   "start": 127,
+   "kind": "def"
+  },
+  "TauCeti.lebesgueSpinePotential": {
+   "file": "TauCeti/Analysis/PDE/Perron/LebesgueSpine.lean",
+   "module": "TauCeti.Analysis.PDE.Perron.LebesgueSpine",
+   "line": 119,
+   "end": 120,
+   "start": 115,
+   "kind": "def"
+  },
   "TauCeti.legendreSym_five_eq_one_iff": {
    "file": "TauCeti/NumberTheory/LegendreSymbol/Five.lean",
    "module": "TauCeti.NumberTheory.LegendreSymbol.Five",
@@ -10076,6 +11948,38 @@
    "line": 275,
    "end": 284,
    "start": 272,
+   "kind": "theorem"
+  },
+  "TauCeti.locallyIntegrable_fderiv_newtonianKernel": {
+   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Distribution.lean",
+   "module": "TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Distribution",
+   "line": 132,
+   "end": 170,
+   "start": 128,
+   "kind": "theorem"
+  },
+  "TauCeti.locallyIntegrable_fderiv_planarNewtonianKernel": {
+   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Planar/DistributionalLaplacian.lean",
+   "module": "TauCeti.Analysis.PDE.FundamentalSolution.Planar.DistributionalLaplacian",
+   "line": 97,
+   "end": 102,
+   "start": 95,
+   "kind": "theorem"
+  },
+  "TauCeti.locallyIntegrable_newtonianKernel": {
+   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Distribution.lean",
+   "module": "TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Distribution",
+   "line": 74,
+   "end": 109,
+   "start": 69,
+   "kind": "theorem"
+  },
+  "TauCeti.locallyIntegrable_planarNewtonianKernel": {
+   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Planar/DistributionalLaplacian.lean",
+   "module": "TauCeti.Analysis.PDE.FundamentalSolution.Planar.DistributionalLaplacian",
+   "line": 80,
+   "end": 84,
+   "start": 79,
    "kind": "theorem"
   },
   "TauCeti.lowerSemicontinuous_norm_rpow_comp_toWeakSpace_symm": {
@@ -10174,6 +12078,14 @@
    "start": 95,
    "kind": "theorem"
   },
+  "TauCeti.mul_setIntegral_ball_le_mul_integral_toSphere_of_laplacian_nonneg": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/MeanValue/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.MeanValue.Basic",
+   "line": 547,
+   "end": 557,
+   "start": 542,
+   "kind": "theorem"
+  },
   "TauCeti.mycielski": {
    "file": "TauCeti/Topology/Baire/Mycielski.lean",
    "module": "TauCeti.Topology.Baire.Mycielski",
@@ -10206,6 +12118,14 @@
    "start": 276,
    "kind": "theorem"
   },
+  "TauCeti.newtonianKernel": {
+   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Basic.lean",
+   "module": "TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Basic",
+   "line": 65,
+   "end": 68,
+   "start": 58,
+   "kind": "def"
+  },
   "TauCeti.norm_deriv_div_one_sub_norm_sq_le": {
    "file": "TauCeti/Analysis/Complex/Conformal/SchwarzPick/Derivative.lean",
    "module": "TauCeti.Analysis.Complex.Conformal.SchwarzPick.Derivative",
@@ -10236,6 +12156,14 @@
    "line": 52,
    "end": 64,
    "start": 47,
+   "kind": "theorem"
+  },
+  "TauCeti.norm_newtonianKernel_convolution_le": {
+   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Potential.lean",
+   "module": "TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Potential",
+   "line": 166,
+   "end": 190,
+   "start": 160,
    "kind": "theorem"
   },
   "TauCeti.norm_normedBumpLp_le_one": {
@@ -10342,12 +12270,36 @@
    "start": 671,
    "kind": "theorem"
   },
+  "TauCeti.not_exists_harmonicOnNhd_lebesgueSpineDomain_eq_norm": {
+   "file": "TauCeti/Analysis/PDE/Perron/LebesgueSpine.lean",
+   "module": "TauCeti.Analysis.PDE.Perron.LebesgueSpine",
+   "line": 668,
+   "end": 677,
+   "start": 664,
+   "kind": "theorem"
+  },
   "TauCeti.not_hasWeakLineDerivOn_indicator_Ioo": {
    "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Translation/IntervalIndicator.lean",
    "module": "TauCeti.Analysis.Sobolev.WeakDeriv.Translation.IntervalIndicator",
    "line": 87,
    "end": 97,
    "start": 84,
+   "kind": "theorem"
+  },
+  "TauCeti.not_isBarrier_lebesgueSpineDomain": {
+   "file": "TauCeti/Analysis/PDE/Perron/LebesgueSpine.lean",
+   "module": "TauCeti.Analysis.PDE.Perron.LebesgueSpine",
+   "line": 628,
+   "end": 662,
+   "start": 625,
+   "kind": "theorem"
+  },
+  "TauCeti.not_isBarrier_of_mem_nhdsNE": {
+   "file": "TauCeti/Analysis/PDE/Perron/Regular.lean",
+   "module": "TauCeti.Analysis.PDE.Perron.Regular",
+   "line": 201,
+   "end": 244,
+   "start": 199,
    "kind": "theorem"
   },
   "TauCeti.not_isLipschitzDomain_roomsAndPassages": {
@@ -10428,6 +12380,94 @@
    "line": 202,
    "end": 203,
    "start": 192,
+   "kind": "def"
+  },
+  "TauCeti.perronFamily": {
+   "file": "TauCeti/Analysis/PDE/Perron/Basic.lean",
+   "module": "TauCeti.Analysis.PDE.Perron.Basic",
+   "line": 146,
+   "end": 147,
+   "start": 144,
+   "kind": "def"
+  },
+  "TauCeti.perronSolution": {
+   "file": "TauCeti/Analysis/PDE/Perron/Basic.lean",
+   "module": "TauCeti.Analysis.PDE.Perron.Basic",
+   "line": 170,
+   "end": 171,
+   "start": 162,
+   "kind": "def"
+  },
+  "TauCeti.perronSolution_mono": {
+   "file": "TauCeti/Analysis/PDE/Perron/Basic.lean",
+   "module": "TauCeti.Analysis.PDE.Perron.Basic",
+   "line": 243,
+   "end": 248,
+   "start": 240,
+   "kind": "theorem"
+  },
+  "TauCeti.planarGreenKernelDisk": {
+   "file": "TauCeti/Analysis/PDE/GreenFunction/Disk.lean",
+   "module": "TauCeti.Analysis.PDE.GreenFunction.Disk",
+   "line": 35,
+   "end": 36,
+   "start": 33,
+   "kind": "def"
+  },
+  "TauCeti.planarGreenKernelDisk_eq_zero_of_norm_sub_eq": {
+   "file": "TauCeti/Analysis/PDE/GreenFunction/Disk.lean",
+   "module": "TauCeti.Analysis.PDE.GreenFunction.Disk",
+   "line": 69,
+   "end": 73,
+   "start": 68,
+   "kind": "theorem"
+  },
+  "TauCeti.planarGreenKernelHalfPlane": {
+   "file": "TauCeti/Analysis/PDE/GreenFunction/HalfPlane.lean",
+   "module": "TauCeti.Analysis.PDE.GreenFunction.HalfPlane",
+   "line": 79,
+   "end": 80,
+   "start": 76,
+   "kind": "def"
+  },
+  "TauCeti.planarGreenKernelHalfPlane_comm": {
+   "file": "TauCeti/Analysis/PDE/GreenFunction/HalfPlane.lean",
+   "module": "TauCeti.Analysis.PDE.GreenFunction.HalfPlane",
+   "line": 89,
+   "end": 95,
+   "start": 88,
+   "kind": "theorem"
+  },
+  "TauCeti.planarGreenKernelHalfPlane_pos": {
+   "file": "TauCeti/Analysis/PDE/GreenFunction/HalfPlane.lean",
+   "module": "TauCeti.Analysis.PDE.GreenFunction.HalfPlane",
+   "line": 135,
+   "end": 140,
+   "start": 134,
+   "kind": "theorem"
+  },
+  "TauCeti.planarGreenKernel_comm": {
+   "file": "TauCeti/Analysis/PDE/GreenFunction/Planar.lean",
+   "module": "TauCeti.Analysis.PDE.GreenFunction.Planar",
+   "line": 68,
+   "end": 70,
+   "start": 67,
+   "kind": "theorem"
+  },
+  "TauCeti.planarGreenKernel_pos": {
+   "file": "TauCeti/Analysis/PDE/GreenFunction/Planar.lean",
+   "module": "TauCeti.Analysis.PDE.GreenFunction.Planar",
+   "line": 137,
+   "end": 147,
+   "start": 136,
+   "kind": "theorem"
+  },
+  "TauCeti.planarNewtonianKernel": {
+   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Planar/Basic.lean",
+   "module": "TauCeti.Analysis.PDE.FundamentalSolution.Planar.Basic",
+   "line": 63,
+   "end": 64,
+   "start": 58,
    "kind": "def"
   },
   "TauCeti.pseudoHyperbolicCenter": {
@@ -10614,6 +12654,38 @@
    "start": 513,
    "kind": "theorem"
   },
+  "TauCeti.setIntegral_ball_newtonianKernel_sub_of_le_norm_sub": {
+   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/BallPotential.lean",
+   "module": "TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.BallPotential",
+   "line": 206,
+   "end": 217,
+   "start": 203,
+   "kind": "theorem"
+  },
+  "TauCeti.setIntegral_ball_newtonianKernel_sub_of_norm_sub_le": {
+   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/BallPotential.lean",
+   "module": "TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.BallPotential",
+   "line": 276,
+   "end": 309,
+   "start": 268,
+   "kind": "theorem"
+  },
+  "TauCeti.setIntegral_ball_planarNewtonianKernel_sub_of_le_norm_sub": {
+   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Planar/BallPotential.lean",
+   "module": "TauCeti.Analysis.PDE.FundamentalSolution.Planar.BallPotential",
+   "line": 147,
+   "end": 156,
+   "start": 144,
+   "kind": "theorem"
+  },
+  "TauCeti.setIntegral_ball_planarNewtonianKernel_sub_of_norm_sub_le": {
+   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Planar/BallPotential.lean",
+   "module": "TauCeti.Analysis.PDE.FundamentalSolution.Planar.BallPotential",
+   "line": 166,
+   "end": 180,
+   "start": 158,
+   "kind": "theorem"
+  },
   "TauCeti.setLAverage_enorm_log_norm_sub_setAverage_ball_zero_eq": {
    "file": "TauCeti/MeasureTheory/Function/BoundedMeanOscillation/Log.lean",
    "module": "TauCeti.MeasureTheory.Function.BoundedMeanOscillation.Log",
@@ -10710,12 +12782,44 @@
    "start": 123,
    "kind": "theorem"
   },
+  "TauCeti.tendstoLocallyUniformlyOn_iSup_of_monotone": {
+   "file": "TauCeti/Analysis/PDE/Harnack/Convergence.lean",
+   "module": "TauCeti.Analysis.PDE.Harnack.Convergence",
+   "line": 65,
+   "end": 96,
+   "start": 62,
+   "kind": "theorem"
+  },
+  "TauCeti.tendsto_atTop_of_monotone_of_not_bddAbove": {
+   "file": "TauCeti/Analysis/PDE/Harnack/Convergence.lean",
+   "module": "TauCeti.Analysis.PDE.Harnack.Convergence",
+   "line": 113,
+   "end": 144,
+   "start": 109,
+   "kind": "theorem"
+  },
+  "TauCeti.tendsto_ballPoissonIntegral": {
+   "file": "TauCeti/Analysis/PDE/PoissonIntegral/Ball.lean",
+   "module": "TauCeti.Analysis.PDE.PoissonIntegral.Ball",
+   "line": 324,
+   "end": 375,
+   "start": 321,
+   "kind": "theorem"
+  },
   "TauCeti.tendsto_eLpNorm_normed_convolution_sub": {
    "file": "TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean",
    "module": "TauCeti.MeasureTheory.Function.Lp.ApproximateIdentity.Basic",
    "line": 320,
    "end": 328,
    "start": 316,
+   "kind": "theorem"
+  },
+  "TauCeti.tendsto_halfSpacePoissonIntegral": {
+   "file": "TauCeti/Analysis/PDE/PoissonIntegral/HalfSpace.lean",
+   "module": "TauCeti.Analysis.PDE.PoissonIntegral.HalfSpace",
+   "line": 340,
+   "end": 383,
+   "start": 337,
    "kind": "theorem"
   },
   "TauCeti.tendsto_hyperbolicDist_div_norm_sub": {
@@ -10734,12 +12838,36 @@
    "start": 135,
    "kind": "theorem"
   },
+  "TauCeti.tendsto_newtonianKernel_convolution_cocompact": {
+   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Potential.lean",
+   "module": "TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Potential",
+   "line": 405,
+   "end": 420,
+   "start": 403,
+   "kind": "theorem"
+  },
   "TauCeti.tendsto_normedBumpLp": {
    "file": "TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity/Basic.lean",
    "module": "TauCeti.MeasureTheory.Function.Lp.ApproximateIdentity.Basic",
    "line": 212,
    "end": 218,
    "start": 204,
+   "kind": "theorem"
+  },
+  "TauCeti.tendsto_perronSolution_of_isBarrier": {
+   "file": "TauCeti/Analysis/PDE/Perron/Barrier.lean",
+   "module": "TauCeti.Analysis.PDE.Perron.Barrier",
+   "line": 189,
+   "end": 204,
+   "start": 186,
+   "kind": "theorem"
+  },
+  "TauCeti.tendsto_planarNewtonianKernel_convolution_sub_cocompact": {
+   "file": "TauCeti/Analysis/PDE/FundamentalSolution/Planar/Potential.lean",
+   "module": "TauCeti.Analysis.PDE.FundamentalSolution.Planar.Potential",
+   "line": 149,
+   "end": 189,
+   "start": 146,
    "kind": "theorem"
   },
   "TauCeti.tendsto_toWeakSpace_of_seqLowerSemicontinuousOn_of_unique_isMinOn": {
@@ -10902,6 +13030,14 @@
    "start": 137,
    "kind": "theorem"
   },
+  "TauCeti.zero_mem_frontier_lebesgueSpineDomain": {
+   "file": "TauCeti/Analysis/PDE/Perron/LebesgueSpine.lean",
+   "module": "TauCeti.Analysis.PDE.Perron.LebesgueSpine",
+   "line": 442,
+   "end": 446,
+   "start": 441,
+   "kind": "theorem"
+  },
   "TemperedDistribution.MemSobolev.exists_contDiff_ae_eq": {
    "file": "TauCeti/Analysis/Sobolev/BesselPotential/Embedding.lean",
    "module": "TauCeti.Analysis.Sobolev.BesselPotential.Embedding",
@@ -10988,6 +13124,14 @@
    "line": 335,
    "end": 358,
    "start": 331,
+   "kind": "theorem"
+  },
+  "TendstoLocallyUniformlyOn.iteratedFDeriv_of_harmonicOnNhd": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Harmonic/IteratedFDeriv.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.IteratedFDeriv",
+   "line": 188,
+   "end": 220,
+   "start": 184,
    "kind": "theorem"
   },
   "TopCat.Homotopy.congr_singularCohomologyMap": {

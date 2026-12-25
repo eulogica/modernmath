@@ -73,6 +73,9 @@ had gaps, and the theorem was proved in 1907 by Koebe {cite:p}`Koebe1907` and by
 {cite:p}`SaintGervais2016`. A Riemann surface is therefore the quotient of one of three surfaces
 by a discrete group of conformal maps.
 
+Poincaré introduced the Fuchsian groups in a note of 1881 {cite:p}`Poincare1881a`, and he treated them, with their genus, in the memoir of 1882 {cite:p}`Poincare1882`. The formula for the area in terms of the genus and the orders of the
+stabilisers, and the least possible area, are attributed to Siegel in Martin's survey {cite:p}`Martin2013`. In a memoir of 1883 Poincaré studied the Kleinian groups by means of their action on the half-space {cite:p}`Poincare1883a`.
+
 How complicated the invariants of a classification have to be is a question of logic. Becker,
 Henson, and Rubel considered it for plane domains in 1980 {cite:p}`BeckerHensonRubel1980`, and
 Hjorth and Kechris answered it for all Riemann surfaces in 2000 within the theory of Borel
@@ -81,6 +84,3 @@ reducibility {cite:p}`HjorthKechris2000`. Their proof starts from the uniformisa
 
 The Schwarz lemma goes back to a paper of Schwarz of 1869–70 on conformal maps, and Carathéodory stated it for
 all bounded holomorphic functions in 1912 {cite:p}`Caratheodory1912`. Pick found the invariant form in 1915 {cite:p}`Pick1915`.
-
-Poincaré introduced the Fuchsian groups and their genus in the memoir of 1882 {cite:p}`Poincare1882`. The formula for the area in terms of the genus and the orders of the
-stabilisers, and the least possible area, are attributed to Siegel in Martin's survey {cite:p}`Martin2013`. In a memoir of 1883 Poincaré studied the Kleinian groups by means of their action on the half-space {cite:p}`Poincare1883a`.

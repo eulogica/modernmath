@@ -361,7 +361,7 @@ ideal vertices.
 % history
 
 The disc in which the lines are chords is older than its name. In a memoir of 1868, which appeared in French translation in 1869, Beltrami found a metric of constant negative curvature on a ball of any dimension whose geodesics are given by linear equations between the coordinates
-(p. 349 of {cite}`Beltrami1869`). The survey of Cannon, Floyd, Kenyon, and Parry treats this model together with four others, and obtains its lines from those of the half-space by two projections (Sections 7 and 9 of {cite}`CannonFloydKenyonParry1997`). The map of {prf:ref}`thm-klein-model` is the composition of these projections in dimension $2$.
+(p. 349 of {cite}`Beltrami1869`). The survey of Cannon, Floyd, Kenyon, and Parry treats this model together with four others, and obtains its lines from those of the half-space by two projections (Sections 7 and 9 of {cite}`CannonFloydKenyonParry1997`). In dimension $2$, the composition of the two projections that lead from the half-plane to the disc is the map of {prf:ref}`thm-klein-model` up to a quarter turn of the disc and a similarity $z\mapsto cz$ of the half-plane.
 
 Polygons whose sides are arcs of circles with centre on the real axis, with vertices in the half-plane or on the axis, are the regions that Poincaré used in the memoir of 1882 to construct Fuchsian groups (Section IV of {cite}`Poincare1882`). The area of a polygon is obtained by cutting it into triangles, as in Voight's book
 (Section 33.6.9 of {cite}`Voight2021`). For three positive angles whose sum is less than $\pi$, the existence of a triangle with these angles is in the survey of Cannon, Floyd, Kenyon, and Parry (Section 13, Fact 3 of {cite}`CannonFloydKenyonParry1997`).
@@ -369,6 +369,6 @@ Polygons whose sides are arcs of circles with centre on the real axis, with vert
 % formalisation-note
 
 The polygons of this page are formalised in Tau Ceti (the Tau Ceti contributors), in the folder
-`TauCeti/Analysis/Complex/UpperHalfPlane/Polygon`. The definition is in `Convex/Basic.lean`, and the files next to it treat the sides, the
+`TauCeti/Analysis/Complex/UpperHalfPlane/Polygon`. The definition is in `Convex.lean`, and the files in the folder `Convex` treat the sides, the
 ideal vertices, the area, the homeomorphism onto a disc, and the triangles with given angles. The intersections of half-planes are in
 `HalfPlaneIntersection.lean`. Instead of the Klein model, Lean uses the region above a parabola, which is related to it by a projective map.
