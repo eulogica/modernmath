@@ -5701,10 +5701,11 @@ prop:boolean-completion-antichains:
 prop:boolean-completion-refining:
   - decl: [TauCeti.Forcing.CompletionMap.exists_isAntichain_iSup₂_eq, TauCeti.Forcing.CompletionMap.exists_isAntichain_lift_mk_eq]
     source: tauceti
-    match: same
+    match: partial
     note: >-
-      The first declaration is (1). The second states (2) in terms of cardinalities: there is an
-      antichain in P with the same cardinality as S. The proof chooses the conditions of the page.
+      The first declaration is (1). The second says only that there is an antichain in P with the
+      same cardinality as S. That its elements can be chosen with images below the elements of S, as
+      in (2), is a step of the proof and is not stated.
     checked: 2026-12-25
 
 thm:boolean-completion-antichain-size:
@@ -5920,7 +5921,7 @@ thm:genericity-completion:
     match: partial
     note: >-
       The declarations are (1) and (2), with D_P written as the preimage of the lower closure of
-      D. Part (3) is not stated.
+      D. Parts (3) and (4) are not stated.
     checked: 2026-12-25
 
 thm:filters-separative-forcing:

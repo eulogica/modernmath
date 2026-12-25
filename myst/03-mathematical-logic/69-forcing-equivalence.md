@@ -10,9 +10,9 @@ Equivalent forcing notions can look very different as ordered sets. A forcing no
 to each of its dense subsets, and to the set of the nonzero elements of exactly one complete Boolean
 algebra, up to isomorphism. The properties of a forcing notion that can be expressed in its
 completion are the same for equivalent forcing notions. This holds for the four chain conditions.
-Distributivity corresponds to a distributive law in the completion, but only for separative forcing
-notions: a forcing notion that is not countably distributive can be equivalent to a set with one
-element.
+The distributivity of a forcing notion always gives a distributive law in the completion. The
+converse holds for separative forcing notions, but not in general: a forcing notion that is not
+countably distributive can be equivalent to a set with one element.
 
 This page contains:
 
@@ -316,7 +316,7 @@ $e(r)\wedge\bigvee S_i\neq0$, then $e(r)\wedge s\neq0$ for some $s\in S_i$ by
 {prf:ref}`prop-heyting-adjunction`(3), and $r$ has a strengthening $r'$ with $e(r')\leq s$ by
 {prf:ref}`prop-boolean-completion-map-order`(2). So $\bigcap_{i\in I}D_i$ is dense. Let $q$ be a
 strengthening of $p$. It has a strengthening $r\in\bigcap_{i\in I}D_i$. For every $i\in I$ we have
-$0\neq e(r)\leq a\leq\bigvee S_i$, so there is $f(i)\in S_i$ with $e(r)\leq f(i)$. Hence
+$0\neq e(r)\leq a\leq\bigvee S_i$, so we can choose $f(i)\in S_i$ with $e(r)\leq f(i)$. Hence
 $e(r)\leq\bigwedge_{i\in I}f(i)\leq c$. By {prf:ref}`prop-boolean-completion-map-order`(3),
 $e(p)\leq c$.
 
@@ -378,16 +378,19 @@ the same generic extensions is shown in Jech's book (p. 206 of {cite}`Jech2003`)
 the automorphisms of a separative forcing notion to its Boolean completion (p. 221 of
 {cite}`Jech2003`).
 
-Erdős and Tarski defined in 1943 the Boolean algebras that satisfy the distributive law for fewer
-than $\kappa$ factors, in a problem about the representation of Boolean algebras by fields of sets
-(Problem 1, pp. 326–327 of {cite}`ErdosTarski1943`), and Pierce credits the notion to them (footnote
-1 of {cite}`Pierce1957`). The law for any number of factors is called complete distributivity in the
-book of Givant and Halmos, where the algebra of all subsets of a set is an example (p. 49 and p. 122
-of {cite}`GivantHalmos2009`). Pierce characterised the law by common refinements of coverings of the
-unit element (Proposition 3.2 of {cite}`Pierce1957`). Jech proves that a complete Boolean algebra
-satisfies the law for $\kappa$ factors if and only if the intersection of any $\kappa$ open dense
-subsets is open and dense (Lemma 7.16 of {cite}`Jech2003`). This is
-{prf:ref}`thm-distributive-law-completion`(3), up to the bound for the number of factors.
+Erdős and Tarski introduced in 1943, in a problem about the representation of Boolean algebras by
+fields of sets, the distributive law for fewer than $\kappa$ factors, each of which is the supremum
+of fewer than $\kappa$ elements (Problem 1, pp. 326–327 of {cite}`ErdosTarski1943`), and Pierce
+credits the notion to them (footnote 1 of {cite}`Pierce1957`). In {prf:ref}`def-distributive-law`,
+as in Jech's book, the sets $S_i$ can be arbitrarily large, so the law is formally stronger. The law
+for any number of factors is called complete distributivity in the book of Givant and Halmos, where
+the algebra of all subsets of a set is an example (p. 49 and p. 122 of {cite}`GivantHalmos2009`).
+Pierce characterised the law for at most $\alpha$ factors with at most $\alpha$ terms each by common
+refinements of coverings of the unit element with at most $\alpha$ elements (Proposition 3.2 of
+{cite}`Pierce1957`). Jech proves that a complete Boolean algebra satisfies the law for $\kappa$
+factors if and only if the intersection of any $\kappa$ open dense subsets is open and dense (Lemma
+7.16 of {cite}`Jech2003`). This is {prf:ref}`thm-distributive-law-completion`(3), up to the bound
+for the number of factors.
 
 % formalisation-note
 

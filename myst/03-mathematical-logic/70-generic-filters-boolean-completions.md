@@ -184,6 +184,9 @@ let $D_P=\{p\in P:e(p)\leq d\text{ for some }d\in D\}$.
 1. Let $\mathcal{D}$ be a set of dense subsets of $B\setminus\{0\}$. The set $\widehat{G}$ is a
    $\mathcal{D}$-generic filter on $B\setminus\{0\}$ if and only if $G$ is generic for the set
    $\{D_P:D\in\mathcal{D}\}$.
+1. Let $D$ be a dense subset of $P$. Then $e(D)$ is a dense subset of $B\setminus\{0\}$. If $P$ is
+   separative, or if $G$ meets the set $E_d$ of {prf:ref}`prop-recovering-generic-filter`(1) for every
+   $d\in D$, then $G$ meets $D$ if and only if $\widehat{G}$ meets $e(D)$.
 :::
 
 :::{prf:proof}
@@ -197,6 +200,10 @@ $e(q)\wedge d\neq0$, the condition $q$ has a strengthening $r$ with $e(r)\leq d$
 (3) By {prf:ref}`prop-generated-completion-filter`(1), $\widehat{G}$ is a filter in $B$ that does
 not contain $0$. So it is a filter on the forcing notion $B\setminus\{0\}$, and the assertion
 follows from (1) and (2).
+
+(4) Let $b\in B$ with $b\neq0$. There is $p\in P$ with $e(p)\leq b$, and there is $d\in D$ with
+$d\leq p$, so $0\neq e(d)\leq b$. If $d\in G\cap D$, then $e(d)\in\widehat{G}$. Conversely, if
+$d\in D$ and $e(d)\in\widehat{G}$, then $d\in G$ by {prf:ref}`prop-recovering-generic-filter`.
 :::
 
 (sec-filters-separative-forcing)=
@@ -234,20 +241,22 @@ In the theory of forcing the filter $G$ is generic over a transitive model $M$ o
 means that it meets every dense subset of $P$ that belongs to $M$. Jech remarks that then $G$ and
 the filter that it generates on the Boolean completion of $P$, formed in $M$, are definable from
 each other, that one of them is generic if and only if the other is, and that they produce the same
-extension of $M$ (p. 206 of {cite}`Jech2003`). On the completion the generic filters are
-ultrafilters (Exercise 14.10 of {cite}`Jech2003`). The results on this page isolate the
-combinatorial part of these facts, for a filter that meets only the dense sets that are needed.
+extension of $M$ (p. 206 of {cite}`Jech2003`). For a filter $G$ that is not assumed to be generic,
+the genericity of $\widehat{G}$ implies that of $G$ if $P$ is separative, but not in general, as
+{prf:ref}`ex-filter-not-recovered` shows. On the completion the generic filters are ultrafilters
+(Exercise 14.10 of {cite}`Jech2003`). The results on this page isolate the combinatorial part of
+these facts, for a filter that meets only the dense sets that are needed.
 
 Hamkins and Seabold consider ultrafilters on a separative forcing notion and on its Boolean
 completion. They characterise those that generate an ultrafilter on the completion by a condition on
-maximal antichains, and show that an ultrafilter on an incomplete Boolean algebra need not generate
-an ultrafilter on the completion (Theorems 40 and 41 of {cite}`HamkinsSeabold2012`).
+maximal antichains, and show that every incomplete Boolean algebra has an ultrafilter that does not
+generate an ultrafilter on the completion (Theorems 40 and 41 of {cite}`HamkinsSeabold2012`).
 
 % formalisation-note
 
-The propositions and theorems on this page are formalised in Tau Ceti by the Tau Ceti contributors,
-in the file `Filter.lean` of the folder `TauCeti/SetTheory/Forcing/RegularCompletion`. The
-conditions form there an arbitrary preordered set, and filters are the filters of preordered sets in
-Mathlib (`Mathlib/Order/PFilter.lean`, by Mathieu Guay-Paquet). That file does not treat genericity
-over a model of set theory, to which the History refers. {prf:ref}`ex-filter-not-recovered` is not
-formalised.
+Most of the propositions and theorems on this page are formalised in Tau Ceti by the Tau Ceti
+contributors, in the file `Filter.lean` of the folder `TauCeti/SetTheory/Forcing/RegularCompletion`.
+The conditions form there an arbitrary preordered set, and filters are the filters of preordered
+sets in Mathlib (`Mathlib/Order/PFilter.lean`, by Mathieu Guay-Paquet). That file does not treat
+genericity over a model of set theory, to which the History refers.
+{prf:ref}`ex-filter-not-recovered` is not formalised.

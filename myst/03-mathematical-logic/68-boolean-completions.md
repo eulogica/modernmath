@@ -108,10 +108,11 @@ and it reflects compatibility by {prf:ref}`prop-separative-order`(3).
 in $P$ if and only if $f(p)$ and $f(s)$ are compatible in $Q$. As $Q$ is separative, $f(p)\leq f(q)$
 if and only if every condition of $Q$ that is compatible with $f(p)$ is compatible with $f(q)$, by
 {prf:ref}`prop-separative-order`(1) and (2). As $f$ is surjective, this means that every $s\in P$
-that is compatible with $p$ is compatible with $q$, that is, $p\leq^*q$. So $g([p])=f(p)$ defines a
-map that preserves and reflects the order. It is injective, because $Q$ is partially ordered, and
-surjective, because $f$ is. It is unique, because every element of $P_{\mathrm{sep}}$ is a class
-$[p]$.
+that is compatible with $p$ is compatible with $q$, that is, $p\leq^*q$. If $[p]=[q]$, then
+$f(p)\leq f(q)$ and $f(q)\leq f(p)$, so $f(p)=f(q)$, because $Q$ is partially ordered. So
+$g([p])=f(p)$ defines a map, which preserves and reflects the order. It is injective, because
+$P_{\mathrm{sep}}$ is partially ordered, and surjective, because $f$ is. It is unique, because every
+element of $P_{\mathrm{sep}}$ is a class $[p]$.
 :::
 
 :::{prf:example} Separative and non-separative forcing notions
@@ -197,7 +198,7 @@ $\neg\neg U=U$. The lower sets are the open sets of the lower set topology
 
 (4) The set $U$ is dense if and only if every condition has a strengthening in $U$, that is,
 $\neg U=\emptyset$. If $\neg U=\emptyset$, then $\neg\neg U=\neg\emptyset=P$, and if $\neg\neg U=P$,
-then $\neg U=\neg\neg\neg U=\neg P=\emptyset$ by {prf:ref}`prop-pseudocomplement-rules`(2).
+then $\neg U=\neg\neg\neg U=\neg P=\emptyset$, by {prf:ref}`prop-pseudocomplement-rules`(1) and (2).
 :::
 
 :::{prf:theorem} The Boolean algebra of the regular cuts
@@ -653,13 +654,15 @@ Jech credits the existence of the completion of a Boolean algebra
 {cite}`Jech2003`). Stone's paper of 1936 calls an ideal of a Boolean algebra normal if it is equal
 to $\mathfrak{a}''$, where $\mathfrak{a}'$ is the ideal of the elements that are disjoint from all
 elements of the ideal $\mathfrak{a}$. The normal ideals form a Boolean algebra with sums and
-products of arbitrary families, in which every normal ideal is principal (Theorem 29 of
-{cite}`Stone1936Representations`). In 1937 Stone showed that they correspond to the regular open
-sets of the space that represents the algebra (Theorem 5 of {cite}`Stone1937`). In the same year
-MacNeille extended to partially ordered sets the method by which Dedekind had constructed the real
-numbers from the rational numbers (p. 219 of {cite}`GivantHalmos2009`). He proved that the extension
-of a Boolean algebra by cuts is a complete Boolean algebra, and that every partially ordered set can
-be extended to a complete Boolean algebra (Theorems 11.13 and 13.19 of {cite}`MacNeille1937`).
+products of arbitrary families, and the normal ideals of this new Boolean algebra are all principal
+(Theorem 29 of {cite}`Stone1936Representations`). In 1937 Stone showed that they correspond to the
+regular open sets of the space that represents the algebra (Theorem 5 of {cite}`Stone1937`). In the
+same year MacNeille extended to partially ordered sets the method by which Dedekind had constructed
+the real numbers from the rational numbers (p. 219 of {cite}`GivantHalmos2009`). He proved that the
+extension of a Boolean algebra by cuts is a complete Boolean algebra, and that every partially
+ordered set can be extended to a complete Boolean algebra (Theorems 11.13 and 13.19 of
+{cite}`MacNeille1937`). Givant and Halmos credit the existence of the completion of a Boolean
+algebra to MacNeille and, independently, to Tarski (p. 215 of {cite}`GivantHalmos2009`).
 
 Complete Boolean algebras came into the theory of forcing after Solovay had observed that the
 forcing relation can be viewed as an assignment of Boolean values to formulas. The Boolean-valued

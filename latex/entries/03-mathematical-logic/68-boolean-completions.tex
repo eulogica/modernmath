@@ -105,9 +105,10 @@ $p\mapsto[p]$ is order-preserving, and it reflects compatibility by Proposition~
 and only if $f(p)$ and $f(s)$ are compatible in $Q$. As $Q$ is separative, $f(p)\leq f(q)$ if and only if every
 condition of $Q$ that is compatible with $f(p)$ is compatible with $f(q)$, by
 Proposition~\ref{prop:separative-order}(1) and~(2). As $f$ is surjective, this means that every $s\in P$ that is
-compatible with $p$ is compatible with $q$, that is, $p\leq^*q$. So $g([p])=f(p)$ defines a map that preserves
-and reflects the order. It is injective, because $Q$ is partially ordered, and surjective, because $f$ is. It is
-unique, because every element of $P_{\mathrm{sep}}$ is a class $[p]$.
+compatible with $p$ is compatible with $q$, that is, $p\leq^*q$. If $[p]=[q]$, then $f(p)\leq f(q)$ and
+$f(q)\leq f(p)$, so $f(p)=f(q)$, because $Q$ is partially ordered. So $g([p])=f(p)$ defines a map, which preserves
+and reflects the order. It is injective, because $P_{\mathrm{sep}}$ is partially ordered, and surjective, because $f$
+is. It is unique, because every element of $P_{\mathrm{sep}}$ is a class $[p]$.
 \end{proof}
 
 \begin{example}[Separative and non-separative forcing notions]\label{ex:separative-forcing}
@@ -192,7 +193,7 @@ assertion follows from Corollary~\ref{cor:regular-open-sets}.
 
 (4) The set $U$ is dense if and only if every condition has a strengthening in $U$, that is,
 $\neg U=\emptyset$. If $\neg U=\emptyset$, then $\neg\neg U=\neg\emptyset=P$, and if $\neg\neg U=P$, then
-$\neg U=\neg\neg\neg U=\neg P=\emptyset$ by Proposition~\ref{prop:pseudocomplement-rules}(2).
+$\neg U=\neg\neg\neg U=\neg P=\emptyset$, by Proposition~\ref{prop:pseudocomplement-rules}(1) and~(2).
 \end{proof}
 
 \begin{theorem}[The Boolean algebra of the regular cuts]\label{thm:regular-cuts-boolean}
@@ -521,6 +522,7 @@ every $p\in P$, that is, if and only if every condition is compatible with an el
 
 \begin{proposition}[Elements as suprema of antichains]\label{prop:boolean-completion-refining}
 \uses{def:boolean-completion-map, def:linked-centred}
+\source{see also \cite[proof of Lemma~7.16]{Jech2003}; \cite[proof of Theorem~III.4.7]{Kunen2011}}
 Let $e\colon P\to B$ be a completion map to a complete Boolean algebra.
 \begin{enumerate}
 \item For every $b\in B$ there is an antichain $A$ in $P$ with $\bigvee_{p\in A}e(p)=b$.
@@ -656,12 +658,15 @@ Jech credits the existence of the completion of a Boolean algebra
 \cite[Historical Notes to Chapter~7, p.~89]{Jech2003}. Stone's paper of 1936 calls an ideal of a Boolean algebra
 normal if it is equal to $\mathfrak{a}''$, where $\mathfrak{a}'$ is the ideal of the elements that are disjoint
 from all elements of the ideal $\mathfrak{a}$. The normal ideals form a Boolean algebra with sums and products of
-arbitrary families, in which every normal ideal is principal \cite[Theorem~29]{Stone1936Representations}. In 1937
+arbitrary families, and the normal ideals of this new Boolean algebra are all principal
+\cite[Theorem~29]{Stone1936Representations}. In 1937
 Stone showed that they correspond to the regular open sets of the space that represents the algebra
 \cite[Theorem~5]{Stone1937}. In the same year MacNeille extended to partially ordered sets the method by which
 Dedekind had constructed the real numbers from the rational numbers \cite[p.~219]{GivantHalmos2009}. He proved
 that the extension of a Boolean algebra by cuts is a complete Boolean algebra, and that every partially ordered
-set can be extended to a complete Boolean algebra \cite[Theorems~11.13 and~13.19]{MacNeille1937}.
+set can be extended to a complete Boolean algebra \cite[Theorems~11.13 and~13.19]{MacNeille1937}. Givant and Halmos
+credit the existence of the completion of a Boolean algebra to MacNeille and, independently, to Tarski
+\cite[p.~215]{GivantHalmos2009}.
 
 Complete Boolean algebras came into the theory of forcing after Solovay had observed that the forcing relation
 can be viewed as an assignment of Boolean values to formulas. The Boolean-valued form of the method was worked
