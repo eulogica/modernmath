@@ -124,6 +124,7 @@ In particular $\chi_{AB}=\chi_{BA}$ if $m=n$.
 
 :::{prf:proof}
 Over $R[t]$ we have
+
 $$
 \begin{aligned}
 \begin{pmatrix}t\,1_m&A\\B&1_n\end{pmatrix}\begin{pmatrix}1_m&0\\-B&1_n\end{pmatrix}&=\begin{pmatrix}t\,1_m-AB&A\\0&1_n\end{pmatrix},\\
