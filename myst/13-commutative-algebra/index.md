@@ -1,19 +1,29 @@
 ---
-description: "Commutative algebra, the area 13-XX of MSC2020 in ModernMath: its sub-areas and subjects, and the folders and files of Mathlib on them."
+description: "Commutative algebra: prime and maximal ideals, the radical of an ideal, the Chinese remainder theorem, local rings, and rings of fractions."
 ---
 
 (sec-about-commutative-algebra)=
 # Commutative algebra
 
-This area of [ModernMath](#sec-modernmath) is the area 13-XX of MSC2020, the
-Mathematics Subject Classification. Permanent tags assigned in this area begin
-with N.
+This area of [ModernMath](#sec-modernmath) is the area 13-XX of MSC2020, the Mathematics Subject
+Classification. Its pages treat the prime ideals of commutative rings, local rings, and rings of
+fractions. Permanent tags assigned in this area begin with N.
 
-Its pages are grouped by the sub-areas of MSC2020 that hold their primary
-codes; the map on the [front page](#sec-modernmath) shows these groups, and
-the [tree of ModernMath](https://modernmath.com/msc/13-XX/) shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed at the foot of the page.
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on the
+[front page](#sec-modernmath) shows these groups, and the [tree of
+ModernMath](https://modernmath.com/msc/13-XX/) shows the area with its sub-areas and subjects.
+*13Axx General commutative ring theory* treats [prime and maximal ideals, the radical of an ideal,
+the Chinese remainder theorem, local rings, and localisation](#sec-prime-ideals-and-localisation).
+
+The area is the commutative part of the area [Associative rings and
+algebras](#sec-about-associative-rings). For a commutative ring the prime ideals treated here are
+the prime ideals in the sense of the page on [prime and primitive rings](#sec-primitive-rings),
+and the rings of fractions are a case of [Ore localisation](#sec-ore). The existence of maximal
+and prime ideals rests on Zorn's lemma, on the page on [ordinals](#sec-ordinals).
+
+**Conventions.** Rings are commutative and have an identity element $1$, and homomorphisms of
+rings preserve $1$. The zero ring is allowed; integral domains and fields are nonzero. Local rings
+are not assumed to be Noetherian.
 
 ```{toctree}
 :maxdepth: 1
@@ -21,6 +31,19 @@ subjects are listed at the foot of the page.
 
 [0-9]*
 ```
+
+% history
+
+Noether's paper of 1921 studies the ideals of commutative rings in which every ideal is finitely
+generated {cite:p}`Noether1921`, and Krull's paper of 1929 those of commutative rings without a
+finiteness condition {cite:p}`Krull1929`. Krull introduced local rings in 1938 in his theory of
+dimension {cite:p}`Krull1938`. Rings of quotients were defined by Grell in 1927 for denominators
+that are not zero divisors {cite:p}`Grell1927`, and by Chevalley in 1944 for the prime ideals of
+Noetherian rings with zero divisors {cite:p}`Chevalley1944`. The histories of the pages give the
+details.
+
+The pages follow the books of Atiyah and Macdonald {cite:p}`AtiyahMacdonald1969` and Matsumura
+{cite:p}`Matsumura1986`.
 
 % formalisation-note
 
