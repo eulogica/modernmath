@@ -150,7 +150,7 @@ p. 89 of {cite}`Sierpinski1921`). The paper also contains a totally separated su
 that is not of this kind (p. 94 of {cite}`Sierpinski1921`). Engelking credits Sierpiński with the
 definition of zero-dimensional spaces, before the beginnings of dimension theory (notes to
 Section 6.2 of {cite}`Engelking1989`). In the dimension theory
-of Menger {cite:p}`Menger1923` and Urysohn {cite:p}`Urysohn1925Cantoriennes` they became the
+of Menger (pp. 157–159 of {cite}`Menger1923`) and Urysohn {cite:p}`Urysohn1925Cantoriennes` they became the
 spaces of dimension zero. Alexandroff and Urysohn devoted a paper to them in 1928, in which the
 space of irrational numbers is characterised among the separable completely metrizable ones as
 the only nonempty one in which no nonempty open set is compact ({cite}`AlexandroffUrysohn1928`;

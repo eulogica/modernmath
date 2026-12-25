@@ -297,7 +297,9 @@ $x$ in $X^{**}$.
 :::
 
 The dual of the $\ell^\infty$-sum is in general larger than the $\ell^1$-sum of the dual spaces. This is already the case for
-$\ell^\infty$ ({prf:ref}`rem-linfty-dual`).
+$\ell^\infty$. By the Hahn–Banach theorem ({prf:ref}`thm-hahn-banach`) the functional $(x_n)\mapsto\lim_nx_n$ on the space of convergent
+sequences has a continuous extension $f$ to $\ell^\infty$. It is not zero, but it is zero on every sequence with only one coordinate
+different from $0$. So no $y\in\ell^1$ satisfies $f(x)=\sum_ny_nx_n$ for all $x\in\ell^\infty$.
 
 % history
 
@@ -310,7 +312,7 @@ maximum of the norms, and in an analogous way those that belong to $\ell^\infty$
 Day proved in 1941 that there are reflexive spaces that are not isomorphic to uniformly convex spaces {cite:p}`Day1941`. Köthe gives as an
 example the $\ell^p$-sum, for $p>1$, of the spaces $\mathbb{F}^n$, $n\geq1$, with the maximum norm (§26, no. 9, (1) of {cite}`Koethe1969`).
 
-The definitions follow Conway (Section III.4 of {cite}`Conway1990`), where sums over an arbitrary index set are defined and the proofs of
+The definitions follow Conway (Section III.4 of {cite}`Conway1990`), where the $\ell^p$-sums over an arbitrary index set and the $c_0$-sum of a sequence are defined and the proofs of
 {prf:ref}`thm-lp-sum-complete` and {prf:ref}`prop-lp-sum-separable` are exercises. Köthe treats sequences of Banach spaces
 (§26, no. 8 of {cite}`Koethe1969`). The proof of {prf:ref}`thm-lp-sum-dual` is a variant of the proof given there.
 

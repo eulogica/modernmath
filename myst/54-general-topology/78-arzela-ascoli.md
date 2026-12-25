@@ -150,8 +150,8 @@ from {prf:ref}`thm-arzela-ascoli`(3).
 
 Ascoli introduced equicontinuity in 1883 and proved the theorem that characterises the compact
 sets of continuous functions (Historical Note to Chapter X, p. 347 of {cite}`Bourbaki1989b`). For
-functions on a closed interval the theorem was also proved by Arzelà in 1895 ({cite}`Arzela1895`;
-notes to Section 43, p. 320 of {cite}`Willard1970`). Montel made the theorem popular with his
+functions on a closed interval the theorem was also proved by Arzelà in 1895 (no. 3, pp. 226–230
+of {cite}`Arzela1895`; notes to Section 43, p. 320 of {cite}`Willard1970`). Montel made the theorem popular with his
 theory of normal families, which are the relatively compact sets of analytic functions
 (Historical Note to Chapter X, p. 347 of {cite}`Bourbaki1989b`). In 1906 Fréchet generalised
 Arzelà's theorem to real-valued functions on compact sets of an abstract kind that contain a

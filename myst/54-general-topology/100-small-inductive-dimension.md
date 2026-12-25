@@ -135,10 +135,20 @@ This proves the first claim. By {prf:ref}`prop-upper-set-topology-chains`(4) the
 According to the notes in Engelking's book, the first definition of a dimension function was given
 by Brouwer in 1913, for compact metric spaces. It was inductive as well, and used closed sets that
 cut the space between two disjoint closed sets. The small inductive dimension was defined by
-Urysohn in 1922 and, independently, by Menger in 1923, and both papers contain the theorem on
-subspaces. Tumarkin and Hurewicz extended the theory from compact metric spaces to separable
+Urysohn in 1922, for the subsets of a compact metric space (p. 441 of
+{cite}`Urysohn1922Cantoriennes`), and, independently, by Menger in 1923. The notes say that both
+papers contain the theorem on subspaces, but the note of Urysohn, which has eight theorems without
+proofs, does not state it (pp. 441–442 of {cite}`Urysohn1922Cantoriennes`). Tumarkin and Hurewicz extended the theory from compact metric spaces to separable
 metric spaces between 1925 and 1927 (Section 1.1, historical and bibliographic notes of
-{cite}`Engelking1978`). The dimension is also called the Menger–Urysohn dimension, and it is
+{cite}`Engelking1978`). Menger's definition is for the subsets of a metric space, and uses the
+intersections of a subset with the frontiers of neighbourhoods in the space (pp. 157–158 of
+{cite}`Menger1923`). The theorem on subspaces is noted as a consequence of the definition (p. 159 of
+{cite}`Menger1923`). The last note of the paper says that its definitions and main results were
+deposited with the Academy of Sciences in Vienna in the autumn of 1921, and that the theory of
+Urysohn, announced without proofs in September 1922, agrees with it in essentials (p. 160, note 13
+of {cite}`Menger1923`).
+
+The dimension is also called the Menger–Urysohn dimension, and it is
 usually defined for regular spaces only (Definition 1.1.1 of {cite}`Engelking1978`). The book of
 Hurewicz and Wallman, first published in 1941, treats separable metric spaces (Chapter III of
 {cite}`HurewiczWallman1948`).

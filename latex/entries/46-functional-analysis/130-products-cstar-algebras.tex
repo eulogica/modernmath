@@ -81,7 +81,7 @@ is clear.
 
 \begin{example}[Families in one algebra]\label{ex:bounded-families-algebra}
 \uses{prop:product-normed-algebras, prop:product-cstar-algebras, def:bounded-continuous-maps}
-\source{\cite[II.8.1.8]{Blackadar2006}}
+\source{\cite[II.8.1.7]{Blackadar2006}}
 Let $E$ be a normed space and $I$ a set with the discrete topology. Every map from $I$ to $E$ is continuous. So $\ell^\infty(I,E)$ is the
 space of the bounded continuous functions from $I$ to $E$ with the supremum norm, and $c_0(I,E)$ is the subspace of the functions that
 vanish at infinity. If $A$ is a normed algebra, a Banach algebra, or a C*-algebra, then so is $\ell^\infty(I,A)$ with the pointwise
@@ -106,7 +106,7 @@ last assumption $\varphi$ is injective, and injective $*$-homomorphisms of C*-al
 
 \begin{theorem}[Invertible elements and the spectrum]\label{thm:product-spectrum}
 \uses{prop:product-normed-algebras, prop:product-cstar-algebras, def:spectrum}
-\source{\cite[II.8.1.4]{Blackadar2006}}
+\source{\cite[II.8.1.4]{Blackadar2017} (for normal elements of C*-algebras)}
 Let $(A_i)_{i\in I}$ be a family of complex Banach algebras $A_i\neq0$ with units of norm $1$, let $A=\prod_{i\in I}A_i$, and let
 $a\in A$.
 \begin{enumerate}
@@ -135,7 +135,7 @@ Proposition~\ref{prop:spectrum-products}.
 
 \begin{example}[The spectrum in infinite products]\label{ex:product-spectrum}
 \uses{thm:product-spectrum, ex:cstar-algebras}
-\source{\cite[I.2.6.17 and II.8.1.4]{Blackadar2006}}
+\source{\cite[I.2.6.17 and II.8.1.4]{Blackadar2017}}
 \begin{enumerate}
 \item The element $a=(1/n)_{n\geq1}$ of $\ell^\infty=\prod_{n\geq1}\mathbb{C}$ is self-adjoint and has the spectrum
   $\{0\}\cup\{1/n:n\geq1\}$. So the union of the spectra of the coordinates need not be closed.
@@ -156,7 +156,7 @@ Theorem~\ref{thm:product-spectrum}(1).
 
 \begin{proposition}[Positive elements and functional calculus]\label{prop:product-functional-calculus}
 \uses{prop:product-cstar-algebras, cor:functional-calculus}
-\source{\cite[proof of~II.8.1.5]{Blackadar2006}}
+\source{\cite[proof of~II.8.1.4]{Blackadar2006}}
 Let $(A_i)_{i\in I}$ be a family of C*-algebras, let $A=\prod_{i\in I}A_i$, and let $a\in A$.
 \begin{enumerate}
 \item $a$ is self-adjoint, or normal, or a projection, if and only if every $a_i$ has the same property. If the $A_i$ have units, the same
@@ -177,7 +177,7 @@ $A$. So $a=b^*b$ is positive. (3) We apply Proposition~\ref{prop:functional-calc
 
 \begin{theorem}[The product modulo the direct sum]\label{thm:product-modulo-sum}
 \uses{prop:lp-sum-norm, prop:product-cstar-algebras, prop:quotient-space}
-\source{\cite[II.8.1.3 and the proof of~II.8.1.5]{Blackadar2006}}
+\source{\cite[II.8.1.3 and the proof of~II.8.1.4]{Blackadar2006}}
 For a family $x=(x_i)_{i\in I}$ in normed spaces let
 \[
 \limsup_{i\in I}\|x_i\|=\inf\Bigl\{\sup_{i\in I\setminus F}\|x_i\|:F\subseteq I\text{ finite}\Bigr\}.
@@ -207,10 +207,12 @@ in the quotient.
 
 \history
 
-The definitions and Theorem~\ref{thm:product-spectrum} follow Blackadar \cite[II.8.1]{Blackadar2006}. There the quotient of
+The definitions follow Blackadar \cite[II.8.1]{Blackadar2006}. There the quotient of
 $\prod_{i\in I}A_i$ by $\bigoplus_{i\in I}A_i$ is described as an analogue of the Calkin algebra \cite[II.8.1.3]{Blackadar2006}, and it is
 used to prove that an element that almost commutes with a normal element also almost commutes with its continuous functions
-\cite[II.8.1.5]{Blackadar2006}.
+\cite[II.8.1.4]{Blackadar2006}. The formula for the spectrum of a normal element in Theorem~\ref{thm:product-spectrum}(3) and the operators of
+Example~\ref{ex:product-spectrum}(2) are not in the book. They are in the author's revised version of the book, a manuscript of 8 February 2017
+\cite[I.2.6.17 and II.8.1.4]{Blackadar2017}.
 
 % formalisation-note
 

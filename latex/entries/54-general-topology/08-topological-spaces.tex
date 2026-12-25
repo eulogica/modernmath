@@ -33,7 +33,7 @@ that is, equal to the set $\mathcal{P}(X)$ of all subsets of $X$. For
 $A\subseteq X$, $X\setminus A$ is the complement of $A$ in $X$.
 
 \begin{definition}[Topological space]\label{def:topological-space}
-\source{\cite[Chapter~I, \S1, no.~1, Definition~1]{Bourbaki1989};
+\origin{\cite[Chapter~I, \S1, no.~1, Definition~1]{Bourbaki1989};
   \cite[Chapter~I, \S1, no.~1, Definition~2]{Bourbaki1989};
   \cite[Chapter~I, \S1, no.~4, Definition~7]{Bourbaki1989}}
 A \emph{topology} on a set $X$ is a set $\mathcal{T}$ of subsets of $X$ such that
@@ -49,7 +49,7 @@ both open and closed.
 
 \begin{proposition}[Open and closed sets]\label{prop:open-closed-sets}
 \uses{def:topological-space}
-\source{\cite[Chapter~I, \S1, no.~4]{Bourbaki1989}}
+\origin{\cite[Chapter~I, \S1, no.~4]{Bourbaki1989}}
 Let $X$ be a topological space.
 \begin{enumerate}
 \item The sets $\emptyset$ and $X$ are open, the intersection of finitely many open
@@ -87,7 +87,7 @@ sets are their complements; hence it is unique.
 
 \begin{definition}[Neighbourhood, neighbourhood filter]\label{def:neighbourhood}
 \uses{def:topological-space, def:ultrafilter}
-\source{\cite[Chapter~I, \S1, no.~2, Definition~4]{Bourbaki1989};
+\origin{\cite[Chapter~I, \S1, no.~2, Definition~4]{Bourbaki1989};
   \cite[Chapter~I, \S1, no.~3, Definition~5]{Bourbaki1989};
   \cite[Chapter~I, \S7, no.~5]{Bourbaki1989}}
 Let $X$ be a topological space and $A\subseteq X$. A \emph{neighbourhood} of $A$ is a
@@ -108,7 +108,7 @@ $A$ of the neighbourhoods of $x$.
 
 \begin{proposition}[Neighbourhoods and open sets]\label{prop:neighbourhoods}
 \uses{def:neighbourhood}
-\source{\cite[Chapter~I, \S1, no.~2, Proposition~1]{Bourbaki1989}}
+\origin{\cite[Chapter~I, \S1, no.~2, Proposition~1]{Bourbaki1989}}
 Let $X$ be a topological space, $A\subseteq X$, and $x\in X$.
 \begin{enumerate}
 \item A subset of $X$ is a neighbourhood of $A$ if and only if it is a neighbourhood
@@ -135,7 +135,7 @@ neighbourhood.
 
 \begin{proposition}[Properties of neighbourhood filters]\label{prop:neighbourhood-axioms}
 \uses{def:neighbourhood, prop:neighbourhoods}
-\source{\cite[Chapter~I, \S1, no.~2]{Bourbaki1989}}
+\origin{\cite[Chapter~I, \S1, no.~2]{Bourbaki1989}}
 Let $X$ be a topological space and $x\in X$. Then $\mathcal{N}(x)$ has the following
 properties.
 \begin{enumerate}
@@ -174,7 +174,7 @@ $\mathcal{N}_X(x)=\mathcal{N}(x)$ by $(V_{\mathrm{I}})$.
 
 \begin{proposition}[Topology defined by neighbourhoods]\label{prop:topology-from-neighbourhoods}
 \uses{def:neighbourhood, prop:neighbourhoods, prop:neighbourhood-axioms}
-\source{\cite[Chapter~I, \S1, no.~2, Proposition~2]{Bourbaki1989}}
+\origin{\cite[Chapter~I, \S1, no.~2, Proposition~2]{Bourbaki1989}}
 Let $X$ be a set, and for each $x\in X$ let $\mathcal{V}(x)$ be a set of subsets of
 $X$ with the properties $(V_{\mathrm{I}})$ to $(V_{\mathrm{IV}})$ of
 Proposition~\ref{prop:neighbourhood-axioms}, with $\mathcal{V}$ in place of
@@ -203,7 +203,7 @@ $U\in\mathcal{O}$, and $V$ is a neighbourhood of $x$ for $\mathcal{O}$.
 
 \begin{definition}[Interior, closure, frontier]\label{def:interior-closure}
 \uses{def:topological-space}
-\source{\cite[Chapter~I, \S1, no.~6, Definitions~9--11]{Bourbaki1989}}
+\origin{\cite[Chapter~I, \S1, no.~6, Definitions~9--11]{Bourbaki1989}}
 Let $X$ be a topological space and $A\subseteq X$. The \emph{interior}
 $\operatorname{int}(A)$ of $A$ is the union of the open sets contained in $A$, and its
 points are the \emph{interior points} of $A$. The \emph{closure} $\overline{A}$ of $A$
@@ -219,7 +219,7 @@ Propositions~\ref{prop:interior}, \ref{prop:closure}, and~\ref{prop:frontier}).
 
 \begin{proposition}[Interior]\label{prop:interior}
 \uses{def:interior-closure, def:neighbourhood}
-\source{\cite[Chapter~I, \S1, no.~6]{Bourbaki1989}}
+\origin{\cite[Chapter~I, \S1, no.~6]{Bourbaki1989}}
 Let $X$ be a topological space and $A,B\subseteq X$.
 \begin{enumerate}
 \item The set $\operatorname{int}(A)$ is open and contained in $A$, and it contains
@@ -254,7 +254,7 @@ $B\subseteq\operatorname{int}(A)$.
 
 \begin{proposition}[Closure]\label{prop:closure}
 \uses{def:interior-closure, def:neighbourhood, prop:interior}
-\source{\cite[Chapter~I, \S1, no.~6, Proposition~5]{Bourbaki1989}}
+\origin{\cite[Chapter~I, \S1, no.~6, Proposition~5]{Bourbaki1989}}
 Let $X$ be a topological space and $A,B\subseteq X$.
 \begin{enumerate}
 \item The set $\overline{A}$ is closed and contains $A$, and it is contained in every
@@ -293,7 +293,7 @@ meets $A\cap B$, and $x\in\overline{A\cap B}$ by the fifth part.
 
 \begin{proposition}[Frontier]\label{prop:frontier}
 \uses{def:interior-closure, prop:closure}
-\source{\cite[Chapter~I, \S1, no.~6]{Bourbaki1989}}
+\origin{\cite[Chapter~I, \S1, no.~6]{Bourbaki1989}}
 Let $X$ be a topological space and $A\subseteq X$.
 \begin{enumerate}
 \item The frontier of $A$ is $\partial A=\overline{A}\cap\overline{X\setminus A}$; a
@@ -328,14 +328,14 @@ $\overline{A}=\operatorname{int}(A)\cup\partial A\subseteq A$, so $A$ is closed.
 
 \begin{definition}[Dense set]\label{def:dense}
 \uses{def:interior-closure}
-\source{\cite[Chapter~I, \S1, no.~6, Definition~12]{Bourbaki1989}}
+\origin{\cite[Chapter~I, \S1, no.~6, Definition~12]{Bourbaki1989}}
 A subset $A$ of a topological space $X$ is \emph{dense} in $X$ if $\overline{A}=X$. A map $f$ from a set into
 $X$ has \emph{dense range} if its image is dense in $X$.
 \end{definition}
 
 \begin{proposition}[Dense sets]\label{prop:dense}
 \uses{def:dense, prop:closure}
-\source{\cite[Chapter~I, \S1, no.~6, Definition~12]{Bourbaki1989}}
+\origin{\cite[Chapter~I, \S1, no.~6, Definition~12]{Bourbaki1989}}
 Let $X$ be a topological space and $A\subseteq X$.
 \begin{enumerate}
 \item The set $A$ is dense if and only if every nonempty open subset of $X$ meets $A$, and if and only if

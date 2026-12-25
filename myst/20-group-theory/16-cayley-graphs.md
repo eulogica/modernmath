@@ -153,7 +153,9 @@ If the reduced word for an element $k$ has a common prefix of length $m$ with th
 
 % history
 
-Cayley represented finite groups by graphs in 1878, and the graphs are named after him, as Bridson
+Cayley represented finite groups by graphs in 1878. The elements of the group are points, and for
+every generator the products with it are shown by directed lines of one colour (pp. 174–175 of
+{cite}`Cayley1878`). The graphs are named after him, as Bridson
 and Haefliger and the book of Ceccherini-Silberstein and D'Adderio report (Chapter I.1 of
 {cite}`BridsonHaefliger1999`; Section 7.10 of {cite}`CeccheriniSilbersteinDAdderio2021`). The
 latter adds that Dehn introduced them again, under the name *Gruppenbild*, in unpublished lectures

@@ -232,9 +232,12 @@ the relators (pp. 5–6 and 11–14 of {cite}`Dyck1882`). The motto of the paper
 defined by means of the laws of combination of its symbols, is taken from Cayley.
 {prf:ref}`thm-von-dyck` bears his name in Robinson's book (2.2.1 of {cite}`Robinson1996`). The
 book credits the fact that every generating set of a finitely presented group contains the
-generators of a finite presentation to B. H. Neumann (2.2.3 of {cite}`Robinson1996`). According to
-Lyndon and Schupp, Tietze described in 1908 how two finite presentations of the same group are
-related, and Neumann showed in 1937 that there are uncountably many groups with two generators, so
+generators of a finite presentation to B. H. Neumann (2.2.3 of {cite}`Robinson1996`). Tietze showed
+in 1908 that two finite presentations define the same group if and only if one is obtained from the
+other by a finite number of steps, in each of which a relation that follows from the others, or a
+generator together with a relation that expresses it by the others, is added or omitted (pp. 59–61
+of {cite}`Tietze1908`). According to Lyndon and Schupp,
+Neumann showed in 1937 that there are uncountably many groups with two generators, so
 that many of them have no finite presentation (Chapter II, §§1–2 of {cite}`LyndonSchupp2001`). P.
 Hall proved in 1954 that extensions of finitely presented groups, which he calls finitely related,
 by finitely presented groups are finitely presented. He says that the kernel of a homomorphism

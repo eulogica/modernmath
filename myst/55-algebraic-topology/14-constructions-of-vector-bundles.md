@@ -300,7 +300,7 @@ Whitney's sphere spaces have coordinate changes in the orthogonal group (p. 610 
 {cite}`Zisman1999`). In Steenrod's terminology a Riemannian metric on a vector bundle gives rise
 to a reduction of its structural group from the general linear group to the orthogonal group
 (Section 2 of {cite}`MilnorStasheff1974`). Ehresmann studied the reduction of the structural group
-in 1942, and in 1943 he used his results to prove that every differentiable manifold has a
+in 1942 (pp. 145–147 of {cite}`Ehresmann1942`), and in 1943 he used his results to prove that every differentiable manifold has a
 Riemannian structure (p. 613 of {cite}`Zisman1999`). The proof of
 {prf:ref}`thm-existence-riemannian-metric` with a partition of unity is that in the books of tom
 Dieck (Proposition 14.5.1 of {cite}`tomDieck2008`) and Lang (Chapter VII, Proposition 1.1 of

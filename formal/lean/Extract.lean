@@ -4,8 +4,12 @@ What ModernMath reads from Mathlib with Lean itself (see formal/README.md).
 For each declaration named in `decls.txt` (one per line: the declarations that
 formal/links/ links to statements of the encyclopaedia), write to `out.json`:
 * `axioms`: the axioms its definition or proof rests on (as `#print axioms`);
-* `uses_linked`: the other declarations of `decls.txt` that it depends on,
-  directly or through any other declarations;
+* `uses_linked`: the other declarations of `decls.txt` that it depends on, directly or
+  through declarations that are not in `decls.txt`. What it depends on only through another
+  declaration of `decls.txt` stands in the list of that one: every dependency on a
+  declaration of `decls.txt` is a chain of such steps, so the lists together tell all of
+  them (`reached` in formal/tools/formal.py), and formal/tools/lean_data.py keeps the
+  shortest lists that do;
 * `uses`: the named theorems and definitions that it refers to directly.
 
 Run from formal/lean, after `lake exe cache get`:
@@ -49,7 +53,8 @@ def kindOf : ConstantInfo → String
   | .recInfo _ => "recursor"
   | .quotInfo _ => "quotient"
 
-/-- The declarations of `targets` that `start` depends on, through any constants. -/
+/-- The declarations of `targets` that `start` depends on through constants that are not in
+`targets`: the search stops at each declaration of `targets` that it meets. -/
 def reach (env : Environment) (cache : IO.Ref (Std.HashMap Name (Array Name)))
     (targets : NameSet) (start : Name) : IO (Array Name) := do
   let mut seen : NameSet := {}
@@ -62,6 +67,7 @@ def reach (env : Environment) (cache : IO.Ref (Std.HashMap Name (Array Name)))
     seen := seen.insert n
     if n != start && targets.contains n then
       hits := hits.push n
+      continue
     let rs ← match (← cache.get).get? n with
       | some rs => pure rs
       | none => do

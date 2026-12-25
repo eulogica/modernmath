@@ -50,7 +50,7 @@ Let $A$ and $B$ be finite subsets of an abelian group.
 
 \begin{theorem}[Subset sums of positive elements]\label{thm:subset-sums-positive}
 \uses{def:subset-sum}
-\origin{\cite[Section~1.1]{CarpenterDefantKravitz2026}}
+\origin{\cite[Theorem~3, p.~1413]{Nathanson1995} (for integers); \cite[Section~1.1]{CarpenterDefantKravitz2026}}
 Let $A$ be a finite subset of a linearly ordered abelian group, for example of $\mathbb{Z}$ or $\mathbb{R}$.
 \begin{enumerate}
 \item If all elements of $A$ are positive, then $|\Sigma(A)|\geq\binom{|A|+1}2+1$.
@@ -203,11 +203,12 @@ right-hand side of the equation.
 \history
 
 Carpenter, Defant, and Kravitz call the bound of Theorem~\ref{thm:subset-sums-positive} a classical fact and refer to a paper of
-Nathanson from 1995, where it is
-Theorem~3. For at least four positive real numbers equality holds only for the sets $\{a,2a,\dots,na\}$ with $a>0$, which is
-Theorem~5 of the same paper
-\cite[Section~1.1]{CarpenterDefantKravitz2026}. We have not seen the paper of Nathanson. The authors of Mathlib write that their
-proof follows it.
+Nathanson from 1995 \cite[Section~1.1]{CarpenterDefantKravitz2026}. Nathanson proves the bound for integers and counts the sums over
+nonempty subsets, so that the bound for positive integers is smaller by one there \cite[Theorem~3, p.~1413]{Nathanson1995}. For at least
+four positive real numbers equality holds only for the sets $\{a,2a,\dots,na\}$ with $a>0$ \cite[Section~1.1]{CarpenterDefantKravitz2026}.
+Nathanson states this for at least three positive integers \cite[Theorem~5, p.~1416]{Nathanson1995}, but the set $\{1,3,4\}$ also has only
+seven subset sums, the smallest number possible for three positive integers. The authors of Mathlib write that their proof of the bound
+follows the paper of Nathanson.
 
 Lev and Yuster mention a conjecture of Erdős on dissociated sets of integers. It says that a dissociated set of integers between $1$
 and $n$ has at most

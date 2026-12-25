@@ -148,7 +148,7 @@ never have.
 
 Ellis introduced the enveloping semigroup of a flow in 1960 {cite:p}`Ellis1960Semigroup`. The
 existence of idempotents in compact semigroups goes back to papers of Numakura of 1952
-{cite:p}`Numakura1952` and of Ellis of 1958 {cite:p}`Ellis1958`. The semigroup structure of the
+(Lemma 4, p. 103 of {cite}`Numakura1952`) and of Ellis of 1958 {cite:p}`Ellis1958`. The semigroup structure of the
 greatest ambit is developed for discrete groups in the lectures of Ellis of 1969
 {cite:p}`Ellis1969`. For topological groups the text follows the appendix of a paper of
 Uspenskij, who derives the uniqueness of the universal minimal flow from it (Theorems 3.1 and

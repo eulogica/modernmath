@@ -1152,8 +1152,8 @@ survey by Leon, Björck, and Gander {cite:p}`LeonBjorckGander2013`. For $L^2$, R
 1907 that every square summable sequence is the sequence of coefficients of a function with
 respect to a given orthonormal system {cite:p}`Riesz1907Orthogonal`, and Fischer, independently
 and at about the same time, that $L^2$ is complete {cite:p}`Fischer1907`. The representation of
-continuous linear functionals on $L^2$ by functions in $L^2$ was stated by Riesz
-{cite:p}`Riesz1907Geometry` and by Fréchet {cite:p}`Frechet1907` in two notes that appeared on
+continuous linear functionals on $L^2$ by functions in $L^2$ was stated by Riesz (p. 1410 of
+{cite}`Riesz1907Geometry`) and by Fréchet (p. 1415 of {cite}`Frechet1907`) in two notes that appeared on
 the same day of that year.
 
 The abstract definition is due to von Neumann, who introduced it in work on the foundations of
@@ -1196,7 +1196,9 @@ and Weidmann (Chapter 4 of {cite}`Weidmann1980`). Many of the results on Hilbert
 in the book of Reed and Simon, for complex scalars (Sections II.1 to II.4 of
 {cite}`ReedSimon1980`); an orthonormal basis is there a maximal orthonormal set, as in
 {prf:ref}`thm-orthonormal-basis-characterisation`. The inner products of Bourbaki, Weidmann, and
-Reed and Simon are linear in the second variable and conjugate linear in the first.
+Reed and Simon are linear in the second variable and conjugate linear in the first. For
+{prf:ref}`thm-riesz-frechet` Mathlib refers to the book of Einsiedler and Ward (Corollary 3.19, pp.
+80–81 of {cite}`EinsiedlerWard2017`).
 
 % formalisation-note
 

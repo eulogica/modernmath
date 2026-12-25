@@ -308,7 +308,7 @@ are used for the study of the ideals of C*-algebras on [](#sec-homogeneous-algeb
 
 % formalisation-note
 
-In Mathlib, Hilbert C*-modules are defined in `Mathlib/Analysis/CStarAlgebra/Module/Defs.lean` by Fr\'ed\'eric Dupuis, which
+In Mathlib, Hilbert C*-modules are defined in `Mathlib/Analysis/CStarAlgebra/Module/Defs.lean` by Frédéric Dupuis, which
 contains the Cauchy–Schwarz inequality and the properties of the norm. There the action of the algebra is written on the left, and
 $\langle\xi,b\eta\rangle=b\langle\xi,\eta\rangle$. The module $B$, finite direct sums, and Hilbert spaces are in
 `Mathlib/Analysis/CStarAlgebra/Module/Constructions.lean` by Jireh Loreaux. The adjointable operators of a Hilbert module are not

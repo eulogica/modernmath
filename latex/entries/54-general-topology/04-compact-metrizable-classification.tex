@@ -12,20 +12,65 @@ smooth, while bi-Lipschitz homeomorphism is a complete $K_\sigma$ equivalence
 relation.
 
 \begin{definition}[Compact metrizable structures]\label{def:compact-metrizable-structure}
-\uses{thm:hilbert-cube, def:metric-codes, prop:homeomorphism-compact}
-\source{\cite[Section~1.1]{Gao2009}; \cite[Section~1]{RosendalZielinski2018}}
+\uses{thm:hilbert-cube, thm:compact-metrizable, thm:tychonoff, prop:homeomorphism-compact, def:vietoris-topology, thm:vietoris-compact, cor:hausdorff-vietoris, def:metric-equivalences, prop:polish-operations, prop:vietoris-maps, prop:vietoris-sets, def:urysohn-space, def:metric-codes, def:effros-borel, def:polish-space, def:borel-sets, def:borel-reduction, prop:separable-pseudometrizable}
+\origin{\cite[Sections~1, 2.1, and~8]{RosendalZielinski2018}}
 All spaces on this page are nonempty. Every compact metrizable space is homeomorphic
 to a compact subset of the Hilbert cube $Q=[0,1]^{\mathbb{N}}$
-(Theorem~\ref{thm:hilbert-cube}), and the space $K(Q)$ of nonempty compact subsets of
-$Q$, with the Vietoris topology (Proposition~\ref{prop:homeomorphism-compact}), is compact
-metrizable; so homeomorphism of compact metrizable
-spaces is an equivalence relation on $K(Q)$. For a countable relational language
-$L$, a \emph{compact metrizable $L$-structure} is a compact metrizable space $M$
-with a closed relation $R^M\subseteq M^n$ for each $n$-ary symbol $R$ of $L$; it is a
-\emph{compact metric structure} if a compatible metric is fixed. Two such
-structures are \emph{homeomorphically isomorphic} if a homeomorphism carries the
-relations of one onto those of the other; for compact metric structures one also
-considers isometric and bi-Lipschitz isomorphism.
+(Theorem~\ref{thm:compact-metrizable}). The cube is metrizable by
+Theorem~\ref{thm:hilbert-cube} and compact by Theorem~\ref{thm:tychonoff}. Hence the space
+$K(Q)$ of nonempty compact subsets of $Q$, with the Vietoris topology
+(Definition~\ref{def:vietoris-topology}), is compact by Theorem~\ref{thm:vietoris-compact}
+and metrizable by Corollary~\ref{cor:hausdorff-vietoris}, and homeomorphism of compact
+metrizable spaces is an equivalence relation on $K(Q)$
+(Proposition~\ref{prop:homeomorphism-compact}).
+
+For a countable relational language $L$, a \emph{compact metrizable $L$-structure} is a
+compact metrizable space $M$ with a closed relation $R^M\subseteq M^n$, which may be
+empty, for each $n$-ary symbol $R$ of $L$; it is a \emph{compact metric structure} if a
+compatible metric is fixed. An \emph{isomorphism} of two such structures $M$ and $N$ is a
+bijection $f\colon M\to N$ such that, for every $n$-ary symbol $R$ of $L$ and all
+$x_1,\dots,x_n\in M$, we have $(x_1,\dots,x_n)\in R^M$ if and only if
+$(f(x_1),\dots,f(x_n))\in R^N$. Two structures are \emph{homeomorphically isomorphic} if
+some isomorphism between them is a homeomorphism. Two compact metric structures are
+\emph{isometrically isomorphic} if some isomorphism between them is an isometry, and
+\emph{bi-Lipschitz isomorphic} if there is an isomorphism $f$ between them such that $f$ and
+$f^{-1}$ are Lipschitz. For the empty language, bi-Lipschitz isomorphic structures are the
+Lipschitz isomorphic spaces of Definition~\ref{def:metric-equivalences}, and the relation
+is also called \emph{bi-Lipschitz homeomorphism}.
+
+The structures are coded by the points of Polish spaces. For a Polish space $X$, let $K(X)$ be
+the space of nonempty compact subsets of $X$ with the Vietoris topology, and let $K_L(X)$ be
+the set of the families $(M,(R^M)_{R\in L})$ that consist of a set $M\in K(X)$ and a closed set
+$R^M\subseteq M^n$ for each $n$-ary symbol $R$ of $L$. The sets $M^n$ are compact, and so are
+the sets $R^M$. So $K_L(X)$ is a subset of the product of $K(X)$ and the spaces
+$K(X^n)\cup\{\emptyset\}$, one for each $n$-ary symbol of $L$, in which $\emptyset$ is an
+isolated point. This product is a Polish space by Corollary~\ref{cor:hausdorff-vietoris} and
+Proposition~\ref{prop:polish-operations}, and $K_L(X)$ is closed in it. Indeed, for each $n$
+the map $M\mapsto M^n$ from $K(X)$ to $K(X^n)$ is continuous: this is clear for $n\leq1$, and
+it follows by induction for larger $n$ (Proposition~\ref{prop:vietoris-maps}(3)). The pairs
+$(S,T)$ with $S\subseteq T$ form a closed subset of $K(X^n)\times K(X^n)$
+(Proposition~\ref{prop:vietoris-sets}(4)). So the pairs $(M,S)$ with $S\subseteq M^n$ form a
+closed subset of $K(X)\times K(X^n)$; and all pairs $(M,\emptyset)$ satisfy the condition.
+Hence $K_L(X)$ is a Polish space (Proposition~\ref{prop:polish-operations}(2)).
+
+An embedding of a compact metrizable space $M$ into $X$ carries the relations of a structure
+on $M$ to closed relations on its image. So every compact metrizable $L$-structure is
+homeomorphically isomorphic to an element of $K_L(Q)$. Every compact metric $L$-structure is
+isometrically isomorphic to an element of $K_L(\mathbb{U})$, with the metric of the Urysohn
+space $\mathbb{U}$, because $\mathbb{U}$ contains an isometric copy of every Polish metric
+space (Definition~\ref{def:urysohn-space}). On this page, Borel reductions of homeomorphic
+isomorphism refer to the space of codes $K_L(Q)$, and those of isometric and of bi-Lipschitz
+isomorphism to $K_L(\mathbb{U})$.
+
+For the empty language these spaces are $K(Q)$ and $K(\mathbb{U})$, and the Borel sets of
+$K(\mathbb{U})$ are those of the relative Effros Borel structure
+(Definition~\ref{def:effros-borel}), as in Definition~\ref{def:metric-codes}. Indeed, the
+Polish space $K(\mathbb{U})$ is second countable
+(Proposition~\ref{prop:separable-pseudometrizable}(1)), so its Borel sets are generated by the
+sets $\{K:K\cap U\neq\emptyset\}$ and $\{K:K\subseteq U\}$ with $U\subseteq\mathbb{U}$ open,
+and a compact set $K$ is contained in $U$ if and only if, for some $m\geq1$, it does not meet
+the open set of the points at distance less than $1/m$ from some point of
+$\mathbb{U}\setminus U$.
 \end{definition}
 
 \begin{example}[Closed orientable surfaces]\label{ex:surfaces-genus}
@@ -104,7 +149,8 @@ homeomorphism of metrizable Choquet simplices is of this maximal complexity \cit
 relation on a compact space in the topology of another one \cite{Zielinski2016}.
 
 The structures of Definition~\ref{def:compact-metrizable-structure} are from the paper of Rosendal and Zielinski of 2018, which began with a question of Caprace on the isomorphism of
-totally disconnected locally compact groups \cite[Section~1]{RosendalZielinski2018}. They proved Theorem~\ref{thm:zielinski} for all languages, gave a direct proof of the reduction in the
+totally disconnected locally compact groups \cite[Section~1]{RosendalZielinski2018}. That paper also codes them, by compact subsets of the Hilbert cube with closed relations, and
+the structures with a metric by subsets of the Urysohn space with closed relations \cite[Sections~2.1 and~8]{RosendalZielinski2018}. The authors proved Theorem~\ref{thm:zielinski} for all languages, gave a direct proof of the reduction in the
 other direction that does not use Sabok's construction, and recovered Sabok's theorem from it. In Theorem~\ref{thm:compact-metric-structures}, the first part is a modification of
 Gromov's proof for compact metric spaces \cite{Gromov1999}; the second extends a theorem that Rosendal proved for compact metric spaces in 2005 \cite{Rosendal2005}. The last statement of
 Remark~\ref{rem:compact-structures-groups} was proved independently, by other means, by Kechris, Nies, and Tent, who also showed that the bound is attained \cite{KechrisNiesTent2018}.

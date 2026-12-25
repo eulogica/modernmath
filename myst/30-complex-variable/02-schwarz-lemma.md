@@ -43,10 +43,8 @@ The pseudo-hyperbolic distance is a function of the hyperbolic distance of the d
 is treated on [](#sec-poincare-disc). There the Schwarz–Pick lemma says that
 holomorphic maps do not increase the hyperbolic distance.
 
-Throughout, $\mathbb{D}=\{z\in\mathbb{C}:|z|<1\}$ is the open unit disc. We use two facts on
-holomorphic functions on a connected open set: if the absolute value of such a function has
-a maximum, the function is constant (the maximum principle), and a function that is
-holomorphic outside a point and bounded near it extends holomorphically to that point.
+Throughout, $\mathbb{D}=\{z\in\mathbb{C}:|z|<1\}$ is the open unit disc. Holomorphic
+functions are those of {prf:ref}`def-holomorphic-function`.
 
 :::{prf:theorem} Schwarz lemma
 :label: thm-schwarz-lemma
@@ -61,12 +59,14 @@ $z\in\mathbb{D}$.
 
 :::{prf:proof}
 Let $g(z)=f(z)/z$ for $z\in\mathbb{D}$ with $z\ne0$, and $g(0)=f'(0)$. Since $f(0)=0$, the
-function $g$ is holomorphic on $\mathbb{D}$. Let $0<r<1$. By the maximum principle, the
-maximum of $|g|$ on the closed disc of radius $r$ is attained on its boundary, where
+function $g$ is holomorphic on $\mathbb{D}$ by
+{prf:ref}`cor-difference-quotient-holomorphic`. Let $0<r<1$. By the maximum modulus
+principle for bounded sets ({prf:ref}`cor-maximum-modulus-boundary`(1)), the maximum of $|g|$ on the closed
+disc of radius $r$ is attained on its boundary, where
 $|g(z)|=|f(z)|/r\le1/r$. So $|g(z)|\le1/r$ for $|z|\le r$. For $r\to1$ we obtain
 $|g(z)|\le1$ for all $z\in\mathbb{D}$. This is (1). Under the hypothesis of (2) there is a
-point of $\mathbb{D}$ at which $|g|$ is $1$, its maximum. So $g$ is a constant $u$ with
-$|u|=1$.
+point of $\mathbb{D}$ at which $|g|$ is $1$, its maximum. Since
+$\mathbb{D}$ is connected, $g$ is a constant $u$ with $|u|=1$ by {prf:ref}`thm-maximum-modulus`(3).
 :::
 
 :::{prf:corollary} Schwarz lemma for discs of any radius
@@ -142,7 +142,7 @@ $z,y\in\mathbb{D}$. The equation $y=\varphi_a(z)$ says that $y(1-\bar az)=z-a$, 
 $z(1+\bar ay)=y+a$, and this is the equation $z=\varphi_{-a}(y)$. So $\varphi_a$ is bijective, and
 its inverse $\varphi_{-a}$ is holomorphic. The two values are clear.
 
-(3) The quotient rule gives
+(3) The quotient rule ({prf:ref}`prop-holomorphic-rules`(2)) gives
 $$
 \varphi_a'(z)=\frac{(1-\bar az)+\bar a(z-a)}{(1-\bar az)^2}=\frac{1-|a|^2}{(1-\bar az)^2}.
 $$
@@ -253,8 +253,8 @@ holomorphic, and $g(0)=\varphi_b(b)=0$. By {prf:ref}`thm-schwarz-lemma`(1),
 $$
 |\varphi_b(f(z))|=|g(\varphi_w(z))|\le|\varphi_w(z)|
 $$
-for all $z\in\mathbb{D}$. This is (1). By the chain rule and
-{prf:ref}`prop-disc-moebius`(3),
+for all $z\in\mathbb{D}$. This is (1). By the chain rule
+({prf:ref}`prop-holomorphic-rules`(3)) and {prf:ref}`prop-disc-moebius`(3),
 $$
 g'(0)=\varphi_b'(b)\,f'(w)\,\varphi_{-w}'(0)=\frac{1-|w|^2}{1-|b|^2}\,f'(w).
 $$
@@ -316,8 +316,9 @@ that
 $$
 \frac{t-s}{1-st}\le|f(z)|\le\frac{s+t}{1+st}.
 $$
-As functions of $s\in[0,1)$ the left-hand side is decreasing and the right-hand side is increasing: their
-derivatives are $-(1-t^2)/(1-st)^2$ and $(1-t^2)/(1+st)^2$. So $s$ may be replaced by $|z|$.
+As functions of $s\in[0,1)$ the two sides have the derivatives $-(1-t^2)/(1-st)^2$ and $(1-t^2)/(1+st)^2$
+({prf:ref}`prop-derivative-rules`(3)). So the left-hand side is decreasing and the right-hand side is increasing by
+{prf:ref}`thm-derivative-monotone`(1), and $s$ may be replaced by $|z|$.
 :::
 
 :::{prf:example}
@@ -335,7 +336,8 @@ derivatives are $-(1-t^2)/(1-st)^2$ and $(1-t^2)/(1+st)^2$. So $s$ may be replac
    $1/2$ and $1/2$ to $4/5$, so the bound is attained.
 1. Let $f$ be holomorphic on $\mathbb{C}$ with $|f|\le M$ for some real number $M>0$. For every $c\in\mathbb{C}$
    and every $R>0$, {prf:ref}`cor-schwarz-lemma-discs` with $R_1=R$ and $R_2=2M$ gives $|f'(c)|\le2M/R$. So
-   $f'=0$, and $f$ is constant. This is Liouville's theorem.
+   $f'=0$, and $f$ is constant by {prf:ref}`prop-zero-derivative-constant`. This is Liouville's theorem
+   (compare {prf:ref}`thm-liouville`, which is proved by Cauchy's estimates).
 :::
 
 % history
@@ -346,21 +348,37 @@ concluded that $|f(s)/s|$ always lies between the least and the greatest distanc
 (pp. 109–111 of {cite}`Schwarz1890`). The paper appeared in the programme of the polytechnic school in Zurich, and his collected
 papers contain a partly revised version.
 
-Carathéodory stated the result for all bounded holomorphic functions, together with the case of equality, in 1912. A chapter of
-his paper has the title ``Das Schwarzsche Lemma'', and he credits the theorem to Schwarz (Satz I, p. 110 of {cite}`Caratheodory1912`). The
+In 1884 Poincaré compared two variables $z$ and $t$ in the unit disc that are holomorphic functions of each other and
+vanish together. From the maximum principle for the harmonic function $\log|t/z|$ he concluded that $|t|\le|z|$, by symmetry that $|z|\le|t|$, and so that $t$
+is a constant multiple of $z$ (pp. 231–232 of {cite}`Poincare1884`). This is the argument of
+{prf:ref}`thm-disc-automorphisms`(2). Carathéodory used the maximum principle for the quotient $f(z)/z$ in two notes on theorems of
+Picard and Landau, in 1905 (p. 1214 of {cite}`Caratheodory1905`) and in 1907. In the second note he called the inequality a known theorem of
+Schwarz, and wrote that he owed the proof to an oral communication of E. Schmidt (p. 1205 of {cite}`Caratheodory1907`).
+
+Lindelöf proved more in a memoir that he presented in 1908 and that appeared in 1909. He compared the Green functions of two regions,
+and obtained, for holomorphic functions on a disc whose absolute value is less than a constant, both inequalities of
+{prf:ref}`cor-bounded-function-growth` and the inequality for the derivative in {prf:ref}`thm-schwarz-pick`(2). He noted that these bounds
+cannot be improved, and that only the conformal maps onto the disc given by the bound attain them; for the bounds on $|f(z)|$ this holds at the
+points $z\ne0$ (pp. 11–12 of {cite}`Lindeloef1909`).
+
+In 1912 Carathéodory stated the result for all bounded holomorphic functions, together with the case of equality. A chapter of
+his paper has the title “Das Schwarzsche Lemma”, and he credits the theorem to Schwarz (Satz I, p. 110 of {cite}`Caratheodory1912`). The
 proof of {prf:ref}`thm-schwarz-lemma` is the one he gives there, as the simplest known to him. He used the lemma to prove a theorem of Poincaré on the uniqueness of conformal maps
 (Section 5, p. 111 of {cite}`Caratheodory1912`), by the argument with a map and its inverse that is used in
 {prf:ref}`thm-disc-automorphisms`(2), and he removed the hypothesis $f(0)=0$ by means of a
 linear fractional map, which gives the upper bound of {prf:ref}`cor-bounded-function-growth` (Section 6, pp. 111–112 of {cite}`Caratheodory1912`).
 
-The invariant form is due to Pick, in a paper dated February 1915. He observed that the lemma compares non-Euclidean distances from the
+The interpretation by non-Euclidean distances is due to Pick, in a paper dated February 1915. He observed that the lemma compares non-Euclidean distances from the
 centre of the disc, and that these distances are invariant under linear fractional maps. So for a holomorphic map of a disc or half-plane into another
 all non-Euclidean distances, line elements, and lengths of curves are shortened, unless one of them is
 preserved; then all are, and the map is linear fractional (pp. 1–2 of {cite}`Pick1915`).
 
 The page follows the survey of Beardon and Minda {cite:p}`BeardonMinda2007` and Krantz's book (Section 2.1 of {cite}`Krantz2006`). The
 inequality for the pseudo-hyperbolic distance in {prf:ref}`prop-pseudo-hyperbolic-distance`(3) is part of the proof of
-Theorem 2.4 of the survey, where it is derived from the hyperbolic distance.
+Theorem 2.4 of the survey, where it is derived from the hyperbolic distance. The proof of {prf:ref}`thm-schwarz-lemma` uses the
+maximum modulus principle ({prf:ref}`thm-maximum-modulus`) and, through {prf:ref}`cor-difference-quotient-holomorphic`, the theorem on removable
+singularities ({prf:ref}`thm-removable-singularity-holomorphic`). Both are also proved in the textbook of Beck, Marchesi, Pixton, and Sabalka
+(Theorem 8.2.4 and Proposition 9.1.6(a) of {cite}`BeckMarchesiPixtonSabalka2025`).
 
 % formalisation-note
 

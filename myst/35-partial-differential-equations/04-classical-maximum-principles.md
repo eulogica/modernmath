@@ -197,7 +197,7 @@ $$
 By (1) the limit inferior in (2) is at least $\kappa q/R$. If $u$ is differentiable at $x_0$, it is equal to $\nabla u(x_0)\cdot\nu$.
 :::
 
-So if $\Omega$ satisfies the interior ball condition at $x_0\in\partial\Omega$, and if $u$ is a subsolution in $\Omega$ with $u<u(x_0)$ in $\Omega$ that is differentiable at $x_0$, then the derivative of $u$ at $x_0$ in the direction of the outward normal $x_0-y$ is not only nonnegative, which is clear, but positive.
+So if $\Omega$ satisfies the interior ball condition at $x_0\in\partial\Omega$, and if $u$ is a subsolution in $\Omega$ with $u<u(x_0)$ in $\Omega$ that is differentiable at $x_0$, then, under the hypotheses of the theorem on $L$ and on $m=u(x_0)$, the derivative of $u$ at $x_0$ in the direction of the outward normal $x_0-y$ is not only nonnegative, which is clear, but positive.
 
 :::{prf:example} Hopf's lemma fails at a corner
 :label: ex-hopf-lemma-corner
@@ -248,7 +248,7 @@ first proved by Hopf {cite:p}`GilbargTrudinger2001`.
 The lemma on the normal derivative has a longer history, also told in the survey
 {cite:p}`ApushkinskayaNazarov2022`. Zaremba proved it in 1910 for harmonic functions in a domain
 of three-dimensional space that satisfies the interior ball condition, in order to show the
-uniqueness of the solution of a mixed boundary value problem. Giraud proved it in 1932 for
+uniqueness of the solution of a mixed boundary value problem {cite:p}`Zaremba1910`. Giraud proved it in 1932 for
 uniformly elliptic operators with Hölder continuous coefficients. Hopf and Oleinik proved it
 independently in 1952 for operators with continuous coefficients under the interior ball
 condition, with different comparison functions. In the paper of Oleinik the strong maximum
