@@ -9417,7 +9417,6 @@ E13I def:transitive-faithful
 E13J thm:orbit-stabiliser
 E13K prop:transitive-actions-cosets
 E13L prop:subgroup-core
-E13M cor:cayley-embedding
 E13N cor:smallest-prime-index
 E13O thm:orbit-counting
 E13P def:conjugacy-class

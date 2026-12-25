@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 9979 | 654 | 0 | 10633 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 9978 | 654 | 0 | 10632 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -1837,7 +1837,6 @@ group.
 | `Equiv.Perm.isSolvable` | Mathlib | theorem | `Mathlib/GroupTheory/SpecificGroups/Alternating/Simple.lean`, line 220 | `cor:symmetric-group-solvable` | Mathlib |  |
 | `Equiv.Perm.not_isSolvable` | Mathlib | theorem | `Mathlib/GroupTheory/Solvable.lean`, line 360 | `cor:symmetric-group-solvable` | Mathlib |  |
 | `Equiv.Perm.sign` | Mathlib | def | `Mathlib/GroupTheory/Perm/Sign.lean`, line 358 | `def:alternating-group` | Mathlib |  |
-| `Equiv.Perm.subgroupOfMulAction` | Mathlib | def | `Mathlib/GroupTheory/Perm/Subgroup.lean`, line 72 | `cor:cayley-embedding` | Mathlib |  |
 | `Equiv.Perm.subgroup_eq_top_of_isPreprimitive_of_isSwap_mem` | Mathlib | theorem | `Mathlib/GroupTheory/GroupAction/Jordan.lean`, line 369 | `thm:jordan-primitive-cycle` | Mathlib |  |
 | `Equiv.derangementsCongr` | Mathlib | def | `Mathlib/Combinatorics/Derangements/Basic.lean`, line 45 | `prop:derangements-fixed-points` | Mathlib |  |
 | `Equiv.inducedStructure` | Mathlib | def | `Mathlib/ModelTheory/Basic.lean`, line 811 | `prop:transport-of-structure` | Mathlib |  |

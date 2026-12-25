@@ -48,7 +48,7 @@ primitively on $X$, because the blocks of $G$ are blocks of the subgroup.
 
 \begin{proposition}[Blocks and subgroups]\label{prop:blocks-subgroups}
 \uses{def:primitive-action}
-\origin{\cite[7.2.1 and~7.2.3]{Robinson1996}; \cite[Lemma~3.4]{ChambertLoir2023}}
+\origin{\cite[7.2.1 and~7.2.2]{Robinson1996}; \cite[Lemma~3.4]{ChambertLoir2023}}
 Let a group $G$ act transitively on a set $X$, and let $x\in X$. For a block $B$ let $G_B=\{g\in G:g\cdot B=B\}$.
 \begin{enumerate}
 \item The map $B\mapsto G_B$ is a bijection from the set of the blocks that contain $x$ to the set of the subgroups $H$ of $G$ with $G_x\subseteq H$. The inverse map
@@ -76,7 +76,7 @@ action of $G$ on the set of these blocks.
 
 \begin{theorem}[Primitive actions and maximal subgroups]\label{thm:primitive-maximal-stabiliser}
 \uses{def:primitive-action, def:frattini-subgroup}
-\origin{\cite[7.2.2 and~7.2.4]{Robinson1996}; \cite[Lemmas~3.3 and~3.4]{ChambertLoir2023}}
+\origin{\cite[7.2.3 and~7.2.4]{Robinson1996}; \cite[Lemmas~3.3 and~3.4]{ChambertLoir2023}}
 Let a group $G$ act transitively on a set $X$ with at least two elements, and let $x\in X$.
 \begin{enumerate}
 \item The action is primitive if and only if $G_x$ is a maximal subgroup of $G$.
@@ -122,7 +122,7 @@ $x\in X$, and such that the subgroups $T(x)$ together generate $G$.
 \uses{prop:normal-subgroups-primitive, prop:derived-series, thm:isomorphism-theorems}
 (1) By Proposition~\ref{prop:normal-subgroups-primitive} the group $N$ acts transitively on $X$. Fix $x\in X$. The set $H=N\,T(x)$ is a subgroup of $G$. Let $y\in X$. There
 is $n\in N$ with $y=n\cdot x$, so $T(y)=nT(x)n^{-1}\subseteq H$. Hence $H$ contains all the subgroups $T(y)$, and $H=G$. By
-Theorem~\ref{thm:isomorphism-theorems} the group $G/N=N\,T(x)/N$ is isomorphic to a quotient of $T(x)$. So it is abelian, and $G'\subseteq N$ by
+Theorem~\ref{thm:isomorphism-theorems}, for groups with the discrete topology, the group $G/N=N\,T(x)/N$ is isomorphic to a quotient of $T(x)$. So it is abelian, and $G'\subseteq N$ by
 Proposition~\ref{prop:derived-series}(2).
 
 (2) Let $N\ne1$ be a normal subgroup. Since the action is faithful, some element of $N$ does not fix every point of $X$. By (1) we have $G=G'\subseteq N$.
@@ -195,6 +195,7 @@ Let $n\ge3$ and $1\le k<n$ with $n\ne2k$. Then $A_n$ and $S_n$ act primitively o
 
 \begin{proof}
 \uses{prop:alternating-generators, thm:primitive-maximal-stabiliser, prop:blocks-subgroups}
+\source{\cite[Section~4.2]{ChambertLoir2023}}
 Let $X=\{1,\dots,n\}$, and let $X_k$ be the set of all subsets of $X$ with $k$ elements. It suffices to consider $A_n$, because a group that contains a group acting
 primitively acts primitively.
 
@@ -319,18 +320,22 @@ $S_p$ that contains a transposition is equal to $S_p$. This is used to construct
 
 \history
 
-According to Chambert-Loir, who refers to the work of P. M. Neumann, the word \emph{primitive} comes from Galois, who used it for equations. The theorem on primitive groups that contain a
-transposition or a cycle of length $3$ is a special case of a theorem that Jordan proved in his treatise of 1870 for cycles of prime length \cite[Sections~3 and~5]{ChambertLoir2023}.
+According to Chambert-Loir, who refers to the work of P. M. Neumann, the word \emph{primitive} comes from Galois, who used it for equations \cite[Section~3]{ChambertLoir2023}. In the article of
+Chambert-Loir an action is primitive if it preserves exactly two partitions, so the set has at least two elements \cite[Definition~3.2]{ChambertLoir2023}. On this page the action on a
+one-point set is primitive as well. According to the same article, Theorem~\ref{thm:jordan-primitive-cycle} follows from a theorem in Jordan's treatise of 1870 on primitive
+groups that contain a cycle of prime length \cite[Section~5.2]{ChambertLoir2023}.
 Burnside's book of 1897 contains a criterion for a set to be a block, the theorem that normal subgroups of primitive groups are transitive, and the simplicity of the
-alternating groups of degree different from $4$ \cite[\S\S111, 128, and~130]{Burnside1897}. Robinson attributes the simplicity of the alternating groups to Jordan, and says that it was
-known to Galois \cite[Section~3.2]{Robinson1996}. Chambert-Loir points out that Galois only stated that the smallest order of a simple group that is not of prime order is
+alternating groups of degree different from $4$ \cite[\S\S111, 128, and~130]{Burnside1897}. Robinson attributes the simplicity of the alternating groups to Jordan, and says that the
+simplicity of $A_5$ was known to Galois \cite[Section~3.2]{Robinson1996}. Chambert-Loir points out that Galois only stated that the smallest order of a simple group that is not of prime order is
 $5\cdot4\cdot3$, and did not say that this group is the alternating group $A_5$ \cite[Section~2]{ChambertLoir2023}.
 
 Iwasawa gave in 1941 a short proof that the projective special linear groups over a field are simple, except for two small cases. It uses the action on the points of the projective space, which is
 $2$-transitive, and an abelian normal subgroup of the stabiliser of a point \cite{Iwasawa1941}. The general criterion in Theorem~\ref{thm:iwasawa-criterion} is extracted from this
 proof. Chambert-Loir applied it to the symmetric and alternating groups when he formalised the simplicity of the alternating groups in the proof assistant Lean, and described this work in an article
-of 2023 \cite{ChambertLoir2023}. There the primitivity of the action on subsets is derived from Jordan's theorem. The proof given here, with adjacent subsets, is direct. The
-other results on permutation groups follow the book of Robinson \cite[Sections~3.2, 7.1, and~7.2]{Robinson1996}.
+of 2023 \cite{ChambertLoir2023}. There the primitivity of the action on the subsets with $k$ elements is derived from Jordan's theorem. For $k=2$ the article also has a direct proof, which it
+credits to Chenevier, and it mentions a direct proof of Rouquier for $k=3$ and $n\ge7$ \cite[Sections~4.2, 5.1, and~5.2]{ChambertLoir2023}. The proof on this page extends the idea of the
+proof for $k=2$ to all $k$, with adjacent subsets in the place of pairs that have a common element. The other results on permutation groups follow the book of Robinson
+\cite[Sections~3.2, 7.1, and~7.2]{Robinson1996}.
 
 % formalisation-note
 

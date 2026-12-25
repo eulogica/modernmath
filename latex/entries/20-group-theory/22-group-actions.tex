@@ -17,7 +17,6 @@ This page contains the following statements.
 \item Theorem~\ref{thm:orbit-stabiliser}: the orbit--stabiliser theorem.
 \item Proposition~\ref{prop:transitive-actions-cosets}: every transitive action is an action on cosets.
 \item Proposition~\ref{prop:subgroup-core}: the core of a subgroup.
-\item Corollary~\ref{cor:cayley-embedding}: Cayley's theorem.
 \item Corollary~\ref{cor:smallest-prime-index}: subgroups whose index is the smallest prime divisor of the order.
 \item Theorem~\ref{thm:orbit-counting}: the number of orbits.
 \item Definition~\ref{def:conjugacy-class}: conjugacy classes, centralisers, and normalisers.
@@ -137,16 +136,9 @@ $N=gNg^{-1}\subseteq gHg^{-1}$ for all $g\in G$, so $N\subseteq H_G$.
 then $\operatorname{Sym}(G/H)$ has $n!$ elements, and the second claim follows from Theorem~\ref{thm:lagrange}(1).
 \end{proof}
 
-\begin{corollary}[Cayley's theorem]\label{cor:cayley-embedding}
-\origin{\cite[1.6.8]{Robinson1996}}
-Every group $G$ is isomorphic to a subgroup of $\operatorname{Sym}(G)$. In particular, every finite group of order $n$ is isomorphic to a
-subgroup of $S_n$.
-\end{corollary}
-
-\begin{proof}
-\uses{prop:subgroup-core}
-Apply Proposition~\ref{prop:subgroup-core}(2) to the subgroup $H=\{1\}$. Its core is $\{1\}$, and $G/H$ can be identified with $G$.
-\end{proof}
+For $H=\{1\}$ the core is trivial. So the action of $G$ on itself by left multiplication is faithful, and $G$ is isomorphic to a subgroup of
+$\operatorname{Sym}(G)$. This is Cayley's theorem (Corollary~\ref{cor:cayley}). In particular, every finite group of order $n$ is isomorphic to
+a subgroup of $S_n$.
 
 \begin{corollary}[Subgroups of smallest prime index]\label{cor:smallest-prime-index}
 \origin{\cite[1.6.10]{Robinson1996}}
@@ -210,7 +202,7 @@ subgroup.
 
 \begin{proposition}[Number of conjugates]\label{prop:number-of-conjugates}
 \uses{def:conjugacy-class}
-\origin{\cite[1.6.13]{Robinson1996}}
+\origin{\cite[Section~1.6 and 1.6.13]{Robinson1996}}
 Let $G$ be a group, let $x\in G$, and let $H$ be a subgroup of $G$.
 \begin{enumerate}
 \item The number of conjugates of $x$ is $[G:C_G(x)]$.
@@ -259,13 +251,14 @@ $g$ fixes are the elements $h$ with $gh=hg$. So $k\cdot|G|$ is the number of pai
 \end{proof}
 
 \begin{theorem}[Cauchy's theorem on elements of prime order]\label{thm:cauchy-prime-order}
-\origin{\cite[\S\S76 and~77]{Burnside1897}; \cite[1.6.17]{Robinson1996}}
+\origin{\cite[\S\S76 and~77]{Burnside1897}; \cite[1.6.17]{Robinson1996}; \cite[p.~119]{McKay1959}}
 Let $G$ be a finite group, and let $p$ be a prime number that divides $|G|$. Then the number of elements $g$ of $G$ with $g^p=1$ is divisible
 by $p$. In particular $G$ has an element of order $p$.
 \end{theorem}
 
 \begin{proof}
 \uses{def:transitive-faithful, thm:orbit-stabiliser}
+\source{\cite[p.~119]{McKay1959}}
 Let $X$ be the set of all $(g_1,\dots,g_p)\in G^p$ with $g_1g_2\cdots g_p=1$. The elements $g_1,\dots,g_{p-1}$ can be chosen arbitrarily, and
 they determine $g_p$. So $|X|=|G|^{p-1}$, and this number is divisible by $p$ because $p-1\ge1$. If $(g_1,\dots,g_p)\in X$, then
 \[
@@ -304,16 +297,19 @@ $(1\,3)(2\,4)$, and $(1\,4)(2\,3)$. These are the even permutations of $\{1,2,3,
 \history
 
 In the preface of his book of 1897 Burnside wrote that the theory of finite groups may be said to date from the time of Cauchy. He credited
-to Cauchy the theorem on elements of prime order, with a reference to a memoir of 1844 \cite[Preface and \S76]{Burnside1897}. Sylow quoted this theorem as known at the beginning of his paper
-of 1872 \cite[p.~584]{Sylow1872}. Burnside derived it from the class equation together with the theorem of Sylow \cite[\S77]{Burnside1897}. The
-proof on this page uses instead an action of a cyclic group on a set of sequences.
+to Cauchy the theorem on elements of prime order, with a reference to a memoir of 1844 \cite[Preface and \S76]{Burnside1897}. Sylow quoted
+this theorem as known at the beginning of his paper of 1872 \cite[p.~584]{Sylow1872}. Burnside derived it from the class equation together with
+the theorem of Sylow \cite[\S77]{Burnside1897}. The proof on this page, by cyclic permutations of a sequence, is the one that McKay gave in a
+note of 1959. His theorem also contains the statement that the number of solutions of $g^p=1$ is a multiple of $p$ \cite[p.~119]{McKay1959}.
 
 The formula for the number of orbits is in the first edition of Burnside's book, first for transitive groups and then in general
 \cite[\S118]{Burnside1897}. Burnside says there that it is the first of a series of similar formulae that are due to Frobenius, and refers to a
 paper of Frobenius of 1887 \cite[\S119]{Burnside1897}. So the usual name \emph{Burnside's lemma} does not describe its origin. Erdős and
 Turán counted the commuting pairs in 1968, in a series of papers on the statistics of the symmetric groups \cite[Theorem~IV]{ErdosTuran1968}.
 
-The page follows the book of Robinson, where groups act from the right and cosets are right cosets \cite[Sections~1.3 and~1.6]{Robinson1996}.
+The page follows the book of Robinson, where groups act from the right and cosets are right cosets \cite[Sections~1.3 and~1.6]{Robinson1996}. The
+book names Theorem~\ref{thm:lagrange}(1) after Lagrange, and the statement that every group is isomorphic to a group of permutations after Cayley
+\cite[1.3.6 and~1.6.8]{Robinson1996}.
 
 % formalisation-note
 

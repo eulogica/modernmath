@@ -18,7 +18,6 @@ This page contains the following statements.
 * {prf:ref}`thm-orbit-stabiliser`: the orbit–stabiliser theorem.
 * {prf:ref}`prop-transitive-actions-cosets`: every transitive action is an action on cosets.
 * {prf:ref}`prop-subgroup-core`: the core of a subgroup.
-* {prf:ref}`cor-cayley-embedding`: Cayley's theorem.
 * {prf:ref}`cor-smallest-prime-index`: subgroups whose index is the smallest prime divisor of the order.
 * {prf:ref}`thm-orbit-counting`: the number of orbits.
 * {prf:ref}`def-conjugacy-class`: conjugacy classes, centralisers, and normalisers.
@@ -136,16 +135,9 @@ $N=gNg^{-1}\subseteq gHg^{-1}$ for all $g\in G$, so $N\subseteq H_G$.
 then $\operatorname{Sym}(G/H)$ has $n!$ elements, and the second claim follows from {prf:ref}`thm-lagrange`(1).
 :::
 
-:::{prf:corollary} Cayley's theorem
-:label: cor-cayley-embedding
-
-Every group $G$ is isomorphic to a subgroup of $\operatorname{Sym}(G)$. In particular, every finite group of order $n$ is isomorphic to a
-subgroup of $S_n$.
-:::
-
-:::{prf:proof}
-Apply {prf:ref}`prop-subgroup-core`(2) to the subgroup $H=\{1\}$. Its core is $\{1\}$, and $G/H$ can be identified with $G$.
-:::
+For $H=\{1\}$ the core is trivial. So the action of $G$ on itself by left multiplication is faithful, and $G$ is isomorphic to a subgroup of
+$\operatorname{Sym}(G)$. This is Cayley's theorem ({prf:ref}`cor-cayley`). In particular, every finite group of order $n$ is isomorphic to
+a subgroup of $S_n$.
 
 :::{prf:corollary} Subgroups of smallest prime index
 :label: cor-smallest-prime-index
@@ -308,7 +300,9 @@ date from the time of Cauchy. He credited to Cauchy the theorem on elements of p
 reference to a memoir of 1844 (Preface and §76 of {cite}`Burnside1897`). Sylow quoted this theorem
 as known at the beginning of his paper of 1872 (p. 584 of {cite}`Sylow1872`). Burnside derived it
 from the class equation together with the theorem of Sylow (§77 of {cite}`Burnside1897`). The
-proof on this page uses instead an action of a cyclic group on a set of sequences.
+proof on this page, by cyclic permutations of a sequence, is the one that McKay gave in a note of
+1959. His theorem also contains the statement that the number of solutions of $g^p=1$ is a
+multiple of $p$ (p. 119 of {cite}`McKay1959`).
 
 The formula for the number of orbits is in the first edition of Burnside's book, first for
 transitive groups and then in general (§118 of {cite}`Burnside1897`). Burnside says there that it
@@ -318,7 +312,9 @@ describe its origin. Erdős and Turán counted the commuting pairs in 1968, in a
 the statistics of the symmetric groups (Theorem IV of {cite}`ErdosTuran1968`).
 
 The page follows the book of Robinson, where groups act from the right and cosets are right cosets
-(Sections 1.3 and 1.6 of {cite}`Robinson1996`).
+(Sections 1.3 and 1.6 of {cite}`Robinson1996`). The book names {prf:ref}`thm-lagrange`(1) after
+Lagrange, and the statement that every group is isomorphic to a group of permutations after Cayley
+(1.3.6 and 1.6.8 of {cite}`Robinson1996`).
 
 % formalisation-note
 

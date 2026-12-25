@@ -13900,24 +13900,6 @@
    "start": 355,
    "kind": "def"
   },
-  "Equiv.Perm.subgroupOfMulAction": {
-   "file": "Mathlib/GroupTheory/Perm/Subgroup.lean",
-   "module": "Mathlib.GroupTheory.Perm.Subgroup",
-   "line": 72,
-   "end": 74,
-   "start": 68,
-   "kind": "def",
-   "lists": [
-    [
-     "1000",
-     "Q179208",
-     "Cayley's theorem"
-    ]
-   ],
-   "wikidata": [
-    "Q179208"
-   ]
-  },
   "Equiv.Perm.subgroup_eq_top_of_isPreprimitive_of_isSwap_mem": {
    "file": "Mathlib/GroupTheory/GroupAction/Jordan.lean",
    "module": "Mathlib.GroupTheory.GroupAction.Jordan",

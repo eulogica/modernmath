@@ -85,7 +85,7 @@ Hence $|X|-|X^P|$ is divisible by $p$. The other claims follow.
 
 \begin{theorem}[The centre of a finite $p$-group]\label{thm:p-group-centre}
 \uses{def:p-group, def:conjugacy-class}
-\origin{\cite[p.~588]{Sylow1872}; \cite[1.6.14 and~1.6.15]{Robinson1996}; \cite[\S52, Theorem~I]{Burnside1897}}
+\origin{\cite[p.~588]{Sylow1872}; \cite[1.6.14, 1.6.15, and~5.2.1]{Robinson1996}; \cite[\S52, Theorem~I]{Burnside1897}}
 Let $P$ be a finite $p$-group.
 \begin{enumerate}
 \item If $N\ne\{1\}$ is a normal subgroup of $P$, then $N\cap Z(P)\ne\{1\}$. In particular, if $P\ne\{1\}$, then $Z(P)\ne\{1\}$.
@@ -94,12 +94,13 @@ Let $P$ be a finite $p$-group.
 \end{theorem}
 
 \begin{proof}
-\uses{lem:p-group-fixed-points, prop:p-group-permanence}
+\uses{lem:p-group-fixed-points, prop:p-group-permanence, thm:lagrange}
 (1) The group $P$ acts on $N$ by conjugation, and the set of fixed points is $N\cap Z(P)$. By Proposition~\ref{prop:p-group-permanence} the
 number $|N|$ is divisible by $p$. Since $1$ is a fixed point, there are at least $p$ fixed points by Lemma~\ref{lem:p-group-fixed-points}.
 
 (2) Suppose that some $x\in P$ is not in $Z(P)$. By (1) the centre has at least $p$ elements. The centraliser of $x$ contains $Z(P)$
-and $x$, so its order is larger than $p$, and it divides $p^2$. So the centraliser is $P$, and $x\in Z(P)$. This is a contradiction.
+and $x$, so its order is larger than $p$, and it divides $p^2$ by Theorem~\ref{thm:lagrange}(1). So the centraliser is $P$, and $x\in Z(P)$. This
+is a contradiction.
 \end{proof}
 
 \begin{definition}[Sylow $p$-subgroups]\label{def:sylow-subgroup}
@@ -147,7 +148,7 @@ $p$ if and only if $b=a$.
 
 \begin{theorem}[Conjugacy of Sylow subgroups]\label{thm:sylow-conjugacy}
 \uses{def:sylow-subgroup, def:conjugacy-class}
-\origin{\cite[Théorème~II]{Sylow1872}; \cite[1.6.16]{Robinson1996}; \cite[\S78, Theorem~II]{Burnside1897}}
+\origin{\cite[Théorème~II]{Sylow1872}; \cite[1.6.16 and~14.3.2]{Robinson1996}; \cite[\S78, Theorem~II]{Burnside1897}}
 Let $G$ be a group with only finitely many Sylow $p$-subgroups. This holds in particular if $G$ is finite.
 \begin{enumerate}
 \item Any two Sylow $p$-subgroups of $G$ are conjugate in $G$.
@@ -180,7 +181,7 @@ order is a power of $p$.
 
 \begin{theorem}[The number of Sylow subgroups]\label{thm:sylow-number}
 \uses{def:sylow-subgroup, def:conjugacy-class}
-\origin{\cite[Théorèmes~I and~II]{Sylow1872}; \cite[1.6.16]{Robinson1996}; \cite[\S78, Theorem~II]{Burnside1897}}
+\origin{\cite[Théorèmes~I and~II]{Sylow1872}; \cite[1.6.16 and~14.3.2]{Robinson1996}; \cite[\S78, Theorem~II]{Burnside1897}}
 Let $G$ be a group with only finitely many Sylow $p$-subgroups, and let $P$ be one of them.
 \begin{enumerate}
 \item $n_p(G)\equiv1$ modulo $p$.
@@ -208,8 +209,8 @@ $PN/N$ is a Sylow $p$-subgroup of $G/N$.
 
 \begin{proof}
 \uses{thm:sylow-existence, prop:p-group-permanence, thm:lagrange, thm:isomorphism-theorems}
-By Proposition~\ref{prop:p-group-permanence}(2) both groups are $p$-groups. By Theorem~\ref{thm:isomorphism-theorems} the groups $PN/N$ and
-$P/(P\cap N)$ are isomorphic. So $|PN|\cdot|P\cap N|=|P|\cdot|N|$, and hence
+By Proposition~\ref{prop:p-group-permanence}(2) both groups are $p$-groups. By Theorem~\ref{thm:isomorphism-theorems}, for groups with the
+discrete topology, the groups $PN/N$ and $P/(P\cap N)$ are isomorphic. So $|PN|\cdot|P\cap N|=|P|\cdot|N|$, and hence
 \[
 [N:P\cap N]=[PN:P].
 \]
@@ -269,7 +270,7 @@ $G$. The following are equivalent.
 \end{theorem}
 
 \begin{proof}
-\uses{thm:sylow-conjugacy, thm:sylow-existence, thm:lagrange}
+\uses{thm:sylow-existence, thm:lagrange}
 (1)$\Rightarrow$(2). Let $i\ne j$. By Theorem~\ref{thm:lagrange} we have $P_i\cap P_j=\{1\}$. If $x\in P_i$ and $y\in P_j$, then $xyx^{-1}y^{-1}$
 lies in $P_i\cap P_j$, because both subgroups are normal. So $x$ and $y$ commute. Hence the map in (2) is a homomorphism. Its image contains every
 $P_i$, so its order is divisible by every $|P_i|$, and hence by their product, which is $|G|$. So the map is surjective. Since both groups have
@@ -317,9 +318,11 @@ elements of the centraliser. The Frattini argument is named after a paper of 188
 group that are superfluous in every system of generators. He uses the argument to show that these elements form a group in which
 all Sylow subgroups are normal, and he says that the theorem behind it is essentially due to Capelli \cite[Proposition~5]{Frattini1885}.
 
-The proofs on this page follow the book of Robinson, with counting arguments for actions of $p$-groups \cite[Sections~1.6 and~5.2]{Robinson1996}. That
-book defines the Sylow $p$-subgroups of an infinite group as its maximal $p$-subgroups, as here, and shows that they need not be isomorphic
-\cite[Section~14.3]{Robinson1996}.
+The proofs on this page follow the book of Robinson, with counting arguments for actions of $p$-groups \cite[Sections~1.6 and~5.2]{Robinson1996}. In
+Section~1.6 of that book a $p$-group is a finite group whose order is a power of $p$, while Definition~\ref{def:p-group} includes infinite groups.
+A later section defines the Sylow $p$-subgroups of an infinite group as its maximal $p$-subgroups, as here, and shows that they need not be
+isomorphic \cite[Section~14.3]{Robinson1996}. The conjugacy theorem for infinite groups is attributed there to Dicman, Kurosh, and Uzkov. Its
+hypothesis is that one Sylow $p$-subgroup has only finitely many conjugates \cite[14.3.2]{Robinson1996}.
 
 % formalisation-note
 

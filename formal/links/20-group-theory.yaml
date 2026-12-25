@@ -282,14 +282,6 @@ prop:subgroup-core:
       applied to the homomorphism from G to the permutations of G/H.
     checked: 2026-12-25
 
-cor:cayley-embedding:
-  - decl: Equiv.Perm.subgroupOfMulAction
-    match: general
-    note: >-
-      For a faithful action of G on any set. The case of the action of G on itself by left multiplication
-      is the corollary.
-    checked: 2026-12-25
-
 cor:smallest-prime-index:
   - decl: [Subgroup.normal_of_index_eq_minFac_card, Subgroup.normal_of_index_eq_two]
     match: general

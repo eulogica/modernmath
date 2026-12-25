@@ -23736,19 +23736,6 @@
   "review": "Mathlib"
  },
  {
-  "decl": "Equiv.Perm.subgroupOfMulAction",
-  "source": "mathlib",
-  "file": "Mathlib/GroupTheory/Perm/Subgroup.lean",
-  "kind": "def",
-  "line": 72,
-  "labels": [
-   "cor:cayley-embedding"
-  ],
-  "sha256": null,
-  "group": 2,
-  "review": "Mathlib"
- },
- {
   "decl": "Equiv.Perm.subgroup_eq_top_of_isPreprimitive_of_isSwap_mem",
   "source": "mathlib",
   "file": "Mathlib/GroupTheory/GroupAction/Jordan.lean",

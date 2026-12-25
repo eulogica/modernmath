@@ -119,7 +119,7 @@ $x\in X$, and such that the subgroups $T(x)$ together generate $G$.
 :::{prf:proof}
 (1) By {prf:ref}`prop-normal-subgroups-primitive` the group $N$ acts transitively on $X$. Fix $x\in X$. The set $H=N\,T(x)$ is a subgroup of $G$. Let $y\in X$. There
 is $n\in N$ with $y=n\cdot x$, so $T(y)=nT(x)n^{-1}\subseteq H$. Hence $H$ contains all the subgroups $T(y)$, and $H=G$. By
-{prf:ref}`thm-isomorphism-theorems` the group $G/N=N\,T(x)/N$ is isomorphic to a quotient of $T(x)$. So it is abelian, and $G'\subseteq N$ by
+{prf:ref}`thm-isomorphism-theorems`, for groups with the discrete topology, the group $G/N=N\,T(x)/N$ is isomorphic to a quotient of $T(x)$. So it is abelian, and $G'\subseteq N$ by
 {prf:ref}`prop-derived-series`(2).
 
 (2) Let $N\ne1$ be a normal subgroup. Since the action is faithful, some element of $N$ does not fix every point of $X$. By (1) we have $G=G'\subseteq N$.
@@ -313,16 +313,19 @@ $S_p$ that contains a transposition is equal to $S_p$. This is used to construct
 % history
 
 According to Chambert-Loir, who refers to the work of P. M. Neumann, the word *primitive* comes
-from Galois, who used it for equations. The theorem on primitive groups that contain a
-transposition or a cycle of length $3$ is a special case of a theorem that Jordan proved in his
-treatise of 1870 for cycles of prime length (Sections 3 and 5 of {cite}`ChambertLoir2023`).
+from Galois, who used it for equations (Section 3 of {cite}`ChambertLoir2023`). In the article of
+Chambert-Loir an action is primitive if it preserves exactly two partitions, so the set has at
+least two elements (Definition 3.2 of {cite}`ChambertLoir2023`). On this page the action on a
+one-point set is primitive as well. According to the same article,
+{prf:ref}`thm-jordan-primitive-cycle` follows from a theorem in Jordan's treatise of 1870 on
+primitive groups that contain a cycle of prime length (Section 5.2 of {cite}`ChambertLoir2023`).
 Burnside's book of 1897 contains a criterion for a set to be a block, the theorem that normal
 subgroups of primitive groups are transitive, and the simplicity of the alternating groups of
 degree different from $4$ (§§111, 128, and 130 of {cite}`Burnside1897`). Robinson attributes the
-simplicity of the alternating groups to Jordan, and says that it was known to Galois (Section 3.2
-of {cite}`Robinson1996`). Chambert-Loir points out that Galois only stated that the smallest order
-of a simple group that is not of prime order is $5\cdot4\cdot3$, and did not say that this group
-is the alternating group $A_5$ (Section 2 of {cite}`ChambertLoir2023`).
+simplicity of the alternating groups to Jordan, and says that the simplicity of $A_5$ was known to
+Galois (Section 3.2 of {cite}`Robinson1996`). Chambert-Loir points out that Galois only stated
+that the smallest order of a simple group that is not of prime order is $5\cdot4\cdot3$, and did
+not say that this group is the alternating group $A_5$ (Section 2 of {cite}`ChambertLoir2023`).
 
 Iwasawa gave in 1941 a short proof that the projective special linear groups over a field are
 simple, except for two small cases. It uses the action on the points of the projective space,
@@ -330,10 +333,13 @@ which is $2$-transitive, and an abelian normal subgroup of the stabiliser of a p
 {cite:p}`Iwasawa1941`. The general criterion in {prf:ref}`thm-iwasawa-criterion` is extracted from
 this proof. Chambert-Loir applied it to the symmetric and alternating groups when he formalised
 the simplicity of the alternating groups in the proof assistant Lean, and described this work in
-an article of 2023 {cite:p}`ChambertLoir2023`. There the primitivity of the action on subsets is
-derived from Jordan's theorem. The proof given here, with adjacent subsets, is direct. The other
-results on permutation groups follow the book of Robinson (Sections 3.2, 7.1, and 7.2 of
-{cite}`Robinson1996`).
+an article of 2023 {cite:p}`ChambertLoir2023`. There the primitivity of the action on the subsets
+with $k$ elements is derived from Jordan's theorem. For $k=2$ the article also has a direct proof,
+which it credits to Chenevier, and it mentions a direct proof of Rouquier for $k=3$ and $n\ge7$
+(Sections 4.2, 5.1, and 5.2 of {cite}`ChambertLoir2023`). The proof on this page extends the idea
+of the proof for $k=2$ to all $k$, with adjacent subsets in the place of pairs that have a common
+element. The other results on permutation groups follow the book of Robinson (Sections 3.2, 7.1,
+and 7.2 of {cite}`Robinson1996`).
 
 % formalisation-note
 

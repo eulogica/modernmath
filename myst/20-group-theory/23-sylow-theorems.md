@@ -96,7 +96,8 @@ Let $P$ be a finite $p$-group.
 number $|N|$ is divisible by $p$. Since $1$ is a fixed point, there are at least $p$ fixed points by {prf:ref}`lem-p-group-fixed-points`.
 
 (2) Suppose that some $x\in P$ is not in $Z(P)$. By (1) the centre has at least $p$ elements. The centraliser of $x$ contains $Z(P)$
-and $x$, so its order is larger than $p$, and it divides $p^2$. So the centraliser is $P$, and $x\in Z(P)$. This is a contradiction.
+and $x$, so its order is larger than $p$, and it divides $p^2$ by {prf:ref}`thm-lagrange`(1). So the centraliser is $P$, and $x\in Z(P)$. This
+is a contradiction.
 :::
 
 :::{prf:definition} Sylow $p$-subgroups
@@ -201,8 +202,8 @@ $PN/N$ is a Sylow $p$-subgroup of $G/N$.
 :::
 
 :::{prf:proof}
-By {prf:ref}`prop-p-group-permanence`(2) both groups are $p$-groups. By {prf:ref}`thm-isomorphism-theorems` the groups $PN/N$ and
-$P/(P\cap N)$ are isomorphic. So $|PN|\cdot|P\cap N|=|P|\cdot|N|$, and hence
+By {prf:ref}`prop-p-group-permanence`(2) both groups are $p$-groups. By {prf:ref}`thm-isomorphism-theorems`, for groups with the
+discrete topology, the groups $PN/N$ and $P/(P\cap N)$ are isomorphic. So $|PN|\cdot|P\cap N|=|P|\cdot|N|$, and hence
 $$
 [N:P\cap N]=[PN:P].
 $$
@@ -314,9 +315,13 @@ elements form a group in which all Sylow subgroups are normal, and he says that 
 it is essentially due to Capelli (Proposition 5 of {cite}`Frattini1885`).
 
 The proofs on this page follow the book of Robinson, with counting arguments for actions of
-$p$-groups (Sections 1.6 and 5.2 of {cite}`Robinson1996`). That book defines the Sylow
-$p$-subgroups of an infinite group as its maximal $p$-subgroups, as here, and shows that they need
-not be isomorphic (Section 14.3 of {cite}`Robinson1996`).
+$p$-groups (Sections 1.6 and 5.2 of {cite}`Robinson1996`). In Section 1.6 of that book a $p$-group
+is a finite group whose order is a power of $p$, while {prf:ref}`def-p-group` includes infinite
+groups. A later section defines the Sylow $p$-subgroups of an infinite group as its maximal
+$p$-subgroups, as here, and shows that they need not be isomorphic (Section 14.3 of
+{cite}`Robinson1996`). The conjugacy theorem for infinite groups is attributed there to Dicman,
+Kurosh, and Uzkov. Its hypothesis is that one Sylow $p$-subgroup has only finitely many conjugates
+(14.3.2 of {cite}`Robinson1996`).
 
 % formalisation-note
 
