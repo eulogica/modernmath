@@ -1,5 +1,5 @@
 ---
-description: "Number theory, the area 11-XX of MSC2020 in ModernMath, with prime numbers, congruences, primitive roots, quadratic reciprocity, arithmetic functions, sums of two and four squares, the Cauchy–Davenport theorem, the Erdős–Ginzburg–Ziv theorem, the Schnirelmann density, Freiman homomorphisms, sets without arithmetic progressions, Roth's theorem, the corners theorem, Behrend's construction, the Plünnecke–Ruzsa inequality, approximate groups, additive energy, subset sums, and sets of very small doubling."
+description: "Number theory, the area 11-XX of MSC2020 in ModernMath, with prime numbers, congruences, primitive roots, quadratic reciprocity, arithmetic functions, sums of two and four squares, the Cauchy–Davenport theorem, the Erdős–Ginzburg–Ziv theorem, the Schnirelmann density, Freiman homomorphisms, sets without arithmetic progressions, Roth's theorem, the corners theorem, Behrend's construction, the Plünnecke–Ruzsa inequality, approximate groups, additive energy, subset sums, sets of very small doubling, Gauss sums, Dirichlet series, the Riemann zeta function, and Dirichlet's theorem on prime numbers in arithmetic progressions."
 ---
 
 (sec-about-number-theory)=
@@ -9,7 +9,8 @@ This area of [ModernMath](#sec-modernmath) is the area 11-XX of MSC2020, the
 Mathematics Subject Classification. Its pages treat, in the sub-area 11Axx Elementary number theory,
 [prime numbers](#sec-prime-numbers) with the factorisation of integers and Bertrand's postulate,
 [congruences and primitive roots](#sec-congruences-primitive-roots), quadratic residues with the law of
-[quadratic reciprocity](#sec-quadratic-reciprocity), and [arithmetic functions](#sec-arithmetic-functions).
+[quadratic reciprocity](#sec-quadratic-reciprocity), [arithmetic functions](#sec-arithmetic-functions), and
+[Dirichlet characters](#sec-dirichlet-characters) with their conductors.
 
 In the sub-area 11Bxx Sequences and sets the pages treat sums of sets with
 the [Cauchy–Davenport theorem](#sec-cauchy-davenport-theorem), sums that are equal to zero with the
@@ -24,6 +25,13 @@ the [additive energy](#sec-additive-energy), [subset sums and dissociated sets](
 [sums of two and four squares](#sec-sums-of-squares). In the sub-area 11Fxx Discontinuous groups and automorphic forms they
 treat the [Bianchi groups](#sec-bianchi-groups), whose elements are given by matrices over the ring of integers of an imaginary
 quadratic field.
+
+In the sub-area 11Lxx Exponential sums and character sums the pages treat [Gauss sums and Jacobi sums](#sec-gauss-sums), with the
+Pólya–Vinogradov inequality. In the sub-area 11Mxx Zeta and $L$-functions: analytic theory they treat
+[Dirichlet series](#sec-dirichlet-series) with their Euler products, and the
+[Riemann zeta function and the Dirichlet $L$-functions](#sec-riemann-zeta-dirichlet-l-functions) with their functional equations. In the
+sub-area 11Nxx Multiplicative number theory they treat Dirichlet's theorem on
+[prime numbers in arithmetic progressions](#sec-primes-arithmetic-progressions).
 
 In the sub-area 11Rxx Algebraic number theory: global fields the pages treat number fields, that is, the finite extensions of the
 field of rational numbers. They begin with the
@@ -79,6 +87,14 @@ a short proof in 2012 (Remark 7.3.2 of {cite}`Zhao2023`). Tao carried many of th
 groups in 2008 {cite:p}`Tao2008`.
 
 Picard studied the group of the matrices of determinant one over the Gaussian integers in 1884 {cite:p}`Picard1884`. Bianchi determined a fundamental domain of it in 1891 {cite:p}`Bianchi1891`, and treated all imaginary quadratic fields in 1892 {cite:p}`Bianchi1892`.
+
+In 1837 Dirichlet presented his proof that there are infinitely many prime numbers in every arithmetic progression whose first term and difference
+are coprime {cite:p}`Dirichlet1837`; for a difference that is not prime, it was complete only with his class number formula, which he proved in a
+paper of 1839 and 1840 (Chapter 1, p. 1 of {cite}`Davenport1980`). In 1859 Riemann studied the zeta function as a function of a complex variable and proved its functional equation
+{cite:p}`Riemann1859`. Hadamard and de la Vallée Poussin proved in 1896 that it has no zeros on the line $\operatorname{Re}s=1$, which was a vital step in
+their proofs of the prime number theorem (Chapter 13, p. 84 of {cite}`Davenport1980`). More is said on the pages about the
+[Riemann zeta function](#sec-riemann-zeta-dirichlet-l-functions) and about
+[prime numbers in arithmetic progressions](#sec-primes-arithmetic-progressions).
 
 Dirichlet stated his theorem on units in 1846 (pp. 641–642 of the reprint of {cite}`Dirichlet1846`). In 1891 Minkowski proved that the discriminant
 of a number field of degree at least $2$ is never $1$ or $-1$ (p. 259 of the reprint of {cite}`Minkowski1891a`; p. 262 of the reprint of {cite}`Minkowski1891`). His *Geometrie der Zahlen* of 1896
