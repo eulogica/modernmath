@@ -2413,6 +2413,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AddTorsor",
+  "source": "mathlib",
+  "file": "Mathlib/Algebra/Torsor/Defs.lean",
+  "kind": "class",
+  "line": 56,
+  "labels": [
+   "def:euclidean-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AdjoinRoot.instField",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/AdjoinRoot.lean",
@@ -2446,6 +2459,752 @@
   "line": 819,
   "labels": [
    "thm:adjoining-root"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean",
+  "kind": "structure",
+  "line": 47,
+  "labels": [
+   "def:euclidean-simplex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.Equilateral",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Affine/Simplex.lean",
+  "kind": "def",
+  "line": 85,
+  "labels": [
+   "def:euclidean-triangle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.Equilateral.angle_eq_pi_div_three",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Simplex.lean",
+  "kind": "lemma",
+  "line": 39,
+  "labels": [
+   "thm:isosceles-triangles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.altitude",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Altitude.lean",
+  "kind": "def",
+  "line": 50,
+  "labels": [
+   "thm:orthocentre"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.centroid",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean",
+  "kind": "abbrev",
+  "line": 59,
+  "labels": [
+   "thm:centroid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.centroid_mem_median",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean",
+  "kind": "theorem",
+  "line": 460,
+  "labels": [
+   "thm:centroid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.circumcenter",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Circumcenter.lean",
+  "kind": "def",
+  "line": 204,
+  "labels": [
+   "thm:circumsphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.circumradius",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Circumcenter.lean",
+  "kind": "def",
+  "line": 208,
+  "labels": [
+   "thm:circumsphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.circumsphere",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Circumcenter.lean",
+  "kind": "def",
+  "line": 191,
+  "labels": [
+   "thm:circumsphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.circumsphere_unique_dist_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Circumcenter.lean",
+  "kind": "theorem",
+  "line": 195,
+  "labels": [
+   "thm:circumsphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.dist_point_centroid",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Simplex.lean",
+  "kind": "theorem",
+  "line": 73,
+  "labels": [
+   "thm:centroid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.eq_centroid_of_forall_mem_median",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean",
+  "kind": "theorem",
+  "line": 494,
+  "labels": [
+   "thm:centroid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.eq_circumcenter_of_dist_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Circumcenter.lean",
+  "kind": "theorem",
+  "line": 249,
+  "labels": [
+   "thm:circumsphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.eq_mongePoint_of_forall_mem_mongePlane",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
+  "kind": "theorem",
+  "line": 322,
+  "labels": [
+   "thm:monge-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.eulerPoint",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/NinePointCircle.lean",
+  "kind": "def",
+  "line": 142,
+  "labels": [
+   "thm:feuerbach-sphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.eulerPoint_mem_ninePointCircle",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/NinePointCircle.lean",
+  "kind": "theorem",
+  "line": 214,
+  "labels": [
+   "cor:nine-point-circle",
+   "thm:feuerbach-sphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.faceOpposite",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean",
+  "kind": "def",
+  "line": 138,
+  "labels": [
+   "def:euclidean-simplex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.faceOppositeCentroid",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.lean",
+  "kind": "def",
+  "line": 234,
+  "labels": [
+   "thm:centroid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.faceOppositeCentroid_mem_ninePointCircle",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/NinePointCircle.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "cor:nine-point-circle",
+   "thm:feuerbach-sphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.inner_mongePoint_vsub_face_centroid_vsub",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
+  "kind": "theorem",
+  "line": 226,
+  "labels": [
+   "thm:monge-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.isDiameter_ninePointCircle",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/NinePointCircle.lean",
+  "kind": "theorem",
+  "line": 208,
+  "labels": [
+   "thm:feuerbach-sphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.mongePoint",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
+  "kind": "def",
+  "line": 74,
+  "labels": [
+   "thm:monge-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.mongePoint_eq_smul_vsub_vadd_circumcenter",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "thm:euler-line",
+   "thm:monge-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.mongePoint_mem_affineSpan",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "thm:monge-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.mongePoint_mem_mongePlane",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
+  "kind": "theorem",
+  "line": 304,
+  "labels": [
+   "thm:monge-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.ninePointCircle",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/NinePointCircle.lean",
+  "kind": "def",
+  "line": 54,
+  "labels": [
+   "cor:nine-point-circle",
+   "thm:feuerbach-sphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.ninePointCircle_center",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/NinePointCircle.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "thm:feuerbach-sphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.ninePointCircle_radius",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/NinePointCircle.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "thm:feuerbach-sphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.orthogonalProjectionSpan_eulerPoint_mem_ninePointCircle",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/NinePointCircle.lean",
+  "kind": "theorem",
+  "line": 218,
+  "labels": [
+   "thm:feuerbach-sphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.orthogonalProjection_eq_circumcenter_of_dist_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Circumcenter.lean",
+  "kind": "theorem",
+  "line": 395,
+  "labels": [
+   "thm:circumsphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Simplex.smul_mongePoint_vsub_circumcenter_eq_sum_vsub",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "thm:monge-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Triangle",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Simplex/Basic.lean",
+  "kind": "abbrev",
+  "line": 52,
+  "labels": [
+   "def:euclidean-triangle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Triangle.altitudeFoot_mem_ninePointCircle",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/NinePointCircle.lean",
+  "kind": "theorem",
+  "line": 234,
+  "labels": [
+   "cor:nine-point-circle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Triangle.circumsphere_eq_of_dist_of_oangle",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Sphere.lean",
+  "kind": "theorem",
+  "line": 477,
+  "labels": [
+   "lem:locus-of-equal-angles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Triangle.dist_circumcenter_reflection_orthocenter",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
+  "kind": "theorem",
+  "line": 467,
+  "labels": [
+   "prop:reflected-orthocentre"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Triangle.dist_div_sin_angle_eq_two_mul_circumradius",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Sphere.lean",
+  "kind": "theorem",
+  "line": 546,
+  "labels": [
+   "cor:circumradius"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Triangle.eq_orthocenter_of_forall_mem_altitude",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
+  "kind": "theorem",
+  "line": 421,
+  "labels": [
+   "thm:orthocentre"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Triangle.eulerPoint_eq_midpoint",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/NinePointCircle.lean",
+  "kind": "theorem",
+  "line": 228,
+  "labels": [
+   "cor:nine-point-circle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Triangle.mem_circumsphere_of_two_zsmul_oangle_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Sphere.lean",
+  "kind": "theorem",
+  "line": 502,
+  "labels": [
+   "lem:locus-of-equal-angles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Triangle.orthocenter",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
+  "kind": "def",
+  "line": 365,
+  "labels": [
+   "thm:orthocentre"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Triangle.orthocenter_eq_smul_vsub_vadd_circumcenter",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
+  "kind": "theorem",
+  "line": 378,
+  "labels": [
+   "cor:nine-point-circle",
+   "thm:euler-line"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Triangle.orthocenter_mem_altitude",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
+  "kind": "theorem",
+  "line": 412,
+  "labels": [
+   "thm:orthocentre"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Triangle.orthocenter_replace_orthocenter_eq_point",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
+  "kind": "theorem",
+  "line": 540,
+  "labels": [
+   "prop:orthocentric-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Affine.Triangle.orthocenter_vsub_circumcenter_eq_sum_vsub",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
+  "kind": "theorem",
+  "line": 386,
+  "labels": [
+   "thm:orthocentre"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineIndependent",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
+  "kind": "def",
+  "line": 49,
+  "labels": [
+   "def:euclidean-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineIndependent.existsUnique_dist_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Circumcenter.lean",
+  "kind": "theorem",
+  "line": 131,
+  "labels": [
+   "thm:circumsphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineIsometry.angle_map",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean",
+  "kind": "theorem",
+  "line": 57,
+  "labels": [
+   "prop:euclidean-angle-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineIsometry.map_vadd",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Affine/Isometry.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "thm:isometric-maps-affine"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineIsometryEquiv.vaddConst",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Affine/Isometry.lean",
+  "kind": "def",
+  "line": 740,
+  "labels": [
+   "prop:cartesian-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+  "kind": "structure",
+  "line": 153,
+  "labels": [
+   "def:euclidean-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.SOppSide",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "def",
+  "line": 60,
+  "labels": [
+   "def:euclidean-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.SSameSide",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Side.lean",
+  "kind": "def",
+  "line": 52,
+  "labels": [
+   "def:euclidean-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.direction",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+  "kind": "def",
+  "line": 302,
+  "labels": [
+   "def:euclidean-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.direction_perpBisector",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/PerpBisector.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "prop:perpendicular-bisector"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.mem_perpBisector_iff_dist_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/PerpBisector.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "prop:perpendicular-bisector"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.mem_perpBisector_iff_inner_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/PerpBisector.lean",
+  "kind": "theorem",
+  "line": 54,
+  "labels": [
+   "prop:perpendicular-bisector"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AffineSubspace.perpBisector",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/PerpBisector.lean",
+  "kind": "def",
+  "line": 43,
+  "labels": [
+   "prop:perpendicular-bisector"
   ],
   "sha256": null,
   "group": 2,
@@ -16897,6 +17656,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Collinear",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean",
+  "kind": "def",
+  "line": 509,
+  "labels": [
+   "def:euclidean-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Combinatorics.Line",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/HalesJewett.lean",
@@ -20211,7 +20983,8 @@
   "kind": "def",
   "line": 42,
   "labels": [
-   "def:congruent-families"
+   "def:congruent-families",
+   "thm:congruent-families"
   ],
   "sha256": null,
   "group": 2,
@@ -31863,6 +32636,1285 @@
   "review": "Mathlib"
  },
  {
+  "decl": "EuclideanGeometry.Concyclic",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Sphere/Basic.lean",
+  "kind": "structure",
+  "line": 238,
+  "labels": [
+   "def:euclidean-sphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.Cospherical",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Sphere/Basic.lean",
+  "kind": "def",
+  "line": 149,
+  "labels": [
+   "def:euclidean-sphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.Cospherical.two_zsmul_oangle_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Sphere.lean",
+  "kind": "theorem",
+  "line": 263,
+  "labels": [
+   "thm:inscribed-angles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.OrthocentricSystem",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
+  "kind": "def",
+  "line": 563,
+  "labels": [
+   "prop:orthocentric-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.OrthocentricSystem.affineIndependent",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
+  "kind": "theorem",
+  "line": 640,
+  "labels": [
+   "prop:orthocentric-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.OrthocentricSystem.exists_circumradius_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/MongePoint.lean",
+  "kind": "theorem",
+  "line": 664,
+  "labels": [
+   "prop:orthocentric-systems"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.Sphere",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Sphere/Basic.lean",
+  "kind": "structure",
+  "line": 53,
+  "labels": [
+   "def:euclidean-sphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.Sphere.IsDiameter",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Sphere/Basic.lean",
+  "kind": "structure",
+  "line": 261,
+  "labels": [
+   "def:euclidean-sphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.Sphere.IsTangent",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Sphere/Tangent.lean",
+  "kind": "def",
+  "line": 151,
+  "labels": [
+   "def:tangent-to-sphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.Sphere.IsTangentAt",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Sphere/Tangent.lean",
+  "kind": "structure",
+  "line": 63,
+  "labels": [
+   "def:tangent-to-sphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.Sphere.IsTangentAt.dist_eq_of_mem_of_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Sphere/Tangent.lean",
+  "kind": "lemma",
+  "line": 120,
+  "labels": [
+   "thm:tangents-to-spheres"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.Sphere.IsTangentAt.mem_and_mem_iff_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Sphere/Tangent.lean",
+  "kind": "lemma",
+  "line": 105,
+  "labels": [
+   "thm:tangents-to-spheres"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.Sphere.IsTangentAt.power_eq_dist_sq",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Sphere/Power.lean",
+  "kind": "theorem",
+  "line": 312,
+  "labels": [
+   "thm:power-of-a-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.Sphere.IsTangentAt_iff_angle_eq_pi_div_two",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Sphere.lean",
+  "kind": "theorem",
+  "line": 179,
+  "labels": [
+   "thm:tangents-to-spheres"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.Sphere.angle_center_eq_two_mul_angle_of_two_mul_angle_le_pi",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Sphere.lean",
+  "kind": "theorem",
+  "line": 211,
+  "labels": [
+   "thm:inscribed-angles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.Sphere.angle_center_eq_two_pi_sub_two_mul_angle_of_pi_le_two_mul_angle",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Sphere.lean",
+  "kind": "theorem",
+  "line": 224,
+  "labels": [
+   "thm:inscribed-angles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.Sphere.angle_eq_pi_div_two_iff_mem_sphere_of_isDiameter",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Sphere.lean",
+  "kind": "theorem",
+  "line": 82,
+  "labels": [
+   "thm:thales"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.Sphere.dist_center_lt_radius_of_sbtw",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Sphere/Basic.lean",
+  "kind": "theorem",
+  "line": 467,
+  "labels": [
+   "prop:line-and-sphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.Sphere.dist_div_sin_oangle_eq_two_mul_radius",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Sphere.lean",
+  "kind": "theorem",
+  "line": 416,
+  "labels": [
+   "thm:inscribed-angles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.Sphere.eq_or_eq_secondInter_of_mem_mk'_span_singleton_iff_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Sphere/SecondInter.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "prop:line-and-sphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.Sphere.inter_orthRadius_eq_empty_of_radius_lt_dist",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Sphere/OrthRadius.lean",
+  "kind": "lemma",
+  "line": 217,
+  "labels": [
+   "prop:line-and-sphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.Sphere.inter_orthRadius_eq_singleton_of_dist_eq_radius",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Sphere/OrthRadius.lean",
+  "kind": "lemma",
+  "line": 184,
+  "labels": [
+   "prop:line-and-sphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.Sphere.isTangentAt_iff_dist_sq_eq_power",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Sphere/Power.lean",
+  "kind": "theorem",
+  "line": 320,
+  "labels": [
+   "thm:power-of-a-point",
+   "thm:tangents-to-spheres"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.Sphere.mul_dist_eq_abs_power",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Sphere/Power.lean",
+  "kind": "theorem",
+  "line": 255,
+  "labels": [
+   "thm:power-of-a-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.Sphere.mul_dist_eq_power_of_radius_le_dist_center",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Sphere/Power.lean",
+  "kind": "theorem",
+  "line": 278,
+  "labels": [
+   "thm:power-of-a-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.Sphere.ncard_inter_orthRadius_eq_two_of_dist_lt_radius",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Sphere/OrthRadius.lean",
+  "kind": "lemma",
+  "line": 361,
+  "labels": [
+   "prop:line-and-sphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.Sphere.ncard_tangentsFrom_eq_two_of_radius_lt_dist",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Sphere/Tangent.lean",
+  "kind": "lemma",
+  "line": 341,
+  "labels": [
+   "thm:tangents-to-spheres"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.Sphere.orthRadius",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Sphere/OrthRadius.lean",
+  "kind": "def",
+  "line": 40,
+  "labels": [
+   "prop:line-and-sphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.Sphere.power",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Sphere/Power.lean",
+  "kind": "def",
+  "line": 224,
+  "labels": [
+   "def:power-of-a-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.Sphere.power_eq_zero_iff_mem_sphere",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Sphere/Power.lean",
+  "kind": "theorem",
+  "line": 229,
+  "labels": [
+   "def:power-of-a-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.Sphere.power_neg_iff_dist_center_lt_radius",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Sphere/Power.lean",
+  "kind": "theorem",
+  "line": 239,
+  "labels": [
+   "def:power-of-a-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.Sphere.power_pos_iff_radius_lt_dist_center",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Sphere/Power.lean",
+  "kind": "theorem",
+  "line": 234,
+  "labels": [
+   "def:power-of-a-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.Sphere.secondInter",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Sphere/SecondInter.lean",
+  "kind": "def",
+  "line": 46,
+  "labels": [
+   "prop:line-and-sphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.Sphere.secondInter_eq_self_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Sphere/SecondInter.lean",
+  "kind": "theorem",
+  "line": 82,
+  "labels": [
+   "prop:line-and-sphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.Sphere.thales_theorem",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Sphere.lean",
+  "kind": "alias",
+  "line": 107,
+  "labels": [
+   "thm:thales"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.Sphere.two_zsmul_oangle_tangent_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Sphere.lean",
+  "kind": "theorem",
+  "line": 309,
+  "labels": [
+   "thm:tangent-chord-angle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.angle",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean",
+  "kind": "def",
+  "line": 44,
+  "labels": [
+   "def:euclidean-angle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.angle_add_angle_add_angle_eq_pi",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Triangle.lean",
+  "kind": "theorem",
+  "line": 315,
+  "labels": [
+   "thm:angle-sum-triangle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.angle_add_angle_eq_of_sbtw",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Triangle.lean",
+  "kind": "lemma",
+  "line": 358,
+  "labels": [
+   "prop:angles-at-a-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.angle_add_angle_eq_pi_of_angle_eq_pi",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean",
+  "kind": "theorem",
+  "line": 191,
+  "labels": [
+   "prop:angles-at-a-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.angle_angle_side",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Congruence.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "thm:triangle-congruence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.angle_eq_angle_of_angle_eq_pi_of_angle_eq_pi",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean",
+  "kind": "theorem",
+  "line": 200,
+  "labels": [
+   "prop:angles-at-a-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.angle_eq_angle_of_dist_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Triangle.lean",
+  "kind": "theorem",
+  "line": 281,
+  "labels": [
+   "thm:isosceles-triangles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.angle_eq_of_congruent",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Congruence.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "thm:triangle-congruence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.angle_eq_pi_iff_sbtw",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean",
+  "kind": "theorem",
+  "line": 295,
+  "labels": [
+   "prop:angles-at-a-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.angle_eq_zero_iff_ne_and_wbtw",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean",
+  "kind": "theorem",
+  "line": 363,
+  "labels": [
+   "prop:angles-at-a-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.angle_lt_iff_dist_lt",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Triangle.lean",
+  "kind": "theorem",
+  "line": 462,
+  "labels": [
+   "thm:isosceles-triangles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.angle_self_of_ne",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean",
+  "kind": "theorem",
+  "line": 157,
+  "labels": [
+   "prop:angles-at-a-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.angle_side_angle",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Congruence.lean",
+  "kind": "theorem",
+  "line": 73,
+  "labels": [
+   "thm:triangle-congruence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.coe_orthogonalProjection_eq_iff_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Projection.lean",
+  "kind": "lemma",
+  "line": 221,
+  "labels": [
+   "prop:foot-of-perpendicular"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.cos_angle_of_angle_eq_pi_div_two",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/RightAngle.lean",
+  "kind": "theorem",
+  "line": 397,
+  "labels": [
+   "thm:right-triangles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.cospherical_of_mul_dist_eq_mul_dist_of_angle_eq_pi",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Sphere/Power.lean",
+  "kind": "theorem",
+  "line": 168,
+  "labels": [
+   "thm:power-of-a-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.cospherical_of_two_zsmul_oangle_eq_of_not_collinear",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Sphere.lean",
+  "kind": "theorem",
+  "line": 565,
+  "labels": [
+   "thm:inscribed-angles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.dist_affineCombination",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Basic.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "prop:distance-affine-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.dist_affineCombination_const_sq",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Basic.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "cor:stewart",
+   "prop:distance-affine-combinations",
+   "thm:centroid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.dist_eq_of_angle_eq_angle_of_angle_ne_pi",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Triangle.lean",
+  "kind": "theorem",
+  "line": 290,
+  "labels": [
+   "thm:isosceles-triangles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.dist_inversion_center",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Inversion/Basic.lean",
+  "kind": "theorem",
+  "line": 95,
+  "labels": [
+   "def:sphere-inversion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.dist_inversion_inversion",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Inversion/Basic.lean",
+  "kind": "theorem",
+  "line": 156,
+  "labels": [
+   "prop:sphere-inversion-distances"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.dist_orthogonalProjection_eq_dist_iff_eq_of_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Projection.lean",
+  "kind": "lemma",
+  "line": 317,
+  "labels": [
+   "prop:foot-of-perpendicular"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.dist_orthogonalProjection_eq_infDist",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Projection.lean",
+  "kind": "lemma",
+  "line": 335,
+  "labels": [
+   "prop:foot-of-perpendicular"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.dist_sq_add_dist_sq_eq_two_mul_dist_midpoint_sq_add_half_dist_sq",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Triangle.lean",
+  "kind": "theorem",
+  "line": 391,
+  "labels": [
+   "cor:stewart"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.dist_sq_add_dist_sq_le_dist_sq_iff_pi_div_two_le_angle",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/RightAngle.lean",
+  "kind": "theorem",
+  "line": 335,
+  "labels": [
+   "thm:pythagoras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.dist_sq_eq_dist_mul_dist_of_angle_eq_pi_div_two",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/RightAngle.lean",
+  "kind": "theorem",
+  "line": 504,
+  "labels": [
+   "thm:right-triangles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.dist_sq_eq_dist_mul_dist_of_angle_eq_pi_div_two'",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/RightAngle.lean",
+  "kind": "theorem",
+  "line": 512,
+  "labels": [
+   "thm:right-triangles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.dist_sq_eq_dist_orthogonalProjection_sq_add_dist_orthogonalProjection_sq",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Projection.lean",
+  "kind": "theorem",
+  "line": 303,
+  "labels": [
+   "prop:foot-of-perpendicular"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.dist_sq_eq_dist_sq_add_dist_sq_iff_angle_eq_pi_div_two",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/RightAngle.lean",
+  "kind": "theorem",
+  "line": 326,
+  "labels": [
+   "thm:pythagoras"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.dist_sq_eq_dist_sq_add_dist_sq_sub_two_mul_dist_mul_dist_mul_cos_angle",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Triangle.lean",
+  "kind": "theorem",
+  "line": 240,
+  "labels": [
+   "thm:law-of-cosines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.dist_sq_mul_dist_add_dist_sq_mul_dist",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Triangle.lean",
+  "kind": "theorem",
+  "line": 382,
+  "labels": [
+   "cor:stewart"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.eq_of_mem_sphere_of_mem_sphere_of_finrank_eq_two",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Sphere/Basic.lean",
+  "kind": "theorem",
+  "line": 514,
+  "labels": [
+   "prop:radical-hyperplane"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.exists_dist_eq_iff_exists_dist_orthogonalProjection_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Projection.lean",
+  "kind": "theorem",
+  "line": 405,
+  "labels": [
+   "thm:circumsphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.exterior_angle_eq_angle_add_angle",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Triangle.lean",
+  "kind": "theorem",
+  "line": 326,
+  "labels": [
+   "thm:angle-sum-triangle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.hasFDerivAt_inversion",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Inversion/Calculus.lean",
+  "kind": "theorem",
+  "line": 95,
+  "labels": [
+   "thm:inversion-preserves-angles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.image_inversion_affineSubspace_of_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Inversion/ImageHyperplane.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "thm:inversion-of-spheres"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.image_inversion_perpBisector",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Inversion/ImageHyperplane.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "thm:inversion-of-spheres"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.image_inversion_sphere_dist_center",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Inversion/ImageHyperplane.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "thm:inversion-of-spheres"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.inner_vsub_vsub_of_dist_eq_of_dist_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/PerpBisector.lean",
+  "kind": "theorem",
+  "line": 189,
+  "labels": [
+   "prop:perpendicular-bisector"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.inner_vsub_vsub_of_mem_sphere_of_mem_sphere",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Sphere/Basic.lean",
+  "kind": "theorem",
+  "line": 450,
+  "labels": [
+   "prop:radical-hyperplane"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.inversion",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Inversion/Basic.lean",
+  "kind": "def",
+  "line": 45,
+  "labels": [
+   "def:sphere-inversion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.inversion_inversion",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Inversion/Basic.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "prop:sphere-inversion-distances"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.inversion_of_mem_sphere",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Inversion/Basic.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "prop:sphere-inversion-distances"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.law_cos",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Triangle.lean",
+  "kind": "alias",
+  "line": 251,
+  "labels": [
+   "thm:law-of-cosines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.law_sin",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Triangle.lean",
+  "kind": "alias",
+  "line": 263,
+  "labels": [
+   "thm:law-of-sines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.le_perpBisector_self_reflection",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Projection.lean",
+  "kind": "theorem",
+  "line": 585,
+  "labels": [
+   "prop:perpendicular-bisector"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.mul_dist_add_mul_dist_eq_mul_dist_of_cospherical",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Sphere/Ptolemy.lean",
+  "kind": "theorem",
+  "line": 57,
+  "labels": [
+   "thm:ptolemy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.mul_dist_le_mul_dist_add_mul_dist",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Inversion/Basic.lean",
+  "kind": "theorem",
+  "line": 179,
+  "labels": [
+   "thm:ptolemy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.orthogonalProjection",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Projection.lean",
+  "kind": "def",
+  "line": 43,
+  "labels": [
+   "def:euclidean-reflection",
+   "prop:foot-of-perpendicular"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.orthogonalProjection_apply_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Projection.lean",
+  "kind": "theorem",
+  "line": 64,
+  "labels": [
+   "prop:foot-of-perpendicular"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.reflection",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Projection.lean",
+  "kind": "def",
+  "line": 418,
+  "labels": [
+   "def:euclidean-reflection",
+   "prop:euclidean-reflection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.reflection_apply'",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Projection.lean",
+  "kind": "theorem",
+  "line": 438,
+  "labels": [
+   "def:euclidean-reflection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.reflection_eq_self_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Projection.lean",
+  "kind": "theorem",
+  "line": 473,
+  "labels": [
+   "prop:euclidean-reflection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.reflection_perpBisector_left",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Projection.lean",
+  "kind": "theorem",
+  "line": 601,
+  "labels": [
+   "prop:perpendicular-bisector"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.reflection_reflection",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Projection.lean",
+  "kind": "theorem",
+  "line": 455,
+  "labels": [
+   "prop:euclidean-reflection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.side_angle_side",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Congruence.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "thm:triangle-congruence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.side_side_side",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Congruence.lean",
+  "kind": "theorem",
+  "line": 51,
+  "labels": [
+   "thm:triangle-congruence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.similar_of_angle_angle",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Similarity.lean",
+  "kind": "theorem",
+  "line": 39,
+  "labels": [
+   "thm:triangle-similarity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.similar_of_side_angle_side",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Similarity.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "thm:triangle-similarity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.sin_angle_div_dist_eq_sin_angle_div_dist",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Triangle.lean",
+  "kind": "theorem",
+  "line": 268,
+  "labels": [
+   "thm:law-of-sines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanGeometry.sin_angle_of_angle_eq_pi_div_two",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/RightAngle.lean",
+  "kind": "theorem",
+  "line": 405,
+  "labels": [
+   "thm:right-triangles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "EuclideanSpace",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
@@ -34238,6 +36290,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Finset.affineCombination",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Combination.lean",
+  "kind": "def",
+  "line": 342,
+  "labels": [
+   "prop:affine-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.affineCombination_eq_weightedVSubOfPoint_vadd_of_sum_eq_one",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Combination.lean",
+  "kind": "theorem",
+  "line": 382,
+  "labels": [
+   "prop:affine-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Finset.all_card_le_biUnion_card_iff_existsInjective'",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/Hall/Finite.lean",
@@ -35248,6 +37326,19 @@
   "line": 220,
   "labels": [
    "thm:lym"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.map_affineCombination",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Combination.lean",
+  "kind": "theorem",
+  "line": 566,
+  "labels": [
+   "thm:isometric-maps-affine"
   ],
   "sha256": null,
   "group": 2,
@@ -52950,6 +55041,175 @@
   "review": "Mathlib"
  },
  {
+  "decl": "InnerProductGeometry.angle",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Basic.lean",
+  "kind": "def",
+  "line": 44,
+  "labels": [
+   "def:euclidean-angle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductGeometry.angle_comm",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Basic.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "prop:euclidean-angle-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductGeometry.angle_eq_angle_add_angle_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/TriangleInequality.lean",
+  "kind": "theorem",
+  "line": 232,
+  "labels": [
+   "prop:angle-addition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductGeometry.angle_eq_pi_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Basic.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "prop:euclidean-angle-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductGeometry.angle_eq_zero_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Basic.lean",
+  "kind": "theorem",
+  "line": 198,
+  "labels": [
+   "prop:euclidean-angle-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductGeometry.angle_le_angle_add_angle",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/TriangleInequality.lean",
+  "kind": "theorem",
+  "line": 194,
+  "labels": [
+   "prop:angle-addition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductGeometry.angle_neg_right",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Basic.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "prop:euclidean-angle-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductGeometry.angle_smul_left_of_pos",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Basic.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "prop:euclidean-angle-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductGeometry.angle_smul_right_of_pos",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Basic.lean",
+  "kind": "theorem",
+  "line": 141,
+  "labels": [
+   "prop:euclidean-angle-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductGeometry.angle_smul_smul",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Basic.lean",
+  "kind": "theorem",
+  "line": 52,
+  "labels": [
+   "thm:inversion-preserves-angles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductGeometry.cos_angle",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Basic.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "def:euclidean-angle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductGeometry.inner_eq_zero_iff_angle_eq_pi_div_two",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Basic.lean",
+  "kind": "theorem",
+  "line": 218,
+  "labels": [
+   "prop:euclidean-angle-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductGeometry.sin_angle_mul_norm_mul_norm",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Basic.lean",
+  "kind": "theorem",
+  "line": 171,
+  "labels": [
+   "prop:euclidean-angle-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "InnerProductSpace",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/Defs.lean",
@@ -66410,6 +68670,20 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Isometry.affineIsometryOfStrictConvexSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/StrictConvexBetween.lean",
+  "kind": "def",
+  "line": 143,
+  "labels": [
+   "prop:euclidean-angle-properties",
+   "thm:isometric-maps-affine"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Isometry.antilipschitzWith",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
@@ -66417,6 +68691,19 @@
   "line": 87,
   "labels": [
    "prop:isometric-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Isometry.coe_affineIsometryOfStrictConvexSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/StrictConvexBetween.lean",
+  "kind": "lemma",
+  "line": 154,
+  "labels": [
+   "thm:isometric-maps-affine"
   ],
   "sha256": null,
   "group": 2,
@@ -69522,13 +71809,27 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LinearIsometry.angle_map",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Angle/Unoriented/Basic.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "thm:inversion-preserves-angles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LinearIsometry.extend",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
   "kind": "def",
   "line": 1161,
   "labels": [
-   "prop:extension-of-isometries"
+   "prop:extension-of-isometries",
+   "thm:congruent-families"
   ],
   "sha256": null,
   "group": 2,
@@ -69541,7 +71842,8 @@
   "kind": "theorem",
   "line": 1209,
   "labels": [
-   "prop:extension-of-isometries"
+   "prop:extension-of-isometries",
+   "thm:congruent-families"
   ],
   "sha256": null,
   "group": 2,
@@ -69555,7 +71857,8 @@
   "line": 111,
   "labels": [
    "prop:orthogonal-family",
-   "prop:polarization"
+   "prop:polarization",
+   "thm:isometric-maps-affine"
   ],
   "sha256": null,
   "group": 2,
@@ -90665,6 +92968,20 @@
   "review": "Mathlib"
  },
  {
+  "decl": "NormedAddTorsor",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Group/AddTorsor.lean",
+  "kind": "class",
+  "line": 40,
+  "labels": [
+   "def:euclidean-space",
+   "prop:euclidean-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "NormedAlgebra",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Module/Basic.lean",
@@ -98682,6 +100999,7 @@
   "kind": "structure",
   "line": 373,
   "labels": [
+   "prop:cartesian-coordinates",
    "prop:orthonormal-coordinates"
   ],
   "sha256": null,
@@ -98825,6 +101143,7 @@
   "kind": "theorem",
   "line": 423,
   "labels": [
+   "prop:cartesian-coordinates",
    "prop:orthonormal-coordinates"
   ],
   "sha256": null,
@@ -108510,6 +110829,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.bijOn_cos",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+  "kind": "theorem",
+  "line": 632,
+  "labels": [
+   "lem:cosine-addition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.closedBall_eq_Icc",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
@@ -108536,6 +110868,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.cos_add",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
+  "kind": "theorem",
+  "line": 646,
+  "labels": [
+   "lem:cosine-addition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.cos_neg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
+  "kind": "theorem",
+  "line": 640,
+  "labels": [
+   "lem:cosine-addition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.cos_pi_div_two",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
@@ -108543,6 +110901,19 @@
   "line": 135,
   "labels": [
    "prop:exponential-logarithm-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.cos_pi_sub",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+  "kind": "theorem",
+  "line": 336,
+  "labels": [
+   "lem:cosine-addition"
   ],
   "sha256": null,
   "group": 2,
@@ -109252,6 +111623,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.sin_add",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
+  "kind": "theorem",
+  "line": 633,
+  "labels": [
+   "lem:cosine-addition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.sin_eq_sqrt_one_sub_cos_sq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+  "kind": "theorem",
+  "line": 493,
+  "labels": [
+   "lem:cosine-addition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.sin_neg",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
+  "kind": "theorem",
+  "line": 631,
+  "labels": [
+   "lem:cosine-addition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.sin_pi",
   "source": "mathlib",
   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
@@ -109259,6 +111669,19 @@
   "line": 217,
   "labels": [
    "prop:exponential-logarithm-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.sin_pi_sub",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+  "kind": "theorem",
+  "line": 253,
+  "labels": [
+   "lem:cosine-addition"
   ],
   "sha256": null,
   "group": 2,
@@ -109285,6 +111708,32 @@
   "line": 704,
   "labels": [
    "prop:exponential-logarithm-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.sin_sub_sin",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
+  "kind": "theorem",
+  "line": 658,
+  "labels": [
+   "lem:cosine-addition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.strictAntiOn_cos",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+  "kind": "theorem",
+  "line": 592,
+  "labels": [
+   "lem:cosine-addition"
   ],
   "sha256": null,
   "group": 2,
@@ -110742,6 +113191,19 @@
   "line": 65,
   "labels": [
    "def:simplicial-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Sbtw",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "def",
+  "line": 139,
+  "labels": [
+   "def:euclidean-lines"
   ],
   "sha256": null,
   "group": 2,
@@ -113698,7 +116160,21 @@
   "kind": "def",
   "line": 43,
   "labels": [
-   "def:congruent-families"
+   "def:congruent-families",
+   "thm:triangle-similarity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Similar.angle_eq_all",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Euclidean/Similarity.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "thm:triangle-similarity"
   ],
   "sha256": null,
   "group": 2,
@@ -136399,6 +138875,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Wbtw",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "def",
+  "line": 135,
+  "labels": [
+   "def:euclidean-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "WeakBilin",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Module/Spaces/WeakBilin.lean",
@@ -140171,6 +142660,97 @@
   "line": 706,
   "labels": [
    "prop:strongly-measurable-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "affineCombination_mem_affineSpan",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Combination.lean",
+  "kind": "theorem",
+  "line": 729,
+  "labels": [
+   "prop:affine-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "affineIndependent_iff_eq_of_fintype_affineCombination_eq",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
+  "kind": "theorem",
+  "line": 265,
+  "labels": [
+   "prop:affine-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "affineIndependent_iff_linearIndependent_vsub",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Independent.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "def:euclidean-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "affineIndependent_iff_not_collinear",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean",
+  "kind": "theorem",
+  "line": 622,
+  "labels": [
+   "def:euclidean-triangle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "affineSegment",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/Between.lean",
+  "kind": "def",
+  "line": 43,
+  "labels": [
+   "def:euclidean-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "affineSpan",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+  "kind": "def",
+  "line": 537,
+  "labels": [
+   "prop:affine-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "affineSpan_le",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.lean",
+  "kind": "theorem",
+  "line": 711,
+  "labels": [
+   "prop:affine-combinations"
   ],
   "sha256": null,
   "group": 2,
@@ -145436,6 +148016,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "dist_add_dist_eq_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/StrictConvexBetween.lean",
+  "kind": "lemma",
+  "line": 94,
+  "labels": [
+   "prop:betweenness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "dist_dist_dist_le",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
@@ -145443,6 +148036,19 @@
   "line": 1241,
   "labels": [
    "prop:distance-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dist_eq_norm_vsub",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Group/AddTorsor.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "prop:euclidean-distance"
   ],
   "sha256": null,
   "group": 2,
@@ -145475,6 +148081,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "dist_left_midpoint",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Affine/AddTorsor.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "prop:betweenness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dist_midpoint_right",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Affine/AddTorsor.lean",
+  "kind": "theorem",
+  "line": 227,
+  "labels": [
+   "prop:betweenness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "dist_pi_def",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Pseudo/Pi.lean",
@@ -145482,6 +148114,19 @@
   "line": 55,
   "labels": [
    "prop:finite-product-metric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "dist_vadd_cancel_left",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Group/AddTorsor.lean",
+  "kind": "theorem",
+  "line": 101,
+  "labels": [
+   "prop:euclidean-distance"
   ],
   "sha256": null,
   "group": 2,
@@ -145579,6 +148224,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "eq_affineCombination_of_mem_affineSpan_of_fintype",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Combination.lean",
+  "kind": "theorem",
+  "line": 838,
+  "labels": [
+   "prop:affine-combinations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "eq_borel_upgradeStandardBorel",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
@@ -145638,6 +148296,19 @@
   "line": 388,
   "labels": [
    "thm:stone-cech-universal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "eq_midpoint_of_dist_eq_half",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Convex/StrictConvexBetween.lean",
+  "kind": "lemma",
+  "line": 132,
+  "labels": [
+   "prop:betweenness"
   ],
   "sha256": null,
   "group": 2,
@@ -156073,6 +158744,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "midpoint",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean",
+  "kind": "def",
+  "line": 48,
+  "labels": [
+   "def:euclidean-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "minimalPrimes",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Ideal/MinimalPrime/Basic.lean",
@@ -158657,6 +161341,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "real_inner_eq_norm_mul_self_add_norm_mul_self_sub_norm_sub_mul_self_div_two",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 568,
+  "labels": [
+   "prop:euclidean-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "recursiveIn_empty_iff",
   "source": "mathlib",
   "file": "Mathlib/Computability/RecursiveIn.lean",
@@ -160431,6 +163128,7 @@
   "kind": "def",
   "line": 1060,
   "labels": [
+   "prop:cartesian-coordinates",
    "prop:finite-orthonormal-bases"
   ],
   "sha256": null,
@@ -164644,6 +167342,19 @@
   "line": 373,
   "labels": [
    "prop:transitive-actions-cosets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "EuclideanGeometry.inner_fderiv_inversion",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Euclidean/Inversion.lean",
+  "kind": "theorem",
+  "line": 159,
+  "labels": [
+   "thm:inversion-preserves-angles"
   ],
   "sha256": null,
   "group": 2,
@@ -185302,6 +188013,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.exists_linearIsometryEquiv_of_inner_eq",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/Gram/Rigidity.lean",
+  "kind": "theorem",
+  "line": 165,
+  "labels": [
+   "thm:congruent-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_memLp_one_eLpNorm_inv_smul_comp_add_sub_le_not_hasWeakLineDerivOn",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Translation/IntervalIndicator.lean",
@@ -185741,6 +188465,19 @@
   "line": 370,
   "labels": [
    "thm:finite-field-subfields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.gram_eq_iff_exists_linearIsometryEquiv",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/Gram/Rigidity.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [
+   "thm:congruent-families"
   ],
   "sha256": null,
   "group": 2,
@@ -188349,6 +191086,19 @@
   "line": 219,
   "labels": [
    "prop:disc-moebius"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.norm_sub_lt_norm_sub_iff_inner_sub_neg",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/HalfSpace.lean",
+  "kind": "theorem",
+  "line": 210,
+  "labels": [
+   "prop:perpendicular-bisector"
   ],
   "sha256": null,
   "group": 2,

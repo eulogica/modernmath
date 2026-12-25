@@ -309,5 +309,5 @@ theorem is a corollary (Corollary 9.8 of {cite}`Petrunin2025`).
 % formalisation-note
 
 Spheres, tangents, and powers of points are formalised in Mathlib for Euclidean affine spaces of any dimension, in the files `Basic.lean`, `SecondInter.lean`, and `Tangent.lean` (Joseph Myers) and `Power.lean` (Manuel Candales, Benjamin Davidson, and Li Jiale) of the folder
-`Mathlib/Geometry/Euclidean/Sphere`. Thales' theorem and the angles in a circle are in the file `Angle/Sphere.lean`, and the circumscribed sphere is in the file `Circumcenter.lean` of the folder `Mathlib/Geometry/Euclidean` (both by Joseph Myers). The theorem on inscribed angles is formalised there with oriented angles, for which
-one equation modulo $2\pi$ replaces the two cases of this page.
+`Mathlib/Geometry/Euclidean/Sphere`. Thales' theorem and the angles in a circle are in the file `Angle/Sphere.lean`, and the circumscribed sphere is in the file `Circumcenter.lean` of the folder `Mathlib/Geometry/Euclidean` (both by Joseph Myers). The theorems on inscribed angles and on the angle between a tangent and a chord are formalised there with oriented angles, for which
+one equation modulo $2\pi$ replaces the cases of this page. The radical hyperplane of two spheres was not found in Mathlib.

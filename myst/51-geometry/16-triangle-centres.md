@@ -222,5 +222,5 @@ exercise (Theorems 8.1, 8.3, and 8.6, and Exercise 8.8 of {cite}`Petrunin2025`).
 
 % formalisation-note
 
-The theorems of this page are formalised in Mathlib for simplices in Euclidean affine spaces of any dimension. The centroid is in the file `Simplex/Centroid.lean` of the folder `Mathlib/LinearAlgebra/AffineSpace` and in the file `Simplex.lean` of the folder `Mathlib/Geometry/Euclidean` (both by Joseph Myers and Chu Zheng). The second folder also contains
+Most results of this page are formalised in Mathlib, for simplices in Euclidean affine spaces of any dimension. The formula for $d(O,H)^2$ and the characterisation of equilateral triangles in {prf:ref}`thm-euler-line` were not found there. The centroid is in the file `Simplex/Centroid.lean` of the folder `Mathlib/LinearAlgebra/AffineSpace` and in the file `Simplex.lean` of the folder `Mathlib/Geometry/Euclidean` (both by Joseph Myers and Chu Zheng). The second folder also contains
 `MongePoint.lean` (Joseph Myers), with the Monge point, the orthocentre, and orthocentric systems, and `NinePointCircle.lean` (Weiyi Wang), with the Feuerbach sphere, which is there called the nine-point circle for simplices of all dimensions.

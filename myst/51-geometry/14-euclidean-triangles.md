@@ -131,7 +131,7 @@ Let $O\in E$, and let $A,B,C,D\in E$ be different from $O$.
 1. We have $\angle AOB=\pi$ if and only if $O$ lies strictly between $A$ and $B$, and $\angle AOB=0$ if and only if $B$ lies on the ray from $O$ through $A$.
 1. If $O$ lies strictly between $A$ and $B$, then $\angle AOC+\angle COB=\pi$.
 1. If $O$ lies strictly between $A$ and $B$ and strictly between $C$ and $D$, then $\angle AOC=\angle BOD$.
-1. If $P\ne O$ lies between $A$ and $B$, then $\angle AOB=\angle AOP+\angle POB$ or $\angle AOB=\pi$.
+1. If $P\ne O$ lies between $A$ and $B$, then $\angle AOB=\angle AOP+\angle POB$.
 
 :::
 
@@ -336,7 +336,7 @@ triangles, for which they use the law of cosines (Chapter I.1, nos. 1.10 to 1.12
 
 % formalisation-note
 
-All theorems of this page are formalised in Mathlib. The definition of the angle is in the file `Basic.lean`, and angles at points and right-angled triangles are in the files `Affine.lean` (Joseph Myers and Manuel Candales) and `RightAngle.lean` (Joseph Myers and Daniel Liao),
+The theorems of this page are formalised in Mathlib. Only in {prf:ref}`thm-right-triangles`(2) it is a hypothesis there that the foot $D$ lies strictly between $A$ and $B$. The definition of the angle is in the file `Basic.lean`, and angles at points and right-angled triangles are in the files `Affine.lean` (Joseph Myers and Manuel Candales) and `RightAngle.lean` (Joseph Myers and Daniel Liao),
 all in the folder `Mathlib/Geometry/Euclidean/Angle/Unoriented`. The triangle inequality for angles is in the file `TriangleInequality.lean` of the same folder (Ilmārs Cīrulis, Alex Meiburg, and Jovan Gerbscheid). The laws of cosines and sines, the sum of the angles, and isosceles triangles are in the file
 `Triangle.lean` (Joseph Myers and Manuel Candales), and the criteria of congruence and similarity are in `Congruence.lean` (Jovan Gerbscheid and Chu Zheng) and `Similarity.lean` (Chu Zheng), all in the folder `Mathlib/Geometry/Euclidean`. In Mathlib the angle between a
 vector and the zero vector is defined as $\frac\pi2$.

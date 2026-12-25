@@ -336,5 +336,6 @@ orthogonal group (Chapter I.2, no. 2.23 and Theorem 2.24 of {cite}`BridsonHaefli
 
 % formalisation-note
 
-Euclidean affine spaces are formalised in Mathlib as torsors under the additive group of an inner product space, so that all results hold without assumptions on the dimension where none are needed. The results of this page are in the files `Basic.lean` and
+Euclidean affine spaces are formalised in Mathlib as torsors under the additive group of an inner product space of any dimension. Most results of this page are in the files `Basic.lean` and
 `Projection.lean` (Joseph Myers and Manuel Candales) and `PerpBisector.lean` (Yury Kudryashov and Joseph Myers) of the folder `Mathlib/Geometry/Euclidean`, and in the folder `Mathlib/LinearAlgebra/AffineSpace`.
+{prf:ref}`thm-congruent-families` was not found in Mathlib. Its linear form, for two families of vectors with the same inner products, is in Tau Ceti, in the file `Gram/Rigidity.lean` of the folder `TauCeti/Analysis/InnerProductSpace` (by the Tau Ceti contributors).

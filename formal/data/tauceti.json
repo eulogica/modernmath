@@ -998,6 +998,14 @@
    "start": 370,
    "kind": "theorem"
   },
+  "EuclideanGeometry.inner_fderiv_inversion": {
+   "file": "TauCeti/Geometry/Euclidean/Inversion.lean",
+   "module": "TauCeti.Geometry.Euclidean.Inversion",
+   "line": 159,
+   "end": 166,
+   "start": 157,
+   "kind": "theorem"
+  },
   "FirstOrder.Language.BoundedFormulaInf": {
    "file": "TauCeti/ModelTheory/Infinitary/Syntax.lean",
    "module": "TauCeti.ModelTheory.Infinitary.Syntax",
@@ -13654,6 +13662,14 @@
    "start": 107,
    "kind": "theorem"
   },
+  "TauCeti.exists_linearIsometryEquiv_of_inner_eq": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Gram/Rigidity.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Gram.Rigidity",
+   "line": 165,
+   "end": 171,
+   "start": 163,
+   "kind": "theorem"
+  },
   "TauCeti.exists_memLp_one_eLpNorm_inv_smul_comp_add_sub_le_not_hasWeakLineDerivOn": {
    "file": "TauCeti/Analysis/Sobolev/WeakDeriv/Translation/IntervalIndicator.lean",
    "module": "TauCeti.Analysis.Sobolev.WeakDeriv.Translation.IntervalIndicator",
@@ -13924,6 +13940,14 @@
    "line": 370,
    "end": 374,
    "start": 367,
+   "kind": "theorem"
+  },
+  "TauCeti.gram_eq_iff_exists_linearIsometryEquiv": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Gram/Rigidity.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Gram.Rigidity",
+   "line": 175,
+   "end": 182,
+   "start": 173,
    "kind": "theorem"
   },
   "TauCeti.groupCohomology.map_eq_id_of_inner": {
@@ -15525,6 +15549,14 @@
    "end": 224,
    "start": 216,
    "kind": "lemma"
+  },
+  "TauCeti.norm_sub_lt_norm_sub_iff_inner_sub_neg": {
+   "file": "TauCeti/Analysis/InnerProductSpace/HalfSpace.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.HalfSpace",
+   "line": 210,
+   "end": 213,
+   "start": 208,
+   "kind": "theorem"
   },
   "TauCeti.norm_sub_taylorWithinEval_Icc_le": {
    "file": "TauCeti/Analysis/Calculus/Taylor/Basic.lean",

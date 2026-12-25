@@ -202,4 +202,5 @@ stated in Theorem 16.5 of {cite}`Petrunin2025`.
 % formalisation-note
 
 Inversions of Euclidean affine spaces of any dimension are formalised in Mathlib, in the files `Basic.lean`, `ImageHyperplane.lean`, and `Calculus.lean` (Yury Kudryashov) of the folder `Mathlib/Geometry/Euclidean/Inversion`. There the inversion maps the centre to itself. Ptolemy's inequality is also in the first of these files, and is proved by an inversion.
-Ptolemy's theorem is in `Mathlib/Geometry/Euclidean/Sphere/Ptolemy.lean` (Manuel Candales and Benjamin Davidson).
+The equation of Ptolemy's theorem is in `Mathlib/Geometry/Euclidean/Sphere/Ptolemy.lean` (Manuel Candales and Benjamin Davidson). Its converse, and the images of the spheres that do not contain the centre of the inversion, were not found in Mathlib. That the derivative of an inversion
+multiplies inner products by a constant, so that it preserves angles, is in Tau Ceti, in the file `TauCeti/Geometry/Euclidean/Inversion.lean` (by the Tau Ceti contributors).
