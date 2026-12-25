@@ -25,6 +25,10 @@ with its sub-areas and subjects.
 [0-9]*
 ```
 
+% history
+
+[The Picard–Lindelöf theorem](#sec-picard-lindelof) gives a local integral curve on a closed ball in a real Banach space under a Lipschitz condition in the state, continuity in time, and a bound. The same page proves uniqueness from a right derivative, and Lipschitz dependence on the initial value. [Grönwall's inequality](#sec-gronwall) is a scalar inequality controlling a continuous function by the lower limit of its right difference quotients. No source stating these hypotheses was opened, so the pages do not attribute them.
+
 % formalisation-note
 
 % begin mathlib (msc/tools/mathlib.py)

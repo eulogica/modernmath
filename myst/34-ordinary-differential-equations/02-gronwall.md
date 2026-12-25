@@ -63,7 +63,7 @@ The right-hand side tends to $\|f'(t)\|$. Every limit point of the difference qu
 
 % history
 
-The History is written in a later pass, from history-facts.md.
+Grönwall's inequality on this page is a scalar inequality controlling a continuous function by the lower limit of its right difference quotients. No source stating these hypotheses was opened, so the page does not attribute it.
 
 % formalisation-note
 

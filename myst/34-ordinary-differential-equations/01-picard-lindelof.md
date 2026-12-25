@@ -253,7 +253,7 @@ Apply Theorem {prf:ref}`thm-picard-lindelof` at time $t_0$ with initial value $x
 
 % history
 
-The History is written in a later pass, from history-facts.md.
+The Picard–Lindelöf theorem on this page gives a local integral curve on a closed ball in a real Banach space under a Lipschitz condition in the state, continuity in time, and a bound. The page also proves uniqueness from a right derivative, and Lipschitz dependence on the initial value. No source stating these hypotheses was opened, so the page does not attribute them.
 
 % formalisation-note
 

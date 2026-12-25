@@ -25,6 +25,10 @@ with its sub-areas and subjects.
 [0-9]*
 ```
 
+% history
+
+On [linear recurrence sequences](#sec-linear-recurrences) a linear recurrence over a commutative semiring has a unique solution, and the solution semimodule is free of rank equal to the order. Over a commutative ring, a geometric sequence is a solution exactly when the ratio is a root of the characteristic polynomial. No source stating these hypotheses was opened, so the page does not attribute them.
+
 % formalisation-note
 
 % begin mathlib (msc/tools/mathlib.py)
