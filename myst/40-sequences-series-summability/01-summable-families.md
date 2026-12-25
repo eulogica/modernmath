@@ -125,7 +125,7 @@ proposition on the sum of two families, the lemma on nonnegative real families, 
 sums, or the proposition that the terms of a summable family tend to zero.
 
 The Cauchy criterion, {prf:ref}`thm-cauchy-criterion-sum`, is not attributed to the *Résumé* cited on
-[](#sec-geometric-series). That statement was not on the printed page 149 of the 38th lesson that was read.
+[the geometric series](#sec-geometric-series). That statement was not on the printed page 149 of the 38th lesson that was read.
 
 % formalisation-note
 

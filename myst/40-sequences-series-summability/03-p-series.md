@@ -174,7 +174,7 @@ real powers of a positive integer, the rules for those powers, the $p$-series, t
 exponent, or the harmonic series.
 
 The name Cauchy's condensation test is the name of {prf:ref}`lem-cauchy-condensation`. This scan of the
-38th lesson cited on [](#sec-geometric-series) was not the source of that lemma. The page does not
+38th lesson cited on [the geometric series](#sec-geometric-series) was not the source of that lemma. The page does not
 attribute the lemma or the $p$-series to that lesson: those statements were not on the page that was read.
 
 % formalisation-note

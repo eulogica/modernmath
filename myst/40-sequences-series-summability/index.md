@@ -48,14 +48,14 @@ $a/(1-x)$ when the numerical value of the real variable $x$, or the modulus if $
 strictly less than $1$, and it does not tend to a limit otherwise. The series is convergent in the first
 case and divergent in the second. The conclusion remains when $a$ is imaginary.
 
-[](#sec-geometric-series) proves the unordered sum of $n\mapsto r^n$ for a real number $r$ with $|r|<1$,
+[The geometric series](#sec-geometric-series) proves the unordered sum of $n\mapsto r^n$ for a real number $r$ with $|r|<1$,
 equal to $1/(1-r)$, and for this series the ordered and unordered sums agree. That page does not attribute
 the unordered sum to the lesson. It does not attribute the geometric series in a normed ring or comparison
 with a geometric series. It does not attribute Leibniz's test or Dirichlet's test to the lesson: those
-statements were not on the page that was read. [](#sec-summable-families) does not attribute its
-statements. The Cauchy criterion was not on the page that was read. [](#sec-p-series) does not attribute
+statements were not on the page that was read. [Sums of families](#sec-summable-families) does not attribute its
+statements. The Cauchy criterion was not on the page that was read. [The $p$-series](#sec-p-series) does not attribute
 its statements. The $p$-series was not on the page that was read. The name Cauchy's condensation test is
-the name of the lemma on [](#sec-p-series), and this scan of the 38th lesson was not the source of that
+the name of the lemma on [the $p$-series](#sec-p-series), and this scan of the 38th lesson was not the source of that
 lemma.
 
 % formalisation-note
