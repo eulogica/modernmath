@@ -35,6 +35,9 @@ $ab$; products of several ideals are defined in the same way. The ideal generate
 $a_1,\dots,a_n$ is written $(a_1,\dots,a_n)$. An ideal $I$ is proper if $I\neq R$, that is, if
 $1\notin I$.
 
+(sec-prime-and-maximal-ideals)=
+## Prime and maximal ideals
+
 :::{prf:definition} Prime and maximal ideals
 :label: def-prime-ideal
 
@@ -127,6 +130,9 @@ zero ideal. An element $a$ is invertible if and only if $(a)$ is not proper; so 
 is in a maximal ideal, and an invertible element is in no proper ideal.
 :::
 
+(sec-radicals-prime-avoidance)=
+## Radicals, prime avoidance, and the Chinese remainder theorem
+
 :::{prf:definition} Radical of an ideal
 :label: def-radical-of-an-ideal
 
@@ -212,6 +218,9 @@ $1+I_1$. If $x\in I_1\cap J$, then $x=x(1-e_1)+xe_1$, and both terms are in $I_1
 $1-e_1\in I_1$ and $x\in J$, the second because $x\in I_1$ and $e_1\in J$.
 :::
 
+(sec-local-rings)=
+## Local rings
+
 :::{prf:definition} Local rings
 :label: def-local-ring
 
@@ -242,6 +251,9 @@ ideal; so it is the only maximal ideal.
 For example, a field is a local ring with maximal ideal $(0)$, and $\mathbb{Z}/p^n$ is local for every prime
 number $p$ and $n\geq1$, with maximal ideal $(p)$ and residue field $\mathbb{Z}/p$. The ring
 $\mathbb{Z}$ is not local, as $3-2=1$.
+
+(sec-rings-of-fractions)=
+## Rings of fractions and localisation
 
 :::{prf:definition} Rings of fractions
 :label: def-localisation

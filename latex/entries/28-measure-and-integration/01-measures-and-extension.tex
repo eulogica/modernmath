@@ -40,6 +40,8 @@ members with different indices have empty intersection; the members may be empty
 of families of elements of $[0,\infty]$ are the suprema of their finite partial sums, so
 that they do not depend on an order and can be computed in blocks, and $0\cdot\infty=0$.
 
+\subsection{Sigma-algebras and measurable maps}\label{sec:sigma-algebras-measurable-maps}
+
 \begin{definition}[Sigma-algebras and measurable spaces]\label{def:sigma-algebra}
 \source{\cite[Section~1.1]{Cohn2013}}
 Let $X$ be a set. A \emph{$\sigma$-algebra} on $X$ is a set $\mathcal{A}$ of subsets of
@@ -129,6 +131,8 @@ $C\in\mathcal{C}$. Then $\mathcal{W}'\subseteq\mathcal{W}$, and $f$ is measurabl
 $(W,\mathcal{W}')$ to $(Y,\mathcal{B})$ by (2), so $\mathcal{W}\subseteq\mathcal{W}'$.
 \end{proof}
 
+\subsection{Pi-systems and Dynkin systems}\label{sec:pi-systems-dynkin-systems}
+
 \begin{definition}[Pi-systems and Dynkin systems]\label{def:pi-lambda-systems}
 \source{\cite[Section~1.6]{Cohn2013}; \cite[Section~3]{Billingsley1995}}
 Let $X$ be a set. A \emph{$\pi$-system} on $X$ is a set of subsets of $X$ that contains
@@ -208,6 +212,8 @@ contains $\mathcal{C}$, so it contains $\sigma(\mathcal{C})$ by
 Proposition~\ref{prop:generated-sigma-algebra}(1).
 \end{proof}
 
+\subsection{Measures}\label{sec:measures-first-properties}
+
 \begin{definition}[Measures]\label{def:measure}
 \uses{def:sigma-algebra}
 \source{\cite[Section~1.2]{Cohn2013}}
@@ -276,6 +282,8 @@ $\mu(A_1)-\mu(\bigcap_nA_n)=\lim_n(\mu(A_1)-\mu(A_n))$, and all these numbers ar
 In (5) the hypothesis that some $\mu(A_k)$ is finite is needed: for counting measure on
 $\{1,2,\dots\}$ the sets $A_n=\{n,n+1,\dots\}$ all have measure $\infty$, and their
 intersection is empty.
+
+\subsection{Outer measures}\label{sec:outer-measures}
 
 \begin{definition}[Outer measures]\label{def:outer-measure}
 \source{\cite[Section~1.3]{Cohn2013}}
@@ -367,6 +375,8 @@ $\mu^*(B)=\sum_k\mu^*(A_k)$. Thus $\mathcal{M}(\mu^*)$ is a Dynkin system and a
 $\pi$-system, so it is a $\sigma$-algebra by Lemma~\ref{lem:dynkin-systems}(2), and
 $\mu^*$ is countably additive on it.
 \end{proof}
+
+\subsection{Extension from a semiring and uniqueness}\label{sec:extension-from-a-semiring}
 
 \begin{definition}[Semirings of sets]\label{def:semiring-of-sets}
 \source{\cite[Section~11]{Billingsley1995}; \cite[p.~36]{Kallenberg2021}}
@@ -526,6 +536,8 @@ of members of $\mathcal{S}$ of finite measure, as Theorem~\ref{thm:uniqueness-of
 require.
 \end{example}
 
+\subsection{Complete measures}\label{sec:complete-measures}
+
 \begin{definition}[Complete measures]\label{def:complete-measure}
 \uses{def:measure}
 \source{\cite[Section~1.5]{Cohn2013}}
@@ -606,6 +618,8 @@ $F'\in\mathcal{A}$ be such a set for $X\setminus A$. Then $E=X\setminus F'$ is i
 $\mathcal{A}$, it is contained in $A$, and $A\setminus E=F'\setminus(X\setminus A)$. So
 $F\setminus E=(F\setminus A)\cup(A\setminus E)$ has measure zero, and $A\in\mathcal{A}_\mu$.
 \end{proof}
+
+\subsection{Measures on the real line}\label{sec:measures-on-the-line}
 
 \begin{theorem}[Measures on the real line and nondecreasing functions]\label{thm:lebesgue-stieltjes}
 \uses{def:measure, prop:generated-sigma-algebra}
