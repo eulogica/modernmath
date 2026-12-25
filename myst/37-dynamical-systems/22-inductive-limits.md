@@ -1022,7 +1022,7 @@ $$
 
 is a dense $G_\delta$.
 
-If $\mu$ is any $G$-invariant Radon probability measure, Fubini and
+If $\mu$ is any $G$-invariant Radon probability measure, Fubini's theorem and
 {eq}`eq-ind-haar-stage-free` give
 
 $$
