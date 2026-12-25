@@ -67,7 +67,10 @@ has these properties, then $B(x,x)=\sum_i\xi_i^2B(b_i,b_i)+\sum_{i<j}\xi_i\xi_j\
 A bilinear form $B$ on a vector space $V$ over $K$ is *nondegenerate* if for every $v\in V$ with $v\neq0$ there are $w,w'\in V$ with
 $B(v,w)\neq0$ and $B(w',v)\neq0$. If $B$ is symmetric or alternating, then
 $$
-\operatorname{rad}B=\{v\in V:B(v,w)=0\text{ for all }w\in V\}=\{v\in V:B(w,v)=0\text{ for all }w\in V\}
+\begin{aligned}
+\operatorname{rad}B&=\{v\in V:B(v,w)=0\text{ for all }w\in V\}\\
+&=\{v\in V:B(w,v)=0\text{ for all }w\in V\}
+\end{aligned}
 $$
 is the *radical* of $B$, and $B$ is nondegenerate if and only if $\operatorname{rad}B=\{0\}$.
 :::

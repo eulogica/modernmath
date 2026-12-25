@@ -52,7 +52,7 @@ $e_i(f)v_j=0$; hence also $v_j=\sum_ie_i(f)v_j=e_j(f)v_j$. This gives $e_i(f)v=v
 \begin{definition}[Generalised eigenspaces]\label{def:generalised-eigenspace}
 \uses{def:eigenvalue}
 \source{\cite[Definition~8.19]{Axler2024}}
-For $\lambda\in K$ the \emph{generalised eigenspace} of $f$ is the subspace
+Let $\lambda\in K$. The \emph{generalised eigenspace} of $f$ for $\lambda$ is the subspace
 \[
 G_\lambda(f)=\{v\in V:(f-\lambda)^k(v)=0\text{ for some }k\geq1\}=\bigcup_{k\geq1}\ker(f-\lambda)^k .
 \]
@@ -361,8 +361,8 @@ algebraically closed fields, and in Chapters~5 and~8 of the book of Axler \cite{
 
 The formalisation links on this page point to the directory \nolinkurl{Mathlib/LinearAlgebra} of Mathlib, except for the kernels of coprime
 polynomials, which are in \nolinkurl{Mathlib/RingTheory/Polynomial/Basic.lean} (by Kenny Lau). Generalised eigenspaces are in
-\texttt{Eigenspace/Basic} and \texttt{Eigenspace/Triangularizable} (by Alexander Bentkamp), their dimension in \texttt{Eigenspace/Zero} (by
+\nolinkurl{Eigenspace/Basic} and \nolinkurl{Eigenspace/Triangularizable} (by Alexander Bentkamp), their dimension in \nolinkurl{Eigenspace/Zero} (by
 Johan Commelin). Semisimple endomorphisms, commuting families, and the Jordan--Chevalley decomposition are in \texttt{Semisimple},
-\texttt{Eigenspace/Semisimple}, \texttt{Eigenspace/Pi}, and \texttt{JordanChevalley} (by Oliver Nash). Mathlib has no definition of
+\nolinkurl{Eigenspace/Semisimple}, \nolinkurl{Eigenspace/Pi}, and \texttt{JordanChevalley} (by Oliver Nash). Mathlib has no definition of
 triangularisable and diagonalisable endomorphisms; the theorems there assume instead that the generalised eigenspaces or the eigenspaces
 span the space.

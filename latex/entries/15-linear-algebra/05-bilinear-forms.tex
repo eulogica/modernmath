@@ -68,7 +68,10 @@ has these properties, then $B(x,x)=\sum_i\xi_i^2B(b_i,b_i)+\sum_{i<j}\xi_i\xi_j\
 A bilinear form $B$ on a vector space $V$ over $K$ is \emph{nondegenerate} if for every $v\in V$ with $v\neq0$ there are $w,w'\in V$ with
 $B(v,w)\neq0$ and $B(w',v)\neq0$. If $B$ is symmetric or alternating, then
 \[
-\operatorname{rad}B=\{v\in V:B(v,w)=0\text{ for all }w\in V\}=\{v\in V:B(w,v)=0\text{ for all }w\in V\}
+\begin{aligned}
+\operatorname{rad}B&=\{v\in V:B(v,w)=0\text{ for all }w\in V\}\\
+&=\{v\in V:B(w,v)=0\text{ for all }w\in V\}
+\end{aligned}
 \]
 is the \emph{radical} of $B$, and $B$ is nondegenerate if and only if $\operatorname{rad}B=\{0\}$.
 \end{definition}
@@ -233,6 +236,6 @@ characteristic. The matrices of bilinear forms are treated in Section~9A of the 
 
 The formalisation links on this page point to the directory \nolinkurl{Mathlib/LinearAlgebra} of Mathlib. Bilinear forms, orthogonal
 complements, and the dual basis are in \texttt{BilinearForm} (by Andreas Swerdlow and Kexing Ying), their matrices in
-\texttt{Matrix/BilinearForm} (by Anne Baanen and Kexing Ying), and orthogonal bases in \texttt{QuadraticForm/Basic} (by Anne Baanen, Kexing
+\nolinkurl{Matrix/BilinearForm} (by Anne Baanen and Kexing Ying), and orthogonal bases in \nolinkurl{QuadraticForm/Basic} (by Anne Baanen, Kexing
 Ying, and Eric Wieser). Mathlib states the results on orthogonal complements for reflexive forms, that is, forms for which $B(x,y)=0$
 implies $B(y,x)=0$. The classification of alternating forms is not in Mathlib.

@@ -106,7 +106,7 @@ $\operatorname{sgn}(\tau)=\operatorname{sgn}(\sigma)$, since $\operatorname{sgn}
 $S_n$, so does $\tau$, and the Leibniz formula for $A$ becomes the one for $A^{\mathsf T}$.
 :::
 
-:::{prf:theorem} Alternating maps in $n$ variables on a module with $n$ basis elements
+:::{prf:theorem} Alternating maps and the determinant
 :label: thm-determinant-alternating-form
 
 1. The determinant is an alternating form of the $n$ columns of a matrix in $M_n(R)$, and also of its $n$ rows, and $\det 1_n=1$.
@@ -143,8 +143,8 @@ linear functions of $v$, so $(v_1,\dots,v_n)\mapsto\det_b(v_1,\dots,v_n)\,y$ is 
 :::{prf:theorem} Determinant of a product
 :label: thm-determinant-product
 
-For $A,B\in M_n(R)$ we have $\det(AB)=\det(A)\det(B)$. In particular $\det(AB)=\det(BA)$, and $\det(PAP^{-1})=\det A$ if $P\in M_n(R)$ is
-invertible.
+For $A,B\in M_n(R)$ we have $\det(AB)=\det(A)\det(B)$. In particular $\det(AB)=\det(BA)$, and if $P\in M_n(R)$ is invertible, then
+$\det(PAP^{-1})=\det A$.
 :::
 
 :::{prf:proof}
@@ -342,9 +342,14 @@ Let $M$ be a module with a basis of $n$ elements, and let $f$ and $g$ be endomor
 :::{prf:proof}
 Let $b=(b_1,\dots,b_n)$ be a basis of $M$ and let $A$ be the matrix of $f$. (1) The matrix of $fg$ is the product of the matrices, and the matrix of
 $hfh^{-1}$ with respect to the basis $h(b_1),\dots,h(b_n)$ of $M'$ is $A$. (2) The map
-$(v_1,\dots,v_n)\mapsto\alpha(f(v_1),\dots,f(v_n))$ is alternating. By {prf:ref}`thm-determinant-alternating-form`(3) it takes the value
-$\det_b(v_1,\dots,v_n)\,\alpha(f(b_1),\dots,f(b_n))$, which is $\det_b(v_1,\dots,v_n)\det(A)\,\alpha(b_1,\dots,b_n)$ by part (2) of that theorem, and
-$\alpha(v_1,\dots,v_n)=\det_b(v_1,\dots,v_n)\,\alpha(b_1,\dots,b_n)$.
+$(v_1,\dots,v_n)\mapsto\alpha(f(v_1),\dots,f(v_n))$ is alternating. By parts (3) and (2) of {prf:ref}`thm-determinant-alternating-form`
+its value is
+$$
+\begin{aligned}
+{\det}_b(v_1,\dots,v_n)\,\alpha(f(b_1),\dots,f(b_n))&={\det}_b(v_1,\dots,v_n)\det(A)\,\alpha(b_1,\dots,b_n)\\
+&=\det(A)\,\alpha(v_1,\dots,v_n).
+\end{aligned}
+$$
 
 (3) In coordinates $f$ is the map $x\mapsto Ax$ from $R^n$ to itself, so this is {prf:ref}`cor-invertible-matrices`.
 

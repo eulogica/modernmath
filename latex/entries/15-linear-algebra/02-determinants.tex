@@ -107,7 +107,7 @@ $\operatorname{sgn}(\tau)=\operatorname{sgn}(\sigma)$, since $\operatorname{sgn}
 $S_n$, so does $\tau$, and the Leibniz formula for $A$ becomes the one for $A^{\mathsf T}$.
 \end{proof}
 
-\begin{theorem}[Alternating maps in $n$ variables on a module with $n$ basis elements]\label{thm:determinant-alternating-form}
+\begin{theorem}[Alternating maps and the determinant]\label{thm:determinant-alternating-form}
 \uses{def:determinant, def:alternating-map}
 \source{\cite[Chapter~XIII, Propositions~4.6 and~4.10, Theorem~4.11, and Corollary~4.12]{Lang2002}}
 \begin{enumerate}
@@ -147,8 +147,8 @@ linear functions of $v$, so $(v_1,\dots,v_n)\mapsto\det_b(v_1,\dots,v_n)\,y$ is 
 \begin{theorem}[Determinant of a product]\label{thm:determinant-product}
 \uses{def:determinant}
 \source{\cite[Chapter~XIII, Proposition~4.15]{Lang2002}}
-For $A,B\in M_n(R)$ we have $\det(AB)=\det(A)\det(B)$. In particular $\det(AB)=\det(BA)$, and $\det(PAP^{-1})=\det A$ if $P\in M_n(R)$ is
-invertible.
+For $A,B\in M_n(R)$ we have $\det(AB)=\det(A)\det(B)$. In particular $\det(AB)=\det(BA)$, and if $P\in M_n(R)$ is invertible, then
+$\det(PAP^{-1})=\det A$.
 \end{theorem}
 
 \begin{proof}
@@ -360,9 +360,14 @@ Let $M$ be a module with a basis of $n$ elements, and let $f$ and $g$ be endomor
 \uses{def:determinant-endomorphism, thm:determinant-alternating-form, thm:determinant-product, prop:determinant-rules, cor:invertible-matrices, thm:existence-of-bases}
 Let $b=(b_1,\dots,b_n)$ be a basis of $M$ and let $A$ be the matrix of $f$. (1) The matrix of $fg$ is the product of the matrices, and the matrix of
 $hfh^{-1}$ with respect to the basis $h(b_1),\dots,h(b_n)$ of $M'$ is $A$. (2) The map
-$(v_1,\dots,v_n)\mapsto\alpha(f(v_1),\dots,f(v_n))$ is alternating. By Theorem~\ref{thm:determinant-alternating-form}(3) it takes the value
-$\det_b(v_1,\dots,v_n)\,\alpha(f(b_1),\dots,f(b_n))$, which is $\det_b(v_1,\dots,v_n)\det(A)\,\alpha(b_1,\dots,b_n)$ by part (2) of that theorem, and
-$\alpha(v_1,\dots,v_n)=\det_b(v_1,\dots,v_n)\,\alpha(b_1,\dots,b_n)$.
+$(v_1,\dots,v_n)\mapsto\alpha(f(v_1),\dots,f(v_n))$ is alternating. By parts (3) and (2) of Theorem~\ref{thm:determinant-alternating-form}
+its value is
+\[
+\begin{aligned}
+{\det}_b(v_1,\dots,v_n)\,\alpha(f(b_1),\dots,f(b_n))&={\det}_b(v_1,\dots,v_n)\det(A)\,\alpha(b_1,\dots,b_n)\\
+&=\det(A)\,\alpha(v_1,\dots,v_n).
+\end{aligned}
+\]
 
 (3) In coordinates $f$ is the map $x\mapsto Ax$ from $R^n$ to itself, so this is Corollary~\ref{cor:invertible-matrices}.
 
@@ -401,8 +406,8 @@ the same book \cite[Chapter~XIV, Exercise~2, and Chapter~I, Proposition~5.3]{Lan
 
 The formalisation links on this page point to the directory \nolinkurl{Mathlib/LinearAlgebra} of Mathlib. Multilinear and alternating maps are in
 \texttt{Multilinear} (by Sébastien Gouëzel) and \texttt{Alternating} (by Eric Wieser and Zhangir Azerbayev). Determinants of matrices, the
-adjugate, and the inverse matrix are in \texttt{Matrix/Determinant}, \texttt{Matrix/Adjugate}, \texttt{Matrix/Block}, and
-\texttt{Matrix/NonsingularInverse} (by Kenny Lau, Chris Hughes, Anne Baanen, Lu-Ming Zhang, Johannes Hölzl, Patrick Massot, Casper Putz, and
+adjugate, and the inverse matrix are in \nolinkurl{Matrix/Determinant}, \nolinkurl{Matrix/Adjugate}, \nolinkurl{Matrix/Block}, and
+\nolinkurl{Matrix/NonsingularInverse} (by Kenny Lau, Chris Hughes, Anne Baanen, Lu-Ming Zhang, Johannes Hölzl, Patrick Massot, Casper Putz, and
 Wen Yang), determinants of endomorphisms in \texttt{Determinant} (by Johannes Hölzl, Patrick Massot, Casper Putz, and Anne Baanen), and the
 Vandermonde matrix in \texttt{Vandermonde} (by Anne Baanen and Peter Nelson). Mathlib indexes the rows and columns by arbitrary finite sets,
 defines the adjugate by Cramer's rule, and gives an endomorphism of a module without a finite basis the determinant $1$.

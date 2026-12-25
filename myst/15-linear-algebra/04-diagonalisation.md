@@ -54,7 +54,7 @@ $e_i(f)v_j=0$; hence also $v_j=\sum_ie_i(f)v_j=e_j(f)v_j$. This gives $e_i(f)v=v
 :::{prf:definition} Generalised eigenspaces
 :label: def-generalised-eigenspace
 
-For $\lambda\in K$ the *generalised eigenspace* of $f$ is the subspace
+Let $\lambda\in K$. The *generalised eigenspace* of $f$ for $\lambda$ is the subspace
 $$
 G_\lambda(f)=\{v\in V:(f-\lambda)^k(v)=0\text{ for some }k\geq1\}=\bigcup_{k\geq1}\ker(f-\lambda)^k .
 $$
