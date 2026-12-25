@@ -132,7 +132,7 @@ For $x\in\mathbb{R}^n$ let $x^*=(x_1,\dots,x_{n-1},-x_n)$. Let $x^*\in\Omega$ fo
 :::
 
 :::{prf:proof}
-The extended function is continuous, because $u=0$ where $x_n=0$. It is harmonic in $\{x\in\Omega:x_n\ne0\}$ by {prf:ref}`lem-laplacian-radial`(1), so it has the mean value property for small balls around the points of this set. If $x_n=0$, then $A_u(x,r)=0=u(x)$ for all small $r$ by symmetry. So {prf:ref}`thm-mean-value-small-radii` applies.
+The extended function is continuous, because $u=0$ where $x_n=0$. It is harmonic in $\{x\in\Omega:x_n\ne0\}$ by {prf:ref}`lem-laplacian-radial`(1), so it has the mean value property ({prf:ref}`thm-mean-value-property`) for small balls around the points of this set. If $x_n=0$, then $A_u(x,r)=0=u(x)$ for all small $r$ by symmetry. So {prf:ref}`thm-mean-value-small-radii` applies.
 :::
 
 :::{prf:theorem} Harnack's inequality with the best constants

@@ -12,6 +12,7 @@ stem	primary	secondary	note
 03-mathematical-logic/40-types	03C07	54H30	
 03-mathematical-logic/41-categoricity-dense-linear-orders	03C35	03C64 06A05	
 03-mathematical-logic/42-fraisse-limits	03C15	03C50	
+03-mathematical-logic/67-projective-fraisse-limits	03C15	54F15 03C98	projective Fraïssé limits (03C15); the pseudo-arc as a quotient of a limit (54F15); applications of model theory (03C98)
 03-mathematical-logic/43-model-theory-algebraically-closed-fields	03C60	12L12 14A99	
 03-mathematical-logic/44-automata-regular-languages	03D05	68Q45	
 03-mathematical-logic/45-primitive-recursive-functions	03D20		
@@ -147,10 +148,25 @@ stem	primary	secondary	note
 11-number-theory/10-additive-energy	11B30	11B13	sums of sets (11B13)
 11-number-theory/11-subset-sums	11B30	11B75	subset sums (11B75)
 11-number-theory/12-very-small-doubling	11B30	11P70 20D60	sets with small product sets (11P70); finite subsets of groups (20D60)
+11-number-theory/13-prime-numbers	11A41	11A05 11A51 11B65	greatest common divisors (11A05); the factorisation of integers (11A51); prime factors of binomial coefficients (11B65)
+11-number-theory/14-congruences-primitive-roots	11A07	11A25	Euler's totient function (11A25)
+11-number-theory/15-quadratic-reciprocity	11A15	11A07	congruences modulo a prime number (11A07)
+11-number-theory/16-arithmetic-functions	11A25	11A41	Mersenne primes (11A41)
+11-number-theory/17-sums-of-squares	11E25	11A15 11P05	the quadratic character of -1 (11A15); every nonnegative integer is a sum of four squares (11P05)
 12-field-theory/01-real-closed-fields	12D15	12J15 03C10	Tarski–Seidenberg under quantifier elimination
 12-field-theory/02-ordered-fields	12J15	12D15	
 12-field-theory/03-topological-fields	12J10	12J05 12J20	
+12-field-theory/04-algebraic-extensions	12F05	12E05	
+12-field-theory/05-splitting-fields-normal-extensions	12F05	12E05	
+12-field-theory/06-separable-extensions	12F10	12F15	
+12-field-theory/07-galois-correspondence	12F10		
+12-field-theory/08-finite-fields	12E20	11T06	
 13-commutative-algebra/01-prime-ideals-and-localisation	13A15	13B30	rings of fractions (13B30)
+13-commutative-algebra/02-primary-decomposition	13A15	13E05	Noetherian rings (13E05)
+13-commutative-algebra/03-integral-extensions	13B21	13B22	integral closure (13B22)
+13-commutative-algebra/04-noetherian-rings	13E05	13E10	Artinian rings (13E10)
+13-commutative-algebra/05-dedekind-domains	13F05	13C20 13F30	ideal class group (13C20), discrete valuation rings (13F30)
+13-commutative-algebra/06-nullstellensatz	13F20	14A05	the Nullstellensatz as commutative algebra of algebraic geometry (14A05)
 15-linear-algebra/01-bases-and-dimension	15A03	15A04	linear maps, rank and nullity (15A04)
 16-associative-rings/01-semisimple-modules	16D60		
 16-associative-rings/02-wedderburn-artin	16D60	16P20 16S50	semisimple Artinian rings sit in 16D60 and 16P20
@@ -299,6 +315,7 @@ stem	primary	secondary	note
 37-dynamical-systems/35-meagre-orbits	37B05	22A05 54H11 54E52	minimal flows with meagre orbits (54E52)
 37-dynamical-systems/36-bohr-recurrence	37B20	11B05 05C15 22A05	difference sets of syndetic sets (11B05); chromatic numbers of Cayley graphs of the integers (05C15); monothetic groups (22A05)
 37-dynamical-systems/30-periodic-points	37C25	37B02	
+42-harmonic-analysis/01-stockwell-transform	42A38	42C40 94A12	a transform of Fourier type in one variable; its relation with wavelets (42C40); signal theory (94A12)
 43-abstract-harmonic-analysis/01-amenable-groups	43A07	20F65 20F69	means, Følner and Reiter conditions, permanence, subexponential growth (20F69)
 46-functional-analysis/01-hahn-banach	46A22	46B10 46A20	
 46-functional-analysis/02-baire-principles	46A30	46A08	uniform boundedness under barrelled spaces
@@ -326,6 +343,7 @@ stem	primary	secondary	note
 46-functional-analysis/125-sums-normed-spaces	46B45	46B10 46E40	
 46-functional-analysis/128-operators-sums	46B45	47B37 46B28	
 46-functional-analysis/129-finite-products-lp-norms	46B45	54E35 15A60	
+46-functional-analysis/135-projective-tensor-norm	46B28	46M05 15A69	
 46-functional-analysis/14-subspace-structure	46B03	46B20 46B15	
 46-functional-analysis/15-uniform-convexity	46B20	46B10	
 46-functional-analysis/16-superreflexivity	46B07	46B10 46B20	finite representability is local theory
@@ -360,6 +378,10 @@ stem	primary	secondary	note
 46-functional-analysis/120-aubin-lions-lemma	46E40	46B50 46E35 35K90	compact sets of functions with values in a Banach space (46B50); sequences of Sobolev functions that depend on the time (46E35, 35K90)
 46-functional-analysis/115-fourier-tempered-distributions	46F12	42B10 46F05	the Fourier transform of tempered distributions; the Fourier transform of integrable and of square integrable functions (42B10); the Schwartz space and its dual (46F05)
 46-functional-analysis/64-bilipschitz-derivatives	46G05	03E15 46T20	
+46-functional-analysis/131-bounded-multilinear-maps	46G25	46B28 47H60	
+46-functional-analysis/132-multilinear-currying	46G25	46B28	
+46-functional-analysis/133-derivatives-multilinear-maps	46G05	46G25 58C20	
+46-functional-analysis/134-bounded-alternating-maps	46G25	15A75 58A10	
 46-functional-analysis/21-banach-algebras	46H05	46J05 47A10	
 46-functional-analysis/90-spectra-in-algebras	46H05	16U60 15A18	
 46-functional-analysis/91-unitisation-quasi-spectrum	46H05	16U60	
@@ -503,6 +525,10 @@ stem	primary	secondary	note
 54-general-topology/97-alexandrov-discrete-spaces	54F05	54D10 06A06	topologies determined by a preorder (54F05, 06A06); separation properties and specialisation (54D10)
 54-general-topology/42-zero-dimensional-spaces	54F45	54D30 54D15	zero-dimensional spaces (54F45); compact zero-dimensional spaces (54D30); completely regular spaces (54D15)
 54-general-topology/100-small-inductive-dimension	54F45	54F50 54D05	the small inductive dimension (54F45); spaces of dimension at most one, such as the line and the circle (54F50); connected spaces have positive dimension (54D05)
+54-general-topology/102-indecomposable-continua	54F15	54F16 54D05	continua and indecomposable continua (54F15); the space of subcontinua (54F16); components of closed subsets of continua (54D05)
+54-general-topology/103-chainable-continua	54F15	54B35 54H25	chainable continua (54F15); limits of inverse sequences (54B35); the fixed-point property (54H25)
+54-general-topology/104-hereditarily-indecomposable-continua	54F15	54B35 54C10	hereditarily indecomposable continua (54F15); inverse limits of intervals (54B35); maps onto chainable continua (54C10)
+54-general-topology/105-pseudo-arc	54F15	54F65 54F16 54E52	the pseudo-arc (54F15); its characterisations (54F65); most continua are pseudo-arcs (54F16, 54E52)
 54-general-topology/43-extremally-disconnected-spaces	54G05	54D30 54D35	extremally disconnected spaces (54G05); projective compact Hausdorff spaces (54D30); compactifications of discrete spaces (54D35)
 54-general-topology/44-connected-spaces	54D05	54D10 54D35	connected spaces (54D05); connected spaces with separation axioms (54D10); connected compactifications (54D35)
 54-general-topology/45-connected-components	54D05	54B15 54D30	connected components and quasi-components (54D05); the space of components (54B15); components of compact Hausdorff spaces (54D30)
