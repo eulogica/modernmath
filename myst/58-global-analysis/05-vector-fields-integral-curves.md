@@ -17,7 +17,7 @@ This page contains the following statements.
 * {prf:ref}`lem-local-integral-curves`: local existence and local uniqueness.
 * {prf:ref}`thm-maximal-integral-curves`: maximal integral curves.
 * {prf:ref}`cor-complete-vector-fields`: vector fields with compact support are complete.
-* {prf:ref}`prop-integral-curves-related`: integral curves of related vector fields.
+* {prf:ref}`prop-integral-curves-related`: integral curves of related and of rescaled vector fields.
 * {prf:ref}`prop-smooth-global-flows`: vector fields that belong to smooth actions of $\mathbb{R}$.
 * {prf:ref}`ex-vector-fields`: complete and incomplete vector fields, vector fields on spheres, and linear vector fields.
 * {prf:ref}`ex-integral-curves-line-two-origins`: integral curves that are not unique on a space that is not Hausdorff.
@@ -262,7 +262,7 @@ Let $X$ be a vector field on a smooth manifold $M$.
 (2) Let $K$ be the support of $X$. By {prf:ref}`lem-local-integral-curves`(1) and the compactness of $K$ there is $\varepsilon>0$ such that for every $p\in K$ an integral curve on $(-\varepsilon,\varepsilon)$ starts at $p$. If $p\notin K$, then $X_p=0$, and the constant map $\mathbb{R}\to M$ with the value $p$ is an integral curve. So (1) can be applied.
 :::
 
-:::{prf:proposition} Integral curves of related vector fields
+:::{prf:proposition} Integral curves of related and of rescaled vector fields
 :label: prop-integral-curves-related
 
 Let $f\colon M\to N$ be a smooth map between smooth manifolds, $X\in\mathfrak{X}(M)$, and $Y\in\mathfrak{X}(N)$.
@@ -316,12 +316,29 @@ maps $c_i=\varphi_i^{-1}\colon\mathbb{R}\to M$ are integral curves of it. We hav
 
 % history
 
+In a work that was published from his papers in 1862 Jacobi shows for two differential expressions
+$A(f)=\sum_iA_i\,\partial f/\partial x_i$ and $B(f)=\sum_iB_i\,\partial f/\partial x_i$ that
+$A(B(f))-B(A(f))$ contains no second derivatives of $f$ and is again an expression of this form
+(§23 of {cite}`Jacobi1862`). He also states an identity for the brackets of three functions (§26,
+Theorem V of {cite}`Jacobi1862`). Lie and Engel regard expressions such as $A(f)$ as infinitesimal
+transformations. In their book of 1888 they introduce a symbol for the bracket $X(Yf)-Y(Xf)$ and
+verify the identity $[[X,Y],Z]+[[Y,Z],X]+[[Z,X],Y]=0$, which they call a special case of the
+identity of Jacobi (§26 of {cite}`LieEngel1888`).
+
+Picard proved in 1890 by successive approximations that a differential equation $y'=f(x,y)$ has a
+solution with a given initial value, if $f$ is continuous and satisfies a Lipschitz condition in
+$y$ (Chapter V, no. 1, pp. 197–200 of {cite}`Picard1890`). Lindelöf treated systems of equations
+in 1894 under the same conditions. He proved that there is at most one solution with given initial
+values, and he derived the existence from the method of Picard (nos. 1 and 2, pp. 118–122 of
+{cite}`Lindelof1894`).
+
 The proof of the local existence with a contraction of a space of curves and the statement on
 compact sets in {prf:ref}`thm-maximal-integral-curves`(4) are found in the textbook of Lang
 (Chapter IV, §§1–2 of {cite}`Lang1999`), for manifolds that are modelled on Banach spaces. The
 treatment of derivations, the Lie bracket, and related vector fields is that of Lee (Chapter 8 of
 {cite}`Lee2013`), whose Chapter 9 contains the smoothness of the flow, which is not proved on this
-page.
+page. The origins of the description of vector fields by derivations and of the notion of related
+vector fields were not traced.
 
 % formalisation-note
 

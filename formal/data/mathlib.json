@@ -2925,6 +2925,14 @@
    "start": 613,
    "kind": "def"
   },
+  "Bundle.Trivialization.contMDiffOn_section_baseSet_iff": {
+   "file": "Mathlib/Geometry/Manifold/VectorBundle/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorBundle.Basic",
+   "line": 600,
+   "end": 605,
+   "start": 598,
+   "kind": "theorem"
+  },
   "Bundle.Trivialization.continuousAt_of_comp_right": {
    "file": "Mathlib/Topology/FiberBundle/Trivialization.lean",
    "module": "Mathlib.Topology.FiberBundle.Trivialization",
@@ -9485,6 +9493,14 @@
    "start": 241,
    "kind": "theorem"
   },
+  "ChartedSpace.locallyConnectedSpace": {
+   "file": "Mathlib/Geometry/Manifold/ChartedSpace.lean",
+   "module": "Mathlib.Geometry.Manifold.ChartedSpace",
+   "line": 256,
+   "end": 265,
+   "start": 254,
+   "kind": "theorem"
+  },
   "ChartedSpace.locallyPathConnectedSpace": {
    "file": "Mathlib/Geometry/Manifold/ChartedSpace.lean",
    "module": "Mathlib.Geometry.Manifold.ChartedSpace",
@@ -12104,14 +12120,6 @@
    "start": 1057,
    "kind": "def"
   },
-  "ContDiff.comp_contMDiff": {
-   "file": "Mathlib/Geometry/Manifold/ContMDiff/NormedSpace.lean",
-   "module": "Mathlib.Geometry.Manifold.ContMDiff.NormedSpace",
-   "line": 96,
-   "end": 98,
-   "start": 96,
-   "kind": "theorem"
-  },
   "ContDiff.mlieBracket_vectorField": {
    "file": "Mathlib/Geometry/Manifold/VectorField/LieBracket.lean",
    "module": "Mathlib.Geometry.Manifold.VectorField.LieBracket",
@@ -12119,6 +12127,14 @@
    "end": 1002,
    "start": 996,
    "kind": "lemma"
+  },
+  "ContDiffAt.comp_contMDiffAt": {
+   "file": "Mathlib/Geometry/Manifold/ContMDiff/NormedSpace.lean",
+   "module": "Mathlib.Geometry.Manifold.ContMDiff.NormedSpace",
+   "line": 83,
+   "end": 85,
+   "start": 83,
+   "kind": "theorem"
   },
   "ContDiffAt.contDiffAt_implicitFunction": {
    "file": "Mathlib/Analysis/Calculus/ImplicitContDiff.lean",
@@ -12142,38 +12158,6 @@
    "line": 69,
    "end": 76,
    "start": 66,
-   "kind": "theorem"
-  },
-  "ContDiffBump": {
-   "file": "Mathlib/Analysis/Calculus/BumpFunction/Basic.lean",
-   "module": "Mathlib.Analysis.Calculus.BumpFunction.Basic",
-   "line": 70,
-   "end": 74,
-   "start": 60,
-   "kind": "structure"
-  },
-  "ContDiffBump.contDiff": {
-   "file": "Mathlib/Analysis/Calculus/BumpFunction/Basic.lean",
-   "module": "Mathlib.Analysis.Calculus.BumpFunction.Basic",
-   "line": 203,
-   "end": 204,
-   "start": 203,
-   "kind": "theorem"
-  },
-  "ContDiffBump.one_of_mem_closedBall": {
-   "file": "Mathlib/Analysis/Calculus/BumpFunction/Basic.lean",
-   "module": "Mathlib.Analysis.Calculus.BumpFunction.Basic",
-   "line": 137,
-   "end": 140,
-   "start": 137,
-   "kind": "theorem"
-  },
-  "ContDiffBump.support_eq": {
-   "file": "Mathlib/Analysis/Calculus/BumpFunction/Basic.lean",
-   "module": "Mathlib.Analysis.Calculus.BumpFunction.Basic",
-   "line": 151,
-   "end": 155,
-   "start": 151,
    "kind": "theorem"
   },
   "ContDiffOn": {
@@ -12248,6 +12232,14 @@
    "start": 631,
    "kind": "theorem"
   },
+  "ContMDiff.iff_comp_isImmersion": {
+   "file": "Mathlib/Geometry/Manifold/Immersion.lean",
+   "module": "Mathlib.Geometry.Manifold.Immersion",
+   "line": 995,
+   "end": 997,
+   "start": 993,
+   "kind": "lemma"
+  },
   "ContMDiff.inv₀": {
    "file": "Mathlib/Geometry/Manifold/Algebra/LieGroup.lean",
    "module": "Mathlib.Geometry.Manifold.Algebra.LieGroup",
@@ -12255,6 +12247,14 @@
    "end": 282,
    "start": 280,
    "kind": "theorem"
+  },
+  "ContMDiff.mpullback_vectorField": {
+   "file": "Mathlib/Geometry/Manifold/VectorField/Pullback.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorField.Pullback",
+   "line": 608,
+   "end": 612,
+   "start": 606,
+   "kind": "lemma"
   },
   "ContMDiff.prodMap": {
    "file": "Mathlib/Geometry/Manifold/ContMDiff/Constructions.lean",
@@ -43016,6 +43016,14 @@
    "start": 318,
    "kind": "theorem"
   },
+  "LinearEquiv.finrank_eq": {
+   "file": "Mathlib/LinearAlgebra/Dimension/Finrank.lean",
+   "module": "Mathlib.LinearAlgebra.Dimension.Finrank",
+   "line": 115,
+   "end": 117,
+   "start": 114,
+   "kind": "theorem"
+  },
   "LinearEquiv.skewProd": {
    "file": "Mathlib/LinearAlgebra/Prod.lean",
    "module": "Mathlib.LinearAlgebra.Prod",
@@ -67893,22 +67901,6 @@
    "start": 205,
    "kind": "theorem"
   },
-  "Real.smoothTransition.eq_one_iff_one_le": {
-   "file": "Mathlib/Analysis/SpecialFunctions/SmoothTransition.lean",
-   "module": "Mathlib.Analysis.SpecialFunctions.SmoothTransition",
-   "line": 200,
-   "end": 203,
-   "start": 200,
-   "kind": "theorem"
-  },
-  "Real.smoothTransition.zero_iff_nonpos": {
-   "file": "Mathlib/Analysis/SpecialFunctions/SmoothTransition.lean",
-   "module": "Mathlib.Analysis.SpecialFunctions.SmoothTransition",
-   "line": 166,
-   "end": 167,
-   "start": 165,
-   "kind": "theorem"
-  },
   "Real.strictConcaveOn_rpow": {
    "file": "Mathlib/Analysis/Convex/SpecificFunctions/Pow.lean",
    "module": "Mathlib.Analysis.Convex.SpecificFunctions.Pow",
@@ -70467,6 +70459,22 @@
    "end": 1118,
    "start": 1113,
    "kind": "lemma"
+  },
+  "Set.liftCover": {
+   "file": "Mathlib/Data/Set/UnionLift.lean",
+   "module": "Mathlib.Data.Set.UnionLift",
+   "line": 157,
+   "end": 160,
+   "start": 155,
+   "kind": "def"
+  },
+  "Set.liftCover_coe": {
+   "file": "Mathlib/Data/Set/UnionLift.lean",
+   "module": "Mathlib.Data.Set.UnionLift",
+   "line": 163,
+   "end": 164,
+   "start": 162,
+   "kind": "theorem"
   },
   "Set.mul": {
    "file": "Mathlib/Algebra/Group/Pointwise/Set/Basic.lean",
@@ -84765,6 +84773,22 @@
    "start": 165,
    "kind": "lemma"
   },
+  "VectorField.mpullback_add": {
+   "file": "Mathlib/Geometry/Manifold/VectorField/Pullback.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorField.Pullback",
+   "line": 184,
+   "end": 187,
+   "start": 184,
+   "kind": "lemma"
+  },
+  "VectorField.mpullback_const_smul": {
+   "file": "Mathlib/Geometry/Manifold/VectorField/Pullback.lean",
+   "module": "Mathlib.Geometry.Manifold.VectorField.Pullback",
+   "line": 166,
+   "end": 169,
+   "start": 166,
+   "kind": "lemma"
+  },
   "VectorField.mpullback_mlieBracket": {
    "file": "Mathlib/Geometry/Manifold/VectorField/LieBracket.lean",
    "module": "Mathlib.Geometry.Manifold.VectorField.LieBracket",
@@ -89357,6 +89381,14 @@
    "start": 426,
    "kind": "theorem"
   },
+  "contMDiffAt_subtype_iff": {
+   "file": "Mathlib/Geometry/Manifold/ContMDiff/Basic.lean",
+   "module": "Mathlib.Geometry.Manifold.ContMDiff.Basic",
+   "line": 363,
+   "end": 365,
+   "start": 363,
+   "kind": "theorem"
+  },
   "contMDiffOn_iff_contDiffOn": {
    "file": "Mathlib/Geometry/Manifold/ContMDiff/NormedSpace.lean",
    "module": "Mathlib.Geometry.Manifold.ContMDiff.NormedSpace",
@@ -91067,6 +91099,14 @@
    "end": 176,
    "start": 139,
    "kind": "lemma"
+  },
+  "exists_contDiff_support_eq_eq_one_iff": {
+   "file": "Mathlib/Geometry/Manifold/PartitionOfUnity.lean",
+   "module": "Mathlib.Geometry.Manifold.PartitionOfUnity",
+   "line": 791,
+   "end": 794,
+   "start": 789,
+   "kind": "theorem"
   },
   "exists_contMDiffMap_forall_mem_convex_of_local": {
    "file": "Mathlib/Geometry/Manifold/PartitionOfUnity.lean",
@@ -94144,6 +94184,14 @@
     ]
    ]
   },
+  "isCompact_range": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 970,
+   "end": 971,
+   "start": 969,
+   "kind": "theorem"
+  },
   "isCompact_univ_pi": {
    "file": "Mathlib/Topology/Compactness/Compact.lean",
    "module": "Mathlib.Topology.Compactness.Compact",
@@ -95017,6 +95065,14 @@
    "line": 124,
    "end": 125,
    "start": 124,
+   "kind": "theorem"
+  },
+  "isOpen_connectedComponent": {
+   "file": "Mathlib/Topology/Connected/LocallyConnected.lean",
+   "module": "Mathlib.Topology.Connected.LocallyConnected",
+   "line": 76,
+   "end": 79,
+   "start": 76,
    "kind": "theorem"
   },
   "isOpen_discrete": {

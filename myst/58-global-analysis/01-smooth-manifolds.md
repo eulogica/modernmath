@@ -95,7 +95,7 @@ Let $\mathcal{A}$ be an $n$-dimensional smooth atlas of a Hausdorff space $M$ wi
 
 So a smooth structure can be given by any smooth atlas, often by a few charts, and two atlases define the same smooth structure if and only if each chart of one is compatible with each chart of the other. After this definition a chart of a smooth manifold is always a chart in its smooth structure.
 
-The Hausdorff property and the countable base have nothing to do with the charts, and many statements on this and the following pages remain true without them. The next proposition shows what they give. They exclude spaces such as those in {prf:ref}`ex-smooth-manifolds`(2) and (3). These two conditions are also part of the definition of a topological manifold ({prf:ref}`def-topological-manifold`). So a smooth manifold of dimension $n$ is the same as a topological manifold of dimension $n$ together with a maximal $n$-dimensional smooth atlas
+The Hausdorff property and the countable base have nothing to do with the charts, and many statements on this and the following pages remain true without them. The next proposition shows what holds without them and what they add. They exclude spaces such as those in {prf:ref}`ex-smooth-manifolds`(2) and (3). These two conditions are also part of the definition of a topological manifold ({prf:ref}`def-topological-manifold`). So a smooth manifold of dimension $n$ is the same as a topological manifold of dimension $n$ together with a maximal $n$-dimensional smooth atlas
 ({prf:ref}`prop-smooth-manifold-topology`(4)).
 
 :::{prf:proposition} Topology of smooth manifolds
@@ -103,26 +103,26 @@ The Hausdorff property and the countable base have nothing to do with the charts
 
 Let $M$ be a topological space with an $n$-dimensional smooth atlas.
 
-1. The space $M$ is locally path-connected, and every point of $M$ has a compact neighbourhood. The connected components of $M$ are open and path-connected.
+1. The space $M$ is locally path-connected and locally compact. The connected components of $M$ are open and path-connected.
 1. The space $M$ has a countable base if and only if it is the union of the domains of countably many $n$-dimensional charts. In particular $M$ has a countable base if it is compact. If $M$ has a countable base, it has only countably many connected components.
-1. If $M$ is a Hausdorff space, it is locally compact.
+1. If $M$ is a Hausdorff space, it is regular.
 1. If $M$ is a smooth manifold, then it is $\sigma$-compact, paracompact, normal, and metrizable, and it is a topological manifold of dimension $n$.
 
 :::
 
 :::{prf:proof}
 (1) By {prf:ref}`prop-maximal-smooth-atlas`(4) the open subsets of $M$ that are homeomorphic to an open ball in $\mathbb{R}^n$ form a base of $M$. Balls are path-connected. So $M$ is locally path-connected by {prf:ref}`prop-locally-path-connected-criteria`, and the last claim is
-{prf:ref}`thm-locally-path-connected-components`(2). Let $p\in M$, and let $\varphi$ be a chart at $p$ with $\varphi(p)=0$ whose image is the ball $\{x:|x|<2\}$. The ball $\{x:|x|\le1\}$ is compact by {prf:ref}`thm-heine-borel`(3). Its inverse image under $\varphi$ is a neighbourhood of $p$, and it is compact by
-{prf:ref}`prop-compact-sets`(3).
+{prf:ref}`thm-locally-path-connected-components`(2). Now let $N$ be a neighbourhood of a point $p\in M$. By {prf:ref}`prop-maximal-smooth-atlas`(4) there is a chart $\varphi$ at $p$ with $\varphi(p)=0$ whose domain is contained in $N$ and whose image is the ball $\{x:|x|<2\}$. The ball $\{x:|x|\le1\}$ is compact: for $n\ge1$ this is
+{prf:ref}`thm-heine-borel`(3), and for $n=0$ the ball is a single point. Its inverse image under $\varphi$ is a neighbourhood of $p$ that is contained in $N$, and it is compact by {prf:ref}`prop-compact-sets`(3). So $M$ is locally compact.
 
 (2) Let $M$ have a countable base. By {prf:ref}`thm-second-countable-lindelof` countably many domains of charts cover $M$. The components of $M$ are disjoint, nonempty, and open by (1). Each of them contains a nonempty set of a countable base, so there are only countably many components.
 
 Conversely let $M$ be the union of the domains $U_k$ of charts $\varphi_k$ for $k$ in a countable set. The balls with rational centres and radii form a countable base of $\mathbb{R}^n$. So the subspace $\varphi_k(U_k)$ has a countable base ({prf:ref}`prop-second-countable`(3)), and so does $U_k$. Let $\mathcal{B}_k$ be a countable base of $U_k$. Since the
 sets $U_k$ are open and cover $M$, the union of the sets $\mathcal{B}_k$ is a countable base of $M$. If $M$ is compact, finitely many domains of charts cover $M$.
 
-(3) This follows from (1) and {prf:ref}`prop-locally-compact-r1`(2).
+(3) By (1) every point of $M$ has a compact neighbourhood, and a Hausdorff space with this property is regular by {prf:ref}`prop-locally-compact-r1`(2).
 
-(4) The space $M$ is locally compact by (3), and it is a Lindelöf space by {prf:ref}`thm-second-countable-lindelof`. So it is $\sigma$-compact by {prf:ref}`prop-locally-compact-lindelof` and paracompact by {prf:ref}`thm-locally-compact-paracompact`(2). By {prf:ref}`thm-paracompact-normal` it is normal, and by
+(4) The space $M$ is locally compact by (1), and it is a Lindelöf space by {prf:ref}`thm-second-countable-lindelof`. So it is $\sigma$-compact by {prf:ref}`prop-locally-compact-lindelof` and paracompact by {prf:ref}`thm-locally-compact-paracompact`(2). By {prf:ref}`thm-paracompact-normal` it is normal, and by
 {prf:ref}`thm-urysohn-metrization` it is metrizable. By {prf:ref}`prop-maximal-smooth-atlas`(4) every point has an open neighbourhood that is homeomorphic to the ball $\{x\in\mathbb{R}^n:|x|<1\}$. The map $x\mapsto x/(1-|x|)$ is a homeomorphism of this ball onto $\mathbb{R}^n$ with the inverse $y\mapsto y/(1+|y|)$. So $M$ is a topological
 manifold of dimension $n$.
 :::
@@ -289,15 +289,18 @@ Riemann introduced the notion of an $n$-fold extended manifold in his lecture of
 in 1868: the position of a point in such a manifold is determined by $n$ quantities (Part I of
 {cite}`Riemann1868`). Weyl defined two-dimensional manifolds in his book of 1913 on Riemann
 surfaces, by neighbourhoods that are mapped one-to-one onto the interior of a disc (§4 of
-{cite}`Weyl1913`). In the same book he introduced Riemann surfaces as surfaces on which it is
-given which functions are regular at a point (§7 of {cite}`Weyl1913`). In an address of 1937
-Whitney describes a differentiable manifold of any dimension as a space covered by regions with
-coordinate systems that are related by differentiable transformations with nonvanishing Jacobian
-(§1, pp. 785–786 of {cite}`Whitney1937`). The definition of the smooth structure as a maximal
-atlas on a Hausdorff space with a countable base is taken here from the textbook of Lee, and so
-are most statements of this page (Chapter 1 of {cite}`Lee2013`). Lang defines manifolds of class
-$C^p$ modelled on Banach spaces, in the first place as sets with charts and without a separation
-axiom (Chapter II, §1 of {cite}`Lang1999`).
+{cite}`Weyl1913`). In the same book he defines a Riemann surface as a surface for which it is
+given which functions are regular at a point, with conditions on these functions. He says that
+this view of the notion was first developed, in an intuitive form, by Klein in 1882, and that the
+most general notion is probably first found explicitly in a paper of Koebe of 1908 (§7, pp. 35–36
+of {cite}`Weyl1913`). In an address of 1937 Whitney describes a differentiable manifold of any
+dimension as a space covered by regions with coordinate systems that are related by differentiable
+transformations with nonvanishing Jacobian; differentiable means there continuously differentiable
+(§1, p. 785 of {cite}`Whitney1937`). The definition of the smooth structure as a maximal atlas on
+a Hausdorff space with a countable base is taken here from the textbook of Lee, and so are most
+statements of this page (Chapter 1 of {cite}`Lee2013`). Lang defines manifolds of class $C^p$
+modelled on Banach spaces, in the first place as sets with charts and without a separation axiom
+(Chapter II, §1 of {cite}`Lang1999`).
 
 % formalisation-note
 

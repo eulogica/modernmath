@@ -70,7 +70,8 @@ smooth by (2) with $\mathcal{B}=\{T\}$. The converse follows from (1). Now let $
 and only if $g$ is of class $C^\infty$. The restriction of a linear bijection $E\to\mathbb{R}^k$ to an open subset $W'$ of $E$ is a chart of $W'$, so the same is true for maps $W\to W'$.
 :::
 
-A map can have smooth coordinate expressions without being continuous, if the sets on which these are defined are not open. This is why (2) contains the hypothesis that $f$ is continuous.
+The hypothesis in (2) that $f$ is continuous cannot be omitted. Let $f\colon\mathbb{R}\to\mathbb{R}$ be the function with $f(t)=0$ for $t\le0$ and $f(t)=1$ for $t>0$, and let $\mathcal{B}$ consist of the identities of the open intervals $V$ that do not contain both $0$ and $1$. These are charts whose domains cover $\mathbb{R}$, and for each of them $f$ is constant
+on the set $f^{-1}(V)$. But this set need not be open, and $f$ is not continuous.
 
 :::{prf:proposition} Composites, restrictions, gluing, and products
 :label: prop-smooth-maps-operations
@@ -249,6 +250,6 @@ Freedman proved in 1984 that the same is true for $\mathbb{R}^4$ (p. 40 of {cite
 
 % formalisation-note
 
-In Mathlib the smooth maps between manifolds are the maps with the property `ContMDiff`, in the folder `Mathlib/Geometry/Manifold/ContMDiff` by Sébastien Gouëzel and Floris van Doorn. It includes maps of class $C^k$ and analytic maps between manifolds with corners, and the definition contains the continuity of the map. Diffeomorphisms are treated in
-`Diffeomorph.lean` by Nicolò Cavalleri and Yury Kudryashov and local diffeomorphisms in `LocalDiffeomorph.lean` by Michael Rothgang. Two further results are formalised in Tau Ceti by the Tau Ceti contributors, in the folder `TauCeti/Geometry/Manifold`: the smoothness of composites with a local diffeomorphism as in
-{prf:ref}`prop-local-diffeomorphisms`(3) and (4), in `LocalDiffeomorph/Composition.lean`, and the projection of a sphere onto the real projective space as a local diffeomorphism, in `Projectivization/RealSphereCover.lean`.
+In Mathlib the smooth maps between manifolds are the maps with the property `ContMDiff`, which is defined in `Mathlib/Geometry/Manifold/ContMDiff/Defs.lean` by Sébastien Gouëzel and Floris van Doorn. It includes maps of class $C^k$ and analytic maps between manifolds with corners, and the definition contains the continuity of the map. Diffeomorphisms are treated in
+`Diffeomorph.lean` by Nicolò Cavalleri and Yury Kudryashov and local diffeomorphisms in `LocalDiffeomorph.lean` by Michael Rothgang. Two further results are formalised in Tau Ceti, in the folder `TauCeti/Geometry/Manifold`: the smoothness of composites with a local diffeomorphism as in
+{prf:ref}`prop-local-diffeomorphisms`(3) and (4), in `LocalDiffeomorph/Composition.lean` by the Tau Ceti contributors, and the projection of a sphere onto the real projective space as a local diffeomorphism, in `Projectivization/RealSphereCover.lean` by Axel Delaval, Zhiyuan Zhang, and Leheng Chen.

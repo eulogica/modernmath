@@ -66,7 +66,8 @@ smooth by (2) with $\mathcal{B}=\{T\}$. The converse follows from (1). Now let $
 and only if $g$ is of class $C^\infty$. The restriction of a linear bijection $E\to\mathbb{R}^k$ to an open subset $W'$ of $E$ is a chart of $W'$, so the same is true for maps $W\to W'$.
 \end{proof}
 
-A map can have smooth coordinate expressions without being continuous, if the sets on which these are defined are not open. This is why (2) contains the hypothesis that $f$ is continuous.
+The hypothesis in (2) that $f$ is continuous cannot be omitted. Let $f\colon\mathbb{R}\to\mathbb{R}$ be the function with $f(t)=0$ for $t\le0$ and $f(t)=1$ for $t>0$, and let $\mathcal{B}$ consist of the identities of the open intervals $V$ that do not contain both $0$ and $1$. These are charts whose domains cover $\mathbb{R}$, and for each of them $f$ is constant
+on the set $f^{-1}(V)$. But this set need not be open, and $f$ is not continuous.
 
 \begin{proposition}[Composites, restrictions, gluing, and products]\label{prop:smooth-maps-operations}
 \uses{def:smooth-map-manifolds, prop:smooth-manifold-constructions}
@@ -106,7 +107,7 @@ is smooth by Proposition~\ref{prop:ck-maps}(3). So $(f,g)$ is smooth at $p$. The
 
 \begin{proposition}[Smooth functions]\label{prop:smooth-functions-algebra}
 \uses{def:smooth-map-manifolds, prop:smooth-manifold-constructions}
-\origin{\cite[p.~33, Exercise~2.1]{Lee2013}; see also \cite[Problem~2-10]{Lee2013}}
+\origin{\cite[p.~33, Exercise~2.1]{Lee2013}; compare \cite[Problem~2-10(b)]{Lee2013}}
 Let $M$ be a smooth manifold and $E$ a finite-dimensional real vector space.
 \begin{enumerate}
 \item Let $f_1,\dots,f_k\in C^\infty(M)$, let $O\subseteq\mathbb{R}^k$ be an open set with $(f_1(p),\dots,f_k(p))\in O$ for all $p\in M$, and let $F\colon O\to E$ be a smooth map. Then $p\mapsto F(f_1(p),\dots,f_k(p))$ belongs to $C^\infty(M,E)$.
@@ -128,7 +129,7 @@ coordinate expressions of $f$ are smooth, and $f$ is smooth by Proposition~\ref{
 
 \begin{proposition}[Smooth maps to spheres and projective spaces]\label{prop:smooth-maps-sphere}
 \uses{def:smooth-map-manifolds, prop:sphere-smooth-structure, prop:projective-space-smooth-structure}
-\origin{\cite[Example~2.13]{Lee2013}}
+\origin{\cite[Example~2.13, Theorem~5.27, and Corollary~5.30]{Lee2013}}
 Let $n\ge0$, let $E$ be a real inner product space of dimension $n+1$, and let $S=\{x\in E:|x|=1\}$, with the smooth structure of Proposition~\ref{prop:sphere-smooth-structure}.
 \begin{enumerate}
 \item The inclusion $\iota\colon S\to E$ is smooth. A map $f$ of a smooth manifold $M$ to $S$ is smooth if and only if $\iota\circ f\colon M\to E$ is smooth.
@@ -165,7 +166,7 @@ A map $f\colon M\to N$ is a \emph{local diffeomorphism} if every point of $M$ ha
 
 \begin{proposition}[Charts are diffeomorphisms; transport of structure]\label{prop:diffeomorphisms-charts}
 \uses{def:diffeomorphism-manifolds, def:smooth-manifold, def:smooth-atlas, def:homeomorphism, prop:smooth-manifold-constructions}
-\origin{\cite[Example~2.14(b) and Proposition~2.15]{Lee2013}}
+\origin{\cite[Example~2.14(b), Proposition~2.15, and p.~99]{Lee2013}}
 \begin{enumerate}
 \item Diffeomorphisms are homeomorphisms. Identities, inverses, and composites of diffeomorphisms are diffeomorphisms, and so is $f\times g$ for diffeomorphisms $f$ and $g$. If $f\colon M\to N$ is a diffeomorphism and $W\subseteq M$ is open, then $f|_W\colon W\to f(W)$ is a diffeomorphism.
 \item Let $M$ be a smooth manifold of dimension $n$. The charts of $M$ are the diffeomorphisms of open subsets of $M$ onto open subsets of $\mathbb{R}^n$.
@@ -237,6 +238,6 @@ and Donaldson and Freedman proved in 1984 that the same is true for $\mathbb{R}^
 
 % formalisation-note
 
-In Mathlib the smooth maps between manifolds are the maps with the property \texttt{ContMDiff}, in the folder \nolinkurl{Mathlib/Geometry/Manifold/ContMDiff} by Sébastien Gouëzel and Floris van Doorn. It includes maps of class $C^k$ and analytic maps between manifolds with corners, and the definition contains the continuity of the map. Diffeomorphisms are treated in
-\texttt{Diffeomorph.lean} by Nicolò Cavalleri and Yury Kudryashov and local diffeomorphisms in \texttt{LocalDiffeomorph.lean} by Michael Rothgang. Two further results are formalised in Tau Ceti by the Tau Ceti contributors, in the folder \nolinkurl{TauCeti/Geometry/Manifold}: the smoothness of composites with a local diffeomorphism as in
-Proposition~\ref{prop:local-diffeomorphisms}(3) and~(4), in \nolinkurl{LocalDiffeomorph/Composition.lean}, and the projection of a sphere onto the real projective space as a local diffeomorphism, in \nolinkurl{Projectivization/RealSphereCover.lean}.
+In Mathlib the smooth maps between manifolds are the maps with the property \texttt{ContMDiff}, which is defined in \nolinkurl{Mathlib/Geometry/Manifold/ContMDiff/Defs.lean} by Sébastien Gouëzel and Floris van Doorn. It includes maps of class $C^k$ and analytic maps between manifolds with corners, and the definition contains the continuity of the map. Diffeomorphisms are treated in
+\texttt{Diffeomorph.lean} by Nicolò Cavalleri and Yury Kudryashov and local diffeomorphisms in \texttt{LocalDiffeomorph.lean} by Michael Rothgang. Two further results are formalised in Tau Ceti, in the folder \nolinkurl{TauCeti/Geometry/Manifold}: the smoothness of composites with a local diffeomorphism as in
+Proposition~\ref{prop:local-diffeomorphisms}(3) and~(4), in \nolinkurl{LocalDiffeomorph/Composition.lean} by the Tau Ceti contributors, and the projection of a sphere onto the real projective space as a local diffeomorphism, in \nolinkurl{Projectivization/RealSphereCover.lean} by Axel Delaval, Zhiyuan Zhang, and Leheng Chen.

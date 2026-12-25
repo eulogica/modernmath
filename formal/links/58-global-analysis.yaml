@@ -15,15 +15,25 @@ def:smooth-atlas:
     checked: 2026-12-25
 
 prop:maximal-smooth-atlas:
-  - decl: [IsManifold.maximalAtlas, IsManifold.subset_maximalAtlas, IsManifold.compatible_of_mem_maximalAtlas, restr_mem_maximalAtlas]
+  - decl: [IsManifold.maximalAtlas, IsManifold.subset_maximalAtlas, IsManifold.compatible_of_mem_maximalAtlas, restr_mem_maximalAtlas, IsManifold.mem_maximalAtlas_iff_contMDiffOn]
     match: partial
     note: >-
-      The set of all charts compatible with the atlas is defined, it contains the
-      atlas, and its charts are compatible with each other. This is the first half
-      of (1). The last theorem is the first half of (3), for a general structure
-      groupoid that is closed under restriction. That every larger atlas is contained
-      in the maximal atlas, the criterion (2), and the charts onto balls in (4) are
-      not stated in these declarations.
+      The set of all charts compatible with the atlas is defined, it contains the atlas,
+      and its charts are compatible with each other. This is the first half of the first
+      sentence of (1). The fourth declaration is the first half of (3), for a general
+      structure groupoid that is closed under restriction. By the last one a local
+      homeomorphism belongs to the maximal atlas if and only if it and its inverse are
+      C^n, which gives the second half of (3). That every larger atlas is contained in
+      the maximal atlas, the uniqueness in (1), the criterion (2), and the charts onto
+      balls in (4) are not stated in these declarations.
+    checked: 2026-12-25
+  - decl: OpenPartialHomeomorph.exists_mem_maximalAtlas_apply_eq_zero
+    source: tauceti
+    match: partial
+    note: >-
+      Part (4) without the ball as the image, for manifolds modelled on a normed space:
+      every neighbourhood of a point x contains the domain of a chart of the maximal
+      atlas that takes x to 0.
     checked: 2026-12-25
 
 def:smooth-manifold:
@@ -41,17 +51,20 @@ def:smooth-manifold:
     checked: 2026-12-25
 
 prop:smooth-manifold-topology:
-  - decl: [ChartedSpace.locallyPathConnectedSpace, ChartedSpace.secondCountable_of_countable_cover, ChartedSpace.secondCountable_of_sigmaCompact, ChartedSpace.locallyCompactSpace, Manifold.metrizableSpace]
+  - decl: [ChartedSpace.locallyPathConnectedSpace, ChartedSpace.locallyCompactSpace, isOpen_connectedComponent, pathComponent_eq_connectedComponent, ChartedSpace.secondCountable_of_countable_cover, ChartedSpace.secondCountable_of_sigmaCompact, TopologicalSpace.isOpen_iUnion_countable, Set.PairwiseDisjoint.countable_of_isOpen, sigmaCompactSpace_of_locallyCompact_secondCountable, paracompact_of_locallyCompact_sigmaCompact, Manifold.metrizableSpace]
     match: partial
     note: >-
       For a charted space with a model space that has the property in question. The
-      first is part of (1). The second and the third give a countable base from
-      countably many chart domains or from σ-compactness, which contains the case of a
-      compact space in (2). Lean's LocallyCompactSpace asks for arbitrarily small
-      compact neighbourhoods, and it does not need the Hausdorff property. The last is
-      the metrizability in (4), for a σ-compact Hausdorff manifold of finite dimension.
-      The converse in (2) and the number of the components are not stated for charted
-      spaces.
+      first four belong to (1): the space is locally path-connected and locally compact,
+      and in such a space the components are open and equal to the path components. The
+      next two give a countable base if the domains of countably many of the preferred
+      charts cover the space, or if it is σ-compact, which contains the case of a
+      compact space in (2). The converse and the countable number of the components are
+      not stated for charted spaces; they follow from the two theorems on families of
+      open sets. The last three belong to (4): a locally compact space with a countable
+      base is σ-compact, a Hausdorff space of this kind is paracompact, and a σ-compact
+      Hausdorff manifold of finite dimension is metrizable. That a locally compact
+      Hausdorff space is regular, as in (3), is an instance without a name.
     checked: 2026-12-25
 
 thm:smooth-structure-from-charts:
@@ -67,7 +80,7 @@ thm:smooth-structure-from-charts:
     checked: 2026-12-25
 
 prop:smooth-manifold-constructions:
-  - decl: [TopologicalSpace.Opens.instChartedSpace, prodChartedSpace, IsManifold.prod, ChartedSpace.sum, IsManifold.disjointUnion, chartedSpaceSelf, instIsManifoldModelSpace]
+  - decl: [TopologicalSpace.Opens.instChartedSpace, prodChartedSpace, IsManifold.prod, ChartedSpace.sum, IsManifold.disjointUnion, chartedSpaceSelf, instIsManifoldModelSpace, IsManifold.mem_maximalAtlas_iff_contMDiffOn]
     match: partial
     note: >-
       The atlases on open subsets, on products, on the sum of two manifolds, and on the
@@ -75,8 +88,9 @@ prop:smooth-manifold-constructions:
       manifolds; for open subsets this is an instance without a name. The Hausdorff
       property and the countable base are separate instances for the topology. For a
       vector space the atlas in Lean consists of the identity only, so ℝⁿ is replaced by
-      the space itself as the model. The sum of an arbitrary family was not found in
-      Mathlib at this commit.
+      the space itself as the model. The last declaration, for the model space,
+      describes its charts as in (4). That the restricted atlas in (1) is maximal is not
+      stated. The sum of an arbitrary family was not found in Mathlib at this commit.
     checked: 2026-12-25
   - decl: [ChartedSpace.sigma, IsManifold.sigma]
     source: tauceti
@@ -97,7 +111,17 @@ prop:sphere-smooth-structure:
       the first declaration contains (1). Mathlib projects onto the tangent plane at the
       opposite point, so its map is 2σ_v in the notation of the page, and the inverse is
       w ↦ (4w + (‖w‖² − 4)v)/(‖w‖² + 4). The formula in (3) and the atlas with two charts
-      are not stated.
+      are not stated in these declarations.
+    checked: 2026-12-25
+  - decl: [TauCeti.coe_stereographic_symm_apply, TauCeti.stereographic'_mem_maximalAtlas, TauCeti.compl_singleton_sup_compl_singleton_neg_eq_top]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the formula for the inverse in (1), in the normalisation of Mathlib.
+      The other two belong to (3): each stereographic projection is a chart of the
+      smooth structure, and the domains of the projections from v and −v cover the
+      sphere, so that these two charts define the structure. The formula u/|u|² is not
+      in these declarations.
     checked: 2026-12-25
 
 prop:projective-space-smooth-structure:
@@ -109,16 +133,19 @@ prop:projective-space-smooth-structure:
       quotient map. The continuity in (2) is part of this. A smooth structure on the
       projective space was not found in Mathlib at this commit.
     checked: 2026-12-25
-  - decl: [Projectivization.instChartedSpace, Projectivization.instIsManifold, Projectivization.instT2Space, Projectivization.instSecondCountableTopology, Projectivization.instCompactSpace, Projectivization.exists_norm_eq_one_mk_eq]
+  - decl: [Projectivization.instChartedSpace, Projectivization.instIsManifold, Projectivization.instT2Space, Projectivization.instSecondCountableTopology, Projectivization.instCompactSpace, Projectivization.exists_norm_eq_one_mk_eq, TauCeti.RealProjectiveSpace.isQuotientCoveringMap_sphereProjectivizationCover, TauCeti.RealProjectiveSpace.sphereProjectivizationCover_apply]
     source: tauceti
     match: partial
     note: >-
-      For E = Kⁿ⁺¹ over a nontrivially normed field K, the n + 1 charts that belong to the
-      coordinate functionals make the projective space an analytic manifold. The page
-      takes the charts of all linear functionals on any real vector space. The space is a
-      Hausdorff space with a countable base, and it is compact over ℝ and ℂ. The last
-      declaration says that every line contains a unit vector, so that the sphere maps
-      onto the projective space.
+      For E = Kⁿ⁺¹ over a nontrivially normed field K, the n + 1 charts that belong to
+      the coordinate functionals make the projective space an analytic manifold. The
+      space is a Hausdorff space with a countable base, and it is compact over ℝ and ℂ.
+      The sixth declaration says that every line contains a unit vector. The last two
+      are the quotient map in (2) for the unit sphere of ℝⁿ⁺¹: the map that takes x to
+      its line is a covering map and the quotient map for the action of the group {1,
+      −1}. The charts of general linear functionals and the formula for their transition
+      maps in (1), the uniqueness in (1), and the spheres of other inner products are
+      not in these declarations.
     checked: 2026-12-25
 
 ex:smooth-manifolds:
@@ -130,6 +157,16 @@ ex:smooth-manifolds:
       algebra, in particular the invertible continuous linear maps of a Banach space,
       form a manifold by an instance without a name, whose only chart is the inclusion,
       and the inclusion is smooth. The other examples are not in these declarations.
+    checked: 2026-12-25
+  - decl: [TauCeti.doubleGlueData, TauCeti.t2Space_doubleGlueData_iff, TauCeti.isCompatible_doubleGlueData, TopCat.GlueData.IsCompatible.isManifold]
+    source: tauceti
+    match: partial
+    note: >-
+      Two copies of a space X glued along an open subset U by the identity. The result
+      is a Hausdorff space if and only if X is one and U is closed, and it is a C^n
+      manifold if X is one, where neither the Hausdorff property nor a countable base is
+      part of the definition. For X = ℝ and U = ℝ∖{0} this is the line with two origins
+      in (3).
     checked: 2026-12-25
 
 def:smooth-map-manifolds:
@@ -157,25 +194,27 @@ prop:smooth-map-charts:
     checked: 2026-12-25
 
 prop:smooth-maps-operations:
-  - decl: [contMDiff_id, contMDiff_const, ContMDiff.comp, contMDiff_subtypeVal, ContMDiff.subtypeVal_comp_iff, contMDiff_of_contMDiffOn_iUnion_of_isOpen, contMDiff_fst, contMDiff_snd, contMDiff_prod_iff, ContMDiff.prodMap]
-    match: partial
+  - decl: [contMDiff_id, contMDiff_const, ContMDiff.comp, contMDiff_subtypeVal, ContMDiff.subtypeVal_comp_iff, contMDiffAt_subtype_iff, contMDiff_of_contMDiffOn_iUnion_of_isOpen, Set.liftCover, Set.liftCover_coe, contMDiff_fst, contMDiff_snd, contMDiff_prod_iff, ContMDiff.prodMap]
+    match: general
     note: >-
-      For manifolds with corners over a nontrivially normed field. They contain (1), (2),
-      (4), and the first sentence of (3), that smoothness can be tested on the sets of an
-      open cover. That compatible smooth maps on the sets of a cover have a common
-      extension is not stated in these declarations.
+      For manifolds with corners over a nontrivially normed field. For (3), the sixth
+      and the seventh declaration say that smoothness can be tested on the sets of an
+      open cover, where a map on an open subset is smooth at a point if and only if it
+      is smooth there as a map on M. The common extension of maps that agree on the
+      intersections is Set.liftCover, and Set.liftCover_coe says that it extends them.
+      It is unique because the sets cover M.
     checked: 2026-12-25
 
 prop:smooth-functions-algebra:
-  - decl: [ContDiff.comp_contMDiff, ContMDiffMap.commRing, ContMDiffMap.algebra, ContMDiffMap.module', ContMDiff.inv₀]
+  - decl: [ContDiffAt.comp_contMDiffAt, ContMDiffMap.commRing, ContMDiffMap.algebra, ContMDiffMap.module', ContMDiff.inv₀]
     match: partial
     note: >-
-      The first is (1) for a function F that is smooth on the whole normed space. The
-      others are (2): the C^n functions with values in a commutative ring with smooth
-      operations form a commutative ring, those with values in a normed algebra form an
-      algebra, those with values in a normed space form a module over the scalar C^n
-      functions, and the inverse of a function without zeros is C^n. The criterion (3)
-      was not found in Mathlib at this commit.
+      The first is (1) at each point: F only has to be of class C^n at the point in
+      question. The others are (2): the C^n functions with values in a commutative ring
+      with smooth operations form a commutative ring, those with values in a normed
+      algebra form an algebra, those with values in a normed space form a module over
+      the scalar C^n functions, and the inverse of a function without zeros is C^n. The
+      criterion (3) was not found in the two libraries.
     checked: 2026-12-25
 
 prop:smooth-maps-sphere:
@@ -213,6 +252,18 @@ prop:diffeomorphisms-charts:
       and only if it and its inverse are C^n on their domains. The last carries an atlas
       along a homeomorphism, as in (3); that the result is a manifold, and the uniqueness,
       are not stated there.
+    checked: 2026-12-25
+  - decl: [Diffeomorph.subtype, OpenPartialHomeomorph.toDiffeomorphSourceTarget, Homeomorph.pullbackChartedSpace, Homeomorph.pullback_isManifold, Homeomorph.pullbackDiffeomorph, Diffeomorph.trans_mem_maximalAtlas_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the restriction in (1). The second is a chart of the maximal atlas as
+      a diffeomorphism of its domain onto its image, as in (2). The next three are the
+      existence in (3): the atlas carried along a homeomorphism to a C^n manifold is a
+      C^n atlas, and the homeomorphism becomes a diffeomorphism. By the last one a map φ
+      belongs to the maximal atlas of N if and only if φ ∘ f belongs to that of M, for a
+      diffeomorphism f, which gives the uniqueness in (3). With the declarations of
+      Mathlib they give all parts.
     checked: 2026-12-25
 
 prop:local-diffeomorphisms:
@@ -271,6 +322,15 @@ prop:tangent-space-coordinates:
       is the reason for (1) and (3). In Lean the linear bijection in (1) is the identity of
       E for the chosen chart. The basis in (2) is not stated.
     checked: 2026-12-25
+  - decl: [TauCeti.finrank_tangentSpace, TauCeti.Manifold.mfderiv_extChartAt_localFrame_trivializationAt]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the dimension in (1). The second belongs to (2): the vectors of the
+      coordinate frame of a preferred chart are taken to the vectors of a given basis of
+      the model space by the derivative of this chart. The formula in (2) for two charts
+      is not in these declarations.
+    checked: 2026-12-25
 
 def:derivative-smooth-map:
   - decl: [HasMFDerivAt, mfderiv]
@@ -303,6 +363,16 @@ prop:tangent-space-identifications:
       page are equalities of types in Lean, because tangent spaces are the model vector
       space.
     checked: 2026-12-25
+  - decl: [TauCeti.Manifold.tangentSpaceOpenEquiv, TauCeti.Manifold.mfderiv_comp_subtype_val_apply, TauCeti.Manifold.tangentSpaceProdEquiv]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two are (1): the derivative of the inclusion of an open subset as a
+      linear isomorphism, and the derivative of a restriction. The last one is the
+      isomorphism in (3) between the tangent space of a product and the product of the
+      tangent spaces. That the derivative of a chart takes a vector to its coordinates,
+      as in (2), is not in these declarations.
+    checked: 2026-12-25
 
 prop:velocity-curves:
   - decl: mfderiv_comp_apply
@@ -311,14 +381,16 @@ prop:velocity-curves:
       The chain rule at a vector. For f ∘ c and the vector 1 it is the second statement of
       (1). A name for the velocity was not found in Mathlib at this commit.
     checked: 2026-12-25
-  - decl: [TauCeti.Manifold.curveVelocity, TauCeti.Manifold.curveVelocity_map, TauCeti.Manifold.exists_contMDiffAt_curveVelocity_eq]
+  - decl: [TauCeti.Manifold.curveVelocity, TauCeti.Manifold.hasDerivAt_extChartAt_comp_curve, TauCeti.Manifold.curveVelocity_map, TauCeti.Manifold.exists_contMDiffAt_curveVelocity_eq]
     source: tauceti
     match: partial
     note: >-
-      The velocity of a curve, its image under the derivative of a map, and the first
-      sentence of (2): every tangent vector at an interior point is the velocity of a curve
-      that is of class C^n at the given parameter. The criterion (3) is not in these
-      declarations.
+      The velocity of a curve; its coordinate vector in the preferred chart at the
+      point, which is the first formula of (1); its image under the derivative of a map,
+      which is the second one; and, for (2), a curve through an interior point with a
+      given velocity. This curve is of class C^n at the given parameter. For n = ∞ this
+      does not give an interval on which the curve is smooth, as the page states. The
+      criterion (3) is not in these declarations.
     checked: 2026-12-25
 
 def:germ-derivation-manifold:
@@ -335,28 +407,32 @@ def:germ-derivation-manifold:
     checked: 2026-12-25
 
 lem:hadamard:
-  - decl: [hadamardFactor, ContDiff.sub_eq_hadamardFactor_apply, ContDiff.contDiff_hadamardFactor, hadamardFactor_self]
+  - decl: [hadamardFactor, ContDiff.sub_eq_hadamardFactor_apply, ContDiff.contDiff_hadamardFactor, hadamardFactor_self, TauCeti.hadamardFactor_sub_on, TauCeti.continuousOn_hadamardFactor_on]
     source: tauceti
     match: partial
     note: >-
-      For a smooth map f from a real normed space to a Banach space, defined on the whole
-      space. The factor is a smooth map with values in the linear maps, its value at the base
-      point is the derivative, and f(y) − f(x) is its value at y applied to y − x. For
-      functions on ℝⁿ its components are the functions g_i of the page. The page takes a
-      convex open subset. The lemma was not found in Mathlib at this commit.
+      The first four are for a smooth map f from a real normed space to a Banach space,
+      defined on the whole space. The factor is a smooth map with values in the linear
+      maps, its value at the base point is the derivative, and f(y) − f(x) is its value
+      at y applied to y − x. For functions on ℝⁿ its components are the functions g_i of
+      the page. The page takes a convex open subset. The last two are the formula and
+      the continuity of the factor for a C¹ map on such a set; the smoothness of the
+      factor there is not in these declarations. The lemma was not found in Mathlib at
+      this commit.
     checked: 2026-12-25
 
 thm:tangent-vectors-derivations:
-  - decl: [tangentToPointDerivation, pointDerivationEquivTangentSpace, tangentToPointDerivation_mfderiv]
+  - decl: [tangentToPointDerivation, pointDerivationEquivTangentSpace, tangentToPointDerivation_mfderiv, PointDerivation.congr_of_eventuallyEq]
     source: tauceti
     match: partial
     note: >-
       The derivation that belongs to a tangent vector, the linear isomorphism with the
-      derivations at an interior point of a Hausdorff manifold of finite dimension, and the
-      behaviour under a smooth map as in (3). The derivations are those of the algebra of
-      the smooth functions on the whole manifold, while the page takes germs, for which the
-      Hausdorff property is not needed. The isomorphism was not found in Mathlib at this
-      commit.
+      derivations at an interior point of a Hausdorff manifold of finite dimension, and
+      the behaviour under a smooth map as in (3). The derivations are those of the
+      algebra of the smooth functions on the whole manifold, while the page takes germs,
+      for which the Hausdorff property is not needed. By the last declaration such a
+      derivation depends only on the germ of the function if the manifold is a Hausdorff
+      space. The isomorphism was not found in Mathlib at this commit.
     checked: 2026-12-25
 
 thm:inverse-function-manifolds:
@@ -379,12 +455,20 @@ thm:inverse-function-manifolds:
     checked: 2026-12-25
 
 cor:dimension-invariance-smooth:
-  - decl: IsLocalDiffeomorph.mfderivToContinuousLinearEquiv
-    match: partial
+  - decl: [IsLocalDiffeomorph.mfderivToContinuousLinearEquiv, LinearEquiv.finrank_eq]
+    match: general
     note: >-
-      The derivative of a local diffeomorphism as a linear isomorphism of the tangent
-      spaces, which are the model spaces in Lean. The equality of the dimensions is not
-      stated; it follows from this by taking dimensions.
+      The derivative of a local diffeomorphism of class C^n with n ≠ 0, at a point of M,
+      is a linear isomorphism of the tangent spaces, which are the model spaces in Lean,
+      and isomorphic spaces have the same dimension.
+    checked: 2026-12-25
+  - decl: IsLocalDiffeomorphAt.finrank_eq
+    source: tauceti
+    match: general
+    note: >-
+      The equality of the dimensions of the model spaces, for a map that is a local
+      diffeomorphism of class C^n with n ≠ 0 at one point, over any nontrivially normed
+      field.
     checked: 2026-12-25
   - decl: Homeomorph.finrank_eq_of_chartedSpace
     source: tauceti
@@ -396,14 +480,21 @@ cor:dimension-invariance-smooth:
     checked: 2026-12-25
 
 prop:derivative-zero-manifolds:
+  - decl: [mfderiv_const, Filter.EventuallyEq.mfderiv_eq, IsLocallyConstant.apply_eq_of_isPreconnected, ChartedSpace.locallyConnectedSpace, isOpen_connectedComponent]
+    match: partial
+    note: >-
+      The first two give the step from (b) to (a). A locally constant map is constant on
+      connected sets, and the components of a charted space whose model is locally
+      connected are open; this is the equivalence of (b) and (c). With the link to Tau
+      Ceti they give all parts.
+    checked: 2026-12-25
   - decl: [MDifferentiable.isLocallyConstant_of_mfderiv_eq_zero, MDifferentiable.apply_eq_of_mfderiv_eq_zero]
     source: tauceti
     match: partial
     note: >-
       The step from (a) to (b), and the statement that a map with derivative zero on a
-      connected manifold is constant, for differentiable maps between real manifolds with
-      corners. The converse follows from mfderiv_const and Filter.EventuallyEq.mfderiv_eq in
-      Mathlib. The equivalence with (c) is not stated.
+      connected manifold is constant, for differentiable maps between real manifolds
+      with corners. This step was not found in Mathlib at this commit.
     checked: 2026-12-25
 
 thm:tangent-bundle-manifold:
@@ -416,6 +507,16 @@ thm:tangent-bundle-manifold:
       uniqueness of the smooth structure in (1), the Hausdorff property and the countable
       base of TM, and the smoothness of the multiplication by scalars in (3) are not in
       these declarations.
+    checked: 2026-12-25
+  - decl: [TauCeti.FiberBundle.t2Space_totalSpace, TauCeti.FiberBundle.secondCountableTopology_totalSpace, ContMDiff.smul_totalSpace, TauCeti.Manifold.tangentMap_subtype_val, TauCeti.Manifold.contMDiffAt_tangentBundle_opens_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The total space of a fibre bundle is a Hausdorff space, or has a countable base,
+      if the base and the fibre have this property. The third is the smoothness of the
+      multiplication by scalars in (3), and the last two compare the tangent bundle of
+      an open subset with that of M, for the last statement of (3). The uniqueness in
+      (1) was not found in the two libraries.
     checked: 2026-12-25
 
 prop:tangent-map-smooth:
@@ -434,26 +535,29 @@ prop:tangent-bundle-sphere:
       Part (1): the derivative of the inclusion of the unit sphere at v is injective, and
       its image is the orthogonal complement of the line of v.
     checked: 2026-12-25
-  - decl: [TauCeti.sphereTangentEquiv, TauCeti.contMDiff_coe_sphereTangentEquiv, TauCeti.circleRotationField, TauCeti.mfderiv_coe_circleRotationField, TauCeti.eq_inner_circleRotationField_smul]
+  - decl: [TauCeti.sphereTangentEquiv, TauCeti.contMDiff_coe_sphereTangentEquiv, TauCeti.circleRotationField, TauCeti.mfderiv_coe_circleRotationField, TauCeti.eq_inner_circleRotationField_smul, TauCeti.nonempty_sphere_tangentBundle_diffeomorph]
     source: tauceti
     match: partial
     note: >-
-      The first two belong to (2): the isomorphism of each tangent space with the orthogonal
-      complement, and the smoothness of the map (x, v) ↦ dι_x v on the tangent bundle. The
-      others belong to (3): the vector field with the value iz in ℂ, and every tangent vector
-      of the circle as a multiple of its value. The isomorphism of vector bundles in (2) and
-      the diffeomorphism in (3) are not stated in this form.
+      The first two belong to (2): the isomorphism of each tangent space with the
+      orthogonal complement, and the smoothness of the map (x, v) ↦ dι_x v on the
+      tangent bundle. The others belong to (3): the vector field with the value iz in ℂ,
+      every tangent vector of the circle as a multiple of its value, and the existence
+      of a diffeomorphism of the tangent bundle with the product of the sphere and ℝⁿ in
+      the dimensions n = 0, 1, 3, 7. The isomorphism of vector bundles in (2), and that
+      the map of the page in (3) is a diffeomorphism, are not stated in this form.
     checked: 2026-12-25
 
 lem:smooth-step-function:
-  - decl: [Real.smoothTransition, Real.smoothTransition.contDiff, Real.smoothTransition.zero_iff_nonpos, Real.smoothTransition.eq_one_iff_one_le, ContDiffBump, ContDiffBump.contDiff, ContDiffBump.one_of_mem_closedBall, ContDiffBump.support_eq]
-    match: partial
+  - decl: [exists_contDiff_support_eq_eq_one_iff, Real.smoothTransition, Real.smoothTransition.contDiff]
+    match: general
     note: >-
-      Real.smoothTransition is smooth, 0 exactly for x ≤ 0, and 1 exactly for x ≥ 1, with
-      values in [0, 1]. The function of (1) is its value at (s − t)/(s − r). A ContDiffBump
-      with the radii r < s is a smooth function with values in [0, 1] that is 1 on the closed
-      ball of radius r and positive exactly on the open ball of radius s. That it is less
-      than 1 outside the smaller ball, as in (2), is not stated.
+      For an open set s and a closed set t in s of a finite-dimensional real normed
+      space there is a smooth function with values in [0, 1] that is different from 0
+      exactly on s and equal to 1 exactly on t. For (1) one takes the half-lines (−∞, s)
+      and (−∞, r] of ℝ, for (2) the open ball of radius s and the closed ball of radius
+      r. The other two declarations are the explicit step function: the function of (1)
+      can be taken as its value at (s − t)/(s − r).
     checked: 2026-12-25
 
 prop:smooth-bump-functions:
@@ -464,13 +568,19 @@ prop:smooth-bump-functions:
       corners. They give (2). The last one is (1) for a bump function of this kind and a
       function that is smooth on the domain of the chart at its centre.
     checked: 2026-12-25
-  - decl: [PointDerivation.congr_of_eventuallyEq, pointDerivationEquivTangentSpace]
+  - decl: [ContMDiffMap.cutoffExtend, ContMDiffMap.cutoffExtend_apply_val, ContMDiffMap.cutoffExtend_apply_of_notMem, ContMDiff.exists_contMDiffMap_eventuallyEq_comp_subtype_val, PointDerivation.congr_of_eventuallyEq, pointDerivationEquivTangentSpace]
     source: tauceti
     match: partial
     note: >-
-      The second statement of (3): a derivation at x of the algebra of the smooth functions
-      on the whole manifold depends only on germs, and it comes from exactly one tangent
-      vector. The manifold is a Hausdorff space of finite dimension and x an interior point.
+      The first three are (1): the product of a function on an open set and a function
+      whose closed support lies in this set, extended by zero. The fourth says that a
+      smooth function on an open set agrees near a given point with a smooth function on
+      M; multiplied by a function as in (2) it gets compact support. The last two are
+      the second statement of (3): a derivation at x of the algebra of the smooth
+      functions on the whole manifold depends only on germs, and it comes from exactly
+      one tangent vector. From the fourth declaration on, the manifold is a Hausdorff
+      space of finite dimension, and in the last one x is an interior point. With the
+      declarations of Mathlib they give all parts.
     checked: 2026-12-25
 
 thm:smooth-partition-of-unity:
@@ -494,6 +604,17 @@ cor:smooth-separation-extension:
       g with g(x) in given convex sets t(x), if such maps exist locally. For (2) one takes
       t(x) = {g(x)} on A, {0} outside a closed neighbourhood of A in U, and the whole space
       elsewhere. The statement (2) itself is not among these declarations.
+    checked: 2026-12-25
+  - decl: [IsClosed.exists_contMDiff_tsupport_subset_eq_one_iff, IsClosed.exists_contMDiffMap_eqOn]
+    source: tauceti
+    match: general
+    note: >-
+      For σ-compact Hausdorff manifolds of finite dimension, possibly with corners. The
+      first is a smooth function with values in [0, 1] and closed support in U that is 1
+      exactly on a given closed set in U; for (1) one takes a closed neighbourhood of A
+      in U. The second is (2), with values in any real normed space. Mathlib has the
+      theorems from which this follows, but the statement (2) was not found there at
+      this commit.
     checked: 2026-12-25
 
 thm:smooth-approximation-functions:
@@ -528,25 +649,41 @@ def:immersion-embedding-manifolds:
     checked: 2026-12-25
 
 prop:immersion-local-form:
+  - decl: ContMDiff.iff_comp_isImmersion
+    match: partial
+    note: >-
+      Part (3), for immersions in the sense of the local form in (1): a map is C^n if
+      and only if it is continuous and its composite with the immersion is C^n. That an
+      immersion of the page has the local form is the link to Tau Ceti.
+    checked: 2026-12-25
   - decl: [ContMDiffOn.isImmersionAt_iff_injective_mfderiv, ContMDiff.isImmersion_of_injective_mfderiv]
     source: tauceti
     match: partial
     note: >-
       Part (1), for C^n maps with n ≥ 1 between manifolds without boundary: a map to a
-      manifold of finite dimension has the form x ↦ (x, 0) in suitable charts near a point
-      if and only if its derivative there is injective. The direction from the derivative to
-      the local form was not found in Mathlib at this commit. The parts (2) and (3) are not
-      in these declarations.
+      manifold of finite dimension has the form x ↦ (x, 0) in suitable charts near a
+      point if and only if its derivative there is injective. The direction from the
+      derivative to the local form was not found in Mathlib at this commit. Part (2) was
+      not found in the two libraries; (3) is the link to Mathlib.
     checked: 2026-12-25
 
 prop:compact-injective-immersion:
-  - decl: [Topology.IsOpenEmbedding.of_continuous_injective_isOpenMap, Topology.IsClosedEmbedding.of_continuous_injective_isClosedMap, Continuous.isClosedEmbedding]
+  - decl: [Topology.IsOpenEmbedding.of_continuous_injective_isOpenMap, Topology.IsClosedEmbedding.of_continuous_injective_isClosedMap, Continuous.isClosedEmbedding, isCompact_range]
+    match: general
+    note: >-
+      For continuous maps between topological spaces: an injective map that is open or
+      closed, or whose domain is compact and whose codomain is a Hausdorff space, is a
+      homeomorphism onto its image, and in the last case the image is closed and
+      compact. An immersion with this property is a smooth embedding by definition.
+    checked: 2026-12-25
+  - decl: Manifold.IsImmersion.isSmoothEmbedding_of_isProperMap
+    source: tauceti
     match: partial
     note: >-
-      The topological content: a continuous injective map that is open or closed, or whose
-      domain is compact and whose codomain is a Hausdorff space, is a homeomorphism onto its
-      image. The condition on the derivative is a hypothesis of the proposition. The
-      statement on smooth embeddings itself was not found in Mathlib at this commit.
+      The statement for smooth embeddings in the sense of Mathlib, for proper injective
+      immersions between manifolds with corners. This contains the case of a compact
+      manifold M. Maps that are only open or only closed are not treated. The statement
+      was not found in Mathlib at this commit.
     checked: 2026-12-25
 
 thm:compact-manifold-embedding:
@@ -562,9 +699,17 @@ ex:immersions-embeddings:
   - decl: [contMDiff_coe_sphere, injective_mvfderiv_subtypeVal_sphere]
     match: partial
     note: >-
-      The inclusion of the unit sphere is smooth with injective derivatives, which is (1),
-      since the sphere carries the subspace topology by definition. The other two examples
-      are not formalised here.
+      The inclusion of the unit sphere is smooth with injective derivatives, which is
+      (1), since the sphere carries the subspace topology by definition.
+    checked: 2026-12-25
+  - decl: [TauCeti.figureEight, TauCeti.isImmersion_figureEight, TauCeti.figureEight_eq_figureEight_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The map t ↦ (sin t, sin t cos t) on ℝ/2πℤ is an immersion, and its only double
+      point is the image of 0 and π. The curve in (3) is its restriction to (−π, π),
+      with the coordinates exchanged and one of them doubled. That this restriction is
+      not an embedding is not stated, and (2) is not in these declarations.
     checked: 2026-12-25
 
 ex:projective-space-embedding:
@@ -589,14 +734,29 @@ def:vector-field-manifold:
     checked: 2026-12-25
 
 prop:vector-field-components:
-  - decl: [Bundle.contMDiffAt_section_iff, ContMDiff.smul_section, ContMDiffSection.instModule, FiberBundle.extend, FiberBundle.contMDiffAt_extend]
+  - decl: [Bundle.contMDiffAt_section_iff, Bundle.Trivialization.contMDiffOn_section_baseSet_iff, ContMDiff.smul_section, ContMDiffSection.instModule, FiberBundle.extend, FiberBundle.contMDiffAt_extend]
     match: partial
     note: >-
-      For sections of a vector bundle over a manifold. The first is the equivalence of (a)
-      and (c) in (2): a section is C^n at a point if and only if its component in the
-      preferred trivialisation there is. The next two belong to (3), and the module is over
-      the field of scalars. The last two extend a tangent vector to a section that is smooth
-      near the point; a field with compact support as in (4) is not given.
+      For sections of a vector bundle over a manifold. The first two are the equivalence
+      of (a), (b), and (c) in (2): a section is C^n at a point if and only if its
+      component in the preferred trivialisation there is, and it is C^n on the whole
+      domain of a trivialisation if and only if its component is. The next two belong to
+      (3), and the module is over the field of scalars. The last two extend a tangent
+      vector to a section that is smooth near the point; a field with compact support as
+      in (4) is not given. Part (1), the condition (d) in (2), and the restriction in
+      (3) are not in these declarations.
+    checked: 2026-12-25
+  - decl: [ContMDiffSection.instModuleContMDiffMap, TopologicalSpace.Opens.restrictVectorField, ContMDiffSection.exists_apply_eq_isCompact_tsupport_subset, ContMDiffOn.contMDiffOn_mvfderiv_apply, Module.Basis.mvfderiv_localFrame_trivializationAt_eq_fderivWithin]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two belong to (3): the sections form a module over the ring of the C^n
+      functions, and a vector field can be restricted to an open set. The third is (4).
+      The fourth is the step from (a) to (d) in (2): the derivative of a smooth function
+      along a smooth vector field on an open set is smooth. The last one says that the
+      fields of the coordinate frame of a preferred chart act on functions as the
+      partial derivatives, which belongs to (1). The step from (d) to the other
+      conditions is not in these declarations.
     checked: 2026-12-25
 
 thm:vector-fields-derivations:
@@ -621,6 +781,15 @@ def:lie-bracket-vector-fields:
       the page. The page defines the bracket by [X, Y]f = X(Yf) − Y(Xf). That Lean's bracket
       satisfies this is the link to Tau Ceti at the same proposition.
     checked: 2026-12-25
+  - decl: Derivation.vectorField_lie
+    source: tauceti
+    match: definition
+    note: >-
+      The vector field of the commutator of two derivations of C^∞(M) is the Lie bracket
+      of their vector fields, for a Hausdorff manifold of finite dimension without
+      boundary over the real numbers. So the definition of the page and that of Mathlib
+      agree.
+    checked: 2026-12-25
 
 prop:lie-bracket-vector-fields:
   - decl: [Filter.EventuallyEq.mlieBracket_vectorField_eq, VectorField.mlieBracket_swap, VectorField.mlieBracket_add_left, VectorField.mlieBracket_const_smul_left, VectorField.mlieBracket_smul_left, VectorField.mlieBracket_smul_right, VectorField.leibniz_identity_mlieBracket, ContDiff.mlieBracket_vectorField]
@@ -632,21 +801,26 @@ prop:lie-bracket-vector-fields:
       C^n fields is of class C^m for m + 1 ≤ n over the real numbers. These give (3). The
       formula in (1) for functions was not found in Mathlib at this commit.
     checked: 2026-12-25
-  - decl: [mvfderiv_mlieBracket, VectorField.mlieBracket_eq_lieBracket]
+  - decl: [mvfderiv_mlieBracket, VectorField.mlieBracket_eq_lieBracket, TauCeti.mfderiv_mlieBracket_of_eventually_related]
     source: tauceti
     match: partial
     note: >-
-      The formula [V, W]f = V(Wf) − W(Vf) at a point, for f of class C² at the point, as in
-      (1), and the last statement of (2) for the whole vector space.
+      The first is the formula [V, W]f = V(Wf) − W(Vf) at a point, for f of class C² at
+      the point, as in (1). Applied to the coordinate functions of a chart it gives the
+      first formula in (2). The second is the last statement of (2) for the whole vector
+      space. The last one, for the inclusion of W, is the second statement of (1). With
+      the declarations of Mathlib they give all parts.
     checked: 2026-12-25
 
 prop:related-vector-fields:
-  - decl: VectorField.mpullback_mlieBracket
+  - decl: [VectorField.mpullback_mlieBracket, VectorField.mpullback_add, VectorField.mpullback_const_smul, ContMDiff.mpullback_vectorField]
     match: partial
     note: >-
-      The pullback of vector fields by a C² map takes brackets to brackets. For a
-      diffeomorphism f the map f_* of (3) is the pullback by the inverse of f, so this is the
-      formula at the end of (3). The parts (1) and (2) are not of this form.
+      For a diffeomorphism f the map f_* of (3) is the pullback by the inverse of f. The
+      first is the formula at the end of (3), for a C² map. The others are the linearity
+      of the pullback, and its smoothness for a map with invertible derivatives, so
+      together they give (3). The criterion (1) was not found in the two libraries, and
+      (2) is the link to Tau Ceti.
     checked: 2026-12-25
   - decl: TauCeti.mfderiv_mlieBracket_of_eventually_related
     source: tauceti
@@ -662,17 +836,19 @@ def:integral-curve:
     note: >-
       A curve is a map γ from ℝ to M that has the derivative r ↦ r · v(γ(t)) at all points t
       of a set, or at all real numbers. The page takes open intervals and smooth curves. A
-      differentiable integral curve of a smooth vector field is smooth. Maximal integral
+      differentiable integral curve of a smooth vector field is smooth, by the link to Tau Ceti. Maximal integral
       curves and complete vector fields were not found in Mathlib at this commit.
     checked: 2026-12-25
-  - decl: [maximalIntegralCurveInterval, maximalIntegralCurve, TauCeti.IsCompleteVectorField, TauCeti.isCompleteVectorField_iff_exists_isMIntegralCurve]
+  - decl: [maximalIntegralCurveInterval, maximalIntegralCurve, TauCeti.IsCompleteVectorField, TauCeti.isCompleteVectorField_iff_exists_isMIntegralCurve, TauCeti.Manifold.contMDiffOn_succ_of_isMIntegralCurveOn]
     source: tauceti
     match: definition
     note: >-
-      The set of the times that are reached by integral curves through x on open intervals,
-      and the curve on this set. A vector field is complete if this set is ℝ for every x. By
-      the last declaration this means, for a C¹ field on a Hausdorff manifold without
-      boundary, that an integral curve on ℝ starts at every point.
+      The set of the times that are reached by integral curves through x on open
+      intervals, and the curve on this set. A vector field is complete if this set is ℝ
+      for every x. By the fourth declaration this means, for a C¹ field on a Hausdorff
+      manifold without boundary, that an integral curve on ℝ starts at every point. The
+      last one says that an integral curve of a C^n field is of class C^(n+1), for every
+      natural number n, so that the integral curves of a smooth field are smooth.
     checked: 2026-12-25
 
 lem:local-integral-curves:
@@ -683,14 +859,14 @@ lem:local-integral-curves:
       modelled on a Banach space for the first. The second is (2). The first is (1) for the
       point p alone, without a common interval for the points near p.
     checked: 2026-12-25
-  - decl: [TauCeti.eventually_mem_maximalIntegralCurveInterval, isMIntegralCurveOn_maximalIntegralCurve]
+  - decl: [TauCeti.eventually_mem_maximalIntegralCurveInterval, isMIntegralCurveOn_maximalIntegralCurve, maximalIntegralCurve_zero]
     source: tauceti
     match: partial
     note: >-
-      Part (1): for all q near p and all t near 0 the time t belongs to the interval of the
-      maximal integral curve that starts at q, and this curve is an integral curve. The second
-      declaration assumes a C¹ field on a Hausdorff manifold without boundary. With the
-      declarations of Mathlib they give both parts.
+      Part (1): for all q near p and all t near 0 the time t belongs to the interval of
+      the maximal integral curve through q, this curve is an integral curve, and its
+      value at 0 is q. The second declaration assumes a C¹ field on a Hausdorff manifold
+      without boundary. With the declarations of Mathlib they give both parts.
     checked: 2026-12-25
 
 thm:maximal-integral-curves:
@@ -702,16 +878,18 @@ thm:maximal-integral-curves:
       The third is the translation of an integral curve, which is used in (3). Maximal
       integral curves were not found in Mathlib at this commit.
     checked: 2026-12-25
-  - decl: [isMIntegralCurveOn_maximalIntegralCurve, IsMIntegralCurveOn.eqOn_maximalIntegralCurve, IsMIntegralCurveOn.subset_maximalIntegralCurveInterval, TauCeti.mem_flowDomain_flowOf_iff, TauCeti.flowOf_add, eventually_notMem_nhdsLT_maximalIntegralCurve, eventually_notMem_nhdsGT_maximalIntegralCurve]
+  - decl: [isOpen_maximalIntegralCurveInterval, ordConnected_maximalIntegralCurveInterval, zero_mem_maximalIntegralCurveInterval, isMIntegralCurveOn_maximalIntegralCurve, IsMIntegralCurveOn.eqOn_maximalIntegralCurve, IsMIntegralCurveOn.subset_maximalIntegralCurveInterval, TauCeti.mem_flowDomain_flowOf_iff, TauCeti.flowOf_add, eventually_notMem_nhdsLT_maximalIntegralCurve, eventually_notMem_nhdsGT_maximalIntegralCurve]
     source: tauceti
     match: partial
     note: >-
-      For a C¹ field on a Hausdorff manifold without boundary, modelled on a Banach space for
-      the last two. The first three are (2): the maximal curve is an integral curve, and every
-      integral curve through the point on a bounded open interval is a restriction of it. The
-      next two are (3), written with the flow φ_t(x), which is the value at t of the maximal
-      curve through x. The last two are (4). With the declarations of Mathlib they give all
-      parts.
+      For a C¹ field on a Hausdorff manifold without boundary, modelled on a Banach
+      space for the third and the last two. The first three say that the domain of the
+      maximal curve, which is defined as a set of numbers, is an open interval that
+      contains 0. The next three are (2): the maximal curve is an integral curve, and
+      every integral curve through the point on a bounded open interval is a restriction
+      of it. The next two are (3), written with the flow φ_t(x), which is the value at t
+      of the maximal curve through x. The last two are (4). With the declarations of
+      Mathlib they give all parts.
     checked: 2026-12-25
 
 cor:complete-vector-fields:
@@ -736,15 +914,17 @@ prop:integral-curves-related:
       Part (3): if γ is an integral curve of v on s, then t ↦ γ(ta) is an integral curve of
       a · v on the set of the t with ta in s.
     checked: 2026-12-25
-  - decl: [IsMIntegralCurveOn.map_of_mfderiv_eq, MDifferentiable.apply_flowOf]
+  - decl: [IsMIntegralCurveOn.map_of_mfderiv_eq, Diffeomorph.maximalIntegralCurveInterval_apply, Diffeomorph.apply_flowOf]
     source: tauceti
     match: partial
     note: >-
       The first is one direction of (1): the image of an integral curve under a map that
-      relates the fields is an integral curve. The second says that such a map takes the
-      maximal integral curve through x to the maximal integral curve through its image, on the
-      interval of the first. For a diffeomorphism the intervals are equal, by the same
-      statement for the inverse map, which gives (2).
+      relates the fields is an integral curve. The other direction is not stated; it
+      follows from the existence of an integral curve through each point and the chain
+      rule at the parameter 0. The last two are (2): for a diffeomorphism the maximal
+      integral curves through x and through its image have the same interval, and one is
+      the image of the other. Apart from the other direction of (1) they give, with the
+      declaration of Mathlib, all parts.
     checked: 2026-12-25
 
 prop:smooth-global-flows:
@@ -759,12 +939,17 @@ prop:smooth-global-flows:
     checked: 2026-12-25
 
 ex:vector-fields:
-  - decl: [VectorField.mlieBracket_continuousLinearMap_model_space, TauCeti.exists_continuousOn_inner_eq_zero_and_ne_zero_iff_odd]
+  - decl: [TauCeti.isCompleteVectorField_const, TauCeti.flowOf_const, TauCeti.SymplecticForm.mvfderiv_reebVectorField_sphereContactForm_eq_I_smul, TauCeti.SymplecticForm.isMIntegralCurve_reebVectorField_sphereContactForm_iff_eq_circleExp_smul, TauCeti.exists_continuousOn_inner_eq_zero_and_ne_zero_iff_odd, VectorField.mlieBracket_continuousLinearMap_model_space, TauCeti.flowOf_planarRotation]
     source: tauceti
     match: partial
     note: >-
-      The first is the bracket in (4): for linear maps A and B it is B(Ax) − A(Bx). The second
-      contains the last statement of (3) for continuous fields: the unit sphere of dimension n
-      has a continuous tangent vector field without zeros if and only if n is odd. The other
-      examples are not formalised here.
+      The first two are the constant field in (1): it is complete, and its integral
+      curves are x + tv. The next two are (3) for the unit sphere of ℂⁿ: the field with
+      the value ix, there as the Reeb field of a contact form of the sphere, and its
+      integral curves exp(it)x. The fifth says that the unit sphere of dimension n has a
+      continuous tangent vector field without zeros if and only if n is odd. The last
+      two belong to (4): for linear maps A and B the bracket is B(Ax) − A(Bx), and the
+      flow of the field (−y, x) on the plane is the rotation. The fields in (1) and (2)
+      that are not complete, and the flow exp(tA)x for a general A, are not in these
+      declarations.
     checked: 2026-12-25

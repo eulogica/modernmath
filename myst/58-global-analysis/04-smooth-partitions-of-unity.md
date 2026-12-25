@@ -1,7 +1,7 @@
 (sec-smooth-partitions-of-unity)=
 # Smooth partitions of unity and embeddings of compact manifolds
 
-A smooth partition of unity on a manifold is a locally finite family of smooth functions with values in $[0,1]$ whose sum is $1$, and it is used to combine objects that are given in charts to objects on the whole manifold. For example, the coordinates of finitely many charts of a compact manifold can be multiplied by such functions and extended by $0$, and
+A smooth partition of unity on a manifold is a locally finite family of smooth functions with values in $[0,1]$ whose sum is $1$, and it is used to combine objects that are given in charts into objects on the whole manifold. For example, the coordinates of finitely many charts of a compact manifold can be multiplied by such functions and extended by $0$, and
 together they define an embedding of the manifold in a space $\mathbb{R}^N$. This page constructs smooth bump functions and partitions of unity, applies them to the extension and the approximation of functions, and proves the embedding theorem for compact manifolds.
 
 This page contains the following statements.
@@ -92,13 +92,15 @@ $$
 These functions are smooth, with values in $[0,1]$, and $\sum_if_i=1$. The set $\{f_i\ne0\}$ is the union of the sets $\varphi_j^{-1}(B_1)$ with $i(j)=i$. So the family of these sets is locally finite, and by {prf:ref}`prop-locally-finite-families`(3) the support of $f_i$ is contained in the union of the sets $C_j$ with $i(j)=i$, and hence in $U_i$.
 :::
 
+{prf:ref}`lem-smooth-partition-of-unity` is a similar statement for a compact subset of $\mathbb{R}^n$ and finitely many open sets. The functions there have compact supports, and their sum is at most $1$ on $\mathbb{R}^n$ and equal to $1$ near the compact set.
+
 :::{prf:corollary} Separation and extension by smooth functions
 :label: cor-smooth-separation-extension
 
 Let $M$ be a smooth manifold, $A\subseteq M$ a closed set, and $U\subseteq M$ an open set that contains $A$.
 
 1. There is a smooth function $f\colon M\to[0,1]$ with $\operatorname{supp}(f)\subseteq U$ that is equal to $1$ on a neighbourhood of $A$.
-1. Let $E$ be a finite-dimensional real vector space and $g\colon A\to E$ a map with the following property: every $p\in A$ has an open neighbourhood $W_p$ in $M$ with a smooth map $g_p\colon W_p\to E$ that agrees with $g$ on $W_p\cap A$. There is a smooth map $\tilde g\colon M\to E$ that agrees with $g$ on $A$ and vanishes outside a closed subset of $M$ that is contained in $U$.
+1. Let $E$ be a finite-dimensional real vector space and $g\colon A\to E$ a map with the following property: every $p\in A$ has an open neighbourhood $W_p$ in $M$ with a smooth map $g_p\colon W_p\to E$ that agrees with $g$ on $W_p\cap A$. There is a smooth map $\tilde g\colon M\to E$ that agrees with $g$ on $A$, and the closure of the set $\{x\in M:\tilde g(x)\ne0\}$ is contained in $U$.
 
 :::
 
@@ -106,10 +108,10 @@ Let $M$ be a smooth manifold, $A\subseteq M$ a closed set, and $U\subseteq M$ an
 (1) By {prf:ref}`thm-smooth-partition-of-unity` there are smooth functions $f,f'\colon M\to[0,1]$ with $f+f'=1$, $\operatorname{supp}(f)\subseteq U$, and $\operatorname{supp}(f')\subseteq M\setminus A$. On the open set $M\setminus\operatorname{supp}(f')$, which contains $A$, we have $f=1$.
 
 (2) We may suppose that $W_p\subseteq U$ for all $p\in A$. Let $(f_p)_{p\in A}$ be a partition of unity on $A$ in $M$ that is subordinate to $(W_p)_{p\in A}$ and consists of smooth functions. By {prf:ref}`prop-smooth-bump-functions`(1) the map $f_pg_p$, extended by $0$, is smooth on $M$. Let $\tilde g=\sum_{p\in A}f_pg_p$. Every point of $M$ has a neighbourhood on which only finitely
-many terms are different from $0$, so $\tilde g$ is smooth. For $x\in A$ we have $f_p(x)g_p(x)=f_p(x)g(x)$ for all $p\in A$, and the sum of these vectors is $g(x)$. The map $\tilde g$ vanishes outside the union of the supports of the functions $f_p$. This union is closed by {prf:ref}`prop-locally-finite-families`(3), and it is contained in $U$.
+many terms are different from $0$, so $\tilde g$ is smooth. For $x\in A$ we have $f_p(x)g_p(x)=f_p(x)g(x)$ for all $p\in A$, and the sum of these vectors is $g(x)$. The map $\tilde g$ vanishes outside the union of the supports of the functions $f_p$. This union is closed by {prf:ref}`prop-locally-finite-families`(3), and it is contained in $U$. So the closure of $\{\tilde g\ne0\}$ is contained in $U$.
 :::
 
-:::{prf:theorem} Smooth approximation of continuous functions
+:::{prf:theorem} Whitney approximation theorem for functions
 :label: thm-smooth-approximation-functions
 
 Let $M$ be a smooth manifold, $E$ a finite-dimensional real normed space, and $f\colon M\to E$ and $\delta\colon M\to(0,\infty)$ continuous maps. There is a smooth map $g\colon M\to E$ with
@@ -145,7 +147,7 @@ On every smooth manifold $M$ there is a smooth function $f\colon M\to[0,\infty)$
 :::
 
 :::{prf:proof}
-Every point of $M$ has an open neighbourhood $V$ whose closure is compact, for example $V=\varphi^{-1}(\{x:|x|<1\})$ for a chart $\varphi$ with the image $\{x:|x|<2\}$. By {prf:ref}`thm-second-countable-lindelof` countably many such sets $V_1,V_2,\dots$ cover $M$. Let $(f_j)_{j\ge1}$ be a partition of unity on $M$ that is subordinate to $(V_j)_{j\ge1}$ and consists of smooth functions. The
+Every point of $M$ has an open neighbourhood $V$ whose closure is compact, for example $V=\varphi^{-1}(\{x:|x|<1\})$ for a chart $\varphi$ with the image $\{x:|x|<2\}$. By {prf:ref}`thm-second-countable-lindelof` countably many such sets $V_1,V_2,\dots$ cover $M$; some of them may be equal or empty. Let $(f_j)_{j\ge1}$ be a partition of unity on $M$ that is subordinate to $(V_j)_{j\ge1}$ and consists of smooth functions. The
 function $f=\sum_jjf_j$ is smooth, because locally only finitely many terms are different from $0$. Let $c\in\mathbb{R}$, and let $k\ge c$ be an integer with $k\ge1$. If $x$ does not belong to $K=\overline{V_1}\cup\dots\cup\overline{V_k}$, then $f_j(x)=0$ for $j\le k$, and so $f(x)\ge(k+1)\sum_jf_j(x)=k+1>c$. Hence $\{f\le c\}$ is a closed subset of the compact set $K$, and it is
 compact.
 :::
@@ -235,7 +237,7 @@ The empty manifold is included, with $k=0$. The number $N=k(n+1)$ in the proof d
 1. Let $M=(\mathbb{R}\setminus\{0\})\cup\{o_1,o_2\}$ be the line with two origins and $U_i=M\setminus\{o_j\}$ for $\{i,j\}=\{1,2\}$ ({prf:ref}`ex-smooth-manifolds`(3)). It has a smooth atlas and a countable base, but it is not a Hausdorff space. If $f\colon M\to\mathbb{R}$ is continuous, then $f(o_1)$ and $f(o_2)$ are both the limit of $f(t)$ as $t\in\mathbb{R}\setminus\{0\}$
    tends to $0$, so they are equal. There is no partition of unity $(f_1,f_2)$ on $M$ subordinate to the open cover $(U_1,U_2)$. Otherwise $f_1(o_2)=0$ and $f_2(o_1)=0$, because $o_2\notin U_1$ and $o_1\notin U_2$. Then $f_1(o_1)=f_1(o_2)=0$, and $f_1(o_1)+f_2(o_1)=0$.
 1. Let $D$ be an uncountable discrete space. The space $D\times\mathbb{R}$ is a Hausdorff space with a smooth atlas, but it has no countable base ({prf:ref}`ex-smooth-manifolds`(2)). It is not homeomorphic to a subspace of a space $\mathbb{R}^N$, because subspaces of $\mathbb{R}^N$ have a countable base ({prf:ref}`prop-second-countable`(3)). Nevertheless every open cover
-   $(U_i)_{i\in I}$ of $D\times\mathbb{R}$ has a partition of unity subordinate to it that consists of functions whose restrictions to all sets $\{d\}\times\mathbb{R}$ are smooth: one can choose a partition of unity on every set $\{d\}\times\mathbb{R}$ separately. So a countable base is sufficient but not necessary for partitions of unity.
+   $(U_i)_{i\in I}$ of $D\times\mathbb{R}$ has a partition of unity subordinate to it that consists of functions whose restrictions to all sets $\{d\}\times\mathbb{R}$ are smooth: one can choose a partition of unity on every set $\{d\}\times\mathbb{R}$ separately ({prf:ref}`thm-smooth-partition-of-unity`). So a countable base is sufficient but not necessary for partitions of unity.
 
 :::
 
@@ -259,18 +261,20 @@ Its value at $x$ is $u$. So if $d(F\circ\pi)_x(v)=0$, then $u=0$ and $v=0$. As $
 The construction of smooth partitions of unity on this page is the one of Lang, who chooses a
 locally finite family of charts first (Chapter II, §3 of {cite}`Lang1999`); the applications to
 extension, approximation, and exhaustion are proved as in the textbook of Lee (Chapters 2 and 6 of
-{cite}`Lee2013`). According to Lee, Whitney proved in 1936 that every manifold of dimension $n$
-has a smooth embedding in $\mathbb{R}^{2n+1}$, and this answered the question whether abstract
-manifolds are more general than submanifolds of Euclidean spaces; eight years later Whitney showed
-that $\mathbb{R}^{2n}$ is sufficient for $n>0$ (pp. 134–135 of {cite}`Lee2013`). In an address of
-1937 Whitney states that every differentiable manifold can be embedded in a Euclidean space and
-that every manifold of dimension $n$ has an immersion in $\mathbb{R}^{2n}$ (§1, p. 786, and §10,
-p. 801 of {cite}`Whitney1937`). {prf:ref}`thm-compact-manifold-embedding` is a weaker statement,
-for compact manifolds and without a bound for the dimension $N$. Its proof is the first step of
-the proof that Lee gives for the embedding in $\mathbb{R}^{2n+1}$.
+{cite}`Lee2013`), who names {prf:ref}`thm-smooth-approximation-functions` after Whitney (Theorem
+6.21 of {cite}`Lee2013`). According to Lee, Whitney proved in 1936 that every manifold of
+dimension $n$ has a smooth embedding in $\mathbb{R}^{2n+1}$, and this answered the question
+whether abstract manifolds are more general than submanifolds of Euclidean spaces; eight years
+later Whitney showed that $\mathbb{R}^{2n}$ is sufficient for $n>0$ (pp. 134–135 of
+{cite}`Lee2013`). In an address of 1937 Whitney states that every differentiable manifold can be
+embedded in a Euclidean space and that every manifold of dimension $n$ has an immersion in
+$\mathbb{R}^{2n}$ (§1, p. 786, and §10, p. 801 of {cite}`Whitney1937`).
+{prf:ref}`thm-compact-manifold-embedding` is a weaker statement, for compact manifolds and without
+a bound for the dimension $N$. Its proof is the first step of the proof that Lee gives for the
+embedding in $\mathbb{R}^{2n+1}$.
 
 % formalisation-note
 
 In Mathlib the partitions of unity of this page are the structure `SmoothPartitionOfUnity` in the file `Mathlib/Geometry/Manifold/PartitionOfUnity.lean` by Yury Kudryashov. It also contains smooth bump coverings, which are used in `WhitneyEmbedding.lean`, by the same author, for the embedding of compact manifolds. Bump functions on manifolds are in `BumpFunction.lean`. Immersions and embeddings are
-defined in `Immersion.lean` and `SmoothEmbedding.lean` by Michael Rothgang, by the local form of {prf:ref}`prop-immersion-local-form`(1) and not by the derivative. The proof that a map with an injective derivative has this local form is in Tau Ceti, in `TauCeti/Geometry/Manifold/Immersion/Differential.lean` by the Tau Ceti contributors. The files `Exhaustion.lean` and `Projectivization/Projector.lean` of
-the folder `TauCeti/Geometry/Manifold` contain the smooth exhaustion functions and the embedding of the real projective spaces.
+defined in `Immersion.lean` and `SmoothEmbedding.lean` by Michael Rothgang, by the local form of {prf:ref}`prop-immersion-local-form`(1) and not by the derivative. The proof that a map with an injective derivative has this local form is in Tau Ceti, in `TauCeti/Geometry/Manifold/Immersion/Differential.lean` by the Tau Ceti contributors. The files `ContMDiffMap/Extension.lean`,
+`Exhaustion.lean`, and `Projectivization/Projector.lean` of the folder `TauCeti/Geometry/Manifold`, also by the Tau Ceti contributors, contain the extension of smooth maps from a closed set, the smooth exhaustion functions, and the embedding of the real projective spaces.
