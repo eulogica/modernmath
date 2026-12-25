@@ -12,7 +12,7 @@ if $a+b=1$. For this function Jensen's inequality says that the square of a weig
 This page contains
 
 * the definitions of ordered vector spaces over an ordered field ({prf:ref}`def-ordered-vector-space`), of convex and concave functions ({prf:ref}`def-convex-function`), and of strictly convex and strictly concave functions ({prf:ref}`def-strictly-convex-function`);
-* Jensen's inequality for finite convex combinations and for centres of mass ({prf:ref}`thm-jensen`), and the points at which it is an equality for a strictly convex function ({prf:ref}`thm-jensen-equality`);
+* Jensen's inequality for finite convex combinations and for centres of mass ({prf:ref}`thm-jensen-ordered-field`), and the points at which it is an equality for a strictly convex function ({prf:ref}`thm-jensen-equality`);
 * the maximum principle, by which the value of a convex function at a point of the convex hull of a set is at most its value at some point of the set, if the values lie in a totally ordered space ({prf:ref}`thm-convex-maximum-principle`), and the case of an interval ({prf:ref}`prop-convex-on-interval`).
 
 Convex sets, convex hulls, and convex combinations are defined on [](#sec-convex-sets). The functions on this page have values in an ordered vector space over an ordered field. The main example is the field $\mathbb{R}$ itself.
@@ -49,8 +49,8 @@ for all $x,y\in s$ with $x\neq y$ and all $a,b\in K$ with $a>0$, $b>0$, and $a+b
 
 A strictly convex function is convex, and $f$ is strictly concave if and only if $-f$ is strictly convex.
 
-:::{prf:theorem} Jensen's inequality
-:label: thm-jensen
+:::{prf:theorem} Jensen's inequality over an ordered field
+:label: thm-jensen-ordered-field
 
 Let $K$ be an ordered field, let $E$ be a vector space over $K$, and let $\beta$ be an ordered vector space over $K$. Let $f$ be a function with values in $\beta$ that is convex on a subset $s$ of $E$. Let $t$ be a finite set, and let $p_i\in s$ and $w_i\in K$ with $w_i\geq 0$, for $i\in t$.
 
@@ -92,7 +92,7 @@ Conversely, suppose that $p_j\neq p_k$ for some $j,k\in t$. Let $c=w_j+w_k>0$ an
 $$
 q=(w_j/c)\cdot p_j+(w_k/c)\cdot p_k.
 $$
-Then $q\in s$, and strict convexity gives $f(q)<(w_j/c)\cdot f(p_j)+(w_k/c)\cdot f(p_k)$. So $c\cdot f(q)<w_j\cdot f(p_j)+w_k\cdot f(p_k)$. The point $\sum_{i\in t}w_i\cdot p_i$ is the convex combination of $q$ with the weight $c$ and of the points $p_i$ with $i\neq j,k$ and the weights $w_i$. By {prf:ref}`thm-jensen`,
+Then $q\in s$, and strict convexity gives $f(q)<(w_j/c)\cdot f(p_j)+(w_k/c)\cdot f(p_k)$. So $c\cdot f(q)<w_j\cdot f(p_j)+w_k\cdot f(p_k)$. The point $\sum_{i\in t}w_i\cdot p_i$ is the convex combination of $q$ with the weight $c$ and of the points $p_i$ with $i\neq j,k$ and the weights $w_i$. By {prf:ref}`thm-jensen-ordered-field`,
 $$
 f\Bigl(\sum_{i\in t}w_i\cdot p_i\Bigr)\leq c\cdot f(q)+\sum_{i\neq j,k}w_i\cdot f(p_i)<\sum_{i\in t}w_i\cdot f(p_i).
 $$
@@ -114,7 +114,7 @@ Let $K$ be an ordered field, let $E$ be a vector space over $K$, and let $\beta$
 $$
 \sum_{i\in I}w_i\cdot f(p_i)<\sum_{i\in I}w_i\cdot f(x)=f(x),
 $$
-against {prf:ref}`thm-jensen`. Since the order of $\beta$ is total, $f(x)\leq f(p_i)$ for some $i\in I$.
+against {prf:ref}`thm-jensen-ordered-field`. Since the order of $\beta$ is total, $f(x)\leq f(p_i)$ for some $i\in I$.
 
 (2) Apply (1) to the function $-f$, which is convex on $s$.
 :::
@@ -137,7 +137,7 @@ If $x=y$, then $z=x$. If $x<y$, let $a=(y-z)/(y-x)$ and $b=(z-x)/(y-x)$. Then $a
 
 Jensen introduced convex functions in 1905 (Preface of {cite}`Krantz2015`). The inequality for finite convex combinations bears his name.
 
-The page follows Zălinescu's book, where the functions are defined on a real vector space and may take the values $\pm\infty$ (pp. 39–41 of {cite}`Zalinescu2002`). There {prf:ref}`thm-jensen` and {prf:ref}`thm-jensen-equality` are parts of one theorem on characterisations of convex functions, and the inequality is derived from the convexity of the epigraph, the set of the points on or above the graph. The page uses induction on the number of points instead. Zălinescu also considers functions with values in an ordered vector space over the real numbers (p. 42 of {cite}`Zalinescu2002`). The generality of the page, with an arbitrary ordered field, is that of the library Mathlib.
+The page follows Zălinescu's book, where the functions are defined on a real vector space and may take the values $\pm\infty$ (pp. 39–41 of {cite}`Zalinescu2002`). There {prf:ref}`thm-jensen-ordered-field` and {prf:ref}`thm-jensen-equality` are parts of one theorem on characterisations of convex functions, and the inequality is derived from the convexity of the epigraph, the set of the points on or above the graph. The page uses induction on the number of points instead. Zălinescu also considers functions with values in an ordered vector space over the real numbers (p. 42 of {cite}`Zalinescu2002`). The generality of the page, with an arbitrary ordered field, is that of the library Mathlib.
 
 % formalisation-note
 

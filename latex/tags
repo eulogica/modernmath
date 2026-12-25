@@ -9655,7 +9655,7 @@ W00E thm:helly-compact
 W00F sec:convex-functions
 W00G def:convex-function
 W00H def:strictly-convex-function
-W00I thm:jensen
+W00I thm:jensen-ordered-field
 W00J thm:jensen-equality
 W00K thm:convex-maximum-principle
 W00L prop:convex-on-interval

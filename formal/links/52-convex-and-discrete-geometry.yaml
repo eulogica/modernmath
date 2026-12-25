@@ -162,7 +162,7 @@ def:strictly-convex-function:
       Stated in the same generality as ConvexOn and ConcaveOn.
     checked: 2026-12-25
 
-thm:jensen:
+thm:jensen-ordered-field:
   - decl: [ConvexOn.map_sum_le, ConvexOn.map_centerMass_le,
       ConcaveOn.le_map_sum, ConcaveOn.le_map_centerMass]
     match: same
