@@ -691,6 +691,30 @@
    "start": 416,
    "kind": "theorem"
   },
+  "AlgebraicTopology.singularChainComplexFunctor": {
+   "file": "Mathlib/AlgebraicTopology/SingularHomology/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SingularHomology.Basic",
+   "line": 39,
+   "end": 41,
+   "start": 38,
+   "kind": "def"
+  },
+  "AlgebraicTopology.singularChainComplexFunctorIsoOfTotallyDisconnectedSpace": {
+   "file": "Mathlib/AlgebraicTopology/SingularHomology/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SingularHomology.Basic",
+   "line": 107,
+   "end": 113,
+   "start": 107,
+   "kind": "def"
+  },
+  "AlgebraicTopology.singularHomologyFunctor": {
+   "file": "Mathlib/AlgebraicTopology/SingularHomology/Basic.lean",
+   "module": "Mathlib.AlgebraicTopology.SingularHomology.Basic",
+   "line": 54,
+   "end": 56,
+   "start": 53,
+   "kind": "def"
+  },
   "AntilipschitzWith": {
    "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
    "module": "Mathlib.Topology.MetricSpace.Antilipschitz",
@@ -5566,6 +5590,38 @@
     "Q318737"
    ]
   },
+  "CategoryTheory.Abelian.Ext": {
+   "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/Basic.lean",
+   "module": "Mathlib.Algebra.Homology.DerivedCategory.Ext.Basic",
+   "line": 117,
+   "end": 120,
+   "start": 116,
+   "kind": "def"
+  },
+  "CategoryTheory.Abelian.Ext.addEquiv₀": {
+   "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/Basic.lean",
+   "module": "Mathlib.Algebra.Homology.DerivedCategory.Ext.Basic",
+   "line": 316,
+   "end": 318,
+   "start": 314,
+   "kind": "def"
+  },
+  "CategoryTheory.Abelian.Ext.covariantSequence_exact": {
+   "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/ExactSequences.lean",
+   "module": "Mathlib.Algebra.Homology.DerivedCategory.Ext.ExactSequences",
+   "line": 146,
+   "end": 151,
+   "start": 146,
+   "kind": "lemma"
+  },
+  "CategoryTheory.Abelian.Ext.eq_zero_of_projective": {
+   "file": "Mathlib/Algebra/Homology/DerivedCategory/Ext/EnoughProjectives.lean",
+   "module": "Mathlib.Algebra.Homology.DerivedCategory.Ext.EnoughProjectives",
+   "line": 98,
+   "end": 105,
+   "start": 98,
+   "kind": "lemma"
+  },
   "CategoryTheory.Abelian.freyd_mitchell": {
    "file": "Mathlib/CategoryTheory/Abelian/FreydMitchell.lean",
    "module": "Mathlib.CategoryTheory.Abelian.FreydMitchell",
@@ -5663,6 +5719,14 @@
    "stacks": [
     "001B"
    ]
+  },
+  "CategoryTheory.Functor.mapHomotopy": {
+   "file": "Mathlib/Algebra/Homology/Homotopy.lean",
+   "module": "Mathlib.Algebra.Homology.Homotopy",
+   "line": 811,
+   "end": 818,
+   "start": 809,
+   "kind": "def"
   },
   "CategoryTheory.GlueData.glued": {
    "file": "Mathlib/CategoryTheory/GlueData.lean",
@@ -5816,6 +5880,118 @@
    "start": 53,
    "kind": "def"
   },
+  "CategoryTheory.ProjectiveResolution": {
+   "file": "Mathlib/CategoryTheory/Preadditive/Projective/Resolution.lean",
+   "module": "Mathlib.CategoryTheory.Preadditive.Projective.Resolution",
+   "line": 43,
+   "end": 53,
+   "start": 39,
+   "kind": "structure"
+  },
+  "CategoryTheory.ProjectiveResolution.extAddEquivCohomologyClass": {
+   "file": "Mathlib/CategoryTheory/Abelian/Projective/Ext.lean",
+   "module": "Mathlib.CategoryTheory.Abelian.Projective.Ext",
+   "line": 89,
+   "end": 93,
+   "start": 85,
+   "kind": "def"
+  },
+  "CategoryTheory.ProjectiveResolution.homotopyEquiv": {
+   "file": "Mathlib/CategoryTheory/Abelian/Projective/Resolution.lean",
+   "module": "Mathlib.CategoryTheory.Abelian.Projective.Resolution",
+   "line": 178,
+   "end": 185,
+   "start": 177,
+   "kind": "def"
+  },
+  "CategoryTheory.ProjectiveResolution.lift": {
+   "file": "Mathlib/CategoryTheory/Abelian/Projective/Resolution.lean",
+   "module": "Mathlib.CategoryTheory.Abelian.Projective.Resolution",
+   "line": 91,
+   "end": 94,
+   "start": 90,
+   "kind": "def"
+  },
+  "CategoryTheory.ProjectiveResolution.liftHomotopy": {
+   "file": "Mathlib/CategoryTheory/Abelian/Projective/Resolution.lean",
+   "module": "Mathlib.CategoryTheory.Abelian.Projective.Resolution",
+   "line": 160,
+   "end": 163,
+   "start": 159,
+   "kind": "def"
+  },
+  "CategoryTheory.ProjectiveResolution.lift_commutes": {
+   "file": "Mathlib/CategoryTheory/Abelian/Projective/Resolution.lean",
+   "module": "Mathlib.CategoryTheory.Abelian.Projective.Resolution",
+   "line": 98,
+   "end": 101,
+   "start": 96,
+   "kind": "theorem"
+  },
+  "CategoryTheory.ProjectiveResolution.of": {
+   "file": "Mathlib/CategoryTheory/Abelian/Projective/Resolution.lean",
+   "module": "Mathlib.CategoryTheory.Abelian.Projective.Resolution",
+   "line": 317,
+   "end": 332,
+   "start": 314,
+   "kind": "def"
+  },
+  "CategoryTheory.ShortComplex.ShortExact.homology_exact₁": {
+   "file": "Mathlib/Algebra/Homology/HomologySequence.lean",
+   "module": "Mathlib.Algebra.Homology.HomologySequence",
+   "line": 292,
+   "end": 293,
+   "start": 291,
+   "kind": "lemma"
+  },
+  "CategoryTheory.ShortComplex.ShortExact.homology_exact₂": {
+   "file": "Mathlib/Algebra/Homology/HomologySequence.lean",
+   "module": "Mathlib.Algebra.Homology.HomologySequence",
+   "line": 297,
+   "end": 309,
+   "start": 296,
+   "kind": "lemma"
+  },
+  "CategoryTheory.ShortComplex.ShortExact.homology_exact₃": {
+   "file": "Mathlib/Algebra/Homology/HomologySequence.lean",
+   "module": "Mathlib.Algebra.Homology.HomologySequence",
+   "line": 312,
+   "end": 313,
+   "start": 311,
+   "kind": "lemma"
+  },
+  "CategoryTheory.ShortComplex.ShortExact.δ": {
+   "file": "Mathlib/Algebra/Homology/HomologySequence.lean",
+   "module": "Mathlib.Algebra.Homology.HomologySequence",
+   "line": 281,
+   "end": 281,
+   "start": 279,
+   "kind": "def"
+  },
+  "CategoryTheory.ShortComplex.ShortExact.δ_eq": {
+   "file": "Mathlib/Algebra/Homology/HomologySequence.lean",
+   "module": "Mathlib.Algebra.Homology.HomologySequence",
+   "line": 322,
+   "end": 339,
+   "start": 322,
+   "kind": "lemma"
+  },
+  "CategoryTheory.Tor": {
+   "file": "Mathlib/CategoryTheory/Monoidal/Tor.lean",
+   "module": "Mathlib.CategoryTheory.Monoidal.Tor",
+   "line": 46,
+   "end": 48,
+   "start": 44,
+   "kind": "def"
+  },
+  "CategoryTheory.Tor'": {
+   "file": "Mathlib/CategoryTheory/Monoidal/Tor.lean",
+   "module": "Mathlib.CategoryTheory.Monoidal.Tor",
+   "line": 52,
+   "end": 55,
+   "start": 50,
+   "kind": "def"
+  },
   "CategoryTheory.coyonedaEquiv": {
    "file": "Mathlib/CategoryTheory/Yoneda.lean",
    "module": "Mathlib.CategoryTheory.Yoneda",
@@ -5823,6 +5999,22 @@
    "end": 997,
    "start": 987,
    "kind": "def"
+  },
+  "CategoryTheory.isZero_Tor'_succ_of_projective": {
+   "file": "Mathlib/CategoryTheory/Monoidal/Tor.lean",
+   "module": "Mathlib.CategoryTheory.Monoidal.Tor",
+   "line": 63,
+   "end": 65,
+   "start": 62,
+   "kind": "lemma"
+  },
+  "CategoryTheory.isZero_Tor_succ_of_projective": {
+   "file": "Mathlib/CategoryTheory/Monoidal/Tor.lean",
+   "module": "Mathlib.CategoryTheory.Monoidal.Tor",
+   "line": 58,
+   "end": 60,
+   "start": 57,
+   "kind": "lemma"
   },
   "CategoryTheory.pathComposition": {
    "file": "Mathlib/CategoryTheory/PathCategory/Basic.lean",
@@ -5839,6 +6031,14 @@
    "end": 260,
    "start": 256,
    "kind": "def"
+  },
+  "CategoryTheory.projectiveResolution": {
+   "file": "Mathlib/CategoryTheory/Abelian/Projective/Resolution.lean",
+   "module": "Mathlib.CategoryTheory.Abelian.Projective.Resolution",
+   "line": 200,
+   "end": 203,
+   "start": 199,
+   "kind": "abbrev"
   },
   "CategoryTheory.quotientPathsEquiv": {
    "file": "Mathlib/CategoryTheory/PathCategory/Basic.lean",
@@ -5938,6 +6138,22 @@
    "end": 780,
    "start": 770,
    "kind": "theorem"
+  },
+  "ChainComplex": {
+   "file": "Mathlib/Algebra/Homology/HomologicalComplex.lean",
+   "module": "Mathlib.Algebra.Homology.HomologicalComplex",
+   "line": 165,
+   "end": 166,
+   "start": 158,
+   "kind": "abbrev"
+  },
+  "ChainComplex.quasiIso_iff_of_projective": {
+   "file": "Mathlib/Algebra/Homology/DerivedCategory/KProjective.lean",
+   "module": "Mathlib.Algebra.Homology.DerivedCategory.KProjective",
+   "line": 102,
+   "end": 108,
+   "start": 102,
+   "kind": "lemma"
   },
   "Circle.isCoveringMap_exp": {
    "file": "Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean",
@@ -24026,6 +24242,198 @@
    "start": 112,
    "kind": "def"
   },
+  "HomologicalComplex": {
+   "file": "Mathlib/Algebra/Homology/HomologicalComplex.lean",
+   "module": "Mathlib.Algebra.Homology.HomologicalComplex",
+   "line": 59,
+   "end": 63,
+   "start": 49,
+   "kind": "structure"
+  },
+  "HomologicalComplex.Acyclic": {
+   "file": "Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean",
+   "module": "Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex",
+   "line": 721,
+   "end": 721,
+   "start": 720,
+   "kind": "def"
+  },
+  "HomologicalComplex.Hom": {
+   "file": "Mathlib/Algebra/Homology/HomologicalComplex.lean",
+   "module": "Mathlib.Algebra.Homology.HomologicalComplex",
+   "line": 201,
+   "end": 203,
+   "start": 197,
+   "kind": "structure"
+  },
+  "HomologicalComplex.HomologySequence.quasiIso_τ₃": {
+   "file": "Mathlib/Algebra/Homology/HomologySequenceLemmas.lean",
+   "module": "Mathlib.Algebra.Homology.HomologySequenceLemmas",
+   "line": 169,
+   "end": 175,
+   "start": 169,
+   "kind": "lemma"
+  },
+  "HomologicalComplex.HomologySequence.δ_naturality": {
+   "file": "Mathlib/Algebra/Homology/HomologySequenceLemmas.lean",
+   "module": "Mathlib.Algebra.Homology.HomologySequenceLemmas",
+   "line": 57,
+   "end": 60,
+   "start": 56,
+   "kind": "lemma"
+  },
+  "HomologicalComplex.cycles": {
+   "file": "Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean",
+   "module": "Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex",
+   "line": 130,
+   "end": 130,
+   "start": 128,
+   "kind": "def"
+  },
+  "HomologicalComplex.exact_iff_degreewise_exact": {
+   "file": "Mathlib/Algebra/Homology/HomologicalComplexAbelian.lean",
+   "module": "Mathlib.Algebra.Homology.HomologicalComplexAbelian",
+   "line": 61,
+   "end": 66,
+   "start": 61,
+   "kind": "lemma"
+  },
+  "HomologicalComplex.homology": {
+   "file": "Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean",
+   "module": "Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex",
+   "line": 126,
+   "end": 126,
+   "start": 124,
+   "kind": "def"
+  },
+  "HomologicalComplex.homologyFunctor": {
+   "file": "Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean",
+   "module": "Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex",
+   "line": 513,
+   "end": 515,
+   "start": 511,
+   "kind": "def"
+  },
+  "HomologicalComplex.homologyMap": {
+   "file": "Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean",
+   "module": "Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex",
+   "line": 356,
+   "end": 357,
+   "start": 355,
+   "kind": "def"
+  },
+  "HomologicalComplex.homologyMap_add": {
+   "file": "Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean",
+   "module": "Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex",
+   "line": 817,
+   "end": 820,
+   "start": 816,
+   "kind": "lemma"
+  },
+  "HomologicalComplex.homologyMap_comp": {
+   "file": "Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean",
+   "module": "Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex",
+   "line": 396,
+   "end": 398,
+   "start": 395,
+   "kind": "lemma"
+  },
+  "HomologicalComplex.homologyMap_id": {
+   "file": "Mathlib/Algebra/Homology/ShortComplex/HomologicalComplex.lean",
+   "module": "Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex",
+   "line": 382,
+   "end": 383,
+   "start": 381,
+   "kind": "lemma"
+  },
+  "HomologicalComplex.homotopyCofiber": {
+   "file": "Mathlib/Algebra/Homology/HomotopyCofiber.lean",
+   "module": "Mathlib.Algebra.Homology.HomotopyCofiber",
+   "line": 259,
+   "end": 270,
+   "start": 256,
+   "kind": "def"
+  },
+  "HomologicalComplex.shortExact_iff_degreewise_shortExact": {
+   "file": "Mathlib/Algebra/Homology/HomologicalComplexAbelian.lean",
+   "module": "Mathlib.Algebra.Homology.HomologicalComplexAbelian",
+   "line": 68,
+   "end": 75,
+   "start": 68,
+   "kind": "lemma"
+  },
+  "Homotopy": {
+   "file": "Mathlib/Algebra/Homology/Homotopy.lean",
+   "module": "Mathlib.Algebra.Homology.Homotopy",
+   "line": 121,
+   "end": 124,
+   "start": 117,
+   "kind": "structure"
+  },
+  "Homotopy.compLeft": {
+   "file": "Mathlib/Algebra/Homology/Homotopy.lean",
+   "module": "Mathlib.Algebra.Homology.Homotopy",
+   "line": 197,
+   "end": 201,
+   "start": 195,
+   "kind": "def"
+  },
+  "Homotopy.compRight": {
+   "file": "Mathlib/Algebra/Homology/Homotopy.lean",
+   "module": "Mathlib.Algebra.Homology.Homotopy",
+   "line": 189,
+   "end": 193,
+   "start": 187,
+   "kind": "def"
+  },
+  "Homotopy.homologyMap_eq": {
+   "file": "Mathlib/Algebra/Homology/Homotopy.lean",
+   "module": "Mathlib.Algebra.Homology.Homotopy",
+   "line": 889,
+   "end": 891,
+   "start": 889,
+   "kind": "lemma"
+  },
+  "Homotopy.refl": {
+   "file": "Mathlib/Algebra/Homology/Homotopy.lean",
+   "module": "Mathlib.Algebra.Homology.Homotopy",
+   "line": 152,
+   "end": 153,
+   "start": 150,
+   "kind": "def"
+  },
+  "Homotopy.symm": {
+   "file": "Mathlib/Algebra/Homology/Homotopy.lean",
+   "module": "Mathlib.Algebra.Homology.Homotopy",
+   "line": 157,
+   "end": 161,
+   "start": 155,
+   "kind": "def"
+  },
+  "Homotopy.trans": {
+   "file": "Mathlib/Algebra/Homology/Homotopy.lean",
+   "module": "Mathlib.Algebra.Homology.Homotopy",
+   "line": 165,
+   "end": 168,
+   "start": 163,
+   "kind": "def"
+  },
+  "HomotopyEquiv": {
+   "file": "Mathlib/Algebra/Homology/Homotopy.lean",
+   "module": "Mathlib.Algebra.Homology.Homotopy",
+   "line": 692,
+   "end": 702,
+   "start": 686,
+   "kind": "structure"
+  },
+  "HomotopyEquiv.toHomologyIso": {
+   "file": "Mathlib/Algebra/Homology/Homotopy.lean",
+   "module": "Mathlib.Algebra.Homology.Homotopy",
+   "line": 894,
+   "end": 899,
+   "start": 893,
+   "kind": "def"
+  },
   "HomotopyGroup": {
    "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
    "module": "Mathlib.Topology.Homotopy.HomotopyGroup",
@@ -28002,6 +28410,14 @@
    "end": 424,
    "start": 421,
    "kind": "theorem"
+  },
+  "IsFoelner": {
+   "file": "Mathlib/MeasureTheory/Group/FoelnerFilter.lean",
+   "module": "Mathlib.MeasureTheory.Group.FoelnerFilter",
+   "line": 91,
+   "end": 95,
+   "start": 85,
+   "kind": "structure"
   },
   "IsGenericPoint": {
    "file": "Mathlib/Topology/Sober.lean",
@@ -50899,6 +51315,14 @@
    "start": 567,
    "kind": "class"
   },
+  "QuasiIso": {
+   "file": "Mathlib/Algebra/Homology/QuasiIso.lean",
+   "module": "Mathlib.Algebra.Homology.QuasiIso",
+   "line": 140,
+   "end": 141,
+   "start": 137,
+   "kind": "class"
+  },
   "QuasiSeparatedSpace": {
    "file": "Mathlib/Topology/QuasiSeparated.lean",
    "module": "Mathlib.Topology.QuasiSeparated",
@@ -53096,6 +53520,166 @@
    "end": 718,
    "start": 717,
    "kind": "theorem"
+  },
+  "Rep": {
+   "file": "Mathlib/RepresentationTheory/Rep/Basic.lean",
+   "module": "Mathlib.RepresentationTheory.Rep.Basic",
+   "line": 32,
+   "end": 39,
+   "start": 31,
+   "kind": "structure"
+  },
+  "Rep.FiniteCyclicGroup.groupCohomologyIsoEven": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/FiniteCyclic.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupCohomology.FiniteCyclic",
+   "line": 82,
+   "end": 89,
+   "start": 79,
+   "kind": "def"
+  },
+  "Rep.FiniteCyclicGroup.groupCohomologyIsoOdd": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/FiniteCyclic.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupCohomology.FiniteCyclic",
+   "line": 114,
+   "end": 120,
+   "start": 111,
+   "kind": "def"
+  },
+  "Rep.FiniteCyclicGroup.groupHomologyIsoEven": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupHomology/FiniteCyclic.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupHomology.FiniteCyclic",
+   "line": 85,
+   "end": 93,
+   "start": 82,
+   "kind": "def"
+  },
+  "Rep.FiniteCyclicGroup.groupHomologyIsoOdd": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupHomology/FiniteCyclic.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupHomology.FiniteCyclic",
+   "line": 121,
+   "end": 127,
+   "start": 118,
+   "kind": "def"
+  },
+  "Rep.barComplex": {
+   "file": "Mathlib/RepresentationTheory/Homological/Resolution.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.Resolution",
+   "line": 411,
+   "end": 417,
+   "start": 407,
+   "kind": "abbrev"
+  },
+  "Rep.barComplex.d_single": {
+   "file": "Mathlib/RepresentationTheory/Homological/Resolution.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.Resolution",
+   "line": 357,
+   "end": 361,
+   "start": 357,
+   "kind": "lemma"
+  },
+  "Rep.barComplex.isoStandardComplex": {
+   "file": "Mathlib/RepresentationTheory/Homological/Resolution.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.Resolution",
+   "line": 426,
+   "end": 429,
+   "start": 424,
+   "kind": "def"
+  },
+  "Rep.barResolution": {
+   "file": "Mathlib/RepresentationTheory/Homological/Resolution.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.Resolution",
+   "line": 436,
+   "end": 439,
+   "start": 433,
+   "kind": "def"
+  },
+  "Rep.coind": {
+   "file": "Mathlib/RepresentationTheory/Coinduced.lean",
+   "module": "Mathlib.RepresentationTheory.Coinduced",
+   "line": 128,
+   "end": 128,
+   "start": 124,
+   "kind": "abbrev"
+  },
+  "Rep.coinvariantsAdjunction": {
+   "file": "Mathlib/RepresentationTheory/Coinvariants.lean",
+   "module": "Mathlib.RepresentationTheory.Coinvariants",
+   "line": 388,
+   "end": 390,
+   "start": 385,
+   "kind": "def"
+  },
+  "Rep.coinvariantsFunctor": {
+   "file": "Mathlib/RepresentationTheory/Coinvariants.lean",
+   "module": "Mathlib.RepresentationTheory.Coinvariants",
+   "line": 351,
+   "end": 355,
+   "start": 349,
+   "kind": "def"
+  },
+  "Rep.ind": {
+   "file": "Mathlib/RepresentationTheory/Induced.lean",
+   "module": "Mathlib.RepresentationTheory.Induced",
+   "line": 101,
+   "end": 101,
+   "start": 98,
+   "kind": "abbrev"
+  },
+  "Rep.indCoindIso": {
+   "file": "Mathlib/RepresentationTheory/FiniteIndex.lean",
+   "module": "Mathlib.RepresentationTheory.FiniteIndex",
+   "line": 181,
+   "end": 184,
+   "start": 176,
+   "kind": "def"
+  },
+  "Rep.standardComplex": {
+   "file": "Mathlib/RepresentationTheory/Homological/Resolution.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.Resolution",
+   "line": 171,
+   "end": 173,
+   "start": 169,
+   "kind": "def"
+  },
+  "Rep.standardComplex.d_eq": {
+   "file": "Mathlib/RepresentationTheory/Homological/Resolution.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.Resolution",
+   "line": 216,
+   "end": 223,
+   "start": 214,
+   "kind": "theorem"
+  },
+  "Rep.standardComplex.ε": {
+   "file": "Mathlib/RepresentationTheory/Homological/Resolution.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.Resolution",
+   "line": 263,
+   "end": 265,
+   "start": 262,
+   "kind": "def"
+  },
+  "Rep.standardResolution": {
+   "file": "Mathlib/RepresentationTheory/Homological/Resolution.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.Resolution",
+   "line": 324,
+   "end": 326,
+   "start": 323,
+   "kind": "def"
+  },
+  "Representation.Coinvariants": {
+   "file": "Mathlib/RepresentationTheory/Coinvariants.lean",
+   "module": "Mathlib.RepresentationTheory.Coinvariants",
+   "line": 59,
+   "end": 59,
+   "start": 58,
+   "kind": "def"
+  },
+  "Representation.invariants": {
+   "file": "Mathlib/RepresentationTheory/Invariants.lean",
+   "module": "Mathlib.RepresentationTheory.Invariants",
+   "line": 76,
+   "end": 80,
+   "start": 74,
+   "kind": "def"
   },
   "SchwartzMap": {
    "file": "Mathlib/Analysis/Distribution/SchwartzSpace/Basic.lean",
@@ -60654,6 +61238,14 @@
    "start": 110,
    "kind": "theorem"
   },
+  "TopCat.Homotopy.congr_homologyMap_singularChainComplexFunctor": {
+   "file": "Mathlib/AlgebraicTopology/SingularHomology/HomotopyInvariance.lean",
+   "module": "Mathlib.AlgebraicTopology.SingularHomology.HomotopyInvariance",
+   "line": 60,
+   "end": 64,
+   "start": 57,
+   "kind": "lemma"
+  },
   "TopCat.RelativeCWComplex": {
    "file": "Mathlib/Topology/CWComplex/Abstract/Basic.lean",
    "module": "Mathlib.Topology.CWComplex.Abstract.Basic",
@@ -60661,6 +61253,14 @@
    "end": 72,
    "start": 68,
    "kind": "abbrev"
+  },
+  "TopCat.singularHomology₀Iso": {
+   "file": "Mathlib/AlgebraicTopology/SingularHomology/HomologyZero.lean",
+   "module": "Mathlib.AlgebraicTopology.SingularHomology.HomologyZero",
+   "line": 38,
+   "end": 41,
+   "start": 36,
+   "kind": "def"
   },
   "TopologicalAbelianization": {
    "file": "Mathlib/Topology/Algebra/Group/TopologicalAbelianization.lean",
@@ -73523,12 +74123,324 @@
    "start": 478,
    "kind": "theorem"
   },
+  "groupCohomology": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/Basic.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupCohomology.Basic",
+   "line": 181,
+   "end": 182,
+   "start": 178,
+   "kind": "def"
+  },
+  "groupCohomology.H0Iso": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/LowDegree.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupCohomology.LowDegree",
+   "line": 911,
+   "end": 912,
+   "start": 909,
+   "kind": "def"
+  },
+  "groupCohomology.H1Iso": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/LowDegree.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupCohomology.LowDegree",
+   "line": 963,
+   "end": 965,
+   "start": 961,
+   "kind": "def"
+  },
+  "groupCohomology.H1IsoOfIsTrivial": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/LowDegree.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupCohomology.LowDegree",
+   "line": 996,
+   "end": 1001,
+   "start": 994,
+   "kind": "def"
+  },
+  "groupCohomology.IsCoboundary₁": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/LowDegree.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupCohomology.LowDegree",
+   "line": 547,
+   "end": 547,
+   "start": 545,
+   "kind": "def"
+  },
+  "groupCohomology.IsCocycle₁": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/LowDegree.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupCohomology.LowDegree",
+   "line": 496,
+   "end": 496,
+   "start": 494,
+   "kind": "def"
+  },
+  "groupCohomology.coboundaries₁": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/LowDegree.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupCohomology.LowDegree",
+   "line": 414,
+   "end": 415,
+   "start": 412,
+   "kind": "def"
+  },
+  "groupCohomology.cochainsMap": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/Functoriality.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupCohomology.Functoriality",
+   "line": 54,
+   "end": 62,
+   "start": 51,
+   "kind": "def"
+  },
+  "groupCohomology.cocycles₁": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/LowDegree.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupCohomology.LowDegree",
+   "line": 276,
+   "end": 276,
+   "start": 273,
+   "kind": "def"
+  },
+  "groupCohomology.coindIso": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/Shapiro.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupCohomology.Shapiro",
+   "line": 58,
+   "end": 63,
+   "start": 56,
+   "kind": "def"
+  },
+  "groupCohomology.inhomogeneousCochains": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/Basic.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupCohomology.Basic",
+   "line": 119,
+   "end": 125,
+   "start": 116,
+   "kind": "abbrev"
+  },
+  "groupCohomology.inhomogeneousCochainsIso": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/Basic.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupCohomology.Basic",
+   "line": 142,
+   "end": 148,
+   "start": 140,
+   "kind": "def"
+  },
+  "groupCohomology.map": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/Functoriality.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupCohomology.Functoriality",
+   "line": 143,
+   "end": 145,
+   "start": 140,
+   "kind": "abbrev"
+  },
+  "groupCohomology.mapShortComplex₁_exact": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/LongExactSequence.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupCohomology.LongExactSequence",
+   "line": 80,
+   "end": 82,
+   "start": 79,
+   "kind": "lemma"
+  },
+  "groupCohomology.mapShortComplex₂_exact": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/LongExactSequence.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupCohomology.LongExactSequence",
+   "line": 85,
+   "end": 87,
+   "start": 84,
+   "kind": "lemma"
+  },
+  "groupCohomology.mapShortComplex₃_exact": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/LongExactSequence.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupCohomology.LongExactSequence",
+   "line": 90,
+   "end": 92,
+   "start": 89,
+   "kind": "lemma"
+  },
+  "groupCohomology.map_comp": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/Functoriality.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupCohomology.Functoriality",
+   "line": 161,
+   "end": 165,
+   "start": 160,
+   "kind": "lemma"
+  },
+  "groupCohomology.map_id": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/Functoriality.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupCohomology.Functoriality",
+   "line": 158,
+   "end": 158,
+   "start": 157,
+   "kind": "lemma"
+  },
+  "groupCohomology.δ": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/LongExactSequence.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupCohomology.LongExactSequence",
+   "line": 96,
+   "end": 98,
+   "start": 94,
+   "kind": "abbrev"
+  },
+  "groupCohomology.δ_naturality": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/LongExactSequence.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupCohomology.LongExactSequence",
+   "line": 196,
+   "end": 201,
+   "start": 194,
+   "kind": "theorem"
+  },
+  "groupCohomologyIso": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/Basic.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupCohomology.Basic",
+   "line": 208,
+   "end": 211,
+   "start": 205,
+   "kind": "def"
+  },
+  "groupCohomologyIsoExt": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/Basic.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupCohomology.Basic",
+   "line": 199,
+   "end": 203,
+   "start": 197,
+   "kind": "def"
+  },
   "groupFilterBasisOfComm": {
    "file": "Mathlib/Topology/Algebra/FilterBasis.lean",
    "module": "Mathlib.Topology.Algebra.FilterBasis",
    "line": 74,
    "end": 84,
    "start": 71,
+   "kind": "def"
+  },
+  "groupHomology": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupHomology/Basic.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupHomology.Basic",
+   "line": 226,
+   "end": 227,
+   "start": 223,
+   "kind": "def"
+  },
+  "groupHomology.H0Iso": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupHomology/LowDegree.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupHomology.LowDegree",
+   "line": 833,
+   "end": 834,
+   "start": 831,
+   "kind": "def"
+  },
+  "groupHomology.H1AddEquivOfIsTrivial": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupHomology/LowDegree.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupHomology.LowDegree",
+   "line": 990,
+   "end": 1008,
+   "start": 987,
+   "kind": "def"
+  },
+  "groupHomology.chainsMap": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupHomology/Functoriality.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupHomology.Functoriality",
+   "line": 57,
+   "end": 64,
+   "start": 54,
+   "kind": "def"
+  },
+  "groupHomology.indIso": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupHomology/Shapiro.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupHomology.Shapiro",
+   "line": 67,
+   "end": 73,
+   "start": 65,
+   "kind": "def"
+  },
+  "groupHomology.inhomogeneousChains": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupHomology/Basic.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupHomology.Basic",
+   "line": 152,
+   "end": 160,
+   "start": 149,
+   "kind": "abbrev"
+  },
+  "groupHomology.inhomogeneousChains.d_single": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupHomology/Basic.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupHomology.Basic",
+   "line": 131,
+   "end": 135,
+   "start": 130,
+   "kind": "theorem"
+  },
+  "groupHomology.inhomogeneousChainsIso": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupHomology/Basic.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupHomology.Basic",
+   "line": 180,
+   "end": 186,
+   "start": 178,
+   "kind": "def"
+  },
+  "groupHomology.map": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupHomology/Functoriality.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupHomology.Functoriality",
+   "line": 156,
+   "end": 158,
+   "start": 153,
+   "kind": "abbrev"
+  },
+  "groupHomology.mapShortComplex₁_exact": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupHomology/LongExactSequence.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupHomology.LongExactSequence",
+   "line": 77,
+   "end": 79,
+   "start": 76,
+   "kind": "lemma"
+  },
+  "groupHomology.mapShortComplex₂_exact": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupHomology/LongExactSequence.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupHomology.LongExactSequence",
+   "line": 82,
+   "end": 84,
+   "start": 81,
+   "kind": "lemma"
+  },
+  "groupHomology.mapShortComplex₃_exact": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupHomology/LongExactSequence.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupHomology.LongExactSequence",
+   "line": 87,
+   "end": 89,
+   "start": 86,
+   "kind": "lemma"
+  },
+  "groupHomology.map_comp": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupHomology/Functoriality.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupHomology.Functoriality",
+   "line": 175,
+   "end": 179,
+   "start": 174,
+   "kind": "lemma"
+  },
+  "groupHomology.map_id": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupHomology/Functoriality.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupHomology.Functoriality",
+   "line": 171,
+   "end": 172,
+   "start": 170,
+   "kind": "lemma"
+  },
+  "groupHomology.δ": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupHomology/LongExactSequence.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupHomology.LongExactSequence",
+   "line": 93,
+   "end": 95,
+   "start": 91,
+   "kind": "abbrev"
+  },
+  "groupHomologyIso": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupHomology/Basic.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupHomology.Basic",
+   "line": 253,
+   "end": 256,
+   "start": 250,
+   "kind": "def"
+  },
+  "groupHomologyIsoTor": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupHomology/Basic.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupHomology.Basic",
+   "line": 245,
+   "end": 248,
+   "start": 243,
    "kind": "def"
   },
   "group_inseparable_iff": {
@@ -73753,6 +74665,14 @@
    "start": 98,
    "kind": "lemma"
   },
+  "homotopyEquivalences_le_quasiIso": {
+   "file": "Mathlib/Algebra/Homology/QuasiIso.lean",
+   "module": "Mathlib.Algebra.Homology.QuasiIso",
+   "line": 356,
+   "end": 362,
+   "start": 356,
+   "kind": "lemma"
+  },
   "homotopyGroupEquivFundamentalGroup": {
    "file": "Mathlib/Topology/Homotopy/HomotopyGroup.lean",
    "module": "Mathlib.Topology.Homotopy.HomotopyGroup",
@@ -73880,6 +74800,14 @@
    "end": 89,
    "start": 86,
    "kind": "theorem"
+  },
+  "inhomogeneousCochains.d": {
+   "file": "Mathlib/RepresentationTheory/Homological/GroupCohomology/Basic.lean",
+   "module": "Mathlib.RepresentationTheory.Homological.GroupCohomology.Basic",
+   "line": 85,
+   "end": 96,
+   "start": 82,
+   "kind": "def"
   },
   "injective_stoneCechUnit_of_t35Space": {
    "file": "Mathlib/Topology/Separation/CompletelyRegular.lean",
@@ -76826,6 +77754,14 @@
    "start": 27,
    "kind": "theorem"
   },
+  "maxFoelner": {
+   "file": "Mathlib/MeasureTheory/Group/FoelnerFilter.lean",
+   "module": "Mathlib.MeasureTheory.Group.FoelnerFilter",
+   "line": 216,
+   "end": 218,
+   "start": 209,
+   "kind": "def"
+  },
   "maximal_orthonormal_iff_orthogonalComplement_eq_bot": {
    "file": "Mathlib/Analysis/InnerProductSpace/Projection/FiniteDimensional.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional",
@@ -78289,6 +79225,14 @@
    "end": 81,
    "start": 80,
    "kind": "theorem"
+  },
+  "quasiIsoAt_iff_isIso_homologyMap": {
+   "file": "Mathlib/Algebra/Homology/QuasiIso.lean",
+   "module": "Mathlib.Algebra.Homology.QuasiIso",
+   "line": 68,
+   "end": 72,
+   "start": 68,
+   "kind": "lemma"
   },
   "quasispectrum": {
    "file": "Mathlib/Algebra/Algebra/Spectrum/Quasispectrum.lean",

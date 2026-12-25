@@ -84,3 +84,178 @@ def:grothendieck-topology:
       By sieves, with the same three axioms (the maximal sieve covers;
       stability under pull-back; local character, called transitivity).
     checked: 2026-11-29
+
+# Background for the import of l1-homology and bounded cohomology.
+
+def:chain-complex:
+  - decl: [HomologicalComplex, ChainComplex, HomologicalComplex.cycles, HomologicalComplex.homology, HomologicalComplex.Acyclic]
+    match: general
+    note: >-
+      Complexes in a category with zero morphisms, with degrees in any index type and the
+      differentials given by a complex shape. Chain and cochain complexes are the two shapes in
+      which the differential lowers or raises the degree by one. Homology is defined for the short
+      complex around each degree, by a universal property, and not as a quotient of modules.
+    checked: 2026-12-25
+
+def:chain-map:
+  - decl: [HomologicalComplex.Hom, HomologicalComplex.homologyMap, QuasiIso, quasiIsoAt_iff_isIso_homologyMap]
+    match: general
+    note: >-
+      Chain maps are the morphisms of the category of homological complexes. A quasi-isomorphism is
+      defined by the condition that every induced map of short complexes is a quasi-isomorphism, and
+      the last declaration compares it, in each degree, with the condition on homology.
+    checked: 2026-12-25
+
+prop:homology-functor:
+  - decl: [HomologicalComplex.homologyMap_id, HomologicalComplex.homologyMap_comp, HomologicalComplex.homologyMap_add, HomologicalComplex.homologyFunctor]
+    match: partial
+    note: >-
+      Parts (1) and (2), in any preadditive category in which the homology exists. Part (3), on
+      direct sums, is not linked.
+    checked: 2026-12-25
+
+prop:category-of-complexes:
+  - decl: [HomologicalComplex.exact_iff_degreewise_exact, HomologicalComplex.shortExact_iff_degreewise_shortExact]
+    match: general
+    note: >-
+      For complexes of any shape in an abelian category. That the category of complexes is abelian
+      is an instance without a name in the same file.
+    checked: 2026-12-25
+
+thm:long-exact-homology-sequence:
+  - decl: [CategoryTheory.ShortComplex.ShortExact.δ, CategoryTheory.ShortComplex.ShortExact.δ_eq, CategoryTheory.ShortComplex.ShortExact.homology_exact₁, CategoryTheory.ShortComplex.ShortExact.homology_exact₂, CategoryTheory.ShortComplex.ShortExact.homology_exact₃, HomologicalComplex.HomologySequence.δ_naturality]
+    match: general
+    note: >-
+      For complexes of any shape in an abelian category. The connecting homomorphism comes from the
+      snake lemma, and the second declaration describes it by lifting cycles, as in part (1).
+      Exactness is stated at the three kinds of terms separately, and the last declaration is part
+      (3).
+    checked: 2026-12-25
+
+cor:quasi-isomorphism-two-of-three:
+  - decl: HomologicalComplex.HomologySequence.quasiIso_τ₃
+    match: partial
+    note: >-
+      The case in which the maps of the first two complexes are quasi-isomorphisms, for complexes of
+      any shape in an abelian category.
+    checked: 2026-12-25
+
+def:chain-homotopy:
+  - decl: [Homotopy, HomotopyEquiv]
+    match: general
+    note: >-
+      For complexes of any shape in a preadditive category. A homotopy is a structure that contains
+      the family of maps, and the maps between degrees that are not related by the shape are zero. A
+      homotopy equivalence contains its inverse and the two homotopies. A contraction is a homotopy
+      from the identity map to zero, without a name of its own.
+    checked: 2026-12-25
+
+prop:chain-homotopy:
+  - decl: [Homotopy.refl, Homotopy.symm, Homotopy.trans, Homotopy.compRight, Homotopy.compLeft, Homotopy.homologyMap_eq, HomotopyEquiv.toHomologyIso, homotopyEquivalences_le_quasiIso, CategoryTheory.Functor.mapHomotopy]
+    match: general
+    note: >-
+      For complexes of any shape in preadditive categories, and with additive functors between such
+      categories in part (3). The case of contravariant functors is not stated separately.
+    checked: 2026-12-25
+
+def:mapping-cone:
+  - decl: HomologicalComplex.homotopyCofiber
+    match: general
+    note: >-
+      For complexes of any shape in a preadditive category, under the name homotopy cofibre. In each
+      degree the object is the biproduct of the shifted source and the target, with the same signs
+      in the differential.
+    checked: 2026-12-25
+
+prop:mapping-cone:
+  - decl: CochainComplex.quasiIso_iff_acyclic_mappingCone
+    source: tauceti
+    match: partial
+    note: >-
+      Part (1), for cochain complexes with integer degrees in an abelian category. The converse of
+      part (2) is also proved there, in
+      CochainComplex.mappingCone.nonempty_homotopy_id_zero_of_homotopyEquiv.
+    checked: 2026-12-25
+
+def:projective-resolution:
+  - decl: CategoryTheory.ProjectiveResolution
+    match: general
+    note: >-
+      In a category with zero morphisms and a zero object. The complex is indexed by the natural
+      numbers, and the condition on the augmentation is that it is a quasi-isomorphism to the
+      complex with the resolved object in degree zero. Free resolutions of modules are not a
+      separate notion.
+    checked: 2026-12-25
+
+prop:free-resolutions:
+  - decl: [CategoryTheory.ProjectiveResolution.of, CategoryTheory.projectiveResolution]
+    match: partial
+    note: >-
+      Every object of an abelian category with enough projective objects has a projective
+      resolution. That free modules can be taken is not stated.
+    checked: 2026-12-25
+
+thm:comparison-of-resolutions:
+  - decl: [CategoryTheory.ProjectiveResolution.lift, CategoryTheory.ProjectiveResolution.lift_commutes, CategoryTheory.ProjectiveResolution.liftHomotopy, CategoryTheory.ProjectiveResolution.homotopyEquiv]
+    match: partial
+    note: >-
+      In an abelian category, where both complexes are projective resolutions. Here the first
+      complex need not be exact, and the modules of the second one need not be projective.
+    checked: 2026-12-25
+
+cor:acyclic-projective-contractible:
+  - decl: [HomologicalComplex.Acyclic.nonempty_homotopy_id_zero_of_projective_cycles, ChainComplex.projective_cycles_of_projective_homology]
+    source: tauceti
+    match: partial
+    note: >-
+      The first theorem gives a contraction for an acyclic complex of any shape whose cycles are
+      projective. By the second theorem the cycles of a complex of projective objects are projective
+      if its homology is, which holds for an acyclic complex. The two are not combined into one
+      statement.
+    checked: 2026-12-25
+
+thm:quasi-isomorphism-projective:
+  - decl: ChainComplex.quasiIso_iff_of_projective
+    match: general
+    note: >-
+      For chain complexes of projective objects of an abelian category, indexed by the natural
+      numbers, as an equivalence.
+    checked: 2026-12-25
+
+def:tor-ext:
+  - decl: [CategoryTheory.Tor, CategoryTheory.Tor', CategoryTheory.Abelian.Ext, CategoryTheory.ProjectiveResolution.extAddEquivCohomologyClass]
+    match: partial
+    note: >-
+      Tor is defined in a monoidal abelian category, so for modules over a commutative ring only, as
+      a left derived functor in the second or in the first variable. Ext is defined in any abelian
+      category by morphisms in the derived category, and the last declaration computes it from a
+      projective resolution.
+    checked: 2026-12-25
+
+prop:tor-ext:
+  - decl: [CategoryTheory.Abelian.Ext.addEquiv₀, CategoryTheory.Abelian.Ext.eq_zero_of_projective, CategoryTheory.Abelian.Ext.covariantSequence_exact, CategoryTheory.isZero_Tor_succ_of_projective, CategoryTheory.isZero_Tor'_succ_of_projective]
+    match: partial
+    note: >-
+      The three parts for Ext in an abelian category, where the long exact sequence is given by its
+      pieces with six terms. For Tor only part (2), in either variable.
+    checked: 2026-12-25
+
+prop:evaluation-pairing:
+  - decl: [TauCeti.ChainComplex.kronecker, TauCeti.ChainComplex.kronecker_homologyπ_homologyπ, TauCeti.ChainComplex.kronecker_naturality]
+    source: tauceti
+    match: general
+    note: >-
+      For chain complexes in an abelian category that is linear over a ring, under the name
+      Kronecker map. The second declaration is the formula for modules.
+    checked: 2026-12-25
+
+thm:universal-coefficients:
+  - decl: [TauCeti.ChainComplex.extToHomology_injective, TauCeti.ChainComplex.exact_extToHomology_kronecker, TauCeti.ChainComplex.kronecker_surjective_of_isSplitMono, TauCeti.ChainComplex.universalCoefficientEquiv, HomologicalComplex.free_cycles_of_isPrincipalIdealRing, HomologicalComplex.isSplitMono_iCycles_of_isPrincipalIdealRing]
+    source: tauceti
+    match: partial
+    note: >-
+      The exact sequence and a splitting of it, under the hypotheses that the cycles are projective
+      and that their inclusions split, which hold for free modules over a principal ideal domain by
+      the last two declarations. Part (2) is the case of an injective coefficient object,
+      TauCeti.ChainComplex.kronecker_bijective.
+    checked: 2026-12-25
