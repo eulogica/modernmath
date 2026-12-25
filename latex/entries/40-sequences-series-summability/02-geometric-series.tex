@@ -29,11 +29,11 @@ because the product on the left is a telescoping sum. Thus $\sum_{k=0}^{n-1}r^k=
 
 The powers of $|r|$ tend to $0$. This is immediate if $r=0$. If $0<\varrho=|r|<1$, set $s=(1-\varrho)/\varrho$, so $s>0$ and $\varrho=1/(1+s)$. The inequality $(1+s)^n\ge1+ns$ holds for every integer $n\ge0$: it is equality for $n=0$, and if it holds for $n$ then $(1+s)^{n+1}\ge(1+ns)(1+s)=1+(n+1)s+ns^2\ge1+(n+1)s$. Hence $\varrho^n\le1/(ns)$ for $n\ge1$. The usual order of $\mathbb{R}$ is Archimedean (Definition~\ref{def:archimedean}), so for every $\varepsilon>0$ there is an integer $N>1/(\varepsilon s)$, and then $\varrho^n<\varepsilon$ for all $n\ge N$. Therefore $r^n\to0$, and the ordered partial sums tend to $1/(1-r)$.
 
-Let $a=1/(1-r)$, and let $\varepsilon>0$. The identity above gives $\bigl|\sum_{k=0}^{M-1}r^k-a\bigr|=|r|^M/|1-r|$. Since $|1-r|\ge1-|r|$, this is at most $|r|^M/(1-|r|)$. Choose an integer $N\ge0$ such that $|r|^N/(1-|r|)<\varepsilon$. If $G$ is a finite set of natural numbers containing $\{0,\ldots,N-1\}$, choose an integer $M\ge N$ such that $G\subseteq\{0,\ldots,M-1\}$. The difference between the partial sum up to $M$ and the sum of the family over $G$ is a sum of powers $r^k$ with $k\ge N$, so its absolute value is at most
+Let $a=1/(1-r)$, and let $\varepsilon>0$. The identity above gives $\bigl|\sum_{k=0}^{M-1}r^k-a\bigr|=|r|^M/|1-r|$. Since $|1-r|\ge1-|r|$, this is at most $|r|^M/(1-|r|)$. Choose an integer $N\ge0$ such that $|r|^N/(1-|r|)<\varepsilon/2$. If $G$ is a finite set of natural numbers containing $\{0,\ldots,N-1\}$, choose an integer $M\ge N$ such that $G\subseteq\{0,\ldots,M-1\}$. The difference between the partial sum up to $M$ and the sum of the family over $G$ is a sum of powers $r^k$ with $k\ge N$, so its absolute value is at most
 \[
-\sum_{k=N}^{M-1}|r|^k=|r|^N\frac{1-|r|^{M-N}}{1-|r|}\le\frac{|r|^N}{1-|r|}<\varepsilon.
+\sum_{k=N}^{M-1}|r|^k=|r|^N\frac{1-|r|^{M-N}}{1-|r|}\le\frac{|r|^N}{1-|r|}<\frac{\varepsilon}2.
 \]
-The partial sum up to $M$ differs from $a$ by less than $\varepsilon$ as well. The sum over $G$ then differs from $a$ by less than $2\varepsilon$. So the family has sum $a$ (Definition~\ref{def:has-sum}), and $a$ is the sum (Definition~\ref{def:tsum}).
+The partial sum up to $M$ differs from $a$ by less than $\varepsilon/2$ as well. By the triangle inequality, the sum over $G$ differs from $a$ by less than $\varepsilon$. So the family has sum $a$ (Definition~\ref{def:has-sum}), and $a$ is the sum (Definition~\ref{def:tsum}).
 
 If $0\le r<1$, every term is nonnegative and $a=1/(1-r)\ge1$ is nonnegative, so the equality is equally the sum computed in the nonnegative reals.
 \end{proof}
@@ -54,7 +54,7 @@ If $0\le r<1$, every term is nonnegative and $a=1/(1-r)\ge1$ is nonnegative, so 
 \]
 so $\sum_{k=0}^{n-1}\xi^k=(1-\xi^n)(1-\xi)^{-1}$. The difference between this partial sum and $(1-\xi)^{-1}$ is $-\xi^n(1-\xi)^{-1}$, whose norm is $\|\xi\|^n\,\|(1-\xi)^{-1}\|$ and therefore tends to $0$.
 
-Let $a=(1-\xi)^{-1}$ and let $\varepsilon>0$. Choose $N$ so that $\|\xi\|^N/(1-\|\xi\|)<\varepsilon$ and $\|\xi\|^N\,\|(1-\xi)^{-1}\|<\varepsilon$. If a finite set $G$ contains $\{0,\ldots,N-1\}$, and $M\ge N$ is large enough that $G$ is contained in $\{0,\ldots,M-1\}$, the difference between the partial sum up to $M$ and the sum over $G$ is a sum of terms $\xi^k$ with $k\ge N$. The triangle inequality and the finite geometric sum give it a norm at most $\|\xi\|^N/(1-\|\xi\|)<\varepsilon$. The partial sum up to $M$ differs from $a$ by a vector of norm less than $\varepsilon$. So the family has sum $a$.
+Let $a=(1-\xi)^{-1}$ and let $\varepsilon>0$. Choose $N$ so that $\|\xi\|^N/(1-\|\xi\|)<\varepsilon/2$ and $\|\xi\|^N\,\|(1-\xi)^{-1}\|<\varepsilon/2$. If a finite set $G$ contains $\{0,\ldots,N-1\}$, and $M\ge N$ is large enough that $G$ is contained in $\{0,\ldots,M-1\}$, the difference between the partial sum up to $M$ and the sum over $G$ is a sum of terms $\xi^k$ with $k\ge N$. The triangle inequality and the finite geometric sum give it a norm at most $\|\xi\|^N/(1-\|\xi\|)<\varepsilon/2$. The partial sum up to $M$ differs from $a$ by a vector of norm less than $\varepsilon/2$. The triangle inequality puts the sum over $G$ at distance less than $\varepsilon$ from $a$. So the family has sum $a$.
 
 (2) By induction, $\|u_n\|\le\|\xi\|^{n+1}$: the case $n=0$ is equality, and $\|u_{n+1}\|=\|u_n\xi\|\le\|u_n\|\,\|\xi\|$. Let $\varrho=\|\xi\|$, so $0\le\varrho<1$. If $t$ is a finite set of integers and every element of $t$ is at least $N$, choose $M$ large enough that $t$ is contained in $\{N,\ldots,M-1\}$. Then
 \[
