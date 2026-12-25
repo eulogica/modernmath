@@ -2584,6 +2584,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Algebra.FiniteType.isNoetherianRing",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/FiniteType.lean",
+  "kind": "theorem",
+  "line": 182,
+  "labels": [
+   "cor:noetherian-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.HasGoingDown",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/GoingDown.lean",
+  "kind": "class",
+  "line": 43,
+  "labels": [
+   "thm:going-down"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.IsIntegral",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/IntegralClosure/Algebra/Defs.lean",
+  "kind": "class",
+  "line": 36,
+  "labels": [
+   "def:integral-element"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.IsIntegral.isField_iff_isField",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/IntegralClosure/IsIntegralClosure/Basic.lean",
+  "kind": "theorem",
+  "line": 688,
+  "labels": [
+   "lem:integral-extensions-of-fields"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.IsIntegral.quotient",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/IntegralClosure/IsIntegralClosure/Basic.lean",
+  "kind": "instance",
+  "line": 644,
+  "labels": [
+   "prop:integral-quotients-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Algebra.finite_iff_isIntegral_and_finiteType",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/IntegralClosure/IsIntegralClosure/Basic.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "cor:integral-closure-is-a-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AntilipschitzWith",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
@@ -10994,6 +11072,45 @@
   "line": 320,
   "labels": [
    "prop:circle-cut-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ClassGroup",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/ClassGroup/Basic.lean",
+  "kind": "def",
+  "line": 91,
+  "labels": [
+   "def:ideal-class-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ClassGroup.equiv",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/ClassGroup/Basic.lean",
+  "kind": "def",
+  "line": 183,
+  "labels": [
+   "def:ideal-class-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ClassGroup.mk0",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/ClassGroup/Basic.lean",
+  "kind": "def",
+  "line": 257,
+  "labels": [
+   "def:ideal-class-group"
   ],
   "sha256": null,
   "group": 2,
@@ -35076,6 +35193,123 @@
   "review": "Mathlib"
  },
  {
+  "decl": "FractionalIdeal",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/FractionalIdeal/Basic.lean",
+  "kind": "def",
+  "line": 85,
+  "labels": [
+   "def:fractional-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FractionalIdeal.count_finsuppProd",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/DedekindDomain/Factorization.lean",
+  "kind": "theorem",
+  "line": 622,
+  "labels": [
+   "cor:dedekind-fractional-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FractionalIdeal.count_mono",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/DedekindDomain/Factorization.lean",
+  "kind": "theorem",
+  "line": 660,
+  "labels": [
+   "cor:dedekind-fractional-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FractionalIdeal.count_mul",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/DedekindDomain/Factorization.lean",
+  "kind": "theorem",
+  "line": 473,
+  "labels": [
+   "cor:dedekind-fractional-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FractionalIdeal.fg_of_isUnit",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/FractionalIdeal/Operations.lean",
+  "kind": "theorem",
+  "line": 208,
+  "labels": [
+   "prop:invertible-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FractionalIdeal.finprod_heightOneSpectrum_factorization'",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/DedekindDomain/Factorization.lean",
+  "kind": "theorem",
+  "line": 671,
+  "labels": [
+   "cor:dedekind-fractional-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FractionalIdeal.inv_eq",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/FractionalIdeal/Inverse.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "def:fractional-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FractionalIdeal.right_inverse_eq",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/FractionalIdeal/Inverse.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "prop:invertible-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FractionalIdeal.spanSingleton_mul_inv",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/FractionalIdeal/Inverse.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "prop:invertible-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "FrechetUrysohnSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/Defs/Sequences.lean",
@@ -40826,6 +41060,20 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Ideal.IsIntegral.under_lt_under",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/GoingUp.lean",
+  "kind": "theorem",
+  "line": 238,
+  "labels": [
+   "cor:integral-chains",
+   "thm:lying-over"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Ideal.IsMaximal",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Ideal/Maximal.lean",
@@ -40872,6 +41120,45 @@
   "line": 156,
   "labels": [
    "prop:prime-ideal-quotients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.IsMinimalPrimaryDecomposition.minimalPrimes_subset_image_radical",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Lasker.lean",
+  "kind": "lemma",
+  "line": 221,
+  "labels": [
+   "thm:primary-decomposition-first-uniqueness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.IsPrimary",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/IsPrimary.lean",
+  "kind": "abbrev",
+  "line": 31,
+  "labels": [
+   "def:primary-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.IsPrimary.inf",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/IsPrimary.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "prop:primary-ideals"
   ],
   "sha256": null,
   "group": 2,
@@ -41008,6 +41295,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Ideal.dvd_iff_le",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/DedekindDomain/Ideal/Basic.lean",
+  "kind": "theorem",
+  "line": 393,
+  "labels": [
+   "cor:dedekind-fractional-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Ideal.eq_top_of_norm_lt_one",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Ring/Units.lean",
@@ -41015,6 +41315,33 @@
   "line": 215,
   "labels": [
    "prop:closed-maximal-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.exists_ideal_le_liesOver_of_le",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/GoingDown.lean",
+  "kind": "lemma",
+  "line": 49,
+  "labels": [
+   "thm:going-down"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.exists_ideal_over_prime_of_isIntegral",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/GoingUp.lean",
+  "kind": "theorem",
+  "line": 349,
+  "labels": [
+   "cor:integral-chains",
+   "thm:lying-over"
   ],
   "sha256": null,
   "group": 2,
@@ -41047,6 +41374,162 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Ideal.exists_minimalPrimes_le",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/MinimalPrime/Basic.lean",
+  "kind": "theorem",
+  "line": 73,
+  "labels": [
+   "prop:minimal-primes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.exists_pow_inf_eq_pow_smul",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Filtration.lean",
+  "kind": "theorem",
+  "line": 387,
+  "labels": [
+   "thm:artin-rees"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.exists_radical_pow_le_of_fg",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Finiteness/Ideal.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "prop:power-of-the-radical"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.finite_minimalPrimes_of_isNoetherianRing",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/MinimalPrime/Noetherian.lean",
+  "kind": "lemma",
+  "line": 27,
+  "labels": [
+   "thm:finitely-many-minimal-primes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.iInf_pow_eq_bot_of_isDomain",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Filtration.lean",
+  "kind": "theorem",
+  "line": 462,
+  "labels": [
+   "thm:krull-intersection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.iInf_pow_eq_bot_of_isLocalRing",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Filtration.lean",
+  "kind": "theorem",
+  "line": 430,
+  "labels": [
+   "thm:krull-intersection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.iInf_pow_smul_eq_bot_of_le_jacobson",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Filtration.lean",
+  "kind": "theorem",
+  "line": 414,
+  "labels": [
+   "thm:krull-intersection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.isMaximal_of_isIntegral_of_isMaximal_under",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/GoingUp.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [
+   "thm:lying-over"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.isMaximal_under_of_isIntegral_of_isMaximal",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/GoingUp.lean",
+  "kind": "theorem",
+  "line": 219,
+  "labels": [
+   "thm:lying-over"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.isPrimary_finsetInf",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/IsPrimary.lean",
+  "kind": "lemma",
+  "line": 67,
+  "labels": [
+   "prop:primary-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.isPrimary_iff",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/IsPrimary.lean",
+  "kind": "lemma",
+  "line": 35,
+  "labels": [
+   "def:primary-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.isPrimary_of_isMaximal_radical",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/IsPrimary.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "prop:primary-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Ideal.isPrime_of_maximally_disjoint",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Ideal/Maximal.lean",
@@ -41060,6 +41543,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Ideal.isPrime_radical",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/IsPrimary.lean",
+  "kind": "theorem",
+  "line": 45,
+  "labels": [
+   "prop:primary-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.mem_iInf_smul_pow_eq_bot_iff",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Filtration.lean",
+  "kind": "theorem",
+  "line": 391,
+  "labels": [
+   "thm:krull-intersection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Ideal.mem_of_localization_maximal",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/LocalProperties/Basic.lean",
@@ -41067,6 +41576,32 @@
   "line": 533,
   "labels": [
    "prop:local-membership"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.minimalPrimes",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/MinimalPrime/Basic.lean",
+  "kind": "abbrev",
+  "line": 55,
+  "labels": [
+   "def:minimal-prime-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.minimalPrimes_eq_empty_iff",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/MinimalPrime/Basic.lean",
+  "kind": "theorem",
+  "line": 164,
+  "labels": [
+   "prop:minimal-primes"
   ],
   "sha256": null,
   "group": 2,
@@ -41151,6 +41686,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Ideal.sInf_minimalPrimes",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/MinimalPrime/Basic.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "prop:minimal-primes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Ideal.subset_union_prime",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/Ideal/Operations.lean",
@@ -41184,6 +41732,19 @@
   "line": 90,
   "labels": [
    "thm:characters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ideal.uniqueFactorizationMonoid",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/DedekindDomain/Ideal/Basic.lean",
+  "kind": "instance",
+  "line": 434,
+  "labels": [
+   "thm:dedekind-ideals"
   ],
   "sha256": null,
   "group": 2,
@@ -41821,6 +42382,19 @@
   "line": 51,
   "labels": [
    "prop:alexandrov-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InfIrred.isPrimary",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Lasker.lean",
+  "kind": "lemma",
+  "line": 244,
+  "labels": [
+   "lem:irreducible-ideals-are-primary"
   ],
   "sha256": null,
   "group": 2,
@@ -42934,6 +43508,71 @@
   "line": 120,
   "labels": [
    "prop:approximate-subgroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsArtinianRing.equivPi",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Artinian/Module.lean",
+  "kind": "def",
+  "line": 624,
+  "labels": [
+   "thm:commutative-artinian-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsArtinianRing.isNilpotent_nilradical",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Artinian/Ring.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "thm:commutative-artinian-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsArtinianRing.quotNilradicalPowEquivPi",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Artinian/Module.lean",
+  "kind": "def",
+  "line": 616,
+  "labels": [
+   "thm:commutative-artinian-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsArtinianRing.setOfPred_isMaximal_finite",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Artinian/Module.lean",
+  "kind": "lemma",
+  "line": 508,
+  "labels": [
+   "thm:commutative-artinian-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsAssociatedPrime",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/AssociatedPrime/Basic.lean",
+  "kind": "def",
+  "line": 99,
+  "labels": [
+   "def:associated-prime-ideal"
   ],
   "sha256": null,
   "group": 2,
@@ -45991,6 +46630,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsDedekindDomain",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/DedekindDomain/Basic.lean",
+  "kind": "class",
+  "line": 149,
+  "labels": [
+   "def:dedekind-domain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsDedekindDomain.exists_add_spanSingleton_mul_eq",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/DedekindDomain/Factorization.lean",
+  "kind": "lemma",
+  "line": 782,
+  "labels": [
+   "prop:dedekind-two-generators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsDedekindDomain.exists_eq_span_pair",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/DedekindDomain/Factorization.lean",
+  "kind": "lemma",
+  "line": 776,
+  "labels": [
+   "prop:dedekind-two-generators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsDenseEmbedding",
   "source": "mathlib",
   "file": "Mathlib/Topology/DenseEmbedding.lean",
@@ -46395,6 +47073,97 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsDiscreteValuationRing",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/DiscreteValuationRing/Basic.lean",
+  "kind": "class",
+  "line": 56,
+  "labels": [
+   "def:discrete-valuation-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsDiscreteValuationRing.TFAE",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/DiscreteValuationRing/TFAE.lean",
+  "kind": "theorem",
+  "line": 208,
+  "labels": [
+   "thm:discrete-valuation-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsDiscreteValuationRing.eq_unit_mul_pow_irreducible",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/DiscreteValuationRing/Basic.lean",
+  "kind": "theorem",
+  "line": 336,
+  "labels": [
+   "thm:discrete-valuation-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsDiscreteValuationRing.irreducible_iff_uniformizer",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/DiscreteValuationRing/Basic.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "thm:discrete-valuation-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsDiscreteValuationRing.ofHasUnitMulPowIrreducibleFactorization",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/DiscreteValuationRing/Basic.lean",
+  "kind": "theorem",
+  "line": 291,
+  "labels": [
+   "thm:discrete-valuation-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsDiscreteValuationRing.unit_mul_pow_congr_pow",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/DiscreteValuationRing/Basic.lean",
+  "kind": "theorem",
+  "line": 372,
+  "labels": [
+   "thm:discrete-valuation-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsDiscreteValuationRing.unit_mul_pow_congr_unit",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/DiscreteValuationRing/Basic.lean",
+  "kind": "theorem",
+  "line": 387,
+  "labels": [
+   "thm:discrete-valuation-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsEvenlyCovered",
   "source": "mathlib",
   "file": "Mathlib/Topology/Covering/Basic.lean",
@@ -46467,6 +47236,19 @@
   "line": 421,
   "labels": [
    "prop:fibre-bundle-projection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsFractional",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/FractionalIdeal/Basic.lean",
+  "kind": "def",
+  "line": 73,
+  "labels": [
+   "def:fractional-ideal"
   ],
   "sha256": null,
   "group": 2,
@@ -47032,6 +47814,123 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsIntegral",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/IntegralClosure/IsIntegral/Defs.lean",
+  "kind": "def",
+  "line": 53,
+  "labels": [
+   "def:integral-element"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsIntegral.fg_adjoin_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/IntegralClosure/IsIntegral/Basic.lean",
+  "kind": "theorem",
+  "line": 110,
+  "labels": [
+   "thm:integral-finite-criterion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsIntegral.of_mem_of_fg",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/IntegralClosure/Algebra/Basic.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "thm:integral-finite-criterion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsIntegralClosure.finite",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/DedekindDomain/IntegralClosure.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [
+   "thm:dedekind-integral-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsIntegralClosure.isDedekindDomain",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/DedekindDomain/IntegralClosure.lean",
+  "kind": "theorem",
+  "line": 220,
+  "labels": [
+   "thm:dedekind-integral-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsIntegralClosure.isFractionRing_of_finite_extension",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Localization/Integral.lean",
+  "kind": "theorem",
+  "line": 416,
+  "labels": [
+   "thm:dedekind-integral-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsIntegrallyClosed",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/IntegralClosure/IntegrallyClosed.lean",
+  "kind": "abbrev",
+  "line": 74,
+  "labels": [
+   "def:integral-element"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsIntegrallyClosed.of_localization_maximal",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/LocalProperties/IntegrallyClosed.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "prop:integrally-closed-domains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsIntegrallyClosedIn",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/IntegralClosure/IntegrallyClosed.lean",
+  "kind": "abbrev",
+  "line": 66,
+  "labels": [
+   "def:integral-element"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsIrreducible",
   "source": "mathlib",
   "file": "Mathlib/Topology/Irreducible.lean",
@@ -47065,6 +47964,19 @@
   "line": 67,
   "labels": [
    "prop:irreducible-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsJacobsonRing",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Jacobson/Ring.lean",
+  "kind": "class",
+  "line": 64,
+  "labels": [
+   "def:jacobson-ring"
   ],
   "sha256": null,
   "group": 2,
@@ -47130,6 +48042,19 @@
   "line": 106,
   "labels": [
    "prop:suprema-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLasker",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Lasker.lean",
+  "kind": "def",
+  "line": 38,
+  "labels": [
+   "def:primary-decomposition"
   ],
   "sha256": null,
   "group": 2,
@@ -47771,6 +48696,45 @@
   "line": 939,
   "labels": [
    "thm:localisation-universal-property"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocalization.integralClosure",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Localization/Integral.lean",
+  "kind": "lemma",
+  "line": 457,
+  "labels": [
+   "prop:integral-quotients-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocalization.isDedekindDomain",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/DedekindDomain/Dvr.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "thm:dedekind-localisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocalization.isNoetherianRing",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Localization/Submodule.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "cor:noetherian-permanence"
   ],
   "sha256": null,
   "group": 2,
@@ -48591,6 +49555,45 @@
   "line": 146,
   "labels": [
    "prop:progression-free-freiman"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsNoetherianRing.exists_relSeries_isQuotientEquivQuotientPrime",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/AssociatedPrime/Finiteness.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "thm:prime-filtration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsNoetherianRing.isNilpotent_nilradical",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Noetherian/Nilpotent.lean",
+  "kind": "theorem",
+  "line": 25,
+  "labels": [
+   "prop:power-of-the-radical"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsNoetherianRing.of_prime",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Noetherian/OfPrime.lean",
+  "kind": "theorem",
+  "line": 66,
+  "labels": [
+   "thm:cohen-noetherian"
   ],
   "sha256": null,
   "group": 2,
@@ -49960,6 +50963,45 @@
   "line": 379,
   "labels": [
    "prop:irreducible-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPrincipalIdealRing.isDedekindDomain",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/DedekindDomain/Basic.lean",
+  "kind": "instance",
+  "line": 175,
+  "labels": [
+   "prop:dedekind-principal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPrincipalIdealRing.of_finite_maximals",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/DedekindDomain/PID.lean",
+  "kind": "theorem",
+  "line": 158,
+  "labels": [
+   "prop:dedekind-principal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPrincipalIdealRing.of_isDedekindDomain_of_uniqueFactorizationMonoid",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/DedekindDomain/PID.lean",
+  "kind": "theorem",
+  "line": 244,
+  "labels": [
+   "prop:dedekind-principal"
   ],
   "sha256": null,
   "group": 2,
@@ -66363,6 +67405,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Module.associatedPrimes.minimalPrimes_annihilator_subset_associatedPrimes",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/AssociatedPrime/Localization.lean",
+  "kind": "lemma",
+  "line": 129,
+  "labels": [
+   "prop:minimal-primes-are-associated"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Module.finrank",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Dimension/Finrank.lean",
@@ -67170,6 +68225,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MvPolynomial.IsPrime.vanishingIdeal_zeroLocus",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Nullstellensatz.lean",
+  "kind": "theorem",
+  "line": 184,
+  "labels": [
+   "cor:nullstellensatz-correspondence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MvPolynomial.combinatorial_nullstellensatz_exists_eval_ne_zero",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/Nullstellensatz.lean",
@@ -67203,6 +68271,99 @@
   "line": 62,
   "labels": [
    "lem:polynomial-vanishing-grid"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MvPolynomial.isMaximal_iff_eq_vanishingIdeal_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Nullstellensatz.lean",
+  "kind": "theorem",
+  "line": 165,
+  "labels": [
+   "cor:maximal-ideals-polynomial-rings",
+   "cor:nullstellensatz-correspondence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MvPolynomial.isNoetherianRing",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Basic.lean",
+  "kind": "instance",
+  "line": 932,
+  "labels": [
+   "thm:hilbert-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MvPolynomial.vanishingIdeal",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Nullstellensatz.lean",
+  "kind": "def",
+  "line": 62,
+  "labels": [
+   "def:algebraic-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MvPolynomial.vanishingIdeal_zeroLocus_eq_radical",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Nullstellensatz.lean",
+  "kind": "theorem",
+  "line": 172,
+  "labels": [
+   "cor:nullstellensatz-correspondence",
+   "thm:nullstellensatz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MvPolynomial.zeroLocus",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Nullstellensatz.lean",
+  "kind": "def",
+  "line": 40,
+  "labels": [
+   "def:algebraic-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MvPolynomial.zeroLocus_span",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Nullstellensatz.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "def:algebraic-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MvPolynomial.zeroLocus_vanishingIdeal_galoisConnection",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Nullstellensatz.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "cor:nullstellensatz-correspondence"
   ],
   "sha256": null,
   "group": 2,
@@ -80442,6 +81603,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Polynomial.coeff_mem_radical_span_coeff_of_dvd",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/IntegralClosure/GoingDown.lean",
+  "kind": "lemma",
+  "line": 29,
+  "labels": [
+   "prop:integral-minimal-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.exists_monic_aeval_eq_zero_forall_mem_of_mem_map",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/IntegralClosure/Algebra/Ideal.lean",
+  "kind": "lemma",
+  "line": 92,
+  "labels": [
+   "prop:integral-minimal-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Polynomial.isCoveringMapOn_eval",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Complex/CoveringMap.lean",
@@ -80449,6 +81636,19 @@
   "line": 61,
   "labels": [
    "prop:polynomial-coverings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Polynomial.isNoetherianRing",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/Basic.lean",
+  "kind": "theorem",
+  "line": 756,
+  "labels": [
+   "thm:hilbert-basis"
   ],
   "sha256": null,
   "group": 2,
@@ -81543,6 +82743,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "PrimeSpectrum.exists_primeSpectrum_prod_le",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Spectrum/Prime/Basic.lean",
+  "kind": "theorem",
+  "line": 438,
+  "labels": [
+   "thm:finitely-many-minimal-primes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "PrimitiveSpectrum.OrderGenerates",
   "source": "mathlib",
   "file": "Mathlib/Topology/Order/HullKernel.lean",
@@ -82568,6 +83781,19 @@
   "line": 365,
   "labels": [
    "prop:primitive-recursive-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrincipalIdealRing.to_uniqueFactorizationMonoid",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/PrincipalIdealDomain.lean",
+  "kind": "instance",
+  "line": 369,
+  "labels": [
+   "prop:dedekind-principal"
   ],
   "sha256": null,
   "group": 2,
@@ -86945,6 +88171,45 @@
   "line": 717,
   "labels": [
    "prop:relation-closures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ring.DimensionLEOne",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/DedekindDomain/Basic.lean",
+  "kind": "class",
+  "line": 57,
+  "labels": [
+   "def:dedekind-domain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ring.DimensionLEOne.of_isIntegral",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/DedekindDomain/Basic.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "cor:integral-chains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ring.krullDimLE_zero_iff",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/KrullDimension/Basic.lean",
+  "kind": "lemma",
+  "line": 104,
+  "labels": [
+   "thm:commutative-artinian-rings"
   ],
   "sha256": null,
   "group": 2,
@@ -96040,6 +97305,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Submodule.IsLasker.exists_isMinimalPrimaryDecomposition",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Lasker.lean",
+  "kind": "lemma",
+  "line": 109,
+  "labels": [
+   "thm:lasker-noether"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.IsMinimalPrimaryDecomposition",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Lasker.lean",
+  "kind": "structure",
+  "line": 102,
+  "labels": [
+   "def:primary-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.IsMinimalPrimaryDecomposition.comap_localized₀_eq_iInf",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Lasker.lean",
+  "kind": "lemma",
+  "line": 197,
+  "labels": [
+   "thm:primary-decomposition-second-uniqueness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.IsMinimalPrimaryDecomposition.image_radical_eq_associated_primes",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Lasker.lean",
+  "kind": "lemma",
+  "line": 127,
+  "labels": [
+   "thm:primary-decomposition-first-uniqueness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Submodule.IsOrtho",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/Orthogonal.lean",
@@ -96047,6 +97364,19 @@
   "line": 259,
   "labels": [
    "def:orthonormal-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.IsPrimary.radical_colon_singleton_of_notMem",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/IsPrimary.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "prop:primary-ideals"
   ],
   "sha256": null,
   "group": 2,
@@ -96349,6 +97679,19 @@
   "line": 309,
   "labels": [
    "prop:orthogonal-projection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Submodule.isLasker",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Lasker.lean",
+  "kind": "lemma",
+  "line": 274,
+  "labels": [
+   "thm:lasker-noether"
   ],
   "sha256": null,
   "group": 2,
@@ -109015,6 +110358,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "UniqueFactorizationMonoid.instIsIntegrallyClosed",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Polynomial/RationalRoot.lean",
+  "kind": "instance",
+  "line": 137,
+  "labels": [
+   "prop:integrally-closed-domains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Unitary.argSelfAdjoint",
   "source": "mathlib",
   "file": "Mathlib/Analysis/CStarAlgebra/Unitary/Connected.lean",
@@ -113742,6 +115098,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "associatedPrimes",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/AssociatedPrime/Basic.lean",
+  "kind": "def",
+  "line": 104,
+  "labels": [
+   "def:associated-prime-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "associatedPrimes.eq_singleton_of_isPrimary",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/AssociatedPrime/Basic.lean",
+  "kind": "theorem",
+  "line": 288,
+  "labels": [
+   "prop:associated-primes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "associatedPrimes.finite",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/AssociatedPrime/Finiteness.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "thm:prime-filtration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "associatedPrimes.nonempty",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/AssociatedPrime/Basic.lean",
+  "kind": "theorem",
+  "line": 227,
+  "labels": [
+   "prop:associated-primes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "associatedPrimes.subset_of_injective",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/AssociatedPrime/Basic.lean",
+  "kind": "theorem",
+  "line": 169,
+  "labels": [
+   "prop:associated-primes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "associatedPrimes.subset_union_of_exact",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/AssociatedPrime/Basic.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [
+   "prop:associated-primes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ax_grothendieck_of_definable",
   "source": "mathlib",
   "file": "Mathlib/FieldTheory/AxGrothendieck.lean",
@@ -113983,6 +115417,19 @@
   "line": 56,
   "labels": [
    "prop:dimension-of-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "biUnion_associatedPrimes_eq_zero_divisors",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/AssociatedPrime/Basic.lean",
+  "kind": "theorem",
+  "line": 233,
+  "labels": [
+   "prop:associated-primes"
   ],
   "sha256": null,
   "group": 2,
@@ -114296,6 +115743,19 @@
   "line": 252,
   "labels": [
    "thm:cantor-set-ternary"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "card_classGroup_eq_one_iff",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/ClassGroup/Basic.lean",
+  "kind": "theorem",
+  "line": 455,
+  "labels": [
+   "prop:dedekind-principal"
   ],
   "sha256": null,
   "group": 2,
@@ -118802,6 +120262,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "exists_finite_inj_algHom_of_fg",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/NoetherNormalization.lean",
+  "kind": "theorem",
+  "line": 295,
+  "labels": [
+   "thm:noether-normalisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "exists_forall_closed_ball_dist_add_le_two_sub",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Convex/Uniform.lean",
@@ -118966,6 +120439,19 @@
   "line": 419,
   "labels": [
    "thm:fodor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_le_isAssociatedPrime_of_isNoetherianRing",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/AssociatedPrime/Basic.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "prop:associated-primes"
   ],
   "sha256": null,
   "group": 2,
@@ -119454,6 +120940,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "fg_adjoin_of_finite",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/IntegralClosure/IsIntegral/Basic.lean",
+  "kind": "theorem",
+  "line": 223,
+  "labels": [
+   "cor:integral-closure-is-a-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "finite_of_compact_of_discrete",
   "source": "mathlib",
   "file": "Mathlib/Topology/Compactness/Compact.lean",
@@ -119461,6 +120960,20 @@
   "line": 911,
   "labels": [
    "prop:compact-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "finite_of_finite_type_of_isJacobsonRing",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Jacobson/Ring.lean",
+  "kind": "lemma",
+  "line": 696,
+  "labels": [
+   "cor:zariski-lemma",
+   "thm:nullstellensatz-jacobson-rings"
   ],
   "sha256": null,
   "group": 2,
@@ -120943,6 +122456,46 @@
   "review": "Mathlib"
  },
  {
+  "decl": "integralClosure",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/IntegralClosure/Algebra/Basic.lean",
+  "kind": "def",
+  "line": 223,
+  "labels": [
+   "cor:integral-closure-is-a-ring",
+   "def:integral-element"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "integralClosure.isDedekindDomain",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/DedekindDomain/IntegralClosure.lean",
+  "kind": "theorem",
+  "line": 234,
+  "labels": [
+   "thm:dedekind-integral-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "integralClosure_idem",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/IntegralClosure/IsIntegralClosure/Basic.lean",
+  "kind": "theorem",
+  "line": 707,
+  "labels": [
+   "cor:integral-closure-is-a-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "interior",
   "source": "mathlib",
   "file": "Mathlib/Topology/Defs/Basic.lean",
@@ -121250,6 +122803,45 @@
   "line": 188,
   "labels": [
    "prop:approximate-subgroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isArtinianRing_iff_isNoetherianRing_krullDimLE_zero",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/HopkinsLevitzki.lean",
+  "kind": "theorem",
+  "line": 178,
+  "labels": [
+   "thm:commutative-artinian-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isAssociatedPrime_iff",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/AssociatedPrime/Basic.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "def:associated-prime-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isAssociatedPrime_iff_exists_injective_linearMap",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/AssociatedPrime/Basic.lean",
+  "kind": "theorem",
+  "line": 261,
+  "labels": [
+   "def:associated-prime-ideal"
   ],
   "sha256": null,
   "group": 2,
@@ -122322,6 +123914,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isDedekindDomain_iff",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/DedekindDomain/Basic.lean",
+  "kind": "theorem",
+  "line": 166,
+  "labels": [
+   "def:dedekind-domain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isDedekindDomain_iff_isDiscreteValuationRing_atPrime",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/DedekindDomain/Dvr.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "thm:dedekind-localisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isDedekindDomain_iff_mul_inv_cancel",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/DedekindDomain/Ideal/Basic.lean",
+  "kind": "theorem",
+  "line": 331,
+  "labels": [
+   "thm:dedekind-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isDenseEmbedding_pure",
   "source": "mathlib",
   "file": "Mathlib/Topology/Compactification/StoneCech.lean",
@@ -122647,6 +124278,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isIntegral_localization",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Localization/Integral.lean",
+  "kind": "theorem",
+  "line": 220,
+  "labels": [
+   "prop:integral-quotients-fractions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isIntegral_of_smul_mem_submodule",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/IntegralClosure/Algebra/Basic.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "thm:integral-finite-criterion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isIntegral_trans",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/IntegralClosure/IsIntegralClosure/Basic.lean",
+  "kind": "theorem",
+  "line": 535,
+  "labels": [
+   "cor:integral-closure-is-a-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isIntegrallyClosed_iff",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/IntegralClosure/IntegrallyClosed.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "def:integral-element"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isIntegrallyClosed_of_isLocalization",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/IntegralClosure/IntegrallyClosed.lean",
+  "kind": "lemma",
+  "line": 380,
+  "labels": [
+   "prop:integrally-closed-domains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isIrreducible_iff_closure",
   "source": "mathlib",
   "file": "Mathlib/Topology/Irreducible.lean",
@@ -122706,6 +124402,45 @@
   "line": 712,
   "labels": [
    "prop:irreducible-hausdorff"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isJacobsonRing_iff_prime_eq",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Jacobson/Ring.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "def:jacobson-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isJacobsonRing_iff_sInf_maximal",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Jacobson/Ring.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "def:jacobson-ring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isJacobsonRing_of_finiteType",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Jacobson/Ring.lean",
+  "kind": "lemma",
+  "line": 686,
+  "labels": [
+   "thm:nullstellensatz-jacobson-rings"
   ],
   "sha256": null,
   "group": 2,
@@ -122993,6 +124728,19 @@
   "line": 269,
   "labels": [
    "prop:freiman-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isNoetherianRing_of_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Noetherian/Basic.lean",
+  "kind": "theorem",
+  "line": 342,
+  "labels": [
+   "cor:noetherian-permanence"
   ],
   "sha256": null,
   "group": 2,
@@ -125759,6 +127507,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "minimalPrimes",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/MinimalPrime/Basic.lean",
+  "kind": "abbrev",
+  "line": 61,
+  "labels": [
+   "def:minimal-prime-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "minimalPrimes.finite_of_isNoetherianRing",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/Ideal/MinimalPrime/Noetherian.lean",
+  "kind": "lemma",
+  "line": 44,
+  "labels": [
+   "thm:finitely-many-minimal-primes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "minimal_nonempty_closed_eq_singleton",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/Basic.lean",
@@ -125779,6 +127553,32 @@
   "line": 186,
   "labels": [
    "prop:t0-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "minpoly.isIntegrallyClosed_eq_field_fractions",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/Minpoly/IsIntegrallyClosed.lean",
+  "kind": "theorem",
+  "line": 46,
+  "labels": [
+   "prop:integral-minimal-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "minpoly.isIntegrallyClosed_eq_field_fractions'",
+  "source": "mathlib",
+  "file": "Mathlib/FieldTheory/Minpoly/IsIntegrallyClosed.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "prop:integral-minimal-polynomial"
   ],
   "sha256": null,
   "group": 2,

@@ -19,7 +19,7 @@ theorems ({prf:ref}`thm-primary-decomposition-first-uniqueness`
 and {prf:ref}`thm-primary-decomposition-second-uniqueness`); and examples
 ({prf:ref}`ex-primary-decomposition`).
 
-\paragraph{Conventions.} On this page every ring is commutative with an identity element $1$, and the zero ring is
+**Conventions.** On this page every ring is commutative with an identity element $1$, and the zero ring is
 allowed. Noetherian rings are those of {prf:ref}`def-chain-conditions`. The radical of an ideal $I$ is written
 $\sqrt{I}$ ({prf:ref}`def-radical-of-an-ideal`). For ideals $I_1,\dots,I_n$ we have
 $\sqrt{I_1\cap\dots\cap I_n}=\sqrt{I_1}\cap\dots\cap\sqrt{I_n}$, since $a^{m_i}\in I_i$ for all $i$ implies
@@ -274,7 +274,7 @@ By {prf:ref}`thm-primary-decomposition-first-uniqueness`, $\mathrm{Ass}(R/I)$ co
 $(X)$ is in every minimal decomposition, by {prf:ref}`thm-primary-decomposition-second-uniqueness`. The component with the radical
 $(X,Y)$ is not unique. The radical of $I$ is the prime ideal $(X)$, and yet $I$ is not primary, since $XY\in I$, while $X\notin I$ and $Y\notin(X)$.
 
-A power of a prime ideal need not be primary either. Let $A=k[X,Y,Z]/(XY-Z^2)$, let $x,y,z$ be the classes of the variables, and let
+A power of a prime ideal need not be primary either. Let $x,y,z$ be the classes of the variables in the ring $A=k[X,Y,Z]/(XY-Z^2)$, and let
 $\mathfrak{p}=(x,z)$. It is a prime ideal, since $A/\mathfrak{p}\cong k[Y]$. We have $xy=z^2\in\mathfrak{p}^2$ and $y\notin\mathfrak{p}$. But
 $x\notin\mathfrak{p}^2$, because the polynomials in $(X^2,XZ,Z^2,XY-Z^2)$ have no terms of degree less than $2$. So $\mathfrak{p}^2$ is not primary.
 :::
@@ -304,9 +304,9 @@ of ideals.
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib. Primary ideals and submodules are in
-\nolinkurl{Mathlib/RingTheory/IsPrimary.lean} and \nolinkurl{Mathlib/RingTheory/Ideal/IsPrimary.lean} (by Kenny Lau and Yakov Pechersky), associated prime
-ideals are in the directory \nolinkurl{Mathlib/RingTheory/Ideal/AssociatedPrime} (by Andrew Yang and Jinzhao Pan), and primary decompositions are in
-\nolinkurl{Mathlib/RingTheory/Lasker.lean} (by Thomas Browning and Yakov Pechersky). Mathlib treats submodules of a module, and it calls a prime ideal associated
+The formalisation links on this page point to Mathlib. Primary submodules are in
+`Mathlib/RingTheory/IsPrimary.lean` and primary ideals in `Mathlib/RingTheory/Ideal/IsPrimary.lean` (by Kenny Lau and Yakov Pechersky), associated prime ideals are in
+the directory `Mathlib/RingTheory/Ideal/AssociatedPrime` (by Andrew Yang and Jinzhao Pan), and primary decompositions are in
+`Mathlib/RingTheory/Lasker.lean` (by Thomas Browning and Yakov Pechersky). Mathlib treats submodules of a module, and it calls a prime ideal associated
 if it is the radical of an annihilator $\mathrm{ann}(x)$. For Noetherian rings this is the same as {prf:ref}`def-associated-prime-ideal`, and with it
 the first uniqueness theorem holds in every commutative ring.
