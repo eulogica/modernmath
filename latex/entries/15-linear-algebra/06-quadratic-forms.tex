@@ -201,10 +201,15 @@ characteristic. Quadratic forms over the real and the complex numbers are also i
 
 % formalisation-note
 
-The formalisation links on this page point to the directory \nolinkurl{Mathlib/LinearAlgebra/QuadraticForm} of Mathlib. Quadratic forms,
+The formalisation links to Mathlib on this page point to the directory \nolinkurl{Mathlib/LinearAlgebra/QuadraticForm}. Quadratic forms,
 more generally quadratic maps with values in a module, and the existence of an orthogonal basis are in \texttt{Basic} (by Anne Baanen,
 Kexing Ying, and Eric Wieser), the formula with coefficients in \texttt{Basis} (by Eric Wieser), and isometries and sums of squares with
 coefficients in \texttt{IsometryEquiv} (by Kexing Ying and Eric Wieser). The classification over algebraically closed fields is in
 \texttt{AlgClosed}, and the normal form over the real numbers in \texttt{Real} (by Anne Baanen, Kexing Ying, and Eric Wieser). The radical
 and the signature over an ordered field, with the uniqueness in the law of inertia, are in \texttt{Radical} and \texttt{Signature} (by David
-Loeffler).
+Loeffler). Some statements were not found in Mathlib, but they are in Tau Ceti (by the Tau Ceti contributors). In the directory
+\nolinkurl{TauCeti/LinearAlgebra/QuadraticForm} the classification of real forms is in \nolinkurl{Real.lean}, the form on the quotient by
+the radical in \nolinkurl{Radical.lean}, the classification of nondegenerate forms over separably closed fields in
+\nolinkurl{SepClosed.lean}, and the examples of binary forms are in \nolinkurl{Binary.lean}, \nolinkurl{Binary/Signature.lean},
+\nolinkurl{CharTwo.lean}, and \nolinkurl{Standard.lean}. The signature in terms of the eigenvalues is in
+\nolinkurl{TauCeti/Analysis/InnerProductSpace/Symmetric/Signature.lean}.

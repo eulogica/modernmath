@@ -367,12 +367,20 @@ decomposition over algebraically closed fields, and in Chapters~5 and~8 of the b
 
 % formalisation-note
 
-The formalisation links on this page point to the directory \nolinkurl{Mathlib/LinearAlgebra} of Mathlib, except for the kernels of coprime
+The formalisation links to Mathlib on this page point to the directory \nolinkurl{Mathlib/LinearAlgebra}, except for the kernels of coprime
 polynomials, which are in \nolinkurl{Mathlib/RingTheory/Polynomial/Basic.lean} (by Kenny Lau) and \nolinkurl{Mathlib/Algebra/Module/Torsion}
 (by Pierre-Alexandre Bazin), and a common eigenvector, which is in \nolinkurl{Mathlib/Algebra/Lie/Weights} (by Oliver Nash). Generalised
 eigenspaces are in \nolinkurl{Eigenspace/Basic} and \nolinkurl{Eigenspace/Triangularizable} (by Alexander Bentkamp), their dimension in
 \nolinkurl{Eigenspace/Zero} (by Johan Commelin), and the eigenspaces of diagonal matrices in \nolinkurl{Eigenspace/Matrix} (by Jon Bannon
 and Jireh Loreaux). Semisimple endomorphisms, commuting families, and the Jordan--Chevalley decomposition are in \texttt{Semisimple},
-\nolinkurl{Eigenspace/Semisimple}, \nolinkurl{Eigenspace/Pi}, and \texttt{JordanChevalley} (by Oliver Nash). A definition of
-triangularisable and diagonalisable endomorphisms was not found in Mathlib; the linked theorems are stated with the condition that the
-generalised eigenspaces or the eigenspaces span the space.
+\nolinkurl{Eigenspace/Semisimple}, \nolinkurl{Eigenspace/Pi}, and \texttt{JordanChevalley} (by Oliver Nash). Other statements were not found
+in Mathlib, but they are in Tau Ceti, in the directory \nolinkurl{TauCeti/LinearAlgebra}. The files in the folder
+\nolinkurl{Eigenspace/JointEigenvector}, on the common eigenspaces and eigenvectors of commuting families, are by Chris Birkbeck and the Tau
+Ceti contributors, and the following ones by the Tau Ceti contributors: upper triangular matrices in
+\nolinkurl{Eigenspace/Triangularization.lean} and \nolinkurl{Charpoly/Triangular.lean}; the conditions on the characteristic and the minimal
+polynomial in \nolinkurl{Charpoly/CoprimeFactor.lean}, \nolinkurl{Eigenspace/Minpoly.lean}, \nolinkurl{Eigenspace/Split.lean}, and
+\nolinkurl{Eigenspace/DiagonalBasis.lean}; matrices with distinct eigenvalues in \nolinkurl{Matrix/Charpoly/Separable.lean}; the
+semisimplicity of diagonalisable endomorphisms in \nolinkurl{Eigenspace/Semisimple.lean}; and the projections onto the kernels of two
+coprime polynomials in \nolinkurl{End/Aeval.lean}. A definition of triangularisable and diagonalisable endomorphisms was not found in
+Mathlib or in Tau Ceti; the linked theorems are stated with a basis or with the condition that the generalised eigenspaces or the
+eigenspaces span the space.

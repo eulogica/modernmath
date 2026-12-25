@@ -19,6 +19,22 @@
    "start": 58,
    "kind": "theorem"
   },
+  "AlternatingMap.compLinearMap_eq_det_smul": {
+   "file": "TauCeti/LinearAlgebra/Determinant/Basic.lean",
+   "module": "TauCeti.LinearAlgebra.Determinant.Basic",
+   "line": 194,
+   "end": 200,
+   "start": 191,
+   "kind": "theorem"
+  },
+  "AlternatingMap.map_sum_smul": {
+   "file": "TauCeti/LinearAlgebra/ExteriorPower/Basis.lean",
+   "module": "TauCeti.LinearAlgebra.ExteriorPower.Basis",
+   "line": 320,
+   "end": 333,
+   "start": 318,
+   "kind": "theorem"
+  },
   "BaireMeasurableSet.eventually_eventually_left_iff_mem_residual": {
    "file": "TauCeti/Topology/Baire/KuratowskiUlam.lean",
    "module": "TauCeti.Topology.Baire.KuratowskiUlam",
@@ -595,12 +611,124 @@
    "start": 88,
    "kind": "theorem"
   },
+  "LinearMap.BilinForm.IsAlt.even_finrank": {
+   "file": "TauCeti/LinearAlgebra/BilinearForm/SymplecticBasis.lean",
+   "module": "TauCeti.LinearAlgebra.BilinearForm.SymplecticBasis",
+   "line": 365,
+   "end": 368,
+   "start": 364,
+   "kind": "theorem"
+  },
+  "LinearMap.BilinForm.IsAlt.exists_basis_toMatrix_eq_fromBlocks": {
+   "file": "TauCeti/LinearAlgebra/BilinearForm/ElementaryDivisors.lean",
+   "module": "TauCeti.LinearAlgebra.BilinearForm.ElementaryDivisors",
+   "line": 276,
+   "end": 283,
+   "start": 272,
+   "kind": "theorem"
+  },
+  "LinearMap.BilinForm.IsAlt.finrank_ker_mod_two": {
+   "file": "TauCeti/LinearAlgebra/BilinearForm/SymplecticBasis.lean",
+   "module": "TauCeti.LinearAlgebra.BilinearForm.SymplecticBasis",
+   "line": 373,
+   "end": 379,
+   "start": 371,
+   "kind": "theorem"
+  },
+  "LinearMap.BilinForm.iIsOrtho.apply_basis_left": {
+   "file": "TauCeti/LinearAlgebra/BilinearForm/Diagonalization.lean",
+   "module": "TauCeti.LinearAlgebra.BilinearForm.Diagonalization",
+   "line": 102,
+   "end": 109,
+   "start": 101,
+   "kind": "theorem"
+  },
+  "LinearMap.BilinForm.isUnit_two_of_iIsOrtho_toBilin'_hyperbolic": {
+   "file": "TauCeti/LinearAlgebra/BilinearForm/Diagonalization.lean",
+   "module": "TauCeti.LinearAlgebra.BilinearForm.Diagonalization",
+   "line": 163,
+   "end": 169,
+   "start": 160,
+   "kind": "theorem"
+  },
+  "LinearMap.BilinForm.skewSubmodule": {
+   "file": "TauCeti/LinearAlgebra/BilinearForm/Symmetric.lean",
+   "module": "TauCeti.LinearAlgebra.BilinearForm.Symmetric",
+   "line": 91,
+   "end": 95,
+   "start": 89,
+   "kind": "def"
+  },
   "LinearMap.HasFiniteRange.isCompactOperator": {
    "file": "TauCeti/Analysis/Normed/Operator/Compact/Finite/Rank.lean",
    "module": "TauCeti.Analysis.Normed.Operator.Compact.Finite.Rank",
    "line": 52,
    "end": 60,
    "start": 50,
+   "kind": "theorem"
+  },
+  "LinearMap.IsSymmetric.sigNeg_eq_finrank_pointSpectralSubspace": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Symmetric/Signature.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Symmetric.Signature",
+   "line": 124,
+   "end": 128,
+   "start": 121,
+   "kind": "theorem"
+  },
+  "LinearMap.IsSymmetric.sigPos_eq_finrank_pointSpectralSubspace": {
+   "file": "TauCeti/Analysis/InnerProductSpace/Symmetric/Signature.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.Symmetric.Signature",
+   "line": 133,
+   "end": 137,
+   "start": 130,
+   "kind": "theorem"
+  },
+  "LinearMap.aeval_minpoly_eq_zero_of_aeval_charpoly_eq_zero": {
+   "file": "TauCeti/LinearAlgebra/Charpoly/CoprimeFactor.lean",
+   "module": "TauCeti.LinearAlgebra.Charpoly.CoprimeFactor",
+   "line": 119,
+   "end": 132,
+   "start": 116,
+   "kind": "theorem"
+  },
+  "LinearMap.charpoly_eq_charpoly_restrict_mul_charpoly_mapQ": {
+   "file": "TauCeti/LinearAlgebra/Charpoly/Quotient.lean",
+   "module": "TauCeti.LinearAlgebra.Charpoly.Quotient",
+   "line": 111,
+   "end": 138,
+   "start": 107,
+   "kind": "theorem"
+  },
+  "LinearMap.charpoly_eq_prod_of_apply_eq_smul": {
+   "file": "TauCeti/LinearAlgebra/Eigenspace/DiagonalBasis.lean",
+   "module": "TauCeti.LinearAlgebra.Eigenspace.DiagonalBasis",
+   "line": 332,
+   "end": 335,
+   "start": 330,
+   "kind": "theorem"
+  },
+  "LinearMap.det_eq_of_charpoly_eq": {
+   "file": "TauCeti/LinearAlgebra/Charpoly/Trace.lean",
+   "module": "TauCeti.LinearAlgebra.Charpoly.Trace",
+   "line": 75,
+   "end": 78,
+   "start": 73,
+   "kind": "theorem"
+  },
+  "LinearMap.exists_basis_toMatrix_isUpperTriangular": {
+   "file": "TauCeti/LinearAlgebra/Eigenspace/Triangularization.lean",
+   "module": "TauCeti.LinearAlgebra.Eigenspace.Triangularization",
+   "line": 146,
+   "end": 153,
+   "start": 143,
+   "kind": "theorem"
+  },
+  "LinearMap.trace_eq_of_charpoly_eq": {
+   "file": "TauCeti/LinearAlgebra/Charpoly/Trace.lean",
+   "module": "TauCeti.LinearAlgebra.Charpoly.Trace",
+   "line": 69,
+   "end": 71,
+   "start": 67,
    "kind": "theorem"
   },
   "LinearPMap.apply_integral": {
@@ -633,6 +761,46 @@
    "line": 43,
    "end": 68,
    "start": 42,
+   "kind": "theorem"
+  },
+  "Matrix.IsSymm.exists_isUnit_transpose_mul_mul_eq_diagonal": {
+   "file": "TauCeti/LinearAlgebra/BilinearForm/Diagonalization.lean",
+   "module": "TauCeti.LinearAlgebra.BilinearForm.Diagonalization",
+   "line": 360,
+   "end": 373,
+   "start": 357,
+   "kind": "theorem"
+  },
+  "Matrix.diag_eq_zero_of_transpose_eq_neg": {
+   "file": "TauCeti/LinearAlgebra/Matrix/Alternating/Basic.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.Alternating.Basic",
+   "line": 92,
+   "end": 98,
+   "start": 90,
+   "kind": "theorem"
+  },
+  "Matrix.exists_mul_eq_mul_diagonal_of_isRoot_charpoly": {
+   "file": "TauCeti/LinearAlgebra/Matrix/Charpoly/Separable.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.Charpoly.Separable",
+   "line": 60,
+   "end": 79,
+   "start": 56,
+   "kind": "theorem"
+  },
+  "Matrix.isAlt_toBilin'_iff": {
+   "file": "TauCeti/LinearAlgebra/Matrix/BilinearForm.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.BilinearForm",
+   "line": 275,
+   "end": 295,
+   "start": 273,
+   "kind": "theorem"
+  },
+  "Matrix.isSquare_det_of_transpose_eq_neg_of_diag_eq_zero": {
+   "file": "TauCeti/LinearAlgebra/Matrix/Determinant/Skew.lean",
+   "module": "TauCeti.LinearAlgebra.Matrix.Determinant.Skew",
+   "line": 69,
+   "end": 96,
+   "start": 68,
    "kind": "theorem"
   },
   "MeasurableSet.exists_nat_bool_injection_of_not_countable": {
@@ -787,6 +955,62 @@
    "start": 400,
    "kind": "theorem"
   },
+  "Module.Basis.finrank_eigenspace_eq_card": {
+   "file": "TauCeti/LinearAlgebra/Eigenspace/DiagonalBasis.lean",
+   "module": "TauCeti.LinearAlgebra.Eigenspace.DiagonalBasis",
+   "line": 311,
+   "end": 317,
+   "start": 308,
+   "kind": "theorem"
+  },
+  "Module.Basis.linearMap_charpoly_eq_prod_of_sub_smul_mem_flag": {
+   "file": "TauCeti/LinearAlgebra/Charpoly/Triangular.lean",
+   "module": "TauCeti.LinearAlgebra.Charpoly.Triangular",
+   "line": 39,
+   "end": 44,
+   "start": 37,
+   "kind": "theorem"
+  },
+  "Module.End.exists_basis_apply_eq_smul": {
+   "file": "TauCeti/LinearAlgebra/Eigenspace/Split.lean",
+   "module": "TauCeti.LinearAlgebra.Eigenspace.Split",
+   "line": 111,
+   "end": 122,
+   "start": 109,
+   "kind": "theorem"
+  },
+  "Module.End.iSup_eigenspace_eq_top_of_aeval_eq_zero": {
+   "file": "TauCeti/LinearAlgebra/Eigenspace/Split.lean",
+   "module": "TauCeti.LinearAlgebra.Eigenspace.Split",
+   "line": 79,
+   "end": 94,
+   "start": 77,
+   "kind": "theorem"
+  },
+  "Module.End.isCompl_ker_aeval_of_isCoprime": {
+   "file": "TauCeti/LinearAlgebra/End/Aeval.lean",
+   "module": "TauCeti.LinearAlgebra.End.Aeval",
+   "line": 159,
+   "end": 172,
+   "start": 157,
+   "kind": "theorem"
+  },
+  "Module.End.minpoly_dvd_prod_X_sub_C_pow_of_iSup_maxGenEigenspace_eq_top": {
+   "file": "TauCeti/LinearAlgebra/Eigenspace/Minpoly.lean",
+   "module": "TauCeti.LinearAlgebra.Eigenspace.Minpoly",
+   "line": 40,
+   "end": 60,
+   "start": 38,
+   "kind": "theorem"
+  },
+  "Module.End.range_aeval_mul_eq_ker_aeval": {
+   "file": "TauCeti/LinearAlgebra/End/Aeval.lean",
+   "module": "TauCeti.LinearAlgebra.End.Aeval",
+   "line": 148,
+   "end": 155,
+   "start": 146,
+   "kind": "theorem"
+  },
   "MontelSpace.of_isClosedEmbedding": {
    "file": "TauCeti/Analysis/LocallyConvex/Montel.lean",
    "module": "TauCeti.Analysis.LocallyConvex.Montel",
@@ -825,6 +1049,62 @@
    "line": 93,
    "end": 97,
    "start": 92,
+   "kind": "theorem"
+  },
+  "QuadraticForm.equivalent_iff_finrank_eq_and_sigPos_eq_and_sigNeg_eq": {
+   "file": "TauCeti/LinearAlgebra/QuadraticForm/Real.lean",
+   "module": "TauCeti.LinearAlgebra.QuadraticForm.Real",
+   "line": 277,
+   "end": 302,
+   "start": 273,
+   "kind": "theorem"
+  },
+  "QuadraticForm.equivalent_iff_finrank_eq_of_isSepClosed": {
+   "file": "TauCeti/LinearAlgebra/QuadraticForm/SepClosed.lean",
+   "module": "TauCeti.LinearAlgebra.QuadraticForm.SepClosed",
+   "line": 125,
+   "end": 135,
+   "start": 123,
+   "kind": "theorem"
+  },
+  "QuadraticForm.sigNeg_eq_one_of_discrim_pos": {
+   "file": "TauCeti/LinearAlgebra/QuadraticForm/Binary/Signature.lean",
+   "module": "TauCeti.LinearAlgebra.QuadraticForm.Binary.Signature",
+   "line": 48,
+   "end": 64,
+   "start": 46,
+   "kind": "theorem"
+  },
+  "QuadraticForm.sigNeg_eq_two_of_discrim_neg": {
+   "file": "TauCeti/LinearAlgebra/QuadraticForm/Binary/Signature.lean",
+   "module": "TauCeti.LinearAlgebra.QuadraticForm.Binary.Signature",
+   "line": 68,
+   "end": 78,
+   "start": 66,
+   "kind": "theorem"
+  },
+  "QuadraticForm.sigNeg_eq_zero_of_discrim_nonpos": {
+   "file": "TauCeti/LinearAlgebra/QuadraticForm/Binary/Signature.lean",
+   "module": "TauCeti.LinearAlgebra.QuadraticForm.Binary.Signature",
+   "line": 41,
+   "end": 44,
+   "start": 39,
+   "kind": "theorem"
+  },
+  "QuadraticMap.IsometryEquiv.prodRadicalLift": {
+   "file": "TauCeti/LinearAlgebra/QuadraticForm/Radical.lean",
+   "module": "TauCeti.LinearAlgebra.QuadraticForm.Radical",
+   "line": 629,
+   "end": 633,
+   "start": 627,
+   "kind": "def"
+  },
+  "QuadraticMap.nondegenerate_lift_radical": {
+   "file": "TauCeti/LinearAlgebra/QuadraticForm/Radical.lean",
+   "module": "TauCeti.LinearAlgebra.QuadraticForm.Radical",
+   "line": 311,
+   "end": 313,
+   "start": 307,
    "kind": "theorem"
   },
   "QuasiconvexOn.exists_isMinOn_of_isClosed": {
@@ -1441,6 +1721,14 @@
    "line": 247,
    "end": 262,
    "start": 244,
+   "kind": "theorem"
+  },
+  "TauCeti.Examples.LieKolchinSpecialOrthogonalTwo.eq_zero_of_coordinateRotation_mulVec_eq_smul": {
+   "file": "TauCeti/Examples/Algebra/AlgebraicGroup/Solvable/LieKolchinSpecialOrthogonalTwo.lean",
+   "module": "TauCeti.Examples.Algebra.AlgebraicGroup.Solvable.LieKolchinSpecialOrthogonalTwo",
+   "line": 50,
+   "end": 61,
+   "start": 49,
    "kind": "theorem"
   },
   "TauCeti.Forcing.IsCCC": {
@@ -2466,6 +2754,14 @@
    "end": 85,
    "start": 82,
    "kind": "def"
+  },
+  "TauCeti.QuadraticForm.polarBilin_weightedSumSquares": {
+   "file": "TauCeti/LinearAlgebra/QuadraticForm/Standard.lean",
+   "module": "TauCeti.LinearAlgebra.QuadraticForm.Standard",
+   "line": 61,
+   "end": 67,
+   "start": 60,
+   "kind": "theorem"
   },
   "TauCeti.RelationalConfiguration": {
    "file": "TauCeti/ModelTheory/RelationalConfiguration/Basic.lean",
@@ -4331,6 +4627,14 @@
    "start": 444,
    "kind": "theorem"
   },
+  "TauCeti.equivalent_binary_iff": {
+   "file": "TauCeti/LinearAlgebra/QuadraticForm/Binary.lean",
+   "module": "TauCeti.LinearAlgebra.QuadraticForm.Binary",
+   "line": 282,
+   "end": 298,
+   "start": 276,
+   "kind": "theorem"
+  },
   "TauCeti.exists_contDiffOn_ae_eq_of_forall_wkp": {
    "file": "TauCeti/Analysis/Sobolev/Wkp/ContDiffRepresentative.lean",
    "module": "TauCeti.Analysis.Sobolev.Wkp.ContDiffRepresentative",
@@ -4433,6 +4737,14 @@
    "line": 73,
    "end": 88,
    "start": 71,
+   "kind": "theorem"
+  },
+  "TauCeti.exists_jointEigenvector_of_pairwise_commute": {
+   "file": "TauCeti/LinearAlgebra/Eigenspace/JointEigenvector/Exists.lean",
+   "module": "TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Exists",
+   "line": 100,
+   "end": 144,
+   "start": 98,
    "kind": "theorem"
   },
   "TauCeti.exists_memLp_one_eLpNorm_inv_smul_comp_add_sub_le_not_hasWeakLineDerivOn": {
@@ -4619,6 +4931,22 @@
    "start": 46,
    "kind": "theorem"
   },
+  "TauCeti.iSupIndep_iInf_eigenspace": {
+   "file": "TauCeti/LinearAlgebra/Eigenspace/JointEigenvector/Basic.lean",
+   "module": "TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic",
+   "line": 252,
+   "end": 254,
+   "start": 250,
+   "kind": "lemma"
+  },
+  "TauCeti.iSup_iInf_eigenspace_eq_top_of_iSup_eigenspace_eq_top": {
+   "file": "TauCeti/LinearAlgebra/Eigenspace/JointEigenvector/Basic.lean",
+   "module": "TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic",
+   "line": 390,
+   "end": 399,
+   "start": 388,
+   "kind": "lemma"
+  },
   "TauCeti.instSeparatingDualOfLocallyConvexSpace": {
    "file": "TauCeti/Analysis/LocallyConvex/Separation.lean",
    "module": "TauCeti.Analysis.LocallyConvex.Separation",
@@ -4761,6 +5089,14 @@
    "line": 85,
    "end": 96,
    "start": 81,
+   "kind": "theorem"
+  },
+  "TauCeti.isSemisimple_of_iSup_eigenspace_eq_top": {
+   "file": "TauCeti/LinearAlgebra/Eigenspace/Semisimple.lean",
+   "module": "TauCeti.LinearAlgebra.Eigenspace.Semisimple",
+   "line": 56,
+   "end": 75,
+   "start": 52,
    "kind": "theorem"
   },
   "TauCeti.lowerSemicontinuous_norm_rpow_comp_toWeakSpace_symm": {
@@ -4931,6 +5267,14 @@
    "start": 315,
    "kind": "theorem"
   },
+  "TauCeti.polar_binaryQuadraticForm_of_charTwo": {
+   "file": "TauCeti/LinearAlgebra/QuadraticForm/CharTwo.lean",
+   "module": "TauCeti.LinearAlgebra.QuadraticForm.CharTwo",
+   "line": 205,
+   "end": 207,
+   "start": 202,
+   "kind": "theorem"
+  },
   "TauCeti.realize_scottSentence_iff": {
    "file": "TauCeti/ModelTheory/Scott/Isomorphism.lean",
    "module": "TauCeti.ModelTheory.Scott.Isomorphism",
@@ -5025,6 +5369,30 @@
    "line": 226,
    "end": 241,
    "start": 224,
+   "kind": "theorem"
+  },
+  "TauCeti.traceBilinForm_isSymm": {
+   "file": "TauCeti/Algebra/Lie/GeneralLinear/TraceForm.lean",
+   "module": "TauCeti.Algebra.Lie.GeneralLinear.TraceForm",
+   "line": 126,
+   "end": 127,
+   "start": 125,
+   "kind": "theorem"
+  },
+  "TauCeti.traceBilinForm_nondegenerate": {
+   "file": "TauCeti/Algebra/Lie/GeneralLinear/TraceForm.lean",
+   "module": "TauCeti.Algebra.Lie.GeneralLinear.TraceForm",
+   "line": 131,
+   "end": 133,
+   "start": 129,
+   "kind": "theorem"
+  },
+  "TauCeti.traceBilinForm_single_single": {
+   "file": "TauCeti/Algebra/Lie/GeneralLinear/TraceForm.lean",
+   "module": "TauCeti.Algebra.Lie.GeneralLinear.TraceForm",
+   "line": 146,
+   "end": 151,
+   "start": 143,
    "kind": "theorem"
   },
   "TauCeti.vitaliRel": {

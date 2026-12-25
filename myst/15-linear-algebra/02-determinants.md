@@ -397,7 +397,7 @@ Proposition 5.3 of {cite}`Lang2002`).
 
 % formalisation-note
 
-The formalisation links on this page point to the directory `Mathlib/LinearAlgebra` of Mathlib, except for two declarations on
+The formalisation links to Mathlib on this page point to the directory `Mathlib/LinearAlgebra`, except for two declarations on
 surjective endomorphisms, which are in `Mathlib/RingTheory/OrzechProperty.lean` (by Jz Pan) and in
 `Mathlib/Algebra/Module/Equiv` (by Nathaniel Thomas, Jeremy Avigad, and others). Multilinear and alternating maps are in
 `Multilinear` (by Sébastien Gouëzel) and `Alternating` (by Eric Wieser and Zhangir Azerbayev). Determinants of matrices, the
@@ -407,4 +407,7 @@ Johannes Hölzl, Patrick Massot, Casper Putz, and Wen Yang), determinants of end
 Patrick Massot, Casper Putz, and Anne Baanen), and the Vandermonde matrix in `Vandermonde` (by Anne Baanen and Peter Nelson). The
 statements on bases of free modules are in `Dimension/StrongRankCondition` (by Kim Morrison) and
 `Dimension/OrzechProperty` (by Anne Baanen and Junyan Xu). Mathlib indexes the rows and columns by arbitrary finite sets, defines
-the adjugate by Cramer's rule, and gives an endomorphism of a module without a finite basis the determinant $1$.
+the adjugate by Cramer's rule, and gives an endomorphism of a module without a finite basis the determinant $1$. Two statements were not
+found in Mathlib in this generality, but they are in Tau Ceti, in the directory `TauCeti/LinearAlgebra` (by the Tau Ceti
+contributors): the value of an alternating map at linear combinations of the vectors in `ExteriorPower/Basis.lean`, and the
+composition of any alternating map with an endomorphism in `Determinant/Basic.lean`.

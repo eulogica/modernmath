@@ -195,6 +195,17 @@ thm:determinant-alternating-form:
       maps with values in any module and, applied to det_b and y, the map v ↦
       det_b(v)y. Part (2) is not among these declarations.
     checked: 2026-12-25
+  - decl: AlternatingMap.map_sum_smul
+    source: tauceti
+    match: partial
+    note: >-
+      This is part (2), for modules over a commutative ring and any finite index
+      set. The declaration takes the coefficients of the new arguments from the
+      rows of the matrix, and the page takes them from the columns; the two
+      forms are equivalent because a matrix and its transpose have the same
+      determinant. Together with the declarations of Mathlib this is the whole
+      theorem.
+    checked: 2026-12-25
 
 thm:determinant-product:
   - decl: [Matrix.det_mul, Matrix.det_mul_comm, Matrix.det_conj]
@@ -306,6 +317,14 @@ prop:determinant-endomorphism:
       for a stable submodule and its quotient that are free, or for any stable
       subspace over a field.
     checked: 2026-12-25
+  - decl: AlternatingMap.compLinearMap_eq_det_smul
+    source: tauceti
+    match: partial
+    note: >-
+      This is part (2) for every alternating map, with values in any module:
+      α(f(v₁), …, f(vₙ)) = det(f) α(v₁, …, vₙ). Together with the declarations
+      of Mathlib this is the whole proposition.
+    checked: 2026-12-25
 
 # 03-eigenvalues
 
@@ -347,6 +366,15 @@ prop:characteristic-polynomial:
       The first five declarations are (1), the next two are (2), and the last
       three are (3). Part (4), on a stable subspace, is not among these
       declarations.
+    checked: 2026-12-25
+  - decl: LinearMap.charpoly_eq_charpoly_restrict_mul_charpoly_mapQ
+    source: tauceti
+    match: partial
+    note: >-
+      This is part (4), over any commutative ring: V is free of finite rank, and
+      so are the stable submodule W and the quotient V/W. Over a field these
+      conditions hold for every stable subspace of a finite-dimensional space.
+      Together with the declarations of Mathlib this is the whole proposition.
     checked: 2026-12-25
 
 thm:cayley-hamilton:
@@ -406,6 +434,17 @@ prop:minimal-polynomial-endomorphism:
       polynomial divides a power of the minimal polynomial is not among these
       declarations.
     checked: 2026-12-25
+  - decl: LinearMap.aeval_minpoly_eq_zero_of_aeval_charpoly_eq_zero
+    source: tauceti
+    match: partial
+    note: >-
+      Every zero of the characteristic polynomial, in any extension field of K,
+      is a zero of the minimal polynomial. So the two polynomials have the same
+      irreducible factors, as stated in part (2). That the characteristic
+      polynomial divides the n-th power of the minimal polynomial was not found
+      in the two libraries. It follows, because the multiplicity of an
+      irreducible factor in the characteristic polynomial is at most n.
+    checked: 2026-12-25
 
 thm:eigenvalues-as-zeros:
   - decl: [Module.End.hasEigenvalue_iff_mem_spectrum,
@@ -435,6 +474,21 @@ cor:trace-determinant-eigenvalues:
       commutative ring if a factorisation of the characteristic polynomial is
       given.
     checked: 2026-12-25
+  - decl: [LinearMap.trace_eq_of_charpoly_eq, LinearMap.det_eq_of_charpoly_eq,
+      LinearMap.charpoly_eq_prod_of_apply_eq_smul]
+    source: tauceti
+    match: partial
+    note: >-
+      Over any commutative ring, two endomorphisms of free modules of finite
+      rank with the same characteristic polynomial have the same trace and the
+      same determinant; the two modules may be different. By the last
+      declaration, the endomorphism of Rⁿ given by the diagonal matrix with the
+      entries λ₁, …, λₙ has the characteristic polynomial (t − λ₁)⋯(t − λₙ). Its
+      trace is the sum of the λᵢ and its determinant is their product, so this
+      gives the corollary over any commutative ring. The case of an
+      algebraically closed field is in the declarations of Mathlib, so the two
+      libraries together give the whole corollary.
+    checked: 2026-12-25
 
 prop:nilpotent-endomorphisms:
   - decl: [LinearMap.charpoly_nilpotent_tfae, Module.End.ker_pow_le_ker_pow_finrank,
@@ -449,6 +503,16 @@ prop:nilpotent-endomorphisms:
       the eigenvalues of a nilpotent endomorphism are nilpotent, so they are 0
       over a field. By the last declaration, 0 is an eigenvalue if the constant
       coefficient of the characteristic polynomial is 0, as for tⁿ with n ≥ 1.
+    checked: 2026-12-25
+
+ex:eigenvalue-examples:
+  - decl: TauCeti.Examples.LieKolchinSpecialOrthogonalTwo.eq_zero_of_coordinateRotation_mulVec_eq_smul
+    source: tauceti
+    match: partial
+    note: >-
+      The matrix with the rows (0, −1) and (1, 0) has no eigenvector in ℝ²,
+      which is one claim of the first paragraph. Its complex eigenvalues and the
+      examples in infinite dimension are not covered.
     checked: 2026-12-25
 
 # 04-diagonalisation
@@ -466,6 +530,19 @@ prop:kernels-of-coprime-polynomials:
       here the ring is K[t], and t acts on V as f. The stability under commuting
       endomorphisms and the polynomials that give the projections are not among
       these declarations.
+    checked: 2026-12-25
+  - decl: [Module.End.isCompl_ker_aeval_of_isCoprime,
+      Module.End.range_aeval_mul_eq_ker_aeval]
+    source: tauceti
+    match: partial
+    note: >-
+      Two coprime polynomials A and B with (AB)(f) = 0, over a commutative ring:
+      the kernels of A(f) and B(f) are complements of each other, and if uA + vB
+      = 1, then the image of (vB)(f) is the kernel of A(f). So (vB)(f) is the
+      projection onto the kernel of A(f), and vB is the polynomial e₁ of the
+      page for k = 2. The projections for more factors, and the stability of the
+      kernels under every endomorphism that commutes with f, are not among these
+      declarations.
     checked: 2026-12-25
 
 def:generalised-eigenspace:
@@ -505,6 +582,25 @@ thm:triangularisable-endomorphisms:
       to stable subspaces. The equivalences and the statement on V/U are not
       among them.
     checked: 2026-12-25
+  - decl: [LinearMap.exists_basis_toMatrix_isUpperTriangular,
+      Module.Basis.linearMap_charpoly_eq_prod_of_sub_smul_mem_flag,
+      LinearMap.aeval_minpoly_eq_zero_of_aeval_charpoly_eq_zero,
+      Module.End.minpoly_dvd_prod_X_sub_C_pow_of_iSup_maxGenEigenspace_eq_top]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are the equivalence of (1) and (2): if the
+      characteristic polynomial splits, then there is a basis with an upper
+      triangular matrix, and conversely an upper triangular matrix gives the
+      factorisation, over any commutative ring. By the third one, every zero of
+      the characteristic polynomial is a zero of the minimal polynomial, so (3)
+      implies (2). The last one says that under (4) the minimal polynomial
+      divides a power of the product of the t − μ for the eigenvalues μ, which
+      gives (3). That (2) or (3) implies (4), and that V/U inherits the
+      property, are not among these declarations. The second fact follows from
+      (2) and the product formula
+      LinearMap.charpoly_eq_charpoly_restrict_mul_charpoly_mapQ.
+    checked: 2026-12-25
 
 thm:diagonalisable-endomorphisms:
   - decl: [Matrix.iSup_eigenspace_toLin_diagonal_eq_top,
@@ -518,6 +614,27 @@ thm:diagonalisable-endomorphisms:
       subspace. The basis in (1), the conditions (3) and (4), and the statement
       on n distinct eigenvalues are not among these declarations. A definition
       of a diagonalisable endomorphism was not found in Mathlib.
+    checked: 2026-12-25
+  - decl: [Module.End.exists_basis_apply_eq_smul,
+      Module.End.iSup_eigenspace_eq_top_of_aeval_eq_zero,
+      TauCeti.isSemisimple_of_iSup_eigenspace_eq_top,
+      LinearMap.charpoly_eq_prod_of_apply_eq_smul,
+      Module.Basis.finrank_eigenspace_eq_card,
+      Matrix.exists_mul_eq_mul_diagonal_of_isRoot_charpoly]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration gives a basis of eigenvectors if the eigenspaces
+      span the space, so (2) implies (1). By the second one, the eigenspaces
+      span the space if p(f) = 0 for a separable polynomial p that splits, so
+      (3) implies (2). By the third one, f is semisimple if the eigenspaces span
+      the space; then its minimal polynomial is squarefree by Mathlib's
+      Module.End.IsSemisimple.minpoly_squarefree, which is a part of (3). For a
+      basis of eigenvectors the next two declarations give the characteristic
+      polynomial and the dimensions of the eigenspaces, so (1) implies (4). The
+      last one is the statement on n distinct eigenvalues, for matrices: M is
+      similar to a diagonal matrix. That (4) implies (2) is not among these
+      declarations.
     checked: 2026-12-25
 
 thm:commuting-endomorphisms:
@@ -535,6 +652,21 @@ thm:commuting-endomorphisms:
       whose elements all act triangularisably. The linear span of a commuting
       family over an algebraically closed field is such a Lie algebra, since
       abelian Lie algebras have linear weights. The bases in (1) and (2) are not
+      among these declarations.
+    checked: 2026-12-25
+  - decl: [TauCeti.iSup_iInf_eigenspace_eq_top_of_iSup_eigenspace_eq_top,
+      TauCeti.iSupIndep_iInf_eigenspace,
+      TauCeti.exists_jointEigenvector_of_pairwise_commute]
+    source: tauceti
+    match: partial
+    note: >-
+      Let the members of a family commute with each other. If the eigenspaces of
+      each member span the space, then the common eigenspaces of the family span
+      it, and by the second declaration they are independent. This is part (1),
+      since bases of the common eigenspaces form a basis of the space. The last
+      declaration is the common eigenvector in part (2), for a nonzero space
+      that is the sum of the generalised eigenspaces of each member. The basis
+      in part (2), with upper triangular matrices for the whole family, is not
       among these declarations.
     checked: 2026-12-25
 
@@ -560,6 +692,16 @@ thm:semisimple-endomorphisms:
       subspace. The next two are the direction from semisimple to diagonalisable
       in (3), in terms of eigenspaces, and the last one is (4). The quotient in
       (2) and the other direction of (3) are not among these declarations.
+    checked: 2026-12-25
+  - decl: TauCeti.isSemisimple_of_iSup_eigenspace_eq_top
+    source: tauceti
+    match: partial
+    note: >-
+      This is the other direction of the first statement of part (3): an
+      endomorphism whose eigenspaces span the module is semisimple, for a
+      semisimple module over a commutative ring, for example any vector space.
+      The declarations of the two libraries together give the theorem except for
+      the statement on V/U in part (2).
     checked: 2026-12-25
 
 prop:commuting-semisimple-endomorphisms:
@@ -607,7 +749,16 @@ def:bilinear-form:
     note: >-
       For modules over a commutative semiring. The last declaration is the
       matrix with respect to a basis. A name for skew-symmetric forms was not
-      found in Mathlib.
+      found in Mathlib, but it is in Tau Ceti.
+    checked: 2026-12-25
+  - decl: LinearMap.BilinForm.skewSubmodule
+    source: tauceti
+    match: partial
+    note: >-
+      This is the name for skew-symmetric forms: the submodule of the bilinear
+      forms B with B(y, x) = −B(x, y) for all x and y, over a commutative ring.
+      Together with the declarations of Mathlib this gives all notions of the
+      definition.
     checked: 2026-12-25
 
 prop:gram-matrix:
@@ -623,6 +774,17 @@ prop:gram-matrix:
       (4), and the last one is the second statement of (4) for rings of
       characteristic 0 without zero divisors. The matrices of skew-symmetric and
       alternating forms are not among these declarations.
+    checked: 2026-12-25
+  - decl: [Matrix.isAlt_toBilin'_iff, Matrix.diag_eq_zero_of_transpose_eq_neg]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the criterion for alternating forms in part (3),
+      over any commutative ring, for the form on Rⁿ with the given matrix. By
+      the second one, a matrix with Gᵀ = −G has zeros on the diagonal if x + x =
+      0 implies x = 0 in R. With the first declaration this gives the second
+      statement of part (4) in the generality of the page. The criterion for
+      skew-symmetric forms in part (3) is not among these declarations.
     checked: 2026-12-25
 
 def:nondegenerate-bilinear-form:
@@ -685,6 +847,57 @@ thm:orthogonal-bases:
       an orthogonal basis is PᵀGP, where the columns of P are the vectors of
       that basis. The last one is the criterion for nondegenerate forms, for
       modules over a domain. The basis of the radical is not among these
+      declarations.
+    checked: 2026-12-25
+  - decl: [LinearMap.BilinForm.iIsOrtho.apply_basis_left,
+      Matrix.IsSymm.exists_isUnit_transpose_mul_mul_eq_diagonal]
+    source: tauceti
+    match: partial
+    note: >-
+      For an orthogonal basis b, over any commutative semiring, B(bᵢ, x) is the
+      i-th coordinate of x multiplied by B(bᵢ, bᵢ). So over a field x is in the
+      radical if and only if its i-th coordinate is 0 for all i with B(bᵢ, bᵢ) ≠
+      0, which gives the statement on the basis of the radical, in any
+      characteristic. The second declaration is the statement on symmetric
+      matrices, if 2 is invertible. Together with the declarations of Mathlib
+      this is the whole theorem.
+    checked: 2026-12-25
+
+thm:alternating-bilinear-forms:
+  - decl: [LinearMap.BilinForm.IsAlt.exists_basis_toMatrix_eq_fromBlocks,
+      LinearMap.BilinForm.IsAlt.finrank_ker_mod_two,
+      LinearMap.BilinForm.IsAlt.even_finrank,
+      Matrix.isSquare_det_of_transpose_eq_neg_of_diag_eq_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration gives a basis e₁, …, e_g, f₁, …, f_g, g₁, …, g_r of
+      a free module of finite rank over a principal ideal domain, for every
+      alternating form B, with B(eᵢ, fᵢ) = dᵢ = −B(fᵢ, eᵢ), dᵢ ≠ 0, and the
+      value 0 at all other pairs. Over a field the vectors dᵢ⁻¹eᵢ instead of the
+      eᵢ give the basis of the page, and one reads off that the last r vectors
+      form a basis of the radical; this last fact is not a statement of its own
+      there. The next two declarations are the statements on dimensions: the
+      dimensions of the radical and of the space have the same parity, and the
+      dimension is even if the form is nondegenerate. The last one says that a
+      skew-symmetric matrix over a field with zeros on the diagonal has a
+      determinant that is a square.
+    checked: 2026-12-25
+
+ex:bilinear-forms:
+  - decl: [TauCeti.traceBilinForm_isSymm, TauCeti.traceBilinForm_nondegenerate,
+      TauCeti.traceBilinForm_single_single,
+      LinearMap.BilinForm.isUnit_two_of_iIsOrtho_toBilin'_hyperbolic]
+    source: tauceti
+    match: partial
+    note: >-
+      The first three declarations are part (1), over any commutative semiring:
+      the form tr(XY) on the square matrices is symmetric and nondegenerate, and
+      its values at the matrices with one entry show that the matrices E_ji are
+      the dual basis of the E_ij. The last one belongs to part (2): if the form
+      with the rows (0, 1) and (1, 0) has an orthogonal basis, then 2 is
+      invertible, so there is no such basis in characteristic 2. The rest of
+      part (2) and part (3), on infinite dimension, are not among these
       declarations.
     checked: 2026-12-25
 
@@ -782,4 +995,48 @@ thm:classification-of-quadratic-forms:
       signature is the same for isometric forms over an ordered field. The
       normal form over other ordered fields, the classification of all forms by
       these numbers, and (3) are not among these declarations.
+    checked: 2026-12-25
+  - decl: [QuadraticForm.equivalent_iff_finrank_eq_and_sigPos_eq_and_sigNeg_eq,
+      QuadraticMap.IsometryEquiv.prodRadicalLift,
+      QuadraticMap.nondegenerate_lift_radical,
+      QuadraticForm.equivalent_iff_finrank_eq_of_isSepClosed,
+      LinearMap.IsSymmetric.sigPos_eq_finrank_pointSpectralSubspace,
+      LinearMap.IsSymmetric.sigNeg_eq_finrank_pointSpectralSubspace]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the second statement of part (2) for K = ℝ: two
+      real forms, degenerate or not, are isometric if and only if the spaces
+      have the same dimension and the forms have the same signature. The next
+      two give part (1): every form over a field is the orthogonal sum of the
+      zero form on its radical and the form on the quotient by the radical,
+      which is nondegenerate if the characteristic is not 2. The fourth one says
+      that two nondegenerate forms over a separably closed field of
+      characteristic different from 2 are isometric if and only if the
+      dimensions are equal. The last two are part (3) for a symmetric
+      endomorphism T of a Euclidean space: the positive index of the form ⟨Tx,
+      x⟩ is the dimension of the sum of the eigenspaces for the positive
+      eigenvalues, and in the same way for the negative ones. The page is the
+      case of ℝⁿ and T = G. Other ordered fields in part (2) are not covered.
+    checked: 2026-12-25
+
+ex:quadratic-forms:
+  - decl: [QuadraticForm.sigNeg_eq_one_of_discrim_pos,
+      QuadraticForm.sigNeg_eq_zero_of_discrim_nonpos,
+      QuadraticForm.sigNeg_eq_two_of_discrim_neg, TauCeti.equivalent_binary_iff,
+      TauCeti.polar_binaryQuadraticForm_of_charTwo,
+      TauCeti.QuadraticForm.polarBilin_weightedSumSquares]
+    source: tauceti
+    match: partial
+    note: >-
+      The first three declarations belong to part (1), over any ordered field,
+      with the discriminant b² − 4ac: the number q of the signature (p, q) is 1
+      if the discriminant is positive, it is 0 if a > 0 and the discriminant is
+      not positive, and it is 2 if a < 0 and the discriminant is negative. The
+      number p is not in them. By the fourth declaration two isometric forms ax²
+      + by² and cx² + dy² with units as coefficients satisfy that abcd is a
+      square, so x² + y² and x² + 2y² are not isometric over ℚ, as in part (2).
+      The last two belong to part (3): in characteristic 2 the polar form of xy
+      is xy′ + x′y, and the polar form of a sum ∑ aᵢxᵢ² is twice a bilinear
+      form, so it is 0.
     checked: 2026-12-25

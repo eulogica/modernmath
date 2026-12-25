@@ -199,10 +199,15 @@ the book of Axler {cite:p}`Axler2024`.
 
 % formalisation-note
 
-The formalisation links on this page point to the directory `Mathlib/LinearAlgebra/QuadraticForm` of Mathlib. Quadratic forms,
+The formalisation links to Mathlib on this page point to the directory `Mathlib/LinearAlgebra/QuadraticForm`. Quadratic forms,
 more generally quadratic maps with values in a module, and the existence of an orthogonal basis are in `Basic` (by Anne Baanen,
 Kexing Ying, and Eric Wieser), the formula with coefficients in `Basis` (by Eric Wieser), and isometries and sums of squares with
 coefficients in `IsometryEquiv` (by Kexing Ying and Eric Wieser). The classification over algebraically closed fields is in
 `AlgClosed`, and the normal form over the real numbers in `Real` (by Anne Baanen, Kexing Ying, and Eric Wieser). The radical
 and the signature over an ordered field, with the uniqueness in the law of inertia, are in `Radical` and `Signature` (by David
-Loeffler).
+Loeffler). Some statements were not found in Mathlib, but they are in Tau Ceti (by the Tau Ceti contributors). In the directory
+`TauCeti/LinearAlgebra/QuadraticForm` the classification of real forms is in `Real.lean`, the form on the quotient by
+the radical in `Radical.lean`, the classification of nondegenerate forms over separably closed fields in
+`SepClosed.lean`, and the examples of binary forms are in `Binary.lean`, `Binary/Signature.lean`,
+`CharTwo.lean`, and `Standard.lean`. The signature in terms of the eigenvalues is in
+`TauCeti/Analysis/InnerProductSpace/Symmetric/Signature.lean`.

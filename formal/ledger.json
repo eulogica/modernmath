@@ -134614,6 +134614,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "AlternatingMap.compLinearMap_eq_det_smul",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Determinant/Basic.lean",
+  "kind": "theorem",
+  "line": 194,
+  "labels": [
+   "prop:determinant-endomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "AlternatingMap.map_sum_smul",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/ExteriorPower/Basis.lean",
+  "kind": "theorem",
+  "line": 320,
+  "labels": [
+   "thm:determinant-alternating-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "BaireMeasurableSet.eventually_eventually_left_iff_mem_residual",
   "source": "tauceti",
   "file": "TauCeti/Topology/Baire/KuratowskiUlam.lean",
@@ -135551,6 +135577,84 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "LinearMap.BilinForm.IsAlt.even_finrank",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/BilinearForm/SymplecticBasis.lean",
+  "kind": "theorem",
+  "line": 365,
+  "labels": [
+   "thm:alternating-bilinear-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.BilinForm.IsAlt.exists_basis_toMatrix_eq_fromBlocks",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/BilinearForm/ElementaryDivisors.lean",
+  "kind": "theorem",
+  "line": 276,
+  "labels": [
+   "thm:alternating-bilinear-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.BilinForm.IsAlt.finrank_ker_mod_two",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/BilinearForm/SymplecticBasis.lean",
+  "kind": "theorem",
+  "line": 373,
+  "labels": [
+   "thm:alternating-bilinear-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.BilinForm.iIsOrtho.apply_basis_left",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/BilinearForm/Diagonalization.lean",
+  "kind": "theorem",
+  "line": 102,
+  "labels": [
+   "thm:orthogonal-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.BilinForm.isUnit_two_of_iIsOrtho_toBilin'_hyperbolic",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/BilinearForm/Diagonalization.lean",
+  "kind": "theorem",
+  "line": 163,
+  "labels": [
+   "ex:bilinear-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.BilinForm.skewSubmodule",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/BilinearForm/Symmetric.lean",
+  "kind": "def",
+  "line": 91,
+  "labels": [
+   "def:bilinear-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "LinearMap.HasFiniteRange.isCompactOperator",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Normed/Operator/Compact/Finite/Rank.lean",
@@ -135558,6 +135662,112 @@
   "line": 52,
   "labels": [
    "prop:compact-operators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.IsSymmetric.sigNeg_eq_finrank_pointSpectralSubspace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/Symmetric/Signature.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "thm:classification-of-quadratic-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.IsSymmetric.sigPos_eq_finrank_pointSpectralSubspace",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/InnerProductSpace/Symmetric/Signature.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "thm:classification-of-quadratic-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.aeval_minpoly_eq_zero_of_aeval_charpoly_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Charpoly/CoprimeFactor.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "prop:minimal-polynomial-endomorphism",
+   "thm:triangularisable-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.charpoly_eq_charpoly_restrict_mul_charpoly_mapQ",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Charpoly/Quotient.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "prop:characteristic-polynomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.charpoly_eq_prod_of_apply_eq_smul",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Eigenspace/DiagonalBasis.lean",
+  "kind": "theorem",
+  "line": 332,
+  "labels": [
+   "cor:trace-determinant-eigenvalues",
+   "thm:diagonalisable-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.det_eq_of_charpoly_eq",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Charpoly/Trace.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "cor:trace-determinant-eigenvalues"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.exists_basis_toMatrix_isUpperTriangular",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Eigenspace/Triangularization.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "thm:triangularisable-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.trace_eq_of_charpoly_eq",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Charpoly/Trace.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "cor:trace-determinant-eigenvalues"
   ],
   "sha256": null,
   "group": 2,
@@ -135610,6 +135820,71 @@
   "line": 43,
   "labels": [
    "ex:lipschitz-domains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.IsSymm.exists_isUnit_transpose_mul_mul_eq_diagonal",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/BilinearForm/Diagonalization.lean",
+  "kind": "theorem",
+  "line": 360,
+  "labels": [
+   "thm:orthogonal-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.diag_eq_zero_of_transpose_eq_neg",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Alternating/Basic.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "prop:gram-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.exists_mul_eq_mul_diagonal_of_isRoot_charpoly",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Charpoly/Separable.lean",
+  "kind": "theorem",
+  "line": 60,
+  "labels": [
+   "thm:diagonalisable-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.isAlt_toBilin'_iff",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/BilinearForm.lean",
+  "kind": "theorem",
+  "line": 275,
+  "labels": [
+   "prop:gram-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Matrix.isSquare_det_of_transpose_eq_neg_of_diag_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Matrix/Determinant/Skew.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "thm:alternating-bilinear-forms"
   ],
   "sha256": null,
   "group": 2,
@@ -135864,6 +136139,97 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Module.Basis.finrank_eigenspace_eq_card",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Eigenspace/DiagonalBasis.lean",
+  "kind": "theorem",
+  "line": 311,
+  "labels": [
+   "thm:diagonalisable-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.Basis.linearMap_charpoly_eq_prod_of_sub_smul_mem_flag",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Charpoly/Triangular.lean",
+  "kind": "theorem",
+  "line": 39,
+  "labels": [
+   "thm:triangularisable-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.End.exists_basis_apply_eq_smul",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Eigenspace/Split.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "thm:diagonalisable-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.End.iSup_eigenspace_eq_top_of_aeval_eq_zero",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Eigenspace/Split.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "thm:diagonalisable-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.End.isCompl_ker_aeval_of_isCoprime",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/End/Aeval.lean",
+  "kind": "theorem",
+  "line": 159,
+  "labels": [
+   "prop:kernels-of-coprime-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.End.minpoly_dvd_prod_X_sub_C_pow_of_iSup_maxGenEigenspace_eq_top",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Eigenspace/Minpoly.lean",
+  "kind": "theorem",
+  "line": 40,
+  "labels": [
+   "thm:triangularisable-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Module.End.range_aeval_mul_eq_ker_aeval",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/End/Aeval.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "prop:kernels-of-coprime-polynomials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "MontelSpace.of_isClosedEmbedding",
   "source": "tauceti",
   "file": "TauCeti/Analysis/LocallyConvex/Montel.lean",
@@ -135924,6 +136290,97 @@
   "line": 93,
   "labels": [
    "cor:index-homotopy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "QuadraticForm.equivalent_iff_finrank_eq_and_sigPos_eq_and_sigNeg_eq",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/QuadraticForm/Real.lean",
+  "kind": "theorem",
+  "line": 277,
+  "labels": [
+   "thm:classification-of-quadratic-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "QuadraticForm.equivalent_iff_finrank_eq_of_isSepClosed",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/QuadraticForm/SepClosed.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "thm:classification-of-quadratic-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "QuadraticForm.sigNeg_eq_one_of_discrim_pos",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/QuadraticForm/Binary/Signature.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "ex:quadratic-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "QuadraticForm.sigNeg_eq_two_of_discrim_neg",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/QuadraticForm/Binary/Signature.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [
+   "ex:quadratic-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "QuadraticForm.sigNeg_eq_zero_of_discrim_nonpos",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/QuadraticForm/Binary/Signature.lean",
+  "kind": "theorem",
+  "line": 41,
+  "labels": [
+   "ex:quadratic-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "QuadraticMap.IsometryEquiv.prodRadicalLift",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/QuadraticForm/Radical.lean",
+  "kind": "def",
+  "line": 629,
+  "labels": [
+   "thm:classification-of-quadratic-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "QuadraticMap.nondegenerate_lift_radical",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/QuadraticForm/Radical.lean",
+  "kind": "theorem",
+  "line": 311,
+  "labels": [
+   "thm:classification-of-quadratic-forms"
   ],
   "sha256": null,
   "group": 2,
@@ -136929,6 +137386,19 @@
   "line": 247,
   "labels": [
    "ex:aubin-lions-hypotheses"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Examples.LieKolchinSpecialOrthogonalTwo.eq_zero_of_coordinateRotation_mulVec_eq_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Examples/Algebra/AlgebraicGroup/Solvable/LieKolchinSpecialOrthogonalTwo.lean",
+  "kind": "theorem",
+  "line": 50,
+  "labels": [
+   "ex:eigenvalue-examples"
   ],
   "sha256": null,
   "group": 2,
@@ -138599,6 +139069,19 @@
   "line": 84,
   "labels": [
    "ex:reentrant-corner"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.QuadraticForm.polarBilin_weightedSumSquares",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/QuadraticForm/Standard.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "ex:quadratic-forms"
   ],
   "sha256": null,
   "group": 2,
@@ -141642,6 +142125,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.equivalent_binary_iff",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/QuadraticForm/Binary.lean",
+  "kind": "theorem",
+  "line": 282,
+  "labels": [
+   "ex:quadratic-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.exists_contDiffOn_ae_eq_of_forall_wkp",
   "source": "tauceti",
   "file": "TauCeti/Analysis/Sobolev/Wkp/ContDiffRepresentative.lean",
@@ -141805,6 +142301,19 @@
   "line": 73,
   "labels": [
    "thm:direct-method"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.exists_jointEigenvector_of_pairwise_commute",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Eigenspace/JointEigenvector/Exists.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "thm:commuting-endomorphisms"
   ],
   "sha256": null,
   "group": 2,
@@ -142112,6 +142621,32 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.iSupIndep_iInf_eigenspace",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Eigenspace/JointEigenvector/Basic.lean",
+  "kind": "lemma",
+  "line": 252,
+  "labels": [
+   "thm:commuting-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.iSup_iInf_eigenspace_eq_top_of_iSup_eigenspace_eq_top",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Eigenspace/JointEigenvector/Basic.lean",
+  "kind": "lemma",
+  "line": 390,
+  "labels": [
+   "thm:commuting-endomorphisms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.instSeparatingDualOfLocallyConvexSpace",
   "source": "tauceti",
   "file": "TauCeti/Analysis/LocallyConvex/Separation.lean",
@@ -142340,6 +142875,20 @@
   "line": 85,
   "labels": [
    "ex:lipschitz-domains"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.isSemisimple_of_iSup_eigenspace_eq_top",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Eigenspace/Semisimple.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "thm:diagonalisable-endomorphisms",
+   "thm:semisimple-endomorphisms"
   ],
   "sha256": null,
   "group": 2,
@@ -142619,6 +143168,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.polar_binaryQuadraticForm_of_charTwo",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/QuadraticForm/CharTwo.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "ex:quadratic-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.realize_scottSentence_iff",
   "source": "tauceti",
   "file": "TauCeti/ModelTheory/Scott/Isomorphism.lean",
@@ -142769,6 +143331,45 @@
   "line": 226,
   "labels": [
    "thm:minimising-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.traceBilinForm_isSymm",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/GeneralLinear/TraceForm.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "ex:bilinear-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.traceBilinForm_nondegenerate",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/GeneralLinear/TraceForm.lean",
+  "kind": "theorem",
+  "line": 131,
+  "labels": [
+   "ex:bilinear-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.traceBilinForm_single_single",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Lie/GeneralLinear/TraceForm.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "ex:bilinear-forms"
   ],
   "sha256": null,
   "group": 2,

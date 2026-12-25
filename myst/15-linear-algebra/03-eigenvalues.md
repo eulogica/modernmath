@@ -290,7 +290,7 @@ and the complex numbers.
 
 % formalisation-note
 
-The formalisation links on this page point to the directory `Mathlib/LinearAlgebra` of Mathlib, except for the minimal polynomial,
+The formalisation links to Mathlib on this page point to the directory `Mathlib/LinearAlgebra`, except for the minimal polynomial,
 which is in `Mathlib/FieldTheory/Minpoly` (by Chris Hughes, Johan Commelin, and Riccardo Brasca), and its existence, which is in
 `Mathlib/RingTheory/IntegralClosure` (by Kenny Lau). The characteristic polynomial is in `Matrix/Charpoly` (by Kim
 Morrison, Aaron Anderson, Jalex Stark, Slava Naprienko, and others) for matrices and in `Charpoly` (by Riccardo Brasca) for
@@ -299,4 +299,9 @@ and Antoine Labelle). The formula for $\det(1+AB)$ is in `Matrix/SchurComplement
 Avigad, and Johan Commelin). Eigenvalues and eigenspaces are in `Eigenspace` (by Alexander Bentkamp, Lawrence Wu, Johan Commelin, and
 others), and two statements on dimensions in `Dimension/Finite` (by Mario Carneiro, Johannes Hölzl, Sander Dahmen, and Kim
 Morrison) and `FiniteDimensional/Lemmas` (by Chris Hughes). In Mathlib the eigenspaces are defined for endomorphisms of modules
-over a commutative ring, as a case of the generalised eigenspaces.
+over a commutative ring, as a case of the generalised eigenspaces. Some statements were not found in Mathlib, but they are in Tau Ceti, in
+the directory `TauCeti/LinearAlgebra` (by the Tau Ceti contributors): the characteristic polynomial on a stable subspace and on
+its quotient in `Charpoly/Quotient.lean`, that the characteristic and the minimal polynomial have the same zeros in
+`Charpoly/CoprimeFactor.lean`, and the trace and the determinant for a factorisation over any commutative ring in
+`Charpoly/Trace.lean` and `Eigenspace/DiagonalBasis.lean`. The rotation by a right angle is an example there, in the
+folder `TauCeti/Examples/Algebra/AlgebraicGroup/Solvable` (by the same authors).

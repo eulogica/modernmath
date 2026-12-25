@@ -237,10 +237,17 @@ characteristic. The matrices of bilinear forms are treated in Section~9A of the 
 
 % formalisation-note
 
-The formalisation links on this page point to the directory \nolinkurl{Mathlib/LinearAlgebra} of Mathlib. Bilinear forms are defined in
+The formalisation links to Mathlib on this page point to the directory \nolinkurl{Mathlib/LinearAlgebra}. Bilinear forms are defined in
 \texttt{BilinearMap} (by Kenny Lau and Mario Carneiro). Their properties, orthogonal complements, and the dual basis are in
 \texttt{BilinearForm} (by Andreas Swerdlow and Kexing Ying), the comparison of alternating and skew-symmetric forms in
 \nolinkurl{SesquilinearForm/Basic} (by Andreas Swerdlow), the matrices in \nolinkurl{Matrix/BilinearForm} (by Anne Baanen and Kexing Ying),
 and orthogonal bases in \nolinkurl{QuadraticForm/Basic} (by Anne Baanen, Kexing Ying, and Eric Wieser). Mathlib states the results on
 orthogonal complements for reflexive forms, that is, forms for which $B(x,y)=0$ implies $B(y,x)=0$. A classification of alternating forms
-was not found in Mathlib.
+and a name for skew-symmetric forms were not found in Mathlib, but they are in Tau Ceti, in the directory \nolinkurl{TauCeti/LinearAlgebra}
+(by the Tau Ceti contributors). The classification, for free modules over principal ideal domains, is in
+\nolinkurl{BilinearForm/ElementaryDivisors.lean}, with the dimensions in \nolinkurl{BilinearForm/SymplecticBasis.lean} and the determinant
+in \nolinkurl{Matrix/Determinant/Skew.lean}; the skew-symmetric forms are in \nolinkurl{BilinearForm/Symmetric.lean}. Other files there
+contain the criterion for the matrix of an alternating form (\nolinkurl{Matrix/BilinearForm.lean} and
+\nolinkurl{Matrix/Alternating/Basic.lean}) and the coordinates with respect to an orthogonal basis, which give the radical
+(\nolinkurl{BilinearForm/Diagonalization.lean}). The form $\operatorname{tr}(XY)$ on matrices is in
+\nolinkurl{TauCeti/Algebra/Lie/GeneralLinear/TraceForm.lean}.
