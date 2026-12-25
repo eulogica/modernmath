@@ -244,6 +244,7 @@ stem	primary	secondary	note
 26-real-functions/01-topology-of-the-line	26A03	54F65 54D35 12J99 22B05	subspaces of the line (54F65); the one-point compactification of the rational numbers (54D35); closed subfields of the complex numbers (12J99); subgroups of the line (22B05)
 26-real-functions/02-extended-real-numbers	26A03	40A05 54F05 54E35	limits superior of sequences (40A05); order topologies (54F05); extended pseudometrics (54E35)
 30-complex-variable/01-riemann-surfaces	30F20	03E15 32Q99	conformal equivalence under Borel reducibility, as Hjorth and Kechris
+30-complex-variable/02-schwarz-lemma	30C80	30F45	the Schwarz--Pick lemma and the pseudo-hyperbolic distance (30F45)
 35-partial-differential-equations/01-dirichlet-problem	35J25	35J20 35D30 35A15	Dirichlet's principle (35J20, 35A15); weak solutions (35D30)
 35-partial-differential-equations/02-interior-regularity	35J15	35B65 35B45 35D30	interior regularity of weak solutions (35B65, 35D30); estimates of the derivatives (35B45)
 35-partial-differential-equations/03-boundary-regularity	35J25	35B65 35B45	regularity up to the boundary for the Dirichlet problem (35B65), with estimates (35B45)
@@ -410,6 +411,8 @@ stem	primary	secondary	note
 51-geometry/02-isometries-hyperbolic-plane	51M10	51N30 22F30	the action of PGL(2,R) on the upper half-plane (51N30, 22F30)
 51-geometry/03-geodesics-hyperbolic-plane	51M10	51M09 53C22	lines, parallels, half-planes and reflections (51M09); geodesics (53C22)
 51-geometry/04-hyperbolic-triangles	51M10	51M09 51M25	hyperbolic trigonometry (51M09); the area of a triangle and of a disc (51M25)
+51-geometry/05-poincare-disc	51M10	30F45 30C80	the disc model and its distance (30F45); holomorphic maps do not increase it (30C80)
+51-geometry/06-lines-poincare-disc	51M10	51M09	lines and circles in the disc (51M09)
 54-general-topology/08-topological-spaces	54A05		open and closed sets, neighbourhoods, interior, closure, frontier and dense sets
 54-general-topology/09-filter-convergence	54A20		limits and cluster points of filters, maps, sequences and nets
 54-general-topology/10-comparison-of-topologies	54A10		finer and coarser topologies, generated topologies, the lattice of topologies, discrete and indiscrete spaces

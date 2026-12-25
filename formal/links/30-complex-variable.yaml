@@ -1,0 +1,109 @@
+# Formalisations of statements of the area Functions of a complex variable (30-XX)
+# (see formal/README.md).
+
+thm:schwarz-lemma:
+  - decl: [Complex.norm_le_norm_of_mapsTo_ball, Complex.norm_deriv_le_one_of_mapsTo_ball, "Complex.affine_of_mapsTo_ball_of_exists_norm_dslope_eq_div'"]
+    match: general
+    note: >-
+      For a disc of radius R and maps to a normed space over ℂ; the page is the case
+      R = 1 and ℂ. Item (1) is norm_le_norm_of_mapsTo_ball and
+      norm_deriv_le_one_of_mapsTo_ball. Item (2) is the third theorem, for
+      c = 0 and R₁ = R₂ = 1 and a strictly convex target: dslope f 0 z is f z / z for
+      z ≠ 0 and the derivative for z = 0, and if its norm is 1 at one point of the disc,
+      then f z = z • C for a constant C of norm 1.
+    checked: 2026-12-25
+
+cor:schwarz-lemma-discs:
+  - decl: [Complex.dist_le_div_mul_dist_of_mapsTo_ball, Complex.norm_deriv_le_div_of_mapsTo_ball]
+    match: partial
+    note: >-
+      The two inequalities, for maps to a normed space over ℂ. The bound for f z also
+      holds in Lean for maps between two normed spaces.
+    checked: 2026-12-25
+  - decl: [TauCeti.norm_deriv_lt_div_of_not_injOn]
+    source: tauceti
+    match: partial
+    note: >-
+      The strict inequality for a map that is not injective, with values in a strictly
+      convex normed space over ℂ.
+    checked: 2026-12-25
+
+def:disc-automorphism:
+  - decl: [TauCeti.unitDiscMoebius, TauCeti.unitDiscAut, TauCeti.IsHolomorphicUnitDiscPerm]
+    source: tauceti
+    match: definition
+    note: >-
+      unitDiscMoebius a is φ_a, on the type Complex.UnitDisc. unitDiscAut is the
+      subgroup of the permutations e of the disc for which e and its inverse are
+      restrictions of functions ℂ → ℂ that are holomorphic on the disc.
+    checked: 2026-12-25
+
+prop:disc-moebius:
+  - decl: [TauCeti.norm_sq_one_sub_conj_mul_sub_norm_sq_sub, TauCeti.one_sub_conj_mul_ne_zero_of_norm_le_one_of_norm_lt_one, TauCeti.unitDiscMoebiusEquiv, TauCeti.unitDiscMoebiusEquiv_symm, TauCeti.unitDiscMoebius_self, TauCeti.unitDiscMoebius_apply_zero, TauCeti.unitDiscStandardAutomorphismEquiv_mem_unitDiscAut, TauCeti.hasDerivAt_unitDiscMoebiusFormula, TauCeti.norm_deriv_div_one_sub_norm_sq_unitDiscMoebiusFormula_of_norm_lt_one]
+    source: tauceti
+    match: same
+    note: >-
+      Item (1) is the first two lemmas, where w is the a of the page. Item (2) is the
+      bijection unitDiscMoebiusEquiv a with its inverse and the two values; it is an
+      automorphism by the case u = 1 of unitDiscStandardAutomorphismEquiv_mem_unitDiscAut.
+      Item (3) is the last two statements, where conj a * a stands for |a|².
+    checked: 2026-12-25
+
+thm:disc-automorphisms:
+  - decl: [TauCeti.mem_unitDiscAut_iff, TauCeti.existsUnique_eq_unitDiscStandardAutomorphismEquiv, TauCeti.mem_unitDiscRotation_iff, TauCeti.unitDiscAut, TauCeti.exists_mem_unitDiscAut_apply_eq]
+    source: tauceti
+    match: same
+    note: >-
+      unitDiscStandardAutomorphismEquiv u a is the map z ↦ u * φ_a z, for u on the unit
+      circle. Item (1) is the first two theorems. In item (2), unitDiscRotation is the
+      group of the maps z ↦ u * z. For item (3), unitDiscAut is defined as a subgroup of
+      the permutations of the disc, and the last theorem is transitivity.
+    checked: 2026-12-25
+
+def:pseudo-hyperbolic-distance:
+  - decl: [TauCeti.pseudoHyperbolicExpr]
+    source: tauceti
+    match: definition
+    note: >-
+      The same formula, for all complex numbers z and w; the denominator is not zero if
+      both lie in the disc.
+    checked: 2026-12-25
+
+prop:pseudo-hyperbolic-distance:
+  - decl: [TauCeti.pseudoHyperbolicExpr_nonneg, TauCeti.pseudoHyperbolicExpr_lt_one_of_mem_ball, TauCeti.pseudoHyperbolicExpr_comm, TauCeti.pseudoHyperbolicExpr_eq_zero_iff_of_mem_ball, TauCeti.one_sub_pseudoHyperbolicExpr_sq_of_den_ne_zero, TauCeti.pseudoHyperbolicExpr_unitDiscStandardAutomorphismEquiv, TauCeti.pseudoHyperbolicExpr_le_add_div_one_add_mul, TauCeti.abs_sub_div_one_sub_mul_le_pseudoHyperbolicExpr, TauCeti.pseudoHyperbolicExpr_triangle]
+    source: tauceti
+    match: same
+    note: >-
+      The first five statements are item (1). The sixth is item (2), for the maps
+      z ↦ u * φ_a z, which are all the automorphisms. The last three are item (3),
+      where u is the v of the page.
+    checked: 2026-12-25
+
+thm:schwarz-pick:
+  - decl: [TauCeti.pseudoHyperbolicExpr_map_le, TauCeti.norm_deriv_div_one_sub_norm_sq_le]
+    source: tauceti
+    match: same
+    note: >-
+      Items (1) and (2), for a function f on ℂ that is holomorphic on the open unit disc
+      and maps it to itself.
+    checked: 2026-12-25
+
+thm:schwarz-pick-equality:
+  - decl: [TauCeti.exists_forall_unitDisc_eq_unitDiscStandardAutomorphismEquiv_of_pseudoHyperbolicExpr_map_eq, TauCeti.forall_pseudoHyperbolicExpr_map_eq_of_pseudoHyperbolicExpr_map_eq, TauCeti.pseudoHyperbolicExpr_unitDiscStandardAutomorphismEquiv, TauCeti.norm_deriv_div_one_sub_norm_sq_unitDiscStandardAutomorphismFormula_of_norm_lt_one]
+    source: tauceti
+    match: partial
+    note: >-
+      The first theorem is that (3) implies (1), with the automorphism in the form
+      z ↦ u * φ_a z, and the second that (3) implies (2). The third is that (1) implies
+      (2), and the fourth that (1) implies (4). That (5) implies (1), the case of
+      equality for the derivative, is not among them.
+    checked: 2026-12-25
+
+cor:disc-fixed-points:
+  - decl: [TauCeti.eqOn_id_of_isFixedPt_of_isFixedPt]
+    source: tauceti
+    match: same
+    note: >-
+      For a function f on ℂ that is holomorphic on the open unit disc and maps it to
+      itself; the conclusion is that f agrees with the identity on the disc.
+    checked: 2026-12-25

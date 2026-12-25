@@ -284,3 +284,152 @@ thm:triangle-with-given-angles:
       ideal vertices are those with the angle 0. Items (1) and (2) are not among these
       statements.
     checked: 2026-12-25
+
+def:poincare-disc:
+  - decl: [TauCeti.hyperbolicDist, TauCeti.PoincareDisc, TauCeti.PoincareDisc.dist_eq]
+    source: tauceti
+    match: definition
+    note: >-
+      hyperbolicDist z w is artanh of the pseudo-hyperbolic distance, half of the
+      distance of the page, so its curvature is -4. PoincareDisc is the open unit disc
+      with this distance.
+    checked: 2026-12-25
+
+prop:poincare-disc-formulas:
+  - decl: [TauCeti.sinh_hyperbolicDist, TauCeti.cosh_hyperbolicDist, TauCeti.tanh_hyperbolicDist, TauCeti.cosh_two_mul_hyperbolicDist, TauCeti.hyperbolicDist_eq_half_log, TauCeti.hyperbolicDist_zero_right_eq_half_log, TauCeti.tendsto_hyperbolicDist_div_norm_sub]
+    source: tauceti
+    match: same
+    note: >-
+      hyperbolicDist z w is d(z,w)/2. The first three theorems are item (1), the fourth
+      is item (2), the next two are item (3), and the last is item (4), with the limit
+      1/(1-|z|²) for half of the distance and the roles of z and w exchanged.
+    checked: 2026-12-25
+
+thm:cayley-transform-disc:
+  - decl: [UpperHalfPlane.discCoordinate, UpperHalfPlane.discCoordinateHomeomorph, UpperHalfPlane.coe_discCoordinateHomeomorph_symm_apply, UpperHalfPlane.mdifferentiable_discCoordinate, UpperHalfPlane.analyticOnNhd_discCoordinateHomeomorph_symm, UpperHalfPlane.norm_discCoordinate, TauCeti.bijOn_sub_I_div_add_I_upperHalfPlaneSet, TauCeti.bijOn_I_mul_one_add_div_one_sub_ball, TauCeti.PoincareDisc.instMetricSpace]
+    source: tauceti
+    match: partial
+    note: >-
+      discCoordinate z₀ is C. Item (1) is contained in the homeomorphism
+      discCoordinateHomeomorph z₀ from ℍ to the disc, the formula for its inverse, and
+      the two statements that C and its inverse are holomorphic; the two maps for z₀ = i
+      are treated separately. Of item (2), norm_discCoordinate is the case w = z₀:
+      |C(z)| is tanh (dist z z₀ / 2). That the hyperbolic distance of the disc is a
+      distance is instMetricSpace, proved without the half-plane. That C preserves all
+      distances is not stated.
+    checked: 2026-12-25
+
+cor:poincare-disc-topology:
+  - decl: [TauCeti.PoincareDisc.toUnitDiscHomeomorph, TauCeti.PoincareDisc.instProperSpace]
+    source: tauceti
+    match: same
+    note: >-
+      The identity map from the disc with the hyperbolic distance to the disc as a
+      subspace of ℂ is a homeomorphism, and closed balls are compact. Mathlib derives
+      completeness from this for every proper metric space.
+    checked: 2026-12-25
+
+thm:poincare-disc-isometries:
+  - decl: [TauCeti.PoincareDisc.isometry_iff_exists_eq_unitDiscStandardAutomorphismIsometryEquiv_or_comp_star, TauCeti.PoincareDisc.bijective_of_isometry, TauCeti.PoincareDisc.isometry_iff_exists_eq_unitDiscStandardAutomorphismIsometryEquiv, TauCeti.existsUnique_eq_unitDiscStandardAutomorphismEquiv]
+    source: tauceti
+    match: partial
+    note: >-
+      The first theorem says that the distance-preserving maps of the disc are the maps
+      of the two kinds, and the second that they are bijective. The third says that the
+      holomorphic ones are those of the first kind, and the fourth that u and a are unique
+      for these. The uniqueness for the second kind, and that its maps are not
+      holomorphic, are not stated.
+    checked: 2026-12-25
+
+def:hyperbolic-length:
+  - decl: [TauCeti.hyperbolicLength]
+    source: tauceti
+    match: definition
+    note: >-
+      The length for the disc, as the integral of ‖γ'‖ / (1 - ‖γ‖²), which is half of
+      the length of the page. For the half-plane, Tau Ceti uses the length of a curve
+      for the Riemannian metric poincareRiemannianMetric.
+    checked: 2026-12-25
+
+prop:hyperbolic-length-invariance:
+  - decl: [TauCeti.hyperbolicLength_unitDiscMoebiusFormula_comp, TauCeti.hyperbolicLength_const_mul]
+    source: tauceti
+    match: partial
+    note: >-
+      The two statements are item (1) for the maps φ_c and for the rotations, from which
+      all automorphisms are composed. Item (2), on the Cayley transform, is not among
+      them.
+    checked: 2026-12-25
+
+thm:hyperbolic-least-length:
+  - decl: [TauCeti.isLeast_hyperbolicLength, UpperHalfPlane.riemannianEDist_eq_edist, TauCeti.UpperHalfPlane.pathELength_geodesicLine]
+    source: tauceti
+    match: same
+    note: >-
+      For the disc, isLeast_hyperbolicLength says that half of the distance is the least
+      of the halves of the lengths. The curves are continuous on an interval [0, r], with
+      a derivative inside it that extends continuously to the end points. For the
+      half-plane, riemannianEDist_eq_edist says that the distance is the infimum of the
+      lengths of continuously differentiable curves for the Riemannian metric, and by
+      pathELength_geodesicLine this infimum is the length of an arc of a geodesic.
+    checked: 2026-12-25
+
+thm:holomorphic-maps-hyperbolic-distance:
+  - decl: [TauCeti.PoincareDisc.dist_map_le, TauCeti.hyperbolicLength_comp_le, TauCeti.PoincareDisc.isometry_of_dist_eq, TauCeti.PoincareDisc.forall_dist_lt_or_isometry]
+    source: tauceti
+    match: partial
+    note: >-
+      Items (1), (2) and (3) for X = Y the disc, where F is the map of the disc given by
+      the holomorphic function f. That an isometry of the disc is onto is
+      bijective_of_isometry. The last theorem says that a holomorphic map shortens all
+      distances or is an isometry. The cases with the half-plane are not among them.
+    checked: 2026-12-25
+
+prop:poincare-disc-betweenness:
+  - decl: [TauCeti.hyperbolicDist_zero_add_eq_iff_of_norm_lt_one]
+    source: tauceti
+    match: same
+    note: >-
+      segment ℝ 0 w is the set of the points λw with λ in [0, 1]. The distance is half
+      of that of the page, which does not change the equation.
+    checked: 2026-12-25
+
+thm:poincare-disc-geodesics:
+  - decl: [TauCeti.PoincareDisc.geodesicLine, TauCeti.PoincareDisc.coe_geodesicLine, TauCeti.PoincareDisc.geodesicLine_zero, TauCeti.PoincareDisc.isometry_geodesicLine, TauCeti.PoincareDisc.existsUnique_eq_geodesicLine]
+    source: tauceti
+    match: same
+    note: >-
+      geodesicLine a u t is the point γ_{a,u}(2t) of the page, since the distance in Lean
+      is half of that of the page. The last theorem is the converse, with a = γ 0.
+    checked: 2026-12-25
+
+thm:poincare-disc-lines:
+  - decl: [TauCeti.PoincareDisc.exists_isometry_range_coe_toUnitDisc_eq_iff, TauCeti.PoincareDisc.range_coe_toUnitDisc_geodesicLine_eq_ball_inter_setOf_im, TauCeti.PoincareDisc.range_coe_toUnitDisc_geodesicLine_eq_ball_inter_sphere, TauCeti.orthogonalCircleCenter, TauCeti.orthogonalCircleRadius]
+    source: tauceti
+    match: same
+    note: >-
+      The first theorem determines the images of all distance-preserving maps from ℝ to
+      the disc: a diameter is given there by the equation Im (v z) = 0 with |v| = 1. The
+      next two give the image of geodesicLine a u in the two cases, and the two
+      definitions are the numbers c and R of the page.
+    checked: 2026-12-25
+
+thm:poincare-disc-line-two-points:
+  - decl: [TauCeti.PoincareDisc.exists_isometry_apply_zero_apply_dist, TauCeti.PoincareDisc.existsUnique_dist_eq_of_mem_Icc]
+    source: tauceti
+    match: partial
+    note: >-
+      The first theorem gives a line through two points. The second says that a point
+      between them is determined by its distance from the first. That there is only
+      one line, and the formula for the centre of its circle, are not stated.
+    checked: 2026-12-25
+
+thm:poincare-disc-discs:
+  - decl: [TauCeti.sep_ball_hyperbolicDist_lt_eq_ball, TauCeti.sep_ball_hyperbolicDist_le_eq_closedBall, TauCeti.sep_ball_hyperbolicDist_eq_eq_sphere, TauCeti.pseudoHyperbolicCenter, TauCeti.pseudoHyperbolicRadius]
+    source: tauceti
+    match: same
+    note: >-
+      The three equalities, for <, ≤ and =. The number R in Lean is r/2, and
+      pseudoHyperbolicCenter a t and pseudoHyperbolicRadius a t are the numbers c and ρ
+      for t = tanh R.
+    checked: 2026-12-25
